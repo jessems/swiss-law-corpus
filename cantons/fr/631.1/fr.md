@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6796/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les impôts cantonaux directs
 
 (LICD)
 
-du 06.06.2000 (version entrée en vigueur le 01.01.2019)
+du 06.06.2000 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -272,7 +272,7 @@ Décrète:
 
 ###### Art. 19b Produit de l'activité indépendante – Imposition partielle des revenus produits par les participations de la fortune commerciale
 
-<sup>1</sup> Les dividendes, les parts de bénéfice, les excédents de liquidation et les prestations appréciables en argent provenant d'actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation ainsi que les bénéfices provenant de l'aliénation de tels droits de participation sont imposables, après déduction des charges imputables, à hauteur de 50 %, lorsque ces droits de participation équivalent à 10 % au moins du capital-actions ou du capital social d'une société de capitaux ou d'une société coopérative.
+<sup>1</sup> Les dividendes, les parts de bénéfice, les excédents de liquidation et les prestations appréciables en argent provenant d'actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation ainsi que les bénéfices provenant de l'aliénation de tels droits de participation sont imposables, après déduction des charges imputables, à hauteur de 70 %, lorsque ces droits de participation équivalent à 10 % au moins du capital-actions ou du capital social d'une société de capitaux ou d'une société coopérative.
 
 <sup>2</sup> L'imposition partielle n'est accordée sur les bénéfices d'aliénation que si les droits de participation sont restés propriété du contribuable ou de l'entreprise de personnes pendant un an au moins.
 
@@ -288,6 +288,10 @@ Décrète:
 
 <sup>3</sup> Les alinéas 1 et 2 s'appliquent par analogie aux entreprises exploitées en main commune.
 
+###### Art. 20a Produit de l'activité indépendante – Résultat provenant de brevets et de droits comparables
+
+<sup>1</sup> Les articles 103a et 103b s'appliquent par analogie aux revenus provenant de brevets et de droits comparables en cas d'activité lucrative indépendante.
+
 ###### Art. 21 Rendement de la fortune mobilière – Principe
 
 <sup>1</sup> Est imposable le rendement de la fortune mobilière, en particulier:
@@ -299,18 +303,30 @@ Décrète:
 - e) le revenu des parts de placements collectifs qui possèdent des immeubles en propriété directe, dans la mesure où l'ensemble des revenus du placement excède le rendement de ces immeubles;
 - f) les revenus de biens immatériels.
 
-<sup>1<sup>bis</sup></sup> Les dividendes, les parts de bénéfice, les excédents de liquidation et les avantages appréciables en argent provenant d'actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation (y compris les actions gratuites, les augmentations gratuites de la valeur nominale, etc.) sont imposables à hauteur de 50 %, lorsque ces droits de participation équivalent à 10 % au moins du capital-actions ou du capital social d'une société de capitaux ou d'une société coopérative.
+<sup>1<sup>bis</sup></sup> Les dividendes, les parts de bénéfice, les excédents de liquidation et les avantages appréciables en argent provenant d'actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation (y compris les actions gratuites, les augmentations gratuites de la valeur nominale, etc.) sont imposables à hauteur de 70 %, lorsque ces droits de participation équivalent à 10 % au moins du capital-actions ou du capital social d'une société de capitaux ou d'une société coopérative.
 
 <sup>2</sup> Le produit de la vente de droits de souscription ne fait pas partie du rendement de la fortune, à condition que les droits patrimoniaux appartiennent à la fortune privée du contribuable.
 
-<sup>3</sup> Le remboursement d'apports, d'agios et de versements supplémentaires effectués par les détenteurs des droits de participation après le 31 décembre 1996 est traité de la même manière que le remboursement du capital-actions ou du capital social.
+<sup>3</sup> Le remboursement d'apports, d'agios et de versements supplémentaires (réserves issues d'apports de capital) effectués par les détenteurs des droits de participation après le 31 décembre 1996 est traité de la même manière que le remboursement du capital-actions ou du capital social. L'alinéa 4 est réservé.
+
+<sup>4</sup> Si, lors du remboursement de réserves issues d'apports de capital conformément à l'alinéa 3, une société de capitaux ou une société coopérative cotée dans une bourse suisse ne distribue pas d'autres réserves au moins pour un montant équivalent, le remboursement est imposable à hauteur de la moitié de la différence entre le remboursement et la distribution des autres réserves, mais au plus à hauteur du montant des autres réserves pouvant être distribuées en vertu du droit commercial qui sont disponibles dans la société.
+
+<sup>5</sup> L'alinéa 4 ne s'applique pas aux réserves issues d'apports de capital:
+
+- a) qui ont été constituées après le 24 février 2008 dans le cadre de concentrations équivalant économiquement à des fusions, par l'apport de droits de participation ou de droits de sociétariat dans une société de capitaux étrangère ou une société coopérative étrangère au sens de l'article 103 al. 1 let. c ou lors d'un transfert transfrontalier dans une société de capitaux suisse selon l'article 103 al. 1 let. d;
+- b) qui existaient déjà au sein d'une société de capitaux ou d'une société coopérative étrangère au moment d'une fusion ou restructuration transfrontalière au sens de l'article 103 al. 1 let. b et al. 4 ou du déplacement du siège ou de l'administration effective après le 24 février 2008;
+- c) en cas de liquidation de la société de capitaux ou de la société coopérative.
+
+<sup>6</sup> Les alinéas 4 et 5 s'appliquent par analogie en cas d'utilisation de réserves issues d'apports de capital pour l'émission d'actions gratuites ou l'augmentation gratuite de la valeur nominale.
+
+<sup>7</sup> Si, lors de la vente de droits de participation à une société de capitaux ou une société coopérative qui est cotée dans une bourse suisse et qui les a émis, le remboursement des réserves issues d'apports de capital ne correspond pas au moins à la moitié de l'excédent de liquidation obtenu, la part de cet excédent de liquidation imposable est réduite d'un montant correspondant à la moitié de la différence entre cette part et le remboursement, mais au plus au montant des réserves qui sont imputables à ces droits de participation et qui sont disponibles dans la société.
 
 ###### Art. 21a Rendement de la fortune mobilière – Cas particuliers
 
 <sup>1</sup> Sont également considérés comme rendement de la fortune mobilière au sens de l'article 21 al. 1 let. c:
 
 - a) le produit de la vente d'une participation d'au moins 20 % au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative représentant un transfert de la fortune privée à la fortune commerciale d'une autre personne physique ou d'une personne morale, à la condition que de la substance non nécessaire à l'exploitation, existante et susceptible d'être distribuée au sens du droit commercial au moment de la vente, soit distribuée dans les cinq ans avec la participation du vendeur; il en va de même lorsque plusieurs participants procèdent en commun à la vente d'une telle participation ou que plusieurs participations représentant ensemble au moins 20 % sont vendues dans les cinq ans; si de la substance est distribuée, le vendeur est, le cas échéant, imposé ultérieurement en procédure de rappel d'impôt au sens des articles 192 al. 1, 193 et 194;
-- b) le produit du transfert d'une participation d'au moins 5 % au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative représentant un transfert de la fortune privée à la fortune commerciale d'une entreprise de personnes ou d'une personne morale dans laquelle le vendeur ou la personne qui effectue l'apport détient une participation d'au moins 50 % au capital après le transfert, dans la mesure où le total de la contreprestation reçue est supérieur à la valeur nominale de la participation transférée; il en va de même lorsque plusieurs participants effectuent le transfert en commun.
+- b) le produit du transfert d'une participation au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative représentant un transfert de la fortune privée à la fortune commerciale d'une entreprise de personnes ou d'une personne morale dans laquelle le vendeur ou la personne qui effectue l'apport détient une participation d'au moins 50 % au capital après le transfert, dans la mesure où le total de la contre-prestation reçue est supérieur à la somme de la valeur nominale de la participation transférée et des réserves issues d'apports de capital visées à l'article 21 al. 3; il en va de même lorsque plusieurs participants effectuent le transfert en commun.
 
 <sup>2</sup> Il y a participation, au sens de l'alinéa 1 let. a, lorsque le vendeur sait ou devait savoir que des fonds seraient prélevés de la société pour en financer le prix d'achat et qu'ils ne lui seraient pas rendus.
 
@@ -432,15 +448,23 @@ Décrète:
 
 <sup>3</sup> Les pertes subies dans un autre canton avant l'arrivée dans le canton font également partie des excédents de pertes déductibles.
 
+###### Art. 32a Activité lucrative indépendante – Déduction des dépenses de recherche et de développement
+
+<sup>1</sup> L'article 101a s'applique par analogie à la déduction des dépenses de recherche et de développement en cas d'activité lucrative indépendante.
+
 ###### Art. 33 Déductions liées à la fortune
 
 <sup>1</sup> Le contribuable qui possède une fortune mobilière privée peut déduire les frais d'administration par des tiers et les impôts à la source étrangers qui ne peuvent être ni remboursés ni imputés.
 
-<sup>2</sup> Le contribuable qui possède des immeubles privés peut déduire les frais nécessaires à leur entretien, les frais de remise en état d'immeubles acquis récemment, les primes d'assurances relatives à ces immeubles et les frais d'administration par des tiers. Il peut déduire, en outre, les dépenses d'investissements destinées à économiser l'énergie et à ménager l'environnement dans la même mesure que pour l'impôt fédéral direct.
+<sup>2</sup> Le contribuable qui possède des immeubles privés peut déduire les frais nécessaires à leur entretien, les frais de remise en état d'immeubles acquis récemment, les primes d'assurances relatives à ces immeubles et les frais d'administration par des tiers. Il peut déduire, en outre, les dépenses d'investissement destinées à économiser l'énergie et à ménager l'environnement qui sont admises en déduction pour l'impôt fédéral direct. Les frais de démolition en vue d'une construction de remplacement sont assimilés aux frais d'entretien.
+
+<sup>2a</sup> Les coûts d'investissement visés à l'alinéa 2, 2<sup>e</sup> phr., et les frais de démolition en vue d'une construction de remplacement sont déductibles au cours des deux périodes fiscales suivantes, lorsqu'ils ne peuvent pas être entièrement pris en considération durant la période fiscale en cours, pendant laquelle les dépenses ont été effectuées.
 
 <sup>3</sup> Sont en outre déductibles les frais occasionnés par des travaux de restauration de biens culturels immeubles que le contribuable entreprend en vertu de dispositions légales, en accord avec les autorités ou sur leur ordre, pour la part non couverte par des subventions.
 
-<sup>4</sup> Au lieu du montant effectif des frais et primes se rapportant aux immeubles privés, le contribuable peut faire valoir une déduction forfaitaire, dont les taux et modalités sont fixés par la Direction.
+<sup>4</sup> Au lieu du montant effectif des frais et primes se rapportant aux immeubles privés, le contribuable peut faire valoir une déduction forfaitaire.
+
+<sup>5</sup> Les dispositions d'exécution du Conseil fédéral, du Département fédéral des finances et de l'Administration fédérale des contributions sont applicables par analogie aux alinéas 2 à 4. La Direction en charge des finances[^3] compile ces dispositions et fixe, par voie d'ordonnance, les taux et les modalités de la déduction forfaitaire.
 
 ###### Art. 34 Déductions générales
 
@@ -495,7 +519,7 @@ Décrète:
 - a) 8500 francs pour chaque enfant mineur ou faisant un apprentissage ou des études, si l'enfant est à la charge exclusive du contribuable et que le revenu net n'excède pas la limite déterminante; la déduction est portée à 9500 francs dès et y compris le troisième enfant. La déduction est réduite de 100 francs pour chaque tranche de 1000 francs de revenu dépassant la limite déterminante; elle ne peut toutefois être inférieure à 7000 francs pour chaque enfant, montant porté à 8000 francs dès et y compris le troisième enfant. La limite de revenu déterminante est de 62'000 francs pour le premier enfant; elle est augmentée de 10'000 francs pour chaque enfant supplémentaire;
 - b) 8500 francs du revenu de l'orphelin de père et mère, s'il est mineur, aux études ou en apprentissage et que son revenu net n'excède pas 62'000 francs. La déduction est réduite de 100 francs pour chaque tranche de 1000 francs de revenu en plus. La déduction ne peut toutefois être inférieure à 7000 francs;
 - c) 1000 francs pour toute autre personne incapable de subvenir à ses besoins, dont le contribuable supporte la principale charge d'entretien;
-- d) un montant de 2000 francs du salaire du contribuable aux études ou en apprentissage jusqu'à l'âge de 25 ans révolus;
+- d) un montant de 3600 francs du salaire du contribuable aux études ou en apprentissage jusqu'à l'âge de 25 ans révolus;
 - e) un montant de 2500 francs pour tout contribuable en fauteuil roulant qui exerce une activité lucrative sans être au bénéfice d'une rente AVS/AI;
 - f) …
 - g) …
@@ -1178,7 +1202,7 @@ sont soumises à l'impôt à la source sur ces prestations.
   -  les versements aux fonds de réserve;
   -  la libération du capital propre au moyen de fonds appartenant à la personne morale, à condition qu'ils proviennent de réserves constituées par des bénéfices qui n'ont pas été imposés;
   -  les distributions ouvertes ou dissimulées de bénéfices et les avantages procurés à des tiers qui ne sont pas justifiés par l'usage commercial;
-- c) les produits qui n'ont pas été comptabilisés dans le compte de résultats, y compris les bénéfices en capital, les bénéfices de réévaluation et de liquidation, sous réserve de remploi. Le transfert à l'étranger du siège, de l'administration, d'une entreprise ou d'un établissement stable est assimilé à une liquidation.
+- c) les produits qui n'ont pas été comptabilisés dans le compte de résultats, y compris les bénéfices en capital, les bénéfices de réévaluation et de liquidation, sous réserve de remploi. ...
 
 <sup>2</sup> Les prestations que des entreprises d'économie mixte remplissant une tâche d'intérêt public fournissent, de manière prépondérante, à des entreprises qui leur sont proches sont évaluées au prix actuel du marché, à leur coût actuel de production majoré d'une marge appropriée ou à leur prix de vente final actuel diminué d'une marge de bénéfice; le résultat de chaque entreprise est ajusté en conséquence.
 
@@ -1193,6 +1217,19 @@ sont soumises à l'impôt à la source sur ces prestations.
 - e) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l'entreprise, frais de reconversion compris.
 
 <sup>2</sup> Les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers ne font pas partie des charges justifiées par l'usage commercial.
+
+###### Art. 101a Détermination du bénéfice net – Déduction supplémentaire des dépenses de recherche et de développement
+
+<sup>1</sup> Sur demande, les dépenses de recherche et de développement que le contribuable a engagées en Suisse, directement ou par l'intermédiaire de tiers, sont déductibles à hauteur d'un montant dépassant de 50 % au plus les dépenses de recherche et de développement justifiées par l'usage commercial.
+
+<sup>2</sup> Sont réputées recherche et développement la recherche scientifique et l'innovation fondée sur la science au sens de l'article 2 de la loi fédérale du 14 décembre 2012 sur l'encouragement de la recherche et de l'innovation.
+
+<sup>3</sup> Une déduction augmentée est admissible pour:
+
+- a) les dépenses de personnel directement imputables à la recherche et au développement, plus un supplément équivalant à 35 % de ces dépenses, mais jusqu'à concurrence des dépenses totales du contribuable;
+- b) 80 % des dépenses pour les travaux de recherche et de développement facturés par des tiers.
+
+<sup>4</sup> Si le mandant des travaux de recherche et de développement est habilité à effectuer la déduction, le mandataire n'a droit à aucune déduction à ce titre.
 
 ###### Art. 102 Détermination du bénéfice net – Eléments sans influence sur le résultat
 
@@ -1211,18 +1248,67 @@ sont soumises à l'impôt à la source sur ces prestations.
 - c) en cas d'échange de droits de participation ou de droits de sociétariat suite à une restructuration ou à une concentration équivalant économiquement à une fusion;
 - d) en cas de transfert à une société fille suisse d'exploitations ou de parties distinctes d'exploitation ainsi que d'éléments qui font partie des biens immobilisés de l'exploitation; on entend par société fille une société de capitaux ou une société coopérative dont la société de capitaux ou la société coopérative qui opère le transfert possède au moins 20 % du capital-actions ou du capital social.
 
-<sup>2</sup> Lorsqu'une société de capitaux ou une société coopérative qui n'est pas visée aux articles 127 et 128 transfère une participation à une société du même groupe sise à l'étranger, l'imposition de la différence entre la valeur déterminante pour l'impôt sur le bénéfice et la valeur de la participation est différée. Le report de l'imposition prend fin si la participation transférée est vendue à un tiers étranger au groupe ou si la société dont les droits de participation ont été transférés aliène une part importante de ses actifs et passifs ou encore si elle est liquidée.
+<sup>2</sup> Lorsqu'une société de capitaux ou une société coopérative transfère une participation à une société du même groupe sise à l'étranger, l'imposition de la différence entre la valeur déterminante pour l'impôt sur le bénéfice et la valeur vénale de la participation est différée. Le report de l'imposition prend fin si la participation transférée est vendue à un tiers étranger au groupe ou si la société dont les droits de participation ont été transférés aliène une part importante de ses actifs et passifs ou encore si elle est liquidée.
 
 <sup>3</sup> En cas de transfert à une société fille au sens de l'alinéa 1 let. d, les réserves latentes transférées sont imposées ultérieurement conformément à la procédure prévue aux articles 192 à 194, dans la mesure où, durant les cinq ans qui suivent la restructuration, les valeurs transférées ou les droits de participation ou les droits de sociétariat à la société fille sont aliénés; dans ce cas, la société fille peut faire valoir les réserves latentes correspondantes imposées comme bénéfice.
 
 <sup>4</sup> Des participations directes ou indirectes de 20 % au moins du capital-actions ou du capital social d'une autre société de capitaux ou d'une société coopérative, mais aussi des exploitations ou des parties distinctes d'exploitation ainsi que des éléments qui font partie des biens immobilisés de l'exploitation, peuvent être transférées, à leur dernière valeur déterminante pour l'impôt sur le bénéfice, entre des sociétés de capitaux ou des sociétés coopératives suisses, qui, à la lumière des circonstances et du cas d'espèce et grâce à la détention de la majorité des voix ou d'une autre manière, sont réunies sous la direction unique d'une société de capitaux ou d'une société coopérative. Sont réservés:
 
 - a) le transfert à une société fille au sens de l'article 103 al. 1 let. d;
-- b) le transfert d'éléments qui font partie des biens immobilisés de l'exploitation à une société qui est imposée selon les articles 127 et 128.
+- b) …
 
 <sup>5</sup> Si, dans les cinq ans qui suivent un transfert selon l'alinéa 4, les éléments de patrimoine transférés sont aliénés ou si la direction unique est abandonnée durant cette période, les réserves latentes transférées sont imposées ultérieurement conformément à la procédure prévue aux articles 192 à 194. La personne morale bénéficiaire peut dans ce cas faire valoir les réserves latentes correspondantes imposées comme bénéfice. Les sociétés de capitaux et les sociétés coopératives suisses réunies sous direction unique au moment de la violation du délai de blocage répondent solidairement du rappel d'impôt.
 
 <sup>6</sup> La société qui, ensuite de la reprise des actifs et passifs d'une société de capitaux ou d'une société coopérative, subit une perte comptable sur la participation qu'elle détient dans cette société ne peut déduire cette perte sur le plan fiscal; tout bénéfice comptable sur la participation est imposable.
+
+###### Art. 103a Détermination du bénéfice net – Brevets et droits comparables: définition
+
+<sup>1</sup> Sont réputés brevets:
+
+- a) les brevets au sens de la Convention du 5 octobre 1973 sur le brevet européen dans sa version révisée du 29 novembre 2000 désignant la Suisse;
+- b) les brevets au sens de la loi fédérale du 25 juin 1954 sur les brevets;
+- c) les brevets étrangers correspondant aux brevets visés aux lettres a et b.
+
+<sup>2</sup> Sont réputés droits comparables:
+
+- a) les certificats complémentaires de protection, au sens de la loi fédérale du 25 juin 1954 sur les brevets, et la prolongation de leur durée;
+- b) les topographies protégées en vertu de la loi fédérale du 9 octobre 1992 sur les topographies;
+- c) les variétés végétales protégées en vertu de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales;
+- d) les données protégées en vertu de la loi fédérale du 15 décembre 2000 sur les produits thérapeutiques;
+- e) les rapports protégés en vertu d'une disposition d'exécution de la loi fédérale du 29 avril 1998 sur l'agriculture;
+- f) les droits étrangers correspondant aux droits visés aux lettres a à e.
+
+###### Art. 103b Détermination du bénéfice net – Brevets et droits comparables: imposition
+
+<sup>1</sup> Si le contribuable en fait la demande, le bénéfice net provenant de brevets et de droits comparables est pris en compte dans le calcul du bénéfice net imposable en proportion des dépenses de recherche et de développement éligibles par rapport aux dépenses totales de recherche et de développement par brevet ou droit comparable (quotient Nexus) avec une réduction de 90 %.
+
+<sup>2</sup> Le bénéfice net provenant de brevets et de droits comparables qui sont inclus dans les produits est déterminé en soustrayant du bénéfice net de chacun de ces produits 6 % des coût attribués à ces produits ainsi que la rémunération de la marque.
+
+<sup>3</sup> Lorsque le bénéfice net provenant de brevets et de droits comparables est imposé pour la première fois de façon réduite, les dépenses de recherche et de développement qui ont déjà été prises en compte lors de périodes fiscales antérieures, ainsi qu'une éventuelle déduction au sens de l'article 101a, sont ajoutées au bénéfice net imposable. Une réserve latente imposée doit être constituée dans la mesure du montant ajouté.
+
+<sup>4</sup> Les dispositions d'exécution du Conseil fédéral relatives notamment au calcul du bénéfice net provenant de brevets et de droits comparables de façon réduite (notamment le quotient Nexus), à l'application de la réglementation aux produits qui ne présentent que de faibles différences entre eux et se fondent sur les mêmes brevets et droits comparables, aux obligations en matière de documentation, au début et à la fin de l'imposition réduite ainsi qu'au traitement des pertes provenant de brevets et de droits comparables sont applicables.
+
+###### Art. 103c Détermination du bénéfice net – Déclaration des réserves latentes au début de l'assujettissement
+
+<sup>1</sup> Si le contribuable déclare les réserves latentes au début de l'assujettissement, y compris la plus-value qu'il a créée lui-même, ces réserves ne sont pas soumises à l'impôt sur le bénéfice. Ne peuvent pas être déclarées les réserves latentes d'une société de capitaux ou d'une société coopérative provenant de la possession de 10 % au moins du capital-actions ou du capital social d'une autre société, ou d'une participation de 10 % au moins au bénéfice et aux réserves d'une autre société.
+
+<sup>2</sup> Sont considérés comme le début de l'assujettissement le transfert de valeurs patrimoniales, d'exploitations, de parties distinctes d'exploitation ou de fonctions de l'étranger à une entreprise ou un établissement stable situé en Suisse, la fin d'une exonération prévue à l'article 97 ainsi que le transfert en Suisse du siège ou du lieu de l'administration effective.
+
+<sup>3</sup> Les réserves latentes déclarées doivent être amorties annuellement au taux appliqué sur le plan fiscal à l'amortissement des valeurs patrimoniales concernées.
+
+<sup>4</sup> La plus-value créée par le contribuable lui-même qui est déclarée doit être amortie dans un délai de dix ans.
+
+###### Art. 103d Détermination du bénéfice net – Imposition des réserves latentes à la fin de l'assujettissement
+
+<sup>1</sup> Lorsque l'assujettissement à l'impôt prend fin, les réserves latentes qui n'ont pas été imposées et qui existent alors, y compris la plus-value créée par le contribuable lui-même, sont imposées.
+
+<sup>2</sup> Sont considérés comme la fin de l'assujettissement à l'impôt le transfert de valeurs patrimoniales, d'exploitations, de parties distinctes d'exploitation ou de fonctions de Suisse à une entreprise ou un établissement stable situé à l'étranger, le passage à une exonération prévue à l'article 97 et le transfert à l'étranger du siège ou de l'administration effective.
+
+###### Art. 103e Détermination du bénéfice net – Limitation de la réduction fiscale
+
+<sup>1</sup> La réduction fiscale totale fondée sur les articles 101a, 103a et 103b ne doit pas dépasser 20 % du bénéfice imposable avant compensation des pertes, à l'exclusion du rendement net des participations selon les articles 111 et 112 et avant déduction des réductions susdites.
+
+<sup>2</sup> Ni les réductions fondées sur les articles 101a et 103b ni la réduction fiscale totale ne doivent entraîner de reports de pertes.
 
 ###### Art. 104 Détermination du bénéfice net – Amortissements
 
@@ -1283,9 +1369,9 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 ###### Art. 110 Sociétés de capitaux et coopératives
 
-<sup>1</sup> L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est de 8,5 % du bénéfice net.
+<sup>1</sup> L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est de 4 % du bénéfice net.
 
-<sup>2</sup> Lorsque le bénéfice net total n'excède pas 50'000 francs, les premiers 25'000 francs sont taxés au taux de 4,2 % et les 25'000 francs suivants au taux de 12,8 %.
+<sup>2</sup> …
 
 ###### Art. 111 Réduction pour participations – Principe
 
@@ -1311,11 +1397,16 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>6</sup> Les transactions qui se traduisent au sein du groupe par une économie d'impôt injustifiée entraînent une rectification du bénéfice imposable ou une diminution de la réduction. L'économie d'impôt est injustifiée lorsque les bénéfices en capital et les pertes en capital ou les amortissements relatifs à des participations au sens des articles 104, 111 et 112 sont en relation de cause à effet.
 
+<sup>7</sup> En ce qui concerne les sociétés mères de banques d'importance systémique au sens de l'article 7 de la loi fédérale du 8 novembre 1934 sur les banques (LB), ne sont pas pris en compte pour le calcul du rendement net au sens de l'alinéa 1 les frais de financement relatifs aux emprunts suivants et la créance inscrite au bilan à la suite du transfert, au sein du groupe, des fonds provenant des emprunts suivants:
+
+- a) les emprunts à conversion obligatoire et les emprunts assortis d'un abandon de créances visés à l'article 11 al. 4 LB, et
+- b) les instruments de dette destinés à absorber les pertes en présence de mesures en cas d'insolvabilité au sens des articles 28 à 32 LB.
+
 ###### Art. 113 Associations, fondations et autres personnes morales
 
-<sup>1</sup> L'impôt sur le bénéfice des associations, fondations et autres personnes morales est de 8,5 % du bénéfice net.
+<sup>1</sup> L'impôt sur le bénéfice des associations, fondations et autres personnes morales est de 4 % du bénéfice net.
 
-<sup>2</sup> Lorsque le bénéfice net total n'excède pas 50'000 francs, les premiers 25'000 francs sont taxés au taux de 4,2 % et les 25'000 francs suivants au taux de 12,8 %.
+<sup>2</sup> …
 
 <sup>3</sup> Le bénéfice n'est pas imposé lorsqu'il n'atteint pas 5000 francs.
 
@@ -1323,7 +1414,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 ###### Art. 114 Placements collectifs de capitaux
 
-<sup>1</sup> L'impôt sur le bénéfice des placements collectifs qui possèdent des immeubles en propriété directe est de 8,5 % du bénéfice net.
+<sup>1</sup> L'impôt sur le bénéfice des placements collectifs qui possèdent des immeubles en propriété directe est de 4 % du bénéfice net.
 
 ## 4.3 Impôt sur le capital
 
@@ -1339,9 +1430,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>2</sup> Est imposable au moins le capital-actions ou le capital social libéré.
 
-###### Art. 117 Sociétés de capitaux et coopératives – Holdings, sociétés et fondations domiciliées
-
-<sup>1</sup> Le capital propre imposable des personnes morales définies aux articles 127 et 128 comprend le capital-actions ou le capital social libéré, les réserves ouvertes et la part des réserves latentes qui auraient été constituées au moyen de bénéfices imposés, si l'impôt sur le bénéfice était prélevé.
+###### Art. 117 …
 
 ###### Art. 118 Sociétés de capitaux et coopératives – Capital propre dissimulé
 
@@ -1365,13 +1454,19 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 ###### Art. 121 Sociétés de capitaux et coopératives
 
-<sup>1</sup> L'impôt sur le capital est calculé au taux invariable de 1,6 ‰.
+<sup>1</sup> L'impôt sur le capital est calculé au taux de 1 ‰.
+
+<sup>2</sup> Il est calculé au taux de 0,1 ‰ pour le capital propre afférent aux droits de participation visés aux articles 111 et 112 et aux droits visés à l'article 103a.
+
+<sup>3</sup> L'impôt sur le bénéfice dû par les sociétés de capitaux et les sociétés coopératives est imputé à l'impôt sur le capital, au maximum jusqu'à concurrence de ce dernier.
 
 ###### Art. 122 Associations, fondations et autres personnes morales
 
-<sup>1</sup> L'impôt sur le capital des associations, fondations et autres personnes morales est calculé au taux invariable de 2,55 ‰.
+<sup>1</sup> L'impôt sur le capital des associations, fondations et autres personnes morales est calculé au taux de 1 ‰.
 
 <sup>2</sup> Le capital propre n'est pas imposé lorsqu'il n'atteint pas 100'000 francs.
+
+<sup>3</sup> L'impôt sur le bénéfice dû par les associations, fondations et autres personnes morales est imputé à l'impôt sur le capital, au maximum jusqu'à concurrence de ce dernier.
 
 ## 4.4 Impôt minimal
 
@@ -1399,40 +1494,19 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 ###### Art. 126 Taux d'imposition
 
-<sup>1</sup> L'impôt minimal se calcule au taux de 0,5 ‰ sur les recettes brutes provenant du commerce en gros et des entreprises de fabrication et de 1,4 ‰ sur les autres recettes brutes.
+<sup>1</sup> L'impôt minimal se calcule au taux de 0,25 ‰ sur les recettes brutes provenant du commerce en gros et des entreprises de fabrication et de 0,7 ‰ sur les autres recettes brutes.
 
 <sup>2</sup> Pour le calcul de l'impôt minimal, les recettes brutes n'interviennent que pour le montant dépassant 500'000 francs par an.
 
-## 4.5 Impôts des holdings et des sociétés de domicile
+## 4.5 …
 
-###### Art. 127 Holdings
+###### Art. 127 …
 
-<sup>1</sup> Les sociétés de capitaux et les sociétés coopératives dont le but statutaire principal consiste à gérer durablement des participations et qui n'ont pas d'activité commerciale en Suisse ne paient pas d'impôt sur le bénéfice net, sous réserve de l'alinéa 3, lorsque ces participations ou leur rendement représentent au moins deux tiers du total des actifs ou des recettes.
+###### Art. 128 …
 
-<sup>2</sup> La distinction entre le rendement des participations et les autres recettes est effectuée conformément à l'article 112 relatif au rendement net des participations.
+###### Art. 129 …
 
-<sup>3</sup> Le rendement des immeubles suisses de ces sociétés est imposable au barème ordinaire, compte tenu des déductions correspondant à une charge hypothécaire usuelle.
-
-<sup>4</sup> La perception de l'impôt sur les bénéfices immobiliers est réservée.
-
-###### Art. 128 Sociétés et fondations domiciliées
-
-<sup>1</sup> Les sociétés de capitaux, les sociétés coopératives et les fondations qui ont en Suisse une activité administrative, mais pas d'activité commerciale, paient l'impôt sur le bénéfice comme il suit:
-
-- a) le rendement des participations au sens des articles 111 et 112 al. 1 ainsi que les bénéfices en capital et les bénéfices de réévaluation provenant de ces participations sont exonérés de l'impôt;
-- b) les autres recettes de source suisse sont imposées de façon ordinaire;
-- c) les autres recettes de source étrangère sont imposées de façon ordinaire en fonction de l'importance de l'activité administrative exercée en Suisse;
-- d) les charges justifiées par l'usage commercial, en relation économique avec des rendements et des recettes déterminés, doivent être déduites de ceux-ci en priorité. Les pertes subies sur des participations au sens de la lettre a ne peuvent être compensées qu'avec les rendements mentionnés à la lettre a.
-
-<sup>2</sup> Les sociétés de capitaux et les sociétés coopératives dont l'activité commerciale est essentiellement orientée vers l'étranger et qui n'exercent en Suisse qu'une activité subsidiaire paient l'impôt sur le bénéfice conformément à l'alinéa 1. Les autres recettes de source étrangère, mentionnées à l'alinéa 1 let. c, sont imposées selon l'importance de l'activité commerciale exercée en Suisse.
-
-###### Art. 129 Conventions de double imposition
-
-<sup>1</sup> Les recettes et rendements pour lesquels un dégrèvement des impôts à la source étrangers est demandé ne bénéficient pas des réductions de l'impôt sur le bénéfice prévues aux articles 127 et 128 lorsque la convention internationale prescrit que ces recettes et rendements doivent être imposés selon le régime ordinaire en Suisse.
-
-###### Art. 130 Barème
-
-<sup>1</sup> L'impôt sur le capital des personnes morales visées par les articles 127 et 128 est perçu au taux de 0,17 ‰, mais au minimum de 170 francs. Pour la part de capital qui dépasse 500 millions de francs, le taux est de 0,08 ‰.
+###### Art. 130 …
 
 ## 4.6 Imposition dans le temps
 
@@ -1468,7 +1542,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>1</sup> Le Conseil d'Etat exerce la haute surveillance en matière fiscale.
 
-<sup>2</sup> La Direction[^3] pourvoit à l'organisation de l'administration fiscale cantonale dans le cadre de la loi et donne les instructions nécessaires aux organes administratifs chargés d'appliquer la loi.
+<sup>2</sup> La Direction[^4] pourvoit à l'organisation de l'administration fiscale cantonale dans le cadre de la loi et donne les instructions nécessaires aux organes administratifs chargés d'appliquer la loi.
 
 ###### Art. 136 Autorité de taxation – Désignation
 
@@ -1716,7 +1790,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>1<sup>bis</sup></sup> Les contribuables qui déposent leur déclaration par voie électronique envoient les pièces demandées par le Service cantonal des contributions.
 
-<sup>2</sup> Les personnes physiques dont le revenu provient d'une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration les extraits de comptes signés (bilan, comptes de résultat) de la période fiscale ou, en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957 al. 2 du code des obligations, un relevé des recettes et des dépenses, de l'état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale.
+<sup>2</sup> Les personnes physiques dont le revenu provient d'une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration les extraits de comptes signés (bilan, comptes de résultat) de la période fiscale ou, en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957 al. 2 du code des obligations, un relevé des recettes et des dépenses, de l'état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale. Les personnes morales doivent en outre indiquer, à la fin de la période fiscale ou de l'assujettissement, le montant de leur capital propre. Ce capital propre comprend le capital-actions ou le capital social libéré, les réserves issues d'apports de capital au sens de l'article 21 al. 3 à 7, portées au bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés ainsi que la part des fonds étrangers qui est économiquement assimilable au capital propre.
 
 ###### Art. 159 Collaboration du contribuable – Collaboration ultérieure
 
@@ -2580,6 +2654,12 @@ est puni de l'amende.
 
 <sup>1</sup> Le nouveau droit s'applique au jugement des infractions commises au cours de périodes fiscales précédant l'entrée en vigueur de la modification du 9 septembre 2016 s'il est plus favorable que le droit en vigueur au cours de ces périodes fiscales.
 
+###### Art. 248e Disposition transitoire relative à la modification du 13 décembre 2018
+
+<sup>1</sup> Pour les personnes morales qui ont été imposées sur la base des articles 127 et 128 de l'ancien droit, les réserves latentes existant à la fin de cette imposition, y compris la plus-value créée par le contribuable lui-même, doivent, lors de leur réalisation, être imposées séparément dans les cinq ans qui suivent, dans la mesure où elles n'ont pas été imposables jusqu'alors. Elles sont imposées au taux de 4 %.
+
+<sup>2</sup> Le montant des réserves latentes que le contribuable fait valoir, y compris la plus-value créée par le contribuable lui-même, est fixé par une décision de l'autorité de taxation.
+
 ## 8.2 Dispositions finales
 
 ###### Art. 249 Abrogation
@@ -2683,6 +2763,7 @@ BL/AGS 2000 f 267 / d 259
 | 14.11.2002 | Art. 208 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 212 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 213 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 216 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 216 | modifié | 01.01.2003 | 2002_120 (f) |
 | 14.11.2002 | Art. 135 | modifié | 01.01.2003 | 2002_120 + 2003_156 |
 | 11.09.2003 | Art. 34 | modifié | 01.01.2004 | 2003_112 |
@@ -2692,6 +2773,7 @@ BL/AGS 2000 f 267 / d 259
 | 11.09.2003 | Art. 62a | introduit | 01.01.2004 | 2003_112 |
 | 11.09.2003 | Art. 68 | modifié | 01.01.2004 | 2003_112 |
 | 11.09.2003 | Art. 90 | modifié | 01.01.2004 | 2003_112 |
+| 05.11.2003 | Art. 135 | modifié | 01.01.2003 | 2003_156 |
 | 18.11.2004 | Art. 20 | modifié | 01.01.2005 | 2004_140 |
 | 18.11.2004 | Art. 34 | modifié | 01.01.2005 | 2004_140 |
 | 18.11.2004 | Art. 101 | modifié | 01.01.2005 | 2004_140 |
@@ -2710,6 +2792,7 @@ BL/AGS 2000 f 267 / d 259
 | 03.11.2006 | Art. 34 | modifié | 01.01.2007 | 2006_138 |
 | 03.11.2006 | Art. 34a | introduit | 01.01.2007 | 2006_138 |
 | 03.11.2006 | Art. 36 | modifié | 01.01.2007 | 2006_138 |
+| 03.11.2006 | Art. 97 | modifié | 01.01.2007 | 2006_138 |
 | 03.11.2006 | Art. 101 | modifié | 01.01.2007 | 2006_138 |
 | 03.11.2006 | Art. 150 | modifié | 01.01.2007 | 2006_138 |
 | 03.11.2006 | Art. 97 | modifié | 01.01.2007 | 2006_138 (f) |
@@ -2719,6 +2802,18 @@ BL/AGS 2000 f 267 / d 259
 | 14.11.2007 | Art. 181 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
 | 14.11.2007 | Art. 187 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
 | 14.11.2007 | Art. 214 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
+| 14.11.2007 | Art. 173 | modifié | 01.01.2008 | 2008_001 |
+| 14.11.2007 | Art. 176 | modifié | 01.01.2008 | 2008_001 |
+| 14.11.2007 | Art. 180 | modifié | 01.01.2008 | 2008_001 |
+| 14.11.2007 | Art. 181 | modifié | 01.01.2008 | 2008_001 |
+| 14.11.2007 | Art. 187 | modifié | 01.01.2008 | 2008_001 |
+| 14.11.2007 | Art. 214 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 173 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 176 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 180 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 181 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 187 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 214 | modifié | 01.01.2008 | 2008_001 |
 | 05.09.2008 | Art. 10 | modifié | 01.01.2009 | 2008_101 |
 | 05.09.2008 | Art. 16 | modifié | 01.01.2009 | 2008_101 |
 | 05.09.2008 | Art. 19 | modifié | 01.01.2009 | 2008_101 |
@@ -2789,10 +2884,12 @@ BL/AGS 2000 f 267 / d 259
 | 16.11.2010 | Art. 137 | modifié | 01.07.2010 | 2009_121 |
 | 08.09.2011 | Art. 217 | modifié | 01.01.2012 | 2011_107 |
 | 10.02.2012 | Art. 217 | modifié | 01.01.2013 | 2012_016 |
+| 15.06.2012 | Art. 66 | modifié | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 149 | modifié | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 198 | modifié | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 200 | modifié | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 66 | modifié | 01.01.2013 | 2012_052 (d) |
+| 06.07.2012 | Art. 198 | modifié | 01.01.2013 | 2012_052a |
 | 06.07.2012 | Art. 198 | modifié | 01.01.2013 | 2012_052a (f) |
 | 08.11.2012 | Art. 5 | modifié | 01.01.2013 | 2012_105 |
 | 08.11.2012 | Art. 18 | modifié | 01.01.2013 | 2012_105 |
@@ -2872,6 +2969,50 @@ BL/AGS 2000 f 267 / d 259
 | 07.11.2018 | Art. 143 al. 5 | introduit | 01.01.2019 | 2018_099 |
 | 07.11.2018 | Art. 143 al. 6 | introduit | 01.01.2019 | 2018_099 |
 | 07.11.2018 | Art. 143a | introduit | 01.01.2019 | 2018_099 |
+| 13.12.2018 | Art. 19b al. 1 | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 20a | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 al. 1<sup>bis</sup> | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 al. 3 | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 al. 4 | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 al. 5 | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 al. 6 | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 al. 7 | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21a al. 1, b) | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 32a | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 100 al. 1, c) | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 101a | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103 al. 2 | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103 al. 4, b) | abrogé | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103a | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103b | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103c | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103d | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103e | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 110 al. 1 | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 110 al. 2 | abrogé | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 113 al. 1 | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 113 al. 2 | abrogé | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 114 al. 1 | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 117 | abrogé | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 121 al. 1 | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 121 al. 2 | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 121 al. 3 | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 122 al. 1 | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 122 al. 3 | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 126 al. 1 | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Section 4.5 | abrogé | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 127 | abrogé | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 128 | abrogé | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 129 | abrogé | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 130 | abrogé | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 158 al. 2 | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 248e | introduit | 01.01.2020 | 2018_124 |
+| 21.11.2019 | Art. 33 al. 2 | modifié | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 33 al. 2a | introduit | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 33 al. 4 | modifié | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 33 al. 5 | introduit | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 36 al. 1, d) | modifié | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 112 al. 7 | introduit | 01.01.2020 | 2019_091 |
 
 # Tableau des modifications – Par article
 
@@ -2895,12 +3036,21 @@ BL/AGS 2000 f 267 / d 259
 | Art. 19 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 19a | introduit | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 19b | introduit | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 19b al. 1 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 20 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 20 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 20a | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 21 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 21 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 21 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 21 al. 1<sup>bis</sup> | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 21 al. 3 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 21 al. 4 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 21 al. 5 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 21 al. 6 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 21 al. 7 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 21a | introduit | 03.11.2006 | 01.01.2007 | 2006_138 |
+| Art. 21a al. 1, b) | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 24 | modifié | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 24 al. 1, e) | abrogé | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 25 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
@@ -2916,8 +3066,13 @@ BL/AGS 2000 f 267 / d 259
 | Art. 28 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 29 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 31 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 32a | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 33 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 33 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
+| Art. 33 al. 2 | modifié | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 33 al. 2a | introduit | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 33 al. 4 | modifié | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 33 al. 5 | introduit | 21.11.2019 | 01.01.2020 | 2019_091 |
 | Art. 34 | modifié | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 34 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 34 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 |
@@ -2935,6 +3090,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 36 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 36 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 36 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 36 al. 1, d) | modifié | 21.11.2019 | 01.01.2020 | 2019_091 |
 | Art. 37 | modifié | 12.06.2002 | 01.01.2003 | 2002_050 |
 | Art. 37 | modifié | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 37 | modifié | 21.06.2005 | 01.01.2006 | 2005_066 |
@@ -2960,6 +3116,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 62 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 62a | introduit | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 62a | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 66 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 66 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 (d) |
 | Art. 68 | modifié | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 71 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
@@ -2972,14 +3129,24 @@ BL/AGS 2000 f 267 / d 259
 | Art. 88 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
 | Art. 90 | modifié | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 90 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 97 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 97 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 (f) |
 | Art. 97 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 97 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 97 | modifié | 14.11.2013 | 01.01.2014 | 2013_111 |
+| Art. 100 al. 1, c) | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 101 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 101 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 101 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 101a | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 103 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
+| Art. 103 al. 2 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103 al. 4, b) | abrogé | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103a | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103b | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103c | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103d | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103e | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 104 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 104 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 106 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
@@ -2988,21 +3155,40 @@ BL/AGS 2000 f 267 / d 259
 | Art. 108a | introduit | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 110 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 110 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 110 al. 1 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 110 al. 2 | abrogé | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 111 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 112 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 112 al. 7 | introduit | 21.11.2019 | 01.01.2020 | 2019_091 |
 | Art. 113 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 113 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 113 al. 1 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 113 al. 2 | abrogé | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 114 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 114 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 114 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 114 al. 1 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 117 | abrogé | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 120a | introduit | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 121 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 121 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 121 al. 1 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 121 al. 2 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 121 al. 3 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 122 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 122 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 122 al. 1 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 122 al. 3 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 126 al. 1 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Section 4.5 | abrogé | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 127 | abrogé | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 128 | abrogé | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 129 | abrogé | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 130 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 130 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 130 | abrogé | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 135 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 + 2003_156 |
+| Art. 135 | modifié | 05.11.2003 | 01.01.2003 | 2003_156 |
 | Art. 137 | modifié | 16.11.2010 | 01.07.2010 | 2009_121 |
 | Art. 137 | modifié | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 139 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -3023,18 +3209,30 @@ BL/AGS 2000 f 267 / d 259
 | Art. 157 | modifié | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 158 | modifié | 19.11.2014 | 01.01.2015 | 2014_084 |
 | Art. 158 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 158 al. 2 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 159 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 162 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 162 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
 | Art. 173 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 173 | modifié | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 173 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 176 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 176 | modifié | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 176 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 180 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 180 | modifié | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 180 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 181 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 181 | modifié | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 181 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 187 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 187 | modifié | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 187 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 192 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 194 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 194a | introduit | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 198 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 198 | modifié | 06.07.2012 | 01.01.2013 | 2012_052a |
 | Art. 198 | modifié | 06.07.2012 | 01.01.2013 | 2012_052a (f) |
 | Art. 200 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 206 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -3050,6 +3248,9 @@ BL/AGS 2000 f 267 / d 259
 | Art. 213c | introduit | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 213d | introduit | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 214 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 214 | modifié | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 214 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 216 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 216 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
 | Art. 217 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 217 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
@@ -3077,7 +3278,9 @@ BL/AGS 2000 f 267 / d 259
 | Art. 248b | introduit | 08.10.2013 | 01.01.2014 | 2013_083 |
 | Art. 248c | introduit | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 248d | introduit | 09.09.2016 | 01.01.2017 | 2016_119 |
+| Art. 248e | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 
 [^1]: Note d'auteur: La formulation féminine ou masculine utilisée dans cette loi s'applique indifféremment aux personnes des deux sexes, à moins que la nature même des termes n'exclue cette possibilité.
 [^2]: Actuellement: Direction des finances.
 [^3]: Actuellement: Direction des finances.
+[^4]: Actuellement: Direction des finances.

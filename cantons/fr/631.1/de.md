@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6796/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die direkten Kantonssteuern
 
 (DStG)
 
-vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2019)
+vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -272,7 +272,7 @@ beschliesst:
 
 ###### Art. 19b Selbstständige Erwerbstätigkeit – Teilbesteuerung der Einkünfte aus Beteiligungen des Geschäftsvermögens
 
-<sup>1</sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen sowie Gewinne aus der Veräusserung solcher Beteiligungsrechte sind nach Abzug des zurechenbaren Aufwandes im Umfang von 50 % steuerbar, wenn diese Beteiligungsrechte mindestens 10 % des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.
+<sup>1</sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen sowie Gewinne aus der Veräusserung solcher Beteiligungsrechte sind nach Abzug des zurechenbaren Aufwandes im Umfang von 70 % steuerbar, wenn diese Beteiligungsrechte mindestens 10 % des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.
 
 <sup>2</sup> Die Teilbesteuerung auf Veräusserungsgewinnen wird nur gewährt, wenn die veräusserten Beteiligungsrechte mindestens ein Jahr im Eigentum der steuerpflichtigen Person oder des Personenunternehmens waren.
 
@@ -288,6 +288,10 @@ beschliesst:
 
 <sup>3</sup> Die Absätze 1 und 2 gelten sinngemäss für Unternehmen, die im Gesamthandverhältnis betrieben werden.
 
+###### Art. 20a Selbstständige Erwerbstätigkeit – Einkommen aus Patenten und vergleichbaren Rechten
+
+<sup>1</sup> Für das Einkommen aus Patenten und vergleichbaren Rechten bei selbstständiger Erwerbstätigkeit sind die Artikel 103a und 103b sinngemäss anwendbar.
+
 ###### Art. 21 Erträge aus beweglichem Vermögen – Grundsatz
 
 <sup>1</sup> Steuerbar sind die Erträge aus beweglichem Vermögen, insbesondere:
@@ -299,18 +303,30 @@ beschliesst:
 - e) Einkünfte aus Anteilen an kollektiven Kapitalanlagen, soweit die Gesamterträge die Erträge aus direktem Grundbesitz übersteigen;
 - f) Einkünfte aus immateriellen Gütern.
 
-<sup>1<sup>bis</sup></sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen (einschliesslich Gratisaktien, Gratisnennwerterhöhungen u. dgl.) sind im Umfang von 50 % steuerbar, wenn diese Beteiligungsrechte mindestens 10 % des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.
+<sup>1<sup>bis</sup></sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen (einschliesslich Gratisaktien, Gratisnennwerterhöhungen u. dgl.) sind im Umfang von 70 % steuerbar, wenn diese Beteiligungsrechte mindestens 10 % des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.
 
 <sup>2</sup> Der Erlös aus Bezugsrechten gilt nicht als Vermögensertrag, sofern sie zum Privatvermögen der steuerpflichtigen Person gehören.
 
-<sup>3</sup> Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen, die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital.
+<sup>3</sup> Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen (Reserven aus Kapitaleinlagen), die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital. Absatz 4 bleibt vorbehalten.
+
+<sup>4</sup> Schüttet eine Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, bei der Rückzahlung von Reserven aus Kapitaleinlagen nach Absatz 3 nicht mindestens im gleichen Umfang übrige Reserven aus, so ist die Rückzahlung im Umfang der halben Differenz zwischen der Rückzahlung und der Ausschüttung der übrigen Reserven steuerbar, höchstens aber im Umfang der in der Gesellschaft vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven.
+
+<sup>5</sup> Absatz 4 ist nicht anwendbar auf Reserven aus Kapitaleinlagen:
+
+- a) die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach Artikel 103 Abs. 1 Bst. c oder durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft nach Artikel 103 Abs. 1 Bst. d nach dem 24. Februar 2008 entstanden sind;
+- b) die im Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung nach Artikel 103 Abs. 1 Bst. b und Abs. 4 oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung nach dem 24. Februar 2008 bereits in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden waren;
+- c) im Falle der Liquidation der Kapitalgesellschaft oder Genossenschaft.
+
+<sup>6</sup> Die Absätze 4 und 5 gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die für die Ausgabe von Gratisaktien und für Gratisnennwerterhöhungen aus Reserven aus Kapitaleinlagen verwendet werden.
+
+<sup>7</sup> Entspricht bei der Rückgabe von Beteiligungsrechten an einer Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, die Rückzahlung der Reserven aus Kapitaleinlagen nicht mindestens der Hälfte des erhaltenen Liquidationsüberschusses um die halbe Differenz zwischen diesem Anteil und der Rückzahlung, höchstens aber im Umfang der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen.
 
 ###### Art. 21a Erträge aus beweglichem Vermögen – Besondere Fälle
 
 <sup>1</sup> Als Ertrag aus beweglichem Vermögen im Sinne von Artikel 21 Abs. 1 Bst. c gilt auch:
 
 - a) der Erlös aus dem Verkauf einer Beteiligung von mindestens 20 % am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer anderen natürlichen oder einer juristischen Person, soweit innert fünf Jahren nach dem Verkauf, unter Mitwirkung des Verkäufers, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich ausschüttungsfähig war; dies gilt sinngemäss auch, wenn innert fünf Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens 20 % verkauft werden; ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls im Verfahren nach den Artikeln 192 Abs. 1, 193 und 194 nachträglich besteuert;
-- b) der Erlös aus der Übertragung einer Beteiligung von mindestens 5 % am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50 % am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung den Nennwert der übertragenen Beteiligung übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
+- b) der Erlös aus der Übertragung einer Beteiligung am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50 % am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung die Summe aus dem Nennwert der übertragenen Beteiligung und den Reserven aus Kapitaleinlagen nach Artikel 21 Abs. 3 übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
 
 <sup>2</sup> Mitwirkung im Sinne von Absatz 1 Bst. a liegt vor, wenn der Verkäufer weiss oder wissen muss, dass der Gesellschaft zwecks Finanzierung des Kaufpreises Mittel entnommen und nicht wieder zugeführt werden.
 
@@ -432,15 +448,23 @@ beschliesst:
 
 <sup>3</sup> Bei Zuzug aus einem anderen Kanton gehören zu den abziehbaren Verlustüberschüssen auch solche, die vor dem Zuzug in den Kanton Freiburg realisiert worden sind.
 
+###### Art. 32a Selbstständige Erwerbstätigkeit – Abzug von Forschungs- und Entwicklungsaufwand
+
+<sup>1</sup> Für den Abzug von Forschungs- und Entwicklungsaufwand bei selbstständiger Erwerbstätigkeit ist Artikel 101a sinngemäss anwendbar.
+
 ###### Art. 33 Privatvermögen
 
 <sup>1</sup> Bei beweglichem Privatvermögen können die Kosten der Verwaltung durch Dritte und die weder rückforderbaren noch anrechenbaren ausländischen Quellensteuern abgezogen werden.
 
-<sup>2</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Ferner können Investitionen, die dem Energiesparen und dem Umweltschutz dienen, in Abzug gebracht werden, soweit sie bei der direkten Bundessteuer abziehbar sind.
+<sup>2</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Ferner können die dem Energiesparen und dem Umweltschutz dienenden Investitionen in Abzug gebracht werden, die bei der direkten Bundessteuer abziehbar sind. Den Unterhaltskosten gleichgestellt sind auch die Rückbaukosten im Hinblick auf den Ersatzneubau.
+
+<sup>2a</sup> Investitionen nach Absatz 2, 2. Satz, und Rückbaukosten im Hinblick auf einen Ersatzneubau sind in den zwei nachfolgenden Steuerperioden abziehbar, soweit sie in der laufenden Steuerperiode, in welcher die Aufwendungen angefallen sind, steuerlich nicht vollständig berücksichtigt werden können.
 
 <sup>3</sup> Abziehbar sind ferner die nicht durch Subventionen gedeckten Kosten für Restaurationsarbeiten an unbeweglichen Kulturgütern, die die steuerpflichtige Person auf Grund gesetzlicher Vorschriften im Einvernehmen mit den Behörden oder auf deren Anordnung hin vorgenommen hat.
 
-<sup>4</sup> Die steuerpflichtige Person kann für Grundstücke des Privatvermögens anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen; dessen Sätze und Bedingungen werden von der Direktion bestimmt.
+<sup>4</sup> Die steuerpflichtige Person kann für Grundstücke des Privatvermögens anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen.
+
+<sup>5</sup> Die Ausführungsbestimmungen des Bundes, des Eidgenössischen Finanzdepartements und der Eidgenössischen Steuerverwaltung finden auf die Absätze 2–4 sinngemäss Anwendung. Die für die Finanzen zuständige Direktion[^3] trägt diese Bestimmungen zusammen und legt die Sätze und die Bedingungen für den Pauschalabzug auf dem Verordnungsweg fest.
 
 ###### Art. 34 Allgemeine Abzüge
 
@@ -495,7 +519,7 @@ beschliesst:
 - a) 8500 Franken für jedes Kind, das minderjährig ist oder sich in der Lehre oder im Studium befindet, wenn das Kind ausschliesslich von der steuerpflichtigen Person unterhalten wird und deren Reineinkommen den anrechenbaren Grenzbetrag nicht übersteigt. Dieser Abzug beträgt für das dritte und jedes weitere Kind 9500 Franken. Der Abzug wird für jedes zusätzliche Einkommen von 1000 Franken, das den anrechenbaren Grenzbetrag übersteigt, um 100 Franken gekürzt. Er beträgt jedoch für das erste und zweite Kind mindestens 7000 Franken und 8000 Franken für das dritte und jedes weitere Kind. Die anrechenbare Einkommensgrenze beträgt 62'000 Franken für das erste Kind; sie erhöht sich für jedes zusätzliche Kind um 10'000 Franken;
 - b) 8500 Franken vom Einkommen der Vollwaise, die minderjährig ist oder sich in Lehre oder Studium befindet und deren Reineinkommen 62'000 Franken nicht übersteigt. Der Abzug wird für jedes zusätzliche Einkommen von 1000 Franken um 100 Franken gekürzt. Der Abzug beträgt jedoch mindestens 7000 Franken;
 - c) 1000 Franken für jede andere erwerbsunfähige Person, für deren Unterhalt die steuerpflichtige Person hauptsächlich aufkommt;
-- d) 2000 Franken vom Lohn der steuerpflichtigen Person, die sich in der Lehre oder im Studium befindet, bis zu deren erfülltem 25. Altersjahr;
+- d) 3600 Franken vom Lohn der steuerpflichtigen Person, die sich in der Lehre oder im Studium befindet, bis zu deren erfülltem 25. Altersjahr;
 - e) 2500 Franken für jede erwerbstätige steuerpflichtige Person im Rollstuhl, die keine AHV/IV-Rente bezieht;
 - f) …
 - g) …
@@ -1178,7 +1202,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
   -  Einlagen in die Reserven;
   -  Einzahlungen auf das Eigenkapital aus Mitteln der juristischen Person, soweit sie nicht aus als Gewinn versteuerten Reserven erfolgen;
   -  offene und verdeckte Gewinnausschüttungen und geschäftsmässig nicht begründete Zuwendungen an Dritte;
-- c) den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Aufwertungs- und Liquidationsgewinne, vorbehältlich Ersatzbeschaffungen. Der Liquidation ist die Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland gleichgestellt.
+- c) den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Aufwertungs- und Liquidationsgewinne, vorbehältlich Ersatzbeschaffungen. ...
 
 <sup>2</sup> Leistungen, welche gemischtwirtschaftliche, im öffentlichen Interesse tätige Unternehmen überwiegend an nahestehende Personen erbringen, sind zum jeweiligen Marktpreis, zu den jeweiligen Gestehungskosten zuzüglich eines angemessenen Aufschlages oder zum jeweiligen Endverkaufspreis abzüglich einer angemessenen Gewinnmarge zu bewerten; das Ergebnis eines jeden Unternehmens ist entsprechend zu berichtigen.
 
@@ -1193,6 +1217,19 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 - e) die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
 
 <sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
+
+###### Art. 101a Berechnung des Reingewinns – Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
+
+<sup>1</sup> Forschungs- und Entwicklungsaufwand, welcher der steuerpflichtigen Person direkt oder durch Dritte im Inland indirekt entstanden ist, kann auf Antrag um höchstens 50 % über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand hinaus zum Abzug gebracht werden.
+
+<sup>2</sup> Als Forschung und Entwicklung gelten die wissenschaftliche Forschung und die wissenschaftsbasierte Innovation nach Artikel 2 des Bundesgesetzes vom 14. Dezember 2012 über die Förderung der Forschung und Innovation.
+
+<sup>3</sup> Ein erhöhter Abzug ist zulässig auf:
+
+- a) dem direkt zurechenbaren Personalaufwand für Forschung und Entwicklung, zuzüglich eines Zuschlags von 35 % dieses Personalaufwands, höchstens aber bis zum gesamten Aufwand der steuerpflichtigen Person;
+- b) 80 % des Aufwands für durch Dritte in Rechnung gestellte Forschung und Entwicklung.
+
+<sup>4</sup> Ist der Auftraggeber der Forschung und Entwicklung abzugsberechtigt, so steht dem Auftragnehmer dafür kein Abzug zu.
 
 ###### Art. 102 Berechnung des Reingewinns – Erfolgsneutrale Vorgänge
 
@@ -1211,18 +1248,67 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 - c) beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
 - d) bei der Übertragung von Betrieben oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens 20 Prozent am Grund- oder Stammkapital beteiligt ist.
 
-<sup>2</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft, die nicht unter die Artikel 127 und 128 fällt, eine Beteiligung auf eine ausländische Konzerngesellschaft, so wird für die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung die Besteuerung aufgeschoben. Der Steueraufschub entfällt, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird.
+<sup>2</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung auf eine ausländische Konzerngesellschaft, so wird für die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung die Besteuerung aufgeschoben. Der Steueraufschub entfällt, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird.
 
 <sup>3</sup> Bei einer Übertragung auf eine Tochtergesellschaft nach Absatz 1 Bst. d werden die übertragenen stillen Reserven im Verfahren nach den Artikeln 192–194 nachträglich besteuert, soweit während der auf die Umstrukturierung folgenden fünf Jahre die übertragenen Vermögenswerte oder Beteiligungs- oder Mitgliedschaftsrechte an der Tochtergesellschaft veräussert werden; die Tochtergesellschaft kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen.
 
 <sup>4</sup> Zwischen inländischen Kapitalgesellschaften und Genossenschaften, welche nach dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit oder auf andere Weise unter einheitlicher Leitung einer Kapitalgesellschaft oder Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene Beteiligungen von mindestens 20 Prozent am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgeblichen Werten übertragen werden. Vorbehalten bleiben:
 
 - a) die Übertragung auf eine Tochtergesellschaft nach Absatz 1 Bst. d;
-- b) die Übertragung von Gegenständen des betrieblichen Anlagevermögens auf eine Gesellschaft, die nach den Artikeln 127 und 128 besteuert wird.
+- b) …
 
 <sup>5</sup> Werden im Fall einer Übertragung nach Absatz 4 während der folgenden fünf Jahre die übertragenen Vermögenswerte veräussert oder wird während dieser Zeit die einheitliche Leitung aufgegeben, so werden die übertragenen stillen Reserven im Verfahren nach den Artikeln 192–194 nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
 
 <sup>6</sup> Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird besteuert.
+
+###### Art. 103a Berechnung des Reingewinns – Patente und vergleichbare Rechte: Begriffe
+
+<sup>1</sup> Als Patente gelten:
+
+- a) Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000 mit Benennung Schweiz;
+- b) Patente nach dem Patentgesetz des Bundes vom 25. Juni 1954;
+- c) ausländische Patente, die den Patenten nach den Buchstaben a oder b entsprechen.
+
+<sup>2</sup> Als vergleichbare Rechte gelten:
+
+- a) ergänzende Schutzzertifikate nach dem Patentgesetz des Bundes vom 25. Juni 1954 und deren Verlängerung;
+- b) Topographien, die nach dem Topographiengesetz des Bundes vom 9. Oktober 1992 geschützt sind;
+- c) Pflanzensorten, die nach dem Sortenschutzgesetz des Bundes vom 20. März 1975 geschützt sind;
+- d) Unterlagen, die nach dem Heilmittelgesetz des Bundes vom 15. Dezember 2000 geschützt sind;
+- e) Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz des Bundes vom 29. April 1998 ein Berichtschutz besteht;
+- f) ausländische Rechte, die den Rechten nach den Buchstaben a–e entsprechen.
+
+###### Art. 103b Berechnung des Reingewinns – Patente und vergleichbare Rechte: Besteuerung
+
+<sup>1</sup> Der Reingewinn aus Patenten und vergleichbaren Rechten wird auf Antrag der steuerpflichtigen Person im Verhältnis des qualifizierenden Forschungs- und Entwicklungsaufwands zum gesamten Forschungs- und Entwicklungsaufwand pro Patent oder vergleichbares Recht (Nexusquotient) mit einer Ermässigung von 90 % in die Berechnung des steuerbaren Reingewinns einbezogen.
+
+<sup>2</sup> Der Reingewinn aus Patenten und vergleichbaren Rechten, die in Produkten enthalten sind, ermittelt sich, indem der Reingewinn aus diesen Produkten jeweils um 6 % der diesen Produkten zugewiesenen Kosten sowie um das Markenentgelt vermindert wird.
+
+<sup>3</sup> Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals ermässigt besteuert, so werden der in vergangenen Steuerperioden bereits berücksichtigte Forschungs- und Entwicklungsaufwand sowie ein allfälliger Abzug nach Artikel 101a zum steuerbaren Reingewinn hinzugerechnet. Im Umfang des hinzugerechneten Betrags ist eine versteuerte stille Reserve zu bilden.
+
+<sup>4</sup> Die Ausführungsbestimmungen des Bundesrats insbesondere zur Berechnung des ermässigt steuerbaren Reingewinns aus Patenten und vergleichbaren Rechten, namentlich zum Nexusquotienten, zur Anwendung der Regelung auf Produkte, die nur geringe Abweichungen voneinander aufweisen und denen dieselben Patente und vergleichbaren Rechte zugrunde liegen, zu den Dokumentationspflichten, zum Beginn und Ende der ermässigten Besteuerung und zur Behandlung der Verluste aus Patenten sind anwendbar.
+
+###### Art. 103c Berechnung des Reingewinns – Aufdeckung stiller Reserven bei Beginn der Steuerpflicht
+
+<sup>1</sup> Deckt die steuerpflichtige Person bei Beginn der Steuerpflicht stille Reserven einschliesslich des selbst geschaffenen Mehrwerts auf, so unterliegen diese nicht der Gewinnsteuer. Nicht aufgedeckt werden dürfen stille Reserven einer Kapitalgesellschaft oder Genossenschaft aus Beteiligungen von mindestens 10 % am Grund- oder Stammkapital oder am Gewinn und an den Reserven einer anderen Gesellschaft.
+
+<sup>2</sup> Als Beginn der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrieben, Teilbetrieben oder Funktionen aus dem Ausland in einen inländischen Geschäftsbetrieb oder in eine inländische Betriebsstätte, das Ende einer Steuerbefreiung nach Artikel 97 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung in die Schweiz.
+
+<sup>3</sup> Die aufgedeckten stillen Reserven sind jährlich zum Satz abzuschreiben, der für Abschreibungen auf den betreffenden Vermögenswerten steuerlich angewendet wird.
+
+<sup>4</sup> Der aufgedeckte selbst geschaffene Mehrwert ist innert zehn Jahren abzuschreiben.
+
+###### Art. 103d Berechnung des Reingewinns – Besteuerung stiller Reserven am Ende der Steuerpflicht
+
+<sup>1</sup> Endet die Steuerpflicht, so werden die in diesem Zeitpunkt vorhandenen, nicht versteuerten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts besteuert.
+
+<sup>2</sup> Als Ende der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrieben, Teilbetrieben oder Funktionen aus dem Inland in einen ausländischen Geschäftsbetrieb oder in eine ausländische Betriebsstätte, der Übergang zu einer Steuerbefreiung nach Artikel 97 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung ins Ausland.
+
+###### Art. 103e Berechnung des Reingewinns – Entlastungsbegrenzung
+
+<sup>1</sup> Die gesamte steuerliche Ermässigung nach den Artikeln 101a, 103a und 103b darf nicht höher sein als 20 % des steuerbaren Gewinns vor Verlustverrechnung, wobei der Nettobeteiligungsertrag nach den Artikeln 111 und 112 ausgeklammert wird, und vor Abzug der vorgenommenen Ermässigungen.
+
+<sup>2</sup> Es dürfen weder aus den Ermässigungen nach den Artikeln 101a und 103b noch aus der gesamten steuerlichen Ermässigung Verlustvorträge resultieren.
 
 ###### Art. 104 Berechnung des Reingewinns – Abschreibungen
 
@@ -1283,9 +1369,9 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 110 Kapitalgesellschaften und Genossenschaften
 
-<sup>1</sup> Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 8,5 % des Reingewinns.
+<sup>1</sup> Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 4 % des Reingewinns.
 
-<sup>2</sup> Übersteigt der gesamte Reingewinn 50'000 Franken nicht, so werden die ersten 25'000 Franken zum Satz von 4,2 % und die nächsten 25'000 Franken zum Satz von 12,8 % veranlagt.
+<sup>2</sup> …
 
 ###### Art. 111 Ermässigung für Beteiligungen – Grundsatz
 
@@ -1311,11 +1397,16 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>6</sup> Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Reingewinns oder zu einer Kürzung der Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen im Sinne der Artikel 104, 111 und 112 in kausalem Zusammenhang stehen.
 
+<sup>7</sup> Bei Konzernobergesellschaften von systemrelevanten Banken nach Artikel 7 Abs. 1 des eidgenössischen Bankengesetzes vom 8. November 1934 (BankG) werden für die Berechnung des Nettoertrags nach Absatz 1 der Finanzierungsaufwand und die Forderung in der Bilanz aus konzernintern weitergegebenen Mitteln folgender Anleihen nicht berücksichtigt:
+
+- a) Pflichtwandelanleihen und Anleihen mit Forderungsverzicht nach Artikel 11 Abs. 4 BankG, und
+- b) Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen im Sinne der Artikel 28–32 BankG.
+
 ###### Art. 113 Vereine, Stiftungen und übrige juristische Personen
 
-<sup>1</sup> Die Gewinnsteuer der Vereine, Stiftungen und übrigen juristischen Personen beträgt 8,5 % des Reingewinns.
+<sup>1</sup> Die Gewinnsteuer der Vereine, Stiftungen und übrigen juristischen Personen beträgt 4 % des Reingewinns.
 
-<sup>2</sup> Übersteigt der gesamte Reingewinn 50'000 Franken nicht, so werden die ersten 25'000 Franken zum Satz von 4,2 % und die nächsten 25'000 Franken zum Satz von 12,8 % veranlagt.
+<sup>2</sup> …
 
 <sup>3</sup> Gewinne unter 5000 Franken werden nicht besteuert.
 
@@ -1323,7 +1414,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 114 Kollektive Kapitalanlagen
 
-<sup>1</sup> Die Gewinnsteuer der kollektiven Kapitalanlagen mit direktem Grundbesitz beträgt 8,5% des Reingewinns.
+<sup>1</sup> Die Gewinnsteuer der kollektiven Kapitalanlagen mit direktem Grundbesitz beträgt 4 % des Reingewinns.
 
 ## 4.3 Kapitalsteuer
 
@@ -1339,9 +1430,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>2</sup> Steuerbar ist mindestens das einbezahlte Grund- oder Stammkapital.
 
-###### Art. 117 Kapitalgesellschaften und Genossenschaften – Holdinggesellschaften, Domizilgesellschaften und Stiftungen
-
-<sup>1</sup> Das steuerbare Eigenkapital der juristischen Personen nach den Artikeln 127 und 128 besteht aus dem einbezahlten Grund- oder Stammkapital, den offenen Reserven und jenem Teil der stillen Reserven, der im Falle der Gewinnbesteuerung aus versteuertem Gewinn gebildet worden wäre.
+###### Art. 117 …
 
 ###### Art. 118 Kapitalgesellschaften und Genossenschaften – Verdecktes Eigenkapital
 
@@ -1365,13 +1454,19 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 121 Kapitalgesellschaften und Genossenschaften
 
-<sup>1</sup> Die Kapitalsteuer wird zum unveränderlichen Satz von 1,6 ‰ berechnet.
+<sup>1</sup> Die Kapitalsteuer wird zum Satz von 1 ‰ berechnet.
+
+<sup>2</sup> Für Eigenkapital, das auf Beteiligungsrechte nach Artikel 111 und 112 und auf Rechte nach Artikel 103a entfällt, wird sie zum Satz von 0,1 ‰ berechnet.
+
+<sup>3</sup> Die von den Kapitalgesellschaften und Genossenschaften geschuldete Gewinnsteuer wird an die Kapitalsteuer angerechnet, maximal bis zur Höhe des Kapitalsteuerbetrags.
 
 ###### Art. 122 Vereine, Stiftungen und übrige juristische Personen
 
-<sup>1</sup> Die Kapitalsteuer der Vereine, Stiftungen und übrigen juristischen Personen wird zum unveränderlichen Satz von 2,55 ‰ berechnet.
+<sup>1</sup> Die Kapitalsteuer der Vereine, Stiftungen und übrigen juristischen Personen wird zum unveränderlichen Satz von 1 ‰ berechnet.
 
 <sup>2</sup> Eigenkapital unter 100'000 Franken wird nicht besteuert.
+
+<sup>3</sup> Die von den Vereinen, Stiftungen und übrigen juristischen Personen geschuldete Gewinnsteuer wird an die Kapitalsteuer angerechnet, maximal bis zur Höhe des Kapitalsteuerbetrags.
 
 ## 4.4 Minimalsteuer
 
@@ -1399,40 +1494,19 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 126 Steuersatz
 
-<sup>1</sup> Die Minimalsteuer beträgt 0,5 ‰ für die steuerbaren Bruttoeinnahmen aus Engroshandel und für jene von Fabrikationsunternehmungen und 1,4 ‰ für alle übrigen Bruttoeinnahmen.
+<sup>1</sup> Die Minimalsteuer beträgt 0,25 ‰ für die steuerbaren Bruttoeinnahmen aus Engroshandel und für jene von Fabrikationsunternehmungen und 0,7 ‰ für alle übrigen Bruttoeinnahmen.
 
 <sup>2</sup> Für die Berechnung der Minimalsteuer werden die Bruttoeinnahmen nur für den 500'000 Franken übersteigenden Betrag berücksichtigt.
 
-## 4.5 Steuern der Holding- und Domizilgesellschaften
+## 4.5 …
 
-###### Art. 127 Holdinggesellschaften
+###### Art. 127 …
 
-<sup>1</sup> Kapitalgesellschaften und Genossenschaften, deren statutarischer Zweck zur Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und die in der Schweiz keine Geschäftstätigkeit ausüben, entrichten, unter Vorbehalt von Absatz 3, auf dem Reingewinn keine Steuer, sofern die Beteiligungen oder die Erträge aus den Beteiligungen längerfristig mindestens zwei Drittel der gesamten Aktiven oder Erträge ausmachen.
+###### Art. 128 …
 
-<sup>2</sup> Die Unterscheidung zwischen den Erträgen aus Beteiligungen und den übrigen Einkünften erfolgt im Sinne von Artikel 112 über den Nettoertrag aus Beteiligungen.
+###### Art. 129 …
 
-<sup>3</sup> Erträge aus schweizerischem Grundeigentum solcher Gesellschaften und Genossenschaften werden zum ordentlichen Tarif besteuert. Dabei werden die einer üblichen hypothekarischen Belastung entsprechenden Abzüge gewährt.
-
-<sup>4</sup> Vorbehalten bleibt die Erhebung der Steuer auf den Liegenschaftsgewinnen.
-
-###### Art. 128 Domizilgesellschaften und Stiftungen
-
-<sup>1</sup> Kapitalgesellschaften, Genossenschaften und Stiftungen, die in der Schweiz eine Verwaltungstätigkeit, aber keine Geschäftstätigkeit ausüben, entrichten die Gewinnsteuer wie folgt:
-
-- a) Erträge aus Beteiligungen nach den Artikeln 111 und 112 Abs. 1 sowie Kapital- und Aufwertungsgewinne auf solchen Beteiligungen sind steuerfrei.
-- b) Die übrigen Einkünfte aus der Schweiz werden zum ordentlichen Tarif besteuert.
-- c) Die übrigen Einkünfte aus dem Ausland werden nach der Bedeutung der Verwaltungstätigkeit in der Schweiz zum ordentlichen Tarif besteuert.
-- d) Der geschäftsmässig begründete Aufwand, der mit bestimmten Erträgen und Einkünften in wirtschaftlichem Zusammenhang steht, wird vorher abgezogen. Verluste auf Beteiligungen im Sinne von Buchstabe a können nur mit Erträgen gemäss Buchstabe a verrechnet werden.
-
-<sup>2</sup> Kapitalgesellschaften und Genossenschaften, deren Geschäftstätigkeit überwiegend auslandbezogen ist und die in der Schweiz nur eine untergeordnete Geschäftstätigkeit ausüben, entrichten die Gewinnsteuer gemäss Absatz 1. Die übrigen Einkünfte aus dem Ausland gemäss Absatz 1 Bst. c werden nach Massgabe des Umfangs der Geschäftstätigkeit in der Schweiz besteuert.
-
-###### Art. 129 Doppelbesteuerungsabkommen
-
-<sup>1</sup> Von der Ermässigung der Gewinnsteuer nach den Artikeln 127 und 128 sind Einkünfte und Erträge ausgeschlossen, wenn hierfür eine Entlastung von ausländischen Quellensteuern beansprucht wird und der Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt.
-
-###### Art. 130 Tarif
-
-<sup>1</sup> Die Kapitalsteuer der juristischen Personen im Sinne der Artikel 127 und 128 wird zum Satz von 0,17 ‰ erhoben, beträgt jedoch mindestens 170 Franken. Für den Teil des Kapitals, der 500 Millionen Franken übersteigt, liegt der Satz bei 0,08 ‰.
+###### Art. 130 …
 
 ## 4.6 Zeitliche Bemessung
 
@@ -1468,7 +1542,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>1</sup> Der Staatsrat übt die Oberaufsicht über das Steuerwesen aus.
 
-<sup>2</sup> Die Direktion[^3] sorgt im Rahmen des Gesetzes für die Organisation der Steuerverwaltung des Kantons und erteilt den mit der Anwendung des Gesetzes beauftragten Verwaltungsbehörden die notwendigen Weisungen.
+<sup>2</sup> Die Direktion[^4] sorgt im Rahmen des Gesetzes für die Organisation der Steuerverwaltung des Kantons und erteilt den mit der Anwendung des Gesetzes beauftragten Verwaltungsbehörden die notwendigen Weisungen.
 
 ###### Art. 136 Veranlagungsbehörde – Bezeichnung
 
@@ -1716,7 +1790,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>1<sup>bis</sup></sup> Die steuerpflichtigen Personen, die ihre Steuererklärung elektronisch einreichen, übermitteln die von der Kantonalen Steuerverwaltung vorgeschriebenen Beilagen ebenfalls elektronisch.
 
-<sup>2</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder, bei vereinfachter Buchführung nach Artikel 957 Abs. 2 OR, Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode beilegen.
+<sup>2</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder, bei vereinfachter Buchführung nach Artikel 957 Abs. 2 OR, Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode beilegen. Zudem haben die juristischen Personen das dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Reserven aus Kapitaleinlage im Sinne von Artikel 21 Abs. 3–7, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.
 
 ###### Art. 159 Pflichten der steuerpflichtigen Person – Weitere Mitwirkungspflichten
 
@@ -2582,6 +2656,12 @@ wird mit Busse bestraft.
 
 <sup>1</sup> Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten der Änderung vom 9. September 2016 begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
 
+###### Art. 248e Übergangsbestimmung zur Änderung vom 13. Dezember 2018
+
+<sup>1</sup> Wurden juristische Personen nach Artikel 127 und 128 bisherigen Rechts besteuert, so werden die bei Ende dieser Besteuerung bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, soweit diese bisher nicht steuerbar gewesen wären, im Falle ihrer Realisation innert den nächsten fünf Jahren gesondert besteuert. Der Steuersatz beträgt 4 %.
+
+<sup>2</sup> Die Höhe der von der juristischen Person geltend gemachten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts wird von der Veranlagungsbehörde mittels Verfügung festgesetzt.
+
 ## 8.2 Schlussbestimmungen
 
 ###### Art. 249 Aufhebung bisherigen Rechts
@@ -2685,6 +2765,7 @@ BL/AGS 2000 f 267 / d 259
 | 14.11.2002 | Art. 208 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 212 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 213 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 216 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 216 | geändert | 01.01.2003 | 2002_120 (f) |
 | 14.11.2002 | Art. 135 | geändert | 01.01.2003 | 2002_120 + 2003_156 |
 | 11.09.2003 | Art. 34 | geändert | 01.01.2004 | 2003_112 |
@@ -2694,6 +2775,7 @@ BL/AGS 2000 f 267 / d 259
 | 11.09.2003 | Art. 62a | eingefügt | 01.01.2004 | 2003_112 |
 | 11.09.2003 | Art. 68 | geändert | 01.01.2004 | 2003_112 |
 | 11.09.2003 | Art. 90 | geändert | 01.01.2004 | 2003_112 |
+| 05.11.2003 | Art. 135 | geändert | 01.01.2003 | 2003_156 |
 | 18.11.2004 | Art. 20 | geändert | 01.01.2005 | 2004_140 |
 | 18.11.2004 | Art. 34 | geändert | 01.01.2005 | 2004_140 |
 | 18.11.2004 | Art. 101 | geändert | 01.01.2005 | 2004_140 |
@@ -2712,6 +2794,7 @@ BL/AGS 2000 f 267 / d 259
 | 03.11.2006 | Art. 34 | geändert | 01.01.2007 | 2006_138 |
 | 03.11.2006 | Art. 34a | eingefügt | 01.01.2007 | 2006_138 |
 | 03.11.2006 | Art. 36 | geändert | 01.01.2007 | 2006_138 |
+| 03.11.2006 | Art. 97 | geändert | 01.01.2007 | 2006_138 |
 | 03.11.2006 | Art. 101 | geändert | 01.01.2007 | 2006_138 |
 | 03.11.2006 | Art. 150 | geändert | 01.01.2007 | 2006_138 |
 | 03.11.2006 | Art. 97 | geändert | 01.01.2007 | 2006_138 (f) |
@@ -2721,6 +2804,18 @@ BL/AGS 2000 f 267 / d 259
 | 14.11.2007 | Art. 181 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
 | 14.11.2007 | Art. 187 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
 | 14.11.2007 | Art. 214 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
+| 14.11.2007 | Art. 173 | geändert | 01.01.2008 | 2008_001 |
+| 14.11.2007 | Art. 176 | geändert | 01.01.2008 | 2008_001 |
+| 14.11.2007 | Art. 180 | geändert | 01.01.2008 | 2008_001 |
+| 14.11.2007 | Art. 181 | geändert | 01.01.2008 | 2008_001 |
+| 14.11.2007 | Art. 187 | geändert | 01.01.2008 | 2008_001 |
+| 14.11.2007 | Art. 214 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 173 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 176 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 180 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 181 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 187 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 214 | geändert | 01.01.2008 | 2008_001 |
 | 05.09.2008 | Art. 10 | geändert | 01.01.2009 | 2008_101 |
 | 05.09.2008 | Art. 16 | geändert | 01.01.2009 | 2008_101 |
 | 05.09.2008 | Art. 19 | geändert | 01.01.2009 | 2008_101 |
@@ -2791,10 +2886,12 @@ BL/AGS 2000 f 267 / d 259
 | 16.11.2010 | Art. 137 | geändert | 01.07.2010 | 2009_121 |
 | 08.09.2011 | Art. 217 | geändert | 01.01.2012 | 2011_107 |
 | 10.02.2012 | Art. 217 | geändert | 01.01.2013 | 2012_016 |
+| 15.06.2012 | Art. 66 | geändert | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 149 | geändert | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 198 | geändert | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 200 | geändert | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 66 | geändert | 01.01.2013 | 2012_052 (d) |
+| 06.07.2012 | Art. 198 | geändert | 01.01.2013 | 2012_052a |
 | 06.07.2012 | Art. 198 | geändert | 01.01.2013 | 2012_052a (f) |
 | 08.11.2012 | Art. 5 | geändert | 01.01.2013 | 2012_105 |
 | 08.11.2012 | Art. 18 | geändert | 01.01.2013 | 2012_105 |
@@ -2874,6 +2971,50 @@ BL/AGS 2000 f 267 / d 259
 | 07.11.2018 | Art. 143 Abs. 5 | eingefügt | 01.01.2019 | 2018_099 |
 | 07.11.2018 | Art. 143 Abs. 6 | eingefügt | 01.01.2019 | 2018_099 |
 | 07.11.2018 | Art. 143a | eingefügt | 01.01.2019 | 2018_099 |
+| 13.12.2018 | Art. 19b Abs. 1 | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 20a | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 Abs. 1<sup>bis</sup> | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 Abs. 3 | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 Abs. 4 | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 Abs. 5 | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 Abs. 6 | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21 Abs. 7 | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 21a Abs. 1, b) | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 32a | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 100 Abs. 1, c) | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 101a | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103 Abs. 2 | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103 Abs. 4, b) | aufgehoben | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103a | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103b | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103c | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103d | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103e | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 110 Abs. 1 | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 110 Abs. 2 | aufgehoben | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 113 Abs. 1 | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 113 Abs. 2 | aufgehoben | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 114 Abs. 1 | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 117 | aufgehoben | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 121 Abs. 1 | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 121 Abs. 2 | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 121 Abs. 3 | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 122 Abs. 1 | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 122 Abs. 3 | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 126 Abs. 1 | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Abschnitt 4.5 | aufgehoben | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 127 | aufgehoben | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 128 | aufgehoben | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 129 | aufgehoben | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 130 | aufgehoben | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 158 Abs. 2 | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 248e | eingefügt | 01.01.2020 | 2018_124 |
+| 21.11.2019 | Art. 33 Abs. 2 | geändert | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 33 Abs. 2a | eingefügt | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 33 Abs. 4 | geändert | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 33 Abs. 5 | eingefügt | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 36 Abs. 1, d) | geändert | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 112 Abs. 7 | eingefügt | 01.01.2020 | 2019_091 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2897,12 +3038,21 @@ BL/AGS 2000 f 267 / d 259
 | Art. 19 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 19a | eingefügt | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 19b | eingefügt | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 19b Abs. 1 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 20 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 20 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 20a | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 21 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 21 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 21 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 21 Abs. 1<sup>bis</sup> | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 21 Abs. 3 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 21 Abs. 4 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 21 Abs. 5 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 21 Abs. 6 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 21 Abs. 7 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 21a | eingefügt | 03.11.2006 | 01.01.2007 | 2006_138 |
+| Art. 21a Abs. 1, b) | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 24 | geändert | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 24 Abs. 1, e) | aufgehoben | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 25 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
@@ -2918,8 +3068,13 @@ BL/AGS 2000 f 267 / d 259
 | Art. 28 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 29 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 31 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 32a | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 33 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 33 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
+| Art. 33 Abs. 2 | geändert | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 33 Abs. 2a | eingefügt | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 33 Abs. 4 | geändert | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 33 Abs. 5 | eingefügt | 21.11.2019 | 01.01.2020 | 2019_091 |
 | Art. 34 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 34 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 34 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 |
@@ -2937,6 +3092,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 36 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 36 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 36 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 36 Abs. 1, d) | geändert | 21.11.2019 | 01.01.2020 | 2019_091 |
 | Art. 37 | geändert | 12.06.2002 | 01.01.2003 | 2002_050 |
 | Art. 37 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 37 | geändert | 21.06.2005 | 01.01.2006 | 2005_066 |
@@ -2962,6 +3118,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 62 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 62a | eingefügt | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 62a | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 66 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 66 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 (d) |
 | Art. 68 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 71 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
@@ -2974,14 +3131,24 @@ BL/AGS 2000 f 267 / d 259
 | Art. 88 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
 | Art. 90 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 90 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 97 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 97 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 (f) |
 | Art. 97 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 97 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 97 | geändert | 14.11.2013 | 01.01.2014 | 2013_111 |
+| Art. 100 Abs. 1, c) | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 101 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 101 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 101 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 101a | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 103 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
+| Art. 103 Abs. 2 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103 Abs. 4, b) | aufgehoben | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103a | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103b | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103c | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103d | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103e | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 104 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 104 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 106 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
@@ -2990,21 +3157,40 @@ BL/AGS 2000 f 267 / d 259
 | Art. 108a | eingefügt | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 110 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 110 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 110 Abs. 1 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 110 Abs. 2 | aufgehoben | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 111 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 112 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 112 Abs. 7 | eingefügt | 21.11.2019 | 01.01.2020 | 2019_091 |
 | Art. 113 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 113 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 113 Abs. 1 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 113 Abs. 2 | aufgehoben | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 114 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 114 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 114 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 114 Abs. 1 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 117 | aufgehoben | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 120a | eingefügt | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 121 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 121 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 121 Abs. 1 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 121 Abs. 2 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 121 Abs. 3 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 122 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 122 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 122 Abs. 1 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 122 Abs. 3 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 126 Abs. 1 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Abschnitt 4.5 | aufgehoben | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 127 | aufgehoben | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 128 | aufgehoben | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 129 | aufgehoben | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 130 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 130 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 130 | aufgehoben | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 135 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 + 2003_156 |
+| Art. 135 | geändert | 05.11.2003 | 01.01.2003 | 2003_156 |
 | Art. 137 | geändert | 16.11.2010 | 01.07.2010 | 2009_121 |
 | Art. 137 | geändert | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 139 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -3025,18 +3211,30 @@ BL/AGS 2000 f 267 / d 259
 | Art. 157 | geändert | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 158 | geändert | 19.11.2014 | 01.01.2015 | 2014_084 |
 | Art. 158 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 158 Abs. 2 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 159 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 162 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 162 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
 | Art. 173 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 173 | geändert | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 173 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 176 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 176 | geändert | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 176 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 180 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 180 | geändert | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 180 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 181 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 181 | geändert | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 181 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 187 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 187 | geändert | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 187 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 192 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 194 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 194a | eingefügt | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 198 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 198 | geändert | 06.07.2012 | 01.01.2013 | 2012_052a |
 | Art. 198 | geändert | 06.07.2012 | 01.01.2013 | 2012_052a (f) |
 | Art. 200 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 206 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -3052,6 +3250,9 @@ BL/AGS 2000 f 267 / d 259
 | Art. 213c | eingefügt | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 213d | eingefügt | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 214 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 214 | geändert | 14.11.2007 | 01.01.2008 | 2008_001 |
+| Art. 214 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 216 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 216 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
 | Art. 217 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 217 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
@@ -3079,7 +3280,9 @@ BL/AGS 2000 f 267 / d 259
 | Art. 248b | eingefügt | 08.10.2013 | 01.01.2014 | 2013_083 |
 | Art. 248c | eingefügt | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 248d | eingefügt | 09.09.2016 | 01.01.2017 | 2016_119 |
+| Art. 248e | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 
 [^1]: Anmerkung des Autors: Unabhängig davon, ob im Einzelnen weibliche oder männliche Formulierungen verwendet werden, gelten die personenbezogenen Formulierungen im Steuergesetz für weibliche und männliche Personen, ausser wenn sich aus der Natur der Sache ergibt, dass ein Begriff ausschliesslich auf Angehörige eines bestimmten Geschlechts ausgelegt werden kann
 [^2]: Heute: Finanzdirektion.
 [^3]: Heute: Finanzdirektion.
+[^4]: Heute: Finanzdirektion.
