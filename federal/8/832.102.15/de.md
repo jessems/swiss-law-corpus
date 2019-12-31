@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Verordnung des EDI vom 18. Oktober 2011 über die Reserven in der sozialen Krankenversicherung (ResV-EDI)"
 short: "ResV-EDI"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20170101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über die Reserven in der sozialen Krankenversicherung
 (ResV-EDI)
-vom 18. Oktober 2011 (Stand am 1. Januar 2017)
+vom 18. Oktober 2011 (Stand am 1. Januar 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 10 Absatz 5, 11 Absatz 2 und 13 Absatz 3 der
@@ -122,7 +122,8 @@ Szenarien
 1 Zur Abdeckung von Risiken, die sich auf die Bewertung der Aktiven oder der
 
 Passiven der Krankenversicherer ungünstiger als die Risiken eines Normaljahrs
-
+auswirken, werden hypothetische Ereignisse oder die Kombination von Ereignissen
+(Szenarien) sowie entsprechende Eintrittswahrscheinlichkeiten vorgegeben.
 4
 5
 6
@@ -139,8 +140,6 @@ Reserven in der sozialen Krankenversicherung. V des EDI
 
 832.102.15
 
-auswirken, werden hypothetische Ereignisse oder die Kombination von Ereignissen
-(Szenarien) sowie entsprechende Eintrittswahrscheinlichkeiten vorgegeben.
 2 Das Bundesamt für Gesundheit (BAG) kann dem einzelnen Versicherer auf dessen
 
 Antrag vereinfachte Methoden zur Auswertung der Szenarien gestatten.
@@ -209,9 +208,10 @@ der Reserven9
 4
 
 Eingefügt durch Ziff. II der V des EDI vom 5. Dez. 2011 (AS 2011 6257). Fassung
-gemäss Ziff. I der V des EDI vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4347).
-Das elektronische Formular wird in der AS nicht veröffentlicht. Es kann unter
-www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Versicherer
-und Aufsicht > Reporting > KVG-Solvenztest eingesehen werden. Es gilt die Fassung
-vom 9. November 2016.
+gemäss Ziff. I der V des EDI vom 6. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 2965).
+Das elektronische Formular wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes
+vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Es kann unter
+www.bag.admin.ch > Versicherungen > Krankenversicherung > Versicherer und
+Aufsicht > Reporting > KVG-Solvenztest eingesehen werden. Es gilt die Fassung
+vom 6. September 2019.

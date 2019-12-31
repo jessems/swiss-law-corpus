@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Ordinanza del DFI del 18 ottobre 2011 concernente le riserve nell'assicurazione sociale malattie (ORAMal-DFI)"
 short: "ORAMal-DFI"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20170101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente le riserve nell’assicurazione sociale malattie
 (ORAMal-DFI)
-del 18 ottobre 2011 (Stato 1° gennaio 2017)
+del 18 ottobre 2011 (Stato 1° gennaio 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 5, 11 capoverso 2 e 13 capoverso 3 dell’ordinanza del
@@ -211,7 +211,9 @@ delle riserve minime9
 4
 
 Introdotto dal n. II dell’O del DFI del 5 dic. 2011 (RU 2011 6257). Nuovo testo giusta il
-n. I dell’O del DFI del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4347).
-Il modulo elettronico non è pubblicato nella RU. Può essere consultato all’indirizzo
-www.bag.admin.ch nella rubrica Temi > Assicurazioni > Assicurazione malattie > Assicuratori e vigilanza > Rendiconti > Test di solvibilità LAMal.
-Fa stato la versione del 9 novembre 2016.
+n. I dell’O del DFI del 6 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 2965).
+Conformemente all’art. 5 cpv. 1 lett. c della legge del 18 giugno 2004 sulle pubblicazioni
+ufficiali (RS 170.512), il modulo elettronico non è pubblicato nella RU. Esso può essere
+consultato all’indirizzo www.bag.admin.ch nella rubrica Temi > Assicurazioni >
+Assicurazione malattie > Assicuratori e vigilanza > Rendiconti > Test di solvibilità
+LAMal. Fa stato la versione del 6 settembre 2019.
