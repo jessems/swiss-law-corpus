@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "935.301"
 title: "Standeskommissionsbeschluss über den Fähigkeitsausweis für den Wirteberuf"
 lang: "de"
-version: "2009-08-10"
-source: "https://ai.clex.ch/api/de/texts_of_law/935.301/versions/1420/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/935.301/versions/1721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1443"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über den Fähigkeitsausweis für den Wirteberuf
 
-vom 10.08.2009 (Stand 10.08.2009)
+vom 10.08.2009 (Stand 01.01.2020)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -49,6 +49,8 @@ beschliesst:
 
 <sup>1</sup> Patentbewerber müssen sich in jedem Falle in einer Zusatzprüfung, die vom Departementsvorsteher abgenommen wird, über genügende Kenntnisse der Gastgewerbegesetzgebung im Kanton Appenzell I.Rh. ausweisen.
 
+<sup>2</sup> Die Gebühr für die kantonale Zusatzprüfung beträgt Fr. 40.-- bis Fr. 120.--. \*
+
 ###### Art. 4 Übergangsbestimmung
 
 <sup>1</sup> Patente, die gestützt auf bisheriges Recht ausgestellt worden sind, behalten für den zum Zeitpunkt des Inkrafttretens dieses Beschlusses geführten Betrieb ihre Gültigkeit. Bei einem Betriebs- oder Patentinhaberwechsel gelten die Anforderungen gemäss diesem Beschluss.
@@ -68,11 +70,13 @@ cGS -
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 10.08.2009 | 10.08.2009 | Erlass | Erstfassung | - |
+| 17.09.2019 | 01.01.2020 | Art. 3 Abs. 2 | eingefügt | 2019-26 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 10.08.2009 | 10.08.2009 | Erstfassung | - |
+| Art. 3 Abs. 2 | 17.09.2019 | 01.01.2020 | eingefügt | 2019-26 |
 
 [^1]: Die Verwendung der männlichen Form gilt sinngemäss für beide Geschlechter.
