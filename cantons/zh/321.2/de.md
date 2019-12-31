@@ -3,114 +3,171 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2016-11-01"
-source: "https://zh.odat.ch/cc/321.2-095.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/321.2-107.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über das kantonalrechtliche Ordnungsbussenverfahren
+Kantonale Ordnungsbussenverordnung (KOBV)
 
-(vom 14. Oktober 1992)[^1]
+(vom 10. Dezember 2019)[^1][^2]
 
-###### § 1
+Der Regierungsrat,
 
-Folgende Übertretungen des kantonalen Rechts können mit Ordnungsbussen bestraft werden:
+gestützt auf §§ 170, 171 Abs. 1 und 172 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 (GOG)[^3],
 
-# <sup>1.20</sup>
+beschliesst:
 
-| 2. Straf- und Justizvollzugsgesetz vom 19. Juni 2006<sup>[^2]</sup>: a.<sup>[^3]</sup> Ruhestörung (§ 7) | Fr. 50 |
-|---|---|
-| b.<sup>[^3]</sup> Beschädigung von Bekanntmachungen (§ 11) | Fr. 80 |
+###### § 1 Gegenstand
 
-# <sup>3.14</sup>
+Diese Verordnung regelt den Vollzug des Ordnungsbussengesetzes vom 18. März 2016 (OBG)[^4] und der kantonalrechtlichen Ordnungsbussen.
 
-| 4.<sup>[^4]</sup> Hundegesetz vom 14. April 2008<sup>[^5]</sup>: a. Haltung des Hundes ausserhalb Sichtweite auf kurze Distanz in Wäldern und an Waldrändern sowie bei Dunkelheit im Freien (§ 9 Abs. 2) | Fr. 60 |
-|---|---|
-| b. Mitführen oder Freilassen von Hunden in Friedhöfen, in Badeanstalten, auf Pausenplätzen von Schulhausanlagen, auf Spiel- oder Sportfeldern und an Orten, die von zuständigen Behörden entsprechend signalisiert wurden (§ 10) | Fr. 60 |
-| c. Unterlassen des Anleinens in öffentlich zugänglichen Gebäuden, an verkehrsreichen Strassen, in öffentlichen Verkehrsmitteln, an Bahnhöfen und an Haltestellen sowie an Orten, die von zuständigen Behörden entsprechend signalisiert wurden (§ 11 Abs. 1) | Fr. 60 |
-| d. Unterlassen des Anleinens von läufigen Hunden im öffentlich zugänglichen Raum (§ 11 Abs. 2 lit. a) | Fr. 60 |
+###### § 2 Kantonalrechtliche Übertretungen
 
-| e. Verschmutzung von Kulturland und Freizeitflächen durch Kot sowie unkorrektes Beseitigen von Kot in Siedlungs- und Landwirtschaftsgebieten, auf Strassen und Wegen (§ 13) | Fr. 60 |
-|---|---|
-| f. Nichteinschreiten bei Belästigung Dritter durch andauerndes Gebell oder Geheul (§ 14) | Fr. 60 |
-| g. Missachten der Meldepflichten gegenüber den Gemeinden (§ 21) | Fr. 100 |
+Die Übertretungen von Vorschriften des kantonalen Rechts gemäss Anhang 1 werden mit Ordnungsbussen bestraft.
 
-# 4a.[^6] Hundeverordnung vom 25. November 2009[^7]:
+###### § 3 Zuständige Organe – a. Kantonspolizei
 
-| a. Nichtvorweisen der verlangten Bestätigungen (§ 13 Abs. 4) | Fr. 30 |
-|---|---|
-| b. Missachten der Ausweispflicht beim Führen des Hundes im öffentlich zugänglichen Raum (§ 27 Abs. 2) | Fr. 30 |
+Die Kantonspolizei ist für die Erhebung der bundes- und kantonalrechtlichen Ordnungsbussen zuständig.
 
-# 5. Baulärmverordnung vom 27. November 1969[^8]:
+###### § 4 b. Stadt- und Gemeindepolizeien
 
-| Verursachen von störendem Lärm durch Bauarbeiten |  |  |
-|---|---|---|
-| zwischen 19.00 und 07.00 Uhr (§ 4 a Abs. 1) |  | Fr. 50 |
+Die Stadt- und Gemeindepolizeien sind für die Erhebung von bundes- und kantonalrechtlichen Ordnungsbussen gemäss §§ 12 und 17– 23 des Polizeiorganisationsgesetzes vom 29. November 2004[^5] zuständig.
 
-# 6. Fischereigesetz vom 5. Dezember 1976[^9]:
+###### § 5 c. Weitere Organe
 
-| a. | Nichtmitführen der Fischereiberechtigung (§ 5) | Fr. 20 |
-|---|---|---|
-| b. | Nichtüberwachen der Angelgeräte (§ 24) | Fr. 20 |
+Die weiteren Organe gemäss Anhang 2 sind für die Erhebung von bundes- und kantonalrechtlichen Ordnungsbussen im Bereich der aufgeführten Erlasse zuständig.
 
-# 7.[^10] Gastgewerbegesetz vom 1. Dezember 1996[^11]:
+###### § 6 Gemeinden ohne eigenes Polizeikorps
 
-| a. Vernachlässigen von Ordnung und guter Sitte im Gastwirtschaftsbetrieb (§ 17 Abs. 1) | Fr. 80 |
-|---|---|
-| b. Unterlassen der Pflicht zur Bekanntgabe der Preise (§ 21) | Fr. 80 |
-| c.<sup>[^12]</sup> Verstoss gegen das Rauchverbot in Innenräumen von Gastwirtschaftsbetrieben durch den Wirt (§ 22 Abs. 1) | Fr. 80 |
-| d.<sup>[^12]</sup> Verstoss gegen das Rauchverbot in Innenräumen von Gastwirtschaftsbetrieben durch den Gast (§ 22 Abs. 1) | Fr. 80 |
+<sup>1</sup> Auf Gesuch kann der Regierungsrat politische Gemeinden ohne eigenes Polizeikorps zur Erhebung von Ordnungsbussen betreffend ruhenden Verkehr gemäss Anhang 1 Ziff. 2 der Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)[^6] auf ihrem Gebiet ermächtigen.
 
-# 8.[^10] Gastgewerbeverordnung vom 16. Juli 1997[^13]:
+<sup>2</sup> Vorbehalten bleiben §§ 8–10.
 
-- a. Nichtbefolgen der Schliessungsvorschriften durch den Wirt (§ 8 Abs. 1) Fr. 80
-- b. Nichtbefolgen der Schliessungsvorschriften durch den Gast (§ 8 Abs. 2) Fr. 20
+###### § 7 Hilfskräfte und Dritte
 
-# 9. –13.[^14] <sup>14.23</sup> Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 20152:
+<sup>1</sup> Die Kantonspolizei, die Stadt- und Gemeindepolizeien sowie die dazu ermächtigten politischen Gemeinden können für die Erhebung von bundesrechtlichen Ordnungsbussen betreffend ruhenden Verkehr gemäss Anhang 1 Ziff. 2 OBV Hilfskräfte anstellen oder Dritte beauftragen.
+
+<sup>2</sup> Die Kantonspolizei und die Stadtpolizeien Zürich und Winterthur können für die Erhebung von bundesrechtlichen Ordnungsbussen für Übertretungen nach dem Strassenverkehrsgesetz vom 19. Dezember 1958[^7] und dem Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe[^8] sowie von kantonalrechtlichen Ordnungsbussen Hilfskräfte anstellen.
+
+###### § 8 Anforderungen – a. Bewilligung
+
+<sup>1</sup> Die für die Erhebung von Ordnungsbussen eingesetzten Personen benötigen eine Bewilligung. Ausgenommen sind Polizistinnen und Polizisten, die über den eidgenössischen Fachausweis verfügen.
+
+<sup>2</sup> Die Städte Zürich und Winterthur erteilen die Bewilligungen den Personen, die von ihren Stadtpolizeien eingesetzt werden.
+
+<sup>3</sup> Die nach § 5 bezeichneten Organe sowie die von ihnen eingesetzten Personen benötigen eine Bewilligung der Direktion oder Gemeinde, der sie unterstehen bzw. angehören.
+
+<sup>4</sup> Die übrigen Bewilligungen erteilt die Kantonspolizei.
+
+###### § 9 b. Ausbildung
+
+<sup>1</sup> Voraussetzung für die Erteilung der Bewilligung ist eine genügende Ausbildung.
+
+<sup>2</sup> Die Bewilligungsbehörden legen die Anforderungen an die genügende Ausbildung fest.
+
+###### § 10 Ausweispflicht
+
+Die eingesetzten Personen zeigen bei der Erhebung von Ordnungsbussen ihren Dienstausweis vor.
+
+###### § 11 Bussenformulare
+
+<sup>1</sup> Die Bussenformulare müssen die Anforderungen von Art. 9 OBG erfüllen.
+
+<sup>2</sup> Die Sicherheitsdirektion kann Vorschriften zur Gestaltung der Formulare erlassen.
+
+###### § 12 Abwicklung des Ordnungsbussenverfahrens
+
+<sup>1</sup> Die Abwicklung des Ordnungsbussenverfahrens darf nicht an Private übertragen werden.
+
+<sup>2</sup> Die Kantonspolizei stellt durch organisatorische und technische Massnahmen sicher, dass die bei der Abwicklung des Ordnungsbussenverfahrens für andere Organe des Kantons oder der Gemeinden (§ 175 a GOG) erhaltenen Daten nicht zu anderen Zwecken verwendet werden.
+
+###### § 13 Übergangsbestimmung
+
+<sup>1</sup> Die nach bisherigem Recht erteilten Ermächtigungen von politischen Gemeinden zur Erhebung von Ordnungsbussen im Strassenverkehr behalten ihre Gültigkeit im Umfang von § 6 Abs. 1.
+
+<sup>2</sup> Die nach bisherigem Recht erteilten Bewilligungen der Kantonspolizei an die zur Erhebung von Ordnungsbussen eingesetzten Personen behalten ihre Gültigkeit im Umfang von § 7 Abs. 1.
+
+<sup>3</sup> Die nach bisherigem Recht von den Städten Zürich und Winterthur erteilten Bewilligungen an die zur Erhebung von Ordnungsbussen eingesetzten Personen behalten ihre Gültigkeit im Umfang von § 7 Abs. 2.
+
+<sup>4</sup> Die nach bisherigem Recht durch den Gemeindevorstand vorgenommenen Bezeichnungen der mit der Führung des Einwohnerregisters betrauten Personen gelten als Bewilligungen nach § 8.
+
+<sup>5</sup> Polizistinnen und Polizisten, die eine Polizeischule absolviert haben und bei Inkrafttreten dieser Verordnung seit mindestens fünf Jahren im Beruf tätig sind, sind den Polizistinnen und Polizisten mit eidgenössischem Fachausweis gleichgestellt.
+
+# Anhang 1 Übertretungen von Vorschriften des kantonalen Rechts, die mit Ordnungsbussen bestraft werden (§ 2)
+
+# 1. Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015[^9] :
 
 Verletzung der persönlichen Meldepflicht (§ 3 Abs. 1 und 2 und § 4 in Verbindung mit § 10)
 
 Fr. 100
 
-###### § 2
+# 2. Straf- und Justizvollzugsgesetz vom 19. Juni 2006[^10] :
 
-Zur Erhebung von kantonalrechtlichen Ordnungsbussen werden neben der Polizei ermächtigt:
+- a. Ruhestörung (§ 7) Fr. 50
+- b. Beschädigung von Bekanntmachungen (§ 11) Fr. 80
 
-- a. die Hilfspolizeiorgane der Gemeinden, die zur Erhebung von bundesrechtlichen Ordnungsbussen im Strassenverkehr ermächtigt sind;
-- b. [^15] die haupt- und nebenamtlichen Fischereiaufseher im Bereich des Fischereiwesens;
-- c. die kommunalen Polizeistundenkontrolleure für die Befolgung der Schliessungsvorschriften;
-- d. [^16] die mit der Führung des Einwohnerregisters betrauten Personen, die der Gemeindevorstand bezeichnet, in den Fällen von § 1 Ziff. 14.
+# 3. Hundegesetz vom 14. April 2008[^11] :
 
-###### § 3
+- a. Haltung des Hundes ausserhalb Sichtweite auf kurzer Distanz in Wäldern und an Waldrändern sowie bei Dunkelheit im Freien (§ 9 Abs. 2) Fr. 60
+- b. Mitführen oder Freilassen von Hunden in Friedhöfen, in Badeanstalten, auf Pausenplätzen von Schulhausanlagen, auf Spiel- oder Sportfeldern und an Orten, die von zuständigen Behörden entsprechend signalisiert wurden (§ 10) Fr. 60
+- c. Unterlassen des Anleinens von Hunden in öffentlich zugänglichen Gebäuden, an verkehrsreichen Strassen, in öffentlichen Verkehrsmitteln, an Bahnhöfen und an Haltestellen sowie an Orten, die von zuständigen Behörden entsprechend signalisiert wurden (§ 11 Abs. 1) Fr. 60
+- d. Unterlassen des Anleinens von läufigen Hunden im öffentlich zugänglichen Raum (§ 11 Abs. 2 lit. a) Fr. 60
+- e. Verschmutzung von Kulturland und Freizeitflächen durch Kot sowie unkorrektes Beseitigen von Kot in Siedlungs- und Landwirtschaftsgebieten, auf Strassen und Wegen (§ 13) Fr. 60
+- f. Nichteinschreiten bei Belästigung Dritter durch andauerndes Gebell oder Geheul (§ 14) Fr. 60
+- g. Missachten der Meldepflichten gegenüber den Gemeinden (§ 21) Fr. 100
 
-Die zur Erhebung von kantonalrechtlichen Ordnungsbussen ermächtigten Personen haben sich mit einem amtlichen Ausweis zu legitimieren.
+# 4. Hundeverordnung vom 25. November 2009[^12] :
 
-###### § 4
+- a. Nichtvorweisen der verlangten Bestätigungen (§ 13 Abs. 4) Fr. 30
+- b. Missachten der Ausweispflicht beim Führen des Hundes im öffentlich zugänglichen Raum (§ 27 Abs. 2) Fr. 30
 
-Diese Verordnung tritt am 1. Januar 1993 in Kraft.
+# 5. Verordnung über den Baulärm vom 27. November 1969[^13] :
 
-[^1]: OS 52, 245.
-[^2]: LS 331.
-[^3]: Fassung gemäss RRB vom 28. November 2007 (OS 62, 523; ABl 2007, 2231). In Kraft seit 1. Januar 2008.
-[^4]: Fassung gemäss RRB vom 25. November 2009 (OS 64, 687; ABl 2009, 2337). In Kraft seit 1. Januar 2010.
-[^5]: LS 554.5.
-[^6]: Eingefügt durch RRB vom 25. November 2009 (OS 64, 687; ABl 2009, 2337). In Kraft seit 1. Januar 2010.
-[^7]: LS 554.51.
-[^8]: LS 713.5.
-[^9]: LS 923.1.
-[^10]: Fassung gemäss RRB vom 17. Dezember 1997 (OS 54, 458). In Kraft seit 1. Januar 1998.
-[^11]: LS 935.11.
-[^12]: Eingefügt durch RRB vom 23. Dezember 2009 (OS 65, 21; ABl 2010, 1). In Kraft seit 1. Mai 2010.
-[^13]: LS 935.12.
-[^14]: Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 131). In Kraft seit 1. August 2003.
-[^15]: Fassung gemäss RRB vom 8. Oktober 1997 (OS 54, 340). In Kraft seit 1. Januar 1998.
-[^16]: Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 413; ABl 2016-07-15). In Kraft seit 1. November 2016.
-[^17]: LS 142.1.
-[^18]: Obsolet.
-[^19]: Eingefügt durch RRB vom 17. Dezember 1997 (OS 54, 458). In Kraft seit 1. Januar 1998.
-[^20]: Aufgehoben durch RRB vom 5. Mai 1999 (OS 55, 233). In Kraft seit 1. Juli 1999.
-[^21]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 778; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^22]: Eingefügt durch RRB vom 23. Oktober 2013 (OS 69, 13; ABl 2013-11-01). In Kraft seit 1. März 2014.
-[^23]: Fassung gemäss RRB vom 23. Oktober 2013 (OS 69, 13; ABl 2013-11-01). In Kraft seit 1. März 2014.
+Verursachen von störendem Lärm durch Bauarbeiten zwischen 19.00 und 7.00 Uhr (§ 4 a Abs. 1) Fr. 50
+
+# 6. Gesetz über die Fischerei vom 5. Dezember 1976[^14] :
+
+- a. Nichtmitführen der Fischereiberechtigung (§ 5) Fr. 20
+- b. Nichtüberwachen der Angelgeräte (§ 24) Fr. 20
+
+# 7. Gastgewerbegesetz vom 1. Dezember 1996[^15] :
+
+- a. Vernachlässigen von Ordnung und guter Sitte im Gastwirtschaftsbetrieb (§ 17 Abs. 1) Fr. 80
+- b. Verstoss gegen das Rauchverbot in Innenräumen von Gastwirtschaftsbetrieben durch die Wirtin oder den Wirt (§ 22 Abs. 1) Fr. 80
+
+# 8. Verordnung zum Gastgewerbegesetz vom 16. Juli 1997[^16] :
+
+- a. Nichtbefolgen der Schliessungsvorschriften durch die Wirtin oder den Wirt (§ 8 Abs. 1) Fr. 80
+- b. Nichtbefolgen der Schliessungsvorschriften durch den Gast (§ 8 Abs. 2) Fr. 20
+
+# Anhang 2 Weitere Organe (§ 5)
+
+|  | Bundesgesetz vom 1. Juli 1966<br>über den Natur- und Heimatschutz | Bundesgesetz vom 4. Oktober 1991<br>über den Wald | Bundesgesetz vom 20. Juni 1986 über<br>die Jagd und den Schutz wildlebender<br>Säugetiere und Vögel | Bundesgesetz vom 21. Juni 1991<br>über die Fischerei | Gesetz über die Fischerei<br>vom 5. Dezember 1976 | Gesetz über das Meldewesen und die<br>Einwohnerregister vom 11. Mai 2015 | Verordnung zum Gastgewerbe gesetz<br>vom 16. Juli 1997 |
+|---|---|---|---|---|---|---|---|
+| Jagdliche Revieraufsicht | X | X | X |  |  |  |  |
+| Naturschutz- und Reservats-<br>aufsicht (Rangerinnen und<br>Ranger) | X | X | X | X | X |  |  |
+| Staats- und Revier förste rin-<br>nen und -förster |  | X |  |  |  |  |  |
+| Wildhüterinnen und -hüter | X | X | X | X | X |  |  |
+| Fischereiaufseherinnen<br>und -aufseher | X | X | X | X | X |  |  |
+| Mit der Führung des<br>Einwohner registers betraute<br>Personen der Gemeinden |  |  |  |  |  | X |  |
+| Polizeistunden kontrolleu rin-<br>nen und -kontrolleure der<br>Gemeinden |  |  |  |  |  |  | X |
+
+[^1]: OS 74, 596; Begründung siehe ABl 2019-12-13.
+[^2]: Inkrafttreten: 1. Januar 2020.
+[^3]: LS 211.1.
+[^4]: SR 741.03.
+[^5]: LS 551.1.
+[^6]: SR 741.031.
+[^7]: SR 741.01.
+[^8]: SR 812.121.
+[^9]: LS 142.1.
+[^10]: LS 331.
+[^11]: LS 554.5.
+[^12]: LS 554.51.
+[^13]: LS 713.5.
+[^14]: LS 923.1.
+[^15]: LS 935.11.
+[^16]: LS 935.12.
