@@ -1,20 +1,20 @@
 ---
 jurisdiction: "VD"
 number: "832.11.1"
-title: "ARRÊTÉ édictant la liste vaudoise 2012 des établissements hospitaliers admis à pratiquer à la charge de l'assurance obligatoire des soins (LAMal)"
+title: "ARRÊTÉ édictant la liste vaudoise des établissements hospitaliers admis à pratiquer à la charge de l'assurance obligatoire des soins (LAMal)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/183867/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/232564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24283"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 13.10.2023
 
 ARRÊTÉ
 832.11.1
-édictant la liste vaudoise 2012 des établissements hospitaliers
+édictant la liste vaudoise des établissements hospitaliers
 admis à pratiquer à la charge de l'assurance obligatoire des
 soins (LAMal)
 (AListeLAMal)
@@ -30,19 +30,17 @@ santé (CDS) du 14 mai 2009 sur la planification hospitalière d'après la révi
 la financement hospitalier du 21 décembre 2007
 vu le cadre de référence fixant la procédure et les conditions d'admission sur la liste
 LAMal 2012 établi par le Département de la santé et de l'action sociale (ci-après : le
-département) dont le Conseil d'Etat a pris acte le 16 mars 2011
+département) [D] dont le Conseil d'Etat a pris acte le 16 mars 2011
 vu le rapport de Planification hospitalière vaudoise 2012 adopté par le Conseil d'Etat
 le 29 juin 2011
 vu le préavis du département
-
 arrête
 [A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
 [B] Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
-
 [C] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
 
 public et des réseaux de soins (BLV 810.01)
+[D] Voir l'organigramme de l'Etat de Vaud
 
 1
 
@@ -120,7 +118,6 @@ Tâches du département
 1 Le département :
 
 a.
-
 1
 
 précise la teneur des missions médicales générales mentionnées à l'article 4 ;
@@ -139,17 +136,31 @@ c.
 conclut les mandats de prestations individuels avec les établissements hospitaliers. Ces mandats
 précisent les conditions à respecter.
 
+3
+
 Chapitre II
 Art. 7
 
 Liste et mandats généraux de prestations des hôpitaux au
 sens de l'article 39 LAMal
 
-Hôpitaux du Canton de Vaud 1, 2, 3
+Hôpitaux du Canton de Vaud 1, 2, 3, 4
 
 1 Les hôpitaux et cliniques du Canton de Vaud admis sont les suivants
 
+1
+2
+3
+4
+
 :
+
+Modifié par le arrêté du 07.12.2011 entré en vigueur le 01.01.2012
+Modifié par le arrêté du 13.02.2013 entré en vigueur le 01.01.2013
+Modifié par le arrêté du 16.01.2019 entré en vigueur le 01.01.2019
+Modifié par le arrêté du 29.04.2020 entré en vigueur le 01.01.2020
+
+4
 
 2 L'inscription des Cliniques la Source, la Longeraie et la Lignière est subordonnée à la condition
 
@@ -164,15 +175,6 @@ automatiquement rayées de la liste.
 
 reconnaissance d'intérêt public d'ici au 31 mars 2013. A défaut, elle sera automatiquement rayée de la
 liste.
-1
-2
-3
-
-Modifié par le arrêté du 07.12.2011 entré en vigueur le 01.01.2012
-Modifié par le arrêté du 13.02.2013 entré en vigueur le 01.01.2013
-Modifié par le arrêté du 16.01.2019 entré en vigueur le 01.01.2019
-
-3
 
 Art. 8
 
@@ -203,6 +205,12 @@ Abrogation
 
 pratiquer à la charge de l'assurance obligatoire des soins (LAMal) est abrogé.
 
+1
+
+Modifié par le arrêté du 07.12.2011 entré en vigueur le 01.01.2012
+
+5
+
 Art. 11
 
 Entrée en vigueur
@@ -220,7 +228,7 @@ Annexes 1
 
 Modifié par le arrêté du 07.12.2011 entré en vigueur le 01.01.2012
 
-4
+6
 
 Annexe : Liste des
 prestations
