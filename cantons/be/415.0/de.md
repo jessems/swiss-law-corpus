@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "415.0"
 title: "Kirchensteuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/117870/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/189888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21424"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 415.0
 
 Kirchensteuergesetz (KStG)
-vom 16.03.1994 (Stand 01.01.2013)
+vom 16.03.1994 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung der Artikel 125 Absatz 3 der Kantonsverfassung vom 6. Juni
@@ -26,12 +26,16 @@ beschliesst:
 Art. 1
 1
 Die Kirchgemeinden erheben Steuern auf Einkommen und Vermögen der natürlichen Personen, auf Gewinn und Kapital juristischer Personen, auf Vermögensgewinnen sowie nach Massgabe der Steuergesetzgebung eine Quellensteuer für bestimmte natürliche und juristische Personen.
+1a
+
+Die Erträge aus den Kirchensteuern der juristischen Personen dürfen nicht
+für kultische Zwecke verwendet werden. *
 2
 
-Kirchgemeinden bestehen nach den Vorschriften des Gesetzes vom 6. Mai
-1945 über die Organisation des Kirchenwesens 2) wo Gesamtkirchgemeinden
-im Sinne von Artikel 12 jenes Gesetzes bestehen, gelten sie als Kirchgemeinden und ihre entsprechenden Organe als Kirchgemeindeversammlung oder
-Kirchgemeinderat.
+Kirchgemeinden bestehen nach den Vorschriften des Gesetzes vom 21. März
+2018 über die bernischen Landeskirchen (Landeskirchengesetz, LKG) 2). Wo
+Gesamtkirchgemeinden im Sinne von Artikel 13 LKG bestehen, gelten sie als
+Kirchgemeinden und ihre entsprechenden Organe als Kirchgemeindeversammlung oder Kirchgemeinderat. *
 
 2 Steuerpflicht
 Art. 2 *
@@ -40,15 +44,17 @@ Natürliche Personen
 1. im Allgemeinen
 1
 Der Kirchensteuerpflicht unterliegen die natürlichen Personen, die
-a
+a*
 
 1)
 
-im Gebiet einer Kirchgemeinde nach Massgabe des Steuergesetzes ihren
-steuerrechtlichen Wohnsitz oder Aufenthalt haben oder wirtschaftlich zugehörig sind und
+im Gebiet einer Kirchgemeinde nach Massgabe des Steuergesetzes vom
+21. Mai 2000 (StG)3) ihren steuerrechtlichen Wohnsitz oder Aufenthalt haben oder wirtschaftlich zugehörig sind und
 
 BSG 101.1
 BSG 410.11
+3)
+BSG 661.11
 * Änderungstabellen am Schluss des Erlasses
 94-80
 2)
@@ -65,8 +71,7 @@ oder einer ihr entsprechenden Konfession oder kirchlichen Namensbezeichnung ange
 Art. 3
 2. Beginn und Ende
 1
-Die Zugehörigkeit zu einer Landeskirche richtet sich nach den Vorschriften
-des Gesetzes über die Organisation des Kirchenwesens.
+Die Zugehörigkeit zu einer Landeskirche richtet sich nach ihrem Recht. *
 2
 
 Bei Austritt aus einer Landeskirche erlischt die Kirchensteuerpflicht mit der
@@ -138,12 +143,12 @@ Tarife
 Für die Kirchensteuern gelten die für die Kantonssteuern festgesetzten Einheitssätze, die mit der Steueranlage multipliziert werden.
 2
 
-Die Kirchensteuer auf Lotteriegewinnen beträgt acht Prozent der vom Kanton
-erhobenen Einkommenssteuer auf diesen Gewinnen.
+Die Kirchensteuer auf Geldspielgewinnen beträgt acht Prozent der vom
+Kanton erhobenen Einkommenssteuer auf diesen Gewinnen. *
 3
 
-Die Kirchensteuer der Holding- und Domizilgesellschaften beträgt acht Prozent der jeweiligen Kantonssteuer. Für die normal steuerbaren Gewinne dieser
-Gesellschaften gilt Absatz 1.
+…*
+
 Art. 12
 Steueranlage
 1
@@ -155,6 +160,7 @@ Die Steueranlage wird von der Kirchgemeinde zusammen mit der Abstimmung über da
 
 Die Kirchensteuer der juristischen Personen wird zum gewogenen Mittel der
 Steueranlagen der betroffenen Kirchgemeinden erhoben.
+
 2)
 
 BSG 661.11
@@ -288,8 +294,7 @@ Ausländische Arbeitnehmerinnen und Arbeitnehmer
 Ausländische Arbeitnehmerinnen und Arbeitnehmer, die nach Artikel 112 des
 Steuergesetzes für ihr Einkommen aus unselbständiger Erwerbstätigkeit und
 für Ersatzeinkommen an der Quelle besteuert werden, unterliegen auch für die
-Kirchensteuer einem Steuerabzug an der Quelle, wenn sie nach den Bestimmungen des Gesetzes über die Organisation des Kirchenwesens einer
-Landeskirche angehören. *
+Kirchensteuer einem Steuerabzug an der Quelle, wenn sie nach den Bestimmungen des landeskirchlichen Rechts einer Landeskirche angehören. *
 Art. 24
 Steueranlage
 1
@@ -343,6 +348,13 @@ Beschluss
 10.04.2008
 10.04.2008
 28.03.2012
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+09.03.2020
+09.03.2020
 
 Inkrafttreten
 16.03.1994
@@ -365,6 +377,13 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2013
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -387,6 +406,13 @@ Art. 15 Abs. 2
 Art. 15 Abs. 3
 Art. 21
 Art. 12 Abs. 2
+Art. 1 Abs. 1a
+Art. 1 Abs. 2
+Art. 2 Abs. 1, a
+Art. 3 Abs. 1
+Art. 23 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
 
 Änderung
 Erstfassung
@@ -409,6 +435,13 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 BAG-Fundstelle
 94-80
@@ -431,6 +464,13 @@ BAG-Fundstelle
 08-109
 08-109
 12-67
+18-062
+18-062
+18-062
+18-062
+18-062
+20-074
+20-074
 
 415.0
 
@@ -439,12 +479,18 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1a
+Art. 1 Abs. 2
 Art. 2
+Art. 2 Abs. 1, a
+Art. 3 Abs. 1
 Art. 5
 Art. 6 Abs. 1
 Art. 8 Abs. 1
 Art. 10
 Art. 11
+Art. 11 Abs. 2
+Art. 11 Abs. 3
 Art. 12 Abs. 2
 Art. 14
 Art. 15 Abs. 2
@@ -456,17 +502,24 @@ Art. 20 Abs. 2
 Art. 20 Abs. 3
 Art. 21
 Art. 23 Abs. 1
+Art. 23 Abs. 1
 Art. 24 Abs. 1
 Art. 25 Abs. 1
 
 Beschluss
 16.03.1994
+21.03.2018
+21.03.2018
 21.05.2000
+21.03.2018
+21.03.2018
 08.09.2005
 21.05.2000
 21.05.2000
 21.05.2000
 21.05.2000
+09.03.2020
+09.03.2020
 28.03.2012
 21.05.2000
 10.04.2008
@@ -478,17 +531,24 @@ Beschluss
 21.05.2000
 10.04.2008
 21.05.2000
+21.03.2018
 21.05.2000
 21.05.2000
 
 Inkrafttreten
 16.03.1994
+01.01.2020
+01.01.2020
 01.01.2001
+01.01.2020
+01.01.2020
 01.01.2007
 01.01.2001
 01.01.2001
 01.01.2001
 01.01.2001
+01.01.2020
+01.01.2020
 01.01.2013
 01.01.2001
 01.01.2009
@@ -500,15 +560,13 @@ Inkrafttreten
 01.01.2001
 01.01.2009
 01.01.2001
+01.01.2020
 01.01.2001
 01.01.2001
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -524,15 +582,31 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 94-80
+18-062
+18-062
 00-124
+18-062
+18-062
 06-39
 00-124
 00-124
 00-124
 00-124
+20-074
+20-074
 12-67
 00-124
 08-109
@@ -544,5 +618,6 @@ BAG-Fundstelle
 00-124
 08-109
 00-124
+18-062
 00-124
 00-124
