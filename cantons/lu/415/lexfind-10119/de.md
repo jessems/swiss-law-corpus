@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "415"
 title: "Verordnung über die kommunalen Musikschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/53815/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/53817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10119"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 415
 Verordnung
 über die kommunalen Musikschulen
-vom 27. April 2010 (Stand 1. August 2010)
+vom 27. April 2010 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 56 Absatz 5 des Gesetzes über die Volksschulbildung vom
@@ -74,7 +74,7 @@ Die Besoldungseinreihung erfolgt nach der Besoldungsverordnung für die Lehrpers
 
 Kantonsbeiträge
 Der Kanton leistet den Trägergemeinden an die Betriebskosten der Musikschulen einen
-gewichteten Kantonsbeitrag von durchschnittlich 350 Franken pro Lernenden oder Lernende und Schuljahr. Bei der Gewichtung werden die Lektionsdauer, die Art des Unterrichts und die Ausbildung der Lehrpersonen berücksichtigt.
+gewichteten Kantonsbeitrag von durchschnittlich 975 Franken pro Lernenden oder Lernende und Schuljahr. Bei der Gewichtung werden die Lektionsdauer, die Art des Unterrichts und die Ausbildung der Lehrpersonen berücksichtigt. *
 1
 
 2
@@ -127,18 +127,23 @@ Nr. 415
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 5 Abs. 1
 
 Beschlussdatum
 27.04.2010
+17.09.2019
 
 Inkrafttreten
 01.08.2010
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2010 67
+G 2019-041
 
 4
 
@@ -147,15 +152,20 @@ Nr. 415
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 27.04.2010
+17.09.2019
 
 Inkrafttreten
 01.08.2010
+01.01.2020
 
 Element
 Erlass
+§ 5 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2010 67
+G 2019-041
