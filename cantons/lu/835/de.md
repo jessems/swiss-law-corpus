@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835"
 title: "Kantonale Epidemienverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/835/versions/2937/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/835/versions/3519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11102"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Epidemienverordnung
 
 (KEpV)
 
-vom 22.11.2016 (Stand 01.01.2017)
+vom 22.11.2016 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -80,11 +80,15 @@ beschliesst:
 
 <sup>1</sup> Die Staatsanwaltschaft ist gemäss § 1 Absatz 3 der Verordnung über das Bestattungswesen vom 9. Dezember 2008[^7] die zuständige Behörde für die Ausstellung des Leichenpasses für den Transport von Leichen ins Ausland.
 
+###### § 7a \* Luzerner Polizei
+
+<sup>1</sup> Die Luzerner Polizei kontrolliert die gemäss § 29b des Gewerbepolizeigesetzes (GPG) vom 23. Januar 1995[^8] bewilligungspflichtigen Betriebe im Sexgewerbe auf die Einhaltung der Präventionsmassnahmen nach Artikel 27 EpV.
+
 # 3 Impfungen
 
 ###### § 8 Überprüfung des Impfstatus
 
-<sup>1</sup> Die Überprüfung des Impfstatus von Kindern und Jugendlichen im Sinn von Artikel 36 EpV erfolgt im Rahmen des schulärztlichen Dienstes nach § 51 des Gesundheitsgesetzes[^8].
+<sup>1</sup> Die Überprüfung des Impfstatus von Kindern und Jugendlichen im Sinn von Artikel 36 EpV erfolgt im Rahmen des schulärztlichen Dienstes nach § 51 des Gesundheitsgesetzes[^9].
 
 # 4 Datenbearbeitung
 
@@ -107,12 +111,14 @@ G 2016-55
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.11.2016 | 01.01.2017 | Erstfassung | G 2016-55 |
+| § 7a | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-054 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 22.11.2016 | 01.01.2017 | Erlass | Erstfassung | G 2016-55 |
+| 19.11.2019 | 01.01.2020 | § 7a | eingefügt | G 2019-054 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.1
@@ -121,4 +127,5 @@ G 2016-55
 [^5]: SR 818.101.1
 [^6]: SRL Nr. 800
 [^7]: SRL Nr. 840
-[^8]: SRL Nr. 800
+[^8]: SRL Nr. 955
+[^9]: SRL Nr. 800
