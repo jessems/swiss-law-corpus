@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "739"
 title: "Reklameverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/60093/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11369"
 format: "pdf"
 ---
 
 Nr. 739
 Reklameverordnung
-vom 3. Juni 1997 (Stand 1. Januar 2016)
+vom 3. Juni 1997 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 106 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember
@@ -39,8 +39,8 @@ Die Vorschriften dieser Verordnung gelten für alle Reklamen im Freien.
 
 2
 
-Vorbehalten bleiben die Vorschriften der Signalisationsverordnung für Strassenreklamen und der Verordnung über die technischen Anforderungen an Strassenfahrzeuge vom
-19. Juni 19954 für Reklamen an Fahrzeugen.
+Vorbehalten bleiben die Vorschriften der Signalisationsverordnung für Strassenreklamen und der Verordnung über die technischen Anforderungen an Strassenfahrzeuge
+vom 19. Juni 19954 für Reklamen an Fahrzeugen.
 
 1
 2
@@ -141,7 +141,7 @@ gemäss Absatz 1d bis höchstens 3,5 m² keiner Bewilligung bedürfen. *
 
 Bewilligungsbehörde
 
-Die Dienststelle Raum und Wirtschaft 5 erteilt die Bewilligungen für Reklamen, soweit
+Die Dienststelle Raum und Wirtschaft5 erteilt die Bewilligungen für Reklamen, soweit
 der Regierungsrat diese Kompetenz nicht auf Gesuch hin der Gemeinde übertragen hat.
 1
 
@@ -205,10 +205,9 @@ zu geben, zum Gesuch innert der gesetzten Frist Stellung zu nehmen. *
 
 Entscheid
 Die Bewilligungsbehörde entscheidet über das Reklamegesuch, sobald die Stellungnahmen der interessierten kantonalen Dienststellen vorliegen oder die dafür gesetzte
-Frist unbenützt abgelaufen ist. Vorbehalten bleiben die Vorschriften zur Koordination bei
-Baubewilligungsverfahren nach dem Planungs- und Baugesetz und bei Projektbewilligungsverfahren nach dem Strassengesetz vom 21. März 19956, nach dem Weggesetz
-vom 23. Oktober 19907 und nach dem Wasserbaugesetz vom 30. Januar 19798 sowie
-weitere Bewilligungen, insbesondere nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 (§ 29)9.
+Frist unbenützt abgelaufen ist. Vorbehalten bleiben die Vorschriften zur Koordination
+bei Baubewilligungsverfahren nach dem Planungs- und Baugesetz und bei Projektbewilligungsverfahren nach dem Strassengesetz vom 21. März 19956, nach dem Weggesetz
+vom 23. Oktober 19907 und nach dem Wasserbaugesetz vom 17. Juni 20198 sowie weitere Bewilligungen, insbesondere nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 (§ 29)9. *
 1
 
 2
@@ -230,7 +229,8 @@ nicht 90 Tage vor Ablauf der Geltungsdauer etwas anderes verfügt.
 
 2
 
-Die Bewilligungsbehörde kann eine Verlängerung im Sinn von Absatz 1 in der Bewilligung ausschliessen, wenn eine Reklame – etwa für örtliche Veranstaltungen oder für besondere Verkaufsangebote – nur für einen bestimmten Zeitraum vorgesehen ist.
+Die Bewilligungsbehörde kann eine Verlängerung im Sinn von Absatz 1 in der Bewilligung ausschliessen, wenn eine Reklame – etwa für örtliche Veranstaltungen oder für
+besondere Verkaufsangebote – nur für einen bestimmten Zeitraum vorgesehen ist.
 6
 7
 8
@@ -278,8 +278,8 @@ durch Reklamen nach Massgabe des Strassengesetzes vom 21. März 1995 (§ 25).
 § 14
 1
 
-Gegen alle in Anwendung dieser Verordnung getroffenen Entscheide kann innert 20 Tagen seit Zustellung beim Kantonsgericht 10 Verwaltungsgerichtsbeschwerde eingereicht
-werden.
+Gegen alle in Anwendung dieser Verordnung getroffenen Entscheide kann innert 20
+Tagen seit Zustellung beim Kantonsgericht10 Verwaltungsgerichtsbeschwerde eingereicht werden.
 
 10
 
@@ -333,8 +333,7 @@ insbesondere zum Schutz des Ortsbildes, Ausnahmen gestatten kann.
 Grösse und Form
 Die Reklamen und die Reklameanschlagstellen dürfen weder übermässig gross noch
 sonst aussergewöhnlich auffallend sein. Insbesondere muss die Grösse von Reklamen
-und Reklameanschlagstellen an oder auf Gebäuden oder Anlagen in einem ausgewogenen Verhältnis zur Grösse und zur architektonischen Gestaltung der Fassade oder Anlage
-sowie zur Wirkungsdistanz stehen.
+und Reklameanschlagstellen an oder auf Gebäuden oder Anlagen in einem ausgewogenen Verhältnis zur Grösse und zur architektonischen Gestaltung der Fassade oder Anlage sowie zur Wirkungsdistanz stehen.
 1
 
 2
@@ -386,7 +385,7 @@ Für Reklamen im Bereich von Autobahnen und Autostrassen ist die Signalisationsv
 
 Aufsicht
 
-Das Bau-, Umwelt- und Wirtschaftsdepartement 11 übt die Aufsicht über das Reklamewesen aus.
+Das Bau-, Umwelt- und Wirtschaftsdepartement11 übt die Aufsicht über das Reklamewesen aus.
 1
 
 § 23
@@ -412,8 +411,9 @@ Die Bewilligungsbehörde kann Anordnungen treffen oder die Reklamebewilligung wi
 § 24
 
 Wiederherstellung des rechtmässigen Zustands
-Wer den Bestimmungen dieser Verordnung oder einer gestützt auf diese Verordnung erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage nicht erfüllt, hat
-auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
+Wer den Bestimmungen dieser Verordnung oder einer gestützt auf diese Verordnung
+erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage nicht erfüllt,
+hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
 1
 
 2
@@ -453,7 +453,7 @@ Für das Erlöschen der Bewilligung gelten sinngemäss die Vorschriften von § 1
 
 Aufhebung bisherigen Rechts
 
-Die Reklameverordnung des Kantons Luzern vom 8. September 1975 13 wird aufgehoben.
+Die Reklameverordnung des Kantons Luzern vom 8. September 197513 wird aufgehoben.
 1
 
 12
@@ -489,6 +489,7 @@ Ingress
 § 8 Abs. 3
 § 10 Abs. 2
 § 11
+§ 11 Abs. 1
 § 11 Abs. 3
 § 15 Abs. 1, d .
 § 15 Abs. 2
@@ -512,6 +513,7 @@ Beschlussdatum
 11.12.2007
 23.03.2004
 23.03.2004
+15.10.2019
 11.12.2007
 10.02.2006
 10.02.2006
@@ -535,6 +537,7 @@ Inkrafttreten
 01.01.2008
 01.04.2004
 01.04.2004
+01.01.2020
 01.01.2008
 01.03.2006
 01.03.2006
@@ -553,6 +556,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -581,6 +585,7 @@ G 2007 445
 G 2007 445
 G 2004 216
 G 2004 216
+G 2019-044
 G 2007 445
 G 2006 34
 G 2006 34
@@ -619,6 +624,7 @@ Beschlussdatum
 01.02.2011
 24.11.2015
 24.11.2015
+15.10.2019
 
 Inkrafttreten
 01.07.1997
@@ -642,6 +648,7 @@ Inkrafttreten
 15.02.2011
 01.01.2016
 01.01.2016
+01.01.2020
 
 Element
 Erlass
@@ -665,6 +672,7 @@ Ingress
 §6
 § 6 Abs. 1
 § 6 Abs. 2
+§ 11 Abs. 1
 
 Änderung
 Erstfassung
@@ -688,6 +696,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 1997 149
@@ -711,3 +720,4 @@ G 2007 445
 G 2011 74
 G 2015 346
 G 2015 346
+G 2019-044
