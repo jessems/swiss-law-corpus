@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/183047/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/194026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV A/21/1
 Kirchenordnung für die Evangelisch-Reformierte
 Landeskirche des Kantons Glarus
-Vom 24. Januar 1991 (Stand 15. November 2018)
+Vom 24. Januar 1991 (Stand 1. Januar 2020)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -142,16 +142,15 @@ An jedem Sonntag (dem Tag der Auferstehung Jesu Christi) und an den
 Feiertagen gemäss Artikel 4 findet in jeder Kirchgemeinde bzw. Pastorationsgemeinschaft ein Gottesdienst statt.
 2
 Ausnahmen:
-a. * Unter besonderen Umständen kann der Kirchenrat Gottesdienste auf
-andere Wochentage legen oder einzelne Gottesdienste ausfallen lassen.
+a. *
+Unter besonderen Umständen kann der Kirchenrat Gottesdienste
+auf andere Wochentage legen oder einzelne Gottesdienste ausfallen lassen.
 b.
 Am Landsgemeindesonntag findet kein Gottesdienst statt.
 c.
-Mehrere Kirchgemeinden können gemeinsam einzelne Gottesdienste
-durchführen.
+Mehrere Kirchgemeinden können gemeinsam einzelne Gottesdienste durchführen.
 d.
-Der Publikation der Gottesdienste und dem Fahrdienst ist die nötige
-Beachtung zu schenken.
+Der Publikation der Gottesdienste und dem Fahrdienst ist die nötige Beachtung zu schenken.
 1
 
 Art. 13
@@ -579,8 +578,8 @@ Dem Kirchenrat steht es frei, die Kirche
 a.
 für Abdankungen ohne Pfarrperson,
 b.
-für die Abdankung von Personen, die nicht der Landeskirche angehört
-haben, zur Verfügung zu stellen.
+für die Abdankung von Personen, die nicht der Landeskirche
+angehört haben, zur Verfügung zu stellen.
 2
 …… *
 1
@@ -845,7 +844,9 @@ Voraussetzungen
 Voraussetzungen zur Konfirmation sind:
 a.
 in der Regel die Taufe;
-b. * Besuch des kirchlichen Unterrichts oder einer entsprechenden kirchlichen Unterweisung;
+b. *
+Besuch des kirchlichen Unterrichts oder einer entsprechenden
+kirchlichen Unterweisung;
 c.
 Besuch von Jugendgottesdiensten;
 d.
@@ -909,8 +910,7 @@ zur Vertiefung des persönlichen Glaubens;
 b.
 zur Bewältigung besonderer Lebenssituationen;
 c.
-zur Auseinandersetzung mit aktuellen Zeitfragen im Spannungsfeld
-von Leben und Glauben.
+zur Auseinandersetzung mit aktuellen Zeitfragen im Spannungsfeld von Leben und Glauben.
 1
 
 14
@@ -1085,22 +1085,31 @@ Bestand
 Das Gebiet der Evangelisch-Reformierten Landeskirche des Kantons Glarus ist in folgende Kirchgemeinden eingeteilt:
 a.
 Bilten, umfassend das Dorf Bilten und die Gemeinde Schänis SG;
-b. * Niederurnen, umfassend die Dörfer Niederurnen und Oberurnen;
-c. * Kerenzen, umfassend die Dörfer Mühlehorn, Obstalden und Filzbach
-d. * ……
-e. * Mollis-Näfels, umfassend die Dörfer Mollis und Näfels;
+b. *
+Niederurnen, umfassend die Dörfer Niederurnen und Oberurnen;
+c. *
+Kerenzen, umfassend die Dörfer Mühlehorn, Obstalden und Filzbach
+d. *
+……
+e. *
+Mollis-Näfels, umfassend die Dörfer Mollis und Näfels;
 f.
 Netstal;
-g. * Glarus-Riedern, umfassend die Dörfer Glarus und Riedern;
+g. *
+Glarus-Riedern, umfassend die Dörfer Glarus und Riedern;
 h.
 Ennenda;
 i.
 Mitlödi;
-k. * Schwanden, umfassend die Dörfer Schwanden, Sool, Schwändi, Haslen, Nidfurn und teilweise Leuggelbach;
-l. * Grosstal, umfassend die Dörfer Leuggelbach (teilweise), Luchsingen,
-Betschwanden, Rüti, Braunwald und Linthal;
-m. * Matt-Engi, umfassend die Dörfer Matt und Engi;
-n. * Elm.
+k. *
+Schwanden, umfassend die Dörfer Schwanden, Sool, Schwändi,
+Haslen, Nidfurn und teilweise Leuggelbach;
+l. *
+Grosstal, umfassend die Dörfer Leuggelbach (teilweise), Luchsingen, Betschwanden, Rüti, Braunwald und Linthal;
+m. *
+Matt-Engi, umfassend die Dörfer Matt und Engi;
+n. *
+Elm.
 1
 
 17
@@ -1536,17 +1545,18 @@ Aufgaben
 Neben den in Artikel 16 der Kirchenverfassung aufgeführten Geschäften ist
 die Kirchgemeindeversammlung zuständig für:
 a.
-die Festsetzung der gottesdienstlichen Formen, soweit diese weder
-gesamtkirchlich geordnet noch dem Kirchenrat übertragen sind;
+die Festsetzung der gottesdienstlichen Formen, soweit diese weder gesamtkirchlich geordnet noch dem Kirchenrat übertragen
+sind;
 b.
 den allfälligen Erlass einer örtlichen Kirchenordnung;
 c.
 die Beschlussfassung über die Ergreifung des fakultativen Referendums gemäss Artikel 35 der Kirchenverfassung;
 d.
-die Beschlussfassung über die Ergreifung eines Initiativbegehrens gemäss Artikel 36 der Kirchenverfassung;
+die Beschlussfassung über die Ergreifung eines Initiativbegehrens
+gemäss Artikel 36 der Kirchenverfassung;
 e.
-die Ermächtigung des Kirchenrates zur Prozessführung namens der
-Kirchgemeinde;
+die Ermächtigung des Kirchenrates zur Prozessführung namens
+der Kirchgemeinde;
 f.
 die Festsetzung der Höhe der Finanzkompetenz des Kirchenrates;
 1
@@ -1554,8 +1564,11 @@ die Festsetzung der Höhe der Finanzkompetenz des Kirchenrates;
 24
 
 IV A/21/1
-g. * die Bestätigung einer durch den Kirchenrat als Pfarrprovisor oder
+g. *
+
+die Bestätigung einer durch den Kirchenrat als Pfarrprovisor oder
 Pfarrprovisorin angestellten Pfarrperson.
+
 Art. 140
 
 Antragsrecht
@@ -1623,7 +1636,8 @@ Der Kirchenrat erledigt alle Geschäfte, die nicht einem anderen Organ
 2
 Dem Kirchenrat obliegt es insbesondere:
 a.
-für die würdige Abhaltung der Gottesdienste und ihre zeitliche Festsetzung zu sorgen;
+für die würdige Abhaltung der Gottesdienste und ihre zeitliche
+Festsetzung zu sorgen;
 b.
 beim Abendmahl mitzuwirken;
 c.
@@ -1633,34 +1647,45 @@ Mission, Entwicklungszusammenarbeit und Ökumene zu fördern;
 e.
 die Traktanden der Kirchgemeindeversammlung vorzubereiten;
 f.
-die Beschlüsse der Kirchgemeindeversammlung und der kantonalen
-Kirchenorgane zu vollziehen;
-g. * die Pfarrpersonen, die weiteren Amtsinhaber und Amtsinhaberinnen
-sowie die Angestellten der Kirchgemeinde in der Erfüllung ihrer Aufgaben zu unterstützen und ihre Amtsführung zu überwachen. Bei Verdacht auf Widerhandlungen gegen die «Verhaltensgrundsätze zum
-Schutz der persönlichen Integrität im Bereich der kirchlichen Tätigkeit»
-oder bei Verdacht auf strafbares Verhalten sowie erheblichen Spannungen und Konflikten muss das Präsidium des kantonalen Kirchenrates umgehend informiert werden;
-h. * einen Pfarrprovisor oder eine Pfarrprovisorin anzustellen, wobei die
-Bestätigung durch die Kirchgemeindeversammlung vorbehalten bleibt;
+die Beschlüsse der Kirchgemeindeversammlung und der kantonalen Kirchenorgane zu vollziehen;
+g. *
+die Pfarrpersonen, die weiteren Amtsinhaber und Amtsinhaberinnen sowie die Angestellten der Kirchgemeinde in der Erfüllung ihrer Aufgaben zu unterstützen und ihre Amtsführung zu überwachen. Bei Verdacht auf Widerhandlungen gegen die «Verhaltensgrundsätze zum Schutz der persönlichen Integrität im Bereich der
+kirchlichen Tätigkeit» oder bei Verdacht auf strafbares Verhalten
+sowie erheblichen Spannungen und Konflikten muss das Präsidium des kantonalen Kirchenrates umgehend informiert werden;
+h. *
+einen Pfarrprovisor oder eine Pfarrprovisorin anzustellen, wobei
+die Bestätigung durch die Kirchgemeindeversammlung vorbehalten bleibt;
 i.
-den kirchlichen Unterricht zu beaufsichtigen und die kirchliche Kinderund Jugendarbeit sowie die Erwachsenenbildung zu fördern;
+den kirchlichen Unterricht zu beaufsichtigen und die kirchliche
+Kinder- und Jugendarbeit sowie die Erwachsenenbildung zu fördern;
 k.
-die Zusammenarbeit zwischen benachbarten Kirchgemeinden zu fördern;
+die Zusammenarbeit zwischen benachbarten Kirchgemeinden zu
+fördern;
 l.
-für den Unterhalt der gemeindeeigenen Gebäude und Liegenschaften
-zu sorgen;
-m. für eine angemessene Orientierung der Öffentlichkeit über das kirchliche Leben besorgt zu sein;
-n. * Fachlehrpersonen für den kirchlichen Religionsunterricht, einen Sekretär oder eine Sekretärin, Raumpflegepersonal sowie weitere stundenweise Beschäftigte anzustellen;
-o. * das Archiv der Kirchgemeinde zu führen und die Amtsübergaben von
-Kirchenratsmitgliedern, Pfarrpersonen und Angestellten zu vollziehen.
-Der kantonale Kirchenrat erlässt dazu ein Reglement;
+für den Unterhalt der gemeindeeigenen Gebäude und Liegenschaften zu sorgen;
+m.
+für eine angemessene Orientierung der Öffentlichkeit über das
+kirchliche Leben besorgt zu sein;
+n. *
+Fachlehrpersonen für den kirchlichen Religionsunterricht, einen
+Sekretär oder eine Sekretärin, Raumpflegepersonal sowie weitere
+stundenweise Beschäftigte anzustellen;
 1
 
 26
 
 IV A/21/1
-p. * die Kirchenrätetagungen zur Besprechung der Synodegeschäfte in Absprache mit den übrigen Kirchgemeinden zu organisieren und durchzuführen.
+o. *
+p. *
+
 Art. 145
 
+das Archiv der Kirchgemeinde zu führen und die Amtsübergaben
+von Kirchenratsmitgliedern, Pfarrpersonen und Angestellten zu
+vollziehen. Der kantonale Kirchenrat erlässt dazu ein Reglement;
+die Kirchenrätetagungen zur Besprechung der Synodegeschäfte in
+Absprache mit den übrigen Kirchgemeinden zu organisieren und
+durchzuführen.
 Wahlvorschriften und Konstituierung
 
 Für die Wahl der Kirchenräte und Kirchenrätinnen gelten die Bestimmungen des Gemeindegesetzes und des Gesetzes über die Wahlen und Abstimmungen. *
@@ -1708,6 +1733,9 @@ Die Beauftragten sind befugt, jederzeit Kontrollen des Rechnungswesens
 vorzunehmen.
 1
 
+27
+
+IV A/21/1
 Art. 150
 
 Unabhängigkeit
@@ -1715,9 +1743,6 @@ Unabhängigkeit
 Die Beauftragten sind vom Kirchenrat unabhängig und nur der Kirchgemeindeversammlung verantwortlich.
 1
 
-27
-
-IV A/21/1
 1.7. Angestellte und Beauftragte der Kirchgemeinde
 1.7.1. Allgemeine Bestimmungen
 Art. 151
@@ -1727,14 +1752,20 @@ Angestellte
 Angestellte der Kirchgemeinde sind insbesondere:
 a.
 Pfarrpersonen;
-b. * Pfarrprovisor und Pfarrprovisorin;
-c. * Sozialdiakon und -diakonin;
-d. * Fachlehrpersonen für den kirchlichen Religionsunterricht;
+b. *
+Pfarrprovisor und Pfarrprovisorin;
+c. *
+Sozialdiakon und -diakonin;
+d. *
+Fachlehrpersonen für den kirchlichen Religionsunterricht;
 e.
 Sozialarbeiter und Sozialarbeiterin;
-f. * Kirchenmusiker und Kirchenmusikerinnen;
-g. * Sigrist und Sigristin;
-h. * andere, z. B. Jugendarbeiter und Jugendarbeiterin.
+f. *
+Kirchenmusiker und Kirchenmusikerinnen;
+g. *
+Sigrist und Sigristin;
+h. *
+andere, z. B. Jugendarbeiter und Jugendarbeiterin.
 1
 
 Art. 152
@@ -1764,17 +1795,18 @@ Pfarrpersonen können ihren Rücktritt auf Ende eines Monats, unter Einhaltung e
 2
 Weitere Angestellte, die durch die Kirchgemeindeversammlung gewählt
 worden sind, können ihren Rücktritt auf Ende eines Monats, unter Einhaltung einer Kündigungsfrist von drei Monaten einreichen.
-3
-Bei Personen, die durch den Kirchenrat eingestellt worden sind, kann während einer Probezeit von drei Monaten das Dienstverhältnis beidseitig auf
-das Ende der Woche, welche der Kündigung folgt, aufgelöst werden. Nach
-Ablauf der Probezeit kann das Dienstverhältnis beidseitig auf das Ende des
-dritten der Kündigung folgenden Monats aufgelöst werden. Die Abkürzung
-der Kündigungsfrist im gegenseitigen Einvernehmen bleibt vorbehalten.
 1
 
 28
 
 IV A/21/1
+Bei Personen, die durch den Kirchenrat eingestellt worden sind, kann während einer Probezeit von drei Monaten das Dienstverhältnis beidseitig auf
+das Ende der Woche, welche der Kündigung folgt, aufgelöst werden. Nach
+Ablauf der Probezeit kann das Dienstverhältnis beidseitig auf das Ende des
+dritten der Kündigung folgenden Monats aufgelöst werden. Die Abkürzung
+der Kündigungsfrist im gegenseitigen Einvernehmen bleibt vorbehalten.
+3
+
 Art. 155 * Verletzung von Amts- und Berufspflichten
 Angestellte der Kirchgemeinde, die ihre Amts- und Berufspflichten vorsätzlich oder fahrlässig vernachlässigen oder verletzen oder gegen die Verhaltensgrundsätze zum Schutz der persönlichen Integrität im Bereich der kirchlichen Tätigkeit verstossen, werden disziplinarisch bestraft.
 1
@@ -1818,10 +1850,14 @@ bei Verdacht des Verstosses gegen die Verhaltensgrundsätze zum
 Schutz der persönlichen Integrität.
 Das Präsidium des kantonalen Kirchenrates entscheidet, ob die Disziplinarbehörde für die Untersuchung Fachpersonen beizuziehen hat. Im Übrigen
 bleiben Zuständigkeiten der Disziplinarbehörde unberührt.
-3
+1
+
+29
+
+IV A/21/1
 Bis zum Entscheid der Disziplinarbehörde ist das Gehalt der angestellten
 Person weiterhin auszurichten.
-1
+3
 
 Art. 158 * Beschwerde
 Gegen Beschlüsse und Entscheide der Disziplinarbehörde kann gemäss
@@ -1829,9 +1865,6 @@ Artikel 20 der Kirchenverfassung beim kantonalen Kirchenrat Beschwerde
 erhoben werden. Das Präsidium hat in den Ausstand zu treten, sofern es gestützt auf Artikel 157 Absatz 2 Kirchenordnung am Verfahren beteiligt war.
 1
 
-29
-
-IV A/21/1
 Art. 159
 
 Ferienanspruch
@@ -1851,6 +1884,11 @@ Eventuelle Leistungen aus Versicherungsansprüchen, deren Prämien die
 Angestellten nicht selber bezahlt haben, fallen der Kirchgemeinde zu.
 1
 
+Art. 160a * Berufliche Vorsorge
+Die berufliche Vorsorge gemäss Bundesgesetz über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge (BVG) der Angestellten der Kirchgemeinden und der Landeskirche regelt die Synode auf dem Verordnungsweg.
+1
+
 1.7.2. Pfarrpersonen
 Art. 161
 
@@ -1867,34 +1905,37 @@ Für besondere Gemeindeaufgaben oder zur Entlastung von Pfarrpersonen
 können andere Dienststellen geschaffen werden.
 1
 
+30
+
+IV A/21/1
 Art. 162
 
 Verantwortung in der Gemeinde
 
 Den Pfarrpersonen obliegt die Verantwortung für die folgenden Aufgabenbereiche: *
 a.
-Gottesdienst und kirchliche Handlungen: Zusätzlich zur eigenen Verkündigungstätigkeit sollen auch andere Gemeindeglieder zur Mitgestaltung gottesdienstlicher Feiern eingeladen und angeleitet werden.
-Die Gestaltung des Jugendgottesdienstes und die Vorbereitung der
-Sonntagsschule gehören mit in diesen Aufgabenbereich.
+Gottesdienst und kirchliche Handlungen: Zusätzlich zur eigenen
+Verkündigungstätigkeit sollen auch andere Gemeindeglieder zur
+Mitgestaltung gottesdienstlicher Feiern eingeladen und angeleitet
+werden. Die Gestaltung des Jugendgottesdienstes und die Vorbereitung der Sonntagsschule gehören mit in diesen Aufgabenbereich.
 b.
 Seelsorge und Diakonie: Diese gehören zur Aufgabe der ganzen
-Gemeinde. Die Pfarrpersonen sind angehalten, über die eigenen Tätigkeiten hinaus Gemeindeglieder und Gruppen in diese Dienste einzuführen und sie in ihrer Arbeit zu begleiten.
+Gemeinde. Die Pfarrpersonen sind angehalten, über die eigenen
+Tätigkeiten hinaus Gemeindeglieder und Gruppen in diese Dienste
+einzuführen und sie in ihrer Arbeit zu begleiten.
 c.
-Gemeindeaufbau: Durch das Engagement in Jugendarbeit und Erwachsenenbildung. Durch die Betreuung der Mitarbeiterinnen und Mitarbeiter sowie die Animation von Gruppen und Projekten trägt die
-Pfarrperson zum Aufbau einer mündigen Kirchgemeinde bei.
-1
-
-30
-
-IV A/21/1
-Unterweisung: Der Konfirmandenunterricht wird üblicherweise von der
-Pfarrperson erteilt. Für die Gestaltung dieses Unterrichts wie auch für
-die weitere kirchliche Unterweisung können andere Personen zugezogen werden.
+Gemeindeaufbau: Durch das Engagement in Jugendarbeit und Erwachsenenbildung. Durch die Betreuung der Mitarbeiterinnen und
+Mitarbeiter sowie die Animation von Gruppen und Projekten trägt
+die Pfarrperson zum Aufbau einer mündigen Kirchgemeinde bei.
+d.
+Unterweisung: Der Konfirmandenunterricht wird üblicherweise von
+der Pfarrperson erteilt. Für die Gestaltung dieses Unterrichts wie
+auch für die weitere kirchliche Unterweisung können andere Personen zugezogen werden.
 2
 Zu den administrativen Aufgaben der Pfarrperson gehört insbesondere
 auch die Führung der Kirchenbücher und des pfarramtlichen Archivs. Der
 kantonale Kirchenrat erlässt dazu ein Reglement. *
-d.
+1
 
 Art. 163
 
@@ -1920,6 +1961,9 @@ Vor der Übernahme von Ämtern oder zeitraubenden Aufgaben sowie für
 besoldete Nebenbeschäftigungen haben Pfarrpersonen die Bewilligung ihres Kirchenrates einzuholen.
 1
 
+31
+
+IV A/21/1
 Art. 165
 
 Erfüllung der Aufgaben, Freisonntage, Kanzeltausch
@@ -1944,16 +1988,12 @@ Pfarrpersonen sind zuständig und verantwortlich für die Gottesdienste und
 Amtshandlungen in ihrer Gemeinde und für Mitglieder ihrer Gemeinde. *
 2
 In einer anderen Kirchgemeinde dürfen Pfarrpersonen nur mit dem Einverständnis der zuständigen Pfarrperson oder des entsprechenden Kirchenrates Amtshandlungen übernehmen.
-1
-
-31
-
-IV A/21/1
+3
 Wendet sich ein Mitglied einer anderen Kirchgemeinde an sie, so ist eine
 allfällige Amtshandlung in der eigenen Gemeinde dem Pfarramt jener Kirchgemeinde mitzuteilen.
 4
 Pfarrpersonen dürfen ohne Einwilligung der zuständigen Kirchenräte Kinder und Jugendliche, die nicht in ihrer Gemeinde wohnen, nicht in den Reli gionsunterricht aufnehmen oder konfirmieren.
-3
+1
 
 Art. 167
 
@@ -1983,10 +2023,14 @@ Vermittlung in Konflikten
 Spannungen zwischen Pfarrpersonen und Kirchgemeinde soll der Kirchenrat durch ein offenes Gespräch zu lösen versuchen. Kommt es auf diese
 Weise zu keiner Verständigung, ist das Dekanat zur Vermittlung heranzuziehen. Gelingt kein Ausgleich, unterbreitet der Kirchenrat die Angelegenheit
 dem kantonalen Kirchenrat. *
-2
+1
+
+32
+
+IV A/21/1
 Der kantonale Kirchenrat kann zur Abklärung von Streitigkeiten und zur
 Konfliktregelung eine unabhängige Person oder eine Kommission beauftragen.
-1
+2
 
 Art. 170
 
@@ -2004,11 +2048,7 @@ Art. 171
 Wahl und Pfarrinstallation
 
 Sich bewerbende Personen können zur Wahl in eine Kirchgemeinde vorgeschlagen werden, wenn der kantonale Kirchenrat ihre Wahlfähigkeit festgestellt und die Wählbarkeit erteilt hat. *
-1
-
-32
-
-IV A/21/1
+2
 Sich bewerbende Personen mit einem ausländischen Ausbildungsabschluss sind nach Abklärung ihrer Wahlfähigkeit durch den kantonalen Kirchenrat während zwei Jahren provisorisch anzustellen. Ihre Wählbarkeit wird
 vom kantonalen Kirchenrat erst nach Bestehen eines Kolloquiums beurteilt.
 Der kantonale Kirchenrat erlässt Ausführungsbestimmungen. *
@@ -2019,7 +2059,7 @@ Pfarrinstallation zur Amtseinführung fest. Bei diesem Anlass haben die
 Gewählten das Gelübde treuer Amtsführung abzulegen, sofern sie nicht
 schon bisher im Dienst der Evangelisch-Reformierten Landeskirche des
 Kantons Glarus gestanden sind. *
-2
+1
 
 Art. 172
 
@@ -2032,80 +2072,88 @@ Art. 173 * Besoldung, Sozialversicherung, Abzug für Amtswohnung, Spesen, Anstel
 Die Synode regelt auf dem Verordnungsweg die Besoldung sowie die Sozialversicherung der Pfarrpersonen.
 2
 Der kantonale Kirchenrat regelt:
-a. * die Miete für die Amtswohnung in Absprache mit dem Steueramt
+a. *
+die Miete für die Amtswohnung in Absprache mit dem Steueramt
 b.
 die Spesenentschädigung sowie
-c. * die Anstellungsbedingungen der Pfarrperson. Der kantonale Kirchenrat
-erstellt einen Musteranstellungsvertrag und ein Pflichtenheft, welche
-unter Vorbehalt abweichender Vertragsbestimmungen für die Kirchgemeinden verbindlich sind. Der Entwurf des Anstellungsvertrags ist dem
-kantonalen Kirchenrat zur Stellungnahme zuzustellen.
-3
-Grundlage des Vorsorgeschutzes bilden die Statuten und das Reglement
-der Pensionskasse PERKOS und die ergänzenden Verordnungen der Synode.
-4
-Pfarrpersonen sind verpflichtet, in der von der Gemeinde zur Verfügung gestellten Amtswohnung Wohnsitz zu nehmen.
-1
-
-Art. 174
-
-Rücktritt
-
-Auf den Eintritt des AHV-Alters sind Pfarrpersonen verpflichtet, vom Pfarramt zurückzutreten.
-2
-Bei Pfarrermangel oder für Stellvertretungsaufgaben können sie als Pfarrprovisor oder Pfarrprovisorin beauftragt werden.
 1
 
 33
 
 IV A/21/1
+c. *
+
+die Anstellungsbedingungen der Pfarrperson. Der kantonale Kirchenrat erstellt einen Musteranstellungsvertrag und ein Pflichtenheft, welche unter Vorbehalt abweichender Vertragsbestimmungen
+für die Kirchgemeinden verbindlich sind. Der Entwurf des Anstellungsvertrags ist dem kantonalen Kirchenrat zur Stellungnahme
+zuzustellen.
+
+…… *
+Pfarrpersonen sind verpflichtet, in der von der Gemeinde zur Verfügung gestellten Amtswohnung Wohnsitz zu nehmen.
+3
+4
+
+Art. 174
+
+Rücktritt
+
+Die ordentliche Pensionierung erfolgt auf Ende des Monats, in welchem
+das ordentliche Rücktrittsalter gemäss Vorsorgereglement der Pensionskasse erreicht wird. *
+2
+Bei Pfarrermangel oder für Stellvertretungsaufgaben können sie als Pfarrprovisor oder Pfarrprovisorin beauftragt werden.
+3
 Beim Tod von im Amt stehenden Pfarrpersonen wird die Barbesoldung
 noch für den laufenden und die folgenden drei Monate ausgerichtet. Die hinterbliebene Familie ist berechtigt, die Amtswohnung bis zu einem halben
 Jahr weiter zu benützen.
-3
-
-Art. 175 * Kurze Weiterbildung
-Pfarrpersonen sind verpflichtet, sich regelmässig weiterzubilden. Sie haben
-Anrecht auf sogenannte kurze Weiterbildung im Umfang von einer Woche
-bzw. fünf ganzen oder zehn halben Tagen pro Jahr. Vor- oder Nachmittags kurse gelten als halbe Tage.
-2
-In den ersten fünf Amtsjahren sind Amtseinsteigerinnen und Amtseinsteiger zur Weiterbildung gemäss der Ordnung des Konkordats für Weiterbildung in den ersten fünf Amtsjahren (WEA) verpflichtet. *
-3
-Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
 1
 
-Art. 176 * Vertiefte Weiterbildung und Langzeitweiterbildung
-Für die Berechnung des Anrechts auf vertiefte Weiterbildung oder
-Langzeitweiterbildung wird die Anstellungszeit von Pfarrpersonen in einen
-Zehn-Jahres-Zyklus eingeteilt. Der Zyklus beginnt nach einer allfälligen fünf jährigen WEA-Zeit. Ein erneuter Zehn-Jahres-Zyklus beginnt erst nach Beendigung der vertieften Weiterbildung oder der Langzeitweiterbildung.
+Art. 175 * Weiterbildung *
+Pfarrpersonen sind verpflichtet, sich regelmässig weiterzubilden. Sie haben
+dem kantonalen Kirchenrat jährlich über ihre absolvierte Weiterbildung Bericht zu erstatten. *
+2–3
+…… *
+1
+
+Art. 175a * Kurze Weiterbildung
+Pfarrpersonen haben Anrecht auf eine kurze Weiterbildung von fünf ganzen
+oder zehn halben Tagen pro Jahr.
 2
-Ab Beginn des zehnten Jahres im Dienst der Glarner Kirche besteht die
-einmalige Möglichkeit für eine vertiefte Weiterbildung. Diese umfasst maximal vier Monate oder 17 Wochen. *
+In den ersten fünf Amtsjahren sind Amtseinsteigerinnen und Amtseinsteiger zur Weiterbildung gemäss der «Ordnung des Konkordats für die Weiterbildung in den ersten fünf Amtsjahren» (WEA) verpflichtet. In dieser Zeit besteht kein Anrecht auf zusätzliche kurze Weiterbildung.
 3
-Ein Teil oder der ganze Anspruch auf vertiefte Weiterbildung kann mit Beginn des achten Jahres als Langzeitweiterbildung bezogen werden. In einem
-weiteren Zehn-Jahres-Zyklus besteht nur die Möglichkeit zur Langzeitweiterbildung. Wird eine vertiefte Weiterbildung oder Langzeitweiterbildung bezogen, kann kein Anrecht auf zusätzliche kurze Weiterbildung geltend gemacht werden.
-4
-Anrecht auf eine vertiefte Weiterbildung oder Langzeitweiterbildung hat,
-wer in den vorangehenden zehn Jahren mindestens fünf Wochen ausgewiesene Weiterbildung belegt hat.
-5
-Pfarrpersonen können in einem Zehn-Jahres-Zyklus bei normaler Besoldung insgesamt höchstens 26 Wochen Weiterbildung beziehen. *
-6
-Pfarrpersonen, die als Amtseinsteigerinnen und Amtseinsteiger in eine
-Glarner Kirchgemeinde gewählt werden, haben erst nach Ablauf der WEAJahre Anrecht auf weitere Weiterbildung.
-7
-Die obere Altersgrenze für vertiefte Weiterbildung oder Langzeitweiterbildung beträgt 60 Jahre.
-8
-Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
+Die Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
+1
+
+Art. 176 * Vertiefte Weiterbildung *
+Ab Beginn des zehnten Jahres im Pfarramt, wovon fünf Jahre in der Glarner Kirche, haben Pfarrpersonen das Anrecht auf eine vertiefte Weiterbildung. *
 1
 
 34
 
 IV A/21/1
+Diese hat einen maximalen Umfang von insgesamt 17 Wochen effektiver
+Ausbildungszeit. Besteht sie aus mehreren Einheiten, so liegen die erste und
+letzte Einheit höchstens drei Jahre auseinander. Der kantonale Kirchenrat
+kann in begründeten Ausnahmefällen einen vorzeitigen Beginn, eine längere
+effektive Ausbildungszeit oder eine verlängerte Spanne von Anfang und
+Ende bewilligen. *
+3
+Der voraussichtliche Abschluss einer vertieften Weiterbildung hat vor der
+Vollendung des 60. Altersjahres zu erfolgen. *
+4
+Solange die vertiefte Weiterbildung bezogen wird, besteht kein Anrecht auf
+zusätzliche kurze Weiterbildung. *
+5
+Eine weitere vertiefte Weiterbildung ist frühestens zehn Jahre nach Abschluss einer vertieften Weiterbildung möglich. *
+6
+Die Einzelheiten regelt der kantonale Kirchenrat in einem Reglement. *
+7–8
+…… *
+2
+
 1.7.3. …… *
-Art. 177 * ……
-Art. 178 * ……
-Art. 179 * ……
-Art. 180 * ……
-Art. 181 * ……
+Art. 177–181 *
+
+……
+
 1.7.4. Sozialdiakone und Sozialdiakoninnen, Sozialarbeiter und
 Sozialarbeiterinnen, Fachlehrpersonen für den kirchlichen
 Religionsunterricht, Jugendarbeiter und Jugendarbeiterinnen *
@@ -2125,6 +2173,9 @@ Die Ausbildung von Sozialdiakonen und Sozialdiakoninnen hat der «Übereinkunft 
 Sich bewerbende Personen können als Sozialdiakone oder Sozialdiakoninnen angestellt werden, wenn der kantonale Kirchenrat ihre Ausbildungsabschlüsse überprüft und die Zulassung zur Anstellung erteilt hat.
 1
 
+35
+
+IV A/21/1
 Art. 182b * Ausbildung Religionsunterricht, Prüfung der Ausbildung *
 Das Erteilen von kirchlichem Religionsunterricht setzt eine entsprechende
 Ausbildung voraus.
@@ -2133,9 +2184,6 @@ Sich bewerbende Personen können als Religionsfachlehrpersonen angestellt werden
 und der kantonale Kirchenrat die Zulassung zur Anstellung erteilt hat.
 1
 
-35
-
-IV A/21/1
 Art. 183
 
 Einsetzung
@@ -2159,12 +2207,11 @@ Sie üben ihre Tätigkeit in enger Zusammenarbeit mit dem Pfarramt aus.
 
 Art. 184a * Weiterbildung
 Sozialdiakone und Sozialdiakoninnen sowie Fachlehrpersonen für den
-kirchlichen Regligionsunterricht sind verpflichtet, sich regelmässig weiterzubilden. Sie haben Anrecht auf sogenannte kurze Weiterbildung. Bei einem
-100-Prozent-Pensum beträgt diese eine Woche bzw. fünf ganze oder zehn
-halbe Tage pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage. *
+kirchlichen Religionsunterricht sind verpflichtet, sich regelmässig weiterzubilden. Sie haben Anrecht auf eine kurze Weiterbildung gemäss Artikel
+175a. *
 2
 Auf Gesuch hin können der Arbeitgeber und der kantonale Kirchenrat über
-den Besuch vertiefter Weiterbildung oder Langzeitweiterbildung befinden.
+den Besuch vertiefter Weiterbildung befinden. *
 3
 Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
 1
@@ -2175,7 +2222,7 @@ Besoldung
 
 Der kantonale Kirchenrat ordnet die Besoldungsfragen in einem besonderen Reglement.
 2
-Wenn möglich sollen diese Angestellten der Pensionskasse PERKOS angeschlossen werden.
+…… *
 1
 
 Art. 186
@@ -2207,7 +2254,7 @@ Gemeindegesang und die liturgische Gestaltung des Gottesdienstes mitverantwortli
 
 Art. 189
 
-Pflichtenheft, Besoldung und Pensionskasse *
+Pflichtenheft, Besoldung und berufliche Vorsorge *
 
 Die Kirchgemeinde erstellt für die vom Kirchenmusiker gewünschten
 Dienste ein detailliertes Pflichtenheft. Daraus leiten sich die Stellenprozente
@@ -2215,7 +2262,7 @@ und die Besoldung ab. *
 2
 Die Synode ordnet die Besoldungsfragen in einer besonderen Verordnung. *
 3
-Wenn möglich sollen diese Angestellten der Pensionskasse PERKOS angeschlossen werden. *
+…… *
 1
 
 Art. 189a * Weiterbildung
@@ -2242,21 +2289,22 @@ kirchlichen Unterricht.
 
 Art. 191
 
-Pflichtenheft
+Pflichtenheft, Besoldung und berufliche Vorsorge *
 
-Im Übrigen werden ihre Aufgaben durch ein vom Kirchenrat aufgestelltes
-Pflichtenheft geregelt.
+Die Aufgaben wie die Besoldung werden vom Kirchenrat in einem Anstellungsvertrag geregelt. *
+1
+
+Art. 192 * Weiterbildung
+Sigristinnen und Sigristen wird empfohlen, sich regelmässig weiterzubilden. Sie haben Anrecht auf sogenannte kurze Weiterbildung. Bei einem 100Prozent-Pensum beträgt diese eine Woche bzw. fünf ganze oder zehn halbe
+Tage pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage.
 1
 
 37
 
 IV A/21/1
-Art. 192 * Weiterbildung
-Sigristinnen und Sigristen wird empfohlen, sich regelmässig weiterzubilden. Sie haben Anrecht auf sogenannte kurze Weiterbildung. Bei einem 100Prozent-Pensum beträgt diese eine Woche bzw. fünf ganze oder zehn halbe
-Tage pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage.
 2
+
 Einzelheiten regelt der Kirchenrat im Arbeitsvertrag. *
-1
 
 1.7.7. Andere Dienste
 Art. 193
@@ -2299,18 +2347,17 @@ Die Evangelisch-Reformierte Landeskirche bezeugt die Herrschaft Gottes
 über alle Lebensbereiche.
 2
 Sie setzt sich ein für die Erhaltung der Schöpfung.
-1
-
-38
-
-IV A/21/1
+3
 Auf dem Grundsatz der Freiheit und der Gleichberechtigung aller Menschen tritt sie ein für eine Gerechtigkeit, die sich vor allem gegenüber den
 Schwächeren zu bewähren hat.
 4
 Sie engagiert sich für die Erhaltung und Förderung von Frieden und für die
 Verminderung von Gewalt.
-3
+1
 
+38
+
+IV A/21/1
 Art. 196
 
 Wahrnehmung der Verantwortung
@@ -2325,12 +2372,13 @@ Sie leistet konkrete Beiträge zur Linderung sozialer Probleme insbesondere
 durch:
 1.
 ihre regionalen Dienste;
-2. * Einsitz in der Stiftung Beratungs- und Therapiestelle Sonenhügel
+2. *
+Einsitz in der Stiftung Beratungs- und Therapiestelle Sonenhügel
 (BTS);
-3. * ……
-4. * ……
-5. * die Mitgliedschaft in den Vereinen «ALOJOB» und «Schuldenberatung
-Glarnerland».
+3.–4. *
+……
+5. *
+die Mitgliedschaft in den Vereinen «ALOJOB» und «Schuldenberatung Glarnerland».
 4
 Sie wirkt mit an der Lösung neu entstehender sozialer und ökologischer
 Probleme.
@@ -2361,14 +2409,13 @@ Sie bemüht sich um aktive Beziehungen zur evangelischen Allianz.
 5
 Sie bemüht sich um den Dialog mit Menschen, die dem traditionellen
 Angebot der Kirche kritisch gegenüberstehen und mit heutigen Glaubensaussagen und Frömmigkeitsformen Mühe bekunden.
+6
+Sie erwartet von allen Verantwortlichen der Kirche eine offene und tolerante Haltung in Glaubensfragen.
 1
 
 39
 
 IV A/21/1
-Sie erwartet von allen Verantwortlichen der Kirche eine offene und tolerante Haltung in Glaubensfragen.
-6
-
 2.1.3. Verantwortung gegenüber den gemeinsamen Aufgaben des
 schweizerischen Protestantismus
 Art. 199
@@ -2388,19 +2435,28 @@ Wahrnehmung der Verantwortung
 Die Evangelisch-Reformierte Landeskirche ist insbesondere Mitglied
 1.
 der Evangelisch-reformierten Kirche Schweiz und der ihr angeschlossenen oder unterstellten Werke;
-2. * der Deutschschweizerischen Kirchenkonferenz KIKO;
-3. * der Reformierten Medien;
-4. * ……
-5. * der Liturgie- und Gesangbuchkonferenz;
-6. * ……
-7. * des Konkordats für die Ausbildung der reformierten Pfarrpersonen und
-ihre Zulassung in den Kirchendienst.
+2. *
+der Deutschschweizerischen Kirchenkonferenz KIKO;
+3. *
+der Reformierten Medien;
+4. *
+……
+5. *
+der Liturgie- und Gesangbuchkonferenz;
+6. *
+……
+7. *
+des Konkordats für die Ausbildung der reformierten Pfarrpersonen
+und ihre Zulassung in den Kirchendienst.
 2
 Die Evangelisch-Reformierte Landeskirche unterstützt in erster Linie die
 Arbeit
-1. * ……
-2. * der Protestantischen Solidarität Schweiz und der Reformationsstiftung;
-3. * des Verbandes Kind und Kirche.
+1. *
+……
+2. *
+der Protestantischen Solidarität Schweiz und der Reformationsstiftung;
+3. *
+des Verbandes Kind und Kirche.
 3
 …… *
 1
@@ -2432,24 +2488,25 @@ Zweck der Kasse
 
 Die Kasse der Evangelisch-Reformierten Landeskirche dient folgenden
 Zwecken:
-a. * Gewährleistung der gesamtkirchlichen Aufgaben, den regionalen
+a. *
+Gewährleistung der gesamtkirchlichen Aufgaben, den regionalen
 Diensten und ständigen Aufträgen;
-b. * Unterstützung der Aufgaben der Kirchgemeinden durch einen Finanzausgleich unter den Kirchgemeinden;
-c. * ……
-c1. * Verwaltung der Reformierten Landeskirche des Kantons Glarus;
+b. *
+Unterstützung der Aufgaben der Kirchgemeinden durch einen Finanzausgleich unter den Kirchgemeinden;
+c. *
+……
+c1. *
+Verwaltung der Reformierten Landeskirche des Kantons Glarus;
 d.
-Unterstützung der Weiterbildung von kirchlichen Mitarbeitern und Mitarbeiterinnen;
-e. * Leistung von Pflichtbeiträgen gemäss den Beschlüssen der Synode;
-1. * ……
-2. * ……
-3. * ……
-4. * ……
-f. * Leistung von Beiträgen gemäss den Beschlüssen des kantonalen Kirchenrates;
-1. * ……
-2. * ……
+Unterstützung der Weiterbildung von kirchlichen Mitarbeitern und
+Mitarbeiterinnen;
+e. *
+Leistung von Pflichtbeiträgen gemäss den Beschlüssen der Synode;
+f. *
+Leistung von Beiträgen gemäss den Beschlüssen des kantonalen
+Kirchenrates;
 g.
-Finanzierung weiterer von der Synode oder vom kantonalen Kirchenrat
-beschlossener einmaliger oder wiederkehrender Ausgaben.
+Finanzierung weiterer von der Synode oder vom kantonalen Kirchenrat beschlossener einmaliger oder wiederkehrender Ausgaben.
 1
 
 Art. 204
@@ -2457,7 +2514,8 @@ Art. 204
 Einnahmen
 
 Die Einnahmen der Kasse der Evangelisch-Reformierten Landeskirche bestehen aus
-a. * den von der Synode beschlossenen Abgaben;
+a. *
+den von der Synode beschlossenen Abgaben;
 b.
 den von der Synode beschlossenen Steuerbeiträgen der Kirchgemeinden;
 c.
@@ -2473,17 +2531,16 @@ Bezahlung der Gemeindebeiträge
 Die Steuerbeiträge der Kirchgemeinden gemäss Artikel 204 Buchstabe b
 werden jeweils von der Synode in Prozenten der einfachen Steuer gemäss
 der Steuergesetzgebung des Kantons Glarus beschlossen. *
+2
+Diese Beiträge sind bis spätestens Ende März der Kasse der EvangelischReformierten Landeskirche zu überweisen. *
 1
 
+Art. 206–208 *
+
+……
 41
 
 IV A/21/1
-Diese Beiträge sind bis spätestens Ende März der Kasse der EvangelischReformierten Landeskirche zu überweisen. *
-2
-
-Art. 206 * ……
-Art. 207 * ……
-Art. 208 * ……
 Art. 208a * Sonderrechnung Finanzausgleich
 Die Evangelisch-Reformierte Landeskirche unterhält eine Sonderrechnung
 Finanzausgleich für folgende Zwecke:
@@ -2523,9 +2580,6 @@ Der Bestand und die Rechte der Aktivbürgerschaft sind in den Artikeln 33–
 39 der Kirchenverfassung niedergelegt.
 1
 
-42
-
-IV A/21/1
 2.2.2. Synode
 Art. 211
 
@@ -2536,6 +2590,9 @@ Die Zusammensetzung und die Aufgaben der Synode sind aus den Artikeln 40–47 de
 Die Synode erlässt die in dieser Kirchenordnung aufgeführten Verordnungen.
 1
 
+42
+
+IV A/21/1
 Art. 212
 
 Verteilung der Gemeindevertreter und Gemeindevertreterinnen
@@ -2543,19 +2600,22 @@ Verteilung der Gemeindevertreter und Gemeindevertreterinnen
 Die Verteilung der 50 Vertreter und Vertreterinnen der Kirchgemeinden wird
 nach folgendem Verfahren ermittelt:
 a.
-Erste Verteilung: Die Zahl der evangelischen Wohnbevölkerung des
-Kantons wird durch 50 geteilt. Das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die erste Verteilung massgebend. Jede Kirchgemeinde, deren Mitglieder diese Zahl nicht erreichen, erhält einen
-Sitz, scheidet aber für die weitere Verteilung aus.
+Erste Verteilung: Die Zahl der evangelischen Wohnbevölkerung
+des Kantons wird durch 50 geteilt. Das auf die nächste ganze Zahl
+aufgerundete Ergebnis ist für die erste Verteilung massgebend.
+Jede Kirchgemeinde, deren Mitglieder diese Zahl nicht erreichen,
+erhält einen Sitz, scheidet aber für die weitere Verteilung aus.
 b.
-Zweite Verteilung: Die Zahl der evangelischen Wohnbevölkerung der
-verbleibenden Kirchgemeinden wird durch die Zahl der noch nicht zugeteilten Sitze geteilt. Das auf die nächste ganze Zahl aufgerundete
-Ergebnis ist für die zweite Verteilung massgebend. Jede Kirchgemeinde erhält nun soviele Sitze, als die neue Verteilungszahl in ihrer Mitgliederzahl enthalten ist.
+Zweite Verteilung: Die Zahl der evangelischen Wohnbevölkerung
+der verbleibenden Kirchgemeinden wird durch die Zahl der noch
+nicht zugeteilten Sitze geteilt. Das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die zweite Verteilung massgebend.
+Jede Kirchgemeinde erhält nun soviele Sitze, als die neue Verteilungszahl in ihrer Mitgliederzahl enthalten ist.
 c.
-Restverteilung: Die restlichen Sitze werden auf die Kirchgemeinden mit
-den grössten Restzahlen verteilt. Erreichen zwei oder mehrere Kirchgemeinden die gleiche Restzahl, so wird der letzte Sitz derjenigen
-Kirchgemeinde zugeteilt, die nach der Teilung ihrer Mitgliederzahl
-durch die für die erste Verteilung massgebende Zahl den grössten
-Rest aufwies.
+Restverteilung: Die restlichen Sitze werden auf die Kirchgemeinden mit den grössten Restzahlen verteilt. Erreichen zwei oder
+mehrere Kirchgemeinden die gleiche Restzahl, so wird der letzte
+Sitz derjenigen Kirchgemeinde zugeteilt, die nach der Teilung ihrer
+Mitgliederzahl durch die für die erste Verteilung massgebende
+Zahl den grössten Rest aufwies.
 2
 Für die Verteilung ist das amtliche Ergebnis der letzten Volkszählung
 massgebend. Der kantonale Kirchenrat stellt nach jeder Volkszählung die
@@ -2578,9 +2638,6 @@ Gesamteinnahmen des letzten Rechnungsjahres übersteigen, unterstehen
 dem fakultativen Referendum.
 1
 
-43
-
-IV A/21/1
 2.2.3. Kantonaler Kirchenrat
 Art. 215
 
@@ -2589,25 +2646,29 @@ Hinweis
 Für die Zusammensetzung und Konstituierung des kantonalen Kirchenrates sind die Artikel 48 und 49 der Kirchenverfassung massgebend.
 1
 
+43
+
+IV A/21/1
 Art. 216
 
 Wahlkompetenz
 
 Aufgrund der in Artikel 50 der Kirchenverfassung genannten Aufgaben ist
 der kantonale Kirchenrat insbesondere für folgende Wahlen zuständig: *
-a. * Wahl der Inhaber und Inhaberinnen der regionalen Dienste und der
+a. *
+Wahl der Inhaber und Inhaberinnen der regionalen Dienste und der
 hauptamtlichen Sekretariatsleitung;
-b. * Wahl der Mitglieder in Kommissionen;
-c. * ……
-d. * ……
-e.
-Wahl des Arbeitgebervertreters oder der Arbeitgebervertreterin und eines Stellvertreters oder einer Stellvertreterin in den Stiftungsrat der
-Pensionskasse PERKOS;
+b. *
+Wahl der Mitglieder in Kommissionen;
+c.–e. *
+……
 f.
 Wahl der Stiftungsräte, soweit dies in den Stiftungsurkunden vorgesehen ist;
 g.
 Wahl der Angestellten auf dem Sekretariat;
-h. * Wahl von Vertrauenspersonen für den Bereich zum Schutz der persönlichen Integrität.
+h. *
+Wahl von Vertrauenspersonen für den Bereich zum Schutz der
+persönlichen Integrität.
 1
 
 Art. 217
@@ -2630,31 +2691,37 @@ Aufstellung von Anstellungsverträgen, Stellenbeschreibungen und
 Pflichtenheften für die von ihm gewählten Amtsinhaber und Amtsinhaberinnen;
 d.
 Anordnung und Empfehlung von Kollekten;
-e. * ……
-e1. * Erlass eines einheitlichen Kontoplanes für die Kirchgemeinden und die
-Kantonalkirche mit entsprechenden Ausführungsbestimmungen;
+e. *
+……
+e1. *
+Erlass eines einheitlichen Kontoplanes für die Kirchgemeinden
+und die Kantonalkirche mit entsprechenden Ausführungsbestimmungen;
 f.
 periodische Besuche von Kirchgemeinden;
-g. * ……
-h. * Beauftragung von Pfarrpersonen als Mentor/Mentorin für die Ausbildungszeit von Studierenden gemäss den Richtlinien des Konkordats;
+g. *
+……
+h. *
+Beauftragung von Pfarrpersonen als Mentor/Mentorin für die Ausbildungszeit von Studierenden gemäss den Richtlinien des Konkordats;
+i. *
+Empfehlung zum Lernvikariat und zur praktischen Prüfung des
+Konkordates, Zuteilung des Ausbildungsortes für das Lernvikariat;
+k. *
+Prüfung der Wahlfähigkeitszeugnisse der zur Wahl in den Kirchendienst vorgeschlagenen Pfarrpersonen, Erteilen der Wählbarkeit;
+l.
+Vollzug von Ordinationen;
+m.
+Prüfung und Bewilligung von Gesuchen um Weiterbildung;
 1
 
 44
 
 IV A/21/1
-i. *
-
-Empfehlung zum Lernvikariat und zur praktischen Prüfung des Konkordates, Zuteilung des Ausbildungsortes für das Lernvikariat;
-k. * Prüfung der Wahlfähigkeitszeugnisse der zur Wahl in den Kirchendienst vorgeschlagenen Pfarrpersonen, Erteilen der Wählbarkeit;
-l.
-Vollzug von Ordinationen;
-m. Prüfung und Bewilligung von Gesuchen um Weiterbildung;
-n. * Prüfung der Ausbildungsabschlüsse der für den Kirchendienst vorgesehenen Sozialdiakone und Sozialdiakoninnen; Erteilen der Zulassung
-zur Anstellung;
+n. *
 o.
-Behandlung von Beschwerden gemäss Artikel 17 und 20 der Kirchenverfassung.
 Art. 218
 
+Prüfung der Ausbildungsabschlüsse der für den Kirchendienst vorgesehenen Sozialdiakone und Sozialdiakoninnen; Erteilen der Zulassung zur Anstellung;
+Behandlung von Beschwerden gemäss Artikel 17 und 20 der Kirchenverfassung.
 Ausgabenkompetenz
 
 Die Ausgabenkompetenz des kantonalen Kirchenrates beträgt für einmalige, nicht budgetierte Ausgaben 5 Prozent von 1 Prozent Steuereinnahmen
@@ -2665,15 +2732,19 @@ nicht budgetierte Ausgaben 1 Prozent. *
 Art. 218a * Regelung der Weiterbildung
 Der kantonale Kirchenrat erlässt ein Reglement, das weitere Bestimmungen über die Weiterbildung enthält, insbesondere über:
 a.
-die Ziele und Inhalte, denen Weiterbildungsangebote zu genügen haben;
+die Ziele und Inhalte, denen Weiterbildungsangebote zu genügen
+haben;
 b.
 die Berichterstattung nach Abschluss der Weiterbildung;
 c.
-die Rückerstattungspflicht im Falle vorzeitigen Verlassens der Stelle;
+die Rückerstattungspflicht im Falle vorzeitigen Verlassens der
+Stelle;
 d.
-die Regelung der Stellvertretung während Weiterbildungsveranstaltungen sowie die Anforderungen an die Stellvertreterinnen und Stellvertreter;
+die Regelung der Stellvertretung während Weiterbildungsveranstaltungen sowie die Anforderungen an die Stellvertreterinnen und
+Stellvertreter;
 e.
-die Regelung der Kostenteilung zwischen Kirchgemeinde und Landeskirche sowie der Kostenbeteiligung der Weiterbildungsberechtigten;
+die Regelung der Kostenteilung zwischen Kirchgemeinde und
+Landeskirche sowie der Kostenbeteiligung der Weiterbildungsberechtigten;
 f.
 Supervision und Coaching;
 g.
@@ -2714,7 +2785,7 @@ Der Pfarrkonvent versammelt sich mindestens viermal im Jahr.
 Die Teilnahme am Pfarrkonvent ist für Pfarrpersonen sowie deren Vertreter
 und Vertreterinnen obligatorisch.
 3
-Der Pfarrkonvent wählt den Arbeitnehmervertreter oder die Arbeitnehmervertreterin und einen Stellvertreter oder eine Stellvertreterin in den Stiftungsrat der Pensionskasse Perkos. *
+…… *
 4
 Der Pfarrkonvent bestimmt neben dem Dekan oder der Dekanin eine Stellvertretung. *
 1
@@ -2742,18 +2813,18 @@ Die Beauftragung betreffend Rechnungsrevision erfolgt durch die Stiftungsräte.
 Die Jahresrechnungen der Stiftungen werden im Anhang zur Jahresrechnung der Landeskirche veröffentlicht.
 1
 
-46
-
-IV A/21/1
 2.2.7. Geschäftsprüfungskommission (GPK)
 Art. 224
 
 Hinweis
 
 Die Wahl und die Tätigkeit der GPK vollziehen sich gemäss Kirchenverfassung Artikel 54 und 55. Es ist ihr von seiten der Exekutive jede Erleichterung
-zu gewähren, vor allem ein frühzeitiger Einblick in die zu prüfenden Unterlagen.
+zu gewähren, vor allem ein frühzeitiger Einblick in die zu prüfenden Unterla gen.
 1
 
+46
+
+IV A/21/1
 2.3. Beauftragte der Landeskirche
 2.3.1. Allgemeine Bestimmung
 Art. 225
@@ -2796,9 +2867,6 @@ Dienste bestimmt die Synode. Die organisatorischen und rechtlichen Fragen
 werden in einer Verordnung geregelt.
 1
 
-47
-
-IV A/21/1
 2.3.3. Ständige Aufträge
 Art. 231
 
@@ -2808,6 +2876,9 @@ In Form eines ständigen Auftrags geschehen notwendige Dienste, die nicht
 im Rahmen eines regionalen Dienstes geregelt sind.
 1
 
+47
+
+IV A/21/1
 Art. 232 * Beschreibung
 Die Synode erlässt eine Verordnung über den Umfang und die Finanzierung
 der ständigen Aufträge.
@@ -2847,9 +2918,6 @@ Das Sekretariat ist zuständig für die Vorbereitung und Nacharbeit aller Anläs
 Ihm obliegt die Beratung der Gemeinden in Belangen der Landeskirche.
 1
 
-48
-
-IV A/21/1
 Art. 238
 
 Wahlkompetenz
@@ -2860,6 +2928,9 @@ Die Wahl des Sekretariatsleiters oder der Sekretariatsleiterin im Hauptamt
 erfolgt durch den kantonalen Kirchenrat. *
 1
 
+48
+
+IV A/21/1
 3. Schlussbestimmung
 Art. 239
 
@@ -5214,7 +5285,280 @@ geändert
 
 SBE 2019 06
 
+14.11.2019
+
+01.01.2020
+
+Art. 160a
+
+eingefügt
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 173 Abs. 3
+
+aufgehoben
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 174 Abs. 1
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 175
+
+Sachüberschrift geänd.
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 175 Abs. 1
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 175 Abs. 2
+
+aufgehoben
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 175 Abs. 3
+
+aufgehoben
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 175a
+
+eingefügt
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 176
+
+Sachüberschrift geänd.
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 176 Abs. 1
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 176 Abs. 2
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 176 Abs. 3
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 176 Abs. 4
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 176 Abs. 5
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 176 Abs. 6
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 176 Abs. 7
+
+aufgehoben
+
+SBE 2020 08
+
 55
+
+IV A/21/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+14.11.2019
+
+01.01.2020
+
+Art. 176 Abs. 8
+
+aufgehoben
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 184a Abs. 1
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 184a Abs. 2
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 185 Abs. 2
+
+aufgehoben
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 189
+
+Sachüberschrift geänd.
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 189 Abs. 3
+
+aufgehoben
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 191
+
+Sachüberschrift geänd.
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 191 Abs. 1
+
+geändert
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 216 Abs. 1, e.
+
+aufgehoben
+
+SBE 2020 08
+
+14.11.2019
+
+01.01.2020
+
+Art. 221 Abs. 3
+
+aufgehoben
+
+SBE 2020 08
+
+56
 
 IV A/21/1
 
@@ -5599,7 +5943,7 @@ totalrevidiert
 
 -
 
-56
+57
 
 IV A/21/1
 Element
@@ -6022,7 +6366,7 @@ geändert
 
 -
 
-57
+58
 
 IV A/21/1
 Element
@@ -6224,6 +6568,16 @@ Art. 159 Abs. 1
 geändert
 
 SBE 2014 60
+
+Art. 160a
+
+14.11.2019
+
+01.01.2020
+
+eingefügt
+
+SBE 2020 08
 
 Art. 161 Abs. 1
 
@@ -6435,17 +6789,7 @@ geändert
 
 -
 
-Art. 175
-
-15.11.2001
-
-15.11.2001
-
-totalrevidiert
-
--
-
-58
+59
 
 IV A/21/1
 Element
@@ -6458,6 +6802,56 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Art. 173 Abs. 3
+
+14.11.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 08
+
+Art. 174 Abs. 1
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
+
+Art. 175
+
+15.11.2001
+
+15.11.2001
+
+totalrevidiert
+
+-
+
+Art. 175
+
+14.11.2019
+
+01.01.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 08
+
+Art. 175 Abs. 1
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
+
 Art. 175 Abs. 2
 
 11.11.2004
@@ -6468,6 +6862,36 @@ geändert
 
 -
 
+Art. 175 Abs. 2
+
+14.11.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 08
+
+Art. 175 Abs. 3
+
+14.11.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 08
+
+Art. 175a
+
+14.11.2019
+
+01.01.2020
+
+eingefügt
+
+SBE 2020 08
+
 Art. 176
 
 15.11.2001
@@ -6487,6 +6911,26 @@ Art. 176
 totalrevidiert
 
 -
+
+Art. 176
+
+14.11.2019
+
+01.01.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 08
+
+Art. 176 Abs. 1
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
 
 Art. 176 Abs. 2
 
@@ -6498,6 +6942,36 @@ geändert
 
 SBE 2017 02
 
+Art. 176 Abs. 2
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
+
+Art. 176 Abs. 3
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
+
+Art. 176 Abs. 4
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
+
 Art. 176 Abs. 5
 
 17.11.2016
@@ -6507,6 +6981,46 @@ Art. 176 Abs. 5
 geändert
 
 SBE 2017 02
+
+Art. 176 Abs. 5
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
+
+Art. 176 Abs. 6
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
+
+Art. 176 Abs. 7
+
+14.11.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 08
+
+Art. 176 Abs. 8
+
+14.11.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 08
 
 Titel 1.7.3.
 
@@ -6678,6 +7192,49 @@ geändert
 
 SBE 2017 02
 
+Art. 184a Abs. 1
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
+
+Art. 184a Abs. 2
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
+
+60
+
+IV A/21/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 185 Abs. 2
+
+14.11.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 08
+
 Art. 187
 
 01.06.2017
@@ -6718,6 +7275,16 @@ Sachüberschrift geänd.
 
 SBE 2018 02
 
+Art. 189
+
+14.11.2019
+
+01.01.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 08
+
 Art. 189 Abs. 1
 
 01.06.2017
@@ -6748,6 +7315,16 @@ eingefügt
 
 SBE 2018 02
 
+Art. 189 Abs. 3
+
+14.11.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 08
+
 Art. 189a
 
 15.11.2001
@@ -6777,6 +7354,26 @@ Art. 189a Abs. 2
 geändert
 
 SBE 2017 02
+
+Art. 191
+
+14.11.2019
+
+01.01.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 08
+
+Art. 191 Abs. 1
+
+14.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2020 08
 
 Art. 192
 
@@ -6867,19 +7464,6 @@ Art. 196 Abs. 3, 5.
 eingefügt
 
 SBE 2017 02
-
-59
-
-IV A/21/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 196 Abs. 3, 5.
 
@@ -7050,6 +7634,19 @@ Art. 203 Abs. 1, e., 1.
 aufgehoben
 
 SBE 2014 60
+
+61
+
+IV A/21/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 203 Abs. 1, e., 2.
 
@@ -7291,18 +7888,15 @@ aufgehoben
 
 SBE 2017 02
 
-60
+Art. 216 Abs. 1, e.
 
-IV A/21/1
-Element
+14.11.2019
 
-Beschluss
+01.01.2020
 
-Inkrafttreten
+aufgehoben
 
-Änderung
-
-SBE Fundstelle
+SBE 2020 08
 
 Art. 216 Abs. 1, h.
 
@@ -7434,6 +8028,16 @@ geändert
 
 SBE 2017 02
 
+Art. 221 Abs. 3
+
+14.11.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 08
+
 Art. 221 Abs. 4
 
 17.11.2016
@@ -7453,6 +8057,19 @@ Art. 226 Abs. 1
 geändert
 
 SBE 2017 02
+
+62
+
+IV A/21/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 229
 
@@ -7554,4 +8171,4 @@ geändert
 
 SBE 2017 02
 
-61
+63
