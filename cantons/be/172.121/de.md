@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/122485/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/122487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Beschluss des Regierungsrates betreffend die amtliche Schreibweise der
 Gemeindenamen
-vom 07.02.1956 (Stand 01.01.2019)
+vom 07.02.1956 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf den Bundesratsbeschluss vom 5. Februar 1954 über die Orts-,
@@ -132,24 +132,23 @@ Amtsbezirk Saanen: Gsteig [Gsteig bei Gstaad], Lauenen [Lauenen bei
 Gstaad], Saanen.
 w * Amtsbezirk Schwarzenburg: Guggisberg, Rüschegg, Schwarzenburg.
 x * Amtsbezirk Seftigen: Belp, Burgistein, Gerzensee, Gurzelen, Jaberg,
-Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf, Mühlethurnen, Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen,
-Uttigen, Wald (BE), Wattenwil.
+Kaufdorf, Kehrsatz, Kirchdorf (BE), Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Seftigen, Thurnen, Toffen, Uttigen, Wald (BE), Wattenwil.
+y
+Amtsbezirk Signau: Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub, Trubschachen.
 
 172.121
 
 4
 
-y
+z*
 
-Amtsbezirk Signau: Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub, Trubschachen.
-z * Amtsbezirk Thun: Amsoldingen, Blumenstein, Buchholterberg, Eriz, Fahrni
-[Fahrni bei Thun], Forst-Längenbühl , Heiligenschwendi, Heimberg, Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen
-am Thunersee, Oberlangenegg, Pohlern, Schwendibach, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE) [Teuffenthal bei Thun], Thierachern,
-Thun, Uebeschi, Uetendorf, Unterlangenegg, Wachseldorn, Zwieselberg.
+Amtsbezirk Thun: Amsoldingen, Blumenstein, Buchholterberg, Eriz, Fahrni
+[Fahrni bei Thun], Forst-Längenbühl, Heiligenschwendi, Heimberg, Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen
+am Thunersee, Oberlangenegg, Pohlern, Sigriswil, Steffisburg, StockenHöfen, Teuffenthal (BE) [Teuffenthal bei Thun], Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Wachseldorn, Zwieselberg.
 aa Amtsbezirk Trachselwald: Affoltern im Emmental, Dürrenroth, Eriswil, Huttwil, Lützelflüh, Rüegsau, Sumiswald, Trachselwald, Walterswil (BE),
 Wyssachen.
 ab * Amtsbezirk Wangen: Attiswil, Berken, Bettenhausen, Farnern, Graben,
-Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp, Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei Niederbipp, Walliswil bei Wangen, Wangen an der Aare, Wangenried, Wiedlisbach, Wolfisberg.
+Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp, Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei Niederbipp, Walliswil bei Wangen, Wangen an der Aare, Wangenried, Wiedlisbach.
 Art. 6
 1
 Stempel mit nicht übereinstimmenden Gemeindenamen sind bis Ende 1956
@@ -401,6 +400,9 @@ Beschluss
 28.11.2018
 28.11.2018
 28.11.2018
+06.11.2019
+06.11.2019
+06.11.2019
 
 6
 Inkrafttreten
@@ -413,6 +415,9 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. 5 Abs. 1, i
@@ -424,8 +429,14 @@ Art. 5 Abs. 1, g
 Art. 5 Abs. 1, n
 Art. 5 Abs. 1, o
 Art. 5 Abs. 1, p
+Art. 5 Abs. 1, x
+Art. 5 Abs. 1, z
+Art. 5 Abs. 1, ab
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -446,6 +457,9 @@ BAG-Fundstelle
 18-101
 18-101
 18-101
+19-068
+19-068
+19-068
 
 7
 
@@ -676,9 +690,12 @@ GS 1993
 Element
 Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
+Art. 5 Abs. 1, x
 Art. 5 Abs. 1, z
 Art. 5 Abs. 1, z
 Art. 5 Abs. 1, z
+Art. 5 Abs. 1, z
+Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, ab
@@ -688,26 +705,35 @@ Art. 5 Abs. 1, ab
 Beschluss
 06.11.2013
 22.11.2017
+06.11.2019
 01.11.2006
 01.12.2010
 06.11.2013
+06.11.2019
 24.10.2007
 15.10.2008
 01.12.2010
 28.10.2015
+06.11.2019
 
 Inkrafttreten
 01.01.2014
 01.01.2018
+01.01.2020
 01.01.2007
 01.01.2011
 01.01.2014
+01.01.2020
 01.01.2008
 01.01.2009
 01.01.2011
 01.01.2016
+01.01.2020
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -721,10 +747,13 @@ geändert
 BAG-Fundstelle
 13-98
 17-063
+19-068
 06-126
 10-106
 13-98
+19-068
 07-132
 08-116
 10-106
 15-89
+19-068

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/122485/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/122487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Arrêté du Conseil-exécutif
 concernant l'orthographe officielle des noms des communes
-du 07.02.1956 (état au 01.01.2019)
+du 07.02.1956 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 en application de l'arrêté du Conseil fédéral du 5 février 1954 concernant les
@@ -136,26 +136,25 @@ v
 District de Gessenay: Gsteig [Gsteig bei Gstaad], Lauenen [Lauenen bei
 Gstaad], Saanen.
 w * District de Schwarzenbourg: Guggisberg, Rüschegg, Schwarzenburg.
-x * District de Seftigen: Belp, Burgistein, Gerzensee, Gurzelen, Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf, Mühlethurnen,
-Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen, Uttigen, Wald (BE), Wattenwil.
+x * District de Seftigen: Belp, Burgistein, Gerzensee, Gurzelen, Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Niedermuhlern, Riggisberg, Rüeggisberg,
+Rümligen, Seftigen, Thurnen, Toffen, Uttigen, Wald (BE), Wattenwil.
+y
+District de Signau: Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub, Trubschachen.
 
 172.121
 
 4
 
-y
+z*
 
-District de Signau: Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub, Trubschachen.
-z * District de Thoune: Amsoldingen, Blumenstein, Buchholterberg, Eriz,
-Fahrni [Fahrni bei Thun], Forst-Längenbühl , Heiligenschwendi, Heimberg,
-Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Schwendibach, Sigriswil,
-Steffisburg, Stocken-Höfen, Teuffenthal (BE) [Teuffenthal bei Thun], Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Wachseldorn,
-Zwieselberg.
+District de Thoune: Amsoldingen, Blumenstein, Buchholterberg, Eriz,
+Fahrni [Fahrni bei Thun], Forst-Längenbühl, Heiligenschwendi, Heimberg,
+Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE) [Teuffenthal bei Thun], Thierachern, Thun,
+Uebeschi, Uetendorf, Unterlangenegg, Wachseldorn, Zwieselberg.
 aa District de Trachselwald: Affoltern im Emmental, Dürrenroth, Eriswil, Huttwil, Lützelflüh, Rüegsau, Sumiswald, Trachselwald, Walterswil (BE), Wyssachen.
 ab * District de Wangen: Attiswil, Berken, Bettenhausen, Farnern, Graben, Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp,
 Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei Niederbipp,
-Walliswil bei Wangen, Wangen an der Aare, Wangenried, Wiedlisbach,
-Wolfisberg.
+Walliswil bei Wangen, Wangen an der Aare, Wangenried, Wiedlisbach.
 Art. 6
 1
 Les sceaux comportant des noms de communes non conformes à la liste cidessus seront modifiés jusqu'à fin 1956; les entêtes imprimés du papier à
@@ -406,6 +405,9 @@ Décision
 28.11.2018
 28.11.2018
 28.11.2018
+06.11.2019
+06.11.2019
+06.11.2019
 
 6
 Entrée en vigueur
@@ -419,6 +421,9 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -436,7 +441,13 @@ Art. 5 al. 1, g
 Art. 5 al. 1, n
 Art. 5 al. 1, o
 Art. 5 al. 1, p
+Art. 5 al. 1, x
+Art. 5 al. 1, z
+Art. 5 al. 1, ab
 
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -458,6 +469,9 @@ modifié
 18-101
 18-101
 18-101
+19-068
+19-068
+19-068
 
 7
 
@@ -694,9 +708,12 @@ Décision
 Art. 5 al. 1, x
 Art. 5 al. 1, x
 Art. 5 al. 1, x
+Art. 5 al. 1, x
 Art. 5 al. 1, z
 Art. 5 al. 1, z
 Art. 5 al. 1, z
+Art. 5 al. 1, z
+Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
@@ -705,25 +722,31 @@ Art. 5 al. 1, ab
 14.12.2011
 06.11.2013
 22.11.2017
+06.11.2019
 01.11.2006
 01.12.2010
 06.11.2013
+06.11.2019
 24.10.2007
 15.10.2008
 01.12.2010
 28.10.2015
+06.11.2019
 
 Entrée en vigueur
 01.01.2012
 01.01.2014
 01.01.2018
+01.01.2020
 01.01.2007
 01.01.2011
 01.01.2014
+01.01.2020
 01.01.2008
 01.01.2009
 01.01.2011
 01.01.2016
+01.01.2020
 
 Modification
 
@@ -739,14 +762,20 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 12–8
 13-98
 17-063
+19-068
 06-126
 10-106
 13-98
+19-068
 07-132
 08-116
 10-106
 15-89
+19-068
