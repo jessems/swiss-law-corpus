@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/2002/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/2038/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen
 
 (Verwaltungsgebührentarif)
 
-Vom 11. März 1974 (Stand 1. September 2019)
+Vom 11. März 1974 (Stand 1. Januar 2020)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -29,7 +29,7 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 
 - 1. \* Entscheide in Beschwerdesachen: 55 bis 4 500
 - 2. \* …
-- 3. \* Namensänderung (Art. 30 ZGB): 110 bis 450
+- 3. \* Namensänderung (Art. 30 ZGB): 110 bis 1000
 - 4. \* …
 - 5. \* Ermächtigung von Geldinstituten und Genossenschaften zur Viehverschreibung (Art. 885 ZGB): 190
 - 6. \* …
@@ -47,15 +47,16 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 
 <sup>1</sup>
 
-- 11. \* Bewilligung zur Ausübung des Arzt-, Zahnarzt-, Tierarzt-, Apotheker- oder Chiropraktikerberufes: 130 bis 240
-- 12. \* Bewilligung zur Ausübung des freien Hebammenberufes: 55 bis 100
-- 13. \* Bewilligung zur Ausübung medizinischer Hilfsberufe: 55 bis 100
-- 14. \* Assistentenbewilligung: 55 bis 100
-- 15. \* Bewilligung zur Führung einer Privatapotheke oder einer Drogerie: 130 bis 240
-- 16. \* Bewilligung zur Eröffnung oder Verlegung einer Apotheke oder einer Drogerie: 450 bis 700
-- 17. \* Periodische Inspektion von Apotheken oder Drogerien: 75 bis 140
-- 18. \* Bewilligung zur Herstellung, zum Handel und zur Abgabe von Heilmitteln: 65 bis 340 (Verlängerung solcher Bewilligungen: die Hälfte)
-- 19. \* Ausserordentliche Inspektion durch Kantonschemiker, pro Inspektor und Halbtag: 280 bis 390
+- 11. \* Berufsausübungsbewilligung: 200 bis 480
+- 12. \* …
+- 13. \* …
+- 14. \* Bewilligung für Assistenzen und Stellvertretungen: 120 bis 200
+- 14.<sup>bis</sup> \* Betriebsbewilligung: 600 bis 1700
+- 15. \* Bewilligung zum Betrieb einer Privatapotheke: 260 bis 480
+- 16. \* Bewilligung zum Betrieb einer Drogerie, einer öffentlichen Apotheke oder einer Betriebsapotheke: 900 bis 1400
+- 17. \* Inspektionen und Kontrollen: 100 bis 200 pro Stunde
+- 18. \* Bewilligung zur Herstellung und zur Abgabe von Arzneimitteln: 130 bis 680
+- 19. \* Unbedenklichkeitserklärung und andere Bescheinigungen: 50 bis 100
 - 20. \* Andere Bewilligungen aller Art: 55 bis 1200
 
 ###### § 4 D. Amtshandlungen anderer kantonaler Behörden und Amtsstellen
@@ -85,7 +86,7 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 - 35. \* …
 - 36. \* Persönlicher Steuerausweis: 10
 - 37. \* Prüfung der Jahresrechnung von Stiftungen pro Jahr: 55 bis 450
-- 38. \* Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen, Kontrollen und Dienstleistungen aller Art: 55 bis 2500
+- 38. \* Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen, Kontrollen und Dienstleistungen aller Art: 55 bis 10 000, wobei nur bei Bauvorhaben Privater der 10 Stunden übersteigende Aufwand mit einem Stundenansatz von 150 Franken in Rechnung gestellt werden kann.
 - 38.<sup>bis</sup> \* Aufschaltung einer privaten Sicherheitseinrichtung zur direkten Alarmierung der Polizei: 2 100 bis 10 200
 - 38.<sup>ter</sup> \* Jährliche Abonnementsgebühren für eine private Sicherheitseinrichtung mit direkter Alarmierung der Polizei: 550 bis 5 100
 - 38.<sup>quater</sup> \* …
@@ -493,6 +494,18 @@ GS 20, 403
 | 30.08.2018 | 01.01.2019 | § 13 Abs. 1, 116. | geändert | GS 2018/051 |
 | 30.08.2018 | 01.01.2019 | § 13 Abs. 1, 116., a) | aufgehoben | GS 2018/051 |
 | 30.08.2018 | 01.01.2019 | § 13 Abs. 1, 116., k) | geändert | GS 2018/051 |
+| 29.11.2018 | 01.01.2020 | § 1 Abs. 1, 3. | geändert | GS 2019/076 |
+| 29.11.2018 | 01.01.2020 | § 3 Abs. 1, 11. | geändert | GS 2019/077 |
+| 29.11.2018 | 01.01.2020 | § 3 Abs. 1, 12. | aufgehoben | GS 2019/077 |
+| 29.11.2018 | 01.01.2020 | § 3 Abs. 1, 13. | aufgehoben | GS 2019/077 |
+| 29.11.2018 | 01.01.2020 | § 3 Abs. 1, 14. | geändert | GS 2019/077 |
+| 29.11.2018 | 01.01.2020 | § 3 Abs. 1, 14.<sup>bis</sup> | eingefügt | GS 2019/077 |
+| 29.11.2018 | 01.01.2020 | § 3 Abs. 1, 15. | geändert | GS 2019/077 |
+| 29.11.2018 | 01.01.2020 | § 3 Abs. 1, 16. | geändert | GS 2019/077 |
+| 29.11.2018 | 01.01.2020 | § 3 Abs. 1, 17. | geändert | GS 2019/077 |
+| 29.11.2018 | 01.01.2020 | § 3 Abs. 1, 18. | geändert | GS 2019/077 |
+| 29.11.2018 | 01.01.2020 | § 3 Abs. 1, 19. | geändert | GS 2019/077 |
+| 29.11.2018 | 01.01.2020 | § 4 Abs. 1, 38. | geändert | GS 2019/078 |
 | 11.04.2019 | 01.09.2019 | Ingress | geändert | GS 2019/046 |
 | 11.04.2019 | 01.09.2019 | § 5 | Titel geändert | GS 2019/046 |
 | 11.04.2019 | 01.09.2019 | § 5 Abs. 1, 40. | geändert | GS 2019/046 |
@@ -508,6 +521,7 @@ GS 20, 403
 | § 1 Abs. 1, 1. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 1 Abs. 1, 2. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 1 Abs. 1, 3. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 1 Abs. 1, 3. | 29.11.2018 | 01.01.2020 | geändert | GS 2019/076 |
 | § 1 Abs. 1, 4. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 1 Abs. 1, 5. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 1 Abs. 1, 6. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
@@ -520,14 +534,24 @@ GS 20, 403
 | § 2 Abs. 1, 10. | 30.08.2018 | 01.01.2019 | geändert | GS 2018/051 |
 | § 3 | 30.08.2001 | 17.11.2001 | totalrevidiert | GS 27, 229 |
 | § 3 Abs. 1, 11. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 11. | 29.11.2018 | 01.01.2020 | geändert | GS 2019/077 |
 | § 3 Abs. 1, 12. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 12. | 29.11.2018 | 01.01.2020 | aufgehoben | GS 2019/077 |
 | § 3 Abs. 1, 13. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 13. | 29.11.2018 | 01.01.2020 | aufgehoben | GS 2019/077 |
 | § 3 Abs. 1, 14. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 14. | 29.11.2018 | 01.01.2020 | geändert | GS 2019/077 |
+| § 3 Abs. 1, 14.<sup>bis</sup> | 29.11.2018 | 01.01.2020 | eingefügt | GS 2019/077 |
 | § 3 Abs. 1, 15. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 15. | 29.11.2018 | 01.01.2020 | geändert | GS 2019/077 |
 | § 3 Abs. 1, 16. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 16. | 29.11.2018 | 01.01.2020 | geändert | GS 2019/077 |
 | § 3 Abs. 1, 17. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 17. | 29.11.2018 | 01.01.2020 | geändert | GS 2019/077 |
 | § 3 Abs. 1, 18. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 18. | 29.11.2018 | 01.01.2020 | geändert | GS 2019/077 |
 | § 3 Abs. 1, 19. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 19. | 29.11.2018 | 01.01.2020 | geändert | GS 2019/077 |
 | § 3 Abs. 1, 20. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 20.<sup>bis</sup> | 30.08.2001 | 17.11.2001 | eingefügt | GS 27, 203 |
 | § 4 Abs. 1, 20.<sup>bis</sup> | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
@@ -560,6 +584,7 @@ GS 20, 403
 | § 4 Abs. 1, 37. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 38. | 25.01.1996 | 01.07.1996 | geändert | GS 25, 229 |
 | § 4 Abs. 1, 38. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 4 Abs. 1, 38. | 29.11.2018 | 01.01.2020 | geändert | GS 2019/078 |
 | § 4 Abs. 1, 38.<sup>bis</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 22 |
 | § 4 Abs. 1, 38.<sup>bis</sup> | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 38.<sup>ter</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 22 |
