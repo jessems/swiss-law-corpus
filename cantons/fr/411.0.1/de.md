@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/25492/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/25493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
 
 411.0.1
 Gesetz über die obligatorische Schule (Schulgesetz, SchG)
-vom 09.09.2014 (Fassung in Kraft getreten am 01.08.2019)
+vom 09.09.2014 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die interkantonale Vereinbarung vom 14. Juni 2007 über die Harmonisierung der obligatorischen Schule (HarmoS-Konkordat);
@@ -339,7 +339,7 @@ Lehrpläne und Lehrmittel
 Die Direktion bestimmt und veröffentlicht die Lehrpläne und setzt die Anzahl der wöchentlichen Lektionen für jedes Unterrichtsfach fest, wobei sie
 sich auf die interkantonalen Lehrpläne stützt.
 2
-Die Direktion erstellt zudem eine Liste der anerkannten Lehrmittel.
+Die Direktion erstellt die Liste der anerkannten Lehrmittel und des Schulmaterials.
 Art. 23
 Konfessioneller Religionsunterricht
 1
@@ -1001,7 +1001,7 @@ sämtliche Kosten, die mit der Einrichtung und dem Betrieb einer Primarschule ve
 Obligatorische Schule - G
 
 Zusätzlich zu seinem Beitrag nach Artikel 67 übernimmt der Staat sämtliche
-Lohn- und Lohnnebenkosten der Schulbehörden sowie die Lehrmittelkosten.
+Lohn- und Lohnnebenkosten der Schulbehörden sowie die Kosten der anerkannten Lehrmittel und des Schulmaterials, einschliesslich deren Verwaltung.
 2
 
 Art. 67
@@ -1061,7 +1061,7 @@ nach Artikel 72, sämtliche Kosten, die mit der Einrichtung und dem Betrieb
 ihrer Orientierungsschule verbunden sind.
 2
 Zusätzlich zu seinem Beitrag nach Artikel 72 übernimmt der Staat sämtliche
-Lohn- und Lohnnebenkosten der Schulbehörden sowie die Lehrmittelkosten.
+Lohn- und Lohnnebenkosten der Schulbehörden sowie die Kosten der anerkannten Lehrmittel und des Schulmaterials, einschliesslich deren Verwaltung.
 Art. 72
 Kostenaufteilung zwischen Staat und Gemeinden – Aufteilung
 1
@@ -1551,6 +1551,10 @@ Beschluss
 27.03.2019
 27.03.2019
 27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
 
 Berührtes Element
 Erlass
@@ -1565,8 +1569,12 @@ Art. 10 Abs. 4
 Art. 10 Abs. 5
 Art. 10 Abs. 6
 Art. 16 Abs. 2
+Art. 22 Abs. 2
 Art. 41 Abs. 4
+Art. 57 Abs. 2, d)
+Art. 66 Abs. 2
 Art. 67 Abs. 1, g)
+Art. 71 Abs. 2
 Art. 72 Abs. 1, d)
 Art. 72 Abs. 3
 Art. 81 Abs. 2
@@ -1586,8 +1594,12 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -1607,8 +1619,12 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2020
 01.08.2019
+01.01.2020
+01.01.2020
 01.08.2019
+01.01.2020
 01.08.2019
 01.08.2019
 01.08.2019
@@ -1635,6 +1651,10 @@ Quelle (ASF seit 2002)
 2019_020
 2019_020
 2019_020
+2019_020
+2019_020
+2019_020
+2019_020
 
 Inkrafttreten
 01.08.2015
@@ -1646,16 +1666,17 @@ Inkrafttreten
 01.08.2015
 01.08.2019
 01.08.2016
+01.01.2020
 01.07.2018
 01.08.2019
+01.01.2020
 01.07.2018
 01.07.2018
+01.01.2020
+01.08.2019
+01.01.2020
 01.08.2019
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.01.2019
 
 Quelle (ASF seit 2002)
 2014_068
@@ -1667,11 +1688,12 @@ Quelle (ASF seit 2002)
 2014_068a
 2019_020
 2014_068
+2019_020
 2017_102
+2019_020
 2019_020
 2017_102
 2017_102
-2019_020
 2019_020
 2019_020
 2019_020
@@ -1689,16 +1711,17 @@ Art. 10 Abs. 6
 Art. 12
 Art. 16 Abs. 2
 Art. 18
+Art. 22 Abs. 2
 Art. 23 Abs. 2
 Art. 41 Abs. 4
+Art. 57 Abs. 2, d)
 Art. 57 Abs. 2bis
 Art. 63 Abs. 2
+Art. 66 Abs. 2
 Art. 67 Abs. 1, g)
+Art. 71 Abs. 2
 Art. 72 Abs. 1, d)
 Art. 72 Abs. 3
-Art. 81 Abs. 2
-Art. 81 Abs. 3
-Art. 104a
 
 Änderungstyp
 Grunderlass
@@ -1711,10 +1734,11 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -1731,11 +1755,12 @@ Beschluss
 13.03.2015
 27.03.2019
 09.09.2014
+27.03.2019
 17.11.2017
+27.03.2019
 27.03.2019
 17.11.2017
 17.11.2017
-27.03.2019
 27.03.2019
 27.03.2019
 27.03.2019
@@ -1743,6 +1768,36 @@ Beschluss
 27.03.2019
 
 33
+
+411.0.1
+
+Obligatorische Schule - G
+Berührtes Element
+Art. 81 Abs. 2
+Art. 81 Abs. 3
+Art. 104a
+
+Änderungstyp
+geändert
+geändert
+eingefügt
+
+Beschluss
+27.03.2019
+27.03.2019
+27.03.2019
+
+34
+
+Inkrafttreten
+01.08.2019
+01.08.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2019_020
+2019_020
+2019_020
 
 411.0.1
 
