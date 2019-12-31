@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2019-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190219-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Erwerbsersatzgesetz
 834.11
 
 (EOV)
-vom 24. November 2004 (Stand am 19. Februar 2019)
+vom 24. November 2004 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -878,26 +878,25 @@ aber weniger als
 54 500
 56 900
 
-Beitragsansatz in Prozenten des
-Erwerbseinkommens
+Beitragsansatz in Prozenten des Erwerbseinkommens
 
 0,242
-0,248
-0,254
-0,260
-0,265
-0,271
-0,283
-0,294
-0,306
-0,317
-0,329
-0,340
-0,358
-0,375
-0,392
-0,410
-0,427.22
+0,247
+0,253
+0,258
+0,264
+0,269
+0,281
+0,292
+0,303
+0,314
+0,325
+0,336
+0,353
+0,369
+0,386
+0,403
+0,419.22
 
 2 Nichterwerbstätige entrichten einen Beitrag von 21–1050 Franken im Jahr. Die
 
@@ -926,8 +925,8 @@ zieht sie die Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung, den
 22
 23
 
-Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 bis zum
-31. Dez. 2020 (AS 2018 3539). Berichtigung vom 19. Febr. 2019 (AS 2019 691).
+Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 bis zum
+31. Dez. 2020 (AS 2019 3761).
 SR 836.1
 
 13
