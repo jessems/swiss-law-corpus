@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/2669/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/2790/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (StGV)
 
-Vom 11.09.2000 (Stand 01.01.2019)
+Vom 11.09.2000 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -167,7 +167,7 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Die bundesrätliche Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens bei der direkten Bundessteuer (Liegenschaftskostenverordnung) vom 24. August 1992[^6] ist mit Ausnahme von deren Art. 4 sinngemäss anwendbar. \*
+<sup>4</sup> Die bundesrätliche Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens bei der direkten Bundessteuer (Liegenschaftskostenverordnung) vom 9. März 2018[^6] ist mit Ausnahme von deren Art. 5 Abs. 3 sinngemäss anwendbar. \*
 
 ###### § 25 Abzug bei Verpfründung (§ 40 lit. b StG)
 
@@ -277,15 +277,7 @@ beschliesst:
 - f) von der Gesellschaft oder Genossenschaft getragene Verrechnungssteuern auf Gewinnausschüttungen und gleichgestellten Leistungen der Gesellschaft oder Genossenschaft, sofern sie der Erfolgsrechnung belastet wurden;
 - g) die Finanzierung einer den übrigen Arbeitnehmerinnen oder Arbeitnehmern nicht gewährten beruflichen Vorsorge.
 
-###### § 41 Begriff der internationalen Konzernkoordinationszentrale (§§ 68 Abs. 3, 86 Abs. 2 und 88 StG)
-
-<sup>1</sup> Internationale Konzernkoordinationszentralen sind in- oder ausländische juristische Personen im Sinne von § 5 des Gesetzes, welche Dienstleistungen zu Gunsten von Konzerngesellschaften erbringen, wie Finanzierungs- und Führungsdienstleistungen.
-
-<sup>2</sup> Als internationaler Konzern im Sinne dieser Bestimmung gilt eine Gruppe von mindestens 4 rechtlich und führungsmässig verbundenen Gesellschaften, wobei mindestens 3 Konzerngesellschaften mit einem konsolidierten Eigenkapital von mindestens 20 Mio. Franken und einem konsolidierten Umsatz von mindestens 100 Mio. Franken in mindestens 3 unterschiedlichen Steuerhoheiten ausserhalb der Schweiz steuerpflichtig sein müssen. Mindestens 90 % des konsolidierten Umsatzes muss im Ausland erzielt werden.
-
-<sup>3</sup> Die internationale Konzernkoordinationszentrale muss dauernd mindestens 5 Vollzeitmitarbeitende oder eine entsprechende Anzahl Teilzeitmitarbeitende beschäftigen.
-
-<sup>4</sup> Als massgebliche Kosten im Sinne von § 68 Abs. 3 des Gesetzes gelten sämtliche operativen Kosten; ausgenommen sind insbesondere Finanzierungs- und Personalkosten.
+###### § 41 \* …
 
 ###### § 42 \* …
 
@@ -301,9 +293,7 @@ beschliesst:
 
 <sup>2</sup> Erfolgt die Veräusserung der Wohnliegenschaft durch den einen und der Erwerb der Ersatzliegenschaft durch den anderen Eheteil, so gelten die veräussernde und die erwerbende Person als identisch und es kann, sofern die übrigen Voraussetzungen gegeben sind, die Ersatzbeschaffung beansprucht werden.
 
-###### § 44a \* Ersatzbeschaffung in einem anderen Kanton (§ 99a StG)
-
-<sup>1</sup> Die 5-Jahres-Frist beginnt mit dem Erwerb des ausserkantonalen Grundstücks. Massgebend ist das Datum der öffentlichen Beurkundung.
+###### § 44a \* …
 
 ###### § 45 Anrechenbare Aufwendungen (§ 104 Abs. 1 lit. c StG)
 
@@ -419,9 +409,7 @@ beschliesst:
 
 <sup>4</sup> Die Absätze 1, 2 und 3 sind sinngemäss anwendbar bei der gemeinsamen Steuerkommission gemäss § 164 Abs. 2<sup>bis</sup> des Gesetzes. \*
 
-###### § 62 \* Ausstandspflicht (§ 169 StG)
-
-<sup>1</sup> Ist streitig, ob ein Ausstandsgrund gegeben ist, entscheidet bei Mitgliedern einer Kollegialbehörde diese selbst, bei Vertreterinnen oder Vertretern des Kantons das Departement Finanzen und Ressourcen, bei Vertreterinnen oder Vertretern der Gemeinde die gesamte Steuerkommission.
+###### § 62 \* …
 
 ###### § 63 Auskunfts- und Meldepflichten (§§ 150 Abs. 1, 171 Abs. 4 und 185 Abs. 3 StG) \*
 
@@ -430,6 +418,8 @@ beschliesst:
 <sup>2</sup> Die für die Ausrichtung von Förderbeiträgen für energetische Modernisierung von Gebäuden zuständige kantonale Behörde meldet dem Kantonalen Steueramt auf Anfrage die Empfänger, die Beträge sowie das Zahlungsdatum der ausgerichteten Leistungen. \*
 
 <sup>3</sup> Die Aargauische Gebäudeversicherung (AGV) meldet dem Kantonalen Steueramt die Empfänger, die Beträge sowie das Zahlungsdatum der ausgerichteten Versicherungsleistungen der obligatorischen Gebäudeversicherung. \*
+
+<sup>4</sup> Die Gerichte des Kantons haben dem Kantonalen Steueramt Tatsachen zu melden, für die aufgrund von Wahrnehmungen, die sie im Rahmen ihrer amtlichen Tätigkeit machen, die Wahrscheinlichkeit einer unvollständigen Besteuerung besteht. \*
 
 ## 6.2. Veranlagung im ordentlichen Verfahren
 
@@ -818,6 +808,11 @@ Pfirter
 | 17.10.2018 | 01.01.2019 | § 77a Abs. 1 | geändert | 2018/7-10 |
 | 17.10.2018 | 01.01.2019 | § 77a Abs. 2 | geändert | 2018/7-10 |
 | 17.10.2018 | 01.01.2019 | § 77a Abs. 3 | eingefügt | 2018/7-10 |
+| 06.11.2019 | 01.01.2020 | § 24 Abs. 4 | geändert | 2019/7-14 |
+| 06.11.2019 | 01.01.2020 | § 41 | aufgehoben | 2019/7-14 |
+| 06.11.2019 | 01.01.2020 | § 44a | aufgehoben | 2019/7-14 |
+| 06.11.2019 | 01.01.2020 | § 62 | aufgehoben | 2019/7-14 |
+| 06.11.2019 | 01.01.2020 | § 63 Abs. 4 | eingefügt | 2019/7-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -841,6 +836,7 @@ Pfirter
 | § 24 Abs. 2 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 24 Abs. 3 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 24 Abs. 4 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
+| § 24 Abs. 4 | 06.11.2019 | 01.01.2020 | geändert | 2019/7-14 |
 | § 26a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 27 | 20.12.2006 | 01.01.2007 | totalrevidiert | 2007 S. 5 |
 | § 29 Abs. 2 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
@@ -862,8 +858,10 @@ Pfirter
 | § 34 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
 | § 35a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 39 | 20.12.2006 | 01.01.2007 | aufgehoben | 2007 S. 5 |
+| § 41 | 06.11.2019 | 01.01.2020 | aufgehoben | 2019/7-14 |
 | § 42 | 20.12.2006 | 01.01.2007 | aufgehoben | 2007 S. 5 |
 | § 44a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
+| § 44a | 06.11.2019 | 01.01.2020 | aufgehoben | 2019/7-14 |
 | § 50 Abs. 2 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
 | § 50 Abs. 3 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 51 | 20.12.2006 | 01.01.2007 | totalrevidiert | 2007 S. 5 |
@@ -876,10 +874,12 @@ Pfirter
 | § 59 Abs. 3 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 61 Abs. 4 | 20.12.2006 | 01.01.2007 | eingefügt | 2007 S. 5 |
 | § 62 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 423 |
+| § 62 | 06.11.2019 | 01.01.2020 | aufgehoben | 2019/7-14 |
 | § 63 | 11.11.2015 | 01.01.2016 | Titel geändert | 2015/6-24 |
 | § 63 Abs. 1 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 | § 63 Abs. 2 | 11.11.2015 | 01.01.2016 | eingefügt | 2015/6-24 |
 | § 63 Abs. 3 | 11.11.2015 | 01.01.2016 | eingefügt | 2015/6-24 |
+| § 63 Abs. 4 | 06.11.2019 | 01.01.2020 | eingefügt | 2019/7-14 |
 | § 65 Abs. 4 | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
 | § 65a | 17.10.2018 | 01.01.2019 | eingefügt | 2018/7-10 |
 | § 66a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
