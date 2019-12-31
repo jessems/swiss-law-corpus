@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/81020/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/81021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "pdf"
 ---
 
 831.2
 Sozialverordnung (SV)
-Vom 29. Oktober 2007 (Stand 1. Januar 2019)
+Vom 29. Oktober 2007 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 20071)
@@ -70,7 +70,7 @@ Der Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Üb
 (SOdAS) delegiert.
 2
 Das Reglement der SOdAS über die Ausbildungsverpflichtung für nichtuniversitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung
-vom 24. August 2017 für verbindlich erklärt.
+vom 5. September 2019 für verbindlich erklärt.*
 
 1
 
@@ -1486,7 +1486,6 @@ hat periodengerecht zu erfolgen.
 Doppelbürgerrecht
 Besitzt die hilfeempfangende Person das Bürgerrecht mehrerer solothurnischer Gemeinden, ohne im Kanton zu wohnen, so ist die Einwohnergemeinde des Heimatortes ersatzpflichtig, deren Bürgerrecht sie oder ihre
 Vorfahren zuletzt erworben haben.
-
 1
 
 26
@@ -1930,6 +1929,7 @@ Element
 04.12.2018
 04.12.2018
 04.12.2018
+24.09.2019
 
 01.01.2015
 01.01.2015
@@ -1960,6 +1960,7 @@ Element
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 
 § 93 Abs. 1
 § 93 Abs. 1, a)
@@ -1990,6 +1991,7 @@ Titel 3.3.2.
 Titel 4.6.
 § 91ter
 § 91quater
+§ 3ter Abs. 2
 
 30
 
@@ -2043,6 +2045,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2011, 54
@@ -2092,12 +2095,14 @@ GS 2017, 43
 GS 2018, 27
 GS 2018, 27
 GS 2018, 27
+GS 2019, 36
 
 831.2
 * Änderungstabelle - Nach Artikel
 Element
 § 3bis
 § 3ter
+§ 3ter Abs. 2
 § 3quater
 §6
 § 6 Abs. 1
@@ -2111,6 +2116,7 @@ Element
 Beschluss
 19.09.2017
 19.09.2017
+24.09.2019
 19.09.2017
 17.06.2008
 25.08.2014
@@ -2124,6 +2130,7 @@ Beschluss
 Inkrafttreten
 01.01.2018
 01.01.2018
+01.01.2020
 01.01.2018
 01.01.2009
 01.01.2015
@@ -2240,17 +2247,15 @@ Titel 3.2.1.
 01.01.2009
 
 § 59 Abs. 1
-§ 59bis
 
 25.11.2008
-25.11.2008
 
-01.01.2009
 01.01.2009
 
 Änderung
 eingefügt
 eingefügt
+geändert
 eingefügt
 totalrevidiert
 geändert
@@ -2297,11 +2302,11 @@ aufgehoben
 Sachüberschrift
 geändert
 geändert
-eingefügt
 
 GS Fundstelle
 GS 2017, 43
 GS 2017, 43
+GS 2019, 36
 GS 2017, 43
 GS 2014, 32
 GS 2014, 32
@@ -2320,14 +2325,17 @@ GS 2012, 81
 
 831.2
 Element
+§ 59bis
 § 59ter
 § 59ter
 
 Beschluss
 25.11.2008
+25.11.2008
 11.12.2012
 
 Inkrafttreten
+01.01.2009
 01.01.2009
 01.01.2013
 
@@ -2475,6 +2483,7 @@ Titel 4.6.
 32
 
 Änderung
+eingefügt
 eingefügt
 Sachüberschrift
 geändert
