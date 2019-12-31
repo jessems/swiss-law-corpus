@@ -3,19 +3,19 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/22674/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/220415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "pdf"
 ---
 
 836.1
 Loi sur les allocations familiales (LAFC)
-du 26.09.1990 (version entrée en vigueur le 01.01.2013)
+du 26.09.1990 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 24 mars 2006 sur les allocations familiales (LAFam);
-Vu la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assu rances sociales (LPGA);
+Vu la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA);
 Vu le message du Conseil d'Etat du 22 août 1989;
 Sur la proposition de cette autorité,
 
@@ -27,34 +27,33 @@ Champ d'application
 Art. 1
 Champ d'application
 1
-La présente loi régit l'octroi de prestations, sous la forme d'allocations familiales, aux personnes exerçant une activité lucrative salariée ou indépen dante, d'une part, et aux personnes sans activité lucrative de condition mo deste, d'autre part.
+La présente loi régit l'octroi de prestations, sous la forme d'allocations familiales, aux personnes exerçant une activité lucrative salariée ou indépendante,
+d'une part, et aux personnes sans activité lucrative de condition modeste,
+d'autre part.
 Art. 2
 Assujettissement – Principe
 1
 Sont soumises à la présente loi les personnes physiques ou morales qui ont
 un domicile ou un siège, une succursale ou un établissement dans le canton.
 2
-En règle générale, la qualité d'employeur, de personne salariée, de personne exerçant une activité lucrative indépendante ou de personne sans acti vité lucrative est celle qui est définie par la législation fédérale sur l'assu rance-vieillesse et survivants (AVS) et sur les allocations familiales (LA Fam).
+En règle générale, la qualité d'employeur, de personne salariée, de personne
+exerçant une activité lucrative indépendante ou de personne sans activité lucrative est celle qui est définie par la législation fédérale sur l'assurancevieillesse et survivants (AVS) et sur les allocations familiales (LAFam).
 Art. 3
 Assujettissement – Exceptions
 1
 Ne sont pas soumis à la présente loi:
 a) la Confédération et ses institutions;
-
+b) les employeurs des personnes mentionnées à l'article 1 al. 2 let. a et b de
+la loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture;
 1
 
 836.1
 
 Allocations familiales – L
 
-b)
-
 c)
 2
 
-les employeurs des personnes mentionnées à l'article 1 al. 2 let. a et b
-de la loi fédérale du 20 juin 1952 sur les allocations familiales dans
-l'agriculture;
 …
 Allocations familiales
 
@@ -81,7 +80,8 @@ Dispositions générales – Cercle des ayants droit
 Ont droit aux allocations familiales:
 a) les personnes salariées;
 b) les personnes exerçant une activité lucrative indépendante;
-c) les personnes sans activité lucrative de condition modeste, à l'exception des personnes bénéficiant des subsides de l'assistance publique fédérale.
+c) les personnes sans activité lucrative de condition modeste, à l'exception
+des personnes bénéficiant des subsides de l'assistance publique fédérale.
 Art. 7
 
 Dispositions générales – Enfants donnant droit aux allocations
@@ -89,46 +89,43 @@ familiales
 1
 Sont considérés comme enfants donnant droit aux allocations familiales:
 a) les enfants de parents mariés ou non mariés;
-b) les enfants reconnus ou ayant fait l'objet d'un jugement déclaratif de
-paternité;
+b) les enfants reconnus ou ayant fait l'objet d'un jugement déclaratif de paternité;
 c) les enfants du conjoint ou du partenaire enregistré de l'ayant droit;
 d) les enfants adoptés et les enfants recueillis;
+e) les frères, sœurs et petits-enfants de l'ayant droit, s'il en assume l'entretien d'une façon prépondérante et durable.
+
 2
 
 836.1
 
 Allocations familiales – L
 
-e)
-
-les frères, sœurs et petits-enfants de l'ayant droit, s'il en assume l'en tretien d'une façon prépondérante et durable.
-2
 Pour les enfants résidant à l'étranger, les dispositions fédérales sont applicables.
+2
+
 Art. 8
 Dispositions générales – Cumul et concours de droit
 1
 Le même enfant ne donne pas droit à plus d'une allocation complète du
 même genre.
 1bis
-Les enfants des travailleurs agricoles ouvrant le droit aux allocations
-pour enfants en vertu de la loi fédérale du 20 juin 1952 sur les allocations
-familiales dans l'agriculture donnent droit, en plus des prestations de droit
-fédéral, à un complément correspondant à la différence entre le montant de
-l'allocation cantonale et celui de l'allocation fédérale, lorsque ce dernier est
-moins élevé, ainsi qu'à l'allocation de naissance ou d'accueil.
+Les enfants des travailleurs agricoles ouvrant le droit aux allocations pour
+enfants en vertu de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture donnent droit, en plus des prestations de droit fédéral,
+à un complément correspondant à la différence entre le montant de l'allocation cantonale et celui de l'allocation fédérale, lorsque ce dernier est moins
+élevé, ainsi qu'à l'allocation de naissance ou d'accueil.
 2
-Le concours de droit est réglé par les dispositions de la LAFam et son or donnance.
+Le concours de droit est réglé par les dispositions de la LAFam et son ordonnance.
 3
 …
 Art. 9
 Dispositions générales – Exercice du droit
 1
-Pour faire valoir son droit aux allocations familiales, l'ayant droit doit remettre une formule de demande dûment remplie à la caisse de compensation compétente.
+Pour faire valoir son droit aux allocations familiales, l'ayant droit doit remettre une formule de demande dûment remplie à la caisse de compensation
+compétente.
 2
-L'exercice de ce droit appartient à l'ayant droit ou à son représentant légal,
-à son conjoint ou son partenaire enregistré, à ses parents ou grands-parents
-ainsi qu'au tiers ou à l'autorité pouvant exiger, conformément à l'article 12,
-que les allocations familiales lui soient versées.
+L'exercice de ce droit appartient à l'ayant droit ou à son représentant légal, à
+son conjoint ou son partenaire enregistré, à ses parents ou grands-parents ainsi qu'au tiers ou à l'autorité pouvant exiger, conformément à l'article 12, que
+les allocations familiales lui soient versées.
 3
 Il doit fournir toutes les preuves utiles.
 Art. 10
@@ -139,11 +136,10 @@ influencer le droit aux allocations familiales.
 Art. 11
 Dispositions générales – Versement des allocations
 1
-Sans égard au paiement des cotisations, les allocations familiales sont versées, en général, à l'ayant droit, sous réserve de l'article 12 de la présente
-loi.
+Sans égard au paiement des cotisations, les allocations familiales sont versées, en général, à l'ayant droit, sous réserve de l'article 12 de la présente loi.
 2
-A la demande de l'enfant âgé de 18 ans révolus, elles peuvent lui être
-payées en main propre pour de justes motifs.
+A la demande de l'enfant âgé de 18 ans révolus, elles peuvent lui être payées
+en main propre pour de justes motifs.
 
 3
 
@@ -156,21 +152,19 @@ Art. 12
 Dispositions générales – Garantie d'un emploi des allocations
 conforme à leur but
 1
-Les allocations familiales peuvent être versées, sur demande motivée, à
-une autre personne ou à une autorité, si l'ayant droit ne les utilise pas ou
-risque de ne pas les utiliser pour l'entretien de l'enfant.
+Les allocations familiales peuvent être versées, sur demande motivée, à une
+autre personne ou à une autorité, si l'ayant droit ne les utilise pas ou risque de
+ne pas les utiliser pour l'entretien de l'enfant.
 Art. 13
 Dispositions générales – Paiement d'allocations arriérées
 1
-Le droit de réclamer le paiement des allocations familiales arriérées
-s'éteint cinq ans après la fin du mois pour lequel elles étaient dues.
+Le droit de réclamer le paiement des allocations familiales arriérées s'éteint
+cinq ans après la fin du mois pour lequel elles étaient dues.
 2
-Si l'ayant droit présente sa demande plus de vingt-quatre mois après la
-naissance du droit, les allocations familiales ne sont allouées que pour les
-vingt-quatre mois précédant le dépôt de la demande. Elles sont allouées
-pour une période antérieure si l'ayant droit ne pouvait pas connaître les faits
-ouvrant droit à prestations et qu'il présente sa demande dans les douze mois
-dès le moment où il en a eu connaissance.
+Si l'ayant droit présente sa demande plus de vingt-quatre mois après la naissance du droit, les allocations familiales ne sont allouées que pour les vingtquatre mois précédant le dépôt de la demande. Elles sont allouées pour une
+période antérieure si l'ayant droit ne pouvait pas connaître les faits ouvrant
+droit à prestations et qu'il présente sa demande dans les douze mois dès le
+moment où il en a eu connaissance.
 Art. 14
 
 Dispositions générales – Restitution des allocations indûment
@@ -181,33 +175,34 @@ peut ne pas être demandée, lorsque l'ayant droit était de bonne foi et serait
 mis par elle dans une situation difficile.
 2
 Le droit de demander la restitution se prescrit par une année à compter du
-moment où la caisse de compensation a eu connaissance du fait, mais au
-plus tard par cinq ans après le paiement des allocations. Si le droit de demander la restitution naît d'un acte punissable pour lequel la loi pénale pré voit un délai de prescription plus long, ce délai est alors déterminant.
+moment où la caisse de compensation a eu connaissance du fait, mais au plus
+tard par cinq ans après le paiement des allocations. Si le droit de demander la
+restitution naît d'un acte punissable pour lequel la loi pénale prévoit un délai
+de prescription plus long, ce délai est alors déterminant.
 Art. 15
 
 Dispositions générales – Allocations familiales et contribution
 d'entretien
 1
-L'ayant droit, tenu en vertu d'un jugement ou d'une convention de verser
-une contribution d'entretien en faveur d'un ou de plusieurs enfants, doit
-payer les allocations familiales en sus de ladite contribution, sous réserve
-d'une disposition expresse contraire du juge civil.
+L'ayant droit, tenu en vertu d'un jugement ou d'une convention de verser une
+contribution d'entretien en faveur d'un ou de plusieurs enfants, doit payer les
+allocations familiales en sus de ladite contribution, sous réserve d'une disposition expresse contraire du juge civil.
 Art. 16
 Les allocations – L'allocation pour enfant
 1
 L'allocation pour enfant est une allocation mensuelle, octroyée dès et y
-compris le mois de la naissance de celui-ci jusqu'à la fin du mois au cours
-duquel il a atteint l'âge de 16 ans révolus.
+compris le mois de la naissance de celui-ci jusqu'à la fin du mois au cours duquel il a atteint l'âge de 16 ans révolus.
 
 4
 
 836.1
 
 Allocations familiales – L
+
+Si l'enfant est incapable d'exercer une activité lucrative (art. 7 LPGA), l'allocation est versée jusqu'à la fin du mois au cours duquel il a atteint l'âge de 20
+ans révolus.
 2
 
-Si l'enfant est incapable d'exercer une activité lucrative (art. 7 LPGA), l'allocation est versée jusqu'à la fin du mois au cours duquel il a atteint l'âge de
-20 ans révolus.
 Art. 17
 Les allocations – L'allocation de formation professionnelle
 1
@@ -230,18 +225,20 @@ Art. 19
 Les allocations – Montants 1)
 1
 L'allocation mensuelle pour enfant est fixée au minimum à:
-a) 245 francs pour chacun des deux premiers enfants;
-b) 265 francs pour le troisième enfant et chacun des suivants;
+a) 265 francs pour chacun des deux premiers enfants;
+b) 285 francs pour le troisième enfant et chacun des suivants;
 2
 L'allocation mensuelle de formation professionnelle est fixée au minimum
 à:
-a) 305 francs pour chacun des deux premiers enfants;
-b) 325 francs pour le troisième enfant et chacun des suivants.
+a) 325 francs pour chacun des deux premiers enfants;
+b) 345 francs pour le troisième enfant et chacun des suivants.
 2bis
-Pour les enfants résidant à l'étranger, l'allocation pour enfant et l'alloca tion de formation professionnelle sont réduites selon le pouvoir d'achat dans
-le pays de résidence.
+Pour les enfants résidant à l'étranger, l'allocation pour enfant et l'allocation
+de formation professionnelle sont réduites selon le pouvoir d'achat dans le
+pays de résidence.
 3
-L'allocation de naissance ou d'accueil en vue d'adoption s'élève au mon tant minimal de 1500 francs.
+L'allocation de naissance ou d'accueil en vue d'adoption s'élève au montant
+minimal de 1500 francs.
 4
 Le Conseil d'Etat peut, après entente des milieux intéressés, modifier les
 montants fixés dans la présente loi.
@@ -273,21 +270,20 @@ cours duquel l'activité indépendante débute et expire le dernier jour du mois
 au cours duquel l'activité indépendante cesse.
 3
 La durée du droit aux allocations après expiration du droit au salaire et la
-concurrence de droit pour une personne ayant simultanément une activité
-lucrative indépendante et salariée ou en cas d'activités irrégulières sont réglées par la LAFam et son ordonnance.
+concurrence de droit pour une personne ayant simultanément une activité lucrative indépendante et salariée ou en cas d'activités irrégulières sont réglées
+par la LAFam et son ordonnance.
 Art. 22
 
-Le cercle des ayants droit – Les personnes sans activité lucrative de condition modeste
+Le cercle des ayants droit – Les personnes sans activité lucrative
+de condition modeste
 1
-A droit aux allocations familiales toute personne n'exerçant pas d'activité
-lucrative et ayant son domicile dans le canton, à la condition que son revenu
+A droit aux allocations familiales toute personne n'exerçant pas d'activité lucrative et ayant son domicile dans le canton, à la condition que son revenu
 n'atteigne pas les limites selon l'article 19 al. 2 LAFam.
 2
-Le droit aux allocations familiales naît le premier jour du mois au cours
-duquel est acquis le statut de personne sans activité lucrative de condition
-modeste et expire le dernier jour du mois dans lequel prend fin ce statut.
+Le droit aux allocations familiales naît le premier jour du mois au cours duquel est acquis le statut de personne sans activité lucrative de condition modeste et expire le dernier jour du mois dans lequel prend fin ce statut.
 3
-Les personnes qui sont obligatoirement assurées à l'AVS en tant que personnes salariées ou exerçant une activité lucrative indépendante et qui n'at teignent pas le revenu minimal visé à l'article 13 al. 3 LAFam sont également considérées comme sans activité lucrative.
+Les personnes qui sont obligatoirement assurées à l'AVS en tant que personnes salariées ou exerçant une activité lucrative indépendante et qui n'atteignent pas le revenu minimal visé à l'article 13 al. 3 LAFam sont également
+considérées comme sans activité lucrative.
 3
 
 Financement
@@ -297,32 +293,30 @@ Art. 23
 Financement des allocations familiales en faveur des personnes
 exerçant une activité lucrative
 1
-Le financement des allocations familiales en faveur des personnes salariées est assuré par les contributions en espèces des employeurs assujettis à
-la présente loi et par celles des salariés dont l'employeur n'est pas tenu de
-payer des cotisations selon l'article 6 de la loi fédérale du 20 décembre 1946
-sur l'assurance-vieillesse et survivants (LAVS), fixées en pour-cent des salaires soumis à cotisations dans l'AVS.
+Le financement des allocations familiales en faveur des personnes salariées
+est assuré par les contributions en espèces des employeurs assujettis à la présente loi et par celles des salariés dont l'employeur n'est pas tenu de payer des
+cotisations selon l'article 6 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS), fixées en pour-cent des salaires soumis
+à cotisations dans l'AVS.
 
 6
 
 836.1
 
 Allocations familiales – L
+
+Le financement des allocations familiales en faveur des personnes exerçant
+une activité lucrative indépendante est assuré par les contributions en espèces
+de celles-ci, fixées en pour-cent de leur revenu soumis à cotisations personnelles AVS/AI/APG, jusqu'au montant maximal du gain assuré dans l'assurance-accidents obligatoire.
+3
+Le taux de contribution sur les salaires et les revenus pour une personne salariée ou une personne exerçant une activité lucrative indépendante est identique au sein d'une même caisse de compensation.
 2
 
-Le financement des allocations familiales en faveur des personnes exerçant une activité lucrative indépendante est assuré par les contributions en
-espèces de celles-ci, fixées en pour-cent de leur revenu soumis à cotisations
-personnelles AVS/AI/APG, jusqu'au montant maximal du gain assuré dans
-l'assurance-accidents obligatoire.
-3
-Le taux de contribution sur les salaires et les revenus pour une personne
-salariée ou une personne exerçant une activité lucrative indépendante est
-identique au sein d'une même caisse de compensation.
 Art. 24
 
 Financement des allocations familiales en faveur des personnes
 sans activité lucrative de condition modeste
 1
-Le financement des allocations familiales en faveur des personnes sans ac tivité lucrative de condition modeste est pris en charge à raison de 50 % par
+Le financement des allocations familiales en faveur des personnes sans activité lucrative de condition modeste est pris en charge à raison de 50 % par
 l'Etat et de 50 % par les communes.
 2
 Les montants à la charge des communes sont répartis entre elles au prorata
@@ -350,7 +344,7 @@ Art. 27
 
 Régime des personnes exerçant une activité lucrative – Compétences
 1
-Les organes d'application ont pour tâches principales d'encaisser les contri butions et de verser les allocations familiales.
+Les organes d'application ont pour tâches principales d'encaisser les contributions et de verser les allocations familiales.
 2
 Ils peuvent confier la charge de ce versement aux employeurs, pour autant
 que ceux-ci se conforment aux dispositions de la présente loi.
@@ -365,11 +359,11 @@ Art. 28
 
 Régime des personnes exerçant une activité lucrative – Surcompensation entre les caisses
 1
-Afin d'équilibrer les charges résultant du paiement des allocations fami liales, il est institué une compensation équitable entre les caisses actives
-dans le canton.
+Afin d'équilibrer les charges résultant du paiement des allocations familiales, il est institué une compensation équitable entre les caisses actives dans
+le canton.
 2
-Le Conseil d'Etat confiera l'exécution de cette tâche à un organisme de
-droit privé groupant toutes les caisses de compensation fribourgeoises.
+Le Conseil d'Etat confiera l'exécution de cette tâche à un organisme de droit
+privé groupant toutes les caisses de compensation fribourgeoises.
 3
 A défaut de cet organisme, il édictera les prescriptions nécessaires à l'organisation et l'administration d'un fonds cantonal poursuivant le même but.
 Art. 29
@@ -380,10 +374,10 @@ la reconnaissance
 1
 Une caisse de compensation professionnelle ou interprofessionnelle peut
 être reconnue par le Conseil d'Etat:
-a) si elle est créée par une ou plusieurs associations professionnelles ou
-interprofessionnelles organisées corporativement selon les règles établies par le code civil suisse et le code des obligations;
-b) si elle groupe au moins 100 affiliés ou employeurs fribourgeois occupant 400 personnes salariées et avec au moins 200 enfants donnant
-droit aux allocations familiales;
+a) si elle est créée par une ou plusieurs associations professionnelles ou interprofessionnelles organisées corporativement selon les règles établies
+par le code civil suisse et le code des obligations;
+b) si elle groupe au moins 100 affiliés ou employeurs fribourgeois occupant 400 personnes salariées et avec au moins 200 enfants donnant droit
+aux allocations familiales;
 c) si elle verse les allocations minimales fixées par la loi ou le Conseil
 d'Etat;
 d) si elle offre les garanties d'une saine gestion.
@@ -397,8 +391,8 @@ Art. 31
 Dissolution et retrait de la reconnaissance
 1
 Toute décision de dissolution doit être prise par l'organe compétent de la
-caisse et portée sans délai à la connaissance du Conseil d'Etat qui fixe la
-date de la dissolution.
+caisse et portée sans délai à la connaissance du Conseil d'Etat qui fixe la date
+de la dissolution.
 2
 Lorsque l'une des conditions énumérées à l'article 29 n'est plus remplie de
 façon permanente ou que les organes d'une caisse de compensation se sont
@@ -410,17 +404,17 @@ est dissoute par le Conseil d'Etat et la reconnaissance lui est retirée.
 836.1
 
 Allocations familiales – L
-3
 
 Dans tous les cas, le solde est versé à un fonds géré par la Caisse cantonale
-de compensation pour allocations familiales pour servir les frais éventuels
-de surcompensation, sous réserve d'une reprise de ce solde par une autre
-caisse lorsqu'il y a fusion ou absorption.
+de compensation pour allocations familiales pour servir les frais éventuels de
+surcompensation, sous réserve d'une reprise de ce solde par une autre caisse
+lorsqu'il y a fusion ou absorption.
+3
+
 Art. 32
 Contrôle et révision
 1
-Chaque année, les caisses fournissent à la Direction en charge de l'aide sociale 2) (ci-après: la Direction) leur rapport de gestion, leurs comptes et le
-rapport des vérificateurs.
+Chaque année, les caisses fournissent à la Direction en charge de l'aide sociale 2) (ci-après: la Direction) leur rapport de gestion, leurs comptes et le rapport des vérificateurs.
 2
 Les caisses doivent être contrôlées chaque année par un organe de révision
 neutre.
@@ -429,8 +423,8 @@ La Direction peut donner aux organes de révision toutes les instructions
 qu'elle juge nécessaires.
 Art. 33
 
-Régime des personnes exerçant une activité lucrative – La
-Caisse cantonale – Statut juridique
+Régime des personnes exerçant une activité lucrative – La Caisse
+cantonale – Statut juridique
 1
 La Caisse cantonale de compensation pour allocations familiales est une
 personne morale autonome de droit public, rattachée administrativement à
@@ -440,20 +434,21 @@ Elle est organisée par voie de règlement édicté par le Conseil d'Etat.
 Art. 34
 Affiliation obligatoire
 1
-Sont obligatoirement affiliés à la Caisse cantonale de compensation pour
-allocations familiales:
+Sont obligatoirement affiliés à la Caisse cantonale de compensation pour allocations familiales:
 a) les employeurs des travailleurs agricoles soumis à la loi fédérale du 20
 juin 1952 sur les allocations familiales dans l'agriculture (LFA);
 b) les corporations de droit public (canton, communes, paroisses) et les
 institutions qui en dépendent, pour autant qu'elles ne restent pas affiliées à une autre caisse;
-c) les employeurs et les personnes exerçant une activité lucrative indépendante qui ne sont pas affiliés à une caisse pour allocations familiales prévue à l'article 14 let. a ou c LAFam.
+c) les employeurs et les personnes exerçant une activité lucrative indépendante qui ne sont pas affiliés à une caisse pour allocations familiales
+prévue à l'article 14 let. a ou c LAFam.
 Art. 35
 
 Régime des personnes exerçant une activité lucrative – Fichier
 central
 1
 L'Etablissement cantonal des assurances sociales est responsable du
-contrôle de l'affiliation des employeurs et des personnes exerçant une activi té lucrative indépendante assujettis à la présente loi.
+contrôle de l'affiliation des employeurs et des personnes exerçant une activité
+lucrative indépendante assujettis à la présente loi.
 2)
 
 Actuellement: Direction de la santé et des affaires sociales.
@@ -463,10 +458,11 @@ Actuellement: Direction de la santé et des affaires sociales.
 836.1
 
 Allocations familiales – L
-2
 
 Les caisses professionnelles et interprofessionnelles reconnues lui fournissent la liste de leurs affiliés et lui annoncent régulièrement les mutations
 intervenues dans leur fichier.
+2
+
 Art. 36
 
 Régime des personnes exerçant une activité lucrative – Libre
@@ -475,8 +471,8 @@ passage
 Le libre passage entre les caisses est garanti, sous réserve des dispositions
 de l'article 34.
 2
-Le règlement d'exécution fixe le délai et les modalités applicables en cas
-de passage d'une caisse à une autre.
+Le règlement d'exécution fixe le délai et les modalités applicables en cas de
+passage d'une caisse à une autre.
 Art. 37
 
 Régime des personnes exerçant une activité lucrative – Exonération fiscale
@@ -489,7 +485,8 @@ Art. 38
 Régime des personnes sans activité lucrative de condition modeste
 1
 L'application du régime des allocations familiales en faveur des personnes
-sans activité lucrative de condition modeste est confiée à la Caisse cantonale de compensation pour allocations familiales.
+sans activité lucrative de condition modeste est confiée à la Caisse cantonale
+de compensation pour allocations familiales.
 5
 
 Contentieux
@@ -499,8 +496,7 @@ Voies de droit
 1
 Les décisions des caisses sont sujettes à réclamation auprès de celles-ci,
 dans les trente jours dès leur communication. La réclamation est écrite; elle
-est brièvement motivée et contient les conclusions du réclamant. La réclamation peut aussi être consignée dans un procès-verbal que le réclamant
-doit signer, lors d'un entretien personnel.
+est brièvement motivée et contient les conclusions du réclamant. La réclamation peut aussi être consignée dans un procès-verbal que le réclamant doit signer, lors d'un entretien personnel.
 1bis
 Les décisions sur réclamation sont sujettes à recours au Tribunal cantonal.
 2
@@ -521,7 +517,8 @@ A qualité pour former réclamation, pour recourir ou pour intenter action
 quiconque est touché par la décision ou par le différend et a un intérêt digne
 de protection à ce qu'elle soit annulée ou modifiée ou à ce qu'il soit tranché.
 2
-Le même droit appartient aux mêmes conditions aux personnes mentionnées à l'article 9 al. 2.
+Le même droit appartient aux mêmes conditions aux personnes mentionnées
+à l'article 9 al. 2.
 Art. 41
 6
 
@@ -533,11 +530,9 @@ Art. 42
 Contraventions et délits
 1
 Sera puni de l'amende celui qui:
-a) en violation de son obligation, donne sciemment ou par grave négli gence des renseignements inexacts ou refuse d'en donner;
-b) s'oppose à un contrôle ordonné par l'autorité compétente ou le rend
-impossible de toute autre manière;
-c) ne remplit pas les formules prescrites ou ne les remplit pas de façon
-véridique.
+a) en violation de son obligation, donne sciemment ou par grave négligence des renseignements inexacts ou refuse d'en donner;
+b) s'oppose à un contrôle ordonné par l'autorité compétente ou le rend impossible de toute autre manière;
+c) ne remplit pas les formules prescrites ou ne les remplit pas de façon véridique.
 2
 Pour les infractions de droit fédéral, l'article 23 LAFam est applicable.
 Art. 43
@@ -575,21 +570,23 @@ L'ancien droit reste applicable aux litiges pendants lors de l'entrée en vigueu
 Art. 47
 Droit transitoire – Droits acquis
 1
-Les caisses professionnelles ou interprofessionnelles déjà reconnues lors
-de l'entrée en vigueur de la présente loi sont mises au bénéfice des droits ac quis et peuvent continuer à pratiquer la compensation alors même qu'elles
-ne remplissent plus les conditions de la reconnaissance sous l'empire du
-nouveau droit.
+Les caisses professionnelles ou interprofessionnelles déjà reconnues lors de
+l'entrée en vigueur de la présente loi sont mises au bénéfice des droits acquis
+et peuvent continuer à pratiquer la compensation alors même qu'elles ne remplissent plus les conditions de la reconnaissance sous l'empire du nouveau
+droit.
 2
 Les enfants de moins de 16 ans donnant droit aux allocations de formation
-professionnelle selon le droit en vigueur avant le 1 er janvier 2009 bénéficient d'un droit acquis.
+professionnelle selon le droit en vigueur avant le 1er janvier 2009 bénéficient
+d'un droit acquis.
 Art. 48
 Abrogation
 1
-La loi du 14 février 1945 créant en faveur des salariés une Caisse canto nale de compensation pour allocations familiales est abrogée.
+La loi du 14 février 1945 créant en faveur des salariés une Caisse cantonale
+de compensation pour allocations familiales est abrogée.
 Art. 49
 Exécution
 1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi et de l'élabo ration des dispositions d'application nécessaires à cet effet.
+Le Conseil d'Etat est chargé de l'exécution de la présente loi et de l'élaboration des dispositions d'application nécessaires à cet effet.
 Art. 50
 Entrée en vigueur
 1
@@ -604,7 +601,6 @@ Date d'entrée en vigueur: 1er mars 1991 (ACE 29.01.1991).
 836.1
 
 Allocations familiales – L
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -631,7 +627,7 @@ Elément touché
 26.06.2006
 26.06.2006
 06.10.2006
-14.11.2007
+08.01.2008
 08.10.2008
 08.10.2008
 08.10.2008
@@ -661,11 +657,11 @@ Elément touché
 12.06.2012
 
 Acte
-Art. 39
 Art. 40
+Art. 39
 Art. 41
-Art. 39
 Art. 40
+Art. 39
 Art. 8
 Art. 6
 Art. 24
@@ -818,11 +814,11 @@ vigueur
 
 Source (ROF depuis 2002)
 BL/AGS 1990 f 428 / d 436
-BL/AGS 1991 f 448 / d 455
 AGS 1991 d 455
 BL/AGS 1991 f 448 / d 455
-BL/AGS 1994 f 596 / d 601
+BL/AGS 1991 f 448 / d 455
 AGS 1994 d 601
+BL/AGS 1994 f 596 / d 601
 BL/AGS 1997 f 522 / d 530
 BL/AGS 1998 f 452 / d 459
 BL/AGS 1998 f 452 / d 459
@@ -833,12 +829,12 @@ BL/AGS 2000 f 267 / d 159
 2002_120
 2002_120
 2004_021
-2006/2 (f)
+2006/2
 2006_036
 2006_058
 2006_058
 2006_120
-2007_107 + 2008_001
+2008_001
 2008_117
 2008_117
 2008_117
@@ -882,6 +878,10 @@ Elément touché
 12.06.2012
 12.06.2012
 12.06.2012
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
 
 Art. 6
 Art. 21
@@ -891,9 +891,17 @@ Art. 26
 Art. 29
 Art. 34
 Art. 35
+Art. 19 al. 1, a)
+Art. 19 al. 1, b)
+Art. 19 al. 2, a)
+Art. 19 al. 2, b)
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -913,6 +921,10 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Source (ROF depuis 2002)
 
@@ -940,19 +952,15 @@ vigueur
 01.07.2006
 01.01.2009
 01.01.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2009
 01.01.2009
 01.01.2013
 01.01.2009
 01.01.2013
-01.01.2009
-01.01.2013
-01.01.1999
-01.01.2011
-01.01.2009
-01.01.2013
-01.01.2009
-01.01.2009
 
 Source (ROF depuis 2002)
 
@@ -964,6 +972,10 @@ Source (ROF depuis 2002)
 2012_050
 2012_050
 2012_050
+2018_124
+2018_124
+2018_124
+2018_124
 
 Tableau des modifications – Par article
 Elément touché
@@ -989,19 +1001,15 @@ Art. 17
 Art. 18
 Art. 18
 Art. 19
+Art. 19 al. 1, a)
+Art. 19 al. 1, b)
+Art. 19 al. 2, a)
+Art. 19 al. 2, b)
 Art. 20
 Art. 21
 Art. 21
 Art. 22
 Art. 22
-Art. 23
-Art. 23
-Art. 24
-Art. 24
-Art. 26
-Art. 26
-Art. 27
-Art. 28
 
 Type de
 modification
@@ -1027,15 +1035,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1064,19 +1068,15 @@ Adoption
 12.05.2006
 08.10.2008
 08.10.2008
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
 08.10.2008
 08.10.2008
 12.06.2012
 08.10.2008
 12.06.2012
-08.10.2008
-12.06.2012
-15.09.1998
-16.11.2009
-08.10.2008
-12.06.2012
-08.10.2008
-08.10.2008
 
 14
 
@@ -1096,30 +1096,34 @@ BL/AGS 1997 f 522 / d 530
 2004_021
 2008_117
 2006_058
-2006/2 (f)
+2006/2
 2008_117
 2008_117
 2006_036
 2008_117
 2008_117
+2018_124
+2018_124
+2018_124
+2018_124
 2008_117
 2008_117
 2012_050
 2008_117
 2012_050
-2008_117
-2012_050
-BL/AGS 1998 f 452 / d 459
-2009_123
-2008_117
-2012_050
-2008_117
-2008_117
 
 836.1
 
 Allocations familiales – L
 Elément touché
+Art. 23
+Art. 23
+Art. 24
+Art. 24
+Art. 26
+Art. 26
+Art. 27
+Art. 28
 Art. 29
 Art. 31
 Art. 32
@@ -1161,6 +1165,14 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -1169,6 +1181,14 @@ modifié
 modifié
 
 Adoption
+08.10.2008
+12.06.2012
+15.09.1998
+16.11.2009
+08.10.2008
+12.06.2012
+08.10.2008
+08.10.2008
 12.06.2012
 14.11.2002
 14.11.2002
@@ -1182,7 +1202,7 @@ Adoption
 06.06.2000
 25.09.1991
 23.11.1994
-14.11.2007
+08.01.2008
 25.09.1991
 23.11.1994
 25.09.1991
@@ -1196,6 +1216,14 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2009
+01.01.2013
+01.01.1999
+01.01.2011
+01.01.2009
+01.01.2013
+01.01.2009
+01.01.2009
 01.01.2013
 01.01.2003
 01.01.2003
@@ -1220,6 +1248,14 @@ vigueur
 01.01.2009
 
 Source (ROF depuis 2002)
+2008_117
+2012_050
+BL/AGS 1998 f 452 / d 459
+2009_123
+2008_117
+2012_050
+2008_117
+2008_117
 2012_050
 2002_120
 2002_120
@@ -1233,7 +1269,7 @@ Source (ROF depuis 2002)
 BL/AGS 2000 f 267 / d 159
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1994 f 596 / d 601
-2007_107 + 2008_001
+2008_001
 AGS 1991 d 455
 AGS 1994 d 601
 BL/AGS 1991 f 448 / d 455
