@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/104776/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/104779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 relative à l'étude d'impact sur l'environnement (OCEIE)
-du 14.10.2009 (état au 01.01.2017)
+du 14.10.2009 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 36 de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement (LPE)1) et l’ordonnance fédérale du 19 octobre 1988 relative à l’étude
@@ -108,7 +108,8 @@ des charges, ainsi que l’évaluation globale. Il recueille l’avis de l’OFE
 tient compte dans la version finale des documents de l’étude.
 2
 
-Lorsque l’OFEV doit être consulté en vertu de l’article 6, alinéa 2 de la loi fédérale du 4 octobre 1991 sur les forêts (loi sur les forêts, LFo) 1), l’Office des forêts (OFOR) organise la consultation et en transmet le résultat à l’OCEE.
+Lorsque l’OFEV doit être consulté en vertu de l’article 6, alinéa 2 de la loi fédérale du 4 octobre 1991 sur les forêts (loi sur les forêts, LFo) 1), l’Office des forêts et des dangers naturels (OFDN) organise la consultation et en transmet le
+résultat à l’OCEE. *
 Art. 7
 Coordination avec les décisions de subvention
 1
@@ -135,32 +136,41 @@ La présente ordonnance entre en vigueur le 1er janvier 2010.
 
 Berne, le 14 octobre 2009
 
-Au nom du Conseil-exécutif,
-le président: Käser
-le chancelier: Nuspliger
-
-Approuvée par le Département fédéral de l’environnement, des transports, de
-l’énergie et de la communication (DETEC) le 14 décembre 2009 (ROB 10–14).
 1)
 2)
 
 RS 921.0
 RSB 724.1
 
+Au nom du Conseil-exécutif,
+le président: Käser
+le chancelier: Nuspliger
+
 820.111
 
 4
+
+Approuvée par le Département fédéral de l’environnement, des transports, de
+l’énergie et de la communication (DETEC) le 14 décembre 2009 (ROB 10–14).
+
+5
+
+820.111
 
 Tableau des modifications par date de décision
 Décision
 14.10.2009
 25.08.2010
 31.08.2016
+23.10.2019
+23.10.2019
 
 Entrée en vigueur
 01.01.2010
 01.11.2010
 01.01.2017
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -171,18 +181,24 @@ Référence ROB
 Texte législatif
 Art. 5 al. 1
 Annexe 1
+Art. 6 al. 2
+Annexe 1
 
 première version
+modifié
+Contenu modifié
 modifié
 Contenu modifié
 
 09-117
 10-68
 16-086
-
-5
+19-069
+19-069
 
 820.111
+
+6
 
 Tableau des modifications par disposition
 Elément
@@ -191,16 +207,22 @@ Décision
 
 Texte législatif
 Art. 5 al. 1
+Art. 6 al. 2
+Annexe 1
 Annexe 1
 
 14.10.2009
 25.08.2010
+23.10.2019
 31.08.2016
+23.10.2019
 
 Entrée en vigueur
 01.01.2010
 01.11.2010
+01.01.2020
 01.01.2017
+01.01.2020
 
 Modification
 
@@ -208,18 +230,22 @@ Référence ROB
 
 première version
 modifié
+modifié
+Contenu modifié
 Contenu modifié
 
 09-117
 10-68
+19-069
 16-086
+19-069
 
 1
 
 820.111-A1
 
 Annexe 1 à l’article 4, alinéa 1
-(état au 01.01.2017)
+(état au 01.01.2020)
 
 Installations soumises à EIE et procédures décisives dans le
 canton de Berne
@@ -227,9 +253,7 @@ L’impact sur l’environnement est examiné dans le cadre des procédures déc
 Lorsque le projet concerne un type d’installation marqué d’un astérisque (*),
 l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3
 OEIE).
-o
-
-N
+No
 1
 11
 
@@ -238,6 +262,11 @@ Transport
 Circulation routière
 
 11.2
+
+* Routes principales qui ont été construites avec l’aide
+de la Confédération (art. 12 de la loi fédérale du 22
+mars 1985 concernant l’utilisation de l’impôt sur les
+huiles minérales à affectation obligatoire et de la redevance autoroutière [LUMin]1)
 
 11.3
 
@@ -253,159 +282,143 @@ Procédure décisive
 
 Autorité directrice
 
-Routes cantonales de
-catégorie A
-Direction des travaux
-Etablissement du plan de
-publics, des transroute (art. 29 de la loi du 4
-ports et de l’énergie
-juin 2008 sur les routes
-[LR] 2)
+Routes cantonales de catégorie A
+Direction des traEtablissement du plan de vaux publics, des
+route (art. 29 de la loi du transports et de
+4 juin 2008 sur les routes l’énergie
+[LR]2)
 Routes communales
-Etablissement d’un plan de Office des affaires
-quartier communal (art. 43 communales et de
-LR et art. 88 ss de la loi du l’organisation du
-9 juin 1985 sur les construc- territoire
-tions [LC] 3)
+Etablissement d’un plan
+Office des affaires
+de quartier communal
+communales et de
+(art. 43 LR et art. 88 ss
+l’organisation du terde la loi du 9 juin 1985
+ritoire
+sur les constructions
+[LC]3)
 Routes cantonales des
-Direction des travaux
-Autres routes à grand débit et autres routes princicatégories B et C
-publics, des transpales (RGD et RP)
-Etablissement du plan de
-ports et de l’énergie
+Direction des traAutres routes à grand débit et autres routes principales catégories B et C
+vaux publics, des
+(RGD et RP)
+Etablissement du plan de transports et de
 route (LR)
+l’énergie
 Routes communales
 Office des affaires
-Etablissement d’un plan de communales et de
-quartier communal (art. 43 l’organisation du
-LR et art. 88 ss LC)
-territoire
-Parcs de stationnement (terrains ou bâtiments) pour Procédure d’octroi du
-Autorité d’octroi du
+Etablissement d’un plan
+communales et de
+de quartier communal
+l’organisation du ter(art. 43 LR et art. 88 ss
+ritoire
+LC)
+Parcs de stationnement (terrains ou bâtiments) pour
+Procédure d’octroi du per- Autorité d’octroi du
 plus de 500 voitures
-permis de construire (LC)
+mis de construire (LC)
 permis de construire
 Navigation
-Ports industriels avec installations fixes de chargeProcédure d’octroi du
-Autorité d’octroi du
-ment et de déchargement
-permis de construire (LC)
+Ports industriels avec installations fixes de chargement Procédure d’octroi du per- Autorité d’octroi du
+et de déchargement
+mis de construire (LC)
 permis de construire
-* Routes principales qui ont été construites avec
-l’aide de la Confédération (art. 12 de la loi fédérale
-du 22 mars 1985 concernant l’utilisation de l’impôt
-sur les huiles minérales à affectation obligatoire et
-de la redevance autoroutière [LUMin] 1)
 
 RS 725.116.2
 RSB 732.11
 RSB 721.0
 
 2
-N
 
 820.111-A1
-o
 
 Type d’installation
 Procédure décisive
 Autorité directrice
-Ports de plaisance avec plus de 100 places
-Procédure d’octroi du
-Autorité d’octroi du
-d’amarrage dans les lacs ou plus de 50 places
+Ports de plaisance avec plus de 100 places d’amarrage
+Procédure d’octroi du per- Autorité d’octroi du
 13.3
-permis de construire (LC)
+dans les lacs ou plus de 50 places d’amarrage dans les
+mis de construire (LC)
 permis de construire
-d’amarrage dans les cours d’eau
+cours d’eau
 2
 Energie
 Production d’énergie
-* Installations destinées à la production d’énergie,
-d’une puissance thermique ou pyrolytique
+* Installations destinées à la production d’énergie, d’une
+puissance thermique ou pyrolytique
 – supérieure à 50 MWth pour les énergies fossiles
-Procédure d’octroi du
-Autorité d’octroi du
-– supérieure à 20 MWth pour les énergies renouve21.2
-permis de construire (LC)
+Procédure d’octroi du per- Autorité d’octroi du
+21.2
+– supérieure à 20 MWth pour les énergies renouvemis de construire (LC)
 permis de construire
 lables
-– supérieure à 20MWth pour les énergies combinées (fossiles et renouvelables)
-Installations de fermentation d’une capacité de
-Procédure d’octroi du
-Autorité d’octroi du
-21.2a traitement supérieure à 5000 t de substrat (subspermis de construire (LC)
+– supérieure à 20MWth pour les énergies combinées
+(fossiles et renouvelables)
+Installations de fermentation d’une capacité de traiteProcédure d’octroi du per- Autorité d’octroi du
+21.2a ment supérieure à 5000 t de substrat (substance
+mis de construire (LC)
 permis de construire
-tance fraîche) par an
+fraîche) par an
 1re étape
+* Centrales à accumulation et centrales au fil de l’eau
 Procédure d’octroi de la
-* Centrales à accumulation et centrales au fil de
-1
 21.3
-l’eau ainsi que centrales à pompage-turbinage d’une concession (loi du 23
-Autorité concédante
-puissance installée supérieure à 3 MW
-novembre 1997 sur
-2
-l’utilisation des eaux [LUE] )
+ainsi que centrales à pompage-turbinage d’une puisconcession1 (loi du 23 no- Autorité concédante
+sance installée supérieure à 3 MW
+vembre 1997 sur l’utilisation des eaux [LUE]2)
 2e étape
 Office des eaux et
-Procédure d’octroi du
-des déchets
-permis de construire (LC)
+Procédure d’octroi du perdes déchets
+mis de construire (LC)
 Procédure d’octroi de la
-Installations géothermiques (y compris celles qui
-concession (LUE ou loi du
+Installations géothermiques (y compris celles qui exploiconcession (LUE ou loi
 21.4
-exploitent la chaleur des eaux souterraines) d’une
+tent la chaleur des eaux souterraines) d’une puissance
 Autorité concédante
-18 juin 2003 sur la régale
-puissance supérieure à 5 MWth
-des mines [LRéMi] 3)
+du 18 juin 2003 sur la résupérieure à 5 MWth
+gale des mines [LRéMi]3)
 Si aucune procédure
-d’octroi de concession n’est
+d’octroi de concession
 Autorité d’octroi du
-menée: procédure d’octroi
+n’est menée: procédure
 permis de construire
-du permis de construire
-(LC)
-Procédure d’octroi du
-Autorité d’octroi du
+d’octroi du permis de
+construire (LC)
+Procédure d’octroi du per- Autorité d’octroi du
 21.6
 * Raffineries de pétrole et de gaz
-permis de construire (LC)
+mis de construire (LC)
 permis de construire
 Conseil-exécutif,
-agissant par la DirecInstallations destinées à l’extraction du pétrole, du
-Concession d’exploitation
-tion des travaux
+agissant par la DiInstallations destinées à l’extraction du pétrole, du gaz Concession d’exploitation
 21.7
-gaz naturel ou du charbon
+rection des travaux
+naturel ou du charbon
 (LRéMi)
 publics, des transports et de l’énergie
 Si aucune procédure
-d’octroi de concession n’est
+d’octroi de concession
 Autorité d’octroi du
-nécessaire: procédure
-permis de construire
-d’octroi du permis de construire (LC)
+n’est nécessaire: procépermis de construire
+dure d’octroi du permis de
+construire (LC)
+No
 
 1
 
 2
 3
 
-Cf. article 38 de la loi fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques
-(LFH; RS 721.80)
+Cf. article 38 de la loi fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques (LFH;
+RS 721.80)
 RSB 752.41
 RSB 931.1
 
 3
-N
 
 820.111-A1
-o
 
+No
 21.8
 21.9
 22
@@ -422,99 +435,80 @@ o
 
 Type d’installation
 Procédure décisive
-Installations d’exploitation de l’énergie éolienne
-Procédure d’octroi du
-d’une puissance installée supérieure à 5 MW
-permis de construire (LC)
-Installations photovoltaïques d’une puissance instalProcédure d’octroi du
-lée supérieure à 5 MW, qui ne sont pas fixées sur
-permis de construire (LC)
-des bâtiments
+Autorité directrice
+Installations d’exploitation de l’énergie éolienne d’une
+Procédure d’octroi du per- Autorité d’octroi du
+puissance installée supérieure à 5 MW
+mis de construire (LC)
+permis de construire
+Installations photovoltaïques d’une puissance installée
+Procédure d’octroi du per- Autorité d’octroi du
+supérieure à 5 MW, qui ne sont pas fixées sur des bâtimis de construire (LC)
+permis de construire
+ments
 Transport et stockage d’énergie
-Réservoirs destinés au stockage de gaz, de combustible ou de carburants, d’une capacité supérieure, en Procédure d’octroi du
-conditions normales, à 50 000 m³ de gaz ou 5000 m³ permis de construire (LC)
-de liquide
+Réservoirs destinés au stockage de gaz, de combustible ou de carburants, d’une capacité supérieure, en
+Procédure d’octroi du per- Autorité d’octroi du
+conditions normales, à 50 000 m³ de gaz ou 5000 m³ de mis de construire (LC)
+permis de construire
+liquide
 Aménagement des eaux
 Approbation du plan
 d’aménagement des eaux
-de la commune ou de la
-Ouvrages de régularisation du niveau ou de
-l’écoulement des eaux de lacs naturels d’une super- corporation de digues (loi
+Ouvrages de régularisation du niveau ou de l’écoulede la commune ou de la
+ment des eaux de lacs naturels d’une superficie
+corporation de digues (loi Office des ponts et
 2
-du 14 février 1989 sur
-ficie moyenne supérieure à 3 km , et prescriptions
-l’entretien et sur
-relatives au fonctionnement
-l’aménagement des eaux
-[LAE] 1) ou
-établissement du plan
+moyenne supérieure à 3 km , et prescriptions relatives du 14 février 1989 sur
+chaussées
+au fonctionnement
+l’entretien et sur l’aména1
+gement des eaux [LAE] )
+ou
+Direction des traétablissement du plan
+vaux publics, des
 cantonal d’aménagement
+transports et de
 des eaux (LAE)
-Si aucun plan
-d’aménagement des eaux
-n’est établi: permis
-d’aménagement des eaux
-(LAE) ou
-procédure d’octroi du
-permis de construire (LC)
+l’énergie
+Si aucun plan d’aménagement des eaux n’est
+Office des ponts et
+établi: permis d’aménage- chaussées
+ment des eaux (LAE) ou
+procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
 Approbation du plan
-d’aménagement des eaux
-Mesures d’aménagement hydraulique telles que:
-mesures de stabilisation des berges, endiguements, de la commune ou de la
-corrections, construction d’installations de rétention corporation de digues, ou
-établissement du plan
-des crues ou des matériaux charriés, lorsque le
+Mesures d’aménagement hydraulique telles que: med’aménagement des eaux
+sures de stabilisation des berges, endiguements, corde la commune ou de la
+Office des ponts et
+rections, construction d’installations de rétention des
+corporation de digues, ou
+chaussées
+crues ou des matériaux charriés, lorsque le devis exétablissement du plan
+cède 10 millions de francs
 cantonal d’aménagement
-devis excède 10 millions de francs
 des eaux (LAE) ou
-établissement du plan
+Direction des traétablissement du plan
+vaux publics, des
 cantonal d’aménagement
+transports et de
 des eaux (LAE)
-Si aucun plan
-d’aménagement des eaux
-n’est établi: permis
-d’aménagement des eaux
-(LAE)
-Déchargements de plus de 10 000 m³ de matériaux Procédure d’octroi du
+l’énergie
+Si aucun plan d’aménagement des eaux n’est
+Office des ponts et
+établi: permis d’aménage- chaussées
+ment des eaux (LAE)
+Déchargements de plus de 10 000 m³ de matériaux
+Procédure d’octroi du per- Autorité d’octroi du
 dans des lacs
-permis de construire (LC)
+mis de construire (LC)
+permis de construire
 
 RSB 751.11
 
-Autorité directrice
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-
-Autorité d’octroi du
-permis de construire
-
-Office des ponts et
-chaussées
-
-Direction des travaux
-publics, des transports et de l’énergie
-Office des ponts et
-chaussées
-Autorité d’octroi du
-permis de construire
-
-Office des ponts et
-chaussées
-
-Direction des travaux
-publics, des transports et de l’énergie
-Office des ponts et
-chaussées
-Autorité d’octroi du
-permis de construire
-
 4
-N
-
-820.111-A1
-o
+No
 
 30.4
 
@@ -522,6 +516,7 @@ o
 40.4
 40.5
 
+820.111-A1
 Type d’installation
 
 Procédure décisive
@@ -529,27 +524,26 @@ Procédure décisive
 Autorité directrice
 Office des ponts et
 chaussées ou pour
+Extraction de plus de 50 000 m³ par an de gravier, de
 Procédure d’octroi d’une
-Extraction de plus de 50 000 m³ par an de gravier,
-les eaux gérées par la
-de sable ou d’autres matériaux de lacs ou de cours concession ou d’une autori- re
-I ou IIe correction
-d’eau (sauf extraction ponctuelle pour des raisons de sation de police des eaux
+les eaux gérées par
+sable ou d’autres matériaux de lacs ou de cours d’eau concession ou d’une
+la Ire ou IIe correction
+(sauf extraction ponctuelle pour des raisons de préven- autorisation de police des
 des eaux du Jura:
-(LAE)
-prévention des crues)
+tion des crues)
+eaux (LAE)
 Office des eaux et
 des déchets
 Elimination des déchets
-Décharges de types A et B d’un volume supérieur à Procédure d’octroi du
-Autorité d’octroi du
+Décharges de types A et B d’un volume supérieur à
+Procédure d’octroi du per- Autorité d’octroi du
 500 000 m³
-permis de construire (LC)
+mis de construire (LC)
 permis de construire
-Procédure d’octroi du
-Autorité d’octroi du
+Procédure d’octroi du per- Autorité d’octroi du
 Décharges de types C, D et E
-permis de construire (LC)
+mis de construire (LC)
 permis de construire
 
 40.6
@@ -565,229 +559,206 @@ permis de construire
 60.5
 60.6
 60.7
-60.8
+
+Installations de traitement des déchets:
+a installations destinées au tri ou au traitement physique de plus de 10 000 t de déchets par an
+b installations destinées au traitement biologique de
+plus de 5000 t de déchets par an
+c installations destinées au traitement thermique ou
+chimique de plus de 1000 t de déchets par an
+Entrepôts provisoires pour plus de 5000 t de déchets
+spéciaux
+Installations d’épuration des eaux usées d’une capacité
+supérieure à 20 000 équivalents-habitants
+Sport, tourisme et loisirs
+Téléskis pour mettre en valeur de nouvelles zones ou
+relier entre eux différents domaines de sports d’hiver
+Modifications de terrain supérieures à 5000 m2 pour
+des installations de sports d’hiver
+Canons à neige, si la surface destinée à être enneigée
+est supérieure à 50 000 m2
+Stades comprenant des tribunes fixes pour plus de
+20 000 spectateurs
+Parcs d’attractions d’une superficie supérieure à
+75 000 m2 ou d’une capacité de plus de 4000 visiteurs
+par jour
+Terrains de golf de neuf trous et plus
+
 7
+
+Pistes pour véhicules motorisés destinées à des manifestations sportives
+Entreprises industrielles
+
 70.1
+
+* Usines d’aluminium
+
+60.8
+
 70.2
 70.3
 70.4
 
-Installations de traitement des déchets:
-a installations destinées au tri ou au traitement
-physique de plus de 10 000 t de déchets par an
-Procédure d’octroi du
-b installations destinées au traitement biologique de
-permis de construire (LC)
-plus de 5000 t de déchets par an
-c installations destinées au traitement thermique ou
-chimique de plus de 1000 t de déchets par an
-Entrepôts provisoires pour plus de 5000 t de déchets Procédure d’octroi du
-spéciaux
-permis de construire (LC)
-Installations d’épuration des eaux usées d’une
-Procédure d’octroi du
-capacité supérieure à 20 000 équivalents-habitants permis de construire (LC)
-Sport, tourisme et loisirs
-Téléskis pour mettre en valeur de nouvelles zones
-Procédure d’octroi du
-ou relier entre eux différents domaines de sports
-permis de construire (LC)
-d’hiver
-2
-Modifications de terrain supérieures à 5000 m pour Procédure d’octroi du
-des installations de sports d’hiver
-permis de construire (LC)
-Canons à neige, si la surface destinée à être ennei- Procédure d’octroi du
-2
-gée est supérieure à 50 000 m
-permis de construire (LC)
-Stades comprenant des tribunes fixes pour plus de Procédure d’octroi du
-20 000 spectateurs
-permis de construire (LC)
-Parcs d’attractions d’une superficie supérieure à
-Procédure d’octroi du
-2
-75 000 m ou d’une capacité de plus de 4000 visipermis de construire (LC)
-teurs par jour
-Procédure d’octroi du
-Terrains de golf de neuf trous et plus
-permis de construire (LC)
-Pistes pour véhicules motorisés destinées à des
-Procédure d’octroi du
-manifestations sportives
-permis de construire (LC)
-Entreprises industrielles
-Procédure d’octroi du
-* Usines d’aluminium
-permis de construire (LC)
-Procédure d’octroi du
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
 Aciéries
-permis de construire (LC)
-Procédure d’octroi du
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
 Usines de métaux non ferreux
-permis de construire (LC)
-Installations destinées au prétraitement et à la fonte Procédure d’octroi du
-de ferraille et de vieux métaux
-permis de construire (LC)
-
-Autorité d’octroi du
+mis de construire (LC)
 permis de construire
-
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
+Installations destinées au prétraitement et à la fonte de Procédure d’octroi du per- Autorité d’octroi du
+ferraille et de vieux métaux
+mis de construire (LC)
 permis de construire
 
 5
-N
 
 820.111-A1
-o
 
 Type d’installation
 Procédure décisive
+Autorité directrice
 Installations d’une surface d’exploitation supérieure à
-2
-5000 m ou d’une capacité de production supérieure Procédure d’octroi du
+Procédure
+d’octroi
+du
+perAutorité d’octroi du
 70.5
-à 1000 t par an pour la synthèse de produits chipermis de construire (LC)
-miques
-Installations d’une capacité de production supérieure
-à 100 t par an pour la synthèse de substances
-Procédure d’octroi du
+5000 m2 ou d’une capacité de production supérieure à
+mis de construire (LC)
+permis de construire
+1000 t par an pour la synthèse de produits chimiques
+Installations d’une capacité de production supérieure à
+100 t par an pour la synthèse de substances actives de Procédure d’octroi du per- Autorité d’octroi du
 70.5a
-actives de produits phytosanitaires, de biocides et de permis de construire (LC)
-médicaments
+produits phytosanitaires, de biocides et de médicamis de construire (LC)
+permis de construire
+ments
 Installations d’une surface d’exploitation supérieure à
-2
-5000 m ou d’une capacité de production supérieure
-Procédure d’octroi du
-à 10 000 t par an pour la transformation de produits
+5000 m2 ou d’une capacité de production supérieure à
+Procédure d’octroi du per- Autorité d’octroi du
 70.6
-permis de construire (LC)
-chimiques synthétisés selon les types d’installation
-no 70.5 et 70.5a
-Entrepôts destinés au stockage des produits chiProcédure d’octroi du
+10 000 t par an pour la transformation de produits chimis de construire (LC)
+permis de construire
+miques synthétisés selon les types d’installation no 70.5
+et 70.5a
+Entrepôts destinés au stockage des produits chimiques, Procédure d’octroi du per- Autorité d’octroi du
 70.7
-miques, d’une capacité utile supérieure à 1000 t
-permis de construire (LC)
-Procédure d’octroi du
+d’une capacité utile supérieure à 1000 t
+mis de construire (LC)
+permis de construire
+Procédure d’octroi du per- Autorité d’octroi du
 70.8
 Fabriques d’explosifs et fabriques de munitions
-permis de construire (LC)
+mis de construire (LC)
+permis de construire
 70.9
-Procédure d’octroi du
+Procédure d’octroi du per- Autorité d’octroi du
 70.10 Cimenteries
-permis de construire (LC)
-Unités de fabrication de revêtement d’une capacité Procédure d’octroi du
+mis de construire (LC)
+permis de construire
+Unités de fabrication de revêtement d’une capacité de Procédure d’octroi du per- Autorité d’octroi du
 70.10a
-de production supérieure à 20 000 t par an
-permis de construire (LC)
-Installations destinées à la fabrication du verre, y
-compris celles destinées à la fabrication de fibres de Procédure d’octroi du
-70.11
-verre, avec une capacité de fusion supérieure à 20 t permis de construire (LC)
-par jour
-Fabriques de cellulose d’une capacité de production Procédure d’octroi du
+production supérieure à 20 000 t par an
+mis de construire (LC)
+permis de construire
+Installations destinées à la fabrication du verre, y comProcédure d’octroi du per- Autorité d’octroi du
+70.11 pris celles destinées à la fabrication de fibres de verre,
+mis de construire (LC)
+permis de construire
+avec une capacité de fusion supérieure à 20 t par jour
+Fabriques de cellulose d’une capacité de production su- Procédure d’octroi du per- Autorité d’octroi du
 70.12
-supérieure à 50 000 t par an
-permis de construire (LC)
-Installations industrielles destinées à la fabrication
-Procédure d’octroi du
-70.13 de papier et de carton, avec une capacité de producpermis de construire (LC)
-tion supérieure à 20 t par jour
-Procédure d’octroi du
+périeure à 50 000 t par an
+mis de construire (LC)
+permis de construire
+Installations industrielles destinées à la fabrication de
+Procédure d’octroi du per- Autorité d’octroi du
+70.13 papier et de carton, avec une capacité de production
+mis de construire (LC)
+permis de construire
+supérieure à 20 t par jour
+Procédure d’octroi du per- Autorité d’octroi du
 70.14 Usines fabriquant des panneaux d’aggloméré
-permis de construire (LC)
-Installations de traitement de surface de métaux et
-de matières plastiques utilisant un procédé électroly- Procédure d’octroi du
+mis de construire (LC)
+permis de construire
+Installations de traitement de surface de métaux et de
+matières plastiques utilisant un procédé électrolytique
+Procédure d’octroi du per- Autorité d’octroi du
 70.15
-tique ou chimique, lorsque le volume des cuves
-permis de construire (LC)
-affecté au traitement est supérieur à 30 m3
+ou chimique, lorsque le volume des cuves affecté au
+mis de construire (LC)
+permis de construire
+3
+traitement est supérieur à 30 m
 Installations destinées à la production de chaux dans
-Procédure d’octroi du
-70.16 des fours rotatifs ou dans d’autres fours, avec une
-permis de construire (LC)
-capacité de production supérieure à 50 t par jour
-Installations destinées à la fusion de matières minérales, y compris celles destinées à la production de Procédure d’octroi du
+Procédure d’octroi du per- Autorité d’octroi du
+70.16 des fours rotatifs ou dans d’autres fours, avec une camis de construire (LC)
+permis de construire
+pacité de production supérieure à 50 t par jour
+Installations destinées à la fusion de matières minérales, y compris celles destinées à la production de
+Procédure d’octroi du per- Autorité d’octroi du
 70.17
-fibres minérales, avec une capacité de fusion supé- permis de construire (LC)
+fibres minérales, avec une capacité de fusion supémis de construire (LC)
+permis de construire
 rieure à 20 t par jour
-Installations destinées à la fabrication de produits
-céramiques par cuisson, avec une capacité de
-Procédure d’octroi du
-70.18 production supérieure à 75 t par jour ou une capacité
-permis de construire (LC)
-de four supérieure à 4 m3 et une densité
-d’enfournement supérieure à 300 kg/m3 par four
-
-Autorité directrice
-Autorité d’octroi du
+Installations destinées à la fabrication de produits céramiques par cuisson, avec une capacité de production
+Procédure d’octroi du per- Autorité d’octroi du
+70.18 supérieure à 75 t par jour ou une capacité de four supémis de construire (LC)
 permis de construire
-
-Autorité d’octroi du
+rieure à 4 m3 et une densité d’enfournement supérieure
+à 300 kg/m3 par four
+Installations destinées au
+prétraitement ou à la teinture de fibres ou de textiles,
+Procédure d’octroi du per- Autorité d’octroi du
+70.19
+avec une capacité de traitement supérieure à 10 t par
+mis de construire (LC)
 permis de construire
-
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-
-Autorité d’octroi du
-permis de construire
+jour
+No
 
 6
-N
 
 820.111-A1
-o
 
-70.19
-
+No
 70.20
 
 70.21
@@ -805,128 +776,102 @@ o
 
 80.4
 
+80.5
+
+80.6
+
 1
 2
 
 Type d’installation
 Procédure décisive
 Autorité directrice
-Installations destinées au
-prétraitement ou à la teinture de fibres ou de textiles, Procédure d’octroi du
-Autorité d’octroi du
-avec une capacité de traitement supérieure à 10 t
-permis de construire (LC)
+Installations destinées au traitement de surface de matières, d’objets ou de produits à l’aide de solvants orga- Procédure d’octroi du per- Autorité d’octroi du
+niques, avec une capacité de consommation de solmis de construire (LC)
 permis de construire
-par jour
-Installations destinées au traitement de surface de
-matières, d’objets ou de produits à l’aide de solvants
-Procédure d’octroi du
-Autorité d’octroi du
-organiques, avec une capacité de consommation de
-permis de construire (LC)
-permis de construire
-solvants supérieure à 150 kg par heure ou à 200 t
-par an
+vants supérieure à 150 kg par heure ou à 200 t par an
 Abattoirs, boucheries en gros et autres exploitations
 destinées à la fabrication de produits alimentaires à
-Procédure d’octroi du
-Autorité d’octroi du
+Procédure d’octroi du per- Autorité d’octroi du
 partir de matières premières animales (autres que le
-permis de construire (LC)
+mis de construire (LC)
 permis de construire
-lait) avec une capacité de production de produits
-finis supérieure à 30 t par jour
-Installations destinées à la fabrication de produits
-alimentaires à partir de matières premières végéProcédure d’octroi du
-Autorité d’octroi du
-tales, avec une capacité de production de produits
-permis de construire (LC)
+lait) avec une capacité de production de produits finis
+supérieure à 30 t par jour
+Installations destinées à la fabrication de produits alimentaires à partir de matières premières végétales,
+Procédure d’octroi du per- Autorité d’octroi du
+avec une capacité de production de produits finis supémis de construire (LC)
 permis de construire
-finis supérieure à 300 t par jour (valeur moyenne sur
-une base trimestrielle)
-Installations de traitement et de transformation du
-Procédure d’octroi du
-Autorité d’octroi du
-lait, pouvant recevoir plus de 200 t de lait par jour
-permis de construire (LC)
+rieure à 300 t par jour (valeur moyenne sur une base trimestrielle)
+Installations de traitement et de transformation du lait,
+Procédure d’octroi du per- Autorité d’octroi du
+pouvant recevoir plus de 200 t de lait par jour (valeur
+mis de construire (LC)
 permis de construire
-(valeur moyenne sur une base annuelle)
+moyenne sur une base annuelle)
 Autres installations
 Améliorations foncières intégrales:
-a améliorations foncières intégrales de plus de 400
-ha
-Procédure selon la loi du 16
-b améliorations foncières intégrales avec irrigation
-juin 1997 sur la procédure Office de l’agriculture
-ou drainage de terres agricoles d’une superficie
-des améliorations foncières et de la nature
-supérieure à 20 ha, ou modifications de terrain
-et forestières (LPAF) 1
-supérieures à 5 ha
+a améliorations foncières intégrales de plus de 400 ha
+Procédure selon la loi du
+b améliorations foncières intégrales avec irrigation ou
+16 juin 1997 sur la procédrainage de terres agricoles d’une superficie supéOffice de l’agriculdure des améliorations
+rieure à 20 ha, ou modifications de terrain supéture et de la nature
+foncières et forestières
+rieures à 5 ha
+(LPAF)1
 c projets généraux de desserte agricole concernant
 une zone supérieure à 400 ha
-Projets de desserte forestière concernant une zone
-supérieure à 400 ha (selon le périmètre délimité
-Procédure selon la LPAF
-Office des forêts
-dans l’étude préliminaire)
+Projets de desserte forestière concernant une zone suOffice des forêts et
+périeure à 400 ha (selon le périmètre délimité dans
+Procédure selon la LPAF des dangers natul’étude préliminaire)
+rels
 Gravières, sablières, carrières et autres exploitations
-d’extraction de matériaux non utilisés à des fins de
-Procédure d’octroi du
-Autorité d’octroi du
-production d’énergie, d’un volume global
-permis de construire (LC)
+d’extraction de matériaux non utilisés à des fins de pro- Procédure d’octroi du per- Autorité d’octroi du
+duction d’énergie, d’un volume global d’exploitation su- mis de construire (LC)
 permis de construire
-d’exploitation supérieur à 300 000 m³
-Installations destinées à l’élevage d’animaux de
-rente, lorsque la capacité de l’exploitation (étables
-d’alpage exceptées) est supérieure à 125 unités de
-gros bétail (UGB). Selon l’ordonnance fédérale du 7
-Procédure d’octroi du
-Autorité d’octroi du
-décembre 1998 sur la terminologie agricole et la
-permis de construire (LC)
+périeur à 300 000 m³
+Installations destinées à l’élevage d’animaux de rente,
+lorsque la capacité de l’exploitation (étables d’alpage
+exceptées) est supérieure à 125 unités de gros bétail
+(UGB). Selon l’ordonnance fédérale du 7 décembre
+Procédure d’octroi du per- Autorité d’octroi du
+1998 sur la terminologie agricole et la reconnaissance
+mis de construire (LC)
 permis de construire
-reconnaissance des formes d’exploitation (ordonnance sur la terminologie agricole, OTerm) 2, le
-coefficient de conversion en UGB des animaux
-consommant des fourrages grossiers est de 0,5.
+des formes d’exploitation (ordonnance sur la terminologie agricole, OTerm)2, le coefficient de conversion en
+UGB des animaux consommant des fourrages grossiers est de 0,5.
+Centres commerciaux et magasins spécialisés d’une
+Procédure d’octroi du per- Autorité d’octroi du
+surface de vente supérieure à 7500 m2
+mis de construire (LC)
+permis de construire
+Places de transbordement des marchandises et centres
+de distribution disposant d’une surface de stockage des Procédure d’octroi du per- Autorité d’octroi du
+marchandises supérieure à 20 000 m2 ou d’un volume mis de construire (LC)
+permis de construire
+de stockage supérieur à 120 000 m³
 
 RSB 913.1
 RS 910.91
 
 7
-N
 
 820.111-A1
-o
 
-80.5
-
-80.6
-
+No
 80.7
 
 Type d’installation
+Installations fixes de radiocommunication (uniquement
+les équipements de transmission) d’une puissance de
+500 kW ou plus1
+
 Procédure décisive
-Centres commerciaux et magasins spécialisés d’une Procédure d’octroi du
-2
-surface de vente supérieure à 7500 m
-permis de construire (LC)
-Places de transbordement des marchandises et
-centres de distribution disposant d’une surface de
-Procédure d’octroi du
-stockage des marchandises supérieure à 20 000 m2 permis de construire (LC)
-ou d’un volume de stockage supérieur à 120 000 m³
-Installations fixes de radiocommunication (uniqueProcédure d’octroi du
-ment les équipements de transmission) d’une puispermis de construire (LC)
-sance de 500 kW ou plus 1
 
 Autorité directrice
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
-permis de construire
-Autorité d’octroi du
+
+Procédure d’octroi du per- Autorité d’octroi du
+mis de construire (LC)
 permis de construire
 
 80.8
@@ -935,11 +880,9 @@ permis de construire
 1
 
 Dispositifs de captage ou installations d’alimentation
-artificielle des eaux souterraines lorsque le volume
-Procédure d'octroi de la
-annuel de captage ou d’alimentation atteint ou
-concession (LUE)
-dépasse 10 millions de m3
+artificielle des eaux souterraines lorsque le volume an- Procédure d'octroi de la
+nuel de captage ou d’alimentation atteint ou dépasse 10 concession (LUE)
+millions de m3
 
 Autorité concédante
 
