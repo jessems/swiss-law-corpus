@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/5307/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/5310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Prämienverbilligung in der
 Krankenversicherung
-vom 2. April 1996 (Stand 1. Januar 2019)
+vom 2. April 1996 (Stand 1. Januar 2020)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf das Bundesgesetz über die Krankenversicherung vom 18. März
 1994 (KVG) und die Verordnung zum Bundesgesetz über die Krankenversicherung vom 30. Oktober 1995 (VKVG) sowie den Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung
@@ -401,21 +401,8 @@ Gegen Einspracheentscheide kann bei der Standeskommission Rekurs geführt werden
 3
 
 V. Schlussbestimmung
-Art. 15b * Übergangsbestimmung
-Die Frist für den Ausbildungsnachweis gemäss Art. 5a Abs. 5 läuft im Jahr
-2019 am 30. Juni ab.
-1
-
-2
-
-8
-
-Dieser Artikel gilt per 31. Dezember 2019 als aufgehoben.
-
-Kanton Appenzell Innerrhoden
+Art. 15b * …
 Art. 16 *
-
-832.501
 
 Inkrafttreten
 
@@ -423,21 +410,30 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission in
 Kraft.
 1
 
+8
+
+Kanton Appenzell Innerrhoden
+
+832.501
+
 A1. Anhang
 Art. A1-1 *
 1
 
-Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2019 gilt: *
+Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2020 gilt: *
 
 1. *
 
 2.
 
-Die Richtprämien betragen für das Jahr 2019:
+Die Richtprämien betragen für das Jahr 2020:
 a) *
-für Kinder (Jahrgang 2001 und jünger) Fr. 798.-b) *
-für junge Erwachsene (Jahrgang 1994 bis 2000) Fr. 2'626.-c) *
-für Erwachsene (Jahrgang 1993 und älter) Fr. 3'501.-Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie
+für Kinder (Jahrgang 2002 und jünger) Fr. 815.--;
+b) *
+für junge Erwachsene (Jahrgang 1995 bis 2001) Fr. 2'673.--;
+c) *
+für Erwachsene (Jahrgang 1994 und älter) Fr. 3'563.--.
+Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie
 folgt festgelegt:
 a) *
 8% bei einem massgebenden Gesamteinkommen unter
@@ -1506,6 +1502,67 @@ eingefügt
 
 2019-4
 
+05.11.2019
+
+01.01.2020
+
+Art. 15b
+
+aufgehoben
+
+2019-42
+
+05.11.2019
+
+01.01.2020
+
+Art. A1-1 Abs. 1
+
+geändert
+
+2019-42
+
+05.11.2019
+
+01.01.2020
+
+Art. A1-1 Abs. 1, 1. geändert
+
+2019-42
+
+05.11.2019
+
+01.01.2020
+
+Art. A1-1 Abs. 1,
+1., a)
+
+geändert
+
+2019-42
+
+05.11.2019
+
+01.01.2020
+
+Art. A1-1 Abs. 1,
+1., b)
+
+geändert
+
+2019-42
+
+05.11.2019
+
+01.01.2020
+
+Art. A1-1 Abs. 1,
+1., c)
+
+geändert
+
+2019-42
+
 13
 
 832.501
@@ -2204,6 +2261,16 @@ Inkrafttreten
 
 cGS Publikation
 
+Art. 15b
+
+05.11.2019
+
+01.01.2020
+
+aufgehoben
+
+2019-42
+
 Art. 16
 
 30.08.2005
@@ -2474,6 +2541,16 @@ geändert
 
 --
 
+Art. A1-1 Abs. 1
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-42
+
 Art. A1-1 Abs. 1, 1. 04.12.2018
 
 01.01.2019
@@ -2482,32 +2559,16 @@ geändert
 
 --
 
+Art. A1-1 Abs. 1, 1. 05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-42
+
 Art. A1-1 Abs. 1,
 1., a)
-
-04.12.2018
-
-01.01.2019
-
-geändert
-
---
-
-Art. A1-1 Abs. 1,
-1., b)
-
-04.12.2018
-
-01.01.2019
-
-geändert
-
---
-
-Art. A1-1 Abs. 1,
-1., c)
-
-04.12.2018
 
 01.01.2019
 
@@ -2516,6 +2577,8 @@ geändert
 --
 
 16
+
+04.12.2018
 
 832.501
 
@@ -2529,6 +2592,61 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. A1-1 Abs. 1,
+1., a)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-42
+
+Art. A1-1 Abs. 1,
+1., b)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+1., b)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-42
+
+Art. A1-1 Abs. 1,
+1., c)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+1., c)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-42
 
 Art. A1-1 Abs. 1,
 2., a)
