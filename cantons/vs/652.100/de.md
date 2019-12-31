@@ -3,291 +3,142 @@ jurisdiction: "VS"
 number: "652.100"
 title: "Reglement betreffend die Erhebung der Hundesteuer"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/96889/de"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/652.100/versions/3188/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19074"
-format: "pdf"
+format: "lexwork"
 ---
 
 652.100
 
-Reglement
-betreffend die Erhebung der Hundesteuer
-vom 21.12.2011 (Stand 01.01.2012)
+Reglement<br>betreffend die Erhebung der Hundesteuer
+
+vom 21.12.2011 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen die Artikel 182 Absätze 1 und 2 und 218 Absatz 5 des Steuergesetzes vom 10. März 1976;
+
 eingesehen das Tierseuchengesetz vom 1. Juli 1966;
-eingesehen das Gesetz, welches das eidgenössische Tierschutzgesetz
-vom 14. November 1984 vollzieht;
+
+eingesehen das Gesetz, welches das eidgenössische Tierschutzgesetz vom 14. November 1984 vollzieht;
+
 auf Antrag des Departements für Finanzen, Institutionen und Gesundheit,
+
 beschliesst:
-Art. 1
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Das vorliegende Reglement hat die Regelung der Modalitäten der Erhebung der Hundesteuer zum Gegenstand. Es legt die vollständigen oder teilweisen Steuerbefreiungen fest.
-1
+<sup>1</sup> Das vorliegende Reglement hat die Regelung der Modalitäten der Erhebung der Hundesteuer zum Gegenstand. Es legt die vollständigen oder teilweisen Steuerbefreiungen fest.
 
-Art. 2
+###### Art. 2 Steuerpflicht
 
-Steuerpflicht
+<sup>1</sup> Hundehalter im Sinne des vorliegenden Reglements ist diejenige Person, welche als Eigentümer in der eidgenössischen Datenbank Amicus eingeschrieben ist. \*
 
-Hundehalter im Sinne des vorliegenden Reglements ist diejenige Person,
-welche als Eigentümer in der eidgenössischen Datenbank ANIS eingeschrieben ist.
-1
+<sup>2</sup> Jeder Hundehalter, der seinen Wohnsitz im Wallis hat oder sich im Wallis mehr als drei Monate im Jahr aufhält, muss die Hundesteuer bis zum 31. März des laufenden Jahres oder nach Ablauf der Frist von 15 Tagen gemäss Artikel 4 Absatz 3 des vorliegenden Reglements bezahlt haben.
 
-Jeder Hundehalter, der seinen Wohnsitz im Wallis hat oder sich im Wallis
-mehr als drei Monate im Jahr aufhält, muss die Hundesteuer bis zum 31.
-März des laufenden Jahres oder nach Ablauf der Frist von 15 Tagen gemäss Artikel 4 Absatz 3 des vorliegenden Reglements bezahlt haben.
-2
+###### Art. 3 Erhebungsorgan
 
-Art. 3
+<sup>1</sup> Die Steuer wird von der Gemeindeverwaltung am Wohnsitz des Hundehalters erhoben.
 
-Erhebungsorgan
+<sup>2</sup> Dem Hundehalter wird eine Quittung ausgehändigt, auf der die elektronische Identifikationsnummer und der Name des Hundehalters angegeben sind.
 
-Die Steuer wird von der Gemeindeverwaltung am Wohnsitz des Hundehalters erhoben.
-1
+###### Art. 4 Vollständige Steuerbefreiung
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Von der Hundesteuer gänzlich befreit sind:
 
-1
+- a) \* die Diensthunde der Polizei, der Zollverwaltung, der Wildhüter, Hilfswildhüter und die brevetierten und verfügbaren Schweisshunde;
+- b) \* die Begleithunde von Blinden und Gehörlosen sowie die Hilfshunde von Personen mit Behinderung, die durch die Organisation "Le Copain" oder eine andere vom kantonalen Veterinäramt anerkannte Stelle ausgebildet wurden;
+- c) die Rettungshunde, die durch die kantonale Walliser Rettungsorganisation (KWRO) anerkannt sind;
+- d) Hunde, die am 31. Dezember des betreffenden Jahres weniger als sechs Monate alt sind;
+- e) Hunde, deren Aufenthalt im Kanton Wallis weniger als drei Monate pro Jahr beträgt;
+- f) Hunde, die einer Person gehören, die Ergänzungsleistungen des Bundes oder kantonale Zusatzleistungen der AHV oder IV erhält; diese Steuerbefreiung wird nur für einen Hund gewährt;
+- g) \* Hunde, die am Präventionsprogramm im Sinne von Artikel 40 des Gesetzes, welches das Tierschutzgesetz vollzieht, teilnehmen;
+- h) Therapiehunde; der Nachweis über eine angemessene Ausbildung und den regelmässigen Einsatz muss jährlich erbracht werden;
+- i) Herdenschutzhunde; der Nachweis über eine angemessene Ausbildung und den regelmässigen Einsatz muss jährlich erbracht werden.
 
-652.100
-Dem Hundehalter wird eine Quittung ausgehändigt, auf der die elektronische Identifikationsnummer und der Name des Hundehalters angegeben
-sind.
-2
+<sup>2</sup> Die unter den Buchstaben a, b, c, f, g, h und i bezeichneten Hunde müssen bei der Gemeindeverwaltung gemeldet werden, damit der Hund in der Liste der Hundehalter der Gemeinde registriert werden kann.
 
-Art. 4
-1
+<sup>3</sup> Die Hundehalter, deren Hunde die Voraussetzungen gemäss Absatz 1 Buchstaben d und e nicht mehr erfüllen, haben eine Frist von 15 Tagen zur Begleichung der Hundesteuer.
 
-Von der Hundesteuer gänzlich befreit sind:
+###### Art. 5 \* …
 
-a)
-b)
+###### Art. 6 Jährliche Erhebung
 
-c)
-d)
-e)
-f)
+<sup>1</sup> Die Hundesteuer wird jedes Jahr erhoben und kann grundsätzlich nicht auf die Haltedauer des Tieres herabgesetzt werden.
 
-g)
-h)
-i)
+<sup>2</sup> Um eine interkantonale Doppelbesteuerung zu vermeiden, wird jedoch eine Ermässigung pro rata temporis gewährt.
 
-Vollständige Steuerbefreiung
+<sup>3</sup> Jeder, der sich im Verlauf des Jahres einen Hund anschafft, hat vom vormaligen Halter innert 15 Tagen die Herausgabe der Quittung betreffend die bezahlte Hundesteuer zu verlangen.
 
-die Diensthunde der Polizei, der Zollverwaltung, der Wildhüter und die
-brevetierten und verfügbaren Schweisshunde;
-die Begleithunde von Blinden und Gehörlosen sowie die durch die Or ganisation "Le Copain" ausgebildeten Hilfshunde von motorisch Behinderten;
-die Rettungshunde, die durch die kantonale Walliser Rettungsorganisation (KWRO) anerkannt sind;
-Hunde, die am 31. Dezember des betreffenden Jahres weniger als
-sechs Monate alt sind;
-Hunde, deren Aufenthalt im Kanton Wallis weniger als drei Monate
-pro Jahr beträgt;
-Hunde, die einer Person gehören, die Ergänzungsleistungen des Bundes oder kantonale Zusatzleistungen der AHV oder IV erhält; diese
-Steuerbefreiung wird nur für einen Hund gewährt;
-Hunde, die am Präventionsprogramm im Sinne von Artikel 5 Absatz 5
-des Gesetzes, welches das Tierschutzgesetz vollzieht, teilnehmen;
-Therapiehunde; der Nachweis über eine angemessene Ausbildung
-und den regelmässigen Einsatz muss jährlich erbracht werden;
-Herdenschutzhunde; der Nachweis über eine angemessene Ausbildung und den regelmässigen Einsatz muss jährlich erbracht werden.
+###### Art. 7 Bussen
 
-Die unter den Buchstaben a, b, c, f, g, h und i bezeichneten Hunde müssen bei der Gemeindeverwaltung gemeldet werden, damit der Hund in der
-Liste der Hundehalter der Gemeinde registriert werden kann.
-2
+<sup>1</sup> Jeder Hundehalter, der die Hundesteuer bis zum 31. März oder nach Ablauf der in Artikel 4 Absatz 3 und Artikel 6 Absatz 3 vorgesehenen Frist von 15 Tagen nicht bezahlt hat, kann neben der Bezahlung der Hundesteuer zusätzlich mit einer Busse, die bis zum Dreifachen der Steuer betragen kann, belegt werden.
 
-Die Hundehalter, deren Hunde die Voraussetzungen gemäss Absatz 1
-Buchstaben d und e nicht mehr erfüllen, haben eine Frist von 15 Tagen zur
-Begleichung der Hundesteuer.
-3
+<sup>2</sup> Die Busse wird von der Gemeindebehörde, die für das Polizeiwesen zuständig ist, ausgesprochen.
 
-2
+###### Art. 8 Aufgaben der kommunalen Bezugsbehörde
 
-652.100
-Art. 5
+<sup>1</sup> Die Gemeindeverwaltungen erstellen eine Liste der Hundehalter und halten diese laufend aktuell. Dazu nutzen sie die Datenbank Amicus. \*
 
-Teilweise Steuerbefreiung
+<sup>2</sup> Bei Bezahlung der Steuer hat die zuständige Gemeindebehörde nachfolgende Pflichten:
 
-Jeder Hundehalter, der bei einem Hundeverein, welcher der Schweizerischen Kynologischen Gesellschaft angegliedert ist, oder bei einem gleichwertigen Hundeverein einen Sensibilisierungskurs absolviert, kommt in den
-Genuss einer teilweisen Steuerbefreiung.
-1
+- a) Einfordern des Identitätsdokumentes des Hundes;
+- b) Kontrolle, dass der Hund zumindest über den elektronischen Chip identifizierbar ist;
+- c) im Zweifelsfall Kontrolle durch Lesung des Chips oder Einverlangen einer Bestätigung kürzeren Datums des Veterinärdienstes, welche die Lesung des Chips, die Nummer des elektronischen Chips sowie die Beschreibung des Hundes bestätigt;
+- d) \* Kontrolle der Genauigkeit der Angaben in der Datenbank Amicus, dem Hundehalter obliegt die Pflicht, die Angaben aktuell zu halten;
+- e) vom Hundehalter eine Bestätigung der Versicherung einverlangen, welche belegt, dass die durch den Hund verursachten Schäden durch die Versicherung gedeckt sind;
+- f) vom Hundehalter einer im Kanton Wallis nicht zugelassenen Rasse oder deren Kreuzungen die vom kantonalen Veterinäramt ausgestellte Ausnahmebewilligung einverlangen;
+- g) \* von sämtlichen Ersthundehaltern von Hunden, die nach dem 1. Januar 2020 erworben wurden, eine Bestätigung dafür einverlangen, dass sie bei einem zugelassenen Ausbilder einen Kurs gemäss AGTSchG besucht haben.
 
-2
+<sup>3</sup> Die Gemeindeverwaltungen übermitteln dem Veterinäramt per 31. März eine Liste mit den Namen sämtlicher Hundehalter die die Voraussetzungen gemäss vorstehendem Absatz 2 nicht erfüllen. Die Liste enthält mit Bezug auf jeden Hundehalter die Angaben der reglementarischen Vorschrift, die nicht erfüllt wird.
 
-Der Teilerlass beträgt 20 Franken.
+<sup>4</sup> Die Namen der Hundehalter, die von der Steuer im Sinne von Artikel 4 Buchstaben a, b, c, f, g, h und i befreit sind, werden am Ende der Liste aufgeführt.
 
-Um in den Genuss des Teilerlasses zu gelangen, muss der Hundehalter
-dem Erhebungsorgan eine Bestätigung des Verantwortlichen des Sensibilisierungskurses vorweisen. Er muss pro Jahr im Minimum zehn Lektionen
-von mindestens einer Stunde besucht haben.
-3
+###### Art. 9 Einsprache- und Rekursbehörde
 
-4
+<sup>1</sup> Gegen die Steuer und den Bussenbescheid kann der Hundehalter innerhalb von 30 Tagen seit Zustellung bei der zuständigen Bezugsbehörde Einsprache erheben.
 
-Die Gültigkeit der Bestätigung ist jeweils auf ein Jahr beschränkt.
+<sup>2</sup> Gegen den Einspracheentscheid kann Rekurs an die steuerrechtliche Abteilung des Kantonsgerichts erhoben werden.
 
-Art. 6
+<sup>3</sup> Die Bestimmungen des Steuergesetzes vom 10. März 1976 betreffend die allgemeinen Verfahrensgrundsätze, das Veranlagungsverfahren sowie den Rekurs sind analog anwendbar.
 
-Jährliche Erhebung
+###### Art. 10 Aufsichtsbehörde
 
-Die Hundesteuer wird jedes Jahr erhoben und kann grundsätzlich nicht
-auf die Haltedauer des Tieres herabgesetzt werden.
-1
+<sup>1</sup> Die für das Polizeiwesen zuständige Gemeindebehörde beaufsichtigt den Vollzug des vorliegenden Reglements.
 
-Um eine interkantonale Doppelbesteuerung zu vermeiden, wird jedoch
-eine Ermässigung pro rata temporis gewährt.
-2
+###### Art. 11 Schlussbestimmungen
 
-Jeder, der sich im Verlauf des Jahres einen Hund anschafft, hat vom vormaligen Halter innert 15 Tagen die Herausgabe der Quittung betreffend die
-bezahlte Hundesteuer zu verlangen.
-3
+<sup>1</sup> Das Reglement betreffend die Erhebung der Hundesteuer vom 17. November 2004 wird aufgehoben.
 
-Art. 7
+<sup>2</sup> Das vorliegende Reglement wird im kantonalen Amtsblatt publiziert und tritt zur selben Zeit wie die Änderung des Steuergesetzes vom 15. September 2011 in Kraft.
 
-Bussen
+CSW BO/Abl. 52/2011, 38/2011
 
-Jeder Hundehalter, der die Hundesteuer bis zum 31. März oder nach Ablauf der in Artikel 4 Absatz 3 und Artikel 6 Absatz 3 vorgesehenen Frist von
-15 Tagen nicht bezahlt hat, kann neben der Bezahlung der Hundesteuer
-zusätzlich mit einer Busse, die bis zum Dreifachen der Steuer betragen
-kann, belegt werden.
-1
+# Änderungstabelle - Nach Beschluss
 
-Die Busse wird von der Gemeindebehörde, die für das Polizeiwesen zuständig ist, ausgesprochen.
-2
-
-Art. 8
-
-Aufgaben der kommunalen Bezugsbehörde
-
-Die Gemeindeverwaltungen erstellen eine Liste der Hundehalter und halten diese laufend aktuell.
-1
-
-3
-
-652.100
-Bei Bezahlung der Steuer hat die zuständige Gemeindebehörde nachfolgende Pflichten:
-2
-
-a)
-b)
-c)
-
-d)
-e)
-
-f)
-
-g)
-
-Einfordern des Identitätsdokumentes des Hundes;
-Kontrolle, dass der Hund zumindest über den elektronischen Chip
-identifizierbar ist;
-im Zweifelsfall Kontrolle durch Lesung des Chips oder Einverlangen
-einer Bestätigung kürzeren Datums des Veterinärdienstes, welche die
-Lesung des Chips, die Nummer des elektronischen Chips sowie die
-Beschreibung des Hundes bestätigt;
-Kontrolle der Genauigkeit der Angaben in der Datenbank ANIS, dem
-Hundehalter obliegt die Pflicht, die Angaben aktuell zu halten;
-vom Hundehalter eine Bestätigung der Versicherung einverlangen,
-welche belegt, dass die durch den Hund verursachten Schäden durch
-die Versicherung gedeckt sind;
-vom Hundehalter einer im Kanton Wallis nicht zugelassenen Rasse
-oder deren Kreuzungen die vom kantonalen Veterinäramt ausgestellte
-Ausnahmebewilligung einverlangen;
-von sämtlichen Hundehaltern von Hunden, die nach dem 1. September 2008 erworben wurden, eine Bestätigung einverlangen, welche
-belegt, dass der betreffende Hundehalter mit diesem Hund einen
-praktischen Kurs besucht hat. Handelt es sich um seinen ersten
-Hund, hat der Hundehalter zudem einen Beleg abzugeben, welcher
-bestätigt, dass er auch den theoretischen Kurs besucht hat.
-
-Die Gemeindeverwaltungen übermitteln dem Veterinäramt per 31. März
-eine Liste mit den Namen sämtlicher Hundehalter die die Voraussetzungen
-gemäss vorstehendem Absatz 2 nicht erfüllen. Die Liste enthält mit Bezug
-auf jeden Hundehalter die Angaben der reglementarischen Vorschrift, die
-nicht erfüllt wird.
-3
-
-Die Namen der Hundehalter, die von der Steuer im Sinne von Artikel 4
-Buchstaben a, b, c, f, g, h und i befreit sind, werden am Ende der Liste aufgeführt.
-4
-
-Art. 9
-
-Einsprache- und Rekursbehörde
-
-Gegen die Steuer und den Bussenbescheid kann der Hundehalter innerhalb von 30 Tagen seit Zustellung bei der zuständigen Bezugsbehörde Einsprache erheben.
-1
-
-Gegen den Einspracheentscheid kann Rekurs an die kantonale Steuerrekurskommission erhoben werden.
-2
-
-4
-
-652.100
-Die Bestimmungen des Steuergesetzes vom 10. März 1976 betreffend die
-allgemeinen Verfahrensgrundsätze, das Veranlagungsverfahren sowie den
-Rekurs sind analog anwendbar.
-3
-
-Art. 10
-
-Aufsichtsbehörde
-
-Die für das Polizeiwesen zuständige Gemeindebehörde beaufsichtigt den
-Vollzug des vorliegenden Reglements.
-1
-
-Art. 11
-
-Schlussbestimmungen
-
-Das Reglement betreffend die Erhebung der Hundesteuer vom 17. November 2004 wird aufgehoben.
-1
-
-Das vorliegende Reglement wird im kantonalen Amtsblatt publiziert und
-tritt zur selben Zeit wie die Änderung des Steuergesetzes vom 15. Septem ber 2011 in Kraft.
-2
-
-5
-
-652.100
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-21.12.2011
-
-6
-
-Inkrafttreten
-01.01.2012
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 52/2011,
-38/2011
-
-652.100
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-21.12.2011
-
-Inkrafttreten
-01.01.2012
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 52/2011,
-38/2011
-
-7
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 21.12.2011 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 52/2011, 38/2011 |
+| 23.10.2019 | 01.01.2020 | Art. 2 Abs. 1 | geändert | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 4 Abs. 1, a) | geändert | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 4 Abs. 1, b) | geändert | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 4 Abs. 1, g) | geändert | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 5 | aufgehoben | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 8 Abs. 1 | geändert | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 8 Abs. 2, d) | geändert | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 8 Abs. 2, g) | geändert | RO/AGS 2020-016, 2020-019 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 21.12.2011 | 01.01.2012 | Erstfassung | BO/Abl. 52/2011, 38/2011 |
+| Art. 2 Abs. 1 | 23.10.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-019 |
+| Art. 4 Abs. 1, a) | 23.10.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-019 |
+| Art. 4 Abs. 1, b) | 23.10.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-019 |
+| Art. 4 Abs. 1, g) | 23.10.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-019 |
+| Art. 5 | 23.10.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-016, 2020-019 |
+| Art. 8 Abs. 1 | 23.10.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-019 |
+| Art. 8 Abs. 2, d) | 23.10.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-019 |
+| Art. 8 Abs. 2, g) | 23.10.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-019 |
