@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordinanza del 16 giugno 2006 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,34 +13,35 @@ format: "pdf"
 Ordinanza
 concernente le tasse dell’Ufficio federale dell’agricoltura
 (Ordinanza sulle tasse UFAG)
-del 16 giugno 2006 (Stato 1° gennaio 2019)
+del 16 giugno 2006 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 46a della legge federale del 21 marzo 19971 sull’organizzazione
-del Governo e dell’Amministrazione (LOGA),
+visto l’articolo 46a della legge federale del 21 marzo 19971 sull’organizzazione del
+Governo e dell’Amministrazione;
+visto l’articolo 181 capoverso 4 della legge del 29 aprile 19982 sull’agricoltura,3
 ordina:
 
-Art. 12
+Art. 14
 
 Campo d’applicazione
 
 1 La presente ordinanza disciplina la riscossione delle tasse da parte dell’Ufficio
 
 federale dell’agricoltura (UFAG), compresa la sua stazione federale di ricerca
-Agroscope, per prestazioni e decisioni nell’ambito della legge del 29 aprile 19983
+Agroscope, per prestazioni e decisioni nell’ambito della legge del 29 aprile 1998
 sull’agricoltura e delle relative disposizioni d’esecuzione, nonché per prestazioni di
-carattere statistico fornite dall’UFAG conformemente alla legge del 9 ottobre 19924
-sulla statistica federale.5
+carattere statistico fornite dall’UFAG conformemente alla legge del 9 ottobre 19925
+sulla statistica federale.6
 2 Essa disciplina altresì la riscossione di tasse da parte di organi d’esecuzione, a cui
 
 l’UFAG ha affidato compiti d’esecuzione.
-Art. 26
+Art. 27
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
 1 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposi-
 
-zioni dell’ordinanza generale dell’8 settembre 20047 sugli emolumenti.
+zioni dell’ordinanza generale dell’8 settembre 20048 sugli emolumenti.
 2 Per la riscossione di emolumenti da parte di organi d’esecuzione, a cui l’UFAG ha
 
 affidato compiti d’esecuzione, si applicano per analogia gli articoli 2 capoverso 2 e
@@ -50,19 +51,22 @@ RU 2006 2689
 1
 RS 172.010
 2
+RS 910.1
+3
+Nuovo testo giusta il n. I 2 dell’O del 1° mag. 2019, in vigore dal 1° gen. 2020
+(RU 2019 1615).
+4
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2315).
-3
-RS 910.1
-4
-RS 431.01
 5
+RS 431.01
+6
 Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4491).
-6
+7
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2315).
-7
+8
 RS 172.041.1
 
 1
@@ -78,12 +82,12 @@ Deroghe al campo d’applicazione
 1 Per
 
 la riscossione di tasse per le importazioni di prodotti agricoli si applica
-l’articolo 50 dell’ordinanza del 26 ottobre 20118 sulle importazioni agricole.9
+l’articolo 50 dell’ordinanza del 26 ottobre 20119 sulle importazioni agricole.10
 
-2 …10
-3 …11
+2 ...11
+3 ...12
 
-Art. 3a12
+Art. 3a13
 
 Rinuncia alla riscossione di tasse
 
@@ -97,13 +101,16 @@ b.
 
 le decisioni concernenti aiuti finanziari e indennità;
 
-c.13 l’uso di servizi elettronici dell’UFAG da parte di terzi che agiscono unicamente nell’ambito di un mandato di diritto pubblico o che sostengono
+c.14 l’uso di servizi elettronici dell’UFAG da parte di terzi che agiscono unicamente nell’ambito di un mandato di diritto pubblico o che sostengono
 l’attuazione del diritto europeo.
-Art. 414
+Art. 415
 
 Calcolo della tassa
 
 1 Le tasse sono calcolate in base alle tariffe di cui agli allegati 1 e 2.
+1bis Per il calcolo delle tasse in relazione all’ordinanza del 31 ottobre 201816 sulla
+
+salute dei vegetali si applica l’allegato 3.17
 2 Se gli allegati non indicano alcun importo o invece di un importo forfetario fissano
 
 un quadro tariffario, le tasse sono calcolate in funzione del dispendio di tempo nei
@@ -115,11 +122,10 @@ si rivela eccezionalmente elevata, la tassa è calcolata secondo il capoverso 2.
 4 Qualora
 
 per l’emanazione di una misura amministrativa di cui agli articoli
-169–171a della legge del 29 aprile 199815 sull’agricoltura sia necessaria
-un’ispezione aziendale, per ogni ispezione è riscosso un importo forfettario di 200
-franchi per costi di viaggio e trasporto.16
+169–171a della legge del 29 aprile 1998 sull’agricoltura sia necessaria un’ispezione
+aziendale, per ogni ispezione è riscosso un importo forfettario di 200 franchi per
+costi di viaggio e trasporto.18
 
-8
 9
 10
 11
@@ -128,6 +134,8 @@ franchi per costi di viaggio e trasporto.16
 14
 15
 16
+17
+18
 
 2
 
@@ -142,7 +150,8 @@ dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4491).
 Introdotta dall’all. all’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2315).
-RS 910.1
+RS 916.20
+Introdotto dal n. I 2 dell’O del 1° mag. 2019, in vigore dal 1° gen. 2020 (RU 2019 1615).
 Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4491).
 
 O sulle tasse UFAG
@@ -156,7 +165,7 @@ Supplemento
 Per prestazioni e decisioni che su richiesta sono rese d’urgenza o al di fuori del
 normale orario di lavoro, l’UFAG può riscuotere un supplemento fino a concorrenza
 del 50 per cento della tassa.
-Art. 5a17
+Art. 5a19
 
 Acquisizione di dati sul latte e valutazioni
 
@@ -165,7 +174,7 @@ Art. 6
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 18 ottobre 200018 concernente le tasse dell’Ufficio federale
+L’ordinanza del 18 ottobre 200020 concernente le tasse dell’Ufficio federale
 dell’agricoltura è abrogata.
 Art. 7
 
@@ -173,8 +182,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2006.
 
-17
-18
+19
+20
 
 Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
 [RU 2000 2698, 2001 1191 art. 51 n. 5, 2003 152 n. II 5319, 2005 3035 art. 69 n. 1]
@@ -185,7 +194,7 @@ Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2
 
 Promovimento dell’agricoltura in generale
 
-Allegato 119
+Allegato 121
 (art. 4 cpv. 1)
 
 Tasse per prestazioni e decisioni
@@ -193,7 +202,7 @@ Franchi
 
 1
 
-Ordinanza del 22 settembre 199720 sull’agricoltura
+Ordinanza del 22 settembre 199722 sull’agricoltura
 biologica
 
 1.1
@@ -217,7 +226,7 @@ Esame per la proroga di autorizzazioni concesse
 
 2
 
-Ordinanza del 7 dicembre 199821 sulle zone agricole
+Ordinanza del 7 dicembre 199823 sulle zone agricole
 
 2.1
 
@@ -241,7 +250,7 @@ dei limiti delle zone (art. 6); più richiedenti
 
 3
 
-Ordinanza dell’UFAG del 7 dicembre 199822 concernente
+Ordinanza dell’UFAG del 7 dicembre 199824 concernente
 il controllo dei mosti d’uva, dei succhi d’uva e dei vini
 destinati all’esportazione
 
@@ -260,10 +269,11 @@ mosto d’uva parzialmente fermentato (art. 2 cpv. 1 lett. b)
 3.2
 3.3
 
-19
-20
 21
+
 22
+23
+24
 
 4
 
@@ -280,21 +290,23 @@ c. ferro e rame (fotometria)
 
 50
 
-d. lieviti e batteri lattici (analisi microbiologica)
-
-80
-
 Nuovo testo giusta il n. II dell’O del 28 ott. 2015 (RU 2015 4491). Aggiornato dall’all.
-all’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
+dell’O del 31 ott. 2018 (RU 2018 4279) e dal n. I 2 dell’O del 1° mag. 2019, in vigore dal
+1° gen. 2020 (RU 2019 1615).
 RS 910.18
 RS 912.1
-RS 916.145.211
+[RU 1999 609, 2002 1381. RU 2019 699 art. 6]. Vedi ora l’O del 1° feb. 2019
+(RS 916.145.211).
 
 O sulle tasse UFAG
 
 910.11
 
 Franchi
+
+d. lieviti e batteri lattici (analisi microbiologica)
+
+80
 
 e. metanolo (GC)
 
@@ -306,7 +318,7 @@ f. cloruri e solfati (fotometria)
 
 4
 
-Ordinanza del 7 dicembre 199823 sul materiale
+Ordinanza del 7 dicembre 199825 sul materiale
 di moltiplicazione
 
 4.1
@@ -340,7 +352,7 @@ b. altre specie
 
 5
 
-Ordinanza del DEFR del 7 dicembre 199824 sulle sementi e
+Ordinanza del DEFR del 7 dicembre 199826 sulle sementi e
 i tuberi-seme
 
 5.1
@@ -374,26 +386,25 @@ per campione (art. 24 cpv. 3)
 
 40
 
+5.4
+
 Esame e approvazione di una designazione della varietà
 (art. 16a)
 
 100
 
-5.4
-
 6
 
-Ordinanza del 12 maggio 201025 sui prodotti fitosanitari
+Ordinanza del 12 maggio 201027 sui prodotti fitosanitari
 
 6.1
 
 Trattamento di una domanda di autorizzazione di un prodotto
 fitosanitario per il quale devono essere presentati i documenti
-secondo gli allegati 5 e 6 (art. 21 cpv. 1–5)
 
-23
-24
 25
+26
+27
 
 2500
 
@@ -409,6 +420,7 @@ Promovimento dell’agricoltura in generale
 
 Franchi
 
+secondo gli allegati 5 e 6 (art. 21 cpv. 1–5)
 6.2
 
 Trattamento di una domanda di autorizzazione di un prodotto
@@ -456,15 +468,13 @@ Concessione di un permesso di vendita (art. 43)
 
 7
 
-Ordinanza del 10 gennaio 200126 sui concimi
+Ordinanza del 10 gennaio 200128 sui concimi
 
 7.1
 
 Trattamento di una domanda d’iscrizione di un tipo di concime nella relativa lista (art. 7)
 
 200
-
-7.2
 
 Trattamento di una domanda di autorizzazione di un concime
 (art. 10)
@@ -486,9 +496,11 @@ Cd, Cr, Cu, Hg, Ni, Pb, Zn
 
 570
 
+7.2
+
 8
 
-Ordinanza del 26 ottobre 201127 sugli alimenti per animali
+Ordinanza del 26 ottobre 201129 sugli alimenti per animali
 
 8.1
 
@@ -497,30 +509,27 @@ additivi autorizzati per alimenti per animali (art. 20)
 
 100
 
-8.2
-
 Trattamento di una domanda di autorizzazione di un additivo
 per alimenti per animali (art. 22)
 
 1400
-
-8.3
 
 Trattamento di una domanda d’iscrizione nell’elenco degli
 alimenti OGM per animali (art. 62)
 
 1400
 
-8.4
-
 Controllo degli alimenti per animali (art. 70) a condizione che
 il prodotto sia in ordine; in caso contrario, la tassa è calcolata
-secondo l’articolo 4 capoverso 2
 
 70
 
-26
-27
+8.2
+8.3
+8.4
+
+28
+29
 
 6
 
@@ -533,44 +542,14 @@ O sulle tasse UFAG
 
 Franchi
 
+secondo l’articolo 4 capoverso 2
 9
 
-Ordinanza del 27 ottobre 201028 sulla protezione
-dei vegetali
-
-9.1
-
-Passaporto fitosanitario (art. 36)
-
-50
-
-9.2
-
-Certificato fitosanitario (art. 20)
-
-50
-
-9.3
-
-Autorizzazione d’importazione (art. 13)
-
-50
-
-9.4
-
-Controllo alla frontiera per merci provenienti da Stati terzi
-(art. 15):
-a. tassa di base, per invio
-
-50
-
-b. inoltre, per ogni invio parziale
+...
 
 10
 
-10
-
-Ordinanza del 23 ottobre 201329 sui sistemi d’informazione
+Ordinanza del 23 ottobre 201330 sui sistemi d’informazione
 nel campo dell’agricoltura
 
 10.1
@@ -578,8 +557,7 @@ nel campo dell’agricoltura
 Allacciamento di un sistema d’informazione esterno al sistema
 IAM del portale Internet Agate (art. 20a cpv. 4):
 
-28
-29
+30
 
 a. importo forfetario unico per i lavori di allacciamento
 
@@ -590,7 +568,6 @@ e l’assistenza
 
 500–2000
 
-RS 916.20
 RS 919.117.71
 
 7
@@ -599,7 +576,7 @@ RS 919.117.71
 
 Promovimento dell’agricoltura in generale
 
-Allegato 230
+Allegato 231
 (art. 4 cpv. 1 e 5a)
 
 Tasse per l’acquisizione di dati sul latte e valutazioni:
@@ -614,8 +591,8 @@ Franchi incl. IVA
 
 2
 
-30
 31
+32
 
 8
 
@@ -667,7 +644,7 @@ Non sono riscosse tasse
 a. da aziende soggette all’obbligo di comunicare i dati che
 esse stesse acquisiscono dati sul latte;
 b. per l’acquisizione di dati sul latte di cui agli allegati 1 e 2
-dell’ordinanza del 30 ottobre 200231 sulle organizzazioni
+dell’ordinanza del 30 ottobre 200232 sulle organizzazioni
 di categoria e sulle organizzazioni di produttori.
 Valutazioni standard
 Abbonamento annuale per l’accesso alla piattaforma di
@@ -708,6 +685,172 @@ la persona interessata non ha sottoscritto un abbonamento.
 
 910.11
 
+Promovimento dell’agricoltura in generale
+
+Allegato 333
+(art. 4 cpv. 1bis)
+
+Tasse per prestazioni e decisioni in relazione all’ordinanza
+del 31 ottobre 201834 sulla salute dei vegetali (OSalV)
+Franchi/tempo richiesto/
+spese effettive
+
+1
+
+Analisi di laboratorio eseguite da Agroscope e dal
+Servizio fitosanitario federale (SFF)
+
+2
+
+Controlli periodici delle condizioni di omologazione per
+il rilascio di passaporti fitosanitari (art. 78 cpv. 1):
+a. importo forfettario di trasferta
+
+spese effettive
+
+100
+
+b. esecuzione dei controlli
+
+tempo richiesto
+
+3
+
+Esecuzione dei controlli che hanno luogo nell’ambito di
+una misura di prevenzione (art. 10 cpv. 4), durante i quali
+è stata rilevata un’infrazione dell’OSalV
+
+tempo richiesto
+
+4
+
+Controlli all’importazione di merci soggette all’obbligo
+di controllo provenienti da Stati terzi ai punti d’entrata,
+anche se non danno adito a contestazioni (art. 43 cpv. 1):
+
+5
+
+6
+
+a. tassa di base per invio
+
+50
+
+b. tassa supplementare per invio parziale
+
 10
+
+Controlli all’importazione di merci soggette all’obbligo
+di controllo provenienti da Stati terzi presso un destinatario o un luogo autorizzato, anche se non danno adito
+a contestazioni (art. 47 cpv. 2):
+a. trasferta
+
+tempo richiesto
+
+b. esecuzione dei controlli
+
+tempo richiesto
+
+Riconoscimento di stazioni di quarantena e strutture
+di confinamento (art. 53) nonché come destinatari autorizzati nel quadro dell’importazione da Stati terzi
+(art. 47 cpv. 2):
+a. tassa di base per il rilascio
+
+50
+
+b. importo forfettario di trasferta
+
+100
+
+c. collaudo della stazione di quarantena, della struttura
+di confinamento o dell’azienda del destinatario autorizzato
+
+33
+34
+
+10
+
+tempo richiesto
+
+Introdotto dal n. I 2 dell’O del 1° mag. 2019, in vigore dal 1° gen. 2020 (RU 2019 1615).
+RS 916.20
+
+O sulle tasse UFAG
+
+910.11
+
+Franchi/tempo richiesto/
+spese effettive
+
+7
+
+Rilascio di un certificato fitosanitario di esportazione,
+di riesportazione o di pre-esportazione (art. 57–59):
+a. tassa di base per il rilascio
+b. ulteriori accertamenti amministrativi per completare
+la domanda
+c. importo forfettario di trasferta
+d. esecuzione dei controlli
+
+8
+
+tempo richiesto
+100
+tempo richiesto
+
+Rilascio di un passaporto fitosanitario da parte del SFF
+(art. 83 cpv. 4):
+a. tassa di base per il rilascio
+
+50
+
+b. importo forfettario di trasferta
+
+100
+
+c. esecuzione dei controlli
+9
+
+50
+
+tempo richiesto
+
+Rilascio di un’autorizzazione eccezionale per:
+a. l’utilizzo di organismi da quarantena al di fuori di
+sistemi chiusi (art. 7 e 27 cpv. 2)
+
+50
+
+b. l’importazione di merci (art. 37)
+
+50
+
+c. lo spostamento di merci in zone protette (art. 42)
+
+50
+
+d. merci messe in commercio a scopo di ricerca e per la
+conservazione di risorse (art. 62)
+
+50
+
+10
+
+Omologazione di aziende che rilasciano passaporti
+fitosanitari (art. 77)
+
+50
+
+11
+
+Comunicazioni ufficiali concernenti le esigenze fitosanitarie
+
+50
+
+11
+
+910.11
+
+12
 
 Promovimento dell’agricoltura in generale
