@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Loi du 26 juin 1998 sur l'asile (LAsi)"
 short: "LAsi"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20190601-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’asile
 142.31
 
 (LAsi)
-du 26 juin 1998 (Etat le 1er juin 2019)
+du 26 juin 1998 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 121, al. 1, de la Constitution1,2
@@ -37,7 +37,7 @@ l’octroi de l’asile et le statut des réfugiés en Suisse;
 
 b.
 
-la protection provisoire accordée en Suisse à ceux qui en ont besoin (personnes à protéger) ainsi que leur retour dans leur pays d’origine ou de provenance ou dans un Etat tiers.
+la protection provisoire accordée en Suisse à ceux qui en ont besoin (personnes à protéger) ainsi que leur retour dans leur pays d’origine ou de provenance ou dans un État tiers.
 
 Art. 2
 
@@ -53,7 +53,7 @@ Art. 3
 
 Définition du terme de réfugié
 
-1 Sont des réfugiés les personnes qui, dans leur Etat d’origine ou dans le pays de leur
+1 Sont des réfugiés les personnes qui, dans leur État d’origine ou dans le pays de leur
 
 dernière résidence, sont exposées à de sérieux préjudices ou craignent à juste titre de
 l’être en raison de leur race, de leur religion, de leur nationalité, de leur appartenance
@@ -81,6 +81,7 @@ FF 1996 II 1
 Migration
 
 3 Ne sont pas des réfugiés les personnes qui, au motif qu’elles ont refusé de servir ou
+
 déserté, sont exposées à de sérieux préjudices ou craignent à juste titre de l’être. Les
 dispositions de la Convention du 28 juillet 1951 relative au statut des réfugiés4 sont
 réservées.5
@@ -160,18 +161,18 @@ Art. 6a12
 
 Autorité compétente
 
-1 Le Secrétariat d’Etat aux migrations (SEM)13 décide de l’octroi ou du refus de
+1 Le Secrétariat d’État aux migrations (SEM)13 décide de l’octroi ou du refus de
 
 l’asile, ainsi que du renvoi d’un requérant de Suisse.
-2 Le Conseil fédéral désigne, outre les Etats de l’UE ou de l’AELE:14
+2 Le Conseil fédéral désigne, outre les États de l’UE ou de l’AELE:14
 
 a.
 
-les Etats d’origine ou de provenance sûrs, à savoir ceux dans lesquels il estime que le requérant est à l’abri de toute persécution;
+les États d’origine ou de provenance sûrs, à savoir ceux dans lesquels il estime que le requérant est à l’abri de toute persécution;
 
 b.
 
-les Etats tiers sûrs, à savoir ceux dans lesquels il estime qu’il y a effectivement respect du principe de non-refoulement au sens de l’art. 5, al. 1.
+les États tiers sûrs, à savoir ceux dans lesquels il estime qu’il y a effectivement respect du principe de non-refoulement au sens de l’art. 5, al. 1.
 
 3 Il soumet à un contrôle périodique les décisions prises conformément à l’al. 2.
 4 Il soumet la liste visée à l’al. 2, let. a, aux commissions compétentes de l’Assem-
@@ -237,11 +238,8 @@ et les fournir sans retard, ou s’efforcer de se les procurer dans un délai ap
 e.17 collaborer à la saisie de ses données biométriques;
 f.18 se soumettre à un examen médical ordonné par le SEM (art. 26a).
 2 Il peut être exigé du requérant qu’il fasse traduire dans une langue officielle des
-
 documents rédigés dans une langue autre.
-3 Pendant la procédure, le requérant qui séjourne en Suisse doit se tenir à la disposi-
-
-tion des autorités fédérales et cantonales. Il doit communiquer immédiatement son
+3 Pendant la procédure, le requérant qui séjourne en Suisse doit se tenir à la disposition des autorités fédérales et cantonales. Il doit communiquer immédiatement son
 adresse et tout changement de celle-ci à l’autorité du canton ou de la commune compétente en vertu du droit cantonal (autorité cantonale).
 3bis Le requérant qui, sans raison valable, ne respecte pas son obligation de collaborer
 
@@ -302,7 +300,6 @@ Saisie et confiscation de documents
 
 requérant.23
 2 Les autorités et les services administratifs saisissent et transmettent au SEM les
-
 documents de voyage, les pièces d’identité ou tout autre document pouvant fournir
 des renseignements sur l’identité d’une personne ayant déposé une demande d’asile
 en Suisse. L’al. 5 s’applique aux réfugiés reconnus.24
@@ -314,8 +311,8 @@ de l’al. 2 en vérifient eux-mêmes l’authenticité, ils communiquent au SEM
 ou falsifiés ou les documents authentiques utilisés abusivement et les remettre à
 l’ayant droit le cas échéant.
 5 Les passeports ou pièces d’identité qui ont été établis à l’intention des réfugiés
-
 reconnus en Suisse par leur pays d’origine sont saisis et transmis au SEM.25
+
 Art. 11
 
 Procédure d’administration des preuves
@@ -339,7 +336,6 @@ d’adresse commune de notification, l’autorité notifie ses décisions ou adr
 communications au mandataire désigné en premier lieu par le requérant.
 
 3 Les décisions peuvent, si la situation le justifie, être notifiées oralement et motivées
-
 sommairement. La notification orale et la motivation doivent être consignées dans
 un procès-verbal. Le requérant ou son mandataire en reçoit un extrait.
 
@@ -370,7 +366,6 @@ Notification et communication dans les centres de la Confédération
 
 tions effectuées par voie de remise. En cas de disparition du requérant, la notification et la communication se font conformément à l’art. 12.
 2 S’agissant d’un requérant pour lequel un représentant juridique a été désigné, les
-
 décisions sont notifiées et les communications remises au prestataire chargé de
 fournir la représentation juridique. Ce prestataire fait part de la notification ou de la
 communication le jour même au représentant juridique désigné.
@@ -387,16 +382,15 @@ Notification et communication en cas de procédure à l’aéroport
 et dans les cas urgents
 
 1 Les autorités compétentes peuvent notifier au requérant qui présente sa demande à
-
 la frontière ou au poste de contrôle d’un aéroport suisse (art. 21 à 23) les décisions
 signées qui leur ont été transmises par télécopie. Le requérant en accuse réception
 par écrit; à défaut, l’autorité compétente enregistre la réception. L’art. 11, al. 3, PA29
 n’est pas applicable. Le mandataire est informé de la notification.
 2 L’art. 12a s’applique par analogie à la procédure à l’aéroport.
 3 Dans d’autres cas urgents, le SEM peut habiliter soit une autorité cantonale, soit
-
 une mission diplomatique suisse ou un poste consulaire à l’étranger (représentation
 suisse) à notifier des décisions signées qui leur ont été transmises par télécopie.
+
 Art. 1430
 
 Relation avec la procédure relevant du droit des étrangers
@@ -547,8 +541,9 @@ immédiatement désignée par les autorités cantonales compétentes.39
 3bis Si des indices laissent supposer qu’un requérant prétendument mineur a atteint
 l’âge de la majorité, le SEM peut ordonner une expertise visant à déterminer son
 âge.40
-4 …41
+4 ...41
 5 Lors de la notification d’une décision rendue en vertu des art. 23, al. 1, 31a ou
+
 111c, le SEM fait parvenir les pièces de la procédure au requérant ou à son mandataire si l’exécution du renvoi a été ordonnée.42
 
 36
@@ -582,8 +577,8 @@ Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév.
 Asile. L
 
 6 Le Conseil fédéral définit le rôle, les compétences et les tâches de la personne de
-
 confiance.43
+
 Art. 17a44
 
 Emoluments pour prestations
@@ -609,7 +604,6 @@ Dépôt de la demande
 
 lors de l’entrée en Suisse, à un poste-frontière ouvert ou dans un centre de la Confédération. L’art. 24a, al. 3, est réservé.
 2 Quiconque dépose une demande d’asile doit être présent à la frontière suisse ou sur
-
 le territoire suisse.
 
 43
@@ -619,7 +613,7 @@ le territoire suisse.
 
 46
 
-Introduit par le ch. I 2 de l’AF du 26 sept. 2014 (reprise du R [UE] no 604/2013 établissant les critères et mécanismes de détermination de l’Etat membre responsable de
+Introduit par le ch. I 2 de l’AF du 26 sept. 2014 (reprise du R [UE] no 604/2013 établissant les critères et mécanismes de détermination de l’État membre responsable de
 l’examen d’une demande de protection internationale), en vigueur depuis le 1er juil. 2015
 (RO 2015 1841; FF 2014 2587).
 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
@@ -647,7 +641,6 @@ la frontière en cas d’entrée illégale ou en Suisse
 tière, ou après avoir été interceptées près de la frontière en cas d’entrée illégale, ou
 encore en Suisse, à un centre de la Confédération. L’art. 24a, al. 3, est réservé.49
 2 Le SEM examine si, en vertu des dispositions des accords d’association à Dublin,
-
 il est compétent pour mener la procédure d’asile.
 3 Les accords d’association à Dublin sont mentionnés à l’annexe 1.
 
@@ -664,6 +657,7 @@ biométriques le concernant et l’interroger sommairement sur les motifs qui l�
 poussé à quitter son pays et sur l’itinéraire emprunté.51
 
 1bis Le SEM vérifie si, en vertu des dispositions des accords d’association à Dublin,
+
 il est compétent pour mener la procédure d’asile.52
 1ter Le SEM autorise l’entrée lorsque la Suisse est compétente en vertu du règlement
 
@@ -703,10 +697,10 @@ Introduit par l’annexe ch. 1 de la LF du 13 juin 2008 (Compléments apportés 
 cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
 R (UE) no 604/2013 du Parlement européen et du Conseil du 26 juin 2013 établissant les
-critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une
-demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31.
+critères et mécanismes de détermination de l’État membre responsable de l’examen d’une
+demande de protection internationale introduite dans l’un des États membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31.
 Nouvelle teneur selon le ch. I 2 de l’AF du 26 sept. 2014 (reprise du R [UE] no 604/2013
-établissant les critères et mécanismes de détermination de l’Etat membre responsable de
+établissant les critères et mécanismes de détermination de l’État membre responsable de
 l’examen d’une demande de protection internationale), en vigueur depuis le 1er juil. 2015
 (RO 2015 1841; FF 2014 2587).
 
@@ -719,14 +713,11 @@ rend vraisemblable que le pays d’où il est directement arrivé l’obligerait
 violation de l’interdiction du refoulement, à se rendre dans un pays où il
 semble être exposé à un danger.55
 
-2 S’il n’est pas possible de constater immédiatement, sur la base des mesures pré-
-
-vues à l’al. 1 et des vérifications de l’al. 1bis, que les conditions d’autorisation
+2 S’il n’est pas possible de constater immédiatement, sur la base des mesures prévues à l’al. 1 et des vérifications de l’al. 1bis, que les conditions d’autorisation
 d’entrée énoncées à l’al. 1ter sont remplies, l’entrée est provisoirement refusée.56
 2bis Afin d’éviter des cas de rigueur, le Conseil fédéral peut décider dans quels autres
 cas il autorise l’entrée en Suisse.57
 3 Lorsque le SEM notifie au requérant que son entrée en Suisse est refusée, il lui
-
 assigne un lieu de séjour et veille à ce qu’il soit logé de manière adéquate. Le SEM
 supporte les frais d’hébergement. Les gestionnaires des aéroports sont responsables
 de la mise à disposition d’un logement économique.58
@@ -739,7 +730,6 @@ notifiés au requérant d’asile dans les deux jours suivant le dépôt de sa d
 voies de droit doivent lui être indiquées simultanément. Le droit d’être entendu doit
 lui être préalablement octroyé.60
 5 Le requérant peut être retenu à l’aéroport ou, à titre exceptionnel, dans un autre lieu
-
 approprié pour une durée maximale de 60 jours. S’il fait l’objet d’une décision de
 renvoi exécutoire, il peut être détenu dans un centre de détention en vue de
 l’exécution du renvoi.
@@ -830,14 +820,13 @@ en cas de procédure étendue: jusqu’à son attribution à un canton.
 
 4 La durée maximale du séjour dans les centres de la Confédération est de 140 jours.
 
-A l’échéance de la durée maximale, le requérant est attribué à un canton.
+À l’échéance de la durée maximale, le requérant est attribué à un canton.
 5 La durée maximale du séjour peut être prolongée raisonnablement si cela permet
 
 de clore rapidement la procédure d’asile ou d’assurer l’exécution du renvoi. Le
 Conseil fédéral règle les modalités de prolongation de la durée maximale de séjour
 dans les centres de la Confédération.
 6 L’attribution à un canton peut intervenir avant l’échéance de la durée maximale de
-
 séjour dans les centres de la Confédération, notamment en cas de hausse soudaine et
 considérable du nombre de demandes d’asile. La répartition entre les cantons et
 l’attribution des requérants sont régies par l’art. 27.
@@ -906,13 +895,14 @@ Utilisation temporaire de constructions et d’installations militaires
 de la Confédération
 
 1 Si les structures d’hébergement existantes ne suffisent pas, les constructions et les
+
 installations militaires de la Confédération peuvent être utilisées sans autorisation
 cantonale ou communale ni procédure d’approbation des plans pour l’hébergement
 de requérants ou l’exécution de procédures d’asile pendant trois ans au plus, lorsque
 le changement d’affectation ne nécessite pas d’importants travaux de transformation
 et qu’il n’entraîne aucune modification essentielle dans l’occupation de l’installation
 ou de la construction.
-
+2 Ne sont pas des travaux de transformation importants au sens de l’al. 1, en particulier:
 67
 68
 69
@@ -932,9 +922,6 @@ Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er janv.
 
 Migration
 
-2 Ne sont pas des travaux de transformation importants au sens de l’al. 1, en particu-
-
-lier:
 a.
 
 les travaux d’entretien ordinaires sur les bâtiments et les installations;
@@ -995,9 +982,13 @@ visées à l’al. 2 à des tiers.
 4 L’octroi de l’aide sociale et de l’aide d’urgence est régi par le droit cantonal.
 5 La Confédération verse, sur la base d’une convention, des contributions fédérales
 
-au canton ou à la commune abritant un centre pour l’indemniser des frais administratifs, des dépenses de personnel et des frais restants engagés lors de l’accomplissement des tâches visées à l’al. 2. L’indemnité est fixée forfaitairement. A titre exceptionnel, les contributions peuvent être fixées selon la dépense, en particulier pour
+au canton ou à la commune abritant un centre pour l’indemniser des frais administratifs, des dépenses de personnel et des frais restants engagés lors de l’accomplissement des tâches visées à l’al. 2. L’indemnité est fixée forfaitairement. À titre exceptionnel, les contributions peuvent être fixées selon la dépense, en particulier pour
 l’indemnisation de coûts uniques.
+6 Les autres dispositions relatives aux centres de la Confédération s’appliquent par
 
+analogie aux centres cantonaux ou communaux. Les procédures prévues pour les
+centres de la Confédération au sens de l’art. 24 peuvent s’appliquer aux centres visés
+à l’al. 1.
 71
 
 14
@@ -1009,11 +1000,6 @@ Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 
 
 Asile. L
 
-6 Les autres dispositions relatives aux centres de la Confédération s’appliquent par
-
-analogie aux centres cantonaux ou communaux. Les procédures prévues pour les
-centres de la Confédération au sens de l’art. 24 peuvent s’appliquer aux centres visés
-à l’al. 1.
 Art. 24e72
 La Confédération et les cantons prennent des mesures afin de pouvoir réagir à temps
 aux fluctuations du nombre de demandes d’asile avec les ressources nécessaires,
@@ -1047,6 +1033,11 @@ sur l’itinéraire emprunté et, sommairement, sur les motifs qui l’ont pouss
 son pays. Ce faisant, le SEM peut interroger le requérant sur un éventuel trafic
 organisé de migrants. Il établit avec le requérant si sa demande d’asile est suffisamment fondée. Si tel n’est pas le cas et que le requérant retire sa demande, celle-ci est
 classée sans décision formelle et les démarches en vue du retour sont engagées.
+4 L’échange de données visé à l’art. 102abis, al. 2 à 3, le contrôle des empreintes
+
+digitales visé à l’art. 102ater, al. 1, et la demande de prise ou reprise en charge adressée à l’État responsable lié par un des accords d’association à Dublin ont lieu durant
+la phase préparatoire.
+
 72
 73
 74
@@ -1069,14 +1060,10 @@ Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 
 Migration
 
-4 L’échange de données visé à l’art. 102abis, al. 2 à 3, le contrôle des empreintes
-
-digitales visé à l’art. 102ater, al. 1, et la demande de prise ou reprise en charge adressée à l’Etat responsable lié par un des accords d’association à Dublin ont lieu durant
-la phase préparatoire.
 5 Le SEM peut confier à des tiers les tâches mentionnées à l’al. 2. Les tiers mandatés
+
 sont soumis à l’obligation de garder le secret au même titre que le personnel de la
 Confédération.
-
 Art. 26a76
 
 Etablissement des faits médicaux
@@ -1103,7 +1090,7 @@ Procédure Dublin
 
 La procédure en vue d’une décision au sens de l’art. 31a, al. 1, let. b, commence
 avec le dépôt de la demande de prise ou reprise en charge du requérant adressée à un
-Etat Dublin. Elle dure jusqu’au transfert dans l’Etat Dublin compétent ou jusqu’à
+État Dublin. Elle dure jusqu’au transfert dans l’État Dublin compétent ou jusqu’à
 son interruption faisant suite à la décision de traiter la demande dans une procédure
 accélérée ou une procédure étendue.
 Art. 26c78
@@ -1113,10 +1100,18 @@ Procédure accélérée
 La procédure accélérée, comprenant l’audition sur les motifs d’asile ou l’octroi du
 droit d’être entendu visé à l’art. 36, commence immédiatement après la fin de la
 phase préparatoire. Le Conseil fédéral définit les différentes étapes de la procédure.
+Art. 26d79
+
+Procédure étendue
+
+S’il ressort de l’audition sur les motifs d’asile qu’une décision ne peut être rendue
+dans le cadre d’une procédure accélérée, notamment parce que des mesures
+d’instruction supplémentaires doivent être engagées, le traitement de la demande se
 
 76
 77
 78
+79
 
 16
 
@@ -1126,18 +1121,13 @@ Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 
 (RO 2016 3101, 2018 2855; FF 2014 7771).
 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
 (RO 2016 3101, 2018 2855; FF 2014 7771).
+Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
+(RO 2016 3101, 2018 2855; FF 2014 7771).
 
 142.31
 
 Asile. L
 
-Art. 26d79
-
-Procédure étendue
-
-S’il ressort de l’audition sur les motifs d’asile qu’une décision ne peut être rendue
-dans le cadre d’une procédure accélérée, notamment parce que des mesures
-d’instruction supplémentaires doivent être engagées, le traitement de la demande se
 poursuit dans une procédure étendue et le requérant est attribué à un canton conformément à l’art. 27.
 Art. 27
 
@@ -1167,35 +1157,6 @@ Assignation d’un lieu de séjour et d’un logement
 
 collectif. Les cantons en garantissent la sécurité et, pour ce faire, peuvent édicter des
 dispositions et prendre des mesures.84
-
-79
-80
-81
-82
-83
-
-84
-
-Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
-(RO 2016 3101, 2018 2855; FF 2014 7771).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
-Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
-(RO 2016 3101, 2018 2855; FF 2014 7771).
-Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1633; FF 2003 5091).
-Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 (RO 2004 1633; FF 2003 5091). Nouvelle teneur selon le ch. I de la LF du
-25 sept. 2015, en vigueur depuis le 1er mars 2019 (RO 2016 3101, 2018 2855;
-FF 2014 7771).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-
-17
-
-142.31
-
-Migration
-
 Art. 2985
 
 Audition sur les motifs de la demande d’asile
@@ -1207,6 +1168,35 @@ centre de la Confédération.
 2 Le requérant peut en outre se faire accompagner, à ses frais, d’une personne et d’un
 
 interprète de son choix pour autant que ceux-ci ne soient pas des requérants.
+
+80
+81
+82
+83
+
+84
+85
+
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
+Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
+(RO 2016 3101, 2018 2855; FF 2014 7771).
+Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1633; FF 2003 5091).
+Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 (RO 2004 1633; FF 2003 5091). Nouvelle teneur selon le ch. I de la LF du
+25 sept. 2015, en vigueur depuis le 1er mars 2019 (RO 2016 3101, 2018 2855;
+FF 2014 7771).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
+
+17
+
+142.31
+
+Migration
+
 3 L’audition est consignée dans un procès-verbal. Celui-ci est signé par les personnes
 
 ayant participé à l’audition.
@@ -1214,11 +1204,11 @@ Art. 29a86
 
 Collaboration à l’établissement des faits
 
-Le Conseil fédéral peut conclure des accords de coopération avec des Etats tiers et
+Le Conseil fédéral peut conclure des accords de coopération avec des États tiers et
 des organisations internationales dans le but de faciliter l’établissement des faits. Il
 peut notamment passer des accords visant à prévoir l’échange d’informations dans le
-but de déterminer les motifs qui ont poussé le requérant à fuir son Etat d’origine ou
-de provenance, l’itinéraire qu’il a emprunté et les Etats tiers dans lesquels il a séjourné.
+but de déterminer les motifs qui ont poussé le requérant à fuir son État d’origine ou
+de provenance, l’itinéraire qu’il a emprunté et les États tiers dans lesquels il a séjourné.
 Art. 3087
 Art. 3188
 
@@ -1233,30 +1223,40 @@ Décisions du SEM
 1 En règle générale, le SEM n’entre pas en matière sur une demande d’asile si le
 
 requérant:
-
-85
-86
-87
-88
-89
-
-18
-
 a.
 
-peut retourner dans un Etat tiers sûr, au sens de l’art. 6a, al. 2, let. b, dans
+peut retourner dans un État tiers sûr, au sens de l’art. 6a, al. 2, let. b, dans
 lequel il a séjourné auparavant;
 
 b.
 
-peut se rendre dans un Etat tiers compétent, en vertu d’un accord international, pour mener la procédure d’asile et de renvoi;
+peut se rendre dans un État tiers compétent, en vertu d’un accord international, pour mener la procédure d’asile et de renvoi;
 
 c.
 
-peut retourner dans un Etat tiers dans lequel il a séjourné auparavant;
+peut retourner dans un État tiers dans lequel il a séjourné auparavant;
 
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
+d.
+
+peut poursuivre son voyage vers un État tiers pour lequel il possède un visa
+et dans lequel il peut demander protection;
+
+e.
+
+peut poursuivre son voyage vers un État tiers dans lequel vivent des proches
+parents ou des personnes avec lesquelles il entretient des liens étroits;
+
+f.90 peut être renvoyé dans son pays d’origine ou de provenance conformément à
+l’art. 31b.
+
+86
+87
+88
+89
+90
+
+18
+
 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
 Abrogé par le ch. I de la LF du 25 sept. 2015, avec effet au 1er mars 2019 (RO 2016 3101,
@@ -1265,48 +1265,37 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
+Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2015
+(RO 2015 1871; FF 2014 3225).
 
 142.31
 
 Asile. L
 
-d.
-
-peut poursuivre son voyage vers un Etat tiers pour lequel il possède un visa
-et dans lequel il peut demander protection;
-
-e.
-
-peut poursuivre son voyage vers un Etat tiers dans lequel vivent des proches
-parents ou des personnes avec lesquelles il entretient des liens étroits;
-
-f.90 peut être renvoyé dans son pays d’origine ou de provenance conformément à
-l’art. 31b.
 2 L’al. 1, let. c à e, n’est pas applicable lorsque, en l’espèce, le SEM est en présence
-
-d’indices selon lesquels l’Etat tiers n’offre pas une protection effective au regard du
+d’indices selon lesquels l’État tiers n’offre pas une protection effective au regard du
 principe du non-refoulement visé à l’art. 5, al. 1.
 3 Le SEM n’entre pas en matière sur les demandes d’asile qui ne satisfont pas aux
 
 conditions fixées à l’art. 18. Cette disposition est notamment applicable lorsque la
 demande d’asile est déposée exclusivement pour des raisons économiques ou médicales.
 4 Dans les autres cas, le SEM rejette la demande d’asile si la qualité de réfugié n’est
+
 ni prouvée ni rendue vraisemblable ou s’il existe un motif d’exclusion au sens des
 art. 53 et 54.91
-
 Art. 31b92
 
-Reconnaissance des décisions des Etats Dublin en matière d’asile et
+Reconnaissance des décisions des États Dublin en matière d’asile et
 de renvoi
 
 1 Le requérant frappé d’une décision d’asile négative assortie d’une décision de
 
-renvoi entrée en force dans un Etat lié par l’un des accords d’association à Dublin
-(Etat Dublin) peut être renvoyé directement dans son pays d’origine ou de provenance, conformément aux conditions visées par la directive 2001/40/CE93, lorsque:
+renvoi entrée en force dans un État lié par l’un des accords d’association à Dublin
+(État Dublin) peut être renvoyé directement dans son pays d’origine ou de provenance, conformément aux conditions visées par la directive 2001/40/CE93, lorsque:
 a.
 
-pendant une période prolongée, l’Etat Dublin compétent n’exécute pas de
-renvois à destination du pays d’origine ou de provenance du requérant; et
+pendant une période prolongée, l’État Dublin compétent n’exécute pas de
+renvois à destination du pays d’origine ou de provenance du requérant, et
 que
 
 b.
@@ -1315,21 +1304,22 @@ le renvoi de Suisse peut, selon toute vraisemblance, être exécuté rapidement.
 
 2 Le SEM recueille les informations requises pour l’exécution du renvoi auprès des
 
-autorités compétentes de l’Etat Dublin concerné et convient des arrangements nécessaires.
+autorités compétentes de l’État Dublin concerné et convient des arrangements nécessaires.
+Art. 32 à 3594
 
-90
 91
 92
 93
+94
 
-Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2015
-(RO 2015 1871; FF 2014 3225).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
 Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2015
 (RO 2015 1871; FF 2014 3225).
 Directive 2001/40/CE du Conseil du 28 mai 2001 relative à la reconnaissance mutuelle
 des décisions d’éloignement des ressortissants de pays tiers, JO L 149 du 2.6.2001, p. 34.
+Abrogés par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
+5357; FF 2010 4035, 2011 6735).
 
 19
 
@@ -1337,7 +1327,6 @@ des décisions d’éloignement des ressortissants de pays tiers, JO L 149 du 2.
 
 Migration
 
-Art. 32 à 3594
 Art. 35a95
 
 Réouverture de la procédure d’asile dans le cadre de la
@@ -1374,7 +1363,7 @@ Délais concernant la procédure de première instance
 
 1 Dans une procédure Dublin (art. 26b), la décision est notifiée dans les trois jours
 
-ouvrables qui suivent l’approbation, par l’Etat Dublin requis, de la demande de
+ouvrables qui suivent l’approbation, par l’État Dublin requis, de la demande de
 transfert conformément aux art. 21 et 23 du règlement (UE) nº 604/201399.
 2 Dans une procédure accélérée (art. 26c), la décision est notifiée dans les huit jours
 
@@ -1383,7 +1372,9 @@ ouvrables qui suivent la fin de la phase préparatoire.
 
 rendue dans le centre de la Confédération, les délais visés aux al. 1 et 2 peuvent être
 dépassés de quelques jours.
-94
+4 Dans une procédure étendue (art. 26d), la décision est prise dans les deux mois qui
+suivent la fin de la phase préparatoire.
+
 95
 
 96
@@ -1393,11 +1384,9 @@ dépassés de quelques jours.
 
 20
 
-Abrogés par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
-5357; FF 2010 4035, 2011 6735).
 Introduit par le ch. I de la LF du 16 déc. 2005 (RO 2006 4745; FF 2002 6359). Nouvelle
 teneur selon le ch. I 2 de l’AF du 26 sept. 2014 (reprise du R [UE] no 604/2013 établissant
-les critères et mécanismes de détermination de l’Etat membre responsable de l’examen
+les critères et mécanismes de détermination de l’État membre responsable de l’examen
 d’une demande de protection internationale), en vigueur depuis le 1er juil. 2015
 (RO 2015 1841; FF 2014 2587).
 Cf. note de bas de page de l’art. 22, al. 1ter.
@@ -1406,8 +1395,8 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1
 Nouvelle teneur selon les ch. I et IV 2 pour les al. 4 et 6 de la LF du 25 sept. 2015, en
 vigueur depuis le 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
 Règlement (UE) no 604/2013 du Parlement européen et du Conseil du 26 juin 2013
-établissant les critères et mécanismes de détermination de l’Etat membre responsable de
-l’examen d’une demande de protection internationale introduite dans l’un des Etats
+établissant les critères et mécanismes de détermination de l’État membre responsable de
+l’examen d’une demande de protection internationale introduite dans l’un des États
 membres par un ressortissant d’un pays tiers ou un apatride (refonte), JO L 180 du
 29.6.2013, p. 31.
 
@@ -1415,14 +1404,13 @@ membres par un ressortissant d’un pays tiers ou un apatride (refonte), JO L 18
 
 Asile. L
 
-4 Dans une procédure étendue (art. 26d), la décision est prise dans les deux mois qui
-suivent la fin de la phase préparatoire.
 5 Dans les autres cas, les décisions de non-entrée en matière sont prises dans les cinq
+
 jours ouvrables et les décisions matérielles dans les dix jours ouvrables qui suivent
 le dépôt de la demande.
 6 Le SEM statue en priorité et sans délai lorsque le requérant est détenu aux fins
 
-d’extradition sur la base d’une demande adressée par l’Etat contre lequel il cherche à
+d’extradition sur la base d’une demande adressée par l’État contre lequel il cherche à
 se protéger en Suisse. Cela vaut aussi lorsqu’il est sous le coup d’une expulsion au
 sens des art. 66a ou 66abis du code pénal (CP)100 ou 49a ou 49abis du code pénal
 militaire du 13 juin 1927 (CPM)101.
@@ -1436,8 +1424,8 @@ Art. 37b103
 Stratégie du SEM en matière de traitement des demandes
 
 Le SEM définit une stratégie de traitement des demandes d’asile dans laquelle il
-détermine un ordre de priorité. A cet égard, il tient notamment compte des délais
-légaux de traitement, de la situation dans les Etats de provenance, du caractère
+détermine un ordre de priorité. À cet égard, il tient notamment compte des délais
+légaux de traitement, de la situation dans les États de provenance, du caractère
 manifestement fondé ou non des demandes ainsi que du comportement des requérants.
 Art. 38104
 Art. 39105
@@ -1456,29 +1444,34 @@ Rejet sans autres mesures d’instruction
 prouver sa qualité de réfugié ni à la rendre vraisemblable et si aucun motif ne
 s’oppose à son renvoi de Suisse, sa demande est rejetée sans autres mesures
 d’instruction.
+2 La décision doit être motivée au moins sommairement.106
 
 100
 101
 102
+103
+104
+105
+106
 
 RS 311.0
 RS 321.0
 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
-103 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
+Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
-104 Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
+Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
 5357; FF 2010 4035, 2011 6735).
-105 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
 21
 
 142.31
 
 Migration
-
-2 La décision doit être motivée au moins sommairement.106
 
 Art. 41107
 Art. 41a108
@@ -1517,8 +1510,11 @@ de droit extraordinaire et que l’exécution du renvoi a été suspendue. Si le
 prolonge ce délai lors de la procédure ordinaire, l’exercice d’une activité lucrative
 peut être autorisé. L’autorisation d’exercer une activité lucrative n’est pas accordée
 pendant la durée d’une procédure d’asile au sens de l’art. 111c.114
+3 Le DFJP peut, en accord avec le Département fédéral de l’économie, de la forma-
 
-106
+tion et de la recherche, habiliter les cantons à prolonger, au-delà du délai de départ,
+les autorisations d’exercer une activité lucrative de certaines catégories de personnes
+
 107
 108
 
@@ -1531,8 +1527,6 @@ pendant la durée d’une procédure d’asile au sens de l’art. 111c.114
 
 22
 
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
 5357; FF 2010 4035, 2011 6735).
 Introduit par le ch. I 1 de la LF du 1er oct. 2010 sur la coordination entre la procédure
@@ -1553,10 +1547,6 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1
 
 Asile. L
 
-3 Le DFJP peut, en accord avec le Département fédéral de l’économie, de la forma-
-
-tion et de la recherche, habiliter les cantons à prolonger, au-delà du délai de départ,
-les autorisations d’exercer une activité lucrative de certaines catégories de personnes
 si des circonstances particulières le justifient. Cette règle s’applique par analogie à la
 procédure d’asile au sens de l’art. 111c.115
 3bis Le Conseil fédéral peut édicter une interdiction temporaire d’exercer une activité
@@ -1585,6 +1575,17 @@ Décision de renvoi122
 
 1 La décision de renvoi indique:
 
+a.
+
+l’obligation pour le requérant de quitter la Suisse;
+
+b.
+
+le jour auquel il devra avoir quitté la Suisse; si l’admission provisoire a été
+ordonnée, le délai de départ sera fixé au moment où cette mesure sera levée;
+
+c.123 les moyens de contrainte applicables;
+d.
 115
 116
 117
@@ -1595,14 +1596,9 @@ Décision de renvoi122
 
 122
 
-a.
+123
 
-l’obligation pour le requérant de quitter la Suisse;
-
-b.
-
-le jour auquel il devra avoir quitté la Suisse; si l’admission provisoire a été
-ordonnée, le délai de départ sera fixé au moment où cette mesure sera levée;
+le cas échéant, les États dans lesquels le requérant ne doit pas être renvoyé;
 
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
@@ -1621,17 +1617,14 @@ Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 18 juin 2010 portant approba
 œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
 (RO 2010 5925; FF 2009 8043).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
 
 23
 
 142.31
 
 Migration
-
-c.123 les moyens de contrainte applicables;
-d.
-
-le cas échéant, les Etats dans lesquels le requérant ne doit pas être renvoyé;
 
 e.
 
@@ -1650,12 +1643,11 @@ de sept à 30 jours.124
 des circonstances particulières telles que la situation familiale, des problèmes de
 santé ou la durée du séjour le justifient.125
 3 Le renvoi peut être immédiatement exécutoire ou un délai de départ de moins de
-
 sept jours peut être fixé si le requérant est renvoyé sur la base de l’accord
 d’association à Dublin126.127
 4 Le requérant d’asile reçoit une feuille d’information contenant des explications
-
 relatives à la décision de renvoi.128
+
 Art. 46
 
 Exécution par les cantons
@@ -1666,8 +1658,11 @@ l’exécution du renvoi relève de la compétence du canton qui abrite le centr
 S’agissant de personnes visées à l’art. 27, al. 4, cette règle s’applique également
 après le séjour dans un centre de la Confédération. Le Conseil fédéral peut prévoir
 qu’un autre canton est compétent si des circonstances particulières le requièrent.130
+1ter Dans le cas d’une demande multiple au sens de l’art. 111c, le canton désigné
 
-123
+dans la procédure d’asile et de renvoi précédente reste compétent pour l’exécution
+du renvoi et l’octroi de l’aide d’urgence.131
+
 124
 125
 126
@@ -1678,10 +1673,10 @@ qu’un autre canton est compétent si des circonstances particulières le requi
 129
 130
 
+131
+
 24
 
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
@@ -1700,21 +1695,19 @@ budgétaire 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1633; FF 2003 5091
 Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 (RO 2004 1633; FF 2003 5091). Nouvelle teneur selon le ch. I de la LF du
 25 sept. 2015, en vigueur depuis le 1er mars 2019 (RO 2016 3101, 2018 2855;
 FF 2014 7771).
+Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
+(RO 2016 3101, 2018 2855; FF 2014 7771).
 
 142.31
 
 Asile. L
 
-1ter Dans le cas d’une demande multiple au sens de l’art. 111c, le canton désigné
-
-dans la procédure d’asile et de renvoi précédente reste compétent pour l’exécution
-du renvoi et l’octroi de l’aide d’urgence.131
 2 S’il s’avère que, pour des raisons techniques, l’exécution du renvoi n’est pas pos-
 
 sible, le canton demande au SEM d’ordonner l’admission provisoire.132
 3 Le SEM surveille l’exécution et met sur pied, conjointement avec les cantons, un
-suivi de l’exécution des renvois.133
 
+suivi de l’exécution des renvois.133
 Art. 47
 
 Lieu de séjour inconnu
@@ -1747,7 +1740,7 @@ Art. 50
 
 Second asile
 
-L’asile peut être accordé à un réfugié qui a été admis par un autre Etat et qui séjourne légalement en Suisse sans interruption depuis au moins deux ans.
+L’asile peut être accordé à un réfugié qui a été admis par un autre État et qui séjourne légalement en Suisse sans interruption depuis au moins deux ans.
 Art. 51
 
 Asile accordé aux familles
@@ -1755,17 +1748,19 @@ Asile accordé aux familles
 1 Le conjoint d’un réfugié et ses enfants mineurs sont reconnus comme réfugiés et
 
 obtiennent l’asile, pour autant qu’aucune circonstance particulière ne s’y oppose.134
-131
+1bis Si l’examen des conditions de la reconnaissance du statut de réfugiés et de
 
-Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
-(RO 2016 3101, 2018 2855; FF 2014 7771).
-132 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+l’octroi de l’asile définies à l’al. 1 révèle des indices d’une cause absolue d’annulation au sens de l’art. 105, ch. 5 ou 6, du code civil (CC)135, le SEM en informe
+132
+
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
 133 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er oct. 2016
 (RO 2016 3101; FF 2014 7771).
 134 Nouvelle teneur selon le ch. I 2 de la LF du 15 juin 2012 concernant les mesures de lutte
 contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035;
 FF 2011 2045).
+135 RS 210
 
 25
 
@@ -1773,26 +1768,23 @@ FF 2011 2045).
 
 Migration
 
-1bis Si l’examen des conditions de la reconnaissance du statut de réfugiés et de
-l’octroi de l’asile définies à l’al. 1 révèle des indices d’une cause absolue d’annulation au sens de l’art. 105, ch. 5 ou 6, du code civil (CC)135, le SEM en informe
 l’autorité visée à l’art. 106 CC. La procédure est suspendue jusqu’à la décision de
 cette autorité. Si celle-ci intente une action, la suspension est prolongée jusqu’à ce
 qu’un jugement soit rendu et entré en force.136
-2 …137
+2 ...137
 3 L’enfant né en Suisse de parents réfugiés obtient également le statut de réfugié,
-
 pour autant qu’aucune circonstance particulière ne s’y oppose.138
 4 Si les ayants droit définis à l’al. 1 ont été séparés par la fuite et se trouvent à
 
 l’étranger, leur entrée en Suisse sera autorisée sur demande.139
-5 …140
+5 ...140
 
 Art. 52
 
-…
+...
 
-1 …141
-2 …142
+1 ...141
+2 ...142
 
 Art. 53143
 
@@ -1800,7 +1792,6 @@ Indignité
 
 L’asile n’est pas accordé au réfugié qui:
 
-135
 136
 137
 138
@@ -1829,7 +1820,6 @@ c.
 est sous le coup d’une expulsion au sens des art. 66a ou 66abis CP144 ou 49a
 ou 49abis CPM145.
 
-RS 210
 Introduit par le ch. I 2 de la LF du 15 juin 2012 concernant les mesures de lutte contre les
 mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
@@ -1859,7 +1849,7 @@ Art. 54
 Motifs subjectifs survenus après la fuite
 
 L’asile n’est pas accordé à la personne qui n’est devenue un réfugié au sens de
-l’art. 3 qu’en quittant son Etat d’origine ou de provenance ou en raison de son comportement ultérieur.
+l’art. 3 qu’en quittant son État d’origine ou de provenance ou en raison de son comportement ultérieur.
 Art. 55
 
 Situations d’exception
@@ -1899,7 +1889,6 @@ Répartition et première intégration
 
 1 La répartition des réfugiés entre les cantons est régie par l’art. 27.
 2 La Confédération peut, dans les limites de la première intégration, assigner à des
-
 groupes de réfugiés un logement temporaire, notamment dans un centre d’intégration.
 
 27
@@ -1946,7 +1935,6 @@ CPM154 sont autorisés à exercer dans toute la Suisse une activité lucrative s
 conditions de rémunération et de travail usuelles du lieu, de la profession et de la
 branche sont respectées (art. 22 LEI155).156
 2 Le début et la fin de l’activité lucrative ainsi que les changements d’emploi doivent
-
 préalablement être annoncés par l’employeur à l’autorité compétente pour le lieu de
 travail désignée par le canton. La procédure d’annonce est régie par l’art. 85a, al. 2
 à 6, LEI.
@@ -1966,8 +1954,8 @@ travail désignée par le canton. La procédure d’annonce est régie par l’a
 28
 
 RS 0.142.30
-Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Mise en œuvre de l’art.
-121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Mise en œuvre de
+l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le
 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 RS 0.142.30
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
@@ -1988,9 +1976,8 @@ FF 2018 1673).
 
 Asile. L
 
-3 L’al. 2 ne s’applique pas aux réfugiés reconnus titulaires d’une autorisation d’éta-
+3 L’al. 2 ne s’applique pas aux réfugiés reconnus titulaires d’une autorisation d’établissement.
 
-blissement.
 Art. 62
 
 Examens pour les professions médicales
@@ -2019,15 +2006,12 @@ b.
 pour les motifs mentionnés à l’art. 1, section C, ch. 1 à 6, de la Convention
 du 28 juillet 1951 relative au statut des réfugiés157.
 
-1bis Il retire la qualité de réfugié si le réfugié s’est rendu dans son Etat d’origine ou
+1bis Il retire la qualité de réfugié si le réfugié s’est rendu dans son État d’origine ou
 
 de provenance. Le retrait n’est pas prononcé si le réfugié rend vraisemblable qu’il
-s’est vu contraint de se rendre dans son Etat d’origine ou de provenance.158
-2 Le SEM révoque l’asile si le réfugié a porté atteinte à la sécurité intérieure ou exté-
-
-rieure de la Suisse, s’il les compromet ou s’il a commis des actes délictueux particulièrement répréhensibles.159
+s’est vu contraint de se rendre dans son État d’origine ou de provenance.158
+2 Le SEM révoque l’asile si le réfugié a porté atteinte à la sécurité intérieure ou extérieure de la Suisse, s’il les compromet ou s’il a commis des actes délictueux particulièrement répréhensibles.159
 3 La révocation de l’asile ou le retrait de la qualité de réfugié déploient leurs effets à
-
 l’égard de toutes les autorités fédérales et cantonales.
 4 La révocation de l’asile ou le retrait de la qualité de réfugié ne s’étendent pas au
 
@@ -2102,7 +2086,7 @@ Mesures de politique extérieure
 
 1 L’octroi de la protection provisoire ainsi que les mesures et l’assistance mises en
 
-œuvre dans l’Etat d’origine ou dans l’Etat ou la région de provenance des personnes
+œuvre dans l’État d’origine ou dans l’État ou la région de provenance des personnes
 à protéger doivent se compléter autant que faire se peut.
 
 162
@@ -2120,8 +2104,8 @@ Mesures de politique extérieure
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
 Introduite par l’annexe ch. 2 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3
-à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO
-2016 2329; FF 2013 5373).
+à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016
+(RO 2016 2329; FF 2013 5373).
 RS 311.0
 RS 321.0
 RS 0.142.30
@@ -2135,7 +2119,7 @@ RS 142.20
 
 Asile. L
 
-2 La Confédération collabore avec l’Etat d’origine ou de provenance, avec d’autres
+2 La Confédération collabore avec l’État d’origine ou de provenance, avec d’autres
 
 pays d’accueil et avec des organisations internationales, pour créer les conditions
 propices au départ sans danger des personnes à protéger.
@@ -2155,7 +2139,7 @@ l’unité de la famille.
 2 Sa décision ne peut être attaquée que pour violation du principe de l’unité de la
 
 famille.
-3 …170
+3 ...170
 
 Art. 69
 
@@ -2221,9 +2205,7 @@ l’al. 1 révèle des indices d’une cause absolue d’annulation au sens de l
 ou 6, CC174, le SEM en informe l’autorité visée à l’art. 106 CC. La procédure est
 suspendue jusqu’à la décision de cette autorité. Si celle-ci intente une action, la
 suspension est prolongée jusqu’à ce qu’un jugement soit rendu et entré en force.175
-2 L’enfant né en Suisse de personnes à protéger reçoit également la protection provi-
-
-soire.
+2 L’enfant né en Suisse de personnes à protéger reçoit également la protection provisoire.
 3 Si les ayants droit se trouvent à l’étranger, leur entrée en Suisse est autorisée.
 4 Le Conseil fédéral fixe les conditions du regroupement familial dans d’autres cas.
 
@@ -2309,12 +2291,9 @@ protéger n’a pas le droit d’exercer d’activité lucrative. Ce délai pass
 de l’admission en vue de l’exercice d’une activité lucrative sont régies par la
 LEI180.181
 2 Le Conseil fédéral peut édicter des conditions moins sévères quant à l’exercice
-
 d’une activité lucrative par les personnes à protéger.
 3 Les autorisations d’exercer une activité lucrative délivrées sont maintenues.
-4 Les personnes à protéger qui sont autorisées à exercer une activité lucrative con-
-
-formément aux dispositions de la police des étrangers ou qui participent à des programmes d’occupation ne tombent pas sous le coup de l’interdiction de travailler.182
+4 Les personnes à protéger qui sont autorisées à exercer une activité lucrative conformément aux dispositions de la police des étrangers ou qui participent à des programmes d’occupation ne tombent pas sous le coup de l’interdiction de travailler.182
 
 Section 4
 
@@ -2385,18 +2364,16 @@ compromet ou qui a commis des actes répréhensibles;
 c.
 
 qui a, depuis l’octroi de la protection provisoire, séjourné longtemps ou de
-manière répétée dans l’Etat d’origine ou de provenance;
+manière répétée dans l’État d’origine ou de provenance;
 
 d.
 
-qui possède une autorisation de séjour régulière, délivrée par un Etat tiers
+qui possède une autorisation de séjour régulière, délivrée par un État tiers
 dans lequel elle peut retourner.
 
 2 La protection provisoire n’est pas révoquée si la personne à protéger se rend dans
-
-son Etat d’origine ou de provenance avec l’accord des autorités compétentes.
+son État d’origine ou de provenance avec l’accord des autorités compétentes.
 3 La révocation de la protection provisoire ne s’étend pas au conjoint et aux enfants,
-
 sauf s’il s’avère qu’ils n’ont plus besoin d’être protégés.187
 4 Lorsqu’il est prévu de révoquer la protection provisoire, une audition a lieu en
 
@@ -2466,11 +2443,10 @@ séjournent en Suisse en vertu de la présente loi et sont hébergées dans un c
 Confédération ou un centre d’intégration pour groupes de réfugiés. Elle garantit, en
 collaboration avec le canton abritant le centre, que des soins de santé et un enseignement de base sont fournis. Elle peut confier tout ou partie de cette tâche à des
 tiers. Les art. 81 à 83a s’appliquent par analogie.
-2 Le SEM indemnise, sur la base d’un contrat, les tiers mandatés pour les frais admi-
-
-nistratifs, les dépenses de personnel et les frais restants engagés lors de
+2 Le SEM indemnise, sur la base d’un contrat, les tiers mandatés pour les frais administratifs, les dépenses de personnel et les frais restants engagés lors de
 l’accomplissement des tâches visées à l’al. 1. L’indemnité est fixée forfaitairement.
-A titre exceptionnel, les contributions peuvent être fixées selon la dépense, en particulier pour l’indemnisation de dépenses uniques.
+À titre exceptionnel, les contributions peuvent être fixées selon la dépense, en particulier pour l’indemnisation de dépenses uniques.
+
 189
 
 190
@@ -2481,8 +2457,8 @@ A titre exceptionnel, les contributions peuvent être fixées selon la dépense,
 195
 196
 
-Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Mise en œuvre de l’art.
-121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Mise en œuvre de
+l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le
 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 RS 142.20
 RS 311.0
@@ -2502,16 +2478,14 @@ Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1
 
 Migration
 
-3 Le SEM peut convenir avec le canton abritant un centre qu’il conclue une assu-
-
-rance-maladie obligatoire. Le SEM lui verse une indemnité forfaitaire pour les
+3 Le SEM peut convenir avec le canton abritant un centre qu’il conclue une assurance-maladie obligatoire. Le SEM lui verse une indemnité forfaitaire pour les
 primes d’assurance-maladie, les quotes-parts et les franchises.
 4 Le canton abritant un centre de la Confédération organise l’enseignement de base
-
 pour les requérants d’asile en âge de scolarité obligatoire séjournant dans ce centre.
 Au besoin, l’enseignement est dispensé dans le centre. La Confédération peut verser
-une contribution pour les frais d’enseignement. L’indemnité est fixée forfaitairement. A titre exceptionnel, les contributions peuvent être fixées selon la dépense, en
+une contribution pour les frais d’enseignement. L’indemnité est fixée forfaitairement. À titre exceptionnel, les contributions peuvent être fixées selon la dépense, en
 particulier pour l’indemnisation de dépenses uniques.
+
 Art. 80a197
 
 Compétence dans les cantons
@@ -2541,6 +2515,7 @@ départ a été imparti sont exclues du régime d’aide sociale.200
 procédure d’asile au sens de l’art. 111c, les personnes visées à l’al. 1 et les requérants reçoivent, sur demande, l’aide d’urgence. Cette règle est également applicable
 lorsque l’exécution du renvoi est suspendue.201
 2bis Les cantons peuvent octroyer l’aide sociale pour les personnes visées aux al. 1
+
 et 2 pendant la durée d’un moratoire général relatif aux décisions en matière d’asile
 
 197
@@ -2594,7 +2569,6 @@ sont pas titulaires d’une autorisation de séjour doit être, sous réserve de
 suivantes, adaptée en vertu de celles de la loi fédérale du 18 mars 1994 sur
 l’assurance-maladie (LAMal)207.
 2 Les cantons peuvent limiter les requérants d’asile et les personnes à protéger qui ne
-
 sont pas titulaires d’une autorisation de séjour dans le choix de leur assureur et
 désigner à leur intention un ou plusieurs assureurs offrant une forme particulière
 d’assurance en vertu de l’art. 41, al. 4, LAMal.
@@ -2630,7 +2604,6 @@ RS 832.10
 Migration
 
 4 Ils peuvent désigner un ou plusieurs assureurs qui n’offrent qu’aux requérants
-
 d’asile et qu’aux personnes à protéger qui ne sont pas titulaires d’une autorisation de
 séjour une assurance assortie d’un choix limité des fournisseurs de prestations au
 sens de l’art. 41, al. 4, LAMal.
@@ -2774,13 +2747,13 @@ Migration
 2 La Confédération fait valoir son droit au remboursement en prélevant une taxe
 
 spéciale sur les valeurs patrimoniales (art. 86).
-3 Le droit de la Confédération au remboursement se prescrit par un an à compter du
+3 Le droit de la Confédération au remboursement se prescrit par trois ans à compter
 
-jour où l’autorité compétente en a eu connaissance, mais dans tous les cas par dix
-ans à partir de la naissance de ce droit. Ces créances ne portent pas intérêt.
+du jour où l’autorité compétente en a eu connaissance, mais dans tous les cas par dix
+ans à partir de la naissance de ce droit.220 Ces créances ne portent pas intérêt.
 4 Le droit des cantons au remboursement est régi par le droit cantonal.
 
-Art. 86220
+Art. 86221
 
 Taxe spéciale sur les valeurs patrimoniales
 
@@ -2816,7 +2789,7 @@ dépôt de la demande d’asile ou de la demande de protection provisoire.
 5 Le Conseil fédéral fixe le montant de la taxe spéciale et la durée de l’assujettis-
 
 sement.
-Art. 87221
+Art. 87222
 
 Déclaration des valeurs patrimoniales et procédure en cas de départ
 
@@ -2831,12 +2804,13 @@ d’asile ou de sa demande de protection provisoire. La demande de restitution d
 être déposée avant le départ de Suisse.
 
 220
-221
+
+Nouvelle teneur selon l’annexe ch. 1 de la LF du 15 juin 2018 (Révision du droit de la
+prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+221 Voir la disp. trans. de la mod. du 16 déc. 2016 à la fin du texte.
+222 Voir la disp. trans. de la mod. du 16 déc. 2016 à la fin du texte.
 
 40
-
-Voir la disp. trans. de la mod. du 16 déc. 2016 à la fin du texte.
-Voir la disp. trans. de la mod. du 16 déc. 2016 à la fin du texte.
 
 142.31
 
@@ -2846,7 +2820,7 @@ Chapitre 6
 
 Subventions fédérales
 
-Art. 88222
+Art. 88223
 
 Indemnités forfaitaires
 
@@ -2854,29 +2828,27 @@ Indemnités forfaitaires
 
 Confédération verse des indemnités forfaitaires aux cantons pour les frais
 résultant de l’application de la présente loi. Ces indemnités n’englobent pas les
-contributions fédérales visées aux art. 91 à 93b.223
+contributions fédérales visées aux art. 91 à 93b.224
 
 2 Les indemnités forfaitaires pour les requérants et les personnes à protéger qui ne
-
 sont pas titulaires d’une autorisation de séjour couvrent notamment les coûts de
 l’aide sociale et de l’assurance-maladie obligatoire et comprennent une contribution
 aux frais d’encadrement.
 3 Les indemnités forfaitaires pour les réfugiés, les personnes à protéger titulaires
-
 d’une autorisation de séjour et les réfugiés sous le coup d’une expulsion au sens des
-art. 66a ou 66abis CP224 ou 49a ou 49abis CPM225 entrée en force couvrent notamment les coûts de l’aide sociale et comprennent une contribution aux frais
+art. 66a ou 66abis CP225 ou 49a ou 49abis CPM226 entrée en force couvrent notamment les coûts de l’aide sociale et comprennent une contribution aux frais
 d’encadrement et aux frais administratifs. Elles sont versées pendant cinq ans au
-plus à compter du dépôt de la demande d’asile.226
+plus à compter du dépôt de la demande d’asile.227
 3bis Pour les personnes admises en Suisse dans le cadre de l’asile octroyé à des
 groupes de réfugiés en vertu de l’art. 56, la Confédération peut verser les indemnités
 forfaitaires visées à l’al. 3 pendant plus de cinq ans, notamment si ces personnes sont
-handicapées ou âgées à leur arrivée en Suisse.227
+handicapées ou âgées à leur arrivée en Suisse.228
 4 Les indemnités forfaitaires pour les personnes qui n’ont droit qu’à l’aide d’urgence
 
-visée à l’art. 82 constituent une indemnisation des coûts de l’aide d’urgence.228
-5 …229
+visée à l’art. 82 constituent une indemnisation des coûts de l’aide d’urgence.229
+5 ...230
 
-Art. 89230
+Art. 89231
 
 Fixation des indemnités forfaitaires
 
@@ -2886,16 +2858,16 @@ probables calculés au plus juste.
 2 Il définit la forme que revêtent les indemnités forfaitaires ainsi que la durée et les
 
 conditions de leur octroi. Il peut en particulier:
-222
 223
 224
 225
 226
-
 227
+
 228
 229
 230
+231
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
@@ -2932,12 +2904,11 @@ moduler les indemnités forfaitaires selon les cantons en fonction de leurs
 frais.
 
 3 Le SEM peut faire dépendre le versement d’une partie des indemnités forfaitaires
-
 de la réalisation d’objectifs socio-politiques.
 4 Les indemnités forfaitaires sont adaptées régulièrement au renchérissement et sont
 
 réexaminées au besoin.
-Art. 89a231
+Art. 89a232
 
 Obligation de collaborer des bénéficiaires de subventions
 
@@ -2945,26 +2916,26 @@ Obligation de collaborer des bénéficiaires de subventions
 
 dans le système d’information central sur la migration (SYMIC), les données nécessaires à la surveillance financière ainsi qu’à la détermination et à l’adaptation des
 indemnités financières versées par la Confédération au titre des art. 88 et 91, al. 2bis,
-de la présente loi et des art. 55 et 87 LEI232.
+de la présente loi et des art. 55 et 87 LEI233.
 2 Le SEM peut réduire les indemnités financières du canton qui ne s’acquitte pas de
-
 cette obligation ou les fixer en se fondant sur les données disponibles.
-Art. 89b233
+
+Art. 89b234
 
 Remboursement et renonciation au versement d’indemnités
 forfaitaires
 
 1 La Confédération peut réclamer le remboursement d’indemnités forfaitaires déjà
-
-versées conformément à l’art. 88 de la présente loi, ainsi qu’aux art. 55 et 87 LEI234,
-lorsqu’un canton ne remplit pas ses obligations en matière d’exécution comme le
-prévoit l’art. 46 de la présente loi ou ne les remplit que partiellement et que rien ne
-justifie de tels manquements.
+versées conformément à l’art. 88 de la présente loi, ainsi qu’aux art. 55235 et 87
+LEI236, lorsqu’un canton ne remplit pas ses obligations en matière d’exécution
+comme le prévoit l’art. 46 de la présente loi ou ne les remplit que partiellement et
+que rien ne justifie de tels manquements.
 2 Si le fait de ne pas remplir ses obligations en matière d’exécution comme le prévoit
-
 l’art. 46 ou de ne les remplir que partiellement entraîne une prolongation de la durée
 du séjour de l’intéressé en Suisse, la Confédération peut renoncer à verser au canton
-les indemnités forfaitaires visées à l’art. 88 de la présente loi et aux art. 55 et 87 LEI.
+les indemnités forfaitaires visées à l’art. 88 de la présente loi et aux art. 55237 et 87
+LEI.
+
 Art. 90
 
 Financement des logements collectifs
@@ -2972,25 +2943,32 @@ Financement des logements collectifs
 1 La Confédération peut financer tout ou partie de la construction, de la transforma-
 
 tion ou de l’aménagement des logements collectifs dans lesquels les autorités hébergent des personnes qui séjournent en Suisse sur la base de la présente loi.
-2 Le Conseil fédéral fixe la procédure pour ce faire, arrête en détail les conditions en
+232
+233
+234
+235
+236
+237
 
-matière de propriété et veille à ce que l’utilisation des bâtiments soit conforme au
-but prévu.
-231
+42
 
 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
-232 RS 142.20
-233 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er oct. 2016
+RS 142.20
+Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er oct. 2016
 (RO 2016 3101; FF 2014 7771).
-234 RS 142.20
-
-42
+Actuellement «art. 58».
+RS 142.20
+Actuellement «art. 58».
 
 142.31
 
 Asile. L
 
+2 Le Conseil fédéral fixe la procédure pour ce faire, arrête en détail les conditions en
+
+matière de propriété et veille à ce que l’utilisation des bâtiments soit conforme au
+but prévu.
 3 Il détermine dans quelle mesure le financement direct de logements par la Confé-
 
 dération peut être déduit des forfaits.
@@ -2998,41 +2976,38 @@ Art. 91
 
 Autres contributions
 
-1 et 2 …235
+1 et 2 ...238
 2bis La Confédération verse aux cantons une contribution forfaitaire pour les frais
 administratifs occasionnés par les requérants d’asile et les personnes à protéger qui
-ne sont pas titulaires d’une autorisation de séjour.236
+ne sont pas titulaires d’une autorisation de séjour.239
 2ter La Confédération peut octroyer aux cantons dans lesquels se trouve un centre de
 
-la Confédération une contribution forfaitaire pour les frais de sécurité.237
+la Confédération une contribution forfaitaire pour les frais de sécurité.240
 3 Elle peut verser des subventions à des institutions qui prennent en charge des per-
 
 sonnes traumatisées séjournant en Suisse sur la base de la présente loi.
-4 …238
+4 ...241
 4bis La Confédération peut octroyer des contributions destinées à la réalisation de
 programmes d’occupation en faveur de personnes séjournant dans un centre de la
-Confédération. A cet effet, elle conclut des conventions de prestations avec les
+Confédération. À cet effet, elle conclut des conventions de prestations avec les
 cantons et les communes dans lesquels se trouvent ces centres ou avec des tiers
-mandatés.239
-5 …240
-6 Elle rembourse aux cantons les frais de personnel qu’ils encourent lors de la prépa-
-
-ration des décisions visée à l’art. 31.
+mandatés.242
+5 ...243
+6 Elle rembourse aux cantons les frais de personnel qu’ils encourent lors de la préparation des décisions visée à l’art. 31.
 7 Elle peut, dans le cadre de la collaboration internationale visée à l’art. 113, verser
 
 des subventions à des organismes qui développent des projets de portée internationale ou à des organisations internationales.
 8 Le Conseil fédéral fixe les conditions et règle la procédure de versement et de
 
 décompte des subventions.
-
-235
-236
-237
-
 238
 239
-
 240
+
+241
+242
+
+243
 
 Abrogés par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
@@ -3067,22 +3042,22 @@ giés et de personnes à protéger.
 2 Si ces personnes sont indigentes, elle prend à sa charge les frais de départ des
 
 requérants, des personnes dont la demande d’asile a été rejetée ou a fait l’objet d’une
-décision de non-entrée en matière ou qui l’ont retirée ainsi que des personnes renvoyées après la levée de la protection provisoire.241
+décision de non-entrée en matière ou qui l’ont retirée ainsi que des personnes renvoyées après la levée de la protection provisoire.244
 3 Elle peut verser aux cantons des subventions pour les frais qui sont en rapport
 
 direct avec l’organisation du départ.
-3bis Dans le cadre de l’application des accords d’association à Dublin242, la Confédé-
+3bis Dans le cadre de l’application des accords d’association à Dublin245, la Confédé-
 
 ration peut verser aux cantons des subventions pour les frais qui sont en rapport
-direct avec le transfert de personnes en Suisse.243
+direct avec le transfert de personnes en Suisse.246
 4 Le Conseil fédéral fixe les conditions et règle la procédure de versement et de
 
 décompte des subventions. Si possible, il fixe des forfaits.
-Art. 93244
+Art. 93247
 
 Aide au retour et prévention de la migration irrégulière
 
-1 La Confédération fournit une aide au retour. A cette fin, elle peut prévoir les me-
+1 La Confédération fournit une aide au retour. À cette fin, elle peut prévoir les me-
 
 sures suivantes:
 a.
@@ -3096,14 +3071,14 @@ l’aptitude des intéressés au retour;
 
 c.
 
-le financement partiel ou intégral de programmes réalisés dans l’Etat
-d’origine ou de provenance des intéressés ou dans un Etat tiers et visant à faciliter et à mener à bien leur retour, leur rapatriement et leur réintégration
+le financement partiel ou intégral de programmes réalisés dans l’État
+d’origine ou de provenance des intéressés ou dans un État tiers et visant à faciliter et à mener à bien leur retour, leur rapatriement et leur réintégration
 (programmes à l’étranger);
 
 d.
 
 l’octroi, selon le cas, d’une aide financière destinée à faciliter l’intégration
-des intéressés ou à leur procurer, durant une période limitée des soins médicaux dans leur Etat d’origine ou de provenance ou dans un Etat tiers.
+des intéressés ou à leur procurer, durant une période limitée des soins médicaux dans leur État d’origine ou de provenance ou dans un État tiers.
 
 2 Les
 
@@ -3115,15 +3090,15 @@ en Suisse.
 3 Dans le cadre de l’aide au retour, la Confédération peut collaborer avec des orga-
 
 nisations internationales et instituer un bureau de coordination.
-241
+244
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-242 Ces accords sont mentionnés dans l’annexe 1.
-243 Introduit par l’annexe ch. 1 de la LF du 20 juin 2014 (Violation du devoir de diligence et
+245 Ces accords sont mentionnés dans l’annexe 1.
+246 Introduit par l’annexe ch. 1 de la LF du 20 juin 2014 (Violation du devoir de diligence et
 de l’obligation de communiquer par les entreprises de transport aérien; systèmes
-d’information), en vigueur du 1er oct. 2015 (RO 2015 3023; FF 2013 2195).
-244 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+d’information), en vigueur du 1er oct. 2015 (RO 2015 3023; FF 2013 2277).
+247 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
 44
@@ -3135,7 +3110,7 @@ Asile. L
 4 Le Conseil fédéral fixe les conditions et règle la procédure de versement et de
 
 décompte des contributions.
-Art. 93a245
+Art. 93a248
 
 Conseil en vue du retour
 
@@ -3145,7 +3120,7 @@ du retour. Celui-ci a lieu dans les centres de la Confédération et dans les ca
 2 Le SEM veille à ce que des entretiens en vue du retour soient régulièrement orga-
 
 nisés dans les centres de la Confédération. Il peut confier ces tâches aux servicesconseils cantonaux en vue du retour ou à des tiers.
-Art. 93b246
+Art. 93b249
 
 Contributions pour le conseil en vue du retour
 
@@ -3153,14 +3128,14 @@ Contributions pour le conseil en vue du retour
 
 taire du conseil en vue du retour dans les centres de la Confédération pour
 l’indemniser des frais administratifs et des dépenses de personnel liés à l’information et au conseil fournis aux requérants et aux personnes frappées d’une décision de
-renvoi. L’indemnité est fixée forfaitairement. A titre exceptionnel, les contributions
+renvoi. L’indemnité est fixée forfaitairement. À titre exceptionnel, les contributions
 peuvent être fixées selon la dépense, en particulier pour l’indemnisation de coûts
 uniques.
 2 Le versement des contributions pour le conseil en vue du retour fourni dans les
 
 cantons est régi par l’art. 93, al. 4.
-Art. 94247
-Art. 95248
+Art. 94250
+Art. 95251
 
 Surveillance
 
@@ -3170,22 +3145,21 @@ législation sur les subventions, qu’elles permettent d’atteindre le but dan
 elles ont été allouées et que les décomptes sont établis correctement. Elle peut également confier cette tâche à des tiers et faire appel aux contrôles cantonaux des
 finances.
 2 Les bénéficiaires de contributions fédérales sont tenus d’assurer la transparence de
-
 leur organisation et de fournir toutes les données, y compris les chiffres-clé relatifs à
 leurs dépenses et à leurs recettes dans le domaine de l’asile.
 3 Le Contrôle fédéral des finances, le SEM et les contrôles cantonaux des finances
 
 exercent leur surveillance sur la gestion financière conformément aux dispositions
 
-245
+248
 
 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
 (RO 2016 3101, 2018 2855; FF 2014 7771).
-246 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
+249 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
 (RO 2016 3101, 2018 2855; FF 2014 7771).
-247 Abrogé par le ch. I de la LF du 25 sept. 2015, avec effet au 1er mars 2019
+250 Abrogé par le ch. I de la LF du 25 sept. 2015, avec effet au 1er mars 2019
 (RO 2016 3101, 2018 2855; FF 2014 7771).
-248 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+251 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
 45
@@ -3196,7 +3170,7 @@ Migration
 
 applicables. Ils déterminent la marche à suivre, coordonnent leurs activités et échangent les informations qu’ils détiennent.
 
-Chapitre 6a249
+Chapitre 6a252
 Approbation des plans concernant les constructions et installations
 de la Confédération
 Section 1
@@ -3219,14 +3193,12 @@ elles sont modifiées ou affectées à cette nouvelle utilisation.
 
 2 L’approbation des plans couvre toutes les autorisations requises par le droit fédéral.
 3 Aucune autorisation ni aucun plan relevant du droit cantonal ne sont requis. Le
-
 droit cantonal est pris en compte dans le cadre de la procédure d’approbation des
 plans et de la pesée des intérêts.
-4 En règle générale, l’approbation des plans des projets ayant des effets considé-
-
-rables sur l’aménagement du territoire et sur l’environnement présuppose qu’un plan
-sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire250 ait été
+4 En règle générale, l’approbation des plans des projets ayant des effets considérables sur l’aménagement du territoire et sur l’environnement présuppose qu’un plan
+sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire253 ait été
 établi.
+
 Art. 95b
 
 Droit d’expropriation et droit applicable
@@ -3238,14 +3210,14 @@ de constituer à cet effet des droits réels sur des biens-fonds appartient au D
 dernier peut, au besoin, procéder à l’expropriation.
 2 La procédure d’approbation des plans est régie par la présente loi et, subsidiaire-
 
-ment, par la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)251.
+ment, par la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)254.
 
-249
+252
 
 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er janv. 2018
 (RO 2016 3101, 2017 6171; FF 2014 7771).
-250 RS 700
-251 RS 711
+253 RS 700
+254 RS 711
 
 46
 
@@ -3285,11 +3257,9 @@ Consultation, publication et mise à l’enquête
 communes concernés afin qu’ils prennent position. La procédure de consultation
 complète dure trois mois. Si la situation le justifie, ce délai peut exceptionnellement
 être prolongé.
-2 La demande doit être publiée dans les organes officiels des cantons et des com-
-
-munes concernés ainsi que dans la Feuille fédérale et mise à l’enquête pendant
+2 La demande doit être publiée dans les organes officiels des cantons et des communes concernés ainsi que dans la Feuille fédérale et mise à l’enquête pendant
 30 jours.
-3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à 44 LEx252.
+3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à 44 LEx255.
 
 Art. 95f
 
@@ -3297,22 +3267,22 @@ Avis personnel
 
 Le requérant adresse aux intéressés, au plus tard lors de la mise à l’enquête de la
 demande, un avis personnel les informant des droits à exproprier, conformément à
-l’art. 31 LEx253.
+l’art. 31 LEx256.
 Art. 95g
 
 Opposition
 
-1 Quiconque a qualité de partie en vertu de la PA254 ou de la LEx255 peut faire oppo-
+1 Quiconque a qualité de partie en vertu de la PA257 ou de la LEx258 peut faire oppo-
 
 sition pendant le délai de mise à l’enquête. Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
 2 Toutes les objections en matière d’expropriation et les demandes d’indemnité ou
 
 de réparation en nature doivent être déposées dans le délai de mise à l’enquête. Les
 
-252
-253
-254
 255
+256
+257
+258
 
 RS 711
 RS 711
@@ -3335,7 +3305,7 @@ Elimination des divergences au sein de l’administration fédérale
 
 La procédure d’élimination des divergences au sein de l’administration fédérale est
 régie par l’art. 62b de la loi du 21 mars 1997 sur l’organisation du gouvernement et
-de l’administration256.
+de l’administration259.
 Art. 95i
 
 Durée de validité
@@ -3383,9 +3353,9 @@ plans soumet le projet aux intéressés, qui peuvent faire opposition dans un d�
 30 jours, sauf s’ils ont donné auparavant leur accord écrit. Elle peut solliciter l’avis
 des cantons et des communes. Elle leur accorde un délai raisonnable pour se prononcer.
 4 Au surplus, la procédure ordinaire est applicable. En cas de doute, cette dernière
-
 est appliquée.
-256
+
+259
 
 48
 
@@ -3403,11 +3373,10 @@ Art. 95k
 1 Après clôture de la procédure d’approbation des plans, une procédure d’estimation
 
 est ouverte, au besoin, devant la commission d’estimation, conformément à la
-LEx257. Seules les prétentions qui ont été produites sont prises en considération.
+LEx260. Seules les prétentions qui ont été produites sont prises en considération.
 2 L’autorité chargée de l’approbation des plans transmet au président de la commission d’estimation les plans approuvés, le plan d’expropriation, le tableau des droits
 expropriés ainsi que les prétentions qui ont été produites.
 3 Le président de la commission d’estimation peut autoriser l’envoi en possession
-
 anticipé lorsque la décision d’approbation des plans est exécutoire. L’expropriant est
 présumé subir un préjudice sérieux s’il ne bénéficie pas de l’entrée en possession
 anticipée. Au surplus, l’art. 76 LEx est applicable.
@@ -3426,9 +3395,9 @@ Chapitre 7
 Section 1
 
 Traitement de données personnelles
-Principes258
+Principes261
 
-Art. 96259
+Art. 96262
 
 Traitement de données personnelles
 
@@ -3438,19 +3407,19 @@ autorités de recours et les organisations privées chargées de tâches en vert
 présente loi peuvent traiter ou faire traiter des données personnelles relatives à un
 requérant ou à une personne à protéger et à leurs proches, y compris des données
 sensibles ou des profils de la personnalité, tels qu’ils sont définis à l’art. 3, let. c et d,
-de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)260.
+de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)263.
 
-257
-258
+260
+261
 
 RS 711
 Introduit par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-259 Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise
+262 Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise
 en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
 en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-260 RS 235.1
+263 RS 235.1
 
 49
 
@@ -3458,36 +3427,37 @@ en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593
 
 Migration
 
-2 Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées par les autorités visées à l’al. 1 conformément aux art. 11 et 12 de la loi du
-17 juin 2005 sur le travail au noir261.262
+2 Les données nécessaires à la lutte contre le travail au noir peuvent être communi-
 
+quées par les autorités visées à l’al. 1 conformément aux art. 11 et 12 de la loi du
+17 juin 2005 sur le travail au noir264.265
 Art. 97
 
-Communication de données personnelles à l’Etat d’origine ou de
+Communication de données personnelles à l’État d’origine ou de
 provenance
 
-1 Il est interdit de communiquer à l’Etat d’origine ou de provenance des données
+1 Il est interdit de communiquer à l’État d’origine ou de provenance des données
 
 personnelles relatives à un requérant, un réfugié reconnu ou une personne à protéger
 lorsque cette communication mettrait en danger l’intéressé ou ses proches. De
 même, il est interdit de divulguer des informations se rapportant à une demande
-d’asile.263
+d’asile.266
 2 L’autorité chargée d’organiser le départ de la personne concernée peut prendre
 
-contact avec son Etat d’origine ou de provenance afin de se procurer les documents
+contact avec son État d’origine ou de provenance afin de se procurer les documents
 de voyage nécessaires à l’exécution du renvoi si la qualité de réfugié n’a pas été
-reconnue en première instance.264
-3 En vue de l’exécution du renvoi dans l’Etat d’origine ou de provenance, l’autorité
+reconnue en première instance.267
+3 En vue de l’exécution du renvoi dans l’État d’origine ou de provenance, l’autorité
 
 chargée d’organiser le départ peut communiquer aux autorités étrangères les données
 suivantes:
 
-261
-262
+264
+265
 
 a.
 
-données personnelles (nom, prénom, noms d’emprunt, date et lieu de naissance, sexe, nationalité, dernière adresse connue dans l’Etat d’origine ou de
+données personnelles (nom, prénom, noms d’emprunt, date et lieu de naissance, sexe, nationalité, dernière adresse connue dans l’État d’origine ou de
 provenance) de la personne concernée et, pour autant qu’elles soient nécessaires à son identification, les données personnelles de ses proches;
 
 b.
@@ -3511,20 +3481,20 @@ son intérêt;
 f.
 
 toute autre donnée nécessaire pour garantir l’entrée de la personne concernée
-dans l’Etat de destination et pour assurer la sécurité des agents d’escorte;
+dans l’État de destination et pour assurer la sécurité des agents d’escorte;
 
 g.
 
 indications sur des procédures pénales pour autant que, dans le cas d’espèce,
 la procédure de réadmission et le maintien de la sécurité et de l’ordre publics
-dans l’Etat d’origine l’exigent et qu’il n’en découle aucun danger pour la
+dans l’État d’origine l’exigent et qu’il n’en découle aucun danger pour la
 
 RS 822.41
 Introduit par l’annexe ch. 2 de la LF du 17 juin 2005 sur le travail au noir, en vigueur
 depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
-263 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+266 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2007 (RO 2006 4745; FF 2002 6359).
-264 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+267 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2007 (RO 2006 4745; FF 2002 6359).
 
 50
@@ -3534,23 +3504,22 @@ depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
 Asile. L
 
 personne concernée; l’art. 2 de la loi du 20 mars 1981 sur l’entraide pénale
-internationale265 est applicable par analogie.266
+internationale268 est applicable par analogie.269
 Art. 98
 
-Communication de données personnelles à des Etats tiers et à des
+Communication de données personnelles à des États tiers et à des
 organisations internationales
 
 1 En vue de l’exécution de la présente loi, le SEM et les autorités de recours sont
-
 autorisés à communiquer des données personnelles aux autorités étrangères et aux
-organisations internationales chargées de tâches dans ce cadre, pour autant que l’Etat
+organisations internationales chargées de tâches dans ce cadre, pour autant que l’État
 ou l’organisation internationale en question garantisse une protection équivalente
 des données transmises.
 2 Les données personnelles suivantes peuvent être communiquées:
 
 a.
 
-données personnelles (nom, prénom, noms d’emprunt, date et lieu de naissance, sexe, nationalité, dernière adresse connue dans l’Etat d’origine ou de
+données personnelles (nom, prénom, noms d’emprunt, date et lieu de naissance, sexe, nationalité, dernière adresse connue dans l’État d’origine ou de
 provenance) de la personne concernée et, pour autant qu’elles soient nécessaires à son identification, les données personnelles de ses proches;
 
 b.
@@ -3574,7 +3543,7 @@ son intérêt;
 f.
 
 toute autre donnée nécessaire pour garantir l’entrée de la personne dans
-l’Etat de destination et pour assurer la sécurité des agents d’escorte;
+l’État de destination et pour assurer la sécurité des agents d’escorte;
 
 g.
 
@@ -3588,23 +3557,23 @@ indications relatives aux autorisations de résidence et aux visas accordés;
 i.
 
 indications relatives à une demande d’asile (lieu et date du dépôt, état de la
-procédure, indications sommaires sur la teneur d’une éventuelle décision).267
+procédure, indications sommaires sur la teneur d’une éventuelle décision).270
 
-Art. 98a268
+Art. 98a271
 
 Coopération avec les autorités de poursuite
 
 Le SEM ou le Tribunal administratif fédéral transmet aux autorités de poursuite
 pénale compétentes les informations et les moyens de preuve concernant le requérant fortement soupçonné d’avoir enfreint le droit international public, notamment
-265
-266
+268
+269
 
 RS 351.1
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-267 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+270 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 5599 2007 5573, 2007 5573; FF 2006 7351).
-268 Introduit par le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant l’adaptation
+271 Introduit par le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant l’adaptation
 d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
@@ -3616,7 +3585,7 @@ Migration
 
 en commettant un crime contre la paix, un crime de guerre ou un crime contre
 l’humanité, en participant à un génocide ou en pratiquant la torture.
-Art. 98b269
+Art. 98b272
 
 Données biométriques
 
@@ -3626,7 +3595,7 @@ d’asile ou d’une personne à protéger afin d’établir son identité.
 1bis Le SEM peut déléguer à des tiers le traitement de données biométriques. Il
 
 s’assure que les tiers mandatés respectent les dispositions applicables en matière de
-protection des données et de sécurité informatique.270
+protection des données et de sécurité informatique.273
 2 Le Conseil fédéral fixe les données biométriques qui peuvent être relevées et en
 
 réglemente l’accès.
@@ -3637,32 +3606,30 @@ Empreintes digitales et photographies
 1 Il sera pris les empreintes digitales de tous les doigts et des photographies de
 
 chaque requérant d’asile ou personne à protéger. Le Conseil fédéral peut prévoir des
-exceptions pour les mineurs de moins de 14 ans.271
+exceptions pour les mineurs de moins de 14 ans.274
 2 Les empreintes digitales et les photographies sont enregistrées dans une banque de
-
 données gérée par l’Office fédéral de la police et le SEM, sans mention des données
-personnelles de l’intéressé.272
-3 Les empreintes digitales relevées sont comparées avec celles qui ont été enregis-
-
-trées par l’Office fédéral de la police.273
+personnelles de l’intéressé.275
+3 Les empreintes digitales relevées sont comparées avec celles qui ont été enregistrées par l’Office fédéral de la police.276
 4 Si l’Office fédéral de la police constate que de nouvelles empreintes digitales
+
 concordent avec des empreintes précédemment enregistrées, il en informe le SEM et
 les autorités de police cantonale concernées, ainsi que le Corps des gardes-frontière
 en mentionnant les données personnelles de l’intéressé (nom, prénom, noms
 d’emprunt, date de naissance, sexe, numéro de référence, numéro personnel, nationalité, numéro de contrôle du processus et canton auquel il a été attribué). S’il s’agit
 de données saisies par la police, il indique en outre, sous forme codée, la date, le lieu
-et le motif de l’examen dactyloscopique.274
+et le motif de l’examen dactyloscopique.277
 5 Le SEM utilise ces données afin de:
 
 a.
-269
-270
-
-271
-
 272
 273
+
 274
+
+275
+276
+277
 
 52
 
@@ -3706,7 +3673,7 @@ faciliter l’assistance administrative entre le SEM et les autorités de police
 6 Il est interdit de communiquer à l’étranger les données personnelles transmises en
 
 vertu de l’al. 4 sans l’accord du maître du fichier. L’art. 6, al. 1, de la loi fédérale du
-19 juin 1992 sur la protection des données275 s’applique par analogie.
+19 juin 1992 sur la protection des données278 s’applique par analogie.
 7 Les données sont détruites:
 
 a.
@@ -3717,11 +3684,11 @@ b.
 
 dix ans au plus tard après le rejet passé en force, après le retrait ou le classement d’une demande d’asile ou après une décision de non-entrée en matière;
 
-c.276 pour les personnes à protéger, dix ans au plus tard après la levée de la protection provisoire.
+c.279 pour les personnes à protéger, dix ans au plus tard après la levée de la protection provisoire.
 
-Section 1a277
+Section 1a280
 Système d’information des centres de la Confédération et des logements
-dans les aéroports278
+dans les aéroports281
 Art. 99a
 
 Principes
@@ -3734,7 +3701,7 @@ de procédure et aux logements dans les aéroports (MIDES).
 a.
 
 à traiter des données personnelles relatives aux requérants d’asile et aux personnes à protéger, y compris des données sensibles et des profils de la personnalité, tels qu’ils sont définis à l’art. 3, let. c et d, de la loi fédérale du
-19 juin 1992 sur la protection des données279;
+19 juin 1992 sur la protection des données282;
 
 b.
 
@@ -3743,18 +3710,18 @@ logement.
 
 3 Il contient les données personnelles suivantes:
 
-275
-276
+278
+279
 
 RS 235.1
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-277 Introduite par l’annexe à la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
+280 Introduite par l’annexe de la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
 conseillers en matière de documents, système d’information MIDES), en vigueur depuis
 le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
-278 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+281 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
-279 RS 235.1
+282 RS 235.1
 
 53
 
@@ -3767,7 +3734,7 @@ les données relatives à l’identité de la personne enregistrée, à savoir l
 le prénom, le sexe, la date et le lieu de naissance, la nationalité, l’ethnie, la
 religion, l’état civil, l’adresse, le nom des parents;
 
-b.280 les procès-verbaux des auditions sommaires effectuées dans les centres de la
+b.283 les procès-verbaux des auditions sommaires effectuées dans les centres de la
 Confédération et dans les aéroports conformément aux art. 22, al. 1, et 26,
 al. 3;
 c.
@@ -3782,15 +3749,14 @@ e.
 
 l’état d’avancement du dossier;
 
-f.281 la mention «cas médical» en vue de la répartition des requérants d’asile entre
+f.284 la mention «cas médical» en vue de la répartition des requérants d’asile entre
 les cantons.
 4 Les données personnelles énumérées à l’al. 3, let. a, c et e et f, sont reprises dans le
-
-SYMIC.282
+SYMIC.285
 5 Les requérants d’asile et les personnes à protéger sont notamment informés de la
-
 finalité du traitement pour lequel les données sont collectées et des catégories de
 destinataires des données.
+
 Art. 99b
 
 Traitement des données dans le MIDES
@@ -3809,7 +3775,7 @@ c.
 
 les tiers mandatés au sens de l’art. 99c;
 
-d.283 les collaborateurs des centres cantonaux ou communaux visés à l’art. 24d
+d.286 les collaborateurs des centres cantonaux ou communaux visés à l’art. 24d
 chargés de l’hébergement et de l’encadrement des requérants d’asile.
 Art. 99c
 
@@ -3823,16 +3789,16 @@ MIDES les données personnelles au sens de l’art. 99a, al. 3, let. a, c et d.
 2 Il veille à ce que les tiers mandatés respectent les prescriptions applicables en
 
 matière de protection des données et de sécurité informatique.
-280
+283
 
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
-281 Introduite par l’annexe ch. 1 de la LF du 14 déc. 2018 (Normes procédurales et systèmes
+284 Introduite par l’annexe ch. 1 de la LF du 14 déc. 2018 (Normes procédurales et systèmes
 d’information), en vigueur depuis le 1er juin 2019 (RO 2019 1413; FF 2018 1673).
-282 Nouvelle teneur selon l’annexe ch. 1 de la LF du 14 déc. 2018 (Normes procédurales et
+285 Nouvelle teneur selon l’annexe ch. 1 de la LF du 14 déc. 2018 (Normes procédurales et
 systèmes d’information), en vigueur depuis le 1er juin 2019 (RO 2019 1413;
 FF 2018 1673).
-283 Introduite par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
+286 Introduite par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
 (RO 2016 3101, 2018 2855; FF 2014 7771).
 
 54
@@ -3877,11 +3843,11 @@ l’archivage et la destruction des données à l’échéance de la durée de c
 
 Section 1b
 
-Autres systèmes d’information284
+Autres systèmes d’information287
 
-Art. 100285
+Art. 100288
 
-Système d’information des autorités de recours286
+Système d’information des autorités de recours289
 
 1 Les autorités de recours gèrent un système d’information permettant d’enregistrer
 
@@ -3892,18 +3858,19 @@ pour autant que l’accomplissement des tâches prévues par la loi en dépende.
 2bis Les données incorrectes doivent être corrigées d’office. La personne qui est à
 
 l’origine de ces erreurs parce qu’elle a manqué à son obligation de collaborer peut se
-voir imputer les frais découlant de la correction.287
+voir imputer les frais découlant de la correction.290
 
-284
+287
 
-Introduit par l’annexe à la LF du 18 juin 2010 (Contrôle automatisé aux frontières, conseillers en matière de documents, système d’information MIDES), en vigueur depuis le
-1er janv. 2011 (RO 2010 5755; FF 2009 8043).
-285 Nouvelle teneur selon l’art. 18 ch. 2 de la LF du 20 juin 2003 sur le système
+Introduit par l’annexe de la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
+conseillers en matière de documents, système d’information MIDES), en vigueur depuis
+le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
+288 Nouvelle teneur selon l’art. 18 ch. 2 de la LF du 20 juin 2003 sur le système
 d’information commun au domaine des étrangers et de l’asile, en vigueur depuis le
 29 mai 2006 (RO 2006 1931; FF 2002 4367).
-286 Nouvelle teneur selon l’annexe à la LF du 18 juin 2010 (Contrôle automatisé aux frontières, conseillers en matière de documents, système d’information MIDES), en vigueur
+289 Nouvelle teneur selon l’annexe de la LF du 18 juin 2010 (Contrôle automatisé aux frontières, conseillers en matière de documents, système d’information MIDES), en vigueur
 depuis le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
-287 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+290 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
 55
@@ -3912,7 +3879,7 @@ depuis le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
 
 Migration
 
-Art. 101288
+Art. 101291
 Art. 102
 
 Système d’information et de documentation
@@ -3921,18 +3888,16 @@ Système d’information et de documentation
 
 tème d’information et de documentation automatisé. Ce système contient des informations et des documents provenant de différentes banques de données et concernant les tâches du SEM et du Tribunal administratif fédéral. Si nécessaire, les
 données personnelles figurant dans les textes peuvent également être saisies, notamment les renseignements sur l’identité d’une personne, les données sensibles et
-les profils de la personnalité.289
+les profils de la personnalité.292
 2 Seuls les collaborateurs du SEM et du Tribunal administratif fédéral ont accès aux
 
-banques de données qui contiennent des données sensibles et des profils de la personnalité.290
-3 L’accès, par une procédure d’appel, aux banques de données qui contiennent sur-
-
-tout des informations techniques provenant de sources publiques peut être accordé,
+banques de données qui contiennent des données sensibles et des profils de la personnalité.293
+3 L’accès, par une procédure d’appel, aux banques de données qui contiennent surtout des informations techniques provenant de sources publiques peut être accordé,
 sur demande, à des utilisateurs externes.
 4 Le Conseil fédéral règle les modalités, notamment l’accès au système et la protec-
 
 tion des données personnelles qui y sont enregistrées.
-Art. 102a291
+Art. 102a294
 
 Statistiques sur les bénéficiaires de l’aide sociale
 
@@ -3941,15 +3906,15 @@ la statistique lui transmet régulièrement des données anonymes et agrégées 
 aux personnes soumises à la législation sur l’asile qui touchent des prestations d’aide
 sociale.
 
-288
+291
 
 Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
 5357; FF 2010 4035, 2011 6735).
-289 Nouvelle teneur selon l’annexe ch. 4 de la LF du 17 juin 2005 sur le TAF, en vigueur
+292 Nouvelle teneur selon l’annexe ch. 4 de la LF du 17 juin 2005 sur le TAF, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-290 Nouvelle teneur selon l’annexe ch. 4 de la LF du 17 juin 2005 sur le TAF, en vigueur
+293 Nouvelle teneur selon l’annexe ch. 4 de la LF du 17 juin 2005 sur le TAF, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-291 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+294 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
 56
@@ -3958,13 +3923,13 @@ depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 Asile. L
 
-Section 2292
+Section 2295
 Traitement de données dans le cadre des accords d’association à Dublin
 Art. 102abis
 
 Eurodac
 
-1 Dans le cadre de l’application des accords d’association à Dublin293, le SEM est
+1 Dans le cadre de l’application des accords d’association à Dublin296, le SEM est
 
 responsable de l’échange de données avec l’unité centrale du système Eurodac.
 2 Le SEM transmet dans les 72 heures suivant le dépôt de la demande les données
@@ -3996,36 +3961,36 @@ la date à laquelle les données ont été transmises à l’unité centrale;
 
 g.
 
-le code d’identification de l’opérateur.294
+le code d’identification de l’opérateur.297
 
 2bis Si la saisie des empreintes digitales est impossible en raison de l’état des doigts
 de l’intéressé, celles-ci doivent être livrées à l’unité centrale dans les 48 heures après
 qu’une saisie de qualité soit à nouveau possible. Si la saisie est impossible en raison
 de l’état de santé de la personne ou de mesures relevant de la santé publique, les
 empreintes digitales doivent être transmises à l’unité centrale dans les 48 heures
-après que le motif de l’empêchement a disparu.295
+après que le motif de l’empêchement a disparu.298
 2ter Si des problèmes techniques graves empêchent la transmission des données, un
 
 délai supplémentaire de 48 heures est accordé afin de mettre en œuvre les mesures
-prévues pour garantir le fonctionnement du système.296
-292
-
-293
-
-294
-
+prévues pour garantir le fonctionnement du système.299
 295
 
 296
 
+297
+
+298
+
+299
+
 Introduite par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-Ac. du 26 oct. 2004 entre la Suisse et la CE européenne relatif aux critères et aux mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile
-introduite dans un Etat membre ou en Suisse (RS 0.142.392.68); Prot. du 28 fév. 2008 à
+Ac. du 26 oct. 2004 entre la Suisse et la CE européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile
+introduite dans un État membre ou en Suisse (RS 0.142.392.68); Prot. du 28 fév. 2008 à
 l’Ac. d’association à Dublin portant sur la participation du Danemark à cet Ac.
 (RS 0.142.393.141); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la
-mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une
+mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une
 demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32).
 Nouvelle teneur selon l’annexe ch. 2 de l’AF du 26 sept. 2014 (Reprise du R [EU]
 no 603/2013 relatif à la création d’Eurodac et modifiant le R [UE] no 1077/2011 portant
@@ -4049,7 +4014,7 @@ Migration
 a.
 
 en cas de prise en charge d’une personne en vertu du règlement (UE)
-no 604/2013297: la date à laquelle elle est arrivée en Suisse;
+no 604/2013300: la date à laquelle elle est arrivée en Suisse;
 
 b.
 
@@ -4060,47 +4025,46 @@ c.
 
 lorsqu’il est prouvé qu’un requérant, dont la demande doit être traitée par la
 Suisse en vertu du règlement (UE) no 604/2013, a quitté plus de trois mois le
-territoire des Etats liés par un des accords d’association à Dublin: la date de
+territoire des États liés par un des accords d’association à Dublin: la date de
 son départ;
 
 d.
 
-après l’exécution du renvoi: la date du renvoi ou la date à laquelle le requérant a quitté le territoire des Etats liés par un des accords d’association à Dublin;
+après l’exécution du renvoi: la date du renvoi ou la date à laquelle le requérant a quitté le territoire des États liés par un des accords d’association à Dublin;
 
 e.
 
-si la Suisse devient volontairement, en faisant usage de la clause de souveraineté du règlement (UE) no 604/2013, l’Etat Dublin responsable pour traiter la demande: la date à laquelle cette décision a été prise.298
+si la Suisse devient volontairement, en faisant usage de la clause de souveraineté du règlement (UE) no 604/2013, l’État Dublin responsable pour traiter la demande: la date à laquelle cette décision a été prise.301
 
 3 Les données transmises sont enregistrées dans la banque de données Eurodac puis
 
 comparées automatiquement avec les données déjà enregistrées dans celle-ci. Le
-résultat de la comparaison est communiqué au SEM.299
+résultat de la comparaison est communiqué au SEM.302
 4 L’unité centrale détruit automatiquement les données dix ans après le relevé des
 
-empreintes digitales. Si une personne dont la Suisse a transmis les données à Eurodac obtient la nationalité d’un Etat lié par un des accords d’association à Dublin
+empreintes digitales. Si une personne dont la Suisse a transmis les données à Eurodac obtient la nationalité d’un État lié par un des accords d’association à Dublin
 avant l’échéance de ce délai, le SEM sollicite de l’unité centrale la destruction
 anticipée des données de la personne concernée dès qu’il a connaissance de ce fait.
-Art. 102ater 300 Vérification des empreintes digitales Eurodac
+Art. 102ater 303 Vérification des empreintes digitales Eurodac
 1 Un expert effectue un contrôle des empreintes digitales en cas de réponse positive
-
 suite à une consultation d’Eurodac.
 2 Le SEM définit les qualifications de l’expert en empreintes digitales.
 
-297
+300
 
 Règlement (UE) no 604/2013 du Parlement européen et du Conseil du 26 juin 2013
-établissant les critères et mécanismes de détermination de l’Etat membre responsable de
-l’examen d’une demande de protection internationale introduite dans l’un des Etats
+établissant les critères et mécanismes de détermination de l’État membre responsable de
+l’examen d’une demande de protection internationale introduite dans l’un des États
 membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180
 du 29.6.2013, p. 31.
-298 Introduit par l’annexe ch. 2 de l’AF du 26 sept. 2014 (Reprise du R [EU] no 603/2013
+301 Introduit par l’annexe ch. 2 de l’AF du 26 sept. 2014 (Reprise du R [EU] no 603/2013
 relatif à la création d’Eurodac et modifiant le R [UE] no 1077/2011 portant création de
 l’Agence IT), en vigueur depuis le 20 juil. 2015 (RO 2015 2323; FF 2014 2587).
-299 Nouvelle teneur selon l’annexe ch. 2 de l’AF du 26 sept. 2014 (Reprise du R [EU]
+302 Nouvelle teneur selon l’annexe ch. 2 de l’AF du 26 sept. 2014 (Reprise du R [EU]
 no 603/2013 relatif à la création d’Eurodac et modifiant le R [UE] no 1077/2011 portant
 création de l’Agence IT), en vigueur depuis le 20 juil. 2015 (RO 2015 2323;
 FF 2014 2587).
-300 Introduit par l’annexe ch. 2 de l’AF du 26 sept. 2014 (Reprise du R [EU] no 603/2013
+303 Introduit par l’annexe ch. 2 de l’AF du 26 sept. 2014 (Reprise du R [EU] no 603/2013
 relatif à la création d’Eurodac et modifiant le R [UE] no 1077/2011 portant création de
 l’Agence IT), en vigueur depuis le 20 juil. 2015 (RO 2015 2323; FF 2014 2587).
 
@@ -4112,23 +4076,23 @@ Asile. L
 
 Art. 102b
 
-Communication de données personnelles à un Etat lié par un des
+Communication de données personnelles à un État lié par un des
 accords d’association à Dublin
 
-La communication de données personnelles aux autorités compétentes des Etats liés
+La communication de données personnelles aux autorités compétentes des États liés
 par un des accords d’association à Dublin est assimilée à une communication entre
 organes fédéraux.
 Art. 102c
 
-Communication de données personnelles à un Etat qui n’est lié par
+Communication de données personnelles à un État qui n’est lié par
 aucun des accords d’association à Dublin
 
-1 Aucune donnée personnelle ne peut être communiquée à un Etat tiers si celui-ci
+1 Aucune donnée personnelle ne peut être communiquée à un État tiers si celui-ci
 
 n’assure pas un niveau adéquat de protection des données.
 2 Des données personnelles peuvent être communiquées, dans des cas particuliers, à
 
-un Etat tiers en dépit de l’absence d’un niveau adéquat de protection des données:
+un État tiers en dépit de l’absence d’un niveau adéquat de protection des données:
 a.
 
 si la personne concernée a indubitablement donné son consentement; s’il
@@ -4137,7 +4101,7 @@ doit être explicite;
 
 b.
 
-si la communication est nécessaire pour protéger la vie ou l’intégrité corporelle de la personne concernée; ou
+si la communication est nécessaire pour protéger la vie ou l’intégrité corporelle de la personne concernée, ou
 
 c.
 
@@ -4155,11 +4119,11 @@ lesquelles elles doivent être fournies.
 
 transmises:
 
-301
+304
 
 a.
 
-à un Etat qui n’est pas lié par un des accords d’association à Dublin;
+à un État qui n’est pas lié par un des accords d’association à Dublin;
 
 b.
 
@@ -4167,7 +4131,7 @@ b.
 
 c.
 
-à des entités privées.301
+à des entités privées.304
 
 Introduit par l’annexe ch. 2 de l’AF du 26 sept. 2014 (Reprise du R [EU] no 603/2013
 relatif à la création d’Eurodac et modifiant le R [UE] no 1077/2011 portant création de
@@ -4179,19 +4143,19 @@ l’Agence IT), en vigueur depuis le 20 juil. 2015 (RO 2015 2323; FF 2014 2587).
 
 Migration
 
-Art. 102d302
+Art. 102d305
 Art. 102e
 
 Droit d’accès
 
 Le droit d’accès est régi par les dispositions fédérales ou cantonales de protection
-des données.303 En outre, le maître du fichier fournit les informations dont il dispose
+des données.306 En outre, le maître du fichier fournit les informations dont il dispose
 concernant l’origine des données.
 
 Chapitre 8
 Voies de droit, procédure de recours, réexamen et demandes
-multiples304
-Section 1305 Voies de droit dans les centres de la Confédération
+multiples307
+Section 1308 Voies de droit dans les centres de la Confédération
 Art. 102f
 
 Principe
@@ -4222,18 +4186,18 @@ requérant se voit attribuer un représentant juridique, à moins qu’il y reno
 2 Le représentant juridique désigné informe dès que possible le requérant sur ses
 
 chances de succès dans la procédure d’asile.
-302
+305
 
 Abrogé par le ch. 2 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
 cadre de la coopération policière et judiciaire en matière pénale, avec effet au
 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-303 Nouvelle teneur selon le ch. 2 de la LF du 19 mars 2010 portant mise en œuvre de la
+306 Nouvelle teneur selon le ch. 2 de la LF du 19 mars 2010 portant mise en œuvre de la
 décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
 traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-304 Anciennement avant l’art. 103. Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015,
+307 Anciennement avant l’art. 103. Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015,
 en vigueur depuis le 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
-305 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+308 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
 
 60
@@ -4243,7 +4207,6 @@ en vigueur depuis le 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
 Asile. L
 
 3 La représentation juridique est assurée jusqu’à l’entrée en force de la décision en
-
 cas de procédure accélérée ou de procédure Dublin, ou jusqu’à ce qu’il soit décidé
 de mener une procédure étendue. L’art. 102l est réservé.
 4 La représentation juridique prend fin lorsque le représentant juridique désigné
@@ -4264,9 +4227,7 @@ d’organiser et de mettre en œuvre le conseil et la représentation juridique 
 centres de la Confédération. Il veille à la qualité du conseil et de la représentation
 juridique.
 
-2 Le prestataire désigne les personnes chargées d’assumer le conseil et la représenta-
-
-tion juridique. Il attribue les représentants juridiques aux requérants.
+2 Le prestataire désigne les personnes chargées d’assumer le conseil et la représentation juridique. Il attribue les représentants juridiques aux requérants.
 3 Sont habilitées à fournir un conseil les personnes qui, à titre professionnel, conseil-
 
 lent des requérants d’asile.
@@ -4287,7 +4248,6 @@ phase préparatoire, de l’audition sur les motifs d’asile et des autres éta
 procédure pour lesquelles la participation du représentant juridique est requise. Ces
 dates sont ensuite communiquées sans délai au représentant juridique par le prestataire.
 2 Lorsque les échéances sont communiquées à temps, les actes du SEM déploient
-
 leur plein effet juridique même sans la présence ni la participation d’un représentant
 juridique. Sont réservés les empêchements à court terme pour raisons graves et
 excusables.
@@ -4337,12 +4297,13 @@ f.
 en cas de passage à la procédure étendue, information par le représentant juridique désigné au bureau de conseil juridique sur l’état actuel de la procédure, ou maintien du mandat de représentation en présence d’étapes de procédure déterminantes pour la décision visées à l’art 102l.
 
 2 L’indemnité inclut une contribution aux frais administratifs ainsi qu’aux charges
+
 du personnel du prestataire, en particulier pour l’organisation du conseil et de la
 représentation juridique, ainsi qu’une contribution pour le recours à des interprètes
-indépendants. L’indemnité est fixée forfaitairement. A titre exceptionnel, les contributions peuvent être fixées selon la dépense, en particulier pour l’indemnisation de
+indépendants. L’indemnité est fixée forfaitairement. À titre exceptionnel, les contributions peuvent être fixées selon la dépense, en particulier pour l’indemnisation de
 coûts uniques.
 
-Section 1a306
+Section 1a309
 Conseil et représentation juridique dans la procédure étendue
 après l’attribution à un canton
 Art. 102l
@@ -4351,17 +4312,15 @@ Art. 102l
 représentant juridique désigné ou à un bureau de conseil juridique pour les étapes de
 la procédure de première instance déterminantes pour la décision, en particulier si
 une audition supplémentaire sur les motifs d’asile doit avoir lieu.
-2 La Confédération verse aux bureaux de conseil juridique, sur la base d’une conven-
-
-tion et pour des solutions financièrement avantageuses, une indemnité pour les
-activités visées à l’al. 1. Cette indemnité est fixée forfaitairement. A titre exceptionnel, les contributions peuvent être fixées selon la dépense, en particulier pour
+2 La Confédération verse aux bureaux de conseil juridique, sur la base d’une convention et pour des solutions financièrement avantageuses, une indemnité pour les
+activités visées à l’al. 1. Cette indemnité est fixée forfaitairement. À titre exceptionnel, les contributions peuvent être fixées selon la dépense, en particulier pour
 l’indemnisation de coûts uniques.
 3 Le Conseil fédéral fixe les conditions applicables à l’agrément des bureaux de
 
 conseil juridique et définit les étapes de la procédure déterminantes pour la décision
 au sens de l’al. 1.
 
-306
+309
 
 62
 
@@ -4372,7 +4331,7 @@ Introduite par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars
 
 Asile. L
 
-Section 1b307 Assistance judiciaire gratuite
+Section 1b310 Assistance judiciaire gratuite
 Art. 102m
 1 Sur demande du requérant qui a été dispensé de payer les frais de procédure, le
 
@@ -4390,7 +4349,7 @@ en vertu des art. 63 et 64;
 
 c.
 
-contre des décisions de levée de l’admission provisoire de personnes relevant du domaine de l’asile prises en vertu de l’art. 84, al. 2 et 3, LEI308;
+contre des décisions de levée de l’admission provisoire de personnes relevant du domaine de l’asile prises en vertu de l’art. 84, al. 2 et 3, LEI311;
 
 d.
 
@@ -4400,10 +4359,9 @@ vertu du chapitre 4.
 2 Font exception les recours visés à l’al. 1, lorsqu’ils sont formés dans le cadre de
 
 procédures de réexamen, de procédures de révision ou de demandes multiples. Dans
-ces cas-ci et dans les cas autres que ceux visés à l’al. 1, l’art. 65, al. 2, PA309 est
+ces cas-ci et dans les cas autres que ceux visés à l’al. 1, l’art. 65, al. 2, PA312 est
 applicable.
 3 Dans le cas de recours déposés conformément à la présente loi, les titulaires d’un
-
 diplôme universitaire en droit qui, à titre professionnel, conseillent et représentent
 des requérants d’asile, sont également habilités à fournir l’assistance judiciaire.
 4 Les al. 1 à 3 s’appliquent également aux personnes dont la demande a fait l’objet
@@ -4414,7 +4372,7 @@ désigné dans la procédure accélérée renonce à déposer un recours (art. 1
 
 Section 1c
 
-Procédure de recours au niveau cantonal310
+Procédure de recours au niveau cantonal313
 
 Art. 103
 1 Les cantons prévoient au moins une instance de recours contre les décisions prises
@@ -4424,13 +4382,13 @@ par leurs autorités sur la base de la présente loi et de ses dispositions d’
 
 par les dispositions générales de la procédure fédérale, à moins que la présente loi
 n’en dispose autrement.
-307
+310
 
 Introduite par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
 (RO 2016 3101, 2018 2855; FF 2014 7771).
-308 RS 142.20
-309 RS 172.021
-310 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
+311 RS 142.20
+312 RS 172.021
+313 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019
 (RO 2016 3101, 2018 2855; FF 2014 7771).
 
 63
@@ -4443,14 +4401,14 @@ Section 2
 
 Procédure de recours au niveau fédéral
 
-Art. 104311
-Art. 105312
+Art. 104314
+Art. 105315
 
 Recours contre les décisions du SEM
 
 Le recours contre les décisions du SEM est régi par la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral313.
-Art. 106314
+Tribunal administratif fédéral316.
+Art. 106317
 
 Motifs de recours
 
@@ -4465,7 +4423,7 @@ b.
 
 établissement inexact ou incomplet de l’état de fait pertinent;
 
-c.315 …
+c.318 ...
 2 Les art. 27, al. 3, et 68, al. 2, sont réservés.
 
 Art. 107
@@ -4474,9 +4432,9 @@ Décisions incidentes susceptibles de recours
 
 1 Les décisions incidentes prises en application de l’art. 10, al. 1 à 3, et des art. 18
 
-à 48 de la présente loi, ainsi que de l’art. 71 LEI316, ne peuvent être contestées que
+à 48 de la présente loi, ainsi que de l’art. 71 LEI319, ne peuvent être contestées que
 dans le cadre d’un recours contre la décision finale. Le recours contre les décisions
-prises en application de l’art. 27, al. 3, est réservé.317
+prises en application de l’art. 27, al. 3, est réservé.320
 2 Peuvent en outre être contestées par la voie d’un recours distinct si elles risquent
 
 d’entraîner un préjudice irréparable:
@@ -4489,17 +4447,17 @@ b.
 les décisions qui entraînent une suspension de la procédure, à l’exception des
 décisions prévues à l’art. 69, al. 3.
 
-3 …318
-311
-312
-
-313
+3 ...321
 314
-
 315
+
 316
 317
+
 318
+319
+320
+321
 
 64
 
@@ -4522,7 +4480,7 @@ Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
 
 Asile. L
 
-Art. 107a319
+Art. 107a322
 
 Procédure applicable aux cas Dublin
 
@@ -4531,13 +4489,12 @@ Procédure applicable aux cas Dublin
 d’asile d’un requérant qui peut se rendre dans un pays compétent pour mener la
 procédure d’asile et de renvoi en vertu d’un traité international n’a pas d’effet suspensif.
 2 Pendant le délai de recours, le requérant d’asile peut demander l’octroi de l’effet
-
 suspensif.
 3 Le Tribunal administratif fédéral statue sur la demande visée à l’al. 2 dans les cinq
 
 jours suivant son dépôt. Lorsque l’effet suspensif n’est pas accordé dans un délai de
 cinq jours, le renvoi peut être exécuté.
-Art. 108320
+Art. 108323
 
 Délais de recours
 
@@ -4546,7 +4503,6 @@ Délais de recours
 notification de la décision, est de sept jours ouvrables pour les décisions prises en
 vertu de l’art. 31a, al. 4, et de cinq jours pour les décisions incidentes.
 2 Dans la procédure étendue, le délai de recours, qui commence à courir dès la
-
 notification de la décision, est de 30 jours pour les décisions prises en vertu de
 l’art. 31a, al. 4, et de dix jours pour les décisions incidentes.
 3 Le délai de recours contre les décisions de non-entrée en matière et contre les
@@ -4567,33 +4523,33 @@ de la décision.
 
 déposée si elle parvient au Tribunal administratif fédéral dans les délais et que le
 recours est régularisé par l’envoi de l’original signé, conformément aux règles
-prévues à l’art. 52, al. 2 et 3, PA321.
+prévues à l’art. 52, al. 2 et 3, PA324.
 
-319
+322
 
 Introduit par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin
 (RO 2008 447; FF 2004 5593). Nouvelle teneur selon le ch. I 2 de l’AF du 26 sept. 2014
 (reprise du R [UE] no 604/2013 établissant les critères et mécanismes de détermination de
-l’Etat membre responsable de l’examen d’une demande de protection internationale), en
+l’État membre responsable de l’examen d’une demande de protection internationale), en
 vigueur depuis le 1er juil. 2015 (RO 2015 1841; FF 2014 2587).
-320 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+323 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
-321 RS 172.021
+324 RS 172.021
 
 65
 
 142.31
-Art. 108a322
+Art. 108a325
 
 Migration
 
 Coordination avec la procédure d’extradition
 
 Lorsque le requérant fait l’objet d’une demande d’extradition au sens de la loi du
-20 mars 1981 sur l’entraide pénale internationale323, les autorités de recours prennent en considération le dossier relatif à la procédure d’extradition pour statuer sur le
+20 mars 1981 sur l’entraide pénale internationale326, les autorités de recours prennent en considération le dossier relatif à la procédure d’extradition pour statuer sur le
 recours en matière d’asile.
-Art. 109324
+Art. 109327
 
 Délais de traitement des recours
 
@@ -4614,14 +4570,12 @@ justes motifs.
 
 recours déposés contre les décisions prises en vertu de l’art. 22, al. 2 à 3 et 4.
 6 Dans les autres cas, il statue sur les recours dans un délai de 20 jours.
-7 Il
-
-statue en priorité et sans délai lorsque le requérant est détenu aux fins
-d’extradition sur la base d’une demande adressée par l’Etat contre lequel il cherche à
+7 Il statue en priorité et sans délai lorsque le requérant est détenu aux fins
+d’extradition sur la base d’une demande adressée par l’État contre lequel il cherche à
 se protéger en Suisse. Cela vaut aussi lorsqu’il est sous le coup d’une expulsion au
-sens des art. 66a ou 66abis CP325 ou 49a ou 49abis CPM326.
+sens des art. 66a ou 66abis CP328 ou 49a ou 49abis CPM329.
 
-Art. 109a327
+Art. 109a330
 
 Echange d’informations
 
@@ -4629,13 +4583,13 @@ La hiérarchisation et les processus administratifs des procédures de première
 seconde instances font l’objet d’un échange d’informations régulier entre le DFJP et
 le Tribunal administratif fédéral.
 
-322
-
-323
-324
 325
+
 326
 327
+328
+329
+330
 
 66
 
@@ -4654,7 +4608,7 @@ Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév.
 
 Asile. L
 
-Art. 109b328
+Art. 109b331
 
 Stratégie du Tribunal administratif fédéral en matière de traitement
 des affaires
@@ -4677,31 +4631,30 @@ Délais de procédure
 
 de trois jours pour un recours déposé contre une décision de non-entrée en matière,
 contre une décision rendue en vertu des art. 23, al. 1, et 40 en relation avec l’art. 6a,
-al. 2, let. a, ou contre une décision visée à l’art. 111b.329
+al. 2, let. a, ou contre une décision visée à l’art. 111b.332
 2 Le délai imparti pour fournir des moyens de preuve est de sept jours si ces moyens
-
 sont en Suisse et de 30 jours s’ils sont à l’étranger. Les expertises doivent être fournies dans un délai de 30 jours.
 3 Le délai visé à l’al. 2 peut être prolongé si le recourant ou son mandataire ont été
 
 empêchés d’agir dans le délai imparti, notamment pour cause de maladie ou
-d’accident.330
+d’accident.333
 4 Le délai est de deux jours ouvrables au plus pour les procédures concernant le refus
+de l’entrée en Suisse et l’assignation d’un lieu de séjour dans le cadre de la procédure à l’aéroport prévue à l’art. 22, al. 2 à 3 et 4.334
 
-de l’entrée en Suisse et l’assignation d’un lieu de séjour dans le cadre de la procédure à l’aéroport prévue à l’art. 22, al. 2 à 3 et 4.331
-Art. 110a332
-Art. 111333
+Art. 110a335
+Art. 111336
 
 Compétences du juge unique
 
 Un juge unique statue dans les cas suivants:
 
-328
-329
-330
 331
 332
-
 333
+334
+335
+
+336
 
 a.
 
@@ -4735,33 +4688,34 @@ Nouvelle teneur selon les ch. I et IV 1 de la LF du 16 déc. 2005, en vigueur de
 
 Migration
 
-d.334 …
+d.337 ...
 e.
 
 recours manifestement fondés ou infondés, à condition qu’un second juge
 donne son accord.
 
-Art. 111a335
+Art. 111a338
 
 Procédure et décision
 
-1 Le Tribunal administratif fédéral peut renoncer à un échange d’écritures.336
+1 Le Tribunal administratif fédéral peut renoncer à un échange d’écritures.339
 2 Le prononcé sur recours au sens de l’art. 111 n’est motivé que sommairement.
 
-Art. 111abis 337 Mesures d’instruction et notification orale du jugement
+Art. 111abis 340 Mesures d’instruction et notification orale du jugement
 1 Dans la procédure de recours contre des décisions d’asile visées à l’art. 31a de la
 présente loi qui ont été prises dans le cadre d’une procédure accélérée ou d’une
 procédure Dublin, le Tribunal administratif fédéral peut entreprendre des mesures
 d’instruction au sens de l’art. 39, al. 2, de la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral338 dans les centres de la Confédération lorsque ces mesures lui
+administratif fédéral341 dans les centres de la Confédération lorsque ces mesures lui
 permettent de statuer plus rapidement sur le recours.
 2 Le jugement peut être notifié oralement. La notification orale et la motivation
+
 sommaire doivent être consignées dans un procès-verbal.
 3 Les parties peuvent exiger une expédition complète du jugement dans les cinq
 
 jours qui suivent sa notification orale. Cette démarche ne suspend pas le caractère
 exécutoire du jugement.
-Art. 111ater 339 Dépens
+Art. 111ater 342 Dépens
 Aucune indemnité n’est allouée aux parties dans les procédures de recours contre
 des décisions d’asile prises conformément à l’art. 31a dans le cadre d’une procédure
 accélérée ou d’une procédure Dublin. Si le requérant a renoncé à se voir attribuer un
@@ -4769,13 +4723,13 @@ représentant juridique au sens de l’art. 102h, ou lorsque le représentant ju
 désigné a renoncé à déposer un recours (art. 102h, al. 4), les dispositions générales
 de la procédure fédérale sont applicables.
 
-334
-335
-336
-
 337
 338
 339
+
+340
+341
+342
 
 68
 
@@ -4797,32 +4751,29 @@ Asile. L
 
 Section 3
 
-Réexamen et demandes multiples340
+Réexamen et demandes multiples343
 
-Art. 111b341
+Art. 111b344
 
 Réexamen
 
 1 La demande de réexamen dûment motivée est déposée par écrit auprès du SEM
 
 dans les 30 jours qui suivent la découverte du motif de réexamen. Il n’y a pas de
-phase préparatoire.342
+phase préparatoire.345
 2 Les décisions de non-entrée en matière sont rendues en règle générale dans les cinq
 
 jours ouvrables qui suivent le dépôt de la demande de réexamen. Dans les autres cas,
 les décisions sont rendues en règle générale dans les dix jours ouvrables qui suivent
 le dépôt de la demande.
-3 Le
-
-dépôt d’une demande de réexamen ne suspend pas l’exécution du renvoi.
+3 Le dépôt d’une demande de réexamen ne suspend pas l’exécution du renvoi.
 L’autorité compétente pour le traitement de la demande peut, sur demande, octroyer
-l’effet suspensif en cas de mise en danger du requérant dans son Etat d’origine ou de
+l’effet suspensif en cas de mise en danger du requérant dans son État d’origine ou de
 provenance.
-
 4 Les demandes de réexamen infondées ou présentant de manière répétée les mêmes
-
 motivations sont classées sans décision formelle.
-Art. 111c343
+
+Art. 111c346
 
 Demandes multiples
 
@@ -4830,11 +4781,11 @@ Demandes multiples
 
 sion d’asile et de renvoi est déposée par écrit et dûment motivée. Il n’y a pas de
 phase préparatoire. Les motifs de non-entrée en matière visés à l’art. 31a, al. 1 à 3,
-sont applicables.344
+sont applicables.347
 2 Les demandes multiples infondées ou présentant de manière répétée les mêmes
 
 motivations sont classées sans décision formelle.
-Art. 111d345
+Art. 111d348
 
 Emoluments
 
@@ -4843,15 +4794,15 @@ Emoluments
 demande multiple ou qu’il n’entre pas en matière. Si la demande est partiellement
 agréée, l’émolument est réduit. Aucune indemnité n’est allouée.
 2 Le SEM dispense, sur demande, la personne qui a déposé la demande de réexamen
-
 ou la demande multiple du paiement des frais de procédure si elle est indigente et
 que sa demande n’apparaît pas d’emblée vouée à l’échec.
-340
-341
-342
+
 343
 344
 345
+346
+347
+348
 
 Introduite par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
@@ -4873,10 +4824,10 @@ Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév.
 Migration
 
 3 Le SEM peut percevoir du requérant une avance de frais équivalant aux frais de
-
 procédure présumés. Il lui impartit un délai raisonnable en l’avertissant qu’à défaut
 de paiement, il n’entrera pas en matière. Il renonce à percevoir l’avance de frais dans
 les cas suivants:
+
 a.
 
 les conditions énoncées à l’al. 2 sont remplies;
@@ -4889,20 +4840,20 @@ réexamen ou la demande multiple n’apparaît pas d’emblée vouée à l’éc
 4 Le Conseil fédéral établit un tarif des émoluments et fixe le montant de l’avance de
 
 frais.
-Art. 112346
+Art. 112349
 
 Section 4
 
-Empêchement et suspension de la prescription347
+Empêchement et suspension de la prescription350
 
-Art. 112a348
+Art. 112a351
 Pendant la durée de la procédure de recours, la prescription des prétentions financières de la Confédération à l’égard des bénéficiaires de subventions ou de l’aide
 sociale ne court pas; elle est suspendue si elle avait commencé à courir.
 
-Chapitre 8a Procédure d’asile dans le cadre de phases de test349
-Art. 112b350
+Chapitre 8a Procédure d’asile dans le cadre de phases de test352
+Art. 112b353
 
-…351
+...354
 
 1 Le Conseil fédéral peut prévoir des phases de test visant à évaluer de nouvelles
 
@@ -4910,16 +4861,16 @@ procédures lorsque celles-ci exigent qu’une phase de test ait lieu avant l’
 d’une modification de loi en raison de mesures organisationnelles et techniques
 complexes.
 2 Le Conseil fédéral règle les modalités des phases de test par voie d’ordonnance. Ce
+faisant, il peut déroger à la présente loi et à la LEI355 pour ce qui a trait à
 
-faisant, il peut déroger à la présente loi et à la LEI352 pour ce qui a trait à
-346
-347
-348
 349
 350
-
 351
 352
+353
+
+354
+355
 
 70
 
@@ -4946,44 +4897,43 @@ Asile. L
 l’aménagement de la procédure d’asile de première instance et de la procédure de
 renvoi, ainsi qu’aux questions financières y afférentes.
 3 Durant les phases de test, le Conseil fédéral peut raccourcir le délai de recours de
-
 30 jours prévu à l’art. 108, al. 1, à 10 jours lorsque des mesures appropriées garantissent une protection juridique efficace des requérants d’asile concernés.
 4 Toutes les dispositions légales auxquelles il est dérogé figurent dans l’ordonnance.
 5 La durée des phases de test est de deux ans au plus.
 
 Chapitre 9
 
-Collaboration internationale353
+Collaboration internationale356
 
 Art. 113
 
-…354
+...357
 
 La Confédération participe à l’harmonisation de la politique européenne à l’égard
 des réfugiés au niveau international et aux efforts entrepris à l’étranger pour résoudre les problèmes relatifs aux réfugiés. Elle soutient l’activité d’œuvres d’entraide
 internationales. Elle collabore notamment avec le Haut Commissariat des Nations
 Unies pour les réfugiés.
-Art. 114355
+Art. 114358
 
 Chapitre 10 Dispositions pénales
 Section 1
-Dispositions pénales concernant le chap. 5, section 2356
-Art. 115357
+Dispositions pénales concernant le chap. 5, section 2359
+Art. 115360
 
 Délits
 
 Est puni d’une peine pécuniaire de 180 jours-amende au plus, pour autant qu’il ne
-s’agisse pas d’un crime ou d’un délit pour lequel le CP358 prévoit une peine plus
+s’agisse pas d’un crime ou d’un délit pour lequel le CP361 prévoit une peine plus
 sévère, quiconque:
 a.
 
-353
-354
-355
 356
-
 357
 358
+359
+
+360
+361
 
 obtient abusivement un avantage pécuniaire pour lui-même ou pour autrui,
 sur la base de la présente loi, en faisant des déclarations inexactes ou incomplètes ou de toute autre manière;
@@ -5012,8 +4962,8 @@ Migration
 se soustrait totalement ou en partie à l’obligation de s’acquitter de la taxe
 spéciale au sens de l’art. 86, en faisant des déclarations inexactes ou incomplètes ou de toute autre manière;
 
-c.359 …
-d.360 prête assistance à autrui pour la commission d’une infraction au sens de
+c.362 ...
+d.363 prête assistance à autrui pour la commission d’une infraction au sens de
 l’art. 116, let. c, notamment en la planifiant ou en l’organisant, dans l’intention de se procurer un enrichissement..
 Art. 116
 
@@ -5029,21 +4979,21 @@ b.
 
 se sera opposé à un contrôle ordonné par l’autorité compétente ou l’aura empêché de toute autre manière;
 
-c.361 aura, en tant que requérant d’asile, déployé des activités politiques publiques
+c.364 aura, en tant que requérant d’asile, déployé des activités politiques publiques
 en Suisse uniquement dans l’intention de créer des motifs subjectifs après la
 fuite au sens de l’art. 54;
-d.362 aura prêté assistance à autrui pour la commission d’une infraction au sens de
+d.365 aura prêté assistance à autrui pour la commission d’une infraction au sens de
 la let. c, notamment en la planifiant ou en l’organisant.
-Art. 116a363
-Art. 117364
+Art. 116a366
+Art. 117367
 
-359
-360
-361
 362
 363
-
 364
+365
+366
+
+367
 
 72
 
@@ -5065,23 +5015,23 @@ Abrogé par l’annexe ch. 1 de la LF du 16 déc. 2016 (Intégration), avec effe
 
 Asile. L
 
-Section 2365 Dispositions pénales concernant le chap. 7, section 2
+Section 2368 Dispositions pénales concernant le chap. 7, section 2
 Art. 117a
 
 Traitement illicite de données personnelles
 
 Sera puni de l’amende celui qui aura traité des données personnelles enregistrées
-dans Eurodac dans un but autre que celui de déterminer l’Etat responsable de
-l’examen de la demande d’asile déposée par le ressortissant d’un Etat tiers dans un
-Etat auquel s’appliquent les accords d’association à Dublin.
+dans Eurodac dans un but autre que celui de déterminer l’État responsable de
+l’examen de la demande d’asile déposée par le ressortissant d’un État tiers dans un
+État auquel s’appliquent les accords d’association à Dublin.
 
 Section 3
 
-Poursuite pénale366
+Poursuite pénale369
 
 Art. 118
 
-…367
+...370
 
 La poursuite pénale incombe aux cantons.
 
@@ -5091,7 +5041,6 @@ Art. 119
 Exécution
 
 Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édicte les dispositions d’exécution.
-
 Art. 120
 
 Abrogation du droit en vigueur
@@ -5099,12 +5048,12 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-la loi du 5 octobre 1979 sur l’asile368;
+la loi du 5 octobre 1979 sur l’asile371;
 
 b.
 
 l’arrêté fédéral du 16 décembre 1994 sur les mesures d’économie dans le
-domaine de l’asile et des étrangers369.
+domaine de l’asile et des étrangers372.
 
 Art. 121
 
@@ -5113,14 +5062,15 @@ Dispositions transitoires
 1 Les procédures pendantes à l’entrée en vigueur de la présente loi sont régies par le
 
 nouveau droit.
-365
-
-366
-
-367
 
 368
+
 369
+
+370
+
+371
+372
 
 Introduite par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
@@ -5151,16 +5101,15 @@ est réservé.
 4 Dès l’entrée en vigueur de la présente loi, les étrangers admis provisoirement en
 
 groupe en vertu de l’actuel art. 14a, al. 5, de la loi fédérale du 26 mars 1931 sur le
-séjour et l’établissement des étrangers370 sont soumis aux dispositions du chapitre 4.
+séjour et l’établissement des étrangers373 sont soumis aux dispositions du chapitre 4.
 La durée du séjour des personnes admises provisoirement en groupe est prise en
 compte pour le calcul des délais prévus à l’art. 74, al. 2 et 3.
-5 Le versement de prestations d’assistance à des réfugiés détenteurs d’une autorisa-
-
-tion de séjour est régi par le droit en vigueur pendant deux ans à compter de l’entrée
+5 Le versement de prestations d’assistance à des réfugiés détenteurs d’une autorisation de séjour est régi par le droit en vigueur pendant deux ans à compter de l’entrée
 en vigueur de la présente loi.
-Art. 122371
 
-Relation avec l’arrêté fédéral du 26 juin 1998372 sur les mesures
+Art. 122374
+
+Relation avec l’arrêté fédéral du 26 juin 1998375 sur les mesures
 d’urgence dans le domaine de l’asile et des étrangers
 
 Si une demande de référendum est déposée contre l’arrêté fédéral du 26 juin 1998
@@ -5168,12 +5117,12 @@ sur les mesures d’urgence dans le domaine de l’asile et des étrangers et qu
 est rejeté en votation populaire, les dispositions suivantes seront considérées comme
 caduques:
 
-370
-
-371
-372
 373
+
 374
+375
+376
+377
 
 74
 
@@ -5194,13 +5143,13 @@ d.
 
 art. 32, al. 2, let. b (non-entrée en matière en cas de tromperie sur l’identité);
 dans ce cas, la teneur de l’art. 16, al. 1, let. b, dans la version du ch. I de
-l’arrêté fédéral du 22 juin 1990373 sur la procédure d’asile sera incorporée à
+l’arrêté fédéral du 22 juin 1990376 sur la procédure d’asile sera incorporée à
 la place de la disposition biffée de l’art. 32, al. 2, let. b;
 
 e.
 
 art. 45, al. 2 (exécution immédiate en cas de décision de non-entrée en matière); dans ce cas, la teneur de l’art. 17a, al. 2, dans la version du ch. II de la
-loi fédérale du 18 mars 1994374 sur les mesures de contrainte en matière de
+loi fédérale du 18 mars 1994377 sur les mesures de contrainte en matière de
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2262 annexe ch. 1 2253 , 2000 1891 ch. IV 2,
 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633
@@ -5227,17 +5176,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 1999375
+Date de l’entrée en vigueur: 1er octobre 1999378
 
 Dispositions transitoires relatives à la modification du
-19 décembre 2003376
+19 décembre 2003379
 1 Le délai de traitement des demandes d’asile déposées avant l’entrée en vigueur de
 
 la présente modification est régi par l’art. 37 de l’ancien droit.
 2 Le délai de recours contre une décision de non-entrée en matière rendue en pre-
 
 mière instance en vertu des art. 32 à 34 avant l’entrée en vigueur de la présente
-modification est régi par l’art. 50 de la loi fédérale sur la procédure administrative377.
+modification est régi par l’art. 50 de la loi fédérale sur la procédure administrative380.
 3 Le délai de traitement des recours déposés avant l’entrée en vigueur de la présente
 
 modification contre des décisions de non-entrée en matière prises en vertu des art. 32
@@ -5248,26 +5197,25 @@ la présente modification si le SEM a fourni aux cantons un soutien en matière
 d’exécution du renvoi jusqu’à l’entrée en vigueur de la présente modification.
 
 Dispositions transitoires relatives à la modification du
-16 décembre 2005378
+16 décembre 2005381
 1 Les procédures pendantes à l’entrée en vigueur de la modification de la présente loi
-
 sont régies par le nouveau droit.
 2 Si une raison de procéder au décompte final en vertu de l’art. 87 de la présente loi
 
-dans sa version du 26 juin 1998379 apparaît avant l’entrée en vigueur de la présente
+dans sa version du 26 juin 1998382 apparaît avant l’entrée en vigueur de la présente
 modification de loi, le décompte et la liquidation du compte seront effectués selon
 l’ancien droit.
-375
-376
-377
 378
+379
+380
+381
 
 ACF du 11 août 1999
 RO 2004 1633; FF 2003 5091
 RS 172.021
 RO 2006 4745 2007 5573; FF 2002 6359. Al. 1 en vigueur depuis le 1er janv. 2007,
 al. 2 à 4 en vigueur depuis le 1er janv. 2008.
-379 RO 1999 2262
+382 RO 1999 2262
 
 75
 
@@ -5287,12 +5235,12 @@ la saisie des valeurs patrimoniales.
 devenue exécutoire avant l’entrée en vigueur de la présente modification, la Confédération verse aux cantons une somme forfaitaire unique de 15 000 francs, pour
 autant qu’elles n’aient pas encore quitté le territoire suisse.
 
-Disposition transitoire de la modification du 28 septembre 2012380
+Disposition transitoire de la modification du 28 septembre 2012383
 Les demandes d’asile qui ont été déposées à l’étranger avant l’entrée en vigueur de
 la modification du 28 septembre 2012 de la présente loi sont soumises aux art. 12,
 19, 20, 41, al. 2, 52 et 68 dans leur ancienne teneur.
 
-Dispositions transitoires de la modification du 14 décembre 2012381
+Dispositions transitoires de la modification du 14 décembre 2012384
 1 Les procédures pendantes à l’entrée en vigueur de la modification du 14 décembre
 2012 de la présente loi sont régies par le nouveau droit, à l’exception des cas prévus
 aux al. 2 à 4.
@@ -5300,37 +5248,32 @@ aux al. 2 à 4.
 
 pendantes à l’entrée en vigueur de la modification du 14 décembre 2012 de la présente loi sont soumises au droit applicable dans sa teneur du 1er janvier 2008. Les
 cas prévus aux art. 43, al. 2, et 82, al. 2, sont régis par l’al. 1.
-3 Les gestionnaires des aéroports sont responsables de la mise à disposition de loge-
-
-ments à l’aéroport au sens de l’art. 22, al. 3, dans un délai de deux ans à compter de
+3 Les gestionnaires des aéroports sont responsables de la mise à disposition de logements à l’aéroport au sens de l’art. 22, al. 3, dans un délai de deux ans à compter de
 l’entrée en vigueur de la modification du 14 décembre 2012 de la présente loi.
-4 Les demandes d’asile qui ont été déposées avant l’entrée en vigueur de la modi-
-
-fication du 14 décembre 2012 de la présente loi, sont régies par les art. 17 et 26 de
-l’ancien droit. L’art. 26bis382 n’est pas applicable aux procédures d’asile pendantes
+4 Les demandes d’asile qui ont été déposées avant l’entrée en vigueur de la modification du 14 décembre 2012 de la présente loi, sont régies par les art. 17 et 26 de
+l’ancien droit. L’art. 26bis 385 n’est pas applicable aux procédures d’asile pendantes
 au moment de l’entrée en vigueur de la modification du 14 décembre 2012. L’art.
 110a n’est pas applicable aux procédures de recours pendantes au moment de
 l’entrée en vigueur de la modification du 14 décembre 2012.
 5 La révocation de l’asile ou le retrait de la qualité de réfugié ne s’étendent pas aux
-
 personnes qui ont été reconnues comme réfugiés selon l’art. 51 de l’ancien droit.
 
-380
-381
-382
+383
+384
+385
 
 76
 
 RO 2012 5359; FF 2010 4035, 2011 6735
 RO 2013 4375 5357; FF 2010 4035, 2011 6735
-Actuellement l’art. 26a
+Actuellement art. 26a.
 
 142.31
 
 Asile. L
 
 Dispositions transitoires relatives à la modification du
-26 septembre 2014383
+26 septembre 2014386
 1 Au terme des phases de test, le Conseil fédéral peut continuer d’appliquer les
 
 dispositions d’exécution testées conformément à l’art. 112b, al. 2, si les procédures
@@ -5352,7 +5295,7 @@ al. 2.
 de loi visée à l’art. 112b, al. 1, entre en vigueur, mais au plus tard le 28 septembre
 2019.
 
-Dispositions transitoires de la modification du 25 septembre 2015384
+Dispositions transitoires de la modification du 25 septembre 2015387
 1 Les procédures pendantes à l’entrée en vigueur de la modification du 25 septembre
 
 2015 sont régies par l’ancien droit. L’al. 2 est réservé.
@@ -5360,7 +5303,7 @@ Dispositions transitoires de la modification du 25 septembre 2015384
 
 de la présente modification et menées en application des dispositions d’exécution de
 l’art. 112b, al. 2 et 3, dans sa teneur selon le ch. I de la modification du 28 septembre
-2012385 de la loi du 26 juin 1998 sur l’asile (Modifications urgentes de la loi sur
+2012388 de la loi du 26 juin 1998 sur l’asile (Modifications urgentes de la loi sur
 l’asile), sont régies par le droit qui leur était applicable avant l’entrée en vigueur de
 la présente modification.
 3 Les demandes d’asile qui ne peuvent pas être traitées dans un centre de la Confédé-
@@ -5374,15 +5317,14 @@ tructions et installations peuvent être poursuivies jusqu’à leur clôture lo
 demande d’approbation a été déposée durant la période de validité de l’art. 95a,
 al. 1, let. a.
 5 Les procédures d’autorisation pendantes en première instance à l’entrée en vigueur
-
 de la modification du 25 septembre 2015 qui portent sur l’édification de nouvelles
 constructions et installations servant à la Confédération pour l’hébergement de
 requérants ou l’exécution de procédures d’asile, sont soumises aux dispositions du
 chapitre 6a.
 
-383
-384
-385
+386
+387
+388
 
 RO 2015 2047; FF 2014 2013
 RO 2016 3101, 2018 2855; FF 2014 7771
@@ -5395,13 +5337,13 @@ RO 2012 5359, 2015 2047
 Migration
 
 Disposition transitoire relative à la modification du
-16 décembre 2016386
+16 décembre 2016389
 Les procédures pendantes et les créances en cours visées aux art. 86 et 87 de la
-présente loi et de l’art. 88 LEI387 à l’entrée en vigueur de la modification du
+présente loi et de l’art. 88 LEI390 à l’entrée en vigueur de la modification du
 16 décembre 2016 sont régies par l’ancien droit.
 
-386
-387
+389
+390
 
 78
 
@@ -5412,47 +5354,47 @@ RS 142.20
 
 Asile. L
 
-Annexe 1388
+Annexe 1391
 (art. 21, al. 3)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-388
-
-389
-390
 391
+
 392
+393
+394
+395
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
-l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)389;
+l’État responsable de l’examen d’une demande d’asile introduite dans un
+État membre ou en Suisse (AAD)392;
 
 b.
 
 Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
-permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège390;
+permettant de déterminer l’État responsable de l’examen d’une demande
+d’asile introduite en Suisse, en Islande ou en Norvège393;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
-de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse391;
+de détermination de l’État responsable de l’examen d’une demande d’asile
+présentée dans un État membre ou en Suisse394;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
-européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
-responsable de l’examen d’une demande d’asile présentée dans un Etat
-Membre ou en Suisse392.
+européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État
+responsable de l’examen d’une demande d’asile présentée dans un État
+Membre ou en Suisse395.
 
 Introduite par l’annexe ch. 1 de la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
@@ -5468,13 +5410,13 @@ RS 0.142.395.141
 
 Migration
 
-Annexe 2393
+Annexe 2396
 
 Modification du droit en vigueur
-…394
+...397
 
-393
-394
+396
+397
 
 80
 
