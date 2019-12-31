@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.100"
 title: "Gesetz über das Gastgewerbe"
 lang: "de"
-version: "2017-08-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.100/versions/4218/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.100/versions/4746/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3746"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gastgewerbe
 
 (Gastgewerbegesetz)
 
-Vom 15. September 2004 (Stand 24. August 2017)
+Vom 15. September 2004 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -31,10 +31,11 @@ beschliesst:
 
 ###### § 2 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz gilt:
+<sup>1</sup> Dieses Gesetz gilt für die entgeltliche: \*
 
-- a) für die entgeltliche Beherbergung von Gästen;
-- b) für die entgeltliche Abgabe von Speisen und Getränken zum Konsum an Ort und Stelle.
+- a) \* Beherbergung von Gästen;
+- b) \* Abgabe von Speisen zum Konsum an Ort und Stelle;
+- c) \* Abgabe von Getränken zum Konsum an Ort und Stelle.
 
 <sup>2</sup> Entgeltlichkeit umfasst jede Art von Gegenleistung.
 
@@ -50,9 +51,15 @@ beschliesst:
 
 ###### § 5 Ausnahmen
 
-<sup>1</sup> Von der Bewilligungspflicht nach § 4 sind Detailhandelsgeschäfte für Lebensmittel aller Art ausgenommen, die ihren Kunden als Nebenangebot zum Verkauf einen beschränkten Bereich zum Konsum der erhältlichen Waren an Ort und Stelle zur Verfügung halten, sofern sie einer umfassenden Kontrolle durch die Lebensmittelpolizei unterliegen.
+<sup>1</sup> Von der Bewilligungspflicht nach § 4 ausgenommen sind Betriebe, die dem Lebensmittelrecht unterstehen und im Bagatellbereich wirten. \*
 
-<sup>2</sup> Das Nähere, insbesondere die maximale Grösse des Bereiches zum Konsum der erhältlichen Waren, wird durch Verordnung geregelt.
+<sup>1<sup>bis</sup></sup> Im Bagatellbereich wirtet, wer in seinen Räumlichkeiten oder auf seinen Flächen: \*
+
+- a) keinen Alkohol verkauft oder ausschenkt;
+- b) für den Konsum an Ort und Stelle eine Fläche von maximal 20 m² zur Verfügung hält und
+- c) auf dieser Fläche höchstens 10 Plätze anbietet.
+
+<sup>2</sup> Das Nähere, insbesondere die Details zur Berechnung der Fläche für den Konsum an Ort und Stelle, wird durch Verordnung geregelt. \*
 
 ###### § 6 Erteilung der Betriebsbewilligung
 
@@ -88,9 +95,9 @@ beschliesst:
 
 ###### § 11 Restaurationsbetrieb
 
-<sup>1</sup> Die Bewilligung zur Führung eines Restaurationsbetriebs berechtigt, Speisen und Getränke zum Konsum an Ort und Stelle abzugeben.
+<sup>1</sup> Die Bewilligung zur Führung eines Restaurationsbetriebs berechtigt, Speisen sowie Getränke zum Konsum an Ort und Stelle abzugeben. \*
 
-<sup>2</sup> Als Restaurationsbetriebe gelten alle der Öffentlichkeit zugänglichen Räumlichkeiten oder Flächen mit der Möglichkeit, abgegebene Speisen und Getränke jeder Art an Ort und Stelle zu konsumieren.
+<sup>2</sup> Als Restaurationsbetriebe gelten alle der Öffentlichkeit zugänglichen Räumlichkeiten oder Flächen mit der Möglichkeit, abgegebene Speisen sowie Getränke jeder Art an Ort und Stelle zu konsumieren. \*
 
 ###### § 12 Vereins- und Klubwirtschaft
 
@@ -128,37 +135,54 @@ beschliesst:
 
 ###### § 17 Generelle Erfordernisse
 
-<sup>1</sup> Die Bewilligung zur Führung eines diesem Gesetz unterstellten Betriebs darf nur an Personen erteilt werden, die handlungsfähig sind und einen guten Leumund haben sowie für eine einwandfreie und ordentliche Betriebs- und Geschäftsführung Gewähr bieten.
+<sup>1</sup> Bestehen keine Verweigerungsgründe gemäss § 21 dieses Gesetzes, darf die Bewilligung zur Führung eines diesem Gesetz unterstellten Betriebs nur an Personen erteilt werden, die: \*
+
+- a) \* handlungsfähig sind;
+- b) \* einen guten Leumund haben sowie
+- c) \* für eine einwandfreie und ordentliche Betriebs- und Geschäftsführung Gewähr bieten.
 
 <sup>2</sup> Die Bewilligung zur Führung eines Beherbergungs- und Restaurationsbetriebs darf zudem nur an Personen erteilt werden, die im Besitz eines gastgewerblichen Fähigkeitsausweises sind.
 
 ###### § 18 Fähigkeitsausweis
 
-<sup>1</sup> Der Fähigkeitsausweis wird aufgrund einer erfolgreich bestandenen Fachprüfung erteilt.
+<sup>1</sup> Der Fähigkeitsausweis wird aufgrund einer erfolgreich bestandenen Wirtefachprüfung erteilt. \*
 
-<sup>2</sup> Die Prüfungsanforderungen und die Durchführung der Prüfung werden vom Regierungsrat in einem Prüfungsreglement geregelt.
+<sup>2</sup> Geprüft werden ausschliesslich die für die Führung eines Gastgewerbebetriebes relevanten Kenntnisse über den Konsumentenschutz und den Arbeitnehmerschutz. \*
 
-###### § 19 Anerkennung anderer Fähigkeitsausweise
+<sup>3</sup> Ganz oder teilweise von der Wirtefachprüfung befreit wird, wer gleichwertige Kenntnisse gemäss Abs. 2 nachweist. \*
 
-<sup>1</sup> Die Abschlusszeugnisse von anerkannten gastgewerblichen Fachschulen sind dem Fähigkeitsausweis gleichgestellt.
+<sup>4</sup> Die Teilnahme an vorbereitenden Kursen ist nicht zwingend. \*
 
-<sup>2</sup> Die Bewilligungsbehörde entscheidet über die Anerkennung der in anderen Kantonen oder im Ausland erworbenen Fähigkeitsnachweise. Sie kann ergänzende Prüfungen anordnen.
+<sup>5</sup> Der Regierungsrat regelt das Nähere zur Befreiung von der Wirtefachprüfung in der Verordnung. Er erlässt ein Prüfungsreglement über die Prüfungsanforderungen und die Durchführung der Wirtefachprüfung. Er hört vor Erlass des Reglements und massgeblichen Änderungen die betroffenen Kreise an. \*
+
+<sup>6</sup> Der Regierungsrat kann die Organisation und Durchführung der Wirtefachprüfung Dritten übertragen, die keinen vorbereitenden Kurs für die Wirtefachprüfung im Kanton Basel-Stadt anbieten. \*
+
+###### § 19 Gleichwertige Fähigkeitsnachweise \*
+
+<sup>1</sup> Der Erwerb eines Fähigkeitsausweises ist nicht erforderlich, sofern die Gesuchstellerin oder der Gesuchsteller: \*
+
+- a) \* einen mindestens gleichwertigen Fähigkeitsausweis vorlegt; oder
+- b) \* ein Abschlusszeugnis einer anerkannten gastgewerblichen Fachschule vorlegt; oder
+- c) \* in einem anderen Kanton während mindestens drei Jahren rechtmässig eine Bewilligung zur Führung eines gastgewerblichen Betriebs innehatte; oder
+- d) \* während mindestens drei Jahren in einem bewilligten Restaurations- oder Beherbergungsbetrieb eine Tätigkeit mit Fachverantwortung im Bereich Gastronomie ausübte.
+
+<sup>2</sup> Die Bewilligungsbehörde entscheidet über die Anerkennung der in anderen Kantonen oder im Ausland erworbenen Fähigkeitsnachweise. Sie kann ergänzende Prüfungen gemäss § 18 Abs. 2 anordnen. \*
 
 ###### § 20 Wohnsitz
 
-<sup>1</sup> Die Inhaberinnen und Inhaber einer Betriebsbewilligung haben ihren Wohnsitz so zu wählen, dass sie ihrer Pflicht zur verantwortlichen Betriebsführung nachkommen können.
+<sup>1</sup> … \*
 
 ###### § 21 Verweigerung der Betriebsbewilligung
 
-<sup>1</sup> Die Bewilligung zur Führung eines Beherbergungs- und Restaurationsbetriebs wird nicht erteilt an:
+<sup>1</sup> Die Bewilligung zur Führung eines Beherbergungs- und Restaurationsbetriebs wird nicht erteilt an Personen: \*
 
-- a) Personen, die in den letzten fünf Jahren zu einer Zuchthaus- oder Gefängnisstrafe verurteilt worden sind, sofern die Straftat einer einwandfreien Betriebsführung gemäss § 17 entgegensteht;
-- b) Personen, die in den letzten fünf Jahren wiederholt wegen Übertretung der einschlägigen Vorschriften bestraft worden sind;
-- c) Personen, deren Konkursverfahren in den letzten fünf Jahren mangels Aktiven eingestellt werden musste, oder gegen die im gleichen Zeitraum infolge Konkurses oder fruchtloser Pfändung Verlustscheine ausgestellt wurden, und die verurkundeten Forderungen nicht untergegangen sind;
-- d) Personen, gegen die Betreibungen in bedeutendem Umfang bestehen;
-- e) Personen, die in einem Weisungs- oder Abhängigkeitsverhältnis zu einer natürlichen oder juristischen Person stehen, auf welche lit. a, lit. b, lit. c oder lit. d zutrifft.
+- a) \* die in den letzten fünf Jahren zu einer unbedingten Freiheits- oder Geldstrafe verurteilt worden sind, sofern die Straftat einer einwandfreien Betriebsführung gemäss § 17 entgegensteht;
+- b) \* die in den letzten fünf Jahren wiederholt gegen die einschlägigen Vorschriften, insbesondere die lebensmittelrechtlichen oder umweltrechtlichen Vorschriften oder die Vorschriften zum Schutz vor Passivrauchen, verstossen haben oder deswegen bestraft worden sind;
+- c) \* …
+- d) \* …
+- e) \* die in einem Weisungs- oder Abhängigkeitsverhältnis zu einer natürlichen oder juristischen Person stehen, auf welche lit. a oder lit. b zutrifft.
 
-<sup>2</sup> In begründeten Fällen sind Ausnahmen möglich.
+<sup>2</sup> … \*
 
 # 3. Bewilligungsverfahren
 
@@ -206,7 +230,7 @@ beschliesst:
 
 <sup>2</sup> Die Bewilligungsbehörde kann die Bewilligung entziehen, wenn:
 
-- a) die Inhaberinnen und Inhaber der Bewilligung ihrer Pflicht zur verantwortlichen Führung des Betriebs, insbesondere ihrer persönlichen Anwesenheit während störungsanfälliger Öffnungszeiten, nicht nachkommen;
+- a) \* die Inhaberin oder der Inhaber der Bewilligung ihrer oder seiner Pflicht zur verantwortlichen Führung des Betriebs nicht nachkommt;
 - b) die Öffnungszeiten wiederholt überschritten werden;
 - c) der Betrieb zu anderen berechtigten Beanstandungen oder Klagen Anlass gibt.
 
@@ -216,7 +240,7 @@ beschliesst:
 
 <sup>1</sup> Die Inhaberinnen und Inhaber einer Betriebsbewilligung sind zur Aufrechterhaltung von Ruhe und Ordnung in ihrem Betrieb verpflichtet. Nötigenfalls ist die Hilfe der Polizei in Anspruch zu nehmen.
 
-<sup>2</sup> Sie haben dafür zu sorgen, dass durch ihren Betrieb und durch ihre Gäste die Nachbarschaft nicht erheblich gestört oder belästigt wird.
+<sup>2</sup> Sie haben dafür zu sorgen, dass durch ihren Betrieb und durch ihre Gäste die Nachbarschaft nicht erheblich gestört oder belästigt wird. Handlungen oder Unterlassungen von Mitarbeiterinnen und Mitarbeitern werden ihnen dabei wie ihre eigenen zugerechnet. \*
 
 <sup>3</sup> Begründete Lärmrequisitionen sind der Fachstelle für Umweltschutzfragen zur Beurteilung zu überweisen.
 
@@ -350,14 +374,86 @@ KB 18.09.2004
 | 17.03.2010 | 02.05.2010 | § 22 Abs. 2<sup>bis</sup> | eingefügt | - |
 | 06.04.2011 | 01.02.2012 | § 13 | aufgehoben | - |
 | 07.12.2016 | 24.08.2017 | § 30 Abs. 1 | geändert | KB 10.12.2016 |
+| 18.09.2019 | 01.01.2020 | § 2 Abs. 1 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 2 Abs. 1, lit. a) | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 2 Abs. 1, lit. b) | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 2 Abs. 1, lit. c) | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 5 Abs. 1 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 5 Abs. 1<sup>bis</sup> | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 5 Abs. 2 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 11 Abs. 2 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 17 Abs. 1 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 17 Abs. 1, lit. a) | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 17 Abs. 1, lit. b) | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 17 Abs. 1, lit. c) | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 18 Abs. 1 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 18 Abs. 2 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 18 Abs. 3 | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 18 Abs. 4 | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 18 Abs. 5 | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 18 Abs. 6 | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 19 | Titel geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 19 Abs. 1 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 19 Abs. 1, lit. a) | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 19 Abs. 1, lit. b) | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 19 Abs. 1, lit. c) | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 19 Abs. 1, lit. d) | eingefügt | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 19 Abs. 2 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 20 Abs. 1 | aufgehoben | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 21 Abs. 1 | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 21 Abs. 1, lit. a) | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 21 Abs. 1, lit. b) | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 21 Abs. 1, lit. c) | aufgehoben | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 21 Abs. 1, lit. d) | aufgehoben | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 21 Abs. 1, lit. e) | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 21 Abs. 2 | aufgehoben | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 28 Abs. 2, lit. a) | geändert | KB 21.09.2019 |
+| 18.09.2019 | 01.01.2020 | § 29 Abs. 2 | geändert | KB 21.09.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.09.2004 | 01.06.2005 | Erstfassung | KB 18.09.2004 |
+| § 2 Abs. 1 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 2 Abs. 1, lit. a) | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 2 Abs. 1, lit. b) | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 2 Abs. 1, lit. c) | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 5 Abs. 1 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 5 Abs. 1<sup>bis</sup> | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 5 Abs. 2 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 11 Abs. 1 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 11 Abs. 2 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
 | § 13 | 06.04.2011 | 01.02.2012 | aufgehoben | - |
+| § 17 Abs. 1 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 17 Abs. 1, lit. a) | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 17 Abs. 1, lit. b) | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 17 Abs. 1, lit. c) | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 18 Abs. 1 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 18 Abs. 2 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 18 Abs. 3 | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 18 Abs. 4 | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 18 Abs. 5 | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 18 Abs. 6 | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 19 | 18.09.2019 | 01.01.2020 | Titel geändert | KB 21.09.2019 |
+| § 19 Abs. 1 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 19 Abs. 1, lit. a) | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 19 Abs. 1, lit. b) | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 19 Abs. 1, lit. c) | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 19 Abs. 1, lit. d) | 18.09.2019 | 01.01.2020 | eingefügt | KB 21.09.2019 |
+| § 19 Abs. 2 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 20 Abs. 1 | 18.09.2019 | 01.01.2020 | aufgehoben | KB 21.09.2019 |
+| § 21 Abs. 1 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 21 Abs. 1, lit. a) | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 21 Abs. 1, lit. b) | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 21 Abs. 1, lit. c) | 18.09.2019 | 01.01.2020 | aufgehoben | KB 21.09.2019 |
+| § 21 Abs. 1, lit. d) | 18.09.2019 | 01.01.2020 | aufgehoben | KB 21.09.2019 |
+| § 21 Abs. 1, lit. e) | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 21 Abs. 2 | 18.09.2019 | 01.01.2020 | aufgehoben | KB 21.09.2019 |
 | § 22 Abs. 2<sup>bis</sup> | 17.03.2010 | 02.05.2010 | eingefügt | - |
+| § 28 Abs. 2, lit. a) | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
+| § 29 Abs. 2 | 18.09.2019 | 01.01.2020 | geändert | KB 21.09.2019 |
 | § 30 Abs. 1 | 07.12.2016 | 24.08.2017 | geändert | KB 10.12.2016 |
 | § 34 | 28.09.2008 | 01.04.2010 | totalrevidiert | - |
 
