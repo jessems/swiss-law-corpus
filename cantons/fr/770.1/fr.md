@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "fr"
-version: "2013-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/6073/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/7180/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'énergie
 
 (LEn)
 
-du 09.06.2000 (version entrée en vigueur le 01.08.2013)
+du 09.06.2000 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -57,6 +57,16 @@ Décrète:
 <sup>2</sup> Les aspects économiques sont notamment traités sur la base de calculs de rentabilité prenant en compte les coûts externes de l'énergie.
 
 <sup>3</sup> Si des dérogations doivent être accordées, elles sont liées à des charges ou des conditions particulières ou, à défaut, à des mesures compensatoires.
+
+###### Art. 3a Intérêt cantonal à l'utilisation des énergies renouvelables indigènes
+
+<sup>1</sup> L'utilisation des énergies renouvelables indigènes et leur développement revêtent un intérêt cantonal.
+
+<sup>2</sup> Lorsqu'une autorité doit statuer sur l'autorisation d'un projet de construction, d'agrandissement ou de rénovation, ou sur l'octroi d'une concession portant sur une installation valorisant les énergies renouvelables indigènes, l'intérêt cantonal attaché à la réalisation de ces projets doit être considéré comme équivalant aux autres intérêts cantonaux lors de la pesée des intérêts.
+
+<sup>3</sup> Le Conseil d'Etat fixe la taille et l'importance requise pour les installations de chauffage et de production d'électricité au bénéfice de l'intérêt cantonal. Pour ce faire, il tient compte de critères tels que la ressource valorisée, la puissance, la production ou la flexibilité de production dans le temps et en fonction des besoins du marché.
+
+<sup>4</sup> L'intérêt public des installations hydroélectriques et des éoliennes est régi uniquement par le droit fédéral.
 
 ###### Art. 4 Coordination et collaboration
 
@@ -156,6 +166,14 @@ Décrète:
 
 <sup>4</sup> Le certificat est communiqué aux acheteurs éventuels.
 
+###### Art. 11b Apport minimal d'énergie renouvelable pour les besoins en chaleur et en électricité des bâtiments
+
+<sup>1</sup> Les bâtiments à construire et les extensions (surélévations, annexes, etc.) doivent être érigés et équipés de sorte que les énergies non renouvelables ne couvrent pas plus de 70 % des besoins de chaleur admissibles pour le chauffage et l'eau chaude sanitaire.
+
+<sup>2</sup> Lors du renouvellement d'une installation de chauffage, les énergies non renouvelables ne doivent pas couvrir plus de 80 % des besoins de chaleur admissibles pour le chauffage et l'eau chaude sanitaire.
+
+<sup>3</sup> Les bâtiments à construire sont équipés de sorte que les besoins d'électricité soient couverts en partie par une source renouvelable.
+
 ###### Art. 12 Isolation thermique
 
 <sup>1</sup> Les constructions neuves, chauffées ou refroidies, doivent présenter des caractéristiques thermiques adéquates dans les domaines de l'isolation, de l'accumulation thermique et de la perméabilité de l'air.
@@ -186,11 +204,23 @@ Décrète:
 
 <sup>3</sup> Le Conseil d'Etat fixe les conditions particulières d'exploitation; il arrête notamment les possibilités de dérogation pour les bâtiments neufs à faible consommation d'énergie.
 
-###### Art. 15 Chauffage électrique
+###### Art. 15 Chauffage et chauffe-eau électriques
 
-<sup>1</sup> L'installation d'un chauffage électrique fixe à résistance est soumise à autorisation du Service.
+<sup>1</sup> Le montage d'un nouveau chauffage électrique fixe à résistance pour le chauffage ou l'appoint au chauffage des bâtiments est interdit.
 
-<sup>2</sup> Le Conseil d'Etat édicte les prescriptions d'exécution.
+<sup>2</sup> Le renouvellement complet ou partiel d'une installation de chauffage électrique fixe à résistance équipant un bâtiment est autorisé uniquement si:
+
+- a) les besoins en chaleur de la partie concernée par le renouvellement sont couverts au moins pour moitié par des énergies renouvelables, ou si
+- b) les besoins en électricité pour le chauffage de la partie concernée par le renouvellement sont couverts au moins pour moitié par de l'électricité produite sur le site même, au moyen d'une ressource renouvelable, ou si
+- c) le bâtiment se situe au moins en classe C du Certificat énergétique cantonal des bâtiments (CECB) pour ce qui concerne son enveloppe thermique.
+
+<sup>3</sup> Le montage d'un nouveau chauffe-eau électrique direct pour la production d'eau chaude sanitaire et le renouvellement d'un tel appareil ne sont autorisés que si:
+
+- a) pendant la période de chauffe, l'eau sanitaire est chauffée ou préchauffée avec le générateur de chaleur destiné au chauffage, ou si
+- b) l'eau chaude sanitaire est chauffée au moins pour 50 % avec des énergies renouvelables ou des rejets thermiques, ou si,
+- c) s'agissant d'un habitat collectif, le renouvellement est partiel et les conditions posées à la lettre a ou à la lettre b seront respectées au plus tard lors du renouvellement de la distribution intérieure d'eau potable.
+
+<sup>4</sup> Des dérogations peuvent être octroyées pour des installations provisoires, des installations de secours et des cas particuliers.
 
 ###### Art. 15a Eclairage
 
@@ -384,12 +414,23 @@ BL/AGS 2000 f 400 / d 373
 | 15.05.2013 | Art. 17 | modifié | 01.08.2013 | 2013_033 |
 | 15.05.2013 | Art. 18a | introduit | 01.08.2013 | 2013_033 |
 | 15.05.2013 | Art. 25 | abrogé | 01.08.2013 | 2013_033 |
+| 27.06.2019 | Art. 3a | introduit | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 11b | introduit | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 | titre modifié | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 al. 1 | modifié | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 al. 2 | modifié | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 al. 2, a) | introduit | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 al. 2, b) | introduit | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 al. 2, c) | introduit | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 al. 3 | introduit | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 al. 4 | introduit | 01.01.2020 | 2019_059 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.06.2000 | 01.10.2000 | BL/AGS 2000 f 400 / d 373 |
+| Art. 3a | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 5 | modifié | 13.11.2009 | 01.02.2010 | 2009_119 |
 | Art. 5 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 6 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
@@ -401,9 +442,18 @@ BL/AGS 2000 f 400 / d 373
 | Art. 9 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 10 | modifié | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
 | Art. 11a | introduit | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 11b | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 13 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 13a | introduit | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 15 | modifié | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 15 | titre modifié | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 al. 1 | modifié | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 al. 2 | modifié | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 al. 2, a) | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 al. 2, b) | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 al. 2, c) | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 al. 3 | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 al. 4 | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 15a | introduit | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 16 | modifié | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
 | Art. 16 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
@@ -422,6 +472,6 @@ BL/AGS 2000 f 400 / d 373
 | Art. 28 | modifié | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
 | Art. 29 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Actuellement: Direction de l'économie et de l'emploi.
+[^1]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 [^2]: Actuellement: Service de l'énergie.
 [^3]: Date d'entrée en vigueur: 1<sup>er</sup> octobre 2000 (ACE 26.09.2000).

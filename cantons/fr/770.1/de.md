@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/6073/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/7180/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (EnGe)
 
-vom 09.06.2000 (Fassung in Kraft getreten am 01.08.2013)
+vom 09.06.2000 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -57,6 +57,16 @@ beschliesst:
 <sup>2</sup> Die wirtschaftlichen Aspekte werden insbesondere auf der Grundlage von Rentabilitätsberechnungen unter Berücksichtigung der externen Energiekosten behandelt.
 
 <sup>3</sup> Allfällige Ausnahmebewilligungen werden mit besonderen Auflagen oder Bedingungen oder gegebenenfalls mit Ausgleichsmassnahmen verbunden.
+
+###### Art. 3a Kantonales Interesse an der Nutzung von einheimischen erneuerbaren Energien
+
+<sup>1</sup> Das kantonale Interesse an der Nutzung und Entwicklung einheimischer erneuerbarer Energien wird anerkannt.
+
+<sup>2</sup> Eine Behörde, die über die Bewilligung des Baus, der Erweiterung oder der Erneuerung einer Anlage zur Nutzung einheimischer erneuerbarer Energien oder über deren Konzessionierung entscheiden muss, betrachtet das kantonale Interesse an der Realisierung dieses Vorhabens bei der Interessenabwägung als gleichrangig mit anderen kantonalen Interessen.
+
+<sup>3</sup> Der Staatsrat legt für die Heiz- und Stromerzeugungsanlagen von kantonalem Interesse die erforderliche Grösse und Bedeutung fest. Er berücksichtigt dabei Kriterien wie verwertete Ressource, Leistung und Produktion sowie die Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren.
+
+<sup>4</sup> Das öffentliche Interesse an Wasser- und Windkraftanlagen wird allein durch Bundesrecht geregelt.
 
 ###### Art. 4 Koordination und Zusammenarbeit
 
@@ -156,6 +166,14 @@ beschliesst:
 
 <sup>4</sup> Der Gebäudeenergieausweis wird den Käuferinnen und Käufern vorgelegt.
 
+###### Art. 11b Mindestanteil an erneuerbaren Energien zur Deckung des Wärme- und Strombedarfs von Gebäuden
+
+<sup>1</sup> Neubauten und Erweiterungen von bestehenden Bauten (Aufstockung, Anbau usw.) müssen so gebaut und ausgerüstet werden, dass höchstens 70 % des zulässigen Wärmebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien gedeckt werden.
+
+<sup>2</sup> Bei der Erneuerung einer Heizanlage dürfen höchstens 80 % des zulässigen Wärmebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien gedeckt werden.
+
+<sup>3</sup> Neubauten müssen so ausgerüstet werden, dass der Strombedarf teilweise durch erneuerbare Energien gedeckt wird.
+
 ###### Art. 12 Wärmedämmung
 
 <sup>1</sup> Geheizte oder gekühlte Neubauten müssen in den Bereichen Wärmeschutz, Wärmespeicherung und Luftdurchlässigkeit angemessene thermische Eigenschaften aufweisen.
@@ -186,11 +204,23 @@ beschliesst:
 
 <sup>3</sup> Der Staatsrat legt die besonderen betrieblichen Anforderungen fest; er beschliesst insbesondere über die Möglichkeit von Ausnahmebewilligungen für Neubauten mit geringem Energieverbrauch.
 
-###### Art. 15 Elektroheizungen
+###### Art. 15 Elektroheizung und Elektroboiler
 
-<sup>1</sup> Ortsfeste elektrische Widerstandsheizungen dürfen nur mit Bewilligung des Amtes eingebaut werden.
+<sup>1</sup> Der Neueinbau ortsfester elektrischer Widerstandsheizungen für die Gebäudeheizung oder als Zusatzheizung ist verboten.
 
-<sup>2</sup> Der Staatsrat erlässt die Ausführungsvorschriften.
+<sup>2</sup> Die vollständige oder teilweise Erneuerung ortsfester elektrischer Widerstandsheizungen ist nur erlaubt, wenn
+
+- a) der Wärmebedarf des von der Erneuerung betroffenen Gebäudeteils mindestens zur Hälfte mit erneuerbaren Energien gedeckt wird; oder
+- b) der Strombedarf für die Beheizung des von der Erneuerung betroffenen Gebäudeteils mindestens zur Hälfte mit am Standort erzeugtem erneuerbarem Strom gedeckt wird; oder
+- c) das Gebäude bei der Gebäudehülle mindestens die GEAK-Klasse C (Gebäudeenergieausweis der Kantone) erreicht.
+
+<sup>3</sup> Der Neueinbau und die Erneuerung einer direkt-elektrischen Erwärmung des Warmwassers sind nur erlaubt, wenn
+
+- a) das Warmwasser während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird; oder
+- b) mindestens 50 % des Warmwassers mit erneuerbaren Energien oder Abwärme erwärmt werden; oder
+- c) bei einer teilweisen Erneuerung in einem Mehrfamilienhaus die Bedingungen nach Buchstaben a oder b spätestens bei der Erneuerung des hausinternen Trinkwasserverteilsystems eingehalten werden.
+
+<sup>4</sup> Ausnahmen können für provisorische Anlagen, Notanlagen und besondere Fälle gewährt werden.
 
 ###### Art. 15a Beleuchtung
 
@@ -384,12 +414,23 @@ BL/AGS 2000 f 400 / d 373
 | 15.05.2013 | Art. 17 | geändert | 01.08.2013 | 2013_033 |
 | 15.05.2013 | Art. 18a | eingefügt | 01.08.2013 | 2013_033 |
 | 15.05.2013 | Art. 25 | aufgehoben | 01.08.2013 | 2013_033 |
+| 27.06.2019 | Art. 3a | eingefügt | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 11b | eingefügt | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 | Titel geändert | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 Abs. 1 | geändert | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 Abs. 2 | geändert | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 Abs. 2, a) | eingefügt | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 Abs. 2, b) | eingefügt | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 Abs. 2, c) | eingefügt | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 Abs. 3 | eingefügt | 01.01.2020 | 2019_059 |
+| 27.06.2019 | Art. 15 Abs. 4 | eingefügt | 01.01.2020 | 2019_059 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.06.2000 | 01.10.2000 | BL/AGS 2000 f 400 / d 373 |
+| Art. 3a | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 5 | geändert | 13.11.2009 | 01.02.2010 | 2009_119 |
 | Art. 5 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 6 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
@@ -401,9 +442,18 @@ BL/AGS 2000 f 400 / d 373
 | Art. 9 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 10 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
 | Art. 11a | eingefügt | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 11b | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 13 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 13a | eingefügt | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 15 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 15 | Titel geändert | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 Abs. 1 | geändert | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 Abs. 2 | geändert | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 Abs. 2, a) | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 Abs. 2, b) | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 Abs. 2, c) | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 Abs. 3 | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
+| Art. 15 Abs. 4 | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 15a | eingefügt | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 16 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
 | Art. 16 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
@@ -422,6 +472,6 @@ BL/AGS 2000 f 400 / d 373
 | Art. 28 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
 | Art. 29 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Heute: Volkswirtschaftsdirektion.
+[^1]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 [^2]: Heute: Amt für Energie.
 [^3]: Datum des Inkrafttretens: 1. Oktober 2000 (StRB 26.09.2000).
