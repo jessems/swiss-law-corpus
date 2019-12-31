@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20191101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20191101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. November 2019)
+vom 24. Oktober 2007 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Ausländer- und Integrationsgesetz vom 16. Dezember 20051 (AIG)
@@ -4048,9 +4048,9 @@ b.
 
 Höchstzahlen für die Kantone: 2000
 Zürich
-392
+393
 Bern
-241
+240
 Luzern
 93
 Uri
@@ -4064,11 +4064,11 @@ Nidwalden
 Glarus
 9
 Zug
-43
+44
 Freiburg
 57
 Solothurn
-55
+54
 Basel-Stadt
 76
 Basel-Landschaft
@@ -4093,20 +4093,20 @@ Jura
 3
 116
 49
-132
+133
 52
-94
+93
 176
 67
-43
-143
+42
+144
 17
 
 Höchstzahl für den Bund: 2000
 
-2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2019 bis zum 31. Dezember
-2019.
-3. Die durch die Änderung vom 22. November 2017208 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2020 bis zum 31. Dezember
+2020.
+3. Die durch die Änderung vom 28. September 2018208 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 4. Die Höchstzahlen für Kurzaufenthaltsbewilligungen für Personen nach Artikel 19a werden insgesamt auf 3000 festgesetzt:
 1. Januar–31. März
@@ -4125,15 +4125,15 @@ werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 
 750
 
-5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2019 bis zum 31. Dezember
-2019 und werden quartalsweise freigegeben.
-6. Die durch die Änderung vom 22. November 2017 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2020 bis zum 31. Dezember
+2020 und werden quartalsweise freigegeben.
+6. Die durch die Änderung vom 28. September 2018 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
 207
 
-Fassung gemäss Ziff. I der V vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3347).
-208 AS 2017 6539
+Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 4289).
+208 AS 2018 3347
 
 60
 
@@ -4153,9 +4153,9 @@ b.
 
 Höchstzahlen für die Kantone: 1250
 Zürich
-245
+246
 Bern
-151
+150
 Luzern
 58
 Uri
@@ -4175,7 +4175,7 @@ Freiburg
 Solothurn
 34
 Basel-Stadt
-48
+47
 Basel-Landschaft
 37
 
@@ -4196,22 +4196,22 @@ Jura
 11
 6
 2
-72
+73
 31
 83
-32
-59
+33
+58
 110
 42
-27
-89
+26
+90
 11
 
 Höchstzahl für den Bund: 3250
 
-2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2019 bis zum 31. Dezember
-2019.
-3. Die durch die Änderung vom 22. November 2017210 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2020 bis zum 31. Dezember
+2020.
+3. Die durch die Änderung vom 28. September 2018210 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 4. Die Höchstzahlen für Aufenthaltsbewilligungen für Personen nach Artikel 20a
 werden insgesamt auf 500 festgesetzt:
@@ -4231,15 +4231,15 @@ werden insgesamt auf 500 festgesetzt:
 
 125
 
-5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2019 bis zum 31. Dezember
-2019 und werden quartalsweise freigegeben.
-6. Die durch die Änderung vom 22. November 2017 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2020 bis zum 31. Dezember
+2020 und werden quartalsweise freigegeben.
+6. Die durch die Änderung vom 28. September 2018 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
 209
 
-Fassung gemäss Ziff. I der V vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3347).
-210 AS 2017 6539
+Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 4289).
+210 AS 2018 3347
 
 61
 
