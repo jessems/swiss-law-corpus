@@ -3,146 +3,150 @@ jurisdiction: "AI"
 number: "935.111"
 title: "Standeskommissionsbeschluss über den Fonds für die Tourismusförderung"
 lang: "de"
-version: "2004-08-16"
-source: "https://ai.clex.ch/api/de/texts_of_law/935.111/versions/1423/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/935.111/versions/2123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/777"
 format: "lexwork"
 ---
 
 935.111
 
-Standeskommissionsbeschluss über den Fonds für die Tourismusförderung \*
+Standeskommissionsbeschluss über den Fonds für die Tourismusförderung
 
-vom 23.11.1999 (Stand 16.08.2004)
+(StKB Tourismusförderung)
+
+vom 05.11.2019 (Stand 01.01.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
-gestützt auf Art. 8 Abs. 1 des Tourismusförderungsgesetzes vom 25. April 1999 (TFG), \*
+gestützt auf Art. 24 Abs. 3 des Tourismusförderungsgesetzes vom 28. April 2019 (TFG) und Art. 2 der Tourismusförderungsverordnung vom 21. Oktober 2019 (TFV),
 
 beschliesst:
 
-# I. Organisation
+# I. Allgemeines
 
-###### Art. 1 \* Fonds
+###### Art. 1 Fonds
 
-<sup>1</sup> Der Fonds für die Tourismusförderung (nachfolgend Fonds genannt) ist ein zweckgebundenes Vermögen des Kantons Appenzell I.Rh., das gemäss den Bestimmungen von Art. 5 ff. TFG zu verwalten und verwenden ist.
+<sup>1</sup> Der Fonds für die Tourismusförderung ist ein zweckgebundenes Vermögen des Kantons Appenzell I.Rh., das gemäss den Bestimmungen über den Fonds im Tourismusförderungsgesetz (TFG) zu verwalten und verwenden ist.
 
-###### Art. 2 Volkswirtschaftsdepartement
+<sup>2</sup> Er ist Teil der Staatsrechnung.
 
-<sup>1</sup> Das Volkswirtschaftsdepartement (nachfolgend Departement genannt) verwaltet den Fonds. \*
+###### Art. 2 Zuständigkeiten
 
-<sup>2</sup> Es entscheidet über die Vergabe von Beiträgen.
+<sup>1</sup> Die Standeskommission übt die Aufsicht über den Fonds aus und entscheidet über die Vergabe von Beiträgen ab Fr. 10‘000.--.
 
-###### Art. 3 Rechnungslegung
+<sup>2</sup> Das Volkswirtschaftsdepartement verwaltet den Fonds und entscheidet über die Vergabe von Beiträgen bis Fr. 10'000.--.
 
-<sup>1</sup> Der Fonds ist ein Teil der Staatsrechnung.
+<sup>3</sup> Zuständige Stelle im Sinne der Tourismusförderungsgesetzgebung ist das Amt für Wirtschaft, soweit in diesem Beschluss nichts Anderes geregelt ist.
+
+###### Art. 3 Veranlagung
+
+<sup>1</sup> Die Veranlagung und den Einzug der Einzelkurtaxe samt dem Inkasso fälliger Forderungen nimmt der Verein Appenzellerland Tourismus AI im Auftrag und Namen des Kantons vor. Inhalt und Eröffnung der Veranlagungsverfügung richten sich sinngemäss nach der kantonalen Verwaltungsverfahrensgesetzgebung. \*
+
+<sup>2</sup> Die übrigen Beiträge erhebt das Amt für Wirtschaft.
+
+<sup>3</sup> Die Angaben gemäss Selbstdeklaration werden überprüft und falls notwendig angepasst.
+
+###### Art. 4 Weisungen
+
+<sup>1</sup> Das Departement kann für die Erhebung Weisungen erteilen und die nötigen Auskünfte und Belege verlangen.
+
+<sup>2</sup> Die von Dritten erhobenen Beiträge werden dem Kanton quartalsweise in vollem Umfang abgeliefert.
+
+<sup>3</sup> Der Verein Appenzellerland Tourismus AI informiert das Departement bis zum 15. jeden Monats über den Stand bei den Zahlungseingängen, Fakturen und Mahnungen per Ende des Vormonats.
+
+<sup>4</sup> Er ist in Koordination mit dem Departement für die vollständige Erfassung, die ständige Aktualisierung und die Korrektheit der Meldungen verantwortlich.
+
+###### Art. 5 Meldepflicht
+
+<sup>1</sup> Die Beherbergenden melden sämtliche Übernachtungen. Wurde für eine Übernachtung keine Kurtaxe erhoben, ist der Befreiungsgrund anzugeben.
+
+<sup>2</sup> Die Meldung erfolgt an den Verein Appenzellerland Tourismus AI monatlich für Einzelkurtaxen.
+
+<sup>3</sup> Die Meldung erfolgt an das Amt für Wirtschaft innerhalb von drei Wochen seit Nutzungsbeginn oder, bei fortgesetzter Nutzung, nach Aufforderung für Jahrespauschalen.
+
+<sup>4</sup> Die Meldung erfolgt an das Amt für Wirtschaft innerhalb von zwei Monaten seit Eröffnung des Geschäftsbetriebs oder der Betriebsstätte für Tourismusförderungsabgaben.
 
 # II. Mittelherkunft
 
-###### Art. 4 Beiträge des Kantons
+###### Art. 6 Beiträge des Kantons
 
-<sup>1</sup> Der Kanton nimmt die Fondseinlage zu Lasten der Laufenden Rechnung zu Beginn des Kalenderjahres vor.
+<sup>1</sup> Die Fondseinlage zu Lasten der Staatsrechnung erfolgt zu Beginn des Kalenderjahres.
 
-###### Art. 5 Beiträge der Beherbergungsbetriebe
+###### Art. 7 Beiträge der Gäste (Kurtaxe)
 
-<sup>1</sup> Die Beiträge der Beherbergungsbetriebe werden quartalsweise in Rechnung gestellt.
+<sup>1</sup> Die Einzelkurtaxen werden den Beherbergenden quartalsweise in Rechnung gestellt. In strittigen Fällen wird eine begründete Verfügung erlassen.
 
-###### Art. 6 Beiträge der Gastwirtschaftsbetriebe
+<sup>2</sup> Die Jahrespauschalen werden jährlich veranlagt und in Rechnung gestellt.
 
-<sup>1</sup> Die Beiträge der Gastwirtschaftsbetriebe werden zu Beginn des Kalenderjahres in Rechnung gestellt.
+###### Art. 8 Tourismusförderungsabgaben
 
-###### Art. 7 Beiträge der tourismusinteressierten Betriebe
+<sup>1</sup> Die Tourismusförderungsabgaben werden jährlich veranlagt und in Rechnung gestellt.
 
-<sup>1</sup> Die Beiträge der Unternehmen und Betriebe im Sinne von Art. 13 TFG werden zu Beginn des Kalenderjahres in Rechnung gestellt.
+# III. Mittelverwendung
 
-# III. Inkasso durch Dritte
+###### Art. 9 Gesuchsunterlagen
 
-###### Art. 8 \* Beauftragte
+<sup>1</sup> Gesuchstellerinnen und Gesuchsteller haben dem Amt für Wirtschaft ein begründetes und unterzeichnetes Gesuch mit konkretem Antrag einzureichen sowie:
 
-<sup>1</sup> Mit dem Inkasso der Beiträge gemäss Art. 5–7 dieses Beschlusses werden beauftragt:
+- a) bei Beiträgen an Organisationen einschliesslich Tourismusorganisationen ein Budget mit Erläuterungen;
+- b) bei Projektbeiträgen ein Budget samt Offerten für Drittaufträge.
 
-- a) der Verein Appenzellerland Tourismus AI für den innern Landesteil;
-- b) die Bezirksverwaltung Oberegg für den äussern Landesteil.
+<sup>2</sup> Gesuchstellerinnen und Gesuchsteller erteilen die notwendigen Auskünfte und reichen auf Verlangen weitere Unterlagen und Berichte ein. Die Unterlagen können zur fachlichen Beurteilung an kantonale Amtsstellen und Externe weitergeben werden.
 
-###### Art. 9 Grundsatz
+###### Art. 10 Formelle Kriterien
 
-<sup>1</sup> Auch bei Inkasso durch Dritte erfolgt die Rechnungsstellung im Namen und auf Rechnung des Departements.
+<sup>1</sup> Gesuche für das folgende Jahr sind bis am 31. August einzureichen, soweit eine Leistungsvereinbarung nichts Anderes festlegt.
 
-###### Art. 10 Vorgaben
+<sup>2</sup> Für Kosten, die vor der Gesuchseinreichung angefallen sind, werden keine Beiträge geleistet.
 
-<sup>1</sup> Mit dem Inkasso beauftragte Dritte haben sich an Terminvorgaben des Departements zu halten.
-
-###### Art. 11 Information, Verantwortlichkeit
-
-<sup>1</sup> Sie informieren das Departement bis zum 15. des Monats über den Stand der Arbeiten per Ende des Vormonats (Zahlungseingänge, Fakturen, Mahnungen) pro Kategorie.
-
-<sup>2</sup> Sie sind in Koordination mit dem Departement für die vollständige Erfassung, die ständige Aktualisierung und die Richtigkeit der Angaben verantwortlich.
-
-###### Art. 12 Entschädigung
-
-<sup>1</sup> Ihr Arbeitsanfall wird mit 2–4% der daraus resultierenden Beiträge entschädigt.
-
-<sup>2</sup> Entschädigungen, Spesen und Auslagen werden vom Departement festgelegt und zu Lasten des Fonds vergütet.
-
-# IV. Mittelverwendung
-
-###### Art. 13 Gesuchsunterlagen
-
-<sup>1</sup> Gesuchsteller[^1] haben die folgenden Unterlagen einzureichen:
-
-- a) begründetes Gesuch mit konkretem Antrag;
-- b) bei Betriebsbeiträgen: Budget mit Erwägungen;
-- c) bei Projektbeiträgen: Kostenvoranschlag, Offerten bei Drittaufträgen.
-
-<sup>2</sup> Weitere Unterlagen können eingefordert werden.
-
-###### Art. 14 Formelle Kriterien
-
-<sup>1</sup> Gesuche für das folgende Jahr sind bis am 31. August einzureichen.
-
-<sup>2</sup> Für Projektkosten, die vor der Gesuchseinreichung angefallen sind, werden keine Beiträge geleistet.
-
-###### Art. 15 Materielle Kriterien
+###### Art. 11 Materielle Kriterien
 
 <sup>1</sup> Die Höhe der Beiträge richtet sich nach den folgenden Kriterien:
 
-- a) Einhaltung der Grundsätze von Art. 3 TFG;
+- a) Einhaltung der Grundsätze von Art. 2 TFG;
 - b) tourismuswirtschaftliche Relevanz des Gesuchs;
 - c) Verfügbarkeit der Fondsmittel.
 
-###### Art. 16 Auszahlung
+###### Art. 12 Bedingungen und Auflagen
+
+<sup>1</sup> Die Vergabe von Beiträgen kann mit Bedingungen und Auflagen verbunden werden. Namentlich kann sie von Eigenleistungen und von Leistungen Dritter abhängig gemacht werden.
+
+###### Art. 13 Auszahlung
 
 <sup>1</sup> Die Auszahlung erfolgt:
 
 - a) bei Projekten und Veranstaltungen nach Vorlage einer detaillierten Schlussabrechnung;
-- b) für Betriebsbeiträge nach Vorlage eines genehmigten Budgets; in der Regel zu Beginn des Geschäftsjahres, allenfalls in Tranchen.
+- b) für Beiträge an Organisationen einschliesslich Tourismusorganisationen nach Vorlage eines genehmigten Budgets, in der Regel zu Beginn des Geschäftsjahres, allenfalls in Tranchen.
 
-###### Art. 17 Inkrafttreten
+<sup>2</sup> In begründeten Fällen kann die Auszahlung nach einem gutheissenden Entscheid vor Projekt- oder Veranstaltungsabschluss erfolgen. Sie darf die Höhe von 80% des bewilligten Betrages nicht übersteigen.
 
-<sup>1</sup> Der Beschluss tritt nach Annahme durch die Standeskommission am 1. Januar 2000 in Kraft.
+###### Art. 14 Kontrolle
 
-cGS -
+<sup>1</sup> Das Amt für Wirtschaft kontrolliert mit geeigneten Massnahmen die Verwendung der geleisteten Beiträge.
+
+# IV. Schlussbestimmungen
+
+###### Art. 15 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Standeskommissionsbeschluss über den Fonds für die Tourismusförderung vom 23. November 1999 wird aufgehoben.
+
+###### Art. 16 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2020 in Kraft.
+
+cGS 2019-38
 
 # Änderungstabelle – Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| 23.11.1999 | 01.01.2000 | Erlass | Erstfassung | - |
-| 16.08.2004 | 16.08.2004 | Erlasstitel | geändert | - |
-| 16.08.2004 | 16.08.2004 | Ingress | geändert | - |
-| 16.08.2004 | 16.08.2004 | Art. 1 | geändert | - |
-| 16.08.2004 | 16.08.2004 | Art. 2 Abs. 1 | geändert | - |
-| 16.08.2004 | 16.08.2004 | Art. 8 | geändert | - |
+| 05.11.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-38 |
+| 17.03.2020 | 01.01.2020 | Art. 3 Abs. 1 | geändert | 2020-7 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| Erlass | 23.11.1999 | 01.01.2000 | Erstfassung | - |
-| Erlasstitel | 16.08.2004 | 16.08.2004 | geändert | - |
-| Ingress | 16.08.2004 | 16.08.2004 | geändert | - |
-| Art. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
-| Art. 2 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
-| Art. 8 | 16.08.2004 | 16.08.2004 | geändert | - |
-
-[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+| Erlass | 05.11.2019 | 01.01.2020 | Erstfassung | 2019-38 |
+| Art. 3 Abs. 1 | 17.03.2020 | 01.01.2020 | geändert | 2020-7 |
