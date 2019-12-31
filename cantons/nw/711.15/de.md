@@ -3,81 +3,72 @@ jurisdiction: "NW"
 number: "711.15"
 title: "Einführungsverordnung zur Bundesgesetzgebung zum Schutz vor Passivrauchen"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/181393/de"
+version: "2020-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/711.15/versions/597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32149"
-format: "pdf"
+format: "lexwork"
 ---
 
 711.15
-Einführungsverordnung
-zur Bundesgesetzgebung zum Schutz vor
-Passivrauchen
+
+Einführungsverordnung<br>zur Bundesgesetzgebung zum Schutz vor Passivrauchen
+
 (Kantonale Passivrauchschutzverordnung, kPRSV)
-vom 12. Januar 20101
 
-De r Regieru ngsr a t von Nidwal den,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung der Bundesgesetzgebung zum Schutz vor Passivrauchen2,
-b e sch li e s st:
-§1
+vom 12.01.2010 (Stand 01.01.2020)
 
-Direktion
+Der Regierungsrat von Nidwalden,
 
-Die Direktion übt die Aufsicht über den Vollzug der Bundesgesetzgebung zum Schutz vor Passivrauchen2 aus.
-§2
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung der Bundesgesetzgebung zum Schutz vor Passivrauchen[^1],
 
-Amt für Wirtschaft und Standortentwicklung
+beschliesst:
 
-Das Amt für Wirtschaft und Standortentwicklung ist die zuständige
-kantonale Behörde im Sinne der Bundesgesetzgebung zum Schutz vor
-Passivrauchen2.
-1
+###### § 1 Direktion
 
-Es ist für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer andern Instanz zugewiesen sind, insbesondere für die
-Bewilligung von Raucherlokalen.
-2
+<sup>1</sup> Die Direktion übt die Aufsicht über den Vollzug der Bundesgesetzgebung zum Schutz vor Passivrauchen[^2] aus.
 
-3
+###### § 2 Amt \*
 
-Es arbeitet mit weiteren kantonalen Ämtern zusammen.
+<sup>1</sup> Das Amt ist die zuständige kantonale Behörde im Sinne der Bundesgesetzgebung zum Schutz vor Passivrauchen. \*
 
-§3
+<sup>2</sup> Es ist für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer andern Instanz zugewiesen sind, insbesondere für die Bewilligung von Raucherlokalen.
 
-Gesuche
+<sup>3</sup> Es arbeitet mit weiteren kantonalen Ämtern zusammen.
 
-Gesuche sind mit den erforderlichen Unterlagen und Angaben beim
-Amt für Wirtschaft und Standortentwicklung einzureichen.
-1
+###### § 3 Gesuche
 
-Dieses kann bei der gesuchstellenden Person weitere Informationen
-einfordern.
-2
+<sup>1</sup> Gesuche sind mit den erforderlichen Unterlagen und Angaben beim Amt einzureichen. \*
 
-Stand: 1. Juni 2010
+<sup>2</sup> Dieses kann bei der gesuchstellenden Person weitere Informationen einfordern.
 
-1
+###### § 4 Änderung bisherigen Rechts
 
-711.15
-§4
+<sup>1</sup> Der Anhang zur Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^3] wird wie folgt geändert: …
 
-Kantonale Passivrauchschutzverordnung, kPRSV
+###### § 5 Inkrafttreten
 
-Änderung bisherigen Rechts
-
-Der Anhang zur Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über
-die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)3 wird wie folgt geändert: ...
-§5
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Mai 2010 in Kraft.
-____________________
-1
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 2010 in Kraft.
 
 A 2010, 72
-SR 818.31, 818.311
-3
-NG 152.11
-2
 
-2
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 12.01.2010 | 01.05.2010 | Erlass | Erstfassung | A 2010, 72 |
+| 10.12.2019 | 01.01.2020 | § 2 | Titel geändert | A 2019, 2233 |
+| 10.12.2019 | 01.01.2020 | § 2 Abs. 1 | geändert | A 2019, 2233 |
+| 10.12.2019 | 01.01.2020 | § 3 Abs. 1 | geändert | A 2019, 2233 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.01.2010 | 01.05.2010 | Erstfassung | A 2010, 72 |
+| § 2 | 10.12.2019 | 01.01.2020 | Titel geändert | A 2019, 2233 |
+| § 2 Abs. 1 | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2233 |
+| § 3 Abs. 1 | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2233 |
+
+[^1]: SR 818.31, 818.311
+[^2]: SR 818.31, 818.311
+[^3]: NG 152.11
