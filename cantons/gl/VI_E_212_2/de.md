@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/212/2"
 title: "Verordnung über die Jagdausbildung"
 lang: "de"
-version: "2018-05-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/212/2/versions/2016/show_as_json"
+version: "2020-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/212/2/versions/2134/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Jagdausbildung \*
 
 (Jagdausbildungsverordnung, JAV)
 
-Vom 02.04.2013 (Stand 01.05.2018)
+Vom 02.04.2013 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -146,6 +146,8 @@ beschliesst:
 
 <sup>6</sup> Die Teilnahme an den praktischen Ausbildungstagen und am theoretischen Ausbildungsteil wird in einem Leistungsheft testiert.
 
+<sup>7</sup> Die für die Lebensmittelsicherheit und Tiergesundheit verantwortliche Stelle legt den Inhalt des Ausbildungsteils «Wildbrethygiene» nach Absatz 2 Buchstabe g fest. \*
+
 ###### Art. 9 Unterbruch des Jagdlehrgangs
 
 <sup>1</sup> Unterbricht ein Jagdlehrgänger den Jagdlehrgang freiwillig oder wird er aufgrund von Versäumnissen (Art. 11 Abs. 2) nicht zu Teilprüfungen zugelassen, so kann er den Jagdlehrgang zu einem späteren Zeitpunkt fortsetzen. Er muss sich gemäss Artikel 7 neu anmelden. \*
@@ -175,7 +177,9 @@ beschliesst:
 <sup>2</sup> Unter folgenden Voraussetzungen werden Absolventen zu den Teilprüfungen zugelassen: \*
 
 - a. \* Praktische Teilprüfung: höchstens ein versäumter Ausbildungsanlass, der im Rahmen des Jagdlehrgangs organisiert wird, gemäss Artikel 8 Absatz 2 Buchstaben a und b;
-- b. \* Theoretische Teilprüfung: höchstens zwei versäumte Ausbildungsanlässe, die im Rahmen des Jagdlehrganges organisiert werden, gemäss Artikel 8 Absatz 2 Buchstaben f–m und höchstens drei versäumte Kursabende im theoretischen Ausbildungsteil gemäss Artikel 8 Absatz 5 Buchstaben a–e.
+- b. \* Theoretische Teilprüfung:
+  -  höchstens zwei versäumte Ausbildungsanlässe, die im Rahmen des Jagdlehrganges organisiert werden, gemäss Artikel 8 Absatz 2 Buchstaben f, i–m und höchstens drei versäumte Kursabende im theoretischen Ausbildungsteil gemäss Artikel 8 Absatz 5 Buchstaben a–e;
+  -  zwingend obligatorisch ist der Besuch des theoretischen und praktischen Ausbildungsteils «Wildbrethygiene» nach Artikel 8 Absatz 2 Buchstabe g. Kann dieser Ausbildungsteil nicht im Rahmen des Jagdlehrgangs besucht werden, so kann ein gleichwertiger Ausbildungsteil in einem anderen Kanton abgelegt werden. Die Teilnahme ist vom Kursanbieter schriftlich zu bestätigen. Die für die Lebensmittelsicherheit und Tiergesundheit verantwortliche Stelle entscheidet über die Gleichwertigkeit des Ausbildungsteils.
 
 <sup>3</sup> Für Wiederholungen von Teilprüfungen ist vorbehältlich von Artikel 9 Absatz 2 eine erneute Anmeldung gemäss Artikel 7 erforderlich.
 
@@ -291,6 +295,10 @@ SBE 2013 12
 | 24.04.2018 | 01.05.2018 | Art. 11 Abs. 2, b. | eingefügt | SBE 2018 08 |
 | 24.04.2018 | 01.05.2018 | Art. 13 Abs. 1 | geändert | SBE 2018 08 |
 | 24.04.2018 | 01.05.2018 | Art. 13 Abs. 4 | eingefügt | SBE 2018 08 |
+| 26.11.2019 | 01.01.2020 | Art. 8 Abs. 7 | eingefügt | SBE 2019 38 |
+| 26.11.2019 | 01.01.2020 | Art. 11 Abs. 2, b. | geändert | SBE 2019 38 |
+| 26.11.2019 | 01.01.2020 | Art. 11 Abs. 2, b., 1. | eingefügt | SBE 2019 38 |
+| 26.11.2019 | 01.01.2020 | Art. 11 Abs. 2, b., 2. | eingefügt | SBE 2019 38 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -324,12 +332,16 @@ SBE 2013 12
 | Art. 8 Abs. 5, c. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
 | Art. 8 Abs. 5, d. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
 | Art. 8 Abs. 5, e. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 7 | 26.11.2019 | 01.01.2020 | eingefügt | SBE 2019 38 |
 | Art. 9 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
 | Art. 9 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
 | Art. 9 Abs. 3 | 24.04.2018 | 01.05.2018 | eingefügt | SBE 2018 08 |
 | Art. 11 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
 | Art. 11 Abs. 2, a. | 24.04.2018 | 01.05.2018 | eingefügt | SBE 2018 08 |
 | Art. 11 Abs. 2, b. | 24.04.2018 | 01.05.2018 | eingefügt | SBE 2018 08 |
+| Art. 11 Abs. 2, b. | 26.11.2019 | 01.01.2020 | geändert | SBE 2019 38 |
+| Art. 11 Abs. 2, b., 1. | 26.11.2019 | 01.01.2020 | eingefügt | SBE 2019 38 |
+| Art. 11 Abs. 2, b., 2. | 26.11.2019 | 01.01.2020 | eingefügt | SBE 2019 38 |
 | Art. 13 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
 | Art. 13 Abs. 4 | 24.04.2018 | 01.05.2018 | eingefügt | SBE 2018 08 |
 
