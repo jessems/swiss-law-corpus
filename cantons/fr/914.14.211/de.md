@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.14.211"
 title: "Verordnung über die Bieneninspektorinnen und Bieneninspektoren"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.14.211/versions/5698/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.14.211/versions/6889/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6523"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Bieneninspektorinnen und Bieneninspektoren
 
-vom 20.12.2012 (Fassung in Kraft getreten am 01.01.2013)
+vom 20.12.2012 (Fassung in Kraft getreten am 01.01.2020)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -77,7 +77,10 @@ beschliesst:
 
 ###### Art. 10 Entlöhnung und Entschädigung
 
-<sup>1</sup> Die Entlöhnung der Inspektorinnen und Inspektoren für allgemeine Tätigkeiten beträgt brutto 35 Franken pro Stunde inkl. Ferienentschädigung, 13. Monatslohn und Feiertagsentschädigung.
+<sup>1</sup> Die Entlöhnung der Inspektorinnen und Inspektoren inkl. Ferienentschädigung, 13. Monatslohn und Feiertagsentschädigung beträgt:
+
+- a) brutto 35 Franken pro Stunde für allgemeine ordentliche Tätigkeiten;
+- b) brutto 60 Franken pro Stunde für spezifische und technische Tätigkeiten wie Primärproduktionskontrollen.
 
 <sup>2</sup> Zudem wird eine Reiseentschädigung gemäss dem Reglement über das Staatspersonal ausbezahlt.
 
@@ -98,9 +101,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 20.12.2012 | Erlass | Grunderlass | 01.01.2013 | 2012_134 |
+| 16.07.2021 | Art. 10 Abs. 1 | geändert | 01.01.2020 | 2021_089 |
+| 16.07.2021 | Art. 10 Abs. 1, a) | eingefügt | 01.01.2020 | 2021_089 |
+| 16.07.2021 | Art. 10 Abs. 1, b) | eingefügt | 01.01.2020 | 2021_089 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 20.12.2012 | 01.01.2013 | 2012_134 |
+| Art. 10 Abs. 1 | geändert | 16.07.2021 | 01.01.2020 | 2021_089 |
+| Art. 10 Abs. 1, a) | eingefügt | 16.07.2021 | 01.01.2020 | 2021_089 |
+| Art. 10 Abs. 1, b) | eingefügt | 16.07.2021 | 01.01.2020 | 2021_089 |

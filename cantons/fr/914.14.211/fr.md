@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.14.211"
 title: "Verordnung über die Bieneninspektorinnen und Bieneninspektoren"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.14.211/versions/5698/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.14.211/versions/6889/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6523"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur les inspecteurs et inspectrices des ruchers
 
-du 20.12.2012 (version entrée en vigueur le 01.01.2013)
+du 20.12.2012 (version entrée en vigueur le 01.01.2020)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -77,7 +77,10 @@ Adopte ce qui suit:
 
 ###### Art. 10 Rémunération et indemnité
 
-<sup>1</sup> La rémunération allouée aux inspecteurs et inspectrices est de 35 francs bruts l'heure pour les activités générales ordinaires, incluant la part des vacances, le treizième salaire et la part des jours fériés.
+<sup>1</sup> La rémunération allouée aux inspecteurs et inspectrices, incluant la part des vacances, le treizième salaire et la part des jours fériés, est de:
+
+- a) 35 francs bruts l'heure pour les activités générales ordinaires;
+- b) 60 francs bruts l'heure pour les activités spécifiques et techniques comme les contrôles de la production primaire.
 
 <sup>2</sup> Une indemnité de déplacement conforme au règlement du personnel de l'Etat est versée en sus.
 
@@ -98,9 +101,15 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 20.12.2012 | Acte | acte de base | 01.01.2013 | 2012_134 |
+| 16.07.2021 | Art. 10 al. 1 | modifié | 01.01.2020 | 2021_089 |
+| 16.07.2021 | Art. 10 al. 1, a) | introduit | 01.01.2020 | 2021_089 |
+| 16.07.2021 | Art. 10 al. 1, b) | introduit | 01.01.2020 | 2021_089 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 20.12.2012 | 01.01.2013 | 2012_134 |
+| Art. 10 al. 1 | modifié | 16.07.2021 | 01.01.2020 | 2021_089 |
+| Art. 10 al. 1, a) | introduit | 16.07.2021 | 01.01.2020 | 2021_089 |
+| Art. 10 al. 1, b) | introduit | 16.07.2021 | 01.01.2020 | 2021_089 |
