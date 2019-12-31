@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "787"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2016-02-15"
-source: "https://www.lexfind.ch/tolv/59241/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11210"
 format: "pdf"
 ---
@@ -12,13 +12,14 @@ format: "pdf"
 Nr. 787
 Verordnung
 über die Schifffahrt
-vom 18. Februar 2011 (Stand 15. Februar 2016)
+vom 18. Februar 2011 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober
-19751, auf Artikel 165 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung) vom 8. November 19782, auf § 2 des Gesetzes über
-die Wasserrechte vom 2. März 18753 sowie auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 19904,
-auf Antrag des Justiz- und Sicherheitsdepartementes,
+19751, auf Artikel 165 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung) vom 8. November 19782, auf § 5 Absatz 1 des
+Wasserbaugesetzes vom 17. Juni 20193 sowie auf § 23 Absatz 1 des Gesetzes über den
+Natur- und Landschaftsschutz vom 18. September 19904,
+auf Antrag des Justiz- und Sicherheitsdepartementes, *
 beschliesst:
 
 1 Gemeinsame Bestimmungen
@@ -26,23 +27,28 @@ beschliesst:
 § 1
 
 Zweck
-Die Verordnung regelt den Vollzug des Binnenschifffahrtsrechtes des Bundes sowie die
-Benützung der luzernischen Gewässer durch Schiffe und legt die Zuständigkeiten fest.
+Die Verordnung regelt den Vollzug des Binnenschifffahrtsrechtes des Bundes sowie
+die Benützung der luzernischen Gewässer durch Schiffe und legt die Zuständigkeiten
+fest.
+1
+
+§ 2
+
+Geltungsbereich
+Die Verordnung gilt auf den öffentlichen Gewässern des Kantons Luzern, soweit nicht
+interkantonale Vereinbarungen Anwendung finden.
 1
 
 1
 2
 3
-
 4
 
 *
 
 SR 747.201
 SR 747.201.1
-G VI 123 und Z III 347. § 2 des Gesetzes über die Wasserrechte vom 2. März 1875 lautet:«¹ Die öffentlichen Gewässer bilden ein zur allgemeinen Benutzung bestimmtes Gemeingut. ² Die Regelung
-dieser Benutzung und die Festsetzung besonderer Beschränkungen derselben stehen dem Regierungsrat zu. ³ Er erlässt zu diesem Behufe Schiffahrts- und Flussverordnungen sowie auch andere
-zum Schutze der öffentlichen Gewässer und ihrer Ufer erforderliche Anordnungen.»
+SRL Nr. 760
 SRL Nr. 709a
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
@@ -52,13 +58,6 @@ G 2011 87
 
 Nr. 787
 
-§ 2
-
-Geltungsbereich
-Die Verordnung gilt auf den öffentlichen Gewässern des Kantons Luzern, soweit nicht
-interkantonale Vereinbarungen Anwendung finden.
-1
-
 2
 
 Öffentliche Gewässer im Sinn dieser Verordnung sind alle stehenden oder fliessenden
@@ -67,22 +66,24 @@ Gewässer, die sich für die Schifffahrt eignen und an denen bezüglich der Schi
 § 3
 
 Zuständigkeiten
-Das Justiz- und Sicherheitsdepartement übt die Aufsicht über die Schifffahrt im Kanton
-Luzern aus. Es kann Weisungen erlassen.
+Das Justiz- und Sicherheitsdepartement übt die Aufsicht über die Schifffahrt im
+Kanton Luzern aus. Es kann Weisungen erlassen.
 1
 
 2
 
-Schifffahrtsbehörde ist das Strassenverkehrsamt. Dieses ist, vorbehältlich anderslautender Bestimmungen, zuständig für den Vollzug aller eidgenössischen und kantonalen Vorschriften über die Binnenschifffahrt.
+Schifffahrtsbehörde ist das Strassenverkehrsamt. Dieses ist, vorbehältlich anderslautender Bestimmungen, zuständig für den Vollzug aller eidgenössischen und kantonalen
+Vorschriften über die Binnenschifffahrt.
 3
 
-Die Luzerner Polizei sorgt für die öffentliche Sicherheit, Ruhe und Ordnung auf den
-Gewässern. Sie bewilligt die Durchführung nautischer Veranstaltungen nach Artikel 72
-der eidgenössischen Binnenschifffahrtsverordnung vom 8. November 19785, erteilt in
-Einzelfällen Sonderbewilligungen für Veranstaltungen auf den Gewässern und stellt
-Schiffe gemäss § 19 sicher.
-Die Dienststelle Raum und Wirtschaft 6 bewilligt Standplätze sowie Anlege- oder Gästeplätze.
+Die Luzerner Polizei *
+a. * sorgt für die öffentliche Sicherheit und Ordnung auf den Gewässern,
+b. * bewilligt die Durchführung nautischer Veranstaltungen nach Artikel 72 der eidgenössischen Binnenschifffahrtsverordnung vom 8. November 19785,
+c. * erteilt in Einzelfällen Sonderbewilligungen für Veranstaltungen auf den Gewässern,
+d. * stellt Schiffe gemäss § 19 sicher,
+e. * erhebt Ordnungsbussen.
 4
+Die Dienststelle Raum und Wirtschaft6 bewilligt Standplätze sowie Anlege- oder Gästeplätze.
 
 § 4
 
@@ -103,7 +104,7 @@ Naturalleistung) erbracht oder öffentlich angeboten wird.
 5
 6
 
-SR 747.201.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+SR 747.201.1
 Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde
 die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch
 «Dienststelle Raum und Wirtschaft» ersetzt.
@@ -295,8 +296,7 @@ Die Bewilligung wird erteilt, wenn
 a.
 die erforderlichen Anlagen und Einrichtungen vorhanden sind,
 b.
-die Vermieterin oder der Vermieter Gewähr für eine einwandfreie Betriebsführung
-bietet,
+die Vermieterin oder der Vermieter Gewähr für eine einwandfreie Betriebsführung bietet,
 c.
 eine Betriebshaftpflichtversicherung für Personen- und Sachschaden besteht,
 d.
@@ -317,7 +317,8 @@ Nr. 787
 4
 
 Die Bewilligung gilt nur für Schiffe, die auf den Vermieter oder die Vermieterin eingelöst und im Schiffsausweis als Mietschiffe eingetragen sind. Die Bewilligung kann entzogen werden, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind,
-die Vorschriften wiederholt und in grober Weise verletzt wurden oder die Auflagen missachtet werden.
+die Vorschriften wiederholt und in grober Weise verletzt wurden oder die Auflagen
+missachtet werden.
 
 § 17
 
@@ -365,10 +366,6 @@ Ein nach Abzug der Kosten verbleibender Erlös aus der Verwertung wird bei der
 Staatskasse des Kantons Luzern hinterlegt. Nach Ablauf von fünf Jahren fällt der Erlös
 an den Kanton.
 
-Nr. 787
-
-7
-
 1.5 Sturmwarn- und Rettungsdienst
 § 20
 
@@ -376,6 +373,10 @@ Sturmwarndienst
 Die Luzerner Polizei gibt die von der zuständigen Bundesstelle veranlassten Vorsichtsmeldungen und Sturmwarnungen sowie deren Beendigung an die Standorte der
 Blinkscheinwerfer und an die Rettungsdienste weiter.
 1
+
+Nr. 787
+
+7
 
 § 21
 
@@ -423,19 +424,18 @@ Die erweiterte Uferzone erstreckt sich über den Uferabstand von 300 m hinaus
 a.
 in der Luzerner Seebucht westlich der Linie von der SGV-Station Seeburg (Koordinaten 668 850/210 900) zur SGV-Station Wagner-Museum (Koordinaten
 667 750/210 500),
+b.
+in der Horwer Seebucht nördlich der Linie von der Kantonsgrenze Hergiswil (Koordinaten 666 470/205 630) bis Hinterrüti (Koordinaten 667 240/206 160, kleiner
+Hafen).
+2
+In der erweiterten Uferzone gelten die bundesrechtlichen Vorschriften über die äussere
+Uferzone.
 1
 
 8
 
 Nr. 787
 
-b.
-
-in der Horwer Seebucht nördlich der Linie von der Kantonsgrenze Hergiswil (Koordinaten 666 470/205 630) bis Hinterrüti (Koordinaten 667 240/206 160, kleiner
-Hafen).
-2
-In der erweiterten Uferzone gelten die bundesrechtlichen Vorschriften über die äussere
-Uferzone.
 3
 
 Das Strassenverkehrsamt kann in der erweiterten Uferzone des Luzerner Seebeckens,
@@ -478,10 +478,17 @@ Schiffe mit Wohn- und Schlafeinrichtungen,
 c.
 Schiffe mit Verbrennungsmotoren mit einer Antriebsleistung von mehr als 70 kW,
 d.
-Schiffe mit Verbrennungsmotoren, welche die Emissionsgrenzwerte gemäss Ziffer
-7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 199310 nicht erfüllen,
+Schiffe mit Verbrennungsmotoren, welche die Emissionsgrenzwerte gemäss Ziffer 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 199310 nicht erfüllen,
 e.
 Schiffe mit Maschinenantrieb ohne Standplatz auf oder am Sempachersee,
+f.
+Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche
+Schwimmkörper,
+g.
+bewegliche Flosse mit Aufbauten.
+2
+Die in Absatz 1a festgesetzte Höhe gilt nicht für Arbeitsschiffe sowie für Schiffe, die
+zur Ausübung der Berufsfischerei oder zum gewerbsmässigen Fahrschulunterricht verwendet werden.
 1
 
 9
@@ -493,16 +500,6 @@ SR 747.201.3
 Nr. 787
 
 9
-
-f.
-
-Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche
-Schwimmkörper,
-g.
-bewegliche Flosse mit Aufbauten.
-2
-Die in Absatz 1a festgesetzte Höhe gilt nicht für Arbeitsschiffe sowie für Schiffe, die
-zur Ausübung der Berufsfischerei oder zum gewerbsmässigen Fahrschulunterricht verwendet werden.
 
 § 28
 1
@@ -526,7 +523,8 @@ Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren, welche zahlenmä
 Schiffsausweises erteilt.
 3
 
-Wird ein Schiff ausser Verkehr gesetzt und nicht innerhalb eines Jahres durch ein anderes ersetzt, verfällt die Zulassungsbewilligung.
+Wird ein Schiff ausser Verkehr gesetzt und nicht innerhalb eines Jahres durch ein
+anderes ersetzt, verfällt die Zulassungsbewilligung.
 4
 
 Wird ein Halterwechsel nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, ist diese zu entziehen.
@@ -556,18 +554,16 @@ Das Fahren mit Wasserski und mit entsprechenden aufblasbaren und ähnlichen Ger�
 ist nur innerhalb folgender Zone (Wasserskizone) gestattet:
 a.
 Begrenzungslinie seeabwärts: zwischen den Fixpunkten Kirche Nottwil (Koordinaten 653 100/220 400) und Kirche Eich (Koordinaten 655 400/222 700),
-
-10
-
-Nr. 787
-
 b.
-
 Begrenzungslinie rund 1,2 km seeaufwärts: zwischen den Fixpunkten Seite Sempach Ferienhaus Felber (Koordinaten 656 200/221 650) und Seite Nottwil Einmündung des Meienbaches (Ufervorsprung, Koordinaten 654 700/219 900),
 c.
 Begrenzungslinie gegen Eich und Nottwil: 300 m Uferabstand.
 3
 Die gewerbsmässige Ausübung des Wasserski- oder Wakeboard-Sports ist untersagt.
+
+10
+
+Nr. 787
 
 § 32
 
@@ -593,7 +589,8 @@ beim nördlichen Ortseingang Eich (Koordinaten 654 780/222 700) untersagt.
 
 2
 
-Auf dem übrigen Seegebiet ist ein Abstand von mindestens 300 m zum Ufer einzuhalten. Diese Uferzone darf nur auf dem kürzesten Weg zum Starten und Landen an geeigneten Orten befahren werden. Vorbehalten bleiben die Einschränkungen gemäss der Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14. Februar 2003 11.
+Auf dem übrigen Seegebiet ist ein Abstand von mindestens 300 m zum Ufer einzuhalten. Diese Uferzone darf nur auf dem kürzesten Weg zum Starten und Landen an geeigneten Orten befahren werden. Vorbehalten bleiben die Einschränkungen gemäss der
+Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14. Februar 200311.
 
 § 33
 
@@ -609,19 +606,19 @@ werdender Plätze Vorrang.
 
 Die Bewilligungszusicherung verfällt, wenn innert sechs Monaten kein Schiff immatrikuliert wird.
 
+§ 34
+1
+
 11
+
+Höchstgeschwindigkeit
+Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 40 km/h.
 
 SRL Nr. 711c
 
 Nr. 787
 
 11
-
-§ 34
-1
-
-Höchstgeschwindigkeit
-Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 40 km/h.
 
 2.3 Hallwilersee
 § 35
@@ -633,17 +630,19 @@ Schiffe von mehr als 7,5 m Länge oder mehr als 2,5 m Breite oder mit festen Auf
 b.
 Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche
 Schwimmkörper,
-c.
-bewegliche Flosse mit Aufbauten.
+c. * bewegliche Flosse mit Aufbauten,
+d. * Schiffe mit Verbrennungsmotoren ohne Standplatz auf oder am Hallwilersee.
 2
-Die Höchstmasse gemäss Absatz 1a gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste und Schiffe für Forschungszwecke sowie für schwimmende Geräte für
-Arbeiten auf dem Wasser.
+Die Höchstmasse gemäss Absatz 1a gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste, Schiffe für Forschungszwecke und für schwimmende Geräte für Arbeiten
+auf dem Wasser, für Weidlinge, Rennruderboote, Übersetzboote der Pontonier- und
+Wasserfahrvereine sowie für Boote mit Bewilligung für nautische Veranstaltungen. *
 1
 
 3
 
-Das Strassenverkehrsamt kann bei Vorliegen triftiger Gründe für die Berufsfischer
-Ausnahmen von den Höchstmassen bewilligen.
+Das Strassenverkehrsamt kann bei Vorliegen triftiger Gründe für die Schiffe der
+Berufsfischer Ausnahmen von den Höchstmassen und für Schiffe zum gewerbsmässigen
+Fahrschulunterricht Ausnahmen vom Höchstmass für feste Aufbauten bewilligen. *
 
 § 36
 
@@ -667,10 +666,6 @@ d.
 Ruderboote.
 1
 
-12
-
-Nr. 787
-
 § 37
 
 Zulassungsbewilligung
@@ -681,24 +676,32 @@ einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Bootsgewe
 mit Geschäftsübergabe.
 1
 
+12
+
+Nr. 787
+
 2
 
 Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren, welche zahlenmässig beschränkt sind, wird mit der Zuteilung des Kontrollschildes und der Abgabe des
 Schiffsausweises erteilt.
 3
 
-Wird ein Schiff ausser Verkehr gesetzt und nicht innerhalb eines Jahres durch ein anderes ersetzt, verfällt die Zulassungsbewilligung.
+Wird ein Schiff ausser Verkehr gesetzt und nicht innerhalb eines Jahres durch ein
+anderes ersetzt, verfällt die Zulassungsbewilligung.
 4
 
 Wird ein Halterwechsel nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, ist diese zu entziehen.
 
 § 38
 
-Saisonbewilligung
-Motorlose Segelschiffe ohne Standplatz auf oder am See dürfen nur mit einer zusätzlichen Saisonbewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind. Die Bewilligung für die erste
-Saisonhälfte ist gültig bis zum 31. Juli und diejenige für die zweite Saisonhälfte ab
-1. August. Bei der Bewilligungserteilung für die zweite Saisonhälfte werden zuerst diejenigen Gesuchstellerinnen und Gesuchsteller berücksichtigt, die für die erste Saisonhälfte keine Bewilligung erhalten haben.
+Weitere Bewilligungen *
+Segelschiffe ohne Standplatz auf oder am Hallwilersee dürfen auf diesem nur mit einer
+zusätzlichen Saisonbewilligung verkehren. *
 1
+
+2
+
+Das Fahren mit Flossen mit einer Seitenlänge von mehr als 2,5 m sowie deren vorübergehendes Stationieren und Verankern bedarf einer Bewilligung des Strassenverkehrsamtes. Die Flosse sind vor dem Einsatz durch dieses zu prüfen. *
 
 § 39
 
@@ -717,7 +720,8 @@ Die Bewilligungszusicherung verfällt, wenn innert sechs Monaten kein Schiff imm
 § 40
 
 Verkehrsbeschränkungen
-Schiffe mit Verbrennungsmotoren dürfen bei Nacht nicht verkehren. Das Nachtfahrverbot gilt nicht für die Fahrgastschiffe und die Schiffe der Berufsfischerei im Berufseinsatz.
+Schiffe mit Verbrennungsmotoren dürfen bei Nacht nicht verkehren. Das Nachtfahrverbot gilt nicht für die Fahrgastschiffe und die Schiffe der Berufsfischerei im
+Berufseinsatz.
 1
 
 2
@@ -726,7 +730,7 @@ Schiffe mit Verbrennungsmotoren dürfen bei Nacht nicht verkehren. Das Nachtfahr
 Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 20 km/h.
 
 Das Fahren mit Wasserski und ähnlichen Geräten sowie mit Drachensegelbrettern ist
-untersagt. *
+untersagt. Segelbretter dürfen nicht bei Nacht verwendet werden. *
 
 Nr. 787
 
@@ -798,9 +802,24 @@ Nr. 787
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
+§ 3 Abs. 3
+§ 3 Abs. 3, a.
+§ 3 Abs. 3, b.
+§ 3 Abs. 3, c.
+§ 3 Abs. 3, d.
+§ 3 Abs. 3, e.
 § 23 Abs. 3
 § 25 Abs. 2
 § 32a
+§ 35 Abs. 1, c.
+§ 35 Abs. 1, d.
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 38
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 40 Abs. 3
 § 40 Abs. 3
 Titel 2.4
 § 40a
@@ -808,29 +827,74 @@ Titel 2.4
 
 Beschlussdatum
 18.02.2011
+15.10.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
 19.01.2016
 19.01.2016
 19.01.2016
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
 19.01.2016
+26.11.2019
 19.01.2016
 19.01.2016
 25.11.2011
 
 Inkrafttreten
 01.03.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 15.02.2016
 15.02.2016
 15.02.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 15.02.2016
+01.01.2020
 15.02.2016
 15.02.2016
 12.02.2012
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -838,10 +902,25 @@ geändert
 
 Fundstelle G
 G 2011 87
+G 2019-044
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
 G 2016 1
 G 2016 1
 G 2016 1
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
 G 2016 1
+G 2019-067
 G 2016 1
 G 2016 1
 G 2012 66
@@ -860,6 +939,21 @@ Beschlussdatum
 19.01.2016
 19.01.2016
 19.01.2016
+15.10.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
 
 Inkrafttreten
 01.03.2011
@@ -870,6 +964,21 @@ Inkrafttreten
 15.02.2016
 15.02.2016
 15.02.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -880,6 +989,21 @@ Erlass
 § 40 Abs. 3
 Titel 2.4
 § 40a
+Ingress
+§ 3 Abs. 3
+§ 3 Abs. 3, a.
+§ 3 Abs. 3, b.
+§ 3 Abs. 3, c.
+§ 3 Abs. 3, d.
+§ 3 Abs. 3, e.
+§ 35 Abs. 1, c.
+§ 35 Abs. 1, d.
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 38
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 40 Abs. 3
 
 Änderung
 Erstfassung
@@ -890,6 +1014,21 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
 
 Fundstelle G
 G 2011 87
@@ -900,3 +1039,18 @@ G 2016 1
 G 2016 1
 G 2016 1
 G 2016 1
+G 2019-044
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
+G 2019-067
