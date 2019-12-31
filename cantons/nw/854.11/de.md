@@ -1,363 +1,139 @@
 ---
 jurisdiction: "NW"
 number: "854.11"
-title: "Vollziehungsverordnung zum Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken"
+title: "Vollzugsverordnung zum Gesetz über das Gastgwerbe und den Handel mit alkoholischen Getränken"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180839/de"
+version: "2020-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/854.11/versions/1326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32103"
-format: "pdf"
+format: "lexwork"
 ---
 
 854.11
-Vollziehungsverordnung
-zum Gesetz über das Gastgewerbe und den Handel mit
-alkoholischen Getränken
-(Gastgewerbeverordnung, GGV9)
-vom 3. Juli 19961
 
-De r La ndrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 52
-des Gesetzes vom 28. April 1996 über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz)2,
-beschliess t:
-I.
+Vollzugsverordnung<br>zum Gesetz über das Gastgwerbe und den Handel mit alkoholischen Getränken
 
-ALLGEMEINE BESTIMMUNGEN
+(Gastgewerbeverordnung, GGV)
 
-§1
+vom 17.12.2019 (Stand 01.01.2020)
 
-Anerkennung von Fähigkeitsausweisen als Wirt
+Der Regierungsrat von Nidwalden,
 
-Ein Fähigkeitsausweis als Wirt ist anzuerkennen, wenn:
-1. die Ausbildung die allgemein anerkannten Grundkenntnisse zur
-Leitung eines Gastgewerbebetriebes in Anlehnung an die Reglemente und Richtlinien der schweizerischen Berufsverbände vermittelt; und
-2. die Prüfungen zur Erlangung des Fähigkeitsausweises von einer
-unabhängigen Kommission durchgeführt und ausgewertet werden.
-§2
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 13 Abs. 2, 19 Abs. 3, 37 Abs. 2 und 47 des Gesetzes über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz, GGG)[^1],
 
-Anerkennung weiterer Ausbildungen
+beschliesst:
 
-Die zuständige Direktion anerkennt die weiteren Ausweise, Ausbildungen und beruflichen Tätigkeiten, die gemäss Art. 15 Abs. 3 Ziff. 1 oder 3
-des Gastgewerbegesetzes2 zur Leitung eines Gastgewerbebetriebes
-berechtigen.
-§3
+# 1 Gastgewerbe
 
-Provisorische Bewilligungen
+###### § 1 Begriffe
 
-Bewilligungen gemäss Art. 5 Abs. 2 des Gastgewerbegesetzes2 sind
-bis zu dem Zeitpunkt zu befristen, in welchem voraussichtlich sämtliche
-Voraussetzungen erfüllt sein werden; sie dürfen längstens für ein Jahr
-ausgestellt werden.
-1
+<sup>1</sup> In dieser Gesetzgebung bedeuten:
 
-Stand: 1. Januar 2017
+- 1. Kantinen: Betriebe, die einem eng begrenzten Personenkreis, wie Arbeitnehmer eines Betriebes, Schülern, Militärpersonen usw. Speisen und Getränke abgeben;
+- 2. Berghütten: Unterkünfte des Schweizer Alpen-Clubs und anderer Organisationen mit ähnlicher Zielsetzung, die im Gebirge abseits von Strassen oder Verkehrsmitteln ausserhalb von Ortschaften gelegen sind;
+- 3. Begegnungsstätten: Orte, die in gemeinnütziger Weise den Kanton, die Gemeinden oder Kirchen bei der Erfüllung ihrer Aufgaben un-terstützen und nicht auf Erwerb ausgerichtet sind.
 
-1
+###### § 2 Bauvorschriften
 
-854.11
+<sup>1</sup> Die Planungshilfe für Gastwirtschaftsbetriebe der Gesellschaft der Schweizerischen Lebensmittelinspektoren von 2007[^2] wird verbindlich erklärt.
 
-Gastgewerbeverordnung, GGV
+<sup>2</sup> Bei engen räumlichen Verhältnissen kann bei Gastgewerbebetrieben gemäss Art. 11 Abs. 3 GGG[^3] von der Pflicht zur Erstellung geschlechtergetrennter Toilettenanlagen abgewichen werden.
 
-2 Die zuständige Direktion kann bei besonderen Umständen aus wichtigen Gründen die provisorische Bewilligung angemessen verlängern.
+<sup>3</sup> Tanzdarbietungslokale mit Stripteasevorführungen oder ähnlichem müssen nach Geschlechtern getrennte Garderoben mit Toilette und Dusche für die Künstlerinnen und Künstler aufweisen. Von der Bühne muss ein direkter Zugang zur Garderobe bestehen.
 
-§4
+###### § 3 Ausnahmen von der Schliessungszeit
 
-Stellvertretung
+<sup>1</sup> Je Betrieb und Jahr können höchstens 24 Bewilligungen für Ausnahmen von der Schliessungszeit gemäss Art. 19 GGG[^4] bewilligt werden.
 
-1 Ist der Bewilligungsinhaber oder die Bewilligungsinhaberin bei geöffnetem Betrieb länger als fünf Wochen abwesend, ist der zuständigen
-Direktion zum voraus Name und Adresse der Stellvertretung sowie die
-Dauer der Abwesenheit mitzuteilen. Die Abwesenheit darf je Kalenderjahr höchstens vier Monate betragen.
-2 Die Offenhaltung des Betriebes mit einer Stellvertretung ist nur zulässig, wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin
-während der Abwesenheit keine andere Erwerbstätigkeit aufnimmt und
-nach der Rückkehr weiter im Betrieb tätig sein wird.
+<sup>2</sup> Bewilligungen für weitere Ausnahmen müssen gemäss Art. 18 GGG erteilt werden.
 
-§5
+###### § 4 Gelegenheitswirtschaften
 
-Freinacht
+<sup>1</sup> Eine einzelne Gelegenheitswirtschaftsbewilligung darf höchstens für eine Dauer von 15 aufeinanderfolgenden Tagen erteilt werden; in begründeten Fällen kann diese Frist auf höchstens 30 Tage verlängert werden.
 
-Die Schliessungszeit ist am Landsgemeindetag, am 1. August, am
-Tag der kantonalen und eidgenössischen Wahlen, am Schmutzigen
-Donnerstag, Fasnachtsmontag und Fasnachtsdienstag sowie am Silvester für das ganze Kantonsgebiet aufgehoben.
-1
+# 2 Abgaben
 
-2 Für das Gemeindegebiet ist die Schliessungszeit nach Versammlungen der politischen Gemeinde und der Schulgemeinde, am Tag der
-Wahl des Gemeinderates und des Schulrates, am Tag des Kirchweihoder Kapellweihfestes sowie an den Älplerchilbitagen aufgehoben.
+###### § 5 Einzelheiten der Bemessung
 
-§6
+<sup>1</sup> Massgebend für die Bemessung der Abgabe sind Art, Grösse und Betriebszeiten des Gastwirtschaftsbetriebes. Die Grösse des Betriebs bestimmt sich nach der Anzahl Sitzplätze.
 
-Animierverbot
+<sup>2</sup> Aussensitzplätze sind nicht als Sitzplätze anrechenbar.
 
-Den Gästen und den in der Gastwirtschaft tätigen Personen dürfen keine alkoholischen Getränke aufgedrängt werden.
-II.
-§7
+<sup>3</sup> Sitzplätze in nicht dauernd genutzten Sälen, die nur für spezielle Anlässe geöffnet werden, sind nur zu 20 Prozent anrechenbar.
 
-AUSNAHMEN UND BEFREIUNG VON DER BEWILLIGUNGSPFLICHT GEMÄSS ART. 10 UND 11 GASTGEWERBEGESETZ
-Auskunftspflicht
+###### § 6 Ordentliche Gastwirtschaften
 
-1 Personen, die eine Ausnahme gemäss Art. 10 oder 11 des Gastgewerbegesetzes2 beanspruchen, sind gegenüber den Behörden zur Auskunft verpflichtet. Den Behörden ist die Einsichtnahme in alle Unterlagen zu gewähren.
+<sup>1</sup> Für ordentliche Gastwirtschaften mit ordentlichen Schliesszeiten gelten folgende Ansätze:
 
-2
+- 1. 1–30 Sitzplätze:
+- 2. 31–50 Sitzplätze:
+- 3. 51–70 Sitzplätze:
+- 4. 71–90 Sitzplätze:
+- 5. 91–110 Sitzplätze:
+- 6. 111–130 Sitzplätze:
+- 7. mehr als 130 Sitzplätze:
 
-Gastgewerbeverordnung, GGV
+<sup>2</sup> Ab 130 Sitzplätzen sind für jeweils weitere 20 Sitzplätze zusätzlich Fr. 50.– zu entrichten.
 
-854.11
+<sup>3</sup> Kioskwirtschaften und Take-Aways gemäss Art. 11 Abs. 3 Ziff. 3 GGG[^5] haben pauschal Fr. 200.– zu entrichten.
 
-2 Die Auskunftspflicht erstreckt sich auf alle Tatsachen, die geeignet
-sind, die Ausnahme beziehungsweise die Befreiung zu beurteilen.
+###### § 7 Ordentliche Gastwirtschaften mit dauernder Ausnahme von den Schliessungszeiten
 
-§8
+<sup>1</sup> Für ordentliche Gastwirtschaften mit dauernder Ausnahme von den Schliessungszeiten gemäss Art. 19 GGG[^6] gelten folgende Ansätze:
 
-Ferien- und Erholungsheime
+- 1. 1–30 Sitzplätze:
+- 2. 31–50 Sitzplätze:
+- 3. 51–70 Sitzplätze:
+- 4. 71–90 Sitzplätze:
+- 5. 91–110 Sitzplätze:
+- 6. 111–130 Sitzplätze:
+- 7. mehr als 130 Sitzplätze:
 
-Ferien- und Erholungsheime sind Beherbergungsbetriebe nicht gewinnorientierter Trägerschaften, die von aussen nicht als Gastgewerbebetriebe erkennbar sind und in der Regel nur vorangemeldeten Gruppen
-offen stehen.
-§9
+<sup>2</sup> Ab 130 Sitzplätzen sind für jeweils weitere 20 Sitzplätze zusätzlich Fr. 100.– zu entrichten.
 
-Vereinslokale
+<sup>3</sup> Für die dauernde Verlängerung der Schliessungszeit wird je bewilligtem Wochentag ein Zuschlag von je Fr. 100.– erhoben.
 
-1 Vereinslokale dürfen weder von aussen als Gastgewerbebetrieb erkennbar sein noch für ihre gastgewerblichen Leistungen werben.
-2
+###### § 8 Ordentliche Gastwirtschaften, die nur bei besonderen Anlässen oder Veranstaltungen geöffnet sind
 
-Die Zutrittsberechtigung ist in geeigneter Weise zu kontrollieren.
+<sup>1</sup> Für ordentliche Gastwirtschaften, die nur bei besonderen Anlässen oder Veranstaltungen geöffnet sind gemäss Art. 11 Abs. 3 Ziff. 6 GGG[^7] gelten folgende Ansätze:
 
-3 Es ist anzunehmen, dass keine Befreiung gemäss Art. 11 Ziff. 1 des
-Gastgewerbegesetzes2 vorliegt, wenn:
-1. der Betrieb einer Vereinswirtschaft den Hauptzweck des Vereins
-darstellt;
-2. die Mitgliedschaft beim Besuch des Lokals erworben werden kann;
-3. das Lokal regelmässig während der ordentlichen Schliessungszeit
-offen sein soll;
-4. eine allfällige Lokalmiete einen Drittel des Betrags übersteigt, der
-die Eintragungspflicht im Handelsregister bewirkt.
+- 1. 1–50 Sitzplätze:
+- 2. 51–100 Sitzplätze:
+- 3. 101–150 Sitzplätze:
+- 4. mehr als 150 Sitzplätze:
 
-§ 10
+<sup>2</sup> Schützenstuben haben pauschal Fr. 200.– zu entrichten.
 
-Kantinen
+###### § 9 Saisonbetriebe
 
-Personal- und Schulkantinen sind Betriebe, die einem eng begrenzten Personenkreis, wie Arbeitnehmer eines Betriebes, Schülern, Militärpersonen usw. Speisen und Getränke abgeben.
-1
+<sup>1</sup> Für Saisonbetriebe sind die Kriterien für ordentliche Gastwirtschaften anwendbar, wobei je Monate, in welcher der Betrieb geschlossen ist, die Abgabe anteilsmässig reduziert wird.
 
-2 Die Zutrittsberechtigung ist in geeigneter Weise zu kontrollieren; für
-Kantinen mit mehr als 50 Sitzplätzen setzt dies insbesondere einen überwachten Zugang zum Betriebsareal, Zugang mit persönlichem Ausweis
-oder die Bezahlung der Konsumation mittels Gutscheinen voraus.
-3 Für gastgewerbliche Leistungen ausserhalb des Aufgabenbereichs einer
-Kantine ist die entsprechende Bewilligung gemäss Gesetz erforderlich.
+<sup>2</sup> Gastwirtschaften in Strandbädern haben pauschal Fr. 200.– zu entrichten.
 
-§ 11
+# 3 Schlussbestimmung
 
-Berghütten
+###### § 10 Inkrafttreten
 
-Berghütten sind Unterkünfte des Schweizer Alpen-Clubs und anderer
-Organisationen mit ähnlicher Zielsetzung, die im Gebirge abseits von
-Strassen oder Verkehrsmitteln ausserhalb von Ortschaften gelegen sind.
-Stand: 1. Januar 2017
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 
-3
+A 2020, 22
 
-854.11
-§ 12
+# Änderungstabelle - Nach Beschluss
 
-Gastgewerbeverordnung, GGV
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.12.2019 | 01.01.2020 | Erlass | Erstfassung | A 2020, 22 |
 
-Begegnungsstätten
+# Änderungstabelle - Nach Artikel
 
-1 Begegnungsstätten unterstützen in gemeinnütziger Weise den Kanton, die Gemeinden oder Kirchen bei der Erfüllung ihrer Aufgaben und
-sind nicht auf Erwerb ausgerichtet.
-2 Sie dürfen lediglich eine beschränkte Auswahl einfacher Speisen sowie Getränke ohne Konsumationszwang abgeben und nicht vorwiegend
-für ihre gastgewerblichen Leistungen werben.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.12.2019 | 01.01.2020 | Erstfassung | A 2020, 22 |
 
-III.
-§ 13
-
-BETRIEBLICHE VORAUSSETZUNGEN
-Schalldämmung
-
-1 Gastwirtschaftsbetriebe sind so einzurichten, dass die Umgebung
-gegen den vom Betrieb ausgehenden Lärm möglichst geschützt ist.
-2 Für Räumlichkeiten, die als Dancing, Diskothek und dergleichen für
-regelmässige Tanzanlässe bestimmt sind, hat die Bewilligungsbehörde
-besonders wirksame Lärmschutzeinrichtungen vorzuschreiben.
-
-§ 14
-
-Verstärkeranlagen, Laser- und Lichteffekte
-
-Verstärkeranlagen, Laser- und Lichteffekte, Nebelanlagen und dergleichen sind so einzurichten und zu betreiben, dass die Gesundheit nicht
-gefährdet wird. Die bundesrechtlichen Vorschriften3 sind zu beachten.
-§ 15
-
-Garderoben für Artistinnen und Artisten
-
-Nachtlokale müssen nach Geschlechtern getrennte Garderoben mit
-Toiletten und Dusche für die Artistinnen und Artisten aufweisen. Von der
-Bühne muss ein geeigneter Abgang zur Garderobe bestehen.
-§ 16
-
-Gelegenheitswirtschaften
-
-Für Gelegenheitswirtschaften gelten die betrieblichen Voraussetzungen
-dieser Verordnung sinngemäss.
-
-4
-
-Gastgewerbeverordnung, GGV
-
-IV.
-§ 17
-
-854.11
-
-ABGABEN
-Rahmentarif
-
-1 Für Bewilligungsabgaben bei Ausschank und Verkauf von alkoholischen Getränken gilt folgender Rahmentarif:
-1. für ordentliche Gastwirtschaften
-Fr. 200.- bis
-Fr. 2'000.2. für Gastwirtschaften mit dauernden
-Fr. 200.- bis
-Fr. 4'000.Ausnahmen von der Schliessungszeit
-3. für den Handel mit nicht gebrannten
-Fr. 200.- bis
-Fr. 500.alkoholischen Getränken
-4. für den Handel mit gebrannten und
-Fr. 200.- bis
-Fr. 6‘000.nicht gebrannten alkoholischen
-Getränken
-2
-
-...10
-
-3 Die zuständige Direktion erlässt Richtlinien für die Bemessung der
-Abgaben.
-
-§ 18
-
-…10
-
-§ 19
-
-Bezug
-
-1 Die Abgaben werden vom Amt erhoben, unter Vorbehalt des Bezugs
-der Abgaben für Gelegenheitswirtschaften durch die Gemeinden.10
-2 Die Abgaben sind vom Pflichtigen binnen dreissig Tagen seit der
-Rechnungsstellung zu entrichten. Bei nicht fristgerechter Bezahlung
-wird der gemäss Steuergesetz4 massgebliche Verzugszins berechnet.
-
-§ 20
-
-…10
-
-§ 21
-
-Gebühren der Gemeinden
-
-Die Gemeinden sind berechtigt, für ihre Verrichtungen beim Vollzug des
-Gastgewerbegesetzes2 Verfahrensgebühren zu erheben, sofern sie dies
-in einem Reglement vorsehen.
-
-Stand: 1. Januar 2017
-
-5
-
-854.11
-V.
-§ 22
-
-Gastgewerbeverordnung, GGV
-
-VERFAHREN
-Plangenehmigung
-
-1 Pläne für neue Betriebe sowie für wesentliche Erweiterungen oder
-Umbauten eines bestehenden Betriebes, insbesondere wenn Küchen-,
-Buffet- oder WC-Anlagen neu erstellt oder abgeändert werden, sind mit
-den erforderlichen Unterlagen bei der zuständigen Direktion zur Genehmigung einzureichen.
-2 Die Direktion überprüft die Pläne auf Übereinstimmung mit den Vorschriften der Gastgewerbegesetzgebung; sie sind dem kantonalen Lebensmittelinspektorat zur Stellungnahme vorzulegen.
-3 Die Plangenehmigung kann im Rahmen des Baubewilligungsverfahrens erfolgen; sie hat in jedem Fall vor der Erteilung der Baubewilligung
-durch die Gemeinde zu erfolgen.9
-
-§ 23
-
-Gesuchseingabe
-
-1 Gesuche um die Erteilung von Bewilligungen für ordentliche Gastwirtschaften, Gelegenheitswirtschaften oder für den Handel mit alkoholischen Getränken sind mit den erforderlichen Unterlagen in der vorgeschriebenen Anzahl bei der zuständigen Bewilligungsbehörde einzureichen.
-2 Die Bewilligungen für eine vorübergehende Ausnahme von der
-Schliessungszeit müssen spätestens zur Schliessungsstunde beim Polizeikommando beantragt sein.
-
-§ 24
-
-Bewilligungszustellung
-
-Der Beschluss der Bewilligungsbehörde über die Bewilligungserteilung
-sowie die zu entrichtende Abgabe ist der gesuchstellenden Person
-schriftlich mit einer Rechtsmittelbelehrung mitzuteilen.
-VI.
-§ 25
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Anpassung der Patente und Betriebsarten
-
-Bestehende Patente und Bewilligungen sind bis spätestens am
-28. Februar 1997 rückwirkend auf den 1. Januar 1997 dem neuen Recht
-anzupassen.
-
-6
-
-Gastgewerbeverordnung, GGV
-
-§ 26
-
-854.11
-
-Abgabeperiode
-
-Die dreijährige Abgabeperiode gemäss neuem Gesetz beginnt erstmals
-am 1. Januar 1997 zu laufen.
-§ 27
-
-Änderung der Verwaltungsgebührenverordnung
-
-Der Gebührentarif im Anhang der Verordnung vom 20. Mai 1987 über
-die amtlichen Kosten der kantonalen Verwaltung (Verwaltungsgebührenverordnung)6 wird wie folgt geändert: …
-§ 28
-
-Rechtskraft
-
-1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im
-Amtsblatt zu veröffentlichen.
-
-Sie tritt gemäss Art. 46 des Organisationsgesetzes7 auf den 1. Januar 1997 in Kraft und ist in die Gesetzessammlung aufzunehmen.
-2
-
-3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Vollziehungsverordnung vom 11. Oktober 1985
-zum Gesetz über das Gastgewerbe und den Handel mit alkoholischen
-Getränken (Gastgewerbeverordnung)8.
-
-1
-
-A 1996, 1449, 1930; in Kraft seit 1. Januar 1997
-NG 854.1
-3
-SR 814.49
-4
-NG 521.1
-5
-NG 611.11
-6
-NG 265.11
-7
-NG 151.1
-8
-A 1985, 1123
-9
-Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in
-Kraft seit 1. Januar 2015
-10
-Fassung gemäss Landratsbeschluss vom 16. Dezember 2015, A 2015, 2080; A 2016,
-491; in Kraft seit 1. Januar 2017
-2
-
-Stand: 1. Januar 2017
-
-7
+[^1]: NG 854.1
+[^2]: www.laburk.ch
+[^3]: NG 854.1
+[^4]: NG 854.1
+[^5]: NG 854.1
+[^6]: NG 854.1
+[^7]: NG 854.1
