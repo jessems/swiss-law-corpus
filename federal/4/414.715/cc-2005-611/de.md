@@ -4,8 +4,8 @@ sr: "414.715"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/611"
 title: "Verordnung des WBF vom 2. September 2005 über die Zulassung zu Fachhochschulstudien"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20180501-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des WBF
 
 414.715
 
-vom 2. September 2005 (Stand am 1. Mai 2018)
+vom 2. September 2005 (Stand am 1. Januar 2020)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf Artikel 73 Absatz 4 des Hochschulförderungs- und
@@ -102,18 +102,20 @@ Forschung und Innovation (SBFI)8 festgelegt9.
 
 Ausbildungsstätte erworben werden.
 Art. 5a10
+Art. 6
 
-Versuche mit einer Zulassung ohne Arbeitswelterfahrung zu
-vierjährigen MINT-Bachelorstudiengängen mit integrierter Praxis
+Zusätzliche Zulassungsvoraussetzungen für den Fachbereich Design
 
-1 Im Sinne eines Versuchs können zur Bekämpfung des Fachkräftemangels in den
+Für Studierende im Fachbereich Design kann die Fachhochschule vor Eintritt ins
+erste Semester eine Eignungsabklärung über die gestalterischen und künstlerischen
+Fähigkeiten durchführen.
+Art. 7
 
-Bereichen Mathematik, Informatik, Naturwissenschaften und Technik (MINTBereich) Inhaberinnen und Inhaber eines eidgenössischen Berufsmaturitätszeugnisses gemäss Artikel 2 oder Inhaberinnen und Inhaber einer eidgenössischen
-oder eidgenössisch anerkannten Maturität gemäss Artikel 3 in den Startjahrgängen
-2015–2019 ohne einjährige Arbeitswelterfahrung prüfungsfrei aufgenommen werden in Studiengänge mit integrierter Praxis.11
-2 Die Zulassung nach Absatz 1 gilt für die Studiengänge des Fachbereichs Technik
+Aufhebung bisherigen Rechts
 
-und Informationstechnologie sowie für die Studiengänge Bauingenieurwesen, Bio8
+Die Verordnung vom 11. September 199611 über die Zulassung zu Fachhochschulstudien und über die Anerkennung ausländischer Diplome wird aufgehoben.
+
+8
 
 9
 10
@@ -127,61 +129,18 @@ wurde im ganzen Text vorgenommen.
 Nicht in der AS veröffentlicht. Sie können beim SBFI, Effingerstrasse 27, 3003 Bern,
 bezogen werden und unter www.sbfi.admin.ch eingesehen werden.
 Eingefügt durch Ziff. I der V des WBF vom 12. Nov. 2014, in Kraft vom 1. Jan. 2015 bis
-31. Dez. 2019 (AS 2014 4157).
-Fassung gemäss Ziff. I der V des WBF vom 26. März 2018, in Kraft seit 1. Mai 2018
-(AS 2018 1389).
+zum 31. Dez. 2019 (AS 2014 4157).
+[AS 1996 2609, 1998 1833 Art. 2 Bst. o]
 
 Zulassung zu Fachhochschulstudien. V des WBF
 
-414.715
-
-technologie, Chemie, Holztechnik, Life Science Technologies, Life Technologies
-und Molecular Life Sciences.
-3 Sie wird unter den folgenden Voraussetzungen gewährt:
-
-a.
-
-Das Bachelorstudium dauert vier Jahre.
-
-b.
-
-Der Praxisanteil in einem Unternehmen umfasst 40 Prozent der gesamten
-Studienzeit.
-
-c.
-
-Der Inhalt des Praxisanteils ist von der Fachhochschule validiert.
-
-d.
-
-Die Kandidatin oder der Kandidat kann einen mit einem Unternehmen abgeschlossenen und von der Fachhochschule validierten vierjährigen Ausbildungsvertrag nachweisen.
-
-4 Die Versuche nach Absatz 1 werden vom SBFI im Jahre 2019 evaluiert. Insbeson-
-
-dere überprüft das SBFI, wie sich die Zulassung auf die Studierendenzahlen und auf
-die Praxisorientierung der Studierenden in den betroffenen Studiengängen auswirkt.
-Es hält die Evaluationsergebnisse zusammen mit der Stellungnahme des Hochschulrats in einem Bericht an das WBF zuhanden des Bundesrates fest.
-Art. 6
-
-Zusätzliche Zulassungsvoraussetzungen für den Fachbereich Design
-
-Für Studierende im Fachbereich Design kann die Fachhochschule vor Eintritt ins
-erste Semester eine Eignungsabklärung über die gestalterischen und künstlerischen
-Fähigkeiten durchführen.
-Art. 7
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 11. September 199612 über die Zulassung zu Fachhochschulstudien und über die Anerkennung ausländischer Diplome wird aufgehoben.
 Art. 8
+
+414.715
 
 Inkrafttreten
 
 Diese Verordnung tritt am 5. Oktober 2005 in Kraft.
-
-12
-
-[AS 1996 2609, 1998 1833 Art. 2 Bst. o]
 
 3
 
