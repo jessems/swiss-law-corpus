@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)"
 short: "OAMal"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
