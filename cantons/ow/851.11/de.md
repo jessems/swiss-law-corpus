@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.11"
 title: "Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/851.11/versions/1263/show_as_json"
+version: "2020-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.11/versions/1373/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zum Krankenversicherungsgesetz
 
-vom 28.01.1999 (Stand 01.01.2018)
+vom 28.01.1999 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -77,11 +77,11 @@ beschliesst:
 
 ###### Art. 5 \* Festlegung \*
 
-<sup>1</sup> Die kantonalen Richtprämien für Erwachsene und junge Erwachsene entsprechen 90 Prozent der vom Eidgenössischen Departement des Innern festgelegten kantonalen Durchschnittsprämien (inkl. Unfalldeckung). \*
+<sup>1</sup> Die kantonalen Richtprämien für Erwachsene und junge Erwachsene entsprechen 85 Prozent der vom Eidgenössischen Departement des Innern festgelegten kantonalen Durchschnittsprämien (inkl. Unfalldeckung). \*
 
 <sup>2</sup> Die kantonalen Richtprämien für Kinder, welche am 1. Januar des Anspruchsjahres 18 Jahre und jünger sind, entsprechen den vom Eidgenössischen Departement des Innern festgelegten kantonalen Durchschnittsprämien (inkl. Unfalldeckung). \*
 
-<sup>3</sup> Bei Personen, welche Ergänzungsleistungen zur AHV/IV beziehen oder Empfänger von Unterstützungsleistungen der Gemeinden sind, gelten die vom Eidgenössischen Departement des Innern festgelegten kantonalen Durchschnittsprämien (inkl. Unfalldeckung) als kantonale Richtprämien. \*
+<sup>3</sup> Die Richtprämien bei Personen, welche Ergänzungsleistungen zur AHV/IV beziehen oder Empfänger von Unterstützungsleistungen der Gemeinden sind, richten sich nach den entsprechenden Bestimmungen des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG). \*
 
 ## 2.2. Anspruchsberechtigung
 
@@ -103,11 +103,13 @@ beschliesst:
 
 <sup>3</sup> Junge Erwachsene in Ausbildung, welche über ein anrechenbares Einkommen von weniger als Fr. 25 000.– verfügen, erhalten mindestens eine Prämienverbilligung von 50 Prozent der kantonalen Richtprämie (Mindestanspruch). \*
 
-<sup>4</sup> Personen, welche Anspruch auf eine Prämienverbilligung für Kinder haben und über ein anrechenbares Einkommen von weniger als Fr. 50 000.– verfügen, erhalten mindestens eine Prämienverbilligung von 50 Prozent der kantonalen Richtprämie (Mindestanspruch) pro Kind. \*
+<sup>4</sup> Personen, welche Anspruch auf eine Prämienverbilligung für Kinder haben und über ein anrechenbares Einkommen von weniger als Fr. 50 000.– verfügen, erhalten mindestens eine Prämienverbilligung von 80 Prozent der kantonalen Richtprämie (Mindestanspruch) pro Kind. \*
 
 <sup>5</sup> Personen, welche Anspruch auf eine Prämienverbilligung für Kinder haben und über ein anrechenbares Einkommen von weniger als Fr. 50 000.– verfügen, erhalten ab dem vierten Kind die maximale Prämienverbilligung für diese Kinderprämien. \*
 
-<sup>6</sup> Die Berechnung der Prämienverbilligung erfolgt aufgrund der letzten definitiven und rechtskräftigen Steuerveranlagung (Bemessungsperiode), die zum Zeitpunkt der Verfügung über die Prämienverbilligung im Kanton bekannt ist. Für Neuzuzüger, neu in die Steuerpflicht Eintretende und neu gemeinsam oder separat besteuerte Personen soll im ersten Anspruchsjahr auf die Deklaration für die erste Steuerperiode abgestellt werden. Nötigenfalls kann die Prämienverbilligung auch ermessensweise festgelegt werden, dabei sind insbesondere Einkommen, Vermögen und Lebensaufwand zu berücksichtigen. \*
+<sup>6</sup> Grundlage für die Berechnung (Bemessungsperiode) der Prämienverbilligung ist die vorletzte Steuerperiode im Sinne der kantonalen Steuergesetzgebung. Für Neuzuzüger und neu gemeinsam oder separat besteuerte Personen soll im ersten Anspruchsjahr auf die erste Steuerperiode abgestellt werden. Nötigenfalls kann die Prämienverbilligung auch ermessensweise festgelegt werden, dabei sind insbesondere Einkommen, Vermögen und Lebensaufwand zu berücksichtigen. \*
+
+<sup>6a</sup> Neu in die Steuerpflicht Eintretende erhalten im ersten Anspruchsjahr die kantonale Richtprämie für Kinder. Im Folgejahr wird auf die erste Steuerveranlagung abgestellt. \*
 
 <sup>7</sup> Das Anspruchsjahr entspricht dem Jahr, für welches die Krankenkassenprämien geschuldet sind. \*
 
@@ -116,7 +118,7 @@ beschliesst:
 <sup>1</sup> Das anrechenbare Einkommen errechnet sich wie folgt:
 
 - a. das Total der Einkünfte (Art. 18 bis 20, Art. 21, Art. 22 Abs. 1, Art. 22a, Art. 23, Art. 24 (ohne Kapitalleistungen aus Vorsorge gemäss Art. 40 StG), Art. 25, Art. 29 bis 34 und Art. 35 Abs. 1 Bst. d (ohne Einkäufe) und f StG);
-- b. unter Abzug der Berufsauslagen bei unselbstständiger Erwerbstätigkeit (Art. 28 StG);
+- b. \* unter Abzug der Berufsauslagen bei unselbstständiger Erwerbstätigkeit (Art. 28 und Art. 35 Abs. 1 Bst. o StG);
 - c. unter Abzug der Unterhaltsbeiträge und dauernden Lasten (Art. 35 Abs. 1 Bst. b und c StG);
 - d. unter Abzug der Versicherungsprämien und Zinsen von Sparkapitalien (Art. 35 Abs. 1 Bst. g StG);
 - e. unter Abzug der Krankheits-, Unfall- und Invaliditätskosten (Art. 35 Abs. 1 Bst. h und i StG);
@@ -137,11 +139,9 @@ beschliesst:
 
 <sup>4</sup> Personen, die durch Naturereignisse, Todesfall, Unfall, Krankheit oder Arbeitslosigkeit in ihrer Zahlungsfähigkeit stark beeinträchtigt sind, können beantragen, dass ihnen eine Prämienverbilligung nach der wirtschaftlichen Leistungsfähigkeit im Anspruchsjahr ausbezahlt wird. \*
 
-<sup>5</sup> Entsprechen die Steuerfaktoren der Bemessungsperiode offensichtlich nicht den wirtschaftlichen Verhältnissen im Anspruchsjahr, kann die zuständige kantonale Stelle die Prämienverbilligung von Amtes wegen oder auf Antrag ermessensweise festlegen. Dabei sind insbesondere Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand zu berücksichtigen. \*
+<sup>5</sup> Hat sich das anrechenbare Einkommen im Jahr nach der vorletzten Steuerperiode um 25 Prozent verringert, wird dies nur berücksichtigt, wenn die anspruchsberechtigte Person innert 30 Tagen seit Zustellung der Verfügung, welche auf der vorletzten Steuerperiode beruht, ein begründetes Gesuch einreicht. Die zuständige kantonale Stelle verfügt nach Vorliegen der entsprechenden, rechtskräftigen Steuerveranlagung neu. \*
 
-<sup>6</sup> Zeigt sich, dass die definitiven und rechtskräftigen Steuerfaktoren des Anspruchsjahres offensichtlich höher sind als die Steuerfaktoren der Bemessungsperiode, kann die zu Unrecht ausgerichtete Prämienverbilligung von der zuständigen kantonalen Stelle nachträglich zurückgefordert werden. \*
-
-<sup>7</sup> Offensichtlich ist eine Veränderung insbesondere, wenn die Diskrepanz zwischen den Einkommensverhältnissen des Anspruchsjahres verglichen mit den wirtschaftlichen Verhältnissen der Bemessungsperiode mindestens 25 Prozent beträgt. \*
+<sup>6–7</sup> … \*
 
 ## 2.3. Verfahren
 
@@ -163,9 +163,9 @@ beschliesst:
 
 <sup>4</sup> Ebenfalls bis 31. Mai sind Anträge auf Prämienverbilligung nach der wirtschaftlichen Leistungsfähigkeit im Sinne von Art. 8 Abs. 4 dieser Verordnung einzureichen. Treten die genannten Ereignisse später ein, so können sie erst im Folgejahr berücksichtigt werden. \*
 
-<sup>5</sup> Personen, welche das vollständig ausgefüllte und unterschriebene Anmeldeformular gemäss Absatz 1 bis 15. Januar des Anspruchsjahres an die zuständige kantonale Stelle einreichen, erhalten bis Ende März desselben Jahres eine Prämienverbilligungsverfügung. \*
+<sup>5</sup> … \*
 
-<sup>6</sup> Die zuständigen Stellen der Einwohnergemeinden haben die Antragsformulare für sozialhilfeberechtigte Personen und für Personen, welche Ereignisse im Sinne von Art. 8 Abs. 4 dieser Verordnung geltend machen, bis 31. Oktober bei der zuständigen kantonalen Stelle einzureichen. \*
+<sup>6</sup> Die zuständigen Stellen der Einwohnergemeinden haben die Antragsformulare für sozialhilfeberechtigte Personen und für Personen, welche Ereignisse im Sinne von Art. 8 Abs. 4 dieser Verordnung geltend machen, bis 30. November bei der zuständigen kantonalen Stelle einzureichen. \*
 
 <sup>7</sup> Werden Ansprüche nicht fristgerecht geltend gemacht oder die erforderlichen Angaben nicht fristgerecht eingereicht und liegen dafür keine besonderen Gründe vor, so gelten die Ansprüche auf Prämienverbilligung als verwirkt. \*
 
@@ -223,7 +223,7 @@ beschliesst:
 
 <sup>1</sup> Unrechtmässig ausbezahlte Prämienbeiträge sind von der Person, Behörde oder Stelle zurückzuerstatten, welche sie bezogen hat.
 
-<sup>2</sup> Eine zu Unrecht ausgerichtete Prämienverbilligung gemäss Art. 8 Abs. 6 dieser Verordnung ist von der anspruchsberechtigten Person zurückzuerstatten. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Rückforderung verjährt ein Jahr nach dem Tag, an dem die zuständige kantonale Stelle Kenntnis von der Unrechtmässigkeit hat, spätestens aber fünf Jahre nach Auszahlung der Prämienbeiträge. \*
 
@@ -282,7 +282,9 @@ geändert durch
 - Nachtrag zum Steuergesetz vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 86 und 59),
 - Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 27 und 32),
 - Nachtrag vom 12. März 2015, Bericht und Vorlage des Regierungsrats vom 3. Februar 2015, Kantonsratssitzung vom 12. März 2015 (23.15.02), in Kraft seit 1. April 2015 (OGS 2015, 10),
-- Nachtrag vom 6. Dezember 2017 (OGS 2017, 64), Botschaft und Vorlage des Regierungsrats vom 17. Oktober 2017, Sitzung des Kantonsrats vom 6. Dezember 2017 (23.17.05), in Kraft seit 1. Januar 2018
+- Nachtrag vom 6. Dezember 2017 (OGS 2017, 64), Botschaft und Vorlage des Regierungsrats vom 17. Oktober 2017, Sitzung des Kantonsrats vom 6. Dezember 2017 (23.17.05), in Kraft seit 1. Januar 2018,
+- Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Juni 2019 (OGS 2019, 28), Botschaft und Vorlage des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019, 28),
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 29), Botschaft und Vorlage des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (23.19.05), in Kraft seit 1. Januar 2020 (OGS 2019, 29)
 
 Die Änderung der Verordnung durch den Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
@@ -381,6 +383,18 @@ OGS 1999, 65
 | 06.12.2017 | 01.01.2018 | Art. 4 Abs. 3 | geändert | OGS 2017, 64 |
 | 06.12.2017 | 01.01.2018 | Art. 4 Abs. 5 | eingefügt | OGS 2017, 64 |
 | 06.12.2017 | 01.01.2018 | Art. 17a | eingefügt | OGS 2017, 64 |
+| 28.06.2019 | 01.01.2020 | Art. 7 Abs. 4 | geändert | OGS 2019, 28 |
+| 28.06.2019 | 01.01.2020 | Art. 5 Abs. 1 | geändert | OGS 2019, 29 |
+| 28.06.2019 | 01.01.2020 | Art. 5 Abs. 3 | geändert | OGS 2019, 29 |
+| 28.06.2019 | 01.01.2020 | Art. 7 Abs. 6 | geändert | OGS 2019, 29 |
+| 28.06.2019 | 01.01.2020 | Art. 7 Abs. 6a | eingefügt | OGS 2019, 29 |
+| 28.06.2019 | 01.01.2020 | Art. 7a Abs. 1, b. | geändert | OGS 2019, 29 |
+| 28.06.2019 | 01.01.2020 | Art. 8 Abs. 5 | geändert | OGS 2019, 29 |
+| 28.06.2019 | 01.01.2020 | Art. 8 Abs. 6 | aufgehoben | OGS 2019, 29 |
+| 28.06.2019 | 01.01.2020 | Art. 8 Abs. 7 | aufgehoben | OGS 2019, 29 |
+| 28.06.2019 | 01.01.2020 | Art. 10 Abs. 5 | aufgehoben | OGS 2019, 29 |
+| 28.06.2019 | 01.01.2020 | Art. 10 Abs. 6 | geändert | OGS 2019, 29 |
+| 28.06.2019 | 01.01.2020 | Art. 16 Abs. 2 | aufgehoben | OGS 2019, 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -405,8 +419,10 @@ OGS 1999, 65
 | Art. 5 | 16.12.1999 | 01.01.2000 | aufgehoben | OGS 1999, 125 |
 | Art. 5 | 25.04.2013 | 01.01.2014 | Titel geändert | OGS 2013, 27 |
 | Art. 5 Abs. 1 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 5 Abs. 1 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 29 |
 | Art. 5 Abs. 2 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 5 Abs. 3 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 5 Abs. 3 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 29 |
 | Art. 6 Abs. 2 | 16.12.1999 | 01.01.2000 | geändert | OGS 1999, 125 |
 | Art. 6 Abs. 2 | 02.12.2005 | 01.01.2006 | geändert | OGS 2005, 85 |
 | Art. 6 Abs. 2 | 12.03.2015 | 01.04.2015 | geändert | OGS 2015, 10 |
@@ -426,17 +442,24 @@ OGS 1999, 65
 | Art. 7 Abs. 3 | 02.12.2005 | 01.01.2006 | geändert | OGS 2005, 85 |
 | Art. 7 Abs. 3 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 7 Abs. 4 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 7 Abs. 4 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 28 |
 | Art. 7 Abs. 5 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 7 Abs. 6 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 7 Abs. 6 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 29 |
+| Art. 7 Abs. 6a | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 29 |
 | Art. 7 Abs. 7 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 7a | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 7a Abs. 1, b. | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 29 |
 | Art. 8 Abs. 1 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 8 Abs. 2 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 8 Abs. 3 | 02.12.2005 | 01.01.2006 | geändert | OGS 2005, 85 |
 | Art. 8 Abs. 4 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 8 Abs. 5 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
+| Art. 8 Abs. 5 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 29 |
 | Art. 8 Abs. 6 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 8 Abs. 6 | 28.06.2019 | 01.01.2020 | aufgehoben | OGS 2019, 29 |
 | Art. 8 Abs. 7 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 8 Abs. 7 | 28.06.2019 | 01.01.2020 | aufgehoben | OGS 2019, 29 |
 | Art. 9 | 02.12.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 85 |
 | Art. 9 Abs. 1 | 18.01.2005 | 01.01.2005 | geändert | OGS 2005, 12 |
 | Art. 9 Abs. 1 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
@@ -448,7 +471,9 @@ OGS 1999, 65
 | Art. 10 Abs. 3 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 10 Abs. 4 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 10 Abs. 5 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 10 Abs. 5 | 28.06.2019 | 01.01.2020 | aufgehoben | OGS 2019, 29 |
 | Art. 10 Abs. 6 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 10 Abs. 6 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 29 |
 | Art. 10 Abs. 7 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 11 | 02.12.2005 | 01.01.2007 | aufgehoben | OGS 2005, 85 |
 | Art. 12 | 02.12.2005 | 01.01.2007 | aufgehoben | OGS 2005, 85 |
@@ -469,6 +494,7 @@ OGS 1999, 65
 | Art. 15a | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 15b | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 16 Abs. 2 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
+| Art. 16 Abs. 2 | 28.06.2019 | 01.01.2020 | aufgehoben | OGS 2019, 29 |
 | Art. 16 Abs. 3 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 16 Abs. 4 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 16 Abs. 5 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
