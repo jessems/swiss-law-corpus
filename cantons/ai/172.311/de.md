@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.311"
 title: "Standeskommissionsbeschluss zur Personalverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.311/versions/1618/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.311/versions/1751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1188"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss zur Personalverordnung \*
 
 (StKB PeV)
 
-vom 13.04.1999 (Stand 01.01.2019)
+vom 13.04.1999 (Stand 01.01.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -31,7 +31,31 @@ beschliesst:
 
 <sup>1</sup> Die Standeskommission ist als Anstellungsbehörde Vertragspartei bei Arbeitsverträgen, soweit die kantonale Gesetzgebung keine Ausnahmen vorsieht.
 
-###### Art. 2 \*
+###### Art. 2 \* Kompetenzdelegation an Anstellungsorgan \*
+
+<sup>1</sup> Ist gesetzlich ein anderes Organ als die Standeskommission für eine Anstellung zuständig, nimmt dieses unter Vorbehalt abweichender Regelungen in anderen Erlassen hinsichtlich der von ihm angestellten Mitarbeitenden anstelle der Standeskommission folgende Kompetenzen wahr: \*
+
+- a) Vornahme Ausschreibungen oder allfälliger Verzicht auf Ausschreibung;
+- b) Abschluss Arbeitsvertrag;
+- c) Genehmigung Lohn;
+- d) Abmachung Stundenlohn;
+- e) Gesundheitsprüfung;
+- f) Gewährung von bezahltem oder unbezahltem Urlaub;
+- g) Zuweisung anderer Arbeiten;
+- h) Verpflichtung zu oder Vereinbarung über Wohnsitznahme;
+- i) Bewilligung von Nebenbeschäftigungen;
+- j) Anordnungen bei Nebenbeschäftigung, öffentlichem Amt oder Amtszwang.
+
+<sup>2</sup> Für Gerichtsschreiber und Verwaltungspersonal der Gerichtskanzlei gehen die für sie geltenden gesetzlichen Abweichungen vor. \*
+
+<sup>3</sup> Soweit das Personalrecht des Staatspersonals für die Lehrpersonen des Gymnasiums zur Anwendung gelangt, nimmt die Landesschulkommission mit Ausnahme folgender Punkte die Personalkompetenzen der Standeskommission wahr: \*
+
+- a) Rechtssetzungsbefugnisse;
+- b) Erlass Stellenplan;
+- c) Festlegung Mitarbeiteranteil an Prämien der Krankentaggeldversicherung;
+- d) Einlagen in Versicherungskasse;
+- e) Abschluss von Vereinbarungen in Abweichung zum Personalrecht;
+- f) Delegation von Personalkompetenzen.
 
 ###### Art. 3 \* Stellenplan
 
@@ -61,6 +85,12 @@ beschliesst:
 
 <sup>4</sup> Für juristische Praktikanten mit einem Masterabschluss gelten bei Facheinsätzen auf dem Gericht, bei der Staatsanwaltschaft oder in der Verwaltung die Lohnbestimmungen für den Kanton St.Gallen. Der Anteil für das 13. Monatsgehalt ist in den festgelegten monatlichen Ansätzen enthalten.
 
+###### Art. 4b \* Kursleitende Integration
+
+<sup>1</sup> Für die Anstellung der Kursleitenden von Integrationskursen ist der Landesfähnrich zuständig.
+
+<sup>2</sup> Er informiert die Standeskommission vorgängig.
+
 ###### Art. 5 \* Teilzeitangestellte
 
 <sup>1</sup> Teilzeitangestellte sind den Vollzeitangestellten grundsätzlich gleichgestellt.
@@ -72,6 +102,8 @@ beschliesst:
 <sup>1</sup> Das Personalamt stellt für die Verwaltung jährlich mindestens drei Lernende an. Die Ausbildungsplätze werden in Zusammenarbeit mit dem Ratschreiber und den Departementssekretären festgelegt.
 
 <sup>2</sup> Das Personalamt legt im Rahmen der Personalgesetzgebung Inhalt und Ablauf der Ausbildung fest.
+
+<sup>3</sup> Es ist für allfällige Auflösungen von Lehrverhältnissen zuständig. \*
 
 ## I.B. Stellenausschreibung
 
@@ -209,7 +241,7 @@ beschliesst:
 
 <sup>2</sup> Der Lohn wird vom Vorsteher des Finanzdepartementes zusammen mit dem zuständigen Departementsvorsteher festgelegt und mit der Bewerberin bzw. dem Bewerber vereinbart.
 
-<sup>3</sup> Die Standeskommission als Anstellungsbehörde genehmigt den Lohn, sofern nicht eine andere Instanz für die Anstellung als zuständig erklärt wird.
+<sup>3</sup> Die Lohnfestlegung bedarf der Genehmigung der Standeskommission. \*
 
 ###### Art. 26 Überprüfung des Lohnes
 
@@ -881,6 +913,13 @@ cGS -
 | 21.11.2017 | 01.01.2018 | Titel X. | geändert | - |
 | 21.11.2017 | 01.01.2018 | Anhang 1 | aufgehoben | - |
 | 18.12.2018 | 01.01.2019 | Art. 70 Abs. 2 | aufgehoben | -- |
+| 03.12.2019 | 01.01.2020 | Art. 2 | Titel geändert | 2019-47 |
+| 03.12.2019 | 01.01.2020 | Art. 2 Abs. 1 | eingefügt | 2019-47 |
+| 03.12.2019 | 01.01.2020 | Art. 2 Abs. 2 | eingefügt | 2019-47 |
+| 03.12.2019 | 01.01.2020 | Art. 2 Abs. 3 | eingefügt | 2019-47 |
+| 03.12.2019 | 01.01.2020 | Art. 4b | eingefügt | 2019-47 |
+| 03.12.2019 | 01.01.2020 | Art. 5a Abs. 3 | eingefügt | 2019-47 |
+| 03.12.2019 | 01.01.2020 | Art. 25 Abs. 3 | geändert | 2019-47 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -891,11 +930,17 @@ cGS -
 | Ingress | 01.07.2003 | 01.07.2003 | geändert | - |
 | Art. 1 | 01.07.2003 | 01.07.2003 | geändert | - |
 | Art. 2 | 01.07.2003 | 01.07.2003 | aufgehoben | - |
+| Art. 2 | 03.12.2019 | 01.01.2020 | Titel geändert | 2019-47 |
+| Art. 2 Abs. 1 | 03.12.2019 | 01.01.2020 | eingefügt | 2019-47 |
+| Art. 2 Abs. 2 | 03.12.2019 | 01.01.2020 | eingefügt | 2019-47 |
+| Art. 2 Abs. 3 | 03.12.2019 | 01.01.2020 | eingefügt | 2019-47 |
 | Art. 3 | 06.12.2016 | 01.01.2017 | geändert | - |
 | Art. 4 | 06.12.2016 | 01.01.2017 | geändert | - |
 | Art. 4a | 06.12.2016 | 01.01.2017 | eingefügt | - |
+| Art. 4b | 03.12.2019 | 01.01.2020 | eingefügt | 2019-47 |
 | Art. 5 | 02.02.2010 | 01.01.2010 | geändert | - |
 | Art. 5a | 06.12.2016 | 01.01.2017 | eingefügt | - |
+| Art. 5a Abs. 3 | 03.12.2019 | 01.01.2020 | eingefügt | 2019-47 |
 | Art. 6 | 06.12.2016 | 01.01.2017 | geändert | - |
 | Art. 7 | 06.12.2016 | 01.01.2017 | geändert | - |
 | Art. 7 Abs. 2 | 21.11.2017 | 01.01.2018 | eingefügt | - |
@@ -916,6 +961,7 @@ cGS -
 | Art. 19 | 06.12.2016 | 01.01.2017 | geändert | - |
 | Art. 20 | 06.12.2016 | 01.01.2017 | geändert | - |
 | Art. 22 | 06.12.2016 | 01.01.2017 | geändert | - |
+| Art. 25 Abs. 3 | 03.12.2019 | 01.01.2020 | geändert | 2019-47 |
 | Art. 32 | 02.02.2010 | 01.01.2010 | geändert | - |
 | Art. 33a | 02.02.2010 | 01.01.2010 | eingefügt | - |
 | Art. 33a Abs. 2 | 06.12.2016 | 01.01.2017 | geändert | - |
