@@ -4,8 +4,8 @@ sr: "0.916.443.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/273"
 title: "Accordo dell' 11 novembre 2010 tra la Confederazione Svizzera e il Regno di Norvegia sulle misure veterinarie applicabili al commercio di animali vivi, dei relativi sperma, ovuli, embrioni e di prodotti animali (con all.)"
 lang: "it"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/273/20120501/it/xml/fedlex-data-admin-ch-eli-cc-2012-273-20120501-it-xml-1.xml"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/273/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2012-273-20200101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 RU **2012** 2031; FF **2011** 1275
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo<br>tra la Confederazione Svizzera e il Regno di Norvegia <br>sulle misure veterinarie applicabili al commercio di animali vivi,<br>dei relativi sperma, ovuli, embrioni e di prodotti animali
 
 Concluso l’11 novembre 2010
 
-Approvato dall’Assemblea federale l’8 marzo 2011[^2]
+Approvato dall’Assemblea federale l’8 marzo 2011[^1]
 
 Entrato in vigore mediante scambio di note il 1° maggio 2012
 
-(Stato 1° maggio 2012)
+(Stato 1° gennaio 2020)
 
 *Preambolo*
 
@@ -41,7 +41,7 @@ considerando quanto segue:
 
 le Parti riconoscono equivalente la tutela della salute garantita dalle loro rispettive misure veterinarie;
 
-l’allegato 11 dell’Accordo del 21 giugno 1999[^3] tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (denominato in seguito «Accordo Svizzera–CE») stabilisce le misure da adottare per la salute animale, la salute pubblica e l’allevamento zootecnico nel commercio tra la Svizzera e l’Unione europea di animali vivi, dei relativi sperma, ovuli, embrioni e di prodotti animali;
+l’allegato 11 dell’Accordo del 21 giugno 1999[^2] tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (denominato in seguito «Accordo Svizzera–CE») stabilisce le misure da adottare per la salute animale, la salute pubblica e l’allevamento zootecnico nel commercio tra la Svizzera e l’Unione europea di animali vivi, dei relativi sperma, ovuli, embrioni e di prodotti animali;
 
 l’allegato 11 dell’Accordo Svizzera–CE indica le norme giuridiche relative all’immissione in commercio di animali vivi, dei relativi sperma, ovuli, embrioni e di prodotti animali; tali norme portano a risultati identici o equivalenti a quelli delle norme giuridiche dell’Unione europea;
 
@@ -49,11 +49,11 @@ l’allegato I dell’Accordo sullo spazio economico europeo (denominato in segu
 
 le Parti convengono sul fatto che l’Accordo SEE e l’Accordo Svizzera–CE devono essere utilizzati per agevolare gli aspetti veterinari e zoosanitari del commercio bilaterale di animali vivi, dei relativi sperma, ovuli, embrioni e di prodotti animali tra la Svizzera e la Norvegia;
 
-la Svizzera forma un’unione doganale con il Liechtenstein conformemente al Trattato di unione doganale conchiuso il 29 marzo 1923[^4] tra la Confederazione Svizzera e il Principato del Liechtenstein (denominato in seguito «Trattato di unione doganale»);
+la Svizzera forma un’unione doganale con il Liechtenstein conformemente al Trattato di unione doganale conchiuso il 29 marzo 1923[^3] tra la Confederazione Svizzera e il Principato del Liechtenstein (denominato in seguito «Trattato di unione doganale»);
 
-il 27 settembre 2007 è stato concluso un Accordo aggiuntivo fra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein che estende a quest’ultimo l’Accordo fra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli[^5];
+il 27 settembre 2007 è stato concluso un Accordo aggiuntivo fra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein che estende a quest’ultimo l’Accordo fra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli[^4];
 
-le Parti avvalorano i diritti e gli obblighi loro derivanti dall’Accordo sull’applicazione delle misure sanitarie e fitosanitarie (denominato in seguito «Accordo SPS») conformemente all’allegato 1A.4 dell’Accordo del 15 aprile 1994[^6] che istituisce l’organizzazione mondiale del commercio (denominato in seguito Accordo dell’OMC);
+le Parti avvalorano i diritti e gli obblighi loro derivanti dall’Accordo sull’applicazione delle misure sanitarie e fitosanitarie (denominato in seguito «Accordo SPS») conformemente all’allegato 1A.4 dell’Accordo del 15 aprile 1994[^5] che istituisce l’organizzazione mondiale del commercio (denominato in seguito Accordo dell’OMC);
 
 desiderose di agevolare il commercio di animali vivi, dei relativi sperma, ovuli, embrioni e di prodotti animali tra la Svizzera e la Norvegia salvaguardando la salute pubblica e quella animale e soddisfacendo le aspettative dei consumatori in merito alla sicurezza dei prodotti alimentari;
 
@@ -229,7 +229,7 @@ In caso di grave minaccia alla salute pubblica o animale, le Parti hanno la faco
 Il campo di applicazione territoriale del presente Accordo comprende:
 
 - (a) per la Norvegia: il territorio nazionale della Norvegia, escluso il territorio delle Svalbard e l’isola di Jan Mayen;
-- (b) per la Svizzera: il territorio nazionale della Svizzera, incluse le enclavi doganali estere di Büsingen e Campione.
+- (b) per la Svizzera: il territorio nazionale della Svizzera, incluse le enclavi doganali estere di Büsingen e Campione[^6].
 
 <sup>2.</sup> Il presente Accordo si applica anche al Principato del Liechtenstein. Esso non è più applicabile se l’Accordo Svizzera–CE o il Trattato di unione doganale con il Liechtenstein non è più in vigore.
 
@@ -299,12 +299,12 @@ L’autorità norvegese per la sicurezza alimentare è responsabile dei controll
 - Svizzera: Ufficio federale di veterinaria
 - Norvegia: Ministero delle politiche agricole e alimentari
 
-[^1]: Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: Art. 1 cpv. 1 lett. a del DF dell'8 mar. 2012 (RU 2012 2029).
-[^3]: RS 0.916.026.81
-[^4]: RS 0.631.112.514
-[^5]: RS 0.916.026.812
-[^6]: RS 0.632.20
+[^1]: Art. 1 cpv. 1 lett. a del DF dell'8 mar. 2012 (RU 2012 2029).
+[^2]: RS 0.916.026.81
+[^3]: RS 0.631.112.514
+[^4]: RS 0.916.026.812
+[^5]: RS 0.632.20
+[^6]: Con nota del 13 lug. 2021 la Svizzera ha informato il Governo del Regno di Norvegia che il Comune di Campione d’Italia non fa più parte del territorio doganale svizzero dal 1° gen. 2020, pur restando un’enclave italiana in Svizzera e che il presente Acc. non si applica dunque più a Campione d’Italia a contare dal 1° gen. 2020. A questa data è entrata in vigore un’intesa bilaterale italo-svizzera (RS 0.631.252.945.45) che riconosce l’integrazione da parte dell’UE di questa enclave italiana nello spazio doganale dell’UE (RU 2021 463).
 [^7]: RS 0.916.026.81
 [^8]: RU 2009 4875
 [^9]: Ora: Ufficio federale della sicurezza alimentare e di veterinaria (USAV) (vedi RU 2013 3041).

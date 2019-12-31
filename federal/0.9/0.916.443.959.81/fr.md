@@ -4,8 +4,8 @@ sr: "0.916.443.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/273"
 title: "Accord du 11 novembre 2010 entre la Confédération suisse et le Royaume de Norvège relatif aux mesures sanitaires applicables au commerce d'animaux vivants, de spermes, ovules et embryons animaux et de produits animaux (avec annexes)"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/273/20120501/fr/xml/fedlex-data-admin-ch-eli-cc-2012-273-20120501-fr-xml-1.xml"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/273/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-273-20200101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 RO **2012** 2031; FF **2011** 1315
 
-Traduction*[^1]*
+Traduction
 
 Accord<br>entre la Confédération suisse et le Royaume de Norvège <br>relatif aux mesures sanitaires applicables au commerce d’animaux vivants, de spermes, ovules et embryons animaux et <br>de produits animaux
 
 Conclu le 11 novembre 2010
 
-Approuvé par l’Assemblée fédérale le 8 mars 2011[^2]
+Approuvé par l’Assemblée fédérale le 8 mars 2011[^1]
 
 Entré en vigueur par échange de notes le 1er mai 2012
 
-(Etat le 1<sup>er</sup> mai 2012)
+(Etat le 1<sup>er</sup> janvier 2020)
 
 *Préambule*
 
@@ -41,7 +41,7 @@ considérant:
 
 que leurs mesures sanitaires visent à atteindre une protection comparable;
 
-que l’annexe 11 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles[^3] (ci-après dénommé «Accord Suisse-CE») fixe les mesures de santé animale, de santé publique et de zootechnie applicables au commerce d’animaux vivants, de spermes, ovules et embryons animaux et de produits animaux entre la Suisse et l’Union européenne;
+que l’annexe 11 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles[^2] (ci-après dénommé «Accord Suisse-CE») fixe les mesures de santé animale, de santé publique et de zootechnie applicables au commerce d’animaux vivants, de spermes, ovules et embryons animaux et de produits animaux entre la Suisse et l’Union européenne;
 
 que l’annexe 11 de l’Accord Suisse-CE définit les législations applicables à la mise sur le marché d’animaux vivants, de spermes, ovules et embryons animaux et de produits animaux, et que ces législations produisent des effets identiques ou équivalents à ceux de la législation de l’Union européenne;
 
@@ -49,11 +49,11 @@ que l’annexe I de l’Accord sur l’Espace économique européen (désigné c
 
 qu’elles ont convenu que l’Accord EEE et l’Accord Suisse-CE seront utilisés pour régler les aspects sanitaires et zoosanitaires des échanges commerciaux bilatéraux d’animaux vivants, de spermes, ovules et embryons animaux et de produits animaux entre la Suisse et la Norvège et faciliter ainsi le commerce;
 
-que la Suisse et le Liechtenstein forment une union douanière au sens du Traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse[^4] (dénommé ci-après «Traité douanier»);
+que la Suisse et le Liechtenstein forment une union douanière au sens du Traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse[^3] (dénommé ci-après «Traité douanier»);
 
-qu’un accord additionnel a été conclu le 27 septembre 2007 entre la Confédération suisse, la Principauté de Liechtenstein et l’Union européenne en vue d’étendre à la Principauté de Liechtenstein l’Accord entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles[^5];
+qu’un accord additionnel a été conclu le 27 septembre 2007 entre la Confédération suisse, la Principauté de Liechtenstein et l’Union européenne en vue d’étendre à la Principauté de Liechtenstein l’Accord entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles[^4];
 
-*réaffirmant* leurs droits et leurs obligations découlant de la Convention sur l’application des mesures sanitaires et phytosanitaires (ci-après dénommée «convention SPS») définis à l’annexe 1A.4 de l’Accord du 15 avril 1994 instituant l’Organisation mondiale du commerce[^6] (ci-après dénommé «Accord OMC»);
+*réaffirmant* leurs droits et leurs obligations découlant de la Convention sur l’application des mesures sanitaires et phytosanitaires (ci-après dénommée «convention SPS») définis à l’annexe 1A.4 de l’Accord du 15 avril 1994 instituant l’Organisation mondiale du commerce[^5] (ci-après dénommé «Accord OMC»);
 
 *désireuses* de faciliter le commerce d’animaux vivants, de spermes, ovules et embryons animaux et de produits animaux entre la Suisse et la Norvège en protégeant la santé publique et la santé animale et de répondre ainsi aux attentes des consommateurs en matière de sécurité sanitaire des denrées alimentaires;
 
@@ -91,7 +91,7 @@ Au sens du présent Accord, on entend par:
 - d) *Région:* zones, régions ou compartiments tels qu’ils sont définis dans le Code sanitaire de l’Office international des épizooties (OIE).
 - e) *Accord Suisse-CE:* annexe 11 de l’Accord entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles dans la version publiée à l’annexe 1.
 - f) *Accord EEE:* annexe I de l’Accord sur l’espace économique européen dans la version visée à l’annexe 1.
-- g) *Etats tiers:* tout Etat, à l’exclusion de la Suisse et des Etats membres de l’EEE.
+- g) *États tiers:* tout État, à l’exclusion de la Suisse et des États membres de l’EEE.
 - (h)
   *Autorités compétentes*:
   - (i) Pour la Suisse: autorités définies à l’annexe 2;
@@ -103,7 +103,7 @@ Au sens du présent Accord, on entend par:
 
 <sup>2.</sup> Si des garanties supplémentaires ou le statut indemne de certaines maladies ou infections sont accordés à une Partie dans le cadre de l’Accord Suisse-CE ou de l’Accord EEE, ces garanties ou ce statut doivent être reconnus par l’autre Partie.
 
-###### Art. 7 Equivalence
+###### Art. 7 Équivalence
 
 <sup>1.</sup>
 
@@ -158,7 +158,7 @@ Chaque affaire doit être traitée conformément aux modalités fixées à l’a
 
 <sup>4.</sup>
 
-Conformément à l’Accord Suisse-CE et à l’Accord EEE, les Parties prennent en même temps que les Etats membres de l’UE les mesures correspondant à celles adoptées par les Etats membres concernant:
+Conformément à l’Accord Suisse-CE et à l’Accord EEE, les Parties prennent en même temps que les États membres de l’UE les mesures correspondant à celles adoptées par les États membres concernant:
 
 - a) les certificats à utiliser;
 - b) les pays tiers desquels les importations sont autorisées;
@@ -172,7 +172,7 @@ Conformément à l’Accord Suisse-CE et à l’Accord EEE, les Parties prennent
 
 <sup>2.</sup> Si une Partie a des craintes fondées quant à la protection de la santé de l’homme ou de l’animal, elle demandera la tenue de consultations entre les Parties dès que possible mais au plus tard dans les 14 jours. Dans ce cas, les deux Parties garantissent la transmission de toutes les informations nécessaires pour éviter une perturbation des échanges et trouver une solution qui soit acceptable pour les deux Parties.
 
-###### Art. 14 Echange d’informations et communication de résultats de recherches et de données scientifiques
+###### Art. 14 Échange d’informations et communication de résultats de recherches et de données scientifiques
 
 <sup>1.</sup> Les Parties s’échangent de manière analogue et systématique les informations utiles à l’exécution du présent Accord, pour fournir des garanties, créer une confiance réciproque et prouver l’efficacité des programmes contrôlés. Ces échanges peuvent être réalisés aussi, le cas échéant, sous la forme d’échanges entre fonctionnaires.
 
@@ -216,7 +216,7 @@ En cas de menace sérieuse pour la santé de l’homme et de l’animal, les Par
 
 <sup>2.</sup> Les différends portant sur l’interprétation et l’application du présent Accord qui n’auront pas pu être réglés par la voie diplomatique dans les trois mois à compter de la date de remise de la note diplomatique par l’une des Parties seront soumis à un Tribunal arbitral à la demande de l’une des Parties.
 
-<sup>3.</sup> Le Tribunal arbitral se compose de 3 membres nommés conformément au règlement facultatif de la Cour permanente d’arbitrage pour l’arbitrage des différends entre deux Etats, entré en vigueur le 20 octobre 1992, ci-après dénommé «règlement facultatif».
+<sup>3.</sup> Le Tribunal arbitral se compose de 3 membres nommés conformément au règlement facultatif de la Cour permanente d’arbitrage pour l’arbitrage des différends entre deux États, entré en vigueur le 20 octobre 1992, ci-après dénommé «règlement facultatif».
 
 <sup>4.</sup> La procédure devant le Tribunal d’arbitrage est réglée dans le règlement facultatif sauf disposition contraire prévue dans le présent Accord ou convenue par les Parties.
 
@@ -229,7 +229,7 @@ En cas de menace sérieuse pour la santé de l’homme et de l’animal, les Par
 Le champ d’application territorial du présent Accord est:
 
 - a) Pour la Norvège: le territoire norvégien, à l’exclusion du territoire de Spitzberg et de l’île Jan Mayen;
-- b) Pour la Suisse: le territoire suisse, y compris les enclaves douanières étrangères de Büsingen et Campione.
+- b) Pour la Suisse: le territoire suisse, y compris les enclaves douanières étrangères de Büsingen et Campione[^6].
 
 <sup>2.</sup> Le présent Accord est applicable également à la Principauté de Liechtenstein. Il n’est plus applicable si l’Accord Suisse-CE ou le Traité douanier sont abrogés.
 
@@ -300,12 +300,12 @@ Organes de liaison:
 - Suisse: Office vétérinaire fédéral
 - Norvège: Ministère de l’agriculture et des denrées alimentaires
 
-[^1]: Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil (AS 2012 2031).
-[^2]: Art. 1, al.1, let. a de l’AF du 8 mars 2012 (RO 2012 2029)
-[^3]: RS 0.916.026.81
-[^4]: RS 0.631.112.514
-[^5]: RS 0.916.026.812
-[^6]: RS 0.632.20
+[^1]: Art. 1, al.1, let. a de l’AF du 8 mars 2012 (RO 2012 2029)
+[^2]: RS 0.916.026.81
+[^3]: RS 0.631.112.514
+[^4]: RS 0.916.026.812
+[^5]: RS 0.632.20
+[^6]: Par note du 13 juillet 2021, la Suisse a informé le Gouvernement du Royaume de Norvège que la commune de Campione d’ltalia ne fait plus partie du territoire douanier suisse depuis le 1er janvier 2020, tout en demeurant une enclave italienne en Suisse et que le présent Accord ne s’applique donc plus à Campione d’Italia à compter du 1er janvier 2020. À cette date est entré en vigueur un arrangement bilatéral italo-suisse (RS 0.631.252.945.45) reconnaissant l’intégration de cette enclave italienne dans l’espace douanier de l’Union européenne (RO 2021 463).
 [^7]: RS 0.916.026.81
 [^8]: RO 2009 4875
 [^9]: Actuellement: Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) (voir RO 2013 3041).
