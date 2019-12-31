@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/9630/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/221996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2684"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über die
 Krankenversicherung (EG KVG)
-Vom 25. März 1996 (Stand 1. Januar 2018)
+Vom 25. März 1996 (Stand 1. Januar 2020)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Allgemeine Bestimmungen
@@ -87,7 +87,10 @@ sie bei Bedürftigkeit gemäss der Sozialhilfegesetzgebung. *
 § 6c *
 Zuständige kantonale Behörde und Revisionsstelle
 1
-Der Regierungsrat bezeichnet die zuständige kantonale Behörde für die Übernahme von Forderungen aufgrund von ausstehenden Prämien und Kostenbeteiligungen in der obligatorischen Krankenpflegeversicherung sowie die entsprechende Revisionsstelle.
+Der Regierungsrat bezeichnet die zuständige kantonale Behörde für die
+Übernahme von Forderungen aufgrund von ausstehenden Prämien und
+Kostenbeteiligungen in der obligatorischen Krankenpflegeversicherung sowie
+die entsprechende Revisionsstelle.
 2
 Er kann ihnen zusätzliche Aufgaben übertragen.
 § 6d *
@@ -104,7 +107,7 @@ Der Regierungsrat regelt die Einzelheiten.
 Kantonsbeiträge Gesundheitsförderung
 1
 Der Kanton beteiligt sich mit den Versicherern und den anderen Kantonen an
-der Institution zur Förderung der Gesundheit und zur Verhütung von Krankheiten gemäss Art. 19 KVG.
+der Institution zur Förderung der Gesundheit und zur Verhütung von Krankhei ten gemäss Art. 19 KVG.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
@@ -125,7 +128,7 @@ Obligatorisch Krankenpflegeversicherte mit unteren und mittleren Einkommen
 haben Anspruch auf Prämienverbilligung.
 1bis
 Junge Erwachsene bis 25 Jahre haben keinen Anspruch auf Prämienverbilligung, wenn ihre Eltern in günstigen wirtschaftlichen Verhältnissen leben und
-wenn für sie eine Ausbildungszulage nach dem Bundesgesetz über die Famili enzulagen1) ausgerichtet wird. Dies gilt nicht für Personen, die verheiratet sind
+wenn für sie eine Ausbildungszulage nach dem Bundesgesetz über die Famili enzulagen3) ausgerichtet wird. Dies gilt nicht für Personen, die verheiratet sind
 oder in eingetragener Partnerschaft leben oder denen bei der Staatssteuer ein
 Kinderabzug gewährt wird oder die Sozialhilfe beziehen. *
 2
@@ -134,8 +137,7 @@ Jahresrichtprämie und einem Prozentanteil am massgebenden Jahreseinkommen.
 2bis
 Der ausbezahlte Betrag darf die tatsächlich bezahlte Prämie nicht übersteigen. *
 3
-Für anspruchsberechtigte Kinder sowie anspruchsberechtigten jungen Erwachsenen bis 25 Jahre wird mindestens 50% der entsprechenden kantonalen
-Jahresrichtprämie ausgerichtet.
+Für anspruchsberechtigte Kinder werden mindestens 80 % und für anspruchsberechtigte junge Erwachsene bis 25 Jahre mindestens 50 % der entsprechenden kantonalen Jahresrichtprämie ausgerichtet. *
 § 8a *
 
 Einkommensobergrenzen, Prozentanteil, Jahresrichtprämie
@@ -154,8 +156,7 @@ b. * die Untergrenzen des massgebenden Jahreseinkommens für günstige,
 wirtschaftliche Verhältnisse von Eltern junger Erwachsener, wobei diese
 mindestens um den Faktor 2,75 grösser sind als die anspruchsabschliessenden Obergrenzen des massgebenden Jahreinkommens der jeweiligen
 Berechnungseinheiten.
-
-1) SR 836.2
+3) SR 836.2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -270,8 +271,8 @@ Die im Kanton Basel-Landschaft tätigen Krankenversicherer erteilen der Ausgleic
 KVG einer Person mit Anspruch auf Prämienverbilligung.
 2
 Die im Kanton Basel-Landschaft tätigen Krankenversicherer melden der Ausgleichskasse auf Anfrage den gesamten Versichertenbestand nach KVG für
-den Abgleich der Datenbestände gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung 1).
-1) SR 832.102.2
+den Abgleich der Datenbestände gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung4).
+4) SR 832.102.2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -299,7 +300,7 @@ Rückerstattungen
 1
 Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren
 richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober
-20002) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG). *
+20005) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG). *
 2
 Kleinbeträge werden nicht zurückerstattet. Der Regierungsrat legt die Grenze
 fest. *
@@ -320,7 +321,7 @@ Gegen Einspracheentscheide kann Beschwerde beim Kantonsgericht (Abteilung Sozial
 3
 Die Fristen für Einsprache und Beschwerde betragen 30 Tage. *
 
-2) SR 830.1
+5) SR 830.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -383,8 +384,8 @@ GS 32.474
 § 15c * Anrechenbare Normkosten der Pflegeleistungen
 1
 Der Regierungsrat legt periodisch, mindestens alle 4 Jahre, nach Anhörung
-der Gemeinden und der Leistungserbringer die anrechenbaren Normkosten der
-Pflegeleistungen pro Leistungskategorie kantonsweit einheitlich fest.
+der Gemeinden und der Leistungserbringer die anrechenbaren Normkosten
+der Pflegeleistungen pro Leistungskategorie kantonsweit einheitlich fest.
 2
 Die anrechenbaren Normkosten decken die Kosten der Pflegeleistungen, an
 welche die obligatorische Krankenpflegeversicherung nach der Bundesgesetzgebung einen Beitrag leistet, unter Berücksichtigung einer wirksamen, zweckmässigen und wirtschaftlichen Leistungserbringung.
@@ -400,8 +401,7 @@ b.
 bei ambulanten Pflegeleistungen der Hälfte des höchsten Anteils nach
 der Bundesgesetzgebung.
 2
-Der Kostenanteil der versicherten Person darf im Einzelfall die anrechenbaren
-Normkosten abzüglich des Beitrags der obligatorischen Krankenpflegeversicherung nicht übersteigen.
+Der Kostenanteil der versicherten Person darf im Einzelfall die anrechenbaren Normkosten abzüglich des Beitrags der obligatorischen Krankenpflegeversicherung nicht übersteigen.
 3
 Bei Kindern bis zum vollendeten 18. Altersjahr wird kein Kostenanteil erhoben.
 § 15e * Leistungen der Akut- und Übergangspflege
@@ -433,18 +433,18 @@ GS 32.474
 § 16
 Änderung bisherigen Rechts
 1
-Die Verwaltungsprozessordnung vom 16. Dezember 1993 1) wird wie folgt geändert: ...2)
+Die Verwaltungsprozessordnung vom 16. Dezember 1993 6) wird wie folgt geändert: ...7)
 2
-Das Spitalgesetz vom 24. Juni 19763) wird wie folgt geändert: ... 4)
+Das Spitalgesetz vom 24. Juni 19768) wird wie folgt geändert: ...9)
 3
-Das Schulgesetz vom 26. April 19795) wird wie folgt geändert: ... 6)
+Das Schulgesetz vom 26. April 197910) wird wie folgt geändert: ...11)
 § 17
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 18. Mai 1989 7) über die Krankenpflegeversicherung (GKV)
+Das Gesetz vom 18. Mai 198912) über die Krankenpflegeversicherung (GKV)
 wird aufgehoben.
 2
-Das Dekret vom 5. Juni 1989 8) über die Krankenpflegeversicherung (DKV)
+Das Dekret vom 5. Juni 198913) über die Krankenpflegeversicherung (DKV)
 wird aufgehoben.
 § 17a *
 
@@ -461,27 +461,17 @@ im Jahr 2011 entstanden ist.
 § 18
 Inkrafttreten
 1
-Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 19849).
+Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 198414).
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-GS 31.847, SGS 271
-GS 32.477
-GS 26.187, SGS 930
-GS 32.477
-GS 27.169, SGS 640
-GS 32.478
-GS 30.160, SGS 362
-GS 30.166, SGS 362.1
-GS 29.276, SGS 100
+6) GS 31.847, SGS 271
+7) GS 32.477
+8) GS 26.187, SGS 930
+9) GS 32.477
+10) GS 27.169, SGS 640
+11) GS 32.478
+12) GS 30.160, SGS 362
+13) GS 30.166, SGS 362.1
+14) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -491,8 +481,8 @@ GS 32.474
 
 10
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -889,7 +879,7 @@ GS 32.474
 362
 
 11
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1109,6 +1099,26 @@ Inhalt geändert
 
 GS 2018.005
 
+31.10.2019
+
+01.01.2020
+
+§ 8 Abs. 3
+
+geändert
+
+GS 2020.001
+
+31.10.2019
+
+01.01.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.001
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
@@ -1120,7 +1130,7 @@ GS 32.474
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1277,6 +1287,16 @@ GS 2014.078
 eingefügt
 
 GS 37.823
+
+§ 8 Abs. 3
+
+31.10.2019
+
+01.01.2020
+
+geändert
+
+GS 2020.001
 
 § 8a
 
@@ -1498,16 +1518,6 @@ eingefügt
 
 GS 2014.013
 
-§ 13 Abs. 1
-
-21.09.2006
-
-01.01.2007
-
-geändert
-
-GS 35.1057
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
@@ -1517,13 +1527,23 @@ GS 32.474
 13
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 13 Abs. 1
+
+21.09.2006
+
+01.01.2007
+
+geändert
+
+GS 35.1057
 
 § 13 Abs. 2
 
@@ -1735,6 +1755,16 @@ Inhalt geändert
 
 GS 2018.005
 
+Anhang 1
+
+31.10.2019
+
+01.01.2020
+
+Inhalt geändert
+
+GS 2020.001
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
@@ -1769,6 +1799,15 @@ In Kraft seit
 
 Bemerkungen
 
+31.10.2019
+
+2020.001
+
+01.01.2020
+
+LRV 2019/458, Erhöhung
+Mindestanspruch
+
 16.11.2017
 
 2018.005
@@ -1799,7 +1838,7 @@ LRV 2013/066
 
 01.01.2014
 
-wg. Detentransfer
+wg. Datentransfer
 
 31.10.2013
 
