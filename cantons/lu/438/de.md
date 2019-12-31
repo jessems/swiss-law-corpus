@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/53650/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/53651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 über die Aufnahme, die Promotion und die
 Abschlussprüfungen an den Fachmittelschulen
 des Kantons Luzern
-vom 14. Dezember 2004 (Stand 1. August 2018)
+vom 14. Dezember 2004 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die
@@ -60,7 +60,7 @@ Nr. 438
 
 b. *
 
-mit dem Fachmaturitätszeugnis unter Vorbehalt der entsprechenden Aufnahmebedingungen den Zugang zu den entsprechenden Fachhochschulen.
+mit dem Fachmaturitätszeugnis unter Vorbehalt der entsprechenden Aufnahmebedingungen den Zugang zu den entsprechenden Fachhochschulen oder pädagogischen Hochschulen.
 
 § 2*
 1
@@ -72,8 +72,8 @@ Der Kanton Luzern führt Fachmittelschulen in Baldegg, Luzern und Sursee.
 
 Rechtsverweis
 Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des
-Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni
-2003 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren 2 (EDKReglement).
+Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren 2
+(EDK-Reglement). *
 1
 
 2 Schulorganisatorische Bestimmungen
@@ -86,11 +86,20 @@ Die Ausbildung an Fachmittelschulen schliesst in der Regel an die 3. Klasse der 
 2
 
 In den Studiengängen Pädagogik und Musik erwerben die Lernenden in einem vierten
-Ausbildungsjahr die notwendigen Qualifikationen zum Bestehen der Fachmaturität, welche zum Eintritt in eine pädagogische Hochschule oder eine Fachhochschule für Musik
-vorbereiten. *
+Ausbildungsjahr die notwendigen Qualifikationen zum Bestehen der Fachmaturität, welche ihnen den Zugang zu einer pädagogischen Hochschule oder zu einer Fachhochschule für Musik ermöglicht. *
 3
 
 ... *
+
+§ 4a *
+1
+
+Wechsel des Berufsfeldes
+Ein Wechsel des gewählten Berufsfeldes während der Ausbildung ist möglich.
+
+2
+
+Fehlen für die Ausbildung im neuen Berufsfeld vorausgesetzte Kompetenzen, sind diese zu erwerben. Die Schulleitung entscheidet über die Art und den Umfang der zu erbringenden ergänzenden Leistungen.
 
 § 5
 
@@ -98,6 +107,14 @@ Wochenstundentafel und Lehrpläne
 Der Regierungsrat erlässt die Wochenstundentafel und die Lehrpläne, welche sich nach
 dem EDK-Reglement richten.
 1
+
+2
+
+vgl. www.edk.ch, Rechtssammlung der EDK, Nr. 4.2.1.2
+
+Nr. 438
+
+3
 
 § 6
 
@@ -109,23 +126,14 @@ Religion/Ethik, Sport sowie weitere im Rahmen der Wochenstundentafel genehmigte
 Fächer. *
 2
 
-Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan in dem gewählten
-Profil.
-2
-
-vgl. www.edk.ch, Rechtssammlung der EDK, Nr. 4.2.1.2
-
-Nr. 438
-
-3
-
+Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan im gewählten Berufsfeld. *
 3
 
 Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet
 werden, in einem Ensemble der Schule mitzuwirken. *
 4
 
-Lernende, die in den Semesterzeugnissen einen Durchschnitt von mindestens 4,5 erreichen, können von der Schulleitung zu den an der Schule angebotenen Freifächern zugelassen werden. Die Schulleitung kann Ausnahmen bewilligen.
+…*
 
 § 7
 1
@@ -182,6 +190,10 @@ gut
 mangelhaft
 ungenügend
 
+4
+
+Nr. 438
+
 3 Organe
 § 10 *
 
@@ -189,10 +201,6 @@ Zuständige Dienststellen *
 Die Dienststelle Gymnasialbildung organisiert und koordiniert die pädagogischen und
 fachlichen Belange der kantonalen Fachmittelschulen. *
 1
-
-4
-
-Nr. 438
 
 2
 
@@ -243,13 +251,16 @@ der Klassenlehrperson geleitet.
 1
 
 2
+3
 
 Sie entscheidet über die Promotion der Lernenden.
 
-3
-
 In der Regel nimmt die Schulleitung mit beratender Stimme an den Sitzungen der
 Klassenkonferenz teil.
+
+Nr. 438
+
+5
 
 § 13
 
@@ -260,10 +271,6 @@ Die Fachlehrpersonen nehmen als Examinierende die Aufnahme- und die Abschlusspr�
 2
 
 Sie beantragen den Expertinnen und Experten die Noten der Abschlussprüfungen.
-
-Nr. 438
-
-5
 
 § 14
 
@@ -294,16 +301,21 @@ Die Notenkonferenz entscheidet unter Würdigung der Gesamtleistungen über das B
 § 16 *
 
 Aufnahme
-Voraussetzungen für die Aufnahme in eine Fachmittelschule sind
-a.
-ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium,
-b. * ein bestandenes Aufnahmeverfahren in ein Berufsmaturitätsangebot oder
-c.
-das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch und
-Englisch sowie Mathematik.
+Voraussetzungen für die Aufnahme in eine Fachmittelschule sind neben dem Abschluss
+der obligatorischen Schulzeit im laufenden Schuljahr *
+a. * das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im ersten
+Semester der 3. Klasse einer öffentlichen Sekundarschule,
+abis. * das Erzielen mindestens je der Note 4,5 in den Fächern Deutsch, Französisch,
+Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eines Kurzeitgymnasiums oder
+b. * …
+c. * das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
 2
 ... *
 1
+
+6
+
+Nr. 438
 
 3
 
@@ -312,7 +324,7 @@ hängt vom Bestehen einer Eignungsabklärung ab, welche in der Regel im zweiten 
 kann nicht wiederholt werden.
 4
 
-Die Schulleitung entscheidet über die Aufnahme.
+…*
 
 § 16a *
 
@@ -326,15 +338,21 @@ Rangierung in der Aufnahmeprüfung.
 …*
 1
 
-6
-
-Nr. 438
-
 § 16b *
 
 Ausserordentliche Aufnahme
-Die Aufnahme von Lernenden aus anderen Mittelschulen und ausserkantonalen Fachmittelschulen ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung, eine Eignungsabklärung durch den Schulpsychologischen Dienst oder beides anordnen. Die Aufnahme erfolgt probeweise für ein Semester.
+Die Aufnahme von weiteren Lernenden, insbesondere aus anderen Mittelschulen,
+Berufsfachschulen und ausserkantonalen Fachmittelschulen, ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse.
+Sie kann eine Aufnahmeprüfung, eine Eignungsabklärung durch den Schulpsychologischen Dienst oder beides anordnen. *
 1
+
+2
+
+In der Regel wird nur aufgenommen, wer zu Beginn des ersten Schuljahres das 18. Altersjahr noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. *
+3
+
+Die Schulleitung kann die probeweise Aufnahme verfügen. Sie entscheidet in diesen
+Fällen nach einem Semester über die definitive Aufnahme. *
 
 § 17
 
@@ -356,6 +374,10 @@ mit einer oder zwei Wochenstunden genügen zwei Bewertungen.
 
 Der Notendurchschnitt errechnet sich aus allen in der betreffenden Klasse gemäss
 Lehrplan unterrichteten Fächern und wird auf eine Dezimalstelle gerundet.
+
+Nr. 438
+
+7
 
 § 18
 
@@ -387,14 +409,13 @@ Semester verlängern.
 
 § 20
 1
-2
 
 Wiederholung
 Lernende dürfen nur einmal ein Schuljahr wiederholen.
 
-Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich. Über Ausnahmen entscheidet die Schulleitung. *
+2
 
-Nr. 438
+Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich. Über Ausnahmen entscheidet die Schulleitung. *
 
 § 20a *
 
@@ -409,52 +430,41 @@ Note 4,5 erreicht werden.
 § 21
 
 Zulassung
-Zu den Abschlussprüfungen werden Lernende zugelassen, die im dritten Studienjahr
-eine Fachmittelschule besuchen.
-1
-
-§ 22
-
-Abschlussprüfungen
-Die schulischen Abschlussprüfungen finden nach drei Jahren statt. Sie sind auch Teil
-der Fachmaturität. *
+Zu den Abschlussprüfungen für den Fachmittelschulausweis werden Lernende zugelassen, die im dritten Studienjahr eine Fachmittelschule besuchen. *
 1
 
 2
 
-Höchstens drei Prüfungsfächer können vorher, frühestens Ende des vierten Semesters
-abgeschlossen werden. Die Dienststelle Gymnasialbildung legt die vorgängig abzuschliessenden Prüfungsfächer fest. *
-3
-
-In den Prüfungen wird im Wesentlichen der Unterrichtsstoff der beiden letzten Jahre
-geprüft.
-
-§ 23
-
-Abschlussnoten
-Die Abschlussnoten der einzelnen Prüfungsfächer ergeben sich aus dem Durchschnitt
-der Erfahrungsnote und der Prüfungsnote im entsprechenden Fach. Sie werden auf eine
-Dezimalstelle gerundet.
-1
-
-2
-
-Die Prüfungsnote ergibt sich bei den Prüfungsfächern, die schriftlich sowie mündlich
-oder praktisch geprüft werden, aus dem Durchschnitt der beiden Noten. Sie wird auf
-eine Dezimalstelle gerundet.
-3
-
-Die Erfahrungsnote ergibt sich aus dem Durchschnitt der beiden Semesternoten des
-letzten Jahres. Sie wird auf eine Dezimalstelle gerundet.
-4
-
-In den prüfungsfreien Fächern ist die Erfahrungsnote zugleich die Abschlussnote.
-
-7
+Die Zulassung zu den Abschlussprüfungen für die Fachmaturität richtet sich nach § 30
+Absatz 2bis. *
 
 8
 
 Nr. 438
+
+§ 22
+
+Abschlussprüfungen
+Die Abschlussprüfungen für den Fachmittelschulausweis finden am Ende des dritten
+Studienjahres statt. *
+1
+
+2
+
+…*
+
+3
+
+In den Prüfungen wird im Wesentlichen der Unterrichtsstoff der beiden letzten Jahre
+geprüft.
+4
+
+Die Abschlussprüfungen für die Fachmaturität finden am Ende des Studienganges
+statt. *
+
+§ 23 *
+
+…
 
 § 23a *
 
@@ -470,15 +480,9 @@ anordnen.
 Bleibt jemand einer Prüfung unentschuldigt fern, gilt die gesamte Abschlussprüfung als
 abgelegt und nicht bestanden.
 
-§ 24
+§ 24 *
 
-Wiederholung der Abschlussprüfung
-Wer die Abschlussprüfung für den Fachmittelschulausweis nicht besteht, kann sich frühestens nach einem Jahr erneut dazu anmelden. *
-1
-
-2
-
-Eine zweite Wiederholung ist ausgeschlossen.
+…
 
 § 25 *
 
@@ -499,27 +503,34 @@ Die Schulleitung entscheidet, ob die Prüfung wiederholt werden kann. *
 § 26
 
 Abschluss mit Fachmittelschulausweis
-Der Abschluss mit Fachmittelschulausweis umfasst neun Fachnoten, nämlich in *
+Der Abschluss mit Fachmittelschulausweis umfasst zehn Fachnoten, nämlich in *
 a.
 Deutsch,
 b. * Französisch,
 c.
 Englisch,
-d.
-Mathematik,
-e. * den drei Lernbereichen Naturwissenschaften (Durchschnitt der Einzelnoten in
-Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie sowie Wirtschaft und Recht) sowie Musische Aktivitäten und Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem
-Gestalten/Technischem Gestalten und Sport),
-f. * einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht
-identisch ist mit den Fächern gemäss Absatz 1a–e,
-g.
-einer selbständigen Arbeit.
 1
 
 Nr. 438
 
 9
 
+d.
+e. *
+
+Mathematik,
+den vier Lernbereichen
+1. * Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie
+und Physik),
+2. * Geistes- und Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie sowie Wirtschaft und Recht),
+3. * Musische Fächer (Durchschnitt der Einzelnoten in Musik und Bildnerischem Gestalten/Technischem Gestalten) sowie
+4. * Sport,
+f. * einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht
+identisch ist mit den Fächern gemäss Absatz 1a–e,
+g.
+einer selbständigen Arbeit.
+1bis
+Die Berechnung der Fachnoten richtet sich nach Artikel 19 EDK-Reglement. *
 2
 
 Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
@@ -554,18 +565,21 @@ b.
 eine Fremdsprache,
 c.
 Mathematik und
-d.
-drei Fächer aus je einem der Lernbereiche
+d. * drei Fächer aus den Lernbereichen
 1.
 Sprachen,
 2.
 Naturwissenschaften,
-3.
-Sozialwissenschaften und
-4. * Musik, Bildnerisches Gestalten/Technisches Gestalten, Sport.
+3. * Geistes- und Sozialwissenschaften,
+4. * Musische Fächer und
+5. * Sport.
 2
-Von den Fächern gemäss Unterabsatz d sind eines oder zwei Fächer berufsfeldbezogen.
+Von den Fächern gemäss Absatz 1d sind eines oder zwei Fächer berufsfeldbezogen. *
 1
+
+10
+
+Nr. 438
 
 3
 
@@ -586,14 +600,23 @@ a.
 die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»,
 b.
 die persönlichen Angaben der Absolventin oder des Absolventen,
+bbis. * die Bezeichnung des Berufsfeldes,
 c.
 die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
 d.
 das Thema und die Bewertung der selbständigen Arbeit.
 
-10
+§ 29a *
 
-Nr. 438
+Wiederholung
+Wer die Voraussetzungen für den Abschluss mit Fachmittelschulausweis nicht erfüllt,
+kann die ungenügende selbständige Arbeit oder die Abschlussprüfungen je einmal wiederholen.
+1
+
+2
+
+Wer den Abschluss aufgrund ungenügender Abschlussprüfungen nicht besteht, muss in
+der Regel das letzte Schuljahr wiederholen. Über Ausnahmen entscheidet die Schulleitung.
 
 5.3 Fachmaturität
 § 30
@@ -611,6 +634,10 @@ Arbeit aus dem Bereich der praktischen Leistungen beziehungsweise der ergänzend
 …*
 1
 
+Nr. 438
+
+11
+
 2bis
 
 Die praktischen Leistungen beziehungsweise die ergänzende Allgemeinbildung wird
@@ -620,6 +647,16 @@ mindestens mit genügend bewertet sein. *
 
 …*
 
+3bis
+
+Die Abschlussprüfung für die Fachmaturität im Berufsfeld Musik setzt sich zusammen aus einer Prüfung im Hauptinstrument, mehreren Teilprüfungen in Musiktheorie
+und im Nebenfach Klavier, einer bewerteten öffentlichen Aufführung sowie der Note aus
+dem Sprachzertifikat im Fach Englisch. Die Dienststelle Gymnasialbildung legt Inhalt
+und Gewichtung der einzelnen Bestandteile der Abschlussprüfung fest. *
+3ter
+
+Die Abschlussprüfung im Berufsfeld Pädagogik richtet sich nach den Richtlinien über
+die zusätzlichen Leistungen für die Fachmaturität gemäss dem Anhang des EDK-Reglementes. *
 4
 
 Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und *
@@ -650,16 +687,16 @@ bestimmten Fachlehrperson beurteilt und bewertet.
 Ist die Fachmaturitätsarbeit ungenügend, kann innerhalb einer von der Schulleitung
 festgelegten Frist eine neue Arbeit vorgelegt werden. Eine weitere Wiederholung ist ausgeschlossen. *
 
-Nr. 438
-
-11
-
 § 32
 
 Fachmaturitätszeugnis
 Das Fachmaturitätszeugnis wird von der Dienststelle Gymnasialbildung ausgestellt und
 von der Schulleitung mitunterzeichnet. *
 1
+
+12
+
+Nr. 438
 
 2
 
@@ -668,6 +705,7 @@ a.
 die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»,
 b.
 die persönlichen Angaben der Absolventin oder des Absolventen,
+bbis. * die Bezeichnung des Berufsfeldes,
 c.
 die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
 d.
@@ -698,10 +736,13 @@ Gegen Verfügungen und Entscheide nach diesem Reglement kann gemäss § 51 des G
 
 Die Beschwerdefrist beträgt 20 Tage.
 
-§ 36
+§ 35a *
 
-Inkraftsetzung
-Das Reglement tritt rückwirkend auf den 1. August 2004 in Kraft. Es ist zu veröffentlichen.
+Übergangsbestimmung der Änderung vom 12. November 2019
+Für Lernende, welche die Fachmittelschule vor dem 1. August 2020 begonnen haben,
+gilt das Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an
+den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 in der Fassung vom
+1. August 2018.
 1
 
 3
@@ -710,7 +751,17 @@ Das Reglement tritt rückwirkend auf den 1. August 2004 in Kraft. Es ist zu ver�
 SRL Nr. 544
 SRL Nr. 430
 
-12
+Nr. 438
+
+§ 36
+
+13
+
+Inkraftsetzung
+Das Reglement tritt rückwirkend auf den 1. August 2004 in Kraft. Es ist zu veröffentlichen.
+1
+
+14
 
 Nr. 438
 
@@ -721,12 +772,18 @@ Ingress
 § 1 Abs. 2
 § 1 Abs. 2
 § 1 Abs. 3, b.
+§ 1 Abs. 3, b.
 §2
 §3
+§ 3 Abs. 1
+§ 4 Abs. 2
 § 4 Abs. 2
 § 4 Abs. 3
+§ 4a
 § 6 Abs. 1
+§ 6 Abs. 2
 § 6 Abs. 3
+§ 6 Abs. 4
 § 7 Abs. 2
 § 10
 § 10
@@ -746,36 +803,30 @@ Ingress
 § 15 Abs. 1
 § 15 Abs. 2
 § 16
+§ 16 Abs. 1
+§ 16 Abs. 1, a.
+§ 16 Abs. 1, abis.
 § 16 Abs. 1, b.
+§ 16 Abs. 1, b.
+§ 16 Abs. 1, c.
 § 16 Abs. 2
+§ 16 Abs. 4
 § 16a
 § 16a Abs. 2
 § 16b
+§ 16b Abs. 1
+§ 16b Abs. 2
+§ 16b Abs. 3
 § 19 Abs. 2
 § 20 Abs. 2
 § 20a
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 22 Abs. 1
 § 22 Abs. 1
 § 22 Abs. 2
 § 22 Abs. 2
-§ 23a
-§ 24 Abs. 1
-§ 25
-§ 25 Abs. 2
-§ 26 Abs. 1
-§ 26 Abs. 1, b.
-§ 26 Abs. 1, e.
-§ 26 Abs. 1, e.
-§ 26 Abs. 1, f.
-§ 27 Abs. 2
-§ 28 Abs. 1, d., 4.
-§ 29 Abs. 1
-§ 30 Abs. 1
-§ 30 Abs. 1, b.
-§ 30 Abs. 1, c.
-§ 30 Abs. 2
-§ 30 Abs. 2bis
-§ 30 Abs. 3
-§ 30 Abs. 4
+§ 22 Abs. 2
 
 Beschlussdatum
 14.12.2004
@@ -783,12 +834,18 @@ Beschlussdatum
 13.11.2012
 05.06.2018
 13.11.2012
+12.11.2019
 03.07.2007
 13.11.2012
+12.11.2019
 07.06.2005
+12.11.2019
 13.11.2012
+12.11.2019
 05.06.2018
+12.11.2019
 07.06.2005
+12.11.2019
 05.06.2018
 02.07.2013
 05.06.2018
@@ -808,36 +865,30 @@ Beschlussdatum
 02.07.2013
 13.11.2012
 07.06.2005
+12.11.2019
+12.11.2019
+12.11.2019
 02.07.2013
+12.11.2019
+12.11.2019
 13.11.2012
+12.11.2019
 07.06.2005
 27.06.2017
 13.06.2006
+12.11.2019
+12.11.2019
+12.11.2019
 03.07.2007
 05.06.2018
 05.06.2018
+12.11.2019
+12.11.2019
 13.11.2012
+12.11.2019
 02.07.2013
 05.06.2018
-05.06.2018
-05.06.2018
-02.07.2013
-05.06.2018
-05.06.2018
-05.06.2018
-13.06.2006
-05.06.2018
-05.06.2018
-05.06.2018
-13.06.2006
-05.06.2018
-05.06.2018
-05.06.2018
-05.06.2018
-05.06.2018
-05.06.2018
-05.06.2018
-05.06.2018
+12.11.2019
 
 Inkrafttreten
 01.08.2004
@@ -845,12 +896,18 @@ Inkrafttreten
 01.08.2010
 01.08.2018
 01.08.2010
+01.01.2020
 01.08.2007
 01.08.2010
+01.01.2020
 01.08.2005
+01.01.2020
 01.08.2010
+01.01.2020
 01.08.2018
+01.01.2020
 01.08.2005
+01.01.2020
 01.08.2018
 01.08.2013
 01.08.2018
@@ -870,36 +927,30 @@ Inkrafttreten
 01.08.2013
 01.08.2010
 01.08.2005
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2013
+01.01.2020
+01.01.2020
 01.08.2010
+01.01.2020
 01.08.2005
 01.08.2017
 01.08.2006
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2007
 01.08.2018
 01.08.2018
+01.01.2020
+01.01.2020
 01.08.2010
+01.01.2020
 01.08.2013
 01.08.2018
-01.08.2018
-01.08.2018
-01.08.2013
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2006
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2006
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
+01.01.2020
 
 Änderung
 Erstfassung
@@ -910,9 +961,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
+eingefügt
 geändert
 geändert
+geändert
+aufgehoben
 geändert
 geändert
 Titel geändert
@@ -933,35 +990,29 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
 eingefügt
 geändert
-geändert
+eingefügt
 eingefügt
 geändert
 geändert
-geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-aufgehoben
-geändert
 
 Fundstelle G
 G 2004 612
@@ -969,12 +1020,18 @@ G 2007 221
 G 2012 272
 G 2018-037
 G 2012 272
+G 2019-050
 G 2007 221
 G 2012 272
+G 2019-050
 G 2005 129
+G 2019-050
 G 2012 272
+G 2019-050
 G 2018-037
+G 2019-050
 G 2005 129
+G 2019-050
 G 2018-037
 G 2013 296
 G 2018-037
@@ -994,100 +1051,294 @@ G 2008 324
 G 2013 296
 G 2012 272
 G 2005 129
+G 2019-050
+G 2019-050
+G 2019-050
 G 2013 296
+G 2019-050
+G 2019-050
 G 2012 272
+G 2019-050
 G 2005 129
 G 2017-072
 G 2006 141
+G 2019-050
+G 2019-050
+G 2019-050
 G 2007 221
 G 2018-037
 G 2018-037
+G 2019-050
+G 2019-050
 G 2012 272
+G 2019-050
 G 2013 296
 G 2018-037
-G 2018-037
-G 2018-037
-G 2013 296
-G 2018-037
-G 2018-037
-G 2018-037
-G 2006 141
-G 2018-037
-G 2018-037
-G 2018-037
-G 2006 141
-G 2018-037
-G 2018-037
-G 2018-037
-G 2018-037
-G 2018-037
-G 2018-037
-G 2018-037
-G 2018-037
+G 2019-050
 
 Nr. 438
 Element
+§ 22 Abs. 4
+§ 23
+§ 23a
+§ 24
+§ 24 Abs. 1
+§ 25
+§ 25 Abs. 2
+§ 26 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 1, b.
+§ 26 Abs. 1, e.
+§ 26 Abs. 1, e.
+§ 26 Abs. 1, e.
+§ 26 Abs. 1, e., 1.
+§ 26 Abs. 1, e., 2.
+§ 26 Abs. 1, e., 3.
+§ 26 Abs. 1, e., 4.
+§ 26 Abs. 1, f.
+§ 26 Abs. 1bis
+§ 27 Abs. 2
+§ 28 Abs. 1, d.
+§ 28 Abs. 1, d., 3.
+§ 28 Abs. 1, d., 4.
+§ 28 Abs. 1, d., 4.
+§ 28 Abs. 1, d., 5.
+§ 28 Abs. 2
+§ 29 Abs. 1
+§ 29 Abs. 2, bbis.
+§ 29a
+§ 30 Abs. 1
+§ 30 Abs. 1, b.
+§ 30 Abs. 1, c.
+§ 30 Abs. 2
+§ 30 Abs. 2bis
+§ 30 Abs. 3
+§ 30 Abs. 3bis
+§ 30 Abs. 3ter
+§ 30 Abs. 4
 § 30 Abs. 4, a.
 § 30 Abs. 4, b.
 § 30 Abs. 4, c.
 § 30 Abs. 5
 § 31 Abs. 3
 § 32 Abs. 1
+§ 32 Abs. 2, bbis.
 § 32 Abs. 2, e.
 Titel 5.4
 § 33
 § 35 Abs. 1
+§ 35a
 
-13
+15
 Beschlussdatum
+12.11.2019
+12.11.2019
+05.06.2018
+12.11.2019
+05.06.2018
+02.07.2013
+05.06.2018
+05.06.2018
+12.11.2019
+05.06.2018
+13.06.2006
+05.06.2018
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+05.06.2018
+12.11.2019
+05.06.2018
+12.11.2019
+12.11.2019
+13.06.2006
+12.11.2019
+12.11.2019
+12.11.2019
+05.06.2018
+12.11.2019
+12.11.2019
 05.06.2018
 05.06.2018
 05.06.2018
 05.06.2018
 05.06.2018
 05.06.2018
+12.11.2019
+12.11.2019
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+12.11.2019
 05.06.2018
 13.11.2012
 13.11.2012
 03.07.2007
+12.11.2019
 
 Inkrafttreten
+01.01.2020
+01.01.2020
+01.08.2018
+01.01.2020
+01.08.2018
+01.08.2013
+01.08.2018
+01.08.2018
+01.01.2020
+01.08.2018
+01.08.2006
+01.08.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.08.2018
+01.01.2020
+01.08.2018
+01.01.2020
+01.01.2020
+01.08.2006
+01.01.2020
+01.01.2020
+01.01.2020
+01.08.2018
+01.01.2020
+01.01.2020
 01.08.2018
 01.08.2018
 01.08.2018
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2020
+01.01.2020
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.01.2020
 01.08.2018
 01.08.2010
 01.08.2010
 01.08.2007
+01.01.2020
 
 Änderung
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
 aufgehoben
 geändert
+eingefügt
 
 Fundstelle G
+G 2019-050
+G 2019-050
+G 2018-037
+G 2019-050
+G 2018-037
+G 2013 296
+G 2018-037
+G 2018-037
+G 2019-050
+G 2018-037
+G 2006 141
+G 2018-037
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2018-037
+G 2019-050
+G 2018-037
+G 2019-050
+G 2019-050
+G 2006 141
+G 2019-050
+G 2019-050
+G 2019-050
+G 2018-037
+G 2019-050
+G 2019-050
 G 2018-037
 G 2018-037
 G 2018-037
 G 2018-037
 G 2018-037
 G 2018-037
+G 2019-050
+G 2019-050
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2019-050
 G 2018-037
 G 2012 272
 G 2012 272
 G 2007 221
+G 2019-050
 
-14
+16
 
 Nr. 438
 
@@ -1414,8 +1665,48 @@ Beschlussdatum
 05.06.2018
 05.06.2018
 05.06.2018
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
 
-15
+17
 Inkrafttreten
 01.08.2018
 01.08.2018
@@ -1427,6 +1718,46 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 30 Abs. 2bis
@@ -1439,6 +1770,46 @@ Element
 § 31 Abs. 3
 § 32 Abs. 1
 § 32 Abs. 2, e.
+§ 1 Abs. 3, b.
+§ 3 Abs. 1
+§ 4 Abs. 2
+§ 4a
+§ 6 Abs. 2
+§ 6 Abs. 4
+§ 16 Abs. 1
+§ 16 Abs. 1, a.
+§ 16 Abs. 1, abis.
+§ 16 Abs. 1, b.
+§ 16 Abs. 1, c.
+§ 16 Abs. 4
+§ 16b Abs. 1
+§ 16b Abs. 2
+§ 16b Abs. 3
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 4
+§ 23
+§ 24
+§ 26 Abs. 1
+§ 26 Abs. 1, e.
+§ 26 Abs. 1, e., 1.
+§ 26 Abs. 1, e., 2.
+§ 26 Abs. 1, e., 3.
+§ 26 Abs. 1, e., 4.
+§ 26 Abs. 1bis
+§ 28 Abs. 1, d.
+§ 28 Abs. 1, d., 3.
+§ 28 Abs. 1, d., 4.
+§ 28 Abs. 1, d., 5.
+§ 28 Abs. 2
+§ 29 Abs. 2, bbis.
+§ 29a
+§ 30 Abs. 3bis
+§ 30 Abs. 3ter
+§ 32 Abs. 2, bbis.
+§ 35a
 
 Änderung
 eingefügt
@@ -1451,6 +1822,46 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2018-037
@@ -1463,3 +1874,43 @@ G 2018-037
 G 2018-037
 G 2018-037
 G 2018-037
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
+G 2019-050
