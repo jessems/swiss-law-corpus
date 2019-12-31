@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.112"
 title: "Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)"
 lang: "de"
-version: "2016-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.112/versions/1438/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.112/versions/2024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20847"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)
 
-Vom 30. Mai 2008 (Stand 1. August 2016)
+Vom 30. Mai 2008 (Stand 1. Januar 2020)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
@@ -27,7 +27,7 @@ verfügt:
 
 ###### § 2 Weiterbildung nach der Anlehre
 
-<sup>1</sup> Über die Zulassung von Absolventinnen und Absolventen einer Anlehre zum praktischen Teil einer Abschlussprüfung entscheidet das Amt für Berufsbildung (nachstehend Amt genannt).
+<sup>1</sup> … \*
 
 ###### § 3 Prüfungsinformationen
 
@@ -43,7 +43,7 @@ verfügt:
 
 ###### § 6 Behinderung
 
-<sup>1</sup> Behinderungen oder Lern- und Leistungsschwierigkeiten von Lernenden sind bei Beginn der beruflichen Grundbildung von der Berufsfachschule zu erfassen. Sie hat ein Journal der Fördermassnahmen zu führen. Gesuche um Berücksichtigung einer Behinderung im Sinn von Art. 35 Abs. 3 der Verordnung über die Berufsbildung (BBV)[^2] sind dem Amt zusammen mit der Prüfungsanmeldung unter Beilage von Arztzeugnissen bzw. Gutachten sowie dem Journal der Fördermassnahmen einzureichen. Eine nachträglich geltend gemachte Behinderung wird als Grund für eine Prüfungserleichterung nicht anerkannt.
+<sup>1</sup> Behinderungen oder Lern- und Leistungsschwierigkeiten von Lernenden sind bei Beginn der beruflichen Grundbildung von der Berufsfachschule zu erfassen. Die Lernenden haben ein Journal der Fördermassnahmen zu führen. Gesuche um Berücksichtigung einer Behinderung im Sinn von Art. 35 Abs. 3 der Verordnung über die Berufsbildung (BBV)[^2] sind dem Amt zusammen mit der Prüfungsanmeldung unter Beilage von Arztzeugnissen bzw. Gutachten sowie dem Journal der Fördermassnahmen einzureichen. Eine nachträglich geltend gemachte Behinderung wird als Grund für einen Nachteilsausgleich nicht anerkannt. \*
 
 ###### § 7 Fernbleiben
 
@@ -129,6 +129,8 @@ verfügt:
 
 <sup>2</sup> Personen ohne Lehrvertrag werden die Materialkosten gemäss Abs. 1 direkt in Rechnung gestellt.
 
+<sup>3</sup> Wenn die Administration von Qualifikationsverfahren über elektronische Plattformen abgewickelt wird, übernimmt das Amt die entsprechenden Kosten. \*
+
 ###### § 21a \* Mietkosten
 
 <sup>1</sup> Die der Prüfungsorganisation für die Benutzung von Räumlichkeiten in Rechnung gestellten Mietkosten werden den Lehrbetrieben weiterverrechnet, sofern ein Betrag von Fr. 20.– pro Kandidatin/Kandidat überschritten wird.
@@ -147,13 +149,9 @@ verfügt:
 
 <sup>2</sup> Über Dispensationen oder andere Massnahmen bei fehlenden Noten für die Bildung in der beruflichen Praxis oder für die überbetrieblichen Kurse entscheidet das Amt.
 
-###### § 25 Aufhebung bisherigen Rechts
+###### § 25 \* …
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung vom 31. Dezember 2001[^4] aufgehoben.
-
-###### § 26 Inkrafttreten
-
-<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Juni 2008 in Kraft.
+###### § 26 \* …
 
 GS 29, 763
 
@@ -164,16 +162,25 @@ GS 29, 763
 | 30.05.2008 | 01.06.2008 | Erlass | Erstfassung | GS 29, 763 |
 | 28.05.2015 | 01.08.2016 | § 21 Abs. 1 | geändert | GS 2015/023 |
 | 28.05.2015 | 01.08.2016 | § 21a | eingefügt | GS 2015/023 |
+| 28.11.2019 | 01.01.2020 | § 2 Abs. 1 | aufgehoben | GS 2019/065 |
+| 28.11.2019 | 01.01.2020 | § 6 Abs. 1 | geändert | GS 2019/065 |
+| 28.11.2019 | 01.01.2020 | § 21 Abs. 3 | eingefügt | GS 2019/065 |
+| 28.11.2019 | 01.01.2020 | § 25 | aufgehoben | GS 2019/065 |
+| 28.11.2019 | 01.01.2020 | § 26 | aufgehoben | GS 2019/065 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.05.2008 | 01.06.2008 | Erstfassung | GS 29, 763 |
+| § 2 Abs. 1 | 28.11.2019 | 01.01.2020 | aufgehoben | GS 2019/065 |
+| § 6 Abs. 1 | 28.11.2019 | 01.01.2020 | geändert | GS 2019/065 |
 | § 21 Abs. 1 | 28.05.2015 | 01.08.2016 | geändert | GS 2015/023 |
+| § 21 Abs. 3 | 28.11.2019 | 01.01.2020 | eingefügt | GS 2019/065 |
 | § 21a | 28.05.2015 | 01.08.2016 | eingefügt | GS 2015/023 |
+| § 25 | 28.11.2019 | 01.01.2020 | aufgehoben | GS 2019/065 |
+| § 26 | 28.11.2019 | 01.01.2020 | aufgehoben | GS 2019/065 |
 
 [^1]: BGS 413.11
 [^2]: SR 412.101
 [^3]: SR 412.101.241
-[^4]: GS 27, 327
