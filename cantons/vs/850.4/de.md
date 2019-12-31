@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/95458/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Jugendgesetz
 (JG)
-vom 11.05.2000 (Stand 01.10.2014)
+vom 11.05.2000 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis,
 eingesehen die Artikel 11 und 67 der Bundesverfassung;
@@ -642,8 +642,7 @@ Art. 33
 
 Beteiligung des Kantons
 
-Der Kanton beteiligt sich an den Kosten der bewilligten Tagesbetreuungseinrichtungen mit erweiterten Öffnungszeiten auf der Grundlage eines Leistungsvertrags, welcher 30 Prozent der anerkannten Löhne und Kosten der
-Erziehungsmaterialien ausmacht. *
+Der Kanton beteiligt sich an den Kosten der bewilligten Tagesbetreuungseinrichtungen mit erweiterten Öffnungszeiten auf der Grundlage eines Leistungsvertrags, welcher zwischen 30 und 35 Prozent der anerkannten Löhne und Kosten der Erziehungsmaterialien ausmacht. *
 1
 
 Der Kanton beteiligt sich am anerkannten Erziehungsmaterial auf der
@@ -1822,6 +1821,14 @@ Art. 58 Abs. 4
 
 geändert
 
+12.03.2020
+
+01.01.2020
+
+Art. 33 Abs. 1
+
+geändert
+
 26
 
 Quelle Publikation
@@ -1829,6 +1836,8 @@ BO/Abl. 27/2014,
 44/2014
 BO/Abl. 27/2014,
 44/2014
+RO/AGS 2020-065,
+2020-066
 
 850.4
 
@@ -2006,6 +2015,17 @@ Art. 25 Abs. 1
 geändert
 
 Art. 33 Abs. 1
+Art. 33 Abs. 1
+
+15.09.2011
+12.03.2020
+
+01.01.2012
+01.01.2020
+
+geändert
+geändert
+
 Art. 33 Abs. 2
 Art. 33 Abs. 3
 Art. 33 Abs. 4
@@ -2016,10 +2036,8 @@ Art. 34 Abs. 1
 15.09.2011
 15.09.2011
 15.09.2011
-15.09.2011
 13.06.2014
 
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -2028,17 +2046,8 @@ Art. 34 Abs. 1
 
 geändert
 geändert
-geändert
 eingefügt
 eingefügt
-geändert
-
-Art. 34 Abs. 2
-
-13.06.2014
-
-01.10.2014
-
 geändert
 
 Quelle Publikation
@@ -2085,12 +2094,12 @@ BO/Abl. 27/2014,
 BO/Abl. 27/2014,
 44/2014
 BO/Abl. 38/2011
+RO/AGS 2020-065,
+2020-066
 BO/Abl. 38/2011
 BO/Abl. 38/2011
 BO/Abl. 38/2011
 BO/Abl. 38/2011
-BO/Abl. 27/2014,
-44/2014
 BO/Abl. 27/2014,
 44/2014
 
@@ -2098,7 +2107,7 @@ BO/Abl. 27/2014,
 
 850.4
 Element
-Art. 34 Abs. 3
+Art. 34 Abs. 2
 
 Beschluss
 13.06.2014
@@ -2107,6 +2116,14 @@ Inkrafttreten
 01.10.2014
 
 Änderung
+geändert
+
+Art. 34 Abs. 3
+
+13.06.2014
+
+01.10.2014
+
 eingefügt
 
 Art. 34 Abs. 4
@@ -2313,14 +2330,6 @@ Art. 58 Abs. 3
 
 geändert
 
-Art. 58 Abs. 4
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 28
 
 Quelle Publikation
@@ -2336,6 +2345,8 @@ BO/Abl. 27/2014,
 44/2014
 BO/Abl. 27/2014,
 44/2014
+BO/Abl. 27/2014,
+44/2014
 BO/Abl. 38/2011
 BO/Abl. 38/2011
 BO/Abl. 38/2011
@@ -2367,8 +2378,6 @@ BO/Abl. 27/2014,
 44/2014
 BO/Abl. 28/2010,
 51/2010
-BO/Abl. 27/2014,
-44/2014
 BO/Abl. 27/2014,
 44/2014
 BO/Abl. 27/2014,
@@ -2382,15 +2391,23 @@ BO/Abl. 27/2014,
 
 850.4
 Element
-Art. 61 Abs. 2
+Art. 58 Abs. 4
 
 Beschluss
-16.06.2010
+13.06.2014
 
 Inkrafttreten
-01.01.2011
+01.10.2014
 
 Änderung
+geändert
+
+Art. 61 Abs. 2
+
+16.06.2010
+
+01.01.2011
+
 eingefügt
 
 Art. 61 Abs. 2
@@ -2414,6 +2431,8 @@ Art. 61 Abs. 3
 geändert
 
 Quelle Publikation
+BO/Abl. 27/2014,
+44/2014
 BO/Abl. 28/2010,
 51/2010
 BO/Abl. 38/2011

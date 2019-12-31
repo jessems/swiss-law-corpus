@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "fr"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/95458/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 en faveur de la jeunesse
 (LJe)
-du 11.05.2000 (état 01.10.2014)
+du 11.05.2000 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais,
 vu les articles 11 et 67 de la Constitution fédérale;
@@ -636,7 +636,7 @@ Art. 33
 
 Participation du canton
 
-Le canton participe au financement des réseaux d’accueil à temps d’ouverture élargie qu’il a dûment autorisés, sur la base d’un contrat de prestations correspondant à 30 pour cent des salaires admis. *
+Le canton participe au financement des réseaux d’accueil à temps d’ouverture élargie qu’il a dûment autorisés, sur la base d’un contrat de prestations de 30 à 35 pour cent des salaires admis. *
 1
 
 Le canton participe au financement du matériel éducatif admis sur la base
@@ -1826,6 +1826,14 @@ Art. 58 al. 4
 
 modifié
 
+12.03.2020
+
+01.01.2020
+
+Art. 33 al. 1
+
+modifié
+
 BO/Abl. 27/2014,
 44/2014
 BO/Abl. 27/2014,
@@ -1834,6 +1842,8 @@ BO/Abl. 27/2014,
 44/2014
 BO/Abl. 27/2014,
 44/2014
+RO/AGS 2020-065,
+2020-066
 
 26
 
@@ -2009,6 +2019,17 @@ Art. 25 al. 1
 modifié
 
 Art. 33 al. 1
+Art. 33 al. 1
+
+15.09.2011
+12.03.2020
+
+01.01.2012
+01.01.2020
+
+modifié
+modifié
+
 Art. 33 al. 2
 Art. 33 al. 3
 Art. 33 al. 4
@@ -2019,10 +2040,8 @@ Art. 34 al. 1
 15.09.2011
 15.09.2011
 15.09.2011
-15.09.2011
 13.06.2014
 
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -2031,17 +2050,8 @@ Art. 34 al. 1
 
 modifié
 modifié
-modifié
 introduit
 introduit
-modifié
-
-Art. 34 al. 2
-
-13.06.2014
-
-01.10.2014
-
 modifié
 
 BO/Abl. 25/2000,
@@ -2087,12 +2097,12 @@ BO/Abl. 27/2014,
 BO/Abl. 27/2014,
 44/2014
 BO/Abl. 38/2011
+RO/AGS 2020-065,
+2020-066
 BO/Abl. 38/2011
 BO/Abl. 38/2011
 BO/Abl. 38/2011
 BO/Abl. 38/2011
-BO/Abl. 27/2014,
-44/2014
 BO/Abl. 27/2014,
 44/2014
 
@@ -2123,10 +2133,18 @@ Entrée en
 vigueur
 01.10.2014
 
+Art. 34 al. 2
 Art. 34 al. 3
-Art. 34 al. 4
+
+modifié
+
+13.06.2014
+
+01.10.2014
 
 introduit
+
+Art. 34 al. 4
 
 13.06.2014
 
@@ -2330,14 +2348,8 @@ Art. 58 al. 3
 
 modifié
 
-Art. 58 al. 4
-
-13.06.2014
-
-01.10.2014
-
-modifié
-
+BO/Abl. 27/2014,
+44/2014
 BO/Abl. 27/2014,
 44/2014
 BO/Abl. 27/2014,
@@ -2381,8 +2393,6 @@ BO/Abl. 27/2014,
 44/2014
 BO/Abl. 28/2010,
 51/2010
-BO/Abl. 27/2014,
-44/2014
 BO/Abl. 27/2014,
 44/2014
 BO/Abl. 27/2014,
@@ -2405,17 +2415,25 @@ Modification
 
 Source publication
 
-16.06.2010
+13.06.2014
 
 Entrée en
 vigueur
+01.10.2014
+
+Art. 58 al. 4
+Art. 61 al. 2
+
+modifié
+
+16.06.2010
+
 01.01.2011
 
-Art. 61 al. 2
+introduit
+
 Art. 61 al. 2
 Art. 61 al. 3
-
-introduit
 
 15.09.2011
 16.06.2010
@@ -2426,19 +2444,21 @@ introduit
 modifié
 introduit
 
+Art. 61 al. 3
+
 15.09.2011
 
 01.01.2012
 
 modifié
 
+BO/Abl. 27/2014,
+44/2014
 BO/Abl. 28/2010,
 51/2010
 BO/Abl. 38/2011
 BO/Abl. 28/2010,
 51/2010
 BO/Abl. 38/2011
-
-Art. 61 al. 3
 
 29
