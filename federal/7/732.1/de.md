@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Kernenergiegesetz vom 21. März 2003 (KEG)"
 short: "KEG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20180101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiegesetz
 732.1
 
 (KEG)
-vom 21. März 2003 (Stand am 1. Januar 2018)
+vom 21. März 2003 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 90 der Bundesverfassung1,
@@ -1768,8 +1768,8 @@ Kommission für nukleare Sicherheit
 1 Der
 
 Bundesrat bestellt die Kommission für nukleare Sicherheit (KNS); diese
-besteht aus fünf bis sieben Mitgliedern. Der Bundesrat bestimmt die Anforderungen
-an die Unabhängigkeit der Mitglieder.
+besteht aus fünf bis neun Mitgliedern. Der Bundesrat bestimmt die Anforderungen
+an die Unabhängigkeit der Mitglieder.30
 2 Die KNS nimmt zuhanden des ENSI, des Departements und des Bundesrats fol-
 
 gende Beratungsaufgaben wahr:
@@ -1812,14 +1812,16 @@ aktive Abfälle in schweizerischen Kernanlagen. Diese Buchhaltung umfasst auch
 Kernmaterialien und radioaktive Abfälle im Ausland, soweit sie sich im Besitz
 schweizerischer Bewilligungsinhaber befinden. Sie gibt Auskunft über Ort und
 Zweck ihrer Verwendung, Bearbeitung und Lagerung.
-
 28
 29
+30
 
 Fassung gemäss Art. 25 Ziff. 2 des BG vom 22. Juni 2007 über das Eidgenössische
 Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2007 5635; BBl 2006 8831).
 Fassung gemäss Art. 25 Ziff. 2 des BG vom 22. Juni 2007 über das Eidgenössische
 Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2008 (AS 2007 5635; BBl 2006 8831).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2019 (Erhöhung der Mitgliederzahl der
+Kommission für nukleare Sicherheit), in Kraft seit 1. Jan. 2020 (AS 2019 4211).
 
 25
 
@@ -1851,7 +1853,7 @@ radioaktiven Abfälle betreffen.
 2 Sie informieren die Öffentlichkeit über besondere Ereignisse.
 3 Das Fabrikations- und Geschäftsgeheimnis bleibt gewahrt.
 
-Art. 74a30
+Art. 74a31
 
 Berichterstattung über die Entwicklung der Kerntechnologie
 
@@ -1870,7 +1872,7 @@ Weitere besonders schützenswerte Personendaten dürfen bearbeitet werden, wenn
 dies zur Behandlung des Einzelfalls unentbehrlich ist.
 3 Die Daten können elektronisch aufbewahrt werden.
 
-30
+31
 
 26
 
@@ -1882,7 +1884,7 @@ Kernenergiegesetz
 732.1
 
 7. Abschnitt: …
-Art. 7631
+Art. 7632
 
 7. Kapitel:
 Sicherstellung der Finanzierung der Stilllegung und der Entsorgung
@@ -1930,7 +1932,7 @@ anderen Gesellschaft übernommen, so fallen die eingezahlten Beiträge an die Fo
 Die Fonds verwenden diese Mittel zur Finanzierung der Stilllegungs- und Entsorgungsarbeiten für die betreffende Anlage. Der Bundesrat legt fest, wie ein allfälliger
 Überschuss verwendet wird.
 
-31
+32
 
 Aufgehoben durch Anhang Ziff. 70 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -2016,7 +2018,7 @@ Sicherstellung der Finanzierung der übrigen Entsorgungstätigkeiten
 
 1 Für die vor der Ausserbetriebnahme der Kernanlagen anfallenden Entsorgungs-
 
-kosten müssen die Eigentümer Rückstellungen entsprechend Artikel 669 des Obligationenrechts32 und gestützt auf die Berechnung der Entsorgungskosten des Entsorgungsfonds vornehmen.
+kosten müssen die Eigentümer Rückstellungen entsprechend Artikel 669 des Obligationenrechts33 und gestützt auf die Berechnung der Entsorgungskosten des Entsorgungsfonds vornehmen.
 2 Die Eigentümer müssen ferner:
 
 a.
@@ -2071,7 +2073,7 @@ Jahre; sie wird auf die einzelnen Kernanlagen im Verhältnis der gegenüber dies
 erbrachten gebührenpflichtigen Leistungen verteilt.
 3 Der Bundesrat regelt die Einzelheiten.
 
-32
+33
 
 SR 220
 
@@ -2117,7 +2119,7 @@ genommen, so hat der Inhaber der Bewilligung den Kanton voll zu entschädigen.
 eines Kernkraftwerks kantonale Wasserrechte in Anspruch genommen werden.
 3 Im Streitfall bestimmt die Schätzungskommission die Entschädigung im Verfahren
 
-nach den Artikeln 57–75 und 77–86 EntG33.
+nach den Artikeln 57–75 und 77–86 EntG34.
 Art. 86
 
 Förderung der Forschung und der Ausbildung von Fachleuten
@@ -2137,7 +2139,7 @@ an internationalen Projekten
 Der Bund kann auf dem Gebiet der friedlichen Nutzung der Kernenergie, insbesondere in den Bereichen Nichtverbreitung von Kernwaffen, Sicherheit, Gesundheit und
 Umwelt, Beiträge an internationale Organisationen ausrichten und sich an internationalen Projekten beteiligen.
 
-33
+34
 
 30
 
@@ -2147,7 +2149,7 @@ Kernenergiegesetz
 
 732.1
 
-9. Kapitel: Strafbestimmungen34
+9. Kapitel: Strafbestimmungen35
 Art. 88
 
 Missachtung von Sicherheits- und Sicherungsmassnahmen
@@ -2193,13 +2195,13 @@ b.
 
 in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
 
-c.35 nukleare Güter oder radioaktive Abfälle nicht oder nicht richtig zur Ein-,
+c.36 nukleare Güter oder radioaktive Abfälle nicht oder nicht richtig zur Ein-,
 Aus- oder Durchfuhr anmeldet;
 d.
 
-34
-
 35
+
+36
 
 nukleare Güter oder radioaktive Abfälle an einen anderen als an den in der
 Bewilligung genannten Enderwerber oder Bestimmungsort liefert, überträgt,
@@ -2333,7 +2335,7 @@ Art. 94
 Widerhandlungen in Geschäftsbetrieben
 
 Auf Widerhandlungen nach diesem Gesetz ist Artikel 6 des Bundesgesetzes vom
-22. März 197436 über das Verwaltungsstrafrecht anwendbar.
+22. März 197437 über das Verwaltungsstrafrecht anwendbar.
 Art. 95
 
 Auslandtat, Teilnahme an einer Auslandtat
@@ -2353,14 +2355,14 @@ Verjährung von Übertretungen
 Die Verfolgung von Übertretungen verjährt nach fünf Jahren. Die Verjährung kann
 durch Unterbrechung nicht um mehr als die Hälfte hinausgeschoben werden.
 
-36
+37
 
 SR 313.0
 
 33
 
 732.1
-Art. 9737
+Art. 9738
 
 Kernenergie
 
@@ -2369,20 +2371,20 @@ Einziehung von Gegenständen
 Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die
 Einziehung der betreffenden Gegenstände, wenn keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Die eingezogenen Gegenstände sowie ein
 allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom
-19. März 200438 über die Teilung eingezogener Vermögenswerte dem Bund.
-Art. 9839
+19. März 200439 über die Teilung eingezogener Vermögenswerte dem Bund.
+Art. 9840
 
 Einziehung von Vermögenswerten oder Ersatzforderungen
 
 Die eingezogenen Vermögenswerte oder die Ersatzforderungen verfallen unter
-Vorbehalt des Bundesgesetzes vom 19. März 200440 über die Teilung eingezogener
+Vorbehalt des Bundesgesetzes vom 19. März 200441 über die Teilung eingezogener
 Vermögenswerte dem Bund.
 Art. 99
 
 Verhältnis zum Strafgesetzbuch
 
 Im Übrigen sind für die Einziehung nach den Artikeln 97 und 98 die Artikel 58 und
-59 des Strafgesetzbuches41 anwendbar.
+59 des Strafgesetzbuches42 anwendbar.
 Art. 100
 
 Gerichtsbarkeit, Anzeigepflicht
@@ -2392,7 +2394,7 @@ Gerichtsbarkeit, Anzeigepflicht
 keln 88–92 unterstehen der Bundesstrafgerichtsbarkeit.
 2 Übertretungen nach Artikel 93 werden vom Bundesamt verfolgt und beurteilt. Für
 
-das Verfahren gilt das Bundesgesetz vom 22. März 197442 über das Verwaltungsstrafrecht.
+das Verfahren gilt das Bundesgesetz vom 22. März 197443 über das Verwaltungsstrafrecht.
 3 Die
 
 Bewilligungs- und Aufsichtsbehörden, die Polizeiorgane der Kantone und
@@ -2400,14 +2402,14 @@ Gemeinden sowie die Zollorgane sind verpflichtet, in ihrer dienstlichen Tätigke
 wahrgenommene oder zur Kenntnis gelangte Widerhandlungen gegen dieses Gesetz
 der Bundesanwaltschaft anzuzeigen.
 
-37
-
 38
-39
 
+39
 40
+
 41
 42
+43
 
 34
 
@@ -2438,7 +2440,7 @@ an das Departement oder nachgeordnete Stellen übertragen.
 3 Die vom Bundesrat bezeichnete Behörde unterhält eine Zentralstelle, die Daten
 
 beschafft, bearbeitet und weitergibt, soweit es der Vollzug dieses Gesetzes, des
-StSG43, die Deliktsverhütung und die Strafverfolgung erfordern.44
+StSG44, die Deliktsverhütung und die Strafverfolgung erfordern.45
 4 Die Bewilligungs- und Aufsichtsbehörden sind zur Wahrung des Amtsgeheimnis-
 
 ses verpflichtet und treffen in ihrem Bereich alle zur Verhinderung der Wirtschaftsspionage nötigen Vorsichtsmassnahmen.
@@ -2470,8 +2472,8 @@ können ausländische Behörden sowie internationale Organisationen oder
 Gremien namentlich um Herausgabe der erforderlichen Daten ersuchen. Zu deren
 Erlangung können sie ihnen Daten bekannt geben über:
 
-43
 44
+45
 
 a.
 
@@ -2557,13 +2559,13 @@ gen dürfen ohne entsprechende Bewilligung weiter betrieben werden, so lange kei
 Änderungen vorgenommen werden, die nach Artikel 65 Absatz 1 eine Änderung der
 Rahmenbewilligung erfordern.
 1bis Rahmenbewilligungen für Änderungen bestehender Kernkraftwerke dürfen nicht
-erteilt werden.45
+erteilt werden.46
 2 Die Eigentümer der bestehenden Kernkraftwerke müssen innert zehn Jahren den
 
 Nachweis für die Entsorgung der anfallenden radioaktiven Abfälle erbringen, soweit
 der Bundesrat den Nachweis nicht bereits als erfüllt beurteilt hat. Der Bundesrat
 kann die Frist in begründeten Fällen um fünf Jahre verlängern.
-45
+46
 
 36
 
@@ -2578,7 +2580,7 @@ Kernenergiegesetz
 
 bewilligung auf einen neuen Inhaber übertragen werden. Die Artikel 13 Absatz 2, 31
 Absatz 3 und 66 Absatz 2 sind sinngemäss anwendbar.
-4 …46
+4 …47
 
 Art. 107
 
@@ -2590,12 +2592,12 @@ Referendum und Inkrafttreten
 «Moratorium Plus» und «Strom ohne Atom» zurückgezogen oder verworfen werden.
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 200547
-mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 200548.
+Datum des Inkrafttretens: 1. Februar 200548
+mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 200549.
 
-46
 47
 48
+49
 
 Aufgehoben durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 V vom 10. Nov. 2004 (AS 2004 5391).
@@ -2615,19 +2617,19 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Atomgesetz vom 23. Dezember 195949
+Atomgesetz vom 23. Dezember 195950
 
 2.
 
-Bundesbeschluss zum Atomgesetz vom 6. Oktober 197850
+Bundesbeschluss zum Atomgesetz vom 6. Oktober 197851
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…51
+…52
 
-49
 50
 51
+52
 
 38
 
