@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.25"
 title: "Finanzordnung über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (FO)"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/129425/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182480/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23036"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ deren Gesamtbetrag im Voraus bekannt ist.
 3. Wiederkehrende Ausgabe: Eine wiederkehrende Ausgabe ist eine
 Ausgabe, deren Teilbetreffnis bekannt ist, die Dauer der Verpflichtung jedoch ungewiss.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 1
 
@@ -80,7 +80,7 @@ Kirchensteuern der juristischen Personen entsprechend der negativen
 Zweckbindung gemäss § 25 Abs. 2 des Kirchengesetzes3 nicht für kultische Zwecke verwendet werden.
 3 Der Synodalrat erstellt jährlich die Gesamtrechnung. Er leitet
 diese bis spätestens Ende Juni des auf das Rechnungsjahr folgenden
-Jahres an die Prüfstelle der Körperschaft weiter.
+Jahres an die Revisionsstelle7 der Körperschaft weiter.
 
 Koordinationsausschuss
 Finanzen
@@ -133,7 +133,7 @@ perschaft als Einheit geführt. Sie besteht aus
 a. der Hauptrechnung, einschliesslich Spezialfinanzierungen,
 b. den Sonderrechnungen.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 3
 
@@ -216,7 +216,7 @@ der letzten Jahresrechnung.
 § 19. 1 Der Synodalrat erstellt das Budget zuhanden der Synode Verfahren
 mindestens acht Wochen vor der Beratung des Budgets in der Synodensitzung, jedoch spätestens bis zum 15. Oktober.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 5
 
@@ -304,7 +304,7 @@ tungskredit einzuholen.
 § 27. 1 Die Zuständigkeit für die Bewilligung von Zusatzkredi- b. Zuständigkeit
 ten richtet sich nach der Zuständigkeitsordnung für Verpflichtungskredite gemäss §§ 37 und 38.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 7
 
@@ -408,7 +408,7 @@ von der Synode beschlossen worden sind,
 3.
 4.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 9
 
@@ -488,7 +488,7 @@ c. passive Steuerausscheidungen Gewinn- und Kapitalsteuern natürliche Personen,
 d. pauschale Steueranrechnung juristische Personen,
 e. Steuerbezugskosten.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 11
 
@@ -590,7 +590,7 @@ c. Bildungsfonds,
 d. Vorfinanzierungen von Investitionsvorhaben.
 3 Das zweckfreie Eigenkapital umfasst den Bilanzüberschuss.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 13
 
@@ -673,8 +673,13 @@ erfasst. Massgebend sind die Gesamtkosten des Projekts oder Beschaffungsgeschäf
 3 Unter der Aktivierungsgrenze liegende Ausgaben werden der
 Erfolgsrechnung belastet.
 4 Ungeachtet der Aktivierungsgrenze werden Ausgaben für Grundstücke, Investitionsbeiträge, Darlehen und Beteiligungen in der Investitionsrechnung des Verwaltungsvermögens erfasst.
+§ 63. 1 Für Verpflichtungen werden Rückstellungen gebildet, wenn Rückstellungen
+kumulativ folgende Voraussetzungen erfüllt sind:
+a. die Verpflichtung hat ihren Ursprung in einem Ereignis vor dem
+Bilanzstichtag,
+b. der Mittelabfluss ist wahrscheinlich,
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 15
 
@@ -682,20 +687,12 @@ Erfolgsrechnung belastet.
 
 Finanzordnung über den Finanzhaushalt und den Finanzausgleich
 
-Rückstellungen
-
-§ 63. 1 Für Verpflichtungen werden Rückstellungen gebildet, wenn
-kumulativ folgende Voraussetzungen erfüllt sind:
-a. die Verpflichtung hat ihren Ursprung in einem Ereignis vor dem
-Bilanzstichtag,
-b. der Mittelabfluss ist wahrscheinlich,
 c. die Höhe der Verpflichtung zuverlässig geschätzt werden kann,
 d. der Gesamtbetrag übersteigt die Wesentlichkeitsgrenze.
 2 Rückstellungen für personalrechtliche Ansprüche werden ungeachtet der Wesentlichkeitsgrenze geführt.
 3 Die Wesentlichkeitsgrenze entspricht der Aktivierungsgrenze.
 4 Die Bildung, Verwendung und Auflösung von Rückstellungen
 werden über die Aufwand- und Ausgabenkonten verbucht. Die Vorgänge werden im Rückstellungsspiegel erläutert.
-
 Bewertung des
 Finanzvermögens
 a. im
@@ -727,18 +724,16 @@ e. Wertschriften mit Kurswert zum Kurswert,
 f. Wertschriften ohne Kurswert zum Anschaffungswert,
 g. Fremdwährungen zum Kurswert,
 h. aktive Rechnungsabgrenzungen zu Nominalwerten,
+i. Vorräte und angefangene Arbeiten zum Anschaffungswert bzw.
+zu Herstellungskosten oder zum Marktwert, wenn dieser darunter
+liegt,
+j. Mobilien zum Verkehrswert, unter Berücksichtigung der Nutzungsdauer,
 16
 
 Finanzordnung über den Finanzhaushalt und den Finanzausgleich
 
 182.25
 
-i.
-
-Vorräte und angefangene Arbeiten zum Anschaffungswert bzw.
-zu Herstellungskosten oder zum Marktwert, wenn dieser darunter
-liegt,
-j. Mobilien zum Verkehrswert, unter Berücksichtigung der Nutzungsdauer,
 k. Grundstücke zum Verkehrswert,
 l. mit Baurechten belastete Grundstücke anhand des Baurechtszinses, kapitalisiert zu einem marktkonformen Zinsfuss,
 m. Gebäude zum Verkehrswert nach der Formel: einfacher Realwert
@@ -766,19 +761,18 @@ der Nutzung kann eine Jahresabschreibung vorgenommen werden.
 4 Darlehen ohne festgelegten Rückzahlungszeitpunkt und Einlagen
 in privatrechtliche Stiftungen oder Vereine zur Bildung von Eigenkapital werden als Investitionsbeiträge aktiviert und über eine Nutzungsdauer von 25 Jahren abgeschrieben.
 5 Das Verwaltungsvermögen wird jährlich auf dauernde Wertminderungen geprüft. Ist bei einer Position eine dauerhafte Wertminderung eingetreten, wird deren bilanzierter Wert ausserplanmässig abgeschrieben oder im Wert berichtigt.
-1. 1. 19 - 103
+6 Zusätzliche Abschreibungen auf dem Verwaltungsvermögen sind
+unzulässig.
+
+1. 4. 20 - 108
 
 17
 
 182.25
-
-Finanzordnung über den Finanzhaushalt und den Finanzausgleich
-
-6 Zusätzliche Abschreibungen auf dem Verwaltungsvermögen sind
-unzulässig.
-
 Vermögensübertragung und
 Vermögensveräusserung
+
+Finanzordnung über den Finanzhaushalt und den Finanzausgleich
 
 § 69. 1 Die Übertragung von Vermögenswerten zwischen Finanzvermögen und Verwaltungsvermögen erfolgt zum Buchwert.
 2 Vermögenswerte werden zum Verkehrswert an Dritte veräussert.
@@ -815,6 +809,7 @@ b. die Verfügbarkeit und die Lesbarkeit den gesetzlichen Anforderungen weiterhi
 3 Die Übertragung von Daten von einem Informationsträger auf
 einen anderen wird protokolliert. Das Protokoll wird zusammen mit
 den Informationen aufbewahrt.
+
 18
 
 Finanzordnung über den Finanzhaushalt und den Finanzausgleich
@@ -856,7 +851,7 @@ b. 30 Jahre für Buchhaltung und Inventar,
 c. 10 Jahre für Buchungsbelege.
 2 Die Dokumente können elektronisch aufbewahrt werden.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 Aufbewahrung
 
@@ -879,65 +874,61 @@ c. Nettoverschuldungsquotient.
 Grundsatz
 
 § 79. Der Synodalrat legt die Jahresrechnung der Körperschaft
-einer Prüfstelle zur finanztechnischen Prüfung vor.
+einer Revisionsstelle7 zur finanztechnischen Prüfung vor.
 
 Inhalt und
 Gegenstand
 der finanztechnischen Prüfung
 
-§ 80. 1 Die Prüfstelle prüft, ob die Buchführung und die Rechnungslegung den rechtlichen Vorschriften und den Regelungen der
-Körperschaft entsprechen.
-2 Gegenstand der Prüfung bilden insbesondere die Jahresrechnung,
-die Buchführung ausgewählter Verwaltungsbereiche und der Geldverkehr.
-3 Die Prüfung erfolgt jährlich. Die Buchführung der einzelnen Verwaltungsbereiche wird nach ihrer Wichtigkeit abwechselnd einer vertieften Prüfung unterzogen.
-4 Die Prüfung erfolgt nach allgemein anerkannten Revisionsgrundsätzen.
+§ 80.7 1 Die Revisionsstelle hat ein Urteil darüber abzugeben, ob
+die Jahresrechnung der Körperschaft den massgebenden rechtlichen
+Vorschriften und den Regelungen der Körperschaft entspricht.
+2 Die Prüfung erfolgt jährlich. Die Buchführung der einzelnen Verwaltungsbereiche wird nach ihrer Wichtigkeit abwechselnd einer vertieften Prüfung unterzogen.
+3 Die Prüfungen sind nach anerkannten berufsständischen Grundsätzen vorzunehmen.
 
-Prüfstelle
+Revisionsstelle
 a. Fachkunde
 und Leumund
 
-§ 81. 1 Die an der finanztechnischen Prüfung beteiligten Personen (Prüfende) verfügen über die notwendige Fachkunde und einen
-unbescholtenen Leumund im Sinne von Art. 4 Abs. 1 des Bundesgesetzes vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung
-der Revisorinnen und Revisoren (RAG)5.
-2 Die Leitung der finanztechnischen Prüfung setzt als qualifizierte
-Fachkunde voraus:
-a. eine Ausbildung im Sinne von Art. 4 Abs. 2 und 3 RAG5 und
-b. eine zweijährige Berufserfahrung in der Prüfung des Rechnungswesens von juristischen Personen des Privatrechts oder des öffentlichen Rechts.
+§ 81.7 Mit Revisionsaufgaben können unabhängige, fachlich qualifizierte Einzelpersonen oder Gesellschaften beauftragt werden, die über
+eine Zulassung als Revisionsexpertinnen und Revisionsexperten oder
+als Revisorinnen und Revisoren der eidgenössischen Revisionsaufsicht
+verfügen.
 
 b. Unabhängigkeit
 
-§ 82. 1 Die Prüfstelle und die Prüfenden müssen von dem auftraggebenden Synodalrat unabhängig sein.
+§ 82. 1 Die Revisionsstelle7 und die Prüfenden müssen von dem
+auftraggebenden Synodalrat unabhängig sein.
+2 Die Prüfenden und ihnen vorgesetzte oder nahestehende Personen dürfen insbesondere
+a. keiner Behörde des auftraggebenden Synodalrates angehören,
+b. in keinem arbeitsrechtlichen oder anderen vertraglichen Verhältnis zum auftraggebenden Synodalrat stehen.
 
+c. Prüfungsbericht
+
+§ 83.7 1 Die Berichterstattung zur Prüfung der Jahresrechnung der
+Revisionsstelle erfolgt in Form eines Prüfungsvermerks (Kurzbericht).
+2 Die Revisionsstelle erstellt soweit erforderlich zur Prüfung der Jahresrechnung einen schriftlichen Bericht.
+3 Der schriftliche Bericht umfasst Angaben zum Prüfungsgegenstand,
+Prüfungsziel, eine Würdigung und gegebenenfalls Empfehlungen.
 20
 
 Finanzordnung über den Finanzhaushalt und den Finanzausgleich
 
 182.25
 
-2 Die Prüfenden und ihnen vorgesetzte oder nahestehende Personen dürfen insbesondere
-a. keiner Behörde des auftraggebenden Synodalrates angehören,
-b. in keinem arbeitsrechtlichen oder anderen vertraglichen Verhältnis zum auftraggebenden Synodalrat stehen.
+4 Die Berichterstattung erfolgt an die Finanzkommission der Synode
+sowie an den Synodalrat.
+5 Der Kurzbericht wird vom Synodalrat als Bestandteil der Jahresrechnung der Synode zur Kenntnis vorgelegt.
 
-§ 83. 1 Die Prüfstelle erstattet dem Synodalrat und der Synode um- c. Prüfungsfassend Bericht über die Durchführung und das Ergebnis der finanz- bericht
-technischen Prüfung.
-2 Sie erstellt nach der Prüfung der Jahresrechnung zudem einen
-Kurzbericht. Dieser enthält
-a. das Prüfungsergebnis,
-b. die Empfehlung zur Genehmigung oder Nichtgenehmigung der
-Jahresrechnung,
-c. die Bestätigung, dass die rechtlichen Anforderungen an die Prüfenden erfüllt sind.
-3 Der Kurzbericht ist Bestandteil der Jahresrechnung.
-§ 84. Die Leiterinnen und Leiter der finanztechnischen Prüfung d. Anzeigezeigen alle Straftaten, von denen sie bei Vornahme der Prüfung Kenntnis pflicht
-erlangen, der zuständigen Behörde an.
-§ 85. 1 Der Synodalrat beschliesst aufgrund des Berichts der Prüf- Massnahmen
-stelle, ob und allenfalls welche Massnahmen zur Beseitigung beanstan- aufgrund des
-Prüfungsdeter Punkte getroffen werden.
+§ 84.7 Der Synodalrat zeigt der zuständigen Behörde anzeige- d. Anzeigepflichtige Straftaten im Bereich der Rechnungsführung, von denen er pflicht
+Kenntnis erlangt, an.
+§ 85.7 Der Synodalrat beschliesst aufgrund des Berichts der Revi- Massnahmen
+sionsstelle, ob und allenfalls welche Massnahmen zur Beseitigung be- aufgrund des
+Prüfungsanstandeter Punkte getroffen werden.
 berichts
-2 Er legt die Prüfungsberichte der Finanzkommission der Synode
-vor.
-§ 86. Die Prüfstelle kann beim Synodalrat die Herausgabe der Herausgabe von
+§ 86. Die Revisionsstelle7 kann beim Synodalrat die Herausgabe Herausgabe von
 Unterlagen und
-für ihre Prüfung erforderlichen Unterlagen verlangen.
+der für ihre Prüfung erforderlichen Unterlagen verlangen.
 Auskünfte
 
 8. Abschnitt: Ausgestaltung des Tätigkeitsprogramms
@@ -946,37 +937,29 @@ gesetzes umfasst die Bereiche Bildung, Soziales, Kultur und weitere
 Tätigkeiten.
 2 Der Synodalrat kann die einzelnen Bereiche unterteilen, sofern
 die bereichsweise Zusammenfassung der Tätigkeiten gewahrt bleibt.
-
-1. 1. 19 - 103
-
-21
-
-182.25
-Bereiche
-
-Finanzordnung über den Finanzhaushalt und den Finanzausgleich
-
 § 88. 1 Die Bereiche des Tätigkeitsprogramms beinhalten
-die Umschreibung der Tätigkeit,
-die beabsichtigten Wirkungen,
-den Adressatenkreis,
-die finanziellen Eckwerte,
-einen Kommentar.
+Bereiche
+a. die Umschreibung der Tätigkeit,
+b. die beabsichtigten Wirkungen,
+c. den Adressatenkreis,
+d. die finanziellen Eckwerte,
+e. einen Kommentar.
 2 Einzelheiten aus den Bereichen können in einem Anhang zum
 Tätigkeitsprogramm ausgeführt werden.
-a.
-b.
-c.
-d.
-e.
-
-Berichterstattung
-
-§ 89. 1 Die Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode von sechs Jahren gemäss § 20 Abs. 1 des
+§ 89. 1 Die Berichterstattung über die Verwendung der Kosten- Berichtbeiträge einer Beitragsperiode von sechs Jahren gemäss § 20 Abs. 1 des erstattung
 Kirchengesetzes und über die Wirksamkeit des Tätigkeitsprogramms
 folgt dessen Gliederung.
 2 Sie gibt insbesondere Auskunft über allfällige Abweichungen
 zwischen beabsichtigter und tatsächlicher Wirkung der erfassten Tätigkeiten.
+
+1. 4. 20 - 108
+
+21
+
+182.25
+
+Finanzordnung über den Finanzhaushalt und den Finanzausgleich
+
 3 Der Jahresbericht der Körperschaft nimmt Bezug auf das Tätigkeitsprogramm der laufenden Beitragsperiode und dessen Umsetzung.
 
 Zuständigkeit
@@ -997,26 +980,30 @@ Nachweis
 § 92. 1 Der Nachweis der Einhaltung der negativen Zweckbindung gilt als erbracht, wenn gemäss der Gesamtrechnung die Einnahmen der Kirchgemeinden und der Körperschaft abzüglich der Erträge
 der Kirchensteuern der juristischen Personen und der Beiträge des
 Kantons den Aufwand für kultische Zwecke decken oder übersteigen.
-22
-
-Finanzordnung über den Finanzhaushalt und den Finanzausgleich
-
-182.25
-
 2 Der Synodalrat reicht die Berechnung zum Nachweis der Einhaltung der negativen Zweckbindung zusammen mit der Gesamtrechnung
-der Prüfstelle der Körperschaft zur Bestätigung ein.
-3 Die Bestätigung der Prüfstelle bildet Bestandteil des Jahresberichts der Körperschaft.
+der Revisionsstelle7 der Körperschaft zur Bestätigung ein.
+3 Die Bestätigung der Revisionsstelle7 bildet Bestandteil des Jahresberichts der Körperschaft.
 
-§ 93. 1 Berechnungsgrundlage der kultischen Aufwendungen der Berechnung
+Berechnung
+
+§ 93. 1 Berechnungsgrundlage der kultischen Aufwendungen der
 Kirchgemeinden und der Körperschaft bilden der Personalaufwand
 für die Pfarrer und Vikare sowie für Diakone oder Pastoralassistentinnen und Pastoralassistenten mit Gemeindeleitungsfunktion sowie
 der unmittelbare Sachaufwand für Kultushandlungen.
 2 Die kultischen Aufwendungen entsprechen der Summe eines Anteils am Personalaufwand und eines Anteils zur pauschalen Berücksichtigung der weiteren kultischen Aufwendungen. Die beiden Anteile
 berechnen sich als Prozentsatz des Personalaufwands gemäss Abs. 1
 und als Prozentsatz des sich daraus ergebenden Betrags.
+
+22
+
+Finanzordnung über den Finanzhaushalt und den Finanzausgleich
+
+182.25
+
 3 Der Synodalrat legt die beiden Prozentsätze auf Vorschlag des
 Koordinationsausschusses Finanzen fest. Er überprüft deren Höhe
 periodisch.
+
 § 94. Die Kirchgemeinden erheben jährlich bei den Gemeinde- Verfahren
 steuerämtern die Erträge aus den Kirchensteuern der juristischen
 Personen und weisen diesen in der Jahresrechnung gemäss dem vom
@@ -1036,8 +1023,21 @@ Grundbedarfs der Kirchgemeinden erreicht (Normaufwandsausgleich).
 2 Zur Finanzierung wird ein Finanzausgleichsfonds eingerichtet und
 durch die Körperschaft verwaltet. Dessen Alimentierung erfolgt durch
 die Beiträge der Kirchgemeinden mit überdurchschnittlicher Steuerkraft (Steuerkraftabschöpfungen).
+3 In Ausnahmefällen können durch Beschluss des Synodalrates auch
+Sonderzahlungen des Kantons an die Körperschaft, welche für die Kirchgemeinden bestimmt sind, dem Fonds zugewiesen werden.6
 
-1. 1. 19 - 103
+B. Normaufwandsausgleich
+§ 97. Die Kirchgemeinden, deren Normaufwand den Normertrag Normaufwandsübersteigt, erhalten jährlich einen Beitrag zur Deckung dieser Diffe- ausgleich
+renz.
+§ 98. 1 Der Normaufwand besteht aus den Aufwandsgruppen:
+Grundsätze
+Normaufwand
+a. betrieblicher Normaufwand,
+b. Kapitalkosten,
+c. Zentralkassenbeitrag.
+2 Der Normaufwand entspricht dem Nettoaufwand, der sich nach
+Abzug der direkten Erträge für die einzelnen Aufwandsgruppen ergibt.
+1. 4. 20 - 108
 
 23
 
@@ -1045,21 +1045,6 @@ die Beiträge der Kirchgemeinden mit überdurchschnittlicher Steuerkraft (Steuer
 
 Finanzordnung über den Finanzhaushalt und den Finanzausgleich
 
-B. Normaufwandsausgleich
-Normaufwandsausgleich
-
-§ 97. Die Kirchgemeinden, deren Normaufwand den Normertrag
-übersteigt, erhalten jährlich einen Beitrag zur Deckung dieser Differenz.
-
-Grundsätze
-Normaufwand
-
-§ 98. 1 Der Normaufwand besteht aus den Aufwandsgruppen:
-a. betrieblicher Normaufwand,
-b. Kapitalkosten,
-c. Zentralkassenbeitrag.
-2 Der Normaufwand entspricht dem Nettoaufwand, der sich nach
-Abzug der direkten Erträge für die einzelnen Aufwandsgruppen ergibt.
 3 Der betriebliche Normaufwand bemisst sich grundsätzlich nach
 der Mitgliederzahl der Kirchgemeinde gemäss Angaben des Statistischen Amtes des Kantons Zürich.
 4 Kapitalkosten und Zentralkassenbeitrag werden zu anerkannten
@@ -1084,6 +1069,19 @@ Pfarrei ein Siebtel der gesamten Mitgliederzahl von Winterthur angerechnet.
 4 Kirchgemeinden mit weniger als 2000 Mitgliedern und mehreren
 Territorialpfarreien kann für die weiteren Pfarreien ein zusätzlicher
 Grundbeitrag von höchstens 50% des ordentlichen Grundbeitrags angerechnet werden.
+5 Die Ausrichtung eines Vielfachen des Grundbeitrags an weitere
+Kirchgemeinden mit mehreren Territorialpfarreien erfolgt auf Antrag
+des Synodalrates durch die Synode.
+
+Kapitalkosten
+und Zentralkassenbeitrag
+
+§ 100. 1 Die Kapitalkosten umfassen folgende Teile der Erfolgsrechnung:
+a. Zinsen,
+b. Abschreibungen und Wertberichtigungen auf dem Verwaltungsvermögen.
+2 Sie berechnen sich aus den effektiven Aufwendungen gemäss
+Jahresrechnung der Kirchgemeinden abzüglich allfälliger Folgekosten von Investitionen, die bei der Bemessung von Baukostenbeiträgen als für den Finanzausgleich nicht anerkannte Ausgaben bezeichnet
+werden.
 
 24
 
@@ -1091,19 +1089,8 @@ Finanzordnung über den Finanzhaushalt und den Finanzausgleich
 
 182.25
 
-5 Die Ausrichtung eines Vielfachen des Grundbeitrags an weitere
-Kirchgemeinden mit mehreren Territorialpfarreien erfolgt auf Antrag
-des Synodalrates durch die Synode.
-
-§ 100. 1 Die Kapitalkosten umfassen folgende Teile der Erfolgs- Kapitalkosten
-und Zentralrechnung:
-kassenbeitrag
-a. Zinsen,
-b. Abschreibungen und Wertberichtigungen auf dem Verwaltungsvermögen.
-2 Sie berechnen sich aus den effektiven Aufwendungen gemäss
-Jahresrechnung der Kirchgemeinden abzüglich allfälliger Folgekosten von Investitionen, die bei der Bemessung von Baukostenbeiträgen als für den Finanzausgleich nicht anerkannte Ausgaben bezeichnet
-werden.
 3 Der Zentralkassenbeitrag entspricht dem für das jeweilige Rechnungsjahr ermittelten Beitrag einer Kirchgemeinde.
+
 § 101. Neutrale Aufwendungen und allfällige weitere Aufwen- Nicht anrechenbarer Aufwand
 dungen gehören nicht zum Normaufwand.
 § 102. 1 In Ausnahmefällen kann die Synode auf Antrag des Syno- Sonderdalrates den Normaufwand einer Kirchgemeinde um Sonderaufwen- aufwendungen
@@ -1121,8 +1108,16 @@ sichtigt die Durchschnittsaufwendungen der Kirchgemeinden.
 § 104. Der Normertrag der Kirchgemeinden berechnet sich auf- Normertrag
 grund der Steuerkraft von natürlichen und juristischen Personen.
 Diese gesamte Steuerkraft wird mit dem für das betreffende Jahr festgelegten Normsteuerfuss multipliziert.
+§ 105. Der Synodalrat setzt jährlich den Normsteuerfuss fest. Er Normsteuerfuss
+berücksichtigt dabei das gewogene Mittel der Steuerfüsse aller Kirchgemeinden und allenfalls die Steuererwartungen des laufenden Jahres.
+§ 106. Der Synodalrat teilt den Kirchgemeinden die Normauf- Fristen
+wandsausgleichsbeiträge bis spätestens zum 15. September mit und
+bezahlt diese bis zum 15. Dezember. Akontozahlungen sind möglich.
+§ 107. 1 Der Synodalrat kürzt oder verweigert den Normaufwands- Beitragsausgleichsbeitrag, wenn die Kirchgemeinde diesen nicht ihrem Auftrag kürzung und
+entsprechend verwenden kann oder ihren Steuerfuss unter dem Norm- -verweigerung
+steuerfuss ansetzt.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 25
 
@@ -1130,21 +1125,6 @@ Diese gesamte Steuerkraft wird mit dem für das betreffende Jahr festgelegten No
 
 Finanzordnung über den Finanzhaushalt und den Finanzausgleich
 
-Normsteuerfuss
-
-§ 105. Der Synodalrat setzt jährlich den Normsteuerfuss fest. Er
-berücksichtigt dabei das gewogene Mittel der Steuerfüsse aller Kirchgemeinden und allenfalls die Steuererwartungen des laufenden Jahres.
-
-Fristen
-
-§ 106. Der Synodalrat teilt den Kirchgemeinden die Normaufwandsausgleichsbeiträge bis spätestens zum 15. September mit und
-bezahlt diese bis zum 15. Dezember. Akontozahlungen sind möglich.
-
-Beitragskürzung und
--verweigerung
-
-§ 107. 1 Der Synodalrat kürzt oder verweigert den Normaufwandsausgleichsbeitrag, wenn die Kirchgemeinde diesen nicht ihrem Auftrag
-entsprechend verwenden kann oder ihren Steuerfuss unter dem Normsteuerfuss ansetzt.
 2 Der Normaufwandsausgleichsbeitrag wird in folgendem Ausmass
 gekürzt:
 a. um 20%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
@@ -1175,18 +1155,21 @@ die gesamten Abschöpfungen etwa die Summe der Normaufwandsausgleichsbeiträge d
 2 Der Abschöpfungssatz der Steuern von juristischen Personen ist
 um die Hälfte höher als derjenige von natürlichen Personen.
 
+Berechnungsgrundlagen
+
+§ 110. 1 Der über dem Mittelwert liegende Anteil der Steuerkraft
+pro Mitglied wird, gemäss den Anteilen von juristischen und natürlichen Personen an der gesamten Steuerkraft aufgeteilt, in einen Überhanganteil juristische und einen Überhanganteil natürliche Personen.
+2 Diese Überhanganteile werden je mit der Mitgliederzahl der
+Kirchgemeinde und dem jeweiligen Abschöpfungssatz multipliziert.
+Die Summe dieser beiden Beträge ergibt die Steuerkraftabschöpfung
+der betreffenden Kirchgemeinde.
+
 26
 
 Finanzordnung über den Finanzhaushalt und den Finanzausgleich
 
 182.25
 
-§ 110. 1 Der über dem Mittelwert liegende Anteil der Steuerkraft Berechnungspro Mitglied wird, gemäss den Anteilen von juristischen und natür- grundlagen
-lichen Personen an der gesamten Steuerkraft aufgeteilt, in einen Überhanganteil juristische und einen Überhanganteil natürliche Personen.
-2 Diese Überhanganteile werden je mit der Mitgliederzahl der
-Kirchgemeinde und dem jeweiligen Abschöpfungssatz multipliziert.
-Die Summe dieser beiden Beträge ergibt die Steuerkraftabschöpfung
-der betreffenden Kirchgemeinde.
 § 111. Der Synodalrat teilt den Kirchgemeinden die Abschöp- Fristen
 fungsbeiträge bis spätestens zum 15. September mit. Diese entrichten die Beiträge bis zum 30. November. Leistet eine Kirchgemeinde
 ihren Beitrag nicht innert der festgelegten Frist, wird ein Verzugszins
@@ -1207,7 +1190,19 @@ D. Weiteres
 § 113. Die Körperschaft führt einen Finanzausgleichsfonds, um Finanzkurzfristige Unterschiede zwischen Normaufwandsausgleichsbeiträ- ausgleichsfonds
 gen und Steuerkraftabschöpfungen auszugleichen.
 
-1. 1. 19 - 103
+11. Abschnitt: Übergangs- und Schlussbestimmungen
+§ 114. Gesuche zur Finanzierung von Beiträgen für Kirchge- Finanzierung
+meindefusionen gemäss § 39 lit. c, die zwei Jahre vor Inkrafttreten der von Beiträgen
+KirchFinanzordnung dem Synodalrat gestellt wurden, können rückwirkend für
+gemeindebehandelt werden.
+fusionen
+§ 115. 1 Der Synodalrat erstellt auf den 1. Januar 2019 eine Ein- Eingangsbilanz
+gangsbilanz wie folgt:
+a. Das Finanzvermögen wird nach den Verkehrswerten neu bewertet.
+b. Die Rückstellungen und die Rechnungsabgrenzungen werden nach
+den Nominalwerten neu bewertet.
+
+1. 4. 20 - 108
 
 27
 
@@ -1215,21 +1210,6 @@ gen und Steuerkraftabschöpfungen auszugleichen.
 
 Finanzordnung über den Finanzhaushalt und den Finanzausgleich
 
-11. Abschnitt: Übergangs- und Schlussbestimmungen
-Finanzierung
-von Beiträgen
-für Kirchgemeindefusionen
-
-§ 114. Gesuche zur Finanzierung von Beiträgen für Kirchgemeindefusionen gemäss § 39 lit. c, die zwei Jahre vor Inkrafttreten der
-Finanzordnung dem Synodalrat gestellt wurden, können rückwirkend
-behandelt werden.
-
-Eingangsbilanz
-
-§ 115. 1 Der Synodalrat erstellt auf den 1. Januar 2019 eine Eingangsbilanz wie folgt:
-a. Das Finanzvermögen wird nach den Verkehrswerten neu bewertet.
-b. Die Rückstellungen und die Rechnungsabgrenzungen werden nach
-den Nominalwerten neu bewertet.
 c. Das Verwaltungsvermögen wird zum bestehenden Restbuchwert
 in die Eröffnungsbilanz übernommen und degressiv mit 10% auf
 dem Restbuchwert abgeschrieben. Liegt der Restbuchwert unter
@@ -1239,13 +1219,13 @@ Verwaltungs- oder Finanzvermögen.
 3 Vermögenswerte, die aufgrund eines Beschlusses einer öffentlichen Aufgabe dienen und irrtümlich im Finanzvermögen bilanziert
 sind, werden bei der Erstellung der Eingangsbilanz ins Verwaltungsvermögen übergeführt.
 4 Die betreffenden Vermögenswerte werden im Bilanzanpassungsbericht unter Angabe ihres Buchwertes offengelegt.
-
 Bilanzanpassungsbericht
 
 § 116. 1 Der Synodalrat erstellt über die Neubewertung der Bilanz
 einen Bilanzanpassungsbericht.
 2 Der Bilanzanpassungsbericht unterliegt der finanztechnischen
-Prüfung. Die Prüfstelle hält die Ergebnisse in einem Prüfbericht fest.
+Prüfung. Die Revisionsstelle7 hält die Ergebnisse in einem Prüfbericht
+fest.
 3 Der Synodalrat genehmigt den Bilanzanpassungsbericht.
 4 Der genehmigte Bilanzanpassungsbericht wird der Finanzkommission der Synode zur Kenntnis vorgelegt.
 
@@ -1254,13 +1234,6 @@ Vollzug
 § 117. 1 Die Körperschaft wendet die Bestimmungen dieser Finanzordnung erstmals für das Budget 2019 an. Dieses zeigt mindestens einen Vergleich zum Budget 2018.
 2 Die Jahresrechnung 2019 zeigt mindestens einen Vergleich mit
 dem Budget 2019.
-
-28
-
-Finanzordnung über den Finanzhaushalt und den Finanzausgleich
-
-182.25
-
 3 Für die Jahresrechnung 2018 werden letztmals die materiellen
 Haushaltsvorschriften des Reglements über den Finanzhaushalt und
 den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (Finanzreglement) angewendet.
@@ -1271,9 +1244,11 @@ OS 73, 398; Begründung siehe ABl 2018-06-08.
 Inkrafttreten: 1. Januar 2019.
 3 LS 180.1.
 4 LS 182.10.
-5 SR 221.302.
+5 Obsolet.
+6 Eingefügt durch B vom 7. November 2019 (OS 75, 19; ABl 2019-11-29). In Kraft
+seit 1. Januar 2020.
+7 Fassung gemäss B vom 7. November 2019 (OS 75, 19; ABl 2019-11-29). In Kraft
+seit 1. Januar 2020.
 2
 
-1. 1. 19 - 103
-
-29
+28
