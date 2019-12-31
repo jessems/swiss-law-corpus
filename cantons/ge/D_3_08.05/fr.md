@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.05"
 title: "Règlement relatif à la compensation des effets de la progression à froid"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/179645/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31842"
 format: "pdf"
 ---
@@ -17,15 +17,15 @@ D 3 08.05
 
 Tableau historique
 du 9 novembre 2016
-(Entrée en vigueur : 1 er janvier 2017)
+(Entrée en vigueur : 1er janvier 2017)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 67 et 72, alinéas 4, 5, 7 à 10, 12 et 13, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009 (ci-après : LIPP),
 arrête :
 
 Chapitre I Adaptation au renchérissement
-Art. 1 (3) Indice de renchérissement
-L'indice de renchérissement est, pour la période fiscale 2019 (année t), de 104,2.
+Art. 1 (5) Indice de renchérissement
+L'indice de renchérissement est, pour la période fiscale 2020 (année t), de 105,0.
 Art. 2 Adaptation des montants légaux et des barèmes
 1 Le coefficient d'indexation équivaut au quotient de l'indice pour l'année t par l'indice pour l'année de référence. L'indice pour l'année de référence est fixé pour les différentes
 adaptations à l'article 72, alinéas 4, 7 à 10, 12 et 13, LIPP.
@@ -78,58 +78,62 @@ Déduction selon l'article 40, alinéa 1, LIPP
 Revenu déterminant
 
 Déduction
+
 simple
-
-fr.
-
-fr.
+(un époux rentier)
 
 majorée
+(deux époux rentiers)
 
-(un époux rentier) (deux époux rentiers)
-fr.
+0 fr.
 
-fr.
+à
 
-0 à
+57 388 fr.
 
-57 388
+9 981 fr.
 
-9 981
+11 478 fr.
 
-11 478
+57 389 fr.
 
-57 389 à
+à
 
-65 073
+65 073 fr.
 
-7 984
+7 984 fr.
 
-9 182
+9 182 fr.
 
-65 074 à
+65 074 fr.
 
-73 457
+à
 
-5 988
+73 457 fr.
 
-6 887
+5 988 fr.
 
-73 458 à
+6 887 fr.
 
-82 040
+73 458 fr.
 
-3 992
+à
 
-4 591
+82 040 fr.
 
-82 041 à
+3 992 fr.
 
-91 821
+4 591 fr.
 
-1 996
+82 041 fr.
 
-2 296
+à
+
+91 821 fr.
+
+1 996 fr.
+
+2 296 fr.
 
 Déduction selon l'article 40, alinéa 2, LIPP
 
@@ -139,42 +143,16 @@ Déduction selon l'article 40, alinéa 3, LIPP
 4 Pour les autres contribuables, au sens de l'article 40, alinéa 3, LIPP, le montant maximal de la déduction s'élève à 9 981 francs. La déduction est octroyée pour autant que le revenu
 déterminant n'excède pas 79 845 francs, et décroît comme suit :
 Revenu déterminant Déduction
-fr.
-
-fr.
-
-fr.
-
-0 à
-
-49 903
-
-9 981
-
-49 904 à
-
-56 590
-
-7 984
-
-56 591 à
-
-63 876
-
-5 988
-
-63 877 à
-
-71 361
-
-3 992
-
-71 362 à
-
-79 845
-
-1 996
-
+0 fr. à 49 903 fr.
+9 981 fr.
+49 904 fr. à 56 590 fr.
+7 984 fr.
+56 591 fr. à 63 876 fr.
+5 988 fr.
+63 877 fr. à 71 361 fr.
+3 992 fr.
+71 362 fr. à 79 845 fr.
+1 996 fr.
 Art. 14 Fortune imposable (art. 47 LIPP)
 Le montant déterminant pour l'imposition des bijoux et de l'argenterie prévu à l'article 47, lettre h, LIPP s'élève à 1 996 francs.
 Art. 15 Déductions sociales (art. 58 LIPP)
@@ -186,7 +164,7 @@ b) 41 020 francs pour chaque charge de famille, la fortune personnelle de l’ap
 2 Le montant maximal de la déduction sur les éléments de fortune investis dans l'exploitation commerciale, artisanale ou industrielle, prévu à l'article 58, alinéa 2, LIPP s'élève à
 499 028 francs.
 
-Chapitre III(3) Barèmes indexés pour l'année fiscale 2019
+Chapitre III(5) Barèmes indexés pour l'année fiscale 2020
 Art. 16 Taux de l'impôt sur le revenu (art. 41 LIPP)
 Le barème de l'article 41, alinéa 1, LIPP est adapté comme suit :
 Revenu déterminant
@@ -196,81 +174,81 @@ la tranche
 
 0 fr. à
 
-17 714 fr.
+17 850 fr.
 
 0,00%
 
-17 715 fr. à
+17 851 fr. à
 
-21 342 fr.
+21 506 fr.
 
 8,00%
 
-21 343 fr. à
+21 507 fr. à
 
-23 477 fr.
+23 657 fr.
 
 9,00%
 
-23 478 fr. à
+23 658 fr. à
 
-25 611 fr. 10,00%
+25 807 fr. 10,00%
 
-25 612 fr. à
+25 808 fr. à
 
-27 745 fr. 11,00%
+27 958 fr. 11,00%
 
-27 746 fr. à
+27 959 fr. à
 
-33 081 fr. 12,00%
+33 335 fr. 12,00%
 
-33 082 fr. à
+33 336 fr. à
 
-37 349 fr. 13,00%
+37 636 fr. 13,00%
 
-37 350 fr. à
+37 637 fr. à
 
-41 618 fr. 14,00%
+41 938 fr. 14,00%
 
-41 619 fr. à
+41 939 fr. à
 
-45 886 fr. 14,50%
+46 239 fr. 14,50%
 
-45 887 fr. à
+46 240 fr. à
 
-73 632 fr. 15,00%
+74 197 fr. 15,00%
 
-73 633 fr. à 120 585 fr.
+74 198 fr. à 121 511 fr.
 
 15,50%
 
-120 586 fr. à 162 203 fr.
+121 512 fr. à 163 448 fr.
 
 16,00%
 
-162 204 fr. à 183 546 fr.
+163 449 fr. à 184 955 fr.
 
 16,50%
 
-183 547 fr. à 262 513 fr.
+184 956 fr. à 264 529 fr.
 
 17,00%
 
-262 514 fr. à 279 587 fr.
+264 530 fr. à 281 734 fr.
 
 17,50%
 
-279 588 fr. à 393 770 fr.
+281 735 fr. à 396 793 fr.
 
 18,00%
 
-393 771 fr. à 616 798 fr.
+396 794 fr. à 621 534 fr.
 
 18,50%
 
-Plus de 616 798 fr.
+Plus de 621 534 fr.
 
-19,00%(3)
+19,00%(5)
 
 Art. 17 Taux de l'impôt sur la fortune (art. 59 LIPP)
 1 Le barème de l'article 59, alinéa 1, LIPP est adapté comme suit :
@@ -280,91 +258,91 @@ Taux de la tranche Impôt maximum de la tranche Impôt total
 
 1 fr. à
 
-112 462 fr.
+113 326 fr.
 
 1,75‰
 
-196,80 fr.
+198,30 fr.
 
-196,80 fr.
+198,30 fr.
 
-112 463 fr. à
+113 327 fr. à
 
-224 923 fr.
+226 650 fr.
 
 2,25‰
 
-253,05 fr.
+255,00 fr.
 
-449,85 fr.
+453,30 fr.
 
-224 924 fr. à
+226 651 fr. à
 
-337 385 fr.
+339 976 fr.
 
 2,75‰
 
-309,25 fr.
+311,65 fr.
 
-759,10 fr.
+764,95 fr.
 
-337 386 fr. à
+339 977 fr. à
 
-449 846 fr.
+453 300 fr.
 
 3,00‰
 
-337,40 fr.
+339,95 fr.
 
-1 096,50 fr.
+1 104,90 fr.
 
-449 847 fr. à
+453 301 fr. à
 
-674 770 fr.
+679 951 fr.
 
 3,25‰
 
-731,00 fr.
+736,60 fr.
 
-1 827,50 fr.
+1 841,50 fr.
 
-674 771 fr. à
+679 952 fr. à
 
-899 694 fr.
+906 601 fr.
 
 3,50‰
 
-787,25 fr.
+793,30 fr.
 
-2 614,75 fr.
+2 634,80 fr.
 
-899 695 fr. à 1 124 617 fr.
+906 602 fr. à 1 133 251 fr.
 
 3,75‰
 
-843,45 fr.
+849,95 fr.
 
-3 458,20 fr.
+3 484,75 fr.
 
-1 124 618 fr. à 1 349 540 fr.
+1 133 252 fr. à 1 359 901 fr.
 
 4,00‰
 
-899,70 fr.
+906,60 fr.
 
-4 357,90 fr.
+4 391,35 fr.
 
-1 349 541 fr. à 1 686 925 fr.
+1 359 902 fr. à 1 699 877 fr.
 
 4,25‰
 
-1 433,90 fr.
+1 444,90 fr.
 
-5 791,80 fr.
+5 836,25 fr.
 
-plus de 1 686 925 fr.
+plus de 1 699 877 fr.
 
-4,50‰(3)
+4,50‰(5)
 
 2 Le barème de l'article 59, alinéa 2, LIPP est adapté comme suit :
 
@@ -387,7 +365,7 @@ tranche
 
 1 fr. à
 
-112 462 fr.
+113 326 fr.
 
 0,00 fr.
 
@@ -397,101 +375,101 @@ tranche
 
 0,0000‰
 
-112 463 fr. à
+113 327 fr. à
 
-224 923 fr.
+226 650 fr.
 
-12,65 fr.
+12,75 fr.
 
-12,65 fr.
+12,75 fr.
 
 0,1125‰
 
-0,0562‰
+0,0563‰
 
-224 924 fr. à
+226 651 fr. à
 
-337 385 fr.
+339 976 fr.
 
-15,45 fr.
+15,60 fr.
 
-28,10 fr.
+28,35 fr.
 
 0,1375‰
 
-0,0833‰
+0,0834‰
 
-337 386 fr. à
+339 977 fr. à
 
-449 846 fr.
+453 300 fr.
 
-33,75 fr.
+34,00 fr.
 
-61,85 fr.
+62,35 fr.
 
 0,3000‰
 
 0,1375‰
 
-449 847 fr. à
+453 301 fr. à
 
-674 770 fr.
+679 951 fr.
 
-73,10 fr.
+73,65 fr.
 
-134,95 fr.
+136,00 fr.
 
 0,3250‰
 
 0,2000‰
 
-674 771 fr. à
+679 952 fr. à
 
-899 694 fr.
+906 601 fr.
 
-118,10 fr.
+119,00 fr.
 
-253,05 fr.
+255,00 fr.
 
 0,5250‰
 
-0,2814‰
+0,2813‰
 
-899 695 fr. à 1 124 617 fr.
+906 602 fr. à 1 133 251 fr.
 
-126,50 fr.
+127,50 fr.
 
-379,55 fr.
+382,50 fr.
 
 0,5625‰
 
 0,3375‰
 
-1 124 618 fr. à 1 349 540 fr.
+1 133 252 fr. à 1 359 901 fr.
 
-179,95 fr.
+181,30 fr.
 
-559,50 fr.
+563,80 fr.
 
 0,8000‰
 
 0,4146‰
 
-1 349 541 fr. à 1 686 925 fr.
+1 359 902 fr. à 1 699 877 fr.
 
-286,80 fr.
+289,00 fr.
 
-846,30 fr.
+852,80 fr.
 
 0,8500‰
 
 0,5017‰
 
-1 686 926 fr. à 3 373 850 fr.
+1 699 878 fr. à 3 399 753 fr.
 
-1 897,80 fr.
+1 912,35 fr.
 
-2 744,10 fr.
+2 765,15 fr.
 
 1,1250‰
 
@@ -499,9 +477,9 @@ tranche
 
 1,3500‰
 
-tendant vers 1,3500‰(3)
+tendant vers 1,3500‰ (5)
 
-plus de 3 373 850 fr.
+plus de 3 399 753 fr.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 18 Clause abrogatoire
@@ -529,14 +507,17 @@ Entrée en vigueur
 22.08.2018
 17.10.2018
 06.03.2019
+16.10.2019
 
 01.01.2018
 29.08.2018
 01.01.2019
 01.01.2019
+01.01.2020
 
 Modifications :
 1. n.t. : 1, chap. III, 16 (tableau), 17/1 (tableau), 17/2 (tableau)
 2. n.t. : 6/1
 3. n.t. : 1, chap. III, 16 (tableau), 17/1 (tableau), 17/2 (tableau)
 4. a. : 8
+5. n.t. : 1, chap. III, 16 (tableau), 17/1 (tableau), 17/2 (tableau)
