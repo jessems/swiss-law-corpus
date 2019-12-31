@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "rm"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/52252/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/52253/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar il cudesch da
 procedura penala svizzer (ORtLItCPP)
-dals 21-12-2010 (versiun dals 01-01-2019)
+dals 21-12-2010 (versiun dals 01-01-2020)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) sco er sin ils art. 7 al. 4, 11
 al. 2, 29 al. 2, 34 al. 1 lit. c e d, 34 al. 2, 37 al. 4 lit. a e 41 al. 2 da la lescha
@@ -32,8 +32,7 @@ b)
 la chanzlia;
 c)
 la procura per giuvenils;
-d)
-la partiziun per delicts e per crims;
+d) * las partiziuns per delicts e per crims;
 e)
 la partiziun per surpassaments;
 f)
@@ -250,9 +249,8 @@ procedura penala1) e da la legislaziun introductiva chantunala2) vegnan designad
 a)
 sco institut da medischina legala: la partiziun per medischina legala da
 l'ospital chantunal dal Grischun;
-b)
-sco instituziun per la psichiatria d'uffants e da giuvenils: la fundaziun per la
-psichiatria d'uffants e da giuvenils dal Grischun;
+b) * sco instituziun per la psichiatria d'uffants e da giuvenils: ils servetschs
+psichiatrics dal Grischun, psichiatria d'uffants e da giuvenils;
 c)
 sco instituziun per la protecziun d'uffants: la gruppa per la protecziun d'uffants
 da l'ospital chantunal dal Grischun.
@@ -308,6 +306,14 @@ instituziun per la protecziun d'uffants:
 1.
 assistenza per uffants e per giuvenils, en tut ils cas ch'i vegn suspectà
 x-ina furma da maltractament.
+Art. 10a *
+Programs d'instrucziun cunter la violenza
+1
+Il post da cussegliaziun per persunas violentas realisescha ils programs
+d'instrucziun cunter la violenza che vegnan ordinads da la procura publica e da las
+dretgiras.
+2
+Per questa prestaziun pretenda el ina taxa da 50 fin 500 francs.
 
 3. Taxas per proceduras davant autoritads administrativas e
 davant la procura publica
@@ -325,7 +331,12 @@ b)
 inquisiziun e decisiun en la procedura da mandat penal en cas da
 surpassaments
 fr. 100.– fin 1000.–
+
+5
+
+350.110
 c)
+
 inquisiziun e decisiun en autras proceduras da mandat penal
 fr. 100.– fin
 2000.–
@@ -338,21 +349,13 @@ fr. 50.– fin 2000.–
 2
 En proceduras penalas tenor la procedura penala per giuvenils 1) sto il rom da taxas
 vegnir reducì per la mesadad.
-1)
-
-CS 312.1
-
-5
-
-350.110
 3
-
 En proceduras penalas d'ina dimensiun extraordinaria, d'ina difficultad speziala u
 cun pliras persunas inculpadas pon las taxas maximalas vegnir augmentadas
 correspundentamain.
 4
 Ordaifer la procedura penala sa drizzan las taxas da la procura publica tenor las
-disposiziuns che valan per la procedura administrativa 1).
+disposiziuns che valan per la procedura administrativa 2).
 Art. 12
 2. autoritads administrativas
 1
@@ -360,7 +363,7 @@ La taxa per cuvrir ils custs da proceduras penalas davant autoritads administrat
 sa cumpona d'ina taxa dal stadi e da las taxas d'emissiun e da communicaziun.
 2
 Las tariffas da taxas sa drizzan tenor las disposiziuns che valan per la procedura
-administrativa2).
+administrativa3).
 Art. 13
 Indemnisaziun da perditgas
 1
@@ -370,7 +373,7 @@ indemnisadas cun 30 francs per ura.
 Sche la perditga fa valair ina perdita da gudogn pli gronda, sto ella cumprovar quai.
 L'indemnisaziun importa maximalmain 500 francs per di.
 3
-Spesas tenor il dretg chantunal da persunal3) vegnan pajadas sin dumonda.
+Spesas tenor il dretg chantunal da persunal4) vegnan pajadas sin dumonda.
 
 4. Contabilitad
 Art. 14
@@ -383,22 +386,16 @@ Prestaziuns da garanzia e confiscaziuns che han l'intent da cuvrir ils custs sto
 vegnir assegnadas immediatamain a l'administraziun da finanzas. Suenter che las
 inquisiziuns èn terminadas, communitgescha la procura publica a l'administraziun da
 finanzas l'ulteriura utilisaziun.
-Art. 15
-Dretgiras regiunalas *
-1
-La dretgira regiunala procura per l'incassament dals custs ch'èn vegnids adossads a
-las persunas ch'èn participadas a la procedura. Ella quinta giu periodicamain ils custs
-d'inquisiziun cun l'administraziun da finanzas ed assegna immediatamain quests
-custs. *
-
 1)
-
 2)
 
 3)
 
+4)
+
 6
 
+CS 312.1
 art. 72 LGA, DG 370.100, ed ordinaziun davart ils custs en proceduras administrativas, DG
 370.120
 ordinaziun davart ils custs en proceduras administrativas, DG 370.120, u regulaziun tenor la
@@ -406,8 +403,14 @@ legislaziun speziala
 art. 26 ss. OP, DG 170.410
 
 350.110
+Art. 15
+Dretgiras regiunalas *
+1
+La dretgira regiunala procura per l'incassament dals custs ch'èn vegnids adossads a
+las persunas ch'èn participadas a la procedura. Ella quinta giu periodicamain ils custs
+d'inquisiziun cun l'administraziun da finanzas ed assegna immediatamain quests
+custs. *
 2
-
 Sch'ils custs vegnan adossads en la sentenzia mo parzialmain a las persunas
 participadas u sch'ils custs na pon betg vegnir incassads cumplainamain, sto la
 summa entrada vegnir duvrada l'emprim per pajar la multa.
@@ -444,10 +447,6 @@ Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras quest
 ordinaziun, vegnan applitgadas las disposiziuns correspundentas dal cudesch da
 procedura penala svizzer5) respectivamain da la procedura penala per giuvenils 6) e da
 la legislaziun introductiva chantunala respectiva 7).
-Art. 17
-Midada dal dretg vertent
-1
-La midada d'ordinaziuns da la regenza vegn reglada en l'agiunta 8).
 
 1)
 2)
@@ -456,7 +455,6 @@ La midada d'ordinaziuns da la regenza vegn reglada en l'agiunta 8).
 5)
 6)
 7)
-8)
 
 CUL 1974, 682
 CUL 1974, 628
@@ -465,11 +463,14 @@ CUL 1975, 723
 CS 312.0
 CS 312.1
 DG 350.100
-L'agiunta n'è betg cuntegnida en il DG, vesair FUC 2010, p. 4814 ss.
 
 7
 
 350.110
+Art. 17
+Midada dal dretg vertent
+1
+La midada d'ordinaziuns da la regenza vegn reglada en l'agiunta 8).
 Art. 18
 Cumpetenza da las autoritads penalas administrativas
 1
@@ -480,7 +481,11 @@ Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. da schaner 2011.
 
+8)
+
 8
+
+L'agiunta n'è betg cuntegnida en il DG, vesair FUC 2010, p. 4814 ss.
 
 350.110
 
@@ -495,6 +500,9 @@ Conclus
 24-05-2016
 20-09-2016
 18-12-2018
+12-11-2019
+12-11-2019
+12-11-2019
 
 Entrada en vigur
 01-01-2011
@@ -506,6 +514,9 @@ Entrada en vigur
 01-01-2017
 01-10-2016
 01-01-2019
+01-01-2020
+01-01-2020
+01-01-2020
 
 Element
 relasch
@@ -517,6 +528,9 @@ Art. 15 al. 3
 Art. 15 al. 4
 Art. 6 al. 5
 Art. 6 al. 6
+Art. 1 al. 1, d)
+Art. 9 al. 1, b)
+Art. 10a
 
 Modificaziun
 emprima versiun
@@ -528,6 +542,9 @@ midada
 midada
 integraziun
 integraziun
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2015-019
@@ -537,6 +554,9 @@ Publicaziun en la CUL
 2016-010
 2016-021
 2018-024
+2019-025
+2019-025
+2019-025
 
 9
 
@@ -545,10 +565,13 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1, d)
 Art. 2 al. 2
 Art. 6 al. 5
 Art. 6 al. 6
+Art. 9 al. 1, b)
 Art. 10 al. 1, a)
+Art. 10a
 Art. 15
 Art. 15 al. 1
 Art. 15 al. 3
@@ -558,10 +581,13 @@ Art. 15 al. 4
 
 Conclus
 21-12-2010
+12-11-2019
 26-11-2013
 20-09-2016
 18-12-2018
+12-11-2019
 23-06-2015
+12-11-2019
 24-05-2016
 24-05-2016
 24-05-2016
@@ -569,10 +595,13 @@ Conclus
 
 Entrada en vigur
 01-01-2011
+01-01-2020
 01-01-2014
 01-10-2016
 01-01-2019
+01-01-2020
 01-01-2016
+01-01-2020
 01-01-2017
 01-01-2017
 01-01-2017
@@ -581,18 +610,24 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+midada
 integraziun
 integraziun
 midada
+midada
+integraziun
 midada dal titel
 midada
 midada
 midada
 
 Publicaziun en la CUL
+2019-025
 2016-021
 2018-024
+2019-025
 2015-019
+2019-025
 2016-010
 2016-010
 2016-010

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/52252/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/52253/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione del Codice di diritto
 processuale penale svizzero (OLACPP)
-del 21 dicembre 2010 (stato 1 gennaio 2019)
+del 21 dicembre 2010 (stato 1 gennaio 2020)
 
 emanata dal Governo il 21 dicembre 2010
-visti l'art. 45 cpv. 1 della Costituzione cantonale1), nonché l'art. 7 cpv. 4,
+visti l'art. 45 cpv. 1 della Costituzione cantonale 1), nonché l'art. 7 cpv. 4,
 l'art. 11 cpv. 2, l'art. 29 cpv. 2, l'art. 34 cpv. 1 lett. c e d, l'art. 34 cpv. 2,
 l'art. 37 cpv. 4 lett. a e l'art. 41 cpv. 2 della legge d'applicazione del Codice di diritto
 processuale penale svizzero2)
@@ -32,8 +32,7 @@ b)
 cancelleria;
 c)
 Procura dei minorenni;
-d)
-Sezione delitti e crimini;
+d) * Sezioni delitti e crimini;
 e)
 Sezione contravvenzioni;
 f)
@@ -129,7 +128,7 @@ RS 331
 Art. 6
 Comunicazione di decisioni penali
 1
-Alla Procura pubblica vanno comunicate tutte le decisioni in cui hanno trovato applicazione le disposizioni del Codice di procedura penale 1).
+Alla Procura pubblica vanno comunicate tutte le decisioni in cui hanno trovato applicazione le disposizioni del Codice di procedura penale 2).
 2
 All'Ufficio per l'esecuzione giudiziaria vanno comunicate le decisioni in cause penali di cui è competente per l'esecuzione.
 3
@@ -147,7 +146,7 @@ Art. 7
 Notifica di procedimento penale e di sentenze alle autorità
 1. In generale
 1
-Sono considerate misure estranee al diritto penale ai sensi della legge d'applicazione2) in particolare:
+Sono considerate misure estranee al diritto penale ai sensi della legge d'applicazione3) in particolare:
 a)
 la revoca o il rifiuto di un'autorizzazione all'esercizio della professione;
 b)
@@ -155,7 +154,7 @@ la pronuncia di un divieto d'esercizio della professione;
 c)
 la revoca di un attestato di capacità;
 d)
-la conclusione di un rapporto di lavoro o di un'attività a titolo onorifico a cau sa della violazione dei doveri professionali o a causa di un comportamento punibile che potrebbe compromettere l'esercizio della professione o dell'attività a
+la conclusione di un rapporto di lavoro o di un'attività a titolo onorifico a causa della violazione dei doveri professionali o a causa di un comportamento punibile che potrebbe compromettere l'esercizio della professione o dell'attività a
 titolo onorifico;
 e)
 altre misure disciplinari o di vigilanza;
@@ -170,8 +169,8 @@ La notifica avviene di regola a destinazione della corrispondente autorità di v
 4
 Sono fatti salvi obblighi di notifica di leggi speciali.
 
-1)
 2)
+3)
 
 RS 312.0
 Art. 29 LACPP, CSC 350.100
@@ -192,11 +191,11 @@ lavorano con bambini o adolescenti;
 c)
 svolgono una professione in campo sanitario;
 d)
-lavorano in un'istituzione che sottostà all'obbligo di autorizzazione o alla vigi lanza dello Stato, nella quale vengono assistite persone o animali;
+lavorano in un'istituzione che sottostà all'obbligo di autorizzazione o alla vigilanza dello Stato, nella quale vengono assistite persone o animali;
 e)
 sono di cittadinanza straniera.
 3
-Per quanto riguarda la fattispecie va presa in considerazione una notifica a un'auto rità in particolare in caso di infrazioni contro:
+Per quanto riguarda la fattispecie va presa in considerazione una notifica a un'autorità in particolare in caso di infrazioni contro:
 a)
 la legislazione sanitaria;
 b)
@@ -225,9 +224,7 @@ procedura penale1) e della legislazione d'applicazione cantonale 2):
 a)
 quale istituto di medicina legale: la sezione di medicina legale dell'Ospedale
 cantonale dei Grigioni;
-b)
-quale istituzione di psichiatria dei bambini e degli adolescenti: la Fondazione
-di Psichiatria infantile e giovanile dei Grigioni;
+b) * quale istituzione di psichiatria dei bambini e degli adolescenti: i Servizi psi chiatrici dei Grigioni, psichiatria dei bambini e degli adolescenti;
 c)
 quale istituzione per la protezione dell'infanzia: il Kindesschutzgruppe
 dell'Ospedale cantonale dei Grigioni.
@@ -244,7 +241,7 @@ Art. 34 LACPP, CSC 350.100
 Art. 10
 2. Settori specifici
 1
-Il riconoscimento quali periti ufficiali o incaricati permanentemente vale per i settori seguenti:
+Il riconoscimento quali periti ufficiali o incaricati permanentemente vale per i set tori seguenti:
 a) * medici delegati:
 1.
 semplice accertamento di decessi dovuti a cause sospette o ignote (ispezione del cadavere).
@@ -279,6 +276,12 @@ e)
 istituzione per la protezione dell'infanzia:
 1.
 assistenza in caso di sospetto relativo a qualsiasi genere di maltrattamento su bambini e adolescenti.
+Art. 10a *
+Programmi di apprendimento contro la violenza
+1
+L'Ufficio di consulenza per le persone che esercitano violenza organizza i program mi di apprendimento contro la violenza ordinati dalla Procura pubblica e dai tribunali.
+2
+Per questa prestazione richiede una tassa da 50 a 500 franchi.
 
 3. Tariffe per procedure dinanzi ad autorità amministrative e
 alla Procura pubblica
@@ -294,7 +297,12 @@ da fr. 50.– a fr. 500.–
 b)
 istruttoria e decisione nella procedura del decreto d'accusa in caso di contravvenzioni
 da fr. 100.– a fr. 1000.–
+
+5
+
+350.110
 c)
+
 istruttoria e decisione in altre procedure del decreto d'accusada fr. 100.– a
 fr. 2000.–
 d)
@@ -306,27 +314,19 @@ da fr. 50.– a fr. 2000.–
 2
 In procedimenti penali secondo il diritto processuale penale minorile 1) la tariffa
 deve essere dimezzata.
-1)
-
-RS 312.1
-
-5
-
-350.110
 3
-
 In caso di procedimenti penali straordinariamente estesi, di particolare difficoltà o
 con più imputati, le tariffe massime possono essere aumentate di conseguenza.
 4
 Al di fuori del procedimento penale le tariffe della Procura pubblica si conformano
-alle disposizioni vigenti per la procedura amministrativa 1).
+alle disposizioni vigenti per la procedura amministrativa 2).
 Art. 12
 2. Autorità amministrative
 1
 La tariffa per la copertura delle spese di procedimenti penali dinanzi ad autorità
 amministrative è composta da una tassa di Stato e da tasse per compilazioni e comunicazioni.
 2
-Le tariffe si conformano alle disposizioni vigenti per la procedura amministrativa 2).
+Le tariffe si conformano alle disposizioni vigenti per la procedura amministrativa 3).
 Art. 13
 Indennità per i testimoni
 1
@@ -336,7 +336,7 @@ compresa la trasferta.
 Se viene fatta valere una perdita di guadagno superiore, questa va dimostrata dal
 testimone. L'indennità ammonta ad al massimo 500 franchi al giorno.
 3
-Le spese secondo il diritto cantonale del personale 3) vengono rimborsate su richiesta.
+Le spese secondo il diritto cantonale del personale 4) vengono rimborsate su richiesta.
 
 4. Contabilità
 Art. 14
@@ -345,6 +345,24 @@ Procura pubblica
 Le spese dell'istruttoria vengono anticipate dalla Procura pubblica.
 2
 Le prestazioni di garanzia e i sequestri a copertura delle spese vanno versati immediatamente all'Amministrazione delle finanze. Conclusa l'istruttoria, la Procura pubblica le comunica l'ulteriore utilizzazione.
+
+1)
+2)
+
+3)
+
+4)
+
+6
+
+RS 312.1
+Art. 72 LGA. CSC 370.100 e ordinanza sulle spese nelle procedure amministrative (OSPA)
+CSC 370.120
+Ordinanza sulle spese nelle procedure amministrative (OSPA) 370.120 oppure norma di una
+legge speciale
+Art. 26 segg. OCPers, CSC 170.410
+
+350.110
 Art. 15
 Tribunali regionali *
 1
@@ -354,24 +372,7 @@ di istruttoria e le inoltra immediatamente. *
 Se nella sentenza le spese vengono solo parzialmente addebitate ai partecipanti o se
 esse non possono essere incassate interamente, la somma incassata deve essere in
 primo luogo impiegata a saldo della multa.
-
-1)
-
-2)
-
-3)
-
-6
-
-Art. 72 LGA. CSC 370.100 e ordinanza sulle spese nelle procedure amministrative (OSPA)
-CSC 370.120
-Ordinanza sulle spese nelle procedure amministrative (OSPA) 370.120 oppure norma di una
-legge speciale
-Art. 26 segg. OCPers, CSC 170.410
-
-350.110
 3
-
 In merito alla parte non recuperabile delle spese procedurali, il Tribunale regionale
 deve inviare all'Amministrazione delle finanze un avviso di perdita, allegando i documenti di riscossione o un'ordinanza di stralcio motivata. Lo stralcio è ammesso
 solo dopo che il debitore sia stato escusso inutilmente o se è evidente che con l'ese cuzione non si raggiungerebbe lo scopo. *
@@ -396,6 +397,26 @@ ordinanza sulla comunicazione scritta delle decisioni penali del 24 febbraio
 2
 Se atti normativi vigenti rinviano a disposizioni che vengono abrogate dalla presente ordinanza, vengono applicate le disposizioni corrispondenti del Codice di diritto
 processuale penale svizzero,5) rispettivamente della legge federale di diritto processuale penale minorile,6) e della relativa legislazione cantonale d'applicazione 7).
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+AGS 1974, 682
+AGS 1974, 628
+AGS 1974, 687
+AGS 1975, 723
+RS 312.0
+RS 312.1
+RS 350.100
+
+7
+
+350.110
 Art. 17
 Modifica del diritto previgente
 1
@@ -405,34 +426,16 @@ Competenza di autorità penali amministrative
 1
 Per procedimenti penali dinanzi ad autorità amministrative nel settore del diritto in
 materia di agricoltura è competente il Dipartimento.
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-AGS 1974, 682
-AGS 1974, 628
-AGS 1974, 687
-AGS 1975, 723
-RS 312.0
-RS 312.1
-RS 350.100
-L'appendice non è contenuta nella CSC, vedi FUC 2010, 4814 segg.
-
-7
-
-350.110
 Art. 19
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
+8)
+
 8
+
+L'appendice non è contenuta nella CSC, vedi FUC 2010, 4814 segg.
 
 350.110
 
@@ -447,6 +450,9 @@ Decisione
 24.05.2016
 20.09.2016
 18.12.2018
+12.11.2019
+12.11.2019
+12.11.2019
 
 Entrata in vigore
 01.01.2011
@@ -458,6 +464,9 @@ Entrata in vigore
 01.01.2017
 01.10.2016
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elemento
 atto normativo
@@ -469,6 +478,9 @@ Art. 15 cpv. 3
 Art. 15 cpv. 4
 Art. 6 cpv. 5
 Art. 6 cpv. 6
+Art. 1 cpv. 1, d)
+Art. 9 cpv. 1, b)
+Art. 10a
 
 Cambiamento
 prima versione
@@ -480,6 +492,9 @@ modifica
 modifica
 introduzione
 introduzione
+modifica
+modifica
+introduzione
 
 Rimando AGS
 2015-019
@@ -489,6 +504,9 @@ Rimando AGS
 2016-010
 2016-021
 2018-024
+2019-025
+2019-025
+2019-025
 
 9
 
@@ -497,10 +515,13 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1, d)
 Art. 2 cpv. 2
 Art. 6 cpv. 5
 Art. 6 cpv. 6
+Art. 9 cpv. 1, b)
 Art. 10 cpv. 1, a)
+Art. 10a
 Art. 15
 Art. 15 cpv. 1
 Art. 15 cpv. 3
@@ -510,10 +531,13 @@ Art. 15 cpv. 4
 
 Decisione
 21.12.2010
+12.11.2019
 26.11.2013
 20.09.2016
 18.12.2018
+12.11.2019
 23.06.2015
+12.11.2019
 24.05.2016
 24.05.2016
 24.05.2016
@@ -521,10 +545,13 @@ Decisione
 
 Entrata in vigore
 01.01.2011
+01.01.2020
 01.01.2014
 01.10.2016
 01.01.2019
+01.01.2020
 01.01.2016
+01.01.2020
 01.01.2017
 01.01.2017
 01.01.2017
@@ -533,18 +560,24 @@ Entrata in vigore
 Cambiamento
 prima versione
 modifica
+modifica
 introduzione
 introduzione
 modifica
+modifica
+introduzione
 modifica titolo
 modifica
 modifica
 modifica
 
 Rimando AGS
+2019-025
 2016-021
 2018-024
+2019-025
 2015-019
+2019-025
 2016-010
 2016-010
 2016-010
