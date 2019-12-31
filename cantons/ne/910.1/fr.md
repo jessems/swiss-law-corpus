@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "910.1"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/58885/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11143"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur la promotion de l'agriculture (LPAgr)
 
 Etat au
-er
-1 janvier 2015
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'agriculture (LAgr), du 29 avril 19981),
@@ -77,11 +76,8 @@ l’apiculture et la culture maraîchère.
 Elle concerne notamment l'ensemble des activités agricoles, de la production
 à la commercialisation.
 
-o
-
-FO 2009 N 5
-1)
-RS 910.1
+FO 2009 No 5
+1) RS 910.1
 
 1
 
@@ -137,7 +133,7 @@ communales, ainsi que les personnes, institutions et organisations
 professionnelles intéressées.
 Service
 
-Art. 8 1Le service est l'organe d'exécution du département en matière
+Art. 82) 1Le service est l'organe d'exécution du département en matière
 agricole.
 2
 
@@ -149,7 +145,7 @@ Le domaine viticole de l'Etat et son encavage font partie du service.
 
 4
 
-L'office des vins et des produits du terroir lui est rattaché.
+Abrogé.
 
 Préposés
 régionaux
@@ -162,14 +158,17 @@ paiements directs.
 
 L'Etat peut confier certaines tâches en relation avec les contrôles effectués
 par les préposés régionaux agricoles à des organisations indépendantes.
+2)
 
 2
+
+Teneur selon L du 1er octobre 2019 (FO 2019 N° 43) avec effet au 1er janvier 2020
 
 910.1
 Commissaires
 viticoles
 
-Art. 10 Le Conseil d'Etat nomme des commissaires viticoles chargés
+Art. 103) Le Conseil d’Etat désigne des commissaires viticoles chargés
 notamment de veiller à l'application des prescriptions fédérales et cantonales
 en vigueur dans le domaine de la reconstitution du vignoble et de la plantation
 de nouvelles vignes.
@@ -218,11 +217,13 @@ en matière agricole.
 
 Elle propose les mesures qui lui paraissent nécessaires.
 
-Interprofession viti- Art. 14 L'interprofession viti-vinicole est consultée pour toutes les questions
+Interprofession viti- Art. 14
 vinicole
-importantes touchant l'économie viti-vinicole. Le Conseil d'Etat peut lui confier
 
+L'interprofession viti-vinicole est consultée pour toutes les questions
+importantes touchant l'économie viti-vinicole. Le Conseil d'Etat peut lui confier
 des tâches spécifiques en la matière.
+
 Communes
 
 Art. 15 1Les communes remplissent les tâches qui leur sont confiées par la
@@ -241,6 +242,10 @@ ainsi que le sort du bétail errant et sans gardien.
 Elles peuvent instituer des commissions rurales chargées de veiller aux
 intérêts de l'agriculture et à l'exécution des lois et règlements qui la
 concernent.
+
+3)
+
+Teneur selon L du 1er octobre 2019 (FO 2019 N° 43) avec effet au 1er janvier 2020
 
 3
 
@@ -371,45 +376,24 @@ traitements et mesures nécessaires aux frais des viticulteurs fautifs.
 
 Dans des cas particulièrement graves, l'Etat peut fournir une aide lors de
 dommages causés par des maladies ou des ravageurs.
-Ban des
-vendanges
-a) mise à ban
+Art. 27 à 294)
+Surveillance et
+protection des
+vignes et de la
+vendange
 
-Art. 27 1La commune met chaque année à ban les vignes se trouvant sur le
-territoire soumis à son administration, dès la véraison du raisin.
-2
-
-Sa décision est dûment publiée par voie d'affichage public.
-
-b) levée du ban
-
-Art. 28 1La commune lève le ban sur le territoire soumis à son administration,
-par une décision prise après consultation des milieux intéressés et publiée par
-voie d'affichage public.
-2
-
-Le ban peut être levé à des dates différentes fixées en fonction de la qualité,
-de la variété et de la destination du raisin.
-c) vendange
-effectuée avant
-la levée du ban
-
-Art. 29 La commune peut accorder aux viticulteurs dont la récolte aurait à
-souffrir d'un retard l'autorisation de vendanger avant la levée du ban.
-
-d) surveillance
-
-Art. 30
-
-1
-
-La commune prend toutes mesures utiles pour protéger la vendange.
-
+Art. 305) 1La commune prend chaque année toutes mesures utiles pour
+protéger la vendange se trouvant sur le territoire soumis à son administration,
+dès la véraison du raisin et après consultation des milieux intéressés.
 2
 
 A cet effet, elle désigne un nombre suffisant de gardes-vignes rétribués par la
 commune ou selon un arrangement passé entre la commune et les viticulteurs
 intéressés.
+3
+
+Elle peut mettre les vignes à ban durant cette période et communique cette
+mesure par voie d'affichage public.
 Qualité des
 produits
 
@@ -420,10 +404,6 @@ vigueur, le contrôle obligatoire de la vendange faite sur territoire neuchâtel
 Il prend au surplus toutes mesures utiles en vue de promouvoir la qualité des
 produits viticoles. Il peut notamment:
 a) introduire des marques spéciales pour signaler les produits de qualité;
-
-5
-
-910.1
 b) encourager les partenaires à établir une échelle du prix de la vendange
 selon sa qualité.
 Blocagefinancement des
@@ -432,6 +412,15 @@ vins de Neuchâtel
 Art. 32 1Le Conseil d'Etat prend toutes mesures utiles pour ordonner en cas
 de besoin le blocage-financement des vins de Neuchâtel et garantir les prêts
 accordés à un taux réduit aux encaveurs domiciliés et vinifiant dans le canton.
+4)
+5)
+
+Abrogés par L du 1er octobre 2019 (FO 2019 N° 43) avec effet au 1er janvier 2020
+Teneur selon L du 1er octobre 2019 (FO 2019 N° 43) avec effet au 1er janvier 2020
+
+5
+
+910.1
 2
 
 Les actions de blocage-financement peuvent être limitées en fonction de la
@@ -439,7 +428,7 @@ situation financière des encaveurs.
 Recherches et
 essais
 
-Art. 332) Le Conseil d'Etat prend toutes mesures utiles pour améliorer les
+Art. 336) Le Conseil d'Etat prend toutes mesures utiles pour améliorer les
 méthodes de culture de la vigne et d'utilisation de ses produits par des
 recherches et par des essais d'ordre théorique et pratique. Le fonds agricole et
 viticole peut être mis à contribution.
@@ -447,12 +436,12 @@ viticole peut être mis à contribution.
 Participation
 financière
 
-Art. 343) L'Etat peut participer financièrement à la défense des intérêts
+Art. 347) L'Etat peut participer financièrement à la défense des intérêts
 vitivinicoles. Le fonds agricole et viticole peut être mis à contribution.
 
-CHAPITRE 5BIS4)
+CHAPITRE 5BIS8)
 Qualité du paysage
-Contributions à la Art. 34a5) 1L'Etat applique les mesures d'encouragement prévues par la
+Contributions à la Art. 34a9) 1L'Etat applique les mesures d'encouragement prévues par la
 qualité du paysage législation fédérale pour la préservation, la promotion et le développement de
 
 paysages cultivés diversifiés dans les limites des crédits disponibles.
@@ -466,7 +455,7 @@ CHAPITRE 6
 Mesures de promotion
 En général
 
-Art. 356) 1L'Etat peut encourager, par le versement de contributions
+Art. 3510) 1L'Etat peut encourager, par le versement de contributions
 financières ou d'une autre manière, les initiatives qui visent à promouvoir la
 mise en valeur et la commercialisation des produits de l'agriculture et de la
 viticulture.
@@ -487,27 +476,6 @@ L'utilisation de ces dénominations doit être réservée aux producteurs, ainsi
 qu'aux transformateurs et commerçants de produits agricoles provenant
 d'exploitations situées dans le canton et portant des désignations
 neuchâteloises ou revendiquant une authenticité neuchâteloise.
-2)
-3)
-4)
-5)
-6)
-
-6
-
-er
-
-Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-er
-Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-er
-Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-er
-Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-er
-Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-
-910.1
 Dispositions
 d'exécution
 
@@ -515,10 +483,22 @@ Art. 37 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires,
 notamment en ce qui concerne:
 a) les modalités de soutien des initiatives visant à promouvoir les produits de
 l'agriculture;
+
+6)
+
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
+8) Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
+9) Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 er janvier 2015
+10) Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
+7)
+
+6
+
+910.1
 b) les modalités d'introduction des dénominations de qualité, en particulier la
 procédure de reconnaissance des produits, les conditions de production et
 le système de contrôle.
-
 Collaboration
 intercantonale ou
 transfrontalière
@@ -543,92 +523,15 @@ perspectives de marché.
 
 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires. Il fixe
 notamment les conditions d'octroi des aides et leur mode de calcul.
-Office des vins et
-des produits du
-terroir
-a) but et statut
+Organisme de
+promotion
 
-Art. 407) 1L'office des vins et des produits du terroir (OVPT) est chargé de
-faire connaître les produits de la viticulture et de l'agriculture neuchâteloises et
-de favoriser leur vente.
-2
-
-Il constitue un établissement autonome de droit public, doté de la personnalité
-juridique et placé sous la surveillance de l'Etat.
-b) mandat de
-prestations
-
-Art. 40a8) 1L'Etat octroie à l'OVPT un mandat de prestations de quatre ans,
-lequel définit les objectifs à atteindre de celui-ci en termes de prestations et de
-résultats.
-2
-
-A la demande de l'Etat ou de l'OVPT, elle peut être modifiée en cours de
-période si des circonstances extraordinaires le justifient.
-c) organisation
-
-Art. 419) 1L'organisation de l'OVPT et les modalités de son activité sont fixées
-par un règlement édicté par le Conseil d'Etat.
-2
-
-Le personnel de l'OVPT est soumis aux dispositions légales régissant le statut
-de la fonction publique.
-3
-
-L'OVPT est exonéré de tous impôts cantonaux et communaux.
-
-d) ressources
-
-Art. 4210)
-
-1
-
-Les ressources de l'OVPT sont constituées par:
-
-a) une subvention annuelle en faveur des actions de promotion, versée par le
-fonds agricole et viticole et déterminée par le Conseil d'Etat;
-7)
-
-er
-
-Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-er
-Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-9)
-er
-Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-10)
-er
-Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-8)
-
-7
-
-910.1
-b) une participation de l'Etat aux frais de fonctionnement;
-c) la rémunération des mandats confiés à l'office par des particuliers;
-d) les intérêts du capital;
-e) les recettes diverses.
-2
-
-Abrogé.
-
-3
-
-Abrogé.
-
-e) comptes et
-rapports
-
-Art. 42a11) 1L'OVPT présente annuellement au Conseil d'Etat, pour être
-soumis au Grand Conseil:
-a) les comptes et le rapport de gestion;
-b) un rapport sur l'exécution du mandat de prestations.
-2
-
-Les comptes de l'OVPT sont vérifiés par le contrôle cantonal des finances.
-
-Art. 4312)
+Art. 4011) L'Etat peut, par le biais d’un contrat de prestations, octroyer des
+aides financières à un organisme représentatif réunissant les filières de
+production et chargé de faire connaître les produits de la viticulture et de
+l'agriculture neuchâteloises et de favoriser leur vente.
+Art. 40a à 42a12)
+Art. 4313)
 Abrogé.
 
 CHAPITRE 7
@@ -660,6 +563,16 @@ de
 l'agriculture
 
 e) l'organisation d'un prix à l'innovation agricole dans le canton.
+11)
+
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015 et L du
+1er octobre 2019 (FO 2019 N° 43) avec effet au 1er janvier 2020
+12) Abrogés par L du 1er octobre 2019 (FO 2019 N° 43) avec effet au 1er janvier 2020
+13) Abrogé par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
+
+7
+
+910.1
 3
 
 Le soutien de l'Etat peut revêtir la forme de prestations à fonds perdus, de
@@ -671,21 +584,9 @@ Contrat-type de
 travail
 
 Art. 45 Le Conseil d'Etat édicte, conformément au droit fédéral, un contrattype de travail pour les travailleurs agricoles.
-
-11)
-12)
-
-8
-
-er
-
-Introduit par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-er
-Abrogé par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-
-910.1
-Art. 4613)
+Art. 4614)
 Abrogé.
+
 Cessation de
 l'activité
 a) maintien de
@@ -717,7 +618,7 @@ d'accidents ou de décès.
 Dommages
 exceptionnels
 
-Art. 5014) Le Conseil d'Etat peut venir en aide aux exploitants victimes de
+Art. 5015) Le Conseil d'Etat peut venir en aide aux exploitants victimes de
 dommages naturels non prévisibles et d'une gravité exceptionnelle. Le fonds
 agricole et viticole peut être mis à contribution.
 
@@ -743,6 +644,15 @@ subvention.
 
 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires.
 
+14)
+15)
+
+8
+
+Abrogé par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
+Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1er janvier 2015
+
+910.1
 CHAPITRE 10
 Dispositions financières
 Règle générale
@@ -754,19 +664,6 @@ budgétaires et des crédits d'engagement.
 
 Si les crédits disponibles ne suffisent pas, le Conseil d'Etat établit un ordre de
 priorité.
-
-13)
-14)
-
-er
-
-Abrogé par L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-er
-Teneur selon L du 2 septembre 2014 (FO 2014 N° 38) avec effet au 1 janvier 2015
-
-9
-
-910.1
 Subventions
 fédérales
 
@@ -802,7 +699,7 @@ les intérêts des prêts accordés.
 Fonds agricole et
 viticole
 
-Art. 5615 1Le Conseil d'Etat dispose d'un fonds viticole destiné à intervenir
+Art. 5616 1Le Conseil d'Etat dispose d'un fonds viticole destiné à intervenir
 dans les cas mentionnés par la présente loi et alimenté par:
 a) une contribution annuelle obligatoire, dont le montant est fixé par le Conseil
 d'Etat, mais qui ne peut dépasser 500 francs par hectare de vigne, et est
@@ -818,6 +715,13 @@ d) un versement porté chaque année au budget de l'Etat;
 e) les intérêts du capital;
 f) les recettes diverses provenant notamment de l'application de la présente
 loi.
+16)
+
+Teneur selon L du 2 septembre 2014 (FO 2014 N°38), avec effet au 1 er janvier 2015
+
+9
+
+910.1
 2
 
 La fortune du fonds agricole et viticole est gérée par le département désigné
@@ -834,15 +738,6 @@ territoire
 Art. 57 Aux conditions prévues par l'article 41, lettre b, de la loi cantonale sur
 l'aménagement du territoire (LCAT), du 2 octobre 1991, et ses dispositions
 d'exécution, l'Etat participe, par le fonds cantonal d'aménagement du territoire,
-15)
-
-10
-
-er
-
-Teneur selon L du 2 septembre 2014 (FO 2014 N°38), avec effet au 1 janvier 2015
-
-910.1
 à la prise en charge d'intérêts de fonds empruntés par des exploitants pour
 l'achat de terres agricoles à des prix non spéculatifs.
 
@@ -853,8 +748,8 @@ Voies de droit
 Art. 58 Sous réserve des prescriptions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par
 la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197916), et la loi sur l'organisation du Conseil d'Etat et de l'administration
-cantonale, du 22 mars 198317).
+197917), et la loi sur l'organisation du Conseil d'Etat et de l'administration
+cantonale, du 22 mars 198318).
 
 Abrogation et
 modification du
@@ -880,28 +775,43 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 Loi promulguée par le Conseil d'Etat le 2 mars 2009.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2015.
 
-16)
+Disposition transitoire à la modification législative du 1er octobre 201919)
+1
+
+Le Conseil d'Etat est chargé des opérations de liquidation de l'office des vins
+et des produits du terroir (OVPT).
+2
+
+Les droits et obligations de l'OVPT sont repris par un organisme, au sens de
+l’article 40, désigné par Conseil d’Etat et à la date fixée par lui.
+Le Conseil d’Etat s’assure que le nouvel organisme désigné offre à l’actuel
+personnel de l’office une relation de travail sous contrat de droit privé avec le
+maintien de conditions de travail équivalentes.
+3
+
 17)
 
 RSN 152.130
 RSN 152.100
+19) FO 2019 N° 43
+18)
 
-11
+10
 
 910.1
 ANNEXE
 (art. 59)
 I
-La loi sur la promotion de l'agriculture, du 23 juin 199718), est abrogée.
+La loi sur la promotion de l'agriculture, du 23 juin 199720), est abrogée.
 II
 Les actes législatifs ci-après sont modifiés comme suit:
-1. Loi sur la viticulture (LVit), du 30 juin 197619)
+1. Loi sur la viticulture (LVit), du 30 juin 197621)
 Art. 1er, al. 2 et 3
 Abrogés
-Art. 2, al. 220)
-Art. 521)
-Art. 6, al. 1 et 222)
-Art. 11, al. 3 à 5 (nouveaux)23)
+Art. 2, al. 222)
+Art. 523)
+Art. 6, al. 1 et 224)
+Art. 11, al. 3 à 5 (nouveaux)25)
 Art. 16
 Abrogé
 Art. 17; 21 à 24
@@ -912,25 +822,20 @@ Art. 29 à 33
 Abrogés
 Art. 34
 Abrogé
-Art. 36, note marginale, alinéas 1 à 324)
+Art. 36, note marginale, alinéas 1 à 326)
 
-18)
+20)
 
 FO 1997 N° 50
 RSN 916.120
-20)
-Texte inséré dans ladite L
+22) Texte inséré dans ladite L
+23) Texte inséré dans ladite L
+24) Texte inséré dans ladite L
+25) Texte inséré dans ladite L
+26) Texte inséré dans ladite L
 21)
-Texte inséré dans ladite L
-22)
-Texte inséré dans ladite L
-23)
-Texte inséré dans ladite L
-24)
-Texte inséré dans ladite L
-19)
 
-12
+11
 
 910.1
 Art. 37
@@ -938,28 +843,24 @@ Abrogé
 Art. 41
 Abrogé
 2. Loi sur les améliorations structurelles dans l'agriculture (LASA), du 10
-novembre 199925)
-Art. 9, al. 1, let. j, let. k, l et m (nouvelles)26)
-Art. 26, al. 327)
-Section et article précédant le chapitre 4 (nouveaux)28)
+novembre 199927)
+Art. 9, al. 1, let. j, let. k, l et m (nouvelles)28)
+Art. 26, al. 329)
+Section et article précédant le chapitre 4 (nouveaux)30)
 Section 5: Dispositions propres aux vignes
-Art. 53a29)
-3. Loi sur le tourisme, du 25 juin 198630)
+Art. 53a31)
+3. Loi sur le tourisme, du 25 juin 198632)
 Art. 11
 Abrogé
 
-25)
+27)
 
 RSN 913.1
 Texte inséré dans ladite L
-27)
-Texte inséré dans ladite L
+29) Texte inséré dans ladite L
+30) Texte inséré dans ladite L
+31) Texte inséré dans ladite L
+32) RSN 933.20
 28)
-Texte inséré dans ladite L
-29)
-Texte inséré dans ladite L
-30)
-RSN 933.20
-26)
 
-13
+12
