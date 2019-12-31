@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "de"
-version: "2016-12-15"
-source: "https://www.lexfind.ch/tolv/95809/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/189797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 betreffend verschiedene Einrichtungen für die
 Jugend
 (VJ)
-vom 09.05.2001 (Stand 15.12.2016)
+vom 09.05.2001 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 5, 11, 25, 31, 33, 34, 36, 41, 43, 45, 47 und 52 des
@@ -359,7 +359,8 @@ Art. 16
 
 Ausbildung
 
-Die Fachleute, die beauftragt sind, ambulante sozialpädagogische Leistungen zu erbringen, müssen im Besitze einer angemessenen, nachgewiesenen Ausbildung sein, namentlich ein Diplom in Sozialarbeit, in Sozialpädagogik oder in einem vom Departement als gleichwertig anerkannten Bereich. Sie haben die Pflicht, sich über die theoretische und praktische Entwicklung in ihrem Beruf auf dem Laufenden zu halten.
+Die Fachleute, die beauftragt sind, ambulante sozialpädagogische Leistungen zu erbringen, müssen im Besitze einer angemessenen, nachgewiesenen Ausbildung sein, namentlich ein Diplom in Sozialarbeit, in
+Sozialpädagogik oder in einem vom Departement als gleichwertig anerkannten Bereich. Sie haben die Pflicht, sich über die theoretische und praktische Entwicklung in ihrem Beruf auf dem Laufenden zu halten.
 1
 
 Art. 17
@@ -1831,8 +1832,8 @@ der Bedarfsnachweis gemäss der kantonalen Planung der sozialpädagogischen Einr
 die Bedingungen gemäss Artikel 15 der Bundesverordnung erfüllt
 sind;
 die Einrichtung von einer juristischen Person abhängig ist;
-das Organigramm des Erziehungspersonals, der Werklehrer, der Sozialpädagogen und anderer Fachleute, die sich um Kinder kümmern,
-genehmigt worden ist.
+das Organigramm des Erziehungspersonals, der Werklehrer, der
+Sozialpädagogen und anderer Fachleute, die sich um Kinder kümmern, genehmigt worden ist.
 
 Art. 88
 
@@ -1942,8 +1943,9 @@ Leistungen, die Einführung von Qualitätsstandards, das erforderliche Personal 
 3
 
 Art. 93a * Beitrag an die Betriebskosten der sozialpädagogischen Einrichtungen anerkannt nur durch den Kanton
-Der Staat beteiligt sich monatlich an den Betriebskosten mittels einer Tagespauschale pro Kind. Dieser Betrag wird durch einen Beschluss des
-Staatsrates, welcher im Amtsblatt veröffentlicht wird, festgelegt.
+Der Staat beteiligt sich an den anerkannten Betriebskosten. Die Subventionierung stützt sich auf die Anzahl Tage der platzierten und im Wallis
+wohnhaften Kinder. Diese Betriebssubvention kann nicht 100 Prozent der
+Kosten der anerkannten Leistungen überschreiten. *
 1
 
 Die Platzierungskosten, welche einem Beherbergungsbeitrag und dem
@@ -2858,6 +2860,7 @@ Beschluss
 02.11.2016
 02.11.2016
 02.11.2016
+21.08.2020
 
 50
 
@@ -2889,6 +2892,7 @@ Inkrafttreten
 15.12.2016
 15.12.2016
 15.12.2016
+01.01.2020
 
 Element
 Art. 22a Abs. 5
@@ -2918,6 +2922,7 @@ Art. 115 Abs. 1
 Art. 34 Abs. 1, k)
 Art. 45 Abs. 6
 Art. 45 Abs. 7
+Art. 93a Abs. 1
 
 Änderung
 eingefügt
@@ -2947,6 +2952,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 4/2015
@@ -2976,6 +2982,7 @@ BO/Abl. 4/2015
 BO/Abl. 46/2016
 BO/Abl. 46/2016
 BO/Abl. 46/2016
+RO/AGS 2020-060
 
 850.400
 
@@ -3264,6 +3271,7 @@ Art. 91 Abs. 3
 Art. 93 Abs. 1
 Art. 93 Abs. 2
 Art. 93a
+Art. 93a Abs. 1
 Art. 95
 Titel 9.7
 Art. 98a
@@ -3295,6 +3303,7 @@ Beschluss
 21.11.2012
 14.01.2015
 14.01.2015
+21.08.2020
 14.01.2015
 21.12.2011
 21.11.2012
@@ -3324,6 +3333,7 @@ Inkrafttreten
 01.01.2013
 01.01.2015
 01.01.2015
+01.01.2020
 01.01.2015
 01.01.2012
 01.01.2013
@@ -3353,6 +3363,7 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+geändert
 Titel geändert
 eingefügt
 eingefügt
@@ -3382,6 +3393,7 @@ BO/Abl. 52/2011
 BO/Abl. 48/2012
 BO/Abl. 4/2015
 BO/Abl. 4/2015
+RO/AGS 2020-060
 BO/Abl. 4/2015
 BO/Abl. 52/2011
 BO/Abl. 48/2012

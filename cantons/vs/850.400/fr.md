@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "fr"
-version: "2016-12-15"
-source: "https://www.lexfind.ch/tolv/95809/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/189797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordonnance
 sur les différentes structures en faveur de la
 jeunesse
 (OJe)
-du 09.05.2001 (état 15.12.2016)
+du 09.05.2001 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu les art. 5, 11, 25, 31, 33, 34, 36, 41, 43, 45, 47 et 52 de la loi en faveur
@@ -1927,8 +1927,9 @@ le montant de l'enveloppe budgétaire à disposition.
 
 Art. 93a * Contribution aux frais d'exploitation des institutions d'éducation
 spécialisée reconnues uniquement par le canton
-L'Etat prend en charge mensuellement les frais d'exploitation par un montant forfaitaire à la journée par enfant. Ce montant est fixé par un arrêté du
-Conseil d'Etat publié dans le Bulletin officiel.
+L’Etat participe aux frais d’exploitation sur la base des charges d’exploitation reconnues du nombre de journées concernant les enfants placés qui
+sont domiciliés en Valais. Cette subvention ne peut cependant pas excéder
+100 pour cent du coût des prestations reconnues. *
 1
 
 Les frais de placement correspondant à une participation aux frais d'hébergement ainsi qu'au budget personnel sont supportés en premier lieu par
@@ -2851,6 +2852,7 @@ Décision
 02.11.2016
 02.11.2016
 02.11.2016
+21.08.2020
 
 48
 
@@ -2885,6 +2887,7 @@ vigueur
 15.12.2016
 15.12.2016
 15.12.2016
+01.01.2020
 
 Elément
 
@@ -2921,6 +2924,7 @@ Art. 115 al. 1
 Art. 34 al. 1, k)
 Art. 45 al. 6
 Art. 45 al. 7
+Art. 93a al. 1
 
 modifié
 modifié
@@ -2951,6 +2955,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 
 BO/Abl. 4/2015
 BO/Abl. 4/2015
@@ -2981,6 +2986,7 @@ BO/Abl. 4/2015
 BO/Abl. 46/2016
 BO/Abl. 46/2016
 BO/Abl. 46/2016
+RO/AGS 2020-060
 
 850.400
 
@@ -3273,6 +3279,7 @@ Art. 91 al. 3
 Art. 93 al. 1
 Art. 93 al. 2
 Art. 93a
+Art. 93a al. 1
 Art. 95
 Titre 9.7
 Art. 98a
@@ -3303,6 +3310,7 @@ Art. 115 al. 1
 21.11.2012
 14.01.2015
 14.01.2015
+21.08.2020
 14.01.2015
 21.12.2011
 21.11.2012
@@ -3337,6 +3345,7 @@ vigueur
 01.01.2013
 01.01.2015
 01.01.2015
+01.01.2020
 01.01.2015
 01.01.2012
 01.01.2013
@@ -3371,6 +3380,7 @@ abrogé
 modifié
 abrogé
 introduit
+modifié
 titre modifié
 introduit
 introduit
@@ -3401,6 +3411,7 @@ BO/Abl. 52/2011
 BO/Abl. 48/2012
 BO/Abl. 4/2015
 BO/Abl. 4/2015
+RO/AGS 2020-060
 BO/Abl. 4/2015
 BO/Abl. 52/2011
 BO/Abl. 48/2012
