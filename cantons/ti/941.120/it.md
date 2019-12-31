@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.120"
 title: "Decreto esecutivo sulle tasse turistiche"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/116282/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/116286/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21233"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ sulle tasse turistiche
 (del 14 settembre 2016)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti gli art. 13 lett. g e h, 18 cpv. 2, 21 cpv. 4, 23 cpv. 3 e 4, 24 cpv. 3 della legge sul turismo del
-25 giugno 2014 (LTur);
+visti gli art. 13 lett. g e h, 18 cpv. 2, 21 cpv. 4, 23 cpv. 3 e 4, 24 cpv. 3 della legge sul turismo del 25
+giugno 2014 (LTur);
 decreta:
 Art. 11
 Le aliquote per pernottamento applicabili per il calcolo della tassa di soggiorno di cui
@@ -45,8 +45,8 @@ Art. 3
 L’aliquota applicabile per il calcolo della tassa di promozione negli esercizi di cui all’art.
 23 cpv. 4 LTur ammonta a fr. 1.50 per posto a sedere.
 Art. 4
-Le aliquote applicabili per il calcolo del contributo comunale, di cui all’art. 24 cpv. 3
-LTur, sono le seguenti:
+Le aliquote applicabili per il calcolo del contributo comunale, di cui all’art. 24 cpv. 3 LTur,
+sono le seguenti:
 a) fr. 0.15 negli esercizi alberghieri o alloggi turistici simili, classificati con quattro o cinque stelle
 o con una qualità dell’offerta equivalente;
 b) fr. 0.15 negli esercizi alberghieri o alloggi turistici simili, classificati da una a tre stelle o non
@@ -55,17 +55,18 @@ c) fr. 0.15 nelle camere, appartamenti e residenze di vacanza o alloggi turistic
 d) fr. 0.075 nei campeggi, «motorhomes» o alloggi turistici simili;
 e) fr. 0.075 negli ostelli della gioventù o alloggi turistici simili;
 f) fr. 0.075 nelle capanne, rifugi, alloggi collettivi o alloggi turistici simili.
-Art. 5
+Art. 52
 La percentuale di prelevamento della tassa di soggiorno a favore del fondo di
-funzionamento di cui all’art. 18 cpv. 2 LTur è pari al 2.5%.
-1Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il
+funzionamento di cui all’art. 18 cpv. 2 LTur è pari al 2.0%.
+1Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il 1°
 Art. 6
-1° gennaio 2017.
+gennaio 2017.
 2Esso abroga il decreto esecutivo sulle tasse turistiche del 17 dicembre 2014.
 
 Pubblicato nel BU 2016, 405.
-Art. modificato dal DE 15.11.2017; in vigore dal 1.1.2018 - BU 2017, 415; precedente modifica: BU
-2017, 348.
+Art. modificato dal DE 15.11.2017; in vigore dal 1.1.2018 - BU 2017, 415; precedente modifica: BU 2017,
+348.
+2 Art. modificato dal DE 17.9.2019; in vigore dal 1.1.2020 - BU 2019, 322.
 1
 
 1
