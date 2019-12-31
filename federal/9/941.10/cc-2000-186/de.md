@@ -5,255 +5,161 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/186"
 title: "Bundesgesetz vom 22. Dezember 1999 über die Währung und die Zahlungsmittel (WZG)"
 short: "WZG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/186/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-186-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/186/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2000-186-20200101-de-xml-6.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Währung und die Zahlungsmittel
-
 941.10
+
+Bundesgesetz<br>über die Währung und die Zahlungsmittel
 
 (WZG)
-vom 22. Dezember 1999 (Stand am 1. Januar 2016)
+
+vom 22. Dezember 1999 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 99, 122 Absatz 1 und 123 Absatz 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 26. Mai 19992,
+
+gestützt auf die Artikel 99, 122 Absatz 1 und 123 Absatz 1 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 26. Mai 1999[^2],
+
 beschliesst:
 
-1. Abschnitt: Währung und gesetzliche Zahlungsmittel
-Art. 1
+# 1. Abschnitt: Währung und gesetzliche Zahlungsmittel
 
-Währungseinheit
+###### Art. 1 Währungseinheit
 
 Die schweizerische Währungseinheit ist der Franken. Er ist in 100 Rappen eingeteilt.
-Art. 2
 
-Gesetzliche Zahlungsmittel
+###### Art. 2 Gesetzliche Zahlungsmittel
 
 Als gesetzliche Zahlungsmittel gelten:
-a.
 
-die vom Bund ausgegebenen Münzen;
+- a. die vom Bund ausgegebenen Münzen;
+- b. die von der Schweizerischen Nationalbank ausgegebenen Banknoten;
+- c. auf Franken lautende Sichtguthaben bei der Schweizerischen Nationalbank.
 
-b.
+###### Art. 3 Annahmepflicht
 
-die von der Schweizerischen Nationalbank ausgegebenen Banknoten;
+<sup>1</sup> Jede Person ist gehalten, bis zu 100 schweizerische Umlaufmünzen an Zahlung zu nehmen. Umlauf-, Gedenk- und Anlagemünzen werden von der Schweizerischen Nationalbank und den öffentlichen Kassen des Bundes unbeschränkt zum Nennwert angenommen.
 
-c.
+<sup>2</sup> Schweizerische Banknoten müssen von jeder Person unbeschränkt an Zahlung genommen werden.
 
-auf Franken lautende Sichtguthaben bei der Schweizerischen Nationalbank.
+<sup>3</sup> Auf Franken lautende Sichtguthaben bei der Schweizerischen Nationalbank müssen von jeder Person, die dort über ein Konto verfügt, unbeschränkt an Zahlung genommen werden.
 
-Art. 3
+# 2. Abschnitt: Münzordnung
 
-Annahmepflicht
+###### Art. 4 Ausgabe der Umlaufmünzen
 
-1 Jede Person ist gehalten, bis zu 100 schweizerische Umlaufmünzen an Zahlung zu
+<sup>1</sup> Der Bund kann eine eidgenössische Münzstätte betreiben.
 
-nehmen. Umlauf-, Gedenk- und Anlagemünzen werden von der Schweizerischen
-Nationalbank und den öffentlichen Kassen des Bundes unbeschränkt zum Nennwert
-angenommen.
-2 Schweizerische Banknoten müssen von jeder Person unbeschränkt an Zahlung
+<sup>2</sup> Der Bund prägt und gibt Umlaufmünzen für die Bedürfnisse des Zahlungsverkehrs aus.
 
-genommen werden.
-3 Auf Franken lautende Sichtguthaben bei der Schweizerischen Nationalbank müs-
+<sup>3</sup> Der Bundesrat entscheidet, welche Umlaufmünzen zu prägen, in Umlauf zu bringen oder ausser Kurs zu setzen sind.
 
-sen von jeder Person, die dort über ein Konto verfügt, unbeschränkt an Zahlung
-genommen werden.
+<sup>4</sup> Der Bundesrat bestimmt die Bilder und Eigenschaften der Umlaufmünzen. Er legt deren Nennwert im Einvernehmen mit der Schweizerischen Nationalbank fest.
 
-AS 2000 1144
-1
-SR 101
-2
-BBl 1999 7258
+<sup>5</sup> Der Bundesrat regelt auf dem Verordnungsweg den Münzwechsel durch die öffentlichen Kassen des Bundes und die Ausscheidung beschädigter, abgenützter und gefälschter Münzen.[^3]
 
-1
+###### Art. 4a[^4] Gewerbliche Leistungen
 
-941.10
+<sup>1</sup>
 
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+Die Eidgenössische Münzstätte kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistungen:
 
-2. Abschnitt: Münzordnung
-Art. 4
+- a. mit den Hauptaufgaben in einem engen Zusammenhang stehen;
+- b. die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
+- c. keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
 
-Ausgabe der Umlaufmünzen
+<sup>2</sup> Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und Leistungsrechnung zu mindestens kostendeckenden Preisen zu erbringen. Das zuständige Departement kann für bestimmte Leistungen Ausnahmen zulassen, wenn dadurch die Privatwirtschaft nicht konkurrenziert wird.
 
-1 Der Bund kann eine eidgenössische Münzstätte betreiben.
-2 Der Bund prägt und gibt Umlaufmünzen für die Bedürfnisse des Zahlungsverkehrs
+###### Art. 5 Münzverkehr
 
-aus.
-3 Der Bundesrat entscheidet, welche Umlaufmünzen zu prägen, in Umlauf zu brin-
+<sup>1</sup> Die Nationalbank führt dem Zahlungsverkehr die von ihm benötigten Umlaufmünzen zu und nimmt die nicht benötigten Münzen unbeschränkt gegen Vergütung des Nennwertes zurück.
 
-gen oder ausser Kurs zu setzen sind.
-4 Der Bundesrat bestimmt die Bilder und Eigenschaften der Umlaufmünzen. Er legt
+<sup>2</sup> Sie kann zur Gewährleistung der Bargeldversorgung Vorschriften über die Art und Weise, den Ort und die Zeit von Münzeinlieferungen und Münzbezügen erlassen.
 
-deren Nennwert im Einvernehmen mit der Schweizerischen Nationalbank fest.
-5 Er ordnet den Münzwechsel durch öffentliche Kassen des Bundes und die Aus-
+<sup>3</sup> Für vernichtete, verlorene oder gefälschte Münzen wird kein Ersatz geleistet.
 
-scheidung beschädigter, unansehnlicher und gefälschter Münzen.
-Art. 4a3
+###### Art. 6 Gedenk- und Anlagemünzen
 
-Gewerbliche Leistungen
+<sup>1</sup> Der Bund kann für den numismatischen Bedarf und für Anlagezwecke zusätzlich Umlaufmünzen in besonderen Qualitäten sowie Gedenk- und Anlagemünzen prägen. Diese Münzen können über dem Nennwert abgegeben werden.
 
-1 Die Eidgenössische Münzstätte kann Dritten gewerbliche Leistungen erbringen,
+<sup>2</sup> Das zuständige Departement[^5] bestimmt die Nennwerte, Bilder und Eigenschaften der Gedenk- und Anlagemünzen. Es entscheidet, welche Gedenk- und Anlagemünzen zu prägen, auszugeben und ausser Kurs zu setzen sind.
 
-wenn diese Leistungen:
-a.
+# 3. Abschnitt: Notenordnung
 
-mit den Hauptaufgaben in einem engen Zusammenhang stehen;
+###### Art. 7 Ausgabe der Banknoten
 
-b.
+<sup>1</sup> Die Nationalbank gibt nach den Bedürfnissen des Zahlungsverkehrs Banknoten aus. Sie bestimmt deren Nennwerte und Gestaltung.
 
-die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
+<sup>2</sup> Sie nimmt die nicht benötigten Noten unbeschränkt gegen Vergütung des Nennwerts zurück.
 
-c.
+<sup>3</sup> Die Nationalbank zieht abgenützte und beschädigte Noten aus dem Umlauf zurück.
 
-keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
+<sup>4</sup> Die Nationalbank kann zur Gewährleistung der Bargeldversorgung Vorschriften über die Art und Weise, den Ort und die Zeit von Noteneinlieferungen und Notenbezügen erlassen.
 
-2 Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und Leistungsrech-
+###### Art. 8 Ersatz der Banknoten
 
-nung zu mindestens kostendeckenden Preisen zu erbringen. Das zuständige Departement kann für bestimmte Leistungen Ausnahmen zulassen, wenn dadurch die
-Privatwirtschaft nicht konkurrenziert wird.
-Art. 5
+<sup>1</sup> Die Nationalbank hat für eine beschädigte Note Ersatz zu leisten, wenn sich deren Serie und Nummer erkennen lassen und wenn der Inhaber einen Teil vorweist, der grösser ist als die Hälfte, oder beweist, dass der fehlende Teil der Note zerstört worden ist.
 
-Münzverkehr
+<sup>2</sup> Sie hat für vernichtete, verlorene oder gefälschte Noten keinen Ersatz zu leisten.
 
-1 Die Nationalbank führt dem Zahlungsverkehr die von ihm benötigten Umlauf-
+###### Art. 9 Rückruf
 
-münzen zu und nimmt die nicht benötigten Münzen unbeschränkt gegen Vergütung
-des Nennwertes zurück.
-2 Sie kann zur Gewährleistung der Bargeldversorgung Vorschriften über die Art und
+<sup>1</sup> Die Nationalbank kann Notenabschnitte, Notentypen und Notenserien zurückrufen.
 
-Weise, den Ort und die Zeit von Münzeinlieferungen und Münzbezügen erlassen.
-3 Für vernichtete, verlorene oder gefälschte Münzen wird kein Ersatz geleistet.
+<sup>2</sup> Die öffentlichen Kassen des Bundes nehmen die zurückgerufenen Noten während sechs Monaten, von der ersten Bekanntmachung des Rückrufes an gerechnet, zum Nennwert als Zahlung an.
 
-Art. 6
+<sup>3</sup> Unbeschadet von Absatz 4 ist die Nationalbank verpflichtet, zurückgerufene Noten, die ab 1976 als Teil der sechsten Banknotenserie oder einer späteren Serie ausgegeben wurden, zum Nennwert umzutauschen. Vorbehalten bleibt Artikel 8.[^6]
 
-Gedenk- und Anlagemünzen
+<sup>4</sup>
 
-1 Der Bund kann für den numismatischen Bedarf und für Anlagezwecke zusätzlich
+Der Gegenwert der nicht zum Umtausch eingereichten zurückgerufenen Noten wird nach Ablauf von 25 Jahren, von der ersten Bekanntmachung des Rückrufes an gerechnet, wie folgt zugewiesen:
 
-Umlaufmünzen in besonderen Qualitäten sowie Gedenk- und Anlagemünzen prägen.
-Diese Münzen können über dem Nennwert abgegeben werden.
+- a. 90 Prozent des Gegenwertes fällt zu einem Fünftel an den Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden und der verbleibende Teil dieser 90 Prozent des Gegenwertes fällt zu einem Drittel an den Bund und zu zwei Dritteln an die Kantone;
+- b. 10 Prozent des Gegenwertes verbleiben bei der Nationalbank zwecks Erfüllung der Umtauschpflicht nach Absatz 3.[^7]
 
-3
+# 4. Abschnitt: Sichtguthaben bei der Schweizerischen Nationalbank
 
-2
+###### Art. 10
 
-Eingefügt durch Anhang Ziff. 5 des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+Die Nationalbank legt die Bedingungen, unter denen Träger des Zahlungsverkehrs bei ihr auf Franken lautende Sichtguthaben unterhalten können, gestützt auf das Nationalbankgesetz vom 23. Dezember 1953[^8] fest.
 
-Währung und Zahlungsmittel. BG
+# 5. Abschnitt: Strafbestimmung
 
-941.10
+###### Art. 11
 
-2 Das zuständige Departement4 bestimmt die Nennwerte, Bilder und Eigenschaften
-der Gedenk- und Anlagemünzen. Es entscheidet, welche Gedenk- und Anlagemünzen zu prägen, auszugeben und ausser Kurs zu setzen sind.
+<sup>1</sup> Wer entgegen den Vorschriften von Artikel 99 der Bundesverfassung und dieses Gesetzes auf Schweizerfranken lautende Münzen oder Banknoten ausgibt oder in Umlauf setzt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^9]
 
-3. Abschnitt: Notenordnung
-Art. 7
+<sup>2</sup> Die Widerhandlungen unterliegen der Bundesgerichtsbarkeit.
 
-Ausgabe der Banknoten
+# 6. Abschnitt: Referendum und Inkrafttreten
 
-1 Die Nationalbank gibt nach den Bedürfnissen des Zahlungsverkehrs Banknoten
+###### Art. 12
 
-aus. Sie bestimmt deren Nennwerte und Gestaltung.
-2 Sie nimmt die nicht benötigten Noten unbeschränkt gegen Vergütung des Nenn-
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-werts zurück.
-3 Die Nationalbank zieht abgenützte und beschädigte Noten aus dem Umlauf zurück.
-4 Die Nationalbank kann zur Gewährleistung der Bargeldversorgung Vorschriften
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-über die Art und Weise, den Ort und die Zeit von Noteneinlieferungen und Notenbezügen erlassen.
-Art. 8
+Datum des Inkrafttretens: 1. Mai 2000[^10]
 
-Ersatz der Banknoten
-
-1 Die Nationalbank hat für eine beschädigte Note Ersatz zu leisten, wenn sich deren
-
-Serie und Nummer erkennen lassen und wenn der Inhaber einen Teil vorweist, der
-grösser ist als die Hälfte, oder beweist, dass der fehlende Teil der Note zerstört worden ist.
-2 Sie hat für vernichtete, verlorene oder gefälschte Noten keinen Ersatz zu leisten.
-
-Art. 9
-
-Rückruf
-
-1 Die Nationalbank kann Notenabschnitte, Notentypen und Notenserien zurückrufen.
-2 Die öffentlichen Kassen des Bundes nehmen die zurückgerufenen Noten während
-
-sechs Monaten, von der ersten Bekanntmachung des Rückrufes an gerechnet, zum
-Nennwert als Zahlung an.
-3 Die Nationalbank ist während 20 Jahren, von der ersten Bekanntmachung des
-
-Rückrufes an gerechnet, verpflichtet, die zurückgerufenen Noten zum Nennwert
-umzutauschen.
-4 Der Gegenwert der innert dieser Frist nicht zum Umtausch eingereichten Noten
-
-fällt an den Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden.
-
-4
-
-Zur Zeit das Eidgenössisches Finanzdepartement
-
-3
-
-941.10
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-4. Abschnitt: Sichtguthaben bei der Schweizerischen Nationalbank
-Art. 10
-Die Nationalbank legt die Bedingungen, unter denen Träger des Zahlungsverkehrs
-bei ihr auf Franken lautende Sichtguthaben unterhalten können, gestützt auf das
-Nationalbankgesetz vom 23. Dezember 19535 fest.
-
-5. Abschnitt: Strafbestimmung
-Art. 11
-1 Wer entgegen den Vorschriften von Artikel 99 der Bundesverfassung und dieses
-
-Gesetzes auf Schweizerfranken lautende Münzen oder Banknoten ausgibt oder in
-Umlauf setzt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.6
-2 Die Widerhandlungen unterliegen der Bundesgerichtsbarkeit.
-
-6. Abschnitt: Referendum und Inkrafttreten
-Art. 12
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Mai 20007
-
-5
-
-6
-7
-
-4
-
-[AS 1954 599, 1979 983, 1993 399, 1997 2252, 1998 2847 Anhang Ziff. 7, 2000 1144
-Anhang Ziff. 4, 2004 297 Ziff. I 6. AS 2004 1985 Anhang Ziff. I 2]. Siehe heute das BG
-vom 3. Okt. 2003 (SR 951.11).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-BRB vom 12. April 2000
-
-Währung und Zahlungsmittel. BG
-
-941.10
 Anhang
 
-Aufhebung und Änderung bisherigen Rechts
-1. –4. …8
+# Aufhebung und Änderung bisherigen Rechts
 
-8
+1. Das Bundesgesetz vom 18. Dezember 1970[^11] über das Münzwesen wird aufgehoben.
 
-Die Änderungen können unter AS 2000 1144 konsultiert werden.
+2.–4. …[^12]
 
-5
-
-941.10
-
-6
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+[^1]: SR 101
+[^2]: BBl 1999 7258
+[^3]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019 (Umtauschfrist von Banknoten), in Kraft seit 1. Jan. 2020 (AS 2019 3769; BBl 2018 1097).
+[^4]: Eingefügt durch Anhang Ziff. 5 des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^5]: Zur Zeit das Eidgenössisches Finanzdepartement.
+[^6]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019 (Umtauschfrist von Banknoten), in Kraft seit 1. Jan. 2020 (AS 2019 3769; BBl 2018 1097).
+[^7]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019 (Umtauschfrist von Banknoten), in Kraft seit 1. Jan. 2020 (AS 2019 3769; BBl 2018 1097).
+[^8]: [AS 1954 599, 1979 983, 1993 399, 1997 2252, 1998 2847 Anhang Ziff. 7, 2000 1144 Anhang Ziff. 4, 2004 297 Ziff. I 6. AS 2004 1985 Anhang Ziff. I 2]. Siehe heute das BG vom 3. Okt. 2003 (SR 951.11).
+[^9]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^10]: BRB vom 12. April 2000
+[^11]: [AS 1971 360, 1997 2755]
+[^12]: Die Änderungen können unter AS 2000 1144 konsultiert werden.
