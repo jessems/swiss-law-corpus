@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.51_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Anhang: Gebührentarif)"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/181264/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/181265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32134"
 format: "pdf"
 ---
@@ -16,7 +16,9 @@ Anhang 265.51
 Gebührentarif1
 ALLGEMEIN
 Spruchgebühr
-0.1.1 im Einwendungsverfahren
+0.1.14 im Einwendungsverfahren
+(bei offensichtlich missbräuchlicher
+Einwendung)
 0.1.2 im Rechtsmittelverfahren
 0.2 Abschreibungsentscheid
 0.3 Verfügung gestützt auf ein
@@ -55,15 +57,13 @@ abgeschlossenen Sache
 0.15.2 Übergrösse Fotokopie (grösser als A3)
 0.15.2.1 Erstellung durch Personal
 (einseitig)
-0.15.2.2 Erstellung durch Personal
-(doppelseitig)
 
 Betrag in Fr.
 
 0
 0.1
 
-Stand: 1. Januar 2019
+Stand: 15. Januar 2020
 
 100.–
 100.–
@@ -146,11 +146,12 @@ bis
 0.40
 
 1.50
-2.50
 
 5
 
 265.51 Anhang
+Erstellung durch Personal
+(doppelseitig)
 0.15.3 besondere Erzeugnisse
 0.15.3.1 Planscan bis 90 cm Breite bei Abgabe als pdf-Datei, je m2
 0.15.3.2 Planplot, Plankopie schwarz/weiss
@@ -198,14 +199,14 @@ Lastwagen, je Stunde
 Anhänger für geländegängigen
 Personenwagen oder Lastwagen,
 je Stunde
-0.24.7
-Pflug für geländegängigen
-Personenwagen oder Lastwagen,
-je Stunde
+
+Gebührenverordnung
+
+0.15.2.2
 
 6
 
-Gebührenverordnung
+2.50
 
 2.50
 10.–
@@ -247,10 +248,12 @@ nach Zeitaufwand
 
 25.–
 
-40.–
-
 Gebührenverordnung
 
+Pflug für geländegängigen
+Personenwagen oder Lastwagen,
+je Stunde
+0.24.8
 Streuer für geländegängigen
 Personenwagen oder Lastwagen,
 je Stunde
@@ -314,16 +317,14 @@ verkehrsabhängig, je Tag
 0.27.2
 Verkehrsregelungsanlage
 verkehrsabhängig, je Monat
-0.28 Materialzuschläge
-0.29 Deckbelagsarbeiten
-0.29.1
-Asphaltbeton 11; bis 10 m2, je m2
 
 Anhang 265.51
 
-0.24.8
+0.24.7
 
-Stand: 1. Januar 2019
+Stand: 15. Januar 2020
+
+40.–
 
 35.–
 30.–
@@ -357,8 +358,6 @@ Stand: 1. Januar 2019
 
 37.–
 900.–
-15 % auf Einstandspreis
-260.–
 
 7
 
@@ -366,6 +365,12 @@ Stand: 1. Januar 2019
 
 Gebührenverordnung
 
+0.28 Materialzuschläge
+15 % auf Einstandspreis
+0.29 Deckbelagsarbeiten
+0.29.1
+Asphaltbeton 11; bis 10 m2, je m2
+260.–
 0.29.2
 Asphaltbeton 11; 10-50 m2, je m2
 200.–
@@ -412,17 +417,16 @@ gesicherte Baugrubenwand
 (gemessen ab OK Baugrubensohle
 bis OK Trottoir- oder Strassenfläche)
 20.–
-0.31 Entschädigung bei der Verpachtung von kantonalem Grund und Boden:
+0.314 Entschädigung bei der Verpachtung / Vermietung von
+kantonalem Grund und Boden, pro Jahr:
 0.31.1
-Je m2 Grünfläche oder
-Trockenplätze für Boote
+je m2 Grünfläche, die als solche genutzt werden
 1.–
 0.31.2
-Je m2 befestigte Flächen
+je m2 übrige Flächen
 5.–
 0.31.3
-Je m2 befestigte Flächen für
-eine industrielle oder
+je m2 für industrielle oder
 gewerbliche Nutzung
 10.–
 
@@ -433,25 +437,27 @@ gewerbliche Nutzung
 
 STAAT, VOLK, BEHÖRDEN
 Bürgerrechtsgesetzgebung
-Gemeinde
 (NG 121.1)
+
+Gemeinde
+
+Kanton
+
+Gebührenverordnung
+
+1.2
+
+Anhang 265.51
+
 1.1.1 Einbürgerung von
 Ausländerinnen oder Ausländern
 1.1.1.1
 Volljährige
 Einzelperson
-1‘400.– bis 1‘600.–
-
-Kanton
-
-900.– bis 1'200.–
-
-Gebührenverordnung
-
-Anhang 265.51
-
+1‘400.– bis 1‘600.– 900.– bis 1'200.–
 Gemeinde
 Kanton
+1.1.1.2
 Minderjährige
 Einzelperson
 1‘060.– bis 1‘260.– 700.– bis 1'000.–
@@ -532,27 +538,30 @@ Wohnsitzbestätigung
 1.2.1.4
 Lebensbestätigung
 10.–
-1.2.1.5
-Postzustellung, Nachbehandlung
-vernachlässigter Meldungen und
-Nachsendung hinterlegter Schriften
-20.–
-bis
-100.–
-Ausländergesetzgebung (NG 122.2)
-1.3.1 Wohnsitzbestätigung
-20.–
-1.1.1.2
 
-1.2
-
-1.3
-
-Stand: 1. Januar 2019
+Stand: 15. Januar 2020
 
 9
 
 265.51 Anhang
+1.2.1.5
+
+1.3
+
+2
+2.1
+
+10
+
+Postzustellung, Nachbehandlung
+vernachlässigter Meldungen und
+Nachsendung hinterlegter Schriften
+Ausländergesetzgebung (NG 122.2)
+1.3.14 Wohnsitzbestätigung
+1.3.1.1
+aktuelle
+1.3.1.2
+für Bürgerrechtsnachweis
 1.3.2 Abmeldung
 1.3.3 Lebensbestätigung
 1.3.4 weitere Bescheinigungen
@@ -564,7 +573,7 @@ mit Namensänderung
 1.3.6 Wegweisungs-, Ausweisungs-,
 Entzugs- oder Widerrufsverfügungen,
 deren Androhung sowie Verwarnungen
-1.3.7 Verfügungen betreffend
+1.3.74 Verfügungen betreffend
 Zwangsmassnahmen
 1.3.8 arbeitsmarktliche Verfügungen
 1.3.8.1
@@ -587,17 +596,24 @@ bei Personen aus dem Asylbereich
 Verlängerung einer bestehenden
 Bewilligung
 
-2
-2.1
-
-10
-
 Gebührenverordnung
+
+20.–
+
+bis
+
+20.–
+
+bis
 
 5.–
 
 bis
 
+100.–
+
+20.–
+50.–
 20.–
 10.–
 40.–
@@ -610,7 +626,7 @@ bis
 
 950.–
 
-50.–
+0.–
 
 bis
 
@@ -627,7 +643,6 @@ bis
 600.–
 100.–
 gebührenfrei
-100.–
 
 ZIVILRECHT, STRAFRECHT, RECHTSPFLEGE, VOLLZUG
 Amtshandlungen, Dienstleistungen, Verfügungen oder Entscheide,
@@ -639,31 +654,17 @@ als kommunale Teilungsbehörde
 bei der Anmeldung zum Erbgang
 50.–
 bis
-100.–
 2.1.1.2
 Hinterlegung eines Vorsorgeauftrags
-60.–
 2.1.1.3
 Hinterlegung einer Verfügung von
 Todes wegen
+
+100.–
+
+100.–
 60.–
-2.1.2 die Kindes- und
-Erwachsenenschutzbehörde
-2.1.2.1
-im Allgemeinen
-150.–
-bis
-2'000.–
-2.1.2.2
-Entgegennahme von Erklärungen
-und Ausstellen von Bescheinigungen wie insbesondere Handlungsfähigkeitszeugnissen
-20.–
-bis
-200.–
-2.1.3 das Amtsnotariat
-20.–
-bis
-500.–
+60.–
 
 Gebührenverordnung
 
@@ -677,6 +678,20 @@ Gebührenverordnung
 
 Anhang 265.51
 
+2.1.2 die Kindes- und
+Erwachsenenschutzbehörde
+2.1.2.1
+im Allgemeinen
+150.–
+bis
+2.1.2.2
+Entgegennahme von Erklärungen
+und Ausstellen von Bescheinigungen wie insbesondere Handlungsfähigkeitszeugnissen
+20.–
+bis
+2.1.3 das Amtsnotariat
+20.–
+bis
 2.1.4 die Justiz- und Sicherheitsdirektion
 150.–
 bis
@@ -724,18 +739,13 @@ Bei Tauschgeschäften ist die Gebühr für jeden
 Tauschgegenstand besonders zu berechnen. In
 Fällen gemäss Art. 103 FusG (SR 221.301) richtet
 sich die die Gebühr nach dem Zeitaufwand.
-2.6.1.2
-Teilung (Parzellierung) oder Vereinigung von
-Grundstücken
-½ ‰ der Güterschatzung
-im Minimum je neues Grundstück
-im Maximum je neues Grundstück
-Ist die Teilung (Parzellierung) oder Vereinigung
-mit einer Handänderung gemäss Ziff. 2.6.1.1
-verbunden, entfällt diese Gebühr.
 
-Stand: 1. Januar 2019
+Stand: 15. Januar 2020
 
+2'000.–
+
+200.–
+500.–
 2‘000.–
 2‘000.–
 40.–
@@ -752,17 +762,23 @@ Stand: 1. Januar 2019
 200.–
 8’000.–
 
-200.–
-8’000.–
-
 11
 
 265.51 Anhang
 
 Gebührenverordnung
 
-2.6.1.3
+2.6.1.2
 
+Teilung (Parzellierung) oder Vereinigung von
+Grundstücken
+½ ‰ der Güterschatzung
+im Minimum je neues Grundstück
+im Maximum je neues Grundstück
+Ist die Teilung (Parzellierung) oder Vereinigung
+mit einer Handänderung gemäss Ziff. 2.6.1.1
+verbunden, entfällt diese Gebühr.
+2.6.1.3
 Aufteilung eines Grundstückes in Stockwerkeigentum
 oder Miteigentum
 ½ ‰ der Güterschatzung
@@ -807,17 +823,6 @@ im Maximum
 Änderung oder Umwandlung der Pfandart
 1 ‰ der Pfandsumme
 im Minimum
-2.6.3.3
-Ausfertigung eines Schuldbriefes oder eines
-Grundbuchauszuges über die Eintragung einer
-Grundpfandverschreibung, einschliesslich Formular
-2.6.3.4
-Zerlegung eines Pfandrechtes, Aufteilung auf mehrere
-Liegenschaften, Pfandaustausch, je neu ausgefertigten
-Pfandtitel
-2.6.3.5
-Zusammenzug mehrerer Pfandtitel oder
-Grundpfandverschreibungen in ein Pfandrecht, je Titel
 
 12
 
@@ -828,6 +833,9 @@ Grundpfandverschreibungen in ein Pfandrecht, je Titel
 8’000.–
 
 200.–
+8’000.–
+
+200.–
 50.–
 30.–
 
@@ -842,152 +850,180 @@ Grundpfandverschreibungen in ein Pfandrecht, je Titel
 
 100.–
 
-100.–
-
-100.–
-100.–
-
 Gebührenverordnung
 
 Anhang 265.51
 
-2.6.3.6
+2.6.3.3
 
+Ausfertigung eines Schuldbriefes oder eines
+Grundbuchauszuges über die Eintragung einer
+Grundpfandverschreibung, einschliesslich Formular
+2.6.3.4
+Zerlegung eines Pfandrechtes, Aufteilung auf mehrere
+Liegenschaften, Pfandaustausch, je neu ausgefertigten
+Pfandtitel
+2.6.3.5
+Zusammenzug mehrerer Pfandtitel oder
+Grundpfandverschreibungen in ein Pfandrecht, je Titel
+2.6.3.6
 Pfandvermehrung oder Pfandentlassung,
 je Pfandrecht
-30.–
 im Maximum je Grundstück
-300.–
 2.6.3.7
 Neuausfertigung eines Titels anstelle eines kraftlos
 erklärten, beschädigten oder unübersichtlich
 gewordenen Pfandtitels
-100.–
 2.6.3.8
 Einschreibung im Gläubigerregister, je Pfandrecht
-30.–
 2.6.3.9
 Umwandlung innerhalb der gleichen Pfandart
 je Pfandrecht
-50.–
 im Maximum je Grundstück
-300.–
 2.6.3.10 Alle übrigen Eintragungen, wie Reduktion der
 Pfandsumme, Änderung der Bestimmungen
 über Verzinsung oder Rückzahlung, Änderung
 des Ranges oder des Vorganges, Rangvorstellung
 von Dienstbarkeiten oder Grundlasten,
 je Pfandrecht
-30.–
 2.6.4 Vormerkungen
 2.6.4.1
 Vormerkung eines Kaufs– oder Rückkaufsrechtes
-200.–
 2.6.4.2
 Alle übrigen Vormerkungen
-50.–
 im Maximum je Anmeldung
-300.–
 2.6.5 Anmerkungen
 2.6.5.1
 Anmerkung von Zugehör
-200.–
 2.6.5.2
 Alle übrigen Anmerkungen
-30.–
 im Maximum je Anmeldung
-300.–
 2.6.6 Löschungen
 2.6.6.1
 Löschung eines Grundbuchblattes
-50.–
 2.6.6.2
 Löschung einer Dienstbarkeit, einer Grundlast oder
-30.–
 eines Pfandrechtes
-300.–
 2.6.6.3
 Alle übrigen Löschungen
-30.–
 im Maximum je Anmeldung
-300.–
 2.6.7 Einzelabfrage Grundbuchauszug, soweit
 nicht Pauschalgebühr nach Ziffer 2.6.8
 2.6.7.1
 Elektronisch
-20.–
 2.6.7.2
 Physisch
-30.–
 2.6.8 Pauschalgebühr je Jahr für elektronische Auszüge
 mit unbeschränktem Zugriff
-2.6.8.1
-Banken
-0.005 ‰ des Hypothekarvolumens
-im Kanton, im Minimum Fr. 2'000.2.6.8.2
-im Hypothekar0.005 ‰ des Hypothekarvolumens
-geschäft tätige
-im Kanton, im Minimum Fr. 2‘000.Versicherungen
-2.6.8.3
-Pensionskassen
-Fr. 1.- je aktivversicherte Person mit
-Wohnsitz im Kanton, im Minimum Fr. 2'000.-
 
-Stand: 1. Januar 2019
+Stand: 15. Januar 2020
+
+100.–
+
+100.–
+100.–
+30.–
+300.–
+
+100.–
+30.–
+50.–
+300.–
+
+30.–
+200.–
+50.–
+300.–
+200.–
+30.–
+300.–
+50.–
+30.–
+300.–
+30.–
+300.–
+
+20.–
+30.–
 
 13
 
 265.51 Anhang
+2.6.8.1
+
+Banken
+
+2.6.8.2
+
+im Hypothekargeschäft tätige
+Versicherungen
+Pensionskassen
+
+2.6.8.3
 
 2.7
 
 2.8
 
-2.9
-
 14
-
-2.6.8.4
-
-Anwälte / Urkundspersonen
-
-2.6.8.5
-
-Private / Dritte
 
 Gebührenverordnung
 
-Fr. 2‘000.- je Anwalt / Urkundsperson
+0.005 ‰ des Hypothekarvolumens
+im Kanton, im Minimum Fr. 2'000.0.005 ‰ des Hypothekarvolumens
+im Kanton, im Minimum Fr. 2‘000.-
+
+Fr. 1.- je aktivversicherte Person mit
+Wohnsitz im Kanton, im Minimum Fr. 2'000.2.6.8.4
+Anwälte / UrkundsFr. 2‘000.- je Anwalt / Urkundsperson
+personen
 (Fr. 500.- für jeden weiteren Anwalt / jede
 weitere Urkundsperson im gleichen Büro)
+2.6.8.5
+Private / Dritte
 Fr. 1‘000.- bis Fr. 3‘000.(je nach Nutzungsintensität)
-
 Anwaltsgesetzgebung (NG 267.1)
 2.7.1 Eintrag oder Löschung im Anwaltsregister oder in der öffentlichen Liste
+100.–
 2.7.2 Entscheid über die Zulassung zum
 Eignungsgespräch, zur Anwalts- oder
 Eignungsprüfung
+400.–
 2.7.3 für jede Klausurarbeit
+500.–
 2.7.4 für die mündliche Prüfung
+1‘200.–
 2.7.5 für das Eignungsgespräch
 600.–
+bis
+1‘000.–
 2.7.6 für das Disziplinarverfahren
 400.–
+bis
+3‘000.–
 2.7.7 bei der Wiederholung von Prüfungsteilen werden die gleichen Gebühren
 erhoben
 2.7.8 für alle anderen Amtshandlungen,
 Dienstleistungen, Verfügungen und
 Entscheide der Anwaltskommission
 100.–
+bis
+3‘000.–
 Beurkundungsgesetzgebung (NG 268.1)
 (Gebühren im Zusammenhang mit der Beurkundungsprüfung
 sind vorschussweise zu entrichten)
 2.8.1 Entscheid über die Zulassung
 200.–
+bis
+300.–
 2.8.2 für die schriftliche Prüfung
 300.–
+bis
+600.–
 2.8.3 für die mündliche Prüfung
 400.–
+bis
+800.–
 2.8.4 bei der Wiederholung einer ganzen
 Prüfung werden die gleichen
 Gebühren erhoben
@@ -997,62 +1033,53 @@ Beurkundungskommission
 die Gebühren entsprechend fest
 2.8.6 Disziplinarverfahren
 400.–
-2.8.7 für alle anderen Amtshandlungen,
-Dienstleistungen, Verfügungen
-und Entscheide der Beurkundungskommission
-100.–
-Strafvollzug (NG 273.3)
-
-100.–
-
 bis
-bis
-
-400.–
-500.–
-1‘200.–
-1‘000.–
-3‘000.–
-
-bis
-
-3‘000.–
-
-bis
-bis
-bis
-
-300.–
-600.–
-800.–
-
-bis
-
-3‘000.–
-
-bis
-
 3‘000.–
 
 Gebührenverordnung
 
-2.9.1 Tagessätze für Unterbringung,
-Verpflegung und Betreuung von
-Straf-, Massnahme- und Untersuchungsgefangenen richten sich nach
-den Ansätzen der Konkordatskonferenz über die Planung
-im Strafvollzugswesen der
-Nordwest- und Innerschweiz
-2.9.2 Die Tagessätze für Polizeigewahrsam
-richten sich nach den Ansätzen der
-Konkordatskonferenz über die Planung
-im Strafvollzugswesen der Nordwestund Innerschweiz betreffend die Untersuchungshaft und deren Zusatzkosten
-2.9.3 Vorbereitungs-, Ausschaffungsoder Durchsetzungshaft, je Tag
-2.9.4 je externe Einzelverpflegung
-2.9.5 für Zwischenaufenthalte im Gefängnis
-von weniger als vier Stunden Dauer
-2.9.6 Kostenanteil der verurteilten Person
-bei Halbgefangenschaft oder
-tageweisem Vollzug, je Tag
+Anhang 265.51
+
+2.8.7 für alle anderen Amtshandlungen,
+Dienstleistungen, Verfügungen
+und Entscheide der Beurkundungskommission
+100.–
+bis
+3‘000.–
+2.94 Straf- und Massnahmenvollzug (NG 273.3)
+Die vom Vollzugs- und Bewährungsdienst in Rechnung zu stellenden
+Kostenbeteiligungen richten sich nach der Kostgeldliste (Vollzugskostenund Gebührentarif) des Strafvollzugskonkordates der Nordwest- und
+lnnerschweizer Kantone, wobei beim Kostenrahmen der Maximalansatz
+zu verwenden ist.
+2.104 Gefängnis (NG 273.4)
+Tagessätze für:
+2.10.1 Polizeigewahrsam, vorläufige
+Festnahme, Untersuchungs- und
+Sicherheitshaft, Auslieferungshaft
+200.–
+bis
+300.–
+2.10.2 Normalvollzug, Ersatzfreiheitsstrafen
+230.–
+bis
+330.–
+2.10.3 Massnahmenvollzug
+230.–
+bis
+330.–
+2.10.4 Halbgefangenschaft
+130.–
+bis
+230.–
+2.10.5 Vorbereitungs-, Ausschaffungs- und
+Durchsetzungshaft
+200.–
+bis
+300.–
+2.10.6 Substitutionsbehandlung
+23.–
+bis
+40.–
 
 3
 3.1
@@ -1087,30 +1114,7 @@ ausserkantonale Schule
 3.2.2.8
 4 Führer
 
-Stand: 1. Januar 2019
-
-Anhang 265.51
-
-140.–
-15.–
-
-bis
-bis
-
-220.–
-20.–
-
-80.–
-
-bis
-
-100.–
-
-25.–
-
-bis
-
-30.–
+Stand: 15. Januar 2020
 
 100.–
 75.–
@@ -1224,6 +1228,7 @@ Gebührenverordnung
 
 4
 4.1
+
 4.2
 
 4.3
@@ -1233,74 +1238,57 @@ Dienstleistungen bei der Einsichtnahme in Archivgut,
 im Minimum
 Bewilligung gemäss Naturschutzgesetzgebung (NG 331.1)
 
+MILITÄR, ZIVILSCHUTZ4
+Militärgesetzgebung (NG 411.1)
+4.1.1 Dienstbüchlein-Duplikat
+4.1.2 Waffenplatz
+Unterkünfte, Arbeits-/Theorieräume,
+Ausbildungsplätze, Mehrzweckhalle,
+Fitnessraum sowie Magazine
+4.1.3 zusätzliche Leistungen, je Stunde
+4.1.3.1
+ausserordentlicher Betreuungs-,
+Einrichtungs- oder Reinigungsaufwand
+4.1.3.2
+Aufwand Securitas bei Nacht- und
+Wochenendbelegung,
+je Kontrollgang
+4.1.4 zusätzliche Leistungen Wäsche,
+je Wäschesack
+Zentrum Bevölkerungsschutz
+4.2.1 Ausbildungsparcours
+4.2.2 Brandkojen
+4.2.3 Trocknungsraum
+4.2.4 Garderobe/Duschen
+Parkplätze für Waffenplatz
+4.3.1 oberirdisch (Tarif täglich 24 Stunden)
+4.3.1.1
+PW bis 30 Minuten
+4.3.1.2
+bis 60 Minuten
+4.3.1.3
+bis 90 Minuten
+4.3.1.4
+bis 120 Minuten
+4.3.1.5
+jede weitere Stunde
+4.3.1.6
+Tagespauschale
+4.3.1.7
+Gebühr bei Ticketverlust
+4.3.2 Busse/Lastwagen
+
+4.3.3 Parkplatz Landgemeindeplatz P1 und
+Parkplätze Wiler Allmend P2/P3/P4,
+ganzer Platz je Anlass
+
+Stand: 15. Januar 2020
+
 Anhang 265.51
 
 nach Zeitaufwand
 200.–
 100.–
-
-MILITÄR, ZIVILSCHUTZ
-Dienstbüchlein-Duplikat
-Unterkunft inkl. Bettwäsche (je Nacht):
-Bei Einzel- oder Doppelzimmern werden die
-Preise je Person und Nacht, bei den Mehrbettzimmern je Zimmer und Nacht berechnet. 1./2. Nacht
-4.2.1 Kursgebäude
-4.2.1.1
-Einzelzimmer, mit Dusche/WC;
-ohne Bedienung
-65.–
-4.2.1.2
-Doppelzimmer, mit Dusche/WC;
-ohne Bedienung
-55.–
-4.2.2 Kaserne
-4.2.2.1
-Einzelzimmer, Dusche nicht im
-Zimmer; ohne Bedienung
-45.–
-4.2.2.2
-Doppelzimmer, Dusche nicht im
-Zimmer; ohne Bedienung
-40.–
-4.2.2.3
-Zimmer mit 6 Betten, Dusche/WC
-nicht im Zimmer; ohne Bedienung
-155.–
-4.2.2.4
-Zimmer mit 7 Betten, Dusche/WC
-nicht im Zimmer; ohne Bedienung
-180.–
-4.2.3 Lehrgebäude
-4.2.3.1
-Einzelzimmer, mit Dusche/WC,
-ohne Bedienung
-60.–
-4.2.3.2
-Doppelzimmer, mit Dusche/WC,
-ohne Bedienung
-50.–
-4.2.4 Camp
-4.2.4.1
-Einzelzimmer (Container),
-Dusche/WC nicht im Zimmer;
-ohne Bedienung
-35.–
-4.2.4.2
-Doppelzimmer (Container),
-Dusche/WC nicht im Zimmer;
-ohne Bedienung
-30.–
-Arbeits- oder Theorieräume, je
-Halbtag
-4.3.1 Kursgebäude
-4.3.1.1
-Plenarsaal
-375.–
-4.3.1.2
-Sitzungszimmer
-60.–
-
-Stand: 1. Januar 2019
 
 bis
 
@@ -1308,201 +1296,117 @@ bis
 
 100.–
 
-ab 3. Nacht
-
-59.–
-50.–
-
-41.–
-37.–
-140.–
-165.–
-
-54.–
-45.–
-
-32.–
-
-27.–
-ganzer Tag
-500.–
-80.–
-
-17
-
-265.51 Anhang
-4.3.1.3
-Büro
-4.3.1.4
-Funkführungsraum
-4.3.1.5
-Essraum (klein/gross)
-4.3.2 Kaserne
-4.3.2.1
-Ess- oder Theorieraum gross
-4.3.2.2
-Ess- oder Theorieraum klein
-4.3.2.3
-Sitzungszimmer
-4.3.2.4
-Büro
-
-4.4
-
-4.5
-4.6
-
-18
-
-4.3.3 Lehrgebäude
-4.3.3.1
-Hörsaal
-4.3.3.2
-Klassenzimmer
-4.3.4. Camp, Theorieraum
-4.3.5. Gnappiried, Theorieraum
-4.3.6 Zentrum Bevölkerungsschutz
-4.3.6.1
-Plenarsaal
-4.3.6.2
-Klassenzimmer
-4.3.7. Kommandogebäude, Theorieraum
-Schulungstrakt
-4.3.8 Rabatt für die kantonale und die
-kommunale Verwaltung, für die
-Samaritervereine Nidwalden sowie
-für die Jugend + Sport-Anlässe
-(Grundausrüstung: audiovisuelle Mittel
-sind grundsätzlich vorhanden)
-Ausbildungsplätze, je
-4.4.1 Kleine Allmend, Fussballplatz
-4.4.2 Zentrum Bevölkerungsschutz
-4.4.2.1
-Ausbildungsparcours
-4.4.2.2
-Brandkojen
-4.4.2.3
-Trocknungsraum
-4.4.2.4
-Garderobe/Duschen
-4.4.3 Rabatt für die kantonale und die
-kommunale Verwaltung, für die
-Samaritervereine Nidwalden sowie
-für die Jugend + Sport-Anlässe
-Parkplätze, je Anlass und Tag
-Mehrzweckhalle/Fitnessraum/Magazine, je
-4.6.1 Halle (bei regelmässiger Belegung)
-4.6.2 Halle (für Einzelanlässe)
-4.6.3 Fitnessraum
-4.6.4 Magazine
-
-Gebührenverordnung
-
-60.–
-150.–
-260.–
-
-80.–
-200.–
-350.–
-
-260.–
-110.–
-60.–
-60.–
-
-350.–
-150.–
-80.–
-80.–
-
-375.–
-120.–
-150.–
-75.–
-
-500.–
-160.–
-200.–
-100.–
-
-225.–
-120.–
+bis
 
 300.–
-160.–
 
-150.–
+gemäss Preisliste
+der armasuisse über
+Kurzvermietungen
 
-200.–
+100.–
+
+40.–
 
 Stunde
-30.–
+100.–
+50.–
 
-50 %
+10.–
 Tag
-300.–
-
-100.–
-50.–
-
-Stunde
-30.–
-30.–
-
 800.–
 400.–
 50.–
 100.–
 
-50 %
-100.–
-Tag
-1000.–
-250.–
-100.–
+gebührenfrei
+0.50
+1.–
+1.50
+0.50
+5.–
+30.–
+Tagespauschale gemäss Preisliste
+der armasuisse
+ganzer Tag: 400.–
+halber Tag: 200.–
 
-Gebührenverordnung
+17
 
-Anhang 265.51
+265.51 Anhang
 
-4.6.5 Rabatt für die kantonale und die
-kommunale Verwaltung, für die
-Samaritervereine Nidwalden sowie
-für die Jugend + Sport-Anlässe
-4.7
-
-4.8
-4.9
+4.4
 
 5
 5.1
 
 5.2
 
-5.3
+18
 
-5.4
+Gebührenverordnung
 
-zusätzliche Leistungen je Stunde
-4.7.1 ausserordentlicher Betreuungs-, Einrichtungs- oder Reinigungsaufwand
-4.7.2 Aufwand Securitas bei Nacht- und
-Wochenendbelegung je Kontrollgang
-zusätzliche Leistungen
-Wäsche, je Wäschesack
-Bevölkerungsschutz
-4.9.1 Prüfung, Genehmigung oder Abnahme
+4.3.4 Tiefgarage Normaltarif täglich 7.00 bis
+18.00 Uhr
+4.3.4.1
+PW bis 30 Minuten
+4.3.4.2
+bis 60 Minuten
+4.3.4.3
+bis 90 Minuten
+4.3.4.4
+bis 120 Minuten
+4.3.4.5
+jede weitere Stunde
+4.3.5 Tiefgarage Nachttarif täglich 7.00 bis
+18.00 Uhr
+4.3.5.1
+PW bis 60 Minuten
+4.3.5.2
+bis 90 Minuten
+4.3.5.3
+bis 120 Minuten
+4.3.5.4
+jede weitere Stunde
+4.3.6 Tagespauschale
+4.3.7 Gebühr bei Ticketverlust
+Zivilschutzgesetzgebung (NG 421.1)
+4.4.1 Prüfung, Genehmigung oder Abnahme
 von Schutzraumprojekten
-4.9.2 Nachkontrollen
-4.9.3 Befreiungsverfügung betreffend
+4.4.2 Nachkontrolle
+4.4.3 Befreiungsverfügung betreffend
 Schutzraumbaupflicht
-4.9.4 Verfügung zur Leistung eines
-Ersatzbeitrages
-4.9.5 Pauschalgebühr für die administrative
-Bearbeitung oder Bereitstellung von
-Zivilschutzmaterial zur leihweisen Abgabe an Dritte
-4.9.6 Pauschalgebühr für die Verwarnung
-bei Straffällen
+4.4.4 Verfügung betreffend Leistung
+eines Ersatzbeitrages
+4.4.5 Administrativgebühr für Bearbeitung
+oder Bereitstellung von Zivilschutzmaterial zur leihweisen Abgabe an Dritte
+4.4.6 Gebühr für die Einvernahme bei
+Straffällen
+4.4.7 Gebühr für die Verwarnung bei
+Straffällen
+4.4.8 Zivilschutzeinsatz zu Gunsten von
+Veranstaltungen
+4.4.8.1
+Erstellen Leistungsvereinbarung
+mit Veranstalter
+4.4.8.2
+Einsatz an Wochenend- und
+Feiertagen, je Manntag
+
+150.–
+150.–
+
+bis
+bis
+
+300.–
+300.–
+
+100.–
+
+bis
+
+200.–
 
 FINANZEN
 Schatzungen für landwirtschaftliche Grundstücke im Sinne des Bundesgesetzes über
@@ -1510,41 +1414,6 @@ das bäuerliche Bodenrecht
 Revisionsschatzungen auf eigenes Begehren,
 Schatzungswert
 5.2.1 bis Fr. 500‘000.–
-5.2.2 von Fr. 500‘000.– bis Fr. 1‘000‘000.–
-5.2.3 über Fr. 1‘000‘000.–
-Schatzungen gemäss ZGB (SR 210) sowie
-Verkehrswertschatzungen; Schatzungswert
-5.3.1 bis Fr. 500‘000.–
-5.3.2 von Fr. 500‘000.– bis Fr. 1‘000‘000.–
-5.3.3 über Fr. 1‘000‘000.–
-Zusatzgebühr für ausführlichen Bericht
-
-Stand: 1. Januar 2019
-
-50 %
-
-100.–
-40.–
-10.–
-
-150.–
-150.–
-
-bis
-bis
-
-300.–
-300.–
-
-100.–
-
-bis
-
-200.–
-100.–
-
-50.–
-100.–
 
 300.–
 
@@ -1553,35 +1422,39 @@ bis
 1‘500.–
 
 200.–
-300.–
-400.–
 
-bis
-bis
 bis
 
 500.–
-800.–
-4‘000.–
 
-250.–
-400.–
-500.–
+gebührenfrei
+1.–
+2.–
+3.–
+1.–
+
+0.50
+1.–
+1.50
+0.50
+12.–
+30.–
+
+100.–
+
+100.–
+50.–
+100.–
+
 200.–
+50.–
 
-bis
-bis
-bis
-bis
+Gebührenverordnung
 
-600.–
-1‘000.–
-5‘000.–
-800.–
+5.3
 
-19
+5.44
 
-265.51 Anhang
 6
 6.1
 
@@ -1592,11 +1465,73 @@ bis
 
 6.6
 
-6.7
+5.2.2 von Fr. 500‘000.– bis Fr. 1‘000‘000.–
+5.2.3 über Fr. 1‘000‘000.–
+Schatzungen gemäss ZGB (SR 210) sowie
+Verkehrswertschatzungen; Schatzungswert
+5.3.1 bis Fr. 500‘000.–
+5.3.2 von Fr. 500‘000.– bis Fr. 1‘000‘000.–
+5.3.3 über Fr. 1‘000‘000.–
+Zusatzgebühr für ausführlichen
+Schatzungsbericht
 
-20
+Anhang 265.51
+300.–
+400.–
 
-Gebührenverordnung
+bis
+bis
+
+800.–
+4‘000.–
+
+250.–
+400.–
+500.–
+
+bis
+bis
+bis
+
+600.–
+1‘000.–
+5‘000.–
+
+200.–
+
+bis
+
+2’000.–
+
+bis
+
+20'000.–
+
+bis
+
+20'000.–
+
+bis
+
+10'000.–
+
+bis
+
+20'000.–
+
+bis
+
+1'000.–
+
+bis
+bis
+
+400.–
+1'000.–
+
+bis
+
+500.–
 
 BAU, STRASSEN, WASSER, ENERGIE, VERKEHR
 Planungs- und Baugesetzgebung
@@ -1635,80 +1570,35 @@ allgemeine Kontrollkosten
 6.6.4 Erfordert die Kontrolle einer Anlage
 einen Mehraufwand, wird dieser dem
 Betriebsinhaber zum Selbstkostenpreis zusätzlich in Rechnung gestellt.
+
+Stand: 15. Januar 2020
+
+19
+
+265.51 Anhang
+6.7
+
+6.8
+
+7
+7.1
+
+20
+
 Schifffahrt (NG 654.1)
 6.7.1 Bewilligung für Versuchsfahrten und
 nautische Veranstaltungen
-100.–
 6.7.2 Kennzeichnung oder Abnahme nicht
 öffentlicher Häfen oder Landestellen,
 je Bewilligung
-250.–
 6.7.3 Sondertransport, je Bewilligung
-60.–
 6.7.4 Ausnahmebewilligung gemäss
 Art. 163 Abs. 1 lit. c-i und Art. 166
 Abs. 3 BSV (SR 747.201.1),
 je Bewilligung
-250.–
 6.7.5 andere, nicht ausdrücklich genannte
 Bewilligungen
-50.–
-
-bis
-
-20'000.–
-
-bis
-
-20'000.–
-
-bis
-
-10'000.–
-
-bis
-
-20'000.–
-
-bis
-
-1'000.–
-
-bis
-bis
-
-400.–
-1'000.–
-
-bis
-
-500.–
-
-bis
-
-1'000.–
-
-bis
-bis
-
-350.–
-600.–
-
-bis
-
-350.–
-
-bis
-
-300.–
-
-Gebührenverordnung
-
-6.7.6
-
-6.8
-
-polizeiliche Briefzustellung auf
+6.7.6 polizeiliche Briefzustellung auf
 Anordnung der Zulassungs- oder
 Administrativbehörde
 6.7.7 Entzug von Kontrollschildern,
@@ -1718,9 +1608,34 @@ der Zulassungs- oder Administrativbehörde
 Verfügungen gemäss Luftfahrtgesetzgebung
 (NG 655.1)
 
-Anhang 265.51
+Gebührenverordnung
 
-Stand: 1. Januar 2019
+100.–
+
+bis
+
+1'000.–
+
+250.–
+60.–
+
+bis
+bis
+
+350.–
+600.–
+
+250.–
+
+bis
+
+350.–
+
+50.–
+
+bis
+
+300.–
 
 60.–
 
@@ -1740,28 +1655,18 @@ bis
 
 2000.–
 
-21
-
-265.51 Anhang
-7
-7.1
-
-22
-
-Gebührenverordnung
-
 GESUNDHEIT, UMWELTSCHUTZ, ARBEIT, SOZIALE SICHERHEIT
 Gesundheitsgesetzgebung (NG 711.1)
-7.1.1 Berufsausübungsbewilligung für
+7.1.14 Berufsausübungsbewilligung für
 Gesundheitsfachpersonen
-500.–
+350.–
 bis
 1‘200.–
 7.1.2 Bewilligung der Stellvertretungen
 von Gesundheitsfachpersonen
-300.–
+350.–
 bis
-800.–
+1200.–
 7.1.3 Bewilligungsverlängerung gemäss
 Art. 27 Abs. 1 Ziff. 2 Gesundheitsgesetz (GesG)
 250.–
@@ -1788,48 +1693,35 @@ institutionelle Leistungserbringer
 300.–
 bis
 5‘000.–
+
+Gebührenverordnung
+
+Anhang 265.51
+
 7.1.7.2
+
 An nicht institutionelle
 Leistungserbringer
-gebührenfrei
 7.1.8 Aushändigung oder Weiterleitung
 der Aufzeichnungen gemäss Art. 45
 Abs. 4 GesG auf Verlangen der
 Patientin oder des Patienten nach
 Ablauf der gesetzten Abholungsfrist,
 je Krankheitsgeschichte
-10.–
 7.1.9 Abgabe einer Unbedenklichkeitserklärung
-50.–
 7.1.10 Eintragung der 90-Tages-Bewilligung
 in das Medizinalberuferegister (Art. 35
 MedBG; SR 811.11)
-30.–
 7.1.11 Heilmittelkontrolle durch Kantonsapothekerin
 beziehungsweise Kantonsapotheker
 7.1.11.1 Grundgebühr für die Inspektion
 betreffend Arzneimittel bei
 Detailhandelsabgabestellen
-390.–
 7.1.11.2 Inspektion oder Bearbeitung
 Massnahmenplan (je Stunde)
-160.–
 7.1.11.3 Mahnung für nicht fristgerecht
 eingereichten Massnahmenplan
-30.–
-
-Gebührenverordnung
-
-Anhang 265.51
-
-7.1.11.4
-
-7.2
-
-8
-8.1
-
-Meldebestätigung für Arzneimittel
+7.1.11.4 Meldebestätigung für Arzneimittel
 nach eigener Formel (Hausspezialitäten)
 erstmalig / Änderung
 120.–
@@ -1849,43 +1741,28 @@ gemäss kantonaler Betäubungsmittelverordnung (NG 716.1)
 7.1.12.6 Bezug von Betäubungsmittelblöcken (je Block)
 7.1.13
 Ausstellen eines Leichenpasses
-Umwelt- und Gewässerschutz (NG 721.1 / 722.1)
-7.2.1 Bewilligungen, Zustimmungen, Verfügungen oder Begutachtungen gemäss
-Umwelt- und Gewässerschutzgesetz
+Bezug von eidgenössischen
+7.1.144
+Impfausweisen
+Bezug von internationalen
+7.1.154
+Impfausweisen, je Ausweis
+Tariffestsetzung gemäss KVG
+2'000.–
+7.1.164
+
+Stand: 15. Januar 2020
+
+gebührenfrei
+
+10.–
 50.–
-7.2.22 Gebührenvignetten für die
-administrativen Nebenkosten
-der Feuerungskontrolle
-20.–
-7.2.32 Aufgehoben
-7.2.42 Kontrollen und Nachkontrollen von
-Feuerungsanlagen
-7.2.5 Bewilligung zum Verbrennen von
-Wald-, Feld- oder Gartenabfällen
-50.–
-7.2.6 Vermietung oder leihweise Abgabe
-von Geräten (Rohrabdruckgerät,
-Tensiometer, andere Messgeräte)
-je Tag und Stück, je nach Gerät
-1.–
 
-WIRTSCHAFT
-Arbeitsgesetzgebung (NG 731.1)
-8.1.1 Plangenehmigung
-8.1.2 Betriebsbewilligung
+30.–
 
-8.1.3
-8.1.4
-
-Bewilligung zur Beschäftigung von
-Jugendlichen unter 15 Jahren
-Arbeitszeitbewilligung
-
-Stand: 1. Januar 2019
-
-100.–
-
-100.–
+390.–
+160.–
+30.–
 
 /
 
@@ -1911,22 +1788,70 @@ bis
 15.–
 30.–
 
+gebührenfrei
+
+bis
+
+2.50
+20'000.–
+
+21
+
+265.51 Anhang
+7.2
+
+8
+8.1
+
+Umwelt- und Gewässerschutz (NG 721.1 / 722.1)
+7.2.1 Bewilligungen, Zustimmungen, Verfügungen oder Begutachtungen gemäss
+Umwelt- und Gewässerschutzgesetz
+7.2.22 Gebührenvignetten für die
+administrativen Nebenkosten
+der Feuerungskontrolle
+7.2.32 Aufgehoben
+7.2.42 Kontrollen und Nachkontrollen von
+Feuerungsanlagen
+7.2.5 Bewilligung zum Verbrennen von
+Wald-, Feld- oder Gartenabfällen
+7.2.6 Vermietung oder leihweise Abgabe
+von Geräten (Rohrabdruckgerät,
+Tensiometer, andere Messgeräte)
+je Tag und Stück, je nach Gerät
+
+WIRTSCHAFT
+Arbeitsgesetzgebung (NG 731.1)
+8.1.1 Plangenehmigung
+8.1.2 Betriebsbewilligung
+
+Gebührenverordnung
+
+50.–
+
 bis
 
 20‘000.–
+
+20.–
 
 bis
 
 40.–
 
 nach Zeitaufwand
+50.–
+
 bis
 
 100.–
 
+1.–
+
 bis
 
 400.–
+
+100.–
 
 bis
 1‘000.–
@@ -1934,26 +1859,17 @@ die Hälfte des für die
 Plangenehmigung
 erhobenen Betrages
 
-bis
-
-100.–
-300.–
-
-23
-
-265.51 Anhang
-
-Gebührenverordnung
-
-8.1.5
+8.1.3
 
 8.2
 
-8.3
+22
 
-24
-
-Verfügung nach Art. 51 und 52 ArG
+Bewilligung zur Beschäftigung von
+Jugendlichen unter 15 Jahren
+8.1.44 Arbeitszeitbewilligung
+8.1.54 Zuschlag Dauerbewilligung mehrere Tage
+8.1.64 Verfügung nach Art. 51 und 52 ArG
 (SR 822.11)
 100.–
 Land- und Forstwirtschaftsgesetzgebung (NG 821.1 / 831.1)
@@ -1976,43 +1892,10 @@ oder Grundstückes
 8.2.6 Erlass einer Feststellungsverfügung
 nach Art. 84 BGBB (SR 211.412.11)
 50.–
-8.2.7 Überschreiten der Belastungsgrenze
-für Darlehen
-200.–
-8.2.8 Dienstleistungen und Verfügungen im
-Zusammenhang mit der Ausrichtung
-landwirtschaftlicher Direktzahlungen,
-je Betrieb
-20.–
-8.2.9 forstwirtschaftliche Bewilligung
-der Direktion
-150.–
-8.2.10 Bewilligung des Amtes für Wald
-und Energie unter Vorbehalt der
-Holzschlagbewilligung
-50.–
-8.2.11 Waldfeststellung, für die kein
-öffentliches Interesse besteht
-200.–
-8.2.12 Anordnung von Einschränkungen auf
-Waldstrassen oder Waldwegen
-100.–
-8.2.13 Verfügung der Einstellung
-unbewilligter Holzschläge
-150.–
-8.2.14 forstwirtschaftliche Verfügung bei
-mangelhafter Erfüllung oder Nichterfüllung von Aufgaben oder bei Zweckentfremdung, wenn Finanzhilfen oder
-Abgeltungen ausgerichtet worden sind
-200.–
-8.2.15 forstwirtschaftliche Anordnung der
-Wiederherstellung des gesetzlich
-vorgeschriebenen Zustandes
-150.–
-8.2.16 Zustimmung zu Waldunterabstand
-gemäss Art. 120 PBG (NG 611.1)
-50.–
-Jagdgesetzgebung (NG 841.1)
 
+100.–
+100.–
+50.–
 bis
 
 400.–
@@ -2041,60 +1924,43 @@ bis
 
 750.–
 
-bis
-
-750.–
-
-bis
-
-750.–
-
-bis
-
-1‘200.–
-
-bis
-
-1‘000.–
-
-bis
-
-1‘000.–
-
-bis
-
-500.–
-
-bis
-
-600.–
-
-bis
-
-2‘000.–
-
-bis
-
-1‘000.–
-
-bis
-
-500.–
-
 Gebührenverordnung
 
-8.3.1
-8.3.2
-8.3.3
+8.2.7
+
+8.3
 
 8.4
 
-9
-9.1
-
-Jagdlehrgang
-Jagdprüfung
-Erteilung oder Entzug von
+Überschreiten der Belastungsgrenze
+für Darlehen
+8.2.8 Dienstleistungen und Verfügungen im
+Zusammenhang mit der Ausrichtung
+landwirtschaftlicher Direktzahlungen,
+je Betrieb
+8.2.9 forstwirtschaftliche Bewilligung
+der Direktion
+8.2.10 Bewilligung des Amtes für Wald
+und Energie unter Vorbehalt der
+Holzschlagbewilligung
+8.2.11 Waldfeststellung, für die kein
+öffentliches Interesse besteht
+8.2.12 Anordnung von Einschränkungen auf
+Waldstrassen oder Waldwegen
+8.2.13 Verfügung der Einstellung
+unbewilligter Holzschläge
+8.2.14 forstwirtschaftliche Verfügung bei
+mangelhafter Erfüllung oder Nichterfüllung von Aufgaben oder bei Zweckentfremdung, wenn Finanzhilfen oder
+Abgeltungen ausgerichtet worden sind
+8.2.15 forstwirtschaftliche Anordnung der
+Wiederherstellung des gesetzlich
+vorgeschriebenen Zustandes
+8.2.16 Zustimmung zu Waldunterabstand
+gemäss Art. 120 PBG (NG 611.1)
+Jagdgesetzgebung (NG 841.1)
+8.3.1 Jagdlehrgang
+8.3.2 Jagdprüfung
+8.3.3 Erteilung oder Entzug von
 Bewilligungen aller Art, insbesondere
 der Jagdberechtigung
 8.3.4 Verzicht auf Jagdberechtigung
@@ -2109,44 +1975,70 @@ Gastgewerbegesetzgebung (NG 854.1)
 8.4.1
 Plangenehmigung
 im Minimum
-8.4.2
-Bewilligungserteilung
-8.4.3
-übrige Verfahren
 
 Anhang 265.51
 
-POLIZEI
-Polizeigesetzgebung (NG 911.1)
-9.1.1 Polizeipräsenz bei Einsargung
-und Einlöten eines Sarges
-sowie Abtransport
-9.1.2 Inanspruchnahme der Polizei
-für Zustellung
+Stand: 15. Januar 2020
 
-9.1.3 Benutzung von Fahrzeugen
-9.1.3.1
-Personenwagen
-je Kilometer
-im Minimum
-9.1.3.2
-Kleinbus
-je Kilometer
-im Minimum
+200.–
 
-9.1.3.3
+bis
 
-9.1.3.4
+750.–
 
-Motorrad
-je Kilometer
-im Minimum
-Motorboot
-je Minute
-im Minimum
+20.–
 
-Stand: 1. Januar 2019
+bis
 
+750.–
+
+150.–
+
+bis
+
+1‘200.–
+
+50.–
+
+bis
+
+1‘000.–
+
+200.–
+
+bis
+
+1‘000.–
+
+100.–
+
+bis
+
+500.–
+
+150.–
+
+bis
+
+600.–
+
+200.–
+
+bis
+
+2‘000.–
+
+150.–
+
+bis
+
+1‘000.–
+
+50.–
+
+bis
+
+500.–
 600.–
 300.–
 
@@ -2160,9 +2052,6 @@ bis
 
 100.–
 
-100.–
-100.–
-
 bis
 
 50.–
@@ -2170,9 +2059,36 @@ bis
 
 nach Zeitaufwand
 250.–
+
+23
+
+265.51 Anhang
+8.4.2
+8.4.3
+
+9
+9.1
+
+Bewilligungserteilung
+übrige Verfahren
+
+POLIZEI
+Polizeigesetzgebung (NG 911.1)
+9.1.1 Polizeipräsenz bei Einsargung
+und Einlöten eines Sarges
+sowie Abtransport
+9.1.2 Inanspruchnahme der Polizei
+für Zustellung
+
+Gebührenverordnung
+
+100.–
+100.–
+
 bis
+bis
+
 1'000.–
-bis
 500.–
 
 50.–
@@ -2187,20 +2103,23 @@ bis
 
 100.–
 
-1.50
-30.–
-2.–
-40.–
-
-1.–
-20.–
-5.–
-200.–
-
-25
-
-265.51 Anhang
-Einsatz eines Polizeihundes, je
+9.1.3 Benutzung von Fahrzeugen
+9.1.3.1
+Personenwagen
+je Kilometer
+im Minimum
+9.1.3.2
+Kleinbus
+je Kilometer
+im Minimum
+Motorrad
+je Kilometer
+im Minimum
+9.1.3.4
+Motorboot
+je Minute
+im Minimum
+9.1.4 Einsatz eines Polizeihundes, je
 Stunde,
 im Minimum
 9.1.5 Erstellen von Rapporten
@@ -2217,48 +2136,25 @@ Kopie eines Situationsplanes
 9.1.5.5
 Anfertigen einer Skizze, je Stunde
 im Minimum
-9.1.5.6
-Brennen einer CD/DVD, je Medium
-9.1.5.7
-Datensicherung Mobiltelefon:
-1. Datensicherung,
+9.1.5.64 Erstellen von Datenträgern, je
+Medium
+9.1.5.74 Datensicherung Smartphone und
+Navigation: 1. Datensicherung,
 jede weitere Datensicherung
-9.1.5.8
-Alkohol- oder Drogentest (je Test):
-- Verwendung Alcometer-Gerät
-- Verwendung Drugwipe
-- Verwendung beweissicheres
-Atemalkoholmessgerät
-9.1.5.9
-Vornahme einer Pneukontrolle
-mit Profilabdruck
-9.1.5.10 Verwendung Profilmessanlage
-oder Waage
-9.1.5.11 Kopie einer Verkehrsüberwachungsaufnahme, je Stunde
-im Minimum
-9.1.5.12 Abgabe einer Verkehrsweste
-9.1.5.13 Abgabe von Reservetreibstoff
-(5 Liter)
-9.1.5.14 leihweise Abgabe, je Tag
-- einer Signaltafel
-- einer Blinklampe
-- einer Stablampe
-- eines Absperrgitters
-9.1.5.15 Verwendung von Ölbinder,
-je Kessel
-9.1.5.16 Verwahrung eines Fahrzeuges auf
-dem Abstellplatz, je Tag
-9.1.5.17 Verwahrung eines Fahrzeuges in
-der Einstellhalle, je Tag
-9.1.5.18 Verwendung eines
-Metallsuchgerätes, je Tag
 
-Gebührenverordnung
+1.50
+30.–
+2.–
+40.–
 
-9.1.4
+9.1.3.3
 
-26
+24
 
+1.–
+20.–
+5.–
+200.–
 30.–
 100.–
 
@@ -2280,6 +2176,58 @@ bis
 50.–
 75.–
 50.–
+
+Gebührenverordnung
+
+Alkohol- oder Drogentest (je Test):
+- Verwendung Alcometer-Gerät
+- Verwendung Drugwipe
+- Verwendung beweissicheres
+Atemalkoholmessgerät
+9.1.5.9
+Vornahme einer Pneukontrolle
+mit Profilabdruck
+9.1.5.10 Verwendung Profilmessanlage
+oder Waage
+9.1.5.11 Kopie einer Verkehrsüberwachungsaufnahme, je Stunde
+im Minimum
+9.1.5.124 Abgabe einer Verkehrsweste
+(leihweise)
+9.1.5.13 Abgabe von Reservetreibstoff
+(5 Liter)
+9.1.5.14 leihweise Abgabe, je Tag
+- einer Signaltafel
+- einer Blinklampe
+- einer Stablampe
+- eines Absperrgitters
+9.1.5.15 Verwendung von Ölbinder,
+je Kessel
+9.1.5.16 Verwahrung eines Fahrzeuges auf
+dem Abstellplatz, je Tag
+9.1.5.17 Verwahrung eines Fahrzeuges in
+der Einstellhalle, je Tag
+9.1.5.18 Verwendung eines
+Metallsuchgerätes, je Tag
+9.1.5.19 Einsatz einer mobilen Alarmanlage
+9.1.5.20 Installation:
+- einer Diebesfalle, je Stunde
+im Minimum
+- einer Videoüberwachungsanlage,
+je Stunde
+im Minimum
+9.1.5.21 Bewilligung für die Gefahrenabwehr durch Private:
+- erstmalige Grundgebühr
+- jährliche Erneuerung
+9.1.5.22 Gefahrenmeldeanlagen mit
+Alarmanschluss bei der
+Kantonspolizei:
+
+Anhang 265.51
+
+9.1.5.8
+
+Stand: 15. Januar 2020
+
 35.–
 90.–
 200.–
@@ -2297,22 +2245,24 @@ bis
 10.–
 20.–
 75.–
+300.–
+100.–
+150.–
+100.–
+150.–
 
-Gebührenverordnung
+400.–
+100.–
 
-9.1.5.19 Einsatz einer mobilen Alarmanlage
-9.1.5.20 Installation:
-- einer Diebesfalle, je Stunde
-im Minimum
-- einer Videoüberwachungsanlage,
-je Stunde
-im Minimum
-9.1.5.21 Bewilligung für die Gefahrenabwehr durch Private:
-- erstmalige Grundgebühr
-- jährliche Erneuerung
-9.1.5.22 Gefahrenmeldeanlagen mit
-Alarmanschluss bei der
-Kantonspolizei:
+bis
+bis
+
+1‘000.–
+500.–
+
+25
+
+265.51 Anhang
 - einmalige Anschlusstaxe,
 inklusive Behandlungs- und
 Aufschaltgebühr sowie Erstellen
@@ -2340,24 +2290,24 @@ bei Fehlalarm,
 im Minimum
 (die Gebühr wird ungeachtet der
 Ursache des Fehlalarms erhoben)
+9.1.5.24 Strassensignalisationen:
+- Bewilligungen von Betriebswegweisern, Markierungen, Strassenreklamen sowie von touristischen
+Signalisationen oder Verkehrssignalisationen
+im Minimum
+- verkehrspolizeiliche Gutachten,
+je Stunde
+im Minimum
+9.1.5.25 Bewilligung für rad- oder
+motorsportliche Veranstaltungen
+9.1.5.26 Entzug von Kontrollschildern,
+Ausweisen oder Bewilligungen
+durch die Polizei auf Anordnung
+des Verkehrssicherheitszentrums
+9.1.5.274 Bezug Hotelmeldeschein (Block)
 
-Stand: 1. Januar 2019
+26
 
-Anhang 265.51
-300.–
-100.–
-150.–
-100.–
-150.–
-
-400.–
-100.–
-
-bis
-bis
-
-1‘000.–
-500.–
+Gebührenverordnung
 
 700.–
 
@@ -2380,9 +2330,24 @@ nach Zeitaufwand
 nach Zeitaufwand
 450.–
 
-27
+nach Zeitaufwand
+50.–
+100.–
+150.–
+150.–
 
-265.51 Anhang
+bis
+
+1‘500.–
+
+150.–
+
+bis
+
+300.–
+8.–
+
+Gebührenverordnung
 
 9.2
 
@@ -2392,25 +2357,13 @@ nach Zeitaufwand
 
 9.5
 
-28
+Anhang 265.51
 
-Gebührenverordnung
-
-9.1.5.24 Strassensignalisationen:
-- Bewilligungen von Betriebswegweisern, Markierungen, Strassenreklamen sowie von touristischen
-Signalisationen oder Verkehrssignalisationen
-im Minimum
-- verkehrspolizeiliche Gutachten,
-je Stunde
-im Minimum
-9.1.5.25 Bewilligung für rad- oder
-motorsportliche Veranstaltungen
-150.–
-9.1.5.26 Entzug von Kontrollschildern,
-Ausweisen oder Bewilligungen
-durch die Polizei auf Anordnung
-des Verkehrssicherheitszentrums
-150.–
+9.1.5.284 Ausstellgebühr provisorische
+Bewilligung Kennzeichendiebstahl/verlust
+9.1.5.294 Bezug Arbeitsbuch für berufsmässige Motorfahrzugführer
+und -führerinnen
+9.1.5.304 Ausstellgebühr Ausnahmebewilligung
 Vollzug der eidgenössischen Preisbekanntgabeverordnung (SR 942.211)
 im Minimum
 Ruhetagsgesetzgebung (NG 921.1)
@@ -2422,12 +2375,9 @@ Einzelbetrieb
 9.3.1.2
 Grosszentren oder
 Ladenvereinigungen
-9.3.1.3
-Zuschlag je zusätzlichen Sonntag
-für alle Betriebe
-9.3.1.4
-Alle übrigen Bewilligungen
-100.–
+9.3.1.34 Zuschlag für zusätzlichen Sonntagsverkauf für Einzelbetrieb
+9.3.1.44 Zuschlag für zusätzlichen Sonntagsverkauf für Grosszentren
+oder Ladenvereinigungen
 9.3.2
 Ausnahmebewilligung für
 Tätigkeiten und Veranstaltungen
@@ -2455,29 +2405,22 @@ Lottomatch
 100.–
 9.5.2
 Geldspielautomat
+9.5.3
+Spiellokal
+500.–
 
-nach Zeitaufwand
-50.–
-100.–
-150.–
-bis
+25.–
 
-1‘500.–
-
-bis
-
-300.–
-
+15.–
+25.–
 nach Zeitaufwand
 100.–
 
 100.–
 500.–
-
-bis
-
 100.–
-500.–
+
+250.–
 
 bis
 
@@ -2501,32 +2444,32 @@ bis
 
 500.–
 100.–
-
-Gebührenverordnung
-
-9.5.3
-
-Spiellokal
-
-Anhang 265.51
-500.–
+1‘000.–
 
 bis
-
-1‘000.–
 
 ___________________
 1
 
 Fassung gemäss Regierungsratsbeschluss vom 12. Dezember 2017, A 2018, 16; in
 Kraft seit 1. März 2018
+
+Stand: 15. Januar 2020
+
+27
+
+265.51 Anhang
 2
+
+Gebührenverordnung
+
 Fassung gemäss Regierungsratsbeschluss vom 27. März 2018, A 2018, 640; in Kraft
 seit 1. Juli 2018
-3
 Fassung gemäss Regierungsratsbeschluss vom 11. Dezember 2018, 2185; in Kraft seit
 1. Januar 2019
+4
+Fassung gemäss Regierungsratsbeschluss vom 19. November 2019, 2026; in Kraft seit
+1. Januar 2020
+3
 
-Stand: 1. Januar 2019
-
-29
+28
