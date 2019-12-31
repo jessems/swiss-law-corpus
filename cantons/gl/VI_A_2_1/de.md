@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/2/1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/38584/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/194089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7568"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VI A/2/1
 Gesetz über den Finanzausgleich zwischen dem Kanton
 und den Gemeinden *
 (Finanzausgleichsgesetz, FAG)
-Vom 2. Mai 2010 (Stand 1. Januar 2019)
+Vom 2. Mai 2010 (Stand 1. Januar 2020)
 
 Die Landsgemeinde,
 gestützt auf Artikel 55a der Verfassung des Kantons Glarus1), *
@@ -30,8 +30,7 @@ einen Ausgleich der Steuerkraft der Gemeinden;
 b.
 einen Ausgleich der unterschiedlichen Lasten;
 c.
-eine Stärkung der finanziellen Autonomie und Selbstverantwortung der
-Gemeinden;
+eine Stärkung der finanziellen Autonomie und Selbstverantwortung der Gemeinden;
 d.
 eine Verringerung der Unterschiede der Steuerbelastung unter den
 Gemeinden.
@@ -128,19 +127,21 @@ Art. 9
 Kriterien für den Lastenausgleich
 
 Für den Lastenausgleich werden folgende Lastenausgleichselemente berücksichtigt:
-a. * Alpen;
-b. * Wald;
+a. *
+Alpen;
+b. *
+Wald;
 1
 
 2
 
 VI A/2/1
 c.
-Bevölkerungsdichte.
 2
 …… *
 Art. 10
 
+Bevölkerungsdichte.
 Dotation, Anpassung und Finanzierung des Lastenausgleichs
 
 Der Lastenausgleich wird mit 1 Million Franken pro Jahr ausgestattet.
@@ -227,6 +228,27 @@ notwendigen Korrekturen vorläufig vornehmen; solche vorläufigen Anpassungen si
 Diese Regelung gilt bis und mit 2014.
 1
 
+Art. 13a * Übergangsbestimmung zur Änderung vom 5. Mai 2019
+Der Kanton gewährt den ressourcenschwachen Gemeinden in Zusammenhang mit der kantonalen Umsetzung des Bundesgesetzes über die
+Steuerreform und die AHV-Finanzierung (STAF) in den Jahren 2020–2023
+einen jährlichen Ausgleichsbeitrag von 1,2 Millionen Franken. Sind zwei
+Gemeinden ressourcenschwach, wird der Ausgleichsbeitrag im Verhältnis
+des Ressourcenausgleichs gemäss Artikel 6 auf die einzelnen Gemeinden
+verteilt.
+2
+In den Jahren 2020–2023 gilt die Begrenzung des Ressourcenausgleichs
+gemäss Artikel 3 Absatz 2 Satz 2 und Artikel 6 Absätze 1 und 3 nicht. Er re duziert die Differenz des Ressourcenpotenzials pro Einwohner einer
+Gemeinde zum kantonalen Durchschnitt in Abweichung zu Artikel 6 Absatz 1
+um 40 Prozent.
+3
+Der Regierungsrat erstattet dem Landrat bis spätestens Dezember 2022
+Bericht über die Auswirkungen der Umsetzung des Bundesgesetzes über
+die Steuerreform und die AHV-Finanzierung (STAF) im Kanton Glarus. Er be antragt allenfalls unbefristete Ausgleichsmassnahmen.
+1
+
+4
+
+VI A/2/1
 Art. 14
 
 Anpassung des Verordnungsrechts
@@ -248,7 +270,7 @@ Inkrafttreten
 
 Dieses Gesetz tritt am 1. Januar 2011 in Kraft.
 
-4
+5
 
 VI A/2/1
 
@@ -443,7 +465,17 @@ eingefügt
 
 SBE 2018 24
 
-5
+05.05.2019
+
+01.01.2020
+
+Art. 13a
+
+eingefügt
+
+SBE 2019 23
+
+6
 
 VI A/2/1
 
@@ -638,4 +670,14 @@ eingefügt
 
 SBE 2018 24
 
-6
+Art. 13a
+
+05.05.2019
+
+01.01.2020
+
+eingefügt
+
+SBE 2019 23
+
+7
