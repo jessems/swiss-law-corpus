@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/177.111-104.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/177.111-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -747,45 +747,31 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 ## A. Ferien
 
-###### § 79 Ferienanspruch
+*Ferienanspruch a. Grundsatz*
 
-<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^1]
-
-| a. bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, sowie den Lernenden | 5 Wochen |
+| § 79.<sup>[^21]</sup> <sup>1</sup>Den Angestellten steht im Kalenderjahr folgender Ferienanspruch zu: |  |
 |---|---|
-| b. vom Beginn des Kalenderjahres an, in dem sie das 21. Altersjahr vollenden | 4 Wochen |
-| c. vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden | 5 Wochen |
-| d. vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden | 6 Wochen |
+| a. bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, sowie den Lernenden | 27 Tage |
+| b. vom Beginn des Kalenderjahres an, in dem sie das 21. Altersjahr vollenden | 25 Tage |
+| c. vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden | 27 Tage |
+| d. vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden <sup>2</sup>Der Anspruch nach Abs. 1 bestimmt sich nach dem jeweiligen Be | 32 Tage |
 
-<sup>2</sup> Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch wird auf halbe Tage aufgerundet. Für zu viel bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung vorbehalten.
+schäftigungsgrad.
 
-<sup>3</sup> Bei unbezahltem Urlaub wird der Ferienanspruch für jeden vollen Monat der Abwesenheit um einen Zwölftel gekürzt. Bei vollständiger Dienstaussetzung wegen Krankheit und Nichtberufsunfalls wird der Ferienanspruch nach Ablauf der ersten drei Monate unabhängig vom Kalenderjahr für jeden weiteren vollen Monat der Abwesenheit um einen Zwölftel gekürzt.
+*b. Kürzung*
 
-<sup>4</sup> Sofern Angestellte während sechs zusammenhängender Monate wieder ihr volles Pensum geleistet haben, werden frühere Dienstaussetzungen wegen Krankheit und Unfalls bei einer erneuten Dienstaussetzung für die Ferienkürzung nicht berücksichtigt.
+| § 79 a.<sup>[^22]</sup> <sup>1</sup>Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Für zu viel bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung vorbehalten. <sup>2</sup>Bei unbezahltem Urlaub wird der Ferienanspruch für jeden vollen Monat der Abwesenheit um einen Zwölftel gekürzt. Bei vollständiger Dienstaussetzung wegen Krankheit und Nichtberufsunfall wird der Ferienanspruch nach Ablauf der ersten drei Monate unabhängig vom Kalenderjahr für jeden weiteren vollen Monat der Abwesenheit um einen Zwölftel gekürzt. <sup>3</sup>Sofern Angestellte während sechs zusammenhängender Monate wieder ihr volles Pensum geleistet haben, werden frühere Dienstaussetzungen wegen Krankheit und Unfall bei einer erneuten Dienstaussetzung für die Ferienkürzung nicht berücksichtigt. <sup>4</sup>Sind die Ferien im laufenden Kalenderjahr bereits bezogen, wird die Ferienkürzung vom Ferienanspruch des folgenden Kalenderjahres abgezogen. § 80.<sup>[^21]</sup> Der Ferienanspruch kann grundsätzlich nur für Angestellte im Stundenlohn mit einer Anstellungsdauer von längstens drei Monaten oder einem Beschäftigungsgrad von unter 40% durch einen Zuschlag zum Stundenlohn berücksichtigt werden. § 81.<sup>[^21]</sup> <sup>1</sup>Der Arbeitgeber bestimmt den Zeitpunkt der Ferien. Er nimmt dabei auf die Wünsche der Angestellten Rücksicht, soweit dies mit den betrieblichen Bedürfnissen vereinbar ist, und sorgt dafür, dass sich Angestellte ohne Anstellung von Aushilfen gegenseitig vertreten. <sup>2</sup>Grundsätzlich sind zwei Ferienwochen pro Jahr zusammenhängend und im laufenden Kalenderjahr zu beziehen. <sup>3</sup>Ferien, die im laufenden Kalenderjahr aus dienstlichen oder triftigen persönlichen Gründen nicht bezogen werden können, sind bis spätestens Mitte des folgenden Kalenderjahres zu beziehen. Der Übertrag von nicht bezogenen Ferien sowie der ausnahmsweise Vorbezug von Ferien bedürfen der Bewilligung der Verwaltungseinheit. § 82. <sup>1</sup>Zusätzliche ganze oder halbe Ruhetage, die in die Ferien fallen, werden nachgewährt, sofern es sich nicht um Samstage oder Sonntage handelt. |
+|---|
 
-<sup>5</sup> Für die Kürzung werden ein Bruchteil eines halben Tages auf den nächsten vollen Tag, ein Bruchteil eines ganzen Tages auf den nächsten halben Tag abgerundet. Sind die Ferien im laufenden Jahr bereits bezogen, erfolgt der Abzug vom Ferienanspruch des folgenden Jahres.
+<sup>2</sup>
 
-###### § 80 Stundenlohn
+*Stundenlohn*
 
-<sup>1</sup> Der Ferienanspruch von Angestellten im Stundenlohn wird unter Vorbehalt von Abs. 2 tageweise wie folgt berechnet:
+*Bezug der Ferien*
 
-- a. bei vier Wochen Ferien im Jahr: ein Ferientag auf 109 Arbeitsstunden,
-- b. bei fünf Wochen Ferien im Jahr: ein Ferientag auf 87 Arbeitsstunden,
-- c. bei sechs Wochen Ferien im Jahr: ein Ferientag auf 72 Arbeitsstunden.
+*Ruhetage, Krankheit, Unfall*
 
-<sup>2</sup> Der Ferienanspruch kann grundsätzlich nur für Angestellte im Stundenlohn mit einer Anstellungsdauer von längstens drei Monaten oder einem Beschäftigungsgrad von unter 40% durch einen Zuschlag zum Stundenlohn berücksichtigt werden.
-
-###### § 81[^7] Bezug der Ferien
-
-<sup>1</sup> Die Ferien sind so zu verteilen, dass sich die Angestellten ohne Anstellung von Aushilfen gegenseitig vertreten können. Grundsätzlich sind zwei Ferienwochen pro Jahr zusammenhängend und im laufenden Kalenderjahr zu beziehen.
-
-<sup>2</sup> Ferien, die im laufenden Kalenderjahr aus dienstlichen oder triftigen persönlichen Gründen nicht bezogen werden können, sollen in der Regel bis spätestens Mitte des folgenden Kalenderjahres nachbezogen werden. Übertragungen sowie der ausnahmsweise Vorbezug von Ferien bedürfen der Bewilligung der vorgesetzten Dienststelle.
-
-###### § 82 Ruhetage, Krankheit, Unfall
-
-<sup>1</sup> Zusätzliche ganze oder halbe Ruhetage, die in die Ferien fallen, werden nachgewährt, sofern es sich nicht um Samstage oder Sonntage handelt.
-
-<sup>2</sup> Krankheits- und Unfalltage während der Ferien, die mit einem ärztlichen Zeugnis belegt sind, werden nicht als Ferien gerechnet.
+Krankheits- und Unfalltage während der Ferien, die mit einem ärztlichen Zeugnis belegt sind, werden nicht als Ferien gerechnet.
 
 ###### § 83 Barabgeltung der Ferien
 
@@ -808,24 +794,23 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 ###### § 85 Bezahlter Urlaub – a. Familiäre Ereignisse
 
-<sup>1</sup> Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, solche im Zusammenhang mit der Ehegattin bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.[^21]
+<sup>1</sup> Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, solche im Zusammenhang mit der Ehegattin bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.[^23]
 
 <sup>2</sup> Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt, die zueinander in einem Verhältnis nach Abs. 1 stehen.
 
-| <sup>3</sup>Für familiäre Ereignisse Ereignis | wird wie folgt Urlaub gewährt: Urlaub |
+<sup>3</sup> Für familiäre Ereignisse wird wie folgt Urlaub gewährt:
+
+| Ereignis | Urlaub |
 |---|---|
 | a. Eigene Hochzeit oder Eintragung der eigenen Partnerschaft | 3 Arbeitstage |
 | b. Hochzeit oder Eintragung der Partnerschaft eines eigenen Kindes, von Geschwistern, Vater oder Mutter | 1 Arbeitstag |
-| c.<sup>[^22]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
-| d.<sup>[^22]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
+| c.<sup>[^24]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
+| d.<sup>[^24]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
 | e. Krankheit oder Unfall in der Familie – wenn andere Hilfe fehlt | die notwendige Zeit, höchstens 2 Arbeitstage pro Ereignis |
 | – bei Familien mit eigenen Kleinkindern oder Kindern im schulpflichtigen Alter – wenn ein Familienmitglied im Sterben liegt | die notwendige Zeit, höchstens 5 Arbeitstage pro Ereignis 2 Arbeitstage |
 | f. Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, eines Kindes oder der Eltern | 3 Arbeitstage |
 | g. Tod der Schwiegereltern, von Schwiegertöchtern, Schwiegersöhnen und Geschwistern | 2 Arbeitstage |
 | h. Tod von Grosseltern, Ehegatten oder eingetragenen Partnerinnen und Partnern von Geschwistern, Geschwistern der Ehegattin, des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, Enkeln, Tanten oder Onkeln | 1 Arbeitstag, im Falle der Erledigung von Formali-täten im Zusammenhang mit dem Todesfall 2 Arbeitstage |
-
-| Ereignis | Urlaub |
-|---|---|
 | i. Tod anderer Verwandter oder von Dritten | die notwendige Zeit zur Teilnahme an der Beerdigung, höchstens 1 Arbeitstag |
 
 ###### § 86 b. Persönliche Angelegenheiten
@@ -879,7 +864,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht und das Notariatsinspektorat können im Einzelfall für weitere Ereignisse, wie zur Erholung im Anschluss an eine schwere Krankheit oder einen Unfall, sowie in Zweifelsfällen bezahlten Urlaub gewähren.[^7]
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^25]
 
 ###### § 92 Unbezahlter Urlaub
 
@@ -887,7 +872,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen sind zuständig für die Gewährung von unbezahltem Urlaub.
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^25]
 
 ###### § 93 Abordnung
 
@@ -945,7 +930,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 99 Lohnfortzahlung
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^24] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^26] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
 <sup>2</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wird der Lohn wie folgt ausgerichtet:[^7]
 
@@ -960,7 +945,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>5</sup> Beim Entscheid ist den Umständen des einzelnen Falles, wie Versicherungsleistungen und Anzahl der Dienstjahre, angemessen Rechnung zu tragen. Taggelder der obligatorischen Unfallversicherung werden angerechnet.
 
-###### § 100[^25] Meldung, Arztzeugnisse
+###### § 100[^27] Meldung, Arztzeugnisse
 
 <sup>1</sup> Können Angestellte wegen Krankheit oder Unfall ihre Arbeit nicht uneingeschränkt ausüben, melden sie dies ihren Vorgesetzten so rasch als möglich.
 
@@ -968,7 +953,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>3</sup> Dauert die volle oder teilweise Dienstaussetzung länger als einen Monat, reichen die Angestellten jeweils zu Beginn der folgenden Monate oder gemäss besonderer Weisung der Vorgesetzten oder der Personaldienste weitere ärztliche Zeugnisse ein.
 
-<sup>4</sup> ...[^26]
+<sup>4</sup> ...[^28]
 
 ###### § 100a[^1] Case Management
 
@@ -1072,7 +1057,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 108 Grundsätze
 
-<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^24] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
+<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^26] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
 
 <sup>2</sup> Vom dreizehnten Monat an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses wegen Invalidität auf 80% reduziert.
 
@@ -1086,7 +1071,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 110 Nicht obligatorisch versicherte Personen
 
-Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^24] versichert sind, erbringt der Kanton[^1] die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Kanton[^1] nicht durch die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
+Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^26] versichert sind, erbringt der Kanton[^1] die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Kanton[^1] nicht durch die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
 
 ## E. Leistungen im Todesfall
 
@@ -1200,7 +1185,9 @@ Bei bezahlter privater Abwesenheit wird höchstens die vereinbarte Regelarbeitsz
 
 <sup>2</sup> Pro Kalenderjahr dürfen insgesamt höchstens fünfzehn ganze Arbeitstage kompensiert werden.
 
-<sup>3</sup> Die Kompensation kann nach Massgabe der betrieblichen Bedürfnisse eingeschränkt werden.
+<sup>3</sup> Die zusammenhängende Kompensation von mehr als einem Tag ist erst nach dem Bezug der Ferien zulässig.[^22]
+
+<sup>4</sup> Die Kompensation kann nach Massgabe der betrieblichen Bedürfnisse eingeschränkt werden.
 
 ###### § 125 Überzeit – a. Begriff
 
@@ -1220,7 +1207,7 @@ Bei bezahlter privater Abwesenheit wird höchstens die vereinbarte Regelarbeitsz
 
 <sup>2</sup> Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich, wird die Überzeit ausnahmsweise vergütet.
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^25]
 
 ###### § 127 c. Zeitzuschlag und Vergütung
 
@@ -1261,7 +1248,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 ###### § 132 Vergütung für Nacht-, Sonntags- und Schichtdienst, Zeitgutschrift
 
-<sup>1</sup> Für sich aus dem Arbeitsverhältnis ergebende Arbeitsleistungen in der Nacht zwischen 20.00 und 06.00 Uhr sowie an Samstagen und Sonntagen zwischen 06.00 und 20.00 Uhr wird eine Vergütung von Fr. 5.75 pro Stunde ausgerichtet.[^27]
+<sup>1</sup> Für sich aus dem Arbeitsverhältnis ergebende Arbeitsleistungen in der Nacht zwischen 20.00 und 06.00 Uhr sowie an Samstagen und Sonntagen zwischen 06.00 und 20.00 Uhr wird eine Vergütung von Fr. 5.75 pro Stunde ausgerichtet.[^29]
 
 <sup>2</sup> Die Angestellten erhalten für einen Nachtdienst von mindestens acht Stunden zwischen 20.00 und 06.00 Uhr pro geleistete Stunde eine Zeitgutschrift von 20% zur Kompensation.
 
@@ -1275,7 +1262,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 <sup>2</sup> Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-<sup>3</sup> Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 3.00 pro Stunde Präsenzdienst und mit Fr. 1.75 pro Stunde Bereitschaftsdienst vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.[^27]
+<sup>3</sup> Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 3.00 pro Stunde Präsenzdienst und mit Fr. 1.75 pro Stunde Bereitschaftsdienst vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.[^29]
 
 ###### § 134 Besondere Verhältnisse
 
@@ -1462,7 +1449,7 @@ Das Personalamt
 
 # X. Besondere Bestimmungen für einzelne Personalgruppen
 
-## A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte[^28]
+## A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte[^30]
 
 ###### § 153 Arbeitszeit, Präsenzzeit
 
@@ -1519,7 +1506,7 @@ Betriebsangestellten der Ämter der Baudirektion und der Volkswirtschaftsdirekti
 
 ###### § 161 Aushilfen
 
-<sup>1</sup> Aushilfen sind Angestellte, die ausserhalb des Stellenplans befristet für längstens zwölf Monate angestellt werden. Aushilfen als Ersatz für arbeitsunfähige Angestellte können bis längstens zwei Jahre angestellt werden.[^25]
+<sup>1</sup> Aushilfen sind Angestellte, die ausserhalb des Stellenplans befristet für längstens zwölf Monate angestellt werden. Aushilfen als Ersatz für arbeitsunfähige Angestellte können bis längstens zwei Jahre angestellt werden.[^27]
 
 <sup>2</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können im Rahmen des Budgets Aushilfen anstellen.[^8]
 
@@ -1570,15 +1557,29 @@ Arbeitsverhältnisse, die bei der kantonalen[^1]
 
 Zentral- und Bezirksverwaltung, einschliesslich Universität und Fachhochschulen, den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für die Berechnung der Dienstjahre mit berücksichtigt.
 
-###### § 168[^26]
+###### § 168[^28]
 
 ###### § 169 Inkrafttreten; Aufhebung bisherigen Rechts
 
 <sup>1</sup> Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-<sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^29]
+<sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^31]
 
 <sup>3</sup> Frühere Weisungen und Richtlinien der Personalkommission gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie dem Personalgesetz[^11], der Personalverordnung[^5] und dieser Verordnung nicht widersprechen.
+
+# Übergangsbestimmungen zur Änderung vom 17. April 2019
+
+(OS 74, 311)
+
+- I. Lehrpersonen, Vikarinnen und Vikare, die dem Lehrpersonalgesetz unterstehen, steht bis zum Inkrafttreten der Änderung der Lehrpersonalverordnung vom 17. April 2019 folgender Ferienanspruch zu:
+
+| a. bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden | 5 Wochen |
+|---|---|
+| b. vom Beginn des Kalenderjahres an, in dem sie das 21. Altersjahr vollenden | 4 Wochen |
+| c. vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden | 5 Wochen |
+| d. vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden | 6 Wochen |
+
+- II. Ferienansprüche, die bis zum Inkrafttreten der Verordnungsänderung entstanden sind und nicht bezogen wurden, sind von § 124 Abs. 3 ausgenommen.
 
 # Anhang 1: Einreihungsplan
 
@@ -1600,7 +1601,7 @@ Betriebsmitarbeiter/in
 
 Tierpflegergehilfe/-gehilfin
 
-# Klasse 5[^30]
+# Klasse 5[^32]
 
 Betriebsangestellte/r
 
@@ -1622,7 +1623,7 @@ Technische/r Angestellte/r
 
 Tierpflegergehilfe/-gehilfin
 
-# Klasse 6[^30]
+# Klasse 6[^32]
 
 Betriebsangestellte/r
 
@@ -1650,7 +1651,7 @@ Tierpflegergehilfe/-gehilfin
 
 Waldarbeiter/in
 
-# Klasse 7[^30]
+# Klasse 7[^32]
 
 Betriebsangestellte/r
 
@@ -1686,7 +1687,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 8[^30][^4]
+# Klasse 8[^32][^4]
 
 Betriebsangestellte/r
 
@@ -1726,7 +1727,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 9[^30][^31]
+# Klasse 9[^32][^33]
 
 Bibliothekar/in
 
@@ -1784,7 +1785,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 10[^30][^31]
+# Klasse 10[^32][^33]
 
 Bibliothekar/in
 
@@ -1846,7 +1847,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 11[^30][^31]
+# Klasse 11[^32][^33]
 
 Bibliothekar/in
 
@@ -1904,7 +1905,7 @@ Verwaltungssekretär/in
 
 Weibel/in
 
-# Klasse 12[^30][^31]
+# Klasse 12[^32][^33]
 
 Aufseher/in
 
@@ -1972,7 +1973,7 @@ Vorarbeiter/in
 
 Weibel/in
 
-# Klasse 13[^30][^31]
+# Klasse 13[^32][^33]
 
 Abteilungstierpfleger/in
 
@@ -2044,7 +2045,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 14[^30][^31]
+# Klasse 14[^32][^33]
 
 Abteilungstierpfleger/in
 
@@ -2132,7 +2133,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 15[^30][^4][^31]
+# Klasse 15[^32][^4][^33]
 
 Aktivierungsfachfrau/-mann HF
 
@@ -2226,7 +2227,7 @@ Verwaltungsassistent/in
 
 Verwaltungssekretär/in mbA
 
-# Klasse 16[^30][^32][^33][^31]
+# Klasse 16[^32][^34][^35][^33]
 
 Adjunkt/in
 
@@ -2350,7 +2351,7 @@ Werkstattchef/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 17[^30][^4][^33][^31]
+# Klasse 17[^32][^4][^35][^33]
 
 Adjunkt/in
 
@@ -2460,7 +2461,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 18[^30][^4][^33][^31]
+# Klasse 18[^32][^4][^35][^33]
 
 Abteilungschef/in
 
@@ -2560,7 +2561,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 19[^30][^4][^33][^31]
+# Klasse 19[^32][^4][^35][^33]
 
 Abteilungschef/in
 
@@ -2652,7 +2653,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 20[^30][^4][^33][^31]
+# Klasse 20[^32][^4][^35][^33]
 
 Abteilungschef/in
 
@@ -2738,7 +2739,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 21[^30][^4][^31]
+# Klasse 21[^32][^4][^33]
 
 Abteilungschef/in
 
@@ -2812,7 +2813,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 22[^30][^4][^31]
+# Klasse 22[^32][^4][^33]
 
 Abteilungschef/in
 
@@ -2872,7 +2873,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 23[^30][^4][^33][^31]
+# Klasse 23[^32][^4][^35][^33]
 
 Abteilungschef/in
 
@@ -2918,7 +2919,7 @@ Wissenschaftliche/r Abteilungsleiter/in
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 24[^30][^4]
+# Klasse 24[^32][^4]
 
 Amtschef/in
 
@@ -2956,7 +2957,7 @@ Statthalter/in
 
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
 
-# Klasse 25[^30][^4][^33]
+# Klasse 25[^32][^4][^35]
 
 Amtschef/in
 
@@ -2990,7 +2991,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 26[^34][^4][^33]
+# Klasse 26[^36][^4][^35]
 
 Abteilungspräsident/in des Steuerrekursgerichts
 
@@ -3018,7 +3019,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 27[^34][^4][^33]
+# Klasse 27[^36][^4][^35]
 
 Amtschef/in
 
@@ -3052,7 +3053,7 @@ Präsident/in des Bezirksgerichts Zürich
 
 Verwaltungsdirektor/in
 
-# Klasse 29[^30]
+# Klasse 29[^32]
 
 Chef/in des Steueramtes
 
@@ -3062,79 +3063,79 @@ Leitende/r Oberstaatsanwalt/-anwältin
 
 Staatsschreiber/in
 
-# Anhang 2:[^35]
+# Anhang 2:[^37]
 
 # Beträge der Lohnklassen
 
 | Lohnklasse | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Lohnstufe 29 | 67 165 | 68 057 | 69 185 | 70 574 | 72 257 | 74 262 | 76 615 | 79 343 | 82 484 | 86 061 | 90 113 | 94 674 | 98 964 | 104 637 | 110 920 |
-| Lohnstufe 28 | 66 493 | 67 373 | 68 490 | 69 867 | 71 533 | 73 517 | 75 845 | 78 545 | 81 651 | 85 196 | 89 203 | 93 718 | 98 360 | 103 571 | 109 789 |
-| Lohnstufe 27 | 65 820 | 66 689 | 67 794 | 69 161 | 70 808 | 72 771 | 75 074 | 77 747 | 80 820 | 84 326 | 88 294 | 92 760 | 97 755 | 102 505 | 108 657 |
-| Lohnstufe 26 | 65 147 | 66 009 | 67 100 | 68 452 | 70 080 | 72 024 | 74 303 | 76 949 | 79 991 | 83 459 | 87 384 | 91 804 | 96 746 | 101 437 | 107 527 |
-| Lohnstufe 25 | 64 474 | 65 327 | 66 404 | 67 742 | 69 354 | 71 276 | 73 531 | 76 149 | 79 161 | 82 591 | 86 477 | 90 848 | 95 736 | 100 370 | 106 396 |
-| Lohnstufe 24 | 63 800 | 64 644 | 65 712 | 67 035 | 68 628 | 70 529 | 72 761 | 75 350 | 78 330 | 81 725 | 85 568 | 89 894 | 94 727 | 99 303 | 105 265 |
-| Lohnstufe 23 | 63 125 | 63 961 | 65 017 | 66 326 | 67 904 | 69 783 | 71 992 | 74 551 | 77 497 | 80 857 | 84 659 | 88 937 | 93 718 | 98 236 | 104 131 |
-| Lohnstufe 22 | 62 453 | 63 279 | 64 324 | 65 617 | 67 179 | 69 037 | 71 221 | 73 754 | 76 667 | 79 990 | 83 750 | 87 980 | 92 709 | 97 572 | 103 000 |
-| Lohnstufe 21 | 61 780 | 62 596 | 63 631 | 64 907 | 66 454 | 68 291 | 70 451 | 72 956 | 75 836 | 79 122 | 82 840 | 87 026 | 91 700 | 96 907 | 101 869 |
-| Lohnstufe 20 | 61 107 | 61 913 | 62 936 | 64 198 | 65 728 | 67 546 | 69 681 | 72 156 | 75 006 | 78 254 | 81 932 | 86 068 | 90 693 | 95 842 | 100 738 |
-| Lohnstufe 19 | 60 433 | 61 230 | 62 241 | 63 489 | 65 001 | 66 798 | 68 910 | 71 355 | 74 174 | 77 385 | 81 022 | 85 111 | 89 685 | 94 776 | 99 609 |
-| Lohnstufe 18 | 59 760 | 60 547 | 61 547 | 62 782 | 64 274 | 66 053 | 68 141 | 70 559 | 73 343 | 76 518 | 80 114 | 84 155 | 88 678 | 93 710 | 98 477 |
-| Lohnstufe 17 | 59 086 | 59 865 | 60 853 | 62 075 | 63 548 | 65 307 | 67 369 | 69 761 | 72 512 | 75 651 | 79 203 | 83 199 | 87 671 | 92 643 | 97 344 |
-| Lohnstufe 16 | 58 300 | 59 069 | 60 042 | 61 248 | 62 704 | 64 435 | 66 469 | 68 829 | 71 542 | 74 639 | 78 143 | 82 083 | 86 494 | 91 398 | 96 428 |
-| Lohnstufe 15 | 57 513 | 58 272 | 59 232 | 60 421 | 61 857 | 63 563 | 65 568 | 67 898 | 70 573 | 73 627 | 77 082 | 80 968 | 85 317 | 90 153 | 95 510 |
-| Lohnstufe 14 | 56 728 | 57 476 | 58 422 | 59 595 | 61 011 | 62 693 | 64 671 | 66 966 | 69 603 | 72 615 | 76 021 | 79 853 | 84 140 | 88 909 | 94 192 |
-| Lohnstufe 13 | 55 944 | 56 678 | 57 613 | 58 766 | 60 162 | 61 822 | 63 772 | 66 035 | 68 634 | 71 603 | 74 959 | 78 739 | 82 963 | 87 665 | 92 871 |
-| Lohnstufe 12 | 55 157 | 55 883 | 56 804 | 57 940 | 59 317 | 60 951 | 62 871 | 65 103 | 67 665 | 70 590 | 73 900 | 77 622 | 81 788 | 86 421 | 91 551 |
-| Lohnstufe 11 | 54 368 | 55 087 | 55 993 | 57 112 | 58 471 | 60 080 | 61 972 | 64 170 | 66 697 | 69 577 | 72 840 | 76 505 | 80 610 | 85 175 | 90 230 |
-| Lohnstufe 10 | 53 585 | 54 290 | 55 182 | 56 285 | 57 625 | 59 210 | 61 074 | 63 239 | 65 728 | 68 566 | 71 778 | 75 390 | 79 432 | 83 930 | 88 911 |
-| Lohnstufe 9 | 52 799 | 53 493 | 54 370 | 55 458 | 56 777 | 58 339 | 60 176 | 62 308 | 64 758 | 67 554 | 70 715 | 74 275 | 78 255 | 82 685 | 87 589 |
-| Lohnstufe 8 | 52 014 | 52 697 | 53 563 | 54 632 | 55 931 | 57 470 | 59 278 | 61 376 | 63 789 | 66 542 | 69 656 | 73 161 | 77 080 | 81 441 | 86 272 |
-| Lohnstufe 7 | 51 227 | 51 899 | 52 754 | 53 807 | 55 082 | 56 599 | 58 378 | 60 442 | 62 818 | 65 529 | 68 597 | 72 045 | 75 904 | 80 197 | 84 952 |
-| Lohnstufe 6 | 50 441 | 51 104 | 51 943 | 52 981 | 54 235 | 55 729 | 57 480 | 59 512 | 61 850 | 64 516 | 67 537 | 70 930 | 74 727 | 78 953 | 83 634 |
-| Lohnstufe 5 | 49 657 | 50 309 | 51 133 | 52 155 | 53 388 | 54 857 | 56 580 | 58 582 | 60 883 | 63 503 | 66 474 | 69 814 | 73 552 | 77 708 | 82 313 |
-| Lohnstufe 4 | 48 871 | 49 512 | 50 325 | 51 328 | 52 541 | 53 985 | 55 680 | 57 650 | 59 914 | 62 491 | 65 413 | 68 698 | 72 376 | 76 464 | 80 993 |
-| Lohnstufe 3 | 48 084 | 48 716 | 49 515 | 50 501 | 51 694 | 53 112 | 54 782 | 56 717 | 58 944 | 61 478 | 64 350 | 67 583 | 71 198 | 75 220 | 79 672 |
-| Lohnstufe 2 | 47 300 | 47 920 | 48 705 | 49 675 | 50 846 | 52 241 | 53 881 | 55 787 | 57 975 | 60 466 | 63 291 | 66 468 | 70 020 | 73 974 | 78 354 |
-| Lohnstufe 1 | 46 516 | 47 124 | 47 894 | 48 848 | 50 000 | 51 373 | 52 982 | 54 856 | 57 005 | 59 453 | 62 230 | 65 352 | 68 844 | 72 729 | 77 035 |
-| Anlaufstufe 1 | 44 891 | 45 497 | 46 271 | 47 192 | 48 307 | 49 631 | 51 186 | 52 991 | 55 065 | 57 431 | 60 108 | 63 121 | 66 490 | 70 240 | 74 393 |
-| Anlaufstufe 2 | 43 262 | 43 849 | 44 594 | 45 511 | 46 615 | 47 890 | 49 387 | 51 125 | 53 126 | 55 405 | 57 985 | 60 891 | 64 136 | 67 751 | 71 753 |
+| Lohnstufe 29 | 67 232 | 68 125 | 69 254 | 70 645 | 72 329 | 74 336 | 76 692 | 79 422 | 82 566 | 86 147 | 90 203 | 94 769 | 99 063 | 104 742 | 111 031 |
+| Lohnstufe 28 | 66 559 | 67 440 | 68 558 | 69 937 | 71 605 | 73 591 | 75 921 | 78 624 | 81 733 | 85 281 | 89 292 | 93 812 | 98 458 | 103 675 | 109 899 |
+| Lohnstufe 27 | 65 886 | 66 756 | 67 862 | 69 230 | 70 879 | 72 844 | 75 149 | 77 825 | 80 901 | 84 410 | 88 382 | 92 853 | 97 853 | 102 608 | 108 766 |
+| Lohnstufe 26 | 65 212 | 66 075 | 67 167 | 68 520 | 70 150 | 72 096 | 74 377 | 77 026 | 80 071 | 83 542 | 87 471 | 91 896 | 96 843 | 101 538 | 107 635 |
+| Lohnstufe 25 | 64 538 | 65 392 | 66 470 | 67 810 | 69 423 | 71 347 | 73 605 | 76 225 | 79 240 | 82 674 | 86 563 | 90 939 | 95 832 | 100 470 | 106 502 |
+| Lohnstufe 24 | 63 864 | 64 709 | 65 778 | 67 102 | 68 697 | 70 600 | 72 834 | 75 425 | 78 408 | 81 807 | 85 654 | 89 984 | 94 822 | 99 402 | 105 370 |
+| Lohnstufe 23 | 63 188 | 64 025 | 65 082 | 66 392 | 67 972 | 69 853 | 72 064 | 74 626 | 77 575 | 80 938 | 84 744 | 89 026 | 93 812 | 98 334 | 104 235 |
+| Lohnstufe 22 | 62 515 | 63 342 | 64 388 | 65 683 | 67 246 | 69 106 | 71 292 | 73 828 | 76 744 | 80 070 | 83 834 | 88 068 | 92 802 | 97 670 | 103 103 |
+| Lohnstufe 21 | 61 842 | 62 659 | 63 695 | 64 972 | 66 520 | 68 359 | 70 521 | 73 029 | 75 912 | 79 201 | 82 923 | 87 113 | 91 792 | 97 004 | 101 971 |
+| Lohnstufe 20 | 61 168 | 61 975 | 62 999 | 64 262 | 65 794 | 67 614 | 69 751 | 72 228 | 75 081 | 78 332 | 82 014 | 86 154 | 90 784 | 95 938 | 100 839 |
+| Lohnstufe 19 | 60 493 | 61 291 | 62 303 | 63 552 | 65 066 | 66 865 | 68 979 | 71 426 | 74 248 | 77 462 | 81 103 | 85 196 | 89 775 | 94 871 | 99 709 |
+| Lohnstufe 18 | 59 820 | 60 608 | 61 609 | 62 845 | 64 338 | 66 119 | 68 209 | 70 630 | 73 416 | 76 595 | 80 194 | 84 239 | 88 767 | 93 804 | 98 575 |
+| Lohnstufe 17 | 59 145 | 59 925 | 60 914 | 62 137 | 63 612 | 65 372 | 67 436 | 69 831 | 72 585 | 75 727 | 79 282 | 83 282 | 87 759 | 92 736 | 97 441 |
+| Lohnstufe 16 | 58 358 | 59 128 | 60 102 | 61 309 | 62 767 | 64 499 | 66 535 | 68 898 | 71 614 | 74 714 | 78 221 | 82 165 | 86 580 | 91 489 | 96 524 |
+| Lohnstufe 15 | 57 571 | 58 330 | 59 291 | 60 481 | 61 919 | 63 627 | 65 634 | 67 966 | 70 644 | 73 701 | 77 159 | 81 049 | 85 402 | 90 243 | 95 606 |
+| Lohnstufe 14 | 56 785 | 57 533 | 58 480 | 59 655 | 61 072 | 62 756 | 64 736 | 67 033 | 69 673 | 72 688 | 76 097 | 79 933 | 84 224 | 88 998 | 94 286 |
+| Lohnstufe 13 | 56 000 | 56 735 | 57 671 | 58 825 | 60 222 | 61 884 | 63 836 | 66 101 | 68 703 | 71 675 | 75 034 | 78 818 | 83 046 | 87 753 | 92 964 |
+| Lohnstufe 12 | 55 212 | 55 939 | 56 861 | 57 998 | 59 376 | 61 012 | 62 934 | 65 168 | 67 733 | 70 661 | 73 974 | 77 700 | 81 870 | 86 507 | 91 643 |
+| Lohnstufe 11 | 54 422 | 55 142 | 56 049 | 57 169 | 58 529 | 60 140 | 62 034 | 64 234 | 66 764 | 69 647 | 72 913 | 76 582 | 80 691 | 85 260 | 90 320 |
+| Lohnstufe 10 | 53 639 | 54 344 | 55 237 | 56 341 | 57 683 | 59 269 | 61 135 | 63 302 | 65 794 | 68 635 | 71 850 | 75 465 | 79 511 | 84 014 | 89 000 |
+| Lohnstufe 9 | 52 852 | 53 546 | 54 424 | 55 513 | 56 834 | 58 397 | 60 236 | 62 370 | 64 823 | 67 622 | 70 786 | 74 349 | 78 333 | 82 768 | 87 677 |
+| Lohnstufe 8 | 52 066 | 52 750 | 53 617 | 54 687 | 55 987 | 57 527 | 59 337 | 61 437 | 63 853 | 66 609 | 69 726 | 73 234 | 77 157 | 81 522 | 86 358 |
+| Lohnstufe 7 | 51 278 | 51 951 | 52 807 | 53 861 | 55 137 | 56 656 | 58 436 | 60 502 | 62 881 | 65 595 | 68 666 | 72 117 | 75 980 | 80 277 | 85 037 |
+| Lohnstufe 6 | 50 491 | 51 155 | 51 995 | 53 034 | 54 289 | 55 785 | 57 537 | 59 572 | 61 912 | 64 581 | 67 605 | 71 001 | 74 802 | 79 032 | 83 718 |
+| Lohnstufe 5 | 49 707 | 50 359 | 51 184 | 52 207 | 53 441 | 54 912 | 56 637 | 58 641 | 60 944 | 63 567 | 66 540 | 69 884 | 73 626 | 77 786 | 82 395 |
+| Lohnstufe 4 | 48 920 | 49 562 | 50 375 | 51 379 | 52 594 | 54 039 | 55 736 | 57 708 | 59 974 | 62 553 | 65 478 | 68 767 | 72 448 | 76 540 | 81 074 |
+| Lohnstufe 3 | 48 132 | 48 765 | 49 565 | 50 552 | 51 746 | 53 165 | 54 837 | 56 774 | 59 003 | 61 539 | 64 414 | 67 651 | 71 269 | 75 295 | 79 752 |
+| Lohnstufe 2 | 47 347 | 47 968 | 48 754 | 49 725 | 50 897 | 52 293 | 53 935 | 55 843 | 58 033 | 60 526 | 63 354 | 66 534 | 70 090 | 74 048 | 78 432 |
+| Lohnstufe 1 | 46 563 | 47 171 | 47 942 | 48 897 | 50 050 | 51 424 | 53 035 | 54 911 | 57 062 | 59 512 | 62 292 | 65 417 | 68 913 | 72 802 | 77 112 |
+| Anlaufstufe 1 | 44 936 | 45 543 | 46 317 | 47 239 | 48 355 | 49 681 | 51 237 | 53 044 | 55 120 | 57 488 | 60 168 | 63 184 | 66 556 | 70 310 | 74 467 |
+| Anlaufstufe 2 | 43 305 | 43 893 | 44 639 | 45 557 | 46 662 | 47 938 | 49 436 | 51 176 | 53 179 | 55 460 | 58 043 | 60 952 | 64 200 | 67 819 | 71 825 |
 
 # Beträge der Lohnklassen
 
 | Lohnklasse | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Lohnstufe 29 | 117 046 | 124 657 | 132 994 | 142 087 | 151 984 | 162 715 | 174 328 | 186 864 | 200 361 | 214 864 | 230 417 | 247 065 |  |  |
-| Lohnstufe 28 | 115 844 | 123 378 | 131 627 | 140 628 | 150 421 | 161 043 | 172 538 | 184 944 | 198 302 | 212 659 | 228 052 | 244 529 |  |  |
-| Lohnstufe 27 | 114 640 | 122 095 | 130 261 | 139 170 | 148 859 | 159 373 | 170 747 | 183 025 | 196 244 | 210 452 | 225 686 | 241 990 | 259 410 |  |
-| Lohnstufe 26 | 113 840 | 120 815 | 128 894 | 137 709 | 147 297 | 157 700 | 168 954 | 181 104 | 194 186 | 208 245 | 223 319 | 239 453 | 256 689 |  |
-| Lohnstufe 25 | 113 039 | 119 536 | 127 526 | 136 248 | 145 734 | 156 028 | 167 162 | 179 183 | 192 126 | 206 036 | 220 952 | 236 914 | 253 969 | 272 158 |
-| Lohnstufe 24 | 111 838 | 118 256 | 126 160 | 134 789 | 144 174 | 154 357 | 165 374 | 177 264 | 190 069 | 203 829 | 218 583 | 234 376 | 251 248 | 269 242 |
-| Lohnstufe 23 | 110 635 | 116 973 | 124 797 | 133 328 | 142 612 | 152 685 | 163 584 | 175 344 | 188 010 | 201 621 | 216 214 | 231 836 | 248 526 | 266 326 |
-| Lohnstufe 22 | 109 434 | 115 692 | 123 429 | 131 869 | 141 052 | 151 013 | 161 792 | 173 424 | 185 952 | 199 413 | 213 847 | 229 297 | 245 807 | 263 409 |
-| Lohnstufe 21 | 108 230 | 114 412 | 122 062 | 130 407 | 139 490 | 149 342 | 160 000 | 171 506 | 183 894 | 197 206 | 211 483 | 226 759 | 243 085 | 260 492 |
-| Lohnstufe 20 | 107 029 | 113 533 | 120 696 | 128 949 | 137 929 | 147 670 | 158 209 | 169 584 | 181 835 | 195 000 | 209 114 | 224 221 | 240 364 | 257 576 |
-| Lohnstufe 19 | 105 826 | 112 654 | 119 328 | 127 490 | 136 368 | 145 999 | 156 421 | 167 665 | 179 776 | 192 791 | 206 745 | 221 684 | 237 643 | 254 660 |
-| Lohnstufe 18 | 104 624 | 111 377 | 117 963 | 126 031 | 134 807 | 144 326 | 154 628 | 165 744 | 177 718 | 190 584 | 204 380 | 219 146 | 234 921 | 251 746 |
-| Lohnstufe 17 | 103 420 | 110 096 | 116 596 | 124 570 | 133 245 | 142 653 | 152 836 | 163 825 | 175 659 | 188 376 | 202 012 | 216 609 | 232 200 | 248 832 |
-| Lohnstufe 16 | 102 018 | 108 601 | 115 406 | 122 865 | 131 423 | 140 705 | 150 748 | 161 586 | 173 257 | 185 802 | 199 251 | 213 644 | 229 027 | 245 430 |
-| Lohnstufe 15 | 100 615 | 107 107 | 114 216 | 121 163 | 129 601 | 138 754 | 148 657 | 159 345 | 170 856 | 183 225 | 196 488 | 210 683 | 225 851 | 242 027 |
-| Lohnstufe 14 | 99 212 | 105 614 | 112 621 | 119 460 | 127 779 | 136 803 | 146 566 | 157 107 | 168 455 | 180 649 | 193 727 | 207 721 | 222 677 | 238 626 |
-| Lohnstufe 13 | 97 809 | 104 118 | 111 026 | 117 756 | 125 956 | 134 851 | 144 476 | 154 867 | 166 053 | 178 072 | 190 966 | 204 760 | 219 502 | 235 223 |
-| Lohnstufe 12 | 96 811 | 102 624 | 109 432 | 116 054 | 124 134 | 132 903 | 142 387 | 152 628 | 163 651 | 175 498 | 188 203 | 201 800 | 216 326 | 231 820 |
-| Lohnstufe 11 | 95 810 | 101 128 | 107 839 | 114 350 | 122 313 | 130 953 | 140 298 | 150 387 | 161 249 | 172 923 | 185 442 | 198 839 | 213 150 | 228 419 |
-| Lohnstufe 10 | 94 407 | 99 634 | 106 244 | 113 051 | 120 492 | 129 001 | 138 209 | 148 147 | 158 849 | 170 347 | 182 680 | 195 877 | 209 977 | 225 017 |
-| Lohnstufe 9 | 93 003 | 98 142 | 104 648 | 111 751 | 118 671 | 127 053 | 136 122 | 145 908 | 156 448 | 167 771 | 179 917 | 192 916 | 206 804 | 221 615 |
-| Lohnstufe 8 | 91 601 | 97 052 | 103 055 | 110 049 | 116 850 | 125 102 | 134 032 | 143 667 | 154 045 | 165 198 | 177 154 | 189 955 | 203 629 | 218 214 |
-| Lohnstufe 7 | 90 198 | 95 959 | 101 461 | 108 346 | 115 028 | 123 151 | 131 942 | 141 428 | 151 642 | 162 622 | 174 391 | 186 992 | 200 455 | 214 810 |
-| Lohnstufe 6 | 88 794 | 94 466 | 99 868 | 106 642 | 113 610 | 121 200 | 129 852 | 139 188 | 149 242 | 160 046 | 171 628 | 184 033 | 197 279 | 211 407 |
-| Lohnstufe 5 | 87 389 | 92 974 | 98 275 | 104 938 | 112 191 | 119 250 | 127 760 | 136 949 | 146 841 | 157 472 | 168 868 | 181 072 | 194 104 | 208 006 |
-| Lohnstufe 4 | 85 988 | 91 478 | 97 083 | 103 236 | 110 369 | 117 301 | 125 670 | 134 709 | 144 438 | 154 895 | 166 107 | 178 108 | 190 931 | 204 605 |
-| Lohnstufe 3 | 84 586 | 89 982 | 95 890 | 101 533 | 108 546 | 115 351 | 123 582 | 132 469 | 142 036 | 152 318 | 163 347 | 175 147 | 187 756 | 201 203 |
-| Lohnstufe 2 | 83 184 | 88 489 | 94 296 | 99 830 | 106 726 | 113 805 | 121 492 | 130 228 | 139 636 | 149 744 | 160 585 | 172 185 | 184 582 | 197 801 |
-| Lohnstufe 1 | 81 781 | 86 995 | 92 702 | 98 127 | 104 906 | 112 254 | 119 403 | 127 988 | 137 236 | 147 169 | 157 823 | 169 222 | 181 408 | 194 399 |
-| Anlaufstufe 1 | 78 973 | 84 006 | 89 512 | 95 526 | 101 260 | 108 356 | 115 226 | 123 509 | 132 430 | 142 017 | 152 298 | 163 301 | 175 056 | 187 595 |
-| Anlaufstufe 2 | 76 167 | 81 016 | 86 327 | 92 120 | 97 615 | 104 454 | 111 851 | 119 030 | 127 628 | 136 866 | 146 772 | 157 376 | 168 709 | 180 792 |
+| Lohnstufe 29 | 117 163 | 124 782 | 133 127 | 142 229 | 152 136 | 162 878 | 174 502 | 187 051 | 200 561 | 215 079 | 230 647 | 247 312 |  |  |
+| Lohnstufe 28 | 115 960 | 123 501 | 131 759 | 140 769 | 150 571 | 161 204 | 172 711 | 185 129 | 198 500 | 212 872 | 228 280 | 244 774 |  |  |
+| Lohnstufe 27 | 114 755 | 122 217 | 130 391 | 139 309 | 149 008 | 159 532 | 170 918 | 183 208 | 196 440 | 210 662 | 225 912 | 242 232 | 259 669 |  |
+| Lohnstufe 26 | 113 954 | 120 936 | 129 023 | 137 847 | 147 444 | 157 858 | 169 123 | 181 285 | 194 380 | 208 453 | 223 542 | 239 692 | 256 946 |  |
+| Lohnstufe 25 | 113 152 | 119 656 | 127 654 | 136 384 | 145 880 | 156 184 | 167 329 | 179 362 | 192 318 | 206 242 | 221 173 | 237 151 | 254 223 | 272 430 |
+| Lohnstufe 24 | 111 950 | 118 374 | 126 286 | 134 924 | 144 318 | 154 511 | 165 539 | 177 441 | 190 259 | 204 033 | 218 802 | 234 610 | 251 499 | 269 511 |
+| Lohnstufe 23 | 110 746 | 117 090 | 124 922 | 133 461 | 142 755 | 152 838 | 163 748 | 175 519 | 188 198 | 201 823 | 216 430 | 232 068 | 248 775 | 266 592 |
+| Lohnstufe 22 | 109 543 | 115 808 | 123 552 | 132 001 | 141 193 | 151 164 | 161 954 | 173 597 | 186 138 | 199 612 | 214 061 | 229 526 | 246 053 | 263 672 |
+| Lohnstufe 21 | 108 338 | 114 526 | 122 184 | 130 537 | 139 629 | 149 491 | 160 160 | 171 678 | 184 078 | 197 403 | 211 694 | 226 986 | 243 328 | 260 752 |
+| Lohnstufe 20 | 107 136 | 113 647 | 120 817 | 129 078 | 138 067 | 147 818 | 158 367 | 169 754 | 182 017 | 195 195 | 209 323 | 224 445 | 240 604 | 257 834 |
+| Lohnstufe 19 | 105 932 | 112 767 | 119 447 | 127 617 | 136 504 | 146 145 | 156 577 | 167 833 | 179 956 | 192 984 | 206 952 | 221 906 | 237 881 | 254 915 |
+| Lohnstufe 18 | 104 729 | 111 488 | 118 081 | 126 157 | 134 942 | 144 470 | 154 783 | 165 910 | 177 896 | 190 775 | 204 584 | 219 365 | 235 156 | 251 998 |
+| Lohnstufe 17 | 103 523 | 110 206 | 116 713 | 124 695 | 133 378 | 142 796 | 152 989 | 163 989 | 175 835 | 188 564 | 202 214 | 216 826 | 232 432 | 249 081 |
+| Lohnstufe 16 | 102 120 | 108 710 | 115 521 | 122 988 | 131 554 | 140 846 | 150 899 | 161 748 | 173 430 | 185 988 | 199 450 | 213 858 | 229 256 | 245 675 |
+| Lohnstufe 15 | 100 716 | 107 214 | 114 330 | 121 284 | 129 731 | 138 893 | 148 806 | 159 504 | 171 027 | 183 408 | 196 684 | 210 894 | 226 077 | 242 269 |
+| Lohnstufe 14 | 99 311 | 105 720 | 112 734 | 119 579 | 127 907 | 136 940 | 146 713 | 157 264 | 168 623 | 180 830 | 193 921 | 207 929 | 222 900 | 238 865 |
+| Lohnstufe 13 | 97 907 | 104 222 | 111 137 | 117 874 | 126 082 | 134 986 | 144 620 | 155 022 | 166 219 | 178 250 | 191 157 | 204 965 | 219 722 | 235 458 |
+| Lohnstufe 12 | 96 908 | 102 727 | 109 541 | 116 170 | 124 258 | 133 036 | 142 529 | 152 781 | 163 815 | 175 674 | 188 391 | 202 002 | 216 542 | 232 052 |
+| Lohnstufe 11 | 95 906 | 101 229 | 107 947 | 114 464 | 122 435 | 131 084 | 140 438 | 150 537 | 161 410 | 173 096 | 185 627 | 199 038 | 213 363 | 228 647 |
+| Lohnstufe 10 | 94 501 | 99 734 | 106 350 | 113 164 | 120 612 | 129 130 | 138 347 | 148 295 | 159 008 | 170 517 | 182 863 | 196 073 | 210 187 | 225 242 |
+| Lohnstufe 9 | 93 096 | 98 240 | 104 753 | 111 863 | 118 790 | 127 180 | 136 258 | 146 054 | 156 604 | 167 939 | 180 097 | 193 109 | 207 011 | 221 837 |
+| Lohnstufe 8 | 91 693 | 97 149 | 103 158 | 110 159 | 116 967 | 125 227 | 134 166 | 143 811 | 154 199 | 165 363 | 177 331 | 190 145 | 203 833 | 218 432 |
+| Lohnstufe 7 | 90 288 | 96 055 | 101 562 | 108 454 | 115 143 | 123 274 | 132 074 | 141 569 | 151 794 | 162 785 | 174 565 | 187 179 | 200 655 | 215 025 |
+| Lohnstufe 6 | 88 883 | 94 560 | 99 968 | 106 749 | 113 724 | 121 321 | 129 982 | 139 327 | 149 391 | 160 206 | 171 800 | 184 217 | 197 476 | 211 618 |
+| Lohnstufe 5 | 87 476 | 93 067 | 98 373 | 105 043 | 112 303 | 119 369 | 127 888 | 137 086 | 146 988 | 157 629 | 169 037 | 181 253 | 194 298 | 208 214 |
+| Lohnstufe 4 | 86 074 | 91 569 | 97 180 | 103 339 | 110 479 | 117 418 | 125 796 | 134 844 | 144 582 | 155 050 | 166 273 | 178 286 | 191 122 | 204 810 |
+| Lohnstufe 3 | 84 671 | 90 072 | 95 986 | 101 635 | 108 655 | 115 466 | 123 706 | 132 601 | 142 178 | 152 470 | 163 510 | 175 322 | 187 944 | 201 404 |
+| Lohnstufe 2 | 83 267 | 88 577 | 94 390 | 99 930 | 106 833 | 113 919 | 121 613 | 130 358 | 139 776 | 149 894 | 160 746 | 172 357 | 184 767 | 197 999 |
+| Lohnstufe 1 | 81 863 | 87 082 | 92 795 | 98 225 | 105 011 | 112 366 | 119 522 | 128 116 | 137 373 | 147 316 | 157 981 | 169 391 | 181 589 | 194 593 |
+| Anlaufstufe 1 | 79 052 | 84 090 | 89 602 | 95 622 | 101 361 | 108 464 | 115 341 | 123 633 | 132 562 | 142 159 | 152 450 | 163 464 | 175 231 | 187 783 |
+| Anlaufstufe 2 | 76 243 | 81 097 | 86 413 | 92 212 | 97 713 | 104 558 | 111 963 | 119 149 | 127 756 | 137 003 | 146 919 | 157 533 | 168 878 | 180 973 |
 
 [^1]: Fassung gemäss RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09). In Kraft seit 1. März 2017.
 [^2]: OS 55, 249.
@@ -3156,28 +3157,31 @@ Staatsschreiber/in
 [^18]: Aufgehoben durch RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
 [^19]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
 [^20]: Fassung gemäss RRB vom 26. November 2008 (OS 63, 618; ABl 2008, 2192). In Kraft seit 1. Januar 2009.
-[^21]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^22]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
-[^23]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
-[^24]: SR 832.20.
-[^25]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
-[^26]: Aufgehoben durch RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09). In Kraft seit 1. März 2017.
-[^27]: Fassung gemäss RRB vom 10. Dezember 2014 (OS 69, 618; ABl 2014-12-19). In Kraft seit 1. Januar 2015.
-[^28]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
-[^29]: Text siehe OS 55, 296.
-[^30]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In Kraft seit 1. Juli 2010.
-[^31]: Fassung gemäss RRB vom 4. Oktober 2017 (OS 72, 574; ABl 2017-10-20). In Kraft seit 1. Januar 2018.
-[^32]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
-[^33]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
-[^34]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
-[^35]: Fassung gemäss RRB vom 24. Oktober 2018 (OS 74, 2; ABl 2018-10-26). In Kraft seit 1. Januar 2019.
-[^36]: Obsolet.
-[^37]: Aufgehoben; OS 48, 389.
-[^38]: LS 432.111; heute: LS 170.61.
-[^39]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
-[^40]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
-[^41]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
-[^42]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
-[^43]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
-[^44]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
-[^45]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^21]: Fassung gemäss RRB vom 17. April 2019 (OS 74, 311; ABl 2019-04-26). In Kraft seit 1. Januar 2020.
+[^22]: Eingefügt durch RRB vom 17. April 2019 (OS 74, 311; ABl 2019-04-26). In Kraft seit 1. Januar 2020.
+[^23]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^24]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
+[^25]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
+[^26]: SR 832.20.
+[^27]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^28]: Aufgehoben durch RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09). In Kraft seit 1. März 2017.
+[^29]: Fassung gemäss RRB vom 10. Dezember 2014 (OS 69, 618; ABl 2014-12-19). In Kraft seit 1. Januar 2015.
+[^30]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
+[^31]: Text siehe OS 55, 296.
+[^32]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In Kraft seit 1. Juli 2010.
+[^33]: Fassung gemäss RRB vom 4. Oktober 2017 (OS 72, 574; ABl 2017-10-20). In Kraft seit 1. Januar 2018.
+[^34]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
+[^35]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
+[^36]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
+[^37]: Fassung gemäss RRB vom 30. Oktober 2019 (OS 75, 9; ABl 2019-11-08). In Kraft seit 1. Januar 2020.
+[^38]: Obsolet.
+[^39]: Aufgehoben; OS 48, 389.
+[^40]: LS 432.111; heute: LS 170.61.
+[^41]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
+[^42]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
+[^43]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^44]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^45]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^46]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^47]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^48]: Fassung gemäss RRB vom 24. Oktober 2018 (OS 74, 2; ABl 2018-10-26). In Kraft seit 1. Januar 2019.
