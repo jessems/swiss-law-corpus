@@ -3,385 +3,283 @@ jurisdiction: "BE"
 number: "752.321.1"
 title: "Wasserversorgungsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/106886/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/253556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20283"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-752.321.1
-
 Wasserversorgungsverordnung (WVV)
-vom 17.10.2001 (Stand 01.01.2009)
+
+vom 17.10.2001 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 5a Absätze 1 und 5, Artikel 11 und Artikel 12 des Wasserversorgungsgesetzes (WVG) vom 11. November 19961),
-auf Antrag der Bau-, Verkehrs- und Energiedirektion,
+
+gestützt auf Artikel 5a Absätze 1 und 5, Artikel 11 und Artikel 12 des Wasserversorgungsgesetzes vom 11. November 1996 (WVG)[^1],
+
+auf Antrag der Bau-, Verkehrs- und Energiedirektion, \*
+
 beschliesst:
 
-1 Allgemeines
-Art. 1
-Grundsatz
-1
-Diese Verordnung regelt die Einzelheiten über die Gewährung von Beiträgen
-aus dem Wasserfonds.
-Art. 2
-Aufgaben des AWA *
-1
-Zuständige Stelle der Bau-, Verkehrs- und Energiedirektion im Sinn des
-Wasserversorgungsgesetzes2) ist das Amt für Wasser und Abfall. *
-2
+# 1 Allgemeines
 
-a
-b
-c
-d
-e
-f
-g
-h
-i
+###### Art. 1 Grundsatz
 
-1)
+<sup>1</sup> Diese Verordnung regelt die Einzelheiten über die Gewährung von Beiträgen aus dem Wasserfonds.
 
-Das AWA hat insbesondere folgende Aufgaben und Befugnisse: *
-Behandlung der Gesuche und Erlass oder Vorbereitung der Entscheide,
-Genehmigung von Projekten und Projektänderungen,
-Festlegung der anrechenbaren Kosten der beitragsberechtigten Anlagen,
-der Beitragssätze und der Zuschläge zu den Beitragssätzen,
-Festlegung der für die Wahrung der gesetzlichen Bestimmungen erforderlichen Bedingungen und Auflagen,
-Erlass von Verfügungen zur Gesuchsabweisung,
-Erteilung von Bewilligungen zum vorzeitigen Baubeginn,
-Erstellung einer Prioritätenliste, wenn die Gesuche die Fondsmittel übersteigen,
-Führung des Wasserfonds,
-Ausrichtung von Beiträgen für Löschanlagen im Auftrag der Gebäudeversicherung Bern.
+###### Art. 2 Aufgaben des AWA \*
 
-BSG 752.32
-BSG 752.32
-* Änderungstabellen am Schluss des Erlasses
-01-72
-2)
+<sup>1</sup> Zuständige Stelle der Bau- und Verkehrsdirektion im Sinn des Wasserversorgungsgesetzes[^2] ist das Amt für Wasser und Abfall. \*
 
-752.321.1
+<sup>2</sup> Das AWA hat insbesondere folgende Aufgaben und Befugnisse: \*
 
-2
+- a \* Behandlung der Beitragsgesuche und Erlass oder Vorbereitung der Entscheide,
+- b Genehmigung von Projekten und Projektänderungen,
+- c Festlegung der anrechenbaren Kosten der beitragsberechtigten Anlagen, der Beitragssätze und der Zuschläge zu den Beitragssätzen,
+- d Festlegung der für die Wahrung der gesetzlichen Bestimmungen erforderlichen Bedingungen und Auflagen,
+- e Erlass von Verfügungen zur Gesuchsabweisung,
+- f Erteilung von Bewilligungen zum vorzeitigen Baubeginn,
+- g \* Erstellung einer Prioritätenliste, wenn die Beitragsgesuche die Fondsmittel übersteigen,
+- h Führung des Wasserfonds,
+- i Ausrichtung von Beiträgen für Löschanlagen im Auftrag der Gebäudeversicherung Bern.
 
-2 Verfahren
-Art. 3
-Gesuchseinreichung
-1
-Beitragsgesuche, die sich auf genehmigte Projekte stützen und in die Finanzkompetenz des AWA fallen, sind spätestens bei Vorliegen der Schlussabrechnung einzureichen. *
-2
+# 2 Beitragsgesuche \*
 
-Beitragsgesuche, die nicht in der Finanzkompetenz des AWA liegen, sind
-rechtzeitig vor Baubeginn einzureichen. *
-3
+###### Art. 3 Inhalt \*
 
-Die Beitragsgesuche haben alle für die Überprüfung der Beitragsberechtigung
-erforderlichen Angaben und Unterlagen zu enthalten.
-4
+<sup>1–2</sup> … \*
 
-Beitragsgesuche für umfangreiche Vorhaben können etappenweise behandelt
-werden.
-Art. 4
-Schlussabrechnung
-1
-Die Schlussabrechnung ist innerhalb eines Jahres seit der Inbetriebnahme
-des Werkes einzureichen.
+<sup>3</sup> Die Beitragsgesuche haben alle für die Überprüfung der Beitragsberechtigung erforderlichen Angaben und Unterlagen zu enthalten.
 
-3 Beitragswesen
-Art. 5
-Grundlagen
-1
-Massgebend für die Bestimmung der Beitragssätze ist gemäss Artikel 5a
-WVG die Anzahl der ständigen und nicht ständigen Einwohner.
-2
+<sup>4</sup> Beitragsgesuche für umfangreiche Vorhaben können etappenweise behandelt werden.
 
-Die Einwohnergleichwerte (EG) der nicht ständigen Einwohner werden wie
-folgt ermittelt:
-Objekt
+###### Art. 4 Frist \*
 
-Anzahl EG
+<sup>1</sup> Beitragsgesuche sind vor Baubeginn einzureichen. \*
 
-pro
+<sup>2</sup> Auf verspätet eingereichte Beitragsgesuche wird nicht eingetreten. \*
 
-Spitäler, Heime
+<sup>3</sup> Beitragsgesuche, die dringende Sanierungsarbeiten betreffen, können nach Baubeginn eingereicht werden, wenn nachgewiesen wird, dass eine Einreichung vor Baubeginn nicht zumutbar war. \*
 
-1
+# 3 Berechnung und Auszahlung der Beiträge \*
 
-Bett
+###### Art. 4a \* Mindestbeitragssatz
 
-Hotels, Pensionen
+<sup>1</sup> Der Mindestbeitragssatz gemäss Artikel 5a Absatz 1 Buchstabe a WVG beträgt zehn Prozent.
 
-0.5
+###### Art. 4b \* Höhe der Beiträge
 
-Bett
+<sup>1</sup> Der Beitragssatz an die anrechenbaren Kosten gemäss Artikel 5b Absatz 1a WVG wird wie folgt bestimmt:
 
-Ferienhäuser, und -wohnungen 0.5
+| Werterhaltungskosten in Franken pro Einwohner/-in und Jahr |  | Beitragssatz in Prozent |  |
+|---|---|---|---|
+| über 120 |  | 35 |  |
+| 109 bis 120 |  | 30 |  |
+| 97 bis 108 |  | 25 |  |
+| 85 bis 96 |  | 20 |  |
+| 73 bis 84 |  | 15 |  |
+| 49 bis 72 |  | 10 |  |
+| 25 bis 48 |  | 5 |  |
+| bis 24 |  | 0 |  |
 
-Zimmer
+<sup>2</sup> Der Beitrag an organisatorische Massnahmen gemäss Artikel 5 Absatz 1 Buchstabe i WVG beträgt 50 Prozent der anrechenbaren Kosten.
 
-Campingplätze
+<sup>3</sup> Der Beitrag an die anrechenbaren Kosten der Erneuerung von Transportleitungen gemäss Artikel 5 Absatz 3 WVG beträgt:
 
-Hektare
+| Werterhaltungskosten in Franken pro Einwohner/-in und Jahr | Beitragssatz in Prozent |
+|---|---|
+| über 156 | 30 |
+| 145 bis 156 | 25 |
+| 133 bis 144 | 20 |
 
-40
+###### Art. 5 Nicht ständige Einwohnerinnen und Einwohner \*
 
-Art. 6
-Beschaffungswerte und Werterhaltungskosten
-1
-Die Beschaffungswerte und die Werterhaltungskosten werden vom AWA periodisch nach einheitlichen Grundsätzen erhoben. Die Wasserversorgungen sind
-verpflichtet, die erforderlichen Angaben zu liefern. *
+<sup>1</sup> … \*
 
-3
+<sup>2</sup> Die Einwohnergleichwerte (EG) der nicht ständigen Einwohnerinnen und Einwohner werden wie folgt ermittelt: \*
 
-752.321.1
+| Objekt | Anzahl EG | pro |
+|---|---|---|
+| Spitäler, Heime | 1 | Bett |
+| Hotels, Pensionen | 0,5 \* | Bett |
+| Ferienhäuser und -wohnungen \* | 0,5 \* | Zimmer |
+| Campingplätze | 40 | Hektare |
 
-Art. 7
+###### Art. 6 Beschaffungswerte und Werterhaltungskosten
 
-Auszahlung
-a Entscheide des AWA *
-1
-Die Beiträge werden nach Massgabe der vorhandenen Fondsmittel und nach
-Vorliegen der Schlussabrechnung und nach Eintritt der Rechtskraft der Beitragsverfügung ausbezahlt.
-Art. 8
-b Andere Entscheide
-1
-Die Beiträge werden nach Massgabe der vorhandenen Fondsmittel und entsprechend dem Baufortschritt in angemessenen Abschlagszahlungen ausbezahlt.
-2
+<sup>1</sup> Die Beschaffungswerte und die Werterhaltungskosten werden vom AWA periodisch nach einheitlichen Grundsätzen erhoben. Die Wasserversorgungen sind verpflichtet, die erforderlichen Angaben zu liefern. \*
 
-Das AWA belegt die Abschlagszahlungen mit einem angemessenen Rückbehalt, der in der Regel erst mit der Genehmigung der Schlussabrechnung freigegeben wird. *
-3
+###### Art. 7 Beitragszusicherung \*
 
-Die Schlusszahlung erfolgt auf Grund der genehmigten Schlussabrechnung.
-Für teuerungsbedingte Mehrkosten wird der Beitrag ohne Nachsubventionierungsgesuch ausbezahlt, sofern sie ausgewiesen sind.
-Art. 9
-Verfall der Beiträge
-1
-Beitragszusicherungen für Gesuche nach Artikel 3 Absatz 2 verfallen, sofern
-mit den Arbeiten nicht innerhalb eines Jahres seit der Zusicherung begonnen
-wird.
-2
+<sup>1</sup> Das finanzkompetente Organ sichert den Beitrag zu. \*
 
-Bei Vorliegen besonderer Umstände kann das AWA eine angemessene Fristverlängerung gewähren. *
+<sup>2</sup> Die Beitragszusicherung verfällt, sofern mit den Arbeiten nicht innerhalb von drei Jahren seit der Zusicherung begonnen wird. \*
 
-3a. Kostendeckung *
-Art. 9a *
-1
-Die Gebühren sind so festzusetzen, dass die gesamten Aufwendungen der
-Wasserversorgung für den Betrieb und Unterhalt sowie die Einlagen in die
-Spezialfinanzierung nach Absatz 2 gedeckt werden.
-2
+###### Art. 8 Auszahlung \*
 
-Die Einlagen in die Spezialfinanzierung gemäss Artikel 12 WVG1) sind vorab
-für die Abschreibungen zu verwenden und haben pro Jahr mindestens 60 Prozent der Summe der folgenden Werte zu betragen:
-a
+<sup>1</sup> Der Beitrag wird nach Massgabe der vorhandenen Fondsmittel und nach Genehmigung der Schlussabrechnung ausbezahlt. \*
 
-1)
+<sup>2</sup> Teilzahlungen können entsprechend dem Baufortschritt und nach Massgabe der vorhandenen Fondsmittel ausbezahlt werden. \*
 
-1,25 Prozent des aktuellen Wiederbeschaffungswertes der Leitungen und
-Hydranten,
+<sup>3</sup> Für teuerungsbedingte Mehrkosten wird der Beitrag ohne Nachsubventionierungsgesuch ausbezahlt, sofern sie ausgewiesen sind. \*
 
-BSG 752.32
+###### Art. 9 Verfall der Beiträge
 
-752.321.1
+<sup>1</sup> Noch nicht ausbezahlte Beiträge verfallen, sofern die Schlussabrechnung nicht innerhalb von drei Jahren seit der Inbetriebnahme des Werkes eingereicht wird. \*
 
-4
+<sup>2</sup> … \*
 
-b
+# 3a. Kostendeckung \*
 
-1,5 Prozent des aktuellen Wiederbeschaffungswertes der Reservoire und
-anderen Wasserbehälter,
-c
-2 Prozent des aktuellen Wiederbeschaffungswertes der Wasserfassungen, Pumpwerke, Schächte und anderen Spezialbauwerke,
-d
-3 Prozent des aktuellen Wiederbeschaffungswertes der Wasseraufbereitungsanlagen,
-e
-5 Prozent des aktuellen Wiederbeschaffungswertes der Mess-, Steuerungs- und Regelanlagen.
-3
-Erreicht der Bestand der Spezialfinanzierung 25 Prozent des Wiederbeschaffungswertes, kann auf Einlagen in die Spezialfinanzierung teilweise oder ganz
-verzichtet werden.
+###### Art. 9a \*
 
-4 Schlussbestimmung
-Art. 10
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+<sup>1</sup> Die Gebühren sind so festzusetzen, dass die gesamten Aufwendungen der Wasserversorgung für den Betrieb und Unterhalt sowie die Einlagen in die Spezialfinanzierung nach Absatz 2 gedeckt werden.
 
-Bern, 17. Oktober 2001
+<sup>2</sup> Die Einlagen in die Spezialfinanzierung gemäss Artikel 12 WVG[^3] sind vorab für die Abschreibungen zu verwenden und haben pro Jahr mindestens 60 Prozent der Summe der folgenden Werte zu betragen:
 
-Im Namen des Regierungsrates
-Der Präsident: Luginbühl
-Der Staatsschreiber: Nuspliger
+- a 1,25 Prozent des aktuellen Wiederbeschaffungswertes der Leitungen und Hydranten,
+- b 1,5 Prozent des aktuellen Wiederbeschaffungswertes der Reservoire und anderen Wasserbehälter,
+- c 2 Prozent des aktuellen Wiederbeschaffungswertes der Wasserfassungen, Pumpwerke, Schächte und anderen Spezialbauwerke,
+- d 3 Prozent des aktuellen Wiederbeschaffungswertes der Wasseraufbereitungsanlagen,
+- e \* 5 Prozent des aktuellen Wiederbeschaffungswertes der Mess-, Steuerungs- und Regelanlagen,
+- f \* ein aufgrund der Laufzeit festzulegender Prozentsatz des Einkaufs in bestehende Wasserversorgungsanlagen,
+- g \* ein aufgrund der Laufzeit festzulegender Prozentsatz der einmaligen Konzessionsabgabe.
 
-5
+<sup>2a</sup> Für die Höhe der jährlichen Einlage ist der Nettowiederbeschaffungswert massgebend. \*
 
-752.321.1
+<sup>2b</sup> Der Nettowiederbeschaffungswert entspricht dem Wiederbeschaffungswert abzüglich der gemäss folgender Tabelle berechneten Fondsbeiträge: \*
+
+| Werterhaltungskosten in Franken pro Einwohner/-in und Jahr | Beitragssatz in Prozent |
+|---|---|
+| über 120 | 50 |
+| 109 bis 120 | 45 |
+| 97 bis 108 | 40 |
+| 85 bis 96 | 35 |
+| 73 bis 84 | 30 |
+| 49 bis 72 | 25 |
+
+<sup>2c</sup> Abzuziehen sind zudem die Fondsbeiträge an die Erneuerung von Transportleitungen nach Artikel 4b Absatz 3. \*
+
+<sup>3</sup> Erreicht der Bestand der Spezialfinanzierung 25 Prozent des Wiederbeschaffungswertes, kann auf Einlagen in die Spezialfinanzierung teilweise oder ganz verzichtet werden.
+
+# 4 Schlussbestimmung
+
+###### Art. 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
+Bern, 17. Oktober 2001 Im Namen des Regierungsrates Der Präsident: Luginbühl Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-17.10.2001
-13.10.2004
-13.10.2004
-26.10.2005
-26.10.2005
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
 
-Inkrafttreten
-01.01.2002
-01.01.2005
-01.01.2005
-01.01.2006
-01.01.2006
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-Element
-Erlass
-Titel 3a.
-Art. 9a
-Art. 2 Abs. 1
-Art. 8 Abs. 2
-Art. 2
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 6 Abs. 1
-Art. 7
-Art. 8 Abs. 2
-Art. 9 Abs. 2
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-
-BAG-Fundstelle
-01-72
-04-76
-04-76
-05-129
-05-129
-08-125
-08-125
-08-125
-08-125
-08-125
-08-125
-08-125
-08-125
-08-125
-
-752.321.1
-
-6
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 17.10.2001 |  | 01.01.2002 |  | Erlass |  | Erstfassung |  | 01-72 |  |
+| 13.10.2004 |  | 01.01.2005 |  | Titel 3a. |  | eingefügt |  | 04-76 |  |
+| 13.10.2004 |  | 01.01.2005 |  | Art. 9a |  | eingefügt |  | 04-76 |  |
+| 26.10.2005 |  | 01.01.2006 |  | Art. 2 Abs. 1 |  | geändert |  | 05-129 |  |
+| 26.10.2005 |  | 01.01.2006 |  | Art. 8 Abs. 2 |  | geändert |  | 05-129 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 2 |  | Titel geändert |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 2 Abs. 1 |  | geändert |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 2 Abs. 2 |  | geändert |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 3 Abs. 1 |  | geändert |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 3 Abs. 2 |  | geändert |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 6 Abs. 1 |  | geändert |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 7 |  | Titel geändert |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 8 Abs. 2 |  | geändert |  | 08-125 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 9 Abs. 2 |  | geändert |  | 08-125 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Ingress |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 2 Abs. 1 |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 2 Abs. 2, a |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 2 Abs. 2, g |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Titel 2 |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 3 |  | Titel geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 3 Abs. 1 |  | aufgehoben |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 3 Abs. 2 |  | aufgehoben |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4 |  | Titel geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4 Abs. 1 |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4 Abs. 2 |  | eingefügt |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4 Abs. 3 |  | eingefügt |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Titel 3 |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4a |  | eingefügt |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 4b |  | eingefügt |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 |  | Titel geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 Abs. 1 |  | aufgehoben |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 Abs. 2 |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 Abs. 2, Tabelle, "Hotels, Pensionen" / "Anzahl EG" |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 Abs. 2, Tabelle, "Ferienhäuser und -wohnungen" |  | umbenannt |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 5 Abs. 2, Tabelle, "Ferienhäuser und -wohnungen" / "Anzahl EG" |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 7 |  | Titel geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 7 Abs. 1 |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 7 Abs. 2 |  | eingefügt |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 8 |  | Titel geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 8 Abs. 1 |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 8 Abs. 2 |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 8 Abs. 3 |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9 Abs. 1 |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9 Abs. 2 |  | aufgehoben |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a Abs. 2, e |  | geändert |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a Abs. 2, f |  | eingefügt |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a Abs. 2, g |  | eingefügt |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a Abs. 2a |  | eingefügt |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a Abs. 2b |  | eingefügt |  | 19-073 |  |
+| 20.11.2019 |  | 01.01.2020 |  | Art. 9a Abs. 2c |  | eingefügt |  | 19-073 |  |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2
-Art. 2 Abs. 1
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 6 Abs. 1
-Art. 7
-Art. 8 Abs. 2
-Art. 8 Abs. 2
-Art. 9 Abs. 2
-Titel 3a.
-Art. 9a
 
-Beschluss
-17.10.2001
-29.10.2008
-26.10.2005
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-26.10.2005
-29.10.2008
-29.10.2008
-13.10.2004
-13.10.2004
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 17.10.2001 |  | 01.01.2002 |  | Erstfassung |  | 01-72 |  |
+| Ingress |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 2 |  | 29.10.2008 |  | 01.01.2009 |  | Titel geändert |  | 08-125 |  |
+| Art. 2 Abs. 1 |  | 26.10.2005 |  | 01.01.2006 |  | geändert |  | 05-129 |  |
+| Art. 2 Abs. 1 |  | 29.10.2008 |  | 01.01.2009 |  | geändert |  | 08-125 |  |
+| Art. 2 Abs. 1 |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 2 Abs. 2 |  | 29.10.2008 |  | 01.01.2009 |  | geändert |  | 08-125 |  |
+| Art. 2 Abs. 2, a |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 2 Abs. 2, g |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Titel 2 |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 3 |  | 20.11.2019 |  | 01.01.2020 |  | Titel geändert |  | 19-073 |  |
+| Art. 3 Abs. 1 |  | 29.10.2008 |  | 01.01.2009 |  | geändert |  | 08-125 |  |
+| Art. 3 Abs. 1 |  | 20.11.2019 |  | 01.01.2020 |  | aufgehoben |  | 19-073 |  |
+| Art. 3 Abs. 2 |  | 29.10.2008 |  | 01.01.2009 |  | geändert |  | 08-125 |  |
+| Art. 3 Abs. 2 |  | 20.11.2019 |  | 01.01.2020 |  | aufgehoben |  | 19-073 |  |
+| Art. 4 |  | 20.11.2019 |  | 01.01.2020 |  | Titel geändert |  | 19-073 |  |
+| Art. 4 Abs. 1 |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 4 Abs. 2 |  | 20.11.2019 |  | 01.01.2020 |  | eingefügt |  | 19-073 |  |
+| Art. 4 Abs. 3 |  | 20.11.2019 |  | 01.01.2020 |  | eingefügt |  | 19-073 |  |
+| Titel 3 |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 4a |  | 20.11.2019 |  | 01.01.2020 |  | eingefügt |  | 19-073 |  |
+| Art. 4b |  | 20.11.2019 |  | 01.01.2020 |  | eingefügt |  | 19-073 |  |
+| Art. 5 |  | 20.11.2019 |  | 01.01.2020 |  | Titel geändert |  | 19-073 |  |
+| Art. 5 Abs. 1 |  | 20.11.2019 |  | 01.01.2020 |  | aufgehoben |  | 19-073 |  |
+| Art. 5 Abs. 2 |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 5 Abs. 2, Tabelle, "Hotels, Pensionen" / "Anzahl EG" |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 5 Abs. 2, Tabelle, "Ferienhäuser und -wohnungen" |  | 20.11.2019 |  | 01.01.2020 |  | umbenannt |  | 19-073 |  |
+| Art. 5 Abs. 2, Tabelle, "Ferienhäuser und -wohnungen" / "Anzahl EG" |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 6 Abs. 1 |  | 29.10.2008 |  | 01.01.2009 |  | geändert |  | 08-125 |  |
+| Art. 7 |  | 29.10.2008 |  | 01.01.2009 |  | Titel geändert |  | 08-125 |  |
+| Art. 7 |  | 20.11.2019 |  | 01.01.2020 |  | Titel geändert |  | 19-073 |  |
+| Art. 7 Abs. 1 |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 7 Abs. 2 |  | 20.11.2019 |  | 01.01.2020 |  | eingefügt |  | 19-073 |  |
+| Art. 8 |  | 20.11.2019 |  | 01.01.2020 |  | Titel geändert |  | 19-073 |  |
+| Art. 8 Abs. 1 |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 8 Abs. 2 |  | 26.10.2005 |  | 01.01.2006 |  | geändert |  | 05-129 |  |
+| Art. 8 Abs. 2 |  | 29.10.2008 |  | 01.01.2009 |  | geändert |  | 08-125 |  |
+| Art. 8 Abs. 2 |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 8 Abs. 3 |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 9 Abs. 1 |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 9 Abs. 2 |  | 29.10.2008 |  | 01.01.2009 |  | geändert |  | 08-125 |  |
+| Art. 9 Abs. 2 |  | 20.11.2019 |  | 01.01.2020 |  | aufgehoben |  | 19-073 |  |
+| Titel 3a. |  | 13.10.2004 |  | 01.01.2005 |  | eingefügt |  | 04-76 |  |
+| Art. 9a |  | 13.10.2004 |  | 01.01.2005 |  | eingefügt |  | 04-76 |  |
+| Art. 9a Abs. 2, e |  | 20.11.2019 |  | 01.01.2020 |  | geändert |  | 19-073 |  |
+| Art. 9a Abs. 2, f |  | 20.11.2019 |  | 01.01.2020 |  | eingefügt |  | 19-073 |  |
+| Art. 9a Abs. 2, g |  | 20.11.2019 |  | 01.01.2020 |  | eingefügt |  | 19-073 |  |
+| Art. 9a Abs. 2a |  | 20.11.2019 |  | 01.01.2020 |  | eingefügt |  | 19-073 |  |
+| Art. 9a Abs. 2b |  | 20.11.2019 |  | 01.01.2020 |  | eingefügt |  | 19-073 |  |
+| Art. 9a Abs. 2c |  | 20.11.2019 |  | 01.01.2020 |  | eingefügt |  | 19-073 |  |
 
-Inkrafttreten
-01.01.2002
-01.01.2009
-01.01.2006
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2006
-01.01.2009
-01.01.2009
-01.01.2005
-01.01.2005
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-01-72
-08-125
-05-129
-08-125
-08-125
-08-125
-08-125
-08-125
-08-125
-05-129
-08-125
-08-125
-04-76
-04-76
+[^1]: BSG 752.32
+[^2]: BSG 752.32
+[^3]: BSG 752.32
