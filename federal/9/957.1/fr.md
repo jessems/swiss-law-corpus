@@ -5,979 +5,474 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Loi fédérale du 3 octobre 2008 sur les titres intermédiés (LTI)"
 short: "LTI"
 lang: "fr"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20191101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20191101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-450-20200101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur les titres intermédiés
-
 957.1
+
+Loi fédérale <br>sur les titres intermédiés**[^1]∗**
 
 (LTI)
-du 3 octobre 2008 (Etat le 1er novembre 2019)
+
+du 3 octobre 2008 (Etat le 1<sup>er</sup> janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 98, al. 1, et 122, al. 1, de la Constitution1,
-vu le message du Conseil fédéral du 15 novembre 20062,
+
+vu les art. 98, al. 1, et 122, al. 1, de la Constitution[^2],<br>vu le message du Conseil fédéral du 15 novembre 2006[^3],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 But, champ d’application et définitions
 
-But, champ d’application et définitions
+###### Art. 1 Objet et but
 
-Art. 1
+<sup>1</sup> La présente loi règle la conservation des papiers-valeurs et des droits-valeurs par les dépositaires ainsi que leur transfert.
 
-Objet et but
+<sup>2</sup> Elle garantit la protection des droits de propriété des investisseurs. Elle contribue à assurer la sécurité juridique dans les rapports internationaux, l’efficience du règlement des opérations sur titres ainsi que la stabilité du système financier.
 
-1 La présente loi règle la conservation des papiers-valeurs et des droits-valeurs par
+###### Art. 2 Champ d’application
 
-les dépositaires ainsi que leur transfert.
-2 Elle garantit la protection des droits de propriété des investisseurs. Elle contribue à
+<sup>1</sup> La présente loi s’applique aux titres intermédiés qu’un dépositaire a inscrits au crédit d’un compte de titres.
 
-assurer la sécurité juridique dans les rapports internationaux, l’efficience du règlement des opérations sur titres ainsi que la stabilité du système financier.
-Art. 2
+<sup>2</sup> Elle ne porte pas atteinte aux dispositions sur l’inscription d’actions nominatives au registre des actions.
 
-Champ d’application
+###### Art. 3 Titres intermédiés
 
-1 La présente loi s’applique aux titres intermédiés qu’un dépositaire a inscrits au
+<sup>1</sup>
 
-crédit d’un compte de titres.
-2 Elle ne porte pas atteinte aux dispositions sur l’inscription d’actions nominatives
+Les titres intermédiés au sens de la présente loi sont les créances et les droits sociaux fongibles à l’encontre d’un émetteur qui répondent aux conditions suivantes:
 
-au registre des actions.
-Art. 3
+- a. ils sont inscrits au crédit d’un compte de titres;
+- b. le titulaire du compte peut en disposer selon la présente loi.
 
-Titres intermédiés
+<sup>1bis</sup> Sont également considérés comme des titres intermédiés au sens de la présente loi tout instrument financier et tout droit sur un instrument financier dont la conservation est soumise à un droit étranger qui lui reconnaît une fonction comparable.[^4]
 
-1 Les titres intermédiés au sens de la présente loi sont les créances et les droits
+<sup>2</sup> Les titres intermédiés sont opposables au dépositaire ainsi qu’à tout tiers; ils sont soustraits à la mainmise des autres créanciers du dépositaire.
 
-sociaux fongibles à l’encontre d’un émetteur qui répondent aux conditions suivantes:
-a.
+###### Art. 4 Dépositaires
 
-ils sont inscrits au crédit d’un compte de titres;
+<sup>1</sup> Un dépositaire au sens de la présente loi tient des comptes de titres au nom de personnes ou de communautés.
 
-b.
+<sup>2</sup>
 
-le titulaire du compte peut en disposer selon la présente loi.
+Sont des dépositaires:
 
-1bis Sont également considérés comme des titres intermédiés au sens de la présente
+- a. les banques au sens de la loi du 8 novembre 1934 sur les banques[^5];
+- b.[^6] les maisons de titres au sens de l’art. 41 la loi fédérale du 15 juin 2018 sur les établissements financiers[^7];
+- c.[^8] les directions de fonds au sens de l’art. 32 de la loi fédérale sur les établissements financiers, dans la mesure où elles tiennent des comptes de parts;
+- d.[^9] les dépositaires centraux au sens de l’art. 61 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^10];
+- e. la Banque nationale suisse au sens de la loi du 3 octobre 2003 sur la Banque nationale;
+- f. la Poste Suisse au sens de la loi du 30 avril 1997 sur l’organisation de la Poste[^11].
 
-loi tout instrument financier et tout droit sur un instrument financier dont la conservation est soumise à un droit étranger qui lui reconnaît une fonction comparable.3
-RO 2009 3577
-
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 101
-2
-FF 2006 8817
-3
-Introduit par l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+<sup>3</sup> Sont également considérés comme des dépositaires, lorsqu’ils tiennent des comptes de titres dans le cadre de leur activité professionnelle, les banques étrangères, les maisons de titres étrangères et les autres établissements financiers étrangers, ainsi que les dépositaires centraux étrangers.[^12]
 
-1
-
-957.1
-
-Titres intermédiés
-
-2 Les titres intermédiés sont opposables au dépositaire ainsi qu’à tout tiers; ils sont
-
-soustraits à la mainmise des autres créanciers du dépositaire.
-Art. 4
-
-Dépositaires
-
-1 Un dépositaire au sens de la présente loi tient des comptes de titres au nom de
-
-personnes ou de communautés.
-2 Sont des dépositaires:
-
-a.
-
-les banques au sens de la loi du 8 novembre 1934 sur les banques4;
-
-b.
-
-les négociants au sens de la loi du 24 mars 1995 sur les bourses5;
-
-c.
-
-les directions de fonds au sens de la loi du 23 juin 2006 sur les placements
-collectifs6, dans la mesure où elles tiennent des comptes de parts;
-
-d.7 les dépositaires centraux au sens de l’art. 61 de la loi du 19 juin 2015 sur
-l’infrastructure des marchés financiers8;
-e.
-
-la Banque nationale suisse au sens de la loi du 3 octobre 2003 sur la Banque
-nationale;
-
-f.
-
-la Poste Suisse au sens de la loi du 30 avril 1997 sur l’organisation de la
-Poste9.
-
-3 Sont également considérés comme des dépositaires les banques étrangères, les
-
-négociants étrangers, les dépositaires centraux étrangers et les autres intermédiaires
-financiers étrangers qui tiennent des comptes de titres dans le cadre de leur activité
-professionnelle.
-Art. 5
-
-Définitions
+###### Art. 5 Définitions
 
 Dans la présente loi, on entend par:
 
-4
-5
-6
-7
-8
-9
+- a. *sous-dépositaire:* un dépositaire qui tient des comptes de titres pour d’autres dépositaires;
+- b. *titulaire d’un compte:* une personne ou une communauté au nom de laquelle un dépositaire tient un compte de titres;
+- c. *investisseur:* le titulaire d’un compte dont il n’est pas le dépositaire ou le dépositaire qui détient des titres intermédiés pour son propre compte;
+- d. *investisseur qualifié:* un dépositaire; une entreprise d’assurance soumise à une surveillance prudentielle; une corporation de droit public, une institution de prévoyance ou une entreprise disposant d’une trésorerie gérée à titre professionnel;
+- e. *papiers-valeurs en dépôt collectif:* des papiers-valeurs conservés conformément à l’art. 973*a* du code des obligations[^13];
+- f. *certificat global:* un papier-valeur au sens de l’art. 973*b* du code des obligations;
+- g. *droits-valeurs:* des droits au sens de l’art. 973*c* du code des obligations.
 
-2
+# Chapitre 2 Création, conversion et extinction de titres intermédiés
 
-a.
+###### Art. 6 Création
 
-sous-dépositaire: un dépositaire qui tient des comptes de titres pour d’autres
-dépositaires;
+<sup>1</sup>
 
-b.
+Des titres intermédiés sont créés:
 
-titulaire d’un compte: une personne ou une communauté au nom de laquelle
-un dépositaire tient un compte de titres;
+- a. lorsqu’un dépositaire reçoit des papiers-valeurs en dépôt collectif et qu’il les inscrit au crédit d’un ou de plusieurs comptes de titres;
+- b. lorsqu’un dépositaire reçoit en dépôt un certificat global et qu’il inscrit les droits correspondants au crédit d’un ou de plusieurs comptes de titres;
+- c. lorsqu’un dépositaire inscrit des droits-valeurs au registre principal et les droits correspondants au crédit d’un ou de plusieurs comptes de titres.
 
-c.
+<sup>2</sup> Pour chaque émission de droits-valeurs, un seul dépositaire tient le registre principal. Celui-ci comporte des indications sur l’émission, le nombre et la valeur nominale des droits-valeurs émis; il est public.
 
-investisseur: le titulaire d’un compte dont il n’est pas le dépositaire ou le dépositaire qui détient des titres intermédiés pour son propre compte;
+###### Art. 7 Conversion
 
-d.
+<sup>1</sup> À moins que ses statuts ou que les conditions de l’émission n’en disposent autrement, l’émetteur peut, en tout temps et sans le consentement du titulaire d’un compte, convertir en l’une des deux autres formes les titres déposés auprès d’un intermédiaire sous la forme de papiers-valeurs en dépôt collectif, de certificats globaux ou de droits-valeurs. Il en supporte les frais.
 
-investisseur qualifié: un dépositaire; une entreprise d’assurance soumise à
-une surveillance prudentielle; une corporation de droit public, une institution
+<sup>2</sup> Pour autant que les statuts de l’émetteur ou que les conditions de l’émission le prévoient, le titulaire d’un compte peut exiger en tout temps de l’émetteur qu’il établisse des papiers-valeurs dont le nombre et le genre correspondent aux titres intermédiés qui sont inscrits à son compte et qui sont fondés sur le dépôt d’un certificat global ou sur l’inscription de droits-valeurs au registre principal. Il supporte les frais de cette conversion à moins que les conditions de l’émission ou les statuts de l’émetteur n’en disposent autrement.
 
-RS 952.0
-RS 954.1
-RS 951.31
-Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-RS 958.1
-[RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385, 2007 4703.
-RO 2012 5043 annexe ch. I]. Voir actuellement la L du 17 déc. 2010 sur l’organisation de
-la Poste (RS 783.1).
+<sup>3</sup> Le dépositaire s’assure que la conversion des titres ne modifie pas le nombre total des créances et des droits sociaux émis.
 
-Titres intermédiés. LF
+###### Art. 8 Délivrance et extinction en général[^14]
 
-957.1
+<sup>1</sup>
 
-de prévoyance ou une entreprise disposant d’une trésorerie gérée à titre professionnel;
-e.
+Le titulaire d’un compte peut exiger en tout temps du dépositaire qu’il lui remette ou lui fasse remettre des papiers-valeurs dont le nombre et le genre correspondent aux titres inscrits au crédit de son compte:
 
-papiers-valeurs en dépôt collectif: des papiers-valeurs conservés conformément à l’art. 973a du code des obligations10;
+- a. si les papiers-valeurs correspondants sont conservés par le dépositaire ou un sous-dépositaire;
+- b. s’il a droit à l’établissement de papiers-valeurs conformément à l’art. 7, al. 2.
 
-f.
+<sup>2</sup> Le titulaire du compte a droit à ce que lui soient remis des papiers-valeurs conformes aux usages du marché sur lequel ces titres sont négociés.
 
-certificat global: un papier-valeur au sens de l’art. 973b du code des obligations;
+<sup>3</sup> Le dépositaire s’assure que la remise des papiers-valeurs n’intervienne que lorsque des titres intermédiés dont le nombre et le genre correspondent aux papiers-valeurs ont été débités du compte de titres correspondant.
 
-g.
+###### Art. 8a[^15] Délivrance d’actions au porteur de sociétés anonymes sans titres de participation cotés en bourse
 
-droits-valeurs: des droits au sens de l’art. 973c du code des obligations.
+Pour les sociétés anonymes qui n’ont pas de titres de participation cotés en bourse et dont les actions au porteur sont émises sous forme de titres intermédiés, le dépositaire désigné par la société en vertu de l’art. 697j, al. 5, du code des obligations s’assure que les papiers-valeurs soient remis uniquement:
 
-Chapitre 2
+- a. en cas de cessation de sa fonction: au dépositaire en Suisse que la société a désigné pour le remplacer;
+- b. en cas de conversion des actions au porteur en actions nominatives: à la société;
+- c. en cas de destruction des actions au porteur: à la société.
 
-Création, conversion et extinction de titres intermédiés
+# Chapitre 3 Détention de titres intermédiés auprès d’un sous-dépositaire et titres disponibles
 
-Art. 6
+###### Art. 9 Autorisation
 
-Création
+<sup>1</sup> Tout dépositaire est autorisé à détenir des titres intermédiés, des papiers-valeurs ou des droits-valeurs auprès d’un sous-dépositaire en Suisse ou à l’étranger. Le consentement du titulaire du compte n’est pas requis.
 
-1 Des titres intermédiés sont créés:
+<sup>2</sup> Le consentement exprès du titulaire du compte est toutefois requis si le dépositaire à l’étranger n’est pas soumis à une surveillance adéquate.
 
-a.
+###### Art. 10 Effets
 
-lorsqu’un dépositaire reçoit des papiers-valeurs en dépôt collectif et qu’il les
-inscrit au crédit d’un ou de plusieurs comptes de titres;
+<sup>1</sup> Le dépositaire inscrit au crédit du compte de titres du titulaire les titres intermédiés inscrits au crédit de son propre compte de titres tenu par le sous-dépositaire.
 
-b.
+<sup>2</sup> Si la détention des titres auprès du sous-dépositaire n’est pas soumise à la présente loi, le titulaire du compte acquiert par cette inscription des droits au moins équivalents aux droits obtenus par le dépositaire.
 
-lorsqu’un dépositaire reçoit en dépôt un certificat global et qu’il inscrit les
-droits correspondants au crédit d’un ou de plusieurs comptes de titres;
+###### Art. 11 Titres disponibles
 
-c.
+<sup>1</sup> Tout dépositaire détient lui-même ou auprès d’un sous-dépositaire des titres intermédiés dont le nombre et le genre correspondent au moins à la somme des titres intermédiés inscrits au crédit des comptes de titres de ses titulaires de compte (titres disponibles).
 
-lorsqu’un dépositaire inscrit des droits-valeurs au registre principal et les
-droits correspondants au crédit d’un ou de plusieurs comptes de titres.
+<sup>2</sup> Si la somme des titres disponibles est inférieure à la somme des titres intermédiés inscrits au crédit des comptes, le dépositaire acquiert sans délai des titres intermédiés à concurrence du découvert.
 
-2 Pour chaque émission de droits-valeurs, un seul dépositaire tient le registre principal. Celui-ci comporte des indications sur l’émission, le nombre et la valeur nominale des droits-valeurs émis; il est public.
+<sup>3</sup>
 
-Art. 7
+Sont des titres disponibles:
 
-Conversion
+- a. les titres intermédiés inscrits au crédit d’un compte de titres que le dépositaire détient auprès d’un sous-dépositaire;
+- b. les titres que le dépositaire conserve lui-même sous la forme de papiers-valeurs en dépôt collectif, de certificats globaux ou de droits-valeurs inscrits à son registre principal;
+- c. les titres dont le dépositaire peut librement exiger la remise par d’autres dépositaires pendant la durée prescrite ou usuelle du règlement régulier sur le marché correspondant, mais au plus pendant huit jours.
 
-1 À moins que ses statuts ou que les conditions de l’émission n’en disposent autre-
+###### Art. 12 Proprestitres et titres de tiers
 
-ment, l’émetteur peut, en tout temps et sans le consentement du titulaire d’un
-compte, convertir en l’une des deux autres formes les titres déposés auprès d’un
-intermédiaire sous la forme de papiers-valeurs en dépôt collectif, de certificats
-globaux ou de droits-valeurs. Il en supporte les frais.
-2 Pour autant que les statuts de l’émetteur ou que les conditions de l’émission le
+<sup>1</sup>
 
-prévoient, le titulaire d’un compte peut exiger en tout temps de l’émetteur qu’il
-établisse des papiers-valeurs dont le nombre et le genre correspondent aux titres
-intermédiés qui sont inscrits à son compte et qui sont fondés sur le dépôt d’un certificat global ou sur l’inscription de droits-valeurs au registre principal. Il supporte les
-frais de cette conversion à moins que les conditions de l’émission ou les statuts de
-l’émetteur n’en disposent autrement.
-3 Le dépositaire s’assure que la conversion des titres ne modifie pas le nombre total
+Si le dépositaire détient ses propres titres et des titres de tiers sur des comptes de titres distincts auprès d’un sous-dépositaire, les titres du titulaire d’un compte et ses droits à la remise de titres ne sont pas affectés par:
 
-des créances et des droits sociaux émis.
+- a. une convention de compensation conclue entre le dépositaire et le sous-dépositaire à laquelle le titulaire du compte n’est pas partie;
+- b. tout droit de gage, de rétention ou de réalisation du sous-dépositaire ou d’un tiers auquel le titulaire du compte n’a pas consenti.
 
-10
+<sup>2</sup> Le dépositaire ne peut pas disposer des titres du titulaire du compte avant de les avoir transférés à son propre compte dans l’exercice de son droit d’utilisation.
 
-RS 220
+<sup>3</sup> Toute convention contraire est nulle.
 
-3
+# Chapitre 4 Droits résultant des titres intermédiés
 
-957.1
+## Section 1 Droits généraux du titulaire d’un compte
 
-Titres intermédiés
+###### Art. 13 Principe
 
-Art. 8
+<sup>1</sup> La création d’un titre intermédié ne modifie pas les droits de l’investisseur à l’égard de l’émetteur.
 
-Délivrance et extinction en général11
+<sup>2</sup> Le titulaire d’un compte ne peut exercer ses droits sur des titres intermédiés que par son dépositaire, à moins que la présente loi n’en dispose autrement.
 
-1 Le titulaire d’un compte peut exiger en tout temps du dépositaire qu’il lui remette
+###### Art. 14 Saisie et séquestre
 
-ou lui fasse remettre des papiers-valeurs dont le nombre et le genre correspondent
-aux titres inscrits au crédit de son compte:
-a.
+<sup>1</sup> Lorsqu’une saisie, un séquestre ou une autre mesure provisionnelle sont ordonnés sur les titres intermédiés du titulaire d’un compte, cette mesure est exécutée exclusivement en mains du dépositaire qui tient le compte du titulaire au crédit duquel les titres sont inscrits.
 
-si les papiers-valeurs correspondants sont conservés par le dépositaire ou un
-sous-dépositaire;
+<sup>2</sup> Tout séquestre, saisie ou autre mesure provisionnelle à l’encontre du titulaire du compte qui est exécuté en mains d’un sous-dépositaire est nul.
 
-b.
+###### Art. 15 Instructions
 
-s’il a droit à l’établissement de papiers-valeurs conformément à l’art. 7, al. 2.
+<sup>1</sup> Le dépositaire est tenu d’exécuter les instructions du titulaire d’un compte tendant à disposer de ses titres conformément au contrat qui les lie.
 
-2 Le titulaire du compte a droit à ce que lui soient remis des papiers-valeurs con-
+<sup>2</sup> Le dépositaire n’a ni le droit ni l’obligation de vérifier la cause juridique d’une instruction.
 
-formes aux usages du marché sur lequel ces titres sont négociés.
-3 Le dépositaire s’assure que la remise des papiers-valeurs n’intervienne que lorsque
+<sup>3</sup> Le titulaire du compte peut révoquer une instruction jusqu’au moment fixé par le contrat qui le lie à son dépositaire ou par les règles du système de compensation ou de règlement des opérations sur titres utilisé. L’instruction est irrévocable dès que le dépositaire a débité le compte de titres du titulaire.
 
-des titres intermédiés dont le nombre et le genre correspondent aux papiers-valeurs
-ont été débités du compte de titres correspondant.
-Art. 8a12
+###### Art. 16 Attestation
 
-Délivrance d’actions au porteur de sociétés anonymes sans titres de
-participation cotés en bourse
+Le titulaire d’un compte de titres peut exiger en tout temps du dépositaire qu’il établisse une attestation des titres inscrits à son compte. Cette attestation n’est pas un papier-valeur.
 
-Pour les sociétés anonymes qui n’ont pas de titres de participation cotés en bourse et
-dont les actions au porteur sont émises sous forme de titres intermédiés, le dépositaire désigné par la société en vertu de l’art. 697j, al. 5, du code des obligations
-s’assure que les papiers-valeurs soient remis uniquement:
-a.
+## Section 2 Droits du titulaire d’un compte lors de la liquidation d’un dépositaire
 
-en cas de cessation de sa fonction: au dépositaire en Suisse que la société a
-désigné pour le remplacer;
+###### Art. 17 Distraction
 
-b.
+<sup>1</sup>
 
-en cas de conversion des actions au porteur en actions nominatives: à la société;
+Lorsqu’un dépositaire fait l’objet d’une procédure de liquidation forcée tendant à l’exécution générale, le liquidateur distrait d’office de la masse, à concurrence des avoirs en compte de titres disponibles:
 
-c.
+- a. les titres intermédiés inscrits au crédit d’un compte de titres que le dépositaire détient auprès d’un sous-dépositaire;
+- b. les titres que le dépositaire conserve lui-même sous la forme de papiers-valeurs en dépôt collectif, de certificats globaux ou de droits-valeurs inscrits à son registre principal;
+- c. les prétentions librement disponibles du dépositaire à l’encontre de tiers portant sur la livraison de titres intermédiés résultant d’opérations au comptant, d’opérations à terme échues, d’opérations de couverture ou d’émissions pour le compte de titulaires d’un compte.
 
-en cas de destruction des actions au porteur: à la société.
+<sup>2</sup> Si le dépositaire détient ses propres titres et les titres de ses clients titulaires d’un compte sur un même compte de titres auprès d’un sous-dépositaire, les titres inscrits au crédit de ce compte sont présumés être ceux de ses clients titulaires d’un compte.
 
-Chapitre 3
-Détention de titres intermédiés auprès d’un sous-dépositaire et
-titres disponibles
-Art. 9
+<sup>3</sup> Le liquidateur d’un dépositaire doit remplir les obligations du dépositaire envers le sous-dépositaire qui résultent de la conservation des titres intermédiés ou du financement de leur acquisition.
 
-Autorisation
+<sup>4</sup>
 
-1 Tout dépositaire est autorisé à détenir des titres intermédiés, des papiers-valeurs ou
+Les titres distraits et les prétentions à la remise de titres sont:
 
-des droits-valeurs auprès d’un sous-dépositaire en Suisse ou à l’étranger. Le consentement du titulaire du compte n’est pas requis.
-2 Le consentement exprès du titulaire du compte est toutefois requis si le dépositaire
-à l’étranger n’est pas soumis à une surveillance adéquate.
-11
+- a. soit transférés au nouveau dépositaire désigné par le titulaire d’un compte;
+- b. soit remis au titulaire d’un compte sous la forme de papiers-valeurs.
 
-12
+<sup>5</sup> Les prétentions du dépositaire visées à l’art. 21 sont réservées.
 
-4
+###### Art. 18 Distraction lors de la liquidation d’un sous-dépositaire
 
-Nouvelle teneur selon le ch. I 4 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à
-des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-Introduit par le ch. I 4 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+Lorsqu’un sous-dépositaire fait l’objet d’une procédure de liquidation forcée tendant à l’exécution générale, le dépositaire fait valoir à l’encontre du sous-dépositaire la distraction des titres au profit de ses titulaires d’un compte.
 
-Titres intermédiés. LF
+###### Art. 19 Découvert
 
-Art. 10
+<sup>1</sup> Si les titres distraits ne suffisent pas à désintéresser complètement les titulaires d’un compte, les titres du même genre que le dépositaire détient pour son propre compte sont distraits à concurrence du découvert, même lorsque ces titres sont conservés séparément des titres de ses titulaires d’un compte.
 
-957.1
+<sup>2</sup> Si les titulaires d’un compte ne sont toujours pas complètement désintéressés, ils supportent le découvert à proportion du solde des titres du genre manquant crédités à leur compte de titres. Ils obtiennent une créance compensatoire d’un montant équivalent contre le dépositaire.
 
-Effets
+###### Art. 20 Irrévocabilité d’une instruction
 
-1 Le dépositaire inscrit au crédit du compte de titres du titulaire les titres intermédiés
+L’instruction d’un dépositaire qui participe à un système de compensation ou de règlement des opérations sur titres est juridiquement obligatoire et opposable aux tiers, même lorsque le dépositaire fait l’objet d’une procédure d’exécution forcée:
 
-inscrits au crédit de son propre compte de titres tenu par le sous-dépositaire.
-2 Si la détention des titres auprès du sous-dépositaire n’est pas soumise à la présente
+- a. si cette instruction a été introduite dans le système avant l’ouverture de la procédure d’exécution forcée;
+- b. si, introduite dans le système après ce moment, cette instruction a été exécutée le jour de l’ouverture de la procédure, pour autant que l’exploitant du système prouve qu’il ne savait pas ni n’aurait dû savoir qu'une procédure était ouverte.
 
-loi, le titulaire du compte acquiert par cette inscription des droits au moins équivalents aux droits obtenus par le dépositaire.
-Art. 11
+## Section 3 Droits du dépositaire sur les titres intermédiés
 
-Titres disponibles
+###### Art. 21 Droit de rétention et de réalisation
 
-1 Tout dépositaire détient lui-même ou auprès d’un sous-dépositaire des titres inter-
+<sup>1</sup> Le dépositaire peut retenir et réaliser les titres inscrits au crédit d’un compte de titres pour se désintéresser de toute dette exigible du titulaire de ce compte résultant de la conservation des titres intermédiés ou du financement de leur acquisition.
 
-médiés dont le nombre et le genre correspondent au moins à la somme des titres
-intermédiés inscrits au crédit des comptes de titres de ses titulaires de compte (titres
-disponibles).
-2 Si la somme des titres disponibles est inférieure à la somme des titres intermédiés
+<sup>2</sup> Ce droit de rétention et de réalisation s’éteint lorsque le dépositaire inscrit les titres au crédit du compte de titres d’un autre titulaire d’un compte.
 
-inscrits au crédit des comptes, le dépositaire acquiert sans délai des titres intermédiés
-à concurrence du découvert.
-3 Sont des titres disponibles:
+###### Art. 22 Droit d’utilisation
 
-a.
+<sup>1</sup> Le titulaire d’un compte peut autoriser le dépositaire à disposer en son propre nom et pour son propre compte des titres intermédiés inscrits au crédit de son compte et en particulier à constituer une sûreté sur ceux-ci.
 
-les titres intermédiés inscrits au crédit d’un compte de titres que le dépositaire détient auprès d’un sous-dépositaire;
+<sup>2</sup> Si le titulaire du compte n’est pas un investisseur qualifié, il doit donner son autorisation par écrit; celle-ci ne peut être incluse dans des conditions générales.
 
-b.
+###### Art. 23 Restitution des sûretés
 
-les titres que le dépositaire conserve lui-même sous la forme de papiersvaleurs en dépôt collectif, de certificats globaux ou de droits-valeurs inscrits
-à son registre principal;
+<sup>1</sup> Si le titulaire d’un compte a conféré au dépositaire une sûreté sur des titres intermédiés et que le dépositaire utilise ces mêmes titres pour constituer une sûreté, le dépositaire doit restituer au titulaire du compte des titres en même nombre et du même genre au plus tard à l’échéance de la dette garantie.
 
-c.
+<sup>2</sup> Les titres restitués sont grevés de la même sûreté que ceux qu’ils remplacent et comme s’ils avaient été acquis au même moment que les titres originaux.
 
-les titres dont le dépositaire peut librement exiger la remise par d’autres dépositaires pendant la durée prescrite ou usuelle du règlement régulier sur le
-marché correspondant, mais au plus pendant huit jours.
+<sup>3</sup> Si le contrat constitutif de la sûreté conclu avec le titulaire du compte le stipule, le dépositaire peut réaliser les titres conformément à l’art. 31 au lieu de les restituer.
 
-Art. 12
+###### Art. 23a[^16] Transmission des informations
 
-Propres titres et titres de tiers
+Le dépositaire désigné par une société anonyme en vertu des art. 697*i*, al. 4, ou 697*j*, al. 3, du code des obligations[^17] doit veiller à ce que les dépositaires situés en aval de la chaîne lui transmettent, sur demande, les informations suivantes:
 
-1 Si le dépositaire détient ses propres titres et des titres de tiers sur des comptes de
+- a. nom et prénom ou raison sociale et adresse de l’actionnaire;
+- b. nom, prénom et adresse de l’ayant droit économique.
 
-titres distincts auprès d’un sous-dépositaire, les titres du titulaire d’un compte et ses
-droits à la remise de titres ne sont pas affectés par:
-a.
+# Chapitre 5 Actes de disposition sur les titres intermédiés et effets à l’égard des tiers
 
-une convention de compensation conclue entre le dépositaire et le sousdépositaire à laquelle le titulaire du compte n’est pas partie;
+## Section 1 Actes de disposition
 
-b.
+###### Art. 24 Bonification
 
-tout droit de gage, de rétention ou de réalisation du sous-dépositaire ou d’un
-tiers auquel le titulaire du compte n’a pas consenti.
+<sup>1</sup>
 
-2 Le dépositaire ne peut pas disposer des titres du titulaire du compte avant de les
+L’acte de disposition portant sur des titres intermédiés intervient:
 
-avoir transférés à son propre compte dans l’exercice de son droit d’utilisation.
-3 Toute convention contraire est nulle.
+- a. par une instruction du titulaire d’un compte au dépositaire tendant au transfert des titres à l’acquéreur;
+- b. par l’inscription des titres au crédit du compte de l’acquéreur (bonification).
 
-5
+<sup>2</sup> L’acte de disposition est parfait et opposable aux tiers au moment de la bonification. Si le titulaire du compte transfère la titularité, il perd ses droits sur les titres intermédiés au même moment.[^18]
 
-957.1
+<sup>3</sup> Les dispositions relatives à l’acquisition par succession universelle ou par exécution forcée sont réservées.
 
-Titres intermédiés
+<sup>4</sup> Les restrictions à la transmissibilité des actions nominatives sont réservées. Toute autre restriction à la transmissibilité est inopposable à l’acquéreur et aux tiers.
 
-Chapitre 4
-Section 1
+###### Art. 25[^19] Convention de contrôle
 
-Droits résultant des titres intermédiés
-Droits généraux du titulaire d’un compte
+<sup>1</sup> Le titulaire d’un compte peut disposer de titres intermédiés et l’acte de disposition est rendu opposable aux tiers en concluant avec le dépositaire une convention par laquelle le dépositaire s’engage irrévocablement à exécuter les instructions de l’acquéreur sans nouveau consentement ni concours du titulaire du compte.
 
-Art. 13
+<sup>2</sup>
 
-Principe
+L’acte de disposition peut porter:
 
-1 La création d’un titre intermédié ne modifie pas les droits de l’investisseur à
+- a. sur des titres déterminés;
+- b. sur tous les titres figurant au crédit d’un compte;
+- c. sur une partie des titres figurant au crédit d’un compte à concurrence d’une valeur déterminée.
 
-l’égard de l’émetteur.
-2 Le titulaire d’un compte ne peut exercer ses droits sur des titres intermédiés que
+###### Art. 26[^20] Convention avec le dépositaire
 
-par son dépositaire, à moins que la présente loi n’en dispose autrement.
-Art. 14
+<sup>1</sup> Le titulaire d’un compte peut disposer de titres intermédiés en faveur du dépositaire en concluant avec lui une convention. L’acte de disposition est opposable aux tiers dès la conclusion de la convention.
 
-Saisie et séquestre
+<sup>2</sup> L’art. 25, al. 2, est applicable.
 
-1 Lorsqu’une saisie, un séquestre ou une autre mesure provisionnelle sont ordonnés
+## Section 2 Extourne
 
-sur les titres intermédiés du titulaire d’un compte, cette mesure est exécutée exclusivement en mains du dépositaire qui tient le compte du titulaire au crédit duquel les
-titres sont inscrits.
-2 Tout séquestre, saisie ou autre mesure provisionnelle à l’encontre du titulaire du
+###### Art. 27 Extourne d’un débit
 
-compte qui est exécuté en mains d’un sous-dépositaire est nul.
-Art. 15
+<sup>1</sup>
 
-Instructions
+Le débit de titres intermédiés dans un compte de titres peut être extourné:
 
-1 Le dépositaire est tenu d’exécuter les instructions du titulaire d’un compte tendant
+- a. s’il a été effectué sans instruction;
+- b.
+  s’il a été effectué sur la base d’une instruction:
+  - 1. nulle,
+  - 2. n’émanant pas du titulaire du compte ni de son représentant,
+  - 3. révoquée en temps utile par le titulaire du compte,
+  - 4. invalidée en raison d’une erreur de déclaration ou de transmission, d’un dol ou d’une crainte fondée; l’art. 26 du code des obligations[^21] est réservé;
+- c. si la bonification au compte de titres de l’acquéreur ne correspond pas à l’instruction ou n’a pas lieu dans le délai usuel pour l’exécution.
 
-à disposer de ses titres conformément au contrat qui les lie.
-2 Le dépositaire n’a ni le droit ni l’obligation de vérifier la cause juridique d’une
+<sup>2</sup> Dans le cas mentionné à l’al. 1, let. a et b, le titulaire du compte doit prouver que l’instruction était défectueuse. Le droit à l’extourne n’existe pas si le dépositaire prouve qu’il ne connaissait pas le défaut de l’instruction ni n’aurait dû le connaître bien qu’il ait mis en œuvre à cette fin des mesures et des procédures raisonnables.
 
-instruction.
-3 Le titulaire du compte peut révoquer une instruction jusqu’au moment fixé par le
+<sup>3</sup> Par l’extourne, le titulaire du compte est traité comme si le débit n’avait jamais été effectué. Des dommages-intérêts fondés sur le code des obligations sont réservés.
 
-contrat qui le lie à son dépositaire ou par les règles du système de compensation ou
-de règlement des opérations sur titres utilisé. L’instruction est irrévocable dès que le
-dépositaire a débité le compte de titres du titulaire.
-Art. 16
+<sup>4</sup> Les prétentions fondées sur le présent article se prescrivent par trois ans à compter de la découverte du défaut et, dans tous les cas, par dix ans à compter de la date du débit.[^22]
 
-Attestation
+<sup>5</sup> Les titulaires d’un compte qui sont des investisseurs qualifiés peuvent déroger au présent article par convention avec leur dépositaire.
 
-Le titulaire d’un compte de titres peut exiger en tout temps du dépositaire qu’il
-établisse une attestation des titres inscrits à son compte. Cette attestation n’est pas un
-papier-valeur.
+###### Art. 28 Extourne d’une bonification
 
-Section 2
-Droits du titulaire d’un compte lors de la liquidation d’un dépositaire
-Art. 17
+<sup>1</sup>
 
-Distraction
+Le dépositaire peut extourner la bonification de titres intermédiés dans un compte de titres:
 
-1 Lorsqu’un dépositaire fait l’objet d’une procédure de liquidation forcée tendant à
+- a. si le débit correspondant a été extourné;
+- b. si la bonification ne correspond pas à l’instruction.
 
-l’exécution générale, le liquidateur distrait d’office de la masse, à concurrence des
-avoirs en compte de titres disponibles:
+<sup>2</sup> L’extourne doit être communiquée au titulaire du compte.
 
-6
+<sup>3</sup> L’extourne est exclue lorsqu’aucun titre intermédié du même genre ne figure plus au crédit du compte ou lorsque des tiers ont acquis des droits sur ces titres de bonne foi. Dans ce cas, le dépositaire a droit à la contrevaleur des titres crédités, sauf si le titulaire du compte s’est dessaisi des titres de bonne foi ou ne pouvait s’attendre à être tenu de les restituer.
 
-Titres intermédiés. LF
+<sup>4</sup> Les prétentions fondées sur le présent article se prescrivent par trois ans à compter de la découverte du défaut et, dans tous les cas, par dix ans à compter de la date de la bonification.[^23]
 
-957.1
+<sup>5</sup> Les titulaires d’un compte qui sont des investisseurs qualifiés peuvent déroger au présent article par convention avec leur dépositaire.
 
-a.
+## Section 3 Effet à l’égard de tiers
 
-les titres intermédiés inscrits au crédit d’un compte de titres que le dépositaire détient auprès d’un sous-dépositaire;
+###### Art. 29 Protection de l’acquéreur de bonne foi
 
-b.
+<sup>1</sup>
 
-les titres que le dépositaire conserve lui-même sous la forme de papiersvaleurs en dépôt collectif, de certificats globaux ou de droits-valeurs inscrits
-à son registre principal;
+Quiconque, de bonne foi et à titre onéreux, acquiert des titres intermédiés ou des droits sur des titres intermédiés conformément aux art. 24, 25 ou 26 est protégé dans son acquisition même:
 
-c.
+- a. si l’aliénateur n’avait pas le pouvoir de disposer des titres intermédiés;
+- b. si la bonification des titres intermédiés a été extournée dans le compte de l’aliénateur.
 
-les prétentions librement disponibles du dépositaire à l’encontre de tiers portant sur la livraison de titres intermédiés résultant d’opérations au comptant,
-d’opérations à terme échues, d’opérations de couverture ou d’émissions pour
-le compte de titulaires d’un compte.
+<sup>2</sup> Si l’acquéreur n’est pas protégé dans son acquisition, il est tenu de restituer des titres intermédiés en même nombre et de même genre conformément aux dispositions du code des obligations[^24] sur l’enrichissement illégitime. Les droits de tiers ne sont pas affectés. D’autres prétentions fondées sur le code des obligations sont réservées.
 
-2 Si le dépositaire détient ses propres titres et les titres de ses clients titulaires
+<sup>3</sup> Si l’acquéreur tenu à la restitution fait l’objet d’une procédure d’exécution forcée tendant à l’exécution générale, l’ayant droit peut exiger à son profit la distraction de titres intermédiés en même nombre et de même genre dans la mesure où de tels titres se trouvent dans la masse.
 
-d’un compte sur un même compte de titres auprès d’un sous-dépositaire, les titres
-inscrits au crédit de ce compte sont présumés être ceux de ses clients titulaires d’un
-compte.
-3 Le liquidateur d’un dépositaire doit remplir les obligations du dépositaire envers le
+<sup>4</sup> Les prétentions fondées sur l’al. 2 se prescrivent par trois ans à compter du jour où le titulaire du compte débité a eu connaissance de son droit et de l’identité de son débiteur et, dans tous les cas, par dix ans à compter de la date du débit. L’art. 60, al. 2, du code des obligations est réservé.[^25]
 
-sous-dépositaire qui résultent de la conservation des titres intermédiés ou du financement de leur acquisition.
-4 Les titres distraits et les prétentions à la remise de titres sont:
+<sup>5</sup> L’acquéreur ne peut invoquer le présent article pour s’opposer à l’extourne d’une bonification visée à l’art. 28.
 
-a.
+###### Art. 30 Rang
 
-soit transférés au nouveau dépositaire désigné par le titulaire d’un compte;
+<sup>1</sup> Entre les actes de disposition relatifs à des titres intermédiés ou à des droits sur des titres intermédiés qui ont été effectués selon les dispositions de la présente loi, l’acte antérieur prime l’acte postérieur.
 
-b.
+<sup>2</sup> Si le dépositaire conclut avec le titulaire d’un compte une convention au sens de l’art. 25, al. 1, sans signaler expressément à l’acquéreur ses droits antérieurs, ceux-ci sont réputés subordonnés aux droits de l’acquéreur.[^26]
 
-soit remis au titulaire d’un compte sous la forme de papiers-valeurs.
+<sup>3</sup> ...[^27]
 
-5 Les prétentions du dépositaire visées à l’art. 21 sont réservées.
+<sup>4</sup> Les accords modifiant le rang des droits sur des titres intermédiés sont réservés; ils ne déploient d’effets qu’entre les parties à ces accords.
 
-Art. 18
+# Chapitre 6 Réalisation de sûretés
 
-Distraction lors de la liquidation d’un sous-dépositaire
+###### Art. 31 Droit de réalisation
 
-Lorsqu’un sous-dépositaire fait l’objet d’une procédure de liquidation forcée tendant
-à l’exécution générale, le dépositaire fait valoir à l’encontre du sous-dépositaire la
-distraction des titres au profit de ses titulaires d’un compte.
-Art. 19
+<sup>1</sup>
 
-Découvert
+Le bénéficiaire d’une sûreté portant sur des titres intermédiés peut les réaliser aux conditions stipulées dans le contrat constitutif de la sûreté:
 
-1 Si les titres distraits ne suffisent pas à désintéresser complètement les titulaires
+- a. en vendant les titres intermédiés et en compensant le produit de la réalisation avec la créance garantie;
+- b. si leur valeur peut être estimée objectivement, en s’appropriant les titres intermédiés et en imputant leur valeur sur la créance garantie.[^28]
 
-d’un compte, les titres du même genre que le dépositaire détient pour son propre
-compte sont distraits à concurrence du découvert, même lorsque ces titres sont
-conservés séparément des titres de ses titulaires d’un compte.
-2 Si les titulaires d’un compte ne sont toujours pas complètement désintéressés, ils
+<sup>2</sup> Ce droit subsiste lorsque le constituant de la sûreté fait l’objet d’une procédure d’exécution forcée ou d’une mesure d’assainissement ou de protection.
 
-supportent le découvert à proportion du solde des titres du genre manquant crédités à
-leur compte de titres. Ils obtiennent une créance compensatoire d’un montant équivalent contre le dépositaire.
-Art. 20
+<sup>3</sup> Le dépositaire n’a ni le droit ni l’obligation de vérifier si les conditions de la réalisation sont remplies.
 
-Irrévocabilité d’une instruction
+<sup>4</sup> Le bénéficiaire de la sûreté qui réalise des titres intermédiés alors que les conditions ne sont pas remplies est responsable du dommage causé.
 
-L’instruction d’un dépositaire qui participe à un système de compensation ou de
-règlement des opérations sur titres est juridiquement obligatoire et opposable aux
-tiers, même lorsque le dépositaire fait l’objet d’une procédure d’exécution forcée:
+###### Art. 32 Avertissement et décompte
 
-7
+<sup>1</sup> La réalisation d’une sûreté doit être précédée d’un avertissement donné au constituant de la sûreté. Celui-ci peut renoncer à être averti s’il est un investisseur qualifié.
 
-957.1
+<sup>2</sup> Le bénéficiaire de la sûreté doit rendre compte au constituant de la sûreté et lui remettre tout excédent de la réalisation.
 
-Titres intermédiés
+# Chapitre 7 Responsabilité
 
-a.
+###### Art. 33
 
-si cette instruction a été introduite dans le système avant l’ouverture de la
-procédure d’exécution forcée;
+<sup>1</sup> Le dépositaire répond des dommages causés au titulaire d’un compte en rapport avec la conservation ou le transfert des titres intermédiés conformément aux dispositions du code des obligations[^29], pour autant que le présent article n’en dispose pas autrement.
 
-b.
+<sup>2</sup> Le dépositaire qui détient des titres intermédiés auprès d’un sous-dépositaire répond du soin avec lequel il l’a choisi et instruit et du soin avec lequel il a contrôlé que les critères de son choix ont été durablement respectés.
 
-si, introduite dans le système après ce moment, cette instruction a été exécutée le jour de l’ouverture de la procédure, pour autant que l’exploitant du
-système prouve qu’il ne savait pas ni n’aurait dû savoir qu'une procédure
-était ouverte.
+<sup>3</sup> Le dépositaire peut exclure sa responsabilité visée à l’al. 2 si le titulaire du compte a expressément désigné un sous-dépositaire contre la recommandation du dépositaire.
 
-Section 3
+<sup>4</sup>
 
-Droits du dépositaire sur les titres intermédiés
+Le dépositaire répond comme s’ils étaient siens des actes du sous-dépositaire qui:
 
-Art. 21
+- a. d’une manière indépendante et durable, assure pour lui l’ensemble de l’administration et le règlement des opérations sur titres;
+- b. forme une unité économique avec lui.
 
-Droit de rétention et de réalisation
+<sup>5</sup> Les conventions contraires ne sont valables que si elles sont passées entre dépositaires ou en faveur des investisseurs.
 
-1 Le dépositaire peut retenir et réaliser les titres inscrits au crédit d’un compte de
+# Chapitre 8 Dispositions finales
 
-titres pour se désintéresser de toute dette exigible du titulaire de ce compte résultant
-de la conservation des titres intermédiés ou du financement de leur acquisition.
-2 Ce droit de rétention et de réalisation s’éteint lorsque le dépositaire inscrit les titres
-
-au crédit du compte de titres d’un autre titulaire d’un compte.
-Art. 22
-
-Droit d’utilisation
-
-1 Le titulaire d’un compte peut autoriser le dépositaire à disposer en son propre nom
-
-et pour son propre compte des titres intermédiés inscrits au crédit de son compte et
-en particulier à constituer une sûreté sur ceux-ci.
-2 Si le titulaire du compte n’est pas un investisseur qualifié, il doit donner son autori-
-
-sation par écrit; celle-ci ne peut être incluse dans des conditions générales.
-Art. 23
-
-Restitution des sûretés
-
-1 Si le titulaire d’un compte a conféré au dépositaire une sûreté sur des titres inter-
-
-médiés et que le dépositaire utilise ces mêmes titres pour constituer une sûreté, le
-dépositaire doit restituer au titulaire du compte des titres en même nombre et du
-même genre au plus tard à l’échéance de la dette garantie.
-2 Les titres restitués sont grevés de la même sûreté que ceux qu’ils remplacent et
-
-comme s’ils avaient été acquis au même moment que les titres originaux.
-3 Si le contrat constitutif de la sûreté conclu avec le titulaire du compte le stipule, le
-
-dépositaire peut réaliser les titres conformément à l’art. 31 au lieu de les restituer.
-Art. 23a13
-
-Transmission des informations
-
-Le dépositaire désigné par une société anonyme en vertu des art. 697i, al. 4, ou 697j,
-al. 3, du code des obligations14 doit veiller à ce que les dépositaires situés en aval de
-la chaîne lui transmettent, sur demande, les informations suivantes:
-13
-
-14
-
-8
-
-Introduit par le ch. I 8 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015
-(RO 2015 1389; FF 2014 585).
-RS 220
-
-Titres intermédiés. LF
-
-a.
-
-nom et prénom ou raison sociale et adresse de l’actionnaire;
-
-b.
-
-nom, prénom et adresse de l’ayant droit économique.
-
-957.1
-
-Chapitre 5
-Actes de disposition sur les titres intermédiés et effets à l’égard des tiers
-Section 1
-Actes de disposition
-Art. 24
-
-Bonification
-
-1 L’acte de disposition portant sur des titres intermédiés intervient:
-
-a.
-
-par une instruction du titulaire d’un compte au dépositaire tendant au transfert des titres à l’acquéreur;
-
-b.
-
-par l’inscription des titres au crédit du compte de l’acquéreur (bonification).
-
-2 L’acte de disposition est parfait et opposable aux tiers au moment de la bonifica-
-
-tion. Si le titulaire du compte transfère la titularité, il perd ses droits sur les titres
-intermédiés au même moment.15
-3 Les dispositions relatives à l’acquisition par succession universelle ou par exécu-
-
-tion forcée sont réservées.
-4 Les restrictions à la transmissibilité des actions nominatives sont réservées. Toute
-
-autre restriction à la transmissibilité est inopposable à l’acquéreur et aux tiers.
-Art. 2516
-
-Convention de contrôle
-
-1 Le titulaire d’un compte peut disposer de titres intermédiés et l’acte de disposition
-
-est rendu opposable aux tiers en concluant avec le dépositaire une convention par
-laquelle le dépositaire s’engage irrévocablement à exécuter les instructions de
-l’acquéreur sans nouveau consentement ni concours du titulaire du compte.
-2 L’acte de disposition peut porter:
-
-15
-16
-
-a.
-
-sur des titres déterminés;
-
-b.
-
-sur tous les titres figurant au crédit d’un compte;
-
-c.
-
-sur une partie des titres figurant au crédit d’un compte à concurrence d’une
-valeur déterminée.
-
-Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-
-9
-
-957.1
-
-Titres intermédiés
-
-Art. 2617
-
-Convention avec le dépositaire
-
-1 Le titulaire d’un compte peut disposer de titres intermédiés en faveur du déposi-
-
-taire en concluant avec lui une convention. L’acte de disposition est opposable aux
-tiers dès la conclusion de la convention.
-2 L’art. 25, al. 2, est applicable.
-
-Section 2
-
-Extourne
-
-Art. 27
-
-Extourne d’un débit
-
-1 Le débit de titres intermédiés dans un compte de titres peut être extourné:
-
-a.
-
-s’il a été effectué sans instruction;
-
-b.
-
-s’il a été effectué sur la base d’une instruction:
-1. nulle,
-2. n’émanant pas du titulaire du compte ni de son représentant,
-3. révoquée en temps utile par le titulaire du compte,
-4. invalidée en raison d’une erreur de déclaration ou de transmission, d’un
-dol ou d’une crainte fondée; l’art. 26 du code des obligations18 est réservé;
-
-c.
-
-si la bonification au compte de titres de l’acquéreur ne correspond pas à
-l’instruction ou n’a pas lieu dans le délai usuel pour l’exécution.
-
-2 Dans le cas mentionné à l’al. 1, let. a et b, le titulaire du compte doit prouver que
-
-l’instruction était défectueuse. Le droit à l’extourne n’existe pas si le dépositaire
-prouve qu’il ne connaissait pas le défaut de l’instruction ni n’aurait dû le connaître
-bien qu’il ait mis en œuvre à cette fin des mesures et des procédures raisonnables.
-3 Par l’extourne, le titulaire du compte est traité comme si le débit n’avait jamais été
-
-effectué. Des dommages-intérêts fondés sur le code des obligations sont réservés.
-4 Les prétentions fondées sur le présent article se prescrivent par un an à compter de
-
-la découverte du défaut, et dans tous les cas par cinq ans à compter de la date du
-débit.
-5 Les titulaires d’un compte qui sont des investisseurs qualifiés peuvent déroger au
-
-présent article par convention avec leur dépositaire.
-Art. 28
-
-Extourne d’une bonification
-
-1 Le dépositaire peut extourner la bonification de titres intermédiés dans un compte
-
-de titres:
-a.
-17
-18
-
-10
-
-si le débit correspondant a été extourné;
-Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-RS 220
-
-Titres intermédiés. LF
-
-b.
-
-957.1
-
-si la bonification ne correspond pas à l’instruction.
-
-2 L’extourne doit être communiquée au titulaire du compte.
-3 L’extourne est exclue lorsqu’aucun titre intermédié du même genre ne figure plus
-
-au crédit du compte ou lorsque des tiers ont acquis des droits sur ces titres de bonne
-foi. Dans ce cas, le dépositaire a droit à la contrevaleur des titres crédités, sauf si le
-titulaire du compte s’est dessaisi des titres de bonne foi ou ne pouvait s’attendre à
-être tenu de les restituer.
-4 Les prétentions fondées sur le présent article se prescrivent par un an à compter de
-
-la découverte du défaut, et dans tous les cas par cinq ans à compter de la date de la
-bonification.
-5 Les titulaires d’un compte qui sont des investisseurs qualifiés peuvent déroger au
-
-présent article par convention avec leur dépositaire.
-
-Section 3
-
-Effet à l’égard de tiers
-
-Art. 29
-
-Protection de l’acquéreur de bonne foi
-
-1 Quiconque, de bonne foi et à titre onéreux, acquiert des titres intermédiés ou des
-
-droits sur des titres intermédiés conformément aux art. 24, 25 ou 26 est protégé dans
-son acquisition même:
-a.
-
-si l’aliénateur n’avait pas le pouvoir de disposer des titres intermédiés;
-
-b.
-
-si la bonification des titres intermédiés a été extournée dans le compte de
-l’aliénateur.
-
-2 Si l’acquéreur n’est pas protégé dans son acquisition, il est tenu de restituer des
-
-titres intermédiés en même nombre et de même genre conformément aux dispositions du code des obligations19 sur l’enrichissement illégitime. Les droits de tiers ne
-sont pas affectés. D’autres prétentions fondées sur le code des obligations sont
-réservées.
-3 Si l’acquéreur tenu à la restitution fait l’objet d’une procédure d’exécution forcée
-tendant à l’exécution générale, l’ayant droit peut exiger à son profit la distraction de
-titres intermédiés en même nombre et de même genre dans la mesure où de tels titres
-se trouvent dans la masse.
-4 Les prétentions fondées sur l’al. 2 se prescrivent par un an à compter du jour où le
-
-titulaire du compte débité a eu connaissance de son droit et de l’identité de son
-débiteur, et dans tous les cas par dix ans à compter de la date du débit. L’art. 60,
-al. 2, du code des obligations est réservé.
-5 L’acquéreur ne peut invoquer le présent article pour s’opposer à l’extourne d’une
-
-bonification visée à l’art. 28.
-
-19
-
-RS 220
-
-11
-
-957.1
-
-Titres intermédiés
-
-Art. 30
-
-Rang
-
-1 Entre les actes de disposition relatifs à des titres intermédiés ou à des droits sur des
-
-titres intermédiés qui ont été effectués selon les dispositions de la présente loi, l’acte
-antérieur prime l’acte postérieur.
-2 Si le dépositaire conclut avec le titulaire d’un compte une convention au sens de
-
-l’art. 25, al. 1, sans signaler expressément à l’acquéreur ses droits antérieurs, ceux-ci
-sont réputés subordonnés aux droits de l’acquéreur.20
-3 …21
-4 Les accords modifiant le rang des droits sur des titres intermédiés sont réservés; ils
-
-ne déploient d’effets qu’entre les parties à ces accords.
-
-Chapitre 6
-
-Réalisation de sûretés
-
-Art. 31
-
-Droit de réalisation
-
-1 Le bénéficiaire d’une sûreté portant sur des titres intermédiés peut les réaliser aux
-
-conditions stipulées dans le contrat constitutif de la sûreté:
-a.
-
-en vendant les titres intermédiés et en compensant le produit de la réalisation
-avec la créance garantie;
-
-b.
-
-si leur valeur peut être estimée objectivement, en s’appropriant les titres intermédiés et en imputant leur valeur sur la créance garantie.22
-
-2 Ce droit subsiste lorsque le constituant de la sûreté fait l’objet d’une procédure
-
-d’exécution forcée ou d’une mesure d’assainissement ou de protection.
-3 Le dépositaire n’a ni le droit ni l’obligation de vérifier si les conditions de la réali-
-
-sation sont remplies.
-4 Le bénéficiaire de la sûreté qui réalise des titres intermédiés alors que les condi-
-
-tions ne sont pas remplies est responsable du dommage causé.
-Art. 32
-
-Avertissement et décompte
-
-1 La réalisation d’une sûreté doit être précédée d’un avertissement donné au consti-
-
-tuant de la sûreté. Celui-ci peut renoncer à être averti s’il est un investisseur qualifié.
-2 Le bénéficiaire de la sûreté doit rendre compte au constituant de la sûreté et lui
-
-remettre tout excédent de la réalisation.
-
-20
-21
-22
-
-12
-
-Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Abrogé par l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-
-Titres intermédiés. LF
-
-Chapitre 7
-
-957.1
-
-Responsabilité
-
-Art. 33
-1 Le dépositaire répond des dommages causés au titulaire d’un compte en rapport
-
-avec la conservation ou le transfert des titres intermédiés conformément aux dispositions du code des obligations23, pour autant que le présent article n’en dispose pas
-autrement.
-2 Le
-
-dépositaire qui détient des titres intermédiés auprès d’un sous-dépositaire
-répond du soin avec lequel il l’a choisi et instruit et du soin avec lequel il a contrôlé
-que les critères de son choix ont été durablement respectés.
-
-3 Le dépositaire peut exclure sa responsabilité visée à l’al. 2 si le titulaire du compte
-a expressément désigné un sous-dépositaire contre la recommandation du dépositaire.
-4 Le dépositaire répond comme s’ils étaient siens des actes du sous-dépositaire qui:
-
-a.
-
-d’une manière indépendante et durable, assure pour lui l’ensemble de
-l’administration et le règlement des opérations sur titres;
-
-b.
-
-forme une unité économique avec lui.
-
-5 Les conventions contraires ne sont valables que si elles sont passées entre déposi-
-
-taires ou en faveur des investisseurs.
-
-Chapitre 8
-
-Dispositions finales
-
-Art. 34
-
-Modification du droit en vigueur
+###### Art. 34 Modification du droit en vigueur
 
 Les modifications du droit en vigueur sont réglées en annexe.
-Art. 35
 
-Dispositions transitoires
+###### Art. 35 Dispositions transitoires
 
-1 Un émetteur de droits-valeurs inscrits au crédit de comptes de titres tenus par un
+<sup>1</sup> Un émetteur de droits-valeurs inscrits au crédit de comptes de titres tenus par un dépositaire doit ouvrir un registre principal chez ce dépositaire et y faire inscrire les droits-valeurs dans les six mois suivant l’entrée en vigueur de la présente loi.
 
-dépositaire doit ouvrir un registre principal chez ce dépositaire et y faire inscrire les
-droits-valeurs dans les six mois suivant l’entrée en vigueur de la présente loi.
-2 Si, avant l’entrée en vigueur de la présente loi, des papiers-valeurs en dépôt collectif, des certificats globaux ou des droits-valeurs ont fait l’objet d’un acte de disposition qui ne répond pas aux exigences de la présente loi, le droit ainsi créé prime tout
-droit constitué après l’entrée en vigueur, pour autant que l’ayant droit procède ou
-fasse procéder aux inscriptions prévues dans les douze mois suivant l’entrée en
-vigueur de la présente loi.
+<sup>2</sup> Si, avant l’entrée en vigueur de la présente loi, des papiers-valeurs en dépôt collectif, des certificats globaux ou des droits-valeurs ont fait l’objet d’un acte de disposition qui ne répond pas aux exigences de la présente loi, le droit ainsi créé prime tout droit constitué après l’entrée en vigueur, pour autant que l’ayant droit procède ou fasse procéder aux inscriptions prévues dans les douze mois suivant l’entrée en vigueur de la présente loi.
 
-Art. 36
+###### Art. 36 Référendum et entrée en vigueur
 
-Référendum et entrée en vigueur
+<sup>1</sup> La présente loi est sujette au référendum.
 
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-23
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-RS 220
+Date de l'entrée en vigueur:[^30] 1<sup>er</sup> janvier 2010
 
-13
+Art. 470, al. 2<sup>bis</sup>, du code des obligations (ch. 3 de l’annexe): 1<sup>er</sup> octobre 2009
 
-957.1
-
-Titres intermédiés
-
-Date de l'entrée en vigueur:24 1er janvier 2010
-Art. 470, al. 2bis, du code des obligations (ch. 3 de l’annexe): 1er octobre 2009
-
-24
-
-14
-
-ACF du 6 mai 2009
-
-Titres intermédiés. LF
-
-957.1
 Annexe
+
 (art. 34)
 
-Modification du droit en vigueur
+# Modification du droit en vigueur
+
 Les lois mentionnées ci-après sont modifiées comme suit:
-…25
 
-25
+...[^31]
 
-Les mod. peuvent être consultées au RO 2009 3577.
-
-15
-
-957.1
-
-16
-
-Titres intermédiés
+[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2006 8817
+[^4]: Introduit par l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^5]: RS 952.0
+[^6]: Nouvelle teneur selon l’annexe ch. II 17 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^7]: RS 954.1
+[^8]: Nouvelle teneur selon l’annexe ch. II 17 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^9]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^10]: RS 958.1
+[^11]: [RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385, 2007 4703. RO 2012 5043 annexe ch. I]. Voir actuellement la L du 17 déc. 2010 sur l’organisation de la Poste (RS 783.1).
+[^12]: Nouvelle teneur selon l’annexe ch. II 17 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^13]: RS 220
+[^14]: Nouvelle teneur selon le ch. I 4 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+[^15]: Introduit par le ch. I 4 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+[^16]: Introduit par le ch. I 8 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^17]: RS 220
+[^18]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^19]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^20]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^21]: RS 220
+[^22]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^23]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^24]: RS 220
+[^25]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^26]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^27]: Abrogé par l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^28]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^29]: RS 220
+[^30]: ACF du 6 mai 2009
+[^31]: Les mod. peuvent être consultées au RO 2009 3577.
