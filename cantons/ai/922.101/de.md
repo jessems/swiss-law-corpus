@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.101"
 title: "Standeskommissionsbeschluss über die Jagdprüfung"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/4323/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/4326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1227"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss über die
 Jagdprüfung
-vom 9. September 1997 (Stand 1. Juni 2018)
+vom 9. September 1997 (Stand 1. Januar 2020)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 1 Abs. 1 lit. b und Art. 44 der Verordnung zum Jagdgesetz
 vom 13. Juni 1989 (JaV), *
@@ -240,20 +240,9 @@ Das Resultat der Prüfung wird schriftlich mitgeteilt.
 
 Wer die Prüfung besteht, erhält einen Fähigkeitsausweis.
 
-Art. 11
+Art. 11 *
 
-Gebühren
-
-Für die Prüfung ist eine Gebühr von Fr. 200.-- bis Fr. 1'000.--, für eine Teilprüfung Fr. 200.-- bis Fr. 500.-- zu entrichten. *
-1
-
-Die Gebühr ist gleichzeitig mit der Anmeldung bei der Landesbuchhaltung
-einzuzahlen.
-2
-
-Wird ein Kandidat zur Prüfung nicht zugelassen oder kann er aus entschuldbaren Gründen zur Prüfung nicht antreten, so kann die Gebühr ganz
-oder teilweise zurückerstattet werden.
-3
+…
 
 Art. 12 *
 
@@ -850,6 +839,16 @@ geändert
 
 -
 
+17.09.2019
+
+01.01.2020
+
+Art. 11
+
+aufgehoben
+
+2019-24
+
 10
 
 922.101
@@ -976,6 +975,16 @@ Art. 8 Abs. 5
 geändert
 
 -
+
+Art. 11
+
+17.09.2019
+
+01.01.2020
+
+aufgehoben
+
+2019-24
 
 Art. 11 Abs. 1
 
