@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "817.116"
 title: "Verordnung über die Spitalliste"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/817.116/versions/4842/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/817.116/versions/4866/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16445"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Spitalliste
 
 (SpiVO)
 
-Vom 27.09.2011 (Stand 01.09.2019)
+Vom 27.09.2011 (Stand 01.01.2020)
 
 Der Regierungsrat von Solothurn
 
@@ -104,7 +104,7 @@ beschliesst:
 
 <sup>1</sup> Der Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Überprüfung der Aus- und Weiterbildungsverpflichtung werden an die Stiftung OdA Gesundheit und Soziales im Kanton Solothurn (SOdAS) delegiert.
 
-<sup>2</sup> Das Reglement der SOdAS über die Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung vom 24. August 2017 für verbindlich erklärt.
+<sup>2</sup> Das Reglement der SOdAS über die Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung vom 5. September 2019 für verbindlich erklärt.\*
 
 ###### § 9<sup>ter</sup>\* Mitwirkungspflicht und Datenbearbeitung bei der Aus- und Weiterbildung
 
@@ -230,6 +230,7 @@ GS 2011, 47
 | 30.04.2019 | 01.09.2019 | § 12<sup>bis</sup> | eingefügt | GS 2019, 8 |
 | 30.04.2019 | 01.09.2019 | § 13 Abs. 1 | geändert | GS 2019, 8 |
 | 30.04.2019 | 01.09.2019 | § 13 Abs. 2 | geändert | GS 2019, 8 |
+| 24.09.2019 | 01.01.2020 | § 9<sup>bis</sup> Abs. 2 | geändert | GS 2019, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -269,6 +270,7 @@ GS 2011, 47
 | § 9 Abs. 2 | 19.09.2017 | 01.01.2018 | geändert | GS 2017, 43 |
 | § 9 Abs. 4 | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
 | § 9<sup>bis</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
+| § 9<sup>bis</sup> Abs. 2 | 24.09.2019 | 01.01.2020 | geändert | GS 2019, 36 |
 | § 9<sup>ter</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
 | § 9<sup>ter</sup> Abs. 1 | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
 | § 9<sup>ter</sup> Abs. 3, a) | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
