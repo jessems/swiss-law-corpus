@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.111"
 title: "Verordnung des Regierungsrates über das Zivilstandswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.111/versions/1496/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.111/versions/2074/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18461"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über das Zivilstandswesen
 
-vom 14.06.2005 (Stand 01.01.2013)
+vom 14.06.2005 (Stand 01.01.2020)
 
 # 1. Allgemeine Bestimmungen
 
@@ -21,17 +21,25 @@ vom 14.06.2005 (Stand 01.01.2013)
 
 <sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das Zivilstandswesen und ist in diesem Bereich Ausführungsvorschrift zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch[^1].
 
-###### § 2 \* Amtssitz
+###### § 2 \* Amtskreis \*
 
-<sup>1</sup> Die Zivilstandsämter der Bezirke haben ihren jeweiligen Amtssitz in Amriswil, Frauenfeld, Kreuzlingen, Sirnach und Weinfelden.[^2]
+<sup>1</sup> Der Amtskreis des Zivilstandsamtes Thurgau Ost umfasst die Bezirke Arbon, Kreuzlingen und Weinfelden. \*
 
-###### § 3 \* Veröffentlichung von Zivilstandsfällen
+<sup>2</sup> Der Amtskreis des Zivilstandsamtes Thurgau West umfasst die Bezirke Frauenfeld und Münchwilen. \*
 
-<sup>1</sup> Unter Vorbehalt von Artikel 57 der Zivilstandsverordnung (ZStV)[^3] können die Gemeinden Geburten, Todesfälle, Trauungen und eingetragene Partnerschaften periodisch veröffentlichen.[^4]
+###### § 2a \* Amtssitz
+
+<sup>1</sup> Das Zivilstandsamt Thurgau Ost hat seinen Amtssitz in Amriswil.
+
+<sup>2</sup> Das Zivilstandsamt Thurgau West hat seinen Amtssitz in Frauenfeld.
+
+###### § 3 \* Bekanntgabe von Daten aus dem Einwohnerregister \*
+
+<sup>1</sup> Unter Vorbehalt spezialgesetzlicher Bestimmungen können die Gemeinden Geburten, Todesfälle, Trauungen und eingetragene Partnerschaften periodisch veröffentlichen. \*
 
 ###### § 4 Mitteilung von Gerichtsurteilen
 
-<sup>1</sup> Urteile der kantonalen Gerichte, die eine Änderung des Personenstandes zur Folge haben, sind dem Zivilstandsamt mitzuteilen, welches seinen Amtssitz im Bezirk des erstinstanzlichen Gerichts hat.
+<sup>1</sup> Die Gerichte teilen ihre rechtskräftigen Entscheide, die eine Änderung des Personenstandes zur Folge haben, dem gemäss § 2 zuständigen Zivilstandsamt mit. \*
 
 ###### § 5 Strafbestimmung
 
@@ -48,7 +56,7 @@ vom 14.06.2005 (Stand 01.01.2013)
 - 1. Erfassen ausländischer Entscheidungen oder Urkunden aus dem Ausland;
 - 2. Erfassen von Entscheiden der Verwaltungsbehörden;
 - 3. Erfassen von Verwaltungsverfügungen des Bundes oder von Bundesgerichtsurteilen;
-- 4. Beurkundung der testamentarischen Anerkennung eines Kindes (Artikel 260 Absatz 3 des Schweizerischen Zivilgesetzbuches[^5]).
+- 4. Beurkundung der testamentarischen Anerkennung eines Kindes (Art. 260 Abs. 3 des Schweizerischen Zivilgesetzbuches[^2]).
 
 ###### § 7 Zivilstandsereignisse mit Auslandbezug
 
@@ -58,7 +66,7 @@ vom 14.06.2005 (Stand 01.01.2013)
 - 2. Beurkundung einer Kindesanerkennung;
 - 3. Entgegennahme einer Namenserklärung;
 - 4. Entgegennahme eines Gesuches um Durchführung des Ehevorbereitungsverfahrens;
-- 5. \* Entgegennahme eines Gesuches um Eintragung einer Partnerschaft.[^6]
+- 5. \* Entgegennahme eines Gesuches um Eintragung einer Partnerschaft.[^3]
 
 <sup>2</sup> Das Amt für Handelsregister und Zivilstandswesen kann ausländische Dokumente von einzelnen Staaten von der Prüfungspflicht ausnehmen.
 
@@ -76,13 +84,13 @@ vom 14.06.2005 (Stand 01.01.2013)
 
 <sup>1</sup> Das Amt für Handelsregister und Zivilstandswesen ist für die Ausstellung des Leichenpasses zuständig.
 
-<sup>2</sup> Das Amt für Handelsregister und Zivilstandswesen ist für die ausnahmsweise Bewilligung der Bestattung gemäss Artikel 36 Absatz 2 ZStV[^7] zuständig.[^8]
+<sup>2</sup> Das Amt für Handelsregister und Zivilstandswesen ist für die ausnahmsweise Bewilligung der Bestattung gemäss Art. 36 Abs. 2 ZStV[^4] zuständig.[^5]
 
 ###### § 10 \* Findelkind
 
 <sup>1</sup> Wer ein Kind unbekannter Abstammung findet, hat umgehend die Kantonspolizei zu benachrichtigen.
 
-<sup>2</sup> Die Kantonspolizei tätigt die erforderlichen Ermittlungen und erstattet dem zuständigen Zivilstandsamt Meldung.[^9]
+<sup>2</sup> Die Kantonspolizei tätigt die erforderlichen Ermittlungen und erstattet dem zuständigen Zivilstandsamt Meldung.[^6]
 
 ###### § 11 \* …
 
@@ -90,13 +98,9 @@ vom 14.06.2005 (Stand 01.01.2013)
 
 <sup>1</sup> Die vor 1876 von den Pfarrämtern geführten Zivilstandsregister bis zum Jahre 1800 zurück und die Zivilstandsregister, die älter als 120 Jahre sind, sind dem Staatsarchiv zur dauernden Aufbewahrung abzuliefern.
 
-# 4. Übergangs- und Schlussbestimmungen
+# 4. … \*
 
-###### § 13–15 \* …
-
-###### § 16 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung des Bundes auf den 1. Juli 2005 in Kraft.[^10]
+###### § 13–16 \* …
 
 ABl. 24/2005
 
@@ -106,23 +110,28 @@ ABl. 24/2005
 |---|---|---|---|---|
 | Erlass | 14.06.2005 | 01.07.2005 | Erstfassung | ABl. 24/2005 |
 | § 2 | 04.05.2010 | 01.01.2011 | geändert | 18/2010 |
+| § 2 | 22.10.2019 | 01.01.2020 | Titel geändert | 43/2019 |
+| § 2 Abs. 1 | 22.10.2019 | 01.01.2020 | geändert | 43/2019 |
+| § 2 Abs. 2 | 22.10.2019 | 01.01.2020 | eingefügt | 43/2019 |
+| § 2a | 22.10.2019 | 01.01.2020 | eingefügt | 43/2019 |
 | § 3 | 28.11.2006 | 01.01.2007 | geändert | 48/2006 |
+| § 3 | 10.12.2019 | 01.01.2020 | Titel geändert | 50/2019 |
+| § 3 Abs. 1 | 22.10.2019 | 01.01.2020 | geändert | 43/2019 |
+| § 4 Abs. 1 | 22.10.2019 | 01.01.2020 | geändert | 43/2019 |
 | § 7 Abs. 1, 5. | 28.11.2006 | 01.01.2007 | eingefügt | 48/2006 |
 | § 9 | 04.05.2010 | 01.01.2011 | geändert | 18/2010 |
 | § 10 | 04.05.2010 | 01.01.2011 | geändert | 18/2010 |
 | § 11 | 28.11.2006 | 01.01.2007 | geändert | 48/2006 |
 | § 11 | 04.05.2010 | 01.01.2013 | aufgehoben | 51/2012 |
+| Titel 4. | 22.10.2019 | 01.01.2020 | aufgehoben | 43/2019 |
 | § 13 | 04.05.2010 | 01.01.2011 | aufgehoben | 18/2010 |
 | § 14 | 04.05.2010 | 01.01.2011 | aufgehoben | 18/2010 |
 | § 15 | 04.05.2010 | 01.01.2011 | aufgehoben | 18/2010 |
+| § 16 | 22.10.2019 | 01.01.2020 | aufgehoben | 43/2019 |
 
-[^1]: 210.1
-[^2]: vom Bund genehmigt am 29. Juni 2010.
-[^3]: SR 211.112.2; Artikel 57 aufgehoben mit Wirkung seit 1. Juli 2017.
-[^4]: vom Bund genehmigt am 3. Januar 2007.
-[^5]: SR 210
-[^6]: vom Bund genehmigt am 3. Januar 2007.
-[^7]: SR 211.112.2
-[^8]: vom Bund genehmigt am 29. Juni 2010.
-[^9]: vom Bund genehmigt am 29. Juni 2010.
-[^10]: vom Bund genehmigt im August 2005.
+[^1]: RB 210.1
+[^2]: SR 210
+[^3]: vom Bund genehmigt am 3. Januar 2007.
+[^4]: SR 211.112.2
+[^5]: vom Bund genehmigt am 29. Juni 2010.
+[^6]: vom Bund genehmigt am 29. Juni 2010.
