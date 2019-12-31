@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "641.4"
 title: "Steuergesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/69021/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/69022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13477"
 format: "pdf"
 ---
 
 641.4
 Steuergesetz
-vom 30. Oktober 1994 (Stand 1. Januar 2019)
+vom 30. Oktober 1994 (Stand 1. Januar 2020)
 Das Volk des Kantons Obwalden erlässt,
 gestützt auf Artikel 42 der Kantonsverfassung vom 19. Mai 19681),
 als Gesetz:
@@ -64,11 +64,14 @@ Die ordentliche Steuer wird errechnet, indem die einfache Steuer mit
 dem festgelegten Steuerfuss vervielfacht wird.
 3
 
-Der Steuerfuss der Kantonssteuer beträgt 2,95 Einheiten. Der Gemeindesteuerfuss wird durch Beschluss der Gemeindeversammlung festgelegt.2) *
+Der Steuerfuss der Kantonssteuer beträgt 3,15 Einheiten. Der Gemeindesteuerfuss wird durch Beschluss der Gemeindeversammlung festgelegt.2) *
 4
 
 Zur Finanzierung einer bedeutenden kommunalen Infrastrukturanlage
 kann der Gemeindesteuerfuss zeitlich befristet und zweckgebunden erhöht werden. Die Festlegung der zusätzlichen Einheiten erfolgt zusammen mit dem entsprechenden Kreditbeschluss an einer kommunalen Urnenabstimmung. *
+4a
+
+Die Gemeindeversammlung kann bei guter Finanzlage mit der Verabschiedung des Voranschlages der Gemeinde für das betreffende Voranschlagsjahr einen Rabatt des Gemeindesteuerfusses gewähren. *
 5
 
 Der Kantonsrat kann bei guter Finanzlage mit der Verabschiedung des
@@ -97,6 +100,17 @@ Der Regierungsrat kann: *
 a.
 mit anderen Kantonen oder mit ausländischen Staaten Gegenrechtsvereinbarungen über Steuerbefreiungen oder andere gegenseitige Beschränkungen der Steuerhoheit abschliessen;
 b. * …
+
+2)
+
+2
+
+Siehe auch Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung
+des Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) über die seit dem 1.
+Januar 2015 erhobene zweckgebundene Staatssteuer zur Finanzierung des
+Projekts Hochwassersicherheit Sarneraatal
+
+641.4
 Art. 4
 
 Steuererleichterungen im Interesse der Volkswirtschaft
@@ -106,15 +120,6 @@ Steuererleichterungen im Interesse der Volkswirtschaft
 Der Regierungsrat kann nach Anhören der betroffenen Gemeinde Unternehmen, die neu eröffnet werden und dem Interesse der obwaldnerischen
 Volkswirtschaft dienen, für das Gründungsjahr und die neun folgenden
 Jahre Steuererleichterungen gewähren.
-2)
-
-2
-
-Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des
-Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes
-über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Einheiten erhoben.
-
-641.4
 2
 
 Eine wesentliche Änderung der betrieblichen Tätigkeit ist einer Neugründung gleichgestellt.
@@ -145,6 +150,10 @@ Erwerbstätigkeit während mindestens 30 Tagen, ohne Ausübung einer Erwerbstät
 Keinen steuerrechtlichen Wohnsitz oder Aufenthalt begründet eine Person, die ihren Wohnsitz in einem andern Kanton oder im Ausland hat und
 sich im Kanton lediglich zum Besuch einer Lehranstalt oder zur Pflege in
 einer Heilstätte aufhält.
+
+3
+
+641.4
 2.1.1.2. Wirtschaftliche Zugehörigkeit
 Art. 6
 
@@ -158,13 +167,9 @@ sie:
 a.
 Inhaber, Teilhaber oder Nutzniesser von Geschäftsbetrieben im
 Kanton sind;
-3
-
-641.4
 b.
-c.
-
 im Kanton Betriebsstätten unterhalten;
+c.
 an im Kanton gelegenen Grundstücken Eigentum, Nutzniessung
 oder andere dingliche oder diesen wirtschaftlich gleichzusetzende
 persönliche Nutzungsrechte haben;
@@ -195,7 +200,11 @@ ausgerichtet werden;
 e.
 Leistungen aus schweizerischen privatrechtlichen Einrichtungen der
 beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton erhalten;
+4
+
+641.4
 f.
+
 für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn
 oder andere Vergütungen von einem Arbeitgeber mit Sitz oder
 Betriebsstätte im Kanton erhalten;
@@ -203,10 +212,6 @@ g. * als Gläubiger oder Nutzniesser von Lizenzverträgen von Schuldnern
 mit Sitz oder Betriebsstätte im Kanton Lizenzgebühren oder andere
 Vergünstigungen erhalten;
 h. * im Kanton gelegene Grundstücke vermitteln.
-
-4
-
-641.4
 2
 
 Kommen die Vergütungen nicht den genannten Personen, sondern Dritten zu, so sind diese hiefür steuerpflichtig.
@@ -233,6 +238,10 @@ dieser Betriebsstätte werden in diesem Fall im Kanton nachträglich nur
 satzbestimmend berücksichtigt. In allen übrigen Fällen sind ausländische
 Verluste ausschliesslich satzbestimmend zu berücksichtigen. Vorbehalten
 bleiben die in Doppelbesteuerungsabkommen enthaltenen Regelungen.
+
+5
+
+641.4
 2.1.1.4. Steuerberechnung bei teilweiser Steuerpflicht
 Art. 9
 1
@@ -241,10 +250,6 @@ Natürliche Personen, die nur für einen Teil ihres Einkommens und Vermögens im
 Kanton steuerbaren Werte nach dem Steuersatz, der ihrem gesamten
 Einkommen und Vermögen entspricht; steuerfreie Beträge werden ihnen
 anteilmässig gewährt.
-
-5
-
-641.4
 2
 
 Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der
@@ -275,6 +280,14 @@ Ehegatten; Kinder unter elterlicher Sorge *
 
 Einkommen und Vermögen der Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden ohne Rücksicht auf den Güterstand
 zusammengerechnet.
+3)
+
+6
+
+Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und
+Gemeinden vom 14. Dezember 1990, SR 642.14
+
+641.4
 2
 
 Einkommen und Vermögen von Kindern werden bis zum Beginn des
@@ -288,14 +301,6 @@ selbstständig besteuert. *
 
 Einkommen und Vermögen von Kindern unter gemeinsamer elterlicher
 Sorge nicht gemeinsam besteuerter Eltern werden jenem Elternteil zugerechnet, dem der Kinderabzug gemäss Art. 37 Abs. 1 Bst. b dieses Gesetzes zusteht. *
-3)
-
-6
-
-Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und
-Gemeinden vom 14. Dezember 1990, SR 642.14
-
-641.4
 Art. 12
 
 Erbengemeinschaften, einfache Gesellschaften, sowie
@@ -332,6 +337,12 @@ Ausländische Handelsgesellschaften und andere ausländische Personengesamtheite
 
 Ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit, die aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig sind, entrichten ihre Steuern nach den
 Bestimmungen für die juristischen Personen.
+4)
+
+SR 951.31
+7
+
+641.4
 Art. 14
 
 Steuernachfolge
@@ -342,13 +353,6 @@ In die Rechte und Pflichten der Verstorbenen treten deren Erben ein. Sie
 haften solidarisch für die vom Erblasser geschuldeten Steuern bis zur
 Höhe ihrer Erbteile mit Einschluss der Vorempfänge und der von Todes
 wegen angefallenen Versicherungsleistungen.
-
-4)
-
-SR 951.31
-7
-
-641.4
 2
 
 Der überlebende Ehegatte haftet mit seinem Erbteil, einschliesslich der
@@ -383,6 +387,10 @@ d. * Personen, die Geschäftsbetriebe oder Betriebsstätten im Kanton
 auflösen oder im Kanton gelegene Grundstücke oder durch solche
 gesicherte Forderungen veräussern oder verwerten bis zum Betrage
 des Reinerlöses, wenn die Steuerpflichtigen keinen steuerrechtlichen Wohnsitz in der Schweiz haben.
+
+8
+
+641.4
 4
 
 Mit den Steuernachfolgern haften für die Steuern des Erblassers solidarisch die Erbschaftsverwalter und die Willensvollstrecker bis zum Betrage,
@@ -395,10 +403,6 @@ Umständen gebotene Sorgfalt angewendet haben.
 Ist die Erbfolge oder sind die Beteiligten ungewiss, so dass Einkommen
 und Vermögen als Ganzes besteuert werden, so haften die Erben oder
 die Beteiligten unbeschränkt und solidarisch.
-
-8
-
-641.4
 Art. 16
 
 Besteuerung nach dem Aufwand
@@ -442,6 +446,9 @@ dieses Gesetzes;
 c.
 für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen
 Pensionspreises für Unterkunft und Verpflegung am Ort des Aufenthalts nach Art. 5 dieses Gesetzes.
+9
+
+641.4
 2
 
 Die Steuer wird nach dem ordentlichen Steuertarif berechnet.
@@ -450,10 +457,6 @@ Die Steuer wird nach dem ordentlichen Steuertarif berechnet.
 
 Der pauschalen Vermögenssteuer, welche nach dem ordentlichen Steuertarif berechnet wird, unterliegen mindestens die in Absatz 4 erwähnten
 Vermögenswerte. Als Bemessungsgrundlage gilt mindestens das Zehnfache der Bemessungsgrundlage für die pauschale Einkommenssteuer.
-
-9
-
-641.4
 4
 
 Die Steuer nach dem Aufwand muss mindestens gleich hoch sein wie
@@ -648,7 +651,7 @@ Aufschubtatbestände
 
 1
 
-Wird eine Liegenschaft des Anlagevermögens aus dem Geschäftsvermögen in das Privatvermögen überführt, so kann die steuerpflichtige Person verlangen, dass im Zeitpunkt der Überführung nur die Differenz zwischen den Anlagekosten und dem massgebenden Einkommenssteuerwert besteuert wird. In diesem Fall gelten die Anlagekosten als neuer
+Wird eine Liegenschaft des Anlagevermögens aus dem Geschäftsvermögen in das Privatvermögen überführt, so kann die steuerpflichtige Person verlangen, dass im Zeitpunkt der Überführung nur die Differenz zwi schen den Anlagekosten und dem massgebenden Einkommenssteuerwert besteuert wird. In diesem Fall gelten die Anlagekosten als neuer
 massgebender Einkommenssteuerwert und die Besteuerung der übrigen
 stillen Reserven als Einkommen aus selbstständiger Erwerbstätigkeit wird
 bis zur Veräusserung der Liegenschaft aufgeschoben.
@@ -660,11 +663,18 @@ Die Verpachtung eines Geschäftsbetriebs gilt nur auf Antrag der steuerpflichtig
 Wird bei einer Erbteilung der Geschäftsbetrieb nicht von allen Erben fortgeführt, so wird die Besteuerung der stillen Reserven auf Gesuch der den
 Betrieb übernehmenden Erben bis zur späteren Realisierung aufgeschoben, soweit diese Erben die bisherigen für die Einkommenssteuer
 massgebenden Werte übernehmen.
-Art. 21 *
+Art. 20c *
 
-Umstrukturierungen
+Abzug von Forschungs- und Entwicklungsaufwand bei
+selbstständiger Erwerbstätigkeit
 
 1
+
+Für den Abzug von Forschungs- und Entwicklungsaufwand bei selbstständiger Erwerbstätigkeit ist Art. 79a dieses Gesetzes sinngemäss anwendbar.
+Art. 21 *
+1
+
+Umstrukturierungen
 
 Stille Reserven einer Personenunternehmung (Einzelfirma, Personengesellschaft) werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die Steuerpflicht
 in der Schweiz fortbesteht und die bisher für die Einkommenssteuer
@@ -677,6 +687,10 @@ juristische Person;
 c.
 beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von Umstrukturierungen im Sinne von Art. 81 Abs. 1 dieses
 Gesetzes oder von fusionsähnlichen Zusammenschlüssen.
+
+14
+
+641.4
 2
 
 Bei einer Umstrukturierung nach Absatz 1 Buchstabe b werden die übertragenen stillen Reserven im Verfahren nach den Art. 230 bis 232 dieses
@@ -686,9 +700,16 @@ Preis veräussert werden; die juristische Person kann in diesem Fall entsprechen
 3
 
 Die Absätze 1 und 2 gelten sinngemäss für Unternehmen, die im Gesamthandverhältnis betrieben werden.
-14
+Art. 21a *
 
-641.4
+Einkommen aus Patenten und vergleichbaren Rechten bei
+selbstständiger Erwerbstätigkeit
+
+1
+
+Für das Einkommen aus Patenten und vergleichbaren Rechten bei
+selbstständiger Erwerbstätigkeit sind Art. 78a und 78b dieses Gesetzes
+sinngemäss anwendbar.
 2.2.1.4. Bewegliches Vermögen
 Art. 22
 
@@ -703,6 +724,10 @@ der Versicherten auf Grund eines mindestens fünfjährigen Vertragsverhältnisse
 b.
 Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen
 mit überwiegender Einmalverzinsung wie globalverzinsliche Obligationen oder Diskont-Obligationen, die den Inhabern anfallen;
+
+15
+
+641.4
 c. * Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte
 Vorteile aus Beteiligungen aller Art (einschliesslich Gratisaktien, Gratisnennwerterhöhungen und dergleichen). Ein bei der Rückgabe von
 Beteiligungsrechten im Sinne von Art. 4a des Bundesgesetzes über
@@ -726,18 +751,17 @@ Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus 
 
 Der Erlös aus Bezugsrechten gilt nicht als Vermögensertrag, sofern sie
 zum Privatvermögen der Steuerpflichtigen gehören. *
+4
+
+…*
 
 6)
 
+16
+
 SR 642.21
-15
 
 641.4
-4
-
-Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen, die von
-den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von
-Grund- oder Stammkapital. *
 Art. 22a *
 
 Indirekte Teilliquidation und Transponierung
@@ -761,18 +785,59 @@ Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich ausschüttungsfäh
 Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens 20 Prozent
 verkauft werden; ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls im Verfahren nach den Art. 230 Abs. 1, Art. 231 und
 232 nachträglich besteuert;
-b.
-der Erlös aus der Übertragung einer Beteiligung von mindestens
-5 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft
-oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person,
-an welcher der Veräusserer oder Einbringer nach der Übertragung
-zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung den Nennwert der übertragenen
-Beteiligung übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
+b. * der Erlös aus der Übertragung einer Beteiligung am Grund- oder
+Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus
+dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung die Summe aus dem Nennwert der übertragenen Beteiligung und den Reserven aus Kapitaleinlagen nach Art. 22b dieses
+Gesetzes übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
 2
 
 Mitwirkung im Sinne von Abs. 1 Bst. a liegt vor, wenn der Verkäufer
 weiss oder wissen muss, dass der Gesellschaft zwecks Finanzierung des
 Kaufpreises Mittel entnommen und nicht wieder zugeführt werden.
+Art. 22b *
+
+Kapitaleinlagenprinzip
+
+1
+
+Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen (Reserven
+aus Kapitaleinlagen), die von den Inhabern der Beteiligungsrechte nach
+dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie
+die Rückzahlung von Grund- oder Stammkapital. Absatz 2 bleibt vorbehalten.
+
+17
+
+641.4
+2
+
+Schüttet eine Kapitalgesellschaft oder Genossenschaft, die an einer
+schweizerischen Börse kotiert ist, bei der Rückzahlung von Reserven aus
+Kapitaleinlagen nach Absatz 1 nicht mindestens im gleichen Umfang übrige Reserven aus, so ist die Rückzahlung im Umfang der halben Differenz
+zwischen der Rückzahlung und der Ausschüttung der übrigen Reserven
+steuerbar, höchstens aber im Umfang der in der Gesellschaft vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven.
+3
+
+Absatz 2 ist nicht anwendbar auf Reserven aus Kapitaleinlagen:
+a.
+die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von
+Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach Art. 81 Abs. 1 Bst. c dieses Gesetzes oder durch eine grenzüberschreitende Übertragung
+auf eine inländische Tochtergesellschaft nach Art. 81 Abs. 1 Bst. d
+dieses Gesetzes nach dem 24. Februar 2008 entstanden sind;
+b.
+die im Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung nach Art. 81 Abs. 1 Bst. b und Abs. 4 dieses Gesetzes oder
+der Verlegung des Sitzes oder der tatsächlichen Verwaltung nach
+dem 24. Februar 2008 bereits in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden waren;
+c.
+im Falle der Liquidation der Kapitalgesellschaft oder Genossenschaft.
+4
+
+Die Absätze 2 und 3 gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet werden.
+5
+
+Entspricht bei der Rückgabe der Beteiligungsrechte an einer Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, die Rückzahlung der Reserven aus Kapitaleinlagen nicht mindestens der Hälfte des erhaltenen Liquidationsüberschusses, so vermindert
+sich der steuerbare Anteil dieses Liquidationsüberschusses um die halbe
+Differenz zwischen diesem Anteil und der Rückzahlung, höchstens aber
+im Umfang der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen.
 2.2.1.5. Unbewegliches Vermögen
 Art. 23
 1
@@ -781,7 +846,8 @@ Steuerbar sind die Erträge aus unbeweglichen Vermögen, insbesondere:
 a.
 alle Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder
 sonstiger Nutzung;
-16
+
+18
 
 641.4
 b. * der Mietwert von Liegenschaften oder Liegenschaftsteilen, die den
@@ -829,7 +895,7 @@ aus Freizügigkeitspolicen.
 3
 
 Einkünfte aus Leibrenten und Verpfründungen sind zu 40 Prozent steuerbar.
-17
+19
 
 641.4
 4
@@ -868,11 +934,11 @@ c.
 Entschädigungen für die Aufgabe oder Nichtausübung einer Tätigkeit;
 d.
 Entschädigungen für die Nichtausübung eines Rechtes;
-e. * einzelne Gewinne von über Fr. 1 000.– aus Lotterien oder lotterieähnlichen Veranstaltungen, ausgenommen die in Spielbanken erzielten Gewinne gemäss Art. 26 Bst. i dieses Gesetzes;
+e. * …
 f. * Unterhaltsbeiträge, die Steuerpflichtige bei Scheidung, gerichtlicher
 oder tatsächlicher Trennung für sich erhalten, sowie Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder erhält.
 
-18
+20
 
 641.4
 2.2.2. Steuerfreie Einkünfte
@@ -903,17 +969,21 @@ Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 g.
 Zahlungen von Genugtuungssummen;
 h. * Einkünfte auf Grund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
-i. * die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über
-Glücksspiele und Spielbanken7) erzielten Gewinne;
-j. * einzelne Gewinne bis zu einem Betrag von Fr. 1 000.– aus Lotterien
-oder lotterieähnlichen Veranstaltungen.
+i. * die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Bundesgesetz über Geldspiele zugelassen sind,
+sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit
+stammen;
+j. * die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus
+der Teilnahme an Grossspielen, die nach dem Bundesgesetz über
+Geldspiele zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem Bundesgesetz über Geldspiele zugelassen sind;
 
-7)
-
-SR 935.52; BBl 1998, 5726
-19
+21
 
 641.4
+k. * die Gewinne aus Kleinspielen, die nach dem Bundesgesetz über
+Geldspiele zugelassen sind;
+l. * die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen
+zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e des Bundesgesetzes über Geldspiele diesem nicht unterstehen, sofern die
+Grenze von Fr. 1 000.– nicht überschritten wird.
 2.2.3. Ermittlung des Reineinkommens
 2.2.3.1. Grundsatz
 Art. 27 *
@@ -926,12 +996,11 @@ Art. 28
 1
 
 Als Berufskosten werden abgezogen:
-a.
-die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte;
+a. * die notwendigen Kosten bis zu einem Betrag von Fr. 10 000.– für
+Fahrten zwischen Wohn- und Arbeitsstätte;
 b.
 die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und bei Schichtarbeit;
-c.
-die Kosten für die Unterkunft bei auswärtigem Wochenaufenthalt;
+c. * die notwendigen Kosten für die Unterkunft bei auswärtigem Wochenaufenthalt;
 d. * …
 e. * …
 f. * …
@@ -944,20 +1013,21 @@ Art. 35 Abs. 1 Bst. o dieses Gesetzes bleibt vorbehalten.
 3
 
 Für die Berufskosten nach Absatz 1 Buchstaben a, b, c und g werden
-Pauschalansätze festgelegt; im Falle von Absatz 1 Buchstaben a, c und g
+Pauschalansätze festgelegt; im Falle von Absatz 1 Buchstaben c und g
 steht den Steuerpflichtigen der Nachweis höherer Kosten offen. Der
-Kantonsrat regelt das Nähere durch Verordnung.
+Kantonsrat regelt das Nähere durch Verordnung. *
+
+22
+
+641.4
 2.2.3.3. Selbständige Erwerbstätigkeit
 Art. 29
-1
 
 Allgemeines
 
+1
+
 Bei selbständiger Erwerbstätigkeit werden die geschäfts- oder berufsmässig begründeten Kosten abgezogen.
-
-20
-
-641.4
 2
 
 Dazu gehören insbesondere:
@@ -994,6 +1064,10 @@ der einzelnen Vermögensteile berechnet oder nach ihrer voraussichtlichen Gebrau
 Abschreibungen auf Aktiven, die zum Ausgleich von Verlusten aufgewertet wurden, können nur vorgenommen werden, wenn die Aufwertungen
 handelsrechtlich zulässig waren und die Verluste im Zeitpunkt der
 Abschreibung nach Art. 33 Abs. 1 dieses Gesetzes verrechenbar gewesen wären.
+
+23
+
+641.4
 Art. 31
 
 Rückstellungen, Wertberichtigungen und Rücklagen
@@ -1011,10 +1085,6 @@ unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen;
 b.
 Wertberichtigungen für Verlustrisiken, die mit Aktiven, insbesondere
 mit Waren und Forderungen, verbunden sind;
-
-21
-
-641.4
 c. * Rücklagen für künftige Forschungs- und Entwicklungsaufträge an
 Dritte oder für nachgewiesene eigene Forschungs- und Entwicklungsprojekte bis zu zehn Prozent des steuerbaren Geschäftsgewinnes, insgesamt jedoch höchstens bis zu einer Million Franken. Rücklagen für nachgewiesene eigene Forschungs- und Entwicklungsprojekte sind innert fünf Jahren aufzulösen. Die Rücklagen sind in der
 Bilanz offen unter den Passiven auszuweisen;
@@ -1040,22 +1110,23 @@ Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt, so
 kann im Umfang der stillen Reserven eine Rückstellung gebildet werden.
 Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf
 dem Ersatzobjekt zu verwenden oder zugunsten der Erfolgsrechnung aufzulösen.
+24
+
+641.4
 3
 
 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind insbesondere Vermögensobjekte, die
 dem Unternehmen nur als Vermögensanlage oder nur durch ihren Ertrag
 dienen. *
 Art. 33
-1
 
 Verluste
+
+1
 
 Verluste aus den sieben der Steuerperiode vorangegangenen Geschäftsjahren können abgezogen werden, soweit sie bei der Berechnung
 des steuerbaren Einkommens dieser Jahre nicht berücksichtigt werden
 konnten. *
-22
-
-641.4
 2
 
 Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen
@@ -1078,6 +1149,15 @@ durch Dritte und die weder rückforderbaren noch anrechenbaren ausländischen Qu
 
 Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die
 Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Der Kantonsrat regelt die Grenzziehung zwischen Unterhalts- und Anlagekosten von Liegenschaften durch Verordnung. *
+2a
+
+Den Unterhaltskosten sind Investitionen gleichgestellt, die dem Energiesparen und dem Umweltschutz dienen, soweit sie bei der direkten Bundessteuer abziehbar sind. Gleiches gilt für die Rückbaukosten im Hinblick
+auf einen Ersatzneubau. Die abziehbaren Investitions- und Rückbaukosten sind in den zwei nachfolgenden Steuerperioden abziehbar, soweit sie
+in der laufenden Steuerperiode, in welcher die Aufwendungen angefallen
+sind, steuerlich nicht vollständig berücksichtigt werden können. *
+25
+
+641.4
 3
 
 Abziehbar sind ferner die Kosten denkmalpflegerischer Arbeiten, die
@@ -1087,10 +1167,6 @@ den Behörden oder auf deren Anordnung hin vorgenommen haben, soweit diese Arbei
 
 Steuerpflichtige können für Grundstücke des Privatvermögens anstelle
 der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Der Kantonsrat regelt das Nähere durch Verordnung.
-
-23
-
-641.4
 2.2.3.5. Allgemeine Abzüge
 Art. 35
 1
@@ -1107,9 +1183,17 @@ Elternteil für die unter dessen elterlicher Sorge stehenden Kinder,
 nicht jedoch Leistungen in Erfüllung anderer familienrechtlicher Unterhalts- oder Unterstützungspflichten;
 d. * gemäss Gesetz, Statut oder Reglement geleistete Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge;
 e. * Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge
-nach Art. 82 BVG8);
+nach Art. 82 BVG7);
 f.
 Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung;
+
+7)
+
+26
+
+SR 831.40
+
+641.4
 g. * Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und
 die nicht unter Buchstabe f fallende Unfallversicherung sowie die
 Zinsen von Sparkapitalien der Steuerpflichtigen und der von ihnen
@@ -1119,21 +1203,13 @@ und Fr. 1 700.– für die übrigen Steuerpflichtigen. Die Abzüge erhöhen sich
 1. * um die Hälfte für Steuerpflichtige ohne Beiträge gemäss Buchstaben d und e;
 2. * um Fr. 700.- für jedes Kind oder jede unterstützungsbedürftige
 Person, für die ein Abzug nach Art. 37 Abs. 1 Bst. b und d dieses Gesetzes geltend gemacht werden kann;
-
-8)
-
-24
-
-SR 831.40
-
-641.4
 h. * Krankheits- und Unfallkosten der Steuerpflichtigen und der von ihnen unterhaltenen Personen, soweit die Steuerpflichtigen die Kosten
 selber tragen und diese 5 Prozent der um die Aufwendungen nach
 den Art. 28 bis 35 dieses Gesetzes verminderten steuerbaren Einkünfte übersteigen;
 i. * die behinderungsbedingten Kosten des Steuerpflichtigen oder der
 von ihm unterhaltenen Personen mit Behinderungen im Sinne des
 Bundesgesetzes über die Beseitigung von Benachteiligungen von
-Menschen mit Behinderungen9), soweit der Steuerpflichtige die
+Menschen mit Behinderungen8), soweit der Steuerpflichtige die
 Kosten selber trägt;
 k. * …
 l. * die nachgewiesenen Kosten, jedoch höchstens bis Fr. 10 000.–, für
@@ -1144,29 +1220,28 @@ m. * die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von
 Fr. 10 000.– an politische Parteien, die:
 1.
 im Parteienregister nach Artikel 76a des Bundesgesetzes über
-die politischen Rechte vom 17. Dezember 197610) eingetragen
+die politischen Rechte vom 17. Dezember 19769) eingetragen
 sind,
 2.
 im Kantonsrat des Kantons Obwalden vertreten sind, oder
 3. * im Kanton Obwalden bei den letzten Gesamterneuerungswahlen des Kantonsrats mindestens drei Prozent der Stimmen erreicht haben;
-n. * von den einzelnen Gewinnen aus Lotterien oder lotterieähnlichen
-Veranstaltungen gemäss Art. 25 Abs. 1 Bst. e dieses Gesetzes werden fünf Prozent, jedoch höchstens Fr. 5 000.–, als Einsatzkosten
-abgezogen;
+8)
+9)
+
+SR 151.3
+SR 161.1
+27
+
+641.4
+n. * von den einzelnen Gewinnen aus der Teilnahme an Geldspielen,
+welche nicht nach Art. 26 Abs. 1 Bst. i bis l dieses Gesetzes steuerfrei sind, werden fünf Prozent, jedoch höchstens Fr. 5 000.–, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Art. 26 Abs. 1 Bst. j dieses Gesetzes werden die vom Online-Spielerkonto abgebuchten
+Spieleinsätze im Steuerjahr, jedoch höchstens Fr. 25 000.– abgezogen;
 o. * die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von
 Fr. 12 000.–, sofern:
 1.
 ein erster Abschluss auf der Sekundarstufe II vorliegt, oder
 2.
 das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
-
-9)
-10)
-
-SR 151.3
-SR 161.1
-25
-
-641.4
 2
 
 Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, so werden vom Erwerbseinkommen, das ein Ehegatte unabhängig vom Beruf,
@@ -1197,6 +1272,10 @@ Vorausgesetzt wird, dass die Zuwendungen im Steuerjahr Fr. 100.– erreichen und
 
 Im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kantone, Gemeinden und deren Anstalten gemäss
 Art. 76 Abs.1 Bst. a bis c dieses Gesetzes.
+
+28
+
+641.4
 2.2.3.6. Nicht abziehbare Kosten und Aufwendungen
 Art. 36
 1
@@ -1211,18 +1290,10 @@ Aufwendungen für Schuldentilgung;
 d.
 Aufwendungen für Anschaffung, Herstellung oder Wertvermehrung
 von Vermögensgegenständen;
-
-26
-
-641.4
 e.
-
-f. *
-
 Einkommens-, Grundstückgewinn-, Handänderungs-, Erbschaftsund Schenkungssteuern, Vermögenssteuern von Bund, Kantonen
 und Gemeinden sowie gleichartige ausländische Steuern;
-…
-
+f. * …
 2.2.4. Sozialabzüge
 Art. 37
 1
@@ -1239,6 +1310,10 @@ steuerpflichtige Person sorgt; werden die Eltern getrennt besteuert,
 so wird der Kinderabzug hälftig aufgeteilt, wenn das Kind unter
 gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge
 nach Art. 35 Abs. 1 Bst. c dieses Gesetzes für das Kind geltend gemacht werden;
+
+29
+
+641.4
 c. * befinden sich Kinder, für die die Steuerpflichtigen nach Buchstabe b
 einen Abzug beanspruchen können, nach Abschluss der obligatorischen Schulzeit noch in schulischer oder beruflicher Vollzeitausbildung und ist der Wohn- oder Aufenthaltsort solcher Kinder aus
 Gründen der Ausbildung vom Wohnort der Steuerpflichtigen verschieden, so können die Steuerpflichtigen für die ihnen daraus entstehenden Mehrkosten einen zusätzlichen Abzug von pauschal
@@ -1246,10 +1321,6 @@ Fr. 5 100. vornehmen;
 d. * als Unterstützungsabzug für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an deren Unterhalt die Steuerpflichtigen mindestens in der Höhe des Abzugs beitragen, Fr. 2 400.– für jede unterstützte Person. Dieser Abzug kann nicht beansprucht werden für
 den Ehegatten und für Kinder, für die ein Abzug nach Buchstabe b
 oder Art. 35 Bst. c dieses Gesetzes gewährt wird;
-
-27
-
-641.4
 e. * als Sozialabzug für die Steuerberechnung:
 1.
 Fr. 10 000.– für Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe leben;
@@ -1278,6 +1349,10 @@ Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder 
 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode,
 werden die Sozialabzüge anteilsmässig gewährt; für die Satzbestimmung
 werden sie voll angerechnet. *
+
+30
+
+641.4
 2.2.5. Steuerberechnung
 2.2.5.1. Steuertarife
 Art. 38 *
@@ -1293,11 +1368,9 @@ Diese Ansätze gelten jeweils für den ganzen steuerbaren Einkommensbetrag. Rest
 
 2.2.5.2. Sonderfälle
 Art. 39 *
-28
 
 …
 
-641.4
 Art. 39a *
 
 Vereinfachtes Abrechnungsverfahren
@@ -1306,7 +1379,8 @@ Vereinfachtes Abrechnungsverfahren
 
 Für kleine Arbeitsentgelte aus unselbstständiger Erwerbstätigkeit ist die
 Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben; Voraussetzung ist, dass der Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Art. 2 und 3 des Bundesgesetzes
-gegen die Schwarzarbeit11) entrichtet. Damit ist die Einkommenssteuer abgegolten.
+gegen die Schwarzarbeit10) entrichtet. Damit ist die Einkommenssteuer
+abgegolten.
 2
 
 Art. 209 Abs. 1 Bst. b dieses Gesetzes gilt sinngemäss.
@@ -1321,6 +1395,13 @@ oder eine Bestätigung über den Steuerabzug aus. Sie überweist der zuständige
 5
 
 Das Recht auf eine Bezugsprovision nach Art. 209 Abs. 4 dieses Gesetzes wird auf die zuständige AHV-Ausgleichskasse übertragen.
+
+10)
+
+SR 822.41
+31
+
+641.4
 Art. 39b *
 
 Liquidationsgewinne
@@ -1343,12 +1424,6 @@ Kapitalleistungen aus Vorsorge
 Kapitalleistungen nach Art. 24 dieses Gesetzes, gleichartige Kapitalabfindungen des Arbeitgebers sowie Zahlungen bei Tod und für bleibende
 körperliche oder gesundheitliche Nachteile werden für sich allein besteuert. Fallen in der gleichen Steuerperiode mehrere Kapitalleistungen an, so
 bestimmt sich der Steuersatz nach dem Gesamtbetrag der Kapitalleistungen. Bereits vorgenommene Veranlagungen sind zu revidieren. *
-11)
-
-SR 822.41
-29
-
-641.4
 1a
 
 Die Steuer wird für das Steuerjahr festgesetzt, in dem die entsprechenden Einkünfte zugeflossen sind. *
@@ -1368,6 +1443,9 @@ Art. 42 *
 
 …
 
+32
+
+641.4
 2.3. Vermögenssteuer
 2.3.1. Steuerobjekt
 Art. 43
@@ -1392,10 +1470,6 @@ Art. 44
 1
 
 Das Vermögen wird zum Verkehrswert bewertet. Dabei kann der Ertragswert angemessen berücksichtigt werden.
-
-30
-
-641.4
 2
 
 Für Grundstücke erfolgt die Bewertung zum Steuerwert, der nach Art. 45
@@ -1409,6 +1483,10 @@ Nichtlandwirtschaftliche Grundstücke
 
 Als Grundlage für die Berechnung des Steuerwertes der nichtlandwirtschaftlichen Grundstücke dient der durch die Steuerverwaltung ermittelte
 Real- oder Ertragswert. *
+
+33
+
+641.4
 2
 
 Der Regierungsrat erlässt die für eine gleichmässige Bewertung von
@@ -1450,10 +1528,6 @@ Eigenmietwerte der Gebäude auf solchen Grundstücken;
 c.
 Mindeststeuern auf nichtlandwirtschaftlichen Grundstücken und
 Grundstücken gemäss Art. 47 Abs. 3 dieses Gesetzes von natürlichen und juristischen Personen.
-
-31
-
-641.4
 Art. 47
 
 Landwirtschaftliche Grundstücke
@@ -1469,6 +1543,10 @@ Gewinnung und Verwertung der natürlichen Früchte des Bodens genutzt
 oder für die Aufzucht von Tieren benutzt wird und der Eigentümer das
 Grundstück diesen Zwecken erhalten will oder für diese Zwecke erworben
 hat.
+
+34
+
+641.4
 3
 
 Grundstücke, die zum Zwecke der Kapitalanlage erworben wurden oder
@@ -1501,9 +1579,6 @@ Art. 50 *
 
 …
 
-32
-
-641.4
 2.3.2.4. Wertpapiere und Forderungen
 Art. 51
 1
@@ -1524,6 +1599,9 @@ Art. 19b Abs. 2 dieses Gesetzes zu berücksichtigen. *
 5
 
 Mitarbeiterbeteiligungen nach Art. 19b Abs. 3 und Art. 19c dieses Gesetzes sind bei Zuteilung ohne Steuerwert zu deklarieren. *
+35
+
+641.4
 2.3.2.5. Ansprüche aus rückkaufsfähigen Lebensversicherungen
 Art. 52 *
 1
@@ -1541,9 +1619,6 @@ müssen.
 
 …*
 
-33
-
-641.4
 2.3.4. Steuerberechnung
 Art. 54
 
@@ -1569,6 +1644,10 @@ herabzusetzen.
 
 Die steuerfreien Beträge werden nach den Verhältnissen am Ende der
 Steuerperiode oder der Steuerpflicht festgelegt. *
+
+36
+
+641.4
 Art. 55 *
 
 Steuersatz
@@ -1586,10 +1665,6 @@ Art. 56
 
 Natürliche Personen haben anstelle der ordentlichen Steuern (Einkommens- und Vermögenssteuern) eine Mindeststeuer für alle ihre im Kanton
 gelegenen Grundstücke zu bezahlen, sofern der Betrag der Mindeststeuer höher ausfällt als die Gesamtheit der durch sie im Kanton zu entrich tenden ordentlichen Steuern. *
-
-34
-
-641.4
 2
 
 Die feste Mindeststeuer auf Grundstücken beträgt zwei Promille des
@@ -1614,6 +1689,9 @@ Art. 58 *
 
 …
 
+37
+
+641.4
 2.5. Ausgleich der kalten Progression
 Art. 59
 1
@@ -1629,10 +1707,6 @@ einer Steuerperiode gehörende Anpassung ist der letzte Oktober-Indexstand vor B
 
 Gegenstand der Anpassung bilden die Abzüge nach Art. 35 Abs. 1 Bst. g
 sowie Abs. 2 und Art. 37 Abs. 1 Bst. a, b, c, d und e dieses Gesetzes. *
-
-35
-
-641.4
 2.6. Zeitliche Bemessung
 2.6.1. Steuerperiode
 Art. 60
@@ -1654,6 +1728,10 @@ Art. 40 dieses Gesetzes bleibt vorbehalten. *
 4
 
 Für die Abzüge gelten Absatz 3 und Art. 37 Abs. 3 dieses Gesetzes sinngemäss. *
+
+38
+
+641.4
 2.6.2. Hauptveranlagung
 2.6.2.1. Bemessungsperiode *
 Art. 61 *
@@ -1673,10 +1751,6 @@ Steuerperiode.
 
 Für die Ermittlung des Einkommens aus selbstständiger Erwerbstätigkeit
 ist das Ergebnis der in der Steuerperiode abgeschlossenen Geschäftsjahre massgebend.
-
-36
-
-641.4
 Art. 63 *
 
 Selbstständigerwerbende
@@ -1707,6 +1781,9 @@ wird die diesem Zeitraum entsprechende Steuer erhoben.
 Erben die Steuerpflichtigen während der Steuerperiode Vermögen oder
 entfällt die wirtschaftliche Zugehörigkeit zu einem andern Kanton während
 der Steuerperiode, gilt Absatz 3 sinngemäss.
+39
+
+641.4
 2.6.3. Sonderfälle *
 Art. 65 *
 
@@ -1727,10 +1804,6 @@ gemeinsam veranlagt. *
 
 Bei Scheidung und bei rechtlicher oder tatsächlicher Trennung wird jeder
 Ehegatte für die ganze laufende Steuerperiode getrennt besteuert.
-
-37
-
-641.4
 3
 
 Bei Tod eines Ehegatten werden die Ehegatten bis zum Todestag
@@ -1745,8 +1818,11 @@ Anwendbar sind die am Ende der Steuerperiode geltenden Steuerfüsse.
 
 Art. 68 *
 
+40
+
 …
 
+641.4
 3. Besteuerung der juristischen Personen
 3.1. Steuerpflicht
 3.1.1. Begriff der juristischen Personen
@@ -1761,20 +1837,13 @@ b.
 die Vereine, die Stiftungen, die Korporationen, Teilsamen und Alpgenossenschaften sowie die übrigen juristischen Personen.
 2
 
-Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz gemäss Art. 58 des Bundesgesetzes über die kollektiven Kapitalanlagen12). Die Investmentgesellschaften
+Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz gemäss Art. 58 des Bundesgesetzes über die kollektiven Kapitalanlagen 11). Die Investmentgesellschaften
 mit festem Kapital gemäss Art. 110 des Bundesgesetzes über die kollektiven Kapitalanlagen werden wie Kapitalgesellschaften besteuert. *
 3
 
 Ausländische juristische Personen sowie nach Art. 13 dieses Gesetzes
 steuerpflichtige ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit werden jenen inländischen juristischen Personen gleichgestellt, denen sie rechtlich
 oder tatsächlich am ähnlichsten sind.
-12)
-
-38
-
-SR 951.31
-
-641.4
 3.1.2. Steuerliche Zugehörigkeit
 Art. 70
 
@@ -1793,6 +1862,12 @@ Wirtschaftliche Zugehörigkeit
 Juristische Personen, die weder ihren Sitz noch die tatsächliche Verwaltung im Kanton haben, sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie:
 a.
 Teilhaber an Geschäftsbetrieben im Kanton sind;
+11)
+
+SR 951.31
+41
+
+641.4
 b.
 im Kanton Betriebsstätten unterhalten;
 c. * an Grundstücken im Kanton Eigentum, dingliche oder diesen
@@ -1822,10 +1897,6 @@ Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstre
 
 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf
 die Teile des Gewinns und des Kapitals, für die nach Art. 71 dieses Gesetzes eine Steuerpflicht im Kanton besteht.
-
-39
-
-641.4
 3
 
 Die Abgrenzung der Steuerpflicht (Steuerausscheidung) für Geschäftsbetriebe, Betriebsstätten und Grundstücke erfolgt im Verhältnis zu andern
@@ -1840,10 +1911,16 @@ im betreffenden Land auch eine Betriebsstätte unterhalten wird. Vorbehalten ble
 Steuerpflichtige mit Sitz und tatsächlicher Verwaltung im Ausland haben
 mindestens den im Kanton erzielten Gewinn und das im Kanton gelegene
 Kapital zu versteuern.
+42
+
+641.4
 Art. 73 *
 
 …
 
+43
+
+641.4
 3.1.3. Beginn und Ende der Steuerpflicht
 Art. 74
 1
@@ -1862,15 +1939,7 @@ juristische Person, sind die von ihr geschuldeten Steuern von der übernehmenden
 4
 
 Die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht
-auf Grund persönlicher und wirtschaftlicher Zugehörigkeit werden im interkantonalen Verhältnis durch die Bundesgesetzgebung über die Steuerharmonisierung13) und durch die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung bestimmt. *
-13)
-
-40
-
-Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und
-Gemeinden vom 14. Dezember 1990, SR 642.14
-
-641.4
+auf Grund persönlicher und wirtschaftlicher Zugehörigkeit werden im interkantonalen Verhältnis durch die Bundesgesetzgebung über die Steuerharmonisierung12) und durch die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung bestimmt. *
 3.1.4. Mithaftung
 Art. 75
 1
@@ -1890,6 +1959,15 @@ Geschäftsbetriebe oder Betriebsstätten im Kanton auflösen;
 b.
 Grundstücke im Kanton oder durch solche Grundstücke gesicherte
 Forderungen veräussern oder verwerten.
+
+12)
+
+44
+
+Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und
+Gemeinden vom 14. Dezember 1990, SR 642.14
+
+641.4
 3
 
 Käufer und Verkäufer einer im Kanton gelegenen Liegenschaft haften für
@@ -1913,10 +1991,6 @@ c.
 die Gemeinden, öffentlichen Körperschaften und Anstalten für ihr
 Vermögen und ihre Einkünfte, soweit diese unmittelbar der Erfüllung
 ihrer öffentlichen Aufgaben dienen;
-
-41
-
-641.4
 d. * die vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen, die für diese Tätigkeit Abgeltungen erhalten oder aufgrund ihrer Konzession einen ganzjährigen Betrieb von nationaler Bedeutung aufrecht erhalten müssen; die Steuerbefreiung erstreckt sich
 auch auf Gewinne aus der konzessionierten Tätigkeit, die frei verfügbar sind; von der Steuerbefreiung ausgenommen sind jedoch
 Nebenbetriebe und Liegenschaften, die keine notwendige Beziehung zur konzessionierten Tätigkeit haben;
@@ -1926,7 +2000,12 @@ Sitz oder Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen
 ausschliesslich der Personalvorsorge dienen;
 f.
 die inländischen Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslosen-, Kranken-, Alters-, Invaliden- und Hinterlassenenversicherungskassen, mit Ausnahme der konzessionierten Versicherungsgesellschaften;
+
+45
+
+641.4
 g.
+
 die juristischen Personen, die öffentliche oder gemeinnützige
 Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind. Unternehmerische Zwecke sind grundsätzlich nicht gemeinnützig. Der Erwerb
 und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist
@@ -1938,19 +2017,12 @@ i. * die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleg
 Sozialversicherungs- und Ausgleichskassen nach Buchstabe f sind;
 k. * die ausländischen Staaten für ihre inländischen, ausschliesslich dem
 unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Art. 2 Abs. 1 des
-Gaststaatgesetzes vom 22. Juni 200714) für die Liegenschaften, die
+Gaststaatgesetzes vom 22. Juni 200713) für die Liegenschaften, die
 Eigentum der institutionellen Begünstigten sind und die von deren
 Dienststellen benützt werden.
 2
 
 Die in Absatz 1 Buchstaben e bis i genannten juristischen Personen unterliegen in jedem Fall der Grundstückgewinn- und Handänderungssteuer. *
-14)
-
-42
-
-SR 192.12
-
-641.4
 3
 
 Die in Absatz 1 Buchstaben b und c genannten juristischen Personen
@@ -1965,6 +2037,13 @@ Art. 77
 
 Gegenstand der Gewinnsteuer ist der Reingewinn.
 
+13)
+
+46
+
+SR 192.12
+
+641.4
 3.2.1.2. Berechnung des Reingewinns
 Art. 78
 
@@ -1991,21 +2070,100 @@ Person, soweit sie nicht aus als Gewinn versteuerten Reserven
 erfolgen;
 5.
 offene und verdeckte Gewinnausschüttungen und geschäftsmässig nicht begründete Zuwendungen an Dritte;
+c.
+den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Liquidations- und Aufwertungsgewinne, vorbehältlich Art. 84 dieses Gesetzes. Der Liquidation ist hinsichtlich der
+stillen Reserven, deren Bildung den Gewinn in der Schweiz gemindert hat, die Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte ausserhalb der Schweiz gleichgestellt;
+d.
+Zinsen auf verdecktem Eigenkapital.
+2
 
-43
+Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Absatz 1.
+Art. 78a *
+
+Patente und vergleichbare Rechte: Begriffe
+
+1
+
+Als Patente gelten:
+a.
+Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000
+mit Benennung der Schweiz;
+b.
+Patente nach dem Patentgesetz vom 25. Juni 1954;
+
+47
 
 641.4
 c.
 
-d.
-
-den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Liquidations- und Aufwertungsgewinne, vorbehältlich Art. 84 dieses Gesetzes. Der Liquidation ist hinsichtlich der
-stillen Reserven, deren Bildung den Gewinn in der Schweiz gemindert hat, die Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte ausserhalb der Schweiz gleichgestellt;
-Zinsen auf verdecktem Eigenkapital.
+ausländische Patente, die den Patenten nach den Buchstaben a
+oder b entsprechen.
 
 2
 
-Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Absatz 1.
+Als vergleichbare Rechte gelten:
+a.
+ergänzende Schutzzertifikate nach dem Patentgesetz vom 25. Juni
+1954 und deren Verlängerung;
+b.
+Topographien, die nach dem Topographiengesetz vom 9. Oktober
+1992 geschützt sind;
+c.
+Pflanzensorten, die nach dem Sortenschutzgesetz vom 20. März
+1975 geschützt sind;
+d.
+Unterlagen, die nach dem Heilmittelgesetz vom 15. Dezember 2000
+geschützt sind;
+e.
+Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz vom 29. April 1998 ein Berichtsschutz besteht;
+f.
+ausländische Rechte, die den Rechten nach den Buchstaben a bis e
+entsprechen.
+Art. 78b *
+
+Patente und vergleichbare Rechte: Besteuerung
+
+1
+
+Der Reingewinn aus Patenten und vergleichbaren Rechten wird auf Antrag der steuerpflichtigen Person im Verhältnis des qualifizierenden Forschungs- und Entwicklungsaufwands zum gesamten Forschungs- und
+Entwicklungsaufwand pro Patent oder vergleichbares Recht (Nexusquotient) mit einer Ermässigung von 90 Prozent in die Berechnung des steuerbaren Reingewinns einbezogen.
+2
+
+Der Reingewinn aus Patenten und vergleichbaren Rechten, die in Produkten enthalten sind, ermittelt sich, in dem der Reingewinn aus diesen
+Produkten jeweils um 6 Prozent der diesen Produkten zugewiesenen
+Kosten sowie um das Markenentgelt vermindert wird.
+3
+
+Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals ermässigt besteuert (Boxeneintritt), so wird der in vergangenen
+Steuerperioden bereits berücksichtigte Forschungs- und Entwicklungsaufwand zu einem Steuersatz von 1 Prozent besteuert.
+4
+
+Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals nicht mehr ermässigt besteuert (Boxenaustritt), so wird auf Antrag
+der in vergangenen Steuerperioden angefallene Forschungs- und Entwicklungsaufwand zu 1 Prozent an die Gewinnsteuern angerechnet. Die
+Anrechnung ist auf den Betrag beschränkt, der beim Eintritt nach Absatz 3
+erhoben wurde. Der Antrag ist spätestens bis zur Rechtskraft der Veranlagung der Steuerperiode zu stellen, in welcher der Reingewinn aus Patenten und vergleichbaren Rechten erstmals nicht mehr ermässigt besteuert
+wird, ansonsten der Anspruch nach diesem Absatz erlischt.
+48
+
+641.4
+5
+
+Für die Fälligkeiten gelten Art. 244 Abs. 1 Bst. a und Abs. 2 dieses Gesetzes sinngemäss.
+6
+
+Der Regierungsrat erlässt weiterführende Bestimmungen, insbesondere:
+a.
+zur Berechnung des ermässigt steuerbaren Reingewinns aus Patenten und vergleichbaren Rechten, namentlich zum Nexusquotienten;
+b.
+zur Anwendung der Regelung auf Produkte, die nur geringe Abweichungen voneinander aufweisen und denen dieselben Patente und
+vergleichbaren Rechte zugrunde liegen;
+c.
+zu den Dokumentationspflichten;
+d.
+zum Beginn und Ende der ermässigten Besteuerung;
+e.
+zur Behandlung der Verluste aus Patenten und vergleichbaren
+Rechten.
 Art. 79
 
 Geschäftsmässig begründeter Aufwand
@@ -2032,24 +2190,66 @@ Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen
 von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an
 schweizerische oder fremde Amtsträger. *
 
-44
+49
 
 641.4
-Art. 80
+Art. 79a *
 
-Erfolgsneutrale Vorgänge
+Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
 
 1
+
+Auf Antrag können Forschungs- und Entwicklungsaufwand, welcher der
+steuerpflichtigen Person direkt oder durch Dritte im Inland indirekt entstanden ist, um höchstens 50 Prozent über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand hinaus zum Abzug zugelassen werden.
+2
+
+Als Forschung und Entwicklung gelten die wissenschaftliche Forschung
+und die wissenschaftsbasierte Innovation nach Art. 2 des Bundesgesetzes vom 14. Dezember 2012 über die Förderung der Forschung und der
+Innovation.
+3
+
+Ein erhöhter Abzug ist zulässig auf:
+a.
+dem direkt zurechenbaren Personalaufwand für Forschung und Entwicklung, zuzüglich eines Zuschlags von 35 Prozent dieses Personalaufwands, höchstens aber bis zum gesamten Aufwand der steuerpflichtigen Person;
+b.
+80 Prozent des Aufwands für durch Dritte in Rechnung gestellte Forschung und Entwicklung.
+4
+
+Ist der Auftraggeber der Forschung und Entwicklung abzugsberechtigt,
+so steht dem Auftragnehmer dafür kein Abzug zu.
+Art. 79b *
+
+Entlastungsbegrenzung
+
+1
+
+Die gesamte steuerliche Ermässigung nach den Art. 78a, 78b Abs. 1 und
+2 und 79a dieses Gesetzes darf nicht höher sein als 70 Prozent des steuerbaren Gewinns vor Verlustverrechnung, wobei der Nettobeteiligungsertrag nach Art. 88 dieses Gesetzes ausgeklammert wird, und vor Abzug
+der vorgenommenen Ermässigungen.
+2
+
+Es dürfen weder aus den einzelnen Ermässigungen noch aus der gesamten steuerlichen Ermässigung Verlustvorträge resultieren.
+Art. 80
+1
+
+Erfolgsneutrale Vorgänge
 
 Kein steuerbarer Gewinn entsteht durch:
 a.
 Kapitaleinlagen von Mitgliedern von Kapitalgesellschaften und Genossenschaften, einschliesslich Aufgelder und Leistungen à fonds
 perdu;
+
+50
+
+641.4
 b.
+
+c.
+
 Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes
 oder einer Betriebsstätte innerhalb der Schweiz, soweit keine Veräusserungen oder buchmässigen Aufwertungen vorgenommen werden;
-c.
 Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
+
 Art. 81 *
 
 Umstrukturierungen
@@ -2070,18 +2270,18 @@ beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von Ums
 d.
 bei der Übertragung von Betrieben oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens 20 Prozent am
 Grund- oder Stammkapital beteiligt ist.
-
-45
-
-641.4
 2
 
-Überträgt eine Kapitalgesellschaft oder Genossenschaft, die nicht unter
-Art. 89 oder 90 dieses Gesetzes fällt, eine Beteiligung von mindestens
-20 Prozent am Grund- oder Stammkapital anderer Gesellschaften auf
-eine ausländische Konzerngesellschaft, so wird für die Differenz zwischen
-dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung die Besteuerung aufgeschoben. Der Steueraufschub entfällt, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn
-die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird.
+Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung
+auf eine ausländische Konzerngesellschaft, so wird für die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung die
+Besteuerung aufgeschoben. Der Steueraufschub entfällt, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird,
+wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre
+Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie
+liquidiert wird. *
+
+51
+
+641.4
 3
 
 Bei einer Übertragung auf eine Tochtergesellschaft nach Absatz 1 Buchstabe d werden die übertragenen stillen Reserven im Verfahren nach
@@ -2092,11 +2292,10 @@ Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen.
 
 Zwischen inländischen Kapitalgesellschaften und Genossenschaften,
 welche nach dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit oder auf andere Weise unter einheitlicher Leitung einer Kapitalgesellschaft oder Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene Beteiligungen von mindestens 20 Prozent am
-Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgeblichen Werten übertragen werden. Vorbehalten bleiben:
-a.
-die Übertragung auf eine Tochtergesellschaft nach Absatz 1 Buchstabe d;
-b.
-die Übertragung von Gegenständen des betrieblichen Anlagevermögens auf eine Gesellschaft, die nach Art. 89 oder 90 dieses Gesetzes besteuert werden.
+Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgeblichen Werten übertragen werden. Vorbehalten bleibt die Übertragung auf
+eine inländische Tochtergesellschaft nach Absatz 1 Buchstabe d. *
+a. * …
+b. * …
 5
 
 Werden im Fall einer Übertragung nach Absatz 4 während der nachfolgenden fünf Jahre die übertragenen Vermögenswerte veräussert oder
@@ -2104,15 +2303,15 @@ wird während dieser Zeit die einheitliche Leitung aufgegeben, so werden
 die übertragenen stillen Reserven im Verfahren nach Art. 230 bis 232 dieses Gesetzes nachträglich besteuert. Die begünstigte juristische Person
 kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften
 und Genossenschaften haften für die Nachsteuer solidarisch.
-
-46
-
-641.4
 6
 
 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der
 übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein
 Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird besteuert.
+
+52
+
+641.4
 7
 
 Bei der Umstrukturierung von Unternehmen werden die realisierten stillen Reserven auf zu Buchwerten eingesetzten Beteiligungen einer Kapitalgesellschaft oder Genossenschaft nicht besteuert, wenn die Kapitalgesellschaft oder Genossenschaft als Holdinggesellschaft gemäss Art. 89
@@ -2156,17 +2355,15 @@ Rückstellungen für:
 1.
 im Geschäftsjahr bestehende Verpflichtungen, deren Höhe
 noch unbestimmt ist;
-
-47
-
-641.4
 2.
-
 unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen;
 b.
 Wertberichtigungen für Verlustrisiken, die mit Aktiven, insbesondere
 mit Waren und Forderungen, verbunden sind; sie dürfen nur im Ausmasse der am Bilanzstichtag bestehenden Verlustwahrscheinlichkeit
 vorgenommen werden;
+53
+
+641.4
 c. * Rücklagen für künftige Forschungs- und Entwicklungsaufträge an
 Dritte oder für nachgewiesene eigene Forschungs- und Entwicklungsprojekte bis zu zehn Prozent des steuerbaren Gewinnes, insgesamt jedoch höchstens bis zu einer Million Franken. Rücklagen
 für nachgewiesene eigene Forschungs- und Entwicklungsprojekte
@@ -2195,10 +2392,6 @@ Beim Ersatz von Beteiligungen können die stillen Reserven auf eine
 neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung
 mindestens 10 Prozent des Grund- oder Stammkapitals oder mindestens
 10 Prozent des Gewinns und der Reserven der anderen Gesellschaft ausmacht und als solche während mindestens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war. *
-
-48
-
-641.4
 3
 
 Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt, so
@@ -2211,6 +2404,46 @@ aufzulösen. *
 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind insbesondere Vermögensobjekte, die
 dem Unternehmen nur als Vermögensanlage oder nur durch ihren Ertrag
 dienen. *
+54
+
+641.4
+Art. 84a *
+
+Aufdeckung stiller Reserven bei Beginn der Steuerpflicht
+
+1
+
+Deckt die steuerpflichtige Person bei Beginn der Steuerpflicht stille Reserven einschliesslich des selbst geschaffenen Mehrwerts auf, so unterliegen diese nicht der Gewinnsteuer. Nicht aufgedeckt werden dürfen stille
+Reserven einer Kapitalgesellschaft oder Genossenschaft aus Beteiligungen von mindestens 10 Prozent am Grund- oder Stammkapital oder am
+Gewinn und an den Reserven einer anderen Gesellschaft.
+2
+
+Als Beginn der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrieben, Teilbetrieben oder Funktionen aus dem Ausland in einen
+inländischen Geschäftsbetrieb oder in eine inländische Betriebsstätte, das
+Ende einer Steuerbefreiung nach Art. 76 dieses Gesetzes sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung in die Schweiz.
+3
+
+Die aufgedeckten stillen Reserven sind jährlich zum Satz abzuschreiben, der für Abschreibungen auf den betreffenden Vermögenswerten
+steuerlich angewendet wird.
+4
+
+Der aufgedeckte selbst geschaffene Mehrwert ist innert zehn Jahren
+abzuschreiben.
+Art. 84b *
+
+Besteuerung stiller Reserven am Ende der Steuerpflicht
+
+1
+
+Endet die Steuerpflicht, so werden die in diesem Zeitpunkt vorhandenen,
+nicht versteuerten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts besteuert.
+2
+
+Als Ende der Steuerpflicht gelten die Verlegung von Vermögenswerten,
+Betrieben, Teilbetrieben oder Funktionen aus dem Inland in einen ausländischen Geschäftsbetrieb oder in eine ausländische Betriebsstätte, der
+Übergang zu einer Steuerbefreiung nach Art. 76 Abs. 1 dieses Gesetzes
+sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung ins
+Ausland.
 Art. 85
 
 Gewinne von Vereinen, Stiftungen und kollektiven Kapitalanlagen *
@@ -2223,6 +2456,10 @@ Mitgliederbeiträge an Vereine und Einlagen in das Vermögen von Stiftungen werd
 Von den steuerbaren Erträgen der Vereine können die zur Erzielung dieser Erträge erforderlichen Aufwendungen in vollem Umfang abgezogen
 werden, andere Aufwendungen nur insoweit, als sie die Mitgliederbeiträge
 übersteigen.
+
+55
+
+641.4
 3
 
 Kollektive Kapitalanlagen unterliegen der Gewinnsteuer für den Ertrag
@@ -2246,10 +2483,6 @@ Vom Reingewinn der Steuerperiode können Verluste aus sieben der
 Steuerperiode vorangegangenen Geschäftsjahren abgezogen werden,
 soweit sie bei der Berechnung des steuerbaren Reingewinns dieser Jahre
 nicht berücksichtigt werden konnten. Verluste gelten auch als berücksichtigt, wenn für eine Steuerperiode die Mindeststeuer gemäss Art. 101 dieses Gesetzes entrichtet wurde. Dabei werden sie in der Höhe des ausgewiesenen Jahresgewinnes verrechnet. *
-
-49
-
-641.4
 2
 
 Mit Leistungen zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung, die nicht Kapitaleinlagen im Sinne von Art. 80 Bst. a dieses Gesetzes sind, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden und noch nicht mit Gewinnen verrechnet werden konnten.
@@ -2264,7 +2497,17 @@ Steuersatz
 
 1
 
-Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 6 Prozent des Reingewinns.15) *
+Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 6 Prozent des Reingewinns.14) *
+
+14)
+
+56
+
+Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des
+Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes
+über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
+
+641.4
 3.2.2.2. Gesellschaften mit Beteiligungen
 Art. 88
 
@@ -2283,16 +2526,6 @@ anderen Gesellschaft beteiligt ist; oder
 c.
 Beteiligungsrechte im Verkehrswert von mindestens einer Million
 Franken hält.
-
-15)
-
-50
-
-Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des
-Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes
-über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
-
-641.4
 2
 
 Der Nettoertrag aus Beteiligungen entspricht dem Ertrag aus Beteiligungen im Sinne von Absatz 1, vermindert um die anteilmässig darauf entfallenden Finanzierungskosten und um die anteiligen Verwaltungskosten
@@ -2322,6 +2555,10 @@ wird, die mit diesem Ertrag im Zusammenhang steht. *
 Kapitalgewinne werden bei der Berechnung der Ermässigung nur berücksichtigt: *
 a.
 soweit der Veräusserungserlös die Gestehungskosten übersteigt;
+
+57
+
+641.4
 b. * sofern die veräusserte Beteiligung mindestens 10 Prozent des
 Grund- oder Stammkapitals der anderen Gesellschaft ausmacht
 oder einen Anspruch auf mindestens 10 Prozent des Gewinns und
@@ -2336,60 +2573,15 @@ Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis
 bewirken, führen zu einer Berichtigung des steuerbaren Reingewinnes
 oder zu einer Kürzung der Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen im Sinne der Art. 82 und 88 dieses Gesetzes in
 kausalem Zusammenhang stehen. *
-
-51
-
-641.4
 Art. 89 *
 
-Holdinggesellschaften
+…
 
-1
-
-Kapitalgesellschaften und Genossenschaften, deren statutarischer
-Zweck zur Hauptsache in der dauernden Verwaltung von Beteiligungen
-besteht und die in der Schweiz keine Geschäftstätigkeit ausüben, entrichten keine Gewinnsteuer, sofern die Beteiligungen oder die Erträge aus
-den Beteiligungen längerfristig mindestens zwei Drittel der gesamten Aktiven oder Erträge ausmachen.
-2
-
-Erträge aus im Kanton gelegenen Grundstücken solcher Gesellschaften
-und Genossenschaften werden zum ordentlichen Tarif besteuert. Dabei
-werden auch die einer üblichen hypothekarischen Belastung entsprechenden Abzüge gewährt.
-3
-
-Von der Ermässigung der Gewinnsteuer sind Einkünfte und Erträge ausgeschlossen, wenn hiefür eine Entlastung von ausländischen Quellensteuern beansprucht wird und der Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt.
-3.2.2.3. Domizilgesellschaften
+3.2.2.3. … *
 Art. 90 *
-1
 
-Kapitalgesellschaften und Genossenschaften, die in der Schweiz eine
-Verwaltungstätigkeit, aber keine Geschäftstätigkeit ausüben, entrichten
-die Gewinnsteuer wie folgt:
-a.
-Erträge aus Beteiligungen nach Art. 88 Abs. 1 dieses Gesetzes sowie Kapital- und Aufwertungsgewinne auf solchen Beteiligungen
-sind steuerfrei;
-b.
-die übrigen Einkünfte aus der Schweiz werden zum ordentlichen Tarif besteuert;
-c.
-die übrigen Einkünfte aus dem Ausland werden nach der Bedeutung
-der Verwaltungstätigkeit in der Schweiz zum ordentlichen Tarif besteuert;
-d.
-der geschäftsmässig begründete Aufwand, der mit bestimmten Einkünften in wirtschaftlichem Zusammenhang steht, wird von diesen
-vorweg abgezogen. Verluste auf Beteiligungen im Sinne von Buchstabe a können nur mit Einkünften gemäss Buchstabe a verrechnet
-werden.
+…
 
-52
-
-641.4
-2
-
-Kapitalgesellschaften und Genossenschaften, deren Geschäftstätigkeit
-überwiegend auslandbezogen ist und die in der Schweiz nur eine untergeordnete Geschäftstätigkeit ausüben, entrichten die Gewinnsteuer gemäss Absatz 1. Die übrigen Einkünfte aus dem Ausland gemäss Absatz 1 Buchstabe c werden nach Massgabe des Umfangs der Geschäftstätigkeit in der Schweiz besteuert.
-3
-
-Von der Ermässigung ausgeschlossen sind Einkünfte, wenn hiefür eine
-Entlastung von ausländischen Quellensteuern beansprucht wird und der
-Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt.
 3.2.2.4. Vereine, Stiftungen, Korporationen, Teilsamen,
 Alpgenossenschaften und übrige juristische Personen
 Art. 91
@@ -2397,7 +2589,7 @@ Art. 91
 
 Die Gewinnsteuer der Vereine, Stiftungen, Korporationen, Teilsamen,
 Alpgenossenschaften und der übrigen juristischen Personen beträgt
-6 Prozent des Reingewinns.16) *
+6 Prozent des Reingewinns.15) *
 2
 
 Verteilen diese juristischen Personen den Reingewinn vorwiegend nach
@@ -2408,33 +2600,28 @@ besteuert.
 
 …*
 
+15)
+
+58
+
+Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des
+Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes
+über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
+
+641.4
 3.2.2.5. Kollektive Kapitalanlagen *
 Art. 92 *
 1
 
 Die Gewinnsteuer der kollektiven Kapitalanlagen (Art. 69 Abs. 2 dieses
-Gesetzes) beträgt 6 Prozent des Reingewinns.17) *
-
-16)
-
-17)
-
-Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des
-Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes
-über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
-Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des
-Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes
-über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
-53
-
-641.4
+Gesetzes) beträgt 6 Prozent des Reingewinns.16) *
 3.2.3. Steueranteile *
 Art. 92a *
 1
 
 Die Aufteilung des Ertrags aus der Gewinnsteuer gemäss Art. 87, 91 und
-92 dieses Gesetzes erfolgt im Verhältnis von 40 Prozent für den Kanton,
-54 Prozent für die Einwohnergemeinde und 6 Prozent für die Kirchgemeinde.
+92 dieses Gesetzes erfolgt im Verhältnis von je 48 Prozent für den Kanton
+und die Einwohnergemeinde und 4 Prozent für die Kirchgemeinde. *
 3.3. Kapitalsteuer
 3.3.1. Steuerobjekt
 Art. 93
@@ -2451,13 +2638,20 @@ Kapitalgesellschaften und Genossenschaften
 1
 
 Das steuerbare Eigenkapital der Kapitalgesellschaften und Genossenschaften besteht aus dem einbezahlten Grund- oder Stammkapital, dem
-Partizipationskapital, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven. Bei Holding- und Domizilgesellschaften kommt
-jener Teil der stillen Reserven hinzu, der im Falle der Gewinnbesteuerung
-aus versteuertem Gewinn gebildet worden wäre. *
+Partizipationskapital, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven. *
 2
 
 Steuerbar ist mindestens das einbezahlte Grund- oder Stammkapital,
 einschliesslich des einbezahlten Partizipationskapitals. *
+
+16)
+
+Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des
+Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes
+über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
+59
+
+641.4
 Art. 95
 
 Verdecktes Eigenkapital
@@ -2467,16 +2661,13 @@ Verdecktes Eigenkapital
 Das steuerbare Eigenkapital von Kapitalgesellschaften und Genossenschaften wird um jenen Teil des Fremdkapitals erhöht, dem wirtschaftlich
 die Bedeutung von Eigenkapital zukommt.
 Art. 96 *
-1
 
 Kapitalgesellschaften und Genossenschaften in Liquidation
 
+1
+
 Als steuerbares Eigenkapital von Kapitalgesellschaften und Genossenschaften, die sich am Ende einer Steuerperiode in Liquidation befinden,
 gilt das Reinvermögen.
-
-54
-
-641.4
 Art. 97
 
 Vereine, Stiftungen und übrige juristische Personen
@@ -2498,22 +2689,15 @@ Kapitalgesellschaften und Genossenschaften
 
 1
 
-Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt 2 Promille des steuerbaren Eigenkapitals.
+Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt 0,01 Promille des steuerbaren Eigenkapitals. *
 2
 
 Die Jahressteuer hat in allen Fällen unter Mitberücksichtigung der
 Gewinnsteuer mindestens Fr. 500.– je Steuerjahr zu betragen, ausgenommen bei Genossenschaften mit Selbsthilfecharakter ohne gewinnstrebende Tätigkeit.
-Art. 99
+Art. 99 *
 
-Holding- und Domizilgesellschaften
+…
 
-1
-
-Holding- und Domizilgesellschaften entrichten an Stelle der ordentlichen
-Kapitalsteuer eine feste Steuer von 0,01 Promille des einbezahlten Kapitals und der offenen Reserven, mindestens aber Fr. 500.– je Steuerjahr. *
-2
-
-Für Grundeigentum im Kanton bezahlen die Holdinggesellschaften ausserdem die Vermögenssteuer wie natürliche Personen.
 Art. 100
 
 Vereine, Stiftungen, Korporationen, Teilsamen, Alpgenossenschaften und übrige juristische Personen
@@ -2522,14 +2706,12 @@ Vereine, Stiftungen, Korporationen, Teilsamen, Alpgenossenschaften und übrige j
 
 Eigenkapital der Vereine, Stiftungen, Korporationen, Teilsamen, Alpgenossenschaften und übrigen juristischen Personen unter Fr. 50 000.– wird
 nicht besteuert.
-2
-
-Die Kapitalsteuer der Vereine, Stiftungen, Korporationen, Teilsamen, Alpgenossenschaften und übrigen juristischen Personen beträgt 2 Promille
-des steuerbaren Eigenkapitals. *
-
-55
+60
 
 641.4
+2
+
+Die Kapitalsteuer der Vereine, Stiftungen, Korporationen, Teilsamen, Alpgenossenschaften und übrigen juristischen Personen beträgt 0,01 Promille des steuerbaren Eigenkapitals. *
 Art. 101
 
 Mindeststeuer auf Grundstücken
@@ -2558,10 +2740,9 @@ sozialen Wohnungsbau erfüllen.
 Art. 101a *
 1
 
-Die Aufteilung des Ertrags aus der Kapitalsteuer gemäss Art. 98, 99, 100
-und 101 dieses Gesetzes erfolgt im Verhältnis von 40 Prozent für den
-Kanton, 54 Prozent für die Einwohnergemeinde und 6 Prozent für die
-Kirchgemeinde.
+Die Aufteilung des Ertrags aus der Kapitalsteuer gemäss Art. 98, 100
+und 101 dieses Gesetzes erfolgt im Verhältnis von je 48 Prozent für den
+Kanton und die Einwohnergemeinde und 4 Prozent für die Kirchgemeinde. *
 3.4. Zeitliche Bemessung
 Art. 102
 
@@ -2574,14 +2755,13 @@ Die Steuern vom Reingewinn und vom Eigenkapital sowie die Mindeststeuern werden 
 
 Als Steuerperiode gilt das Geschäftsjahr.
 
+61
+
+641.4
 3
 
 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden. Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung des Sitzes, der
 Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland sowie bei Abschluss der Liquidation. *
-
-56
-
-641.4
 Art. 103
 
 Bemessung des Reingewinns
@@ -2631,14 +2811,13 @@ besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt
 haben, unterliegen für Einkünfte im Sinne von Art. 107 dieses Gesetzes
 einem Steuerabzug an der Quelle. Davon ausgenommen sind Einkünfte,
 die der Besteuerung nach Art. 39a dieses Gesetzes unterstehen. *
+62
+
+641.4
 2
 
 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das
 Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
-
-57
-
-641.4
 4.1.2. Steuerberechnung
 4.1.2.1. Steuerbare Leistungen
 Art. 107
@@ -2677,8 +2856,7 @@ direkte Bundessteuer.
 
 Die Gemeindesteuern berechnen sich nach dem gewogenen Mittel der
 Gemeindesteuern im Kalenderjahr, das dem Steuerjahr vorausgeht.
-
-58
+63
 
 641.4
 Art. 109
@@ -2701,25 +2879,27 @@ Tarifarten
 1
 
 Der Steuerabzug wird vorgenommen auf Grund eines Tarifes für:
-a. * alleinstehende, ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige mit und ohne Kinder (Kinder nicht im eigenen
-Haushalt);
-b. * verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende
-Alleinverdienende sowie für verwitwete, gerichtlich oder tatsächlich
-getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit
-eigenen Kindern oder unterstützungsbedürftigen Personen zusammenleben und zu deren Unterhalt beitragen;
-c.
-verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende
-Ehegatten, die beide hauptberuflich in der Schweiz erwerbstätig
-sind;
-d. * im Nebenerwerb tätige Steuerpflichtige, wenn die wöchentliche
-Arbeitszeit weniger als 15 Stunden und das monatliche Bruttoeinkommen weniger als Fr. 2 000.– beträgt. Der Steuersatz beträgt
-zehn Prozent.
+a. * Tarif A: Alleinstehende, ledige, getrennt lebende, geschiedene oder
+verwitwete Steuerpflichtige mit und ohne Kinder (Kinder nicht im
+eigenen Haushalt);
+b. * Tarif B: Verheiratete, in rechtlich und tatsächlich ungetrennter Ehe
+lebende Alleinverdienende;
+c. * Tarif C: Verheiratete, in rechtlich und tatsächlich ungetrennter Ehe
+lebende Ehegatten, die beide hauptberuflich in der Schweiz oder im
+Ausland erwerbstätig sind;
+d. * Tarif D:
+1. * Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte neben der Haupterwerbstätigkeit;
+2. * Personen, die vom Versicherer Ersatzeinkünfte nach Art. 111
+bis 113 dieses Gesetzes beziehen, für diese Einkünfte;
+e. * Tarif H: Ledige, getrennt lebende, geschiedene oder verwitwete
+Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt
+zur Hauptsache bestreiten.
 2
 
 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt
 der Auszahlung, Überweisung, Gutschrift oder Verrechnung.
 
-59
+64
 
 641.4
 4.1.2.3. Steuertarif auf Ersatzeinkünften
@@ -2755,7 +2935,7 @@ Art. 114
 
 Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern; Art. 115 und 116 dieses Gesetzes bleiben vorbehalten.
 
-60
+65
 
 641.4
 4.1.3. Vorbehalt der ordentlichen Veranlagung
@@ -2797,10 +2977,9 @@ In Fällen, in denen eine nachträgliche Veranlagung durchzuführen ist,
 kann auf die Erhebung der Quellensteuer verzichtet werden, wenn die
 Arbeitgeber hinreichende Sicherheit leisten.
 Art. 117 *
+1
 
 Wechsel zwischen Quellensteuer und ordentlicher Veranlagung
-
-1
 
 Die bisher an der Quelle besteuerte Person wird im ordentlichen Verfahren veranlagt:
 a.
@@ -2808,7 +2987,7 @@ ab Beginn des der Erteilung der Niederlassungsbewilligung folgenden Monats;
 b.
 ab Beginn des Monats, der ihrer Heirat mit einer Person mit Schweizer Bürgerrecht oder mit Niederlassungsbewilligung folgt.
 
-61
+66
 
 641.4
 2
@@ -2840,16 +3019,17 @@ Steuererklärung einzureichen.
 steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
 4.2.1. Arbeitnehmer
 Art. 120 *
-1
 
 Im Allgemeinen
+
+1
 
 Im Ausland wohnhafte Arbeitnehmer, die hier für kurze Dauer als Grenzgänger oder Wochenaufenthalter oder als leitende Angestellte für Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erwerbstätig sind, unterliegen für ihr Einkommen aus unselbstständiger Erwerbstätigkeit sowie für
 die an dessen Stelle tretenden Ersatzeinkünfte einem Steuerbezug an der
 Quelle nach Massgabe der Bestimmungen über die Quellensteuer für
 ausländische Arbeitnehmer gemäss Art. 106 bis 114 dieses Gesetzes. *
 
-62
+67
 
 641.4
 Art. 121
@@ -2907,7 +3087,7 @@ Als Tageseinkünfte gelten die Einkünfte gemäss Art. 123 dieses Gesetzes, aufg
 Ist bei Gruppen der Anteil der einzelnen Mitglieder nicht bekannt oder
 schwer zu ermitteln, wird das durchschnittliche Tageseinkommen pro Kopf
 berechnet. *
-63
+68
 
 641.4
 4
@@ -2952,7 +3132,7 @@ die Zinsen, die nicht den Steuerpflichtigen selber, sondern Dritten zufliessen.
 
 Die Steuer beträgt 15 Prozent der steuerbaren Einkünfte.
 
-64
+69
 
 641.4
 4
@@ -2994,7 +3174,7 @@ im Ausland wohnhaft sind, werden für den geldwerten Vorteil anteilsmässig nach
 
 Die Steuer beträgt 11,5 Prozent des geldwerten Vorteils.
 
-65
+70
 
 641.4
 4.2.6. Begriffsbestimmung
@@ -3038,8 +3218,7 @@ Art. 134 *
 Art. 135 *
 
 …
-
-66
+71
 
 641.4
 Art. 136 *
@@ -3082,10 +3261,9 @@ Art. 141 *
 6. Grundsteuern (Grundstückgewinn- und Handänderungssteuern)
 6.1. Allgemeine Bestimmungen
 Art. 142
+1
 
 Arten von Grundsteuern
-
-1
 
 Der Kanton und die Gemeinden, in denen die betreffenden Grundstücke
 liegen, erheben Grundsteuern in Form von
@@ -3093,7 +3271,7 @@ a.
 Grundstückgewinnsteuern und
 b.
 Handänderungssteuern.
-67
+72
 
 641.4
 Art. 143
@@ -3141,7 +3319,7 @@ a. * Rechtsgeschäfte, die in Bezug auf die Verfügungsgewalt über ein
 Grundstück tatsächlich und wirtschaftlich wie eine Veräusserung wirken (insbesondere Kauf, Tausch, Einbringung eines Grundstückes in
 eine Personengesellschaft, eine Kapitalgesellschaft oder in eine Genossenschaft, Enteignung, Zwangsverwertung usw.);
 
-68
+73
 
 641.4
 b.
@@ -3149,7 +3327,7 @@ b.
 Belastung eines Grundstückes mit privatrechtlichen Dienstbarkeiten
 oder öffentlich-rechtlichen Eigentumsbeschränkungen, wenn diese
 die unbeschränkte Bewirtschaftung oder den Veräusserungswert
-des Grundstückes dauernd und wesentlich beeinträchtigen und dafür ein Entgelt entrichtet wird; das Entgelt unterliegt nicht der Grund stückgewinnsteuer, wenn es nach Art. 23 Bst. c oder d dieses Gesetzes versteuert wird;
+des Grundstückes dauernd und wesentlich beeinträchtigen und dafür ein Entgelt entrichtet wird; das Entgelt unterliegt nicht der Grundstückgewinnsteuer, wenn es nach Art. 23 Bst. c oder d dieses Gesetzes versteuert wird;
 c.
 Überführung eines Grundstückes oder von Anteilen daran vom Privatvermögen in das Geschäftsvermögen;
 d. * …
@@ -3159,10 +3337,9 @@ Eintritt Dritter in einen Kaufvertrag sowie entgeltlicher Verzicht auf
 Ausübung derart erworbener Rechte an Grundstücken.
 f. * …
 Art. 145
+1
 
 Steueraufschiebende Veräusserung
-
-1
 
 Die Besteuerung wird aufgeschoben bei Eigentumswechsel durch:
 a.
@@ -3179,7 +3356,7 @@ zur Verbesserung der eigenen selbstbewirtschafteten land- oder
 forstwirtschaftlichen Grundstücke verwendet wird;
 e. * Veräusserung einer dauernd und ausschliesslich selbstgenutzten
 Wohnliegenschaft oder selbstgenutzter Anteile daran (Einfamilienhaus oder Eigentumswohnung), soweit der dabei erzielte Erlös innert angemessener Frist zum Erwerb oder zum Bau einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird;
-69
+74
 
 641.4
 f. *
@@ -3223,7 +3400,7 @@ der gelegenen Sache nachzubesteuern.
 Wird das innerkantonale Ersatzgrundstück nach einer im Kanton aufgeschobenen Besteuerung nach Ablauf von fünf Jahren veräussert oder einer anderen Nutzung zugeführt, so ist der aufgeschobene Gewinn am Ort
 des Ersatzgrundstücks nachzubesteuern.
 
-70
+75
 
 641.4
 6.2.2. Steuersubjekt
@@ -3269,7 +3446,7 @@ Leistungen des Erwerbers.
 
 Werden Grundstücke aus dem Privatvermögen in das Geschäftsvermögen überführt, so gilt als Erlös der Wert, zu dem das Grundstück in die Bilanz der Unternehmung aufgenommen wird.
 
-71
+76
 
 641.4
 3
@@ -3313,7 +3490,7 @@ solchen Fällen ist jener Erwerbspreis massgebend, welcher bei der letzten steue
 Wurde ein land- oder forstwirtschaftliches Grundstück vom Geschäftsvermögen in das Privatvermögen überführt, so gilt der im Zeitpunkt des
 Übergangs steuerlich massgebende Buchwert, vermehrt um die wiedereingebrachten Abschreibungen als Erwerbspreis.
 
-72
+77
 
 641.4
 Art. 152
@@ -3363,6 +3540,7 @@ Besitzesdauer (begonnene Jahre)
 19
 20
 21
+78
 
 Pauschale in Prozenten des Veräusserungserlöses
 80
@@ -3376,7 +3554,6 @@ Pauschale in Prozenten des Veräusserungserlöses
 72
 71
 70
-73
 
 641.4
 
@@ -3446,7 +3623,7 @@ land- und forstwirtschaftlichen Grundstücken des Geschäftsvermögens
 entsprechen dem Buchwert zuzüglich der bisher vorgenommenen
 Abschreibungen gemäss Art. 20 Abs. 6 dieses Gesetzes.
 
-74
+79
 
 641.4
 2
@@ -3480,12 +3657,12 @@ zugerechnet werden. *
 Art. 155 *
 1
 
-Die einfache Grundstückgewinnsteuer beträgt 1,8 Prozent des Grundstückgewinns.
+Die einfache Grundstückgewinnsteuer beträgt 2 Prozent des Grundstückgewinns. *
 2
 
 Grundstückgewinne unter Fr. 5 000.– werden nicht besteuert. *
 
-75
+80
 
 641.4
 6.2.5.2. Ermässigung und Erhöhung
@@ -3538,7 +3715,7 @@ Belastungen von Grundstücken mit privatrechtlichen Dienstbarkeiten
 oder öffentlich-rechtlichen Eigentumsbeschränkungen, sofern diese
 die unbeschränkte Bewirtschaftung oder den Veräusserungswert der
 Grundstücke dauernd und wesentlich beeinträchtigen und die Belastung gegen Entgelt erfolgt;
-76
+81
 
 641.4
 c. * entgeltliche Übertragung eines Kaufrechts an einem Grundstück,
@@ -3578,7 +3755,7 @@ Landumlegungen, Quartierplanung, Grenzbereinigung, Abrundung
 landwirtschaftlicher Heimwesen sowie bei Strassenbau;
 e. * Umstrukturierungen im Sinne von Art. 21 und 81 dieses Gesetzes;
 f. * …
-77
+82
 
 641.4
 g. * …
@@ -3623,7 +3800,7 @@ b.
 der Kanton und seine Anstalten, die Gemeinden und die öffentlichen
 Körperschaften und Anstalten, soweit die Veräusserung in unmittelbarem Zusammenhang mit der Erfüllung ihrer öffentlichen Aufgaben
 erfolgt, sowie die Zweckverbände von Gemeinden;
-78
+83
 
 641.4
 c.
@@ -3675,7 +3852,7 @@ Fälligkeit
 
 Die Handänderungssteuer wird mit der Veräusserung fällig.
 
-79
+84
 
 641.4
 7. Verfahrensrecht
@@ -3726,7 +3903,7 @@ Die kantonale Finanzverwaltung ist unmittelbares Organ des Finanzdepartements zu
 2
 
 Sie ist verantwortlich für einen einheitlichen Steuerbezug, das Erlasswesen sowie die Abrechnungen mit den Gemeinden.
-80
+85
 
 641.4
 Art. 168 *
@@ -3785,7 +3962,7 @@ Angehörige der kantonalen Steuerverwaltung sind als Mitglieder sowie
 als Sekretärin oder Sekretär der kantonalen Steuerrekurskommission
 nicht wählbar. *
 
-81
+86
 
 641.4
 Art. 175 *
@@ -3836,7 +4013,7 @@ werden, und über die Verhandlungen in den Behörden Stillschweigen bewahren und
 Eine Auskunft ist zulässig, soweit hierfür eine gesetzliche Grundlage im
 Bundesrecht oder im kantonalen Recht gegeben ist. Es ist ein entsprechendes Begehren einzureichen, über das die Vorsteherin oder der Vorsteher der kantonalen Steuerverwaltung entscheidet.
 
-82
+87
 
 641.4
 Art. 178
@@ -3888,7 +4065,7 @@ Auskünfte, soweit hierfür ein vorrangiges öffentliches Interesse besteht
 und soweit diese Behörden die Auskünfte zur Erfüllung ihrer gesetzlichen
 Aufgaben benötigen.
 
-83
+88
 
 641.4
 Art. 179b * Datenbearbeitung
@@ -3931,7 +4108,7 @@ Ehegatten gemeinsam gerichtet.
 
 Bei den Grundstückgewinn- und Handänderungssteuern muss jeder
 Ehegatte die nach diesem Gesetz den Steuerpflichtigen zustehenden Verfahrensrechte und Verfahrenspflichten für sich alleine ausüben. *
-84
+89
 
 641.4
 7.2.3. Verfahrensrechte der Steuerpflichtigen
@@ -3971,15 +4148,14 @@ Beweisabnahme
 Die von Steuerpflichtigen angebotenen Beweise müssen abgenommen
 werden, soweit sie geeignet sind, für die Veranlagung erhebliche Tatsachen festzustellen.
 Art. 183
+1
 
 Eröffnung
-
-1
 
 Die Veranlagungsbehörde setzt in der Veranlagungsverfügung die Steuerfaktoren (steuerbares Einkommen und Vermögen, steuerbarer Reingewinn und steuerbares Kapital), den Steuersatz, den Steuerfuss und die
 Steuerbeträge fest. Zudem wird den Kapitalgesellschaften und Genossenschaften der Stand des Eigentumskapitals nach Veranlagung der Gewinnsteuer und Berücksichtigung von Gewinnausschüttungen bekannt gegeben. *
 
-85
+90
 
 641.4
 2
@@ -4033,7 +4209,7 @@ Die vom Gesetz bestimmten Fristen können nicht erstreckt werden.
 Eine von einer Behörde oder Amtsstelle angesetzte Frist kann erstreckt
 werden, wenn zureichende Gründe vorliegen und das Erstreckungsgesuch innert der Frist gestellt worden ist.
 
-86
+91
 
 641.4
 3
@@ -4047,7 +4223,7 @@ c. * vom 18. Dezember bis und mit dem 2. Januar.
 4
 
 Für die Berechnung von Fristen sowie die Wiederherstellung von Fristen
-gelten die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren18) sinngemäss. *
+gelten die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren17) sinngemäss. *
 7.2.5. Verjährung
 Art. 187
 
@@ -4092,10 +4268,11 @@ Bezugsverjährung
 
 Steuerforderungen verjähren fünf Jahre, nachdem die Veranlagungen
 rechtskräftig geworden sind.
-18)
+17)
+
+92
 
 GDB 134.14
-87
 
 641.4
 2
@@ -4144,7 +4321,7 @@ Servern mit Standort in der Schweiz erfolgt;
 d.
 der Auftragnehmer schriftlich garantiert, dass der Datenschutz nach
 den kantonalen Vorgaben sichergestellt ist;
-88
+93
 
 641.4
 e.
@@ -4194,14 +4371,13 @@ der Steuerverwaltung bezogen werden.
 4
 
 Die steuerpflichtige Person muss die in Papierform eingereichte Steuererklärung persönlich unterschreiben.
-
-89
-
-641.4
 Art. 191
+
+94
 
 Beilagen zur Steuererklärung
 
+641.4
 1
 
 Der Steuererklärung natürlicher Personen sind insbesondere beizulegen:
@@ -4218,12 +4394,12 @@ sind, eingereicht werden.
 
 Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen: *
 a. * die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode; oder
-b. * bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR 19): Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie
+b. * bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR 18): Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie
 über Privatentnahmen und -einlagen der Steuerperiode.
 3
 
 Die Art und Weise der Führung und der Aufbewahrung der Dokumente
-nach Absatz 2 richtet sich nach Art. 957 - 958f OR 20). *
+nach Absatz 2 richtet sich nach Art. 957 - 958f OR 19). *
 4
 
 Zudem haben Kapitalgesellschaften und Genossenschaften das ihrer
@@ -4244,20 +4420,18 @@ Sie müssen auf Verlangen der Veranlagungsbehörde insbesondere
 mündlich oder schriftlich Auskunft erteilen, Geschäftsbücher, Belege und
 weitere Bescheinigungen sowie Urkunden über den Geschäftsverkehr
 vorlegen.
-
-19)
-20)
-
-90
-
-SR 220
-SR 220
-
-641.4
 3
 
 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit
 und juristische Personen müssen Urkunden und Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren.
+18)
+19)
+
+SR 220
+SR 220
+95
+
+641.4
 7.3.1.3. Pflichten Dritter
 Art. 193
 
@@ -4297,22 +4471,21 @@ Auskunftspflicht Dritter
 
 Gesellschafter, Miteigentümer und Gesamteigentümer müssen auf Verlangen den Steuerbehörden über ihre Rechtsverhältnisse zu den Steuerpflichtigen Auskunft erteilen, insbesondere über deren Anteile, Ansprüche
 und Bezüge.
-
-91
-
-641.4
 Art. 195
+1
 
 Meldepflicht Dritter
-
-1
 
 Den Veranlagungsbehörden müssen für jede Steuerperiode eine Bescheinigung einreichen:
 a.
 juristische Personen über die den Mitgliedern der Verwaltung und
 anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten
 Leistungen ein;
+96
+
+641.4
 b.
+
 Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Versicherten oder Begünstigten erbrachten
 Leistungen;
 c.
@@ -4321,7 +4494,7 @@ insbesondere über ihren Anteil an Einkommen und Vermögen der
 Gesellschaft;
 d. * kollektive Kapitalanlagen mit direktem Grundbesitz über alle Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind;
 e. * Arbeitgeber über alle notwendigen Angaben für die Veranlagung von
-Mitarbeiterbeteilungen, welche ihren Angestellten eingeräumt wurden. Die vom Bundesrat gestützt auf Art. 129 Abs. 1 Bst. d des Bundesgesetzes über die direkte Bundessteuer 21) erlassenen Bestimmungen gelten sinngemäss.
+Mitarbeiterbeteilungen, welche ihren Angestellten eingeräumt wurden. Die vom Bundesrat gestützt auf Art. 129 Abs. 1 Bst. d des Bundesgesetzes über die direkte Bundessteuer 20) erlassenen Bestimmungen gelten sinngemäss.
 2
 
 Den Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
@@ -4342,14 +4515,6 @@ Die Veranlagungsbehörde prüft die Steuererklärung und nimmt die erforderliche
 2
 
 Sie bezeichnet die Art und Weise der Auskunftserteilung und die einzureichenden Unterlagen und setzt zur Erfüllung dieser Pflichten eine angemessene Frist fest.
-
-21)
-
-92
-
-SR 642.11
-
-641.4
 Art. 197
 
 Veranlagung nach Ermessen
@@ -4363,6 +4528,13 @@ nicht erfüllt haben;
 b.
 wenn die Steuerfaktoren mangels zuverlässiger Unterlagen nicht
 einwandfrei ermittelt werden können.
+
+20)
+
+SR 642.11
+97
+
+641.4
 2
 
 Für diese Veranlagung sind insbesondere Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand der Steuerpflichtigen zu berücksichtigen.
@@ -4408,14 +4580,14 @@ Grundstückgewinnsteuer
 1
 
 Die Urkundspersonen und Grundbuchverwalter haben an der Vorbereitung und Durchführung der Veranlagung mitzuwirken.
-
-93
-
-641.4
 2
 
 Die Steuerpflichtigen haben jede steuerbegründende Veräusserung, die
 nicht durch Eintrag in das Grundbuch erfolgt, innert 30 Tagen der kantonalen Steuerverwaltung schriftlich zu melden. *
+
+98
+
+641.4
 Art. 203 *
 
 Handänderungssteuer
@@ -4452,10 +4624,6 @@ Veranlagungsverfügung im einzelnen anzugeben und zu begründen.
 
 Die Veranlagung ist rechtskräftig, wenn gegen sie innert gesetzlicher
 Frist nicht Einsprache erhoben wird.
-
-94
-
-641.4
 7.3.3. Einsprache
 Art. 206
 
@@ -4468,6 +4636,9 @@ Gegen Veranlagungsverfügungen können die Steuerpflichtigen innert
 2
 
 Veranlagungen nach pflichtgemässem Ermessen können die Steuerpflichtigen nur wegen offensichtlicher Unrichtigkeit anfechten.
+99
+
+641.4
 3
 
 Einsprachen haben einen Antrag mit Begründung und allfällige Beweismittel wie Beweisurkunden zu enthalten.
@@ -4513,9 +4684,6 @@ Vorbehalten
 
 bleibt
 
-95
-
-641.4
 7.4. Verfahren bei der Erhebung der Quellensteuer
 7.4.1. Pflichten der Schuldner steuerbarer Leistungen
 Art. 209
@@ -4533,7 +4701,11 @@ und bei andern Leistungen, wie Naturalleistungen und Trinkgeldern,
 die geschuldete Steuer von den Steuerpflichtigen einzufordern;
 c.
 den Steuerabzug auch dann vorzunehmen, wenn die Steuerpflichtigen in einem andern Kanton der Besteuerung unterliegen;
+100
+
+641.4
 d.
+
 mit der kantonalen Steuerverwaltung über die der Quellenbesteuerung unterworfenen Personen periodisch abzurechnen und die Quellensteuern fristgerecht abzuliefern;
 e.
 den Steuerpflichtigen eine Aufstellung oder eine Bestätigung über
@@ -4557,9 +4729,6 @@ Sportlern oder Referenten in der Schweiz beauftragten Veranstalter haften solida
 4
 
 Die Schuldner von steuerbaren Leistungen erhalten eine Bezugsprovision.
-96
-
-641.4
 5
 
 Der Kantonsrat regelt die Höhe der Bezugsprovision und die Abrechnungsfristen durch Verordnung.
@@ -4573,6 +4742,10 @@ Im allgemeinen
 Die Steuerpflichtigen haben der kantonalen Steuerverwaltung sowie den
 Schuldnern der steuerbaren Leistung über die für die Erhebung der Quel lensteuern massgebenden Verhältnisse mündlich oder schriftlich Auskunft
 zu erteilen.
+
+101
+
+641.4
 Art. 211
 
 Direktbezug
@@ -4607,13 +4780,13 @@ Steuern werden an die nach diesem Gesetz geschuldete Steuer angerechnet.
 3
 
 Den Steuerpflichtigen werden zuviel bezogene Steuern zinslos zurückerstattet; zuwenig bezogene Steuern werden von diesen zinslos nachgefordert.
-
-97
-
-641.4
 4
 
 Nachbezug und Rückerstattung erfolgen durch die kantonale Steuerverwaltung direkt bei den Steuerpflichtigen.
+
+102
+
+641.4
 7.4.4. Verteilung der Steuer
 Art. 214
 1
@@ -4646,7 +4819,7 @@ Die Schuldner von steuerbaren Leistungen bleiben bis zu einem anderslautenden re
 Verfügungen über Quellensteuern stehen Veranlagungsverfügungen
 gleich.
 
-98
+103
 
 641.4
 7.4.6. Nachforderung und Rückerstattung
@@ -4685,7 +4858,7 @@ Gegen Einspracheentscheide über die Quellensteuer können die Steuerpflichtigen
 
 Mit dem Rekurs können alle Mängel des angefochtenen Entscheides sowie des vorangegangenen Verfahrens gerügt werden.
 
-99
+104
 
 641.4
 4
@@ -4729,14 +4902,13 @@ Ausnahmsweise kann die kantonale Steuerrekurskommission die Sache
 zur Neubeurteilung an die Vorinstanz zurückweisen, namentlich wenn zu
 Unrecht noch kein materieller Entscheid getroffen wurde, dieser an einem
 schwerwiegenden Verfahrensmangel leidet oder der Sachverhalt ungenügend festgestellt wurde.
-
-100
-
-641.4
 Art. 221 *
 
 Mitteilung
 
+105
+
+641.4
 1
 
 Der Entscheid wird den Parteien schriftlich mitgeteilt. Er enthält die Besetzung der kantonalen Steuerrekurskommission, eine Begründung, das
@@ -4764,7 +4936,7 @@ Parteientschädigung
 
 1
 
-Für die Zusprechung einer Parteientschädigung ist die Verwaltungsverfahrensverordnung22) anwendbar.
+Für die Zusprechung einer Parteientschädigung ist die Verwaltungsverfahrensverordnung21) anwendbar.
 Art. 224
 
 Beschwerde beim Verwaltungsgericht
@@ -4784,19 +4956,20 @@ Leistungen oder die kantonale Steuerverwaltung innert 30 Tagen nach Eröffnung B
 Im übrigen richtet sich das Beschwerdeverfahren vor Verwaltungsgericht
 nach dem Gesetz über die Gerichtsorganisation und die Verordnung über
 das Verwaltungsgerichtsverfahren.
+Art. 224a * Beschwerde an das Bundesgericht
 
-22)
+21)
+
+106
 
 GDB 133.21
-101
 
 641.4
-Art. 224a * Beschwerde an das Bundesgericht
 1
 
 Gegen den Entscheid des Verwaltungsgerichts können die betroffenen
-Personen, die kantonale Steuerverwaltung oder die Eidgenössische Steuerverwaltung beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes23) und des Bundesgesetzes über die Harmonisierung der direkten
-Steuern der Kantone und Gemeinden24) Beschwerde erheben. *
+Personen, die kantonale Steuerverwaltung oder die Eidgenössische Steuerverwaltung beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes22) und des Bundesgesetzes über die Harmonisierung der direkten
+Steuern der Kantone und Gemeinden23) Beschwerde erheben. *
 7.6. Änderung rechtskräftiger Entscheide
 7.6.1. Revision
 Art. 225
@@ -4824,23 +4997,14 @@ Kanton Obwalden sein Besteuerungsrecht einschränken muss.
 Die Revision ist ausgeschlossen, wenn die Antragstellenden als Revisionsgrund vorbringen, was sie bei der ihnen zumutbaren Sorgfalt schon im
 ordentlichen Verfahren hätten geltend machen können.
 Art. 226
-1
 
 Frist
+
+1
 
 Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des
 Revisionsgrundes, spätestens aber innert zehn Jahren nach Eröffnung
 des Entscheides, eingereicht werden.
-
-23)
-24)
-
-102
-
-SR 173.110
-SR 642.14
-
-641.4
 Art. 227
 
 Revisionsbegehren
@@ -4849,6 +5013,14 @@ Revisionsbegehren
 
 Das Revisionsbegehren ist schriftlich der Behörde einzureichen, welche
 den früheren Entscheid getroffen hat.
+22)
+23)
+
+SR 173.110
+SR 642.14
+107
+
+641.4
 2
 
 Das Revisionsbegehren muss enthalten:
@@ -4873,7 +5045,7 @@ Das Revisionsbegehren ist, sofern es nicht offensichtlich unbegründet
 ist, den Beteiligten zur Vernehmlassung zuzustellen.
 2
 
-Ist ein Revisionsgrund gegeben, so hebt die Behörde ihren früheren Entscheid auf und entscheidet von neuem.
+Ist ein Revisionsgrund gegeben, so hebt die Behörde ihren früheren Ent scheid auf und entscheidet von neuem.
 3
 
 Gegen die Abweisung des Revisionsbegehrens und gegen den Neuentscheid können die gleichen Rechtsmittel wie gegen den früheren Entscheid ergriffen werden.
@@ -4891,7 +5063,7 @@ können innert fünf Jahren nach Eröffnung auf Antrag oder von Amtes wegen von 
 
 Gegen die Berichtigung oder deren Ablehnung sind die gleichen Rechtsmittel wie gegen den früheren Entscheid zulässig.
 
-103
+108
 
 641.4
 7.6.3. Nachsteuern
@@ -4947,7 +5119,7 @@ Die Einleitung des Nachsteuerverfahrens ist den betroffenen Steuerpflichtigen un
 Das Verfahren, das beim Tod Steuerpflichtiger noch nicht eingeleitet
 oder noch nicht abgeschlossen ist, wird gegenüber den Erben eingeleitet
 oder fortgesetzt.
-104
+109
 
 641.4
 5
@@ -4991,12 +5163,13 @@ Die Inventaraufnahme kann unterbleiben, wenn anzunehmen ist, dass
 kein Vermögen vorhanden ist.
 3
 
-Wurde ein Inventar nach Art. 154 ff. des Bundesgesetzes über die direkte Bundessteuer25) erstellt, so gilt dieses auch für die kantonalen Steuern.
+Wurde ein Inventar nach Art. 154 ff. des Bundesgesetzes über die direkte Bundessteuer24) erstellt, so gilt dieses auch für die kantonalen Steuern.
 
-25)
+24)
+
+110
 
 SR 642.11
-105
 
 641.4
 7.7.2. Gegenstand
@@ -5046,7 +5219,7 @@ Erben und gesetzliche Vertreter von Erben, die mit dem Erblasser in
 häuslicher Gemeinschaft gelebt oder Vermögensgegenstände des Erblassers verwahrt oder verwaltet haben, müssen auch Einsicht in ihre Räume
 und Behältnisse gewähren.
 
-106
+111
 
 641.4
 3
@@ -5099,7 +5272,7 @@ ergänzen. *
 
 Die Zivilstandsämter informieren bei einem Todesfall unverzüglich die für
 die Inventaraufnahme zuständige Behörde. *
-107
+112
 
 641.4
 7.8. Verfahren bei Steuerbefreiungen
@@ -5146,7 +5319,7 @@ Finanzverwaltung bezogen. *
 Der Kanton ist den anspruchsberechtigten Gemeinden gegenüber für
 den richtigen Bezug und die rechtzeitige Ablieferung der Steuern verantwortlich und haftet für die Handlungen und Unterlassungen der zuständigen Verwaltungsangestellten.
 
-108
+113
 
 641.4
 8.1.2. Fälligkeitstermine und Verfalltage
@@ -5185,7 +5358,7 @@ Art. 245
 Die Steuern der natürlichen Personen werden im Steuerjahr fällig, die
 Steuern der juristischen Personen im Kalenderjahr, in dem die Steuerperiode (das Geschäftsjahr) endet.
 
-109
+114
 
 641.4
 8.1.4. Durchführung des Steuerbezugs
@@ -5231,14 +5404,15 @@ zu Lasten der Steuerpflichtigen auf dem definitiv veranlagten Steuerbetrag ab de
 
 Für nicht periodische Steuern werden keine Ausgleichszinsen berechnet. *
 Art. 248 *
-1
 
 Zahlung
+
+1
 
 Steuern und Bussen, die mit der Schlussrechnung in Rechnung gestellt
 werden, sind innert 30 Tagen zu entrichten.
 
-110
+115
 
 641.4
 2
@@ -5269,7 +5443,7 @@ ein Arrest gelegt, so kann die Betreibung ohne vorgängige Mahnung eingeleitet w
 
 Die rechtskräftigen definitiven und die provisorischen Veranlagungen
 und Entscheide der mit dem Vollzug dieses Gesetzes betrauten Behörden
-sind vollstreckbaren Gerichtsurteilen im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs 26) gleichgestellt. *
+sind vollstreckbaren Gerichtsurteilen im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs 25) gleichgestellt. *
 8.1.5. Zahlungserleichterungen
 Art. 250
 1
@@ -5283,10 +5457,11 @@ Die Gewährung von Zahlungserleichterungen kann von einer angemessenen Sicherhei
 Gewährte Zahlungserleichterungen sind zu widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn die Bedingungen, an die sie geknüpft
 sind, nicht erfüllt werden.
 
-26)
+25)
+
+116
 
 SR 281.1
-111
 
 641.4
 8.1.6. Steuerbezug bei Quellensteuern
@@ -5334,7 +5509,7 @@ die Steuer, der Zins oder die Busse vorbehaltlos bezahlt wurde;
 d.
 für die ausstehenden Steuerbeträge die Zwangsvollstreckung eingeleitet wurde.
 
-112
+117
 
 641.4
 4
@@ -5394,7 +5569,7 @@ kantonalen Steuerrekurskommission erheben, wenn die erlassenen Steuern den Betra
 Der Rekurs muss einen Antrag und eine Begründung enthalten. Dieser
 ist den Steuerpflichtigen zur Beantwortung und der kantonalen Finanzverwaltung zur Vernehmlassung zuzustellen. Die Bestimmungen über das
 Rekursverfahren für die Veranlagungen gelten sinngemäss.
-113
+118
 
 641.4
 3
@@ -5440,7 +5615,7 @@ Schuldbetreibung und Konkurs gleichgestellt. *
 2
 
 Die Sicherstellung muss in Geld, durch Hinterlegung sicherer marktgängiger Wertschriften, Bankbürgschaft oder Bankgarantie geleistet werden.
-114
+119
 
 641.4
 Art. 258
@@ -5469,11 +5644,11 @@ Arrest
 
 1
 
-Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs 27). Der Arrest wird durch
+Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs 26). Der Arrest wird durch
 das zuständige Betreibungsamt vollzogen.
 2
 
-Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes über Schuldbetreibung und Konkurs28) ist nicht zulässig. *
+Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes über Schuldbetreibung und Konkurs27) ist nicht zulässig. *
 Art. 260
 
 Löschung im Handelsregister
@@ -5487,14 +5662,15 @@ im Handelsregister gelöscht werden.
 Die Zustimmung wird erteilt, wenn alle Steuern bezahlt oder sichergestellt sind.
 Art. 261 *
 
+26)
 27)
-28)
+
+120
+
+SR 281.1
+SR 281.1
 
 …
-
-SR 281.1
-SR 281.1
-115
 
 641.4
 Art. 262 *
@@ -5534,15 +5710,16 @@ Pflichten verletzt, die ihm als Erben oder Dritten im Inventarverfahren obliegen
 Die Busse beträgt bis zu Fr. 1 000.–, in schweren Fällen oder im Wiederholungsfall bis zu Fr. 10 000.–.
 9.1.2. Steuerhinterziehung
 Art. 264
-1
 
 Vollendete Steuerhinterziehung
+
+1
 
 Mit Busse wird bestraft, wer:
 a.
 als steuerpflichtige Person vorsätzlich oder fahrlässig bewirkt, dass
 eine Veranlagung zu Unrecht unterbleibt oder dass eine rechtskräftige Veranlagung unvollständig ist;
-116
+121
 
 641.4
 b.
@@ -5602,7 +5779,7 @@ Zeigt sich eine Person nach Absatz 1 erstmals selbst an und sind die
 Voraussetzungen nach Art. 264 Abs. 3 Bst. a und b dieses Gesetzes erfüllt, so wird von einer Strafverfolgung abgesehen und die Solidarhaftung
 entfällt. *
 
-117
+122
 
 641.4
 Art. 267
@@ -5612,7 +5789,7 @@ im Inventarverfahren
 
 1
 
-Wer Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet ist, verheimlicht oder beiseite schafft in der Absicht, sie der Inven taraufnahme zu entziehen, wer zu einer solchen Handlung anstiftet oder
+Wer Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet ist, verheimlicht oder beiseite schafft in der Absicht, sie der Inventaraufnahme zu entziehen, wer zu einer solchen Handlung anstiftet oder
 dazu Hilfe leistet, wird mit Busse bestraft. *
 2
 
@@ -5643,14 +5820,15 @@ Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren gebüsst.
 sich allein keine Widerhandlung nach Art. 266 dar. *
 9.1.3. Juristische Personen
 Art. 270
-1
 
 Allgemeines *
+
+1
 
 Werden mit Wirkung für eine juristische Person Verfahrenspflichten verletzt, Steuern hinterzogen oder Steuern zu hinterziehen versucht, so wird
 die juristische Person bestraft.
 
-118
+123
 
 641.4
 2
@@ -5682,7 +5860,7 @@ Die straflose Selbstanzeige kann auch eingereicht werden:
 a.
 nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
 b.
-nach einer Umwandlung nach den Art. 53 bis 68 des Fusionsgesetzes (FusG) vom 3. Oktober 200329) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
+nach einer Umwandlung nach den Art. 53 bis 68 des Fusionsgesetzes (FusG) vom 3. Oktober 200328) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
 c.
 nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung
 (Art. 29 Bst. b FusG) durch die weiterbestehende juristische Person
@@ -5693,10 +5871,11 @@ Die straflose Selbstanzeige muss von den Organen oder Vertretern der
 juristischen Person eingereicht werden. Von einer Strafverfolgung gegen
 diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
 
-29)
+28)
+
+124
 
 SR 221.301
-119
 
 641.4
 4
@@ -5739,7 +5918,7 @@ ungerechtfertigter Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahre
 Die Verjährung tritt nicht mehr ein, wenn die kantonale Steuerverwaltung
 vor Ablauf der Verjährungsfrist eine Verfügung gemäss Art. 280 dieses
 Gesetzes erlassen hat. *
-120
+125
 
 641.4
 9.1.6. Strafverfahren
@@ -5788,7 +5967,7 @@ ein amtlicher Verteidiger bestellt, wenn sie nicht über die Mittel zur Bezahlun
 
 Über das Begehren um Bestellung einer amtlichen Verteidigung entscheidet bis zum Eingang eines allfälligen Begehrens um gerichtliche Beurteilung die Vorsteherin oder der Vorsteher des Finanzdepartements;
 nachher ist die kantonale Steuerrekurskommission zuständig.
-121
+126
 
 641.4
 Art. 276
@@ -5825,7 +6004,7 @@ Zeugeneinvernahmen
 
 1
 
-Zeugen werden unter sinngemässer Anwendung der Zivilprozessordnung30) einvernommen. Das Bankgeheimnis bleibt vorbehalten. *
+Zeugen werden unter sinngemässer Anwendung der Zivilprozessordnung29) einvernommen. Das Bankgeheimnis bleibt vorbehalten. *
 2
 
 Verweigern die Zeugen unbefugt die Aussage, werden sie wegen Verletzung von Verfahrenspflichten bestraft. Wenn sie die Weigerung fortsetzen, werden sie dem Strafrichter zur Bestrafung wegen Ungehorsams gemäss Art. 291 dieses Gesetzes überwiesen.
@@ -5834,17 +6013,17 @@ Verweigern die Zeugen unbefugt die Aussage, werden sie wegen Verletzung von Verf
 Die Angeschuldigten sind berechtigt, den Zeugen Ergänzungsfragen zu
 stellen.
 Art. 280
-1
 
 Abschluss der Untersuchung
 
+1
+
 Nach Abschluss der Untersuchung erlässt die kantonale Steuerverwaltung eine Verfügung, die sie der betroffenen Person schriftlich eröffnet. *
 
-30)
-
-122
+29)
 
 SR 272
+127
 
 641.4
 Art. 281
@@ -5896,7 +6075,7 @@ Das Begehren um gerichtliche Beurteilung wird mit den Akten unverzüglich an die
 
 Die Strafverfügung gilt als Anklage.
 
-123
+128
 
 641.4
 Art. 284
@@ -5949,15 +6128,16 @@ persönliche Erscheinen erlassen worden ist, so wird Rückzug ihres Begehrens um
 
 Waren Angeschuldigte unverschuldet verhindert, an der Hauptverhandlung teilzunehmen, so können sie bei der kantonalen Steuerrekurskommission innert fünf Tagen seit Wegfall des Hindernisses erneut das Be gehren um gerichtliche Beurteilung stellen.
 Art. 287
-1
 
 Verweis auf das Rekursverfahren
+
+1
 
 Soweit die vorstehenden Bestimmungen nichts anderes vorschreiben,
 gelten die Bestimmungen über das Rekursverfahren bei Veranlagungen
 sinngemäss.
 
-124
+129
 
 641.4
 Art. 288 *
@@ -5973,7 +6153,7 @@ Art. 288a * Beschwerde an das Bundesgericht
 1
 
 Gegen den Entscheid des Verwaltungsgerichts können die betroffene
-Person, die kantonale Steuerverwaltung oder die Eidgenössische Steuerverwaltung beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes31) Beschwerde erheben.
+Person, die kantonale Steuerverwaltung oder die Eidgenössische Steuerverwaltung beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes30) Beschwerde erheben.
 9.2. Steuervergehen
 Art. 289
 
@@ -6007,10 +6187,11 @@ Werden Quellensteuern im Geschäftsbereich einer juristischen Person,
 eines Personenunternehmens oder einer Körperschaft oder Anstalt des
 öffentlichen Rechts veruntreut, ist Absatz 1 auf die Personen anwendbar,
 die für sie gehandelt haben oder hätten handeln sollen.
-31)
+30)
+
+130
 
 SR 173.110
-125
 
 641.4
 3
@@ -6024,7 +6205,7 @@ Anwendbares Recht
 
 1
 
-Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches32) sind anwendbar, soweit das Steuergesetz nichts anderes vorschreibt.
+Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches31) sind anwendbar, soweit das Steuergesetz nichts anderes vorschreibt.
 2
 
 Das Strafverfahren und der Strafvollzug richten sich nach kantonalem
@@ -6056,15 +6237,14 @@ innert Frist vorher nicht angegebene Steuerwerte zur Versteuerung anmeldet. Die 
 
 Diese Vergünstigung gilt nicht für jene Steuerfaktoren, für die gegen die
 Steuerpflichtigen ein Nachsteuerverfahren eingeleitet wurde.
+10. Schlussbestimmungen
 
-32)
-
-126
+31)
 
 SR 311.0
+131
 
 641.4
-10. Schlussbestimmungen
 10.1. Vollzugsvorschriften
 Art. 294
 1
@@ -6076,7 +6256,7 @@ Art. 295 *
 1
 
 Änderungen oder die Kündigung des Konkordats über den Ausschluss
-von Steuerabkommen vom 10. Dezember 194833) bedürfen der Zustimmung des Kantonsrats.
+von Steuerabkommen vom 10. Dezember 194832) bedürfen der Zustimmung des Kantonsrats.
 10.3. Übergangs- und Schlussbestimmungen zum Steuergesetz vom
 30. Oktober 1994 *
 Art. 296
@@ -6085,7 +6265,7 @@ Aufhebung bisherigen Rechts
 
 1
 
-Das Steuergesetz vom 21. Oktober 197934) wird aufgehoben. Vorbehalten bleiben nachstehende Bestimmungen.
+Das Steuergesetz vom 21. Oktober 197933) wird aufgehoben. Vorbehalten bleiben nachstehende Bestimmungen.
 Art. 297
 
 Steuerjahre bis und mit 1994
@@ -6102,12 +6282,13 @@ Steuerjahre bis und mit 1994 beziehen, erfolgt nach altem Recht, sofern
 nicht das neue Recht eine für die Steuerpflichtigen günstigere Lösung
 bringt. Für das Verfahren gilt jedoch neues Recht.
 
+32)
 33)
-34)
+
+132
 
 GDB 641.51
 OGS 1980, 28, OGS 1986, 33, OGS 1986, 126, OGS 1989, 113
-127
 
 641.4
 Art. 298
@@ -6161,7 +6342,7 @@ Die in den Jahren 1993 und 1994 erzielten ausserordentlichen Einkünfte
 unterliegen einer Jahressteuer gemäss Art. 67 dieses Gesetzes, sie werden bei der Vergleichsrechnung gemäss Art. 298 Abs. 1 dieses Gesetzes
 satzbestimmend berücksichtigt.
 
-128
+133
 
 641.4
 Art. 301
@@ -6207,15 +6388,14 @@ diesem Datum entstandenen gesetzlichen Pfandrechte für Steuerforderungen an Gru
 Art. 262 dieses Gesetzes bedarf der Genehmigung des Bundes.
 
 Art. 303
+1
 
 Rechtsmittelverfahren
-
-1
 
 Einsprachen gegen Veranlagungen, Rekurse und Beschwerden an das
 Verwaltungsgericht, die vor dem 1. Januar 1995 eingereicht wurden, werden von der betreffenden Instanz nach altem Recht erledigt.
 
-129
+134
 
 641.4
 Art. 304
@@ -6267,7 +6447,7 @@ Einkommen die im Durchschnitt der Jahre 1999 und 2000 angefallenen
 ausserordentlichen Aufwendungen zusätzlich abgezogen. Bereits
 rechtskräftige Veranlagungen werden zu Gunsten der steuerpflichtigen
 Person revidiert. Für das Verfahren gilt Art. 228 dieses Gesetzes sinngemäss. Zu viel bezahlte Steuerbeträge werden ohne Vergütungszins zurückerstattet.
-130
+135
 
 641.4
 6
@@ -6312,7 +6492,7 @@ und e dieses Gesetzes wird der Gewinn nicht besteuert, wenn der andere
 Kanton eine entsprechende Aufschubsregelung kennt und Gegenrecht
 hält.
 
-131
+136
 
 641.4
 Art. 309 *
@@ -6356,13 +6536,14 @@ Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine
 unbesteuerte Reserve im Sinne dieses Artikels besteht. Am 31. Dezember
 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 Art. 311 *
-1
 
 Kapitalversicherungen mit Einmalprämie
 
+1
+
 Art. 22 Abs. 1 Bst. a dieses Gesetzes ist auf Kapitalversicherungen mit
 Einmalprämie anwendbar, welche nach dem 31. Dezember 1998 abgeschlossen wurden.
-132
+137
 
 641.4
 Art. 312 *
@@ -6370,7 +6551,7 @@ Art. 312 *
 
 Änderung bisherigen Rechts
 
-...35)
+...34)
 
 10.6. Übergangs- und Schlussbestimmungen zum Nachtrag vom
 14. Oktober 2005 *
@@ -6419,11 +6600,12 @@ Der Kanton leistet zur Minderung der Steuerausfälle der Gemeinden in
 den Jahren 2006 bis 2015 folgende jährliche Beiträge:
 a.
 2006: 6,3 Millionen Franken;
-35)
+34)
+
+138
 
 Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
 kann unter OGS 2000, 59 konsultiert werden
-133
 
 641.4
 b.
@@ -6447,9 +6629,10 @@ j.
 2015: maximal 1,025 Millionen Franken.
 
 Art. 318 *
-1
 
 b. Verteilung für die Jahre 2006 bis 2011
+
+1
 
 Die Auszahlung der Mittel gemäss Art. 317 Bst. a bis f dieses Gesetzes
 erfolgt nach folgendem Verteilschlüssel:
@@ -6512,7 +6695,7 @@ Fr. 423 276
 6.
 Fr. 349 260
 
-134
+139
 
 641.4
 b2. Römisch-katholische Kirchgemeinde Kerns
@@ -6582,6 +6765,7 @@ d2. Römisch-katholische Kirchgemeinde Alpnach
 2010:
 6.
 2011:
+140
 
 Fr. 95 145
 Fr. 78 760
@@ -6613,7 +6797,6 @@ Fr. 95 393
 Fr. 85 955
 Fr. 67 759
 Fr. 41 013
-135
 
 641.4
 e.
@@ -6685,7 +6868,6 @@ Einwohnergemeinde Engelberg
 2010:
 6.
 2011:
-136
 
 Fr. 648 035
 Fr. 540 617
@@ -6717,6 +6899,7 @@ Fr. 627 964
 Fr. 574 551
 Fr. 465 803
 Fr. 392 587
+141
 
 641.4
 h.
@@ -6772,15 +6955,14 @@ Antrag für allfällige Massnahmen. *
 10.7. Übergangs- und Schlussbestimmungen zum Nachtrag vom 28.
 Oktober 2010 *
 Art. 321 *
+1
 
 Anwendung des neuen Rechts
-
-1
 
 Das geänderte Recht findet erstmals Anwendung auf die am 1. Januar
 2011 beginnende Steuerperiode. Veranlagungen bis und mit Steuerjahr
 2010 werden nach altem Recht vorgenommen.
-137
+142
 
 641.4
 10.8. Übergangs- und Schlussbestimmungen zum Nachtrag vom 27.
@@ -6822,14 +7004,52 @@ c.
 10.10 Übergangs- und Schlussbestimmungen zum Nachtrag vom 5.
 Dezember 2018 *
 Art. 324 *
-1
 
 Anwendung des neuen Rechts
+
+1
 
 Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten der Änderung vom 5. Dezember 2018 begangen worden sind, ist das
 neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
 
-138
+143
+
+641.4
+10.11 Übergangs- und Schlussbestimmungen zum Nachtrag vom 28.
+Juni 2019 *
+Art. 325 *
+
+Übergangsbestimmungen
+
+1
+
+Gesellschaften, welche nach dem 31. Dezember 2016, aber vor dem
+1. Januar 2020 den Status als Holding- oder Verwaltungsgesellschaft gemäss Artikel 89 und 90 des bisherigen Rechts verloren oder aufgegeben
+und dabei bestehende stille Reserven einschliesslich des selbst geschaffenen Mehrwerts aufgedeckt haben, können auf Antrag die am 1. Januar
+2020 noch bestehenden aufgedeckten stillen Reserven einschliesslich
+des selbst geschaffenen Mehrwerts bis spätestens am 31. Dezember
+2024 abschreiben. Artikel 79b dieses Gesetzes bleibt vorbehalten. Soweit
+die aufgedeckten stillen Reserven am 31. Dezember 2024 noch bestehen, sind sie auf diesen Zeitpunkt steuerneutral aufzulösen.
+2
+
+Gesellschaften, welche gemäss Artikel 89 und 90 des bisherigen Rechts
+besteuert wurden und die keinen Antrag gemäss Absatz 1 gestellt haben,
+können beantragen, dass die im Zeitpunkt des Statuswechsels bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts,
+soweit sie bisher nicht steuerbar gewesen wären, mit einer Verfügung
+festgestellt und im Falle ihrer Realisation bis am 31. Dezember 2024 gesondert besteuert werden. Die feste Sondersteuer beträgt 1 Prozent für
+das Steuerjahr 2020, 1,2 Prozent für das Steuerjahr 2021, 1,4 Prozent für
+das Steuerjahr 2022, 1,6 Prozent für das Steuerjahr 2023 und 1,8 Prozent
+für das Steuerjahr 2024. Der Antrag muss mit der Steuererklärung für die
+erste Periode nach Wegfall des Steuerstatus schriftlich eingereicht werden und hat die nötigen Angaben für die Bewertung der stillen Reserven
+einschliesslich des selbst geschaffenen Mehrwerts zu enthalten.
+Art. 326 *
+1
+
+Befristete Erhöhung des Steuerfusses der Kantonssteuer
+
+Für die Steuerjahre 2020 bis 2024 wird der Steuerfuss der Kantonssteuer um 0,1 Einheiten erhöht.
+
+144
 
 641.4
 Informationen zum Erlass
@@ -6871,7 +7091,7 @@ Januar 2009 (OGS 2008, 109),
 2010, 64, OGS 2010, 79),
 - Nachtrag vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 86,
 OGS 2011, 59),
-139
+145
 
 641.4
 - den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des
@@ -6903,8 +7123,10 @@ September und 27. Oktober 2017 (22.17.06), in Kraft seit 1. Januar 2018
 - Nachtrag vom 5. Dezember 2018 (OGS 2018, 42), Botschaft und Vorlage des Regierungsrats vom 12. Juni 2018, Kantonsratssitzungen vom 6.
 September und 5. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019
 (OGS 2019, 2)
-
-140
+- Nachtrag vom 28. Juni 2019 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 22. September 2019, OGS 2019, 43), Botschaft und Vorlage des Regierungsrat vom 9. April 2019, Kantonsratsprotokolle vom 23. Mai und 28. Juni 2019 (22.19.01), Abstimmungsergebnis
+der Volksabstimmung vom 22. September 2019 (OGS 2019, 44 und 47),
+in Kraft seit 1. Januar 2020 (OGS 2019, 43 und 47)
+146
 
 641.4
 
@@ -7113,7 +7335,7 @@ OGS 1999, 87
 OGS 1999, 87
 OGS 1999, 87
 OGS 1999, 87
-141
+147
 
 641.4
 
@@ -7337,7 +7559,7 @@ OGS 1999, 87
 OGS 1999, 87
 OGS 1999, 87
 
-142
+148
 
 641.4
 
@@ -7557,7 +7779,7 @@ geändert
 
 OGS 2000, 59
 
-143
+149
 
 641.4
 
@@ -7786,7 +8008,7 @@ OGS 2000, 59
 OGS 2000, 59
 OGS 2000, 59
 
-144
+150
 
 641.4
 
@@ -8006,7 +8228,7 @@ OGS 2000, 59
 OGS 2000, 59
 OGS 2000, 59
 
-145
+151
 
 641.4
 
@@ -8235,7 +8457,7 @@ OGS 2000, 59
 OGS 2000, 59
 OGS 2000, 59
 
-146
+152
 
 641.4
 
@@ -8460,7 +8682,7 @@ eingefügt
 OGS 2005, 92
 OGS 2005, 92
 
-147
+153
 
 641.4
 
@@ -8685,7 +8907,7 @@ geändert
 
 OGS 2005, 92
 
-148
+154
 
 641.4
 
@@ -8908,7 +9130,7 @@ OGS 2005, 92
 OGS 2005, 92
 OGS 2005, 92
 OGS 2005, 92
-149
+155
 
 641.4
 
@@ -9132,7 +9354,7 @@ aufgehoben
 
 OGS 2008, 104
 
-150
+156
 
 641.4
 
@@ -9355,7 +9577,7 @@ OGS 2008, 104
 OGS 2008, 104
 OGS 2008, 104
 OGS 2008, 104
-151
+157
 
 641.4
 
@@ -9575,7 +9797,7 @@ geändert
 
 OGS 2010, 64
 
-152
+158
 
 641.4
 
@@ -9803,7 +10025,7 @@ OGS 2010, 64
 OGS 2010, 64
 OGS 2010, 64
 OGS 2010, 64
-153
+159
 
 641.4
 
@@ -10027,7 +10249,7 @@ OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
 
-154
+160
 
 641.4
 
@@ -10247,7 +10469,7 @@ eingefügt
 
 OGS 2015, 30
 
-155
+161
 
 641.4
 
@@ -10472,7 +10694,7 @@ OGS 2015, 30
 OGS 2015, 30
 OGS 2015, 30
 
-156
+162
 
 641.4
 
@@ -10700,7 +10922,7 @@ OGS 2016, 68
 OGS 2016, 68
 OGS 2016, 68
 OGS 2016, 68
-157
+163
 
 641.4
 
@@ -10920,7 +11142,7 @@ geändert
 
 OGS 2018, 42
 
-158
+164
 
 641.4
 
@@ -11145,7 +11367,7 @@ eingefügt
 
 OGS 2018, 42
 
-159
+165
 
 641.4
 
@@ -11231,6 +11453,12 @@ OGS 2018, 42
 05.12.2018
 05.12.2018
 05.12.2018
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
 
 01.01.2019
 01.01.2019
@@ -11240,6 +11468,74 @@ OGS 2018, 42
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+
+28.06.2019
+28.06.2019
+
+01.01.2020
+01.01.2020
+
+eingefügt
+aufgehoben
+
+OGS 2019, 43
+OGS 2019, 43
+
+28.06.2019
+28.06.2019
+28.06.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+eingefügt
+
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
 
 Art. 152a Abs.
 2, Tabelle, "21"
@@ -11267,26 +11563,301 @@ Art. 292 Abs. 1
 Art. 292 Abs. 2
 Titel 10.10
 Art. 324
+Art. 2 Abs. 3
+Art. 2 Abs. 4a
+Art. 20c
+Art. 21a
+Art. 22 Abs. 4
+Art. 22a Abs. 1,
+b.
+Art. 22b
+Art. 25 Abs. 1,
+e.
+Art. 26 Abs. 1, i.
+Art. 26 Abs. 1, j.
+Art. 26 Abs. 1,
+k.
+Art. 26 Abs. 1, l.
+
+eingefügt
+
+OGS 2019, 43
+
+166
+
+641.4
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+28.06.2019
+
+01.01.2020
 
 geändert
+
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+28.06.2019
+28.06.2019
+28.06.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+
+geändert
+eingefügt
+geändert
+
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+aufgehoben
+
+OGS 2019, 43
+
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 geändert
+geändert
+
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+eingefügt
+
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+Art. 28 Abs. 1,
+a.
+Art. 28 Abs. 1,
+c.
+Art. 28 Abs. 3
+Art. 34 Abs. 2a
+Art. 35 Abs. 1,
+n.
+Art. 78a
+Art. 78b
+Art. 79a
+Art. 79b
+Art. 81 Abs. 2
+Art. 81 Abs. 4
+Art. 81 Abs. 4,
+a.
+Art. 81 Abs. 4,
+b.
+Art. 84a
+Art. 84b
+Art. 89
+Titel 3.2.2.3.
+Art. 90
+Art. 92a Abs. 1
+Art. 94 Abs. 1
+Art. 98 Abs. 1
+Art. 99
+Art. 100 Abs. 2
+Art. 101a Abs.
+1
+Art. 110 Abs. 1,
+a.
+Art. 110 Abs. 1,
+b.
+Art. 110 Abs. 1,
+c.
+Art. 110 Abs. 1,
+d.
+Art. 110 Abs. 1,
+d., 1.
+Art. 110 Abs. 1,
+d., 2.
+
+eingefügt
+
+OGS 2019, 43
+
+167
+
+641.4
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+28.06.2019
+
+01.01.2020
+
+eingefügt
+
+OGS 2019, 43
+
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Art. 110 Abs. 1,
+e.
+Art. 155 Abs. 1
+Titel 10.11
+Art. 325
+Art. 326
+
 geändert
 eingefügt
 eingefügt
+eingefügt
 
-OGS 2018, 42
-OGS 2018, 42
-OGS 2018, 42
-OGS 2018, 42
-OGS 2018, 42
-OGS 2018, 42
-OGS 2018, 42
-OGS 2018, 42
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
 
-160
+168
 
 641.4
 
@@ -11309,7 +11880,9 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 3
 Art. 2 Abs. 3
+Art. 2 Abs. 3
 Art. 2 Abs. 4
+Art. 2 Abs. 4a
 Art. 2 Abs. 5
 Art. 3 Abs. 4
 Art. 3 Abs. 4, b.
@@ -11336,8 +11909,6 @@ Art. 15 Abs. 3,
 d.
 Art. 16
 Art. 16 Abs. 1
-Art. 16 Abs. 1,
-a.
 
 30.10.1994
 21.09.2000
@@ -11347,7 +11918,9 @@ a.
 14.10.2005
 20.09.2001
 05.12.2018
+28.06.2019
 01.07.2011
+28.06.2019
 01.07.2011
 21.09.2000
 28.10.2010
@@ -11378,7 +11951,9 @@ a.
 01.01.2006
 01.01.2002
 01.01.2019
+01.01.2020
 01.01.2012
+01.01.2020
 01.01.2012
 01.01.2001
 01.01.2011
@@ -11410,6 +11985,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -11440,7 +12017,9 @@ OGS 2000, 59
 OGS 2005, 92
 OGS 2001, 83
 OGS 2018, 42
+OGS 2019, 43
 OGS 2011, 86
+OGS 2019, 43
 OGS 2011, 86
 OGS 2000, 59
 OGS 2010, 64
@@ -11473,21 +12052,17 @@ OGS 2000, 59
 
 27.05.2015
 27.05.2015
-27.05.2015
 
-01.01.2016
 01.01.2016
 01.01.2016
 
 Titel geändert
 geändert
-eingefügt
 
 OGS 2015, 30
 OGS 2015, 30
-OGS 2015, 30
 
-161
+169
 
 641.4
 
@@ -11501,6 +12076,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 16 Abs. 1,
+a.
 Art. 16 Abs. 1,
 b.
 Art. 16 Abs. 1,
@@ -11524,7 +12101,9 @@ Art. 20 Abs. 3
 Art. 20 Abs. 5
 Art. 20a
 Art. 20b
+Art. 20c
 Art. 21
+Art. 21a
 Art. 22
 Art. 22 Abs. 1,
 a.
@@ -11539,10 +12118,14 @@ e.
 Art. 22 Abs. 2
 Art. 22 Abs. 2
 Art. 22 Abs. 3
-Art. 22 Abs. 4
-Art. 22a
-Art. 23 Abs. 1,
-b.
+
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 30
 
 27.05.2015
 
@@ -11579,7 +12162,9 @@ OGS 2015, 30
 28.10.2010
 04.12.2008
 28.10.2010
+28.06.2019
 14.10.2005
+28.06.2019
 04.12.2008
 21.09.2000
 
@@ -11602,7 +12187,9 @@ OGS 2015, 30
 01.01.2011
 01.01.2009
 01.01.2011
+01.01.2020
 01.01.2006
+01.01.2020
 01.01.2009
 01.01.2001
 
@@ -11625,7 +12212,9 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
 totalrevidiert
+eingefügt
 Titel geändert
 geändert
 
@@ -11648,7 +12237,9 @@ OGS 2008, 104
 OGS 2010, 64
 OGS 2008, 104
 OGS 2010, 64
+OGS 2019, 43
 OGS 2005, 92
+OGS 2019, 43
 OGS 2008, 104
 OGS 2000, 59
 
@@ -11687,32 +12278,20 @@ OGS 2008, 104
 14.10.2005
 04.12.2008
 04.12.2008
-28.10.2010
-04.12.2008
-16.04.2014
 
 01.01.2006
 01.01.2009
 01.01.2009
-01.01.2011
-01.01.2009
-01.01.2017
 
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
 geändert
 
 OGS 2005, 92
 OGS 2008, 104
 OGS 2008, 104
-OGS 2010, 64
-OGS 2008, 104
-OGS 2014, 50
 
-162
+170
 
 641.4
 
@@ -11726,10 +12305,20 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 22 Abs. 4
+Art. 22 Abs. 4
+Art. 22a
+Art. 22a Abs. 1,
+b.
+Art. 22b
+Art. 23 Abs. 1,
+b.
 Art. 23 Abs. 2
 Art. 23 Abs. 2
 Art. 23 Abs. 3
 Art. 24
+Art. 25 Abs. 1,
+e.
 Art. 25 Abs. 1,
 e.
 Art. 25 Abs. 1,
@@ -11746,28 +12335,49 @@ Art. 26 Abs. 1,
 h.
 Art. 26 Abs. 1, i.
 Art. 26 Abs. 1, i.
+Art. 26 Abs. 1, i.
 Art. 26 Abs. 1, j.
+Art. 26 Abs. 1, j.
+Art. 26 Abs. 1,
+k.
+Art. 26 Abs. 1, l.
 Art. 27
 Art. 28 Abs. 1,
-d.
+a.
 Art. 28 Abs. 1,
-e.
-Art. 28 Abs. 1,
-f.
-Art. 28 Abs. 1,
-g.
-Art. 28 Abs. 2
-Art. 29 Abs. 2,
-d.
-Art. 29 Abs. 2,
-d.
-Art. 29 Abs. 2,
-e.
-Art. 29 Abs. 3
-Art. 31 Abs. 1,
 c.
-Art. 31 Abs. 1,
-c.
+
+28.10.2010
+28.06.2019
+04.12.2008
+28.06.2019
+
+01.01.2011
+01.01.2020
+01.01.2009
+01.01.2020
+
+eingefügt
+aufgehoben
+eingefügt
+geändert
+
+OGS 2010, 64
+OGS 2019, 43
+OGS 2008, 104
+OGS 2019, 43
+
+28.06.2019
+16.04.2014
+
+01.01.2020
+01.01.2017
+
+eingefügt
+geändert
+
+OGS 2019, 43
+OGS 2014, 50
 
 21.09.2000
 14.10.2005
@@ -11801,68 +12411,168 @@ geändert
 
 OGS 2015, 30
 
-21.09.2000
+28.06.2019
 
-01.01.2001
+01.01.2020
 
-geändert
-
-OGS 2000, 59
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 30
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-21.09.2000
-27.05.2015
-27.05.2015
-01.07.2011
-27.05.2015
-
-01.01.2001
-01.01.2016
-01.01.2016
-01.01.2012
-01.01.2016
-
-geändert
-geändert
-eingefügt
-totalrevidiert
 aufgehoben
 
+OGS 2019, 43
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 30
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+21.09.2000
+27.05.2015
+28.06.2019
+27.05.2015
+28.06.2019
+28.06.2019
+
+01.01.2001
+01.01.2016
+01.01.2020
+01.01.2016
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
 OGS 2000, 59
 OGS 2015, 30
+OGS 2019, 43
 OGS 2015, 30
+OGS 2019, 43
+OGS 2019, 43
+
+28.06.2019
+01.07.2011
+28.06.2019
+
+01.01.2020
+01.01.2012
+01.01.2020
+
+eingefügt
+totalrevidiert
+geändert
+
+OGS 2019, 43
 OGS 2011, 86
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+171
+
+641.4
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 28 Abs. 1,
+d.
+Art. 28 Abs. 1,
+e.
+Art. 28 Abs. 1,
+f.
+Art. 28 Abs. 1,
+g.
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 29 Abs. 2,
+d.
+Art. 29 Abs. 2,
+d.
+Art. 29 Abs. 2,
+e.
+Art. 29 Abs. 3
+Art. 31 Abs. 1,
+c.
+Art. 31 Abs. 1,
+c.
+Art. 31 Abs. 1,
+d.
+Art. 32 Abs. 1
+Art. 32 Abs. 1
+Art. 32 Abs. 3
+Art. 32 Abs. 3
+Art. 33 Abs. 1
+Art. 33 Abs. 4
+Art. 34 Abs. 2
+Art. 34 Abs. 2a
+Art. 35 Abs. 1,
+a.
+Art. 35 Abs. 1,
+a.
+Art. 35 Abs. 1,
+b.
+Art. 35 Abs. 1,
+c.
+Art. 35 Abs. 1,
+d.
+
+27.05.2015
+
+01.01.2016
+
+aufgehoben
+
 OGS 2015, 30
 
 28.10.2010
@@ -11890,15 +12600,19 @@ geändert
 OGS 2015, 30
 
 14.10.2005
+28.06.2019
 21.09.2000
 
 01.01.2006
+01.01.2020
 01.01.2001
 
 aufgehoben
+geändert
 eingefügt
 
 OGS 2005, 92
+OGS 2019, 43
 OGS 2000, 59
 
 27.05.2015
@@ -11937,7 +12651,87 @@ geändert
 
 OGS 2015, 30
 
-163
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 30
+
+21.09.2000
+28.10.2010
+21.09.2000
+28.10.2010
+25.06.1999
+21.09.2000
+28.10.2010
+28.06.2019
+21.09.2000
+
+01.01.2001
+01.01.2011
+01.01.2001
+01.01.2011
+01.01.2001
+01.01.2001
+01.01.2011
+01.01.2020
+01.01.2001
+
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+
+OGS 2000, 59
+OGS 2010, 64
+OGS 2000, 59
+OGS 2010, 64
+OGS 1999, 87
+OGS 2000, 59
+OGS 2010, 64
+OGS 2019, 43
+OGS 2000, 59
+
+04.12.2008
+
+01.01.2009
+
+geändert
+
+OGS 2008, 104
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+04.12.2008
+
+01.01.2009
+
+geändert
+
+OGS 2008, 104
+
+172
 
 641.4
 
@@ -11951,25 +12745,6 @@ Inkrafttreten
 
 Fundstelle
 
-Art. 31 Abs. 1,
-d.
-Art. 32 Abs. 1
-Art. 32 Abs. 1
-Art. 32 Abs. 3
-Art. 32 Abs. 3
-Art. 33 Abs. 1
-Art. 33 Abs. 4
-Art. 34 Abs. 2
-Art. 35 Abs. 1,
-a.
-Art. 35 Abs. 1,
-a.
-Art. 35 Abs. 1,
-b.
-Art. 35 Abs. 1,
-c.
-Art. 35 Abs. 1,
-d.
 Art. 35 Abs. 1,
 d.
 Art. 35 Abs. 1,
@@ -11993,82 +12768,25 @@ h.
 Art. 35 Abs. 1, i.
 Art. 35 Abs. 1,
 k.
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 30
-
-21.09.2000
-28.10.2010
-21.09.2000
-28.10.2010
-25.06.1999
-21.09.2000
-28.10.2010
-21.09.2000
-
-01.01.2001
-01.01.2011
-01.01.2001
-01.01.2011
-01.01.2001
-01.01.2001
-01.01.2011
-01.01.2001
-
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-
-OGS 2000, 59
-OGS 2010, 64
-OGS 2000, 59
-OGS 2010, 64
-OGS 1999, 87
-OGS 2000, 59
-OGS 2010, 64
-OGS 2000, 59
-
-04.12.2008
-
-01.01.2009
-
-geändert
-
-OGS 2008, 104
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-04.12.2008
-
-01.01.2009
-
-geändert
-
-OGS 2008, 104
+Art. 35 Abs. 1,
+k.
+Art. 35 Abs. 1, l.
+Art. 35 Abs. 1,
+m.
+Art. 35 Abs. 1,
+m., 3.
+Art. 35 Abs. 1,
+n.
+Art. 35 Abs. 1,
+n.
+Art. 35 Abs. 1,
+o.
+Art. 35 Abs. 2
+Art. 35 Abs. 2
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 35 Abs. 4
 
 28.10.2010
 
@@ -12162,7 +12880,86 @@ eingefügt
 OGS 2005, 92
 OGS 2005, 92
 
-164
+01.07.2011
+
+01.01.2012
+
+aufgehoben
+
+OGS 2011, 86
+
+28.10.2010
+28.10.2010
+
+01.01.2011
+01.01.2011
+
+eingefügt
+eingefügt
+
+OGS 2010, 64
+OGS 2010, 64
+
+27.05.2015
+
+01.01.2016
+
+geändert
+
+OGS 2015, 30
+
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 30
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 30
+
+04.02.2003
+14.10.2005
+04.12.2008
+04.12.2008
+21.09.2000
+14.10.2005
+
+01.01.2003
+01.01.2006
+01.01.2009
+01.01.2009
+01.01.2001
+01.01.2006
+
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+
+OGS 2003, 6
+OGS 2005, 92
+OGS 2008, 104
+OGS 2008, 104
+OGS 2000, 59
+OGS 2005, 92
+173
 
 641.4
 
@@ -12176,23 +12973,6 @@ Inkrafttreten
 
 Fundstelle
 
-Art. 35 Abs. 1,
-k.
-Art. 35 Abs. 1, l.
-Art. 35 Abs. 1,
-m.
-Art. 35 Abs. 1,
-m., 3.
-Art. 35 Abs. 1,
-n.
-Art. 35 Abs. 1,
-o.
-Art. 35 Abs. 2
-Art. 35 Abs. 2
-Art. 35 Abs. 2
-Art. 35 Abs. 3
-Art. 35 Abs. 4
-Art. 35 Abs. 4
 Art. 35a
 Art. 36 Abs. 1,
 b.
@@ -12218,84 +12998,33 @@ Art. 37 Abs. 1,
 e.
 Art. 37 Abs. 1,
 f., 1.
+Art. 37 Abs. 2
+Art. 37 Abs. 3
+Art. 38
+Art. 38 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 3
+Art. 38 Abs. 3
+Art. 39
+Art. 39a
+Art. 39b
+Art. 40 Abs. 1
+Art. 40 Abs. 1a
+Art. 41
+Art. 42
+Art. 43 Abs. 3
 
 01.07.2011
-
-01.01.2012
-
-aufgehoben
-
-OGS 2011, 86
-
-28.10.2010
-28.10.2010
-
-01.01.2011
-01.01.2011
-
-eingefügt
-eingefügt
-
-OGS 2010, 64
-OGS 2010, 64
-
 27.05.2015
 
-01.01.2016
-
-geändert
-
-OGS 2015, 30
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 30
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 30
-
-04.02.2003
-14.10.2005
-04.12.2008
-04.12.2008
-21.09.2000
-14.10.2005
-01.07.2011
-27.05.2015
-
-01.01.2003
-01.01.2006
-01.01.2009
-01.01.2009
-01.01.2001
-01.01.2006
 01.01.2012
 01.01.2016
 
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
 eingefügt
 geändert
 
-OGS 2003, 6
-OGS 2005, 92
-OGS 2008, 104
-OGS 2008, 104
-OGS 2000, 59
-OGS 2005, 92
 OGS 2011, 86
 OGS 2015, 30
 
@@ -12387,7 +13116,79 @@ geändert
 
 OGS 2018, 42
 
-165
+25.06.1999
+25.06.1999
+21.09.2000
+04.02.2003
+14.10.2005
+05.07.2007
+08.11.2007
+14.10.2005
+04.12.2008
+28.10.2010
+04.12.2008
+28.10.2010
+25.06.1999
+05.12.2018
+21.09.2000
+14.10.2005
+04.12.2008
+
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2003
+01.01.2006
+16.08.2007
+01.01.2008
+01.01.2006
+01.01.2009
+01.01.2011
+01.01.2009
+01.01.2011
+01.01.2001
+01.01.2019
+01.01.2001
+01.01.2006
+01.01.2009
+
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+
+OGS 1999, 87
+OGS 1999, 87
+OGS 2000, 59
+OGS 2003, 6
+OGS 2005, 92
+OGS 2007, 42
+OGS 2007, 94
+OGS 2005, 92
+OGS 2008, 104
+OGS 2010, 64
+OGS 2008, 104
+OGS 2010, 64
+OGS 1999, 87
+OGS 2018, 42
+OGS 2000, 59
+OGS 2005, 92
+OGS 2008, 104
+
+174
 
 641.4
 
@@ -12401,23 +13202,6 @@ Inkrafttreten
 
 Fundstelle
 
-Art. 37 Abs. 2
-Art. 37 Abs. 3
-Art. 38
-Art. 38 Abs. 1
-Art. 38 Abs. 1
-Art. 38 Abs. 1
-Art. 38 Abs. 1
-Art. 38 Abs. 3
-Art. 38 Abs. 3
-Art. 39
-Art. 39a
-Art. 39b
-Art. 40 Abs. 1
-Art. 40 Abs. 1a
-Art. 41
-Art. 42
-Art. 43 Abs. 3
 Art. 45 Abs. 1
 Art. 45 Abs. 2
 Art. 45 Abs. 3
@@ -12442,24 +13226,24 @@ b.
 Art. 54 Abs. 3
 Art. 55
 Art. 55 Abs. 1
+Titel 2.3.5.
+Art. 56 Abs. 1
+Titel 2.4.
+Art. 57
+Art. 58
+Art. 59 Abs. 1
+Art. 59 Abs. 2
+Art. 59 Abs. 3
+Art. 59 Abs. 3
+Art. 60 Abs. 1
+Art. 60 Abs. 2
+Art. 60 Abs. 3
+Art. 60 Abs. 4
+Titel 2.6.2.1.
+Art. 61
+Art. 62
+Art. 63
 
-25.06.1999
-25.06.1999
-21.09.2000
-04.02.2003
-14.10.2005
-05.07.2007
-08.11.2007
-14.10.2005
-04.12.2008
-28.10.2010
-04.12.2008
-28.10.2010
-25.06.1999
-05.12.2018
-21.09.2000
-14.10.2005
-04.12.2008
 16.04.2014
 16.04.2014
 16.04.2014
@@ -12479,23 +13263,6 @@ Art. 55 Abs. 1
 21.09.2000
 21.09.2000
 
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2003
-01.01.2006
-16.08.2007
-01.01.2008
-01.01.2006
-01.01.2009
-01.01.2011
-01.01.2009
-01.01.2011
-01.01.2001
-01.01.2019
-01.01.2001
-01.01.2006
-01.01.2009
 01.01.2017
 01.01.2017
 01.01.2017
@@ -12515,23 +13282,6 @@ Art. 55 Abs. 1
 01.01.2001
 01.01.2001
 
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -12551,23 +13301,6 @@ totalrevidiert
 aufgehoben
 geändert
 
-OGS 1999, 87
-OGS 1999, 87
-OGS 2000, 59
-OGS 2003, 6
-OGS 2005, 92
-OGS 2007, 42
-OGS 2007, 94
-OGS 2005, 92
-OGS 2008, 104
-OGS 2010, 64
-OGS 2008, 104
-OGS 2010, 64
-OGS 1999, 87
-OGS 2018, 42
-OGS 2000, 59
-OGS 2005, 92
-OGS 2008, 104
 OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
@@ -12598,20 +13331,87 @@ OGS 2015, 30
 25.06.1999
 14.10.2005
 05.07.2007
+05.12.2018
+21.09.2000
+21.09.2000
+21.09.2000
+21.09.2000
+08.11.2007
+08.11.2007
+21.09.2000
+08.11.2007
+21.09.2000
+25.06.1999
+25.06.1999
+25.06.1999
+25.06.1999
+25.06.1999
+25.06.1999
+25.06.1999
 
 01.01.2001
 01.01.2006
 16.08.2007
+01.01.2019
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2008
+01.01.2008
+01.01.2001
+01.01.2008
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
 
 eingefügt
 totalrevidiert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
 
 OGS 1999, 87
 OGS 2005, 92
 OGS 2007, 42
-
-166
+OGS 2018, 42
+OGS 2000, 59
+OGS 2000, 59
+OGS 2000, 59
+OGS 2000, 59
+OGS 2007, 94
+OGS 2007, 94
+OGS 2000, 59
+OGS 2007, 94
+OGS 2000, 59
+OGS 1999, 87
+OGS 1999, 87
+OGS 1999, 87
+OGS 1999, 87
+OGS 1999, 87
+OGS 1999, 87
+OGS 1999, 87
+175
 
 641.4
 
@@ -12625,23 +13425,6 @@ Inkrafttreten
 
 Fundstelle
 
-Titel 2.3.5.
-Art. 56 Abs. 1
-Titel 2.4.
-Art. 57
-Art. 58
-Art. 59 Abs. 1
-Art. 59 Abs. 2
-Art. 59 Abs. 3
-Art. 59 Abs. 3
-Art. 60 Abs. 1
-Art. 60 Abs. 2
-Art. 60 Abs. 3
-Art. 60 Abs. 4
-Titel 2.6.2.1.
-Art. 61
-Art. 62
-Art. 63
 Art. 64
 Titel 2.6.3.
 Art. 65
@@ -12666,24 +13449,24 @@ Art. 74 Abs. 2
 Art. 74 Abs. 4
 Art. 76 Abs. 1,
 d.
+Art. 76 Abs. 1, i.
+Art. 76 Abs. 1,
+k.
+Art. 76 Abs. 1,
+k.
+Art. 76 Abs. 2
+Art. 76 Abs. 2
+Art. 76 Abs. 2
+Art. 76 Abs. 3
+Art. 78a
+Art. 78b
+Art. 79 Abs. 1,
+b.
+Art. 79 Abs. 1,
+c.
+Art. 79 Abs. 1,
+d.
 
-05.12.2018
-21.09.2000
-21.09.2000
-21.09.2000
-21.09.2000
-08.11.2007
-08.11.2007
-21.09.2000
-08.11.2007
-21.09.2000
-25.06.1999
-25.06.1999
-25.06.1999
-25.06.1999
-25.06.1999
-25.06.1999
-25.06.1999
 25.06.1999
 25.06.1999
 25.06.1999
@@ -12698,23 +13481,6 @@ d.
 04.12.2008
 05.12.2018
 
-01.01.2019
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2008
-01.01.2008
-01.01.2001
-01.01.2008
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
 01.01.2001
 01.01.2001
 01.01.2001
@@ -12729,23 +13495,6 @@ d.
 01.01.2009
 01.01.2019
 
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
 totalrevidiert
 geändert
 totalrevidiert
@@ -12760,23 +13509,6 @@ aufgehoben
 geändert
 geändert
 
-OGS 2018, 42
-OGS 2000, 59
-OGS 2000, 59
-OGS 2000, 59
-OGS 2000, 59
-OGS 2007, 94
-OGS 2007, 94
-OGS 2000, 59
-OGS 2007, 94
-OGS 2000, 59
-OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
 OGS 1999, 87
 OGS 1999, 87
 OGS 1999, 87
@@ -12831,7 +13563,75 @@ OGS 2000, 59
 OGS 2000, 59
 OGS 2015, 30
 
-167
+04.12.2008
+04.12.2008
+
+01.01.2009
+01.01.2009
+
+geändert
+eingefügt
+
+OGS 2008, 104
+OGS 2008, 104
+
+28.10.2010
+
+01.01.2011
+
+geändert
+
+OGS 2010, 64
+
+21.09.2000
+04.12.2008
+05.12.2018
+28.10.2010
+28.06.2019
+28.06.2019
+21.09.2000
+
+01.01.2001
+01.01.2009
+01.01.2019
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2001
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+OGS 2000, 59
+OGS 2008, 104
+OGS 2018, 42
+OGS 2010, 64
+OGS 2019, 43
+OGS 2019, 43
+OGS 2000, 59
+
+14.10.2005
+
+01.01.2006
+
+geändert
+
+OGS 2005, 92
+
+27.05.2015
+
+01.01.2016
+
+geändert
+
+OGS 2015, 30
+
+176
 
 641.4
 
@@ -12845,26 +13645,19 @@ Inkrafttreten
 
 Fundstelle
 
-Art. 76 Abs. 1, i.
-Art. 76 Abs. 1,
-k.
-Art. 76 Abs. 1,
-k.
-Art. 76 Abs. 2
-Art. 76 Abs. 2
-Art. 76 Abs. 2
-Art. 76 Abs. 3
-Art. 79 Abs. 1,
-b.
-Art. 79 Abs. 1,
-c.
-Art. 79 Abs. 1,
-d.
 Art. 79 Abs. 1,
 e.
 Art. 79 Abs. 2
+Art. 79a
+Art. 79b
 Art. 81
 Art. 81
+Art. 81 Abs. 2
+Art. 81 Abs. 4
+Art. 81 Abs. 4,
+a.
+Art. 81 Abs. 4,
+b.
 Art. 82 Abs. 4
 Art. 82 Abs. 4
 Art. 83 Abs. 1,
@@ -12879,6 +13672,8 @@ Art. 84 Abs. 1
 Art. 84 Abs. 2
 Art. 84 Abs. 3
 Art. 84 Abs. 4
+Art. 84a
+Art. 84b
 Art. 85
 Art. 85 Abs. 3
 Art. 85a
@@ -12887,66 +13682,10 @@ Art. 86 Abs. 3
 Art. 87
 Art. 87
 Art. 87 Abs. 1
-
-04.12.2008
-04.12.2008
-
-01.01.2009
-01.01.2009
-
-geändert
-eingefügt
-
-OGS 2008, 104
-OGS 2008, 104
-
-28.10.2010
-
-01.01.2011
-
-geändert
-
-OGS 2010, 64
-
-21.09.2000
-04.12.2008
-05.12.2018
-28.10.2010
-21.09.2000
-
-01.01.2001
-01.01.2009
-01.01.2019
-01.01.2011
-01.01.2001
-
-geändert
-geändert
-geändert
-eingefügt
-geändert
-
-OGS 2000, 59
-OGS 2008, 104
-OGS 2018, 42
-OGS 2010, 64
-OGS 2000, 59
-
-14.10.2005
-
-01.01.2006
-
-geändert
-
-OGS 2005, 92
-
-27.05.2015
-
-01.01.2016
-
-geändert
-
-OGS 2015, 30
+Art. 88 Abs. 1
+Art. 88 Abs. 2
+Art. 88 Abs. 3
+Art. 88 Abs. 4
 
 27.05.2015
 
@@ -12957,29 +13696,61 @@ eingefügt
 OGS 2015, 30
 
 21.09.2000
+28.06.2019
+28.06.2019
 21.09.2000
 14.10.2005
-21.09.2000
-28.10.2010
-21.09.2000
+28.06.2019
+28.06.2019
+28.06.2019
 
 01.01.2001
+01.01.2020
+01.01.2020
 01.01.2001
 01.01.2006
-01.01.2001
-01.01.2011
-01.01.2001
+01.01.2020
+01.01.2020
+01.01.2020
 
+eingefügt
+eingefügt
 eingefügt
 totalrevidiert
 totalrevidiert
+geändert
+geändert
+aufgehoben
+
+OGS 2000, 59
+OGS 2019, 43
+OGS 2019, 43
+OGS 2000, 59
+OGS 2005, 92
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+aufgehoben
+
+OGS 2019, 43
+
+21.09.2000
+28.10.2010
+21.09.2000
+
+01.01.2001
+01.01.2011
+01.01.2001
+
 eingefügt
 geändert
 geändert
 
-OGS 2000, 59
-OGS 2000, 59
-OGS 2005, 92
 OGS 2000, 59
 OGS 2010, 64
 OGS 2000, 59
@@ -13006,6 +13777,8 @@ OGS 2015, 30
 28.10.2010
 21.09.2000
 28.10.2010
+28.06.2019
+28.06.2019
 04.12.2008
 04.12.2008
 05.12.2018
@@ -13014,6 +13787,10 @@ OGS 2015, 30
 14.10.2005
 08.11.2007
 05.12.2018
+28.10.2010
+21.09.2000
+21.09.2000
+21.09.2000
 
 01.01.2006
 01.01.2001
@@ -13021,6 +13798,8 @@ OGS 2015, 30
 01.01.2011
 01.01.2001
 01.01.2011
+01.01.2020
+01.01.2020
 01.01.2009
 01.01.2009
 01.01.2019
@@ -13029,6 +13808,10 @@ OGS 2015, 30
 01.01.2006
 01.01.2008
 01.01.2019
+01.01.2011
+01.01.2001
+01.01.2001
+01.01.2001
 
 totalrevidiert
 geändert
@@ -13036,6 +13819,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -13044,6 +13829,10 @@ eingefügt
 totalrevidiert
 totalrevidiert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 OGS 2005, 92
 OGS 2000, 59
@@ -13051,6 +13840,8 @@ OGS 2010, 64
 OGS 2010, 64
 OGS 2000, 59
 OGS 2010, 64
+OGS 2019, 43
+OGS 2019, 43
 OGS 2008, 104
 OGS 2008, 104
 OGS 2018, 42
@@ -13059,8 +13850,11 @@ OGS 2000, 59
 OGS 2005, 92
 OGS 2007, 94
 OGS 2018, 42
-
-168
+OGS 2010, 64
+OGS 2000, 59
+OGS 2000, 59
+OGS 2000, 59
+177
 
 641.4
 
@@ -13074,15 +13868,14 @@ Inkrafttreten
 
 Fundstelle
 
-Art. 88 Abs. 1
-Art. 88 Abs. 2
-Art. 88 Abs. 3
-Art. 88 Abs. 4
 Art. 88 Abs. 5
 Art. 88 Abs. 5,
 b.
 Art. 88 Abs. 6
 Art. 89
+Art. 89
+Titel 3.2.2.3.
+Art. 90
 Art. 90
 Art. 91 Abs. 1
 Art. 91 Abs. 1
@@ -13095,6 +13888,8 @@ Art. 92
 Art. 92 Abs. 1
 Titel 3.2.3.
 Art. 92a
+Art. 92a Abs. 1
+Art. 94 Abs. 1
 Art. 94 Abs. 1
 Art. 94 Abs. 2
 Art. 96
@@ -13102,51 +13897,37 @@ Art. 96
 Art. 97 Abs. 3
 Art. 97 Abs. 3
 Art. 98
+Art. 98 Abs. 1
+Art. 99
 Art. 99 Abs. 1
+Art. 100 Abs. 2
 Art. 100 Abs. 2
 Titel 3.3.3.
 Art. 101a
+Art. 101a Abs.
+1
 Art. 102 Abs. 3
 Art. 103 Abs. 1
 Art. 103 Abs. 2
-Art. 105
-Art. 106 Abs. 1
-Art. 107 Abs. 2,
-a.
-Art. 110 Abs. 1,
-a.
 
-28.10.2010
-21.09.2000
-21.09.2000
-21.09.2000
 21.09.2000
 28.10.2010
 
-01.01.2011
-01.01.2001
-01.01.2001
-01.01.2001
 01.01.2001
 01.01.2011
 
-geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 
-OGS 2010, 64
-OGS 2000, 59
-OGS 2000, 59
-OGS 2000, 59
 OGS 2000, 59
 OGS 2010, 64
 
 21.09.2000
 21.09.2000
+28.06.2019
+28.06.2019
 21.09.2000
+28.06.2019
 14.10.2005
 04.12.2008
 05.12.2018
@@ -13158,27 +13939,30 @@ OGS 2010, 64
 05.12.2018
 14.10.2005
 14.10.2005
+28.06.2019
 21.09.2000
+28.06.2019
 21.09.2000
 21.09.2000
 14.10.2005
 21.09.2000
 04.12.2008
 14.10.2005
+28.06.2019
+28.06.2019
 14.10.2005
 14.10.2005
+28.06.2019
 14.10.2005
 14.10.2005
-21.09.2000
-14.10.2005
-21.09.2000
-14.10.2005
-04.12.2008
-27.05.2015
+28.06.2019
 
 01.01.2001
 01.01.2001
+01.01.2020
+01.01.2020
 01.01.2001
+01.01.2020
 01.01.2006
 01.01.2009
 01.01.2019
@@ -13190,27 +13974,30 @@ OGS 2010, 64
 01.01.2019
 01.01.2006
 01.01.2007
+01.01.2020
 01.01.2001
+01.01.2020
 01.01.2001
 01.01.2001
 01.01.2006
 01.01.2001
 01.01.2009
 01.01.2006
+01.01.2020
+01.01.2020
 01.01.2006
 01.01.2006
+01.01.2020
 01.01.2006
 01.01.2006
-01.01.2001
-01.01.2006
-01.01.2001
-01.01.2006
-01.01.2009
-01.01.2016
+01.01.2020
 
 eingefügt
 totalrevidiert
+aufgehoben
+aufgehoben
 totalrevidiert
+aufgehoben
 geändert
 geändert
 geändert
@@ -13224,25 +14011,28 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
 geändert
 totalrevidiert
 geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
 aufgehoben
-totalrevidiert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 
 OGS 2000, 59
 OGS 2000, 59
+OGS 2019, 43
+OGS 2019, 43
 OGS 2000, 59
+OGS 2019, 43
 OGS 2005, 92
 OGS 2008, 104
 OGS 2018, 42
@@ -13254,33 +14044,41 @@ OGS 2008, 104
 OGS 2018, 42
 OGS 2005, 92
 OGS 2005, 92
+OGS 2019, 43
 OGS 2000, 59
+OGS 2019, 43
 OGS 2000, 59
 OGS 2000, 59
 OGS 2005, 92
 OGS 2000, 59
 OGS 2008, 104
 OGS 2005, 92
+OGS 2019, 43
+OGS 2019, 43
 OGS 2005, 92
 OGS 2005, 92
+OGS 2019, 43
 OGS 2005, 92
 OGS 2005, 92
-OGS 2000, 59
-OGS 2005, 92
-OGS 2000, 59
-OGS 2005, 92
-OGS 2008, 104
-OGS 2015, 30
+OGS 2019, 43
 
+21.09.2000
 14.10.2005
+21.09.2000
 
+01.01.2001
 01.01.2006
+01.01.2001
 
 geändert
+geändert
+aufgehoben
 
+OGS 2000, 59
 OGS 2005, 92
+OGS 2000, 59
 
-169
+178
 
 641.4
 
@@ -13294,10 +14092,30 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 105
+Art. 106 Abs. 1
+Art. 107 Abs. 2,
+a.
+Art. 110 Abs. 1,
+a.
+Art. 110 Abs. 1,
+a.
 Art. 110 Abs. 1,
 b.
 Art. 110 Abs. 1,
+b.
+Art. 110 Abs. 1,
+c.
+Art. 110 Abs. 1,
 d.
+Art. 110 Abs. 1,
+d.
+Art. 110 Abs. 1,
+d., 1.
+Art. 110 Abs. 1,
+d., 2.
+Art. 110 Abs. 1,
+e.
 Art. 113 Abs. 2
 Art. 117
 Art. 117
@@ -13316,6 +14134,192 @@ Titel 5.
 Titel 5.1.
 Art. 130
 Titel 5.2.
+
+14.10.2005
+04.12.2008
+27.05.2015
+
+01.01.2006
+01.01.2009
+01.01.2016
+
+totalrevidiert
+geändert
+geändert
+
+OGS 2005, 92
+OGS 2008, 104
+OGS 2015, 30
+
+14.10.2005
+
+01.01.2006
+
+geändert
+
+OGS 2005, 92
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+14.10.2005
+
+01.01.2006
+
+geändert
+
+OGS 2005, 92
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+28.06.2019
+
+01.01.2020
+
+geändert
+
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+eingefügt
+
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+eingefügt
+
+OGS 2019, 43
+
+28.06.2019
+
+01.01.2020
+
+eingefügt
+
+OGS 2019, 43
+
+21.09.2000
+25.06.1999
+14.10.2005
+14.10.2005
+21.09.2000
+04.12.2008
+04.12.2008
+04.12.2008
+27.05.2015
+14.10.2005
+21.09.2000
+04.12.2008
+27.05.2015
+27.05.2015
+14.04.2016
+14.04.2016
+14.04.2016
+14.04.2016
+
+01.01.2001
+01.01.2001
+01.01.2006
+01.01.2006
+01.01.2001
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2016
+01.01.2006
+01.01.2001
+01.01.2001
+01.01.2016
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+OGS 2000, 59
+OGS 1999, 87
+OGS 2005, 92
+OGS 2005, 92
+OGS 2000, 59
+OGS 2008, 104
+OGS 2008, 104
+OGS 2008, 104
+OGS 2015, 30
+OGS 2005, 92
+OGS 2000, 59
+OGS 2008, 104
+OGS 2015, 30
+OGS 2015, 30
+OGS 2016, 68
+OGS 2016, 68
+OGS 2016, 68
+OGS 2016, 68
+179
+
+641.4
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 131
 Art. 132
 Art. 133
@@ -13336,193 +14340,6 @@ h.
 Titel 5.3.
 Art. 134
 Art. 134 Abs. 1
-
-14.10.2005
-
-01.01.2006
-
-geändert
-
-OGS 2005, 92
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-21.09.2000
-25.06.1999
-14.10.2005
-14.10.2005
-21.09.2000
-04.12.2008
-04.12.2008
-04.12.2008
-27.05.2015
-14.10.2005
-21.09.2000
-04.12.2008
-27.05.2015
-27.05.2015
-14.04.2016
-14.04.2016
-14.04.2016
-14.04.2016
-14.04.2016
-14.04.2016
-14.04.2016
-21.09.2000
-
-01.01.2001
-01.01.2001
-01.01.2006
-01.01.2006
-01.01.2001
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2016
-01.01.2006
-01.01.2001
-01.01.2001
-01.01.2016
-01.01.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2001
-
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-
-OGS 2000, 59
-OGS 1999, 87
-OGS 2005, 92
-OGS 2005, 92
-OGS 2000, 59
-OGS 2008, 104
-OGS 2008, 104
-OGS 2008, 104
-OGS 2015, 30
-OGS 2005, 92
-OGS 2000, 59
-OGS 2008, 104
-OGS 2015, 30
-OGS 2015, 30
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 2000, 59
-
-28.10.2010
-
-01.01.2011
-
-geändert
-
-OGS 2010, 64
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-14.10.2005
-
-01.01.2006
-
-geändert
-
-OGS 2005, 92
-
-14.10.2005
-
-01.01.2006
-
-geändert
-
-OGS 2005, 92
-
-21.09.2000
-
-01.01.2001
-
-eingefügt
-
-OGS 2000, 59
-
-21.09.2000
-
-01.01.2001
-
-eingefügt
-
-OGS 2000, 59
-
-14.04.2016
-14.04.2016
-27.05.2015
-
-01.01.2017
-01.01.2017
-01.01.2016
-
-aufgehoben
-aufgehoben
-geändert
-
-OGS 2016, 68
-OGS 2016, 68
-OGS 2015, 30
-
-170
-
-641.4
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 Art. 135
 Art. 136
 Titel 5.4.
@@ -13545,6 +14362,189 @@ Art. 144 Abs. 1,
 c.
 Art. 144 Abs. 1,
 c.
+
+14.04.2016
+14.04.2016
+14.04.2016
+21.09.2000
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2001
+
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+OGS 2016, 68
+OGS 2016, 68
+OGS 2016, 68
+OGS 2000, 59
+
+28.10.2010
+
+01.01.2011
+
+geändert
+
+OGS 2010, 64
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+14.10.2005
+
+01.01.2006
+
+geändert
+
+OGS 2005, 92
+
+14.10.2005
+
+01.01.2006
+
+geändert
+
+OGS 2005, 92
+
+21.09.2000
+
+01.01.2001
+
+eingefügt
+
+OGS 2000, 59
+
+21.09.2000
+
+01.01.2001
+
+eingefügt
+
+OGS 2000, 59
+
+14.04.2016
+14.04.2016
+27.05.2015
+14.04.2016
+14.04.2016
+14.04.2016
+14.04.2016
+28.10.2010
+
+01.01.2017
+01.01.2017
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2011
+
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+OGS 2016, 68
+OGS 2016, 68
+OGS 2015, 30
+OGS 2016, 68
+OGS 2016, 68
+OGS 2016, 68
+OGS 2016, 68
+OGS 2010, 64
+
+14.10.2005
+14.04.2016
+14.04.2016
+14.04.2016
+14.04.2016
+14.04.2016
+25.06.1999
+14.04.2016
+25.06.1999
+14.04.2016
+14.04.2016
+14.04.2016
+21.09.2000
+
+01.01.2006
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2001
+01.01.2017
+01.01.2001
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2001
+
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+OGS 2005, 92
+OGS 2016, 68
+OGS 2016, 68
+OGS 2016, 68
+OGS 2016, 68
+OGS 2016, 68
+OGS 1999, 87
+OGS 2016, 68
+OGS 1999, 87
+OGS 2016, 68
+OGS 2016, 68
+OGS 2016, 68
+OGS 2000, 59
+
+28.10.2010
+
+01.01.2011
+
+geändert
+
+OGS 2010, 64
+
+180
+
+641.4
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 144 Abs. 1,
 c.
 Art. 144 Abs. 1,
@@ -13565,189 +14565,6 @@ Art. 145 Abs. 1,
 d.
 Art. 145 Abs. 1,
 d.
-
-14.04.2016
-14.04.2016
-14.04.2016
-14.04.2016
-28.10.2010
-
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2011
-
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 2010, 64
-
-14.10.2005
-14.04.2016
-14.04.2016
-14.04.2016
-14.04.2016
-14.04.2016
-25.06.1999
-14.04.2016
-25.06.1999
-14.04.2016
-14.04.2016
-14.04.2016
-21.09.2000
-
-01.01.2006
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2001
-01.01.2017
-01.01.2001
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2001
-
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-
-OGS 2005, 92
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 1999, 87
-OGS 2016, 68
-OGS 1999, 87
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 2000, 59
-
-28.10.2010
-
-01.01.2011
-
-geändert
-
-OGS 2010, 64
-
-05.12.2018
-
-01.01.2019
-
-geändert
-
-OGS 2018, 42
-
-28.10.2010
-
-01.01.2011
-
-eingefügt
-
-OGS 2010, 64
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-21.09.2000
-
-01.01.2001
-
-aufgehoben
-
-OGS 2000, 59
-
-21.09.2000
-
-01.01.2001
-
-aufgehoben
-
-OGS 2000, 59
-
-14.10.2005
-
-01.01.2006
-
-geändert
-
-OGS 2005, 92
-
-05.12.2018
-
-01.01.2019
-
-geändert
-
-OGS 2018, 42
-
-14.10.2005
-
-01.01.2006
-
-geändert
-
-OGS 2005, 92
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-28.10.2010
-
-01.01.2011
-
-geändert
-
-OGS 2010, 64
-
-171
-
-641.4
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 Art. 145 Abs. 1,
 e.
 Art. 145 Abs. 1,
@@ -13770,6 +14587,192 @@ Art. 146 Abs. 4
 Art. 147
 Art. 150
 Art. 150 Abs. 3
+
+05.12.2018
+
+01.01.2019
+
+geändert
+
+OGS 2018, 42
+
+28.10.2010
+
+01.01.2011
+
+eingefügt
+
+OGS 2010, 64
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+21.09.2000
+
+01.01.2001
+
+aufgehoben
+
+OGS 2000, 59
+
+21.09.2000
+
+01.01.2001
+
+aufgehoben
+
+OGS 2000, 59
+
+14.10.2005
+
+01.01.2006
+
+geändert
+
+OGS 2005, 92
+
+05.12.2018
+
+01.01.2019
+
+geändert
+
+OGS 2018, 42
+
+14.10.2005
+
+01.01.2006
+
+geändert
+
+OGS 2005, 92
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+28.10.2010
+
+01.01.2011
+
+geändert
+
+OGS 2010, 64
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+21.09.2000
+
+01.01.2001
+
+aufgehoben
+
+OGS 2000, 59
+
+14.10.2005
+
+01.01.2006
+
+geändert
+
+OGS 2005, 92
+
+28.10.2010
+
+01.01.2011
+
+eingefügt
+
+OGS 2010, 64
+
+28.10.2010
+28.10.2010
+28.10.2010
+27.05.2015
+21.09.2000
+28.10.2010
+27.05.2015
+
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2001
+01.01.2011
+01.01.2016
+
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+geändert
+
+OGS 2010, 64
+OGS 2010, 64
+OGS 2010, 64
+OGS 2015, 30
+OGS 2000, 59
+OGS 2010, 64
+OGS 2015, 30
+
+27.05.2015
+14.10.2005
+14.10.2005
+21.09.2000
+21.09.2000
+04.12.2008
+
+01.01.2016
+01.01.2006
+01.01.2006
+01.01.2001
+01.01.2001
+01.01.2009
+
+eingefügt
+geändert
+eingefügt
+aufgehoben
+totalrevidiert
+eingefügt
+
+OGS 2015, 30
+OGS 2005, 92
+OGS 2005, 92
+OGS 2000, 59
+OGS 2000, 59
+OGS 2008, 104
+181
+
+641.4
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 150 Abs. 3
 Art. 151
 Art. 151 Abs. 2
@@ -13790,189 +14793,6 @@ Art. 152a Abs.
 2, Tabelle, "12"
 Art. 152a Abs.
 2, Tabelle, "13"
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-21.09.2000
-
-01.01.2001
-
-aufgehoben
-
-OGS 2000, 59
-
-14.10.2005
-
-01.01.2006
-
-geändert
-
-OGS 2005, 92
-
-28.10.2010
-
-01.01.2011
-
-eingefügt
-
-OGS 2010, 64
-
-28.10.2010
-28.10.2010
-28.10.2010
-27.05.2015
-21.09.2000
-28.10.2010
-27.05.2015
-
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2016
-01.01.2001
-01.01.2011
-01.01.2016
-
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-geändert
-
-OGS 2010, 64
-OGS 2010, 64
-OGS 2010, 64
-OGS 2015, 30
-OGS 2000, 59
-OGS 2010, 64
-OGS 2015, 30
-
-27.05.2015
-14.10.2005
-14.10.2005
-21.09.2000
-21.09.2000
-04.12.2008
-28.10.2010
-28.10.2010
-04.12.2008
-28.10.2010
-
-01.01.2016
-01.01.2006
-01.01.2006
-01.01.2001
-01.01.2001
-01.01.2009
-01.01.2011
-01.01.2011
-01.01.2009
-01.01.2011
-
-eingefügt
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-eingefügt
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-
-OGS 2015, 30
-OGS 2005, 92
-OGS 2005, 92
-OGS 2000, 59
-OGS 2000, 59
-OGS 2008, 104
-OGS 2010, 64
-OGS 2010, 64
-OGS 2008, 104
-OGS 2010, 64
-
-01.07.2011
-
-01.01.2012
-
-eingefügt
-
-OGS 2011, 86
-
-28.10.2010
-05.12.2018
-
-01.01.2011
-01.01.2019
-
-eingefügt
-geändert
-
-OGS 2010, 64
-OGS 2018, 42
-
-01.07.2011
-
-01.01.2012
-
-geändert
-
-OGS 2011, 86
-
-05.12.2018
-
-01.01.2019
-
-geändert
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-172
-
-641.4
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 Art. 152a Abs.
 2, Tabelle, "14"
 Art. 152a Abs.
@@ -13995,130 +14815,26 @@ Art. 152a Abs.
 2, Tabelle, "23"
 Art. 152a Abs.
 2, Tabelle, "24"
-Art. 152a Abs.
-2, Tabelle, "25"
-Art. 152a Abs.
-2, Tabelle, "Ab
-25 vollendeten
-Jahren"
-Art. 152a Abs.
-3
-Art. 152b
-Art. 153
-Art. 154 Abs. 3
-Art. 155
-Art. 155
-Art. 155 Abs. 2
-Art. 156 Abs. 1
-Art. 156 Abs. 1
-Art. 156 Abs. 2
-Art. 156 Abs. 2
-Art. 156 Abs. 3
-Art. 156 Abs. 5
 
-05.12.2018
+28.10.2010
+28.10.2010
+04.12.2008
+28.10.2010
 
-01.01.2019
+01.01.2011
+01.01.2011
+01.01.2009
+01.01.2011
 
-eingefügt
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
 
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
+OGS 2010, 64
+OGS 2010, 64
+OGS 2008, 104
+OGS 2010, 64
 
 01.07.2011
 
@@ -14129,57 +14845,146 @@ eingefügt
 OGS 2011, 86
 
 28.10.2010
-04.12.2008
-14.10.2005
-14.10.2005
-01.07.2011
-04.12.2008
-14.10.2005
-01.07.2011
-01.07.2011
-27.05.2015
-01.07.2011
-14.10.2005
+05.12.2018
 
 01.01.2011
-01.01.2009
-01.01.2006
-01.01.2006
-01.01.2012
-01.01.2009
-01.01.2006
-01.01.2012
-01.01.2012
-01.01.2016
-01.01.2012
-01.01.2006
+01.01.2019
 
 eingefügt
-totalrevidiert
 geändert
-totalrevidiert
-totalrevidiert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 
 OGS 2010, 64
-OGS 2008, 104
-OGS 2005, 92
-OGS 2005, 92
+OGS 2018, 42
+
+01.07.2011
+
+01.01.2012
+
+geändert
+
 OGS 2011, 86
-OGS 2008, 104
-OGS 2005, 92
-OGS 2011, 86
-OGS 2011, 86
-OGS 2015, 30
-OGS 2011, 86
-OGS 2005, 92
-173
+
+05.12.2018
+
+01.01.2019
+
+geändert
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+182
 
 641.4
 
@@ -14193,6 +14998,27 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 152a Abs.
+2, Tabelle, "25"
+Art. 152a Abs.
+2, Tabelle, "Ab
+25 vollendeten
+Jahren"
+Art. 152a Abs.
+3
+Art. 152b
+Art. 153
+Art. 154 Abs. 3
+Art. 155
+Art. 155
+Art. 155 Abs. 1
+Art. 155 Abs. 2
+Art. 156 Abs. 1
+Art. 156 Abs. 1
+Art. 156 Abs. 2
+Art. 156 Abs. 2
+Art. 156 Abs. 3
+Art. 156 Abs. 5
 Art. 157 Abs. 2,
 a.
 Art. 157 Abs. 2,
@@ -14214,34 +15040,89 @@ Art. 159 Abs. 1,
 h.
 Art. 159 Abs. 2,
 b.
-Art. 159 Abs. 2,
-c.
-Art. 159 Abs. 3
-Art. 159 Abs. 3
-Art. 159 Abs. 4
-Art. 160 Abs. 1
-Art. 165 Abs. 1
-Art. 166
-Art. 167 Abs. 2
-Art. 167 Abs. 3
-Art. 167 Abs. 3
-Art. 167 Abs. 3
-Art. 167 Abs. 4
-Art. 167a
-Art. 168
-Art. 169
-Art. 170
-Art. 171
-Art. 172
-Titel 7.1.3.
-Art. 174 Abs. 4
 
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+01.07.2011
+
+01.01.2012
+
+eingefügt
+
+OGS 2011, 86
+
+28.10.2010
+04.12.2008
+14.10.2005
+14.10.2005
+01.07.2011
+28.06.2019
+04.12.2008
+14.10.2005
+01.07.2011
+01.07.2011
+27.05.2015
+01.07.2011
+14.10.2005
 21.09.2000
 
+01.01.2011
+01.01.2009
+01.01.2006
+01.01.2006
+01.01.2012
+01.01.2020
+01.01.2009
+01.01.2006
+01.01.2012
+01.01.2012
+01.01.2016
+01.01.2012
+01.01.2006
 01.01.2001
 
+eingefügt
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 
+OGS 2010, 64
+OGS 2008, 104
+OGS 2005, 92
+OGS 2005, 92
+OGS 2011, 86
+OGS 2019, 43
+OGS 2008, 104
+OGS 2005, 92
+OGS 2011, 86
+OGS 2011, 86
+OGS 2015, 30
+OGS 2011, 86
+OGS 2005, 92
 OGS 2000, 59
 
 28.10.2010
@@ -14319,6 +15200,62 @@ OGS 2005, 92
 geändert
 
 OGS 2010, 64
+
+183
+
+641.4
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 159 Abs. 2,
+c.
+Art. 159 Abs. 3
+Art. 159 Abs. 3
+Art. 159 Abs. 4
+Art. 160 Abs. 1
+Art. 165 Abs. 1
+Art. 166
+Art. 167 Abs. 2
+Art. 167 Abs. 3
+Art. 167 Abs. 3
+Art. 167 Abs. 3
+Art. 167 Abs. 4
+Art. 167a
+Art. 168
+Art. 169
+Art. 170
+Art. 171
+Art. 172
+Titel 7.1.3.
+Art. 174 Abs. 4
+Art. 175
+Art. 176 Abs. 3
+Art. 177
+Art. 177
+Art. 179
+Art. 179 Abs. 1
+Art. 179 Abs. 1
+Art. 179 Abs. 2
+Art. 179 Abs. 2
+Art. 179 Abs. 2
+Art. 179 Abs. 3
+Art. 179 Abs. 3
+Art. 179 Abs. 4
+Art. 179 Abs. 5
+Art. 179a
+Art. 179b
+Art. 180 Abs. 1
+Art. 180 Abs. 2
+Art. 180 Abs. 5
+Art. 180 Abs. 5
 
 14.10.2005
 
@@ -14347,6 +15284,26 @@ OGS 2005, 92
 25.06.1999
 04.12.2014
 25.06.1999
+25.06.1999
+25.06.1999
+25.06.1999
+04.12.2008
+01.07.2011
+04.12.2008
+27.05.2015
+25.06.1999
+04.12.2008
+27.05.2015
+25.06.1999
+27.05.2015
+27.05.2015
+27.05.2015
+01.07.2011
+01.07.2011
+28.10.2010
+27.10.2017
+28.10.2010
+14.04.2016
 
 01.01.2011
 01.01.2016
@@ -14367,6 +15324,26 @@ OGS 2005, 92
 01.01.2001
 01.03.2015
 01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2009
+01.01.2012
+01.01.2009
+01.01.2016
+01.01.2001
+15.01.2009
+01.01.2016
+01.01.2001
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2012
+01.01.2012
+01.01.2011
+01.01.2018
+01.01.2011
+01.01.2017
 
 geändert
 geändert
@@ -14385,6 +15362,26 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 
@@ -14407,140 +15404,6 @@ OGS 1999, 87
 OGS 1999, 87
 OGS 2014, 54
 OGS 1999, 87
-
-174
-
-641.4
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 175
-Art. 176 Abs. 3
-Art. 177
-Art. 177
-Art. 179
-Art. 179 Abs. 1
-Art. 179 Abs. 1
-Art. 179 Abs. 2
-Art. 179 Abs. 2
-Art. 179 Abs. 2
-Art. 179 Abs. 3
-Art. 179 Abs. 3
-Art. 179 Abs. 4
-Art. 179 Abs. 5
-Art. 179a
-Art. 179b
-Art. 180 Abs. 1
-Art. 180 Abs. 2
-Art. 180 Abs. 5
-Art. 180 Abs. 5
-Art. 183 Abs. 1
-Art. 184 Abs. 1
-Art. 186
-Art. 186
-Art. 186 Abs. 3,
-c.
-Art. 186 Abs. 4
-Art. 189a
-Art. 190
-Art. 190 Abs. 1
-Art. 190 Abs. 1
-Art. 190 Abs. 2
-Art. 190 Abs. 3
-Art. 190 Abs. 3
-Art. 190 Abs. 4
-Art. 190 Abs. 4
-Art. 190a
-Art. 191 Abs. 1,
-c.
-Art. 191 Abs. 2
-
-25.06.1999
-25.06.1999
-25.06.1999
-04.12.2008
-01.07.2011
-04.12.2008
-27.05.2015
-25.06.1999
-04.12.2008
-27.05.2015
-25.06.1999
-27.05.2015
-27.05.2015
-27.05.2015
-01.07.2011
-01.07.2011
-28.10.2010
-27.10.2017
-28.10.2010
-14.04.2016
-25.06.1999
-27.10.2017
-08.06.1997
-14.10.2005
-27.05.2015
-
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2009
-01.01.2012
-01.01.2009
-01.01.2016
-01.01.2001
-15.01.2009
-01.01.2016
-01.01.2001
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2012
-01.01.2012
-01.01.2011
-01.01.2018
-01.01.2011
-01.01.2017
-01.01.2001
-01.01.2018
-01.07.1997
-01.01.2006
-01.01.2016
-
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-
 OGS 1999, 87
 OGS 1999, 87
 OGS 1999, 87
@@ -14561,6 +15424,82 @@ OGS 2010, 64
 OGS 2017, 50
 OGS 2010, 64
 OGS 2016, 68
+
+184
+
+641.4
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 183 Abs. 1
+Art. 184 Abs. 1
+Art. 186
+Art. 186
+Art. 186 Abs. 3,
+c.
+Art. 186 Abs. 4
+Art. 189a
+Art. 190
+Art. 190 Abs. 1
+Art. 190 Abs. 1
+Art. 190 Abs. 2
+Art. 190 Abs. 3
+Art. 190 Abs. 3
+Art. 190 Abs. 4
+Art. 190 Abs. 4
+Art. 190a
+Art. 191 Abs. 1,
+c.
+Art. 191 Abs. 2
+Art. 191 Abs. 2,
+a.
+Art. 191 Abs. 2,
+b.
+Art. 191 Abs. 3
+Art. 191 Abs. 3
+Art. 191 Abs. 4
+Art. 195 Abs. 1,
+d.
+Art. 195 Abs. 1,
+d.
+Art. 195 Abs. 1,
+e.
+Art. 195 Abs. 3
+Art. 199
+Art. 200
+Art. 200 Abs. 1
+Art. 200 Abs. 2
+Art. 200 Abs. 3
+Art. 201
+Art. 201 Abs. 1
+Art. 202 Abs. 2
+
+25.06.1999
+27.10.2017
+08.06.1997
+14.10.2005
+27.05.2015
+
+01.01.2001
+01.01.2018
+01.07.1997
+01.01.2006
+01.01.2016
+
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+
 OGS 1999, 87
 OGS 2017, 50
 OGS 1997, 83
@@ -14620,6 +15559,46 @@ OGS 2017, 50
 OGS 1999, 87
 
 27.05.2015
+27.05.2015
+
+01.01.2016
+01.01.2016
+
+geändert
+eingefügt
+
+OGS 2015, 30
+OGS 2015, 30
+
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 30
+
+28.10.2010
+27.05.2015
+27.05.2015
+04.12.2008
+
+01.01.2011
+01.01.2016
+01.01.2016
+01.01.2009
+
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+OGS 2010, 64
+OGS 2015, 30
+OGS 2015, 30
+OGS 2008, 104
+
+27.05.2015
 
 01.01.2016
 
@@ -14627,7 +15606,54 @@ geändert
 
 OGS 2015, 30
 
-175
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 30
+
+04.12.2008
+25.06.1999
+14.04.2016
+25.06.1999
+14.04.2016
+14.04.2016
+14.04.2016
+25.06.1999
+25.06.1999
+
+01.01.2009
+01.01.2001
+01.01.2017
+01.01.2001
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2001
+01.01.2001
+
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+
+OGS 2008, 104
+OGS 1999, 87
+OGS 2016, 68
+OGS 1999, 87
+OGS 2016, 68
+OGS 2016, 68
+OGS 2016, 68
+OGS 1999, 87
+OGS 1999, 87
+185
 
 641.4
 
@@ -14641,28 +15667,6 @@ Inkrafttreten
 
 Fundstelle
 
-Art. 191 Abs. 2,
-a.
-Art. 191 Abs. 2,
-b.
-Art. 191 Abs. 3
-Art. 191 Abs. 3
-Art. 191 Abs. 4
-Art. 195 Abs. 1,
-d.
-Art. 195 Abs. 1,
-d.
-Art. 195 Abs. 1,
-e.
-Art. 195 Abs. 3
-Art. 199
-Art. 200
-Art. 200 Abs. 1
-Art. 200 Abs. 2
-Art. 200 Abs. 3
-Art. 201
-Art. 201 Abs. 1
-Art. 202 Abs. 2
 Art. 203
 Art. 204 Abs. 3
 Art. 206 Abs. 1
@@ -14683,193 +15687,6 @@ Art. 218 Abs. 1
 Art. 218 Abs. 2
 Art. 221
 Art. 221 Abs. 1
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 30
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 30
-
-28.10.2010
-27.05.2015
-27.05.2015
-04.12.2008
-
-01.01.2011
-01.01.2016
-01.01.2016
-01.01.2009
-
-eingefügt
-geändert
-eingefügt
-eingefügt
-
-OGS 2010, 64
-OGS 2015, 30
-OGS 2015, 30
-OGS 2008, 104
-
-27.05.2015
-
-01.01.2016
-
-geändert
-
-OGS 2015, 30
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 30
-
-04.12.2008
-25.06.1999
-14.04.2016
-25.06.1999
-14.04.2016
-14.04.2016
-14.04.2016
-25.06.1999
-25.06.1999
-25.06.1999
-14.10.2005
-25.06.1999
-25.06.1999
-25.06.1999
-27.05.2015
-
-01.01.2009
-01.01.2001
-01.01.2017
-01.01.2001
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2006
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2016
-
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-
-OGS 2008, 104
-OGS 1999, 87
-OGS 2016, 68
-OGS 1999, 87
-OGS 2016, 68
-OGS 2016, 68
-OGS 2016, 68
-OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 2005, 92
-OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 2015, 30
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 30
-
-25.06.1999
-25.06.1999
-
-01.01.2001
-01.01.2001
-
-geändert
-aufgehoben
-
-OGS 1999, 87
-OGS 1999, 87
-
-25.06.1999
-28.10.2010
-25.06.1999
-14.10.2005
-25.06.1999
-25.06.1999
-25.06.1999
-05.12.2018
-
-01.01.2001
-01.01.2011
-01.01.2001
-01.01.2006
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2019
-
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-
-OGS 1999, 87
-OGS 2010, 64
-OGS 1999, 87
-OGS 2005, 92
-OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 2018, 42
-
-176
-
-641.4
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 Art. 223
 Art. 224 Abs. 1
 Art. 224 Abs. 2
@@ -14891,27 +15708,63 @@ Art. 236 Abs. 4
 Art. 239 Abs. 1
 Art. 239 Abs. 2
 Art. 239 Abs. 3
-Art. 240 Abs. 2
-Art. 242 Abs. 1
-Art. 243
-Art. 243 Abs. 1
-Art. 243 Abs. 1
-Art. 244 Abs. 1,
-a.
-Art. 244 Abs. 1,
-b.
-Art. 244 Abs. 1,
-c.
-Art. 246 Abs. 1
-Art. 246 Abs. 3
-Art. 246 Abs. 4
-Art. 246 Abs. 5
-Art. 247
-Art. 247 Abs. 2
-Art. 247 Abs. 3
-Art. 247 Abs. 3
-Art. 248
 
+25.06.1999
+14.10.2005
+25.06.1999
+25.06.1999
+25.06.1999
+27.05.2015
+
+01.01.2001
+01.01.2006
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2016
+
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+OGS 1999, 87
+OGS 2005, 92
+OGS 1999, 87
+OGS 1999, 87
+OGS 1999, 87
+OGS 2015, 30
+
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 30
+
+25.06.1999
+25.06.1999
+
+01.01.2001
+01.01.2001
+
+geändert
+aufgehoben
+
+OGS 1999, 87
+OGS 1999, 87
+
+25.06.1999
+28.10.2010
+25.06.1999
+14.10.2005
+25.06.1999
+25.06.1999
+25.06.1999
+05.12.2018
 04.12.2008
 25.06.1999
 25.06.1999
@@ -14919,6 +15772,14 @@ Art. 248
 04.12.2008
 27.05.2015
 
+01.01.2001
+01.01.2011
+01.01.2001
+01.01.2006
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2019
 01.01.2009
 01.01.2001
 01.01.2001
@@ -14926,6 +15787,14 @@ Art. 248
 01.01.2009
 01.01.2016
 
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -14933,6 +15802,14 @@ eingefügt
 totalrevidiert
 geändert
 
+OGS 1999, 87
+OGS 2010, 64
+OGS 1999, 87
+OGS 2005, 92
+OGS 1999, 87
+OGS 1999, 87
+OGS 1999, 87
+OGS 2018, 42
 OGS 2008, 104
 OGS 1999, 87
 OGS 1999, 87
@@ -14960,12 +15837,6 @@ OGS 2000, 59
 25.06.1999
 03.05.2012
 25.06.1999
-25.06.1999
-25.06.1999
-25.06.1999
-14.10.2005
-04.12.2008
-21.09.2000
 
 01.01.2011
 01.01.2001
@@ -14979,12 +15850,6 @@ OGS 2000, 59
 01.01.2001
 01.01.2013
 01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2006
-01.01.2009
-01.01.2001
 
 Titel geändert
 geändert
@@ -14995,12 +15860,6 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
 geändert
 geändert
 geändert
@@ -15017,69 +15876,8 @@ OGS 2012, 29
 OGS 1999, 87
 OGS 2012, 29
 OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 2005, 92
-OGS 2008, 104
-OGS 2000, 59
 
-25.06.1999
-
-01.01.2001
-
-aufgehoben
-
-OGS 1999, 87
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 30
-
-25.06.1999
-27.05.2015
-25.06.1999
-25.06.1999
-25.06.1999
-27.05.2015
-14.10.2005
-27.05.2015
-25.06.1999
-
-01.01.2001
-01.01.2016
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2016
-01.01.2006
-01.01.2016
-01.01.2001
-
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-
-OGS 1999, 87
-OGS 2015, 30
-OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 2015, 30
-OGS 2005, 92
-OGS 2015, 30
-OGS 1999, 87
-177
+186
 
 641.4
 
@@ -15093,6 +15891,26 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 240 Abs. 2
+Art. 242 Abs. 1
+Art. 243
+Art. 243 Abs. 1
+Art. 243 Abs. 1
+Art. 244 Abs. 1,
+a.
+Art. 244 Abs. 1,
+b.
+Art. 244 Abs. 1,
+c.
+Art. 246 Abs. 1
+Art. 246 Abs. 3
+Art. 246 Abs. 4
+Art. 246 Abs. 5
+Art. 247
+Art. 247 Abs. 2
+Art. 247 Abs. 3
+Art. 247 Abs. 3
+Art. 248
 Art. 248
 Art. 249
 Art. 249 Abs. 4
@@ -15114,27 +15932,60 @@ Art. 255 Abs. 3
 Art. 256 Abs. 2
 Art. 256 Abs. 2
 Art. 256 Abs. 3
-Art. 256 Abs. 3
-Art. 256 Abs. 4
-Art. 257 Abs. 1
-Art. 257 Abs. 1
-Art. 258 Abs. 3
-Art. 258 Abs. 3
-Art. 259 Abs. 2
-Art. 261
-Art. 262
-Art. 262 Abs. 1
-Art. 262 Abs. 1
-Art. 262 Abs. 1
-Art. 262 Abs. 2
-Art. 264 Abs. 3
-Art. 264 Abs. 3
-Art. 264 Abs. 4
-Art. 266 Abs. 3
-Art. 267 Abs. 1
-Art. 267 Abs. 4
-Art. 268
 
+25.06.1999
+25.06.1999
+25.06.1999
+14.10.2005
+04.12.2008
+21.09.2000
+
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2006
+01.01.2009
+01.01.2001
+
+aufgehoben
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+
+OGS 1999, 87
+OGS 1999, 87
+OGS 1999, 87
+OGS 2005, 92
+OGS 2008, 104
+OGS 2000, 59
+
+25.06.1999
+
+01.01.2001
+
+aufgehoben
+
+OGS 1999, 87
+
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 30
+
+25.06.1999
+27.05.2015
+25.06.1999
+25.06.1999
+25.06.1999
+27.05.2015
+14.10.2005
+27.05.2015
+25.06.1999
 14.10.2005
 25.06.1999
 14.10.2005
@@ -15156,27 +16007,16 @@ Art. 268
 25.06.1999
 21.09.2000
 25.06.1999
-21.09.2000
-21.09.2000
-25.06.1999
-05.12.2018
-25.11.2008
-21.05.2010
-14.10.2005
-25.06.1999
-21.09.2000
-16.04.2014
-14.04.2016
-01.12.2016
-16.04.2014
-21.09.2000
-28.10.2010
-28.10.2010
-28.10.2010
-28.10.2010
-28.10.2010
-14.10.2005
 
+01.01.2001
+01.01.2016
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2016
+01.01.2006
+01.01.2016
+01.01.2001
 01.01.2006
 01.01.2001
 01.01.2006
@@ -15198,27 +16038,16 @@ Art. 268
 01.01.2001
 01.01.2001
 01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2019
-01.01.2009
-01.01.2011
-01.01.2006
-01.01.2001
-01.01.2001
-01.01.2017
-01.01.2017
-01.06.2017
-01.01.2017
-01.01.2001
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2006
 
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
 totalrevidiert
 totalrevidiert
 geändert
@@ -15240,27 +16069,16 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
 
+OGS 1999, 87
+OGS 2015, 30
+OGS 1999, 87
+OGS 1999, 87
+OGS 1999, 87
+OGS 2015, 30
+OGS 2005, 92
+OGS 2015, 30
+OGS 1999, 87
 OGS 2005, 92
 OGS 1999, 87
 OGS 2005, 92
@@ -15282,28 +16100,7 @@ OGS 2010, 33
 OGS 1999, 87
 OGS 2000, 59
 OGS 1999, 87
-OGS 2000, 59
-OGS 2000, 59
-OGS 1999, 87
-OGS 2018, 42
-OGS 2008, 98
-OGS 2010, 33
-OGS 2005, 92
-OGS 1999, 87
-OGS 2000, 59
-OGS 2014, 50
-OGS 2016, 68
-OGS 2016, 79
-OGS 2014, 50
-OGS 2000, 59
-OGS 2010, 64
-OGS 2010, 64
-OGS 2010, 64
-OGS 2010, 64
-OGS 2010, 64
-OGS 2005, 92
-
-178
+187
 
 641.4
 
@@ -15317,6 +16114,26 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 256 Abs. 3
+Art. 256 Abs. 4
+Art. 257 Abs. 1
+Art. 257 Abs. 1
+Art. 258 Abs. 3
+Art. 258 Abs. 3
+Art. 259 Abs. 2
+Art. 261
+Art. 262
+Art. 262 Abs. 1
+Art. 262 Abs. 1
+Art. 262 Abs. 1
+Art. 262 Abs. 2
+Art. 264 Abs. 3
+Art. 264 Abs. 3
+Art. 264 Abs. 4
+Art. 266 Abs. 3
+Art. 267 Abs. 1
+Art. 267 Abs. 4
+Art. 268
 Art. 269
 Art. 269 Abs. 1
 Art. 270
@@ -15338,45 +16155,105 @@ Art. 289 Abs. 1
 Art. 289 Abs. 3
 Art. 290
 Art. 290 Abs. 1
-Art. 290 Abs. 1
-Art. 290 Abs. 3
-Art. 292 Abs. 1
-Art. 292 Abs. 2
-Titel 10.2.
-Art. 295
-Titel 10.3.
-Titel 10.3.
-Titel 10.4.
-Titel 10.4.
-Art. 305
-Art. 305
-Art. 306
-Art. 306 Abs. 3
-Art. 307
-Titel 10.5.
-Art. 308
-Art. 309
-Art. 310
-Art. 311
 
+21.09.2000
+21.09.2000
+25.06.1999
+05.12.2018
+25.11.2008
+21.05.2010
+14.10.2005
+25.06.1999
+21.09.2000
+16.04.2014
+14.04.2016
+01.12.2016
+16.04.2014
+21.09.2000
+28.10.2010
+28.10.2010
+28.10.2010
+28.10.2010
+28.10.2010
+14.10.2005
 04.12.2008
 27.10.2017
 28.10.2010
 28.10.2010
 05.12.2018
 
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2019
+01.01.2009
+01.01.2011
+01.01.2006
+01.01.2001
+01.01.2001
+01.01.2017
+01.01.2017
+01.06.2017
+01.01.2017
+01.01.2001
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2006
 01.01.2009
 01.01.2018
 01.01.2011
 01.01.2011
 01.01.2019
 
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
 totalrevidiert
 geändert
 Titel geändert
 eingefügt
 geändert
 
+OGS 2000, 59
+OGS 2000, 59
+OGS 1999, 87
+OGS 2018, 42
+OGS 2008, 98
+OGS 2010, 33
+OGS 2005, 92
+OGS 1999, 87
+OGS 2000, 59
+OGS 2014, 50
+OGS 2016, 68
+OGS 2016, 79
+OGS 2014, 50
+OGS 2000, 59
+OGS 2010, 64
+OGS 2010, 64
+OGS 2010, 64
+OGS 2010, 64
+OGS 2010, 64
+OGS 2005, 92
 OGS 2008, 104
 OGS 2017, 50
 OGS 2010, 64
@@ -15398,26 +16275,6 @@ OGS 2018, 42
 28.10.2010
 21.09.2000
 14.10.2005
-05.12.2018
-28.10.2010
-05.12.2018
-05.12.2018
-14.10.2005
-14.10.2005
-25.06.1999
-21.09.2000
-25.06.1999
-21.09.2000
-25.06.1999
-21.09.2000
-25.06.1999
-14.10.2005
-25.06.1999
-21.09.2000
-21.09.2000
-21.09.2000
-21.09.2000
-21.09.2000
 
 01.01.2019
 01.01.2001
@@ -15434,26 +16291,6 @@ OGS 2018, 42
 01.01.2011
 01.01.2001
 01.01.2007
-01.01.2019
-01.01.2011
-01.01.2019
-01.01.2019
-01.01.2006
-01.01.2006
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2006
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
 
 geändert
 totalrevidiert
@@ -15470,26 +16307,6 @@ geändert
 eingefügt
 totalrevidiert
 geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-Titel geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 OGS 2018, 42
 OGS 1999, 87
@@ -15506,27 +16323,8 @@ OGS 2018, 42
 OGS 2010, 64
 OGS 2000, 59
 OGS 2005, 61
-OGS 2018, 42
-OGS 2010, 64
-OGS 2018, 42
-OGS 2018, 42
-OGS 2005, 92
-OGS 2005, 92
-OGS 1999, 87
-OGS 2000, 59
-OGS 1999, 87
-OGS 2000, 59
-OGS 1999, 87
-OGS 2000, 59
-OGS 1999, 87
-OGS 2005, 92
-OGS 1999, 87
-OGS 2000, 59
-OGS 2000, 59
-OGS 2000, 59
-OGS 2000, 59
-OGS 2000, 59
-179
+
+188
 
 641.4
 
@@ -15540,6 +16338,26 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 290 Abs. 1
+Art. 290 Abs. 3
+Art. 292 Abs. 1
+Art. 292 Abs. 2
+Titel 10.2.
+Art. 295
+Titel 10.3.
+Titel 10.3.
+Titel 10.4.
+Titel 10.4.
+Art. 305
+Art. 305
+Art. 306
+Art. 306 Abs. 3
+Art. 307
+Titel 10.5.
+Art. 308
+Art. 309
+Art. 310
+Art. 311
 Art. 312
 Titel 10.6.
 Art. 313
@@ -15561,11 +16379,27 @@ Titel 10.7.
 Art. 321
 Titel 10.8.
 Art. 322
-Titel 10.9.
-Art. 323
-Titel 10.10
-Art. 324
 
+05.12.2018
+28.10.2010
+05.12.2018
+05.12.2018
+14.10.2005
+14.10.2005
+25.06.1999
+21.09.2000
+25.06.1999
+21.09.2000
+25.06.1999
+21.09.2000
+25.06.1999
+14.10.2005
+25.06.1999
+21.09.2000
+21.09.2000
+21.09.2000
+21.09.2000
+21.09.2000
 21.09.2000
 14.10.2005
 14.10.2005
@@ -15587,11 +16421,27 @@ Art. 324
 28.10.2010
 27.05.2015
 27.05.2015
-14.04.2016
-14.04.2016
-05.12.2018
-05.12.2018
 
+01.01.2019
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2006
+01.01.2006
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2006
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.2001
 01.01.2006
 01.01.2006
@@ -15613,11 +16463,27 @@ Art. 324
 01.01.2011
 01.01.2016
 01.01.2016
-01.01.2017
-01.01.2017
-01.01.2019
-01.01.2019
 
+geändert
+eingefügt
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -15639,11 +16505,27 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
+OGS 2018, 42
+OGS 2010, 64
+OGS 2018, 42
+OGS 2018, 42
+OGS 2005, 92
+OGS 2005, 92
+OGS 1999, 87
+OGS 2000, 59
+OGS 1999, 87
+OGS 2000, 59
+OGS 1999, 87
+OGS 2000, 59
+OGS 1999, 87
+OGS 2005, 92
+OGS 1999, 87
+OGS 2000, 59
+OGS 2000, 59
+OGS 2000, 59
+OGS 2000, 59
+OGS 2000, 59
 OGS 2000, 59
 OGS 2005, 92
 OGS 2005, 92
@@ -15665,9 +16547,58 @@ OGS 2010, 64
 OGS 2010, 64
 OGS 2015, 30
 OGS 2015, 30
-OGS 2016, 68
-OGS 2016, 68
-OGS 2018, 42
-OGS 2018, 42
+189
 
-180
+641.4
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Titel 10.9.
+Art. 323
+Titel 10.10
+Art. 324
+Titel 10.11
+Art. 325
+Art. 326
+
+14.04.2016
+14.04.2016
+05.12.2018
+05.12.2018
+28.06.2019
+28.06.2019
+28.06.2019
+
+01.01.2017
+01.01.2017
+01.01.2019
+01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+OGS 2016, 68
+OGS 2016, 68
+OGS 2018, 42
+OGS 2018, 42
+OGS 2019, 43
+OGS 2019, 43
+OGS 2019, 43
+
+190
