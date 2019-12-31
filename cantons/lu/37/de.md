@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/3351/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/3508/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.01.2019)
+vom 06.05.2003 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -114,6 +114,7 @@ beschliesst:
 
 - a. rechtsetzende Vorarbeiten in den Rechtsgebieten Verfassungsrecht, soweit nicht andere Departemente oder die Staatskanzlei zuständig sind, Organisationsrecht, Datenschutzrecht , Zivilrecht, Zivilprozessrecht, Verwaltungsrechtspflege, Strafrecht und Strafprozessrecht,
 - b. Instruktion der Rechtsmittelentscheide des Regierungsrates, welche Beschwerden oder Entscheide anderer Departemente betreffen,
+- b<sup>bis</sup>. \* Koordination allgemeine Aussenbeziehungen des Kantons,
 - c. \* …
 - d. \* …
 - e. \* …
@@ -143,7 +144,7 @@ beschliesst:
 
 - a. Sekretariat des Regierungsrates,
 - b. Sekretariat des Kantonsrates[^3],
-- b<sup>bis</sup>. \* Koordination allgemeine Aussenbeziehungen des Kantons,
+- b<sup>bis</sup>. \* …
 - c. Rechtsdienst für den Regierungsrat und den Kantonsrat,
 - d. Informationsdienst für den Regierungsrat und den Kantonsrat,
 - e. Koordination von departementsübergreifenden Geschäften gemäss besonderen Weisungen des Regierungsrates,
@@ -234,6 +235,7 @@ G 2003 127
 | § 4 Abs. 1, i. | 15.06.2007 | 01.01.2008 | aufgehoben | G 2007 208 |
 | § 5 | 05.06.2007 | 01.01.2008 | geändert | G 2007 177 |
 | § 5 Abs. 1, b. | 30.08.2011 | 01.09.2011 | eingefügt | G 2011 235 |
+| § 6 Abs. 1, b<sup>bis</sup>. | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-057 |
 | § 6 Abs. 1, c. | 01.09.2015 | 01.10.2015 | aufgehoben | G 2015 224 |
 | § 6 Abs. 1, d. | 01.09.2015 | 01.10.2015 | aufgehoben | G 2015 224 |
 | § 6 Abs. 1, e. | 06.12.2011 | 01.01.2012 | eingefügt | G 2011 380 |
@@ -241,6 +243,7 @@ G 2003 127
 | § 6 Abs. 1, g. | 16.03.2007 | 01.07.2007 | geändert | G 2007 33 |
 | § 6 Abs. 1, j. | 29.11.2005 | 01.01.2006 | geändert | G 2005 404 |
 | § 7 Abs. 1, b<sup>bis</sup>. | 01.09.2015 | 01.10.2015 | eingefügt | G 2015 224 |
+| § 7 Abs. 1, b<sup>bis</sup>. | 19.11.2019 | 01.01.2020 | aufgehoben | G 2019-057 |
 | § 8 Abs. 1, a. | 13.02.2004 | 01.04.2004 | geändert | G 2004 76 |
 | § 8 Abs. 1, a., 3. | 29.10.2013 | 01.01.2014 | geändert | G 2013 567 |
 | § 8 Abs. 1, a., 6. | 05.06.2007 | 01.01.2008 | aufgehoben | G 2007 177 |
@@ -323,6 +326,8 @@ G 2003 127
 | 30.08.2016 | 01.01.2017 | § 8 Abs. 1, d., 4<sup>bis</sup>. | eingefügt | G 2016-38 |
 | 14.03.2017 | 01.04.2017 | § 8 Abs. 1, e., 2. | geändert | G 2017-049 |
 | 20.11.2018 | 01.01.2019 | § 8 Abs. 1, d., 5. | aufgehoben | G 2018-075 |
+| 19.11.2019 | 01.01.2020 | § 6 Abs. 1, b<sup>bis</sup>. | eingefügt | G 2019-057 |
+| 19.11.2019 | 01.01.2020 | § 7 Abs. 1, b<sup>bis</sup>. | aufgehoben | G 2019-057 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 20
