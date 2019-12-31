@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/780"
 title: "Verordnung vom 14. November 2018 über den Notfallschutz in der Umgebung von Kernanlagen (Notfallschutzverordnung, NFSV)"
 short: "NFSV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-780-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-780-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Notfallschutz in der Umgebung von Kernanlagen
 (Notfallschutzverordnung, NFSV)
-vom 14. November 2018 (Stand am 1. Januar 2019)
+vom 14. November 2018 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 4 und 101 Absatz 1 des Kernenergiegesetzes
@@ -636,16 +636,14 @@ angepasste Alarmierung durchgeführt werden.
 
 Kernenergie
 
-Anhang 3
+Anhang 310
 (Art. 3 Abs. 2)
 
-Gemeinden der Notfallschutzzonen 1 und 2 einschliesslich
-der Gefahrensektoren
-Bezeichnungen der Kernkraftwerke (KKW):
-B/L – Beznau/Leibstadt
-G – Gösgen
-M – Mühleberg
-Zone 2 Gefahrensektoren
+Gemeinden der Zonen 1 und 2 inklusive der Gefahrensektoren
+Bezeichnungen der Kernkraftwerke:
+
+Bezirk
+KKW
 
 Aarau
 
@@ -687,21 +685,14 @@ FR
 
 M
 
-X
-
-X
-
-Altishofen
+Altishofen (ohne ehem.
+Gde. Ebersecken)11
 
 Willisau
 
 LU
 
 G
-
-X
-
-X
 
 Ammerswil
 
@@ -727,14 +718,6 @@ BL
 
 G
 
-Attelwil
-
-Zofingen
-
-AG
-
-G
-
 Auenstein
 
 Brugg
@@ -743,32 +726,7 @@ AG
 
 B/L
 
-Zone 1
-
-KKW
-
-Bezirk
-Kanton
-
-Gemeinde
-
-1
-
-2
-
-X
-
-X
-
-3
-
-X
-
-X
-
-X
-
-X
+Auenstein
 
 Brugg
 
@@ -790,37 +748,13 @@ Dielsdorf
 
 ZH
 
-B/L
-
-X
-
-X
-
 Bad Zurzach
 
 Zurzach
 
-AG
-
-B/L
-
-X
-
-X
-
-X
-
 Baden
 
 Baden
-
-AG
-
-B/L
-
-X
-
-X
 
 Baldingen
 
@@ -829,18 +763,6 @@ Zurzach
 AG
 
 B/L
-
-X
-
-X
-
-Barberêche
-
-See/du Lac
-
-FR
-
-M
 
 Bargen (BE)
 
@@ -866,52 +788,93 @@ BE
 
 M
 
-Belp
-
-Bern-Mittelland
-
-BE
-
-M
+10
+11
 
 12
 
-X
+Zone 1
+
+Gemeinde
+
+Kanton
+
+B/L – Beznau/Leibstadt
+G – Gösgen
+M – Mühleberg
+Zone 2 Gefahrensektoren
+1
+
+2
 
 X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-Auenstein
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+3
 
 6
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+B/L
+
+X
+
+X
+
+AG
+
+B/L
+
+X
+
+X
+
+X
+
+AG
+
+B/L
+
+X
+
+X
 
 X
 
@@ -930,7 +893,6 @@ X
 4
 
 X
-
 X
 
 X
@@ -940,11 +902,27 @@ X
 X
 
 X
+
+X
+
+X
+
+Fassung gemäss Ziff. I der V des ENSI vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3881).
+Fusion der Gemeinden Altishofen und Ebersecken
 
 732.33
 
 Bezirk
 KKW
+
+Belp
+
+Bern-Mittelland
+
+BE
+
+M
 
 Bennwil
 
@@ -994,21 +972,40 @@ SO
 
 M
 
-Birmenstorf (AG)
+Zone 1
 
-Baden
+Gemeinde
+
+Kanton
+
+Notfallschutzverordnung
+
+Zone 2 Gefahrensektoren
+1
+
+2
+
+X
+
+X
+
+3
 
 AG
 
 B/L
 
-Birr
+X
 
-Brugg
+X
 
 AG
 
 B/L
+
+X
+
+X
 
 Birr
 
@@ -1017,6 +1014,10 @@ Brugg
 AG
 
 G
+
+X
+
+X
 
 Birrhard
 
@@ -1066,6 +1067,10 @@ BE
 
 M
 
+X
+
+X
+
 Boningen
 
 Olten
@@ -1086,10 +1091,6 @@ X
 
 X
 
-X
-
-X
-
 Boppelsen
 
 Dielsdorf
@@ -1097,6 +1098,10 @@ Dielsdorf
 ZH
 
 B/L
+
+X
+
+X
 
 Bösingen
 
@@ -1122,69 +1127,15 @@ AG
 
 G
 
-Zone 1
-
-Gemeinde
-
-Kanton
-
-Notfallschutzverordnung
-
-Zone 2 Gefahrensektoren
-1
-
-2
-
-3
-
-4
-
-5
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+Bottenwil
 
 Zofingen
 
 AG
 
 G
+
+Böttstein
 
 Zurzach
 
@@ -1228,17 +1179,20 @@ AG
 
 G
 
-X
-
-X
-
-X
-
-Brugg
+Brugg (nur ehem. Gde.
 
 Brugg
 
 AG
+
+G
+
+12
+
+X
+X
+
+Baden
 
 B/L
 
@@ -1246,7 +1200,87 @@ X
 
 X
 
+Brugg
+
+AG
+
 X
+
+6
+
+X
+
+Birr
+
+Brugg
+
+5
+
+X
+
+Birmenstorf (AG)
+
+Brugg3
+
+4
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+X
+X
+
+12
+
+X
+X3
+
+X
+
+X
+
+Die ehemalige Gemeinde Schinznach-Bad ist nur den Sektoren 3 und 4 zugeordnet
+
+13
+
+732.33
 
 Brügg
 
@@ -1264,11 +1298,52 @@ AG
 
 B/L
 
+Zone 1
+
+KKW
+
+Bezirk
+Kanton
+
+Gemeinde
+
+Kernenergie
+
+Zone 2 Gefahrensektoren
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+X
+
+X
+
+Schinznach-Bad)13
+
+X
+X
+
+X
+
+X
+
+Brunegg
+
 Lenzburg
 
 AG
 
 G
+
+Brüttelen
 
 Seeland
 
@@ -1280,63 +1355,6 @@ X
 
 X
 
-Böttstein
-
-Brüttelen
-
-X
-
-X
-
-Bottenwil
-
-Brunegg
-
-X
-X
-
-X
-
-X
-
-6
-
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-13
-
-732.33
-
-Bezirk
-KKW
-
 Bubendorf
 
 Liestal
@@ -1344,6 +1362,10 @@ Liestal
 BL
 
 G
+
+X
+
+X
 
 Buchs (AG)
 
@@ -1353,6 +1375,14 @@ AG
 
 G
 
+X
+
+X
+
+X
+
+X
+
 Buckten
 
 Sissach
@@ -1360,38 +1390,6 @@ Sissach
 BL
 
 G
-
-Zone 1
-
-Gemeinde
-
-Kanton
-
-Kernenergie
-
-Zone 2 Gefahrensektoren
-1
-
-X
-
-2
-
-3
-
-4
-
-5
-
-X
-
-X
-
-X
-
-6
-
-X
-X
 
 X
 
@@ -1404,6 +1402,8 @@ Seeland
 BE
 
 M
+
+X
 
 X
 
@@ -1429,10 +1429,6 @@ LU
 
 G
 
-X
-
-X
-
 Buus
 
 Sissach
@@ -1440,6 +1436,10 @@ Sissach
 BL
 
 G
+
+X
+
+X
 
 Clavaleyres
 
@@ -1449,26 +1449,25 @@ BE
 
 M
 
+X
+
+X
+
+X
+
+X
+
 Cornaux
 
-Littoral10
+Littoral
 
 NE
 
 M
 
-X
-
-X
-
-X
-
-X
-X
-
 Courgevaux
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -1478,9 +1477,9 @@ X
 
 X
 
-Courtepin11
+Courtepin
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -1492,7 +1491,7 @@ X
 
 Cressier (FR)
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -1504,7 +1503,7 @@ X
 
 Cressier (NE)
 
-Littoral12
+Littoral
 
 NE
 
@@ -1558,13 +1557,17 @@ AG
 
 G
 
-X
-X
-X
+Diegten
+
+Waldenburg
 
 BL
 
 G
+
+Dielsdorf
+
+Dielsdorf
 
 ZH
 
@@ -1582,9 +1585,63 @@ M
 
 X
 
+Diepflingen
+
+Sissach
+
 BL
 
 G
+
+13
+
+14
+
+Fusion der Gemeinden Brugg und Schinznach-Bad
+
+X
+
+X
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
+X
+
+X
+
+732.33
+
+Bezirk
+KKW
+
+Diessbach bei Büren
+
+Seeland
 
 BE
 
@@ -1606,101 +1663,24 @@ BE
 
 M
 
-Düdingen
+Zone 1
+
+Gemeinde
+
+Kanton
+
+Notfallschutzverordnung
+
+Zone 2 Gefahrensektoren
+1
+
+2
 
 Sense
 
 FR
 
 M
-
-10
-11
-12
-
-14
-
-X
-
-X
-
-Waldenburg
-
-Sissach
-
-X
-X
-
-Dielsdorf
-
-Seeland
-
-X
-
-X
-
-Dielsdorf
-
-Diessbach bei Büren
-
-X
-
-X
-
-X
-
-Diegten
-
-Diepflingen
-
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Neue Gliederung in Regionen
-Fusion der Gemeinden Barberêche, Courtepin, Villarepos und Wallenried
-Neue Gliederung in Regionen
-
-732.33
-
-Gemeinde
-
-Bezirk
-Kanton
-
-KKW
-
-Zone 1
-
-Notfallschutzverordnung
-
-Zone 2 Gefahrensektoren
 
 Dulliken
 
@@ -1709,8 +1689,6 @@ Olten
 SO
 
 G
-
-X
 
 Dürrenäsch
 
@@ -1756,30 +1734,6 @@ X
 
 X
 
-X
-
-X
-
-1
-
-2
-
-X
-
-X
-
-3
-
-4
-
-X
-
-X
-
-5
-
-X
-
 Ehrendingen
 
 Baden
@@ -1788,6 +1742,10 @@ AG
 
 B/L
 
+X
+
+X
+
 Eiken
 
 Laufenburg
@@ -1821,16 +1779,13 @@ AG
 G
 
 X
-
-Endingen
+X
 
 Zurzach
 
 AG
 
 B/L
-
-X
 
 Ennetbaden
 
@@ -1856,25 +1811,61 @@ BE
 
 M
 
-X
-X
+4
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
+5
 
 6
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Düdingen
+
+Endingen
+
+3
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
 
 X
 X
@@ -1945,7 +1936,7 @@ SO
 
 G
 
-Evilard/Leubringen
+Evilard / Leubringen
 
 Biel/Bienne
 
@@ -1961,14 +1952,48 @@ VD
 
 M
 
-Ferenbalm (nur Weiler
-Haselhof)
+Ferenbalm
+(nur Weiler Haselhof)
 
 Bern-Mittelland
 
 BE
 
 M
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+15
+
+732.33
 
 Ferenbalm (ohne
 Weiler Haselhof)
@@ -1995,58 +2020,6 @@ AG
 
 B/L
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-15
-
-732.33
-
-Bezirk
-KKW
-
 Fislisbach
 
 Baden
@@ -2057,7 +2030,7 @@ B/L
 
 Fräschels
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -2073,35 +2046,23 @@ M
 
 Zone 1
 
-Gemeinde
+KKW
 
+Bezirk
 Kanton
+
+Gemeinde
 
 Kernenergie
 
 Zone 2 Gefahrensektoren
 1
 
+X
+
 2
 
 3
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
 
 4
 
@@ -2110,6 +2071,38 @@ X
 X
 
 X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 X
 
 Freiburg
@@ -2162,7 +2155,7 @@ B/L
 
 Galmiz
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -2222,7 +2215,7 @@ G
 
 Gempenach
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -2244,34 +2237,21 @@ AG
 
 G
 
-Golaten
+Gontenschwil
 
-Bern-Mittelland
+Kulm
 
-BE
-
-M
-
-X
-
-X
-X
-
-X
-
-X
-
-X
+AG
 
 G
 
-X
+Granges-Paccot
 
-X
+La Sarine
 
-X
+FR
 
-X
+M
 
 Gränichen
 
@@ -2280,7 +2260,22 @@ Aarau
 AG
 
 G
+
+Greng
+
+See / du Lac
+
+FR
+
 M
+
+Gretzenbach
+
+Olten
+
+SO
+
+G
 
 Grossaffoltern
 
@@ -2306,102 +2301,13 @@ BE
 
 M
 
-Gurmels
-
-See/du Lac
-
-FR
-
-M
-
-Habsburg
-
-Brugg
-
-AG
-
-B/L
-
-Habsburg
-
-Brugg
-
-AG
-
-G
-
 16
-
-X
-
-X
-
-M
-
-G
-
-X
-
-X
-X
-
-AG
-
-FR
-
-X
-
-X
-
-FR
-
-SO
-
-X
-
-X
-
-Kulm
-
-See/du Lac
-
-X
-X
-
-La Sarine
-
-Olten
-
-X
-X
-
-Granges-Paccot
-
-Gretzenbach
-
-X
-X
-
-Gontenschwil
-
-Greng
 
 6
 
 X
 
 X
-X
-
-X
-
-X
-X
-
-X
-
-X
-X
 
 X
 
@@ -2412,7 +2318,43 @@ X
 X
 
 X
+X
 
+X
+X
+
+X
+
+X
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
 X
 
 X
@@ -2434,11 +2376,51 @@ X
 Bezirk
 KKW
 
+2
+
+3
+
 4
 
 5
 
-6
+Gurmels
+
+See / du Lac
+
+FR
+
+M
+
+X
+
+X
+
+X
+
+X
+
+Habsburg
+
+Brugg
+
+AG
+
+B/L
+
+X
+
+X
+
+X
+
+Habsburg
+
+Brugg
+
+AG
+
+G
 
 Häfelfingen
 
@@ -2447,8 +2429,6 @@ Sissach
 BL
 
 G
-
-X
 
 X
 
@@ -2523,13 +2503,9 @@ Zone 2 Gefahrensektoren
 
 X
 
-2
-
-3
-
 X
 
-Hausen (AG)
+X
 
 Brugg
 
@@ -2607,8 +2583,6 @@ X
 
 X
 
-X
-
 Hersberg
 
 Liestal
@@ -2645,6 +2619,8 @@ G
 
 X
 
+X
+
 Holderbank (AG)
 
 Lenzburg
@@ -2660,6 +2636,10 @@ Lenzburg
 AG
 
 G
+
+X
+
+X
 
 Holderbank (SO)
 
@@ -2742,30 +2722,6 @@ M
 X
 
 X
-
-Itingen
-
-Sissach
-
-BL
-
-G
-
-X
-
-X
-
-Ittigen
-
-Bern-Mittelland
-
-BE
-
-M
-
-X
-
-X
 X
 
 X
@@ -2777,7 +2733,11 @@ X
 
 X
 
+Hausen (AG)
+
 X
+
+6
 
 X
 
@@ -2802,7 +2762,6 @@ X
 X
 
 X
-
 X
 
 X
@@ -2814,15 +2773,33 @@ X
 Bezirk
 KKW
 
-Jegenstorf (nur ehem.
-Gde. Ballmoos
-u. Scheunen)
+Itingen
+
+Sissach
+
+BL
+
+G
+
+Ittigen
 
 Bern-Mittelland
 
 BE
 
 M
+
+X
+
+Jegenstorf
+(nur ehem. Gde. Ballmoos u. Scheunen)
+
+Bern-Mittelland
+BE
+
+M
+
+X
 
 Jens
 
@@ -2856,7 +2833,8 @@ AG
 
 G
 
-Kallnach
+Kallnach (nur ehem.
+Gde Kallnach)
 
 Seeland
 
@@ -2864,11 +2842,14 @@ BE
 
 M
 
-X
+Kallnach (nur ehem.
+Gde Golaten)
 
-X
+Seeland
 
-X
+BE
+
+M
 
 Känerkinden
 
@@ -2876,25 +2857,11 @@ Sissach
 
 BL
 
-G
-
-X
-
-X
-
-X
-
 Kappel (SO)
 
 Olten
 
 SO
-
-G
-
-X
-
-X
 
 Kappelen
 
@@ -2914,7 +2881,7 @@ M
 
 Kerzers
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -2952,6 +2919,10 @@ AG
 
 B/L
 
+X
+
+X
+
 Kirchleerau
 
 Zofingen
@@ -2959,6 +2930,100 @@ Zofingen
 AG
 
 G
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Zone 1
+
+Gemeinde
+
+Kanton
+
+Kernenergie
+
+Zone 2 Gefahrensektoren
+1
+
+2
+
+4
+
+5
+
+6
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+G
+
+X
+
+X
+
+X
+
+G
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 Kirchlindach
 
@@ -2970,7 +3035,7 @@ M
 
 Kleinbösingen
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -3008,6 +3073,10 @@ AG
 
 G
 
+X
+
+X
+
 Köniz
 
 Bern-Mittelland
@@ -3015,6 +3084,10 @@ Bern-Mittelland
 BE
 
 M
+
+X
+
+X
 
 Kriechenwil
 
@@ -3032,6 +3105,42 @@ AG
 
 G
 
+18
+
+3
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+732.33
+
+Bezirk
+KKW
+
 La Neuveville
 
 Berner Jura
@@ -3039,127 +3148,6 @@ Berner Jura
 BE
 
 M
-
-18
-
-Zone 1
-
-Gemeinde
-
-Kanton
-
-Kernenergie
-
-Zone 2 Gefahrensektoren
-1
-
-2
-
-3
-
-4
-
-5
-
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-6
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-732.33
-
-Bezirk
-KKW
 
 La Sonnaz
 
@@ -3171,7 +3159,7 @@ M
 
 La Tène
 
-Littoral13
+Littoral
 
 NE
 
@@ -3193,9 +3181,26 @@ X
 
 X
 
+Langenbruck
+
+Waldenburg
+
+BL
+
+G
+
 X
 
 X
+
+Langenthal (nur ehem.
+Gde. Untersteckholz)
+
+Oberaargau
+
+BE
+
+G
 
 Zone 1
 
@@ -3210,22 +3215,23 @@ Zone 2 Gefahrensektoren
 
 2
 
-Langenbruck
+3
 
-Waldenburg
+X
 
-BL
+X
 
-G
+4
 
-Langenthal (nur ehem.
-Gde. Untersteckholz)
+5
 
-Oberaargau
+X
 
-BE
+X
 
-G
+X
+
+X
 
 Läufelfingen
 
@@ -3235,6 +3241,10 @@ BL
 
 G
 
+X
+
+X
+
 Laufenburg
 
 Laufenburg
@@ -3242,6 +3252,10 @@ Laufenburg
 AG
 
 B/L
+
+X
+
+X
 
 Laupen
 
@@ -3261,7 +3275,7 @@ G
 
 Le Landeron
 
-Littoral14
+Littoral
 
 NE
 
@@ -3275,7 +3289,14 @@ AG
 
 B/L
 
-Leimbach (AG)
+X
+
+X
+
+X
+X
+
+X
 
 Kulm
 
@@ -3283,13 +3304,21 @@ AG
 
 G
 
-Lengnau (AG)
+X
+
+X
 
 Zurzach
 
 AG
 
 B/L
+
+X
+
+X
+
+X
 
 Lenzburg
 
@@ -3298,6 +3327,10 @@ Lenzburg
 AG
 
 G
+
+X
+
+X
 
 Leuggern
 
@@ -3325,52 +3358,15 @@ Waldenburg
 
 BL
 
-Ligerz
-
-Biel/Bienne
-
-Lostorf
-Lupfig15
-Lupfig16
-
-3
-
-4
-
-X
-
-X
-
-X
-
-X
-
-X
-
-5
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
 G
 
 X
 
 X
+
+Ligerz
+
+Biel/Bienne
 
 BE
 
@@ -3379,6 +3375,8 @@ M
 X
 
 X
+
+Lostorf
 
 Gösgen
 
@@ -3386,11 +3384,15 @@ SO
 
 G
 
+Lupfig
+
 Brugg
 
 AG
 
 B/L
+
+Lupfig
 
 Brugg
 
@@ -3398,15 +3400,11 @@ AG
 
 G
 
-Lüscherz
-
 Seeland
 
 BE
 
 M
-
-Lyss
 
 Seeland
 
@@ -3438,81 +3436,6 @@ BL
 
 G
 
-13
-14
-15
-16
-
-6
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Neue Gliederung in Regionen
-Neue Gliederung in Regionen
-Fusion der Gemeinden Scherz und Lupfig
-Fusion der Gemeinden Scherz und Lupfig
-
-19
-
-732.33
-
-Gemeinde
-
-Bezirk
-Kanton
-
-KKW
-
-Zone 1
-
-Kernenergie
-
-Zone 2 Gefahrensektoren
-
 Mandach
 
 Brugg
@@ -3521,8 +3444,6 @@ AG
 
 B/L
 
-X
-
 Meienried
 
 Seeland
@@ -3530,6 +3451,66 @@ Seeland
 BE
 
 M
+
+X
+
+X
+
+Lengnau (AG)
+
+Lyss
+
+X
+
+X
+
+Leimbach (AG)
+
+Lüscherz
+
+6
+
+X
+
+X
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+19
+
+732.33
+
+Bezirk
+KKW
 
 Meikirch
 
@@ -3575,8 +3556,8 @@ SO
 
 M
 
-Mettauertal (nur ehem.
-Gde. Wil)
+Mettauertal
+(nur ehem. Gde. Wil)
 
 Laufenburg
 
@@ -3584,15 +3565,15 @@ AG
 
 B/L
 
-Mettauertal (ohne
-ehem. Gde. Wil)
+Zone 1
 
-Laufenburg
+Gemeinde
 
-AG
+Kanton
 
-B/L
+Kernenergie
 
+Zone 2 Gefahrensektoren
 1
 
 2
@@ -3605,10 +3586,22 @@ X
 X
 
 X
+X
+
+X
+X
+
+Laufenburg
+
+AG
+
+B/L
 
 X
 
 X
+
+See / du Lac
 
 FR
 
@@ -3617,6 +3610,10 @@ M
 X
 
 X
+
+Misery-Courtion
+
+See / du Lac
 
 FR
 
@@ -3640,7 +3637,7 @@ X
 
 Mont-Vully
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -3708,8 +3705,7 @@ X
 
 X
 
-Mühleberg (nördlich
-der Bahnlinie)
+Mühleberg (nördlich der Bahnlinie)
 
 Bern-Mittelland
 
@@ -3717,8 +3713,7 @@ BE
 
 M
 
-Mühleberg (südlich
-der Bahnlinie)
+Mühleberg (südlich der Bahnlinie)
 
 Bern-Mittelland
 
@@ -3732,19 +3727,15 @@ X
 
 X
 
-Mülligen
+X
+
+X
 
 Brugg
 
 AG
 
 B/L
-
-X
-
-X
-
-Münchenbuchsee
 
 Bern-Mittelland
 
@@ -3768,9 +3759,17 @@ AG
 
 B/L
 
+Münchwilen (AG)
+
+Laufenburg
+
 AG
 
 G
+
+Muntelier
+
+See / du Lac
 
 FR
 
@@ -3784,40 +3783,38 @@ BE
 
 M
 
+Murgenthal
+
+Zofingen
+
+AG
+
+G
+
+Muri bei Bern
+
+Bern-Mittelland
+
+BE
+
+M
+
 20
 
 X
-
 X
 
-See/du Lac
+Meyriez
 
-Laufenburg
-
-X
-
-X
-
-See/du Lac
-
-See/du Lac
-
-X
-
-X
-X
-
-Misery-Courtion
-
-Muntelier
+Münchenbuchsee
 
 6
 
 X
 
-Meyriez
+Mettauertal (ohne ehem. Gde. Wil)
 
-Münchwilen (AG)
+Mülligen
 
 5
 
@@ -3856,6 +3853,15 @@ X
 X
 
 X
+
+X
+
+X
+
+X
+
+X
+
 X
 
 X
@@ -3867,25 +3873,9 @@ X
 Bezirk
 KKW
 
-Murgenthal
-
-Zofingen
-
-AG
-
-G
-
-Muri bei Bern
-
-Bern-Mittelland
-
-BE
-
-M
-
 Murten
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -3914,49 +3904,6 @@ Gäu
 SO
 
 G
-
-Zone 1
-
-Gemeinde
-
-Kanton
-
-Notfallschutzverordnung
-
-Zone 2 Gefahrensektoren
-1
-
-X
-
-2
-
-4
-
-X
-
-X
-
-X
-
-5
-
-6
-
-X
-
-X
-X
-
-3
-
-X
-
-X
-
-X
-X
-
-X
 
 Neuenegg
 
@@ -4014,6 +3961,41 @@ X
 
 X
 
+Zone 1
+
+Gemeinde
+
+Kanton
+
+Notfallschutzverordnung
+
+Zone 2 Gefahrensektoren
+1
+
+2
+
+X
+X
+
+3
+
+4
+
+X
+
+X
+
+5
+
+X
+
+X
+X
+
+X
+
+X
+
 Niedergösgen
 
 Gösgen
@@ -4021,12 +4003,6 @@ Gösgen
 SO
 
 G
-
-X
-
-X
-
-X
 
 Niederlenz
 
@@ -4043,8 +4019,6 @@ Lenzburg
 AG
 
 G
-
-X
 
 X
 
@@ -4118,15 +4092,22 @@ X
 
 X
 
-Oberentfelden
+X
+
+X
+X
+
+X
+
+X
+
+X
 
 Aarau
 
 AG
 
 G
-
-Obergösgen
 
 Gösgen
 
@@ -4143,18 +4124,13 @@ AG
 G
 
 X
-
-Oberkulm
+X
 
 Kulm
 
 AG
 
 G
-
-X
-
-Obermumpf
 
 Rheinfelden
 
@@ -4169,6 +4145,46 @@ Rheinfelden
 AG
 
 G
+
+X
+
+X
+
+X
+
+Obergösgen
+
+Obermumpf
+
+X
+
+X
+
+Oberentfelden
+
+Oberkulm
+
+6
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+X
+
+X
+X
+
+X
+X
 
 Oberrohrdorf
 
@@ -4178,6 +4194,10 @@ AG
 
 B/L
 
+X
+
+X
+
 Obersiggenthal
 
 Baden
@@ -4185,6 +4205,10 @@ Baden
 AG
 
 B/L
+
+X
+
+X
 
 Oberweningen
 
@@ -4194,61 +4218,6 @@ ZH
 
 B/L
 
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-21
-
-732.33
-
-Bezirk
-KKW
-
 Oeschgen
 
 Laufenburg
@@ -4265,6 +4234,25 @@ AG
 
 G
 
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+21
+
+732.33
+
+Bezirk
+KKW
+
 Oftringen
 
 Zofingen
@@ -4272,44 +4260,6 @@ Zofingen
 AG
 
 G
-
-Zone 1
-
-Gemeinde
-
-Kanton
-
-Kernenergie
-
-Zone 2 Gefahrensektoren
-1
-
-2
-
-3
-
-4
-
-5
-
-X
-
-X
-
-X
-
-6
-
-X
-X
-
-X
-
-X
-
-X
-
-X
 
 Olten
 
@@ -4328,6 +4278,39 @@ BL
 G
 
 X
+
+X
+
+Zone 1
+
+Gemeinde
+
+Kanton
+
+Kernenergie
+
+Zone 2 Gefahrensektoren
+1
+
+2
+
+3
+
+4
+
+X
+
+X
+
+X
+
+X
+
+X
+
+5
+
+6
 
 X
 
@@ -4379,10 +4362,6 @@ X
 
 X
 
-X
-
-X
-
 Othmarsingen
 
 Lenzburg
@@ -4407,8 +4386,8 @@ LU
 
 G
 
-Plateau de Diesse (nur
-ehem. Gde. Prêles)
+Plateau de Diesse
+(nur ehem. Gde. Prêles)
 
 Berner Jura
 
@@ -4424,9 +4403,8 @@ BE
 
 M
 
-Radelfingen (nur
-Matzwil, Oberruntigen,
-Oltigen, Talmatt)
+Radelfingen
+(nur Matzwil, Oberruntigen, Oltigen, Talmatt)
 
 Seeland
 
@@ -4434,9 +4412,7 @@ BE
 
 M
 
-Radelfingen (ohne
-Matzwil, Oberruntigen,
-Oltigen, Talmatt)
+Radelfingen (ohne Matzwil, Oberruntigen, Oltigen, Talmatt)
 
 Seeland
 
@@ -4452,7 +4428,22 @@ BL
 
 G
 
-Rapperswil (BE)
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 Seeland
 
@@ -4496,8 +4487,6 @@ X
 
 X
 
-Rekingen (AG)
-
 Zurzach
 
 AG
@@ -4530,7 +4519,7 @@ G
 
 Ried bei Kerzers
 
-See/du Lac
+See / du Lac
 
 FR
 
@@ -4544,6 +4533,22 @@ AG
 
 B/L
 
+Riniken
+
+Brugg
+
+AG
+
+B/L
+
+Roggliswil
+
+Willisau
+
+LU
+
+G
+
 22
 
 X
@@ -4555,12 +4560,6 @@ X
 X
 
 X
-X
-
-X
-
-X
-X
 
 X
 
@@ -4568,13 +4567,9 @@ X
 
 X
 
-X
+Rapperswil (BE)
 
-X
-
-X
-
-X
+Rekingen (AG)
 
 X
 
@@ -4592,6 +4587,16 @@ X
 X
 
 X
+X
+
+X
+
+X
+
+X
+
+X
+
 X
 
 X
@@ -4613,26 +4618,29 @@ X
 Bezirk
 KKW
 
-Riniken
-
-Brugg
-
-AG
-
-B/L
-
-Roggliswil
-
-Willisau
-
-LU
-
 Roggwil (BE)
 
 Oberaargau
 
+BE
+
+G
+
 Rohr (SO)
+
+Gösgen
+
+SO
+
+G
+
 Rothenfluh
+
+Sissach
+
+BL
+
+G
 
 Zone 1
 
@@ -4655,33 +4663,15 @@ X
 
 X
 
-X
+5
 
-G
-
-X
-
-X
-
-BE
-
-G
+6
 
 X
 
 X
 
-Gösgen
-
-SO
-
-G
-
-Sissach
-
-BL
-
-G
+X
 
 Rothrist
 
@@ -4715,33 +4705,6 @@ AG
 
 B/L
 
-5
-
-6
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
 Rümlingen
 
 Sissach
@@ -4761,6 +4724,10 @@ Sissach
 BL
 
 G
+
+X
+
+X
 
 X
 
@@ -4806,26 +4773,6 @@ BE
 
 M
 
-X
-
-X
-
-Schinznach-Bad
-
-Brugg
-
-AG
-
-B/L
-
-Schinznach-Bad
-
-Brugg
-
-AG
-
-G
-
 Schinznach
 
 Brugg
@@ -4837,6 +4784,17 @@ B/L
 X
 
 X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 X
 
@@ -4852,12 +4810,10 @@ X
 X
 
 X
-
 X
 
 X
 
-X
 X
 
 Schinznach
@@ -4887,6 +4843,8 @@ Sursee
 LU
 
 G
+
+X
 
 X
 
@@ -4976,27 +4934,6 @@ SO
 
 G
 
-X
-X
-
-X
-X
-
-X
-X
-X
-
-X
-
-X
-
-23
-
-732.33
-
-Bezirk
-KKW
-
 Schupfart
 
 Rheinfelden
@@ -5029,6 +4966,37 @@ AG
 
 B/L
 
+X
+X
+
+X
+
+X
+X
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+X
+
+X
+
+23
+
+732.33
+
+Bezirk
+KKW
+
 Schwadernau
 
 Biel/Bienne
@@ -5045,24 +5013,18 @@ BE
 
 M
 
-Zone 1
+Schwarzhäusern
 
-Gemeinde
-
-Kanton
-
-Kernenergie
-
-Zone 2 Gefahrensektoren
-1
-
-2
-
-X
+Oberaargau
 
 BE
 
 G
+
+Seedorf (BE)
+(nur Trümlen)
+
+Seeland
 
 BE
 
@@ -5088,9 +5050,20 @@ G
 
 X
 
-X
+Zone 1
 
-Seon
+Gemeinde
+
+Kanton
+
+Kernenergie
+
+Zone 2 Gefahrensektoren
+1
+
+2
+
+X
 
 Lenzburg
 
@@ -5101,10 +5074,6 @@ G
 X
 
 X
-
-Siglistorf
-
-Zurzach
 
 AG
 
@@ -5146,17 +5115,11 @@ AG
 
 G
 
-St. Antoni
-
 Sense
 
 FR
 
 M
-
-Stadel
-
-Dielsdorf
 
 ZH
 
@@ -5170,12 +5133,20 @@ AG
 
 G
 
+X
+X
+
+X
+
+X
+
+X
+
+X
+
 SO
 
 G
-
-AG
-
 G
 
 Stein (AG)
@@ -5186,15 +5157,21 @@ AG
 
 B/L
 
-X
+Stein (AG)
 
-X
+Rheinfelden
 
-X
+AG
 
-X
+G
 
-X
+Steinmaur
+
+Dielsdorf
+
+ZH
+
+B/L
 
 X
 
@@ -5212,6 +5189,24 @@ X
 
 X
 
+Strengelbach
+
+Zofingen
+
+AG
+
+G
+
+Studen (BE)
+
+Seeland
+
+BE
+
+M
+
+Stüsslingen
+
 Gösgen
 
 SO
@@ -5226,105 +5221,81 @@ AG
 
 G
 
+BE
+
+M
+
+FR
+
+M
+
+Täuffelen
+
+Seeland
+
+BE
+
+Tecknau
+
+Sissach
+
+BL
+
 24
 
 X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-Stüsslingen
-
-X
-
-X
-
-G
-
-G
-
-X
-
-X
-
-B/L
-
-M
-
-X
-
-X
-X
-
-AG
-
 AG
 
 X
 
 X
 
-ZH
-
-BE
-
-X
-
-X
-
-Rheinfelden
-
-Zofingen
-
-X
-
-X
-
-X
-
-Dielsdorf
-
-Seeland
-
-X
-
 X
 X
-
-Steinmaur
-
-Studen (BE)
-
-X
-
-X
-
-Stein (AG)
-
-Strengelbach
-
-X
-
-X
-
-Oberaargau
 
 Olten
+
+Biel/Bienne
+
+X
+
+X
+
+Lenzburg
+
+Sense
+
+X
+
+X
+X
+
+Staufen
+
+Tafers
+
+X
+
+X
+
+X
+
+Starrkirch-Wil
+
+Sutz-Lattrigen
 
 6
 
 X
 
-Seeland
+X
 
-Lenzburg
+Zurzach
+
+Dielsdorf
 
 5
 
@@ -5332,20 +5303,18 @@ X
 
 X
 
-Seedorf (BE)
-(nur Trümlen)
+Siglistorf
 
-Staufen
+Stadel
 
 4
 
 X
-
 X
 
-Schwarzhäusern
+Seon
 
-Starrkirch-Wil
+St. Antoni
 
 3
 
@@ -5364,6 +5333,35 @@ X
 X
 
 X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
+
+X
+
+M
+
+X
+
+X
+
+G
+
+X
+
 X
 
 X
@@ -5374,38 +5372,6 @@ X
 
 Bezirk
 KKW
-
-Sutz-Lattrigen
-
-Biel/Bienne
-
-BE
-
-M
-
-Tafers
-
-Sense
-
-FR
-
-M
-
-Täuffelen
-
-Seeland
-
-BE
-
-M
-
-Tecknau
-
-Sissach
-
-BL
-
-G
 
 Tegerfelden
 
@@ -5455,6 +5421,49 @@ BL
 
 G
 
+Zone 1
+
+Gemeinde
+
+Kanton
+
+Notfallschutzverordnung
+
+Zone 2 Gefahrensektoren
+1
+
+2
+
+3
+
+X
+
+X
+
+X
+
+X
+
+4
+
+5
+
+6
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
 Titterten
 
 Waldenburg
@@ -5495,10 +5504,6 @@ SO
 
 G
 
-X
-
-X
-
 Tschugg
 
 Seeland
@@ -5507,10 +5512,6 @@ BE
 
 M
 
-X
-
-X
-
 Turgi
 
 Baden
@@ -5518,6 +5519,19 @@ Baden
 AG
 
 B/L
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
 
 Twann-Tüscherz
 
@@ -5561,24 +5575,19 @@ G
 
 Ulmiz
 
-See/du Lac
+See / du Lac
 
 FR
 
 M
 
-Zone 1
+Unterentfelden
 
-Gemeinde
+Aarau
 
-Kanton
+AG
 
-Notfallschutzverordnung
-
-Zone 2 Gefahrensektoren
-1
-
-2
+G
 
 X
 
@@ -5586,31 +5595,18 @@ X
 
 X
 
-X
+Unterkulm
 
-3
+Kulm
 
-X
+AG
 
-X
-
-X
+G
 
 X
 
 X
 
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
 X
 
 Untersiggenthal
@@ -5625,15 +5621,29 @@ X
 
 X
 
-G
+Urtenen-Schönbühl
 
-Villarepos
+Bern-Mittelland
 
-See/du Lac
-
-FR
+BE
 
 M
+
+Veltheim (AG)
+
+Brugg
+
+AG
+
+B/L
+
+Veltheim (AG)
+
+Brugg
+
+AG
+
+G
 
 Villigen
 
@@ -5642,128 +5652,6 @@ Brugg
 AG
 
 B/L
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-AG
-
-X
-
-X
-
-X
-
-Brugg
-
-X
-
-X
-
-X
-
-Veltheim (AG)
-
-X
-
-X
-
-G
-
-M
-
-X
-
-X
-
-G
-
-B/L
-
-X
-
-X
-
-AG
-
-BE
-
-X
-
-X
-
-AG
-
-AG
-
-X
-
-X
-
-Aarau
-
-Bern-Mittelland
-
-X
-
-X
-
-Kulm
-
-Brugg
-
-6
-
-X
-
-X
-
-Unterkulm
-
-Veltheim (AG)
-
-5
-
-X
-X
-
-Unterentfelden
-
-Urtenen-Schönbühl
-
-4
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-25
-
-732.33
-
-Bezirk
-KKW
 
 Villnachern
 
@@ -5789,22 +5677,19 @@ BE
 
 M
 
-Zone 1
+X
 
-Gemeinde
+X
 
-Kanton
+X
 
-Kernenergie
+X
 
-Zone 2 Gefahrensektoren
-1
+X
 
-2
+X
 
-3
-
-4
+X
 
 X
 
@@ -5812,6 +5697,38 @@ X
 
 X
 X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+Vordemwald
 
 Zofingen
 
@@ -5835,6 +5752,15 @@ X
 
 X
 
+X
+
+25
+
+732.33
+
+Bezirk
+KKW
+
 Wald (BE)
 
 Bern-Mittelland
@@ -5843,23 +5769,13 @@ BE
 
 M
 
-X
-
-X
+Waldenburg
 
 Waldenburg
 
 BL
 
 G
-
-Wallenried
-
-See/du Lac
-
-FR
-
-M
 
 Walperswil
 
@@ -5893,9 +5809,26 @@ AG
 
 G
 
+Zone 1
+
+Gemeinde
+
+Kanton
+
+Kernenergie
+
+Zone 2 Gefahrensektoren
+1
+
+2
+
 X
 
 X
+
+X
+
+Dielsdorf
 
 ZH
 
@@ -5961,23 +5894,9 @@ Brugg
 
 AG
 
-Wintersingen
+X
 
-Sissach
-
-BL
-
-G
-
-Winznau
-
-Gösgen
-
-SO
-
-G
-
-Wisen (SO)
+X
 
 Gösgen
 
@@ -5993,126 +5912,21 @@ AG
 
 B/L
 
-X
-X
+Wittinsburg
 
-X
-
-G
-
-X
-
-X
-
-X
-
-X
+Sissach
 
 BL
 
 G
-B/L
-
-X
-
-X
-
-X
-
-B/L
-
-AG
-
-X
-
-X
-
-X
-
-Sissach
-
-X
-
-X
-
-X
-
-Laufenburg
-
-X
-
-X
-
-X
-
-Dielsdorf
-
-26
-
-X
-
-X
-
-Seeland
 
 Wittnau
 
-X
+Laufenburg
 
-X
+AG
 
-Wengi
-
-Wittinsburg
-
-X
-
-X
-X
-
-Weiach
-
-6
-
-X
-
-Vordemwald
-
-Waldenburg
-
-5
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-
-732.33
-
-Bezirk
-KKW
+B/L
 
 Wittnau
 
@@ -6123,7 +5937,7 @@ AG
 G
 
 Wohlen bei Bern
-(teilweise)17
+(teilweise)14
 
 Bern-Mittelland
 
@@ -6132,48 +5946,13 @@ BE
 M
 
 Wohlen bei Bern
-(teilweise)18
+(teilweise)15
 
 Bern-Mittelland
 
 BE
 
 M
-
-Zone 1
-
-Gemeinde
-
-Kanton
-
-Notfallschutzverordnung
-
-Zone 2 Gefahrensektoren
-1
-
-2
-
-3
-
-4
-
-X
-
-5
-
-6
-
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
 
 Wohlenschwil
 
@@ -6191,8 +5970,6 @@ AG
 
 B/L
 
-X
-
 Wölflinswil
 
 Laufenburg
@@ -6200,6 +5977,145 @@ Laufenburg
 AG
 
 G
+
+X
+
+X
+
+X
+
+Wisen (SO)
+
+X
+
+X
+
+B/L
+G
+
+X
+
+X
+
+X
+
+G
+
+X
+
+X
+
+X
+
+BL
+
+X
+
+X
+
+G
+
+SO
+
+X
+
+6
+
+X
+
+X
+
+Sissach
+
+26
+
+X
+
+X
+
+Gösgen
+
+X
+
+X
+
+Seeland
+
+Winznau
+
+5
+
+X
+
+Wengi
+
+Wintersingen
+
+4
+
+X
+
+Weiach
+
+14
+15
+
+3
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+
+X
+
+nur Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
+ohne Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
+
+X
+
+732.33
+
+Bezirk
+KKW
 
 Wolfwil
 
@@ -6313,6 +6229,10 @@ BL
 
 G
 
+X
+
+X
+
 Zuzgen
 
 Rheinfelden
@@ -6320,6 +6240,10 @@ Rheinfelden
 AG
 
 G
+
+X
+
+X
 
 Zuzwil (BE)
 
@@ -6329,27 +6253,20 @@ BE
 
 M
 
-X
+Zone 1
 
-X
+Gemeinde
 
-X
+Kanton
 
-X
-X
+Notfallschutzverordnung
 
-X
+Zone 2 Gefahrensektoren
+1
 
-X
+2
 
-X
-
-X
-
-X
-X
-
-X
+3
 
 X
 
@@ -6359,7 +6276,15 @@ X
 
 X
 
+4
+
+5
+
 X
+
+X
+
+6
 
 X
 
@@ -6376,6 +6301,13 @@ X
 X
 
 X
+
+X
+
+X
+
+X
+
 X
 
 X
@@ -6389,14 +6321,23 @@ X
 X
 
 Anmerkung:
-Die Zuordnung der Gemeinden zu den Notfallschutzzonen ist einsehbar auf der
-Homepage des ENSI: www.ensi.ch/de/ > Notfallschutz > Notfallschutz und Zonenpläne
+Die Zuordnung der Gemeinden zu den Zonen ist einsehbar auf der Homepage des
+ENSI: www.ensi.ch/de/ > Notfallschutz > Notfallschutz und Zonenpläne
 
-17
-18
+Spezielle Gefährdungszone PSI/ZWILAG (Zone 1)
+1 Die spezielle Gefährdungszone PSI/ZWILAG umfasst die Gemeinden Döttingen
 
-nur Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
-ohne Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
+Gebiet südlich der Surb, Böttstein ohne Ortsteile Kleindöttingen und Burlen, Untersiggenthal Gebiet Siggenthal Station, Villigen und Würenlingen.
+2 Die Gebiete werden gemäss Verordnung vom 21. Mai 200816 über Geoinformation
+
+vom ENSI erhoben, nachgeführt und verwaltet.
+Anmerkung:
+Die spezielle Zone PSI/ZWILAG ist einsehbar auf der Homepage des ENSI:
+www.ensi.ch/de/ > Notfallschutz > Notfallschutz und Zonenpläne
+
+16
+
+SR 510.620
 
 27
 
@@ -6404,61 +6345,45 @@ ohne Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
 
 Kernenergie
 
-Spezielle Gefährdungszone PSI/ZWILAG (Notfallschutzzone 1)
-1 Die spezielle Gefährdungszone PSI/ZWILAG umfasst die Gemeinden Döttingen
-
-(Gebiet südlich der Surb), Böttstein ohne Ortsteile Kleindöttingen und Burlen,
-Untersiggenthal (Gebiet Siggenthal Station), Villigen und Würenlingen.
-2 Die Gebiete werden gemäss Verordnung vom 21. Mai 200819 über Geoinformation
-
-vom ENSI erhoben, nachgeführt und verwaltet.
-Anmerkung:
-Die spezielle Gefährdungszone PSI/ZWILAG ist einsehbar auf der Homepage des
-ENSI: www.ensi.ch > Notfallschutz > Notfallschutz und Zonenpläne
-
-19
-
-28
-
-SR 510.620
-
-Notfallschutzverordnung
-
-732.33
 Anhang 4
 (Art. 3 Abs. 4)
 
 Planungsgebiete
 Das Planungsgebiet für die Verteilung der Jodtabletten umfasst die gesamte
-Schweiz. Verteilung, Lagerung, Abgabe und Kontrollen richten sich nach Artikel 3 ff. der Jodtabletten-Verordnung vom 22. Januar 201420. Die Kriterien für die
-Anordnung der Einnahme der Jodtabletten richten sich nach dem Dosismassnahmenkonzept gemäss Anhang 2 VBSTB21.
+Schweiz. Verteilung, Lagerung, Abgabe und Kontrollen richten sich nach Artikel 3 ff. der Jodtabletten-Verordnung vom 22. Januar 201417. Die Kriterien für die
+Anordnung der Einnahme der Jodtabletten richten sich nach dem Dosismassnahmenkonzept gemäss Anhang 2 VBSTB18.
 
-20
-21
+17
+18
+
+28
 
 SR 814.52
 SR 520.17
 
-29
+Notfallschutzverordnung
 
 732.33
-
-Kernenergie
-
 Anhang 5
 (Art. 20)
 
 Aufhebung und Änderung anderer Erlasse
 I
-Die Notfallschutzverordnung vom 20. Oktober 201022 wird aufgehoben.
+Die Notfallschutzverordnung vom 20. Oktober 201019 wird aufgehoben.
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…23
+…20
 
-22
-23
-
-30
+19
+20
 
 [AS 2010 5191, 2018 4335]
 Die Änderungen können unter AS 2018 4953 konsultiert werden.
+
+29
+
+732.33
+
+30
+
+Kernenergie
