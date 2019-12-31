@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/55400/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/184008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les émoluments perçus par le service de la
 consommation et des affaires vétérinaires (SCAV)
 
 Etat au
-5 mai 2018
+1er janvier 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -44,43 +44,26 @@ vu la loi sur la police du commerce (LPCom), du 18 février 201413);
 vu la loi sur les établissements publics (LEP), du 18 février 201414);
 vu la loi sur les heures d’ouverture des commerces (LHOCom), du 19 février
 201315);
-o
-
-FO 2007 N 8
-1)
-RS 817.0
-2)
-RS 817.02
-3)
-RS 817.025.21
-4)
-RSN 806.0
-5)
-RS 941.298.1; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
+FO 2007 No 8
+1) RS 817.0
+2) RS 817.02
+3) RS 817.025.21
+4) RSN 806.0
+5) RS 941.298.1; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
 janvier 2017
-6)
-RS 455
-7)
-RSN 465.0; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
+6) RS 455
+7) RSN 465.0; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
 janvier 2017
-8)
-RSN 916.421
-9)
-RSN 636.20
-10)
-RS 941.298.1
-11)
-RS 241
-12)
-RS 942.211
-13)
-RSN 941.01; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
+8) RSN 916.421
+9) RSN 636.20
+10) RS 941.298.1
+11) RS 241
+12) RS 942.211
+13) RSN 941.01; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
 janvier 2017
-14)
-RSN 933.10; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
+14) RSN 933.10; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
 janvier 2017
-15)
-RSN 941.01; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
+15) RSN 941.01; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
 janvier 2017
 
 1
@@ -182,16 +165,11 @@ Fr.
 30.–
 
 Teneur selon A du 22 avril 2009 (FO 2009 N° 16), A du 18 décembre 2013 (FO 2013 N° 51)
-er
-avec effet au 1 janvier 2014 et A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au
-er
-1 janvier 2017
-17)
-er
-Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015, A du
-er
-15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017 et A du 2 mai 2018
-(FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
+avec effet au 1er janvier 2014 et A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au
+1er janvier 2017
+17) Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017, A
+du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le
+5 mai 2018 et A du 29 janvier 2020 (FO 2020 N° 5) avec effet rétroactif au 1 er janvier 2020
 
 2
 
@@ -287,7 +265,7 @@ Protection des animaux
 Autorisation d'exploiter une animalerie:
 
 – frais de traitement selon convention avec le
-SCAV VD
+Service vétérinaire VD
 3.2
 
 3.3.
@@ -340,6 +318,8 @@ Fr.
 
 3.5.
 
+3.6.
+
 Contrôles:
 – contrôle et renouvellement de l'autorisation de
 détention d'animaux sauvages
@@ -384,13 +364,21 @@ Fr.
 Fr.
 2,30 / minute
 
+Attestations:
+– Queue et/ou oreilles coupées dans le
+passeport
+
+Fr.
+
+40.-
+
 4.
 
 Vérifications métrologiques
 
 4.1.
 
-Émoluments de vérification
+Emoluments de vérification
 
 4.2.
 4.2.1.
@@ -439,8 +427,7 @@ Fr.
 
 Fr.
 
-90.- Fr.maximum
-250.- par
+90.-
 
 – plus de 1.000 kg jusqu'à 2.000 kg
 
@@ -451,6 +438,7 @@ Fr. 110.-
 et pour chaque balance supplémentaire:
 – jusqu'à 100 kg
 – plus de 100 kg jusqu'à 200 kg
+– plus de 200 kg jusqu'à 1.000 kg
 
 4
 
@@ -467,7 +455,8 @@ client et par
 jour
 
 au
-
+maximum
+Fr. 250.- par
 client et par
 jour
 
@@ -475,32 +464,28 @@ Fr. 140.selon le tarif horaire (art. 1)
 et point 4.2.6 let. b ou c
 Fr.
 Fr.
+Fr.
 
 au
 8.maximum
 20.- Fr. 170.- par
 
-– plus de 200 kg jusqu'à 1.000 kg
-
-Fr.
-
 40.-
-
-– plus de 1.000 kg jusqu'à 3.000 kg
-
-Fr.
-
-70.-
 
 client et par
 jour
 au
 maximum
-Fr. 250.- par
+
+806.15
+– plus de 1.000 kg jusqu'à 3.000 kg
+
+Fr.
+
+70.- Fr. 250.- par
 client et par
 jour
 
-806.15
 – plus de 3.000 kg
 4.2.2.
 
@@ -528,26 +513,30 @@ jour
 
 Fr.
 
-Pour le déplacement, le transport du matériel
-et l'emploi des gaz de référence et
-d'étalonnage ainsi que l'utilisation de l'appareil
-mesureur de filtres gris lors du contrôle des
-appareils mesureurs des gaz d'échappement:
+Pour le déplacement, le transport du matériel,
+l'emploi des gaz de référence et d'étalonnage,
+ainsi que l'utilisation du matériel de référence
+lors du contrôle des appareils mesureurs des
+gaz d'échappement:
 – pour le premier appareil
 – par appareil supplémentaire
 – pour les gaz de référence et d'étalonnage
-– pour l'utilisation de l'appareil mesureur de
-filtres gris
-
-Fr.
-Fr.
-Fr.
+– pour l'utilisation du matériel de référence
+– forfait mise à disposition gaz quaternaire
+pour calibrage
 
 20.-
 
-55.25.45.-
+Fr.
+Fr.
+Fr.
+Fr.
 
-selon le tarif METAS
+55.25.45.33.-
+
+Fr.
+
+80.-
 
 Pour l'utilisation de la jauge étalon de 2.000
 litres:
@@ -608,24 +597,19 @@ Rédaction d'une décision administrative:
 6.
 6.1.
 
-Eaux de baignade
-Contrôle ayant donné lieu à contestation
-– selon tarif horaire (art. 1)
-– frais administratifs
-
 selon le tarif horaire (art. 1)
 Fr.
 30.–
 Fr.
 1.– / km
 
-Fr.
-
-30.–
-
+Eaux de baignade
+Contrôle ayant donné lieu à contestation
+– selon tarif horaire (art. 1)
 5
 
 806.15
+– frais administratifs
 – frais de déplacement
 (les contrôles de routine sont exemptés)
 6.2.
@@ -655,6 +639,9 @@ Contrôles:
 – contrôle d'une pharmacie privée de vétérinaire
 – contrôle de la remise de médicaments
 vétérinaires à des apiculteurs
+
+30.–
+1.- Fr./km
 
 Fr.
 
@@ -729,11 +716,10 @@ Importation
 Importation d'animaux nécessitant des mesures
 de surveillance, mise en quarantaine:
 a. frais de traitement
-b. frais administratifs
 
 6
 
-1.- Fr./km
+Fr.
 
 Fr.
 
@@ -770,13 +756,13 @@ Fr.
 15.– la pièce
 
 selon le tarif horaire (art. 1)
-Fr.
-30.-
 
 806.15
 8.2.
 
-Contrôle vétérinaire officiel en cas d'importation:
+b. frais administratifs
+Fr.
+30.Contrôle vétérinaire officiel en cas d'importation:
 a. frais de traitement
 selon le tarif horaire (art. 1)
 b. frais administratifs
@@ -917,15 +903,16 @@ Rappel en cas de non-réponse dans les délais
 fixés par une décision ou de non-paiement de
 facture
 Etablissement d’autorisations:
-– Tenir un établissement public, taille D, à
-l’exception des structures d’accueil de la petite
-enfance, pour lesquelles il n’est pas perçu
-d’émolument
+– Tenir un établissement public remettant des
+denrées alimentaires préemballées acquises
+de tiers, à l’exception des structures d’accueil
+de la petite enfance, pour lesquelles il n’est
+pas perçu d’émolument
 – Tenir un établissement d’hôtellerie ou de
 parahôtellerie d’une capacité inférieure ou
 égale à 6 personnes
-– Tenir un établissement public, tailles
-supérieures
+– Tenir un établissement public, préparant des
+denrées alimentaires
 – Tenir une manifestation publique taille A ou B
 – Tenir une manifestation publique taille C
 – Tenir une manifestation publique taille D et
@@ -1234,22 +1221,13 @@ neuchâteloise.
 
 18)
 
-er
-
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
-er
-Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1 janvier 2015
-20)
-RSN 400.1
-21)
-er
-Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
-22)
-FO 2003 N° 8
-23)
-FO 2003 N° 88
-24)
-FO 1999 N° 1
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1er janvier 2012
+Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1er janvier 2015
+20) RSN 400.1
+21) Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
+22) FO 2003 N° 8
+23) FO 2003 N° 88
+24) FO 1999 N° 1
 19)
 
 10
