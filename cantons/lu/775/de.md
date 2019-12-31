@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "775"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/59443/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11250"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 775
 Gesetz
 über den öffentlichen Verkehr
 (öVG)
-vom 22. Juni 2009 (Stand 1. März 2017)
+vom 22. Juni 2009 (Stand 1. Januar 2020)
 
 Der Kantonsrat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 3. Februar 2009 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 3. Februar 20091,
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -87,7 +87,8 @@ Güterumschlags im Rahmen des kombinierten Verkehrs,
 c.
 Besteller: Bund, Kanton und Gemeinden, die den Transportunternehmen die ungedeckten Kosten des von ihnen gemeinsam oder allein bestellten Angebots im öffentlichen Personenverkehr und im Schienengüterverkehr abgelten,
 d.
-Transportunternehmen: Unternehmen des öffentlichen Verkehrs, die über eine Personenbeförderungs- oder eine Infrastrukturkonzession verfügen,
+Transportunternehmen: Unternehmen des öffentlichen Verkehrs, die über eine
+Personenbeförderungs- oder eine Infrastrukturkonzession verfügen,
 e.
 Tarifverbund: Verbund mit einheitlichen Fahrausweisen und Preisen für alle öffentlichen Verkehrsmittel in einem geografisch abgegrenzten Gebiet.
 1
@@ -138,8 +139,7 @@ Rahmen der verfügbaren Mittel über die Sonder- und Zusatzkredite für Infrastr
 d.
 genehmigt das Reglement für den Verkehrsverbund,
 e.
-schliesst im Rahmen seiner finanziellen Befugnisse mit dem Verkehrsverbund
-eine Leistungsvereinbarung ab,
+schliesst im Rahmen seiner finanziellen Befugnisse mit dem Verkehrsverbund eine Leistungsvereinbarung ab,
 f. * nimmt den Geschäftsbericht des Verkehrsverbundes zur Kenntnis,
 g.
 bestimmt die Revisionsstelle des Verkehrsverbundes,
@@ -255,8 +255,8 @@ die tarifarischen Massnahmen zu beschliessen,
 i.
 alle ihm sonst im Gesetz, in der Verordnung, im Reglement oder in der Leistungsvereinbarung übertragenen Aufgaben wahrzunehmen.
 3
-Der Regierungsrat regelt in der Verordnung das Weitere, namentlich die Grösse und die
-Zusammensetzung des Verbundrates, die Amtsdauer und die Wiederwahl seiner Mitglieder sowie die Unvereinbarkeiten.
+Der Regierungsrat regelt in der Verordnung das Weitere, namentlich die Grösse und
+die Zusammensetzung des Verbundrates, die Amtsdauer und die Wiederwahl seiner Mitglieder sowie die Unvereinbarkeiten.
 
 § 11
 
@@ -271,8 +271,8 @@ Im Einzelnen werden die Aufgaben der Geschäftsleitung sowie ihre Rechte und Pfl
 § 12
 
 Reglement für den Verkehrsverbund Luzern
-Das Reglement für den Verkehrsverbund Luzern legt die Organisation des Verkehrsverbundes fest, regelt die Betriebs- und Rechnungsführung, ordnet das Controlling und die
-weiteren im Gesetz oder in der Verordnung vorgesehenen Bereiche.
+Das Reglement für den Verkehrsverbund Luzern legt die Organisation des Verkehrsverbundes fest, regelt die Betriebs- und Rechnungsführung, ordnet das Controlling und
+die weiteren im Gesetz oder in der Verordnung vorgesehenen Bereiche.
 1
 
 2
@@ -428,9 +428,7 @@ Der Verkehrsverbund Luzern kann sich an Tarifverbunden beteiligen und Beiträge 
 § 21
 
 Weitere Massnahmen
-Der Verkehrsverbund Luzern kann den öffentlichen Verkehr mit weiteren Massnahmen,
-namentlich mit Massnahmen zugunsten des öffentlichen Fernverkehrs und der Mobilität
-von Behinderten, mit Marketingtätigkeiten und mit Anschubfinanzierungen fördern.
+Der Verkehrsverbund Luzern kann den öffentlichen Verkehr mit weiteren Massnahmen, namentlich mit Massnahmen zugunsten des öffentlichen Fernverkehrs und der Mobilität von Behinderten, mit Marketingtätigkeiten und mit Anschubfinanzierungen fördern.
 1
 
 § 22 *
@@ -533,16 +531,15 @@ den kantonalen Anteil an die Verwaltungskosten des Verkehrsverbundes Luzern.
 Kantonale Finanzierung
 Der Kanton verwendet zur Finanzierung seiner Aufwendungen für den öffentlichen
 Personenverkehr und den Schienengüterverkehr folgende Mittel:
-a. * 25 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen
+a. * 35 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen
 Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige
 Schwerverkehrsabgabe vom 19. Dezember 19976,
-b. * 25 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19947.
+b. * 35 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19947.
 c.
 weitere dafür bereitgestellte Beträge.
 2
-Für Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr verwendet der Kanton zudem Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur
-in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für
-den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen vom 6. Oktober 20068.
+Für Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr verwendet der Kanton zudem Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds
+für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen vom 6. Oktober 20068.
 1
 
 3
@@ -594,8 +591,7 @@ die einzelnen Gemeindebeiträge. Die Gemeinden werden zum Entwurf des Kostenvert
 
 Zahlung der Gemeindebeiträge
 Die Gemeinden bezahlen ihre Beiträge an die Kosten für Massnahmen zugunsten des
-öffentlichen Personenverkehrs und des Schienengüterverkehrs jeweils spätestens bis
-Ende des Fahrplanjahres.
+öffentlichen Personenverkehrs und des Schienengüterverkehrs jeweils spätestens bis Ende des Fahrplanjahres.
 1
 
 2
@@ -607,8 +603,7 @@ laufenden Fahrplanjahr anfallenden Kosten verlangen.
 § 30
 1
 
-Der Kantonsrat kann bei Grossprojekten durch einen referendumspflichtigen Erlass
-eine besondere Finanzierung und Kostenaufteilung unter den Beteiligten beschliessen.
+Der Kantonsrat kann bei Grossprojekten durch einen referendumspflichtigen Erlass eine besondere Finanzierung und Kostenaufteilung unter den Beteiligten beschliessen.
 
 12
 
@@ -629,8 +624,7 @@ Kostenpflicht Dritter zulässig.
 § 32
 
 Übergangsregelungen
-Der Zweckverband für den öffentlichen Agglomerationsverkehr wird auf den Zeitpunkt
-des Inkrafttretens dieses Gesetzes aufgelöst.
+Der Zweckverband für den öffentlichen Agglomerationsverkehr wird auf den Zeitpunkt des Inkrafttretens dieses Gesetzes aufgelöst.
 1
 
 2
@@ -685,11 +679,11 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 14
+Der Regierungsrat bestimmt das Inkrafttreten.14
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 15
+Das Gesetz unterliegt dem fakultativen Referendum.15
 
 14
 
@@ -712,6 +706,8 @@ Erlass
 § 13 Abs. 5
 § 22
 § 26 Abs. 1, a.
+§ 26 Abs. 1, a.
+§ 26 Abs. 1, b.
 § 26 Abs. 1, b.
 
 Beschlussdatum
@@ -721,7 +717,9 @@ Beschlussdatum
 01.12.2014
 01.12.2014
 12.12.2016
+18.02.2019
 12.12.2016
+18.02.2019
 
 Inkrafttreten
 01.01.2010
@@ -730,10 +728,14 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.03.2017
+01.01.2020
 01.03.2017
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -748,7 +750,9 @@ G 2012 247
 G 2015 64
 G 2015 64
 G 2017-027
+G 2019-017
 G 2017-027
+G 2019-017
 
 Nr. 775
 
@@ -763,6 +767,8 @@ Beschlussdatum
 01.12.2014
 12.12.2016
 12.12.2016
+18.02.2019
+18.02.2019
 
 Inkrafttreten
 01.01.2010
@@ -772,6 +778,8 @@ Inkrafttreten
 01.07.2015
 01.03.2017
 01.03.2017
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -781,9 +789,13 @@ Erlass
 § 22
 § 26 Abs. 1, a.
 § 26 Abs. 1, b.
+§ 26 Abs. 1, a.
+§ 26 Abs. 1, b.
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -799,3 +811,5 @@ G 2015 64
 G 2015 64
 G 2017-027
 G 2017-027
+G 2019-017
+G 2019-017
