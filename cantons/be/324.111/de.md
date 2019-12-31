@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "324.111"
-title: "Verordnung über die Ordnungsbussen"
+title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/119587/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/201988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -13,177 +13,110 @@ format: "pdf"
 
 324.111
 
-Verordnung
-über die Ordnungsbussen (Kantonale Ordnungsbussenverordnung,
-KOBV)
-vom 18.09.2002 (Stand 01.04.2018)
+Kantonale Ordnungsbussenverordnung * (KOBV)
+vom 18.09.2002 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 4 des eidgenössischen Ordnungsbussengesetzes vom 24.
-Juni 1970 (OBG1)), Artikel 2 Absatz 2 des Gesetzes vom 12. September 1971
-betreffend die Einführung des eidgenössischen Ordnungsbussengesetzes und
-die Erhebung von anderen Ordnungsbussen2),
-auf Antrag der Polizei- und Militärdirektion,
+gestützt auf Artikel 2 Absatz 1 des Ordnungsbussengesetzes vom 18. März
+2016 (OBG)1), Artikel 2 Absatz 2 des Gesetzes vom 12. September 1971
+betreffend die Einführung des Bundesgesetzes vom 24. Juni 1970 über Ordnungsbussen im Strassenverkehr und die Erhebung von anderen Ordnungsbussen2) sowie Artikel 47 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung
+(EG ZSJ)3),
+auf Antrag der Polizei- und Militärdirektion, *
 beschliesst:
 Art. 1
-Zuständige Polizeiorgane
+Zuständigkeit *
 1
-Die uniformierten Polizeiorgane des Kantons sind berechtigt, Ordnungsbussen für die im Anhang zu dieser Verordnung aufgeführten Übertretungen (Bussenliste), Ordnungsbussen im Strassenverkehr gemäss OBG sowie die Ordnungsbusse gemäss Artikel 28b des Bundesgesetzes vom 3. Oktober 1951
-über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)3) zu erheben. *
+Die Behörden des Kantons sind im Rahmen ihrer gesetzlichen Zuständigkeiten und Befugnisse berechtigt, Ordnungsbussen gemäss den Bussenlisten der
+Ordnungsbussengesetzgebung des Bundes und für die in Anhang 1 dieser Verordnung aufgeführten Übertretungen (kantonale Bussenliste) zu erheben. *
+1a
+
+Die Erhebung von Ordnungsbussen im Bereich der Gesetzgebung über den
+Strassenverkehr, die Nationalstrassenabgabe und die Binnenschifffahrt erfolgt
+durch uniformierte Mitarbeiterinnen und Mitarbeiter der Kantonspolizei. *
 2
 
-Den Polizeiorganen der Gemeinden steht die Befugnis zur Erhebung von
-Ordnungsbussen gemäss Anhang zu dieser Verordnung nur insoweit zu, als
-sie mit der Polizei- und Militärdirektion einen Vertrag gemäss Artikel 8 des Polizeigesetzes vom 8. Juni 1997 (PolG4)) abgeschlossen haben. *
-3
-
-Bei der Erhebung von Ordnungsbussen im Strassenverkehr durch die
-Gemeinden kommen auch die Bestimmungen der Polizeiverordnung vom 17.
-Oktober 2007 (PolV5)) zur Anwendung. *
-
+Den Organen der Gemeinden steht die Befugnis gemäss Absatz 1 nur insoweit zu, als sie *
+a*
+b*
+c*
 1)
 
-SR 741.03
+mit der Sicherheitsdirektion einen Vertrag gemäss Artikel 34, 35 oder 36
+des Polizeigesetzes vom 10. Februar 2019 (PolG) 4) abgeschlossen haben,
+die Voraussetzungen der Ordnungsbussengesetzgebung des Bundes sowie der Polizeigesetzgebung erfüllen und
+uniformiert sind, sofern im Vertrag gemäss Artikel 34, 35 oder 36 PolG
+nichts anderes vereinbart ist.
+
+SR 314.1
 BSG 324.1
 3)
-SR 812.121
+BSG 271.1
 4)
 BSG 551.1
-5)
-BSG 551.111
 * Änderungstabellen am Schluss des Erlasses
 02-63
 2)
 
 324.111
+3–4
 
 2
 
-4
+…*
 
-Soweit in den Bereichen Jagd und Wildtierschutz, Fischerei und Naturschutz
-gemäss Gesetz vom 25. März 2002 über Jagd und Wildtierschutz (JWG 1)), Fischereigesetz vom 21. Juni 1995 (FiG 2)) und Naturschutzgesetz vom 15. September 19923)Ordnungsbussen erhoben werden, sind dazu auch die mit den
-Aufgaben der Jagd- und Wildtieraufsicht, der Fischereiaufsicht sowie der Naturschutzaufsicht betrauten Personen ermächtigt. Dies gilt jedoch nicht für die
-freiwilligen Jagdaufseherinnen und Jagdaufseher. Die ermächtigten Personen
-handeln dabei als Polizeiorgane.
-Art. 2
-Ausschluss des Ordnungsbussenverfahrens
+Art. 1a *
+Voraussetzungen, Pflichten und Verfahren
 1
-Das Ordnungsbussenverfahren ist ausgeschlossen
-a
+Betreffend Voraussetzungen, Pflichten und Verfahren bei der Erhebung von
+Ordnungsbussen gelten die Vorschriften der Ordnungsbussengesetzgebung
+des Bundes.
+Art. 2–7 *
 
-bei Widerhandlungen, durch die die Täterin oder der Täter Personen gefährdet oder verletzt oder Sachschaden verursacht hat,
-b
-bei Widerhandlungen, die nicht von einem ermächtigten Polizeiorgan selber beobachtet worden sind, unter Vorbehalt von Artikel 2 Buchstabe b
-OBG4),
-c
-bei Widerhandlungen von Kindern.
-2
-Das Ordnungsbussenverfahren ist ebenfalls ausgeschlossen,
-a
-b
-
-wenn der fehlbaren Person zusätzlich eine nicht in der Bussenliste aufgeführte Widerhandlung vorgeworfen wird,
-wenn die Summe mehrerer Bussenbeträge 600 Franken übersteigen würde.
-
-Art. 3
-Zusammentreffen mehrerer Übertretungen
-1
-Erfüllt die fehlbare Person durch eine oder mehrere Widerhandlungen mehrere Ordnungsbussentatbestände, so werden die Bussen zusammengezählt, und
-es wird eine Gesamtbusse auferlegt. Vorbehalten bleibt Artikel 2 der eidgenössischen Ordnungsbussenverordnung vom 4. März 1996 (OBV)5).
-2
-
-Lehnt die fehlbare Person das Ordnungsbussenverfahren für eine von mehreren ihr vorgeworfenen Übertretungen ab, so findet auf alle Übertretungen das
-ordentliche Verfahren gemäss Schweizerischer Strafprozessordnung vom 5.
-Oktober 2007 (StPO6)) Anwendung. *
-1)
-2)
-3)
-4)
-5)
-6)
-
-BSG 922.11
-BSG 923.11
-BSG 426.11
-SR 741.03
-SR 741.031
-SR 312.0; BBl 2007 6977
-
-3
-
-324.111
-
-Art. 4
-Ablehnung, Verzeigung
-1
-Die zur Erhebung von Ordnungsbussen ermächtigten Polizeiorgane sind verpflichtet, der fehlbaren Person mitzuteilen, dass sie das Ordnungsbussenverfahren ablehnen kann. In diesem Fall ist Anzeige zu erstatten, und es findet
-das ordentliche Verfahren statt.
-Art. 5
-Bezahlung, Quittung, Bedenkfrist
-1
-Die fehlbare Person kann die Busse sofort oder innerhalb von 30 Tagen bezahlen.
-2
-
-Bei sofortiger Bezahlung wird eine Quittung ohne den Namen der fehlbaren
-Person ausgestellt.
-3
-
-Wird die Ordnungsbusse nicht sofort bezahlt, erhält die fehlbare Person ein
-Bedenkfristformular. Zahlt sie innert Frist, wird das Formular vernichtet.
-Andernfalls leiten die Polizeiorgane das ordentliche Verfahren ein.
-Art. 6
-Personen ohne Wohnsitz in der Schweiz
-1
-Bezahlt eine fehlbare Person ohne Wohnsitz in der Schweiz die Busse nicht
-sofort, hat sie den Betrag zu hinterlegen oder anderweitige angemessene Sicherheit zu leisten.
-Art. 7
-Formulare, Kosten
-1
-Im Ordnungsbussenverfahren werden die offiziellen Formulare verwendet.
-2
-
-Das Ordnungsbussenverfahren ist kostenlos.
+…
 
 Art. 8
 Administration
 1
-Die im Zusammenhang mit der Erhebung und dem Inkasso von Ordnungsbussen stehenden administrativen Arbeiten werden von der Ordnungsbussenzentrale der Kantonspolizei oder von den Gemeinden besorgt.
+Die im Zusammenhang mit der Erhebung und dem Inkasso von Ordnungsbussen stehenden administrativen Arbeiten werden von der Ordnungsbussenzentrale der Kantonspolizei oder im Falle einer Aufgabendelegation gemäss
+Polizeigesetzgebung von den Gemeinden besorgt. *
 2
 
-Werden sie von den Gemeinden besorgt, so tragen diese die dabei anfallenden Kosten.
+Werden sie von den Gemeinden besorgt, so tragen diese die dabei anfallenden Kosten und verantworten in ihrem Zuständigkeitsbereich die erforderlichen
+Ermittlungsarbeiten und die Anzeigeerstattung. *
 3
 
-Nimmt eine Gemeinde in den Fällen von Absatz 2 die mit der Bearbeitung und
-Verwaltung der Ordnungsbussen erforderlichen Administrativarbeiten nicht selber wahr, kann sie diese Aufgaben der Ordnungsbussenzentrale der Kantonspolizei zu kostendeckenden Ansätzen übertragen.
-
-324.111
-
+Die Gemeinden können die mit der Bearbeitung und Verwaltung der Ordnungsbussen erforderlichen Administrativarbeiten der Ordnungsbussenzentrale
+der Kantonspolizei zu kostendeckenden Ansätzen übertragen. *
 4
 
+Erfolgt die Verarbeitung von Ordnungsbussen durch die Ordnungsbussenzentrale der Kantonspolizei, legt die Kantonspolizei die technischen und
+administrativen Rahmenbedingungen für die Datenübermittlung fest. *
 Art. 9
-Verfügungsrecht über die Ordnungsbussen
+Einnahmen aus Ordnungsbussen *
 1
-Werden die administrativen Arbeiten durch die Gemeinden besorgt, fallen die
-Beträge der Ordnungsbussen, welche von Polizeiorganen gemäss Artikel 1 Absätze 2 und 3 verhängt worden sind, den Gemeinden zu.
+Die im Ordnungsbussenverfahren erhobenen Einnahmen aus der übertragenen Aufgabenerfüllung gemäss Artikel 34 bis 36 PolG fallen an die Gemeinden. *
 2
 
-Die Beträge der auf Grund des ordentlichen Strafverfahrens ausgefällten Bussen und die Beträge der durch die Kantonspolizei oder die Organe der Jagdund Wildtieraufsicht, der Naturschutzaufsicht sowie der Fischereiaufsicht verhängten Ordnungsbussen fallen dem Kanton zu.
-Art. 10
-Übergangsbestimmungen
-1
-Gemeinden, welche nach bisherigem Recht von der Polizei- und Militärdirektion zur Erhebung von bestimmten Ordnungsbussen ermächtigt waren, bleiben
-dazu bis zum Abschluss eines Vertrages gemäss Artikel 8 PolG 1) berechtigt.
+Die Beträge der aufgrund des ordentlichen Strafverfahrens ausgefällten Bussen und die Beträge der durch die Kantonspolizei oder andere kantonale Behörden verhängten Ordnungsbussen fallen dem Kanton zu. *
+Art. 10 *
+
+…
+
 Art. 11
 Aufhebung eines Erlasses
 1
 Die Verordnung vom 6. Dezember 1972 über die Ordnungsbussen wird aufgehoben.
+
+3
+
+324.111
+
 Art. 12
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-A1 Anhang 1 zu Artikel 1: Bussenliste
+A1 Anhang 1 zu Artikel 1: Kantonale Bussenliste *
 Art. A1-1 *
 1
 
@@ -195,45 +128,22 @@ CHF
 
 1
 
-Nichtmitführen der Handelsreisendenkarte (Art. 14 Abs. 1
-Bst. f des Bundesgesetzes
-vom 23. März 2001 über das
-Gewerbe der Reisenden2))
+... *
 
-150
-
-1)
-2)
-
-BSG 551.1
-SR 943.1
-
-5
-
-324.111
-
-A
-
-Gewerbepolizei
-
-CHF
+... *
 
 2
 
 Nichtverlassen eines Gastwirt- 40
-schaftsbetriebes als Gast zur
+schaftsbetriebs als Gast zur
 Schliessungsstunde (Art. 49
-Abs. 1 Bst. f des Gastgewerbegesetzes vom 11. November
-19931)) *
+Abs. 2 des Gastgewerbegesetzes vom 11. November 1993
+[GGG]1)) *
 
 2a *
 
-Widerhandlung als Gast gegen 40
-das Rauchverbot (Art. 49 Abs.
-1 Bst. f des Gastgewerbegesetzes vom 11. November
-1993 [GGG]2)) und Art. 5 des
-Gesetzes vom 10. September
-2008 zum Schutz vor Passivrauchen [SchPG]3))
+Missachtung des Rauchverbots 80 *
+als Gast eines Gastgewerbebetriebs (Art. 49 Abs. 2 GGG) *
 
 3
 
@@ -242,7 +152,7 @@ Spielsalon an eine jugendliche
 Person vor Erreichen des zutrittsberechtigten Alters (Art. 20
 der Spielapparateverordnung
 vom 20. Dezember 1995
-[SpV]4))
+[SpV]2))
 
 2
 
@@ -256,19 +166,24 @@ Strafrecht
 Leichte Fälle von Nachtruhestörung und des unanständigen Benehmens (Art. 12 des
 Gesetzes vom 9. April 2009
 über das kantonale Strafrecht
-[KStrG]5)), *
+[KStrG]3)), *
 
 1)
 2)
 3)
-4)
-5)
 
 BSG 935.11
-BSG 935.11
-BSG 811.51
 BSG 935.551
 BSG 311.1
+
+CHF
+
+324.111
+B
+
+4
+Gesetz über das kantonale
+Strafrecht
 
 CHF
 
@@ -281,19 +196,14 @@ ohne Nachtruhestörung *
 
 90
 
-324.111
-B
-
-6
-Gesetz über das kantonale
-Strafrecht
-
-CHF
-
 c unanständiges Benehmen
 mit Nachtruhestörung *
 
 180
+
+*
+
+d Urinieren in der Öffentlichkeit 140
 
 C
 
@@ -303,46 +213,46 @@ CHF
 
 5
 
-Nichtmitführen des Viehhänd- 40
-lerpatentes (Art. 20 und 26
-Abs. 2 des Viehhandelskonkordates vom 13. September
-19431))
+Nichtmitführen des Viehhändlerpatents (Art. 37 Bst. e der
+eidgenössischen Tierseuchenverordnung vom 27. Juni 1995
+[TSV]1)) *
+
+40
 
 6
 
 Missachtung der Leinenpflicht
 (Art. 7 des Hundegesetzes
-vom 27. März 20122))
+vom 27. März 20122)) *
 
 100 *
 
 7
 
-Unbeaufsichtigtes Laufenlassen eines Hundes im öffentlichen Raum (Art. 5 Abs. 2 Hundegesetz)
+Unbeaufsichtigtes Laufenlassen eines Hundes im öffentlichen Raum (Art. 5 Abs. 2 Hundegesetz) *
 
 100 *
 
 8
 
 Unwirksame Kontrolle eines
-Hundes (Art. 5 Abs. 2 Hundegesetz)
+Hundes (Art. 5 Abs. 2 Hundegesetz) *
 
 100 *
 
 9
 
 Unberechtigtes gleichzeitiges
+100 *
 Ausführen von mehr als drei
 mehr als vier Monate alten
-Hunden (Art. 9 Hundegesetz)
-
-100 *
+Hunden (Art. 9 Hundegesetz) *
 
 10
 
-Nichtführen der Viehhandelskontrolle (Art. 37 Bst. a TSV)
+... *
 
-150 *
+... *
 
 *
 
@@ -350,63 +260,51 @@ Nichtführen der Viehhandelskontrolle (Art. 37 Bst. a TSV)
 
 …
 
-4
+11a *
+
+Nichtbeseitigen von Hundekot
+(Art. 10 Hundegesetz)
+
+100
 
 1)
 2)
 
-BSG 916.71
+SR 916.401
 BSG 916.31
 
-7
+5
 
 324.111
 
-D
-
-Waldstrassen
-
-CHF
-
-12
-
-Missachtung des Fahrverbotes 100
-für Waldstrassen (Art. 43 Abs.
-1 des Bundesgesetzes vom 4.
-Oktober 1991 über den Wald
-[Waldgesetz, WaG]1))
-
+4
 5
 
 E
 
 Abfallbewirtschaftung
 
+CHF
+
 13
 
-Hinauswerfen von Gegenstän- 200 *
-den aus dem Fahrzeug (Art. 60
-Abs. 6 der eidgenössischen
-Verkehrsregelnverordnung vom
-13. November 1962 [VRV]2)) *
+... *
+
+... *
 
 14
 
-Zurücklassen, Wegwerfen oder
-Ablagern folgender Kleinabfälle
-ausserhalb von Abfallanlagen
-oder Sammelstellen (Art. 37
-Abs. 1 Bst. a des Gesetzes
-vom 18. Juni 2003 über die Abfälle, Abfallgesetz [AbfG]3), Art.
-10 und 15 Hundegesetz): *
-
-*
+Zurücklassen, Wegwerfen oder *
+Ablagern folgender Abfälle ausserhalb von Abfallanlagen oder
+Sammelstellen (Art. 37 Abs. 1
+Bst. a des Gesetzes vom 18.
+Juni 2003 über die Abfälle [Abfallgesetz, AbfG]1)): *
 
 14.1
 
-Hundekot
+... *
 
-150 *
+... *
 
 14.2
 
@@ -433,22 +331,8 @@ Essensreste bis zu einer Menge von fünf Litern
 Siedlungsabfälle aller Art in folgenden Mengen:
 
 1)
-2)
-3)
 
-SR 921.0
-SR 741.11
 BSG 822.1
-
-CHF
-
-324.111
-E
-
-8
-Abfallbewirtschaftung
-
-CHF
 
 a ab fünf bis 17 Liter
 
@@ -465,6 +349,27 @@ c ab 35 bis 60 Liter
 d ab 60 bis 110 Liter
 
 300
+
+324.111
+
+6
+
+E
+
+Abfallbewirtschaftung
+
+CHF
+
+14.6 *
+
+Entsorgung von Abfällen aus
+150
+Haushalten oder Betrieben in
+öffentlichen Abfallbehältern des
+Kantons (Art. 37 Abs. 1 Bst. a1
+AbfG)
+
+6
 
 F
 
@@ -518,15 +423,13 @@ in der gleichen Zeitperiode (Art.
 21 Abs. 1 und 2 JaV i.V.m. Art.
 31 Abs. 1 Bst. a JWG)
 
-6
-
 1)
 2)
 
 BSG 922.111
 BSG 922.11
 
-9
+7
 
 324.111
 
@@ -596,7 +499,7 @@ SR 922.0
 
 324.111
 
-10
+8
 
 F
 
@@ -661,7 +564,7 @@ Missachten der Leinenpflicht
 SR 916.40
 BSG 922.63
 
-11
+9
 
 324.111
 
@@ -732,7 +635,7 @@ Der Staatsschreiber: Nuspliger
 
 324.111
 
-12
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -894,7 +797,7 @@ geändert
 
 09-44
 
-13
+11
 
 324.111
 
@@ -1052,7 +955,7 @@ geändert
 
 324.111
 
-14
+12
 
 Beschluss
 16.08.2017
@@ -1095,6 +998,44 @@ Inkrafttreten
 22.11.2017
 
 01.04.2018
+
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. A1-1 Abs. 5,
@@ -1123,6 +1064,24 @@ Tabelle, "28" /
 "Jagd und Wildtierschutz"
 Art. A1-1 Abs. 6,
 Tabelle, "29a"
+Erlasstitel
+Ingress
+Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1a
+Art. 1 Abs. 2
+Art. 1 Abs. 2, a
+Art. 1 Abs. 2, b
+Art. 1 Abs. 2, c
+Art. 1 Abs. 3
+Art. 1 Abs. 4
+Art. 1a
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 7
 
 Änderung
 geändert
@@ -1166,6 +1125,332 @@ eingefügt
 
 18-011
 
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+
+13
+
+324.111
+
+Beschluss
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+Element
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 10
+Titel A1
+Art. A1-1 Abs. 1,
+Tabelle, "1" /
+"Gewerbepolizei"
+Art. A1-1 Abs. 1,
+Tabelle, "1" /
+"CHF"
+Art. A1-1 Abs. 1,
+Tabelle, "2" /
+"Gewerbepolizei"
+Art. A1-1 Abs. 1,
+Tabelle, "2a" /
+"Gewerbepolizei"
+Art. A1-1 Abs. 1,
+Tabelle, "2a" /
+"CHF"
+Art. A1-1 Abs. 2,
+Tabelle, ""
+Art. A1-1 Abs. 3,
+Tabelle, "5" / "Veterinär- und Hundewesen"
+Art. A1-1 Abs. 3,
+Tabelle, "6" / "Veterinär- und Hundewesen"
+Art. A1-1 Abs. 3,
+Tabelle, "7" / "Veterinär- und Hundewesen"
+Art. A1-1 Abs. 3,
+Tabelle, "8" / "Veterinär- und Hundewesen"
+Art. A1-1 Abs. 3,
+Tabelle, "9" / "Veterinär- und Hundewesen"
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+eingefügt
+
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+324.111
+
+14
+
+Beschluss
+20.11.2019
+
+Inkrafttreten
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+Element
+Art. A1-1 Abs. 3,
+Tabelle, "10" /
+"Veterinär- und
+Hundewesen"
+Art. A1-1 Abs. 3,
+Tabelle, "10" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, "11a"
+Art. A1-1 Abs. 4,
+Tabelle, "12"
+Art. A1-1 Abs. 5,
+Tabelle, "13" /
+"Abfallbewirtschaftung"
+Art. A1-1 Abs. 5,
+Tabelle, "13" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14" /
+"Abfallbewirtschaftung"
+Art. A1-1 Abs. 5,
+Tabelle, "14.1" /
+"Abfallbewirtschaftung"
+Art. A1-1 Abs. 5,
+Tabelle, "14.1" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14.6"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+19-074
+
+geändert
+
+19-074
+
+eingefügt
+
+19-074
+
+aufgehoben
+
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+geändert
+
+19-074
+
+eingefügt
+
+19-074
+
 15
 
 324.111
@@ -1173,16 +1458,221 @@ eingefügt
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 1
 Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1a
 Art. 1 Abs. 2
+Art. 1 Abs. 2
+Art. 1 Abs. 2, a
+Art. 1 Abs. 2, b
+Art. 1 Abs. 2, c
 Art. 1 Abs. 3
+Art. 1 Abs. 3
+Art. 1 Abs. 4
+Art. 1a
+Art. 2
+Art. 3
 Art. 3 Abs. 2
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 10
+Titel A1
 Art. A1-1
+Art. A1-1 Abs. 1,
+Tabelle, "1" /
+"Gewerbepolizei"
+Art. A1-1 Abs. 1,
+Tabelle, "1" /
+"CHF"
+Art. A1-1 Abs. 1,
+Tabelle, "2" /
+"Gewerbepolizei"
+
+Beschluss
+18.09.2002
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2013
+20.11.2019
+20.11.2019
+17.10.2007
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+17.10.2007
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+27.10.2010
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+19.05.2004
+20.11.2019
+
+Inkrafttreten
+01.01.2003
+01.01.2020
+01.01.2020
+01.01.2020
+01.02.2014
+01.01.2020
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.08.2004
+01.01.2020
+
+Änderung
+Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+02-63
+19-074
+19-074
+19-074
+13-105
+19-074
+19-074
+07-107
+19-074
+19-074
+19-074
+19-074
+07-107
+19-074
+19-074
+19-074
+19-074
+19-074
+10-108
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+04-42
+19-074
+
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
+01.04.2009
+
+01.07.2009
+
+geändert
+
+09-44
+
+324.111
+Element
 Art. A1-1 Abs. 1,
 Tabelle, "2" /
 "Gewerbepolizei"
 Art. A1-1 Abs. 1,
 Tabelle, "2a"
+Art. A1-1 Abs. 1,
+Tabelle, "2a" /
+"Gewerbepolizei"
+Art. A1-1 Abs. 1,
+Tabelle, "2a" /
+"CHF"
 Art. A1-1 Abs. 2,
 Tabelle, "4" / "Gesetz über das
 kantonale Strafrecht"
@@ -1195,52 +1685,29 @@ kantonale Strafrecht"
 Art. A1-1 Abs. 2,
 Tabelle, "" / "Gesetz über das
 kantonale Strafrecht"
+Art. A1-1 Abs. 2,
+Tabelle, ""
 Art. A1-1 Abs. 3
+Art. A1-1 Abs. 3,
+Tabelle, "5" / "Veterinär- und Hundewesen"
+Art. A1-1 Abs. 3,
+Tabelle, "6" / "Veterinär- und Hundewesen"
 Art. A1-1 Abs. 3,
 Tabelle, "6" /
 "CHF"
-Art. A1-1 Abs. 3,
-Tabelle, "7" /
-"CHF"
-Art. A1-1 Abs. 3,
-Tabelle, "8" /
-"CHF"
 
+16
 Beschluss
-18.09.2002
-20.11.2013
-17.10.2007
-17.10.2007
-27.10.2010
-19.05.2004
-01.04.2009
+20.11.2019
 
 Inkrafttreten
-01.01.2003
-01.02.2014
-01.01.2008
-01.01.2008
-01.01.2011
-01.08.2004
-01.07.2009
+01.01.2020
 
 Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
-02-63
-13-105
-07-107
-07-107
-10-108
-04-42
-09-44
+19-074
 
 01.04.2009
 
@@ -1250,6 +1717,22 @@ eingefügt
 
 09-44
 
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
 27.10.2010
 
 01.01.2011
@@ -1282,17 +1765,33 @@ geändert
 
 09-44
 
+20.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-074
+
 19.09.2012
-19.09.2012
+20.11.2019
 
 01.01.2013
-01.01.2013
+01.01.2020
 
 geändert
 geändert
 
 12-92
-12-92
+19-074
+
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
 
 19.09.2012
 
@@ -1302,27 +1801,168 @@ geändert
 
 12-92
 
-19.09.2012
-
-01.01.2013
-
-geändert
-
-12-92
-
-324.111
+17
 Element
 Art. A1-1 Abs. 3,
+Tabelle, "7" / "Veterinär- und Hundewesen"
+Art. A1-1 Abs. 3,
+Tabelle, "7" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, "8" / "Veterinär- und Hundewesen"
+Art. A1-1 Abs. 3,
+Tabelle, "8" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, "9" / "Veterinär- und Hundewesen"
+Art. A1-1 Abs. 3,
 Tabelle, "9" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, "10" /
+"Veterinär- und
+Hundewesen"
+Art. A1-1 Abs. 3,
+Tabelle, "10" /
 "CHF"
 Art. A1-1 Abs. 3,
 Tabelle, "10" /
 "CHF"
 Art. A1-1 Abs. 3,
 Tabelle, ""
+Art. A1-1 Abs. 3,
+Tabelle, "11a"
+Art. A1-1 Abs. 4,
+Tabelle, "12"
 Art. A1-1 Abs. 5,
 Tabelle, "13" /
 "Abfallbewirtschaftung"
+Art. A1-1 Abs. 5,
+Tabelle, "13" /
+"Abfallbewirtschaftung"
+
+324.111
+Beschluss
+20.11.2019
+
+Inkrafttreten
+01.01.2020
+
+Änderung
+geändert
+
+BAG-Fundstelle
+19-074
+
+19.09.2012
+
+01.01.2013
+
+geändert
+
+12-92
+
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
+19.09.2012
+
+01.01.2013
+
+geändert
+
+12-92
+
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
+19.09.2012
+
+01.01.2013
+
+geändert
+
+12-92
+
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
+17.05.2006
+
+01.08.2006
+
+geändert
+
+06-64
+
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
+17.05.2006
+
+01.08.2006
+
+aufgehoben
+
+06-64
+
+20.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-074
+
+20.11.2019
+
+01.01.2020
+
+aufgehoben
+
+19-074
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
+324.111
+Element
+Art. A1-1 Abs. 5,
+Tabelle, "13" /
+"CHF"
 Art. A1-1 Abs. 5,
 Tabelle, "13" /
 "CHF"
@@ -1334,6 +1974,15 @@ Tabelle, "14" /
 "Abfallbewirtschaftung"
 Art. A1-1 Abs. 5,
 Tabelle, "14" /
+"Abfallbewirtschaftung"
+Art. A1-1 Abs. 5,
+Tabelle, "14" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14.1" /
+"Abfallbewirtschaftung"
+Art. A1-1 Abs. 5,
+Tabelle, "14.1" /
 "CHF"
 Art. A1-1 Abs. 5,
 Tabelle, "14.1" /
@@ -1353,52 +2002,20 @@ Art. A1-1 Abs. 5,
 Tabelle, "" / "CHF"
 Art. A1-1 Abs. 5,
 Tabelle, "" / "CHF"
-Art. A1-1 Abs. 6,
-Tabelle, "16a"
+Art. A1-1 Abs. 5,
+Tabelle, "14.6"
 
-16
+18
 Beschluss
-19.09.2012
+11.02.2004
 
 Inkrafttreten
-01.01.2013
+01.06.2004
 
 Änderung
 geändert
 
 BAG-Fundstelle
-12-92
-
-17.05.2006
-
-01.08.2006
-
-geändert
-
-06-64
-
-17.05.2006
-
-01.08.2006
-
-aufgehoben
-
-06-64
-
-16.08.2017
-
-01.01.2018
-
-geändert
-
-17-050
-
-11.02.2004
-
-01.06.2004
-
-geändert
-
 04-21
 
 16.08.2017
@@ -1409,6 +2026,14 @@ geändert
 
 17-050
 
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
 16.08.2017
 
 01.01.2018
@@ -1416,6 +2041,14 @@ geändert
 geändert
 
 17-050
+
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
 
 19.09.2012
 
@@ -1425,6 +2058,30 @@ geändert
 
 12-92
 
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
+20.11.2019
+
+01.01.2020
+
+geändert
+
+19-074
+
 16.08.2017
 
 01.01.2018
@@ -1473,24 +2130,18 @@ geändert
 
 17-050
 
-16.08.2017
+20.11.2019
 
-01.01.2018
-
-geändert
-
-17-050
-
-13.04.2011
-
-01.04.2012
+01.01.2020
 
 eingefügt
 
-11-46
+19-074
 
-17
+19
 Element
+Art. A1-1 Abs. 6,
+Tabelle, "16a"
 Art. A1-1 Abs. 6,
 Tabelle, "16a" /
 "Jagd und Wildtierschutz"
@@ -1519,15 +2170,23 @@ Tabelle, "32"
 
 324.111
 Beschluss
-29.06.2016
+13.04.2011
 
 Inkrafttreten
-01.05.2017
+01.04.2012
 
 Änderung
-geändert
+eingefügt
 
 BAG-Fundstelle
+11-46
+
+29.06.2016
+
+01.05.2017
+
+geändert
+
 16-049
 
 29.06.2016

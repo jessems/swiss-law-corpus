@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "324.111"
-title: "Verordnung über die Ordnungsbussen"
+title: "Kantonale Ordnungsbussenverordnung"
 lang: "fr"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/119587/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/201988/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -14,46 +14,50 @@ format: "pdf"
 324.111
 
 Ordonnance
-cantonale sur les amendes d'ordre (OCAO)
-du 18.09.2002 (état au 01.04.2018)
+cantonale sur les amendes d'ordre * (OCAO)
+du 18.09.2002 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 4 de la loi fédérale du 24 juin 1970 sur les amendes d'ordre (LAO) 1)
-et l'article 2, alinéa 2 de la loi du 12 septembre 1971 portant introduction de la
-loi fédérale du 24 juin 1970 sur les amendes d'ordre infligées aux usagers de la
-route et instituant d'autres amendes d'ordre2),
-sur proposition de la Direction de la police et des affaires militaires,
+vu l'article 2, alinéa 1 de la loi du 18 mars 2016 sur les amendes d'ordre
+(LAO)1), l'article 2, alinéa 2 de la loi du 12 septembre 1971 portant introduction
+de la loi fédérale du 24 juin 1970 sur les amendes d'ordre infligées aux usagers
+de la route et instituant d'autres amendes d'ordre 2) et l'article 47 de la loi du
+11 juin 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs
+(LiCPM)3),
+sur proposition de la Direction de la police et des affaires militaires, *
 arrête:
 Art. 1
-Organes de police compétents
+Compétence *
 1
-Les organes de police du canton sont habilités, lorsqu’ils portent l’uniforme de
-service, à infliger des amendes d’ordre pour les infractions mentionnées dans
-l’annexe à la présente ordonnance, des amendes d’ordre relevant de la police
-de la circulation selon la LAO, ainsi que l’amende d’ordre prévue à l’article 28b
-de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (loi sur les stupéfiants, LStup)3). *
+Les autorités du canton sont habilitées, dans la limite de leurs compétences
+et attributions légales, à infliger des amendes d'ordre conformément aux listes
+de la législation fédérale sur les amendes d'ordre et pour les infractions mentionnées dans l'annexe 1 à la présente ordonnance (liste des amendes cantonales). *
+1a
+
+Les amendes d'ordre relevant de la législation sur la circulation routière, la
+redevance pour l'utilisation des routes nationales et la navigation intérieure
+sont infligées par des membres de la Police cantonale portant l'uniforme de
+service. *
 2
 
-Les organes de police des communes n’ont la compétence d’infliger des
-amendes d’ordre pour les infractions mentionnées dans l’annexe à la présente
-ordonnance que s’ils ont conclu avec la Direction de la police et des affaires
-militaires un contrat au sens de l’article 8 de la loi du 8 juin 1997 sur la police
-(LPol)4). *
-3
+Les organes des communes n'ont la compétence visée à l'alinéa 1 que *
 
-Les dispositions de l’ordonnance du 17 octobre 2007 sur la police (OPol) 5)
-sont également applicables à la perception d’amendes d’ordre par les communes dans le domaine de la circulation routière. *
+a*
+b*
 
 1)
 
-RS 741.03
+s'ils ont conclu avec la Direction de la sécurité un contrat selon les articles
+34, 35 ou 36 de la loi du 10 février 2019 sur la police (LPol) 4);
+s'ils satisfont aux exigences posées par la législation fédérale sur les
+amendes d'ordre et la législation sur la police et
+
+RS 314.1
 RSB 324.1
 3)
-RS 812.121
+RSB 271.1
 4)
 RSB 551.1
-5)
-RSB 551.111
 * Tableaux des modifications à la fin du document
 02-63
 2)
@@ -62,144 +66,67 @@ RSB 551.111
 
 2
 
-4
+c*
 
-Dans la mesure où l'on inflige des amendes d'ordre en matière de chasse, de
-protection du gibier, de pêche et de protection de la nature en vertu de la loi du
-25 mars 2002 sur la chasse et la protection de la faune sauvage 1), de la loi du
-21 juin 1995 sur la pêche (LPê)2) et de la loi du 15 septembre 1992 sur la protection de la nature3), les personnes chargées d'exercer la surveillance dans
-ces domaines, hormis les gardes-chasse volontaires, sont également habilitées
-à le faire. Ces personnes agissent alors en tant qu'organes de police.
-Art. 2
-Exclusion de la procédure de l'amende d'ordre
+si leurs membres portent l'uniforme de service, pour autant que le contrat
+visé aux articles 34, 35 ou 36 LPol ne stipule pas autre chose.
+3–4
+…*
+Art. 1a *
+Conditions, obligations et procédure
 1
-La procédure de l'amende d'ordre est exclue lorsque l'infraction
-a
+Les dispositions de la législation fédérale sur les amendes d'ordre s'appliquent aux conditions, aux obligations et à la procédure en matière de perception d'amendes d'ordre.
+Art. 2–7 *
 
-a causé la mise en danger ou la blessure de tiers ou un dommage maté riel;
-b
-n'a pas été constatée par des organes de police autorisés, sous réserve
-de l'article 2, lettre b LAO4); ou
-c
-est le fait d'un enfant.
-2
-La procédure de l'amende d'ordre est également exclue si
-a
-b
-
-la personne qui a commis l'infraction se voit reprocher simultanément une
-autre infraction qui ne figure pas sur la liste des amendes; ou
-le montant total de plusieurs amendes dépasse 600 francs.
-
-Art. 3
-Concours de plusieurs contraventions
-1
-Lorsqu'une personne commet une ou plusieurs infractions réprimées par plusieurs amendes d'ordre, celles-ci sont cumulées pour constituer une amende
-globale. Les dispositions de l'article 2 de l'ordonnance fédérale du 4 mars 1996
-sur les amendes d'ordre (OAO)5) sont réservées.
-2
-
-Si la personne en question refuse la procédure de l'amende d'ordre pour une
-seule des contraventions qui lui sont reprochées, la procédure ordinaire selon
-le code de procédure pénale suisse du 5 octobre 2007 (CPP) 6) sera appliquée
-à toutes ces contraventions. *
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-RSB 922.11
-RSB 923.11
-RSB 426.11
-RS 741.03
-RS 741.031
-RS 312.0; FF2007 6583
-
-3
-
-324.111
-
-Art. 4
-Refus, dénonciation
-1
-Les organes de police habilités à infliger des amendes d'ordre sont tenus d'informer la personne qui a commis l'infraction qu'il lui est loisible de refuser la
-procédure de l'amende d'ordre. En cas de refus, une dénonciation est établie
-et la procédure ordinaire est appliquée.
-Art. 5
-Paiement, quittance, délai de réflexion
-1
-La personne qui a commis l'infraction peut payer l'amende d'ordre immédiatement ou dans les 30 jours.
-2
-
-En cas de paiement immédiat, l'organe de police établit une quittance qui ne
-porte pas le nom de la personne en question.
-3
-
-Si la personne qui a commis l'infraction ne paie pas l'amende d'ordre immédiatement, elle reçoit une formule de délai de réflexion. Si elle paie dans les
-délais, la formule est détruite. Sinon, l'organe de police engage la procédure
-ordinaire.
-Art. 6
-Personnes sans domicile en Suisse
-1
-Si la personne qui a commis l'infraction ne paie pas l'amende d'ordre immédiatement et qu'elle n'a pas de domicile en Suisse, elle doit en consigner le
-montant ou fournir une sûreté appropriée.
-Art. 7
-Formules, coût
-1
-Dans la procédure de l'amende d'ordre, seules les formules officielles peuvent
-être utilisées.
-2
-
-La procédure de l'amende d'ordre est gratuite.
+…
 
 Art. 8
 Administration
 1
 Les travaux administratifs liés au prononcé et à l'encaissement des amendes
-d'ordre sont effectués par la centrale des amendes d'ordre de la police canto nale ou par les communes.
+d'ordre sont effectués par la centrale des amendes d'ordre de la Police cantonale ou, en cas de délégation de compétences conformément à la législation
+sur la police, par les communes. *
 2
 
 Si les travaux administratifs sont effectués par la commune, c'est elle qui en
-assume les frais.
+assume les frais, qui accomplit les vérifications nécessaires relevant de son
+domaine de compétences et qui procède aux dénonciations. *
 3
 
-Si la commune n'effectue pas elle-même les travaux administratifs liés aux
-amendes d'ordre, elle peut les confier à la centrale des amendes d'ordre de la
-police cantonale; dans ce cas, la commune verse un montant assurant la couverture des frais.
-
-324.111
-
+La commune peut confier les travaux administratifs liés aux amendes d'ordre
+à la centrale des amendes d'ordre de la Police cantonale; dans ce cas, elle
+verse un montant assurant la couverture des frais. *
 4
 
+Si la centrale des amendes d'ordre de la Police cantonale s'occupe du traitement des amendes d'ordre, la Police cantonale définit les exigences techniques et administratives s'appliquant à la transmission des données. *
 Art. 9
-Droit de disposer des amendes d'ordre
+Recettes provenant des amendes d'ordre *
 1
-Si la commune se charge elle-même des travaux administratifs, les recettes
-provenant des amendes d'ordre infligées en vertu de l'article 1, alinéas 2 et 3,
-lui sont acquises.
+Les recettes dégagées par la procédure d'amende d'ordre et provenant de la
+délégation de compétences selon les articles 34 à 36 LPol reviennent à la commune. *
 2
 
-Les recettes provenant des amendes infligées selon la procédure pénale ordinaire, de même que des amendes d'ordre infligées par la police cantonale ou
-les organes de surveillance en matière de chasse, de protection du gibier, de
-pêche et de protection de la nature sont acquises au canton.
-Art. 10
-Disposition transitoire
-1
-Les communes déjà habilitées par la Direction de la police et des affaires militaires à infliger certaines amendes d'ordre le restent jusqu'à conclusion d'un
-contrat au sens de l'article 8 LPol1).
+Les recettes provenant des amendes infligées selon la procédure pénale ordinaire, de même que des amendes d'ordre infligées par la Police cantonale ou
+d'autres autorités cantonales reviennent au canton. *
+Art. 10 *
+
+…
+
 Art. 11
 Abrogation d'un acte législatif
 1
 L'ordonnance du 6 décembre 1972 sur les amendes d'ordre est abrogée.
+
+3
+
+324.111
+
 Art. 12
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-A1 Annexe 1 à l'article 1: Liste des amendes
+A1 Annexe 1 à l'article 1: Liste des amendes cantonales *
 Art. A1-1 *
 1
 
@@ -207,12 +134,13 @@ A
 
 Police du commerce
 
+CHF
+
 1
 
-Ne pas être porteur de la carte 150
-de voyageur de commerce (art.
-14, al. 1, lit. f de la loi fédérale
-du 23 mars 2001 sur le commerce itinérant2))
+... *
+
+... *
 
 2
 
@@ -220,37 +148,16 @@ En tant que client ou cliente, ne 40
 pas quitter un établissement
 d'hôtellerie ou de restauration
 à l'heure de fermeture (art. 49,
-al. 1, lit. f, de la loi du 11 novembre 1993 sur l'hôtellerie et
-la restauration [LHR]3)) *
-
-1)
-2)
-
-RSB 551.1
-RS 943.1
-
-CHF
-
-5
-
-324.111
-
-A
-
-Police du commerce
-
-CHF
+al. 2 de la loi du 11 novembre
+1993 sur l'hôtellerie et la restauration [LHR]1)) *
 
 2a *
 
-En tant que client ou cliente, ne 40
-pas respecter l'interdiction de
-fumer (art. 49, al. 1, lit. f, de la
-loi du 11 novembre 1993 sur
-l'hôtellerie et la restauration
-[LHR]1) et art. 5 de la loi du 10
-septembre 2008 sur la protection contre le tabagisme passif
-[LPTP]2))
+Ne pas observer l'interdiction
+80 *
+de fumer en tant que client ou
+cliente d'un établissement d'hôtellerie ou de restauration (art.
+49, al. 2 LHR) *
 
 3
 
@@ -258,7 +165,7 @@ Admettre une personne plus
 jeune que la limite d'âge dans
 un salon de jeu (art. 20 de l'ordonnance du 20 décembre
 1995 sur les appareils de jeu
-[OAJ]3))
+[OAJ]2))
 
 100
 
@@ -273,21 +180,25 @@ CHF
 Légers cas de tapage nocturne
 et de conduite inconvenante
 (art. 12 de la loi du 9 avril 2009
-sur le droit pénal cantonal [LDPén]4)), *
+sur le droit pénal cantonal [LDPén]3)), *
 
 2
 
-3)
 1)
 2)
 3)
-4)
 
 RSB 935.11
-RSB 935.11
-RSB 811.51
 RSB 935.551
 RSB 311.1
+
+324.111
+B
+
+4
+Loi sur le droit pénal cantonal
+
+CHF
 
 a tapage nocturne *
 
@@ -303,27 +214,31 @@ tapage nocturne *
 
 180
 
-324.111
+*
 
-6
+d uriner sur la voie publique
+
+140
 
 C
 
 Affaires vétérinaires et canines
 
+CHF
+
 5
 
 Ne pas être porteur de la pa40
 tente de commerce du bétail
-(art. 20 et 26, al. 2 de la
-Convention intercantonale du
-13 septembre 1943 sur le commerce du bétail5))
+(art. 37, lit. e de l'ordonnance
+fédérale du 27 juin 1995 sur les
+épizooties [OFE]1)) *
 
 6
 
 Infraction à l'obligation de tenir
 en laisse (art. 7 de la loi du 27
-mars 2012 sur les chiens)
+mars 2012 sur les chiens2)) *
 
 100 *
 
@@ -331,14 +246,16 @@ mars 2012 sur les chiens)
 
 Défaut de surveillance d'un
 chien dans un espace public
-(art. 5, al. 2, loi sur les chiens)
+(art. 5, al. 2 de la loi sur les
+chiens) *
 
 100 *
 
 8
 
 Défaut de maîtrise d'un chien
-(art. 5, al. 2, loi sur les chiens)
+(art. 5, al. 2 de la loi sur les
+chiens) *
 
 100 *
 
@@ -348,23 +265,28 @@ Infraction à l'interdiction de la
 100 *
 promenade simultanée de plus
 de trois chiens âgés de plus de
-quatre mois (art. 9, loi sur les
-chiens)
+quatre mois (art. 9 de la loi sur
+les chiens) *
 
 10
 
-Ne pas tenir de contrôle du
-150 *
-commerce de bétail (art. 37, lit.
-a OFE)
+... *
 
-5)
+... *
 
-RSB 916.71
+11 *
 
-CHF
+…
 
-7
+…
+
+1)
+2)
+
+RS 916.401
+RSB 916.31
+
+5
 
 324.111
 
@@ -374,24 +296,10 @@ Affaires vétérinaires et canines
 
 CHF
 
-11 *
+11a *
 
-…
-
-…
-
-D
-
-Routes forestières
-
-CHF
-
-12
-
-Ne pas respecter l'interdiction
-de circuler sur des routes forestières (art. 43, al. 1 de la loi
-fédérale du 4 octobre 1991 sur
-les forêts [LFo]1))
+Infraction à l'obligation d'éliminer les déjections d'un chien
+(art. 10 de la loi sur les chiens)
 
 100
 
@@ -403,25 +311,26 @@ CHF
 
 13
 
-Jeter un objet depuis un véhi200 *
-cule (art. 60, al. 6 de l'ordonnance fédérale du 13 novembre 1962 sur les règles de
-la circulation routière [OCR]2)) *
+... *
+
+... *
 
 14
 
-Abandonner, jeter ou stocker
+Abandonner, jeter ou stocker,
 hors installations de traitement
-des déchets ou centres de collecte les petits déchets suivants (art. 37, al. 1, lit. a de la
-loi du 18 juin 2003 sur les déchets [LD]3), art. 10 et 15 de la
-loi sur les chiens): *
+des déchets ou centres de collecte, les déchets suivants (art.
+37, al. 1, lit. a de la loi du 18
+juin 2003 sur les déchets
+[LD]1)): *
 
 *
 
 14.1
 
-crottes de chiens
+... *
 
-150 *
+... *
 
 14.2
 
@@ -437,28 +346,6 @@ emballages, mégots, chewinggums, restes de repas
 
 80 *
 
-4
-
-5
-
-1)
-2)
-3)
-
-RS 921.0
-RS 741.11
-RSB 822.1
-
-324.111
-
-8
-
-E
-
-Gestion des déchets
-
-CHF
-
 14.4
 
 petits déchets tels que ca120 *
@@ -470,6 +357,14 @@ litres
 déchets ménagers urbains de
 diverses natures en quantités
 suivantes:
+
+4
+5
+
+1)
+
+RSB 822.1
+
 a de 5 à 17 litres
 
 150 *
@@ -478,6 +373,14 @@ b de 17 à 35 litres
 
 200 *
 
+324.111
+E
+
+6
+Gestion des déchets
+
+CHF
+
 c de 35 à 60 litres
 
 250 *
@@ -485,6 +388,12 @@ c de 35 à 60 litres
 d de 60 à 110 litres
 
 300
+
+Eliminer des déchets produits
+par les ménages ou les entreprises dans les poubelles publiques du canton (art. 37, al.
+1, lit. a1 LD)
+
+150
 
 F
 
@@ -513,23 +422,6 @@ fixées pour la chasse (art. 16
 OCh en relation avec l'art. 31,
 al. 1, lit. a LCh)
 
-6
-
-1)
-2)
-
-RSB 922.111
-RSB 922.11
-
-9
-
-324.111
-
-F
-
-Chasse et protection de la
-faune sauvage
-
 16a *
 
 Manquement à l'obligation
@@ -539,11 +431,34 @@ fournir une attestation ou ommission de l'inscription dans le
 carnet de contrôle des animaux
 tirés (art. 17a OCh) *
 
+14.6 *
+
+6
+
+1)
+2)
+
+RSB 922.111
+RSB 922.11
+
+7
+
+324.111
+
+F
+
+Chasse et protection de la
+faune sauvage
+
+CHF
+
 17
 
 Outrepasser de 11 à 30% la
 distance maximale de tir admise (art. 18 OCh en relation
 avec l'art. 31, al. 1, lit. a LCh)
+
+100
 
 18
 
@@ -571,27 +486,6 @@ chasse et la protection des
 mammifères et oiseaux sauvages [loi sur la chasse,
 LChP]2)) *
 
-1)
-2)
-
-RSB 922.111.1
-RS 922.
-
-CHF
-
-100
-
-20
-
-324.111
-
-10
-
-F
-
-Chasse et protection de la
-faune sauvage
-
 21
 
 Ne pas être porteur des pièces 20
@@ -599,6 +493,23 @@ de légitimation ou autres documents prescrits pour les chasseurs et les chasseu
 particulier d'une autorisation de
 chasse personnelle valable
 (art. 18, al. 4 LChP)
+
+1)
+2)
+
+RSB 922.111.1
+RS 922.
+
+20
+
+324.111
+
+8
+
+F
+
+Chasse et protection de la
+faune sauvage
 
 22
 
@@ -644,19 +555,6 @@ de base ou avec la patente E
 (art. 17, al. 1 ODCh en relation
 avec l'art. 31, al. 1, lit. a LCh)
 
-1)
-
-RS 916.40
-
-11
-
-324.111
-
-F
-
-Chasse et protection de la
-faune sauvage
-
 26
 
 Inscription incomplète ou incor- 30 *
@@ -669,6 +567,19 @@ sexe, ni l'âge pour les chamois,
 ni la zone de gestion du gibier
 (art. 17 ODCh en relation avec
 l'art. 31, al. 1, lit. a LCh)
+
+1)
+
+RS 916.40
+
+9
+
+324.111
+
+F
+
+Chasse et protection de la
+faune sauvage
 
 27
 
@@ -708,23 +619,6 @@ de la faune sauvage (art. 3, al.
 1, lit. d OPFS en relation avec
 l'art. 31, al. 1, lit. c LCh)
 
-1)
-
-RSB 922.63
-
-CHF
-
-324.111
-
-12
-
-F
-
-Chasse et protection de la
-faune sauvage
-
-CHF
-
 30
 
 Laisser errer des chiens sans
@@ -733,21 +627,29 @@ en relation avec l'art. 18, al. 1,
 lit. d LChP ainsi que l'art. 31,
 al. 1, lit. c LCh)
 
+1)
+
+RSB 922.63
+
+CHF
+
 100
+
+324.111
+
+10
 
 G
 
 Circulation hors de la voie
 publique
 
-CHF
-
 31 *
 
 Circuler sur des espaces verts 120
 ou d'autres surfaces non destinées à la circulation motorisée
 (art. 58a de l'ordonnance cantonale du 20 octobre 2004 sur
-la circulation routière [OCCR]1))
+la circulation routière [OCCR]2))
 
 32 *
 
@@ -758,15 +660,17 @@ destinées à la circulation motorisée (art. 58a OCCR)
 
 Berne, le 18 septembre 2002
 
-1)
+2)
 
 RSB 761.111
+
+CHF
 
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 
-13
+11
 
 324.111
 
@@ -923,7 +827,7 @@ modifié
 324.111
 Décision
 
-14
+12
 
 01.04.2009
 
@@ -1076,7 +980,7 @@ modifié
 
 17-050
 
-15
+13
 Décision
 
 324.111
@@ -1117,6 +1021,48 @@ Entrée en vigueur
 22.11.2017
 
 01.04.2018
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -1139,6 +1085,25 @@ Art. A1-1 al. 6, Tableau, "28" /
 "Chasse et protection de la
 faune sauvage"
 Art. A1-1 al. 6, Tableau, "29a"
+Titre de l'acte législatif
+Préambule
+Art. 1
+Art. 1 al. 1
+Art. 1 al. 1a
+Art. 1 al. 2
+Art. 1 al. 2, a
+Art. 1 al. 2, b
+Art. 1 al. 2, c
+Art. 1 al. 3
+Art. 1 al. 4
+Art. 1a
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8 al. 1
 
 modifié
 
@@ -1175,6 +1140,316 @@ modifié
 introduit
 
 18-011
+
+modifié
+
+19-074
+
+modifié
+titre modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+abrogé
+abrogé
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+
+324.111
+Décision
+
+14
+
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+
+Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 8 al. 4
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 10
+Titre A1
+Art. A1-1 al. 1, Tableau, "1" / "Police du commerce"
+Art. A1-1 al. 1, Tableau, "1" / "CHF"
+Art. A1-1 al. 1, Tableau, "2" / "Police du commerce"
+Art. A1-1 al. 1, Tableau, "2a" / "Police du commerce"
+Art. A1-1 al. 1, Tableau, "2a" /
+"CHF"
+Art. A1-1 al. 2, Tableau, ""
+Art. A1-1 al. 3, Tableau, "5" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "6" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "7" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "8" / "Affaires vétérinaires
+et canines"
+
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+introduit
+
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+15
+Décision
+
+324.111
+
+20.11.2019
+
+Entrée en vigueur
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+20.11.2019
+
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 3, Tableau, "9" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "10" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "10" /
+"CHF"
+Art. A1-1 al. 3, Tableau, "11a"
+Art. A1-1 al. 4, Tableau, "12"
+Art. A1-1 al. 5, Tableau, "13" /
+"Gestion des déchets"
+Art. A1-1 al. 5, Tableau, "13" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14" /
+"Gestion des déchets"
+Art. A1-1 al. 5, Tableau, "14.1" /
+"Gestion des déchets"
+Art. A1-1 al. 5, Tableau, "14.1" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14.6"
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+introduit
+
+19-074
+
+abrogé
+
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+modifié
+
+19-074
+
+introduit
+
+19-074
 
 324.111
 
@@ -1190,155 +1465,193 @@ Modification
 Référence ROB
 
 18.09.2002
-20.11.2013
-17.10.2007
-17.10.2007
-27.10.2010
-19.05.2004
-01.04.2009
+20.11.2019
 
 Entrée en vigueur
 01.01.2003
-01.02.2014
-01.01.2008
-01.01.2008
-01.01.2011
-01.08.2004
-01.07.2009
+01.01.2020
 
 Texte législatif
+Titre de l'acte législatif
+Préambule
+Art. 1
 Art. 1 al. 1
+Art. 1 al. 1
+Art. 1 al. 1a
 Art. 1 al. 2
+Art. 1 al. 2
+Art. 1 al. 2, a
+Art. 1 al. 2, b
+Art. 1 al. 2, c
 Art. 1 al. 3
+Art. 1 al. 3
+Art. 1 al. 4
+Art. 1a
+Art. 2
+Art. 3
 Art. 3 al. 2
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 8 al. 4
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 10
+Titre A1
 Art. A1-1
-Art. A1-1 al. 1, Tableau, "2" / "Police du commerce"
-Art. A1-1 al. 1, Tableau, "2a"
-Art. A1-1 al. 2, Tableau, "4" / "Loi
-sur le droit pénal
-cantonal"
-Art. A1-1 al. 2, Tableau, "" / "Loi sur
-le droit pénal cantonal"
-Art. A1-1 al. 2, Tableau, "" / "Loi sur
-le droit pénal cantonal"
-Art. A1-1 al. 2, Tableau, "" / "Loi sur
-le droit pénal cantonal"
-Art. A1-1 al. 3
-Art. A1-1 al. 3, Tableau, "6" / "CHF"
-Art. A1-1 al. 3, Tableau, "7" / "CHF"
-Art. A1-1 al. 3, Tableau, "8" / "CHF"
-Art. A1-1 al. 3, Tableau, "9" / "CHF"
-Art. A1-1 al. 3, Tableau, "10" /
-"CHF"
-Art. A1-1 al. 3, Tableau, "11"
+Art. A1-1 al. 1, Tableau, "1" / "Police du commerce"
+Art. A1-1 al. 1, Tableau, "1" / "CHF"
 
 première version
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 02-63
-13-105
-07-107
-07-107
-10-108
-04-42
-09-44
+19-074
 
-01.04.2009
-
-01.07.2009
-
-introduit
-
-09-44
-
+20.11.2019
+20.11.2019
+20.11.2013
+20.11.2019
+20.11.2019
+17.10.2007
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+17.10.2007
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
 27.10.2010
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+19.05.2004
+20.11.2019
 
+01.01.2020
+01.01.2020
+01.02.2014
+01.01.2020
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.08.2004
+01.01.2020
 
 modifié
-
-10-108
-
-01.04.2009
-
-01.07.2009
-
-modifié
-
-09-44
-
-01.04.2009
-
-01.07.2009
-
-modifié
-
-09-44
-
-01.04.2009
-
-01.07.2009
-
-modifié
-
-09-44
-
-19.09.2012
-19.09.2012
-
-01.01.2013
-01.01.2013
-
+titre modifié
 modifié
 modifié
-
-12-92
-12-92
-
-19.09.2012
-
-01.01.2013
-
+introduit
 modifié
-
-12-92
-
-19.09.2012
-
-01.01.2013
-
 modifié
-
-12-92
-
-19.09.2012
-
-01.01.2013
-
+introduit
+introduit
+introduit
 modifié
-
-12-92
-
-17.05.2006
-
-01.08.2006
-
-modifié
-
-06-64
-
-17.05.2006
-
-01.08.2006
-
 abrogé
+abrogé
+introduit
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
 
-06-64
+19-074
+19-074
+13-105
+19-074
+19-074
+07-107
+19-074
+19-074
+19-074
+19-074
+07-107
+19-074
+19-074
+19-074
+19-074
+19-074
+10-108
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+19-074
+04-42
+19-074
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
 
 17
 
@@ -1352,20 +1665,326 @@ Modification
 
 Référence ROB
 
+01.04.2009
+
+Entrée en vigueur
+01.07.2009
+
+Art. A1-1 al. 1, Tableau, "2" / "Police du commerce"
+Art. A1-1 al. 1, Tableau, "2" / "Police du commerce"
+Art. A1-1 al. 1, Tableau, "2a"
+Art. A1-1 al. 1, Tableau, "2a" / "Police du commerce"
+Art. A1-1 al. 1, Tableau, "2a" /
+"CHF"
+Art. A1-1 al. 2, Tableau, "4" / "Loi
+sur le droit pénal
+cantonal"
+Art. A1-1 al. 2, Tableau, "" / "Loi sur
+le droit pénal cantonal"
+Art. A1-1 al. 2, Tableau, "" / "Loi sur
+le droit pénal cantonal"
+Art. A1-1 al. 2, Tableau, "" / "Loi sur
+le droit pénal cantonal"
+Art. A1-1 al. 2, Tableau, ""
+Art. A1-1 al. 3
+Art. A1-1 al. 3, Tableau, "5" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "6" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "6" / "CHF"
+
+modifié
+
+09-44
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
+01.04.2009
+
+01.07.2009
+
+introduit
+
+09-44
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
+27.10.2010
+
+01.01.2011
+
+modifié
+
+10-108
+
+01.04.2009
+
+01.07.2009
+
+modifié
+
+09-44
+
+01.04.2009
+
+01.07.2009
+
+modifié
+
+09-44
+
+01.04.2009
+
+01.07.2009
+
+modifié
+
+09-44
+
+20.11.2019
+
+01.01.2020
+
+introduit
+
+19-074
+
+19.09.2012
+20.11.2019
+
+01.01.2013
+01.01.2020
+
+modifié
+modifié
+
+12-92
+19-074
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
+19.09.2012
+
+01.01.2013
+
+modifié
+
+12-92
+
+324.111
+
+18
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2019
+
+Entrée en vigueur
+01.01.2020
+
+Art. A1-1 al. 3, Tableau, "7" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "7" / "CHF"
+Art. A1-1 al. 3, Tableau, "8" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "8" / "CHF"
+Art. A1-1 al. 3, Tableau, "9" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "9" / "CHF"
+Art. A1-1 al. 3, Tableau, "10" / "Affaires vétérinaires
+et canines"
+Art. A1-1 al. 3, Tableau, "10" /
+"CHF"
+Art. A1-1 al. 3, Tableau, "10" /
+"CHF"
+Art. A1-1 al. 3, Tableau, "11"
+Art. A1-1 al. 3, Tableau, "11a"
+Art. A1-1 al. 4, Tableau, "12"
+Art. A1-1 al. 5, Tableau, "13" /
+"Gestion des déchets"
+Art. A1-1 al. 5, Tableau, "13" /
+"Gestion des déchets"
+Art. A1-1 al. 5, Tableau, "13" /
+"CHF"
+
+modifié
+
+19-074
+
+19.09.2012
+
+01.01.2013
+
+modifié
+
+12-92
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
+19.09.2012
+
+01.01.2013
+
+modifié
+
+12-92
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
+19.09.2012
+
+01.01.2013
+
+modifié
+
+12-92
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
+17.05.2006
+
+01.08.2006
+
+modifié
+
+06-64
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
+17.05.2006
+
+01.08.2006
+
+abrogé
+
+06-64
+
+20.11.2019
+
+01.01.2020
+
+introduit
+
+19-074
+
+20.11.2019
+
+01.01.2020
+
+abrogé
+
+19-074
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
+11.02.2004
+
+01.06.2004
+
+modifié
+
+04-21
+
+19
+
+324.111
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 16.08.2017
 
 Entrée en vigueur
 01.01.2018
 
 Art. A1-1 al. 5, Tableau, "13" /
-"Gestion des déchets"
-Art. A1-1 al. 5, Tableau, "13" /
 "CHF"
 Art. A1-1 al. 5, Tableau, "13" /
 "CHF"
 Art. A1-1 al. 5, Tableau, "14" /
 "Gestion des déchets"
 Art. A1-1 al. 5, Tableau, "14" /
+"Gestion des déchets"
+Art. A1-1 al. 5, Tableau, "14" /
+"CHF"
+Art. A1-1 al. 5, Tableau, "14.1" /
+"Gestion des déchets"
+Art. A1-1 al. 5, Tableau, "14.1" /
 "CHF"
 Art. A1-1 al. 5, Tableau, "14.1" /
 "CHF"
@@ -1378,22 +1997,20 @@ Art. A1-1 al. 5, Tableau, "14.4" /
 Art. A1-1 al. 5, Tableau, "" / "CHF"
 Art. A1-1 al. 5, Tableau, "" / "CHF"
 Art. A1-1 al. 5, Tableau, "" / "CHF"
+Art. A1-1 al. 5, Tableau, "14.6"
 Art. A1-1 al. 6, Tableau, "16a"
-Art. A1-1 al. 6, Tableau, "16a" /
-"Chasse et protection de la
-faune sauvage"
 
 modifié
 
 17-050
 
-11.02.2004
+20.11.2019
 
-01.06.2004
+01.01.2020
 
 modifié
 
-04-21
+19-074
 
 16.08.2017
 
@@ -1403,13 +2020,13 @@ modifié
 
 17-050
 
-16.08.2017
+20.11.2019
 
-01.01.2018
+01.01.2020
 
 modifié
 
-17-050
+19-074
 
 19.09.2012
 
@@ -1419,6 +2036,30 @@ modifié
 
 12-92
 
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-050
+
+20.11.2019
+
+01.01.2020
+
+modifié
+
+19-074
+
 16.08.2017
 
 01.01.2018
@@ -1467,13 +2108,13 @@ modifié
 
 17-050
 
-16.08.2017
+20.11.2019
 
-01.01.2018
+01.01.2020
 
-modifié
+introduit
 
-17-050
+19-074
 
 13.04.2011
 
@@ -1483,17 +2124,9 @@ introduit
 
 11-46
 
-29.06.2016
-
-01.05.2017
-
-modifié
-
-16-049
-
 324.111
 
-18
+20
 
 Elément
 
@@ -1508,6 +2141,9 @@ Référence ROB
 Entrée en vigueur
 01.05.2017
 
+Art. A1-1 al. 6, Tableau, "16a" /
+"Chasse et protection de la
+faune sauvage"
 Art. A1-1 al. 6, Tableau, "20" /
 "Chasse et protection de la
 faune sauvage"
@@ -1524,6 +2160,14 @@ Art. A1-1 al. 6, Tableau, "29a"
 Art. A1-1 al. 7
 Art. A1-1 al. 7, Tableau, "31"
 Art. A1-1 al. 7, Tableau, "32"
+
+modifié
+
+16-049
+
+29.06.2016
+
+01.05.2017
 
 modifié
 
