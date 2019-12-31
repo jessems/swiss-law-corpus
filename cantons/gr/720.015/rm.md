@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "rm"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/43143/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/192458/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,17 +13,16 @@ format: "pdf"
 
 Disposiziuns executivas tar la legislaziun da taglia
 (DERtLT)
-dals 27-11-2007 (versiun dals 01-01-2019)
+dals 27-11-2007 (versiun dals 01-01-2020)
 
-sa basond sin l'art. 182 al. 4 da la lescha federala dals 14 da december 1990 davart la
-taglia federala directa (LTFD) 1), sin l'art. 72 al. 3 da la lescha federala dals 14 da
+sa basond sin l'art. 182 al. 4 da la Lescha federala dals 14 da december 1990 davart
+la taglia federala directa (LTFD) 1), sin l'art. 72 al. 3 da la Lescha federala dals 14 da
 december 1990 davart l'armonisaziun da la taglia directa dals chantuns e da las
-vischnancas (LATD) 2), sin l'art. 73 al. 1 da la lescha federala dals 13 d'october 1965
-davart la taglia anticipada (LTAnt) 3), sin l'art. 15 da l'ordinaziun dal cussegl federal
-dals 22 d'avust 1967 davart la fixaziun pauschala da taglia 4), sin l'ordinaziun dal
-cussegl federal dals 2 d'october 1996 tar la cunvegna svizra-americana davart
-l'imposiziun dubla da taglia 5) sco er sin l'art. 45 al. 1 da la constituziun dal chantun
-Grischun dals 18 da matg 2003 / 14 da settember 20036)
+vischnancas (LATD)2), sin l'art. 73 al. 1 da la Lescha federala dals 13 d'october 1965
+davart la taglia anticipada (LTAnt) 3), sin l'art. 15 da l'Ordinaziun dal Cussegl federal
+dals 22 d'avust 1967 davart l'imputaziun da taglias a la funtauna estras 4), sin
+l'Ordinaziun dal Cussegl federal dals 2 d'october 1996 tar la Cunvegna svizraamericana davart l'imposiziun dubla da taglia 5) sco er sin l'art. 45 al. 1 da la
+Constituziun dal chantun Grischun dals 18 da matg 2003 / 14 da settember 2003 6) *
 relaschada da la regenza ils 27 da november 2007
 
 1)
@@ -71,7 +70,7 @@ Art. 2a *
 Imposiziun da taglia tenor las expensas (art. 15 al. 1 lit. a LT)
 1
 L'import minimal tenor l'artigel 15 alinea 1 litera a LT correspunda a quel da
-l'artitgel 14 alinea 3 litera a LTFD 3)
+l'artitgel 14 alinea 3 litera a LTFD3)
 
 1.2. TAGLIA SIN LAS ENTRADAS
 Art. 3
@@ -918,7 +917,7 @@ Art. 51
 1
 Per retschavidras e retschaviders da prestaziuns supplementaras en il senn da la
 lescha davart prestaziuns supplementaras chantunalas tar l'assicuranza da vegls,
-survivents ed invalids 1) sco er per retschavidras e retschaviders da prestaziuns da
+survivents ed invalids1) sco er per retschavidras e retschaviders da prestaziuns da
 sustegniment en il senn da l'artitgel 1 da la lescha chantunala davart il sustegn da
 persunas basegnusas2) po vegnir concedida – sin dumonda – ina taxaziun nulla, sche
 la facultad decisiva importa main che 25 000 francs (persunas che vivan sulettas)
@@ -1136,8 +1135,9 @@ e per il rendaquint da la taglia sin il gudogn e da la taglia sin il chapital a 
 vischnancas sco er da la taglia da cultus ina taxa da 2 pertschient da las taglias
 incassadas.
 
-5. Taglia anticipada, fixaziun pauschala da taglia, restituziun e
-scuntrada da la retenziun supplementara da taglia USA2)
+5. Taglia anticipada, imputaziun da taglias a la funtauna estras,
+restituziun e scuntrada da la retenziun supplementara da taglia
+USA2) *
 Art. 62
 
 1. Restituziun
@@ -1161,9 +1161,9 @@ vegnir contestada.
 2)
 
 DG 720.000
-cf. l'art. 73 al. 1 LTA (CS 642.21), ils art. 15 ss. da l'ordinaziun dal cussegl federal davart la
-fixaziun pauschala da taglia (CS 672.201) sco er ils art. 11 ss. da l'ordinaziun tar la
-cunvegna svizra-americana davart l'imposiziun dubla da taglia (CS 672.933.61)
+guarda art. 73 al. 1 LTA (CS 642.21), art. 15 ss. da l'Ordinaziun davart l'imputaziun da
+taglias a la funtauna estras (CS 672.201) sco er art. 11 ss. da l'Ordinaziun tar la cunvegna
+svizra-americana davart l'imposiziun dubla da taglia (CS 672.933.61)
 
 21
 
@@ -1171,16 +1171,19 @@ cunvegna svizra-americana davart l'imposiziun dubla da taglia (CS 672.933.61)
 Art. 64
 2. Restituziun u scuntrada (art. 72 LT)
 1
-La restituziun dals imports imputabels (fixaziun pauschala da taglia) sco er da la
-retenziun supplementara da taglia USA vegn fatga a norma da la lescha chantunala
-da taglia.
+La restituziun da las taglias a la funtauna estras imputablas sco er da la retenziun
+supplementara da taglia USA vegn fatga tenor las reglas per la taglia anticipada
+(art. 72 LT). *
 Art. 65
 3. Grevezza per il chantun e per las vischnancas
 1
-L'import parzial da la fixaziun pauschala da taglia che na duai – tenor l'artitgel
-20 da l'ordinaziun dal cussegl federal davart la fixaziun pauschala da taglia 1) – betg
-vegnir mess a quint a la fixaziun pauschala da taglia vegn repartì en parts egualas
-tranter il chantun e tranter la vischnanca da domicil da la petenta u dal petent.
+L'import da las taglias a la funtauna estras imputablas vegn – tenor l'Ordinaziun
+davart l'imputaziun da taglias a la funtauna estras 1) – repartì sin las singulas
+suveranitads fiscalas respectivamain sin ils singuls retschaviders da taglia. *
+2
+L'import che sto vegnir adossà a la Confederaziun vegn reducì per la part
+chantunala da la taglia federala directa. Questa reducziun va sin donn e cust dal
+chantun. *
 
 6. … *
 Art. 66 *
@@ -1551,6 +1554,11 @@ Conclus
 11-12-2018
 11-12-2018
 11-12-2018
+17-03-2020
+17-03-2020
+17-03-2020
+17-03-2020
+17-03-2020
 
 Entrada en vigur
 01-01-2014
@@ -1598,6 +1606,11 @@ Entrada en vigur
 01-01-2019
 01-01-2019
 01-01-2019
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
 
 Element
 Art. 61a
@@ -1645,6 +1658,11 @@ Art. 18
 Art. 19
 Art. 23a
 Art. 24
+ingress
+Titel 5.
+Art. 64 al. 1
+Art. 65 al. 1
+Art. 65 al. 2
 
 Modificaziun
 integraziun
@@ -1692,6 +1710,11 @@ midada dal titel
 midada dal titel
 integraziun
 midada dal titel
+midada
+midada
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2014-019
@@ -1738,6 +1761,11 @@ Publicaziun en la CUL
 2018-019
 2018-019
 2018-019
+2020-010
+2020-010
+2020-010
+2020-010
+2020-010
 
 25
 
@@ -1746,6 +1774,7 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+ingress
 Art. 1a
 Art. 2
 Art. 2a
@@ -1805,12 +1834,12 @@ Art. 45 al. 1
 Art. 45 al. 2
 Art. 45 al. 3
 Art. 45 al. 4
-Art. 45 al. 5
 
 26
 
 Conclus
 27-11-2007
+17-03-2020
 11-12-2018
 11-12-2018
 23-09-2014
@@ -1870,10 +1899,10 @@ Conclus
 15-10-2013
 15-10-2013
 15-10-2013
-15-10-2013
 
 Entrada en vigur
 01-01-2008
+01-01-2020
 01-01-2019
 01-01-2019
 01-01-2016
@@ -1933,10 +1962,10 @@ Entrada en vigur
 01-01-2014
 01-01-2014
 01-01-2014
-01-01-2014
 
 Modificaziun
 emprima versiun
+midada
 integraziun
 midada dal titel
 integraziun
@@ -1994,11 +2023,11 @@ midada
 midada dal titel
 midada
 midada
-integraziun
 integraziun
 integraziun
 
 Publicaziun en la CUL
+2020-010
 2018-019
 2018-019
 2014-019
@@ -2028,6 +2057,7 @@ Publicaziun en la CUL
 
 720.015
 Element
+Art. 45 al. 5
 Art. 45 al. 5
 Art. 45a
 Art. 45a
@@ -2064,6 +2094,10 @@ Art. 59a
 Art. 60 al. 3
 Art. 61a
 Art. 61b
+Titel 5.
+Art. 64 al. 1
+Art. 65 al. 1
+Art. 65 al. 2
 Titel 6.
 Art. 66
 Art. 67
@@ -2075,6 +2109,7 @@ Agiunta 1
 Agiunta 2
 
 Conclus
+15-10-2013
 15-02-2016
 15-10-2013
 15-02-2016
@@ -2111,6 +2146,10 @@ Conclus
 15-02-2016
 15-10-2013
 15-02-2016
+17-03-2020
+17-03-2020
+17-03-2020
+17-03-2020
 22-12-2009
 22-12-2009
 22-12-2009
@@ -2122,6 +2161,7 @@ Conclus
 15-02-2016
 
 Entrada en vigur
+01-01-2014
 01-01-2016
 01-01-2014
 01-01-2016
@@ -2158,6 +2198,10 @@ Entrada en vigur
 01-01-2016
 01-01-2014
 01-01-2016
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
 01-01-2010
 01-01-2010
 01-01-2010
@@ -2169,6 +2213,7 @@ Entrada en vigur
 01-01-2016
 
 Modificaziun
+integraziun
 aboliziun
 integraziun
 midada dal titel
@@ -2204,6 +2249,10 @@ integraziun
 integraziun
 integraziun
 integraziun
+integraziun
+midada
+midada
+midada
 integraziun
 aboliziun
 aboliziun
@@ -2233,6 +2282,10 @@ Publicaziun en la CUL
 2016-002
 2016-002
 2016-002
+2020-010
+2020-010
+2020-010
+2020-010
 2016-002
 2016-002
 
