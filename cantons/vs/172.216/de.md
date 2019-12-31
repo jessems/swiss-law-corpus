@@ -3,527 +3,271 @@ jurisdiction: "VS"
 number: "172.216"
 title: "Reglement betreffend die Personen in der beruflichen Grundbildung der Kantonsverwaltung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/181986/de"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.216/versions/2824/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32188"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.216
 
-Reglement
-betreffend die Personen in der beruflichen
-Grundbildung der Kantonsverwaltung
-vom 22.06.2016 (Stand 01.08.2016)
+Reglement<br>betreffend die Personen in der beruflichen Grundbildung der Kantonsverwaltung
+
+vom 22.06.2016 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen die Artikel 29 bis 32 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel vom 13. März 1964 (ArG);
-eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember
-2002 (BBG);
+
+eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (BBG);
+
 eingesehen die Bundesverordnung über die Berufsbildung vom 19. November 2003 (BBV);
+
 eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
-eingesehen die Verordnung zum Einführungsgesetz des Bundesgesetzes
-über die Berufsbildung vom 9. Februar 2011 (VOEGBBG);
+
+eingesehen die Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung vom 9. Februar 2011 (VOEGBBG);
+
 eingesehen das Gesetz über das Personal des Staates Wallis vom 19. November 2010;
-eingesehen die Verordnung über das Personal des Staates Wallis vom 22.
-Juni 2011;
+
+eingesehen die Verordnung über das Personal des Staates Wallis vom 22. Juni 2011;
+
 auf Antrag des Departements für Finanzen und Institutionen,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Grundsatz und Ziele
+###### Art. 1 Grundsatz und Ziele
 
-Die Ausbildung der Jugend ist ein grundlegender Auftrag jeder Gesellschaft. Es ist deshalb wichtig, dass die Walliser Kantonsverwaltung in diesem Bereich beispielhaft vorgeht.
-1
+<sup>1</sup> Die Ausbildung der Jugend ist ein grundlegender Auftrag jeder Gesellschaft. Es ist deshalb wichtig, dass die Walliser Kantonsverwaltung in diesem Bereich beispielhaft vorgeht.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Da die berufliche Grundbildung eine Investition zur Sicherung einer optimalen Nachfolge in der kantonalen Wirtschaft wie in der Gesellschaft im Allgemeinen ist, will der Staat eine qualitativ hochstehende Ausbildung mit Lehrstellen in einem breiten und aktuellen Ausbildungsangebot im Einklang mit dem Arbeitsmarkt anbieten.
 
-1
+<sup>3</sup> Die bildungspolitische Dimension des Staates Wallis als öffentliche Institution muss sich ganzheitlich in ihren politischen und wirtschaftlichen Auftrag integrieren, um den Erwartungen des Bürgers und des Marktes zu entsprechen.
 
-172.216
-Da die berufliche Grundbildung eine Investition zur Sicherung einer optimalen Nachfolge in der kantonalen Wirtschaft wie in der Gesellschaft im Allgemeinen ist, will der Staat eine qualitativ hochstehende Ausbildung mit
-Lehrstellen in einem breiten und aktuellen Ausbildungsangebot im Einklang
-mit dem Arbeitsmarkt anbieten.
-2
+###### Art. 2 Anwendungsbereich
 
-Die bildungspolitische Dimension des Staates Wallis als öffentliche Institution muss sich ganzheitlich in ihren politischen und wirtschaftlichen Auftrag
-integrieren, um den Erwartungen des Bürgers und des Marktes zu entsprechen.
-3
+<sup>1</sup> Das vorliegende Reglement ist anwendbar für Personen in der beruflichen Grundbildung der Kantonsverwaltung, der staatlichen Anstalten, der Gerichte und der Staatsanwaltschaft (nachstehend: Personen in BGB).
 
-Art. 2
+<sup>2</sup> Vom vorliegenden Reglement ausgeschlossen sind alle beruflichen Grundbildungen, welche spezifischen Bestimmungen unterstellt sind. Die administrative Verwaltung dieser Ausbildungen wird durch diesbezügliche Bestimmungen des Staatsrates geregelt.
 
-Anwendungsbereich
+###### Art. 3 Gleichstellung von Mann und Frau
 
-Das vorliegende Reglement ist anwendbar für Personen in der beruflichen
-Grundbildung der Kantonsverwaltung, der staatlichen Anstalten, der Gerichte und der Staatsanwaltschaft (nachstehend: Personen in BGB).
-1
+<sup>1</sup> Die Bezeichnungen für Personen, Status, Funktion oder Beruf im vorliegenden Reglement beziehen sich gleichermassen auf beide Geschlechter.
 
-Vom vorliegenden Reglement ausgeschlossen sind alle beruflichen
-Grundbildungen, welche spezifischen Bestimmungen unterstellt sind. Die
-administrative Verwaltung dieser Ausbildungen wird durch diesbezügliche
-Bestimmungen des Staatsrates geregelt.
-2
+###### Art. 4 Definitionen
 
-Art. 3
+<sup>1</sup> Zu den Personen in BGB gehören:
 
-Gleichstellung von Mann und Frau
+- a) Lernende, welche eine betrieblich organisierte Grundbildung absolvieren;
+- b) KBM Praktikanten, die ein Langzeitpraktikum im Rahmen einer schulisch organisierten Grundbildung absolvieren, entsprechend der Verordnung des Staatssekretariates für Bildung, Forschung und Innovation (SBFI) über die berufliche Grundbildung zur Kauffrau/zum Kaufmann mit Eidgenössischem Fähigkeitszeugnis (EFZ) vom 26. September 2011;
+- c) EMVs Praktikanten, die ein Langzeitpraktikum im Rahmen der BGB durch die Berufsfachschule Wallis absolvieren.
 
-Die Bezeichnungen für Personen, Status, Funktion oder Beruf im vorliegenden Reglement beziehen sich gleichermassen auf beide Geschlechter.
-1
+<sup>2</sup> Die berufliche Grundbildung dient der Vermittlung und dem Erwerb der Fähigkeiten, Kenntnisse und Fertigkeiten, die zur Ausübung einer Tätigkeit in einem Beruf oder in einem Berufs- oder Tätigkeitsfeld erforderlich sind. Die erworbenen Diplome während dieser Ausbildung sind entweder ein Eidgenössisches Berufsattest oder ein Eidgenössisches Fähigkeitszeugnis. Zusätzlich zum Eidgenössischen Fähigkeitszeugnis kann die Berufsmaturität erworben werden, gemäss den entsprechenden bundes- und kantonsrechtlichen Bestimmungen.
 
-Art. 4
-1
+# 2 Anstellungs- und Auflösungsbedingungen
 
-Zu den Personen in BGB gehören:
+###### Art. 5 Kompetenzen
 
-a)
-b)
+<sup>1</sup> Der Staatsrat delegiert die Kompetenz zur Anstellung und Auflösung an die Dienststelle für Personalmanagement (DPM), mit Vormeinung der betroffenen Dienststellen.
 
-c)
+###### Art. 6 Ausschreibung - Anstellungsanforderungen
 
-2
+<sup>1</sup> Alle Lehrstellen und KBM Praktikumsplätze werden durch die DPM öffentlich im Amtsblatt, falls notwendig in Zeitungen, Fachzeitschriften, Internet und/oder anderen Kommunikationsplattformen ausgeschrieben. Die EMVs Praktikumsplätze werden in den entsprechenden Schulen ausgeschrieben.
 
-Definitionen
+<sup>2</sup> Sollte das Ergebnis dieser Ausschreibung ungenügend sein, so kann eine Stelle auch aufgrund einer verspäteten oder spontanen Bewerbung besetzt werden, vorausgesetzt der Bewerber erfüllt die Bedingungen der ausgeschriebenen Stelle.
 
-Lernende, welche eine betrieblich organisierte Grundbildung absolvieren;
-KBM Praktikanten, die ein Langzeitpraktikum im Rahmen einer schulisch organisierten Grundbildung absolvieren, entsprechend der Verordnung des Staatssekretariates für Bildung, Forschung und Innovation (SBFI) über die berufliche Grundbildung zur Kauffrau/zum Kaufmann mit Eidgenössischem Fähigkeitszeugnis (EFZ) vom 26. September 2011;
-EMVs Praktikanten, die ein Langzeitpraktikum im Rahmen der BGB
-durch die Berufsfachschule Wallis absolvieren.
+<sup>3</sup> Personen in BGB dürfen nicht für eine Stelle angestellt werden, wenn der direkte Vorgesetzte ein Elternteil oder ersten oder zweiten Grades verwandt oder verschwägert ist.
 
-172.216
-Die berufliche Grundbildung dient der Vermittlung und dem Erwerb der
-Fähigkeiten, Kenntnisse und Fertigkeiten, die zur Ausübung einer Tätigkeit
-in einem Beruf oder in einem Berufs- oder Tätigkeitsfeld erforderlich sind.
-Die erworbenen Diplome während dieser Ausbildung sind entweder ein Eidgenössisches Berufsattest oder ein Eidgenössisches Fähigkeitszeugnis.
-Zusätzlich zum Eidgenössischen Fähigkeitszeugnis kann die Berufsmaturität erworben werden, gemäss den entsprechenden bundes- und kantonsrechtlichen Bestimmungen.
-2
+<sup>4</sup> Vor Vertragsabschluss kann der Staat Wallis vom Kandidaten ein Arztzeugnis oder ein anderes Dokument verlangen, welches seine Eignung für die beabsichtigte Ausbildung bezeugt. Die Anstellungsbehörde kann zu jeder Zeit eine Aktualisierung dieser Dokumente verlangen.
 
-2 Anstellungs- und Auflösungsbedingungen
-Art. 5
+###### Art. 7 Auswahlverfahren
 
-Kompetenzen
+<sup>1</sup> Die DPM legt den systematischen und standardisierten Selektionsprozess fest. Dieser ist für alle anzustellenden Personen in BGB anzuwenden.
 
-Der Staatsrat delegiert die Kompetenz zur Anstellung und Auflösung an
-die Dienststelle für Personalmanagement (DPM), mit Vormeinung der
-betroffenen Dienststellen.
-1
+###### Art. 8 Ablauf der Ausbildung
 
-Art. 6
+<sup>1</sup> Der Staatsrat kann, auf Vorschlag der DPM, spezifisch organisatorische Massnahmen vorsehen, um die Erreichung der festgelegten Ziele in der Bundesverordnung zur beruflichen Grundbildung zu erleichtern.
 
-Ausschreibung - Anstellungsanforderungen
+###### Art. 9 Öffentlich-rechtliche Lehr- und Praktikumsverträge
 
-Alle Lehrstellen und KBM Praktikumsplätze werden durch die DPM öffentlich im Amtsblatt, falls notwendig in Zeitungen, Fachzeitschriften, Internet
-und/oder anderen Kommunikationsplattformen ausgeschrieben. Die EMVs
-Praktikumsplätze werden in den entsprechenden Schulen ausgeschrieben.
-1
+<sup>1</sup> Die Lehr- und Praktikumsversträge sind nur in schriftlicher Form gültig.
 
-Sollte das Ergebnis dieser Ausschreibung ungenügend sein, so kann eine
-Stelle auch aufgrund einer verspäteten oder spontanen Bewerbung besetzt
-werden, vorausgesetzt der Bewerber erfüllt die Bedingungen der ausgeschriebenen Stelle.
-2
+<sup>2</sup> Der Vertrag legt insbesondere die Art, die Dauer der Berufsbildung, den vereinbarten Lohn für die gesamte Ausbildungszeit, die Dauer der Probezeit, die Arbeitsdauer und den Ferienanspruch gemäss den Rechtsvorschriften fest.
 
-Personen in BGB dürfen nicht für eine Stelle angestellt werden, wenn der
-direkte Vorgesetzte ein Elternteil oder ersten oder zweiten Grades verwandt oder verschwägert ist.
-3
+<sup>3</sup> Die geltenden Bestimmungen für die Mitarbeitenden des Staates Wallis bleiben anwendbar.
 
-Vor Vertragsabschluss kann der Staat Wallis vom Kandidaten ein Arztzeugnis oder ein anderes Dokument verlangen, welches seine Eignung für
-die beabsichtigte Ausbildung bezeugt. Die Anstellungsbehörde kann zu jeder Zeit eine Aktualisierung dieser Dokumente verlangen.
-4
+###### Art. 10 Probezeit
 
-Art. 7
+<sup>1</sup> Die Probezeit dauert drei Monate.
 
-Auswahlverfahren
+<sup>2</sup> Nach Übereinkunft beider Parteien und mit der Zustimmung der Dienststelle für Berufsbildung kann die Probezeit vor ihrem Ablauf ausnahmsweise maximal um drei weitere Monate, bis auf sechs Monate verlängert werden.
 
-Die DPM legt den systematischen und standardisierten Selektionsprozess
-fest. Dieser ist für alle anzustellenden Personen in BGB anzuwenden.
-1
+<sup>3</sup> Während der Probezeit kann jede der beiden Parteien den Lehr- beziehungsweise Praktikumsvertrag jederzeit unter Einhaltung einer Kündigungsfrist von sieben Tagen auflösen.
 
-3
+###### Art. 11 Dauer der Anstellung
 
-172.216
-Art. 8
+<sup>1</sup> Die Dauer der Anstellung wird in den Bedingungen des Lehr- beziehungsweise Praktikumsvertrages definiert, der zwischen der Person in BGB, deren gesetzlichen Vertreter und dem Staat Wallis abgeschlossen wird.
 
-Ablauf der Ausbildung
+<sup>2</sup> Die Anstellung der Person in BGB endet ohne Auflösung mit der im Lehr- beziehungsweise Praktikumsvertrag festgelegten Dauer, vorbehalten einer allfälligen Verlängerung.
 
-Der Staatsrat kann, auf Vorschlag der DPM, spezifisch organisatorische
-Massnahmen vorsehen, um die Erreichung der festgelegten Ziele in der
-Bundesverordnung zur beruflichen Grundbildung zu erleichtern.
-1
+<sup>3</sup> Die Dauer der beruflichen Grundbildung kann für besonders befähigte oder vorgebildete Personen sowie Personen mit Lernschwierigkeiten oder Behinderungen angemessen verlängert oder verkürzt werden.
 
-Art. 9
-1
+<sup>4</sup> Im Falle einer Wiederholung des Schuljahres, Nichtbestehen des Qualifikationsverfahrens oder anderen wichtigen Gründen, kann die Anstellungsbehörde mit der Vormeinung der Dienststelle für Berufsbildung die Anstellung verlängern.
 
-Öffentlich-rechtliche Lehr- und Praktikumsverträge
+<sup>5</sup> Vorbehalten bleibt die Auflösung, welche jederzeit aus wichtigen Gründen durch die Anstellungsbehörde vorgenommen werden kann.
 
-Die Lehr- und Praktikumsversträge sind nur in schriftlicher Form gültig.
+###### Art. 12 Beendigung nach der Probezeit
 
-Der Vertrag legt insbesondere die Art, die Dauer der Berufsbildung, den
-vereinbarten Lohn für die gesamte Ausbildungszeit, die Dauer der Probezeit, die Arbeitsdauer und den Ferienanspruch gemäss den Rechtsvorschriften fest.
-2
+<sup>1</sup> Nach der Probezeit kann der Lehr- beziehungsweise Praktikumsvertrag in gegenseitigem Einverständnis aufgelöst werden.
 
-Die geltenden Bestimmungen für die Mitarbeitenden des Staates Wallis
-bleiben anwendbar.
-3
+<sup>2</sup> Der Lehr- beziehungsweise Praktikumsvertrag kann vom Arbeitgeber oder von der Person in BGB aus wichtigen Gründen vorzeitig und fristlos gekündigt werden, insbesondere:
 
-Art. 10
-1
+- a) wenn die Person in BGB nicht über die für die Bildung unentbehrlichen körperlichen oder geistigen Fähigkeiten verfügt oder gesundheitlich oder sittlich gefährdet ist; die lernende Person und gegebenenfalls deren gesetzliche Vertretung sind vorgängig anzuhören;
+- b) wenn die Ausbildung nicht oder nur unter wesentlich veränderten Verhältnissen als zu Beginn vorgesehen, zu Ende geführt werden kann;
+- c) nach einer Verwarnung, wenn die Person in BGB nicht die Kurse absolviert, zu denen sie verpflichtet ist.
 
-Probezeit
+<sup>3</sup> Im Fall einer Auflösung des Lehr- beziehungsweise Praktikumsvertrages muss die DPM unverzüglich die DB informieren.
 
-Die Probezeit dauert drei Monate.
+<sup>4</sup> Ein Prozess der DPM legt die Bedingungen im Falle einer Vertragsauflösung fest.
 
-Nach Übereinkunft beider Parteien und mit der Zustimmung der Dienststelle für Berufsbildung kann die Probezeit vor ihrem Ablauf ausnahmsweise maximal um drei weitere Monate, bis auf sechs Monate verlängert werden.
-2
+# 3 Verpflichtungen und Rechte der Person in BGB
 
-Während der Probezeit kann jede der beiden Parteien den Lehr- beziehungsweise Praktikumsvertrag jederzeit unter Einhaltung einer Kündigungsfrist von sieben Tagen auflösen.
-3
+###### Art. 13 Verpflichtungen
 
-Art. 11
+<sup>1</sup> Die Person in BGB muss alles unternehmen, um das Ziel ihrer Ausbildung zu erreichen.
 
-Dauer der Anstellung
+<sup>2</sup> Sie muss Arbeitsleistung erbringen, praktische Kenntnisse erwerben, überbetriebliche Kurse sowie gegebenenfalls den Unterricht der Berufsfachschule besuchen.
 
-Die Dauer der Anstellung wird in den Bedingungen des Lehr- beziehungsweise Praktikumsvertrages definiert, der zwischen der Person in BGB, deren gesetzlichen Vertreter und dem Staat Wallis abgeschlossen wird.
-1
+###### Art. 14 Besoldungsanspruch
 
-Die Anstellung der Person in BGB endet ohne Auflösung mit der im Lehrbeziehungsweise Praktikumsvertrag festgelegten Dauer, vorbehalten einer
-allfälligen Verlängerung.
-2
+<sup>1</sup> Die Person in BGB hat Anspruch auf eine Besoldung. Diese wird, ausgenommen der dreizehnte Monatslohn, am Monatsende ausbezahlt und setzt sich zusammen aus:
 
-Die Dauer der beruflichen Grundbildung kann für besonders befähigte
-oder vorgebildete Personen sowie Personen mit Lernschwierigkeiten oder
-Behinderungen angemessen verlängert oder verkürzt werden.
-3
+- a) Grundbesoldung;
+- b) Dreizehnter Monatslohn.
 
-4
+###### Art. 15 Besoldung
 
-172.216
-Im Falle einer Wiederholung des Schuljahres, Nichtbestehen des Qualifikationsverfahrens oder anderen wichtigen Gründen, kann die Anstellungsbehörde mit der Vormeinung der Dienststelle für Berufsbildung die Anstellung verlängern.
-4
+<sup>1</sup> Alle Löhne der Personen in BGB werden auf der Basis der vom Staatsrat festgelegten Lohntabelle ausbezahlt.
 
-Vorbehalten bleibt die Auflösung, welche jederzeit aus wichtigen Gründen
-durch die Anstellungsbehörde vorgenommen werden kann.
-5
+<sup>2</sup> Diese Beträge werden im gleichen Masse wie die Löhne der restlichen Angestellten der Kantonsverwaltung der Teuerung angepasst.
 
-Art. 12
+###### Art. 16 Besoldung bei Wiederholung eines Lehrjahres
 
-Beendigung nach der Probezeit
+<sup>1</sup> Im Falle einer Wiederholung des Lehrjahres wird der Lohn ausbezahlt, der dem zu wiederholenden Jahr entspricht.
 
-Nach der Probezeit kann der Lehr- beziehungsweise Praktikumsvertrag in
-gegenseitigem Einverständnis aufgelöst werden.
-1
+###### Art. 17 Ärztliches Zeugnis
 
-Der Lehr- beziehungsweise Praktikumsvertrag kann vom Arbeitgeber oder
-von der Person in BGB aus wichtigen Gründen vorzeitig und fristlos gekündigt werden, insbesondere:
-2
+<sup>1</sup> Grundsätzlich müssen Abwesenheiten infolge von Krankheit oder Unfall nach drei aufeinander folgenden Tagen durch ein ärztliches Zeugnis bestätigt werden.
 
-a)
+<sup>2</sup> Der Dienstchef kann ausnahmsweise ab dem ersten Tag der Abwesenheit ein ärztliches Zeugnis verlangen, sofern die Person in BGB darüber im Vorfeld schriftlich informiert wurde.
 
-b)
-c)
+<sup>3</sup> Bei Krankheit oder Unfall während den Ferien muss ein ärztliches Zeugnis ab dem ersten Krankheits- oder Unfalltag beigebracht werden, um die Ferientage wieder gutzuschreiben.
 
-wenn die Person in BGB nicht über die für die Bildung unentbehrlichen körperlichen oder geistigen Fähigkeiten verfügt oder gesundheitlich oder sittlich gefährdet ist; die lernende Person und gegebenenfalls deren gesetzliche Vertretung sind vorgängig anzuhören;
-wenn die Ausbildung nicht oder nur unter wesentlich veränderten Verhältnissen als zu Beginn vorgesehen, zu Ende geführt werden kann;
-nach einer Verwarnung, wenn die Person in BGB nicht die Kurse absolviert, zu denen sie verpflichtet ist.
+<sup>4</sup> Bei längerer Abwesenheit muss die Person in BGB monatlich ein neues ärztliches Zeugnis vorlegen.
 
-Im Fall einer Auflösung des Lehr- beziehungsweise Praktikumsvertrages
-muss die DPM unverzüglich die DB informieren.
-3
+<sup>5</sup> Ein Gutachten beim Vertrauensarzt kann jederzeit verlangt werden.
 
-Ein Prozess der DPM legt die Bedingungen im Falle einer Vertragsauflösung fest.
-4
+###### Art. 18 Besoldung bei Krankheit und Unfall und Ferienreduktion
 
-3 Verpflichtungen und Rechte der Person in BGB
-Art. 13
+<sup>1</sup> Bei Abwesenheit infolge Krankheit und Unfall gelten die anwendbaren Bestimmungen für die Mitarbeitenden des Staates. Der Besoldungsanspruch endet mit dem Ablauf des Lehr- beziehungsweise Praktikumsvertrages.
 
-Verpflichtungen
+###### Art. 19 Unfälle
 
-Die Person in BGB muss alles unternehmen, um das Ziel ihrer Ausbildung
-zu erreichen.
-1
+<sup>1</sup> Die Person in BGB ist im Rahmen der Bestimmungen des Bundesgesetzes über die Unfallversicherung vom 20. März 1981 (UVG) obligatorisch versichert.
 
-Sie muss Arbeitsleistung erbringen, praktische Kenntnisse erwerben,
-überbetriebliche Kurse sowie gegebenenfalls den Unterricht der Berufsfachschule besuchen.
-2
+<sup>2</sup> Der Arbeitgeber versichert die Personen in BGB gegen das Risiko des Berufs- und Nichtberufsunfalls.
 
-5
+<sup>3</sup> Die Versicherungsprämien der Nichtberufsunfälle gehen zu Lasten der Person in BGB.
 
-172.216
-Art. 14
+###### Art. 20 Besoldung bei Mutterschaft und Adoption
 
-Besoldungsanspruch
+<sup>1</sup> Anwendbar sind die Bestimmungen des Gesetzes und der Verordnung betreffend die Besoldung der Angestellten des Staates Wallis, vorausgesetzt die Person in BGB besucht die überbetrieblichen Kurse beziehungsweise der Lernende den Unterricht der Berufsfachschule.
 
-Die Person in BGB hat Anspruch auf eine Besoldung. Diese wird, ausgenommen der dreizehnte Monatslohn, am Monatsende ausbezahlt und setzt
-sich zusammen aus:
-1
+<sup>2</sup> Endet das Arbeitsverhältnis vor sechs Monaten nach der Niederkunft, erlöscht der Besoldungsanspruch mit dem Ablauf des Lehr- beziehungsweise Praktikumsvertrages.
 
-a)
-b)
+###### Art. 21 Militär- und Zivilschutzdienst
 
-Grundbesoldung;
-Dreizehnter Monatslohn.
+<sup>1</sup> Während des obligatorischen oder nicht obligatorischen Militär- und Zivilschutzdienstes hat die Person in BGB keinen Besoldungsanspruch. Hingegen wird ihr von der kantonalen Ausgleichskasse die Erwerbsausfallentschädigung ausbezahlt.
 
-Art. 15
+<sup>2</sup> Die Person in BGB ist innert fünf Tagen nach Erfüllung jedes obligatorischen oder nicht obligatorischen Dienstes verpflichtet, seine Soldmeldekarte der kantonalen Finanzverwaltung zuzustellen.
 
-Besoldung
+###### Art. 22 Jugend und Sport
 
-Alle Löhne der Personen in BGB werden auf der Basis der vom Staatsrat
-festgelegten Lohntabelle ausbezahlt.
-1
+<sup>1</sup> Anwendbar sind die Bestimmungen der Verordnung über die Besoldung der Angestellten des Staates Wallis.
 
-Diese Beträge werden im gleichen Masse wie die Löhne der restlichen
-Angestellten der Kantonsverwaltung der Teuerung angepasst.
-2
+###### Art. 23 Unbezahlter Urlaub
 
-Art. 16
+<sup>1</sup> Anwendbar sind die entsprechenden Bestimmungen der Verordnung über die Besoldung der Angestellten des Staates Wallis.
 
-Besoldung bei Wiederholung eines Lehrjahres
+<sup>2</sup> Während eines unbezahlten Urlaubs bleibt die Person in BGB verpflichtet, die überbetrieblichen Kurse sowie gegebenenfalls den Unterricht der Berufsfachschule zu besuchen.
 
-Im Falle einer Wiederholung des Lehrjahres wird der Lohn ausbezahlt, der
-dem zu wiederholenden Jahr entspricht.
-1
+###### Art. 24 Reise- und Mahlzeitenspesen
 
-Art. 17
+<sup>1</sup> Der Weg vom Wohnort zum üblichen Arbeitsort wird nicht entschädigt, auch nicht an Samstagen, Sonntagen, Feiertagen und arbeitsfreien Tagen.
 
-Ärztliches Zeugnis
+<sup>2</sup> Für den Weg zwischen dem Wohnort und der Berufsfachschule gelten die Bestimmungen des Reglements über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II vom 6. Juni 2012.
 
-Grundsätzlich müssen Abwesenheiten infolge von Krankheit oder Unfall
-nach drei aufeinander folgenden Tagen durch ein ärztliches Zeugnis bestätigt werden.
-1
+<sup>3</sup> Die Person in BGB kann sich die zusätzlichen Fahrkosten, welche durch die überbetrieblichen Kurse entstehen, zum Tarif der öffentlichen Verkehrsmittel (Fahrkarte 2. Klasse) ab dem üblichem Arbeitsort, ab dem Ort der Berufsfachschule oder ab dem Wohnort (es gilt der Ort, welcher dem Zielort am nächsten liegt) entschädigen lassen. Die Strecke nach Absatz 1 und Absatz 2 wird keinesfalls entschädigt.
 
-Der Dienstchef kann ausnahmsweise ab dem ersten Tag der Abwesenheit
-ein ärztliches Zeugnis verlangen, sofern die Person in BGB darüber im Vorfeld schriftlich informiert wurde.
-2
+<sup>4</sup> Bei überbetrieblichen Kursen werden den Personen in BGB die Mahlzeitenspesen entschädigt, wenn der Kursort vom üblichen Arbeitsort und/oder dem Ort der Berufsfachschule und/oder dem Wohnort abweicht.
 
-Bei Krankheit oder Unfall während den Ferien muss ein ärztliches Zeugnis
-ab dem ersten Krankheits- oder Unfalltag beigebracht werden, um die Ferientage wieder gutzuschreiben.
-3
+<sup>5</sup> Das Spesenreglement vom 24. Juni 2010 kann für Personen in BGB bei Tätigkeiten im Aussendienst und Teilnahmen von internen Ausbildungskursen der Kantonsverwaltung angewendet werden.
 
-Bei längerer Abwesenheit muss die Person in BGB monatlich ein neues
-ärztliches Zeugnis vorlegen.
-4
+###### Art. 25 Ferienanspruch
 
-5
+<sup>1</sup> Unabhängig vom Alter hat die Person in BGB Anspruch auf fünf Wochen bezahlte Ferien pro Lehr- beziehungsweise Praktikumsjahr.
 
-Ein Gutachten beim Vertrauensarzt kann jederzeit verlangt werden.
+###### Art. 26 Ausbildung
 
-Art. 18
+<sup>1</sup> Die berufliche Grundbildung verteilt sich auf mehreren Ebenen: die Ausbildung am Arbeitsplatz, die branchenspezifischen überbetrieblichen Kurse und gegebenenfalls der Unterricht an der Berufsfachschule.
 
-Besoldung bei Krankheit und Unfall und Ferienreduktion
+<sup>2</sup> Die Person in BGB verpflichtet sich während der gesamten Ausbildungszeit einzusetzen, um sich die notwendigen Kompetenzen zum Abschluss der Ausbildung anzueignen.
 
-Bei Abwesenheit infolge Krankheit und Unfall gelten die anwendbaren Bestimmungen für die Mitarbeitenden des Staates. Der Besoldungsanspruch
-endet mit dem Ablauf des Lehr- beziehungsweise Praktikumsvertrages.
-1
+<sup>3</sup> Im Gegenzug verpflichten sich die verschiedenen Instanzen, die notwendigen Bedingungen für einen optimalen Ablauf der beruflichen Grundbildung zu schaffen.
 
-6
+###### Art. 27 Qualitätsentwicklung
 
-172.216
-Art. 19
+<sup>1</sup> Mit dem Ziel, die Qualität der Ausbildung im Betrieb kontinuierlich zu verbessern, sind die Dienststellen ihrerseits verpflichtet, die in der eidgenössischen Verordnung für die Berufsbildung oder von den interkantonalen Organismen vorgesehenen Arbeitsinstrumente einzusetzen (Bildungspläne und Modellehrgänge, halbjährlicher Bildungsbericht, Ausbildungshandbücher u.a.).
 
-Unfälle
+<sup>2</sup> Die Dienststellen müssen die in den eidgenössischen Verordnungen vorgesehenen betrieblichen Erfahrungsnoten am Ende jedes Semesters den Behörden zur Verfügung stellen, sowie alle weiteren Elemente, welche für das Qualifikationsverfahren gemäss den Richtlinien der Dienststelle für Berufsbildung und/oder den Berufsbranchen vorgesehen sind.
 
-Die Person in BGB ist im Rahmen der Bestimmungen des Bundesgesetzes über die Unfallversicherung vom 20. März 1981 (UVG) obligatorisch
-versichert.
-1
+# 4 Folgen der Dienstpflichtverletzung
 
-Der Arbeitgeber versichert die Personen in BGB gegen das Risiko des
-Berufs- und Nichtberufsunfalls.
-2
+###### Art. 28 Grundsatz der administrativen Verantwortlichkeit \*
 
-Die Versicherungsprämien der Nichtberufsunfälle gehen zu Lasten der
-Person in BGB.
-3
+<sup>1</sup> Im Falle vorsätzlicher oder fahrlässiger Verletzung der Dienstpflicht ist die Person in BGB haftbar.
 
-Art. 20
+###### Art. 29 Administrative Massnahmen \*
 
-Besoldung bei Mutterschaft und Adoption
+<sup>1</sup> Für die administrativen Massnahmen sind die entsprechenden Bestimmungen im Gesetz und in der Verordnung über das Personal des Staates Wallis anwendbar. \*
 
-Anwendbar sind die Bestimmungen des Gesetzes und der Verordnung
-betreffend die Besoldung der Angestellten des Staates Wallis, vorausgesetzt die Person in BGB besucht die überbetrieblichen Kurse beziehungsweise der Lernende den Unterricht der Berufsfachschule.
-1
+<sup>2</sup> Straf- und Zivilverfahren bleiben vorbehalten.
 
-Endet das Arbeitsverhältnis vor sechs Monaten nach der Niederkunft, erlöscht der Besoldungsanspruch mit dem Ablauf des Lehr- beziehungsweise
-Praktikumsvertrages.
-2
+# 5 Schlussbestimmungen
 
-Art. 21
+###### Art. 30 Inkrafttreten und Aufhebung des bisherigen Rechts
 
-Militär- und Zivilschutzdienst
+<sup>1</sup> Das vorliegende Reglement wird im Amtsblatt des Kantons Wallis veröffentlicht und tritt am 1. August 2016 in Kraft.
 
-Während des obligatorischen oder nicht obligatorischen Militär- und Zivilschutzdienstes hat die Person in BGB keinen Besoldungsanspruch. Hingegen wird ihr von der kantonalen Ausgleichskasse die Erwerbsausfallentschädigung ausbezahlt.
-1
+<sup>2</sup> Mit dem Inkrafttreten des vorliegenden Reglements werden alle diesem widersprechenden Bestimmungen aufgehoben, insbesondere das Reglement betreffend die Lernenden der Kantonsverwaltung vom 20. Juni 2007.
 
-Die Person in BGB ist innert fünf Tagen nach Erfüllung jedes obligatorischen oder nicht obligatorischen Dienstes verpflichtet, seine Soldmeldekarte der kantonalen Finanzverwaltung zuzustellen.
-2
+CSW BO/Abl. 27/2016
 
-Art. 22
+# Änderungstabelle - Nach Beschluss
 
-Jugend und Sport
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 22.06.2016 | 01.08.2016 | Erlass | Erstfassung | BO/Abl. 27/2016 |
+| 18.12.2019 | 01.01.2020 | Art. 28 | Titel geändert | RO/AGS 2020-011 |
+| 18.12.2019 | 01.01.2020 | Art. 29 | Titel geändert | RO/AGS 2020-011 |
+| 18.12.2019 | 01.01.2020 | Art. 29 Abs. 1 | geändert | RO/AGS 2020-011 |
 
-Anwendbar sind die Bestimmungen der Verordnung über die Besoldung
-der Angestellten des Staates Wallis.
-1
+# Änderungstabelle - Nach Artikel
 
-Art. 23
-
-Unbezahlter Urlaub
-
-Anwendbar sind die entsprechenden Bestimmungen der Verordnung über
-die Besoldung der Angestellten des Staates Wallis.
-1
-
-7
-
-172.216
-Während eines unbezahlten Urlaubs bleibt die Person in BGB verpflichtet,
-die überbetrieblichen Kurse sowie gegebenenfalls den Unterricht der
-Berufsfachschule zu besuchen.
-2
-
-Art. 24
-
-Reise- und Mahlzeitenspesen
-
-Der Weg vom Wohnort zum üblichen Arbeitsort wird nicht entschädigt,
-auch nicht an Samstagen, Sonntagen, Feiertagen und arbeitsfreien Tagen.
-1
-
-Für den Weg zwischen dem Wohnort und der Berufsfachschule gelten die
-Bestimmungen des Reglements über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II vom 6.
-Juni 2012.
-2
-
-Die Person in BGB kann sich die zusätzlichen Fahrkosten, welche durch
-die überbetrieblichen Kurse entstehen, zum Tarif der öffentlichen Verkehrsmittel (Fahrkarte 2. Klasse) ab dem üblichem Arbeitsort, ab dem Ort der
-Berufsfachschule oder ab dem Wohnort (es gilt der Ort, welcher dem
-Zielort am nächsten liegt) entschädigen lassen. Die Strecke nach Absatz 1
-und Absatz 2 wird keinesfalls entschädigt.
-3
-
-Bei überbetrieblichen Kursen werden den Personen in BGB die Mahlzeitenspesen entschädigt, wenn der Kursort vom üblichen Arbeitsort und/oder
-dem Ort der Berufsfachschule und/oder dem Wohnort abweicht.
-4
-
-Das Spesenreglement vom 24. Juni 2010 kann für Personen in BGB bei
-Tätigkeiten im Aussendienst und Teilnahmen von internen Ausbildungskursen der Kantonsverwaltung angewendet werden.
-5
-
-Art. 25
-
-Ferienanspruch
-
-Unabhängig vom Alter hat die Person in BGB Anspruch auf fünf Wochen
-bezahlte Ferien pro Lehr- beziehungsweise Praktikumsjahr.
-1
-
-Art. 26
-
-Ausbildung
-
-Die berufliche Grundbildung verteilt sich auf mehreren Ebenen: die Ausbildung am Arbeitsplatz, die branchenspezifischen überbetrieblichen Kurse
-und gegebenenfalls der Unterricht an der Berufsfachschule.
-1
-
-Die Person in BGB verpflichtet sich während der gesamten Ausbildungszeit einzusetzen, um sich die notwendigen Kompetenzen zum Abschluss
-der Ausbildung anzueignen.
-2
-
-8
-
-172.216
-Im Gegenzug verpflichten sich die verschiedenen Instanzen, die notwendigen Bedingungen für einen optimalen Ablauf der beruflichen Grundbildung
-zu schaffen.
-3
-
-Art. 27
-
-Qualitätsentwicklung
-
-Mit dem Ziel, die Qualität der Ausbildung im Betrieb kontinuierlich zu ver bessern, sind die Dienststellen ihrerseits verpflichtet, die in der eidgenössischen Verordnung für die Berufsbildung oder von den interkantonalen Organismen vorgesehenen Arbeitsinstrumente einzusetzen (Bildungspläne
-und Modellehrgänge, halbjährlicher Bildungsbericht, Ausbildungshandbücher u.a.).
-1
-
-Die Dienststellen müssen die in den eidgenössischen Verordnungen vorgesehenen betrieblichen Erfahrungsnoten am Ende jedes Semesters den
-Behörden zur Verfügung stellen, sowie alle weiteren Elemente, welche für
-das Qualifikationsverfahren gemäss den Richtlinien der Dienststelle für
-Berufsbildung und/oder den Berufsbranchen vorgesehen sind.
-2
-
-4 Folgen der Dienstpflichtverletzung
-Art. 28
-
-Disziplinarfälle
-
-Im Falle vorsätzlicher oder fahrlässiger Verletzung der Dienstpflicht ist die
-Person in BGB haftbar.
-1
-
-Art. 29
-
-Disziplinarmassnahmen
-
-Für die Disziplinarmassnahmen sind die entsprechenden Bestimmungen
-im Gesetz und in der Verordnung über das Personal des Staates Wallis anwendbar.
-1
-
-2
-
-Straf- und Zivilverfahren bleiben vorbehalten.
-
-5 Schlussbestimmungen
-Art. 30
-
-Inkrafttreten und Aufhebung des bisherigen Rechts
-
-Das vorliegende Reglement wird im Amtsblatt des Kantons Wallis veröffentlicht und tritt am 1. August 2016 in Kraft.
-1
-
-9
-
-172.216
-Mit dem Inkrafttreten des vorliegenden Reglements werden alle diesem
-widersprechenden Bestimmungen aufgehoben, insbesondere das Reglement betreffend die Lernenden der Kantonsverwaltung vom 20. Juni 2007.
-2
-
-10
-
-172.216
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-22.06.2016
-
-Inkrafttreten
-01.08.2016
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 27/2016
-
-11
-
-172.216
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-12
-
-Beschluss
-22.06.2016
-
-Inkrafttreten
-01.08.2016
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 27/2016
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 22.06.2016 | 01.08.2016 | Erstfassung | BO/Abl. 27/2016 |
+| Art. 28 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
+| Art. 29 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
+| Art. 29 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
