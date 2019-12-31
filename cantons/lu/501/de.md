@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "501"
 title: "Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/53423/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/208351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10045"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 501
 Gesetz
 über die Gymnasialbildung
 (GymBG)
-vom 12. Februar 2001 (Stand 1. Februar 2018)
+vom 12. Februar 2001 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 1,
@@ -27,14 +27,6 @@ Das Gesetz regelt die Bildung an den Gymnasien auf der Sekundarstufe I und II so
 die Förderangebote und die schulischen Dienste in diesem Bereich.
 1
 
-§ 2*
-1
-
-Schema
-Die Gymnasialbildung ist wie folgt in das Bildungswesen eingebettet:
-
-Grafik gemäss Anhang 1
-
 1
 
 *
@@ -47,6 +39,12 @@ K 2001 367 | G 2001 153
 2
 
 Nr. 501
+
+§ 2*
+1
+
+Schema
+Die Gymnasialbildung ist wie folgt in das Bildungswesen eingebettet:
 
 2 Bildungsziele
 § 3
@@ -73,7 +71,10 @@ Ziele des Gymnasiums
 Das Gymnasium vermittelt eine vertiefte Allgemeinbildung und bereitet auf das Studium an einer universitären oder pädagogischen Hochschule vor.
 1
 
+Nr. 501
 2
+
+3
 
 Im Gymnasium sollen die Lernenden
 a.
@@ -97,23 +98,21 @@ sowie der schweizerischen Rahmenlehrpläne.
 Übersicht
 Die Gymnasialbildung gliedert sich wie folgt:
 
-Grafik gemäss Anhang 2
 2
 
 Die ersten drei Schuljahre des Langzeitgymnasiums sind Teil der obligatorischen
 Schulzeit.
 3
+4
 
 Der Wechsel aus der Sekundarschule in das Kurzzeitgymnasium ist gewährleistet.
 
-Nr. 501
-
-3
+Der Übertritt an das vierjährige Kurzzeitgymnasium erfolgt im Anschluss an die 2.
+oder 3. Sekundarklasse.
 
 4
 
-Der Übertritt an das vierjährige Kurzzeitgymnasium erfolgt im Anschluss an die 2.
-oder 3. Sekundarklasse.
+Nr. 501
 
 § 6
 
@@ -160,15 +159,7 @@ Lernende, die dem vom Regierungsrat erlassenen Anforderungsprofil für das Gymna
 
 2
 
-2
-
 Der Regierungsrat regelt die Zulassungsbedingungen in Reglementen.
-
-SRL Nr. 800
-
-4
-
-Nr. 501
 
 § 10
 
@@ -176,7 +167,18 @@ Unterricht und Erziehung
 Unterricht und Erziehung
 a.
 erfolgen ganzheitlich auf der Grundlage des aktuellen Wissensstandes und in Anwendung der Rahmenlehrpläne,
+1
+
+2
+
+SRL Nr. 800
+
+Nr. 501
+
+5
+
 b.
+
 orientieren sich an zeitgemässen und stufengerechten Unterrichts- und Lernformen und
 c.
 sind auf die Entwicklung einer eigenständigen Persönlichkeit ausgerichtet.
@@ -193,7 +195,6 @@ Schul- und Hausordnung einzuhalten.
 3
 Der Regierungsrat regelt die Ausbildungsgänge und die Einzelheiten des Schulbesuchs
 in Reglementen.
-1
 
 § 11
 
@@ -232,10 +233,6 @@ Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des
 Schweizerischen Zivilgesetzbuches berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten.
 1
 
-Nr. 501
-
-5
-
 § 14
 
 Information und Mitwirkung
@@ -248,6 +245,11 @@ die schulischen Belange orientiert.
 Sie sind für den regelmässigen Besuch des Unterrichts und der Schulveranstaltungen
 der ihnen anvertrauten minderjährigen Lernenden verantwortlich und tragen die Folgen
 von Widerhandlungen.
+
+6
+
+Nr. 501
+
 3
 
 Sie arbeiten bei der Ausbildung und Erziehung der Lernenden ihrer Verantwortlichkeit
@@ -292,23 +294,21 @@ Unterrichten umfasst das Planen, Vorbereiten, Organisieren, Durchführen und Aus
 
 Die Lehrpersonen beraten die Lernenden im Rahmen ihrer Möglichkeiten bei schulischen und persönlichen Fragen und stehen den Erziehungsberechtigten für Auskünfte
 und Beratung zur Verfügung.
-
-6
-
-Nr. 501
-
 4
 
 Sie begleiten die Lernenden als Einzelpersonen und als Lerngemeinschaften während
 der Ausbildung.
 5
+6
 
 Sie sind befugt, gegenüber Lernenden disziplinarische Massnahmen zu ergreifen.
 
-6
-
 Sie geniessen bei der Ausübung ihrer Tätigkeit Lehrfreiheit im Rahmen des Leitbilds
 und des Leistungsauftrags der Schule, der Lehrpläne sowie des ihnen zugewiesenen Tätigkeitsgebiets.
+
+Nr. 501
+
+7
 
 § 17
 
@@ -356,19 +356,16 @@ Sie wirken bei der Beurteilung mit.
 § 20
 
 Zusammenarbeit
+
+1
+
 Die Lehrpersonen arbeiten mit den Lernenden, den Erziehungsberechtigten, den andern
 Lehrpersonen, der Schulleitung, den schulischen Diensten sowie den Behörden und
 Amtsstellen zusammen.
-1
-
 2
 
 Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und
 Pflichten der Zusammenarbeit wie die Lehrpersonen.
-
-Nr. 501
-
-7
 
 § 20a *
 
@@ -383,6 +380,10 @@ fehlen, wird die Tätigkeit an Schulen im Kanton Luzern verboten.
 Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulbehörden oder
 von Amtes wegen.
 
+8
+
+Nr. 501
+
 7 Organisation
 § 21
 
@@ -391,6 +392,10 @@ Das Angebot des Kantons in der Gymnasialbildung umfasst die Kantonsschulen und
 eine Maturitätsschule für Erwachsene sowie die Schulberatung und die Berufs-, Studienund Laufbahnberatung. *
 1
 
+1bis
+
+Der Kanton erbringt das Angebot in der Regel in eigener Trägerschaft; er kann es
+auch teilweise durch Dritte erbringen lassen. *
 Der Kantonsrat3 errichtet durch Dekret neue Kantonsschulen und Maturitätsschulen für
 Erwachsene und hebt bestehende durch Dekret auf.
 2
@@ -424,19 +429,19 @@ Das Bildungs- und Kulturdepartement legt die Leistungsaufträge im Bereich des k
 Der Regierungsrat regelt die Leistungsaufträge der Schulen der Gymnasialbildung mit
 privater oder gemischter Trägerschaft in Vereinbarungen mit der Trägerschaft, soweit
 diese staatlich anerkannte Maturitätsdiplome abgeben oder durch den Staat finanziell unterstützt werden.
+4
+
+Die Leistungsaufträge berücksichtigen die regionalen und überregionalen Bedürfnisse
+und Angebote.
+
 3
 
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
 Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 
-8
-
 Nr. 501
 
-4
-
-Die Leistungsaufträge berücksichtigen die regionalen und überregionalen Bedürfnisse
-und Angebote.
+9
 
 § 24
 
@@ -484,18 +489,19 @@ ist dafür verantwortlich, dass die Kantonsschulen ihre Ziele erreichen,
 b.
 ist verantwortlich für die Weiterentwicklung der Gymnasialbildung und deren Anpassung an neue Anforderungen,
 c.
-legt die Rahmenbedingungen für die Sicherung und Entwicklung der Schulqualität fest,
+legt die Rahmenbedingungen für die Sicherung und Entwicklung der Schulqualität
+fest,
 d.
 ordnet aufsichtsrechtliche Massnahmen an,
 e.
 berät den Regierungsrat in allen Fragen der Gymnasialbildung.
 1
 
+10
+
 Nr. 501
 
 § 26a *
-
-9
 
 Zuständige Dienststelle
 Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle
@@ -536,7 +542,7 @@ Jede Kantonsschule hat eine Schulkommission.
 Die Schulkommission
 a. * unterstützt die Kantonsschule beziehungsweise die Maturitätsschule für Erwachsene und deren Leitung in der Wahrnehmung ihrer Aufgaben,
 b.
-überprüft im Auftrag des Bildungs- und Kulturdepartementes 4 die Tätigkeit der
+überprüft im Auftrag des Bildungs- und Kulturdepartementes4 die Tätigkeit der
 Schulleitung, die Qualität der Aufgabenerfüllung und die Zusammenarbeit an der
 Schule,
 c. * genehmigt das Leitbild der Schule,
@@ -558,9 +564,9 @@ Die Aufgaben und Zuständigkeiten der Schulkommission und des Schulkommissionspr
 Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes
 vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-10
-
 Nr. 501
+
+11
 
 § 28
 
@@ -616,9 +622,9 @@ Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Schule beteilig
 Begriff
 Private Anbieterinnen sind Schulen und Institutionen mit einer privaten Trägerschaft.
 
-Nr. 501
+12
 
-11
+Nr. 501
 
 § 31
 
@@ -684,9 +690,9 @@ Die Lernenden entrichten Gebühren für Prüfungen und Diplome sowie für die Be
 
 Der Regierungsrat legt die Arten und die Höhe der Gebühren in einer Verordnung fest.
 
-12
-
 Nr. 501
+
+13
 
 § 36
 
@@ -703,8 +709,8 @@ Der Regierungsrat legt die Höhe in einer Verordnung fest.
 § 37
 
 Kantonsbeiträge
-Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein Angebot
-der Gymnasialbildung erbringen.
+Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein
+Angebot der Gymnasialbildung erbringen.
 1
 
 2
@@ -747,9 +753,9 @@ Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltu
 SRL Nr. 40
 SRL Nr. 40
 
-Nr. 501
+14
 
-13
+Nr. 501
 
 12 Schlussbestimmungen
 § 40
@@ -796,9 +802,9 @@ Die Referendumsfrist lief am 18. April 2001 unbenützt ab (K 2001 1031).
 Der Regierungsrat setzte das Gesetz am 19. Juni 2001 auf den 1. August 2001 in Kraft
 (K 2001 1649).
 
-14
-
 Nr. 501
+
+15
 
 Änderungstabelle - nach Paragraf
 Element
@@ -810,6 +816,7 @@ Erlass
 § 7 Abs. 2
 § 20a
 § 21 Abs. 1
+§ 21 Abs. 1bis
 § 23 Abs. 2
 § 24 Abs. 3
 § 25 Abs. 1, d.
@@ -840,6 +847,7 @@ Beschlussdatum
 13.09.2005
 14.03.2016
 06.11.2007
+18.02.2019
 06.11.2007
 30.10.2017
 06.11.2007
@@ -870,6 +878,7 @@ Inkrafttreten
 01.01.2008
 01.08.2016
 20.01.2008
+01.01.2020
 20.01.2008
 01.02.2018
 20.01.2008
@@ -900,6 +909,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -930,6 +940,7 @@ G 2005 445
 G 2005 445
 G 2016 73
 G 2008 3
+G 2019-017
 G 2008 3
 G 2018-004
 G 2008 3
@@ -951,9 +962,9 @@ G 2008 3
 G 2018-004
 G 2010 188
 
-Nr. 501
+16
 
-15
+Nr. 501
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -985,6 +996,7 @@ Beschlussdatum
 30.10.2017
 30.10.2017
 30.10.2017
+18.02.2019
 
 Inkrafttreten
 01.08.2001
@@ -1015,6 +1027,7 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.02.2018
+01.01.2020
 
 Element
 Erlass
@@ -1045,6 +1058,7 @@ Erlass
 § 28 Abs. 2, bbis.
 § 28 Abs. 2, f.
 § 28 Abs. 2, k.
+§ 21 Abs. 1bis
 
 Änderung
 Erstfassung
@@ -1075,6 +1089,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 K 2001 367 | G 2001 153
@@ -1105,19 +1120,4 @@ G 2018-004
 G 2018-004
 G 2018-004
 G 2018-004
-
-Nr. 501-A1
-
-1
-Anhang 1
-(Stand 20.01.2008)
-
-Grafik gemäss § 2
-
-Nr. 501-A2
-
-1
-Anhang 2
-(Stand 01.08.2001)
-
-Grafik gemäss § 5
+G 2019-017
