@@ -4,8 +4,8 @@ sr: "812.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)"
 lang: "en"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20190101-en-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20200101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Medicinal Products and Medical Devices
 (Therapeutic Products Act, TPA)
-of 15 December 2000 (Status as of 1 January 2019)
+of 15 December 2000 (Status as of 1 January 2020)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 95 paragraph 1 and 118 paragraph 2 of the Federal Constitution1,
@@ -47,15 +47,15 @@ accordance with their purpose and in moderation;
 
 c.
 
-help to ensure that a reliable and well-organised supply of therapeutic products, together with the necessary technical information and advice, is available throughout the country.
+help to ensure that a reliable and well-organised supply of therapeutic products, together with the necessary technical information and advice, is
+available throughout the country.
 
 3 In the implementation of this Act, in particular in the enactment of the regulations
-
 and in the application to an individual case, it shall be necessary to ensure that:
+
 a.
 
-the efficiency and independence of the control of therapeutic products is
-guaranteed in Switzerland;
+the efficiency and independence of the control of therapeutic products is guaranteed in Switzerland;
 
 b.
 
@@ -64,8 +64,7 @@ product sector;
 
 c.
 
-all players competing in the market fulfil the same legal requirements of
-safety and quality.
+all players competing in the market fulfil the same legal requirements of safety and quality.
 
 AS 2001 2790
 1
@@ -79,12 +78,12 @@ BBl 1999 3453
 
 Therapeutic Products
 
+Art. 2
+
 Applicability
 
-Art. 2
-1
+1 This Act applies to:
 
-This Act applies to:
 a.
 
 the handling of therapeutic products (medicinal products and medical devices), particularly in their manufacture and placing on the market;
@@ -103,31 +102,32 @@ this subject.
 2 The Federal Council may completely or partially exempt medical devices intended
 
 for use on animals or in veterinary diagnostics from the scope of this Act.
-Due diligence
-
 Art. 3
+
+Due diligence
 
 1 Any person handling therapeutic products must take all measures necessary accord-
 
 ing to the state of the art to ensure that human or animal health is not endangered.
-2 The state of the art in science and technology must be considered for complemen-
 
-tary medicines without indications, including the principles of the corresponding
+2 The state of the art in science and technology must be considered for complementary medicines without indications, including the principles of the corresponding
 therapy approach.4
-Definitions
 
 Art. 4
+
+Definitions
+
 1 In this Act:
 
 a.
 
 Medicinal products means products of chemical or biological origin which
 are intended to have or are presented as having a medicinal effect on the
-human or animal organism, in particular in the diagnosis, prevention or
-treatment of diseases, injuries and handicaps; blood and blood products are
-also considered to be medicinal products;
+human or animal organism, in particular in the diagnosis, prevention or treatment of diseases, injuries and handicaps; blood and blood products are also
+considered to be medicinal products;
 
-abis.5 Medicinal products with indications means medicinal products with an officially authorised indication in a specific field of application which are intended for use in accordance with the rules of the medical and pharmaceutical sciences;
+abis.5 Medicinal products with indications means medicinal products with an officially authorised indication in a specific field of application which are intended for use in accordance with the rules of the medical and pharmaceutical
+sciences;
 ater.6 Complementary medicines with indications means medicinal products with
 an officially authorised indication in a specific field of application which are
 manufactured according to the manufacturing regulations for complementary
@@ -156,8 +156,7 @@ medicine and whose field of application is determined according to the principle
 aquater.7 Complementary medicines without indications means complementary
 medicines without an officially authorised indication in a specific field of
 application which are intended for use in individual therapies;
-aquinquies.8 Herbal medicines means medicinal products with an authorised indication which exclusively contain one or more herbal substances or herbal
-preparations and which are not classified as complementary medicines;
+aquinquies.8 Herbal medicines means medicinal products with an authorised indication which exclusively contain one or more herbal substances or herbal preparations and which are not classified as complementary medicines;
 asexies.9 Original preparation means a medicinal product that is authorised by the
 Swiss Agency for Therapeutic Products (Agency) as the first with a specific
 active substance, including all dosage forms authorised at the same time or
@@ -231,37 +230,37 @@ d.
 Placing on the market means the distribution and dispensing of therapeutic
 products;
 
-e.14 Distribution means the transfer or release, either free of charge or in return
-for payment, but not the dispensing, of a therapeutic product and includes
-the activities of brokers and agents;
+e.
+
+Distribution means the transfer or release, either free of charge or in return
+for payment, but not the dispensing, of a therapeutic product;
+
 f.
 
 Dispensing means the transfer or release, either free of charge or in return
 for payment, of a ready-to-use therapeutic product destined for use by the
 purchaser or for use on a third party or on animals;
 
-fbis.15 Prescription means the recorded decision of a qualified medical professional issued in accordance with Article 26 paragraph 2 to a specific person,
+fbis.14 Prescription means the recorded decision of a qualified medical professional issued in accordance with Article 26 paragraph 2 to a specific person,
 granting that person a right of access to medical services such as care services, medication, analyses or medical devices;
 g.
 
 Pharmacopoeia (Pharmacopoeia Europaea and Pharmacopoeia Helvetica)
 means a collection of regulations on the quality of medicinal products, excipients and certain medical devices;
 
-h.16 New active substance means an active substance which is authorised for the
+h.15 New active substance means an active substance which is authorised for the
 first time in Switzerland pursuant to an ordinary procedure under Article 11.
 Active substances previously only authorised in medicinal products for human use shall be considered new active substances if they are used in products for veterinary use, and vice versa;
-i.17 Public pharmacy means a pharmacy licensed by the canton, run by a pharmacist, which guarantees regular opening hours and offers direct access to
+i.16 Public pharmacy means a pharmacy licensed by the canton, run by a pharmacist, which guarantees regular opening hours and offers direct access to
 the public;
-
+j.17 Hospital pharmacy means a pharmacy in a hospital establishment, run by a
+pharmacist, offering pharmaceutical services to the customers of the hospital;
 14
 15
 16
-17
 
 4
 
-Amended by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
-since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
@@ -273,11 +272,8 @@ Medicinal Products and Medical Devices. FA
 
 812.21
 
-j.18 Hospital pharmacy means a pharmacy in a hospital establishment, run by a
-pharmacist, offering pharmaceutical services to the customers of the hospital;
-k.19 Pro-pharmacy means the cantonally approved dispensing of medicinal
-products in a doctor’s practice or an outpatient healthcare service whose
-pharmacy is under the professional responsibility of a doctor with a professional licence.
+k.18 Pro-pharmacy means the cantonally approved dispensing of medicinal products in a doctor’s practice or an outpatient healthcare service whose pharmacy is under the professional responsibility of a doctor with a professional
+licence.
 2 The Federal Council may, by ordinance, distinguish between the terms used in this
 
 Act as well as those used in paragraph 1, define them in greater detail, and may
@@ -294,7 +290,7 @@ Art. 5
 
 Mandatory licence
 
-1 A licence from the Agency shall be required by those who:20
+1 A licence from the Agency shall be required by those who:19
 
 a.
 
@@ -304,10 +300,11 @@ b.
 
 add medicinal products to animal feed.
 
-2 The Federal Council regulates exemptions from the licence requirement. In par-
+2 The Federal Council regulates exemptions from the licence requirement. In parti-
 
-ticular, it may:
-a.21 make the manufacture of medicinal products under Article 9 paragraph 2 letters a–cbis subject to a mandatory cantonal licence or reporting requirement.
+cular, it may:
+
+a.20 make the manufacture of medicinal products under Article 9 paragraph 2 letters a–cbis subject to a mandatory cantonal licence or reporting requirement.
 b.
 
 exempt from the licence requirement livestock holders who add medicinal
@@ -316,18 +313,29 @@ products to animal feed intended for their own livestock.
 3 It may provide for a licence requirement in accordance with the corresponding
 
 internationally recognised requirements for the manufacture of certain categories of
-pharmaceutical excipients which present an increased risk to patients.22
+pharmaceutical excipients which present an increased risk to patients.21
+
 Art. 6
 
 Conditions
 
 1 The licence shall be issued if:
 
+a.
+
+the necessary technical and operational conditions are fulfilled;
+
+b.
+
+an appropriate system of quality assurance exists.
+
+2 The competent authority shall verify by inspection that the conditions are fulfilled.
+
+17
 18
 19
 20
 21
-22
 
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
@@ -346,28 +354,21 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 
 Therapeutic Products
 
-a.
-
-the necessary technical and operational conditions are fulfilled;
-
-b.
-
-an appropriate system of quality assurance exists.
-
-2 The competent authority shall verify by inspection that the conditions are fulfilled.
+Art. 7
 
 Manufacturing standards
 
-Art. 7
 1 The
 
 manufacture of medicinal products and pharmaceutical excipients whose
-manufacture requires a licence must conform to the recognised rules of good manufacturing practice.23
-2 The Federal Council shall specify the recognised rules of good manufacturing
+manufacture requires a licence must conform to the recognised rules of good manufacturing practice.22
+
+2 The
+
+Federal Council shall specify the recognised rules of good manufacturing
 practice. In doing so, it shall take account of internationally recognised guidelines
 and standards.
-
-Art. 7a24
+Art. 7a23
 
 Public pharmacies and hospital pharmacies
 
@@ -384,7 +385,7 @@ hospital pharmacies: a licence authorising at least the manufacture of medicinal
 Section 2
 Principle for Placing Products on the Market and
 Authorisation Procedure
-Art. 825
+Art. 824
 
 Principle for placing products on the market
 
@@ -402,6 +403,10 @@ placed on the market only if authorised by the Agency; the foregoing is without
 prejudice to international agreements on the recognition of marketing authorisations.
 2 The following shall be exempt from authorisation:
 
+a.25 medicinal products prepared according to a doctor’s prescription by a public
+pharmacy or a hospital pharmacy, or under mandate to the latter by another
+establishment holding a manufacturing licence, and for a given person or
+22
 23
 24
 25
@@ -414,37 +419,29 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010
+(AS 2008 4873, 2010 4027; BBl 2007 2393).
 
 Medicinal Products and Medical Devices. FA
 
 812.21
 
-a.26 medicinal products prepared according to a doctor’s prescription by a public
-pharmacy or a hospital pharmacy, or under mandate to the latter by another
-establishment holding a manufacturing licence, and for a given person or
 group of persons or for a given animal or livestock (magistral formula); on
 the basis of a prescription, the medicinal product may be manufactured by
 the public pharmacy or the hospital pharmacy as required or on a small industrial scale but may only be dispensed on a doctor’s prescription.
-b.27 medicinal products prepared as required or on a small industrial scale by a
+b.26 medicinal products prepared as required or on a small industrial scale by a
 public pharmacy, a hospital pharmacy, a drugstore or by another establishment holding a manufacturing licence, conforming to a special monograph
 of the Pharmacopoeia or another pharmacopoeia or a formulary recognised
 by the Agency, and which are supplied to their own customers (officinal
 formula);
-c.28 non-prescription medicinal products prepared as required or on a small industrial scale by a public pharmacy, a hospital pharmacy, a drugstore or by
+c.27 non-prescription medicinal products prepared as required or on a small industrial scale by a public pharmacy, a hospital pharmacy, a drugstore or by
 another establishment holding a manufacturing licence, within the limits of
 the establishment’s right to dispense in compliance with Article 25, according to its own formula or a formula published in the specialised literature,
 which are intended for dispensing to the establishment's own customers;
-cbis.29 medicinal products for which it is proven that there is no authorised or
+cbis.28 medicinal products for which it is proven that there is no authorised or
 available alternative medicinal product that is applicable and equivalent and
 which are manufactured in a hospital pharmacy in accordance with the hospital’s own pharmaceuticals list, on a small industrial scale, and are intended
 for dispensing to its own customers;
-
-26
-27
-28
-29
-30
-
 d.
 
 medicinal products intended for clinical trials;
@@ -453,16 +450,24 @@ e.
 
 medicinal products which cannot be standardised;
 
-f.30
+f.29 medicinal products that were authorised in a canton on 1 January 2002 and
+which were still on the market when the Amendment of 18 March 2016 came into force; they must be labelled accordingly and may only be placed on
+the market in the canton concerned and only supplied by persons entitled to
+supply medicinal products under this Act.
+2bis An establishment with a manufacturing licence may be commissioned to manu-
 
-medicinal products that were authorised in a canton on 1 January 2002 and
-which were still on the market when the Amendment of 18 March 2016
-came into force; they must be labelled accordingly and may only be placed
-on the market in the canton concerned and only supplied by persons entitled
-to supply medicinal products under this Act.
+facture medicinal products (contract manufacture) in accordance with paragraph 2
+a–cbis.30
 
-Amended by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010
-(AS 2008 4873, 2010 4027; BBl 2007 2393).
+2ter Companies holding a manufacturing licence issued by the Agency may manufac-
+
+ture a complementary medicine for which no alternative and equivalent medicinal
+product is demonstrably available or authorised, even without a contract manufac26
+27
+28
+29
+30
+
 Amended by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010
 (AS 2008 4873, 2010 4027; BBl 2007 2393).
 Amended by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010
@@ -471,6 +476,9 @@ Inserted by No I of the FA of 13 June 2008, in force since 1 Oct. 2010
 (AS 2008 4873, 2010 4027; BBl 2007 2393).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2018
 (AS 2017 2745; BBl 2013 1).
+Inserted by No I of the FA of 13 June 2008 (AS 2008 4873, 2010 4027; BBl 2007 2393).
+Amended by No I of the FA of 18 March 2016, in force since 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 
 7
 
@@ -478,25 +486,21 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2018
 
 Therapeutic Products
 
-2bis An establishment with a manufacturing licence may be commissioned to manufacture medicinal products (contract manufacture) in accordance with paragraph 2
-a–cbis.31
-2ter Companies holding a manufacturing licence issued by the Agency may manufac-
-
-ture a complementary medicine for which no alternative and equivalent medicinal
-product is demonstrably available or authorised, even without a contract manufacturing order in accordance with paragraph 2bis, and market them to companies which
+turing order in accordance with paragraph 2bis, and market them to companies which
 are authorised to manufacture these products in accordance with paragraph 2 letters
 a, b and c. A company may not manufacture more than 100 packages of such a
-medicinal product with a maximum total of 3,000 daily doses; in the case of homeopathic and anthroposophic medicinal products, this restriction applies to each dilution individually.32
+medicinal product with a maximum total of 3,000 daily doses; in the case of homeopathic and anthroposophic medicinal products, this restriction applies to each dilution individually.31
 2quater The Federal Council shall lay down the qualitative and quantitative criteria for
+
 the medicinal products manufactured in accordance with paragraphs 2 letters a–cbis
 and 2bis, and the qualitative criteria for the medicinal products manufactured in
-accordance with paragraph 2ter.33
+accordance with paragraph 2ter.32
 3 The Federal Council may make provision for a requirement of authorisation for the
 production or manufacturing process used in making medicinal products which
 cannot be standardised.
-4 …34
+4 …33
 
-Art. 9a35
+Art. 9a34
 
 Temporary authorisation
 
@@ -519,20 +523,27 @@ Switzerland.
 2 The Agency shall determine the evidence to be submitted for the evaluation of an
 
 application pursuant to paragraph 1.
+Art. 9b35
 
+Temporary authorisation for use and limited placing on the market
+
+1 The Agency may temporarily authorise the use of medicinal products referred to in
+
+Article 9 paragraph 2 letter d on certain persons or on certain categories of persons
+outside clinical trials.
+
+2 It may also authorise the temporary or quantitative marketing of a medicinal pro-
+
+duct to bridge the temporary unavailability of an identical medicinal product authorised in Switzerland, provided that:
 31
 
 32
-
 33
 34
 35
 
 8
 
-Inserted by No I of the FA of 13 June 2008 (AS 2008 4873, 2010 4027; BBl 2007 2393).
-Amended by No I of the FA of 18 March 2016, in force since 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 13 June 2008 (AS 2008 4873, 2010 4027; BBl 2007 2393).
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745,
 2018 3575; BBl 2013 1).
@@ -542,22 +553,13 @@ Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 
 Medicinal Products and Medical Devices. FA
 
-Art. 9b36
-
 812.21
 
-Temporary authorisation for use and limited placing on the market
-
-1 The Agency may temporarily authorise the use of medicinal products referred to in
-
-Article 9 paragraph 2 letter d on certain persons or on certain categories of persons
-outside clinical trials.
-2 It may also authorise the temporary or quantitative marketing of a medicinal prod-
-
-uct to bridge the temporary unavailability of an identical medicinal product authorised in Switzerland, provided that:
 a.
 
 the medicinal product is authorised in another country that has equivalent
@@ -567,15 +569,16 @@ b.
 
 no essentially identical medicinal product is authorised and available in
 Switzerland.
-Conditions for granting a marketing authorisation
 
 Art. 10
 
-1 Any person applying for a marketing authorisation must:37
+Conditions for granting a marketing authorisation
 
-a.38 prove that the medicinal products with indications or procedures are of high
+1 Any person applying for a marketing authorisation must:36
+
+a.37 prove that the medicinal products with indications or procedures are of high
 quality and are safe and effective;
-abis.39 in the case of complementary medicines without indication, at any time on
+abis.38 in the case of complementary medicines without indication, at any time on
 the basis of documentation:
 1. prove that they are of high quality, and
 2. credibly demonstrate that the medicinal product in question does not
@@ -589,23 +592,16 @@ c.
 
 have a registered address, registered office or a branch office in Switzerland.
 
-2 The Agency shall verify that the conditions for granting the marketing authorisa-
+2 The Agency shall verify that the conditions for granting the marketing authorisati-
 
-tion are fulfilled. To this effect, it may carry out product-specific inspections.
-Art. 1140
+on are fulfilled. To this effect, it may carry out product-specific inspections.
+Art. 1139
 
 Application for a marketing authorisation
 
 1 The application for a marketing authorisation must contain all of the essential data
 
 and documents for its assessment, in particular:
-
-36
-37
-38
-39
-40
-
 a.
 
 the name of the medicinal product;
@@ -614,8 +610,24 @@ b.
 
 the name of the manufacturer and the distributor;
 
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
+c.
+
+the manufacturing process, the composition, the quality and the stability of
+the medicinal product.
+
+2 The application for a marketing authorisation for the following medicinal products
+
+must include the information and documents listed below:
+a.
+
+36
+37
+38
+39
+
+Medicinal products with indication:
+1. the results of physical, chemical, galenic and biological or microbiological tests,
+
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
@@ -629,30 +641,23 @@ Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 
 812.21
 
-c.
-
 Therapeutic Products
 
-the manufacturing process, the composition, the quality and the stability of
-the medicinal product.
-
-2 The application for a marketing authorisation for the following medicinal products
-
-must include the information and documents listed below:
-a.
-
-Medicinal products with indication:
-1. the results of physical, chemical, galenic and biological or microbiological tests,
-2. the results of pharmacological and toxicological tests and clinical trials,
-including all results from trials in specific population groups,
-3. the therapeutic effects and the undesirable effects,
-4. the labelling, the information supplied about the medicinal product, and
-the dispensing method and method of administration,
-5. an assessment of the risks and, if necessary, a plan for their systematic
-recording, investigation and prevention (pharmacovigilance plan),
-6. the paediatric investigation plan referred to in Article 54a;
-
+2.
+3.
+4.
+5.
+6.
 b.
+
+the results of pharmacological and toxicological tests and clinical trials,
+including all results from trials in specific population groups,
+the therapeutic effects and the undesirable effects,
+the labelling, the information supplied about the medicinal product, and
+the dispensing method and method of administration,
+an assessment of the risks and, if necessary, a plan for their systematic
+recording, investigation and prevention (pharmacovigilance plan),
+the paediatric investigation plan referred to in Article 54a;
 
 Medicinal products for animals raised for food production:
 1. the information and documents referred to in letter a,
@@ -666,38 +671,26 @@ include those referred to in paragraph 2 letter a.
 4 The Agency shall describe the information and the documents referred to in para-
 
 graphs 1–3 in greater detail.
+
 5 The Federal Council shall stipulate:
 
 a.
 
-the requirements for organising, carrying out and recording the pharmacological and toxicological tests referred to in paragraph 2 letter a number 2
-and the control procedure, taking into account internationally recognised
-guidelines and standards;
+the requirements for organising, carrying out and recording the pharmacological and toxicological tests referred to in paragraph 2 letter a number 2 and
+the control procedure, taking into account internationally recognised guidelines and standards;
 
 b.
 
 the languages to be used for labelling and information leaflets.
 
-Art. 11a41
+Art. 11a40
 
 Document protection in general
 
 The documents relating to a medicinal product containing at least one new active
 substance and authorised in accordance with Article 11 shall be protected for a
 period of ten years.
-
-41
-
-10
-
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-Medicinal Products and Medical Devices. FA
-
-Art. 11b42
-
-812.21
+Art. 11b41
 
 Document protection in special cases
 
@@ -706,17 +699,33 @@ Document protection in special cases
 corresponding documentation on new indications, modes of administration, dosage
 forms or dosages, or on its application to a new target animal species shall be protected for a period of three years.
 2 For a new indication, this period of protection shall be set by the Agency, on
+
 request, at 10 years if it is expected to bring a significant clinical benefit in comparison with existing therapies and if it is backed up by extensive clinical trials.
+
+40
+41
+
+10
+
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+Medicinal Products and Medical Devices. FA
+
+812.21
+
 3 On request, the Agency shall grant a ten-year document protection for a medicinal
+
 product specifically and exclusively for paediatric use in accordance with the paediatric investigation plan, provided that no document protection exists for another
 medicinal product authorised by the Agency with the same active substance for the
 same specific paediatric use.
 4 In the case of an important orphan medicinal product, the Agency shall, on request,
-
 grant document protection for a period of fifteen years.
 5 The Federal Council shall regulate the details.
 
-Art. 1243
+Art. 1242
 
 Authorisation of essentially similar medicinal products
 
@@ -743,13 +752,27 @@ Medicinal products and procedures authorised in foreign countries
 
 If a medicinal product or procedure is already authorised in a country having equivalent medicinal product control, the results of tests carried out for this purpose shall
 be taken into account.
+Art. 14
 
+Simplified authorisation procedure
+
+1 The Agency shall make provision for simplified procedures for the authorisation of
+
+certain categories of medicinal products where this is compatible with the quality,
+safety and efficacy requirements, and where there is no conflict with Swiss interests
+or international agreements. In particular, this applies in the case of:
+a.
+
+medicinal products made with known active substances;
+
+abis.43 medicinal products whose active substances are used in a medicinal product which, when the application was submitted, has been authorised as a
+medicinal product for at least 10 years in at least one EU or EFTA country
 42
 43
 
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
 11
@@ -758,37 +781,19 @@ Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 
 Therapeutic Products
 
-Simplified authorisation procedure
-
-Art. 14
-1
-
-The Agency shall make provision for simplified procedures for the authorisation of
-certain categories of medicinal products where this is compatible with the quality,
-safety and efficacy requirements, and where there is no conflict with Swiss interests
-or international agreements. In particular, this applies in the case of:
-a.
-
-medicinal products made with known active substances;
-
-abis.44
-
-medicinal products whose active substances are used in a medicinal product which, when the application was submitted, has been authorised as a
-medicinal product for at least 10 years in at least one EU or EFTA country
 and which is comparable in terms of indications, dosage and method of administration;
-
-ater.45 non-prescription medicinal products with indications which, when the application was submitted, have been proven to have been used medically for
+ater.44 non-prescription medicinal products with indications which, when the application was submitted, have been proven to have been used medically for
 at least 30 years, and for at least 15 years in EU and EFTA countries;
-aquater.46 medicinal products which, when the application was submitted, have
-been authorised as medicinal products for at least 15 years in a canton;
-b.47 complementary medicines;
-c.48 …
-cbis.49 herbal medicines;
-d.50 medicinal products prepared by a hospital pharmacy or in the hospital’s own
+aquater.45 medicinal products which, when the application was submitted, have been authorised as medicinal products for at least 15 years in a canton;
+b.46 complementary medicines;
+c.47 …
+cbis.48 herbal medicines;
+d.49 medicinal products prepared by a hospital pharmacy or in the hospital’s own
 radiopharmaceutical unit for the needs of the hospital;
 e.
 
-medicinal products prepared by the army and used in the context of the coordinated army medical corps;
+medicinal products prepared by the army and used in the context of the
+coordinated army medical corps;
 
 f.
 
@@ -800,9 +805,22 @@ veterinary medicinal products, which are intended exclusively for animals
 not kept for the production of foodstuffs.
 
 2 The Agency shall make provision for a simplified authorisation procedure in the
+
 case of an application from another person responsible for the placing on the market
 of a medicinal product which is already authorised in Switzerland and which is
 imported from a country with an equivalent authorisation system:
+a.
+
+if the medicinal product satisfies the same requirements as the medicinal
+product already authorised in Switzerland, in particular in regard to the labelling and the medical information mentioned in Article 11;
+
+b.
+
+if the other person responsible for placing the medicinal product on the market can continue to guarantee that all the authorised medicinal products that
+he distributes fulfil the same requirements of safety and quality as those of
+the first applicant.
+
+3 …50
 
 44
 45
@@ -818,8 +836,6 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2019
@@ -828,34 +844,20 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010
 (AS 2008 4873, 2010 4027; BBl 2007 2393).
+Repealed by No II of the FA of 19 Dec. 2008, with effect from 1 June 2009
+(AS 2009 2615; BBl 2008 303).
 
 Medicinal Products and Medical Devices. FA
 
+Art. 14a51
+
 812.21
-
-a.
-
-if the medicinal product satisfies the same requirements as the medicinal
-product already authorised in Switzerland, in particular in regard to the labelling and the medical information mentioned in Article 11;
-
-b.
-
-if the other person responsible for placing the medicinal product on the market can continue to guarantee that all the authorised medicinal products that
-he distributes fulfil the same requirements of safety and quality as those of
-the first applicant.
-
-3 …51
-
-Art. 14a52
 
 Application for a marketing authorisation under the simplified
 authorisation procedure
 
 1 Applications for a marketing authorisation under the simplified authorisation
 procedure must contain the following data and documents for the following medicinal products:
-
-51
-52
 
 a.
 
@@ -890,22 +892,14 @@ e.
 
 Medicinal products referred to in Article 14 paragraph 1 letter cbis: the data
 and documents referred to in Article 11 paragraphs 1 and 2 letter a; the data
-Repealed by No II of the FA of 19 Dec. 2008, with effect from 1 June 2009
-(AS 2009 2615; BBl 2008 303).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-13
-
-812.21
-
-Therapeutic Products
-
 referred to in Article 11 paragraph 2 letter a number 2 may be replaced by
 bibliographical evidence of efficacy and safety, or by evidence of use.
+
 2 Throughout the period of marketing authorisation of medicinal products referred to
 in paragraph 1 letter a, the following information on the foreign comparator product
 shall be submitted to the Agency without being requested:
+
+51
 
 a.
 
@@ -915,7 +909,16 @@ b.
 
 all interim reports and final results of the foreign regulatory authority.
 
-Art. 1553
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+13
+
+812.21
+
+Therapeutic Products
+
+Art. 1552
 
 Marketing authorisation on the basis of a notification
 
@@ -937,7 +940,7 @@ disproportionate.
 termine the medicinal products or groups of medicinal products referred to in paragraph 1 letter b and regulate the notification procedure.
 Art. 16
 
-Authorisation decision and period of the marketing authorisation54
+Authorisation decision and period of the marketing authorisation53
 
 1 The Agency shall grant a marketing authorisation if the conditions are fulfilled. It
 
@@ -951,17 +954,38 @@ the authorisations are limited in accordance with Article 9a; or
 
 b.
 
-this is necessary for the protection of health.55
+this is necessary for the protection of health.54
 
 3 The authorisation of medicinal products on the basis of a notification shall be valid
-for an unlimited period.56
-4 …57
 
+for an unlimited period.55
+4 …56
+
+Art. 16a57
+
+Revocation and transfer of the authorisation58
+
+1 The Agency shall revoke the authorisation for a medicinal product if:
+
+a.
+
+it is not actually placed on the market within three years of the granting of
+the authorisation;
+
+b.
+
+it is no longer actually on the market during a period of three successive
+years after it has been placed on the market.
+
+2 The Federal Council may provide for exceptions from paragraph 1.
+
+52
 53
 54
 55
 56
 57
+58
 
 14
 
@@ -975,44 +999,31 @@ Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010
+(AS 2008 4873, 2010 4027; BBl 2007 2393).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 
 Medicinal Products and Medical Devices. FA
 
-Art. 16a58
-1
-
 812.21
-
-Revocation and transfer of the authorisation59
-
-The Agency shall revoke the authorisation for a medicinal product if:
-a.
-
-it is not actually placed on the market within three years of the granting of
-the authorisation;
-
-b.
-
-it is no longer actually on the market during a period of three successive
-years after it has been placed on the market.
-
-2 The Federal Council may provide for exceptions from paragraph 1.
 
 3 It may provide that, in the case of medicinal products for severe illnesses, injuries
 
 or disabilities or of medicinal products with a paediatric indication or for paediatric
 use, the authorisation is revoked before the period referred to in paragraph 1 has
-expired. It decides the duration of such periods and lays down the criteria for revocation.60
+expired. It decides the duration of such periods and lays down the criteria for revocation.59
 4 If the holder of the marketing authorisation intends to cease marketing a medicinal
+
 product authorised for a paediatric indication or for paediatric use for which they
 have obtained protection under Article 11b paragraphs 3 and 4 of this Act or under
-Article 140n or 140t of the Patents Act of 25 June 195461, they shall publish that
-intention in an appropriate form.62
+Article 140n or 140t of the Patents Act of 25 June 195460, they shall publish that
+intention in an appropriate form.61
 5 The holder of the marketing authorisation must state in the publication that they
-will transfer the authorisation documentation to third parties so they can obtain their
-own authorisation.63
 
-Art. 16b64
+will transfer the authorisation documentation to third parties so they can obtain their
+own authorisation.62
+Art. 16b63
 
 Renewal of the marketing authorisation
 
@@ -1020,10 +1031,29 @@ Renewal of the marketing authorisation
 
 requirements continue to be met.
 2 As a rule, renewed authorisations are valid for an unlimited period. The Agency
+
 may, however, limit them, in particular authorisations in accordance with Article 16
 paragraph 2 letters a and b.
+Art. 16c64
 
-58
+Review of the marketing authorisation
+
+The Agency may review the authorisation at any time; it may adapt or revoke the
+authorisation in the light of changing circumstances.
+Art. 17
+
+Official batch release
+
+1 If the manufacture of a medicinal product requires special measures to be taken, in
+
+particular to guarantee safety, then a release authorisation must be obtained from the
+Agency for each batch before distribution; the foregoing is without prejudice to
+international agreements on batch release recognition.
+
+2 The Agency shall determine the categories of medicinal products for which official
+
+batch release is required, as well as procedure and the requirements to be fulfilled.
+
 59
 60
 61
@@ -1031,13 +1061,11 @@ paragraph 2 letters a and b.
 63
 64
 
-Inserted by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010
-(AS 2008 4873, 2010 4027; BBl 2007 2393).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 SR 232.14
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
@@ -1051,26 +1079,7 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 
 Therapeutic Products
 
-Art. 16c65
-
-Review of the marketing authorisation
-
-The Agency may review the authorisation at any time; it may adapt or revoke the
-authorisation in the light of changing circumstances.
-Official batch release
-
-Art. 17
-
-1 If the manufacture of a medicinal product requires special measures to be taken, in
-
-particular to guarantee safety, then a release authorisation must be obtained from the
-Agency for each batch before distribution; the foregoing is without prejudice to
-international agreements on batch release recognition.
-2 The Agency shall determine the categories of medicinal products for which official
-
-batch release is required, as well as procedure and the requirements to be fulfilled.
 3 It shall publish a list of medicinal products which require a batch release for their
-
 distribution.
 
 Section 3
@@ -1081,32 +1090,26 @@ Art. 18
 
 Mandatory licence
 
-1 A licence granted by the Agency is required by any person who professionally:
+1 A licence granted by the Agency is required by any person who professionally:65
 
 a.
 
-imports medicinal products intended for distribution or dispensing;
+imports ready-to-use medicinal products intended for distribution or dispensing;
 
 b.
 
-exports medicinal products intended for distribution or dispensing;
+exports ready-to-use medicinal products intended for distribution or dispensing;
 
 c.
 
 trades medicinal products in foreign countries from Switzerland, without
 their entering Switzerland.
 
-d.
+2 The Federal Council may also require mandatory licences for the import and export
 
-acts from Switzerland as a broker or agent for medicinal products.66
+of non-ready-to-use medicinal products.
+3 It may issue exemptions from the requirement of licence for:
 
-2 The
-
-Federal Council shall specify the requirements for activities under paragraph 1.67
-
-3
-
-It may issue exemptions from the requirement of licence for:
 a.
 
 medical professionals who work across borders;
@@ -1117,36 +1120,15 @@ international organisations.
 
 4 Goods stored in a customs warehouse or a bonded warehouse shall be considered
 
-to be imported.68
+to be imported.66
 5 The Federal Council may issue special regulations for goods in transit.
-
-65
-66
-67
-68
-
-16
-
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
-since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-Amended by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
-since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-Amended by Annex No 17 of the Customs Act of 18 March 2005, in force since
-1 May 2007 (AS 2007 1411; BBl 2004 567).
-
-Medicinal Products and Medical Devices. FA
-
-812.21
-
 6 If another State requests export certificates and attestations for the importing of
 medicinal products, the Agency may issue such documents to persons holding an
 authorisation to export.
 
-Licensing conditions
-
 Art. 19
+
+Licensing conditions
 
 1 The licence shall be issued if:
 
@@ -1163,15 +1145,30 @@ an appropriate system of quality assurance exists.
 turing licence for medicinal products. Furthermore, the licence referred to in Article
 18 paragraphs 1 letters b and c shall be issued to the applicant already possessing a
 licence for the import or wholesale trade of medicinal products.
-3 The competent authority shall verify by inspection that the conditions are fulfilled.
+65
+66
 
-Special provisions for imports
+16
+
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by Annex No 17 of the Customs Act of 18 March 2005, in force since
+1 May 2007 (AS 2007 1411; BBl 2004 567).
+
+Medicinal Products and Medical Devices. FA
+
+812.21
+
+3 The competent authority shall verify by inspection that the conditions are fulfilled.
 
 Art. 20
 
-1 Medicinal products which have been authorised, or which are not subject to author-
+Special provisions for imports
 
-isation, may be imported.
+1 Medicinal products which have been authorised, or which are not subject to autho-
+
+risation, may be imported.
+
 2 The
 
 Federal Council may permit the importing of small quantities of nonauthorised ready-to-use medicinal products by:
@@ -1187,7 +1184,7 @@ medical professionals.
 
 which no alternative and equivalent medicinal product has been authorised to be
 imported in small quantities in accordance with Article 25 paragraph 1 letters b and
-c within the limits of their dispensing authority.69
+c within the limits of their dispensing authority.67
 3 It may:
 
 a.
@@ -1210,8 +1207,30 @@ Restrictions on export and foreign trade
 1 The export of medicinal products and their foreign trade from Switzerland shall be
 
 prohibited if:
-69
+a.
 
+they are prohibited in the target country;
+
+b.68
+
+circumstances suggest that they are intended for illegal purposes; or
+
+c.69 it is deemed that they are intended for capital punishment.
+1bis The Federal Council shall regulate the requirements for the export and foreign
+trade of medicinal products which could be used for capital punishment. It shall take
+account of the EU provisions.70
+
+67
+68
+69
+70
+
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
@@ -1219,18 +1238,10 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 
 812.21
 
-a.
-
 Therapeutic Products
 
-they are prohibited in the target country;
-
-b.70 circumstances suggest that they are intended for illegal purposes; or
-c.71 it is deemed that they are intended for capital punishment.
-1bis The Federal Council shall regulate the requirements for the export and foreign
-trade of medicinal products which could be used for capital punishment. It shall take
-account of the EU provisions.72
 2 The Federal Council may stipulate that in particular cases the export of medicinal
+
 products which are not authorised in Switzerland or in the target country is prohibited by the Agency or subject to restrictions.
 3 The Agency shall draw up a list of medicinal products for which export shall be
 
@@ -1252,7 +1263,7 @@ demand proof that the rules of good clinical trial practice are applied.
 
 Section 4
 
-Distribution, Prescription, Dispensing and Application73
+Distribution, Prescription, Dispensing and Application71
 
 Art. 23
 
@@ -1261,35 +1272,15 @@ Categories of medicinal products
 1 Medicinal products shall be classified into categories according to whether or not
 
 they are subject to prescription.
+2A
 
-70
-71
-72
-73
-
-18
-
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-Medicinal Products and Medical Devices. FA
-
-812.21
-
-2 A category of over-the-counter medicinal products shall be created for which
+category of over-the-counter medicinal products shall be created for which
 neither medical and pharmaceutical nor professional customer advice is required.
-Articles 24–27 and 30 do not apply to this category.74
-3
+Articles 24–27 and 30 do not apply to this category.72
 
-The Federal Council shall lay down the classification criteria.75
+3 The Federal Council shall lay down the classification criteria.73
 
-Art. 23a76
+Art. 23a74
 
 Allocation of the medicinal products to the individual categories
 
@@ -1298,75 +1289,70 @@ Allocation of the medicinal products to the individual categories
 marketing authorisation in accordance with the criteria laid down by the Federal
 Council. It shall take into account the professional competence of the professional
 groups entitled to dispense medicinal products.
-2 It shall review the categorisation of medicinal products periodically or at the re-
+2 It shall review the categorisation of medicinal products periodically or at the requ-
 
-quest of the holder of the marketing authorisation and adapt it to the state of the art
-in science and technology.
-Dispensing of medicinal products subject to prescription
+est of the holder of the marketing authorisation and adapt it to the state of the art in
+science and technology.
+
+71
+72
+73
+74
+
+18
+
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+Medicinal Products and Medical Devices. FA
 
 Art. 24
+
+812.21
+
+Dispensing of medicinal products subject to prescription
 
 1 The following persons shall be entitled to dispense prescription-only medicinal
 
 products:
-a.77 pharmacists, on presentation of a doctor’s prescription. They may dispense
+
+a.75 pharmacists, on presentation of a doctor’s prescription. They may dispense
 medicinal products without a doctor’s prescription if they have direct contact
 with the person concerned, if they document the product dispensed, and if:
 1. the medicinal products and indications have been designated by the
 Federal Council, or
 2. the case is justified and exceptional;
-b.78 all other medical professionals in accordance with the provisions on propharmacy and taking account of Article 1 paragraph 3 letter c;
+b.76 all other medical professionals in accordance with the provisions on propharmacy and taking account of Article 1 paragraph 3 letter c;
 c.
 
 all duly trained professionals, under the supervision of a person specified in
 letters a and b.
 
-1bis The Federal Council shall determine the form and the scope of the documentation obligation pursuant to paragraph 1 letter a.79
-2
+1bis The Federal Council shall determine the form and the scope of the documentation obligation pursuant to paragraph 1 letter a.77
+2 Prescription-only medicated foodstuffs for animals may also, on presentation of a
 
-Prescription-only medicated foodstuffs for animals may also, on presentation of a
 prescription from a veterinary surgeon, be dispensed by persons licensed to add
 medicinal products to animal foodstuffs.
-74
-75
-76
-77
-78
-79
-
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-19
-
-812.21
-
-Therapeutic Products
-
 3 The cantons may license the persons referred to in Article 25 paragraph 1 letter c,
 
 to use certain prescription-only medicinal products.
 Art. 25
-1
 
 Dispensing of non-prescription medicinal products
 
-The following shall be entitled to dispense non-prescription medicinal products:
+1 The following shall be entitled to dispense non-prescription medicinal products:
+
 a.
 
 persons entitled to dispense prescription medicinal products;
 
-b.80
+b.78
 
 druggist holding a federal diploma;
 
@@ -1382,42 +1368,85 @@ letters a and b.
 2 The Federal Council shall determine the categories of duly trained persons which
 
 are referred to in paragraph 1 letter c.
+
 3 The Agency shall determine the medicinal products which may be dispensed by the
 
-persons referred to in paragraph 1 letter c.81
-4 …82
+persons referred to in paragraph 1 letter c.79
+75
+76
+77
+78
+
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+19
+
+812.21
+
+Therapeutic Products
+
+4 …80
 5 Subject to the provisions of paragraphs 2 and 3, the cantons may grant to persons
+
 holding a qualification recognised by the canton the right to dispense certain groups
 of medicinal products, such as those pertaining to complementary medicine. The
 Agency must be informed of this.
-
 Art. 26
 
-Principle of prescription, dispensing and application83
+Principle of prescription, dispensing and application81
 
 1 The recognised rules of pharmaceutical and medical sciences must be respected
 
 when prescribing, dispensing and using medicinal products, and the principles of the
 corresponding therapy approach must be respected when prescribing, dispensing and
 using complementary medicines without indications. The Federal Council may
-specify these rules in more detail.84
-2
+specify these rules in more detail.82
+2 A medicinal product may only be prescribed if the state of health of the consumer
 
-A medicinal product may only be prescribed if the state of health of the consumer
 or patient is known.
 2bis The following principles and minimum requirements must be observed for the
-prescription of medicinal products:
 
+prescription of medicinal products:
+a.
+
+The prescription meets the minimal requirements set by the Federal Council
+following consultations with the medical professions concerned.
+
+b.
+
+The prescription shall become the property of the person for whom it was
+issued. The person should remain free to decide whether to receive the
+prescribed product or to obtain a second opinion and to determine with
+which authorised provider they want to redeem the prescription. In the case
+of electronic prescriptions, the choice of provider should not be restricted by
+technical obstacles.83
+
+3 The prescriber shall not influence patients in the choice of the person who supplies
+
+them with the medicinal products if he or she derives a material benefit from doing
+so. The Federal Council may provide for exceptions.84
+
+4 Before a prescription-only medicinal product for human use is dispensed, a person
+
+authorised to prescribe and dispense the product must in principle issue a prescription to the patient. The patient may decline to accept the prescription.85
+79
 80
 81
 82
 83
+
 84
+85
 
 20
 
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2019
@@ -1426,25 +1455,19 @@ Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019, let. a in force
+since 1 Jan. 2020 (AS 2017 2745, 2018 3575; BBl 2013 1).
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 
 Medicinal Products and Medical Devices. FA
 
-812.21
-
-a.85 …
-b.
-
-The prescription shall become the property of the person for whom it was
-issued. The person should remain free to decide whether to receive the prescribed product or to obtain a second opinion and to determine with which
-authorised provider they want to redeem the prescription. In the case of electronic prescriptions, the choice of provider should not be restricted by technical obstacles.86
-
-3 The prescriber shall not influence patients in the choice of the person who supplies
-them with the medicinal products if he or she derives a material benefit from doing
-so. The Federal Council may provide for exceptions.87
-4 Before a prescription-only medicinal product for human use is dispensed, a person
-authorised to prescribe and dispense the product must in principle issue a prescription to the patient. The patient may decline to accept the prescription.88
-
 Art. 27
+
+812.21
 
 Mail-order trade
 
@@ -1490,17 +1513,33 @@ an appropriate system of quality assurance exists.
 3 The licence shall also be issued if the applicant already possesses a manufacturing
 
 or import licence for medicinal products.
-85
-86
-87
-88
+4 The competent authority shall verify by inspection that the conditions are fulfilled.
 
-Comes into force on 1 Jan. 2020.
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+Art. 29
+
+Wholesale standards
+
+1 Any person engaged in the wholesale trade of medicinal products must respect the
+
+recognised principles of good wholesale trade practice.
+2 The Federal Council shall specify the recognised principles of good wholesale
+
+trade practice. In doing so, it shall take account of internationally recognised guidelines and standards.
+Art. 3086
+
+Dispensing licence
+
+1 Any person dispensing medicinal products must possess a cantonal licence.
+2 The licence shall be issued when the required specialist conditions are met and
+there is a quality assurance system in place which is appropriate for the type and size
+of the establishment.
+3 The cantons may issue further requirements. They regulate the mandatory licensing
+
+process and carry out periodical inspections of retail establishments and practices.
+
+86
+
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2020
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
 21
@@ -1508,31 +1547,6 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 812.21
 
 Therapeutic Products
-
-4 The competent authority shall verify by inspection that the conditions are fulfilled.
-
-Art. 2989
-
-Wholesale standards
-
-1
-
-Any person engaged in the wholesale trade of medicinal products must respect the
-recognised principles of good distribution practice.
-2 The Federal Council shall specify the recognised principles of good distribution
-
-practice. In doing so, it shall take account of internationally recognised guidelines
-and standards.
-Licence for retail trade
-
-Art. 30
-
-1 Any person dispensing medicinal products in a pharmacy, a drugstore or another
-
-retail trade establishment, must possess a cantonal licence.
-2 The cantons shall lay down the conditions and procedures for granting the licence
-
-for retail trade. It shall carry out periodical inspections.
 
 Section 5
 
@@ -1555,9 +1569,10 @@ advertise non-prescription medicinal products to the general public.
 2 The Federal Council shall lay down the conditions for the publication of price
 
 comparisons for prescription medicinal products.
-3 It may, in order to protect health and prevent fraud, restrict or prohibit the advertis-
 
-ing of certain medicinal products or groups of medicinal products and enact regulations concerning cross-border advertising.
+3 It may, in order to protect health and prevent fraud, restrict or prohibit the adverti-
+
+sing of certain medicinal products or groups of medicinal products and enact regulations concerning cross-border advertising.
 Art. 32
 
 Unlawful advertising
@@ -1572,21 +1587,7 @@ b.
 
 if it may incite an excessive, abusive or inappropriate use of medicinal products;
 
-c.90 if it is for medicinal products which may not be placed on the market nationally or cantonally.
-89
-90
-
-22
-
-Amended by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
-since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-Medicinal Products and Medical Devices. FA
-
-812.21
-
+c.87 if it is for medicinal products which may not be placed on the market nationally or cantonally.
 2 Advertising directed at the general public shall be deemed unlawful for medicinal
 products which:
 
@@ -1597,7 +1598,7 @@ may only be supplied on a prescription;
 b.
 
 contain narcotic or psychotropic substances as referred to in the Narcotics
-Act of 3 October 195191;
+Act of 3 October 195188;
 
 c.
 
@@ -1608,25 +1609,22 @@ or treatment;
 d.
 
 are frequently the object of abuse or which lead to an addiction or dependence.
-Promises and acceptance of material benefits
 
-Art. 33
+Art. 3389
 
-1 It shall be prohibited to grant, offer or promise material benefits to persons who
+87
+88
+89
 
-prescribe or dispense medicinal products or to the organisations which employ them.
-2 It shall be prohibited for persons who prescribe or dispense medicinal products as
-well as for the organisations which employ them, to solicit or accept material benefits.
-3 However, the following shall be permitted:
+22
 
-a.
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+SR 812.121
+Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2020
+(AS 2017 2745, 2019 1393; BBl 2013 1).
 
-material benefits of modest value and which are related to medical or pharmaceutical practice;
-
-b.
-
-commercially and economically justified discounts which directly reflect on
-the price.
+Medicinal Products and Medical Devices. FA
 
 Section 6
 
@@ -1635,6 +1633,8 @@ Special Provisions on Blood and Blood Products
 Art. 34
 
 Operating licence
+
+812.21
 
 1 Anyone drawing blood from persons for the purpose of transfusion or the manufac-
 
@@ -1655,28 +1655,15 @@ an appropriate system of quality assurance exists.
 
 possess a cantonal operating licence. The cantons shall lay down the conditions and
 the procedure for granting this licence. They shall carry out periodical inspections.
-
-91
-
-SR 812.121
-
-23
-
-812.21
-
 Art. 35
-
-Therapeutic Products
 
 Licence for individual imports
 
-1
+1 An import licence is required for each individual batch of imported blood and
 
-An import licence is required for each individual batch of imported blood and
 blood products. Storage in a customs warehouse shall be deemed to be importing.
-2
+2 The Federal Council may make provision for exemptions from an import licence if
 
-The Federal Council may make provision for exemptions from an import licence if
 all danger to persons is excluded.
 Art. 36
 
@@ -1696,23 +1683,33 @@ b.
 whose blood may transmit pathogens.
 
 3 The Federal Council shall lay down the requirements relating to the donor’s fitness
-
 to give blood, the competence to establish this fitness and the data which must be
 recorded at the time of the blood donation.
+
 Art. 37
 
 Rules of good manufacturing practice in the handling of blood and
 blood products
 
-1 Any operations relating to blood and labile blood products, in particular the extraction, manufacture, processing, storage and the placing on the market, must be conducted in accordance with the principles of quality management and the recognised
-principles of good manufacturing practice in the handling of blood and blood products.
-2
+1 Any operations relating to blood and labile blood products, in particular the extrac-
 
-Blood and labile blood products as well as associated blood samples must be
+tion, manufacture, processing, storage and the placing on the market, must be
+conducted in accordance with the principles of quality management and the recognised principles of good manufacturing practice in the handling of blood and blood
+products.
+2 Blood
+
+and labile blood products as well as associated blood samples must be
 labelled such that they can be unambiguously identified at any time.
-3
 
-The Federal Council shall specify the recognised rules of good manufacturing
+23
+
+812.21
+
+Therapeutic Products
+
+3 The
+
+Federal Council shall specify the recognised rules of good manufacturing
 practice. In doing so, it shall take account of internationally recognised guidelines
 and standards.
 Art. 38
@@ -1744,18 +1741,13 @@ the regulations concerning the execution of tests.
 3 It may grant exemptions to the obligation to test in the case of autologous transfu-
 
 sions.
-24
-
-Medicinal Products and Medical Devices. FA
 
 Art. 39
-1
-
-812.21
 
 Obligation to record
 
-Any person handling blood or blood products must:
+1 Any person handling blood or blood products must:
+
 a.
 
 record all of the processes which are important for safety;
@@ -1789,8 +1781,9 @@ b.
 
 the date and the reasons for exclusion.
 
-4 For a person to whom blood or blood products are to be administered, the following shall be recorded:
+4 For a person to whom blood or blood products are to be administered, the follo-
 
+wing shall be recorded:
 a.
 
 the surname, first name and the date of birth;
@@ -1803,16 +1796,24 @@ c.
 
 the labelling and the origin of the blood or blood products.
 
-5 The Federal Council shall regulate the details. In particular, it may grant exemp-
+5 The Federal Council shall regulate the details. In particular, it may grant exempti-
 
-tions from the obligation to record in the case of autologous blood donations.
+ons from the obligation to record in the case of autologous blood donations.
+
+24
+
+Medicinal Products and Medical Devices. FA
+
 Art. 40
+
+812.21
 
 Obligation to archive
 
 1 The information recorded under Article 39 and all important documents must be
 
-archived for 30 years.92
+archived for 30 years.90
+
 2 The Federal Council shall regulate the details. In particular, it may:
 
 a.
@@ -1831,17 +1832,6 @@ Further regulations
 The Federal Council may prescribe additional safety precautions; in particular it may
 determine that the procedures for the removal or the inactivation of possible pathogens may only be applied after the Agency has given authorisation.
 
-92
-
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-25
-
-812.21
-
-Therapeutic Products
-
 Section 7
 
 Special Provisions on Veterinary Medicinal Products
@@ -1850,25 +1840,32 @@ Art. 42
 
 Prescription and dispensing
 
-1
+1A
 
-A medicinal product may only be prescribed or supplied for an animal if the prescriber knows the animal or livestock.
+medicinal product may only be prescribed or supplied for an animal if the
+prescriber knows the animal or livestock.
 
 2 If the medicinal product is intended for production animals, the prescriber must
 
 also know the state of health of the animal.
+
 3 The Federal Council may prohibit the prescription and dispensing of medicinal
 
 products or the application of medicinal products that need no authorisation in
 accordance with Article 9 paragraph 2 for production animals. It may also restrict
-the prescription, dispensing or application of these products.93
-Art. 42a94
+the prescription, dispensing or application of these products.91
+Art. 42a92
 
 Measures to reduce antimicrobial resistance
 
 1 The Federal Council may provide for measures to reduce antimicrobial resistance,
 
 in particular:
+
+90
+91
+92
+
 a.
 
 measures to reduce antibiotic consumption and promote animal health;
@@ -1876,6 +1873,19 @@ measures to reduce antibiotic consumption and promote animal health;
 b.
 
 requirements for the training and further education of veterinarians and livestock holders.
+
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+25
+
+812.21
+
+Therapeutic Products
 
 2 It may also restrict or prohibit the use of certain antibiotic agents in veterinary
 
@@ -1897,18 +1907,6 @@ The Federal Council may impose measures for enforcement on the cantons and
 oblige them to inform the competent federal office of the enforcement measures
 taken and the test results.
 
-93
-94
-
-26
-
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-Medicinal Products and Medical Devices. FA
-
 Chapter 3
 
 Medical Devices
@@ -1917,12 +1915,10 @@ Art. 45
 
 Requirements
 
-812.21
+1 A medical device used in accordance with its intended use must not endanger the
 
-1
-
-A medical device used in accordance with its intended use must not endanger the
 health of the user, the consumer, the patient or a third party. Claims for its performance or effectiveness must be provable.
+
 2 Any person placing a medical device on the market must be able to prove that the
 
 device satisfies the fundamental requirements.
@@ -1946,21 +1942,32 @@ the languages used for the product information.
 Agency shall designate the technical standards which are appropriate for
 fulfilling the fundamental requirements. It shall designate, as far as possible, the
 internationally harmonised standards. Any deviations must be approved by the
-competent authority95.
+competent authority93.
 
 5 The Federal Council shall lay down the requirements for medical devices intended
 
 for use in clinical trials.
-Procedures for assessing conformity
-
 Art. 46
+
+Procedures for assessing conformity
 
 1 Any person placing a medical device on the market must be able to prove that it
 
 has been submitted to the prescribed procedures for assessing conformity.
-2
 
-The Federal Council shall regulate the prescribed procedures for assessing conformity. In particular it shall lay down:
+93
+
+26
+
+Currently: State Secretariat for Economic Affairs.
+
+Medicinal Products and Medical Devices. FA
+
+812.21
+
+2 The Federal Council shall regulate the prescribed procedures for assessing confor-
+
+mity. In particular it shall lay down:
 a.
 
 the types of procedures;
@@ -1976,8 +1983,6 @@ the documents required and the length of time for which they should be archived.
 
 3 It may:
 
-95
-
 a.
 
 require proof or a certificate of conformity for medical devices manufactured or reconditioned in the same establishment where they are to be used;
@@ -1987,21 +1992,12 @@ b.
 require human clinical trials for certain medical devices, which will form an
 integral part of the proof of conformity.
 
-Currently: State Secretariat for Economic Affairs.
-
-27
-
-812.21
-
 Art. 47
-
-Therapeutic Products
 
 Further regulations concerning the placing on the market
 
-1
+1 Any person placing medical devices on the market must introduce and maintain a
 
-Any person placing medical devices on the market must introduce and maintain a
 product-tracking system allowing for the collection and analysis of experiences with
 the devices, and to ensure that such acquired insights are taken into account during
 the manufacture and further development of the devices.
@@ -2037,7 +2033,7 @@ c.
 attach to the dispensing of products the condition that the devices concerned
 must be traceable between their manufacture and their use and vice versa.
 
-2 Article 26 applies by analogy to medical devices.96
+2 Article 26 applies by analogy to medical devices.94
 
 Art. 49
 
@@ -2047,11 +2043,24 @@ Obligation of maintenance
 
 party shall be obliged to take all the necessary measures for the maintenance of such
 device to ensure the continued performance and the safety of the medical device.
+
+94
+
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+27
+
+812.21
+
+Therapeutic Products
+
 2 The Federal Council may:
 
 a.
 
-specify the type of maintenance required for certain medical devices or certain classes of medical devices;
+specify the type of maintenance required for certain medical devices or
+certain classes of medical devices;
 
 b.
 
@@ -2069,24 +2078,11 @@ Import and export
 1 If required for the protection of health, the Federal Council may restrict or prohibit
 
 the import or export of certain medical devices.
-2 If another State requires export certificates and attestations for the import of medi-
-
-cal devices, the Agency may issue such documents to the exporters.
-
-96
-
-28
-
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-Medicinal Products and Medical Devices. FA
-
-812.21
-
-Advertising
+2 If another State requires export certificates and attestations for the import of medical devices, the Agency may issue such documents to the exporters.
 
 Art. 51
+
+Advertising
 
 The Federal Council may, in order to protect health and prevent fraud, restrict or
 prohibit the advertising of certain medical devices and enact regulations concerning
@@ -2098,9 +2094,7 @@ Section 1
 Pharmacopoeia
 Art. 52
 1 The Agency shall publish the Pharmacopoeia.
-2 It
-
-shall involve the interested parties in the drafting of the Pharmacopoeia. In
+2 It shall involve the interested parties in the drafting of the Pharmacopoeia. In
 particular, it shall call upon experts and working groups.
 3 It shall participate in the development of the European Pharmacopoeia (Pharmaco-
 
@@ -2111,47 +2105,38 @@ federal law. It may enact additional regulations valid for Switzerland (Pharmaco
 Federal Legislation. The Federal Council shall regulate the details of publication and
 in particular shall stipulate the languages in which it shall be published.
 
+28
+
+Medicinal Products and Medical Devices. FA
+
 Section 2
 
 Clinical Trials
 
-Art. 5397
+Art. 5395
 
 Principle
 
+812.21
+
 For clinical trials of therapeutic products in humans, the Human Research Act of
-30 September 201198 applies in addition to the provisions of this Act.
-Art. 5499
+30 September 201196 applies in addition to the provisions of this Act.
+Art. 5497
 
 Mandatory authorisation
 
 1 Clinical trials of therapeutic products require authorisation from the Agency in
 
 advance.
+
 2 Exempted from mandatory authorisation are clinical trials involving:
 
 a.
 
-97
-98
-99
-
 authorised medicinal products administered in accordance with the approved
 conditions of use;
 
-Amended by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since
-1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-SR 810.30
-Amended by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since
-1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-
-29
-
-812.21
-
 b.
-
-Therapeutic Products
 
 compliant medical devices applied in accordance with the intended use specified in the conformity assessment.
 
@@ -2178,17 +2163,37 @@ the medical devices meet the requirements specified in Article 45, the product r
 line with current scientific knowledge and correctly indicated in the protocol.
 
 5 It may at any time carry out an inspection to determine whether the conduct of the
-
 clinical trial meets the requirements specified in this Act and in the Human Research
-Act of 30 September 2011100.
-6 The Federal Council shall issue regulations concerning the procedure. It may
+Act of 30 September 201198.
+6 The
+
+Federal Council shall issue regulations concerning the procedure. It may
 specify mandatory authorisation for changes to clinical trials.
+
 7 It may specify notification or information requirements, in particular with regard
+
 to:
 
 a.
+95
+96
+97
+98
 
 the completion or discontinuation of a clinical trial;
+
+Amended by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since
+1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+SR 810.30
+Amended by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since
+1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+SR 810.30
+
+29
+
+812.21
+
+Therapeutic Products
 
 b.
 
@@ -2200,9 +2205,9 @@ the occurrence of circumstances during the conduct of a clinical trial which
 could affect the safety or health of the participants.
 
 8 In issuing regulations in accordance with paragraphs 4 and 5, the Federal Council
-
 shall have regard to recognised international regulations.
-Art. 54a101
+
+Art. 54a99
 
 Paediatric investigation plan
 
@@ -2210,12 +2215,8 @@ Paediatric investigation plan
 
 a view to its marketing authorisation which sets out the requirements for the development of the medicinal product in paediatrics and which must be submitted to the
 Agency.
+
 2 The Federal Council shall regulate:
-
-100
-101
-
-30
 
 a.
 
@@ -2226,20 +2227,74 @@ b.
 the requirements for the paediatric investigation plan in accordance with the
 EU provisions.
 
-SR 810.30
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-Medicinal Products and Medical Devices. FA
-
-812.21
-
 3 It may waive the obligation to prepare a paediatric investigation plan, in particular
 
 for medicinal products for the treatment of diseases that occur only in adults. It may
 provide for a paediatric investigation plan assessed by a foreign authority to be taken
 into account.
-Art. 55–57102
+
+Section 2a: Integrity and Transparency100
+Art. 55101
+
+Integrity
+
+1 Persons who prescribe, dispense, use or purchase for this purpose prescription
+
+medicinal products, and organisations employing such persons shall not claim, be
+promised or accept any undue advantage for themselves or for the benefit of a third
+party. Similarly, it is forbidden to offer, promise or grant an undue advantage to any
+such person or organisation for their benefit or for the benefit of a third party.
+2 The following are not regarded as undue advantages:
+
+99
+
+a.
+
+advantages of modest value which are of relevance to medical or pharmaceutical practice;
+
+b.
+
+support for research, education and training, provided that certain criteria are
+met;
+
+c.
+
+compensation for equivalent services in return, in particular for those provided in connection with orders and deliveries of therapeutic products;
+
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+100 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2020
+(AS 2017 2745, 2019 1393; BBl 2013 1).
+101 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2020
+(AS 2017 2745, 2019 1393; BBl 2013 1).
+
+30
+
+Medicinal Products and Medical Devices. FA
+
+d.
+
+812.21
+
+price discounts or refunds granted on medical purchases, provided they have
+no influence on the choice of treatment.
+
+3 The Federal Council shall regulate the details. It may extend the applicability of
+paragraphs 1 and 2 to other categories of therapeutic products.
+
+Art. 56102
+
+Duty of transparency
+
+1 All discounts and rebates granted on purchases of medicinal products shall be
+
+shown on the receipts and invoices and in the accounts of both the selling and the
+purchasing persons and organisations and shall be disclosed to the competent authorities on request.
+2 The Federal Council shall regulate the details.
+3 It may provide for exceptions to the requirement laid down in paragraph 1 in the
+
+case of therapeutic products with a low risk potential.
+Art. 57103
 
 Section 3
 
@@ -2252,40 +2307,27 @@ Official market surveillance
 1 The Agency and the other authorities entrusted with the implementation of this Act
 
 shall monitor, within the limits of their powers, whether the manufacture, distribution, dispensing and presentation of therapeutic products are in accordance with this
-Act.103 They shall verify by periodic inspection that the conditions for the licences
+Act.104 They shall verify by periodic inspection that the conditions for the licences
 are still fulfilled.
 2 The Agency shall verify the therapeutic products placed on the market. It shall
-
 verify that the medicinal products conform to the marketing authorisation and that
 the medical devices satisfy the legal requirements.
 3 The Agency shall be responsible for monitoring the safety of therapeutic products.
+
 To this effect, it shall in particular collect the notifications referred to in Article 59,
 evaluate them, and take the necessary administrative measures.
 4 The Agency and the other authorities entrusted with the implementation of this Act
 
 may take samples, request essential information and documents, and ask for any
 help necessary for this purpose. Neither the samples nor any other kind of help will
-be compensated for.104
-5 In the course of their monitoring services, the cantons shall notify the Agency or
+be compensated for.105
 
-the Federal Office of Public Health (FOPH) in accordance with their respective
-responsibilities of any events, findings or complaints. The Agency or the FOPH
-shall take the necessary administrative measures. The cantons may also take the
-necessary administrative measures in the case of a serious direct threat to health.105
-Art. 59
-
-Mandatory notification, notification system and the right to notify
-
-1 Any person manufacturing or distributing ready-to-use therapeutic products must
-
-put in place a system of notification. He must notify the Agency of any adverse
-event or reaction which:
 102
 
-Repealed by Annex No 6 of the Human Research Act of 30 Sept. 2011, with effect from
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2020
+(AS 2017 2745, 2019 1393; BBl 2013 1).
+103 Repealed by Annex No 6 of the Human Research Act of 30 Sept. 2011, with effect from
 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-103 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 104 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 105 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
@@ -2297,6 +2339,20 @@ Repealed by Annex No 6 of the Human Research Act of 30 Sept. 2011, with effect f
 
 Therapeutic Products
 
+5 In the course of their monitoring services, the cantons shall notify the Agency or
+the Federal Office of Public Health (FOPH) in accordance with their respective
+responsibilities of any events, findings or complaints. The Agency or the FOPH
+shall take the necessary administrative measures. The cantons may also take the
+necessary administrative measures in the case of a serious direct threat to health.106
+
+Art. 59
+
+Mandatory notification, notification system and the right to notify
+
+1 Any person manufacturing or distributing ready-to-use therapeutic products must
+
+put in place a system of notification. He must notify the Agency of any adverse
+event or reaction which:
 a.
 
 is or may be attributable to the therapeutic product itself, its use or to incorrect labelling or instructions;
@@ -2306,44 +2362,33 @@ b.
 may endanger or damage the health of the consumer, of the patient, of a
 third party or of the treated animals.
 
-2
-Any person manufacturing or distributing therapeutic products must furthermore
+2 Any person manufacturing or distributing therapeutic products must furthermore
+
 notify the Agency of any quality defects and any further findings and assessments
 which could influence the basis of evaluation.
-
 3 Any person who professionally dispenses therapeutic products or administers them
 
 to humans or animals or who is entitled to do so as medical personnel must notify
 the Agency of any serious and previously unknown adverse effects and incidents,
 observations of other serious and previously unknown facts or quality defects that
-are of significance for drug safety.106
-3bis Any person who manufactures or places on the market therapeutic products must
-report to the Agency any suspicion of illegal trading in therapeutic products by third
-parties that come to its knowledge in connection with its activities, its products or
-their components.107
+are of significance for drug safety.107
+
 4 Consumers, patients and their organisations as well as interested third parties, may
+
 notify the Agency for adverse events and reactions with therapeutic products.
 
 5 The notifications referred to in paragraphs 1–3 shall be made in accordance with
 
 the recognised rules of good vigilance practice.108
+
 6 The Federal Council shall define the recognised rules of good vigilance practice. It
 
 shall take into account internationally recognised guidelines and standards.109
+
 7 Employees of persons and organisations who manufacture, distribute, prescribe or
 
 dispense therapeutic products are entitled to notify the competent authorities of
 observations that indicate a violation of the provisions of this Act.110
-Competence for conducting inspections
-
-Art. 60
-
-1 The Agency is responsible for inspections carried out in Switzerland subject to the
-
-reservations of Articles 30 and 34 paragraph 4.
-2 It is responsible for the inspections specified in Articles 6, 19 and 28 in the follow-
-
-ing sectors:
 
 106
 107
@@ -2353,18 +2398,10 @@ ing sectors:
 
 32
 
-a.
-
-immunological medicinal products;
-
-b.
-
-blood and blood products;
-
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
-since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
@@ -2374,19 +2411,36 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 
 Medicinal Products and Medical Devices. FA
 
-c.
+Art. 60
 
 812.21
 
-rarely used procedures which require very specific and specialised
-knowledge.
+Competence for conducting inspections
 
-3
-It shall delegate the inspections referred to in Articles 6, 19 and 28 in all other
+1 The Agency is responsible for inspections carried out in Switzerland subject to the
+
+reservations of Articles 30 and 34 paragraph 4.
+
+2 It is responsible for the inspections specified in Articles 6, 19 and 28 in the follo-
+
+wing sectors:
+a.
+
+immunological medicinal products;
+
+b.
+
+blood and blood products;
+
+c.
+
+rarely used procedures which require very specific and specialised knowledge.
+
+3 It shall delegate the inspections referred to in Articles 6, 19 and 28 in all other
+
 sectors to the cantonal inspectorates insofar as they satisfy the requirements of
 federal legislation and international law applicable in Switzerland.
 4 It may involve the cantonal inspectorates in, or ask them to carry out inspections
-
 within its area of competence.
 5 The cantons may involve regional or other cantonal inspectorates or the Agency in,
 
@@ -2401,17 +2455,17 @@ Art. 61
 Obligation of secrecy
 
 Persons responsible for the execution of this Act are obliged to maintain professional secrecy.
-Data confidentiality
-
 Art. 62
+
+Data confidentiality
 
 1 If there is an overriding legitimate interest in preserving the secrecy of the data
 
 collected in accordance with this Act, the competent authority must treat such data
 as confidential.
 2 The Federal Council may determine the data which are disclosed by the competent
-authority.
 
+authority.
 Art. 62a112
 
 Processing of personal data
@@ -2423,16 +2477,6 @@ process the following sensitive personal data and personality profiles:
 a.
 
 Data on health:
-1. for official market surveillance of blood and blood products,
-2. to exercise vigilance within the framework of incoming notifications on
-adverse effects and on quality defects, or
-3. to verify clinical trials on the basis of incoming notifications and inspections;
-
-b.
-
-Data on administrative or criminal prosecutions and sanctions:
-1. within the framework of procedures for granting establishment licences,
-or
 
 111
 
@@ -2447,9 +2491,20 @@ Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 
 Therapeutic Products
 
+1.
 2.
+3.
+b.
 
-to assess whether an investigator is qualified for conducting clinical trials.
+for official market surveillance of blood and blood products,
+to exercise vigilance within the framework of incoming notifications on
+adverse effects and on quality defects, or
+to verify clinical trials on the basis of incoming notifications and inspections;
+
+Data on administrative or criminal prosecutions and sanctions:
+1. within the framework of procedures for granting establishment licences,
+or
+2. to assess whether an investigator is qualified for conducting clinical trials.
 
 2 Sensitive personal data pursuant to paragraph 1 letter a shall be made anonymous
 wherever possible.
@@ -2475,21 +2530,6 @@ e.
 
 data security.
 
-Art. 62b113
-
-Cooperation with the private sector
-
-1 The Agency and the Federal Customs Administration (FCA), after weighing up the
-
-interests, are entitled on a case-by-case basis to disclose confidential data collected
-in accordance with this Act to the holder of an operating licence or of a marketing
-authorisation for medicinal products or to any person who places a medical device
-on the market, including sensitive personal data in accordance with Article 3 letter c
-number 4 of the Federal Act of 19 June 1992114 on Data Protection, provided this
-measure is regarded as necessary in order to uncover or combat suspected illegal
-trading in therapeutic products.
-2 Personal data relating to patients may not be disclosed.
-
 Art. 63
 
 Data disclosure between the enforcement authorities in Switzerland
@@ -2497,28 +2537,33 @@ Data disclosure between the enforcement authorities in Switzerland
 1 The federal and cantonal authorities responsible for enforcing this Act shall ensure
 
 mutual disclosure of the data insofar as this is necessary for enforcing this Act.
-2 The Federal Council may make provision for the disclosure of data to other author-
 
-ities or organisations should this be necessary for the enforcement of this Act.
+2 The Federal Council may make provision for the disclosure of data to other autho-
+
+rities or organisations should this be necessary for the enforcement of this Act.
+
 3 It may make provision for the Agency to disclose data to other federal authorities if
 
-this is necessary for the enforcement of federal legislation relating to health.115
+this is necessary for the enforcement of federal legislation relating to health.113
 Art. 64
 
 Data disclosure to a foreign country and international administrative
-assistance116
+assistance114
 
 1 The federal authorities responsible for enforcing this Act may request information
-from the competent foreign authorities or international organisations.
 
+from the competent foreign authorities or international organisations.
+2 They shall be authorised to disclose non-confidential data collected in accordance
+
+with this Act to competent foreign authorities or international organisations.
+3 They shall be authorised to disclose confidential data, including personal data,
+
+collected in accordance with this Act to competent foreign authorities or international organisations on a case by case basis insofar as this makes it possible to avoid
 113
 
-Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
-since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-114 SR 235.1
-115 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-116 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+114 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
 34
@@ -2527,23 +2572,17 @@ Medicinal Products and Medical Devices. FA
 
 812.21
 
-2 They shall be authorised to disclose non-confidential data collected in accordance
-with this Act to competent foreign authorities or international organisations.
-
-3 They shall be authorised to disclose confidential data, including personal data,
-
-collected in accordance with this Act to competent foreign authorities or international organisations on a case by case basis insofar as this makes it possible to avoid
 serious health risks or to uncover illegal traffic or other serious violations of this
-Act.117
+Act.115
 4 They shall be authorised to disclose confidential data, including personal data,
 
 collected in accordance with this Act to competent foreign authorities, on request, on
-condition that:118
+condition that:116
 a.
 
 the foreign authorities making the request guarantee confidentiality;
 
-abis.119 the disclosure does not violate the confidentiality of the personal data of
+abis.117the disclosure does not violate the confidentiality of the personal data of
 the person concerned;
 b.
 
@@ -2561,8 +2600,9 @@ d.
 no manufacturing or trade secrets are revealed unless the disclosure of such
 information is essential for averting dangers directly threatening to health.
 
-4bis The Agency is entitled to disclose the following to the World Health Organization’s Global Pharmacovigilance Database for the purpose of reporting and registering adverse reactions to medicinal products:
+4bis The Agency is entitled to disclose the following to the World Health Organizati-
 
+on’s Global Pharmacovigilance Database for the purpose of reporting and registering adverse reactions to medicinal products:
 a.
 
 confidential data and personal data relating to health, namely the initials, sex
@@ -2570,40 +2610,14 @@ and year of birth of the person concerned;
 
 b.
 
-a report on the adverse effects.120
+a report on the adverse effects.118
 
 5 The Federal Council may conclude international agreements on the disclosure of
-
 confidential data, including personal data, to foreign authorities or to international
-organisations insofar as this is necessary for the enforcement of this Act.121
-6
+organisations insofar as this is necessary for the enforcement of this Act.119
+6 The provisions on international mutual assistance in criminal matters are reserved.
 
-The provisions on international mutual assistance in criminal matters are reserved.
-
-117
-118
-119
-120
-121
-
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-35
-
-812.21
-
-Therapeutic Products
-
-Art. 64a122
+Art. 64a120
 
 Cross-border controls
 
@@ -2612,12 +2626,37 @@ Cross-border controls
 Swiss establishments operating in the therapeutic product sector provided:
 a.
 
+115
+116
+117
+118
+119
+120
+
 the control has the sole purpose of verifying compliance with the regulations
 on therapeutic products;
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2018
+(AS 2017 2745; BBl 2013 1).
 
+35
+
+812.21
 b.
 
-the result of the control is used solely in administrative proceedings in connection with the enforcement of regulations on therapeutic products;
+Therapeutic Products
+
+the result of the control is used solely in administrative proceedings in
+connection with the enforcement of regulations on therapeutic products;
 
 c.
 
@@ -2634,7 +2673,7 @@ the inspection report in an official Swiss language or in English.
 lishments abroad that operate in the therapeutic product sector if this is required to
 guarantee the protection of health.
 
-Section 4a123
+Section 4a121
 Information System on Antibiotics in Veterinary Medicine
 Art. 64b
 
@@ -2663,18 +2702,9 @@ Content of the Antibiotics Information System
 
 1 The Antibiotics Information System contains personal data including:
 
-122
-
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2018
-(AS 2017 2745; BBl 2013 1).
-123 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
+121
 
 36
-
-Medicinal Products and Medical Devices. FA
-
-812.21
 
 a.
 
@@ -2693,7 +2723,14 @@ d.
 
 the name of the livestock holder to whom the medicinal product is dispensed;
 
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+Medicinal Products and Medical Devices. FA
+
 e.
+
+812.21
 
 the date of dispensing.
 
@@ -2707,7 +2744,7 @@ food chain as referred to in Article 64c paragraph 2;
 b.
 
 personal data from the Register of Medical Professions in accordance with
-Articles 51–54 of the Medical Professions Act of 23 June 2006124.
+Articles 51–54 of the Medical Professions Act of 23 June 2006122.
 
 Art. 64e
 
@@ -2737,7 +2774,7 @@ b.
 
 the FSVO: distribution, prescription, dispensing and application data to fulfil
 the tasks assigned to it in accordance with the Agriculture Act of 29 April
-1998125;
+1998123;
 
 c.
 
@@ -2752,19 +2789,13 @@ Art. 64f
 Implementing provisions
 
 The Federal Council regulates the following for the Antibiotics Information System:
+
+122
+123
+
 a.
-124
-125
 
 the structure and data catalogue, including the part used by the cantons;
-SR 811.11
-SR 910.1
-
-37
-
-812.21
-
-Therapeutic Products
 
 b.
 
@@ -2790,6 +2821,15 @@ g.
 
 archiving;
 
+SR 811.11
+SR 910.1
+
+37
+
+812.21
+
+Therapeutic Products
+
 h.
 
 the reporting obligations of persons who market, prescribe, dispense and use
@@ -2799,7 +2839,7 @@ i.
 
 obtaining data on the veterinary profession from the Register of Medical
 Professions in accordance with Articles 51–54 of the Medical Professions
-Act of 23 June 2006126.
+Act of 23 June 2006124.
 
 Art. 64g
 
@@ -2811,44 +2851,55 @@ areas and to designate a body to monitor compliance with these provisions.
 
 Section 5
 
-Fees and Supervision Fee127
+Fees and Supervision Fee125
 
 Art. 65
 1 The Agency and other authorities entrusted with enforcing this Act shall levy fees
 
-for the licences, controls and the services that they provide. Furthermore, the Agency may levy fees for the receipt of notifications.
-2 It shall levy a supervision fee on the marketing authorisation holders for the financing of costs it incurs in the field of medicinal products which are not covered by fees
-in accordance with paragraph 1 or by payments from the Confederation in accordance with Article 77 paragraph 2a.128
-3 The supervision fee shall be levied on the ex factory price of the authorised readyto-use medicinal products sold in Switzerland. The maximum fee is 1.5 per cent of
-the ex factory price. The income from the fee may not exceed a total of 1 per cent of
-the proceeds from all medicinal products sold in the respective levy year.129
+for the licences, controls and the services that they provide. Furthermore, the
+Agency may levy fees for the receipt of notifications.
+2 It shall levy a supervision fee on the marketing authorisation holders for the financing of costs it incurs in the field of medicinal products which are not covered by
+fees in accordance with paragraph 1 or by payments from the Confederation in
+accordance with Article 77 paragraph 2a.126
+3 The supervision fee shall be levied on the ex factory price of the authorised ready-
 
+to-use medicinal products sold in Switzerland. The maximum fee is 1.5 per cent of
+the ex factory price. The income from the fee may not exceed a total of 1 per cent of
+the proceeds from all medicinal products sold in the respective levy year.127
+4 The Federal Council shall regulate the details of the supervision fee, in particular
+the fee rate applicable to the individual price categories.128
+5 The Agency Council shall set its fees in accordance with paragraph 1 in the
+
+Agency’s Fees Ordinance. The Fees Ordinance shall be submitted to the Federal
+Council for approval.129
+
+124
+125
 126
 127
+128
+129
+
+38
 
 SR 811.11
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-128 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-129 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-
-38
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 
 Medicinal Products and Medical Devices. FA
 
 812.21
 
-4 The Federal Council shall regulate the details of the supervision fee, in particular
-the fee rate applicable to the individual price categories.130
-5 The Agency Council shall set its fees in accordance with paragraph 1 in the Agen-
-
-cy’s Fees Ordinance. The Fees Ordinance shall be submitted to the Federal Council
-for approval.131
 6 The Federal Council may, under the strategic objectives, request that the Agency
-
-relinquish all or part of the fees for certain licences, provisions of service or controls.132
+relinquish all or part of the fees for certain licences, provisions of service or controls.130
 
 Section 6
 
@@ -2861,14 +2912,8 @@ In general
 1 The Agency and the other authorities entrusted with the implementation of this Act
 
 may within their jurisdiction take all administrative measures necessary to enforce
-this Act.133
-2 In particular they may:134
-
-130
-131
-132
-133
-134
+this Act.131
+2 In particular they may:132
 
 a.
 
@@ -2903,16 +2948,28 @@ g.
 
 temporarily or permanently prohibit the advertising of a specific therapeutic
 product in the event of serious or repeated infringements of the provisions of
+this Act, and publish the prohibition at the expense of the responsible parties.
+
+3 They may order therapeutic products from a person under a fictitious name if:
+
+a.
+
+they suspect that the person is manufacturing, importing or exporting
+therapeutic products illegally or placing them on the market illegally; and
+
+b.
+
+previous enquiries have been unsuccessful or further enquiries would otherwise be futile or would be disproportionately difficult.133
+
+130
 
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+131 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+132 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+133 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
 39
@@ -2921,36 +2978,26 @@ Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 
 Therapeutic Products
 
-this Act, and publish the prohibition at the expense of the responsible parties.
-3 They may order therapeutic products from a person under a fictitious name if:
-
-a.
-
-they suspect that the person is manufacturing, importing or exporting therapeutic products illegally or placing them on the market illegally; and
-
-b.
-
-previous enquiries have been unsuccessful or further enquiries would otherwise be futile or would be disproportionately difficult.135
-
 4 The customs authorities shall be entitled to hold back shipments of therapeutic
+
 products at the border, in a free port or in a customs warehouse if they suspect that
 the recipient or sender in Switzerland is in breach of the provisions governing the
 import, manufacture, placing on the market or export of therapeutic products with
-the contents of the shipment.136
+the contents of the shipment.134
 5 They may call in the enforcement authorities. The latter shall make any further
 enquiries and take the necessary measures. In particular, they may ask postal service
 providers for the name and address of the holder of a post office box. In this case,
-the providers are obliged to provide information.137
+the providers are obliged to provide information.135
 6 The enforcement authorities shall inform the persons concerned at the latest after
-the completion of the procedure of:
 
+the completion of the procedure of:
 a.
 
 the order under a fictitious name;
 
 b.
 
-the request for information and the reason for it.138
+the request for information and the reason for it.136
 
 Art. 67
 
@@ -2959,33 +3006,41 @@ Informing the general public
 1 The Agency shall ensure that the public is informed of occurrences specifically
 
 relating to therapeutic products which endanger health, and shall issue appropriate
-recommendations. It shall publish information of general interest about the therapeutic products sector, in particular regarding authorisation and revocation decisions as
-well as about findings within the framework of market surveillance.139
+recommendations. It shall publish information of general interest about the
+therapeutic products sector, in particular regarding authorisation and revocation
+decisions as well as about findings within the framework of market surveillance.137
 1bis The professional information contains all the active substances and excipients of
+a medicinal product.138
+2 The competent federal offices may inform the public on the correct use of
+therapeutic products for the purpose of protecting health and combating the abuse of
+such products.
 
-a medicinal product.140
-2
+3 The marketing authorisation holders, representatives of the interested medical
+professions, persons with independent dispensing rights in accordance with Article
+25 and patients or their associations shall jointly maintain an institution in the form
+of a foundation which operates an electronic register with the legally prescribed
+information on medicinal products in the human and veterinary fields.139
+4 The institution shall publish in the electronic register referred to in paragraph 3 in a
 
-The competent federal offices may inform the public on the correct use of therapeutic products for the purpose of protecting health and combating the abuse of such
-products.
+suitable and structured form the full and up-to-date information on medicinal products of the marketing authorisation holders at their expense. A simple register with
+134
 135
 136
 137
 138
 139
-140
 
 40
 
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
@@ -2994,41 +3049,48 @@ Medicinal Products and Medical Devices. FA
 
 812.21
 
-3 The marketing authorisation holders, representatives of the interested medical
-professions, persons with independent dispensing rights in accordance with Article
-25 and patients or their associations shall jointly maintain an institution in the form
-of a foundation which operates an electronic register with the legally prescribed
-information on medicinal products in the human and veterinary fields.141
-4 The institution shall publish in the electronic register referred to in paragraph 3 in a
-suitable and structured form the full and up-to-date information on medicinal products of the marketing authorisation holders at their expense. A simple register with
-the full and up-to-date information on medicinal products shall be publicly accessible and free of charge for all.142
+the full and up-to-date information on medicinal products shall be publicly accessible and free of charge for all.140
 5 The marketing authorisation holders shall provide the institution with the legally
 prescribed information on the medicinal products in the form intended for this
 purpose. If the marketing authorisation holders fail to comply with this obligation,
-the institution shall structure the information at their expense.143
+the institution shall structure the information at their expense.141
 6 The institution shall establish, with the involvement of the institution and the
-persons with independent dispensing rights in accordance with Article 25, the requirements as to the scope and structure of the data referred to in paragraph 4 and
-their supply in accordance with paragraph 5. It shall, as far as possible, take into
-account the relevant international standards.144
-7 The competent federal authorities may make further officially published infor-
 
-mation accessible via the register service.145
-8 If the institution does not fulfil its task, the Agency shall publish the legally pre-
+persons with independent dispensing rights in accordance with Article 25, the requirements as to the scope and structure of the data referred to in paragraph 4 and their
+supply in accordance with paragraph 5. It shall, as far as possible, take into account
+the relevant international standards.142
 
-scribed information on medicinal products at the expense of the marketing authorisation holders in the form of an electronic register. The Agency may delegate the
-creation and operation of the register to third parties.146
-9 As soon as it has received an application for marketing authorisation for a medici-
+7 The competent federal authorities may make further officially published informati-
 
-nal product, the Agency shall publish the indication, the active substances in the
-medicinal product and the name and address of the applicant, provided the publication does not conflict with any interests of secrecy worth protecting.147
+on accessible via the register service.143
 
+8 If the institution does not fulfil its task, the Agency shall publish the legally
+
+prescribed information on medicinal products at the expense of the marketing authorisation holders in the form of an electronic register. The Agency may delegate the
+creation and operation of the register to third parties.144
+
+9 As soon as it has received an application for marketing authorisation for a medicinal product, the Agency shall publish the indication, the active substances in the
+medicinal product and the name and address of the applicant, provided the publication does not conflict with any interests of secrecy worth protecting.145
+
+Art. 67a146
+
+Provision of information about the use of medicinal products in
+certain population groups
+
+1 In order to improve safety in the use of medicinal products in paediatrics, the
+
+Federal Council may allow for the collection, harmonisation, evaluation and publication of data relating to the prescription, supply and use of medicinal products.
+2 The Confederation may arrange for a database to be established and operated by
+third parties for this purpose. This database may not contain personal data.
+3 The Federal Council:
+
+140
 141
 142
 143
 144
 145
 146
-147
 
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
@@ -3042,26 +3104,14 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2018
+(AS 2017 2745; BBl 2013 1).
 
 41
 
 812.21
 
 Therapeutic Products
-
-Art. 67a148
-
-Provision of information about the use of medicinal products in
-certain population groups
-
-1 In order to improve safety in the use of medicinal products in paediatrics, the
-Federal Council may allow for the collection, harmonisation, evaluation and publication of data relating to the prescription, supply and use of medicinal products.
-2 The Confederation may arrange for a database to be established and operated by
-
-third parties for this purpose. This database may not contain personal data.
-3 The Federal Council:
 
 a.
 
@@ -3073,26 +3123,25 @@ b.
 determines the entity responsible for managing the database and may authorise the same to gather information in anonymised form from medical professionals.
 
 4 The operators in accordance with paragraph 2 shall guarantee the interoperability
+
 of this database with the register in accordance with Article 67.
 5 The Federal Council may extend the activities under paragraphs 1 and 2 to include
 
 further specific population groups. It may provide for the establishment of advisory
 committees or the consultation of experts.
-Art. 67b149
+Art. 67b147
 
 Publication of clinical trial results
 
-1 The Federal Council may, taking into account internationally recognised regula-
+1 The Federal Council may, taking into account internationally recognised regulati-
 
-tions, provide that the results of clinical trials carried out with a view to developing a
+ons, provide that the results of clinical trials carried out with a view to developing a
 medicinal product for human use shall be published after the authorisation decision.
-2 For this purpose, the Confederation may operate a database or have it operated by
 
+2 For this purpose, the Confederation may operate a database or have it operated by
 third parties. This database may not contain any data that would allow any reference
 to persons participating in clinical trials.
 3 The Federal Council:
-
-148
 
 a.
 
@@ -3114,91 +3163,61 @@ e.
 
 regulates the access to and use of the data.
 
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2018
-(AS 2017 2745; BBl 2013 1).
-149 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-42
-
-Medicinal Products and Medical Devices. FA
-
 Chapter 5
 Section 1
-
-812.21
 
 Swiss Agency for Therapeutic Products
 Legal Form and Position
 
 Art. 68
-1
-
-The Confederation shall run the Agency with the cooperation of the cantons.
-
+1 The Confederation shall run the Agency with the cooperation of the cantons.
 2 The Agency is an institution under public law with its own legal personality.
 3 It is autonomous in its organisation and management; it may use its funding as it
 
 sees fit and shall keep its own accounts.
+
 4 It may call upon private individuals to perform certain tasks.
 5 It may appoint advisory committees and experts.
 
+147
+
+42
+
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+Medicinal Products and Medical Devices. FA
+
 Section 2
 
-Duties and Strategic Objectives150
+Duties and Strategic Objectives148
 
 Art. 69
 
 Duties
 
-1 The Agency shall accomplish the duties assigned to it under this Act and other
-
-federal acts.151
-1bis The Federal Council may, against payment, delegate other duties to the Agency
-which are closely related to the duties assigned to it by law and which do not impair
-its performance.152
-2 The Agency may, in return for payment, provide services to other authorities and
-international organisations within the scope of its duties under this Act, provided
-that such services do not jeopardise the independence of the Agency.153
-3 The Federal Council may ask the Agency to participate in the drafting of legislation in the therapeutic products sector.
-
-4 The Agency is the national central and contact point pursuant to Articles 17 paragraph 3 and 22 paragraph 2 of the Council of Europe Convention of 28 October
-2011154 on the counterfeiting of medical products and similar crimes involving
-threats to public health. It shall maintain contacts with the designated contact points
-in other countries.155
-
-150
-151
-152
-153
-154
-155
-
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-SR 0.812.41
-Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
-since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-
-43
-
 812.21
 
-Therapeutic Products
+1 The Agency shall accomplish the duties assigned to it under this Act and other
 
-Art. 70156
+federal acts.149
+1bis The Federal Council may, against payment, delegate other duties to the Agency
+which are closely related to the duties assigned to it by law and which do not impair
+its performance.150
+2 The Agency may, in return for payment, provide services to other authorities and
+international organisations within the scope of its duties under this Act, provided
+that such services do not jeopardise the independence of the Agency.151
+3 The Federal Council may ask the Agency to participate in the drafting of legislati-
+
+on in the therapeutic products sector.
+Art. 70152
 
 Strategic objectives
 
 1 The Federal Council shall approve the Agency’s strategic objectives for a period of
 
 four years at the recommendation of the Agency Council.
+
 2 Adjustments which become necessary on the basis of the annual review by the
 
 Agency Council shall be submitted to the Federal Council for review.
@@ -3207,7 +3226,7 @@ Section 3
 
 Governing Bodies and Responsibilities
 
-Art. 71157
+Art. 71153
 
 Governing bodies
 
@@ -3226,60 +3245,79 @@ c.
 the auditor.
 
 2 No person may belong to more than one of these bodies.
-3 The Federal Council may remove one or more members of the Agency Council for
-good cause.
 
-Art. 71a158
+148
+149
+150
+151
+152
+153
+
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+43
+
+812.21
+
+Therapeutic Products
+
+3 The Federal Council may remove one or more members of the Agency Council for
+
+good cause.
+Art. 71a154
 
 Disclosure of the vested interests of the members of the Agency
 Council
 
 1 The members of the Agency Council shall disclose their vested interests to the
+
 Federal Council prior to their election.
 2 Any person who refuses to disclose their vested interests shall not be eligible for
+
 election as a member.
-3 The members of the Agency Council shall immediately notify the Federal Department of Home Affairs of any change in their vested interests during their term of
+3 The members of the Agency Council shall immediately notify the Federal Depart-
+
+ment of Home Affairs of any change in their vested interests during their term of
 office.
 4 The Agency shall update the register and publish the vested interests.
-5 Professional secrecy within the meaning of the Criminal Code159 shall remain
+5 Professional secrecy within the meaning of the Criminal Code155 shall remain
 reserved.
 6 A member of the Agency Council may be removed if they have not fully disclosed
 their vested interested at the time of the election or if they have not reported changes
 in their vested interests during their term of office, and if they fail to do so even after
 being requested to do so by the Federal Office of Home Affairs.
 
-156
-
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-157 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-158 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-159 SR 311.0
-
-44
-
-Medicinal Products and Medical Devices. FA
-
-Art. 72160
-
-812.21
+Art. 72156
 
 Composition and election of the Agency Council
 
 1 The Agency Council shall comprise a maximum of seven members.
 2 On the basis of a profile of requirements, the Federal Council shall elect the members of the Agency Council and appoint one of these members as chairperson. The
 cantons have the right to propose three members.
-3 The election shall be for a term of four years. Re-election is possible for two further terms of office.
+3 The election shall be for a term of four years. Re-election is possible for two
 
-Art. 72a161
+further terms of office.
+Art. 72a157
 
 Function and duties of the Agency Council
 
-1 The Agency Council is the strategic body of the Agency and safeguards its inter-
+1 The Agency Council is the strategic body of the Agency and safeguards its inte-
 
-ests. It has the following duties:
+rests. It has the following duties:
+
+154
+
 a.
 
 It draws up the Agency’s strategic objectives, submits them to the Federal
@@ -3289,8 +3327,22 @@ b.
 
 It submits an annual report to the Federal Council on the achievement of the
 strategic objectives. It submits to the Federal Council the report of the Swiss
-Federal Audit Office on an audit of the Agency as part of financial supervision.
 
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+155 SR 311.0
+156 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+157 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+44
+
+Medicinal Products and Medical Devices. FA
+
+812.21
+
+Federal Audit Office on an audit of the Agency as part of financial supervision.
 c.
 
 It proposes to the Federal Council the amount of compensation to be paid by
@@ -3329,19 +3381,6 @@ j.
 It supervises the Management Board and ensures that the internal control
 system and risk management are appropriate for the Agency.
 
-160
-
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-161 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-45
-
-812.21
-
-Therapeutic Products
-
 k.
 
 It enacts the provisions referred to in Article 82 paragraph 2.
@@ -3362,16 +3401,28 @@ o.
 It issues regulatory provisions which guarantee the independence of the experts appointed by the Agency.
 
 2 The members of the Agency Council shall fulfil their duties and obligations with
-all due care and shall safeguard the interests of the Agency in good faith. The Agency Council shall take organisational precautions to safeguard the interests of the
-Agency and to prevent conflicts of interest.
 
-Art. 73162
+all due care and shall safeguard the interests of the Agency in good faith. The
+Agency Council shall take organisational precautions to safeguard the interests of
+the Agency and to prevent conflicts of interest.
+Art. 73158
 
 Management Board
 
 1 The Management Board is the operative body of the Agency. It is headed by an
 
 executive director.
+158
+
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+45
+
+812.21
+
+Therapeutic Products
+
 2 The Management Board has the following duties:
 
 a.
@@ -3405,28 +3456,15 @@ g.
 
 to carry out the tasks not assigned to any other Agency body.
 
-Art. 74163
+Art. 74159
 
 Review body
 
 1 The Federal Council appoints the review body for a period of four years. It may be
 
 re-appointed for a further term of office.
+2 The provisions of the Swiss Code of Obligations160 concerning the review body of
 
-162
-
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-163 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-46
-
-Medicinal Products and Medical Devices. FA
-
-812.21
-
-2 The provisions of the Swiss Code of Obligations164 concerning the review body of
 companies limited by shares apply by analogy to the auditor.
 3 The review body shall conduct a statutory audit and submit comprehensive reports
 
@@ -3440,25 +3478,46 @@ Staff
 
 Art. 75
 
-Compensation of the Agency Council and employment conditions165
+Compensation of the Agency Council and employment conditions161
 
 1 The Agency shall employ its staff under public law. In justified cases, contracts
 
-may be concluded in accordance with the Code of Obligations166.
+may be concluded in accordance with the Code of Obligations162.
 2 The Agency Council issues the Agency’s staff regulations subject to approval by
+the Federal Council.163
 
-the Federal Council.167
+159
+160
+161
+162
+163
+
+46
+
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+SR 220
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+SR 220
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+Medicinal Products and Medical Devices. FA
+
+812.21
+
 3 With regard to the salaries of the members of the Management Board and other
 
 persons who are remunerated in a comparable way, and with regard to the other
 contractual conditions agreed with these persons, Article 6a paragraphs 1–5 of the
-Federal Personnel Act of 24 March 2000168 apply by analogy.169
+Federal Personnel Act of 24 March 2000164 apply by analogy.165
 4 The Federal Council shall determine the compensation of the members of the
-
 Agency Council. Article 6a paragraphs 1–5 of the Federal Personnel Act apply to
 the remuneration of the members of the Agency Council and to the other contractual
-conditions agreed with these persons.170
-Art. 75a171
+conditions agreed with these persons.166
+
+Art. 75a167
 
 Obligation to notify, right to report and protection
 
@@ -3468,6 +3527,23 @@ Council or the Swiss Federal Audit Office of any felony or misdemeanour which
 they have discovered or has been reported to them in the course of their official
 duties.
 2 The obligations to notify arising from other federal acts are reserved.
+3 The obligation to notify does not apply to persons entitled to refuse to testify or
+
+give evidence under Articles 113 paragraph 1, 168 and 169 of the Criminal Procedure Code168.
+
+4 Employees are entitled to report to their superiors, the Agency Council or the
+
+Swiss Federal Audit Office any other irregularities discovered or reported to them in
+the course of their official duties.
+5 Any person who has submitted a notification or a report in good faith or who has
+
+testified as a witness may not be disadvantaged in their professional status as a
+consequence.
+Art. 76169
+
+Pension fund
+
+The staff of the Agency are insured by the Federal Pension Fund.
 
 164
 165
@@ -3475,15 +3551,7 @@ duties.
 167
 168
 169
-170
-171
 
-SR 220
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-SR 220
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 SR 172.220.1
 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1)..
@@ -3491,6 +3559,9 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
 since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+SR 312.0
+Amended by Annex No 3 of the FA of 14 Dec. 2012, in force since 1 July 2013
+(AS 2013 1493; BBl 2011 6703).
 
 47
 
@@ -3498,32 +3569,18 @@ since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 
 Therapeutic Products
 
-3 The obligation to notify does not apply to persons entitled to refuse to testify or
-give evidence under Articles 113 paragraph 1, 168 and 169 of the Criminal Procedure Code172 (CrimPC).
-4 Employees are entitled to report to their superiors, the Agency Council or the
-Swiss Federal Audit Office any other irregularities discovered or reported to them in
-the course of their official duties.
-5 Any person who has submitted a notification or a report in good faith or who has
-
-testified as a witness may not be disadvantaged in their professional status as a
-consequence.
-Art. 76173
-
-Pension fund
-
-The staff of the Agency are insured by the Federal Pension Fund.
-
 Section 5
 
-Budget and Annual Report174
+Budget and Annual Report170
 
-Art. 77175
+Art. 77171
 
 Financial resources
 
 1 The Confederation and the cantons may allocate an interest-free endowment fund
 
 to the Agency.
+
 2 The Agency shall finance its expenditure, in particular from:
 
 a.
@@ -3543,99 +3600,91 @@ charges for services provided to other authorities and international organisatio
 determined within the framework of the approval of the strategic objectives.
 4 The fines and income from sanctions shall go to the Confederation.
 
-172
-173
-
-SR 312.0
-Amended by Annex No 3 of the FA of 14 Dec. 2012, in force since 1 July 2013
-(AS 2013 1493; BBl 2011 6703).
-174 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-175 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-48
-
-Medicinal Products and Medical Devices. FA
-
-Art. 78176
-
-812.21
+Art. 78172
 
 Accounting
 
 1 The financial statements of the Agency shall present its financial position and
 
 performance in accordance with the actual circumstances.
-2 The accounting follows the general principles of materiality, completeness, comprehensibility, consistency and gross presentation, and is based on generally accepted standards.
+
+2 The accounting follows the general principles of materiality, completeness, com-
+
+prehensibility, consistency and gross presentation, and is based on generally accepted standards.
+
 3 The accounting and valuation rules derived from the accounting principles must be
+
 disclosed in the annex.
 4 The Federal Council may issue accounting regulations for the Agency.
 
-Art. 78a177
+Art. 78a173
 
 Annual report
 
 1 The annual report contains the annual accounts, the confirmation of audit of the
 
 annual accounts and the financial report.
+
 2 The annual accounts consist of the balance sheet, the income statement and the
 
 annex.
+
 3 The annual accounts shall be audited by the auditor.
 
-Art. 79178
+170
+
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+171 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+172 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+173 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+48
+
+Medicinal Products and Medical Devices. FA
+
+Art. 79174
+
+812.21
 
 Reserves
 
-1 If reserves are formed, they shall serve to finance future investments by the Agen-
+1 If
 
-cy and cover any losses.
+reserves are formed, they shall serve to finance future investments by the
+Agency and cover any losses.
+
 2 Should the reserves exceed the amount of an annual budget, the charges and fees
 
 shall be reduced.
-Art. 79a179
+Art. 79a175
 
 Treasury
 
 1 At the request of the Agency, the Federal Finance Administration may manage its
 
 liquid assets as part of its central treasury.
+
 2 The Federal Finance Administration may grant the Agency loans at market interest
+
 rates to ensure that it is able to pay.
+
 3 The Federal Finance Administration and the Agency shall agree on the details of
 
 this cooperation.
-
-176
-
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-177 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-178 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-179 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-49
-
-812.21
-
-Therapeutic Products
-
-Art. 80180
+Art. 80176
 
 Liability
 
-1 The responsibilities
+1 The responsibilities of the Agency, its governing bodies, staff and agents are
 
-of the Agency, its governing bodies, staff and agents are
 governed, subject to paragraph 2, by the Government Liability Act of 14 March
-1958181.
-2
+1958177.
+2 The Agency and its agents shall be liable only if:
 
-The Agency and its agents shall be liable only if:
 a.
 
 they breach important official obligations;
@@ -3643,9 +3692,10 @@ they breach important official obligations;
 b.
 
 damage is not attributable to a breach of duty by an agent.
-Tax exemption
 
 Art. 81
+
+Tax exemption
 
 1 The Agency shall be exempt from all federal, cantonal and communal taxes.
 2 This shall be without prejudice to the federal law governing:
@@ -3658,14 +3708,29 @@ b.
 
 withholding tax and stamp duties.
 
-Section 6182 Independence and Oversight
+174
+
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+175 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+176 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+177 SR 170.32
+
+49
+
+812.21
+
+Therapeutic Products
+
+Section 6178 Independence and Oversight
 Art. 81a
 1 The Agency shall conduct its supervisory activities autonomously and independently.
 2 It is subject to the supervision of the Federal Council.
-3 The Federal Council shall carry out its supervisory and control functions in particular by:
+3 The Federal Council shall carry out its supervisory and control functions in parti-
 
-180
-
+cular by:
 a.
 
 electing and removing the members and the president of the Agency Council;
@@ -3694,19 +3759,7 @@ f.
 approving the strategic objectives and the annual review of the achievement
 of the strategic objectives;
 
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-181 SR 170.32
-182 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-50
-
-Medicinal Products and Medical Devices. FA
-
 g.
-
-812.21
 
 granting discharge to the Agency Council.
 
@@ -3714,6 +3767,7 @@ granting discharge to the Agency Council.
 
 check whether the strategic objectives have been achieved and, for this purpose,
 obtain information on its business activities at any time.
+
 5 The statutory powers of the Swiss Federal Audit Office remain reserved.
 
 Chapter 6
@@ -3726,15 +3780,28 @@ Federal government
 
 1 The Federal Council and the Agency shall enforce this Act insofar as the Act states
 
-that the Confederation is competent to do so. The Federal Council may delegate
-certain of the Agency’s duties to other authorities.
+that the Confederation is competent to do so. The FOPH is responsible for implementing Chapter 4 Section 2a. The Federal Council may delegate certain of the
+Agency’s or the FOPH’s duties to other authorities.179
 2 The Federal Council shall enact the implementing provisions unless this Act states
-
 that the Agency is competent to do so, or when it has not allocated the enactment of
 provisions of a technical nature or of minor importance to the Agency.
-Cantons
+
+178
+
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+179 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2020
+(AS 2017 2745, 2019 1393; BBl 2013 1).
+
+50
+
+Medicinal Products and Medical Devices. FA
 
 Art. 83
+
+812.21
+
+Cantons
 
 1 The cantons shall carry out the enforcement tasks:
 
@@ -3747,6 +3814,7 @@ b.
 that are not expressly assigned to the Confederation.
 
 2 The cantons shall notify the Agency of their legislation concerning therapeutic
+
 products.
 
 Chapter 7
@@ -3755,20 +3823,37 @@ Administrative Procedure and Rights of Appeal
 
 Art. 84
 
-…183
+…180
 
 1 Unless
 
 this Act provides otherwise, the administrative procedure and rights of
-appeal are regulated by the Federal Act of 20 December 1968184 on Administrative
-Procedure and by the Federal Administrative Court Act of 17 June 2005185, and the
-Federal Supreme Court Act of 17 June 2005186.187
+appeal are regulated by the Federal Act of 20 December 1968181 on Administrative
+Procedure and by the Federal Administrative Court Act of 17 June 2005182, and the
+Federal Supreme Court Act of 17 June 2005183.184
+1bis In administrative proceedings involving the Agency, the consent of assessors and
+scientific advisors is required before their names may be disclosed to the parties.185
+2 The Agency is entitled to exercise the rights of appeal under cantonal and federal
 
+law against rulings of the cantonal authorities and the Federal Administrative Court
+in application of this Act and its implementing provisions.186
+3 It is also entitled to appeal against decisions made by the highest cantonal authori-
+
+ties in application of the Human Research Act of 30 September 2011187 (Art. 89
+para. 2 let. a of the Federal Supreme Court Act of 17 June 2005).188
+Art. 85189
+
+180
+181
+182
 183
 184
 185
 186
+
 187
+188
+189
 
 Repealed by Annex No 89 of the Federal Administrative Court Act of 17 June 2005, with
 effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -3777,6 +3862,17 @@ SR 173.32
 SR 173.110
 Amended by Annex No 89 of the Federal Administrative Court Act of 17 June 2005, in
 force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No 1 12 of the Federal Assembly O of 20 Dec. 2006 on the Amendment of
+Legislation in accordance with the provisions of the Federal Supreme Court Act and the
+Federal Administrative Court Act, in force since 1 Jan. 2007 (AS 2006 5599; BBl 2006
+7759).
+SR 810.30
+Inserted by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since
+1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+Repealed by Annex No 89 of the Federal Administrative Court Act of 17 June 2005, with
+effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 51
 
@@ -3784,39 +3880,17 @@ force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Therapeutic Products
 
-1bis In administrative proceedings involving the Agency, the consent of assessors and
-scientific advisors is required before their names may be disclosed to the parties.188
-2
-The Agency is entitled to exercise the rights of appeal under cantonal and federal
-law against rulings of the cantonal authorities and the Federal Administrative Court
-in application of this Act and its implementing provisions.189
-
-3 It is also entitled to appeal against decisions made by the highest cantonal authori-
-
-ties in application of the Human Research Act of 30 September 2011190 (Art. 89
-para. 2 let. a of the Federal Supreme Court Act of 17 June 2005).191
-Art. 85192
-
 Chapter 8
 
 Criminal Provisions
 
-Art. 86193
+Art. 86190
 
 Felonies and misdemeanours
 
-1 Any person who wilfully:
+1 A custodial sentence not exceeding three years or a monetary penalty shall be
 
-188
-189
-
-190
-191
-192
-193
-
-52
-
+imposed on any person who wilfully:
 a.
 
 manufactures, places on the market, uses, prescribes, imports or exports, or
@@ -3843,24 +3917,6 @@ e.
 
 violates the due diligence requirement pursuant to Article 48 or the obligation to maintain medical devices;
 
-Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No 1 12 of the Federal Assembly O of 20 Dec. 2006 on the Amendment of
-Legislation in accordance with the provisions of the Federal Supreme Court Act and the
-Federal Administrative Court Act, in force since 1 Jan. 2007 (AS 2006 5599; BBl 2006
-7759).
-SR 810.30
-Inserted by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since
-1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-Repealed by Annex No 89 of the Federal Administrative Court Act of 17 June 2005, with
-effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-Medicinal Products and Medical Devices. FA
-
-812.21
-
 f.
 
 performs a clinical trial on a human being which does not satisfy the requirements of this Act, or allows the same to be performed;
@@ -3871,13 +3927,14 @@ unlawfully copies, falsifies or incorrectly names medicinal products or medical 
 foreign country, unlawfully copied, falsified or incorrectly named medicinal
 products or medical devices;
 
-h.194 …
-shall be liable to a custodial sentence not exceeding three years or to a monetary
-penalty.
+h.
+
+violates a ban under Article 55.
+
 2 A custodial sentence not exceeding ten years, which may be combined with a
+
 monetary penalty, shall be imposed on any person who, in the cases referred to in
 paragraph 1a-g:
-
 a.
 
 knows or must assume that the violation specifically endangers human
@@ -3889,18 +3946,33 @@ achieves a high turnover or makes substantial profits through commercial
 activity.
 
 3 Any person acting as a member of a gang involved in the illicit trade in therapeutic
+
 products in the cases referred to in paragraph 1 letters a, c, d, f and g shall be liable
 to a custodial sentence not exceeding ten years, which may be combined with a fine.
+
+190
+
+52
+
+Amended by No I of the FA of 18 March 2016 with the exception of paragraph 1 letter h
+in force since 1 Jan. 2020
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+Medicinal Products and Medical Devices. FA
+
+812.21
+
 4 If the person concerned acts through negligence, he or she shall be liable to a
 
 monetary penalty not exceeding 180 daily penalty units. In minor cases, a fine may
 be imposed.
 Art. 87
 
-Other offences195
+Other offences191
 
-1 Any person who wilfully:196
+1 A fine not exceeding 50,000 Swiss francs shall be imposed on any person who
 
+wilfully:192
 a.
 
 manufactures, places on the market, imports or exports, or trades in a foreign
@@ -3910,7 +3982,7 @@ b.
 
 contravenes the regulations on the advertising of medicinal products;
 
-c.197 violates the obligation under this Act to notify or disclose;
+c.193 violates the obligation under this Act to notify or disclose;
 d.
 
 violates the obligations to label, keep records, to archive or to cooperate;
@@ -3918,71 +3990,39 @@ violates the obligations to label, keep records, to archive or to cooperate;
 e.
 
 violates the obligation of secrecy, unless there is a violation of Article 162,
-320 or 321 of the Criminal Code198;
+320 or 321 of the Criminal Code194;
 
-194
-195
-
-Not yet in force.
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-196 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-197 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-198 SR 311.0
-
-53
-
-812.21
-
-Therapeutic Products
-
-f.199 commits an offence referred to in Article 86 paragraph 1 letters a-g where
+f.195 commits an offence referred to in Article 86 paragraph 1 letters a-g where
 the therapeutic product is intended exclusively for personal use or involves
-an over-the-counter medicinal product or a Class I medical device in accordance with Annex IX to Directive 93/42/EEC200 concerning medical devices;
-g.201fails to comply with a ruling against him or her which refers to the penalties
+an over-the-counter medicinal product or a Class I medical device in accordance with Annex IX to Directive 93/42/EEC196 concerning medical devices;
+g.197fails to comply with a ruling against him or her which refers to the penalties
 provided for in this article;
-h.202 infringes the obligation of transparency laid down in Article 56.
-shall be liable to a fine not exceeding 50,000 Swiss francs
+h.198 infringes the obligation of transparency laid down in Article 56.
 2 If the person concerned acts in a professional capacity in the cases provided for by
+
 paragraphs 1 letters a, b, e or f, he or she shall be liable to a monetary penalty not
-exceeding 180 daily penalty units.203
+exceeding 180 daily penalty units.199
 3 If the person concerned acts through negligence, the penalty shall be a fine not
 
-exceeding 20,000 Swiss francs.204
-4 Attempts and aiding and abetting are also offences.
-5 The right to prosecute contraventions and execute the penalties for contraventions
-are subject to a time limit of five years.
-6 In particularly minor cases, prosecution and sentencing may be waived.
+exceeding 20,000 Swiss francs.200
 
-Art. 88
-
-Application of other criminal provisions
-
-The criminal provisions of the Federal Act of 6 October 1995205 on Technical Barriers to Trade apply to forgeries, to false certificates, to obtaining a false certificate by
-fraudulent means, to the use of false or inaccurate attestations, to the unauthorised
-issuing of declarations of conformity, to the unauthorised attachment and use of
-marks of conformity, and to securing unlawful financial advantages under Articles
-23 to 29 of the aforementioned Act.
-Art. 89206
-
-Offences committed within a company
-
-1 If a fine not exceeding 20,000 Swiss francs may be imposed and if the investiga-
-
-tion of persons suspected of an offence under Article 6 of the Federal Act of 22
+191
+192
+193
+194
+195
+196
+197
+198
 199
-200
-201
-202
-203
-204
-205
-206
 
-54
-
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+SR 311.0
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169 of
@@ -3993,104 +4033,83 @@ Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-SR 946.51
-Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 
-Medicinal Products and Medical Devices. FA
+53
 
 812.21
 
-March 1974207 on Administrative Criminal Law (ACLA) would result in investigative measures which would be disproportionate to the penalty imposed, the company
-(Art. 7 ACLA) may be ordered to pay the fine instead of prosecuting such persons.
-2 Articles 6 and 7 of the ACLA apply to criminal proceedings carried out by canton-
+Therapeutic Products
 
-al authorities.
-Art. 90208
+4 Attempts and aiding and abetting are also offences.
+5 The right to prosecute contraventions and execute the penalties for contraventions
+
+are subject to a time limit of five years.
+
+6 In particularly minor cases, prosecution and sentencing may be waived.
+
+Art. 88
+
+Application of other criminal provisions
+
+The criminal provisions of the Federal Act of 6 October 1995201 on Technical Barriers to Trade apply to forgeries, to false certificates, to obtaining a false certificate
+by fraudulent means, to the use of false or inaccurate attestations, to the unauthorised issuing of declarations of conformity, to the unauthorised attachment and use of
+marks of conformity, and to securing unlawful financial advantages under Articles
+23 to 29 of the aforementioned Act.
+Art. 89202
+
+Offences committed within a company
+
+1 If a fine not exceeding 20,000 Swiss francs may be imposed and if the investigati-
+
+on of persons suspected of an offence under Article 6 of the Federal Act of 22
+March 1974203 on Administrative Criminal Law (ACLA) would result in investigative measures which would be disproportionate to the penalty imposed, the company
+(Art. 7 ACLA) may be ordered to pay the fine instead of prosecuting such persons.
+2 Articles 6 and 7 of the ACLA apply to criminal proceedings carried out by cantonal authorities.
+
+Art. 90204
 
 Prosecution
 
 1 Prosecutions conducted at federal level shall be conducted by the Agency and by
 
-the FOPH in accordance with the ACLA209. If the import, transit and export of
+the FOPH in accordance with the ACLA205. If the import, transit and export of
 therapeutic products also involves a violation of the Customs Act of 18 March
-2005210 or the Value Added Tax Act of 12 June 2009211, the FCA shall prosecute
-and judge the offences.
+2005206 or the Value Added Tax Act of 12 June 2009207, the Federal Customs Administration shall prosecute and judge the offences.
 2 If two or more federal authorities are competent to prosecute under this or another
 
 federal act, they may agree to bring the prosecution under one authority, provided
 the facts of the case are the same or are closely related.
+
 3 Criminal proceedings in the sphere of enforcement of the cantons fall within their
 
-jurisdiction. The Agency may exercise the rights of a private claimant in the proceedings. The cantonal prosecutor shall inform the Agency of the initiation of preliminary proceedings.
-4 If both federal and cantonal jurisdiction applies in a criminal matter that falls
-
-within the scope of application of this Act, the competent authorities may agree to
-combine the proceedings under either federal or cantonal jurisdiction.
-Art. 90a212
-
-Covert surveillance measures
-
-1 The Agency or the FCA may order covert surveillance measures pursuant to Arti-
-
-cles 282 and 283 or 298a–298d CrimPC213.
-2 Where a measure under paragraph 1 lasts for more than 30 days, approval is re-
-
-quired from the director of the ordering authority.
-3 At the latest following conclusion of the investigation, the ordering authority shall
-
-notify the person concerned of the reason, form and duration of the covert surveillance.
-4 Where covert surveillance measures pursuant to Articles 269–281 or 284–298
-CrimPC are considered necessary, the Agency or the FCA shall notify the Office of
-the Attorney General of Switzerland (OAG) immediately.
-
+jurisdiction. The Agency may exercise the rights of a private claimant in the procee200
+201
+202
+203
+204
+205
+206
 207
-208
-209
-210
-211
-212
-213
 
+54
+
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+SR 946.51
+Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 SR 313.0
 Amended by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
 since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 SR 313.0
 SR 631.0
 SR 641.20
-Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
-since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-SR 312.0
 
-55
+Medicinal Products and Medical Devices. FA
 
 812.21
 
-Therapeutic Products
-
-5 In cases under paragraph 4, the Agency or the FCA with the agreement of the
-OAG shall apply to the compulsory measures court. If the court approves the
-measures, the OAG shall take over the proceedings in accordance with the CrimPC.
-
-Art. 90b214
-
-Offences committed abroad and complex proceedings
-
-Where proceedings conducted by the Agency or the FCA relate primarily to offences committed abroad or if the proceedings prove to be so complex or timeconsuming that they cannot be concluded at all or within a reasonable time using the
-resources available to the Agency or the FCA, the Agency or the FCA may request
-the OAG to take over the proceedings. The OAG shall conduct the proceedings in
-accordance with the CrimPC215.
-Art. 90c216
-
-Involvement of third parties
-
-The Agency and the FOPH may instruct independent specialists to secure, save,
-analyse and retain data seized in the course of administrative criminal proceedings.
-When acting on behalf of the Agency or the FOPH, such specialists shall be subject
-to the obligations that apply to employees of the Agency or the Federal Administration. The compensation paid to the specialists is deemed to be cash outlays in terms
-of Article 94 paragraph 1 ACLA217.
+dings. The cantonal prosecutor shall inform the Agency of the initiation of preliminary proceedings.
 
 Chapter 9
 Section 1
@@ -4107,9 +4126,10 @@ Products by the Agency
 
 this Act were responsible for registering therapeutic products or for supervising the
 market to hand over their files to the Agency.
-2 Furthermore, the Federal Council shall conclude an agreement with the Intercan-
 
-tonal Union for the Control of Medicinal Products on the take-over of the Intercantonal Office for the Control of Medicinal Products by the Agency.
+2 Furthermore, the Federal Council shall conclude an agreement with the Intercanto-
+
+nal Union for the Control of Medicinal Products on the take-over of the Intercantonal Office for the Control of Medicinal Products by the Agency.
 Art. 92
 
 Transitional rules for staff
@@ -4117,49 +4137,45 @@ Transitional rules for staff
 1 The Federal Council shall appoint the first executive director of the Agency on the
 
 proposal of the Federal Department of Home Affairs.
-
-214
-
-Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
-since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-215 SR 312.0
-216 Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
-since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-217 SR 313.0
-
-56
-
-Medicinal Products and Medical Devices. FA
-
-812.21
-
 2 The Federal Department of Home Affairs shall carry out the first appointment of
 
 the other members of the management. Their appointment shall be ratified by the
 Agency Council in accordance with Article 72 paragraph 1 letter h within 18 months
 of the Agency commencing its activity.
-3
-The contract service conditions of the staff transferred to the Agency from the
-FOPH218 and the Intercantonal Office for the Control of Medicinal Products shall be
+3 The contract service conditions of the staff transferred to the Agency from the
+
+FOPH208 and the Intercantonal Office for the Control of Medicinal Products shall be
 subject to the conditions of employment of the Agency from the time it commences
 its activity.
+Art. 93
 
 Deficit of the Federal Pension Fund
 
-Art. 93
-
 At the time the Agency is set up, the Confederation shall take over the deficit of the
 Federal Pension Fund for the policyholders who are transferred from the FOPH.
-Pending procedures
-
 Art. 94
+
+Pending procedures
 
 1 Procedures which on the commencement of this Act are pending before the FOPH,
 
-the FSVO219, the Intercantonal Office for the Control of Medicinal Products, the
+the FSVO209, the Intercantonal Office for the Control of Medicinal Products, the
 organs of the Intercantonal Union for the Control of Medicinal Products as well as
 before the cantonal authorities of first instance shall be completed in accordance
 with the provisions of this Act and by the competent authorities designated by it.
+208
+
+Name in accordance with No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1). The change has been made throughout the text.
+209 Name in accordance with No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1). The change has been made throughout the text.
+
+55
+
+812.21
+
+Therapeutic Products
+
 2 Procedural
 
 acts carried out by authorities deemed competent before the commencement of this Act shall remain valid unless they contradict the material provisions of this Act.
@@ -4174,7 +4190,7 @@ five years after the commencement of this Act.
 2 Cantonal authorisations for medicinal products are valid until 31 December 2017;
 
 medicinal products may be authorised by the Agency within two years of the expiry
-of the transitional period.220 The foregoing is without prejudice to:
+of the transitional period.210 The foregoing is without prejudice to:
 a.
 
 the revocation of an authorisation by the canton;
@@ -4183,57 +4199,56 @@ b.
 
 the replacement, on request, of a cantonal authorisation by a marketing authorisation issued by the Agency.
 
-3 Requests for a marketing authorisation for medicinal products for which no author-
-
-isation was previously required either under cantonal or federal legislation, but
+3 Requests for a marketing authorisation for medicinal products for which no authorisation was previously required either under cantonal or federal legislation, but
 which must be authorised under this Act must be submitted within one year of the
-
-218
-
-Name in accordance with No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1). The change has been made throughout the text.
-219 Name in accordance with No I of the FA of 18 March 2016, in force since 1 Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1). The change has been made throughout the text.
-220 Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2014
-(AS 2013 4137; BBl 2013 3281 3289).
-
-57
-
-812.21
-
-Therapeutic Products
-
 commencement of this Act. Medicinal products may continue to be placed on the
 market until the Agency has reached a decision.
-4
+4 In vitro diagnostics may be placed on the market in accordance with the former Act
 
-In vitro diagnostics may be placed on the market in accordance with the former Act
 until 7 December 2003. Licences and registrations of in vitro diagnostics established
 in accordance with the former Act shall be valid until the expiration of their validity
 period or for a maximum of three years from the commencement of this Act.
 5 Authorisations issued by the Confederation and by the cantons in accordance with
+
 the former Act are valid until the expiry of their validity period or for a maximum of
 five years from the commencement date of this Act.
 6 Persons who do not satisfy the provisions relating to the dispensing of medicinal
 
 products (Articles 24 and 25) must cease to dispense them within seven years from
 the commencement of this Act. The Federal Council may, however, issue exemptions for persons who can prove that they have sufficient education and training.
+
 7 The administrative measures taken by the Agency and referred to in Article 66 are
 
 reserved.
-Art. 95a221
+Art. 95a211
 
 Transitional provisions to the amendment of 13 June 2008
 
 For medicinal products which are authorised when the amendment of 13 June 2008
 comes into force, the periods mentioned under Article 16a paragraph 1 start from the
 date on which this amendment comes into force.
-Art. 95b222
+
+210
+
+Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2014
+(AS 2013 4137; BBl 2013 3281 3289).
+211 Inserted by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010
+(AS 2008 4873, 2010 4027; BBl 2007 2393).
+
+56
+
+Medicinal Products and Medical Devices. FA
+
+Art. 95b212
+
+812.21
 
 Transitional provisions to the amendment of 18 March 2016
 
 As long as there is no full list in accordance with Article 67 paragraphs 3 and 4, the
-Agency shall publish the information on medicinal products in the form of an electronic directory at the expense of the marketing authorisation holders. It may delegate the establishment and operation of the directory to third parties.
+Agency shall publish the information on medicinal products in the form of an
+electronic directory at the expense of the marketing authorisation holders. It may
+delegate the establishment and operation of the directory to third parties.
 
 Section 2
 
@@ -4243,42 +4258,34 @@ Art. 96
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
 
-Commencement date:223 1 January 2002
+Commencement date:213 1 January 2002
 Art. 71 and 72: 1 October 2001
 
-221
+212
 
-Inserted by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010
-(AS 2008 4873, 2010 4027; BBl 2007 2393).
-222 Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
+Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-223 FCD of 28 Sept. 2001.
+213 FCD of 28 Sept. 2001.
 
-58
-
-Medicinal Products and Medical Devices. FA
+57
 
 812.21
+
+Therapeutic Products
 
 Annex
 
 Repeal and Amendment of Current Legislation
 I
-The Pharmacopoeia Law of 6 October 1989224 is repealed.
+The Pharmacopoeia Law of 6 October 1989214 is repealed.
 II
 The following enactments are amended as follows:
-…225
+…215
 
-224
-225
+214
+215
+
+58
 
 [AS 1990 570]
 The amendments may be consulted under AS 2001 2790.
-
-59
-
-812.21
-
-60
-
-Therapeutic Products

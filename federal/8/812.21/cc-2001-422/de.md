@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)"
 short: "HMG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20190101-de-pdf-a-1.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 812.21
 
 (Heilmittelgesetz, HMG)
-vom 15. Dezember 2000 (Stand am 1. Januar 2019)
+vom 15. Dezember 2000 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 118 Absatz 2 der Bundesverfassung1,
@@ -234,7 +234,7 @@ sie in Tierarzneimitteln eingesetzt werden, und umgekehrt;
 i.17 öffentliche Apotheke: kantonal bewilligter Apothekenbetrieb, durch eine
 Apothekerin oder einen Apotheker geführt, der regelmässige Öffnungszeiten
 garantiert und einen direkten Zugang für die Öffentlichkeit anbietet;
-j.18 Spitalapotheke: Einrichtung in einem Spitalbetrieb, die von einer Apothekerin oder einem Apotheker geführt wird und pharmazeutische Dienstleistungen an die Kundschaft des Spitals anbietet;
+
 14
 15
 16
@@ -255,6 +255,7 @@ Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 
 Heilmittelgesetz
 
+j.18 Spitalapotheke: Einrichtung in einem Spitalbetrieb, die von einer Apothekerin oder einem Apotheker geführt wird und pharmazeutische Dienstleistungen an die Kundschaft des Spitals anbietet;
 k.19 Selbstdispensation: kantonal bewilligte Abgabe von Arzneimitteln innerhalb
 einer Arztpraxis beziehungsweise einer ambulanten Institution des Gesundheitswesens, deren Apotheke unter fachlicher Verantwortung einer Ärztin
 oder eines Arztes mit Berufsausübungsbewilligung steht.
@@ -292,25 +293,12 @@ Tierhalter, die für den eigenen Tierbestand Futtermitteln Arzneimittel beimisch
 
 die ein erhöhtes Risiko für Patientinnen und Patienten aufweisen, in Übereinstimmung mit den entsprechenden, international anerkannten Anforderungen eine
 Bewilligungspflicht vorsehen.22
-Art. 6
-
-Voraussetzungen
-
-1 Die Bewilligung wird erteilt, wenn:
 
 18
 19
 20
 21
 22
-
-a.
-
-die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
-
-b.
-
-ein geeignetes Qualitätssicherungssystem vorhanden ist.
 
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
@@ -328,6 +316,20 @@ Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 812.21
 
 Heilmittel
+
+Art. 6
+
+Voraussetzungen
+
+1 Die Bewilligung wird erteilt, wenn:
+
+a.
+
+die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
+
+b.
+
+ein geeignetes Qualitätssicherungssystem vorhanden ist.
 
 2 Die zuständige Behörde prüft in einer Inspektion, ob die Voraussetzungen erfüllt
 
@@ -371,12 +373,6 @@ Zulassung
 1 Verwendungsfertige Arzneimittel und Tierarzneimittel, die zur Herstellung von
 
 Fütterungsarzneimitteln bestimmt sind (Arzneimittelvormischungen), dürfen nur in
-Verkehr gebracht werden, wenn sie vom Institut zugelassen sind. Vorbehalten sind
-internationale Abkommen über die Anerkennung von Zulassungen.
-2 Keine Zulassung brauchen:
-
-a.26 Arzneimittel, die in einer öffentlichen Apotheke oder in einer Spitalapotheke
-in Ausführung einer ärztlichen Verschreibung für eine bestimmte Person o-
 
 23
 24
@@ -395,7 +391,12 @@ Heilmittelgesetz
 
 812.21
 
-der einen bestimmten Personenkreis oder für ein bestimmtes Tier oder
+Verkehr gebracht werden, wenn sie vom Institut zugelassen sind. Vorbehalten sind
+internationale Abkommen über die Anerkennung von Zulassungen.
+2 Keine Zulassung brauchen:
+
+a.26 Arzneimittel, die in einer öffentlichen Apotheke oder in einer Spitalapotheke
+in Ausführung einer ärztlichen Verschreibung für eine bestimmte Person oder einen bestimmten Personenkreis oder für ein bestimmtes Tier oder
 einen bestimmten Tierbestand hergestellt werden (Formula magistralis);
 gestützt auf eine solche Verschreibung kann das Arzneimittel in der öffentlichen Apotheke oder der Spitalapotheke ad hoc oder defekturmässig hergestellt, aber nur auf ärztliche Verschreibung hin abgegeben werden;
 b.27 Arzneimittel, die in einer öffentlichen Apotheke, einer Spitalapotheke, einer
@@ -412,6 +413,13 @@ cbis.29 Arzneimittel, für die nachweislich kein alternativ anwendbares und
 gleichwertiges Arzneimittel zugelassen oder verfügbar ist, die in einer Spitalapotheke gemäss einer spitalinternen Arzneimittelliste defekturmässig
 hergestellt werden und für die Abgabe an die eigene Kundschaft bestimmt
 sind;
+
+26
+27
+28
+29
+30
+
 d.
 
 Arzneimittel für klinische Versuche;
@@ -420,18 +428,11 @@ e.
 
 Arzneimittel, die nicht standardisierbar sind;
 
-f.30 Arzneimittel, die am 1. Januar 2002 in einem Kanton zugelassen waren und
-sich im Zeitpunkt des Inkrafttretens der Änderung vom 18. März 2016 noch
-in Verkehr befinden; sie sind entsprechend zu kennzeichnen und dürfen ausschliesslich im betreffenden Kanton in Verkehr gebracht und nur durch Personen abgegeben werden, die nach diesem Gesetz zur Abgabe von Arzneimitteln berechtigt sind.
-2bis Mit der Herstellung von Arzneimitteln nach Absatz 2 Buchstaben a–cbis darf ein
+f.30
 
-Betrieb mit Herstellungsbewilligung beauftragt werden (Lohnherstellung).31
-26
-27
-28
-29
-30
-31
+Arzneimittel, die am 1. Januar 2002 in einem Kanton zugelassen waren und
+sich im Zeitpunkt des Inkrafttretens der Änderung vom 18. März 2016 noch
+in Verkehr befinden; sie sind entsprechend zu kennzeichnen und dürfen ausschliesslich im betreffenden Kanton in Verkehr gebracht und nur durch Per-
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
 (AS 2008 4873, 2010 4027; BBl 2007 2393).
@@ -443,9 +444,6 @@ Eingefügt durch Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
 (AS 2008 4873, 2010 4027; BBl 2007 2393).
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
 (AS 2017 2745; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (AS 2008 4873, 2010 4027;
-BBl 2007 2393). Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit
-1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
 7
 
@@ -453,6 +451,10 @@ BBl 2007 2393). Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit
 
 Heilmittel
 
+sonen abgegeben werden, die nach diesem Gesetz zur Abgabe von Arzneimitteln berechtigt sind.
+2bis Mit der Herstellung von Arzneimitteln nach Absatz 2 Buchstaben a–cbis darf ein
+
+Betrieb mit Herstellungsbewilligung beauftragt werden (Lohnherstellung).31
 2ter Betriebe mit einer Herstellungsbewilligung des Instituts können ein Komple-
 
 mentärarzneimittel, für das nachweislich kein alternativ anwendbares und gleichwertiges Arzneimittel verfügbar oder zugelassen ist, auch ohne Lohnherstellungsauftrag nach Absatz 2bis herstellen und an Betriebe, die nach Absatz 2
@@ -489,24 +491,20 @@ in der Schweiz kein zugelassenes, alternativ anwendbares und gleichwertiges Arzn
 2 Das Institut legt die Nachweise fest, die für die Beurteilung eines Gesuchs nach
 
 Absatz 1 einzureichen sind.
-Art. 9b36
 
-Befristete Bewilligung zur Anwendung und zum begrenzten
-Inverkehrbringen
+31
 
-1 Das Institut kann die Anwendung von Arzneimitteln nach Artikel 9 Absatz 2
-
-Buchstabe d an bestimmten Personen oder an einem bestimmten Personenkreis
-ausserhalb klinischer Versuche befristet bewilligen.
 32
 
 33
 34
 35
-36
 
 8
 
+Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (AS 2008 4873, 2010 4027;
+BBl 2007 2393). Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit
+1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (AS 2008 4873, 2010 4027;
 BBl 2007 2393). Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit
 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
@@ -516,13 +514,20 @@ Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Jan. 201
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 
 812.21
 
 Heilmittelgesetz
 
+Art. 9b36
+
+Befristete Bewilligung zur Anwendung und zum begrenzten
+Inverkehrbringen
+
+1 Das Institut kann die Anwendung von Arzneimitteln nach Artikel 9 Absatz 2
+
+Buchstabe d an bestimmten Personen oder an einem bestimmten Personenkreis
+ausserhalb klinischer Versuche befristet bewilligen.
 2 Ebenfalls kann es das zeitlich oder mengenmässig begrenzte Inverkehrbringen
 
 eines Arzneimittels zur Überbrückung einer temporären Nichtverfügbarkeit eines
@@ -567,24 +572,14 @@ Zulassungsgesuch
 1 Das Zulassungsgesuch muss alle für die Beurteilung wesentlichen Angaben und
 
 Unterlagen enthalten, insbesondere:
-
+36
 37
 38
 39
 40
 
-a.
-
-die Bezeichnung des Arzneimittels;
-
-b.
-
-den Hersteller und die Vertriebsfirma;
-
-c.
-
-die Herstellungsmethode, die Zusammensetzung, die Qualität und die Haltbarkeit.
-
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
@@ -599,6 +594,18 @@ Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 812.21
 
 Heilmittel
+
+a.
+
+die Bezeichnung des Arzneimittels;
+
+b.
+
+den Hersteller und die Vertriebsfirma;
+
+c.
+
+die Herstellungsmethode, die Zusammensetzung, die Qualität und die Haltbarkeit.
 
 2 Mit dem Gesuch um Zulassung folgender Arzneimittel sind zusätzlich folgende
 
@@ -643,20 +650,11 @@ Unterlagenschutz im Allgemeinen
 
 Die Unterlagen zu einem Arzneimittel, das mindestens einen neuen Wirkstoff enthält und im Verfahren nach Artikel 11 zugelassen wird, sind während zehn Jahren
 geschützt.
-Art. 11b42
 
-Unterlagenschutz in Spezialfällen
-
-1 Werden zu einem Arzneimittel mit einem oder mehreren bekannten Wirkstoffen,
-
-Unterlagen zu neuen Indikationen, Verabreichungswegen, Darreichungsformen oder
 41
-42
 
 10
 
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
@@ -664,6 +662,13 @@ Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 
 Heilmittelgesetz
 
+Art. 11b42
+
+Unterlagenschutz in Spezialfällen
+
+1 Werden zu einem Arzneimittel mit einem oder mehreren bekannten Wirkstoffen,
+
+Unterlagen zu neuen Indikationen, Verabreichungswegen, Darreichungsformen oder
 Dosierungen oder zu dessen Anwendung auf eine neue Zieltierart eingereicht, so
 sind diese während drei Jahren geschützt.
 2 Für eine neue Indikation wird diese Schutzdauer durch das Institut auf Antrag hin
@@ -706,6 +711,21 @@ Art. 13
 Im Ausland zugelassene Arzneimittel und Verfahren
 
 Ist ein Arzneimittel oder ein Verfahren bereits in einem andern Land mit vergleichbarer Arzneimittelkontrolle zugelassen, so werden die Ergebnisse der dafür durchgeführten Prüfungen berücksichtigt.
+
+42
+43
+
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+11
+
+812.21
+
+Heilmittel
+
 Art. 14
 
 Vereinfachte Zulassungsverfahren
@@ -715,17 +735,7 @@ Vereinfachte Zulassungsverfahren
 sungsverfahren vor, wenn dies mit den Anforderungen an Qualität, Sicherheit und
 Wirksamkeit vereinbar ist und weder Interessen der Schweiz noch internationale
 Verpflichtungen entgegenstehen. Dies gilt insbesondere für:
-43
-
-Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-11
-
-812.21
 a.
-
-Heilmittel
 
 Arzneimittel mit bekannten Wirkstoffen;
 
@@ -736,7 +746,7 @@ vergleichbar ist;
 ater.45 nicht verschreibungspflichtige Arzneimittel mit Indikationsangabe, die
 zum Zeitpunkt der Gesuchseinreichung nachweislich seit mindestens 30 Jahren medizinisch verwendet werden, davon mindestens 15 Jahre in Ländern
 der EU und der EFTA;
-aquater.46 Arzneimittel, die zum Zeitpunkt der Gesuchseinreichung nachweislich
+aquater.46Arzneimittel, die zum Zeitpunkt der Gesuchseinreichung nachweislich
 mindestens 15 Jahre in einem Kanton als Arzneimittel zugelassen sind;
 b.47 Komplementärarzneimittel;
 c.48 …
@@ -757,9 +767,7 @@ Lebensmittelproduktion gehalten werden.
 
 2 Das Institut sieht für ein Gesuch eines weiteren Inverkehrbringers für ein in der
 
-Schweiz bereits zugelassenes, aus einem Land mit einem gleichwertigen Zulassungssystem eingeführtes Arzneimittel ein vereinfachtes Zulassungsverfahren vor,
-wenn:
-a.
+Schweiz bereits zugelassenes, aus einem Land mit einem gleichwertigen Zulas-
 
 44
 45
@@ -770,9 +778,6 @@ a.
 50
 
 12
-
-das Arzneimittel den gleichen Anforderungen genügt wie das in der Schweiz
-bereits zugelassene Arzneimittel, insbesondere denjenigen an die Kennzeichnung und Arzneimittelinformation nach Artikel 11;
 
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
@@ -792,6 +797,13 @@ Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
 812.21
 
 Heilmittelgesetz
+
+sungssystem eingeführtes Arzneimittel ein vereinfachtes Zulassungsverfahren vor,
+wenn:
+a.
+
+das Arzneimittel den gleichen Anforderungen genügt wie das in der Schweiz
+bereits zugelassene Arzneimittel, insbesondere denjenigen an die Kennzeichnung und Arzneimittelinformation nach Artikel 11;
 
 b.
 
@@ -839,13 +851,6 @@ nach Artikel 11 Absatz 2 Buchstabe a Ziffer 2 ersetzt werden können durch
 äquivalente Angaben gemäss den speziellen Therapierichtungen, insbesondere durch einen bibliografischen Nachweis von Wirksamkeit und Sicherheit
 oder durch Anwendungsbelege;
 
-e.
-
-Arzneimittel nach Artikel 14 Absatz 1 Buchstabe cbis: die Angaben und Unterlagen nach Artikel 11 Absätze 1 und 2 Buchstabe a, wobei die Angaben
-nach Artikel 11 Absatz 2 Buchstabe a Ziffer 2 ersetzt werden können durch
-einen bibliografischen Nachweis von Wirksamkeit und Sicherheit oder
-durch Anwendungsbelege.
-
 Aufgehoben durch Ziff. II des BG vom 19. Dez. 2008, mit Wirkung seit 1. Juli 2009
 (AS 2009 2615; BBl 2008 303).
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
@@ -856,6 +861,13 @@ Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 812.21
 
 Heilmittel
+
+Arzneimittel nach Artikel 14 Absatz 1 Buchstabe cbis: die Angaben und Unterlagen nach Artikel 11 Absätze 1 und 2 Buchstabe a, wobei die Angaben
+nach Artikel 11 Absatz 2 Buchstabe a Ziffer 2 ersetzt werden können durch
+einen bibliografischen Nachweis von Wirksamkeit und Sicherheit oder
+durch Anwendungsbelege.
+
+e.
 
 2 Während der gesamten Dauer der Zulassung von Arzneimitteln nach Absatz 1
 
@@ -1341,7 +1353,6 @@ näher umschreiben.84
 2 Ein Arzneimittel darf nur verschrieben werden, wenn der Gesundheitszustand der
 
 Konsumentin oder des Konsumenten beziehungsweise der Patientin oder des Patienten bekannt ist.
-2bis Für die Verschreibung von Arzneimitteln sind folgende Grundsätze und Mindestanforderungen zu beachten:
 
 80
 81
@@ -1366,26 +1377,29 @@ Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 
 Heilmittelgesetz
 
+2bis Für die Verschreibung von Arzneimitteln sind folgende Grundsätze und Mindestanforderungen zu beachten:
+
 a.
 
-…85
+Die Verschreibung entspricht den Minimalanforderungen, die der Bundesrat
+nach Anhörung der betroffenen Medizinalberufe festgelegt hat.
 
 b.
 
 Die Verschreibung wird Eigentum der Person, für die sie ausgestellt wurde.
 Die Person soll frei in ihrer Entscheidung bleiben, die verschriebene Leistung zu beziehen oder eine Zweitmeinung einzuholen und zu bestimmen, bei
 welchem zugelassenen Leistungserbringer sie die Verschreibung einlösen
-will. Bei elektronischen Verschreibungen darf die Wahl des Leistungserbringers nicht durch technische Hindernisse eingeschränkt sein.86
+will. Bei elektronischen Verschreibungen darf die Wahl des Leistungserbringers nicht durch technische Hindernisse eingeschränkt sein.85
 
 3 Die verschreibende Person darf die Patientinnen und Patienten bei der Wahl der
 
 Person, die ihnen die Arzneimittel abgeben wird, nicht beeinflussen, wenn sie daraus
-einen materiellen Vorteil zieht. Der Bundesrat kann Ausnahmen vorsehen.87
+einen materiellen Vorteil zieht. Der Bundesrat kann Ausnahmen vorsehen.86
 4 Vor jeder Abgabe eines verschreibungspflichtigen Humanarzneimittels muss eine
 
 zur Verschreibung und Abgabe berechtigte Person zuhanden der Patientin oder dem
 Patienten grundsätzlich eine Verschreibung ausstellen. Die Patientin oder der Patient
-kann auf eine Verschreibung verzichten.88
+kann auf eine Verschreibung verzichten.87
 Art. 27
 
 Versandhandel
@@ -1421,6 +1435,10 @@ Bewilligung für den Grosshandel
 Instituts.
 2 Die Bewilligung wird erteilt, wenn:
 
+85
+86
+87
+
 a.
 
 die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
@@ -1429,17 +1447,8 @@ b.
 
 ein geeignetes Qualitätssicherungssystem vorhanden ist.
 
-3 Die Bewilligung wird auch erteilt, wenn die Gesuchstellerin oder der Gesuchsteller
-
-bereits über eine Herstellungs- oder eine Einfuhrbewilligung verfügt.
-85
-86
-87
-88
-
-Tritt am 1. Jan. 2020 in Kraft.
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019, Bst. A in
+Kraft seit 1. Jan. 2020 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
@@ -1451,10 +1460,13 @@ Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 
 Heilmittel
 
+3 Die Bewilligung wird auch erteilt, wenn die Gesuchstellerin oder der Gesuchsteller
+
+bereits über eine Herstellungs- oder eine Einfuhrbewilligung verfügt.
 4 Die zuständige Behörde prüft in einer Inspektion, ob die Bewilligungsvorausset-
 
 zungen erfüllt sind.
-Art. 2989
+Art. 2988
 
 Anforderungen an den Grosshandel
 
@@ -1465,16 +1477,17 @@ Guten Vertriebspraxis einhalten.
 
 Bundesrat umschreibt die anerkannten Regeln der Guten Vertriebspraxis
 näher. Er berücksichtigt dabei international anerkannte Richtlinien und Normen.
-Art. 30
+Art. 3089
 
-Bewilligung für den Detailhandel
+Bewilligung für die Abgabe
 
-1 Wer Arzneimittel in Apotheken, Drogerien und andern Detailhandelsgeschäften
+1 Wer Arzneimittel abgibt, benötigt eine kantonale Bewilligung.
+2 Die Bewilligung wird erteilt, wenn die erforderlichen fachlichen Voraussetzungen
 
-abgibt, benötigt eine kantonale Bewilligung.
-2 Die Kantone regeln die Voraussetzungen und das Verfahren für die Erteilung der
+erfüllt sind und ein geeignetes, der Art und Grösse des Betriebs angepasstes Qualitätssicherungssystem vorhanden ist.
+3 Die Kantone können weitere Voraussetzungen vorsehen. Sie regeln das Bewilli-
 
-Detailhandelsbewilligung. Sie führen periodisch Betriebskontrollen durch.
+gungsverfahren und führen periodische Betriebs- und Praxiskontrollen durch.
 
 5. Abschnitt: Werbung und Preisvergleiche
 Art. 31
@@ -1499,15 +1512,26 @@ Bundesrat regelt die Voraussetzungen für die Bekanntgabe von Preisvergleichen f
 3 Er kann zum Schutz der Gesundheit und zum Schutz gegen Täuschung die Wer-
 
 bung für bestimmte Arzneimittel oder Arzneimittelgruppen beschränken oder verbieten sowie für die grenzüberschreitende Werbung Bestimmungen erlassen.
+
+88
+89
+
+22
+
+Fassung gemäss Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
+Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+812.21
+
+Heilmittelgesetz
+
 Art. 32
 
 Unzulässige Werbung
 
 1 Unzulässig ist Werbung:
-
-89
-
-22
 
 a.
 
@@ -1516,13 +1540,6 @@ die irreführend ist oder der öffentlichen Ordnung und den guten Sitten widersp
 b.
 
 die zu einem übermässigen, missbräuchlichen oder unzweckmässigen Einsatz von Arzneimitteln verleiten kann;
-
-Fassung gemäss Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
-Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-
-812.21
-
-Heilmittelgesetz
 
 c.90 für Arzneimittel, die weder national noch kantonal in Verkehr gebracht werden dürfen.
 2 Unzulässig ist Publikumswerbung für Arzneimittel, die:
@@ -1545,30 +1562,7 @@ d.
 häufig missbraucht werden oder zu Gewöhnung und Abhängigkeit führen
 können.
 
-Art. 33
-
-Versprechen und Annehmen geldwerter Vorteile
-
-1 Personen, die Arzneimittel verschreiben oder abgeben, und Organisationen, die
-
-solche Personen beschäftigen, dürfen für die Verschreibung oder die Abgabe eines
-Arzneimittels geldwerte Vorteile weder gewährt noch angeboten noch versprochen
-werden.
-2 Personen, die Arzneimittel verschreiben oder abgeben, und Organisationen, die
-
-solche Personen beschäftigen, dürfen für die Verschreibung oder die Abgabe von
-Arzneimitteln geldwerte Vorteile weder fordern noch annehmen.
-3 Zulässig sind jedoch:
-
-a.
-
-geldwerte Vorteile von bescheidenem Wert, die für die medizinische oder
-pharmazeutische Praxis von Belang sind;
-
-b.
-
-handelsübliche und betriebswirtschaftlich gerechtfertigte Rabatte, die sich
-direkt auf den Preis auswirken.
+Art. 3392
 
 6. Abschnitt:
 Besondere Bestimmungen für Blut und Blutprodukte
@@ -1582,9 +1576,6 @@ Heilmitteln zu verwenden oder weiterzugeben, benötigt eine Betriebsbewilligung
 des Instituts.
 2 Die Bewilligung wird erteilt, wenn:
 
-90
-91
-
 a.
 
 die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
@@ -1593,9 +1584,21 @@ b.
 
 ein geeignetes Qualitätssicherungssystem vorhanden ist.
 
+3 Das Institut überprüft in einer Inspektion, ob die Bewilligungsvoraussetzungen
+
+erfüllt sind.
+4 Betriebe wie Spitäler, welche Blut oder Blutprodukte nur lagern, brauchen eine
+
+Betriebsbewilligung der Kantone. Die Kantone regeln die Voraussetzungen und das
+90
+91
+92
+
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 SR 812.121
+Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Jan. 2020
+(AS 2017 2745, 2019 1393; BBl 2013 1).
 
 23
 
@@ -1603,12 +1606,6 @@ SR 812.121
 
 Heilmittel
 
-3 Das Institut überprüft in einer Inspektion, ob die Bewilligungsvoraussetzungen
-
-erfüllt sind.
-4 Betriebe wie Spitäler, welche Blut oder Blutprodukte nur lagern, brauchen eine
-
-Betriebsbewilligung der Kantone. Die Kantone regeln die Voraussetzungen und das
 Verfahren für die Erteilung dieser Bewilligung. Sie führen periodisch Betriebskontrollen durch.
 Art. 35
 
@@ -1664,19 +1661,19 @@ Testpflicht
 erreger hin getestet und Abklärungen zur Gewährleistung der Verträglichkeit unterzogen werden.
 2 Der Bundesrat legt fest:
 
-a.
-
 24
 
+a.
+
 auf welche Krankheitserreger oder auf welche Hinweise auf Krankheitserreger hin das Blut zu testen ist;
-
-812.21
-
-Heilmittelgesetz
 
 b.
 
 wie bei reaktivem Testergebnis vorzugehen ist;
+
+812.21
+
+Heilmittelgesetz
 
 c.
 
@@ -1753,10 +1750,10 @@ Aufbewahrungspflicht
 
 1 Die Aufzeichnungen nach Artikel 39 und alle wichtigen Unterlagen sind während
 
-30 Jahren aufzubewahren.92
+30 Jahren aufzubewahren.93
 2 Der Bundesrat regelt die Einzelheiten. Er kann insbesondere:
 
-92
+93
 
 a.
 
@@ -1798,8 +1795,8 @@ auch deren Gesundheitszustand kennen.
 
 abgegeben oder an Nutztieren Arzneimittel angewendet werden, die nach Artikel 9
 Absatz 2 keine Zulassung brauchen. Er kann die Verschreibung, die Abgabe oder
-die Anwendung auch beschränken.93
-Art. 42a94
+die Anwendung auch beschränken.94
+Art. 42a95
 
 Massnahmen zur Reduktion von Antibiotikaresistenzen
 
@@ -1827,8 +1824,8 @@ Buchführungspflicht
 Wer Tierarzneimittel ein- oder ausführt, vertreibt, abgibt oder an Nutztiere verabreicht oder verabreichen lässt, ist verpflichtet, über den Ein- und Ausgang dieser
 Arzneimittel Buch zu führen und die Belege aufzubewahren.
 
-93
 94
+95
 
 26
 
@@ -1878,7 +1875,7 @@ die Sprachen für die Produktinformation.
 
 4 Das Institut bezeichnet die technischen Normen, die geeignet sind, die grund-
 
-legenden Anforderungen zu konkretisieren. Soweit möglich bezeichnet es international harmonisierte Normen. Abweichungen bedürfen der Zustimmung der zuständigen Behörde95.
+legenden Anforderungen zu konkretisieren. Soweit möglich bezeichnet es international harmonisierte Normen. Abweichungen bedürfen der Zustimmung der zuständigen Behörde96.
 5 Der Bundesrat regelt, welche Anforderungen für Medizinprodukte gelten, die für
 
 Versuche bestimmt sind.
@@ -1907,7 +1904,7 @@ welche Unterlagen erforderlich und wie lange sie aufzubewahren sind.
 
 3 Er kann:
 
-95
+96
 
 Heute: Staatssekretariat für Wirtschaft.
 
@@ -1966,7 +1963,7 @@ mit der Abgabe die Auflage verbinden, dass die betreffenden Produkte von
 ihrer Herstellung bis zur Anwendung verfolgt und zurückverfolgt werden
 können.
 
-2 Artikel 26 gilt für Medizinprodukte sinngemäss.96
+2 Artikel 26 gilt für Medizinprodukte sinngemäss.97
 
 Art. 49
 
@@ -1980,7 +1977,7 @@ der Sicherheit des Medizinproduktes erforderlich sind.
 
 2 Der Bundesrat kann:
 
-96
+97
 
 28
 
@@ -2041,15 +2038,15 @@ publiziert. Der Bundesrat regelt die Einzelheiten und bestimmt insbesondere die
 Publikationssprachen.
 
 2. Abschnitt: Klinische Versuche
-Art. 5397
+Art. 5398
 
 Grundsatz
 
-Auf klinische Versuche mit Heilmitteln am Menschen ist zusätzlich zu den Vorschriften dieses Gesetzes das Humanforschungsgesetz vom 30. September 201198
+Auf klinische Versuche mit Heilmitteln am Menschen ist zusätzlich zu den Vorschriften dieses Gesetzes das Humanforschungsgesetz vom 30. September 201199
 anwendbar.
 
-97
 98
+99
 
 Fassung gemäss Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in
 Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
@@ -2061,7 +2058,7 @@ SR 810.30
 
 Heilmittel
 
-Art. 5499
+Art. 54100
 
 Bewilligungspflicht
 
@@ -2102,7 +2099,7 @@ korrekt abgebildet wurden.
 
 5 Es kann jederzeit mit einer Inspektion prüfen, ob die Durchführung des klinischen
 
-Versuchs den Anforderungen dieses Gesetzes sowie denjenigen des Humanforschungsgesetzes vom 30. September 2011100 genügt.
+Versuchs den Anforderungen dieses Gesetzes sowie denjenigen des Humanforschungsgesetzes vom 30. September 2011101 genügt.
 6 Der Bundesrat erlässt Vorschriften zum Verfahren. Er kann Änderungen an klini-
 
 schen Versuchen einer Bewilligungspflicht unterstellen.
@@ -2126,11 +2123,11 @@ Personen auswirken können.
 
 anerkannte internationale Regelungen.
 
-99
+100
 
 Fassung gemäss Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in
 Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-100 SR 810.30
+101 SR 810.30
 
 30
 
@@ -2138,7 +2135,7 @@ Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
 
 Heilmittelgesetz
 
-Art. 54a101
+Art. 54a102
 
 Pädiatrisches Prüfkonzept
 
@@ -2159,7 +2156,71 @@ Bestimmungen der EU.
 3 Er kann von der Pflicht zur Erstellung eines pädiatrischen Prüfkonzepts absehen,
 
 namentlich für Arzneimittel zur Behandlung von Krankheiten, die nur bei Erwachsenen auftreten. Er kann vorsehen, dass ein von einer ausländischen Behörde beurteiltes pädiatrisches Prüfkonzept berücksichtigt wird.
-Art. 55–57102
+
+2a. Abschnitt: Integrität und Transparenz103
+Art. 55104
+
+Integrität
+
+1 Personen,
+
+die verschreibungspflichtige Arzneimittel verschreiben, abgeben, anwenden oder zu diesem Zweck einkaufen, und Organisationen, die solche Personen
+beschäftigen, dürfen weder für sich noch zu Gunsten eines Dritten einen nicht gebührenden Vorteil fordern, sich versprechen lassen oder annehmen. Desgleichen ist
+es verboten, einer solchen Person oder Organisation zu deren Gunsten oder zu
+Gunsten eines Dritten einen nicht gebührenden Vorteil anzubieten, zu versprechen
+oder zu gewähren.
+
+2 Keine nicht gebührenden Vorteile sind:
+
+a.
+
+Vorteile von bescheidenem Wert, die für die medizinische oder pharmazeutische Praxis von Belang sind;
+
+b.
+
+Unterstützungsbeiträge für Forschung, Weiter- und Fortbildung, sofern bestimmte Kriterien erfüllt sind;
+
+c.
+
+Abgeltungen für gleichwertige Gegenleistungen, insbesondere für solche bei
+Bestellungen und Lieferungen von Heilmitteln;
+
+d.
+
+beim Heilmitteleinkauf gewährte Preisrabatte oder Rückvergütungen, sofern
+sie keinen Einfluss auf die Wahl der Behandlung haben.
+
+3 Der Bundesrat regelt die Einzelheiten. Er kann die Anwendbarkeit der Absätze 1
+
+und 2 auf weitere Heilmittelkategorien ausweiten.
+
+102
+
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+103 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020
+(AS 2017 2745, 2019 1393; BBl 2013 1).
+104 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020
+(AS 2017 2745, 2019 1393; BBl 2013 1).
+
+31
+
+812.21
+Art. 56105
+
+Heilmittel
+
+Transparenzpflicht
+
+1 Sämtliche beim Heilmitteleinkauf gewährten Preisrabatte und Rückvergütungen
+
+sind in den Belegen und Rechnungen sowie in den Geschäftsbüchern der verkaufenden wie der einkaufenden Personen und Organisationen auszuweisen und den
+zuständigen Behörden auf Verlangen offenzulegen.
+2 Der Bundesrat regelt die Einzelheiten.
+3 Er kann bei Heilmitteln mit geringem Risikopotenzial Ausnahmen von der Pflicht
+
+nach Absatz 1 vorsehen.
+Art. 57106
 
 3. Abschnitt: Marktüberwachung und Durchführung von Inspektionen
 Art. 58
@@ -2169,7 +2230,7 @@ Behördliche Marktüberwachung
 1 Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden
 
 überwachen im Rahmen ihrer Zuständigkeiten die Rechtmässigkeit der Herstellung,
-des Vertriebs, der Abgabe und der Anpreisung von Heilmitteln.103 Sie überprüfen
+des Vertriebs, der Abgabe und der Anpreisung von Heilmitteln.107 Sie überprüfen
 mit periodischen Inspektionen, ob die Voraussetzungen für die Bewilligungen noch
 erfüllt sind.
 2 Das Institut überprüft die in Verkehr gebrachten Heilmittel. Es überprüft die Arz-
@@ -2184,30 +2245,30 @@ und trifft die erforderlichen Verwaltungsmassnahmen.
 
 können die dazu notwendigen Muster erheben, die erforderlichen Auskünfte oder
 Unterlagen verlangen und jede andere erforderliche Unterstützung anfordern. Weder
-die Muster noch jede andere Art der Unterstützung werden abgegolten.104
-
-101
-
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-102 Aufgehoben durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, mit
-Wirkung seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-103 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-104 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-31
-
-812.21
-
-Heilmittel
-
+die Muster noch jede andere Art der Unterstützung werden abgegolten.108
 5 Die Kantone melden im Rahmen ihrer Überwachungstätigkeit festgestellte Ereig-
 
 nisse, Erkenntnisse und Beanstandungen je nach Zuständigkeit dem Institut oder
 dem Bundesamt für Gesundheit (BAG). Das Institut oder das BAG trifft die erforderlichen Verwaltungsmassnahmen. Bei einer unmittelbaren und schwerwiegenden
-Gesundheitsgefährdung können auch Kantone die erforderlichen Verwaltungsmassnahmen treffen.105
+
+105
+
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020
+(AS 2017 2745, 2019 1393; BBl 2013 1).
+106 Aufgehoben durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, mit
+Wirkung seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+107 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+108 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+32
+
+812.21
+
+Heilmittelgesetz
+
+Gesundheitsgefährdung können auch Kantone die erforderlichen Verwaltungsmassnahmen treffen.109
 Art. 59
 
 Meldepflicht, Meldesystem und Melderecht
@@ -2231,40 +2292,45 @@ beeinflussen können, melden.
 
 oder als Medizinalperson dazu berechtigt ist, muss dem Institut schwerwiegende
 oder bisher nicht bekannte unerwünschte Wirkungen und Vorkommnisse, Beobachtungen anderer schwerwiegender oder bisher nicht bekannter Tatsachen sowie
-Qualitätsmängel melden, die für die Heilmittelsicherheit von Bedeutung sind.106
+Qualitätsmängel melden, die für die Heilmittelsicherheit von Bedeutung sind.110
 3bis Wer Heilmittel herstellt oder in Verkehr bringt, muss dem Institut jeden Verdacht auf illegalen Heilmittelhandel durch Dritte melden, den er im Zusammenhang
-mit seiner Tätigkeit, mit einem seiner Produkte oder mit dessen Bestandteilen feststellt.107
+mit seiner Tätigkeit, mit einem seiner Produkte oder mit dessen Bestandteilen feststellt.111
 4 Konsumentinnen und Konsumenten, Patientinnen und Patienten und deren Orga-
 
 nisationen sowie interessierte Dritte können dem Institut unerwünschte Wirkungen
 von Heilmitteln und Vorkommnisse melden.
 5 Die Meldungen nach den Absätzen 1–3 sind gemäss den anerkannten Regeln der
 
-Guten Vigilance-Praxis zu erstatten.108
+Guten Vigilance-Praxis zu erstatten.112
+6 Der Bundesrat umschreibt die anerkannten Regeln der Guten Vigilance-Praxis
 
-105
+näher. Er berücksichtigt dabei international anerkannte Richtlinien und Normen.113
+7 Angestellte von Personen und Organisationen, die Heilmittel herstellen, vertreiben,
+
+verschreiben oder abgeben, sind berechtigt, den zuständigen Behörden Wahrneh109
+110
+111
+112
+113
 
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-106 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-107 Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
+Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
 Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-108 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
-32
+33
 
 812.21
 
-Heilmittelgesetz
+Heilmittel
 
-6 Der Bundesrat umschreibt die anerkannten Regeln der Guten Vigilance-Praxis
-
-näher. Er berücksichtigt dabei international anerkannte Richtlinien und Normen.109
-7 Angestellte von Personen und Organisationen, die Heilmittel herstellen, vertreiben,
-
-verschreiben oder abgeben, sind berechtigt, den zuständigen Behörden Wahrnehmungen zu melden, die auf eine Widerhandlung gegen Bestimmungen dieses Gesetzes schliessen lassen.110
+mungen zu melden, die auf eine Widerhandlung gegen Bestimmungen dieses Gesetzes schliessen lassen.114
 Art. 60
 
 Zuständigkeit zur Durchführung von Inspektionen
@@ -2298,7 +2364,7 @@ bereich beiziehen oder damit beauftragen.
 
 zu Inspektionen nach Absatz 3 beiziehen oder mit solchen Inspektionen beauftragen.
 
-4. Abschnitt: Schweigepflicht und Datenbearbeitung111
+4. Abschnitt: Schweigepflicht und Datenbearbeitung115
 Art. 61
 
 Schweigepflicht
@@ -2313,26 +2379,24 @@ Vertraulichkeit von Daten
 
 überwiegendes schutzwürdiges Interesse besteht, sind von der zuständigen Behörde
 vertraulich zu behandeln.
-
-109
-
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-110 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-111 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-33
-
-812.21
-
-Heilmittel
-
 2 Der Bundesrat kann festlegen, welche Daten von der zuständigen Behörde veröf-
 
 fentlicht werden.
-Art. 62a112
+
+114
+
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+115 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+34
+
+812.21
+
+Heilmittelgesetz
+
+Art. 62a116
 
 Bearbeitung von Personendaten
 
@@ -2381,7 +2445,7 @@ e.
 
 die Datensicherheit.
 
-Art. 62b113
+Art. 62b117
 
 Zusammenarbeit mit dem privaten Sektor
 
@@ -2391,21 +2455,21 @@ senabwägung berechtigt, der Inhaberin oder dem Inhaber einer Betriebsbewilligun
 oder einer Zulassung für Arzneimittel sowie jeder Person, die ein Medizinprodukt in
 Verkehr bringt, nach diesem Gesetz gesammelte, vertrauliche Daten im Einzelfall
 bekannt zu geben, einschliesslich besonders schützenswerter Daten nach Artikel 3
-
-112
+Buchstabe c Ziffer 4 des Bundesgesetzes vom 19. Juni 1992118 über den Datenschutz, sofern diese Massnahme für notwendig erachtet wird, um einen mutmasslichen illegalen Heilmittelhandel aufzudecken und zu bekämpfen.
+116
 
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-113 Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
+117 Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
 Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+118 SR 235.1
 
-34
+35
 
 812.21
 
-Heilmittelgesetz
+Heilmittel
 
-Buchstabe c Ziffer 4 des Bundesgesetzes vom 19. Juni 1992114 über den Datenschutz, sofern diese Massnahme für notwendig erachtet wird, um einen mutmasslichen illegalen Heilmittelhandel aufzudecken und zu bekämpfen.
 2 Persönliche Patientendaten dürfen nicht bekannt gegeben werden.
 
 Art. 63
@@ -2422,10 +2486,10 @@ bekannt gegeben werden dürfen, wenn es für den Vollzug dieses Gesetzes erforde
 3 Er kann vorsehen, dass das Institut weiteren Bundesbehörden Daten bekannt geben
 
 darf, wenn dies für den Vollzug von Bundesgesetzen im Bereich der Gesundheit
-erforderlich ist.115
+erforderlich ist.119
 Art. 64
 
-Bekanntgabe von Daten ins Ausland und internationale Amtshilfe116
+Bekanntgabe von Daten ins Ausland und internationale Amtshilfe120
 
 1 Die für den Vollzug dieses Gesetzes zuständigen Stellen des Bundes können zu-
 
@@ -2438,36 +2502,41 @@ zuständigen ausländischen Behörden oder internationalen Organisationen bekann
 
 ben worden sind, dürfen sie zuständigen ausländischen Behörden oder internationalen Organisationen im Einzelfall bekannt geben, sofern dadurch schwerwiegende
 Gesundheitsrisiken abgewendet werden können oder die Möglichkeit besteht, dass
-illegaler Handel oder andere schwerwiegende Verstösse gegen dieses Gesetz aufgedeckt werden.117
+illegaler Handel oder andere schwerwiegende Verstösse gegen dieses Gesetz aufgedeckt werden.121
 4 Auf deren Ersuchen hin dürfen sie zudem zuständigen ausländischen Behörden
 
 vertrauliche Daten, einschliesslich Personendaten, die nach diesem Gesetz erhoben
-worden sind, bekannt geben, wenn:118
+worden sind, bekannt geben, wenn:122
 a.
 
 die ersuchenden ausländischen Behörden die Vertraulichkeit wahren;
 
-114
-115
+abis.123 durch die Bekanntgabe die Persönlichkeit der betroffenen Person nicht
+schwerwiegend gefährdet wird;
 
-SR 235.1
+119
+120
+121
+122
+123
+
+36
+
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-116 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-117 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-118 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-
-35
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 
 812.21
 
-Heilmittel
+Heilmittelgesetz
 
-abis.119 durch die Bekanntgabe die Persönlichkeit der betroffenen Person nicht
-schwerwiegend gefährdet wird;
 b.
 
 die ersuchenden ausländischen Behörden die erhaltenen Daten ausschliesslich in einem Verwaltungsverfahren im Zusammenhang mit dem Vollzug
@@ -2493,24 +2562,21 @@ vertrauliche Daten sowie die Gesundheit betreffende Personendaten, namentlich di
 
 b.
 
-einen Bericht über die unerwünschten Wirkungen.120
+einen Bericht über die unerwünschten Wirkungen.124
 
 5 Der Bundesrat kann internationale Abkommen über die Bekanntgabe von vertrau-
 
 lichen Daten einschliesslich Personendaten an ausländische Behörden oder internationale Organisationen abschliessen, soweit es für den Vollzug dieses Gesetzes
-erforderlich ist.121
+erforderlich ist.125
 6 Die Bestimmungen über die Rechtshilfe in Strafsachen bleiben vorbehalten.
 
-Art. 64a122
+Art. 64a126
 
 Grenzüberschreitende Kontrollen
 
 1 Ausländische zuständige Behörden sind berechtigt, nach Meldung an das Institut
 
 schweizerische Betriebe zu kontrollieren, die im Heilmittelbereich tätig sind, wenn:
-
-119
-
 a.
 
 die Kontrolle ausschliesslich die Überprüfung der Einhaltung von Heilmittelvorschriften bezweckt;
@@ -2525,21 +2591,6 @@ c.
 
 der zu kontrollierende Betrieb der Kontrolle zustimmt; und
 
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-120 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-121 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-122 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
-(AS 2017 2745; BBl 2013 1).
-
-36
-
-812.21
-
-Heilmittelgesetz
-
 d.
 
 die ausländische Behörde das Institut über das Ergebnis informiert mittels
@@ -2547,12 +2598,28 @@ Zustellung des Inspektionsberichtes in einer schweizerischen Amtssprache
 oder in englischer Sprache.
 
 2 Das Institut kann die ausländische Behörde bei ihrer Kontrolle begleiten.
+
+124
+
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+125 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+126 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2017 2745; BBl 2013 1).
+
+37
+
+812.21
+
+Heilmittel
+
 3 Es kann im Ausland nach Rücksprache mit den zuständigen Behörden Kontrollen
 
 von Betrieben durchführen, die im Heilmittelbereich tätig sind, wenn dies für die
 Gewährleistung des Gesundheitsschutzes erforderlich ist.
 
-4a. Abschnitt:123
+4a. Abschnitt:127
 Informationssystem Antibiotika in der Veterinärmedizin
 Art. 64b
 
@@ -2582,8 +2649,6 @@ Inhalt des Informationssystems Antibiotika
 
 1 Das Informationssystem Antibiotika enthält Personendaten einschliesslich:
 
-123
-
 a.
 
 die Menge Arzneimittel mit antimikrobiellen Wirkstoffen, die an die zur
@@ -2602,15 +2667,7 @@ d.
 
 den Namen der Tierhalterin oder des Tierhalters, der oder dem das Arzneimittel abgegeben wird;
 
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-37
-
-812.21
 e.
-
-Heilmittel
 
 das Abgabedatum.
 
@@ -2618,12 +2675,22 @@ das Abgabedatum.
 
 a.
 
+127
+
+38
+
 Daten aus anderen Anwendungen des gemeinsamen zentralen Informationssystems entlang der Lebensmittelkette gemäss Artikel 64c Absatz 2;
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+812.21
+
+Heilmittelgesetz
 
 b.
 
 Personendaten aus dem Register der universitären Medizinalberufe nach den
-Artikeln 51–54 des Medizinalberufegesetzes vom 23. Juni 2006124 (Medizinalberuferegister).
+Artikeln 51–54 des Medizinalberufegesetzes vom 23. Juni 2006128 (Medizinalberuferegister).
 
 Art. 64e
 
@@ -2653,7 +2720,7 @@ das BLV und die kantonalen Vollzugsbehörden: Vertriebs-, Verschreibungs-, Abgab
 b.
 
 das BLW: Vertriebs-, Verschreibungs-, Abgabe- und Anwendungsdaten zur
-Erfüllung seiner nach dem Landwirtschaftsgesetz vom 29. April 1998125
+Erfüllung seiner nach dem Landwirtschaftsgesetz vom 29. April 1998129
 übertragenen Aufgaben;
 
 c.
@@ -2671,10 +2738,8 @@ Ausführungsbestimmungen
 
 Der Bundesrat regelt für das Informationssystem Antibiotika:
 
-124
-125
-
-38
+128
+129
 
 a.
 
@@ -2696,12 +2761,6 @@ die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen 
 e.
 
 das Verfahren der Zusammenarbeit mit den Kantonen;
-SR 811.11
-SR 910.1
-
-812.21
-
-Heilmittelgesetz
 
 f.
 
@@ -2711,6 +2770,15 @@ g.
 
 die Archivierung;
 
+SR 811.11
+SR 910.1
+
+39
+
+812.21
+
+Heilmittel
+
 h.
 
 die Meldepflichten der Personen, die Antibiotika vertreiben, verschreiben,
@@ -2719,7 +2787,7 @@ abgeben und anwenden; von der Meldepflicht ausgenommen sind Tierhalterinnen und 
 i.
 
 den Bezug von Daten zur Tierärzteschaft aus dem Medizinalberuferegister
-nach Artikel 51–54 des Medizinalberufegesetzes 23. Juni 2006126.
+nach Artikel 51–54 des Medizinalberufegesetzes 23. Juni 2006130.
 
 Art. 64g
 
@@ -2728,7 +2796,7 @@ Gebrauch des Informationssystems Antibiotika durch die Kantone
 Die Kantone, die das Informationssystem Antibiotika für ihre eigenen Vollzugsaufgaben nutzen, sind verpflichtet, für ihren Bereich gleichwertige Datenschutzbestimmungen zu erlassen und ein Organ zu bezeichnen, welches deren Einhaltung
 überwacht.
 
-5. Abschnitt: Gebühren und Aufsichtsabgabe127
+5. Abschnitt: Gebühren und Aufsichtsabgabe131
 Art. 65
 1 Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden
 
@@ -2738,43 +2806,48 @@ Institut kann zudem Gebühren erheben für die Entgegennahme von Meldungen.
 
 zierung der Kosten, die ihm im Bereich Arzneimittel entstehen und weder durch
 Gebühren nach Absatz 1 noch durch Abgeltungen des Bundes nach Artikel 77
-Absatz 2 Buchstabe a gedeckt sind.128
+Absatz 2 Buchstabe a gedeckt sind.132
 3 Die Aufsichtsabgabe wird auf dem Fabrikabgabepreis der in der Schweiz ver-
 
 kauften zugelassenen verwendungsfertigen Arzneimittel erhoben. Der Abgabesatz
 beträgt maximal 15 Promille des Fabrikabgabepreises. Die Einnahmen aus der
 Abgabe dürfen insgesamt 10 Promille des Erlöses aller im jeweiligen Abgabejahr
-verkauften Arzneimittel nicht übersteigen.129
+verkauften Arzneimittel nicht übersteigen.133
 4 Der Bundesrat regelt die Einzelheiten der Aufsichtsabgabe, namentlich den für die
 
-einzelnen Preiskategorien anzuwendenden Abgabesatz.130
+einzelnen Preiskategorien anzuwendenden Abgabesatz.134
+5 Der Institutsrat legt seine Gebühren nach Absatz 1 in der Gebührenverordnung des
 
-126
-127
+Instituts fest. Die Gebührenverordnung ist dem Bundesrat zur Genehmigung zu
+unterbreiten.135
+130
+131
+132
+133
+134
+135
+
+40
 
 SR 811.11
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-128 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-129 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-130 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-
-39
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 
 812.21
 
-Heilmittel
+Heilmittelgesetz
 
-5 Der Institutsrat legt seine Gebühren nach Absatz 1 in der Gebührenverordnung des
-
-Instituts fest. Die Gebührenverordnung ist dem Bundesrat zur Genehmigung zu
-unterbreiten.131
 6 Der Bundesrat kann vom Institut im Rahmen der strategischen Ziele verlangen, auf
 
-die Erhebung von Gebühren für bestimmte Bewilligungen, Kontrollen oder Dienstleistungen ganz oder teilweise zu verzichten.132
+die Erhebung von Gebühren für bestimmte Bewilligungen, Kontrollen oder Dienstleistungen ganz oder teilweise zu verzichten.136
 
 6. Abschnitt: Verwaltungsmassnahmen
 Art. 66
@@ -2784,8 +2857,8 @@ Allgemeines
 1 Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden
 
 können in ihrem Zuständigkeitsbereich alle Verwaltungsmassnahmen treffen, die
-zum Vollzug dieses Gesetzes erforderlich sind.133
-2 Insbesondere können sie:134
+zum Vollzug dieses Gesetzes erforderlich sind.137
+2 Insbesondere können sie:138
 
 a.
 
@@ -2822,44 +2895,41 @@ Verantwortlichen veröffentlichen.
 
 3 Sie können bei einer Person unter fiktivem Namen Heilmittel bestellen, wenn:
 
-131
-
-Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-132 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-133 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-134 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-40
-
-812.21
-
-Heilmittelgesetz
-
 a.
 
 der Verdacht besteht, dass diese Person unrechtmässig Heilmittel herstellt,
 einführt, ausführt oder in Verkehr bringt; und
 
+136
+
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+137 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+138 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+41
+
+812.21
 b.
 
-die bisherigen Abklärungen erfolglos geblieben sind oder weitere Abklärungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.135
+Heilmittel
+
+die bisherigen Abklärungen erfolglos geblieben sind oder weitere Abklärungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.139
 
 4 Die Zollorgane sind berechtigt, Heilmittelsendungen an der Grenze, in Zollfrei-
 
 lagern oder in Zolllagern zurückzuhalten, wenn der Verdacht besteht, dass der
 Empfänger oder Absender in der Schweiz mit dem Inhalt der Sendung gegen die
 Bestimmungen über die Einfuhr, die Herstellung, das Inverkehrbringen oder die
-Ausfuhr von Heilmitteln verstösst.136
+Ausfuhr von Heilmitteln verstösst.140
 5 Sie können die Vollzugsbehörden beiziehen. Diese nehmen die weiteren Abklä-
 
 rungen vor und treffen die erforderlichen Massnahmen. Insbesondere können sie bei
 den Anbieterinnen von Postdiensten den Namen und die Adresse der Inhaberin oder
 des Inhabers eines Postfachs verlangen. Die Anbieterinnen sind in diesem Fall zur
-Auskunft verpflichtet.137
+Auskunft verpflichtet.141
 6 Die Vollzugsbehörden informieren die betroffenen Personen spätestens nach Ab-
 
 schluss des Verfahrens über:
@@ -2869,7 +2939,7 @@ die Bestellung unter fiktivem Namen;
 
 b.
 
-die Einholung der Auskunft und den Grund dazu.138
+die Einholung der Auskunft und den Grund dazu.142
 
 Art. 67
 
@@ -2880,101 +2950,100 @@ Information der Öffentlichkeit
 Institut sorgt dafür, dass die Öffentlichkeit über besondere Ereignisse im
 Zusammenhang mit Heilmitteln, welche die Gesundheit gefährden, informiert wird
 und Verhaltensempfehlungen erhält. Es veröffentlicht Informationen von allgemeinem Interesse aus dem Bereich Heilmittel, insbesondere über Zulassungs- und
-Widerrufsentscheide sowie Erkenntnisse im Rahmen der Marktüberwachung.139
+Widerrufsentscheide sowie Erkenntnisse im Rahmen der Marktüberwachung.143
 
-1bis Die Fachinformationen enthalten sämtliche Wirk- und Hilfsstoffe eines Arzneimittels.140
+1bis Die Fachinformationen enthalten sämtliche Wirk- und Hilfsstoffe eines Arzneimittels.144
 2 Die zuständigen Bundesstellen können die Öffentlichkeit zum Schutz der Gesund-
 
 heit und zur Bekämpfung des Heilmittelmissbrauchs über die sachgerechte Verwendung von Heilmitteln informieren.
-
-135
-136
-137
-138
-139
-140
-
-Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-41
-
-812.21
-
-Heilmittel
-
 3 Die Zulassungsinhaberinnen, die Vertreterinnen und Vertreter der interessierten
 
 Medizinalberufe, die Personen mit einer eigenverantwortlichen Abgabekompetenz
 nach Artikel 25 sowie die Patientinnen und Patienten oder deren Verbände führen
-gemeinsam eine Einrichtung in Form einer Stiftung, welche ein elektronisches Verzeichnis mit den gesetzlich vorgeschriebenen Inhalten der Arzneimittelinformationen im Human- und Veterinärbereich betreibt.141
+gemeinsam eine Einrichtung in Form einer Stiftung, welche ein elektronisches Ver139
+140
+141
+142
+143
+144
+
+42
+
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+Heilmittelgesetz
+
+812.21
+
+zeichnis mit den gesetzlich vorgeschriebenen Inhalten der Arzneimittelinformationen im Human- und Veterinärbereich betreibt.145
 4 Die Einrichtung veröffentlicht im elektronischen Verzeichnis nach Absatz 3 den
 
 Inhalt der Arzneimittelinformationen der Zulassungsinhaberinnen vollständig und
 aktuell in geeigneter und strukturierter Form auf deren Kosten. Ein einfaches Verzeichnis mit den vollständigen und aktuellen Arzneimittelinformationen ist für alle
-öffentlich und kostenlos zugänglich.142
+öffentlich und kostenlos zugänglich.146
 5 Die Zulassungsinhaberinnen liefern der Einrichtung die gesetzlich vorgeschrie-
 
 benen Inhalte der Arzneimittelinformationen in der dafür vorgesehenen Form.
-Kommen die Zulassungsinhaberinnen dieser Pflicht nicht nach, so erstellt die Einrichtung die Strukturierung auf deren Kosten.143
+Kommen die Zulassungsinhaberinnen dieser Pflicht nicht nach, so erstellt die Einrichtung die Strukturierung auf deren Kosten.147
 6 Die Einrichtung legt unter Einbezug des Instituts und der Personen mit der Kompe-
 
 tenz zur eigenverantwortlichen Abgabe nach Artikel 25 die Anforderungen an
 Umfang und Struktur der Daten nach Absatz 4 und deren Lieferung nach Absatz 5
 fest. Sie berücksichtigt dafür soweit möglich die einschlägigen internationalen
-Standards.144
-7 Die zuständigen Bundesstellen können über den Verzeichnisdienst weitere behördlich veröffentlichte Informationen zugänglich machen.145
+Standards.148
+7 Die zuständigen Bundesstellen können über den Verzeichnisdienst weitere behördlich veröffentlichte Informationen zugänglich machen.149
 8 Kommt die Einrichtung ihrer Aufgabe nicht nach, veröffentlicht das Institut die
 
 gesetzlich vorgeschriebenen Inhalte der Arzneimittelinformationen auf Kosten der
 Zulassungsinhaberinnen in Form eines elektronischen Verzeichnisses. Das Institut
-kann die Erstellung und den Betrieb des Verzeichnisses an Dritte übertragen.146
+kann die Erstellung und den Betrieb des Verzeichnisses an Dritte übertragen.150
 9 Das Institut veröffentlicht, sobald es ein Gesuch um Zulassung eines Arzneimittels
 
 erhalten hat, die Indikation, die Wirkstoffe dieses Arzneimittels sowie Name und
 Adresse des Gesuchstellers, sofern der Veröffentlichung keine schützenswerten
-Geheimhaltungsinteressen entgegenstehen.147
+Geheimhaltungsinteressen entgegenstehen.151
 
-141
-142
-143
-144
 145
 146
 147
+148
+149
+150
+151
 
-42
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
+43
 
 812.21
 
-Heilmittelgesetz
+Heilmittel
 
-Art. 67a148
+Art. 67a152
 
 Information über den Arzneimitteleinsatz in bestimmten
 Bevölkerungsgruppen
@@ -3005,7 +3074,7 @@ mit dem Verzeichnis nach Artikel 67.
 5 Der Bundesrat kann die Tätigkeiten nach den Absätzen 1 und 2 auf weitere spezifi-
 
 sche Bevölkerungsgruppen ausdehnen. Er kann die Einsetzung beratender Fachkommissionen oder den Beizug von Expertinnen und Experten vorsehen.
-Art. 67b149
+Art. 67b153
 
 Veröffentlichung von Ergebnissen klinischer Versuche
 
@@ -3018,6 +3087,8 @@ veröffentlicht werden.
 betreiben lassen. Diese Datenbank darf keine Daten enthalten, die einen Bezug zu an
 klinischen Versuchen teilnehmenden Personen ermöglichen.
 3 Der Bundesrat:
+
+152
 
 a.
 
@@ -3040,18 +3111,16 @@ e.
 
 regelt den Zugang und die Verwendung der Daten.
 
-148
-
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
 (AS 2017 2745; BBl 2013 1).
-149 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+153 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
-43
+44
 
 812.21
 
-Heilmittel
+Heilmittelgesetz
 
 5. Kapitel: Schweizerisches Heilmittelinstitut
 1. Abschnitt: Rechtsform und Stellung
@@ -3064,40 +3133,38 @@ eine eigene Finanzierung und führt eine eigene Rechnung.
 4 Es kann für einzelne Aufgaben Private beiziehen.
 5 Es kann beratende Kommissionen sowie Expertinnen und Experten einsetzen.
 
-2. Abschnitt: Aufgaben und strategische Ziele150
+2. Abschnitt: Aufgaben und strategische Ziele154
 Art. 69
 
 Aufgaben
 
 1 Das Institut erfüllt die Aufgaben, die ihm gemäss diesem Gesetz sowie weiteren
 
-Bundesgesetzen zugewiesen sind.151
+Bundesgesetzen zugewiesen sind.155
 1bis Der Bundesrat kann dem Institut gegen Abgeltung weitere Aufgaben übertragen,
 
 die in engem Bezug zu den ihm gesetzlich übertragenen Aufgaben stehen und deren
-Erfüllung nicht beeinträchtigen.152
+Erfüllung nicht beeinträchtigen.156
 2 Das Institut kann gegen Entgelt Dienstleistungen im Rahmen der Aufgaben nach
 
 diesem Gesetz für andere Behörden und internationale Organisationen erbringen,
-sofern diese die Unabhängigkeit des Instituts nicht gefährden.153
+sofern diese die Unabhängigkeit des Instituts nicht gefährden.157
 3 Der Bundesrat kann das Institut beauftragen, bei der Vorbereitung der Erlasse auf
 
 dem Gebiet der Heilmittel mitzuwirken.
 4 Das Institut ist die nationale Zentral- und Kontaktstelle nach den Artikeln 17
 
 Absatz 3 und 22 Absatz 2 des Übereinkommens des Europarats vom 28. Oktober
-2011154 über die Fälschung von Arzneimitteln und Medizinprodukten und über
+2011158 über die Fälschung von Arzneimitteln und Medizinprodukten und über
 ähnliche die öffentliche Gesundheit gefährdende Straftaten. Es steht in Verbindung
-mit den bezeichneten ausländischen Kontaktstellen.155
+mit den bezeichneten ausländischen Kontaktstellen.159
 
-150
-151
-152
-153
 154
 155
-
-44
+156
+157
+158
+159
 
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
@@ -3111,11 +3178,13 @@ SR 0.812.41; BBl 2017 3185
 Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
 Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 
+45
+
 812.21
 
-Heilmittelgesetz
+Heilmittel
 
-Art. 70156
+Art. 70160
 
 Strategische Ziele
 
@@ -3128,7 +3197,7 @@ die aufgrund der jährlichen Überprüfung durch den Institutsrat
 erforderlich werden, sind ebenfalls dem Bundesrat zur Genehmigung zu unterbreiten.
 
 3. Abschnitt: Organe und Zuständigkeiten
-Art. 71157
+Art. 71161
 
 Organe
 
@@ -3150,7 +3219,7 @@ die Revisionsstelle.
 3 Der Bundesrat kann einzelne oder mehrere Mitglieder des Institutsrats aus wich-
 
 tigen Gründen abberufen.
-Art. 71a158
+Art. 71a162
 
 Offenlegung der Interessenbindungen der Mitglieder des Institutsrats
 
@@ -3165,30 +3234,30 @@ wählbar.
 Mitglieder im Institutsrat melden jede Änderung der Interessenbindungen
 während der Amtsdauer unverzüglich dem Eidgenössischen Departement des Innern.
 4 Das Institut aktualisiert das Verzeichnis und publiziert die Interessenbindungen.
-5 Das Berufsgeheimnis im Sinne des Strafgesetzbuches159 bleibt vorbehalten.
+5 Das Berufsgeheimnis im Sinne des Strafgesetzbuches163 bleibt vorbehalten.
 6 Ein Mitglied im Institutsrat kann abberufen werden, wenn es seine Interessen-
 
 bindungen anlässlich der Wahl nicht vollständig offengelegt oder Änderungen der
 Interessenbindungen während der Amtsdauer nicht gemeldet hat und dies auch nach
 entsprechender Aufforderung durch das Eidgenössische Departement des Innern
 unterlässt.
-156
+160
 
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-157 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+161 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-158 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+162 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-159 SR 311.0
+163 SR 311.0
 
-45
+46
 
 812.21
 
-Heilmittel
+Heilmittelgesetz
 
-Art. 72160
+Art. 72164
 
 Zusammensetzung und Wahl des Institutsrats
 
@@ -3200,16 +3269,13 @@ haben für drei Mitglieder ein Antragsrecht.
 3 Die Wahl erfolgt für eine Amtsdauer von vier Jahren. Eine Wiederwahl ist für zwei
 
 weitere Amtsperioden möglich.
-Art. 72a161
+Art. 72a165
 
 Funktion und Aufgaben des Institutsrats
 
 1 Der Institutsrat ist das strategische Organ des Instituts und wahrt dessen Interessen.
 
 Er hat folgende Aufgaben:
-
-160
-
 a.
 
 Er erarbeitet die strategischen Ziele des Instituts, legt sie dem Bundesrat zur
@@ -3255,16 +3321,18 @@ i.
 
 Er erfüllt weitere Aufgaben im Heilmittelbereich, die ihm der Bundesrat zuweist.
 
+164
+
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-161 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+165 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
-46
+47
 
 812.21
 
-Heilmittelgesetz
+Heilmittel
 
 j.
 
@@ -3293,7 +3361,7 @@ vom Institut beauftragten Expertinnen und Experten gewährleisten.
 2 Die Mitglieder des Institutsrats müssen ihre Aufgaben und Pflichten mit aller
 
 Sorgfalt erfüllen und die Interessen des Instituts in guten Treuen wahren. Der Institutsrat trifft die organisatorischen Vorkehren zur Wahrung der Interessen des Instituts und zur Verhinderung von Interessenkollisionen.
-Art. 73162
+Art. 73166
 
 Geschäftsleitung
 
@@ -3335,27 +3403,27 @@ Sie erfüllt die Aufgaben, die nicht einem anderen Organ zugewiesen sind.
 
 3 Das Organisationsreglement regelt die Einzelheiten.
 
-Art. 74163
+Art. 74167
 
 Revisionsstelle
 
 1 Der Bundesrat bezeichnet die Revisionsstelle für eine Dauer von vier Jahren. Sie
 
 kann jeweils für eine weitere Amtsdauer wiedergewählt werden.
-162
+166
 
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-163 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+167 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
-47
+48
 
 812.21
 
-Heilmittel
+Heilmittelgesetz
 
-2 Für die Revisionsstelle sind die Vorschriften des Obligationenrechts164 über die
+2 Für die Revisionsstelle sind die Vorschriften des Obligationenrechts168 über die
 Revisionsstelle bei Aktiengesellschaften sinngemäss anwendbar.
 3 Die Revisionsstelle führt eine ordentliche Revision durch und erstattet dem Bun-
 
@@ -3368,22 +3436,22 @@ lassen.
 4. Abschnitt: Personal
 Art. 75
 
-Entschädigung des Institutsrats und Anstellungsverhältnisse165
+Entschädigung des Institutsrats und Anstellungsverhältnisse169
 
 1 Das Institut stellt sein Personal öffentlich-rechtlich an. In begründeten Fällen kön-
 
-nen Verträge nach Obligationenrecht166 abgeschlossen werden.
+nen Verträge nach Obligationenrecht170 abgeschlossen werden.
 2 Der Institutsrat erlässt die Personalverordnung des Instituts unter Vorbehalt der
 
-Genehmigung durch den Bundesrat.167
+Genehmigung durch den Bundesrat.171
 3 Für den Lohn der Geschäftsleitungsmitglieder und weiterer Personen, die in ver-
 
-gleichbarer Weise entlöhnt werden, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 2000168 sinngemäss.169
+gleichbarer Weise entlöhnt werden, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 2000172 sinngemäss.173
 4 Der Bundesrat legt die Entschädigungen der Mitglieder des Institutsrats fest. Für
 
 das Honorar der Mitglieder des Institutsrats und die weiteren mit diesen Personen
-vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes.170
-Art. 75a171
+vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes.174
+Art. 75a175
 
 Anzeigepflichten, Melderecht und Schutz
 
@@ -3394,16 +3462,14 @@ die ihnen gemeldet worden sind, den Strafverfolgungsbehörden, ihren Vorgesetzte
 dem Institutsrat oder der Eidgenössischen Finanzkontrolle anzuzeigen.
 2 Vorbehalten bleiben Anzeigepflichten aus anderen Bundesgesetzen.
 
-164
-165
-166
-167
 168
 169
 170
 171
-
-48
+172
+173
+174
+175
 
 SR 220
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
@@ -3419,12 +3485,14 @@ Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
 Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 
+49
+
 812.21
 
-Heilmittelgesetz
+Heilmittel
 
 3 Die Anzeigepflicht entfällt für Personen, die nach den Artikeln 113 Absatz 1, 168
-und 169 der Strafprozessordnung172 (StPO) zur Aussage- oder Zeugnisverweigerung
+und 169 der Strafprozessordnung176 (StPO) zur Aussage- oder Zeugnisverweigerung
 berechtigt sind.
 4 Die Angestellten sind berechtigt, andere Unregelmässigkeiten, die sie bei ihrer
 
@@ -3433,14 +3501,14 @@ Vorgesetzten, dem Institutsrat oder der Eidgenössischen Finanzkontrolle zu meld
 5 Wer in guten Treuen eine Anzeige oder Meldung erstattet oder wer als Zeuge oder
 
 Zeugin ausgesagt hat, darf deswegen nicht in seiner beruflichen Stellung benachteiligt werden.
-Art. 76173
+Art. 76177
 
 Pensionskasse
 
 Das Personal des Instituts wird bei der Pensionskasse des Bundes versichert.
 
-5. Abschnitt: Finanzhaushalt und Geschäftsbericht174
-Art. 77175
+5. Abschnitt: Finanzhaushalt und Geschäftsbericht178
+Art. 77179
 
 Finanzielle Mittel
 
@@ -3469,7 +3537,7 @@ und b wird im Rahmen der Genehmigung der strategischen Ziele festgelegt.
 
 4 Die Bussen und Einnahmen aus Sanktionen gehen an den Bund.
 
-Art. 78176
+Art. 78180
 
 Rechnungslegung
 
@@ -3477,24 +3545,24 @@ Rechnungslegung
 
 situation den tatsächlichen Verhältnissen entsprechend dar.
 
-172
-173
+176
+177
 
 SR 312.0
 Fassung gemäss Anhang Ziff. 3 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 (AS 2013 1493; BBl 2011 6703).
-174 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+178 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-175 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+179 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-176 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+180 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
-49
+50
 
 812.21
 
-Heilmittel
+Heilmittelgesetz
 
 2 Sie folgt den allgemeinen Grundsätzen der Wesentlichkeit, Vollständigkeit, Ver-
 
@@ -3505,7 +3573,7 @@ anerkannten Standards.
 wertungsregeln sind im Anhang offenzulegen.
 4 Der Bundesrat kann für das Institut Vorschriften für die Rechnungslegung erlassen.
 
-Art. 78a177
+Art. 78a181
 
 Geschäftsbericht
 
@@ -3517,7 +3585,7 @@ Jahresrechnung und den Lagebericht.
 dem Anhang.
 3 Die Jahresrechnung ist durch die Revisionsstelle prüfen zu lassen.
 
-Art. 79178
+Art. 79182
 
 Reserven
 
@@ -3528,7 +3596,7 @@ künftiger Investitionen und zur Deckung allfälliger Verluste.
 2 Übersteigen die Reserven die Höhe eines Jahresbudgets, so sind die Abgaben und
 
 Gebühren zu senken.
-Art. 79a179
+Art. 79a183
 
 Tresorerie
 
@@ -3542,21 +3610,19 @@ Zahlungsbereitschaft Darlehen zu marktkonformen Zinsen gewähren.
 
 Eidgenössische Finanzverwaltung und das Institut legen die Einzelheiten
 dieser Zusammenarbeit einvernehmlich fest.
-Art. 80180
+Art. 80184
 
 Haftung
 
 1 Die Verantwortlichkeit des Instituts, seiner Organe, seines Personals und der von
 
-ihm Beauftragten richtet sich unter Vorbehalt von Absatz 2 nach dem Verantwortlichkeitsgesetz vom 14. März 1958181.
+ihm Beauftragten richtet sich unter Vorbehalt von Absatz 2 nach dem Verantwortlichkeitsgesetz vom 14. März 1958185.
 
-177
-178
-179
-180
 181
-
-50
+182
+183
+184
+185
 
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
@@ -3568,9 +3634,11 @@ Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 SR 170.32
 
+51
+
 812.21
 
-Heilmittelgesetz
+Heilmittel
 
 2 Das Institut und die von ihm Beauftragten haften nur, wenn:
 
@@ -3599,7 +3667,7 @@ b.
 
 die Verrechnungssteuer und die Stempelabgaben.
 
-6. Abschnitt:182 Unabhängigkeit und Aufsicht
+6. Abschnitt:186 Unabhängigkeit und Aufsicht
 Art. 81a
 1 Das Institut übt seine Aufsichtstätigkeit selbstständig und unabhängig aus.
 2 Es untersteht der Aufsicht des Bundesrats.
@@ -3643,16 +3711,16 @@ sicht in die Geschäftsunterlagen des Instituts nehmen und sich zu diesem Zweck
 
 gesetzlichen Befugnisse der Eidgenössischen Finanzkontrolle bleiben vorbehalten.
 
-182
+186
+
+52
 
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 
-51
-
 812.21
 
-Heilmittel
+Heilmittelgesetz
 
 6. Kapitel: Vollzug
 Art. 82
@@ -3661,8 +3729,8 @@ Bund
 
 1 Der Bundesrat und das Institut vollziehen dieses Gesetz, soweit es den Bund für
 
-zuständig erklärt. Der Bundesrat kann einzelne Aufgaben des Instituts anderen
-Behörden übertragen.
+zuständig erklärt. Für den Vollzug des 4. Kapitels 2a. Abschnitt ist das BAG zuständig. Der Bundesrat kann einzelne Aufgaben des Instituts oder des BAG anderen
+Behörden übertragen.187
 2 Er erlässt die Ausführungsbestimmungen, soweit dieses Gesetz nicht das Institut
 
 für zuständig erklärt oder er den Erlass von Bestimmungen fachtechnischen Inhalts
@@ -3686,30 +3754,27 @@ nicht ausdrücklich dem Bund übertragen sind.
 7. Kapitel: Verwaltungsverfahren und Rechtsschutz
 Art. 84
 
-…183
+…188
 
 1 Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verwaltungsverfah-
 
-ren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 1968184 über
-das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 2005185
-und dem Bundesgerichtsgesetz vom 17. Juni 2005186.187
+ren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 1968189 über
+das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 2005190
+und dem Bundesgerichtsgesetz vom 17. Juni 2005191.192
 1bis In Verwaltungsverfahren des Instituts dürfen die Namen von Referentinnen und
 Referenten und wissenschaftlichen Gutachterinnen und Gutachtern nur mit deren
-Einverständnis den Parteien bekannt gegeben werden.188
-2 Das Institut ist berechtigt, gegen Verfügungen der kantonalen Behörden und des
+Einverständnis den Parteien bekannt gegeben werden.193
 
-Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.189
-
-183
-184
-185
-186
 187
 188
 189
+190
+191
+192
+193
 
-52
-
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020
+(AS 2017 2745, 2019 1393; BBl 2013 1).
 Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 172.021
@@ -3719,28 +3784,41 @@ Fassung gemäss Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 200
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Fassung gemäss Ziff. I 12 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+
+53
 
 812.21
 
-Heilmittelgesetz
+Heilmittel
 
+2 Das Institut ist berechtigt, gegen Verfügungen der kantonalen Behörden und des
+
+Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.194
 3 Es ist zudem berechtigt, gegen Entscheide letzter kantonaler Instanzen, die in
 
-Anwendung des Humanforschungsgesetzes vom 30. September 2011190 ergangen
+Anwendung des Humanforschungsgesetzes vom 30. September 2011195 ergangen
 sind, Beschwerde zu führen (Art. 89 Abs. 2 Bst. a des Bundesgerichtsgesetzes vom
-17. Juni 2005).191
-Art. 85192
+17. Juni 2005).196
+Art. 85197
 
 8. Kapitel: Strafbestimmungen
-Art. 86193
+Art. 86198
 
 Verbrechen und Vergehen
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer vor-
 
 sätzlich:
+
+194
+
+195
+196
+197
+198
+
+54
+
 a.
 
 Arzneimittel ohne die erforderliche Zulassung oder Bewilligung, entgegen
@@ -3767,6 +3845,20 @@ e.
 
 die Sorgfaltspflicht nach Artikel 48 oder die Instandhaltungspflicht für Medizinprodukte verletzt;
 
+Fassung gemäss Ziff. I 12 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+SR 810.30
+Eingefügt durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in
+Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 mit Ausnahme von Abs. 1 Bst. h, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2018 3575,
+2019 1393; BBl 2013 1).
+
+812.21
+
+Heilmittelgesetz
+
 f.
 
 am Menschen einen klinischen Versuch durchführt oder durchführen lässt,
@@ -3781,24 +3873,7 @@ anwendet, einführt, ausführt oder damit im Ausland handelt;
 
 h.
 
-…194
-
-190
-191
-
-SR 810.30
-Eingefügt durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in
-Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-192 Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-193 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
-(AS 2017 2745, 2018 3575; BBl 2013 1).
-
-53
-
-812.21
-
-Heilmittel
+gegen ein Verbot nach Artikel 55 verstösst.
 
 2 Mit Freiheitsstrafe bis zu zehn Jahren, womit eine Geldstrafe verbunden werden
 
@@ -3822,9 +3897,9 @@ handelt.
 leichten Fällen kann auf Busse erkannt werden.
 Art. 87
 
-Weitere Straftaten195
+Weitere Straftaten199
 
-1 Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:196
+1 Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:200
 
 a.
 
@@ -3835,7 +3910,7 @@ b.
 
 gegen die Bestimmungen über die Werbung für Arzneimittel verstösst;
 
-c.197 Melde- oder Publikationspflichten dieses Gesetzes verletzt;
+c.201 Melde- oder Publikationspflichten dieses Gesetzes verletzt;
 d.
 
 Kennzeichnungs-, Buchführungs-, Aufbewahrungs- oder Mitwirkungspflichten verletzt;
@@ -3843,23 +3918,15 @@ Kennzeichnungs-, Buchführungs-, Aufbewahrungs- oder Mitwirkungspflichten verlet
 e.
 
 die Schweigepflicht verletzt, soweit nicht die Artikel 162, 320 oder 321 des
-Strafgesetzbuches198 verletzt sind;
+Strafgesetzbuches202 verletzt sind;
 
-f.199 eine Widerhandlung nach Artikel 86 Absatz 1 Buchstaben a–g begeht, sofern das Heilmittel ausschliesslich für den Eigengebrauch bestimmt ist oder
-es sich um frei verkäufliche Arzneimittel oder um Medizinprodukte der
-Klasse I gemäss Anhang IX der Richtlinie 93/42/EWG200 über Medizinprodukte handelt;
-
-194
-195
-196
-197
-198
+f.203 eine Widerhandlung nach Artikel 86 Absatz 1 Buchstaben a–g begeht, sofern das Heilmittel ausschliesslich für den Eigengebrauch bestimmt ist oder
 199
 200
+201
+202
+203
 
-54
-
-Noch nicht in Kraft.
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
@@ -3869,21 +3936,22 @@ Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 SR 311.0
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169
-vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom
-21.9.2007, S. 21.
+
+55
 
 812.21
 
-Heilmittelgesetz
+Heilmittel
 
-g.201 gegen eine unter Hinweis auf die Strafandrohung dieses Artikels gegen ihn
+es sich um frei verkäufliche Arzneimittel oder um Medizinprodukte der
+Klasse I gemäss Anhang IX der Richtlinie 93/42/EWG204 über Medizinprodukte handelt;
+g.205 gegen eine unter Hinweis auf die Strafandrohung dieses Artikels gegen ihn
 erlassene Verfügung verstösst;
-h.202 die Transparenzpflicht nach Artikel 56 verletzt.
+h.206 die Transparenzpflicht nach Artikel 56 verletzt.
 2 Wer in den Fällen nach Absatz 1 Buchstaben a, b, e oder f gewerbsmässig handelt,
 
-wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.203
-3 Wer fahrlässig handelt, wird mit Busse bis zu 20 000 Franken bestraft.204
+wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.207
+3 Wer fahrlässig handelt, wird mit Busse bis zu 20 000 Franken bestraft.208
 4 Versuch und Gehilfenschaft sind strafbar.
 5 Eine Übertretung und die Strafe für eine Übertretung verjähren in fünf Jahren.
 6 In besonders leichten Fällen kann auf Strafverfolgung und Bestrafung verzichtet
@@ -3896,28 +3964,32 @@ Anwendbarkeit anderer Strafandrohungen
 Für Fälschungen, Falschbeurkundungen, das Erschleichen falscher Beurkundungen,
 den Gebrauch von unechten oder unwahren Bescheinigungen, das unberechtigte
 Ausstellen von Konformitätserklärungen, das unberechtigte Anbringen und Verwenden von Konformitätszeichen sowie für unrechtmässige Vermögensvorteile im
-Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 1995205 über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
-Art. 89206
+Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 1995209 über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
+Art. 89210
 
 Widerhandlungen in Geschäftsbetrieben
 
 1 Fällt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermitt-
 
-lung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974207 über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen,
+lung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974211 über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen,
 welche im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann von
 einer Verfolgung dieser Personen abgesehen und an deren Stelle der Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilt werden.
-2 Die Artikel 6 und 7 VStrR gelten auch bei der Strafverfolgung durch kantonale
 
-Behörden.
-
-201
-202
-203
 204
+
 205
 206
 207
+208
+209
+210
+211
 
+56
+
+Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169
+vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom
+21.9.2007, S. 21.
 Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
@@ -3931,20 +4003,22 @@ Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
 SR 313.0
 
-55
-
 812.21
-Art. 90208
 
-Heilmittel
+Heilmittelgesetz
+
+2 Die Artikel 6 und 7 VStrR gelten auch bei der Strafverfolgung durch kantonale
+
+Behörden.
+Art. 90212
 
 Strafverfolgung
 
 1 Die Strafverfolgung im Vollzugsbereich des Bundes wird vom Institut und vom
 
-BAG nach den Bestimmungen des VStrR209 geführt. Liegt bei der Ein-, Durch- und
+BAG nach den Bestimmungen des VStrR213 geführt. Liegt bei der Ein-, Durch- und
 Ausfuhr von Heilmitteln gleichzeitig eine Widerhandlung gegen das Zollgesetz vom
-18. März 2005210 oder das Mehrwertsteuergesetz vom 12. Juni 2009211 vor, so
+18. März 2005214 oder das Mehrwertsteuergesetz vom 12. Juni 2009215 vor, so
 verfolgt und beurteilt die EZV die Widerhandlungen.
 2 Ist nach diesem oder nach einem anderen Bundesgesetz die Zuständigkeit mehrerer
 
@@ -3959,13 +4033,13 @@ Staatsanwaltschaft teilt dem Institut die Einleitung eines Vorverfahrens mit.
 
 Zuständigkeit des Bundes als auch die der Kantone gegeben, so können die zuständigen Behörden die Vereinigung der Verfahren zuhanden des Bundes oder des
 Kantons vereinbaren.
-Art. 90a212
+Art. 90a216
 
 Geheime Überwachungsmassnahmen
 
 1 Das Institut oder die EZV kann geheime Überwachungsmassnahmen nach den
 
-Artikeln 282 und 283 oder 298a–298d StPO213 anordnen.
+Artikeln 282 und 283 oder 298a–298d StPO217 anordnen.
 2 Dauert eine Massnahme nach Absatz 1 länger als 30 Tage, so ist die Genehmigung
 
 der Direktorin oder des Direktors der anordnenden Behörde erforderlich.
@@ -3980,15 +4054,12 @@ die EZV unverzüglich die Bundesanwaltschaft.
 
 Bundesanwaltschaft an das Zwangsmassnahmengericht. Genehmigt dieses die Massnahmen, so übernimmt die Bundesanwaltschaft das Verfahren in Anwendung der
 StPO.
-
-208
-209
-210
-211
 212
 213
-
-56
+214
+215
+216
+217
 
 Fassung gemäss Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
 Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
@@ -3999,11 +4070,12 @@ Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention)
 Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 SR 312.0
 
+57
+
 812.21
+Art. 90b218
 
-Heilmittelgesetz
-
-Art. 90b214
+Heilmittel
 
 Im Ausland begangene Straftaten und komplexe Verfahren
 
@@ -4011,8 +4083,8 @@ Bezieht sich ein vom Institut oder von der EZV geführtes Verfahren mehrheitlich
 auf Straftaten im Ausland oder erweist sich das Verfahren als so komplex oder
 aufwendig, dass es mit den Mitteln, die dem Institut oder der EZV zur Verfügung
 stehen, nicht oder nicht innert angemessener Frist abgeschlossen werden kann, so
-kann das Institut oder die EZV die Bundesanwaltschaft um Übernahme des Verfahrens ersuchen. Diese führt das Verfahren in Anwendung der StPO215 durch.
-Art. 90c216
+kann das Institut oder die EZV die Bundesanwaltschaft um Übernahme des Verfahrens ersuchen. Diese führt das Verfahren in Anwendung der StPO219 durch.
+Art. 90c220
 
 Einbezug Dritter
 
@@ -4021,7 +4093,7 @@ beauftragen, im Rahmen von Verwaltungsstrafverfahren beschlagnahmte Daten zu
 sichern, zu speichern, auszuwerten und aufzubewahren. Im Rahmen ihrer Tätigkeit
 für das Institut oder das BAG unterstehen diese Personen den für das Personal des
 Instituts oder der Bundesverwaltung geltenden Pflichten. Ihre Entschädigungen
-stellen Barauslagen im Sinne von Artikel 94 Absatz 1 VStrR217 dar.
+stellen Barauslagen im Sinne von Artikel 94 Absatz 1 VStrR221 dar.
 
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Einführungs- und Übergangsbestimmungen
@@ -4048,22 +4120,22 @@ auf Antrag des Eidgenössischen Departements des Innern.
 glieder der Direktion. Sie sind durch den Institutsrat gemäss Artikel 72 Buchstabe h
 spätestens 18 Monate nach Betriebsaufnahme des Instituts zu bestätigen.
 
-214
+218
 
 Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
 Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-215 SR 312.0
-216 Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
+219 SR 312.0
+220 Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in
 Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-217 SR 313.0
+221 SR 313.0
 
-57
+58
 
 812.21
 
-Heilmittel
+Heilmittelgesetz
 
-3 Die Dienstverhältnisse des vom BAG218 und von der Interkantonalen Kontrollstel-
+3 Die Dienstverhältnisse des vom BAG222 und von der Interkantonalen Kontrollstel-
 
 le für Heilmittel in das Institut übertretenden Personals werden auf den Zeitpunkt
 der Betriebsaufnahme des Instituts dem Personalrecht des Instituts unterstellt.
@@ -4079,7 +4151,7 @@ Hängige Verfahren
 
 1 Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes vor dem BAG, dem
 
-BLV219, der Interkantonalen Kontrollstelle für Heilmittel, den Organen der Interkantonalen Vereinigung für die Kontrolle der Heilmittel sowie vor den erstinstanzlichen
+BLV223, der Interkantonalen Kontrollstelle für Heilmittel, den Organen der Interkantonalen Vereinigung für die Kontrolle der Heilmittel sowie vor den erstinstanzlichen
 kantonalen Verwaltungsbehörden hängig sind, werden nach den Bestimmungen
 dieses Gesetzes und von den nach diesem Gesetz zuständigen Behörden abgeschlossen.
 2 Verfahrenshandlungen, die von den bisher zuständigen Behörden in diesen Ver-
@@ -4097,7 +4169,7 @@ Inkrafttreten dieses Gesetzes.
 2 Kantonale Zulassungen von Arzneimitteln bleiben noch bis am 31. Dezember 2017
 
 gültig; die Arzneimittel können innert zwei Jahren nach Ablaufen der Übergangsfrist
-vom Institut zugelassen werden.220 Vorbehalten bleiben:
+vom Institut zugelassen werden.224 Vorbehalten bleiben:
 a.
 
 der Widerruf einer Zulassung durch den Kanton;
@@ -4112,20 +4184,20 @@ auf Grund eines entsprechenden Gesuchs.
 sungspflichtig waren und die neu zugelassen werden müssen, ist das Zulassungsgesuch innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes einzureichen. Bis
 zum Zulassungsentscheid des Instituts dürfen sie weiter in Verkehr bleiben.
 
-218
+222
 
 Ausdruck gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-219 Ausdruck gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+223 Ausdruck gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-220 Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
+224 Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4137; BBl 2013 3281 3289).
 
-58
+59
 
 812.21
 
-Heilmittelgesetz
+Heilmittel
 
 4 In-vitro-Diagnostika dürfen nach bisherigem Recht noch bis zum 7. Dezember
 
@@ -4142,14 +4214,14 @@ Inkrafttreten dieses Gesetzes einstellen. Der Bundesrat kann bei Nachweis einer
 genügenden Aus- und Weiterbildung Ausnahmen vorsehen.
 7 Verwaltungsmassnahmen des Instituts nach Artikel 66 bleiben vorbehalten.
 
-Art. 95a221
+Art. 95a225
 
 Übergangsbestimmung zur Änderung vom 13. Juni 2008
 
 Für Arzneimittel, die im Zeitpunkt des Inkrafttretens der Änderung vom 13. Juni 2008
 zugelassen sind, beginnen die Fristen nach Artikel 16a Absatz 1 mit Datum des
 Inkrafttretens dieser Änderung zu laufen.
-Art. 95b222
+Art. 95b226
 
 Übergangsbestimmung zur Änderung vom 18. März 2016
 
@@ -4162,36 +4234,41 @@ Art. 96
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:223 1. Januar 2002
+Datum des Inkrafttretens:227 1. Januar 2002
 Artikel 71 und 72: 1. Oktober 2001
 
-221
+225
 
 Eingefügt durch Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
 (AS 2008 4873, 2010 4027; BBl 2007 2393).
-222 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+226 Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
 (AS 2017 2745, 2018 3575; BBl 2013 1).
-223 BRB vom 28. Sept. 2001.
+227 BRB vom 28. Sept. 2001.
 
-59
+60
+
+Heilmittelgesetz
 
 812.21
-
-Heilmittel
-
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Pharmakopöegesetz vom 6. Oktober 1989224 wird aufgehoben.
+Das Pharmakopöegesetz vom 6. Oktober 1989228 wird aufgehoben.
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…225
+…229
 
-224
-225
-
-60
+228
+229
 
 [AS 1990 570]
 Die Änderungen können unter AS 2001 2790 konsultiert werden.
+
+61
+
+812.21
+
+62
+
+Heilmittel
