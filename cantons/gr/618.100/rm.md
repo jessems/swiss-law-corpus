@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.100"
 title: "Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/43922/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/43924/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha introductiva tar la legislaziun federala davart las
 persunas estras e davart ils fatgs d'asil (LItLEA)
-dals 10-12-2008 (versiun dals 01-01-2011)
+dals 10-12-2008 (versiun dals 01-01-2020)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2) e sin l'art. 124 al. 2 da la lescha
@@ -82,6 +82,16 @@ Art. 5
 Las vischnancas mainan ina controlla davart las persunas estras. Ellas designeschan
 l'autoritad ch'è cumpetenta per questa incumbensa. Sch'ellas na fan betg quai, è
 cumpetenta la suprastanza communala.
+Art. 5a *
+Procedura da multas disciplinaras tenor il dretg federal
+1
+Las vischnancas incasseschan multas disciplinaras, sche las obligaziuns
+d'annunziar l'arriv e la partenza vegnan violadas (art. 120 al. 1 lit. a LEst 1)).
+2
+La polizia chantunala incassescha multas disciplinaras en cas da cuntravenziuns
+cunter l'artitgel 120 alinea 1 literas b fin e LEst.
+3
+La procedura sa drizza tenor la lescha federala davart las multas disciplinaras 2).
 
 2. Obligaziuns e proceduras
 Art. 6
@@ -92,16 +102,21 @@ da lur lieu da domicil.
 2
 Ina midada d'adressa entaifer il lieu da domicil sto vegnir annunziada a l'autoritad
 cumpetenta entaifer 14 dis. *
+1)
+2)
+
+2
+
+CS 142.20
+CS 741.03
+
+618.100
 Art. 7
 Restituziun
 1
 Il post da servetsch cumpetent dispona che las persunas che han fatg ina
 decleraziun da garanzia en il rom da la procedura d'entrada d'ina terza persuna
 stoppian restituir ils custs ch'èn resultads per il maun public.
-
-2
-
-618.100
 Art. 8
 Controlla tras la media u tras il medi da confidenza
 1
@@ -144,16 +159,17 @@ Las persunas estras èn obligadas d'emprender ad enconuscher las cundiziuns da
 viver e las relaziuns socialas indigenas, da respectar l'urden dal stadi da dretg ed ils
 princips democratics, d'observar l'urden giuridic svizzer, d'emprender ina lingua
 chantunala sco er da sa participar – en il rom da lur abilitads – a la vita economica.
+
+3
+
+618.100
 2
+
 Ellas ston procurar che lur conjugalas e che lur conjugals, che lur partenarias e che
 lur partenaris registrads sco er che lur uffants survegnian la furmaziun ch'è
 necessaria per l'integraziun e per l'egualitad da las schanzas. Plinavant ston las
 persunas estras dar la pussaivladad ad ellas ed ad els da sa participar a la vita
 economica, sociala e culturala.
-
-3
-
-618.100
 Art. 12
 Cunvegnas d'integraziun
 1
@@ -196,6 +212,10 @@ chantunal da contact per dumondas d'integraziun cumpetent per utilisar la pausch
 d'integraziun da la confederaziun per emprimas mesiras sco er per promover
 l'acquisiziun d'ina lingua chantunala e l'integraziun da fugitivas e da fugitivs
 renconuschids sco er da persunas ch'èn admessas provisoricamain.
+
+4
+
+618.100
 Art. 15
 Direcziun e coordinaziun
 1
@@ -208,9 +228,6 @@ mesiras ch'èn relevantas per l'integraziun.
 3
 Per il post da servetsch chantunal cumpetent designeschan las vischnancas in post
 da contact per dumondas d'integraziun.
-4
-
-618.100
 Art. 16
 Infurmaziun
 1
@@ -249,6 +266,10 @@ giuridica.
 3
 Avant la tractativa infurmescha il post da servetsch cumpetent la persuna arrestada
 davart las pussaivladads da consultar in'assistenza giuridica.
+
+5
+
+618.100
 Art. 20
 3. obligaziun da sa participar, maxima uffiziala
 1
@@ -264,11 +285,7 @@ L'autoritad giudiziala decida per regla immediatamain suenter la tractativa a bu
 Sche pussaivel vegn la decisiun communitgada immediatamain a bucca e
 consegnada posteriuramain en scrit, e quai cun ina motivaziun ed en ina lingua
 uffiziala.
-5
-
-618.100
 3
-
 En la decisiun stoi vegnir fatg attent al dretg ed a las premissas per far ina
 dumonda da vegnir relaschà or da l'arrest.
 Art. 21a *
@@ -306,7 +323,11 @@ Fatgs disciplinars
 Cuntravenziuns da la persuna arrestada cunter l'urden da la praschun e cunter
 ordinaziuns dals organs da la praschun en il cas singul vegnan chastiadas cun
 mesiras disciplinaras.
+6
+
+618.100
 2
+
 Il post da servetsch ch'è cumpetent per l'execuziun da l'arrest po disponer las
 suandantas mesiras disciplinaras:
 1.
@@ -324,12 +345,7 @@ restricziun u privaziun dal dretg da survegnir visitas e dal contact per telefon
 serrar en en la cella fin maximalmain 10 dis;
 7.
 arrest fin 20 dis.
-
-6
-
-618.100
 3
-
 Igl è admissibel d'ordinar pliras mesiras disciplinaras a medem temp. La mesira da
 serrar en en la cella e la mesira da l'arrest na dastgan betg vegnir ordinadas a medem
 temp.
@@ -363,10 +379,6 @@ Meds legals
 Cunter l'ordinaziun da l'obligaziun d'annunzia sco er cunter l'ordinaziun da
 l'assegnaziun d'in lieu da dimora u d'in scumond d'entrar en in tschert territori po la
 persuna estra far recurs entaifer 10 dis tar l'autoritad giudiziala.
-2
-L'autoritad giudiziala n'è betg liada vi da las pretensiuns che vegnan fatgas en il
-recurs.
-
 1)
 2)
 
@@ -376,6 +388,11 @@ DG 370.100
 7
 
 618.100
+2
+
+L'autoritad giudiziala n'è betg liada vi da las pretensiuns che vegnan fatgas en il
+recurs.
+
 5.2. GIURISDICZIUN PENALA
 Art. 29
 Obligaziun da denunzia
@@ -435,6 +452,7 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+31-08-2018
 
 Entrada en vigur
 01-08-2009
@@ -443,6 +461,7 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2020
 
 Element
 relasch
@@ -451,6 +470,7 @@ Art. 2 al. 1
 Art. 2 al. 2
 Art. 21a
 Art. 24 al. 2
+Art. 5a
 
 Modificaziun
 emprima versiun
@@ -459,9 +479,10 @@ midada
 aboliziun
 integraziun
 midada
+integraziun
 
 Publicaziun en la CUL
--
+2019-029
 
 9
 
@@ -472,6 +493,7 @@ Element
 relasch
 Art. 2 al. 1
 Art. 2 al. 2
+Art. 5a
 Art. 6 al. 2
 Art. 21a
 Art. 24 al. 2
@@ -482,6 +504,7 @@ Conclus
 10-12-2008
 16-06-2010
 16-06-2010
+31-08-2018
 15-06-2010
 16-06-2010
 16-06-2010
@@ -490,6 +513,7 @@ Entrada en vigur
 01-08-2009
 01-01-2011
 01-01-2011
+01-01-2020
 01-12-2010
 01-01-2011
 01-01-2011
@@ -498,9 +522,11 @@ Modificaziun
 emprima versiun
 midada
 aboliziun
+integraziun
 midada
 integraziun
 midada
 
 Publicaziun en la CUL
+2019-029
 -

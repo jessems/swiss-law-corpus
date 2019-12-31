@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.100"
 title: "Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/43922/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/43924/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge d'applicazione della legislazione federale sugli
 stranieri e sull'asilo (LAdLSA)
-del 10 dicembre 2008 (stato 1 gennaio 2011)
+del 10 dicembre 2008 (stato 1 gennaio 2020)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 31 della Costituzione cantonale1) e l'art. 124 cpv. 2 della legge federale sugli stranieri2), visto il messaggio del Governo del 26 agosto 20083),
@@ -71,6 +71,14 @@ Art. 5
 2. Controllo degli stranieri
 1
 I comuni esercitano un controllo sugli stranieri. Essi designano l'autorità competente. Se ciò non avviene, è competente la sovrastanza comunale.
+Art. 5a *
+Procedura di multa disciplinare secondo il diritto federale
+1
+I comuni riscuotono multe disciplinari in caso di violazione dell'obbligo di notificare l'arrivo o la partenza (art. 120 cpv. 1 lett. a LStr1)).
+2
+La Polizia cantonale riscuote multe disciplinari in caso di infrazioni all'articolo 120 capoverso 1 lettere a-e LStr.
+3
+La procedura si conforma alla legge federale sulle multe disciplinari 2).
 
 2. Obblighi e procedure
 Art. 6
@@ -86,6 +94,16 @@ Rimborso
 Il servizio competente decide il rimborso delle spese risultate all'ente pubblico nel
 caso di persone che hanno rilasciato una dichiarazione di garanzia nell'ambito di una
 procedura d'entrata di una terza persona.
+
+1)
+2)
+
+2
+
+RS 142.20
+RS 741.03
+
+618.100
 Art. 8
 Visita da parte di un medico di fiducia
 1
@@ -95,10 +113,6 @@ legislazione sugli stranieri e sull'asilo.
 2
 In caso di rifiuto della visita medica, lo straniero deve assumersi le conseguenze
 della mancanza di prove.
-
-2
-
-618.100
 Art. 9
 Obbligo di fornire informazioni, diritto di prendere visione degli atti
 1
@@ -138,6 +152,10 @@ breve durata, il servizio competente può stipulare accordi d'integrazione confo
 Nel loro ambito di competenza, le autorità cantonali e comunali possono stipulare
 con gli stranieri accordi d'integrazione più ampi tramite obblighi legali.
 3
+
+618.100
+3
+
 Se questi obblighi non vengono adempiuti senza motivi validi, le autorità adottano
 misure nei limiti delle basi legali nel loro settore di competenza.
 Art. 13
@@ -146,11 +164,7 @@ Contributi finanziari
 Il Cantone e i comuni versano contributi finanziari orientati al bisogno per progetti
 e misure d'integrazione sostenibile di stranieri che risiedono legalmente e a lungo
 termine in Svizzera.
-3
-
-618.100
 2
-
 La partecipazione ai costi da parte del comune ammonta al 50 percento del contributo cantonale e si conforma al numero di abitanti della popolazione residente permanente.
 3
 Contributi finanziari a progetti e misure d'integrazione vengono concessi di regola
@@ -185,6 +199,9 @@ e dei comuni nei confronti degli stranieri e del pubblico, risultante dal diritt
 Esso è responsabile per lo scambio di informazioni e di esperienze con le autorità
 cantonali interessate da questioni d'integrazione, nonché con i comuni.
 
+4
+
+618.100
 4. Misure coercitive nel diritto sugli stranieri
 Art. 17
 Condizioni mutate
@@ -192,9 +209,6 @@ Condizioni mutate
 Il servizio competente annulla, d'ufficio o su richiesta dello straniero, le misure
 coercitive oppure le adegua alle mutate condizioni se i presupposti per disporre una
 misura privativa o limitativa della libertà mutano o vengono meno.
-4
-
-618.100
 Art. 18
 
 Udienza per l'esame della carcerazione
@@ -234,15 +248,15 @@ Decisioni dell'autorità giudiziaria possono essere impugnate con ricorso al Tri
 2
 Per la procedura fanno stato per analogia le disposizioni concernenti il ricorso di
 diritto penale.
+
+5
+
+618.100
 Art. 22
 Proroga della carcerazione in vista di rinvio coatto
 1
 Se non è possibile procedere al rinvio coatto entro la durata di carcerazione autorizzata, il servizio competente presenta all'autorità giudiziaria, cinque giorni lavorativi
 prima della scadenza della carcerazione, una domanda di proroga della carcerazione.
-
-5
-
-618.100
 Art. 23
 Proroga della carcerazione cautelativa
 1
@@ -291,9 +305,6 @@ Per incentivare il ritorno di uno straniero tenuto a lasciare la Svizzera, il se
 competente può versare un aiuto al ritorno una tantum dell'ammontare di al massimo
 3000 franchi. Sono escluse dalla concessione di questo aiuto al ritorno le persone
 che ricevono prestazioni di aiuto al ritorno conformemente alla legge sull'asilo 1).
-3
-Non vi è un diritto alla concessione dell'aiuto cantonale al ritorno. Nel processo decisionale, allo straniero non spetta qualità di parte.
-
 1)
 
 6
@@ -301,6 +312,10 @@ Non vi è un diritto alla concessione dell'aiuto cantonale al ritorno. Nel proce
 RS 142.31
 
 618.100
+3
+
+Non vi è un diritto alla concessione dell'aiuto cantonale al ritorno. Nel processo decisionale, allo straniero non spetta qualità di parte.
+
 5. Rimedi legali
 5.1. GIUSTIZIA AMMINISTRATIVA
 Art. 27
@@ -332,15 +347,11 @@ Infrazioni contro la presente legge e le relative disposizioni esecutive 2) veng
 6. Disposizioni finali
 Art. 31
 
-Modifica di atti normativi3)
-
-Art. 32
-Diritto transitorio
-1
-Le procedure pendenti vengono portate a termine secondo il diritto precedente anche dopo l'entrata in vigore della presente legge.
 1)
 2)
 3)
+
+Modifica di atti normativi3)
 
 CSC 370.100
 CSC 618.120
@@ -349,8 +360,11 @@ Le modifiche del diritto previgente non vengono indicate.
 7
 
 618.100
+Art. 32
+Diritto transitorio
+1
+Le procedure pendenti vengono portate a termine secondo il diritto precedente anche dopo l'entrata in vigore della presente legge.
 2
-
 La procedura d'impugnazione si conforma al nuovo diritto, se al momento della sua
 entrata in vigore non è ancora scaduto il termine d'impugnazione.
 Art. 33
@@ -378,6 +392,7 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+31.08.2018
 
 Entrata in vigore
 01.08.2009
@@ -386,6 +401,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2020
 
 Elemento
 atto normativo
@@ -394,6 +410,7 @@ Art. 2 cpv. 1
 Art. 2 cpv. 2
 Art. 21a
 Art. 24 cpv. 2
+Art. 5a
 
 Cambiamento
 prima versione
@@ -402,9 +419,10 @@ modifica
 abrogazione
 introduzione
 modifica
+introduzione
 
 Rimando AGS
--
+2019-029
 
 9
 
@@ -415,6 +433,7 @@ Elemento
 atto normativo
 Art. 2 cpv. 1
 Art. 2 cpv. 2
+Art. 5a
 Art. 6 cpv. 2
 Art. 21a
 Art. 24 cpv. 2
@@ -425,6 +444,7 @@ Decisione
 10.12.2008
 16.06.2010
 16.06.2010
+31.08.2018
 15.06.2010
 16.06.2010
 16.06.2010
@@ -433,6 +453,7 @@ Entrata in vigore
 01.08.2009
 01.01.2011
 01.01.2011
+01.01.2020
 01.12.2010
 01.01.2011
 01.01.2011
@@ -441,9 +462,11 @@ Cambiamento
 prima versione
 modifica
 abrogazione
+introduzione
 modifica
 introduzione
 modifica
 
 Rimando AGS
+2019-029
 -
