@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "de"
-version: "2017-02-16"
-source: "https://www.lexfind.ch/tolv/192032/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/192038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Eingliederung und die Sozialhilfe
 (GES)
-vom 29.03.1996 (Stand 16.02.2017)
+vom 29.03.1996 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 45 und 48 der Bundesverfassung;
@@ -396,7 +396,8 @@ Im Rahmen des Verfahrens für die Subventionierung der Krankenkassenprämien auf
 für Gesundheitswesen von der kantonalen Ausgleichskasse erstellt.
 1
 
-Die Dienststelle für Gesundheitswesen verrechnet der Dienststelle für Sozialwesen regelmässig den Betrag der Franchisen und Beteiligungen.
+Die Dienststelle für Gesundheitswesen verrechnet der Dienststelle für
+Sozialwesen regelmässig den Betrag der Franchisen und Beteiligungen.
 2
 
 Die Gesamtausgabe für die Kosten der Franchisen und der Kostenbeteiligungen wird zwischen Staat und Gemeinden aufgeteilt; Grundlage bildet
@@ -599,7 +600,8 @@ Im Fall des Nachweises von Verstössen informieren die Sozialhilfebehörden die 
 
 Bei von Amtes wegen verfolgten Verstössen zeigt die mit den Abklärungen
 beauftragte Dienststelle den Sachverhalt bei den zuständigen Behörden an.
-Bei den übrigen Verstössen sprechen die Sozialhilfebehörden die im Gesetz vorgesehenen Sanktionen aus und informieren die Dienststelle für Sozialwesen darüber.
+Bei den übrigen Verstössen sprechen die Sozialhilfebehörden die im Gesetz vorgesehenen Sanktionen aus und informieren die Dienststelle für
+Sozialwesen darüber.
 4
 
 12
@@ -859,8 +861,9 @@ mit einer Sanktionsverfügung verbunden werden.
 4
 
 Art. 21b * Rückerstattung von unberechtigterweise überwiesenen Leistungen
-Wurde die Leistung aufgrund von Fahrlässigkeit oder Verschulden des Sozialhilfeempfängers überwiesen oder war dieser nicht gutgläubig, kann jederzeit die Rückerstattung der Hilfe verlangt werden, sofern die betreffende
-Person das im Ausführungsreglement festgelegte absolute Existenzminimum behält. Die Rückerstattungsbeträge tragen Zinsen. Die Gemeinde
+Wurde die Leistung aufgrund von Fahrlässigkeit oder Verschulden des
+Sozialhilfeempfängers überwiesen oder war dieser nicht gutgläubig, kann
+jederzeit die Rückerstattung der Hilfe verlangt werden, sofern die betreffende Person das im Ausführungsreglement festgelegte absolute Existenzminimum behält. Die Rückerstattungsbeträge tragen Zinsen. Die Gemeinde
 kann die Rückerstattung verfügen.
 1
 
@@ -952,7 +955,8 @@ d)
 Einheiten, die mit einer besonderen Aufgabe im Bereich der sozialen
 Begleitmassnahmen, der Erziehung, der Verschuldung oder der Vorbeugung des Ausschlusses, beauftragt sind;
 soziale Unternehmungen, die Sozialhilfeempfänger anstellen;
-Organisationen, die mit der Eingliederung und der Betreuung von Sozialhilfeempfängern bei privaten und öffentlichen Arbeitgebern beauftragt sind;
+Organisationen, die mit der Eingliederung und der Betreuung von
+Sozialhilfeempfängern bei privaten und öffentlichen Arbeitgebern beauftragt sind;
 Institutionen, die mit der Unterbringung und Unterstützung von Menschen in grosser Not beauftragt sind.
 
 Art. 25
@@ -1098,9 +1102,43 @@ Charakter gewährt werden, insofern ihre Tätigkeiten dem in Artikel 1 Absatz
 Die Bedingungen und Modalitäten zur Gewährung dieser Leistungen werden durch den Staatsrat festgelegt. *
 3
 
+Art. 34a * Kantonaler Fonds für die soziale und berufliche Integration
+Der Kantonale Fonds für die soziale und berufliche Integration stellt einen
+Spezialfinanzierungsfonds im Sinne von Artikel 9 des Gesetzes über die
+Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle dar.
+1
+
 22
 
 850.1
+2
+
+Die Mittelausstattung des Fonds erfolgt aus:
+
+a)
+b)
+c)
+
+einem Betrag gemäss den dem Kanton zur Verfügung stehenden Mitteln;
+weiteren vom Staatsrat zu beschliessenden Zuweisungen;
+Schenkungen oder Vermächtnissen.
+
+Die Fondsmittel werden zur Finanzierung von Projekten oder Geschäften,
+die im ordentlichen Haushaltsplan nicht enthalten sind und im Zusammenhang mit der sozialen und beruflichen Integration von Sozialhilfebezügern und/oder Menschen mit Behinderung stehen, verwendet.
+3
+
+Der Staatsrat bestimmt das Verwaltungsorgan des Fonds und genehmigt
+dessen Reglement.
+4
+
+Dieses Organ erstellt zuhanden des Staatsrates einen Jahresbericht über
+die Verwaltung des Fonds.
+5
+
+Das Gesetz über die Geschäftsführung und den Finanzhaushalt des
+Kantons und deren Kontrolle ist anwendbar. Das kantonale Finanzinspektorat amtet als Kontrollorgan des Fonds.
+6
+
 7.3 Kostenaufteilung
 Art. 35 *
 
@@ -1118,6 +1156,9 @@ Ausgabenüberschusses, während der Restbetrag zu Lasten derjenigen
 Gemeinden fällt, die durch das betreffende Zentrum versorgt werden.
 1
 
+23
+
+850.1
 8 Schlussbestimmungen
 Art. 36
 Das vorliegende Gesetz hebt dasjenige über die öffentliche Armenpflege
@@ -1134,9 +1175,6 @@ des Inkrafttretens.
 
 Dieses Gesetz ist dem fakultativen Referendum unterstellt.
 
-23
-
-850.1
 T1 Übergangsbestimmung der Änderung vom 17.03.2011 *
 Art. T1-1 *
 Bis zur Änderung des Gesetzes über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche
@@ -2054,6 +2092,7 @@ eingefügt
 16.02.2017
 16.02.2017
 16.02.2017
+12.03.2020
 
 16.02.2017
 16.02.2017
@@ -2070,6 +2109,7 @@ eingefügt
 16.02.2017
 16.02.2017
 16.02.2017
+01.01.2020
 
 Art. 12 Abs. 1
 Art. 12 Abs. 1bis
@@ -2086,6 +2126,7 @@ Art. 19a Abs. 1, d)
 Art. 24 Abs. 2
 Titel T2
 Art. T2-1
+Art. 34a
 
 geändert
 eingefügt
@@ -2100,6 +2141,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -2129,6 +2171,8 @@ BO/Abl. 10/2017
 BO/Abl. 10/2017
 BO/Abl. 10/2017
 BO/Abl. 10/2017
+RO/AGS 2020-065,
+2020-066
 
 850.1
 
@@ -3034,6 +3078,14 @@ Art. 34 Abs. 3
 
 geändert
 
+Art. 34a
+
+12.03.2020
+
+01.01.2020
+
+eingefügt
+
 Art. 35
 Art. 35
 
@@ -3095,6 +3147,8 @@ BO/Abl. 15/2011,
 50/2011
 BO/Abl. 15/2011,
 50/2011
+RO/AGS 2020-065,
+2020-066
 BO/Abl. 28/2010
 BO/Abl. 15/2011,
 50/2011

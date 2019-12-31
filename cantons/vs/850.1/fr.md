@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "fr"
-version: "2017-02-16"
-source: "https://www.lexfind.ch/tolv/192032/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/192038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur l'intégration et l'aide sociale
 (LIAS)
-du 29.03.1996 (état 16.02.2017)
+du 29.03.1996 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 vu les articles 45 et 48 de la Constitution fédérale;
@@ -1133,6 +1133,40 @@ Conseil d'Etat. *
 21
 
 850.1
+Art. 34a * Fonds cantonal pour l’intégration socio-professionnelle
+Le Fonds cantonal pour l’intégration socio-professionnelle est un fonds
+spécial de financement au sens de l’article 9 de la loi sur la gestion et le
+contrôle administratifs et financiers du canton.
+1
+
+2
+
+Le Fonds est alimenté par:
+
+a)
+b)
+c)
+
+un montant selon les disponibilités financières du canton;
+toute autre attribution décidée par le Conseil d’Etat;
+des dons ou legs.
+
+Les ressources du Fonds servent au financement de tout projet ou objet
+non couvert par le budget ordinaire du service et lié à l’intégration socioprofessionnelle des bénéficiaires de l’aide sociale et/ou des personnes en
+situation de handicap.
+3
+
+Le Conseil d’Etat désigne l’organe de gestion du Fonds et approuve le règlement du Fonds.
+4
+
+Cet organe établit, à l’attention du Conseil d’Etat, un rapport comptable
+annuel sur la gestion du Fonds.
+5
+
+Les dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton sont applicables. L’Inspection cantonale des finances
+fonctionne comme organe de contrôle du Fonds.
+6
+
 7.3 Répartition des frais
 Art. 35 *
 
@@ -1144,6 +1178,9 @@ la loi sur l'harmonisation du financement des régimes sociaux et d'insertion
 socioprofessionnelle.
 1
 
+22
+
+850.1
 7.4 Subvention aux centres médicosociaux
 Art. 35a * Répartition des frais
 La participation du canton aux dépenses d'exploitation du secteur social
@@ -1162,11 +1199,8 @@ les dispositions nécessaires; il fixe la date d'entrée en vigueur.
 
 3
 
-22
-
 La présente loi est soumise au référendum facultatif.
 
-850.1
 T1 Disposition transitoire de la modification du 17.03.2011 *
 Art. T1-1 *
 Jusqu'à la modification de la loi sur l'harmonisation du financement des
@@ -1175,6 +1209,9 @@ solde étant pris en charge par les communes desservies par le centre
 concerné.
 1
 
+23
+
+850.1
 T2 Disposition transitoire de la modification du 16.02.2017 *
 Art. T2-1 *
 L'article 24 alinéa 2 dans sa nouvelle teneur s'applique à toutes les
@@ -1186,7 +1223,7 @@ Toutes les dispositions contraires de la loi sur l'intégration et l'aide social
 sont suspendues.
 2
 
-23
+24
 
 850.1
 
@@ -1417,46 +1454,46 @@ Art. 7 al. 1, e)
 
 modifié
 
-24
+BO/Abl. 28/2010
+BO/Abl. 28/2010
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
 
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
-BO/Abl. 15/2011,
-50/2011
+25
 
 850.1
 Décision
@@ -1740,7 +1777,7 @@ BO/Abl. 15/2011,
 BO/Abl. 15/2011,
 50/2011
 
-25
+26
 
 850.1
 Décision
@@ -2024,7 +2061,7 @@ BO/Abl. 15/2011,
 BO/Abl. 15/2011,
 50/2011
 
-26
+27
 
 850.1
 Décision
@@ -2108,6 +2145,7 @@ introduit
 16.02.2017
 16.02.2017
 16.02.2017
+12.03.2020
 
 16.02.2017
 16.02.2017
@@ -2124,6 +2162,7 @@ introduit
 16.02.2017
 16.02.2017
 16.02.2017
+01.01.2020
 
 Art. 12 al. 1
 Art. 12 al. 1bis
@@ -2140,6 +2179,7 @@ Art. 19a al. 1, d)
 Art. 24 al. 2
 Titre T2
 Art. T2-1
+Art. 34a
 
 modifié
 introduit
@@ -2156,6 +2196,7 @@ introduit
 modifié
 introduit
 introduit
+introduit
 
 BO/Abl. 15/2011,
 50/2011
@@ -2186,8 +2227,10 @@ BO/Abl. 10/2017
 BO/Abl. 10/2017
 BO/Abl. 10/2017
 BO/Abl. 10/2017
+RO/AGS 2020-065,
+2020-066
 
-27
+28
 
 850.1
 
@@ -2458,7 +2501,7 @@ Art. 2 al. 1
 
 Art. 2 al. 2
 
-28
+29
 
 850.1
 Elément
@@ -2746,7 +2789,7 @@ BO/Abl. 19/2004
 BO/Abl. 15/2011,
 50/2011
 
-29
+30
 
 850.1
 Elément
@@ -3027,8 +3070,6 @@ Art. 24a
 
 introduit
 
-30
-
 BO/Abl. 15/2011,
 50/2011
 BO/Abl. 10/2017
@@ -3036,6 +3077,8 @@ BO/Abl. 15/2011,
 50/2011
 BO/Abl. 15/2011,
 50/2011
+
+31
 
 850.1
 Elément
@@ -3111,6 +3154,14 @@ Art. 34 al. 3
 
 modifié
 
+Art. 34a
+
+12.03.2020
+
+01.01.2020
+
+introduit
+
 Art. 35
 
 16.06.2010
@@ -3155,6 +3206,8 @@ BO/Abl. 15/2011,
 50/2011
 BO/Abl. 15/2011,
 50/2011
+RO/AGS 2020-065,
+2020-066
 BO/Abl. 28/2010
 
 Art. T1-1
@@ -3177,6 +3230,8 @@ Art. T2-1
 introduit
 introduit
 
+32
+
 BO/Abl. 15/2011,
 50/2011
 BO/Abl. 28/2010
@@ -3186,5 +3241,3 @@ BO/Abl. 15/2011,
 50/2011
 BO/Abl. 10/2017
 BO/Abl. 10/2017
-
-31
