@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/115100/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/115104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerDV)
-vom 06.04.2006 (Stand 01.03.2019)
+vom 06.04.2006 (Stand 01.01.2020)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die
@@ -43,7 +43,7 @@ a*
 Praxis und Integration 1 für den Erwerb von sprachlichen Grundkompetenzen und erste Erfahrungen in der Arbeitswelt (BPI 1),
 a1 * Praxis und Integration 2 für die Erweiterung der Sprachkompetenzen und
 Allgemeinbildung, die zielgerichtete Berufsorientierung und den Berufseinstieg (BPI 2),
-a2 * Praxis und Integration 2 für Erwachsene für die Erweiterung der Sprach kompetenzen und Allgemeinbildung, die zielgerichtete Berufsorientierung
+a2 * Praxis und Integration 2 für Erwachsene für die Erweiterung der Sprachkompetenzen und Allgemeinbildung, die zielgerichtete Berufsorientierung
 und den Berufseinstieg (BPI 2 für Erwachsene),
 1)
 
@@ -1984,7 +1984,7 @@ Art. 70 *
 Qualifikationsverfahren in der Allgemeinbildung
 1. Allgemeines
 1
-Das Qualifikationsverfahren in der Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung1) und nach den folgenden Bestimmungen. *
+Das Qualifikationsverfahren in der Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung 1) und nach den folgenden Bestimmungen. *
 2
 
 Die unterrichtenden Lehrkräfte sind verantwortlich für die Vorbereitung, die
@@ -2065,8 +2065,8 @@ Zuständigkeit
 1
 Die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts
 koordiniert das Qualifikationsverfahren bei nicht formal erworbener Bildung
-zum Erwerb eines eidgenössisch anerkannten Abschlusses. Die Organisationen der Arbeitswelt, die Berufsfachschulen und die Abteilung Weiterbildung und
-höhere Berufsbildung des Mittelschul- und Berufsbildungsamts sind beizuziehen. *
+zum Erwerb eines eidgenössisch anerkannten Abschlusses. Die Organisationen der Arbeitswelt, die Berufsfachschulen und die Abteilung Weiterbildung
+und höhere Berufsbildung des Mittelschul- und Berufsbildungsamts sind beizuziehen. *
 2
 
 Es gelten die Qualitätsvorgaben des Bundes oder die interkantonal vereinbarten Vorgaben.
@@ -2472,8 +2472,8 @@ Art. 91
 1. Mitglieder der KPK und Fachpersonen aus der beruflichen Praxis
 1
 Die Entschädigung für Mitglieder der kantonalen Prüfungskommission (KPK)
-sowie für Fachpersonen aus der beruflichen Praxis beträgt 30 Franken pro
-Stunde. Die Reisezeit wird mitberücksichtigt.
+sowie für Fachpersonen aus der beruflichen Praxis beträgt 45 Franken pro
+Stunde. Die Reisezeit wird mitberücksichtigt. *
 1a
 
 Die Entschädigung für Fachpersonen aus der beruflichen Praxis beträgt 15
@@ -2494,7 +2494,7 @@ Art. 92
 
 2. Chefexpertinnen und Chefexperten sowie Expertinnen und Experten
 1
-Die Entschädigung der Chefexpertinnen und Chefexperten sowie der Expertinnen und Experten beträgt 30 Franken pro Stunde. Die Reisezeit wird mitberücksichtigt.
+Die Entschädigung der Chefexpertinnen und Chefexperten sowie der Expertinnen und Experten beträgt 45 Franken pro Stunde. Die Reisezeit wird mitberücksichtigt. *
 2
 
 Die Chefexpertinnen und Chefexperten erhalten für erweiterte Aufgaben,
@@ -5015,6 +5015,8 @@ Beschluss
 25.01.2019
 25.01.2019
 25.01.2019
+04.12.2019
+04.12.2019
 
 435.111.1
 Inkrafttreten
@@ -5023,6 +5025,8 @@ Inkrafttreten
 01.03.2019
 01.03.2019
 01.03.2019
+01.01.2020
+01.01.2020
 
 Element
 Art. 77 Abs. 3
@@ -5030,6 +5034,8 @@ Art. 79 Abs. 2, e
 Art. 91 Abs. 1a
 Art. 92a
 Art. 95 Abs. 2
+Art. 91 Abs. 1
+Art. 92 Abs. 1
 
 Änderung
 geändert
@@ -5037,6 +5043,8 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 19-007
@@ -5044,6 +5052,8 @@ BAG-Fundstelle
 19-007
 19-007
 19-007
+19-085
+19-085
 
 435.111.1
 
@@ -7124,7 +7134,9 @@ Titel 6.3
 Titel 6.3
 Art. 90
 Art. 90
+Art. 91 Abs. 1
 Art. 91 Abs. 1a
+Art. 92 Abs. 1
 Art. 92 Abs. 2
 Art. 92 Abs. 3
 Art. 92 Abs. 4
@@ -7140,8 +7152,6 @@ Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
-Titel T3
-Art. T3-1
 
 435.111.1
 Beschluss
@@ -7229,7 +7239,9 @@ BAG-Fundstelle
 06.02.2018
 12.12.2014
 06.02.2018
+04.12.2019
 25.01.2019
+04.12.2019
 01.05.2015
 01.05.2015
 01.05.2015
@@ -7245,8 +7257,6 @@ BAG-Fundstelle
 27.05.2011
 18.06.2013
 18.06.2013
-12.12.2014
-12.12.2014
 
 01.08.2011
 01.08.2011
@@ -7257,7 +7267,9 @@ BAG-Fundstelle
 01.02.2018
 01.01.2015
 01.02.2018
+01.01.2020
 01.03.2019
+01.01.2020
 01.07.2015
 01.07.2015
 01.07.2015
@@ -7273,8 +7285,6 @@ BAG-Fundstelle
 01.08.2011
 01.08.2013
 01.08.2013
-01.01.2015
-01.01.2015
 
 geändert
 geändert
@@ -7285,19 +7295,19 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -7313,7 +7323,9 @@ eingefügt
 18-014
 15-8
 18-014
+19-085
 19-007
+19-085
 15-39
 15-39
 15-39
@@ -7329,11 +7341,11 @@ eingefügt
 11-87
 13-57
 13-57
-15-8
-15-8
 
 435.111.1
 Element
+Titel T3
+Art. T3-1
 Titel T4
 Art. T4-1
 Anhang 1
@@ -7343,6 +7355,8 @@ Anhang 3
 
 68
 Beschluss
+12.12.2014
+12.12.2014
 01.05.2015
 01.05.2015
 27.05.2011
@@ -7351,6 +7365,8 @@ Beschluss
 01.05.2015
 
 Inkrafttreten
+01.01.2015
+01.01.2015
 01.07.2015
 01.07.2015
 01.08.2011
@@ -7361,12 +7377,16 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 aufgehoben
 Inhalt geändert
 Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
+15-8
+15-8
 15-39
 15-39
 11-87
