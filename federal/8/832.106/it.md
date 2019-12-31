@@ -4,8 +4,8 @@ sr: "832.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/836"
 title: "Ordinanza del DFI del 25 novembre 2015 sulle regioni di premio"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/836/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-836-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/836/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-836-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle regioni di premio
 
 832.106
 
-del 25 novembre 2015 (Stato 1° gennaio 2019)
+del 25 novembre 2015 (Stato 1° gennaio 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 61 capoverso 2bis della legge federale del 18 marzo 19941
@@ -123,8 +123,8 @@ Dittingen
 
 2
 
-Nuovo testo giusta il n. I dell’O del DFI del 14 set. 2018, in vigore dal 1° gen. 2019
-(RU 2018 3749).
+Nuovo testo giusta il n. I dell’O del DFI del 30 ago. 2019, in vigore dal 1° gen. 2020
+(RU 2019 2839).
 
 832.106
 
@@ -337,9 +337,9 @@ Crésuz
 Cugy (FR)
 Delley-Portalban
 Düdingen
-Echarlens
-Ecublens (FR)
-Ependes (FR)
+Écharlens
+Écublens (FR)
+Épendes (FR)
 Estavayer
 Ferpicloz
 Fétigny
@@ -1195,18 +1195,18 @@ Dompierre (VD)
 Donneloye
 Duillier
 Dully
-Echallens
-Echandens
-Echichens
-Eclépens
-Ecublens (VD)
-Epalinges
-Ependes (VD)
+Échallens
+Échandens
+Échichens
+Éclépens
+Écublens (VD)
+ÉEpalinges
+Épendes (VD)
 Essertes
 Essertines-sur-Rolle
 Essertines-sur-Yverdon
-Etagnières
-Etoy
+Étagnières
+Étoy
 Eysins
 Faoug
 Féchy
@@ -1743,8 +1743,8 @@ Eisten
 Embd
 Ergisch
 Ernen
-Evionnaz
-Evolène
+Évionnaz
+Évolène
 Ferden
 Fiesch
 Fieschertal
@@ -2157,7 +2157,7 @@ Erlach
 Erlenbach im Simmental
 Ersigen
 Eschert
-Evilard
+Évilard
 Fahrni
 Farnern
 Ferenbalm
@@ -2170,7 +2170,6 @@ Frutigen
 Gals
 Gampelen
 Gerzensee
-Golaten
 Gondiswil
 Graben
 Grandval
@@ -2191,6 +2190,7 @@ Hasliberg
 Häutligen
 Heiligenschwendi
 Heimberg
+Heimenhausen
 
 2
 3
@@ -2209,7 +2209,6 @@ Heimberg
 2
 2
 2
-2
 3
 3
 2
@@ -2230,6 +2229,7 @@ Heimberg
 2
 2
 2
+3
 
 26
 
@@ -2242,7 +2242,6 @@ Comuni
 Regione di
 premio
 
-Heimenhausen
 Heimiswil
 Hellsau
 Herbligen
@@ -2280,8 +2279,8 @@ Kirchenthurnen
 Kirchlindach
 Köniz
 Konolfingen
+Koppigen
 
-3
 2
 2
 2
@@ -2318,6 +2317,7 @@ Konolfingen
 2
 1
 1
+2
 2
 27
 
@@ -2330,7 +2330,6 @@ Comuni
 Regione di
 premio
 
-Koppigen
 Krattigen
 Krauchthal
 Kriechenwil
@@ -2368,8 +2367,8 @@ Melchnau
 Merzligen
 Mirchel
 Mont-Tramelan
+Moosseedorf
 
-2
 3
 2
 2
@@ -2404,6 +2403,7 @@ Mont-Tramelan
 2
 3
 3
+2
 2
 2
 2
@@ -2419,13 +2419,12 @@ Comuni
 Regione di
 premio
 
-Moosseedorf
 Mörigen
 Mötschwil
 Moutier
 Mühleberg
 Mühlethurnen
-Münchenbuchse
+Münchenbuchsee
 Münchenwiler
 Münsingen
 Müntschemier
@@ -2457,6 +2456,7 @@ Orpund
 Orvin
 Ostermundigen
 Perrefitte
+Péry-La Heutte
 
 2
 2
@@ -2467,7 +2467,6 @@ Perrefitte
 2
 2
 2
-2
 1
 2
 2
@@ -2495,6 +2494,7 @@ Perrefitte
 2
 2
 1
+2
 2
 29
 
@@ -2507,7 +2507,6 @@ Comuni
 Regione di
 premio
 
-Péry-La Heutte
 Petit-Val
 Pieterlen
 Plateau de Diesse
@@ -2545,6 +2544,7 @@ Saanen
 Safnern
 Saicourt
 Saint-Imier
+Sauge
 
 2
 2
@@ -2555,7 +2555,6 @@ Saint-Imier
 2
 2
 2
-2
 3
 3
 2
@@ -2581,6 +2580,7 @@ Saint-Imier
 2
 3
 3
+2
 2
 2
 2
@@ -2596,7 +2596,6 @@ Comuni
 Regione di
 premio
 
-Sauge
 Saules (BE)
 Saxeten
 Schangnau
@@ -2634,8 +2633,8 @@ Thierachern
 Thörigen
 Thun
 Thunstetten
+Toffen
 
-2
 2
 3
 3
@@ -2673,6 +2672,7 @@ Thunstetten
 3
 2
 3
+2
 31
 
 832.106
@@ -2684,7 +2684,6 @@ Comuni
 Regione di
 premio
 
-Toffen
 Trachselwald
 Tramelan
 Treiten
@@ -2722,8 +2721,8 @@ Wilderswil
 Wiler bei Utzenstorf
 Wileroltigen
 Willadingen
+Wimmis
 
-2
 3
 2
 2
@@ -2761,6 +2760,7 @@ Willadingen
 2
 2
 2
+3
 
 32
 
@@ -2773,7 +2773,6 @@ Comuni
 Regione di
 premio
 
-Wimmis
 Wohlen bei Bern
 Wolfisberg
 Worb
@@ -2788,7 +2787,6 @@ Zuzwil (BE)
 Zweisimmen
 Zwieselberg
 
-3
 1
 3
 2
@@ -2828,6 +2826,7 @@ Cazis
 Celerina/Schlarigna
 Chur
 Churwalden
+Conters im Prättigau
 
 3
 3
@@ -2848,6 +2847,7 @@ Churwalden
 2
 1
 1
+2
 33
 
 832.106
@@ -2859,7 +2859,6 @@ Comuni
 Regione di
 premio
 
-Conters im Prättigau
 Davos
 Disentis/Mustér
 Domat/Ems
@@ -2892,14 +2891,14 @@ Lumnezia
 Luzein
 Madulain
 Maienfeld
-Maladers
 Malans
 Masein
 Mathon
 Medel (Lucmagn)
+Mesocco
+Obersaxen Mundaun
 
 2
-2
 3
 2
 3
@@ -2931,10 +2930,11 @@ Medel (Lucmagn)
 2
 2
 2
-1
 2
 3
 3
+3
+1
 3
 
 34
@@ -2948,8 +2948,6 @@ Comuni
 Regione di
 premio
 
-Mesocco
-Obersaxen Mundaun
 Pontresina
 Poschiavo
 Rhäzüns
@@ -2986,9 +2984,9 @@ Trin
 Trun
 Tschappina
 Tschiertschen-Praden
+Tujetsch
+Untervaz
 
-1
-3
 2
 2
 2
@@ -3025,6 +3023,8 @@ Tschiertschen-Praden
 3
 3
 1
+3
+2
 35
 
 832.106
@@ -3036,8 +3036,6 @@ Comuni
 Regione di
 premio
 
-Tujetsch
-Untervaz
 Urmein
 Val Müstair
 Vals
@@ -3048,8 +3046,6 @@ Zillis-Reischen
 Zizers
 Zuoz
 
-3
-2
 3
 2
 3
@@ -3088,6 +3084,8 @@ Emmen
 Entlebuch
 Ermensee
 Eschenbach (LU)
+Escholzmatt-Marbach
+Ettiswil
 
 2
 3
@@ -3108,6 +3106,8 @@ Eschenbach (LU)
 3
 2
 1
+3
+3
 3
 3
 3
@@ -3123,8 +3123,6 @@ Comuni
 Regione di
 premio
 
-Escholzmatt-Marbach
-Ettiswil
 Fischbach
 Flühli
 Gettnau
@@ -3161,6 +3159,8 @@ Reiden
 Rickenbach (LU)
 Roggliswil
 Römerswil
+Romoos
+Root
 
 3
 3
@@ -3177,8 +3177,6 @@ Römerswil
 3
 3
 3
-3
-3
 1
 3
 3
@@ -3200,6 +3198,8 @@ Römerswil
 3
 3
 3
+3
+2
 37
 
 832.106
@@ -3211,8 +3211,6 @@ Comuni
 Regione di
 premio
 
-Romoos
-Root
 Rothenburg
 Ruswil
 Schenkon
@@ -3235,8 +3233,6 @@ Willisau
 Wolhusen
 Zell (LU)
 
-3
-2
 2
 2
 2
@@ -3275,6 +3271,8 @@ Benken (SG)
 Berg (SG)
 Berneck
 Buchs (SG)
+Bütschwil-Ganterschwil
+Degersheim
 
 3
 2
@@ -3286,6 +3284,8 @@ Buchs (SG)
 2
 3
 2
+3
+3
 
 38
 
@@ -3298,8 +3298,6 @@ Comuni
 Regione di
 premio
 
-Bütschwil-Ganterschwil
-Degersheim
 Diepoldsau
 Ebnat-Kappel
 Eggersriet
@@ -3336,11 +3334,11 @@ Oberuzwil
 Pfäfers
 Quarten
 Rapperswil-Jona
+Rebstein
+Rheineck
 
 3
 3
-3
-3
 2
 3
 2
@@ -3374,6 +3372,8 @@ Rapperswil-Jona
 2
 2
 2
+2
+3
 2
 39
 
@@ -3386,8 +3386,6 @@ Comuni
 Regione di
 premio
 
-Rebstein
-Rheineck
 Rorschach
 Rorschacherberg
 Rüthi (SG)
@@ -3416,8 +3414,6 @@ Wildhaus-Alt St. Johann
 Wittenbach
 Zuzwil (SG)
 
-3
-2
 2
 2
 3
@@ -3456,9 +3452,13 @@ Adlikon
 Adliswil
 Aesch (ZH)
 Aeugst am Albis
+Affoltern am Albis
+Altikon
 
 3
 2
+3
+3
 3
 3
 
@@ -3473,8 +3473,6 @@ Comuni
 Regione di
 premio
 
-Affoltern am Albis
-Altikon
 Andelfingen
 Bachenbülach
 Bachs
@@ -3511,6 +3509,8 @@ Elsau
 Embrach
 Erlenbach (ZH)
 Fällanden
+Fehraltorf
+Feuerthalen
 
 3
 3
@@ -3534,8 +3534,6 @@ Fällanden
 3
 3
 3
-3
-3
 2
 2
 3
@@ -3550,6 +3548,8 @@ Fällanden
 3
 2
 2
+3
+3
 41
 
 832.106
@@ -3561,8 +3561,6 @@ Comuni
 Regione di
 premio
 
-Fehraltorf
-Feuerthalen
 Fischenthal
 Flaach
 Flurlingen
@@ -3586,7 +3584,6 @@ Horgen
 Höri
 Humlikon
 Hüntwangen
-Hütten
 Hüttikon
 Illnau-Effretikon
 Kappel am Albis
@@ -3599,6 +3596,9 @@ Langnau am Albis
 Laufen-Uhwiesen
 Lindau
 Lufingen
+Männedorf
+Marthalen
+Maschwanden
 
 3
 3
@@ -3607,8 +3607,6 @@ Lufingen
 3
 3
 3
-3
-3
 2
 3
 3
@@ -3628,7 +3626,6 @@ Lufingen
 3
 3
 3
-3
 2
 3
 2
@@ -3636,6 +3633,9 @@ Lufingen
 2
 3
 3
+3
+3
+2
 3
 3
 
@@ -3650,9 +3650,6 @@ Comuni
 Regione di
 premio
 
-Männedorf
-Marthalen
-Maschwanden
 Maur
 Meilen
 Mettmenstetten
@@ -3688,11 +3685,11 @@ Rorbas
 Rümlang
 Rüschlikon
 Russikon
+Rüti (ZH)
+Schlatt (ZH)
+Schleinikon
 
 2
-3
-3
-2
 2
 3
 2
@@ -3725,6 +3722,9 @@ Russikon
 3
 3
 2
+3
+3
+3
 3
 3
 43
@@ -3738,12 +3738,8 @@ Comuni
 Regione di
 premio
 
-Rüti (ZH)
-Schlatt (ZH)
-Schleinikon
 Schlieren
 Schöfflisdorf
-Schönenberg (ZH)
 Schwerzenbach
 Seegräben
 Seuzach
@@ -3776,12 +3772,12 @@ Wettswil am Albis
 Wetzikon (ZH)
 Wiesendangen
 Wil (ZH)
+Wila
+Wildberg
+Winkel
+Winterthur
 
-3
-3
-3
 2
-3
 3
 2
 3
@@ -3815,6 +3811,10 @@ Wil (ZH)
 3
 3
 3
+3
+3
+3
+2
 
 44
 
@@ -3827,19 +3827,11 @@ Comuni
 Regione di
 premio
 
-Wila
-Wildberg
-Winkel
-Winterthur
 Zell (ZH)
 Zollikon
 Zumikon
 Zürich
 
-3
-3
-3
-2
 3
 2
 2
