@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)"
 short: "DBG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20190101-de-pdf-a-1.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Bundesgesetz
 642.11
 
 (DBG)
-vom 14. Dezember 1990 (Stand am 1. Januar 2019)
+vom 14. Dezember 1990 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 41ter und 42quinquies der Bundesverfassung1,2
+gestützt auf die Artikel 128 und 129 der Bundesverfassung1,2
 nach Einsicht in eine Botschaft des Bundesrates vom 25. Mai 19833,
 beschliesst:
 
@@ -49,12 +49,9 @@ Die direkte Bundessteuer wird von den Kantonen unter Aufsicht des Bundes veranla
 
 AS 1991 1184
 1
-[BS 1 3; AS 1971 907, 1975 1205, 1977 1849 1982 138, 1994 258 263 265 267].
-Den genannten Bestimmungen entsprechen heute Art. 128 und 129 der BV vom
-18. April 1999 (SR 101).
+SR 101
 2
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 324; BBl 1999 5966).
+Fassung gemäss Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 3
 BBl 1983 III 1
 4
@@ -484,6 +481,10 @@ Art. 16
 
 Einkommenssteuer unterliegen alle wiederkehrenden und einmaligen Einkünfte.
 
+2 Als Einkommen gelten auch Naturalbezüge jeder Art, insbesondere freie Verpfle-
+
+gung und Unterkunft sowie der Wert selbstverbrauchter Erzeugnisse und Waren des
+eigenen Betriebes; sie werden nach ihrem Marktwert bemessen.
 17
 
 18
@@ -511,10 +512,6 @@ Direkte Bundessteuer. BG
 
 642.11
 
-2 Als Einkommen gelten auch Naturalbezüge jeder Art, insbesondere freie Verpfle-
-
-gung und Unterkunft sowie der Wert selbstverbrauchter Erzeugnisse und Waren des
-eigenen Betriebes; sie werden nach ihrem Marktwert bemessen.
 3 Die Kapitalgewinne aus der Veräusserung von Privatvermögen sind steuerfrei.
 
 2. Abschnitt: Unselbständige Erwerbstätigkeit
@@ -522,9 +519,7 @@ Art. 17
 
 Grundsatz22
 
-1 Steuerbar
-
-sind alle Einkünfte aus privatrechtlichem oder öffentlich-rechtlichem
+1 Steuerbar sind alle Einkünfte aus privatrechtlichem oder öffentlich-rechtlichem
 Arbeitsverhältnis mit Einschluss der Nebeneinkünfte wie Entschädigungen für
 Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke,
 Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile.23
@@ -554,26 +549,7 @@ Optionen auf den Erwerb von Beteiligungen nach Buchstabe a.
 2 Als
 
 unechte Mitarbeiterbeteiligung gelten Anwartschaften auf blosse Bargeldabfindungen.
-
-22
-23
-24
-
-25
-
-Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-Eingefügt durch Ziff. I 1 des BG vom 27. Sept. 2013 über die steuerliche Behandlung
-der berufsorientierten Aus- und Weiterbildungskosten, in Kraft seit 1. Jan. 2016
-(AS 2014 1105; BBl 2011 2607).
-Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-
-9
-
-642.11
 Art. 17b26
-
-Steuern
 
 Einkünfte aus echten Mitarbeiterbeteiligungen
 
@@ -582,6 +558,27 @@ Einkünfte aus echten Mitarbeiterbeteiligungen
 nicht börsenkotierten Optionen, sind im Zeitpunkt des Erwerbs als Einkommen aus
 unselbstständiger Erwerbstätigkeit steuerbar. Die steuerbare Leistung entspricht
 deren Verkehrswert vermindert um einen allfälligen Erwerbspreis.
+22
+23
+24
+
+25
+26
+
+Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
+Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
+Eingefügt durch Ziff. I 1 des BG vom 27. Sept. 2013 über die steuerliche Behandlung
+der berufsorientierten Aus- und Weiterbildungskosten, in Kraft seit 1. Jan. 2016
+(AS 2014 1105; BBl 2011 2607).
+Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
+Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
+
+9
+
+642.11
+
+Steuern
+
 2 Bei Mitarbeiteraktien sind für die Berechnung der steuerbaren Leistung Sperrfristen
 
 mit einem Diskont von 6 Prozent pro Sperrjahr auf deren Verkehrswert zu berücksichtigen. Dieser Diskont gilt längstens für zehn Jahre.
@@ -616,25 +613,27 @@ Forstwirtschaftsbetrieb, aus einem freien Beruf sowie aus jeder anderen selbstä
 2 Zu den Einkünften aus selbstständiger Erwerbstätigkeit zählen auch alle Kapital-
 
 gewinne aus Veräusserung, Verwertung oder buchmässiger Aufwertung von Geschäftsvermögen. Der Veräusserung gleichgestellt ist die Überführung von Geschäftsvermögen in das Privatvermögen oder in ausländische Betriebe oder Betriebsstätten. Als Geschäftsvermögen gelten alle Vermögenswerte, die ganz oder
-vorwiegend der selbstständigen Erwerbstätigkeit dienen; Gleiches gilt für Beteiligungen von mindestens 20 Prozent am Grund- oder Stammkapital einer Kapitalge26
+vorwiegend der selbstständigen Erwerbstätigkeit dienen; Gleiches gilt für Beteiligungen von mindestens 20 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft, sofern der Eigentümer sie im Zeitpunkt des Erwerbs
+zum Geschäftsvermögen erklärt. Artikel 18b bleibt vorbehalten.29
+3 Für Steuerpflichtige, die eine ordnungsgemässe Buchhaltung führen, gilt Artikel 58
+
+sinngemäss.
+
 27
 28
+29
 
 10
 
 Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
 Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
+Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 2893; BBl 2005 4733).
 
 Direkte Bundessteuer. BG
 
 642.11
 
-sellschaft oder Genossenschaft, sofern der Eigentümer sie im Zeitpunkt des Erwerbs
-zum Geschäftsvermögen erklärt. Artikel 18b bleibt vorbehalten.29
-3 Für Steuerpflichtige, die eine ordnungsgemässe Buchhaltung führen, gilt Artikel 58
-
-sinngemäss.
 4 Die Gewinne aus der Veräusserung von land- und forstwirtschaftlichen Grund-
 
 stücken werden den steuerbaren Einkünften nur bis zur Höhe der Anlagekosten zugerechnet.
@@ -665,38 +664,40 @@ des Geschäftsvermögens
 
 Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen sowie Gewinne aus der Veräusserung solcher
 Beteiligungsrechte sind nach Abzug des zurechenbaren Aufwandes im Umfang von
-50 Prozent steuerbar, wenn diese Beteiligungsrechte mindestens 10 Prozent des
-Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.
+70 Prozent steuerbar, wenn diese Beteiligungsrechte mindestens 10 Prozent des
+Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.32
 2 Die
 
 Teilbesteuerung auf Veräusserungsgewinnen wird nur gewährt, wenn die
 veräusserten Beteiligungsrechte mindestens ein Jahr im Eigentum der steuerpflichtigen Person oder des Personenunternehmens waren.
-
-29
-30
-31
-
-Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 2893; BBl 2005 4733).
-Eingefügt durch Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
-in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
-Eingefügt durch Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 2893; BBl 2005 4733).
-
-11
-
-642.11
 Art. 19
 
-Steuern
-
-Umstrukturierungen32
+Umstrukturierungen33
 
 1 Stille Reserven einer Personenunternehmung (Einzelunternehmen, Personengesell-
 
 schaft) werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung
-oder Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz fortbesteht und die bisher für die Einkommenssteuer massgeblichen Werte übernommen
-werden:33
+oder Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz fort30
+31
+32
+33
+
+Eingefügt durch Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
+in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
+Eingefügt durch Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 2893; BBl 2005 4733).
+Fassung gemäss Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+Fassung gemäss Anhang Ziff. 7 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+
+11
+
+642.11
+
+Steuern
+
+besteht und die bisher für die Einkommenssteuer massgeblichen Werte übernommen
+werden:34
 a.
 
 bei der Übertragung von Vermögenswerten auf eine andere Personenunternehmung;
@@ -708,13 +709,13 @@ bei der Übertragung eines Betriebs oder eines Teilbetriebs auf eine juristische
 c.
 
 beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich
-von Umstrukturierungen im Sinne von Artikel 61 Absatz 1 oder von fusionsähnlichen Zusammenschlüssen.34
+von Umstrukturierungen im Sinne von Artikel 61 Absatz 1 oder von fusionsähnlichen Zusammenschlüssen.35
 
 2 Bei einer Umstrukturierung nach Absatz 1 Buchstabe b werden die übertragenen
 
 stillen Reserven im Verfahren nach den Artikeln 151–153 nachträglich besteuert,
 soweit während den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungsoder Mitgliedschaftsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden Preis veräussert werden; die juristische Person kann in diesem Fall
-entsprechende, als Gewinn versteuerte stille Reserven geltend machen.35
+entsprechende, als Gewinn versteuerte stille Reserven geltend machen.36
 3 Die Absätze 1 und 2 gelten sinngemäss für Unternehmen, die im Gesamthandver-
 
 hältnis betrieben werden.
@@ -722,26 +723,30 @@ hältnis betrieben werden.
 4. Abschnitt: Bewegliches Vermögen
 Art. 20
 
-Grundsatz36
+Grundsatz37
 
 1 Steuerbar sind die Erträge aus beweglichem Vermögen, insbesondere:
 
-a.37 Zinsen aus Guthaben, einschliesslich ausbezahlter Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie im Erlebensfall oder bei
+a.38 Zinsen aus Guthaben, einschliesslich ausbezahlter Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie im Erlebensfall oder bei
 Rückkauf, ausser wenn diese Kapitalversicherungen der Vorsorge dienen.
 Als der Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab
 dem vollendeten 60. Altersjahr des Versicherten auf Grund eines mindestens
-32
-33
+fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres
+begründet wurde. In diesem Fall ist die Leistung steuerfrei;
+b.
 
 34
+
 35
 36
 37
+38
 
 12
 
-Fassung gemäss Anhang Ziff. 7 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit
+überwiegender Einmalverzinsung (globalverzinsliche Obligationen, DiskontObligationen), die dem Inhaber anfallen,
+
 Fassung gemäss Anhang Ziff. 7 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit
 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 Fassung gemäss Anhang Ziff. 7 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
@@ -757,22 +762,15 @@ Direkte Bundessteuer. BG
 
 642.11
 
-fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres
-begründet wurde. In diesem Fall ist die Leistung steuerfrei;
-b.
-
-Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit
-überwiegender Einmalverzinsung (globalverzinsliche Obligationen, DiskontObligationen), die dem Inhaber anfallen,
-
-c.38 Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile
+c.39 Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile
 aus Beteiligungen aller Art (einschliesslich Gratisaktien, Gratisnennwerterhöhungen u. dgl.). Ein bei der Rückgabe von Beteiligungsrechten im Sinne
-von Artikel 4a des Bundesgesetzes vom 13. Oktober 196539 über die Verrechnungssteuer (VStG) an die Kapitalgesellschaft oder Genossenschaft erzielter Liquidationsüberschuss gilt in dem Jahre als realisiert, in welchem die
+von Artikel 4a des Bundesgesetzes vom 13. Oktober 196540 über die Verrechnungssteuer (VStG) an die Kapitalgesellschaft oder Genossenschaft erzielter Liquidationsüberschuss gilt in dem Jahre als realisiert, in welchem die
 Verrechnungssteuerforderung entsteht (Art. 12 Abs. 1 und 1bis VStG); Absatz 1bis bleibt vorbehalten;
 d.
 
 Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung beweglicher Sachen oder nutzbarer Rechte;
 
-e.40 Einkünfte aus Anteilen an kollektiven Kapitalanlagen, soweit die Gesamterträge die Erträge aus direktem Grundbesitz übersteigen;
+e.41 Einkünfte aus Anteilen an kollektiven Kapitalanlagen, soweit die Gesamterträge die Erträge aus direktem Grundbesitz übersteigen;
 f.
 
 Einkünfte aus immateriellen Gütern.
@@ -780,28 +778,27 @@ Einkünfte aus immateriellen Gütern.
 1bis Dividenden,
 
 Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile
-aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen (einschliesslich Gratisaktien, Gratisnennwerterhöhungen u. dgl.) sind im Umfang von 60 Prozent steuerbar, wenn diese
-Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer
-Kapitalgesellschaft oder Genossenschaft darstellen.41
+aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen (einschliesslich Gratisaktien, Gratisnennwerterhöhungen u. dgl.) sind im Umfang von 70 Prozent steuerbar, wenn diese Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer
+Kapitalgesellschaft oder Genossenschaft darstellen.42
 2 Der Erlös aus Bezugsrechten gilt nicht als Vermögensertrag, sofern sie zum Privat-
 
 vermögen des Steuerpflichtigen gehören.
-3 Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen, die von den Inhabern
+3 Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen (Reserven aus Kapi-
 
-der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird
-gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital.42
-Art. 20a43
+taleinlagen), die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember
+1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grundoder Stammkapital. Absatz 4 bleibt vorbehalten.43
+4 Schüttet eine Kapitalgesellschaft oder Genossenschaft, die an einer schweizeri-
 
-Besondere Fälle
+schen Börse kotiert ist, bei der Rückzahlung von Reserven aus Kapitaleinlagen nach
+Absatz 3 nicht mindestens im gleichen Umfang übrige Reserven aus, so ist die
+Rückzahlung im Umfang der halben Differenz zwischen der Rückzahlung und der
+Ausschüttung der übrigen Reserven steuerbar, höchstens aber im Umfang der in der
 
-1 Als Ertrag aus beweglichem Vermögen im Sinne von Artikel 20 Absatz 1 Buchsta-
-
-be c gilt auch:
-38
 39
 40
 41
 42
+
 43
 
 Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
@@ -809,12 +806,14 @@ in Kraft seit 1. Jan. 2009 (AS 2008 2893; BBl 2005 4733).
 SR 642.21
 Fassung gemäss Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
-Eingefügt durch Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 2893; BBl 2005 4733).
-Eingefügt durch Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
-in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
-Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über dringende Anpassungen bei der
-Unternehmensbesteuerung, in Kraft seit 1. Jan. 2007 (AS 2006 4883; BBl 2005 4733).
+Eingefügt durch Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007
+(AS 2008 2893; BBl 2005 4733). Fassung gemäss Ziff. I 2 des BG vom 28. Sept. 2018
+über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020
+(AS 2019 2395 2413; BBl 2018 2527).
+Eingefügt durch Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007
+(AS 2008 2893; BBl 2005 4733). Fassung gemäss Ziff. I 2 des BG vom 28. Sept. 2018
+über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020
+(AS 2019 2395 2413; BBl 2018 2527).
 
 13
 
@@ -822,26 +821,77 @@ Unternehmensbesteuerung, in Kraft seit 1. Jan. 2007 (AS 2006 4883; BBl 2005 4733
 
 Steuern
 
+Gesellschaft vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven.44
+5 Absatz 4 ist nicht anwendbar auf Reserven aus Kapitaleinlagen:
+
 a.
+
+die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach Artikel 61 Absatz 1 Buchstaben c oder
+durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft nach Artikel 61 Absatz 1 Buchstabe d nach dem 24. Februar
+2008 entstanden sind;
+
+b.
+
+die im Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung
+nach Artikel 61 Absatz 1 Buchstabe b und Absatz 3 oder der Verlegung des
+Sitzes oder der tatsächlichen Verwaltung nach dem 24. Februar 2008 bereits
+in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden
+waren;
+
+c.
+
+im Falle der Liquidation der Kapitalgesellschaft oder Genossenschaft.45
+
+6 Die Absätze 4 und 5 gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die
+
+für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet
+werden.46
+7 Entspricht bei der Rückgabe von Beteiligungsrechten an einer Kapitalgesellschaft
+
+oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, die Rückzahlung
+der Reserven aus Kapitaleinlagen nicht mindestens der Hälfte des erhaltenen Liquidationsüberschusses, so vermindert sich der steuerbare Anteil dieses Liquidationsüberschusses um die halbe Differenz zwischen diesem Anteil und der Rückzahlung,
+höchstens aber im Umfang der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen.47
+Art. 20a48
+
+Besondere Fälle
+
+1 Als Ertrag aus beweglichem Vermögen im Sinne von Artikel 20 Absatz 1 Buchsta-
+
+be c gilt auch:
+a.
+
+44
+45
+46
+47
+48
+
+14
 
 der Erlös aus dem Verkauf einer Beteiligung von mindestens 20 Prozent am
 Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus
 dem Privatvermögen in das Geschäftsvermögen einer anderen natürlichen
 oder einer juristischen Person, soweit innert fünf Jahren nach dem Verkauf,
-unter Mitwirkung des Verkäufers, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich ausschüttungsfähig war; dies gilt sinngemäss auch, wenn innert
+unter Mitwirkung des Verkäufers, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits vorhanden und handelsEingefügt durch Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über dringende Anpassungen bei der
+Unternehmensbesteuerung, in Kraft seit 1. Jan. 2007 (AS 2006 4883; BBl 2005 4733).
+
+Direkte Bundessteuer. BG
+
+642.11
+
+rechtlich ausschüttungsfähig war; dies gilt sinngemäss auch, wenn innert
 fünf Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen
 oder Beteiligungen von insgesamt mindestens 20 Prozent verkauft werden;
 ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls im Verfahren
 nach den Artikeln 151 Absatz 1, 152 und 153 nachträglich besteuert;
-
-b.
-
-der Erlös aus der Übertragung einer Beteiligung von mindestens 5 Prozent
-am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft
-aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder
-Einbringer nach der Übertragung zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung den Nennwert der
-übertragenen Beteiligung übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
-
+b.49 der Erlös aus der Übertragung einer Beteiligung am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die
+gesamthaft erhaltene Gegenleistung die Summe aus dem Nennwert der übertragenen Beteiligung und den Reserven aus Kapitaleinlagen nach Artikel 20
+Absätze 3–7 übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte
+die Übertragung gemeinsam vornehmen.
 2 Mitwirkung im Sinne von Absatz 1 Buchstabe a liegt vor, wenn der Verkäufer
 
 weiss oder wissen muss, dass der Gesellschaft zwecks Finanzierung des Kaufpreises
@@ -873,11 +923,15 @@ Bodens.
 
 Festsetzung des Eigenmietwertes erfolgt unter Berücksichtigung der ortsüblichen Verhältnisse und der tatsächlichen Nutzung der am Wohnsitz selbstbewohnten Liegenschaft.
 
-14
+49
 
-Direkte Bundessteuer. BG
+Fassung gemäss Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+
+15
 
 642.11
+
+Steuern
 
 6. Abschnitt: Einkünfte aus Vorsorge
 Art. 22
@@ -888,7 +942,7 @@ der gebundenen Selbstvorsorge, mit Einschluss der Kapitalabfindungen und Rückza
 2 Als Einkünfte aus der beruflichen Vorsorge gelten insbesondere Leistungen aus
 
 Vorsorgekassen, aus Spar- und Gruppenversicherungen sowie aus Freizügigkeitspolicen.
-3 Leibrenten sowie Einkünfte aus Verpfründung sind zu 40 Prozent steuerbar.44
+3 Leibrenten sowie Einkünfte aus Verpfründung sind zu 40 Prozent steuerbar.50
 4 Artikel 24 Buchstabe b bleibt vorbehalten.
 
 7. Abschnitt: Übrige Einkünfte
@@ -910,7 +964,7 @@ d.
 
 Entschädigungen für die Nichtausübung eines Rechtes;
 
-e.45 …
+e.51 …
 f.
 
 Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhält, sowie Unterhaltsbeiträge, die ein
@@ -921,8 +975,10 @@ Art. 24
 Steuerfrei sind:
 a.
 
-44
-45
+50
+51
+
+16
 
 der Vermögensanfall infolge Erbschaft, Vermächtnis, Schenkung oder güterrechtlicher Auseinandersetzung;
 Fassung gemäss Ziff. I 5 des BG vom 19. März 1999 über das Stabilisierungsprogramm
@@ -930,11 +986,9 @@ Fassung gemäss Ziff. I 5 des BG vom 19. März 1999 über das Stabilisierungspro
 Aufgehoben durch Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017, mit
 Wirkung seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
 
-15
+Direkte Bundessteuer. BG
 
 642.11
-
-Steuern
 
 b.
 
@@ -954,8 +1008,8 @@ e.
 
 die Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge nach Artikel 23 Buchstabe f;
 
-f.46 der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
-fbis.47 der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 5000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und
+f.52 der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
+fbis.53 der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 5000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und
 Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr,
 Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig
 erbringt;
@@ -968,21 +1022,19 @@ h.
 die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung;
 
-i.48 die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die
-nach dem Geldspielgesetz vom 29. September 201749 (BGS) zugelassen
+i.54 die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die
+nach dem Geldspielgesetz vom 29. September 201755 (BGS) zugelassen
 sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
-ibis.50 die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
-iter.51 die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
+ibis.56 die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+iter.57 die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
+j.58 die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2 Buchstaben d und e BGS diesem
+52
+53
+54
 
-46
-47
-48
-
-49
-50
-51
-
-16
+55
+56
+57
 
 Fassung gemäss Anhang Ziff. 7 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
@@ -996,17 +1048,18 @@ Eingefügt durch Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017, in 
 Eingefügt durch Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit
 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
 
-Direkte Bundessteuer. BG
+17
 
 642.11
 
-j.52 die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2 Buchstaben d und e BGS diesem
+Steuern
+
 nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten
 wird.
 
 3. Kapitel: Ermittlung des Reineinkommens
 1. Abschnitt: Grundsatz
-Art. 2553
+Art. 2559
 Zur Ermittlung des Reineinkommens werden von den gesamten steuerbaren Einkünften die Aufwendungen und allgemeinen Abzüge nach den Artikeln 26–33a
 abgezogen.
 
@@ -1014,29 +1067,32 @@ abgezogen.
 Art. 26
 1 Als Berufskosten werden abgezogen:
 
-a.54 die notwendigen Kosten bis zu einem Maximalbetrag von 3000 Franken für
+a.60 die notwendigen Kosten bis zu einem Maximalbetrag von 3000 Franken für
 Fahrten zwischen Wohn- und Arbeitsstätte;
 b.
 
 die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und
 bei Schichtarbeit;
 
-c.55 die übrigen für die Ausübung des Berufes erforderlichen Kosten; Artikel 33
+c.61 die übrigen für die Ausübung des Berufes erforderlichen Kosten; Artikel 33
 Absatz 1 Buchstabe j bleibt vorbehalten;
-d.56 …
+d.62 …
 2 Für die Berufskosten nach Absatz 1 Buchstaben b und c werden Pauschalansätze
 
 festgelegt; im Fall von Absatz 1 Buchstabe c steht der steuerpflichtigen Person der
-Nachweis höherer Kosten offen.57
-52
+Nachweis höherer Kosten offen.63
 
-53
-54
-55
+58
 
-56
+59
+60
+61
 
-57
+62
+
+63
+
+18
 
 Eingefügt durch Ziff. I 1 des BG vom 15. Juni 2012 über Vereinfachungen bei der Besteuerung von Lotteriegewinnen (AS 2012 5977; BBl 2011 6517 6543). Fassung gemäss
 Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019
@@ -1052,11 +1108,9 @@ der berufsorientierten Aus- und Weiterbildungskosten, mit Wirkung seit 1. Jan. 2
 (AS 2014 1105; BBl 2011 2607).
 Fassung gemäss Ziff. II 1 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
 
-17
+Direkte Bundessteuer. BG
 
 642.11
-
-Steuern
 
 3. Abschnitt: Selbständige Erwerbstätigkeit
 Art. 27
@@ -1080,12 +1134,12 @@ c.
 
 die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 
-d.58 Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach Artikel 18 Absatz 2 entfallen;
-e.59 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich
+d.64 Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach Artikel 18 Absatz 2 entfallen;
+e.65 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich
 Umschulungskosten, des eigenen Personals.
 3 Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des schweizeri-
 
-schen Strafrechts an schweizerische oder fremde Amtsträger.60
+schen Strafrechts an schweizerische oder fremde Amtsträger.66
 Art. 28
 
 Abschreibungen
@@ -1093,8 +1147,8 @@ Abschreibungen
 1 Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie
 
 buchmässig oder, bei vereinfachter Buchführung nach Artikel 957 Absatz 2 des
-Obligationenrechts (OR)61, in besonderen Abschreibungstabellen ausgewiesen
-sind.62
+Obligationenrechts (OR)67, in besonderen Abschreibungstabellen ausgewiesen
+sind.68
 2 In der Regel werden die Abschreibungen nach dem tatsächlichen Wert der einzel-
 
 nen Vermögensteile berechnet oder nach ihrer voraussichtlichen Gebrauchsdauer
@@ -1105,15 +1159,13 @@ den, können nur vorgenommen werden, wenn die Aufwertungen handelsrechtlich
 zulässig waren und die Verluste im Zeitpunkt der Abschreibung nach Artikel 31
 Absatz 1 verrechenbar gewesen wären.
 
-58
-59
+64
+65
 
-60
+66
 
-61
-62
-
-18
+67
+68
 
 Eingefügt durch Ziff. I 5 des BG vom 19. März 1999 über das Stabilisierungsprogramm
 1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
@@ -1127,11 +1179,12 @@ SR 220
 Fassung gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 
-Direkte Bundessteuer. BG
-
-Art. 29
+19
 
 642.11
+Art. 29
+
+Steuern
 
 Rückstellungen
 
@@ -1166,7 +1219,7 @@ Ersatzbeschaffungen
 1 Werden Gegenstände des betriebsnotwendigen Anlagevermögens ersetzt, so kön-
 
 nen die stillen Reserven auf die als Ersatz erworbenen Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich in der Schweiz befinden.
-Vorbehalten bleibt die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des beweglichen Vermögens.63
+Vorbehalten bleibt die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des beweglichen Vermögens.69
 2 Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt, so kann im Um-
 
 fange der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist
@@ -1184,15 +1237,17 @@ Verluste
 1 Verluste aus den sieben der Steuerperiode (Art. 40) vorangegangenen Geschäfts-
 
 jahren können abgezogen werden, soweit sie bei der Berechnung des steuerbaren
-Einkommens dieser Jahre nicht berücksichtigt werden konnten.64
+Einkommens dieser Jahre nicht berücksichtigt werden konnten.70
 2 Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer
 
 Sanierung erbracht werden, können auch Verluste verrechnet werden, die in früheren
 Geschäftsjahren entstanden und noch nicht mit Einkommen verrechnet werden
 konnten.
 
-63
-64
+69
+70
+
+20
 
 Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
 in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
@@ -1200,11 +1255,9 @@ Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigu
 zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
 
-19
+Direkte Bundessteuer. BG
 
 642.11
-
-Steuern
 
 4. Abschnitt: Privatvermögen
 Art. 32
@@ -1215,7 +1268,12 @@ abgezogen werden.
 2 Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten
 
 der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien
-und die Kosten der Verwaltung durch Dritte abgezogen werden.65 Das EFD bestimmt, wieweit Investitionen, die dem Energiesparen und dem Umweltschutz dienen, den Unterhaltskosten gleichgestellt werden können.66
+und die Kosten der Verwaltung durch Dritte abgezogen werden.71 Das EFD bestimmt, welche Investitionen, die dem Energiesparen und dem Umweltschutz dienen,
+den Unterhaltskosten gleichgestellt werden können.72 Den Unterhaltskosten gleichgestellt sind auch die Rückbaukosten im Hinblick auf den Ersatzneubau.73
+2bis Investitionskosten nach Absatz 2 zweiter Satz und Rückbaukosten im Hinblick
+auf einen Ersatzneubau sind in den zwei nachfolgenden Steuerperioden abziehbar,
+soweit sie in der laufenden Steuerperiode, in welcher die Aufwendungen angefallen
+sind, steuerlich nicht vollständig berücksichtigt werden können.74
 3 Abziehbar sind ferner die Kosten denkmalpflegerischer Arbeiten, die der Steuer-
 
 pflichtige aufgrund gesetzlicher Vorschriften, im Einvernehmen mit den Behörden
@@ -1228,49 +1286,50 @@ regelt diesen Pauschalabzug.
 5. Abschnitt: Allgemeine Abzüge
 Art. 33
 
-Schuldzinsen und andere Abzüge67
+Schuldzinsen und andere Abzüge75
 
 1 Von den Einkünften werden abgezogen:
 
-a.68 die privaten Schuldzinsen im Umfang der nach den Artikeln 20, 20a und 21
-steuerbaren Vermögenserträge und weiterer 50 000 Franken.69 Nicht abzugsfähig sind Schuldzinsen für Darlehen, die eine Kapitalgesellschaft einer an
-ihrem Kapital massgeblich beteiligten oder ihr sonst wie nahe stehenden natürlichen Person zu Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen;
-b.70 die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten;
+a.76 die privaten Schuldzinsen im Umfang der nach den Artikeln 20, 20a und 21
+steuerbaren Vermögenserträge und weiterer 50 000 Franken.77 Nicht abzugs-
 
-65
+71
 
-66
-67
-68
-69
-70
-
-20
+72
+73
+74
+75
+76
 
 Fassung gemäss Ziff. I 1 des BG vom 3. Okt. 2008 über die steuerliche Behandlung von
 Instandstellungskosten bei Liegenschaften, in Kraft seit 1. Jan. 2010 (AS 2009 1515;
 BBl 2007 7993 8009).
-Fassung des zweiten Satzes gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014,
-in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
+Fassung des zweiten Satzes gemäss Ziff. II 3 des Energiegesetzes vom
+30. Sept. 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6839; BBl 2013 7561).
+Dritter Satz eingefügt durch Ziff. II 3 des Energiegesetzes vom 30. Sept. 2016, in Kraft
+seit 1. Jan. 2020 (AS 2017 6839; BBl 2013 7561).
+Eingefügt durch Ziff. II 3 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2020 (AS 2017 6839; BBl 2013 7561).
 Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit
 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 Fassung gemäss Ziff. I 5 des BG vom 19. März 1999 über das Stabilisierungsprogramm
 1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
-Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
-in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
-Fassung gemäss Ziff. I 5 des BG vom 19. März 1999 über das Stabilisierungsprogramm
-1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
 
-Direkte Bundessteuer. BG
-
-c.
+21
 
 642.11
+
+Steuern
+
+fähig sind Schuldzinsen für Darlehen, die eine Kapitalgesellschaft einer an
+ihrem Kapital massgeblich beteiligten oder ihr sonst wie nahe stehenden natürlichen Person zu Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen;
+b.78 die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten;
+c.
 
 die Unterhaltsbeiträge an den geschiedenen, gerichtlich oder tatsächlich getrennt lebenden Ehegatten sowie die Unterhaltsbeiträge an einen Elternteil
 für die unter dessen elterlichen Sorge stehenden Kinder, nicht jedoch Leistungen in Erfüllung anderer familienrechtlicher Unterhalts- oder Unterstützungspflichten;
 
-d.71 die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und
+d.79 die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und
 Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an
 Einrichtungen der beruflichen Vorsorge;
 e.
@@ -1284,30 +1343,31 @@ f.
 
 die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung;
 
-g.72 die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die
+g.80 die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die
 nicht unter Buchstabe f fallende Unfallversicherung sowie die Zinsen von
 Sparkapitalien der steuerpflichtigen Person und der von ihr unterhaltenen
-Personen, bis zum Gesamtbetrag von:73
+Personen, bis zum Gesamtbetrag von:81
 1. 3500 Franken für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben,
 2. 1700 Franken für die übrigen Steuerpflichtigen;
-h.74 die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt und
+h.82 die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt und
 diese 5 Prozent der um die Aufwendungen (Art. 26–33) verminderten steuerbaren Einkünfte übersteigen;
-hbis.75 die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm
-unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 200276, soweit der Steuerpflichtige die
-Kosten selber trägt;
-i.77 die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von
-10 100 Franken an politische Parteien, die:
-71
-72
 
-73
-
-74
-75
-76
 77
+78
+79
+80
 
+81
+
+82
+
+22
+
+Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
+in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
+Fassung gemäss Ziff. I 5 des BG vom 19. März 1999 über das Stabilisierungsprogramm
+1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
 Fassung gemäss Anhang Ziff. 3 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4635; BBl 2003 6399).
 Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
@@ -1318,27 +1378,21 @@ zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraf
 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
 Fassung gemäss Anhang Ziff. 2 des Behindertengleichstellungsgesetzes vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2005 (AS 2003 4487; BBl 2001 1715).
-Eingefügt durch Anhang Ziff. 2 des Behindertengleichstellungsgesetzes vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2005 (AS 2003 4487; BBl 2001 1715).
-SR 151.3
-Fassung gemäss Art. 6 Abs. 3 der V des EFD vom 22. Sept. 2011 über die kalte Progression, in Kraft seit 1. Jan. 2012 (AS 2011 4503).
 
-21
+Direkte Bundessteuer. BG
 
 642.11
 
-Steuern
-
-1.
-2.
-3.
-
-im Parteienregister nach Artikel 76a des Bundesgesetzes vom 17. Dezember 197678 über die politischen Rechte eingetragen sind,
-in einem kantonalen Parlament vertreten sind, oder
-in einem Kanton bei den letzten Wahlen des kantonalen Parlaments
+hbis.83 die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm
+unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 200284, soweit der Steuerpflichtige die
+Kosten selber trägt;
+i.85 die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von
+10 100 Franken an politische Parteien, die:
+1. im Parteienregister nach Artikel 76a des Bundesgesetzes vom 17. Dezember 197686 über die politischen Rechte eingetragen sind,
+2. in einem kantonalen Parlament vertreten sind, oder
+3. in einem Kanton bei den letzten Wahlen des kantonalen Parlaments
 mindestens 3 Prozent der Stimmen erreicht haben;
-
-j.79 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der
+j.87 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der
 Umschulungskosten, bis zum Gesamtbetrag von 12 000 Franken, sofern:
 1. ein erster Abschluss auf der Sekundarstufe II vorliegt, oder
 2. das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
@@ -1353,35 +1407,32 @@ b.
 
 um 700 Franken für jedes Kind oder jede unterstützungsbedürftige Person,
 für die die steuerpflichtige Person einen Abzug nach Artikel 35 Absatz 1
-Buchstabe a oder b geltend machen kann.80
+Buchstabe a oder b geltend machen kann.88
 
 2 Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe und erzielen beide
 
 ein Erwerbseinkommen, so werden vom niedrigeren Erwerbseinkommen 50 Prozent,
-jedoch mindestens 8100 Franken und höchstens 13 400 Franken abgezogen.81 Als
+jedoch mindestens 8100 Franken und höchstens 13 400 Franken abgezogen.89 Als
 Erwerbseinkommen gelten die steuerbaren Einkünfte aus unselbständiger oder
 selbständiger Erwerbstätigkeit abzüglich der Aufwendungen nach den Artikeln 26–
 31 und der allgemeinen Abzüge nach Absatz 1 Buchstaben d–f. Bei erheblicher
 Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten
 oder bei gemeinsamer selbständiger Erwerbstätigkeit wird jedem Ehegatten die
-Hälfte des gemeinsamen Erwerbseinkommens zugewiesen. Eine abweichende Aufteilung ist vom Ehepaar nachzuweisen.82
-3 Von den Einkünften werden abgezogen die nachgewiesenen Kosten, jedoch höchs-
 
-tens 10 100 Franken, für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch
-nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt
-sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusam-
+83
+84
+85
+86
+87
 
-78
-79
+88
 
-80
+89
 
-81
-
-82
-
-22
-
+Eingefügt durch Anhang Ziff. 2 des Behindertengleichstellungsgesetzes vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2005 (AS 2003 4487; BBl 2001 1715).
+SR 151.3
+Fassung gemäss Art. 6 Abs. 3 der V des EFD vom 22. Sept. 2011 über die kalte Progression, in Kraft seit 1. Jan. 2012 (AS 2011 4503).
 SR 161.1
 Eingefügt durch Ziff. I 1 des BG vom 27. Sept. 2013 über die steuerliche Behandlung
 der berufsorientierten Aus- und Weiterbildungskosten, in Kraft seit 1. Jan. 2016
@@ -1392,23 +1443,27 @@ zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraf
 Fassung gemäss Art. 3 Abs. 1 der V des EFD vom 2. Sept. 2013 über den Ausgleich der
 Folgen der kalten Progression für die natürlichen Personen, in Kraft seit 1. Jan. 2014
 (AS 2013 3027).
-Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
-zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
-1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
 
-Direkte Bundessteuer. BG
+23
 
 642.11
 
-menhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen.83
+Steuern
+
+Hälfte des gemeinsamen Erwerbseinkommens zugewiesen. Eine abweichende Aufteilung ist vom Ehepaar nachzuweisen.90
+3 Von den Einkünften werden abgezogen die nachgewiesenen Kosten, jedoch höchs-
+
+tens 10 100 Franken, für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch
+nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt
+sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen.91
 4 Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach
 
 Artikel 24 Buchstaben ibis–j steuerfrei sind, werden 5 Prozent, jedoch höchstens
 5000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der
 Online-Teilnahme an Spielbankenspielen nach Artikel 24 Buchstabe ibis werden die
 vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens
-25 000 Franken abgezogen.84
-Art. 33a85
+25 000 Franken abgezogen.92
+Art. 33a93
 
 Freiwillige Leistungen
 
@@ -1423,27 +1478,21 @@ Art. 34
 Nicht abziehbar sind die übrigen Kosten und Aufwendungen, insbesondere:
 a.
 
+90
+
+91
+
+92
+
+93
+
+24
+
 die Aufwendungen für den Unterhalt des Steuerpflichtigen und seiner Familie sowie der durch die berufliche Stellung des Steuerpflichtigen bedingte
 Privataufwand;
-
-b.86 …
-
-83
-
-84
-
-85
-86
-
-c.
-
-die Aufwendungen für Schuldentilgung;
-
-d.
-
-die Aufwendungen für die Anschaffung, Herstellung oder Wertvermehrung
-von Vermögensgegenständen;
-
+Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
+zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
+1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
 Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2009 über die steuerliche Entlastung von
 Familien mit Kindern (AS 2010 455; BBl 2009 4729). Fassung gemäss Anhang Ziff. II 5
 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103;
@@ -1453,16 +1502,22 @@ Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan
 (AS 2018 5103; BBl 2015 8387).
 Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit
 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-Aufgehoben durch Ziff. I 1 des BG vom 27. Sept. 2013 über die steuerliche Behandlung
-der berufsorientierten Aus- und Weiterbildungskosten, mit Wirkung seit 1. Jan. 2016
-(AS 2014 1105; BBl 2011 2607).
 
-23
+Direkte Bundessteuer. BG
 
 642.11
-e.
 
-Steuern
+b.94 …
+c.
+
+die Aufwendungen für Schuldentilgung;
+
+d.
+
+die Aufwendungen für die Anschaffung, Herstellung oder Wertvermehrung
+von Vermögensgegenständen;
+
+e.
 
 Einkommens-, Grundstückgewinn- und Vermögenssteuern von Bund, Kantonen und Gemeinden und gleichartige ausländische Steuern.
 
@@ -1470,57 +1525,61 @@ Einkommens-, Grundstückgewinn- und Vermögenssteuern von Bund, Kantonen und Gem
 Art. 35
 1 Vom Einkommen werden abgezogen:
 
-a.87 6500 Franken für jedes minderjährige oder in der beruflichen oder schulischen Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige
+a.95 6500 Franken für jedes minderjährige oder in der beruflichen oder schulischen Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige
 Person sorgt; werden die Eltern getrennt besteuert, so wird der Kinderabzug
 hälftig aufgeteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht
 und keine Unterhaltsbeiträge nach Artikel 33 Absatz 1 Buchstabe c für das
 Kind geltend gemacht werden;
-b.88 6500 Franken für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, zu deren Unterhalt die steuerpflichtige Person mindestens in der Höhe
+b.96 6500 Franken für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, zu deren Unterhalt die steuerpflichtige Person mindestens in der Höhe
 des Abzugs beiträgt; der Abzug kann nicht beansprucht werden für den Ehegatten und für Kinder, für die ein Abzug nach Buchstabe a gewährt wird;
 c.
 
 2600 Franken für Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe
-leben.89
+leben.97
 
 2 Die
 
 Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode
-(Art. 40) oder der Steuerpflicht festgesetzt.90
+(Art. 40) oder der Steuerpflicht festgesetzt.98
 
 3 Bei teilweiser Steuerpflicht werden die Sozialabzüge anteilsmässig gewährt.
+
+94
+
+95
+
+96
+
+97
+
+98
+
+Aufgehoben durch Ziff. I 1 des BG vom 27. Sept. 2013 über die steuerliche Behandlung
+der berufsorientierten Aus- und Weiterbildungskosten, mit Wirkung seit 1. Jan. 2016
+(AS 2014 1105; BBl 2011 2607).
+Fassung gemäss Art. 4 der V des EFD vom 2. Sept. 2013 über den Ausgleich der Folgen
+der kalten Progression für die natürlichen Personen, in Kraft seit 1. Jan. 2014
+(AS 2013 3027).
+Fassung gemäss Art. 4 der V des EFD vom 2. Sept. 2013 über den Ausgleich der Folgen
+der kalten Progression für die natürlichen Personen, in Kraft seit 1. Jan. 2014
+(AS 2013 3027).
+Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
+zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
+1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
+Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
+zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
+1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
+
+25
+
+642.11
+
+Steuern
 
 5. Kapitel: Steuerberechnung
 1. Abschnitt: Tarife
 Art. 36
 1 Die Steuer für ein Steuerjahr beträgt:
-
-87
-
-88
-
-89
-
-90
-
-24
-
-Fassung gemäss Art. 4 der V des EFD vom 2. Sept. 2013 über den Ausgleich der Folgen
-der kalten Progression für die natürlichen Personen, in Kraft seit 1. Jan. 2014
-(AS 2013 3027).
-Fassung gemäss Art. 4 der V des EFD vom 2. Sept. 2013 über den Ausgleich der Folgen
-der kalten Progression für die natürlichen Personen, in Kraft seit 1. Jan. 2014
-(AS 2013 3027).
-Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
-zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
-1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
-Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
-zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
-1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
-
-642.11
-
-Direkte Bundessteuer. BG
-
 Franken
 
 bis
@@ -1529,7 +1588,7 @@ bis
 und für je weitere 100 Franken Einkommen
 
 0.00
-0.77;
+0.77
 
 für
 
@@ -1601,7 +1660,7 @@ für
 und für je weitere 100 Franken Einkommen
 
 86 848.00
-11.50 mehr.91
+11.50 mehr.99
 
 2 Für Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe leben, beträgt die
 
@@ -1612,9 +1671,6 @@ bis
 
 28 300 Franken Einkommen
 und für je weitere 100 Franken Einkommen
-
-0.00
-1.00;
 
 für
 
@@ -1635,9 +1691,28 @@ und für je weitere 100 Franken Einkommen
 für
 
 75 300 Franken Einkommen
-und für je weitere 100 Franken Einkommen
 
 883.00
+
+99
+
+Fassung gemäss Art. 2 Abs. 1 der V des EFD vom 2. Sept. 2013 über den Ausgleich der
+Folgen der kalten Progression für die natürlichen Personen, in Kraft seit 1. Jan. 2014 (AS
+2013 3027).
+
+26
+
+0.00
+1.00
+
+642.11
+
+Direkte Bundessteuer. BG
+
+Franken
+
+und für je weitere 100 Franken Einkommen
+
 4.00 mehr;
 
 für
@@ -1655,20 +1730,6 @@ und für je weitere 100 Franken Einkommen
 
 2138.00
 6.00 mehr;
-
-91
-
-Fassung gemäss Art. 2 Abs. 1 der V des EFD vom 2. Sept. 2013 über den Ausgleich der
-Folgen der kalten Progression für die natürlichen Personen, in Kraft seit 1. Jan. 2014 (AS
-2013 3027).
-
-25
-
-642.11
-
-Steuern
-
-Franken
 
 für
 
@@ -1732,7 +1793,7 @@ und für je weitere 100 Franken Einkommen
 und für je weitere 100 Franken Einkommen
 
 103 028.50
-11.50 mehr.92
+11.50 mehr.100
 
 für
 für
@@ -1741,8 +1802,24 @@ für
 verwitweten, gerichtlich oder tatsächlich getrennt lebenden, geschiedenen und ledigen steuerpflichtigen Personen, die mit Kindern oder unterstützungsbedürftigen
 Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache
 bestreiten, gilt Absatz 2 sinngemäss. Der so ermittelte Steuerbetrag ermässigt sich
-um 251 Franken für jedes Kind oder jede unterstützungsbedürftige Person.93
+um 251 Franken für jedes Kind oder jede unterstützungsbedürftige Person.101
 3 Steuerbeträge unter 25 Franken werden nicht erhoben.
+
+100
+
+Fassung gemäss Art. 2 Abs. 2 der V des EFD vom 2. Sept. 2013 über den Ausgleich der
+Folgen der kalten Progression für die natürlichen Personen, in Kraft seit 1. Jan. 2014 (AS
+2013 3027).
+101 Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2009 über die steuerliche Entlastung von
+Familien mit Kindern (AS 2010 455; BBl 2009 4729). Fassung gemäss Art. 2 Abs. 3 der
+V des EFD vom 2. Sept. 2013 über den Ausgleich der Folgen der kalten Progression für
+die natürlichen Personen, in Kraft seit 1. Jan. 2014 (AS 2013 3027).
+
+27
+
+642.11
+
+Steuern
 
 2. Abschnitt: Sonderfälle
 Art. 37
@@ -1753,26 +1830,7 @@ Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen, s
 wird die Einkommenssteuer unter Berücksichtigung der übrigen Einkünfte und der
 zulässigen Abzüge zu dem Steuersatz berechnet, der sich ergäbe, wenn anstelle der
 einmaligen Leistung eine entsprechende jährliche Leistung ausgerichtet würde.
-
-92
-
-93
-
-26
-
-Fassung gemäss Art. 2 Abs. 2 der V des EFD vom 2. Sept. 2013 über den Ausgleich der
-Folgen der kalten Progression für die natürlichen Personen, in Kraft seit 1. Jan. 2014 (AS
-2013 3027).
-Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2009 über die steuerliche Entlastung von
-Familien mit Kindern (AS 2010 455; BBl 2009 4729). Fassung gemäss Art. 2 Abs. 3 der
-V des EFD vom 2. Sept. 2013 über den Ausgleich der Folgen der kalten Progression für
-die natürlichen Personen, in Kraft seit 1. Jan. 2014 (AS 2013 3027).
-
-Direkte Bundessteuer. BG
-
-Art. 37a94
-
-642.11
+Art. 37a102
 
 Vereinfachtes Abrechnungsverfahren
 
@@ -1781,7 +1839,7 @@ Vereinfachtes Abrechnungsverfahren
 Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge
 zu einem Satz von 0,5 Prozent zu erheben; Voraussetzung ist, dass der Arbeitgeber
 die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2
-und 3 des Bundesgesetzes vom 17. Juni 200595 gegen die Schwarzarbeit entrichtet.
+und 3 des Bundesgesetzes vom 17. Juni 2005103 gegen die Schwarzarbeit entrichtet.
 Damit ist die Einkommenssteuer abgegolten.
 2 Artikel 88 Absatz 1 Buchstabe a gilt sinngemäss.
 3 Der Schuldner der steuerbaren Leistung ist verpflichtet, die Steuern periodisch der
@@ -1797,7 +1855,7 @@ dige AHV-Ausgleichskasse übertragen.
 6 Der Bundesrat regelt die Einzelheiten; dabei berücksichtigt er die Vorschriften der
 
 Artikel 88 und 89.
-Art. 37b96
+Art. 37b104
 
 Liquidationsgewinne
 
@@ -1811,27 +1869,25 @@ Steuerpflichtige die Zulässigkeit eines Einkaufs gemäss Artikel 33 Absatz 1 Bu
 Bestimmung des auf den Restbetrag der realisierten stillen Reserven anwendbaren
 Satzes ist ein Fünftel dieses Restbetrages massgebend, es wird aber in jedem Falle
 eine Steuer zu einem Satz von mindestens 2 Prozent erhoben.
+102
+
+Eingefügt durch Anhang Ziff. 4 des BG vom 17. Juni 2005 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
+103 SR 822.41
+104 Eingefügt durch Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
+in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
+
+28
+
+Direkte Bundessteuer. BG
+
+642.11
+
 2 Absatz 1 gilt auch für den überlebenden Ehegatten, die anderen Erben und die
 
 Vermächtnisnehmer, sofern sie das übernommene Unternehmen nicht fortführen; die
 steuerliche Abrechnung erfolgt spätestens fünf Kalenderjahre nach Ablauf des Todesjahres des Erblassers.
-
-94
-95
-96
-
-Eingefügt durch Anhang Ziff. 4 des BG vom 17. Juni 2005 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
-SR 822.41
-Eingefügt durch Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
-in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
-
-27
-
-642.11
 Art. 38
-
-Steuern
 
 Kapitalleistungen aus Vorsorge
 
@@ -1839,10 +1895,10 @@ Kapitalleistungen aus Vorsorge
 
 perliche oder gesundheitliche Nachteile werden gesondert besteuert. Sie unterliegen
 stets einer vollen Jahressteuer.
-1bis Die Steuer wird für das Steuerjahr festgesetzt, in dem die entsprechenden Einkünfte zugeflossen sind.97
+1bis Die Steuer wird für das Steuerjahr festgesetzt, in dem die entsprechenden Einkünfte zugeflossen sind.105
 2 Sie wird zu einem Fünftel der Tarife nach Artikel 36 Absätze 1, 2 und 2bis erster
-Satz berechnet.98
-3 Die Sozialabzüge werden nicht gewährt.99
+Satz berechnet.106
+3 Die Sozialabzüge werden nicht gewährt.107
 
 6. Kapitel: Ausgleich der Folgen der kalten Progression
 Art. 39
@@ -1855,41 +1911,42 @@ sind auf 100 Franken auf- oder abzurunden.
 Konsumentenpreise an. Massgebend ist der Indexstand am 30. Juni vor Beginn der
 Steuerperiode. Bei negativem Teuerungsverlauf ist eine Anpassung ausgeschlossen.
 Der auf eine negative Teuerung folgende Ausgleich erfolgt auf Basis des letzten
-Ausgleichs.100
-3 …101
+Ausgleichs.108
+3 …109
 
-Dritter Titel:102 Zeitliche Bemessung
+105
+
+106
+
+107
+108
+109
+
+Eingefügt durch Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
+zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
+1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
+Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
+zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
+1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
+(AS 2010 453; BBl 2009 1657).
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
+(AS 2010 453; BBl 2009 1657).
+Aufgehoben durch Ziff. I des BG vom 25. Sept. 2009, mit Wirkung seit 1. Jan. 2011
+(AS 2010 453; BBl 2009 1657).
+
+29
+
+642.11
+
+Steuern
+
+Dritter Titel:110 Zeitliche Bemessung
 Art. 40
 
 Steuerperiode
 
 1 Als Steuerperiode gilt das Kalenderjahr.
-97
-
-Eingefügt durch Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
-zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
-1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
-98
-Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
-zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
-1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
-99
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
-(AS 2010 453; BBl 2009 1657).
-100 Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
-(AS 2010 453; BBl 2009 1657).
-101 Aufgehoben durch Ziff. I des BG vom 25. Sept. 2009, mit Wirkung seit 1. Jan. 2011
-(AS 2010 453; BBl 2009 1657).
-102 Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
-zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
-1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
-
-28
-
-Direkte Bundessteuer. BG
-
-642.11
-
 2 Die Einkommenssteuer wird für jede Steuerperiode festgesetzt und erhoben.
 3 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, so wird die
 
@@ -1927,6 +1984,18 @@ anwendbaren Tarif veranlagt. Artikel 40 Absatz 3 gilt sinngemäss.
 Art. 43–48
 Aufgehoben
 
+110
+
+30
+
+Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
+zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
+1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
+
+Direkte Bundessteuer. BG
+
+642.11
+
 Dritter Teil: Besteuerung der juristischen Personen
 Erster Titel: Steuerpflicht
 1. Kapitel: Begriff der juristischen Personen
@@ -1940,16 +2009,11 @@ die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften, 
 b.
 
 die Vereine, die Stiftungen und die übrigen juristischen Personen.
-29
-
-642.11
-
-Steuern
 
 2 Den
 
-übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Artikel 58 KAG103. Die Investmentgesellschaften mit festem Kapital nach Artikel 110 KAG werden wie Kapitalgesellschaften
-besteuert.104
+übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Artikel 58 KAG111. Die Investmentgesellschaften mit festem Kapital nach Artikel 110 KAG werden wie Kapitalgesellschaften
+besteuert.112
 
 3 Ausländische juristische Personen sowie nach Artikel 11 steuerpflichtige, ausländi-
 
@@ -1971,6 +2035,10 @@ Wirtschaftliche Zugehörigkeit
 
 Schweiz haben, sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn
 sie:
+
+111
+112
+
 a.
 
 Teilhaber an Geschäftsbetrieben in der Schweiz sind;
@@ -1991,11 +2059,20 @@ Faustpfand auf Grundstücken in der Schweiz gesichert sind;
 e.
 
 in der Schweiz gelegene Liegenschaften vermitteln oder damit handeln.
+SR 951.31
+Fassung gemäss Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
+
+31
+
+642.11
+
+Steuern
 
 2 Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit
-
 eines Unternehmens ganz oder teilweise ausgeübt wird. Betriebsstätten sind insbesondere Zweigniederlassungen, Fabrikationsstätten, Werkstätten, Verkaufsstellen,
 ständige Vertretungen, Bergwerke und andere Stätten der Ausbeutung von Bodenschätzen sowie Bau- oder Montagestellen von mindestens zwölf Monaten Dauer.
+
 Art. 52
 
 Umfang der Steuerpflicht
@@ -2003,23 +2080,9 @@ Umfang der Steuerpflicht
 1 Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich
 
 aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke im Ausland.
-
-103
-104
-
-30
-
-SR 951.31
-Fassung gemäss Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
-in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
-
-Direkte Bundessteuer. BG
-
-642.11
-
 2 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf den Ge-
 
-winn, für den nach Artikel 51 eine Steuerpflicht in der Schweiz besteht.105
+winn, für den nach Artikel 51 eine Steuerpflicht in der Schweiz besteht.113
 3 Die
 
 Abgrenzung der Steuerpflicht für Geschäftsbetriebe, Betriebsstätten und
@@ -2031,17 +2094,31 @@ Geschäftsjahre Gewinne, so erfolgt in diesen Geschäftsjahren im Ausmass der im
 Betriebsstättenstaat verrechneten Verlustvorträge eine Besteuerung. Verluste aus
 ausländischen Liegenschaften können nur dann berücksichtigt werden, wenn im
 betreffenden Land auch eine Betriebsstätte unterhalten wird. Vorbehalten bleiben die
-in Doppelbesteuerungsabkommen enthaltenen Regelungen.106
+in Doppelbesteuerungsabkommen enthaltenen Regelungen.114
 
 4 Steuerpflichtige mit Sitz und tatsächlicher Verwaltung im Ausland haben den in der
 
-Schweiz erzielten Gewinn zu versteuern.107
-Art. 53108
+Schweiz erzielten Gewinn zu versteuern.115
+Art. 53116
 
 3. Kapitel: Beginn und Ende der Steuerpflicht
 Art. 54
 1 Die Steuerpflicht beginnt mit der Gründung der juristischen Person, mit der Verlegung ihres Sitzes oder ihrer tatsächlichen Verwaltung in die Schweiz oder mit dem
 Erwerb von in der Schweiz steuerbaren Werten.
+
+113
+
+Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+114 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+115 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+116 Aufgehoben durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+
+32
+
+Direkte Bundessteuer. BG
+
+642.11
+
 2 Die Steuerpflicht endet mit dem Abschluss der Liquidation, mit der Verlegung des
 
 Sitzes oder der tatsächlichen Verwaltung ins Ausland mit dem Wegfall der in der
@@ -2054,19 +2131,6 @@ Person zu entrichten.
 
 ins Ausland und die anderen Massnahmen aufgrund der Bundesgesetzgebung über
 die wirtschaftliche Landesversorgung.
-
-105
-
-Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-106 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-107 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-108 Aufgehoben durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-
-31
-
-642.11
-
-Steuern
 
 4. Kapitel: Mithaftung
 Art. 55
@@ -2110,28 +2174,22 @@ b.
 
 die Kantone und ihre Anstalten;
 
+33
+
+642.11
 c.
+
+Steuern
 
 die Gemeinden, die Kirchgemeinden und die anderen Gebietskörperschaften
 der Kantone sowie ihre Anstalten;
 
-d.109 vom Bund konzessionierte Verkehrs- und Infrastrukturunternehmen, die für
+d.117 vom Bund konzessionierte Verkehrs- und Infrastrukturunternehmen, die für
 diese Tätigkeit Abgeltungen erhalten oder aufgrund ihrer Konzession einen
 ganzjährigen Betrieb von nationaler Bedeutung aufrecht erhalten müssen; die
 Steuerbefreiung erstreckt sich auch auf Gewinne aus der konzessionierten
 Tätigkeit, die frei verfügbar sind; von der Steuerbefreiung ausgenommen
 sind jedoch Nebenbetriebe und Liegenschaften, die keine notwendige Beziehung zur konzessionierten Tätigkeit haben;
-109
-
-32
-
-Fassung gemäss Ziff. II 10 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-
-Direkte Bundessteuer. BG
-
-642.11
-
 e.
 
 Einrichtungen der beruflichen Vorsorge von Unternehmen mit Wohnsitz,
@@ -2145,25 +2203,27 @@ inländische Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslose
 g.
 
 juristische Personen, die öffentliche oder gemeinnützige Zwecke verfolgen,
-für den Gewinn, der ausschliesslich und unwiderruflich diesen Zwecken gewidmet ist.110 Unternehmerische Zwecke sind grundsätzlich nicht gemeinnützig. Der Erwerb und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der
+für den Gewinn, der ausschliesslich und unwiderruflich diesen Zwecken gewidmet ist.118 Unternehmerische Zwecke sind grundsätzlich nicht gemeinnützig. Der Erwerb und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der
 Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und
 keine geschäftsleitenden Tätigkeiten ausgeübt werden;
 
-h.111 juristische Personen, die gesamtschweizerisch Kultuszwecke verfolgen, für
+h.119 juristische Personen, die gesamtschweizerisch Kultuszwecke verfolgen, für
 den Gewinn, der ausschliesslich und unwiderruflich diesen Zwecken gewidmet ist;
-i.112 die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom
-22. Juni 2007113 für die Liegenschaften, die Eigentum der institutionellen
+i.120 die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom
+22. Juni 2007121 für die Liegenschaften, die Eigentum der institutionellen
 Begünstigten sind und die von deren Dienststellen benützt werden;
-j.114 die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge
-nach Buchstabe e oder steuerbefreite inländische Sozialversicherungs- und
-Ausgleichskassen nach Buchstabe f sind.
+j.122 die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge
+117
+118
+119
+120
+121
+122
 
-110
-111
-112
-113
-114
+34
 
+Fassung gemäss Ziff. II 10 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
 Fassung gemäss Anhang Ziff. II 7 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit
@@ -2172,11 +2232,12 @@ SR 192.12
 Eingefügt durch Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
 
-33
+Direkte Bundessteuer. BG
 
 642.11
 
-Steuern
+nach Buchstabe e oder steuerbefreite inländische Sozialversicherungs- und
+Ausgleichskassen nach Buchstabe f sind.
 
 Zweiter Titel: Gewinnsteuer
 1. Kapitel: Steuerobjekt
@@ -2209,12 +2270,9 @@ soweit sie nicht aus als Gewinn versteuerten Reserven erfolgen,
 – offene und verdeckte Gewinnausschüttungen und geschäftsmässig nicht
 begründete Zuwendungen an Dritte;
 
-c.
-
-den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der
+c. den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der
 Kapital-, Aufwertungs- und Liquidationsgewinne, vorbehältlich Artikel 64.
-Der Liquidation ist die Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland gleichgestellt.
-
+…123
 2 Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstel-
 
 len, bestimmt sich sinngemäss nach Absatz 1.
@@ -2222,6 +2280,18 @@ len, bestimmt sich sinngemäss nach Absatz 1.
 
 nehmen überwiegend an nahe stehende Personen erbringen, sind zum jeweiligen
 Marktpreis, zu den jeweiligen Gestehungskosten zuzüglich eines angemessenen Aufschlages oder zum jeweiligen Endverkaufspreis abzüglich einer angemessenen
+123
+
+Zweiter Satz aufgehoben durch Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform
+und die AHV-Finanzierung, mit Wirkung seit 1. Jan. 2020 (AS 2019 2395 2413;
+BBl 2018 2527).
+
+35
+
+642.11
+
+Steuern
+
 Gewinnmarge zu bewerten; das Ergebnis eines jeden Unternehmens ist entsprechend
 zu berichtigen.
 Art. 59
@@ -2229,12 +2299,6 @@ Art. 59
 Geschäftsmässig begründeter Aufwand
 
 1 Zum geschäftsmässig begründeten Aufwand gehören auch:
-
-34
-
-Direkte Bundessteuer. BG
-
-642.11
 
 a.
 
@@ -2244,7 +2308,7 @@ b.
 
 die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 
-c.115 die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu
+c.124 die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu
 20 Prozent des Reingewinns an juristische Personen mit Sitz in der Schweiz,
 die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der
 Steuerpflicht befreit sind (Art. 56 Bst. g), sowie an Bund, Kantone, Gemeinden und deren Anstalten (Art. 56 Bst. a–c);
@@ -2253,17 +2317,20 @@ d.
 die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem
 Entgelt für Lieferungen und Leistungen sowie zur Verteilung an die Versicherten bestimmte Überschüsse von Versicherungsgesellschaften;
 
-e.116 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich
+e.125 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich
 Umschulungskosten, des eigenen Personals.
 2 Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Beste-
 
 chungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder
-fremde Amtsträger.117
+fremde Amtsträger.126
 Art. 60
 
 Erfolgsneutrale Vorgänge
 
 Kein steuerbarer Gewinn entsteht durch:
+
+124
+
 a.
 
 Kapitaleinlagen von Mitgliedern von Kapitalgesellschaften und Genossenschaften, einschliesslich Aufgelder und Leistungen à fonds perdu;
@@ -2278,7 +2345,22 @@ c.
 
 Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
 
-Art. 61118
+Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit
+1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+125 Eingefügt durch Ziff. I 1 des BG vom 27. Sept. 2013 über die steuerliche Behandlung
+der berufsorientierten Aus- und Weiterbildungskosten, in Kraft seit 1. Jan. 2016
+(AS 2014 1105; BBl 2011 2607).
+126 Eingefügt durch Ziff. I des BG vom 22. Dez. über die Unzulässigkeit steuerlicher Abzüge
+von Bestechungsgeldern, in Kraft seit 1. Jan. 2001 (AS 2000 2147; BBl 1997 II 1037,
+IV 1336).
+
+36
+
+Direkte Bundessteuer. BG
+
+Art. 61127
+
+642.11
 
 Umstrukturierungen
 
@@ -2286,26 +2368,6 @@ Umstrukturierungen
 
 sondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die
 Steuerpflicht in der Schweiz fortbesteht und die bisher für die Gewinnsteuer massgeblichen Werte übernommen werden:
-
-115
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit
-1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-116 Eingefügt durch Ziff. I 1 des BG vom 27. Sept. 2013 über die steuerliche Behandlung
-der berufsorientierten Aus- und Weiterbildungskosten, in Kraft seit 1. Jan. 2016
-(AS 2014 1105; BBl 2011 2607).
-117 Eingefügt durch Ziff. I des BG vom 22. Dez. über die Unzulässigkeit steuerlicher Abzüge
-von Bestechungsgeldern, in Kraft seit 1. Jan. 2001 (AS 2000 2147; BBl 1997 II 1037,
-IV 1336).
-118 Fassung gemäss Anhang Ziff. 7 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-
-35
-
-642.11
-
-Steuern
-
 a.
 
 bei der Umwandlung in eine Personenunternehmung oder in eine andere juristische Person;
@@ -2346,27 +2408,77 @@ Artikel 61 Absatz 1 Buchstabe d bleibt vorbehalten.
 Jahre die übertragenen Vermögenswerte veräussert oder wird während dieser Zeit
 die einheitliche Leitung aufgegeben, so werden die übertragenen stillen Reserven im
 Verfahren nach den Artikeln 151–153 nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher
+
+127
+
+Fassung gemäss Anhang Ziff. 7 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+
+37
+
+642.11
+
+Steuern
+
 Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
 5 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft
 
 oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der Beteiligung, so
 kann dieser steuerlich nicht abgezogen werden; ein allfälliger Buchgewinn auf der
 Beteiligung wird besteuert.
+Art. 61a128
 
-36
+Aufdeckung stiller Reserven bei Beginn der Steuerpflicht
 
-Direkte Bundessteuer. BG
+1 Deckt
 
+die steuerpflichtige Person bei Beginn der Steuerpflicht stille Reserven
+einschliesslich des selbst geschaffenen Mehrwerts auf, so unterliegen diese nicht der
+Gewinnsteuer. Nicht aufgedeckt werden dürfen stille Reserven einer Kapitalgesellschaft oder Genossenschaft aus Beteiligungen von mindestens 10 Prozent am Grundoder Stammkapital oder am Gewinn und an den Reserven einer anderen Gesellschaft.
+
+2 Als Beginn der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrie-
+
+ben, Teilbetrieben oder Funktionen aus dem Ausland in einen inländischen Geschäftsbetrieb oder in eine inländische Betriebsstätte, das Ende einer Steuerbefreiung
+nach Artikel 56 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung in
+die Schweiz.
+3 Die aufgedeckten stillen Reserven sind jährlich zum Satz abzuschreiben, der für
+
+Abschreibungen auf den betreffenden Vermögenswerten steuerlich angewendet wird.
+4 Der aufgedeckte selbst geschaffene Mehrwert ist innert zehn Jahren abzuschreiben.
+
+Art. 61b129
+
+Besteuerung stiller Reserven am Ende der Steuerpflicht
+
+1 Endet die Steuerpflicht, so werden die in diesem Zeitpunkt vorhandenen, nicht
+
+versteuerten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts
+besteuert.
+2 Als Ende der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrieben,
+
+Teilbetrieben oder Funktionen aus dem Inland in einen ausländischen Geschäftsbetrieb oder in eine ausländische Betriebsstätte, der Übergang zu einer Steuerbefreiung
+nach Artikel 56 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung
+ins Ausland.
 Art. 62
-
-642.11
 
 Abschreibungen
 
 1 Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie
 
-buchmässig oder, bei vereinfachter Buchführung nach Artikel 957 Absatz 2 OR119,
-in besonderen Abschreibungstabellen ausgewiesen sind.120
+buchmässig oder, bei vereinfachter Buchführung nach Artikel 957 Absatz 2 OR130,
+in besonderen Abschreibungstabellen ausgewiesen sind.131
+128
+
+Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+129 Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+130 SR 220
+
+38
+
+Direkte Bundessteuer. BG
+
+642.11
+
 2 In der Regel werden die Abschreibungen nach dem tatsächlichen Wert der einzel-
 
 nen Vermögensteile berechnet oder nach ihrer voraussichtlichen Gebrauchsdauer
@@ -2379,7 +2491,7 @@ Absatz 1 verrechenbar gewesen wären.
 
 gungen, welche die Voraussetzungen nach Artikel 70 Absatz 4 Buchstabe b erfüllen,
 werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht mehr begründet
-sind.121
+sind.132
 Art. 63
 
 Rückstellungen
@@ -2415,27 +2527,27 @@ Ersatzbeschaffungen
 1 Werden Gegenstände des betriebsnotwendigen Anlagevermögens ersetzt, so kön-
 
 nen die stillen Reserven auf die als Ersatz erworbenen Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich in der Schweiz befinden.
+Vorbehalten bleibt die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des beweglichen Vermögens.133
+1bis Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 10 Prozent
+des Grund- oder Stammkapitals oder mindestens 10 Prozent des Gewinns und der
 
-119
-120
+131
 
-SR 220
 Fassung gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-121 Eingefügt durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997 (AS 1998 669; BBl 1997 II 1164). Fassung gemäss Ziff. II 2 des
+132 Eingefügt durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997 (AS 1998 669; BBl 1997 II 1164). Fassung gemäss Ziff. II 2 des
 Unternehmenssteuerreformgesetzes II vom 23. März 2007, in Kraft seit 1. Jan. 2011
 (AS 2008 2893; BBl 2005 4733).
+133 Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
+in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
 
-37
+39
 
 642.11
 
 Steuern
 
-Vorbehalten bleibt die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des beweglichen Vermögens.122
-1bis Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 10 Prozent
-des Grund- oder Stammkapitals oder mindestens 10 Prozent des Gewinns und der
-Reserven der anderen Gesellschaft ausmacht und diese Beteiligung während mindestens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war.123
+Reserven der anderen Gesellschaft ausmacht und diese Beteiligung während mindestens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war.134
 2 Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt, so kann im
 
 Umfange der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden oder zugunsten der Erfolgsrechnung aufzulösen.
@@ -2444,7 +2556,7 @@ Umfange der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstel
 betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar
 dient; ausgeschlossen sind insbesondere Vermögensobjekte, die dem Unternehmen
 nur als Vermögensanlage oder nur durch ihren Ertrag dienen.
-Art. 65124
+Art. 65135
 
 Zinsen auf verdecktem Eigenkapital
 
@@ -2452,7 +2564,7 @@ Zum steuerbaren Gewinn der Kapitalgesellschaften und Genossenschaften gehören
 auch die Schuldzinsen, die auf jenen Teil des Fremdkapitals entfallen, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.
 Art. 66
 
-Gewinne von Vereinen, Stiftungen und kollektiven Kapitalanlagen125
+Gewinne von Vereinen, Stiftungen und kollektiven Kapitalanlagen136
 
 1 Die Mitgliederbeiträge an die Vereine und die Einlagen in das Vermögen der Stif-
 
@@ -2462,33 +2574,8 @@ tungen werden nicht zum steuerbaren Gewinn gerechnet.
 erforderlichen Aufwendungen in vollem Umfange abgezogen werden, andere Aufwendungen nur insoweit, als sie die Mitgliederbeiträge übersteigen.
 3 Die kollektiven Kapitalanlagen mit direktem Grundbesitz unterliegen der Gewinn-
 
-steuer für den Ertrag aus direktem Grundbesitz.126
-
-122
-123
-
-124
-125
-126
-
-38
-
-Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
-in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
-Eingefügt durch Anhang Ziff. 7 des Fusionsgesetzes vom 3. Okt. 2003 (AS 2004 2617;
-BBl 2000 4337). Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom
-23. März 2007, in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
-Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-Fassung gemäss Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
-in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
-Fassung gemäss Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
-in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
-
-Direkte Bundessteuer. BG
-
-Art. 66a127
-
-642.11
+steuer für den Ertrag aus direktem Grundbesitz.137
+Art. 66a138
 
 Gewinne von juristischen Personen mit ideellen Zwecken
 
@@ -2502,6 +2589,31 @@ Verluste
 1 Vom Reingewinn der Steuerperiode können Verluste aus sieben der Steuerperiode
 
 (Art. 79) vorangegangenen Geschäftsjahren abgezogen werden, soweit sie bei der
+134
+
+135
+136
+137
+138
+
+40
+
+Eingefügt durch Anhang Ziff. 7 des Fusionsgesetzes vom 3. Okt. 2003 (AS 2004 2617;
+BBl 2000 4337). Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom
+23. März 2007, in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
+Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+Fassung gemäss Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
+Fassung gemäss Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
+Eingefügt durch Ziff. I 1 des BG vom 20. März 2015 über die Gewinnbesteuerung von
+juristischen Personen mit ideellen Zwecken, in Kraft seit 1. Jan. 2018 (AS 2015 2947;
+BBl 2014 5369).
+
+Direkte Bundessteuer. BG
+
+642.11
+
 Berechnung des steuerbaren Reingewinnes dieser Jahre nicht berücksichtigt werden
 konnten.
 2 Mit Leistungen zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung, die
@@ -2511,11 +2623,11 @@ Gewinnen verrechnet werden konnten.
 
 2. Kapitel: Steuerberechnung
 1. Abschnitt: Kapitalgesellschaften und Genossenschaften
-Art. 68128
+Art. 68139
 Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 8,5 Prozent des Reingewinns.
 
 2. Abschnitt: Gesellschaften mit Beteiligungen
-Art. 69129
+Art. 69140
 
 Ermässigung
 
@@ -2530,21 +2642,7 @@ b.
 zu mindestens 10 Prozent am Gewinn und an den Reserven einer anderen
 Gesellschaft beteiligt ist; oder
 
-127
-
-Eingefügt durch Ziff. I 1 des BG vom 20. März 2015 über die Gewinnbesteuerung von
-juristischen Personen mit ideellen Zwecken, in Kraft seit 1. Jan. 2018 (AS 2015 2947;
-BBl 2014 5369).
-128 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-129 Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
-in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
-
-39
-
-642.11
 c.
-
-Steuern
 
 Beteiligungsrechte im Verkehrswert von mindestens einer Million Franken
 hält.
@@ -2560,39 +2658,62 @@ Beitrages von 5 Prozent zur Deckung des Verwaltungsaufwandes; der Nachweis des
 effektiven Verwaltungsaufwandes bleibt vorbehalten. Als Finanzierungsaufwand
 gelten Schuldzinsen sowie weiterer Aufwand, der wirtschaftlich den Schuldzinsen
 gleichzustellen ist. Zum Ertrag aus Beteiligungen gehören auch die Kapitalgewinne
-auf diesen Beteiligungen sowie die Erlöse aus dazugehörigen Bezugsrechten. Artikel 207a bleibt vorbehalten.130
+
+139
+
+Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+140 Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
+in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
+
+41
+
+642.11
+
+Steuern
+
+auf diesen Beteiligungen sowie die Erlöse aus dazugehörigen Bezugsrechten. Artikel 207a bleibt vorbehalten.141
 2 Keine Beteiligungserträge sind:
 
-a.131 …
+a.142 …
 b.
 
 Erträge, die bei der leistenden Kapitalgesellschaft oder Genossenschaft geschäftsmässig begründeten Aufwand darstellen;
 
-c.132 Aufwertungsgewinne auf Beteiligungen.
+c.143 Aufwertungsgewinne auf Beteiligungen.
 3 Der Ertrag aus einer Beteiligung wird bei der Berechnung der Ermässigung nur
 
 berücksichtigt, soweit auf der gleichen Beteiligung zu Lasten des steuerbaren Reingewinns (Art. 58 ff.) keine Abschreibung vorgenommen wird, die mit diesem Ertrag
-im Zusammenhang steht.133
+im Zusammenhang steht.144
 4 Kapitalgewinne werden bei der Berechnung der Ermässigung nur berücksichtigt:
 
 a.
 
 soweit der Veräusserungserlös die Gestehungskosten übersteigt;
 
-b.134 wenn die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder
+b.145 wenn die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder
 Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf
 mindestens 10 Prozent des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz der veräussernden Kapitalgesellschaft oder Genossenschaft war; fällt die Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, so kann die
 Ermässigung für jeden folgenden Veräusserungsgewinn nur beansprucht
 werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem
-Verkauf einen Verkehrswert von mindestens einer Million Franken hatten.135
-130
-131
-132
-133
-134
-135
+Verkauf einen Verkehrswert von mindestens einer Million Franken hatten.146
+5 Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken,
 
-40
+führen zu einer Berichtigung des steuerbaren Reingewinns oder zu einer Kürzung der
+Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne
+und Kapitalverluste oder Abschreibungen auf Beteiligungen im Sinne der Artikel 62,
+69 und 70 in kausalem Zusammenhang stehen.147
+6 Bei Konzernobergesellschaften von systemrelevanten Banken nach Artikel 7 Ab-
+
+satz 1 des Bankengesetzes vom 8. November 1934148 (BankG) werden für die Berechnung des Nettoertrags nach Absatz 1 der Finanzierungsaufwand und die For141
+142
+143
+144
+145
+146
+147
+148
+
+42
 
 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
 Aufgehoben durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
@@ -2601,32 +2722,39 @@ Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unterneh
 Fassung gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II vom 23. März 2007,
 in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
 Eingefügt durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+Eingefügt durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+SR 952.0
 
 Direkte Bundessteuer. BG
 
 642.11
 
-5 Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken,
+derung in der Bilanz aus konzernintern weitergegebenen Mitteln folgender Anleihen
+nicht berücksichtigt:
+a.
 
-führen zu einer Berichtigung des steuerbaren Reingewinns oder zu einer Kürzung der
-Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne
-und Kapitalverluste oder Abschreibungen auf Beteiligungen im Sinne der Artikel 62,
-69 und 70 in kausalem Zusammenhang stehen.136
+Pflichtwandelanleihen und Anleihen mit Forderungsverzicht nach Artikel 11
+Absatz 4 BankG; und
+
+b.
+
+Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen im Sinne
+der Artikel 28–32 BankG.149
 
 3. Abschnitt: Vereine, Stiftungen und übrige juristische Personen
 Art. 71
 1 Die Gewinnsteuer der Vereine, Stiftungen und übrigen juristischen Personen be-
 
-trägt 4,25 Prozent des Reingewinnes.137
+trägt 4,25 Prozent des Reingewinnes.150
 2 Gewinne unter 5000 Franken werden nicht besteuert.
 
-4. Abschnitt:138 Kollektive Kapitalanlagen
+4. Abschnitt:151 Kollektive Kapitalanlagen
 Art. 72
 Die Gewinnsteuer der kollektiven Kapitalanlagen mit direktem Grundbesitz beträgt
 4,25 Prozent des Reingewinnes.
 
 Dritter Titel: …
-Art. 73–78139
+Art. 73–78152
 
 Vierter Titel: Zeitliche Bemessung
 Art. 79
@@ -2635,28 +2763,29 @@ Steuerperiode
 
 1 Die Steuer vom Reingewinn wird für jede Steuerperiode festgesetzt und erho-
 
-ben.140
-2 Als Steuerperiode gilt das Geschäftsjahr.
+ben.153
+149
 
-136
-137
-138
-139
-140
+150
+151
+152
+153
 
-Eingefügt durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+Eingefügt durch Ziff. I 1 des BG vom 14. Dez. 2018 über die Berechnung des Beteiligungsabzugs bei systemrelevanten Banken, in Kraft seit 1. Jan. 2019 (AS 2019 1207;
+BBl 2018 1263).
 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
 Fassung gemäss Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
 Aufgehoben durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
 
-41
+43
 
 642.11
 
 Steuern
 
+2 Als Steuerperiode gilt das Geschäftsjahr.
 3 In
 
 jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden. Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte sowie bei Abschluss der Liquidation.
@@ -2670,7 +2799,7 @@ Bemessung des Reingewinns
 einen Geschäftsbetrieb oder eine Betriebsstätte ins Ausland, so werden die aus nicht
 versteuertem Gewinn gebildeten stillen Reserven zusammen mit dem Reingewinn
 des letzten Geschäftsjahres besteuert.
-Art. 81141
+Art. 81154
 Art. 82
 
 Steuersätze
@@ -2690,7 +2819,7 @@ Der Quellensteuer unterworfene Personen
 
 ligung nicht besitzen, in der Schweiz jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, werden für ihr Einkommen aus unselbständiger Erwerbstätigkeit
 einem Steuerabzug an der Quelle unterworfen. Davon ausgenommen sind Einkünfte,
-die der Besteuerung nach Artikel 37a unterstehen.142
+die der Besteuerung nach Artikel 37a unterstehen.155
 2 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden im
 
 ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
@@ -2699,22 +2828,23 @@ Art. 84
 Steuerbare Leistungen
 
 1 Die Quellensteuer wird von den Bruttoeinkünften berechnet.
-2 Steuerbar sind alle Einkünfte aus Arbeitsverhältnis, einschliesslich der Nebenein-
 
-künfte wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienst141
+154
 
 Aufgehoben durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-142 Zweiter Satz eingefügt durch Anhang Ziff. 4 des BG vom 17. Juni 2005 gegen die
+155 Zweiter Satz eingefügt durch Anhang Ziff. 4 des BG vom 17. Juni 2005 gegen die
 Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
 
-42
+44
 
 Direkte Bundessteuer. BG
 
 642.11
 
-alters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte
-Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile sowie Ersatzeinkünfte wie Taggelder aus Kranken- und Unfallversicherung und Arbeitslosenversicherung.143
+2 Steuerbar sind alle Einkünfte aus Arbeitsverhältnis, einschliesslich der Nebenein-
+
+künfte wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte
+Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile sowie Ersatzeinkünfte wie Taggelder aus Kranken- und Unfallversicherung und Arbeitslosenversicherung.156
 3 Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenös-
 
 sische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -2725,7 +2855,7 @@ Grundlage des Steuertarifs
 1 Die
 
 Eidgenössische Steuerverwaltung (ESTV) bestimmt die Höhe des Steuerabzuges entsprechend den für die Einkommenssteuer natürlicher Personen geltenden
-Steuersätzen.144
+Steuersätzen.157
 
 2 Sie bestimmt ferner im Einvernehmen mit der kantonalen Behörde die Ansätze, die
 
@@ -2763,13 +2893,13 @@ b.
 
 dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den Steuerabzug auszustellen;
 
-143
+156
 
 Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-144 Fassung gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
+157 Fassung gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 
-43
+45
 
 642.11
 c.
@@ -2828,14 +2958,13 @@ Künstler, Sportler und Referenten
 künstler, Musiker und Artisten, sowie Sportler und Referenten sind für Einkünfte aus
 ihrer in der Schweiz ausgeübten persönlichen Tätigkeit und für weitere damit verbundene Entschädigungen steuerpflichtig. Dies gilt auch für Einkünfte und Entschädigungen, die nicht dem Künstler oder Referenten selber, sondern einem Dritten
 zufliessen, der seine Tätigkeit organisiert hat.
+2 Die Steuer beträgt:
 
-44
+46
 
 642.11
 
 Direkte Bundessteuer. BG
-
-2 Die Steuer beträgt:
 
 –
 –
@@ -2868,11 +2997,11 @@ Verwaltungsräte
 1 Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von
 
 juristischen Personen mit Sitz oder tatsächlicher Verwaltung in der Schweiz sind für
-die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig.145
+die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig.158
 2 Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von
 
 ausländischen Unternehmungen, welche in der Schweiz Betriebsstätten unterhalten,
-sind für die ihnen zu Lasten dieser Betriebsstätten ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig.146
+sind für die ihnen zu Lasten dieser Betriebsstätten ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig.159
 3 Die Steuer beträgt 5 Prozent der Bruttoeinkünfte.
 
 Art. 94
@@ -2885,7 +3014,7 @@ Grund- oder Faustpfand auf Grundstücken in der Schweiz gesichert sind, sind fü
 ihnen ausgerichteten Zinsen steuerpflichtig.
 2 Die Steuer beträgt 3 Prozent der Bruttoeinkünfte.
 
-Art. 95147
+Art. 95160
 
 Empfänger von Vorsorgeleistungen aus öffentlich-rechtlichem
 Arbeitsverhältnis
@@ -2894,14 +3023,15 @@ Arbeitsverhältnis
 
 Vergütungen, die sie auf Grund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz in der
 Schweiz erhalten, sind für diese Leistungen steuerpflichtig.
-145
+
+158
 
 Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-146 Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-147 Fassung gemäss Ziff. I 5 des BG vom 19. März 1999 über das Stabilisierungsprogramm
+159 Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
+160 Fassung gemäss Ziff. I 5 des BG vom 19. März 1999 über das Stabilisierungsprogramm
 1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
 
-45
+47
 
 642.11
 
@@ -2921,7 +3051,7 @@ der gebundenen Selbstvorsorge sind hierfür steuerpflichtig.
 2 Die Steuer beträgt bei Renten 1 Prozent der Bruttoeinkünfte; bei Kapitalleistungen
 
 wird sie gemäss Artikel 38 Absatz 2 berechnet.
-Art. 97148
+Art. 97161
 
 Arbeitnehmer bei internationalen Transporten
 
@@ -2930,7 +3060,7 @@ Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der
 Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte in der Schweiz erhalten, werden für diese Leistungen nach den Artikeln
 83–86 besteuert; davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit
 an Bord eines Hochseeschiffes.
-Art. 97a149
+Art. 97a162
 
 Empfänger von Mitarbeiterbeteiligungen
 
@@ -2940,7 +3070,7 @@ Mitarbeiteroptionen (Art. 17b Abs. 3) im Ausland wohnhaft sind, werden für den
 geldwerten Vorteil anteilsmässig nach Artikel 17d steuerpflichtig.
 2 Die Steuer beträgt 11,5 Prozent des geldwerten Vorteils.
 
-Art. 98150
+Art. 98163
 
 Begriffsbestimmung
 
@@ -2958,14 +3088,14 @@ Pflichten des Schuldners der steuerbaren Leistung
 
 1 Der Schuldner der steuerbaren Leistung ist verpflichtet:
 
-148
+161
 
 Fassung gemäss Anhang 2 Ziff. II 2 des Landesversorgungsgesetzes vom 17. Juni 2016, in
 Kraft seit 1. Juni 2017 (AS 2017 3097; BBl 2014 7119).
-149 Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-150 Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
+162 Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
+163 Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
 
-46
+48
 
 Direkte Bundessteuer. BG
 
@@ -2986,7 +3116,7 @@ die Steuern periodisch der zuständigen Steuerbehörde abzuliefern, mit ihr
 darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in
 alle Unterlagen zu gewähren;
 
-d.151 die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen
+d.164 die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen
 zu entrichten; die Arbeitgeberin schuldet die anteilsmässige Steuer auch
 dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
 2 Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellen-
@@ -3009,20 +3139,20 @@ Art. 102
 Organisation
 
 1 Die Aufsicht des Bundes über die Steuererhebung (Art. 2) wird vom EFD ausgeübt.
-2 Die ESTV152 sorgt für die einheitliche Anwendung dieses Gesetzes. Sie erlässt die
+2 Die ESTV165 sorgt für die einheitliche Anwendung dieses Gesetzes. Sie erlässt die
 Vorschriften für die richtige und einheitliche Veranlagung und den Bezug der direkten Bundessteuer. Sie kann die Verwendung bestimmter Formulare vorschreiben.
 3 Eidgenössische Beschwerdeinstanz ist das Bundesgericht.
-4 …153
+4 …166
 
-151
+164
 
 Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-152 Ausdruck gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
+165 Ausdruck gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-153 Aufgehoben durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, mit Wirkung seit
+166 Aufgehoben durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, mit Wirkung seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 
-47
+49
 
 642.11
 
@@ -3053,7 +3183,7 @@ d.
 im Einzelfalle verlangen, dass die Veranlagung oder der Einspracheentscheid
 auch ihr eröffnet wird;
 
-e.154 verlangen, dass ihr Verfügungen, Einsprache- und Beschwerdeentscheide
+e.167 verlangen, dass ihr Verfügungen, Einsprache- und Beschwerdeentscheide
 über Gesuche um Erlass der direkten Bundessteuer eröffnet werden.
 2 Das EFD kann auf Antrag der ESTV die nötigen Anordnungen treffen, wenn sich
 
@@ -3061,10 +3191,10 @@ ergibt, dass die Veranlagungsarbeiten in einem Kanton ungenügend oder unzweckm�
 Antrag an, dass einstweilen keine Veranlagungen eröffnet werden dürfen.
 
 2. Kapitel: Kantonale Behörden
-1. Abschnitt: Organisation und Aufsicht155
+1. Abschnitt: Organisation und Aufsicht168
 Art. 104
 
-Organisation156
+Organisation169
 
 1 Die kantonale Verwaltung für die direkte Bundessteuer leitet und überwacht den
 
@@ -3079,20 +3209,20 @@ ge Amtsstelle.
 zugsbehörde, soweit das Bundesrecht nichts anderes bestimmt. Können die notwendigen Anordnungen von einem Kanton nicht rechtzeitig getroffen werden, so erlässt
 der Bundesrat vorläufig die erforderlichen Bestimmungen.
 
-154
+167
 
 Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-155 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
+168 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
 (AS 2013 1345; BBl 2012 4769).
-156 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
+169 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
 (AS 2013 1345; BBl 2012 4769).
 
-48
+50
 
 Direkte Bundessteuer. BG
 
-Art. 104a157
+Art. 104a170
 
 642.11
 
@@ -3107,10 +3237,10 @@ abgenommen wird, Bericht.
 2 Wird die Prüfung nicht vorgenommen oder erhalten die ESTV und die Eidgenössi-
 
 sche Finanzkontrolle nicht rechtzeitig Bericht, so kann das EFD auf Antrag der
-ESTV und auf Kosten des Kantons ein nach den Vorschriften des Revisionsaufsichtsgesetzes vom 16. Dezember 2005158 als Revisionsexperte zugelassenes Revisionsunternehmen mit der Prüfung beauftragen.
+ESTV und auf Kosten des Kantons ein nach den Vorschriften des Revisionsaufsichtsgesetzes vom 16. Dezember 2005171 als Revisionsexperte zugelassenes Revisionsunternehmen mit der Prüfung beauftragen.
 
 2. Abschnitt: Örtliche Zuständigkeit
-Art. 105159
+Art. 105172
 
 Bei persönlicher Zugehörigkeit
 
@@ -3132,22 +3262,22 @@ ihrer tatsächlichen Verwaltung im Kanton haben.
 dem Kanton besteuert, in dem sie im Zeitpunkt der Fälligkeit ihren steuerrechtlichen
 Wohnsitz haben.
 
-157
+170
 
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
 (AS 2013 1345; BBl 2012 4769).
-158 SR 221.302
-159 Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
+171 SR 221.302
+172 Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
 zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
 
-49
+51
 
 642.11
 
 Steuern
 
-Art. 106160
+Art. 106173
 
 Bei wirtschaftlicher Zugehörigkeit
 
@@ -3204,16 +3334,16 @@ Bei ungewisser oder streitiger Zuständigkeit
 die Veranlagungsbehörden nur eines Kantons in Frage kommen, von der kantonalen
 Verwaltung für die direkte Bundessteuer, wenn mehrere Kantone in Frage kommen,
 von der ESTV bestimmt. Die Verfügung der ESTV unterliegt der Beschwerde nach
-den allgemeinen Bestimmungen über die Bundesrechtspflege.161
-160
+den allgemeinen Bestimmungen über die Bundesrechtspflege.174
+173
 
 Fassung gemäss Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
 zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, in Kraft seit
 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
-161 Fassung des Satzes gemäss Anhang Ziff. 57 des Verwaltungsgerichtsgesetzes vom
+174 Fassung des Satzes gemäss Anhang Ziff. 57 des Verwaltungsgerichtsgesetzes vom
 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
-50
+52
 
 Direkte Bundessteuer. BG
 
@@ -3239,8 +3369,8 @@ a.
 
 an der Sache ein persönliches Interesse hat;
 
-b.162 mit einer Partei durch Ehe oder eingetragene Partnerschaft verbunden ist oder mit ihr eine faktische Lebensgemeinschaft führt;
-bbis.163 mit einer Partei in gerader Linie oder bis zum dritten Grade in der Seitenlinie verwandt oder verschwägert ist;
+b.175 mit einer Partei durch Ehe oder eingetragene Partnerschaft verbunden ist oder mit ihr eine faktische Lebensgemeinschaft führt;
+bbis.176 mit einer Partei in gerader Linie oder bis zum dritten Grade in der Seitenlinie verwandt oder verschwägert ist;
 c.
 
 Vertreter einer Partei ist oder für eine Partei in der gleichen Sache tätig war;
@@ -3267,14 +3397,14 @@ in amtliche Akten verweigern.
 
 recht gegeben ist.
 
-162
+175
 
 Fassung gemäss Anhang Ziff. 24 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-163 Eingefügt durch Anhang Ziff. 24 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+176 Eingefügt durch Anhang Ziff. 24 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
-51
+53
 
 642.11
 Art. 111
@@ -3306,8 +3436,8 @@ soweit sie Aufgaben der öffentlichen Verwaltung wahrnehmen.
 3 Von der Auskunfts- und Mitteilungspflicht ausgenommen sind die Organe der
 
 Schweizerischen Post und der öffentlichen Kreditinstitute für Tatsachen, die einer
-besonderen, gesetzlich auferlegten Geheimhaltung unterstehen.164
-Art. 112a165
+besonderen, gesetzlich auferlegten Geheimhaltung unterstehen.177
+Art. 112a178
 
 Datenbearbeitung
 
@@ -3315,24 +3445,24 @@ Datenbearbeitung
 
 onssystem. Dieses kann besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen enthalten, die steuerrechtlich wesentlich sind.
 1bis Die ESTV und die Behörden nach Artikel 111 sind berechtigt, die Versichertennummer der Alters- und Hinterlassenenversicherung nach den Bestimmungen des
-Bundesgesetzes vom 20. Dezember 1946166 über die Alters- und Hinterlassenenversicherung (AHVG) für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu
-verwenden.167
+Bundesgesetzes vom 20. Dezember 1946179 über die Alters- und Hinterlassenenversicherung (AHVG) für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu
+verwenden.180
 2 Die ESTV und die Behörden nach Artikel 111 geben einander die Daten weiter, die
 für die Erfüllung ihrer Aufgaben dienlich sein können. Die Behörden nach Artikel
 112 geben den mit dem Vollzug dieses Gesetzes betrauten Behörden die Daten
 weiter, die für die Durchführung dieses Gesetzes von Bedeutung sein können.
 
-164
+177
 
 Fassung gemäss Anhang Ziff. 14 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
-165 Eingefügt durch Ziff. VI 3 des BG vom 24. März 2000 über die Schaffung und die
+178 Eingefügt durch Ziff. VI 3 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-166 SR 831.10
-167 Eingefügt durch Anhang Ziff. 5 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+179 SR 831.10
+180 Eingefügt durch Anhang Ziff. 5 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
 
-52
+54
 
 Direkte Bundessteuer. BG
 
@@ -3373,7 +3503,7 @@ Organisation und den Betrieb des Informationssystems, über die Kategorien der z
 erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten.
 7 Können sich Bundesämter über die Datenbekanntgabe nicht einigen, so entscheidet
 der Bundesrat endgültig. In allen andern Fällen entscheidet das Bundesgericht im
-Verfahren nach Artikel 120 des Bundesgerichtsgesetzes vom 17. Juni 2005168.169
+Verfahren nach Artikel 120 des Bundesgerichtsgesetzes vom 17. Juni 2005181.182
 
 2. Kapitel: Verfahrensrechtliche Stellung der Ehegatten
 Art. 113
@@ -3391,14 +3521,14 @@ gatte innert Frist handelt.
 
 rechtlich und tatsächlich ungetrennter Ehe leben, werden an die Ehegatten gemeinsam gerichtet.
 
-168
-169
+181
+182
 
 SR 173.110
 Fassung zweiter Satz gemäss Anhang Ziff. 57 des Verwaltungsgerichtsgesetzes vom
 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
-53
+55
 
 642.11
 
@@ -3457,7 +3587,7 @@ und Rechten steht. Die Behörde kann den Vertreter auffordern, sich durch schrif
 
 nen gemeinsamen Vertreter oder Zustellungsberechtigten bestellt, so ergehen sämtliche Zustellungen an die Ehegatten gemeinsam.
 
-54
+56
 
 Direkte Bundessteuer. BG
 
@@ -3528,7 +3658,7 @@ oder wegen Steuervergehens.
 
 auf jeden Fall verjährt.
 
-55
+57
 
 642.11
 Art. 121
@@ -3573,7 +3703,7 @@ eine vollständige und richtige Besteuerung massgebenden tatsächlichen und rech
 und Geschäftsbücher und Belege an Ort und Stelle einsehen. Die sich daraus ergebenden Kosten können ganz oder teilweise dem Steuerpflichtigen oder jeder andern
 zur Auskunft verpflichteten Person auferlegt werden, die diese durch eine schuldhafte Verletzung von Verfahrenspflichten notwendig gemacht haben.
 
-56
+58
 
 Direkte Bundessteuer. BG
 
@@ -3598,7 +3728,7 @@ reicht, wird aufgefordert, das Versäumte innert angemessener Frist nachzuholen.
 4 Bei verspäteter Einreichung und bei verspäteter Rückgabe einer dem Steuerpflichti-
 
 gen zur Ergänzung zurückgesandten Steuererklärung ist die Fristversäumnis zu entschuldigen, wenn der Steuerpflichtige nachweist, dass er durch Militär- oder Zivildienst, Landesabwesenheit, Krankheit oder andere erhebliche Gründe an der rechtzeitigen Einreichung oder Rückgabe verhindert war und dass er das Versäumte innert
-30 Tagen nach Wegfall der Hinderungsgründe nachgeholt hat.170
+30 Tagen nach Wegfall der Hinderungsgründe nachgeholt hat.183
 Art. 125
 
 Beilagen zur Steuererklärung
@@ -3627,28 +3757,29 @@ Steuerperiode; oder
 
 b.
 
-bei vereinfachter Buchführung nach Artikel 957 Absatz 2 OR171: Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie
-über Privatentnahmen und -einlagen der Steuerperiode.172
+bei vereinfachter Buchführung nach Artikel 957 Absatz 2 OR184: Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie
+über Privatentnahmen und -einlagen der Steuerperiode.185
 
 3 Zudem haben Kapitalgesellschaften und Genossenschaften das ihrer Veranlagung
 
-zur Gewinnsteuer dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Einlagen, Aufgeldern und Zuschüssen
-im Sinne von Artikel 20 Absatz 3, den offenen und den aus versteuertem Gewinn
-170
+zur Gewinnsteuer dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Reserven aus Kapitaleinlagen nach
+Artikel 20 Absätze 3–7, den offenen und den aus versteuertem Gewinn gebildeten
+183
 
 Fassung gemäss Anhang Ziff. 7 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
-171 SR 220
-172 Fassung gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
+184 SR 220
+185 Fassung gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 
-57
+59
 
 642.11
 
 Steuern
 
-gebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.173 174
+stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die
+Bedeutung von Eigenkapital zukommt.186
 Art. 126
 
 Weitere Mitwirkungspflichten
@@ -3664,7 +3795,7 @@ sowie Urkunden über den Geschäftsverkehr vorlegen.
 
 3 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristi-
 
-sche Personen müssen Geschäftsbücher und Aufstellungen nach Artikel 125 Absatz 2 und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet sich nach den Artikeln 957–958f OR175.176 177
+sche Personen müssen Geschäftsbücher und Aufstellungen nach Artikel 125 Absatz 2 und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet sich nach den Artikeln 957–958f OR187.188 189
 
 3. Abschnitt: Bescheinigungspflicht Dritter
 Art. 127
@@ -3698,22 +3829,18 @@ Personen, die mit dem Steuerpflichtigen Geschäfte tätigen oder getätigt haben
 2 Reicht der Steuerpflichtige trotz Mahnung die nötigen Bescheinigungen nicht ein,
 
 so kann sie die Veranlagungsbehörde vom Dritten einfordern. Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
-173
-174
-175
-176
-177
+186
 
-58
-
-Fassung des zweiten Satzes gemäss Ziff. II 2 des Unternehmenssteuerreformgesetzes II
-vom 23. März 2007, in Kraft seit 1. Jan. 2011 (AS 2008 2893; BBl 2005 4733).
-Eingefügt durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-SR 220
-Fassung des zweiten Satzes gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014,
+Eingefügt durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997 (AS 1998 669; BBl 1997 II 1164). Fassung gemäss Ziff. I 2 des BG
+vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit
+1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+187 SR 220
+188 Fassung des zweiten Satzes gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014,
 in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-Fassung gemäss Ziff. II 1 des BG vom 22. Dez. 1999 (Die kaufmännische Buchführung),
+189 Fassung gemäss Ziff. II 1 des BG vom 22. Dez. 1999 (Die kaufmännische Buchführung),
 in Kraft seit 1. Juni 2002 (AS 2002 949; BBl 1999 5149).
+
+60
 
 Direkte Bundessteuer. BG
 
@@ -3747,14 +3874,14 @@ einfache Gesellschaften und Personengesellschaften über alle Verhältnisse,
 die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere
 über ihren Anteil an Einkommen und Vermögen der Gesellschaft;
 
-d.178 Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen einräumen,
+d.190 Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen einräumen,
 über alle für deren Veranlagung notwendigen Angaben; die Einzelheiten regelt der Bundesrat in einer Verordnung.
 2 Dem Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
 3 Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen den Veranla-
 
 gungsbehörden für jede Steuerperiode eine Bescheinigung über alle Verhältnisse
 einreichen, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge
-massgeblich sind.179
+massgeblich sind.191
 
 3. Kapitel: Veranlagung
 Art. 130
@@ -3764,13 +3891,13 @@ Durchführung
 1 Die Veranlagungsbehörde prüft die Steuererklärung und nimmt die erforderlichen
 
 Untersuchungen vor.
-178
+190
 
 Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-179 Fassung gemäss Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
+191 Fassung gemäss Anhang Ziff. II 6 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
 
-59
+61
 
 642.11
 
@@ -3788,7 +3915,7 @@ Eröffnung
 1 Die Veranlagungsbehörde setzt in der Veranlagungsverfügung die Steuerfaktoren
 
 (steuerbares Einkommen, steuerbarer Reingewinn), den Steuersatz und die Steuerbeträge fest. Zudem wird den Kapitalgesellschaften und Genossenschaften der sich
-nach der Veranlagung zur Gewinnsteuer und Berücksichtigung von Gewinnausschüttungen ergebende Stand des Eigenkapitals bekannt gegeben.180
+nach der Veranlagung zur Gewinnsteuer und Berücksichtigung von Gewinnausschüttungen ergebende Stand des Eigenkapitals bekannt gegeben.192
 2 Abweichungen von der Steuererklärung gibt sie dem Steuerpflichtigen spätestens
 
 bei der Eröffnung der Veranlagungsverfügung bekannt.
@@ -3818,15 +3945,15 @@ Fristen
 
 1 Die Frist beginnt mit dem auf die Eröffnung folgenden Tage. Sie gilt als eingehal-
 
-ten, wenn die Einsprache am letzten Tag der Frist bei der Veranlagungsbehörde eingelangt ist, den schweizerischen PTT-Betrieben181 oder einer schweizerischen diplomatischen oder konsularischen Vertretung im Ausland übergeben wurde. Fällt der
+ten, wenn die Einsprache am letzten Tag der Frist bei der Veranlagungsbehörde eingelangt ist, den schweizerischen PTT-Betrieben193 oder einer schweizerischen diplomatischen oder konsularischen Vertretung im Ausland übergeben wurde. Fällt der
 letzte Tag auf einen Samstag, Sonntag oder staatlich anerkannten Feiertag, so läuft
 die Frist am nächstfolgenden Werktag ab.
-180
+192
 
 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-181 Heute: der Schweizerischen Post.
+193 Heute: der Schweizerischen Post.
 
-60
+62
 
 Direkte Bundessteuer. BG
 
@@ -3834,14 +3961,14 @@ Direkte Bundessteuer. BG
 
 2 Eine unzuständige Amtsstelle überweist die bei ihr eingereichte Einsprache ohne
 
-Verzug der zuständigen Veranlagungsbehörde. Die Frist zur Einreichung der Einsprache gilt als eingehalten, wenn diese am letzten Tag der Frist bei der unzuständigen Amtsstelle eingelangt ist oder den schweizerischen PTT-Betrieben182 übergeben
+Verzug der zuständigen Veranlagungsbehörde. Die Frist zur Einreichung der Einsprache gilt als eingehalten, wenn diese am letzten Tag der Frist bei der unzuständigen Amtsstelle eingelangt ist oder den schweizerischen PTT-Betrieben194 übergeben
 wurde.
 3 Auf verspätete Einsprachen wird nur eingetreten, wenn der Steuerpflichtige nach-
 
 weist, dass er durch Militär- oder Zivildienst, Krankheit, Landesabwesenheit oder
 andere erhebliche Gründe an der rechtzeitigen Einreichung verhindert war und dass
 die Einsprache innert 30 Tagen nach Wegfall der Hinderungsgründe eingereicht
-wurde.183
+wurde.195
 Art. 134
 
 Befugnisse der Steuerbehörden
@@ -3875,14 +4002,14 @@ Verfahrenspflichten
 
 Der Steuerpflichtige und der Schuldner der steuerbaren Leistung müssen der Veranlagungsbehörde auf Verlangen über die für die Erhebung der Quellensteuer massgebenden Verhältnisse mündlich oder schriftlich Auskunft erteilen. Die Artikel 123–
 129 gelten sinngemäss.
-182
-183
+194
+195
 
 Heute: der Schweizerischen Post.
 Fassung gemäss Anhang Ziff. 7 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
 
-61
+63
 
 642.11
 Art. 137
@@ -3945,7 +4072,7 @@ angesetzt.
 vorangegangenen Verfahrens gerügt werden.
 4 Artikel 133 gilt sinngemäss.
 
-62
+64
 
 Direkte Bundessteuer. BG
 
@@ -4011,7 +4138,7 @@ unterliegenden Partei auferlegt; wird die Beschwerde teilweise gutgeheissen, so 
 erlegt, wenn er bei pflichtgemässem Verhalten schon im Veranlagungs- oder Einspracheverfahren zu seinem Recht gekommen wäre oder wenn er die Untersuchung
 der kantonalen Steuerrekurskommission durch trölerisches Verhalten erschwert hat.
 
-63
+65
 
 642.11
 
@@ -4022,7 +4149,7 @@ Steuern
 sehen werden.
 4 Für die Zusprechung von Parteikosten gilt Artikel 64 Absätze 1–3 des Verwal-
 
-tungsverfahrensgesetzes vom 20. Dezember 1968184 sinngemäss.
+tungsverfahrensgesetzes vom 20. Dezember 1968196 sinngemäss.
 5 Die Höhe der Kosten des Verfahrens vor der kantonalen Steuerrekurskommission
 
 wird durch das kantonale Recht bestimmt.
@@ -4036,8 +4163,8 @@ tere verwaltungsunabhängige kantonale Instanz vorsehen.
 2 Die Artikel 140–144 gelten sinngemäss.
 
 3. Kapitel: Vor Bundesgericht
-Art. 146185
-Gegen Entscheide letzter kantonaler Instanzen kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005186 beim Bundesgericht Beschwerde geführt
+Art. 146197
+Gegen Entscheide letzter kantonaler Instanzen kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005198 beim Bundesgericht Beschwerde geführt
 werden. Zur Beschwerde in öffentlich-rechtlichen Angelegenheiten ist auch die kantonale Verwaltung für die direkte Bundessteuer berechtigt.
 
 Sechster Titel:
@@ -4051,8 +4178,8 @@ Gründe
 
 oder von Amtes wegen zugunsten des Steuerpflichtigen revidiert werden:
 
-184
-185
+196
+197
 
 a.
 
@@ -4065,9 +4192,9 @@ wenn die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismitte
 SR 172.021
 Fassung gemäss Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassungen an die Allgemeinen
 Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-186 SR 173.110
+198 SR 173.110
 
-64
+66
 
 Direkte Bundessteuer. BG
 
@@ -4084,7 +4211,7 @@ bringt, was er bei der ihm zumutbaren Sorgfalt schon im ordentlichen Verfahren
 hätte geltend machen können.
 3 Die Revision bundesgerichtlicher Urteile richtet sich nach dem Bundesgerichts-
 
-gesetz vom 17. Juni 2005187.188
+gesetz vom 17. Juni 2005199.200
 Art. 148
 
 Frist
@@ -4117,14 +4244,14 @@ wegen von der Behörde, der sie unterlaufen sind, berichtigt werden.
 
 gegen die Verfügung oder den Entscheid ergriffen werden.
 
-187
-188
+199
+200
 
 SR 173.110
 Fassung gemäss Anhang Ziff. 57 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
-65
+67
 
 642.11
 
@@ -4133,7 +4260,7 @@ Steuern
 3. Kapitel: Nachsteuern
 Art. 151
 
-Ordentliche Nachsteuer189
+Ordentliche Nachsteuer201
 
 1 Ergibt sich aufgrund von Tatsachen oder Beweismittel, die der Steuerbehörde nicht
 
@@ -4142,7 +4269,7 @@ Veranlagung auf ein Verbrechen oder ein Vergehen gegen die Steuerbehörde zurüc
 2 Hat der Steuerpflichtige Einkommen, Vermögen und Reingewinn in seiner Steuer-
 
 erklärung vollständig und genau angegeben und das Eigenkapital zutreffend ausgewiesen und haben die Steuerbehörden die Bewertung anerkannt, so kann keine
-Nachsteuer erhoben werden, selbst wenn die Bewertung ungenügend war.190
+Nachsteuer erhoben werden, selbst wenn die Bewertung ungenügend war.202
 Art. 152
 
 Verwirkung
@@ -4169,7 +4296,7 @@ mitgeteilt.
 
 hung weder eingeleitet wird, noch hängig ist, noch von vornherein ausgeschlossen
 werden kann, wird die steuerpflichtige Person auf die Möglichkeit der späteren
-Einleitung eines solchen Strafverfahrens aufmerksam gemacht.191
+Einleitung eines solchen Strafverfahrens aufmerksam gemacht.203
 2 Das Verfahren, das beim Tod des Steuerpflichtigen noch nicht eingeleitet oder
 
 noch nicht abgeschlossen ist, wird gegenüber den Erben eingeleitet oder fortgesetzt.
@@ -4177,18 +4304,18 @@ noch nicht abgeschlossen ist, wird gegenüber den Erben eingeleitet oder fortges
 
 Übrigen sind die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und das Beschwerdeverfahren sinngemäss anwendbar.
 
-189
+201
 
 Fassung gemäss Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-190 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-191 Eingefügt durch Ziff. I 1 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern, in Kraft seit 1. Jan. 2008 (AS 2007 2973; BBl 2006 4021 4039).
+202 Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+203 Eingefügt durch Ziff. I 1 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern, in Kraft seit 1. Jan. 2008 (AS 2007 2973; BBl 2006 4021 4039).
 
-66
+68
 
 Direkte Bundessteuer. BG
 
-Art. 153a192
+Art. 153a204
 
 642.11
 
@@ -4240,12 +4367,12 @@ in ungetrennter Ehe lebenden Ehegatten und der unter seiner elterlichen Sorge st
 
 und im Inventar vorgemerkt.
 
-192
+204
 
 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
 
-67
+69
 
 642.11
 
@@ -4292,7 +4419,7 @@ Tagen der Inventarbehörde bekannt geben.
 4 Der
 
 Inventaraufnahme müssen mindestens ein handlungsfähiger Erbe und der
-gesetzliche Vertreter minderjähriger oder unter umfassender Beistandschaft stehender Erben oder die vorsorgebeauftragte Person beiwohnen.193
+gesetzliche Vertreter minderjähriger oder unter umfassender Beistandschaft stehender Erben oder die vorsorgebeauftragte Person beiwohnen.205
 
 Art. 158
 
@@ -4307,9 +4434,9 @@ den Erben zuhanden der Inventarbehörde auf Verlangen schriftlich alle damit zus
 der Dritte die verlangten Angaben direkt der Inventarbehörde machen.
 3 Im übrigen gelten die Artikel 127 und 128 sinngemäss.
 
-193
+205
 
-68
+70
 
 Fassung gemäss Anhang Ziff. 18 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
@@ -4324,7 +4451,7 @@ Art. 159
 zuständig, an dem der Erblasser seinen letzten steuerrechtlichen Wohnsitz oder Aufenthalt gehabt oder steuerbare Werte besessen hat.
 2 Ordnet die Erwachsenenschutzbehörde oder das Gericht eine Inventaraufnahme an,
 
-so wird eine Ausfertigung des Inventars der Inventarbehörde zugestellt.194 Diese
+so wird eine Ausfertigung des Inventars der Inventarbehörde zugestellt.206 Diese
 kann es übernehmen oder nötigenfalls ergänzen.
 3 Die Zivilstandsämter informieren bei einem Todesfall unverzüglich die Steuer-
 
@@ -4350,21 +4477,21 @@ a.
 
 die Steuer auf Kapitalleistungen aus Vorsorge (Art. 38);
 
-b.195 …
+b.207 …
 c.
 
 die Nachsteuer (Art. 151).
 
 4 In jedem Falle wird die Steuer fällig:
 
-194
+206
 
 Fassung gemäss Anhang Ziff. 18 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-195 Aufgehoben durch Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
+207 Aufgehoben durch Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
 zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, mit Wirkung seit
 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
 
-69
+71
 
 642.11
 
@@ -4439,7 +4566,7 @@ einen Verzugszins bezahlen, der vom EFD festgesetzt wird.
 
 vertreten hat, noch keine Steuerrechnung erhalten, so beginnt die Zinspflicht 30 Tage
 nach deren Zustellung.
-70
+72
 
 Direkte Bundessteuer. BG
 
@@ -4480,7 +4607,7 @@ hängig gemacht werden.
 oder wenn die Bedingungen, an die sie geknüpft sind, nicht erfüllt werden.
 
 4. Kapitel: Erlass der Steuer
-Art. 167196
+Art. 167208
 
 Voraussetzungen
 
@@ -4495,26 +4622,25 @@ und nicht ihren Gläubigerinnen oder Gläubigern zugutezukommen.
 3 Bussen und Nachsteuern werden nur in besonders begründeten Ausnahmefällen
 
 erlassen.
+4 Die Erlassbehörde tritt nur auf Erlassgesuche ein, die vor Zustellung des Zahlungs-
 
-196
+befehls (Art. 38 Abs. 2 des BG vom 11. April 1889209 über Schuldbetreibung und
+Konkurs; SchKG) eingereicht werden.
+208
 
 Fassung gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 
-71
+73
 
 642.11
 
 Steuern
 
-4 Die Erlassbehörde tritt nur auf Erlassgesuche ein, die vor Zustellung des Zahlungs-
-
-befehls (Art. 38 Abs. 2 des BG vom 11. April 1889197 über Schuldbetreibung und
-Konkurs; SchKG) eingereicht werden.
 5 In Quellensteuerfällen kann nur die steuerpflichtige Person selbst oder die von ihr
 
 bestimmte vertragliche Vertretung ein Erlassgesuch einreichen.
-Art. 167a198
+Art. 167a210
 
 Ablehnungsgründe
 
@@ -4544,7 +4670,7 @@ e.
 während des Beurteilungszeitraums andere Gläubigerinnen oder Gläubiger
 bevorzugt behandelt hat.
 
-Art. 167b199
+Art. 167b211
 
 Erlassbehörde
 
@@ -4554,7 +4680,7 @@ kantonale Behörde (Erlassbehörde).
 2 Sie legen das Verfahren fest, soweit es nicht bundesrechtlich geregelt ist. Dies gilt
 
 auch für das Erlassverfahren in Quellensteuerfällen.
-Art. 167c200
+Art. 167c212
 
 Inhalt des Erlassgesuchs
 
@@ -4562,22 +4688,22 @@ Das Erlassgesuch muss schriftlich und begründet sein und die nötigen Beweismit
 enthalten. Im Gesuch ist die Notlage darzulegen, derzufolge die Zahlung der Steuer,
 des Zinses oder der Busse eine grosse Härte bedeuten würde.
 
-197
-198
+209
+210
 
 SR 281.1
 Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-199 Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
+211 Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-200 Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
+212 Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 
-72
+74
 
 Direkte Bundessteuer. BG
 
-Art. 167d201
+Art. 167d213
 
 642.11
 
@@ -4596,18 +4722,18 @@ auf das Gesuch einzutreten.
 
 frei. Der gesuchstellenden Person können jedoch die Kosten ganz oder teilweise
 auferlegt werden, wenn sie ein offensichtlich unbegründetes Gesuch eingereicht hat.
-Art. 167e202
+Art. 167e214
 
 Untersuchungsmittel der Erlassbehörde
 
 Die Erlassbehörde verfügt über sämtliche Untersuchungsmittel nach diesem Gesetz.
-Art. 167f203
+Art. 167f215
 
 Ausführungsbestimmungen
 
 Das EFD umschreibt in einer Verordnung insbesondere die Voraussetzungen für den
 Steuererlass, die Gründe für dessen Ablehnung sowie das Erlassverfahren näher.
-Art. 167g204
+Art. 167g216
 
 Rechtsmittelverfahren
 
@@ -4623,14 +4749,14 @@ den Entscheid einer verwaltungsunabhängigen Instanz dieselben Rechtsmittel ergr
 5 Die gesuchstellende Person, die Erlassbehörde und die ESTV können den Ent-
 
 scheid der letzten kantonalen Instanz nach Massgabe des Bundesgerichtsgesetzes
-vom 17. Juni 2005205 mit Beschwerde in öffentlich-rechtlichen Angelegenheiten
+vom 17. Juni 2005217 mit Beschwerde in öffentlich-rechtlichen Angelegenheiten
 beim Bundesgericht anfechten.
 
-201
-202
-203
-204
-205
+213
+214
+215
+216
+217
 
 Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
@@ -4642,7 +4768,7 @@ Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft 
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 SR 173.110
 
-73
+75
 
 642.11
 
@@ -4681,30 +4807,30 @@ schriften oder durch Bankbürgschaft geleistet werden.
 
 Steuerpflichtige kann gegen die Sicherstellungsverfügung innert 30 Tagen
 nach Zustellung bei der kantonalen Steuerrekurskommission Beschwerde führen.
-Artikel 146 ist anwendbar.206
+Artikel 146 ist anwendbar.218
 
 4 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
 
-kung.207
+kung.219
 
-206
+218
 
 Fassung gemäss Anhang Ziff. 57 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-207 Fassung gemäss Anhang Ziff. 57 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+219 Fassung gemäss Anhang Ziff. 57 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
-74
+76
 
 Direkte Bundessteuer. BG
 
-Art. 170208
+Art. 170220
 
 642.11
 
 Arrest
 
-1 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 SchKG209. Der
+1 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 SchKG221. Der
 
 Arrest wird durch das zuständige Betreibungsamt vollzogen.
 2 Die Einsprache gegen den Arrestbefehl nach Artikel 278 SchKG ist nicht zulässig.
@@ -4743,13 +4869,13 @@ Grundstück, so kann die kantonale Verwaltung für die direkte Bundessteuer vom
 Käufer oder Verkäufer verlangen, 3 Prozent der Kaufsumme als Sicherheit des für
 die Vermittlungstätigkeit geschuldeten Steuerbetrages zu hinterlegen.
 
-208
+220
 
 Fassung gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-209 SR 281.1
+221 SR 281.1
 
-75
+77
 
 642.11
 
@@ -4802,7 +4928,7 @@ auf das Dreifache erhöht werden.
 
 wird von einer Strafverfolgung abgesehen (straflose Selbstanzeige), wenn:
 
-76
+78
 
 a.
 
@@ -4818,11 +4944,11 @@ c.
 
 642.11
 
-sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.210
+sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.222
 
 4 Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach
 
-Absatz 3 auf einen Fünftel der hinterzogenen Steuer ermässigt.211
+Absatz 3 auf einen Fünftel der hinterzogenen Steuer ermässigt.223
 Art. 176
 
 Versuchte Steuerhinterziehung
@@ -4845,7 +4971,7 @@ bestraft und haftet überdies solidarisch für die hinterzogene Steuer.
 zu 50 000 Franken.
 3 Zeigt sich eine Person nach Absatz 1 erstmals selbst an und sind die Voraussetzun-
 
-gen nach Artikel 175 Absatz 3 Buchstaben a und b erfüllt, so wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt.212
+gen nach Artikel 175 Absatz 3 Buchstaben a und b erfüllt, so wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt.224
 Art. 178
 
 Verheimlichung oder Beiseiteschaffung von Nachlasswerten
@@ -4855,25 +4981,25 @@ im Inventarverfahren
 
 verheimlicht oder beiseite schafft in der Absicht, sie der Inventaraufnahme zu entziehen,
 wer zu einer solchen Handlung anstiftet oder dazu Hilfe leistet,
-wird mit Busse bestraft.213
+wird mit Busse bestraft.225
 2 Die Busse beträgt bis zu 10 000 Franken, in schweren Fällen oder bei Rückfall bis
 
 zu 50 000 Franken.
 3 Der Versuch einer Verheimlichung oder Beiseiteschaffung von Nachlasswerten ist
 
 ebenfalls strafbar. Die Strafe kann milder sein als bei vollendeter Begehung.
-210
+222
 
 Fassung gemäss Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-211 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
+223 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-212 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
+224 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-213 Fassung gemäss Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
+225 Fassung gemäss Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
 
-77
+79
 
 642.11
 
@@ -4890,10 +5016,10 @@ die Widerhandlung keiner Steuerbehörde bekannt ist; und
 b.
 
 die Person die Verwaltung bei der Berichtigung des Inventars vorbehaltlos
-unterstützt.214
+unterstützt.226
 
-Art. 179215
-Art. 180216
+Art. 179227
+Art. 180228
 
 Steuerhinterziehung von Ehegatten
 
@@ -4905,7 +5031,7 @@ keine Widerhandlung nach Artikel 177 dar.
 3. Kapitel: Juristische Personen
 Art. 181
 
-Allgemeines217
+Allgemeines229
 
 1 Werden mit Wirkung für eine juristische Person Verfahrenspflichten verletzt, Steu-
 
@@ -4923,22 +5049,22 @@ behalten.
 
 Personengesamtheiten ohne juristische Persönlichkeit gelten die Absätze 1–3 sinngemäss.
 
-214
+226
 
 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-215 Aufgehoben durch Ziff. I 1 des BG vom 8. Okt. 2004 über die Aufhebung der Haftung
+227 Aufgehoben durch Ziff. I 1 des BG vom 8. Okt. 2004 über die Aufhebung der Haftung
 der Erben für Steuerbussen, mit Wirkung seit 1. März 2005 (AS 2005 1051;
 BBl 2004 1437 1451). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-216 Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern, in Kraft seit 1. Jan. 2008 (AS 2007 2973; BBl 2006 4021 4039).
-217 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
+228 Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern, in Kraft seit 1. Jan. 2008 (AS 2007 2973; BBl 2006 4021 4039).
+229 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
 
-78
+80
 
 Direkte Bundessteuer. BG
 
-Art. 181a218
+Art. 181a230
 
 642.11
 
@@ -4970,7 +5096,7 @@ der Schweiz;
 b.
 
 nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom
-3. Oktober 2003219 (FusG) durch die neue juristische Person für die vor der
+3. Oktober 2003231 (FusG) durch die neue juristische Person für die vor der
 Umwandlung begangenen Steuerhinterziehungen;
 
 c.
@@ -4995,18 +5121,6 @@ Absatz 1 auf einen Fünftel der hinterzogenen Steuer ermässigt.
 
 keine Selbstanzeige mehr eingereicht werden.
 
-218
-
-Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
-1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-219 SR 221.301
-
-79
-
-642.11
-
-Steuern
-
 4. Kapitel: Verfahren
 Art. 182
 
@@ -5014,10 +5128,22 @@ Allgemeines
 
 1 Nach Abschluss der Untersuchung erlässt die zuständige kantonale Behörde eine
 
-Verfügung und eröffnet sie der betroffenen Person schriftlich.220
+Verfügung und eröffnet sie der betroffenen Person schriftlich.232
+230
+
+Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
+1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
+231 SR 221.301
+
+81
+
+642.11
+
+Steuern
+
 2 Gegen letztinstanzliche kantonale Entscheide kann beim Bundesgericht nach Mas-
 
-sgabe des Bundesgerichtsgesetzes vom 17. Juni 2005221 Beschwerde in öffentlichrechtlichen Angelegenheiten geführt werden. Die Strafgerichtsbarkeit ist ausgeschlossen.222
+sgabe des Bundesgerichtsgesetzes vom 17. Juni 2005233 Beschwerde in öffentlichrechtlichen Angelegenheiten geführt werden. Die Strafgerichtsbarkeit ist ausgeschlossen.234
 3 Die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und das Be-
 
 schwerdeverfahren gelten sinngemäss.
@@ -5032,12 +5158,12 @@ Bei Steuerhinterziehungen
 
 nen Person schriftlich mitgeteilt. Es wird ihr Gelegenheit gegeben, sich zu der gegen
 sie erhobenen Anschuldigung zu äussern; sie wird auf ihr Recht hingewiesen, die
-Aussage und ihre Mitwirkung zu verweigern.223
+Aussage und ihre Mitwirkung zu verweigern.235
 1bis Beweismittel aus einem Nachsteuerverfahren dürfen in einem Strafverfahren
 wegen Steuerhinterziehung nur dann verwendet werden, wenn sie weder unter Androhung einer Veranlagung nach pflichtgemässem Ermessen (Art. 130 Abs. 2) mit
 Umkehr der Beweislast nach Artikel 132 Absatz 3 noch unter Androhung einer
-Busse wegen Verletzung von Verfahrenspflichten beschafft wurden.224
-2 Die ESTV kann die Verfolgung der Steuerhinterziehung verlangen. …225
+Busse wegen Verletzung von Verfahrenspflichten beschafft wurden.236
+2 Die ESTV kann die Verfolgung der Steuerhinterziehung verlangen. …237
 3 Die
 
 Straf- oder Einstellungsverfügung der kantonalen Behörde wird auch der
@@ -5046,16 +5172,19 @@ war.
 
 4 Die Kosten besonderer Untersuchungsmassnahmen (Buchprüfung, Gutachten Sach-
 
-verständiger usw.) werden in der Regel demjenigen auferlegt, der wegen Hinterziehung bestraft wird; sie können ihm auch bei Einstellung der Untersuchung aufer220
-221
-222
-223
+verständiger usw.) werden in der Regel demjenigen auferlegt, der wegen Hinterziehung bestraft wird; sie können ihm auch bei Einstellung der Untersuchung auferlegt werden, wenn er die Strafverfolgung durch schuldhaftes Verhalten verursacht
+oder die Untersuchung wesentlich erschwert oder verzögert hat.
 
-224
+232
+233
+234
+235
 
-225
+236
 
-80
+237
+
+82
 
 Fassung gemäss Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassungen an die Allgemeinen
 Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
@@ -5071,11 +5200,8 @@ Direkte Bundessteuer. BG
 
 642.11
 
-legt werden, wenn er die Strafverfolgung durch schuldhaftes Verhalten verursacht
-oder die Untersuchung wesentlich erschwert oder verzögert hat.
-
 5. Kapitel: Verjährung der Strafverfolgung
-Art. 184226
+Art. 184238
 1 Die Strafverfolgung verjährt:
 
 a.
@@ -5096,7 +5222,7 @@ Verjährung tritt nicht mehr ein, wenn die zuständige kantonale Behörde
 (Art. 182 Abs. 1) vor Ablauf der Verjährungsfrist eine Verfügung erlassen hat.
 
 6. Kapitel: Bezug und Verjährung der Bussen und Kosten
-Art. 185227
+Art. 185239
 1 Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden nach den Arti-
 
 keln 160 und 163–172 bezogen.
@@ -5110,14 +5236,14 @@ ze 2 und 3.
 
 die Steuern rechtskräftig festgesetzt worden sind.
 
-226
+238
 
 Fassung gemäss Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassungen an die Allgemeinen
 Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-227 Fassung gemäss Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassungen an die Allgemeinen
+239 Fassung gemäss Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassungen an die Allgemeinen
 Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
 
-81
+83
 
 642.11
 
@@ -5134,12 +5260,12 @@ te, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanze
 Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur
 Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
 bestraft. Eine bedingte Strafe kann mit Busse bis zu 10 000 Franken verbunden
-werden.228
+werden.240
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 3 Liegt eine Selbstanzeige nach Artikel 175 Absatz 3 oder Artikel 181a Absatz 1 vor,
 so wird von einer Strafverfolgung wegen allen anderen Straftaten abgesehen, die
 zum Zweck dieser Steuerhinterziehung begangen wurden. Diese Bestimmung ist
-auch in den Fällen nach den Artikeln 177 Absatz 3 und 181a Absätze 3 und 4 anwendbar.229
+auch in den Fällen nach den Artikeln 177 Absatz 3 und 181a Absätze 3 und 4 anwendbar.241
 
 Art. 187
 
@@ -5149,12 +5275,12 @@ Veruntreuung von Quellensteuern
 
 seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei
 Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10 000
-Franken verbunden werden.230
+Franken verbunden werden.242
 2 Liegt eine Selbstanzeige nach Artikel 175 Absatz 3 oder Artikel 181a Absatz 1 vor,
 so wird von einer Strafverfolgung wegen Veruntreuung von Quellensteuern und
 anderen Straftaten, die zum Zweck der Veruntreuung von Quellensteuern begangen
 wurden, abgesehen. Diese Bestimmung ist auch in den Fällen nach den Artikeln 177
-Absatz 3 und 181a Absätze 3 und 4 anwendbar.231
+Absatz 3 und 181a Absätze 3 und 4 anwendbar.243
 
 Art. 188
 
@@ -5164,18 +5290,18 @@ Verfahren
 
 gehen nach den Artikeln 186–187 begangen worden, so erstattet sie der für die Verfolgung des kantonalen Steuervergehens zuständigen Behörde Anzeige. Diese Behörde verfolgt alsdann ebenfalls das Vergehen gegen die direkte Bundessteuer.
 
-228
+240
 
 Fassung gemäss Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassungen an die Allgemeinen
 Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-229 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
+241 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-230 Fassung gemäss Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassungen an die Allgemeinen
+242 Fassung gemäss Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassungen an die Allgemeinen
 Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-231 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
+243 Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit
 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
 
-82
+84
 
 Direkte Bundessteuer. BG
 
@@ -5183,13 +5309,13 @@ Direkte Bundessteuer. BG
 
 2 Das Verfahren richtet sich nach den Vorschriften der Strafprozessordnung vom
 
-5. Oktober 2007232 (StPO).233
+5. Oktober 2007244 (StPO).245
 3 Wird der Täter für das kantonale Steuervergehen zu einer Freiheitsstrafe verurteilt,
 
-so ist eine Freiheitsstrafe für das Vergehen gegen die direkte Bundessteuer als Zusatzstrafe zu verhängen; gegen das letztinstanzliche kantonale Urteil kann Beschwerde in Strafsachen beim Bundesgericht nach den Artikeln 78–81 des Bundesgerichtsgesetzes vom 17. Juni 2005234 erhoben werden.235
-4 Die ESTV kann die Strafverfolgung verlangen.236
+so ist eine Freiheitsstrafe für das Vergehen gegen die direkte Bundessteuer als Zusatzstrafe zu verhängen; gegen das letztinstanzliche kantonale Urteil kann Beschwerde in Strafsachen beim Bundesgericht nach den Artikeln 78–81 des Bundesgerichtsgesetzes vom 17. Juni 2005246 erhoben werden.247
+4 Die ESTV kann die Strafverfolgung verlangen.248
 
-Art. 189237
+Art. 189249
 
 Verjährung der Strafverfolgung
 
@@ -5219,17 +5345,17 @@ Verfahren gegen Täter, Gehilfen und Anstifter
 
 1 Das Verfahren gegenüber dem Täter, dem Gehilfen und dem Anstifter richtet sich
 
-nach den Artikeln 19–50 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974238.
+nach den Artikeln 19–50 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974250.
 Die vorläufige Festnahme nach Artikel 19 Absatz 3 des Verwaltungsstrafrechtsgesetzes ist ausgeschlossen.
 2 Für die Auskunftspflicht gilt Artikel 126 Absatz 2 sinngemäss.
 
-232
-233
-234
-235
-236
-237
-238
+244
+245
+246
+247
+248
+249
+250
 
 SR 312.0
 Fassung gemäss Anhang 1 Ziff. II 19 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
@@ -5243,7 +5369,7 @@ Fassung gemäss Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassungen an die Allgemei
 Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
 SR 313.0
 
-83
+85
 
 642.11
 Art. 192
@@ -5256,7 +5382,7 @@ Untersuchungsmassnahmen gegen am Verfahren nicht beteiligte Dritte
 
 Untersuchungsmassnahmen gegenüber den am Verfahren nicht beteiligten
 Dritten richten sich nach den Artikeln 19–50 des Verwaltungsstrafrechtsgesetzes
-vom 22. März 1974239. Die vorläufige Festnahme nach Artikel 19 Absatz 3 des
+vom 22. März 1974251. Die vorläufige Festnahme nach Artikel 19 Absatz 3 des
 Verwaltungsstrafrechtsgesetzes ist ausgeschlossen.
 2 Die Artikel 127–129 betreffend die Bescheinigungs-, Auskunfts- und Meldepflicht
 
@@ -5267,9 +5393,9 @@ werden.
 
 einvernommenen Personen können zur Herausgabe der in ihrem Besitz befindlichen
 sachdienlichen Unterlagen und sonstigen Gegenstände aufgefordert werden. Verweigert ein Zeuge die Herausgabe, ohne dass einer der in den Artikeln 168, 169, 171
-und 172 StPO240 genannten Gründe zur Zeugnisverweigerung vorliegt, so ist er auf
-die Strafandrohung von Artikel 292 des Strafgesetzbuches241 hinzuweisen und kann
-gegebenenfalls wegen Ungehorsams gegen eine amtliche Verfügung dem Strafrichter überwiesen werden.242
+und 172 StPO252 genannten Gründe zur Zeugnisverweigerung vorliegt, so ist er auf
+die Strafandrohung von Artikel 292 des Strafgesetzbuches253 hinzuweisen und kann
+gegebenenfalls wegen Ungehorsams gegen eine amtliche Verfügung dem Strafrichter überwiesen werden.254
 Art. 193
 
 Abschluss der Untersuchung
@@ -5295,12 +5421,12 @@ von Quellensteuern angefochten werden.
 lungsdomizil zu haben, unbekannten Aufenthalts ist oder im Ausland Wohnsitz oder
 Aufenthalt hat, muss der Bericht nicht eröffnet werden.
 
-239
-240
-241
-242
+251
+252
+253
+254
 
-84
+86
 
 SR 313.0
 SR 312.0
@@ -5323,7 +5449,7 @@ direkte Bundessteuer die Durchführung des Hinterziehungsverfahrens.
 2 Kommt die ESTV zum Schluss, es liege ein Steuervergehen vor, so erstattet sie bei
 
 der zuständigen kantonalen Strafverfolgungsbehörde Anzeige.
-3 …243
+3 …255
 
 Art. 195
 
@@ -5338,7 +5464,7 @@ Beamten der ESTV unterstehen der Ausstandspflicht nach Artikel 109.
 Absatz 4 auferlegt.
 4 Allfällige Entschädigungen an den Beschuldigten oder an Dritte werden nach den
 
-Artikeln 99 und 100 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974244
+Artikeln 99 und 100 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974256
 ausgerichtet.
 5 Für
 
@@ -5351,31 +5477,47 @@ Art. 196
 
 Abrechnung mit dem Bund
 
-1 Die Kantone liefern 83 Prozent der bei ihnen eingegangenen Steuerbeträge, Bussen
+1 Die
 
-wegen Steuerhinterziehung oder Verletzung von Verfahrenspflichten sowie Zinsen
-dem Bund ab.245
+Kantone liefern 78,8 Prozent der bei ihnen eingegangenen Steuerbeträge,
+Bussen wegen Steuerhinterziehung oder Verletzung von Verfahrenspflichten sowie
+Zinsen dem Bund ab.257
+
+1bis Sie gelten den Gemeinden die Auswirkungen der Aufhebung der Artikel 28
+Absätze 2−5258 und 29 Absatz 2 Buchstabe b259 des Bundesgesetzes vom
+14. Dezember 1990260 über die Harmonisierung der direkten Steuern der Kantone
+und Gemeinden angemessen ab.261
+
+255
+256
+257
+258
+259
+260
+261
+
+Aufgehoben durch Anhang 1 Ziff. II 19 der Strafprozessordnung vom 5. Okt. 2007, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+SR 313.0
+Fassung gemäss Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+AS 1991 1256, 1998 669
+AS 1991 1256, 1995 1449
+SR 642.14
+Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+
+87
+
+642.11
+
+Steuern
+
 2 Sie liefern den Bundesanteil an den im Laufe eines Monats bei ihnen eingegange-
 
 nen Beträgen bis zum Ende des folgenden Monats ab.
 3 Über die an der Quelle erhobene direkte Bundessteuer erstellen sie eine jährliche
 
 Abrechnung.
-
-243
-
-Aufgehoben durch Anhang 1 Ziff. II 19 der Strafprozessordnung vom 5. Okt. 2007, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-244 SR 313.0
-245 Fassung gemäss Ziff. II 11 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-
-85
-
-642.11
 Art. 197
-
-Steuern
 
 Verteilung der kantonalen Anteile
 
@@ -5383,10 +5525,10 @@ Verteilung der kantonalen Anteile
 
 oder Verletzung von Verfahrenspflichten sowie Zinsen, die von Steuerpflichtigen
 mit Steuerobjekten in mehreren Kantonen geschuldet sind, wird von den Kantonen
-unter sich nach den bundesrechtlichen Grundsätzen betreffend das Verbot der Doppelbesteuerung verteilt. …246
+unter sich nach den bundesrechtlichen Grundsätzen betreffend das Verbot der Doppelbesteuerung verteilt. …262
 2 Können sich die Kantone nicht einigen, so entscheidet das Bundesgericht als einzi-
 
-ge Instanz.247
+ge Instanz.263
 Art. 198
 
 Kosten der Kantone
@@ -5404,41 +5546,38 @@ Art. 200
 Werden in einem Verfahren nach diesem Gesetz Urkunden verwendet, so müssen
 dafür keine kantonalen Stempelabgaben entrichtet werden.
 
+262
+
+Zweiter Satz aufgehoben durch Ziff. II 11 des BG vom 6. Okt. 2006 zur Neugestaltung
+des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA),
+mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+263 Fassung gemäss Anhang Ziff. 57 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+88
+
+Direkte Bundessteuer. BG
+
+642.11
+
 Dritter Titel:
 Aufhebung und Änderung bisherigen Rechts
 Art. 201
 
 Aufhebung des BdBSt
 
-Der Bundesratsbeschluss vom 9. Dezember 1940248 über die Erhebung einer direkten
+Der Bundesratsbeschluss vom 9. Dezember 1940264 über die Erhebung einer direkten
 Bundessteuer (BdBSt) wird aufgehoben.
-
-246
-
-Zweiter Satz aufgehoben durch Ziff. II 11 des BG vom 6. Okt. 2006 zur Neugestaltung
-des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA),
-mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-247 Fassung gemäss Anhang Ziff. 57 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-248 [BS 6 350; AS 1950 1467, 1954 1316, 1958 398, 1971 947, 1973 1066, 1975 1213,
-1977 2103, 1978 2066, 1982 144, 1984 584, 1985 1222, 1988 878, 1992 1072]
-
-86
-
-Direkte Bundessteuer. BG
-
 Art. 202
-
-642.11
 
 Änderung des MVG
 
-Artikel 47 Absatz 2 des Bundesgesetzes vom 20. September 1949249 über die Militärversicherung (MVG) ist nicht anwendbar hinsichtlich der Renten und Kapitalleistungen, die nach Inkrafttreten dieses Gesetzes zu laufen beginnen oder fällig werden.
+Artikel 47 Absatz 2 des Bundesgesetzes vom 20. September 1949265 über die Militärversicherung (MVG) ist nicht anwendbar hinsichtlich der Renten und Kapitalleistungen, die nach Inkrafttreten dieses Gesetzes zu laufen beginnen oder fällig werden.
 Art. 203
 
 Änderung des AHVG
 
-…250
+…266
 
 Vierter Titel: Übergangsbestimmungen
 1. Kapitel: Natürliche Personen
@@ -5466,6 +5605,22 @@ zum vollen Betrag in den übrigen Fällen.
 2 Den Leistungen des Steuerpflichtigen im Sinne von Absatz 1 Buchstaben a und b
 
 sind die Leistungen von Angehörigen gleichgestellt; dasselbe gilt für die Leistungen
+264
+
+[BS 6 350; AS 1950 1467, 1954 1316, 1958 398, 1971 947, 1973 1066, 1975 1213,
+1977 2103, 1978 2066, 1982 144, 1984 584, 1985 1222, 1988 878, 1992 1072]
+265 [AS 1949 1671, 1956 759, 1959 303, 1964 253, 1968 563, 1972 897 Art. 15 Ziff. 1,
+1982 1676 Anhang Ziff. 5 2184 Art. 116, 1990 1882 Anhang Ziff. 9,
+1991 362 Ziff. II 414. AS 1993 3043 Anhang Ziff. 1]. Siehe heute Art. 116 des BG vom
+19. Juni 1992 (SR 833.1).
+266 Die Änderung kann unter AS 1991 1184 konsultiert werden.
+
+89
+
+642.11
+
+Steuern
+
 von Dritten, wenn der Steuerpflichtige den Versicherungsanspruch durch Erbgang,
 Vermächtnis oder Schenkung erworben hat.
 Art. 205
@@ -5475,21 +5630,7 @@ Einkauf von Beitragsjahren
 Beiträge des Versicherten für den Einkauf von Beitragsjahren sind abziehbar, wenn
 die Altersleistungen nach dem 31. Dezember 2001 zu laufen beginnen oder fällig
 werden.
-
-249
-
-[AS 1949 1671, 1956 759, 1959 303, 1964 253, 1968 563, 1972 897 Art. 15 Ziff. 1,
-1982 1676 Anhang Ziff. 5 2184 Art. 116, 1990 1882 Anhang Ziff. 9,
-1991 362 Ziff. II 414. AS 1993 3043 Anhang Ziff. 1]. Siehe heute Art. 116 des BG vom
-19. Juni 1992 (SR 833.1).
-250 Die Änderung kann unter AS 1991 1184 konsultiert werden.
-
-87
-
-642.11
-Art. 205a251
-
-Steuern
+Art. 205a267
 
 Altrechtliche Kapitalversicherungen mit Einmalprämien
 
@@ -5501,56 +5642,44 @@ das 60. Altersjahr vollendet hat.
 
 vom 1. Januar 1994 bis und mit 31. Dezember 1998 abgeschlossen wurden, bleiben
 die Erträge steuerfrei, sofern bei Auszahlung das Vertragsverhältnis mindestens fünf
-Jahre gedauert und der Versicherte das 60. Altersjahr vollendet hat.252
-Art. 205b253
+Jahre gedauert und der Versicherte das 60. Altersjahr vollendet hat.268
+Art. 205b269
 
 Dringende Anpassungen bei der Unternehmensbesteuerung;
 Rückwirkung
 
 Artikel 20a Absatz 1 Buchstabe a gilt auch für noch nicht rechtskräftige Veranlagungen der in den Steuerjahren ab 2001 erzielten Erträge.
-Art. 205bbis 254 Übergangsbestimmung zur Änderung vom 20. März 2008
+Art. 205bbis 270 Übergangsbestimmung zur Änderung vom 20. März 2008
 Auf Erbgänge, die vor Inkrafttreten der Änderung vom 20. März 2008 eröffnet
 wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht anwendbar.
-Art. 205c255
-Art. 205d256
+
+267
+
+Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1995
+(AS 1995 1445; BBl 1993 I 1196).
+268 Eingefügt durch Ziff. I 5 des BG vom 19. März 1999 über das Stabilisierungsprogramm
+1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
+269 Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über dringende Anpassungen bei der
+Unternehmensbesteuerung, in Kraft seit 1. Jan. 2007 (AS 2006 4883; BBl 2005 4733).
+270 Ursprünglich: Art. 220a. Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die
+Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen
+Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
+
+90
+
+Direkte Bundessteuer. BG
+
+642.11
+
+Art. 205c271
+Art. 205d272
 
 Übergangsbestimmung zur Änderung vom 28. September 2012
 
 Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom
 28. September 2012 nach dem Aufwand besteuert wurden, gilt während fünf Jahren
 weiterhin Artikel 14 des bisherigen Rechts.
-
-251
-252
-253
-254
-
-255
-
-256
-
-88
-
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1995
-(AS 1995 1445; BBl 1993 I 1196).
-Eingefügt durch Ziff. I 5 des BG vom 19. März 1999 über das Stabilisierungsprogramm
-1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
-Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über dringende Anpassungen bei der
-Unternehmensbesteuerung, in Kraft seit 1. Jan. 2007 (AS 2006 4883; BBl 2005 4733).
-Ursprünglich: Art. 220a. Eingefügt durch Ziff. I 1 des BG vom 20. März 2008 über die
-Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen
-Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2009 (AS 2010 453; BBl 2009 1657).
-Aufgehoben durch Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassung an die Allgemeinen
-Bestimmungen des StGB), mit Wirkung seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2016
-(AS 2013 779; BBl 2011 6021).
-
-Direkte Bundessteuer. BG
-
-Art. 205e257
-
-642.11
+Art. 205e273
 
 Übergangsbestimmung zur Änderung vom 20. Juni 2014
 
@@ -5564,7 +5693,7 @@ entscheidet die kantonale Erlassbehörde.
 
 Inkrafttreten der Änderung vom 20. Juni 2014 dieses Gesetzes ergangen sind, richten
 sich nach dem bisherigen Recht.
-Art. 205f 258 259
+Art. 205f 274 275
 
 Übergangsbestimmung zur Änderung vom 26. September 2014
 
@@ -5572,7 +5701,7 @@ Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten der
 sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
 
 2. Kapitel: Juristische Personen
-Art. 206260
+Art. 206276
 Art. 207
 
 Steuerermässigung bei Liquidation von Immobiliengesellschaften
@@ -5581,25 +5710,20 @@ Steuerermässigung bei Liquidation von Immobiliengesellschaften
 
 gegründete Immobiliengesellschaft bei Überführung ihrer Liegenschaft auf den
 Aktionär erzielt, wird um 75 Prozent gekürzt, wenn die Gesellschaft aufgelöst wird.
-2 Die Steuer auf dem Liquidationsergebnis, das dem Aktionär zufliesst, wird im glei-
 
-chen Verhältnis gekürzt.
-3 Liquidation und Löschung der Immobiliengesellschaft müssen spätestens bis zum
+271
 
-31. Dezember 2003 vorgenommen werden.261
-4 Erwirbt der Aktionär einer Mieter-Aktiengesellschaft durch Hingabe seiner Beteili-
+272
+273
+274
+275
+276
 
-gungsrechte das Stockwerkeigentum an jenen Gebäudeteilen, deren Nutzungsrecht
-die hingegebenen Beteiligungsrechte vermittelt haben, reduziert sich die Steuer auf
-dem Kapitalgewinn der Gesellschaft um 75 Prozent, sofern die Mieter-Aktiengesellschaft vor dem 1. Januar 1995 gegründet worden ist. Die Übertragung des Grundstücks
-auf den Aktionär muss spätestens bis zum 31. Dezember 2003 im Grundbuch eingetra-
-
-257
-258
-259
-260
-261
-
+Eingefügt durch Ziff. I des BG vom 25. Sept. 2009 (AS 2010 453; BBl 2009 1657).
+Aufgehoben durch Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassung an die Allgemeinen
+Bestimmungen des StGB), mit Wirkung seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
+Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2016
+(AS 2013 779; BBl 2011 6021).
 Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 Eingefügt durch Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassungen an die Allgemeinen
@@ -5607,17 +5731,26 @@ Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
 Aufgehoben durch Ziff. I 1 des BG vom 26. Sept. 2014 (Anpassung an die Allgemeinen
 Bestimmungen des StGB), mit Wirkung seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 324; BBl 1999 5966).
 
-89
+91
 
 642.11
 
 Steuern
 
-gen werden. Unter diesen Voraussetzungen wird die Steuer auf dem Liquidationsergebnis, das dem Aktionär zufliesst, im gleichen Verhältnis gekürzt.262
-Art. 207a263
+2 Die Steuer auf dem Liquidationsergebnis, das dem Aktionär zufliesst, wird im glei-
+
+chen Verhältnis gekürzt.
+3 Liquidation und Löschung der Immobiliengesellschaft müssen spätestens bis zum
+
+31. Dezember 2003 vorgenommen werden.277
+4 Erwirbt der Aktionär einer Mieter-Aktiengesellschaft durch Hingabe seiner Beteili-
+
+gungsrechte das Stockwerkeigentum an jenen Gebäudeteilen, deren Nutzungsrecht
+die hingegebenen Beteiligungsrechte vermittelt haben, reduziert sich die Steuer auf
+dem Kapitalgewinn der Gesellschaft um 75 Prozent, sofern die Mieter-Aktiengesellschaft vor dem 1. Januar 1995 gegründet worden ist. Die Übertragung des Grundstücks
+auf den Aktionär muss spätestens bis zum 31. Dezember 2003 im Grundbuch eingetragen werden. Unter diesen Voraussetzungen wird die Steuer auf dem Liquidationsergebnis, das dem Aktionär zufliesst, im gleichen Verhältnis gekürzt.278
+Art. 207a279
 
 Übergangsbestimmung zur Änderung vom 10. Oktober 1997
 
@@ -5644,10 +5777,25 @@ an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren
 Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem
 Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen,
 für die eine unbesteuerte Reserve im Sinne dieses Artikels besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
+
+277
+
+Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 324; BBl 1999 5966).
+278 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 324; BBl 1999 5966).
+279 Eingefügt durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+
+92
+
+Direkte Bundessteuer. BG
+
+642.11
+
 4 Sofern das Geschäftsjahr nach dem Inkrafttreten der Änderung vom 10. Oktober
 
 1997 endet, wird die Gewinnsteuer für dieses Geschäftsjahr nach neuem Recht festgesetzt.
-Art. 207b264
+Art. 207b280
 
 Übergangsbestimmung zur Änderung vom 20. Juni 2014
 
@@ -5657,26 +5805,12 @@ tretens der Änderung vom 20. Juni 2014 dieses Gesetzes bei der Eidgenössischen
 Erlasskommission für die direkte Bundessteuer oder bei der zuständigen kantonalen
 Behörde zur Antragstellung an die Eidgenössische Erlasskommission hängig sind,
 entscheidet die kantonale Erlassbehörde.
-262
-
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 324; BBl 1999 5966).
-263 Eingefügt durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-264 Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
-1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-
-90
-
-Direkte Bundessteuer. BG
-
-642.11
-
 2 Das Einsprache- und das Beschwerdeverfahren gegen Verfügungen, die vor dem
 
 Inkrafttreten der Änderung vom 20. Juni 2014 dieses Gesetzes ergangen sind, richten
 sich nach dem bisherigen Recht.
-Art. 208–220265
-Art. 220a266
+Art. 208–220281
+Art. 220a282
 
 Fünfter Titel: Referendum und Inkrafttreten
 Art. 221
@@ -5684,38 +5818,42 @@ Art. 221
 2 Der Bundesrat bestimmt das Inkrafttreten.
 3 Es tritt mit dem Wegfall der Verfassungsgrundlage ausser Kraft.
 
-Art. 222267
-Datum des Inkrafttretens: 1. Januar 1995268
+Art. 222283
+Datum des Inkrafttretens: 1. Januar 1995284
 
-Schlussbestimmungen zur Änderung vom 8. Oktober 2004269
-1 Bussen nach Artikel 179270 sind nicht mehr vollstreckbar und können von den
+280
+281
 
-Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden.
-2 Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der be-
+282
+283
+284
 
-troffenen Person gelöscht.
-
-265
-
-266
-267
-268
-269
-270
-
+Eingefügt durch Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit
+1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 Aufgehoben durch Ziff. I 1 des BG vom 22. März 2013 über die formelle Bereinigung der
 zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, mit Wirkung seit
 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
 Heute: Art. 205bbis (AS 2013 2397; BBl 2011 3593).
 Aufgehoben durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
 BRB vom 3. Juni 1991
-AS 2005 1051; BBl 2004 1437 1451
-AS 1991 1184
 
-91
+93
 
 642.11
 
-92
-
 Steuern
+
+Schlussbestimmungen zur Änderung vom 8. Oktober 2004285
+1 Bussen nach Artikel 179286 sind nicht mehr vollstreckbar und können von den
+Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden.
+2 Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der be-
+
+troffenen Person gelöscht.
+
+285
+286
+
+94
+
+AS 2005 1051; BBl 2004 1437 1451
+AS 1991 1184
