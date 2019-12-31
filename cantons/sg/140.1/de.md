@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/76524/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/76525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 140.1
 
 Staatsverwaltungsgesetz
-vom 16. Juni 1994 (Stand 1. Januar 2019)
+vom 16. Juni 1994 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 9. März 19931 Kenntnis genommen
@@ -352,7 +352,7 @@ c) stellt die Führung in ausserordentlichen Lagen sicher;
 d) bestimmt die Organisation der Staatsverwaltung, soweit sie nicht durch Gesetz festgelegt wird;
 e) teilt Departementen und zentralen Diensten das Personal zu;
 f) nimmt die ihr durch Gesetz zugewiesenen Wahlen vor;
-g) bezeichnet die Vertretung des Staates in zwischenstaatlichen und nichtstaatlichen Einrichtungen,
+g)* bezeichnet die Vertretung des Staates in zwischenstaatlichen und nichtstaatlichen Einrichtungen. Art. 94i bis Art. 94l dieses Erlasses bleiben vorbehalten;
 h) erfüllt weitere ihr durch Gesetz übertragene Aufgaben.
 1
 
@@ -1667,6 +1667,15 @@ Art. 7 Abs. 1 Bst. b des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai
 196523 findet keine Anwendung, wenn die Einsitznahme von Mitgliedern der Regierung in ein oberstes strategisches Leitungsorgan nach Art. 94i Abs. 1 dieses Erlasses erfolgt.
 1
 
+Art. 94l*
+
+Genehmigung der Wahl der Mitglieder des Kantons St.Gallen im
+Hochschulrat der Ost – Ostschweizer Fachhochschule
+
+Die Wahl der Mitglieder des Kantons St.Gallen im Hochschulrat der Ost – Ostschweizer Fachhochschule sowie die Bestimmung der Präsidentin oder des Präsidenten nach Art. 18 Abs. 2 Bst. a und Abs. 3 der Vereinbarung über die Ost – Ostschweizer Fachhochschule vom 15. Februar 201924 bedarf der Genehmigung des
+Kantonsrates.
+1
+
 V. Schlussbestimmungen
 Art. 95*
 
@@ -1686,40 +1695,24 @@ g) …
 
 Art. 96
 
-24
+25
 
 Art. 97
 
-25
+26
 
 Art. 98
 
-26
-
-Art. 99
-
 27
-
-Art. 100
-
-28
-
-Art. 101
-
-29
 
 23
 24
 25
 26
 27
-28
-29
 
 sGS 951.1.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
+sGS 218.21.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1727,30 +1720,42 @@ sGS 951.1.
 27
 
 140.1
-Art. 102
+Art. 99
+
+28
+
+Art. 100
+
+29
+
+Art. 101
 
 30
 
-Art. 103
+Art. 102
 
 31
 
-Art. 104
+Art. 103
 
 32
 
-Art. 105
+Art. 104
 
 33
+
+Art. 105
+
+34
 
 Art. 106*
 
 Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
-a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 194734;
-b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 192935;
-c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975 36.
+a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 194735;
+b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 192936;
+c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975 37.
 1
 
 Art. 107
@@ -1768,6 +1773,8 @@ Arbeitsverträge von Mitarbeitenden der Parlamentsdienste, die vor Vollzugsbegin
 dieses Erlasses weitergeführt.
 1
 
+28
+29
 30
 31
 32
@@ -1775,9 +1782,13 @@ dieses Erlasses weitergeführt.
 34
 35
 36
+37
 
 28
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1824,11 +1835,11 @@ Art. 11
 Art. 13
 Art. 14
 Art. 16
+Art. 16, Abs. 1, g)
 Art. 16a
 Art. 16b
 Art. 16b, Abs. 1
 Art. 16b, Abs. 2
-Art. 16c
 
 Änderungstyp
 Grunderlass
@@ -1865,11 +1876,11 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
-aufgehoben
 
 nGS-Fundstelle
 29–68
@@ -1947,11 +1958,11 @@ keine Angabe
 47–31
 43–108
 43–108
+2019-068
 43–108
 46–1
 2016-022
 2016-022
-46–1
 
 17.11.2015
 17.11.2015
@@ -1969,11 +1980,11 @@ keine Angabe
 25.01.2011
 10.06.2008
 10.06.2008
+17.11.2019
 10.06.2008
 16.11.2010
 02.02.2016
 02.02.2016
-16.11.2010
 
 01.06.2016
 01.06.2016
@@ -1991,16 +2002,17 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2020
 keine Angabe
 keine Angabe
 01.01.2016
 01.01.2016
-keine Angabe
 
 29
 
 140.1
 Bestimmung
+Art. 16c
 Art. 16d
 Art. 16d, Abs. 1
 Art. 16e
@@ -2042,11 +2054,11 @@ Art. 33
 Art. 36
 Art. 37
 Art. 38
-Art. 39
 
 30
 
 Änderungstyp
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -2085,12 +2097,12 @@ eingefügt
 aufgehoben
 geändert
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 
 nGS-Fundstelle
+46–1
 43–108
 2016-022
 46–1
@@ -2107,6 +2119,7 @@ nGS-Fundstelle
 2016-022
 
 Erlassdatum
+16.11.2010
 10.06.2008
 02.02.2016
 16.11.2010
@@ -2123,6 +2136,7 @@ Erlassdatum
 02.02.2016
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 01.01.2016
 keine Angabe
@@ -2202,7 +2216,6 @@ keine Angabe
 42–100
 42–100
 42–100
-42–100
 
 28.06.2016
 28.06.2016
@@ -2214,13 +2227,11 @@ keine Angabe
 31.07.2007
 31.07.2007
 31.07.2007
-31.07.2007
 
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2230,6 +2241,7 @@ keine Angabe
 
 140.1
 Bestimmung
+Art. 39
 Art. 40
 Art. 40, Abs. 2, abis)
 Art. 40, Abs. 2, bbis)
@@ -2272,9 +2284,9 @@ Art. 50, Abs. 1
 Art. 52, Abs. 1
 Art. 52, Abs. 2
 Art. 52, Abs. 3
-Art. 53, Abs. 2
 
 Änderungstyp
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -2317,9 +2329,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 nGS-Fundstelle
+42–100
 46–1
 2016-022
 2018-059
@@ -2359,6 +2371,7 @@ nGS-Fundstelle
 2016-022
 
 Erlassdatum
+31.07.2007
 16.11.2010
 02.02.2016
 14.08.2018
@@ -2399,6 +2412,7 @@ Erlassdatum
 
 Vollzugsbeginn
 keine Angabe
+keine Angabe
 01.01.2016
 01.01.2019
 01.01.2019
@@ -2441,16 +2455,13 @@ keine Angabe
 2016-022
 2016-022
 2016-022
-2016-022
 
 02.02.2016
 02.02.2016
 02.02.2016
 02.02.2016
 02.02.2016
-02.02.2016
 
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2461,6 +2472,7 @@ keine Angabe
 
 140.1
 Bestimmung
+Art. 53, Abs. 2
 Art. 54
 Gliederungstitel 3.3.
 Gliederungstitel 3.3.
@@ -2503,11 +2515,11 @@ Art. 89
 Art. 90
 Art. 91
 Art. 92
-Art. 93
 
 32
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -2550,9 +2562,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+2016-022
 43–108
 43–108
 2016-022
@@ -2560,6 +2572,7 @@ nGS-Fundstelle
 2016-022
 
 Erlassdatum
+02.02.2016
 10.06.2008
 10.06.2008
 02.02.2016
@@ -2567,6 +2580,7 @@ Erlassdatum
 02.02.2016
 
 Vollzugsbeginn
+01.01.2016
 keine Angabe
 keine Angabe
 01.01.2016
@@ -2610,7 +2624,6 @@ keine Angabe
 47–31
 47–31
 47–31
-47–31
 
 02.02.2016
 24.01.2006
@@ -2649,7 +2662,6 @@ keine Angabe
 25.01.2011
 25.01.2011
 25.01.2011
-25.01.2011
 
 01.01.2016
 keine Angabe
@@ -2662,7 +2674,6 @@ keine Angabe
 01.01.2016
 01.01.2016
 01.01.2016
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2692,6 +2703,7 @@ keine Angabe
 
 140.1
 Bestimmung
+Art. 93
 Art. 94
 Gliederungstitel 4bis.
 Gliederungstitel 4bis.1.
@@ -2709,12 +2721,15 @@ Art. 94h
 Art. 94i
 Art. 94j
 Art. 94k
+Art. 94l
 Art. 95
 Art. 106
 Art. 108
 
 Änderungstyp
 aufgehoben
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2737,6 +2752,7 @@ eingefügt
 
 nGS-Fundstelle
 47–31
+47–31
 47–79
 47–79
 47–79
@@ -2753,11 +2769,13 @@ nGS-Fundstelle
 2016-038
 2016-038
 2016-038
+2019-068
 47–31
 43–108
 2016-037
 
 Erlassdatum
+25.01.2011
 25.01.2011
 26.06.2012
 26.06.2012
@@ -2775,6 +2793,7 @@ Erlassdatum
 02.02.2016
 02.02.2016
 02.02.2016
+17.11.2019
 25.01.2011
 10.06.2008
 17.11.2015
@@ -2784,19 +2803,21 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.06.2016
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.06.2016
 01.06.2016
+01.06.2016
+01.01.2020
 keine Angabe
 keine Angabe
 01.06.2016
@@ -2819,8 +2840,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 29–68
@@ -2830,8 +2849,6 @@ nGS-Fundstelle
 41-45
 41-45
 41-45
-42–100
-42–100
 42–100
 42–100
 42–100
@@ -2862,13 +2879,9 @@ Erlassdatum
 31.07.2007
 31.07.2007
 31.07.2007
-31.07.2007
-31.07.2007
 
 Vollzugsbeginn
 01.01.1995
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2904,13 +2917,13 @@ Art. 42a
 Art. 42c
 Art. 42d
 Art. 42e
-Art. 42f
-Art. 42g
 
 33
 
 140.1
 Erlassdatum
+31.07.2007
+31.07.2007
 31.07.2007
 31.07.2007
 31.07.2007
@@ -2952,8 +2965,6 @@ Erlassdatum
 20.01.2009
 20.01.2009
 20.01.2009
-16.11.2010
-16.11.2010
 
 34
 
@@ -3003,6 +3014,8 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 42f
+Art. 42g
 Gliederungstitel 2bis.2.
 Art. 42h
 Art. 42i
@@ -3044,8 +3057,6 @@ Art. 9
 Art. 10
 Art. 11
 Art. 42b
-Art. 5
-Art. 16b
 
 Änderungstyp
 eingefügt
@@ -3061,6 +3072,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -3088,11 +3101,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
+42–100
+42–100
 42–100
 42–100
 42–100
@@ -3134,8 +3147,6 @@ nGS-Fundstelle
 44–37
 44–37
 44–37
-46–1
-46–1
 
 140.1
 Erlassdatum
@@ -3144,6 +3155,8 @@ Erlassdatum
 16.11.2010
 16.11.2010
 16.11.2010
+16.11.2010
+16.11.2010
 25.01.2011
 25.01.2011
 25.01.2011
@@ -3177,8 +3190,6 @@ Erlassdatum
 25.01.2011
 25.01.2011
 25.01.2011
-26.06.2012
-26.06.2012
 26.06.2012
 26.06.2012
 26.06.2012
@@ -3229,6 +3240,8 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 5
+Art. 16b
 Art. 16c
 Art. 16e
 Art. 16f
@@ -3270,10 +3283,10 @@ Art. 95
 Art. 5a
 Gliederungstitel 4bis.
 Gliederungstitel 4bis.1.
-Art. 94a
-Art. 94b
 
 Änderungstyp
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3313,8 +3326,6 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
@@ -3324,6 +3335,8 @@ nGS-Fundstelle
 46–1
 46–1
 46–1
+46–1
+46–1
 47–31
 47–31
 47–31
@@ -3357,8 +3370,6 @@ nGS-Fundstelle
 47–31
 47–31
 47–31
-47–79
-47–79
 47–79
 47–79
 47–79
@@ -3367,6 +3378,8 @@ nGS-Fundstelle
 
 140.1
 Erlassdatum
+26.06.2012
+26.06.2012
 26.06.2012
 26.06.2012
 26.06.2012
@@ -3393,6 +3406,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
 18.11.2014
 18.11.2014
 01.06.2016
@@ -3403,6 +3418,8 @@ keine Angabe
 01.06.2016
 
 Bestimmung
+Art. 94a
+Art. 94b
 Art. 94c
 Art. 94d
 Gliederungstitel 4bis.2.
@@ -3444,7 +3461,6 @@ Art. 7a
 02.02.2016
 02.02.2016
 02.02.2016
-02.02.2016
 
 01.06.2016
 01.06.2016
@@ -3458,7 +3474,6 @@ Art. 7a
 01.06.2016
 01.06.2016
 01.06.2016
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -3496,13 +3511,6 @@ Art. 16e, Abs. 1, c)
 Art. 16e, Abs. 1, c), 1.
 Art. 16e, Abs. 1, c), 2.
 Art. 16e, Abs. 1, d)
-Art. 16f
-
-02.02.2016
-
-01.01.2016
-
-Art. 16f, Abs. 1, d)
 
 36
 
@@ -3515,40 +3523,40 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
 eingefügt
 eingefügt
 aufgehoben
-Artikeltitel geändert
-geändert
-geändert
 eingefügt
 aufgehoben
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
 eingefügt
 eingefügt
 aufgehoben
 Artikeltitel geändert
 geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
 
 nGS-Fundstelle
 47–79
@@ -3559,6 +3567,8 @@ nGS-Fundstelle
 47–79
 47–79
 47–79
+47–79
+47–79
 2015-003
 2015-003
 2016-037
@@ -3579,8 +3589,6 @@ nGS-Fundstelle
 2016-037
 2016-037
 2016-037
-2016-022
-2016-022
 2016-022
 2016-022
 2016-022
@@ -3595,7 +3603,11 @@ nGS-Fundstelle
 2016-022
 
 140.1
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+02.02.2016
+01.01.2016
+Art. 16f
+02.02.2016
 02.02.2016
 02.02.2016
 02.02.2016
@@ -3606,7 +3618,7 @@ Erlassdatum
 02.02.2016
 02.02.2016
 
-Vollzugsbeginn
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -3617,7 +3629,7 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 
-Bestimmung
+Art. 16f, Abs. 1, d)
 Art. 16g
 Art. 16h
 Art. 16i
@@ -3705,16 +3717,12 @@ Art. 30
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
-14.08.2018
 
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.06.2017
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3727,10 +3735,10 @@ Art. 25, Abs. 1
 Art. 5, Abs. 1
 Art. 5b
 Art. 16j
-Art. 40, Abs. 2, bbis)
-Art. 40, Abs. 2, d), 3.
 
 Änderungstyp
+Artikeltitel geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -3767,12 +3775,12 @@ aufgehoben
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
 nGS-Fundstelle
+2016-022
+2016-022
 2016-022
 2016-022
 2016-022
@@ -3811,11 +3819,38 @@ nGS-Fundstelle
 2018-059
 2018-058
 2018-059
-2018-059
-2018-058
 
 37
 
 140.1
+Erlassdatum
+14.08.2018
+14.08.2018
+17.11.2019
+17.11.2019
 
 38
+
+Vollzugsbeginn
+01.01.2019
+01.01.2019
+01.01.2020
+01.01.2020
+
+Bestimmung
+Art. 40, Abs. 2, bbis)
+Art. 40, Abs. 2, d), 3.
+Art. 16, Abs. 1, g)
+Art. 94l
+
+Änderungstyp
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+nGS-Fundstelle
+2018-059
+2018-058
+2019-068
+2019-068
