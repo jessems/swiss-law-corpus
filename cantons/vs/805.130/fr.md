@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/2540/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/2598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les organisations de soins à domicile et les infirmières et infirmiers indépendants
 
-du 19.06.2019 (état 01.01.2019)
+du 18.12.2019 (état 01.01.2020)
 
 Le Conseil d’Etat du canton du Valais
 
@@ -38,25 +38,25 @@ arrête:
 - a) les coûts facturables pour les prestations de soins au sens de l’article 21 alinéa 2 de l’ordonnance sur la planification et le financement des soins de longue durée, et
 - b) les contributions résiduelles des pouvoirs publics aux coûts des soins pour les assurés domiciliés en Valais, au sens de l’article 21 alinéa 3 et 4 de l’ordonnance sur la planification et le financement des soins de longue durée.
 
-###### Art. 2 Coûts facturables 2019
+###### Art. 2 Coûts facturables 2020
 
 <sup>1</sup> Les coûts facturables pour les prestations de soins s’élèvent, par heure, à:
 
-- a) 97 francs pour les prestations d’évaluation et de conseils;
-- b) 91 francs pour les prestations d’examens et de traitements;
-- c) 72 francs pour les prestations de soins de base.
+- a) 98 francs pour les prestations d’évaluation et de conseils;
+- b) 92 francs pour les prestations d’examens et de traitements;
+- c) 73 francs pour les prestations de soins de base.
 
-<sup>2</sup> Ces coûts sont majorés de 10 pour cent pour les patients provenant d'autres cantons ou de l'étranger.
+<sup>2</sup> abrogé
 
-###### Art. 3 Contributions résiduelles 2019
+###### Art. 3 Contributions résiduelles 2020
 
 <sup>1</sup> Les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par heure, à:
 
 | Prestations | Part canton (CHF) | Part communes (CHF) |
 |---|---|---|
-| Evaluation et conseil | 12,05 | 5,15 |
-| Examens et traitements | 17,90 | 7,70 |
-| Soins de base | 12,20 | 5,20 |
+| Evaluation et conseil | 14.75 | 6.35 |
+| Examens et traitements | 20.30 | 8.70 |
+| Soins de base | 14.30 | 6.10 |
 
 ###### Art. 4 Forfait pour le service universel pour les organisations de droit public avec un mandat de prestations cantonal
 
@@ -66,16 +66,16 @@ arrête:
 
 <sup>1</sup> Le département en charge de la santé est chargé de l’exécution du présent arrêté.
 
-RCV RO/AGS 2019-062
+RCV RO/AGS 2020-002
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 19.06.2019 | 01.01.2019 | Acte législatif | première version | RO/AGS 2019-062 |
+| 18.12.2019 | 01.01.2020 | Acte législatif | première version | RO/AGS 2020-002 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 19.06.2019 | 01.01.2019 | première version | RO/AGS 2019-062 |
+| Acte législatif | 18.12.2019 | 01.01.2020 | première version | RO/AGS 2020-002 |
