@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "520.010"
 title: "Verordnung über die Schutzplatzersatzbeiträge"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/6058/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1594"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Verordnung über die
 Schutzplatzersatzbeiträge
 (Schutzplatzersatzverordnung; SpeV)
-vom 6. Februar 2012 (Stand 1. Dezember 2014)
+vom 6. Februar 2012 (Stand 1. Januar 2020)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 12 des Einführungsgesetzes zum Bundesgesetz über den
 Bevölkerungsschutz und den Zivilschutz sowie zum Bundesgesetz über den
@@ -42,18 +42,25 @@ Die Höhe der Ersatzbeiträge richtet sich nach dem Anhang.
 Art. 2
 1
 
-Das Amt für Zivilschutz verfügt die Ersatzbeiträge.
+Das Amt für Zivilschutz: *
+
+a) *
+b) *
+c) *
 
 Art. 3
 1
 
 Zuständigkeit
-
+erteilt die Bewilligung für die Erstellung von Schutzplätzen;
+verfügt die Ersatzbeiträge;
+erhebt für Verfügungen über die Bewilligung für die Erstellung von
+Schutzräumen, die Festlegung oder die Dispensation von Ersatzbeiträgen Gebühren von Fr. 60.-- bis Fr. 2'000.--.
 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2012 in Kraft.
-
 1
+
 * vgl. Änderungstabelle am Schluss des Erlasses
 
 520.010
@@ -90,6 +97,56 @@ Ingress
 geändert
 
 -
+
+24.06.2019
+
+01.01.2020
+
+Art. 2 Abs. 1
+
+geändert
+
+2019-20
+
+24.06.2019
+
+01.01.2020
+
+Art. 2 Abs. 1, a)
+
+eingefügt
+
+2019-20
+
+24.06.2019
+
+01.01.2020
+
+Art. 2 Abs. 1, b)
+
+eingefügt
+
+2019-20
+
+24.06.2019
+
+01.01.2020
+
+Art. 2 Abs. 1, c)
+
+eingefügt
+
+2019-20
+
+24.06.2019
+
+01.01.2020
+
+Anhang 1
+
+Inhalt geändert
+
+2019-20
 
 2
 
@@ -128,6 +185,56 @@ geändert
 
 -
 
+Art. 2 Abs. 1
+
+24.06.2019
+
+01.01.2020
+
+geändert
+
+2019-20
+
+Art. 2 Abs. 1, a)
+
+24.06.2019
+
+01.01.2020
+
+eingefügt
+
+2019-20
+
+Art. 2 Abs. 1, b)
+
+24.06.2019
+
+01.01.2020
+
+eingefügt
+
+2019-20
+
+Art. 2 Abs. 1, c)
+
+24.06.2019
+
+01.01.2020
+
+eingefügt
+
+2019-20
+
+Anhang 1
+
+24.06.2019
+
+01.01.2020
+
+Inhalt geändert
+
+2019-20
+
 3
 
 520.010-A1
@@ -136,6 +243,7 @@ Kanton Appenzell Innerrhoden
 
 Anhang 1: Schutzraumersatzbeiträge
 (Stand 1. Dezember 2012)
+
 Anzahl
 Schutzplätze
 
