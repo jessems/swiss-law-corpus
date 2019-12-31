@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/110544/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/110547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 641.1
 
 Staatsbeitragsgesetz (StBG)
-vom 16.09.1992 (Stand 01.01.2017)
+vom 16.09.1992 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -911,6 +911,7 @@ Beschluss
 09.09.2015
 09.09.2015
 09.09.2015
+21.03.2018
 
 641.1
 Inkrafttreten
@@ -927,6 +928,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
 
 Element
 Art. 15 Abs. 1
@@ -941,6 +943,7 @@ Art. 22 Abs. 2
 Titel T1
 Art. T1-1
 Art. T1-2
+Anhang 1
 Anhang 1
 
 Änderung
@@ -957,6 +960,7 @@ eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 16-079
@@ -972,6 +976,7 @@ BAG-Fundstelle
 16-079
 16-079
 16-079
+18-062
 
 641.1
 
@@ -1213,6 +1218,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 641.1
 Beschluss
@@ -1229,6 +1235,7 @@ Beschluss
 05.06.2012
 12.06.2012
 09.09.2015
+21.03.2018
 
 Inkrafttreten
 01.01.2009
@@ -1244,12 +1251,14 @@ Inkrafttreten
 01.01.2014
 01.01.2013
 01.01.2017
+01.01.2020
 
 Änderung
 geändert
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1274,13 +1283,14 @@ BAG-Fundstelle
 13-68
 12-91
 16-079
+18-062
 
 1
 
 641.1-A1
 
 Anhang 1 zu Artikel 18 Absatz 1
-(Stand 01.01.2017)
+(Stand 01.01.2020)
 BSG Nummer
 141.1
 151.211
@@ -1288,7 +1298,6 @@ BSG Nummer
 152.221.131
 
 213.22
-410.41
 423.11
 
 432.31
@@ -1309,6 +1318,8 @@ BSG Nummer
 811.01
 823.1
 
+841.11
+
 Titel
 Gesetz vom 5. Juni 2012 über die politischen Rechte (PRG)
 Art. 49 (Beiträge an den Versand von Werbematerial für Wahlen)
@@ -1317,8 +1328,6 @@ Art. 131 (Beiträge an das Sekretariat der Deputation und die Sekretariate der F
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion
 Art. 13 Bst. q (Jugend-Förderungskredit, Ella Ganz-Murkowsky-Fonds und Vroni-KappelerFonds)
 Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen
-Dekret vom 13. April 1877 betreffend das katholische Nationalbistum
-Art. 3 (Beitrag an die Besoldung des Bischofs)
 Kantonales Kulturförderungsgesetz vom 12. Juni 2012 (KKFG)
 Art. 12 (Grundsätze)
 Art. 28 (Auszeichnungen)
@@ -1351,11 +1360,10 @@ Art. 17 (Beiträge an die Erstellung und den Vollzug von Massnahmeplänen, Beitr
 Aus- und Weiterbildung der mit dem Vollzug des Lufthygienegesetzes betrauten Personen,
 Beiträge an Forschungsprojekte)
 Art. 19 (Bevorschussung der obgenannten Beiträge)
+Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und Hinterlassenenversicherung (EG AHVG)
 
 2
 BSG Nummer
-841.11
-
 854.1
 
 854.13
@@ -1378,7 +1386,6 @@ BSG Nummer
 
 641.1-A1
 Titel
-Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und Hinterlassenenversicherung (EG AHVG)
 Art. 6 Abs. 3 (Defizitdeckung der Verwaltungskosten der Ausgleichskasse)
 Gesetz vom 7. Februar 1978 über die Verbesserung des Wohnungsangebotes
 Art. 4 (Massnahmen im Einzelfall)

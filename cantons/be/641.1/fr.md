@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/110544/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/110547/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les subventions cantonales (LCSu)
-du 16.09.1992 (état au 01.01.2017)
+du 16.09.1992 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -931,6 +931,7 @@ Décision
 09.09.2015
 09.09.2015
 09.09.2015
+21.03.2018
 
 16
 Entrée en vigueur
@@ -948,6 +949,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
 
 Elément
 
@@ -969,6 +971,7 @@ Titre T1
 Art. T1-1
 Art. T1-2
 Annexe 1
+Annexe 1
 
 introduit
 modifié
@@ -983,6 +986,7 @@ modifié
 introduit
 introduit
 introduit
+Contenu modifié
 Contenu modifié
 
 16-079
@@ -999,6 +1003,7 @@ Contenu modifié
 16-079
 16-079
 16-079
+18-062
 
 17
 
@@ -1246,6 +1251,7 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 09.09.2015
 10.04.2008
@@ -1261,6 +1267,7 @@ Annexe 1
 05.06.2012
 12.06.2012
 09.09.2015
+21.03.2018
 
 Entrée en vigueur
 01.01.2017
@@ -1277,6 +1284,7 @@ Entrée en vigueur
 01.01.2014
 01.01.2013
 01.01.2017
+01.01.2020
 
 Modification
 
@@ -1287,6 +1295,7 @@ modifié
 introduit
 introduit
 introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -1311,13 +1320,14 @@ Contenu modifié
 13-68
 12-91
 16-079
+18-062
 
 1
 
 641.1-A1
 
 Annexe 1 à l’article 18, alinéa 1
-(état au 01.01.2017)
+(état au 01.01.2020)
 Numéro RSB Titre
 141.1
 Loi du 5 juin 2012 sur les droits politiques (LDP)
@@ -1333,9 +1343,6 @@ Art. 13, lit. q (crédit à l’encouragement de projets, le fonds Ella Ganz-Mur
 Vroni Kappeler)
 213.22
 Loi du 6 février 1980 sur l’aide au recouvrement et les avances de contributions d’entretien
-410.41
-Décret du 13 avril 1877 concernant l’Evêché catholique national
-Art. 3 (subsides pour le traitement de l’Evêque)
 423.11
 Loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)
 Art. 12 (principes)
@@ -1378,16 +1385,16 @@ Art. 17 (subventions à l’élaboration et à l’application de plans de mesur
 perfectionnement des personnes auxquelles sont confiées des tâches définies par la LPair, à
 des projets de recherche)
 Art. 19 (avance des subventions susmentionnées)
+Loi du 23 juin 1993 portant introduction de la loi fédérale sur l’assurance-vieillesse et survivants
+841.11
+(LiLAVS)
+Art. 6, al. 3 (couverture du déficit des frais d’administration de la Caisse de compensation)
 
 2
 
 641.1-A1
 
 Numéro RSB Titre
-Loi du 23 juin 1993 portant introduction de la loi fédérale sur l’assurance-vieillesse et survivants
-841.11
-(LiLAVS)
-Art. 6, al. 3 (couverture du déficit des frais d’administration de la Caisse de compensation)
 854.1
 Loi du 7 février 1978 concernant l’amélioration de l’offre de logements
 Art. 4 (mesures en particulier)
