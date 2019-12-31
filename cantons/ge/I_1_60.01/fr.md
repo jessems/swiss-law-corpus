@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2019-12-18"
-source: "https://www.lexfind.ch/tolv/182461/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ I 1 60.01
 
 Tableau historique
 du 22 décembre 1993
-(Entrée en vigueur : 1 er janvier 1994)
+(Entrée en vigueur : 1er janvier 1994)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur le tourisme, du 24 juin 1993 (ci-après : la loi)
@@ -87,11 +87,11 @@ Art. 11 Assujettissement
 Avantage direct
 
 1 Retirent un avantage direct du tourisme ceux qui sont en relations d’affaires directes avec des visiteurs extérieurs, soit en leur fournissant des services, soit en leur vendant des
+
 marchandises.
 Avantage indirect
 
 2 Retirent un avantage indirect du tourisme, ceux qui travaillent en relation avec des entreprises qui satisfont des besoins des visiteurs extérieurs.
-
 Art. 12 Secteurs géographiques et localisation (11)
 1 Le canton de Genève est divisé en deux secteurs A et B en vue de la perception de la taxe de promotion du tourisme prévue par l'article 25 de la loi. (11)
 2 La taxe de promotion du tourisme fait l'objet de taxations différenciées selon le secteur géographique, à l'exception des activités économiques visées par l'article 26, alinéa 3 du
@@ -381,6 +381,7 @@ l’article 27.
 Art. 26A(11) Cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service restreint (18)
 Les établissements publics (cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service restreint) sont taxés de la manière suivante : (18)
 a) Zone A 750 fr.
+
 b) Zone B 400 fr.
 
 Art. 27(11) Coefficients de pondération
@@ -389,27 +390,27 @@ Taille de l’entreprise ou de la succursale
 Le montant de la taxe de base est multiplié par les coefficients suivants, en fonction de l'effectif du personnel de l'entreprise ou de la succursale concernée :
 a) de 1 à 5 personnes :
 
-0,5
+0,25(26)
 
 b) de 6 à 10 personnes :
 
-1
+0,5(26)
 
 c) de 11 à 20 personnes :
 
-2
+1 (26)
 
 d) de 21 à 30 personnes :
 
-3
+1,5(26)
 
 e) de 31 à 50 personnes :
 
-4
+2 (26)
 
 f) de 51 à 100 personnes :
 
-5
+4 (26)
 
 g) plus de 100 personnes :
 
@@ -489,6 +490,7 @@ Décomptes
 Retour des formules
 
 3 Les débiteurs doivent retourner les formules dans le délai imparti même s’ils n’ont rien encaissé ou s’ils ne sont pas taxables.
+
 Art. 33 Obligation des débiteurs
 1 Les débiteurs assujettis au paiement de la taxe de séjour ou de la taxe de promotion du tourisme sont tenus de s'annoncer spontanément auprès de l'autorité de perception. (11)
 2 Le débiteur qui n’a pas reçu les formules prévues à l’article 32 n’est pas dispensé du versement des taxes ni de l’obligation d’établir des décomptes, ou de remplir une déclaration.
@@ -503,7 +505,6 @@ le cadre des contrôles prévus par l’article 30 de la loi.
 Art. 35 Sommation
 La sommation prévue à l’article 29, alinéa 1, de la loi est adressée au débiteur qui n’a pas retourné les formules ou fourni les renseignements et pièces justificatives nécessaires dans
 les délais impartis, par pli recommandé et à ses frais.
-
 Art. 36 Taxation d’office
 1 Si le débiteur n'a pas donné suite à la sommation dans le délai fixé ou s'il a refusé de fournir des indications ou justificatifs demandés, l'autorité de perception procède à la taxation
 d’office sur la base de tous les indices concluants dont il a connaissance.(11)
@@ -528,7 +529,7 @@ Conseil et du Conseil d’Etat.
 
 ANNEXES
 Plan secteur A aéroport
-Plan secteur A centre-ville (25)
+Plan secteur A centre-ville (24)
 
 RSG
 
@@ -582,28 +583,57 @@ a. : 2, chap. II du titre IV, chap. III du titre IV, 13, 14, 15, 16, 17, 18, 19,
 24.07.2013
 n.t. : chap. I du titre II, 3, 4, 38;
 a. : 5A, 6, chap. II du titre II
+
+18.06.1994
+
 17. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-15.05.2014
 18. n.t. : 26/2 9°, 26A (note), 26A/ phr. 1
+
+15.05.2014
 28.10.2015
+
+15.05.2014
+01.01.2016
+
 19. n. : 29/6; n.t. : 9/2, 29/1, 29/2, 29/3, 29/4
-18.11.2015
 20. n.t. : 26/3 54°
-30.05.2018
 21. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
+
+18.11.2015
+30.05.2018
 04.09.2018
+
+01.01.2016
+01.01.2019
+04.09.2018
+
 22. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-13.09.2018
 23. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+
+13.09.2018
 18.02.2019
+
+13.09.2018
+18.02.2019
+
 24. n. : 3A/5, 5A, (d. : 27A/2 >> 27A/4) 27A/2, 27A/3;
-11.12.2019
 n.t. : 3A/4, 4, 10/1;
 a. : 9
 25. n.t. : annexes (plan secteur A centre-ville)
+
+11.12.2019
+
+01.01.2020
+
 18.12.2019
 
-18.06.1994
+01.01.2020
+
+26. n.t. : 27/a, 27/b, 27/c, 27/d, 27/e, 27/f
+
+20.05.2020
+
+01.01.2020
 
 Modifications :
 
@@ -623,14 +653,3 @@ Modifications :
 01.01.2012
 12.11.2012
 01.01.2013
-
-15.05.2014
-01.01.2016
-01.01.2016
-01.01.2019
-04.09.2018
-13.09.2018
-18.02.2019
-01.01.2020
-
-01.01.2020
