@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/1/2"
 title: "Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/versions/1698/show_as_json"
+version: "2020-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/versions/2103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7242"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VI A/1/2
 
 Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden
 
-Vom 03.05.2009 (Stand 01.09.2014)
+Vom 03.05.2009 (Stand 01.01.2020)
 
 (Erlassen von der Landsgemeinde am 3. Mai 2009)
 
@@ -148,7 +148,7 @@ Vom 03.05.2009 (Stand 01.09.2014)
 - g. Vorteilsabgeltung: für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind angemessene, dem Nutzen aus dem Vorteil entsprechende und zumutbare Beträge einzufordern, deren Höhe die Kosten nicht übersteigen darf;
 - h. Wirkungsorientierung: die finanziellen Entscheidungen sind auf ihre Wirkung hin auszurichten; die Wirkung einer Ausgabe kann anhand von Indikatoren bezogen auf die Zielerreichung und das Kosten-Leistungs-Verhältnis gemessen werden;
 - i. Zielorientierung: die Finanzmittel sind auf der Basis der Legislaturziele und den darauf abgestimmten Leitbildern für eine nachhaltige Entwicklung von Kanton und Gemeinden einzusetzen;
-- k. Verbot der Zweckbindung von Hauptsteuern unter Vorbehalt der kantonalen Bausteuer: im Grundsatz dürfen zur Deckung einzelner Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren Abschreibung bestimmter Ausgaben keine festen Anteile der Hauptsteuern verwendet werden; vorbehalten bleibt die Erhebung der kantonalen Bausteuer gemäss den betreffenden Bestimmungen im Steuergesetz[^5].
+- k. \* Verbot der Zweckbindung von Hauptsteuern unter Vorbehalt der Bausteuer: im Grundsatz dürfen zur Deckung einzelner Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren Abschreibung bestimmter Ausgaben keine festen Anteile der Hauptsteuern verwendet werden; vorbehalten bleibt die Erhebung der Bausteuer gemäss den betreffenden Bestimmungen im Steuergesetz[^5].
 
 ###### Art. 9 Zahlungsvollzug
 
@@ -1013,6 +1013,7 @@ SBE XI/3 211
 | 04.05.2014 | 01.09.2014 | Art. 53 Abs. 2 | geändert | SBE 2014 37 |
 | 04.05.2014 | 01.09.2014 | Art. 57 Abs. 1 | geändert | SBE 2014 37 |
 | 04.05.2014 | 01.09.2014 | Art. 61 Abs. 2 | geändert | SBE 2014 37 |
+| 05.05.2019 | 01.01.2020 | Art. 8 Abs. 1, k. | geändert | SBE 2019 20 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1022,6 +1023,7 @@ SBE XI/3 211
 | Art. 1 Abs. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
 | Art. 6 Abs. 2, s. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
 | Art. 6 Abs. 2, t. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
+| Art. 8 Abs. 1, k. | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 20 |
 | Art. 11 Abs. 2 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 83 |
 | Art. 36 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
 | Art. 36 Abs. 2, a. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 37 |
