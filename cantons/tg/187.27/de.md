@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.27"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau betreffend die berufliche Vorsorge für die Arbeitnehmerinnen und Arbeitnehmer der Evangelischen Kirchgemeinden und der Evangelischen Landeskirche"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.27/versions/1177/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.27/versions/2428/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18186"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung der Evangelischen Synode des Kantons Thurgau betreffend die berufliche Vorsorge für die Arbeitnehmerinnen und Arbeitnehmer der Evangelischen Kirchgemeinden und der Evangelischen Landeskirche
 
-vom 26.06.1995 (Stand 01.09.2015)
+vom 26.06.1995 (Stand 01.01.2020)
 
 ###### § 1 PERKOS
 
@@ -46,9 +46,13 @@ vom 26.06.1995 (Stand 01.09.2015)
 - c. Beauftragte und Angestellte der Landeskirche und ihrer Institutionen;
 - d. Angestellte der Kirchgemeinden.
 
-<sup>2</sup> Die Versicherungspflicht bei der PERKOS entfällt für Arbeitnehmerinnen und Arbeitnehmer gemäss literae c und d, für die aufgrund vertraglicher Anstellungsbedingungen bereits eine ausreichende Versicherung nach Massgabe des BVG besteht oder deren Arbeitgeber bereits einer anerkannten Vorsorgeeinrichtung angeschlossen sind.
+<sup>2</sup> Die Versicherungspflicht bei der PERKOS entfällt für Arbeitnehmerinnen und Arbeitnehmer gemäss Abs. 1 lit. c und lit. d, für die aufgrund vertraglicher Anstellungsbedingungen bereits eine ausreichende Versicherung nach Massgabe des BVG besteht oder deren Arbeitgeber bereits einer anerkannten Vorsorgeeinrichtung angeschlossen sind.
 
-<sup>3</sup> Über die Befreiung von Pfarrerinnen, Pfarrern oder Diakonen gemäss literae a und b von der Versicherungspflicht bei der PERKOS entscheidet der Kirchenrat. Sie darf nur gewährt werden, wenn der Nachweis anderweitiger, ausreichender Versicherung erbracht ist.
+<sup>3</sup> Über die Befreiung von Pfarrerinnen, Pfarrern oder Diakonen gemäss Abs. 1 lit. a und lit. b von der Versicherungspflicht bei der PERKOS entscheidet der Kirchenrat. Sie darf nur gewährt werden, wenn der Nachweis anderweitiger, ausreichender Versicherung erbracht ist.
+
+###### § 6<sup>bis</sup> \* Pensionierung
+
+<sup>1</sup> Das Vertragsverhältnis zwischen der Evangelischen Landeskirche oder den Kirchgemeinden einerseits und den Arbeitnehmerinnen und Arbeitnehmern andrerseits endet spätestens auf Ende des Monates, in welchem die Arbeitnehmerinnen oder Arbeitnehmer das ordentliche Rücktrittsalter gemäss Vorsorgereglement der Pensionskasse Perkos erreicht haben.
 
 ###### § 7 Teuerungszulagen
 
@@ -74,6 +78,7 @@ vom 26.06.1995 (Stand 01.09.2015)
 |---|---|---|---|---|
 | Erlass | 26.06.1995 | 01.01.1995 | Erstfassung | - |
 | § 5 Abs. 1 | 22.06.2015 | 01.09.2015 | geändert | 33/2015 |
+| § 6<sup>bis</sup> | 24.06.2019 | 01.01.2020 | eingefügt | 32/2019 |
 
 [^1]: Von der Synode genehmigt am 22. Juni 2015 in Kreuzlingen.
 [^2]: SR 831.40
