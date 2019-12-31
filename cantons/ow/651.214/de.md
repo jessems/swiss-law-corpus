@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.214"
 title: "Schonvorschriften über die Fischerei"
 lang: "de"
-version: "2019-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.214/versions/1329/show_as_json"
+version: "2020-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.214/versions/1395/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13334"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schonvorschriften über die Fischerei
 
-vom 26.11.2012 (Stand 01.01.2019)
+vom 26.11.2012 (Stand 01.01.2020)
 
 Das Volkswirtschaftsdepartement des Kantons Obwalden,
 
@@ -31,7 +31,7 @@ beschliesst:
 - 2. Äsche (Thymallus thymallus)
 - 3. Rötel (Seesaibling, Salvelinus alpinus)
 - 4. Felchen (Coregonus spp.)
-- 5. Zander (Sander lucioperca)
+- 5. \* Zander (Sander lucioperca)
 - 6. \* …
 
 <sup>2</sup> Für die einheimischen Krebse (Decapoda) gilt ein uneingeschränktes ganzjähriges Fangverbot.
@@ -73,8 +73,9 @@ Ursprüngliches Inkrafttreten: 1. Januar 2013
 
 geändert durch:
 
-- Nachtrag vom 26. Mai 2014, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 18. Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 24)
-- Nachtrag vom 9. November 2018 (OGS 2018, 39), vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 21. Dezember 2018, in Kraft seit 1. Januar 2019 (OGS 2019, 1)
+- Nachtrag vom 26. Mai 2014, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 18. Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 24),
+- Nachtrag vom 9. November 2018 (OGS 2018, 39), vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 21. Dezember 2018, in Kraft seit 1. Januar 2019 (OGS 2019, 1),
+- geändert durch Nachtrag vom 14. Oktober 2019, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 22. November 2019, in Kraft seit 1. Januar 2020 (OGS 2019, 54)
 
 OGS 2012, 64
 
@@ -90,12 +91,14 @@ OGS 2012, 64
 | 26.05.2014 | 01.07.2014 | Art. 2 Abs. 1, 1., e. | aufgehoben | OGS 2014, 24 |
 | 26.05.2014 | 01.07.2014 | Art. 2 Abs. 1, 1., f. | aufgehoben | OGS 2014, 24 |
 | 09.11.2018 | 01.01.2019 | Art. 2 Abs. 1, 2. | geändert | OGS 2018, 39 |
+| 14.10.2019 | 01.01.2020 | Art. 1 Abs. 1, 5. | geändert | OGS 2019, 54 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.11.2012 | 01.01.2013 | Erstfassung | OGS 2012, 64 |
+| Art. 1 Abs. 1, 5. | 14.10.2019 | 01.01.2020 | geändert | OGS 2019, 54 |
 | Art. 1 Abs. 1, 6. | 26.05.2014 | 01.07.2014 | aufgehoben | OGS 2014, 24 |
 | Art. 2 Abs. 1, 1., b1. | 26.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 24 |
 | Art. 2 Abs. 1, 1., c. | 26.05.2014 | 01.07.2014 | geändert | OGS 2014, 24 |
