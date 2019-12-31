@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/21/2"
 title: "Verordnung über den Vollzug der Prämienverbilligung"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/2/versions/1918/show_as_json"
+version: "2020-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/2/versions/2133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7114"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug der Prämienverbilligung \*
 
 (Prämienverbilligungsvollzugsverordnung; VV PV)
 
-Vom 23.12.2013 (Stand 01.01.2017)
+Vom 23.12.2013 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -60,11 +60,13 @@ erlässt:
 
 <sup>1</sup> Der Antrag ist bis zum 31. Januar des Anspruchsjahres bei der Durchführungsstelle einzureichen.
 
+<sup>1a</sup> Bei Anträgen, die nach dem 31. Januar bei der Durchführungsstelle eingereicht werden, werden nur diejenigen Prämien verbilligt, die ab dem Folgemonat nach der Antragstellung fällig werden. \*
+
 <sup>2</sup> Die Durchführungsstelle setzt zur Mängelbehebung oder zur Nachreichung fehlender Unterlagen eine angemessene Nachfrist.
 
 <sup>3</sup> Die für die Ausrichtung der wirtschaftlichen Sozialhilfe für Personen aus dem Asylwesen beauftragte Organisation meldet der Durchführungsstelle die erwerbstätigen, nicht unterstützten Asylsuchenden und vorläufig aufgenommenen Personen ohne Flüchtlingseigenschaften bis zum 31. Dezember des dem Anspruchsjahr vorangehenden Jahres zur Berechnung der Prämienverbilligung.
 
-<sup>4</sup> Im Härtefall kann bei den Sozialen Diensten jederzeit ein Antrag auf Prämienverbilligung eingereicht werden. Die Sozialen Dienste leiten diesfalls den Antrag an die Durchführungsstelle weiter. Heisst die Durchführungsstelle den Antrag gut, wird die Prämienverbilligung ab dem Monat der Antragsstellung bei den Sozialen Diensten ausbezahlt. \*
+<sup>4</sup> … \*
 
 ###### Art. 7 Veränderung der wirtschaftlichen Verhältnisse
 
@@ -241,6 +243,8 @@ SBE 2014 01
 | 20.12.2016 | 01.01.2017 | Art. 19 | aufgehoben | SBE 2016 32 |
 | 20.12.2016 | 01.01.2017 | Art. 21 | aufgehoben | SBE 2016 32 |
 | 20.12.2016 | 01.01.2017 | Art. 23 Abs. 1 | geändert | SBE 2016 32 |
+| 26.11.2019 | 01.01.2020 | Art. 6 Abs. 1a | eingefügt | SBE 2019 37 |
+| 26.11.2019 | 01.01.2020 | Art. 6 Abs. 4 | aufgehoben | SBE 2019 37 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -249,7 +253,9 @@ SBE 2014 01
 | Erlass | 23.12.2013 | 01.01.2014 | Erstfassung | SBE 2014 01 |
 | Erlasstitel | 20.12.2016 | 01.01.2017 | geändert | SBE 2016 32 |
 | Ingress | 20.12.2016 | 01.01.2017 | geändert | SBE 2016 32 |
+| Art. 6 Abs. 1a | 26.11.2019 | 01.01.2020 | eingefügt | SBE 2019 37 |
 | Art. 6 Abs. 4 | 20.12.2016 | 01.01.2017 | eingefügt | SBE 2016 32 |
+| Art. 6 Abs. 4 | 26.11.2019 | 01.01.2020 | aufgehoben | SBE 2019 37 |
 | Art. 10 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | SBE 2016 32 |
 | Art. 10 Abs. 1, a. | 20.12.2016 | 01.01.2017 | eingefügt | SBE 2016 32 |
 | Art. 10 Abs. 1, b. | 20.12.2016 | 01.01.2017 | eingefügt | SBE 2016 32 |
