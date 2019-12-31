@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2018-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/3282/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/3515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.08.2018)
+vom 02.07.2013 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -77,15 +77,15 @@ beschliesst:
 
 ###### § 8 Examinierende
 
-<sup>1</sup> Die Fachlehrpersonen der jeweiligen Berufsmaturitätsangebote nehmen als Examinierende die Berufsmaturitätsprüfungen ab.
+<sup>1</sup> Die Fachlehrpersonen der jeweiligen Berufsmaturitätsangebote nehmen als Examinierende die Aufnahme- und die Berufsmaturitätsprüfungen ab. \*
 
-<sup>2</sup> Sie setzen die Maturitätsprüfungsnoten in Absprache mit den Expertinnen und Experten fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte.
+<sup>2</sup> Die Maturitätsprüfungsnoten setzen sie in Absprache mit den Expertinnen und Experten fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte. \*
 
 ###### § 9 Expertinnen und Experten
 
 <sup>1</sup> Die Expertinnen und Experten sind von der Dienststelle Berufs- und Weiterbildung gewählte externe Fachleute.
 
-<sup>2</sup> Sie begutachten die schriftlichen und überwachen den ordnungsgemässen Verlauf der mündlichen Berufsmaturitätsprüfungen.
+<sup>2</sup> Sie begutachten die schriftlichen und überwachen den ordnungsgemässen Verlauf der mündlichen und der praktischen Berufsmaturitätsprüfungen. \*
 
 <sup>3</sup> Sie setzen in Absprache mit den Examinierenden die Maturitätsprüfungsnoten fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte.
 
@@ -120,13 +120,21 @@ beschliesst:
 
 <sup>1</sup> Die Aufnahme in ein schulisch organisiertes oder in ein lehrbegleitendes Angebot setzt ein bestandenes Aufnahmeverfahren voraus.
 
+<sup>1<sup>bis</sup></sup> Voraussetzung für die Aufnahme ist, unter Vorbehalt der Absätze 2<sup>bis</sup>–4<sup>bis</sup>, \*
+
+- a. das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+- b. das Erzielen mindestens je der Note 4,5 in den Fächern Deutsch, Französisch, Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eines Kurzzeitgymnasiums im laufenden oder im vorangegangenen Schuljahr oder
+- c. das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
+
 <sup>2</sup> Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Lehrplan der Sekundarschule (5. Semester).
+
+<sup>2<sup>bis</sup></sup> In schulisch organisierte Angebote wird nur aufgenommen, wer zu Beginn des ersten Schuljahres das 18. Altersjahr noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. \*
 
 <sup>3</sup> Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus. Die ersten zwei Semester nach Aufnahme in ein schulisch organisiertes Angebot gelten als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von § 17 erfüllt sind. \*
 
 <sup>4</sup> Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel definitiv promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich. \*
 
-<sup>4<sup>bis</sup></sup> Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über eine gleichwertige Vorbildung voraus. Die ersten zwei Semester nach der Aufnahme gelten als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von § 17a erfüllt sind. \*
+<sup>4<sup>bis</sup></sup> Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über eine gleichwertige Vorbildung voraus. Das erste Semester nach der Aufnahme gilt als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des ersten Semesters die Voraussetzungen von § 17a erfüllt sind. \*
 
 <sup>5</sup> Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet über ausserordentliche Aufnahmen. Sie entscheidet auch über die erste Promotion nach einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
 
@@ -134,7 +142,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufnahme in ein Angebot nach Abschluss der beruflichen Grundbildung setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik voraus.
 
-<sup>2</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen setzt ein bestandenes Aufnahmeverfahren voraus. Ist eine Aufnahmeprüfung zu absolvieren, setzt sich diese aus den Fächern Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen. \*
+<sup>2</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen setzt ein bestandenes Aufnahmeverfahren voraus. Die Dienststelle Berufs- und Weiterbildung legt die Voraussetzungen für die prüfungsfreie Aufnahme fest. Ist eine Aufnahmeprüfung zu absolvieren, setzt sich diese aus den Fächern Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen. \*
 
 <sup>3</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung voraus.
 
@@ -207,7 +215,7 @@ beschliesst:
 
 <sup>2</sup> Im Weiteren muss die Kandidatin oder der Kandidat über einen anerkannten Berufsabschluss verfügen oder spätestens im Jahr der Berufsmaturitätsabschlussprüfung zum Qualifikationsverfahren zugelassen sein. \*
 
-<sup>3</sup> Die Prüfung wird am Ort jenes Berufsmaturitätsangebotes abgelegt, an dem der Unterricht zuletzt besucht wurde.
+<sup>3</sup> Die Prüfung wird in der Regel am Ort jenes Berufsmaturitätsangebotes abgelegt, an dem der Unterricht zuletzt besucht wurde. \*
 
 ###### § 18a \* Verhinderung
 
@@ -245,6 +253,10 @@ beschliesst:
 
 <sup>3</sup> Die Beschwerdefrist beträgt 20 Tage.
 
+###### § 22a \* Übergangsbestimmung der Änderung vom 12. November 2019
+
+<sup>1</sup> Für Lernende der Informatikmittelschule, welche die Ausbildung vor dem 1. August 2020 begonnen haben, gilt § 12 Absatz 4<sup>bis</sup> in der Fassung vom 1. August 2018.
+
 ###### § 23 Aufhebung eines Erlasses
 
 <sup>1</sup> Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006[^5] wird aufgehoben.
@@ -276,12 +288,19 @@ G 2013 296
 | § 5 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
 | § 7 Abs. 1 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
 | § 7 Abs. 2 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 8 Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 8 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 9 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 11 Abs. 2 | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
+| § 12 Abs. 1<sup>bis</sup> | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
+| § 12 Abs. 2<sup>bis</sup> | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
 | § 12 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 315 |
 | § 12 Abs. 3 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
 | § 12 Abs. 4 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
 | § 12 Abs. 4<sup>bis</sup> | 14.02.2017 | 01.03.2017 | eingefügt | G 2017-041 |
+| § 12 Abs. 4<sup>bis</sup> | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 13 Abs. 2 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 13 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 13a | 06.01.2015 | 01.02.2015 | eingefügt | G 2015 22 |
 | § 13a Abs. 2 | 27.06.2017 | 01.08.2017 | aufgehoben | G 2017-072 |
 | § 15 Abs. 1<sup>bis</sup> | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
@@ -296,11 +315,13 @@ G 2013 296
 | § 17 Abs. 1 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
 | § 17a | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
 | § 18 Abs. 2 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 18 Abs. 3 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 18a | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
 | § 19 Abs. 2 | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
 | § 20 Abs. 2 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
 | § 20 Abs. 4 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
 | § 21 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
+| § 22a | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -341,6 +362,15 @@ G 2013 296
 | 05.06.2018 | 01.08.2018 | § 3 Abs. 1 | geändert | G 2018-037 |
 | 05.06.2018 | 01.08.2018 | § 3 Abs. 2 | geändert | G 2018-037 |
 | 05.06.2018 | 01.08.2018 | § 3 Abs. 3 | eingefügt | G 2018-037 |
+| 12.11.2019 | 01.01.2020 | § 8 Abs. 1 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 8 Abs. 2 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 9 Abs. 2 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 12 Abs. 1<sup>bis</sup> | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 12 Abs. 2<sup>bis</sup> | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 12 Abs. 4<sup>bis</sup> | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 13 Abs. 2 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 18 Abs. 3 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 22a | eingefügt | G 2019-050 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.103.1
