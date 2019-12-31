@@ -3,186 +3,112 @@ jurisdiction: "GR"
 number: "760.160"
 title: "Verordnung über die Erhebung von Ordnungsbussen bei Fischereirechtsübertretungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/42429/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/263361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7998"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-760.160
+Verordnung über die Erhebung von Ordnungsbussen bei Fischereirechtsübertretungen (OBVF)
 
-Verordnung über die Erhebung von Ordnungsbussen bei
-Fischereirechtsübertretungen (OBVF)
-Vom 8. Dezember 2003 (Stand 1. Januar 2014)
+Vom 8. Dezember 2003 (Stand 1. Januar 2020)
 
-Gestützt auf Art. 47 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung1) und Art. 36a des kantonalen Fischereigesetzes2) *
+Gestützt auf Art. 47 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung[^1] und Art. 36a des kantonalen Fischereigesetzes[^2] \*
+
 von der Regierung erlassen am 8. Dezember 2003
-Art. 1 *
-Grundsatz
-1
-Übertretungen der Fischereivorschriften werden im Ordnungsbussenverfahren geahndet, sofern die Voraussetzungen von Artikel 45 des Einführungsgesetzes zur
-Schweizerischen Strafprozessordnung3) erfüllt sind.
-Art. 2 *
-Bussenliste
-1
-Die Übertretungen von Fischereivorschriften, die mit Ordnungsbussen geahndet
-werden, sind mit den entsprechenden Bussenbeträgen in den Fischereibetriebsvorschriften aufgeführt.
-Art. 3 *
 
-…
+# 1. Ordnungsbussenverfahren nach kantonalem Recht \*
 
-Art. 4
-Zuständige Fischereiaufsichtsorgane
-1
-Die Fischereiaufsichtsorgane gemäss Artikel 33 Absatz 1 Litera a bis e des kantonalen Fischereigesetzes4) sind ermächtigt, Ordnungsbussen zu erheben.
-Art. 5
-Ablehnung und Verzeigung
-1
-Die Fischereiaufsichtsorgane sind verpflichtet, der Täterin oder dem Täter mitzuteilen, dass sie oder er das Ordnungsbussenverfahren ablehnen kann.
-1)
-2)
-3)
-4)
+###### Art. 1 \* Grundsatz
 
-SR 312.0
-BR 760.100
-BR 350.100
-BR 760.100
+<sup>1</sup> Übertretungen der Fischereivorschriften werden im Ordnungsbussenverfahren geahndet, sofern die Voraussetzungen von Artikel 45 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung[^3] erfüllt sind.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 2 \* Bussenliste
 
-1
+<sup>1</sup> Die Übertretungen von Fischereivorschriften, die mit Ordnungsbussen geahndet werden, sind mit den entsprechenden Bussenbeträgen in den Fischereibetriebsvorschriften aufgeführt.
 
-760.160
-2
+###### Art. 3 \*…
 
-Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab, wird das ordentliche Strafverfahren durchgeführt.
-3
-Wird das Ordnungsbussenverfahren für eine von mehreren der Täterin oder dem
-Täter vorgeworfenen Übertretungen abgelehnt, werden alle Übertretungen im ordentlichen Strafverfahren beurteilt.
-Art. 6
-Bussenformulare, Einzahlungsschein und Weisungen
-1
-Die Bussenformulare müssen mindestens folgende Angaben enthalten:
-a)
-Name, Vorname, Geburtsdatum und Wohnort der Täterin oder des Täters;
-b)
-Art, Zeit und Ort der Widerhandlung sowie die einschlägigen Ziffern der Bussenliste;
-c)
-den Bussenbetrag;
-d)
-den Hinweis, dass das ordentliche Strafverfahren durchgeführt wird, sofern
-die Busse nicht innert 30 Tagen bezahlt wird;
-e)
-die Dauer der Bedenkfrist;
-f)
-das Datum der Abgabe des Bussenformulars;
-g)
-die Unterschrift des Fischereiaufsichtsorgans.
-2
-Das Amt für Jagd und Fischerei erlässt die für die Durchführung des Ordnungsbussenverfahrens nötigen Weisungen.
-Art. 7
-Bezahlung
-1
-Die Täterin oder der Täter kann die Busse sofort oder innert 30 Tagen bezahlen.
-2
-Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
-3
-Bezahlt die Täterin oder der Täter die Busse nicht sofort, so erhält sie oder er ab
-Rechnungsstellung eine Bedenkfrist von 30 Tagen. Wird die Rechnung innert dieser
-Frist bezahlt, ist das ausgefüllte Bussenformular zu vernichten. Geht innert der Bedenkfrist keine Zahlung ein, ist das ordentliche Strafverfahren einzuleiten.
-Art. 8 *
+###### Art. 4 Zuständige Fischereiaufsichtsorgane
 
-…
+<sup>1</sup> Die Fischereiaufsichtsorgane gemäss Artikel 33 Absatz 1 Litera a bis e des kantonalen Fischereigesetzes[^4] sind ermächtigt, Ordnungsbussen zu erheben.
 
-Art. 9
-In-Kraft-Treten
-1
-Diese Verordnung tritt am 1. Februar 2004 in Kraft.
+###### Art. 5 Ablehnung und Verzeigung
 
-2
+<sup>1</sup> Die Fischereiaufsichtsorgane sind verpflichtet, der Täterin oder dem Täter mitzuteilen, dass sie oder er das Ordnungsbussenverfahren ablehnen kann.
 
-760.160
+<sup>2</sup> Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab, wird das ordentliche Strafverfahren durchgeführt.
+
+<sup>3</sup> Wird das Ordnungsbussenverfahren für eine von mehreren der Täterin oder dem Täter vorgeworfenen Übertretungen abgelehnt, werden alle Übertretungen im ordentlichen Strafverfahren beurteilt.
+
+###### Art. 6 Bussenformulare, Einzahlungsschein und Weisungen
+
+<sup>1</sup> Die Bussenformulare müssen mindestens folgende Angaben enthalten:
+
+- a) Name, Vorname, Geburtsdatum und Wohnort der Täterin oder des Täters;
+- b) Art, Zeit und Ort der Widerhandlung sowie die einschlägigen Ziffern der Bussenliste;
+- c) den Bussenbetrag;
+- d) den Hinweis, dass das ordentliche Strafverfahren durchgeführt wird, sofern die Busse nicht innert 30 Tagen bezahlt wird;
+- e) die Dauer der Bedenkfrist;
+- f) das Datum der Abgabe des Bussenformulars;
+- g) die Unterschrift des Fischereiaufsichtsorgans.
+
+<sup>2</sup> Das Amt für Jagd und Fischerei erlässt die für die Durchführung des Ordnungsbussenverfahrens nötigen Weisungen.
+
+###### Art. 7 Bezahlung
+
+<sup>1</sup> Die Täterin oder der Täter kann die Busse sofort oder innert 30 Tagen bezahlen.
+
+<sup>2</sup> Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
+
+<sup>3</sup> Bezahlt die Täterin oder der Täter die Busse nicht sofort, so erhält sie oder er ab Rechnungsstellung eine Bedenkfrist von 30 Tagen. Wird die Rechnung innert dieser Frist bezahlt, ist das ausgefüllte Bussenformular zu vernichten. Geht innert der Bedenkfrist keine Zahlung ein, ist das ordentliche Strafverfahren einzuleiten.
+
+###### Art. 8 \*…
+
+# 2. Ordnungsbussenverfahren nach Bundesrecht \*
+
+###### Art. 8a \* Zuständige Behörde
+
+<sup>1</sup> Die Fischereiaufsichtsorgane gemäss Artikel 33 Absatz 1 Litera a bis Litera e des kantonalen Fischereigesetzes[^5] sind zuständig für die Erhebung von Ordnungsbussen gemäss bundesrechtlicher Ordnungsbussengesetzgebung[^6].
+
+<sup>2</sup> Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes[^7].
+
+###### Art. 9 In-Kraft-Treten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Februar 2004 in Kraft.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-08.12.2003
-21.12.2010
-21.12.2010
-21.12.2010
-29.10.2013
-29.10.2013
 
-Inkrafttreten
-01.02.2004
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2014
-01.01.2014
-
-Element
-Erlass
-Art. 1
-Art. 3
-Art. 8
-Ingress
-Art. 2
-
-Änderung
-Erstfassung
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-
-AGS Fundstelle
-2010, 4816
-2010, 4816
-2010, 4816
--
-
-3
-
-760.160
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 08.12.2003 | 01.02.2004 | Erlass | Erstfassung | - |
+| 21.12.2010 | 01.01.2011 | Art. 1 | totalrevidiert | 2010, 4816 |
+| 21.12.2010 | 01.01.2011 | Art. 3 | aufgehoben | 2010, 4816 |
+| 21.12.2010 | 01.01.2011 | Art. 8 | aufgehoben | 2010, 4816 |
+| 29.10.2013 | 01.01.2014 | Ingress | geändert | - |
+| 29.10.2013 | 01.01.2014 | Art. 2 | totalrevidiert | - |
+| 10.12.2019 | 01.01.2020 | Titel 1. | eingefügt | 2019-030 |
+| 10.12.2019 | 01.01.2020 | Titel 2. | eingefügt | 2019-030 |
+| 10.12.2019 | 01.01.2020 | Art. 8a | eingefügt | 2019-030 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Ingress
-Art. 1
-Art. 2
-Art. 3
-Art. 8
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.12.2003 | 01.02.2004 | Erstfassung | - |
+| Ingress | 29.10.2013 | 01.01.2014 | geändert | - |
+| Titel 1. | 10.12.2019 | 01.01.2020 | eingefügt | 2019-030 |
+| Art. 1 | 21.12.2010 | 01.01.2011 | totalrevidiert | 2010, 4816 |
+| Art. 2 | 29.10.2013 | 01.01.2014 | totalrevidiert | - |
+| Art. 3 | 21.12.2010 | 01.01.2011 | aufgehoben | 2010, 4816 |
+| Art. 8 | 21.12.2010 | 01.01.2011 | aufgehoben | 2010, 4816 |
+| Titel 2. | 10.12.2019 | 01.01.2020 | eingefügt | 2019-030 |
+| Art. 8a | 10.12.2019 | 01.01.2020 | eingefügt | 2019-030 |
 
-Beschluss
-08.12.2003
-29.10.2013
-21.12.2010
-29.10.2013
-21.12.2010
-21.12.2010
-
-Inkrafttreten
-01.02.2004
-01.01.2014
-01.01.2011
-01.01.2014
-01.01.2011
-01.01.2011
-
-Änderung
-Erstfassung
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-
-AGS Fundstelle
-2010, 4816
-2010, 4816
-2010, 4816
+[^1]: SR 312.0
+[^2]: BR 760.100
+[^3]: BR 350.100
+[^4]: BR 760.100
+[^5]: BR 760.100
+[^6]: SR 741.03; SR 741.031
+[^7]: SR 741.03
