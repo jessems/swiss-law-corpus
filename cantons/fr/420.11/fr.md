@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.11"
 title: "Reglement über die Berufsbildung"
 lang: "fr"
-version: "2018-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.11/versions/5655/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.11/versions/6420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5190"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la formation professionnelle
 
 (RFP)
 
-du 23.03.2010 (version entrée en vigueur le 01.08.2018)
+du 23.03.2010 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -539,6 +539,18 @@ Arrête:
 
 <sup>1</sup> Le Service procède annuellement à l'encaissement des contributions communales et patronales.
 
+###### Art. 64a Soutien financier du fonds «réforme fiscale» (art. 70a LFP)
+
+<sup>1</sup> Dans les limites des montants disponibles, le fonds «réforme fiscale» (ci-après: le fonds) a pour but d'apporter un soutien financier aux mesures énoncées à l'article 70a LFP. Il n'y a pas de droit à l'obtention d'un soutien.
+
+<sup>2</sup> Le fonds est alimenté par les recettes provenant de la taxe introduite par l'article 5 al. 1 let. a de la loi du 13 décembre 2018 sur la mise en œuvre de la réforme fiscale.
+
+<sup>3</sup> La Direction décide de l'utilisation du fonds.
+
+<sup>4</sup> La Direction ou le Service peuvent spécifier les critères d'obtention légaux.
+
+<sup>5</sup> Le fonds est géré par le Service, conformément aux dispositions de la loi sur les finances de l'Etat. Il est intégré au bilan de l'Etat. L'Inspection des finances contrôle les comptes du fonds.
+
 ###### Art. 65 Taxes, écolages, amendes et indemnités
 
 <sup>1</sup> Les tarifs des taxes, des écolages, des amendes et des indemnités octroyées font l'objet d'une ordonnance du Conseil d'Etat.
@@ -578,6 +590,7 @@ Arrête:
 | 11.11.2013 | Art. 60 | modifié | 01.01.2014 | 2013_114 |
 | 07.12.2015 | Art. 43 | modifié | 01.01.2016 | 2015_133 |
 | 03.07.2018 | Art. 60 al. 1 | modifié | 01.08.2018 | 2018_053 |
+| 10.12.2019 | Art. 64a | introduit | 01.01.2020 | 2019_099 |
 
 # Tableau des modifications – Par article
 
@@ -587,3 +600,4 @@ Arrête:
 | Art. 43 | modifié | 07.12.2015 | 01.01.2016 | 2015_133 |
 | Art. 60 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 60 al. 1 | modifié | 03.07.2018 | 01.08.2018 | 2018_053 |
+| Art. 64a | introduit | 10.12.2019 | 01.01.2020 | 2019_099 |
