@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département chargé de la santé"
 lang: "fr"
-version: "2019-10-23"
-source: "https://www.lexfind.ch/tolv/178799/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/178800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -27,38 +27,28 @@ Chapitre I Autorités compétentes et montants des émoluments
 Art. 1 Direction générale de la santé
 Le département chargé de la santé (21), soit pour lui la direction générale de la santé, est autorisé à percevoir les émoluments suivants :
 a) autorisation de pratiquer une profession de la santé :
-1° profession médicale, à l'exception des pharmaciens
+1° professions médicales universitaires (médecin sous sa propre responsabilité, médecin-dentiste, chiropraticien, vétérinaire)
 
 900 fr.
 
-2° autre profession, à l'exception des assistants-pharmaciens, des droguistes, des opticiens, des optométristes, des préparateurs en pharmacie et des spécialistes en
-analyses médicales
+2° toutes les autres professions, à l'exception des droguistes, des opticiens, des optométristes et des spécialistes en analyses médicales
 
 500 fr.
 
-Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (15)
-3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
+3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites)
 
-100 à
-400 fr.(4)
+160 fr.
 
-4° professionnel déjà autorisé dans un autre canton
+4° annonce pour exercer moins de 90 jours par an
 
-50 fr.(4)
+50 fr.(24)
 
-5° annonce pour exercer moins de 90 jours par an
-
-50 fr.(4)
-
-b) autorisation d'exploiter une institution de santé :
+b) autorisation d'exploiter une institution de santé (y compris l’inspection) :
 1° toute institution de santé, à l'exception des pharmacies, drogueries, commerces d'optique et laboratoires d'analyses médicales
-2° organisation d'aide et de soins à domicile
-3° modification d'autorisation d'exploiter toute institution de santé (selon nature de la modification)
+2° modification des autorisations d'exploiter précitées
 
-1 650 fr. (9)
-550 fr.
-200 à
-500 fr.(1)
+1 650 fr.
+200 fr.(24)
 
 c) procréation médicalement assistée :
 1° pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou de pratiquer la
@@ -147,6 +137,7 @@ l) émoluments divers :
 
 m) autorisation de pratiquer des expériences sur animaux vivants, y compris les renouvellements et les prolongations :
 facturation en fonction du temps consacré à la prestation selon le barême suivant :
+
 1° intervention d'un vétérinaire
 
 160 fr.
@@ -165,121 +156,114 @@ n) événements de divertissement de grande affluence :
 
 150 fr.(14)
 
-Art. 2 Service du pharmacien cantonal
-1 Le département chargé de la santé (21), soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
+Art. 2 (24) Service du pharmacien cantonal
+Le département chargé de la santé, soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
 a) autorisation de pratiquer une profession de la santé :
-1° pharmacien
+1° pharmacien sous sa propre responsabilité
 
 900 fr.
 
-2° assistant-pharmacien, droguiste, opticien, optométriste, préparateur en pharmacie, spécialiste en analyses médicales
+2° pharmacien sous surveillance, droguiste, opticien, optométriste, spécialiste en analyses médicales
 
 500 fr.
 
-Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (15)
-3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
+3° pour un pharmacien (passage de sous surveillance à sous sa propre responsabilité)
 
-100 à 400 fr. (4)
+400 fr.
 
-4° professionnel déjà autorisé dans un autre canton
+4° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites)
 
-50 fr.(4)
+160 fr.
 
 5° annonce pour exercer moins de 90 jours par an
 
-50 fr.(4)
+50 fr.
 
-b) autorisation d'exploiter une institution de santé :
-1° pharmacie, droguerie, commerce d'optique, laboratoire d'analyses médicales
+b) autorisation d'exploiter une institution de santé (y compris l’inspection) :
+1° pharmacie publique, pharmacie d’hospitalisation à domicile, droguerie, commerce d'optique, laboratoire d'analyses médicales
 
-1 500 fr.
+1 650 fr.
 
-Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
-2° modification de l'autorisation d'exploiter précitée (selon nature de la modification)
+2° autorisation provisoire, inférieure à 1 mois
 
-200 à 500 fr. (1)
+200 fr.
 
-c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin
-2007 :
+3° autorisation provisoire, inférieure à 1 année
+
+500 fr.
+
+4° modification des autorisations d’exploiter précitées
+
+200 fr.
+
+c) autorisation pour un établissement médical ou médico-social d’exploiter une pharmacie ou pour un établissement médical d’effectuer des analyses :
 1° délivrance de l'autorisation
 
 300 fr.
 
-2° renouvellement
-
-175 fr.
-
-3° modification
-
-85 fr.(2)
-
-d) autorisation relative à l'utilisation de fluides frigorigènes dans les installations stationnaires
-
-100 fr.(2)
-
-e) médicaments, sang et produits sanguins :
-1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins
-selon le règlement sur les produits thérapeutiques du 22 août 2006
-2° pour le renouvellement ou la modification de l'autorisation précitée
-
-200 fr.
-100 fr.(2)
-
-f) assistance pharmaceutique dans un établissement médical ou médico-social :
-1° pour la délivrance de l'autorisation d'assistance pharmaceutique
-
-350 fr.(1)
-
-2° pour la modification de l'autorisation précitée
-
-100 fr.(2)
-
-g) autorisation pour une pharmacie, un établissement médical ou médico-social, de pratiquer des analyses médicales :
-1° délivrance de l'autorisation
-
-350 fr.(1)
-
-2° pour la modification de l'autorisation précitée
-
-100 fr.(2)
-
-h) annonce permettant la vaccination en pharmacie
-
-50 fr.(17)
-
-i) spécialités de comptoir :
-1° pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant un principe actif
+2° modification de l’autorisation
 
 100 fr.
 
-2° pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant plusieurs principes actifs
+d) autorisation pour un laboratoire médical situé dans un autre canton d’exploiter un centre de prélèvement
+1° délivrance de l'autorisation
 
-150 fr.
+300 fr.
 
-3° pour le renouvellement ou la modification des autorisations précitées
+2° modification de l’autorisation
 
-75 fr.(17)
+100 fr.
 
-j) inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
-1° par heure d'inspection et par inspecteur
+e) utilisation de stupéfiants selon le règlement relatif à l’application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin 2007 :
+1° autorisation pour établissements médicaux et instituts de recherche
+
+300 fr.
+
+2° renouvellement et modification de l'autorisation
+
+100 fr.
+
+f) stockage du sang et des produits sanguins :
+1° délivrance de l'autorisation
+
+300 fr.
+
+2° modification de l’autorisation
+
+100 fr.
+
+g) mise sur le marché d’une formule propre :
+1° traitement de la demande
+
+100 fr.
+
+2° autorisation si un principe actif
+
+50 fr.
+
+3° autorisation si plusieurs principes actifs
+
+100 fr.
+
+4° renouvellement et modification de l’autorisation
+
+100 fr.
+
+h) inspection déléguée, selon l’article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
+1° par heure d’inspection et par inspecteur
+
+250 fr.
+
 2° par heure de préparation et de rédaction du rapport
 
 250 fr.
-250 fr.(17)
 
-k) inspections diverses :
+i) inspections diverses et inspections effectuées en raison d’une infraction à la législation :
 par heure d'inspection et par inspecteur
 
-250 fr.(17)
+250 fr.
 
-l) inspection effectuée en raison d'une infraction à la législation :
-par heure d'inspection et par inspecteur
-m) tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
-
-250 fr.(17)
-200 fr.(17)
-
-n) émoluments divers :
+j) émoluments divers :
 1° attestations diverses, par document
 
 30 fr.
@@ -298,16 +282,14 @@ n) émoluments divers :
 30 fr.
 
 4° taxes administratives pour frais de rappel :
-– 1er rappel
+– 1 er rappel
 
 15 fr.
 
-– 2e rappel
+– 2 e rappel
 
-25 fr.(17)
+25 fr.
 
-2 Lors d'une délégation d'inspection selon l'article 17 du règlement sur les produits thérapeutiques, du 22 août 2006, l'inspecteur délégué facture directement ses prestations à
-l'entreprise concernée en appliquant par analogie les tarifs prévus à l'alinéa 1, lettre g.
 Art. 3 (3) Service de la consommation et des affaires vétérinaires
 1 Le département chargé de la santé (21), soit pour lui le service de la consommation et des affaires vétérinaires, est autorisé à percevoir les émoluments suivants :
 a) contrôle officiel des denrées alimentaires et des objets usuels :
@@ -338,11 +320,9 @@ coûts effectifs du contrôle) :
 
 c) délivrance de certificats d’exportation à la demande de tiers :
 1° délivrance du certificat d'exportation
-
 2° émolument supplémentaire pour urgence
 
 60 fr.
-
 30 fr.(10)
 
 d) abattoirs et établissements de découpe :
@@ -386,16 +366,17 @@ carte)
 1 000 fr.
 
 7° décision en lien avec les affaires canines, la loi fédérale sur les épizooties, du 1 er juillet 1966, et/ou la loi fédérale sur la protection des animaux, du 16 décembre
-2005
-8° intervention du service et enquête en lien avec les affaires canines, la loi fédérale sur les épizooties, du 1 er juillet 1966, et/ou la loi fédérale sur la protection des
 
 200 fr. à
 500 fr.
+
+2005
+8° intervention du service et enquête en lien avec les affaires canines, la loi fédérale sur les épizooties, du 1 er juillet 1966, et/ou la loi fédérale sur la protection des
+
 220 fr.
 
 animaux, du 16 décembre 2005, au-delà de 2 heures d'intervention, taxation selon le barème horaire (lettre g)
 9° inspection en lien avec la législation sur la protection des animaux selon le barème horaire (lettre g)
-
 10° pièce officielle, authentification de certificat, authentification de passeport, annonce TRACES, déclaration sanitaire ou autre type de certificat
 
 11° carnet d'attestation de réussite concernant la formation théorique et pratique pour les chiens
@@ -523,11 +504,9 @@ a) examen des protocoles sans financement externe :
 500 à 1 300 fr.
 
 5° travaux de bachelor/master
-
-100 à 500 fr.
-
 6° travaux spéciaux
 
+100 à 500 fr.
 200 fr. par heure
 
 b) examen des protocoles avec financement partiel :
@@ -638,6 +617,7 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 (intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
 22. n.t. : 3A
 23. n.t. : 3A/1d
+24. n.t. : 1/a, 1/b, 2
 
 13.12.2006
 27.06.2007
@@ -699,8 +679,10 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 
 25.09.2019
 16.10.2019
+18.12.2019
 
 02.10.2019
 23.10.2019
+01.01.2020
 
 Modifications :
