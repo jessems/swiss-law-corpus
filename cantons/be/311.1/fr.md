@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119981/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/119983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le droit pénal cantonal (LDPén)
-du 09.04.2009 (état au 01.01.2011)
+du 09.04.2009 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 335, alinéa 1 du Code pénal suisse (CPS)1),
@@ -29,9 +29,7 @@ Application du Code pénal suisse et de la loi régissant la condition
 pénale des mineurs
 1
 Les dispositions générales du Code pénal suisse du 21 décembre 1937
-(CPS) et de la loi fédérale du 20 juin 2003 régissant la condition pénale des
-mineurs (droit pénal des mineurs, DPMin) 2) s’appliquent par analogie aux
-infractions déclarées punissables par le droit pénal cantonal.
+(CPS) et de la loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (droit pénal des mineurs, DPMin)2) s’appliquent par analogie aux infractions déclarées punissables par le droit pénal cantonal.
 2
 
 Les dispositions contraires de la législation spéciale sont réservées.
@@ -39,15 +37,12 @@ Les dispositions contraires de la législation spéciale sont réservées.
 Art. 2
 Négligence
 1
-Les contraventions prévues par les actes législatifs cantonaux sont
-punissables même quand elles ont été commises par négligence, à moins qu’il
-ne ressorte de la disposition applicable que la contravention est réprimée
-seulement si elle a été commise intentionnellement.
+Les contraventions prévues par les actes législatifs cantonaux sont punissables même quand elles ont été commises par négligence, à moins qu’il ne
+ressorte de la disposition applicable que la contravention est réprimée seulement si elle a été commise intentionnellement.
 Art. 3
 Attribution du produit
 1
-Le produit des amendes, des peines pécuniaires et des confiscations
-prononcées par les autorités cantonales appartient au canton.
+Le produit des amendes, des peines pécuniaires et des confiscations prononcées par les autorités cantonales appartient au canton.
 2
 
 L’article 374 CPS est réservé.
@@ -94,17 +89,14 @@ a
 
 b
 
-fera métier d’exploiter la crédulité d’autrui en prédisant l’avenir
-(horoscopie, interprétation des songes, cartomancie, etc.), en invoquant
-les esprits, en indiquant les moyens de découvrir de prétendus trésors
-cachés, ou de quelque autre manière semblable, ou
+fera métier d’exploiter la crédulité d’autrui en prédisant l’avenir (horoscopie, interprétation des songes, cartomancie, etc.), en invoquant les esprits, en indiquant les moyens de découvrir de prétendus trésors cachés,
+ou de quelque autre manière semblable, ou
 aura publiquement offert de se livrer à de telles pratiques.
 
 Art. 8
 Souillure de la propriété d’autrui
 1
-Quiconque aura, par méchanceté ou espièglerie, souillé des monuments,
-édifices ou autres objets publics, ou la propriété privée d’autrui, sera puni de
+Quiconque aura, par méchanceté ou espièglerie, souillé des monuments, édifices ou autres objets publics, ou la propriété privée d’autrui, sera puni de
 l’amende pour autant qu'il n'y ait pas de dommages à la propriété.
 2
 
@@ -115,9 +107,8 @@ Matériel servant à la commission d’actes punissable
 1
 Quiconque aura conservé par-devers lui, fait conserver par un tiers ou remis
 à un tiers des armes ou du matériel dont il savait ou devait admettre qu’ils
-étaient destinés à commettre un homicide, des lésions corporelles, un
-brigandage ou un vol, sera puni de l’amende si l’acte ne tombe pas sous le
-coup de dispositions plus sévères.
+étaient destinés à commettre un homicide, des lésions corporelles, un brigandage ou un vol, sera puni de l’amende si l’acte ne tombe pas sous le coup de
+dispositions plus sévères.
 
 3
 
@@ -164,17 +155,14 @@ Quiconque aura remis des boissons alcoolisées à une personne de moins de
 Art. 14
 Fausse alarme
 1
-Quiconque aura alerté des professionnels de la santé (médecins,
-vétérinaires, maïeuticiens et maïeuticiennes, pharmaciens et pharmaciennes)
-en faisant sciemment de fausses communications sera puni d’une amende de
-1000 francs au plus.
+Quiconque aura alerté des professionnels de la santé (médecins, vétérinaires, maïeuticiens et maïeuticiennes, pharmaciens et pharmaciennes) en faisant sciemment de fausses communications sera puni d’une amende de 1000
+francs au plus.
 Art. 15
 Refus d’indiquer son nom
 1
 Quiconque, sur réquisition justifiée, aura refusé d’indiquer son nom ou son
-domicile, ou aura fourni de fausses réponses, à une autorité ou à un de ses
-organes qui se légitimait dûment sera puni d’une amende de 1000 francs au
-plus.
+adresse de domicile ou son adresse de contact, ou aura fourni de fausses réponses à une autorité ou à un de ses organes qui se légitimait dûment sera
+puni d’une amende de 1000 francs au plus. *
 
 311.1
 
@@ -211,19 +199,16 @@ qu’elle s’en serve sera puni d’une amende de 1000 francs au plus.
 Art. 19
 Abus d’installations d'alarme
 1
-Quiconque, par méchanceté ou espièglerie, aura abusé d’installations de
-sonnerie ou d’appareils d’alarme pour inquiéter ou importuner autrui sera puni
+Quiconque, par méchanceté ou espièglerie, aura abusé d’installations de sonnerie ou d’appareils d’alarme pour inquiéter ou importuner autrui sera puni
 d’une amende de 1000 francs au plus.
 Art. 20
 Interdiction de se masquer
 1
-Quiconque se sera rendu méconnaissable lors de réunions ou de
-manifestations soumises à autorisation sera puni de l’amende.
+Quiconque se sera rendu méconnaissable lors de réunions ou de manifestations soumises à autorisation sera puni de l’amende.
 2
 
-L’autorité communale compétente peut autoriser des dérogations à
-l’interdiction de se masquer lorsque des intérêts légitimes justifient que des
-personnes se rendent méconnaissables.
+L’autorité communale compétente peut autoriser des dérogations à l’interdiction de se masquer lorsque des intérêts légitimes justifient que des personnes
+se rendent méconnaissables.
 
 3 Dispositions finales
 Art. 21
@@ -257,10 +242,11 @@ entrée en vigueur le 1er janvier 2011
 Tableau des modifications par date de décision
 Décision
 09.04.2009
+10.02.2019
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2011
+01.01.2020
 
 Elément
 
@@ -269,10 +255,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 15 al. 1
 
 première version
+modifié
 
 10-57
+19-077
 
 7
 
@@ -284,17 +273,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 15 al. 1
 
 09.04.2009
+10.02.2019
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2011
+01.01.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 10-57
+19-077
