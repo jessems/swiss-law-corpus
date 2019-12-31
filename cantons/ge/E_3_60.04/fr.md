@@ -1,31 +1,31 @@
 ---
 jurisdiction: "GE"
 number: "E 3 60.04"
-title: "Normes d’insaisissabilité pour l’année 2019"
+title: "Normes d’insaisissabilité pour l’année 2020"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/172465/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190432/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31145"
 format: "pdf"
 ---
 
-Normes d’insaisissabilité pour l’année 2019
-(NI-2019)
+Normes d’insaisissabilité pour l’année 2020
+(NI-2020)
 
 E 3 60.04
 
 Tableau historique
-du 13 novembre 2018
-(Entrée en vigueur : 1 er janvier 2019)
+du 12 novembre 2019
+(Entrée en vigueur : 1er janvier 2020)
 
 La Chambre de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
 vu les « Lignes directrices pour le calcul du minimum d’existence en matière de poursuite (minimum vital) selon l’article 93 LP » établies le 1 er juillet 2009 par la Conférence des
 préposés aux poursuites et faillites de Suisse, calculées sur l'indice fédéral (indice total) des prix à la consommation (base : décembre 2005 = 100 points) de fin décembre 2008 avec un
-indice de 103.4 points, compensant le renchérissement jusqu'à l'indice de 110 points et ne prévoyant une nouvelle adaptation des montants que si l'indice dépasse 115 points ou
+indice de 103.4 points, compensant le renchérissement jusqu'à l'indice de 110 points et ne prévoyant une nouvelle adaptation des montants que si cet indice dépasse 115 points ou
 s'établit en-dessous de 95 points (BlSchK 2009 p. 192 et ss);
 vu l’article 93, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889,
 arrête :
-Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2019 sont les suivantes :
+Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2020 sont les suivantes :
 
 I. Montant de base mensuel
 Les frais pour l’alimentation, les vêtements et le linge y compris leur entretien, les soins corporels et de santé, l’entretien du logement, les assurances privées, les frais culturels ainsi
@@ -104,12 +104,12 @@ Les documents qui fondent et justifient ces paiements doivent être présentés 
 6. Formation des enfants
 Les dépenses particulières pour la formation des enfants (transports publics, fournitures scolaires, etc.). Pour les enfants majeurs sans revenu jusqu'à la fin de la première formation
 scolaire ou du premier apprentissage, jusqu'à la maturité ou diplôme de formation.
+
 7. Paiements par acomptes ou loyer / leasing pour les objets de stricte nécessité
 Selon le contrat de vente, ils doivent être pris en considération aussi longtemps que le débiteur est tenu contractuellement de payer des acomptes et justifie des paiements. A une
 condition : le vendeur doit s’être réservé la propriété de l’objet et ladite réserve doit être inscrite au registre des pactes de réserves de propriété.
 La même règle est aussi applicable aux objets de stricte nécessité pour lesquels il existe un contrat de location / de leasing (ATF 82 III 26 et ss).
 8. Animaux domestiques
-
 Les frais d'entretien à hauteur d'un montant maximal de 50 francs par mois.
 9. Dépenses diverses
 Si, au moment de la saisie, le débiteur doit faire face de manière imminente à des dépenses supplémentaires tels que frais médicaux, médicaments, franchise, naissance et soins
@@ -149,7 +149,7 @@ examen de toutes les circonstances.
 
 VII. Saisie des gains
 La saisie de gains (revenu de l’activité indépendante, pourboires dans la restauration, etc.) : les présentes normes sont aussi applicables par analogie.
-Genève, le 13 novembre 2018
+Genève, le 12 novembre 2019
 Chambre de surveillance des
 Offices des poursuites et des faillites
 Le président : Patrick Chenaux
@@ -160,12 +160,12 @@ Intitulé
 
 E 3 60.04
 
-Normes d'insaisissabilité pour l'année 2019
+Normes d'insaisissabilité pour l'année 2020
 
 Modification : néant
 
 Date d'adoption
-13.11.2018
+12.11.2019
 
 Entrée en vigueur
-01.01.2019
+01.01.2020
