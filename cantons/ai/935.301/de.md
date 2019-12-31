@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "935.301"
 title: "Standeskommissionsbeschluss über den Fähigkeitsausweis für den Wirteberuf"
 lang: "de"
-version: "2009-08-10"
-source: "https://www.lexfind.ch/tolv/5401/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/5402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1443"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss über den
 Fähigkeitsausweis für den Wirteberuf
-vom 10. August 2009 (Stand 10. August 2009)
+vom 10. August 2009 (Stand 1. Januar 2020)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 32 Abs. 2 des Gesetzes über das Gastgewerbe und den
 Handel mit alkoholischen Getränken vom 24. April 1994 (Gastgewerbegesetz, GaG),
@@ -93,6 +93,10 @@ Patentbewerber müssen sich in jedem Falle in einer Zusatzprüfung, die
 vom Departementsvorsteher abgenommen wird, über genügende Kenntnisse der Gastgewerbegesetzgebung im Kanton Appenzell I.Rh. ausweisen.
 1
 
+Die Gebühr für die kantonale Zusatzprüfung beträgt Fr. 40.-- bis Fr.
+120.--. *
+2
+
 Art. 4
 
 Übergangsbestimmung
@@ -144,6 +148,16 @@ Erstfassung
 
 -
 
+17.09.2019
+
+01.01.2020
+
+Art. 3 Abs. 2
+
+eingefügt
+
+2019-26
+
 3
 
 935.301
@@ -170,5 +184,15 @@ Erlass
 Erstfassung
 
 -
+
+Art. 3 Abs. 2
+
+17.09.2019
+
+01.01.2020
+
+eingefügt
+
+2019-26
 
 4
