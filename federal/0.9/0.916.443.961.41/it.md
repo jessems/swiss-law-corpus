@@ -4,8 +4,8 @@ sr: "0.916.443.961.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/274"
 title: "Accordo del 17 novembre 2010 tra la Confederazione Svizzera e la Nuova Zelanda sulle misure veterinarie applicabili al commercio di animali vivi e di prodotti animali (con all.)"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/274/20150701/it/xml/fedlex-data-admin-ch-eli-cc-2012-274-20150701-it-xml-1.xml"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/274/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2012-274-20200101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 RU **2012** 2043; FF **2011** 1275
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo<br>tra la Confederazione Svizzera e la Nuova Zelanda<br>sulle misure veterinarie applicabili al commercio di <br>animali vivi e di prodotti animali
 
 Concluso il 17 novembre 2010
 
-Approvato dall’Assemblea federale l’8 marzo 2011[^2]
+Approvato dall’Assemblea federale l’8 marzo 2011[^1]
 
 Entrato in vigore mediante scambio di note il 1° maggio 2012
 
-(Stato 1° luglio 2015)
+(Stato 1° gennaio 2020)
 
 *Preambolo*
 
@@ -39,7 +39,7 @@ considerando quanto segue:
 
 le Parti riconoscono che i loro sistemi normativi e le loro prescrizioni apportano una tutela della salute comparabile e che devono essere progressivamente sviluppati per affrontare eventuali nuovi rischi per la salute nei loro territori nazionali;
 
-il 21 giugno 1999 è stato concluso l’Accordo tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli[^3] (denominato in seguito «Accordo Svizzera–CE») e il 17 dicembre 1996 è stato firmato a Bruxelles l’Accordo tra la Comunità europea e la Nuova Zelanda sulle misure sanitarie applicabili agli scambi di animali vivi e di prodotti di origine animale (denominato in seguito «Accordo Nuova Zelanda–CE»),
+il 21 giugno 1999 è stato concluso l’Accordo tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli[^2] (denominato in seguito «Accordo Svizzera–CE») e il 17 dicembre 1996 è stato firmato a Bruxelles l’Accordo tra la Comunità europea e la Nuova Zelanda sulle misure sanitarie applicabili agli scambi di animali vivi e di prodotti di origine animale (denominato in seguito «Accordo Nuova Zelanda–CE»),
 
 le Parti riconoscono le affinità procedurali e l’utilità di un’applicazione coerente delle misure di tutela della salute nel commercio di animali vivi e di prodotti animali tra esse e l’Unione europea;
 
@@ -47,13 +47,13 @@ le Parti riconoscono che l’allegato 11 dell’Accordo Svizzera–CE stabilisce
 
 le Parti riconoscono che l’allegato 11 dell’Accordo Svizzera–CE indica le norme giuridiche relative all’immissione in commercio di animali vivi, dei relativi sperma, ovuli, embrioni e di prodotti animali e che tali norme portano a risultati identici a quelli delle norme giuridiche dell’Unione europea;
 
-il 27 settembre 2007 è stato concluso un Accordo aggiuntivo fra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein che estende a quest’ultimo l’Accordo Svizzera–CE[^4];
+il 27 settembre 2007 è stato concluso un Accordo aggiuntivo fra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein che estende a quest’ultimo l’Accordo Svizzera–CE[^3];
 
 l’Accordo Nuova Zelanda–CE stabilisce le misure veterinarie applicabili al commercio di animali vivi, dei relativi sperma, ovuli ed embrioni e di prodotti animali tra la Nuova Zelanda e l’Unione europea.
 
 le Parti convengono sul fatto che l’Accordo Nuova Zelanda–CE e l’Accordo Svizzera–CE devono essere utilizzati per agevolare gli aspetti veterinari e zoosanitari del commercio bilaterale di animali vivi e di prodotti animali tra la Svizzera e la Nuova Zelanda;
 
-le Parti avvalorano i diritti e gli obblighi loro derivanti dall’Accordo sull’applicazione delle misure sanitarie e fitosanitarie (denominato in seguito «Accordo SPS») conformemente all’allegato 1A.4 dell’Accordo del 15 aprile 1994[^5] che istituisce l’Organizzazione mondiale del commercio (denominato in seguito «Accordo dell’OMC»);
+le Parti avvalorano i diritti e gli obblighi loro derivanti dall’Accordo sull’applicazione delle misure sanitarie e fitosanitarie (denominato in seguito «Accordo SPS») conformemente all’allegato 1A.4 dell’Accordo del 15 aprile 1994[^4] che istituisce l’Organizzazione mondiale del commercio (denominato in seguito «Accordo dell’OMC»);
 
 desiderose di agevolare il commercio di animali vivi e di prodotti animali tra la Svizzera e la Nuova Zelanda salvaguardando la salute pubblica e quella animale e soddisfacendo le aspettative dei consumatori in merito alla sicurezza dei prodotti alimentari;
 
@@ -206,7 +206,7 @@ In caso di seria minaccia alla salute pubblica o animale, le Parti hanno la faco
 Il campo di applicazione territoriale del presente Accordo comprende:
 
 - (a) per la Nuova Zelanda: il territorio nazionale della Nuova Zelanda, ad eccezione del territorio di Tokelau;
-- (b) per la Svizzera: il territorio nazionale della Svizzera, incluse le enclavi doganali estere di Büsingen e Campione.
+- (b) per la Svizzera: il territorio nazionale della Svizzera, incluse le enclavi doganali estere di Büsingen e Campione[^5].
 
 <sup>2.</sup> Il presente Accordo si applica anche al Principato del Liechtenstein conformemente al Trattato di unione doganale conchiuso il 29 marzo 1923[^6] tra la Confederazione Svizzera e il Principato del Liechtenstein. Esso non è più applicabile se l’Accordo Svizzera–CE o il Trattato di unione doganale con il Liechtenstein non è più in vigore.
 
@@ -521,11 +521,11 @@ nuova tassa massima = tassa d’ispezione secondo l’allegato VII x (1 + tasso 
 
 * calcolato su base continuativa per la Nuova Zelanda e pubblicato dalla *Reserve Bank of New Zealand*
 
-[^1]: Dal testo originale tedesco.
-[^2]: Art. 1 cpv. 1 lett. b del DF dell’8 mar. 2012 (RU 2012 2029).
-[^3]: RS 0.916.026.81
-[^4]: RS 0.916.026.812
-[^5]: RS 0.632.20
+[^1]: Art. 1 cpv. 1 lett. b del DF dell’8 mar. 2012 (RU 2012 2029).
+[^2]: RS 0.916.026.81
+[^3]: RS 0.916.026.812
+[^4]: RS 0.632.20
+[^5]: Con nota del 13 lug. 2021 la Svizzera ha informato il Governo della Nuova Zelanda che il Comune di Campione d’Italia non fa più parte del territorio doganale svizzero dal 1° gen. 2020, pur restando un’enclave italiana in Svizzera e che il presente Acc. non si applica dunque più a Campione d’Italia a contare dal 1° gen. 2020. A questa data è entrata in vigore un’intesa bilaterale italo-svizzera (RS 0.631.252.945.45) che riconosce l’integrazione da parte dell’UE di questa enclave italiana nello spazio doganale dell’UE (RU 2021 464).
 [^6]: RS 0.631.112.514
 [^7]: Come stabilito nell’Acc. Svizzera–CE (per la Svizzera; RS 0.916.026.81) e nell’Acc. Nuova Zelanda–CE (per la Nuova Zelanda).
 [^8]: Come stabilito nell’Acc. Svizzera–CE (per la Svizzera) e nell’Acc. Nuova Zelanda–CE (per la Nuova Zelanda).
