@@ -3,638 +3,277 @@ jurisdiction: "VD"
 number: "801.11"
 title: "LOI sur l'Association vaudoise d'aide et de soins à domicile"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/93518/fr"
+version: "2020-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/801.11?id=6ac3d501-1d6c-410c-b8bd-8ccde4be8136"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18592"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2014 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 06.12.2019
-
 LOI
-801.11
+
 sur l'Association vaudoise d'aide et de soins à domicile
+
 (LAVASAD)
+
 du 6 octobre 2009
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
 
 décrète
 
-Chapitre I
-Art. 1
+# Chapitre I Généralités
 
-Généralités
-Constitution
+###### Art. 1 Constitution
 
-1 Sous la dénomination Association vaudoise d'aide et de soins à domicile (ci-après : AVASAD), il est
+<sup>1</sup> Sous la dénomination Association vaudoise d'aide et de soins à domicile (ci-après : AVASAD), il est créé une association de droit public autonome dotée de la personnalité juridique et placée sous la surveillance de l'Etat.
 
-créé une association de droit public autonome dotée de la personnalité juridique et placée sous la
-surveillance de l'Etat.
-2 Son siège est à Lausanne, sous réserve de décision contraire du Conseil d'Etat.
+<sup>2</sup> Son siège est à Lausanne, sous réserve de décision contraire du Conseil d'Etat.
 
-Art. 2
+###### Art. 2 Missions
 
-Missions
+<sup>1</sup> L'AVASAD est chargée de mettre en œuvre sur l'ensemble du territoire vaudois la politique d'aide et de soins à domicile, ainsi que des mesures en matière de promotion de la santé et de prévention.
 
-1 L'AVASAD est chargée de mettre en œuvre sur l'ensemble du territoire vaudois la politique d'aide et de
+<sup>2</sup> Le Conseil d'Etat définit cette politique en concertation avec les associations représentatives des communes et après consultation de l'AVASAD.
 
-soins à domicile, ainsi que des mesures en matière de promotion de la santé et de prévention.
+<sup>3</sup> L'AVASAD a pour mission générale d'aider les personnes dépendantes ou atteintes dans leur santé à rester dans leur lieu de vie. Pour ce faire, l'AVASAD assure la fourniture de prestations pour promouvoir, maintenir ou restaurer leur santé, maximiser leur niveau d'autonomie, maintenir leur intégration sociale et faciliter l'appui de leur entourage.
 
-2 Le Conseil d'Etat définit cette politique en concertation avec les associations représentatives des
+<sup>4</sup> L'AVASAD a en particulier pour mission de :
 
-communes et après consultation de l'AVASAD.
+- a. favoriser le maintien à domicile des personnes atteintes dans leur santé ou en situation de handicap ;
+- b. garantir à la population l'accès équitable à des prestations favorisant un maintien à domicile adéquat, de proximité, économique et de qualité ;
+- c. contribuer à la maîtrise de l'évolution des coûts de la santé par une affectation optimale des ressources à disposition ;
+- d. proposer toute mesure innovante afin de favoriser le maintien à domicile à des conditions sociales et économiques adéquates ;
+- e. collaborer activement avec les partenaires et les institutions privées actives dans le domaine sanitaire, médico-social et social pour appliquer la politique définie par le Conseil d'Etat en concertation avec les associations représentatives des communes ;
+- f. participer à l'élaboration, la mise en œuvre et l'évaluation de programmes de promotion de la santé et de prévention des maladies ;
+- g. assurer l'exécution de programmes confiés par l'Etat, notamment en matière de santé scolaire.
 
-3 L'AVASAD a pour mission générale d'aider les personnes dépendantes ou atteintes dans leur santé à
+<sup>5</sup> L'AVASAD accomplit ses missions par l'intermédiaire de ses associations ou fondations régionales d'aide et de soins à domicile (ci-après : les A/F), et en collaboration avec les réseaux de soins reconnus d'intérêt public. A cet effet, elle élabore une charte qui définit notamment les droits et devoirs des A/F, des centres médico-sociaux (ci-après : CMS), en particulier le devoir de prise en charge au sens de l'article 4, lettre b) de la loi du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d'intérêt public[^1] , ainsi que les droits et devoirs des clients. Cette charte peut prévoir la facturation aux clients du coût des prestations extraordinaires que le devoir de prise en charge peut rendre nécessaires. Cette charte est soumise au Conseil d'Etat pour ratification.
 
-rester dans leur lieu de vie. Pour ce faire, l'AVASAD assure la fourniture de prestations pour promouvoir,
-maintenir ou restaurer leur santé, maximiser leur niveau d'autonomie, maintenir leur intégration sociale
-et faciliter l'appui de leur entourage.
-4 L'AVASAD a en particulier pour mission de :
+###### Art. 3 Exonération fiscale
 
-a.
+<sup>1</sup> L'AVASAD est exonérée de tout impôt cantonal et communal, y compris le droit de timbre et l'impôt sur les gains immobiliers.
 
-favoriser le maintien à domicile des personnes atteintes dans leur santé ou en situation de
-handicap ;
+# Chapitre II Organisation administrative
 
-b.
+###### Art. 4 Membres de l'AVASAD – a) Associations/Fondations régionales d'aide et de soins à domicile
 
-garantir à la population l'accès équitable à des prestations favorisant un maintien à domicile
-adéquat, de proximité, économique et de qualité ;
+<sup>1</sup> Les membres de l'AVASAD sont les A/F.
 
-c.
+<sup>2</sup> Le département en charge de la santé (ci-après : le département)[^2] fixe le périmètre d'activités géographique de chaque A/F.
 
-contribuer à la maîtrise de l'évolution des coûts de la santé par une affectation optimale des
-ressources à disposition ;
+<sup>3</sup> Les A/F sont constituées en associations de communes au sens de la loi sur les communes[^3] ou en associations ou fondations de droit privé, à condition que les communes y soient majoritairement représentées.
 
-d.
+<sup>4</sup> Les statuts des A/F doivent reprendre la mission de l'AVASAD énoncée à l'article 2. Une telle reprise constitue une condition à l'adhésion à l'AVASAD et à la gestion d'un CMS. Le département vérifie que cette condition est remplie. En outre, les statuts sont soumis à la ratification de l'assemblée des délégués dès que celle-ci est constituée.
 
-proposer toute mesure innovante afin de favoriser le maintien à domicile à des conditions sociales et
-économiques adéquates ;
+###### Art. 5 b) Compétences
 
-1
+<sup>1</sup> Dans le respect du cadre financier et stratégique fixé par le conseil d'administration et l'assemblée des délégués, chaque A/F exerce les compétences suivantes :
 
-e.
+- a. élaborer et gérer son budget ;
+- b. garantir la fourniture des prestations définies par l'AVASAD ;
+- c. gérer des CMS qui fournissent les prestations d'aide et de soins à domicile à la population, le cas échéant avec la collaboration d'institutions privées actives dans le domaine médico-social ;
+- d. engager le personnel des CMS, par l'intermédiaire du directeur de l'A/F, conformément à l'article 15 de la présente loi ;
+- e. proposer la désignation du directeur de l'A/F et l'encadrer dans ses activités de gestion, selon les modalités prévues par les statuts de l'A/F ;
+- f. désigner ses représentants à l'assemblée des délégués ;
+- g. mettre en œuvre, sur ses propres ressources, toute action conforme à son but.
 
-collaborer activement avec les partenaires et les institutions privées actives dans le domaine
-sanitaire, médico-social et social pour appliquer la politique définie par le Conseil d'Etat en
-concertation avec les associations représentatives des communes ;
+###### Art. 6 Organes
 
-f.
+<sup>1</sup> Les organes de l'AVASAD sont :
 
-participer à l'élaboration, la mise en œuvre et l'évaluation de programmes de promotion de la santé et
-de prévention des maladies ;
+- a. l'assemblée des délégués ;
+- b. le conseil d'administration ;
+- c. le comité de direction ;
+- d. l'organe de révision.
 
-g.
+###### Art. 7 Assemblée des délégués – a) Composition
 
-assurer l'exécution de programmes confiés par l'Etat, notamment en matière de santé scolaire.
+<sup>1</sup> L'assemblée des délégués (ci-après : l'assemblée) est composée des représentants des A/F.
 
-5 L'AVASAD accomplit ses missions par l'intermédiaire de ses associations ou fondations régionales
+<sup>2</sup> Le Conseil d'Etat fixe le nombre de représentants par A/F et les modalités de leur désignation ainsi que les règles d'incompatibilité.
 
-d'aide et de soins à domicile (ci-après : les A/F), et en collaboration avec les réseaux de soins reconnus
-d'intérêt public. A cet effet, elle élabore une charte qui définit notamment les droits et devoirs des A/F,
-des centres médico-sociaux (ci-après : CMS), en particulier le devoir de prise en charge au sens de
-l'article 4, lettre b) de la loi du 5 décembre 1978 sur la planification et le financement des
-établissements sanitaires d'intérêt public [A] , ainsi que les droits et devoirs des clients. Cette charte
-peut prévoir la facturation aux clients du coût des prestations extraordinaires que le devoir de prise en
-charge peut rendre nécessaires. Cette charte est soumise au Conseil d'Etat pour ratification.
-[A] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
+###### Art. 8 b) Compétences
 
-public et des réseaux de soins (BLV 810.01)
+<sup>1</sup> L'assemblée exerce les compétences suivantes :
 
-Art. 3
+- a. élire les représentants des A/F au conseil d'administration, sur proposition de celles-ci ;
+- b. adopter le rapport d'activité élaboré par le conseil d'administration et le soumettre au Conseil d'Etat pour approbation ;
+- c. adopter le budget de l'AVASAD, approuver ses comptes et les soumettre au Conseil d'Etat pour ratification ;
+- d. adresser au conseil d'administration toute proposition relative à l'orientation et à la mise en œuvre de la politique d'aide et de soins à domicile dans le canton.
+- e. désigner sur proposition du conseil d'administration l'organe de révision, sous réserve de ratification par le Conseil d'Etat.
 
-Exonération fiscale
+###### Art. 9 c) Fonctionnement
 
-1 L'AVASAD est exonérée de tout impôt cantonal et communal, y compris le droit de timbre et l'impôt
+<sup>1</sup> L'assemblée désigne un président parmi ses membres. Elle se réunit au moins deux fois par an, sur convocation du président.
 
-sur les gains immobiliers.
+<sup>2</sup> Pour le surplus, elle définit ses règles de fonctionnement.
 
-Chapitre II
-Art. 4
+###### Art. 10 Conseil d'administration – a) Composition
 
-Organisation administrative
+<sup>1</sup> Le conseil d'administration (ci-après : le conseil) comprend :
 
-Membres de l'AVASAD
+- a. 1 représentant par A/F élu par l'assemblée, sous réserve de ratification par le Conseil d'Etat ;
+- b. 2 représentants de l'Etat désignés par le Conseil d'Etat ;
+- c. 2 représentants désignés par les associations représentatives des communes, sous réserve de ratification par le Conseil d'Etat ;
+- d. 1 président neutre désigné par les autres membres du conseil, sous réserve de ratification par le Conseil d'Etat.
 
-a) Associations/Fondations régionales d'aide et de soins à domicile
+<sup>2</sup> Les membres sont désignés pour la durée d'une législature. Leur mandat est renouvelable.
 
-1 Les membres de l'AVASAD sont les A/F.
-2 Le département en charge de la santé (ci-après : le département) fixe le périmètre d'activités
+###### Art. 11 b) Compétences
 
-géographique de chaque A/F.
+<sup>1</sup> Le conseil exerce toutes les compétences non dévolues par la présente loi et ses dispositions d'application à un autre organe.
 
-3 Les A/F sont constituées en associations de communes au sens de la loi sur les communes ou en
+<sup>2</sup> Il est en particulier chargé de :
 
-associations ou fondations de droit privé, à condition que les communes y soient majoritairement
-représentées.
+- a. garantir la mise en œuvre de la politique d'aide et de soins à domicile selon les priorités définies par le Conseil d'Etat en concertation avec les associations représentatives des communes ;
+- b. veiller au renforcement de la coopération entre les A/F et les autres fournisseurs de soins au sein des réseaux de soins ;
+- c. garantir la mise en œuvre de mesures en matière de promotion de la santé et de prévention ;
+- d. répondre vis-à-vis de l'Etat de la bonne marche de l'AVASAD et veiller au respect des buts définis dans la présente loi ;
+- e. élaborer la charte mentionnée à l'article 2, alinéa 5 et la soumettre au Conseil d'Etat pour ratification ;
+- f. arrêter les principes de fonctionnement de l'AVASAD et des A/F, notamment en matière de fourniture des prestations, d'allocation des ressources et de gestion financière, de ressources humaines (conditions de travail, prévoyance professionnelle, formation, notamment) et de système d'information ;
+- g. préparer le budget et arrêter le résultat des comptes de l'AVASAD et des A/F, conformément aux articles 23 et suivants ;
+- h. élaborer un rapport annuel d'activité et le soumettre à l'adoption de l'assemblée ;
+- i. désigner le directeur général, les directeurs des services transversaux ainsi que les directeurs des A/F sur proposition de celles-ci ;
+- j. représenter l'AVASAD vis-à-vis des tiers, en particulier négocier et signer les conventions avec les assureurs-maladie et l'Etat.
 
-4 Les statuts des A/F doivent reprendre la mission de l'AVASAD énoncée à l'article 2. Une telle reprise
+###### Art. 12 c) Fonctionnement
 
-constitue une condition à l'adhésion à l'AVASAD et à la gestion d'un CMS. Le département vérifie que
-cette condition est remplie. En outre, les statuts sont soumis à la ratification de l'assemblée des
-délégués dès que celle-ci est constituée.
+<sup>1</sup> Le conseil se réunit aussi souvent que l'exige l'intérêt de l'AVASAD, mais au minimum quatre fois par an, en principe trimestriellement, sur convocation du président.
 
-Art. 5
+<sup>2</sup> Il prend ses décisions à la majorité des voix des membres présents. En cas d'égalité des voix, le président départage.
 
-b) Compétences
+<sup>3</sup> Pour le surplus, le conseil se dote d'un règlement d'organisation, soumis à l'approbation du département.
 
-1 Dans le respect du cadre financier et stratégique fixé par le conseil d'administration et l'assemblée
+###### Art. 13 Comité de direction – a) Composition
 
-des délégués, chaque A/F exerce les compétences suivantes :
-a.
+<sup>1</sup> Le comité de direction (ci-après : la direction) est composé du directeur général, du médecin conseil, ainsi que des directeurs des A/F et des directeurs des services transversaux.
 
-élaborer et gérer son budget ;
+###### Art. 14 b) Compétences – 1. Directeur général
 
-2
+<sup>1</sup> Le directeur général dirige l'AVASAD dans les limites fixées par la présente loi, ses dispositions d'application et les instructions du conseil.
 
-b.
+###### Art. 15 2. Autres membres de la direction
 
-garantir la fourniture des prestations définies par l'AVASAD ;
+<sup>1</sup> Les autres membres de la direction sont placés sous l'autorité du directeur général.
 
-c.
+<sup>2</sup> Les directeurs des A/F sont compétents pour engager au nom des A/F le personnel des CMS, conformément aux statuts des A/F.
 
-gérer des CMS qui fournissent les prestations d'aide et de soins à domicile à la population, le cas
-échéant avec la collaboration d'institutions privées actives dans le domaine médico-social ;
+<sup>3</sup> Les directeurs des services transversaux supportent l'AVASAD et les A/F en matière notamment de prestations, de ressources humaines, de finances et de systèmes d'information.
 
-d.
+<sup>4</sup> Pour le surplus, les compétences du médecin conseil, des directeurs des A/F et des directeurs des services transversaux sont définies par le conseil.
 
-engager le personnel des CMS, par l'intermédiaire du directeur de l'A/F, conformément à
-l'article 15 de la présente loi ;
+###### Art. 16 c) Fonctionnement
 
-e.
+<sup>1</sup> Le conseil fixe les règles de fonctionnement du comité de direction, sur proposition de celui-ci.
 
-proposer la désignation du directeur de l'A/F et l'encadrer dans ses activités de gestion, selon les
-modalités prévues par les statuts de l'A/F ;
+###### Art. 17 Organe de révision
 
-f.
+<sup>1</sup> L'assemblée désigne un organe de révision externe qui satisfait aux conditions à remplir par les réviseurs selon la loi fédérale sur l'agrément et la surveillance des réviseurs[^4].
 
-désigner ses représentants à l'assemblée des délégués ;
+<sup>2</sup> Le mandat de révision est soumis à l'approbation du Conseil d'Etat ; il est d'une année, renouvelable.
 
-g.
+<sup>3</sup> L'organe de révision est chargé de la vérification des comptes annuels. Pour le surplus, son cahier des charges est défini par le conseil.
 
-mettre en œuvre, sur ses propres ressources, toute action conforme à son but.
+<sup>4</sup> Dans le cadre de son mandat, l'organe de révision est nanti des rapports des organes de révision des A/F.
 
-Art. 6
+# Chapitre III Organisation financière et contrôle
 
-Organes
+###### Art. 18 Principe de financement[^5]
 
-1 Les organes de l'AVASAD sont :
+<sup>1</sup> Les charges de l'AVASAD et des A/F sont couvertes, premièrement, par leurs ressources propres et, en second lieu, par les contributions de l'Etat.
 
-a.
+<sup>2</sup> Les subventions de l'Etat sont versées à l'AVASAD. Celle-ci redistribue la part dévolue aux A/F sur la base du budget définitif arrêté conformément à l'article 23.
 
-l'assemblée des délégués ;
+###### Art. 19 Ressources propres
 
-b.
+<sup>1</sup> Les ressources propres de l'AVASAD et des A/F proviennent :
 
-le conseil d'administration ;
+- a. du produit de la facturation de leurs prestations ;
+- b. des subventions de la Confédération ;
+- c. des dons et legs ;
+- d. des fonds propres ;
+- e. d'autres contributions.
 
-c.
+###### Art. 20 Contribution de l'Etat[^6]
 
-le comité de direction ;
+<sup>1</sup> Les contributions de l'Etat sont déterminées chaque année prospectivement sur la base des ressources propres à l'AVASAD et des A/F, des prestations à fournir et des ressources en personnel et en infrastructures nécessaires à cet égard, des programmes qui leur sont confiés, ainsi que de leur activité antérieure et de leurs perspectives de développement, au vu notamment de l'évolution des besoins de la population.
 
-d.
+<sup>2</sup> ...
 
-l'organe de révision.
+###### Art. 20a ...[^7]
 
-Art. 7
+...
 
-Assemblée des délégués
+###### Art. 20b ...[^8]
 
-a) Composition
+...
 
-1 L'assemblée des délégués (ci-après : l'assemblée) est composée des représentants des A/F.
-2 Le Conseil d'Etat fixe le nombre de représentants par A/F et les modalités de leur désignation ainsi
+###### Art. 21 ...[^9]
 
-que les règles d'incompatibilité.
+...
 
-Art. 8
+###### Art. 22 Versement des contributions de l'Etat[^10]
 
-b) Compétences
+<sup>1</sup> Les contributions de l'Etat sont inscrites au budget du département. Elles font chaque année l'objet d'une convention entre le département et l'AVASAD, qui porte notamment sur :
 
-1 L'assemblée exerce les compétences suivantes :
+- a. le montant des subventions allouées et les modalités de leur versement ;
+- b. les informations et les résultats attendus de la part de l'AVASAD et des A/F ;
+- c. les modalités d'évaluation, de suivi et de contrôle.
 
-a.
+<sup>2</sup> Les dispositions de la loi sur les réseaux de soins[^11] en matière de répartition des ressources publiques et de soutien à des projets régionaux présentant un intérêt cantonal sont réservées.
 
-élire les représentants des A/F au conseil d'administration, sur proposition de celles-ci ;
+###### Art. 23 Cycle budgétaire[^12] – a) Budget
 
-b.
+<sup>1</sup> Sur la base des informations transmises par le département et par les A/F, l'AVASAD établit un budget provisoire et le transmet au département. Ce budget détaille les charges et recettes de l'AVASAD elle-même, ainsi que des A/F.
 
-adopter le rapport d'activité élaboré par le conseil d'administration et le soumettre au Conseil d'Etat
-pour approbation ;
+<sup>2</sup> Une fois connu le montant de la contribution de l'Etat, l' AVASAD établit un budget définitif. Celui-ci doit être équilibré. L' AVASAD communique à chaque A/F le montant qui lui est attribué.
 
-c.
+###### Art. 24 b) Suivi budgétaire
 
-adopter le budget de l'AVASAD, approuver ses comptes et les soumettre au Conseil d'Etat pour
-ratification ;
+<sup>1</sup> L'AVASAD est responsable du suivi budgétaire du dispositif cantonal d'aide et de soins à domicile, tant au niveau de l'AVASAD qu'à celui des A/F. Les A/F lui fournissent à cet égard les informations nécessaires.
 
-d.
+<sup>2</sup> L'AVASAD signale immédiatement au département tout fait pouvant influencer de manière significative son résultat financier ou celui des A/F. D'entente avec le département, elle procède aux ajustements nécessaires.
 
-adresser au conseil d'administration toute proposition relative à l'orientation et à la mise en œuvre
-de la politique d'aide et de soins à domicile dans le canton.
+###### Art. 25 c) Comptes
 
-e.
+<sup>1</sup> L'AVASAD établit ses comptes sur la base des dispositions prévues par le département. Ces comptes détaillent notamment les charges et recettes au niveau général et pour chaque A/F.
 
-désigner sur proposition du conseil d'administration l'organe de révision, sous réserve de ratification
-par le Conseil d'Etat.
+###### Art. 26 Contrôle et surveillance
 
-3
+<sup>1</sup> La surveillance de l'AVASAD est exercée par le département, qui contrôle en particulier que l'AVASAD et les A/F utilisent les ressources allouées conformément à l'affectation prévue.
 
-Art. 9
+<sup>2</sup> L'AVASAD est tenue de fournir au département les informations nécessaires concernant son activité et celle des A/F, notamment des points de vue comptable, financier et statistique.
 
-c) Fonctionnement
+<sup>3</sup> Le Conseil d'Etat précise la portée et les modalités relatives à la surveillance, au contrôle et aux informations requises.
 
-1 L'assemblée désigne un président parmi ses membres. Elle se réunit au moins deux fois par an, sur
+###### Art. 27 Conditions de travail
 
-convocation du président.
+<sup>1</sup> En l'absence de conventions collectives de travail de force obligatoire, le Conseil d'Etat peut poser des exigences en matière de conditions d'engagement et de travail pour l'ensemble du personnel travaillant dans l'AVASAD et les A/F.
 
-2 Pour le surplus, elle définit ses règles de fonctionnement.
+# Chapitre IV Dispositions transitoires et finales
 
-Art. 10
+###### Art. 28 …[^13]
 
-Conseil d'administration
+###### Art. 29 Abrogation
 
-a) Composition
+<sup>1</sup> La loi du 5 décembre 1967 créant un Organisme médico-social vaudois est abrogée.
 
-1 Le conseil d'administration (ci-après : le conseil) comprend :
+###### Art. 30 Entrée en vigueur
 
-a.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-1 représentant par A/F élu par l'assemblée, sous réserve de ratification par le Conseil d'Etat ;
-
-b.
-
-2 représentants de l'Etat désignés par le Conseil d'Etat ;
-
-c.
-
-2 représentants désignés par les associations représentatives des communes, sous réserve de
-ratification par le Conseil d'Etat ;
-
-d.
-
-1 président neutre désigné par les autres membres du conseil, sous réserve de ratification par le
-Conseil d'Etat.
-
-2 Les membres sont désignés pour la durée d'une législature. Leur mandat est renouvelable.
-
-Art. 11
-
-b) Compétences
-
-1 Le conseil exerce toutes les compétences non dévolues par la présente loi et ses dispositions
-
-d'application à un autre organe.
-2 Il est en particulier chargé de :
-
-a.
-
-garantir la mise en œuvre de la politique d'aide et de soins à domicile selon les priorités définies par
-le Conseil d'Etat en concertation avec les associations représentatives des communes ;
-
-b.
-
-veiller au renforcement de la coopération entre les A/F et les autres fournisseurs de soins au sein
-des réseaux de soins ;
-
-c.
-
-garantir la mise en œuvre de mesures en matière de promotion de la santé et de prévention ;
-
-d.
-
-répondre vis-à-vis de l'Etat de la bonne marche de l'AVASAD et veiller au respect des buts définis
-dans la présente loi ;
-
-e.
-
-élaborer la charte mentionnée à l'article 2, alinéa 5 et la soumettre au Conseil d'Etat pour ratification ;
-
-f.
-
-arrêter les principes de fonctionnement de l'AVASAD et des A/F, notamment en matière de fourniture
-des prestations, d'allocation des ressources et de gestion financière, de ressources humaines
-(conditions de travail, prévoyance professionnelle, formation, notamment) et de
-système d'information ;
-
-g.
-
-préparer le budget et arrêter le résultat des comptes de l'AVASAD et des A/F, conformément aux
-articles 23 et suivants ;
-
-h.
-
-élaborer un rapport annuel d'activité et le soumettre à l'adoption de l'assemblée ;
-
-4
-
-i.
-
-désigner le directeur général, les directeurs des services transversaux ainsi que les directeurs des
-A/F sur proposition de celles-ci ;
-
-j.
-
-représenter l'AVASAD vis-à-vis des tiers, en particulier négocier et signer les conventions avec les
-assureurs-maladie et l'Etat.
-
-Art. 12
-
-c) Fonctionnement
-
-1 Le conseil se réunit aussi souvent que l'exige l'intérêt de l'AVASAD, mais au minimum quatre fois par
-
-an, en principe trimestriellement, sur convocation du président.
-
-2 Il prend ses décisions à la majorité des voix des membres présents. En cas d'égalité des voix, le
-
-président départage.
-
-3 Pour le surplus, le conseil se dote d'un règlement d'organisation, soumis à l'approbation du
-
-département.
-
-Art. 13
-
-Comité de direction
-
-a) Composition
-
-1 Le comité de direction (ci-après : la direction) est composé du directeur général, du médecin conseil,
-
-ainsi que des directeurs des A/F et des directeurs des services transversaux.
-
-Art. 14
-
-b) Compétences
-
-1. Directeur général
-
-1 Le directeur général dirige l'AVASAD dans les limites fixées par la présente loi, ses dispositions
-
-d'application et les instructions du conseil.
-
-Art. 15
-
-2. Autres membres de la direction
-
-1 Les autres membres de la direction sont placés sous l'autorité du directeur général.
-2 Les directeurs des A/F sont compétents pour engager au nom des A/F le personnel des CMS,
-
-conformément aux statuts des A/F.
-
-3 Les directeurs des services transversaux supportent l'AVASAD et les A/F en matière notamment de
-
-prestations, de ressources humaines, de finances et de systèmes d'information.
-
-4 Pour le surplus, les compétences du médecin conseil, des directeurs des A/F et des directeurs des
-
-services transversaux sont définies par le conseil.
-
-Art. 16
-
-c) Fonctionnement
-
-1 Le conseil fixe les règles de fonctionnement du comité de direction, sur proposition de celui-ci.
-
-Art. 17
-
-Organe de révision
-
-1 L'assemblée désigne un organe de révision externe qui satisfait aux conditions à remplir par les
-
-réviseurs selon la loi fédérale sur l'agrément et la surveillance des réviseurs.
-
-2 Le mandat de révision est soumis à l'approbation du Conseil d'Etat ; il est d'une année, renouvelable.
-
-5
-
-3 L'organe de révision est chargé de la vérification des comptes annuels. Pour le surplus, son cahier des
-
-charges est défini par le conseil.
-
-4 Dans le cadre de son mandat, l'organe de révision est nanti des rapports des organes de révision des
-
-A/F.
-
-Chapitre III
-Art. 18
-
-Organisation financière et contrôle
-
-Principe de financement 1
-
-1 Les charges de l'AVASAD et des A/F sont couvertes, premièrement, par leurs ressources propres et,
-
-en second lieu, par les contributions de l'Etat et des communes.
-
-2 Les subventions de l'Etat et des communes sont versées à l'AVASAD. Celle-ci redistribue la part
-
-dévolue aux A/F sur la base du budget définitif arrêté conformément à l'article 23.
-
-Art. 19
-
-Ressources propres
-
-1 Les ressources propres de l'AVASAD et des A/F proviennent :
-
-a.
-
-du produit de la facturation de leurs prestations ;
-
-b.
-
-des subventions de la Confédération ;
-
-c.
-
-des dons et legs ;
-
-d.
-
-des fonds propres ;
-
-e.
-
-d'autres contributions.
-
-Art. 20
-
-Contribution de l'Etat et des communes 1
-
-a) Principes généraux
-
-1 Les contributions de l'Etat et des communes sont déterminées chaque année prospectivement sur la
-
-base des ressources propres de l'AVASAD et des A/F, des prestations à fournir et des ressources en
-personnel et en infrastructures nécessaires à cet égard, des programmes qui leur sont confiés, ainsi
-que de leur activité antérieure et de leurs perspectives de développement, au vu notamment de
-l'évolution des besoins de la population.
-
-2 Les modalités de répartition des contributions respectives de l'Etat et des communes sont définies
-
-aux articles 20a et 20b ci-après.
-
-Art. 20a
-
-b) Contribution de l'Etat 1
-
-1 L'Etat couvre seul :
-
-1
-
-a.
-
-les frais de fonctionnement généraux de l'AVASAD (coûts du siège) ;
-
-b.
-
-le financement résiduel du coût des prestations relevant de l'assurance obligatoire des soins
-facturées conformément à la loi fédérale sur l'assurance-maladie et à ses dispositions d'application.
-
-Modifié par la loi du 05.11.2013 entrée en vigueur le 01.01.2014
-
-6
-
-2 L'Etat finance également seul le coût des projets qu'il confie à l'AVASAD.
-
-Art. 20b
-
-c) Contribution de l'Etat et des communes 1
-
-1 Les charges de l'AVASAD et des A/F non couvertes par les ressources propres selon l'article 19 et par
-
-la contribution de l'Etat selon l'article 20a sont réparties par moitié entre l'Etat et les communes.
-
-2 Dès l'année 2016 et pour les années suivantes, le montant qui dépasse les charges non couvertes au
-
-sens de l'alinéa 1 ci-dessus par rapport au décompte de l'année 2015 est réparti à raison de deux tiers
-pour l'Etat et un tiers pour les communes.
-
-Art. 21
-
-Répartition de la contribution des communes
-
-1 La contribution de chaque commune est calculée d'après le chiffre de la population des communes
-
-tel qu'il est établi par le recensement annuel.
-
-Art. 22
-
-Versement des contributions de l'Etat 1
-
-1 Les contributions de l'Etat sont inscrites au budget du département. Elles font chaque année l'objet
-
-d'une convention entre le département et l'AVASAD, qui porte notamment sur :
-a.
-
-le montant des subventions allouées et les modalités de leur versement ;
-
-b.
-
-les informations et les résultats attendus de la part de l'AVASAD et des A/F ;
-
-c.
-
-les modalités d'évaluation, de suivi et de contrôle.
-
-2 Les dispositions de la loi sur les réseaux de soins en matière de répartition des ressources publiques
-
-et de soutien à des projets régionaux présentant un intérêt cantonal sont réservées.
-
-Art. 23
-
-Cycle budgétaire
-
-a) Budget
-
-1 Sur la base des informations transmises par le département et par les A/F, l'AVASAD établit un budget
-
-provisoire et le transmet au département. Ce budget détaille les charges et recettes de l'AVASAD ellemême, ainsi que des A/F.
-
-2 Une fois connu le montant de la contribution de l'Etat et des communes, l'AVASAD établit un budget
-
-définitif. Celui-ci doit être équilibré. L'AVASAD communique à chaque A/F le montant qui lui est
-attribué.
-
-Art. 24
-
-b) Suivi budgétaire
-
-1 L'AVASAD est responsable du suivi budgétaire du dispositif cantonal d'aide et de soins à domicile,
-
-tant au niveau de l'AVASAD qu'à celui des A/F. Les A/F lui fournissent à cet égard les informations
-nécessaires.
-2 L'AVASAD signale immédiatement au département tout fait pouvant influencer de manière
-
-significative son résultat financier ou celui des A/F. D'entente avec le département, elle procède aux
-ajustements nécessaires.
-
-1
-
-Modifié par la loi du 05.11.2013 entrée en vigueur le 01.01.2014
-
-7
-
-Art. 25
-
-c) Comptes
-
-1 L'AVASAD établit ses comptes sur la base des dispositions prévues par le département. Ces comptes
-
-détaillent notamment les charges et recettes au niveau général et pour chaque A/F.
-
-Art. 26
-
-Contrôle et surveillance
-
-1 La surveillance de l'AVASAD est exercée par le département, qui contrôle en particulier que l'AVASAD
-
-et les A/F utilisent les ressources allouées conformément à l'affectation prévue.
-
-2 L'AVASAD est tenue de fournir au département les informations nécessaires concernant son activité
-
-et celle des A/F, notamment des points de vue comptable, financier et statistique.
-
-3 Le Conseil d'Etat précise la portée et les modalités relatives à la surveillance, au contrôle et aux
-
-informations requises.
-
-Art. 27
-
-Conditions de travail
-
-1 En l'absence de conventions collectives de travail de force obligatoire, le Conseil d'Etat peut poser des
-
-exigences en matière de conditions d'engagement et de travail pour l'ensemble du personnel travaillant
-dans l'AVASAD et les A/F.
-
-Chapitre IV
-
-Dispositions transitoires et finales
-
-Art. 28
-
-…1
-
-Art. 29
-
-Abrogation
-
-1 La loi du 5 décembre 1967 créant un Organisme médico-social vaudois est abrogée.
-
-Art. 30
-
-Entrée en vigueur
-
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
-en vigueur.
-
-1
-
-Modifié par la loi du 05.11.2013 entrée en vigueur le 01.01.2014
-
-8
+[^1]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^4]: Loi fédérale du 16.12.2005 sur l'agrément et la surveillance des réviseurs (RS 221.302)
+[^5]: Historique: Modif. 1 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014) / Modif. 2 du 11.12.2018 (Modification Al. 1-2; entrée en vigueur au 01.01.2020)
+[^6]: Historique: Modif. 1 du 05.11.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2014) / Modif. 2 du 11.12.2018 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Abrogation Al. 2; entrée en vigueur au 01.01.2020)
+[^7]: Historique: Modif. 1 du 05.11.2013 (Introduction Art. 20a; entrée en vigueur au 01.01.2014) / Modif. 2 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1-2; entrée en vigueur au 01.01.2020)
+[^8]: Historique: Modif. 1 du 05.11.2013 (Introduction Art. 20b; entrée en vigueur au 01.01.2014) / Modif. 2 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1-2; entrée en vigueur au 01.01.2020)
+[^9]: Historique: Modif. 2 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
+[^10]: Historique: Modif. 1 du 05.11.2013 (Modification Al. t,1; entrée en vigueur au 01.01.2014)
+[^11]: Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
+[^12]: Historique: Modif. 2 du 11.12.2018 (Modification Al. 2; entrée en vigueur au 01.01.2020)
+[^13]: Historique: Modif. 1 du 05.11.2013 (Abrogation Art. 28; entrée en vigueur au 01.01.2014)
