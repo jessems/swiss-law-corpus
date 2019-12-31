@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.1"
 title: "Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2017-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/610.1/versions/5278/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/610.1/versions/6411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5643"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les finances de l'Etat
 
 (LFE)
 
-du 25.11.1994 (version entrée en vigueur le 01.08.2017)
+du 25.11.1994 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -473,11 +473,11 @@ Décrète:
 
 <sup>1</sup> Il est institué un fonds de politique foncière active, doté d'un montant initial de 100'000'000 de francs.
 
-<sup>2</sup> A la clôture, dans la mesure où les comptes dégagent un excédent de financement, le Conseil d'Etat peut affecter une part de cet excédent à ce fonds.
+<sup>2</sup> Une loi spéciale règle le financement des mesures ainsi que les modalités de fonctionnement et de gestion du fonds.
 
-<sup>3</sup> Ce fonds est destiné à financer ou préfinancer des acquisitions d'immeubles, ainsi qu'à financer la gestion initiale et la mise en valeur de ces objets, dans un but de politique foncière active.
+<sup>3</sup> …
 
-<sup>4</sup> Les modalités de fonctionnement de ce fonds seront réglées dans une loi spécifique.
+<sup>4</sup> …
 
 # 5a Gestion par prestations
 
@@ -806,6 +806,9 @@ BL/AGS 1994 f 613 / d 619
 | 06.10.2010 | Art. 46 | modifié | 01.01.2011 | 2010_106 |
 | 06.10.2010 | Art. 47 | modifié | 01.01.2011 | 2010_106 |
 | 18.05.2017 | Art. 42a<sup>ter</sup> | introduit | 01.08.2017 | 2017_045 |
+| 18.10.2019 | Art. 42a<sup>ter</sup> al. 2 | modifié | 01.01.2020 | 2019_083 |
+| 18.10.2019 | Art. 42a<sup>ter</sup> al. 3 | abrogé | 01.01.2020 | 2019_083 |
+| 18.10.2019 | Art. 42a<sup>ter</sup> al. 4 | abrogé | 01.01.2020 | 2019_083 |
 
 # Tableau des modifications – Par article
 
@@ -863,6 +866,9 @@ BL/AGS 1994 f 613 / d 619
 | Art. 42a | modifié | 06.10.2010 | 01.01.2011 | 2010_106 |
 | Art. 42a<sup>bis</sup> | introduit | 06.10.2010 | 01.01.2011 | 2010_106 |
 | Art. 42a<sup>ter</sup> | introduit | 18.05.2017 | 01.08.2017 | 2017_045 |
+| Art. 42a<sup>ter</sup> al. 2 | modifié | 18.10.2019 | 01.01.2020 | 2019_083 |
+| Art. 42a<sup>ter</sup> al. 3 | abrogé | 18.10.2019 | 01.01.2020 | 2019_083 |
+| Art. 42a<sup>ter</sup> al. 4 | abrogé | 18.10.2019 | 01.01.2020 | 2019_083 |
 | Section 5a | introduit | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 42b | introduit | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 42b | modifié | 03.09.2008 | 01.03.2009 | 2008_099 |
