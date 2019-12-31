@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "611.001"
 title: "Standeskommissionsbeschluss über die Rechnungslegung"
 lang: "de"
-version: "2016-01-05"
-source: "https://www.lexfind.ch/tolv/6207/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/6208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1640"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss über die
 Rechnungslegung
-vom 22. Oktober 2013 (Stand 5. Januar 2016)
+vom 22. Oktober 2013 (Stand 1. Januar 2020)
 Die Standeskommission,
 gestützt auf Art. 30 Abs. 5 der Verfassung für den Eidgenössischen Stand
 Appenzell I.Rh. vom 24. Wintermonat 1872,
@@ -203,6 +203,25 @@ beantragten Budget- und Investitionskredite notwendig sind, namentlich die
 Angaben gemäss Abs. 1 lit. a–c.
 2
 
+Art. 8a *
+
+Separate Rechnungen
+
+Es werden separate Rechnungen für das Abwasser-, das Strassen- und
+das Abfallwesen geführt.
+1
+
+2
+
+Sie beinhalten je eine Erfolgs- und Investitionsrechnung und eine Bilanz.
+
+Ihnen wird in der Regel jeder direkte und jeder kalkulatorische Aufwand
+und jede Ausgabe belastet und jeder Ertrag und jede Einnahme gutgeschrieben.
+3
+
+Die separaten Rechnungen werden zusammen mit der Verwaltungsrechnung ohne Binnenumsätze konsolidiert.
+4
+
 Art. 9
 
 Bilanzierung und Bewertung
@@ -219,8 +238,15 @@ Das Finanzvermögen ist zu Verkehrswerten zu bewerten, das Verwaltungsvermögen 
 bei einem Ereignis, das die Werte massgeblich beeinflusst, oder in der Regel alle fünf Jahre neu bewertet.
 3
 
+4
+
+Kanton Appenzell Innerrhoden
 Art. 10
 1
+
+611.001
+
+Finanzkennzahlen
 
 Für die Beurteilung der finanziellen Lage sind in erster Linie massgeblich:
 
@@ -228,18 +254,11 @@ a)
 b)
 c)
 
-4
-
-Finanzkennzahlen
-
 Nettoverschuldungsquotient;
 Selbstfinanzierungsgrad;
 Zinsbelastungsanteil.
 
-Kanton Appenzell Innerrhoden
 Art. 11
-
-611.001
 
 Abschreibungen und Wertberichtigungen
 
@@ -284,19 +303,19 @@ Investitionen sind unter Einbezug allfälliger Beiträge Dritter auszuweisen.
 An Dritte gewährte Investitionsbeiträge sind, sofern bei einer Zweckentfremdung der mitfinanzierten Investition ein Rückerstattungsanspruch entsteht, zu bilanzieren und während der Nutzungsdauer wie Verwaltungsvermögen abzuschreiben.
 2
 
+5
+
+611.001
 Art. 14
 1
 
+Kanton Appenzell Innerrhoden
 Steuererträge
 
 Steuererträge sind auf der Basis der Rechnungsstellung zu verbuchen.
 
-5
-
-611.001
 Art. 15
 
-Kanton Appenzell Innerrhoden
 Übergangsrecht
 
 Die Jahresrechnung für 2014 wird noch nach bisherigem Recht ausgewiesen.
@@ -402,15 +421,6 @@ ge
 
 Abwasseranlagen
 
-Investitionsbeiträge
-
-gemäss Nutzungsdauer beim
-Empfänger
-
-Anlagen im Bau
-
-keine Abschreibung
-
 6
 
 611.001
@@ -420,7 +430,16 @@ Anlagekategorie
 
 Nutzungsdauer
 
+Investitionsbeiträge
+
+gemäss Nutzungsdauer beim
+Empfänger
+
 Abschreibungssatz
+
+Anlagen im Bau
+
+keine Abschreibung
 
 Immaterielle Anlagen
 
@@ -494,6 +513,16 @@ geändert
 
 -
 
+17.12.2019
+
+01.01.2020
+
+Art. 8a
+
+eingefügt
+
+2019-54
+
 8
 
 611.001
@@ -530,6 +559,16 @@ Art. 5 Abs. 2
 geändert
 
 -
+
+Art. 8a
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+2019-54
 
 Art. A1-1 Abs. 1,
 Tabelle, "- Kanalbauten"
