@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG)"
 short: "UVG"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20170901-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.20
 
 (UVG)
-vom 20. März 1981 (Stand am 1. September 2017)
+vom 20. März 1981 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 110 Absatz 1 Buchstabe a und 117 Absatz 1
@@ -1234,19 +1234,19 @@ Unfallversicherung. BG
 
 832.20
 
-…93
-Art. 51 und 5294
+…
+Art. 51 und 5293
 
 Vierter Titel: Medizinalrecht und Tarifwesen
-1. Kapitel: Medizinalpersonen und Spitäler95
-Art. 5396
+1. Kapitel: Medizinalpersonen und Spitäler94
+Art. 5395
 
 Eignung
 
 1 Als Ärzte, Zahnärzte, Chiropraktoren und Apotheker im Sinne dieses Gesetzes
 
 gelten Personen, die die Voraussetzungen für eine privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung nach dem Medizinalberufegesetz vom
-23. Juni 200697 erfüllen. Die von einem Kanton zur Abgabe von Medikamenten
+23. Juni 200696 erfüllen. Die von einem Kanton zur Abgabe von Medikamenten
 zugelassenen Ärzte sind im Umfang dieser Zulassung den Apothekern gleichgestellt.
 2 Der Bundesrat legt die Voraussetzungen fest, unter denen die Spitäler und Kuran-
 
@@ -1260,7 +1260,7 @@ Wirtschaftlichkeit der Behandlung
 Wer für die Unfallversicherung tätig ist, hat sich in der Behandlung, in der Verordnung und Abgabe von Arzneimitteln sowie in der Anordnung und Durchführung von
 Heilanwendungen und Analysen auf das durch den Behandlungszweck geforderte
 Mass zu beschränken.
-Art. 54a98
+Art. 54a97
 
 Auskunftspflicht des Leistungserbringers
 
@@ -1272,15 +1272,10 @@ die Wirtschaftlichkeit der Leistung überprüfen zu können.
 93
 
 94
-
 95
 96
 97
-98
 
-Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den
-Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910,
-1994 V 921, 1999 4523).
 Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den
 Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910,
 1994 V 921, 1999 4523).
@@ -1293,7 +1288,7 @@ Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 19
 
 832.20
-Art. 5599
+Art. 5598
 
 Kranken- und Unfallversicherung
 
@@ -1309,14 +1304,13 @@ so entscheidet das Schiedsgericht (Art. 57) über den Ausschluss und dessen Daue
 Art. 56
 1 Die Versicherer können mit den Medizinalpersonen, den medizinischen Hilfsper-
 
-sonen, den Spitälern, den Kuranstalten sowie den Transport- und Rettungsunternehmen vertraglich die Zusammenarbeit regeln und die Tarife festlegen.100 Sie
-können die Behandlung der Versicherten ausschliesslich den am Vertrag Beteiligten
+sonen, den Spitälern, den Kuranstalten sowie den Transport- und Rettungsunternehmen vertraglich die Zusammenarbeit regeln und die Tarife festlegen.99 Sie können die Behandlung der Versicherten ausschliesslich den am Vertrag Beteiligten
 anvertrauen. Wer im ambulanten Bereich die Bedingungen erfüllt, kann dem Vertrag
-beitreten.101 102
+beitreten.100 101
 2 Der Bundesrat sorgt für die Koordination mit den Tarifordnungen anderer Sozial-
 
 versicherungszweige und kann diese anwendbar erklären. Er ordnet die Vergütung
-für Versicherte, die sich in ein Spital ohne Tarifvereinbarung begeben.103
+für Versicherte, die sich in ein Spital ohne Tarifvereinbarung begeben.102
 3 Besteht kein Vertrag, so erlässt der Bundesrat nach Anhören der Parteien die
 
 erforderlichen Vorschriften.
@@ -1324,24 +1318,20 @@ erforderlichen Vorschriften.
 
 nen.
 
-99
-100
-101
+98
 
-102
-103
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
+99
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
+100 Fassung des dritten Satzes gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung
+und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395,
+2014 7911).
+101 Siehe auch Art. 1 der V vom 17. Sept. 1986 über die Tarife der Heil- und Kuranstalten in
+der Unfallversicherung (SR 832.206.2).
+102 Fassung des zweiten Satzes gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395,
+2014 7911).
 
 20
-
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
-Fassung des dritten Satzes gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung
-und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014
-7911).
-Siehe auch Art. 1 der V vom 17. Sept. 1986 über die Tarife der Heil- und Kuranstalten in
-der Unfallversicherung (SR 832.206.2).
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395,
-2014 7911).
 
 Unfallversicherung. BG
 
@@ -1351,7 +1341,7 @@ Unfallversicherung. BG
 Art. 57
 1 Streitigkeiten zwischen Versicherern und Medizinalpersonen, Laboratorien oder
 
-Spitälern und Kuranstalten sowie den Transport- und Rettungsunternehmen entscheidet ein für das ganze Kantonsgebiet zuständiges Schiedsgericht.104
+Spitälern und Kuranstalten sowie den Transport- und Rettungsunternehmen entscheidet ein für das ganze Kantonsgebiet zuständiges Schiedsgericht.103
 2 Zuständig ist das Schiedsgericht des Kantons, in dem die ständige Einrichtung die-
 
 ser Personen oder Anstalten liegt.
@@ -1367,16 +1357,16 @@ geamtet hat. Das Schiedsgericht setzt sich zusammen aus einem neutralen Vorsitze
 schriftlich eröffnet.
 5 Gegen Entscheide des Schiedsgerichts kann nach Massgabe des Bundesgerichts-
 
-gesetzes vom 17. Juni 2005105 beim Bundesgericht Beschwerde geführt werden.106
+gesetzes vom 17. Juni 2005104 beim Bundesgericht Beschwerde geführt werden.105
 
 Fünfter Titel: Organisation
 1. Kapitel: Versicherer
 1. Abschnitt: Allgemeines
-Art. 58107
+Art. 58106
 
 Arten der Versicherer
 
-Die Unfallversicherung wird je nach Versichertenkategorien durch die Suva108 oder
+Die Unfallversicherung wird je nach Versichertenkategorien durch die Suva107 oder
 durch andere zugelassene Versicherer und eine von diesen betriebene Ersatzkasse
 durchgeführt.
 Art. 59
@@ -1388,11 +1378,11 @@ Begründung des Versicherungsverhältnisses
 rung durch Gesetz, in der freiwilligen Versicherung durch Vereinbarung begründet.
 Der Arbeitgeber hat der Suva innert 14 Tagen die Eröffnung oder Einstellung eines
 Betriebes zu melden, dessen Arbeitnehmer ihr unterstellt sind.
+103
 104
 105
 106
 107
-108
 
 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
 SR 173.110
@@ -1417,7 +1407,7 @@ dem Versicherer oder durch Zugehörigkeit zu einer Kasse aufgrund eines Arbeitsv
 3 Ist ein Arbeitnehmer, der dem Obligatorium untersteht, bei einem Unfall nicht ver-
 
 sichert, so gewährt ihm die Ersatzkasse die gesetzlichen Versicherungsleistungen.
-Art. 59a109
+Art. 59a108
 
 Typenvertrag
 
@@ -1435,27 +1425,27 @@ laufenden Rechnungsjahres mitteilen.
 
 Kommt kein genügender Typenvertrag zustande, so bestimmt der Bundesrat, welche
 Bestandteile in jedem Vertrag enthalten sein müssen.
-Art. 60110
+Art. 60109
 
 Anhörung der Arbeitgeber- und Arbeitnehmerorganisationen
 
 Über die Aufstellung der Prämientarife und deren Gliederung in Risikogemeinschaften hört die Suva die interessierten Organisationen der betroffenen Arbeitgeber und
 Arbeitnehmer an.
-Art. 60a111
+Art. 60a110
 
 Versichertennummer der AHV
 
 Die Suva und die nach Artikel 68 Absatz 2 registrierten Versicherer sowie andere an
 der Durchführung dieses Gesetzes Beteiligte sind berechtigt, die Versichertennummer der AHV nach den Bestimmungen des Bundesgesetzes vom 20. Dezember
-1946112 über die Alters- und Hinterlassenenversicherung für die Erfüllung ihrer
+1946111 über die Alters- und Hinterlassenenversicherung für die Erfüllung ihrer
 gesetzlichen Aufgaben systematisch zu verwenden.
 
-109
+108
 
 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
-110 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
-111 Eingefügt durch Anhang Ziff. 12 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-112 SR 831.10
+109 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Unfallversicherung und Unfallverhütung), in Kraft seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
+110 Eingefügt durch Anhang Ziff. 12 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+111 SR 831.10
 
 22
 
@@ -1470,13 +1460,13 @@ Rechtsstellung
 
 1 Die Suva ist eine autonome Anstalt des öffentlichen Rechts mit Rechtspersönlich-
 
-keit und Sitz in Luzern. Die Suva wird im Handelsregister eingetragen.113
+keit und Sitz in Luzern. Die Suva wird im Handelsregister eingetragen.112
 2 Die Suva betreibt die Versicherung nach dem Grundsatz der Gegenseitigkeit.
 3 Die Suva steht unter der Oberaufsicht des Bundes, die durch den Bundesrat ausge-
 
 übt wird. Das Reglement über die Organisation der Suva sowie der Jahresbericht
-und die Jahresrechnung bedürfen der Genehmigung des Bundesrates.114
-Art. 62115
+und die Jahresrechnung bedürfen der Genehmigung des Bundesrates.113
+Art. 62114
 
 Organe
 
@@ -1493,7 +1483,7 @@ c.
 
 die Revisionsstelle.
 
-Art. 63116
+Art. 63115
 
 Suva-Rat
 
@@ -1517,14 +1507,14 @@ Jahren. Er berücksichtigt dabei die Landesteile, die Berufsarten und das Geschl
 Die Verbände der Arbeitnehmer und der Arbeitgeber haben das Recht, dem Bundesrat Kandidaturen vorzuschlagen. Der Bundesrat kann jederzeit Mitglieder des SuvaRates aus wichtigen Gründen abberufen.
 3 Für das Honorar der Mitglieder des Suva-Rates und die weiteren mit diesen Perso-
 
-nen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 2000117 (BPG) sinngemäss. Der Bundesrat genehmigt
+nen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 2000116 (BPG) sinngemäss. Der Bundesrat genehmigt
 das Reglement über die Honorare der Mitglieder des Suva-Rates.
 
+112
 113
 114
 115
 116
-117
 
 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Organisation und Nebentätigkeiten
 der Suva), in Kraft seit 1. Jan. 2017 (AS 2016 4941; BBl 2008 5395, 2014 7911).
@@ -1605,7 +1595,7 @@ Suva-Rat kann dem Suva-Ratsausschuss im Organisationsreglement die Festlegung
 von Prämientarifen nach Absatz 5 Buchstabe d sowie die Aufgaben nach Absatz 5
 Buchstaben g–m übertragen. Die anderen Aufgaben des Suva-Rates sind nicht
 übertragbar.
-Art. 64118
+Art. 64117
 
 Geschäftsleitung
 
@@ -1613,7 +1603,7 @@ Geschäftsleitung
 
 kann die Prokura und andere Vollmachten erteilen.
 
-118
+117
 
 24
 
@@ -1626,9 +1616,9 @@ Unfallversicherung. BG
 
 2 Die Mitglieder der Geschäftsleitung dürfen dem Suva-Rat nicht angehören. Sie
 
-werden nach dem Obligationenrecht (OR)119 angestellt. Für ihren Lohn und die
-weiteren Vertragsbedingungen gilt Artikel 6a Absätze 1–5 BPG120 sinngemäss.
-Art. 64a121
+werden nach dem Obligationenrecht (OR)118 angestellt. Für ihren Lohn und die
+weiteren Vertragsbedingungen gilt Artikel 6a Absätze 1–5 BPG119 sinngemäss.
+Art. 64a120
 
 Sorgfalts- und Treuepflicht
 
@@ -1647,17 +1637,17 @@ laufend.
 
 Suva-Rat informiert im Rahmen der jährlichen Berichterstattung über die
 Interessenbindungen seiner Mitglieder.
-Art. 64b122
+Art. 64b121
 
 Revisionsstelle
 
 1 Die Suva muss ihre Jahresrechnung durch die Revisionsstelle im Sinne von Artikel
 
-727 OR123 ordentlich prüfen lassen. Die Revisionsstelle überprüft zudem die Einhaltung der Vorschriften über das Finanzierungsverfahren gemäss Artikel 90.
+727 OR122 ordentlich prüfen lassen. Die Revisionsstelle überprüft zudem die Einhaltung der Vorschriften über das Finanzierungsverfahren gemäss Artikel 90.
 2 Die Wahl der Revisionsstelle erfolgt für eine Amtsdauer von höchstens drei Jahren.
 
 Wiederwahl ist möglich.
-Art. 64c124
+Art. 64c123
 
 Verantwortlichkeit
 
@@ -1669,22 +1659,27 @@ oder fahrlässig zufügen.
 
 die mit der Geschäftsführung und der Revision befassten Personen verjährt in fünf
 Jahren von dem Tage an, an dem diese Kenntnis vom Schaden und von der Person
-des Ersatzpflichtigen erlangt hat, auf jeden Fall aber in zehn Jahren, vom Tag der
-schädigenden Handlungen an gerechnet.
+des Ersatzpflichtigen erlangt hat, auf jeden Fall aber in zehn Jahren, vom Tage an
+gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.124
 
+118
 119
 120
 121
+122
+123
+124
 
 SR 220
 SR 172.220.1
 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Organisation und Nebentätigkeiten
 der Suva), in Kraft seit 1. Jan. 2017 (AS 2016 4941; BBl 2008 5395, 2014 7911).
-122 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Organisation und Nebentätigkeiten
+Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Organisation und Nebentätigkeiten
 der Suva), in Kraft seit 1. Jan. 2017 (AS 2016 4941; BBl 2008 5395, 2014 7911).
-123 SR 220
-124 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Organisation und Nebentätigkeiten
+SR 220
+Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Organisation und Nebentätigkeiten
 der Suva), in Kraft seit 1. Jan. 2017 (AS 2016 4941; BBl 2008 5395, 2014 7911).
+Fassung gemäss Anhang Ziff. 23 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 25
 
@@ -1983,8 +1978,8 @@ Krankenversicherung.146
 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Organisation und Nebentätigkeiten
 der Suva), in Kraft seit 1. Jan. 2017 (AS 2016 4941; BBl 2008 5395, 2014 7911).
 SR 220
-Fassung gemäss Anhang Ziff. II 5 des Versicherungsaufsichtsgesetzes vom 17. Dez.
-2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
+Fassung gemäss Anhang Ziff. II 5 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
 SR 961.01
 Fassung gemäss Anhang Ziff. 4 des BG über die Krankenversicherung, in Kraft seit
 1. Jan. 1996 (AS 1995 1328 1367 Art. 1 Abs. 1; BBl 1992 I 93).
