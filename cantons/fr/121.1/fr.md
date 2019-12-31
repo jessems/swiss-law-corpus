@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.1/versions/6394/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.1/versions/6712/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le Grand Conseil
 
 (LGC)
 
-du 06.09.2006 (version entrée en vigueur le 01.01.2018)
+du 06.09.2006 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -1968,7 +1968,7 @@ Décrète:
   -  indemnité de séance: Fr. 210
   -  supplément en cas de séance prolongée: Fr. 25
 - b) Présidence du Grand Conseil:
-  -  indemnité annuelle: Fr. 3900
+  -  indemnité annuelle: Fr. 12'000
   -  présidence d'une séance du Grand Conseil: Fr. 265
   -  prestation officielle: Fr. 220
 - c) Autres indemnités spéciales:
@@ -2035,6 +2035,7 @@ Décrète:
 | 03.11.2016 | Art. A1-2 | modifié | 01.01.2017 | 2016_141 |
 | 15.11.2017 | Art. A1-2 | modifié | 01.01.2018 | 2017_095 |
 | 15.11.2017 | Art. A1-3 | modifié | 01.01.2018 | 2017_095 |
+| 18.11.2020 | Art. A1-2 al. 1, b), 1. | modifié | 01.01.2020 | 2020_155 |
 
 # Tableau des modifications – Par article
 
@@ -2079,6 +2080,7 @@ Décrète:
 | Art. 198a | introduit | 06.10.2006 | 01.01.2008 | 2006_118 |
 | Art. A1-2 | modifié | 03.11.2016 | 01.01.2017 | 2016_141 |
 | Art. A1-2 | modifié | 15.11.2017 | 01.01.2018 | 2017_095 |
+| Art. A1-2 al. 1, b), 1. | modifié | 18.11.2020 | 01.01.2020 | 2020_155 |
 | Art. A1-3 | modifié | 15.11.2017 | 01.01.2018 | 2017_095 |
 
 [^1]: Note d'auteur: Dans le présent article, le masculin générique a dû être utilisé pour des raisons de lisibilité et désigne donc aussi les personnes de sexe féminin et les fonctions de présidente, de vice-présidente et de doyenne d'âge.

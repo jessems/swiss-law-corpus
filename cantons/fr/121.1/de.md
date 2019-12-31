@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.1/versions/6394/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.1/versions/6712/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Grossratsgesetz
 
 (GRG)
 
-vom 06.09.2006 (Fassung in Kraft getreten am 01.01.2018)
+vom 06.09.2006 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -1968,7 +1968,7 @@ beschliesst:
   -  Sitzungsgeld: Fr. 210
   -  Zuschlag für länger dauernde Sitzungen: Fr. 25
 - b) Präsidentin oder Präsident des Grossen Rates:
-  -  jährliche Entschädigung: Fr. 3900
+  -  jährliche Entschädigung: Fr. 12'000
   -  Präsidieren einer Sitzung des Grossen Rates: Fr. 265
   -  offizieller Dienst: Fr. 220
 - c) Weitere besondere Entschädigungen:
@@ -2035,6 +2035,7 @@ beschliesst:
 | 03.11.2016 | Art. A1-2 | geändert | 01.01.2017 | 2016_141 |
 | 15.11.2017 | Art. A1-2 | geändert | 01.01.2018 | 2017_095 |
 | 15.11.2017 | Art. A1-3 | geändert | 01.01.2018 | 2017_095 |
+| 18.11.2020 | Art. A1-2 Abs. 1, b), 1. | geändert | 01.01.2020 | 2020_155 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2079,6 +2080,7 @@ beschliesst:
 | Art. 198a | eingefügt | 06.10.2006 | 01.01.2008 | 2006_118 |
 | Art. A1-2 | geändert | 03.11.2016 | 01.01.2017 | 2016_141 |
 | Art. A1-2 | geändert | 15.11.2017 | 01.01.2018 | 2017_095 |
+| Art. A1-2 Abs. 1, b), 1. | geändert | 18.11.2020 | 01.01.2020 | 2020_155 |
 | Art. A1-3 | geändert | 15.11.2017 | 01.01.2018 | 2017_095 |
 
 [^1]: Heute: Finanzdirektion.
