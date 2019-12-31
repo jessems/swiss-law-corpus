@@ -3,1222 +3,655 @@ jurisdiction: "VS"
 number: "455.1"
 title: "Ausführungsgesetz zum eidgenössischen Tierschutzgesetz"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/93955/fr"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/455.1/versions/2617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18665"
-format: "pdf"
+format: "lexwork"
 ---
 
 455.1
 
-Loi
-d'application de la loi fédérale sur la
-protection des animaux
+Loi<br>d'application de la loi fédérale sur la protection des animaux
+
 (LALPA)
-du 19.12.2014 (état 01.09.2015)
+
+du 19.12.2014 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
-vu la loi fédérale sur la protection des animaux du 16 décembre 2005
-(LPA);
-vu l'ordonnance fédérale sur la protection des animaux du 23 avril 2008
-(OPAn);
+
+vu la loi fédérale sur la protection des animaux du 16 décembre 2005 (LPA);
+
+vu l'ordonnance fédérale sur la protection des animaux du 23 avril 2008 (OPAn);
+
 vu le code de procédure pénale suisse du 5 octobre 2007 (CPP);
-vu la loi d'application du code de procédure pénale suisse du 11 février
-2009 (LACPP);
-vu les articles 31 alinéa 3 lette a et 42 alinéa 2 de la Constitution cantonale;
-vu l'article 20 de la loi sur l'organisation des Conseils et les rapports entre
-les pouvoirs du 28 mars 1996 (LOCRP);
-vu la loi sur la procédure et la juridiction administratives du 6 octobre 1976
-(LPJA);
-sur la proposition du Conseil d'Etat,
-ordonne: 1)
 
-1 Principes généraux
-Art. 1
+vu la loi d'application du code de procédure pénale suisse du 11 février 2009 (LACPP);
 
-But
+vu les articles 31 alinéa 3 lettre a et 42 alinéa 2 de la Constitution cantonale;
 
-La présente loi règle l'exécution de la législation fédérale sur la protection
-des animaux dans le canton.
-1
+vu la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA);
 
-Elle contient en outre des prescriptions cantonales concernant les chiens
-dangereux et la faune.
-2
+sur la proposition du Conseil d'Etat, \*
 
-1)
+ordonne:[^1]
 
-Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
-* Tableaux des modifications à la fin du document
+# 1 Principes généraux
 
-1
+###### Art. 1 But
 
-455.1
-Les prescriptions du droit fédéral et de la législation cantonale spéciale
-demeurent réservées.
-3
+<sup>1</sup> La présente loi règle l'exécution de la législation fédérale sur la protection des animaux dans le canton.
 
-2 Organes compétents
-2.1 Organes de surveillance
-Art. 2
+<sup>2</sup> Elle contient en outre des prescriptions cantonales concernant la sécurité publique en lien avec les chiens et la faune. \*
 
-Conseil d'Etat
+<sup>3</sup> Elle s'applique à tous les chiens détenus sur le territoire cantonal, à l'exception des chiens de protection des troupeaux au sens de l'article 30, lesquels sont exclusivement soumis aux dispositions du droit fédéral. \*
 
-Le Conseil d'Etat exerce la surveillance sur l'application de la législation
-sur la protection des animaux dans le canton.
-1
+# 2 Organes compétents
 
-Art. 3
+## 2.1 Organes de surveillance
 
-Département en charge du domaine vétérinaire
+###### Art. 2 Conseil d'Etat
 
-Sous réserve de l'article 4, le département en charge du domaine vétérinaire (ci-après: département) est l'autorité de surveillance des organes
-d'exécution.
-1
+<sup>1</sup> Le Conseil d'Etat exerce la surveillance sur l'application de la législation sur la protection des animaux dans le canton.
 
-Art. 4
+###### Art. 3 Département en charge du domaine vétérinaire
 
-Département en charge du domaine de la chasse
+<sup>1</sup> Sous réserve de l'article 4, le département en charge du domaine vétérinaire (ci-après: département) est l'autorité de surveillance des organes d'exécution.
 
-Le département en charge de la chasse exerce la surveillance dans le
-cadre de la législation sur la chasse, la pêche et la protection de la faune.
-1
+###### Art. 4 Département en charge du domaine de la chasse
 
-Les compétences, les obligations, ainsi que la procédure sont réglées par
-la législation y relative.
-2
+<sup>1</sup> Le département en charge de la chasse exerce la surveillance dans le cadre de la législation sur la chasse, la pêche et la protection de la faune.
 
-2.2 Organes d'exécution
-Art. 5
+<sup>2</sup> Les compétences, les obligations, ainsi que la procédure sont réglées par la législation y relative.
 
-Organes d'exécution
+## 2.2 Organes d'exécution
 
-Les organes chargés de l'exécution de la législation fédérale sur la protection des animaux sont:
-1
+###### Art. 5 Organes d'exécution
 
-a)
-b)
-c)
-d)
-e)
-2
+<sup>1</sup> Les organes chargés de l'exécution de la législation fédérale sur la protection des animaux sont:
 
-le Conseil d'Etat;
-les départements, services et offices chargés du domaine vétérinaire,
-de la chasse, de la pêche et de la faune;
-les vétérinaires officiels;
-les vétérinaires praticiens;
-les assistants officiels viandes;
+- a) le Conseil d'Etat;
+- b) les départements, services et offices chargés du domaine vétérinaire, de la chasse, de la pêche et de la faune;
+- c) les vétérinaires officiels;
+- d) \* les vétérinaires au bénéfice d'une autorisation de pratiquer la médecine vétérinaire;
+- e) \* les experts et assistants officiels;
+- f) toute personne mandatée par l'Office vétérinaire cantonal;
+- g) les autorités communales;
+- h) les polices cantonale, communales et intercommunales;
+- i) la commission cantonale pour les expériences sur animaux.
 
-455.1
-f)
-g)
-h)
-i)
+<sup>2</sup> Les organes d'exécution exercent les attributions et prennent les mesures qui leur sont dévolues par la présente loi ou par les actes qui en découlent. Ils collaborent avec l'Office vétérinaire cantonal. \*
 
-toute personne mandatée par l'Office vétérinaire cantonal;
-les autorités communales;
-les polices cantonale, communales et intercommunales;
-la commission cantonale pour les expériences sur animaux.
+<sup>3</sup> Ils sont obligés de signaler sans délai à l'Office vétérinaire cantonal tout fait qui paraît contraire à la législation sur la protection des animaux, à l'exception des cas de peu de gravité.
 
-Les organes d'exécution exercent les attributions et prennent les mesures
-qui leur sont dévolues par la présente loi ou par les décrets qui en découlent. Ils collaborent avec l'Office vétérinaire cantonal.
-2
-
-Ils sont obligés de signaler sans délai à l'Office vétérinaire cantonal tout
-fait qui paraît contraire à la législation sur la protection des animaux, à l'exception des cas de peu de gravité.
-3
-
-Ils sont rémunérés conformément au règlement fixant les frais et les indemnités dans le domaine vétérinaire, sauf si des dispositions particulières
-sont édictées.
-4
-
-Art. 6
+<sup>4</sup> Ils sont rémunérés conformément au règlement fixant les frais et les indemnités dans le domaine vétérinaire, sauf si des dispositions particulières sont édictées.
 
-Secret de fonction
+###### Art. 6 Secret de fonction
 
-Les organes d'exécution sont tenus au secret de fonction pour toutes les
-affaires qui sont portées à leur connaissance dans l'exercice de leur fonction.
-1
-
-Art. 7
-1
+<sup>1</sup> Les organes d'exécution sont tenus au secret de fonction pour toutes les affaires qui sont portées à leur connaissance dans l'exercice de leur fonction. \*
 
-Conseil d'Etat
+<sup>2</sup> Ils doivent traiter de manière absolument confidentielle la source de toute information leur signalant une infraction présumée et devront s'abstenir d’en révéler la provenance aux personnes contrôlées. \*
 
-Le Conseil d'Etat est compétent pour les tâches suivantes:
+###### Art. 6a \* Dénonciation abusive
 
-a)
-b)
-c)
-d)
+<sup>1</sup> En cas de dénonciation abusive ou injustifiée, l'Office vétérinaire cantonal peut, en vertu de la LPJA, facturer des émoluments au dénonciateur fautif.
 
-la nomination du vétérinaire cantonal;
-la nomination des vétérinaires officiels;
-la nomination de la commission cantonale pour les expériences sur
-les animaux;
-la nomination des assistants officiels viandes.
+###### Art. 7 Conseil d'Etat
 
-Le Conseil d'Etat peut collaborer avec d'autres cantons, des entités de
-droit public ou de droit privé et conclure des conventions ou des contrats
-dans certains domaines relevant de l'exécution de la législation sur la protection des animaux.
-2
+<sup>1</sup> Le Conseil d'Etat est compétent pour les tâches suivantes:
 
-3
+- a) la nomination du vétérinaire cantonal;
+- b) la nomination des vétérinaires officiels;
+- c) la nomination de la commission cantonale pour les expériences sur les animaux;
+- d) \* la nomination des experts officiels, assistants officiels viandes et en apiculture.
 
-455.1
-Art. 8
+<sup>2</sup> Le Conseil d'Etat peut collaborer avec d'autres cantons, des entités de droit public ou de droit privé et conclure ou déléguer au vétérinaire cantonal la compétence de conclure des conventions ou des contrats dans certains domaines relevant de l'exécution de la législation sur la protection des animaux. \*
 
-Département en charge du domaine vétérinaire
+###### Art. 8 Département en charge du domaine vétérinaire
 
-En application de l'article 38 LPA, le département peut associer des organisations et des entreprises à l'exécution de la législation sur la protection
-des animaux en définissant leurs tâches et leurs attributions dans un mandat de prestations, pour autant que les exigences légales fédérales ou cantonales en la matière soient respectées.
-1
+<sup>1</sup> En application de l'article 38 LPA, le département peut associer des organisations et des entreprises à l'exécution de la législation sur la protection des animaux en définissant leurs tâches et leurs attributions dans un mandat de prestations, pour autant que les exigences légales fédérales ou cantonales en la matière soient respectées.
 
-Art. 9
+###### Art. 9 Office vétérinaire cantonal
 
-Office vétérinaire cantonal
+<sup>1</sup> L'Office vétérinaire cantonal est l'organe d'exécution de la législation sur la protection des animaux, pour autant que la législation fédérale ou cantonale n'attribue pas cette compétence à d'autres organes.
 
-L'Office vétérinaire cantonal est l'organe d'exécution de la législation sur la
-protection des animaux, pour autant que la législation fédérale ou cantonale n'attribue pas cette compétence à d'autres organes.
-1
+<sup>2</sup> Il est l'organe cantonal spécialisé chargé de la protection des animaux au sens de l'article 33 LPA et de l'article 210 OPAn.
 
-Il est l'organe cantonal spécialisé chargé de la protection des animaux au
-sens de l'article 33 LPA et de l'article 210 OPAn.
-2
+<sup>3</sup> L'Office vétérinaire cantonal est notamment compétent pour:
 
-3
+- a) la réception des déclarations prévues par la législation;
+- b) les contrôles demandés par la législation sur la protection des animaux;
+- c) les mesures administratives nécessaires et appropriées pour assurer le respect des dispositions sur la protection des animaux;
+- d) l'octroi des autorisations prévues dans la législation sur la protection des animaux, pour autant qu'aucun autre organe ne soit désigné;
+- e) l'interdiction de détenir des animaux au sens de l'article 23 LPA;
+- f) la collaboration avec la commission cantonale pour les expériences sur les animaux au sens des articles 12 et 18 LPA;
+- g) la transmission des données demandées par le droit fédéral concernant les expériences sur animaux aux autorités fédérales compétentes;
+- h) exiger les mesures de formation et formation qualifiante selon l'article 191 OPAn;
+- i) la reconnaissance de la formation de base, de la formation qualifiante et de la formation continue selon l'article 199 alinéas 3 et 4 OPAn;
+- j) la décision quant à l'admissibilité des lignées ou souches présentant un phénotype invalidant selon l'article 127 OPAn;
+- k) l'enregistrement des autorisations et des résultats des contrôles officiels dans le système d'information central selon l'article 209 alinéa 2 OPAn.
 
-L'Office vétérinaire cantonal est notamment compétent pour:
+<sup>4</sup> L'Office vétérinaire cantonal assure sur demande ou en cas de nécessité la formation de base, la formation qualifiante et la formation continue des personnes qui sont chargées de l'application de la présente loi dans les communes.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+###### Art. 10 Vétérinaire cantonal
 
-h)
-i)
-j)
-k)
+<sup>1</sup> Le vétérinaire cantonal est chargé d'exécuter et d'ordonner les mesures prévues dans les législations fédérale et cantonale sur la protection des animaux.
 
-4
+<sup>2</sup> Il dirige l'Office vétérinaire cantonal.
 
-la réception des déclarations prévues par la législation;
-les contrôles demandés par la législation sur la protection des animaux;
-les mesures administratives nécessaires et appropriées pour assurer
-le respect des dispositions sur la protection des animaux;
-l'octroi des autorisations prévues dans la législation sur la protection
-des animaux, pour autant qu'aucun autre organe ne soit désigné;
-l'interdiction de détenir des animaux au sens de l'article 23 LPA;
-la collaboration avec la commission cantonale pour les expériences
-sur les animaux au sens des articles 12 et 18 LPA;
-la transmission des données demandées par le droit fédéral concernant les expériences sur animaux aux autorités fédérales compétentes;
-exiger les mesures de formation et formation qualifiante selon l'article
-191 OPAn;
-la reconnaissance de la formation de base, de la formation qualifiante
-et de la formation continue selon l'article 199 alinéas 3 et 4 OPAn;
-la décision quant à l'admissibilité des lignées ou souches présentant
-un phénotype invalidant selon l'article 127 OPAn;
-l'enregistrement des autorisations et des résultats des contrôles officiels dans le système d'information central selon l'article 209 alinéa 2
-OPAn.
+###### Art. 11 Service de la chasse, de la pêche et de la faune
 
-455.1
-L'Office vétérinaire cantonal assure sur demande ou en cas de nécessité
-la formation de base, la formation qualifiante et la formation continue des
-personnes qui sont chargées de l'application de la présente loi dans les
-communes.
-4
+<sup>1</sup> Le Service de la chasse, de la pêche et de la faune est chargé d'appliquer les prescriptions de la législation fédérale sur la protection des animaux pour la formation des chiens de chasse.
 
-Art. 10
+<sup>2</sup> Il surveille la détention d'animaux protégés réglée par la législation sur la chasse.
 
-Vétérinaire cantonal
+###### Art. 12 Experts et vétérinaires officiels \*
 
-Le vétérinaire cantonal est chargé d'exécuter et d'ordonner les mesures
-prévues dans les législations fédérale et cantonale sur la protection des
-animaux.
-1
+<sup>1</sup> L'Office vétérinaire cantonal établit le cahier des charges des experts et des vétérinaires officiels. \*
 
-2
+###### Art. 13 Vétérinaires autorisés à pratiquer \*
 
-Il dirige l'Office vétérinaire cantonal.
+<sup>1</sup> Les vétérinaires autorisés à pratiquer sont tenus d'accepter les tâches qui leur sont confiées par le vétérinaire cantonal dans le cadre de l'application des mesures de protection des animaux. \*
 
-Art. 11
+###### Art. 14 Assistants officiels viandes
 
-Service de la chasse, de la pêche et de la faune
+<sup>1</sup> Les assistants officiels viandes sont chargés de l'exécution de la législation sur la protection des animaux dans le cadre des abattoirs.
 
-Le Service de la chasse, de la pêche et de la faune est chargé d'appliquer
-les prescriptions de la législation fédérale sur la protection des animaux
-pour la formation des chiens de chasse.
-1
+<sup>2</sup> Ils vérifient notamment le transport et l'état des animaux lors de la livraison, surveillent le déchargement, la détention, le rabattage, l'étourdissement et la saignée des animaux.
 
-Il surveille la détention d'animaux protégés réglée par la législation sur la
-chasse.
-2
+###### Art. 15 Communes
 
-Art. 12
+<sup>1</sup> Les communes doivent collaborer à l'exécution de la législation sur la protection des animaux.
 
-Vétérinaires officiels
+<sup>2</sup> Les communes sont l'autorité compétente en matière d'animaux trouvés conformément à l'article 720a du Code civil suisse. \*
 
-L'Office vétérinaire cantonal établit le cahier des charges des vétérinaires
-officiels.
-1
+<sup>3</sup> Les communes prennent les mesures, y compris d'urgence, qui s'imposent en matière de protection des animaux et en matière de sécurité publique en lien avec la détention d'animaux. \*
 
-Art. 13
+<sup>4</sup> Lors des procédures d'octroi d'autorisations de construire relatives à l'aménagement et à la construction d'abris pour animaux, le conseil communal doit demander un préavis aux services spécialisés du canton, notamment à l'Office vétérinaire cantonal, au Service de l'agriculture et au Service de la protection de l'environnement et s'y conformer. Les autorisations et procédures selon la législation spéciale demeurent réservées.
 
-Vétérinaires praticiens
+<sup>5</sup> Elles remplissent les tâches dans les domaines de la détention des chiens, des chiens dangereux et des animaux sauvages telles qu'elles sont prévues dans la présente loi.
 
-Les vétérinaires praticiens sont tenus d'accepter les tâches qui leur sont
-confiées par le vétérinaire cantonal dans le cadre de l'application des mesures de protection des animaux.
-1
+<sup>6</sup> Elles remplissent les tâches prévues dans le règlement concernant la perception de l'impôt sur les chiens.
 
-Art. 14
+<sup>7</sup> A part les revenus de l'impôt sur les chiens, les communes n'ont, pour leurs collaborations, pas droit à une indemnisation.
 
-Assistants officiels viandes
+<sup>8</sup> Elles sont habilitées à passer des conventions avec des refuges officiels ou des pensions en matière d'hébergement et de placement des animaux.
 
-Les assistants officiels viandes sont chargés de l'exécution de la législation sur la protection des animaux dans le cadre des abattoirs.
-1
+###### Art. 16 Police
 
-Ils vérifient notamment le transport et l'état des animaux lors de la livraison, surveillent le déchargement, la détention, le rabattage, l'étourdissement et la saignée des animaux.
-2
+<sup>1</sup> Les autorités de surveillance, d'exécution et pénales peuvent faire appel à l'aide de la police cantonale, des polices communales et des polices intercommunales.
 
-5
+<sup>2</sup> La police prête son concours pour permettre d'éclaircir les infractions présumées à la législation sur la protection des animaux.
 
-455.1
-Art. 15
+<sup>3</sup> Elle surveille le transport des animaux.
 
-Communes
+<sup>4</sup> La police et les autres organes d'exécution doivent coordonner leurs activités de façon à garantir la protection des animaux et sauvegarder les éléments utiles aux enquêtes judiciaires.
 
-Les communes doivent collaborer à l'exécution de la législation sur la protection des animaux.
-1
+<sup>5</sup> Cette collaboration n'est pas indemnisée.
 
-Les communes sont l'autorité compétente en matière d'animaux perdus
-conformément à l'article 720a du Code civil suisse.
-2
+## 2.3 Commission cantonale pour les expériences sur animaux
 
-Les communes prennent les mesures d'urgence qui s'imposent en matière de protection des animaux et en matière de sécurité publique en lien
-avec la détention d'animaux.
-3
+###### Art. 17 Commission cantonale pour les expériences sur animaux - Tâches
 
-Lors des procédures d'octroi d'autorisations de construire relatives à
-l'aménagement et à la construction d'abris pour animaux, le conseil communal doit demander un préavis aux services spécialisés du canton, notamment à l'Office vétérinaire cantonal, au Service de l'agriculture et au
-Service de la protection de l'environnement et s'y conformer. Les autorisations et procédures selon la législation spéciale demeurent réservées.
-4
+<sup>1</sup> Le Conseil d'Etat nomme une commission cantonale pour les expériences sur animaux ou mandate une commission intercantonale pour ces tâches. Le mandat peut être renouvelé.
 
-Elles remplissent les tâches dans les domaines de la détention des
-chiens, des chiens dangereux et des animaux sauvages telles qu'elles sont
-prévues dans la présente loi.
-5
+<sup>2</sup> La commission cantonale ou intercantonale exécute les tâches qui lui sont attribuées par la législation sur la protection des animaux. Elle préavise notamment les demandes pour des expériences sur animaux et contrôle les établissements autorisés à tenir des animaux destinés à l'expérimentation ainsi que l'exécution des expériences sur animaux. La commission propose les décisions et mesures nécessaires à l'Office vétérinaire cantonal.
 
-Elles remplissent les tâches prévues dans le règlement concernant la perception de l'impôt sur les chiens.
-6
+<sup>3</sup> La commission présente un rapport d'activité annuel à l'Office vétérinaire cantonal.
 
-A part les revenus de l'impôt sur les chiens, les communes n'ont, pour
-leurs collaborations, pas droit à une indemnisation.
-7
+###### Art. 18 Commission cantonale pour les expériences sur animaux \*
 
-Elles sont habilitées à passer des conventions avec des refuges officiels
-ou des pensions en matière d'hébergement et de placement des animaux.
-8
+<sup>1</sup> Si une commission cantonale est nommée, celle-ci compte au maximum douze membres, dont au moins:
 
-Art. 16
+- a) un représentant d'une organisation de protection des animaux;
+- b) un médecin;
+- c) un vétérinaire;
+- d) un pharmacien;
+- e) un biologiste;
+- f) un éthologue;
+- g) un scientifique de l'enseignement supérieur ou de l'industrie réalisant des expériences sur animaux.
 
-Police
+<sup>2</sup> Les membres de la commission doivent respecter les critères définis à l'article 149 de l'OPAn. \*
 
-Les autorités de surveillance, d'exécution et pénales peuvent faire appel à
-l'aide de la police cantonale, des polices communales et des polices intercommunales.
-1
+<sup>3</sup> Le vétérinaire cantonal peut assister aux séances avec voix consultative. \*
 
-La police prête son concours pour permettre d'éclaircir les infractions présumées à la législation sur la protection des animaux.
-2
+## 2.4 Organe de coordination
 
-3
+###### Art. 19 Office vétérinaire cantonal - Coordination et délégation
 
-Elle surveille le transport des animaux.
+<sup>1</sup> L'Office vétérinaire cantonal coordonne les activités des différents organes chargés de l'exécution et les oriente dans les questions sur la protection des animaux. Il donne les instructions nécessaires.
 
-La police et les autres organes d'exécution doivent coordonner leurs activités de façon à garantir la protection des animaux et sauvegarder les éléments utiles aux enquêtes judiciaires.
-4
+<sup>2</sup> Il peut faire appel, pour des tâches d'exécution et de contrôle, à des personnes ou des organisations accréditées ainsi qu'à d'autres autorités, notamment aux organes de la police des épizooties, aux organes chargés du contrôle des viandes et des denrées alimentaires ainsi qu'aux collaborateurs du Service cantonal de la chasse, de la pêche et de la faune.
 
-5
+<sup>3</sup> Il est habilité à passer des conventions avec des refuges officiels ou des pensions en matière d'hébergement et de placement des animaux. Il peut également avoir recours, le cas échéant, aux personnes ou aux organisations appropriées.
 
-6
+<sup>4</sup> Il peut mandater des experts dans des domaines spécifiques.
 
-Cette collaboration n'est pas indemnisée.
+## 2.5 Collaboration des détenteurs d'animaux
 
-455.1
-2.3 Commission cantonale pour les expériences sur animaux
-Art. 17
+###### Art. 20 Obligation de collaboration des détenteurs d'animaux
 
-Commission cantonale pour les expériences sur animaux Tâches
+<sup>1</sup> Pour autant que l'application de la législation sur la protection des animaux le demande, les détenteurs d'animaux doivent, à l'intention des autorités de surveillance et d'exécution:
 
-Le Conseil d'Etat nomme une commission cantonale pour les expériences
-sur animaux ou mandate une commission intercantonale pour ces tâches.
-Le mandat peut être renouvelé.
-1
+- a) donner les renseignements requis;
+- b) accorder l'accès aux installations de détention d'animaux, de transport d'animaux et aux animaleries;
+- c) permettre la consultation des documents à tenir selon la législation sur la protection des animaux;
+- d) permettre l'examen des animaux.
 
-La commission cantonale ou intercantonale exécute les tâches qui lui sont
-attribuées par la législation sur la protection des animaux. Elle préavise notamment les demandes pour des expériences sur animaux et contrôle les
-établissements autorisés à tenir des animaux destinés à l'expérimentation
-ainsi que l'exécution des expériences sur animaux. La commission propose
-les décisions et mesures nécessaires à l'Office vétérinaire cantonal.
-2
+###### Art. 21 Droit d'accès
 
-La commission présente un rapport d'activité annuel à l'Office vétérinaire
-cantonal.
-3
+<sup>1</sup> Les autorités chargées de l'exécution de la présente loi ont accès aux locaux, installations, véhicules, objets et animaux; pour ce faire, elles ont qualité d'organes de la police judiciaire.
 
-Art. 18
+<sup>2</sup> Au cas où l'accès leur serait interdit, elles peuvent requérir l'aide de la police.
 
-Commission cantonale pour les expériences sur animaux Composition
+# 3 Dispositions d'exécution particulières
 
-Si une commission cantonale est nommée, celle-ci compte au maximum
-douze membres, dont au moins:
-1
+###### Art. 22 Dispositions d'exécution cantonales
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-2
+<sup>1</sup> La détention d'animaux, l'élevage d'animaux, les activités professionnelles avec des animaux et des produits d'origine animale, l'expérimentation animale, les modifications génétiques, les transports d'animaux, la mise à mort et l'abattage d'animaux ainsi que la formation de base, la formation qualifiante et la formation continue en matière de détention d'animaux sont réglés principalement par la législation fédérale.
 
-un représentant d'une organisation de protection des animaux;
-un médecin;
-un vétérinaire;
-un pharmacien;
-un biologiste;
-un éthologue;
-un scientifique de l'enseignement supérieur ou de l'industrie réalisant
-des expériences sur animaux.
+<sup>2</sup> La présente loi contient des dispositions d'exécution supplémentaires. Au besoin, le Conseil d'Etat peut édicter d'autres dispositions d'exécution ou déléguer cette compétence à l'Office vétérinaire cantonal pour autant que la législation fédérale ne soit pas exhaustive.
 
-Le vétérinaire cantonal peut assister aux séances avec voix consultative.
+###### Art. 23 Mesures administratives concernant la protection des animaux
 
-7
+<sup>1</sup> L'Office vétérinaire cantonal intervient immédiatement lorsqu'il constate que des infractions importantes à la législation sur la protection des animaux ont été commises, que des animaux sont négligés ou que leurs conditions de détention sont totalement inappropriées.
 
-455.1
-2.4 Organe de coordination
-Art. 19
+<sup>2</sup> Il prend toutes les dispositions nécessaires et appropriées pour assurer le respect des dispositions sur la protection des animaux. Il peut notamment:
 
-Office vétérinaire cantonal - Coordination et délégation
+- a) ordonner toutes les mesures pour garantir des conditions de détention conformes aux besoins des animaux;
+- b) séquestrer préventivement ou définitivement les animaux et leur fournir un gîte approprié, aux frais du détenteur;
+- c) faire vendre les animaux;
+- d) ordonner l'euthanasie ou l'abattage;
+- e) interdire selon l'article 23 LPA pour une durée déterminée ou indéterminée et d'une manière globale ou partielle la détention, le commerce et l'élevage d'animaux ou l'exercice d'une activité professionnelle impliquant l'utilisation d'animaux.
 
-L'Office vétérinaire cantonal coordonne les activités des différents organes chargés de l'exécution et les oriente dans les questions sur la protection des animaux. Il donne les instructions nécessaires.
-1
+<sup>3</sup> A cet effet, il peut faire appel aux organes de police.
 
-Il peut faire appel, pour des tâches d'exécution et de contrôle, à des per sonnes ou des organisations accréditées ainsi qu'à d'autres autorités, notamment aux organes de la police des épizooties, aux organes chargés du
-contrôle des viandes et des denrées alimentaires ainsi qu'aux collaborateurs du Service cantonal de la chasse, de la pêche et de la faune.
-2
+<sup>4</sup> Préalablement à toute mesure administrative, une information circonstanciée doit être fournie au détenteur de l'animal sur la détention correcte de l'animal et sur les mesures qu'il doit prendre pour rendre cette détention conforme aux besoins des animaux.
 
-Il est habilité à passer des conventions avec des refuges officiels ou des
-pensions en matière d'hébergement et de placement des animaux. Il peut
-également avoir recours, le cas échéant, aux personnes ou aux organisations appropriées.
-3
+<sup>5</sup> Dans les cas de maltraitance grave d'animaux, l'Office vétérinaire peut prendre immédiatement les mesures urgentes et nécessaires, sans avoir au préalable entendu le détenteur de l'animal.
 
-4
+###### Art. 24 Refuges officiels - Tâches
 
-Il peut mandater des experts dans des domaines spécifiques.
+<sup>1</sup> L'Office vétérinaire cantonal désigne les refuges officiels.
 
-2.5 Collaboration des détenteurs d'animaux
-Art. 20
+<sup>2</sup> Les refuges officiels doivent collaborer avec l'Office vétérinaire cantonal et les communes afin d'assurer la prise en charge des animaux de compagnie séquestrés par l'autorité compétente.
 
-Obligation de collaboration des détenteurs d'animaux
+<sup>3</sup> Les refuges officiels doivent mettre à disposition de l'Office vétérinaire cantonal et des organes qui collaborent avec lui au sens de l'article 19 des emplacements adéquats permettant d'héberger les animaux de compagnie. Ils doivent assurer le bien-être de l'animal tout au long de son hébergement, selon les modalités prévues dans le contrat de prestations.
 
-Pour autant que l'application de la législation sur la protection des animaux le demande, les détenteurs d'animaux doivent, à l'intention des autorités de surveillance et d'exécution:
-1
+<sup>4</sup> Les refuges officiels ont l'obligation d'accueillir tous les animaux de compagnie amenés par les autorités compétentes. S'il s'agit d'animaux perdus, les délais prévus par le Code civil suisse sont applicables. Passé ce délai, les animaux sont placés sous l'unique responsabilité du refuge concerné, à ses frais.
 
-a)
-b)
-c)
-d)
+<sup>5</sup> Ils ont l'obligation d'annoncer sans délai l'animal trouvé recueilli à la banque de données des animaux trouvés choisie par la commune. \*
 
-donner les renseignements requis;
-accorder l'accès aux installations de détention d'animaux, de transport d'animaux et aux animaleries;
-permettre la consultation des documents à tenir selon la législation
-sur la protection des animaux;
-permettre l'examen des animaux.
+###### Art. 25 Refuges officiels - Contrat de prestations
 
-Art. 21
+<sup>1</sup> Les modalités de la collaboration entre les autorités d'exécution et les refuges officiels sont précisées dans un contrat de prestations, qui doit contenir au moins les indications suivantes:
 
-Droit d'accès
+- a) bases légales;
+- b) droits et obligations respectives des parties;
+- c) description du mandat;
+- d) modalités de financement;
+- e) répartition des frais;
+- f) entrée en vigueur et conditions de résiliation;
+- g) for juridique.
 
-Les autorités chargées de l'exécution de la présente loi ont accès aux locaux, installations, véhicules, objets et animaux; pour ce faire, elles ont
-qualité d'organes de la police judiciaire.
-1
+###### Art. 26 Concours et compétitions sportives avec des animaux
 
-Au cas où l'accès leur serait interdit, elles peuvent requérir l'aide de la police.
-2
+<sup>1</sup> Tout concours ou compétition sportive avec des animaux doit être annoncée au moins 20 jours avant son déroulement à l'Office vétérinaire cantonal.
 
-8
+<sup>2</sup> Il peut soumettre les manifestations à une autorisation, imposer des conditions ainsi que limiter le nombre et la durée des manifestations.
 
-455.1
-3 Dispositions d'exécution particulières
-Art. 22
+<sup>3</sup> Il peut faire des contrôles par sondage.
 
-Dispositions d'exécution cantonales
+<sup>4</sup> Il peut obliger les organisateurs de concours et de compétitions sportives à procéder à des contrôles antidopage sur les animaux ou demander de tels contrôles à la fédération sportive nationale. Les frais sont à la charge de l'organisateur.
 
-La détention d'animaux, l'élevage d'animaux, les activités professionnelles
-avec des animaux et des produits d'origine animale, l'expérimentation animale, les modifications génétiques, les transports d'animaux, la mise à
-mort et l'abattage d'animaux ainsi que la formation de base, la formation
-qualifiante et la formation continue en matière de détention d'animaux sont
-réglés principalement par la législation fédérale.
-1
+<sup>5</sup> Les concours de chiens de chasse nécessitent une autorisation délivrée par le service chargé de la chasse aux conditions exigées par la législation y relative.
 
-La présente loi contient des dispositions d'exécution supplémentaires. Au
-besoin, le Conseil d'Etat peut édicter d'autres dispositions d'exécution ou
-déléguer cette compétence à l'Office vétérinaire cantonal pour autant que
-la législation fédérale ne soit pas exhaustive.
-2
+###### Art. 27 Expositions et publicité au moyen d'animaux
 
-Art. 23
+<sup>1</sup> Les expositions et la publicité au moyen d'animaux sont soumises à l'autorisation de l'Office vétérinaire cantonal.
 
-Mesures administratives concernant la protection des animaux
+<sup>2</sup> La demande doit être adressée au moins 20 jours avant le début de l'exposition ou de l'événement. \*
 
-L'Office vétérinaire cantonal intervient immédiatement lorsqu'il constate
-que des infractions importantes à la législation sur la protection des animaux ont été commises, que des animaux sont négligés ou que leurs
-conditions de détention sont totalement inappropriées.
-1
+# 4 Chiens
 
-Il prend toutes les dispositions nécessaires et appropriées pour assurer le
-respect des dispositions sur la protection des animaux. Il peut notamment:
-2
+###### Art. 28 Législation fédérale
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Les conditions de détention, l'utilisation de chiens comme chiens utilitaires, de compagnie ou de laboratoire, les contacts sociaux nécessaires, les conditions de mouvement, le logement, les sols, la manière de traiter les chiens, la formation au travail de défense, la formation des chiens de chasse, l'utilisation de moyens auxiliaires et d'appareils, la responsabilité des détenteurs et des éducateurs de chiens ou de toute autre personne exerçant une activité professionnelle en relation avec les chiens, ainsi que l'annonce des accidents sont réglés principalement par la législation fédérale. \*
 
-3
+<sup>2</sup> La présente loi contient des dispositions d'exécution supplémentaires. Au besoin le Conseil d'Etat peut édicter d'autres dispositions d'exécution ou déléguer cette compétence à l'Office vétérinaire cantonal pour autant que la législation fédérale ne soit pas exhaustive.
 
-ordonner toutes les mesures pour garantir des conditions de détention conformes aux besoins des animaux;
-séquestrer préventivement ou définitivement les animaux et leur fournir un gîte approprié, aux frais du détenteur;
-faire vendre les animaux;
-ordonner l'euthanasie ou l'abattage;
-interdire selon l'article 23 LPA pour une durée déterminée ou indéterminée et d'une manière globale ou partielle la détention, le commerce
-et l'élevage d'animaux ou l'exercice d'une activité professionnelle impliquant l'utilisation d'animaux.
+## 4.1 Devoirs du détenteur
 
-A cet effet, il peut faire appel aux organes de police.
+###### Art. 29 Identification des chiens
 
-Préalablement à toute mesure administrative, une information circonstanciée doit être fournie au détenteur de l'animal sur la détention correcte de
-l'animal et sur les mesures qu'il doit prendre pour rendre cette détention
-conforme aux besoins des animaux.
-4
+<sup>1</sup> Tout chien âgé de plus de trois mois doit être muni d'une puce électronique. Dans le cas contraire, l'animal peut être saisi par les organes de police.
 
-9
+<sup>2</sup> Tous les frais inhérents à la puce électronique sont à la charge du détenteur de l'animal.
 
-455.1
-Dans les cas de maltraitance grave d'animaux, l'Office vétérinaire peut
-prendre immédiatement les mesures urgentes et nécessaires, sans avoir
-au préalable entendu le détenteur de l'animal.
-5
+###### Art. 30 Obligation de tenir en laisse
 
-Art. 24
-1
+<sup>1</sup> Sauf bases légales et décisions contraires des communes, les chiens doivent être tenus en laisse:
 
-Refuges officiels - Tâches
+- a) dans les localités;
+- b) aux abords des écoles;
+- c) sur les aires publiques de jeux et de sport publics;
+- d) dans les transports publics, dans les gares et aux arrêts;
+- e) sur les lieux publics fréquentés;
+- f) aux abords immédiats des routes à fort trafic ou dépourvues de visibilité;
+- g) à proximité des animaux de rente;
+- h) sur les autres lieux signalés comme visés par une telle obligation.
 
-L'Office vétérinaire cantonal désigne les refuges officiels.
+<sup>2</sup> Partout ailleurs, les chiens doivent être tenus sous contrôle. Il est notamment interdit de laisser errer des chiens sans surveillance dans les espaces publics et sur les parcelles agricoles exploitées. Les chiens utilitaires au sens de l'article 69 OPAn sont mis en service selon leur affectation.
 
-Les refuges officiels doivent collaborer avec l'Office vétérinaire cantonal et
-les communes afin d'assurer la prise en charge des animaux de compagnie
-séquestrés par l'autorité compétente.
-2
+<sup>3</sup> Les communes voisines coordonnent leurs prescriptions concernant l'obligation de tenir les chiens en laisse dans les zones de délassement intercommunales.
 
-Les refuges officiels doivent mettre à disposition de l'Office vétérinaire
-cantonal et des organes qui collaborent avec lui au sens de l'article 19 des
-emplacements adéquats permettant d'héberger les animaux de compagnie.
-Ils doivent assurer le bien-être de l'animal tout au long de son hébergement, selon les modalités prévues dans le contrat de prestations.
-3
+<sup>4</sup> Les chiens de conduite de troupeaux, les chiens de protection de troupeaux et les chiens de chasse ne sont pas soumis à l'obligation d'être tenus en laisse pendant leur engagement. Seuls les chiens visés par un contrat conclu avec l'institution reconnue sont considérés chiens de protection des troupeaux. \*
 
-Les refuges officiels ont l'obligation d'accueillir tous les animaux de compagnie amenés par les autorités compétentes. S'il s'agit d'animaux perdus,
-les délais prévus par le Code civil suisse sont applicables. Passé ce délai,
-les animaux sont placés sous l'unique responsabilité du refuge concerné, à
-ses frais.
-4
+###### Art. 30a \* Formation des détenteurs
 
-Ils ont l'obligation d'annoncer sans délai l'animal perdu recueilli à la
-banque de données des animaux trouvés choisie par le canton.
-5
+<sup>1</sup> Toute personne ne pouvant démontrer avoir détenu un chien par le passé est tenue de suivre une formation spécifique et pratique.
 
-Art. 25
+<sup>2</sup> Tout détenteur désigné par l'Office vétérinaire cantonal est tenu de suivre une formation.
 
-Refuges officiels - Contrat de prestations
+<sup>3</sup> Le contenu de la formation, sa durée, ses modalités, ainsi que les délais pour l'effectuer et les qualifications des éducateurs en charge de celle-ci font l'objet d'une ordonnance du Conseil d'Etat.
 
-Les modalités de la collaboration entre les autorités d'exécution et les refuges officiels sont précisées dans un contrat de prestations, qui doit contenir au moins les indications suivantes:
-1
+###### Art. 31 Assurance responsabilité civile
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>1</sup> Le détenteur du chien doit répondre des dommages causés par son chien.
 
-10
+<sup>2</sup> Il a l'obligation d'être assuré en responsabilité civile pour son chien. Les communes contrôlent le respect de l'obligation d'assurance.
 
-bases légales;
-droits et obligations respectives des parties;
-description du mandat;
-modalités de financement;
-répartition des frais;
-entrée en vigueur et conditions de résiliation;
-for juridique.
+###### Art. 32 Excréments canins
 
-455.1
-Art. 26
+<sup>1</sup> Le détenteur du chien a l'obligation de ramasser les excréments de son chien et doit disposer du matériel nécessaire à cet effet. \*
 
-Concours et compétitions sportives avec des animaux
+<sup>2</sup> Les communes mettent en place le dispositif nécessaire à la collecte et à l'élimination des excréments canins.
 
-Tout concours ou compétition sportive avec des animaux doit être annoncée au moins 20 jours avant son déroulement à l'Office vétérinaire cantonal.
-1
+## 4.2 Tâches des communes et du canton
 
-Il peut soumettre les manifestations à une autorisation, imposer des
-conditions ainsi que limiter le nombre et la durée des manifestations.
-2
+###### Art. 33 Lieux interdits aux chiens
 
-3
+<sup>1</sup> Les communes peuvent instaurer des lieux interdits aux chiens.
 
-Il peut faire des contrôles par sondage.
+###### Art. 34 Respect des dispositions sur l'hygiène
 
-Il peut obliger les organisateurs de concours et de compétitions sportives
-à procéder à des contrôles antidopage sur les animaux ou demander de
-tels contrôles à la fédération sportive nationale. Les frais sont à la charge
-de l'organisateur.
-4
+<sup>1</sup> Les communes contrôlent sur l'espace public le respect des dispositions sur l'hygiène concernant la détention des chiens et punissent leur violation en tant qu'infraction.
 
-Les concours de chiens de chasse nécessitent une autorisation délivrée
-par le service chargé de la chasse aux conditions exigées par la législation
-y relative.
-5
+###### Art. 35 Chiens errants et perdus
 
-Art. 27
+<sup>1</sup> Lorsqu'un chien errant ou perdu est trouvé, il est pris en charge par la commune. Il doit être restitué à son détenteur. \*
 
-Expositions et publicité au moyen d'animaux
+<sup>2</sup> Si le détenteur ne peut être trouvé dans un délai raisonnable, le chien est amené à un refuge officiel.
 
-Les expositions et la publicité au moyen d'animaux sont soumises à l'autorisation de l'Office vétérinaire cantonal.
-1
+<sup>3</sup> Les frais de prise en charge jusqu'au placement par le refuge officiel sont à la charge de la commune. Si le détenteur est trouvé, il doit s'acquitter de tous les frais. \*
 
-La demande doit être adressée au moins vingt jours avant le début de
-l'exposition ou de l'événement.
-2
+###### Art. 36 Formation de chiens de chasse
 
-4 Chiens
-Art. 28
+<sup>1</sup> Le Service de la chasse, de la pêche et de la faune autorise les terriers artificiels destinés à la formation et à l'examen de chiens terriers ainsi que la construction des parcs à sangliers utilisés pour la formation des chiens autorisés pour chasser cette espèce. Demeurent réservées les autorisations à requérir auprès des autorités compétentes en matière de construction ou d'aménagement du territoire.
 
-Législation fédérale
+<sup>2</sup> Toute manifestation au cours de laquelle des chiens sont entraînés ou testés aux terriers artificiels doit être annoncée au Service de la chasse, de la pêche et de la faune au moins vingt jours avant le début de la manifestation. Celui-ci veille à assurer un contrôle permanent de la manifestation.
 
-Les conditions de détention de chiens, la formation de détenteurs de
-chiens, l'utilisation des chiens comme chiens utilitaires, de compagnie ou
-de laboratoire, les contacts sociaux nécessaires, les conditions de mouvement, le logement, les sols, la manière de traiter les chiens, la formation au
-travail de défense, la formation des chiens de chasse, l'utilisation de
-moyens auxiliaires et d'appareils, la responsabilité des détenteurs et des
-éducateurs de chiens ou de toute autre personne exerçant une activité professionnelle en relation avec les chiens, ainsi que l'annonce des accidents
-sont réglés principalement par la législation fédérale.
-1
+<sup>3</sup> Il peut limiter le nombre de terriers artificiels et de manifestations.
 
-11
+## 4.3 Chiens dangereux ou présentant un comportement problématique
 
-455.1
-La présente loi contient des dispositions d'exécution supplémentaires. Au
-besoin le Conseil d'Etat peut édicter d'autres dispositions d'exécution ou
-déléguer cette compétence à l'Office vétérinaire cantonal pour autant que
-la législation fédérale ne soit pas exhaustive.
-2
+###### Art. 37 Chiens dangereux
 
-4.1 Devoirs du détenteur
-Art. 29
+<sup>1</sup> Les chiens dangereux sont classés en deux catégories:
 
-Identification des chiens
+- a) chiens potentiellement dangereux;
+- b) chiens interdits.
 
-Tout chien âgé de plus de trois mois doit être muni d'une puce électronique. Dans le cas contraire, l'animal peut être saisi par les organes de police.
-1
+<sup>2</sup> Le Conseil d'Etat édicte une liste de races de chiens potentiellement dangereux et de leurs croisements.
 
-Tous les frais inhérents à la puce électronique sont à la charge du déten teur de l'animal.
-2
+<sup>3</sup> Les chiens potentiellement dangereux doivent, en dehors de la sphère privée, toujours être tenus en laisse et munis d'une muselière ou d'un autre accessoire buccal qui empêche ou neutralise en toutes situations les morsures.
 
-Art. 30
+<sup>4</sup> Le Conseil d'Etat peut édicter une liste de races de chiens et de leurs croisements, dont la détention est interdite en Valais.
 
-Obligation de tenir en laisse
+###### Art. 38 Chiens avec un comportement problématique - Annonce et examen obligatoires
 
-Sauf bases légales et décisions contraires des communes, les chiens
-doivent être tenus en laisse:
-1
+<sup>1</sup> Les vétérinaires, les médecins, les responsables des refuges ou de pensions pour animaux, les éducateurs canins et les autorités d'exécution ont l'obligation d'annoncer à l'Office vétérinaire cantonal:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
+- a) tout accident causé par un chien qui a blessé un être humain ou gravement blessé un autre animal;
+- b) tout chien présentant un comportement d'agression supérieur à la norme;
+- c) tout détenteur de chien ne semblant pas garantir une détention sûre et responsable.
 
-dans les localités;
-aux abords des écoles;
-sur les aires publiques de jeux et de sport publics;
-dans les transports publics, dans les gares et aux arrêts;
-sur les lieux publics fréquentés;
-aux abords immédiats des routes à fort trafic ou dépourvues de visibilité;
-à proximité des animaux de rente;
-sur les autres lieux signalés comme visés par une telle obligation.
+<sup>2</sup> Le détenteur du chien doit également annoncer tout accident causé par son propre chien qui a blessé un être humain ou gravement blessé un autre animal.
 
-Partout ailleurs, les chiens doivent être tenus sous contrôle. Il est notam ment interdit de laisser errer des chiens sans surveillance dans les espaces
-publics et sur les parcelles agricoles exploitées. Les chiens utilitaires au
-sens de l'article 69 OPAn sont mis en service selon leur affectation.
-2
+<sup>3</sup> Dès réception d'une annonce d'un chien avec un comportement problématique, l'Office vétérinaire cantonal procède à l'instruction du dossier et à une évaluation du degré de dangerosité du chien. Il peut faire appel à des experts.
 
-Les communes voisines coordonnent leurs prescriptions concernant l'obligation de tenir les chiens en laisse dans les zones de délassement intercommunales.
-3
+<sup>4</sup> Le détenteur dont le chien est désigné par l'Office vétérinaire cantonal comme devant subir un examen a l'obligation d'y soumettre son chien.
 
-12
+<sup>5</sup> A l'issue de la procédure, l'Office vétérinaire cantonal statue et prend, le cas échéant, les mesures nécessaires et appropriées.
 
-455.1
-Les chiens de conduite de troupeaux, les chiens de protection de troupeaux et les chiens de chasse ne sont pas soumis à l'obligation d'être tenus en laisse pendant leur engagement. Seuls sont considérés chiens de
-protection des troupeaux les chiens inscrits comme tels à la banque de
-données centrale.
-4
+<sup>6</sup> En cas de changement d'adresse du détenteur, la commune a l'obligation d'annoncer à la nouvelle commune de domicile toute information relative aux chiens présentant un problème de sécurité publique, notamment ceux qui ont commis une agression envers un être humain.
 
-Art. 31
+###### Art. 39 Chiens avec un comportement problématique - Mesures
 
-Assurance responsabilité civile
+<sup>1</sup> Les communes ou les organes de police prennent, en cas d'agression d'un chien sur un être humain ou lorsque l'animal présente un danger caractérisé pour la sécurité publique, les mesures d'urgence qui s'imposent, notamment le séquestre provisoire et le placement dans un refuge officiel.
 
-Le détenteur du chien doit répondre des dommages causés par son
-chien.
-1
+<sup>2</sup> Lorsqu'un chien présente un comportement d'agression supérieur à la norme, les mesures suivantes peuvent notamment être prises:
 
-Il a l'obligation d'être assuré en responsabilité civile pour son chien. Les
-communes contrôlent le respect de l'obligation d'assurance.
-2
+- a) soumettre le chien à un examen de dépistage des troubles du comportement;
+- b) obliger le détenteur à suivre un cours avec ou sans son chien; l'Office vétérinaire cantonal détermine également le niveau de formation exigé de la part du moniteur canin;
+- c) imposer la tenue en laisse;
+- d) imposer le port de la muselière ou d'un autre accessoire buccal qui empêche ou neutralise en toutes situations les morsures;
+- e) placer temporairement le chien dans une pension chenil ou dans un autre lieu de détention approprié;
+- f) limiter le nombre de chiens dans une détention ou pour un détenteur;
+- g) interdire la détention d'un chien ou sa sélection en élevage;
+- h) ordonner la castration ou la stérilisation du chien;
+- i) séquestrer le chien provisoirement ou définitivement;
+- j) ordonner l'euthanasie du chien, si le comportement du chien est jugé incorrigible.
 
-Art. 32
+<sup>3</sup> Tous les frais d'examens et autres frais résultant de l'application de la présente disposition sont à la charge du détenteur de l'animal.
 
-Excréments canins
+<sup>4</sup> Pour une durée maximale de trois ans, renouvelable, les communes peuvent interdire la détention d'un chien à toute personne qui, malgré un avertissement officiel, ne s'est pas soumise aux prescriptions de la loi. Les frais de pension chenil ou de replacement du chien sont à la charge du détenteur.
 
-Le détenteur du chien a l'obligation de ramasser les excréments de son
-chien sur la voie publique et doit disposer du matériel nécessaire à cet effet.
-1
+###### Art. 40 Prévention
 
-Les communes mettent en place le dispositif nécessaire à la collecte et à
-l'élimination des excréments canins.
-2
+<sup>1</sup> L'Office vétérinaire cantonal encourage la prévention des accidents provoqués par des chiens en collaboration avec le département en charge de l'éducation ou tout autre organisme public ou privé.
 
-4.2 Tâches des communes et du canton
-Art. 33
-1
+# 5 Financement
 
-Lieux interdits aux chiens
+###### Art. 41 Frais
 
-Les communes peuvent instaurer des lieux interdits aux chiens.
+<sup>1</sup> Celui qui provoque une démarche d'une autorité conformément à la législation sur la protection des animaux doit supporter les frais y relatifs, selon l'article 41 LPA.
 
-Art. 34
+###### Art. 42 Perception des émoluments
 
-Respect des dispositions sur l'hygiène
+<sup>1</sup> Un émolument est perçu par les organes d'exécution cantonaux dans le cadre permis par la législation fédérale sur la protection des animaux.
 
-Les communes contrôlent sur l'espace public le respect des dispositions
-sur l'hygiène concernant la détention des chiens et punissent leur violation
-en tant qu'infraction.
-1
+<sup>2</sup> Un émolument est perçu pour:
 
-Art. 35
+- a) les autorisations et les décisions;
+- b) les contrôles ayant donné lieu à contestation;
+- c) les prestations spéciales qui ont occasionné un travail dépassant l'activité officielle ordinaire.
 
-Chiens errants et perdus
+###### Art. 43 Montant des émoluments
 
-Un chien errant ou perdu est pris en charge par la commune. Il doit être
-restitué à son détenteur.
-1
+<sup>1</sup> Les montants des émoluments à percevoir, pour autant que ceux-ci ne soient pas arrêtés par le Conseil fédéral, sont fixés par le Conseil d'Etat, notamment dans le règlement fixant les frais et les indemnités dans le domaine vétérinaire.
 
-Si le détenteur ne peut être trouvé dans un délai raisonnable, le chien est
-amené à un refuge officiel.
-2
+<sup>2</sup> Les émoluments sont uniformes sur tout le territoire du canton.
 
-13
+###### Art. 44 Financement au niveau communal
 
-455.1
-Les frais de prise en charge jusqu'au placement dans le refuge officiel
-sont à la charge de la commune. Si le détenteur est trouvé, il doit s'acquit ter de tous les frais.
-3
+<sup>1</sup> Les frais engendrés par l'application de la législation sur la protection des animaux au niveau communal sont assurés par les revenus provenant de l'impôt sur les chiens.
 
-Art. 36
+<sup>2</sup> La perception de l'impôt sur les chiens est réglée par la législation fiscale cantonale.
 
-Formation de chiens de chasse
+###### Art. 45 Caution
 
-Le Service de la chasse, de la pêche et de la faune autorise les terriers
-artificiels destinés à la formation et à l'examen de chiens terriers ainsi que
-la construction des parcs à sangliers utilisés pour la formation des chiens
-autorisés pour chasser cette espèce. Demeurent réservées les autorisations à requérir auprès des autorités compétentes en matière de construction ou d'aménagement du territoire.
-1
+<sup>1</sup> L'Office vétérinaire cantonal peut exiger une caution lors de la délivrance de l'autorisation de détention professionnelle d'animaux sauvages ou de commerce professionnel d'animaux.
 
-Toute manifestation au cours de laquelle des chiens sont entraînés ou
-testés aux terriers artificiels doit être annoncée au Service de la chasse, de
-la pêche et de la faune au moins vingt jours avant le début de la manifesta tion. Celui-ci veille à assurer un contrôle permanent de la manifestation.
-2
+<sup>2</sup> La caution doit être fournie sous forme de garantie bancaire ou d'assurance.
 
-3
+# 6 Procédure administrative
 
-Il peut limiter le nombre de terriers artificiels et de manifestations.
+###### Art. 46 Décisions
 
-4.3 Chiens dangereux ou présentant un comportement problématique
-Art. 37
-1
+<sup>1</sup> Les mesures administratives et les décisions de droit administratif sont prises par l'autorité d'exécution compétente.
 
-Chiens dangereux
+<sup>2</sup> Les règles générales de procédure et la procédure devant les autorités administratives sont régies par la LPJA.
 
-Les chiens dangereux sont classés en deux catégories:
+###### Art. 47 Procédures de réclamation et de recours devant les autorités administratives
 
-a)
-b)
+<sup>1</sup> Les décisions peuvent faire l'objet d'une réclamation auprès de l'autorité qui a rendu la décision, dans les trente jours dès la notification. L'intéressé est informé dans la décision de son droit de faire réclamation.
 
-chiens potentiellement dangereux;
-chiens interdits.
+<sup>2</sup> Les décisions sur réclamation peuvent faire l'objet d'un recours auprès du Conseil d'Etat, dans les trente jours dès la notification.
 
-Le Conseil d'Etat édicte une liste de races de chiens potentiellement dangereux et de leurs croisements.
-2
+<sup>3</sup> Les procédures de réclamation et de recours sont régies par la LPJA.
 
-Les chiens potentiellement dangereux doivent, en dehors de la sphère privée, toujours être tenus en laisse et munis d'une muselière ou d'un autre
-accessoire buccal qui empêche ou neutralise en toutes situations les morsures.
-3
+###### Art. 48 Procédures de recours devant le Tribunal cantonal
 
-Le Conseil d'Etat peut édicter une liste de races de chiens et de leurs croisements, dont la détention est interdite en Valais.
-4
+<sup>1</sup> Les décisions du Conseil d'Etat peuvent faire l'objet d'un recours de droit administratif auprès du Tribunal cantonal, dans les trente jours dès la notification.
 
-14
+<sup>2</sup> La procédure est régie par la LPJA.
 
-455.1
-Art. 38
+###### Art. 49 Délais spécifiques
 
-Chiens avec un comportement problématique - Annonce et
-examen obligatoires
+<sup>1</sup> En cas de séquestre d'un animal, le délai de réclamation ainsi que les délais de recours devant les autorités administratives et le Tribunal cantonal sont de dix jours, afin d'abréger la période de détention en pension chenil ou en refuge officiel.
 
-Les vétérinaires, les médecins, les responsables des refuges ou de pensions pour animaux, les éducateurs canins et les autorités d'exécution ont
-l'obligation d'annoncer à l'Office vétérinaire cantonal:
-1
+# 7 Dispositions pénales
 
-a)
-b)
-c)
+###### Art. 50 Droit et obligation de dénoncer
 
-tout accident causé par un chien qui a blessé un être humain ou gravement blessé un autre animal;
-tout chien présentant un comportement d'agression supérieur à la
-norme;
-tout détenteur de chien ne semblant pas garantir une détention sûre
-et responsable.
+<sup>1</sup> Les membres des autorités chargées de l'exécution de la législation sur la protection des animaux sont tenus de dénoncer aux autorités compétentes toutes les infractions qu'ils ont constatées dans l'exercice de leurs fonctions ou qui leur ont été annoncées, s'ils ne sont pas eux-mêmes compétents pour les poursuivre.
 
-Le détenteur du chien doit également annoncer tout accident causé par
-son propre chien qui a blessé un être humain ou gravement blessé un
-autre animal.
-2
+<sup>2</sup> Dans les cas de peu de gravité, ils peuvent renoncer à dénoncer les infractions.
 
-Dès réception d'une annonce d'un chien avec un comportement problématique, l'Office vétérinaire cantonal procède à l'instruction du dossier et à
-une évaluation du degré de dangerosité du chien. Il peut faire appel à des
-experts.
-3
+###### Art. 51 Délits de droit fédéral
 
-Le détenteur dont le chien est désigné par l'Office vétérinaire cantonal
-comme devant subir un examen a l'obligation d'y soumettre son chien.
-4
+<sup>1</sup> Les délits de droit fédéral sont punis conformément aux dispositions de la LPA.
 
-A l'issue de la procédure, l'Office vétérinaire cantonal statue et prend, le
-cas échéant, les mesures nécessaires et appropriées.
-5
+<sup>2</sup> Sous réserve de l'article 31 alinéas 2 à 4 LPA, la poursuite et le jugement pénaux incombent aux autorités pénales cantonales. Les compétences sont régies par la LACPP.
 
-En cas de changement d'adresse du détenteur, la commune a l'obligation
-d'annoncer à la nouvelle commune de domicile toute information relative
-aux chiens présentant un problème de sécurité publique, notamment ceux
-qui ont commis une agression envers un être humain.
-6
+<sup>3</sup> La procédure est réglée par le CPP et la LACPP.
 
-Art. 39
+###### Art. 52 Contraventions de droit fédéral
 
-Chiens avec un comportement problématique - Mesures
+<sup>1</sup> Les contraventions de droit fédéral sont punies conformément aux dispositions de la LPA.
 
-Les communes ou les organes de police prennent, en cas d'agression
-d'un chien sur un être humain ou lorsque l'animal présente un danger caractérisé pour la sécurité publique, les mesures d'urgence qui s'imposent,
-notamment le séquestre provisoire et le placement dans un refuge officiel.
-1
+<sup>2</sup> La poursuite et le jugement pénaux incombent à l'Office vétérinaire cantonal, lequel agit en tant qu'autorité pénale compétente en matière de contraventions. Il a les attributions du ministère public.
 
-Lorsqu'un chien présente un comportement d'agression supérieur à la
-norme, les mesures suivantes peuvent notamment être prises:
-2
+<sup>3</sup> La procédure est réglée par le CPP et la LACPP.
 
-a)
+###### Art. 53 Contraventions de droit cantonal
 
-soumettre le chien à un examen de dépistage des troubles du comportement;
+<sup>1</sup> Toute infraction, intentionnelle ou par négligence, aux dispositions d'exécution cantonales concernant la protection des animaux peut être punie d'une amende de 20'000 francs au plus.
 
-15
+<sup>2</sup> Toute infraction, intentionnelle ou par négligence, aux décisions des autorités d'exécution peut être punie d'une amende de 20'000 francs au plus. La décision doit être notifiée sous la menace des peines prévues à l'article 28 LPA et à la présente disposition.
 
-455.1
-b)
+<sup>3</sup> La poursuite et le jugement en matière d'infractions de droit cantonal incombent à l'Office vétérinaire cantonal.
 
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
+<sup>4</sup> La procédure est réglée par les articles 34j et suivants de la LPJA.
 
-obliger le détenteur à suivre un cours avec ou sans son chien; l'Office
-vétérinaire cantonal détermine également le niveau de formation exigé de la part du moniteur canin;
-imposer la tenue en laisse;
-imposer le port de la muselière ou d'un autre accessoire buccal qui
-empêche ou neutralise en toutes situations les morsures;
-placer temporairement le chien dans une pension chenil ou dans un
-autre lieu de détention approprié;
-limiter le nombre de chiens dans une détention ou pour un détenteur;
-interdire la détention d'un chien ou sa sélection en élevage;
-ordonner la castration ou la stérilisation du chien;
-séquestrer le chien provisoirement ou définitivement;
-ordonner l'euthanasie du chien, si le comportement du chien est jugé
-incorrigible.
+###### Art. 54 Contraventions de droit communal
 
-Tous les frais d'examens et autres frais résultant de l'application de la présente disposition sont à la charge du détenteur de l'animal.
-3
+<sup>1</sup> La législation communale peut prévoir des amendes de 10'000 francs au plus pour les contraventions de droit communal.
 
-Pour une durée maximale de trois ans, renouvelable, les communes
-peuvent interdire la détention d'un chien à toute personne qui, malgré un
-avertissement officiel, ne s'est pas soumise aux prescriptions de la loi. Les
-frais de pension chenil ou de replacement du chien sont à la charge du détenteur.
-4
+<sup>2</sup> Les compétences pour la poursuite et le jugement des contraventions de droit communal sont réglées par les règlements communaux. Sauf disposition contraire, le tribunal de police connaît des contraventions de droit communal. Pour l'enquête il peut requérir la collaboration de la police.
 
-Art. 40
+<sup>3</sup> La procédure est réglée par les articles 34j et suivants de la LPJA.
 
-Prévention
+###### Art. 55 Voies de droit
 
-L'Office vétérinaire cantonal encourage la prévention des accidents provoqués par des chiens en collaboration avec le département en charge de
-l'éducation ou tout autre organisme public ou privé.
-1
+<sup>1</sup> En cas d'infractions et contraventions de droit fédéral, les voies de droit sont réglées par le CPP et la LACPP.
 
-5 Financement
-Art. 41
+<sup>2</sup> En cas de contraventions de droit cantonal, les voies de droit sont réglées par la LPJA.
 
-Frais
+<sup>3</sup> En cas de contraventions de droit communal, les voies de droit sont réglées par la LPJA.
 
-Celui qui provoque une démarche d'une autorité conformément à la législation sur la protection des animaux doit supporter les frais y relatifs, selon
-l'article 41 LPA.
-1
+###### Art. 56 Prescription
 
-16
+<sup>1</sup> Pour les contraventions cantonales et communales, l'action pénale se prescrit par cinq ans.
 
-455.1
-Art. 42
+<sup>2</sup> Le délai de prescription pour l'exécution de la peine lors des contraventions est de quatre ans.
 
-Perception des émoluments
+# 8 Dispositions transitoires et finales
 
-Un émolument est perçu par les organes d'exécution cantonaux dans le
-cadre permis par la législation fédérale sur la protection des animaux.
-1
+###### Art. 57 Abrogation
 
-2
+<sup>1</sup> La loi d'application de la loi fédérale sur la protection des animaux du 14 novembre 1984 est abrogée.
 
-Un émolument est perçu pour:
+###### Art. 58 Disposition transitoire
 
-a)
-b)
-c)
+<sup>1</sup> L'ancien droit reste applicable aux procédures en cours.
 
-les autorisations et les décisions;
-les contrôles ayant donné lieu à contestation;
-les prestations spéciales qui ont occasionné un travail dépassant l'activité officielle ordinaire.
+###### Art. 59 Entrée en vigueur
 
-Art. 43
+<sup>1</sup> Les dispositions d'application de la législation fédérale contenues dans la présente loi ne sont pas soumises au référendum facultatif. Les articles 28 à 40 de la présente loi sont soumis au référendum facultatif.
 
-Montant des émoluments
+<sup>2</sup> Le Conseil d'Etat est chargé de l'application de la présente loi.
 
-Les montants des émoluments à percevoir, pour autant que ceux-ci ne
-soient pas arrêtés par le Conseil fédéral, sont fixés par le Conseil d'Etat,
-notamment dans le règlement fixant les frais et les indemnités dans le domaine vétérinaire.
-1
+<sup>3</sup> Il fixe la date d'entrée en vigueur de la présente loi.
 
-2
+RCV BO/Abl. 5/2015, 36/2015
 
-Les émoluments sont uniformes sur tout le territoire du canton.
+# Tableau des modifications par date de décision
 
-Art. 44
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 19.12.2014 | 01.09.2015 | Acte législatif | première version | BO/Abl. 5/2015, 36/2015 |
+| 13.09.2019 | 01.01.2020 | Préambule | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 1 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 1 al. 3 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 5 al. 1, d) | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 5 al. 1, e) | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 5 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 6 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 6 al. 2 | introduit | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 6a | introduit | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 7 al. 1, d) | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 7 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 12 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 12 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 13 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 13 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 15 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 15 al. 3 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 18 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 18 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 18 al. 3 | introduit | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 24 al. 5 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 27 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 28 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 30 al. 4 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 30a | introduit | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 32 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 35 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 35 al. 3 | modifié | RO/AGS 2020-016, 2020-017 |
 
-Financement au niveau communal
+# Tableau des modifications par disposition
 
-Les frais engendrés par l'application de la législation sur la protection des
-animaux au niveau communal sont assurés par les revenus provenant de
-l'impôt sur les chiens.
-1
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 19.12.2014 | 01.09.2015 | première version | BO/Abl. 5/2015, 36/2015 |
+| Préambule | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 1 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 1 al. 3 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 5 al. 1, d) | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 5 al. 1, e) | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 5 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 6 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 6 al. 2 | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-016, 2020-017 |
+| Art. 6a | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-016, 2020-017 |
+| Art. 7 al. 1, d) | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 7 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 12 | 13.09.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 12 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 13 | 13.09.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 13 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 15 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 15 al. 3 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 18 | 13.09.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 18 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 18 al. 3 | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-016, 2020-017 |
+| Art. 24 al. 5 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 27 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 28 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 30 al. 4 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 30a | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-016, 2020-017 |
+| Art. 32 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 35 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 35 al. 3 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
 
-La perception de l'impôt sur les chiens est réglée par la législation fiscale
-cantonale.
-2
-
-Art. 45
-
-Caution
-
-L'Office vétérinaire cantonal peut exiger une caution lors de la délivrance
-de l'autorisation de détention professionnelle d'animaux sauvages ou de
-commerce professionnel d'animaux.
-1
-
-La caution doit être fournie sous forme de garantie bancaire ou d'assurance.
-2
-
-17
-
-455.1
-6 Procédure administrative
-Art. 46
-
-Décisions
-
-Les mesures administratives et les décisions de droit administratif sont
-prises par l'autorité d'exécution compétente.
-1
-
-Les règles générales de procédure et la procédure devant les autorités
-administratives sont régies par la LPJA.
-2
-
-Art. 47
-
-Procédures de réclamation et de recours devant les autorités
-administratives
-
-Les décisions peuvent faire l'objet d'une réclamation auprès de l'autorité
-qui a rendu la décision, dans les trente jours dès la notification. L'intéressé
-est informé dans la décision de son droit de faire réclamation.
-1
-
-Les décisions sur réclamation peuvent faire l'objet d'un recours auprès du
-Conseil d'Etat, dans les trente jours dès la notification.
-2
-
-3
-
-Les procédures de réclamation et de recours sont régies par la LPJA.
-
-Art. 48
-
-Procédures de recours devant le Tribunal cantonal
-
-Les décisions du Conseil d'Etat peuvent faire l'objet d'un recours de droit
-administratif auprès du Tribunal cantonal, dans les trente jours dès la notification.
-1
-
-2
-
-La procédure est régie par la LPJA.
-
-Art. 49
-
-Délais spécifiques
-
-En cas de séquestre d'un animal, le délai de réclamation ainsi que les délais de recours devant les autorités administratives et le Tribunal cantonal
-sont de dix jours, afin d'abréger la période de détention en pension chenil
-ou en refuge officiel.
-1
-
-18
-
-455.1
-7 Dispositions pénales
-Art. 50
-
-Droit et obligation de dénoncer
-
-Les membres des autorités chargées de l'exécution de la législation sur la
-protection des animaux sont tenus de dénoncer aux autorités compétentes
-toutes les infractions qu'ils ont constatées dans l'exercice de leurs fonctions
-ou qui leur ont été annoncées, s'ils ne sont pas eux-mêmes compétents
-pour les poursuivre.
-1
-
-Dans les cas de peu de gravité, ils peuvent renoncer à dénoncer les infractions.
-2
-
-Art. 51
-
-Délits de droit fédéral
-
-Les délits de droit fédéral sont punis conformément aux dispositions de la
-LPA.
-1
-
-Sous réserve de l'article 31 alinéas 2 à 4 LPA, la poursuite et le jugement
-pénaux incombent aux autorités pénales cantonales. Les compétences
-sont régies par la LACPP.
-2
-
-3
-
-La procédure est réglée par le CPP et la LACPP.
-
-Art. 52
-
-Contraventions de droit fédéral
-
-Les contraventions de droit fédéral sont punies conformément aux dispositions de la LPA.
-1
-
-La poursuite et le jugement pénaux incombent à l'Office vétérinaire cantonal, lequel agit en tant qu'autorité pénale compétente en matière de contraventions. Il a les attributions du ministère public.
-2
-
-3
-
-La procédure est réglée par le CPP et la LACPP.
-
-Art. 53
-
-Contraventions de droit cantonal
-
-Toute infraction, intentionnelle ou par négligence, aux dispositions d'exécution cantonales concernant la protection des animaux peut être punie
-d'une amende de 20'000 francs au plus.
-1
-
-Toute infraction, intentionnelle ou par négligence, aux décisions des autorités d'exécution peut être punie d'une amende de 20'000 francs au plus.
-La décision doit être notifiée sous la menace des peines prévues à l'article
-28 LPA et à la présente disposition.
-2
-
-19
-
-455.1
-La poursuite et le jugement en matière d'infractions de droit cantonal incombent à l'Office vétérinaire cantonal.
-3
-
-4
-
-La procédure est réglée par les articles 34j et suivants de la LPJA.
-
-Art. 54
-
-Contraventions de droit communal
-
-La législation communale peut prévoir des amendes de 10'000 francs au
-plus pour les contraventions de droit communal.
-1
-
-Les compétences pour la poursuite et le jugement des contraventions de
-droit communal sont réglées par les règlements communaux. Sauf disposition contraire, le tribunal de police connaît des contraventions de droit com munal. Pour l'enquête il peut requérir la collaboration de la police.
-2
-
-3
-
-La procédure est réglée par les articles 34j et suivants de la LPJA.
-
-Art. 55
-
-Voies de droit
-
-En cas d'infractions et contraventions de droit fédéral, les voies de droit
-sont réglées par le CPP et la LACPP.
-1
-
-En cas de contraventions de droit cantonal, les voies de droit sont réglées
-par la LPJA.
-2
-
-En cas de contraventions de droit communal, les voies de droit sont réglées par la LPJA.
-3
-
-Art. 56
-
-Prescription
-
-Pour les contraventions cantonales et communales, l'action pénale se
-prescrit par cinq ans.
-1
-
-Le délai de prescription pour l'exécution de la peine lors des contraventions est de quatre ans.
-2
-
-8 Dispositions transitoires et finales
-Art. 57
-
-Abrogation
-
-La loi d'application de la loi fédérale sur la protection des animaux du 14
-novembre 1984 est abrogée.
-1
-
-20
-
-455.1
-Art. 58
-1
-
-Disposition transitoire
-
-L'ancien droit reste applicable aux procédures en cours.
-
-Art. 59
-
-Entrée en vigueur
-
-Les dispositions d'application de la législation fédérale contenues dans la
-présente loi ne sont pas soumises au référendum facultatif. Les articles 28
-à 40 de la présente loi sont soumis au référendum facultatif.
-1
-
-2
-
-Le Conseil d'Etat est chargé de l'application de la présente loi.
-
-3
-
-Il fixe la date d'entrée en vigueur de la présente loi.
-
-21
-
-455.1
-
-Tableau des modifications par date de décision
-Décision
-19.12.2014
-
-22
-
-Entrée en
-vigueur
-01.09.2015
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-BO/Abl. 5/2015,
-36/2015
-
-455.1
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-19.12.2014
-
-Entrée en
-vigueur
-01.09.2015
-
-Modification
-
-Source publication
-
-première
-version
-
-BO/Abl. 5/2015,
-36/2015
-
-23
+[^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
