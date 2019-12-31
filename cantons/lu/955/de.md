@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "955"
 title: "Gewerbepolizeigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/955/versions/2666/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/955/versions/3474/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gewerbepolizeigesetz \*
 
 (GPG)
 
-vom 23.01.1995 (Stand 01.01.2011)
+vom 23.01.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -36,7 +36,8 @@ beschliesst:
 - e. das Betreiben von Geschicklichkeitsspielgeräten[^2] und
 - f. \* den Vollzug der bundesrechtlichen Bestimmungen über die Preisbekanntgabe, den Konsumkredit und das Gewerbe der Reisenden,
 - g. \* das gewerbsmässige Einziehen von Forderungen für Dritte,
-- h. \* die Abgabe für Kursäle.
+- h. \* die Abgabe für Kursäle,
+- i. \* das Sexgewerbe.
 
 # 2 Marktwesen
 
@@ -150,6 +151,8 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei[^4] vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
 
+<sup>2</sup> Sie erhebt bei Widerhandlungen gegen die bundesrechtlichen Vorschriften, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen. \*
+
 ###### § 20a \* Konsumkredit
 
 <sup>1</sup> Die gewerbsmässige Gewährung und Vermittlung von Konsumkrediten ist bewilligungspflichtig.
@@ -162,6 +165,8 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei ist zuständig für den Vollzug der bundesrechtlichen Vorschriften über das Gewerbe der Reisenden.
 
+<sup>2</sup> Sie erhebt bei Widerhandlungen gegen die bundesrechtlichen Vorschriften, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen. \*
+
 # 9 Abgaben
 
 ###### § 21 Gebühren
@@ -171,6 +176,8 @@ beschliesst:
 <sup>2</sup> Die Gebühr bemisst sich nach dem Aufwand und nach dem Interesse.
 
 <sup>3</sup> Sie beträgt mindestens 50 und maximal 6000 Franken.
+
+<sup>4</sup> Die Gebühren für Bewilligungen im Sexgewerbe richten sich nach § 29j. \*
 
 ###### § 22 Sondersteuer
 
@@ -260,6 +267,8 @@ beschliesst:
 
 <sup>2</sup> Die Bewilligung kann auch entzogen werden, wenn die Voraussetzungen für den Entzug durch Hilfspersonen oder Angestellte erfüllt werden.
 
+<sup>3</sup> Der Entzug von Bewilligungen im Sexgewerbe richtet sich nach § 29h Absatz 3. \*
+
 ###### § 29 Vollzug
 
 <sup>1</sup> Die Luzerner Polizei vollzieht dieses Gesetz.
@@ -278,20 +287,105 @@ beschliesst:
 
 <sup>3</sup> In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
+# 11a Sexgewerbe \*
+
+###### § 29b \* Bewilligungspflicht
+
+<sup>1</sup> Wer in Räumlichkeiten Sexarbeit anbietet oder Räumlichkeiten für Sexarbeit zur Verfügung stellt, bedarf einer Bewilligung der zuständigen Behörde. Vorbehalten bleiben die Ausnahmen nach § 29c.
+
+<sup>2</sup> Die Bewilligung wird auf die für die Betriebsführung verantwortliche natürliche Person ausgestellt. Wenn keine solche vorhanden ist, tritt die im Mietvertrag als Mieter oder Mieterin bezeichnete Person an deren Stelle. Sind mehrere Personen im Mietvertrag als Mieterinnen oder Mieter bezeichnet, wird die Bewilligung auf den Vermieter oder die Vermieterin der Räumlichkeiten ausgestellt. Gilt für den Vermieter oder die Vermieterin die Ausnahmeregelung nach § 29c, so benötigt der Eigentümer oder die Eigentümerin der Räumlichkeiten eine Bewilligung, sofern für diese nicht ebenfalls eine Ausnahme nach § 29c besteht.
+
+<sup>3</sup> Die räumliche Veränderung, die Vergrösserung oder Verkleinerung sowie die örtliche Verlegung des Sexbetriebs sind ebenfalls bewilligungspflichtig.
+
+###### § 29c \* Ausnahmen von der Bewilligungspflicht
+
+<sup>1</sup> Keine Bewilligung ist erforderlich, wenn höchstens zwei Sexarbeiterinnen oder -arbeiter in derselben Wohneinheit Sexarbeit anbieten.
+
+<sup>2</sup> Ebenfalls keiner Bewilligung bedarf, wer nur eine Wohneinheit höchstens zwei Sexarbeiterinnen oder -arbeitern für Sexarbeit zur Verfügung stellt.
+
+<sup>3</sup> Ein Wechsel der Sexarbeiterinnen und -arbeiter in solchen Wohneinheiten ist frühestens nach einem Monat zulässig.
+
+###### § 29d \* Inhalt und Umfang der Bewilligung
+
+<sup>1</sup> Die Bewilligung kann an Auflagen und Bedingungen geknüpft werden.
+
+<sup>2</sup> Sie ist nicht übertragbar.
+
+<sup>3</sup> Die Bewilligungen nach dem Gastgewerbegesetz vom 15. September 1997[^5] bleiben vorbehalten.
+
+###### § 29e \* Bewilligungsvoraussetzungen
+
+<sup>1</sup> Die Bewilligung wird erteilt, wenn die gesuchstellende Person
+
+- a. handlungsfähig ist,
+- b. über eine Aufenthaltsberechtigung mit Berechtigung zur Erwerbstätigkeit verfügt,
+- c. Gewähr für die einwandfreie Führung des Betriebs bietet, namentlich für die Einhaltung der Ausländergesetzgebung, der Steuergesetzgebung und der sozialversicherungsrechtlichen Bestimmungen, und
+- d. in den letzten fünf Jahren vor Bewilligungserteilung nicht wegen Verbrechen oder Vergehen im Zusammenhang mit der Sexarbeit – wie Menschenhandel oder Förderung der Prostitution – bestraft worden ist.
+
+<sup>2</sup> Eine Bewilligung wird nur erteilt, wenn in den Räumen und Einrichtungen die bau- und feuerpolizeilichen Anforderungen, abgestuft nach Betriebsgrösse, sowie die betrieblichen Mindeststandards eingehalten werden. Der Regierungsrat regelt das Nähere.
+
+###### § 29f \* Pflichten der Bewilligungsinhaberinnen und -inhaber
+
+<sup>1</sup> Bewilligungsinhaberinnen und -inhaber sind zur Aufrechterhaltung von Ruhe und Ordnung im Betrieb und in dessen unmittelbarer Umgebung, zur Wahrung der Selbstbestimmungsrechte der Sexarbeiterinnen und -arbeiter, zur Einhaltung der Ausländergesetzgebung, der Steuergesetzgebung und der sozialversicherungsrechtlichen Bestimmungen sowie der betrieblichen Mindeststandards verpflichtet.
+
+<sup>2</sup> Sie haben sicherzustellen, dass nur volljährige Sexarbeiterinnen und -arbeiter, die über eine Aufenthaltsberechtigung mit Berechtigung zur Erwerbstätigkeit verfügen, im Betrieb arbeiten.
+
+<sup>3</sup> Kundinnen und Kunden, die gegen den Willen des Sexarbeiters oder der Sexarbeiterin ungeschützte sexuelle Handlungen mit erhöhten Gesundheitsrisiken verlangen, sind auf Verlangen des Sexarbeiters oder der Sexarbeiterin aus dem Betrieb wegzuweisen.
+
+###### § 29g \* Kontrolle
+
+<sup>1</sup> Die zuständige Behörde kontrolliert, ob die Betriebe vorschriftsgemäss geführt und die Ausländergesetzgebung, die Steuergesetzgebung und die sozialversicherungsrechtlichen Bestimmungen sowie die betrieblichen Mindeststandards eingehalten werden.
+
+<sup>2</sup> Sie ist befugt, die Betriebsräumlichkeiten und die sich darin aufhaltenden Personen zu kontrollieren. Die Kontrollen dürfen weder verhindert noch erschwert werden.
+
+<sup>3</sup> Bei begründetem Verdacht, dass in Räumlichkeiten unbewilligte Sexarbeit angeboten wird, gilt Absatz 2 sinngemäss.
+
+###### § 29h \* Geltungsdauer der Bewilligung
+
+<sup>1</sup> Die Bewilligung gilt fünf Jahre. Sie kann auf Gesuch hin um jeweils fünf weitere Jahre verlängert werden.
+
+<sup>2</sup> Die Bewilligung erlischt von Gesetzes wegen beim Verzicht oder beim Tod des Bewilligungsinhabers oder der Bewilligungsinhaberin und wenn die Betriebsräume nicht mehr für die Sexarbeit benutzt werden.
+
+<sup>3</sup> Die Bewilligung kann entzogen werden, wenn
+
+- a. die Bewilligungsvoraussetzungen nicht mehr erfüllt sind,
+- b. der Bewilligungsinhaber oder die Bewilligungsinhaberin wegen Verbrechen oder Vergehen im Zusammenhang mit der Sexarbeit bestraft worden ist,
+- c. der Bewilligungsinhaber oder die Bewilligungsinhaberin wiederholt gegen die Pflichten gemäss § 29f verstossen hat.
+
+<sup>4</sup> In dringenden Fällen können vorsorgliche Massnahmen angeordnet werden.
+
+###### § 29i \* Datenbearbeitung
+
+<sup>1</sup> Die im Zusammenhang mit dem Vollzug der Bestimmungen über das Sexgewerbe erhobenen Personendaten werden in einer Datensammlung aufbewahrt, die von den übrigen polizeilichen Datensammlungen getrennt ist. Auf die Datensammlung haben einzig die Angehörigen der Fachgruppe Sexualdelikte und die Dienstchefinnen und -chefs der Kriminalpolizei, die Staatsanwaltschaft sowie die mit der Bewilligung betrauten Personen Zugriff.
+
+<sup>2</sup> Die Daten dürfen nur zur Administration von Bewilligungen, zur Strafverfolgung und zur Verhinderung von Schwarzarbeit eingesehen werden.
+
+<sup>3</sup> Die Bewilligungsdaten sind spätestens nach sieben Jahren seit der Bewilligungserteilung zu löschen, soweit sie nicht für ein Strafverfahren beigezogen wurden oder die Bewilligung nicht verlängert wurde.
+
+<sup>4</sup> Im Übrigen kommen die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^6] zur Anwendung.
+
+###### § 29j \* Gebühren
+
+<sup>1</sup> Die zuständige Behörde erhebt eine nach Betriebsgrösse abgestufte Gebühr für die Erteilung, die Verweigerung und den Entzug der Bewilligung.
+
+<sup>2</sup> Die Gebühr beträgt mindestens 200 und maximal 4000 Franken. Sie hat kostendeckend zu sein.
+
+<sup>3</sup> Im Übrigen sind für die Gebühren die Bestimmungen des Gebührengesetzes vom 14. September 1993[^7] anwendbar.
+
 # 12 Rechtsschutz
 
 ###### § 30 Rechtsmittel
 
-<sup>1</sup> Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrechtspflege[^5] finden Anwendung.
+<sup>1</sup> Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrechtspflege[^8] finden Anwendung.
 
 # 13 Strafbestimmungen
 
 ###### § 31 Strafen
 
-<sup>1</sup> Mit Busse bis 20'000 Franken wird bestraft, wer vorsätzlich oder fahrlässig
+<sup>1</sup> Mit Busse bis 20 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig \*
 
 - a. unvollständige, unwahre oder irreführende Angaben macht, um in den Besitz einer Bewilligung zu gelangen,
-- b. \* ohne Bewilligung eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt (§§ 9, 10, 15, 16, 20a, 23 Abs. 1),
+- b. \* ohne Bewilligung eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt (§§ 9, 10, 15, 16, 20a, 23 Abs. 1, 29b),
 - c. Bedingungen und Auflagen in Bewilligungen nicht beachtet,
 - d. \* Jugendschutzbestimmungen des Regierungsrates missachtet (§ 9a),
 - e. \* die zeitliche Beschränkung missachtet (§ 12),
@@ -299,7 +393,8 @@ beschliesst:
 - g. in einem Spiellokal Alkohol ausschenkt oder konsumiert (§ 13 Abs. 3),
 - h. die Kontrollmarke nicht gut sichtbar am Gerät anbringt (§ 26 Abs. 3) oder
 - i. den Kontrollorganen den Zutritt, die Einsicht in die Bücher und Unterlagen oder die Auskunft verweigert oder unvollständige, unwahre oder irreführende Angaben macht,
-- k. \* einem rechtskräftigen Tätigkeitsverbot nach § 29a zuwiderhandelt.
+- k. \* einem rechtskräftigen Tätigkeitsverbot nach § 29a zuwiderhandelt,
+- l. \* gegen die sexgewerblichen Bewilligungspflichten (§ 29f) verstösst.
 
 <sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Busse bis 40'000 Franken erkannt werden. \*
 
@@ -323,14 +418,14 @@ beschliesst:
 
 # 14 Schlussbestimmungen
 
-###### § 34 Änderung von Erlassen[^6]
+###### § 34 Änderung von Erlassen[^9]
 
 ###### § 35 Aufhebung von Erlassen
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Gesetz betreffend die Handelspolizei vom 30. Januar 1912[^7],
-- b. Gesetz über die gewerbsmässige Vermittlung im Grundstückverkehr vom 7. März 1939[^8].
+- a. Gesetz betreffend die Handelspolizei vom 30. Januar 1912[^10],
+- b. Gesetz über die gewerbsmässige Vermittlung im Grundstückverkehr vom 7. März 1939[^11].
 
 ###### § 36 Übergangsbestimmungen
 
@@ -338,9 +433,11 @@ beschliesst:
 
 <sup>2</sup> Die bei Inkrafttreten dieses Gesetzes von der Gewerbepolizei noch nicht entschiedenen Gesuche und die beim Regierungsrat hängigen Verwaltungsbeschwerden sind nach dem neuen Recht, die hängigen Verwaltungsgerichtsbeschwerden nach dem bisherigen Recht zu entscheiden.
 
+<sup>3</sup> Die bei Inkrafttreten der §§ 29b–29j bereits bestehenden Betriebe des Sexgewerbes müssen innerhalb eines Jahres seit dem Inkrafttreten die Voraussetzungen dieser Bestimmungen erfüllen. \*
+
 ###### § 37 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. April 1995 in Kraft. Es unterliegt dem fakultativen Referendum[^9].
+<sup>1</sup> Das Gesetz tritt am 1. April 1995 in Kraft. Es unterliegt dem fakultativen Referendum[^12].
 
 K 1995 226 | G 1995 81
 
@@ -355,6 +452,8 @@ K 1995 226 | G 1995 81
 | § 1 Abs. 1, f. | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 1 Abs. 1, g. | 22.10.1996 | 01.01.1997 | eingefügt | G 1997 12 |
 | § 1 Abs. 1, h. | 22.11.1999 | 01.04.2000 | eingefügt | G 2000 142 |
+| § 1 Abs. 1, h. | 09.09.2019 | 01.01.2020 | geändert | G 2019-053 |
+| § 1 Abs. 1, i. | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
 | Titel 3 | 03.11.2004 | 01.04.2005 | aufgehoben | G 2005 33 |
 | § 3 | 03.11.2004 | 01.04.2005 | aufgehoben | G 2005 33 |
 | § 4 | 03.11.2004 | 01.04.2005 | aufgehoben | G 2005 33 |
@@ -376,24 +475,43 @@ K 1995 226 | G 1995 81
 | § 19 | 22.11.1999 | 01.04.2000 | aufgehoben | G 2000 142 |
 | Titel 8 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 20 | 03.11.2004 | 01.04.2005 | Titel geändert | G 2005 33 |
+| § 20 Abs. 2 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
 | § 20a | 03.11.2004 | 01.04.2005 | eingefügt | G 2005 33 |
 | § 20b | 03.11.2004 | 01.04.2005 | eingefügt | G 2005 33 |
+| § 20b Abs. 2 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
 | § 21 Abs. 1 | 22.11.1999 | 01.04.2000 | geändert | G 2000 142 |
+| § 21 Abs. 4 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
 | § 22 Abs. 1 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 22 Abs. 2 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 22a | 22.11.1999 | 01.04.2000 | eingefügt | G 2000 142 |
 | § 23 Abs. 1 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 23 Abs. 2, d. | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 26 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 28 Abs. 3 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
 | § 29 Abs. 3 | 10.05.2010 | 01.01.2011 | aufgehoben | G 2010 129 |
 | Titel 11 | 22.10.1996 | 01.01.1997 | eingefügt | G 1997 12 |
 | § 29a | 22.10.1996 | 01.01.1997 | eingefügt | G 1997 12 |
+| Titel 11a | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 29b | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 29c | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 29d | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 29e | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 29f | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 29g | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 29h | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 29i | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 29j | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 31 Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-053 |
 | § 31 Abs. 1, b. | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| § 31 Abs. 1, b. | 09.09.2019 | 01.01.2020 | geändert | G 2019-053 |
 | § 31 Abs. 1, d. | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 31 Abs. 1, e. | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 31 Abs. 1, k. | 22.10.1996 | 01.01.1997 | eingefügt | G 1997 12 |
+| § 31 Abs. 1, k. | 09.09.2019 | 01.01.2020 | geändert | G 2019-053 |
+| § 31 Abs. 1, l. | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
 | § 31 Abs. 2 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
 | § 31 Abs. 6 | 03.11.2004 | 01.04.2005 | eingefügt | G 2005 33 |
+| § 36 Abs. 3 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -445,13 +563,37 @@ K 1995 226 | G 1995 81
 | 11.09.2006 | 01.01.2007 | § 31 Abs. 2 | geändert | G 2006 277 |
 | 19.03.2007 | 01.01.2008 | § 26 Abs. 2 | geändert | G 2007 108 |
 | 10.05.2010 | 01.01.2011 | § 29 Abs. 3 | aufgehoben | G 2010 129 |
+| 09.09.2019 | 01.01.2020 | § 1 Abs. 1, h. | geändert | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 1 Abs. 1, i. | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 20 Abs. 2 | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 20b Abs. 2 | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 21 Abs. 4 | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 28 Abs. 3 | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | Titel 11a | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29b | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29c | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29d | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29e | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29f | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29g | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29h | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29i | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29j | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 31 Abs. 1 | geändert | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 31 Abs. 1, b. | geändert | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 31 Abs. 1, k. | geändert | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 31 Abs. 1, l. | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 36 Abs. 3 | eingefügt | G 2019-053 |
 
 [^1]: GR 1994 527
 [^2]: Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden in den §§ 1, 24, 26 und 27 die Bezeichnungen «Unterhaltungsgerät» beziehungsweise «Spielgerät» durch die Bezeichnung «Geschicklichkeitsspielgerät» ersetzt.
 [^3]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^4]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 20, 20a, 20b, 23, 29, 29a, 31 und 33 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^5]: SRL Nr. 40
-[^6]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^7]: G IX 269 (SRL Nr. 955)
-[^8]: G XII 213 (SRL Nr. 965)
-[^9]: Die Referendumsfrist lief am 31. März 1995 unbenützt ab (K 1995 1061).
+[^5]: SRL Nr. 980
+[^6]: SRL Nr. 38
+[^7]: SRL Nr. 680
+[^8]: SRL Nr. 40
+[^9]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^10]: G IX 269 (SRL Nr. 955)
+[^11]: G XII 213 (SRL Nr. 965)
+[^12]: Die Referendumsfrist lief am 31. März 1995 unbenützt ab (K 1995 1061).
