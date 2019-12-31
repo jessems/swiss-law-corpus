@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "771.2"
 title: "Gesetz über die Strassenverkehrssteuern"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/69353/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/236875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13566"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 771.2
 Gesetz
 über die Strassenverkehrssteuern
-vom 4. Dezember 2008 (Stand 1. Januar 2015)
+vom 4. Dezember 2008 (Stand 1. Januar 2020)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung von Artikel 105 des Strassenverkehrsgesetzes (SVG) vom
 19. Dezember 19581) sowie des Bundesgesetzes über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabegesetz; SVAG)
@@ -70,19 +70,19 @@ Befreiung
 1
 
 Die Personenwagen, die im Zeitpunkt der ersten Inverkehrsetzung der
-besten Effizienzkategorie gemäss der Energieetikette der eidgenössischen Energieverordnung4) zugeordnet sind, sind für 48 Monate ab der
-ersten Inverkehrsetzung zu 100 Prozent von der Verkehrssteuer befreit. *
+besten Effizienzkategorie gemäss der Energieetikette der eidgenössischen Energieverordnung4) zugeordnet sind, sind für 24 Monate ab der
+ersten Inverkehrsetzung zu 50 Prozent von der Verkehrssteuer befreit. *
 2
 
 Die Personenwagen, die im Zeitpunkt der ersten Inverkehrsetzung der
-zweitbesten Effizienzkategorie zugeordnet sind, sind für 36 Monate ab der
-ersten Inverkehrsetzung zu 100 Prozent von der Verkehrssteuer befreit. *
+zweitbesten Effizienzkategorie zugeordnet sind, sind für 24 Monate ab der
+ersten Inverkehrsetzung zu 25 Prozent von der Verkehrssteuer befreit. *
 3
 
 Massgebend für die Befreiung ist während der ganzen Dauer die Effizienzkategorie am Tag der ersten Inverkehrsetzung.
 4
 
-Gewerbliche Motorkarren, Arbeitsmaschinen, Arbeitskarren und landwirtschaftliche Motorfahrzeuge mit Dieselmotoren, die mit einem geschlossenen Partikelfilter ausgerüstet sind, sind für 36 Monate ab der ersten Inverkehrsetzung oder nach einer Umrüstung auf Partikelfilter und deren Abnahme durch die Zulassungsbehörde von der Verkehrssteuer befreit.
+Gewerbliche Motorkarren, Arbeitsmaschinen, Arbeitskarren und landwirtschaftliche Motorfahrzeuge mit Dieselmotoren, die mit einem geschlossenen Partikelfilter ausgerüstet sind, sind für 24 Monate ab der ersten Inverkehrsetzung oder nach einer Umrüstung auf Partikelfilter und deren Abnahme durch die Zulassungsbehörde zu 25 Prozent von der Verkehrssteuer befreit. *
 5
 
 Alle Elektrozweiräder (E-Bikes) sind von der Verkehrssteuer befreit. *
@@ -154,15 +154,15 @@ Ermässigungen
 1
 
 Die Verkehrssteuer wird wie folgt ermässigt:
-a.
-auf 50 Prozent der Normalsteuer für Fahrzeuge mit Hybridantrieb;
+a. * für 24 Monate ab der ersten Inverkehrsetzung auf 50 Prozent der
+Normalsteuer für Fahrzeuge mit Hybridantrieb;
 
 3
 
 771.2
-b. * auf 30 Prozent der Normalsteuer für Fahrzeuge mit Erdgas, Biogas
-oder einem anderen Alternativantrieb beziehungsweise Alternativtreibstoff; ausgenommen sind die Alternativtreibstoffe Bioethanol und
-Biodiesel.
+b. * für 24 Monate ab der ersten Inverkehrsetzung auf 30 Prozent der
+Normalsteuer für Fahrzeuge mit Erdgas, Biogas oder einem anderen
+Alternativantrieb bzw. Alternativtreibstoff; ausgenommen sind die Alternativtreibstoffe Bioethanol und Biodiesel.
 Art. 8
 
 Zuschlag
@@ -170,11 +170,11 @@ Zuschlag
 1
 
 Für Personenwagen, die der schlechtesten Effizienzkategorie gemäss
-Energieetikette der eidgenössischen Energieverordnung 5) zugeordnet
+Energieetikette der eidgenössischen Energieverordnung5) zugeordnet
 sind, ist ein Zuschlag von Fr. 60.– auf der Normalsteuer zu entrichten.
 2
 
-Für Personenwagen, die keiner Effizienzkategorie zugeteilt werden können, ist ebenfalls ein Zuschlag von Fr. 60.– auf der Normalsteuer zu ent richten.
+Für Personenwagen, die keiner Effizienzkategorie zugeteilt werden können, ist ebenfalls ein Zuschlag von Fr. 60.– auf der Normalsteuer zu entrichten.
 Art. 9
 1
 
@@ -286,7 +286,8 @@ Strassenverkehrssteuern
 1
 
 Der nach Abzug des Aufwandes für den Einzug der Strassenverkehrssteuern verbleibende Nettoertrag wird für den Neu- und Ausbau sowie
-den Unterhalt der Kantonsstrassen, für die Aufwendungen der Kantonspolizei, für Massnahmen zur Hebung der Verkehrssicherheit und für die Ver kehrserziehung verwendet.
+den Unterhalt der Kantonsstrassen, für die Aufwendungen der Kantonspolizei, für Massnahmen zur Hebung der Verkehrssicherheit und für die
+Verkehrserziehung verwendet.
 2
 
 Der Kantonsrat setzt alljährlich bei der Beratung des Staatsvoranschlags
@@ -357,7 +358,8 @@ ab dem Inkrafttreten dieses Gesetzes für den Rest der Dauer von zwei
 bzw. drei Jahren.
 2
 
-Für gewerbliche Motorkarren, Arbeitsmaschinen, Arbeitskarren und landwirtschaftliche Motorfahrzeuge mit Dieselmotoren, die mit einem geschlossenen Partikelfilter ausgerüstet sind und in den beiden Jahren vor
+Für gewerbliche Motorkarren, Arbeitsmaschinen, Arbeitskarren und
+landwirtschaftliche Motorfahrzeuge mit Dieselmotoren, die mit einem geschlossenen Partikelfilter ausgerüstet sind und in den beiden Jahren vor
 dem Inkrafttreten dieses Gesetzes erstmals in Verkehr gesetzt oder mit
 einem von der Zulassungsbehörde abgenommenen Partikelfilter ausgerüstet wurden, gilt die Steuerbefreiung nach Art. 3 dieses Gesetzes ab
 dem Inkrafttreten dieses Gesetzes für den Rest der Dauer von drei
@@ -397,15 +399,23 @@ den Strassenverkehr (Strassenverkehrsordnung) vom 21. Juli
 c.
 der Regierungsratsbeschluss über die Besteuerung von
 Motorfahrzeugen des Kantons vom 12. Dezember 197211).
+Art. 21a *
+
+Übergangsbestimmung zum Nachtrag vom 17. Dezember
+2018
+
+1
+
+Die Bestimmungen über die Ermässigungen bzw. Zuschläge zu den
+Verkehrssteuern gelten auch für Fahrzeuge, die vor dem Zeitpunkt des Inkrafttretens des Nachtrags in Verkehr gesetzt worden sind.
 Art. 22
 
 Wirkungsprüfung
 
 1
 
-Das Sicherheits- und Justizdepartement sorgt für eine Wirkungsprüfung
-der Massnahmen nach Art. 3 und 8 dieses Gesetzes und erstattet darüber
-innert fünf Jahren nach Inkrafttreten dem Regierungsrat und dem
+Das Sicherheits- und Sozialdepartement12) sorgt für eine Wirkungsprüfung der Massnahmen nach Art. 3 und 8 dieses Gesetzes und erstattet
+darüber innert fünf Jahren nach Inkrafttreten dem Regierungsrat und dem
 Kantonsrat Bericht.
 Art. 22a *
 
@@ -413,16 +423,9 @@ Evaluation
 
 1
 
-Das Sicherheits- und Justizdepartement überprüft die Wirkung der
+Das Sicherheits- und Sozialdepartement überprüft die Wirkung der
 Massnahmen nach Art. 3 und 8 dieses Gesetzes und erstattet darüber innert fünf Jahren nach Inkrafttreten dieses Nachtrags dem Regierungsrat
 und dem Kantonsrat Bericht.
-Art. 23
-
-Inkrafttreten
-
-1
-
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 12) Es unterliegt dem fakultativen Referendum.
 
 9)
 10)
@@ -434,9 +437,18 @@ Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 12) Es unterliegt
 OGS 1974, 41, OGS 1989, 130, OGS 2001, 83, OGS 2002, 56
 OGS 1974, 42, OGS 1983, 58, OGS 1986, 30, OGS 1989, 134, OGS 1997, 95
 OGS 1974, 43
-Vom Regierungsrat rückwirkend auf 1. Januar 2009 in Kraft gesetzt (OGS 2009, 8)
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die
+Anpassung wurde im ganzen Erlass vorgenommen.
 
 771.2
+Art. 23
+
+Inkrafttreten
+
+1
+
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 13) Es unterliegt dem fakultativen Referendum.
+
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2008, 106, OGS 2009, 4 und 8
 Botschaft und Entwurf des Regierungsrats vom 2. September 2008,
@@ -445,11 +457,17 @@ geändert durch:
 - Nachtrag vom 16. April 2014, in Kraft seit 1. Januar 2015 (OGS 2014,
 31), Botschaft und Entwurf des Regierungsrats vom 4. Februar 2014,
 Kantonsratssitzungen vom 20. März und 16. April 2014 (OGS 2014, 17,
-OGS 2014, 25)
+OGS 2014, 25),
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 51), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen
+vom 5. und 17. Dezember 2018 (22.18.13), in Kraft seit 1. Januar 2020
+(OGS 2019, 9)
 Der Nachtrag vom 14. April 2016 (OGS 2016, 24, OGS 2016, 69) wurde
 an der Volksabstimmung vom 27. November 2016 (OGS 2016, 71 und
 75) abgelehnt.
 
+13)
+
+Vom Regierungsrat rückwirkend auf 1. Januar 2009 in Kraft gesetzt (OGS 2009, 8)
 9
 
 771.2
@@ -471,6 +489,12 @@ Fundstelle
 16.04.2014
 16.04.2014
 16.04.2014
+17.12.2018
+17.12.2018
+17.12.2018
+17.12.2018
+17.12.2018
+17.12.2018
 
 01.01.2009
 01.01.2015
@@ -478,6 +502,12 @@ Fundstelle
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Erlass
 Art. 3 Abs. 1
@@ -485,11 +515,23 @@ Art. 3 Abs. 2
 Art. 3 Abs. 5
 Art. 7 Abs. 1, b.
 Art. 22a
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 4
+Art. 7 Abs. 1, a.
+Art. 7 Abs. 1, b.
+Art. 21a
 
 Erstfassung
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 
@@ -499,6 +541,12 @@ OGS 2014, 17
 OGS 2014, 17
 OGS 2014, 17
 OGS 2014, 17
+OGS 2018, 51
+OGS 2018, 51
+OGS 2018, 51
+OGS 2018, 51
+OGS 2018, 51
+OGS 2018, 51
 
 10
 
@@ -517,37 +565,67 @@ Fundstelle
 
 Erlass
 Art. 3 Abs. 1
+Art. 3 Abs. 1
 Art. 3 Abs. 2
+Art. 3 Abs. 2
+Art. 3 Abs. 4
 Art. 3 Abs. 5
+Art. 7 Abs. 1, a.
 Art. 7 Abs. 1, b.
+Art. 7 Abs. 1, b.
+Art. 21a
 Art. 22a
 
 04.12.2008
 16.04.2014
+17.12.2018
 16.04.2014
+17.12.2018
+17.12.2018
 16.04.2014
+17.12.2018
 16.04.2014
+17.12.2018
+17.12.2018
 16.04.2014
 
 01.01.2009
 01.01.2015
+01.01.2020
 01.01.2015
+01.01.2020
+01.01.2020
 01.01.2015
+01.01.2020
 01.01.2015
+01.01.2020
+01.01.2020
 01.01.2015
 
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
 eingefügt
 
 OGS 2008, 106
 OGS 2014, 17
+OGS 2018, 51
 OGS 2014, 17
+OGS 2018, 51
+OGS 2018, 51
 OGS 2014, 17
+OGS 2018, 51
 OGS 2014, 17
+OGS 2018, 51
+OGS 2018, 51
 OGS 2014, 17
 
 11
