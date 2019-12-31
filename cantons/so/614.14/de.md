@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.14"
 title: "Verordnung über das Abrechnungsverfahren beim Einheitsbezug von Staats- und Gemeindesteuern"
 lang: "de"
-version: "2001-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.14/versions/3401/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.14/versions/4879/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16113"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Abrechnungsverfahren beim Einheitsbezug von Staats- und Gemeindesteuern\*
 
-Vom 03.09.1996 (Stand 01.01.2001)
+Vom 03.09.1996 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 3\* Bezugsprovision
 
-<sup>1</sup> Der Kanton bezieht von den Einwohner- und Kirchgemeinden eine Bezugsprovision von 1% der veranlagten Steueranteile. Sie beträgt im Einzelfall mindestens 10 Franken und höchstens 400 Franken.
+<sup>1</sup> Der Kanton bezieht von den Einwohner- und Kirchgemeinden eine Bezugsprovision von 1% der veranlagten Steueranteile.\*
 
 ###### § 4 Inkrafttreten
 
@@ -56,6 +56,7 @@ GS 93, 1051
 | 08.09.1998 | 01.09.1999 | § 3 | totalrevidiert | - |
 | 08.09.1998 | 01.09.1999 | § 4 Abs. 2 | geändert | - |
 | 04.09.2000 | 01.01.2001 | § 1 Abs. 1 | geändert | - |
+| 29.10.2019 | 01.01.2020 | § 3 Abs. 1 | geändert | GS 2019, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -67,6 +68,7 @@ GS 93, 1051
 | § 1 | 08.09.1998 | 01.09.1999 | totalrevidiert | - |
 | § 1 Abs. 1 | 04.09.2000 | 01.01.2001 | geändert | - |
 | § 3 | 08.09.1998 | 01.09.1999 | totalrevidiert | - |
+| § 3 Abs. 1 | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
 | § 4 Abs. 2 | 08.09.1998 | 01.09.1999 | geändert | - |
 
 [^1]: BGS 614.11
