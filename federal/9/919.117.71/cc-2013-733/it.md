@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/733"
 title: "Ordinanza del 23 ottobre 2013 sui sistemi d'informazione nel campo dell'agricoltura (OSIAgr)"
 short: "OSIAgr"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-733-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-733-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sui sistemi d’informazione nel campo dell’agricoltura
 (OSIAgr)
-del 23 ottobre 2013 (Stato 1° gennaio 2019)
+del 23 ottobre 2013 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 165c capoverso 3 lettera d, 165g, 177 capoverso 1,
@@ -268,8 +268,8 @@ svolti.8
 informatico.
 3 Essi possono delegare l’acquisizione dei dati ai servizi ai quali hanno affidato lo
 
-svolgimento dei controlli in virtù dell’articolo 6 dell’ordinanza del 23 ottobre 20139
-sul coordinamento dei controlli delle aziende agricole (OCoC).
+svolgimento dei controlli secondo l’articolo 7 dell’ordinanza del 31 ottobre 20189
+sul coordinamento dei controlli delle aziende agricole (OCoC).10
 Art. 8
 
 Termini per la registrazione dei dati
@@ -288,10 +288,10 @@ b.
 dati di cui all’articolo 6 lettera d nei settori dell’ambiente, dei pagamenti
 diretti e di altri contributi: entro un mese dal controllo;
 
-c.10 dati di cui all’articolo 6 lettera e: entro un mese dalla loro disponibilità.
+c.11 dati di cui all’articolo 6 lettera e: entro un mese dalla loro disponibilità.
 2 Essi completano tutti i dati di un anno civile di cui all’articolo 6 lettere d ed e entro
 
-il 31 gennaio dell’anno seguente.11
+il 31 gennaio dell’anno seguente.12
 Art. 9
 
 Collegamento ad altri sistemi d’informazione
@@ -304,27 +304,24 @@ Art. 10
 Dati
 
 Il sistema d’informazione geografica (SIG) contiene i seguenti geodati:
+a.
 
 8
 9
 10
 11
+12
 
 4
-
-a.
 
 geodati sui limiti delle zone agricole e sulle zone declive secondo i modelli
 di geodati minimi di cui all’allegato 3 numero 1;
 
-b.
-
-geodati sulle superfici agricole e sul catasto viticolo secondo i modelli di
-geodati minimi di cui all’allegato 3 numero 2;
-
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6157).
 RS 910.15
+Nuovo testo giusta il n. 9 dell’all. 2 all’O del 31 ott. 2018 sul coordinamento dei controlli
+delle aziende agricole, in vigore dal 1° gen. 2020 (RU 2018 4171).
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6157).
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
@@ -332,9 +329,14 @@ Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 201
 
 Sistemi d’informazione nel campo dell’agricoltura. O
 
-c.
-
 919.117.71
+
+b.
+
+geodati sulle superfici agricole e sul catasto viticolo secondo i modelli di
+geodati minimi di cui all’allegato 3 numero 2;
+
+c.
 
 altri geodati a sostegno dell’esecuzione della LAgr di cui all’allegato 3
 numero 3.
@@ -361,7 +363,7 @@ sistemi d’informazione geografica.
 contribuzione.
 3 La trasmissione dei dati avviene secondo i modelli di geodati validi e le prescri-
 
-zioni tecniche dell’UFAG.12
+zioni tecniche dell’UFAG.13
 Art. 13
 
 Collegamento ad altri sistemi d’informazione
@@ -378,8 +380,8 @@ Dati
 Il sistema d’informazione centrale sui trasferimenti di sostanze nutritive
 (HODUFLU) contiene i seguenti dati:
 
-12
 13
+14
 
 a.
 
@@ -394,7 +396,7 @@ c.
 
 i dati sui prodotti e sui quantitativi di sostanze nutritive trasferiti;
 
-d.13
+d.14
 
 l’indicazione se esiste un accordo tra un Cantone e un gestore per l’utilizzo
 di alimenti per animali a tenore ridotto di azoto e fosforo.
@@ -463,7 +465,7 @@ Collegamento di eMapis ad altri sistemi d’informazione
 
 Per la verifica dei dati di cui all’articolo 17 capoverso 2 lettere a e b possono essere
 utilizzati dati provenienti da AGIS.
-Art. 2014
+Art. 2015
 
 Portale Internet Agate
 
@@ -471,7 +473,7 @@ L’UFAG gestisce il portale Internet Agate. Questo mette a disposizione dei suo
 utenti un accesso centralizzato ai sistemi d’informazione di diritto pubblico per
 l’amministrazione dei dati agricoli, al settore veterinario e a garanzia della sicurezza
 alimentare (sistemi collegati).
-14
+15
 
 6
 
@@ -480,13 +482,13 @@ Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 201
 
 Sistemi d’informazione nel campo dell’agricoltura. O
 
-Art. 20a15
+Art. 20a16
 
 919.117.71
 
 Sistema di gestione delle identità del portale Internet Agate
 
-1 Il sistema di gestione delle identità (sistema IAM16) del portale Internet Agate
+1 Il sistema di gestione delle identità (sistema IAM17) del portale Internet Agate
 
 effettua l’autenticazione e l’autorizzazione preliminare di persone, macchine e
 sistemi per il portale Internet Agate e per i sistemi collegati.
@@ -494,12 +496,12 @@ sistemi per il portale Internet Agate e per i sistemi collegati.
 
 a.
 
-gestori ai sensi dell’ordinanza del 7 dicembre 199817 sulla terminologia
+gestori ai sensi dell’ordinanza del 7 dicembre 199818 sulla terminologia
 agricola;
 
 b.
 
-detentori di animali ai sensi dell’ordinanza del 27 giugno 199518 sulle epizoozie;
+detentori di animali ai sensi dell’ordinanza del 27 giugno 199519 sulle epizoozie;
 
 c.
 
@@ -518,7 +520,7 @@ f.
 altre persone, segnatamente consulenti, che su mandato delle persone di cui
 alle lettere a–c sono autorizzate ad accedere a determinati settori.
 
-3 Il trattamento dei dati è retto dall’ordinanza del 19 ottobre 201619 sui sistemi di
+3 Il trattamento dei dati è retto dall’ordinanza del 19 ottobre 201620 sui sistemi di
 
 gestione delle identità e sui servizi di elenchi della Confederazione ed è limitato agli
 attributi dell’utente secondo l’allegato 4.
@@ -538,7 +540,7 @@ fornire un sostegno determinante agli utenti nella gestione o nell’amministraz
 5 Per sistemi d’informazione esterni nel sistema IAM sono registrati nuovi utenti se
 sono necessari alla sua gestione tecnica.
 
-Art. 2120
+Art. 2121
 
 Acquisizione dei dati per il sistema IAM del portale Internet Agate
 
@@ -546,12 +548,12 @@ Acquisizione dei dati per il sistema IAM del portale Internet Agate
 
 lettere a e b da AGIS.
 
-15
 16
 17
 18
 19
 20
+21
 
 Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
 IAM = Identity and Access Management
@@ -571,7 +573,7 @@ Esecuzione della L sull’agricoltura
 
 mente dalle persone interessate o possono essere forniti all’UFAG dai responsabili
 di un sistema collegato.
-Art. 2221
+Art. 2222
 
 Trasmissione di dati dal sistema IAM del portale Internet Agate
 
@@ -585,7 +587,7 @@ sistema IAM.
 
 no ai sensi dell’articolo 20a capoverso 4, a condizione che la persona interessata
 abbia dato il suo consenso.
-Art. 22a22
+Art. 22a23
 Art. 23
 
 Sistema di supporto decisionale
@@ -634,8 +636,8 @@ i formati dei dati per la loro trasmissione.
 2 Nei settori non di competenza dell’UFAG, gli uffici federali competenti mettono le
 
 proprie istruzioni a disposizione in linea.
-21
 22
+23
 
 8
 
@@ -676,7 +678,7 @@ della formazione e della ricerca, l’Ufficio federale dell’informatica e dell
 e all’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) nello sviluppo dei sistemi. Essi mettono a disposizione le necessarie infrastrutture e sono
 responsabili del funzionamento sicuro dei sistemi d’informazione e del Servizio di
 calcolo dei contributi (SCC) di cui all’articolo 114 dell’ordinanza del 23 ottobre
-201323 sui pagamenti diretti (OPD).
+201324 sui pagamenti diretti (OPD).
 Art. 27
 
 Pubblicazione di dati
@@ -694,13 +696,13 @@ territorio nazionale e ai rispettivi istituti di ricerca in forma pseudonima. La
 colo 185 capoversi 1bis e 1ter LAgr, su richiesta l’UFAG può comunicare alle scuole
 universitarie sul territorio nazionale e ai rispettivi istituti di ricerca gli indirizzi o i
 contatti dei gestori. La comunicazione a terzi è possibile se questi operano su mandato dell’UFAG.
-4 ...24
+4 ...25
 5 L’UFAG e l’USAV possono, con il consenso del gestore, mettere a disposizione
 per controlli di diritto privato i dati aziendali e strutturali di cui all’allegato 1 numeri
 1 e 2, i dati sui controlli di cui all’allegato 2 numeri 2.1, 2.2 e 2.4 e i geodati di cui
 all’allegato 3.
-23
 24
+25
 
 RS 910.13
 Abrogato dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4279).
@@ -715,18 +717,18 @@ Esecuzione della L sull’agricoltura
 
 sistemi d’informazione nel campo dell’agricoltura di cui all’articolo 1 capoverso 1
 lettere a–d possono rendere accessibili o comunicare dati non particolarmente degni
-di protezione solo se previsto dal diritto federale o da un accordo internazionale.25
+di protezione solo se previsto dal diritto federale o da un accordo internazionale.26
 7 Per la pubblicazione dei dati sui controlli di cui all’articolo 6 lettera d provenienti
 
 dai settori della sicurezza alimentare, della salute degli animali e della protezione
-degli animali, di competenza dell’USAV, si applicano gli articoli 22–24 dell’ordinanza del 6 giugno 201426 concernente i sistemi d’informazione per il servizio
-veterinario pubblico.27
+degli animali, di competenza dell’USAV, si applicano gli articoli 22–24 dell’ordinanza del 6 giugno 201427 concernente i sistemi d’informazione per il servizio
+veterinario pubblico.28
 8 L’UFAG può rendere opportunamente accessibili l’indirizzo del gestore, i numeri
 
 d’identificazione e l’appartenenza territoriale agli enti incaricati dell’esecuzione
-dell’ordinanza del 25 maggio 201128 sulle designazioni «montagna» e «alpe», in
-particolare agli enti di certificazione secondo l’ordinanza del 17 giugno 199629
-sull’accreditamento e sulla designazione.30
+dell’ordinanza del 25 maggio 201129 sulle designazioni «montagna» e «alpe», in
+particolare agli enti di certificazione secondo l’ordinanza del 17 giugno 199630
+sull’accreditamento e sulla designazione.31
 9 Su richiesta, può rendere accessibili online a terzi, come indicato di seguito, i dati
 
 secondo gli articoli 2, 6 – tranne i dati di cui all’articolo 6 lettera e – nonché 14 se vi
@@ -741,7 +743,7 @@ b.
 gestori di altri sistemi d’informazione non raggiungibili tramite il portale
 Internet Agate che consentono un accesso elettronico ai propri dati al gestore
 o al detentore di animali e così facendo gli forniscono un sostegno nella
-gestione dell’azienda o nella detenzione di animali.31
+gestione dell’azienda o nella detenzione di animali.32
 
 Art. 28
 
@@ -765,13 +767,13 @@ altri dati: 30 anni.
 responsabile dell’acquisizione per 20 anni dopo la liquidazione.
 4 I dati anonimizzati possono essere conservati oltre i limiti di cui al capoverso 2.
 
-25
 26
 27
 28
 29
 30
 31
+32
 
 10
 
@@ -798,12 +800,12 @@ Art. 29
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 dicembre 199832 sui dati agricoli è abrogata.
+L’ordinanza del 7 dicembre 199833 sui dati agricoli è abrogata.
 Art. 30
 
 Modifica di altri atti normativi
 
-... 33
+... 34
 Art. 31
 
 Disposizioni transitorie
@@ -813,7 +815,7 @@ Disposizioni transitorie
 è il 30 settembre 2014.
 2 I dati di cui all’articolo 11 capoversi 2 e 3 devono essere acquisiti dal momento
 
-della realizzazione dei modelli di geodati da parte del rispettivo Cantone conformemente all’ordinanza del 21 maggio 2008 (OGI)34 sulla geoinformazione, ma al più
+della realizzazione dei modelli di geodati da parte del rispettivo Cantone conformemente all’ordinanza del 21 maggio 2008 (OGI)35 sulla geoinformazione, ma al più
 tardi entro il 1° giugno 2017.
 Art. 32
 
@@ -822,10 +824,10 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2014.
 2 Gli articoli 17–19 entrano in vigore il 1° luglio 2015.
 
-32
-
 33
+
 34
+35
 
 [RU 1999 540, 2000 1492, 2001 3554, 2003 3687 all. n. II 5 4963, 2006 897, 2007 141
 art. 12 6443, 2008 3857, 2010 2551 5885, 2011 5297 all. 2 n. 9 5453 all. 2 n. II 5, 2012
@@ -839,7 +841,7 @@ RS 510.620
 
 Esecuzione della L sull’agricoltura
 
-Allegato 135
+Allegato 136
 (art. 2, 6 lett. a–c, 13, 14 lett. a, 27 cpv. 5)
 
 1. Dati aziendali
@@ -935,7 +937,7 @@ Altre superfici all’interno della superficie agricola utile
 
 Superfici fuori della superficie agricola utile
 
-35
+36
 
 12
 
@@ -957,7 +959,7 @@ Informazioni sugli animali
 
 Animali tenuti per categoria di animali (per classe di età o di peso), inclusi
 api e animali acquatici (effettivo medio ed effettivi del giorno di riferimento
-secondo l’articolo 108 dell’OPD36)
+secondo l’articolo 108 dell’OPD37)
 
 2.2.2
 
@@ -1029,7 +1031,7 @@ riduzione secondo l’OPD
 
 Restituzioni e versamenti di contributi degli anni precedenti in franchi
 
-36
+37
 
 RS 910.13
 
@@ -1039,15 +1041,15 @@ RS 910.13
 
 Esecuzione della L sull’agricoltura
 
-Allegato 237
+Allegato 238
 (art. 6 lett. d–f, 27 cpv. 5)
 
 Dati sui controlli
 1
 
-Dati di base del controllo nel campo d’applicazione dell’OCoC38
+Dati di base del controllo nel campo d’applicazione dell’OCoC39
 e delle ordinanze di cui all’art. 2 cpv. 4 dell’ordinanza
-del 16 dicembre 201639 sul piano di controllo nazionale
+del 16 dicembre 201640 sul piano di controllo nazionale
 della catena alimentare e degli oggetti d’uso (OPCN)
 
 1.1
@@ -1096,7 +1098,7 @@ Elementi di una rubrica di controllo non controllati e inesatti
 
 Informazioni concernenti misure amministrative e procedure
 penali nel campo d’applicazione dell’OCoC e la produzione
-primaria vegetale secondo l’ordinanza del 23 novembre 200540
+primaria vegetale secondo l’ordinanza del 23 novembre 200541
 concernente la produzione primaria
 
 3.1
@@ -1108,10 +1110,10 @@ Misure amministrative generali
 Riduzioni di contributi in franchi o in punti nonché restituzioni di contributi
 in franchi
 
-37
 38
 39
 40
+41
 
 14
 
@@ -1124,18 +1126,18 @@ RS 916.020
 
 Sistemi d’informazione nel campo dell’agricoltura. O
 
-Allegato 341
+Allegato 342
 (art. 10, 27 cpv. 5)
 
 Geodati
 1
 
 Geodati sui limiti delle zone agricole e sulle zone declive secondo
-l’allegato 1 dell’OGI42
+l’allegato 1 dell’OGI43
 
 1.1
 
-Limiti delle zone agricole di cui all’ordinanza del 7 dicembre 199843 sulle
+Limiti delle zone agricole di cui all’ordinanza del 7 dicembre 199844 sulle
 zone agricole (149.1)
 
 1.2
@@ -1214,9 +1216,9 @@ topografia
 
 Carta del rischio d’erosione
 
-41
 42
 43
+44
 
 Aggiornato dal n. II dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4581).
 RS 510.620
@@ -1228,7 +1230,7 @@ RS 912.1
 
 Esecuzione della L sull’agricoltura
 
-Allegato 444
+Allegato 445
 (art. 20 cpv. 2)
 
 Dati utente in Agate
@@ -1297,7 +1299,7 @@ Organizzazione o Ufficio
 Diritti di accesso generali o specifici secondo il sistema
 d’informazione
 
-44
+45
 
 16
 
