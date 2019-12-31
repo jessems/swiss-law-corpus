@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.3"
 title: "Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/94891/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/94893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18796"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetz
 obligatorischen Schulzeit und der allgemeinen
 Mittelschule und Berufsfachschule
 (GBOS)
-vom 14.09.2011 (Stand 01.01.2018)
+vom 14.09.2011 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der
@@ -27,6 +27,7 @@ verordnet:
 
 1 Allgemeine Bestimmungen
 1.1 Personal
+1.1.1 Allgemeine Bestimmungen *
 Art. 1
 
 Geltungsbereich
@@ -35,6 +36,11 @@ Das vorliegende Gesetz regelt, unter Vorbehalt von Sonderbestimmungen, die Besol
 der allgemeinen Mittelschule und Berufsfachschule.
 1
 
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+405.3
 Art. 2
 
 Jährliches Gehalt
@@ -44,11 +50,6 @@ verfügt, entspricht der Besoldungstabelle der Funktionen, die integrierender
 Bestandteil des vorliegenden Gesetzes ist (Anhang 1).
 1
 
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-405.3
 Das Gehalt des in Kapitel 3 des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule
 (nachstehend: Gesetz über das Lehrpersonal) genannten Personals und
 das Gehalt der Lehrpersonen, welche die im vorangehenden Absatz erwähnten Bedingungen nicht erfüllen, wird durch die Verordnung geregelt.
@@ -198,41 +199,138 @@ Der Staat versichert die Lehrpersonen gegen Unfallrisiken im Sinne des
 Bundesgesetzes über die Unfallversicherung (UVG).
 2
 
+1.1.2 Berufliche Vorsorge *
 Art. 12
 
 Berufliche Vorsorge
 
-Das dem vorliegenden Gesetz unterstellte Personal ist bei der PKWAL
-versichert. Sonderfälle bleiben vorbehalten.
+Das dem vorliegenden Gesetz unterstellte Personal ist gegen die
+wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der PKWAL versichert. *
 1
 
-Art. 13
-
-AHV-Altersgrenze
-
-Als Altersgrenze, bis zu welcher angestellte Lehrpersonen ihre berufliche
-Tätigkeit ausüben können, gilt grundsätzlich die von der AHV festgelegte Altersgrenze. In gegenseitigem Einverständnis zwischen der Lehrperson und
-der zuständigen Behörde kann das Dienstverhältnis über das AHV-Alter
-hinaus verlängert werden.
-1
-
-Die effektive Auflösung des Dienstverhältnisses findet grundsätzlich am
-Ende des Monats statt, in dem die Lehrperson ihre Altersgrenze erreicht.
+Vorbehalten bleiben spezialgesetzliche Bestimmungen, sowie die im Gesetz PKWAL vorgesehenen Übergangsbestimmungen. *
 2
+
+Art. 12a * Massgebendes Gehalt
+Das massgebende Jahresgehalt der monatlich entlöhnten Lehrpersonen
+besteht aus dem Grundgehalt und den allfälligen Erfahrungsanteilen. Der
+13. Monatslohn ist nicht versichert.
+1
 
 4
 
 405.3
-Die zuständige Behörde und die während des Schuljahres von der Altersgrenze betroffene Lehrperson können vereinbaren, dass das Dienstverhältnis bis zum Ende des Schuljahres verlängert wird.
+Das massgebende Jahresgehalt der nicht monatlich entlöhnten Lehrpersonen besteht aus dem ausbezahlten Bruttogehalt. Der 13. Monatslohn
+und allfällige Gratifikationen sind nicht versichert.
+2
+
+Art. 12b * Versichertes Gehalt
+Das versicherte Gehalt entspricht dem massgebenden Gehalt abzüglich
+eines Koordinationsbetrages.
+1
+
+Der Koordinationsbetrag entspricht 15 Prozent des massgebenden Gehaltes.
+2
+
+Das versicherte Gehalt dient als Basis für die Festlegung der Beiträge und
+Leistungen. Für die nicht monatlich entlöhnten Lehrpersonen werden die
+Beiträge auf Basis des ausbezahlten Bruttogehalts abzüglich eines Koordinationsbetrages von 15 Prozent berechnet. Für letztere entspricht das versicherte Jahresgehalt der Kumulation der ausbezahlten Bruttogehälter der
+letzten 12 Monate, abzüglich des Koordinationsfaktors. Diese Bestimmung
+findet analoge Anwendung auf die variablen Bestandteile des Gehalts.
 3
 
-Für die in Absatz 3 geregelten Fälle wird die Besoldung der Lehrperson
-um die Höhe der von der Vorsorgekasse ausbezahlten Rente gekürzt und
-dies ab ihrer ersten Auszahlung. Die Vorsorgekasse informiert die zuständige Dienststelle des Departements und die Kantonale Finanzverwaltung
-über die Auszahlung und deren Höhe. Die AHV-Rente steht der betroffenen
-Lehrperson zu.
+Das versicherte Gehalt wird an jede Änderung des massgebenden Gehalts angepasst.
 4
 
+Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen auf
+dem Verordnungswege.
+5
+
+Art. 12c * Referenzrentenalter
+Das Referenzrentenalter für sämtliche Lehrpersonen entspricht dem gesetzlichen AHV-Rentenalter.
+1
+
+Art. 12d * Flexibles Rentenalter
+Der Staat Wallis bietet den Lehrpersonen die Möglichkeit eines flexiblen
+Rentenalters zwischen 58 und 70 Jahren an.
+1
+
+Der Staatsrat kann auf dem Verordnungswege die Ausführungsbestimmungen für die Einführung des flexiblen Rentenalters festlegen.
+2
+
+Art. 12e * Beginn einer möglichen Mitgliedschaft bei der Vorsorgeeinrichtung
+Der Staatsrat legt in einer Verordnung fest, ab welchem Zeitpunkt das
+Lehrpersonal frühestens bei seiner beruflichen Vorsorgeeinrichtung versichert werden kann.
+1
+
+5
+
+405.3
+Art. 12f *
+
+Finanzierung der Vorsorge
+
+Die Arbeitgeberbeiträge für die Altersvorsorge, die Risikoversicherung und
+die Deckung der administrativen Kosten der PKWAL machen insgesamt
+mindestens 13 Prozent und höchstens 15,5 Prozent der versicherbaren
+Lohnsumme aus. Ihre Höhe richtet sich nach den 57 Prozent der Finanzierung der Beiträge zulasten des Staates Wallis, der Risikostruktur und der
+Altersstruktur der Lehrpersonen, den langfristigen Ertragsaussichten, der
+Änderung des technischen Zinssatzes und des Umwandlungssatzes sowie
+der Wirtschaftslage des Staates Wallis.
+1
+
+Die Versicherten der OPK erhalten die Möglichkeit, aus mindestens drei
+verschiedenen Sparmodellen auszuwählen. Durch höhere Sparbeiträge
+können sie ihre Altersgutschriften verbessern. Die zusätzlichen Sparbeiträge gehen ausschliesslich zu Lasten des Arbeitnehmers.
+2
+
+Art. 12g * AHV-Überbrückungsrenten und ihre Finanzierung
+Für den Fall, dass der Rücktritt vor dem Referenzrentenalter angetreten
+wird, ist eine AHV-Überbrückungsrente vorgesehen.
+1
+
+Der maximale globale Grenzbetrag der AHV-Überbrückungsrente, der für
+den Finanzierungsanteil des Arbeitgebers im Sinne von Absatz 3 massgebend ist, entspricht bei einer Mitgliedschaftsdauer von mindestens 20
+Jahren bei der PKWAL für alle Lehrpersonen 3 jährlichen maximalen AHVRenten.
+2
+
+Innerhalb dieser Begrenzung wird die Finanzierung der AHV-Überbrückungsrente paritätisch zu je 50 Prozent durch den Arbeitgeber und 50
+Prozent durch die Lehrperson sichergestellt.
+3
+
+Art. 13 *
+
+…
+
+Art. 13a * Herabsetzung des Beschäftigungsgrads
+Der Staatsrat sieht auf dem Verordnungsweg die Möglichkeit und die Bedingungen, insbesondere die maximale Dauer, vor, dass eine Lehrperson,
+ab Beginn des flexiblen Rentenalters, auf Gesuch hin die Anzahl wöchentlicher Unterrichtslektionen um 20 Prozent, höchstens aber um sechs wöchentliche Unterrichtslektionen, herabsetzen kann.
+1
+
+Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung zur Folge.
+2
+
+6
+
+405.3
+Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrads die Bezahlung der Arbeitgeber- und Arbeitnehmerbeiträge an die
+berufliche Vorsorge, um das versicherte Gehalt auf dem früheren Stand
+beizubehalten.
+3
+
+Art. 13b * Herabsetzung des Beschäftigungsgrads ohne Gehaltskürzung
+Der Staatsrat kann in der Verordnung die Bedingungen, insbesondere die
+maximale Dauer, festlegen, die es den Lehrpersonen erlauben, den Beschäftigungsgrad ohne Gehaltskürzung herabzusetzen.
+1
+
+Art. 13c * Kapitalabfindung
+Der Staatsrat kann auf dem Verordnungsweg die Auszahlung einer Kapitalabfindung an Lehrpersonen bei vorzeitiger Pensionierung beschliessen.
+1
+
+Die Höhe dieser Abfindung darf das versicherte Jahresgehalt nicht übersteigen.
+2
+
+1.1.3 Klassifikationskommission *
 Art. 14
 
 Klassifikationskommission - Zusammensetzung und Auftrag
@@ -264,6 +362,9 @@ Ein Vertreter der Kantonalen Finanzverwaltung amtet als Mitglied mit beratender 
 
 Das Sekretariat der Kommission wird vom Departement geführt.
 
+7
+
+405.3
 Die Kommission überwacht die Entwicklung der verschiedenen Lehrerkategorien in Bezug auf:
 5
 
@@ -282,9 +383,8 @@ und der Kategorien, die nicht in der Lohntabelle aufgeführt sind.
 Die Kommission unterbreitet ihre Vorschläge zur Änderung der Besoldungstabelle dem Staatsrat, der sie prüft und dem Grossen Rat unterbreitet.
 7
 
-5
-
-405.3
+1.1.4 Besoldung bei Krankheit, Unfall, Mutterschaft, Adoption,
+obligatorischer Dienstpflicht und im Todesfall *
 Art. 15
 
 Besoldung bei Krankheit, Unfall, Mutterschaft, Adoption, obligatorischer Dienstpflicht
@@ -315,45 +415,22 @@ In allen anderen Fällen wird die Bezahlung des Gehalts bis zum Ende des
 laufenden Monats fortgesetzt.
 2
 
-Art. 17
+Art. 17 *
 
-Herabsetzung des Beschäftigungsgrads
+8
 
-Der Staatsrat sieht auf dem Verordnungsweg die Möglichkeit und die Bedingungen vor, dass die Lehrperson auf ihr Gesuch hin die Anzahl wöchentlicher Unterrichtslektionen in den letzten fünf Jahren vor Erreichen des ordentlichen statutarischen Pensionsalters, also bis 62-jährig, um 20 Prozent,
-höchstens aber um sechs wöchentliche Unterrichtslektionen, herabsetzen
-kann.
-1
-
-Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung zur Folge.
-2
-
-Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrads die Bezahlung der Arbeitgeber- und Arbeitnehmerbeiträge an die
-berufliche Vorsorge, um das versicherte Gehalt auf dem früheren Stand
-beizubehalten.
-3
-
-Art. 18
-
-Herabsetzung des Beschäftigungsgrads ohne Gehaltskürzung
-
-Der Staatsrat kann in der Verordnung die Bedingungen festlegen, die es
-den Lehrpersonen erlauben, den Beschäftigungsgrad ohne Gehaltskürzung
-herabzusetzen.
-1
-
-6
+…
 
 405.3
-Art. 19
+Art. 18 *
 
-Kapitalabfindung
+…
 
-Der Staatsrat kann auf dem Verordnungsweg die Auszahlung einer Kapitalabfindung an Lehrpersonen bei vorzeitiger Pensionierung beschliessen.
-1
+Art. 19 *
 
-Die Höhe dieser Abfindung darf das versicherte Jahresgehalt nicht übersteigen.
-2
+…
 
+1.1.5 Öffentliches Amt und besondere Ereignisse *
 Art. 20
 
 Öffentliches Amt
@@ -404,7 +481,7 @@ Vor- und Nachbearbeitungszeit,
 3.
 Zeit für den Abschluss und die Planung des Schuljahres;
 
-7
+9
 
 405.3
 b)
@@ -457,7 +534,7 @@ a)
 
 b)
 
-8
+10
 
 das vollständige Mandat in den drei vom Gesetz über das Lehrpersonal vorgesehenen Tätigkeitsbereichen erfüllen, namentlich:
 1.
@@ -519,7 +596,7 @@ Grundsätzlich entspricht die Unterrichtszeit in Anwesenheit der Schüler 33
 wöchentlichen Unterrichtslektionen. *
 1
 
-9
+11
 
 405.3
 Lehrpersonen, deren wöchentlicher Stundenplan über jenem der Schüler
@@ -565,7 +642,7 @@ Die Unterrichtszeit in Anwesenheit der Schüler entspricht 23 wöchentlichen Unt
 Für die Sportlehrer entspricht die Unterrichtszeit in Anwesenheit der Schüler 26 wöchentlichen Unterrichtslektionen. *
 2
 
-10
+12
 
 405.3
 Art. 33
@@ -615,7 +692,7 @@ finanzielle Entschädigung.
 In ganz besonderen Fällen kann das Departement eine flexiblere Anwendung des Mehrjahresdurchschnitts bewilligen.
 3
 
-11
+13
 
 405.3
 Art. 36
@@ -669,7 +746,7 @@ Tagen nach abgeschlossener obligatorischer oder freiwilliger Dienstpflicht
 die Meldekarte für Lohnausfallentschädigung zustellen.
 2
 
-12
+14
 
 405.3
 Art. 40
@@ -725,7 +802,7 @@ Die Berechnung der Schuldirektionszeit setzt sich aus mehreren Kriterien
 Betreuung der Kinder mit Stützunterricht und/oder Schülerhilfe usw.) zusammen.
 1
 
-13
+15
 
 405.3
 Die Verordnung über die Schuldirektionen legt die Modalitäten betreffend
@@ -771,7 +848,7 @@ der Primar-, Orientierungs- und Mittelschulen vom 12. November 1982.
 Art. 48
 1
 
-14
+16
 
 Übergangsbestimmungen
 
@@ -858,7 +935,7 @@ Fr. 83'656
 
 23
 
-15
+17
 
 405.3
 Stufe
@@ -954,7 +1031,7 @@ Fr. 130'477
 
 Stufe
 
-16
+18
 
 405.3
 Stufe
@@ -1038,7 +1115,7 @@ Fr. 78'277
 
 Fr. 113'502
 
-17
+19
 
 405.3
 Stufe
@@ -1106,7 +1183,7 @@ Fr. 106'981
 Sekundarstu- Eidgenössife 1 (OS)
 scher Fachausweis
 
-18
+20
 
 19
 
@@ -1152,7 +1229,7 @@ Fr. 95'864
 
 3
 
-19
+21
 
 405.3
 Stufe
@@ -1248,7 +1325,7 @@ Fr. 87'963
 
 Fr. 127'547
 
-20
+22
 
 10
 
@@ -1336,7 +1413,7 @@ Fr. 80'158
 
 Fr. 116'229
 
-21
+23
 
 405.3
 Stufe
@@ -1414,7 +1491,7 @@ Fr. 139'283
 
 4
 
-22
+24
 
 405.3
 Stufe
@@ -1495,7 +1572,7 @@ Lohnklasse
 
 29
 
-23
+25
 
 405.3
 Stufe
@@ -1537,7 +1614,7 @@ Fr. 155'294
 
 Referenz Jahr 2010
 
-24
+26
 
 Lohnklasse
 
@@ -1662,6 +1739,102 @@ Art. 48 Abs. 2
 
 aufgehoben
 
+14.12.2018
+
+01.01.2020
+
+Titel 1.1.1
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Titel 1.1.2
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 12 Abs. 1
+
+geändert
+
+14.12.2018
+
+01.01.2020
+
+Art. 12 Abs. 2
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 12a
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 12b
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 12c
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 12d
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 12e
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 12f
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 12g
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 13
+
+aufgehoben
+
 Quelle Publikation
 BO/Abl. 38/2011
 BO/Abl. 15/2014
@@ -1691,30 +1864,321 @@ BO/Abl. 49/2016,
 34/2017
 BO/Abl. 49/2016,
 34/2017
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
 
-25
+27
+
+405.3
+Beschluss
+14.12.2018
+
+Inkrafttreten
+01.01.2020
+
+Element
+Art. 13a
+
+Änderung
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 13b
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 13c
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Titel 1.1.3
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Titel 1.1.4
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 17
+
+aufgehoben
+
+14.12.2018
+
+01.01.2020
+
+Art. 18
+
+aufgehoben
+
+14.12.2018
+
+01.01.2020
+
+Art. 19
+
+aufgehoben
+
+14.12.2018
+
+01.01.2020
+
+Titel 1.1.5
+
+eingefügt
+
+28
+
+Quelle Publikation
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
 
 405.3
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Art. 3a
-Art. 3a
+Titel 1.1.1
 
 Beschluss
 14.09.2011
-12.03.2014
-10.11.2016
+14.12.2018
 
 Inkrafttreten
 01.09.2012
-01.09.2015
-01.01.2018
+01.01.2020
 
 Änderung
 Erstfassung
 eingefügt
+
+Art. 3a
+Art. 3a
+
+12.03.2014
+10.11.2016
+
+01.09.2015
+01.01.2018
+
+eingefügt
+eingefügt
+
+Titel 1.1.2
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 12 Abs. 1
+
+14.12.2018
+
+01.01.2020
+
+geändert
+
+Art. 12 Abs. 2
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 12a
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 12b
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 12c
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 12d
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 12e
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 12f
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 12g
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 13
+
+14.12.2018
+
+01.01.2020
+
+aufgehoben
+
+Art. 13a
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 13b
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 13c
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Titel 1.1.3
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Titel 1.1.4
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 17
+
+14.12.2018
+
+01.01.2020
+
+aufgehoben
+
+Art. 18
+
+14.12.2018
+
+01.01.2020
+
+aufgehoben
+
+Art. 19
+
+14.12.2018
+
+01.01.2020
+
+aufgehoben
+
+Titel 1.1.5
+
+14.12.2018
+
+01.01.2020
+
 eingefügt
 
 Art. 26
@@ -1740,92 +2204,143 @@ Art. 26 Abs. 1
 
 geändert
 geändert
-
-Art. 27
-Art. 27
-
-12.03.2014
-10.11.2016
-
-01.09.2015
-01.01.2018
-
-Titel geändert
-Titel geändert
-
-Art. 27 Abs. 1
-Art. 27 Abs. 1
-
-12.03.2014
-10.11.2016
-
-01.09.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 29 Abs. 1
-Art. 29 Abs. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 32 Abs. 2
-Art. 32 Abs. 2
-
-12.03.2014
-10.11.2016
-
-01.09.2015
-01.01.2018
-
-eingefügt
-eingefügt
-
-Art. 34 Abs. 2
-Art. 34 Abs. 2
-
-12.03.2014
-10.11.2016
-
-01.09.2015
-01.01.2018
-
-eingefügt
-eingefügt
-
-Art. 48 Abs. 2
-Art. 48 Abs. 2
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-aufgehoben
-aufgehoben
-
-26
 
 Quelle Publikation
 BO/Abl. 38/2011
+RO/AGS 2019-105,
+2019-106
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
 BO/Abl. 15/2014
 BO/Abl. 49/2016,
 34/2017
 BO/Abl. 15/2014
 BO/Abl. 49/2016,
 34/2017
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
+
+29
+
+405.3
+Element
+Art. 27
+Art. 27
+
+Beschluss
+12.03.2014
+10.11.2016
+
+Inkrafttreten
+01.09.2015
+01.01.2018
+
+Änderung
+Titel geändert
+Titel geändert
+
+Art. 27 Abs. 1
+Art. 27 Abs. 1
+
+12.03.2014
+10.11.2016
+
+01.09.2015
+01.01.2018
+
+geändert
+geändert
+
+Art. 29 Abs. 1
+Art. 29 Abs. 1
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+geändert
+geändert
+
+Art. 32 Abs. 2
+Art. 32 Abs. 2
+
+12.03.2014
+10.11.2016
+
+01.09.2015
+01.01.2018
+
+eingefügt
+eingefügt
+
+Art. 34 Abs. 2
+Art. 34 Abs. 2
+
+12.03.2014
+10.11.2016
+
+01.09.2015
+01.01.2018
+
+eingefügt
+eingefügt
+
+Art. 48 Abs. 2
+Art. 48 Abs. 2
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+aufgehoben
+aufgehoben
+
+30
+
+Quelle Publikation
 BO/Abl. 15/2014
 BO/Abl. 49/2016,
 34/2017
