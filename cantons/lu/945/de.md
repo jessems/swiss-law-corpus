@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "945"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/945/versions/3264/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/945/versions/3472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10836"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonales Waldgesetz
 
 (KWaG)
 
-vom 01.02.1999 (Stand 01.07.2018)
+vom 01.02.1999 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -157,13 +157,45 @@ beschliesst:
 
 # 3 Schutz vor Naturereignissen
 
-###### § 17
+###### § 17 Grundlagen und Frühwarndienst \*
 
-<sup>1</sup> Der zuständigen Dienststelle obliegt die Planung und die Koordination von Massnahmen zum Schutz vor Naturereignissen gemäss Artikel 19 des Waldgesetzes. \*
+<sup>1</sup> Der Kanton erarbeitet unter Mitwirkung der Gemeinden die Grundlagen für die Planung und die Koordination von Massnahmen zum Schutz vor Naturereignissen gemäss Artikel 15 der eidgenössischen Verordnung über den Wald (Waldverordnung) vom 30. November 1992[^8]. Gefahrenkarten werden unter dem Vorbehalt besonderer Verhältnisse von den Gemeinden nach den Vorgaben des Bundes und des Kantons erstellt. \*
 
-<sup>2</sup> Der Regierungsrat ist zuständig für die Anordnung der Massnahmen gemäss den Artikeln 16 (Frühwarndienste) und 17 (Sicherung von Gefahrengebieten) der Bundesverordnung über den Wald vom 30. November 1992 (Waldverordnung, WaV)[^8].
+<sup>2</sup> Die zuständige Dienststelle organisiert den Aufbau und den Betrieb der Frühwarndienste gemäss Artikel 16 der Waldverordnung. \*
 
-<sup>3</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+<sup>3</sup> … \*
+
+###### § 17a \* Sicherung von Gefahrengebieten
+
+<sup>1</sup> Die Sicherung von Gefahrengebieten gemäss Artikel 17 der Waldverordnung und die Überwachung von Gefahrenquellen obliegen, unter dem Vorbehalt besonderer Rechtsverhältnisse und sofern nicht ausdrücklich eine andere Regelung vorgesehen ist,
+
+- a. dem Kanton, sofern Massnahmen ganz oder überwiegend zum Schutz von kantonalen Bauten und Anlagen auszuführen sind,
+- b. der Gemeinde in den übrigen Fällen.
+
+<sup>2</sup> Für waldbauliche Massnahmen gemäss Artikel 17 Absatz 1a der Waldverordnung gelten die Bestimmungen zur Pflege und Nutzung des Waldes.
+
+<sup>3</sup> Massnahmen gemäss Absatz 1 können angeordnet werden, wo es der Schutz von Menschen oder erheblichen Sachwerten erfordert. Sie bedürfen, soweit es sich nicht um Überwachungs- und Unterhaltsarbeiten handelt, einer Projektbewilligung.
+
+<sup>4</sup> Eine Baubewilligung der Gemeinde ist nicht erforderlich, soweit die Bauten und Anlagen Bestandteile eines Schutzprojekts nach Absatz 3 sind.
+
+<sup>5</sup> Für die Planung, Koordination und Ausführung der Massnahmen sowie für das Bewilligungsverfahren gelten sinngemäss
+
+- a. im Fall von Absatz 1a die §§ 11 sowie 16–21 des Wasserbaugesetzes vom 17. Juni 2019[^9],
+- b. im Fall von Absatz 1b die §§ 71a–72 sowie 74 des Strassengesetzes[^10].
+
+<sup>6</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+
+###### § 17b \* Planung der Gemeinden
+
+<sup>1</sup> Die Gemeinde legt die Massnahmen gemäss § 17a Absatz 1b in ihrer Zuständigkeit fest.
+
+<sup>2</sup> Sollen Massnahmen durch den Bund finanziell unterstützt werden, übergibt die Gemeinde der zuständigen Dienststelle eine Massnahmenplanung als Grundlage der Programmvereinbarung mit dem Bund und zur Anmeldung von Einzelprojekten. Die Dienststelle ist frühzeitig in die Planung und Projektierung wie auch in die Realisierung einzubeziehen.
+
+###### § § 17c \* Zusammenarbeit der Gemeinden
+
+<sup>1</sup> Die Gemeinden arbeiten zusammen, sofern einzelne Massnahmen gemäss § 17a Absatz 1b dies erfordern.
+
+<sup>2</sup> Bei fehlender Bereitschaft zur Zusammenarbeit oder bei Uneinigkeit entscheidet der Regierungsrat über die erforderlichen Massnahmen.
 
 # 4 Pflege und Nutzung des Waldes
 
@@ -203,7 +235,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat scheidet nach Anhören der Waldeigentümerinnen und -eigentümer Waldreservate und Naturobjekte im Wald von besonderer Bedeutung aus. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
 
-<sup>2</sup> Form und Inhalt der Schutzmassnahmen richten sich nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990[^9].
+<sup>2</sup> Form und Inhalt der Schutzmassnahmen richten sich nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990[^11].
 
 <sup>3</sup> Wo es die Sicherung der Reservate und der Naturobjekte erfordert, kann die zuständige Dienststelle mit den Waldeigentümerinnen und -eigentümern langfristige Verträge abschliessen.
 
@@ -258,7 +290,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
 
-# 5 Förderungsmassnahmen
+# 5 Förderungsmassnahmen und Finanzierung \*
 
 ## 5.1 Ausbildung, Beratung und Information
 
@@ -294,13 +326,48 @@ beschliesst:
 
 <sup>2</sup> Er kann überdies Leistungen Dritter zur Erhaltung der Waldfunktionen mit Beiträgen fördern.
 
-## 5.3 Finanzierung
+## 5.2a Schutz vor Naturereignissen \*
+
+###### § 30a \* Kosten
+
+<sup>1</sup> Kanton und Gemeinden tragen unter dem Vorbehalt besonderer Rechtsverhältnisse die jeweiligen Kosten der ihnen obliegenden Aufgaben zum Schutz vor Naturereignissen.
+
+<sup>2</sup> Die Gemeinde kann die Kosten der Massnahmen gemäss § 17a Absatz 1b den Interessierten nach den §§ 109–112 des Planungs- und Baugesetzes[^12] im Perimeterverfahren ganz oder teilweise überbinden.
+
+<sup>3</sup> Wird auf Verlangen von Gemeinden und Dritten eine Ausführung beschlossen, die über den erforderlichen Standard hinausgeht, haben diese die Mehrkosten zu tragen.
+
+###### § 30b \* Finanzierung
+
+<sup>1</sup> Kanton und Gemeinden verwenden für die ihnen obliegenden Aufgaben folgende Mittel:
+
+- a. Beiträge des Bundes,
+- b. Beiträge des Kantons, von Gemeinden und Dritten gemäss diesem Gesetz,
+- c. Präventionsbeiträge der Gebäudeversicherung Luzern,
+- d. weitere dafür bereitgestellte Mittel.
+
+<sup>2</sup> Die Beiträge des Bundes an die Kosten von kommunalen Aufgaben werden den Gemeinden nach Massgabe ihres Aufwandes vergütet.
+
+###### § 30c \* Beiträge des Kantons
+
+<sup>1</sup> Der Kanton leistet einen angemessenen Beitrag an kommunale Massnahmen gemäss § 17a Absatz 1b, wenn sich dadurch Massnahmen in kantonaler Zuständigkeit erübrigen oder kostengünstiger ausführen lassen.
+
+<sup>2</sup> Überdies kann der Kanton Beiträge von 10 bis 30 Prozent an die Kosten der kommunalen Massnahmen gemäss § 17a Absatz 1b leisten.
+
+###### § 30d \* Beiträge von Gemeinden und Dritten
+
+<sup>1</sup> Gemeinden leisten einen angemessenen Beitrag an Massnahmen gemäss § 17a Absatz 1b anderer Gemeinden, an deren Ausführung sie ein besonderes Interesse haben.
+
+<sup>2</sup> Zudem leisten Gemeinden und Dritte einen angemessenen Beitrag an Massnahmen gemäss § 17a Absatz 1b, wenn sich dadurch Massnahmen erübrigen oder kostengünstiger ausführen lassen, zu welchen sie verpflichtet sind.
+
+<sup>3</sup> Die Höhe des Beitrags bemisst sich nach dem Nutzen und den Vorteilen, die ihnen aus den Massnahmen erwachsen. Im Streitfall setzt der Regierungsrat den Beitrag fest.
+
+## 5.3 Weitere Förderungsmassnahmen \*
 
 ###### § 31 Grundsatz
 
 <sup>1</sup> Der Kanton fördert im Rahmen der verfügbaren Kredite vorab \*
 
-- a. Massnahmen, die Menschen und erhebliche Sachwerte vor Naturereignissen schützen,
+- a. \* …
 - b. \* Massnahmen, die zur Erhaltung des Waldes und zur Erfüllung seiner Funktionen gemäss § 1 Absatz 2c notwendig sind,
 - c. Massnahmen, die zur Erhaltung und Verbesserung der biologischen Vielfalt im Wald beitragen,
 - d. Massnahmen, welche die Wirtschaftlichkeit der Waldbewirtschaftung verbessern,
@@ -318,13 +385,13 @@ beschliesst:
 - e. eine dauerhafte, für die Walderhaltung günstige Regelung von Konflikten getroffen wird,
 - f. sich die Empfängerinnen und Empfänger an Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen.
 
-###### § 32 \* Beiträge
+###### § 32 \* Beiträge des Kantons \*
 
 <sup>1</sup> An die Kosten der Massnahmen gemäss § 31 Absatz 1 kann der Kanton Beiträge von 10 bis 50 Prozent leisten. In Härtefällen können diese Beiträge um bis zu 10 Prozent erhöht werden.
 
 <sup>1<sup>bis</sup></sup> Die Beiträge können auch auf der Grundlage von Zielvereinbarungen ausbezahlt werden. \*
 
-<sup>2</sup> Der Kanton trägt die nach Abzug allfälliger Beiträge Dritter verbleibenden Restkosten für Massnahmen in Wäldern mit besonderer Schutzfunktion. Vorbehalten bleibt § 31 Absatz 3.
+<sup>2</sup> Der Kanton trägt die nach Abzug allfälliger Beiträge von Gemeinden und Dritten verbleibenden Restkosten für Massnahmen in Wäldern mit besonderer Schutzfunktion. Vorbehalten bleibt § 31 Absatz 3. \*
 
 <sup>3</sup> An Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald kann der Kanton Beiträge aufgrund vertraglicher Vereinbarungen leisten.
 
@@ -334,9 +401,11 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
 
-###### § 33a \* Beiträge der Gemeinden
+###### § 33a \* Beiträge von Gemeinden und Dritten \*
 
 <sup>1</sup> An Massnahmen nach § 31 Absatz 1 mit hohem Nutzen für einzelne Gemeinden können diese Beiträge leisten.
+
+<sup>2</sup> Zudem leisten Gemeinden und Dritte einen angemessenen Beitrag an Massnahmen in Wäldern mit besonderer Schutzfunktion, wenn sich dadurch Massnahmen erübrigen oder kostengünstiger ausführen lassen, zu welchen sie verpflichtet sind. Die Höhe des Beitrags bemisst sich nach dem Nutzen und den Vorteilen, die ihnen aus den Massnahmen erwachsen. Im Streitfall entscheidet die zuständige Dienststelle. \*
 
 ## 5.4 … \*
 
@@ -362,7 +431,7 @@ beschliesst:
 
 ###### § 38 Waldgenossenschaften
 
-<sup>1</sup> Waldeigentümerinnen und -eigentümer innerhalb eines Forstreviers können sich für die gemeinsame Bewältigung forstlicher Projekte zu einer Genossenschaft kantonalen Rechts nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^10] zusammenschliessen. Für die Bildung gilt Artikel 703 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907[^11]. \*
+<sup>1</sup> Waldeigentümerinnen und -eigentümer innerhalb eines Forstreviers können sich für die gemeinsame Bewältigung forstlicher Projekte zu einer Genossenschaft kantonalen Rechts nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^13] zusammenschliessen. Für die Bildung gilt Artikel 703 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907[^14]. \*
 
 <sup>2</sup> Der Regierungsrat regelt das Verfahren.
 
@@ -395,13 +464,13 @@ beschliesst:
 
 ###### § 42 Übertretungen
 
-<sup>1</sup> Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich ohne Bewilligung Veranstaltungen gemäss § 9 durchführt, nachteilige Nutzungen gemäss § 13 vornimmt, gegen die §§ 10, 12, 15 oder 16 dieses Gesetzes oder gegen ein Verbot, das in einer gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, verstösst. \*
+<sup>1</sup> Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich ohne Bewilligung Veranstaltungen gemäss § 9 durchführt, nachteilige Nutzungen gemäss § 13 vornimmt, gegen die §§ 10, 12, 15, 16 oder 17a Absatz 3 dieses Gesetzes oder gegen ein Verbot, das in einer gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, verstösst. \*
 
 <sup>2</sup> Handelt die Täterin oder der Täter fahrlässig, ist die Strafe Busse.
 
 <sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>4</sup> Vorbehalten bleiben die Strafbestimmungen des Bundesrechts (Art. 42, 43 Abs. 1–3 und 44 WaG).
+<sup>4</sup> Vorbehalten bleiben die Strafbestimmungen des Bundesrechts. \*
 
 ###### § 43 Aufsicht
 
@@ -409,15 +478,17 @@ beschliesst:
 
 <sup>2</sup> Bei begründetem Verdacht der Widerhandlung gegen forstrechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und alle ihnen bekannten Vergehen und Übertretungen den Strafverfolgungsbehörden anzuzeigen. \*
 
-<sup>3</sup> Sie weisen sich bei Amtshandlungen über ihre Berechtigung aus.
+<sup>2<sup>bis</sup></sup> Bei Widerhandlungen gegen das eidgenössische Waldrecht, welche die Luzerner Polizei bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, erhebt diese Ordnungsbussen. Bei Widerhandlungen gegen die Zugangsvorschriften beim Betreten und Befahren von Wald oder Waldstrassen erheben auch die Wildhüterinnen und -hüter nach § 47 des Kantonalen Jagdgesetzes[^15] Ordnungsbussen. \*
+
+<sup>3</sup> Die Forstorgane weisen sich bei Amtshandlungen über ihre Berechtigung aus. \*
 
 # 8 Verfahren
 
 ###### § 44 \* Rechtsmittel
 
-<sup>1</sup> Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^12] angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^16] angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
 
-<sup>2</sup> Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes[^13], des Strassengesetzes[^14], des Weggesetzes[^15] oder des Wasserbaugesetzes[^16] anfechtbar.
+<sup>2</sup> Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes[^17], des Strassengesetzes[^18], des Weggesetzes[^19] oder des Wasserbaugesetzes[^20] anfechtbar.
 
 ###### § 44a \* Einsprache- und Beschwerdebefugnis
 
@@ -448,9 +519,9 @@ beschliesst:
 
 ###### § 46 Aufhebung des Forstgesetzes
 
-<sup>1</sup> Das Forstgesetz vom 4. Februar 1969[^17] wird aufgehoben.
+<sup>1</sup> Das Forstgesetz vom 4. Februar 1969[^21] wird aufgehoben.
 
-###### § 47 Änderung von Erlassen[^18]
+###### § 47 Änderung von Erlassen[^22]
 
 ###### § 48 Hängige Verfahren
 
@@ -458,9 +529,9 @@ beschliesst:
 
 ###### § 49 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^19]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^23]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^20]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^24]
 
 K 1999 253 und G 1999 257
 
@@ -488,7 +559,14 @@ K 1999 253 und G 1999 257
 | § 12 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
 | § 13 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
 | § 15 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 17 | 17.06.2019 | 01.01.2020 | Titel geändert | G 2019-043 |
 | § 17 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
+| § 17 Abs. 1 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
+| § 17 Abs. 2 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
+| § 17 Abs. 3 | 17.06.2019 | 01.01.2020 | aufgehoben | G 2019-043 |
+| § 17a | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 17b | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § § 17c | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
 | § 18 Abs. 2 | 04.11.2013 | 01.03.2014 | eingefügt | G 2014 7 |
 | § 18 Abs. 3 | 04.11.2013 | 01.03.2014 | eingefügt | G 2014 7 |
 | § 18a | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
@@ -503,21 +581,33 @@ K 1999 253 und G 1999 257
 | § 25 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
 | § 25 Abs. 2 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
 | § 26 Abs. 1 | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
+| Titel 5 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
 | § 27 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
 | § 27 Abs. 2 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
 | § 28 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
 | § 28 Abs. 1 | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
 | Titel 5.2 | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
 | § 30 | 04.11.2013 | 01.03.2014 | geändert | G 2014 7 |
+| Titel 5.2a | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 30a | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 30b | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 30c | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| § 30d | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
+| Titel 5.3 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
 | § 31 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 31 Abs. 1, a. | 17.06.2019 | 01.01.2020 | aufgehoben | G 2019-043 |
 | § 31 Abs. 1, b. | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
 | § 31 Abs. 2 | 19.03.2018 | 01.07.2018 | geändert | G 2018-035 |
 | § 31 Abs. 3, b. | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 31 Abs. 3, c. | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 32 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 32 | 17.06.2019 | 01.01.2020 | Titel geändert | G 2019-043 |
 | § 32 Abs. 1<sup>bis</sup> | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
+| § 32 Abs. 2 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
 | § 33 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 33a | 10.09.2007 | 01.01.2008 | eingefügt | G 2007 342 |
+| § 33a | 17.06.2019 | 01.01.2020 | Titel geändert | G 2019-043 |
+| § 33a Abs. 2 | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-043 |
 | Titel 5.4 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 34 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 35 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
@@ -533,7 +623,11 @@ K 1999 253 und G 1999 257
 | § 40a | 19.03.2018 | 01.07.2018 | eingefügt | G 2018-035 |
 | § 41 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 42 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 42 Abs. 1 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
+| § 42 Abs. 4 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
 | § 43 Abs. 2 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
+| § 43 Abs. 2<sup>bis</sup> | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
+| § 43 Abs. 3 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
 | § 44 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
 | § 44a | 19.01.2004 | 01.04.2004 | eingefügt | G 2004 155 |
 | § 45 Abs. 2 | 19.01.2004 | 01.04.2004 | geändert | G 2004 155 |
@@ -613,6 +707,29 @@ K 1999 253 und G 1999 257
 | 19.03.2018 | 01.07.2018 | § 40 Abs. 4 | eingefügt | G 2018-035 |
 | 19.03.2018 | 01.07.2018 | § 40a | eingefügt | G 2018-035 |
 | 19.03.2018 | 01.07.2018 | § 45a | eingefügt | G 2018-035 |
+| 17.06.2019 | 01.01.2020 | § 17 | Titel geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 17 Abs. 1 | geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 17 Abs. 2 | geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 17 Abs. 3 | aufgehoben | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 17a | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 17b | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § § 17c | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | Titel 5 | geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | Titel 5.2a | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 30a | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 30b | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 30c | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 30d | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | Titel 5.3 | geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 31 Abs. 1, a. | aufgehoben | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 32 | Titel geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 32 Abs. 2 | geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 33a | Titel geändert | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 33a Abs. 2 | eingefügt | G 2019-043 |
+| 17.06.2019 | 01.01.2020 | § 42 Abs. 1 | geändert | G 2019-043 |
+| 09.09.2019 | 01.01.2020 | § 42 Abs. 4 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 43 Abs. 2<sup>bis</sup> | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 43 Abs. 3 | geändert | G 2019-059 |
 
 [^1]: SR 921.0
 [^2]: GR 1997 1020
@@ -622,15 +739,19 @@ K 1999 253 und G 1999 257
 [^6]: SRL Nr. 735
 [^7]: SRL Nr. 755
 [^8]: SR 921.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^9]: SRL Nr. 709a
-[^10]: SRL Nr. 200
-[^11]: SR 210
-[^12]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^13]: SRL Nr. 735
-[^14]: SRL Nr. 755
-[^15]: SRL Nr. 758a
-[^16]: SRL Nr. 760
-[^17]: G XVII 475 (SRL Nr. 945)
-[^18]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^19]: Der Regierungsrat setzte das Gesetz auf den 1. September 1999 in Kraft (K 1999 2110). Vom Bund genehmigt am 5. Mai 1999.
-[^20]: Die Referendumsfrist lief am 7. April 1999 unbenützt ab (K 1999 905).
+[^9]: SRL Nr. 760
+[^10]: SRL Nr. 755
+[^11]: SRL Nr. 709a
+[^12]: SRL Nr. 735
+[^13]: SRL Nr. 200
+[^14]: SR 210
+[^15]: SRL Nr. 725
+[^16]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^17]: SRL Nr. 735
+[^18]: SRL Nr. 755
+[^19]: SRL Nr. 758a
+[^20]: SRL Nr. 760
+[^21]: G XVII 475 (SRL Nr. 945)
+[^22]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^23]: Der Regierungsrat setzte das Gesetz auf den 1. September 1999 in Kraft (K 1999 2110). Vom Bund genehmigt am 5. Mai 1999.
+[^24]: Die Referendumsfrist lief am 7. April 1999 unbenützt ab (K 1999 905).
