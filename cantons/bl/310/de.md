@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180647/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/180659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32080"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 310
 
 Finanzhaushaltsgesetz (FHG)
-Vom 1. Juni 2017 (Stand 1. Januar 2018)
+Vom 1. Juni 2017 (Stand 1. Januar 2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 63 Abs. 1 und 135 der Verfassung des Kantons BaselLandschaft vom 17. Mai 19841),
@@ -838,69 +838,26 @@ Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung abs
 
 GS 2017.063
 
-16
-
 310
 
-5 Beteiligungen und Staatsbeiträge
+16
+5 Beteiligungen *
+
 § 59
 Beteiligungen
 1
 Der Regierungsrat sorgt für eine zielgerichtete, systematische und angemessene Steuerung und Aufsicht über die Beteiligungen des Kantons.
-§ 60
-Staatsbeiträge
-1
-Staatsbeiträge werden als Subventionen oder Abgeltungen ausgerichtet und
-erfolgen entweder in Verfügungs- oder in Vertragsform.
-2
-Die Direktionen sorgen für das Controlling der Staatsbeiträge in ihrem Zuständigkeitsbereich.
-§ 61
-Subventionen
-1
-Subventionen sind geldwerte, zweckgerichtete Hilfen des Staates, mit denen
-eine im öffentlichen Interesse liegende, freiwillig erbrachte Tätigkeit Dritter gefördert oder erhalten wird.
-2
-Ein Anspruch auf Subventionen besteht nicht.
-3
-Subventionen dürfen nur gewährt werden, wenn folgende Voraussetzungen
-erfüllt sind:
-a.
-rechtliche Grundlage;
-b.
-Nachweis eines öffentlichen Interesses an der Aufgabenerfüllung;
-c.
-Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann;
-d.
-Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsempfänger;
-e.
-Nachweis angemessener Eigenleistungen des Subventionsempfängers
-und Nutzung seiner Ertragsmöglichkeiten.
-4
-Die Gewährung von Subventionen kann mit Bedingungen und Auflagen verbunden werden. Subventionsverhältnisse sind so zu gestalten, dass die Aufgabe mit einem Mindestmass an öffentlichen Mitteln und Verwaltungsaufwand erfüllt wird.
-5
-Soll der laufende Aufwand eines Betriebes subventioniert werden, hat die zuständige Behörde für angemessene Mitsprache- und Einsichtsrechte zu sorgen.
-6
-Eine Subventionsverfügung darf auf höchstens 4 Jahre erlassen werden und
-wird in der Regel nicht indexiert.
-7
-Der Regierungsrat kann den Zeitpunkt von Subventionsauszahlungen der Finanz- und Liquiditätssituation des Kantons anpassen.
-8
-Die zuständige Direktion hat die Einhaltung der Auflagen und Bedingungen
-und die richtige Erfüllung der subventionierten Aufgabe zu überwachen. Allenfalls trifft sie die erforderlichen Massnahmen.
-* Änderungstabellen am Schluss des Erlasses
+§ 60 *
 
-GS 2017.063
+…
 
-17
+§ 61 *
 
-310
+…
 
-§ 62
-Abgeltungen
-1
-Abgeltungen sind geldwerte Leistungen des Staates an Dritte zur Milderung
-oder zum Ausgleich von finanziellen Lasten, die diesen aus der Übertragung
-von kantonalen Aufgaben entstehen.
+§ 62 *
+
+…
 
 6 Zuständigkeiten
 § 63
@@ -931,6 +888,15 @@ AFP. Er bringt die Vorgaben der Finanzkommission zur Kenntnis.
 Er regelt den Zahlungsverkehr mit den Gemeinden.
 4
 Er kann seine Befugnisse ganz oder teilweise an die Direktionen oder Dienststellen übertragen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.063
+
+17
+
+310
+
 § 64
 Finanz- und Kirchendirektion
 1
@@ -948,18 +914,9 @@ e.
 die Vorbereitung des Prüfprogramms für die generelle Aufgabenüberprüfungen und deren Leitung;
 f.
 die Stellungnahme zu allen finanzwirksamen Anträgen der Direktionen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.063
-
-18
-
-310
-
 g.
-h.
-
 die fachliche Führung und die Organisation des Rechnungswesens;
+h.
 die Rechnungsführung und den Zahlungsverkehr, soweit nicht andere
 Stellen damit beauftragt sind;
 i.
@@ -995,7 +952,15 @@ d.
 die Sicherstellung der vorschriftsgemässen, sparsamen und wirtschaftlichen Verwendung ihrer Budgets und der ihnen zugeordneten Vermögenswerte;
 e.
 die Kontrolle und Abrechnung der Ausgabenbewilligungen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.063
+
+310
+
+18
 f.
+
 die Geltendmachung finanzieller Ansprüche.
 
 7 Übergangsbestimmung
@@ -1007,16 +972,7 @@ Die Regelungen über den Aufgaben- und Finanzplan sowie über dessen Erarbeitung
 Im 1. Jahr der Geltung dieses Gesetzes hat der Landrat die Erfolgsrechnung
 über die kommenden 4 Jahre unter Einberechnung der vorangegangenen
 3 Jahre mindestens auszugleichen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.063
-
-19
-
-310
-
 3
-
 Die altrechtlichen Regelungen über die Staatsrechnung sowie über deren Erarbeitung, Beratung und Beschlussfassung gelten weiterhin im 1. Jahr des Inkrafttretens dieses Gesetzes.
 4
 Altrechtliche Verpflichtungskredite gelten hinsichtlich aller Aspekte als Ausgabenbewilligungen.
@@ -1031,7 +987,7 @@ GS 2017.063
 
 310
 
-20
+19
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1054,13 +1010,63 @@ Erstfassung
 
 GS 2017.063
 
+27.06.2019
+
+01.01.2020
+
+Titel 5
+
+geändert
+
+GS 2019.079
+
+27.06.2019
+
+01.01.2020
+
+§ 60
+
+aufgehoben
+
+GS 2019.079
+
+27.06.2019
+
+01.01.2020
+
+§ 61
+
+aufgehoben
+
+GS 2019.079
+
+27.06.2019
+
+01.01.2020
+
+§ 62
+
+aufgehoben
+
+GS 2019.079
+
+27.06.2019
+
+01.01.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2019.079
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.063
 
 310
 
-21
+20
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1083,6 +1089,56 @@ Erstfassung
 
 GS 2017.063
 
+Titel 5
+
+27.06.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.079
+
+§ 60
+
+27.06.2019
+
+01.01.2020
+
+aufgehoben
+
+GS 2019.079
+
+§ 61
+
+27.06.2019
+
+01.01.2020
+
+aufgehoben
+
+GS 2019.079
+
+§ 62
+
+27.06.2019
+
+01.01.2020
+
+aufgehoben
+
+GS 2019.079
+
+Anhang 1
+
+27.06.2019
+
+01.01.2020
+
+Inhalt geändert
+
+GS 2019.079
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.063
@@ -1099,15 +1155,16 @@ GS-Nr.
 
 2017.063
 
-Erlassdatum 1. Juni 2017 (LRV 2015-435)
+Erlassdatum 01.06.2017 (LRV 2015-435)
 In Kraft seit
 
-1. Januar 2018
+01.01.2018
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
+Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung
+zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
@@ -1116,3 +1173,11 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+27.06.2019
+
+2019.079
+
+01.01.2020
+
+LRV 2019-199
