@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/53041/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/53043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. August 2019)
+vom 24. September 2002 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -1705,8 +1705,12 @@ ebenfalls als Mehrlektionen.
 Mehrlektionen sind durch Minderlektionen auszugleichen. § 36 Absatz 3 findet sinngemäss Anwendung. *
 3
 
-Sie werden nur bei einem Austritt der Lehrperson aus dem Schuldienst des bisherigen
-Gemeinwesens vergütet.
+Mehrlektionen, die aus betrieblichen Gründen nicht ausgeglichen werden können, werden vergütet. Vorbehalten bleibt Absatz 4. § 15 Absatz 5 gilt sinngemäss. *
+4
+
+Den Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der
+Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 200513, darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss
+§ 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. *
 
 § 79
 
@@ -1721,24 +1725,27 @@ Die Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald e
 betrieblich möglich ist. Überstunden, die aus betrieblichen Gründen nicht innerhalb von
 zwei Schuljahren ausgeglichen werden können, werden vergütet. Vorbehalten bleiben
 die Absätze 3 und 4. *
-3
-
-Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. *
 
 12
 
+13
+
 Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der
 schulischen Dienste auf den 1. August 2006 in Kraft.
+SRL Nr. 74
 
 30
 
 Nr. 52
 
+3
+
+Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. *
 4
 
 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen
 auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die
-Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005 13, darf
+Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005 14, darf
 die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen
 gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. *
 
@@ -1785,19 +1792,19 @@ besteht der Ferienanspruch nur im Verhältnis zur tatsächlichen Beschäftigungs
 
 Die Ferien müssen nach Vorgabe der Schulleitung während der ordentlichen Schulferien bezogen werden.
 
-§ 83
-1
-
-13
-
-Berufliche Weiterbildung *
-Die berufliche Weiterbildung gehört zu den Rechten und Pflichten jeder Lehrperson. *
+14
 
 SRL Nr. 74
 
 Nr. 52
 
 31
+
+§ 83
+1
+
+Berufliche Weiterbildung *
+Die berufliche Weiterbildung gehört zu den Rechten und Pflichten jeder Lehrperson. *
 
 2
 
@@ -1847,7 +1854,7 @@ landwirtschaftlichen Betrieben und Haushalten
 
 Die Arbeitszeit der Angestellten in landwirtschaftlichen Betrieben oder Haushalten
 richtet sich nach dem kantonalen Normalarbeitsvertrag für das landwirtschaftliche
-Arbeitsverhältnis vom 5. Mai 200014.
+Arbeitsverhältnis vom 5. Mai 200015.
 
 17 Schlussbestimmungen
 § 85
@@ -1855,17 +1862,17 @@ Arbeitsverhältnis vom 5. Mai 200014.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 198915,
+Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 198916,
 b.
-Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 199516.
+Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 199517.
 1
 
 § 86
 
 Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen
 1
-Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 199917
-wird gemäss Anhang18 geändert.
+Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 199918
+wird gemäss Anhang19 geändert.
 
 § 87
 
@@ -1880,11 +1887,11 @@ Anstellungsverhältnisse aus der Zeit vor Inkrafttreten des Personalgesetzes vom
 26. Juni 2001 sind an die gemäss § 9 Absatz 2 des Personalgesetzes geltende Höchstdauer von Lehraufträgen und anderen befristeten Arbeitsverhältnissen nicht anrechenbar.
 1
 
-14
 15
 16
 17
 18
+19
 
 SRL Nr. 854a
 K 1989 1378 und G 1990 77 (SRL Nr. 52)
@@ -2261,6 +2268,8 @@ Titel 16.1
 § 77 Abs. 4
 § 77 Abs. 5
 § 78 Abs. 2
+§ 78 Abs. 3
+§ 78 Abs. 4
 § 79 Abs. 2
 § 79 Abs. 3
 § 79 Abs. 4
@@ -2277,6 +2286,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
@@ -2322,6 +2332,8 @@ Beschlussdatum
 17.06.2005
 10.06.2008
 12.04.2016
+03.09.2019
+03.09.2019
 22.11.2005
 22.11.2005
 22.11.2005
@@ -2342,6 +2354,7 @@ Beschlussdatum
 24.05.2016
 24.05.2016
 15.01.2019
+03.09.2019
 
 Inkrafttreten
 01.07.2005
@@ -2382,6 +2395,8 @@ Inkrafttreten
 01.08.2006
 01.08.2008
 01.08.2016
+01.01.2020
+01.01.2020
 01.01.2006
 01.01.2006
 01.01.2006
@@ -2399,9 +2414,10 @@ Inkrafttreten
 01.08.2017
 01.08.2019
 01.08.2015
-01.01.2017
 01.08.2016
+01.01.2017
 01.08.2019
+01.01.2020
 
 Änderung
 geändert
@@ -2444,6 +2460,8 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -2462,6 +2480,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2005 127
@@ -2502,6 +2521,8 @@ G 2013 57
 G 2005 148
 G 2008 225
 G 2016 89
+G 2019-039
+G 2019-039
 G 2005 412
 G 2005 412
 G 2005 412
@@ -2522,6 +2543,7 @@ G 2012 377
 G 2016 83
 G 2016 83
 G 2019-003
+G 2019-039
 
 36
 
@@ -2637,8 +2659,8 @@ Inkrafttreten
 01.07.2015
 01.08.2016
 12.06.2016
-01.08.2016
 01.01.2017
+01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
@@ -2910,6 +2932,9 @@ Inkrafttreten
 15.01.2019
 15.01.2019
 11.06.2019
+03.09.2019
+03.09.2019
+03.09.2019
 
 01.08.2017
 01.08.2017
@@ -2961,6 +2986,9 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.07.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 34 Abs. 1, Tabelle, "bis
@@ -3021,6 +3049,9 @@ Titel 16.1a
 Anhang 1
 Anhang 2
 § 31 Abs. 2, b.
+§ 78 Abs. 3
+§ 78 Abs. 4
+Anhang 2
 
 Änderung
 geändert
@@ -3090,6 +3121,9 @@ eingefügt
 Inhalt geändert
 Name und Inhalt geändert
 aufgehoben
+geändert
+eingefügt
+Inhalt geändert
 
 G 2017-010
 G 2017-037
@@ -3141,6 +3175,9 @@ G 2019-003
 G 2019-003
 G 2019-003
 G 2019-020
+G 2019-039
+G 2019-039
+G 2019-039
 
 Nr. 52-A1
 
@@ -3360,7 +3397,7 @@ Nr. 52-A2
 
 1
 Anhang 2
-(Stand 01.08.2019)
+(Stand 01.01.2020)
 
 Entlastungen (§ 80)
 A. Kantonsschulen
@@ -3501,7 +3538,7 @@ Entlastung Sonderfunktionen (Schulpool)
 
 pro Klasse
 
-3/4
+7/8
 
 Lektion
 
