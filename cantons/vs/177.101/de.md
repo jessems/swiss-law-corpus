@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2019-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2570/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Gesetz über den Anwaltsberuf
 
 (RAnwG)
 
-vom 20.02.2002 (Stand 01.12.2019)
+vom 20.02.2002 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -130,7 +130,7 @@ beschliesst:
 
 - a) \* 300 Franken für die Vorbereitung der Themen;
 - b) \* 150 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
-- c) \* 300 Franken pro Kandidat, für die mündlichen Prüfungen;
+- c) \* 450 Franken pro Kandidat, für die mündlichen Prüfungen;
 - d) \* 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
 
 <sup>2</sup> Im Übrigen ist der Beschluss über die Kommissionsentschädigungen anwendbar. \*
@@ -287,6 +287,12 @@ beschliesst:
 
 <sup>1</sup> Der vorliegende Rechtserlass gilt erstmals für alle Kandidaten, die für die Prüfungssession im Frühling 2020 eingeschrieben sind.
 
+# T2 Übergangsbestimmung der Änderung vom 18. Dezember 2019 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Der vorliegende Rechtserlass gilt erstmals für die Prüfungssession im Frühling 2020.
+
 CSW BO/Abl. 19/2002
 
 # Änderungstabelle - Nach Beschluss
@@ -327,6 +333,9 @@ CSW BO/Abl. 19/2002
 | 16.10.2019 | 01.12.2019 | Art. 16 Abs. 4 | eingefügt | RO/AGS 2019-089 |
 | 16.10.2019 | 01.12.2019 | Titel T1 | eingefügt | RO/AGS 2019-089 |
 | 16.10.2019 | 01.12.2019 | Art. T1-1 | eingefügt | RO/AGS 2019-089 |
+| 18.12.2019 | 01.01.2020 | Art. 12 Abs. 1, c) | geändert | RO/AGS 2020-005 |
+| 18.12.2019 | 01.01.2020 | Titel T2 | eingefügt | RO/AGS 2020-005 |
+| 18.12.2019 | 01.01.2020 | Art. T2-1 | eingefügt | RO/AGS 2020-005 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -354,6 +363,7 @@ CSW BO/Abl. 19/2002
 | Art. 12 Abs. 1, a) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 12 Abs. 1, b) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 12 Abs. 1, c) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
+| Art. 12 Abs. 1, c) | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-005 |
 | Art. 12 Abs. 1, d) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 12 Abs. 2 | 07.09.2005 | 01.01.2006 | eingefügt | BO/Abl. 46/2005 |
 | Art. 16 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
@@ -366,3 +376,5 @@ CSW BO/Abl. 19/2002
 | Art. 25 Abs. 1, a) | 13.04.2016 | 01.01.2017 | geändert | BO/Abl. 17/2016 |
 | Titel T1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
 | Art. T1-1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
+| Titel T2 | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-005 |
+| Art. T2-1 | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-005 |

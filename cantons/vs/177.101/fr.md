@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2019-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2570/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur la profession d'avocat
 
 (RLPAv)
 
-du 20.02.2002 (état 01.12.2019)
+du 20.02.2002 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -130,7 +130,7 @@ arrête:
 
 - a) \* 300 francs pour la préparation des thèmes;
 - b) \* 150 francs par candidat, pour la correction des épreuves écrites;
-- c) \* 300 francs par candidat, pour les épreuves orales;
+- c) \* 450 francs par candidat, pour les épreuves orales;
 - d) \* 150 francs pour la surveillance des épreuves écrites.
 
 <sup>2</sup> Pour le surplus, l'arrêté sur les indemnités de commissions est applicable. \*
@@ -287,6 +287,12 @@ arrête:
 
 <sup>1</sup> Le présent acte législatif produit ses effets la première fois pour tous les candidats inscrits à la session d'examen du printemps 2020.
 
+# T2 Disposition transitoire de la modification du 18 décembre 2019 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Le présent acte législatif produit ses effets la première fois pour la session d'examen du printemps 2020.
+
 RCV BO/Abl. 19/2002
 
 # Tableau des modifications par date de décision
@@ -327,6 +333,9 @@ RCV BO/Abl. 19/2002
 | 16.10.2019 | 01.12.2019 | Art. 16 al. 4 | introduit | RO/AGS 2019-089 |
 | 16.10.2019 | 01.12.2019 | Titre T1 | introduit | RO/AGS 2019-089 |
 | 16.10.2019 | 01.12.2019 | Art. T1-1 | introduit | RO/AGS 2019-089 |
+| 18.12.2019 | 01.01.2020 | Art. 12 al. 1, c) | modifié | RO/AGS 2020-005 |
+| 18.12.2019 | 01.01.2020 | Titre T2 | introduit | RO/AGS 2020-005 |
+| 18.12.2019 | 01.01.2020 | Art. T2-1 | introduit | RO/AGS 2020-005 |
 
 # Tableau des modifications par disposition
 
@@ -354,6 +363,7 @@ RCV BO/Abl. 19/2002
 | Art. 12 al. 1, a) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 1, b) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 1, c) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
+| Art. 12 al. 1, c) | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-005 |
 | Art. 12 al. 1, d) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 2 | 07.09.2005 | 01.01.2006 | introduit | BO/Abl. 46/2005 |
 | Art. 16 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
@@ -366,3 +376,5 @@ RCV BO/Abl. 19/2002
 | Art. 25 al. 1, a) | 13.04.2016 | 01.01.2017 | modifié | BO/Abl. 17/2016 |
 | Titre T1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
 | Art. T1-1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
+| Titre T2 | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-005 |
+| Art. T2-1 | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-005 |
