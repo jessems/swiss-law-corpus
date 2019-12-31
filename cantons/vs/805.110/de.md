@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.110"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime und die Wartebetten in den Spitälern"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/101081/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/101083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19717"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ betreffend die Festsetzung der fakturierbaren
 Kosten und der Restbeiträge der öffentlichen
 Hand für die Alters- und Pflegeheime und die
 Wartebetten in den Spitälern
-vom 19.12.2018 (Stand 01.01.2018)
+vom 18.12.2019 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -55,7 +55,7 @@ der Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15.
 805.110
 Art. 2
 
-Fakturierbare Kosten 2018 und 2019
+Fakturierbare Kosten 2020
 
 Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen
 die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
@@ -79,11 +79,11 @@ e)
 
 bei einem Pflegebedarf von 81 bis 100 Minuten:
 
-Fr. 14.50
-Fr. 29.00
-Fr. 48.00
-Fr. 66.00
-Fr. 85.50
+Fr. 16.00
+Fr. 30.00
+Fr. 49.00
+Fr. 67.00
+Fr. 87.00
 
 f)
 g)
@@ -111,7 +111,7 @@ Fr. 181.50
 Fr. 199.50
 Fr. 231.50
 
-Restbeitrag 2018 und 2019
+Restbeitrag 2020
 
 Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen
 die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Tag:
@@ -131,18 +131,18 @@ BESA 1
 
 < Fr. 100'000
 
-3.85
+4.50
 
-1.65
+1.90
 
 BESA 1
 
 von Fr. 100'000
 bis Fr. 199'999
 
-0.05
+0.45
 
-0.05
+0.20
 
 2
 
@@ -178,154 +178,154 @@ BESA 2
 
 < Fr. 100'000
 
-7.70
+7.55
 
-3.30
+3.25
 
 BESA 2
 
 von Fr. 100'000
 bis Fr. 199'999
+
+3.55
+
+1.50
+
+BESA 2
+
+von Fr. 200'000
+bis Fr. 499'999
+
+0.00
+
+0.00
+
+BESA 2
+
+≥ Fr. 500'000
+
+0.00
+
+0.00
+
+BESA 3
+
+< Fr. 100'000
+
+14.15
+
+6.05
+
+BESA 3
+
+von Fr. 100'000
+bis Fr. 199'999
+
+10.10
+
+4.35
+
+BESA 3
+
+von Fr. 200'000
+bis Fr. 499'999
+
+6.10
+
+2.60
+
+BESA 3
+
+≥ Fr. 500'000
+
+0.00
+
+0.00
+
+BESA 4
+
+< Fr. 100'000
+
+20.00
+
+8.60
+
+BESA 4
+
+von Fr. 100'000
+bis Fr. 199'999
+
+16.00
+
+6.85
+
+BESA 4
+
+von Fr. 200'000
+bis Fr. 499'999
+
+11.95
+
+5.15
+
+BESA 4
+
+≥ Fr. 500'000
 
 3.90
 
 1.70
 
-BESA 2
-
-von Fr. 200'000
-bis Fr. 499'999
-
-0.15
-
-0.05
-
-BESA 2
-
-≥ Fr. 500'000
-
-0.00
-
-0.00
-
-BESA 3
-
-< Fr. 100'000
-
-14.70
-
-6.30
-
-BESA 3
-
-von Fr. 100'000
-bis Fr. 199'999
-
-10.90
-
-4.70
-
-BESA 3
-
-von Fr. 200'000
-bis Fr. 499'999
-
-7.15
-
-3.05
-
-BESA 3
-
-≥ Fr. 500'000
-
-0.00
-
-0.00
-
-BESA 4
-
-< Fr. 100'000
-
-21.00
-
-9.00
-
-BESA 4
-
-von Fr. 100'000
-bis Fr. 199'999
-
-17.20
-
-7.40
-
-BESA 4
-
-von Fr. 200'000
-bis Fr. 499'999
-
-13.45
-
-5.75
-
-BESA 4
-
-≥ Fr. 500'000
-
-5.90
-
-2.50
-
 BESA 5
 
 < Fr. 100'000
 
-28.35
+27.30
 
-12.15
+11.70
 
 BESA 5
 
 von Fr. 100'000
 bis Fr. 199'999
 
-24.55
+23.30
 
-10.55
+9.95
 
 BESA 5
 
 von Fr. 200'000
 bis Fr. 499'999
 
-20.80
+19.25
 
-8.90
+8.25
 
 BESA 5
 
 ≥ Fr. 500'000
 
-13.25
+11.20
 
-5.65
+4.80
 
 BESA 6
 
 < Fr. 100'000
 
-34.30
+31.80
 
-14.70
+13.60
 
 BESA 6
 
 von Fr. 100'000
 bis Fr. 199'999
 
-30.50
+27.75
 
-13.10
+11.90
 
 3
 
@@ -345,98 +345,89 @@ BESA 6
 von Fr. 200'000
 bis Fr. 499'999
 
-26.75
+23.75
 
-11.45
+10.15
 
 BESA 6
 
 ≥ Fr. 500'000
 
-19.20
+15.70
 
-8.20
+6.70
 
 BESA 7
 
 < Fr. 100'000
 
-41.65
+38.70
 
-17.85
+16.60
 
 BESA 7
 
 von Fr. 100'000
 bis Fr. 199'999
 
-37.85
+34.70
 
-16.25
+14.85
 
 BESA 7
 
 von Fr. 200'000
 bis Fr. 499'999
 
-34.10
+30.65
 
-14.60
+13.15
 
 BESA 7
 
 ≥ Fr. 500'000
 
-26.55
+22.60
 
-11.35
+9.70
 
 BESA 8
 
 < Fr. 100'000
 
-48.65
+45.30
 
-20.85
+19.40
 
 BESA 8
 
 von Fr. 100'000
 bis Fr. 199'999
 
-44.85
+41.25
 
-19.25
+17.70
 
 BESA 8
 
 von Fr. 200'000
 bis Fr. 499'999
 
-41.10
+37.25
 
-17.60
+15.95
 
 BESA 8
 
 ≥ Fr. 500'000
 
-33.55
+29.20
 
-14.35
+12.50
 
 BESA 9
 
 < Fr. 100'000
-
-56.70
-
-24.30
-
-BESA 9
-
-von Fr. 100'000
-bis Fr. 199'999
 
 52.90
 
@@ -444,71 +435,80 @@ bis Fr. 199'999
 
 BESA 9
 
+von Fr. 100'000
+bis Fr. 199'999
+
+48.90
+
+20.95
+
+BESA 9
+
 von Fr. 200'000
 bis Fr. 499'999
 
-49.15
+44.85
 
-21.05
+19.25
 
 BESA 9
 
 ≥ Fr. 500'000
 
-41.60
+36.80
 
-17.80
+15.80
 
 BESA 10
 
 < Fr. 100'000
 
-64.05
+59.85
 
-27.45
+25.65
 
 BESA 10
 
 von Fr. 100'000
 bis Fr. 199'999
 
-60.25
+55.85
 
-25.85
+23.90
 
 BESA 10
 
 von Fr. 200'000
 bis Fr. 499'999
 
-56.50
+51.80
 
-24.20
+22.20
 
 BESA 10
 
 ≥ Fr. 500'000
 
-48.95
+43.75
 
-20.95
+18.75
 
 BESA 11
 
 < Fr. 100'000
 
-70.35
+65.75
 
-30.15
+28.15
 
 BESA 11
 
 von Fr. 100'000
 bis Fr. 199'999
 
-66.55
+61.70
 
-28.55
+26.45
 
 4
 
@@ -528,74 +528,54 @@ BESA 11
 von Fr. 200'000
 bis Fr. 499'999
 
-62.80
+57.70
 
-26.90
+24.70
 
 BESA 11
 
 ≥ Fr. 500'000
 
-55.25
+49.65
 
-23.65
+21.25
 
 BESA 12
 
 < Fr. 100'000
 
-86.45
+81.40
 
-37.05
+34.90
 
 BESA 12
 
 von Fr. 100'000
 bis Fr. 199'999
 
-82.65
+77.40
 
-35.45
+33.15
 
 BESA 12
 
 von Fr. 200'000
 bis Fr. 499'999
 
-78.90
+73.35
 
-33.80
+31.45
 
 BESA 12
 
 ≥ Fr. 500'000
 
-71.35
+65.30
 
-30.55
+28.00
 
 Diese Tarife werden nicht für Personen mit Behinderung in Alters- und Pflegeheimen angewendet.
 Art. 4
-
-Ausserkantonale Behandlungen von Walliser Versicherten im
-Jahr 2018
-
-Ohne Abkommen sind die Restbeiträge der Walliser öffentlichen Hand für
-die ausserkantonal behandelten Versicherten im Maximum diejenigen, die
-in diesem Beschluss festgelegt sind.
-1
-
-Art. 5
-
-Ausserkantonale Behandlungen von Walliser Versicherten im
-Jahr 2019
-
-Die Restbeiträge der Walliser öffentlichen Hand für die ausserkantonal behandelten Versicherten im Maximum diejenigen, die in diesem Beschluss
-festgelegt sind. Kann der versicherten Person zum Zeitpunkt des Heimeintritts kein Pflegeheimplatz in geografischer Nähe in ihrem Wohnkanton zur
-Verfügung gestellt werden, so übernimmt der Wohnkanton die Restfinanzierung nach den Regeln des Standortskantons des Leistungserbringers.
-1
-
-Art. 6
 
 Schlussbestimmungen
 
@@ -608,12 +588,12 @@ Das für die Gesundheit zuständigen Departements wird mit der Ausführung diese
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-19.12.2018
+18.12.2019
 
 6
 
 Inkrafttreten
-01.01.2018
+01.01.2020
 
 Element
 Erlass
@@ -622,7 +602,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2019-010
+RO/AGS 2020-004
 
 805.110
 
@@ -631,15 +611,15 @@ Element
 Erlass
 
 Beschluss
-19.12.2018
+18.12.2019
 
 Inkrafttreten
-01.01.2018
+01.01.2020
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2019-010
+RO/AGS 2020-004
 
 7
