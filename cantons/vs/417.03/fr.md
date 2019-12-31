@@ -3,2778 +3,472 @@ jurisdiction: "VS"
 number: "417.03"
 title: "Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/94313/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18715"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-417.03
+Loi fixant le traitement du personnel des écoles de formation professionnelle supérieure \*
 
-Loi
-fixant le traitement du personnel des écoles
-de formation professionnelle supérieure *
-du 17.11.1988 (état 01.01.2015)
+du 17.11.1988 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
+
 vu les articles 41 alinéa 1 lettre d et 42 de la Constitution cantonale;
+
 vu les articles 93 et 94 de la loi sur l'instruction publique du 4 juillet 1962;
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
 
-1 Dispositions générales
-Art. 1 *
+# 1 Dispositions générales
 
-Champ d'application
+###### Art. 1 \* Champ d'application
 
-La présente loi fixe le plan de classement du corps enseignant, respectivement du corps professoral des écoles de formation professionnelle supérieure suivantes: *
-1
+<sup>1</sup> La présente loi fixe le plan de classement du corps enseignant, respectivement du corps professoral des écoles de formation professionnelle supérieure suivantes: \*
 
-a)
-b) *
-c) *
-d) *
-e) *
-2
+- a) CFPS: Centre de formation pédagogique et sociale, à Sion;
+- b) \* HEP: Haute école pédagogique, à St-Maurice et Brigue.
+- c) \*…
+- d) \*…
+- e) \*…
 
-CFPS: Centre de formation pédagogique et sociale, à Sion;
-HEP: Haute école pédagogique, à St-Maurice et Brigue.
-…
-…
-…
+<sup>2</sup> … \*
 
-…*
+<sup>3</sup> Le traitement du personnel administratif et technique de la HEP est fixé par la loi sur le traitement du personnel de l'Etat. \*
 
-Le traitement du personnel administratif et technique de la HEP est fixé
-par la loi sur le traitement du personnel de l'Etat. *
-3
+<sup>4</sup> Toute désignation de personnes, de statut ou de fonction s'entend indifféremment au féminin et au masculin.
 
-Toute désignation de personnes, de statut ou de fonction s'entend indifféremment au féminin et au masculin.
-4
+###### Art. 2 \* Droit
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> Le personnel dont le traitement est régi par la présente loi (ci-après: le personnel) a droit à une rémunération dont les éléments sont les suivants: \*
 
-1
+- a) traitement de base;
+- b) parts d'expérience;
+- c) treizième salaire;
+- d) \* allocations sociales.
 
-417.03
-Art. 2 *
+###### Art. 2a \* Paliers d'attente
 
-Droit
+<sup>1</sup> Par voie d'ordonnance, le Conseil d'Etat peut instituer, lors de l'engagement, des paliers d'attente entraînant une réduction du traitement fixé par les dispositions légales ordinaires figurant ci-après, de:
 
-Le personnel dont le traitement est régi par la présente loi (ci-après: le
-personnel) a droit à une rémunération dont les éléments sont les suivants: *
-1
+- a) 6 pour cent la première année;
+- b) 4 pour cent la deuxième année;
+- c) 2 pour cent la troisième année.
 
-a)
-b)
-c)
-d) *
+###### Art. 2b \* Adaptation
 
-traitement de base;
-parts d'expérience;
-treizième salaire;
-allocations sociales.
+<sup>1</sup> Si le marché du travail le demande, et la situation financière et économique du canton le permet, le Conseil d'Etat peut, par voie d'ordonnance, augmenter d'une manière adéquate le traitement fixé par le plan de classement, jusqu'à un maximum de 5 pour cent.
 
-Art. 2a *
+<sup>2</sup> Sur proposition du Conseil d'école respectif, le Conseil d'Etat peut augmenter exceptionnellement, pour des cas particuliers, le traitement annuel fixé dans la présente loi jusqu'à concurrence de 20 pour cent. Le Conseil d'Etat informe annuellement la commission des finances dans son rapport de gestion des cas particuliers. \*
 
-Paliers d'attente
+###### Art. 3 \* Parts d'expérience
 
-Par voie d'ordonnance, le Conseil d'Etat peut instituer, lors de l'engagement, des paliers d'attente entraînant une réduction du traitement fixé par
-les dispositions légales ordinaires figurant ci-après, de:
-1
+<sup>1</sup> La différence entre le traitement minimal et le traitement maximal correspond à 24 parts d'expérience dont les 14 premières sont de 2.5 pour cent chacune et les dix suivantes de 1 pour cent chacune. \*
 
-a)
-b)
-c)
+<sup>2</sup> Demeure réservée la situation des assistants du CFPS. \*
 
-6 pour cent la première année;
-4 pour cent la deuxième année;
-2 pour cent la troisième année.
+<sup>3</sup> Le personnel reçoit en principe chaque année une part d'expérience. \*
 
-Art. 2b *
+<sup>4</sup> En cas d'insuffisance, le département peut réduire ou supprimer l'évolution des parts d'expérience. \*
 
-Adaptation
+<sup>5</sup> Les modalités d'application relatives aux parts d'expérience sont fixées dans une ordonnance du Conseil d'Etat. Celui-ci pourra prévoir que l'évolution des parts d'expérience ne commence qu'après épuisement des paliers d'attente. \*
 
-Si le marché du travail le demande, et la situation financière et économique du canton le permet, le Conseil d'Etat peut, par voie d'ordonnance,
-augmenter d'une manière adéquate le traitement fixé par le plan de classement, jusqu'à un maximum de 5 pour cent.
-1
+<sup>6</sup> En fonction de la situation du ménage financier de l'Etat, le Conseil d'Etat peut appliquer aux taux des parts d'expérience un coefficient de 0.6 à 1.4. Sauf décision contraire, le coefficient déterminant est 1. \*
 
-Sur proposition du Conseil d'école respectif, le Conseil d'Etat peut augmenter exceptionnellement, pour des cas particuliers, le traitement annuel
-fixé dans la présente loi jusqu'à concurrence de 20 pour cent. Le Conseil
-d'Etat informe annuellement la commission des finances dans son rapport
-de gestion des cas particuliers. *
-2
+###### Art. 3a \* Treizième salaire
 
-Art. 3 *
+<sup>1</sup> En sus de son traitement annuel, le personnel a droit à un treizième salaire.
 
-Parts d'expérience
+<sup>2</sup> Ce dernier est égal au douzième du traitement annuel de base, augmenté des parts d'expérience. Il est versé au mois de décembre.
 
-La différence entre le traitement minimal et le traitement maximal corres pond à 24 parts d'expérience dont les 14 premières sont de 2.5 pour
-cent chacune et les dix suivantes de 1 pour cent chacune. *
-1
+<sup>3</sup> … \*
 
-2
+<sup>4</sup> Les modalités d'introduction et d'application sont fixées dans une ordonnance du Conseil d'Etat.
 
-Demeure réservée la situation des assistants du CFPS. *
+###### Art. 3b \* Allocations diverses
 
-3
+<sup>1</sup> Le personnel perçoit, en sus du traitement de base, les allocations sociales et de renchérissement, et le traitement en cas de maladie et d'accident conformément aux dispositions réglant le traitement du personnel de l'Etat et du personnel engagé par contrat de droit privé. \*
 
-Le personnel reçoit en principe chaque année une part d'expérience. *
+<sup>2</sup> Le cumul des traitements est interdit. Demeure réservé le versement d'honoraires fixé par le Conseil d'Etat pour les activités supplémentaires demandées ou approuvées par le département et accomplies en dehors du cahier des charges et du temps normal de travail.
 
-2
+###### Art. 3c \* Réduction d'activité
 
-417.03
-En cas d'insuffisance, le département peut réduire ou supprimer l'évolution des parts d'expérience. *
-4
+<sup>1</sup> Par voie d'ordonnance, le Conseil d'Etat peut prévoir la possibilité pour le personnel des écoles de formation professionnelle supérieure de réduire, à sa demande, son taux d'activité de six heures d'enseignement par semaine, respectivement de 20 pour cent pour le personnel de la HEP, dès le début de l’âge flexible de retraite. \*
 
-Les modalités d'application relatives aux parts d'expérience sont fixées
-dans une ordonnance du Conseil d'Etat. Celui-ci pourra prévoir que l'évolution des parts d'expérience ne commence qu'après épuisement des paliers
-d'attente. *
-5
+<sup>2</sup> Cette réduction entraîne une réduction correspondante du traitement.
 
-En fonction de la situation du ménage financier de l'Etat, le Conseil d'Etat
-peut appliquer aux taux des parts d'expérience un coefficient de 0.6 à 1.4.
-Sauf décision contraire, le coefficient déterminant est 1. *
-6
+<sup>3</sup> L'Etat prend à sa charge au moins le versement des cotisations de prévoyance professionnelle de l'employeur afférentes à la part d'activité réduite, et permettant de maintenir le traitement assuré à son niveau antérieur.
 
-Art. 3a *
+###### Art. 3d \* Indemnité en capital
 
-Treizième salaire
+<sup>1</sup> Par voie d'ordonnance, le Conseil d'Etat peut prévoir le versement par l'Etat d'une indemnité en capital au personnel qui prend une retraite anticipée.
 
-En sus de son traitement annuel, le personnel a droit à un treizième salaire.
-1
+<sup>2</sup> Le montant de cette indemnité ne pourra dépasser celui du traitement annuel assuré.
 
-Ce dernier est égal au douzième du traitement annuel de base, augmenté
-des parts d'expérience. Il est versé au mois de décembre.
-2
+###### Art. 3e \* Jours chômés
 
-3
+<sup>1</sup> Le Conseil d'Etat peut accorder au personnel jusqu'à trois jours chômés supplémentaires.
 
-…*
+<sup>2</sup> Cette mesure peut être assortie d'incidences salariales.
 
-Les modalités d'introduction et d'application sont fixées dans une ordonnance du Conseil d'Etat.
-4
+# 2 Personnel enseignant du CFPS
 
-Art. 3b *
+###### Art. 4 Plan de classsement
 
-Allocations diverses
+<sup>1</sup> Le traitement annuel du corps enseignant du Centre de formation pédagogique et sociale est fixé comme il suit:
 
-Le personnel perçoit, en sus du traitement de base, les allocations sociales et de renchérissement, et le traitement en cas de maladie et d'accident conformément aux dispositions réglant le traitement du personnel de
-l'Etat et du personnel engagé par contrat de droit privé. *
-1
+- a) directeur:
+  - 1. \* minimum Fr. 96'319
+  - 2. \* maximum Fr. 139'663
+- b) responsable de formation:
+  - 1. \* minimum Fr. 84'530
+  - 2. \* maximum Fr. 122'568
+- c) professeur et chargé de cours:
+  - 1. \* minimum Fr. 84'530
+  - 2. \* maximum Fr. 122'568
+- d) professeur invité: fixé de cas en cas par le Département de l'éducation, de la culture et du sport (ci-après: le département)
+- e) assistant:
+  - 1. \* minimum Fr. 36'000
+  - 2. \* maximum Fr. 60'728
 
-Le cumul des traitements est interdit. Demeure réservé le versement
-d'honoraires fixé par le Conseil d'Etat pour les activités supplémentaires
-demandées ou approuvées par le département et accomplies en dehors du
-cahier des charges et du temps normal de travail.
-2
+###### Art. 5 Charges d'enseignement du directeur et des responsables de formation
 
-Art. 3c *
+<sup>1</sup> Le directeur et les responsables de formation conservent une activité d'enseignement dont la durée est fixée par le Conseil d'Etat.
 
-Réduction d'activité
+###### Art. 5a \* Treizième salaire
 
-Par voie d'ordonnance, le Conseil d'Etat peut prévoir la possibilité pour le
-personnel des écoles de formation professionnelle supérieure de réduire, à
-sa demande, son taux d'activité de six heures d'enseignement par semaine, respectivement de 20 pour cent pour le personnel de la HEP, au
-maximum dans les cinq ans précédant l'âge de la retraite statutaire. *
-1
+<sup>1</sup> Le versement du dernier sixième du treizième salaire est suspendu.
 
-2
+<sup>2</sup> Par voie de décision, le Grand Conseil peut lever cette mesure si la situation du ménage financier de l'Etat le permet.
 
-Cette réduction entraîne une réduction correspondante du traitement.
-3
+###### Art. 6 Calcul des traitements
 
-417.03
-L'Etat prend à sa charge au moins le versement des cotisations de prévoyance professionnelle de l'employeur afférentes à la part d'activité réduite, et permettant de maintenir le traitement assuré à son niveau antérieur.
-3
+<sup>1</sup> Les responsables de formation, professeurs et chargés de cours sont rémunérés proportionnellement à leurs charges et à leur niveau d'enseignement.
 
-Art. 3d *
+<sup>2</sup> Les traitements fixés à l'article 4 lettre b et c correspondent à une charge hebdomadaire d'enseignement de vingt-trois heures.
 
-Indemnité en capital
+###### Art. 7 Assistants
 
-Par voie d'ordonnance, le Conseil d'Etat peut prévoir le versement par
-l'Etat d'une indemnité en capital au personnel qui prend une retraite anticipée.
-1
+<sup>1</sup> Le traitement des assistants est fixé de cas en cas en fonction de leur activité au CFPS et de leur formation et en tenant compte de l'article 4 lettre e.
 
-Le montant de cette indemnité ne pourra dépasser celui du traitement annuel assuré.
-2
+# 3 … \*
 
-Art. 3e *
+###### Art. 8 \*…
 
-Jours chômés
+###### Art. 9 \*…
 
-Le Conseil d'Etat peut accorder au personnel jusqu'à trois jours chômés
-supplémentaires.
-1
+###### Art. 10 \*…
 
-2
+###### Art. 11 \*…
 
-Cette mesure peut être assortie d'incidences salariales.
+# 4 … \*
 
-2 Personnel enseignant du CFPS
-Art. 4
+###### Art. 12 \*…
 
-Plan de classsement
+###### Art. 13 \*…
 
-Le traitement annuel du corps enseignant du Centre de formation pédagogique et sociale est fixé comme il suit:
-1
+###### Art. 14 \*…
 
-a)
+###### Art. 15 \*…
 
-b)
+# 5 … \*
 
-c)
+###### Art. 16 \*…
 
-d)
+###### Art. 17 \*…
 
-4
+###### Art. 18 \*…
 
-directeur:
-1. * minimum
-Fr. 96'319
-2. * maximum
-Fr. 139'663
-responsable de formation:
-1. * minimum
-Fr. 84'530
-2. * maximum
-Fr. 122'568
-professeur et chargé de cours:
-1. * minimum
-Fr. 84'530
-2. * maximum
-Fr. 122'568
-professeur invité: fixé de cas en cas par le Département de l'éducation, de la culture et du sport (ci-après: le département)
+###### Art. 19 \*…
 
-417.03
-e)
+# 6 Personnel enseignant de la HEP \*
 
-assistant:
-1. * minimum
-2. * maximum
+###### Art. 20 \* Plan de classement
 
-Art. 5
+<sup>1</sup> Le traitement annuel du corps enseignant de la HEP est fixé comme il suit:
 
-Fr. 36'000
-Fr. 60'728
+- a) directeur:
+  - 1. \* minimum Fr. 107'182
+  - 2. \* maximum Fr. 155'414
+- b) adjoint à la direction:
+  - 1. \* minimum Fr. 96'319
+  - 2. \* maximum Fr. 139'663
+- c) professeur:
+  - 1. \* minimum Fr. 90'233
+  - 2. \* maximum Fr. 130'838
+- d) chargé d'enseignement:
+  - 1. minimum Fr. 86'390
+  - 2. maximum Fr. 125'266
+- e) …
+- f) …
 
-Charges d'enseignement du directeur et des responsables de
-formation
+###### Art. 21 \* Charge d'enseignement du directeur et des adjoints à la direction
 
-Le directeur et les responsables de formation conservent une activité
-d'enseignement dont la durée est fixée par le Conseil d'Etat.
-1
+<sup>1</sup> La charge d'enseignement du directeur et des adjoints à la direction est fixée par les articles 11 alinéa 3 et 12 alinéa 3 de l'ordonnance concernant le statut du personnel de la HEP.
 
-Art. 5a *
-1
+###### Art. 22 Calcul des traitements
 
-Treizième salaire
+<sup>1</sup> Les professeurs et les chargés d'enseignement sont rémunérés proportionnellement à leurs taux d'activité. \*
 
-Le versement du dernier sixième du treizième salaire est suspendu.
+<sup>2</sup> Les traitements fixés à l'article 20 correspondent au temps de travail annuel fixé dans l'ordonnance concernant le statut du personnel de la HEP. \*
 
-Par voie de décision, le Grand Conseil peut lever cette mesure si la situation du ménage financier de l'Etat le permet.
-2
+###### Art. 23 \*…
 
-Art. 6
+# 7 Dispositions finales
 
-Calcul des traitements
+###### Art. 24 Indice
 
-Les responsables de formation, professeurs et chargés de cours sont rémunérés proportionnellement à leurs charges et à leur niveau d'enseignement.
-1
+<sup>1</sup> Les traitements fixés dans les plans de classement correspondent à 105.6 points de l'indice suisse des prix à la consommation au 1<sup>er</sup> janvier 2000. \*
 
-Les traitements fixés à l'article 4 lettre b et c correspondent à une charge
-hebdomadaire d'enseignement de vingt-trois heures.
-2
+###### Art. 24a \* Commission de classification
 
-Art. 7
+<sup>1</sup> La commission de classification instituée par l'article 4<sup>quater</sup> de la loi concernant le traitement du personnel enseignant des écoles primaires, du cycle d'orientation et des écoles secondaires du deuxième degré du 12 novembre 1982, fonctionne également dans le domaine régi par la présente loi. \*
 
-Assistants
+###### Art. 25 \* Droit acquis
 
-Le traitement des assistants est fixé de cas en cas en fonction de leur activité au CFPS et de leur formation et en tenant compte de l'article 4 lettre
-e.
-1
+<sup>1</sup> L'entrée en vigueur de la modification du 27 septembre 2000 ne diminue pas le traitement du personnel en fonction à la HES-Valais (anciennement EIV, ESCEA/HWV). Les traitements des titulaires des fonctions hiérarchiques de directeur et de responsables de départements ou autres fonctions dirigeantes, telles que prévues sous le régime (ancien) du décret concernant la création de l'école d'ingénieurs ETS du canton du Valais du 26 juin 1987, ne sont pas acquis à leurs titulaires, dans la mesure où lesdits postes sont transformés, supprimés ou réduits. Il en va de même dans les cas de changement de fonction individuelle. \*
 
-3…*
-Art. 8 *
+<sup>2</sup> Le principe arrêté à l'alinéa précédent est également valable pour les titulaires des fonctions de directeurs et de remplaçants telles que prévues sous le régime (ancien) du décret concernant la création d'une école supérieure de cadres pour l'économie et l'administration (ESCEA) à Viège du 29 janvier 1988 ainsi que du décret concernant la création d'une école supérieure de cadres pour l'économie et l'administration (ESCEA) et l'achat à cette fin des immeubles du collège Regina Pacis à Saint-Maurice du 29 janvier 1988.
 
-…
+###### Art. 25a \*…
 
-Art. 9 *
+###### Art. 26 Litiges
 
-…
+<sup>1</sup> Les litiges qui pourraient survenir dans l'interprétation et l'application de la présente loi sont tranchés par le Conseil d'Etat. \*
 
-Art. 10 *
+<sup>2</sup> La procédure de recours est réglée par la loi sur la procédure et la juridiction administratives.
 
-…
-5
+###### Art. 27 Entrée en vigueur
 
-417.03
-Art. 11 *
-
-…
-
-4…*
-Art. 12 *
-
-…
-
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
-
-…
-
-5…*
-Art. 16 *
-
-…
-
-Art. 17 *
-
-…
-
-Art. 18 *
-
-…
-
-Art. 19 *
-
-…
-
-6 Personnel enseignant de la HEP *
-Art. 20 *
-
-Plan de classement
-
-Le traitement annuel du corps enseignant de la HEP est fixé comme il
-suit:
-1
-
-a)
-
-6
-
-directeur:
-1. * minimum
-2. * maximum
-
-Fr. 107'182
-Fr. 155'414
-
-417.03
-b)
-
-c)
-
-d)
-
-e)
-f)
-
-adjoint à la direction:
-1. * minimum
-2. * maximum
-professeur:
-1. * minimum
-2. * maximum
-chargé d'enseignement:
-1.
-minimum
-2.
-maximum
-…
-…
-
-Art. 21 *
-
-Fr. 96'319
-Fr. 139'663
-Fr. 90'233
-Fr. 130'838
-Fr. 86'390
-Fr. 125'266
-
-Charge d'enseignement du directeur et des adjoints à la direction
-
-La charge d'enseignement du directeur et des adjoints à la direction est
-fixée par les articles 11 alinéa 3 et 12 alinéa 3 de l'ordonnance concernant
-le statut du personnel de la HEP.
-1
-
-Art. 22
-
-Calcul des traitements
-
-Les professeurs et les chargés d'enseignement sont rémunérés proportionnellement à leurs taux d'activité. *
-1
-
-Les traitements fixés à l'article 20 correspondent au temps de travail annuel fixé dans l'ordonnance concernant le statut du personnel de la HEP. *
-2
-
-Art. 23 *
-
-…
-
-7 Dispositions finales
-Art. 24
-
-Indice
-
-Les traitements fixés dans les plans de classement correspondent à 105.6
-points de l'indice suisse des prix à la consommation au 1er janvier 2000. *
-1
-
-7
-
-417.03
-Art. 24a * Commission de classification
-La commission de classification instituée par l'article 4quater de la loi concernant le traitement du personnel enseignant des écoles primaires, du cycle
-d'orientation et des écoles secondaires du deuxième degré du 12 novembre 1982, fonctionne également dans le domaine régi par la présente
-loi. *
-1
-
-Art. 25 *
-
-Droit acquis
-
-L'entrée en vigueur de la modification du 27 septembre 2000 ne diminue
-pas le traitement du personnel en fonction à la HES-Valais (anciennement
-EIV, ESCEA/HWV). Les traitements des titulaires des fonctions hiérarchiques de directeur et de responsables de départements ou autres fonctions dirigeantes, telles que prévues sous le régime (ancien) du décret
-concernant la création de l'école d'ingénieurs ETS du canton du Valais du
-26 juin 1987, ne sont pas acquis à leurs titulaires, dans la mesure où lesdits postes sont transformés, supprimés ou réduits. Il en va de même dans
-les cas de changement de fonction individuelle. *
-1
-
-Le principe arrêté à l'alinéa précédent est également valable pour les titulaires des fonctions de directeurs et de remplaçants telles que prévues
-sous le régime (ancien) du décret concernant la création d'une école supérieure de cadres pour l'économie et l'administration (ESCEA) à Viège du 29
-janvier 1988 ainsi que du décret concernant la création d'une école supérieure de cadres pour l'économie et l'administration (ESCEA) et l'achat à
-cette fin des immeubles du collège Regina Pacis à Saint-Maurice du 29 janvier 1988.
-2
-
-Art. 25a * …
-Art. 26
-
-Litiges
-
-Les litiges qui pourraient survenir dans l'interprétation et l'application de la
-présente loi sont tranchés par le Conseil d'Etat. *
-1
-
-La procédure de recours est réglée par la loi sur la procédure et la juridiction administratives.
-2
-
-Art. 27
-1
-
-8
-
-Entrée en vigueur
-
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. *
-
-417.03
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. \*
 
 Tableau des modifications par date de décision
-Décision
 
-Elément
-
-Modification
-
-Source publication
-
-17.11.1988
-
-Entrée en
-vigueur
-01.01.1988
-
-Acte législatif
-
-20.06.1990
-
-01.09.1990
-
-Art. 2
-
-20.06.1990
-
-01.09.1990
-
-Art. 3
-
-20.06.1990
-
-01.09.1990
-
-Art. 3a
-
-première
-version
-révisé
-totalement
-révisé
-totalement
-introduit
-
-20.06.1990
-
-01.09.1990
-
-Art. 3b
-
-introduit
-
-20.06.1990
-
-01.09.1990
-
-Art. 4 al. 1, a), 1.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 4 al. 1, a), 2.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 4 al. 1, b), 1.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 4 al. 1, b), 2.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 4 al. 1, c), 1.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 4 al. 1, c), 2.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 4 al. 1, e), 1.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 4 al. 1, e), 2.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 8
-
-20.06.1990
-
-01.09.1990
-
-Art. 12
-
-20.06.1990
-
-01.09.1990
-
-Art. 16
-
-20.06.1990
-
-01.09.1990
-
-Art. 20 al. 1, a), 1.
-
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 20 al. 1, a), 2.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 20 al. 1, b), 1.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 20 al. 1, b), 2.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 20 al. 1, c), 1.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 20 al. 1, c), 2.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 20 al. 1, f), 1.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 20 al. 1, f), 2.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-Art. 24 al. 1
-
-modifié
-
-RO/AGS 1988 f 95, 204
-| d 97, 212
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-
-9
-
-417.03
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-20.06.1990
-
-Entrée en
-vigueur
-01.09.1990
-
-Art. 24a
-
-introduit
-
-20.06.1990
-
-01.09.1990
-
-Art. 25a
-
-introduit
-
-12.11.1993
-
-01.01.1994
-
-Art. 25a
-
-abrogé
-
-20.06.1995
-
-01.01.1996
-
-Art. 1 al. 1
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-Art. 2 al. 1, d)
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-Art. 2a
-
-introduit
-
-20.06.1995
-
-01.01.1996
-
-Art. 2b
-
-introduit
-
-20.06.1995
-
-01.01.1996
-
-Art. 3 al. 1
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-Art. 3 al. 2
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-Art. 3 al. 3
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-Art. 3 al. 4
-
-introduit
-
-20.06.1995
-
-01.01.1996
-
-Art. 3 al. 5
-
-introduit
-
-20.06.1995
-
-01.01.1996
-
-Art. 3 al. 6
-
-introduit
-
-20.06.1995
-
-01.01.1996
-
-Art. 3a al. 3
-
-abrogé
-
-20.06.1995
-
-01.01.1996
-
-Art. 3b al. 1
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-Art. 3c
-
-introduit
-
-20.06.1995
-
-01.01.1996
-
-Art. 3d
-
-introduit
-
-20.06.1995
-
-01.01.1996
-
-Art. 3e
-
-introduit
-
-20.06.1995
-
-01.01.1996
-
-Art. 5a
-
-introduit
-
-20.06.1995
-
-01.01.1996
-
-Art. 24a al. 1
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-Art. 25 al. 1
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-Art. 26 al. 1
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-Art. 27 al. 1
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Titre de l'acte
-législatif
-Art. 1
-
-27.09.2000
-
-01.01.2001
-
-Art. 2 al. 1
-
-révisé
-totalement
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 2b al. 2
-
-introduit
-
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1993 f 33 | d
-38
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-
-10
-
-417.03
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-27.09.2000
-
-Entrée en
-vigueur
-01.01.2001
-
-Art. 3 al. 2
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 3b al. 1
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 3c al. 1
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 4 al. 1, a), 1.
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 4 al. 1, a), 2.
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 4 al. 1, b), 1.
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 4 al. 1, b), 2.
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 4 al. 1, c), 1.
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 4 al. 1, c), 2.
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 4 al. 1, e), 1.
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 4 al. 1, e), 2.
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 12
-
-27.09.2000
-
-01.01.2001
-
-Art. 15 al. 1
-
-révisé
-totalement
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 16
-
-27.09.2000
-
-01.01.2001
-
-Art. 17
-
-27.09.2000
-
-01.01.2001
-
-Art. 18 al. 1
-
-révisé
-totalement
-révisé
-totalement
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 18 al. 2
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 19
-
-abrogé
-
-27.09.2000
-
-01.03.2001
-
-Titre 6
-
-modifié
-
-27.09.2000
-
-01.03.2001
-
-Art. 20
-
-27.09.2000
-
-01.03.2001
-
-Art. 21
-
-27.09.2000
-
-01.03.2001
-
-Art. 22 al. 1
-
-révisé
-totalement
-révisé
-totalement
-modifié
-
-27.09.2000
-
-01.03.2001
-
-Art. 22 al. 2
-
-modifié
-
-27.09.2000
-
-01.03.2001
-
-Art. 23
-
-abrogé
-
-27.09.2000
-
-01.01.2001
-
-Art. 24 al. 1
-
-modifié
-
-27.09.2000
-
-01.01.2001
-
-Art. 25
-
-08.11.2007
-
-01.04.2008
-
-Art. 1 al. 1, c)
-
-révisé
-totalement
-modifié
-
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-BO/Abl. 49/2007,
-24/2008
-
-11
-
-417.03
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-08.11.2007
-
-Entrée en
-vigueur
-01.04.2008
-
-Art. 1 al. 1, d)
-
-modifié
-
-08.11.2007
-
-01.04.2008
-
-Art. 1 al. 1, e)
-
-abrogé
-
-11.09.2008
-
-01.01.2009
-
-Art. 2 al. 1, d)
-
-modifié
-
-11.09.2008
-
-01.01.2009
-
-Art. 3b al. 1
-
-modifié
-
-17.06.2010
-
-01.10.2010
-
-Art. 1 al. 1, b)
-
-modifié
-
-17.06.2010
-
-01.10.2010
-
-Art. 1 al. 1, c)
-
-modifié
-
-17.06.2010
-
-01.10.2010
-
-Art. 1 al. 1, d)
-
-abrogé
-
-17.06.2010
-
-01.10.2010
-
-Titre 3
-
-abrogé
-
-17.06.2010
-
-01.10.2010
-
-Art. 8
-
-abrogé
-
-17.06.2010
-
-01.10.2010
-
-Art. 9
-
-abrogé
-
-17.06.2010
-
-01.10.2010
-
-Art. 10
-
-abrogé
-
-17.06.2010
-
-01.10.2010
-
-Art. 11
-
-abrogé
-
-14.09.2011
-
-01.09.2012
-
-Art. 1 al. 3
-
-modifié
-
-14.09.2011
-
-01.09.2012
-
-Art. 3b al. 1
-
-modifié
-
-16.11.2012
-
-01.01.2015
-
-Art. 1 al. 1, b)
-
-modifié
-
-16.11.2012
-
-01.01.2015
-
-Art. 1 al. 1, c)
-
-abrogé
-
-16.11.2012
-
-01.01.2015
-
-Art. 1 al. 2
-
-abrogé
-
-16.11.2012
-
-01.01.2015
-
-Art. 1 al. 3
-
-modifié
-
-16.11.2012
-
-01.01.2015
-
-Art. 3 al. 2
-
-modifié
-
-16.11.2012
-
-01.01.2015
-
-Art. 3c al. 1
-
-modifié
-
-16.11.2012
-
-01.01.2015
-
-Titre 4
-
-abrogé
-
-16.11.2012
-
-01.01.2015
-
-Art. 12
-
-abrogé
-
-16.11.2012
-
-01.01.2015
-
-Art. 13
-
-abrogé
-
-16.11.2012
-
-01.01.2015
-
-Art. 14
-
-abrogé
-
-16.11.2012
-
-01.01.2015
-
-Art. 15
-
-abrogé
-
-16.11.2012
-
-01.01.2015
-
-Titre 5
-
-abrogé
-
-16.11.2012
-
-01.01.2015
-
-Art. 16
-
-abrogé
-
-BO/Abl. 49/2007,
-24/2008
-BO/Abl. 49/2007,
-24/2008
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-
-12
-
-417.03
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-16.11.2012
-
-Entrée en
-vigueur
-01.01.2015
-
-Art. 17
-
-abrogé
-
-16.11.2012
-
-01.01.2015
-
-Art. 18
-
-abrogé
-
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-
-13
-
-417.03
+| Adoption |  | Entrée en vigueur |  | Elément |  | Modification |  | Source publication |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 17.11.1988 |  | 01.01.1988 |  | Acte législatif |  | première version |  | RO/AGS 1988 f 95, 204 \| d 97, 212 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 2 |  | révisé totalement |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 3 |  | révisé totalement |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 3a |  | introduit |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 3b |  | introduit |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 4 al. 1, a), 1. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 4 al. 1, a), 2. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 4 al. 1, b), 1. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 4 al. 1, b), 2. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 4 al. 1, c), 1. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 4 al. 1, c), 2. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 4 al. 1, e), 1. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 4 al. 1, e), 2. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 8 |  | révisé totalement |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 12 |  | révisé totalement |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 16 |  | révisé totalement |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 20 al. 1, a), 1. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 20 al. 1, a), 2. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 20 al. 1, b), 1. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 20 al. 1, b), 2. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 20 al. 1, c), 1. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 20 al. 1, c), 2. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 20 al. 1, f), 1. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 20 al. 1, f), 2. |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 24 al. 1 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 24a |  | introduit |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 20.06.1990 |  | 01.09.1990 |  | Art. 25a |  | introduit |  | RO/AGS 1990 f 57 \| d 58 |  |
+| 12.11.1993 |  | 01.01.1994 |  | Art. 25a |  | abrogé |  | RO/AGS 1993 f 33 \| d 38 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 1 al. 1 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 2 al. 1, d) |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 2a |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 2b |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3 al. 1 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3 al. 2 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3 al. 3 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3 al. 4 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3 al. 5 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3 al. 6 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3a al. 3 |  | abrogé |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3b al. 1 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3c |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3d |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 3e |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 5a |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 24a al. 1 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 25 al. 1 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 26 al. 1 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 20.06.1995 |  | 01.01.1996 |  | Art. 27 al. 1 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Titre de l'acte législatif |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 1 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 2 al. 1 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 2b al. 2 |  | introduit |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 3 al. 2 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 3b al. 1 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 3c al. 1 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 4 al. 1, a), 1. |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 4 al. 1, a), 2. |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 4 al. 1, b), 1. |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 4 al. 1, b), 2. |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 4 al. 1, c), 1. |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 4 al. 1, c), 2. |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 4 al. 1, e), 1. |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 4 al. 1, e), 2. |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 12 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 15 al. 1 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 16 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 17 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 18 al. 1 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 18 al. 2 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 19 |  | abrogé |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Titre 6 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Art. 20 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Art. 21 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Art. 22 al. 1 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Art. 22 al. 2 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Art. 23 |  | abrogé |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 24 al. 1 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 27.09.2000 |  | 01.01.2001 |  | Art. 25 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| 08.11.2007 |  | 01.04.2008 |  | Art. 1 al. 1, c) |  | modifié |  | BO/Abl. 49/2007, 24/2008 |  |
+| 08.11.2007 |  | 01.04.2008 |  | Art. 1 al. 1, d) |  | modifié |  | BO/Abl. 49/2007, 24/2008 |  |
+| 08.11.2007 |  | 01.04.2008 |  | Art. 1 al. 1, e) |  | abrogé |  | BO/Abl. 49/2007, 24/2008 |  |
+| 11.09.2008 |  | 01.01.2009 |  | Art. 2 al. 1, d) |  | modifié |  | BO/Abl. 39/2008, 41/2008 |  |
+| 11.09.2008 |  | 01.01.2009 |  | Art. 3b al. 1 |  | modifié |  | BO/Abl. 39/2008, 41/2008 |  |
+| 17.06.2010 |  | 01.10.2010 |  | Art. 1 al. 1, b) |  | modifié |  | BO/Abl. 28/2010, 49/2010 |  |
+| 17.06.2010 |  | 01.10.2010 |  | Art. 1 al. 1, c) |  | modifié |  | BO/Abl. 28/2010, 49/2010 |  |
+| 17.06.2010 |  | 01.10.2010 |  | Art. 1 al. 1, d) |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| 17.06.2010 |  | 01.10.2010 |  | Titre 3 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| 17.06.2010 |  | 01.10.2010 |  | Art. 8 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| 17.06.2010 |  | 01.10.2010 |  | Art. 9 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| 17.06.2010 |  | 01.10.2010 |  | Art. 10 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| 17.06.2010 |  | 01.10.2010 |  | Art. 11 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| 14.09.2011 |  | 01.09.2012 |  | Art. 1 al. 3 |  | modifié |  | BO/Abl. 38/2011, 52/2011 |  |
+| 14.09.2011 |  | 01.09.2012 |  | Art. 3b al. 1 |  | modifié |  | BO/Abl. 38/2011, 52/2011 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 1 al. 1, b) |  | modifié |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 1 al. 1, c) |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 1 al. 2 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 1 al. 3 |  | modifié |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 3 al. 2 |  | modifié |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 3c al. 1 |  | modifié |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Titre 4 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 12 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 13 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 14 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 15 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Titre 5 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 16 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 17 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 16.11.2012 |  | 01.01.2015 |  | Art. 18 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| 14.12.2018 |  | 01.01.2020 |  | Art. 3c al. 1 |  | modifié |  | RO/AGS 2019-105, 2019-106 |  |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
-
-Acte législatif
-
-17.11.1988
-
-Entrée en
-vigueur
-01.01.1988
-
-Titre de l'acte
-législatif
-Art. 1
-
-27.09.2000
-
-01.01.2001
-
-27.09.2000
-
-01.01.2001
-
-Art. 1 al. 1
-
-20.06.1995
-
-01.01.1996
-
-révisé
-totalement
-modifié
-
-Art. 1 al. 1, b)
-
-17.06.2010
-
-01.10.2010
-
-modifié
-
-Art. 1 al. 1, b)
-
-16.11.2012
-
-01.01.2015
-
-modifié
-
-Art. 1 al. 1, c)
-
-08.11.2007
-
-01.04.2008
-
-modifié
-
-Art. 1 al. 1, c)
-
-17.06.2010
-
-01.10.2010
-
-modifié
-
-Art. 1 al. 1, c)
-
-16.11.2012
-
-01.01.2015
-
-abrogé
-
-Art. 1 al. 1, d)
-
-08.11.2007
-
-01.04.2008
-
-modifié
-
-Art. 1 al. 1, d)
-
-17.06.2010
-
-01.10.2010
-
-abrogé
-
-Art. 1 al. 1, e)
-
-08.11.2007
-
-01.04.2008
-
-abrogé
-
-Art. 1 al. 2
-
-16.11.2012
-
-01.01.2015
-
-abrogé
-
-Art. 1 al. 3
-
-14.09.2011
-
-01.09.2012
-
-modifié
-
-Art. 1 al. 3
-
-16.11.2012
-
-01.01.2015
-
-modifié
-
-Art. 2
-
-20.06.1990
-
-01.09.1990
-
-Art. 2 al. 1
-
-27.09.2000
-
-01.01.2001
-
-révisé
-totalement
-modifié
-
-Art. 2 al. 1, d)
-
-20.06.1995
-
-01.01.1996
-
-modifié
-
-Art. 2 al. 1, d)
-
-11.09.2008
-
-01.01.2009
-
-modifié
-
-Art. 2a
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 2b
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 2b al. 2
-
-27.09.2000
-
-01.01.2001
-
-introduit
-
-Art. 3
-
-20.06.1990
-
-01.09.1990
-
-Art. 3 al. 1
-
-20.06.1995
-
-01.01.1996
-
-révisé
-totalement
-modifié
-
-Art. 3 al. 2
-
-20.06.1995
-
-01.01.1996
-
-modifié
-
-14
-
-Modification
-
-Source publication
-
-première
-version
-modifié
-
-RO/AGS 1988 f 95, 204
-| d 97, 212
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1995 f 43 | d
-45
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 49/2007,
-24/2008
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 49/2007,
-24/2008
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 49/2007,
-24/2008
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 50/2012,
-52/2014
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1995 f 43 | d
-45
-BO/Abl. 39/2008,
-41/2008
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-
-417.03
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-27.09.2000
-
-Entrée en
-vigueur
-01.01.2001
-
-Art. 3 al. 2
-Art. 3 al. 2
-
-modifié
-
-16.11.2012
-
-01.01.2015
-
-modifié
-
-Art. 3 al. 3
-
-20.06.1995
-
-01.01.1996
-
-modifié
-
-Art. 3 al. 4
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 3 al. 5
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 3 al. 6
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 3a
-
-20.06.1990
-
-01.09.1990
-
-introduit
-
-Art. 3a al. 3
-
-20.06.1995
-
-01.01.1996
-
-abrogé
-
-Art. 3b
-
-20.06.1990
-
-01.09.1990
-
-introduit
-
-Art. 3b al. 1
-
-20.06.1995
-
-01.01.1996
-
-modifié
-
-Art. 3b al. 1
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 3b al. 1
-
-11.09.2008
-
-01.01.2009
-
-modifié
-
-Art. 3b al. 1
-
-14.09.2011
-
-01.09.2012
-
-modifié
-
-Art. 3c
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 3c al. 1
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 3c al. 1
-
-16.11.2012
-
-01.01.2015
-
-modifié
-
-Art. 3d
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 3e
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Art. 4 al. 1, a), 1.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 4 al. 1, a), 1.
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 4 al. 1, a), 2.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 4 al. 1, a), 2.
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 4 al. 1, b), 1.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 4 al. 1, b), 1.
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 4 al. 1, b), 2.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 4 al. 1, b), 2.
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 4 al. 1, c), 1.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-RO/AGS 2001 f 26, 298
-| d 27, 304
-BO/Abl. 50/2012,
-52/2014
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 2001 f 26, 298
-| d 27, 304
-BO/Abl. 39/2008,
-41/2008
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 2001 f 26, 298
-| d 27, 304
-BO/Abl. 50/2012,
-52/2014
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-
-15
-
-417.03
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-27.09.2000
-
-Entrée en
-vigueur
-01.01.2001
-
-Art. 4 al. 1, c), 1.
-Art. 4 al. 1, c), 2.
-
-modifié
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 4 al. 1, c), 2.
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 4 al. 1, e), 1.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 4 al. 1, e), 1.
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 4 al. 1, e), 2.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 4 al. 1, e), 2.
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 5a
-
-20.06.1995
-
-01.01.1996
-
-introduit
-
-Titre 3
-
-17.06.2010
-
-01.10.2010
-
-abrogé
-
-Art. 8
-
-20.06.1990
-
-01.09.1990
-
-Art. 8
-
-17.06.2010
-
-01.10.2010
-
-révisé
-totalement
-abrogé
-
-Art. 9
-
-17.06.2010
-
-01.10.2010
-
-abrogé
-
-Art. 10
-
-17.06.2010
-
-01.10.2010
-
-abrogé
-
-Art. 11
-
-17.06.2010
-
-01.10.2010
-
-abrogé
-
-Titre 4
-
-16.11.2012
-
-01.01.2015
-
-abrogé
-
-Art. 12
-
-20.06.1990
-
-01.09.1990
-
-Art. 12
-
-27.09.2000
-
-01.01.2001
-
-Art. 12
-
-16.11.2012
-
-01.01.2015
-
-révisé
-totalement
-révisé
-totalement
-abrogé
-
-Art. 13
-
-16.11.2012
-
-01.01.2015
-
-abrogé
-
-Art. 14
-
-16.11.2012
-
-01.01.2015
-
-abrogé
-
-Art. 15
-
-16.11.2012
-
-01.01.2015
-
-abrogé
-
-Art. 15 al. 1
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Titre 5
-
-16.11.2012
-
-01.01.2015
-
-abrogé
-
-Art. 16
-
-20.06.1990
-
-01.09.1990
-
-Art. 16
-
-27.09.2000
-
-01.01.2001
-
-Art. 16
-
-16.11.2012
-
-01.01.2015
-
-révisé
-totalement
-révisé
-totalement
-abrogé
-
-Art. 17
-
-27.09.2000
-
-01.01.2001
-
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1995 f 43 | d
-45
-BO/Abl. 28/2010,
-49/2010
-RO/AGS 1990 f 57 | d
-58
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 28/2010,
-49/2010
-BO/Abl. 50/2012,
-52/2014
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-RO/AGS 2001 f 26, 298
-| d 27, 304
-BO/Abl. 50/2012,
-52/2014
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-BO/Abl. 50/2012,
-52/2014
-RO/AGS 2001 f 26, 298
-| d 27, 304
-
-16
-
-révisé
-totalement
-
-417.03
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-16.11.2012
-
-Entrée en
-vigueur
-01.01.2015
-
-Art. 17
-Art. 18
-
-abrogé
-
-16.11.2012
-
-01.01.2015
-
-abrogé
-
-Art. 18 al. 1
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 18 al. 2
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 19
-
-27.09.2000
-
-01.01.2001
-
-abrogé
-
-Titre 6
-
-27.09.2000
-
-01.03.2001
-
-modifié
-
-Art. 20
-
-27.09.2000
-
-01.03.2001
-
-Art. 20 al. 1, a), 1.
-
-20.06.1990
-
-01.09.1990
-
-révisé
-totalement
-modifié
-
-Art. 20 al. 1, a), 2.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 20 al. 1, b), 1.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 20 al. 1, b), 2.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 20 al. 1, c), 1.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 20 al. 1, c), 2.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 20 al. 1, f), 1.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 20 al. 1, f), 2.
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 21
-
-27.09.2000
-
-01.03.2001
-
-Art. 22 al. 1
-
-27.09.2000
-
-01.03.2001
-
-révisé
-totalement
-modifié
-
-Art. 22 al. 2
-
-27.09.2000
-
-01.03.2001
-
-modifié
-
-Art. 23
-
-27.09.2000
-
-01.03.2001
-
-abrogé
-
-Art. 24 al. 1
-
-20.06.1990
-
-01.09.1990
-
-modifié
-
-Art. 24 al. 1
-
-27.09.2000
-
-01.01.2001
-
-modifié
-
-Art. 24a
-
-20.06.1990
-
-01.09.1990
-
-introduit
-
-Art. 24a al. 1
-
-20.06.1995
-
-01.01.1996
-
-modifié
-
-Art. 25
-
-27.09.2000
-
-01.01.2001
-
-Art. 25 al. 1
-
-20.06.1995
-
-01.01.1996
-
-révisé
-totalement
-modifié
-
-Art. 25a
-
-20.06.1990
-
-01.09.1990
-
-introduit
-
-Art. 25a
-
-12.11.1993
-
-01.01.1994
-
-abrogé
-
-BO/Abl. 50/2012,
-52/2014
-BO/Abl. 50/2012,
-52/2014
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 2001 f 26, 298
-| d 27, 304
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1990 f 57 | d
-58
-RO/AGS 1993 f 33 | d
-38
-
-17
-
-417.03
-Elément
-
-Décision
-
-Art. 26 al. 1
-Art. 27 al. 1
-
-18
-
-Modification
-
-Source publication
-
-20.06.1995
-
-Entrée en
-vigueur
-01.01.1996
-
-modifié
-
-20.06.1995
-
-01.01.1996
-
-modifié
-
-RO/AGS 1995 f 43 | d
-45
-RO/AGS 1995 f 43 | d
-45
+| Elément |  | Adoption |  | Entrée en vigueur |  | Modification |  | Source publication |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Acte législatif |  | 17.11.1988 |  | 01.01.1988 |  | première version |  | RO/AGS 1988 f 95, 204 \| d 97, 212 |  |
+| Titre de l'acte législatif |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 1 |  | 27.09.2000 |  | 01.01.2001 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 1 al. 1 |  | 20.06.1995 |  | 01.01.1996 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 1 al. 1, b) |  | 17.06.2010 |  | 01.10.2010 |  | modifié |  | BO/Abl. 28/2010, 49/2010 |  |
+| Art. 1 al. 1, b) |  | 16.11.2012 |  | 01.01.2015 |  | modifié |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 1 al. 1, c) |  | 08.11.2007 |  | 01.04.2008 |  | modifié |  | BO/Abl. 49/2007, 24/2008 |  |
+| Art. 1 al. 1, c) |  | 17.06.2010 |  | 01.10.2010 |  | modifié |  | BO/Abl. 28/2010, 49/2010 |  |
+| Art. 1 al. 1, c) |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 1 al. 1, d) |  | 08.11.2007 |  | 01.04.2008 |  | modifié |  | BO/Abl. 49/2007, 24/2008 |  |
+| Art. 1 al. 1, d) |  | 17.06.2010 |  | 01.10.2010 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| Art. 1 al. 1, e) |  | 08.11.2007 |  | 01.04.2008 |  | abrogé |  | BO/Abl. 49/2007, 24/2008 |  |
+| Art. 1 al. 2 |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 1 al. 3 |  | 14.09.2011 |  | 01.09.2012 |  | modifié |  | BO/Abl. 38/2011, 52/2011 |  |
+| Art. 1 al. 3 |  | 16.11.2012 |  | 01.01.2015 |  | modifié |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 2 |  | 20.06.1990 |  | 01.09.1990 |  | révisé totalement |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 2 al. 1 |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 2 al. 1, d) |  | 20.06.1995 |  | 01.01.1996 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 2 al. 1, d) |  | 11.09.2008 |  | 01.01.2009 |  | modifié |  | BO/Abl. 39/2008, 41/2008 |  |
+| Art. 2a |  | 20.06.1995 |  | 01.01.1996 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 2b |  | 20.06.1995 |  | 01.01.1996 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 2b al. 2 |  | 27.09.2000 |  | 01.01.2001 |  | introduit |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 3 |  | 20.06.1990 |  | 01.09.1990 |  | révisé totalement |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 3 al. 1 |  | 20.06.1995 |  | 01.01.1996 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 3 al. 2 |  | 20.06.1995 |  | 01.01.1996 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 3 al. 2 |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 3 al. 2 |  | 16.11.2012 |  | 01.01.2015 |  | modifié |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 3 al. 3 |  | 20.06.1995 |  | 01.01.1996 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 3 al. 4 |  | 20.06.1995 |  | 01.01.1996 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 3 al. 5 |  | 20.06.1995 |  | 01.01.1996 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 3 al. 6 |  | 20.06.1995 |  | 01.01.1996 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 3a |  | 20.06.1990 |  | 01.09.1990 |  | introduit |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 3a al. 3 |  | 20.06.1995 |  | 01.01.1996 |  | abrogé |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 3b |  | 20.06.1990 |  | 01.09.1990 |  | introduit |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 3b al. 1 |  | 20.06.1995 |  | 01.01.1996 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 3b al. 1 |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 3b al. 1 |  | 11.09.2008 |  | 01.01.2009 |  | modifié |  | BO/Abl. 39/2008, 41/2008 |  |
+| Art. 3b al. 1 |  | 14.09.2011 |  | 01.09.2012 |  | modifié |  | BO/Abl. 38/2011, 52/2011 |  |
+| Art. 3c |  | 20.06.1995 |  | 01.01.1996 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 3c al. 1 |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 3c al. 1 |  | 16.11.2012 |  | 01.01.2015 |  | modifié |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 3c al. 1 |  | 14.12.2018 |  | 01.01.2020 |  | modifié |  | RO/AGS 2019-105, 2019-106 |  |
+| Art. 3d |  | 20.06.1995 |  | 01.01.1996 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 3e |  | 20.06.1995 |  | 01.01.1996 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 4 al. 1, a), 1. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 4 al. 1, a), 1. |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 4 al. 1, a), 2. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 4 al. 1, a), 2. |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 4 al. 1, b), 1. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 4 al. 1, b), 1. |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 4 al. 1, b), 2. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 4 al. 1, b), 2. |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 4 al. 1, c), 1. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 4 al. 1, c), 1. |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 4 al. 1, c), 2. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 4 al. 1, c), 2. |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 4 al. 1, e), 1. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 4 al. 1, e), 1. |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 4 al. 1, e), 2. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 4 al. 1, e), 2. |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 5a |  | 20.06.1995 |  | 01.01.1996 |  | introduit |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Titre 3 |  | 17.06.2010 |  | 01.10.2010 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| Art. 8 |  | 20.06.1990 |  | 01.09.1990 |  | révisé totalement |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 8 |  | 17.06.2010 |  | 01.10.2010 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| Art. 9 |  | 17.06.2010 |  | 01.10.2010 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| Art. 10 |  | 17.06.2010 |  | 01.10.2010 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| Art. 11 |  | 17.06.2010 |  | 01.10.2010 |  | abrogé |  | BO/Abl. 28/2010, 49/2010 |  |
+| Titre 4 |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 12 |  | 20.06.1990 |  | 01.09.1990 |  | révisé totalement |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 12 |  | 27.09.2000 |  | 01.01.2001 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 12 |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 13 |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 14 |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 15 |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 15 al. 1 |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Titre 5 |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 16 |  | 20.06.1990 |  | 01.09.1990 |  | révisé totalement |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 16 |  | 27.09.2000 |  | 01.01.2001 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 16 |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 17 |  | 27.09.2000 |  | 01.01.2001 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 17 |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 18 |  | 16.11.2012 |  | 01.01.2015 |  | abrogé |  | BO/Abl. 50/2012, 52/2014 |  |
+| Art. 18 al. 1 |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 18 al. 2 |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 19 |  | 27.09.2000 |  | 01.01.2001 |  | abrogé |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Titre 6 |  | 27.09.2000 |  | 01.03.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 20 |  | 27.09.2000 |  | 01.03.2001 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 20 al. 1, a), 1. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 20 al. 1, a), 2. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 20 al. 1, b), 1. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 20 al. 1, b), 2. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 20 al. 1, c), 1. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 20 al. 1, c), 2. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 20 al. 1, f), 1. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 20 al. 1, f), 2. |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 21 |  | 27.09.2000 |  | 01.03.2001 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 22 al. 1 |  | 27.09.2000 |  | 01.03.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 22 al. 2 |  | 27.09.2000 |  | 01.03.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 23 |  | 27.09.2000 |  | 01.03.2001 |  | abrogé |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 24 al. 1 |  | 20.06.1990 |  | 01.09.1990 |  | modifié |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 24 al. 1 |  | 27.09.2000 |  | 01.01.2001 |  | modifié |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 24a |  | 20.06.1990 |  | 01.09.1990 |  | introduit |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 24a al. 1 |  | 20.06.1995 |  | 01.01.1996 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 25 |  | 27.09.2000 |  | 01.01.2001 |  | révisé totalement |  | RO/AGS 2001 f 26, 298 \| d 27, 304 |  |
+| Art. 25 al. 1 |  | 20.06.1995 |  | 01.01.1996 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 25a |  | 20.06.1990 |  | 01.09.1990 |  | introduit |  | RO/AGS 1990 f 57 \| d 58 |  |
+| Art. 25a |  | 12.11.1993 |  | 01.01.1994 |  | abrogé |  | RO/AGS 1993 f 33 \| d 38 |  |
+| Art. 26 al. 1 |  | 20.06.1995 |  | 01.01.1996 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
+| Art. 27 al. 1 |  | 20.06.1995 |  | 01.01.1996 |  | modifié |  | RO/AGS 1995 f 43 \| d 45 |  |
