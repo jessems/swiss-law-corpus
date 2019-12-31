@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "641.5"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/94760/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18776"
 format: "pdf"
 ---
@@ -13,13 +13,13 @@ format: "pdf"
 
 Loi
 sur l'imposition des véhicules automobiles
-du 16.09.2004 (état 01.01.2018)
+du 16.09.2004 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 vu l'article 105 de la loi fédérale sur la circulation routière du 19 décembre
 1958;
 vu les articles 24, 31 et 42 alinéa 1 de la Constitution cantonale;
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, *
 ordonne:
 Art. 1
 
@@ -33,8 +33,8 @@ Art. 2
 
 Autorité compétente
 
-Le service de la circulation routière et de la navigation, ci-après service,
-est chargé de l'application de la présente loi, sous réserve des compétences attribuées au département et au Conseil d'Etat.
+Le service de la circulation routière et de la navigation, ci-après service, est
+chargé de l'application de la présente loi, sous réserve des compétences attribuées au département et au Conseil d'Etat.
 1
 
 Le service est compétent pour déterminer la catégorie dans laquelle
@@ -77,6 +77,11 @@ Sur demande, le département compétent peut accorder d'autres exonérations par
 publique.
 3
 
+Sur demande, le service compétent accorde une exonération, totale ou
+partielle à raison de 50 pour cent, aux dameuses à neige. Entrent dans cette
+catégorie le chariot de travail ou la machine de travail sur chenilles spécialement conçu pour améliorer la qualité de la neige pour la pratique des principaux sports de glisse d'hiver. *
+3bis
+
 Le Conseil d'Etat exonère totalement ou partiellement, pour une période
 déterminée, des véhicules répondant à des normes particulièrement favorables à l'environnement.
 4
@@ -91,8 +96,7 @@ Taxation
 Le montant de l'impôt est fixé pour chaque genre de véhicule selon le barème fixé à l'article 5 de la présente loi.
 1
 
-La classification des genres de véhicule est faite conformément à l'ordonnance concernant les exigences techniques requises pour les véhicules
-routiers.
+La classification des genres de véhicule est faite conformément à l'ordonnance concernant les exigences techniques requises pour les véhicules routiers.
 2
 
 Le détenteur d'un véhicule est tenu d'annoncer au service toute circonstance pouvant influer sur son imposition en vertu de la présente loi.
@@ -111,37 +115,32 @@ Barème de l'impôt
 
 voitures automobiles de transport ou de travail:
 1.
-véhicules automobiles destinés au transport de personnes jusqu'à 9 places au plus (y compris celle du conducteur) et au
-transport de marchandises jusqu'à 3'500kg de poids total:
+véhicules automobiles destinés au transport de personnes jusqu'à 9 places au plus (y compris celle du conducteur) et au transport de marchandises jusqu'à 3'500kg de poids total:
 1.1. jusqu'à 1'000cm³ de cylindrée
 Fr. 145
-1.1.1.
-puis, supplément pour chaque tranche entière ou entamée de 100cm³ de cylindrée
+1.1.1.puis, supplément pour chaque tranche entière ou entamée de 100cm³ de cylindrée
 jusqu'à 1'300cm³
 Fr. 11.50
-1.2. de 1'301cm³ à 1'400cm³
-Fr. 200
-1.2.1.
-puis, supplément pour chaque tranche entière ou entamée de 100cm³ de cylindrée
-jusqu'à 2'900cm³
-Fr. 11.50
-1.3. de 2'901cm³ à 3'000cm³
-Fr. 400
 
 641.5
 
 b)
 
-1.3.1.
-puis, supplément pour chaque tranche entière ou entamée de 100cm³ de cylindrée
+1.2. de 1'301cm³ à 1'400cm³
+Fr. 200
+1.2.1.puis, supplément pour chaque tranche entière ou entamée de 100cm³ de cylindrée
+jusqu'à 2'900cm³
+Fr. 11.50
+1.3. de 2'901cm³ à 3'000cm³
+Fr. 400
+1.3.1.puis, supplément pour chaque tranche entière ou entamée de 100cm³ de cylindrée
 Fr. 11.50
 2.
-véhicules automobiles destinés au transport de marchandises
-de plus de 3'500kg de poids total:
+véhicules automobiles destinés au transport de marchandises de
+plus de 3'500kg de poids total:
 2.1. jusqu'à 4'000kg de poids total
 Fr. 400
-2.1.1.
-puis, supplément pour chaque tranche entière ou entamée de 1'000kg de poids total
+2.1.1.puis, supplément pour chaque tranche entière ou entamée de 1'000kg de poids total
 en plus, jusqu'à 15'000kg
 Fr. 57.50
 2.2. de 15'001kg à 23'000kg
@@ -153,9 +152,10 @@ Fr. 2'000
 3.
 véhicules automobiles destinés au transport de personnes et
 comportant 10 places et plus (y compris celle du conducteur):
-3.1. par place assise (deux places debout
-comptent pour une place assise)
+3.1. * par place assise
 Fr. 24
+3.2. * par place debout
+Fr. 12
 4.
 machines de travail, chariots de travail:
 4.1. jusqu'à 3'500kg de poids total
@@ -182,11 +182,6 @@ motocycles de tous genres, quadricycles à moteur et monoaxes industriels:
 motocycles légers ou quadricycles légers à
 moteur
 Fr. 40
-2.1. motocycles ou quadricycles à moteur jusqu'à 125cm³
-Fr. 50
-2.2. motocycles ou quadricycles à moteur de
-126 à 500cm³
-Fr. 65
 
 3
 
@@ -201,6 +196,11 @@ f)
 
 4
 
+2.1. motocycles ou quadricycles à moteur jusqu'à 125cm³
+Fr. 50
+2.2. motocycles ou quadricycles à moteur de
+126 à 500cm³
+Fr. 65
 2.3. motocycles ou quadricycles à moteur de
 plus de 500cm³
 Fr. 75
@@ -221,7 +221,8 @@ monoaxes
 Fr. 25
 remorques:
 1.
-remorques et semi-remorques servant au transport de personnes ou de choses:
+remorques et semi-remorques servant au transport de personnes
+ou de choses:
 1.1. jusqu'à 2'000kg de poids total
 Fr. 90
 1.2. de 2'001kg à 10'000kg de poids total
@@ -254,24 +255,24 @@ véhicules mus par des moteurs électriques et véhicules hybrides:
 1.
 motocycles
 Fr. 35
-2.
-autocars, par place (deux places debout
-comptent pour une place assise)
+2. * autocars, par place assise
 Fr. 11.50
+2.1. * autocars, par place debout
+Fr. 5.75
 3.
 autres véhicules automobiles:
+
+641.5
+
+g)
+
 3.1. jusqu'à 10kW
 Fr. 90
-3.1.1. *
-supplément pour chaque tranche ou fraction de 30kW en plus
+3.1.1. * supplément pour chaque tranche ou fraction de 30kW en plus
 Fr. 23
 3.2. * plus de 70kW
 Fr. 160
-
-641.5
 4.
-g)
-
 les véhicules à mode de propulsion hybride sont imposés sur la
 base de la lettre a
 plaques professionnelles:
@@ -283,11 +284,13 @@ pour voitures automobiles légères et
 lourdes de tous genres
 Fr. 400
 3.
-pour voitures automobiles agricoles de
-tous genres
+pour voitures automobiles agricoles de tous
+genres
 Fr. 80
 4.
 pour remorques de tous genres
+Fr. 80
+5. * pour véhicules de travail
 Fr. 80
 
 Chaque fois que l'indice des prix à la consommation augmente de cinq
@@ -318,22 +321,23 @@ Art. 7
 Transfert du lieu de stationnement
 
 Les périodes d’imposition des véhicules dont le lieu de stationnement est
-transféré d’un canton à un autre sont régies par la loi fédérale sur la circulation routière. *
+transféré d’un canton à un autre sont régies par la loi fédérale sur la circula tion routière. *
 1
 
+5
+
+641.5
 Art. 8
 
 Changement de véhicules
 
-En cas de changement de véhicule, l’impôt est calculé sur le nouveau véhicule à partir du jour où il est mis en circulation et l’impôt sur l’ancien véhicule cesse d’être dû dès ce jour-là. *
+En cas de changement de véhicule, l’impôt est calculé sur le nouveau véhicule à partir du jour où il est mis en circulation et l’impôt sur l’ancien véhicule
+cesse d’être dû dès ce jour-là. *
 1
 
 En cas de remplacement d’un véhicule au sens des prescriptions fédérales, le véhicule remplacé reste soumis à l’impôt. Le véhicule de remplacement n’est pas assujetti.
 2
 
-5
-
-641.5
 Art. 9
 
 Dépôt des plaques
@@ -346,8 +350,8 @@ Il peut également déposer les plaques de contrôle de son véhicule auprès
 du dépositaire désigné par le service ou les faire annuler définitivement. *
 2
 
-L’impôt payé en trop par le détenteur qui dépose les plaques avant la fin
-de l’année est remboursé à l’intéressé. *
+L’impôt payé en trop par le détenteur qui dépose les plaques avant la fin de
+l’année est remboursé à l’intéressé. *
 3
 
 Art. 10
@@ -364,43 +368,43 @@ Art. 11
 
 Carrosserie interchangeable
 
-Lorsqu'un véhicule automobile est muni d'une carrosserie interchangeable, l'impôt dû est celui afférent à la catégorie la plus fortement imposée.
+Lorsqu'un véhicule automobile est muni d'une carrosserie interchangeable,
+l'impôt dû est celui afférent à la catégorie la plus fortement imposée.
 1
 
 Art. 12
 
 Retrait du permis de circulation et des plaques de contrôle
 
-Lorsque l'impôt n'a pas été payé dans le délai fixé par le service, ce dernier prononce après un rappel le retrait du permis de circulation et des
-plaques de contrôle du véhicule.
+Lorsque l'impôt n'a pas été payé dans le délai fixé par le service, ce dernier
+prononce après un rappel le retrait du permis de circulation et des plaques
+de contrôle du véhicule.
 1
 
 Si la situation n'est pas régularisée dans le délai imparti par la décision de
 retrait, la police procède au séquestre des plaques et du permis de circulation du véhicule.
 2
 
+6
+
+641.5
 Art. 13
 
 Taxation ultérieure et demande de restitution de l'impôt
 
-Si l'impôt n'a pas été perçu ou s'il a été fixé trop bas, le service procède
-au rappel de l'impôt dû pour l'année fiscale en cours et les cinq périodes
-fiscales précédentes.
+Si l'impôt n'a pas été perçu ou s'il a été fixé trop bas, le service procède au
+rappel de l'impôt dû pour l'année fiscale en cours et les cinq périodes fis cales précédentes.
 1
 
-Si l'impôt a été perçu par erreur, l'assujetti peut demander le rembourse ment du montant payé pour l'année fiscale en cours et les cinq périodes fiscales précédentes.
+Si l'impôt a été perçu par erreur, l'assujetti peut demander le remboursement du montant payé pour l'année fiscale en cours et les cinq périodes fiscales précédentes.
 2
 
-6
-
-641.5
 Art. 14
 
 Voies de droit
 
-Le détenteur peut déposer auprès du service une réclamation écrite
-contre le bordereau d'impôt qui lui a été adressé dans les 30 jours dès sa
-notification.
+Le détenteur peut déposer auprès du service une réclamation écrite contre
+le bordereau d'impôt qui lui a été adressé dans les 30 jours dès sa notification.
 1
 
 La réclamation doit être motivée et contenir des conclusions ainsi que les
@@ -426,7 +430,7 @@ Art. 16
 
 Dispositions finales
 
-Sont abrogées toutes les dispositions contraires à la présente loi, notam ment la loi sur l'imposition des véhicules à moteur du 15 novembre 1950.
+Sont abrogées toutes les dispositions contraires à la présente loi, notamment la loi sur l'imposition des véhicules à moteur du 15 novembre 1950.
 1
 
 2
@@ -442,289 +446,251 @@ de la présente loi et fixe la date de son entrée en vigueur.
 641.5
 
 Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-16.09.2004
-
-Entrée en
-vigueur
-01.01.2005
-
+Adoption
+Entrée en vigueur Elément
+16.09.2004 01.01.2005
 Acte législatif
-
-17.03.2011
-
-01.01.2012
-
-17.03.2011
-
-01.01.2012
-
-Art. 5 al. 1, f),
-3.1.1.
-Art. 5 al. 1, f), 3.2.
-
-première
-version
-modifié
-
-17.03.2011
-
-01.01.2012
-
-Art. 6 al. 1
-
-modifié
-
-17.03.2011
-
-01.01.2012
-
-Art. 6 al. 2
-
-modifié
-
-17.03.2011
-
-01.01.2012
-
-Art. 6 al. 3
-
-introduit
-
-17.03.2011
-
-01.01.2012
-
-Art. 7 al. 1
-
-modifié
-
-17.03.2011
-
-01.01.2012
-
-Art. 8 al. 1
-
-modifié
-
-17.03.2011
-
-01.01.2012
-
-Art. 9 al. 1
-
-modifié
-
-17.03.2011
-
-01.01.2012
-
-Art. 9 al. 2
-
-modifié
-
-17.03.2011
-
-01.01.2012
-
-Art. 9 al. 3
-
-modifié
-
-16.12.2014
-
-01.01.2015
-
-Art. 5
-
-10.11.2016
-
-01.01.2018
-
-Art. 5
-
-révisé
-totalement
-révisé
-totalement
-
-BO/Abl. 39/2004,
-53/2004
-BO/Abl. 15/2011,
-46/2011
-BO/Abl. 15/2011,
-46/2011
-BO/Abl. 15/2011,
-46/2011
-BO/Abl. 15/2011,
-46/2011
-BO/Abl. 15/2011,
-46/2011
-BO/Abl. 15/2011,
-46/2011
-BO/Abl. 15/2011,
-46/2011
-BO/Abl. 15/2011,
-46/2011
-BO/Abl. 15/2011,
-46/2011
-BO/Abl. 15/2011,
-46/2011
-BO/Abl. 4/2015
+17.03.2011 01.01.2012
+17.03.2011 01.01.2012
+17.03.2011 01.01.2012
+17.03.2011 01.01.2012
+17.03.2011 01.01.2012
+17.03.2011 01.01.2012
+17.03.2011 01.01.2012
+17.03.2011 01.01.2012
+17.03.2011 01.01.2012
+17.03.2011 01.01.2012
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+10.11.2016 01.01.2020
+10.11.2016 01.01.2020
+10.11.2016 01.01.2020
+10.11.2016 01.01.2020
+10.11.2016 01.01.2020
+10.11.2016 01.01.2020
+10.11.2016 01.01.2020
 
 8
 
-introduit
+Modification
+première version
 
-BO/Abl. 49/2016,
+Source publication
+BO/Abl. 39/2004,
+53/2004
+Art. 5 al. 1, f), 3.1.1. modifié
+BO/Abl. 15/2011,
+46/2011
+Art. 5 al. 1, f), 3.2.
+introduit
+BO/Abl. 15/2011,
+46/2011
+Art. 6 al. 1
+modifié
+BO/Abl. 15/2011,
+46/2011
+Art. 6 al. 2
+modifié
+BO/Abl. 15/2011,
+46/2011
+Art. 6 al. 3
+introduit
+BO/Abl. 15/2011,
+46/2011
+Art. 7 al. 1
+modifié
+BO/Abl. 15/2011,
+46/2011
+Art. 8 al. 1
+modifié
+BO/Abl. 15/2011,
+46/2011
+Art. 9 al. 1
+modifié
+BO/Abl. 15/2011,
+46/2011
+Art. 9 al. 2
+modifié
+BO/Abl. 15/2011,
+46/2011
+Art. 9 al. 3
+modifié
+BO/Abl. 15/2011,
+46/2011
+Art. 5
+révisé totalement BO/Abl. 4/2015
+Art. 5
+révisé totalement BO/Abl. 49/2016,
 34/2017
+Préambule
+modifié
+RO/AGS 2021-132,
+2021-133
+bis
+Art. 3 al. 3
+introduit
+RO/AGS 2021-132,
+2021-133
+Art. 5 al. 1, a), 3.1.
+modifié
+RO/AGS 2021-132,
+2021-133
+Art. 5 al. 1, a), 3.2.
+introduit
+RO/AGS 2021-132,
+2021-133
+Art. 5 al. 1, f), 2.
+modifié
+RO/AGS 2021-132,
+2021-133
+Art. 5 al. 1, f), 2.1.
+introduit
+RO/AGS 2021-132,
+2021-133
+Art. 5 al. 1, g), 5.
+introduit
+RO/AGS 2021-132,
+2021-133
 
 641.5
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
 
-16.09.2004
+Adoption
+Entrée en vigueur Modification
+16.09.2004 01.01.2005
+première version
 
-Entrée en
-vigueur
-01.01.2005
+Préambule
 
-Modification
+10.11.2016 01.01.2020
+
+Art. 3 al. 3
+
+10.11.2016 01.01.2020
+
+bis
+
+Art. 5
+Art. 5
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+Art. 5 al. 1, a), 3.1.
+
+10.11.2016 01.01.2020
+
+Art. 5 al. 1, a), 3.2.
+
+10.11.2016 01.01.2020
+
+Art. 5 al. 1, f), 2.
+
+10.11.2016 01.01.2020
+
+Art. 5 al. 1, f), 2.1.
+
+10.11.2016 01.01.2020
+
+Art. 5 al. 1, f), 3.1.1. 17.03.2011 01.01.2012
+Art. 5 al. 1, f), 3.2.
+
+17.03.2011 01.01.2012
+
+Art. 5 al. 1, g), 5.
+
+10.11.2016 01.01.2020
+
+Art. 6 al. 1
+
+17.03.2011 01.01.2012
+
+Art. 6 al. 2
+
+17.03.2011 01.01.2012
+
+Art. 6 al. 3
+
+17.03.2011 01.01.2012
+
+Art. 7 al. 1
+
+17.03.2011 01.01.2012
+
+Art. 8 al. 1
+
+17.03.2011 01.01.2012
+
+Art. 9 al. 1
+
+17.03.2011 01.01.2012
+
+Art. 9 al. 2
+
+17.03.2011 01.01.2012
+
+Art. 9 al. 3
+
+17.03.2011 01.01.2012
 
 Source publication
 BO/Abl. 39/2004,
 53/2004
-BO/Abl. 4/2015
-
-01.01.2012
-
-première
-version
-révisé
-totalement
-révisé
-totalement
 modifié
-
-Art. 5
-
-16.12.2014
-
-01.01.2015
-
-Art. 5
-
-10.11.2016
-
-01.01.2018
-
-Art. 5 al. 1, f),
-3.1.1.
-Art. 5 al. 1, f), 3.2.
-
-17.03.2011
-17.03.2011
-
-01.01.2012
-
+RO/AGS 2021-132,
+2021-133
 introduit
-
-Art. 6 al. 1
-
-17.03.2011
-
-01.01.2012
-
-modifié
-
-Art. 6 al. 2
-
-17.03.2011
-
-01.01.2012
-
-modifié
-
-Art. 6 al. 3
-
-17.03.2011
-
-01.01.2012
-
-introduit
-
-Art. 7 al. 1
-
-17.03.2011
-
-01.01.2012
-
-modifié
-
-Art. 8 al. 1
-
-17.03.2011
-
-01.01.2012
-
-modifié
-
-Art. 9 al. 1
-
-17.03.2011
-
-01.01.2012
-
-modifié
-
-Art. 9 al. 2
-
-17.03.2011
-
-01.01.2012
-
-modifié
-
-Art. 9 al. 3
-
-17.03.2011
-
-01.01.2012
-
-modifié
-
-BO/Abl. 49/2016,
+RO/AGS 2021-132,
+2021-133
+révisé totalement BO/Abl. 4/2015
+révisé totalement BO/Abl. 49/2016,
 34/2017
+modifié
+RO/AGS 2021-132,
+2021-133
+introduit
+RO/AGS 2021-132,
+2021-133
+modifié
+RO/AGS 2021-132,
+2021-133
+introduit
+RO/AGS 2021-132,
+2021-133
+modifié
 BO/Abl. 15/2011,
 46/2011
+introduit
 BO/Abl. 15/2011,
 46/2011
+introduit
+RO/AGS 2021-132,
+2021-133
+modifié
 BO/Abl. 15/2011,
 46/2011
+modifié
 BO/Abl. 15/2011,
 46/2011
+introduit
 BO/Abl. 15/2011,
 46/2011
+modifié
 BO/Abl. 15/2011,
 46/2011
+modifié
 BO/Abl. 15/2011,
 46/2011
+modifié
 BO/Abl. 15/2011,
 46/2011
+modifié
 BO/Abl. 15/2011,
 46/2011
+modifié
 BO/Abl. 15/2011,
 46/2011
 
