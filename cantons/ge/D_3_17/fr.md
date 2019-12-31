@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/175768/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ D 3 17
 
 Tableau historique
 du 4 octobre 2001
-(Entrée en vigueur : 1 er janvier 2002)
+(Entrée en vigueur : 1er janvier 2002)
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990,
@@ -86,11 +86,11 @@ En faveur des autorités cantonales
 1 Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur les bourses et prêts d'études, du 17 décembre 2009; de la loi sur la formation
 continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des
 locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et d’autres lois fédérales
+
 en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 24 janvier 2014(29); du règlement d'application de diverses dispositions fiscales fédérales, du 30
 décembre 1958; de la présente loi; de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1 er mars 1996; de la loi sur
 l’administration des communes, du 13 avril 1984 (34); de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales
 complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; de
-
 la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution;
 de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et
 l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010; de la loi sur le réseau de soins et le maintien à domicile, du
@@ -180,7 +180,6 @@ Art. 17 Consultation du dossier
 4 Lorsque le département refuse au contribuable le droit de consulter une pièce du dossier, il ne peut se baser sur ce document pour trancher au détriment du contribuable que s’il lui a
 donné connaissance, oralement ou par écrit, du contenu essentiel de la pièce ou qu’il lui a au surplus permis de s’exprimer et d’apporter ses propres moyens de preuve.
 5 Le département, lorsqu’il refuse au contribuable le droit de consulter son dossier, confirme son refus, à la demande de celui-ci, par une décision susceptible de recours.
-
 Art. 18 Droit d’être entendu et offre de preuves
 1 Tout contribuable qui a fait une déclaration peut demander à être entendu par le département et à justifier du contenu de sa déclaration par la production de ses livres et de sa
 comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
@@ -249,6 +248,7 @@ les 30 jours après la fin de l’empêchement.
 Art. 27 Délai pour le retour de la déclaration d’impôt
 1 La formule de déclaration doit être retournée au département dans le délai fixé par lui sur cette formule. Ce délai doit être de 30 jours au moins à compter de la remise de la formule
 au contribuable.
+
 2 Le département peut accorder des prolongations de délai.
 3 Le contribuable doit retourner la formule de déclaration, même s’il n’est pas taxable ni imposable.
 Art. 28 Obligation de réclamer la formule et publication
@@ -261,9 +261,12 @@ a) les certificats de salaire concernant tous les revenus provenant d’une acti
 b) les attestations concernant les prestations que le contribuable a obtenues en sa qualité de membre du conseil d’administration ou d’un autre organe d’une personne morale;
 c) l’état complet des titres et des créances ainsi que celui des dettes.
 2 Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale, les
-
 extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue conformément à l’usage commercial,
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
+3 Pour la taxation de l’impôt sur le bénéfice, les sociétés de capitaux et les sociétés coopératives doivent en outre indiquer, à la fin de la période fiscale ou de l’assujettissement, le
+montant de leur capital propre. Ce capital propre comprend le capital-actions ou le capital social libéré, les réserves issues d’apports de capital au sens de l’article 22, alinéas 3 à 7, de
+la loi sur l’imposition des personnes physiques, du 27 septembre 2009, portées au bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices
+imposés ainsi que la part des fonds étrangers qui est économiquement assimilable au capital propre.(37)
 Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
 1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
 2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
@@ -325,6 +328,7 @@ taux d’imposition, le montant de l’impôt et, le cas échéant, la période 
 Art. 37 Taxation d’office
 1 Le département procède à une taxation d’office sur la base d’une appréciation consciencieuse si, malgré sommation, le contribuable n’a pas satisfait à ses obligations de procédure ou
 si les éléments imposables ne peuvent être déterminés avec toute la précision voulue faute de données suffisantes. Elle se fonde sur tous les indices concluants dont elle a
+
 connaissance et peut prendre notamment en considération les coefficients expérimentaux, l’évolution de la fortune et le train de vie du contribuable, l’évolution du bénéfice net, la réalité
 économique, à l’exclusion des formes juridiques qui servent à éluder l’impôt.
 2 La sommation est notifiée au contribuable sous forme d’un rappel recommandé avec fixation d’un délai de 10 jours et à ses frais.
@@ -338,14 +342,15 @@ b) si le contribuable personne morale dépose sa formule de déclaration après 
 
 Titre IV Réclamation
 Art. 39 Conditions
-1 Le contribuable peut adresser au département une réclamation écrite contre la décision d’assujettissement ou de taxation, dans les 30 jours qui suivent sa notification.
+1 Le contribuable peut adresser au département une réclamation écrite contre la décision d’assujettissement ou de taxation, dans les 30 jours qui suivent sa notification. Il en va de
+même de la décision fixant le montant des réserves latentes et de la plus-value, prévue à l’article 45B, alinéa 2, de la loi sur l’imposition des personnes morales, du 23 septembre
+1994.(37)
 2 Le contribuable qui a été taxé d’office peut déposer une réclamation contre cette taxation uniquement pour le motif qu’elle est manifestement inexacte. La réclamation doit être
 motivée et indiquer, le cas échéant, les moyens de preuve.
 3 La réclamation déposée contre une décision de taxation déjà motivée peut être considérée comme un recours et transmise au Tribunal administratif de première instance (21), si le
 contribuable y consent. (12)
 Art. 40 Reconnaissance de la somme due
 1 La réclamation a un effet suspensif quant au montant contesté.
-
 2 La somme que le contribuable reconnaît devoir doit être versée aux échéances prévues par la loi, indépendamment de toutes réclamations ou de tous recours ultérieurs.
 Art. 41 Délais
 1 Le délai commence à courir le lendemain de la notification. Il est considéré comme respecté si la réclamation est remise au département, à un office de poste suisse ou à une
@@ -396,6 +401,7 @@ Art. 52 Frais
 répartis proportionnellement.(12)
 2 Tout ou partie des frais sont mis à la charge du recourant qui obtient gain de cause, lorsqu'en se conformant aux obligations qui lui incombaient, il aurait pu obtenir satisfaction dans la
 procédure de taxation ou de réclamation déjà ou lorsqu'il a entravé l'instruction du Tribunal administratif de première instance(21) par son attitude dilatoire. (12)
+
 3 Le Tribunal administratif de première instance (21) peut renoncer à prononcer des frais lorsque des circonstances spéciales le justifient. (12)
 
 Chapitre II Chambre administrative de la Cour de justice(21)
@@ -421,7 +427,6 @@ La demande de révision doit être déposée dans les 90 jours qui suivent la d�
 du prononcé.
 Art. 57 Procédure et décision
 1 La révision d’une décision ou d’un prononcé est de la compétence de l’autorité qui a rendu cette décision ou ce prononcé.
-
 2 S’il existe un motif de révision, l’autorité annule la décision ou le prononcé antérieur et statue à nouveau.
 3 Le rejet de la demande de révision et la nouvelle décision ou le nouveau prononcé peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé antérieur.
 4 Au surplus, les dispositions relatives à la procédure suivie lors de la décision ou du prononcé antérieur sont applicables.
@@ -471,6 +476,7 @@ au moins 48 heures à l’avance. La convocation précise que les héritiers ont
 5 Les héritiers peuvent proposer au juge de paix la désignation d’un notaire de leur choix.
 6 Le département ou le notaire procède conformément aux articles 106 à 109 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012,
 et consigne toutes observations faites par les héritiers ou l'Etat.(27)
+
 7 L’inventaire est dressé sous le contrôle du département.
 8 L’inventaire peut être complété et corrigé en tout temps.
 9 L’inventaire est signé par les personnes ayant assisté à l’opération, le notaire et le fonctionnaire membre du département. Les héritiers doivent déclarer, avant la signature, que
@@ -502,7 +508,6 @@ apprennent l’existence de biens successoraux qui n’y figurent pas, doivent e
 4 Au moins un des héritiers ayant l’exercice des droits civils ainsi que le représentant légal des héritiers mineurs ou sous curatelle de portée générale ou le mandataire pour cause
 d’inaptitude doivent assister à l’inventaire. (27)
 5 En cas d’absence de tout héritier et des représentants légaux des héritiers mineurs ou sous curatelle de portée générale et à défaut d’un mandataire désigné par la Justice de paix, le
-
 département fait procéder à l’inventaire, en demandant à la Justice de paix de commettre un notaire à cette fin. Lorsque les héritiers sont connus, l’administration fiscale procède au
 préalable à une nouvelle convocation. (27)
 6 L’autorité chargée de dresser l’inventaire attire l’attention des personnes qui assistent à la prise d’inventaire sur :
@@ -550,6 +555,7 @@ c) qu’il s’efforce d’acquitter le rappel d’impôt dû. (18)
 4 Pour toute dénonciation spontanée ultérieure, l’amende est réduite au cinquième de l’impôt soustrait si les conditions prévues à l’alinéa 3 sont remplies. (18)
 Art. 70 Tentative de soustraction
 1 Celui qui tente de se soustraire à l’impôt sera puni d’une amende.
+
 2 L’amende est fixée aux deux tiers de la peine qui serait infligée si la soustraction avait été commise intentionnellement et consommée.
 Art. 71 Instigation, complicité, participation
 1 Celui qui incite à une soustraction d’impôt, y prête son assistance, la commet intentionnellement en qualité de représentant du contribuable ou y participe sera puni d’une amende
@@ -575,7 +581,7 @@ Le contribuable marié qui vit en ménage commun avec son conjoint ne répond qu
 de contresigner la déclaration d’impôts commune n’est pas constitutif d’une infraction au sens de l’article 71.
 
 Chapitre III Personnes morales
-Art. 74 En général (18)
+Art. 74 En général(18)
 1 La personne morale au profit de laquelle des obligations de procédure ont été violées ou au profit de laquelle une soustraction ou une tentative de soustraction a été commise, sera
 punie d’une amende.
 2 La poursuite pénale des organes ou des représentants de la personne morale en vertu de l’article 71 de la présente loi est réservée.
@@ -585,7 +591,6 @@ personnalité juridique.
 Art. 74A(18) Dénonciation spontanée
 1 Lorsqu’une personne morale assujettie à l’impôt dénonce spontanément et pour la première fois une soustraction d’impôt commise dans son exploitation commerciale, il est renoncé à
 la poursuite pénale (dénonciation spontanée non punissable), à condition :
-
 a) qu’aucune autorité fiscale n’en ait connaissance;
 b) que la personne concernée collabore sans réserve avec l’administration pour déterminer le montant du rappel d’impôt;
 c) qu’elle s’efforce d’acquitter le rappel d’impôt dû.
@@ -631,6 +636,7 @@ opposable tant au contribuable qu’à ces autres personnes. Un nouveau délai c
 moitié de sa durée initiale.
 
 Chapitre VI Perception et prescription des amendes et des frais
+
 Art. 78(10)
 Les amendes et les frais résultant de la procédure pénale sont perçus selon les dispositions de la loi relative à la perception et aux garanties des impôts des personnes physiques et
 des personnes morales, du 26 juin 2008.
@@ -670,261 +676,155 @@ Modification du 23 septembre 2010
 
 Les dispositions de l’article 61A s’appliquent aux successions ouvertes après le 31 décembre 2009.
 
+RSG
+
+Intitulé
+
 Date
 d'adoption
 
 Entrée en
 vigueur
 
-04.10.2001
-
-01.01.2002
-
-1. n. : 12/1r; n.t. : 12/1, 12/1c
-
-19.05.2005
-
-01.01.2007
-
-2. n.t. : rectification selon 7C/1, B 2 05 (12)
-
-30.05.2006
-
-30.05.2006
-
-3. n. : 29A
-
-23.06.2006
-
-29.08.2006
-
-4. n.t. : 79/1, 80, 81
-
-17.11.2006
-
-27.01.2007
-
-5. n.t. : rectification selon 7C/1, B 2 05 (12/1p)
-
-20.02.2007
-
-20.02.2007
-
-6. n.t. : 12/1 phr. 1, 12/1i
-
-22.03.2007
-
-19.06.2007
-
-7. n.t. : 12/1 phr. 1
-
-15.06.2007
-
-01.01.2008
-
-8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
-
-25.01.2008
-
-08.04.2008
-
-9. n.t. : 12/1 phr. 1
-
-25.04.2008
-
-24.06.2008
-
-10. n.t. : 78; a. : 23
-
-26.06.2008
-
-01.01.2009
-
-11. n.: 12/1t; n.t. : 12/1 phr. 1
-
-26.06.2008
-
-01.02.2010
-
-12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
-a. : 45, 46, 47, 48, 52/4
-
-18.09.2008
-
-01.01.2009
-
-13. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
-
-11.11.2008
-
-11.11.2008
-
-14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1
-
-18.09.2009
-
-24.11.2009
-
-15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A;
-
-27.09.2009
-
-01.01.2010
-
-16. n.t. : 12/1 phr. 1, 12/1a
-
-17.12.2009
-
-01.06.2012
-
-17. n.t. : rectification selon 7C/1, B 2 05 (12/1a)
-
-18.05.2010
-
-18.05.2010
-
-18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2,
-79/3, 88;
-n.t. : 59 (note), 69/3, 73, 75/2, 76/1
-
-23.09.2010
-
-07.12.2010
-
-19. n.t. : 12/1c, 44, 80/1
-
-26.09.2010
-
-01.01.2011
-
-20. n.t. : 12/1c, 62/6;
-Remplacement de « de la loi d​application du code civil et du code des obligations, du 7 mai 1981 »
-par « de la loi d​application du code civil suisse et autres lois fédérales en matière civile, du
-28 novembre 2010 » : 12/1 phr. 1
-
-28.11.2010
-
-01.01.2011
-
-RSG
-
 D 3 17
-
-Intitulé
 
 L de procédure fiscale
 
+04.10.2001 01.01.2002
+
 Modifications et commentaire :
+1. n. : 12/1r; n.t. : 12/1, 12/1c
+2. n.t. : rectification selon 7C/1, B 2 05 (12)
+3. n. : 29A
+4. n.t. : 79/1, 80, 81
+5. n.t. : rectification selon 7C/1, B 2 05 (12/1p)
+6. n.t. : 12/1 phr. 1, 12/1i
 
-n.t. : 1/a, 10/1b, chap. IV du titre I de la 2e partie
+19.05.2005
+30.05.2006
+23.06.2006
+17.11.2006
+20.02.2007
+22.03.2007
 
-21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V
+01.01.2007
+30.05.2006
+29.08.2006
+27.01.2007
+20.02.2007
+19.06.2007
 
-01.01.2011
+7. n.t. : 12/1 phr. 1
+8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
+9. n.t. : 12/1 phr. 1
+10. n.t. : 78; a. : 23
+11. n.: 12/1t; n.t. : 12/1 phr. 1
+12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
+a. : 45, 46, 47, 48, 52/4
+13. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
+14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1
+15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A;
+n.t. : 1/a, 10/1b, chap. IV du titre I de la 2 e partie
 
-01.01.2011
+15.06.2007
+25.01.2008
+25.04.2008
+26.06.2008
+26.06.2008
+18.09.2008
 
+01.01.2008
+08.04.2008
+24.06.2008
+01.01.2009
+01.02.2010
+01.01.2009
+
+16. n.t. : 12/1 phr. 1, 12/1a
+17. n.t. : rectification selon 7C/1, B 2 05 (12/1a)
+18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 69/4, 71/3, 72/4, 74 (note), 74A, ( d. : 76/2 >> 76/3) 76/2, 79/3, 88;
+n.t. : 59 (note), 69/3, 73, 75/2, 76/1
+19. n.t. : 12/1c, 44, 80/1
+
+17.12.2009 01.06.2012
+18.05.2010 18.05.2010
+23.09.2010 07.12.2010
+
+11.11.2008 11.11.2008
+18.09.2009 24.11.2009
+27.09.2009 01.01.2010
+
+26.09.2010 01.01.2011
+
+20. n.t. : 12/1c, 62/6;
+28.11.2010 01.01.2011
+Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales
+en matière civile, du 28 novembre 2010 » : 12/1 phr. 1
+21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2 e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V01.01.2011 01.01.2011
+de la 2e partie, 53 (note), 53, 54 (note), 54)
 22. n.t. : 12/1 phr. 1, 12/1i
 
-11.02.2011
-
-01.02.2012
+11.02.2011 01.02.2012
 
 23. n.t. : 12/1 phr. 1, 12/1n
-
-11.02.2011
-
-01.11.2012
-
 24. n.t. : 12/1t
 
-18.03.2011
-
-01.01.2012
+11.02.2011 01.11.2012
+18.03.2011 01.01.2012
 
 25. n.t. : 80/2
-
-27.05.2011
-
-27.09.2011
-
 26. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1)
 
-21.02.2012
-
-21.02.2012
+27.05.2011 27.09.2011
+21.02.2012 21.02.2012
 
 27. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2
-
-11.10.2012
-
-01.01.2013
-
 28. n.: 34/1d
 
-20.09.2013
+11.10.2012 01.01.2013
+20.09.2013 01.01.2014
 
-01.01.2014
-
-29. n.t. : Remplacement de « de la loi sur la statistique publique cantonale, du 11 mars 1993 » par
-« de la loi sur la statistique publique cantonale, du 24 janvier 2014 » : 12/1 phr. 1;
+29. n.t. : Remplacement de « de la loi sur la statistique publique cantonale, du 11 mars 1993 » par « de la loi sur la statistique publique cantonale, du 24 janvier 2014 » :
+12/1 phr. 1;
 n.t. : 12/1g
-
-24.01.2014
-
-26.11.2014
-
 30. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u)
 
-15.02.2014
-
-15.02.2014
+24.01.2014 26.11.2014
 
 31. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r;
-n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales
-cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1;
+n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1;
 n.t. : 12/1s
 
-05.06.2014
-
-06.09.2014
+05.06.2014 06.09.2014
 
 32. n.t. : 34/3
-
-29.01.2016
-
-30.03.2016
-
 33. n.: 34/1e; n.t. : 34/2; a. : 34/4
 
-04.11.2016
+29.01.2016 30.03.2016
+04.11.2016 01.01.2017
 
-01.01.2017
-
-34. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr.
-1;
+34. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr. 1;
 n.t. : 12/1k
 
-25.01.2018
-
-24.03.2018
+25.01.2018 24.03.2018
 
 35. n.t. : 62/10
 
-27.04.2018
-
-01.01.2019
-
-18.02.2019
-
-18.02.2019
-
-de la 2e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2e partie, 53 (note),
-53, 54 (note), 54)
+s
 
 a. annulation de la loi 11803 (ad 34/1e, 34/2, 34/4)
 (Arrêt de la chambre constitutionnelle
 de la Cour de justice ACST/20/2017
 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018)
-
 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/1f)
+37. n.: 29/3; n.t. : 39/1
+
+15.02.2014 15.02.2014
+
+27.04.2018 01.01.2019
+—
+
+—
+
+18.02.2019 18.02.2019
+19.05.2019 01.01.2020
