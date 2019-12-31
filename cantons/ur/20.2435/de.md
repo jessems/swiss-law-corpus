@@ -1,448 +1,195 @@
 ---
 jurisdiction: "UR"
 number: "20.2435"
-title: "REGLEMENT über die Vergütung von Krankheits- und Behinderungskosten bei Ergänzungsleistungen"
+title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei Ergänzungsleistungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/90678/de"
+version: "2020-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.2435/versions/505/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18257"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.2435
-REGLEMENT
-über die Vergütung von Krankheits- und Behinderungskosten bei
-Ergänzungsleistungen
-(vom 26. Oktober 20101; Stand am 1. Januar 2011)
+
+Reglement<br>über die Vergütung von Krankheits- und Behinderungskosten bei Ergänzungsleistungen
+
+Vom 10.12.2019 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 6 Absatz 1 der Verordnung vom 24. September 2007
-über die Ergänzungsleistungen zur AHV/IV2,
+
+gestützt auf Artikel 6 Absatz 1 der Verordnung vom 24. September 2007 über die Ergänzungsleistungen zur AHV/IV (RB 20.2425),
+
 beschliesst:
-Artikel 1
 
-Zweck
+# 1 Allgemeine Bestimmungen
 
-Dieses Reglement bezeichnet die Krankheits-, Behinderungs- und Hilfsmittelkosten nach Artikel 14 Absatz 1 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) 3
-näher und enthält Bestimmungen zu deren Vergütung.
-1. Abschnitt:
+###### Artikel 1 Gegenstand
 
-Krankheits- und Behinderungskosten
+<sup>1</sup> Dieses Reglement bezeichnet die Kosten, die nach Artikel 14 Absatz 1 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG, SR 831.30) vergütet werden können.
 
-Artikel 2
+###### Artikel 2 Grundsätze der Kostenvergütung
 
-Kostenbeteiligung nach KVG
+<sup>1</sup> Tatsächlich angefallene Kosten werden bis zu den Höchstbeträgen nach diesem Reglement vergütet, wenn die Voraussetzungen nach diesem Reglement erfüllt und sie belegt sind.
 
-1 Die Beteiligung der Versicherten nach Artikel 64 des Bundesgesetzes über
+<sup>2</sup> Kosten gelten in dem Zeitpunkt als entstanden, in dem Versicherte Bedürfnisse nach Artikel 14 Absatz 1 Buchstabe a bis g ELG (SR 831.30) beanspruchen. Sie werden dem entsprechenden Kalenderjahr zugerechnet.
 
-die Krankenversicherung (KVG)4 an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, wird vergütet.
-2 Bei einem vorübergehenden Aufenthalt in einem Spital wird von der
+<sup>3</sup> Kosten, die vor Beginn des Anspruchs auf Ergänzungsleistungen oder vor Feststellung eines Einnahmenüberschusses im Sinne von Artikel 14 Absatz 6 ELG (SR 831.30) entstanden sind, werden nicht vergütet.
 
-Kostenbeteiligung nach Absatz 1 ein angemessener Betrag für den Lebensunterhalt abgezogen.
-3 Wird eine Versicherung mit höherer Franchise nach Artikel 93 der Verord-
+<sup>4</sup> Beginnt der Anspruch auf Ergänzungsleistungen unterjährig, so reduzieren sich die Kostenlimiten in Artikel 6 und Artikel 10 Absatz 3 pro rata.
 
-nung über die Krankenversicherung (KVV)5 gewählt, so wird eine Kostenbeteiligung von höchstens 1 000 Franken pro Jahr vergütet.
+<sup>5</sup> Im Ausland entstandene Kosten werden vergütet, wo es das Reglement ausdrücklich vorsieht.
 
-AB vom 12. November 2010
-RB 20.2425
-3
-SR 831.30
-4
-SR 832.10
-5
-SR 832.102
-1
-2
+# 2 Heilbehandlungen, Kuren und Transporte
 
-1
+###### Artikel 3 Vorübergehende stationäre Aufenthalte
 
-20.2435
-Artikel 3
+<sup>1</sup> Ärztlich angeordnete Rehabilitationsaufenthalte in einer Klinik werden bis zum Höchstbetrag gemäss Artikel 4a Absatz 1 der Verordnung über die Ergänzungsleistungen zur AHV/IV, zuzüglich der Patientenbeteiligung nach Artikel 2 der Verordnung über die Patientenbeteiligung und den Kantonsbeitrag in der Langzeitpflege (RB 20.2332), vergütet.
 
-Zahnbehandlung
+<sup>2</sup> Ärztlich angeordnete Kuraufenthalte in einem Kurhaus oder Heilbad, die medizinisch betreut sind, werden bis 100 Franken pro Tag und längstens für 21 Tage pro Kalenderjahr vergütet.
 
-1 Die Kosten für einfache, wirtschaftliche und zweckmässige Zahnbehand-
+<sup>3</sup> Benötigen Versicherte Pflege, und kann diese zu Hause oder im angestammten Heim vorübergehend nicht erbracht werden, so werden die Kosten für den Aufenthalt in einem Pflegeheim bis zum Höchstbetrag nach Absatz 1 und längstens für 90 Tage pro Kalenderjahr vergütet.
 
-lungen werden vergütet.
+<sup>4</sup> Von den Vergütungen nach diesem Artikel wird der Betrag für Verpflegung nach Artikel 11 Absatz 2 der Verordnung über die Alters- und Hinterlasse- nenversicherung (AHVV, SR 831.101) abgezogen.
 
-2 Die Höhe der Vergütung richtet sich nach dem Tarif der Unfall-, Militär-
+###### Artikel 4 Transporte
 
-und Invalidenversicherung (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und dem UV/MV/IV-Tarif für zahntechnische Arbeiten.
-3 Betragen die Kosten einer Zahnbehandlung einschliesslich Laborkosten
+<sup>1</sup> Kosten werden vergütet für:
 
-voraussichtlich mehr als 3 000 Franken, so ist der Durchführungsstelle vor
-der Behandlung ein Kostenvoranschlag einzureichen. Wird erst nach durchgeführter Zahnbehandlung um Kostenvergütung ersucht, wird vermutet,
-dass eine einfache, wirtschaftliche und zweckmässige Massnahme nicht
-mehr als 3 000 Franken gekostet hätte.
-4 Die Kostenvoranschläge und Rechnungen sind entsprechend der Tarifpo-
+- a) Notfalltransporte im In- und Ausland sowie notwendige Verlegungen innerhalb der Schweiz
+- b) Transporte im In- und Ausland zum nächstgelegenen geeigneten medizinischen Behandlungsort
+- c) Transporte zu Facheinrichtungen für Menschen mit Behinderung oder Anbieterinnen und Anbietern von Entlastungsdiensten, die Tagesstrukturen anbieten
 
-sitionen nach UV/MV/IV-Tarif einzureichen.
-Artikel 4
+<sup>2</sup> Vergütet werden die Kosten des öffentlichen Verkehrs, zweite Klasse, oder, wenn Versicherte aus gesundheitlichen Gründen nicht in der Lage sind, den öffentlichen Verkehr zu benützen, 70 Rappen pro gefahrenem Kilometer. Taxikosten werden voll vergütet, wenn Versicherte auf einen Behindertentransport angewiesen sind oder nachweisen, dass sie keinen anderen Fahrdienst organisieren können.
 
-Diät
+<sup>3</sup> Kosten für Leerfahrten, Fahrbegleitungen und Parkgebühren werden in der Regel nicht vergütet. Die Ausgleichskasse Uri kann in Härtefällen Ausnahmen machen.
 
-Ausgewiesene Mehrkosten für eine ärztlich verordnete lebensnotwendige
-Diät von Personen, die weder in einem Heim noch in einem Spital leben,
-werden mit einem jährlichen Pauschalbetrag von 2 100 Franken vergütet.
-Artikel 5
+###### Artikel 5 Zahnbehandlungen
 
-Erholungs- und Badekuren
+<sup>1</sup> Einfache, wirtschaftliche und zweckmässige Zahnbehandlungen werden vergütet.
 
-1 Vergütet werden die Kosten für:
+<sup>2</sup> Die Höhe der Vergütung richtet sich nach dem Tarif der Unfall-, Militär- und Invalidenversicherung über die Honorierung zahnärztlicher Leistungen und zahntechnischer Arbeiten (UV/MV/IV-Tarif).
 
-a) ärztlich verordnete Erholungskuren in einem Heim oder Spital;
-b) ärztlich verordnete Badekuren, wenn die versicherte Person während
-des Kuraufenthalts unter ärztlicher Kontrolle stand.
-2 Von den Kosten wird der Betrag nach Artikel 11 Absatz 1 der Verordnung
+<sup>3</sup> Betragen die Kosten einer Zahnbehandlung, einschliesslich Laborkosten, voraussichtlich mehr als 1'500 Franken, so müssen Versicherte der Ausgleichskasse Uri vor der Behandlung einen nach den Tarifpositionen des V/ MV/IV-Tarifs gegliederten Kostenvoranschlag einreichen.
 
-über die Alters- und Hinterlassenenversicherung (AHVV) 6 für den Lebensunterhalt abgezogen.
-3 Die Kostenbegrenzung nach Artikel 4a der Verordnung über die Ergän-
+###### Artikel 6 Diätnahrungsmittel
 
-zungsleistungen zur AHV/IV gilt sinngemäss.
-Artikel 6
+<sup>1</sup> Stellt eine Diät eine aus medizinischer Sicht objektiv notwendige Massnahme zur Heilung, Linderung oder Stabilisierung eines Leidens dar, so werden hierfür ausgewiesene Mehrkosten bis 2'100 Franken pro Jahr an Versicherte, die weder in einem Heim noch in einem Spital leben, vergütet.
 
-Pflege, Hilfe und Betreuung zu Hause
-a) Grundsatz
+###### Artikel 7 Franchisen und Selbstbehalte
 
-1 Bedarf eine zu Hause lebende Person wegen Alter, Invalidität, Unfall oder
+<sup>1</sup> Die Beteiligung der Versicherten an den Krankenversicherungskosten nach Artikel 64 des Bundesgesetzes über die Krankenversicherung (KVG, SR 832.10) wird bis 1'000 Franken pro Jahr vergütet.
 
-Krankheit der Pflege, Hilfe oder Betreuung, werden die Kosten vergütet.
+# 3 Unterstützungsleistungen zu Hause
 
-6
+###### Artikel 8 Grundsätze zu den Unterstützungsleistungen
 
-SR 831.101
+<sup>1</sup> Versicherte, die entweder zu Hause leben oder in einer Facheinrichtung ohne Pflegeangebot und die wegen Alter oder Invalidität auf Unterstützungsleistungen angewiesen sind, haben im Rahmen der nachfolgenden Bestimmungen Anspruch auf Vergütung dieser Unterstützungsleistungen.
 
-2
+<sup>2</sup> Unter Unterstützungsleistungen werden Pflegeleistungen, Haushaltshilfe und Betreuung/Begleitung verstanden.
 
-20.2435
-Dies gilt auch, wenn die Leistungen in einem Tagesheim, Tagesspital oder
-Ambulatorium erbracht werden.
-2 Die Durchführungsstelle kann den Bedarf an Pflege, Hilfe und Betreuung
+<sup>3</sup> Art und Ausmass der im Einzelfall benötigten Unterstützungsleistungen klären Fachstellen für die Ausgleichskasse Uri bei Bedarf ab. Bilden mehrere Versicherte zusammen eine Wohngemeinschaft, so wird der individuelle Unterstützungsbedarf unter Berücksichtigung allfälliger Synergien vergütet.
 
-sowie das Anforderungsprofil an die leistungserbringende Person oder
-Organisation im Einzelfall durch die Curaviva Uri abklären lassen.
-Artikel 7
+<sup>4</sup> Unterstützungsleistungen, die eine Hilflosenentschädigung der AHV, IV oder UV oder der Assistenzbeitrag decken, werden nicht oder nur teilweise vergütet.
 
-b) Leistungen durch Familienangehörige
+<sup>5</sup> Fahrspesen werden nicht vergütet.
 
-1 Erleiden Familienangehörige durch die Leistungserbringung einen nach-
+###### Artikel 9 Pflegeleistungen
 
-weisbaren Erwerbsausfall, so wird er vergütet, soweit er bezogen auf ein
-Vollpensum den dreifachen Betrag für den allgemeinen Lebensbedarf pro
-Jahr bei alleinstehenden Personen gemäss Artikel 10 Absatz 1 Buchstabe a
-Ziffer 1 ELG7 nicht übersteigt.
-2 Die Kosten werden nur vergütet, wenn die betreffenden Familienangehö-
+<sup>1</sup> Pflegeleistungen umfassen die Leistungen nach Artikel 7 Absatz 2 Buchstabe c der Krankenpflege-Leistungsverordnung (KLV, SR 832.112.31).
 
-rigen nicht in der Berechnung der Ergänzungsleistungen der hilfsbedürftigen
-Person eingeschlossen sind.
-Artikel 8
+<sup>2</sup> Pflegeleistungen werden vergütet, wenn sie erbracht werden von:
 
-c) Leistungen durch Personen,
-die nicht im gleichen Haushalt leben
+- a) im Kanton Uri zugelassenen Organisationen der Krankenpflege und Hilfe zu Hause (Art. 51 der Verordnung über die Krankenversicherung [KVV, SR 832.102]) oder
+- b) im Kanton Uri zugelassenen Pflegefachpersonen (Art. 49 KVV (SR 832.102)
 
-Werden die Leistungen durch Personen erbracht, die mit der hilfsbedürftigen Person weder im gleichen Haushalt leben noch von einer anerkannten
-Spitex-Organisation eingesetzt sind, so werden höchstens 25 Franken pro
-Stunde, insgesamt aber nicht mehr als 4 800 Franken pro Kalenderjahr
-vergütet.
-Artikel 9
+<sup>3</sup> Vergütet wird die Patientenbeteiligung nach Artikel 1 der Verordnung über die Patientenbeteiligung und den Kantonsbeitrag in der Langzeitpflege (RB 20.2332).
 
-d) Leistungen durch direkt angestelltes Pflegepersonal
+###### Artikel 10 Haushaltshilfe
 
-1 Werden die Leistungen durch direkt angestelltes Pflege- und Betreuungs-
+<sup>1</sup> Haushaltshilfe umfasst alle Tätigkeiten, die zum Führen eines Haushalts gehören (Einkauf, Essenszubereitung, Raumpflege, Wäsche- und Kleiderpflege).
 
-personal erbracht und bezieht die hilfsbedürftige Person eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit, wird jener Teil der
-Pflege und Betreuung vergütet, der nicht durch eine anerkannte SpitexOrganisation im Sinne von Artikel 51 KVV8 erbracht werden kann.
+<sup>2</sup> Haushaltshilfe wird vergütet, wenn sie erbracht wird von:
 
-2 Bei Personen ohne Zulassung nach Artikel 39 oder Artikel 45 bis 49 KVV9
+- a) im Kanton Uri zugelassenen Organisationen der Krankenpflege und Hilfe zu Hause (Art. 51 KVV, SR 832.102)
+- b) Firmen
+- c) Privatpersonen, die mit der versicherten Person weder verwandt/verschwägert sind, noch im gleichen Haushalt wohnen
 
-werden höchstens 30 Franken pro Stunde, bei Personen mit Zulassung
-höchstens 45 Franken pro Stunde vergütet.
+<sup>3</sup> Haushaltshilfe nach Absatz 2 Buchstabe a und b wird mit 32 Franken pro Stunde, maximal mit 5'800 Franken im Jahr vergütet. Haushaltshilfe nach Absatz 2 Buchstabe c wird mit 25 Franken pro Stunde, maximal mit 4'800 Franken im Jahr vergütet.
 
-SR 831.30
-SR 832.102
-9
-SR 832.102
-7
-8
+###### Artikel 11 Betreuung / Begleitung
 
-3
+<sup>1</sup> Betreuung / Begleitung umfasst alle Leistungen, die auf den Erhalt und die Förderung der Selbstständigkeit und Selbstbestimmung von Versicherten gerichtet sind und die weder Pflegeleistungen im Sinne dieses Reglements noch Haushaltshilfe darstellen (Unterstützung bei der Tagesstrukturierung; Aufforderung, eine Lebensverrichtung vorzunehmen; Förderung sozialer Kontakte).
 
-20.2435
-Artikel 10
+<sup>2</sup> Betreuung / Begleitung wird nur Versicherten vergütet, die im Sinne der AHV, IV oder UV hilflos sind.
 
-e) Leistungen durch öffentliche und private Organisationen
+<sup>3</sup> Betreuung / Begleitung wird vergütet, wenn sie erbracht wird von:
 
-1 Die durch öffentliche oder gemeinnützige Organisationen erbrachten Leis-
+- a) angestellten Betreuungspersonen, die mit der versicherten Person weder verwandt oder verschwägert sind noch im gleichen Haushalt wohnen
+- b) Institutionen der Behindertenhilfe, die vom Amt für Soziales anerkannt sind, jedoch nur für begleitetes Wohnen von Menschen mit Behinderung
+- c) Facheinrichtungen für Menschen mit Behinderung
+- d) Anbieterinnen oder Anbietern von Entlastungsdiensten
 
-tungen werden vergütet. Sind die Tarife der Leistungserbringenden nach
-den Einkommens- oder Vermögensverhältnissen abgestuft, wird der tiefste
-Tarif angerechnet.
+<sup>4</sup> Betreuung / Begleitung wird wie folgt vergütet. Für Leistungserbringer nach:
 
-2 Werden die Leistungen durch private Organisationen erbracht, werden die
+- a) Absatz 3 Buchstabe a mit 30 Franken pro Stunde für solche ohne, und 45 Franken pro Stunde für solche mit Fachausbildung
+- b) Absatz 3 Buchstabe b mit 90 Franken pro Stunde, maximal mit 360 Franken pro Woche
+- c) Absatz 3 Buchstabe c mit 45 Franken pro Tag, sofern sich die Versicherten mehr als fünf Stunden in der Facheinrichtung aufhalten und für ihre geleistete Arbeit nicht mehr als 50 Franken pro Monat erhalten
+- d) Absatz. 3 Buchstabe d mit 70 Franken pro Tag für solche in einer Facheinrichtung (Tagesheim) und 45 Franken pro Stunde für solche zu Hause
 
-Kosten insoweit vergütet, als sie den Kosten für die Leistungserbringung
-durch öffentliche oder gemeinnützige Träger entsprechen.
-Artikel 11
+# 4 Hilfsmittel und Pflegehilfsgeräte
 
-Pflege, Hilfe und Betreuung in Tagesstrukturen
+###### Artikel 12 Hilfsmittel und Pflegehilfsgeräte
 
-1 Kosten für Pflege, Hilfe und Betreuung von Behinderten in Tagesheimen,
+<sup>1</sup> Die Kosten für orthopädische Änderungen und Zurichtungen an Konfektionsschuhen werden vergütet.
 
-Beschäftigungsstätten und ähnlichen Tagesstrukturen werden bis höchstens
-45 Franken pro Aufenthaltstag vergütet, wenn
-a) sich die behinderte Person mehr als fünf Stunden pro Tag dort aufhält;
-b) die Tagesstruktur von einem öffentlichen oder gemeinnützigen Träger
-betrieben wird; und
-c) die Entlöhnung für eine Beschäftigung der behinderten Person in Geld
-höchstens 50 Franken pro Monat beträgt.
-2 Bei einem Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach
+<sup>2</sup> Leistet die AHV einen Kostenbeitrag an ein Hilfsmittel, so wird Versicherten zusätzlich ein Drittel dieses Kostenbeitrags vergütet.
 
-Artikel 10 Absatz 2 ELG10 werden keine Kosten vergütet.
-Artikel 12
+<sup>3</sup> Die Pflegehilfsgeräte gemäss Anhang werden vergütet, wenn sie der Pflege von Versicherten zu Hause dienen.
 
-Hilfe bei betreutem Wohnen
+<sup>4</sup> Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten werden nach den Vorschriften der Invalidenversicherung vergütet.
 
-Kosten für die Hilfe bei betreutem Wohnen werden nach Artikel 8 vergütet,
-sofern sie von einer öffentlichen oder gemeinnützigen Organisation erbracht
-wird.
-Artikel 13
+# 5 Schlussbestimmungen
 
-Transportkosten
+###### Artikel 13 Aufhebung bisherigen Rechts
 
-1
+<sup>1</sup> Das Reglement vom 26. Oktober 2010 über die Vergütung von Krankheits- und Behinderungskosten bei Ergänzungsleistungen (RB 20.2435) wird aufgehoben.
 
-Vergütet werden die Kosten für:
-a) Notfalltransporte und notwendige Verlegungen in der Schweiz;
-b) Transporte zum nächstgelegenen geeigneten medizinischen Behandlungsort;
-c) Transporte zu Einrichtungen, die Tagesstrukturen nach Artikel 11
-anbieten.
-2 In Fällen von Absatz 1 Buchstabe b und c werden die Kosten vergütet, die
+###### Artikel 14 Inkrafttreten
 
-den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten
-Weg entsprechen.
-10
+<sup>1</sup> Dieses Reglement ist vom Bund zu genehmigen[^1].
 
-4
+<sup>2</sup> Es tritt am 1. Januar 2020 in Kraft.
 
-SR 831.30
+# A1 Anhang 1: Liste der Pflegehilfsgeräte
 
-20.2435
-3 Ist die Person wegen ihrer Behinderung auf die Benützung eines privaten
+###### Artikel A1-1
 
-Fahrzeugs angewiesen, so werden 70 Rappen pro Kilometer oder im Falle
-der Benützung eines Taxis die entsprechenden Tarife vergütet.
-2. Abschnitt:
+<sup>1</sup> Für die nachfolgenden Hilfsgeräte werden die Anschaffungskosten vergütet:
 
-Kosten für Hilfsmittel
+- a) Zusätze zu Sanitäreinrichtungen, sofern Versicherte ohne diesen Behelf allein nicht zur betreffenden Körperhygiene fähig sind
+- b) Nachtstühle
+- c) Inkontinenzschutzmittel
 
-Artikel 14
+<sup>2</sup> Für die nachfolgenden Hilfsgeräte werden die Mietkosten vergütet:
 
-Anschaffungs- oder Mietkosten
+- a) Automatische Zusätze zu Sanitäreinrichtungen, sofern Versicherte ohne diesen Behelf allein nicht zur betreffenden Körperhygiene fähig sind
+- b) Krankenheber, sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege notwendig ist
+- c) Elektrobetten, sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege eine absolute Notwendigkeit darstellt
+- d) Aufzugsständer (Bettgalgen)
+- e) Notrufsysteme bis 1'000 Franken pro Jahr, sofern Versicherte sturzgefährdet sind und ihr Heimeintritt dadurch hinausgezögert werden kann. Bezahlt werden können Miete, Installation und Wartung
 
-1 Die Anschaffungs- oder Mietkosten für im Anhang aufgeführte Hilfsmittel
+AB 20.12.2019
 
-werden vergütet, sofern deren Ausführung einfach und zweckmässig ist. Die
-im Anhang mit einem Stern (*) bezeichneten Hilfsmittel werden nur leihweise abgegeben. Sind sie in einem Depot vorhanden, so besteht kein
-Anspruch auf die Abgabe eines neuen Geräts.
-2 Vergütet werden ferner:
+# Änderungstabelle - Nach Beschluss
 
-a) ein Drittel des geleisteten Kostenbeitrags der Alters- und Hinterlassenenversicherung für Hilfsmittel gemäss der Verordnung über die Abgabe von
-Hilfsmitteln durch die Altersversicherung (HVA)11;
-b) die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffs eingesetzt werden.
-3 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 10.12.2019 | 01.01.2020 | Erlass | Erstfassung | AB 20.12.2019 |
 
-sowie der Kosten für das Gebrauchstraining gelten sinngemäss die
-Vorschriften der Invalidenversicherung12.
+# Änderungstabelle - Nach Artikel
 
-4 Wird ein Hilfsmittel im Ausland angeschafft, ist der in der Schweiz hiefür
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.12.2019 | 01.01.2020 | Erstfassung | AB 20.12.2019 |
 
-vorgesehene Preis massgebend, sofern er offensichtlich niedriger ist.
-Artikel 15
-
-Abklärung
-
-1 Ist zweifelhaft, ob ein Hilfsmittel notwendig oder dessen Ausführung
-
-einfach und zweckmässig ist, hat die oder der Versicherte eine entsprechende Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für
-Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-2 Bei Hörapparaten ist die Bescheinigung von einer Fachperson auszu-
-
-stellen, die von der Invalidenversicherung für die Begutachtung von Hörmitteln anerkannt ist.
-
-11
-12
-
-SR 831.135.1
-SR 831.232.51
-
-5
-
-20.2435
-3. Abschnitt:
-
-Einzelbestimmungen zur Vergütung
-
-Artikel 16
-
-Geltendmachung des Anspruchs
-
-Die Rückvergütung der Krankheits-, Behinderungs- und Hilfsmittelkosten ist
-durch die Einreichung der Originalbelege geltend zu machen.
-Artikel 17
-
-Verhältnis zu Leistungen anderer Versicherer
-
-1 Anspruch auf Vergütung der Krankheits- und Behinderungskosten besteht
-
-ungeachtet eines allfälligen Anspruchs auf eine Hilflosenentschädigung der
-Alters- und Hinterlassenenversicherung, der Invalidenversicherung, der
-Unfall- und der Militärversicherung.
-2 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4
-
-ELG13 oder nach Artikel 19b der Verordnung über die Ergänzungsleistungen
-zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV) 14, so wird die
-Hilflosenentschädigung der IV und der Unfallversicherung von den
-ausgewiesenen Pflege- und Betreuungskosten nach Artikel 6 bis 10 abgezogen. Der Betrag nach Artikel 14 Absatz 3 Buchstabe a ELG15 darf jedoch
-nicht unterschritten werden.
-3 Bei Anwendung von Artikel 14 Absatz 5 ELG16 gilt Absatz 2 sinngemäss.
-
-Artikel 18
-
-Im Ausland entstandene Kosten
-
-Im Ausland entstandene Kosten werden vergütet, wenn
-a) sie während eines Auslandaufenthalts notwendig geworden sind;
-b) medizinisch indizierte Massnahmen nur im Ausland durchgeführt werden
-können oder nachhaltig kostengünstiger sind als in der Schweiz.
-Artikel 19
-
-Vergütung nach dem Tod
-
-Ist eine Person gestorben, die in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, werden die von ihr verursachten Krankheits- und Behinderungskosten sowie die Kosten für Hilfsmittel vergütet,
-wenn dies innert zwölf Monaten nach ihrem Tod verlangt wird.
-
-SR 831.30
-SR 831.301
-SR 831.30
-16
-SR 831.30
-13
-14
-15
-
-6
-
-20.2435
-Artikel 20
-
-Zeitliche Kongruenz
-
-1 Bei der Vergütung von Krankheits-, Behinderungs- und Hilfsmittelkosten
-
-wird auf das Datum der Behandlung oder des Kaufs abgestellt. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthalts.
-2 Die Durchführungsstelle ist ermächtigt, auf das Datum der Rechnungsstel-
-
-lung bzw. auf das Datum der Abrechnung der Krankenversicherung abzustellen. Nicht darauf abgestellt werden darf, wenn
-a) die jährliche Ergänzungsleistung für die berechtigte Person oder für
-einzelne Familienangehörige dahin fällt;
-b) die berechtigte Person aus dem Kanton wegzieht oder in den Kanton
-zuzieht und der andere Kanton auf das Datum der Behandlung oder des
-Kaufs abstellt.
-4. Abschnitt:
-
-Schlussbestimmung
-
-Artikel 21
-1 Dieses Reglement ist vom Bund zu genehmigen17.
-2 Es tritt am 1. Januar 2011 in Kraft.
-
-Im Namen des Regierungsrats
-Der Landammann:Markus Züst
-Der Kanzleidirektor: Dr. Peter Huber
-Anhang:
-– Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte
-
-17
-
-Vom Bund genehmigt am 13. Dezember 2010.
-
-7
-
-20.2435
-Anhang
-Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte
-I.
-Hilfsmittel
-2
-Orthesen
-2.03
-Rumpforthesen,
-sofern eine funktionelle Insuffizienz der Wirbelsäule mit erheblichen
-Rückenbeschwerden sowie klinisch und radiologisch nachweisbaren Veränderungen der Wirbelsäule vorliegt, die durch medizinische Massnahmen
-nicht oder nur ungenügend zu beeinflussen ist.
-4
-Schuhwerk
-4.02
-Kostspielige orthopädische Änderungen/Schuhzurichtungen an
-Konfektionsschuhen.
-7
-Starbrillen oder Kontaktlinsen nach Staroperationen
-Für provisorische Starbrillen direkt nach der Operation wird nur eine Leihgebühr von höchstens 60 Franken vergütet.
-11
-Hilfsmittel für blinde und hochgradig sehschwache Personen
-11.01* Blindenlangstöcke.
-11.02* Blindenführhunde,
-sofern die Eignung der versicherten Person als Führhundehalterin oder
-Führhundehalter erwiesen ist und sie oder er sich dank dieser Hilfe ausserhalb des Hauses selbstständig fortbewegen kann. Die Versicherung übernimmt die Mietkosten.
-11.03* Punktschriftschreibmaschinen.
-11.04* Tonbandgeräte
-für blinde und hochgradig sehschwache Personen zum Abspielen von auf
-Tonband gesprochener Literatur.
-16
-Hilfsmittel für den Kontakt mit der Umwelt
-16.01* Elektrische Schreibmaschinen,
-sofern eine versicherte Person wegen Lähmung oder anderer Gebrechen
-der oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche
-Schreibmaschine bedienen kann.
-16.02* Automatische Schreibgeräte,
-sofern eine versicherte Person wegen Lähmung sprech- und schreibunfähig
-ist und nur mit Hilfe eines solchen Gerätes mit der Umwelt in Kontakt treten
-kann.
-16.03* Tonbandgeräte,
-sofern eine gelähmte versicherte Person, die nicht in der Lage ist, selbstständig Bücher zu lesen, zum Abspielen von auf Tonband gesprochener Literatur auf einen solchen Behelf angewiesen ist.
-16.04* Seitenwendegeräte,
-sofern eine versicherte Person, welche die Voraussetzungen für ein Tonbandgerät erfüllt, dieses Gerät anstelle eines Tonbandes benötigt.
-16.05* Steuergeräte zur selbstständigen Bedienung des Telefons,
-8
-
-20.2435
-sofern eine schwerstgelähmte versicherte Person, die nicht in einem Spital
-oder einer spezialisierten Institution für Chronischkranke untergebracht ist,
-nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann.
-II.
-Pflegehilfsgeräte und Behandlungsgeräte
-20*
-Atmungsapparate bei Ateminsuffizienz.
-21*
-Inhalationsapparate.
-22*
-Automatische Zusätze zu Sanitäreinrichtungen,
-sofern eine versicherte Person ohne diesen Behelf allein nicht zur betreffenden Körperhygiene fähig ist.
-23*
-Krankenheber,
-sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege
-notwendig ist.
-24*
-Elektrobetten,
-sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege eine
-absolute Notwendigkeit darstellt.
-25
-Nachtstühle.
-26*
-Coxarthrosestühle.
-27*
-Aufzugständer (Bettgalgen).
-
-(*) nur leihweise Abgabe (Art. 14 Abs. 1)
-
-9
+[^1]: Vom Bund genehmigt am 11. Februar 2020.
