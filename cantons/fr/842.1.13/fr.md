@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/23916/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/23917/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 842.1.13
 Ordonnance concernant la réduction des primes
 d'assurance-maladie (ORP)
-du 08.11.2011 (version entrée en vigueur le 01.01.2017)
+du 08.11.2011 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi du 24 novembre 1995 d'application de la loi fédérale sur l'assu rance-maladie (LALAMal);
+Vu la loi du 24 novembre 1995 d'application de la loi fédérale sur l'assurance-maladie (LALAMal);
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
@@ -29,8 +29,7 @@ Dépôt de la demande (art. 11 LALAMal)
 La demande de réduction des primes doit être présentée au plus tard le 31
 août de l'année en cours à la Caisse cantonale de compensation AVS (ciaprès: la Caisse AVS). Celle-ci n'entre pas en matière sur les demandes présentées après cette échéance.
 2
-La demande peut exceptionnellement être présentée ultérieurement si le
-requérant ou la requérante, après cette échéance:
+La demande peut exceptionnellement être présentée ultérieurement si le requérant ou la requérante, après cette échéance:
 a) devient bénéficiaire de l'aide sociale matérielle;
 b) arrivant de l'étranger, s'établit dans le canton;
 c) voit ses prestations complémentaires supprimées.
@@ -42,40 +41,39 @@ revenu déterminant annuel inférieur à:
 a) 36'000 francs pour les personnes seules sans enfant;
 b) 43'400 francs pour les personnes seules avec un ou plusieurs enfants à
 charge;
-c) 58'400 francs pour les couples mariés et les partenaires enregistrés.
+c) 59'000 francs pour les couples mariés et les partenaires enregistrés.
 
 1
 
 842.1.13
 
 Assurance-maladie, réduction des primes – O
-2
 
 A ces montants s'ajoutent 14'000 francs par enfant à charge.
 Est considéré-e comme enfant à charge:
 a) un enfant mineur pour qui il existe une obligation d'entretien;
-b) une jeune personne adulte en formation (étudiant ou étudiante, apprenti e) jusqu'à l'année de ses 25 ans, pour qui il existe une obligation
-d'entretien;
+b) une jeune personne adulte en formation (étudiant ou étudiante, apprenti
+e) jusqu'à l'année de ses 25 ans, pour qui il existe une obligation d'entretien;
 c) une jeune personne adulte jusqu'à l'année de ses 25 ans, qui n'a pas
 commencé ou n'a pas encore achevé de formation professionnelle appropriée et qui dispose d'un revenu brut inférieur à 18'000 francs sur
 une période de douze mois.
 4
-L'enfant à charge, qu'il vive ou non en ménage commun avec le ou les pa rents, ne peut être pris en considération qu'une fois dans le calcul de la li mite de revenu du père ou de la mère, conformément à la disposition prévue
-à l'article 5 al. 6, sous réserve de l'article 5 al. 5 en cas de transfert de garde.
+L'enfant à charge, qu'il vive ou non en ménage commun avec le ou les pa rents, ne peut être pris en considération qu'une fois dans le calcul de la limite
+de revenu du père ou de la mère, conformément à la disposition prévue à l'article 5 al. 6, sous réserve de l'article 5 al. 5 en cas de transfert de garde.
 5
 Sur demande motivée, une jeune personne adulte ayant entre 18 et 25 ans
 peut demander l'examen de son dossier de manière individuelle, si elle peut
-prouver que son ou ses parents n'ont plus d'obligation d'entretien envers
-elle.
+prouver que son ou ses parents n'ont plus d'obligation d'entretien envers elle.
 6
 Pour la jeune personne adulte qui a achevé sa formation professionnelle et
-qui est déjà au bénéfice d'une réduction des primes avec les parents mais
-qui ne serait en principe plus à la charge du ou des parents, le droit reste
-tout de même examiné avec les parents jusqu'à la fin de l'année en cours.
-Pour l'année suivante, elle doit, au sens de l'article 2, déposer sa propre de mande dès le 1er janvier.
+qui est déjà au bénéfice d'une réduction des primes avec les parents mais qui
+ne serait en principe plus à la charge du ou des parents, le droit reste tout de
+même examiné avec les parents jusqu'à la fin de l'année en cours. Pour l'année suivante, elle doit, au sens de l'article 2, déposer sa propre demande dès
+le 1er janvier.
 7
-Les conjoints ou enfants assurés et domiciliés à l'étranger ne sont pas pris
-en considération pour la fixation de la limite du revenu.
+Les conjoints ou enfants assurés et domiciliés à l'étranger ne sont pas pris en
+considération pour la fixation de la limite du revenu.
+2
 3
 
 Art. 4
@@ -100,7 +98,7 @@ Assurance-maladie, réduction des primes – O
 Art. 5
 Calcul du revenu déterminant (art. 14 LALAMal)
 1
-Le revenu déterminant est donné par le revenu annuel net de l'avis de taxa tion du canton de Fribourg (code 4.910) de la période fiscale qui précède de
+Le revenu déterminant est donné par le revenu annuel net de l'avis de taxation du canton de Fribourg (code 4.910) de la période fiscale qui précède de
 deux ans l'année pour laquelle le droit à la réduction des primes est examiné
 (année x – 2 ans), auquel sont ajoutés:
 a) pour les personnes salariées ou rentières:
@@ -120,8 +118,8 @@ les primes de caisse-maladie et accidents (code 4.110),
 2.
 les autres primes et cotisations (code 4.120),
 3.
-le rachat d'années d'assurance (2 e pilier, caisse de pension) pour
-la part qui excède 15'000 francs (code 4.140),
+le rachat d'années d'assurance (2e pilier, caisse de pension) pour la
+part qui excède 15'000 francs (code 4.140),
 4.
 les intérêts passifs privés pour la part qui excède 30'000 francs
 (code 4.210),
@@ -130,14 +128,13 @@ les frais d'entretien d'immeubles privés pour la part qui excède
 15'000 francs (code 4.310),
 6.
 le vingtième (5 %) de la fortune imposable (code 7.910).
-Pour l'établissement du calcul du revenu déterminant, la colonne «Dét.
-taux» du revenu et de la fortune de l'avis de taxation fiscale est détermi nante. Sont réservées les dispositions prévues aux alinéas 3, 7 et 8 du présent article.
+Pour l'établissement du calcul du revenu déterminant, la colonne «Dét. taux»
+du revenu et de la fortune de l'avis de taxation fiscale est déterminante. Sont
+réservées les dispositions prévues aux alinéas 3, 7 et 8 du présent article.
 2
 Pour les personnes imposées à la source, les dispositions suivantes prévalent:
-a) Le revenu déterminant correspond à 80 % du revenu brut soumis à
-l'impôt de l'année qui précède de deux ans celle pour laquelle le droit
-à la réduction des primes est examiné (année x – 2 ans), augmenté du
-vingtième de la fortune imposable.
+a) Le revenu déterminant correspond à 80 % du revenu brut soumis à l'impôt de l'année qui précède de deux ans celle pour laquelle le droit à la
+réduction des primes est examiné (année x – 2 ans), augmenté du vingtième de la fortune imposable.
 
 3
 
@@ -147,77 +144,76 @@ Assurance-maladie, réduction des primes – O
 
 b)
 
-Lorsqu'une personne imposée à la source en provenance d'un autre
-canton ou de l'étranger vient s'établir dans le canton de Fribourg, le revenu déterminant correspond à 80 % du revenu brut soumis à l'impôt
-depuis son arrivée dans le canton, augmenté du vingtième de la fortune imposable. Le revenu déterminant est établi sur la base du revenu
-effectif réalisé durant l'année civile. La Caisse AVS peut toutefois ré viser le dossier et annualiser le revenu déterminant, s'il est démontré
-que l'assuré e réalise un revenu régulier et durable.
+Lorsqu'une personne imposée à la source en provenance d'un autre canton ou de l'étranger vient s'établir dans le canton de Fribourg, le revenu
+déterminant correspond à 80 % du revenu brut soumis à l'impôt depuis
+son arrivée dans le canton, augmenté du vingtième de la fortune imposable. Le revenu déterminant est établi sur la base du revenu effectif
+réalisé durant l'année civile. La Caisse AVS peut toutefois réviser le
+dossier et annualiser le revenu déterminant, s'il est démontré que l'assuré e réalise un revenu régulier et durable.
 3
-Les changements d'état civil (mariage, enregistrement d'un partenariat, divorce et décès du conjoint) ainsi que les séparations, qui surviennent dès
-le 1er janvier de l'année en cours, ne sont pris en considération qu'à partir du
-premier jour de l'année suivante, sur la base de l'avis de taxation de la nou velle période fiscale correspondante. Pour les situations précitées, une nouvelle demande doit être déposée l'année suivante au sens de l'article 2, afin
-que soit déterminé le droit à la réduction des primes.
+Les changements d'état civil (mariage, enregistrement d'un partenariat, divorce et décès du conjoint) ainsi que les séparations, qui surviennent dès le 1er
+janvier de l'année en cours, ne sont pris en considération qu'à partir du premier jour de l'année suivante, sur la base de l'avis de taxation de la nouvelle
+période fiscale correspondante. Pour les situations précitées, une nouvelle demande doit être déposée l'année suivante au sens de l'article 2, afin que soit
+déterminé le droit à la réduction des primes.
 4
-Le changement du nombre d'enfants à charge est pris en considération à
-partir du premier jour du mois au cours duquel il survient, mais au plus tôt
-dès le 1er janvier de l'année au cours de laquelle il est annoncé à la Caisse
-AVS.
+Le changement du nombre d'enfants à charge est pris en considération à partir du premier jour du mois au cours duquel il survient, mais au plus tôt dès le
+1er janvier de l'année au cours de laquelle il est annoncé à la Caisse AVS.
 5
 En cas de transfert au père ou à la mère de la garde d'un enfant à charge, le
-droit de l'enfant est examiné sur la base des données de l'avis de taxation
-fiscale du parent concerné retenues pour la fixation du revenu déterminant.
+droit de l'enfant est examiné sur la base des données de l'avis de taxation fis cale du parent concerné retenues pour la fixation du revenu déterminant.
 6
-Les enfants à charge, qu'ils vivent ou non en ménage commun avec le ou
-les parents, ne peuvent être pris en considération qu'une fois dans le calcul
-de la limite de revenu du père ou de la mère, comme il suit:
+Les enfants à charge, qu'ils vivent ou non en ménage commun avec le ou les
+parents, ne peuvent être pris en considération qu'une fois dans le calcul de la
+limite de revenu du père ou de la mère, comme il suit:
 a) En cas de garde partagée de l'enfant à charge pour les parents séparés
 ou divorcés, l'enfant est pris en considération dans la limite de revenu
 du parent qui a le revenu déterminant le plus élevé.
-b) En cas de garde non partagée de l'enfant à charge pour les parents séparés ou divorcés, l'enfant est pris en considération dans la limite de
-revenu du parent qui en a la garde exclusive.
+b) En cas de garde non partagée de l'enfant à charge pour les parents séparés ou divorcés, l'enfant est pris en considération dans la limite de revenu du parent qui en a la garde exclusive.
 c) Pour les couples non mariés, l'enfant à charge est pris en considération
 dans la limite de revenu du parent qui a le revenu déterminant le plus
 élevé.
 d) Lorsque la pension alimentaire en faveur d'un enfant majeur n'est plus
-imposée ni déductible fiscalement chez les parents séparés ou divorcés, l'enfant à charge est, sur demande motivée de l'intéressé, pris en
-considération avec le parent qui verse la contribution d'entretien.
+imposée ni déductible fiscalement chez les parents séparés ou divorcés,
+l'enfant à charge est, sur demande motivée de l'intéressé, pris en considération avec le parent qui verse la contribution d'entretien.
 
 4
 
 842.1.13
 
 Assurance-maladie, réduction des primes – O
-7
 
 Pour les personnes qui n'ont pas bénéficié de réduction de prime au cours
-des deux années précédentes, la Caisse AVS peut, sur demande motivée de
-la personne intéressée, statuer sur la base de l'avis de taxation de la nouvelle
-période fiscale lorsque la situation financière de l'année qui précède l'exa men du droit s'écarte d'au moins 30 % du revenu déterminant au sens de
-l'alinéa 1.
+des deux années précédentes, la Caisse AVS peut, sur demande motivée de la
+personne intéressée, statuer sur la base de l'avis de taxation de la nouvelle période fiscale lorsque la situation financière de l'année qui précède l'examen
+du droit s'écarte d'au moins 30 % du revenu déterminant au sens de l'alinéa 1.
 8
 Pour les personnes qui habitent nouvellement dans le canton de Fribourg,
 les dispositions suivantes s'appliquent:
 a) Lorsqu'un ou une assuré–e en provenance d'un autre canton ou de
-l'étranger vient s'établir dans le canton de Fribourg, le calcul du reve nu déterminant s'effectue sur la base du premier avis de taxation fiscale établi par le Service cantonal des contributions du canton de Fri bourg. Ce dernier est requis pour statuer.
+l'étranger vient s'établir dans le canton de Fribourg, le calcul du revenu
+déterminant s'effectue sur la base du premier avis de taxation fiscale
+établi par le Service cantonal des contributions du canton de Fribourg.
+Ce dernier est requis pour statuer.
 b) Lorsqu'un ou une assuré–e soumis–e à l'impôt ordinaire et bénéficiaire
 de l'aide sociale matérielle s'établit dans le canton de Fribourg en provenance de l'étranger, une décision provisoire est établie sur la base du
-budget produit par le service social régional compétent. En se référant
-à l'article 20 LALAMal, la Caisse AVS révise le droit rétroactivement
-dès la connaissance de l'avis de taxation fiscale au sens de la lettre a
-ci-dessus.
+budget produit par le service social régional compétent. En se référant à
+l'article 20 LALAMal, la Caisse AVS révise le droit rétroactivement
+dès la connaissance de l'avis de taxation fiscale au sens de la lettre a cidessus.
+7
+
 Art. 6
 Etendue de la réduction (art. 15 LALAMal)
 1
 Les taux de la réduction des primes figurent dans le tableau 1 annexé à la
 présente ordonnance.
 2
-Pour les enfants et les jeunes adultes en formation jusqu'à 25 ans, le taux
-de la réduction s'élève au minimum à 50 % de la prime moyenne régionale.
+Pour les enfants et les jeunes adultes en formation jusqu'à 25 ans, le taux de
+la réduction s'élève au minimum à 50 % de la prime moyenne régionale.
 3
 Le montant de la prime moyenne pris en compte équivaut à 93 % de celui
 qui est fixé par le Département fédéral de l'intérieur pour le calcul des prestations complémentaires à l'AVS et à l'AI, arrondi au franc supérieur.
 4
-La réduction ne peut pas dépasser 100 % de la prime nette due par l'assuré-e pour l'assurance obligatoire des soins.
+La réduction ne peut pas dépasser 100 % de la prime nette due par l'assuré-e
+pour l'assurance obligatoire des soins.
 Art. 7
 
 Versement de la réduction des primes à l'assureur (art. 16 al. 2
@@ -244,16 +240,16 @@ cessent d'exister, mais au plus tard le 31 décembre.
 Art. 8
 Restitution (art. 20 LALAMal)
 1
-Les montants indûment versés à l'assureur, parce que notamment la personne assurée est décédée, est partie à l'étranger, a fait plus de soixante
-jours de service militaire ou a changé d'assureur, doivent être restitués à la
-Caisse AVS.
+Les montants indûment versés à l'assureur, parce que notamment la personne assurée est décédée, est partie à l'étranger, a fait plus de soixante jours
+de service militaire ou a changé d'assureur, doivent être restitués à la Caisse
+AVS.
 2
-Lorsque le montant de la réduction des primes est supérieur à la prime
-nette due par l'assuré-e pour l'assurance obligatoire des soins, la différence
-doit être restituée à la Caisse AVS.
+Lorsque le montant de la réduction des primes est supérieur à la prime nette
+due par l'assuré-e pour l'assurance obligatoire des soins, la différence doit
+être restituée à la Caisse AVS.
 3
 La Caisse AVS est compétente pour fixer les modalités de remboursement
-et demander à l'assureur les données personnelles des assuré-e-s conformé ment au droit fédéral.
+et demander à l'assureur les données personnelles des assuré-e-s conformément au droit fédéral.
 Art. 9
 Abrogations
 1
@@ -267,8 +263,8 @@ c) la convention du 4 novembre 1983 d'application de la loi du 11 mai
 1982 sur l'assurance-maladie (RSF 842.1.12);
 d) l'avenant I du 18 octobre 1985 à la convention sur l'assurance-maladie
 (affiliés d'office) (RSF 842.1.121);
-e) l'ordonnance du 16 décembre 2008 fixant le cercle des ayants droit à
-la réduction des primes d'assurance-maladie (RSF 842.1.13);
+e) l'ordonnance du 16 décembre 2008 fixant le cercle des ayants droit à la
+réduction des primes d'assurance-maladie (RSF 842.1.13);
 f)
 l'arrêté du 27 avril 1993 concernant la participation des communes à
 l'aide financière pour le paiement des cotisations à l'assurance-maladie
@@ -286,14 +282,16 @@ h)
 i)
 
 l'arrêté du 29 juin 1999 déléguant à la Direction de la santé et des affaires sociales la compétence de fixer la procédure sur la participation
-financière de l'Etat de Fribourg aux coûts de traitement de ses résidants en cas d'hospitalisation hors canton (RSF 842.1.61);
-l'ordonnance du 19 août 2003 fixant le tarif des prestations de médecine complémentaire d'acupuncture, de médecine chinoise et de thérapie neurale à la charge de l'assurance obligatoire des soins en cas de
-maladie (RSF 842.1.82).
+financière de l'Etat de Fribourg aux coûts de traitement de ses résidants
+en cas d'hospitalisation hors canton (RSF 842.1.61);
+l'ordonnance du 19 août 2003 fixant le tarif des prestations de médecine
+complémentaire d'acupuncture, de médecine chinoise et de thérapie
+neurale à la charge de l'assurance obligatoire des soins en cas de maladie (RSF 842.1.82).
 
 Art. 10
 Entrée en vigueur
 1
-La présente ordonnance entre en vigueur le 1 er janvier 2012.
+La présente ordonnance entre en vigueur le 1er janvier 2012.
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
@@ -330,6 +328,7 @@ Elément touché
 11.10.2016
 11.10.2016
 11.10.2016
+14.10.2019
 
 Acte
 Art. 5
@@ -351,6 +350,7 @@ Art. 4
 Art. 5
 Art. 6
 Annexe 1
+Art. 3 al. 1, c)
 
 Type de
 modification
@@ -374,6 +374,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -397,6 +398,7 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
 
 Source (ROF depuis 2002)
 
@@ -406,6 +408,7 @@ vigueur
 01.01.2014
 01.01.2015
 01.01.2017
+01.01.2020
 01.01.2014
 01.01.2015
 01.01.2017
@@ -421,7 +424,6 @@ vigueur
 01.01.2013
 01.01.2014
 01.01.2015
-01.01.2017
 
 Source (ROF depuis 2002)
 
@@ -445,6 +447,7 @@ Source (ROF depuis 2002)
 2016_129
 2016_129
 2016_129
+2019_081
 
 Tableau des modifications – Par article
 Elément touché
@@ -452,6 +455,7 @@ Acte
 Art. 2
 Art. 3
 Art. 3
+Art. 3 al. 1, c)
 Art. 4
 Art. 4
 Art. 4
@@ -467,7 +471,6 @@ Art. 6
 Art. 7a
 Art. 7a
 Art. 7a
-Annexe 1
 
 Type de
 modification
@@ -487,16 +490,17 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
-introduit
 
 Adoption
 08.11.2011
 27.08.2013
 04.11.2014
 11.10.2016
+14.10.2019
 27.08.2013
 04.11.2014
 11.10.2016
@@ -512,7 +516,6 @@ Adoption
 20.11.2012
 27.08.2013
 04.11.2014
-11.10.2016
 
 8
 
@@ -520,6 +523,7 @@ Adoption
 2013_067
 2014_083
 2016_129
+2019_081
 2013_067
 2014_083
 2016_129
@@ -535,6 +539,27 @@ Adoption
 2012_109
 2013_067
 2014_083
+
+842.1.13
+
+Assurance-maladie, réduction des primes – O
+Elément touché
+Annexe 1
+
+Type de
+modification
+introduit
+
+Adoption
+11.10.2016
+
+9
+
+Entrée en
+vigueur
+01.01.2017
+
+Source (ROF depuis 2002)
 2016_129
 
 842.1.13
