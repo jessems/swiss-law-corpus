@@ -1,127 +1,102 @@
 ---
 jurisdiction: "NE"
 number: "322.05"
-title: "Loi sur la lutte contre la violence dans les relations de couple"
+title: "Loi sur la lutte contre la violence domestique"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61785/fr"
+version: "2020-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/322.05.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11673"
-format: "pdf"
+format: "portal-html"
 ---
 
-322.05
-30
-mars
-2004
+5 novembre 2019
 
-Loi
-sur la lutte contre la violence dans les relations de couple
-(LVCouple)
+Loi sur la lutte contre la violence domestique (LVD)
 
-Etat au
-er
-1 janvier 2011
+[^1]
+
+État au 1<sup>er</sup> janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 13 août 2003, et de la commission
-"Violence dans les couples", du 27 janvier 2004,
-décrète:
 
-CHAPITRE PREMIER
+vu la convention du Conseil de l’Europe sur la prévention et la lutte contre la violence à l’égard des femmes et la violence domestique, ratifiée par la Suisse le 14 décembre 2017 et entrée en vigueur pour la Suisse le 1<sup>er</sup> avril 2018[^2] ;
 
-Dispositions générales
-But
+sur la proposition du Conseil d'État, du 8 juillet 2019,
 
-Article premier La présente loi a pour but de lutter contre la violence dans
-les relations de couple. Elle vise à protéger les personnes qui en sont les
-victimes, à soutenir les mesures destinées à l'accompagnement des auteur-e-s
-et à développer une politique d'information en la matière.
+décrète :
 
-Définition
+# Chapitre premier Dispositions générales
 
-Art. 2 Au sens des chapitres 1 et 2 de la présente loi, est constitutive de
-violence dans les relations de couple:
-a) toute atteinte à l'intégrité physique, psychique ou sexuelle commise entre
-conjoints durant le mariage ou dans l'année qui suit le divorce;
-b) toute atteinte à l'intégrité physique, psychique ou sexuelle commise entre
-partenaires hétéro- ou homosexuels, pour autant qu'ils fassent ménage
-commun pour une durée indéterminée et que l'atteinte ait été commise
-durant cette période ou dans l'année qui suit la séparation.
-CHAPITRE 2
+###### Article premier But
 
-Moyens
-Soutien aux
-victimes
+<sup>1</sup> La présente loi a pour but de contribuer à la protection de la personne dans le cadre familial et domestique en soutenant et en renforçant les efforts de lutte contre la violence domestique.
 
-Art. 3 1L'Etat soutient les structures offrant un accueil et un appui aux
-victimes de violence dans les relations de couple. Il peut participer à leur
-financement sous forme d'aides financières.
-2
+<sup>2</sup> Elle vise à assurer cohérence et fiabilité au cadre instauré pour le soutien aux personnes concernées par la violence domestique.
 
-Il veille à ce que l'offre disponible en matière de structures d'accueil d'urgence
-réponde aux besoins.
-Accompagnement
-des auteur-e-s
+###### Art. 2 Définitions
 
-Art. 4 L'Etat encourage le développement d'une structure spécialisée
-destinée aux auteur-e-s de violence dans les relations de couple. Il peut
-participer à son financement sous forme d'aides financières.
+On entend par :
 
-o
+- a) violence domestique : tous les actes de violence physique, sexuelle (y compris les mutilations génitales féminines), psychologique (y compris les mariages forcés) ou économique qui surviennent au sein de la famille ou du foyer ou entre des ancien-ne-s ou actuel-le-s conjoint-e-s ou partenaires, indépendamment du fait que l’auteur-e partage ou a partagé le même domicile que la victime ;
+- b) personnes concernées par la violence domestique : les victimes et les auteur-e-s de violence domestique, ainsi que les enfants et les proches vivant au sein du cercle domestique.
 
-FO 2004 N 28
+# Chapitre 2 Moyens
 
-1
+###### Art. 3 Soutien aux victimes
 
-322.05
-Politique
-d'information
+<sup>1</sup> L’État soutient les structures offrant un accueil et un appui aux victimes de violence domestique et à leurs enfants. Il peut participer à leur financement sous forme d’aides financières.
 
-Art. 5 L'Etat mène une politique d'information sur la problématique de la
-violence dans les relations de couple, dans une optique de sensibilisation et de
-prévention.
+<sup>2</sup> Il veille à ce que l’offre disponible en matière de structures d’accueil d’urgence réponde aux besoins.
 
-Coordination
+###### Art. 4 Accompagnement des auteur-e-s
 
-Art. 6 L'Etat veille à la coordination et à la pertinence des mesures prises
-dans le domaine de la lutte contre la violence dans les relations de couple.
-CHAPITRE 3
+L’État encourage le développement d’une structure spécialisée destinée aux auteur-e-s de violence domestique. Il peut participer à son financement sous forme d’aides financières.
 
-Modification du droit en vigueur
-Art. 71)
-CHAPITRE 4
+###### Art. 5 Politique d’information
 
-Dispositions d'exécution et finales
-Dispositions
-d'exécution
+<sup>1</sup> L’État mène une politique d’information sur la problématique de la violence domestique, dans une optique de sensibilisation et de prévention.
 
-Art. 8 Le Conseil d'Etat arrête les dispositions nécessaires à l'exécution de la
-loi.
+<sup>2</sup> L’État veille à ce que la formation des enseignant-e-s leur procure une connaissance et des outils permettant la prévention et la détection de la violence domestique à tous les niveaux d’enseignement.
 
-Référendum
-facultatif
+<sup>3</sup> Il veille à ce que les élèves, les apprenti-e-s et les étudiant-e-s des écoles neuchâteloises soient sensibilisés à la problématique de la violence domestique.
 
-Art. 9 La présente loi est soumise au référendum facultatif.
+###### Art. 6 Coordination
 
-Entrée en vigueur
+L’État veille à la coordination et à la pertinence des mesures prises dans le domaine de la lutte contre la violence domestique.
 
-Art. 10
+# Chapitre 3 Mesures d’éloignement
 
-1
+###### Art. 7 Expulsion et interdiction de périmètre en cas de violence
 
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+La loi sur la police (LPol), du 4 novembre 2014[^3], règle les mesures d’éloignement qui peuvent être prononcées à l’égard des auteur-e-s de violence domestique.
 
-2
+# Chapitre 4 Dispositions d’exécution et finales
 
-Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+###### Art. 8 Abrogation
 
-Loi promulguée par le Conseil d'Etat le 2 juin 2004.
-L'entrée en vigueur est immédiate.
+La loi sur la lutte contre la violence dans les relations de couple (LVCouple), du 30 mars 2004[^4], est abrogée.
 
-1)
+###### Art. 9 Dispositions d’exécution
 
-2
+<sup>1</sup> Le Conseil d’État arrête les dispositions d’exécution nécessaires.
 
-er
+<sup>2</sup> L’office de la politique familiale et de l’égalité est chargé de l’application de la présente loi.
 
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+###### Art. 10 Référendum facultatif
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 11 Entrée en vigueur
+
+<sup>1</sup> Le Conseil d’État fixe la date d’entrée en vigueur de la présente loi.
+
+<sup>2</sup> Il pourvoit, s’il y a lieu, à sa promulgation et à son exécution.
+
+Loi promulguée par le Conseil d'État le 18 décembre 2019.
+
+L’entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 2020.
+
+[^1]: FO 2019 No 47
+[^2]: RS 0.311.35
+[^3]: RSN 561.1
+[^4]: FO 2004 N° 28
