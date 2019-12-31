@@ -4,576 +4,370 @@ sr: "672.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163"
 title: "Verordnung vom 22. August 1967 über die Anrechnung ausländischer Quellensteuern"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20090101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20200101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die pauschale Steueranrechnung1
-
 672.201
 
-vom 22. August 1967 (Stand am 1. Januar 2009)
+Verordnung <br>über die Anrechnung ausländischer Quellensteuern**<sup>[^1]</sup>**
+
+vom 22. August 1967 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 1 und 2 Absatz 1 Buchstaben e und f des Bundesbeschlusses
-vom 22. Juni 19512 über die Durchführung von zwischenstaatlichen Abkommen des
-Bundes zur Vermeidung der Doppelbesteuerung,
-in Ausführung der vom Bund abgeschlossenen Abkommen zur Vermeidung der
-Doppelbesteuerung, die für die in der Schweiz ansässigen Empfänger von
-ausländischen Erträgnissen zum Ausgleich der im Ausland erhobenen Steuern eine
-Entlastung von den schweizerischen Steuern vorsehen,
+
+gestützt auf die Artikel 1 und 2 Absatz 1 Buchstaben e, f und g des Bundesgesetzes vom 22. Juni 1951[^2] über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung,[^3]
+
 verordnet:
 
-I. Allgemeine Bestimmungen
-1. Geltungsbereich
-Art. 1
-1 Diese Verordnung gilt für Erträgnisse (Abs. 2) aus Staaten (Vertragsstaaten), mit
+# I. Allgemeine Bestimmungen
 
-denen die Schweiz zwischenstaatliche Abkommen zur Vermeidung der Doppelbesteuerung (Doppelbesteuerungsabkommen) abgeschlossen hat, die für diese
-Erträgnisse eine Entlastung von den schweizerischen Steuern vorsehen.
-2 Als
+## 1. Geltungsbereich
 
-Erträgnisse im Sinne dieser Verordnung gelten Dividenden, Zinsen und
-Lizenzgebühren, die im Vertragsstaat, aus dem sie stammen, gemäss dem internen
-Recht dieses Vertragsstaates und in Übereinstimmung mit dem mit diesem Vertragsstaat abgeschlossenen Doppelbesteuerungsabkommen tatsächlich einer begrenzten
-Steuer unterliegen. Sieht ein Doppelbesteuerungsabkommen für bestimmte Erträgnisse ausdrücklich vor, dass für die Entlastung eine nach einem festen Satz bemessene Steuer in Rechnung zu stellen ist, so gelten diese Erträgnisse, ohne Rücksicht
-auf die tatsächliche Besteuerung im Vertragsstaat, als zu diesem Satze besteuert.
-
-AS 1967 1129
-1
-Fassung des Tit. gemäss Ziff. I der V vom 7. Dez. 1981 (AS 1981 1996).
-2
-SR 672.2
-
-1
-
-672.201
-
-Doppelbesteuerung
-
-2. Entlastung in der Schweiz
-Art. 2
-1 In der Schweiz ansässige natürliche und juristische Personen können für die in
-
-Übereinstimmung mit einem Doppelbesteuerungsabkommen in einem Vertragsstaat
-erhobene begrenzte Steuer von aus diesem Vertragsstaat stammenden Erträgnissen
-eine pauschale Steueranrechnung beantragen.
-2 Fliessen die Erträgnisse einer Kollektiv- oder Kommanditgesellschaft zu, so steht
-
-der Anspruch auf pauschale Steueranrechnung der Gesellschaft zu.
-3 Wer die pauschale Steueranrechnung nicht beantragt oder darauf gemäss den Arti-
-
-keln 3–7 keinen Anspruch hat, kann verlangen, dass bei der Veranlagung zu den
-schweizerischen Steuern vom Einkommen die im Vertragsstaat in Übereinstimmung
-mit dem Doppelbesteuerungsabkommen erhobenen Steuern vom Bruttobetrag der
-Erträgnisse abgezogen werden.
-
-3. Allgemeine Voraussetzungen der pauschalen Steueranrechnung
-Art. 3
-1 Die pauschale Steueranrechnung kann nur für Erträgnisse beansprucht werden, die
-
-den Einkommenssteuern des Bundes, der Kantone und der Gemeinden unterliegen.
-2 Unterliegen Erträgnisse entweder nur der Einkommenssteuer des Bundes oder nur
-
-den Einkommenssteuern der Kantone und der Gemeinden, so kann die pauschale
-Steueranrechnung nur für einen Teil der in einem Vertragsstaat von diesen Erträgnissen erhobenen Steuer beansprucht werden. Artikel 12 findet sinngemäss
-Anwendung.
-3 Erträgnisse, für die die pauschale Steueranrechnung beansprucht wird, sind ohne
-
-Abzug der Steuer des Vertragsstaates zu deklarieren; gehören sie indessen zum
-Ertrag eines zur Führung kaufmännischer Bücher verpflichteten Unternehmens, so
-sind die Nettoerträgnisse, der Betrag der vom Vertragsstaat gewährten Steuerrückerstattung und der Betrag der pauschalen Steueranrechnung als Ertrag zu verbuchen.
-
-4. Sonderfälle
-a.3 Natürliche Personen im Genuss einer Steuer nach dem Aufwand
-Art. 4
-1 Natürliche Personen, die an Stelle der ordentlichen Einkommenssteuern des Bun-
-
-des, der Kantone und der Gemeinden eine Steuer nach dem Aufwand (z. B. Art. 14
-
-3
-
-2
-
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060).
-
-Pauschale Steueranrechnung – Verordnung
-
-672.201
-
-des BG vom 14. Dezember 19904 über die direkte Bundessteuer, DBG, und ähnliche
-Bestimmungen des kantonalen Steuerrechts) entrichten, können die pauschale Steueranrechnung nicht beantragen.
-2 Natürliche Personen, die entweder nur an Stelle der ordentlichen Einkommens-
-
-steuer des Bundes oder nur an Stelle der ordentlichen Einkommenssteuern der
-Kantone und der Gemeinden eine Steuer nach dem Aufwand entrichten, können die
-pauschale Steueranrechnung nur für einen Teil der in einem Vertragsstaat erhobenen
-Steuer beanspruchen. Artikel 12 ist sinngemäss anwendbar.
-3 Natürliche Personen, die im Genuss einer Steuer nach dem Aufwand stehen, aber
-
-auf allen Einkünften aus bestimmten Vertragsstaaten die vollen Steuern zum Satze
-des Gesamteinkommens entrichten, können für die aus diesen bestimmten Vertragsstaaten stammenden Erträgnisse (Art. 1 Abs. 2) die pauschale Steueranrechnung
-beanspruchen. Indessen können durch den Abzug der nach den Artikeln 20 und 21
-dem Bund, den Kantonen und den Gemeinden zu belastenden Anteile die geschuldeten schweizerischen Einkommenssteuern nicht unter den Betrag der Steuer
-gesenkt werden, die nach dem Aufwand oder nach höheren anderen Einkommensbestandteilen zu bemessen ist, jedoch unter Ausnahme derjenigen, für die die pauschale Steueranrechnung gewährt wird.
-
-b. Dividenden aus Beteiligungen und sonstige Ermässigungen
-bei der Gewinn- und Einkommenssteuer5
-Art. 56
-1 Dividenden, für die bei den Gewinnsteuern des Bundes, der Kantone und der
-
-Gemeinden eine besondere Steuerermässigung (Art. 69 des DBG7 und ähnliche
-Bestimmungen des kantonalen Steuerrechts) gewährt wird, gelten für die Anwendung dieser Verordnung als nicht besteuerte Erträgnisse.
-2 Unterliegen diese Dividenden jedoch voll entweder der Gewinnsteuer des Bundes
-
-oder den Gewinnsteuern der Kantone und der Gemeinden, so kann die pauschale
-Steueranrechnung nur für einen Teil der in einem Vertragsstaat von diesen Dividenden erhobenen Steuer beansprucht werden. Artikel 12 findet sinngemäss Anwendung.
-3 Für Erträge von Kapitalgesellschaften, Genossenschaften und Stiftungen, die im
-
-Sinne von Artikel 28 Absatz 3 Buchstabe c und Absatz 4 des Bundesgesetzes vom
-14. Dezember 19908 über die Harmonisierung der direkten Steuern der Kantone und
-Gemeinden (StHG) und ähnlichen Bestimmungen des kantonalen Steuerrechts bei
-den Kantons- und Gemeindesteuern nach der Bedeutung der Verwaltungstätigkeit
-4
-5
-6
-7
-8
-
-SR 642.11
-Fassung gemäss Ziff. I 3 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5073).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060).
-SR 642.11
-SR 642.14
-
-3
-
-672.201
-
-Doppelbesteuerung
-
-oder nach Massgabe des Umfangs der Geschäftstätigkeit in der Schweiz besteuert
-werden, ist der Maximalbetrag für die Steuern des Bundes einerseits und für die
-Steuern der Kantone und Gemeinden anderseits gesondert zu berechnen. Die Artikel 12 und 20 sind sinngemäss anwendbar. Artikel 6 bleibt vorbehalten.
-4 Dividenden und diesen gleichgestellte Erträge, die nur einer Teilbesteuerung unterliegen (Art. 18b und 20 Abs. 1bis DBG und kantonale Bestimmungen gestützt auf
-Art. 7 Abs. 1 zweiter Satz StHG), gelten für den Teil, der von der Bemessung der
-Einkommenssteuer ausgenommen wird, als nicht besteuerte Erträge. Nehmen Bund,
-Kantone und Gemeinden die Teilbesteuerung nicht nach derselben Methode oder
-nicht im gleichen Ausmass vor, so wird für diese Erträge der Maximalbetrag für die
-Steuern des Bundes einerseits und für die Steuern der Kantone und Gemeinden
-anderseits gesondert berechnet. Diese Bestimmungen gelten sinngemäss für die
-Entlastung durch Reduktion des Steuersatzes. Die Artikel 12 und 20 sind sinngemäss
-anwendbar.9
-
-c. Ausschluss von Abkommensvorteilen
-Art. 6
-1 Personen, denen aufgrund eines Doppelbesteuerungsabkommens oder des Bundes-
-
-ratsbeschlusses vom 14. Dezember 196210 betreffend Massnahmen gegen die ungerechtfertigte Inanspruchnahme von Doppelbesteuerungsabkommen des Bundes kein
-Anspruch auf Begrenzung der in einem Vertragsstaat erhobenen Steuer von aus diesem Staat stammenden Erträgnissen zusteht, können für diese Erträgnisse auch keine
-pauschale Steueranrechnung beanspruchen.11
-2 Das Eidgenössische Finanzdepartement12 kann für bestimmte Fälle Ausnahmen
-
-vorsehen.13
-
-9
-10
-11
-12
-
-13
-
-4
-
-Eingefügt durch Ziff. I 3 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5073).
-SR 672.202
-Siehe jedoch Art. 1 der V 2 vom 12. Febr. 1973 über die pauschale Steueranrechnung
-(SR 672.201.3).
-Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
-Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
-Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
-Eingefügt durch Art. 12 der V vom 7. Febr. 1973 zum schweizerisch-deutschen Doppelbesteuerungsabkommen [AS 1973 296].
-
-Pauschale Steueranrechnung – Verordnung
-
-672.201
-
-d. Bagatellfälle
-Art. 714
-Die pauschale Steueranrechnung wird nur gewährt, wenn die Steuern der Vertragsstaaten von den aus diesen Vertragsstaaten stammenden Erträgnissen (Art. 1 Abs. 2)
-insgesamt den Gegenwert von 50 Franken übersteigen.
-
-II. Betrag der pauschalen Steueranrechung
-1. Grundsatz
-Art. 8
-1 Die pauschale Steueranrechnung erfolgt für die von Bund, Kantonen und Gemein-
-
-den erhobenen Steuern gesamthaft und wird in einem Betrag vergütet.
-2 Der Betrag der pauschalen Steueranrechnung entspricht, vorbehältlich des Arti-
-
-kels 12, der Summe der Steuern, die in den Vertragsstaaten von den im Laufe eines
-Jahres (Fälligkeitsjahres) fällig gewordenen Erträgnissen in Übereinstimmung mit
-den anwendbaren Doppelbesteuerungsabkommen erhoben worden sind, höchstens
-aber der Summe der auf diese Erträgnisse entfallenden schweizerischen Steuern
-(Maximalbetrag).
-3 Der Betrag der pauschalen Steueranrechnung wird nicht verzinst.
-
-2. Maximalbetrag
-a.15 Berechnung für natürliche Personen
-Art. 9
-1 Der Berechnung des Maximalbetrags sind die Steuersätze zugrunde zu legen, die
-
-bei der Berechnung der für das Fälligkeitsjahr geschuldeten Einkommenssteuern
-angewandt werden. Dabei sind die Steuersätze des Bundes, des Wohnsitzkantons
-und der Wohnsitzgemeinde zusammenzurechnen. Zuschläge für Kirchensteuern sind
-nicht zu berücksichtigen.
-2 Die Kantone können für die Berechnung des Maximalbetrages eigene Tarife vor-
-
-sehen, unter Berücksichtigung der durchschnittlichen kantonalen und kommunalen
-Steuerbelastung, unter Ausschluss der Kirchensteuern und mit Einschluss der Bundessteuer. Der Bestimmung von Artikel 11 Absatz 1 StHG16 ist Rechnung zu tragen.
-
-14
-15
-16
-
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060).
-SR 642.14
-
-5
-
-672.201
-
-Doppelbesteuerung
-
-Die Tarife sind dem Eidgenössischen Finanzdepartement zur Genehmigung zu
-unterbreiten.
-3 Wurde der Maximalbetrag auf Grund eines kantonalen Tarifs berechnet und weist
-
-der Antragsteller nach, dass die Berechnung gemäss Absatz 1 zu einem höheren
-Anrechnungsbetrag geführt hätte, so ist ihm die Differenz zu vergüten. Der Nachweis und die Geltendmachung der Differenz müssen innert eines Jahres nach der
-definitiven Eröffnung des entsprechenden Entscheides über die pauschale Steueranrechnung in schriftlicher Form bei der zuständigen Behörde erfolgen.
-4 Der Maximalbetrag kann nicht höher sein als die Summe der schweizerischen Ein-
-
-kommenssteuern, die auf dem Einkommen des Fälligkeitsjahres berechnet werden.
-
-b.17 Berechnung für juristische Personen sowie für Kollektiv- und
-Kommanditgesellschaften
-Art. 10
-1 Für die Berechnung des Maximalbetrags sind die einzelnen Steuern des Bundes,
-
-der Kantone und Gemeinden massgebend, die auf dem Gewinn des Fälligkeitsjahres
-berechnet werden, unter Ausschluss der Kirchensteuern.
-2 Der Maximalbetrag entspricht der Summe der Teilbeträge der einzelnen in Absatz
-1 genannten Steuern vom Gewinn.
-3 Der Teilbetrag der Gewinnsteuer, der auf die aus den Vertragsstaaten stammenden
-
-Erträgnisse entfällt, wird ermittelt, indem die Steuer im Verhältnis der aus den Vertragsstaaten stammenden Erträgnisse (allenfalls nach Abzug der Schuldzinsen,
-Unkosten und anderen Abzüge gemäss Art. 11) zum gesamten dieser Steuer unterliegenden Reingewinn des Fälligkeitsjahres aufgeteilt wird. Der Teilbetrag kann
-nicht höher sein als die tatsächlich geschuldete Steuer.
-
-c. Berücksichtigung von Schuldzinsen, Unkosten
-und anderen Abzügen18
-Art. 11
-1 Für die Berechnung des Maximalbetrags können die Erträgnisse um die Schuldzin-
-
-sen, die auf sie entfallen, und um die Unkosten, die mit der Erzielung der Erträgnisse
-zusammenhängen, gekürzt werden.
-2 Das Eidgenössische Finanzdepartement kann für Dividenden und Lizenzgebühren
-
-pauschale Abzüge vorsehen.19
-
-17
-18
-19
-
-6
-
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060).
-Fassung gemäss Ziff. I der V vom 7. Dez. 1981 (AS 1981 1996).
-Fassung gemäss Ziff. I der V vom 7. Dez. 1981 (AS 1981 1996).
-
-Pauschale Steueranrechnung – Verordnung
-
-672.201
-
-3 Ist der gesamte steuerbare Reingewinn eines Unternehmens durch den Abzug von
-
-Abschreibungen, Rückstellungen, Aufwendungen oder Verlusten erheblich gemindert worden und würde die Besteuerung anderer Nettoerträge des Unternehmens
-durch die Gewährung der pauschalen Steueranrechnung in ungerechtfertigter Weise
-herabgesetzt, so können für die Ermittlung des Maximalbetrags diese Abzüge angemessen in Rechnung gestellt werden.20 Das Eidgenössische Finanzdepartement
-regelt die Einzelheiten.21
-
-3. Herabsetzung bei teilweiser Versteuerung
-Art. 1222
-1 Unterliegen die aus den Vertragsstaaten stammenden Erträgnisse nur den ordent-
-
-lichen Einkommens- oder Gewinnsteuern der Kantone und der Gemeinden, so ist der
-Betrag der pauschalen Steueranrechnung auf zwei Drittel der Summe der in den
-Vertragsstaaten erhobenen Steuern begrenzt. Für die Berechnung des Maximalbetrags sind nur die Einkommens- oder Gewinnsteuern des Kantons und der
-Gemeinden zu berücksichtigen.
-2 Unterliegen die aus den Vertragsstaaten stammenden Erträgnisse nur der ordent-
-
-lichen Einkommens- oder Gewinnsteuer des Bundes, so ist der Betrag der pauschalen Steueranrechnung auf ein Drittel der Summe der in den Vertragsstaaten erhobenen Steuern begrenzt. Für die Berechnung des Maximalbetrags ist nur die Einkommens- oder Gewinnsteuer des Bundes zu berücksichtigen.
-
-III. Geltendmachung des Anspruchs auf pauschale Steueranrechnung
-1. Antrag
-Art. 13
-1 Die pauschale Steueranrechnung wird nur auf Antrag gewährt.
-2 Der Antrag ist auf einem besonderen Formular (Ergänzungsblatt pauschale Steuer-
-
-anrechnung zum Wertschriftenverzeichnis) der zuständigen Amtsstelle desjenigen
-Kantons einzureichen, in dem der Antragsteller am Ende der Steuerperiode, in der
-die Erträgnisse fällig wurden, ansässig war.23
-
-20
-21
-22
-23
-
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060).
-Eingefügt durch Ziff. I der V vom 7. Dez. 1981 (AS 1981 1996).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060).
-
-7
+###### Art. 1
 
-672.201
+<sup>1</sup> Diese Verordnung gilt für Erträge[^4] (Abs. 2) aus Staaten (Vertragsstaaten), mit denen die Schweiz zwischenstaatliche Abkommen zur Vermeidung der Doppelbesteuerung (Doppelbesteuerungsabkommen) abgeschlossen hat, die für diese Erträge eine Entlastung von den schweizerischen Steuern vorsehen.
 
-Doppelbesteuerung
+<sup>2</sup> Als Erträge im Sinne dieser Verordnung gelten Dividenden, Zinsen, Lizenzgebühren, Dienstleistungserträge und Renten, die im Vertragsstaat, aus dem sie stammen, gemäss dem internen Recht dieses Vertragsstaates und in Übereinstimmung mit dem mit diesem Vertragsstaat abgeschlossenen Doppelbesteuerungsabkommen tatsächlich einer begrenzten Steuer unterliegen.[^5] Sieht ein Doppelbesteuerungsabkommen für bestimmte Erträge ausdrücklich vor, dass für die Entlastung eine nach einem festen Satz bemessene Steuer in Rechnung zu stellen ist, so gelten diese Erträge, ohne Rücksicht auf die tatsächliche Besteuerung im Vertragsstaat, als zu diesem Satze besteuert.
 
-3 Die Erträgnisse des Geschäftsvermögens, die im selben Geschäftsjahr fällig wur-
+## 2. Entlastung in der Schweiz
 
-den, sind in einem Antrag zusammenzufassen.24
+### a. In der Schweiz ansässige natürliche und juristische Personen[^6]
 
-2. Fristen
-Art. 1425
-1 Der Antrag auf pauschale Steueranrechnung kann frühestens nach Ablauf der Steu-
+###### Art. 2
 
-erperiode, in der die Erträgnisse fällig geworden sind, gestellt werden.
-2 Der Anspruch auf pauschale Steueranrechnung erlischt, wenn der Antrag nicht
-
-innert drei Jahren nach Ablauf der Steuerperiode, in der die Erträgnisse fällig
-geworden sind, gestellt wird.
-
-IV. Behörden und Verfahren
-1. Behörden
-Art. 15
-Die Durchführung der pauschalen Steueranrechnung obliegt den Kantonen. Sie
-bestimmen die Amtsstellen, die für die Entgegennahme und Entscheidung der
-Anträge auf pauschale Steueranrechnung zuständig sind.
+<sup>1</sup> In der Schweiz ansässige natürliche und juristische Personen können für die in Übereinstimmung mit einem Doppelbesteuerungsabkommen in einem Vertragsstaat erhobene begrenzte Steuer von aus diesem Vertragsstaat stammenden Erträgen eine Anrechnung ausländischer Quellensteuern[^7] beantragen.
 
-2. Verfahren
-a. Pflichten des Antragstellers
-Art. 16
-Wer die pauschale Steueranrechnung beansprucht, hat der zuständigen Amtsstelle
-über alle Tatsachen, die für die Beurteilung des Anspruchs von Bedeutung sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen. Artikel 48 des Bundesgesetzes vom 13. Oktober 196526 über die Verrechnungssteuer (im folgenden
-Verrechnungssteuergesetz genannt) findet sinngemäss Anwendung.
+<sup>2</sup> Fliessen die Erträge einer Kollektiv- oder Kommanditgesellschaft zu, so steht der Anspruch auf Anrechnung ausländischer Quellensteuern der Gesellschaft zu.
 
-24
-25
-26
+<sup>3</sup> Wer die Anrechnung ausländischer Quellensteuern nicht beantragt oder darauf gemäss den Artikeln 3–7 keinen Anspruch hat, kann verlangen, dass bei der Veranlagung zu den schweizerischen Steuern vom Einkommen die im Vertragsstaat in Übereinstimmung mit dem Doppelbesteuerungsabkommen erhobenen Steuern vom Bruttobetrag der Erträge abgezogen werden.
 
-8
+### b.[^8] Schweizerische Betriebsstätten ausländischer Unternehmen
 
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060)..
-SR 642.21
-
-Pauschale Steueranrechnung – Verordnung
-
-672.201
+###### Art. 2a
 
-b. Entscheid
-Art. 17
-1 Die zuständige Amtsstelle prüft die eingereichten Anträge. Es stehen ihr hiefür die
+<sup>1</sup>
 
-gleichen Befugnisse zu wie für die Prüfung der Anträge auf Rückerstattung der eidgenössischen Verrechnungssteuer (Art. 50 Abs. 1 und 3 des Verrechnungssteuergesetzes27).
-2 Wird dem Antrag nicht oder nicht in vollem Umfange entsprochen, so ist der Ent-
+Eine schweizerische Betriebsstätte eines ausländischen Unternehmens kann für Erträge aus einem Drittstaat, die mit nicht rückforderbaren Quellensteuern belastet sind, die Anrechnung dieser Steuern beanspruchen, wenn Doppelbesteuerungsabkommen bestehen zwischen:
 
-scheid kurz zu begründen.
-3 Der von der zuständigen Amtsstelle festgesetzte Betrag der pauschalen Steueran-
+- a. der Schweiz und dem Ansässigkeitsstaat des Unternehmens; und
+- b. jedem der beiden Staaten und dem Drittstaat, aus dem die Erträge stammen.
 
-rechnung steht unter dem Vorbehalt einer Überprüfung des Anspruchs durch die
-Eidgenössische Steuerverwaltung (Art. 20 Abs. 4).28
+<sup>2</sup> Legen die beiden Doppelbesteuerungsabkommen mit dem Drittstaat für die nicht rückforderbaren Quellensteuern unterschiedliche Steuersätze zugrunde, so kann nur der niedrigere der beiden Beträge geltend gemacht werden.
 
-c. Einsprache und Beschwerde
-Art. 18
-Die Entscheide über die pauschale Steueranrechnung unterliegen den gleichen
-Rechtsmitteln wie die Entscheide über die Rückerstattung der eidgenössischen Verrechnungssteuer durch die Kantone (Art. 53–56 des Verrechnungssteuergesetzes29).
+## 3. Allgemeine Voraussetzungen der pauschalen Steueranrechnung
 
-d. Auszahlung oder Verrechnung des Betrags
-der pauschalen Steueranrechnung
-Art. 19
-1 Der von der zuständigen Amtsstelle festgesetzte Betrag der pauschalen Steuer-
+###### Art. 3[^9]
 
-anrechnung wird entweder ausbezahlt oder mit Steuern des Bundes, des Kantons
-oder der Gemeinde verrechnet.
-2 Die Kantone führen besondere Register über die pauschale Steueranrechnung.
+<sup>1</sup> Die Anrechnung ausländischer Quellensteuern kann nur für Erträge beansprucht werden, die den Einkommens- oder Gewinnsteuern des Bundes oder der Kantone und der Gemeinden unterliegen.
 
-3. Abrechnung zwischen Bund und Kantonen
-a. Belastung des Bundes
-Art. 20
-1 Ein Drittel der Beträge der pauschalen Steueranrechnung geht, vorbehältlich der
+<sup>2</sup> Erträge, für die die Anrechnung ausländischer Quellensteuern beansprucht wird, sind ohne Abzug der Steuer des Vertragsstaates zu deklarieren; gehören sie indessen zum Ertrag eines zur Führung kaufmännischer Bücher verpflichteten Unternehmens, so sind die Nettoerträge, der Betrag der vom Vertragsstaat gewährten Steuerrückerstattung und der Betrag der anrechenbaren ausländischen Quellensteuern als Ertrag zu verbuchen.
 
-Absätze 2 und 3, zu Lasten des Bundes.
-27
-28
-29
+## 4. Sonderfälle
 
-SR 642.21
-Eingefügt durch Ziff. I der V vom 7. Dez. 1981 (AS 1981 1996). Fassung gemäss Ziff. I
-der V vom 9. März 2001, in Kraft seit 1. Jan. 2001 (AS 2001 1060).
-SR 642.21
+### a.[^10] Natürliche Personen im Genuss einer Steuer nach dem Aufwand
 
-9
+###### Art. 4[^11]
 
-672.201
+<sup>1</sup> Natürliche Personen können nur für diejenigen Steuern eine Anrechnung ausländischer Quellensteuern verlangen, für die sie nicht nach dem Aufwand gemäss Artikel 14 des Bundesgesetzes vom 14. Dezember 1990[^12] über die direkte Bundessteuer (DBG) oder gemäss den gestützt auf Artikel 6 des Bundesgesetzes vom 14. Dezember 1990[^13] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG) erlassenen kantonalen Bestimmungen besteuert werden.
 
-Doppelbesteuerung
+<sup>2</sup> Natürliche Personen, die nach dem Aufwand besteuert werden, aber auf allen Einkünften aus einem Vertragsstaat nach Artikel 14 Absatz 5 DBG oder nach den gestützt auf Artikel 6 Absatz 7 StHG erlassenen kantonalen Bestimmungen die vollen Steuern zum Satz des Gesamteinkommens entrichten, können für die aus diesem Vertragsstaat stammenden Erträge die Anrechnung ausländischer Quellensteuern beanspruchen. Durch den Abzug der nach Artikel 20 dem Bund einerseits sowie den Kantonen und Gemeinden andererseits zu belastenden Anteile dürfen die geschuldeten schweizerischen Einkommens- und Vermögenssteuern nicht unter den Betrag der Steuer gesenkt werden, die nach dem Aufwand oder nach höheren anderen Einkommens- und Vermögensbestandteilen, für die keine Anrechnung ausländischer Quellensteuern gewährt wird, zu bemessen ist.
 
-2 Die Belastung des Bundes entfällt, wenn der Betrag der pauschalen Steueranrech-
+### b.[^14] Dividenden aus Beteiligungen
 
-nung gemäss Artikel 12 Absatz 1 auf zwei Drittel der in den Vertragsstaaten erhobenen Steuern begrenzt ist.
-3 Der Betrag der pauschalen Steueranrechnung ist voll dem Bund zu belasten, wenn
+###### Art. 5
 
-er gemäss Artikel 12 Absatz 2 auf ein Drittel der in den Vertragsstaaten erhobenen
-Steuern begrenzt ist.
-4 Auf die Abrechnung der Kantone mit dem Bund und auf die Pflicht zur Rückleis-
+Dividenden, für die bei den Gewinnsteuern des Bundes, der Kantone, der Gemeinden und der Kirchgemeinden eine besondere Steuerermässigung (Art. 69 DBG[^15] und gestützt auf Art. 28 Abs. 1 StHG[^16] erlassene kantonale Bestimmungen) gewährt wird, gelten für die Anwendung dieser Verordnung als nicht besteuerte Erträge.
 
-tung zu Unrecht erfolgter Auszahlungen oder Verrechnungen (Art. 19) finden die
-Artikel 57 und 58 des Verrechnungssteuergesetzes30 entsprechende Anwendung,
-wobei Artikel 58 Absätze 1, 2 und 5 gleichermassen für die zu Lasten des Bundes
-wie für die zu Lasten des Kantons gewährten Anrechnungsbeträge gelten.
+### c. Ausschluss von Abkommensvorteilen
 
-b. Belastung der Kantone und Gemeinden
-Art. 21
-Die Aufteilung des dem Bund gemäss Artikel 20 nicht zu belastenden Teils der
-Beträge der pauschalen Steueranrechnung auf den Kanton und die Gemeinden ist
-Sache der Kantone.
+###### Art. 6[^17]
 
-4. Revision und Berichtigung von Entscheiden
-Art. 22
-Die Revision und Berichtigung von Entscheiden über die pauschale Steueranrechnung richten sich nach den Artikeln 59 und 60 des Verrechnungssteuergesetzes31.
+<sup>1</sup> Sind die im anwendbaren Doppelbesteuerungsabkommen enthaltenen Voraussetzungen nicht erfüllt oder nimmt eine Person das Doppelbesteuerungsabkommen missbräuchlich in Anspruch, so kann sie keine Anrechnung ausländischer Quellensteuern beanspruchen.
 
-V. Strafbestimmungen
-Art. 2332
-1 Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines anderen, eine
+<sup>2</sup> Das Eidgenössische Finanzdepartement (EFD) kann für bestimmte Fälle Ausnahmen vorsehen.
 
-ungerechtfertigte pauschale Steuerabrechnung erwirkt, unterliegt den Strafdrohungen des Artikels 61 des Verrechnungssteuergesetzes33.
-2 Wer, ohne dass der Tatbestand von Absatz 1 erfüllt ist,
+### d. Bagatellfälle
 
-a.
+###### Art. 7[^18]
 
-30
-31
-32
-33
+Die Anrechnung ausländischer Quellensteuern wird nur gewährt, wenn die nicht rückforderbaren Quellensteuern der Vertragsstaaten von den aus diesen Vertragsstaaten stammenden Erträgen insgesamt den Gegenwert von 100 Franken übersteigen.
 
-10
+# II. Betrag der anrechenbaren ausländischen Quellensteuern[^19]
 
-in einem Antrag auf pauschale Steueranrechnung unwahre Angaben macht,
-erhebliche Tatsachen verschweigt oder unwahre Belege über erhebliche Tatsachen vorlegt,
-SR 642.21
-SR 642.21
-Fassung gemäss Ziff. I des BRB vom 25. Nov. 1974, in Kraft seit 1. Jan. 1975
-(AS 1974 1958).
-SR 642.21
+## 1.[^20] Grundsatz
 
-Pauschale Steueranrechnung – Verordnung
+###### Art. 8
 
-672.201
+<sup>1</sup> Die Anrechnung ausländischer Quellensteuern erfolgt für die von Bund, Kantonen, Gemeinden und Kirchgemeinden erhobenen Steuern gesamthaft und wird in einem Betrag vergütet.
 
-b.
+<sup>2</sup> Der Betrag der anrechenbaren ausländischen Quellensteuern entspricht der Summe der nicht rückforderbaren Quellensteuern, die in den Vertragsstaaten von den im Laufe eines Jahres (Fälligkeitsjahres) fällig gewordenen Erträgen in Übereinstimmung mit den anwendbaren Doppelbesteuerungsabkommen erhoben worden sind, höchstens aber der Summe der auf diese Erträge entfallenden schweizerischen Steuern (Maximalbetrag).
 
-als Antragsteller unrichtige Auskünfte erteilt,
+<sup>3</sup>
 
-c.
+Er wird getrennt nach folgenden Erträgen ermittelt:
 
-Ansprüche geltend macht, die ihm nicht zustehen oder für die er bereits
-befriedigt worden ist,
+- a. Dividenden;
+- b. Zinsen;
+- c. Lizenzgebühren, die nach Artikel 8*a* oder 24*b* StHG[^21] besteuert werden;
+- d. Lizenzgebühren, die nicht nach Artikel 8*a*oder 24*b* StHG besteuert werden;
+- e. Dienstleistungserträge;
+- f. Renten.
 
-d.
+<sup>4</sup> Er wird nicht verzinst.
 
-die ordnungsgemässe Durchführung einer Buchführung oder anderen amtlichen Kontrolle erschwert, behindert oder verunmöglicht,
+## 2. Maximalbetrag
+
+### a.[^22] Berechnung für natürliche Personen
+
+###### Art. 9[^23]
+
+<sup>1</sup> Der Berechnung des Maximalbetrags für Erträge im Privatvermögen sind die Steuersätze zugrunde zu legen, die bei der Berechnung der für das Fälligkeitsjahr geschuldeten Einkommenssteuern angewandt werden. Dabei wird der Maximalbetrag für die Steuern des Bundes einerseits sowie der Kantone und Gemeinden andererseits gesondert berechnet. Zuschläge für Kirchensteuern sind nicht zu berücksichtigen.
+
+<sup>2</sup> Bei Erträgen im Geschäftsvermögen wird der Maximalbetrag nach Artikel 10 berechnet; jedoch ohne Berücksichtigung der Kirchensteuern.
+
+<sup>3</sup> Die Kantone können für die Berechnung des Maximalbetrags eigene Tarife vorsehen. Dabei ist Artikel 11 Absatz 1 StHG[^24] zu beachten. Die Tarife sind dem EFD zur Genehmigung zu unterbreiten.
+
+<sup>4</sup> Wurde der Maximalbetrag aufgrund eines kantonalen Tarifs berechnet und weist die Antragstellerin oder der Antragsteller nach, dass die Berechnung gemäss Absatz 1 zu einem höheren Anrechnungsbetrag geführt hätte, so ist ihr oder ihm die Differenz zu vergüten. Die Differenz muss innert 30 Tagen nach der Eröffnung des Entscheids über die Anrechnung ausländischer Quellensteuern oder, wenn die definitive Veranlagung später erfolgt, innert 30 Tagen nach der Eröffnung der Veranlagung in schriftlicher Form bei der zuständigen Behörde nachgewiesen und geltend gemacht werden.
+
+<sup>5</sup> Der Maximalbetrag darf nicht höher sein als die Summe der schweizerischen Einkommenssteuern im Fälligkeitsjahr.
+
+### b.[^25] Berechnung für juristische Personen
+
+###### Art. 10
+
+<sup>1</sup> Der Maximalbetrag entspricht der Summe der Steuern des Bundes, der Kantone, der Gemeinden und der Kirchgemeinden, die auf dem Gewinn des Fälligkeitsjahres berechnet werden. Dabei wird der Maximalbetrag für die Steuern des Bundes einerseits sowie der Steuern der Kantone, Gemeinden und Kirchgemeinden andererseits gesondert berechnet.
+
+<sup>2</sup> Der Teilbetrag der Gewinnsteuer, der auf die aus den Vertragsstaaten stammenden Erträge entfällt, wird ermittelt, indem die Steuer im Verhältnis der aus den Vertragsstaaten stammenden Erträge nach Abzug der Schuldzinsen und Aufwendungen nach Artikel 11 zum gesamten dieser Steuer unterliegenden Reingewinn des Fälligkeitsjahres aufgeteilt wird. Der Teilbetrag kann nicht höher sein als die tatsächlich geschuldete Steuer.
+
+<sup>3</sup> Wird gemäss Artikel 30 Absatz 2 StHG[^26] die Gewinnsteuer an die Kapitalsteuer angerechnet, so darf die Anrechnung ausländischer Quellensteuern nicht zu einer Kantons-, Gemeinde- und Kirchensteuer führen, die tiefer ist als die Kapitalsteuer vor Anrechnung der Gewinnsteuer.
+
+### c.[^27] Berücksichtigung von Schuldzinsen, anderen Aufwendungen und steuerwirksamen Abzügen
+
+###### Art. 11
+
+<sup>1</sup> Für die Berechnung des Maximalbetrags werden die Erträge um die Schuldzinsen, die anderen Aufwendungen und die steuerwirksamen Abzüge gekürzt.
+
+<sup>2</sup>
+
+Für die Kürzung gelten die folgenden Verteilungsregeln:
+
+- a. Die Schuldzinsen werden proportional zu den Aktiven verteilt.
+- b. Die direkt mit den Erträgen zusammenhängenden anderen Aufwendungen werden auf die jeweiligen Erträge, die indirekt mit ihnen zusammenhängenden anderen Aufwendungen proportional zu den Erträgen verteilt.
+- c. Die direkt mit den Erträgen zusammenhängenden steuerwirksamen Abzüge werden auf die jeweiligen Erträge, die indirekt mit ihnen zusammenhängenden steuerwirksamen Abzüge proportional zu den Erträgen verteilt.
+
+<sup>3</sup> Zu den anderen Aufwendungen gehören auch Geschäftsführungs- und allgemeine Verwaltungskosten sowie die auf die Erträge entfallenden Steuern, die nach dem anwendbaren Recht vom Reinertrag abgezogen werden.
+
+<sup>4</sup> Bei Dividenden und Zinsen, die den Kapitalgesellschaften, Genossenschaften, Betriebsstätten nach Artikel 2*a* und natürlichen Personen im Geschäftsvermögen zugeflossen sind, wird die Kürzung um andere Aufwendungen auf 5 Prozent der verbuchten Dividenden und Zinsen festgesetzt.
+
+<sup>5</sup> Bei Lizenzgebühren, die nicht nach den Artikeln 8*a* und 24*b* StHG[^28] besteuert werden, und bei Dienstleistungserträgen wird die Kürzung um Schuldzinsen und andere Aufwendungen auf die Hälfte der Bruttobeträge dieser Erträge festgesetzt.
+
+<sup>6</sup> Der Nachweis, dass die tatsächlichen Aufwendungen nach Absatz 4 oder 5 wesentlich höher oder niedriger sind, bleibt vorbehalten.
+
+## 3. …
+
+###### Art. 12[^29]
+
+# III. Geltendmachung des Anspruchs auf Anrechnung ausländischer Quellensteuern
+
+## 1. Antrag
+
+###### Art. 13
+
+<sup>1</sup> Die Anrechnung ausländischer Quellensteuern wird nur auf Antrag gewährt.
+
+<sup>2</sup> Der Antrag ist gemäss den Vorgaben der Steuerbehörde des Kantons einzureichen, in dem die Antragstellerin oder der Antragsteller am Ende der Steuerperiode, in der die Erträge fällig wurden, ansässig war.[^30]
+
+<sup>2bis</sup> Erträge, die bei der Gewinn- oder Einkommenssteuer ermässigt besteuert werden, sind im Antrag besonders zu bezeichnen.[^31]
+
+<sup>3</sup> Die Erträge des Geschäftsvermögens, die im selben Geschäftsjahr fällig wurden, sind in einem Antrag zusammenzufassen.[^32]
+
+## 2. Fristen
+
+###### Art. 14[^33]
+
+<sup>1</sup> Der Antrag auf Anrechnung ausländischer Quellensteuern kann frühestens nach Ablauf der Steuerperiode, in der die Erträge fällig geworden sind, gestellt werden.
+
+<sup>2</sup> Der Anspruch auf Anrechnung ausländischer Quellensteuern erlischt, wenn der Antrag nicht innert drei Jahren nach Ablauf der Steuerperiode, in der die Erträge fällig geworden sind, gestellt wird.
+
+# IV. Behörden und Verfahren
+
+## 1. Behörden
+
+###### Art. 15[^34]
+
+Die Durchführung der Anrechnung ausländischer Quellensteuern obliegt den Kantonen. Sie bestimmen die Behörden, die für die Entgegennahme und Entscheidung der Anträge auf Anrechnung ausländischer Quellensteuern zuständig sind.
+
+## 2. Verfahren
+
+### a. Pflichten der Antragstellerin oder des Antragstellers[^35]
+
+###### Art. 16
+
+Wer die Anrechnung ausländischer Quellensteuern beansprucht, hat der Steuerbehörde[^36] über alle Tatsachen, die für die Beurteilung des Anspruchs von Bedeutung sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen. Artikel 48 des Bundesgesetzes vom 13. Oktober 1965[^37] über die Verrechnungssteuer (im folgenden Verrechnungssteuergesetz genannt) findet sinngemäss Anwendung.
+
+### b. Entscheid
+
+###### Art. 17
+
+<sup>1</sup> Die Steuerbehörde prüft die eingereichten Anträge. Es stehen ihr hiefür die gleichen Befugnisse zu wie für die Prüfung der Anträge auf Rückerstattung der eidgenössischen Verrechnungssteuer (Art. 50 Abs. 1 und 3 des Verrechnungssteuergesetzes[^38]).
+
+<sup>2</sup> Wird dem Antrag nicht oder nicht in vollem Umfange entsprochen, so ist der Entscheid kurz zu begründen.
+
+<sup>3</sup> Der von der Steuerbehörde festgesetzte Betrag der anrechenbaren ausländischen Quellensteuern steht unter dem Vorbehalt einer Überprüfung des Anspruchs durch die Eidgenössische Steuerverwaltung (Art. 20 Abs. 3).[^39]
+
+### c. Einsprache und Beschwerde
+
+###### Art. 18
+
+Die Entscheide über die Anrechnung ausländischer Quellensteuern unterliegen den gleichen Rechtsmitteln wie die Entscheide über die Rückerstattung der eidgenössischen Verrechnungssteuer durch die Kantone (Art. 53–56 des Verrechnungssteuergesetzes[^40]).
+
+### d. Auszahlung oder Verrechnung des Betrags der anrechenbaren ausländischen Quellensteuern[^41]
+
+###### Art. 19
+
+<sup>1</sup> Der von der Steuerbehörde festgesetzte Betrag der anrechenbaren ausländischen Quellensteuern wird entweder ausbezahlt oder mit Steuern des Bundes, des Kantons, der Gemeinde oder der Kirchgemeinde verrechnet.[^42]
+
+<sup>2</sup> Die Kantone führen besondere Register über die Anrechnung ausländischer Quellensteuern.
+
+## 3.[^43] Abrechnung zwischen Bund und Kantonen
+
+###### Art. 20
+
+<sup>1</sup>
+
+Der Betrag der anrechenbaren ausländischen Quellensteuern wird zwischen dem Bund einerseits sowie den Kantonen und Gemeinden andererseits wie folgt verteilt:
+
+- a. bei natürlichen Personen gemäss den Steuersätzen nach Artikel 9 Absatz 1;
+- b. bei juristischen Personen im Verhältnis der Steuern auf dem Gewinn nach Artikel 10 Absatz 1.
+
+<sup>2</sup> Die Kantone belasten dem Bund dessen Anteil. Dieser Anteil wird um den dem Kanton verbleibenden Anteil an der direkten Bundessteuer gemäss Artikel 196 Absatz 1 DBG[^44] gekürzt. Die Aufteilung des dem Bund nicht zu belastenden Teils der Anrechnungsbeträge auf die Kantone und Gemeinden ist Sache der Kantone.
+
+<sup>3</sup> Auf die Abrechnung der Kantone mit dem Bund und auf die Pflicht zur Rückleistung zu Unrecht erfolgter Auszahlungen oder Verrechnungen (Art. 19) sind die Artikel 57 und 58 des Verrechnungssteuergesetzes vom 13. Oktober 1965[^45] anwendbar; dabei gilt Artikel 58 Absätze 1, 2 und 5 gleichermassen für die zulasten des Bundes wie für die zulasten des Kantons gewährten Anrechnungsbeträge.
+
+###### Art. 21
+
+Aufgehoben
+
+## 4. Revision und Berichtigung von Entscheiden
+
+###### Art. 22
+
+Die Revision und Berichtigung von Entscheiden über die Anrechnung ausländischer Quellensteuern richten sich nach den Artikeln 59 und 60 des Verrechnungssteuergesetzes[^46].
+
+# V. Strafbestimmungen
+
+###### Art. 23[^47]
+
+<sup>1</sup> Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines anderen, eine ungerechtfertigte Anrechnung ausländischer Quellensteuern erwirkt, unterliegt den Strafdrohungen des Artikels 61 des Verrechnungssteuergesetzes[^48].
+
+<sup>2</sup> Wer, ohne dass der Tatbestand von Absatz 1 erfüllt ist,
+
+- a. in einem Antrag auf Anrechnung ausländischer Quellensteuern unwahre Angaben macht, erhebliche Tatsachen verschweigt oder unwahre Belege über erhebliche Tatsachen vorlegt,
+- b.[^49] als Antragstellerin oder Antragsteller unrichtige Auskünfte erteilt,
+- c. Ansprüche geltend macht, die ihm nicht zustehen oder für die er bereits befriedigt worden ist,
+- d. die ordnungsgemässe Durchführung einer Buchführung oder anderen amtlichen Kontrolle erschwert, behindert oder verunmöglicht,
 
 unterliegt den Strafdrohungen des Artikels 62 des Verrechnungssteuergesetzes.
-3 Im Übrigen finden auf die Widerhandlungen die Vorschriften der Artikel 64 und
 
-67 des Verrechnungssteuergesetzes sinngemäss Anwendung.
+<sup>3</sup> Im Übrigen finden auf die Widerhandlungen die Vorschriften der Artikel 64 und 67 des Verrechnungssteuergesetzes sinngemäss Anwendung.
 
-VI. Schlussbestimmungen
-1. Durchführung
-Art. 24
-1 Das Eidgenössische Finanzdepartement erlässt die für die pauschale Steueranrech-
+# VI. Schlussbestimmungen
 
-nung erforderlichen Verfahrensvorschriften.
-2 Es genehmigt insbesondere die für natürliche Personen anwendbaren kantonalen
+## 1. Durchführung
 
-Tarife (Art. 9 Abs. 2) und veröffentlicht die Liste der in den Vertragsstaaten erhobenen abkommensmässigen Steuersätze, für welche die pauschale Steueranrechnung
-beansprucht werden kann.34
+###### Art. 24
 
-2. Inkrafttreten
-Art. 25
-1 Diese Verordnung tritt am 1. September 1967 in Kraft.
-2 Sie findet auf Erträgnisse Anwendung, die nach dem 31. Dezember 1966 fällig
+<sup>1</sup> Das EFD[^50] erlässt die für die Anrechnung ausländischer Quellensteuern erforderlichen Verfahrensvorschriften.
 
-geworden sind, sofern nicht ein Doppelbesteuerungsabkommen die Entlastung
-(Art. 1) ausdrücklich für später fällig werdende Erträgnisse vorsieht.
-3 …35
+<sup>2</sup> Es genehmigt insbesondere die für natürliche Personen anwendbaren kantonalen Tarife (Art. 9 Abs. 2) und veröffentlicht die Liste der in den Vertragsstaaten erhobenen abkommensmässigen Steuersätze, für welche die Anrechnung ausländischer Quellensteuern beansprucht werden kann.[^51]
 
-Schlussbestimmungen der Änderung vom 7. Dezember 198136
+## 2. Inkrafttreten
 
-34
-35
-36
+###### Art. 25
 
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1060).
-Aufgehoben durch Art. 12 der V vom 7. Febr. 1973 zum schweizerisch-deutschen
-Doppelbesteuerungsabkommen [AS 1973 296].
-AS 1981 1996. Aufgehoben durch Ziff. IV 16 der V vom 22. Aug. 2007 zur formellen
-Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+<sup>1</sup> Diese Verordnung tritt am 1. September 1967 in Kraft.
 
-11
+<sup>2</sup> Sie findet auf Erträge Anwendung, die nach dem 31. Dezember 1966 fällig geworden sind, sofern nicht ein Doppelbesteuerungsabkommen die Entlastung (Art. 1) ausdrücklich für später fällig werdende Erträge vorsieht.
 
-672.201
+<sup>3</sup> …[^52]
 
-Doppelbesteuerung
+# Schlussbestimmungen der Änderung vom 7. Dezember 1981[^53]
 
-Schlussbestimmungen der Änderung vom 9. März 200137
+# Schlussbestimmungen der Änderung vom 9. März 2001[^54]
+
 II
-Kantone, welche die Steuern der natürlichen Personen auch nach dem 1. Januar 2001
-im System der zweijährigen Pränumerandobesteuerung veranlagen, können bis zum
-Systemwechsel zur einjährigen Postnumerandobesteuerung für die in ihrem Kanton
-wohnhaften natürlichen Personen und für die Kollektiv- und Kommanditgesellschaften mit Sitz in ihrem Kanton den Maximalbetrag gemäss vereinfachter Berechnung im Sinne des Artikels 9 vor Änderung vom 9. März 2001 und des darauf beruhenden Anrechnungtarifs festlegen.
+
+Kantone, welche die Steuern der natürlichen Personen auch nach dem 1. Januar 2001 im System der zweijährigen Pränumerandobesteuerung veranlagen, können bis zum Systemwechsel zur einjährigen Postnumerandobesteuerung für die in ihrem Kanton wohnhaften natürlichen Personen und für die Kollektiv- und Kommanditgesellschaften mit Sitz in ihrem Kanton den Maximalbetrag gemäss vereinfachter Berechnung im Sinne des Artikels 9 vor Änderung vom 9. März 2001 und des darauf beruhenden Anrechnungtarifs festlegen.
+
 III
-1 Diese Änderung findet auf Erträgnisse Anwendung, die nach dem 31. Dezember
 
-2000 fällig werden.
-2 Sie tritt rückwirkend auf den 1. Januar 2001 in Kraft.
+<sup>1</sup> Diese Änderung findet auf Erträge Anwendung, die nach dem 31. Dezember 2000 fällig werden.
 
-Übergangsbestimmung zur Änderung vom 15. Oktober 200838
+<sup>2</sup> Sie tritt rückwirkend auf den 1. Januar 2001 in Kraft.
+
+# Übergangsbestimmung zur Änderung vom 15. Oktober 2008[^55]
+
 Diese Änderung gilt für Erträge, die nach dem 31. Dezember 2008 fällig werden.
 
-37
-38
+# Übergangsbestimmung zur Änderung vom 13. November 2019[^56]
 
-12
+Diese Änderung gilt für Erträge, die nach dem 31. Dezember 2019 fällig werden.
 
-AS 2001 1060
-AS 2008 5073
+[^1]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^2]: SR 672.2
+[^3]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^4]: Ausdruck gemäss Ziff. I Abs. 2 der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^5]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^6]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^7]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^8]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^9]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^10]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001 (AS 2001 1060).
+[^11]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^12]: SR 642.11
+[^13]: SR 642.14
+[^14]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^15]: SR 642.11
+[^16]: SR 642.14
+[^17]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^18]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^19]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^20]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^21]: SR 642.14
+[^22]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001 (AS 2001 1060).
+[^23]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^24]: SR 642.14
+[^25]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^26]: SR 642.14
+[^27]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^28]: SR 642.14
+[^29]: Aufgehoben durch Ziff. I der V vom 13. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3873).
+[^30]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^31]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^32]: Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001 (AS 2001 1060).
+[^33]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001 (AS 2001 1060)..
+[^34]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^35]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^36]: Ausdruck gemäss Ziff. I Abs. 3 der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^37]: SR 642.21
+[^38]: SR 642.21
+[^39]: Eingefügt durch Ziff. I der V vom 7. Dez. 1981 (AS 1981 1996). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^40]: SR 642.21
+[^41]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^42]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^43]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^44]: SR 642.11
+[^45]: SR 642.21
+[^46]: SR 642.21
+[^47]: Fassung gemäss Ziff. I des BRB vom 25. Nov. 1974, in Kraft seit 1. Jan. 1975 (AS 1974 1958).
+[^48]: SR 642.21
+[^49]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^50]: Ausdruck gemäss Ziff. I Abs. 4 der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^51]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001 (AS 2001 1060).
+[^52]: Aufgehoben durch Art. 12 der V vom 7. Febr. 1973 zum schweizerisch-deutschen Doppelbesteuerungsabkommen, mit Wirkung seit 1. März 1973 (AS 1973 296).
+[^53]: AS 1981 1996. Aufgehoben durch Ziff. IV 16 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^54]: AS 2001 1060
+[^55]: AS 2008 5073
+[^56]: AS 2019 3873
