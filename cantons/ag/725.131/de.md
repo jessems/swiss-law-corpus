@@ -1,19 +1,19 @@
 ---
 jurisdiction: "AG"
 number: "725.131"
-title: "Verordnung über die Kanzleigebühren der Grundbuchämter"
+title: "Verordnung über die Kanzleigebühren im Grundbuchbereich"
 lang: "de"
-version: "2009-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.131/versions/1364/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.131/versions/2758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1167"
 format: "lexwork"
 ---
 
 725.131
 
-Verordnung<br>über die Kanzleigebühren der Grundbuchämter
+Verordnung<br>über die Kanzleigebühren im Grundbuchbereich \*
 
-Vom 22.06.1992 (Stand 01.07.2009)
+Vom 22.06.1992 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,23 +23,23 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Die Grundbuchämter beziehen die folgenden Kanzleigebühren: \*
+<sup>1</sup> Die Grundbuchführung Aargau bezieht die folgenden Kanzleigebühren: \*
 
 - a) \* für die Ausfertigung von verlangten Eingangs-, Tagebuch- und Eintragungsbestätigungen sowie für andere angeforderte Bestätigungen, pro Bestätigung
 - b) \* für die Ausfertigung von anderen Schriftstücken, soweit nicht nachfolgend eine andere Position vorgesehen ist, pro Seite
-- c) \* für die Erstellung von Grundbuchauszügen
-  -  für die erste geschriebene Seite
-  -  für jede weitere Seite
-- d) \* für die Erstellung von Grundbuchauszügen ab Loseblatt
-  -  für den ersten Auszug (2 Seiten)
-  -  für jeden weiteren Auszug des selben Eigentümers bei gleichzeitiger Bestellung
-- d<sup>bis</sup>) \* für die Erstellung von Grundbuchauszügen ab informatisiertem Grundbuch
+- c) \* …
+- d) \* …
+- d<sup>bis</sup>) \* für die Erstellung von Grundbuchauszügen
   -  für den ersten Auszug
   -  für jeden weiteren Auszug der selben Eigentümerin beziehungsweise des selben Eigentümers bei gleichzeitiger Bestellung
 - e) \* für die Erstellung von Fotokopien, pro Seite A4
 - f) \* für die Beglaubigung von Fotokopien, pro Beglaubigung (zusätzlich zu den Gebühren gemäss lit. e)
 - g) \* für die Ausfertigung eines Ergänzungsschreibens in Zusammenhang mit einer Grundbuchanmeldung, je nach Aufwand
 - h) \* für die Abweisungsverfügung, je nach Aufwand
+
+###### § 1a \*
+
+<sup>1</sup> Die Gebühr für eine elektronische Abfrage von mit Interessennachweis einsehbaren Daten eines Grundstücks gemäss Art. 970 Abs. 1 ZGB[^2] über eine nicht kantonale Auskunftsplattform beträgt Fr. 2.–.
 
 ###### § 2
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli 1992 in Kraft.
 
-<sup>2</sup> Die Verordnung über die Kanzleigebühren der Grundbuchämter vom 3. Januar 1983[^2] ist aufgehoben.
+<sup>2</sup> Die Verordnung über die Kanzleigebühren der Grundbuchämter vom 3. Januar 1983[^3] ist aufgehoben.
 
 <sup>3</sup> Die mit der Änderung dieser Verordnung vom 5. November 2003 beschlossenen Gebührenerhöhungen sind auf alle Rechtsgeschäfte anwendbar, die nach deren Inkrafttreten beim Grundbuchamt angemeldet werden. \*
 
@@ -90,26 +90,39 @@ Bd. 14 S. 95
 | 05.11.2003 | 01.01.2004 | § 2 Abs. 3 | eingefügt | 2003 S. 352 |
 | 05.11.2003 | 01.01.2004 | § 3 Abs. 3 | eingefügt | 2003 S. 352 |
 | 18.03.2009 | 01.07.2009 | § 1 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | 2009 S. 128 |
+| 20.03.2019 | 01.01.2020 | Erlasstitel | geändert | 2019/6-02 |
+| 20.03.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | 2019/6-02 |
+| 20.03.2019 | 01.01.2020 | § 1 Abs. 1, lit. c) | aufgehoben | 2019/6-02 |
+| 20.03.2019 | 01.01.2020 | § 1 Abs. 1, lit. d) | aufgehoben | 2019/6-02 |
+| 20.03.2019 | 01.01.2020 | § 1 Abs. 1, lit. d<sup>bis</sup>) | geändert | 2019/6-02 |
+| 20.03.2019 | 01.01.2020 | § 1a | eingefügt | 2019/6-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.06.1992 | 01.07.1992 | Erstfassung | Bd. 14 S. 95 |
+| Erlasstitel | 20.03.2019 | 01.01.2020 | geändert | 2019/6-02 |
 | § 1 Abs. 1 | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 352 |
+| § 1 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-02 |
 | § 1 Abs. 1, lit. a) | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 352 |
 | § 1 Abs. 1, lit. b) | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 352 |
 | § 1 Abs. 1, lit. c) | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 352 |
+| § 1 Abs. 1, lit. c) | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-02 |
 | § 1 Abs. 1, lit. d) | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 352 |
+| § 1 Abs. 1, lit. d) | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-02 |
 | § 1 Abs. 1, lit. d<sup>bis</sup>) | 18.03.2009 | 01.07.2009 | eingefügt | 2009 S. 128 |
+| § 1 Abs. 1, lit. d<sup>bis</sup>) | 20.03.2019 | 01.01.2020 | geändert | 2019/6-02 |
 | § 1 Abs. 1, lit. e) | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 352 |
 | § 1 Abs. 1, lit. f) | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 352 |
 | § 1 Abs. 1, lit. g) | 05.11.2003 | 01.01.2004 | eingefügt | 2003 S. 352 |
 | § 1 Abs. 1, lit. h) | 05.11.2003 | 01.01.2004 | eingefügt | 2003 S. 352 |
+| § 1a | 20.03.2019 | 01.01.2020 | eingefügt | 2019/6-02 |
 | § 2 Abs. 1 | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 352 |
 | § 2 Abs. 2 | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 352 |
 | § 2 Abs. 3 | 05.11.2003 | 01.01.2004 | eingefügt | 2003 S. 352 |
 | § 3 Abs. 3 | 05.11.2003 | 01.01.2004 | eingefügt | 2003 S. 352 |
 
 [^1]: SAR 725.110
-[^2]: AGS Bd. 11 S. 1
+[^2]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907 (SR 210)
+[^3]: AGS Bd. 11 S. 1
