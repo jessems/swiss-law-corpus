@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Loi fédérale du 5 octobre 1990 sur les aides financières et les indemnités (Loi sur les subventions, LSu)"
 short: "LSu"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20160101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les aides financières et les indemnités
 616.1
 
 (Loi sur les subventions, LSu)
-du 5 octobre 1990 (Etat le 1er janvier 2016)
+du 5 octobre 1990 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence reconnue à la Confédération, en vertu de la Constitution1,
@@ -95,9 +95,9 @@ sous forme de prestations pécuniaires à fonds perdu, dans la mesure où cela e
 compatible avec le but des prestations.
 4 Toutefois, le chap. 3 ne s’applique pas:
 
-a.5 aux prestations fournies à des Etats étrangers ou à des bénéficiaires d’aides
+a.5 aux prestations fournies à des États étrangers ou à des bénéficiaires d’aides
 financières ou d’autres mesures de soutien visés à l’art. 19 de la loi du
-22 juin 2007 sur l’Etat hôte6, à l’exclusion des organisations internationales
+22 juin 2007 sur l’État hôte6, à l’exclusion des organisations internationales
 non gouvernementales.
 b.
 
@@ -151,7 +151,7 @@ normatifs régissant les aides et les indemnités sont conformes aux principes d
 
 2
 
-Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte,
+Nouvelle teneur selon l’annexe ch. II 4 de la loi du 22 juin 2007 sur l’État hôte,
 en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 RS 192.12
 
@@ -170,7 +170,7 @@ dans les messages par lesquels il propose:
 
 b.
 
-dans le message concernant le compte d’Etat.7
+dans le message concernant le compte d’État.7
 
 3 Le Conseil fédéral propose au besoin à l’Assemblée fédérale des modifications
 
@@ -200,8 +200,7 @@ la tâche ne peut être dûment accomplie sans l’aide financière de la Confé
 
 d.
 
-les efforts d’autofinancement qu’on peut attendre du requérant ont été
-accomplis et toutes les autres possibilités de financement ont été épuisées;
+les efforts d’autofinancement qu’on peut attendre du requérant ont été accomplis et toutes les autres possibilités de financement ont été épuisées;
 
 e.
 
@@ -229,10 +228,10 @@ b.
 le montant de l’aide est fonction de l’intérêt de la Confédération ainsi que de
 l’intérêt des allocataires à sa réalisation;
 
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 26 sept. 2014 (Nouveau modèle de
+Nouvelle teneur selon l’annexe ch. 3 de la LF du 26 sept. 2014 (Nouveau modèle de
 gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583;
 FF 2014 741).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 26 sept. 2014 (Nouveau modèle de
+Nouvelle teneur selon l’annexe ch. 3 de la LF du 26 sept. 2014 (Nouveau modèle de
 gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583;
 FF 2014 741).
 Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
@@ -307,7 +306,7 @@ celui à qui incombe la tâche n’a pas un intérêt personnel prépondérant �
 
 b.
 
-l’on ne saurait exiger de ceux à qui incombe la tâche qu’ils supportent euxmêmes la charge financière; et que
+l’on ne saurait exiger de ceux à qui incombe la tâche qu’ils supportent euxmêmes la charge financière, et que
 
 c.
 
@@ -377,20 +376,18 @@ e.
 sont réglées les conséquences:
 1. du non-accomplissement ou de l’accomplissement défectueux de la
 tâche;
-2. de la désaffectation ou de l’aliénation de biens au titre desquels des
-indemnités sont versées pour un usage déterminé.
+2. de la désaffectation ou de l’aliénation de biens au titre desquels des indemnités sont versées pour un usage déterminé.
 
 2 Lors de l’élaboration de dispositions légales prévoyant des indemnités pour les
 
 cantons ou pour leurs collectivités locales de droit public, il faut au surplus veiller à:
 a.
 
-prendre en compte dans le calcul de l’indemnité la marge de mon canton sur
-le plan de l’élaboration et de la décision, et la possibilité pour les bénéficiaires et les personnes qui ont rendu la mesure nécessaire de participer aux
-coûts;
-
-b.14 Prévoir, en règle générale, l’octroi de l’indemnité dans le cadre d’une convention-programme et fixer cette indemnité de manière globale ou forfaitaire;
 13
+
+prendre en compte dans le calcul de l’indemnité la marge de manœuvre du
+canton sur le plan de l’élaboration et de la décision, et la possibilité pour les
+bénéficiaires et les personnes qui ont rendu la mesure nécessaire de participer aux coûts;
 
 Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
@@ -402,6 +399,7 @@ en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 Octroi de subventions
 
+b.14 prévoir, en règle générale, l’octroi de l’indemnité dans le cadre d’une convention-programme et fixer cette indemnité de manière globale ou forfaitaire;
 c.
 
 prévoir le versement de l’indemnité au canton, même lorsque celui-ci confie
@@ -449,12 +447,6 @@ Ordre de priorité
 
 ciale, des aides et des indemnités ne sont allouées que dans les limites des crédits
 ouverts ou lorsque le requérant ne peut faire valoir aucun droit à l’aide.
-2 Si les demandes présentées ou prévisibles excèdent les ressources disponibles, les
-
-départements compétents dresseront un ordre de priorité pour l’appréciation des
-requêtes. Le Conseil fédéral peut décider que certains ordres de priorité seront
-soumis à son approbation.
-
 14
 
 6
@@ -467,7 +459,13 @@ L sur les subventions
 
 616.1
 
+2 Si les demandes présentées ou prévisibles excèdent les ressources disponibles, les
+
+départements compétents dresseront un ordre de priorité pour l’appréciation des
+requêtes. Le Conseil fédéral peut décider que certains ordres de priorité seront
+soumis à son approbation.
 3 Les cantons sont entendus avant l’établissement de l’ordre de priorité, lorsqu’il
+
 s’agit d’aides ou d’indemnités dont ils sont les seuls bénéficiaires ou pour lesquelles
 ils versent des prestations complémentaires.
 4 Les ordres de priorité sont portés à la connaissance des milieux intéressés.
@@ -537,8 +535,7 @@ lorsque l’autorité compétente jouit d’une grande marge d’appréciation;
 
 b.
 
-lorsque, en cas d’aide financière, il est souhaitable d’exclure que l’allocataire
-renonce unilatéralement à l’accomplissement de sa tâche.
+lorsque, en cas d’aide financière, il est souhaitable d’exclure que l’allocataire renonce unilatéralement à l’accomplissement de sa tâche.
 
 3 Les aides financières et les indemnités sont en règle générale allouées aux cantons
 
@@ -606,11 +603,11 @@ b. Fixation ultérieure du montant définitif
 
 droit à l’aide ou à l’indemnité, l’autorité compétente le fixe dès qu’elle aura eu connaissance du décompte et sans nouvelle décision.
 2 Si la décision ouvrant le droit à l’aide ou à l’indemnité ne contient pas toutes les
+
 données nécessaires au calcul du montant définitif de la prestation, l’autorité fixe
 dans une nouvelle décision les éléments manquants ou les nouveaux éléments à
 considérer. Il en va de même pour l’octroi d’aides ou d’indemnités au titre des frais
 supplémentaires prévus à l’art. 15.
-
 Art. 19
 
 Contrats: a. Principe
@@ -618,14 +615,14 @@ Contrats: a. Principe
 1 La validité du contrat est subordonnée au respect de la forme écrite. L’art. 16, al.
 
 3,16 est réservé.
-2 A la fin des pourparlers, l’autorité adresse au requérant une proposition sur la base
+2 À la fin des pourparlers, l’autorité adresse au requérant une proposition sur la base
 
 de l’art. 17 ou de l’art. 20a et lui impartit un délai pour accepter le contrat. Si la
 proposition se réfère à une convention-programme et si elle touche les intérêts de
 communes, le canton la soumet pour avis aux communes concernées.17
 3 La proposition est notifiée au requérant et aux tiers habilités à recourir. Ceux-ci
-
 comme celui-là peuvent requérir dans les 30 jours une décision sujette à recours.
+
 Art. 20
 
 b. Teneur de la proposition et fixation ultérieure du montant définitif
@@ -672,8 +669,7 @@ Art. 21
 
 Directives applicables aux décomptes
 
-L’autorité compétente édicte les directives applicables à l’établissement des
-décomptes. Elle tient compte, ce faisant, des usages propres à la branche.
+L’autorité compétente édicte les directives applicables à l’établissement des décomptes. Elle tient compte, ce faisant, des usages propres à la branche.
 Art. 22
 
 Octroi par les cantons de prestations soumises au droit fédéral
@@ -707,7 +703,7 @@ Art. 24
 
 Intérêts moratoires
 
-A l’expiration d’un délai de 60 jours à compter du terme du paiement, les aides ou
+À l’expiration d’un délai de 60 jours à compter du terme du paiement, les aides ou
 indemnités non versées sont majorées d’un intérêt moratoire annuel de 5 %.
 Art. 25
 
@@ -736,7 +732,6 @@ Mise en chantier et acquisitions
 
 acquisitions d’une certaine importance que si l’aide ou l’indemnité lui a été définitivement allouée par voie de décision ou en vertu d’un contrat, que si elle lui a été
 accordée provisoirement ou encore que si l’autorité compétente l’y a autorisé.
-
 10
 
 L sur les subventions
@@ -748,10 +743,10 @@ L sur les subventions
 acquisition s’il n’est pas possible d’attendre le résultat de l’examen du dossier sans
 de graves inconvénients. Cette autorisation ne donne aucun droit à l’aide ou à l’indemnité.
 3 Aucune prestation n’est accordée pour les travaux qui ont été mis en chantier et les
+
 acquisitions préparées sans autorisation. L’autorité compétente, toutefois, peut
 allouer une prestation au requérant en matière d’indemnité si les circonstances le
 justifient.
-
 Art. 27
 
 Modification des projets
@@ -782,11 +777,12 @@ Aides, désaffectation et aliénation
 
 1 Lorsqu’un bien immobilier (immeuble, construction, autre ouvrage) ou mobilier
 
-pour lequel une aide a été versée est désaffecté ou aliéné, l’autorité compétente exige
-la restitution de l’aide Le montant à restituer est fonction de la relation entre d’une
-part la durée pendant laquelle l’allocataire a effectivement utilisé le bien conformément à l’affectation prévue et, d’autre part, la durée d’affectation qui avait été fixée.
-Le montant à restituer peut être réduit en cas de rigueurs excessives.
+pour lequel une aide a été versée est désaffecté ou aliéné, l’autorité compétente
+exige la restitution de l’aide Le montant à restituer est fonction de la relation entre
+d’une part la durée pendant laquelle l’allocataire a effectivement utilisé le bien conformément à l’affectation prévue et, d’autre part, la durée d’affectation qui avait été
+fixée. Le montant à restituer peut être réduit en cas de rigueurs excessives.
 2 Dans les cas d’aliénation, l’autorité peut renoncer en tout ou partie à la restitution
+
 de l’aide lorsque l’acquéreur remplit les conditions qui y donnent droit et qu’il
 assume toutes les obligations de l’allocataire.
 3 L’allocataire informe sans tarder et par écrit l’autorité compétente de toute désaf-
@@ -805,7 +801,6 @@ Révocation de décisions ouvrant le droit à une aide
 ou à une indemnité
 
 1 L’autorité compétente révoque la décision ouvrant le droit à l’aide ou à l’indemnité
-
 lorsque la prestation a été allouée indûment en violation de dispositions légales ou
 sur la base d’un état de fait inexact ou incomplet.
 2 Elle renonce à la révocation:
@@ -825,7 +820,6 @@ si la présentation inexacte ou incomplète des faits n’est pas imputable à
 l’allocataire.
 
 3 Lorsqu’elle révoque la décision, l’autorité exige la restitution des prestations déjà
-
 versées. Si l’allocataire a agi intentionnellement ou par négligence, elle perçoit en
 outre un intérêt annuel de 5 % à compter du jour du paiement.
 4 Les restitutions au sens de l’art. 12 de la loi fédérale du 22 mars 1974 sur le droit
@@ -847,17 +841,16 @@ Art. 32
 Délais de prescription
 
 1 Les créances afférentes à des aides ou des indemnités se prescrivent par cinq ans.
-2 Le droit au remboursement d’aides ou d’indemnités se prescrit par un an à compter
+2 Le droit au remboursement d’aides ou d’indemnités se prescrit par trois ans à
 
-du jour où l’autorité de décision ou l’autorité partie au contrat en a eu connaissance,
-mais au plus tard dix ans après sa naissance.
+compter du jour où l’autorité de décision ou l’autorité partie au contrat a eu connaissance de ce droit, mais au plus tard par dix ans à compter du jour où il a pris naissance.20
 3 Si l’allocataire a omis d’informer l’autorité conformément à l’art. 29, al. 3, et que
 la durée d’utilisation d’un bien a été fixée à plus de dix ans, le délai de prescription
 équivaut à la durée d’utilisation, mais il est de dix ans au moins à compter de la
 naissance du droit.
-4 Si le droit découle d’un acte punissable pour lequel le code pénal suisse20 prévoit
+4 Si le fait qui donne lieu à la prétention résulte d’un acte punissable de l’allocataire,
 
-un délai de prescription plus long, c’est ce dernier délai qui est applicable.
+l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de
 
 19
 20
@@ -865,20 +858,18 @@ un délai de prescription plus long, c’est ce dernier délai qui est applicabl
 12
 
 RS 313.0
-RS 311.0
+Nouvelle teneur selon l’annexe ch. 9 de la LF du 15 juin 2018 (Révision du droit de la
+prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 
 L sur les subventions
 
-Art. 33
-
 616.1
 
-Interruption de la prescription
-
-La prescription est interrompue par toute sommation de paiement formulée par écrit.
-Elle est suspendue aussi longtemps que le débiteur ne peut être poursuivi en Suisse.
-Art. 3421
-Art. 3522
+première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à
+compter de la notification du jugement.21
+Art. 3322
+Art. 3423
+Art. 3524
 
 Voies de droit
 
@@ -912,38 +903,45 @@ Art. 37
 
 Délits
 
-Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif23
+Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif25
 s’appliquent à l’escroquerie en matière de prestations et de contributions, aux faux
 dans les titres, à l’obtention frauduleuse d’une constatation fausse, à la suppression
 de titres et à l’entrave à l’action pénale.
-Art. 38
 
-Obtention frauduleuse d’un avantage
-
-Celui qui, dans une procédure relative à une aide ou à une indemnité, aura intentionnellement donné des indications inexactes ou incomplètes en vue d’obtenir un avantage illégitime, sera puni de l’amende.
 21
 22
-
 23
+24
 
-Abrogé par le ch. 49 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF 2001 4000).
-Nouvelle teneur selon le ch. 49 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF
-2001 4000).
+25
+
+Nouvelle teneur selon l’annexe ch. 9 de la LF du 15 juin 2018 (Révision du droit de la
+prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+Abrogé par l’annexe ch. 9 de la LF du 15 juin 2018 (Révision du droit de la prescription),
+avec effet au 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+Abrogé par l’annexe ch. 49 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral,
+avec effet au 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF 2001 4000).
+Nouvelle teneur selon l’annexe ch. 49 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF 2001
+4000).
 RS 313.0
 
 13
 
 616.1
-Art. 39
+Art. 38
 
 Octroi de subventions
+
+Obtention frauduleuse d’un avantage
+
+Celui qui, dans une procédure relative à une aide ou à une indemnité, aura intentionnellement donné des indications inexactes ou incomplètes en vue d’obtenir un avantage illégitime, sera puni de l’amende.
+Art. 39
 
 Poursuite pénale
 
 1 Les infractions prévues aux art. 37 et 38 seront poursuivies et jugées en vertu de la
 
-loi fédérale du 22 mars 1974 sur le droit pénal administratif24 par l’office fédéral
+loi fédérale du 22 mars 1974 sur le droit pénal administratif26 par l’office fédéral
 compétent sur le fond. Le Conseil fédéral peut déclarer compétente une autre unité
 administrative de la Confédération.
 2 Les organismes et les services cantonaux qui assurent l’exécution des actes norma-
@@ -987,15 +985,8 @@ présente loi n’est pas plus défavorable aux allocataires.
 2 Les ordonnances qui ne sont pas conformes aux dispositions du chap. 3 seront
 
 adaptées dans les deux ans qui suivent l’entrée en vigueur de la présente loi, pour
-autant qu’elles ne reposent pas sur des lois ou sur des arrêtés fédéraux de portée
-générale qui s’en écartent.
-Art. 43
 
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-24
+26
 
 14
 
@@ -1005,9 +996,18 @@ L sur les subventions
 
 616.1
 
-Date de l’entrée en vigueur: 1er avril 199125
+autant qu’elles ne reposent pas sur des lois ou sur des arrêtés fédéraux de portée
+générale qui s’en écartent.
+Art. 43
 
-25
+Référendum et entrée en vigueur
+
+1 La présente loi est sujette au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1er avril 199127
+
+27
 
 ACF du 28 mars 1991
 
@@ -1020,10 +1020,9 @@ Octroi de subventions
 Annexe
 
 Modifications du droit fédéral
+…28
 
-…26
-
-26
+28
 
 16
 

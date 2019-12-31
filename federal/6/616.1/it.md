@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Legge federale del 5 ottobre 1990 sugli aiuti finanziari e le indennità (Legge sui sussidi, LSu)"
 short: "LSu"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20160101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli aiuti finanziari e le indennità
 616.1
 
 (Legge sui sussidi, LSu)
-del 5 ottobre 1990 (Stato 1° gennaio 2016)
+del 5 ottobre 1990 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 viste le competenze costituzionali per la concessione di aiuti finanziari
@@ -215,11 +215,11 @@ dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 
 Nuovo testo giusta il n. 3 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione
 dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
 Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 3
 
@@ -294,14 +294,14 @@ locali di diritto pubblico se:
 4
 
 Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Introdotta dal n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1°
+gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 616.1
 
@@ -377,11 +377,11 @@ c.
 il pagamento dell’indennità al Cantone, anche se il compito è affidato a terzi.
 
 Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 5
 
@@ -589,7 +589,7 @@ per accettarla, il cui contenuto è retto dall’articolo 17 o dall’articolo 2
 
 8
 
-Ora: l’art. 16 cpv. 4
+Ora: l’art. 16 cpv. 4.
 
 616.1
 
@@ -648,11 +648,11 @@ può far valere diritto alcuno (art. 13). I Cantoni stabiliscono gli ordini di p
 18
 
 Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Introdotto dal n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1°
+gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 9
 
@@ -806,24 +806,21 @@ Art. 32
 Termini di prescrizione
 
 1 I crediti concernenti aiuti finanziari o indennità si prescrivono in cinque anni.
-2 Il diritto alla restituzione di aiuti finanziari o indennità si prescrive in un anno dal
+2 Il diritto alla restituzione di aiuti finanziari o indennità si prescrive in tre anni dal
 
 giorno in cui l’autorità di decisione o l’autorità partecipe del contratto ne ha avuto
-conoscenza, ma in ogni caso in dieci anni dalla sua nascita.
+conoscenza, ma in ogni caso in dieci anni dalla sua nascita.20
 3 Se il beneficiario ha omesso la comunicazione prescritta dall’articolo 29 capoverso
 
 3 e se la durata di utilizzazione di un bene è stata fissata a più di dieci anni, il termine assoluto di prescrizione scade alla fine della durata d’utilizzazione, ma al più
 presto dieci anni dopo la nascita del diritto.
-4 Se la pretesa dipende da un reato per il quale il diritto penale prevede un termine di
+4 Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costi-
 
-prescrizione più lungo, è applicabile quest’ultimo.
-Art. 33
-
-Interruzione della prescrizione
-
-La prescrizione è interrotta da qualsiasi diffida scritta di pagamento. È sospesa fintanto che il debitore non può essere escusso in Svizzera.
-Art. 3420
-Art. 3521
+tuisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto
+in tre anni dalla comunicazione della sentenza.21
+Art. 3322
+Art. 3423
+Art. 3524
 
 Protezione giuridica
 
@@ -836,9 +833,18 @@ il Consiglio federale può prevedere che le relative decisioni possono essere im
 
 20
 21
+22
+23
+24
 
 12
 
+Nuovo testo giusta il n. 9 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina
+della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+Nuovo testo giusta il n. 9 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina
+della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+Abrogato dal n. 9 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della
+prescrizione), con effetto dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 Abrogato dal n. 49 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RO 2006 2197 1069 art. 1 lett. b; FF 2001 3764).
 Nuovo testo giusta il n. 49 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
@@ -865,7 +871,7 @@ Art. 37
 
 Delitti
 
-Gli articoli da 14 a 18 della legge del 22 marzo 197422 sul diritto penale amministrativo sono applicabili alla truffa in materia di prestazioni e di tasse, alla falsità in
+Gli articoli da 14 a 18 della legge del 22 marzo 197425 sul diritto penale amministrativo sono applicabili alla truffa in materia di prestazioni e di tasse, alla falsità in
 documenti, al conseguimento fraudolento di una falsa attestazione, alla soppressione
 di documenti e al favoreggiamento.
 Art. 38
@@ -881,7 +887,7 @@ Procedimento penale
 
 1 Le infrazioni di cui agli articoli 37 e 38 sono perseguite e giudicate, in virtù della
 
-legge del 22 marzo 197423 sul diritto penale amministrativo, dall’ufficio federale
+legge del 22 marzo 197426 sul diritto penale amministrativo, dall’ufficio federale
 competente per materia. Il Consiglio federale può dichiarare competente un’altra
 unità amministrativa della Confederazione.
 2 Gli organismi e i servizi cantonali che eseguono atti normativi federali in materia
@@ -898,8 +904,8 @@ capoversi 2 e 3, l’autorità competente può negargli l’assegnazione o il ve
 aiuti finanziari oppure esigere la restituzione delle prestazioni già fornite, incluso un
 interesse annuo del 5 per cento dal giorno del versamento.
 
-22
-23
+25
+26
 
 RS 313.0
 RS 313.0
@@ -942,13 +948,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 199124.
+Data dell’entrata in vigore: 1° aprile 199127.
 
-24
+27
 
 14
 
-DCF del 28 mar. 1991
+DCF del 28 mar. 1991.
 
 L sui sussidi
 
@@ -956,9 +962,9 @@ L sui sussidi
 Allegato
 
 Modificazioni del diritto federale
-... 25
+... 28
 
-25
+28
 
 Le mod. possono essere consultate alla RU 1991 857.
 

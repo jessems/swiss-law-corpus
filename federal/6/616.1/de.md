@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Bundesgesetz vom 5. Oktober 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz, SuG)"
 short: "SuG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20160101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 616.1
 
 (Subventionsgesetz, SuG)
-vom 5. Oktober 1990 (Stand am 1. Januar 2016)
+vom 5. Oktober 1990 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die verfassungsrechtlichen Zuständigkeiten zur Gewährung
@@ -63,7 +63,10 @@ tungen.
 2 Das dritte Kapitel ist anwendbar, soweit andere Bundesgesetze oder allgemeinver-
 
 bindliche Bundesbeschlüsse nichts Abweichendes vorschreiben.
+3 Das dritte Kapitel gilt sinngemäss für Finanzhilfen und Abgeltungen, die nicht in
 
+der Form von nichtrückzahlbaren Geldleistungen ausgerichtet werden, soweit es mit
+dem Zweck der Finanzhilfen und Abgeltungen vereinbar ist.
 AS 1991 857
 1
 [BS 1 3]
@@ -79,19 +82,17 @@ seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 Finanzhilfen und Abgeltungen
 
-3 Das dritte Kapitel gilt sinngemäss für Finanzhilfen und Abgeltungen, die nicht in
-
-der Form von nichtrückzahlbaren Geldleistungen ausgerichtet werden, soweit es mit
-dem Zweck der Finanzhilfen und Abgeltungen vereinbar ist.
 4 Das dritte Kapitel gilt jedoch nicht für:
 
 a.4 Leistungen an ausländische Staaten oder an von finanziellen Beiträgen oder
 anderen Unterstützungsmassnahmen nach Artikel 19 des Gaststaatgesetzes
 vom 22. Juni 20075 Begünstigte, mit Ausnahme der internationalen Nichtregierungsorganisationen.
 b.
-Art. 3
 
 Leistungen an Institutionen mit Sitz im Ausland.
+
+Art. 3
+
 Begriffe
 
 1 Finanzhilfen sind geldwerte Vorteile, die Empfängern ausserhalb der Bundesver-
@@ -126,11 +127,19 @@ Periodische Prüfung
 1 Der Bundesrat prüft periodisch, mindestens alle sechs Jahre, ob die Bestimmungen
 
 über Finanzhilfen und Abgeltungen den Grundsätzen dieses Kapitels entsprechen.
+2 Über das Ergebnis der Prüfungen berichtet der Bundesrat der Bundesversammlung
+
+insbesondere:
+a.
 
 4
 5
 
 2
+
+in den Botschaften, mit denen er beantragt:
+1. Verpflichtungskredite oder Zahlungsrahmen zu beschliessen,
+2. Subventionsbestimmungen zu ändern;
 
 Fassung gemäss Anhang Ziff. II 4 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
@@ -138,18 +147,9 @@ SR 192.12
 
 Subventionsgesetz
 
-616.1
-
-2 Über das Ergebnis der Prüfungen berichtet der Bundesrat der Bundesversammlung
-
-insbesondere:
-a.
-
-in den Botschaften, mit denen er beantragt:
-1. Verpflichtungskredite oder Zahlungsrahmen zu beschliessen,
-2. Subventionsbestimmungen zu ändern;
-
 b.
+
+616.1
 
 in der Botschaft zur Staatsrechnung.6
 
@@ -167,11 +167,8 @@ a.
 
 der Bund ein Interesse an der Erfüllung einer Aufgabe hat;
 
-b.8
-
-die Aufgabe aufgrund einer sinnvollen Aufgaben- und Lastenverteilung von
+b.8 die Aufgabe aufgrund einer sinnvollen Aufgaben- und Lastenverteilung von
 den Kantonen nicht selbständig erfüllt oder gefördert werden muss;
-
 c.
 
 die Aufgabe ohne die Finanzhilfe nicht hinreichend erfüllt wird;
@@ -200,11 +197,22 @@ b.
 Das Interesse des Bundes sowie das Interesse der Empfänger an der Aufgabenerfüllung bestimmen das Ausmass der Finanzhilfe.
 
 c.9 Der Empfänger erbringt die Eigenleistung, die ihm aufgrund seiner wirtschaftlichen Leistungsfähigkeit zugemutet werden kann.
+
 6
 7
 8
 
 9
+
+d.
+
+Der Empfänger ergreift die ihm zumutbaren Selbsthilfemassnahmen und
+schöpft die übrigen Finanzierungsmöglichkeiten aus.
+
+e.
+
+Finanzhilfen werden global oder pauschal festgesetzt, wenn auf diese Weise
+ihr Zweck und eine kostengünstige Aufgabenerfüllung erreicht werden können.
 
 Fassung gemäss Anhang Ziff. 3 des BG vom 26. Sept. 2014 (Neues Führungsmodell für
 die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
@@ -220,16 +228,6 @@ Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanz
 616.1
 
 Finanzhilfen und Abgeltungen
-
-d.
-
-Der Empfänger ergreift die ihm zumutbaren Selbsthilfemassnahmen und
-schöpft die übrigen Finanzierungsmöglichkeiten aus.
-
-e.
-
-Finanzhilfen werden global oder pauschal festgesetzt, wenn auf diese Weise
-ihr Zweck und eine kostengünstige Aufgabenerfüllung erreicht werden können.
 
 f.
 
@@ -289,6 +287,10 @@ b.
 
 die Kantone Aufgaben erfüllen müssen, die über den administrativen Vollzug von Bundesrecht hinausgehen;
 
+c.
+
+die Kosten der Aufgabenerfüllung nicht weitgehend Begünstigten oder Verursachern überbunden werden können; oder
+
 Eingefügt durch Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
@@ -296,11 +298,7 @@ Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanz
 
 Subventionsgesetz
 
-c.
-
 616.1
-
-die Kosten der Aufgabenerfüllung nicht weitgehend Begünstigten oder Verursachern überbunden werden können; oder
 
 d.12 die Abgeltungen im Rahmen von Programmvereinbarungen zwischen Bund
 und Kantonen ausgerichtet werden sollen.
@@ -777,26 +775,24 @@ Verjährungsfristen
 1 Forderungen aus Finanzhilfe- und Abgeltungsverhältnissen verjähren nach fünf
 
 Jahren.
-2 Der Anspruch auf Rückerstattung von Finanzhilfen und Abgeltungen verjährt ein
+2 Der
 
-Jahr, nachdem die verfügende oder den Vertrag abschliessende Behörde vom
-Rechtsgrund des Anspruchs Kenntnis erhalten hat, in jedem Falle aber zehn Jahre
-nach der Entstehung des Anspruchs.
+Anspruch auf Rückerstattung von Finanzhilfen und Abgeltungen verjährt
+innert drei Jahren, nachdem die verfügende oder den Vertrag abschliessende Behörde vom Anspruch Kenntnis erhalten hat, in jedem Falle aber zehn Jahre nach der
+Entstehung des Anspruchs.19
+
 3 Hat der Empfänger die in Artikel 29 Absatz 3 vorgeschriebene Meldung unterlas-
 
 sen und ist für ein Objekt eine zehn Jahre übersteigende Verwendungsdauer festgelegt, so endet die absolute Verjährungsfrist mit Ablauf der Verwendungsdauer,
 frühestens jedoch zehn Jahre nach der Entstehung des Anspruchs.
-4 Wird der Anspruch aus einer strafbaren Handlung hergeleitet, für die das Strafrecht
+4 Hat der Empfänger durch sein Verhalten eine strafbare Handlung begangen, so
 
-eine längere Verjährungsfrist vorsieht, so gilt diese.
-Art. 33
-
-Unterbrechung der Verjährung
-
-Die Verjährung wird durch jede schriftliche Zahlungsaufforderung unterbrochen. Sie
-ruht, solange der Schuldner in der Schweiz nicht betrieben werden kann.
-Art. 3419
-Art. 3520
+verjährt der Anspruch auf Rückerstattung frühestens mit Eintritt der strafrechtlichen
+Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht
+mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.20
+Art. 3321
+Art. 3422
+Art. 3523
 
 Rechtsschutz
 
@@ -807,12 +803,17 @@ desrechtspflege.
 
 entscheiden hat, kann der Bundesrat vorsehen, dass gegen Verfügungen Einsprache
 erhoben werden kann.
-
 19
 20
+21
+22
+23
 
 12
 
+Fassung gemäss Anhang Ziff. 9 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+Fassung gemäss Anhang Ziff. 9 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+Aufgehoben durch Anhang Ziff. 9 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), mit Wirkung seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 Aufgehoben durch Anhang Ziff. 49 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 49 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
@@ -842,7 +843,7 @@ Vergehen
 
 Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen
 Beurkundung, Unterdrückung von Urkunden und Begünstigungen gelten die Artikel
-14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 197421.
+14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 197424.
 Art. 38
 
 Erschleichung eines Vorteils
@@ -856,7 +857,7 @@ Strafverfolgung
 
 1 Widerhandlungen nach den Artikeln 37 und 38 werden nach dem Verwaltungs-
 
-strafrechtsgesetz vom 22. März 197422 vom zuständigen Bundesamt verfolgt und
+strafrechtsgesetz vom 22. März 197425 vom zuständigen Bundesamt verfolgt und
 beurteilt. Der Bundesrat kann eine andere Verwaltungseinheit des Bundes als zuständig bezeichnen.
 2 Organisationen und kantonale Stellen, die Finanzhilfe- und Abgeltungserlasse des
 
@@ -871,8 +872,8 @@ Absätze 2 und 3, so kann die zuständige Behörde die Zusicherung oder Ausricht
 von Finanzhilfen ablehnen oder bereits erbrachte Leistungen samt einem Zins von
 jährlich 5 Prozent seit der Auszahlung zurückfordern.
 
-21
-22
+24
+25
 
 SR 313.0
 SR 313.0
@@ -892,7 +893,7 @@ Art. 41
 
 Änderung von Bundeserlassen
 
-Änderungen des geltenden Bundesrechts finden sich im Anhang, der Bestandteil dieses Gesetzes ist
+Änderungen des geltenden Bundesrechts finden sich im Anhang, der Bestandteil dieses Gesetzes ist.
 Art. 42
 
 Übergangsbestimmungen
@@ -913,9 +914,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 199123
+Datum des Inkrafttretens: 1. April 199126
 
-23
+26
 
 14
 
@@ -927,10 +928,9 @@ Subventionsgesetz
 Anhang
 
 Änderung von Bundeserlassen
+…27
 
-...24
-
-24
+27
 
 Die Änderungen können unter AS 1991 857 konsultiert werden.
 
