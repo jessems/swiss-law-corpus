@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/60964/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/60965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11534"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 710
 Natur- und Landschaftsschutzverordnung *
 (NLV)
-vom 4. Juni 1991 (Stand 1. Januar 2017)
+vom 4. Juni 1991 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 55 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 19901,
@@ -32,14 +32,19 @@ handelt als Instruktionsinstanz, wenn der Regierungsrat über kantonale Schutzve
 Die Dienststelle Landwirtschaft und Wald nimmt die im Gesetz über den Natur- und
 Landschaftsschutz der zuständigen Dienstelle übertragenen Aufgaben und Befugnisse
 wahr. *
+3
+
+Die Wildhüterinnen und -hüter gemäss § 47 des Kantonalen Jagdgesetzes vom 4. Dezember 20173 erheben bei Widerhandlungen gegen eidgenössisches und kantonales Naturschutzrecht, die sie bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, wie die Luzerner Polizei Ordnungsbussen. *
 
 1
 2
+3
 
 *
 
 SRL Nr. 709a
 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 725
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 K 1991 1409 | G 1991 137
@@ -152,7 +157,7 @@ Für Streuflächen ausserhalb der landwirtschaftlichen Nutzfläche beträgt der 
 3
 
 Für Zusatzleistungen auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen innerhalb der landwirtschaftlichen Nutzfläche, für welche keine Beiträge nach
-der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung) vom 23. Oktober 20133 ausgerichtet werden, sowie auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen ausserhalb der landwirtschaftlichen Nutzfläche richtet sich der Pflegebeitrag nach der Erschwernisstufe. Der Pflegebeitrag beträgt
+der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung) vom 23. Oktober 20134 ausgerichtet werden, sowie auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen ausserhalb der landwirtschaftlichen Nutzfläche richtet sich der Pflegebeitrag nach der Erschwernisstufe. Der Pflegebeitrag beträgt
 pro Jahr und Are:
 a.
 Erschwernisstufe 1: Einsatz eines Einachs-Motormähers: Fr. 2.–
@@ -162,7 +167,7 @@ ausserhalb der Teilfläche verladen werden: Fr. 3.–
 c.
 Erschwernisstufe 3: Schnittgut muss von Hand nass zusammengenommen und
 ausserhalb der Teilfläche getrocknet und verladen werden: Fr. 6.–
-3
+4
 
 SR 910.13. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
@@ -302,13 +307,13 @@ Nr. 710
 
 Aufhebung eines Erlasses
 
-Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 19654 wird aufgehoben.
+Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 19655 wird aufgehoben.
 1
 
 § 23
 1
 
-4
+5
 
 Inkrafttreten
 Die Verordnung tritt am 1. Juli 1991 in Kraft. Sie ist zu veröffentlichen.
@@ -326,6 +331,7 @@ Erlasstitel
 Titel 1
 §1
 § 1 Abs. 2
+§ 1 Abs. 3
 Titel 2
 § 1a
 Titel 3.1
@@ -359,6 +365,7 @@ Beschlussdatum
 23.03.2004
 23.03.2004
 18.12.2009
+26.11.2019
 23.03.2004
 23.03.2004
 30.11.2007
@@ -392,6 +399,7 @@ Inkrafttreten
 01.04.2004
 01.04.2004
 01.01.2010
+01.01.2020
 01.04.2004
 01.04.2004
 01.01.2008
@@ -427,6 +435,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -458,6 +467,7 @@ G 2007 412
 G 2004 176
 G 2004 176
 G 2009 470
+G 2019-063
 G 2004 176
 G 2004 176
 G 2007 412
@@ -522,6 +532,7 @@ Beschlussdatum
 06.12.2013
 06.12.2016
 06.12.2016
+26.11.2019
 
 Inkrafttreten
 01.07.1991
@@ -555,6 +566,7 @@ Inkrafttreten
 01.01.2014
 01.01.2017
 01.01.2017
+01.01.2020
 
 Element
 Erlass
@@ -588,6 +600,7 @@ Titel 4
 § 13
 § 13 Abs. 1, a., 1.
 § 13 Abs. 1, a., 2.
+§ 1 Abs. 3
 
 Änderung
 Erstfassung
@@ -621,6 +634,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 K 1991 1409 | G 1991 137
@@ -654,3 +668,4 @@ G 2013 643
 G 2013 643
 G 2016-61
 G 2016-61
+G 2019-063
