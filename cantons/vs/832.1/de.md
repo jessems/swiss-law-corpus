@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.1"
 title: "Gesetz über die Krankenversicherung"
 lang: "de"
-version: "1996-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.1/versions/2141/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.1/versions/2744/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19097"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Krankenversicherung
 
-vom 22.06.1995 (Stand 01.01.1996)
+vom 22.06.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -71,6 +71,24 @@ verordnet:
 <sup>2</sup> Der Staatsrat bestimmt jährlich die Subventionen für die Kategorien von Versicherten aufgrund der durch die Versicherer festgehaltenen Prämien und unter Berücksichtigung eines regionalen Durchschnittes.
 
 <sup>3</sup> Die Subvention kann jedoch 100 Prozent der effektiven Prämie der obligatorischen Krankenpflegeversicherung nicht übersteigen.
+
+###### Art. 7a \* Einkommensgrenzen
+
+<sup>1</sup> Der Staatsrat legt die massgebenden mittleren Einkommen für alleinstehende Personen mit und ohne Kinder sowie für Paare mit und ohne Kinder fest.
+
+<sup>2</sup> Die Einkommensgrenzen, die Personen in bescheidenen wirtschaftlichen Verhältnissen Anspruch auf Verbilligungen für Krankenkassenprämien geben, dürfen nicht tiefer als 70 Prozent des massgebenden mittleren Einkommens gemäss Absatz 1 sein.
+
+<sup>3</sup> Die Einkommensgrenzen, die Anspruch auf Verbilligungen für Krankenkassenprämien von Kindern und jungen Erwachsenen in Ausbildung sowie von Familien mit unteren und mittleren Einkommen geben, entsprechen 100 Prozent des massgebenden mittleren Einkommens gemäss Absatz 1.
+
+###### Art. 7b \* Festsetzung der Prämienverbilligungen
+
+<sup>1</sup> Der Staatsrat setzt alljährlich die Verbilligungen für Krankenkassenprämien fest und berücksichtigt dabei, dass:
+
+- a) die unbezahlten Forderungen gemäss Artikel 64a des Bundesgesetzes über die Krankenversicherung übernommen werden;
+- b) die Empfänger von Ergänzungsleistungen der AHV/IV eine Verbilligung erhalten, die 100 Prozent der Richtprämie im Sinne von Artikel 10 des Bundesgesetzes über Ergänzungsleistungen entspricht;
+- c) die Sozialhilfebezüger eine Verbilligung erhalten, die 100 Prozent der Richtprämie entspricht.
+
+<sup>2</sup> Ungeachtet der in Absatz 1 vorgesehenen Ausgaben passt der Staatsrat alljährlich im Rahmen des Budgets unter Berücksichtigung der durchschnittlichen kantonalen Prämienentwicklung und der verfügbaren Finanzmittel die gesamten Mittelzuweisungen an die Prämienverbilligungen für die Haushalte mit unteren und mittleren Einkommen an.
 
 ###### Art. 8 Abstufung
 
@@ -154,6 +172,12 @@ verordnet:
 
 <sup>2</sup> Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes.
 
+# T1 Übergangsbestimmung der Änderung vom 12.03.2020 \*
+
+###### Art. T1 - 1 \*
+
+<sup>1</sup> Die Prämienverbilligungen für das Jahr 2020 dienen als Grundlage für die Anwendung von Artikel 7b Absatz 2.
+
 CSW RO/GS 1995 f 49, 166 | d 51, 170
 
 # Änderungstabelle - Nach Beschluss
@@ -161,9 +185,17 @@ CSW RO/GS 1995 f 49, 166 | d 51, 170
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 22.06.1995 | 01.01.1996 | Erlass | Erstfassung | RO/GS 1995 f 49, 166 \| d 51, 170 |
+| 12.03.2020 | 01.01.2020 | Art. 7a | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 7b | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Titel T1 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. T1 - 1 | eingefügt | RO/AGS 2020-065, 2020-066 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 22.06.1995 | 01.01.1996 | Erstfassung | RO/GS 1995 f 49, 166 \| d 51, 170 |
+| Art. 7a | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 7b | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Titel T1 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. T1 - 1 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
