@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/61067/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/61068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11550"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Einführungsgesetz zum Bundesgesetz über den
 Schutz der Gewässer
 (Kantonale Gewässerschutzverordnung, KGSchV)
-vom 23. September 1997 (Stand 1. Januar 2019)
+vom 23. September 1997 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz
@@ -32,7 +32,8 @@ aus.
 
 2
 
-Er legt mit seinem Entscheid über Wasserbauprojekte nach § 22b des Wasserbaugesetzes vom 30. Januar 19792 die notwendigen gewässerschutzrechtlichen Auflagen fest. *
+…*
+
 3
 
 Weitere Aufgaben des Regierungsrates sind im Gesetz und in den folgenden Bestimmungen festgehalten.
@@ -44,12 +45,10 @@ Das Bau-, Umwelt- und Wirtschaftsdepartement fördert und koordiniert die Zusamm
 1
 
 1
-2
 
 *
 
 SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 1997 311
@@ -60,18 +59,18 @@ Nr. 703
 
 2
 
-Es ermittelt nach den Vorgaben der Artikel 41a und 41b der eidgenössischen Gewässerschutzverordnung vom 28. Oktober 19983 (GSchV) die erforderliche Breite des Gewässerraums. Für die Festlegung des Gewässerraums in der Nutzungsplanung kann es
+Es ermittelt nach den Vorgaben der Artikel 41a und 41b der eidgenössischen Gewässerschutzverordnung vom 28. Oktober 19982 (GSchV) die erforderliche Breite des Gewässerraums. Für die Festlegung des Gewässerraums in der Nutzungsplanung kann es
 Richtlinien erlassen. *
 3
 
-Es legt bei seinem Entscheid über Wasserbauprojekte im vereinfachten Projektbewilligungsverfahren nach § 22c des Wasserbaugesetzes die notwendigen gewässerschutzrechtlichen Auflagen fest.
+…*
 
 § 3
 
-Dienststelle Umwelt und Energie4
+Dienststelle Umwelt und Energie3
 Die Dienststelle Umwelt und Energie ist die kantonale Gewässerschutzfachstelle im
 Sinn von Artikel 49 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer vom
-24. Januar 19915 (GSchG).
+24. Januar 19914 (GSchG).
 1
 
 2
@@ -103,12 +102,15 @@ Gewässer betreffen, zusammen.
 Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für
 den Vollzug des Gewässerschutzrechtes braucht; insbesondere
 a.
-die Dienststelle Lebensmittelkontrolle und Verbraucherschutz 6 die Untersuchungsergebnisse von Wasser- und Abwasserproben,
-
+die Dienststelle Lebensmittelkontrolle und Verbraucherschutz 5 die Untersuchungsergebnisse von Wasser- und Abwasserproben,
+b.
+die Gebäudeversicherung Luzern6 die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten,
+2
 3
-4
 
+4
 5
+
 6
 
 SR 814.201. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
@@ -119,17 +121,17 @@ Umweltschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
 SR 814.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde
 die Bezeichnung « Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde
+die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern»
+ersetzt.
 
 Nr. 703
+c.
 
 3
 
-die Gebäudeversicherung Luzern7 die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten,
 die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus
 dem landwirtschaftlichen Datenpool.
-
-b.
-c.
 
 § 7
 
@@ -179,22 +181,16 @@ Die Dienststelle Umwelt und Energie erhebt in Zusammenarbeit mit den kantonalen
 Behörden die für den Vollzug des Gewässerschutzes notwendigen Grundlagen. *
 1
 
-7
-
-Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde
-die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern»
-ersetzt.
-
-4
-
-Nr. 703
-
 2
 
 Sie überwacht die ober- und die unterirdischen Gewässer hinsichtlich des physikalischen, chemischen und biologischen Zustands.
 3
 
 Sie macht die Resultate der Erhebungen und der Überwachung in geeigneter Form allgemein zugänglich.
+
+4
+
+Nr. 703
 
 § 10
 
@@ -226,7 +222,7 @@ dazu in der Regel Grünzonen und Freihaltezonen aus.
 2
 
 Bei Fliessgewässern ist der Gewässerraum so festzulegen, dass dieser auf beiden Uferseiten gleich viel Land beansprucht. Von diesem Grundsatz kann abgewichen werden,
-wenn es die tatsächlichen oder die rechtlichen Verhältnisse entlang des Gewässers rechtfertigen.8 *
+wenn es die tatsächlichen oder die rechtlichen Verhältnisse entlang des Gewässers rechtfertigen.7 *
 
 § 11b *
 
@@ -236,18 +232,20 @@ nötig den baulichen Gegebenheiten an, soweit der Schutz vor Hochwasser gewährl
 ist.
 1
 
+2
+
+Als dicht überbaute Gebiete gelten insbesondere Gebiete, in denen im Sinn von Artikel 1 Absatz 2 abis des Bundesgesetzes über die Raumplanung vom 22. Juni 19798 die
+Siedlungsentwicklung nach innen gelenkt werden soll. *
+
+7
 8
 
 Eingefügt durch Änderung vom 10. Februar 2012, in Kraft seit dem 1. März 2012 (G 2012 64).
+SR 700
 
 Nr. 703
 
 5
-
-2
-
-Als dicht überbaute Gebiete gelten insbesondere Gebiete, in denen im Sinn von Artikel 1 Absatz 2 abis des Bundesgesetzes über die Raumplanung vom 22. Juni 19799 die
-Siedlungsentwicklung nach innen gelenkt werden soll. *
 
 § 11bbis *
 
@@ -276,40 +274,19 @@ Berg- oder Talgebiet zugeordnet sind.
 Als sehr kleine Fliessgewässer gelten Rinnsale im Sinn der amtlichen Vermessung. *
 1
 
+Vorbehalten bleiben die Vorschriften des Wasserbaugesetzes vom 17. Juni 20199 über
+die Abstände von Bauten und Anlagen zum Gewässer. *
 2
-
-Vorbehalten bleiben die Vorschriften des Wasserbaugesetzes über die Gewässerabstände.
 
 § 11d *
 
-Bauten und Anlagen im Gewässerraum
-
-Die Dienststelle Raum und Wirtschaft 10 ist zuständig für die Erteilung von Ausnahmebewilligungen im Sinn von Artikel 41c Absatz 1 GSchV.
-1
-
-2
-
-Soweit sie keiner Bewilligung nach den §§ 5 und 6 des Wasserbaugesetzes bedürfen,
-ist für Bauten und Anlagen nach Artikel 41c Absätze 1 und 2 GSchV die Stellungnahme
-der Dienststelle Raum und Wirtschaft einzuholen.
+…
 
 § 11e *
 
 Bewirtschaftung des Gewässerraums
 Die zulässige Bewirtschaftung des Gewässerraums richtet sich nach den Bestimmungen von Artikel 41c GSchV.
 1
-
-9
-10
-
-SR 700
-Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde
-die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch
-«Dienststelle Raum und Wirtschaft» ersetzt.
-
-6
-
-Nr. 703
 
 2
 
@@ -324,7 +301,16 @@ Natur- und Landschaftsschutzes entgegenstehen.
 Die Ausnahmebewilligung für die äusseren Korridore kann von der zuständigen Behörde entzogen oder angepasst werden, wenn
 a.
 sich die Gerinnesohlenbreite insbesondere infolge Hochwassers, Erosion oder eines Wasserbau- oder Revitalisierungsprojektes geändert hat,
+9
+
+SRL Nr. 760
+
+6
+
+Nr. 703
+
 b.
+
 nicht mehr gewährleistet ist, dass weder Dünger noch Pflanzenschutzmittel ins
 Gewässer gelangen können,
 c.
@@ -363,14 +349,7 @@ bei nicht verschmutztem Abwasser:
 1.
 bei oberflächlichen Versickerungen und Versickerungen über die belebte
 Humusschicht (Versickerungsmulden): die Gemeinde,
-1
-
-Nr. 703
-
-7
-
 2.
-
 bei unterirdischen Versickerungsanlagen (Versickerungsschächte): die
 Dienststelle Umwelt und Energie,
 3. * bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: das Geschäftsfeld Wirtschaft
@@ -380,6 +359,11 @@ in besonders gefährdeten Bereichen: die Dienststelle Umwelt und Energie.
 2
 Die Dienststelle Umwelt und Energie erlässt Richtlinien über die Versickerung von
 nicht verschmutztem Abwasser.
+1
+
+Nr. 703
+
+7
 
 4…*
 § 14 *
@@ -425,10 +409,6 @@ Gewässerschutzbereiche
 Die Dienststelle Umwelt und Energie teilt das Kantonsgebiet in Gewässerschutzbereiche ein und erstellt die Gewässerschutzkarten.
 1
 
-8
-
-Nr. 703
-
 2
 
 Die Karten sind laufend nachzutragen und können von Interessierten für das Kantonsgebiet in der Dienststelle Umwelt und Energie und für das Gemeindegebiet in den
@@ -444,6 +424,10 @@ Die Dienststelle Umwelt und Energie verfügt die Grundwasserschutzzonen, erläss
 dazugehörigen Nutzungsbeschränkungen und Schutzmassnahmen und trifft die weiteren
 Anordnungen nach § 12 Absatz 2 des kantonalen Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (EGGSchG).
 1
+
+8
+
+Nr. 703
 
 2
 
@@ -484,10 +468,6 @@ mit einem Antrag und dessen Begründung schriftlich bei der in der öffentlichen
 
 Der Regierungsrat scheidet das Grundwasserschutzareal aus, legt die notwendigen Nutzungsbeschränkungen fest und entscheidet über allfällige Einsprachen.
 
-Nr. 703
-
-9
-
 § 27
 
 Nutzungsplanung
@@ -506,7 +486,11 @@ sich direkt oder indirekt auf das Grundwasser auswirken können.
 
 Sie erteilt die gewässerschutzrechtliche Bewilligung gemäss Artikel 19 GSchG, falls
 dem Gesuch entsprochen werden kann, und legt die erforderlichen Auflagen und Bedingungen fest.
+
+Nr. 703
 3
+
+9
 
 …*
 
@@ -525,10 +509,11 @@ der Massnahmenplan sind der Dienststelle Umwelt und Energie zur Genehmigung einz
 
 § 30
 1
-2
 
 Reglement über die Siedlungsentwässerung
 Die Gemeinden haben ein Reglement über die Siedlungsentwässerung zu erlassen. *
+
+2
 
 Das Reglement über die Siedlungsentwässerung enthält mindestens
 a.
@@ -542,10 +527,6 @@ d.
 eine Liste der Stoffe, die nicht in die Kanalisation eingeleitet werden dürfen,
 e.
 die Regelung der Finanzierung der Siedlungsentwässerung nach dem Verursacherprinzip durch Erhebung von Gebühren und Beiträgen.
-
-10
-
-Nr. 703
 
 § 31 *
 
@@ -562,12 +543,17 @@ Abwasserleitungen sowie für Hausanschlüsse. *
 
 Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig
 sind, ordnen bei Bedarf die Sanierung der Anlagen an. *
+
+10
+
+Nr. 703
+
 4
 
 Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren
 nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das
-Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5
-des Planungs- und Baugesetzes vom 7. März 198911 und § 64 Absatz 3 der Planungsund Bauverordnung vom 27. November 200112 finden in diesem Fall sinngemäss Anwendung.
+Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 4
+des Planungs- und Baugesetzes vom 7. März 198910 und § 60 Absatz 1 der Planungsund Bauverordnung vom 29. Oktober 201311 finden in diesem Fall sinngemäss Anwendung. *
 
 § 32
 
@@ -599,10 +585,21 @@ b.
 entscheidet über die Zulassung von Abfalldünger,
 c.
 stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
+2
+Sie erarbeitet in ihrem Aufgabenbereich die notwendigen Merkblätter für den Vollzug.
+Sie hört dabei die Dienststelle Landwirtschaft und Wald sowie weitere interessierte Kreise an.
 1
 
+§ 34 *
+
+Aufgaben der Dienststelle Landwirtschaft und Wald
+Die Dienststelle Landwirtschaft und Wald
+a.
+führt die Düngerberatung zum Vollzug der Artikel 14 und 27 GSchG durch,
+1
+
+10
 11
-12
 
 SRL Nr. 735
 SRL Nr. 736
@@ -611,20 +608,10 @@ Nr. 703
 
 11
 
-2
-
-Sie erarbeitet in ihrem Aufgabenbereich die notwendigen Merkblätter für den Vollzug.
-Sie hört dabei die Dienststelle Landwirtschaft und Wald sowie weitere interessierte Kreise an.
-
-§ 34 *
-
-Aufgaben der Dienststelle Landwirtschaft und Wald
-Die Dienststelle Landwirtschaft und Wald
-a.
-führt die Düngerberatung zum Vollzug der Artikel 14 und 27 GSchG durch,
 b.
+
 kontrolliert die gemäss der Verordnung über landwirtschaftliche Begriffe und die
-Anerkennung von Betriebsformen vom 7. Dezember 199813 anerkannten Landwirtschaftsbetriebe auf die Einhaltung der maximal zulässigen Anzahl Düngergrossvieheinheiten (DGVE) pro Hektare,
+Anerkennung von Betriebsformen vom 7. Dezember 199812 anerkannten Landwirtschaftsbetriebe auf die Einhaltung der maximal zulässigen Anzahl Düngergrossvieheinheiten (DGVE) pro Hektare,
 c.
 setzt im Einzelfall die pro Hektare zulässigen DGVE herab, soweit Bodenbelastbarkeit, Höhenlage und topografische Verhältnisse dies erfordern,
 d.
@@ -648,13 +635,11 @@ k.
 kontrolliert die Funktionstüchtigkeit der Rauhfuttersilos,
 l.
 erlässt Sanierungsverfügungen,
-m.
-stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
+m. stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
 2
 Sie erarbeitet in ihrem Aufgabenbereich die notwendigen Merkblätter für den Vollzug.
 Sie hört dabei die Dienststelle Umwelt und Energie sowie weitere interessierte Kreise
 an.
-1
 
 § 35
 
@@ -662,12 +647,12 @@ Bodenschutz
 Die Dienststelle Umwelt und Energie vollzieht die Vorschriften über die Bodenbewirtschaftung und den Bodenschutz gemäss § 24 EGGSchG.
 1
 
-Vorbehalten bleiben die Tätigkeiten der Dienststelle Landwirtschaft und Wald 14 nach
+Vorbehalten bleiben die Tätigkeiten der Dienststelle Landwirtschaft und Wald 13 nach
 § 34.
 2
 
+12
 13
-14
 
 SR 910.91
 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
@@ -734,7 +719,7 @@ Nr. 703
 3
 
 Die Rückstellungen sind gemäss der vom Regierungsrat erlassenen Richtlinie zu bilden
-und ihre Bildung ist im Rahmen der Aufsicht gemäss § 102 Absatz 2 des Gemeindegesetzes15 periodisch zu prüfen. *
+und ihre Bildung ist im Rahmen der Aufsicht gemäss § 102 Absatz 2 des Gemeindegesetzes14 periodisch zu prüfen. *
 
 § 40
 
@@ -783,7 +768,7 @@ Datenpools die Betriebe mit Nutztierhaltung, welche Überbestände aufweisen. Li
 über einen meldepflichtigen Betrieb keine Betriebsstrukturdaten vor, sorgt die Dienststelle für deren Erhebung.
 1
 
-15
+14
 
 SRL Nr. 150
 
@@ -811,7 +796,7 @@ eingeleitet werden.
 § 44
 
 Aufhebung bisherigen Rechts
-Die Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (Kantonale Gewässerschutzverordnung) vom 18. Juli 1975 16 wird aufgehoben.
+Die Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (Kantonale Gewässerschutzverordnung) vom 18. Juli 1975 15 wird aufgehoben.
 1
 
 § 45
@@ -848,7 +833,7 @@ ohne Kantine
 1 EGW
 1 EGW
 
-16
+15
 
 G 1975 187 (SRL Nr. 703)
 
@@ -891,8 +876,10 @@ Nr. 703
 Element
 Erlass
 § 1 Abs. 2
+§ 1 Abs. 2
 §2
 § 2 Abs. 2
+§ 2 Abs. 3
 §4
 §5
 §6
@@ -908,6 +895,8 @@ Erlass
 § 11c
 § 11c Abs. 1, a.
 § 11c Abs. 1bis
+§ 11c Abs. 2
+§ 11d
 § 11d
 § 11e
 § 12
@@ -934,6 +923,7 @@ Titel 4
 § 31 Abs. 1, b.
 § 31 Abs. 2
 § 31 Abs. 3
+§ 31 Abs. 4
 § 33
 § 33 Abs. 1, a.
 § 34
@@ -944,16 +934,14 @@ Titel 4
 § 41 Abs. 1
 § 41 Abs. 2
 § 41 Abs. 2
-§ 41 Abs. 3
-§ 41 Abs. 4
-§ 42
-§ 43
 
 Beschlussdatum
 23.09.1997
 23.03.2004
+15.10.2019
 23.03.2004
 06.09.2011
+15.10.2019
 17.11.2000
 23.03.2004
 23.03.2004
@@ -969,7 +957,9 @@ Beschlussdatum
 06.09.2011
 04.07.2017
 04.07.2017
+15.10.2019
 06.09.2011
+15.10.2019
 11.12.2018
 23.03.2004
 20.11.2018
@@ -995,6 +985,7 @@ Beschlussdatum
 09.01.2018
 09.01.2018
 12.04.2011
+15.10.2019
 23.03.2004
 11.12.2007
 23.03.2004
@@ -1005,16 +996,14 @@ Beschlussdatum
 16.09.2003
 24.04.2007
 01.09.2015
-11.11.2003
-01.09.2015
-23.03.2004
-23.03.2004
 
 Inkrafttreten
 01.01.1998
 01.04.2004
+01.01.2020
 01.04.2004
 01.10.2011
+01.01.2020
 01.01.2001
 01.04.2004
 01.04.2004
@@ -1030,7 +1019,9 @@ Inkrafttreten
 01.10.2011
 01.08.2017
 01.08.2017
+01.01.2020
 01.10.2011
+01.01.2020
 01.01.2019
 01.04.2004
 01.01.2019
@@ -1056,6 +1047,7 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.05.2011
+01.01.2020
 01.04.2004
 01.01.2008
 01.04.2004
@@ -1066,34 +1058,34 @@ Inkrafttreten
 01.01.2004
 01.01.2008
 01.01.2016
-01.01.2004
-01.01.2016
-01.04.2004
-01.04.2004
 
 Änderung
 Erstfassung
 geändert
+aufgehoben
 geändert
 eingefügt
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1125,9 +1117,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -1135,8 +1124,10 @@ geändert
 Fundstelle G
 G 1997 311
 G 2004 166
+G 2019-044
 G 2004 166
 G 2011 267
+G 2019-044
 G 2000 348
 G 2004 166
 G 2004 166
@@ -1152,7 +1143,9 @@ G 2018-100
 G 2011 267
 G 2017-082
 G 2017-082
+G 2019-044
 G 2011 267
+G 2019-044
 G 2018-100
 G 2004 166
 G 2018-078
@@ -1178,6 +1171,7 @@ G 2018-006
 G 2018-006
 G 2018-006
 G 2011 148
+G 2019-044
 G 2004 166
 G 2007 445
 G 2004 166
@@ -1188,14 +1182,42 @@ G 2014 181
 G 2003 301
 G 2007 47
 G 2015 226
+
+Nr. 703
+Element
+§ 41 Abs. 3
+§ 41 Abs. 4
+§ 42
+§ 43
+
+17
+Beschlussdatum
+11.11.2003
+01.09.2015
+23.03.2004
+23.03.2004
+
+Inkrafttreten
+01.01.2004
+01.01.2016
+01.04.2004
+01.04.2004
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+
+Fundstelle G
 G 2003 354
 G 2015 226
 G 2004 166
 G 2004 166
 
-Nr. 703
+18
 
-17
+Nr. 703
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1258,6 +1280,7 @@ Beschlussdatum
 11.12.2018
 11.12.2018
 11.12.2018
+15.10.2019
 
 Inkrafttreten
 01.01.1998
@@ -1319,6 +1342,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 
 Element
 Erlass
@@ -1380,6 +1404,7 @@ Titel 4
 § 11b Abs. 2
 § 11bbis
 § 11e
+§ 1 Abs. 2
 
 Änderung
 Erstfassung
@@ -1441,6 +1466,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 
 Fundstelle G
 G 1997 311
@@ -1502,7 +1528,36 @@ G 2018-078
 G 2018-100
 G 2018-100
 G 2018-100
-
-18
+G 2019-044
 
 Nr. 703
+Beschlussdatum
+15.10.2019
+15.10.2019
+15.10.2019
+15.10.2019
+
+19
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+§ 2 Abs. 3
+§ 11c Abs. 2
+§ 11d
+§ 31 Abs. 4
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+Fundstelle G
+G 2019-044
+G 2019-044
+G 2019-044
+G 2019-044
