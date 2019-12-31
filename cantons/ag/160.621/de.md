@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "160.621"
 title: "Verordnung über die Weiterbildung des Personals"
 lang: "de"
-version: "2005-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/160.621/versions/531/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/160.621/versions/2782/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/695"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Weiterbildung des Personals
 
 (Weiterbildungsverordnung)
 
-Vom 22.09.2004 (Stand 01.01.2005)
+Vom 22.09.2004 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -50,7 +50,7 @@ beschliesst:
 
 ###### § 5 Angeordnete Weiterbildung
 
-<sup>1</sup> Bei Vorliegen betrieblicher Gründe können die Departemente, die Staatskanzlei sowie die Justizbehörden Weiterbildungen anordnen.
+<sup>1</sup> Bei Vorliegen betrieblicher Gründe können die Departemente, die Staatskanzlei sowie die Gerichte und die Justizverwaltung Weiterbildungen anordnen. \*
 
 <sup>2</sup> Betriebliche Gründe liegen vor bei:
 
@@ -68,11 +68,11 @@ beschliesst:
 
 ###### § 7 Bewilligungen
 
-<sup>1</sup> Vor Abschluss von Vereinbarungen über externe Weiterbildungen sowie interne, welche eine Verpflichtungszeit nach sich ziehen, hat die vorgesetzte Person beim zuständigen Departement, bei der Staatskanzlei beziehungsweise bei den Justizbehörden eine Bewilligung einzuholen.
+<sup>1</sup> Vor Abschluss von Vereinbarungen über externe Weiterbildungen sowie interne, welche eine Verpflichtungszeit nach sich ziehen, hat die vorgesetzte Person beim zuständigen Departement, bei der Staatskanzlei, bei den Gerichten beziehungsweise bei der Justizverwaltung eine Bewilligung einzuholen. \*
 
 ###### § 8 Controlling
 
-<sup>1</sup> Die Abteilung Personal und Organisation verfasst jährlich auf Grundlage der Informationen der Departemente, der Staatskanzlei sowie der Justizbehörden einen Bericht an den Regierungsrat über die Weiterbildung der Mitarbeitenden.
+<sup>1</sup> Human Resources Aargau (HR Aargau) verfasst jährlich auf Grundlage der Informationen der Departemente, der Staatskanzlei sowie der Gerichte und der Justizverwaltung einen Bericht an den Regierungsrat über die Weiterbildung der Mitarbeitenden. \*
 
 # 2. Weiterbildungskosten und Spesen
 
@@ -158,13 +158,13 @@ beschliesst:
 
 ###### § 19 Verzicht auf Rückerstattung
 
-<sup>1</sup> Bei Nichteinhalten der Verpflichtungszeit können das zuständige Departement, die Staatskanzlei beziehungsweise die Justizbehörden aus wichtigen Gründen auf die Rückerstattung ganz oder teilweise verzichten.
+<sup>1</sup> Bei Nichteinhalten der Verpflichtungszeit können das zuständige Departement, die Staatskanzlei, die Gerichte beziehungsweise die Justizverwaltung aus wichtigen Gründen auf die Rückerstattung ganz oder teilweise verzichten. \*
 
 <sup>2</sup> Wichtige Gründe sind insbesondere Beendigung von Anstellungsverhältnissen in gegenseitigem Einvernehmen oder infolge Invalidität oder Mutterschaft, Kündigungen im Sinne von § 10 Abs. 1 lit. a und b des Personalgesetzes, die unverschuldete Nichtwiederwahl von Beamtinnen und Beamten sowie die Beendigung des Arbeitsverhältnisses gemäss § 35 lit. a des Personalgesetzes.
 
 ###### § 20 Nichtbeenden einer Weiterbildung
 
-<sup>1</sup> Bei Abbruch der Weiterbildung oder bei Nichtbestehen der Abschluss- oder Diplomprüfung entscheiden das zuständige Departement, die Staatskanzlei beziehungsweise die Justizbehörden über die Rückerstattung.
+<sup>1</sup> Bei Abbruch der Weiterbildung oder bei Nichtbestehen der Abschluss- oder Diplomprüfung entscheiden das zuständige Departement, die Staatskanzlei, die Gerichte beziehungsweise die Justizverwaltung über die Rückerstattung. \*
 
 <sup>2</sup> Beim vollständigen oder teilweisen Verzicht auf die Rückerstattung entsteht für die Mitarbeitenden eine Verpflichtungszeit nach § 17 Abs. 1.
 
@@ -174,7 +174,7 @@ beschliesst:
 
 ###### § 22 Übernahme von Rückzahlungsverpflichtungen
 
-<sup>1</sup> Die Departemente, die Staatskanzlei sowie die Justizbehörden können bei Neuanstellungen die nachgewiesenen Rückerstattungskosten der Mitarbeitenden gegenüber dem ehemaligen Arbeitgeber vollständig oder teilweise übernehmen.
+<sup>1</sup> Die Departemente, die Staatskanzlei sowie die Gerichte und die Justizverwaltung können bei Neuanstellungen die nachgewiesenen Rückerstattungskosten der Mitarbeitenden gegenüber dem ehemaligen Arbeitgeber vollständig oder teilweise übernehmen. \*
 
 <sup>2</sup> Bei Übernahme von Rückzahlungsverpflichtungen ist § 17 Abs. 1 sinngemäss anwendbar.
 
@@ -182,7 +182,7 @@ beschliesst:
 
 ###### § 23 Bezahlter Urlaub für Prüfungsvorbereitungen
 
-<sup>1</sup> Für das Vorbereiten von Prüfungen können das zuständige Departement, die Staatskanzlei beziehungsweise die Justizbehörden Mitarbeitenden einen bezahlten Urlaub von bis zu zehn Tagen gewähren.
+<sup>1</sup> Für das Vorbereiten von Prüfungen können das zuständige Departement, die Staatskanzlei beziehungsweise die Gerichte und die Justizverwaltung Mitarbeitenden einen bezahlten Urlaub von bis zu zehn Tagen gewähren. \*
 
 <sup>2</sup> Bei Weiterbildungen, die einzig aus der Vorbereitung einer Prüfung bestehen, kann bezahlter Urlaub bis zu drei Monaten gewährt werden, soweit ein besonderes Interesse des Arbeitgebers besteht.
 
@@ -225,12 +225,26 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 22.09.2004 | 01.01.2005 | Erlass | Erstfassung | 2004 S. 226 |
+| 16.10.2019 | 01.01.2020 | § 5 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 7 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 8 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 19 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 20 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 22 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 23 Abs. 1 | geändert | 2019/7-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.09.2004 | 01.01.2005 | Erstfassung | 2004 S. 226 |
+| § 5 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 7 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 8 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 19 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 20 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 22 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 23 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 
 [^1]: SAR 165.100
 [^2]: SAR 165.130
