@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Ordinanza del DEFR del 15 novembre 2016 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA-DEFR)"
 short: "OIPSDA-DEFR"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DEFR
 sull’utilizzo di indicazioni di provenienza svizzere
 per le derrate alimentari
 (OIPSDA-DEFR)
-del 15 novembre 2016 (Stato 1° gennaio 2019)
+del 15 novembre 2016 (Stato 1° gennaio 2020)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 visti gli articoli 8 e 9 capoverso 1 dell’ordinanza del 2 settembre 20151 sull’utilizzo
@@ -143,10 +143,11 @@ per l’utilizzo in caramelle.
 2
 
 Nuovo testo giusta il n. I dell’O del DEFR del 1° giu. 2018 (RU 2018 2335). Aggiornato
-dal n. I dell’O del DEFR del 7 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4321).
+dai n. I delle O del DEFR del 7 nov. 2018 (RU 2018 4321) e del 19 nov. 2019, in vigore
+dal 1° gen. 2020 (RU 2019 4299).
 
-Utilizzo di indicazioni di provenienza svizzere
-per le derrate alimentari. O del DEFR
+Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari.
+O del DEFR
 
 232.112.11
 
@@ -205,8 +206,77 @@ Per l’utilizzo in prodotti di panetteria.
 
 31.12.2020
 
-Fecola di patate Fecola di patate, qualità alimentare. Per l’utilizzo in prodotti 31.12.2019
-di panetteria fine.
+Farina di grano
+tenero per
+alimenti a base
+di cereali
+
+Tenore di micotossine conformemente all’ordinanza del 16
+dicembre 20167 sui contaminanti (OCont) per alimenti a
+base di cereali e altri alimenti destinati ai lattanti e ai
+bambini nella prima infanzia.
+Per l’utilizzo negli alimenti a base di cereali destinati ai
+lattanti e ai bambini nella prima infanzia secondo il capitolo 2 sezione 3 dell’ordinanza del DFI del 16 dicembre
+20168 sulle derrate alimentari destinate alle persone con
+particolari esigenze nutrizionali (ODPPE).
+
+31.12.2020
+
+Farina di
+segale per
+alimenti a base
+di cereali
+
+Tenore di micotossine conformemente all’OCont per
+31.12.2020
+alimenti a base di cereali e altri alimenti destinati ai lattanti
+e ai bambini nella prima infanzia.
+Per l’utilizzo negli alimenti a base di cereali destinati ai
+lattanti e ai bambini nella prima infanzia secondo il capitolo
+2 sezione 3 dell’ODPPE.
+
+3
+4
+5
+6
+7
+8
+
+RS 817.022.104
+RS 817.024.1
+RU 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615, 2011
+6253, 2013 4919, 2014 405
+RS 817.022.17
+RS 817.022.15
+RS 817.022.104
+
+3
+
+232.112.11
+
+Prodotto naturale
+
+Proprietà industriale
+
+Specifica
+
+Termine
+dell’esclusione
+
+Farina di spelta Tenore di micotossine conformemente all’OCont per
+31.12.2020
+per alimenti a
+alimenti a base di cereali e altri alimenti destinati ai lattanti
+base di cereali e ai bambini nella prima infanzia.
+Per l’utilizzo negli alimenti a base di cereali destinati ai
+lattanti e ai bambini nella prima infanzia secondo il capitolo
+2 sezione 3 dell’ODPPE.
+Fecola di
+patate
+
+Fecola di patate, qualità alimentare.
+Per l’utilizzo in prodotti di panetteria fine.
+
 Fiocchi
 di biscotti
 croccanti
@@ -224,48 +294,19 @@ gelatina
 
 Gelatina commestibile da materie prime di bovino e suino
 conformemente agli articoli 11 e 12 dell’ordinanza del DFI
-del 16 dicembre 20167 sulle derrate alimentari di origine
+del 16 dicembre 20169 sulle derrate alimentari di origine
 animale (ODOA);
 resistenza del gel (Bloom): 100–270 g secondo gli Official
-Methods of Analysis of AOAC International del 20168;
+Methods of Analysis of AOAC International del 201610;
 per l’utilizzo in orsetti gommosi e altri prodotti gommosi
 con una percentuale di gelatina del 4–12 %.
-
-3
-4
-5
-6
-7
-8
-
-31.12.2020
-
-RS 817.022.104
-RS 817.024.1
-RU 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615, 2011
-6253, 2013 4919, 2014 405
-RS 817.022.17
-RS 817.022.108
-I metodi di analisi possono essere consultati previo pagamento sul sito Internet di AOAC
-International: www.aoac.org > Programs and Services > Publications > Official Methods
-of Analysis of AOAC INTERNATIONAL (OMA), 20th Edition (2016).
-
-3
-
-232.112.11
-
-Proprietà industriale
-
-Prodotto naturale
-
-Specifica
 
 Glassa in
 polvere, grasso
 vegetale
 
-Glassa in polvere composta di zucchero, sciroppo di
 31.12.2021
+Glassa in polvere composta di zucchero, sciroppo di
 glucosio, grasso vegetale, estratto di malto, panna in polvere,
 latte scremato in polvere, emulsionanti. Per l’utilizzo in
 prodotti di panetteria fine.
@@ -301,6 +342,29 @@ nonché farce in prodotti di panetteria.
 
 31.12.2020
 
+9
+10
+
+4
+
+31.12.2021
+
+31.12.2020
+
+RS 817.022.108
+I metodi di analisi possono essere consultati previo pagamento sul sito Internet di AOAC
+International: www.aoac.org > Programs and Services > Publications > Official Methods
+of Analysis of AOAC INTERNATIONAL (OMA), 20th Edition (2016).
+
+Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari.
+O del DEFR
+
+232.112.11
+
+Prodotto naturale
+
+Specifica
+
 Lattosio
 per alimenti
 speciali
@@ -308,8 +372,7 @@ speciali
 Lattosio anidro nella sostanza secca: min. 99 % m/m;
 31.12.2020
 tenore di residui di pesticidi: conformemente agli allegati
-9
-2, 3 e 4 dell’ordinanza del DFI del 16 dicembre 2016
+2, 3 e 4 dell’ordinanza del DFI del 16 dicembre 201611
 concernente i livelli massimi per i residui di antiparassitari
 nei o sui prodotti di origine vegetale e animale (OAOVA) e
 all’articolo 22 dell’ODPPE;
@@ -341,28 +404,7 @@ pezzettini: 45 %;
 per l’utilizzo nel gelato commestibile conformemente al
 capitolo 4 dell’ODOV.
 
-9
-
-4
-
-RS 817.021.23
-
-Termine
-dell’esclusione
-
 31.12.2021
-
-Utilizzo di indicazioni di provenienza svizzere
-per le derrate alimentari. O del DEFR
-
-232.112.11
-
-Prodotto naturale
-
-Specifica
-
-Termine
-dell’esclusione
 
 Proteina del
 siero di latte in
@@ -411,6 +453,26 @@ prodotti di cioccolato.
 
 31.12.2021
 
+11
+
+Termine
+dell’esclusione
+
+RS 817.021.23
+
+5
+
+232.112.11
+
+Proprietà industriale
+
+Prodotto naturale
+
+Specifica
+
+Termine
+dell’esclusione
+
 Siero di latte
 in polvere,
 tenore di proteine min. 10–
@@ -442,19 +504,6 @@ aceto
 
 31.12.2020
 
-5
-
-232.112.11
-
-Proprietà industriale
-
-Prodotto naturale
-
-Specifica
-
-Termine
-dell’esclusione
-
 Vino industriale per la
 produzione di
 preparati
@@ -472,7 +521,7 @@ da barbabietole
 da zucchero
 
 Zucchero cristallizzato prodotto giusta l’ordinanza del 22
-settembre 199710 sull’agricoltura biologica da barbabietole
+settembre 199712 sull’agricoltura biologica da barbabietole
 da zucchero, per l’utilizzo in prodotti ottenuti giusta
 l’ordinanza sull’agricoltura biologica.
 
@@ -491,18 +540,18 @@ per l’utilizzo in masse di cioccolato al latte chiare.
 
 31.12.2020
 
-10
+12
 
 6
 
 RS 910.18
 
-Utilizzo di indicazioni di provenienza svizzere
-per le derrate alimentari. O del DEFR
+Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari.
+O del DEFR
 
 232.112.11
 
-Allegato 211
+Allegato 213
 (art. 2)
 
 Prodotti naturali non disponibili in Svizzera per determinati
@@ -581,7 +630,7 @@ dietetici a fini medici
 speciali conformemente
 ai capitoli 2 e 3
 dell’ordinanza del DFI
-del 16 dicembre 201612
+del 16 dicembre 201614
 sulle derrate alimentari
 destinate alle persone
 con particolari esigenze
@@ -593,7 +642,7 @@ sostanza secca;
 tenore di residui: conformemente
 agli allegati 2, 3 e 4
 dell’ordinanza del DFI del 16
-dicembre 201613 concernente i
+dicembre 201615 concernente i
 livelli massimi per i residui di
 antiparassitari nei o sui prodotti
 di origine vegetale e animale
@@ -601,14 +650,14 @@ di origine vegetale e animale
 dell’ODPPE;
 criteri microbiologici: conformemente all’allegato 1
 dell’ordinanza del DFI del 16
-dicembre 201614 sui requisiti
+dicembre 201616 sui requisiti
 igienici (ORI).
 
 31.12.2022
 
-11
-12
 13
+14
+15
 
 Nuovo testo giusta il n. I dell’O del DEFR del 1° giu. 2018, in vigore dal 1° gen. 2019
 (RU 2018 2335).
@@ -683,7 +732,7 @@ industriale nelle derrate
 alimentari.
 
 Miele conformemente all’articolo 96 dell’ordinanza del DFI
-del 16 dicembre 201615 sulle
+del 16 dicembre 201617 sulle
 derrate alimentari di origine
 animale (ODOA);
 consistenza e sapore omogenei;
@@ -743,16 +792,16 @@ base di albume.
 Albume in polvere, uovo intero in 31.12.2022
 polvere e tuorlo d’uovo in polvere
 
-14
-15
+16
+17
 
 8
 
 RS 817.024.1
 RS 817.022.108
 
-Utilizzo di indicazioni di provenienza svizzere
-per le derrate alimentari. O del DEFR
+Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari.
+O del DEFR
 
 232.112.11
 
