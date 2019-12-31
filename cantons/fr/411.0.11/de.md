@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2019-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/6105/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/6114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement zum Gesetz über die obligatorische Schule
 
 (SchR)
 
-vom 19.04.2016 (Fassung in Kraft getreten am 01.08.2019)
+vom 19.04.2016 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -1338,17 +1338,17 @@ beschliesst:
 
 # 8 Finanzierung der Schule
 
-###### Art. 133 Kosten der Lehrmittel (Art. 22 Abs. 2, 66 Abs. 2 und 71 Abs. 2 SchG)
+###### Art. 133 Kosten der Lehrmittel und des übrigen Schulmaterials (Art. 22 Abs. 2, 66 Abs. 2 und 71 Abs. 2 SchG)
 
-<sup>1</sup> Die Direktion erstellt jährlich die Liste der anerkannten Lehrmittel.
+<sup>1</sup> Die Direktion erstellt jährlich für die jeweilige Unterrichtsstufe die Liste der anerkannten Lehrmittel und des Schulmaterials.
 
-<sup>2</sup> Die Schulen bestellen die anerkannten Lehrmittel bei der kantonalen Lehrmittelverwaltung und kontrollieren die Lieferungen.
+<sup>2</sup> Die Schulen bestellen das Material bei der kantonalen Lehrmittelverwaltung und kontrollieren die Lieferungen. Spezifische Materialien für bestimmte gestalterische Aktivitäten oder für den Hauswirtschaftsunterricht können sie in den örtlichen Geschäften beziehen, wenn diese nicht bei der kantonalen Lehrmittelverwaltung erhältlich sind.
 
-<sup>3</sup> Die Direktion vergütet der kantonalen Lehrmittelverwaltung den pro Schülerin oder Schüler festgelegten Pauschalbetrag.
+<sup>3</sup> Die Direktion überweist der kantonalen Lehrmittelverwaltung den pro Schülerin oder Schüler anerkannten Pauschalbetrag. Die in lokalen Geschäften getätigten und von den Schulleitungen validierten Einkäufe werden nach den von der Direktion festgelegten Modalitäten übernommen.
 
 <sup>4</sup> Auf ein vorab begründetes Gesuch der Schulleitungen hin können die Gemeinden den Teil, der diesen Pauschalbetrag übersteigt, oder die Kosten der nicht anerkannten Lehrmittel übernehmen.
 
-<sup>5</sup> Die Lehrmittel können den Eltern in Rechnung gestellt werden, wenn ihr Kind sie verliert oder nicht mit der üblichen Sorgfalt behandelt.
+<sup>5</sup> Die Lehrmittel und das Schulmaterial können den Eltern in Rechnung gestellt werden, wenn ihr Kind sie verliert oder nicht mit der üblichen Sorgfalt behandelt.
 
 ###### Art. 134 Lohnkosten der Lehrpersonen und des sozialpädagogischen Personals (Art. 67 Abs. 1 Bst. a, b und c und 72 Abs. 1 Bst. a, b und c SchG)
 
@@ -1650,6 +1650,11 @@ beschliesst:
 | 24.09.2019 | Art. 108 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
 | 24.09.2019 | Art. 108 Abs. 4 | eingefügt | 01.08.2019 | 2019_075 |
 | 24.09.2019 | Art. 127 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 133 | Titel geändert | 01.01.2020 | 2019_075 |
+| 24.09.2019 | Art. 133 Abs. 1 | geändert | 01.01.2020 | 2019_075 |
+| 24.09.2019 | Art. 133 Abs. 2 | geändert | 01.01.2020 | 2019_075 |
+| 24.09.2019 | Art. 133 Abs. 3 | geändert | 01.01.2020 | 2019_075 |
+| 24.09.2019 | Art. 133 Abs. 5 | geändert | 01.01.2020 | 2019_075 |
 | 24.09.2019 | Art. 139 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
 | 24.09.2019 | Art. 139 Abs. 1, a) | geändert | 01.08.2019 | 2019_075 |
 
@@ -1726,6 +1731,11 @@ beschliesst:
 | Art. 108 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 108 Abs. 4 | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 127 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 133 | Titel geändert | 24.09.2019 | 01.01.2020 | 2019_075 |
+| Art. 133 Abs. 1 | geändert | 24.09.2019 | 01.01.2020 | 2019_075 |
+| Art. 133 Abs. 2 | geändert | 24.09.2019 | 01.01.2020 | 2019_075 |
+| Art. 133 Abs. 3 | geändert | 24.09.2019 | 01.01.2020 | 2019_075 |
+| Art. 133 Abs. 5 | geändert | 24.09.2019 | 01.01.2020 | 2019_075 |
 | Art. 139 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 139 Abs. 1, a) | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 157 Abs. 1 | geändert | 18.12.2018 | 01.01.2019 | 2018_127 |
