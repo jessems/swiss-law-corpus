@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.12"
 title: "Besoldungsverordnung für die gerichtlichen Organe"
 lang: "de"
-version: "2019-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/145.12/versions/1266/show_as_json"
+version: "2020-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.12/versions/1334/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Besoldungsverordnung<br>für die gerichtlichen Organe
 
-vom 13.09.2010 (Stand 01.06.2019)
+vom 13.09.2010 (Stand 01.01.2020)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -42,6 +42,10 @@ beschliesst:
 Für Stellvertreterarbeiten ohne Verfahrensabschluss steht dem Vermittler oder der Vermittlerin eine Entschädigung von Fr. 45.– pro Stunde zu.
 
 <sup>2</sup> Die Grundentschädigung wird am Ende eines Quartals, die Fallpauschalen werden am Jahresende ausbezahlt.
+
+###### Art. 3a \* Präsidium Schlichtungsstelle für Miete und nichtlandwirtschaftliche Pacht
+
+<sup>1</sup> Die jährliche Grundentschädigung für den Präsidenten oder die Präsidentin der Schlichtungsstelle für Miete und nichtlandwirtschaftliche Pacht beträgt Fr. 3'000.–.
 
 ###### Art. 4 Präsident oder Präsidentin, Vizepräsidenten und Vizepräsidentinnen des Kantonsgerichtes
 
@@ -118,9 +122,9 @@ des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^6]
 
 <sup>2</sup> Der Stundenansatz beträgt Fr. 100.– (exkl. allfällige MWST).
 
-###### Art. 10 Anpassung an veränderte Lebenskosten
+###### Art. 10 Anpassung an veränderte Lebenshaltungskosten \*
 
-<sup>1</sup> Die Entschädigungen gemäss Art. 3 und 7–9 werden vom zuständigen Organ des Kantonsrates regelmässig überprüft. Es erstattet dem Kantonsrat Bericht und stellt bei Bedarf Antrag. \*
+<sup>1</sup> Die Entschädigungen gemäss Art. 3 und 7–9 werden vom zuständigen Organ des Kantonsrates in Bezug auf die Anpassung an veränderte Lebenshaltungskosten regelmässig überprüft. Es erstattet dem Kantonsrat Bericht und stellt bei Bedarf Antrag. \*
 
 # (4.) IV. Schlussbestimmungen
 
@@ -152,6 +156,9 @@ Lf. Nr. / Abl. 1174
 | 04.06.2012 | 01.07.2012 | Art. 3 Abs. 1<sup>bis</sup> | eingefügt | 1222 / 2012, S. 703 |
 | 24.09.2018 | 01.06.2019 | Art. 6 Abs. 2 | geändert | 1368 / 2018, S. 1357 |
 | 24.09.2018 | 01.06.2019 | Art. 10 Abs. 1 | geändert | 1368 / 2018, S. 1357 |
+| 02.11.2020 | 01.01.2020 | Art. 3a | eingefügt | 1408 / 06.11.2020 |
+| 02.11.2020 | 01.01.2020 | Art. 10 | Titel geändert | 1408 / 06.11.2020 |
+| 02.11.2020 | 01.01.2020 | Art. 10 Abs. 1 | geändert | 1408 / 06.11.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -163,8 +170,11 @@ Lf. Nr. / Abl. 1174
 | Art. 3 Abs. 1, b) | 04.06.2012 | 01.07.2012 | aufgehoben | 1222 / 2012, S. 703 |
 | Art. 3 Abs. 1, c) | 04.06.2012 | 01.07.2012 | aufgehoben | 1222 / 2012, S. 703 |
 | Art. 3 Abs. 1<sup>bis</sup> | 04.06.2012 | 01.07.2012 | eingefügt | 1222 / 2012, S. 703 |
+| Art. 3a | 02.11.2020 | 01.01.2020 | eingefügt | 1408 / 06.11.2020 |
 | Art. 6 Abs. 2 | 24.09.2018 | 01.06.2019 | geändert | 1368 / 2018, S. 1357 |
+| Art. 10 | 02.11.2020 | 01.01.2020 | Titel geändert | 1408 / 06.11.2020 |
 | Art. 10 Abs. 1 | 24.09.2018 | 01.06.2019 | geändert | 1368 / 2018, S. 1357 |
+| Art. 10 Abs. 1 | 02.11.2020 | 01.01.2020 | geändert | 1408 / 06.11.2020 |
 
 [^1]: KV (bGS 111.1)
 [^2]: PG (bGS 142.21)
