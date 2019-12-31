@@ -4,32 +4,33 @@ sr: "412.105.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/269"
 title: "Ordonnance du SEFRI du 11 mai 2015 sur le registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes de la formation professionnelle"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/269/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-269-20190701-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/269/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-269-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.105.12
 Ordonnance du SEFRI
-sur le registre des diplômes de la formation professionnelle classés
-dans le cadre national des certifications pour les diplômes de la
-formation professionnelle
-du 11 mai 2015 (Etat le 1er juillet 2019)
+sur le registre des diplômes de la formation professionnelle
+classés dans le cadre national des certifications pour les
+diplômes de la formation professionnelle
+du 11 mai 2015 (Etat le 1er janvier 2020)
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
-vu l’art. 8 de l’ordonnance du 27 août 2014 sur le cadre national des certifications pour les
-diplômes de la formation professionnelle (O-CNC-FPr)1,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
+vu l’art. 8 de l’ordonnance du 27 août 2014 sur le cadre national des certifications
+pour les diplômes de la formation professionnelle (O-CNC-FPr)1,
 arrête:
 
 Art. 1
 
 Champ d’application
 
-1 La présente ordonnance comprend les registres des diplômes de la formation professionnelle
+1 La présente ordonnance comprend les registres des diplômes de la formation pro-
 
-initiale, de la formation professionnelle supérieure et de la formation des responsables de la
-formation professionnelle classés selon le cadre national des certifications pour les diplômes de
-la formation professionnelle, avec les titres ou diplômes respectifs.
+fessionnelle initiale, de la formation professionnelle supérieure et de la formation des
+responsables de la formation professionnelle classés selon le cadre national des
+certifications pour les diplômes de la formation professionnelle, avec les titres ou
+diplômes respectifs.
 2 Les registres figurent en annexe.
 
 Art. 2
@@ -67,11 +68,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Acousticienne en systèmes auditifs
 CFC /
@@ -134,7 +136,7 @@ Operatore di edifici e infrastrutture AFC
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du SEFRI du 27 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1657).
+Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4111).
 
 Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
 de la formation professionnelle. O du SEFRI
@@ -151,11 +153,12 @@ Titolo protetto (f/m)
 
 412.105.12
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Agente de propreté AFP /
 Agent de propreté AFP
@@ -238,10 +241,10 @@ Agent relation client CFC
 Fachfrau Kundendialog EFZ /
 Fachmann Kundendialog EFZ
 
-Operatrice per la comunicazione con la
-clientela AFC /
-Operatore per la comunicazione con la
-clientela AFC
+Operatrice per la comunicazione con
+la clientela AFC /
+Operatore per la comunicazione con
+la clientela AFC
 
 76501
 
@@ -261,11 +264,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Agente technique des matières synthétiques CFC /
 Agent technique des matières synthétiques CFC
@@ -338,10 +342,10 @@ Aide en soins et accompagnement AFP / 3
 Aide en soins et accompagnement AFP
 
 Assistentin Gesundheit und Soziales
-EBA / Assistent Gesundheit und Soziales EBA
-
 Addetta alle cure sociosanitarie CFP /
+EBA /
 Addetto alle cure sociosanitarie CFP
+Assistent Gesundheit und Soziales EBA
 
 Agriculture
 Agropraticienne AFP /
@@ -378,11 +382,12 @@ Titolo protetto (f/m)
 
 412.105.12
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Aide en technique du bâtiment AFP /
 Aide en technique du bâtiment AFP
@@ -496,11 +501,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Aide-plâtrière AFP /
 Aide-plâtrier AFP
@@ -591,13 +597,16 @@ Artigiano del cuoio e dei tessili AFC
 
 36504
 
-Assistante de bureau AFP / Assistant de bureau AFP
+Assistante de bureau AFP /
+Assistant de bureau AFP
 
 3
 
-Büroassistentin EBA / Büroassistent EBA
+Büroassistentin EBA /
+Büroassistent EBA
 
-Assistente d’ufficio CFP / Assistente d’ufficio CFP
+Assistente d’ufficio CFP /
+Assistente d’ufficio CFP
 
 68103
 
@@ -631,11 +640,12 @@ Titolo protetto (f/m)
 
 412.105.12
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Assistante du commerce de détail AFP / 3
 Assistant du commerce de détail AFP
@@ -664,11 +674,8 @@ Assistente di manutenzione per automobili CFP
 Assistante en médecine vétérinaire CFC / 4
 Assistant en médecine vétérinaire CFC
 
-Tiermedizinische Praxisassistentin
-EFZ /
+Tiermedizinische Praxisassistentin EFZ/ Assistente di studio veterinario AFC /
 Tiermedizinischer Praxisassistent EFZ
-
-Assistente di studio veterinario AFC /
 Assistente di studio veterinario AFC
 
 Assistante en médias imprimés AFP /
@@ -676,22 +683,29 @@ Assistant en médias imprimés AFP
 
 3
 
-Printmedienpraktikerin EBA / Printmedienpraktiker EBA
+Printmedienpraktikerin EBA /
+Printmedienpraktiker EBA
 
 Assistente alla stampa e all’allestimento 35316
-CFP / Assistente alla stampa e all’allestimento CFP
+CFP /
+Assistente alla stampa e all’allestimento
+CFP
 
-Assistante en pharmacie CFC / Assistant en pharmacie CFC
+Assistante en pharmacie CFC /
+Assistant en pharmacie CFC
 
 4
 
-Pharma-Assistentin EFZ / Pharma-Assistent EFZ
+Pharma-Assistentin EFZ /
+Pharma-Assistent EFZ
 
-Assistente di farmacia AFC / Assistente di farmacia AFC
+Assistente di farmacia AFC /
+Assistente di farmacia AFC
 
 70610
 
-Assistante en podologie CFC / Assistant en podologie CFC
+Assistante en podologie CFC /
+Assistant en podologie CFC
 
 4
 
@@ -740,21 +754,23 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
-Assistante en soins et santé communautaire CFC / Assistant en soins et santé
-communautaire CFC
+Assistante en soins et santé communautaire CFC /
+Assistant en soins et santé communautaire CFC
 
 4
 
 Fachfrau Gesundheit EFZ /
 Fachmann Gesundheit EFZ
 
-Operatrice sociosanitaria AFC / Operatore sociosanitario AFC
+Operatrice sociosanitaria AFC /
+Operatore sociosanitario AFC
 
 86911
 
@@ -829,10 +845,10 @@ Assistant-constructeur de sols industriels et de chapes AFP
 Industrie- und Unterlagsbodenbaupraktikerin EBA /
 Industrie- und Unterlagsbodenbaupraktiker EBA
 
-Addetta alla costruzione di sottofondi e
-pavimenti industriali CFP /
-Addetto alla costruzione di sottofondi e
-pavimenti industriali CFP
+Addetta alla costruzione di sottofondi
+e pavimenti industriali CFP /
+Addetto alla costruzione di sottofondi
+e pavimenti industriali CFP
 
 51424
 
@@ -855,11 +871,12 @@ Titolo protetto (f/m)
 
 412.105.12
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Assistante-constructrice de voies ferrées 3
 AFP /
@@ -992,11 +1009,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Carrossière-tôlière CFC /
 Carrossier-tôlier CFC
@@ -1145,11 +1163,12 @@ Titolo protetto (f/m)
 
 412.105.12
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Constructrice d’éléments en béton
 préfabriqués CFC /
@@ -1270,11 +1289,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Constructrice métallique CFC /
 Constructeur métallique CFC
@@ -1349,7 +1369,8 @@ Courtepointier CFC
 
 4
 
-Wohntextilgestalterin EFZ / Wohntextilgestalter EFZ
+Wohntextilgestalterin EFZ /
+Wohntextilgestalter EFZ
 
 Decoratrice tessile AFC /
 Decoratore tessile AFC
@@ -1412,11 +1433,12 @@ Titolo protetto (f/m)
 
 412.105.12
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Créatrice de tissu CFC /
 Créateur de tissu CFC
@@ -1457,67 +1479,74 @@ Cuoco AFC
 
 79007
 
-Cuisinière en diététique CFC / Cuisinier en diététique CFC
+Cuisinière en diététique CFC /
+Cuisinier en diététique CFC
 
 4
 
 Diätköchin EFZ /
 Diätkoch EFZ
 
-Cuoca in dietetica AFC / Cuoco in dietetica AFC
+Cuoca in dietetica AFC /
+Cuoco in dietetica AFC
 
 79004
 
-Dessinatrice en construction microtechnique CFC /
-Dessinateur en construction microtechnique CFC
+Dessinatrice CFC
+Dessinateur CFC
 
 4
 
-Mikrozeichnerin EFZ /
-Mikrozeichner EFZ
+Zeichnerin EFZ /
+Zeichner EFZ
 
-Disegnatrice in microtecnica AFC /
-Disegnatore in microtecnica AFC
+Disegnatrice AFC
+Disegnatore AFC
 
-65022
+64008
 
-Stanzwerkzeuge / Giessformen
+Architektur
 
-Stampi / forme
+Architettura
 
-Mikrozeichnerin EFZ /
-Mikrozeichner EFZ
+Zeichnerin EFZ /
+Zeichner EFZ
 
-Disegnatrice in microtecnica AFC /
-Disegnatore in microtecnica AFC
+Disegnatrice AFC
+Disegnatore AFC
 
-Prototypen
+Ingenieurbau
 
-Prototipo
+Ingegneria civile
 
-Metallbaukonstrukteurin EFZ /
-Metallbaukonstrukteur EFZ
+Zeichnerin EFZ /
+Zeichner EFZ
 
-Disegnatrice-metalcostruttrice AFC /
-Disegnatore-metalcostruttore AFC
+Disegnatrice AFC
+Disegnatore AFC
 
-Étampes / moules
-Dessinatrice en construction microtechnique CFC /
-Dessinateur en construction microtechnique CFC
+Innenarchitektur
+
+architettura d’interni
+
+Architecture
+Dessinatrice CFC
+Dessinateur CFC
 
 4
 
-65023
-
-Prototype
-Dessinatrice-constructrice sur métal
-4
-CFC /
-Dessinateur-constructeur sur métal CFC
+Génie civil
+Dessinatrice CFC
+Dessinateur CFC
+Architecture d’intérieur
 
 13
 
-64404
+4
+
+64009
+
+64010
 
 412.105.12
 
@@ -1533,16 +1562,73 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
+
+Dessinatrice CFC
+Dessinateur CFC
+
+4
+
+Zeichnerin EFZ /
+Zeichner EFZ
+
+Disegnatrice AFC
+Disegnatore AFC
+
+Landschaftsarchitektur
+
+architettura del paesaggio
+
+Zeichnerin EFZ /
+Zeichner EFZ
+
+Disegnatrice AFC
+Disegnatore AFC
+
+Raumplanung
+
+pianificazione del territorio
+
+Mikrozeichnerin EFZ /
+Mikrozeichner EFZ
+
+Disegnatrice in microtecnica AFC /
+Disegnatore in microtecnica AFC
+
+Stanzwerkzeuge / Giessformen
+
+Stampi / forme
+
+Mikrozeichnerin EFZ /
+Mikrozeichner EFZ
+
+Disegnatrice in microtecnica AFC /
+Disegnatore in microtecnica AFC
+
+Prototypen
+
+Prototipo
+
+Dessinatrice-constructrice sur métal
+4
+CFC /
+Dessinateur-constructeur sur métal CFC
+
+Metallbaukonstrukteurin EFZ /
+Metallbaukonstrukteur EFZ
+
+Disegnatrice-metalcostruttrice AFC /
+Disegnatore-metalcostruttore AFC
+
+64404
 
 Doreuse-encadreuse CFC /
 Doreur-encadreur CFC
-
-4
 
 Vergolderin-Einrahmerin EFZ /
 Vergolder-Einrahmer EFZ
@@ -1552,18 +1638,90 @@ Doratore corniciaio AFC
 
 31604
 
+Architecture paysagère
+Dessinatrice CFC
+Dessinateur CFC
+
+4
+
+Planification du territoire
+Dessinatrice en construction microtechnique CFC /
+Dessinateur en construction microtechnique CFC
+
+4
+
+64011
+
+64012
+
+65022
+
+Étampes / moules
+Dessinatrice en construction microtechnique CFC /
+Dessinateur en construction microtechnique CFC
+
+4
+
+65023
+
+Prototype
+
+14
+
+4
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+N° profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Ébéniste CFC / Menuisière CFC /
 Ébéniste CFC / Menuisier CFC
 
 4
+
+Menuiserie
+Ébéniste CFC / Menuisière CFC /
+Ébéniste CFC / Menuisier CFC
+
+4
+
+Ébénisterie
+Ébéniste CFC / Menuisière CFC /
+Ébéniste CFC / Menuisier CFC
+
+4
+
+Fabrication de ski
+Ébéniste CFC / Menuisière CFC /
+Ébéniste CFC / Menuisier CFC
+
+4
+
+Charronnage
 
 Schreinerin EFZ /
 Schreiner EFZ
 
 Falegname AFC /
 Falegname AFC
-
-30515
 
 Bau/Fenster
 
@@ -1599,25 +1757,7 @@ Wagner
 
 Falegname da carri
 
-Menuiserie
-Ébéniste CFC / Menuisière CFC /
-Ébéniste CFC / Menuisier CFC
-
-4
-
-Ébénisterie
-Ébéniste CFC / Menuisière CFC /
-Ébéniste CFC / Menuisier CFC
-
-4
-
-Fabrication de ski
-Ébéniste CFC / Menuisière CFC /
-Ébéniste CFC / Menuisier CFC
-
-4
-
-Charronnage
+30515
 
 30514
 
@@ -1651,29 +1791,6 @@ Elettricista di montaggio AFC
 
 47419
 
-14
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession/
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
 Électricienne de réseau CFC /
 Électricien de réseau CFC
 
@@ -1686,6 +1803,29 @@ Elettricista per reti di distribuzione
 47417
 AFC /
 Elettricista per reti di distribuzione AFC
+
+15
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+N° profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Électronicienne en multimédia CFC /
 Électronicien en multimédia CFC
@@ -1710,14 +1850,16 @@ Addetta operatrice di edifici e infrastrut- 80201
 ture CFP /
 Addetto operatore di edifici e infrastrutture CFP
 
-Employée de commerce CFC / Employé de commerce CFC
+Employée de commerce CFC /
+Employé de commerce CFC
 
 4
 
 Kauffrau EFZ /
 Kaufmann EFZ
 
-Impiegata di commercio AFC / Impiegato di commercio AFC
+Impiegata di commercio AFC /
+Impiegato di commercio AFC
 
 Basis-Grundbildung
 
@@ -1726,7 +1868,8 @@ Formazione di base
 Kauffrau EFZ /
 Kaufmann EFZ
 
-Impiegata di commercio AFC / Impiegato di commercio AFC
+Impiegata di commercio AFC /
+Impiegato di commercio AFC
 
 Formation initiale élargie
 
@@ -1749,22 +1892,39 @@ fune CFP
 
 56503
 
-Employée en cuisine AFP / Employé en cuisine AFP
+Employée en cuisine AFP /
+Employé en cuisine AFP
 
-Küchenangestellte EBA / Küchenangestellter EBA
+3
 
-Addetta di cucina CFP / Addetto di cucina CFP
+Küchenangestellte EBA /
+Küchenangestellter EBA
+
+Addetta di cucina CFP /
+Addetto di cucina CFP
 
 79022
 
-Formation initiale de base
-Employée de commerce CFC / Employé de commerce CFC
-
-15
-
-4
+Employée en hôtellerie AFP /
+Employé en hôtellerie AFP
 
 3
+
+Hotellerieangestellte EBA /
+Hotellerieangestellter EBA
+
+Addetta d’albergo CFP /
+Addetto d’albergo CFP
+
+78420
+
+Formation initiale de base
+Employée de commerce CFC /
+Employé de commerce CFC
+
+16
+
+4
 
 47006
 
@@ -1772,9 +1932,8 @@ Employée de commerce CFC / Employé de commerce CFC
 
 68600
 
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -1786,21 +1945,14 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+412.105.12
+
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
-
-Employée en hôtellerie AFP / Employé en hôtellerie AFP
-
-3
-
-Hotellerieangestellte EBA / Hotellerieangestellter EBA
-
-Addetta d’albergo CFP / Addetto d’albergo CFP
-
-78420
+optional /
+facoltativo
 
 Employée en industrie laitière AFP /
 Employé en industrie laitière AFP
@@ -1828,13 +1980,16 @@ Addetto d’economia domestica CFP
 
 79616
 
-Employée en restauration AFP / Employé en restauration AFP
+Employée en restauration AFP /
+Employé en restauration AFP
 
 3
 
-Restaurationsangestellte EBA / Restaurationsangestellter EBA
+Restaurationsangestellte EBA /
+Restaurationsangestellter EBA
 
-Addetta di ristorazione CFP / Addetto di ristorazione CFP
+Addetta di ristorazione CFP /
+Addetto di ristorazione CFP
 
 79023
 
@@ -1895,10 +2050,11 @@ Fabbricazione di strumenti a fiato
 
 Facture d’instruments à vent
 
-16
+17
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -1910,13 +2066,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Factrice d’instruments de musique
 CFC /
@@ -2013,11 +2168,10 @@ Fiorista CFP
 
 17205
 
-17
+18
 
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -2029,11 +2183,14 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+412.105.12
+
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Fleuriste CFC /
 Fleuriste CFC
@@ -2145,10 +2302,11 @@ Impiegato d’economia domestica AFC
 
 79615
 
-18
+19
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -2160,13 +2318,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Graveuse CFC /
 Graveur CFC
@@ -2288,11 +2445,10 @@ Installatore di impianti sanitari AFC
 
 47704
 
-19
+20
 
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -2304,11 +2460,14 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+412.105.12
+
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Installatrice-électricienne CFC /
 Installateur-électricien CFC
@@ -2423,7 +2582,7 @@ Logisticienne CFC /
 Logisticien CFC
 Stockage
 
-20
+21
 
 4
 
@@ -2431,8 +2590,9 @@ Stockage
 
 95508
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -2444,13 +2604,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Maçonne CFC /
 Maçon CFC
@@ -2557,13 +2716,12 @@ Fahrradmechaniker EFZ
 Meccanica di biciclette AFC /
 Meccanico di biciclette AFC
 
-21
+22
 
 46105
 
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -2575,11 +2733,14 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+412.105.12
+
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Mécanicienne en maintenance
 d’automobiles CFC /
@@ -2669,10 +2830,11 @@ Veicoli leggeri
 
 Véhicules légers
 
-22
+23
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -2684,13 +2846,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Mécatronicienne d’automobiles CFC /
 Mécatronicien d’automobiles CFC
@@ -2722,6 +2883,19 @@ a fune AFC /
 Meccatronico degli impianti di trasporto
 a fune AFC
 
+Médiamaticienne CFC /
+Médiamaticien CFC
+
+5
+
+Mediamatikerin EFZ /
+Mediamatiker EFZ
+
+Mediamatica AFC /
+Mediamatico AFC
+
+88646
+
 Meunière CFC /
 Meunier CFC
 
@@ -2752,21 +2926,15 @@ Fabrication de pièces sur machines
 CNC
 Micromécanicienne CFC /
 Micromécanicien CFC
+Décolletage
+
+24
+
+46323
 
 Herstellung von Werkstücken auf CNC- Fabbricazione di pezzi su macchine
 Maschinen
 CNC
-4
-
-Décolletage
-Micromécanicienne CFC /
-Micromécanicien CFC
-Étampes / moules
-
-23
-
-46323
-
 4
 
 Mikromechanikerin EFZ /
@@ -2779,23 +2947,10 @@ Décolletage
 
 Tornitura
 
-Mikromechanikerin EFZ /
-Mikromechaniker EFZ
-
-Micromeccanica AFC /
-Micromeccanico AFC
-
-Stanzwerkzeuge / Giessformen
-
-Stampi / forme
-
 49305
 
-49306
-
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -2807,12 +2962,21 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+412.105.12
+
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
+Micromécanicienne CFC /
+Micromécanicien CFC
+
+4
+
+Étampes / moules
 Micromécanicienne CFC /
 Micromécanicien CFC
 
@@ -2826,11 +2990,23 @@ Mikromechaniker EFZ
 Micromeccanica AFC /
 Micromeccanico AFC
 
-49307
+Stanzwerkzeuge / Giessformen
+
+Stampi / forme
+
+Mikromechanikerin EFZ /
+Mikromechaniker EFZ
+
+Micromeccanica AFC /
+Micromeccanico AFC
 
 Prototypen
 
 Prototipi
+
+49306
+
+49307
 
 Monteuse frigoriste CFC /
 Monteur frigoriste CFC
@@ -2888,42 +3064,11 @@ Operatore di linee di produzione AFC
 
 44726
 
-Opératrice de médias imprimés CFC /
-Opérateur de médias imprimés CFC
+25
 
-4
+412.105.12
 
-Printmedienverarbeiterin EFZ / Printmedienverarbeiter EFZ
-
-Operatrice postpress AFC / Operatore postpress AFC
-
-35312
-
-Bindetechnologie
-
-Legatura industriale
-
-Printmedienverarbeiterin EFZ / Printmedienverarbeiter EFZ
-
-Operatrice postpress AFC / Operatore postpress AFC
-
-Buchbinderei
-
-Legatura artigianale
-
-Reliure technique
-Opératrice de médias imprimés CFC /
-Opérateur de médias imprimés CFC
-Reliure artisanale
-
-24
-
-4
-
-35313
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -2935,14 +3080,25 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
+Opératrice de médias imprimés CFC /
+Opérateur de médias imprimés CFC
+
+4
+
+Reliure technique
+Opératrice de médias imprimés CFC /
+Opérateur de médias imprimés CFC
+
+4
+
+Reliure artisanale
 Opératrice de médias imprimés CFC /
 Opérateur de médias imprimés CFC
 
@@ -2956,22 +3112,50 @@ Opérateur de médias imprimés CFC
 
 Technologie d’expédition
 
-Printmedienverarbeiterin EFZ / Printmedienverarbeiter EFZ
+Printmedienverarbeiterin EFZ /
+Printmedienverarbeiter EFZ
 
-Operatrice postpress AFC / Operatore postpress AFC
+Operatrice postpress AFC /
+Operatore postpress AFC
+
+Bindetechnologie
+
+Legatura industriale
+
+Printmedienverarbeiterin EFZ /
+Printmedienverarbeiter EFZ
+
+Operatrice postpress AFC /
+Operatore postpress AFC
+
+Buchbinderei
+
+Legatura artigianale
+
+Printmedienverarbeiterin EFZ /
+Printmedienverarbeiter EFZ
+
+Operatrice postpress AFC /
+Operatore postpress AFC
 
 Druckausrüstung
 
 Allestimento di prodotti stampati
 
-Printmedienverarbeiterin EFZ / Printmedienverarbeiter EFZ
+Printmedienverarbeiterin EFZ /
+Printmedienverarbeiter EFZ
 
-Operatrice postpress AFC / Operatore postpress AFC
+Operatrice postpress AFC /
+Operatore postpress AFC
 
 Versandtechnologie
 
 Tecnologia della spedizione di prodotti
 stampati
+
+35312
+
+35313
 
 35315
 
@@ -3016,6 +3200,30 @@ Operatore informatico AFC
 
 88605
 
+26
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+N° profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Opticienne en instruments de précision
 CFC /
 Opticien en instruments de précision
@@ -3040,29 +3248,7 @@ Papiertechnologe EFZ
 Cartaia AFC /
 Cartaio AFC
 
-25
-
 33004
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession/
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Paveuse CFC /
 Paveur CFC
@@ -3129,6 +3315,19 @@ Gessatore-costruttore a secco AFC
 
 52002
 
+Poêlière-fumiste CFC /
+Poêlier-fumiste CFC
+
+4
+
+Ofenbauerin EFZ /
+Ofenbauer EFZ
+
+Fumista AFC /
+Fumista AFC
+
+51204
+
 Polisseuse AFP /
 Polisseur AFP
 
@@ -3141,6 +3340,29 @@ Politrice CFP /
 Politore CFP
 
 50305
+
+27
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+N° profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Polydesigner 3D CFC /
 Polydesigner 3D CFC
@@ -3180,29 +3402,6 @@ Posatrice di pietre CFP /
 Posatore di pietre CFP
 
 51425
-
-26
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession/
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Praticienne des matières synthétiques
 3
@@ -3275,6 +3474,30 @@ Addetto alle impermeabilizzazioni CFP
 
 51919
 
+28
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+N° profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Praticienne en façades AFP /
 Praticien en façades AFP
 
@@ -3299,29 +3522,7 @@ Reifenpraktiker EBA
 Addetta del pneumatico CFP /
 Addetto del pneumatico CFP
 
-27
-
 46320
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession/
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Praticienne en stores AFP /
 Praticien en stores AFP
@@ -3336,11 +3537,15 @@ CFP /
 Addetto al montaggio di avvolgibili
 CFP
 
-Praticienne sur bois AFP / Praticien sur bois AFP
+51923
+
+Praticienne sur bois AFP /
+Praticien sur bois AFP
 
 3
 
-Holzbearbeiterin EBA / Holzbearbeiter EBA
+Holzbearbeiterin EBA /
+Holzbearbeiter EBA
 
 Addetta alla lavorazione del legno CFP / 30206
 Addetto alla lavorazione del legno CFP
@@ -3388,6 +3593,29 @@ Progettista nella tecnica della costruzione impianti sanitari AFC
 
 64618
 
+29
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+N° profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Projeteuse en technique du bâtiment
 ventilation CFC /
 Projeteur en technique du bâtiment
@@ -3402,31 +3630,6 @@ Progettista nella tecnica della costruzione ventilazione AFC /
 Progettista nella tecnica della costruzione ventilazione AFC
 
 64617
-
-28
-
-51923
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession/
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Projeteuse frigoriste CFC /
 Projeteur frigoriste CFC
@@ -3487,11 +3690,13 @@ Scieur de l’industrie du bois CFC
 
 4
 
-Sägerin Holzindustrie EFZ / Säger Holzindustrie EFZ
+Sägerin Holzindustrie EFZ /
+Säger Holzindustrie EFZ
 
 Segantina di produzione per l’industria
-del legno AFC / Segantino di produzione per l’industria del
-legno AFC
+del legno AFC /
+Segantino di produzione per l’industria
+del legno AFC
 
 30003
 
@@ -3521,6 +3726,30 @@ Scultore su pietra AFC
 
 39203
 
+30
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+N° profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Serrurière sur véhicules CFC /
 Serrurier sur véhicules CFC
 
@@ -3534,35 +3763,16 @@ Fabbro di veicoli AFC
 
 44903
 
-29
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession/
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
-Spécialiste en hôtellerie CFC / Spécialiste en hôtellerie CFC
+Spécialiste en hôtellerie CFC /
+Spécialiste en hôtellerie CFC
 
 4
 
-Hotelfachfrau EFZ / Hotelfachmann EFZ
+Hotelfachfrau EFZ /
+Hotelfachmann EFZ
 
-Impiegata d’albergo AFC / Impiegato d’albergo AFC
+Impiegata d’albergo AFC /
+Impiegato d’albergo AFC
 
 78403
 
@@ -3621,13 +3831,16 @@ Fotografie
 
 Fotografia
 
-Spécialiste en restauration CFC / Spécialiste en restauration CFC
+Spécialiste en restauration CFC /
+Spécialiste en restauration CFC
 
 4
 
-Restaurationsfachfrau EFZ / Restaurationsfachmann EFZ
+Restaurationsfachfrau EFZ /
+Restaurationsfachmann EFZ
 
-Impiegata di ristorazione AFC / Impiegato di ristorazione AFC
+Impiegata di ristorazione AFC /
+Impiegato di ristorazione AFC
 
 Spécialiste en restauration de système
 CFC /
@@ -3640,7 +3853,34 @@ Systemgastronomiefachfrau EFZ /
 Systemgastronomiefachmann EFZ
 
 Impiegata di gastronomia standardizzata 79008
-AFC / Impiegato di gastronomia standardizzata AFC
+AFC /
+Impiegato di gastronomia standardizzata
+AFC
+
+31
+
+78704
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+N° profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Storiste CFC /
 Storiste CFC
@@ -3653,32 +3893,7 @@ Storenmonteur EFZ
 Montatrice di avvolgibili AFC /
 Montatore di avvolgibili AFC
 
-30
-
-78704
-
 51918
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession/
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Tailleuse de pierre CFC /
 Tailleur de pierre CFC
@@ -3775,11 +3990,10 @@ Tecnico alimentarista AFC
 
 21416
 
-31
+32
 
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -3791,11 +4005,14 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+412.105.12
+
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Technologue en dispositifs médicaux
 CFC /
@@ -3830,9 +4047,11 @@ Technologue en impression CFC
 
 4
 
-Drucktechnologin EFZ / Drucktechnologe EFZ
+Drucktechnologin EFZ /
+Drucktechnologe EFZ
 
-Tecnologa di stampa AFC / Tecnologo di stampa AFC
+Tecnologa di stampa AFC /
+Tecnologo di stampa AFC
 
 34128
 
@@ -3840,25 +4059,31 @@ Bogendruck
 
 Stampa a fogli
 
-Drucktechnologin EFZ / Drucktechnologe EFZ
+Drucktechnologin EFZ /
+Drucktechnologe EFZ
 
-Tecnologa di stampa AFC / Tecnologo di stampa AFC
+Tecnologa di stampa AFC /
+Tecnologo di stampa AFC
 
 Reprografie
 
 Reprografia
 
-Drucktechnologin EFZ / Drucktechnologe EFZ
+Drucktechnologin EFZ /
+Drucktechnologe EFZ
 
-Tecnologa di stampa AFC / Tecnologo di stampa AFC
+Tecnologa di stampa AFC /
+Tecnologo di stampa AFC
 
 Rollendruck
 
 Stampa in rotativa
 
-Drucktechnologin EFZ / Drucktechnologe EFZ
+Drucktechnologin EFZ /
+Drucktechnologe EFZ
 
-Tecnologa di stampa AFC / Tecnologo di stampa AFC
+Tecnologa di stampa AFC /
+Tecnologo di stampa AFC
 
 Siebdruck
 
@@ -3881,7 +4106,7 @@ Technologue en impression CFC /
 Technologue en impression CFC
 Sérigraphie
 
-32
+33
 
 4
 
@@ -3891,8 +4116,9 @@ Sérigraphie
 
 34126
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -3904,13 +4130,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
-No profession/
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Technologue en production chimique et
 pharmaceutique CFC /
@@ -4007,7 +4232,7 @@ Technologue en textile CFC /
 Technologue en textile CFC
 Ennoblissement
 
-33
+34
 
 4
 
@@ -4019,9 +4244,8 @@ Ennoblissement
 
 26305
 
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -4033,11 +4257,14 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-No profession/
+412.105.12
+
+N° profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Télématicienne CFC /
 Télématicien CFC
@@ -4048,8 +4275,6 @@ Telematiker EFZ
 Telematica AFC /
 Telematico AFC
 
-47420
-
 Termineuse en habillage horloger CFC / 4
 Termineur en habillage horloger CFC
 
@@ -4058,11 +4283,8 @@ Schmuck EFZ /
 Oberflächenveredler Uhren und
 Schmuck EFZ
 
-Rifinitrice di prodotti d’orologeria
-AFC /
+Rifinitrice di prodotti d’orologeria AFC/ 49707
 Rifinitore di prodotti d’orologeria AFC
-
-49707
 
 Tonnelière CFC /
 Tonnelier CFC
@@ -4103,24 +4325,28 @@ Verniciatore industriale AFC
 
 53304
 
-Viticultrice CFC / Viticulteur CFC
+Viticultrice CFC /
+Viticulteur CFC
 
 4
 
-Winzerin EFZ / Winzer EFZ
+Winzerin EFZ /
+Winzer EFZ
 
-Viticoltrice AFC / Viticoltore AFC
+Viticoltrice AFC /
+Viticoltore AFC
 
 16103
 
-34
+35
 
 5
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+47420
 
 412.105.12
+
+Formation professionnelle
 
 2. Formation professionnelle supérieure / Höhere Berufsbildung / Formazione professionale superiore
 Titre protégé (f/m)
@@ -4137,7 +4363,8 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Accompagnante socioprofessionnelle
 diplômée /
@@ -4216,16 +4443,15 @@ eidg. Fachausweis
 
 77345
 
-35
+36
 
 Specialista dei trasporti e della logistica
 con attestato professionale federale /
 Specialista dei trasporti e della logistica
 con attestato professionale federale
 
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -4237,11 +4463,14 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
+412.105.12
+
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Agente en automatique avec brevet
 fédéral /
@@ -4275,8 +4504,8 @@ federale
 
 72445
 
-Agente professionnelle de protection de
-personnes et de biens avec brevet
+Agente professionnelle de protection
+de personnes et de biens avec brevet
 fédéral /
 Agent professionnel de protection de
 personnes et de biens avec brevet
@@ -4287,12 +4516,11 @@ fédéral
 Fachfrau für Personen- und Objektschutz mit eidg. Fachausweis /
 Fachmann für Personen- und Objektschutz mit eidg. Fachausweis
 
-Agente professionale di protezione di
-persone e di beni con attestato professionale federale /
-Agente professionale di protezione di
-persone e di beni con attestato professionale federale
-
+Agente professionale di protezione
 84341
+di persone e di beni con attestato professionale federale /
+Agente professionale di protezione
+di persone e di beni con attestato professionale federale
 
 Agente professionnelle de sécurité
 5
@@ -4310,8 +4538,8 @@ attestato professionale federale
 
 84346
 
-Agente professionnelle de sécurité et de
-surveillance avec brevet fédéral /
+Agente professionnelle de sécurité et
+de surveillance avec brevet fédéral /
 Agent professionnel de sécurité et de
 surveillance avec brevet fédéral
 
@@ -4329,12 +4557,13 @@ federale
 
 84340
 
-36
+37
 
 5
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -4346,13 +4575,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Agente professionnelle de sécurité
 manifestations avec brevet fédéral /
@@ -4365,10 +4593,10 @@ Fachausweis /
 Sicherheitsfachmann Anlässe mit eidg.
 Fachausweis
 
-Agente di sicurezza manifestazioni con
-attestato professionale federale /
-Agente di sicurezza manifestazioni con
-attestato professionale federale
+Agente di sicurezza manifestazioni
+con attestato professionale federale /
+Agente di sicurezza manifestazioni
+con attestato professionale federale
 
 84347
 
@@ -4379,8 +4607,8 @@ Agent professionnel de sécurité protection de personnes avec brevet fédéral
 
 5
 
-Sicherheitsfachfrau Personenschutz mit
-eidg. Fachausweis /
+Sicherheitsfachfrau Personenschutz
+mit eidg. Fachausweis /
 Sicherheitsfachmann Personenschutz
 mit eidg. Fachausweis
 
@@ -4400,8 +4628,8 @@ de centrale avec brevet fédéral
 
 5
 
-Sicherheitsfachfrau Zentralendienste mit
-eidg. Fachausweis /
+Sicherheitsfachfrau Zentralendienste
+mit eidg. Fachausweis /
 Sicherheitsfachmann Zentralendienste
 mit eidg. Fachausweis
 
@@ -4450,91 +4678,6 @@ Dipl. Agrotechniker HF
 Agrotecnica dipl. SSS /
 Agrotecnico dipl. SSS
 
-37
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
-Ambulancière diplômée ES / Ambulancier diplômé ES
-
-6
-
-Dipl. Rettungssanitäterin HF /
-Dipl. Rettungssanitäter HF
-
-Soccorritrice diplomata SSS / Soccorritore diplomato SSS
-
-Animatrice communautaire diplômée
-ES /
-Animateur communautaire diplômé ES
-
-6
-
-Dipl. Gemeindeanimatorin HF /
-Dipl. Gemeindeanimator HF
-
-Animatrice di comunità dipl. SSS /
-Animatore di comunità dipl. SSS
-
-Artisane en conservation du patrimoine
-culturel bâti avec brevet fédéral /
-Artisan en conservation du patrimoine
-culturel bâti avec brevet fédéral
-
-5
-
-Handwerkerin in der Denkmalpflege mit
-eidg. Fachausweis /
-Handwerker in der Denkmalpflege mit
-eidg. Fachausweis
-
-Artigiana addetto alla conservazione dei 60042
-monumenti storici con attestato professionale federale /
-Artigiano addetto alla conservazione dei
-monumenti storici con attestato professionale federale
-
-Gartenbau
-
-Horticulture
-
-Costruzione e manutenzione giardini
-Artisane en conservation du patrimoine
-culturel bâti avec brevet fédéral /
-Artisan en conservation du patrimoine
-culturel bâti avec brevet fédéral
-Construction en bois
-
-5
-
-Handwerkerin in der Denkmalpflege mit
-eidg. Fachausweis /
-Handwerker in der Denkmalpflege mit
-eidg. Fachausweis
-Holzbau
-
-Artigiana addetto alla conservazione dei 60043
-monumenti storici con attestato professionale federale /
-Artigiano addetto alla conservazione dei
-monumenti storici con attestato professionale federale
-Costruzione in legno
-
 38
 
 Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
@@ -4556,7 +4699,31 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
+
+Ambulancière diplômée ES /
+Ambulancier diplômé ES
+
+6
+
+Dipl. Rettungssanitäterin HF /
+Dipl. Rettungssanitäter HF
+
+Soccorritrice diplomata SSS /
+Soccorritore diplomato SSS
+
+Animatrice communautaire diplômée
+ES /
+Animateur communautaire diplômé ES
+
+6
+
+Dipl. Gemeindeanimatorin HF /
+Dipl. Gemeindeanimator HF
+
+Animatrice di comunità dipl. SSS /
+Animatore di comunità dipl. SSS
 
 Artisane en conservation du patrimoine
 culturel bâti avec brevet fédéral /
@@ -4565,63 +4732,50 @@ culturel bâti avec brevet fédéral
 
 5
 
-Handwerkerin in der Denkmalpflege mit
-eidg. Fachausweis /
-Handwerker in der Denkmalpflege mit
-eidg. Fachausweis
-Malerei
+Handwerkerin in der Denkmalpflege
+mit eidg. Fachausweis /
+Handwerker in der Denkmalpflege
+mit eidg. Fachausweis
 
-Peinture
+Artigiana addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale /
+Artigiano addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale
 
-Artigiana addetto alla conservazione dei 60044
-monumenti storici con attestato professionale federale /
-Artigiano addetto alla conservazione dei
-monumenti storici con attestato professionale federale
-Pittura
+Horticulture
 
+Gartenbau
+
+60042
+
+Costruzione e manutenzione giardini
 Artisane en conservation du patrimoine
 culturel bâti avec brevet fédéral /
 Artisan en conservation du patrimoine
 culturel bâti avec brevet fédéral
+Construction en bois
 
 5
 
-Maçonnerie / enduit
+Handwerkerin in der Denkmalpflege
+mit eidg. Fachausweis /
+Handwerker in der Denkmalpflege
+mit eidg. Fachausweis
+Holzbau
 
-Handwerkerin in der Denkmalpflege mit
-eidg. Fachausweis /
-Handwerker in der Denkmalpflege mit
-eidg. Fachausweis
-Mauerwerk / Verputz
-
-Artigiana addetto alla conservazione dei 60045
-monumenti storici con attestato professionale federale /
-Artigiano addetto alla conservazione dei
-monumenti storici con attestato professionale federale
-Muratura / Intonaco
-
-Artisane en conservation du patrimoine
-culturel bâti avec brevet fédéral /
-Artisan en conservation du patrimoine
-culturel bâti avec brevet fédéral
-Meubles et agencements d’intérieur
-
-5
-
-Handwerkerin in der Denkmalpflege mit
-eidg. Fachausweis /
-Handwerker in der Denkmalpflege mit
-eidg. Fachausweis
-Möbel und Innenausbau
-
-Artigiana addetto alla conservazione dei 60046
-monumenti storici con attestato professionale federale /
-Artigiano addetto alla conservazione dei
-monumenti storici con attestato professionale federale
-Costruzione di mobili e arredamento
-d’interni
+Artigiana addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale /
+Artigiano addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale
+Costruzione in legno
 
 39
+
+60043
 
 412.105.12
 
@@ -4641,7 +4795,8 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Artisane en conservation du patrimoine
 culturel bâti avec brevet fédéral /
@@ -4650,62 +4805,75 @@ culturel bâti avec brevet fédéral
 
 5
 
-Pierre naturelle
-
-Handwerkerin in der Denkmalpflege mit
-eidg. Fachausweis /
-Handwerker in der Denkmalpflege mit
-eidg. Fachausweis
-Naturstein
-
-Artigiana addetto alla conservazione dei 60047
-monumenti storici con attestato professionale federale /
-Artigiano addetto alla conservazione dei
-monumenti storici con attestato professionale federale
-Pietra naturale
-
-Artisane en conservation du patrimoine
-culturel bâti avec brevet fédéral /
-Artisan en conservation du patrimoine
-culturel bâti avec brevet fédéral
-
-5
-
-Pavage et murs en pierre sèche
+Peinture
 
 Handwerkerin in der Denkmalpflege
 mit eidg. Fachausweis /
-Handwerker in der Denkmalpflege mit
-eidg. Fachausweis
-Pflästerung und Trockenmauerwerk
+Handwerker in der Denkmalpflege
+mit eidg. Fachausweis
+Malerei
 
-Artigiana addetto alla conservazione dei 60048
-monumenti storici con attestato professionale federale /
-Artigiano addetto alla conservazione dei
-monumenti storici con attestato professionale federale
-Pavimentazione e muratore a secco
+Artigiana addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale /
+Artigiano addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale
 
+60044
+
+Pittura
 Artisane en conservation du patrimoine
 culturel bâti avec brevet fédéral /
 Artisan en conservation du patrimoine
 culturel bâti avec brevet fédéral
-Stucs
 
 5
 
-Handwerkerin in der Denkmalpflege mit
-eidg. Fachausweis /
-Handwerker in der Denkmalpflege mit
-eidg. Fachausweis
-Stuck
+Maçonnerie / enduit
 
-Artigiana addetto alla conservazione dei 60049
-monumenti storici con attestato professionale federale /
-Artigiano addetto alla conservazione dei
-monumenti storici con attestato professionale federale
-Stucco
+Handwerkerin in der Denkmalpflege
+mit eidg. Fachausweis /
+Handwerker in der Denkmalpflege
+mit eidg. Fachausweis
+Mauerwerk / Verputz
+
+Artigiana addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale /
+Artigiano addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale
+
+60045
+
+Muratura / Intonaco
+Artisane en conservation du patrimoine
+culturel bâti avec brevet fédéral /
+Artisan en conservation du patrimoine
+culturel bâti avec brevet fédéral
+Meubles et agencements d’intérieur
+
+5
+
+Handwerkerin in der Denkmalpflege
+mit eidg. Fachausweis /
+Handwerker in der Denkmalpflege
+mit eidg. Fachausweis
+Möbel und Innenausbau
+
+Artigiana addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale /
+Artigiano addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale
+Costruzione di mobili e arredamento
+d’interni
 
 40
+
+60046
 
 Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
 de la formation professionnelle. O du SEFRI
@@ -4726,7 +4894,105 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
+
+Artisane en conservation du patrimoine
+culturel bâti avec brevet fédéral /
+Artisan en conservation du patrimoine
+culturel bâti avec brevet fédéral
+
+5
+
+Handwerkerin in der Denkmalpflege
+mit eidg. Fachausweis /
+Handwerker in der Denkmalpflege
+mit eidg. Fachausweis
+Naturstein
+
+Pierre naturelle
+
+Artigiana addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale /
+Artigiano addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale
+
+60047
+
+Pietra naturale
+Artisane en conservation du patrimoine
+culturel bâti avec brevet fédéral /
+Artisan en conservation du patrimoine
+culturel bâti avec brevet fédéral
+
+5
+
+Pavage et murs en pierre sèche
+
+Handwerkerin in der Denkmalpflege
+mit eidg. Fachausweis /
+Handwerker in der Denkmalpflege
+mit eidg. Fachausweis
+Pflästerung und Trockenmauerwerk
+
+Artigiana addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale /
+Artigiano addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale
+
+60048
+
+Pavimentazione e muratore a secco
+Artisane en conservation du patrimoine
+culturel bâti avec brevet fédéral /
+Artisan en conservation du patrimoine
+culturel bâti avec brevet fédéral
+Stucs
+
+5
+
+Handwerkerin in der Denkmalpflege
+mit eidg. Fachausweis /
+Handwerker in der Denkmalpflege
+mit eidg. Fachausweis
+Stuck
+
+Artigiana addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale /
+Artigiano addetto alla conservazione
+dei monumenti storici con attestato
+professionale federale
+Stucco
+
+41
+
+60049
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Assistante de direction avec brevet
 fédéral /
@@ -4744,18 +5010,26 @@ professionale federale /
 Assistente di direzione con attestato
 professionale federale
 
-Assistante de gestion en pharmacie avec 5
-brevet fédéral / Assistant de gestion en pharmacie avec brevet
-fédéral
+86140
+
+Assistante de gestion en pharmacie
+avec brevet fédéral /
+Assistant de gestion en pharmacie
+avec brevet fédéral
+
+5
 
 Pharma-Betriebsassistentin mit eidg.
-Fachausweis / Pharma-Betriebsassistent mit eidg.
+Fachausweis /
+Pharma-Betriebsassistent mit eidg.
 Fachausweis
 
 Assistente aziendale di farmacia con
+attestato professionale federale /
+Assistente aziendale di farmacia con
+attestato professionale federale
+
 70940
-attestato professionale federale / Assistente aziendale di farmacia con attestato
-professionale federale
 
 Assistante en tourisme avec brevet
 fédéral /
@@ -4777,43 +5051,61 @@ professionale federale
 
 Assistante spécialisée en soins de
 longue durée et accompagnement avec
-brevet fédéral / Assistant spécialisé en soins de longue durée
-et accompagnement avec brevet fédéral
+brevet fédéral /
+Assistant spécialisé en soins de longue
+durée et accompagnement avec brevet
+fédéral
 
 5
 
 Fachfrau Langzeitpflege und -betreuung
-mit eidg. Fachausweis / Fachmann Langzeitpflege und -betreuung
-mit eidg. Fachausweis
+mit eidg. Fachausweis /
+Fachmann Langzeitpflege und
+-betreuung mit eidg. Fachausweis
 
 Assistente specializzata in cure di
 lungodegenza e assistenza con attestato
-professionale federale / Assistente specializzato in cure di lungodegenza e assistenza con attestato professionale federale
+professionale federale /
+Assistente specializzato in cure di
+lungodegenza e assistenza con attestato
+professionale federale
 
 86333
 
-Cadre diplômée des organisations de
-secours /
-Cadre diplômé des organisations de
-secours
+Cadre diplômée des organisations
+de secours /
+Cadre diplômé des organisations
+de secours
 
 6
 
-Dipl. Führungsperson in Rettungsorganisationen / Dipl. Führungsperson in
-Rettungsorganisationen
+Dipl. Führungsperson in Rettungsorganisationen /
+Dipl. Führungsperson in Rettungsorganisationen
 
 Quadro diplomata nell’ambito delle
-organizzazioni di salvataggio / Quadro diplomato nell’ambito delle organizzazioni di salvataggio
+organizzazioni di salvataggio /
+Quadro diplomato nell’ambito delle
+organizzazioni di salvataggio
 
 67036
 
-41
+Chef de logistique diplômée /
+Chef de logistique diplômé
 
-86140
+7
 
-412.105.12
+Dipl. Logistikleiterin /
+Dipl. Logistikleiter
 
-Formation professionnelle
+Capo di logistica diplomata /
+Capo di logistica diplomato
+
+68039
+
+42
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -4825,49 +5117,27 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
+412.105.12
+
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
-
-Chef de logistique diplômée /
-Chef de logistique diplômé
-
-7
-
-Dipl. Logistikleiterin /
-Dipl. Logistikleiter
-
-Capo di logistica diplomata / Capo di logistica diplomato
-
-68039
+optional /
+facoltativo
 
 Chef de réception avec brevet fédéral /
 Chef de réception avec brevet fédéral
 
 6
 
-Chef de Réception mit eidg. Fachausweis / Chef de Réception mit eidg.
-Fachausweis
+Chef de Réception mit eidg. Fachausweis /
+Chef de Réception mit eidg. Fachausweis
 
-Chef de réception con attestato professionale federale / Chef de réception con
-attestato professionale federale
+Chef de réception con attestato professionale federale /
+Chef de réception con attestato professionale federale
 
 78043
-
-Cheffe poseuse de revêtements de sols
-5
-avec brevet fédéral /
-Chef poseur de revêtements de sols avec
-brevet fédéral
-
-Chefbodenlegerin mit eidg. Fachausweis /
-Chefbodenleger mit eidg. Fachausweis
-
-Capo posatrice di pavimenti con attesta- 51741
-to professionale federale /
-Capo posatore di pavimenti con attestato professionale federale
 
 Cheffe boulangère-pâtissière-confiseuse 5
 avec brevet fédéral /
@@ -4894,7 +5164,9 @@ Chefköchin mit eidg. Fachausweis /
 Chefkoch mit eidg. Fachausweis
 
 Capocuoca con attestato professionale
-federale / Capocuoco con attestato professionale federale
+federale /
+Capocuoco con attestato professionale
+federale
 
 79044
 
@@ -4919,29 +5191,6 @@ Fahrzeugbau
 
 Fabbricazione di veicoli
 
-42
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
 Cheffe d’atelier de carrosserie avec
 5
 brevet fédéral /
@@ -4962,6 +5211,29 @@ Peinture
 Lackiererei
 
 Verniciatura
+
+43
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Cheffe d’atelier de carrosserie avec
 5
@@ -4986,8 +5258,8 @@ Lattoneria
 
 Betriebsleiterin Zweiradbranche mit
 eidg. Diplom /
-Betriebsleiter Zweiradbranche mit eidg.
-Diplom
+Betriebsleiter Zweiradbranche mit
+eidg. Diplom
 
 Dirigente d’azienda del settore delle due 46134
 ruote con diploma federale /
@@ -5000,8 +5272,8 @@ Bicicletta
 
 Betriebsleiterin Zweiradbranche mit
 eidg. Diplom /
-Betriebsleiter Zweiradbranche mit eidg.
-Diplom
+Betriebsleiter Zweiradbranche mit
+eidg. Diplom
 
 Dirigente d’azienda del settore delle due 46135
 ruote con diploma federale /
@@ -5014,44 +5286,24 @@ Motocicletta
 
 Cheffe d’entreprise dans la branche
 deux-roues avec diplôme fédéral /
-Chef d’entreprise dans la branche deuxroues avec diplôme fédéral
+Chef d’entreprise dans la branche
+deux-roues avec diplôme fédéral
 
 6
 
 Cycles
 Cheffe d’entreprise dans la branche
 deux-roues avec diplôme fédéral /
-Chef d’entreprise dans la branche deuxroues avec diplôme fédéral
-Motocycles
-
-43
+Chef d’entreprise dans la branche
+deux-roues avec diplôme fédéral
 
 6
 
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
-Cheffe d’entreprise de l’hôtellerie et de
-la restauration diplômée /
-Chef d’entreprise de l’hôtellerie et de la
-restauration diplômé
+Motocycles
+Cheffe d’entreprise de l’hôtellerie et
+de la restauration diplômée /
+Chef d’entreprise de l’hôtellerie et de
+la restauration diplômé
 
 7
 
@@ -5076,16 +5328,44 @@ Dirigente diplomato del ramo panetteria-pasticceria-confetteria
 
 70237
 
+44
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Cheffe d’établissement de l’hôtellerie et 6
 de la restauration avec brevet fédéral /
 Chef d’établissement de l’hôtellerie et
 de la restauration avec brevet fédéral
 
 Gastro-Betriebsleiterin mit eidg.
-Fachausweis / Gastro-Betriebsleiter mit eidg. Fachausweis
+Fachausweis /
+Gastro-Betriebsleiter mit eidg.
+Fachausweis
 
 Esercente albergatrice con attestato
-professionale federale / Esercente albergatore con attestato professionale federale
+professionale federale /
+Esercente albergatore con attestato
+professionale federale
 
 79043
 
@@ -5095,10 +5375,10 @@ brevet fédéral /
 Chef d’exploitation agricole avec brevet
 fédéral
 
-Betriebsleiterin Landwirtschaft mit eidg.
-Fachausweis /
-Betriebsleiter Landwirtschaft mit eidg.
-Fachausweis
+Betriebsleiterin Landwirtschaft mit
+eidg. Fachausweis /
+Betriebsleiter Landwirtschaft mit
+eidg. Fachausweis
 
 Responsabile di azienda agricola con
 attestato professionale federale /
@@ -5133,10 +5413,10 @@ fédéral
 
 5
 
-Betriebsleiterin Geflügelwirtschaft mit
-eidg. Fachausweis /
-Betriebsleiter Geflügelwirtschaft mit
-eidg. Fachausweis
+Betriebsleiterin Geflügelwirtschaft
+mit eidg. Fachausweis /
+Betriebsleiter Geflügelwirtschaft
+mit eidg. Fachausweis
 
 Responsabile di azienda avicola con
 attestato professionale federale /
@@ -5145,10 +5425,30 @@ attestato professionale federale
 
 15046
 
-44
+Cheffe d’exploitation caviste avec
+brevet fédéral /
+Chef d’exploitation caviste avec brevet
+fédéral
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+5
+
+Betriebsleiterin Weintechnologe mit
+eidg. Fachausweis /
+Betriebsleiter Weintechnologe mit
+eidg. Fachausweis
+
+Responsabile di azienda cantiniera con
+attestato professionale federale /
+Responsabile di azienda cantiniera con
+attestato professionale federale
+
+15047
+
+45
+
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -5160,32 +5460,27 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
-Cheffe d’exploitation caviste avec
-brevet fédéral /
-Chef d’exploitation caviste avec brevet
-fédéral
+Cheffe d’exploitation de carrosserie
+diplômée /
+Chef d’exploitation de carrosserie
+diplômé
 
-5
+6
 
-Betriebsleiterin Weintechnologe mit
-eidg. Fachausweis /
-Betriebsleiter Weintechnologe mit eidg.
-Fachausweis
+Dipl. Betriebsleiterin Carrosserie /
+Dipl. Betriebsleiter Carrosserie
 
-Responsabile di azienda cantiniera con
-attestato professionale federale /
-Responsabile di azienda cantiniera con
-attestato professionale federale
+Responsabile di carrozzeria diplomata /
+Responsabile di carrozzeria diplomato
 
-15047
+45333
 
 Cheffe d’exploitation économie carnée
 avec brevet fédéral /
@@ -5269,108 +5564,7 @@ Capo cucina con diploma federale
 Cheffe de cuisine avec diplôme fédéral / 7
 Chef de cuisine avec diplôme fédéral
 
-45
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
-Cheffe de la restauration avec diplôme
-fédéral /
-Chef de la restauration avec diplôme
-fédéral
-
-Leiterin Restauration mit eidg. Diplom / Capo della ristorazione con diploma
-Leiter Restauration mit eidg. Diplom
-federale / Capo della ristorazione con diploma
-federale
-
-78632
-
-Cheffe de la restauration collective avec 7
-diplôme fédéral /
-Chef de la restauration collective avec
-diplôme fédéral
-
-Leiterin Gemeinschaftsgastronomie mit
-eidg. Diplom / Leiter Gemeinschaftsgastronomie mit eidg.
-Diplom
-
-Capo della ristorazione collettiva con
-diploma federale / Capo della ristorazione collettiva con
-diploma federale
-
-78034
-
-Cheffe de production en menuiserie/ébénisterie avec brevet fédéral /
-Chef de production en menuiserie/ébénisterie avec brevet fédéral
-
-Produktionsleiterin Schreinerei mit eidg.
-Fachausweis /
-Produktionsleiter Schreinerei mit eidg.
-Fachausweis
-
-Responsabile della produzione in
-30543
-falegnameria con attestato professionale
-federale /
-Responsabile della produzione in
-falegnameria con attestato professionale
-federale
-
-Cheffe de projet en menuise5
-rie/ébénisterie avec brevet fédéral /
-Chef de projet en menuiserie/ébénisterie
-avec brevet fédéral
-
-Projektleiterin Schreinerei mit eidg.
-Fachausweis /
-Projektleiter Schreinerei mit eidg.
-Fachausweis
-
-Progettista in falegnameria con attestato 30542
-professionale federale /
-Progettista in falegnameria con attestato
-professionale federale
-
-Cheffe de projet en technique du bâti5
-ment avec brevet fédéral /
-Chef de projet en technique du bâtiment
-avec brevet fédéral
-
-Projektleiterin Gebäudetechnik mit eidg.
-Fachausweis /
-Projektleiter Gebäudetechnik mit eidg.
-Fachausweis
-
-Capoprogetto nella tecnica della costruzione con attestato professionale
-federale /
-Capoprogetto nella tecnica della costruzione con attestato professionale
-federale
-
 46
-
-7
-
-5
-
-66040
 
 Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
 de la formation professionnelle. O du SEFRI
@@ -5391,7 +5585,134 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
+
+Cheffe de la restauration avec diplôme
+fédéral /
+Chef de la restauration avec diplôme
+fédéral
+
+Leiterin Restauration mit eidg. Diplom / Capo della ristorazione con diploma
+Leiter Restauration mit eidg. Diplom
+federale /
+Capo della ristorazione con diploma
+federale
+
+78632
+
+Cheffe de la restauration collective avec 7
+diplôme fédéral /
+Chef de la restauration collective avec
+diplôme fédéral
+
+Leiterin Gemeinschaftsgastronomie
+mit eidg. Diplom /
+Leiter Gemeinschaftsgastronomie
+mit eidg. Diplom
+
+Capo della ristorazione collettiva con
+diploma federale /
+Capo della ristorazione collettiva con
+diploma federale
+
+78034
+
+Cheffe de production en menuiserie/ébénisterie avec brevet fédéral /
+Chef de production en menuiserie/ébénisterie avec brevet fédéral
+
+5
+
+Produktionsleiterin Schreinerei mit
+eidg. Fachausweis /
+Produktionsleiter Schreinerei mit
+eidg. Fachausweis
+
+Responsabile della produzione in
+30543
+falegnameria con attestato professionale
+federale /
+Responsabile della produzione in
+falegnameria con attestato professionale
+federale
+
+Cheffe de projet en automatisation du
+bâtiment avec brevet fédéral /
+Chef de projet en automatisation du
+bâtiment avec brevet fédéral
+
+6
+
+Projektleiterin Gebäudeautomation
+mit eidg. Fachausweis /
+Projektleiterin Gebäudeautomation
+mit eidg. Fachausweis
+
+Capo progetto in automazione degli
+edifici con attestato professionale
+federale /
+Capo progetto in automazione degli
+edifici con attestato professionale
+federale
+
+Cheffe de projet en menuise5
+rie/ébénisterie avec brevet fédéral /
+Chef de projet en menuiserie/ébénisterie
+avec brevet fédéral
+
+Projektleiterin Schreinerei mit eidg.
+Fachausweis /
+Projektleiter Schreinerei mit eidg.
+Fachausweis
+
+Progettista in falegnameria con attestato 30542
+professionale federale /
+Progettista in falegnameria con attestato
+professionale federale
+
+47
+
+7
+
+15052
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
+Cheffe de projet en technique du bâti5
+ment avec brevet fédéral /
+Chef de projet en technique du bâtiment
+avec brevet fédéral
+
+Projektleiterin Gebäudetechnik mit
+eidg. Fachausweis /
+Projektleiter Gebäudetechnik mit
+eidg. Fachausweis
+
+Capoprogetto nella tecnica della costruzione con attestato professionale
+federale /
+Capoprogetto nella tecnica della costruzione con attestato professionale
+federale
+
+66040
 
 Cheffe de projet et cheffe d’atelier en
 construction de tableaux électriques
@@ -5405,6 +5726,15 @@ avec brevet fédéral
 Projekt- und Werkstattleiterin im
 Schaltanlagenbau mit eidg. Fachausweis /
 Projekt- und Werkstattleiter im Schaltanlagenbau mit eidg. Fachausweis
+
+Capo progettista e Capo officina nella
+costruzione di quadri elettrici con
+attestato professionale federale /
+Capo progettista e Capo officina nella
+costruzione di quadri elettrici con
+attestato professionale federale
+
+47441
 
 Cheffe de projet verre avec brevet
 fédéral /
@@ -5435,21 +5765,6 @@ clientela diplomato
 
 68037
 
-Cheffe d’exploitation de carrosserie
-diplômée /
-Chef d’exploitation de carrosserie
-diplômé
-
-6
-
-Dipl. Betriebsleiterin Carrosserie /
-Dipl. Betriebsleiter Carrosserie
-
-Responsabile di carrozzeria diplomata /
-Responsabile di carrozzeria diplomato
-
-45333
-
 Cheffe du secteur hôtelier-intendance
 avec diplôme fédéral /
 Chef du secteur hôtelier-intendance
@@ -5458,8 +5773,9 @@ avec diplôme fédéral
 7
 
 Leiterin Hotellerie-Hauswirtschaft mit
-eidg. Diplom / Leiter Hotellerie-Hauswirtschaft mit eidg.
-Diplom
+eidg. Diplom /
+Leiter Hotellerie-Hauswirtschaft mit
+eidg. Diplom
 
 Capo del settore alberghiero-economia
 domestica con diploma federale /
@@ -5468,20 +5784,10 @@ domestica con diploma federale
 
 78442
 
-47
+48
 
-Capo progettista e Capo officina nella
-costruzione di quadri elettrici con
-attestato professionale federale /
-Capo progettista e Capo officina nella
-costruzione di quadri elettrici con
-attestato professionale federale
-
-47441
-
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -5493,11 +5799,14 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
+412.105.12
+
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Cheffe monteuse-frigoriste avec brevet
 fédéral /
@@ -5515,10 +5824,11 @@ razione con attestato professionale /
 Capo montatore di impianti di refrigerazione con attestato professionale
 
 Cheffe poseuse de revêtements de sols
-5
 avec brevet fédéral /
-Chef poseur de revêtements de sols avec
-brevet fédéral
+Chef poseur de revêtements de sols
+avec brevet fédéral
+
+5
 
 Chefbodenlegerin mit eidg. Fachausweis /
 Chefbodenleger mit eidg. Fachausweis
@@ -5584,12 +5894,13 @@ professionale federale /
 Progettista nell’artigianato con attestato
 professionale federale
 
-48
+49
 
 60143
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -5601,13 +5912,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Conductrice de travaux enveloppe des
 édifices avec brevet fédéral /
@@ -5616,7 +5926,7 @@ Conducteur de travaux enveloppe des
 
 6
 
-Etanchéité
+Étanchéité
 Conductrice de travaux enveloppe des
 édifices avec brevet fédéral /
 Conducteur de travaux enveloppe des
@@ -5639,7 +5949,7 @@ Conducteur de travaux enveloppe des
 édifices avec brevet fédéral
 Construction de façades
 
-49
+50
 
 6
 
@@ -5707,9 +6017,8 @@ Costruzione di facciate
 
 54146
 
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -5721,16 +6030,14 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
+412.105.12
+
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
-
-Conductrice de travaux enveloppe des
-édifices avec brevet fédéral /
-Conducteur de travaux enveloppe des
-édifices avec brevet fédéral
+optional /
+facoltativo
 
 Bauführerin Gebäudehülle mit eidg.
 Fachausweis /
@@ -5755,13 +6062,13 @@ avec diplôme fédéral
 
 Beraterin im psychosozialen Bereich
 mit eidg. Diplom /
-Berater im psychosozialen Bereich mit
-eidg. Diplom /
+Berater im psychosozialen Bereich
+mit eidg. Diplom
 
-Consulente in ambito psicosociale con
-diploma federale /
-Consulente in ambito psicosociale con
-diploma federale /
+Consulente in ambito psicosociale
+con diploma federale /
+Consulente in ambito psicosociale
+con diploma federale
 
 94330
 
@@ -5796,10 +6103,10 @@ Fachausweis /
 Automobil-Verkaufsberater mit eidg.
 Fachausweis
 
-Consulente di vendita d’automobili con
-attestato professionale federale /
-Consulente di vendita d’automobili con
-attestato professionale federale
+Consulente di vendita d’automobili
+con attestato professionale federale /
+Consulente di vendita d’automobili
+con attestato professionale federale
 
 70341
 
@@ -5813,19 +6120,27 @@ avec brevet fédéral
 Vermögensberaterin mit eidg. Fachausweis /
 Vermögensberater mit eidg. Fachausweis
 
-Consulente in gestione patrimoniale con 95943
-attestato professionale federale /
-Consulente in gestione patrimoniale con
-attestato professionale federale
+Consulente in gestione patrimoniale
+con attestato professionale federale /
+Consulente in gestione patrimoniale
+con attestato professionale federale
 
-50
+95943
+
+Conductrice de travaux enveloppe des
+édifices avec brevet fédéral /
+Conducteur de travaux enveloppe des
+édifices avec brevet fédéral
+
+51
 
 6
 
 54147
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -5837,13 +6152,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Conseillère en organisation avec di6
 plôme fédéral /
@@ -5885,10 +6199,10 @@ fédéral
 
 5
 
-Gästebetreuerin im Tourismus mit eidg.
-Fachausweis /
-Gästebetreuer im Tourismus mit eidg.
-Fachausweis
+Gästebetreuerin im Tourismus mit
+eidg. Fachausweis /
+Gästebetreuer im Tourismus mit
+eidg. Fachausweis
 
 Consulente in turismo con attestato
 professionale federale /
@@ -5896,7 +6210,8 @@ Consulente in turismo con attestato
 professionale federale
 
 Conseillère financière avec brevet
-fédéral / Conseiller financier avec brevet fédéral
+fédéral /
+Conseiller financier avec brevet fédéral
 
 5
 
@@ -5904,8 +6219,11 @@ Finanzplanerin mit eidg. Fachausweis /
 Finanzplaner mit eidg. Fachausweis
 
 Consulente finanziaria con attestato
+professionale federale /
+Consulente finanziario con attestato
+professionale federale
+
 72447
-professionale federale / Consulente finanziario con attestato professionale federale
 
 Contremaître en chauffage avec brevet
 fédéral /
@@ -5924,13 +6242,25 @@ attestato professionale federale /
 Capo montatore di riscaldamenti con
 attestato professionale federale
 
-51
-
 47640
 
-412.105.12
+Spenglerpolierin mit eidg. Fachausweis /
+Spenglerpolier mit eidg. Fachausweis
 
-Formation professionnelle
+Capo lattoniera con attestato professionale federale /
+Capo lattoniere con attestato professionale federale
+
+45441
+
+Contremaître en ferblanterie avec brevet 5
+fédéral /
+Contremaître en ferblanterie avec brevet
+fédéral
+
+52
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -5942,24 +6272,14 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
+412.105.12
+
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
-
-Contremaître en ferblanterie avec brevet 5
-fédéral /
-Contremaître en ferblanterie avec brevet
-fédéral
-
-Spenglerpolierin mit eidg. Fachausweis /
-Spenglerpolier mit eidg. Fachausweis
-
-Capo lattoniera con attestato professionale federale /
-Capo lattoniere con attestato professionale federale
-
-45441
+optional /
+facoltativo
 
 Contremaître en ventilation avec brevet
 fédéral /
@@ -5992,10 +6312,10 @@ Fachausweis /
 Chefmonteur Sanitär mit eidg.
 Fachausweis
 
-Capo montatrice di impianti sanitari con
-attestato professionale federale /
-Capo montatore di impianti sanitari con
-attestato professionale federale
+Capo montatrice di impianti sanitari
+con attestato professionale federale /
+Capo montatore di impianti sanitari
+con attestato professionale federale
 
 47740
 
@@ -6005,10 +6325,10 @@ Contremaître vitrier avec brevet fédéral
 
 5
 
-Werkstatt- und Montageleiterin Glas mit
-eidg. Fachausweis /
-Werkstatt- und Montageleiter Glas mit
-eidg. Fachausweis
+Werkstatt- und Montageleiterin Glas
+mit eidg. Fachausweis /
+Werkstatt- und Montageleiter Glas
+mit eidg. Fachausweis
 
 Capovetraia con attestato professionale
 federale /
@@ -6049,10 +6369,11 @@ professionale federale
 
 52742
 
-52
+53
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -6064,13 +6385,12 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Contremaîtresse de sciage d’édifice
 avec brevet fédéral /
@@ -6144,10 +6464,8 @@ con attestato professionale federale
 
 66541
 
-Baustoffprüferin mit eidg. Fachausweis / Baustoffprüfer mit eidg.
-Fachausweis
-
-Controllore di materiali da costruzione
+Baustoffprüferin mit eidg. Fachausweis/ Controllore di materiali da costruzione
+Baustoffprüfer mit eidg. Fachausweis
 con attestato federale professionale /
 Controllore di materiali da costruzione
 con attestato federale professionale
@@ -6161,11 +6479,10 @@ tion avec brevet fédéral /
 Contrôleur de matériaux de construction
 avec brevet fédéral
 
-53
+54
 
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -6177,26 +6494,31 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
+412.105.12
+
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
-Coordinatrice d’atelier automobile avec
-brevet fédéral / Coordinateur d’atelier automobile avec brevet
-fédéral
+Coordinatrice d’atelier automobile
+avec brevet fédéral /
+Coordinateur d’atelier automobile
+avec brevet fédéral
 
 5
 
-Automobil-Werkstattkoordinatorin mit
-eidg. Fachausweis / Automobil-Werkstattkoordinator mit eidg.
-Fachausweis
+Automobil-Werkstattkoordinatorin
+mit eidg. Fachausweis /
+Automobil-Werkstattkoordinator
+mit eidg. Fachausweis
 
 Coordinatrice d’officina nel ramo
-dell’automobile con attestato professionale federale / Coordinatore d’officina
-nel ramo dell’automobile con attestato
-professionale federale
+dell’automobile con attestato professionale federale /
+Coordinatore d’officina nel ramo
+dell’automobile con attestato professionale federale
 
 Coordinatrice en médecine ambulatoire
 avec brevet fédéral /
@@ -6256,8 +6578,7 @@ fédéral
 
 6
 
-Bekleidungsgestalterin mit eidg.
-Diplom /
+Bekleidungsgestalterin mit eidg. Diplom /
 Bekleidungsgestalter mit eidg. Diplom
 
 Creatrice d’abbigliamento con diploma
@@ -6267,23 +6588,13 @@ federale
 
 27134
 
-Danseuse interprète diplômée ES /
-Danseur interprète diplômé ES
-
-6
-
-Dipl. Bühnentänzerin HF /
-Dipl. Bühnentänzer HF
-
-Danzatrice dipl. SSS /
-Danzatore dipl. SSS
-
-54
+55
 
 44649
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+412.105.12
+
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -6295,13 +6606,21 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
+
+Danseuse interprète diplômée ES /
+Danseur interprète diplômé ES
+
+Dipl. Bühnentänzerin HF /
+Dipl. Bühnentänzer HF
+
+Danzatrice dipl. SSS /
+Danzatore dipl. SSS
 
 Déclarante de douane avec brevet
 5
@@ -6319,12 +6638,16 @@ professionale federale
 68049
 
 Diagnosticienne d’automobiles avec
-brevet fédéral / Diagnosticien d’automobiles avec brevet fédéral
+brevet fédéral /
+Diagnosticien d’automobiles avec
+brevet fédéral
 
 5
 
 Automobildiagnostikerin mit eidg.
-Fachausweis / Automobildiagnostiker mit eidg. Fachausweis
+Fachausweis /
+Automobildiagnostiker mit eidg.
+Fachausweis
 
 Meccanica diagnostica d’automobile
 con attestato professionale federale /
@@ -6383,24 +6706,14 @@ Dipl. Betriebswirtschafter HF
 Economista aziendale diplomata SSS /
 Economista aziendale diplomato SSS
 
-Économiste en textile diplômée ES /
-Économiste en textile diplômé ES
+56
 
 6
 
-Dipl. Textilwirtschafterin HF /
-Dipl. Textilwirtschafter HF
-
-Economista tessile dipl. SSS /
-Economista tessile dipl. SSS
-
-55
-
 78231
 
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -6412,11 +6725,25 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
+412.105.12
+
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
+
+Économiste en textile diplômée ES /
+Économiste en textile diplômé ES
+
+6
+
+Dipl. Textilwirtschafterin HF /
+Dipl. Textilwirtschafter HF
+
+Economista tessile dipl. SSS /
+Economista tessile dipl. SSS
 
 Éducatrice de l’enfance diplômée ES /
 Éducateur de l’enfance diplômé ES
@@ -6475,8 +6802,6 @@ fédéral /
 Enquêteur de douane avec diplôme
 fédéral
 
-6
-
 Zollfahnderin mit eidg. Diplom /
 Zollfahnder mit eidg. Diplom
 
@@ -6486,6 +6811,31 @@ Inquirente doganale con diploma
 federale
 
 84133
+
+57
+
+6
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Esthéticienne avec brevet fédéral /
 Esthéticien avec brevet fédéral
@@ -6502,29 +6852,6 @@ federale
 
 82142/82143
 
-56
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
 Experte diplômée en assurances sociales /
 Expert diplômé en assurances sociales
 
@@ -6538,16 +6865,17 @@ Esperto diplomato in materia di assicurazione sociale
 
 72632
 
-Experte diplômée en conduite organisationelle / Expert diplômé en conduite
-organisationelle
-
-7
+Experte diplômée en conduite organisa- 7
+tionelle /
+Expert diplômé en conduite organisationelle
 
 Dipl. Führungsexpertin /
 Dipl. Führungsexperte
 
 Esperta diplomata nella conduzione
-organizzativa / Esperto diplomato nella conduzione organizzativa
+organizzativa /
+Esperto diplomato nella conduzione
+organizzativa
 
 68131
 
@@ -6583,131 +6911,7 @@ federale
 
 18030
 
-Experte en analyses biomédicales et
-7
-gestion de laboratoire avec diplôme
-fédéral / Expert en analyses biomédicales et gestion
-de laboratoire avec diplôme fédéral
-
-Expertin in biomedizinischer Analytik
-und Labormanagement mit eidg. Diplom / Experte in biomedizinischer Analytik und
-Labormanagement mit eidg. Diplom
-
-Esperta in analisi biomediche e gestione 86730
-di laboratorio con diploma federale /
-Esperto in analisi biomediche e gestione
-di laboratorio con diploma federale
-
-57
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
-Experte en cytodiagnostic avec diplôme
-fédéral / Expert en cytodiagnostic avec diplôme
-fédéral
-
-6
-
-Expertin in Zytodiagnostik mit eidg.
-Diplom / Experte in Zytodiagnostik mit eidg. Diplom
-
-Esperta in citodiagnostica con diploma
-federale / Esperto in citodiagnostica con diploma
-federale
-
-Experte en douane diplômée ES /
-Expert en douane diplômé ES
-
-6
-
-Dipl. Zollexpertin HF /
-Dipl. Zollexperte HF
-
-Perita doganale dipl. SSS /
-Perito doganale dipl. SSS
-
-Experte en finance de PME avec diplôme fédéral / Expert en finance de PME avec diplôme
-fédéral
-
-6
-
-KMU-Finanzexpertin mit eidg. Diplom /
-KMU-Finanzexperte mit eidg. Diplom
-
-Esperta finanziaria per PMI con diploma 72439
-federale /
-Esperto finanziario per PMI con diploma federale
-
-Experte en gestion hospitalière avec
-diplôme fédéral /
-Expert en gestion hospitalière avec
-diplôme fédéral
-
-6
-
-Spitalexpertin mit eidg. Diplom /
-Spitalexperte mit eidg. Diplom
-
-Esperta in gestione ospedaliera con
-diploma federale /
-Esperto in gestione ospedaliera con
-diploma federale
-
-67035
-
-Experte en installation et sécurité
-électrique diplômée /
-Expert en installation et sécurité électrique diplômé
-
-7
-
-Dipl. Elektroinstallations- und Sicherheitsexpertin /
-Dipl. Elektroinstallations- und Sicherheitsexperte
-
-Esperta in installazioni e sicurezza
-elettriche diplomata /
-Esperto in installazioni e sicurezza
-elettriche diplomato
-
-15053
-
-Expertin in Organisationsmanagement
-mit eidg. Diplom / Experte in Organisationsmanagement mit
-eidg. Diplom
-
-Esperta in management
-dell’organizzazione con diploma federale / Esperto in management dell’organizza-zione
-con diploma federale
-
-68132
-
-Experte en management de
-7
-l’organisation avec diplôme fédéral /
-Expert en management de l’organisation
-avec diplôme fédéral
-
 58
-
-85532
 
 Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
 de la formation professionnelle. O du SEFRI
@@ -6728,7 +6932,140 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
+
+Experte en analyses biomédicales et
+gestion de laboratoire avec diplôme
+fédéral /
+Expert en analyses biomédicales et
+gestion de laboratoire avec diplôme
+fédéral
+
+7
+
+Expertin in biomedizinischer Analytik
+und Labormanagement mit eidg. Diplom /
+Experte in biomedizinischer Analytik
+und Labormanagement mit eidg. Diplom
+
+Esperta in analisi biomediche e gestione 86730
+di laboratorio con diploma federale /
+Esperto in analisi biomediche e gestione
+di laboratorio con diploma federale
+
+Experte en cytodiagnostic avec diplôme
+fédéral /
+Expert en cytodiagnostic avec diplôme
+fédéral
+
+6
+
+Expertin in Zytodiagnostik mit eidg.
+Diplom /
+Experte in Zytodiagnostik mit eidg.
+Diplom
+
+Esperta in citodiagnostica con diploma
+federale /
+Esperto in citodiagnostica con diploma
+federale
+
+Experte en douane diplômée ES /
+Expert en douane diplômé ES
+
+6
+
+Dipl. Zollexpertin HF /
+Dipl. Zollexperte HF
+
+Perita doganale dipl. SSS /
+Perito doganale dipl. SSS
+
+Experte en finance de PME avec di6
+plôme fédéral /
+Expert en finance de PME avec diplôme
+fédéral
+
+KMU-Finanzexpertin mit eidg. Diplom /
+KMU-Finanzexperte mit eidg. Diplom
+
+Esperta finanziaria per PMI con diploma 72439
+federale /
+Esperto finanziario per PMI con diploma federale
+
+Experte en gestion hospitalière avec
+diplôme fédéral /
+Expert en gestion hospitalière avec
+diplôme fédéral
+
+Spitalexpertin mit eidg. Diplom /
+Spitalexperte mit eidg. Diplom
+
+Esperta in gestione ospedaliera con
+diploma federale /
+Esperto in gestione ospedaliera con
+diploma federale
+
+59
+
+6
+
+85532
+
+67035
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
+Experte en installation et sécurité
+électrique diplômée /
+Expert en installation et sécurité électrique diplômé
+
+Dipl. Elektroinstallations- und Sicherheitsexpertin /
+Dipl. Elektroinstallations- und Sicherheitsexperte
+
+Esperta in installazioni e sicurezza
+elettriche diplomata /
+Esperto in installazioni e sicurezza
+elettriche diplomato
+
+15053
+
+Experte en management de
+7
+l’organisation avec diplôme fédéral /
+Expert en management de l’organisation
+avec diplôme fédéral
+
+Expertin in Organisationsmanagement
+mit eidg. Diplom /
+Experte in Organisationsmanagement
+mit eidg. Diplom
+
+Esperta in management
+dell’organizzazione con diploma federale /
+Esperto in management dell’organizzazione con diploma federale
+
+68132
 
 Experte en planification électrique
 diplômée /
@@ -6768,8 +7105,6 @@ Expert en promotion de l’activité
 physique et de la santé avec diplôme
 fédéral
 
-6
-
 Expertin Bewegungs- und Gesundheitsförderung mit eidg. Diplom /
 Experte Bewegungs- und Gesundheitsförderung mit eidg. Diplom
 
@@ -6780,6 +7115,36 @@ fisica e della salute con diploma federale
 
 85045/85046
 
+60
+
+7
+
+7
+
+6
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Experte en réadaptation de personnes
 malvoyantes et aveugles avec diplôme
 fédéral /
@@ -6789,10 +7154,48 @@ fédéral
 
 6
 
+Low Vision
+
+Basse vision
+Experte en réadaptation de personnes
+malvoyantes et aveugles avec diplôme
+fédéral /
+Expert en réadaptation de personnes
+malvoyantes et aveugles avec diplôme
+fédéral
+
+6
+
+orientation et mobilité
+
+61
+
 Rehabilitationsexpertin für sehbehinderte und blinde Menschen mit eidg.
 Diplom /
 Rehabilitationsexperte für sehbehinderte
 und blinde Menschen mit eidg. Diplom
+Lebenspraktische Fähigkeiten
+
+activités de la vie journalière
+Experte en réadaptation de personnes
+malvoyantes et aveugles avec diplôme
+fédéral /
+Expert en réadaptation de personnes
+malvoyantes et aveugles avec diplôme
+fédéral
+
+Rehabilitationsexpertin für sehbehinderte und blinde Menschen mit eidg.
+Diplom /
+Rehabilitationsexperte für sehbehinderte
+und blinde Menschen mit eidg. Diplom
+
+6
+
+Rehabilitationsexpertin für sehbehinderte und blinde Menschen mit eidg.
+Diplom /
+Rehabilitationsexperte für sehbehinderte
+und blinde Menschen mit eidg. Diplom
+Orientierung und Mobilität
 
 Esperta nella riabilitazione di persone
 ipovedenti e cieche con diploma federale /
@@ -6801,15 +7204,22 @@ ipovedenti e cieche con diploma federale
 
 86335
 
-Basse vision
-
-59
-
-7
-
-Low Vision
-
 Low vision
+Esperta nella riabilitazione di persone
+ipovedenti e cieche con diploma federale /
+Esperto nella riabilitazione di persone
+ipovedenti e cieche con diploma federale
+
+86336
+
+attività quotidiane
+Esperta nella riabilitazione di persone
+ipovedenti e cieche con diploma federale /
+Esperto nella riabilitazione di persone
+ipovedenti e cieche con diploma federale
+orientamento e mobilità
+
+86337
 
 412.105.12
 
@@ -6829,55 +7239,11 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
-Experte en réadaptation de personnes
-malvoyantes et aveugles avec diplôme
-fédéral /
-Expert en réadaptation de personnes
-malvoyantes et aveugles avec diplôme
-fédéral
-
-6
-
-Lebenspraktische Fähigkeiten
-
-Activités de la vie journalière
-Experte en réadaptation de personnes
-malvoyantes et aveugles avec diplôme
-fédéral /
-Expert en réadaptation de personnes
-malvoyantes et aveugles avec diplôme
-fédéral
-
-6
-
-Rehabilitationsexpertin für sehbehinderte und blinde Menschen mit eidg.
-Diplom /
-Rehabilitationsexperte für sehbehinderte
-und blinde Menschen mit eidg. Diplom
-Orientierung und Mobilität
-
-Orientation et mobilité
 Experte fiduciaire diplômée /
 Expert fiduciaire diplômé
-
-Rehabilitationsexpertin für sehbehinderte und blinde Menschen mit eidg.
-Diplom /
-Rehabilitationsexperte für sehbehinderte
-und blinde Menschen mit eidg. Diplom
-
-86336
-
-Attività quotidiane
-Esperta nella riabilitazione di persone
-ipovedenti e cieche con diploma federale /
-Esperto nella riabilitazione di persone
-ipovedenti e cieche con diploma federale
-
-86337
-
-Orientamento e mobilità
 
 Diplomierte Treuhandexpertin /
 Diplomierter Treuhandexperte
@@ -6904,54 +7270,28 @@ federale
 Experte-comptable diplômée /
 Expert-comptable diplômé
 
+8
+
 Dipl. Wirtschaftsprüferin /
 Dipl. Wirtschaftsprüfer
 
 Esperta contabile diplomata /
 Esperto contabile diplomato
 
-60
-
-8
-
-Esperta nella riabilitazione di persone
-ipovedenti e cieche con diploma federale /
-Esperto nella riabilitazione di persone
-ipovedenti e cieche con diploma federale
-
-8
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
+72531
 
 Experte-soudeuse avec brevet fédéral /
 Expert-soudeur avec brevet fédéral
 
 5
 
-Schweissfachfrau mit eidg. Fachausweis /
+Schweissfachfrau mit eidg. Fachausweis/
 Schweissfachmann mit eidg. Fachausweis
 
 Esperta saldatrice con attestato professionale federale /
 Esperto saldatore con attestato professionale federale
+
+43441
 
 Exploitante de station d’épuration avec
 brevet fédéral /
@@ -6994,6 +7334,32 @@ Fashiondesigner con diploma federale
 
 90330
 
+62
+
+8
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Fleuriste avec brevet fédéral /
 Fleuriste avec brevet fédéral
 
@@ -7022,30 +7388,6 @@ Fiorista con diploma federale
 
 17233
 
-61
-
-43441
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
 Fontainière avec brevet fédéral /
 Fontainier avec brevet fédéral
 
@@ -7058,6 +7400,8 @@ Fontaniera con attestato professionale
 federale /
 Fontaniere con attestato professionale
 federale
+
+52543
 
 Garde-faune avec brevet fédéral /
 Garde-faune avec brevet fédéral
@@ -7090,40 +7434,16 @@ Garde-frontière avec diplôme fédéral
 Grenzwächterin mit eidg. Diplom /
 Grenzwächter mit eidg. Diplom
 
+63
+
 Guardia di Confine con diploma federale /
 Guardia di Confine con diploma federale
 
 84132
 
-Gestionnaire d’entreprise diplômée de la 7
-branche automobile / Gestionnaire d’entreprise diplômé de la branche
-automobile
+412.105.12
 
-Dipl. Betriebswirtin im Automobilgewerbe / Dipl. Betriebswirt im Automobilgewerbe
-
-Diplomata in economia aziendale nel
-settore dell’automobile / Diplomato in economia aziendale nel settore
-dell’automobile
-
-46332
-
-Gestionnaire en tourisme diplômée ES /
-Gestionnaire en tourisme diplômé ES
-
-Dipl. Tourismusfachfrau HF /
-Dipl. Tourismusfachmann HF
-
-Specialista turistica diplomata SSS /
-Specialista turistico diplomato SSS
-
-62
-
-6
-
-52543
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -7135,13 +7455,36 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
+
+Gestionnaire d’entreprise diplômée de la 7
+branche automobile /
+Gestionnaire d’entreprise diplômé de la
+branche automobile
+
+Dipl. Betriebswirtin im Automobilgewerbe /
+Dipl. Betriebswirt im Automobilgewerbe
+
+Diplomata in economia aziendale nel
+settore dell’automobile /
+Diplomato in economia aziendale nel
+settore dell’automobile
+
+Gestionnaire en tourisme diplômée ES /
+Gestionnaire en tourisme diplômé ES
+
+6
+
+Dipl. Tourismusfachfrau HF /
+Dipl. Tourismusfachmann HF
+
+Specialista turistica diplomata SSS /
+Specialista turistico diplomato SSS
 
 Hôtelière-restauratrice diplômée ES /
 Hôtelier-restaurateur diplômé ES
@@ -7165,16 +7508,19 @@ Dipl. Dentalhygieniker HF
 Igienista dentale diplomata SSS /
 Igienista dentale diplomato SSS
 
-Infirmière diplômée ES / Infirmier diplômé ES
+Infirmière diplômée ES /
+Infirmier diplômé ES
 
 6
 
 Dipl. Pflegefachfrau HF /
 Dipl. Pflegefachmann HF
 
-Infermiera diplomata SSS / Infermiere diplomato SSS
+Infermiera diplomata SSS /
+Infermiere diplomato SSS
 
-Informaticienne de gestion diplômée ES / Informaticien de gestion diplômé ES
+Informaticienne de gestion diplômée ES /
+Informaticien de gestion diplômé ES
 
 6
 
@@ -7201,7 +7547,33 @@ diploma federale /
 Istruttore di cani guida per ciechi con
 diploma federale
 
+64
+
+46332
+
 95231
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Instructrice de la protection civile avec
 brevet fédéral /
@@ -7222,38 +7594,13 @@ attestato professionale federale
 
 70591
 
-63
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
 Logisticienne avec brevet fédéral /
 Logisticien avec brevet fédéral
 
 5
 
-Distribution
-
 Logistikerin mit eidg. Fachausweis /
 Logistiker mit eidg. Fachausweis
-Distribution
 
 Manager in Logistica con attestato
 professionale federale /
@@ -7262,26 +7609,11 @@ professionale federale
 
 95507
 
+Distribution
+
+Distribution
+
 Distribuzione
-Logisticienne avec brevet fédéral /
-Logisticien avec brevet fédéral
-
-5
-
-Production
-
-Logistikerin mit eidg. Fachausweis /
-Logistiker mit eidg. Fachausweis
-Produktion
-
-Manager in Logistica con attestato
-professionale federale /
-Manager in Logistica con attestato
-professionale federale
-
-95509
-
-Produzione
 Logisticienne avec brevet fédéral /
 Logisticien avec brevet fédéral
 
@@ -7301,6 +7633,47 @@ professionale federale
 95508
 
 Magazzino
+Logisticienne avec brevet fédéral /
+Logisticien avec brevet fédéral
+Production
+
+5
+
+Logistikerin mit eidg. Fachausweis /
+Logistiker mit eidg. Fachausweis
+Produktion
+
+Manager in Logistica con attestato
+professionale federale /
+Manager in Logistica con attestato
+professionale federale
+Produzione
+
+65
+
+95509
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Logisticienne avec diplôme fédéral /
 Logisticien avec diplôme fédéral
 
@@ -7328,29 +7701,6 @@ Maestra agricoltrice /
 Maestro agricoltore
 
 15030
-
-64
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Maître arboricultrice /
 Maître arboriculteur
@@ -7432,6 +7782,30 @@ federale
 
 47634
 
+66
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Maître coutelière /
 Maître coutelier
 
@@ -7457,28 +7831,6 @@ Maestra nell’industria /
 Maestro nell’industria
 
 44631
-
-65
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Maître ferblantier avec diplôme fédéral / 6
 Maître ferblantier avec diplôme fédéral
@@ -7522,7 +7874,8 @@ Maître poseur de revêtements de sols
 
 6
 
-Bodenlegermeisterin / Bodenlegermeister
+Bodenlegermeisterin /
+Bodenlegermeister
 
 Maestra posatrice di pavimenti /
 Maestro posatore di pavimenti
@@ -7552,16 +7905,41 @@ Meister Schaltanlagen und Automatik
 Maestra quadri elettrici e automazione /
 Maestro quadri elettrici e automazione
 
+67
+
 47437
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Maître technicienne-dentiste /
 Maître technicien-dentiste
 
 6
 
-Zahntechnikermeisterin / Zahntechnikermeister
+Zahntechnikermeisterin /
+Zahntechnikermeister
 
-Maestra odontotecnica / Maestro odontotecnica
+Maestra odontotecnica /
+Maestro odontotecnica
 
 54131
 
@@ -7577,29 +7955,6 @@ Maestra tessile con diploma federale /
 Maestro tessile con diploma federale
 
 26331
-
-66
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Maître viticultrice /
 Maître viticulteur
@@ -7651,40 +8006,28 @@ fune con diploma federale /
 Manager degli impianti di trasporto a
 fune con diploma federale
 
+64635
+
 Manager en commerce de détail avec
 diplôme fédéral /
 Manager en commerce de détail avec
 diplôme fédéral
 
+Detailhandelsmanagerin mit eidg.
+Manager nel commercio al dettaglio
+Diplom /
+con diploma federale /
+Detailhandelsmanager mit eidg. Diplom Manager nel commercio al dettaglio
+con diploma federale
+
+70233
+
+68
+
 7
 
-Detailhandelsmanagerin mit eidg.
-Manager nel commercio al dettaglio con 70233
-Diplom /
-diploma federale /
-Detailhandelsmanager mit eidg. Diplom Manager nel commercio al dettaglio con
-diploma federale
-
-Manager en publication avec diplôme
-fédéral / Manager en publication avec diplôme fédéral
-
-6
-
-Publikationsmanagerin mit eidg. Diplom / Publikationsmanager mit eidg. Diplom
-
-67
-
-Manager in pubblicazioni con diploma
-federale / Manager in pubblicazioni con diploma
-federale
-
-64635
-
-34533
-
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -7696,14 +8039,34 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
+412.105.12
+
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
-Manager en transports publics diplômée / Manager en transports publics
-diplômé
+Manager en publication avec diplôme
+fédéral /
+Manager en publication avec diplôme
+fédéral
+
+6
+
+Publikationsmanagerin mit eidg. Diplom /
+Publikationsmanager mit eidg. Diplom
+
+Manager in pubblicazioni con diploma
+federale /
+Manager in pubblicazioni con diploma
+federale
+
+34533
+
+Manager en transports publics diplômée /
+Manager en transports publics diplômé
 
 6
 
@@ -7712,6 +8075,8 @@ Dipl. Manager öffentlicher Verkehr
 
 Manager dei trasporti pubblici diplomata /
 Manager dei trasporti pubblici diplomato
+
+77335
 
 Marketing manager diplômée ES /
 Marketing manager diplômé ES
@@ -7732,7 +8097,7 @@ Mentor d’entreprise avec brevet fédéral
 Betriebliche Mentorin mit eidg.
 Fachausweis /
 Betrieblicher Mentor mit eidg.
-Fachausweis
+Fachausweis /
 
 Mentore aziendale con attestato professionale /
 Mentore aziendale con attestato professionale
@@ -7769,33 +8134,15 @@ Ayurveda-Medizin
 
 Medicina ayurvedica
 
-Naturheilpraktikerin mit eidg. Diplom /
-Naturheilpraktiker mit eidg. Diplom
-
-Naturopata con diploma federale /
-Naturopata con diploma federale
-
-Homöopathie
-
-Omeopatia
-
 Médecine ayurvédique
-Naturopathe avec diplôme fédéral /
-Naturopathe avec diplôme fédéral
-Homéopathie
 
-68
-
-6
-
-77335
+69
 
 94345
 
-85831
+412.105.12
 
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
+Formation professionnelle
 
 Titre protégé (f/m)
 
@@ -7807,28 +8154,44 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
-412.105.12
-
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Naturopathe avec diplôme fédéral /
 Naturopathe avec diplôme fédéral
 
 6
 
-Médecine traditionnelle chinoise MTC
-Naturopathe avec diplôme fédéral /
-Naturopathe avec diplôme fédéral
+Naturheilpraktikerin mit eidg. Diplom /
+Naturheilpraktiker mit eidg. Diplom
+
+Naturopata con diploma federale /
+Naturopata con diploma federale
+
+Homöopathie
+
+Omeopatia
+
+6
 
 Naturheilpraktikerin mit eidg. Diplom /
 Naturheilpraktiker mit eidg. Diplom
 
 Naturopata con diploma federale /
 Naturopata con diploma federale
+
+Homéopathie
+Naturopathe avec diplôme fédéral /
+Naturopathe avec diplôme fédéral
+Médecine traditionnelle chinoise MTC
+Naturopathe avec diplôme fédéral /
+Naturopathe avec diplôme fédéral
+
+85831
 
 85832
 
@@ -7867,51 +8230,39 @@ Ufficiale dello stato civile con attestato
 professionale federale
 
 Opératrice d’installations de centrale
-nucléaire avec brevet fédéral /
+nucléaire avec brevet fédéral
 Opérateur d’installations de centrale
 nucléaire avec brevet fédéral
 
 5
 
-Kernkraftwerk Anlagenoperateurin mit
-eidg. Fachausweis /
-Kernkraftwerk Anlagenoperateur mit
-eidg. Fachausweis
+Kernkraftwerk Anlagenoperateurin
+mit eidg. Fachausweis /
+Kernkraftwerk Anlagenoperateur
+mit eidg. Fachausweis
 
 Operatrice di impianti di centrali nucleari 52239
 con attestato professionale federale /
 Operatore di impianti di centrali nucleari
 con attestato professionale federale
 
-Orthoptiste diplômée ES / Orthoptiste diplômé ES
+Orthoptiste diplômée ES /
+Orthoptiste diplômé ES
 
 6
 
 Dipl. Orthoptistin HF /
 Dipl. Orthoptist HF
 
-Ortottista diplomata SSS / Ortottista diplomato SSS
+Ortottista diplomata SSS /
+Ortottista diplomato SSS
 
-Packaging Manager avec diplôme
-fédéral / Packaging Manager avec diplôme fédéral
-
-6
-
-Packaging-Managerin mit eidg. Diplom /
-Packaging-Manager mit eidg. Diplom
-
-Packaging Manager con diploma
-federale / Packaging Manager con diploma federale
-
-69
+70
 
 67140
 
-33330
-
-412.105.12
-
-Formation professionnelle
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
 
 Titre protégé (f/m)
 
@@ -7923,11 +8274,31 @@ Geschützter Titel (w/m)
 
 Titolo protetto (f/m)
 
+412.105.12
+
 No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
+
+Packaging Manager avec diplôme
+fédéral /
+Packaging Manager avec diplôme
+fédéral
+
+6
+
+Packaging-Managerin mit eidg. Diplom /
+Packaging-Manager mit eidg. Diplom
+
+Packaging Manager con diploma
+federale /
+Packaging Manager con diploma
+federale
+
+33330
 
 Paysanne avec brevet fédéral /
 Responsable de ménage agricole avec
@@ -7961,14 +8332,67 @@ rurale diplomato
 
 15038
 
-Podologue diplômée ES / Podologue diplômé ES
+Physiothérapeute pour animaux avec
+diplôme fédéral /
+Physiothérapeute pour animaux avec
+diplôme fédéral
+
+7
+
+Tierphysiotherapeutin mit eidg. Diplom/ Fisioterapista per animali con diploma
+Tierphysiotherapeut mit eidg. Diplom
+federale /
+Fisioterapista per animali con diploma
+federale
+
+Podologue diplômée ES /
+Podologue diplômé ES
 
 6
 
 Dipl. Podologin HF /
 Dipl. Podologe HF
 
-Podologa diplomata SSS / Podologo diplomato SSS
+Podologa diplomata SSS /
+Podologo diplomato SSS
+
+Poêlière-fumiste, maître /
+Poêlier-fumiste, maître
+
+6
+
+Ofenbauer-Meisterin /
+Ofenbauer-Meister
+
+Fumista, maestra /
+Fumista, maestro
+
+71
+
+85739
+
+51232
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Professeure d’escalade avec brevet
 fédéral /
@@ -8017,29 +8441,6 @@ professionale federale
 
 93043
 
-70
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
 Professeure de golf avec brevet fédéral / 5
 Professeur de golf avec brevet fédéral
 
@@ -8067,8 +8468,6 @@ fédéral /
 Professeur de ju-jitsu avec brevet
 fédéral
 
-5
-
 Ju-Jitsulehrerin mit eidg. Fachausweis /
 Ju-Jitsulehrer mit eidg. Fachausweis
 
@@ -8076,6 +8475,32 @@ Maestra di ju-jitsu con attestato professionale federale /
 Maestro di ju-jitsu con attestato professionale federale
 
 92943
+
+72
+
+5
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Professeure de karaté avec brevet
 fédéral /
@@ -8105,29 +8530,7 @@ professionale federale /
 Maestro di pattinaggio con attestato
 professionale federale
 
-71
-
 93044
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Professeure de planche à voile avec
 brevet fédéral /
@@ -8179,6 +8582,29 @@ Maestro di tennis con attestato professionale federale
 
 92947
 
+73
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Professeure de triathlon avec brevet
 fédéral /
 Professeur de triathlon avec brevet
@@ -8226,29 +8652,6 @@ Maestro di vela con attestato professionale federale
 
 92946
 
-72
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
 Professeure en navigation de bateau
 moteur avec brevet fédéral /
 Professeur en navigation de bateau
@@ -8256,7 +8659,7 @@ moteur avec brevet fédéral
 
 5
 
-Bootsfahrlehrerin mit eidg. Fachausweis /
+Bootsfahrlehrerin mit eidg. Fachausweis/
 Bootsfahrlehrer mit eidg. Fachausweis
 
 Maestra di navigazione con barche a
@@ -8285,6 +8688,30 @@ diploma federale
 
 47735
 
+74
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Réalisatrice publicitaire avec diplôme
 fédéral /
 Réalisateur publicitaire avec diplôme
@@ -8311,8 +8738,8 @@ brevet fédéral
 
 Teamleiterin in sozialen und sozialmedizinischen Institutionen mit eidg.
 Fachausweis /
-Teamleiter in sozialen und sozialmedizinischen Institutionen mit
-eidgenössischem Fachausweis
+Teamleiter in sozialen und sozialmedizinischen Institutionen mit eidg.
+Fachausweis
 
 Capo team in istituzioni sociali e medico-sociali con attestato professionale
 federale /
@@ -8322,43 +8749,28 @@ federale
 94341
 
 Responsable de la restauration avec
-brevet fédéral / Responsable de la restauration avec brevet
-fédéral
+brevet fédéral /
+Responsable de la restauration avec
+brevet fédéral
 
 6
 
-Bereichsleiterin Restauration mit eidg.
-Fachausweis / Bereichsleiter Restauration mit eidg. Fachausweis
+Bereichsleiterin Restauration mit
+eidg. Fachausweis /
+Bereichsleiter Restauration mit
+eidg. Fachausweis
 
 Responsabile della ristorazione con
+attestato professionale federale /
+Responsabile della ristorazione con
+attestato professionale federale
+
 78041
-attestato professionale federale / Responsabile della ristorazione con attestato
-professionale federale
-
-73
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Responsable du secteur hôtelier –
-intendance avec brevet fédéral / Responsable du secteur hôtelier – intendance avec brevet fédéral
+intendance avec brevet fédéral /
+Responsable du secteur hôtelier –
+intendance avec brevet fédéral
 
 6
 
@@ -8368,9 +8780,10 @@ mit eidg. Fachausweis
 
 Responsabile del settore alberghiero –
 economia domestica con attestato
-professionale federale / Responsabile del settore alberghiero – economia
-domestica con attestato professionale
-federale
+professionale federale /
+Responsabile del settore alberghiero –
+economia domestica con attestato
+professionale federale
 
 79647
 
@@ -8393,12 +8806,53 @@ logistica diplomato
 
 77334
 
+75
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Restauratrice de véhicules avec brevet
 fédéral /
 Restaurateur de véhicules avec brevet
 fédéral
 
 5
+
+Technique automobile
+Restauratrice de véhicules avec brevet
+fédéral /
+Restaurateur de véhicules avec brevet
+fédéral
+
+5
+
+Carrosserie-tôlerie
+Restauratrice de véhicules avec brevet
+fédéral /
+Restaurateur de véhicules avec brevet
+fédéral
+
+5
+
+Carrosserie-peinture
 
 Fahrzeugrestauratorin mit eidg.
 Fachausweis /
@@ -8408,8 +8862,6 @@ Restauratorice di veicoli con attestato
 professionale federale /
 Restauratore di veicoli con attestato
 professionale federale
-
-52233
 
 Automobiltechnik
 
@@ -8428,18 +8880,57 @@ Carosseriespenglerei
 
 Lattoneria di carrozzeria
 
-Technique automobile
-Restauratrice de véhicules avec brevet
-fédéral /
-Restaurateur de véhicules avec brevet
-fédéral
-Carrosserie-tôlerie
+Fahrzeugrestauratorin mit eidg.
+Fachausweis /
+Fahrzeugrestaurator mit eidg. Fachausweis
 
-74
+Restauratorice di veicoli con attestato
+professionale federale /
+Restauratore di veicoli con attestato
+professionale federale
+
+Carosserielackiererei
+
+Verniciatura di carrozzeria
+Pompiera professionista con attestato
+professionale federale /
+Pompiere professionista con attestato
+professionale federale
+
+Sapeur-pompier professionnelle avec
+brevet fédéral /
+Sapeur-pompier professionnel avec
+brevet fédéral
 
 5
 
+Berufsfeuerwehrfrau mit eidg.
+Fachausweis /
+Berufsfeuerwehrmann mit eidg.
+Fachausweis
+
+Secouriste routier avec brevet féderal /
+Secouriste routier avec brevet féderal
+
+5
+
+Strassenhelferin mit eidg. Fachausweis / Soccorritrice stradale con attestato
+Strassenhelfer mit eidg. Fachausweis
+professionale federale /
+Soccorritore stradale con attestato
+professionale federale
+
+76
+
+52233
+
 52234
+
+52235
+
+84240
+
+77343
 
 Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
 de la formation professionnelle. O du SEFRI
@@ -8460,56 +8951,8 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
-
-Restauratrice de véhicules avec brevet
-fédéral /
-Restaurateur de véhicules avec brevet
-fédéral
-
-5
-
-Carrosserie-peinture
-
-Fahrzeugrestauratorin mit eidg.
-Fachausweis /
-Fahrzeugrestaurator mit eidg. Fachausweis
-
-Restauratorice di veicoli con attestato
-professionale federale /
-Restauratore di veicoli con attestato
-professionale federale
-
-52235
-
-Carosserielackiererei
-
-Verniciatura di carrozzeria
-Pompiera professionista con attestato
-84240
-professionale federale / Pompiere professionista con attestato professionale federale
-
-Sapeur-pompier professionnelle avec
-brevet fédéral / Sapeur-pompier professionnel avec brevet
-fédéral
-
-5
-
-Berufsfeuerwehrfrau mit eidg.
-Fachausweis / Berufsfeuerwehrmann mit eidg. Fachausweis
-
-Secouriste routier avec brevet fédéral /
-Secouriste routier avec brevet fédéral
-
-5
-
-Strassenhelferin mit eidg. Fachausweis / Soccorritrice stradale con attestato
-Strassenhelfer mit eidg. Fachausweis
-professionale federale /
-Soccorritore stradale con attestato
-professionale federale
-
-77343
+optional /
+facoltativo
 
 Sommelière avec brevet fédéral /
 Sommelier avec brevet fédéral
@@ -8520,7 +8963,9 @@ Sommelière mit eidg. Fachausweis /
 Sommelier mit eidg. Fachausweis
 
 Sommelière con attestato professionale
-federale / Sommelier con attestato professionale federale
+federale /
+Sommelier con attestato professionale
+federale
 
 78045
 
@@ -8543,28 +8988,6 @@ attesto professionale federale
 
 95942
 
-75
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
 Spécialiste de commerce international
 avec brevet fédéral /
 Spécialiste de commerce international
@@ -8572,8 +8995,10 @@ avec brevet fédéral
 
 5
 
-Aussenhandelsfachfrau mit eidgenössischem Fachausweis /
-Aussenhandelsfachmann mit eidgenössischem Fachausweis
+Aussenhandelsfachfrau mit eidg.
+Fachausweis /
+Aussenhandelsfachmann mit eidg.
+Fachausweis
 
 Specialista in commercio estero con
 attestato professionale federale /
@@ -8599,13 +9024,14 @@ professionale federale
 
 68146
 
-Spécialiste de l’accompagnement des
+Spécialiste de l’accompagnement
+des personnes en situation de handicap
+avec brevet fédéral /
+Spécialiste de l’accompagnement
+des personnes en situation de handicap
+avec brevet fédéral
+
 5
-personnes en situation de handicap avec
-brevet fédéral /
-Spécialiste de l’accompagnement des
-personnes en situation de handicap avec
-brevet fédéral
 
 Spezialistin für die Begleitung von
 Menschen mit Beeinträchtigungen mit
@@ -8622,12 +9048,38 @@ attestato professionale federale
 
 16144
 
-Spécialiste de la conduite d’équipe avec 6
-brevet fédéral / Spécialiste de la conduite d’équipe avec brevet
-fédéral
+77
 
-Führungsfachfrau mit eidg. Fachausweis / Führungsfachmann mit eidg.
-Fachausweis
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
+Spécialiste de la conduite d’équipe
+avec brevet fédéral /
+Spécialiste de la conduite d’équipe
+avec brevet fédéral
+
+6
+
+Führungsfachfrau mit eidg. Fachausweis /
+Führungsfachmann mit eidg. Fachausweis
 
 Specialista nella direzione di un team
 con attestato professionale federale /
@@ -8643,6 +9095,8 @@ Spécialiste de la sécurité dans les
 institutions de santé et du social avec
 brevet fédéral
 
+5
+
 Sicherheitsspezialistin in Institutionen
 des Gesundheits- und Sozialwesens mit
 eidg. Fachausweis /
@@ -8657,45 +9111,27 @@ sociali e di cura con attestato professionale federale
 
 84444
 
-76
-
-5
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
-
 Spécialiste de logistique avec brevet
-fédéral / Spécialiste de logistique avec brevet fédéral
+fédéral /
+Spécialiste de logistique avec brevet
+fédéral
 
 5
 
-Logistikfachfrau mit eidg. Fachausweis / Logistikfachmann mit eidg.
-Fachausweis
+Logistikfachfrau mit eidg. Fachausweis /
+Logistikfachmann mit eidg. Fachausweis
 
 Specialista della logistica con attestato
-68246
-professionale federale / Specialista della logistica con attestato professionale federale
+professionale federale /
+Specialista della logistica con attestato
+professionale federale
 
-Spécialiste de service technique aprèsvente avec brevet fédéral /
-Spécialiste de service technique aprèsvente avec brevet fédéral
+68246
+
+Spécialiste de service technique
+après-vente avec brevet fédéral /
+Spécialiste de service technique
+après-vente avec brevet fédéral
 
 5
 
@@ -8729,10 +9165,32 @@ federale
 
 95440
 
+78
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Spécialiste de vente avec brevet fédéral /
 Spécialiste de vente avec brevet fédéral
-
-5
 
 Verkaufsfachfrau mit eidg. Fachausweis /
 Verkaufsfachmann mit eidg. Fachausweis
@@ -8743,6 +9201,12 @@ Specialista in vendite con attestato
 professionale federale
 
 84349
+
+Spécialiste des branches de la boulange- 5
+rie-pâtisserie-confiserie avec brevet
+féderal /
+Spécialiste des branches de la boulangerie-pâtisserie-confiserie avec brevet
+féderal
 
 Branchenspezialistin BäckereiKonditorei-Confiserie mit eidg.
 Fachausweis /
@@ -8755,34 +9219,6 @@ Specialista del ramo panetteriapasticcieria-confetteria con attestato
 federale
 
 70343
-
-Spécialiste des branches de la boulange- 5
-rie-pâtisserie-confiserie avec brevet
-féderal /
-Spécialiste des branches de la boulangerie-pâtisserie-confiserie avec brevet
-féderal
-
-77
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Spécialiste des installations de transport
 à câbles avec brevet fédéral /
@@ -8817,7 +9253,32 @@ con attestato professionale federale /
 Specialista del commercio al dettaglio
 con attestato professionale federale
 
+79
+
+5
+
 70240
+
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
 
 Spécialiste du domaine équin avec
 brevet fédéral /
@@ -8826,26 +9287,51 @@ brevet fédéral
 
 5
 
-Spezialistin der Pferdebranche mit eidg.
-Fachausweis /
-Spezialist der Pferdebranche mit eidg.
-Fachausweis
+Soins et services
+Spécialiste du domaine équin avec
+brevet fédéral /
+Spécialiste du domaine équin avec
+brevet fédéral
+
+5
+
+Chevaux d’allures
+Spécialiste du domaine équin avec
+brevet fédéral /
+Spécialiste du domaine équin avec
+brevet fédéral
+
+5
+
+Attelage
+Spécialiste du domaine équin avec
+brevet fédéral /
+Spécialiste du domaine équin avec
+brevet fédéral
+Monte classique
+
+80
+
+5
+
+Spezialistin der Pferdebranche mit
+eidg. Fachausweis /
+Spezialist der Pferdebranche mit
+eidg. Fachausweis
 
 Specialista del settore cavallo con
 attestato professionale federale /
 Specialista del settore cavallo con
 attestato professionale federale
 
-18041
-
 Betreuung und Dienstleistungen
 
 Assistenza e servizi
 
-Spezialistin der Pferdebranche mit eidg.
-Fachausweis /
-Spezialist der Pferdebranche mit eidg.
-Fachausweis
+Spezialistin der Pferdebranche mit
+eidg. Fachausweis /
+Spezialist der Pferdebranche mit
+eidg. Fachausweis
 
 Specialista del settore cavallo con
 attestato professionale federale /
@@ -8856,18 +9342,41 @@ Gangpferdreiten
 
 Cavalli d’andatura
 
-Soins et services
-Spécialiste du domaine équin avec
-brevet fédéral /
-Spécialiste du domaine équin avec
-brevet fédéral
-Chevaux d’allures
+Spezialistin der Pferdebranche mit
+eidg. Fachausweis /
+Spezialist der Pferdebranche mit
+eidg. Fachausweis
 
-78
+Specialista del settore cavallo con
+attestato professionale federale /
+Specialista del settore cavallo con
+attestato professionale federale
 
-5
+Gespannfahren
+
+Attacchi
+
+Spezialistin der Pferdebranche mit
+eidg. Fachausweis /
+Spezialist der Pferdebranche mit
+eidg. Fachausweis
+
+Specialista del settore cavallo con
+attestato professionale federale /
+Specialista del settore cavallo con
+attestato professionale federale
+
+Klassisches Reiten
+
+Monta classica
+
+18041
 
 18044
+
+18046
+
+18042
 
 Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
 de la formation professionnelle. O du SEFRI
@@ -8888,24 +9397,9 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
-Spécialiste du domaine équin avec
-brevet fédéral /
-Spécialiste du domaine équin avec
-brevet fédéral
-
-5
-
-Attelage
-Spécialiste du domaine équin avec
-brevet fédéral /
-Spécialiste du domaine équin avec
-brevet fédéral
-
-5
-
-Monte classique
 Spécialiste du domaine équin avec
 brevet fédéral /
 Spécialiste du domaine équin avec
@@ -8918,44 +9412,15 @@ Spécialiste du domaine équin avec
 brevet fédéral /
 Spécialiste du domaine équin avec
 brevet fédéral
-Monte western
-
-79
 
 5
 
-Spezialistin der Pferdebranche mit eidg.
-Fachausweis /
-Spezialist der Pferdebranche mit eidg.
-Fachausweis
+Monte western
 
-Specialista del settore cavallo con
-attestato professionale federale /
-Specialista del settore cavallo con
-attestato professionale federale
-
-Gespannfahren
-
-Attacchi
-
-Spezialistin der Pferdebranche mit eidg.
-Fachausweis /
-Spezialist der Pferdebranche mit eidg.
-Fachausweis
-
-Specialista del settore cavallo con
-attestato professionale federale /
-Specialista del settore cavallo con
-attestato professionale federale
-
-Klassisches Reiten
-
-Monta classica
-
-Spezialistin der Pferdebranche mit eidg.
-Fachausweis /
-Spezialist der Pferdebranche mit eidg.
-Fachausweis
+Spezialistin der Pferdebranche mit
+eidg. Fachausweis /
+Spezialist der Pferdebranche mit
+eidg. Fachausweis
 
 Specialista del settore cavallo con
 attestato professionale federale /
@@ -8966,10 +9431,10 @@ Pferderennsport
 
 Cavalli da corsa
 
-Spezialistin der Pferdebranche mit eidg.
-Fachausweis /
-Spezialist der Pferdebranche mit eidg.
-Fachausweis
+Spezialistin der Pferdebranche mit
+eidg. Fachausweis /
+Spezialist der Pferdebranche mit
+eidg. Fachausweis
 
 Specialista del settore cavallo con
 attestato professionale federale /
@@ -8979,34 +9444,6 @@ attestato professionale federale
 Westernreiten
 
 Monta western
-
-18046
-
-18042
-
-18045
-
-18043
-
-412.105.12
-
-Formation professionnelle
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Spécialiste du service de pistes et de
 sauvetage avec brevet fédéral /
@@ -9052,12 +9489,41 @@ controllata con attestato professionale /
 Specialista in ventilazione meccanica
 controllata con attestato professionale
 
+81
+
+18045
+
+18043
+
+95941
+
 47643
 
-Spécialiste en assurance-maladie avec
-brevet fédéral /
-Spécialiste en assurance-maladie avec
-brevet fédéral
+412.105.12
+
+Formation professionnelle
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
+Spécialiste en assurance-maladie
+avec brevet fédéral /
+Spécialiste en assurance-maladie
+avec brevet fédéral
 
 5
 
@@ -9075,15 +9541,15 @@ federale
 
 72041
 
-Spécialiste en assurances sociales avec
-brevet fédéral /
-Spécialiste en assurances sociales avec
-brevet fédéral
+Spécialiste en assurances sociales
+avec brevet fédéral /
+Spécialiste en assurances sociales
+avec brevet fédéral
 
 5
 
-Sozialversicherungs-Fachfrau mit eidg.
-Fachausweis /
+Sozialversicherungs-Fachfrau mit
+eidg. Fachausweis /
 Sozialversicherungs-Fachmann mit
 eidg. Fachausweis
 
@@ -9095,31 +9561,6 @@ sociale con attestato professionale
 federale
 
 72644
-
-80
-
-95941
-
-Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
-de la formation professionnelle. O du SEFRI
-
-Titre protégé (f/m)
-
-Classification CNC /
-Einstufung NQR /
-Classificazione QNQ
-
-Geschützter Titel (w/m)
-
-Titolo protetto (f/m)
-
-412.105.12
-
-No profession /
-Berufsnummer(n) /
-N. professione
-si disponible /
-optional / facoltativo
 
 Spécialiste en codage médical avec
 brevet fédéral /
@@ -9140,8 +9581,51 @@ attestato professionale federale
 
 86240
 
+Spécialiste en communication avec
+brevet fédéral /
+Spécialiste en communication avec
+brevet fédéral
+
+5
+
+Kommunikationsfachfrau mit eidg.
+Fachausweis /
+Kommunikationsfachmann mit eidg.
+Fachausweis
+
+Specialista della comunicazione con
+attestato professionale federale /
+Specialista della comunicazione con
+attestato professionale federale
+
+72249
+
+82
+
+Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
+de la formation professionnelle. O du SEFRI
+
+Titre protégé (f/m)
+
+Classification CNC /
+Einstufung NQR /
+Classificazione QNQ
+
+Geschützter Titel (w/m)
+
+Titolo protetto (f/m)
+
+412.105.12
+
+No profession /
+Berufsnummer(n) /
+N. professione
+si disponible /
+optional /
+facoltativo
+
 Spécialiste en diagnostic neurophysiologique avec brevet fédéral /
-Spécialiste en diagnostic neurophysiologique avec brevet fédéral /
+Spécialiste en diagnostic neurophysiologique avec brevet fédéral
 
 5
 
@@ -9154,8 +9638,6 @@ Specialista in diagnostica neurofisiologica con attestato professionale
 federale /
 Specialista in diagnostica neurofisiologica con attestato professionale
 federale
-
-85030
 
 Spécialiste en droit diplômée ES /
 Spécialiste en droit diplômé ES
@@ -9178,22 +9660,24 @@ avec brevet fédéral
 Fachfrau im Finanz- und Rechnungswesen mit eidg. Fachausweis /
 Fachmann im Finanz- und Rechnungswesen mit eidg. Fachausweis
 
-Specialista in finanza e contabilità con
-attestato professionale federale /
-Specialista in finanza e contabilità con
-attestato professionale federale
+Specialista in finanza e contabilità
+con attestato professionale federale /
+Specialista in finanza e contabilità
+con attestato professionale federale
 
 68340
 
 Spécialiste en finition des médias
-imprimés avec brevet fédéral / Spécialiste en finition des médias imprimés
-avec brevet fédéral
+imprimés avec brevet fédéral /
+Spécialiste en finition des médias
+imprimés avec brevet fédéral
 
 5
 
 Spezialistin für Printmedienverarbeitung
-mit eidg. Fachausweis / Spezialist für Printmedienverarbeitung mit
-eidg. Fachausweis
+mit eidg. Fachausweis /
+Spezialist für Printmedienverarbeitung
+mit eidg. Fachausweis
 
 Specialista di postpress e allestimento
 con attestato professionale federale /
@@ -9202,7 +9686,26 @@ con attestato professionale federale
 
 35343
 
-81
+Spécialiste en gestion hospitalière avec
+brevet fédéral /
+Spécialiste en gestion hospitalière avec
+brevet fédéral
+
+5
+
+Spitalfachfrau mit eidg. Fachausweis /
+Spitalfachmann mit eidg. Fachausweis
+
+Specialista in gestione ospedaliera
+con attestato professionale federale /
+Specialista in gestione ospedaliera
+con attestato professionale federale
+
+67040
+
+83
+
+85030
 
 412.105.12
 
@@ -9222,38 +9725,25 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
-
-Spécialiste en gestion hospitalière avec
-brevet fédéral /
-Spécialiste en gestion hospitalière avec
-brevet fédéral
-
-5
-
-Spitalfachfrau mit eidg. Fachausweis /
-Spitalfachmann mit eidg. Fachausweis
-
-Specialista in gestione ospedaliera con
-attestato professionale federale /
-Specialista in gestione ospedaliera con
-attestato professionale federale
-
-67040
+optional /
+facoltativo
 
 Spécialiste en impression et emballage
-avec brevet fédéral / Spécialiste en impression et emballage avec
-brevet fédéral
+avec brevet fédéral /
+Spécialiste en impression et emballage
+avec brevet fédéral
 
 5
 
 Betriebsfachfrau Druck- und Verpackungstechnologie mit eidg. Fachausweis /
 Betriebsfachmann Druck- und Verpackungstechnologie mit eidg. Fachausweis
 
-Specialista aziendale nelle tecnologie di
-stampa ed imballaggio con attestato
-professionale federale / Specialista aziendale nelle tecnologie di stampa
-ed imballaggio con attestato professionale federale
+Specialista aziendale nelle tecnologie
+di stampa ed imballaggio con attestato
+professionale federale /
+Specialista aziendale nelle tecnologie
+di stampa ed imballaggio con attestato
+professionale federale
 
 34141
 
@@ -9286,9 +9776,9 @@ avec brevet fédéral
 5
 
 Spezialistin für angewandte Kinästhetik
-mit eidgenössischem Fachausweis /
+mit eidg. Fachausweis /
 Spezialist für angewandte Kinästhetik
-mit eidgenössischem Fachausweis
+mit eidg. Fachausweis
 
 Specialista in cinestetica applicata con
 attestato professionale federale /
@@ -9314,7 +9804,24 @@ professionale federale
 
 84348
 
-82
+Spécialiste en minage avec brevet
+fédéral /
+Spécialiste en minage avec brevet
+fédéral
+
+5
+
+Sprengfachfrau mit eidg. Fachausweis /
+Sprengfachmann mit eidg. Fachausweis
+
+Specialista del brillamento con attestato
+professionale federale /
+Specialista del brillamento con attestato
+professionale federale
+
+52341
+
+84
 
 Registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes
 de la formation professionnelle. O du SEFRI
@@ -9335,26 +9842,13 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
-
-Spécialiste en minage avec brevet
-fédéral /
-Spécialiste en minage avec brevet
-fédéral
-
-5
-
-Sprengfachfrau mit eidg. Fachausweis /
-Sprengfachmann mit eidg. Fachausweis
-
-Specialista del brillamento con attestato
-professionale federale /
-Specialista del brillamento con attestato
-professionale federale
+optional /
+facoltativo
 
 Spécialiste en organisation d’entreprise
-avec brevet fédéral / Spécialiste en organisation d’entreprise avec
-brevet fédéral
+avec brevet fédéral /
+Spécialiste en organisation d’entreprise
+avec brevet fédéral
 
 5
 
@@ -9427,9 +9921,7 @@ fédéral /
 Spécialiste en pneumatiques avec brevet
 fédéral
 
-83
-
-52341
+85
 
 412.105.12
 
@@ -9449,7 +9941,8 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Spécialiste en promotion de l’activité
 physique et de la santé avec brevet
@@ -9472,10 +9965,10 @@ attestato professionale federale
 
 85040 / 85041
 
-Spécialiste en protection incendie avec
-brevet fédéral /
-Spécialiste en protection incendie avec
-brevet fédéral
+Spécialiste en protection incendie
+avec brevet fédéral /
+Spécialiste en protection incendie
+avec brevet fédéral
 
 5
 
@@ -9491,15 +9984,17 @@ professionale federale
 
 844447
 
-Spécialiste en systèmes thermiques avec 5
-brevet fédéral /
-Spécialiste en systèmes thermiques avec
-brevet fédéral
+Spécialiste en systèmes thermiques
+avec brevet fédéral /
+Spécialiste en systèmes thermiques
+avec brevet fédéral
 
-Fachfrau für Wärmesysteme mit eidg.
-Fachausweis /
-Fachmann für Wärmesysteme mit eidg.
-Fachausweis
+5
+
+Fachfrau für Wärmesysteme mit
+eidg. Fachausweis /
+Fachmann für Wärmesysteme mit
+eidg. Fachausweis
 
 Specialista in sistemi termici con
 attestato professionale federale /
@@ -9508,34 +10003,34 @@ attestato professionale federale
 
 66646
 
-Bois
-
 Feuerungstechnik Holz
 
 Legna
 
-Spécialiste en systèmes thermiques avec 5
-brevet fédéral /
-Spécialiste en systèmes thermiques avec
-brevet fédéral
-
-Fachfrau für Wärmesysteme mit eidg.
-Fachausweis /
-Fachmann für Wärmesysteme mit eidg.
-Fachausweis
+Fachfrau für Wärmesysteme mit
+eidg. Fachausweis /
+Fachmann für Wärmesysteme mit
+eidg. Fachausweis
 
 Specialista in sistemi termici con
 attestato professionale federale /
 Specialista in sistemi termici con
 attestato professionale federale
 
-Mazout et gaz
-
 Feuerungstechnik Öl und Gas
 
 Olio e gas
 
-84
+Bois
+Spécialiste en systèmes thermiques
+avec brevet fédéral /
+Spécialiste en systèmes thermiques
+avec brevet fédéral
+Mazout et gaz
+
+86
+
+5
 
 66645
 
@@ -9558,66 +10053,79 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
-Spécialiste en systèmes thermiques avec 5
-brevet fédéral /
-Spécialiste en systèmes thermiques avec
-brevet fédéral
+Spécialiste en systèmes thermiques
+avec brevet fédéral /
+Spécialiste en systèmes thermiques
+avec brevet fédéral
 
-Fachfrau für Wärmesysteme mit eidg.
-Fachausweis /
-Fachmann für Wärmesysteme mit eidg.
-Fachausweis
+5
+
+Pompes à chaleur
+Spécialiste en systèmes thermiques
+avec brevet fédéral /
+Spécialiste en systèmes thermiques
+avec brevet fédéral
+
+5
+
+Mazout
+Spécialiste en systèmes thermiques
+avec brevet fédéral /
+Spécialiste en systèmes thermiques
+avec brevet fédéral
+
+5
+
+Gaz
+Spécialiste en transports publics
+avec brevet fédéral /
+Spécialiste en transports publics
+avec brevet fédéral
+
+87
+
+5
+
+Fachfrau für Wärmesysteme mit
+eidg. Fachausweis /
+Fachmann für Wärmesysteme mit
+eidg. Fachausweis
 
 Specialista in sistemi termici con
 attestato professionale federale /
 Specialista in sistemi termici con
 attestato professionale federale
-
-Pompes à chaleur
 
 Wärmepumpen
 
 Pompe di calore
 
-Spécialiste en systèmes thermiques avec 5
-brevet fédéral /
-Spécialiste en systèmes thermiques avec
-brevet fédéral
-
-Fachfrau für Wärmesysteme mit eidg.
-Fachausweis /
-Fachmann für Wärmesysteme mit eidg.
-Fachausweis
+Fachfrau für Wärmesysteme mit
+eidg. Fachausweis /
+Fachmann für Wärmesysteme mit
+eidg. Fachausweis
 
 Specialista in sistemi termici con
 attestato professionale federale /
 Specialista in sistemi termici con
 attestato professionale federale
-
-Mazout
 
 Feuerungstechnik Öl
 
 Olio
 
-Spécialiste en systèmes thermiques avec 5
-brevet fédéral /
-Spécialiste en systèmes thermiques avec
-brevet fédéral
-
-Fachfrau für Wärmesysteme mit eidg.
-Fachausweis /
-Fachmann für Wärmesysteme mit eidg.
-Fachausweis
+Fachfrau für Wärmesysteme mit
+eidg. Fachausweis /
+Fachmann für Wärmesysteme mit
+eidg. Fachausweis
 
 Specialista in sistemi termici con
 attestato professionale federale /
 Specialista in sistemi termici con
 attestato professionale federale
-
-Gaz
 
 Feuerungstechnik Gas
 
@@ -9625,22 +10133,13 @@ Gas
 
 Spezialistin öffentlicher Verkehr mit
 eidg. Fachausweis /
-Spezialist öffentlicher Verkehr mit eidg.
-Fachausweis
+Spezialist öffentlicher Verkehr mit
+eidg. Fachausweis
 
 Specialista dei trasporti pubblici con
 attestato professionale federale /
 Specialista dei trasporti pubblici con
 attestato professionale federale
-
-Spécialiste en transports publics avec
-brevet fédéral /
-Spécialiste en transports publics avec
-brevet fédéral
-
-85
-
-5
 
 66647
 
@@ -9668,12 +10167,15 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
-Spécialiste en vernissage industriel avec 5
-brevet fédéral /
-Spécialiste en vernissage industriel avec
-brevet fédéral
+Spécialiste en vernissage industriel
+avec brevet fédéral /
+Spécialiste en vernissage industriel
+avec brevet fédéral
+
+5
 
 Lackierfachfrau Industrie mit eidg.
 Fachausweis /
@@ -9687,15 +10189,17 @@ attesto professionale federale
 
 53242
 
-Spécialiste établissements de bains avec 5
-brevet fédéral /
-Spécialiste établissements de bains avec
-brevet fédéral
+Spécialiste établissements de bains
+avec brevet fédéral /
+Spécialiste établissements de bains
+avec brevet fédéral
+
+5
 
 Fachfrau Badeanlagen mit eidg.
 Fachausweis /
 Fachmann Badeanlagen mit eidg.
-Fachausweis
+Fachausweis /
 
 Specialista stabilimenti balneari con
 attestato professionale federale /
@@ -9705,12 +10209,16 @@ attestato professionale federale
 82341
 
 Spécialiste pour la sécurité des citernes
-avec brevet fédéral / Spécialiste pour la sécurité des citernes avec
-brevet fédéral
+avec brevet fédéral /
+Spécialiste pour la sécurité des citernes
+avec brevet fédéral
 
-Spezialistin für Tanksicherheit mit eidg.
-Fachausweis / Spezialist für Tanksicherheit mit eidg.
-Fachausweis
+5
+
+Spezialistin für Tanksicherheit mit
+eidg. Fachausweis /
+Spezialist für Tanksicherheit mit
+eidg. Fachausweis
 
 Specialista per la sicurezza dei serbatoi
 con attestato professionale federale /
@@ -9724,9 +10232,10 @@ Fachrichtung Gewässerschutz
 Specializzazione: Apparecchi per la
 protezione delle acque
 
-Spezialistin für Tanksicherheit mit eidg.
-Fachausweis / Spezialist für Tanksicherheit mit eidg.
-Fachausweis
+Spezialistin für Tanksicherheit mit
+eidg. Fachausweis /
+Spezialist für Tanksicherheit mit
+eidg. Fachausweis
 
 Specialista per la sicurezza dei serbatoi
 con attestato professionale federale /
@@ -9737,21 +10246,22 @@ Fachrichtung Tankkontrolle
 
 Specializzazione: Controllo di serbatoio
 
-Technische Kauffrau mit eidg. Fachausweis /
-Technischer Kaufmann mit eidg. Fachausweis
+Technische Kauffrau mit eidg.
+Fachausweis /
+Technischer Kaufmann mit eidg.
+Fachausweis
 
 Agente tecnico-commerciale con
 attestato professionale federale /
 Agente tecnico-commerciale con
 attestato professionale federale
 
-5
-
 Orientation: Appareils de protection
 des eaux
 Spécialiste pour la sécurité des citernes
-avec brevet fédéral / Spécialiste pour la sécurité des citernes avec
-brevet fédéral
+avec brevet fédéral /
+Spécialiste pour la sécurité des citernes
+avec brevet fédéral
 
 5
 
@@ -9761,7 +10271,7 @@ brevet fédéral /
 Spécialiste technico-gestionnaire avec
 brevet fédéral
 
-86
+88
 
 6
 
@@ -9788,10 +10298,11 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Superviseur-coach avec diplôme fédé6
-ral /
+ral/
 Superviseur-coach avec diplôme fédéral
 
 Supervisorin-Coach mit eidg. Diplom /
@@ -9816,16 +10327,21 @@ Supply Chain Manager diplomato
 68233
 
 Technicienne ambulancière avec brevet
-fédéral / Technicien ambulancier avec brevet fédéral
+fédéral /
+Technicien ambulancier avec brevet
+fédéral
 
 5
 
-Transportsanitäterin mit eidg. Fachausweis / Transportsanitäter mit eidg.
-Fachausweis
+Transportsanitäterin mit eidg. Fachausweis /
+Transportsanitäter mit eidg. Fachausweis
 
-Soccorritrice ausiliaria d’ambulanza con 87140
-attestato professionale federale / Soccorritore ausiliario d’ambulanza con
-attestato professionale federale
+Soccorritrice ausiliaria d’ambulanza
+con attestato professionale federale /
+Soccorritore ausiliario d’ambulanza
+con attestato professionale federale
+
+87140
 
 Technicienne audiovisuel avec brevet
 fédéral /
@@ -9843,6 +10359,8 @@ Tecnica dell’audiovisivo con attestato
 professionale federale /
 Tecnico dell’audiovisivo con attestato
 professionale federale
+
+16143
 
 Technicienne diplômée ES /
 Technicien diplômé ES
@@ -9874,11 +10392,9 @@ Technicienne diplômée ES /
 Technicien diplômé ES
 Planification des travaux
 
-87
+89
 
 6
-
-16143
 
 412.105.12
 
@@ -9898,7 +10414,8 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Technicienne diplômée ES /
 Technicien diplômé ES
@@ -9911,7 +10428,7 @@ Technicien diplômé ES
 
 6
 
-Energie et environnement
+Énergie et environnement
 Technicienne diplômée ES /
 Technicien diplômé ES
 
@@ -9934,7 +10451,7 @@ Technicienne diplômée ES /
 Technicien diplômé ES
 en informatique
 
-88
+90
 
 6
 
@@ -10017,7 +10534,8 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Technicienne diplômée ES /
 Technicien diplômé ES
@@ -10053,7 +10571,7 @@ Technicienne diplômée ES /
 Technicien diplômé ES
 Systèmes industriels
 
-89
+91
 
 6
 
@@ -10135,7 +10653,8 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Technicienne diplômée ES /
 Technicien diplômé ES
@@ -10156,8 +10675,9 @@ Technicien diplômé ES
 
 Processus d’entreprise
 Technicienne en analyses biomédicales
-diplômée ES / Technicien en analyses biomédicales diplômé
-ES
+diplômée ES /
+Technicien en analyses biomédicales
+diplômé ES
 
 6
 
@@ -10191,8 +10711,9 @@ Unternehmensprozesse
 
 Processi aziendali
 
-Dipl. biomedizinische Analytikerin HF / Tecnica in analisi biomediche diplomaDipl. biomedizinischer Analytiker HF
-ta SSS /
+Dipl. biomedizinische Analytikerin HF / Tecnica in analisi biomediche diplomata
+Dipl. biomedizinischer Analytiker HF
+SSS /
 Tecnico in analisi biomediche diplomato SSS
 
 Technicienne en opérations des marchés 5
@@ -10209,7 +10730,9 @@ ziari con attestato professionale federale
 Tecnico in operazioni di mercati finanziari con attestato professionale federale
 
 Technicienne en radiologie médicale
-diplômée ES / Technicien en radiologie médicale diplômé ES
+diplômée ES /
+Technicien en radiologie médicale
+diplômé ES
 
 Dipl. Fachfrau für medizinischtechnische Radiologie HF /
 Dipl. Fachmann für medizinischtechnische Radiologie HF
@@ -10219,7 +10742,7 @@ SSS /
 Tecnico di radiologia medica diplomato
 SSS
 
-90
+92
 
 6
 
@@ -10242,12 +10765,13 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
 
 Technicienne en radiologie médicale
-diplômée ES / Technicien en radiologie médicale diplômé ES
-
-6
+diplômée ES /
+Technicien en radiologie médicale
+diplômé ES
 
 Dipl. Radiologiefachfrau HF /
 Dipl. Radiologiefachmann HF
@@ -10258,15 +10782,18 @@ Tecnico di radiologia medica diplomato
 SSS
 
 Technicienne en salle d’opération
-diplômée ES / Technicien en salle d’opération diplômé ES
-
 6
+diplômée ES /
+Technicien en salle d’opération diplômé
+ES
 
 Dipl. Fachfrau Operationstechnik HF /
 Dipl. Fachmann Operationstechnik HF
 
 Tecnica di sala operatoria diplomata
-SSS / Tecnico di sala operatoria diplomato SSS
+SSS /
+Tecnico di sala operatoria diplomato
+SSS
 
 Technicienne vitivinicole dipl. ES /
 Technicien vitivinicole dipl. ES
@@ -10314,28 +10841,11 @@ professionale federale /
 Tecnico alimentarista con attestato
 professionale federale
 
-21441
-
-Technologue en denrées alimentaires
-avec diplôme fédéral /
-Technologue en denrées alimentaires
-avec diplôme fédéral
+93
 
 6
 
-Lebensmitteltechnologin mit eidg.
-Diplom /
-Lebensmitteltechnologe mit eidg.
-Diplom
-
-Tecnica alimentarista con diploma
-federale /
-Tecnico alimentarista con diploma
-federale
-
-21431
-
-91
+21441
 
 412.105.12
 
@@ -10355,18 +10865,33 @@ No profession /
 Berufsnummer(n) /
 N. professione
 si disponible /
-optional / facoltativo
+optional /
+facoltativo
+
+Technologue en denrées alimentaires
+avec diplôme fédéral /
+Technologue en denrées alimentaires
+avec diplôme fédéral
+
+Lebensmitteltechnologin mit eidg.
+Diplom /
+Lebensmitteltechnologe mit eidg.
+Diplom
+
+Tecnica alimentarista con diploma
+federale /
+Tecnico alimentarista con diploma
+federale
 
 Techno-polygraphe avec brevet fédéral / 5
 Techno-polygraphe avec brevet fédéral
 
-Techno-Polygrafin mit eidg. Fachausweis / Techno-Polygraf mit eidg.
-Fachausweis
+Techno-Polygrafin mit eidg. Fachausweis /
+Techno-Polygraf mit eidg. Fachausweis
 
-Tecno-poligrafa con attestato professionale federale / Tecno-poligrafo con
-attestato professionale federale
-
-34041
+Tecno-poligrafa con attestato professio- 34041
+nale federale /
+Tecno-poligrafo con attestato professionale federale
 
 Thérapeute complémentaire avec
 diplôme fédéral /
@@ -10375,10 +10900,10 @@ diplôme fédéral
 
 6
 
-KomplementärTherapeutin mit eidg.
-Diplom /
-KomplementärTherapeut mit eidg.
-Diplom
+KomplementärTherapeutin mit
+eidg. Diplom /
+KomplementärTherapeut mit
+eidg. Diplom
 
 Terapista Complementare con diploma
 federale /
@@ -10402,7 +10927,11 @@ federale
 
 65841
 
-92
+94
+
+6
+
+21431
 
 Registre des diplômes de la formation professionnelle classés
 dans le cadre national des certifications pour les diplômes de
@@ -10410,10 +10939,10 @@ la formation professionnelle. O du SEFRI
 
 412.105.12
 
-93
+95
 
 412.105.12
 
-94
+96
 
 Formation professionnelle
