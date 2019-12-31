@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "350"
 title: "Gesetz über die Luzerner Polizei"
 lang: "de"
-version: "2018-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/350/versions/3212/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/350/versions/3453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Luzerner Polizei
 
 (PolG)
 
-vom 27.01.1998 (Stand 01.02.2018)
+vom 27.01.1998 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -39,17 +39,17 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat kann der Luzerner Polizei durch Verordnung weitere Aufgaben zuweisen.
 
-###### § 1a \* Vorbehalt der Strafprozessordnungen
+###### § 1a \* Vorbehalt des eidgenössischen Strafverfahrensrechts \*
 
-<sup>1</sup> Für die Tätigkeit der Polizei in der Verfolgung der Straftaten gelten die Schweizerische Strafprozessordnung (StPO) vom 5. Oktober 2007[^3] und die Schweizerische Jugendstrafprozessordnung vom 20. März 2009[^4]. \*
+<sup>1</sup> Für die Tätigkeit der Polizei in der Verfolgung der Straftaten gelten die Schweizerische Strafprozessordnung (StPO) vom 5. Oktober 2007[^3] und die Schweizerische Jugendstrafprozessordnung vom 20. März 2009[^4]. Vorbehalten bleibt das Ordnungsbussenverfahren nach dem Ordnungsbussengesetz vom 18. März 2016[^5] und dem Übertretungsstrafgesetz vom 14. September 1976[^6]. \*
 
 ###### § 2 Zusammenarbeit
 
 <sup>1</sup> Die Luzerner Polizei arbeitet mit den Gemeinden sowie den Polizeiorganen der andern Kantone, des Bundes und des Auslands zusammen.
 
-<sup>2</sup> Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 2009[^5], soweit keine besonderen Regelungen bestehen. \*
+<sup>2</sup> Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 2009[^7], soweit keine besonderen Regelungen bestehen. \*
 
-<sup>3</sup> Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Kantonsrates[^6] und der Stimmberechtigten –, mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein gemeinsames Polizeikorps zu schaffen.
+<sup>3</sup> Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Kantonsrates[^8] und der Stimmberechtigten –, mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein gemeinsames Polizeikorps zu schaffen.
 
 ###### § 3 \* Information
 
@@ -65,19 +65,19 @@ beschliesst:
 
 <sup>2</sup> Sie kann zur recht- und zweckmässigen Erfüllung ihrer Aufgaben auch nicht verifizierte Personendaten bearbeiten. Die Daten sind auf ihre Richtigkeit zu überprüfen. Stellen sich die Daten als unrichtig heraus, sind sie zu vernichten oder als unrichtig zu kennzeichnen. \*
 
-<sup>3</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^7]. \*
+<sup>3</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^9]. \*
 
-<sup>4</sup> Für die Überwachung von öffentlich zugänglichen Orten durch Bildübermittlungs- und Bildaufzeichnungsgeräte gelten die Bestimmungen des Gesetzes über die Videoüberwachung vom 20. Juni 2011[^8]. \*
+<sup>4</sup> Für die Überwachung von öffentlich zugänglichen Orten durch Bildübermittlungs- und Bildaufzeichnungsgeräte gelten die Bestimmungen des Gesetzes über die Videoüberwachung vom 20. Juni 2011[^10]. \*
 
 ###### § 4<sup>bis</sup> \* Datenbekanntgabe
 
-<sup>1</sup> Die Luzerner Polizei kann anderen Behörden und Dritten Personendaten unter den Voraussetzungen des Datenschutzgesetzes[^9] bekannt geben.
+<sup>1</sup> Die Luzerner Polizei kann anderen Behörden und Dritten Personendaten unter den Voraussetzungen des Datenschutzgesetzes[^11] bekannt geben.
 
 <sup>2</sup> Die Behörden des Kantons und der Gemeinden geben der Luzerner Polizei im Rahmen ihrer Verpflichtungen zur Leistung von Amts- und Rechtshilfe sowie unter der Voraussetzung von § 9 des Datenschutzgesetzes Personendaten bekannt.
 
 <sup>3</sup> Die Datenbekanntgabe im Abrufverfahren mittels Drittsystems ist den kantonalen Migrations-, Strafverfolgungs- und Strassenverkehrsbehörden erlaubt, sofern
 
-- a. das Drittsystem die Regeln des Datenschutzgesetzes und des Informatikgesetzes vom 7. März 2005[^10] gewährleistet und
+- a. das Drittsystem die Regeln des Datenschutzgesetzes und des Informatikgesetzes vom 7. März 2005[^12] gewährleistet und
 - b. die Datenbekanntgabe protokolliert wird.
 
 ###### § 4<sup>ter</sup> \* Datenvernichtung
@@ -94,7 +94,7 @@ beschliesst:
 
 ###### § 4<sup>quater</sup> \* ViCLAS-Konkordat
 
-<sup>1</sup> Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist gemäss Artikel 13 Absatz 1 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^11].
+<sup>1</sup> Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist gemäss Artikel 13 Absatz 1 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^13].
 
 ###### § 4a \* Abrufverfahren
 
@@ -181,7 +181,7 @@ beschliesst:
 
 ###### § 10a \* Vermisstensuche
 
-<sup>1</sup> Das Polizeikommando kann die Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden (Art. 35 und 37 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 2016[^12]; bis zu dessen Inkrafttreten Art. 3 in der Fassung vom 16. Juli 2012). \*
+<sup>1</sup> Das Polizeikommando kann die Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden (Art. 35 und 37 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 2016[^14]; bis zu dessen Inkrafttreten Art. 3 in der Fassung vom 16. Juli 2012). \*
 
 <sup>2</sup> Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes.
 
@@ -224,7 +224,7 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei kann Personen, bei denen aufgrund ihres Verhaltens oder ihrer Äusserungen eine ernsthafte, gegen Dritte gerichtete Gewaltbereitschaft anzunehmen ist, darauf ansprechen und auf allfällige Straffolgen hinweisen.
 
-<sup>2</sup> Zu diesem Zweck kann sie die Gefährderinnen und Gefährder unter Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^13] vorladen.
+<sup>2</sup> Zu diesem Zweck kann sie die Gefährderinnen und Gefährder unter Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^15] vorladen.
 
 <sup>3</sup> Die Polizei kann Gefährderinnen und Gefährder auch schriftlich ansprechen.
 
@@ -276,7 +276,7 @@ beschliesst:
 - a. eine ernste Gefahr für Leib und Leben oder für die Freiheit einer Person abzuwehren,
 - b. Tiere oder Gegenstände von namhaftem Wert zu schützen,
 - c. eine Person in Gewahrsam zu nehmen, sofern hinreichende Anzeichen dafür bestehen, dass sie sich in den zu durchsuchenden Räumen befindet,
-- d. Waffen gestützt auf das Bundesgesetz über Waffen, Waffenzubehör und Munition vom 20. Juni 1997[^14] zu beschlagnahmen.
+- d. Waffen gestützt auf das Bundesgesetz über Waffen, Waffenzubehör und Munition vom 20. Juni 1997[^16] zu beschlagnahmen.
 
 <sup>2</sup> Anwesende Inhaberinnen und Inhaber der zu betretenden Grundstücke und der zu durchsuchenden Räume haben der Durchsuchung beizuwohnen. Sind sie abwesend, so ist nach Möglichkeit ein volljähriges Familienmitglied, eine Vertretung der kommunalen Behörden oder eine andere geeignete Person beizuziehen.
 
@@ -292,7 +292,7 @@ beschliesst:
 
 <sup>2</sup> Die Kommandantin oder der Kommandant der Luzerner Polizei kann im Vorfeld von Strafverfahren eine verdeckte Ermittlung anordnen, wenn
 
-- a. hinreichende Anzeichen bestehen, dass es zu einer in Artikel 286 Absatz 2 der Schweizerischen Strafprozessordnung (StPO)[^15] genannten Straftat kommen könnte,
+- a. hinreichende Anzeichen bestehen, dass es zu einer in Artikel 286 Absatz 2 der Schweizerischen Strafprozessordnung (StPO)[^17] genannten Straftat kommen könnte,
 - b. die Schwere der Straftat die verdeckte Ermittlung rechtfertigt und
 - c. andere Massnahmen erfolglos geblieben sind oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
 
@@ -319,7 +319,7 @@ beschliesst:
 
 <sup>6</sup> Sobald sich im Rahmen einer verdeckten Fahndung ein konkreter Tatverdacht gegen eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Artikel 306 StPO einzuleiten und, falls die Voraussetzungen nach Artikel 307 Absatz 1 StPO erfüllt sind, die Staatsanwaltschaft zu informieren.
 
-<sup>7</sup> Hat eine verdeckte Fahndung einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht oder sie ist in ein ordentliches Strafverfahren überzuführen. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 289 StPO[^16] sinngemäss. \*
+<sup>7</sup> Hat eine verdeckte Fahndung einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht oder sie ist in ein ordentliches Strafverfahren überzuführen. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 289 StPO[^18] sinngemäss. \*
 
 <sup>8</sup> Für die Mitteilung der verdeckten Fahndung gilt Artikel 298 Absätze 1 und 3 StPO sinngemäss.
 
@@ -330,7 +330,7 @@ beschliesst:
 - a. hinreichende Anzeichen bestehen, dass es zu Verbrechen oder Vergehen kommen könnte, oder wenn dies für die Gewährleistung der öffentlichen Sicherheit erforderlich ist, namentlich zur Unterstützung von Sicherheitskräften, und
 - b. die Ermittlungen oder die Massnahmen zur Gewährleistung der öffentlichen Sicherheit sonst aussichtslos wären oder unverhältnismässig erschwert würden.
 
-<sup>2</sup> Hat eine Observation einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht oder sie ist in ein ordentliches Strafverfahren überzuführen. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 289 StPO[^17] sinngemäss.
+<sup>2</sup> Hat eine Observation einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht oder sie ist in ein ordentliches Strafverfahren überzuführen. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 289 StPO[^19] sinngemäss.
 
 <sup>3</sup> Für die Mitteilung der Observation und den Rechtsschutz gelten die Artikel 283 und 298 Absatz 3 StPO sinngemäss.
 
@@ -342,7 +342,7 @@ beschliesst:
 - b. die Schwere der Straftat die Überwachung rechtfertigt und
 - c. andere Massnahmen zur Erkennung der Vorbereitung oder zur Verhinderung von solchen Straftaten erfolglos geblieben sind oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
 
-<sup>2</sup> Die Überwachung mit technischen Hilfsmitteln im Internet bedarf der vorgängigen Genehmigung durch das Zwangsmassnahmengericht. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 274 StPO[^18] sinngemäss.
+<sup>2</sup> Die Überwachung mit technischen Hilfsmitteln im Internet bedarf der vorgängigen Genehmigung durch das Zwangsmassnahmengericht. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 274 StPO[^20] sinngemäss.
 
 <sup>3</sup> Für das Verfahren, die Mitteilung der Überwachung und den Rechtsschutz gelten die Regeln der StPO über die Überwachung des Post- und Fernmeldeverkehrs sinngemäss.
 
@@ -358,9 +358,9 @@ beschliesst:
 
 <sup>3</sup> Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam gehalten werden, höchstens jedoch 24 Stunden.
 
-<sup>4</sup> Das Zwangsmassnahmengericht überprüft auf Gesuch der betroffenen Person die Rechtmässigkeit des Gewahrsams. Dem Begehren kommt keine aufschiebende Wirkung zu. Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^19]. \*
+<sup>4</sup> Das Zwangsmassnahmengericht überprüft auf Gesuch der betroffenen Person die Rechtmässigkeit des Gewahrsams. Dem Begehren kommt keine aufschiebende Wirkung zu. Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^21]. \*
 
-<sup>5</sup> Für den Polizeigewahrsam nach Artikel 8 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 2012[^20] gilt Absatz 4 sinngemäss. \*
+<sup>5</sup> Für den Polizeigewahrsam nach Artikel 8 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 2012[^22] gilt Absatz 4 sinngemäss. \*
 
 ###### § 17 \* Zuführung Minderjähriger und von Personen unter umfassender Beistandschaft
 
@@ -392,11 +392,11 @@ dass sie
 
 <sup>2</sup> Widersetzt sich eine Person der angeordneten Wegweisung oder Fernhaltung, verfügt die Luzerner Polizei schriftlich die Wegweisung oder Fernhaltung für höchstens einen Monat.
 
-<sup>3</sup> In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, kann die Luzerner Polizei das Verbot unter Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^21] verfügen.
+<sup>3</sup> In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, kann die Luzerner Polizei das Verbot unter Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^23] verfügen.
 
-<sup>4</sup> Entscheide im Sinn der Absätze 2 und 3 können beim Zwangsmassnahmengericht angefochten werden. Das Verfahren richtet sich unter Vorbehalt dieser Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^22]. Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wirkung zu. \*
+<sup>4</sup> Entscheide im Sinn der Absätze 2 und 3 können beim Zwangsmassnahmengericht angefochten werden. Das Verfahren richtet sich unter Vorbehalt dieser Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^24]. Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wirkung zu. \*
 
-<sup>5</sup> Für das Rayonverbot und die Meldeauflage nach den Artikeln 5 und 6 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^23] sowie für die Ausreisebeschränkung nach Artikel 24c des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997[^24] gilt Absatz 4 sinngemäss. \*
+<sup>5</sup> Für das Rayonverbot und die Meldeauflage nach den Artikeln 5 und 6 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^25] sowie für die Ausreisebeschränkung nach Artikel 24c des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997[^26] gilt Absatz 4 sinngemäss. \*
 
 ###### § 20 Ausübung unmittelbaren Zwangs
 
@@ -514,7 +514,7 @@ einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in 
 
 ###### § 32 Grundsätze \*
 
-<sup>1</sup> Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 1993[^25].
+<sup>1</sup> Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 1993[^27].
 
 <sup>2</sup> Insbesondere kann sie ausserordentliche Aufwendungen, die bei einem Polizeieinsatz entstehen, der Verursacherin oder dem Verursacher in Rechnung stellen, namentlich wenn diese Aufwendungen vorsätzlich oder grobfahrlässig verursacht werden oder wenn sie in überwiegend privatem Interesse liegen. \*
 
@@ -551,13 +551,13 @@ einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in 
 
 ###### § 34 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Gesetz über die Kantonspolizei vom 1. Dezember 1969[^26] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Kantonspolizei vom 1. Dezember 1969[^28] wird aufgehoben.
 
 ###### § 35 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^27]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^29]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^28]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^30]
 
 K 1998 262 | G 1998 233
 
@@ -569,7 +569,9 @@ K 1998 262 | G 1998 233
 | Ingress | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 1 Abs. 2, c. | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 1a | 10.05.2010 | 01.01.2011 | eingefügt | G 2010 129 |
+| § 1a | 09.09.2019 | 01.01.2020 | Titel geändert | G 2019-059 |
 | § 1a Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-003 |
+| § 1a Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
 | § 2 Abs. 2 | 08.11.2010 | 13.01.2011 | geändert | G 2011 21 |
 | § 3 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 4 | 30.10.2017 | 01.02.2018 | Titel geändert | G 2018-003 |
@@ -704,32 +706,36 @@ K 1998 262 | G 1998 233
 | 30.10.2017 | 01.02.2018 | § 28 Abs. 2 | aufgehoben | G 2018-003 |
 | 30.10.2017 | 01.02.2018 | § 32b Abs. 2 | geändert | G 2018-003 |
 | 30.10.2017 | 01.02.2018 | § 32b Abs. 4a | eingefügt | G 2018-003 |
+| 09.09.2019 | 01.01.2020 | § 1a | Titel geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 1a Abs. 1 | geändert | G 2019-059 |
 
 [^1]: GR 1997 876
 [^2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Titel sowie in den §§ 1–5, 8–11, 15–17, 19–21, 23-28, 31 und 32 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^3]: SR 312.0
 [^4]: SR 312.1
-[^5]: SRL Nr. 352
-[^6]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-[^7]: SRL Nr. 38
-[^8]: SRL Nr. 39
+[^5]: SR 314.1 (AS 2017 6559)
+[^6]: SRL Nr. 300
+[^7]: SRL Nr. 352
+[^8]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 [^9]: SRL Nr. 38
-[^10]: SRL Nr. 26
-[^11]: SRL Nr. 354
-[^12]: BBl 2016 1991 und SR 780.1
-[^13]: SR 311.0
-[^14]: SR 514.54
-[^15]: SR 312.0
-[^16]: SR 312.0
+[^10]: SRL Nr. 39
+[^11]: SRL Nr. 38
+[^12]: SRL Nr. 26
+[^13]: SRL Nr. 354
+[^14]: BBl 2016 1991 und SR 780.1
+[^15]: SR 311.0
+[^16]: SR 514.54
 [^17]: SR 312.0
 [^18]: SR 312.0
-[^19]: SRL Nr. 40
-[^20]: SRL Nr. 353
-[^21]: SR 311.0
-[^22]: SRL Nr. 40
-[^23]: SRL Nr. 353
-[^24]: SR 120
-[^25]: SRL Nr. 680
-[^26]: G XVII 553 (SRL Nr. 350)
-[^27]: Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und 23 und der §§ 29–31, die er auf den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August 1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden.
-[^28]: Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).
+[^19]: SR 312.0
+[^20]: SR 312.0
+[^21]: SRL Nr. 40
+[^22]: SRL Nr. 353
+[^23]: SR 311.0
+[^24]: SRL Nr. 40
+[^25]: SRL Nr. 353
+[^26]: SR 120
+[^27]: SRL Nr. 680
+[^28]: G XVII 553 (SRL Nr. 350)
+[^29]: Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und 23 und der §§ 29–31, die er auf den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August 1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden.
+[^30]: Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).
