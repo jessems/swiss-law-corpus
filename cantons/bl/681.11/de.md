@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2019-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/2432/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/2440/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.08.2019)
+Vom 17.03.2009 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -30,7 +30,7 @@ beschliesst:
 - a. den Vollzug des Bundesgesetzes vom 13. Dezember 2002[^3] über die Berufsbildung (BBG), der Verordnung vom 19. November 2003[^4] über die Berufsbildung (BBV) und der Verordnung vom 30. November 1998[^5] über die Berufsmaturität, soweit dieser nicht durch das Bildungsgesetz vom 6. Juni 2002 gewährleistet ist;
 - b. die beruflichen Ausbildungsverhältnisse, welche nicht dem Bundesgesetz unterstellt sind;
 - c. die Beziehungen zu den Berufsfachschulen von privatrechtlichen Organisationen mit einem Bildungsauftrag des Kantons, soweit diese nicht im Bundesgesetz über die Berufsbildung oder in speziellen Verträgen geregelt sind;
-- d. die Angebote, die auf die berufliche Grundbildung vorbereiten (Brückenangebote);
+- d. \* die Angebote, die auf die berufliche Grundbildung vorbereiten (Brückenangebote) und die nachhaltige Integration in die berufliche Grundbildung unterstützen (Berufsintegration);
 - e. die Massnahmen für die Fort- und Weiterbildung in der Berufsbildung;
 - f. die Qualifizierung von Gelernten, Angelernten und Ungelernten (Nachholbildung);
 - g. die Aufgaben der Berufs- und Studienberatung.
@@ -46,6 +46,54 @@ beschliesst:
 ###### § 3 Lernortübergreifende Qualitätssicherung und -entwicklung
 
 <sup>1</sup> Das Amt für Berufsbildung und Berufsberatung entwickelt unter Einbezug von Vertretungen der Berufsfachschulen und der Organisationen der Arbeitswelt ein Konzept für die lernortübergreifende Qualitätssicherung und entwicklung für die berufliche Grundbildung und sorgt für dessen Umsetzung.
+
+# 1<sup>bis</sup> Ausbildung in Brückenangeboten \*
+
+###### § 3a \* Angebot
+
+<sup>1</sup> Das Angebot des Zentrums für Brückenangebote Basel-Landschaft umfasst:
+
+- a. das schulische Profil,
+- b. das kombinierte Profil mit einem Praxisanteil,
+- c. das integrative Profil für späteingewanderte fremdsprachige Jugendliche.
+
+<sup>2</sup> Als Arbeitsbereiche umfassen alle Angebotsprofile:
+
+- a. die Realisierung des Berufsanschlusses,
+- b. die schulische Grundbildung,
+- c. die berufsfeldbezogene Bildung,
+- d. das Praxislernen.
+
+<sup>3</sup> Die Arbeitsbereiche werden nach dem individuellen Bedarf der Jugendlichen organisiert.
+
+## 1<sup>ter</sup> Berufsintegration \*
+
+###### § 3b \* Angebot
+
+<sup>1</sup> Das Angebot des Zentrums für Berufsintegration umfasst:
+
+- a. die Anlauf- und Aufnahmestelle zur Zuweisung in die passenden Angebot der Berufsintegration beziehungsweise Überweisung an externe Fachstellen;
+- b. die Abklärung im Hinblick auf die berufsintegrativen Möglichkeiten;
+- c. die Beratung und Begleitung (Berufsintegrationscoaching) für die nachhaltige, berufliche Integration;
+- d. das Case Management zur Koordination des Helfersystems bei Mehrfachproblematik;
+- e. die Schulung zur Aufarbeitung schulischer Defizite und praktische Hinführung zur Arbeitswelt;
+- f. das Mentoring durch Begleitung von Jugendlichen durch freiwillige Berufsleute.
+
+<sup>2</sup> Zudem können weitere berufsintegrierende Programme zur Deckung eines spezifischen Bedarfs angeboten werden.
+
+###### § 3c \* Datenschutz (§ 4b Bildungsgesetz vom 6. Juni 2002[^6])
+
+<sup>1</sup> Im Rahmen der Berufsintegration werden ausschliesslich Daten erhoben, die zur Sicherung des Ausbildungserfolges notwendig sind. Namentlich werden Daten erhoben betreffend:
+
+- a. die schulische Leistungen;
+- b. die Leistungen am Arbeitsplatz;
+- c. die Leistungen in den überbetrieblichen Kursen;
+- d. Massnahmen, die im Rahmen der Schule, der Berufsausbildung oder der Berufsintegration getroffen wurden;
+- e. schulische, arbeitsplatzbezogene, persönliche und soziale Umstände, die den Ausbildungserfolg beeinträchtigen oder den Anschluss an eine Ausbildung auf Sekundarstufe II verhindern.
+
+<sup>2</sup> Daten zu persönlichen und sozialen Umständen werden nur im Einverständnis mit der betroffenen Person erfasst.
+
+<sup>3</sup> Daten werden nur im Interesse und mit Einverständnis der betroffenen Person an externe Institutionen und amtliche Stellen weitergegeben. Daten von Minderjährigen werden nur mit Einverständnis der Erziehungsberechtigten weitergegeben.
 
 # 2 Ausbildung in Betrieben und Überbetrieblichen Kursen
 
@@ -124,12 +172,12 @@ beschliesst:
 
 <sup>1</sup> Der Kanton leistet Beiträge:
 
-- a. \* an die Kosten von überbetrieblichen Kursen durch um 100% erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung[^6] definierten Ansätzen.
+- a. \* an die Kosten von überbetrieblichen Kursen durch um 100% erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung[^7] definierten Ansätzen.
 - b. \* …
 
 <sup>2</sup> Der Kanton kann zudem Beiträge leisten:
 
-- a. \* an die Kosten für die Erstellung, den Erwerb und den Umbau von Kurszentren: maximal 20% der anrechenbaren Aufwendungen gemäss Verordnung des WBF vom 23. November 2016[^7] über die Bauinvestitions- und Baunutzungsbeiträge für Hochschulbauten in der jeweils geltenden Version;
+- a. \* an die Kosten für die Erstellung, den Erwerb und den Umbau von Kurszentren: maximal 20% der anrechenbaren Aufwendungen gemäss Verordnung des WBF vom 23. November 2016[^8] über die Bauinvestitions- und Baunutzungsbeiträge für Hochschulbauten in der jeweils geltenden Version;
 - b. \* an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen für die Überbetrieblichen Kurse: maximal 40% der durch schriftliche Abrechnung und Rechnungsbelege nachgewiesenen Kosten;
 - c. \* an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung dienen: maximal 40% der schriftlich belegten Kosten.
 
@@ -247,7 +295,7 @@ beschliesst:
 
 <sup>1</sup> Sofern in Reglementen und Lehrplänen nichts anderes vorgesehen ist, wird in Klassen unterrichtet.
 
-<sup>2</sup> Bei der Bildung der Klassen und Kurse sind folgende Klassen- und Kursgrössen massgebend[^8]:
+<sup>2</sup> Bei der Bildung der Klassen und Kurse sind folgende Klassen- und Kursgrössen massgebend:[^9] \*
 
 - a. Unterricht in den Pflicht- und Berufsmaturitätsschulfächern der 3- und 4-jährigen beruflichen Grundbildungen: 22;
 - b. 2-jährige berufliche Grundbildungen:
@@ -255,10 +303,10 @@ beschliesst:
   -  Berufsattest gewerblich-industrieller und landwirtschaftlicher Richtung: 12;
   -  Berufsattest anderer Richtung: 14;
 - c. Stützkurse und Freikurse: 12;
-- d. Berufsvorbereitende Angebote:
-  -  Kaufmännische Vorbereitungsschule (KVS): 22;
-  -  Schulisches Brückenangebot plus modular: 22;
-  -  duale Angebote: 14.
+- d. \* Brückenangebote:
+  -  schulisches Profil: 18;
+  -  kombiniertes Profil: 14;
+  -  integratives Profil: 14.
 
 <sup>3</sup> Über Ausnahmen entscheidet das Amt für Berufsbildung und Berufsberatung auf Antrag der Schulleitung.
 
@@ -283,7 +331,8 @@ beschliesst:
 - i. das Vorgehen in Konfliktfällen;
 - j. den Einsatz der finanziellen Mittel;
 - k. \* die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter;
-- l. \* das Medienkonzept.
+- l. \* das Medienkonzept;
+- m. \* die Betreuung von Lernenden, deren berufliche Laufbahn gefährdet ist.
 
 ## 3.4 Interne Evaluation
 
@@ -541,7 +590,7 @@ beschliesst:
 
 ###### § 51a \* Schulleitungskonferenz der berufsbildenden Schulen des Kantons Basel-Landschaft
 
-<sup>1</sup> Die Schulleitungen der dem Bundesgesetz vom 13. Dezember 2002[^9] über die Berufsbildung unterstellten Berufsfachschulen und der Schulen des Bildungszentrums kvBL Muttenz sowie die Dienststellenleitung bilden zusammen die Schulleitungskonferenz der berufsbildenden Schulen (Schulleitungskonferenz).
+<sup>1</sup> Die Schulleitungen der dem Bundesgesetz vom 13. Dezember 2002[^10] über die Berufsbildung unterstellten Berufsfachschulen und der Schulen des Bildungszentrums kvBL Muttenz sowie die Dienststellenleitung bilden zusammen die Schulleitungskonferenz der berufsbildenden Schulen (Schulleitungskonferenz).
 
 <sup>2</sup> Die Schulleitungskonferenz wird von der Hauptabteilungsleitung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen geleitet.
 
@@ -685,25 +734,9 @@ beschliesst:
 
 # 6 Spezielle Ausbildungsverhältnisse
 
-###### § 67 Anlehre
+###### § 67 \* …
 
-<sup>1</sup> Eine Anlehre dauert in der Regel 2 Jahre, mindestens aber 1 Jahr.
-
-<sup>2</sup> Im Anlehrvertrag ist insbesondere die Anlehrberufsbezeichnung sowie das individuelle Ausbildungsprogramm für die Lernenden festzuhalten.
-
-<sup>3</sup> Vor der Genehmigung wird der Anlehrvertrag durch das Amt für Berufsbildung und Berufsberatung geprüft.
-
-<sup>4</sup> Die Bestimmungen für die 3- und 4-jährigen beruflichen Grundbildungen gelten für die Anlehre sinngemäss.
-
-<sup>5</sup> Anlehren werden längstens bis 2012 weitergeführt.
-
-###### § 68 Berufsvorbereitende Angebote
-
-<sup>1</sup> Die berufsvorbereitenden Angebote für Jugendliche, denen nach der obligatorischen Schulzeit der direkte Übertritt in die Berufsbildung nicht gelingt, dauern 1 Jahr.
-
-<sup>2</sup> Der Kanton kann Dritte mit der Führung von berufsvorbereitenden Angeboten beauftragen.
-
-<sup>3</sup> Bei den von Berufsfachschulen und Betrieben gemeinsam geführten berufsvorbereitenden Angeboten wird ein Vorlehrvertrag abgeschlossen. Die Bestimmungen für die 2- bis 4-jährigen beruflichen Grundbildungen gelten sinngemäss.
+###### § 68 \* …
 
 ###### § 69 Lernende mit Behinderungen
 
@@ -740,7 +773,7 @@ beschliesst:
 
 ###### § 74 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 13. Mai 2003[^10] für die Berufsbildung wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 13. Mai 2003[^11] für die Berufsbildung wird aufgehoben.
 
 ###### § 75 Inkrafttreten
 
@@ -780,12 +813,33 @@ GS 36.1022
 | 23.10.2018 | 01.01.2019 | § 12 Abs. 2, Bst. c. | geändert | GS 2018.068 |
 | 23.10.2018 | 01.01.2019 | § 12 Abs. 3 | geändert | GS 2018.068 |
 | 18.06.2019 | 01.08.2019 | § 41a | eingefügt | GS 2019.031 |
+| 18.06.2019 | 01.01.2020 | § 1 Abs. 1, Bst. d. | geändert | GS 2019.033 |
+| 18.06.2019 | 01.01.2020 | Titel 1<sup>ter</sup> | eingefügt | GS 2019.033 |
+| 18.06.2019 | 01.01.2020 | § 3b | eingefügt | GS 2019.033 |
+| 18.06.2019 | 01.01.2020 | § 3c | eingefügt | GS 2019.033 |
+| 18.06.2019 | 01.01.2020 | § 26 Abs. 2, Bst. l. | geändert | GS 2019.033 |
+| 18.06.2019 | 01.01.2020 | § 26 Abs. 2, Bst. m. | eingefügt | GS 2019.033 |
+| 18.06.2019 | 01.01.2020 | Titel 1<sup>bis</sup> | eingefügt | GS 2019.035 |
+| 18.06.2019 | 01.01.2020 | § 3a | eingefügt | GS 2019.035 |
+| 18.06.2019 | 01.01.2020 | § 25 Abs. 2 | geändert | GS 2019.035 |
+| 18.06.2019 | 01.01.2020 | § 25 Abs. 2, Bst. d. | geändert | GS 2019.035 |
+| 18.06.2019 | 01.01.2020 | § 25 Abs. 2, Bst. d., 1. | geändert | GS 2019.035 |
+| 18.06.2019 | 01.01.2020 | § 25 Abs. 2, Bst. d., 2. | geändert | GS 2019.035 |
+| 18.06.2019 | 01.01.2020 | § 25 Abs. 2, Bst. d., 3. | geändert | GS 2019.035 |
+| 18.06.2019 | 01.01.2020 | § 67 | aufgehoben | GS 2019.035 |
+| 18.06.2019 | 01.01.2020 | § 68 | aufgehoben | GS 2019.035 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.03.2009 | 01.01.2009 | Erstfassung | GS 36.1022 |
+| § 1 Abs. 1, Bst. d. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.033 |
+| Titel 1<sup>bis</sup> | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.035 |
+| § 3a | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.035 |
+| Titel 1<sup>ter</sup> | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
+| § 3b | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
+| § 3c | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
 | Titel 2.2 | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 10a | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 10b | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
@@ -802,8 +856,15 @@ GS 36.1022
 | § 21a | 13.03.2012 | 01.08.2012 | eingefügt | GS 37.858 |
 | § 22 | 07.06.2011 | 01.08.2011 | totalrevidiert | GS 37.557 |
 | § 23 | 01.03.2016 | 01.08.2016 | aufgehoben | GS 2016.006 |
+| § 25 Abs. 2 | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
+| § 25 Abs. 2, Bst. d. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
+| § 25 Abs. 2, Bst. d., 1. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
+| § 25 Abs. 2, Bst. d., 2. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
+| § 25 Abs. 2, Bst. d., 3. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 | § 26 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.094 |
 | § 26 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.094 |
+| § 26 Abs. 2, Bst. l. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.033 |
+| § 26 Abs. 2, Bst. m. | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
 | § 35 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
 | § 36 Abs. 1 <sup>bis</sup> | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 37 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
@@ -813,14 +874,17 @@ GS 36.1022
 | Titel 4.1a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 51a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 62 Abs. 1, Bst. g. | 11.06.2013 | 01.08.2014 | aufgehoben | wg. GS 38.147 |
+| § 67 | 18.06.2019 | 01.01.2020 | aufgehoben | GS 2019.035 |
+| § 68 | 18.06.2019 | 01.01.2020 | aufgehoben | GS 2019.035 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 34.637, SGS 640
 [^3]: SR 412.10
 [^4]: SR 412.101
 [^5]: SR 412.103.1
-[^6]: GS 36.0854, SGS 681.22
-[^7]: SR 414.201.1
-[^8]: Zahl = Richtzahl
-[^9]: SR 412.10
-[^10]: GS 34.999, SGS 681.11
+[^6]: SGS 640
+[^7]: GS 36.0854, SGS 681.22
+[^8]: SR 414.201.1
+[^9]: Zahl = Richtzahl
+[^10]: SR 412.10
+[^11]: GS 34.999, SGS 681.11
