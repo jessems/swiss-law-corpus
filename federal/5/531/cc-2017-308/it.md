@@ -5,1328 +5,662 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-308-20170601-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20200101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sull’approvvigionamento economico del Paese
-
 531
+
+Legge federale<br>sull’approvvigionamento economico del Paese
 
 (Legge sull’approvvigionamento del Paese, LAP)
-del 17 giugno 2016 (Stato 1° giugno 2017)
+
+del 17 giugno 2016 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 102 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 3 settembre 20142,
+
+visto l’articolo 102 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 3 settembre 2014[^2],
+
 decreta:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Oggetto e scopo
+###### Art. 1 Oggetto e scopo
 
-La presente legge disciplina le misure volte a garantire l’approvvigionamento del
-Paese in beni e servizi d’importanza vitale in situazioni di grave penuria alle quali
-l’economia non è in grado di far fronte.
-Art. 2
+La presente legge disciplina le misure volte a garantire l’approvvigionamento del Paese in beni e servizi d’importanza vitale in situazioni di grave penuria alle quali l’economia non è in grado di far fronte.
 
-Definizioni
+###### Art. 2 Definizioni
 
 Nella presente legge s’intende per:
-a.
 
-approvvigionamento economico del Paese: approvvigionamento del Paese in
-beni e servizi d’importanza vitale;
+- a. *approvvigionamento economico del Paese:*approvvigionamento del Paese in beni e servizi d’importanza vitale;
+- b. *situazione di grave penuria:* forte minaccia per l’approvvigionamento economico del Paese, con il pericolo imminente di considerevoli danni economici o di forti perturbazioni dell’approvvigionamento economico del Paese;
+- c. *settori specializzati:* unità organizzative composte da specialisti dell’economia, della Confederazione, dei Cantoni e dei Comuni incaricate dell’esecuzione della presente legge;
+- d. *immissione in commercio:*cessione a titolo gratuito od oneroso di beni per i quali è prevista la costituzione di scorte obbligatorie.
 
-b.
+###### Art. 3 Principi
 
-situazione di grave penuria: forte minaccia per l’approvvigionamento economico del Paese, con il pericolo imminente di considerevoli danni economici o di forti perturbazioni dell’approvvigionamento economico del Paese;
+<sup>1</sup> L’approvvigionamento economico del Paese è compito dell’economia.
 
-c.
+<sup>2</sup> Se l’economia non è in grado di garantire l’approvvigionamento economico del Paese in una situazione di grave penuria, la Confederazione e, se necessario, i Cantoni prendono le misure necessarie.
 
-settori specializzati: unità organizzative composte da specialisti dell’economia, della Confederazione, dei Cantoni e dei Comuni incaricate dell’esecuzione della presente legge;
+<sup>3</sup> L’economia e gli enti pubblici collaborano. Prima di emanare disposizioni d’esecuzione occorre verificare se è possibile garantire l’approvvigionamento economico del Paese mediante misure volontarie prese dall’economia.
 
-d.
+###### Art. 4 Beni e servizi d’importanza vitale
 
-immissione in commercio: cessione a titolo gratuito od oneroso di beni per i
-quali è prevista la costituzione di scorte obbligatorie.
+<sup>1</sup> Sono d’importanza vitale i beni e i servizi che, direttamente o nell’ambito di processi economici, sono necessari per ovviare a situazioni di grave penuria.
 
-Art. 3
+<sup>2</sup>
 
-Principi
+Sono beni d’importanza vitale in particolare:
 
-1 L’approvvigionamento economico del Paese è compito dell’economia.
-2 Se l’economia non è in grado di garantire l’approvvigionamento economico del
+- a. i vettori energetici e tutti i mezzi necessari per la loro produzione ed esercizio;
+- b. le derrate alimentari, gli alimenti per animali e gli agenti terapeutici, come pure le sementi e il materiale vegetale;
+- c. gli altri beni indispensabili di uso quotidiano;
+- d. le materie prime e le materie ausiliarie per l’agricoltura, l’industria e l’artigianato.
 
-Paese in una situazione di grave penuria, la Confederazione e, se necessario, i Cantoni prendono le misure necessarie.
+<sup>3</sup>
 
-RU 2017 3097
-1
-RS 101
-2
-FF 2014 6105
+Sono servizi d’importanza vitale in particolare:
 
-1
+- a. i trasporti e la logistica;
+- b. l’informazione e la comunicazione;
+- c. il trasporto e la distribuzione di vettori energetici e di energia;
+- d. la garanzia del traffico dei pagamenti;
+- e. la costituzione di scorte di beni e l’immagazzinamento di energia.
 
-531
+<sup>4</sup> I servizi d’importanza vitale comprendono anche i mezzi d’esercizio e le risorse necessari alla loro fornitura.
 
-Approvvigionamento economico
+# Capitolo 2: Misure preparatorie
 
-3 L’economia e gli enti pubblici collaborano. Prima di emanare disposizioni d’ese-
+## Sezione 1: Disposizioni generali
 
-cuzione occorre verificare se è possibile garantire l’approvvigionamento economico
-del Paese mediante misure volontarie prese dall’economia.
-Art. 4
+###### Art. 5 Mandato
 
-Beni e servizi d’importanza vitale
+<sup>1</sup> Il Consiglio federale incarica i settori specializzati di prendere le misure preparatorie necessarie per garantire l’approvvigionamento economico del Paese in una situazione di grave penuria, sia essa già sopraggiunta o imminente.
 
-1 Sono d’importanza vitale i beni e i servizi che, direttamente o nell’ambito di pro-
+<sup>2</sup> I settori specializzati provvedono affinché le misure preparatorie non provochino una distorsione della concorrenza.
 
-cessi economici, sono necessari per ovviare a situazioni di grave penuria.
-2 Sono beni d’importanza vitale in particolare:
+<sup>3</sup> Il Consiglio federale provvede al coordinamento tra i dipartimenti. Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) è il dipartimento responsabile.
 
-a.
+<sup>4</sup> Se le misure volontarie prese dall’economia non sono sufficienti, il Consiglio federale può obbligare le imprese che hanno un’importanza particolare per l’approvvigionamento economico del Paese ad adottare provvedimenti per garantire la loro capacità di produzione, trasformazione e fornitura, segnatamente a preparare misure tecniche e amministrative.
 
-i vettori energetici e tutti i mezzi necessari per la loro produzione ed esercizio;
+<sup>5</sup> Sono fatte salve le attività di altre autorità destinate a garantire l’approvvigionamento in beni e servizi d’importanza vitale.
 
-b.
+###### Art. 6 Accordi settoriali
 
-le derrate alimentari, gli alimenti per animali e gli agenti terapeutici, come
-pure le sementi e il materiale vegetale;
+Il Consiglio federale può conferire obbligatorietà generale a un accordo settoriale concluso dall’economia al fine di garantire l’approvvigionamento economico del Paese in situazioni di grave penuria, a condizione che:
 
-c.
+- a. una maggioranza qualificata delle imprese del ramo economico interessato abbia approvato l’accordo;
+- b. l’accordo sia conforme agli obiettivi della Confederazione in materia di approvvigionamento;
+- c. l’accordo garantisca l’uguaglianza giuridica, non violi disposizioni cogenti del diritto federale e cantonale e non porti durevolmente pregiudizio agli interessi di altri rami economici; e
+- d. l’accordo porterà verosimilmente un considerevole beneficio a tutta l’economia.
 
-gli altri beni indispensabili di uso quotidiano;
+## Sezione 2: Costituzione di scorte
 
-d.
+###### Art. 7 Principi
 
-le materie prime e le materie ausiliarie per l’agricoltura, l’industria e l’artigianato.
+<sup>1</sup> Il Consiglio federale può prevedere per determinati beni d’importanza vitale la costituzione di scorte obbligatorie.
 
-3 Sono servizi d’importanza vitale in particolare:
+<sup>2</sup> L’Ufficio federale per l’approvvigionamento economico del Paese (UFAE) conclude con le imprese interessate un contratto per la costituzione di scorte obbligatorie.
 
-a.
+<sup>3</sup> Se un contratto non è concluso in tempo utile, l’UFAE ne impone la conclusione mediante decisione. Il Consiglio federale può inoltre sottoporre ad autorizzazione l’importazione di beni per i quali è prevista la costituzione di scorte obbligatorie.
 
-i trasporti e la logistica;
+###### Art. 8 Obbligo di concludere un contratto
 
-b.
+<sup>1</sup> Chi importa, produce, trasforma o immette in commercio per la prima volta beni d’importanza vitale è tenuto a concludere un contratto per la costituzione di scorte obbligatorie.
 
-l’informazione e la comunicazione;
+<sup>2</sup> Il Consiglio federale definisce la cerchia delle imprese tenute a concludere il contratto.
 
-c.
+<sup>3</sup> L’UFAE può esonerare dall’obbligo di concludere il contratto le imprese che contribuirebbero soltanto in esigua misura a garantire la sicurezza dell’approvvigionamento.
 
-il trasporto e la distribuzione di vettori energetici e di energia;
+###### Art. 9 Copertura del fabbisogno, quantitativi e qualità
 
-d.
+Il DEFR stabilisce, per ogni bene per il quale il Consiglio federale ha previsto la costituzione di scorte obbligatorie, il fabbisogno da coprire o i quantitativi e la qualità per un periodo determinato.
 
-la garanzia del traffico dei pagamenti;
-
-e.
-
-la costituzione di scorte di beni e l’immagazzinamento di energia.
-
-4 I servizi d’importanza vitale comprendono anche i mezzi d’esercizio e le risorse
-
-necessari alla loro fornitura.
-
-Capitolo 2: Misure preparatorie
-Sezione 1: Disposizioni generali
-Art. 5
-
-Mandato
-
-1 Il Consiglio federale incarica i settori specializzati di prendere le misure preparato-
-
-rie necessarie per garantire l’approvvigionamento economico del Paese in una
-situazione di grave penuria, sia essa già sopraggiunta o imminente.
-2 I settori specializzati provvedono affinché le misure preparatorie non provochino
-
-una distorsione della concorrenza.
-3 Il Consiglio federale provvede al coordinamento tra i dipartimenti. Il Dipartimento
-
-federale dell’economia, della formazione e della ricerca (DEFR) è il dipartimento
-responsabile.
-4 Se le misure volontarie prese dall’economia non sono sufficienti, il Consiglio
-
-federale può obbligare le imprese che hanno un’importanza particolare per l’ap2
-
-L sull’approvvigionamento del Paese
-
-531
-
-provvigionamento economico del Paese ad adottare provvedimenti per garantire la
-loro capacità di produzione, trasformazione e fornitura, segnatamente a preparare
-misure tecniche e amministrative.
-5 Sono fatte salve le attività di altre autorità destinate a garantire l’approvvigionamento in beni e servizi d’importanza vitale.
-
-Art. 6
-
-Accordi settoriali
-
-Il Consiglio federale può conferire obbligatorietà generale a un accordo settoriale
-concluso dall’economia al fine di garantire l’approvvigionamento economico del
-Paese in situazioni di grave penuria, a condizione che:
-a.
-
-una maggioranza qualificata delle imprese del ramo economico interessato
-abbia approvato l’accordo;
-
-b.
-
-l’accordo sia conforme agli obiettivi della Confederazione in materia di
-approvvigionamento;
-
-c.
-
-l’accordo garantisca l’uguaglianza giuridica, non violi disposizioni cogenti
-del diritto federale e cantonale e non porti durevolmente pregiudizio agli
-interessi di altri rami economici; e
-
-d.
-
-l’accordo porterà verosimilmente un considerevole beneficio a tutta l’economia.
-
-Sezione 2: Costituzione di scorte
-Art. 7
-
-Principi
-
-1 Il Consiglio federale può prevedere per determinati beni d’importanza vitale la
-
-costituzione di scorte obbligatorie.
-2 L’Ufficio federale per l’approvvigionamento economico del Paese (UFAE) con-
-
-clude con le imprese interessate un contratto per la costituzione di scorte obbligatorie.
-3 Se un contratto non è concluso in tempo utile, l’UFAE ne impone la conclusione
-
-mediante decisione. Il Consiglio federale può inoltre sottoporre ad autorizzazione
-l’importazione di beni per i quali è prevista la costituzione di scorte obbligatorie.
-Art. 8
-
-Obbligo di concludere un contratto
-
-1 Chi importa, produce, trasforma o immette in commercio per la prima volta beni
-
-d’importanza vitale è tenuto a concludere un contratto per la costituzione di scorte
-obbligatorie.
-2 Il Consiglio federale definisce la cerchia delle imprese tenute a concludere il
-
-contratto.
-
-3
-
-531
-
-Approvvigionamento economico
-
-3 L’UFAE
-
-può esonerare dall’obbligo di concludere il contratto le imprese che
-contribuirebbero soltanto in esigua misura a garantire la sicurezza dell’approvvigionamento.
-Art. 9
-
-Copertura del fabbisogno, quantitativi e qualità
-
-Il DEFR stabilisce, per ogni bene per il quale il Consiglio federale ha previsto la
-costituzione di scorte obbligatorie, il fabbisogno da coprire o i quantitativi e la
-qualità per un periodo determinato.
-Art. 10
-
-Contratto per la costituzione di scorte obbligatorie
+###### Art. 10 Contratto per la costituzione di scorte obbligatorie
 
 Il contratto per la costituzione di scorte obbligatorie disciplina in particolare:
-a.
 
-la natura e il quantitativo della merce da depositare;
+- a. la natura e il quantitativo della merce da depositare;
+- b. il deposito, il trattamento, la sorveglianza, il controllo e il rinnovo della merce;
+- c. il luogo di deposito;
+- d. il finanziamento e l’assicurazione;
+- e. la copertura dei costi di deposito e delle perdite dovute al deprezzamento o alla diminuzione di peso o di qualità della merce che possono intervenire durante il deposito;
+- f. l’eventuale trasmissione a terzi dell’obbligo di costituire scorte;
+- g. l’eventuale obbligo di partecipare all’alimentazione del fondo di garanzia (art. 16);
+- h. l’eventuale pena convenzionale (art. 43).
 
-b.
+###### Art. 11 Scorte obbligatorie
 
-il deposito, il trattamento, la sorveglianza, il controllo e il rinnovo della merce;
+<sup>1</sup> Le imprese che vi si sono impegnate per contratto devono costituire una scorta.
 
-c.
+<sup>2</sup> Se l’obbligo di costituire scorte viene trasferito parzialmente o interamente a un terzo qualificato, l’UFAE conclude con quest’ultimo, per i corrispondenti quantitativi, un contratto per la costituzione di scorte obbligatorie separato.
 
-il luogo di deposito;
+<sup>3</sup> Se l’utilizzazione delle capacità esistenti o la costruzione di depositi o impianti destinati al deposito di scorte obbligatorie richiedono un’espropriazione, il DEFR conferisce il diritto d’espropriazione. La procedura è retta dalla legge federale del 20 giugno 1930[^3] sull’espropriazione.
 
-d.
+###### Art. 12 Proprietà delle scorte obbligatorie
 
-il finanziamento e l’assicurazione;
+<sup>1</sup> Le merci depositate a titolo di scorta obbligatoria devono essere di proprietà del depositario della scorta obbligatoria.
 
-e.
+<sup>2</sup> Le merci su cui terzi hanno diritti di proprietà possono essere integrate in una scorta obbligatoria unicamente se tutti gli aventi diritto si obbligano solidalmente nei confronti della Confederazione e, all’occorrenza, nei confronti del mutuante.
 
-la copertura dei costi di deposito e delle perdite dovute al deprezzamento o
-alla diminuzione di peso o di qualità della merce che possono intervenire
-durante il deposito;
+###### Art. 13 Modifica e liquidazione di scorte obbligatorie
 
-f.
+<sup>1</sup> Le scorte obbligatorie possono essere modificate o liquidate soltanto con l’accordo scritto dell’UFAE; è fatta salva la liberazione secondo l’articolo 31 capoverso 2 lettera f.
 
-l’eventuale trasmissione a terzi dell’obbligo di costituire scorte;
+<sup>2</sup> Prima di ridurre o di liquidare la propria scorta obbligatoria, il proprietario deve rimborsare proporzionalmente il mutuo garantito dalla Confederazione e adempiere i propri obblighi nei confronti del fondo di garanzia (art. 16).
 
-g.
+<sup>3</sup> Se il proprietario di una scorta obbligatoria non può rimborsare il mutuo né adempiere i propri obblighi nei confronti del fondo di garanzia, l’UFAE può esigere adeguate garanzie come compensazione.
 
-l’eventuale obbligo di partecipare all’alimentazione del fondo di garanzia
-(art. 16);
+###### Art. 14 Costituzione di scorte complementari
 
-h.
+<sup>1</sup> Le imprese possono convenire con l’UFAE di costituire scorte, per quantitativi determinati e di qualità determinata, di beni d’importanza vitale per i quali il Consiglio federale non ha previsto la costituzione di scorte obbligatorie.
 
-l’eventuale pena convenzionale (art. 43).
+<sup>2</sup> Gli articoli 10, 11 capoversi 1 e 2, 12 e 13 si applicano per analogia.
 
-Art. 11
+<sup>3</sup> In caso di misure di intervento economico le imprese possono utilizzare almeno la metà di tali scorte per il proprio uso o per approvvigionare la loro clientela.
 
-Scorte obbligatorie
+###### Art. 15 Scorte della Confederazione
 
-1 Le imprese che vi si sono impegnate per contratto devono costituire una scorta.
-2 Se l’obbligo di costituire scorte viene trasferito parzialmente o interamente a un
+Se le imprese non sono in grado, o lo sono solo parzialmente, di costituire scorte di beni d’importanza vitale, la Confederazione può costituire scorte proprie.
 
-terzo qualificato, l’UFAE conclude con quest’ultimo, per i corrispondenti quantitativi, un contratto per la costituzione di scorte obbligatorie separato.
-3 Se l’utilizzazione delle capacità esistenti o la costruzione di depositi o impianti
-destinati al deposito di scorte obbligatorie richiedono un’espropriazione, il DEFR
-conferisce il diritto d’espropriazione. La procedura è retta dalla legge federale del
-20 giugno 19303 sull’espropriazione.
+## Sezione 3: Fondo di garanzia
 
-Art. 12
+###### Art. 16 Costituzione di fondi di garanzia
 
-Proprietà delle scorte obbligatorie
+<sup>1</sup> Se un ramo economico costituisce un fondo di garanzia sotto forma di patrimonio separato privato a destinazione vincolata per coprire le spese di deposito e compensare le fluttuazioni di prezzo delle merci delle scorte obbligatorie, tale fondo deve essere amministrato da un ente privato, separatamente dal patrimonio di quest’ultimo.
 
-1 Le merci depositate a titolo di scorta obbligatoria devono essere di proprietà del
+<sup>2</sup> La costituzione, l’amministrazione, l’adeguamento e lo scioglimento di un fondo di garanzia nonché gli statuti dell’ente privato incaricato di amministrarlo sono subordinati all’approvazione del DEFR.
 
-depositario della scorta obbligatoria.
+<sup>3</sup> Se il contratto per la costituzione di scorte obbligatorie impone all’impresa di contribuire ad alimentare il fondo di garanzia e di diventare membro dell’ente che lo amministra, quest’ultimo è tenuto ad accettare l’impresa come membro.
 
-3
+<sup>4</sup> Le imprese esonerate dall’obbligo di costituire scorte in virtù dell’articolo 8 capoverso 3 sono tenute ad alimentare il fondo di garanzia come le altre imprese.
 
-4
+<sup>5</sup> La riscossione di contributi per alimentare il fondo di garanzia non è ammessa su derrate alimentari, alimenti per animali, sementi e materiale vegetale di produzione nazionale.
 
-RS 711
+###### Art. 17 Vigilanza
 
-L sull’approvvigionamento del Paese
+<sup>1</sup> L’UFAE vigila sui fondi di garanzia e sugli enti incaricati di amministrarli.
 
-531
+<sup>2</sup> Se i mezzi finanziari di un fondo di garanzia non sono usati conformemente al loro scopo o se i contributi riscossi non sono proporzionati al fabbisogno finanziario, l’UFAE ordina gli adeguamenti necessari.
 
-2 Le merci su cui terzi hanno diritti di proprietà possono essere integrate in una
+###### Art. 18 Rispetto degli impegni internazionali
 
-scorta obbligatoria unicamente se tutti gli aventi diritto si obbligano solidalmente nei
-confronti della Confederazione e, all’occorrenza, nei confronti del mutuante.
-Art. 13
+Per rispettare gli impegni internazionali della Svizzera, il Consiglio federale può stabilire un limite massimo per i contributi al fondo di garanzia riscossi all’importazione.
 
-Modifica e liquidazione di scorte obbligatorie
+###### Art. 19 Imposizione doganale
 
-1 Le scorte obbligatorie possono essere modificate o liquidate soltanto con l’accordo
+Se accordi internazionali o le regolamentazioni vigenti sul mercato impongono una riduzione dell’imposizione doganale, vanno in primo luogo ridotte le aliquote dei dazi doganali e soltanto in secondo luogo l’importo dei contributi al fondo di garanzia.
 
-scritto dell’UFAE; è fatta salva la liberazione secondo l’articolo 31 capoverso 2
-lettera f.
-2 Prima di ridurre o di liquidare la propria scorta obbligatoria, il proprietario deve
+## Sezione 4: Finanziamento della costituzione di scorte, tasse e garanzie
 
-rimborsare proporzionalmente il mutuo garantito dalla Confederazione e adempiere i
-propri obblighi nei confronti del fondo di garanzia (art. 16).
-3 Se il proprietario di una scorta obbligatoria non può rimborsare il mutuo né adem-
+###### Art. 20 Finanziamento delle merci
 
-piere i propri obblighi nei confronti del fondo di garanzia, l’UFAE può esigere
-adeguate garanzie come compensazione.
-Art. 14
+La Confederazione accorda alle banche mutuanti garanzie per finanziare le scorte obbligatorie e le scorte complementari.
 
-Costituzione di scorte complementari
+###### Art. 21 Assunzione dei costi da parte della Confederazione
 
-1 Le imprese possono convenire con l’UFAE di costituire scorte, per quantitativi
+<sup>1</sup> Se i mezzi dei fondi di garanzia non sono sufficienti per coprire le spese di deposito e il deprezzamento delle merci delle scorte obbligatorie, gli enti privati incaricati di amministrare tali fondi (art. 16) adottano le misure necessarie. Non è ammesso riscuotere una tassa su derrate alimentari, alimenti per animali, sementi e materiale vegetale di produzione nazionale.
 
-determinati e di qualità determinata, di beni d’importanza vitale per i quali il Consiglio federale non ha previsto la costituzione di scorte obbligatorie.
-2 Gli articoli 10, 11 capoversi 1 e 2, 12 e 13 si applicano per analogia.
-3 In caso di misure di intervento economico le imprese possono utilizzare almeno la
+<sup>2</sup> Se è dimostrato che i costi per la costituzione di scorte obbligatorie non possono essere coperti con le misure di cui al capoverso 1 nonché con le misure ordinate dall’UFAE secondo l’articolo 17 capoverso 2, la Confederazione assume, integralmente o in parte, i costi non coperti. Nel caso di derrate alimentari, alimenti per animali, sementi e materiale vegetale di produzione nazionale, la Confederazione assume integralmente i costi non coperti.
 
-metà di tali scorte per il proprio uso o per approvvigionare la loro clientela.
-Art. 15
+<sup>3</sup> Il Consiglio federale stabilisce i criteri per l’assunzione dei costi.
 
-Scorte della Confederazione
+###### Art. 22 Imposte e altre tasse pubbliche
 
-Se le imprese non sono in grado, o lo sono solo parzialmente, di costituire scorte di
-beni d’importanza vitale, la Confederazione può costituire scorte proprie.
+<sup>1</sup>
 
-Sezione 3: Fondo di garanzia
-Art. 16
+Nella tassazione per le imposte dirette riscosse dalla Confederazione e dai Cantoni sui beni oggetto di un contratto per la costituzione di scorte obbligatorie sono ammesse le seguenti rettifiche di valore:
 
-Costituzione di fondi di garanzia
+- a. per le scorte obbligatorie (art. 11), al massimo il 50 per cento del prezzo di base;
+- b. per le scorte complementari (art. 14), al massimo l’80 per cento del prezzo d’acquisto o di produzione; se il valore effettivo della merce è inferiore, la rettifica è calcolata su tale valore.
 
-1 Se un ramo economico costituisce un fondo di garanzia sotto forma di patrimonio
+<sup>2</sup> Le riserve latenti risultanti dalle rettifiche di valore di cui al capoverso 1 sono imponibili al momento della liquidazione di queste ultime.
 
-separato privato a destinazione vincolata per coprire le spese di deposito e compensare le fluttuazioni di prezzo delle merci delle scorte obbligatorie, tale fondo deve
-essere amministrato da un ente privato, separatamente dal patrimonio di quest’ultimo.
-2 La costituzione, l’amministrazione, l’adeguamento e lo scioglimento di un fondo di
+<sup>3</sup> Se in seguito a una modifica del contratto per la costituzione di scorte obbligatorie effettuata dall’UFAE le merci depositate non sono più soggette alla costituzione di scorte obbligatorie, la liquidazione della rettifica di valore non più ammissibile può essere ripartita in modo lineare su tre periodi fiscali al massimo. Se liquida volontariamente la rettifica di valore, il proprietario della scorta obbligatoria non ha diritto di procedere alla ripartizione.
 
-garanzia nonché gli statuti dell’ente privato incaricato di amministrarlo sono subordinati all’approvazione del DEFR.
-3 Se il contratto per la costituzione di scorte obbligatorie impone all’impresa di
+<sup>4</sup> La costituzione di scorte obbligatorie non soggiace ad alcuna tassa di bollo.
 
-contribuire ad alimentare il fondo di garanzia e di diventare membro dell’ente che lo
-amministra, quest’ultimo è tenuto ad accettare l’impresa come membro.
-5
+###### Art. 23 Garanzie
 
-531
+<sup>1</sup> Se la Confederazione ha promesso di prestare una garanzia per finanziare una scorta obbligatoria, quest’ultima e le pretese di risarcimento le servono quali garanzie. Se il quantitativo della scorta obbligatoria è inferiore a quanto stabilito, tutte le merci dello stesso genere appartenenti al proprietario sono considerate scorta obbligatoria.
 
-Approvvigionamento economico
+<sup>2</sup> Le pretese di terzi, di natura civile o pubblica, contrattuali o legali non sono opponibili al diritto della Confederazione di separazione dalla massa fallimentare o al suo diritto di pegno. È fatto salvo il diritto di ritenzione di cui i possessori dei locali di deposito possono prevalersi per garantire i loro crediti ai sensi dell’articolo 485 del Codice delle obbligazioni[^4].
 
-4 Le imprese esonerate dall’obbligo di costituire scorte in virtù dell’articolo 8 capo-
+###### Art. 24 Diritto di separazione dalla massa
 
-verso 3 sono tenute ad alimentare il fondo di garanzia come le altre imprese.
-5 La riscossione di contributi per alimentare il fondo di garanzia non è ammessa su
+<sup>1</sup>
 
-derrate alimentari, alimenti per animali, sementi e materiale vegetale di produzione
-nazionale.
-Art. 17
+Se assume gli obblighi contratti dal proprietario della scorta obbligatoria per beneficiare di un mutuo garantito (art. 20), la Confederazione o l’impresa terza diventa direttamente proprietaria della scorta obbligatoria e subentra nelle eventuali pretese di risarcimento del proprietario di tale scorta nel caso in cui:
 
-Vigilanza
+- a. il proprietario della scorta obbligatoria sia dichiarato in fallimento;
+- b. il fallimento sia differito conformemente agli articoli 725*a*, 764, 820 o 903 del Codice delle obbligazioni[^5] o all’articolo 84*a* del Codice civile[^6]; o
+- c. al proprietario della scorta obbligatoria sia stata concessa la moratoria concordataria o straordinaria.
 
-1 L’UFAE vigila sui fondi di garanzia e sugli enti incaricati di amministrarli.
-2 Se i mezzi finanziari di un fondo di garanzia non sono usati conformemente al loro
+<sup>2</sup> Se, dedotte tutte le spese, il controvalore delle scorte obbligatorie o delle pretese di risarcimento nel momento del ritiro effettivo o alla fine della realizzazione è superiore all’importo che la Confederazione o l’impresa terza può esigere per il mutuo assunto, la Confederazione o l’impresa terza deve innanzitutto adempiere gli obblighi del proprietario della scorta obbligatoria verso il fondo di garanzia. L’eccedenza dev’essere versata alla massa fallimentare oppure, in caso di differimento del fallimento o di moratoria concordataria o straordinaria, al debitore.
 
-scopo o se i contributi riscossi non sono proporzionati al fabbisogno finanziario,
-l’UFAE ordina gli adeguamenti necessari.
-Art. 18
+<sup>3</sup> Se, dedotte tutte le spese, non è interamente tacitata con le merci che ha ritirato o realizzato in virtù del proprio diritto di separazione dalla massa fallimentare, la Confederazione o l’impresa terza partecipa al fallimento o al concordato. In caso di differimento del fallimento o di moratoria straordinaria, essa vanta nei confronti del debitore un credito imprescrittibile e rimunerato d’interesse.
 
-Rispetto degli impegni internazionali
+###### Art. 25 Diritto di pegno
 
-Per rispettare gli impegni internazionali della Svizzera, il Consiglio federale può
-stabilire un limite massimo per i contributi al fondo di garanzia riscossi all’importazione.
-Art. 19
+<sup>1</sup> Se contro il proprietario di una scorta obbligatoria è promossa l’esecuzione in via di pignoramento o di realizzazione del pegno sulla scorta obbligatoria e sulle eventuali pretese di risarcimento, la Confederazione è creditore pignoratizio di primo grado, non partecipante all’esecuzione, per i propri crediti garantiti.
 
-Imposizione doganale
+<sup>2</sup> Le pretese contrattuali o legali di terzi sulla scorta obbligatoria succedono immediatamente a quelle della Confederazione e, se del caso, a quelle del fondo di garanzia.
 
-Se accordi internazionali o le regolamentazioni vigenti sul mercato impongono una
-riduzione dell’imposizione doganale, vanno in primo luogo ridotte le aliquote dei
-dazi doganali e soltanto in secondo luogo l’importo dei contributi al fondo di garanzia.
+<sup>3</sup> Le pretese di terzi sulla scorta obbligatoria o su eventuali diritti del debitore possono essere esercitate unicamente mediante esecuzione.
 
-Sezione 4: Finanziamento della costituzione di scorte, tasse e garanzie
-Art. 20
+###### Art. 26 Azione revocatoria
 
-Finanziamento delle merci
+Le pretese revocatorie fondate sugli articoli 285–292 della legge federale dell’11 aprile 1889[^7] sulla esecuzione e sul fallimento che derivano da decisioni concernenti merci sulle quali la Confederazione o un’impresa terza ha un diritto di separazione dalla massa secondo l’articolo 24 o un diritto di pegno secondo l’articolo 25 della presente legge, possono essere cedute a un creditore unicamente se la Confederazione o l’impresa terza ha rinunciato a farle valere.
 
-La Confederazione accorda alle banche mutuanti garanzie per finanziare le scorte
-obbligatorie e le scorte complementari.
-Art. 21
+## Sezione 5: Trasporti e altri servizi
 
-Assunzione dei costi da parte della Confederazione
+###### Art. 27
 
-1 Se i mezzi dei fondi di garanzia non sono sufficienti per coprire le spese di deposi-
+Il Consiglio federale prende le misure necessarie affinché in situazioni di grave penuria siano garantite sufficienti possibilità di trasporto, di informazione e di comunicazione, siano mantenute aperte le vie di trasporto, di informazione e di comunicazione e sia garantita la disponibilità di depositi per le scorte.
 
-to e il deprezzamento delle merci delle scorte obbligatorie, gli enti privati incaricati
-di amministrare tali fondi (art. 16) adottano le misure necessarie. Non è ammesso
-riscuotere una tassa su derrate alimentari, alimenti per animali, sementi e materiale
-vegetale di produzione nazionale.
-2 Se è dimostrato che i costi per la costituzione di scorte obbligatorie non possono
+## Sezione 6: Sfruttamento delle risorse indigene
 
-essere coperti con le misure di cui al capoverso 1 nonché con le misure ordinate dall’UFAE secondo l’articolo 17 capoverso 2, la Confederazione assume, integralmente
-o in parte, i costi non coperti. Nel caso di derrate alimentari, alimenti per animali,
-sementi e materiale vegetale di produzione nazionale, la Confederazione assume
-integralmente i costi non coperti.
-6
+###### Art. 28 Silvicoltura
 
-L sull’approvvigionamento del Paese
+<sup>1</sup> Il Consiglio federale può ordinare un maggior sfruttamento delle foreste per garantire l’approvvigionamento economico del Paese.
 
-531
+<sup>2</sup>
 
-3 Il Consiglio federale stabilisce i criteri per l’assunzione dei costi.
+Se è istituito un fondo di compensazione per coprire le spese derivanti dal maggior sfruttamento, il Consiglio federale può prevedere che anche le aziende forestali che non partecipano al fondo versino contributi qualora il fondo:
 
-Art. 22
+- a. sia amministrato da un ente rappresentativo;
+- b. non sia attivo nei settori della produzione, della lavorazione o della vendita del legno e dei prodotti del legno.
 
-Imposte e altre tasse pubbliche
+<sup>3</sup> I contributi di cui al capoverso 2 non possono servire a finanziare l’amministrazione del fondo.
 
-1 Nella tassazione per le imposte dirette riscosse dalla Confederazione e dai Cantoni
+###### Art. 29 Approvvigionamento di acqua
 
-sui beni oggetto di un contratto per la costituzione di scorte obbligatorie sono ammesse le seguenti rettifiche di valore:
-a.
+Il Consiglio federale può emanare prescrizioni per garantire l’approvvigionamento di acqua potabile in situazioni di grave penuria.
 
-per le scorte obbligatorie (art. 11), al massimo il 50 per cento del prezzo di
-base;
+###### Art. 30 Superfici idonee per l’agricoltura
 
-b.
+In particolare mediante misure di pianificazione del territorio, la Confederazione provvede a conservare sufficienti superfici coltive idonee, segnatamente per l’avvicendamento delle colture, in modo da garantire una base sufficiente per l’approvvigionamento del Paese in situazioni di grave penuria.
 
-per le scorte complementari (art. 14), al massimo l’80 per cento del prezzo
-d’acquisto o di produzione; se il valore effettivo della merce è inferiore, la
-rettifica è calcolata su tale valore.
+# Capitolo 3: Misure d’intervento economico contro situazioni di grave penuria
 
-2 Le riserve latenti risultanti dalle rettifiche di valore di cui al capoverso 1 sono
+###### Art. 31 Prescrizioni riguardanti i beni d’importanza vitale
 
-imponibili al momento della liquidazione di queste ultime.
-3 Se in seguito a una modifica del contratto per la costituzione di scorte obbligatorie
+<sup>1</sup> In una situazione di grave penuria già sopraggiunta o imminente, il Consiglio federale può adottare misure d’intervento economico temporanee per garantire l’approvvigionamento in beni d’importanza vitale.
 
-effettuata dall’UFAE le merci depositate non sono più soggette alla costituzione di
-scorte obbligatorie, la liquidazione della rettifica di valore non più ammissibile può
-essere ripartita in modo lineare su tre periodi fiscali al massimo. Se liquida volontariamente la rettifica di valore, il proprietario della scorta obbligatoria non ha diritto
-di procedere alla ripartizione.
-4 La costituzione di scorte obbligatorie non soggiace ad alcuna tassa di bollo.
+<sup>2</sup>
 
-Art. 23
+Il Consiglio federale può emanare prescrizioni concernenti:
 
-Garanzie
+- a. l’acquisto, la distribuzione, l’utilizzo e il consumo;
+- b. la limitazione dell’offerta;
+- c. la trasformazione e l’adeguamento della produzione;
+- d. l’utilizzo, il recupero e il riciclaggio di materie prime;
+- e. l’incremento delle scorte;
+- f. la liberazione delle scorte obbligatorie e di altre scorte;
+- g. l’obbligo di fornitura;
+- h. la promozione delle importazioni;
+- i. la limitazione delle esportazioni.
 
-1 Se la Confederazione ha promesso di prestare una garanzia per finanziare una
+<sup>3</sup> Se necessario, il Consiglio federale può concludere negozi giuridici a spese della Confederazione.
 
-scorta obbligatoria, quest’ultima e le pretese di risarcimento le servono quali garanzie. Se il quantitativo della scorta obbligatoria è inferiore a quanto stabilito, tutte le
-merci dello stesso genere appartenenti al proprietario sono considerate scorta obbligatoria.
-2 Le pretese di terzi, di natura civile o pubblica, contrattuali o legali non sono oppo-
+###### Art. 32 Prescrizioni riguardanti i servizi d’importanza vitale
 
-nibili al diritto della Confederazione di separazione dalla massa fallimentare o al suo
-diritto di pegno. È fatto salvo il diritto di ritenzione di cui i possessori dei locali di
-deposito possono prevalersi per garantire i loro crediti ai sensi dell’articolo 485 del
-Codice delle obbligazioni4.
-Art. 24
+<sup>1</sup> In una situazione di grave penuria già sopraggiunta o imminente, il Consiglio federale può adottare misure d’intervento economico temporanee per garantire l’approvvigionamento in servizi d’importanza vitale.
 
-Diritto di separazione dalla massa
+<sup>2</sup>
 
-1 Se assume gli obblighi contratti dal proprietario della scorta obbligatoria per bene-
+Il Consiglio federale può emanare prescrizioni concernenti:
 
-ficiare di un mutuo garantito (art. 20), la Confederazione o l’impresa terza diventa
-direttamente proprietaria della scorta obbligatoria e subentra nelle eventuali pretese
-di risarcimento del proprietario di tale scorta nel caso in cui:
-a.
+- a. la salvaguardia, l’esercizio, l’utilizzazione e la messa in servizio di mezzi di trasporto nonché di infrastrutture per le imprese attive nell’approvvigionamento energetico, nell’informazione, nella comunicazione e nella logistica dei trasporti;
+- b. l’estensione, la limitazione o il divieto di singole prestazioni;
+- c. l’obbligo di fornire prestazioni.
 
-4
+<sup>3</sup> Se necessario, il Consiglio federale può concludere negozi giuridici a spese della Confederazione.
 
-il proprietario della scorta obbligatoria sia dichiarato in fallimento;
+###### Art. 33 Sorveglianza dei prezzi e prescrizioni sui margini di guadagno
 
-RS 220
+<sup>1</sup> Il Consiglio federale può ordinare la sorveglianza dei prezzi per i beni e i servizi d’importanza vitale oggetto di misure d’intervento economico.
 
-7
+<sup>2</sup> Il Consiglio federale può emanare prescrizioni per limitare i margini di guadagno su tali beni e servizi.
 
-531
+<sup>3</sup> È fatta salva l’applicazione di prescrizioni sulla regolamentazione dei prezzi per determinati beni e servizi in virtù di altri atti normativi.
 
-Approvvigionamento economico
+###### Art. 34 Sospensione di disposizioni di altri atti normativi
 
-b.
+<sup>1</sup> Per la durata di validità delle misure d’intervento economico, il Consiglio federale può dichiarare temporaneamente inapplicabili le disposizioni di altri atti normativi. Tali disposizioni sono elencate nell’allegato 1.
 
-il fallimento sia differito conformemente agli articoli 725a, 764, 820 o 903
-del Codice delle obbligazioni5 o all’articolo 84a del Codice civile6; o
+<sup>2</sup> Le disposizioni possono essere dichiarate inapplicabili unicamente se sono contrarie a misure prese conformemente alla presente legge.
 
-c.
+<sup>3</sup> La dichiarazione di inapplicabilità non può avere alcun effetto irreversibile o che superi la durata delle misure prese.
 
-al proprietario della scorta obbligatoria sia stata concessa la moratoria concordataria o straordinaria.
+<sup>4</sup> Il Consiglio federale può completare l’elenco delle disposizioni di cui all’allegato 1 se una situazione di grave penuria è già sopraggiunta o è imminente.
 
-2 Se, dedotte tutte le spese, il controvalore delle scorte obbligatorie o delle pretese di
+# Capitolo 4: Promozione, indennità e assicurazioni
 
-risarcimento nel momento del ritiro effettivo o alla fine della realizzazione è superiore all’importo che la Confederazione o l’impresa terza può esigere per il mutuo
-assunto, la Confederazione o l’impresa terza deve innanzitutto adempiere gli obblighi del proprietario della scorta obbligatoria verso il fondo di garanzia. L’eccedenza
-dev’essere versata alla massa fallimentare oppure, in caso di differimento del fallimento o di moratoria concordataria o straordinaria, al debitore.
-3 Se, dedotte tutte le spese, non è interamente tacitata con le merci che ha ritirato o
-realizzato in virtù del proprio diritto di separazione dalla massa fallimentare, la
-Confederazione o l’impresa terza partecipa al fallimento o al concordato. In caso di
-differimento del fallimento o di moratoria straordinaria, essa vanta nei confronti del
-debitore un credito imprescrittibile e rimunerato d’interesse.
+###### Art. 35 Promozione di misure da parte di imprese di diritto privato o pubblico
 
-Art. 25
+<sup>1</sup>
 
-Diritto di pegno
+La Confederazione può promuovere, nei limiti dei mezzi stanziati, misure prese da imprese di diritto privato o pubblico per garantire l’approvvigionamento economico del Paese, se tali misure:
 
-1 Se contro il proprietario di una scorta obbligatoria è promossa l’esecuzione in via
+- a. nell’ambito dei preparativi in vista di una situazione di grave penuria, contribuiscono a rafforzare considerevolmente i sistemi di approvvigionamento e le infrastrutture d’importanza vitale; o
+- b. in una situazione di grave penuria già sopraggiunta o imminente, contribuiscono considerevolmente all’approvvigionamento in beni e servizi d’importanza vitale.
 
-di pignoramento o di realizzazione del pegno sulla scorta obbligatoria e sulle eventuali pretese di risarcimento, la Confederazione è creditore pignoratizio di primo
-grado, non partecipante all’esecuzione, per i propri crediti garantiti.
-2 Le pretese contrattuali o legali di terzi sulla scorta obbligatoria succedono immediatamente a quelle della Confederazione e, se del caso, a quelle del fondo di garanzia.
-3 Le pretese di terzi sulla scorta obbligatoria o su eventuali diritti del debitore posso-
+<sup>2</sup> Il Consiglio federale definisce le misure che possono essere promosse, l’importo degli aiuti finanziari e delle garanzie nonché le condizioni per la promozione. A tal fine tiene conto degli interessi dell’approvvigionamento del Paese, dell’efficacia delle singole misure rispetto ai costi e degli interessi delle imprese.
 
-no essere esercitate unicamente mediante esecuzione.
-Art. 26
+###### Art. 36 Garanzie per l’acquisto di mezzi di trasporto
 
-Azione revocatoria
+Il Consiglio federale può prestare garanzie limitate nel tempo per permettere alle aziende svizzere di trasporto e logistica di finanziare l’acquisto di mezzi di trasporto qualora:
 
-Le pretese revocatorie fondate sugli articoli 285–292 della legge federale dell’11
-aprile 18897 sulla esecuzione e sul fallimento che derivano da decisioni concernenti
-merci sulle quali la Confederazione o un’impresa terza ha un diritto di separazione
-dalla massa secondo l’articolo 24 o un diritto di pegno secondo l’articolo 25 della
-presente legge, possono essere cedute a un creditore unicamente se la Confederazione o l’impresa terza ha rinunciato a farle valere.
+- a. questi siano d’importanza vitale per l’approvvigionamento economico del Paese;
+- b. questi siano registrati o immatricolati in Svizzera; e
+- c. il loro acquisto non sia già promosso finanziariamente dalla Confederazione in virtù di altri atti normativi.
 
-5
-6
-7
+###### Art. 37 Garanzie relative ai mezzi di trasporto
 
-8
+<sup>1</sup> Se la Confederazione ha promesso di prestare una garanzia per finanziare un mezzo di trasporto, quest’ultimo, compresi i relativi mezzi e documenti d’esercizio (accessori), nonché le pretese di risarcimento le servono quali garanzie. Se esiste un registro pubblico, il diritto reale a una garanzia della Confederazione sul mezzo di trasporto dev’esservi annotato d’ufficio.
 
-RS 220
-RS 210
-RS 281.1
+<sup>2</sup> Se adempie la sua promessa di garanzia, la Confederazione ha il diritto di separare dalla massa fallimentare il mezzo di trasporto e i suoi accessori nonché le pretese di risarcimento; in caso di pignoramento ha un diritto di pegno prioritario sino all’importo della garanzia.
 
-L sull’approvvigionamento del Paese
+<sup>3</sup> Le disposizioni concernenti il diritto di separazione dalla massa fallimentare e il diritto di pegno sulle scorte obbligatorie (art. 24–26) si applicano per analogia.
 
-531
+<sup>4</sup> L’UFAE può esigere garanzie supplementari se il valore del mezzo di trasporto e delle pretese di risarcimento è dubbio o insufficiente per coprire la garanzia.
 
-Sezione 5: Trasporti e altri servizi
-Art. 27
-Il Consiglio federale prende le misure necessarie affinché in situazioni di grave
-penuria siano garantite sufficienti possibilità di trasporto, di informazione e di
-comunicazione, siano mantenute aperte le vie di trasporto, di informazione e di
-comunicazione e sia garantita la disponibilità di depositi per le scorte.
+<sup>5</sup> Il Consiglio federale disciplina i dettagli concernenti la prestazione di una garanzia e i requisiti tecnici dei mezzi di trasporto.
 
-Sezione 6: Sfruttamento delle risorse indigene
-Art. 28
+###### Art. 38 Indennità
 
-Silvicoltura
+<sup>1</sup>
 
-1 Il Consiglio federale può ordinare un maggior sfruttamento delle foreste per garan-
+La Confederazione può accordare indennità alle imprese di diritto privato o pubblico per le misure di cui agli articoli 5 capoverso 4 e 31–33, se:
 
-tire l’approvvigionamento economico del Paese.
-2 Se è istituito un fondo di compensazione per coprire le spese derivanti dal maggior
+- a. le misure devono essere attuate rapidamente; e
+- b. le imprese subiscono altrimenti un pregiudizio importante che non è ragionevolmente esigibile.
 
-sfruttamento, il Consiglio federale può prevedere che anche le aziende forestali che
-non partecipano al fondo versino contributi qualora il fondo:
-a.
+<sup>2</sup> Il Consiglio federale stabilisce gli importi minimi e massimi delle indennità.
 
-sia amministrato da un ente rappresentativo;
+<sup>3</sup> L’UFAE stabilisce, nel singolo caso, l’importo delle indennità e le condizioni cui queste sottostanno. A tale fine considera in particolare gli interessi delle imprese all’adozione delle misure e i vantaggi che esse ne traggono.
 
-b.
+###### Art. 39 Assicurazione e riassicurazione
 
-non sia attivo nei settori della produzione, della lavorazione o della vendita
-del legno e dei prodotti del legno.
+<sup>1</sup>
 
-3 I contributi di cui al capoverso 2 non possono servire a finanziare l’amministra-
+La Confederazione può accordare una copertura d’assicurazione e di riassicurazione nel caso in cui sul mercato assicurativo una simile copertura non sia disponibile o non sia offerta a condizioni accettabili. Può proporre una copertura per:
 
-zione del fondo.
-Art. 29
+- a. i beni e i servizi d’importanza vitale;
+- b. i mezzi di trasporto d’importanza vitale;
+- c. i depositi.
 
-Approvvigionamento di acqua
+<sup>2</sup> La Confederazione può accordare una copertura d’assicurazione contro i rischi di guerra e rischi analoghi quali pirateria, sommosse e terrorismo.
 
-Il Consiglio federale può emanare prescrizioni per garantire l’approvvigionamento
-di acqua potabile in situazioni di grave penuria.
-Art. 30
+<sup>3</sup> Il Consiglio federale disciplina l’estensione e il campo d’applicazione della copertura d’assicurazione e di riassicurazione e stabilisce il momento dell’entrata in vigore di queste assicurazioni e della concessione della copertura.
 
-Superfici idonee per l’agricoltura
+<sup>4</sup> La Confederazione accorda una copertura secondo i principi in uso nelle assicurazioni private e contro pagamento di un premio. Può derogare a questi principi unicamente se rendono impossibile la copertura assicurativa necessaria per l’approvvigionamento economico del Paese.
 
-In particolare mediante misure di pianificazione del territorio, la Confederazione
-provvede a conservare sufficienti superfici coltive idonee, segnatamente per l’avvicendamento delle colture, in modo da garantire una base sufficiente per l’approvvigionamento del Paese in situazioni di grave penuria.
+<sup>5</sup> L’UFAE stabilisce nel contratto d’assicurazione l’importo dei premi e le condizioni applicabili. Il premio è calcolato in particolare in funzione dei rischi, dell’estensione della copertura e della durata dell’assicurazione.
 
-Capitolo 3:
-Misure d’intervento economico contro situazioni di grave penuria
-Art. 31
+<sup>6</sup> Per gli aspetti tecnici dell’assicurazione è possibile ricorrere a istituti d’assicurazione privati ammessi in Svizzera.
 
-Prescrizioni riguardanti i beni d’importanza vitale
+<sup>7</sup> I premi riscossi e i proventi conseguiti sono iscritti nel conto annuale della Confederazione e impiegati in modo vincolato per la copertura dei danni. Sui mezzi a destinazione vincolata è corrisposto un interesse.
 
-1 In una situazione di grave penuria già sopraggiunta o imminente, il Consiglio
+<sup>8</sup> Se il patrimonio del fondo non è sufficiente per coprire i danni, la Confederazione anticipa la somma mancante prelevandola dai suoi mezzi finanziari generali. L’anticipo è rimborsato con i premi riscossi.
 
-federale può adottare misure d’intervento economico temporanee per garantire
-l’approvvigionamento in beni d’importanza vitale.
-9
+# Capitolo 5: Misure amministrative
 
-531
+###### Art. 40 Mezzi coercitivi
 
-Approvvigionamento economico
+In caso di violazione delle disposizioni della presente legge o delle sue ordinanze d’esecuzione, come pure delle relative decisioni o dei relativi contratti, l’UFAE può:
 
-2 Il Consiglio federale può emanare prescrizioni concernenti:
+- a. ordinare misure d’esecuzione sostitutive a spese dell’obbligato;
+- b. ordinare sequestri cautelari;
+- c. ritirare permessi o rifiutarne il rilascio; e
+- d. imporre restrizioni in materia di fornitura e di acquisto e ridurre le attribuzioni.
 
-a.
+###### Art. 41 Restituzione e devoluzione alla Confederazione
 
-l’acquisto, la distribuzione, l’utilizzo e il consumo;
+<sup>1</sup> A prescindere dalla punibilità dell’atto, l’impresa può essere tenuta a restituire gli aiuti finanziari se questi le sono stati concessi a torto o se, nonostante diffida, essa disattende gli obblighi che le sono stati imposti.
 
-b.
+<sup>2</sup> A prescindere dalla punibilità dell’atto, le merci e i vantaggi pecuniari ottenuti o concessi in violazione della presente legge o delle sue disposizioni d’esecuzione, come pure delle relative decisioni o dei relativi contratti, sono devoluti alla Confederazione.
 
-la limitazione dell’offerta;
+<sup>3</sup> Se l’impresa non possiede più le merci o i valori patrimoniali dai quali ha conseguito l’indebito profitto, la Confederazione ha nei suoi confronti una pretesa di risarcimento equivalente al valore dell’indebito profitto.
 
-c.
+<sup>4</sup> I terzi che, senza colpa propria, sono stati lesi dal comportamento delle imprese tenute alla restituzione, possono esigere dall’UFAE la parte loro spettante delle merci e dei vantaggi pecuniari confiscati.
 
-la trasformazione e l’adeguamento della produzione;
+<sup>5</sup> La restituzione e la devoluzione ai sensi della presente disposizione prevalgono sulla confisca ai sensi degli articoli 70–72 del Codice penale[^8].
 
-d.
+###### Art. 42 Decisioni in materia di misure amministrative
 
-l’utilizzo, il recupero e il riciclaggio di materie prime;
+<sup>1</sup> L’UFAE adotta le misure previste negli articoli 40 e 41 mediante decisione.
 
-e.
+<sup>2</sup> I terzi lesi ai sensi dell’articolo 41 capoverso 4 assumono le spese derivanti alla Confederazione da un’azione di restituzione di merci o vantaggi pecuniari da essa promossa in misura proporzionale a quanto è loro restituito. L’UFAE ne stabilisce l’importo mediante decisione.
 
-l’incremento delle scorte;
+###### Art. 43 Pena convenzionale
 
-f.
+<sup>1</sup> L’UFAE stabilisce nel singolo caso l’importo della pena convenzionale da riscuotere entro i limiti previsti dal contratto.
 
-la liberazione delle scorte obbligatorie e di altre scorte;
+<sup>2</sup> Se il principio stesso della pena convenzionale o l’importo richiesto è contestato, l’UFAE sottopone la questione al Tribunale amministrativo federale.
 
-g.
+<sup>3</sup> L’inflizione di una pena convenzionale non libera dagli obblighi contrattuali.
 
-l’obbligo di fornitura;
+###### Art. 44[^9] Prescrizione
 
-h.
+<sup>1</sup> Le pretese della Confederazione in virtù degli articoli 41 e 43 si prescrivono in tre anni dal giorno in cui le autorità federali competenti ne hanno avuto conoscenza, ma al più tardi in dieci anni dal giorno in cui sono nate.
 
-la promozione delle importazioni;
+<sup>2</sup> Se il fatto da cui deriva la pretesa della Confederazione commesso dall’obbligato costituisce un fatto punibile, la pretesa si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, la pretesa si prescrive al più presto in tre anni dalla comunicazione della sentenza.
 
-i.
+<sup>3</sup> Le pretese di terzi lesi ai sensi dell’articolo 41 capoverso 4 si prescrivono in tre anni dal giorno in cui questi hanno avuto conoscenza della confisca, da parte della Confederazione, delle merci o dei vantaggi pecuniari illecitamente ottenuti, ma al più tardi in dieci anni dalla confisca.
 
-la limitazione delle esportazioni.
+# Capitolo 6: Rimedi giuridici
 
-3 Se necessario, il Consiglio federale può concludere negozi giuridici a spese della
+###### Art. 45 Opposizione
 
-Confederazione.
-Art. 32
+<sup>1</sup> Le decisioni fondate sugli articoli 31–33 o sulle relative disposizioni d’esecuzione possono essere impugnate mediante opposizione.
 
-Prescrizioni riguardanti i servizi d’importanza vitale
+<sup>2</sup> L’opposizione deve essere inoltrata per scritto all’autorità di decisione entro cinque giorni dalla notifica della decisione. Deve indicare le conclusioni e i fatti a sostegno della motivazione.
 
-1 In una situazione di grave penuria già sopraggiunta o imminente, il Consiglio
+###### Art. 46 Ricorso
 
-federale può adottare misure d’intervento economico temporanee per garantire
-l’approvvigionamento in servizi d’importanza vitale.
-2 Il Consiglio federale può emanare prescrizioni concernenti:
+<sup>1</sup> Le decisioni prese dalle organizzazioni dell’economia (art. 60) possono essere impugnate mediante ricorso all’UFAE.
 
-a.
+<sup>2</sup> Le decisioni pronunciate dalle autorità cantonali di ultima istanza possono essere impugnate mediante ricorso dinanzi al Tribunale amministrativo federale.
 
-la salvaguardia, l’esercizio, l’utilizzazione e la messa in servizio di mezzi di
-trasporto nonché di infrastrutture per le imprese attive nell’approvvigionamento energetico, nell’informazione, nella comunicazione e nella logistica
-dei trasporti;
+<sup>3</sup> I ricorsi contro decisioni fondate sugli articoli 31–33 o sulle relative disposizioni d’esecuzione devono essere interposti entro cinque giorni. Non hanno effetto sospensivo.
 
-b.
+<sup>4</sup> Per il rimanente, la procedura di ricorso è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
-l’estensione, la limitazione o il divieto di singole prestazioni;
+###### Art. 47 Procedimento su azione
 
-c.
+Il Tribunale amministrativo federale decide su azione in merito alle controversie opponenti:
 
-l’obbligo di fornire prestazioni.
+- a. le parti ai contratti di diritto pubblico conformemente alla presente legge;
+- b. i proprietari di scorte obbligatorie e le relative organizzazioni.
 
-3 Se necessario, il Consiglio federale può concludere negozi giuridici a spese della
-
-Confederazione.
-Art. 33
-
-Sorveglianza dei prezzi e prescrizioni sui margini di guadagno
-
-1 Il Consiglio federale può ordinare la sorveglianza dei prezzi per i beni e i servizi
-
-d’importanza vitale oggetto di misure d’intervento economico.
-2 Il Consiglio federale può emanare prescrizioni per limitare i margini di guadagno
-su tali beni e servizi.
-3 È fatta salva l’applicazione di prescrizioni sulla regolamentazione dei prezzi per
-
-determinati beni e servizi in virtù di altri atti normativi.
-
-10
-
-L sull’approvvigionamento del Paese
-
-Art. 34
-
-531
-
-Sospensione di disposizioni di altri atti normativi
-
-1 Per la durata di validità delle misure d’intervento economico, il Consiglio federale
-
-può dichiarare temporaneamente inapplicabili le disposizioni di altri atti normativi.
-Tali disposizioni sono elencate nell’allegato 1.
-2 Le disposizioni possono essere dichiarate inapplicabili unicamente se sono contra-
-
-rie a misure prese conformemente alla presente legge.
-3 La dichiarazione di inapplicabilità non può avere alcun effetto irreversibile o che
-
-superi la durata delle misure prese.
-4 Il Consiglio federale può completare l’elenco delle disposizioni di cui all’allegato 1
-
-se una situazione di grave penuria è già sopraggiunta o è imminente.
-
-Capitolo 4: Promozione, indennità e assicurazioni
-Art. 35
-
-Promozione di misure da parte di imprese di diritto privato
-o pubblico
-
-1 La Confederazione può promuovere, nei limiti dei mezzi stanziati, misure prese da
-
-imprese di diritto privato o pubblico per garantire l’approvvigionamento economico
-del Paese, se tali misure:
-a.
-
-nell’ambito dei preparativi in vista di una situazione di grave penuria, contribuiscono a rafforzare considerevolmente i sistemi di approvvigionamento
-e le infrastrutture d’importanza vitale; o
-
-b.
-
-in una situazione di grave penuria già sopraggiunta o imminente, contribuiscono considerevolmente all’approvvigionamento in beni e servizi d’importanza vitale.
-
-2 Il Consiglio federale definisce le misure che possono essere promosse, l’importo
-
-degli aiuti finanziari e delle garanzie nonché le condizioni per la promozione. A tal
-fine tiene conto degli interessi dell’approvvigionamento del Paese, dell’efficacia
-delle singole misure rispetto ai costi e degli interessi delle imprese.
-Art. 36
-
-Garanzie per l’acquisto di mezzi di trasporto
-
-Il Consiglio federale può prestare garanzie limitate nel tempo per permettere alle
-aziende svizzere di trasporto e logistica di finanziare l’acquisto di mezzi di trasporto
-qualora:
-a.
-
-questi siano d’importanza vitale per l’approvvigionamento economico del
-Paese;
-
-b.
-
-questi siano registrati o immatricolati in Svizzera; e
-
-c.
-
-il loro acquisto non sia già promosso finanziariamente dalla Confederazione
-in virtù di altri atti normativi.
-
-11
-
-531
-Art. 37
-
-Approvvigionamento economico
-
-Garanzie relative ai mezzi di trasporto
-
-1 Se la Confederazione ha promesso di prestare una garanzia per finanziare un
-
-mezzo di trasporto, quest’ultimo, compresi i relativi mezzi e documenti d’esercizio
-(accessori), nonché le pretese di risarcimento le servono quali garanzie. Se esiste un
-registro pubblico, il diritto reale a una garanzia della Confederazione sul mezzo di
-trasporto dev’esservi annotato d’ufficio.
-2 Se adempie la sua promessa di garanzia, la Confederazione ha il diritto di separare
-
-dalla massa fallimentare il mezzo di trasporto e i suoi accessori nonché le pretese di
-risarcimento; in caso di pignoramento ha un diritto di pegno prioritario sino
-all’importo della garanzia.
-3 Le disposizioni concernenti il diritto di separazione dalla massa fallimentare e il
-diritto di pegno sulle scorte obbligatorie (art. 24–26) si applicano per analogia.
-4 L’UFAE può esigere garanzie supplementari se il valore del mezzo di trasporto e
-delle pretese di risarcimento è dubbio o insufficiente per coprire la garanzia.
-5 Il Consiglio federale disciplina i dettagli concernenti la prestazione di una garanzia
-
-e i requisiti tecnici dei mezzi di trasporto.
-Art. 38
-
-Indennità
-
-1 La Confederazione può accordare indennità alle imprese di diritto privato o pubbli-
-
-co per le misure di cui agli articoli 5 capoverso 4 e 31–33, se:
-a.
-
-le misure devono essere attuate rapidamente; e
-
-b.
-
-le imprese subiscono altrimenti un pregiudizio importante che non è ragionevolmente esigibile.
-
-2 Il Consiglio federale stabilisce gli importi minimi e massimi delle indennità.
-3 L’UFAE stabilisce, nel singolo caso, l’importo delle indennità e le condizioni cui
-queste sottostanno. A tale fine considera in particolare gli interessi delle imprese
-all’adozione delle misure e i vantaggi che esse ne traggono.
-
-Art. 39
-
-Assicurazione e riassicurazione
-
-1 La Confederazione può accordare una copertura d’assicurazione e di riassicura-
-
-zione nel caso in cui sul mercato assicurativo una simile copertura non sia disponibile o non sia offerta a condizioni accettabili. Può proporre una copertura per:
-a.
-
-i beni e i servizi d’importanza vitale;
-
-b.
-
-i mezzi di trasporto d’importanza vitale;
-
-c.
-
-i depositi.
-
-2 La Confederazione può accordare una copertura d’assicurazione contro i rischi di
-
-guerra e rischi analoghi quali pirateria, sommosse e terrorismo.
-3 Il Consiglio federale disciplina l’estensione e il campo d’applicazione della coper-
-
-tura d’assicurazione e di riassicurazione e stabilisce il momento dell’entrata in
-vigore di queste assicurazioni e della concessione della copertura.
-12
-
-L sull’approvvigionamento del Paese
-
-531
-
-4 La Confederazione accorda una copertura secondo i principi in uso nelle assicura-
-
-zioni private e contro pagamento di un premio. Può derogare a questi principi unicamente se rendono impossibile la copertura assicurativa necessaria per l’approvvigionamento economico del Paese.
-5 L’UFAE stabilisce nel contratto d’assicurazione l’importo dei premi e le condi-
-
-zioni applicabili. Il premio è calcolato in particolare in funzione dei rischi, dell’estensione della copertura e della durata dell’assicurazione.
-6 Per gli aspetti tecnici dell’assicurazione è possibile ricorrere a istituti d’assicu-
-
-razione privati ammessi in Svizzera.
-7 I premi riscossi e i proventi conseguiti sono iscritti nel conto annuale della Confe-
-
-derazione e impiegati in modo vincolato per la copertura dei danni. Sui mezzi a
-destinazione vincolata è corrisposto un interesse.
-8 Se il patrimonio del fondo non è sufficiente per coprire i danni, la Confederazione
-
-anticipa la somma mancante prelevandola dai suoi mezzi finanziari generali.
-L’anticipo è rimborsato con i premi riscossi.
-
-Capitolo 5: Misure amministrative
-Art. 40
-
-Mezzi coercitivi
-
-In caso di violazione delle disposizioni della presente legge o delle sue ordinanze
-d’esecuzione, come pure delle relative decisioni o dei relativi contratti, l’UFAE può:
-a.
-
-ordinare misure d’esecuzione sostitutive a spese dell’obbligato;
-
-b.
-
-ordinare sequestri cautelari;
-
-c.
-
-ritirare permessi o rifiutarne il rilascio; e
-
-d.
-
-imporre restrizioni in materia di fornitura e di acquisto e ridurre le attribuzioni.
-
-Art. 41
-
-Restituzione e devoluzione alla Confederazione
-
-1 A prescindere dalla punibilità dell’atto, l’impresa può essere tenuta a restituire gli
-
-aiuti finanziari se questi le sono stati concessi a torto o se, nonostante diffida, essa
-disattende gli obblighi che le sono stati imposti.
-2 A prescindere dalla punibilità dell’atto, le merci e i vantaggi pecuniari ottenuti o
-concessi in violazione della presente legge o delle sue disposizioni d’esecuzione,
-come pure delle relative decisioni o dei relativi contratti, sono devoluti alla Confederazione.
-3 Se l’impresa non possiede più le merci o i valori patrimoniali dai quali ha conseguito l’indebito profitto, la Confederazione ha nei suoi confronti una pretesa di
-risarcimento equivalente al valore dell’indebito profitto.
-
-13
-
-531
-
-Approvvigionamento economico
-
-4 I terzi che, senza colpa propria, sono stati lesi dal comportamento delle imprese te-
-
-nute alla restituzione, possono esigere dall’UFAE la parte loro spettante delle merci
-e dei vantaggi pecuniari confiscati.
-5 La restituzione e la devoluzione ai sensi della presente disposizione prevalgono
-
-sulla confisca ai sensi degli articoli 70–72 del Codice penale8.
-Art. 42
-
-Decisioni in materia di misure amministrative
-
-1 L’UFAE adotta le misure previste negli articoli 40 e 41 mediante decisione.
-2 I terzi lesi ai sensi dell’articolo 41 capoverso 4 assumono le spese derivanti alla
-
-Confederazione da un’azione di restituzione di merci o vantaggi pecuniari da essa
-promossa in misura proporzionale a quanto è loro restituito. L’UFAE ne stabilisce
-l’importo mediante decisione.
-Art. 43
-
-Pena convenzionale
-
-1 L’UFAE stabilisce nel singolo caso l’importo della pena convenzionale da riscuo-
-
-tere entro i limiti previsti dal contratto.
-2 Se il principio stesso della pena convenzionale o l’importo richiesto è contestato,
-
-l’UFAE sottopone la questione al Tribunale amministrativo federale.
-3 L’inflizione di una pena convenzionale non libera dagli obblighi contrattuali.
-
-Art. 44
-
-Prescrizione
-
-1 Le pretese della Confederazione in virtù degli articoli 41 e 43 si prescrivono in un
-
-anno dal giorno in cui le autorità federali competenti hanno avuto conoscenza dei
-fatti da cui sono nate, ma al più tardi in cinque anni dal giorno in cui sono nate. Se la
-pretesa deriva da un reato per il quale il diritto penale prevede un termine di prescrizione più lungo, è applicabile quest’ultimo.
-2 La prescrizione è interrotta da qualsiasi atto di esazione; è sospesa fintanto che
-
-l’impresa interessata non può essere escussa in Svizzera.
-3 Le pretese di terzi lesi ai sensi dell’articolo 41 capoverso 4 si prescrivono in un
-
-anno dal giorno in cui questi hanno avuto conoscenza della confisca, da parte della
-Confederazione, delle merci o dei vantaggi pecuniari illecitamente ottenuti, ma al
-più tardi in cinque anni dalla confisca.
-
-Capitolo 6: Rimedi giuridici
-Art. 45
-
-Opposizione
-
-1 Le decisioni fondate sugli articoli 31–33 o sulle relative disposizioni d’esecuzione
-
-possono essere impugnate mediante opposizione.
-8
-
-14
-
-RS 311.0
-
-L sull’approvvigionamento del Paese
-
-531
-
-2 L’opposizione deve essere inoltrata per scritto all’autorità di decisione entro cinque
-
-giorni dalla notifica della decisione. Deve indicare le conclusioni e i fatti a sostegno
-della motivazione.
-Art. 46
-
-Ricorso
-
-1 Le decisioni prese dalle organizzazioni dell’economia (art. 60) possono essere
-
-impugnate mediante ricorso all’UFAE.
-2 Le decisioni pronunciate dalle autorità cantonali di ultima istanza possono essere
-
-impugnate mediante ricorso dinanzi al Tribunale amministrativo federale.
-3 I ricorsi contro decisioni fondate sugli articoli 31–33 o sulle relative disposizioni
-
-d’esecuzione devono essere interposti entro cinque giorni. Non hanno effetto
-sospensivo.
-4 Per il rimanente, la procedura di ricorso è retta dalle disposizioni generali sul-
-
-l’amministrazione della giustizia federale.
-Art. 47
-
-Procedimento su azione
-
-Il Tribunale amministrativo federale decide su azione in merito alle controversie
-opponenti:
-a.
-
-le parti ai contratti di diritto pubblico conformemente alla presente legge;
-
-b.
-
-i proprietari di scorte obbligatorie e le relative organizzazioni.
-
-Art. 48
-
-Tribunali civili
+###### Art. 48 Tribunali civili
 
 I tribunali civili giudicano in merito alle controversie concernenti:
-a.
 
-il diritto della Confederazione di separazione dalla massa fallimentare e il
-suo diritto di pegno sulle scorte obbligatorie e sui mezzi di trasporto;
+- a. il diritto della Confederazione di separazione dalla massa fallimentare e il suo diritto di pegno sulle scorte obbligatorie e sui mezzi di trasporto;
+- b. eventuali pretese di risarcimento e azioni revocatorie della Confederazione.
 
-b.
+# Capitolo 7: Disposizioni penali
 
-eventuali pretese di risarcimento e azioni revocatorie della Confederazione.
+###### Art. 49 Infrazioni alle misure prese per l’approvvigionamento economico del Paese
 
-Capitolo 7: Disposizioni penali
-Art. 49
+<sup>1</sup>
 
-Infrazioni alle misure prese per l’approvvigionamento economico
-del Paese
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque intenzionalmente:
 
-1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque
-intenzionalmente:
+- a. contravviene alle prescrizioni sulle misure emanate conformemente agli articoli 5 capoverso 4, 28 capoverso 1, 29, 31 capoverso 1, 32 capoverso 1 e 33 capoverso 2;
+- b. nonostante comminatoria della pena prevista nel presente articolo non si attiene a una decisione fondata sulla presente legge o sulle sue disposizioni d’esecuzione;
+- c. nonostante comminatoria della pena prevista nel presente articolo viola un contratto da lui concluso e fondato sulla presente legge o sulle sue disposizioni d’esecuzione.
 
-a.
+<sup>2</sup> Se l’autore agisce per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.
 
-contravviene alle prescrizioni sulle misure emanate conformemente agli articoli 5 capoverso 4, 28 capoverso 1, 29, 31 capoverso 1, 32 capoverso 1 e 33
-capoverso 2;
+###### Art. 50 Violazione dell’obbligo di informare
 
-b.
+È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque fornisce indicazioni inveritiere o incomplete nonostante sia tenuto a fornire informazioni ai sensi dell’articolo 64, di una sua disposizione d’esecuzione, di una decisione o di un contratto.
 
-nonostante comminatoria della pena prevista nel presente articolo non si attiene a una decisione fondata sulla presente legge o sulle sue disposizioni
-d’esecuzione;
-15
+###### Art. 51 Truffa in materia di prestazioni e di tasse
 
-531
+Gli articoli 14–16 della legge federale del 22 marzo 1974[^10] sul diritto penale amministrativo si applicano alla truffa in materia di prestazioni e di tasse, alla falsità in documenti, al conseguimento fraudolento di una falsa attestazione e alla soppressione di documenti. La pena è tuttavia una pena detentiva sino a cinque anni o una pena pecuniaria.
 
-Approvvigionamento economico
+###### Art. 52 Ricettazione
 
-c.
+<sup>1</sup> Chiunque acquista, riceve in dono o in pegno, occulta o aiuta ad alienare una cosa che sa o deve presumere ottenuta da un terzo mediante un reato ai sensi della presente legge, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
-nonostante comminatoria della pena prevista nel presente articolo viola un
-contratto da lui concluso e fondato sulla presente legge o sulle sue disposizioni d’esecuzione.
+<sup>2</sup> Il ricettatore è punito con la pena comminata al reato preliminare, se questa è più mite.
 
-2 Se l’autore agisce per negligenza, la pena è una pena pecuniaria fino a 180 aliquote
+###### Art. 53 Favoreggiamento
 
-giornaliere.
-Art. 50
+<sup>1</sup> Chiunque, nel corso di un procedimento penale per violazione degli articoli 49–52, sottrae una persona ad atti di procedimento penale o all’esecuzione di una pena o contribuisce ad assicurare all’autore o a un compartecipe i profitti derivanti da tale violazione, è punito con la pena applicabile all’autore.
 
-Violazione dell’obbligo di informare
+<sup>2</sup> Chiunque contribuisce a impedire l’esecuzione di una misura adottata in virtù della presente legge o delle sue disposizioni d’esecuzione, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
-È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque
-fornisce indicazioni inveritiere o incomplete nonostante sia tenuto a fornire informazioni ai sensi dell’articolo 64, di una sua disposizione d’esecuzione, di una decisione
-o di un contratto.
-Art. 51
+<sup>3</sup> Se fra il colpevole e la persona favoreggiata esistono relazioni così strette da rendere scusabile la sua condotta, il giudice può attenuare la pena o prescindere da essa.
 
-Truffa in materia di prestazioni e di tasse
+###### Art. 54 Diffusione di voci infondate
 
-Gli articoli 14–16 della legge federale del 22 marzo 19749 sul diritto penale amministrativo si applicano alla truffa in materia di prestazioni e di tasse, alla falsità in
-documenti, al conseguimento fraudolento di una falsa attestazione e alla soppressione di documenti. La pena è tuttavia una pena detentiva sino a cinque anni o una
-pena pecuniaria.
-Art. 52
+Chiunque, in una situazione di grave penuria già sopraggiunta o imminente, esprime o divulga intenzionalmente, nell’intento di procurare a sé o a terzi un indebito profitto, affermazioni inveritiere o tendenziose riguardanti misure vigenti o imminenti nel settore dell’approvvigionamento economico del Paese, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-Ricettazione
+###### Art. 55 Perseguimento penale
 
-1 Chiunque acquista, riceve in dono o in pegno, occulta o aiuta ad alienare una cosa
+<sup>1</sup> I Cantoni perseguono e giudicano le infrazioni alla presente legge.
 
-che sa o deve presumere ottenuta da un terzo mediante un reato ai sensi della presente legge, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
-2 Il ricettatore è punito con la pena comminata al reato preliminare, se questa è più
+<sup>2</sup> L’Amministrazione federale delle dogane (AFD) persegue e giudica le infrazioni alle prescrizioni della presente legge concernenti l’obbligo di autorizzazione per l’importazione (art. 7 cpv. 3) e la limitazione delle importazioni (art. 31 cpv. 2 lett. i).
 
-mite.
-Art. 53
+<sup>3</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2 e un’infrazione perseguibile dall’AFD, si applica la pena comminata per l’infrazione più grave. L’AFD può aumentare adeguatamente la pena.
 
-Favoreggiamento
+###### Art. 56 Qualità di parte dell’UFAE
 
-1 Chiunque, nel corso di un procedimento penale per violazione degli articoli 49–52,
+Nel procedimento, l’UFAE può assumere i diritti dell’accusatore privato e impugnare il decreto d’accusa con opposizione scritta. Il pubblico ministero comunica all’UFAE l’avvio di una procedura preliminare.
 
-sottrae una persona ad atti di procedimento penale o all’esecuzione di una pena o
-contribuisce ad assicurare all’autore o a un compartecipe i profitti derivanti da tale
-violazione, è punito con la pena applicabile all’autore.
-2 Chiunque contribuisce a impedire l’esecuzione di una misura adottata in virtù della
+# Capitolo 8: Esecuzione
 
-presente legge o delle sue disposizioni d’esecuzione, è punito con una pena detentiva
-sino a cinque anni o con una pena pecuniaria.
-3 Se fra il colpevole e la persona favoreggiata esistono relazioni così strette da rendere scusabile la sua condotta, il giudice può attenuare la pena o prescindere da essa.
+###### Art. 57 Principi
 
-9
+<sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione e prende le misure necessarie.
 
-16
+<sup>2</sup> Definisce i singoli settori specializzati. Essi possono disporre di segreterie a tempo pieno.
 
-RS 313.0
+<sup>3</sup> Per rimediare a situazioni di grave penuria, il Consiglio federale può delegare al DEFR a titolo cautelare la competenza di liberare le scorte obbligatorie.
 
-L sull’approvvigionamento del Paese
+<sup>4</sup> Il Consiglio federale può autorizzare l’UFAE a emanare prescrizioni di natura tecnica o amministrativa per l’esecuzione delle misure di cui agli articoli 31–33.
 
-Art. 54
+<sup>5</sup> Si adopera per informare in modo adeguato la popolazione, le imprese e le autorità sulla situazione dell’approvvigionamento ed emana raccomandazioni per accrescere la sicurezza dell’approvvigionamento.
 
-531
+###### Art. 58 Delegato all’approvvigionamento economico del Paese
 
-Diffusione di voci infondate
+<sup>1</sup> Il Consiglio federale nomina un delegato all’approvvigionamento economico del Paese. Il delegato è un esponente del mondo economico.
 
-Chiunque, in una situazione di grave penuria già sopraggiunta o imminente, esprime
-o divulga intenzionalmente, nell’intento di procurare a sé o a terzi un indebito profitto, affermazioni inveritiere o tendenziose riguardanti misure vigenti o imminenti nel
-settore dell’approvvigionamento economico del Paese, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
-Art. 55
+<sup>2</sup> Il delegato dirige a titolo accessorio l’UFAE e i settori specializzati.
 
-Perseguimento penale
+###### Art. 59 Cantoni
 
-1 I Cantoni perseguono e giudicano le infrazioni alla presente legge.
-2 L’Amministrazione federale delle dogane (AFD) persegue e giudica le infrazioni
+<sup>1</sup> I Cantoni emanano le prescrizioni organizzative per l’esecuzione dei compiti loro delegati e istituiscono gli organi necessari.
 
-alle prescrizioni della presente legge concernenti l’obbligo di autorizzazione per
-l’importazione (art. 7 cpv. 3) e la limitazione delle importazioni (art. 31 cpv. 2
-lett. i).
-3 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2
+<sup>2</sup> Se un Cantone omette di emanare tempestivamente le necessarie disposizioni d’esecuzione, il Consiglio federale vi provvede, a titolo provvisorio, mediante ordinanza.
 
-e un’infrazione perseguibile dall’AFD, si applica la pena comminata per l’infrazione
-più grave. L’AFD può aumentare adeguatamente la pena.
-Art. 56
+<sup>3</sup> Il Consiglio federale vigila sull’esecuzione della presente legge da parte dei Cantoni. Ove occorra, agisce in vece del Cantone negligente, a spese di quest’ultimo.
 
-Qualità di parte dell’UFAE
+###### Art. 60 Organizzazioni dell’economia
 
-Nel procedimento, l’UFAE può assumere i diritti dell’accusatore privato e impugnare il decreto d’accusa con opposizione scritta. Il pubblico ministero comunica
-all’UFAE l’avvio di una procedura preliminare.
+<sup>1</sup>
 
-Capitolo 8: Esecuzione
-Art. 57
+Il Consiglio federale può affidare a organizzazioni dell’economia compiti pubblici ai sensi della presente legge, in particolare:
 
-Principi
+- a. attività di controllo e di sorveglianza;
+- b. osservazioni del mercato e analisi;
+- c. attività di esecuzione nell’ambito delle misure preparatorie e d’intervento.
 
-1 Il Consiglio federale emana le disposizioni d’esecuzione e prende le misure neces-
+<sup>2</sup> Il Consiglio federale può delegare alcuni compiti d’esecuzione relativi alla costituzione di scorte agli enti privati incaricati di amministrare i fondi di garanzia. L’UFAE può concludere convenzioni sulle prestazioni con tali enti.
 
-sarie.
-2 Definisce i singoli settori specializzati. Essi possono disporre di segreterie a tempo
+<sup>3</sup> L’UFAE vigila sulle organizzazioni alle quali sono affidati tali compiti.
 
-pieno.
-3 Per rimediare a situazioni di grave penuria, il Consiglio federale può delegare al
+###### Art. 61 Cooperazione internazionale
 
-DEFR a titolo cautelare la competenza di liberare le scorte obbligatorie.
-4 Il Consiglio federale può autorizzare l’UFAE a emanare prescrizioni di natura
+<sup>1</sup>
 
-tecnica o amministrativa per l’esecuzione delle misure di cui agli articoli 31–33.
-5 Si adopera per informare in modo adeguato la popolazione, le imprese e le autorità
+Per garantire l’approvvigionamento economico del Paese, il Consiglio federale può concludere trattati internazionali riguardanti:
 
-sulla situazione dell’approvvigionamento ed emana raccomandazioni per accrescere
-la sicurezza dell’approvvigionamento.
-Art. 58
+- a. lo scambio di informazioni e la cooperazione;
+- b. la partecipazione a consessi internazionali che si adoperano per la sicurezza dell’approvvigionamento;
+- c. la preparazione, l’impiego e il coordinamento di misure per far fronte a crisi di approvvigionamento.
 
-Delegato all’approvvigionamento economico del Paese
+<sup>2</sup> Per adempiere obblighi internazionali, il Consiglio federale può prendere misure di intervento economico anche se in Svizzera non è sopraggiunta o non è imminente alcuna situazione di grave penuria.
 
-1 Il Consiglio federale nomina un delegato all’approvvigionamento economico del
+###### Art. 62 Osservazione della situazione in materia di approvvigionamento e rilevazioni statistiche
 
-Paese. Il delegato è un esponente del mondo economico.
-17
+<sup>1</sup> Il Consiglio federale osserva costantemente la situazione in materia di approvvigionamento e ordina le rilevazioni statistiche necessarie per garantire l’approvvigionamento economico del Paese.
 
-531
+<sup>2</sup> Al riguardo, si fonda sulle rilevazioni effettuate da altre autorità e dall’economia. Garantisce che la rilevazione e il trattamento dei dati statistici non provochino distorsioni della concorrenza.
 
-Approvvigionamento economico
-
-2 Il delegato dirige a titolo accessorio l’UFAE e i settori specializzati.
-
-Art. 59
-
-Cantoni
-
-1 I Cantoni emanano le prescrizioni organizzative per l’esecuzione dei compiti loro
-
-delegati e istituiscono gli organi necessari.
-2 Se
-
-un Cantone omette di emanare tempestivamente le necessarie disposizioni
-d’esecuzione, il Consiglio federale vi provvede, a titolo provvisorio, mediante ordinanza.
-
-3 Il Consiglio federale vigila sull’esecuzione della presente legge da parte dei Can-
-
-toni. Ove occorra, agisce in vece del Cantone negligente, a spese di quest’ultimo.
-Art. 60
-
-Organizzazioni dell’economia
-
-1 Il Consiglio federale può affidare a organizzazioni dell’economia compiti pubblici
-
-ai sensi della presente legge, in particolare:
-a.
-
-attività di controllo e di sorveglianza;
-
-b.
-
-osservazioni del mercato e analisi;
-
-c.
-
-attività di esecuzione nell’ambito delle misure preparatorie e d’intervento.
-
-2 Il Consiglio federale può delegare alcuni compiti d’esecuzione relativi alla costitu-
-
-zione di scorte agli enti privati incaricati di amministrare i fondi di garanzia.
-L’UFAE può concludere convenzioni sulle prestazioni con tali enti.
-3 L’UFAE vigila sulle organizzazioni alle quali sono affidati tali compiti.
-
-Art. 61
-
-Cooperazione internazionale
-
-1 Per garantire l’approvvigionamento economico del Paese, il Consiglio federale può
-
-concludere trattati internazionali riguardanti:
-a.
-
-lo scambio di informazioni e la cooperazione;
-
-b.
-
-la partecipazione a consessi internazionali che si adoperano per la sicurezza
-dell’approvvigionamento;
-
-c.
-
-la preparazione, l’impiego e il coordinamento di misure per far fronte a crisi
-di approvvigionamento.
-
-2 Per adempiere obblighi internazionali, il Consiglio federale può prendere misure di
-
-intervento economico anche se in Svizzera non è sopraggiunta o non è imminente
-alcuna situazione di grave penuria.
-Art. 62
-
-Osservazione della situazione in materia di approvvigionamento
-e rilevazioni statistiche
-
-1 Il Consiglio federale osserva costantemente la situazione in materia di approvvi-
-
-gionamento e ordina le rilevazioni statistiche necessarie per garantire l’approvvigionamento economico del Paese.
-
-18
-
-L sull’approvvigionamento del Paese
-
-531
-
-2 Al riguardo, si fonda sulle rilevazioni effettuate da altre autorità e dall’economia.
-
-Garantisce che la rilevazione e il trattamento dei dati statistici non provochino
-distorsioni della concorrenza.
-Art. 63
-
-Obbligo del segreto
+###### Art. 63 Obbligo del segreto
 
 Chi collabora all’esecuzione della presente legge è tenuto al segreto.
-Art. 64
 
-Obbligo di informare
+###### Art. 64 Obbligo di informare
 
-1 Ognuno è tenuto a fornire alle autorità competenti e alle organizzazioni dell’eco-
+<sup>1</sup> Ognuno è tenuto a fornire alle autorità competenti e alle organizzazioni dell’eco-nomia tutte le informazioni necessarie per l’esecuzione della presente legge, a mettere a loro disposizione i documenti necessari e a permettere loro l’accesso ai propri locali e fondi.
 
-nomia tutte le informazioni necessarie per l’esecuzione della presente legge, a mettere a loro disposizione i documenti necessari e a permettere loro l’accesso ai propri
-locali e fondi.
-2 L’articolo 169 del Codice di procedura penale10 si applica per analogia.
-3 Nonostante l’obbligo del segreto, l’AFD mette gli atti e i dati a disposizione del-
+<sup>2</sup> L’articolo 169 del Codice di procedura penale[^11] si applica per analogia.
 
-l’UFAE, dei settori specializzati, degli enti incaricati di amministrare i fondi di
-garanzia e delle organizzazioni dell’economia, nella misura indispensabile per l’esecuzione della presente legge.
+<sup>3</sup> Nonostante l’obbligo del segreto, l’AFD mette gli atti e i dati a disposizione dell’UFAE, dei settori specializzati, degli enti incaricati di amministrare i fondi di garanzia e delle organizzazioni dell’economia, nella misura indispensabile per l’esecuzione della presente legge.
 
-Capitolo 9: Disposizioni finali
-Art. 65
+# Capitolo 9: Disposizioni finali
 
-Abrogazione e modifica di altri atti normativi
+###### Art. 65 Abrogazione e modifica di altri atti normativi
 
 L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’allegato 2.
-Art. 66
 
-Referendum ed entrata in vigore
+###### Art. 66 Referendum ed entrata in vigore
 
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-Data dell’entrata in vigore: 1° giugno 201711
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-10
-11
-
-RS 312.0
-DCF del 10 mag. 2017.
-
-19
-
-531
-
-Approvvigionamento economico
+Data dell’entrata in vigore: 1° giugno 2017[^12]
 
 Allegato 1
+
 (art. 34 cpv. 1 e 4)
 
-Sospensione di disposizioni di altri atti normativi
-Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti
-disposizioni:
-1.
+# Sospensione di disposizioni di altri atti normativi
 
-12
+Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti disposizioni:
 
-20
-
-l’articolo 2 capoverso 2 della legge federale del 19 dicembre 195812 sulla
-circolazione stradale.
-
-RS 741.01
-
-531
-
-L sull’approvvigionamento del Paese
+- 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^13] sulla circolazione stradale.
 
 Allegato 2
+
 (art. 65)
 
-Abrogazione e modifica di altri atti normativi
+# Abrogazione e modifica di altri atti normativi
+
 I
-La legge dell’8 ottobre 198213 sull’approvvigionamento del Paese è abrogata.
+
+La legge dell’8 ottobre 1982[^14] sull’approvvigionamento del Paese è abrogata.
+
 II
+
 Gli atti normativi qui appresso sono modificati come segue:
-...14
 
-13
-14
+## ...[^15]
 
-[RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439,
-2006 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15]
-Le mod. possono essere consultate alla RU 2017 3097.
-
-21
-
-531
-
-22
-
-Approvvigionamento economico
+[^1]: RS 101
+[^2]: FF 2014 6105
+[^3]: RS 711
+[^4]: RS 220
+[^5]: RS 220
+[^6]: RS 210
+[^7]: RS 281.1
+[^8]: RS 311.0
+[^9]: Nuovo testo giusta il n. 8 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^10]: RS 313.0
+[^11]: RS 312.0
+[^12]: DCF del 10 mag. 2017.
+[^13]: RS 741.01
+[^14]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 2006 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15]
+[^15]: Le mod. possono essere consultate alla RU 2017 3097.
