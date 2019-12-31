@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "575.11"
 title: "Tourismusverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/575.11/versions/918/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/575.11/versions/2923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16223"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tourismusverordnung
 
-vom 09.12.1996 (Stand 01.01.2013)
+vom 09.12.1996 (Stand 01.01.2020)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -69,6 +69,8 @@ als Verordnung:[^2]
 - e) in Privatzimmern je Bett: Fr. 20.–
 - f) in Gruppenunterkünften je Schlafstelle: Fr. 10.–
 
+<sup>2</sup> Für die Kalenderjahre 2020 und 2021 wird keine Beherbergungsabgabe erhoben.\*
+
 ## (3.2.) 2. Gastwirtschaftsabgabe
 
 ###### Art. 7 Abgabesatz
@@ -80,6 +82,8 @@ als Verordnung:[^2]
 - c) mehr als 80 Sitzplätzen: Fr. 300.–
 
 <sup>2</sup> In politischen Gemeinden mit erheblicher touristischer Bedeutung[^4] wird die Abgabe um Fr. 100.– je Betrieb erhöht.
+
+<sup>3</sup> Für die Kalenderjahre 2020 und 2021 wird keine Gastwirtschaftsabgabe erhoben.\*
 
 ###### Art. 8 Anrechenbare Sitzplätze
 
@@ -131,6 +135,8 @@ nGS 32-15
 | Art. 2 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
 | Art. 3 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
 | Art. 3, Abs. 2 | geändert | 34-62 | 08.06.1999 | *keine Angabe* |
+| Art. 6, Abs. 2 | eingefügt | 2020-016 | 31.03.2020 | 01.01.2020 |
+| Art. 7, Abs. 3 | eingefügt | 2020-016 | 31.03.2020 | 01.01.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -141,6 +147,8 @@ nGS 32-15
 | 08.06.1999 | *keine Angabe* | Art. 3, Abs. 2 | geändert | 34-62 |
 | 22.01.2013 | 01.01.2013 | Art. 2 | geändert | 48–60 |
 | 22.01.2013 | 01.01.2013 | Art. 3 | geändert | 48–60 |
+| 31.03.2020 | 01.01.2020 | Art. 6, Abs. 2 | eingefügt | 2020-016 |
+| 31.03.2020 | 01.01.2020 | Art. 7, Abs. 3 | eingefügt | 2020-016 |
 
 [^1]: sGS 575.1.
 [^2]: nGS 32–15. Im Amtsblatt veröffentlicht am 23. Dezember 1996, ABl 1996, 2665; in Vollzug ab 1. Januar 1997.
