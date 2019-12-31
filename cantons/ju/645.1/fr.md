@@ -3,203 +3,146 @@ jurisdiction: "JU"
 number: "645.1"
 title: "Loi concernant la taxe des chiens"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/46450/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/46451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8706"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-645.1
+Loi concernant la taxe des chiens
 
-Loi
-concernant la taxe des chiens
 du 26 septembre 2001
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 121 de la Constitution cantonale1),
+
+vu l'article 121 de la Constitution cantonale[^1],
+
 arrête :
 
-SECTION 1 : Dispositions générales
-But, champ
-d'application
+# SECTION 1 : Dispositions générales
 
-Article premier 1 La présente loi permet aux communes de percevoir chaque
-année une taxe des chiens.
-2 Elle règle l'objet, l'assujettissement, les montants, la taxation et la perception
+###### Article premier But, champ d'application
 
-de la taxe des chiens.
-Souveraineté
-fiscale
+<sup>1</sup> La présente loi permet aux communes de percevoir chaque année une taxe des chiens.
 
-Art. 2 1 Seules les communes municipales ou mixtes sont habilitées à
-percevoir la taxe des chiens.
-2 Les communes doivent lever la taxe des chiens selon les dispositions de la
+<sup>2</sup> Elle règle l'objet, l'assujettissement, les montants, la taxation et la perception de la taxe des chiens.
 
-présente loi et sur la base des montants arrêtés par le législatif communal.
-SECTION 2 : Taxe des chiens
-Objet
+###### Art. 2 Souveraineté fiscale
 
-Art. 3 La détention de chiens fait l'objet de la taxe des chiens.
+<sup>1</sup> Seules les communes municipales ou mixtes sont habilitées à percevoir la taxe des chiens.
 
-Assujettissement
+<sup>2</sup> Les communes doivent lever la taxe des chiens selon les dispositions de la présente loi et sur la base des montants arrêtés par le législatif communal.
 
-Art. 4 1 Est tenue de s'acquitter de la taxe des chiens toute personne
-domiciliée dans la commune qui détient un ou plusieurs chiens.
-2 Le domicile est déterminé selon les dispositions du Code civil suisse 2).
-3
+# SECTION 2 : Taxe des chiens
 
-La date déterminante pour l'assujettissement est le 1 er mai de chaque
-année; le changement du domicile ou du nombre des chiens qui intervient
-après cette date ne modifie pas l'assujettissement à la taxe des chiens.
+###### Art. 3 Objet
 
-1
+La détention de chiens fait l'objet de la taxe des chiens.
 
-645.1
+###### Art. 4 Assujettissement
 
-4 Seuls les détenteurs de chiens âgés de plus de trois mois au 1 er mai sont
+<sup>1</sup> Est tenue de s'acquitter de la taxe des chiens toute personne domiciliée dans la commune qui détient un ou plusieurs chiens.
 
-soumis à la taxe.
-Devoir
-d'annoncer
+<sup>2</sup> Le domicile est déterminé selon les dispositions du Code civil suisse[^2].
 
-Art. 5 1 Tout nouveau détenteur de chien doit s'annoncer à l'administration
-communale dans les trente jours.
-2 Tout détenteur de chien qui prend domicile dans la commune doit signaler la
+<sup>3</sup> La date déterminante pour l'assujettissement est le 1er mai de chaque année; le changement du domicile ou du nombre des chiens qui intervient après cette date ne modifie pas l'assujettissement à la taxe des chiens.
 
-détention de cet animal lors de son enregistrement au contrôle des habitants.
-Montant de la
-taxe
+<sup>4</sup> Seuls les détenteurs de chiens âgés de plus de trois mois au 1er mai sont soumis à la taxe.
 
-Art. 6 1 Le législatif communal arrête le montant de la taxe dans le cadre de
-la décision d'approbation du budget annuel; il est de vingt francs au minimum
-et de cent vingt francs au maximum par année et par chien détenu par une
-personne domiciliée dans la commune.
-2 Dans les limites qui précèdent, la commune peut fixer différents montants
+###### Art. 5 Devoir d'annoncer
 
-annuels perçus en fonction de diverses catégories de chiens ou d'autres
-critères.
-3 Il n’est pas perçu de taxe pour les chiens auxiliaires de vie et les chiens
+<sup>1</sup> Tout nouveau détenteur de chien doit s'annoncer à l'administration communale dans les trente jours.
 
-affectés à un service public.
-4
+<sup>2</sup> Tout détenteur de chien qui prend domicile dans la commune doit signaler la détention de cet animal lors de son enregistrement au contrôle des habitants.
 
-Le Gouvernement peut, par voie d'arrêté, adapter périodiquement à
-l'évolution des prix à la consommation les montants limites fixés à l'alinéa 1.
-Registre
+###### Art. 6 Montant de la taxe
 
-Art. 7 1 L'exécutif communal fait tenir un registre des détenteurs de chiens
-domiciliés dans la commune; le registre indique les détenteurs ainsi que le
-signalement des chiens détenus.
-2 Le registre est mis à jour pour le 1 er mai de chaque année. Il sert notamment
+<sup>1</sup> Le législatif communal arrête le montant de la taxe dans le cadre de la décision d'approbation du budget annuel; il est de vingt francs au minimum et de cent trente francs au maximum par année et par chien détenu par une personne domiciliée dans la commune.[^3]
 
-de base à la facturation de la taxe des chiens.
-Contrôle
+<sup>2</sup> Dans les limites qui précèdent, la commune peut fixer différents montants annuels perçus en fonction de diverses catégories de chiens ou d'autres critères.
 
-Art. 8 1 Lors de l'inscription des animaux, le responsable du registre contrôle
-si les chiens sont identifiés.
-2 Il fait procéder à l'identification des chiens qui ne le seraient pas.
-3 Les détenteurs sont tenus de faire identifier leurs chiens lors de l'acquisition,
+<sup>3</sup> Il n’est pas perçu de taxe pour les chiens auxiliaires de vie et les chiens affectés à un service public.
 
-mais au plus tard lorsqu'ils quittent l'élevage; ils en supportent les frais.
+<sup>4</sup> Le Gouvernement peut, par voie d'arrêté, adapter périodiquement à l'évolution des prix à la consommation les montants limites fixés à l'alinéa 1.
 
-2
+###### Art. 7 Registre
 
-645.1
+<sup>1</sup> L'exécutif communal fait tenir un registre des détenteurs de chiens domiciliés dans la commune; le registre indique les détenteurs ainsi que le signalement des chiens détenus.
 
-4 Les détenteurs qui refusent, malgré sommation, d’identifier leurs chiens sont
+<sup>2</sup> Le registre est mis à jour pour le 1er mai de chaque année. Il sert notamment de base à la facturation de la taxe des chiens.
 
-passibles d’une amende allant de 100 à 500 francs fixée par le juge pénal.
-Les sanctions prévues par la législation sur la protection des animaux
-demeurent réservées.
-Taxation
+###### Art. 8 Contrôle
 
-Art. 9 1 La taxe des chiens est facturée aux détenteurs sur la base du registre
-mis à jour au 1er mai de l'année de taxation.
-2 En cas de contestation de la facture, l'exécutif communal rend une décision
+<sup>1</sup> Lors de l'inscription des animaux, le responsable du registre contrôle si les chiens sont identifiés.
 
-de taxation susceptible d'opposition et de recours au juge administratif.
-3
+<sup>2</sup> Il fait procéder à l'identification des chiens qui ne le seraient pas.
 
-La décision de taxation entrée en force est assimilée à un jugement
-exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes
-et la faillite3).
-Perception
+<sup>3</sup> Les détenteurs sont tenus de faire identifier leurs chiens lors de l'acquisition, mais au plus tard lorsqu'ils quittent l'élevage; ils en supportent les frais.
 
-Art. 10 L'administration communale perçoit la taxe sur la base des factures
-ou des décisions de taxation entrées en force.
+<sup>4</sup> Les détenteurs qui refusent, malgré sommation, d’identifier leurs chiens sont passibles d’une amende allant de 100 à 500 francs fixée par le juge pénal. Les sanctions prévues par la législation sur la protection des animaux demeurent réservées.
 
-Taxe répressive
+###### Art. 9 Taxation
 
-Art. 11 1 Les détenteurs qui n'observent pas leur devoir d'annoncer leurs
-chiens ou de payer la taxe peuvent se voir infliger une taxe répressive
-atteignant au maximum le double du montant de la taxe annuelle.
-2
+<sup>1</sup> La taxe des chiens est facturée aux détenteurs sur la base du registre mis à jour au 1er mai de l'année de taxation.
 
-La décision en incombe à l'exécutif communal. Elle est susceptible
-d'opposition et de recours au juge administratif.
-Affectation
+<sup>2</sup> En cas de contestation de la facture, l'exécutif communal rend une décision de taxation susceptible d'opposition et de recours au juge administratif.
 
-Art. 12 1 La taxe des chiens revient à la commune, sous réserve d'un
-montant de dix francs par chien qui doit être versé à l'Etat; ce montant est dû
-dans tous les cas, que la commune prélève ou non la taxe des chiens.
-2
+<sup>3</sup> La décision de taxation entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^4].
 
-La part cantonale de la taxe des chiens est affectée prioritairement à
-l'exploitation d'un ou de plusieurs centres d'accueil temporaire pour petits
-animaux de compagnie et ensuite à des fins de protection des animaux.
-3
+###### Art. 10 Perception
 
-Le Gouvernement peut, par voie d'arrêté, adapter périodiquement à
-l'évolution des prix à la consommation le montant fixé à l'alinéa 1.
-SECTION 3 : Renvoi
-Règles de police
+L'administration communale perçoit la taxe sur la base des factures ou des décisions de taxation entrées en force.
 
-Art. 13 1 Le règlement communal peut imposer des obligations et des
-comportements particuliers aux détenteurs de chiens.
+###### Art. 11 Taxe répressive
 
-3
+<sup>1</sup> Les détenteurs qui n'observent pas leur devoir d'annoncer leurs chiens ou de payer la taxe peuvent se voir infliger une taxe répressive atteignant au maximum le double du montant de la taxe annuelle.
 
-645.1
+<sup>2</sup> La décision en incombe à l'exécutif communal. Elle est susceptible d'opposition et de recours au juge administratif.
 
-2 Il peut en particulier interdire la détention de chiens reconnus dangereux et
+###### Art. 12 Affectation
 
-prévoir d'autres mesures de protection du public.
-3 Demeurent réservées les dispositions fédérales et cantonales visant à régler
+<sup>1</sup> La taxe des chiens revient à la commune, sous réserve d'un montant de vingt francs par chien qui doit être versé à l'Etat; ce montant est dû dans tous les cas, que la commune prélève ou non la taxe des chiens.[^3]
 
-la détention de chiens dans le but de protéger le public.
-SECTION 4 : Dispositions finales
-Exécution
+<sup>2</sup> La part cantonale de la taxe des chiens est affectée prioritairement à l'exploitation d'un ou de plusieurs centres d'accueil temporaire pour petits animaux de compagnie et ensuite à des fins de protection des animaux.
 
-Art. 14 1 Le Gouvernement est chargé de l'exécution de la présente loi.
-2 Il en édicte les dispositions d'application.
+<sup>3</sup> Le Gouvernement peut, par voie d'arrêté, adapter périodiquement à l'évolution des prix à la consommation le montant fixé à l'alinéa 1.
 
-Abrogation
+# SECTION 3 : Renvoi
 
-Art. 15 La loi du 26 octobre 1978 sur la taxe des chiens est abrogée.
+###### Art. 13 Règles de police
 
-Référendum
+<sup>1</sup> Le règlement communal peut imposer des obligations et des comportements particuliers aux détenteurs de chiens.
 
-Art. 16 La présente loi est soumise au référendum facultatif.
+<sup>2</sup> Il peut en particulier interdire la détention de chiens reconnus dangereux et prévoir d'autres mesures de protection du public.
 
-Entrée en
-vigueur
+<sup>3</sup> Demeurent réservées les dispositions fédérales et cantonales visant à régler la détention de chiens dans le but de protéger le public.
 
-Art. 17 Le Gouvernement fixe l'entrée en vigueur4) de la présente loi.
+# SECTION 4 : Dispositions finales
+
+###### Art. 14 Exécution
+
+<sup>1</sup> Le Gouvernement est chargé de l'exécution de la présente loi.
+
+<sup>2</sup> Il en édicte les dispositions d'application.
+
+###### Art. 15 Abrogation
+
+La loi du 26 octobre 1978 sur la taxe des chiens est abrogée.
+
+###### Art. 16 Référendum
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 17 Entrée en vigueur
+
+Le Gouvernement fixe l'entrée en vigueur[^5] de la présente loi.
+
 Delémont, le 26 septembre 2001
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Marcel Hubleur
-Le vice-chancelier : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Marcel Hubleur Le vice-chancelier : Jean-Claude Montavon
 
-1)
-2)
-3)
-4)
-
-RSJU 101
-RS 210
-RS 281.1
-1er janvier 2002
-
-4
+[^1]: RSJU 101
+[^2]: RS 210
+[^3]: Nouvelle teneur selon le ch. I de la loi du 22 mai 2019, en vigueur depuis le 1er janvier 2020
+[^4]: RS 281.1
+[^5]: 1er janvier 2002
