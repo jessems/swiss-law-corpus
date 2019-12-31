@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "652.100"
 title: "Reglement betreffend die Erhebung der Hundesteuer"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/652.100/versions/1174/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/652.100/versions/3188/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19074"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant la perception de l'impôt sur les chiens
 
-du 21.12.2011 (état 01.01.2012)
+du 21.12.2011 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -33,7 +33,7 @@ arrête:
 
 ###### Art. 2 Assujettissement
 
-<sup>1</sup> Est considérée comme détenteur du chien, la personne inscrite en tant que tel dans le fichier fédéral ANIS.
+<sup>1</sup> Est considérée comme détenteur du chien la personne inscrite en tant que tel dans le fichier fédéral Amicus. \*
 
 <sup>2</sup> Tout détenteur de chien qui a son domicile en Valais ou y réside plus de trois mois par année doit s’acquitter de l’impôt sur les chiens pour le 31 mars de l’année en cours ou à l’expiration du délai de 15 jours prévu à l’article 4 alinéa 3 du présent règlement.
 
@@ -47,13 +47,13 @@ arrête:
 
 <sup>1</sup> Sont totalement exonérés de l'impôt les détenteurs:
 
-- a) de chiens de service de la police, des douanes, des gardes-chasse et les chiens de rouge brevetés et disponibles;
-- b) de chiens d'aveugles, de sourds et les chiens d'assistance pour personnes handicapées sur le plan moteur, formés par l'association "Le Copain";
+- a) \* de chiens de service de la police, des douanes, des gardes-chasse, gardes-chasse auxiliaires et les chiens de rouge brevetés et disponibles;
+- b) \* de chiens d'aveugles, de sourds et les chiens d'assistance pour personnes en situation de handicap, formés par l'association "Le Copain", ou une autre entité reconnue par l’Office vétérinaire Cantonal;
 - c) de chiens d'intervention reconnus par l'organisation cantonale valaisanne de secours (OCVS);
 - d) de chiens âgés de moins de six mois au 31 décembre de l'année concernée;
 - e) de chiens dont la durée du séjour dans le canton ne dépasse pas trois mois par année;
 - f) de chiens appartenant à une personne au bénéfice de prestations complémentaires fédérales ou d'allocations complémentaires cantonales de l'AVS et de l'AI; cette exonération n'est accordée que pour un seul chien;
-- g) de chiens participant au programme de prévention au sens de l'article 5 alinéa 5 de la loi d'application de la loi fédérale sur la protection des animaux;
+- g) \* de chiens participant au programme de prévention au sens de l'article 40 de la loi d'application de la loi fédérale sur la protection des animaux;
 - h) de chiens de thérapie; les attestations d'une formation adéquate et d'un service régulier doivent être déposées chaque année;
 - i) de chiens de protection de troupeaux; les attestations d'une formation adéquate et d'un service régulier doivent être déposées chaque année.
 
@@ -61,15 +61,7 @@ arrête:
 
 <sup>3</sup> Les détenteurs dont le chien ne remplit plus les conditions posées sous lettres d et e ont un délai de 15 jours pour s’acquitter de l’impôt.
 
-###### Art. 5 Exonération partielle de l'impôt
-
-<sup>1</sup> Tout détenteur de chien qui suit un cours d’éducation auprès d'un club affilié à la société cynologique suisse ou d’une société poursuivant des buts analogues, bénéficie d'une exonération partielle de l'impôt.
-
-<sup>2</sup> Le montant de l'exonération partielle s'élève à 20 francs.
-
-<sup>3</sup> Pour bénéficier de l'exonération partielle, le détenteur de chien doit présenter à l'autorité de perception l'attestation délivrée par le responsable du cours d’éducation. Il doit avoir fréquenté au moins dix séances par année d’une durée minimale d’une heure.
-
-<sup>4</sup> La durée de validité de l'attestation est d'une année.
+###### Art. 5 \* …
 
 ###### Art. 6 Perception annuelle
 
@@ -87,17 +79,17 @@ arrête:
 
 ###### Art. 8 Tâches des autorités communales de perception
 
-<sup>1</sup> Les administrations communales établissent et tiennent à jour la liste des détenteurs de chiens.
+<sup>1</sup> Les administrations communales établissent et tiennent à jour la liste des détenteurs de chiens. Elles utilisent à cet effet la banque de données Amicus. \*
 
 <sup>2</sup> Lors du paiement de l’impôt, l’autorité communale compétente a les obligations ci-après:
 
 - a) exiger la pièce d'identité du chien;
 - b) contrôler que le chien soit identifié au moyen d'une puce électronique;
 - c) en cas de doute procéder au contrôle par la lecture de la puce ou exiger une attestation vétérinaire récente attestant la lecture, le numéro de la puce électronique ainsi que la description du chien;
-- d) contrôler l'exactitude des indications contenues dans la banque de données ANIS, le détenteur du chien ayant l'obligation de tenir ces données à jour;
+- d) \* contrôler l'exactitude des indications contenues dans la banque de données Amicus, le détenteur du chien ayant l'obligation de tenir ces données à jour;
 - e) exiger du détenteur du chien le dépôt d'une attestation d'assurance responsabilité civile couvrant les dommages causés par le chien;
 - f) exiger du détenteur de chien appartenant à une des races et leurs croisements, dont la détention en Valais est interdite, le dépôt de l'autorisation exceptionnelle délivrée par le vétérinaire cantonal;
-- g) exiger que tout détenteur de chien acquis après le 1<sup>er</sup> septembre 2008 présente une attestation de compétence confirmant qu'il a suivi un cours pratique avec ce chien. S'il s'agit de son premier chien, il doit également présenter une attestation de compétence confirmant qu'il a suivi un cours théorique.
+- g) \* exiger que tout détenteur d’un premier chien acquis après le 1<sup>er</sup> janvier 2020 présente une attestation de suivi de cours auprès d’un moniteur reconnu conformément à la LALPA.
 
 <sup>3</sup> Les administrations communales communiquent à l’Office vétérinaire pour le 31 mars la liste de tous les détenteurs qui n’ont pas accompli les obligations prévues à l’alinéa 2. Cette liste mentionne, pour chaque détenteur, les prescriptions réglementaires qui n’ont pas été respectées.
 
@@ -107,7 +99,7 @@ arrête:
 
 <sup>1</sup> Le détenteur de chien peut adresser une réclamation à l’autorité compétente pour la perception de l’impôt et le prononcé d’amende dans les 30 jours qui suivent la notification.
 
-<sup>2</sup> La décision sur réclamation peut faire l’objet d’un recours à la Commission cantonale de recours en matière d’impôts.
+<sup>2</sup> La décision sur réclamation peut faire l’objet d’un recours à la Cour de droit fiscal du Tribunal cantonal.
 
 <sup>3</sup> Les dispositions de la loi fiscale du 10 mars 1976 sur les principes généraux de procédure et les procédures de taxation et de recours s’appliquent pas analogie.
 
@@ -128,9 +120,25 @@ RCV BO/Abl. 52/2011, 38/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 21.12.2011 | 01.01.2012 | Acte législatif | première version | BO/Abl. 52/2011, 38/2011 |
+| 23.10.2019 | 01.01.2020 | Art. 2 al. 1 | modifié | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 4 al. 1, a) | modifié | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 4 al. 1, b) | modifié | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 4 al. 1, g) | modifié | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 5 | abrogé | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 8 al. 1 | modifié | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 8 al. 2, d) | modifié | RO/AGS 2020-016, 2020-019 |
+| 23.10.2019 | 01.01.2020 | Art. 8 al. 2, g) | modifié | RO/AGS 2020-016, 2020-019 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 21.12.2011 | 01.01.2012 | première version | BO/Abl. 52/2011, 38/2011 |
+| Art. 2 al. 1 | 23.10.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-019 |
+| Art. 4 al. 1, a) | 23.10.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-019 |
+| Art. 4 al. 1, b) | 23.10.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-019 |
+| Art. 4 al. 1, g) | 23.10.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-019 |
+| Art. 5 | 23.10.2019 | 01.01.2020 | abrogé | RO/AGS 2020-016, 2020-019 |
+| Art. 8 al. 1 | 23.10.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-019 |
+| Art. 8 al. 2, d) | 23.10.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-019 |
+| Art. 8 al. 2, g) | 23.10.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-019 |
