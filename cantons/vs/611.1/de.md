@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "de"
-version: "2017-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/2488/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/2588/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Geschäftsführung und den Finanzhaushalt des Kantons und de
 
 (FHG)
 
-vom 24.06.1980 (Stand 01.09.2017)
+vom 24.06.1980 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -400,6 +400,16 @@ verordnet:
 <sup>3</sup> Die Entnahmen aus dem Fonds werden beim Rechnungsabschluss bis zur maximalen Höhe des Fehlbetrages von Steuererträgen und nicht zweckgebundenen Bundeserträgen im Vergleich zum Budget bewilligt. Die Entnahmen werden auch bei der Erarbeitung des Budgets bewilligt, wenn diese Erträge in einem markanten Rückgang im Vergleich zum letzten Budget und zur letzten Rechnung sind.
 
 <sup>4</sup> Das Fondsvermögen als zweckgebundenes Eigenkapital trägt keine Zinsen. Der Fonds darf nicht negativ sein. Sein Guthaben ist auf höchstens 10 Prozent der Steuererträge und der nicht zweckgebundenen Bundeserträge begrenzt.
+
+###### Art. 22c \* Fonds PKWAL
+
+<sup>1</sup> Ein Spezialfinanzierungsfonds im Sinne von Artikel 9 des vorliegenden Gesetzes, genannt "Fonds PKWAL", wird errichtet.
+
+<sup>2</sup> Der Fonds dient der Äufnung der erforderlichen Rückstellung zur Finanzierung der Strukturreform in Anwendung des Gesetzes über die Pensionskasse das Kantons Wallis (PKWAL) sowie zur Deckung der Verpflichtungen bezüglich der durch den Staat der PKWAL gewährten Garantien. Die Rückstellung wird in der Bilanz des Staates ausgewiesen. Für ihre Verwendung ist der Staatsrat zuständig, der die Ausführungsbestimmungen auf dem Reglementsweg festlegt, sobald das Gesetz über die Pensionskasse das Kantons Wallis (PKWAL) in Kraft tritt.
+
+<sup>3</sup> Der Fonds wird ganz oder teilweise durch die Überschüsse der Erfolgsrechnung des Staates Wallis geäufnet.
+
+<sup>4</sup> Die Nachfinanzierung des Fonds ist zulässig.
 
 ## 1.4 Integrierte Mehrjahresplanung - Budget - Rechnung - Verwaltungsbericht \*
 
@@ -955,6 +965,7 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | 11.11.2016 | 01.09.2017 | Art. 34 Abs. 4 | geändert | BO/Abl. 49/2016, 26/2017 |
 | 11.11.2016 | 01.09.2017 | Titel T2 | eingefügt | BO/Abl. 49/2016, 26/2017 |
 | 11.11.2016 | 01.09.2017 | Art. T2-1 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 14.12.2018 | 01.01.2020 | Art. 22c | eingefügt | RO/AGS 2019-105, 2019-106 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1109,6 +1120,7 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. 22b | 16.12.2014 | 01.01.2015 | eingefügt | BO/Abl. 4/2015 |
 | Art. 22b | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
 | Art. 22b Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22c | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
 | Titel 1.4 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
 | Titel 1.4 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
 | Art. 23 | 15.12.2004 | 01.05.2005 | totalrevidiert | BO/Abl. 2/2005, 17/2005 |
