@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Milchprüfungsverordnung vom 20. Oktober 2010 (MiPV)"
 short: "MiPV"
 lang: "de"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20180601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20180601-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Milchprüfungsverordnung
 916.351.0
 
 (MiPV)
-vom 20. Oktober 2010 (Stand am 1. Juni 2018)
+vom 20. Oktober 2010 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 Absatz 1 des Lebensmittelgesetzes
@@ -263,7 +263,6 @@ Nationales Referenzlaboratorium
 1 Der Bund unterhält ein nationales Referenzlaboratorium an der Forschungsanstalt
 
 Agroscope.
-2 Das nationale Referenzlaboratorium hat folgende Aufgaben:
 
 11
 12
@@ -279,13 +278,16 @@ Ausdruck gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich
 Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 Diese Änd. ist im ganzen Erlass berücksichtigt.
 Der Text dieser Norm kann beim Bundesamt für Veterinärwesen, 3003 Bern kostenlos
-eingesehen oder bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400
-Winterthur bezogen werden; www.snv.ch.
+eingesehen oder kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 SR 946.512
 
 Milchprüfungsverordnung
 
 916.351.0
+
+2 Das nationale Referenzlaboratorium hat folgende Aufgaben:
 
 a.
 
@@ -332,11 +334,12 @@ Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen
 von Stellen, die Inspektionen durchführen»16 und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199617 akkreditiert sind.18
 5 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 16. Dezember 201619 über den nationalen Kontrollplan der Lebensmittelkette und Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 201320
+nung vom 16. Dezember 201619 über den nationalen Kontrollplan der Lebensmittelkette und Gebrauchsgegenstände und nach der Verordnung vom 31. Oktober 201820
 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.21
 
 15
 16
+
 17
 18
 19
@@ -344,14 +347,16 @@ nung vom 16. Dezember 201619 über den nationalen Kontrollplan der Lebensmittelk
 21
 
 SR 946.512
-Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden
+bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 SR 946.512
 Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
 SR 817.032
 SR 910.15
-Fassung gemäss Anhang 3 Ziff. 7 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
-(AS 2017 339).
+Fassung gemäss Anhang 2 Ziff. 6 der V vom 31. Okt. 2018 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2020 (AS 2018 4171).
 
 5
 
