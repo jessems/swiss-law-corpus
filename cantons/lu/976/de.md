@@ -3,149 +3,77 @@ jurisdiction: "LU"
 number: "976"
 title: "Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/57199/de"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/976/versions/3475/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10825"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 976
-Vollzugsverordnung
-zum Bundesgesetz über Waffen, Waffenzubehör
-und Munition
+976
+
+Vollzugsverordnung<br>zum Bundesgesetz über Waffen, Waffenzubehör und Munition
+
 (WaVo)
-vom 15. Dezember 1998 (Stand 1. Januar 2010)
+
+vom 15.12.1998 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die Artikel 38 und 38a1 des Bundesgesetzes über Waffen, Waffenzubehör
-und Munition vom 20. Juni 19972,
-auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes, *
+
+gestützt auf die Artikel 38 und 38a[^1] des Bundesgesetzes über Waffen, Waffenzubehör und Munition vom 20. Juni 1997[^2],
+
+auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes, \*
+
 beschliesst:
 
-1 Zuständigkeit
-§ 1
+# 1 Zuständigkeit
 
-Luzerner Polizei3
-Die Luzerner Polizei ist zuständig für den Vollzug des Bundesgesetzes über Waffen,
-Waffenzubehör und Munition (WG) vom 20. Juni 19974 und der dazugehörenden Verordnungen.
-1
+###### § 1 Luzerner Polizei[^3]
 
-2
+<sup>1</sup> Die Luzerner Polizei ist zuständig für den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition (WG) vom 20. Juni 1997[^4] und der dazugehörenden Verordnungen.
 
-1
+<sup>2</sup> Sie ist die kantonale Meldestelle nach Artikel 38a[^5] WG. \*
 
-2
-3
+<sup>3</sup> Sie erhebt bei Widerhandlungen gegen das eidgenössische Waffenrecht, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen. \*
 
-4
-5
+###### § 2 Beschlagnahmung
 
-*
+<sup>1</sup> Beschlagnahmungen gemäss Artikel 31 WG dürfen sämtliche im Kanton Luzern mit polizeilichen Befugnissen ausgestatteten Polizeiorgane durchführen.
 
-Sie ist die kantonale Meldestelle nach Artikel 38a5 WG. *
+<sup>2</sup> Beschlagnahmte Waffen sind unverzüglich der zentralen Aufbewahrungsstelle der Luzerner Polizei für Waffen, Munition und Sprengstoff abzuliefern und dort zu registrieren.
 
-Der Verweis auf Artikel 38a WG ist überholt. Die Bestimmung ist seit dem 12. Dezember 2008 unter
-Artikel 31b WG zu finden.
-SR 514.54
-Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
-in den §§ 1 und 2 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-SR 514.54. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Der Verweis auf Artikel 38a WG ist überholt. Die Bestimmung ist seit dem 12. Dezember 2008 unter
-Artikel 31b WG zu finden.
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+# 2 Schlussbestimmungen
+
+###### § 3 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über den Handel mit Waffen und Munition, das Waffentragen und den Waffenbesitz sowie über Anlagen für das Sportschiessen (Waffenverordnung) vom 22. Dezember 1989[^6] wird aufgehoben.
+
+###### § 4 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 1. Januar 1999 in Kraft. Sie ist zu veröffentlichen.
 
 G 1998 602
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 976
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 15.12.1998 | 01.01.1999 | Erstfassung | G 1998 602 |
+| Ingress | 04.09.2007 | 01.01.2008 | geändert | G 2007 291 |
+| § 1 Abs. 2 | 04.09.2007 | 01.01.2008 | eingefügt | G 2007 291 |
+| § 1 Abs. 3 | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-071 |
 
-§ 2
+# Änderungstabelle - nach Beschlussdatum
 
-Beschlagnahmung
-Beschlagnahmungen gemäss Artikel 31 WG dürfen sämtliche im Kanton Luzern mit
-polizeilichen Befugnissen ausgestatteten Polizeiorgane durchführen.
-1
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 15.12.1998 | 01.01.1999 | Erlass | Erstfassung | G 1998 602 |
+| 04.09.2007 | 01.01.2008 | Ingress | geändert | G 2007 291 |
+| 04.09.2007 | 01.01.2008 | § 1 Abs. 2 | eingefügt | G 2007 291 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3 | eingefügt | G 2019-071 |
 
-2
-
-Beschlagnahmte Waffen sind unverzüglich der zentralen Aufbewahrungsstelle der Luzerner Polizei für Waffen, Munition und Sprengstoff abzuliefern und dort zu registrieren.
-
-2 Schlussbestimmungen
-§ 3
-
-Aufhebung bisherigen Rechts
-Die Verordnung über den Handel mit Waffen und Munition, das Waffentragen und den
-Waffenbesitz sowie über Anlagen für das Sportschiessen (Waffenverordnung) vom
-22. Dezember 19896 wird aufgehoben.
-1
-
-§ 4
-1
-
-6
-
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 1999 in Kraft. Sie ist zu veröffentlichen.
-
-G 1990 288 (SRL Nr. 976)
-
-Nr. 976
-
-3
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-Ingress
-§ 1 Abs. 2
-
-Beschlussdatum
-15.12.1998
-04.09.2007
-04.09.2007
-
-Inkrafttreten
-01.01.1999
-01.01.2008
-01.01.2008
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-
-Fundstelle G
-G 1998 602
-G 2007 291
-G 2007 291
-
-4
-
-Nr. 976
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-15.12.1998
-04.09.2007
-04.09.2007
-
-Inkrafttreten
-01.01.1999
-01.01.2008
-01.01.2008
-
-Element
-Erlass
-Ingress
-§ 1 Abs. 2
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-
-Fundstelle G
-G 1998 602
-G 2007 291
-G 2007 291
+[^1]: Der Verweis auf Artikel 38a WG ist überholt. Die Bestimmung ist seit dem 12. Dezember 2008 unter Artikel 31b WG zu finden.
+[^2]: SR 514.54
+[^3]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 1 und 2 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^4]: SR 514.54. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^5]: Der Verweis auf Artikel 38a WG ist überholt. Die Bestimmung ist seit dem 12. Dezember 2008 unter Artikel 31b WG zu finden.
+[^6]: G 1990 288 (SRL Nr. 976)
