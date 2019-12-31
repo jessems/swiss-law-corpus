@@ -5,432 +5,223 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/683"
 title: "Verordnung vom 26. November 2003 über die ausserdienstliche Tätigkeit in den militärischen Gesellschaften und Dachverbänden (VATV)"
 short: "VATV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20150101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2003-683-20200101-de-xml-5.xml"
+format: "akn"
 ---
 
 512.30
-Verordnung
-über die ausserdienstliche Tätigkeit
-in den militärischen Gesellschaften und Dachverbänden
+
+Verordnung<br>über die ausserdienstliche Tätigkeit <br>in den militärischen Gesellschaften und Dachverbänden
+
 (VATV)
-vom 26. November 2003 (Stand am 1. Januar 2015)
+
+vom 26. November 2003 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 62 Absatz 3 und 150 Absatz 1 des Militärgesetzes
-vom 3. Februar 19951,
+
+gestützt auf die Artikel 62 Absatz 3 und 150 Absatz 1 des Militärgesetzes <br>vom 3. Februar 1995[^1],
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1 Diese Verordnung gilt für die vom Bund unterstützte freiwillige ausserdienstliche
+<sup>1</sup> Diese Verordnung gilt für die vom Bund unterstützte freiwillige ausserdienstliche Tätigkeit im In- und Ausland.
 
-Tätigkeit im In- und Ausland.
-2 Die freiwillige ausserdienstliche Tätigkeit umfasst:
+<sup>2</sup>
 
-a.
+Die freiwillige ausserdienstliche Tätigkeit umfasst:
 
-die ausserdienstliche militärische Ausbildung (allgemeine Ausbildung und
-Führungsausbildung);
+- a. die allgemeine Grundausbildung;
+- b. die Führungs- und Stabsausbildung;
+- c. die Fachausbildung, -wettkämpfe und -prüfungen;
+- d. die sicherheits- und militärpolitischen Informationen;
+- e. die ausserdienstlichen militärsportlichen Anlässe.[^2]
 
-b.
+<sup>3</sup> Die freiwillige ausserdienstliche Tätigkeit erfolgt in den vom Bund anerkannten militärischen Gesellschaften und Dachverbänden sowie diesen angehörenden Vereinen und Sektionen.
 
-die Fachausbildung und Fachwettkämpfe;
+###### Art. 2 Zweck
 
-c.
+<sup>1</sup>
 
-die sicherheits- und militärpolitischen Informationen;
+Die freiwillige ausserdienstliche Tätigkeit hat den Erfordernissen der Armee zu entsprechen und erfüllt im Interesse der Landesverteidigung folgenden Zweck:
 
-d.
+- a. Erhaltung der militärischen Grund- und Fachkenntnisse;
+- b. Aus- und Weiterbildung der Truppe und Kader;
+- c. Vermittlung von sicherheits- und militärpolitischen Informationen;
+- d. Förderung der eigenen körperlichen Leistungsfähigkeit.
 
-den ausserdienstlichen Militärsport.
+<sup>2</sup> Im Rahmen der freiwilligen ausserdienstlichen Tätigkeit sind auch der Milizgedanke, die Kameradschaft sowie das Zusammengehörigkeitsgefühl zu fördern.
 
-3 Die freiwillige ausserdienstliche Tätigkeit erfolgt in den vom Bund anerkannten
-militärischen Gesellschaften und Dachverbänden sowie diesen angehörenden Vereinen und Sektionen.
+###### Art. 3[^3] Aufsicht und Steuerung
 
-Art. 2
+Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) beaufsichtigt und steuert die vom Bund unterstützte freiwillige ausserdienstliche Tätigkeit der anerkannten militärischen Gesellschaften und Dachverbände, ihrer Vereine und Sektionen.
 
-Zweck
-
-1 Die freiwillige ausserdienstliche Tätigkeit hat den Erfordernissen der Armee zu
-
-entsprechen und erfüllt im Interesse der Landesverteidigung folgenden Zweck:
-a.
-
-Erhaltung der militärischen Grund- und Fachkenntnisse;
-
-b.
-
-Aus- und Weiterbildung der Truppe und Kader;
-
-c.
-
-Vermittlung von sicherheits- und militärpolitischen Informationen;
-
-d.
-
-Förderung der eigenen körperlichen Leistungsfähigkeit.
-
-2 Im
-
-Rahmen der freiwilligen ausserdienstlichen Tätigkeit sind auch der Milizgedanke, die Kameradschaft sowie das Zusammengehörigkeitsgefühl zu fördern.
-
-AS 2003 4719
-1
-SR 510.10
-
-1
-
-512.30
-
-Militärische Ausbildung
-
-Art. 3
-
-Aufsicht
-
-Die Gruppe Verteidigung beaufsichtigt die vom Bund unterstützte freiwillige ausserdienstliche Tätigkeit der anerkannten militärischen Gesellschaften und Dachverbände, ihrer Vereine und Sektionen.
-Art. 4
-
-Ausbildungsmodule
+###### Art. 4 Ausbildungsmodule
 
 Die Gruppe Verteidigung unterstützt die militärischen Gesellschaften und Dachverbände, indem sie Ausbildungsmodule anbietet und nach Bedarf durchführt.
-Art. 5
 
-Unterstützung
+###### Art. 5 Unterstützung
 
-Die freiwillige ausserdienstliche Tätigkeit wird unterstützt, sofern sie dem Zweck
-nach Artikel 2 entspricht, durch die Gruppe Verteidigung bewilligt worden ist und
-nicht anderweitig entschädigt wird.
+Die freiwillige ausserdienstliche Tätigkeit wird unterstützt, sofern sie dem Zweck nach Artikel 2 entspricht, durch die Gruppe Verteidigung bewilligt worden ist und nicht anderweitig entschädigt wird.
 
-2. Abschnitt: Anerkennung und Aufgaben
-Art. 6
+# 2. Abschnitt: Anerkennung und Aufgaben
 
-Militärische Gesellschaften und Dachverbände
+###### Art. 6 Militärische Gesellschaften und Dachverbände
 
-1 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+<sup>1</sup>
 
-(VBS) kann eine Organisation als militärischen Dachverband anerkennen, wenn:
-a.
+Das VBS kann eine Organisation als militärischen Dachverband anerkennen, wenn:[^4]
 
-sie die Rechtsform des Vereins nach Artikel 60 ff. des Zivilgesetzbuches2
-aufweist;
+- a. sie die Rechtsform des Vereins nach Artikel 60 ff. des Zivilgesetzbuches[^5] aufweist;
+- b. der Vereinszweck den Anforderungen dieser Verordnung entspricht;
+- c. sie über eine genügende Anzahl Mitglieder verfügt;
+- d. sie seit mindestens einem Jahre besteht;
+- e. sie keine kommerzielle Zielsetzung hat;
+- f. ihre Fachinteressen nicht bereits durch einen anerkannten Dachverband oder eine anerkannte Gesellschaft wahrgenommen wird;
+- g. sie eine gesamtschweizerische Organisationsstruktur aufweist;
+- h. sie wesentliche Verbandsleistungen zugunsten ihrer Vereine oder Sektionen erbringt.
 
-b.
+<sup>2</sup> Die anerkannten militärischen Dachverbände (Dachverband) koordinieren die in ihren Vereinen oder Sektionen durchgeführte freiwillige ausserdienstliche Tätigkeit.
 
-der Vereinszweck den Anforderungen dieser Verordnung entspricht;
+<sup>3</sup> Das VBS kann auch militärische Gesellschaften anerkennen, deren Zweck den Anforderungen dieser Verordnung entspricht.
 
-c.
+###### Art. 7 Dachorganisation der militärischen Gesellschaften und <br>Dachverbände
 
-sie über eine genügende Anzahl Mitglieder verfügt;
+<sup>1</sup>
 
-d.
+Das VBS anerkennt eine Vereinigung als Dachorganisation der Gesellschaften und Dachverbände, wenn:
 
-sie seit mindestens einem Jahre besteht;
+- a. sie die Rechtsformen des Vereins nach Artikel 60 ff. des Zivilgesetzbuches[^6] aufweist;
+- b. die Trägerschaft durch die Mehrheit der Gesellschaften und Dachverbände übernommen wird.
 
-e.
+<sup>2</sup> Diese Vereinigung kann die Koordination zwischen den ihr angeschlossenen Gesellschaften und Dachverbänden sowie dem VBS wahrnehmen und unterstützen.
 
-sie keine kommerzielle Zielsetzung hat;
+# 3. Abschnitt: Teilnahme
 
-f.
-
-ihre Fachinteressen nicht bereits durch einen anerkannten Dachverband oder
-eine anerkannte Gesellschaft wahrgenommen wird;
-
-g.
-
-sie eine gesamtschweizerische Organisationsstruktur aufweist;
-
-h.
-
-sie wesentliche Verbandsleistungen zugunsten ihrer Vereine oder Sektionen
-erbringt.
-
-2 Die anerkannten militärischen Dachverbände (Dachverband) koordinieren die in
-
-ihren Vereinen oder Sektionen durchgeführte freiwillige ausserdienstliche Tätigkeit.
-3 Das VBS kann auch militärische Gesellschaften anerkennen, deren Zweck den
-
-Anforderungen dieser Verordnung entspricht.
-
-2
-
-2
-
-SR 210
-
-Ausserdienstliche Tätigkeit
-in den militärischen Gesellschaften und Dachverbänden. V
-
-Art. 7
-
-512.30
-
-Dachorganisation der militärischen Gesellschaften und
-Dachverbände
-
-1 Das VBS anerkennt eine Vereinigung als Dachorganisation der Gesellschaften und
-
-Dachverbände, wenn:
-a.
-
-sie die Rechtsformen des Vereins nach Artikel 60 ff. des Zivilgesetzbuches3
-aufweist;
-
-b.
-
-die Trägerschaft durch die Mehrheit der Gesellschaften und Dachverbände
-übernommen wird.
-
-2 Diese
-
-Vereinigung kann die Koordination zwischen den ihr angeschlossenen
-Gesellschaften und Dachverbänden sowie dem VBS wahrnehmen und unterstützen.
-
-3. Abschnitt: Teilnahme
-Art. 8
-
-Teilnahmeberechtigung
+###### Art. 8 Teilnahmeberechtigung
 
 An der freiwilligen ausserdienstlichen Tätigkeit können teilnehmen:
-a.
 
-Angehörige der Armee, sofern sie die allgemeine Grundausbildung in einer
-Rekrutenschule absolviert haben;
+- a. Angehörige der Armee, sofern sie die allgemeine Grundausbildung in einer Rekrutenschule absolviert haben;
+- b. ehemalige Angehörige der Armee, sofern sie eine Rekrutenschule absolviert haben;
+- c. Schweizerinnen und Schweizer ab dem Jahr, in dem sie das 15. Altersjahr vollenden, bis sie die allgemeine Grundausbildung in einer Rekrutenschule absolviert haben, längstens jedoch bis zu dem Jahr, in dem sie das 22. Altersjahr vollenden (Jugendliche).
 
-b.
+###### Art. 9 Einschränkungen für Jugendliche
 
-ehemalige Angehörige der Armee, sofern sie eine Rekrutenschule absolviert
-haben;
+<sup>1</sup>
 
-c.
+Jugendliche dürfen nicht teilnehmen an:
 
-Schweizerinnen und Schweizer ab dem Jahr, in dem sie das 15. Altersjahr
-vollenden, bis sie die allgemeine Grundausbildung in einer Rekrutenschule
-absolviert haben, längstens jedoch bis zu dem Jahr, in dem sie das
-22. Altersjahr vollenden (Jugendliche).
+- a. Tätigkeiten mit Waffen und Munition, sofern sie nicht ausgebildet sind;
+- b. Tätigkeiten, die eine spezifische militärische Ausbildung erfordern;
+- c. Tätigkeiten im Ausland.
 
-Art. 9
+<sup>2</sup> Es darf in der Regel keine freiwillige ausserdienstliche Tätigkeit nur für Jugendliche durchgeführt werden. Davon ausgenommen sind nationale Juniorenmeisterschaften.
 
-Einschränkungen für Jugendliche
+# 4. Abschnitt: Leistungen des Bundes
 
-1 Jugendliche dürfen nicht teilnehmen an:
+###### Art. 10 Armeematerial, bundeseigene Infrastruktur, Fachpersonal<br>und Gutscheine[^7]
 
-a.
+<sup>1</sup>
 
-Tätigkeiten mit Waffen und Munition, sofern sie nicht ausgebildet sind;
+Das VBS stellt im Rahmen seiner Möglichkeiten Armeematerial, Infrastruktur und Fachpersonal zur Verfügung, wenn:
 
-b.
+- a. es dem Aufgabengebiet der Organisatoren entspricht;
+- b. den Organisatoren entsprechend ausgebildetes Personal zur Verfügung steht.
 
-Tätigkeiten, die eine spezifische militärische Ausbildung erfordern;
+<sup>2</sup> Das Armeematerial, die bundeseigene Infrastruktur und das Fachpersonal werden kostenlos zur Verfügung gestellt. Bei Einsätzen zugunsten Dritter haben die Organisatoren Gebühren nach der Gebührenverordnung VBS vom 8. November 2006<sup>[^8]</sup> zu entrichten.[^9]
 
-c.
+<sup>3</sup> Die Funktionärinnen und Funktionäre sowie die Teilnehmerinnen und Teilnehmer an ausserdienstlichen Tätigkeiten erhalten auf Antrag einen Gutschein zum Bezug eines Halbtax-Bahnbilletts zweiter Klasse für die Reise vom Wohnort an den Ort der ausserdienstlichen Tätigkeit und zurück.[^10]
 
-Tätigkeiten im Ausland.
+<sup>4</sup> Das VBS regelt die administrativen Einzelheiten hinsichtlich der Abgabe von Armeematerial.[^11]
 
-2 Es darf in der Regel keine freiwillige ausserdienstliche Tätigkeit nur für Jugend-
+###### Art. 11 Finanzielle Entschädigung
 
-liche durchgeführt werden. Davon ausgenommen sind nationale Juniorenmeisterschaften.
+<sup>1</sup> Die Organisation und die Durchführung der nach Artikel 5 bewilligten freiwilligen ausserdienstlichen Tätigkeit werden jährlich im Rahmen der bewilligten Kredite durch den Bund entschädigt.
 
-3
+<sup>2</sup> Die Entschädigungen werden an die anerkannten militärischen Dachverbände ausgerichtet. Anerkannte militärische Gesellschaften, die keinem Dachverband unterstehen, werden direkt entschädigt.
 
-SR 210
+<sup>3</sup> Die Entschädigungen werden nur ausgerichtet, wenn eine bewilligte freiwillige ausserdienstliche Tätigkeit in der Schweiz durchgeführt wurde.
 
-3
+<sup>4</sup> Die Entschädigungen müssen zugunsten der Mitglieder der Gesellschaften und Dachverbände sowie diesen angehörenden Vereinen und Sektionen verwendet werden.
 
-512.30
+<sup>5</sup>
 
-Militärische Ausbildung
+Die Entschädigungen bemessen sich nach der Zahl:
 
-4. Abschnitt: Leistungen des Bundes
-Art. 10
+- a. der nach Artikel 8 teilnahmeberechtigten Mitglieder der anerkannten Gesellschaften und Dachverbände sowie diesen angehörenden Vereinen und Sektionen;
+- b. der Angehörigen der Armee, die an der freiwilligen ausserdienstlichen Tätigkeit teilnehmen, unter Berücksichtigung der Gewichtung der einzelnen Tätigkeitsbereiche.
 
-Armeematerial, bundeseigene Infrastruktur, Fachpersonal
-und Gutscheine4
+###### Art. 12 Privatmaterial und zivile Motorfahrzeuge
 
-1 Das VBS stellt im Rahmen seiner Möglichkeiten Armeematerial, Infrastruktur und
+<sup>1</sup> Für verwendetes Privatmaterial wird keine Entschädigung ausgerichtet.
 
-Fachpersonal zur Verfügung, wenn:
-a.
+<sup>2</sup> Für Verlust, Ersatz und Reparatur von privaten Sport- und Wettkampfausrüstungsgegenständen sowie von weiterem Privatmaterial übernimmt der Bund keine Haftung.
 
-es dem Aufgabengebiet der Organisatoren entspricht;
+<sup>3</sup> Die Verwendung von zivilen Fahrzeugen erfolgt auf Kosten und Gefahr der anerkannten Gesellschaften und Dachverbände sowie der diesen angehörenden Vereinen und Sektionen.
 
-b.
+# 5. Abschnitt: Versicherungen
 
-den Organisatoren entsprechend ausgebildetes Personal zur Verfügung steht.
+###### Art. 13 Unfallversicherung
 
-2 Das Armeematerial, die bundeseigene Infrastruktur und das Fachpersonal werden
+<sup>1</sup> Angehörige der Armee und ehemalige Angehörige der Armee, die an einer bewilligten ausserdienstlichen Tätigkeit oder an einem Ausbildungsmodul nach Artikel 4 teilnehmen, sind gegen die Folgen von Gesundheitsschädigungen bei der Militärversicherung versichert.
 
-kostenlos zur Verfügung gestellt. Bei Einsätzen zugunsten Dritter haben die Organisatoren Gebühren nach der Gebührenverordnung VBS vom 8. November 20065 zu
-entrichten.6
-3 Die Funktionärinnen und Funktionäre sowie die Teilnehmerinnen und Teilnehmer
+<sup>2</sup> Jugendliche, die an einer bewilligten freiwilligen ausserdienstlichen Tätigkeit oder an einem Ausbildungsmodul nach Artikel 4 teilnehmen, müssen gegen Unfälle versichert sein, sofern eine Unfallgefahr besteht.
 
-an ausserdienstlichen Tätigkeiten erhalten auf Antrag einen Gutschein zum Bezug
-eines Halbtax-Bahnbilletts zweiter Klasse für die Reise vom Wohnort an den Ort der
-ausserdienstlichen Tätigkeit und zurück.7
-4 Das VBS regelt die administrativen Einzelheiten hinsichtlich der Abgabe von
-Armeematerial.8
+###### Art. 14 Haftpflichtversicherung
 
-Art. 11
+Wer eine freiwillige ausserdienstliche Tätigkeit nach dieser Verordnung durchführt, hat sich, sofern eine Unfall- bzw. Haftpflichtgefahr besteht, gegen Haftpflichtansprüche zu versichern.
 
-Finanzielle Entschädigung
+# 6. Abschnitt: Administrative Massnahmen
 
-1 Die Organisation und die Durchführung der nach Artikel 5 bewilligten freiwilligen
+###### Art. 15 Massnahmen gegen Gesellschaften, Dachverbände sowie <br>deren Mitglieder
 
-ausserdienstlichen Tätigkeit werden jährlich im Rahmen der bewilligten Kredite
-durch den Bund entschädigt.
-2 Die Entschädigungen werden an die anerkannten militärischen Dachverbände aus-
+<sup>1</sup> Nach Artikel 6 anerkannten Gesellschaften und Dachverbänden, die sich den Vorschriften dieser Verordnung oder den Anordnungen der Aufsichtsbehörde nicht unterziehen, kann die Anerkennung durch das VBS entzogen werden.
 
-gerichtet. Anerkannte militärische Gesellschaften, die keinem Dachverband unterstehen, werden direkt entschädigt.
-3 Die Entschädigungen werden nur ausgerichtet, wenn eine bewilligte freiwillige
+<sup>2</sup>
 
-ausserdienstliche Tätigkeit in der Schweiz durchgeführt wurde.
-4 Die Entschädigungen müssen zugunsten der Mitglieder der Gesellschaften und
+Die Gruppe Verteidigung kann Massnahmen gegen Gesellschaften, Dachverbände sowie diesen angehörende Vereine oder Sektionen verfügen, die sich den Weisungen widersetzen oder in der administrativen oder technischen Leitung wiederholt beanstandet werden mussten. Sie kann:
 
-Dachverbände sowie diesen angehörenden Vereinen und Sektionen verwendet werden.
-5 Die Entschädigungen bemessen sich nach der Zahl:
+- a. Bundesleistungen zurückbehalten oder entziehen;
+- b. Armeematerial und Infrastruktur nicht mehr zur Verfügung stellen;
+- c. Munition nur gegen Vorauszahlung oder nicht mehr liefern;
+- d. Tätigkeiten nicht mehr bewilligen.
 
-4
-5
-6
-7
-8
+###### Art. 16 Massnahmen gegen die Dachorganisation
 
-4
+Das VBS kann der Dachorganisation nach Artikel 7 die Anerkennung entziehen, wenn sie die Vorschriften dieser Verordnung nicht befolgt.
 
-Fassung gemäss Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4493).
-SR 172.045.103
-Fassung gemäss Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4493).
-Eingefügt durch Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4493).
-Eingefügt durch Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4493).
+# 7. Abschnitt: …
 
-Ausserdienstliche Tätigkeit
-in den militärischen Gesellschaften und Dachverbänden. V
+###### Art. 17 und 18[^12]
 
-512.30
+# 8. Abschnitt: Schlussbestimmungen
 
-a.
-
-der nach Artikel 8 teilnahmeberechtigten Mitglieder der anerkannten Gesellschaften und Dachverbände sowie diesen angehörenden Vereinen und Sektionen;
-
-b.
-
-der Angehörigen der Armee, die an der freiwilligen ausserdienstlichen
-Tätigkeit teilnehmen, unter Berücksichtigung der Gewichtung der einzelnen
-Tätigkeitsbereiche.
-
-Art. 12
-
-Privatmaterial und zivile Motorfahrzeuge
-
-1 Für verwendetes Privatmaterial wird keine Entschädigung ausgerichtet.
-2 Für Verlust, Ersatz und Reparatur von privaten Sport- und Wettkampfausrüstungs-
-
-gegenständen sowie von weiterem Privatmaterial übernimmt der Bund keine Haftung.
-3 Die Verwendung von zivilen Fahrzeugen erfolgt auf Kosten und Gefahr der aner-
-
-kannten Gesellschaften und Dachverbände sowie der diesen angehörenden Vereinen
-und Sektionen.
-
-5. Abschnitt: Versicherungen
-Art. 13
-
-Unfallversicherung
-
-1 Angehörige der Armee und ehemalige Angehörige der Armee, die an einer bewil-
-
-ligten ausserdienstlichen Tätigkeit oder an einem Ausbildungsmodul nach Artikel 4
-teilnehmen, sind gegen die Folgen von Gesundheitsschädigungen bei der Militärversicherung versichert.
-2 Jugendliche, die an einer bewilligten freiwilligen ausserdienstlichen Tätigkeit oder
-
-an einem Ausbildungsmodul nach Artikel 4 teilnehmen, müssen gegen Unfälle
-versichert sein, sofern eine Unfallgefahr besteht.
-Art. 14
-
-Haftpflichtversicherung
-
-Wer eine freiwillige ausserdienstliche Tätigkeit nach dieser Verordnung durchführt,
-hat sich, sofern eine Unfall- bzw. Haftpflichtgefahr besteht, gegen Haftpflichtansprüche zu versichern.
-
-6. Abschnitt: Administrative Massnahmen
-Art. 15
-
-Massnahmen gegen Gesellschaften, Dachverbände sowie
-deren Mitglieder
-
-1 Nach
-
-Artikel 6 anerkannten Gesellschaften und Dachverbänden, die sich den
-Vorschriften dieser Verordnung oder den Anordnungen der Aufsichtsbehörde nicht
-unterziehen, kann die Anerkennung durch das VBS entzogen werden.
-5
-
-512.30
-
-Militärische Ausbildung
-
-2 Die Gruppe Verteidigung kann Massnahmen gegen Gesellschaften, Dachverbände
-
-sowie diesen angehörende Vereine oder Sektionen verfügen, die sich den Weisungen
-widersetzen oder in der administrativen oder technischen Leitung wiederholt beanstandet werden mussten. Sie kann:
-a.
-
-Bundesleistungen zurückbehalten oder entziehen;
-
-b.
-
-Armeematerial und Infrastruktur nicht mehr zur Verfügung stellen;
-
-c.
-
-Munition nur gegen Vorauszahlung oder nicht mehr liefern;
-
-d.
-
-Tätigkeiten nicht mehr bewilligen.
-
-Art. 16
-
-Massnahmen gegen die Dachorganisation
-
-Das VBS kann der Dachorganisation nach Artikel 7 die Anerkennung entziehen,
-wenn sie die Vorschriften dieser Verordnung nicht befolgt.
-
-7. Abschnitt: ...
-Art. 17 und 189
-
-8. Abschnitt: Schlussbestimmungen
-Art. 19
-
-Vollzug
+###### Art. 19 Vollzug
 
 Das VBS vollzieht diese Verordnung.
-Art. 20
 
-Aufhebung bisherigen Rechts
+###### Art. 20 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199810 über die ausserdienstliche Ausbildung in
-den militärischen Gesellschaften und Dachverbänden wird aufgehoben.
-Art. 21
+Die Verordnung vom 7. Dezember 1998[^13] über die ausserdienstliche Ausbildung in den militärischen Gesellschaften und Dachverbänden wird aufgehoben.
 
-Inkrafttreten
+###### Art. 21 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-9
-
-10
-
-6
-
-Aufgehoben durch Ziff. II 36 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-[AS 1999 1323]
+[^1]: SR 510.10
+[^2]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4313).
+[^3]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4313).
+[^4]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4313).
+[^5]: SR 210
+[^6]: SR 210
+[^7]: Fassung gemäss Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4493).
+[^8]: SR 172.045.103
+[^9]: Fassung gemäss Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4493).
+[^10]: Eingefügt durch Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4493).
+[^11]: Eingefügt durch Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4493).
+[^12]: Aufgehoben durch Ziff. II 36 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^13]: [AS 1999 1323]
