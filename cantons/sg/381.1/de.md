@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/2520/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/2871/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14880"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 27.09.1998 (Stand 01.04.2019)
+vom 27.09.1998 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -483,39 +483,42 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Regierung erlässt qualitative Mindestanforderungen an Pflege und Betreuung durch Verordnung.
 
-## (3.2.) 2. Stationäre Einrichtungen für schutzbedürftige Personen
+## (3.2.) 2. Notunterkünfte für Opfer häuslicher Gewalt und deren Kinder\*
 
 ###### Art. 36 Grundsatz
 
-<sup>1</sup> Der Staat richtet Beiträge an den anrechenbaren Betriebsaufwand von anerkannten stationären Einrichtungen aus, die schutzbedürftigen Personen mit Unterstützungswohnsitz im Kanton St.Gallen Unterkunft und Betreuung anbieten.
+<sup>1</sup> Der Kanton richtet Beiträge an den anrechenbaren Betriebsaufwand von anerkannten Notunterkünften aus, die Opfern häuslicher Gewalt und deren Kindern mit Wohnsitz im Kanton St.Gallen Unterkunft, Schutz und Betreuung anbieten.\*
 
 <sup>2</sup> Anrechenbar ist der Betriebsaufwand:
 
-- a) wenn er zur Erfüllung der Aufgaben notwendig und durch wirtschaftliche Betriebsführung gerechtfertigt ist;
-- b) soweit er die Einnahmen aus anrechenbarem Kostgeld übersteigt.
+- a)\* wenn er zur Erfüllung der Aufgaben notwendig und durch wirtschaftliche Betriebsführung gerechtfertigt ist. Massgeblich sind die anrechenbaren Aufenthaltstage nach Art. 30a des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 2010[^20];
+- b)\* soweit er die Einnahmen aus der Kostenbeteiligung der betroffenen Person nach Art. 16 des eidgenössischen Opferhilfegesetzes vom 23. März 2007[^21] übersteigt.
 
-<sup>3</sup> Der Grosse Rat gewährt den Kredit mit dem Staatsvoranschlag.
+<sup>3</sup> …\*
 
 ###### Art. 37 Zuständigkeit
 
-<sup>1</sup> Die Regierung anerkennt beitragsberechtigte Institutionen. Die politischen Gemeinden werden angehört.
+<sup>1</sup> Die Regierung anerkennt beitragsberechtigte Notunterkünfte und legt den Leistungsauftrag fest. Der Leistungsauftrag umfasst auch Opfer von Menschenhandel oder Zwangsprostitution.\*
 
-<sup>2</sup> Das zuständige Departement:[^20]
+<sup>2</sup> Das zuständige Departement:[^22]
 
-- a) genehmigt Voranschlag und Betriebsrechnung;
-- b) bestimmt das anrechenbare Kostgeld;
-- c) legt das Verhältnis von Beitragsleistung zu anrechenbarem Betriebsaufwand fest.
+- a)\* genehmigt Budget und Betriebsrechnung;
+- b)\* bestimmt den anrechenbaren Tagessatz für Personen mit Wohnsitz ausserhalb des Kantons St.Gallen und das anrechenbare Kostgeld für Personen ohne Anspruch auf Opferhilfe. Das anrechenbare Kostgeld entspricht den durchschnittlichen Kosten für Unterkunft und Verpflegung;
+- c)\* …
+- d)\* beaufsichtigt Qualität und Wirtschaftlichkeit der Leistungserbringung.
 
 <sup>3</sup> Die Finanzkontrolle prüft die Betriebsrechnung.
 
-###### Art. 38 Beteiligung der politischen Gemeinden
+###### Art. 38\* …
 
-<sup>1</sup> Die politische Gemeinde beteiligt sich am Beitrag:
+###### Art. 38a\* Kostentragung nach Wegfall des Anspruchs auf Opferhilfe
 
-- a) zu 10 Prozent nach der Einwohnerzahl am Ende des Vorjahres. Grundlage ist die eidgenössische Statistik des jährlichen Bevölkerungsstandes;
-- b) zu 40 Prozent nach der Zahl der Aufenthaltstage von schutzbedürftigen Personen mit Unterstützungswohnsitz in der politischen Gemeinde.
+<sup>1</sup> Die betroffene Person beteiligt sich im Umfang des anrechenbaren Kostgelds an den Aufenthaltskosten, wenn der Anspruch auf Opferhilfe entfällt. Bei fehlender Leistungsfähigkeit trägt die politische Gemeinde am Unterstützungswohnsitz der betroffenen Person das anrechenbare Kostgeld.
 
-<sup>2</sup> Finanzielle Sozialhilfe kann nicht verrechnet werden.
+<sup>2</sup> Die anerkannte Notunterkunft zeigt der politischen Gemeinde am Unterstützungswohnsitz der betroffenen Person rechtzeitig bei Wegfall des Anspruchs auf Opferhilfe an, wenn diese:
+
+- a) ohne Obdach sein wird und
+- b) nicht selbst in der Lage ist, die persönliche Notlage zu beheben.
 
 ## (3.3.) 3. Andere stationäre Einrichtungen
 
@@ -523,13 +526,13 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die politische Gemeinde sorgt im Einzelfall für die Unterbringung von Kindern, Jugendlichen und Erwachsenen, die der stationären Sozialhilfe bedürfen.\*
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Gesetzgebung über das Kindes- und Erwachsenenschutzrecht[^21], über die soziale Sicherung und Integration von Menschen mit Behinderung[^22], über die Suchthilfe[^23] und des Volksschulgesetzes zu den sonderpädagogischen Massnahmen[^24].\*
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Gesetzgebung über das Kindes- und Erwachsenenschutzrecht[^23], über die soziale Sicherung und Integration von Menschen mit Behinderung[^24], über die Suchthilfe[^25] und des Volksschulgesetzes zu den sonderpädagogischen Massnahmen[^26].\*
 
 ###### Art. 39a\* Gemischte Einrichtungen a) Begriff
 
 <sup>1</sup> Eine natürliche oder juristische Person gilt als gemischte Einrichtung, wenn sie:
 
-- a)\* wenigstens drei Personen aufnehmen kann, deren Betreuung, Pflege oder Beschäftigung nach der besonderen Gesetzgebung über Einrichtungen für Menschen mit Behinderung[^25], Betagten- und Pflegeheime[^26], Kinder- und Jugendheime[^27] oder die Aufnahme von Pflegekindern[^28] einer Bewilligung bedarf und
+- a)\* wenigstens drei Personen aufnehmen kann, deren Betreuung, Pflege oder Beschäftigung nach der besonderen Gesetzgebung über Einrichtungen für Menschen mit Behinderung[^27], Betagten- und Pflegeheime[^28], Kinder- und Jugendheime[^29] oder die Aufnahme von Pflegekindern[^30] einer Bewilligung bedarf und
 - a<sup>bis</sup>)\* Leistungen für wenigstens zwei verschiedene Zielgruppen nach Bst. a dieser Bestimmung anbietet und
 - b) nicht unter eine Bewilligungspflicht der besonderen Gesetzgebung nach Bst. a dieser Bestimmung fällt.
 
@@ -577,31 +580,85 @@ als Gesetz:[^2]
 - a) die Erziehungs- und Familienberatung nach Art. 3a dieses Erlasses oder
 - b) die Kindes- und Erwachsenenschutzbehörde oder die von ihr beauftragte Beistandsperson.
 
-###### Art. 41\* Interkantonale Vereinbarung für soziale Einrichtungen IVSE a) Beiträge
+###### Art. 40b\* Kostentragung bei Unterbringung in eine Pflegefamilie oder in ein Kinder- oder Jugendheim ohne Beitragsberechtigung nach IVSE a) Zuständigkeit
 
-<sup>1</sup> Beiträge nach der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE erhalten:
+<sup>1</sup> Die politische Gemeinde am Unterstützungswohnsitz der oder des Minderjährigen entscheidet über den Antrag auf Finanzierung der Unterbringung nach Art. 40a dieses Erlasses.
 
-- a) Heime und Einrichtungen ausserhalb des Kantons für st.gallische Betreuungsbedürftige;
-- b) Heime und Einrichtungen im Kanton:
+<sup>2</sup> Sie trägt die anrechenbaren Kosten, wenn die Massnahmen kindesschutzrechtlich angeordnet sind oder der Indikationsnachweis nach Art. 40a dieses Erlasses erbracht ist.
+
+<sup>3</sup> Die Kosten werden bis längstens zum Abschluss der Erstausbildung getragen, wenn die Unterbringung vor Eintritt der Volljährigkeit erfolgt ist und ein Ausbildungsabschluss absehbar ist.
+
+<sup>4</sup> Die Beteiligung der Unterhaltspflichtigen richtet sich nach ihrer Leistungsfähigkeit.
+
+###### Art. 40c\* b) anrechenbare Kosten
+
+<sup>1</sup> Anrechenbar sind Kosten:
+
+- a) für Unterkunft und Verpflegung;
+- b) für Betreuung;
+- c) für die Begleitung der Pflegefamilie, soweit diese im Rahmen der Familienpflege kindesschutzrechtlich angeordnet oder der Indikationsnachweis nach Art. 40a dieses Erlasses erbracht ist.
+
+<sup>2</sup> Die Regierung regelt durch Verordnung die Höchst- und Mindestansätze für die anrechenbaren Kosten nach Abs. 1 dieser Bestimmung. Die politischen Gemeinden werden angehört.
+
+###### Art. 40d\* Interkantonale Vereinbarung für soziale Einrichtungen IVSE a) Beitragsberechtigung
+
+<sup>1</sup> Das zuständige Departement anerkennt Kinder- und Jugendheime im Kanton als beitragsberechtigt, wenn sie:
+
+- a) zur Sicherstellung eines bedarfsgerechten Angebots notwendig sind;
+- b) über eine Bewilligung für Heimpflege nach der eidgenössischen Pflegekinderverordnung[^31] verfügen;
+- c) einen gemeinnützigen Zweck verfolgen und ihre Mittel zweckgebunden verwenden.
+
+<sup>2</sup> Kinder- und Jugendheime, die der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE unterstellt sind, können von der Regierung als Notunterkunft für Minderjährige anerkannt werden, soweit das Angebot bedarfsgerecht ist.
+
+###### Art. 41\* b) Beiträge\*
+
+<sup>1</sup> Beiträge nach der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE erhalten beitragsberechtigte Kinder- und Jugendheime:\*
+
+- a)\* ausserhalb des Kantons für st.gallische Betreuungsbedürftige auf Basis der erteilten Kostenübernahmegarantien;
+- b)\* im Kanton auf Basis der erteilten Kostenübernahmegarantien:
   -  für ausserkantonale Betreuungsbedürftige im Umfang der Vergütungen anderer Kantone;
   -  für st.gallische Betreuungsbedürftige in sachgemässer Anwendung der Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE.
 
-###### Art. 42\* b) Kinder- und Jugendheime 1. Kostenübernahmegarantie
+###### Art. 42\* …
 
-<sup>1</sup> Die zuständige Stelle des Staates leistet Kostenübernahmegarantie bei zivilrechtlicher Unterbringung und bei einer Unterbringung durch die Eltern in einem Kinder- oder Jugendheim bis zum vollendeten 20. Altersjahr.
+###### Art. 42a\* c) pauschale Leistungsabgeltung 1. Leistungsvereinbarung
 
-<sup>2</sup> Die Regierung kann durch Verordnung eine Verlängerung über das 20. Altersjahr hinaus festlegen, wenn ein Ausbildungsabschluss bevorsteht.
+<sup>1</sup> Das zuständige Departement schliesst mit beitragsberechtigten Kinder- und Jugendheimen befristete Leistungsvereinbarungen für eine pauschale Leistungsabgeltung ab, wenn diese aufgrund der Kapitalausstattung und der bewilligten Zahl der Plätze in der Lage sind, Auslastungsschwankungen auszugleichen.
 
-###### Art. 43\* 2. Kostenträger
+<sup>2</sup> Die Leistungsvereinbarung regelt insbesondere:
 
-<sup>1</sup> Die zuständige politische Gemeinde trägt bei Unterbringung in ein Kinder- oder Jugendheim:
+- a) Zweck und Dauer der Leistung;
+- b) die Leistungen der Vertragsparteien und deren Verantwortlichkeiten;
+- c) Form und Höhe der pauschalen Leistungsabgeltung;
+- d) Modalitäten der Leistungsabgeltung;
+- e) Auflagen und Bedingungen;
+- f) Leistungsüberprüfung;
+- g) Folgen bei ungenügend oder nicht erfüllten Leistungen.
 
-- a) zwei Drittel der Leistungsabgeltung nach Abzug der Beiträge der Unterhaltspflichtigen sowie der weiteren gesetzlichen Kostenträger;
-- b) die Beiträge der Unterhaltspflichtigen nach Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^29], wenn diese nicht leistungsfähig sind.
+<sup>3</sup> Kommt keine Vereinbarung zustande, erlässt das zuständige Departement eine Verfügung.
 
-<sup>2</sup> Der Staat trägt den verbleibenden Betrag der Leistungsabgeltung auf Basis der erteilten Kostenübernahmegarantie sowie ein allfälliges Defizit.
+###### Art. 42b\* 2. Schwankungsfonds
 
-<sup>3</sup> Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach der Schweizerischen Jugendstrafprozessordnung[^30].
+<sup>1</sup> Private Kinder- und Jugendheime errichten bei pauschaler Leistungsabgeltung einen Schwankungsfonds.
+
+<sup>2</sup> Das Kapital des Schwankungsfonds wird zum Ausgleich des in Erfüllung der Leistungsvereinbarung erzielten Betriebsergebnisses verwendet. Die Regierung legt durch Verordnung die erforderliche Deckung sowie die höchstens zulässige Zuweisung von Überschüssen fest.
+
+<sup>3</sup> Wird eine Leistungsvereinbarung nicht verlängert oder erneuert, fällt das Kapital des Schwankungsfonds dem allgemeinen Haushalt des Kantons zu.
+
+###### Art. 43\* d) Kostenträger 1. Grundsatz\*
+
+<sup>1</sup> Die zuständige politische Gemeinde trägt bei Unterbringung in ein beitragsberechtigtes Kinder- oder Jugendheim:\*
+
+- a)\* zwei Drittel der Leistungsabgeltung auf Basis der erteilten Kostenübernahmegarantie und nach Abzug der Beiträge der Unterhaltspflichtigen sowie der weiteren gesetzlichen Kostenträger;
+- b) die Beiträge der Unterhaltspflichtigen nach Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^32], wenn diese nicht leistungsfähig sind.
+
+<sup>2</sup> Der Kanton trägt einen Drittel der pauschalierten Leistungsabgeltung oder den verbleibenden Betrag der effektiven Leistungsabgeltung einschliesslich eines allfälligen Defizits.\*
+
+<sup>3</sup> Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach der Schweizerischen Jugendstrafprozessordnung[^33].
+
+###### Art. 43a\* 2. bei anerkannten Notunterkünften für Minderjährige
+
+<sup>1</sup> Der Kanton trägt die Leistungsabgeltung bei anerkannten Notunterkünften für Minderjährige nach Art. 40d Abs. 2 dieses Erlasses für höchstens zehn Aufenthaltstage, wenn der Eintritt nicht während der Abklärung oder einer laufenden Kindesschutzmassnahme erfolgt ist.
 
 ###### Art. 44\* …
 
@@ -616,42 +673,42 @@ als Gesetz:[^2]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 46 [^31]
+###### Art. 46 [^34]
 
-###### Art. 47 [^32]
+###### Art. 47 [^35]
 
-###### Art. 48 [^33]
+###### Art. 48 [^36]
 
-###### Art. 49 [^34]
+###### Art. 49 [^37]
 
-###### Art. 50 [^35]
+###### Art. 50 [^38]
 
-###### Art. 51 [^36]
+###### Art. 51 [^39]
 
-###### Art. 52 [^37]
+###### Art. 52 [^40]
 
-###### Art. 53 [^38]
+###### Art. 53 [^41]
 
-###### Art. 54 [^39]
+###### Art. 54 [^42]
 
 ###### Art. 55 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen in der Landwirtschaft vom 8. Juni 1953;[^40]
-- b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964;[^41]
-- c) Grossratsbeschluss über Beiträge an das Frauenhaus St.Gallen vom 14. Januar 1993;[^42]
-- d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung vom 8. Januar 1987.[^43]
+- a) Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen in der Landwirtschaft vom 8. Juni 1953;[^43]
+- b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964;[^44]
+- c) Grossratsbeschluss über Beiträge an das Frauenhaus St.Gallen vom 14. Januar 1993;[^45]
+- d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung vom 8. Januar 1987.[^46]
 
 ###### Art. 56 Übergangsbestimmungen a) laufende Unterstützung
 
-<sup>1</sup> Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem Gesetz über die öffentliche Fürsorge vom 18. Mai 1964[^44] ausgerichtet.
+<sup>1</sup> Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem Gesetz über die öffentliche Fürsorge vom 18. Mai 1964[^47] ausgerichtet.
 
 <sup>2</sup> Die Rückerstattung richtet sich nach neuem Recht. Die Frist nach Art. 21 Abs. 2 dieses Gesetzes beginnt mit dessen Vollzugsbeginn zu laufen.
 
 ###### Art. 57 b) Gemeindebeitrag an die Invalidenversicherung
 
-<sup>1</sup> Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994[^45] in der Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit Vollzugsbeginn des Sozialhilfegesetzes.
+<sup>1</sup> Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994[^48] in der Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit Vollzugsbeginn des Sozialhilfegesetzes.
 
 <sup>2</sup> Sie bestimmt Zahl und Höhe der Raten.
 
@@ -662,6 +719,10 @@ als Gesetz:[^2]
 <sup>1</sup> Ortsgemeinden, die bis zum Vollzugsbeginn dieses Erlasses nach Art. 6 des Sozialhilfegesetzes vom 27. September 1998 in der Fassung vor Vollzugsbeginn dieses Erlasses persönliche Sozialhilfe für ihre Bürgerinnen und Bürger geleistet haben, bleiben zuständig, bis die Abtretung und Entschädigung für die Aufgabenübernahme mit der politischen Gemeinde vereinbart ist.
 
 <sup>2</sup> Kommt innert zwei Jahren seit Vollzugsbeginn dieses Erlasses keine Vereinbarung über die Abtretung und Entschädigung nach Abs. 1 dieser Bestimmung zustande, entscheidet das zuständige Departement.
+
+###### Art. 57b\* d) des V. Nachtrags vom 29. Januar 2019[^49]
+
+<sup>1</sup> Die bei Vollzugsbeginn dieses Nachtrags dem Bereich A der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE unterstellten Einrichtungen gelten als beitragsberechtigte Einrichtungen nach Art. 40d dieses Erlasses.
 
 ###### Art. 58\* …
 
@@ -675,7 +736,7 @@ als Gesetz:[^2]
 
 ###### Art. 61 Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.[^46]
+<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.[^50]
 
 nGS 33–104
 
@@ -788,6 +849,18 @@ nGS 33–104
 | Art. 35, Abs. 2, b) | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 35, Abs. 2, c) | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 35a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Gliederungstitel 3.2. | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 36, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 36, Abs. 2, a) | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 36, Abs. 2, b) | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 36, Abs. 3 | aufgehoben | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 37, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 37, Abs. 2, a) | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 37, Abs. 2, b) | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 37, Abs. 2, c) | aufgehoben | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 37, Abs. 2, d) | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 38 | aufgehoben | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 38a | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
 | Art. 39 | geändert | 47–139 | 07.08.2012 | 01.01.2013 |
 | Art. 39, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 39, Abs. 2 | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
@@ -807,16 +880,32 @@ nGS 33–104
 | Art. 40, Abs. 3 | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Gliederungstitel 4.2. | eingefügt | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 40a | eingefügt | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 40b | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 40c | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 40d | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
 | Art. 41 | geändert | 41–27 | 24.01.2006 | *keine Angabe* |
+| Art. 41 | Artikeltitel geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 41, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 41, Abs. 1, a) | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 41, Abs. 1, b) | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
 | Art. 42 | geändert | 41–27 | 24.01.2006 | *keine Angabe* |
 | Art. 42 | geändert | 47–139 | 07.08.2012 | 01.01.2013 |
+| Art. 42 | aufgehoben | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 42a | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 42b | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
 | Art. 43 | geändert | 47–54 | 31.01.2012 | *keine Angabe* |
 | Art. 43 | geändert | 47–139 | 07.08.2012 | 01.01.2013 |
+| Art. 43 | Artikeltitel geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 43, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 43, Abs. 1, a) | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 43, Abs. 2 | geändert | 2019-024 | 29.01.2019 | 01.01.2020 |
+| Art. 43a | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
 | Art. 44 | geändert | 41–27 | 24.01.2006 | *keine Angabe* |
 | Art. 44 | aufgehoben | 47–139 | 07.08.2012 | 01.01.2013 |
 | Art. 45 | geändert | 41–27 | 24.01.2006 | *keine Angabe* |
 | Art. 45, Abs. 1, b) | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 57a | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 57b | eingefügt | 2019-024 | 29.01.2019 | 01.01.2020 |
 | Art. 58 | geändert | 41–27 | 24.01.2006 | *keine Angabe* |
 | Art. 59, Abs. 1 | geändert | 41–27 | 24.01.2006 | *keine Angabe* |
 
@@ -945,6 +1034,18 @@ nGS 33–104
 | 29.01.2019 | 01.04.2019 | Art. 30a, Abs. 1 | geändert | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 30b | eingefügt | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 33, Abs. 1 | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Gliederungstitel 3.2. | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 36, Abs. 1 | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 36, Abs. 2, a) | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 36, Abs. 2, b) | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 36, Abs. 3 | aufgehoben | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 37, Abs. 1 | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 37, Abs. 2, a) | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 37, Abs. 2, b) | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 37, Abs. 2, c) | aufgehoben | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 37, Abs. 2, d) | eingefügt | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 38 | aufgehoben | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 38a | eingefügt | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 39, Abs. 1 | geändert | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 39, Abs. 2 | geändert | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 39a, Abs. 1, a) | geändert | 2019-024 |
@@ -959,7 +1060,23 @@ nGS 33–104
 | 29.01.2019 | 01.04.2019 | Art. 40, Abs. 3 | geändert | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Gliederungstitel 4.2. | eingefügt | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 40a | eingefügt | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 40b | eingefügt | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 40c | eingefügt | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 40d | eingefügt | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 41 | Artikeltitel geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 41, Abs. 1 | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 41, Abs. 1, a) | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 41, Abs. 1, b) | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 42 | aufgehoben | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 42a | eingefügt | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 42b | eingefügt | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 43 | Artikeltitel geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 43, Abs. 1 | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 43, Abs. 1, a) | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 43, Abs. 2 | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 43a | eingefügt | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 45, Abs. 1, b) | geändert | 2019-024 |
+| 29.01.2019 | 01.01.2020 | Art. 57b | eingefügt | 2019-024 |
 
 [^1]: ABl 1997, 1769.
 [^2]: Abgekürzt SHG. Vom Grossen Rat erlassen am 5. Mai 1998; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 27. September 1998; in Vollzug ab 1. Januar 1999.
@@ -980,30 +1097,34 @@ nGS 33–104
 [^17]: sGS 381.181.
 [^18]: Departement des Inneres; Art. 22 Bst. h GeschR, sGS 141.3.
 [^19]: Departement des Innern; Art. 22 lit. h GeschR, sGS 141.3.
-[^20]: Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
-[^21]: sGS 912.5.
-[^22]: sGS 381.4.
-[^23]: sGS 311.2.
-[^24]: sGS 213.1.
-[^25]: Art. 8 des Gesetzes über die Förderung der sozialen Sicherung und Integration von Menschen mit Behinderung, sGS 381.4.
-[^26]: Art. 32 des Sozialhilfegesetzes, sGS 381.1.
-[^27]: Art. 2 der Verordnung über Kinder- und Jugendheime, sGS 912.4.
-[^28]: Art. 4 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338.
-[^29]: sGS 381.31.
-[^30]: SR 312.1.
-[^31]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^32]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^20]: sGS 962.1.
+[^21]: SR 312.5.
+[^22]: Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
+[^23]: sGS 912.5.
+[^24]: sGS 381.4.
+[^25]: sGS 311.2.
+[^26]: sGS 213.1.
+[^27]: Art. 8 des Gesetzes über die Förderung der sozialen Sicherung und Integration von Menschen mit Behinderung, sGS 381.4.
+[^28]: Art. 32 des Sozialhilfegesetzes, sGS 381.1.
+[^29]: Art. 2 der Verordnung über Kinder- und Jugendheime, sGS 912.4.
+[^30]: Art. 4 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338.
+[^31]: SR 211.222.338.
+[^32]: sGS 381.31.
+[^33]: SR 312.1.
 [^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^35]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^36]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^37]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^40]: nGS 19–81 (sGS 373.1).
-[^41]: nGS 28–48 (sGS 381.1).
-[^42]: nGS 28–17 (sGS 382.1).
-[^43]: nGS 27–24 (sGS 387.2).
+[^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^41]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^42]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^43]: nGS 19–81 (sGS 373.1).
 [^44]: nGS 28–48 (sGS 381.1).
-[^45]: sGS 350.1.
-[^46]: Art. 6 RIG, sGS 125.1.
+[^45]: nGS 28–17 (sGS 382.1).
+[^46]: nGS 27–24 (sGS 387.2).
+[^47]: nGS 28–48 (sGS 381.1).
+[^48]: sGS 350.1.
+[^49]: nGS 2019-024.
+[^50]: Art. 6 RIG, sGS 125.1.
