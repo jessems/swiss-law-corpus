@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordinanza del 21 settembre 2018 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2019-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20190915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20190915-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti
 812.212.21
 
 (OM)
-del 21 settembre 2018 (Stato 15 settembre 2019)
+del 21 settembre 2018 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sugli agenti terapeutici (LATer);
@@ -914,8 +914,34 @@ f.
 
 sono impiegati come antidoti o antiveleni.
 
-2 e 3 ...14
+2 In casi eccezionali motivati, per la fabbricazione di medicamenti secondo l’articolo 9 capoverso 2 lettera a LATer possono essere utilizzati, nel rispetto delle regole
+riconosciute dalle scienze medica e farmaceutica, anche principi attivi che non
+soddisfano i requisiti di cui al capoverso 1, se:
 
+a.
+
+essi non sono utilizzati come radiofarmaci;
+
+b.
+
+il medicamento serve per la diagnosi, la prevenzione o il trattamento di una
+malattia grave, invalidante o suscettibile di avere esito letale;
+
+c.
+
+nessun medicamento alternativo equivalente è disponibile;
+
+d.
+
+dal loro impiego previsto ci si attende un considerevole beneficio terapeutico; e
+
+e.
+
+un’analisi dei rischi documentata ne giustifica l’impiego previsto.
+
+3 I Cantoni tengono e pubblicano un elenco dei medicamenti secondo il capoverso 2
+
+nel quale sono riportati i principi attivi utilizzati e le indicazioni trattate.
 Art. 38
 
 Radiofarmaci
@@ -935,8 +961,14 @@ dispensazione o all’uso deve essere indicata la seguente avvertenza in caratte
 grandezza non inferiore a 7 punti:
 a.
 
+14
+
 medicamenti di cui all’articolo 9 capoverso 2 lettera a LATer: «Formula
 magistralis»;
+
+Medicamenti. O
+
+812.212.21
 
 b.
 
@@ -956,16 +988,6 @@ hospitalis».
 2 Le indicazioni, i testi restanti e i loro aspetti formali sono disciplinati dalla Farma-
 
 copea.
-
-14
-
-14
-
-In vigore dal 1° gen. 2020.
-
-812.212.21
-
-Medicamenti. O
 
 Capitolo 3: Categorie di dispensazione e dispensazione
 Sezione 1: Classificazione dei medicamenti in categorie di dispensazione
@@ -1005,7 +1027,17 @@ tecnica.
 medicamento che ha omologato. Nell’elenco figurano anche le categorie di dispensazione di tale medicamento.
 5 Gli stupefacenti e le sostanze psicotrope soggiacciono alle disposizioni speciali
 
-dell’ordinanza del 25 maggio 201115 sul controllo degli stupefacenti.
+dell’ordinanza del 25 maggio 201114 sul controllo degli stupefacenti.
+
+14
+
+RS 812.121.1
+
+15
+
+812.212.21
+
+Sostanze terapeutiche
 
 Sezione 2: Categorie soggette a prescrizione medica
 Art. 41
@@ -1014,9 +1046,6 @@ Dispensazione singola su prescrizione medica o veterinaria
 
 Un medicamento è classificato nella categoria dei medicamenti soggetti a prescrizione non rinnovabile senza l’autorizzazione espressa del medico (categoria di
 dispensazione A), se:
-
-15
-
 a.
 
 la durata della terapia è limitata e, per motivi di sicurezza, non può essere
@@ -1032,14 +1061,7 @@ c.
 la sua applicazione errata potrebbe pregiudicare in maniera determinante il
 successivo trattamento di gravi disturbi.
 
-RS 812.121.1
-
-15
-
-812.212.21
 Art. 42
-
-Sostanze terapeutiche
 
 Dispensazione su prescrizione medica o veterinaria
 
@@ -1091,6 +1113,13 @@ la sua dispensazione o il suo uso richiede una consulenza specialistica.
 2 Tali medicamenti possono essere dispensati senza prescrizione medica o veterina-
 
 ria dalle persone autorizzate di cui all’articolo 25 capoverso 1 lettere a, b e d LATer.
+
+16
+
+812.212.21
+
+Medicamenti. O
+
 Art. 44
 
 Dispensazione senza consulenza specialistica
@@ -1109,12 +1138,6 @@ la sua dispensazione e il suo uso non richiedono una consulenza specialistica.
 2 Tali medicamenti possono essere dispensati da chiunque senza prescrizione medica
 
 o veterinaria.
-
-16
-
-812.212.21
-
-Medicamenti. O
 
 Sezione 4: Requisiti per la dispensazione
 Art. 45
@@ -1158,13 +1181,19 @@ Swissmedic.
 4 Gli antibiotici ad azione sistemica sono esclusi dalla dispensazione di cui al capo-
 
 verso 1.
+
+17
+
+812.212.21
 Art. 46
+
+Sostanze terapeutiche
 
 Medicamenti prescritti da chiropratici
 (art. 24 cpv. 1 lett. a n. 1 LATer)
 
 I farmacisti possono dispensare medicamenti prescritti da un chiropratico ai sensi
-dell’articolo 4 lettera b dell’ordinanza del 29 settembre 199516 sulle prestazioni.
+dell’articolo 4 lettera b dell’ordinanza del 29 settembre 199515 sulle prestazioni.
 Art. 47
 
 Dispensazione personale
@@ -1175,16 +1204,7 @@ può essere eseguita soltanto personalmente dai farmacisti.
 2 Il paziente cui è destinato il medicamento deve essere presente personalmente per
 
 la valutazione e la consegna del medicamento.
-16
-
-RS 832.112.31
-
-17
-
-812.212.21
 Art. 48
-
-Sostanze terapeutiche
 
 Obbligo di documentazione
 
@@ -1215,15 +1235,30 @@ dati che garantiscono la trasparenza della decisione relativa alla dispensazione
 
 3 Se la documentazione è integrata nella cartella informatizzata del paziente secondo
 
-la legge federale del 19 giugno 201517 sulla cartella informatizzata del paziente
+la legge federale del 19 giugno 201516 sulla cartella informatizzata del paziente
 (LCIP), devono essere utilizzati i formati di scambio stabiliti dal Dipartimento
-federale dell’interno (DFI) in virtù dell’articolo 10 capoverso 3 lettera b dell’ordinanza del 22 marzo 201718 sulla cartella informatizzata del paziente (OCIP).
+federale dell’interno (DFI) in virtù dell’articolo 10 capoverso 3 lettera b dell’ordinanza del 22 marzo 201717 sulla cartella informatizzata del paziente (OCIP).
 Art. 49
 
 Dispensazione da parte di specialisti della medicina complementare
 
 Oltre alle persone di cui all’articolo 25 capoverso 1 LATer, gli specialisti della
 medicina complementare titolari di un diploma federale possono dispensare autonomamente, nell’esercizio della loro professione, i medicamenti non soggetti a prescrizione medica designati da Swissmedic.
+
+15
+16
+17
+
+18
+
+RS 832.112.31
+RS 816.1
+RS 816.11
+
+812.212.21
+
+Medicamenti. O
+
 Art. 50
 
 Centri di pianificazione famigliare
@@ -1234,22 +1269,67 @@ dispensare la «pillola del giorno dopo» nell’ambito della loro attività. Es
 affinché la procedura di dispensazione sia unitaria e sicura e si svolga sotto la diretta
 vigilanza di un operatore sanitario.
 
-Capitolo 4: ...
-Art. 5119
+Capitolo 4:
+Requisiti minimi per la prescrizione di un medicamento per uso umano
+Art. 51
+1 La prescrizione medica e chiropratica di un medicamento per uso umano deve
 
-17
+contenere almeno i seguenti dati:
+a.
+
+cognome, nome e indirizzo dello studio della persona che rilascia la prescrizione nonché il suo numero di identificazione univoco (GLN18) iscritto nel
+registro delle professioni mediche;
+
+b.
+
+la firma legalmente valida della persona che emette la prescrizione;
+
+c.
+
+il cognome, il nome, la data di nascita e il sesso del paziente;
+
+d.
+
+la data dell’emissione;
+
+e.
+
+il nome del preparato o del principio attivo, la forma farmaceutica, eventualmente la quantità di principio attivo per unità;
+
+f.
+
+il dosaggio e il periodo d’uso;
+
+g.
+
+le istruzioni per l’uso.
+
+2 Se è emessa in forma cartacea, la prescrizione deve riportare la firma autografa. Le
+
+prescrizioni elettroniche possono essere provviste di una firma elettronica qualificata
+o altrimenti devono adempiere requisiti di sicurezza equivalenti in termini di autenticità, integrità dei dati e confidenzialità.
+3 I capoversi 1 e 2 si applicano per analogia alle prescrizioni di medicamenti per uso
+
+umano emesse da altri professionisti della salute.
+4 Se
+
+la prescrizione elettronica viene integrata nella cartella informatizzata del
+paziente ai sensi della LCIP19, devono essere utilizzati i formati di scambio stabiliti
+dal DFI in virtù dell’articolo 10 capoverso 3 lettera b OCIP20.
+
 18
 19
+20
 
-18
-
+GLN = Global Location Number.
 RS 816.1
 RS 816.11
-In vigore dal 1° gen. 2020.
+
+19
 
 812.212.21
 
-Medicamenti. O
+Sostanze terapeutiche
 
 Capitolo 5: Uso di medicamenti soggetti a prescrizione medica
 Art. 52
@@ -1300,20 +1380,20 @@ medicamenti soggetti a prescrizione medica necessari per l’esercizio della lor
 professione.
 
 Capitolo 6: Restrizioni relative allo smercio
-Art. 5420
+Art. 5421
 Il titolare dell’omologazione può smerciare medicamenti immunologici ad uso
 veterinario, ad eccezione degli allergeni, soltanto ai veterinari o alle autorità competenti.
+
+21
 
 20
 
 Nuovo testo giusta il n. II 3 dell’all. 8 all’O del 14 nov. 2018 sull’autorizzazione dei
 medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
 
-19
-
 812.212.21
 
-Sostanze terapeutiche
+Medicamenti. O
 
 Capitolo 7:
 Autorizzazione della vendita per corrispondenza di medicamenti
@@ -1366,7 +1446,7 @@ un professionista sia stato incaricato di prestare una corretta consulenza.
 
 3 I requisiti validi in materia di prescrizione, dispensazione e uso di medicamenti
 
-veterinari conformemente all’ordinanza del 18 agosto 200421 sui medicamenti
+veterinari conformemente all’ordinanza del 18 agosto 200422 sui medicamenti
 veterinari devono essere rispettati.
 Art. 56
 
@@ -1374,15 +1454,15 @@ Elenco delle farmacie titolari di un’autorizzazione
 
 I Cantoni tengono un elenco congiunto delle farmacie che dispongono di un’autorizzazione alla vendita per corrispondenza.
 
-21
-
-20
+22
 
 RS 812.212.27
 
+21
+
 812.212.21
 
-Medicamenti. O
+Sostanze terapeutiche
 
 Capitolo 8: Sorveglianza del mercato
 Sezione 1: Controlli successivi
@@ -1463,12 +1543,13 @@ tazione necessaria.
 4 Se dal controllo risulta che sono violate le disposizioni della LATer o della presen-
 
 te ordinanza, Swissmedic ordina le misure appropriate.
-21
+22
 
 812.212.21
-Art. 59
 
-Sostanze terapeutiche
+Medicamenti. O
+
+Art. 59
 
 Ispezioni
 
@@ -1477,7 +1558,7 @@ Ispezioni
 qualora lo ritenga necessario.
 2 L’esecuzione di ispezioni all’estero, come pure le competenze degli ispettori sono
 
-disciplinate conformemente agli articoli 60 capoversi 2 e 3 e 62 OAMed22.
+disciplinate conformemente agli articoli 60 capoversi 2 e 3 e 62 OAMed23.
 
 Sezione 2:
 Rapporto periodico sulla sicurezza e sul rapporto rischi-benefici
@@ -1513,18 +1594,18 @@ e i quali sono constatati in Svizzera o all’estero devono essere notificati a 
 
 a.
 
-22
-
-22
+23
 
 si tratta di rischi finora sconosciuti o di nuovi aspetti concernenti rischi noti
 che sono ulteriormente chiariti in vista dell’adozione di misure atte a ridurre
 RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18
 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
 
+23
+
 812.212.21
 
-Medicamenti. O
+Sostanze terapeutiche
 
 il rischio, che richiedono misure atte a ridurre il rischio o che hanno portato
 all’adozione di misure atte a ridurre il rischio all’estero; oppure
@@ -1549,7 +1630,7 @@ in commercio in Svizzera.
 
 7 La notificazione di vizi di qualità è retta, per gli emoderivati labili, dall’articolo 37
 
-OAMed23.
+OAMed24.
 Art. 62
 
 Termini di notificazione
@@ -1584,25 +1665,25 @@ potenziale di pericolo grave.
 
 verso 6 devono essere notificati a Swissmedic senza indugio ma al più tardi entro
 15 giorni dalla constatazione.
-Art. 62a24
+Art. 62a25
 
 Obbligo di notificare ogni sospetto di traffico illegale
 
 Chi fabbrica o immette in commercio medicamenti deve notificare a Swissmedic,
 immediatamente o al più tardi entro 5 giorni, ogni sospetto di commercio illegale di
 
-23
+24
+25
+
 24
 
 RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18
 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
 Introdotto dal n. II 3 dell’all. 8 all’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
 
-23
-
 812.212.21
 
-Sostanze terapeutiche
+Medicamenti. O
 
 medicamenti da parte di terzi che sia in relazione con la sua attività, con uno dei suoi
 prodotti o con un componente degli stessi.
@@ -1663,18 +1744,18 @@ domande di Swissmedic in merito ai rischi di un medicamento.
 titolare dell’omologazione o il fabbricante designa un responsabile tecnico
 qualificato, incaricato di adempiere l’obbligo di notificazione degli effetti indesiderati di medicamenti. Quest’ultimo può delegare tale compito a una terza persona
 competente. I requisiti posti al responsabile tecnico qualificato sono stabiliti
-dall’articolo 12 capoverso 1 lettera d e 2 OAMed25.
+dall’articolo 12 capoverso 1 lettera d e 2 OAMed26.
 
-25
-
-24
+26
 
 RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18
 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
 
+25
+
 812.212.21
 
-Medicamenti. O
+Sostanze terapeutiche
 
 4 Gli stabilimenti che utilizzano emoderivati labili istituiscono un sistema di garan-
 
@@ -1698,7 +1779,7 @@ singoli esami e i metodi applicati come pure la valutazione dei risultati degli 
 corrispondano allo stato attuale della scienza e della tecnica.
 2 Gli esami non clinici volti a determinare la proprietà o la sicurezza degli oggetti
 
-esaminati devono essere eseguiti nel rispetto dei principi della buona prassi di laboratorio secondo l’ordinanza del 18 maggio 200526 sulla buona prassi di laboratorio.
+esaminati devono essere eseguiti nel rispetto dei principi della buona prassi di laboratorio secondo l’ordinanza del 18 maggio 200527 sulla buona prassi di laboratorio.
 3 Il capoverso 2 non si applica alle ricerche relative all’efficacia.
 4 Il richiedente che non può adempiere interamente o in parte le condizioni di cui al
 
@@ -1713,6 +1794,8 @@ Art. 68
 
 a.
 
+27
+
 26
 
 entro 60 giorni dalla ricezione di una domanda completa di omologazione, di
@@ -1723,13 +1806,12 @@ estensione dell’indicazione o di estensione dell’omologazione di un medicame
 
 RS 813.112.1
 
-25
-
 812.212.21
+
+Medicamenti. O
+
 4.
 5.
-
-Sostanze terapeutiche
 
 il settore di applicazione richiesto,
 le specie animali di destinazione;
@@ -1782,19 +1864,20 @@ basano sono stati allestiti in questa lingua.
 
 Sezione 2: Raccomandazioni di dosaggio per i medicamenti in pediatria
 Art. 69
-1 Gli
 
 Rilevamento e armonizzazione
+
+1 Gli
 
 operatori sanitari degli ospedali pediatrici svizzeri trasmettono all’Ufficio
 federale della sanità pubblica (UFSP) i dati specificati nell’allegato 4 relativi al
 dosaggio off-label dei medicamenti impiegati in pediatria.
 
-26
+27
 
 812.212.21
 
-Medicamenti. O
+Sostanze terapeutiche
 
 2 I dati devono corrispondere allo stato attuale della scienza e della tecnica nonché
 
@@ -1847,11 +1930,11 @@ Protezione dei dati, segreto aziendale e segreto d’affari
 1 I rapporti sui risultati delle sperimentazioni cliniche devono essere anonimizzati.
 2 Il titolare dell’omologazione può escludere dalla pubblicazione i dati che costituiscono segreti aziendali o segreti d’affari.
 
-27
+28
 
 812.212.21
 
-Sostanze terapeutiche
+Medicamenti. O
 
 Capitolo 11: Trattamento di dati
 Art. 74
@@ -1912,8 +1995,6 @@ Conservazione e distruzione dei dati
 
 1 I dati di una persona sono conservati:
 
-28
-
 a.
 
 per dieci anni dall’ultima registrazione;
@@ -1925,9 +2006,11 @@ sentenza penale o di un accertamento passato in giudicato di Swissmedic
 concernente l’esercizio di un’attività senza la necessaria autorizzazione di
 Swissmedic.
 
+29
+
 812.212.21
 
-Medicamenti. O
+Sostanze terapeutiche
 
 2 I dati personali nei sistemi d’informazione di Swissmedic sono distrutti appena
 
@@ -1955,7 +2038,7 @@ d’intesa con il Dipartimento federale dell’economia, della formazione e dell
 3 Per l’adeguamento dell’allegato 1 riceve la consulenza della Commissione tecnica
 
 per i radiofarmaci conformemente all’articolo 32 dell’ordinanza del 22 giugno
-199427 sulla radioprotezione.
+199428 sulla radioprotezione.
 4 Per l’adeguamento dell’allegato 2 può far capo alla consulenza di esperti.
 
 Art. 80
@@ -1985,22 +2068,22 @@ dell’ambiente (UFAM). Per l’esecuzione delle altre disposizioni, l’UFAM è
 
 medicamento per uso umano occorre valutare i rischi ambientali. La valutazione si
 
-27
+28
+
+30
 
 RS 814.501
 
-29
-
 812.212.21
 
-Sostanze terapeutiche
+Medicamenti. O
 
-basa sulle linee guida del 1° giugno 200628 per la valutazione del rischio ambientale
+basa sulle linee guida del 1° giugno 200629 per la valutazione del rischio ambientale
 dei farmaci per uso umano elaborate dall’EMA. L’UFAM è consultato nei casi che
 hanno una particolare rilevanza ambientale o su sua richiesta.
 3 Per l’esecuzione di disposizioni relative a medicamenti contenenti OGM, la colla-
 
-borazione è retta dall’ordinanza del 10 settembre 200829 sull’emissione deliberata
+borazione è retta dall’ordinanza del 10 settembre 200830 sull’emissione deliberata
 nell’ambiente.
 Art. 82
 
@@ -2042,18 +2125,18 @@ Procedimento di fabbricazione di medicamenti non standardizzabili
 1 Per i procedimenti di fabbricazione di medicamenti non standardizzabili, per i
 
 quali fino al 1° gennaio 2019 non era necessaria un’omologazione e i quali ora
-28
 29
-
 30
 
 Rif. EMEA/CHMP/SWP/4447/00, 1° giugno 2006. Il testo può essere richiesto presso
 l’EMA: www.ema.europa.eu.
 RS 814.911
 
+31
+
 812.212.21
 
-Medicamenti. O
+Sostanze terapeutiche
 
 devono essere omologati conformemente all’articolo 33 capoverso 1, la domanda di
 omologazione deve essere presentata entro un anno dalla pubblicazione nell’elenco
@@ -2082,7 +2165,7 @@ Art. 89
 Droghieri senza diploma federale
 
 I droghieri senza diploma federale che al 1° gennaio 2019 erano autorizzati secondo
-l’articolo 44c dell’ordinanza del 17 ottobre 200130 sui medicamenti a dispensare
+l’articolo 44c dell’ordinanza del 17 ottobre 200131 sui medicamenti a dispensare
 medicamenti nella categoria di vendita D possono continuare a dispensare tali medicamenti fino al 1° gennaio 2024.
 
 Sezione 3: Entrata in vigore
@@ -2090,16 +2173,15 @@ Art. 90
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2019.
 2 Gli articoli 37 capoversi 2 e 3 e 51 entrano in vigore il 1° gennaio 2020.
 
-30
+31
+
+32
 
 Nel tenore della RU 2004 4037.
 
-31
+Medicamenti. O
 
 812.212.21
-
-Sostanze terapeutiche
-
 Allegato 1
 (art. 37 cpv. 1 lett. e)
 
@@ -2141,13 +2223,13 @@ I principi attivi sono ammessi nel presente allegato tenendo conto dello stato d
 scienza, in particolare in base ai dati disponibili concernenti la qualità, la sicurezza e
 l’efficacia.
 
-32
+33
 
 812.212.21
 
-Medicamenti. O
-
 3
+
+Sostanze terapeutiche
 
 Elenco dei principi attivi, delle limitazioni d’uso e dei requisiti
 di qualità
@@ -2216,24 +2298,21 @@ complessi metallici:
 ≤ 240 μg per dose
 …
 
-…
+34
 
 …
 
-33
+…
 
-812.212.21
+Medicamenti. O
 
 4
 
-Sostanze terapeutiche
+812.212.21
 
 Requisiti relativi alla documentazione
 
 La documentazione sui preparati deve contenere i seguenti dati:
-
-34
-
 a.
 
 titolo;
@@ -2284,27 +2363,29 @@ l.
 
 motivazione delle specifiche del prodotto finito.
 
-Medicamenti. O
-
-812.212.21
-Allegato 2
-(art. 45 cpv. 2 e 3)
-
-Indicazioni e medicamenti di cui all’articolo 45 capoverso 1
-lettera a31
-
-31
-
-Il testo non è pubblicato né nella RU né nella RS (art. 5 LPubl; RS 170.512). Può essere
-consultato sul sito dell’UFSP all’indirizzo: www.bag.admin.ch. È applicabile nel suo
-tenore del 15 sett. 2019 (RU 2019 2683).
-
 35
 
 812.212.21
 
 Sostanze terapeutiche
 
+Allegato 2
+(art. 45 cpv. 2 e 3)
+
+Indicazioni e medicamenti di cui all’articolo 45 capoverso 1
+lettera a32
+
+32
+
+36
+
+Il testo non è pubblicato né nella RU né nella RS (art. 5 LPubl; RS 170.512). Può essere
+consultato sul sito dell’UFSP all’indirizzo: www.bag.admin.ch. È applicabile nel suo
+tenore del 15 sett. 2019 (RU 2019 2683).
+
+Medicamenti. O
+
+812.212.21
 Allegato 3
 (art. 60 e 66)
 
@@ -2314,48 +2395,46 @@ Norme della buona prassi di vigilanza
 Quali norme della buona prassi di vigilanza per i medicamenti per uso
 umano sono applicabili:
 a. per il piano di gestione dei rischi: linea guida E2E della Conferenza internazionale di armonizzazione (ICH) nella versione del 18
-novembre 200432 nonché direttiva dell’EMA del 31 marzo 201733
+novembre 200433 nonché direttiva dell’EMA del 31 marzo 201734
 (Guideline on good pharmacovigilance practices [GVP] - Module
 V.A und V.B, EMA/838713/2011 Rev 2);
 b. per il rapporto periodico sulla sicurezza e sul rapporto rischibenefici del medicamento: linea guida E2C (R2) dell’ICH nella
-versione del 17 dicembre 201234;
-c. per le notificazioni sul sospetto di effetti indesiderati di un medicamento: linea guida E2B (R2) dell’ICH nella versione del 5 febbraio 200135, linea guida E2B (R3) dell’ICH nella versione del 10
-novembre 201636 nonché linea guida E2D dell’ICH nella versione
-del 1° novembre 200337;
+versione del 17 dicembre 201235;
+c. per le notificazioni sul sospetto di effetti indesiderati di un medicamento: linea guida E2B (R2) dell’ICH nella versione del 5 febbraio 200136, linea guida E2B (R3) dell’ICH nella versione del 10
+novembre 201637 nonché linea guida E2D dell’ICH nella versione
+del 1° novembre 200338;
 d. per il sistema di notificazione: direttiva dell’EMA del 2 luglio
-201238 (Guideline on good pharmacovigilance practices [GVP] –
+201239 (Guideline on good pharmacovigilance practices [GVP] –
 Module I, EMA/541760/2011);
-e. per la farmacovigilanza: direttiva della Food and Drug Administration (FDA) del marzo 200539 (Good Pharmacovigilance Practices
+e. per la farmacovigilanza: direttiva della Food and Drug Administration (FDA) del marzo 200540 (Good Pharmacovigilance Practices
 and Pharmacoepidemiologic Assessment).
 
-32
-
-Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
-gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
-all’indirizzo www.swissmedic.ch.
-Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
-gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
-all’indirizzo www.swissmedic.ch.
-Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
-gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
-all’indirizzo www.swissmedic.ch.
-Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
-gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
-all’indirizzo www.swissmedic.ch.
-Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
-gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
-all’indirizzo www.swissmedic.ch.
-Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
-gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
-all’indirizzo www.swissmedic.ch.
-Il testo della direttiva può essere consultato gratuitamente presso l’Istituto svizzero per gli
-agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo
-www.swissmedic.ch.
-Il testo della direttiva può essere consultato gratuitamente presso l’Istituto svizzero per gli
-agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo
-www.swissmedic.ch.
-
 33
+
+Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
+gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
+all’indirizzo www.swissmedic.ch.
+Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
+gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
+all’indirizzo www.swissmedic.ch.
+Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
+gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
+all’indirizzo www.swissmedic.ch.
+Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
+gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
+all’indirizzo www.swissmedic.ch.
+Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
+gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
+all’indirizzo www.swissmedic.ch.
+Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
+gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
+all’indirizzo www.swissmedic.ch.
+Il testo della direttiva può essere consultato gratuitamente presso l’Istituto svizzero per gli
+agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo
+www.swissmedic.ch.
+Il testo della direttiva può essere consultato gratuitamente presso l’Istituto svizzero per gli
+agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo
+www.swissmedic.ch.
 
 34
 
@@ -2369,32 +2448,7 @@ www.swissmedic.ch.
 
 39
 
-36
-
-Medicamenti. O
-
-812.212.21
-
-2
-
-Quali norme della buona prassi di vigilanza per i medicamenti per uso
-veterinario sono applicabili:
-a. per il rapporto periodico sulla sicurezza del medicamento: VICH GL29
-(Farmacovigilanza) della linea guida della Conferenza internazionale di
-armonizzazione per i medicinali per uso veterinario (VICH) nella versione del giugno 200640;
-b. per la farmacovigilanza: VICH GL 24 (Farmacovigilanza) della linea
-guida della VICH nella versione dell’ottobre 200741.
-
 40
-
-Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
-gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
-all’indirizzo www.swissmedic.ch.
-Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
-gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
-all’indirizzo www.swissmedic.ch.
-
-41
 
 37
 
@@ -2402,6 +2456,32 @@ all’indirizzo www.swissmedic.ch.
 
 Sostanze terapeutiche
 
+2
+
+Quali norme della buona prassi di vigilanza per i medicamenti per uso
+veterinario sono applicabili:
+a. per il rapporto periodico sulla sicurezza del medicamento: VICH GL29
+(Farmacovigilanza) della linea guida della Conferenza internazionale di
+armonizzazione per i medicinali per uso veterinario (VICH) nella versione del giugno 200641;
+b. per la farmacovigilanza: VICH GL 24 (Farmacovigilanza) della linea
+guida della VICH nella versione dell’ottobre 200742.
+
+41
+
+Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
+gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
+all’indirizzo www.swissmedic.ch.
+Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per
+gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate
+all’indirizzo www.swissmedic.ch.
+
+42
+
+38
+
+Medicamenti. O
+
+812.212.21
 Allegato 4
 (art. 69 cpv. 1)
 
@@ -2425,11 +2505,12 @@ i. livello di evidenza.
 
 Inoltre essi trasmettono all’UFSP qualsiasi osservazione utile all’elaborazione delle raccomandazioni secondo l’articolo 69 capoverso 3.
 
-38
-
-Medicamenti. O
+39
 
 812.212.21
+
+Sostanze terapeutiche
+
 Allegato 5
 (art. 72 cpv. 1)
 
@@ -2487,6 +2568,9 @@ l.
 fase della sperimentazione, tipo della sperimentazione;
 
 m. obiettivi della sperimentazione;
+
+40
+
 n.
 
 metodo d’esame;
@@ -2529,12 +2613,9 @@ w.
 
 data del rapporto sulla sperimentazione.
 
-39
+Medicamenti. O
 
 812.212.21
-
-Sostanze terapeutiche
-
 Allegato 6
 (art. 83)
 
@@ -2543,28 +2624,26 @@ I
 Sono abrogate:
 1.
 
-l’ordinanza del 17 ottobre 200142 sui medicamenti;
+l’ordinanza del 17 ottobre 200143 sui medicamenti;
 
 2.
 
-l’ordinanza del 28 settembre 200143 sul personale dell’Istituto svizzero per
+l’ordinanza del 28 settembre 200144 sul personale dell’Istituto svizzero per
 gli agenti terapeutici;
 
 3.
 
-l’ordinanza del 28 settembre 200144 concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
+l’ordinanza del 28 settembre 200145 concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
 
 II
 I seguenti atti normativi sono modificati come segue:
-...45
-
-42
+...46
 
 43
+
 44
 45
-
-40
+46
 
 [RU 2001 3420, 2004 4037 n. I 3 4057 all. 3 n. 1, 2005 2695 n. II 6, 2007 1961 all. 7 n. 2,
 2008 4377 all. 5 n. 1, 2009 2643, 2010 1295 4039, 2016 277 all. n. 1 1171 n. I 4,
@@ -2572,3 +2651,11 @@ I seguenti atti normativi sono modificati come segue:
 [RU 2001 3010, 2006 4705 n. II 79, 2007 2235 all. n. 2, 2008 1919, 2015 5019 n. I 3]
 [RU 2001 3025]
 Le mod. possono essere consultate alla RU 2018 3577.
+
+41
+
+812.212.21
+
+42
+
+Sostanze terapeutiche
