@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/2234/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/2781/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Personal- und Lohnverordnung
 
 (PLV)
 
-Vom 25.09.2000 (Stand 01.07.2016)
+Vom 25.09.2000 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 4 Abs. 1, 6, 15 Abs. 2, 23 Abs. 3, 25 Abs. 1 und 37 Abs. 3 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^1], die §§ 5 Abs. 4, 9 Abs. 1 und 3, 14 Abs. 2, 16 Abs. 3, 20 Abs. 1 und 2, 29 Abs. 2 sowie Anhang III Ziffer 1 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999[^2] und auf § 5 Abs. 1 des Organisationsgesetzes vom 26. März 1985[^3],
+gestützt auf die §§ 4 Abs. 1, 6, 15 Abs. 2, 23 Abs. 3, 25 Abs. 1 und 37 Abs. 5 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^1], die §§ 5 Abs. 4, 9 Abs. 1 und 3, 14 Abs. 2, 16 Abs. 3, 20 Abs. 1 und 2, 29 Abs. 2 sowie Anhang III Ziffer 1 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999[^2] und auf § 5 Abs. 1 des Organisationsgesetzes vom 26. März 1985[^3], \*
 
 beschliesst:
 
@@ -78,7 +78,7 @@ beschliesst:
 
 <sup>3</sup> Die Direktionen der unselbstständigen Anstalten sind Anstellungsbehörden für ihre Mitarbeiterinnen und Mitarbeiter. Abweichende Vorschriften bleiben vorbehalten.
 
-<sup>4</sup> Die Departemente, die Staatskanzlei und die Justizbehörden informieren die Abteilung Personal und Organisation über die von ihnen getroffenen Regelungen.
+<sup>4</sup> Die Departemente, die Staatskanzlei und die Gerichte sowie die Justizverwaltung informieren Human Resources Aargau (HR Aargau) über die von ihnen getroffenen Regelungen. \*
 
 ###### § 6 Ratssekretärin oder Ratssekretär
 
@@ -92,13 +92,13 @@ beschliesst:
 
 <sup>2</sup> In begründeten Einzelfällen kann die Anstellungsbehörde auf eine Ausschreibung verzichten. Ein Verzicht auf eine Ausschreibung ist insbesondere möglich bei befristeten Anstellungsverhältnissen, bei internem Stellenwechsel oder aus Gründen des Schutzes der Persönlichkeitsrechte einer Mitarbeiterin oder eines Mitarbeiters.
 
-<sup>3</sup> Die Ausschreibung erfolgt im Auftrag der Anstellungsbehörde durch die Abteilung Personal und Organisation oder gemäss den Vorgaben der Abteilung Personal und Organisation durch die Anstellungsbehörde.
+<sup>3</sup> Die Ausschreibung erfolgt im Auftrag der Anstellungsbehörde durch HR Aargau oder gemäss den Vorgaben von HR Aargau durch die Anstellungsbehörde. \*
 
 ###### § 8 Anstellungsvertrag
 
 <sup>1</sup> Das Anstellungsverhältnis wird durch öffentlich-rechtlichen Vertrag zwischen der Anstellungsbehörde als Vertreterin des Kantons und der Mitarbeiterin oder dem Mitarbeiter begründet. \*
 
-<sup>2</sup> Die Anstellungsbehörde stellt den Anstellungsvertrag gemäss den formellen Vorgaben der Abteilung Personal und Organisation aus.
+<sup>2</sup> Die Anstellungsbehörde stellt den Anstellungsvertrag gemäss den formellen Vorgaben von HR Aargau aus. \*
 
 <sup>3</sup> Vertragsänderungen sind schriftlich zu vereinbaren.
 
@@ -180,17 +180,17 @@ beschliesst:
 
 <sup>1</sup> Der Kanton trifft alle Massnahmen, die zur Verhinderung von sexueller Belästigung und Mobbing notwendig und angemessen sind und informiert die Mitarbeiterinnen und Mitarbeiter über die Möglichkeiten zur Wahrnehmung ihrer Rechte.
 
-<sup>2</sup> Die Departemente, die Staatskanzlei, die Justizbehörden und die unselbstständigen Anstalten bezeichnen je eine interne Anlaufstelle für Mitarbeiterinnen und Mitarbeiter, die von sexueller Belästigung oder von Mobbing betroffen sind. Sie melden diese Stelle der Abteilung Personal und Organisation.
+<sup>2</sup> Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie die unselbstständigen Anstalten bezeichnen je eine interne Anlaufstelle für Mitarbeiterinnen und Mitarbeiter, die von sexueller Belästigung oder von Mobbing betroffen sind. Sie melden diese Stelle HR Aargau. \*
 
 ###### § 20 Schutz vor ungerechtfertigten Angriffen
 
-<sup>1</sup> Falls eine Mitarbeiterin oder ein Mitarbeiter bei ungerechtfertigten Angriffen oder Ansprüchen, die im Zusammenhang mit ihrer Aufgabenerfüllung stehen, den Rechtsweg beschreiten muss, prüfen die Departemente, die Staatskanzlei oder die Justizbehörden auf Gesuch hin die Übernahme der Kosten für den Rechtsschutz.
+<sup>1</sup> Falls eine Mitarbeiterin oder ein Mitarbeiter bei ungerechtfertigten Angriffen oder Ansprüchen, die im Zusammenhang mit ihrer Aufgabenerfüllung stehen, den Rechtsweg beschreiten muss, prüfen die Departemente, die Staatskanzlei oder die Gerichte und die Justizverwaltung auf Gesuch hin die Übernahme der Kosten für den Rechtsschutz. \*
 
 <sup>2</sup> Gerichts- und Anwaltskosten werden übernommen, wenn eine rechtliche Vertretung und bzw. oder die Beschreitung des Rechtswegs notwendig ist, um die Rechte der Mitarbeiterin oder des Mitarbeiters zu wahren oder finanziellen Schaden abzuwenden oder zu beseitigen.
 
 ###### § 21 Personalakten, Datenschutz
 
-<sup>1</sup> Die Departemente, die Staatskanzlei, die Justizbehörden sowie die Direktionen der unselbstständigen Anstalten bezeichnen die zuständigen Stellen für die Führung der Personalakten.
+<sup>1</sup> Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie die Direktionen der unselbstständigen Anstalten bezeichnen die zuständigen Stellen für die Führung der Personalakten. \*
 
 <sup>2</sup> Personendaten dürfen nur so weit bearbeitet werden, als sie für das Anstellungsverhältnis relevante Daten enthalten. \*
 
@@ -204,13 +204,13 @@ beschliesst:
 
 <sup>1</sup> Die Anstellungsbehörde kann eine vertrauensärztliche Untersuchung anordnen, wenn berechtigte Zweifel an der Arbeitsfähigkeit oder der Arbeitsunfähigkeit der Mitarbeiterin oder des Mitarbeiters bestehen.
 
-<sup>2</sup> Der Regierungsrat kann auf Antrag der Departemente, der Staatskanzlei, der Justizbehörden sowie der Direktionen der unselbstständigen Anstalten eine vertrauensärztliche Untersuchung für einzelne Berufsgruppen als obligatorisch erklären.
+<sup>2</sup> Der Regierungsrat kann auf Antrag der Departemente, der Staatskanzlei, der Gerichte und der Justizverwaltung sowie der Direktionen der unselbstständigen Anstalten eine vertrauensärztliche Untersuchung für einzelne Berufsgruppen als obligatorisch erklären. \*
 
 ###### § 24 Befreiung vom Amtsgeheimnis
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter können vom Amtsgeheimnis befreit werden, wenn sie als Partei, Zeugin bzw. Zeuge oder gerichtliche Sachverständige vor einem Organ der Rechtspflege aussagen sollen.
 
-<sup>2</sup> Die Ermächtigung zur Äusserung wird auf Gesuch hin von der Departementsvorsteherin oder dem Departementsvorsteher, der Staatsschreiberin oder dem Staatsschreiber sowie den zuständigen Organen der Justizbehörden erteilt.
+<sup>2</sup> Die Ermächtigung zur Äusserung wird auf Gesuch hin von der Departementsvorsteherin oder dem Departementsvorsteher, der Staatsschreiberin oder dem Staatsschreiber sowie der Justizleitung erteilt. \*
 
 <sup>3</sup> Die Ermächtigung darf verweigert werden, wenn wichtige Interessen des Kantons es verlangen oder wenn die Ermächtigung die Verwaltung in der Durchführung ihrer Aufgaben wesentlich beeinträchtigen würde.
 
@@ -278,6 +278,19 @@ beschliesst:
 
 <sup>3</sup> Nicht bezogene Ferien werden nur bei Austritt entschädigt.
 
+###### § 30a \* Ferien bei Änderung des Beschäftigungsgrads
+
+<sup>1</sup> Vor einer Änderung des Beschäftigungsgrads sind die Ferien anteilsmässig zu beziehen.
+
+<sup>2</sup> Die Leitung der Departemente, der Staatskanzlei und der Gerichte sowie der Justizverwaltung entscheidet auf Antrag der Anstellungsbehörde, ob ausnahmsweise von Absatz 1 abgewichen werden kann. Gegebenenfalls ist wie folgt vorzugehen:
+
+- a) Wurden weniger Ferientage bezogen, werden zur Berechnung der Ferientage nach neuem Beschäftigungsgrad die gesamte Sollarbeitszeit der nicht bezogenen Ferientage nach altem Beschäftigungsgrad und der Ferienanspruch nach neuem Beschäftigungsgrad addiert und das Ergebnis durch die tägliche Sollarbeitszeit nach neuem Beschäftigungsgrad dividiert.
+- b) Wurden mehr Ferientage bezogen, wird zur Berechnung der Ferientage nach neuem Beschäftigungsgrad die gesamte Sollarbeitszeit der zu viel bezogenen Ferientage nach altem Beschäftigungsgrad vom Ferienanspruch nach neuem Beschäftigungsgrad subtrahiert und das Ergebnis durch die tägliche Sollarbeitszeit nach neuem Beschäftigungsgrad dividiert.
+
+<sup>3</sup> Die Berechnungen gemäss Absatz 2 erfolgen in Stunden, die Ergebnisse werden mathematisch auf Halbtage aufgerundet.
+
+<sup>4</sup> Die Änderung des Beschäftigungsgrads darf erst dann vollzogen werden, wenn nach den Berechnungen gemäss den Absätzen 2 und 3 der Ferienanspruch gemäss § 28 Abs. 1 gewährleistet ist.
+
 ###### § 31 Kürzung der Ferien
 
 <sup>1</sup> Bei unbezahltem Urlaub werden die Ferien für jeden vollen Monat um ein Zwölftel gekürzt.
@@ -319,11 +332,11 @@ beschliesst:
 
 ###### § 34 Unbezahlter und bezahlter Urlaub
 
-<sup>1</sup> Die Departemente, die Staatskanzlei, die Justizbehörden sowie die Direktionen der unselbstständigen Anstalten können ihren Mitarbeiterinnen und Mitarbeitern unbezahlten Urlaub gewähren, wenn die betrieblichen Verhältnisse dies erlauben. Die maximale Dauer beträgt ein Jahr.
+<sup>1</sup> Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie die Direktionen der unselbstständigen Anstalten können ihren Mitarbeiterinnen und Mitarbeitern unbezahlten Urlaub gewähren, wenn die betrieblichen Verhältnisse dies erlauben. Die maximale Dauer beträgt ein Jahr. \*
 
-<sup>2</sup> Die Departemente, die Staatskanzlei, die Justizbehörden sowie die Direktionen der unselbstständigen Anstalten können bezahlten Urlaub gewähren für unbezahlte Arbeitseinsätze, die im öffentlichen Interesse geboten sind.
+<sup>2</sup> Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie die Direktionen der unselbstständigen Anstalten können bezahlten Urlaub gewähren für unbezahlte Arbeitseinsätze, die im öffentlichen Interesse geboten sind. \*
 
-<sup>3</sup> Bei den Beamtinnen und Beamten der Justizbehörden entscheidet die Justizleitung, bei den übrigen Beamtinnen und Beamten das zuständige Departement über die Urlaubsgewährung gemäss § 33 Abs. 3 und 4 sowie § 34 Abs. 1 und 2. \*
+<sup>3</sup> Bei den Beamtinnen und Beamten der Gerichte entscheidet die Justizleitung, bei den übrigen Beamtinnen und Beamten das zuständige Departement über die Urlaubsgewährung gemäss den §§ 33 Abs. 3 und 4 sowie 34 Abs. 1 und 2. \*
 
 ###### § 34a \* Bezug des Schwangerschafts- und Mutterschaftsurlaubes
 
@@ -337,7 +350,7 @@ beschliesst:
 
 <sup>1</sup> Der Anfangslohn der Angestellten wird durch Verfügung festgelegt.
 
-<sup>2</sup> Für die Beamtinnen und Beamten, die gemäss Anhang II zum Lohndekret entlöhnt werden, legt das zuständige Departement den Anfangslohn fest. Bei den Justizbehörden ist diese Aufgabe der Justizleitung übertragen. \*
+<sup>2</sup> Für die Beamtinnen und Beamten, die gemäss Anhang II zum Lohndekret entlöhnt werden, legt das zuständige Departement den Anfangslohn fest. Bei den Gerichten ist diese Aufgabe der Justizleitung übertragen. \*
 
 <sup>3</sup> Die Festlegung des Leistungsanteils und des Erfahrungsanteils erfolgt unter Berücksichtigung der Erfahrungen in früheren Stellen, ausgewiesener Fähigkeiten und der besonderen Eignung für die neue Stelle. Lebenserfahrung sowie Erfahrungen in Haus-, Erziehungs- und Betreuungsarbeit werden angemessen einbezogen.
 
@@ -380,6 +393,8 @@ beschliesst:
 
 <sup>4</sup> Die Anstellungsbehörde entscheidet, ob das Dienstaltersgeschenk wegen ungenügenden Leistungen nicht gewährt wird.
 
+<sup>5</sup> Ausgerichtete Dienstaltersgeschenke werden bei einer Änderung des Beschäftigungsgrads analog § 30a behandelt. \*
+
 ###### § 40 Einmalige Prämien
 
 <sup>1</sup> Die Anstellungsbehörde entscheidet auf Antrag der Vorgesetzten im Rahmen der ihr zur Verfügung stehenden ordentlichen Mittel über die Ausrichtung von einmaligen Prämien. Kriterien sind Qualität und bzw. oder Quantität der Leistungen sowie das Arbeitsverhalten.
@@ -397,19 +412,19 @@ beschliesst:
 
 <sup>1</sup> Eine neue Arbeitsplatzbewertung wird vorgenommen bei einer wesentlichen und dauernden Veränderung der Funktion während der Dauer des Anstellungsverhältnisses oder bei einer wesentlichen Veränderung der Funktion im Rahmen einer Neubesetzung der Stelle. \*
 
-<sup>2</sup> Die Arbeitsplatzbewertung wird auf Antrag der Departemente, der Staatskanzlei, der Justizbehörden oder der Direktionen der unselbstständigen Anstalten durch die Bewertungskommission durchgeführt.
+<sup>2</sup> Die Arbeitsplatzbewertung wird auf Antrag der Departemente, der Staatskanzlei, der Gerichte und der Justizverwaltung oder der Direktionen der unselbstständigen Anstalten durch die Bewertungskommission durchgeführt. \*
 
-<sup>3</sup> Sind die Departemente, die Staatskanzlei, die Justizbehörden oder die Direktionen der unselbstständigen Anstalten mit einem Entscheid der Bewertungskommission nicht einverstanden, entscheidet der Regierungsrat.
+<sup>3</sup> Sind die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung oder die Direktionen der unselbstständigen Anstalten mit einem Entscheid der Bewertungskommission nicht einverstanden, entscheidet der Regierungsrat. \*
 
 ###### § 42 Arbeitsmarktzulage
 
-<sup>1</sup> Auf Antrag der Departemente, der Staatskanzlei und der Justizbehörden klärt die Abteilung Personal und Organisation ab, ob die Voraussetzungen für die Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen gegeben sind.
+<sup>1</sup> Auf Antrag der Departemente, der Staatskanzlei und der Gerichte sowie der Justizverwaltung klärt HR Aargau ab, ob die Voraussetzungen für die Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen gegeben sind. \*
 
 <sup>2</sup> Der Regierungsrat entscheidet auf Antrag des Departements Finanzen und Ressourcen über die Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen und legt die Zeitdauer und die Höhe der Arbeitsmarktzulage fest. \*
 
 ###### § 43 Naturalleistungen
 
-<sup>1</sup> Die Departemente, die Staatskanzlei, die Justizbehörden sowie die Direktionen der unselbstständigen Anstalten entscheiden, ob für Mahlzeiten, die am Arbeitsort eingenommen werden müssen und zu Lasten des Arbeitgebers gehen, Abzüge vom Lohn vorgenommen werden. Die Höhe der Abzüge bestimmt sich nach den Vorschriften der Sozialversicherungsgesetzgebung.
+<sup>1</sup> Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie die Direktionen der unselbstständigen Anstalten entscheiden, ob für Mahlzeiten, die am Arbeitsort eingenommen werden müssen und zu Lasten des Arbeitgebers gehen, Abzüge vom Lohn vorgenommen werden. Die Höhe der Abzüge bestimmt sich nach den Vorschriften der Sozialversicherungsgesetzgebung. \*
 
 <sup>2</sup> Der Mietzins für Dienstwohnungen wird durch das Departement Finanzen und Ressourcen festgelegt, soweit dieses die Kompetenz nicht an andere Stellen übertragen hat; allfällige Inkonvenienzen durch die Verpflichtung, eine bestimmte Wohnung zu benutzen, können in Absprache mit den für die Anstellung zuständigen Stellen durch einen Mietzinsabzug gemäss den Richtlinien des Regierungsrates berücksichtigt werden. \*
 
@@ -429,13 +444,13 @@ beschliesst:
 
 # 8. Organisation des Personalwesens
 
-###### § 46 Aufgaben und Kompetenzen der Abteilung Personal und Organisation
+###### § 46 Aufgaben und Kompetenzen von HR Aargau \*
 
-<sup>1</sup> Die Abteilung Personal und Organisation unterstützt den Regierungsrat in Fragen der Personalpolitik. Sie erbringt Dienstleistungen für die Departemente, die Staatskanzlei, die Justizbehörden sowie für die unselbstständigen Anstalten. Sie formuliert die Grundlagen der Personalentwicklung und organisiert Bildungsveranstaltungen. Sie sorgt für einen einheitlichen Vollzug der personal- und lohnrechtlichen Bestimmungen und ist zuständig für ein entsprechendes Controlling.
+<sup>1</sup> HR Aargau unterstützt den Regierungsrat in Fragen der Personalpolitik. Sie erbringt Dienstleistungen für die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie für die unselbstständigen Anstalten. Sie formuliert die Grundlagen der Personalentwicklung und organisiert Bildungsveranstaltungen. Sie sorgt für einen einheitlichen Vollzug der personal- und lohnrechtlichen Bestimmungen und ist zuständig für ein entsprechendes Controlling. \*
 
 ###### § 47 Aufgaben und Kompetenzen der Personalverantwortlichen
 
-<sup>1</sup> Die Departemente, die Staatskanzlei und die Justizbehörden bezeichnen ihre Personalverantwortlichen.
+<sup>1</sup> Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung bezeichnen ihre Personalverantwortlichen. \*
 
 <sup>2</sup> Die Personalverantwortlichen sind im Rahmen der personalpolitischen und personalrechtlichen Vorschriften sowie der departementalen Regelungen zuständig für die Belange des Personalwesens.
 
@@ -601,19 +616,45 @@ Pfirter
 | 24.10.2012 | 01.01.2013 | § 44 Abs. 3 | geändert | 2012/7-24 |
 | 24.10.2012 | 01.01.2013 | § 49 Abs. 1 | geändert | 2012/7-24 |
 | 04.11.2015 | 01.07.2016 | § 39 Abs. 2 | aufgehoben | 2016/2-08 |
+| 16.10.2019 | 01.01.2020 | Ingress | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 5 Abs. 4 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 7 Abs. 3 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 8 Abs. 2 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 19 Abs. 2 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 20 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 21 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 23 Abs. 2 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 24 Abs. 2 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 30a | eingefügt | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 34 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 34 Abs. 2 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 34 Abs. 3 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 35 Abs. 2 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 39 Abs. 5 | eingefügt | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 41 Abs. 2 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 41 Abs. 3 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 42 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 43 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 46 | Titel geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 46 Abs. 1 | geändert | 2019/7-09 |
+| 16.10.2019 | 01.01.2020 | § 47 Abs. 1 | geändert | 2019/7-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.09.2000 | 01.04.2001 | Erstfassung | 2000 S. 256 |
+| Ingress | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 2 Abs. 1, lit. a) | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 3 Abs. 3 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 4 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 746 |
 | § 4 Abs. 3, lit. a) | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 746 |
 | § 4 Abs. 3, lit. c), aa) | 23.11.2005 | 01.01.2006 | aufgehoben | 2005 S. 746 |
 | § 4 Abs. 3, lit. c), cc) | 17.06.2009 | 01.09.2009 | aufgehoben | 2009 S. 183 |
+| § 5 Abs. 4 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 7 Abs. 3 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 8 Abs. 1 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
+| § 8 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 9 Abs. 1 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 9 Abs. 3 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 10 Abs. 1 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
@@ -623,7 +664,12 @@ Pfirter
 | § 17 Abs. 1 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 17 Abs. 2 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 18 Abs. 2 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
+| § 19 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 20 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 21 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 21 Abs. 2 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
+| § 23 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 24 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 26a | 09.06.2010 | 01.09.2010 | eingefügt | 2010 S. 203 |
 | § 27 Abs. 3 | 27.02.2002 | 01.04.2002 | geändert | 2002 S. 82 |
 | § 28 Abs. 1 | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
@@ -633,6 +679,7 @@ Pfirter
 | § 28 Abs. 1, lit. e) | 26.11.2008 | 01.01.2009 | eingefügt | 2008 S. 570 |
 | § 29 Abs. 2 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 30 | 16.08.2006 | 01.01.2007 | totalrevidiert | 2006 S. 166 |
+| § 30a | 16.10.2019 | 01.01.2020 | eingefügt | 2019/7-09 |
 | § 32 | 23.10.2002 | 01.01.2003 | totalrevidiert | 2002 S. 434 |
 | § 33 | 24.10.2012 | 01.01.2013 | Titel geändert | 2012/7-24 |
 | § 33 Abs. 1, lit. a) | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
@@ -643,19 +690,31 @@ Pfirter
 | § 33 Abs. 1, lit. k) | 24.10.2012 | 01.01.2013 | eingefügt | 2012/7-24 |
 | § 33 Abs. 4 | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
 | § 33a | 24.10.2012 | 01.01.2013 | eingefügt | 2012/7-24 |
+| § 34 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 34 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 34 Abs. 3 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 34 Abs. 3 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 34a | 16.08.2006 | 01.01.2007 | eingefügt | 2006 S. 166 |
 | § 35 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 35 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 39 Abs. 2 | 04.11.2015 | 01.07.2016 | aufgehoben | 2016/2-08 |
 | § 39 Abs. 3 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
+| § 39 Abs. 5 | 16.10.2019 | 01.01.2020 | eingefügt | 2019/7-09 |
 | § 40 Abs. 2<sup>bis</sup> | 17.12.2008 | 01.01.2009 | eingefügt | 2009 S. 33 |
 | § 40 Abs. 3 | 27.02.2002 | 01.04.2002 | eingefügt | 2002 S. 82 |
 | § 41 Abs. 1 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
+| § 41 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 41 Abs. 3 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 42 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 42 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 356 |
+| § 43 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 43 Abs. 2 | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 336 |
 | § 44 Abs. 1 | 12.08.2009 | 01.07.2009 | geändert | 2009 S. 319 |
 | § 44 Abs. 2 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 44 Abs. 3 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
+| § 46 | 16.10.2019 | 01.01.2020 | Titel geändert | 2019/7-09 |
+| § 46 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| § 47 Abs. 1 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 49 Abs. 1 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 51 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-11 |
 | § 52 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
