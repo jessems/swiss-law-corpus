@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/115248/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/115251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (LFOP)
-du 14.06.2005 (état au 01.01.2017)
+du 14.06.2005 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 45 de la Constitution cantonale 1) et vu l’article 66 de la
@@ -28,7 +28,7 @@ arrête:
 Art. 1
 Champ d’application
 1
-La présente loi régit la mise en œuvre de la législation fédérale sur la formation professionnelle initiale, la formation professionnelle supérieure, la formation continue à des fins professionnelles ainsi que l’orientation scolaire et professionnelle. Elle régit la formation continue générale
+La présente loi régit la mise en œuvre de la législation fédérale sur la forma tion professionnelle initiale, la formation professionnelle supérieure, la formation continue à des fins professionnelles ainsi que l’orientation scolaire et professionnelle. Elle régit la formation continue générale
 2
 
 Elle vise à garantir une formation et une orientation professionnelles performantes, de qualité et attrayantes. Ces prestations sont axées sur les besoins
@@ -144,7 +144,7 @@ La formation initiale conduit à l’attestation fédérale de formation profess
 2
 
 Elle est acquise dans l’entreprise d’apprentissage ou dans le réseau d’entreprises formatrices, à l’école professionnelle et dans des cours interentreprises.
-Au besoin, le canton peut gérer des écoles à plein temps et des écoles de métiers, qui dispensent la formation professionnelle initiale.
+Au besoin, le canton peut gérer des écoles à plein temps et des écoles de mé tiers, qui dispensent la formation professionnelle initiale.
 3
 
 Le canton gère des formations transitoires à titre de préparation à la formation
@@ -169,7 +169,7 @@ dessine sur le marché pour la formation professionnelle initiale.
 Art. 9
 Principe
 1
-Le canton gère un éventail approprié de formations transitoires; celles-ci pré parent à la formation professionnelle initiale les personnes accusant des déficits de formation après la scolarité obligatoire.
+Le canton gère un éventail approprié de formations transitoires; celles-ci préparent à la formation professionnelle initiale les personnes accusant des déficits de formation après la scolarité obligatoire.
 2
 
 Les formations transitoires proposées sont
@@ -199,7 +199,7 @@ besoin d’une préparation supplémentaire pour accéder à une formation profe
 Est admis à un préapprentissage et à d’autres formations transitoires quiconque n’a pas trouvé de place de formation au cycle secondaire II.
 3
 
-Est admis à une formation transitoire préparant à une formation initiale spécifique quiconque a prouvé lors de la procédure d’admission qu’il ou elle possédait l’aptitude requise.
+Est admis à une formation transitoire préparant à une formation initiale spécifique quiconque a prouvé lors de la procédure d’admission qu’il ou elle possé dait l’aptitude requise.
 4
 
 Une admission n’est possible que dans la limite des places disponibles.
@@ -229,7 +229,7 @@ Le Conseil-exécutif règle par voie d’ordonnance l’encadrement individuel s
 Art. 14
 Formateurs et formatrices
 1
-Le canton assure une offre adaptée aux besoins pour la formation des formateurs et des formatrices à la pratique professionnelle.
+Le canton assure une offre adaptée aux besoins pour la formation des forma teurs et des formatrices à la pratique professionnelle.
 2
 
 Le service compétent de la Direction de l’instruction publique reconnaît les filières de formation privées si elles satisfont aux exigences du droit fédéral
@@ -362,7 +362,7 @@ Art. 24
 Le service compétent de la Direction de l’instruction publique organise la procédure de qualification ainsi que la procédure de reconnaissance et de validation d’une formation acquise par des voies informelles.
 2
 
-Il délivre l’attestation fédérale de formation professionnelle et le certificat fédéral de capacité.
+Il délivre l’attestation fédérale de formation professionnelle et le certificat fédé ral de capacité.
 3
 
 Le Conseil-exécutif règle par voie d’ordonnance l’organisation et le déroulement de la procédure de qualification ainsi que de la procédure de reconnaissance et de validation de la formation acquise par des voies informelles.
@@ -530,12 +530,12 @@ conventions de prestations ou des contrats de prestations avec les prestataires.
 2
 
 Lors de la conclusion des contrats de prestations avec des tiers, il faut veiller
-à l’égalité de traitement de tous les prestataires. Ceux-ci doivent garantir la tenue d’une comptabilité des coûts et des rentrées financières et l’application des
+à l’égalité de traitement de tous les prestataires. Ceux-ci doivent garantir la te nue d’une comptabilité des coûts et des rentrées financières et l’application des
 dispositions légales et des prescriptions de qualité.
 Art. 37
 Contenu
 1
-Les conventions de prestations et les contrats de prestations fixent les prestations à fournir, les prescriptions de qualité, les normes et les ressources finan cières qui sont liées à ces prestations et les responsabilités.
+Les conventions de prestations et les contrats de prestations fixent les prestations à fournir, les prescriptions de qualité, les normes et les ressources financières qui sont liées à ces prestations et les responsabilités.
 2
 
 Le service compétent de la Direction de l’instruction publique approuve les
@@ -632,8 +632,18 @@ puissent pas être gérées de manière à couvrir les coûts.
 Art. 44
 Autres efforts en faveur de la formation
 1
-Le canton peut soutenir financièrement d’autres efforts en faveur de la formation tels que des projets pilotes, l’encouragement à la création de places d’ap prentissage, des mesures visant à développer la formation et la qualité ainsi
-que l’information et la documentation.
+Le canton peut soutenir financièrement d'autres efforts en faveur de la formation, en particulier: *
+a*
+b*
+c*
+d*
+
+des projets pilotes,
+des initiatives d’encouragement à la création de places d’apprentissage,
+des mesures visant à accroître l’attractivité de la formation professionnelle, à promouvoir les professionnels et professionnelles de talent et à
+développer la formation et la qualité,
+l’information et la documentation.
+
 Art. 45
 Contributions à des projets intercantonaux
 1
@@ -651,14 +661,6 @@ Exemption d’émoluments
 1
 La fréquentation de l’école professionnelle est gratuite pour les personnes qui
 suivent la formation professionnelle initiale et pour les personnes visées à l’article 32 de l’ordonnance fédérale du 19 novembre 2003 sur la formation professionnelle (OFPr)1) qui ne disposent pas d’un diplôme du cycle secondaire II.
-2
-
-La fréquentation de l’enseignement préparant à la maturité professionnelle
-est gratuite.
-3
-
-L’approbation de contrats d’apprentissage ou de stage et la délivrance de
-l’autorisation de formation sont gratuites.
 
 1)
 
@@ -668,6 +670,14 @@ RS 412.101
 
 14
 
+2
+
+La fréquentation de l’enseignement préparant à la maturité professionnelle
+est gratuite.
+3
+
+L’approbation de contrats d’apprentissage ou de stage et la délivrance de
+l’autorisation de formation sont gratuites.
 4
 
 Les examens visant à l’obtention du certificat fédéral de capacité, de l’attestation professionnelle fédérale et du certificat fédéral de maturité professionnelle
@@ -704,15 +714,16 @@ Art. 49
 Procédure d’admission et d’examen
 1
 Le Conseil-exécutif règle les émoluments prélevés pour la procédure d’admission et d’examen par voie d’ordonnance.
+
+15
+
+435.11
+
 2
 
 Un émolument au sens de l’alinéa 1 peut être prélevé en cas d’absence ou de
 désistement injustifié à un examen ou en cas de répétition des examens visés
 à l’article 47, alinéa 4.
-
-15
-
-435.11
 
 4.4 Indemnités
 Art. 50
@@ -754,15 +765,16 @@ b
 l’entreprise formatrice est sise dans le canton de Berne ou
 la personne en formation a son domicile légal en matière de subsides de
 formation dans le canton de Berne.
-2
-Il autorise des personnes issues d’autres cantons à suivre une formation dans
-le canton de Berne dans la limite des places disponibles, si la prise en charge
-des frais est garantie.
 
 435.11
 
 16
 
+2
+
+Il autorise des personnes issues d’autres cantons à suivre une formation dans
+le canton de Berne dans la limite des places disponibles, si la prise en charge
+des frais est garantie.
 3
 
 Les frais visés à l’alinéa 2 correspondent aux coûts complets, mais au moins
@@ -807,7 +819,6 @@ de dénoncer à l’autorité de poursuite pénale compétente les crimes poursu
 d’office conformément à l’article 48 de la loi du 11 juin 2009 portant introduction
 du code de procédure civile, du code de procédure pénale et de la loi sur la
 procédure pénale applicable aux mineurs (LiCPM) 3) pour autant que le bienêtre de la personne en formation le requière. *
-
 1)
 2)
 3)
@@ -967,7 +978,7 @@ ont déjà débuté au moment de l'entrée en vigueur de la présente modificati
 
 Les contrats de délégation en cours prennent fin à l'entrée en vigueur de la
 présente modification. L'autorité compétente selon le nouveau droit statue sur
-les délégations visées à l'article 35, alinéa 2 ou 3 dans la perspective de l'en trée en vigueur de la présente modification.
+les délégations visées à l'article 35, alinéa 2 ou 3 dans la perspective de l'entrée en vigueur de la présente modification.
 3
 
 Les modifications relatives au droit du personnel visées au chiffre II sont
@@ -1018,6 +1029,11 @@ Décision
 19.11.2015
 19.11.2015
 19.11.2015
+12.03.2019
+12.03.2019
+12.03.2019
+12.03.2019
+12.03.2019
 
 Entrée en vigueur
 01.01.2006
@@ -1044,6 +1060,11 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -1075,6 +1096,11 @@ Titre 6
 Art. 57a
 Art. 59 al. 2, m
 Art. 59 al. 2, n
+Art. 44 al. 1
+Art. 44 al. 1, a
+Art. 44 al. 1, b
+Art. 44 al. 1, c
+Art. 44 al. 1, d
 
 première version
 modifié
@@ -1099,6 +1125,11 @@ introduit
 modifié
 introduit
 modifié
+introduit
+modifié
+introduit
+introduit
+introduit
 introduit
 
 05-142
@@ -1125,6 +1156,11 @@ introduit
 16-068
 16-068
 16-068
+19-050
+19-050
+19-050
+19-050
+19-050
 
 21
 
@@ -1143,6 +1179,11 @@ Art. 35 al. 2
 Art. 38 al. 3
 Art. 41a
 Art. 41b
+Art. 44 al. 1
+Art. 44 al. 1, a
+Art. 44 al. 1, b
+Art. 44 al. 1, c
+Art. 44 al. 1, d
 Art. 46 al. 1
 Art. 48 al. 3
 Art. 48 al. 4
@@ -1168,6 +1209,11 @@ Art. T1-1
 20.03.2014
 20.03.2014
 20.03.2014
+12.03.2019
+12.03.2019
+12.03.2019
+12.03.2019
+12.03.2019
 20.03.2014
 20.03.2014
 20.03.2014
@@ -1194,6 +1240,11 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1224,6 +1275,11 @@ abrogé
 introduit
 introduit
 modifié
+introduit
+introduit
+introduit
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -1248,6 +1304,11 @@ introduit
 14-76
 14-76
 14-76
+19-050
+19-050
+19-050
+19-050
+19-050
 14-76
 14-76
 14-76
