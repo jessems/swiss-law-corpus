@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2016-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/810.1/versions/1030/show_as_json"
+version: "2020-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/810.1/versions/1377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13491"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 03.12.2015 (Stand 01.02.2016)
+vom 03.12.2015 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -880,9 +880,9 @@ beschliesst:
 
 <sup>2</sup> Beschwerden der Mitarbeiter bzw. Mitarbeiterinnen sind an den direkten Vorgesetzten bzw. an die direkte Vorgesetzte zu richten.
 
-<sup>3</sup> Wird keine Einigung erreicht, so können Patienten und Patientinnen sowie Mitarbeiter bzw. Mitarbeiterinnen bei der Spitalleitung Beschwerde führen.
+<sup>3</sup> Wird keine Einigung erreicht, so können Patienten und Patientinnen sowie Mitarbeiter bzw. Mitarbeiterinnen bei der Spitaldirektion Beschwerde führen. \*
 
-<sup>4</sup> Gegen Verfügungen und Entscheide der Spitalleitung kann innerhalb von 30 Tagen schriftlich und begründet Beschwerde beim Spitalrat geführt werden.
+<sup>4</sup> Gegen Verfügungen und Entscheide der Spitaldirektion kann innerhalb von 30 Tagen schriftlich und begründet Beschwerde beim Spitalrat geführt werden. \*
 
 <sup>5</sup> Verfügungen und Entscheide des Spitalrats können innert 30 Tagen mit Beschwerde an den Regierungsrat weitergezogen werden.
 
@@ -941,6 +941,10 @@ Aufgehobene Erlasse:
 - Verordnung über Patientenrechte vom 24. Oktober 1991; GDB 830.31 (OGS 1991, 82, OGS 2012, 29),
 - Verordnung über die Förderung der Betagtenbetreuung vom 27. Juni 2008; GDB 830.42 (OGS 1008, 52)
 
+Geändert durch:
+
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 33), Botschaft und Vorlage des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und 28.Juni 2019 (22.19.06), in Kraft seit 1. Januar 2020 (OGS 2019, 40)
+
 OGS 2015, 64
 
 # Änderungstabelle - Nach Beschluss
@@ -948,12 +952,16 @@ OGS 2015, 64
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.12.2015 | 01.02.2016 | Erlass | Erstfassung | OGS 2015, 64 |
+| 28.06.2019 | 01.01.2020 | Art. 79 Abs. 3 | geändert | OGS 2019, 33 |
+| 28.06.2019 | 01.01.2020 | Art. 79 Abs. 4 | geändert | OGS 2019, 33 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.12.2015 | 01.02.2016 | Erstfassung | OGS 2015, 64 |
+| Art. 79 Abs. 3 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 33 |
+| Art. 79 Abs. 4 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 33 |
 
 [^1]: GDB 101.0
 [^2]: SR 832.112.31
