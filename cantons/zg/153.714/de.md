@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.714"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2019-07-20"
-source: "https://www.lexfind.ch/tolv/112796/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/112798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verfügung über die Delegation von
 Entscheidungsbefugnissen der Direktion des Innern an das
 Amt für Wald und Wild
-Vom 21. Dezember 2011 (Stand 20. Juli 2019)
+Vom 21. Dezember 2011 (Stand 1. Januar 2020)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -128,52 +128,51 @@ BGS 432.1
 3
 
 153.714
+i.1) * § 27 Abs. 4 EG Waldgesetz betreffend Bewilligung zum Zusammenschluss von Waldeigentumsberechtigten zu einer beförsterten
+Betriebsgemeinschaft oder zum vertraglichen Anschluss an ein Forstrevier;
+i.2) * § 27 Abs. 5 EG Waldgesetz betreffend Führung eines Verzeichnisses
+der Forstrevierzugehörigkeit;
 j)
-
-k)
-
-l)
-
-m)
-n)
-o)
-p)
-q)
-r)
-
 § 28 Abs. 1 Bst. d EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 4
 der Delegationsverordnung (DelV) vom 28. November 2017 1) betreffend Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, sofern der
 Kantonsbeitrag den Betrag von Fr. 150'000.– nicht übersteigt;
-§ 28 Abs. 1 Bst. e EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 5
+k) § 28 Abs. 1 Bst. e EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 5
 DelV betreffend Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag
 von Fr. 150'000.– nicht übersteigt;
+l)
 § 28 Abs. 1 Bst. f EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 6
 DelV betreffend Kantonsbeiträge an Massnahmen zur Verbesserung
 der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der
 Wald- und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag
 von Fr. 150'000.– nicht übersteigt;
-§ 29 Abs. 1 Bst. a EG Waldgesetz betreffend Vornahme von Waldfeststellungen;
-§ 29 Abs. 1 Bst. b EG Waldgesetz betreffend Bewilligung von Rodungsgesuchen, sofern nicht der Bund dafür zuständig ist;
-§ 29 Abs. 1 Bst. e EG Waldgesetz betreffend Anordnung forstlicher
+m) § 29 Abs. 1 Bst. a EG Waldgesetz betreffend Vornahme von Waldfeststellungen;
+n) § 29 Abs. 1 Bst. b EG Waldgesetz betreffend Bewilligung von Rodungsgesuchen, sofern nicht der Bund dafür zuständig ist;
+o) § 29 Abs. 1 Bst. e EG Waldgesetz betreffend Anordnung forstlicher
 Massnahmen zum Schutz vor Naturereignissen;
-§ 29 Abs. 1 Bst. f EG Waldgesetz betreffend dauerhafte Beschränkung
+p) § 29 Abs. 1 Bst. f EG Waldgesetz betreffend dauerhafte Beschränkung
 des Zugangs zum Wald und der Ausübung störender Tätigkeiten im
 Wald;
-§ 29 Abs. 1 Bst. g EG Waldgesetz betreffend Erlass der maximalen
+q) § 29 Abs. 1 Bst. g EG Waldgesetz betreffend Erlass der maximalen
 Holznutzungsmengen;
+r)
 § 6 Abs. 2 Bst. a PBG betreffend Ausnahmebewilligungen zur Unterschreitung des Waldabstandes.
 
-Ziff. 2
-1
-Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 20032) aufgehoben.
-
 1)
-2)
 
 4
 
 BGS 153.3
+
+153.714
+Ziff. 2
+1
+Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 20032) aufgehoben.
+
+2)
+
 GS 27, 725
+
+5
 
 153.714
 
@@ -213,6 +212,10 @@ Beschluss
 10.07.2019
 10.07.2019
 10.07.2019
+11.12.2019
+11.12.2019
+
+6
 
 Inkrafttreten
 01.01.2012
@@ -249,6 +252,8 @@ Inkrafttreten
 20.07.2019
 20.07.2019
 20.07.2019
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -285,6 +290,8 @@ Ziff. 1b
 Ziff. 1b Abs. 1, c)
 Ziff. 1b Abs. 1, d)
 Ziff. 1b Abs. 1, e)
+Ziff. 1b Abs. 1, i.1)
+Ziff. 1b Abs. 1, i.2)
 
 Änderung
 Erstfassung
@@ -321,6 +328,8 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 31, 367
@@ -357,8 +366,8 @@ GS 2019/026
 GS 2019/043
 GS 2019/043
 GS 2019/043
-
-5
+GS 2019/091
+GS 2019/091
 
 153.714
 
@@ -398,8 +407,8 @@ Ziff. 1b
 Ziff. 1b Abs. 1, c)
 Ziff. 1b Abs. 1, d)
 Ziff. 1b Abs. 1, e)
-
-6
+Ziff. 1b Abs. 1, i.1)
+Ziff. 1b Abs. 1, i.2)
 
 Beschluss
 21.12.2011
@@ -436,6 +445,8 @@ Beschluss
 10.07.2019
 10.07.2019
 10.07.2019
+11.12.2019
+11.12.2019
 
 Inkrafttreten
 01.01.2012
@@ -472,6 +483,8 @@ Inkrafttreten
 20.07.2019
 20.07.2019
 20.07.2019
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
@@ -508,6 +521,8 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 31, 367
@@ -544,3 +559,11 @@ GS 2019/026
 GS 2019/043
 GS 2019/043
 GS 2019/043
+GS 2019/091
+GS 2019/091
+
+7
+
+153.714
+
+8
