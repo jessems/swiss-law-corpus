@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-763-20190401-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-763-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’énergie
 730.01
 
 (OEne)
-du 1er novembre 2017 (Etat le 1er avril 2019)
+du 1er novembre 2017 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu la loi du 30 septembre 2016 sur l’énergie (LEne)1,
@@ -276,6 +276,8 @@ concerne les éoliennes.
 
 sations à l’OFEN dans un délai de deux mois après y avoir été invités par ce dernier,
 pour autant que d’autres dispositions fédérales ne prévoient pas de délais différents.
+Dans des cas particulièrement complexes, l’OFEN peut prolonger de deux mois au
+maximum le délai de deux mois.7
 
 Section 2
 
@@ -300,6 +302,11 @@ une production moyenne attendue d’au moins 10 GWh par an et au moins
 2 Les installations hydroélectriques existantes revêtent un intérêt national si, suite à
 leur agrandissement ou leur rénovation, elles atteignent:
 
+6
+7
+
+4
+
 a.
 
 une production moyenne attendue d’au moins 10 GWh par an, ou
@@ -309,28 +316,24 @@ b.
 une production moyenne attendue d’au moins 5 GWh par an et au moins
 400 heures de capacité de retenue à pleine puissance.
 
-3 Si la production moyenne attendue des nouvelles installations hydroélectriques se
-
-situe entre 10 et 20 GWh par an et si la production moyenne attendue des installa-
-
-6
-
-4
-
 RS 734.71
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3465).
 
 730.01
 
 Energie. O
 
-tions hydroélectriques existantes se situe entre 5 et 10 GWh par an, l’exigence
+3 Si la production moyenne attendue des nouvelles installations hydroélectriques se
+
+situe entre 10 et 20 GWh par an et si la production moyenne attendue des installations hydroélectriques existantes se situe entre 5 et 10 GWh par an, l’exigence
 concernant la capacité de retenue diminue de façon linéaire.
 4 Les centrales à pompage-turbinage revêtent un intérêt national si elles atteignent
 
 une puissance installée d’au moins 100 MW.
 Art. 9
 
-Eoliennes présentant un intérêt national
+Éoliennes présentant un intérêt national
 
 1 S’agissant de la détermination de l’intérêt national d’une éolienne, plusieurs instal-
 
@@ -389,19 +392,18 @@ la rétribution.
 
 de production d’énergie au point de raccordement au réseau le plus avantageux
 techniquement et économiquement, de manière à garantir l’injection et le prélèvement d’énergie. Les coûts de mise en place des lignes de desserte nécessaires
-jusqu’au point de raccordement au réseau et les éventuels coûts de transformation
-
 5
 
 730.01
 
 Energie en général
 
+jusqu’au point de raccordement au réseau et les éventuels coûts de transformation
 requis sont à la charge du producteur. La compensation des coûts du renforcement
-nécessaire du réseau est régie par l’art. 22, al. 3, OApEl7.
+nécessaire du réseau est régie par l’art. 22, al. 3, OApEl8.
 Art. 11
 
-Electricité à reprendre et à rétribuer
+Électricité à reprendre et à rétribuer
 
 1 Les gestionnaires de réseau sont tenus de reprendre et de rétribuer:
 
@@ -453,7 +455,7 @@ Puissance de l’installation
 
 sance DC (courant continu) maximale normée du générateur d’électricité solaire.
 
-7
+8
 
 6
 
@@ -466,7 +468,7 @@ Energie. O
 2 La puissance d’une installation hydroélectrique se rapporte à la puissance théo-
 
 rique moyenne. Elle est calculée en se fondant sur l’art. 51 de la loi du 22 décembre
-1916 sur l’utilisation des forces hydrauliques8.
+1916 sur l’utilisation des forces hydrauliques9.
 3 La puissance des installations de biomasse, des éoliennes et des installations de
 
 géothermie est calculée en fonction de la puissance nominale du générateur d’électricité.
@@ -487,13 +489,13 @@ de production.
 trouve l’installation de production sont également considérés comme le lieu de la
 production. Les terrains qui ne sont séparés que par une rue, une voie ferrée ou un
 cours d’eau sont également considérés comme contigus, moyennant l’accord du
-propriétaire concerné.9
+propriétaire concerné.10
 3 Seule
 
 l’électricité qui n’utilise pas le réseau du gestionnaire de réseau entre
 l’installation de production et la consommation est considérée comme faisant l’objet
 d’une consommation propre sur le lieu de production.
-Art. 1510
+Art. 1511
 
 Condition du regroupement dans le cadre de la consommation propre
 
@@ -517,9 +519,9 @@ Participation de locataires et de preneurs à bail au regroupement
 les coûts suivants, déduction faite des recettes provenant de l’électricité injectée:
 a.
 
-8
 9
 10
+11
 
 pour l’électricité produite en interne:
 1. les coûts de capital imputables de l’installation,
@@ -545,20 +547,19 @@ les coûts pour l’électricité soutirée à l’extérieur, et
 
 c.
 
-les coûts pour la mesure interne, la mise à disposition des données, l’administration et la facturation.11
+les coûts pour la mesure interne, la mise à disposition des données, l’administration et la facturation.12
 
 1bis Les coûts visés à l’al. 1, let. a et b, sont facturés sur la base de la consommation
 et ceux visés à l’al. 1, let. c, sont facturés sur la base de la consommation ou à parts
-égales.12
+égales.13
 2 Les coûts de capital imputables ne doivent pas dépasser le taux approprié pour les
 
 intérêts et l’amortissement de l’investissement.
-3 Les coûts internes visés à l’al. 1, let. a et c, qui sont facturés au locataire ne doivent
+3 Les coûts internes visés à l’al. 1, let. a et c, qui sont facturés aux locataires ne
 
-pas dépasser les coûts par kilowattheure du produit électrique soutiré à l’extérieur. Si
-ces coûts internes sont inférieurs aux coûts du produit électrique soutiré à l’extérieur,
-le propriétaire foncier peut facturer en plus, au maximum, la moitié des économies
-réalisées.13
+doivent pas dépasser les coûts du produit électrique standard extérieur qu’ils paieraient s’ils ne participaient pas au regroupement. Si les coûts internes sont inférieurs
+aux coûts dudit produit électrique standard extérieur, le propriétaire foncier peut
+facturer en plus, au maximum, la moitié des économies réalisées aux locataires.14
 4 En cas de regroupement dans le cadre de la consommation propre, il convient au
 
 moins de préciser par écrit:
@@ -595,12 +596,12 @@ l’avance, par écrit et avec indication des motifs.
 7 Les propriétaires fonciers auxquels incombe l’approvisionnement en électricité de
 
 locataires et de preneurs à bail sont libérés de l’obligation de publier les tarifs et de
-tenir une comptabilité par unité d’imputation au sens de l’art. 4 OApEl14.
+tenir une comptabilité par unité d’imputation au sens de l’art. 4 OApEl15.
 
-11
 12
 13
 14
+15
 
 8
 
@@ -608,8 +609,8 @@ Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1
 (RO 2019 913).
 Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
 (RO 2019 913).
-Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
-(RO 2019 913).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3465).
 RS 734.71
 
 730.01
@@ -633,7 +634,7 @@ conditions techniques qu’un producteur ou un consommateur final comparable.
 réseau de distribution, soit en injectent uniquement dans ce dernier ne doivent pas
 être mesurés séparément.
 4 Le gestionnaire de réseau doit exploiter les appareils de mesure au point de mesure
-visé à l’art. 2, al. 1, let. c, OApEl15 en cumulant toutes les phases.
+visé à l’art. 2, al. 1, let. c, OApEl16 en cumulant toutes les phases.
 
 Art. 18
 
@@ -656,13 +657,13 @@ c.
 
 l’utilisation d’un accumulateur et la nature de cette utilisation;
 
-d.16 la non-atteinte de la valeur prescrite à l’art. 15, al. 1.
+d.17 la non-atteinte de la valeur prescrite à l’art. 15, al. 1.
 2 Les propriétaires fonciers doivent aviser immédiatement le gestionnaire de réseau
 
 de la fin de la participation d’un locataire ou d’un preneur à bail au regroupement.
 Le gestionnaire de réseau doit intégrer le locataire ou le preneur à bail en question
 dans un délai de trois mois dans l’approvisionnement de base visé aux art. 6 ou 7 de
-la loi du 23 mars 2007 sur l’approvisionnement en électricité (LApEl)17.
+la loi du 23 mars 2007 sur l’approvisionnement en électricité (LApEl)18.
 3 Si le propriétaire foncier n’est pas en mesure d’approvisionner en électricité les
 
 membres et les participants du regroupement, le gestionnaire de réseau doit immédiatement assurer l’approvisionnement.
@@ -670,9 +671,9 @@ membres et les participants du regroupement, le gestionnaire de réseau doit imm
 
 réseau en vertu des al. 2 et 3.
 
-15
 16
 17
+18
 
 RS 734.71
 Introduite par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
@@ -859,7 +860,7 @@ Restitution
 
 1 Les
 
-art. 28 à 30 de la loi du 5 octobre 1990 sur les subventions (LSu)18
+art. 28 à 30 de la loi du 5 octobre 1990 sur les subventions (LSu)19
 s’appliquent par analogie à la restitution des contributions à la recherche de ressources géothermiques et des garanties pour la géothermie.
 
 2 L’OFEN peut au demeurant demander la restitution des contributions à la re-
@@ -872,7 +873,7 @@ ner par décision la restitution complète ou partielle des contributions à la 
 de ressources géothermiques et des garanties pour la géothermie qui ont été versées.
 4 Avant une éventuelle modification d’utilisation ou une cession, il convient d’indiquer à l’OFEN:
 
-18
+19
 
 12
 
@@ -903,12 +904,12 @@ Demande
 
 1 Pour des mesures prises conformément à l’art. 83a de la loi du 24 janvier 1991 sur
 
-la protection des eaux (LEaux)19 ou à l’art. 10 de la loi du 21 juin 1991 sur la pêche
-(LFSP)20, le détenteur d’une installation hydroélectrique peut adresser une demande
+la protection des eaux (LEaux)20 ou à l’art. 10 de la loi du 21 juin 1991 sur la pêche
+(LFSP)21, le détenteur d’une installation hydroélectrique peut adresser une demande
 de remboursement des coûts à l’autorité cantonale compétente.
 2 Cette demande doit être présentée avant le début des travaux de construction ou la
 
-préparation d’acquisitions d’une certaine importance (art. 26, al. 1, LSu21).
+préparation d’acquisitions d’une certaine importance (art. 26, al. 1, LSu22).
 3 Les conditions requises sont régies par l’annexe 3, ch. 1.
 
 Art. 29
@@ -961,9 +962,9 @@ ch. 2 et 3, et coordonne son évaluation avec l’autorité cantonale.
 
 au détenteur de l’installation hydroélectrique et en fixe le montant probable.
 
-19
 20
 21
+22
 
 RS 814.20
 RS 923.0
@@ -1027,9 +1028,9 @@ Art. 34
 
 Applicabilité de la loi sur les subventions
 
-Pour le reste, le chap. 3 LSu22 est applicable par analogie.
+Pour le reste, le chap. 3 LSu23 est applicable par analogie.
 
-22
+23
 
 14
 
@@ -1055,7 +1056,7 @@ Prélèvement
 gestionnaires de réseau et aux consommateurs finaux directement raccordés au
 réseau de transport, en fonction de la quantité d’énergie électrique soutirée par les
 consommateurs finaux, et le verse immédiatement dans le fonds alimenté par le
-supplément.23
+supplément.24
 3 Si la réglementation de l’art. 38 LEne entraîne une modification des besoins finan-
 
 ciers d’au moins 0,05 centime/kWh, le DETEC soumet au Conseil fédéral une
@@ -1093,7 +1094,7 @@ l’art. 39, al. 3, LEne est déterminée en fonction du rendement.
 
 plément peut être demandé en vertu de l’art. 39, al. 3, 2e phrase, LEne sont énumérées à l’annexe 4. Le DETEC peut adapter ladite annexe.
 
-23
+24
 
 Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
 (RO 2019 913).
@@ -1238,31 +1239,28 @@ le supplément acquitté en conséquence.
 4 Outre les éléments de preuve et les documents visés aux al. 2 et 3, l’OFEN peut
 
 exiger d’autres preuves et documents.
-Art. 43
 
-Valeur ajoutée brute
-
-1 La valeur ajoutée brute doit être établie sur la base des comptes annuels soumis à
-
-un contrôle ordinaire des entreprises dans l’obligation de tenir une comptabilité et de
 17
 
 730.01
+Art. 4325
 
 Energie en général
 
-présenter des comptes conformément à l’art. 957, al. 1, du code des obligations
-(CO)24. Elle est calculée en vertu de l’annexe 5, ch. 1.
-2 Dans la mesure où il y a obligation de dresser des états financiers selon une norme
+Valeur ajoutée brute
 
-reconnue conformément à l’art. 962 CO, la valeur ajoutée brute doit être établie sur
-la base de ces comptes. Une attestation d’un expert-réviseur agréé en vertu de l’art. 4
-de la loi du 16 décembre 2005 sur la surveillance de la révision25 confirmant que la
-valeur ajoutée brute a été calculée correctement doit en outre être fournie.
-3 Les entreprises qui ne répondent pas aux exigences de la révision ordinaire selon
+1 La
 
-l’art. 727, al. 1, CO peuvent calculer la valeur ajoutée brute d’après les formulaires
-officiels de décompte de la taxe sur la valeur ajoutée de l’exercice plein conformément à l’annexe 5, ch. 2.
+valeur ajoutée brute doit être établie sur la base des comptes annuels de
+l’entreprise soumise à l’obligation de tenir une comptabilité et de présenter des
+comptes en vertu de l’art. 957, al. 1, du code des obligations (CO)26.
+
+2 Si l’entreprise est tenue de dresser des états financiers selon une norme reconnue
+
+en vertu de l’art. 962 CO, la valeur ajoutée brute doit être établie sur la base de ces
+comptes.
+3 La valeur ajoutée brute est calculée en vertu de l’annexe 5.
+
 Art. 44
 
 Coûts d’électricité, quantité d’électricité et supplément
@@ -1302,22 +1300,22 @@ Versement annuel
 1 Si l’OFEN approuve la demande de remboursement, il fixe le montant du rembour-
 
 sement en déduisant d’éventuels versements mensuels.
+2 En cas de remboursement partiel, le montant se calcule conformément à l’an-
 
-24
+nexe 6, ch. 1.
 25
+26
 
 18
 
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3465).
 RS 220
-RS 221.302
 
 730.01
 
 Energie. O
 
-2 En cas de remboursement partiel, le montant se calcule conformément à l’an-
-
-nexe 6, ch. 1.
 3 Le montant du remboursement n’est pas rémunéré.
 
 Art. 47
@@ -1382,15 +1380,16 @@ Recours à des tiers
 a.
 
 élaboration de la proposition de convention d’objectifs avec les consommateurs finaux;
+
+b.
+
+examen de la proposition de convention d’objectifs;
+
 19
 
 730.01
 
 Energie en général
-
-b.
-
-examen de la proposition de convention d’objectifs;
 
 c.
 
@@ -2009,7 +2008,7 @@ Décision
 
 1 L’OFEN statue dans un délai de trois mois après réception des demandes d’aides
 
-financières en faveur de projets individuels et sur les demandes relatives aux contributions globales. A titre exceptionnel, il peut prolonger ce délai de deux mois au
+financières en faveur de projets individuels et sur les demandes relatives aux contributions globales. À titre exceptionnel, il peut prolonger ce délai de deux mois au
 maximum.
 2 Il peut faire appel à des experts dans le cadre de l’examen des demandes.
 3 Il informe les cantons de la décision concernant les demandes d’aides financières
@@ -2025,7 +2024,7 @@ Art. 68
 1 Le DETEC est autorisé à conclure des traités internationaux de portée mineure au
 
 sens de l’art. 7a, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement
-et de l’administration26 en matière de coopération en recherche énergétique dans le
+et de l’administration27 en matière de coopération en recherche énergétique dans le
 cadre de l’Agence internationale de l’énergie et de l’Agence pour l’énergie nucléaire
 de l’Organisation de coopération et de développement économiques.
 2 Il peut déléguer cette compétence à l’OFEN et à l’Inspection fédérale de la sécurité
@@ -2036,7 +2035,7 @@ nucléaire.
 des garanties d’origine lors de la collaboration avec les autorités partenaires concernées, en particulier auprès de l’Association des organismes émetteurs (Association
 of Issuing Bodies, AIB).
 
-26
+27
 
 RS 172.010
 
@@ -2167,15 +2166,15 @@ Art. 75
 Présentation des comptes
 
 1 L’exercice comptable correspond à l’année civile.
-2 Les comptes annuels doivent être établis conformément aux dispositions du CO27
+2 Les comptes annuels doivent être établis conformément aux dispositions du CO28
 
 relatives à la comptabilité commerciale et à la présentation des comptes ainsi que
 conformément aux «Recommandations relatives à la présentation des comptes»
-(Swiss GAAP RPC)28 de la Fondation pour les recommandations relatives à la
+(Swiss GAAP RPC)29 de la Fondation pour les recommandations relatives à la
 présentation des comptes.
 
-27
 28
+29
 
 RS 220
 www.fer.ch
@@ -2218,7 +2217,7 @@ marquage de l’électricité pour les contrats pluriannuels conclus avant le
 1er novembre 2017 peut être effectué jusqu’à l’année de livraison 2020, conformément à l’ancien droit.
 3 Le mix du fournisseur peut être publié selon la règle fixée à l’art. 4, al. 3, jusqu’à
 
-fin 2019 pour l’année de livraison 2018.29
+fin 2019 pour l’année de livraison 2018.30
 Art. 80
 
 Disposition transitoire concernant le remboursement du supplément
@@ -2233,7 +2232,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2018.
 
-29
+30
 
 30
 
@@ -2417,7 +2416,7 @@ ch. 3 de l’ordonnance du 1er novembre 2017 sur l’encouragement de la
 
 Energie en général
 
-production d’électricité issue d’énergies renouvelables30 seront remplies.
+production d’électricité issue d’énergies renouvelables31 seront remplies.
 4.2
 
 Demande
@@ -2451,7 +2450,7 @@ indépendant, en particulier pour l’évaluation des composantes géoscientifiq
 
 Le groupe d’experts examine et évalue la demande sur la base des renseignements fournis conformément au ch. 4.2 et notamment:
 
-30
+31
 
 34
 
@@ -2544,8 +2543,8 @@ d’implantation, au plus tard six mois après leur relevé, les géodonnées co
 
 5.2
 
-swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation31 et de l’ordonnance du
-21 mai 2008 sur la géologie nationale32; les cantons d’implantation peuvent
+swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation32 et de l’ordonnance du
+21 mai 2008 sur la géologie nationale33; les cantons d’implantation peuvent
 le faire conformément à leur propre réglementation cantonale.
 
 5.3
@@ -2553,8 +2552,8 @@ le faire conformément à leur propre réglementation cantonale.
 Il met les géodonnées primaires et les géodonnées primaires traitées à la
 disposition du public au plus tard 24 mois après l’achèvement de la prospection et dans les 12 mois suivant l’achèvement de l’exploration.
 
-31
 32
+33
 
 36
 
@@ -2574,7 +2573,7 @@ Exigences minimales
 Les garanties pour la géothermie peuvent seulement être accordées si
 l’installation planifiée satisfait vraisemblablement aux exigences minimales
 de l’annexe 1.4, ch. 3, de l’ordonnance du 1er novembre 2017 sur
-l’encouragement de la production d’électricité issue d’énergies renouvelables33.
+l’encouragement de la production d’électricité issue d’énergies renouvelables34.
 
 2
 
@@ -2606,7 +2605,7 @@ Les coûts survenant dans le cadre de démarches administratives dans le
 contexte de la recherche de ressources géothermiques et de la réalisation
 d’installations géothermiques ne sont pas imputables.
 
-33
+34
 
 RS 730.03
 
@@ -2749,7 +2748,7 @@ entrées et sorties de trésorerie escomptées.
 
 Les intérêts du capital calculés s’obtiennent en multipliant le capital nécessaire à l’exploitation par le taux d’intérêt calculé, conformément à l’art. 66
 de l’ordonnance du 1er novembre 2017 sur l’encouragement de la production
-d’électricité issue d’énergies renouvelables34.
+d’électricité issue d’énergies renouvelables35.
 
 4
 
@@ -2762,17 +2761,17 @@ d’implantation, au plus tard six mois après leur relevé, les géodonnées co
 
 4.2
 
-swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation35 et de l’ordonnance du
-21 mai 2008 sur la géologie nationale36; les cantons d’implantation peuvent
+swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation36 et de l’ordonnance du
+21 mai 2008 sur la géologie nationale37; les cantons d’implantation peuvent
 le faire conformément à leur propre réglementation cantonale.
 
 4.3
 
 Lorsque la garantie pour la géothermie est payée, swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public.
 
-34
 35
 36
+37
 
 40
 
@@ -2822,12 +2821,12 @@ c. de planifications de mesures d’assainissement se révélant disproportionn�
 Critères d’évaluation de la demande
 L’autorité cantonale compétente et l’OFEV évaluent la demande en fonction
 des critères suivants:
-a. le respect des exigences selon les art. 39a et 43a LEaux37 et selon
-l’art. 10 LFSP38;
+a. le respect des exigences selon les art. 39a et 43a LEaux38 et selon
+l’art. 10 LFSP39;
 b. le caractère économique des mesures.
 
-37
 38
+39
 
 RS 814.20
 RS 923.0
@@ -2901,7 +2900,7 @@ Free Electron Laser (SwissFEL)
 
 1.2
 
-Grandes installations de recherche de l’Ecole polytechnique fédérale de
+Grandes installations de recherche de l’École polytechnique fédérale de
 Lausanne
 TCV Tokamak (Tokamak à Configuration Variable)
 
@@ -2911,16 +2910,16 @@ TCV Tokamak (Tokamak à Configuration Variable)
 
 Energie en général
 
-Annexe 5
+Annexe 540
 (art. 43, al. 1 et 3)
 
 Calcul de la valeur ajoutée brute
-1
+Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire
+selon l’art. 727, al. 1, CO41 (art. 43, al. 1), la valeur ajoutée brute est calculée
+comme suit:
+a.
 
-Calcul de la valeur ajoutée brute en cas de révision ordinaire
-Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO39 (art. 43, al. 1), la valeur ajoutée brute est
-calculée comme suit:
-a. Selon l’approche de la production:
+Selon l’approche de la production:
 +
 –
 
@@ -2933,8 +2932,12 @@ diminutions de produits
 produit net des livraisons et services
 
 + prestations propres activées
-+/– variation des stocks de produits finis et semi-finis, ainsi que des livraisons et prestations non facturées
++/– variation des stocks de produits finis et semi-finis, ainsi que des
+livraisons et prestations non facturées
 + autres recettes d’exploitation
+
+b.
+
 =
 
 valeur de production brute
@@ -2949,10 +2952,7 @@ autres charges d’exploitation
 
 valeur ajoutée brute
 
-b.
-
 Selon l’approche des revenus (compte de contrôle):
-
 +/– résultat annuel
 + frais de personnel
 + amortissements
@@ -2961,113 +2961,16 @@ Selon l’approche des revenus (compte de contrôle):
 +/– impôts
 =
 
-39
+40
+41
 
 44
 
-RS 220
-
 valeur ajoutée brute
 
-730.01
-
-Energie. O
-
-2
-
-Calcul de la valeur ajoutée brute en cas de révision restreinte et
-d’opting-out (il est renoncé à toute révision)
-
-2.1
-
-Dans le cas des entreprises qui ne répondent pas aux exigences de la révision
-ordinaire selon l’art. 727, al. 1, CO (art. 43, al. 3), la valeur ajoutée brute est
-calculée comme suit:
-a. En cas de décompte avec déduction de l’impôt préalable (méthode effective):
-–
-=
-+
-+
-+
-+
-–
-
-chiffre d’affaires brut
-taxe sur la valeur ajoutée
-chiffre d’affaires net
-prestations préalables (impôt préalable déductible ÷ taux normal)
-prestations de services acquises à l’étranger
-importations de marchandises de l’étranger
-subventions
-dons, dividendes, dommages et intérêts
-investissements (base: comptes annuels)
-
-=
-
-total des prestations préalables sans les investissements
-
-–
-
-chiffre d’affaires net
-total des prestations préalables sans les investissements
-
-=
-
-valeur ajoutée brute (approximation)
-
-b.
-
-En cas de décompte avec taxation nette:
-
-+
-
-chiffre d’affaires brut
-chiffre d’affaires brut · part du chiffre d’affaires taux 1 de la dette
-fiscale nette · (taux normal – taux 1 de la dette fiscale nette)
-chiffre d’affaires brut · part du chiffre d’affaires taux 2 de la dette
-fiscale nette · (taux normal – taux 2 de la dette fiscale nette)
-
-=
-
-impôt préalable théorique
-
-+
-+
-+
-+
-–
-
-prestations préalables (impôt préalable théorique ÷ taux normal)
-prestations de services acquises à l’étranger
-importations de marchandises de l’étranger
-subventions
-dons, dividendes, dommages et intérêts
-investissements (base: comptes annuels)
-
-=
-
-total des prestations préalables sans les investissements
-
-–
-
-chiffre d’affaires brut
-total des prestations préalables sans investissements
-
-=
-
-valeur ajoutée brute (approximation)
-
-45
-
-730.01
-2.2
-
-46
-
-Energie en général
-
-Les taux applicables à l’exercice pour lequel le remboursement est demandé
-sont déterminants pour la taxe sur la valeur ajoutée comme pour la dette fiscale nette.
+Nouvelle teneur selon le ch. II de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3465).
+RS 220
 
 730.01
 
@@ -3108,7 +3011,7 @@ En cas de remboursement intégral conformément à l’art. 39, al. 1, de la loi
 le taux de remboursement est de 100 %. En cas de remboursement partiel
 conformément à l’art. 39, al. 2, de la loi, le taux de remboursement ressortant du ch. 1 est déterminant.
 
-47
+45
 
 730.01
 
@@ -3119,16 +3022,16 @@ Annexe 7
 
 Abrogation et modification d’autres actes législatifs
 I
-L’ordonnance du 7 décembre 1998 sur l’énergie40 est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’énergie42 est abrogée.
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…41
+…43
 
-40
+42
 
-41
+43
 
-48
+46
 
 [RO 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 ch. II 4889 annexe 2 ch 2,
 2007 4477 ch. IV 19 4525 ch. II 4, 2008 1223 annexe ch. 2, 2009 3473, 2010 809 6125
