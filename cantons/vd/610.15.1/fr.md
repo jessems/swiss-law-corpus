@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "610.15.1"
 title: "RÈGLEMENT d'application de la loi du 22 février 2005 sur les subventions"
 lang: "fr"
-version: "2018-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a7b0e370-2ea8-4ad6-abde-ed6211678d6b/html"
+version: "2020-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/610.15.1?id=397495b7-df09-43c2-a14f-2ebbf0e1cc8b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24075"
 format: "portal-html"
 ---
@@ -50,7 +50,7 @@ arrête
 <sup>1</sup> Lorsque la subvention fait l'objet d'une convention de subventionnement, celle-ci contient les éléments suivants :
 
 - a. objet et but de la subvention;
-- b. bases légales avec, le cas échéant, les exceptions à la loi sur les subventions;
+- b. bases légales avec, le cas échéant, les exceptions à la loi sur les subventions[^1];
 - c. montant global de la subvention, et le cas échéant annuel (avec la réserve quant à l'approbation du budget par les autorités compétentes);
 - d. bases et modalités de calcul des subventions;
 - e. forme sous laquelle la subvention sera versée (argent, contre-prestation, prestation en nature, etc.);
@@ -100,7 +100,7 @@ arrête
 
 ###### Art. 9 Tenue de la comptabilité et révision des comptes du bénéficiaire (art. 17 LSubv)[^4]
 
-<sup>1</sup> Tout bénéficiaire d'une subvention supérieure à 100'000 francs par an est soumis aux règles en matière de tenue de comptabilité et de présentation des comptes applicables en vertu de l'article 957, alinéa 1 du Code des obligations. Il doit soumettre ses comptes annuels au contrôle ordinaire ou restreint d'un organe de révision agréé.
+<sup>1</sup> Tout bénéficiaire d'une subvention supérieure à 100'000 francs par an est soumis aux règles en matière de tenue de comptabilité et de présentation des comptes applicables en vertu de l'article 957, alinéa 1 du Code des obligations[^5]. Il doit soumettre ses comptes annuels au contrôle ordinaire ou restreint d'un organe de révision agréé.
 
 <sup>2</sup> Les dispositions légales prescrivant au bénéficiaire l'obligation de se doter d'un organe de révision ou de respecter des règles comptables spécifiques sont expressément réservées.
 
@@ -108,7 +108,17 @@ arrête
 
 <sup>4</sup> Les honoraires de l'organe de révision et les coûts de tenue de la comptabilité sont à la charge du bénéficiaire.
 
-<sup>5</sup> Le versement de la subvention ne peut être effectué que lorsque le bénéficiaire désigne l'organe de révision aux conditions posées par la loi sur les subventions ou le présent règlement.
+<sup>5</sup> Le versement de la subvention ne peut être effectué que lorsque le bénéficiaire désigne l'organe de révision aux conditions posées par la loi sur les subventions[^1] ou le présent règlement.
+
+###### Art. 9a Conflit d'intérêts, sous-traitance, délégation de tâches (art. 17 et 19 LSubv)[^6]
+
+<sup>1</sup> L'autorité compétente requiert du bénéficiaire d'une subvention :
+
+- a. de mettre en place des procédures d'annonce des conflits d'intérêts existants ;
+- b. de lui communiquer les conflits d'intérêts annoncés ;
+- c. de la renseigner sur le recours à un ou plusieurs tiers pour fournir des prestations relevant de la sous-traitance ou de la délégation de tâches subventionnées.
+
+<sup>2</sup> L'autorité compétente formalise ces exigences dans la décision d'octroi ou la convention de subventionnement en tenant compte de la forme juridique du bénéficiaire. Elle peut y déroger en tout ou en partie dans les cas de minime importance compte tenu de la nature, du montant, du type et des caractéristiques de la subvention.
 
 ###### Art. 10 Inventaire (art. 9 Lsubv)
 
@@ -126,11 +136,11 @@ arrête
 
 <sup>3</sup> Les directives du Conseil d'Etat peuvent préciser les règles applicables à la tenue de l'inventaire.
 
-<sup>4</sup> L'inventaire est consolidé au niveau départemental avant d'être transmis au département en charge des finances pour consolidation au sein de l'Etat de Vaud. A cette fin, l'autorité compétente est tenue de communiquer au département en charge des finances toute indication utile.
+<sup>4</sup> L'inventaire est consolidé au niveau départemental avant d'être transmis au département en charge des finances[^7] pour consolidation au sein de l'Etat de Vaud. A cette fin, l'autorité compétente est tenue de communiquer au département en charge des finances toute indication utile.
 
 ###### Art. 11 Examen des subventions (art. 28 Lsubv)
 
-<sup>1</sup> Les subventions sont examinées selon le plan adopté par le Conseil d'Etat, sur proposition du département en charge des finances.
+<sup>1</sup> Les subventions sont examinées selon le plan adopté par le Conseil d'Etat, sur proposition du département en charge des finances[^7].
 
 <sup>2</sup> Ce plan contient notamment la liste des subventions soumises à l'examen, les critères de ce dernier ainsi que les échéances applicables.
 
@@ -140,13 +150,13 @@ arrête
 
 <sup>1</sup> Les départements sont chargés de déterminer, pour chaque subvention soumise à examen, l'entité la mieux à même d'assumer un examen de qualité, propre à satisfaire aux exigences requises par le plan et, lorsqu'il s'agit d'une entité interne, en fonction des ressources et des compétences qui peuvent entrer en ligne de compte pour procéder à cet exercice.
 
-<sup>2</sup> Les départements consolident le résultat des examens dans un rapport à l'attention du département en charge des finances.
+<sup>2</sup> Les départements consolident le résultat des examens dans un rapport à l'attention du département en charge des finances[^7].
 
 ###### Art. 13 c) rapport annuel adopté par le Conseil d'Etat
 
 <sup>1</sup> L'examen des subventions fait l'objet d'un rapport annuel adopté par le Conseil d'Etat.
 
-<sup>2</sup> Ce rapport est consolidé par le département en charges des finances sur la base des rapports départementaux. Il est transmis au Conseil d'Etat, pour adoption.
+<sup>2</sup> Ce rapport est consolidé par le département en charges des finances[^7] sur la base des rapports départementaux. Il est transmis au Conseil d'Etat, pour adoption.
 
 <sup>3</sup> Ce rapport permet au Conseil d'Etat d'identifier, le cas échéant, les propositions de modifications légales nécessaires à adapter ou à supprimer les subventions qui ne répondent pas aux critères posés à l'article 28, alinéa 1 Lsubv[^1] . Ces propositions de modifications légales sont soumises pour préavis au département concerné par la subvention, avant l'adoption du rapport par le Conseil d'Etat.
 
@@ -156,7 +166,7 @@ arrête
 
 ###### Art. 14 Taux d'intérêt (art. 29 Lsubv)
 
-<sup>1</sup> Le taux d'intérêt au sens de l'article 29 de la loi sur les subventions[^1] correspond au taux d'intérêt moratoire fixé dans le règlement concernant la perception des contributions[^5] du 1er janvier de chaque année.
+<sup>1</sup> Le taux d'intérêt au sens de l'article 29 de la loi sur les subventions[^1] correspond au taux d'intérêt moratoire fixé dans le règlement concernant la perception des contributions[^8] du 1er janvier de chaque année.
 
 # Chapitre V Entrée en vigueur
 
@@ -172,6 +182,7 @@ arrête
 [^2]: Historique: Modif. 2 du 20.06.2018 (Modification Al. 2; entrée en vigueur au 01.07.2018)
 [^3]: Loi du 20.09.2005 sur les finances (BLV 610.11)
 [^4]: Historique: Modif. 1 du 12.10.2016 (Modification Al. t,1-4; entrée en vigueur au 01.01.2017)
-[^5]: Règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
-[^6]: Voir l'organigramme de l'Etat de Vaud
-[^7]: Code des obligations du 30 mars 1911, RS 220
+[^5]: Code des obligations du 30 mars 1911, RS 220
+[^6]: Historique: Modif. 3 du 18.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-2; entrée en vigueur au 01.01.2020; Introduction Art. 9a; entrée en vigueur au 01.01.2020)
+[^7]: Voir l'organigramme de l'Etat de Vaud
+[^8]: Règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
