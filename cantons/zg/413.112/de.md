@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.112"
 title: "Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/112493/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/112495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20847"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Ausführungsbestimmungen 2 zum Einführungsgesetz
 Berufsbildung (Regelung des Qualifikationsverfahrens)
-Vom 30. Mai 2008 (Stand 1. August 2016)
+Vom 30. Mai 2008 (Stand 1. Januar 2020)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August
@@ -27,15 +27,22 @@ Prüfungstermin
 Die Abschlussprüfungen werden jährlich einmal im Zeitraum Mai–Juli
 durchgeführt.
 § 2
-Weiterbildung nach der Anlehre
 1
-Über die Zulassung von Absolventinnen und Absolventen einer Anlehre
-zum praktischen Teil einer Abschlussprüfung entscheidet das Amt für Berufsbildung (nachstehend Amt genannt).
+…*
+
+Weiterbildung nach der Anlehre
+
 § 3
 Prüfungsinformationen
 1
 Das Amt stellt die Prüfungsinformationen zusammen mit den erforderlichen Weisungen rechtzeitig den Kandidatinnen und Kandidaten, den Lehrbetrieben, Expertinnen und Experten sowie den Berufsfachschulen zu.
-
+§ 4
+Krankheit und Unfall
+1
+Lernende, die wegen Krankheit, Unfall oder aus anderen wichtigen Gründen nicht an der Prüfung teilnehmen können, haben dies unverzüglich der
+Prüfungsleitung zumelden. Bei Krankheit oder Unfall ist ein Arztzeugnis
+einzureichen. Die Lernende oder der Lernende hat sich zu Beginn der Prüfung zu entscheiden, ob sie bzw. er diese aus gesundheitlichen Gründen
+ohne Vorbehalte ablegen kann. Plötzliche Erkrankungen während einer Prüfung können nicht berücksichtigt werden.
 1)
 
 BGS 413.11
@@ -45,14 +52,6 @@ GS 29, 763
 1
 
 413.112
-§ 4
-Krankheit und Unfall
-1
-Lernende, die wegen Krankheit, Unfall oder aus anderen wichtigen Gründen nicht an der Prüfung teilnehmen können, haben dies unverzüglich der
-Prüfungsleitung zumelden. Bei Krankheit oder Unfall ist ein Arztzeugnis
-einzureichen. Die Lernende oder der Lernende hat sich zu Beginn der Prüfung zu entscheiden, ob sie bzw. er diese aus gesundheitlichen Gründen ohne
-Vorbehalte ablegen kann. Plötzliche Erkrankungen während einer Prüfung
-können nicht berücksichtigt werden.
 § 5
 Aufteilung der Abschlussprüfung
 1
@@ -62,10 +61,10 @@ Behinderung
 1
 Behinderungen oder Lern- und Leistungsschwierigkeiten von Lernenden
 sind bei Beginn der beruflichen Grundbildung von der Berufsfachschule zu
-erfassen. Sie hat ein Journal der Fördermassnahmen zu führen. Gesuche um
-Berücksichtigung einer Behinderung im Sinn von Art. 35 Abs. 3 der Verordnung über die Berufsbildung (BBV) 1) sind dem Amt zusammen mit der
-Prüfungsanmeldung unter Beilage von Arztzeugnissen bzw. Gutachten sowie dem Journal der Fördermassnahmen einzureichen. Eine nachträglich
-geltend gemachte Behinderung wird als Grund für eine Prüfungserleichterung nicht anerkannt.
+erfassen. Die Lernenden haben ein Journal der Fördermassnahmen zu führen. Gesuche um Berücksichtigung einer Behinderung im Sinn von
+Art. 35 Abs. 3 der Verordnung über die Berufsbildung (BBV) 1) sind dem
+Amt zusammen mit der Prüfungsanmeldung unter Beilage von Arztzeugnissen bzw. Gutachten sowie dem Journal der Fördermassnahmen einzureichen. Eine nachträglich geltend gemachte Behinderung wird als Grund für
+einen Nachteilsausgleich nicht anerkannt. *
 § 7
 Fernbleiben
 1
@@ -78,14 +77,6 @@ In Fällen von leichten Verschulden kann die Prüfungsleitung auf schriftliches 
 Die Kosten der Nachprüfung sind von der lernenden Person zu tragen. Der
 Nachprüfungstermin wird von der Prüfungsleitung festgelegt. Das Fähigkeitszeugnis wird frühestens nach dem ordentlichen Ende der beruflichen
 Grundbildung ausgehändigt.
-
-1)
-
-2
-
-SR 412.101
-
-413.112
 § 8
 Sammelprüfung
 1
@@ -94,6 +85,14 @@ Kandidatinnen und Kandidaten werden die praktischen Arbeiten im Rahmen
 von Einzel- oder Sammelprüfungen durchgeführt. Sammelprüfungen sind
 anzustreben und sollen überall dort durchgeführt werden, wo durch zweckmässige Räumlichkeiten und Betriebseinrichtungen sowie eine genügende
 Anzahl von Fachexpertinnen und -experten eine einwandfreie Durchführung gewährleistet ist.
+
+1)
+
+2
+
+SR 412.101
+
+413.112
 § 9
 Prüfungsprotokoll
 1
@@ -117,14 +116,14 @@ Anerkennung
 1
 Für Kandidatinnen und Kandidaten, welche die Abschlussprüfung mit vorzüglichen Leistungen bestehen, kann das Amt eine kantonale Anerkennung
 verleihen. Es setzt die Kriterien fest.
-
-3
-
-413.112
 § 13
 Lehrabschlussfeier
 1
 Das Amt ist für die Organisation der jährlichen Abschlussfeier verantwortlich. Es kann die Durchführung der Feier delegieren.
+
+3
+
+413.112
 § 14
 Prüfungsarbeiten
 1
@@ -161,15 +160,15 @@ Qualifikationsbereich, welcher Position oder Unterposition die Leistungen
 der Kandidatin bzw. des Kandidaten mit der Note 1.0 erfasst wird, wenn
 diese bzw. dieser unerlaubte Hilfsmittel benützt, fremde Hilfe beansprucht
 oder in anderer Weise gegen die Prüfungsordnung verstösst.
+2
+Die Kandidatin oder der Kandidat, die bzw. der erheblich stört oder die
+vorgeschriebenen Prüfungszeiten grundlos nicht einhält, kann von der Expertin bzw. vom Experten unter Meldung an die Prüfungsleitung weggewiesen werden.
 
 4
 
 413.112
-2
-
-Die Kandidatin oder der Kandidat, die bzw. der erheblich stört oder die
-vorgeschriebenen Prüfungszeiten grundlos nicht einhält, kann von der Expertin bzw. vom Experten unter Meldung an die Prüfungsleitung weggewiesen werden.
 3
+
 Wird der Verstoss gegen die Prüfungsordnung erst nachträglich erkannt,
 kann das Amt das Fähigkeitszeugnis zurückfordern bzw. allenfalls ungültig
 erklären.
@@ -204,10 +203,6 @@ Entschädigungen
 1
 Die Entschädigung der Prüfungsexpertinnen und -experten werden vom
 Regierungsrat festgelegt. Berufsfachschul-Lehrpersonen, die im Rahmen ihres Arbeitspensums tätig sind, haben keinen Anspruch auf Entschädigung.
-
-5
-
-413.112
 § 21
 Materialkosten
 1
@@ -215,6 +210,14 @@ Das der Kandidatin oder dem Kandidaten von der Prüfungsorganisation
 zur Verfügung gestellte Prüfungsmaterial wird den Lehrbetrieben in Rechnung gestellt, sofern ein Betrag von Fr. 20.– überschritten wird. *
 2
 Personen ohne Lehrvertrag werden die Materialkosten gemäss Abs. 1 direkt in Rechnung gestellt.
+5
+
+413.112
+3
+
+Wenn die Administration von Qualifikationsverfahren über elektronische
+Plattformen abgewickelt wird, übernimmt das Amt die entsprechenden
+Kosten. *
 § 21a *
 Mietkosten
 1
@@ -240,26 +243,19 @@ kann das Amt den Entzug der Bildungsbewilligung einleiten.
 Über Dispensationen oder andere Massnahmen bei fehlenden Noten für
 die Bildung in der beruflichen Praxis oder für die überbetrieblichen Kurse
 entscheidet das Amt.
-§ 25
-Aufhebung bisherigen Rechts
-1
-Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung vom 31.
-Dezember 20012) aufgehoben.
+§ 25 *
+
+…
+
+§ 26 *
+
+…
+
 1)
-2)
 
 6
 
 SR 412.101.241
-GS 27, 327
-
-413.112
-§ 26
-Inkrafttreten
-1
-Diese Ausführungsbestimmungen treten am 1. Juni 2008 in Kraft.
-
-7
 
 413.112
 
@@ -268,55 +264,105 @@ Beschluss
 30.05.2008
 28.05.2015
 28.05.2015
-
-8
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
 
 Inkrafttreten
 01.06.2008
 01.08.2016
 01.08.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
 § 21 Abs. 1
 § 21a
+§ 2 Abs. 1
+§ 6 Abs. 1
+§ 21 Abs. 3
+§ 25
+§ 26
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 29, 763
 GS 2015/023
 GS 2015/023
+GS 2019/065
+GS 2019/065
+GS 2019/065
+GS 2019/065
+GS 2019/065
+
+7
 
 413.112
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 2 Abs. 1
+§ 6 Abs. 1
 § 21 Abs. 1
+§ 21 Abs. 3
 § 21a
+§ 25
+§ 26
+
+8
 
 Beschluss
 30.05.2008
+28.11.2019
+28.11.2019
 28.05.2015
+28.11.2019
 28.05.2015
+28.11.2019
+28.11.2019
 
 Inkrafttreten
 01.06.2008
+01.01.2020
+01.01.2020
 01.08.2016
+01.01.2020
 01.08.2016
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
 geändert
 eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 29, 763
+GS 2019/065
+GS 2019/065
 GS 2015/023
+GS 2019/065
 GS 2015/023
-
-9
+GS 2019/065
+GS 2019/065
