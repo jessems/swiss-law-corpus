@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordinanza del 20 ottobre 2010 sul controllo del latte (OCL)"
 short: "OCL"
 lang: "it"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20180601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20180601-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul controllo del latte
 916.351.0
 
 (OCL)
-del 20 ottobre 2010 (Stato 1° giugno 2018)
+del 20 ottobre 2010 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3 e 37 capoverso 1 della legge del 9 ottobre 19921
@@ -266,35 +266,37 @@ Laboratorio nazionale di riferimento
 zione federale di ricerche Agroscope.
 2 Il laboratorio nazionale di riferimento ha i seguenti compiti:
 
+a.
+
 10
 11
 
 12
+
 13
 
 4
 
-a.
-
 propone all’USAV i metodi di controllo ufficiali;
-
-b.
-
-svolge i test di idoneità per i laboratori di prova di cui all’articolo 11;
 
 Nuovo testo giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della
 sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
 Nuova espr. giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della
 sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
 Di detta mod. è tenuto conto in tutto il presente testo.
-Il testo di questa norma può essere richiesto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Il testo di questa norma può essere consultato gratuitamente od ottenuto a pagamento
+presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 RS 946.512
 
 Controllo del latte. O
 
-c.
-
 916.351.0
+
+b.
+
+svolge i test di idoneità per i laboratori di prova di cui all’articolo 11;
+
+c.
 
 assicura il coordinamento tra i laboratori di prova e il laboratorio di riferimento dell'Unione europea.
 
@@ -329,16 +331,19 @@ i controlli i Cantoni possono avvalersi di organi di controllo accreditati
 secondo la norma europea ISO/IEC 1702015 «Criteri generali per il funzionamento
 dei vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza
 del 17 giugno 199616 sull’accreditamento e sulla designazione.17
-5 La frequenza e il coordinamento dei controlli sono disciplinati dall’ordinanza del
+5 La
+
+frequenza e il coordinamento dei controlli sono retti dall’ordinanza del
 16 dicembre 201618 sul piano di controllo nazionale della catena alimentare e degli
-oggetti d’uso e nell’ordinanza del 23 ottobre 201319 sul coordinamento dei controlli
+oggetti d’uso e dall’ordinanza del 31 ottobre 201819 sul coordinamento dei controlli
 delle aziende agricole.20
+
 6 Le competenti autorità cantonali provvedono affinché i dati relativi ai controlli
 
 vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi dell’articolo 165d della legge del 29 aprile 1998 sull’agricoltura.21
-
 14
 15
+
 16
 17
 18
@@ -347,15 +352,15 @@ vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi d
 21
 
 RS 946.512
-Il testo di questa norma può essere richiesto al Centro svizzero d’informazione sulle
-regole tecniche (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
+Il testo di questa norma può essere consultato gratuitamente od ottenuto a pagamento
+presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 RS 946.512
 Nuovo testo giusta il n. 8 dell’all. 2 all’O del 26 ott. 2011 sul coordinamento dei controlli,
 in vigore dal 1° gen. 2012 (RU 2011 5297).
 RS 817.032
 RS 910.15
-Nuovo testo giusta il n. 7 dell’all. 3 all’O del 16 dic. 2016 sul piano di controllo nazionale
-della catena alimentare e degli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 339).
+Nuovo testo giusta il n. 6 dell’all. 2 all’O del 31 ott. 2018 sul coordinamento dei controlli
+delle aziende agricole, in vigore dal 1° gen. 2020 (RU 2018 4171).
 Introdotto dal n. 4 dell’all. 3 all’O del 23 ott. 2013 sul coordinamento dei controlli delle
 aziende agricole, in vigore dal 1° gen. 2014 (RU 2013 3867).
 
