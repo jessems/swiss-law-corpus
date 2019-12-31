@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/5491/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/6305/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la santé
 
 (LSan)
 
-du 16.11.1999 (version entrée en vigueur le 01.01.2018)
+du 16.11.1999 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -306,6 +306,18 @@ Décrète:
 <sup>1</sup> L'Etat encourage les mesures nécessaires pour prévenir l'extension de maladies qui, en termes de morbidité et de mortalité, ont des conséquences sociales et économiques importantes ainsi que les mesures nécessaires pour limiter les effets néfastes sur la santé et l'autonomie des personnes concernées. Il encourage notamment les habitudes et les conditions de vie qui permettent de prévenir ou de limiter ces maladies.
 
 <sup>2</sup> Il soutient en particulier les mesures d'information concernant ces maladies.
+
+###### Art. 32a Registre des tumeurs
+
+<sup>1</sup> L'enregistrement des maladies oncologiques est régi par le droit fédéral ainsi que par les dispositions pertinentes de la législation cantonale sur la protection des données.
+
+<sup>2</sup> Le Conseil d'Etat désigne l'exploitant ou l'exploitante du registre cantonal des tumeurs. La gestion, le financement et la surveillance du registre sont réglés dans un mandat de prestations.
+
+<sup>3</sup> Le registre est autorisé à communiquer aux programmes cantonaux de dépistage précoce les données nécessaires à l'assurance qualité avec le numéro AVS.
+
+<sup>4</sup> Le Conseil d'Etat peut prévoir la collecte de données supplémentaires à celles qui sont prévues par le droit fédéral. A cette fin, il peut notamment autoriser des professionnels et institutions soumis au secret professionnel à communiquer de telles données au registre.
+
+<sup>5</sup> En dérogation à l'article 17a de la loi du 23 mai 1986 sur le contrôle des habitants, le registre peut bénéficier d'un accès direct, par le biais d'une procédure d'appel, à la plate-forme informatique contenant les données des registres des habitants.
 
 ###### Art. 33 Santé mentale
 
@@ -1270,10 +1282,10 @@ BL/AGS 1999 f 430 / d 439
 | 16.11.1999 | Acte | acte de base | 01.01.2001 | BL/AGS 1999 f 430 / d 439 |
 | 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 9 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 10 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 15 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 71 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 9 | modifié | 01.01.2003 | 2002_120 (d) |
 | 27.06.2006 | Art. 105 | modifié | 01.01.2007 | 2006_060 |
 | 05.10.2006 | Art. 20 | modifié | 01.01.2008 | 2006_116 |
 | 05.10.2006 | Art. 41a | introduit | 01.01.2008 | 2006_116 |
@@ -1351,6 +1363,7 @@ BL/AGS 1999 f 430 / d 439
 | 08.05.2009 | Art. 100 | modifié | 01.04.2010 | 2009_051 |
 | 08.05.2009 | Art. 100a | introduit | 01.04.2010 | 2009_051 |
 | 08.05.2009 | Art. 107 | modifié | 01.04.2010 | 2009_051 |
+| 08.05.2009 | Section 7 | modifié | 01.04.2010 | 2009_051 |
 | 08.05.2009 | Art. 109 | modifié | 01.04.2010 | 2009_051 |
 | 08.05.2009 | Art. 110 | modifié | 01.04.2010 | 2009_051 |
 | 08.05.2009 | Art. 111 | modifié | 01.04.2010 | 2009_051 |
@@ -1379,9 +1392,10 @@ BL/AGS 1999 f 430 / d 439
 | 08.05.2009 | Section 9a | introduit | 01.04.2010 | 2009_051 |
 | 08.05.2009 | Art. 129 | modifié | 01.04.2010 | 2009_051 |
 | 08.05.2009 | Art. 129a | introduit | 01.04.2010 | 2009_051 |
-| 08.05.2009 | Section 7 | modifié | 01.04.2010 | 2009_051 (f) |
 | 31.05.2010 | Art. 128 | modifié | 01.01.2011 | 2010_066 |
 | 27.09.2011 | Art. 30 | modifié | 01.10.2011 | 2011_090 |
+| 15.06.2012 | Art. 43a | modifié | 01.01.2013 | 2012_052 |
+| 15.06.2012 | Art. 48 | modifié | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 49 | modifié | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 50 | abrogé | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 51 | abrogé | 01.01.2013 | 2012_052 |
@@ -1392,8 +1406,6 @@ BL/AGS 1999 f 430 / d 439
 | 15.06.2012 | Art. 67 | modifié | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 68 | modifié | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 127h | abrogé | 01.01.2013 | 2012_052 |
-| 15.06.2012 | Art. 43a | modifié | 01.01.2013 | 2012_052 (d) |
-| 15.06.2012 | Art. 48 | modifié | 01.01.2013 | 2012_052 (d) |
 | 10.10.2012 | Art. 35a | modifié | 01.01.2013 | 2012_096 |
 | 09.10.2013 | Art. 6 | modifié | 01.03.2014 | 2013_106 |
 | 07.10.2016 | Art. 53 | modifié | 01.01.2018 | 2016_127 |
@@ -1401,6 +1413,7 @@ BL/AGS 1999 f 430 / d 439
 | 16.11.2017 | Art. 10a | introduit | 01.01.2018 | 2017_098 |
 | 16.11.2017 | Art. 11 | modifié | 01.01.2018 | 2017_098 |
 | 16.11.2017 | Art. 32 | modifié | 01.01.2018 | 2017_098 |
+| 16.11.2017 | Art. 32a | introduit | 01.01.2020 | 2017_098 |
 | 16.11.2017 | Art. 57 | modifié | 01.01.2018 | 2017_098 |
 | 16.11.2017 | Art. 59 | modifié | 01.01.2018 | 2017_098 |
 | 16.11.2017 | Art. 66 | modifié | 01.01.2018 | 2017_098 |
@@ -1436,11 +1449,11 @@ BL/AGS 1999 f 430 / d 439
 | 16.11.2017 | Art. 129a | modifié | 01.01.2018 | 2017_098 |
 | 16.11.2017 | Art. 130 | abrogé | 01.01.2018 | 2017_098 |
 | 16.11.2017 | Art. 131 | abrogé | 01.01.2018 | 2017_098 |
+| 30.03.2018 | Art. 86 | modifié | 01.01.2018 | 2017_098a |
+| 30.03.2018 | Art. 87 | modifié | 01.01.2018 | 2017_098a |
+| 30.03.2018 | Art. 94 | modifié | 01.01.2018 | 2017_098a |
 | 30.03.2018 | Art. 98 | modifié | 01.01.2018 | 2017_098a |
-| 30.03.2018 | Art. 86 | modifié | 01.01.2018 | 2017_098a (d) |
-| 30.03.2018 | Art. 87 | modifié | 01.01.2018 | 2017_098a (d) |
-| 30.03.2018 | Art. 94 | modifié | 01.01.2018 | 2017_098a (d) |
-| 30.03.2018 | Art. 105 | modifié | 01.01.2018 | 2017_098a (f) |
+| 30.03.2018 | Art. 105 | modifié | 01.01.2018 | 2017_098a |
 
 # Tableau des modifications – Par article
 
@@ -1457,7 +1470,7 @@ BL/AGS 1999 f 430 / d 439
 | Art. 7 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 7 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 8 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
-| Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 10a | introduit | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 11 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
@@ -1473,6 +1486,7 @@ BL/AGS 1999 f 430 / d 439
 | Art. 23 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 30 | modifié | 27.09.2011 | 01.10.2011 | 2011_090 |
 | Art. 32 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
+| Art. 32a | introduit | 16.11.2017 | 01.01.2020 | 2017_098 |
 | Art. 34 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 35a | introduit | 20.06.2008 | 01.07.2009 | 2008_071 |
 | Art. 35a | modifié | 20.06.2008 | 01.01.2010 | 2008_071 |
@@ -1483,8 +1497,8 @@ BL/AGS 1999 f 430 / d 439
 | Art. 43 | modifié | 05.10.2006 | 01.01.2008 | 2006_116 |
 | Art. 43 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 43a | introduit | 05.10.2006 | 01.01.2008 | 2006_116 |
-| Art. 43a | modifié | 15.06.2012 | 01.01.2013 | 2012_052 (d) |
-| Art. 48 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 (d) |
+| Art. 43a | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 48 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 49 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 50 | abrogé | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 51 | abrogé | 15.06.2012 | 01.01.2013 | 2012_052 |
@@ -1541,19 +1555,19 @@ BL/AGS 1999 f 430 / d 439
 | Art. 83 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 85 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 86 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
-| Art. 86 | modifié | 30.03.2018 | 01.01.2018 | 2017_098a (d) |
+| Art. 86 | modifié | 30.03.2018 | 01.01.2018 | 2017_098a |
 | Art. 86a | introduit | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 86a | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 87 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 87 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
-| Art. 87 | modifié | 30.03.2018 | 01.01.2018 | 2017_098a (d) |
+| Art. 87 | modifié | 30.03.2018 | 01.01.2018 | 2017_098a |
 | Art. 90 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 90a | introduit | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 90a | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 91 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 92 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 94 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
-| Art. 94 | modifié | 30.03.2018 | 01.01.2018 | 2017_098a (d) |
+| Art. 94 | modifié | 30.03.2018 | 01.01.2018 | 2017_098a |
 | Art. 95 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 95 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 96 | abrogé | 13.12.2007 | 01.01.2008 | 2007_135 |
@@ -1567,11 +1581,11 @@ BL/AGS 1999 f 430 / d 439
 | Art. 105 | modifié | 27.06.2006 | 01.01.2007 | 2006_060 |
 | Art. 105 | modifié | 13.12.2007 | 01.01.2008 | 2007_135 |
 | Art. 105 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
-| Art. 105 | modifié | 30.03.2018 | 01.01.2018 | 2017_098a (f) |
+| Art. 105 | modifié | 30.03.2018 | 01.01.2018 | 2017_098a |
 | Art. 106 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 107 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 107 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
-| Section 7 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 (f) |
+| Section 7 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 109 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 110 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 111 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
