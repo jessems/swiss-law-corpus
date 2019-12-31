@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.711.1"
 title: "Quellensteuerverordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/109256/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/109263/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20532"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les impôts à la source (OImS)
-du 28.10.2009 (état au 01.01.2018)
+du 28.10.2009 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 125 et 246, alinéa 2, lettre c de la loi du 21 mai 2000 sur les impôts (LI)1) et l’article 25 de la loi du 16 mars 1994 sur les impôts paroissiaux
@@ -180,14 +180,12 @@ Art. 12
 Autorités fiscales impliquées
 1
 Chaque commune tient un registre des personnes imposées à la source sur
-son territoire. Elle peut contractuellement déléguer la tenue du registre à l’Intendance cantonale des impôts ou à l’une des trois communes que sont Berne,
-Bienne ou Thoune. *
+son territoire. Elle peut contractuellement déléguer la tenue du registre à l’Intendance cantonale des impôts. *
 2
 
 Elle délivre chaque année, fin août, une attestation à l’Intendance cantonale
 des impôts certifiant qu’elle a tenu son registre conformément aux prescriptions
-au cours de l’année civile écoulée. Elle est en outre tenue de signaler à l’interlocuteur compétent visé aux alinéas 3 à 5 toute personne imposée à la source
-qui s’est récemment installée sur son territoire. *
+au cours de l’année civile écoulée. Elle est en outre tenue de signaler à l’Intendance cantonale des impôts toute personne imposée à la source qui s’est récemment installée sur son territoire. *
 
 5
 
@@ -195,18 +193,17 @@ qui s’est récemment installée sur son territoire. *
 
 3
 
-L’Intendance cantonale des impôts et les communes de Berne, Bienne et
-Thoune sont les uniques interlocuteurs des débiteurs et débitrices de prestations imposables. Le registre est mis à jour par voie électronique. Les communes tenant le registre ont jusqu’à la fin de la semaine suivante pour valider
-ou refuser formellement tout changement. Leur silence vaut accord.
+L’Intendance cantonale des impôts est l’unique interlocutrice des débiteurs et
+débitrices de prestations imposables. Le registre est mis à jour par voie électronique. Les communes tenant le registre ont jusqu’à la fin de la semaine suivante pour valider ou refuser formellement tout changement. Leur silence vaut
+accord. *
 4
 
-L’Intendance cantonale des impôts est responsable des relevés concernant
-les prestations versées à des frontaliers ou frontalières français. *
+…*
+
 5
 
-L’Intendance cantonale des impôts et les communes de Berne, Bienne et
-Thoune définissent d’entente entre elles leurs compétences respectives
-concernant les relevés des autres prestations. *
+…*
+
 6
 
 L’Intendance cantonale des impôts crée les conditions nécessaires à
@@ -240,16 +237,16 @@ Art. 15
 Tout débiteur et toute débitrice de prestations imposables sont tenus de retenir l’impôt sur les prestations imposables versées en numéraire, à la date de
 leur versement, de leur virement, de leur inscription au crédit ou de leur imputation. L’impôt est retenu sans tenir compte d’éventuelles objections ou saisies
 sur salaire.
-
-661.711.1
-
-6
-
 2
 
 Pour les autres types de prestations, à savoir les prestations en nature et les
 pourboires, l’impôt dû est calculé puis réclamé à la personne imposée à la
 source.
+
+661.711.1
+
+6
+
 3
 
 L’impôt est toujours retenu en fonction de la situation à l’échéance de la prestation imposable.
@@ -299,18 +296,17 @@ suivant la fin de la manifestation. *
 5
 
 Chaque débiteur ou débitrice de prestations imposables est avisée de tout
-changement de périodicité de ses relevés par son interlocutrice (art. 12, al. 3 à
-5) qui en surveille l’exécution. *
+changement de périodicité de ses relevés par l’Intendance cantonale des impôts, qui en surveille l’exécution. *
+6
+
+Celle-ci peut changer la périodicité des relevés si le débiteur ou la débitrice
+de prestations imposables manque à ses obligations ou ne les observe pas
+dans les délais. *
 
 7
 
 661.711.1
 
-6
-
-Celle-ci peut changer la périodicité des relevés si le débiteur ou la débitrice
-de prestations imposables manque à ses obligations ou ne les observe pas
-dans les délais.
 7
 
 Le relevé de l'impôt retenu à la source sur des prestations en capital (art. 11,
@@ -568,6 +564,13 @@ Décision
 13.12.2017
 13.12.2017
 13.12.2017
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
 
 Entrée en vigueur
 01.01.2010
@@ -603,6 +606,13 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -643,6 +653,13 @@ Art. A1-1
 Art. 17 al. 7
 Art. 18 al. 3
 Art. 19a al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12 al. 4
+Art. 12 al. 5
+Art. 17 al. 5
+Art. 17 al. 6
 
 première version
 introduit
@@ -675,6 +692,13 @@ modifié
 introduit
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
 modifié
 modifié
 
@@ -711,6 +735,13 @@ modifié
 17-072
 17-072
 17-072
+18-068
+18-068
+18-068
+18-068
+18-068
+18-068
+18-068
 
 13
 
@@ -732,8 +763,13 @@ Art. 7
 Art. 8
 Art. 8 al. 4
 Art. 12 al. 1
+Art. 12 al. 1
 Art. 12 al. 2
+Art. 12 al. 2
+Art. 12 al. 3
 Art. 12 al. 4
+Art. 12 al. 4
+Art. 12 al. 5
 Art. 12 al. 5
 Art. 16 al. 2
 Art. 16 al. 3
@@ -742,6 +778,8 @@ Art. 17 al. 2
 Art. 17 al. 3
 Art. 17 al. 4
 Art. 17 al. 5
+Art. 17 al. 5
+Art. 17 al. 6
 Art. 17 al. 7
 Art. 17 al. 7
 Art. 18 al. 3
@@ -766,9 +804,14 @@ Art. A1-1
 18.09.2013
 26.10.2011
 18.09.2013
+19.09.2018
 18.09.2013
+19.09.2018
+19.09.2018
 18.09.2013
+19.09.2018
 18.09.2013
+19.09.2018
 18.09.2013
 18.09.2013
 26.10.2011
@@ -776,6 +819,8 @@ Art. A1-1
 18.09.2013
 26.10.2011
 18.09.2013
+19.09.2018
+19.09.2018
 18.09.2013
 13.12.2017
 18.09.2013
@@ -801,9 +846,14 @@ Entrée en vigueur
 01.01.2014
 01.01.2012
 01.01.2014
+01.01.2020
 01.01.2014
+01.01.2020
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2014
 01.01.2014
 01.01.2012
@@ -811,6 +861,8 @@ Entrée en vigueur
 01.01.2014
 01.01.2012
 01.01.2014
+01.01.2020
+01.01.2020
 01.01.2014
 01.01.2018
 01.01.2015
@@ -843,7 +895,14 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -873,9 +932,14 @@ introduit
 13-74
 11-124
 13-74
+18-068
 13-74
+18-068
+18-068
 13-74
+18-068
 13-74
+18-068
 13-74
 13-74
 11-124
@@ -883,6 +947,8 @@ introduit
 13-74
 11-124
 13-74
+18-068
+18-068
 13-74
 17-072
 13-74
@@ -895,3 +961,7 @@ introduit
 13-74
 13-74
 13-74
+
+661.711.1
+
+14
