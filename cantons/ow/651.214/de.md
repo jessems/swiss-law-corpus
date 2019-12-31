@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "651.214"
 title: "Schonvorschriften über die Fischerei"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/68373/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/68375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13334"
 format: "pdf"
 ---
 
 651.214
 Schonvorschriften über die Fischerei
-vom 26. November 2012 (Stand 1. Januar 2019)
+vom 26. November 2012 (Stand 1. Januar 2020)
 Das Volkswirtschaftsdepartement des Kantons Obwalden,
 gestützt auf Artikel 2 Buchstabe e der Fischereiverordnung vom 18. Dezember 19971),
 beschliesst:
@@ -38,9 +38,8 @@ Rötel (Seesaibling, Salvelinus alpinus) 1. Oktober bis 31. Dezember
 4.
 Felchen (Coregonus spp.)
 1. November bis 15. Januar
-5.
-Zander (Sander lucioperca)
-15. April bis 31. Mai
+5. * Zander (Sander lucioperca)
+15. März bis 15. Juni
 6. * …
 2
 
@@ -137,10 +136,13 @@ Ursprüngliches Inkrafttreten: 1. Januar 2013
 geändert durch:
 - Nachtrag vom 26. Mai 2014, vom Eidgenössischen Departement für
 Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 18.
-Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 24)
+Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 24),
 - Nachtrag vom 9. November 2018 (OGS 2018, 39), vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
 UVEK genehmigt am 21. Dezember 2018, in Kraft seit 1. Januar 2019
-(OGS 2019, 1)
+(OGS 2019, 1),
+- geändert durch Nachtrag vom 14. Oktober 2019, vom Eidgenössischen
+Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 22. November 2019, in Kraft seit 1. Januar 2020 (OGS 2019,
+54)
 
 3
 
@@ -206,8 +208,10 @@ aufgehoben
 OGS 2014, 24
 
 09.11.2018
+14.10.2019
 
 01.01.2019
+01.01.2020
 
 Erlass
 Art. 1 Abs. 1, 6.
@@ -222,10 +226,13 @@ Art. 2 Abs. 1,
 Art. 2 Abs. 1,
 1., f.
 Art. 2 Abs. 1, 2.
+Art. 1 Abs. 1, 5.
 
+geändert
 geändert
 
 OGS 2018, 39
+OGS 2019, 54
 
 4
 
@@ -243,6 +250,7 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 1 Abs. 1, 5.
 Art. 1 Abs. 1, 6.
 Art. 2 Abs. 1,
 1., b1.
@@ -257,18 +265,22 @@ Art. 2 Abs. 1,
 Art. 2 Abs. 1, 2.
 
 26.11.2012
+14.10.2019
 26.05.2014
 26.05.2014
 
 01.01.2013
+01.01.2020
 01.07.2014
 01.07.2014
 
 Erstfassung
+geändert
 aufgehoben
 eingefügt
 
 OGS 2012, 64
+OGS 2019, 54
 OGS 2014, 24
 OGS 2014, 24
 
