@@ -1,372 +1,385 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2019"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2020"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/4146/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/221559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
 
-1
+Kanton Appenzell Innerrhoden
 
 741.011
 
-Standeskommissionsbeschluss
-über die Höhe der Strassenverkehrsabgaben
-für das Jahr 2019
-vom 18. September 2018
-
+Standeskommissionsbeschluss über die
+Höhe der Strassenverkehrsabgaben für das
+Jahr 2020
+vom 3. Dezember 2019 (Stand 1. Januar 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
 beschliesst:
 
 I. Sonderbewilligungen
+Art. 1
 
 Allgemeine Bestimmungen
-1.
 
-Bei Sonderbewilligungen mit mehreren Ausnahmegründen wird zur Berechnung
-der Gebühr nur die am höchsten veranschlagte Ausnahme berücksichtigt. Ist
-das betreffende Fahrzeug unter lit. A aufgeführt, erfolgt auch die Berechnung
-der Abgabe nach lit. A.
+Bei Sonderbewilligungen mit mehreren Ausnahmegründen wird zur Berechnung der Gebühr nur die am höchsten veranschlagte Ausnahme berücksichtigt. Ist das betreffende Fahrzeug unter lit. A aufgeführt, erfolgt auch
+die Berechnung der Abgabe nach lit. A.
+1
 
-2.
+Für Ausnahmetransporte mit Übergewicht ist in jedem Fall das Gesamtzuggewicht (Zugfahrzeug und Anhänger) für die Berechnung der Gebühr
+massgebend.
+2
 
-Für Ausnahmetransporte mit Übergewicht ist in jedem Fall das Gesamtzuggewicht (Zugfahrzeug und Anhänger) für die Berechnung der Gebühr massgebend.
+Bei Sonderbewilligungen für Fahrzeuge mit Wechselschildern wird für das
+erste Fahrzeug die volle Gebühr und für das zweite Fahrzeug die halbe Gebühr erhoben.
+3
 
-3.
+Für steuerbefreite Fahrzeuge des Kantons und der Bezirke werden keine
+Gebühren erhoben.
+4
 
-Bei Sonderbewilligungen für Fahrzeuge mit Wechselschildern wird für das erste
-Fahrzeug die volle Gebühr und für das zweite Fahrzeug die halbe Gebühr erhoben.
-
-4.
-
-Für steuerbefreite Fahrzeuge des Kantons und der Bezirke werden keine Gebühren erhoben.
-
-5.
+5
 
 Die Gebühr für ein Duplikat der Sonderbewilligung beträgt Fr. 40.—.
 
-6.
+Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den
+Sonderbewilligungsgebühren nicht enthalten.
+6
 
-Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den Sonderbewilligungsgebühren nicht enthalten.
+Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B.
+Streckenführung, Transportbegleitung) notwendig, werden diese nach Aufwand berechnet.
+7
 
-7.
+* vgl. Änderungstabelle am Schluss des Erlasses
 
-Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B. Streckenführung, Transportbegleitung etc.) notwendig, werden diese nach Aufwand
-berechnet.
+1
 
 741.011
 
-2
+Kanton Appenzell Innerrhoden
+
+8
 
 Ausnahme-Positionen
 
-Einzelbewilligung
-Fr.
+Einzelbewilligung Fr.
 
-Jahresbewilligung
-Fr.
+Jahresbewilligung Fr.
 
-80.—
-25.—
-50.—
-50.—
-50.—
+Baukran
 
-100.—
-75.—
-200.—
-Saison 80.—
-Saison 120.—
+80.--
 
-105.—
-+ 20.—
-+ 50 %
-+ 50 %
+100.--
 
-500.—
-nicht möglich
-+ 50 %
-+ 50 %
+Land. Ausnahmefahrzeug
 
-70.—
-150.—
-70.—
-70.—
+25.--
 
-200.—
-nicht möglich
-nicht möglich
-nicht möglich
+75.--
 
-70.—
-100.—
-150.—
-70.—
-100.—
+Arbeitskarren
 
-200.—
-nicht möglich
-nicht möglich
-nicht möglich
+50.--
+
+200.--
+
+Motorschlitten
+
+50.--
+
+Saison 80.--
+
+Pistenfahrzeuge
+
+50.--
+
+Saison 120.--
+
+Gesamtzuggewicht bis 50 t
+
+105.--
+
+500.--
+
+je weitere 10 t
+
++ 20.--
+
 nicht möglich
 
--50.—
-50.—
-50.—
-30.— bis
-500.—
+Achslastzuschlag über 12 t 13 t
 
-50.—
-200.—
-200.—
-200.—
-50.— bis
-1000.—
++ 50%
+
++ 50%
+
+je weitere t
+
++ 50%
+
++ 50%
+
+Länge bis 30m
+
+70.--
+
+200.--
+
+Länge über 30m
+
+150.--
+
+nicht möglich
+
+Überhang vorne 3 - 5m
+
+70.--
+
+200.--
+
+über 5m
+
+70.--
+
+nicht möglich
+
+Überhang hinten 5 - 8m
+
+70.--
+
+200.--
+
+über 8m
+
+70.--
+
+nicht möglich
+
+Breite bis 3m
+
+70.--
+
+200.--
+
+Breite 3 - 3.5m
+
+100.--
+
+nicht möglich
+
+Breite über 3.5m
+
+150.--
+
+nicht möglich
+
+Höhe bis 4.8m
+
+70.--
+
+nicht möglich
+
+Höhe über 4.8m
+
+100.--
+
+nicht möglich
+
+Führen eines Mofa vor Erreichen des 14. Altersjahres
+
+---
+
+50.--
+
+Nachtfahrbewilligung
+
+50.--
+
+200.--
+
+Sonntagsfahrbewilligung
+
+50.--
+
+200.--
+
+Werkinterner Verkehr
+
+50.--
+
+200.--
+
+Andere
+
+30.-- bis 500.--
+
+50.-- bis 1'000.--
 
 A. Fahrzeuge
-- Baukran
-- Landw. Ausnahmefahrzeug
-- Arbeitskarren
-- Motorschlitten
-- Pistenfahrzeuge
+
 B. Übergewicht
-- Gesamtzuggewicht
-je weitere 10 t
-- Achslastzuschlag
-je weitere t
+
 C. Übermass
-- Länge
-über 30 m
-- Überhang vorne
-über 30 m
-- Überhang hinten
-über 8 m
-- Breite
-3 - 3.5 m
-über 3.5 m
-- Höhe
-über 4.8 m
-
-bis 50 t
-über 12 t - 13 t
-
-bis 30 m
-3-5m
-5-8m
-bis 3 m
-
-bis 4.8 m
 
 D. Diverse
-- Führen eines Mofa vor Erreichen des
-14. Altersjahres
-- Nachtfahrbewilligung
-- Sonntagsfahrbewilligung
-- Werkinterner Verkehr
-- Andere
 
-II. Strassenverkehrsamt
-1.
-1.1
-1.2
-1.3
+2
 
-Lernfahrausweise
-Lernfahrbewilligung für alle Kategorien
-Ersatzausweis
-Bewilligung für Prüfung in anderem Kanton
-
-Fr.
-Fr.
-Fr.
-
-60.—
-40.—
-25.—
-
-3
+Kanton Appenzell Innerrhoden
 
 741.011
 
-1.4
+II. Strassenverkehrsamt
+Art. 2
 
-Umschreibung Kantonswechsel
+Allgemeine Bestimmungen
 
-Fr.
+1
+
+1.
 
 2.
-2.1
 
-2.2
-2.3
-2.4
-2.5
+3.
 
+4.
+
+Lernfahrausweise
+1.1
+Lernfahrbewilligung für alle Kategorien
+1.2
+Ersatzausweis
+1.3
+Bewilligung für Prüfung in anderem Kanton
+1.4
+Umschreibung Kantonswechsel
 Führerausweise
+2.1
 Führerausweise
 2.1.1 Neuausstellung
 2.1.2 Ersatz / Umtausch
+2.2
 Umschreibung des ausländischen Führerausweises
+2.3
 Internationaler Führerausweis
+2.4
 Ausweis 95
+2.5
 Parkkarte für Behinderte
-
-Fr.
-60.—
-Fr.
-40.—
-Fr. 110.—
-Fr.
-45.—
-Fr.
-35.—
-Fr.
-20.—
-
-3.
-3.1
-3.2
-3.3
-3.4
-3.5
-3.6
-3.7
-3.8
-
 Fahrzeugausweise
+3.1
 Fahrzeugausweis
+3.2
 Duplikat
+3.3
 Ersatzfahrzeug
+3.4
 Änderung von Daten
+3.5
 Motorfahrrad - Fahrzeugausweis
+3.6
 Eintrag Leasingfahrzeuge (inkl. Löschung)
-Tagesausweis 24 h (inkl. Fahrzeugsteuer, exkl. Versicherung)
+3.7
+Tagesausweis 24 h (inkl. Fahrzeugsteuer, exkl.
+Versicherung)
+3.8
 Tagesausweis je weitere 24 h (exkl. Versicherung)
-
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
-4.
-4.1
-4.2
-4.3
-4.4
-4.5
-4.6
-4.7
-4.8
-
 Kontrollschilder
+4.1
 Kontrollschilder (Paar)
+4.2
 Kontrollschild (Einzelschild)
-Schilderdeponierungsgebühr
+4.3
+Schilderdeponiergebühr
+4.4
 Wiedereinlösung
+4.5
 Schild für Motorfahrrad
+4.6
 Reservationsgebühr pro Jahr
+4.7
 Verlorenes vorderes Schild
-Schilderübertragungen (exkl. Fahrzeugausweis)
 
-Fr.
-40.—
-Fr.
-30.—
-Fr.
-10.—
-Fr.
-20.—
-Fr.
-5.—
-Fr.
-60.—
-Fr.
-50.—
-Fr. 180.—
+Fr. 60.-Fr. 40.-Fr. 25.-Fr. 40.--
 
-Führerprüfungen
-Kategorien
-5.1 Kat. A
-5.2 Kat. B
-5.3 Kat. C
-5.4 Kat. D
-5.5 Kat. BE
-5.6 Kat CE
-5.7 Kat DE
-Unterkategorien
-5.8 Kat. A1
-5.9 Kat. B1
-5.10 Kat. C1
-5.11 Kat. D1
-
-40.—
-
-50.—
-40.—
-50.—
-20.—
-20.—
-50.—
-40.—
-20.—
-
-5.
-
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
-85.—
-110.—
-180.—
-230.—
-110.—
-180.—
-180.—
-
-Fr.
-85.—
-Fr. 110.—
-Fr. 180.—
-Fr. 180.—
+Fr. 60.-Fr. 40.-Fr. 110.-Fr. 45.-Fr. 35.-Fr. 20.-Fr. 50.-Fr. 40.-Fr. 50.-Fr. 20.-Fr. 20.-Fr. 50.-Fr. 40.-Fr. 20.-Fr. 40.-Fr. 30.-Fr. 10.-Fr. 20.-Fr. 5.-Fr. 60.-Fr. 50.-3
 
 741.011
+5.
+5.1
 
-4
+5.2
 
-5.12 Kat. C1E
-5.13 Kat. D1E
-Spezialkategorien
-5.14 Kat. F
-5.15 Kat. M
-5.16 Berufsmässiger Personentransport (BPT)
-5.17 Kontrollfahrt
-5.18 Basistheorie Gruppe
-5.19 Zusatztheorie
-5.20 Theorie für Spezialkategorien
+5.3
+
 6.
 6.1
 
 6.2
 
 6.3
+
+4
+
+Kanton Appenzell Innerrhoden
+
+4.8
+Schilderübertragungen (exkl. Fahrzeugausweis)
+Führerprüfungen
+Kategorien
+5.1.1 Kat. A
+5.1.2 Kat. B
+5.1.3 Kat. C
+5.1.4 Kat. D
+5.1.5 Kat. BE
+5.1.6 Kat. CE
+5.1.7 Kat. DE
+Unterkategorien
+5.2.1 Kat. A1
+5.2.2 Kat. B1
+5.2.3 Kat. C1
+5.2.4 Kat. D1
+5.2.5 Kat. C1E
+5.2.6 Kat. D1E
+Spezialkategorien
+5.3.1 Kat. F
+5.3.2 Kat. M
+5.3.3 Berufsmässiger Personentransport (BPT)
+5.3.4 Kontrollfahrt
+5.3.5 Basistheorie Gruppe
+5.3.6 Zusatztheorie
+5.3.7 Theorie für Spezialkategorien
+Fahrzeugprüfungen
+Personenwagen
+6.1.1 Periodische Fahrzeugprüfungen
+6.1.2 Nicht immatrikulierte Fahrzeuge
+6.1.3 Importfahrzeuge neu mit COC
+6.1.4 Importfahrzeuge gebraucht
+Lieferwagen, Kleinbus leichte Motorwagen
+6.2.1 Neufahrzeuge
+6.2.2 Periodische Fahrzeugprüfungen
+6.2.3 Nicht immatrikulierte Fahrzeuge
+Lastwagen, Gesellschaftswagen, Sattelschlepper,
+schwere Motorwagen
+
+Fr. 180.--
+
+Fr. 85.-Fr. 110.-Fr. 180.-Fr. 230.-Fr. 110.-Fr. 180.-Fr. 180.-Fr. 85.-Fr. 110.-Fr. 180.-Fr. 180.-Fr. 180.-Fr. 180.-Fr. 85.-Fr. 40.-Fr. 110.-Fr. 110.-Fr. 35.-Fr. 45.-Fr. 20.--
+
+Fr. 50.-Fr. 60.-Fr. 60.-Fr. 120.-Fr. 90.-Fr. 50.-Fr. 60.-Fr. 150.--
+
+Kanton Appenzell Innerrhoden
 6.4
 6.5
 6.6
 6.7
 6.8
+
 6.9
 
 6.10
@@ -375,149 +388,140 @@ Spezialkategorien
 6.13
 6.14
 6.15
-
-Fahrzeugprüfungen
-Personenwagen
-6.1.1. Periodische Fahrzeugprüfungen
-6.1.2. Nicht immatrikulierte Fahrzeuge
-6.1.3. Importfahrzeuge neu mit COC
-6.1.4. Importfahrzeuge gebraucht
-Lieferwagen, Kleinbus, leichte Motorwagen
-6.2.1. Neufahrzeuge
-6.2.2. Periodische Fahrzeugprüfungen
-6.2.3. Nicht immatrikulierte Fahrzeuge
-Lastwagen, Gesellschaftswagen, Sattelschlepper,
-schwere Motorwagen
-Motorfahrräder
-Motorräder, Kleinmotorräder, Klein- und dreirädrige
-Motorfahrzeuge
-Traktoren, Motorkarren
-Motoreinachser
-Arbeitskarren, Arbeitsmaschinen
-< 3.5 t
-> 3.5 t
-Anhänger
-< 0.75 t
-< 3.5 t
-> 3.5 t
-Technische Änderungen
-Zuschlag für Eiltermine
-Zuschlag für aufwändige Prüfungen
-Nachprüfungen nach Aufwand
-Zuschlag für die Prüfung von ausserkantonalen Fahrzeugen
-Ausserordentliche Terminzuteilung resp. -verschiebung
-
-Fr. 180.—
-Fr. 180.—
-Fr.
-85.—
-Fr.
-40.—
-Fr. 110.—
-Fr. 110.—
-Fr.
-35.—
-Fr.
-45.—
-Fr.
-20.—
-
-Fr.
-50.—
-Fr.
-60.—
-Fr.
-60.—
-Fr. 120.—
-Fr.
-Fr.
-Fr.
-
-90.—
-50.—
-60.—
-
-Fr. 150.—
-Fr.
-15.—
-Fr.
-40.—
-Fr.
-40.—
-Fr.
-30.—
-Fr.
-50.—
-Fr.
-90.—
-Fr.
-30.—
-Fr.
-40.—
-Fr. 150.—
-Fr. 120.—/h
-100 %
-Fr. 120.—/h
-Fr. 120.—/h
-Fr.
-20.—
-Fr.
-10.—
-
-5
-
 7.
 7.1
 7.2
-
-741.011
-
-Verschiedene Gebühren
-Ausbleibegebühr: Bei Nichterscheinen oder verspäteter Abmeldung ist die
-entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
-Mahngebühr
-Fr.
-20.—
-
 8.
 8.1
 8.2
 8.3
 8.4
-
-Spruchgebühren
-Anordnung von Administrativmassnahmen
-Fr. 50.— bis Fr. 500.—
-Schilderentzugsverfügung
-Fr. 100.—
-Verfügung polizeilicher Einzug der Kontrollschilder
-Fr. 200.—
-Entscheid des Justiz-, Polizei- und Militärdepartements
-oder Standeskommission
-Fr. 50.— bis Fr.2500.—
-
 9.
 9.1
-
-Übrige Bewilligungen
-Jahresabgabe zur Selbstabnahme
-von typgeprüften Fahrzeugen
 
 9.2
 9.3
 9.4
 
-leichte Motorwagen Fr. 600.—
-Motorräder
-Fr. 300.—
-Fahrlehrerbewilligung
-Fr. 600.—
-Ausbildung von Lastwagenführerlehrlingen
-Fr. 150.—
-Bescheinigungen aller Art
-Fr. 5.— bis Fr. 200.—
+741.011
 
-Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall zu Fall
-festgelegt.
-III. Inkrafttreten
-Dieser Beschluss tritt auf den 1. Januar 2019 in Kraft.
+Motorfahrräder
+Fr. 15.-Motorräder, Kleinmotorräder, Klein- und dreirädrige
+Motorfahrzeuge
+Fr. 40.-Traktoren, Motorkarren
+Fr. 40.-Motoreinachser
+Fr. 30.-Arbeitskarren, Arbeitsmaschinen
+a)
+< 3.5 t
+Fr. 50.-b)
+> 3.5 t
+Fr. 90.-Anhänger
+a)
+< 0.75 t
+Fr. 30.-b)
+< 3.5 t
+Fr. 40.-c)
+> 3.5 t
+Fr. 150.-Technische Änderungen
+Fr. 120.--/h
+Zuschlag für Eiltermine
+100%
+Zuschlag für aufwändige Prüfungen
+Fr. 120.--/h
+Nachprüfungen nach Aufwand
+Fr. 120.--/h
+Zuschlag für die Prüfung von ausserkantonalen Fahrzeugen
+Fr. 20.-Ausserordentliche Terminzuteilung resp. -verschiebung
+Fr. 10.-Verschiedene Gebühren
+Ausbleibegebühr: Bei Nichterscheinen oder verspäteter Abmeldung
+ist die entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
+Mahngebühr
+Fr. 20.-Spruchgebühren
+Anordnung von Administrativmassnahmen
+Fr. 50.-- bis Fr. 500.-Schilderentzugsverfügung
+Fr. 100.-Verfügung polizeilicher Einzug der Kontrollschilder
+Fr. 200.-Entscheid des Justiz-, Polizei- und Militärdepartements
+oder Standeskommission
+Fr. 50.-- bis Fr. 2500.-Übrige Bewilligungen
+Jahresabgabe zur Selbstabnahme von typgeprüften Fahrzeugen
+a
+leichte Motorwagen
+Fr. 600.-b
+Motorräder
+Fr. 300.-Fahrlehrerbewilligung
+Fr. 600.-Ausbildung von Lastwagenführerlehrlingen
+Fr. 150.-Bescheinigungen aller Art
+Fr. 5.-- bis Fr. 200.--
+
+5
+
+741.011
+
+Kanton Appenzell Innerrhoden
+
+Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall
+zu Fall festgelegt.
+2
+
+Art. 3
+1
+
+6
+
+Inkrafttreten
+
+Dieser Beschluss tritt auf den 1. Januar 2020 in Kraft.
+
+741.011
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschlussdatum
+Beschlussdatum
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+03.12.2019
+
+01.01.2020
+
+Erlass
+
+Erstfassung
+
+2019-54
+
+7
+
+741.011
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschlussdatum
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+03.12.2019
+
+01.01.2020
+
+Erstfassung
+
+2019-54
+
+8
