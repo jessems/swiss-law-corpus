@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.21"
 title: "Verordnung über das Verwaltungs- und Verwaltungsbeschwerdeverfahren"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.21/versions/969/show_as_json"
+version: "2020-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.21/versions/1658/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13272"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung<br>über das Verwaltungs- und Verwaltungsbeschwerdeverfahren
 
-(Verwaltungsverfahrensverordnung)
+(Verwaltungsverfahrensverordnung, VwVV)
 
-vom 29.01.1998 (Stand 01.01.2011)
+vom 29.01.1998 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -131,6 +131,8 @@ beschliesst:
 
 <sup>2</sup> Verfügungen werden grundsätzlich durch die Post zugestellt.
 
+<sup>2a</sup> Verfügungen können ohne Begründung eröffnet werden. In diesem Fall ist Art. 112 Abs. 2 des Bundesgerichtsgesetzes[^3] anwendbar. \*
+
 <sup>3</sup> Die Behörde oder Amtsstelle kann eine Verfügung ohne Begründung im Amtsblatt eröffnen:
 
 - a. gegenüber einer Partei, die unbekannten Aufenthalts ist oder sich im Ausland aufhält und in der Schweiz keine Zustelladresse bezeichnet hat;
@@ -214,6 +216,8 @@ beschliesst:
 
 <sup>2</sup> Wer anzeigt, hat vorbehältlich anderer Vorschrift keine Parteirechte. Die Behörde oder Amtsstelle hat aber Auskunft über die Erledigung der Anzeige zu geben.
 
+<sup>3</sup> Die Gemeinwesen tragen die Kosten für das Einschreiten der Aufsichtsbehörde. \*
+
 # 4. Verfahrenskosten \*
 
 ###### Art. 23a \* Begriffe
@@ -228,7 +232,7 @@ beschliesst:
 
 <sup>1</sup> Die Behörde oder Amtsstelle kann von der Partei, die ein Verfahren einleitet und kostenpflichtig werden kann, einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen.
 
-<sup>2</sup> Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet und das Verfahren nicht von Amtes wegen durchzuführen ist, braucht die Behörde oder Amtsstelle auf die Rechtsvorkehr nicht einzutreten.
+<sup>2</sup> Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet und das Verfahren nicht von Amtes wegen durchzuführen ist, wird auf die Rechtsvorkehr nicht eingetreten. \*
 
 ###### Art. 23c \* b. für Beweiskosten
 
@@ -238,7 +242,7 @@ beschliesst:
 
 ###### Art. 23d \* Kostenentscheid
 
-<sup>1</sup> Die Behörde oder Amtsstelle legt in ihrer Verfügung zu Lasten der pflichtigen Partei oder Vorinstanz die Verfahrenskosten nach den Bemessungsgrundsätzen des Allgemeinen Gebührengesetzes[^3] fest.
+<sup>1</sup> Die Behörde oder Amtsstelle legt in ihrer Verfügung zu Lasten der pflichtigen Partei oder Vorinstanz die Verfahrenskosten nach den Bemessungsgrundsätzen des Allgemeinen Gebührengesetzes[^4] fest.
 
 <sup>2</sup> Wenn die Rechtsmittelinstanz die angefochtene Verfügung aufhebt oder ändert, kann sie die Kosten der vorinstanzlichen Verfahren neu festsetzen und verlegen.
 
@@ -254,6 +258,8 @@ beschliesst:
 
 <sup>3</sup> Kosten, die eine Partei durch pflichtwidriges Verhalten im Verfahren oder verspätetes Vorbringen von Tatsachen und Beweismitteln verursacht, gehen zu ihren Lasten, auch wenn sie obsiegt.
 
+<sup>4</sup> Die Mehrkosten für einen begründeten Entscheid nach Art. 11 Abs. 2a dieser Verordnung sind von derjenigen Partei oder Vorinstanz zu tragen, die um die Begründung ersucht hat. \*
+
 ###### Art. 23f \* b. Kostenpflicht der Vorinstanz und Befreiung oder Ermässigung
 
 <sup>1</sup> Einer Vorinstanz werden keine amtlichen Kosten auferlegt, ausser wenn das Gemeinwesen unter eigenem Namen als Partei beteiligt ist, oder der beteiligten Behörde oder Amtsstelle grobe Verfahrensmängel oder offenbare Rechtsverletzungen zur Last fallen.
@@ -264,7 +270,7 @@ beschliesst:
 
 ###### Art. 23g \* c. Gebührenrahmen
 
-<sup>1</sup> Für die amtlichen Kosten gilt der Gebührenrahmen der Verordnung zum Allgemeinen Gebührengesetz[^4].
+<sup>1</sup> Für die amtlichen Kosten gilt der Gebührenrahmen der Verordnung zum Allgemeinen Gebührengesetz[^5].
 
 ###### Art. 23h \* Parteientschädigung
 
@@ -294,23 +300,23 @@ beschliesst:
 
 ###### Art. 26 Verhältnismässigkeit
 
-<sup>1</sup> Sofern keine Dringlichkeit besteht, sind die Ersatzvornahme und der amtliche Zwang unter Ansetzung einer angemessenen Frist und unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuches[^5] anzudrohen.
+<sup>1</sup> Sofern keine Dringlichkeit besteht, sind die Ersatzvornahme und der amtliche Zwang unter Ansetzung einer angemessenen Frist und unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuches[^6] anzudrohen.
 
 # 6. Ergänzendes Recht \*
 
 ###### Art. 27
 
-<sup>1</sup> Soweit diese Verordnung keine Bestimmungen enthält, gelten sinngemäss die Vorschriften des Bundesgesetzes über das Verwaltungsverfahren[^6].
+<sup>1</sup> Soweit diese Verordnung keine Bestimmungen enthält, gelten sinngemäss die Vorschriften des Bundesgesetzes über das Verwaltungsverfahren[^7].
 
 # 7. Übergangs- und Schlussbestimmungen \*
 
 ###### Art. 28 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^7]
+<sup>1</sup> ...[^8]
 
 ###### Art. 29 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Weisungen des Regierungsrates zum Verwaltungsverfahren (Akteneinsichtsrecht und rechtliches Gehör) vom 28. August 1984[^8] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Weisungen des Regierungsrates zum Verwaltungsverfahren (Akteneinsichtsrecht und rechtliches Gehör) vom 28. August 1984[^9] aufgehoben.
 
 ###### Art. 30 Hängige Verfahren
 
@@ -320,7 +326,7 @@ beschliesst:
 
 ###### Art. 31 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^9] Sie untersteht dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^10] Sie untersteht dem fakultativen Referendum.
 
 **Informationen zum Erlass**
 
@@ -330,7 +336,8 @@ geändert durch:
 
 - das Allgemeine Gebührengesetz vom 21. April 2005, inKraft seit 1. Juli 2005 (OGS 2005, 29),
 - die Ausführungsbestimmungen über dieUmsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (ÜbergangsrechtlicheAnpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
-- das Gesetz über die Justizreform vom 21. Mai 2010, inKraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 3. und OGS 2010, 41)
+- das Gesetz über die Justizreform vom 21. Mai 2010, inKraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 3. und OGS 2010, 41),
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 35), Botschaft und Vorlage des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und 28.Juni 2019 (22.19.03), in Kraft seit 1. Januar 2020 (OGS 2019, 40)
 
 OGS 1999, 5
 
@@ -358,6 +365,10 @@ OGS 1999, 5
 | 21.05.2010 | 01.01.2011 | Art. 2a | totalrevidiert | OGS 2010, 33 |
 | 21.05.2010 | 01.01.2011 | Art. 23 Abs. 1 | geändert | OGS 2010, 33 |
 | 21.05.2010 | 01.01.2011 | Art. 23i | totalrevidiert | OGS 2010, 33 |
+| 28.06.2019 | 01.01.2020 | Art. 11 Abs. 2a | eingefügt | OGS 2019, 35 |
+| 28.06.2019 | 01.01.2020 | Art. 23 Abs. 3 | eingefügt | OGS 2019, 35 |
+| 28.06.2019 | 01.01.2020 | Art. 23b Abs. 2 | geändert | OGS 2019, 35 |
+| 28.06.2019 | 01.01.2020 | Art. 23e Abs. 4 | eingefügt | OGS 2019, 35 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -366,14 +377,18 @@ OGS 1999, 5
 | Erlass | 29.01.1998 | 01.04.1998 | Erstfassung | OGS 1999, 5 |
 | Art. 2a | 25.11.2008 | 01.01.2009 | eingefügt | OGS 2008, 98 |
 | Art. 2a | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 11 Abs. 2a | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 35 |
 | Art. 23 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
 | Art. 23 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 23 Abs. 3 | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 35 |
 | Titel 4. | 21.04.2005 | 01.07.2005 | geändert | OGS 2005, 29 |
 | Art. 23a | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
 | Art. 23b | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23b Abs. 2 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 35 |
 | Art. 23c | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
 | Art. 23d | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
 | Art. 23e | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23e Abs. 4 | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 35 |
 | Art. 23f | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
 | Art. 23g | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
 | Art. 23h | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
@@ -386,10 +401,11 @@ OGS 1999, 5
 
 [^1]: GDB 130.1
 [^2]: SR 272
-[^3]: GDB 643.1
-[^4]: GDB 643.11
-[^5]: SR 311.0
-[^6]: SR 172.021
-[^7]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1999, 5 konsultiert werden
-[^8]: OGS 1986, 22
-[^9]: Vom Regierungsrat auf 1. April 1998 in Kraft gesetzt
+[^3]: SR 173.110
+[^4]: GDB 643.1
+[^5]: GDB 643.11
+[^6]: SR 311.0
+[^7]: SR 172.021
+[^8]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1999, 5 konsultiert werden
+[^9]: OGS 1986, 22
+[^10]: Vom Regierungsrat auf 1. April 1998 in Kraft gesetzt
