@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20191201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20191201-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er décembre 2019)
+du 4 avril 2007 (Etat le 1er janvier 2020)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -803,7 +803,7 @@ Mise à jour par le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oc
 (RO 2016 4031) et du 28 oct. 2016 (RO 2016 4033), de l’O de la DGD du 11 nov. 2016
 (RO 2016 4035), des O du DFF du 11 août 2017 (RO 2017 4889), du 1er nov. 2017
 (RO 2017 6665), le ch. I des O de la DGD du 4 déc. 2018 (RO 2018 4947) et du
-19 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3745).
+19 nov. 2019 (RO 2019 3745), et le ch. I de l’O du DFF du 9 août 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 2569).
 
 11
 
@@ -1081,14 +1081,12 @@ civil, au moins 64 % de produits de
 la mouture sont extraits du blé dur et
 utilisés conformément à l’engagement
 d’emploi.
-Froment tendre
+Froment (blé) tendre
 pour la fabrication
 d’amidon
 Remarque:
 Le régime de faveur est accordé
-si 55 % de farine industrielle est
-extraite du froment et transformée
-en amidon.
+si 55 % de farine est extraite du froment et transformée en amidon.
 Froment (blé) tendre
 pour la fabrication
 de succédanés de café
@@ -1122,6 +1120,11 @@ pour la fabrication de
 Grains de maïs
 pop-corn pour
 l’alimentation humaine
+pour la fabrication de
+Sorgho à grains
+denrées alimentaires avec
+résidus pour
+l’affouragement
 
 1001.
 
@@ -1137,6 +1140,7 @@ l’alimentation humaine
 1003.
 1004.
 1005.
+1007.
 
 14
 
@@ -1156,6 +1160,7 @@ l’alimentation humaine
 90 49
 10 00
 90 29
+90 29
 
 Emploi
 
@@ -1167,7 +1172,7 @@ brut
 
 exempt
 
-—.10
+––.10
 
 2.—
 2.—
@@ -1179,6 +1184,7 @@ exempt
 1.85
 —.10
 —.50
+3.50
 
 631.012
 
@@ -1190,14 +1196,10 @@ Désignation de la marchandise
 
 Emploi
 
-1007.
+1008.
 
-Sorgho à grains
+Sarrasin
 
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
-l’affouragement
 pour la fabrication de
 denrées alimentaires sans
 résidus pour
@@ -1257,15 +1259,13 @@ pour usages techniques
 
 1008.
 
-1008.
-
 1102.
 1102.
 1102.
 1103.
 1103.
-
-90 29
+1103.
+1103.
 
 10 29
 
@@ -1288,8 +1288,8 @@ pour usages techniques
 90 61
 11 19
 11 19
-
-Sarrasin
+11 99
+13 90
 
 Sarrasin
 
@@ -1308,16 +1308,21 @@ Autres céréales
 Farine de maïs
 Farine de riz
 Farines d’autres céréales
+
 Semoule de blé dur, en récipients
 de plus de 5 kg
 Semoule de blé dur, en récipients
 de plus de 5 kg
+Gruaux et semoules de froment (blé), pour usages techniques
+autres
+Gruaux et semoules de maïs
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
 
 Taux du droit
 Fr. par 100 kg
 brut
-
-3.50
 
 —.60
 
@@ -1340,6 +1345,8 @@ exempt
 20.—
 4.50
 4.50
+40.—
+4.50
 
 15
 
@@ -1351,39 +1358,85 @@ No du tarif
 
 Désignation de la marchandise
 
+Emploi
+
 1103.
 
-Gruaux et semoules de froment (blé), pour usages techniques
-autres
-Gruaux et semoules de maïs
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
 Gruaux et semoules de seigle, de
-pour l’alimentation
 méteil ou de triticale
-humaine sans résidus pour
-l’affouragement
-Gruaux et semoules d’avoine
+
 pour l’alimentation
 humaine sans résidus pour
 l’affouragement
-Gruaux et semoules de riz
 pour l’alimentation
 humaine sans résidus pour
 l’affouragement
-Gruaux et semoules d’autres céréales pour l’alimentation
+pour l’alimentation
 humaine sans résidus pour
 l’affouragement
-Agglomérés sous forme de pellets
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
 pour usages techniques
+
+40.—
+
+pour usages techniques
+
+40.—
+
+1103.
+1103.
+1103.
+1103.
+1103.
+1103.
+1104.
+1104.
+1104.
+1104.
+1104.
+
+1104.
+
+1104.
+1104.
+1104.
+1104.
+
+16
+
+19 19
+19 29
+19 39
+19 99
+20 19
+20 29
+20 99
+12 90
+19 29
+19 99
+22 20
+22 20
+
+22 20
+
+23 90
+23 90
+23 90
+29 13
+
+Gruaux et semoules d’avoine
+Gruaux et semoules de riz
+Gruaux et semoules d’autres céréales
+Agglomérés sous forme de pellets
 de froment (blé)
 Agglomérés sous forme de pellets
-pour usages techniques
 de seigle, de méteil ou de triticale
 Agglomérés sous forme de pellets
-pour l’alimentation
 d’autres céréales
+
+pour l’alimentation
 humaine sans résidus pour
 l’affouragement
 Grains aplatis ou en flocons d’avoine pour l’alimentation
@@ -1408,8 +1461,8 @@ résidus pour
 l’affouragement
 Avoine de mouture, décortiquée,
 pour la fabrication de
-contenant environ 10 % de grains
 produits de mouture finis
+contenant environ 10 % de grains
 pour l’alimentation
 non décortiqués
 humaine
@@ -1421,62 +1474,22 @@ Gruaux de maïs, c.-à-d. grains de maïs pour la fabrication de corn
 grossièrement cassés (concassés)
 flakes
 dégermés et mondés
+pour usages techniques
+Grains de maïs concassés
+Autres grains travaillés d’épeautre,
+mondés ou perlés
 
-1103.
-1103.
-1103.
-1103.
-1103.
-1103.
-1103.
-1103.
-1104.
-1104.
-1104.
-1104.
-1104.
-
-1104.
-
-1104.
-1104.
-
-16
-
-11 99
-13 90
-19 19
-19 29
-19 39
-19 99
-20 19
-20 29
-20 99
-12 90
-19 29
-19 99
-22 20
-22 20
-
-22 20
-
-23 90
-23 90
-
-Emploi
+pour usages techniques
 
 Taux du droit
 Fr. par 100 kg
 brut
 
-40.—
-4.50
-40.—
 10.—
 4.50
 10.—
 40.—
-40.—
+
 10.—
 10.—
 10.—
@@ -1488,6 +1501,8 @@ brut
 
 10.—
 —.20
+1.—
+40.—
 
 631.012
 
@@ -1501,21 +1516,9 @@ Emploi
 
 1104.
 
-Grains de maïs concassés
-
-pour usages techniques
-
-1.—
-
-Autres grains travaillés d’épeautre,
-mondés ou perlés
 Autres grains travaillés de froment
 (blé), de seigle, de méteil ou de triticale, mondés ou perlés
 Autres grains travaillés de millet
-
-pour usages techniques
-
-40.—
 
 pour usages techniques
 
@@ -1549,8 +1552,6 @@ pour usages techniques
 —.35
 
 1104.
-1104.
-1104.
 
 1104.
 1104.
@@ -1567,9 +1568,8 @@ pour usages techniques
 1107.
 1107.
 1107.
+1107.
 
-23 90
-29 13
 29 18
 29 22
 
@@ -1587,6 +1587,7 @@ pour usages techniques
 
 10 12
 10 93
+20 12
 20 12
 
 Autres grains travaillés de millet
@@ -1606,6 +1607,7 @@ Malt, non torréfié, non concassé
 Malt, non torréfié, non concassé
 Malt, non torréfié, concassé
 Malt, torréfié, non concassé
+Malt, torréfié, non concassé
 
 pour l’alimentation
 humaine sans résidus pour
@@ -1622,6 +1624,10 @@ humaine sans résidus pour
 l’affouragement
 pour l’alimentation
 humaine sans résidus pour
+l’affouragement
+pour la fabrication de
+denrées alimentaires avec
+résidus pour
 l’affouragement
 
 Taux du droit
@@ -1643,6 +1649,7 @@ exempt
 1.85
 10.—
 1.50
+exempt
 
 17
 
@@ -1660,14 +1667,8 @@ Emploi
 
 Malt, torréfié, non concassé
 
-exempt
-
 Fécule de pommes de terre
 
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
-l’affouragement
 pour la fabrication
 d’extraits de malt pour
 denrées alimentaires
@@ -1713,11 +1714,18 @@ graisses alimentaires
 
 —.10
 
+Graisses de porc (y compris le saindoux) et graisses de volailles
+
 pour usages techniques
 
 1.—
 
-1107.
+Saindoux
+
+auxiliaire pour la production de jambon
+
+13.15
+
 1107.
 1108.
 1108.
@@ -1735,9 +1743,9 @@ pour usages techniques
 1501.
 1501.
 
-18
+1501.
 
-20 12
+18
 
 20 12
 20 93
@@ -1767,8 +1775,8 @@ pour usages techniques
 20 99
 90 91
 90 99
+10 99
 
-Malt, torréfié, non concassé
 Malt, torréfié, concassé
 Amidon de froment (blé)
 Amidon de froment (blé)
@@ -1780,7 +1788,6 @@ Graines de colza
 Graines de tournesol
 
 Saindoux, fondus ou pressés
-Graisses de porc (y compris le saindoux) et graisses de volailles
 
 Taux du droit
 Fr. par 100 kg
@@ -1810,15 +1817,13 @@ Désignation de la marchandise
 
 Emploi
 
-1501.
+1502.
 
-Saindoux
+Graisses des animaux des espèces
+bovine, ovine ou caprine
 
-auxiliaire pour la production de jambon
 pour la fabrication de
 graisses alimentaires
-
-1502.
 
 1503.
 
@@ -1833,7 +1838,6 @@ graisses alimentaires
 
 1508.
 
-10 99
 10 91
 10 99
 90 91
@@ -1866,14 +1870,10 @@ graisses alimentaires
 90 98
 90 99
 
-Graisses des animaux des espèces
-bovine, ovine ou caprine
-
 Taux du droit
 Fr. par 100 kg
 brut
 
-13.15
 8.15
 
 Stéarine solaire, huile de saindoux,
