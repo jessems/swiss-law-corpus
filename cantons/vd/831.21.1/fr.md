@@ -1,473 +1,921 @@
 ---
 jurisdiction: "VD"
 number: "831.21.1"
-title: "RÈGLEMENT d'application de la loi du 13 novembre 2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
+title: "RÈGLEMENT d'application de la loi du 13 novembre 2007 sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité et sur le remboursement des frais de maladie et d'invalidité en matière de prestations complémentaires"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/118436/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/183861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21494"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
+Entrée en vigueur dès le 01.01.2020 (Actuelle)
+Document généré le : 22.02.2020
 
 RÈGLEMENT
 831.21.1
-d'application de la loi du 13 novembre 2007 sur les
-prestations complémentaires à l'assurance-vieillesse,
-survivants et invalidité
-(RLVPC)
-du 9 janvier 2008
+d'application de la loi du 13 novembre 2007 sur les prestations
+complémentaires à l'assurance vieillesse, survivants et
+invalidité et sur le remboursement des frais de maladie et
+d'invalidité en matière de prestations complémentaires
+(RLVPC-RFM)
+du 1 mai 2019
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS
-et à l'AI (Loi sur les prestations complémentaires ; LPC) [A]
-vu l'ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'AVS
-et à l'AI (OPC-AVS/AI) [B]
-vu la loi du 13 novembre 2007 sur les prestations complémentaires à
-l'assurance-vieillesse, survivants et invalidité (LVPC) [C]
+vu la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS/AI (LPC) ;
+vu l'ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'AVS et à l'AI (OPCAVS/AI) ;
+vu la loi du 13 novembre 2007 sur les prestations complémentaires à l'assurance-vieillesse,
+survivants et invalidité (LVPC) ;
+vu la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale
+(LAPRAMS) et son règlement d'application ;
+vu la loi du 5 décembre 1978 sur la planification et le financement des établissements
+sanitaires d'intérêt public (LPFES) et ses règlements d'application ;
+vu la loi du 10 février 2004 sur les mesures d'aide et d'intégration pour personnes handicapées
+(LAIH) et son règlement d'application ;
 vu le préavis du Département de la santé et de l'action sociale
 
 arrête
-[A] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI
 
-(RS 831.30)
-[B] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurancevieillesse, survivants et invalidité (RS 831.301)
-[C] Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse,
-survivants et invalidité (RSV 831.21)
-
-Chapitre I
+Titre I
 Art. 1
 
-Organisation et procédure
-Présentation de la demande
+GENERALITES
+But du règlement
 
-1 Pour exercer son droit à une prestation complémentaire, le requérant doit remplir une
+1 Le présent règlement a pour but de régler l'octroi des prestations complémentaires à l'AVS et à l'AI (ci-
 
-formule officielle de demande, la signer et l'accompagner des justificatifs nécessaires.
-2 La Caisse cantonale de compensation (ci-après : la Caisse) peut, au besoin, exiger du
-
-requérant la présentation de ses dernières déclarations fiscales ou de ses dernières
-décisions de taxation.
+après les PC AVS/AI), soit la prestation complémentaire annuelle et le remboursement des frais de
+maladie et d'invalidité.
 
 1
 
 Art. 2
 
-Personnes habilitées à présenter une demande
+Autorités compétentes
 
-1 Le requérant signe la formule de demande. En cas d'incapacité, son représentant légal,
+1 Le présent règlement est appliqué par la Caisse cantonale vaudoise de compensation AVS (ci-après la
 
-son conjoint, son partenaire enregistré, ses proches parents en ligne ascendante ou
-descendante, ses frères et soeurs, ainsi que les tiers et les autorités pouvant demander
-le paiement de la prestation complémentaire sont habilités à signer la demande.
-2 La personne ou l'autorité qui signe la demande doit collaborer à son instruction en
+Caisse).
 
-fournissant toutes les informations utiles. A défaut, la Caisse est habilitée à prendre une
-décision de non-entrée en matière.
+2 Le département en charge de l'action sociale (ci-après le Département), par sa Direction en charge des
+
+assurances sociales :
+a.
+
+veille à la bonne application du présent règlement. Il vérifie notamment le caractère économique des
+prestations délivrées et l'affectation conforme des aides ;
+
+b.
+
+peut effectuer des contrôles auprès des fournisseurs délivrant des prestations au titre du présent
+règlement ;
+
+c.
+
+édicte les directives d'exécution nécessaires.
 
 Art. 3
 
-Instruction de la demande
+Contrôle et surveillance des homes
 
-1 Les agences d'assurances sociales (ci-après : les agences) doivent aide et conseils
+1 Conformément à l'article 4
 
-aux personnes qui remplissent une formule de demande.
+LVPC, dans les délais fixés par le Département, les homes fournissent, sur
+des formules adéquates, toutes les informations utiles à l'élaboration de leur budget et à la justification
+des taxes journalières. Ils fournissent notamment les comptes d'exploitation, de pertes et profits et de
+bilan, ainsi que les données statistiques relatives à l'exploitation.
+2 Sur demande du Département, les homes fournissent tous renseignements et pièces permettant de
 
-2 Les agences examinent les pièces justificatives et vérifient l'exactitude des
+vérifier l'affectation conforme des PC AVS/AI allouées aux titres des taxes journalières et des dépenses
+personnelles.
+3 Pour le surplus, le Département édicte les directives applicables en matière de contrôle et de
 
-renseignements fournis en s'assurant qu'aucune omission n'a été faite dans la
-description des éléments nécessaires au calcul de la prestation complémentaire.
-3 Pour le surplus, les requérants séjournant dans un home peuvent obtenir de la
-
-direction du home les mêmes prestations que celles indiquées aux alinéas 1 et 2.
+surveillance des homes.
 
 Art. 4
 
-Commissions d'enquêtes AVS
+Définition du home
 
-1 La commission d'enquête AVS concernée, conformément aux articles 17 et suivants
+1 Est considéré comme home, toute institution telle que définie par l'article 2 LVPC.
 
-du règlement sur les agences d'assurances sociales [D] , vérifie et atteste l'exactitude
-des renseignements donnés.
+Titre II
 
-2 Le préavis de la commission d'enquête AVS n'est pas demandé si le requérant réside
+PRESTATION COMPLEMENTAIRE ANNUELLE
 
-dans un home.
+Chapitre I
 
-[D] Règlement du 28.10.2004 sur les agences d'assurances sociales ( BLV 831.15.1)
+Demande
 
 Art. 5
 
-Obligation de collaborer et de renseigner
+Présentation de la demande
 
-1 L'ayant droit ou son représentant légal ou, le cas échéant, le tiers ou l'autorité à qui la
+1 Pour exercer son droit à une prestation complémentaire annuelle, le requérant doit remplir une
 
-prestation complémentaire est versée, doit communiquer sans retard à la Caisse tout
-changement dans la situation personnelle et toute modification sensible de la situation
-matérielle du bénéficiaire de la prestation (état de famille, état civil, domicile, montant
-du revenu et de la fortune, etc.).
-2 La Caisse ou l'agence peut notamment demander aux autorités fiscales de la
+formule officielle de demande, la signer et lui joindre les justificatifs nécessaires.
 
-renseigner sur le revenu et la fortune du requérant.
+2 La Caisse peut, au besoin, exiger du requérant la présentation de ses dernières déclarations fiscales
+
+ou de ses dernières décisions de taxation.
 
 2
 
 Art. 6
 
-Fixation de la prestation complémentaire
+Personnes habilitées à présenter une demande
 
-1 La Caisse prend pour chaque ayant droit une décision fixant la prestation
+1 Le requérant signe la formule de demande. En cas d'incapacité, son représentant légal, son conjoint,
 
-complémentaire annuelle, payable régulièrement par mensualités.
+son partenaire enregistré, ses parents, ses enfants, ses frères et soeurs, ainsi que les tiers et les
+autorités pouvant demander le paiement de la prestation complémentaire annuelle, sont habilités à
+signer la demande.
+
+2 La personne ou l'autorité qui signe la demande doit collaborer à son instruction en fournissant toutes
+
+les informations utiles. A défaut, la Caisse est habilitée à prendre une décision de non-entrée en
+matière.
 
 Art. 7
 
-Relation avec l'assurance-maladie
+Instruction de la demande
 
-1 Conformément à l'article 18 de la loi du 25 juin 1996 d'application vaudoise de la loi
+1 Les agences d'assurances sociales (ci-après les agences) doivent aide et conseils aux personnes qui
 
-fédérale sur l'assurance-maladie (LVLAMal) [E] , les primes de l'assurance obligatoire des
-soins dues par les ayants droit aux prestations complémentaires sont intégralement
-subsidiées par le budget ressortissant à la LVLAMal. Pour ce motif, les limites de revenu
-déterminant le droit aux prestations complémentaires ne sont pas augmentées.
-2 Le requérant d'une prestation complémentaire qui présente un excédent de revenu
+remplissent une formule de demande.
 
-déterminant égal ou inférieur à la prime moyenne cantonale de l'assurance-maladie
-obligatoire des soins a droit, d'une part, au remboursement intégral de sa
-prime d'assurance-maladie conformément à l'alinéa 1 et, d'autre part, à la prise en
-charge, au sens de la présente législation, des frais de maladie et d'invalidité, de moyens
-auxiliaires ainsi qu'au versement de l'allocation de Noël.
-3 Le requérant d'une prestation complémentaire qui présente un excédent de revenu
+2 Les agences examinent les pièces justificatives et vérifient l'exactitude des renseignements fournis
 
-déterminant supérieur à la prime moyenne cantonale de l'assurance-maladie obligatoire
-des soins a droit à la prise en charge, au sens de la présente législation, des frais de
-maladie et d'invalidité ainsi que des moyens auxiliaires dès qu'il a assumé lui-même une
-part équivalente à cet excédent réduit d'un montant égal à la prime moyenne cantonale
-de l'assurance-maladie.
-[E] Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-
+en s'assurant qu'aucune omission n'a été faite dans la description des éléments nécessaires au calcul
+de la prestation complémentaire annuelle.
+3 Les requérants séjournant dans un home peuvent obtenir de la direction du home les
 
-maladie ( BLV 832.01)
+mêmes prestations que celles indiquées aux alinéas 1 et 2.
 
 Art. 8
 
-Communication de la décision
+Commissions d'enquêtes AVS
+
+1 La commission d'enquête AVS concernée, conformément aux articles 17 et suivants du règlement du
+
+28 janvier 2004 sur les agences d'assurances sociales, vérifie et atteste l'exactitude des
+renseignements donnés.
+
+2 Le préavis de la commission d'enquête AVS n'est pas demandé si le requérant réside dans un home.
+
+Art. 9
+
+Obligation de collaborer et de renseigner
+
+1 Le bénéficiaire, son représentant légal ou, le cas échéant, le tiers ou l'autorité à qui la prestation
+
+complémentaire annuelle est versée, doit communiquer sans retard à la Caisse tout changement dans
+la situation personnelle et toute modification sensible de la situation matérielle déterminante pour le
+calcul des PC AVS/AI (état de famille, état civil, domicile, montant du revenu et de la fortune, etc.).
+2 La Caisse ou l'agence peut demander aux autorités cantonales, notamment fiscales, de la renseigner
+
+sur la situation personnelle et financière du requérant.
+
+Chapitre II
+Art. 10
+
+Procédure
+
+Fixation de la prestation complémentaire annuelle
+
+1 La Caisse prend pour chaque ayant droit une décision fixant la prestation complémentaire annuelle,
+
+payable par mensualités.
+
+3
+
+Art. 11
+
+Communication de la décision 1
 
 1 La décision est communiquée :
 
 a.
 
-à l'ayant droit ou à son représentant légal ;
+au requérant, à son représentant légal ou aux personnes ayant signé la demande conformément à
+l'article 6, alinéa 1;
 
 b.
 
-aux personnes ou institutions auxquelles la prestation complémentaire est
-payée ;
+aux personnes ou institutions auxquelles la prestation complémentaire annuelle est payée ;
 
 c.
 
-à l'agence concernée ou à la direction du home dans lequel séjourne le
-bénéficiaire.
+à l'agence concernée ;
 
-Art. 9
+d.
 
-Versement de la prestation complémentaire
+...
 
-1 Le versement de la prestation complémentaire est en principe effectué sur un compte
-
-bancaire ou un compte postal. La Caisse peut toutefois admettre un paiement par
-mandat si des motifs pertinents le justifient.
-
-3
-
-2 Lorsque la Caisse est aussi compétente pour le versement de la rente AVS ou AI ou de
-
-l'allocation pour impotent, elle réunit ces rentes et la prestation complémentaire en un
-seul versement.
-3 Pour des personnes séjournant en home, le département en charge de la santé et de
-
-l'action sociale (ci-après : le département) [F] encourage le versement des prestations
-sociales aux homes, conformément aux possibilités prévues dans les contrats
-d'hébergement ; conformément à l'article 20 LPGA [G] , le département impose ce mode
-de versement lorsqu'il apparaît que le bénéficiaire n'utilise pas les prestations pour
-payer le home dans lequel il séjourne. Dans ces cas, le home tient un compte spécifique
-et propre à chaque bénéficiaire afin de permettre aux services compétents du
-département de vérifier l'affectation conforme des montants reçus.
-4 L'allocation de Noël est versée à l'ayant droit lui-même ou à son représentant légal. Le
-
-versement à une tierce personne, à une banque ou à d'autres institutions, à la demande
-et pour le compte de l'ayant droit, n'est pas autorisé ; sont réservées les décisions prises
-par la Caisse en raison de circonstances particulières.
-[F] Actuellement Département de la santé et de l'action sociale
-
-[G] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances
-
-sociales (RS 830.1)
-
-Chapitre II
-Art. 10
-
-Prise en compte de la fortune
-
-Montant de fortune prise en compte
-
-1 Conformément à l'article 3, alinéa 1, lettre e de la LVPC [H] , le montant de fortune pris
-
-en compte pour les bénéficiaires d'une rente de vieillesse vivant dans un home est fixé à
-un cinquième.
-[H] Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
-
-Art. 11
-
-Estimation de la valeur vénale des immeubles
-
-1 Conformément à l'article 17, alinéas 4 et 5 OPC – AVS/AI [B] , la valeur vénale des
-
-immeubles qui ne servent pas d'habitation au requérant ou à une personne comprise
-dans le calcul de la prestation complémentaire, ou qui ont fait l'objet d'un
-dessaisissement à titre onéreux ou gratuit, est estimée par le Service des assurances
-sociales et de l'hébergement (ci-après : le SASH).
-2 En présence d'immeubles agricoles, l'estimation des biens-fonds s'opère sur la base de
-
-la valeur vénale ou de la valeur de rendement, dans la mesure où celle-ci est applicable
-en vertu des dispositions du droit foncier rural et du droit successoral paysan ; dans les
-deux situations, le service précité requiert l'avis d'une institution compétente.
-3 Les immeubles situés dans un autre canton sont pris en considération conformément
-
-à la réglementation de ce canton.
-
-4
-
-[B] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-
-
-vieillesse, survivants et invalidité (RS 831.301)
-
-Chapitre III
 Art. 12
 
-Taxe journalière en home et montant reconnu
-pour les dépenses personnelles
+Versement de la prestation complémentaire annuelle
 
-Taxe journalière en home
+1 Le versement de la prestation complémentaire annuelle est en principe effectué sur le compte
 
-1 Conformément aux article 2 et 3, alinéa 1, lettre d de la LVPC [H] , la taxe journalière en
+bancaire ou postal du bénéficiaire.
 
-home prise en considération est fixée en application des législations relatives à l'aide
-aux personnes recourant à l'action médico-sociale, aux mesures d'aide et d'intégration
-pour personnes handicapées ainsi qu'à la protection des mineurs.
+2 Lorsque la Caisse est aussi compétente pour le versement de la rente AVS ou AI ou de l'allocation
 
-2 Les taxes journalières fixées conformément à l'alinéa précédent sont communiquées à
+pour impotent, elle réunit ces rentes et la prestation complémentaire annuelle en un seul versement.
+3 Pour des personnes séjournant en home, le Département encourage le versement des prestations
 
-la Caisse par le SASH.
+sociales aux homes, conformément aux possibilités prévues dans les contrats d'hébergement. Le
+Département peut imposer ce mode de versement lorsque les conditions de l'article 20 de la loi
+fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (ci-après LPGA) sont
+réalisées. Dans ces cas, le home tient un compte spécifique et propre à chaque bénéficiaire afin de
+permettre aux services compétents du Département de vérifier l'affectation conforme des montants
+reçus.
+4 L'allocation de Noël est versée au bénéficiaire lui-même ou à son représentant légal. Le versement à
 
-[H] Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
+une tierce personne ou à d'autres institutions, à la demande et pour le compte du bénéficiaire, n'est pas
+autorisé ; sont réservées les décisions prises par la Caisse en raison de circonstances particulières.
+5 Le versement du montant pour dépenses personnelles (ci-après MDP) se fait conformément à la
+
+directive édictée par le Département en la matière.
 
 Art. 13
 
-Décompte complémentaire des ayants droit
+Relation avec l'assurance-maladie
 
-1 Pour tenir compte de situations particulières (entrée ou sortie d'un établissement en
+1 Conformément à l'article 18 de la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur
 
-cours de mois, changement de statut de l'ayant droit, etc.), la Caisse peut établir un
-décompte complémentaire pour le mois en cause.
+l'assurance-maladie (ci-après LVLAMal), les primes de l'assurance obligatoire des soins dues par les
+bénéficiaires de PC AVS/AI sont subsidiées par le budget ressortissant à la LVLAMal, jusqu'à
+concurrence de la prime cantonale de référence.
 
+Chapitre III
 Art. 14
 
-Montant reconnu pour les dépenses personnelles
+Modalités de calcul
 
-1 Conformément à l'article 3, alinéa 1, lettre d de la LVPC [H] , un montant mensuel
+Montant de fortune pris en compte
 
-de 240 francs pour les personnes seules et de 480 francs pour les couples est à prendre
-en compte dans le calcul du revenu des bénéficiaires séjournant dans un home, afin de
-leur permettre de faire face à leurs dépenses personnelles.
-[H] Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
+1 Conformément à l'article 3, alinéa 1, lettre e LVPC, le montant de fortune pris en compte pour les
+
+bénéficiaires d'une rente de vieillesse vivant dans un home est fixé à un cinquième.
+
+1
+
+Modifié par le règlement du 11.09.2019 entré en vigueur le 01.01.2020
+
+4
 
 Art. 15
 
-Contrôle et surveillance
+Estimation de la valeur vénale des immeubles
 
-1 Conformément à l'article 4 de la LVPC [H] , dans les délais fixés par les services
+1 Conformément à l'article 17, alinéas 4 et 5
 
-compétents, les homes fournissent, sur des formules adéquates, toutes les
-informations utiles à l'élaboration de leur budget et à la justification des taxes
-journalières. Ils fournissent notamment les comptes d'exploitation, de pertes et profits
-et de bilan, ainsi que les données statistiques relatives à l'exploitation.
-2 Sur demande des services compétents, les homes fournissent tous renseignements et
+OPC – AVS/AI, la valeur vénale des immeubles qui ne
+servent pas d'habitation principale au requérant ou à une personne comprise dans le calcul de la
+prestation complémentaire annuelle, ou qui ont fait l'objet d'un dessaisissement à titre onéreux ou
+gratuit, est estimée par le Département.
+2 En présence d'immeubles agricoles, l'estimation des biens-fonds s'opère sur la base de la valeur
 
-pièces permettant de vérifier l'affectation conforme des prestations complémentaires
-allouées aux titres des taxes journalières et des dépenses personnelles.
+vénale ou de la valeur de rendement, dans la mesure où celle-ci est applicable en vertu des dispositions
+du droit foncier rural et du droit successoral paysan ; dans les deux situations, le Département requiert
+l'avis d'une institution compétente.
+3 Les immeubles situés dans un autre canton sont pris en considération conformément à la
 
-5
-
-3 En matière de contrôle et de surveillance des établissements médico-sociaux, des lits
-
-pour malades chroniques des hôpitaux et des centres de traitement et de réadaptation
-ainsi que des homes non médicalisés, sont applicables les normes de contrôle et de
-surveillance fixées par la législation d'aide aux personnes recourant à l'action médicosociale [I] .
-
-[H] Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
-
-[I] Actuellement loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-
-
-sociale (BLV 850.11)
+réglementation de ce canton.
 
 Chapitre IV
 Art. 16
 
-Frais de maladie et d'invalidité
+Taxe journalière en home
 
-Définition des frais remboursés
+Fixation de la taxe journalière
 
-1 Conformément aux articles 14 et 34 de la LPC [A] , les frais de maladie et d'invalidité
+1 Conformément aux articles 2 et 3, alinéa 1, lettre d LVPC, la taxe journalière en home prise en
 
-remboursés sont définis par analogie aux articles 3 à 18 de l'ordonnance relative au
-remboursement des frais de maladie et des frais résultant de l'invalidité en matière de
-prestations complémentaires (OMPC) [J] dans sa teneur en vigueur
-au 31 décembre 2007. Les articles 17 à 19 sont réservés.
-[A] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI
+considération est fixée en application des législations relatives à l'aide aux personnes recourant à
+l'action médico-sociale, aux mesures d'aide et d'intégration pour personnes handicapées ainsi qu'à la
+protection des mineurs.
+2 Les taxes journalières fixées conformément à l'alinéa précédent sont communiquées à la Caisse par
 
-(RS 831.30)
-
-[J] Ordonnance du 29.12.1997 relative au remboursement des frais de maladie et
-
-des frais résultant de l’invalidité en matière de prestations complémentaires (RS
-831.301.1)
+le Département.
 
 Art. 17
 
-Frais de traitement dentaire 1
+Décompte complémentaire
 
-1 Les frais de traitement dentaire sont soumis à une procédure d'estimation et de
+1 Pour tenir compte de situations particulières (entrée ou sortie d'un établissement en cours de mois,
 
-remboursement fixée dans le cadre d'une convention passée entre le département et les
-médecins-dentistes du canton de Vaud. Un arrêté du Conseil d'Etat fixe les modalités de
-remboursement applicables pour les frais de traitements dentaires dispensés par des
-médecins-dentistes n'ayant pas adhéré à la convention précitée.
-2 Le montant des frais soumis à la présentation d'un devis peut être inférieur à celui fixé
+changement de statut du bénéficiaire des PC AVS/AI, etc.), la Caisse peut établir un décompte
+complémentaire pour le mois en cause.
 
-par l'article 8, alinéa 3 OMPC [J] . Les frais admis sont fixés dans un référentiel annexé à
-la convention et établi par le médecin-dentiste conseil de l'Administration cantonale.
-Les devis sont préalablement approuvés par le médecin-dentiste conseil, dont les
-déterminations fondent les décisions de la Caisse, y compris pour les médecinsdentistes non signataires de la convention.
+Titre III
 
-3 Conformément à l'article 20, la convention prévoit le remboursement direct des frais de
+REMBOURSEMENT DES FRAIS DE MALADIE ET
+D'INVALIDITE
 
-traitement dentaire aux médecins-dentistes. Les frais sont remboursés à l'ayant droit
-lorsque son médecin-dentiste n'est pas signataire de la convention.
+Chapitre I
 
-1 Modifié par le Règlement du 27.03.2019 entré en vigueur le 01.01.2019
+Dispositions générales
 
-6
+Section I
 
-[J] Ordonnance du 29.12.1997 relative au remboursement des frais de maladie et
-
-des frais résultant de l’invalidité en matière de prestations complémentaires (RS
-831.301.1)
+Principes
 
 Art. 18
 
-Frais d'aide, de soins et d'assistance à domicile
+Champ d'application
 
-1 Les soins et tâches d'assistance à domicile, à l'exclusion des soins relevant de la
+1 Conformément à l'article 3, alinéa 1, lettre f LVPC, le présent règlement fixe les limites du
 
-législation fédérale sur l'assurance-maladie [K] , peuvent être dispensés par du personnel
-soignant engagé directement par les bénéficiaires lorsque ces prestations ne peuvent
-être assumées par une organisation de soins à domicile reconnue.
-2 Pour être pris en charge par les prestations complémentaires, les frais d'aide à
+remboursement des frais de maladie et d'invalidité, dûment établis, aux bénéficiaires de PC AVS/AI.
+2 Le bénéficiaire d'une prestation complémentaire annuelle qui présente un excédent de revenu
 
-domicile mentionnés à l'alinéa premier doivent préalablement faire l'objet d'une
-évaluation périodique. En application du principe d'économicité, l'évaluation respecte
-les critères de nécessité et d'adéquation des frais d'aide à domicile.
-3 L'organe chargé des évaluations est l'Organe médico-social vaudois (ci-après :
+déterminant égal ou inférieur à la prime moyenne cantonale de l'assurance-maladie obligatoire des
+soins a droit à la prise en charge, au sens du présent règlement, des frais de maladie et d'invalidité.
+5
 
-l'OMSV), institué par la loi du 5 décembre 1967 créant un organisme médico-social [L] .
-L'OMSV, par le biais des associations et fondations régionales d'aide à domicile (centres
-médico-sociaux), évalue les soins et les tâches d'assistance justifiés. Pour les
-bénéficiaires d'une allocation pour impotent de degré moyen ou grave, l'OMSV définit
-également le profil professionnel des personnes qui en sont chargées.
-[K] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+3 Le bénéficiaire d'une prestation complémentaire qui présente un excédent de revenu déterminant
 
-[L] Actuellement loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à
-
-domicile ( BLV 801.11)
+supérieur à la prime moyenne cantonale de l'assurance-maladie obligatoire des soins a droit à la prise
+en charge, au sens du présent règlement, des frais de maladie et d'invalidité ainsi que des moyens
+auxiliaires dès qu'il a assumé lui-même une part équivalente à cet excédent réduit d'un montant égal à
+la prime moyenne cantonale de l'assurance-maladie.
 
 Art. 19
 
-Frais liés à un régime alimentaire particulier
+Catalogue des prestations
 
-1 Par exception à l'article 9 OMPC [J] , le montant annuel de 2'100 Frs.- n'est pas pris en
+1 Les frais de maladie et d'invalidité suivants sont remboursés par la Caisse dans les limites d'une
 
-compte de manière forfaitaire mais fait l'objet d'une évaluation et d'une fixation au cas
-par cas par l'OMSV. Ce montant est révisé périodiquement.
-[J] Ordonnance du 29.12.1997 relative au remboursement des frais de maladie et
+fourniture économique et adéquate des prestations, et pour autant que les conditions posées par le
+présent règlement soient réalisées :
+a.
 
-des frais résultant de l’invalidité en matière de prestations complémentaires (RS
-831.301.1)
+frais de moyens auxiliaires;
+
+b.
+
+frais d'aide, de soins et d'assistance à domicile ou dans d'autres structures ambulatoires;
+
+c.
+
+frais liés aux cures balnéaires et aux séjours de convalescence prescrits par un médecin;
+
+d.
+
+frais liés à un régime alimentaire particulier;
+
+e.
+
+frais de transport vers le centre de soins le plus proche;
+
+f.
+
+frais de moyens dentaires;
+
+g.
+
+frais payés au titre de la participation aux coûts selon l'article 64 LAMal (quote-part et franchise).
+
+2 Le Département peut faire examiner le caractère économique et adéquat des prestations.
+3 Le Département précise les modalités d'application par voie de directive (ci-après la directive
+
+départementale).
 
 Art. 20
 
-Remboursement direct au fournisseur de prestations
+Subsidiarité
 
-1 En application de l'article 14, alinéa 7 de la LPC [A] , la Caisse rembourse directement le
+1 La participation de l'Etat au remboursement des frais de maladie et d'invalidité au sens du présent
 
-fournisseur si cela est prévu dans le cadre d'une convention. Lorsqu'une convention ne
-peut pas être conclue, le remboursement des frais de maladie et d'invalidité au
-fournisseur peut néanmoins être décidé par la Caisse si des circonstances particulières
-le justifient.
-2 Le département encourage la conclusion de conventions permettant de payer
+règlement est subsidiaire aux prestations des assurances sociales et des régimes sociaux ainsi qu'à
+toutes les autres ressources du bénéficiaire, y compris les assurances privées.
+2 Il appartient au bénéficiaire de s'adresser en priorité aux autres assurances et régimes sociaux; à
 
-directement aux assureurs-maladie les frais dus au titre de la participation aux coûts
-selon l'article 64 de la loi fédérale sur l'assurance-maladie du 18 mars 1994 [K] .
-7
+défaut, le remboursement des frais au sens du présent règlement peut être refusé.
 
-[A] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI
-
-(RS 831.30)
-
-[K] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Chapitre V
 Art. 21
 
-Dispositions finales
+Personnes dont les frais sont remboursés
 
-Avance de l'Etat
+1 Les frais de maladie et d'invalidité doivent incomber au bénéficiaire de la prestation complémentaire
 
-1 Le département verse à la Caisse, au dernier jour ouvrable de chaque mois au plus
+annuelle lui-même ou à des membres de la famille compris dans le calcul de cette prestation.
 
-tard, la somme prévue pour le paiement des prestations complémentaires du mois
-suivant, y compris le paiement des frais de maladie et d'invalidité ainsi que les frais
-administratifs qu'entraînent pour la Caisse l'application de la LVPC [C] et du présent
-règlement.
+2 Les frais pris en charge ou qui doivent être supportés par un tiers en vertu d'une obligation juridique
 
-[C] Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse,
+ne sont pas remboursés, à moins qu'il ne soit établi que le tiers débiteur n'est pas en mesure de faire
+face à son obligation ou que l'on ne saurait exiger de lui qu'il la remplisse. L'obligation juridique résulte
+notamment de prestations de l'assurance-maladie, de l'assurance-accident ou d'autres assurances,
+d'un contrat d'entretien viager ou d'une obligation d'entretien.
+3 Les frais de maladie ou d'invalidité payés à titre d'avance par des régimes sociaux ou des institutions
 
-survivants et invalidité (RSV 831.21)
+d'utilité publique, par des parents ou des connaissances sans obligation juridique, sont remboursés.
+
+6
 
 Art. 22
 
-Poursuite
+Montants maximaux
 
-1 Les décisions de la Caisse passées en force sont assimilables aux jugements
+1 Les montants totaux maximaux des frais de maladie et d'invalidité remboursés correspondent à ceux
 
-exécutoires au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la poursuite
-pour dettes et la faillite [M] .
-[M] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+fixés à l'article 14, alinéas 3 à 5 LPC.
+
+2 Des remboursements maximaux par catégorie de prestations sont en outre précisés dans la directive
+
+départementale, notamment en l'absence de conventions avec les fournisseurs.
 
 Art. 23
 
-Abrogation
+Période déterminante pour le remboursement
 
-1 L'arrêté du 24 mars 1971 concernant l'application de la loi du 29 novembre 1965 sur
+1 Les frais de maladie et d'invalidité, dûment établis, sont pris en compte pour l'année civile au cours de
 
-les prestations complémentaires à l'assurance vieillesse, survivants et invalidité est
-abrogé.
+laquelle la facture a été établie.
+
+2 En principe, la date de la facture ou du décompte de l'assureur-maladie est considérée comme
+
+déterminante.
+
+3 Lorsqu'une prestation complémentaire annuelle en cours est supprimée, les frais de maladie et
+
+d'invalidité peuvent être ultérieurement remboursés pour autant que le traitement ou l'achat ait eu lieu
+à un moment où le droit à la prestation complémentaire annuelle existait encore.
 
 Art. 24
 
-Entrée en vigueur
+Délai de dépôt de la demande de remboursement
 
-1 Le département est chargé de l'exécution du présent règlement qui entre en vigueur
+1 Les frais de maladie et d'invalidité au sens du présent règlement sont remboursés aux conditions de
 
-le 1er janvier 2008.
+l'article 15 LPC. En particulier, le remboursement doit être demandé dans les quinze mois à compter de
+la facturation.
+2 Le remboursement est en principe effectué sur le compte bancaire ou postal du bénéficiaire, sous
 
+réserve de l'article 27.
+
+Art. 25
+
+Rapport avec les prestations d'autres assurances
+
+1 L'octroi d'une allocation pour impotent (ci-après API) de l'assurance-vieillesse et survivants, de
+
+l'assurance-invalidité, de l'assurance-accidents ou de l'assurance militaire n'est pas assimilé à une
+prise en charge par d'autres assurances.
+2 Le montant remboursable peut être augmenté, conformément à l'article 14, alinéa 4 LPC ou à l'article
+
+19b OPC-AVS/AI. Cette augmentation est subsidiaire au versement de l'allocation pour impotent de
+l'assurance-invalidité ou de l'assurance-accidents ou de la contribution d'assistance de l'assuranceinvalidité.
+
+3 Dans la mesure où l'assurance-maladie a pris en compte l'allocation pour impotent de l'assurance-
+
+invalidité ou de l'assurance-accidents, ou la contribution d'assistance de l'assurance-invalidité, pour
+fixer le montant des frais de soins et d'aide à domicile qu'elle est tenue de rembourser, l'allocation pour
+impotent ou la contribution d'assistance ne sont pas portées en déduction des frais considérés.
+4 Dans les cas visés à l'article 14, alinéa 5 LPC, les alinéas 2 et 3 sont applicables par analogie.
+
+Art. 26
+
+Remboursement après le décès du bénéficiaire
+
+1 Lorsque le bénéficiaire des PC AVS/AI est décédé, les frais de maladie et d'invalidité sont remboursés
+
+à ses ayants cause s'ils en font la demande dans les douze mois à compter du décès.
+
+7
+
+Art. 27
+
+Lieu de fourniture des prestations occasionnant des frais
+
+1 Les frais de maladie et d'invalidité ne sont remboursés que si les prestations ou acquisitions ont eu
+
+lieu en Suisse.
+
+2 Les frais de prestations ou acquisitions à l'étranger sont exceptionnellement remboursés si elles se
+
+sont révélées indispensables pendant un séjour hors de Suisse.
+
+3 Les frais des cures balnéaires et des séjours de convalescence à l'étranger ne sont pas remboursés.
+4 Lorsqu'un moyen auxiliaire qui ne peut être obtenu en prêt ou en location en Suisse est acheté à
+
+l'étranger, son prix peut être remboursé s'il est inférieur à celui pratiqué en Suisse.
+
+Art. 28
+
+Remboursement en tiers-payant
+
+1 En application de l'article 14, alinéa 7 LPC, la Caisse rembourse directement le fournisseur de
+
+prestations si cela est prévu dans le cadre d'une convention.
+
+2 En l'absence de convention, le remboursement des frais de maladie et d'invalidité peut être versé par
+
+la Caisse directement au fournisseur de prestations, notamment pour garantir une affectation
+conforme ou si des circonstances particulières le justifient. Le fournisseur de prestations adresse une
+demande écrite à la Caisse.
+
+Chapitre II
+
+Prise en charge des divers types de frais
+
+Section I
+
+Moyens auxillaires
+
+Art. 29
+
+Droit au remboursement de moyens auxiliaires
+
+1 Les bénéficiaires de PC AVS/AI ont droit à une participation au remboursement des dépenses
+
+occasionnées par l'acquisition, la location ou l'obtention à titre de prêt de moyens auxiliaires énumérés
+dans la directive départementale, à concurrence des montants maximaux prévus par cette directive.
+2 Les dispositions de la législation en matière d'assurance-invalidité s'appliquent par analogie au
+
+remboursement des frais de réparation, d'adaptation et de renouvellement de moyens auxiliaires.
+
+Art. 30
+
+Simplicité, économicité et adéquation des moyens auxiliaires
+
+1 Les frais de participation à l'achat, les coûts de location ou d'obtention en prêt de moyens auxiliaires
+
+sont remboursés à condition qu'il s'agisse de modèles économiques, simples et adéquats.
+
+2 La directive départementale précise les processus et les modalités des remboursements.
+
+Art. 31
+
+Remise et reprise de moyens auxiliaires provenant de dépôts de l'AI
+
+1 Si le moyen auxiliaire à remettre à titre de prêt est disponible dans un dépôt de l'AI, le bénéficiaire ne
+
+peut prétendre à l'obtention d'un équipement neuf.
+
+2 La reprise, l'entreposage et la réutilisation des moyens auxiliaires remis en prêt sont régis par les
+
+prescriptions de la législation en matière d'assurance-invalidité, par les conventions conclues par la
+Caisse avec les fournisseurs ou par les prescriptions fixées dans la directive départementale.
 8
+
+Art. 32
+
+Frais se rapportant à des appareils d'appel à l'aide
+
+1 Les bénéficiaires de PC AVS/AI ont droit à une participation au remboursement des frais d'installation
+
+et de location découlant d'appareils d'appel à l'aide.
+
+2 La directive départementale fixe les conditions de prise en charge et les montants maximaux des
+
+remboursements.
+
+Art. 33
+
+Frais de traduction
+
+1 Les frais de traduction nécessaires dans un contexte de soins en cas de maladie ou d'invalidité (à
+
+domicile ou en hébergement) sont remboursés aux conditions et à hauteur des montants fixés par voie
+de conventions entre le Département et les prestataires de service.
+2 En l'absence de convention, le Département fixe dans la directive les conditions et les montants
+
+maximaux pris en charge.
+
+Section II
+Art. 34
+
+Structures intermédiaires
+Définition de la structure intermédiaire
+
+1 Est considérée comme structure intermédiaire, toute structure ainsi que les prestations délivrées par
+
+celle-ci, telles que définies par la LAPRAMS et la LAIH, permettant de favoriser le maintien à domicile.
+
+Art. 35
+
+Frais se rapportant aux courts séjours, aux séjours à temps partiel et aux séjours
+de transition
+
+1 Une participation journalière au coût de la prestation, non prise en charge par la LAPRAMS ou par
+
+d'autres régimes sociaux, est remboursée en cas de court séjour, de séjour à temps partiel et de séjour
+de transition, au sens de la LAPRAMS ou de la LAIH.
+2 La directive départementale fixe les modalités et les montants maximaux de cette participation.
+
+Art. 36
+
+Accueil temporaire
+
+1 Les prestations dispensées dans les centres d'accueil temporaire (ci-après CAT) au sens de l'article
+
+13 LAPRAMS sont remboursées au titre de frais de maladie et d'invalidité, selon les modalités définies
+dans une convention conclue par le Département avec les exploitants de CAT.
+2 Les frais d'aide, de soins et d'assistance afférents à des personnes accueillies dans un centre de jour
+
+ou une structure d'accueil de jour analogue, sont remboursés si la personne y séjourne plus d'une demijournée et si la structure de jour relève d'une institution publique ou d'une institution privée reconnue
+d'utilité publique au sens de la LPFES.
+3 En l'absence de convention, le Département fixe dans la directive départementale les conditions, les
+
+modalités et les montants maximaux des remboursements.
+
+9
+
+Art. 37
+
+Prestations socio-éducatives dans les logements supervisés
+
+1 Les prestations socio-éducatives fournies dans les logements supervisés au sens de l'article 16
+
+LAPRAMS ont pour but d'assurer l'accompagnement de personnes souffrant d'un handicap mental ou
+de troubles psychiques pour effectuer les actes nécessaires à leur réhabilitation sociale à domicile par
+du personnel formé.
+2 Elles sont remboursées selon les modalités prévues dans les conventions conclues par le
+
+Département avec les fournisseurs de prestations socio-éducatives.
+
+3 En l'absence de convention, le Département fixe dans la directive départementale les prestations
+
+prises en charge, les conditions et les montants maximaux des remboursements.
+
+Art. 38
+
+Prestations fournies dans les logements protégés
+
+1 Une participation est accordée au titre de frais de maladie et d'invalidité pour les frais inhérents aux
+
+prestations fournies dans les logements protégés au sens de l'article 16 LAPRAMS, notamment
+l'animation, la jouissance des locaux communs, l'encadrement sécurisant, avec lesquels le
+Département a conclu une convention et aux modalités prévues par celle-ci.
+
+2 En l'absence de convention, le Département fixe dans la directive départementale les conditions, les
+
+modalités et les montants maximaux des remboursements.
+
+Art. 39
+
+Colocations Alzheimer
+
+1 Les PC AVS/AI remboursent les prestations fournies dans les colocations Alzheimer, qui sont un type
+
+de logement protégé au sens de l'article 16 LAPRAMS, selon les tarifs et les modalités prévus dans les
+conventions conclues par le Département avec les exploitants de ces colocations.
+2 Le montant pris en charge ne doit pas dépasser le coût journalier d'un séjour en EMS.
+3 En l'absence de convention, le Département fixe dans la directive départementale les conditions, les
+
+modalités et les montants maximaux des remboursements.
+
+Art. 40
+
+Frais se rapportant à des cures
+
+1 Une participation journalière est remboursée pour les frais afférents à des cures balnéaires ou
+
+thermales prescrites par un médecin.
+
+2 La directive départementale fixe le montant, les conditions et les modalités de cette participation.
+
+Art. 41
+
+Participation aux coûts des soins dans les structures de soins de jour ou de nuit
+
+1 La participation aux coûts des soins dans une structure de soins de jour ou de nuit (ci-après SSJN) au
+
+sens de l'article 26h, alinéa 2 LPFES autre qu'un CAT, est remboursée aux bénéficiaires de PC AVS/AI
+vivant à domicile.
+2 La directive départementale fixe les conditions et les modalités de remboursement.
+
+10
+
+Section III
+Art. 42
+
+Prestations à domicile
+Frais se rapportant à des prestations d'aide au ménage et à des tâches
+d'assistance
+
+1 Les frais, dûment attestés, d'aide au ménage ou de tâches d'assistance rendus nécessaires en raison
+
+de l'âge, de l'invalidité, d'un accident ou de la maladie sont remboursés, sous réserve des frais à charge
+de l'assurance obligatoire des soins, lorsque ces prestations sont fournies à titre professionnel.
+2 Sont également remboursés les frais de prestations mentionnées à l'alinéa 1 dispensées par des
+
+membres de la famille qui ne sont pas pris en compte dans le calcul de la prestation complémentaire
+annuelle et qui subissent, en raison de l'aide fournie, une perte de gain notable durant une période
+prolongée.
+3 Les montants maximaux reconnus sont ceux fixés à l'article 14, alinéas 3 à 5 LPC. Par ailleurs, le
+
+montant maximal reconnu, par année et par personne, est de :
+a.
+
+CHF 4'800.- lorsque l'aide est fournie par des personnes privées ou par des organisations privées et
+que le bénéficiaire n'a pas d'API ou qu'il a une API faible ;
+
+b.
+
+CHF 2'400.- lorsque l'aide est fournie par un membre de la famille. Ce montant est de CHF 25'000.lorsque le membre de la famille renonce à exercer son activité lucrative ou la réduit et subit ainsi une
+perte de gain.
+
+4 La part patronale et salariale des cotisations dues aux assurances sociales fédérales et cantonales
+
+(AVS, AI, APG, AC, AF, AA, LPP et prestations complémentaires cantonales pour familles) est comprise
+dans les frais visés par l'article 42.
+5 La directive départementale établit la liste des prestations remboursées; elle fixe les modalités
+
+d'évaluation, les tarifs et les conditions des remboursements.
+
+Art. 43
+
+Frais se rapportant à des prestations d'accompagnement à domicile
+
+1 Les prestations d'accompagnement à domicile conventionnellement reconnues par le Département
+
+sont remboursées au titre de frais de maladie et d'invalidité.
+
+2 La directive départementale dresse la liste des organismes autorisés à fournir ces prestations et fixe
+
+les modalités de remboursement.
+
+3 En l'absence de convention, le Département fixe dans la directive départementale les conditions et les
+
+montants maximaux des remboursements.
+
+Art. 44
+
+Frais se rapportant à des prestations de relève à domicile
+
+1 Les prestations de relève à domicile conventionnellement reconnues par le Département sont
+
+remboursées au titre de frais de maladie et d'invalidité.
+
+2 La directive départementale dresse la liste des organismes autorisés à fournir ces prestations et fixe
+
+les modalités de remboursement.
+
+3 En l'absence de convention, le Département fixe dans la directive départementale les conditions et les
+
+montants maximaux des remboursements.
+
+11
+
+Art. 45
+
+Frais de régime alimentaire
+
+1 Les frais supplémentaires dûment établis, occasionnés par un régime alimentaire prescrit par un
+
+médecin et indispensable à la survie du bénéficiaire, sont remboursés si ce bénéficiaire ne vit ni dans
+un home ni dans un hôpital.
+2 Le montant maximal reconnu est de CHF 175.- par mois et de CHF 2'100.- par année.
+3 La directive départementale fixe les modalités des remboursements.
+
+Section IV
+Art. 46
+
+Transports
+Frais admis
+
+1 Les frais de transport dûment établis et non couverts par l'assurance obligatoire des soins sont
+
+remboursés s'ils ont été occasionnés en Suisse et résultent d'une urgence.
+
+2 Sont également pris en compte les frais de transport dûment établis jusqu'au lieu de soins le plus
+
+proche ainsi que le retour à domicile.
+
+3 Le tarif appliqué est celui des transports publics en deuxième classe pour le trajet le plus direct.
+4 Si la mobilité réduite ou l'état de santé oblige la personne assurée à recourir à un autre moyen de
+
+transport, les frais correspondants sont remboursés, subsidiairement à l'assurance obligatoire des
+soins.
+5 La directive départementale fixe les conditions, les modalités et les limites au remboursement.
+
+Section V
+Art. 47
+
+Frais dentaires et orthodontiques
+Frais de traitement admis
+
+1 Les frais de traitement dentaire et orthodontique sont remboursés conformément au Référentiel des
+
+Prestations Dentaires admises pour le paiement des frais (version 2017) et au tarif
+conventionnellement admis par le Département ou fixé par arrêté du Conseil d'Etat.
+
+2 Ces frais font l'objet d'une procédure d'estimation et de remboursement et doivent être soumis au
+
+médecin-dentiste conseil de l'Administration cantonale, dont les déterminations fondent les décisions
+de la Caisse, s'ils dépassent un montant de CHF 500.-. Lorsque les frais sont inférieurs à la limite
+précitée, la Caisse statue seule.
+3 Les frais de traitement orthodontique sont remboursés, après validation du médecin-dentiste conseil,
+
+exclusivement pour des personnes mineures et uniquement pour la part non prise en charge par
+l'assurance-maladie ou par l'assurance-invalidité.
+
+4 L'assurance dentaire complémentaire pour les enfants mineurs peut également être prise en charge,
+
+aux conditions fixées dans la directive départementale.
+
+5 Les coûts admis au sens du présent article sont remboursés uniquement sur la base d'une facture
+
+validée. La procédure d'estimation et de remboursement est fixée dans la directive départementale.
+
+12
+
+6 Exceptionnellement, des traitements débutés avant l'issue de la procédure d'estimation mentionnée à
+
+l'alinéa 2 peuvent faire l'objet d'une prise en charge totale ou partielle si le médecin-dentiste conseil
+donne son autorisation a posteriori.
+
+Section VI
+Art. 48
+
+Assurances sociales
+Assurance obligatoire des soins
+
+1 Sont remboursés :
+
+a.
+
+la participation prévue par l'article 64 LAMal aux coûts des prestations remboursées par l'assurance
+obligatoire des soins, soit la franchise et la quote-part, (sans le frais de séjour en cas
+d'hospitalisation) en vertu de l'article 24 LAMal;
+
+b.
+
+les coûts des soins répercutés sur le bénéficiaire en application de l'article 25a, alinéa 5, LAMal.
+
+2 Si une personne opte pour une assurance avec une franchise plus élevée au sens de l'article 93
+
+OAMal, la participation aux coûts mentionnée à l'alinéa premier, lettre a), est remboursée à hauteur d'un
+montant annuel maximum fixé dans la directive départementale.
+3 Le Département fixe dans la directive départementale les montants maximaux des remboursements.
+
+Art. 49
+
+Cas de rigueur
+
+1 Dans les cas dignes d'intérêt ou pour des motifs d'équité, le Département peut décider de prendre en
+
+charge des frais de maladie et d'invalidité en dérogation des conditions posées dans le présent
+règlement et la directive départementale.
+
+2 L'opportunité de cette prise en charge et le montant de celle-ci sont examinés au cas par cas par le
+
+Département.
+
+Chapitre III
+Art. 50
+
+Procédure
+
+Acompte et versements de l'Etat
+
+1 Le Département verse à la Caisse, au dernier jour ouvrable de chaque mois au plus tard, la somme
+
+prévue pour le remboursement des frais de maladie et d'invalidité.
+
+2 L'Etat couvre les frais administratifs de la Caisse engendrés par l'application du présent règlement
+
+selon les modalités fixées dans la convention conclue avec la Caisse.
+
+Titre IV
+Art. 51
+
+DISPOSITIONS FINALES
+Abrogation
+
+1 Le règlement du 9 janvier 2008 d'application de la loi du 13 novembre 2007 sur les prestations
+
+complémentaires à l'assurance-vieillesse, survivants et invalidité est abrogé.
+
+13
+
+Art. 52
+
+Dispositions transitoires concernant le remboursement de frais de maladie et
+d'invalidité
+
+1 Le nouveau droit s'applique dès l'entrée en vigueur du présent règlement, sous réserve de l'alinéa 2.
+2 Les décisions plus favorables rendues préalablement à l'entrée en vigueur du présent règlement
+
+continuent à s'appliquer jusqu'à la prochaine réévaluation quadriennale du dossier du bénéficiaire,
+dans les domaines suivants:
+a.
+
+la perte de gain pour un membre de la famille ;
+
+b.
+
+les frais liés à un régime alimentaire.
+
+Art. 53
+
+Exécution et entrée en vigueur
+
+1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
+
+entre en vigueur le 1er janvier 2020.
+
+14
