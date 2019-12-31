@@ -5,696 +5,327 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/752"
 title: "Loi fédérale du 18 mars 2016 sur les services de certification dans le domaine de la signature électronique et des autres applications des certificats numériques (Loi sur la signature électronique)"
 short: "SCSE"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/752/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-752-20170101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/752/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-752-20200101-fr-xml-5.xml"
+format: "akn"
 ---
 
 943.03
-Loi fédérale
-sur les services de certification dans le domaine
-de la signature électronique et des autres applications
-des certificats numériques*
+
+Loi fédérale <br>sur les services de certification dans le domaine de la signature électronique et des autres applications des certificats numériques[^1]*
+
 (Loi sur la signature électronique, SCSE)
-du 18 mars 2016 (Etat le 1er janvier 2017)
+
+du 18 mars 2016 (État le 1<sup>er</sup> janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 95, al. 1, et 122, al. 1, de la Constitution1,
-vu le message du Conseil fédéral du 15 janvier 20142,
+
+vu les art. 95, al. 1, et 122, al. 1, de la Constitution[^2], <br>vu le message du Conseil fédéral du 15 janvier 2014[^3],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet et but
 
-Art. 1
+<sup>1</sup>
 
-Objet et but
+La présente loi règle:
 
-1 La présente loi règle:
+- a. les exigences de qualité auxquelles doivent répondre certains certificats numériques et leur utilisation;
+- b. les conditions auxquelles les fournisseurs de services de certification dans le domaine de la signature électronique et des autres applications des certificats numériques (services de certification) peuvent être reconnus;
+- c. les droits et les devoirs des fournisseurs reconnus de services de certification.
 
-a.
+<sup>2</sup> À l’exception de la responsabilité au sens des art. 17 et 18, elle ne règle pas les effets juridiques de l’utilisation des certificats numériques.
 
-les exigences de qualité auxquelles doivent répondre certains certificats numériques et leur utilisation;
+<sup>3</sup>
 
-b.
+Elle vise à:
 
-les conditions auxquelles les fournisseurs de services de certification dans le
-domaine de la signature électronique et des autres applications des certificats
-numériques (services de certification) peuvent être reconnus;
+- a. promouvoir la fourniture de services de certification sûrs à un large public;
+- b. favoriser l’utilisation des certificats numériques, des signatures électroniques et des cachets électroniques;
+- c. permettre la reconnaissance internationale des fournisseurs de services de certification et de leurs prestations.
 
-c.
-
-les droits et les devoirs des fournisseurs reconnus de services de certification.
-
-2 A l’exception de la responsabilité au sens des art. 17 et 18, elle ne règle pas les
-effets juridiques de l’utilisation des certificats numériques.
-3 Elle vise à:
-
-a.
-
-promouvoir la fourniture de services de certification sûrs à un large public;
-
-b.
-
-favoriser l’utilisation des certificats numériques, des signatures électroniques
-et des cachets électroniques;
-
-c.
-
-permettre la reconnaissance internationale des fournisseurs de services de
-certification et de leurs prestations.
-
-Art. 2
-
-Définitions
+###### Art. 2 Définitions
 
 Au sens de la présente loi, on entend par:
-RO 2016 4651
-*
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 101
-2
-FF 2014 957
 
-1
+- a. *signature électronique:* un ensemble de données électroniques qui sont jointes ou liées logiquement à d’autres données électroniques et qui servent à vérifier leur authenticité;
+- b.
+  *signature électronique avancée:* une signature électronique qui remplit les conditions suivantes:
+  - 1. être liée uniquement au titulaire,
+  - 2. permettre d’identifier le titulaire,
+  - 3. être créée par des moyens que le titulaire peut garder sous son contrôle exclusif,
+  - 4. être liée aux données auxquelles elle se rapporte de telle sorte que toute modification ultérieure des données soit détectable;
+- c. *signature électronique réglementée*: une signature électronique avancée créée au moyen d’un dispositif sécurisé de création de signature au sens de l’art. 6 et fondée sur un certificat réglementé se rapportant à une personne physique et valable au moment de sa création;
+- d. *cachet électronique réglementé:* une signature électronique avancée créée au moyen d’un dispositif sécurisé de création de cachet au sens de l’art. 6 et fondée sur un certificat réglementé se rapportant à une entité IDE au sens de l’art. 3, al. 1, let. c, de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises (LIDE)[^4] et valable au moment de la création du cachet électronique;
+- e. *signature électronique qualifiée:* une signature électronique réglementée fondée sur un certificat qualifié;
+- f. *certificat numérique*: une attestation numérique qui lie la clé publique d’une paire asymétrique de clés cryptographiques à son titulaire;
+- g. *certificat réglementé:* un certificat numérique qui remplit les conditions fixées à l’art. 7 et est délivré par un fournisseur de services de certification reconnu en vertu de la présente loi;
+- h. *certificat qualifié:* un certificat réglementé qui remplit les conditions fixées à l’art. 8;
+- i. *horodatage électronique*: l’attestation que des données numériques déterminées existent à un moment précis;
+- j. *horodatage électronique qualifié:*un horodatage électronique qui est opéré par un fournisseur de services de certification reconnu en vertu de la présente loi et qui est muni d’un cachet électronique réglementé;
+- k. *fournisseur de services de certification (fournisseur):* un organisme qui certifie des données dans un environnement électronique et qui délivre à cette fin des certificats numériques;
+- l. *organisme de reconnaissance:* un organisme qui est habilité à reconnaître et à surveiller les fournisseurs en vertu des règles d’accréditation de la législation sur les entraves techniques au commerce[^5].
 
-943.03
+# Section 2 Reconnaissance des fournisseurs
 
-3
+###### Art. 3 Conditions de la reconnaissance
 
-2
+<sup>1</sup>
 
-Exercice du commerce
+Peuvent être reconnues comme fournisseurs les personnes physiques ou morales qui:
 
-a.
+- a. sont inscrites au registre du commerce;
+- b. sont en mesure de délivrer et de gérer des certificats qualifiés conformément aux exigences de la présente loi;
+- c. emploient du personnel possédant les connaissances, l’expérience et les qualifications nécessaires;
+- d. utilisent des systèmes et des produits informatiques, notamment des dispositifs de création de signature et de cachet, qui soient fiables et sûrs;
+- e. possèdent des ressources ou des garanties financières suffisantes;
+- f. ont contracté les assurances nécessaires à la couverture de la responsabilité visée à l’art. 17 et des frais que peuvent entraîner les mesures prévues à l’art. 14, al. 2 et 3;
+- g. assurent le respect du droit applicable, notamment de la présente loi et de ses dispositions d’exécution.
 
-signature électronique: un ensemble de données électroniques qui sont
-jointes ou liées logiquement à d’autres données électroniques et qui servent à
-vérifier leur authenticité;
+<sup>2</sup>
 
-b.
+Les conditions fixées à l’al. 1 sont applicables également aux fournisseurs étrangers. L’organisme de reconnaissance suisse peut reconnaître un fournisseur étranger qui est déjà reconnu par un organisme étranger s’il est prouvé que:
 
-signature électronique avancée: une signature électronique qui remplit les
-conditions suivantes:
-1. être liée uniquement au titulaire,
-2. permettre d’identifier le titulaire,
-3. être créée par des moyens que le titulaire peut garder sous son contrôle
-exclusif,
-4. être liée aux données auxquelles elle se rapporte de telle sorte que toute
-modification ultérieure des données soit détectable;
+- a. la reconnaissance a été octroyée conformément au droit de l’État en question;
+- b. les règles du droit de l’État étranger applicables à l’octroi de la reconnaissance sont équivalentes à celles du droit suisse;
+- c. l’organisme de reconnaissance étranger possède des qualifications équivalentes à celles qui sont exigées d’un organisme de reconnaissance suisse;
+- d. l’organisme de reconnaissance étranger garantit sa collaboration à l’organisme de reconnaissance suisse pour la surveillance du fournisseur en Suisse.
 
-c.
+<sup>3</sup> Les unités administratives de la Confédération, des cantons et des communes peuvent être reconnues comme fournisseurs sans avoir à s’inscrire au registre du commerce.
 
-signature électronique réglementée: une signature électronique avancée
-créée au moyen d’un dispositif sécurisé de création de signature au sens de
-l’art. 6 et fondée sur un certificat réglementé se rapportant à une personne
-physique et valable au moment de sa création;
+###### Art. 4 Désignation de l’organisme d’accréditation
 
-d.
+<sup>1</sup> Le Conseil fédéral désigne l’organisme d’accréditation des organismes de reconnaissance (organisme d’accréditation).
 
-cachet électronique réglementé: une signature électronique avancée créée au
-moyen d’un dispositif sécurisé de création de cachet au sens de l’art. 6 et
-fondée sur un certificat réglementé se rapportant à une entité IDE au sens de
-l’art. 3, al. 1, let. c, de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises (LIDE)3 et valable au moment de la création du cachet électronique;
+<sup>2</sup> Faute d’organisme de reconnaissance accrédité, le Conseil fédéral désigne comme tel l’organisme d’accréditation ou un autre organisme approprié.
 
-e.
+###### Art. 5 Liste des fournisseurs reconnus
 
-signature électronique qualifiée: une signature électronique réglementée
-fondée sur un certificat qualifié;
+<sup>1</sup> Les organismes de reconnaissance annoncent à l’organisme d’accréditation les fournisseurs qu’ils reconnaissent.
 
-f.
+<sup>2</sup> L’organisme d’accréditation tient à la disposition du public la liste des fournisseurs reconnus.
 
-certificat numérique: une attestation numérique qui lie la clé publique d’une
-paire asymétrique de clés cryptographiques à son titulaire;
+# Section 3 Élaboration, stockage et utilisation de clés cryptographiques
 
-g.
+###### Art. 6
 
-certificat réglementé: un certificat numérique qui remplit les conditions
-fixées à l’art. 7 et est délivré par un fournisseur de services de certification
-reconnu en vertu de la présente loi;
+<sup>1</sup> Le Conseil fédéral règle l’élaboration, le stockage et l’utilisation des clés cryptographiques pouvant faire l’objet de certificats réglementés au sens de la présente loi; il veille à assurer un degré de sécurité élevé conforme à l’évolution de la technique.
 
-h.
+<sup>2</sup>
 
-certificat qualifié: un certificat réglementé qui remplit les conditions fixées à
-l’art. 8;
+Les systèmes d’élaboration, de stockage et d’utilisation de clés cryptographiques privées, notamment les dispositifs de création de signatures et de cachets, doivent au moins:
 
-i.
+- a. garantir que les clés ne puissent, pratiquement, se rencontrer qu’une seule fois et que leur confidentialité soit suffisante;
+- b. garantir avec une marge de sécurité suffisante que les clés ne puissent être trouvées par déduction et que leur utilisation soit protégée contre toute falsification par les moyens techniques disponibles;
+- c. garantir que les clés peuvent être protégées de manière fiable par le titulaire légitime contre toute utilisation abusive.
 
-horodatage électronique: l’attestation que des données numériques déterminées existent à un moment précis;
+# Section 4 Certificats réglementés
 
-j.
+###### Art. 7 Conditions applicables aux certificats réglementés
 
-horodatage électronique qualifié: un horodatage électronique qui est opéré
-par un fournisseur de services de certification reconnu en vertu de la présente loi et qui est muni d’un cachet électronique réglementé;
+<sup>1</sup> Un certificat réglementé peut être délivré au nom d’une personne physique ou d’une entité IDE.
 
-k.
+<sup>2</sup>
 
-fournisseur de services de certification (fournisseur): un organisme qui certifie des données dans un environnement électronique et qui délivre à cette
-fin des certificats numériques;
+Il doit contenir les informations suivantes:
 
-RS 431.03
+- a. le numéro de série;
+- b. la mention qu’il est délivré à titre de certificat réglementé;
+- c. le nom ou la désignation du titulaire de la clé cryptographique privée; s’il existe un risque de confusion, le nom ou la désignation doit être complété par un élément distinctif;
+- d. pour les personnes physiques, éventuellement un pseudonyme identifié comme tel à la place du nom;
+- e. pour les entités IDE, le numéro unique d’identification des entreprises au sens de la LIDE[^6];
+- f. la clé cryptographique publique;
+- g. la durée de validité;
+- h. le nom, le pays d’établissement et le cachet électronique réglementé du fournisseur qui délivre le certificat.
 
-L sur la signature électronique
+<sup>3</sup>
 
-l.
+Le certificat peut également contenir les éléments suivants:
 
-943.03
+- a. les qualités spécifiques du titulaire de la clé cryptographique privée, telles que ses qualifications professionnelles;
+- b. si le titulaire est une personne physique, la mention qu’elle est habilitée à représenter une entité IDE;
+- c. le domaine d’utilisation pour lequel le certificat est prévu;
+- d. la valeur limite des transactions pour lesquelles le certificat est prévu.
 
-organisme de reconnaissance: un organisme qui est habilité à reconnaître et
-à surveiller les fournisseurs en vertu des règles d’accréditation de la législation sur les entraves techniques au commerce4.
+<sup>4</sup> Le Conseil fédéral règle le format des certificats réglementés.
 
-Section 2
+###### Art. 8 Conditions supplémentaires applicables aux certificats qualifiés
 
-Reconnaissance des fournisseurs
+<sup>1</sup> Le certificat qualifié ne peut être délivré qu’à une personne physique.
 
-Art. 3
+<sup>2</sup> Il contient la mention qu’il est destiné à n’être utilisé que pour la signature électronique.
 
-Conditions de la reconnaissance
+<sup>3</sup> Il contient, en lieu et place de la mention visée à l’art. 7, al. 2, let. b, la mention qu’il est délivré à titre de certificat qualifié.
 
-1 Peuvent être reconnues comme fournisseurs les personnes physiques ou morales
+# Section 5 Devoirs des fournisseurs reconnus
 
-qui:
-a.
+###### Art. 9 Délivrance des certificats réglementés
 
-sont inscrites au registre du commerce;
+<sup>1</sup>
 
-b.
+Les fournisseurs reconnus exigent de toute personne qui demande la délivrance d’un certificat réglementé:
 
-sont en mesure de délivrer et de gérer des certificats qualifiés conformément
-aux exigences de la présente loi;
+- a. pour une personne physique: qu’elle se présente en personne et qu’elle apporte la preuve de son identité;
+- b. pour une entité IDE qui n’est pas une personne physique: qu’une personne habilitée à la représenter se présente en personne et apporte la preuve de son identité et de son pouvoir de représentation.
 
-c.
+<sup>2</sup> Ils vérifient que les qualifications professionnelles et les autres qualités spécifiques (art. 7, al. 3, let. a) ont été confirmées par l’organisme compétent.
 
-emploient du personnel possédant les connaissances, l’expérience et les qualifications nécessaires;
+<sup>3</sup> Ils vérifient que la mention des pouvoirs de représentation (art. 7, al. 3, let. b) a été approuvée par l’entité IDE représentée.
 
-d.
+<sup>4</sup> Le Conseil fédéral désigne les documents de nature à prouver l’identité des personnes qui demandent un certificat et, le cas échéant, à justifier de leurs qualités spécifiques. Il peut prévoir de dispenser les demandeurs de l’obligation de se présenter en personne à certaines conditions.
 
-utilisent des systèmes et des produits informatiques, notamment des dispositifs de création de signature et de cachet, qui soient fiables et sûrs;
+<sup>5</sup> Les fournisseurs reconnus s’assurent en outre que les personnes qui demandent un certificat réglementé possèdent la clé cryptographique privée qui s’y rapporte.
 
-e.
+<sup>6</sup> Ils peuvent déléguer l’identification d’un requérant à un tiers (bureau d’enregistrement). Ils répondent de l’exécution correcte de cette tâche par ce dernier.
 
-possèdent des ressources ou des garanties financières suffisantes;
+###### Art. 10 Obligation d’informer et de documenter
 
-f.
+<sup>1</sup> Les fournisseurs reconnus tiennent à la disposition du public leurs conditions contractuelles générales et des informations sur leur politique de certification.
 
-ont contracté les assurances nécessaires à la couverture de la responsabilité
-visée à l’art. 17 et des frais que peuvent entraîner les mesures prévues à
-l’art. 14, al. 2 et 3;
+<sup>2</sup> Ils informent leurs clients, au plus tard lors de la délivrance du certificat réglementé, des conséquences de l’utilisation abusive de leur clé cryptographique privée et des dispositions à prendre, selon les circonstances, pour assurer la confidentialité de cette clé.
 
-g.
+<sup>3</sup> Ils tiennent un journal de leurs activités. Le Conseil fédéral fixe la durée pendant laquelle le journal et les documents qui s’y rapportent doivent être conservés.
 
-assurent le respect du droit applicable, notamment de la présente loi et de ses
-dispositions d’exécution.
+###### Art. 11 Annulation des certificats réglementés
 
-2 Les conditions fixées à l’al. 1 sont applicables également aux fournisseurs étran-
+<sup>1</sup>
 
-gers. L’organisme de reconnaissance suisse peut reconnaître un fournisseur étranger
-qui est déjà reconnu par un organisme étranger s’il est prouvé que:
-a.
+Les fournisseurs reconnus annulent immédiatement le certificat réglementé:
 
-la reconnaissance a été octroyée conformément au droit de l’Etat en question;
+- a. si le titulaire ou son représentant le demande;
+- b. s’il s’avère qu’il a été obtenu de manière illicite ou que les renseignements visés à l’art. 7, al. 3, ne sont pas ou ne sont plus exacts;
+- c. s’il ne permet plus de garantir le lien avec le titulaire.
 
-b.
+<sup>2</sup> Dans le cas de l’al. 1, let. a, ils s’assurent que la personne qui a demandé l’annulation a qualité pour le faire.
 
-les règles du droit de l’Etat étranger applicables à l’octroi de la reconnaissance sont équivalentes à celles du droit suisse;
+<sup>3</sup> Ils informent immédiatement de l’annulation le titulaire du certificat réglementé.
 
-c.
+###### Art. 12 Service d’annuaire pour les certificats réglementés
 
-l’organisme de reconnaissance étranger possède des qualifications équivalentes à celles qui sont exigées d’un organisme de reconnaissance suisse;
+<sup>1</sup> Tout fournisseur reconnu garantit aux intéressés de pouvoir vérifier de façon fiable, en tout temps et selon une procédure usuelle, la validité de tous les certificats réglementés qu’il a délivrés.
 
-d.
+<sup>2</sup> Il peut en outre offrir un service d’annuaire permettant aux intéressés de rechercher et de consulter les certificats réglementés qu’il a délivrés. Un certificat n’est inscrit dans cet annuaire qu’à la demande de son titulaire.
 
-l’organisme de reconnaissance étranger garantit sa collaboration à l’organisme de reconnaissance suisse pour la surveillance du fournisseur en
-Suisse.
+<sup>3</sup> Les pouvoirs publics peuvent consulter ces données gratuitement.
 
-3 Les
+<sup>4</sup> Le Conseil fédéral détermine la durée minimale pendant laquelle les certificats réglementés qui ne sont plus valables doivent pouvoir continuer d’être vérifiés.
 
-unités administratives de la Confédération, des cantons et des communes
-peuvent être reconnues comme fournisseurs sans avoir à s’inscrire au registre du
-commerce.
+###### Art. 13 Horodatage électronique qualifié
 
-4
+Les fournisseurs reconnus procèdent, sur demande, à un horodatage électronique qualifié.
 
-RS 946.51, 946.511, 946.512, 946.513.7
+###### Art. 14 Cessation d’activité
 
-3
+<sup>1</sup> Les fournisseurs reconnus annoncent en temps utile à l’organisme d’accréditation la cessation de leur activité. Ils lui annoncent immédiatement toute commination de faillite qui leur a été notifiée.
 
-943.03
+<sup>2</sup> L’organisme d’accréditation charge un autre fournisseur reconnu de tenir la liste des certificats réglementés valables, échus ou annulés et de conserver le journal des activités et les documents qui s’y rapportent. Lorsqu’il n’y a pas de fournisseur reconnu, le Conseil fédéral désigne l’organisme compétent pour reprendre ces tâches. Le fournisseur reconnu qui cesse son activité supporte les frais qui en résultent.
 
-Exercice du commerce
+<sup>3</sup> L’al. 2 est également applicable en cas de faillite d’un fournisseur reconnu.
 
-Art. 4
+###### Art. 15 Protection des données
 
-Désignation de l’organisme d’accréditation
+<sup>1</sup> Les fournisseurs reconnus et les bureaux d’enregistrement qu’ils ont mandatés ne peuvent traiter que les données personnelles nécessaires à l’accomplissement de leurs tâches. Tout commerce de ces données est interdit.
 
-1 Le Conseil fédéral désigne l’organisme d’accréditation des organismes de recon-
+<sup>2</sup> Au surplus, la législation sur la protection des données est applicable.
 
-naissance (organisme d’accréditation).
-2 Faute d’organisme de reconnaissance accrédité, le Conseil fédéral désigne comme
+# Section 6 Surveillance des fournisseurs reconnus
 
-tel l’organisme d’accréditation ou un autre organisme approprié.
-Art. 5
+###### Art. 16
 
-Liste des fournisseurs reconnus
+<sup>1</sup> Les organismes de reconnaissance assurent la surveillance des fournisseurs reconnus conformément aux règles de la législation sur les entraves techniques au commerce[^7].
 
-1 Les organismes de reconnaissance annoncent à l’organisme d’accréditation les
+<sup>2</sup> Lorsqu’un organisme de reconnaissance retire la reconnaissance à un fournisseur, il l’annonce immédiatement à l’organisme d’accréditation. L’art. 14, al. 2, est applicable.
 
-fournisseurs qu’ils reconnaissent.
-2 L’organisme d’accréditation tient à la disposition du public la liste des fournisseurs
+# Section 7 Responsabilité
 
-reconnus.
+###### Art. 17 Responsabilité des fournisseurs
 
-Section 3
-Elaboration, stockage et utilisation de clés cryptographiques
-Art. 6
-1 Le Conseil fédéral règle l’élaboration, le stockage et l’utilisation des clés crypto-
+<sup>1</sup> Lorsque les fournisseurs reconnus contreviennent à des obligations découlant de la présente loi ou de ses dispositions d’exécution, ils répondent du dommage causé au titulaire d’un certificat réglementé valable et aux tiers qui se sont fiés à ce certificat.
 
-graphiques pouvant faire l’objet de certificats réglementés au sens de la présente loi;
-il veille à assurer un degré de sécurité élevé conforme à l’évolution de la technique.
-2 Les systèmes d’élaboration, de stockage et d’utilisation de clés cryptographiques
+<sup>2</sup> Il leur incombe d’apporter la preuve qu’ils ont respecté les obligations découlant de la présente loi et de ses dispositions d’exécution.
 
-privées, notamment les dispositifs de création de signatures et de cachets, doivent au
-moins:
-a.
+<sup>3</sup> Les fournisseurs reconnus ne peuvent exclure leur responsabilité découlant de la présente loi pour les dommages causés par eux-mêmes ou leurs auxiliaires. Ils ne répondent toutefois pas du dommage résultant de l’inobservation ou de la violation d’une restriction de l’utilisation du certificat (art. 7, al. 3, let. c et d).
 
-garantir que les clés ne puissent, pratiquement, se rencontrer qu’une seule
-fois et que leur confidentialité soit suffisante;
+###### Art. 18 Responsabilité des organismes de reconnaissance
 
-b.
+Lorsque les organismes de reconnaissance contreviennent à des obligations découlant de la présente loi ou de ses dispositions d’exécution, ils répondent du dommage causé au titulaire d’un certificat réglementé valable et aux tiers qui se sont fiés à ce certificat. L’art. 17, al. 2 et 3, s’applique par analogie.
 
-garantir avec une marge de sécurité suffisante que les clés ne puissent être
-trouvées par déduction et que leur utilisation soit protégée contre toute falsification par les moyens techniques disponibles;
+###### Art. 19[^8] Prescription
 
-c.
+<sup>1</sup> Les actions prévues par la présente loi se prescrivent par trois ans à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne tenue à réparation, et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.
 
-garantir que les clés peuvent être protégées de manière fiable par le titulaire
-légitime contre toute utilisation abusive.
+<sup>2</sup> Si le fait dommageable résulte d’un acte punissable de la personne tenue à réparation, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.
 
-Section 4
+<sup>3</sup> Les prétentions résultant d’un contrat sont réservées.
 
-Certificats réglementés
+# Section 8 Conventions internationales
 
-Art. 7
+###### Art. 20
 
-Conditions applicables aux certificats réglementés
+<sup>1</sup>
 
-1 Un certificat réglementé peut être délivré au nom d’une personne physique ou
+Le Conseil fédéral peut conclure des conventions internationales pour faciliter l’utilisation et la reconnaissance juridique internationales des signatures électroniques et des autres applications de clés cryptographiques, notamment sur:
 
-d’une entité IDE.
-2 Il doit contenir les informations suivantes:
+- a. la reconnaissance des signatures électroniques, des cachets électroniques et des certificats numériques;
+- b. la reconnaissance des fournisseurs et l’accréditation des organismes de reconnaissance;
+- c. la reconnaissance des essais et des évaluations de conformité;
+- d. la reconnaissance des marques de conformité;
+- e. la reconnaissance des systèmes d’accréditation et des organismes accrédités;
+- f. l’octroi de mandats de normalisation à des organismes internationaux de normalisation, dans la mesure où la législation renvoie à des normes techniques déterminées ou lorsqu’un tel renvoi est prévu;
+- g. l’information et la consultation concernant l’élaboration, l’adoption, la modification et l’application de prescriptions ou de normes techniques.
 
-4
+<sup>2</sup> Il édicte les dispositions nécessaires à l’application des conventions internationales portant sur les domaines énumérés à l’al. 1.
 
-a.
+<sup>3</sup> Il peut déléguer à des organismes privés des activités relatives à l’information et à la consultation concernant l’élaboration, l’adoption et la modification de prescriptions ou de normes techniques et prévoir une indemnité à ce titre.
 
-le numéro de série;
+# Section 9 Dispositions finales
 
-b.
+###### Art. 21 Exécution
 
-la mention qu’il est délivré à titre de certificat réglementé;
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il tient compte du droit international pertinent et peut déclarer applicables des normes techniques internationales.
 
-L sur la signature électronique
+<sup>2</sup> Il peut charger l’Office fédéral de la communication d’édicter des prescriptions administratives et techniques.
 
-943.03
+<sup>3</sup> Afin d’atteindre le but de la loi, il peut charger une unité administrative fédérale ou cantonale de délivrer des certificats réglementés, valables aussi dans les rapports juridiques de droit privé, ou de participer à l’entreprise d’un fournisseur privé.
 
-c.
-
-le nom ou la désignation du titulaire de la clé cryptographique privée; s’il
-existe un risque de confusion, le nom ou la désignation doit être complété
-par un élément distinctif;
-
-d.
-
-pour les personnes physiques, éventuellement un pseudonyme identifié
-comme tel à la place du nom;
-
-e.
-
-pour les entités IDE, le numéro unique d’identification des entreprises au
-sens de la LIDE5;
-
-f.
-
-la clé cryptographique publique;
-
-g.
-
-la durée de validité;
-
-h.
-
-le nom, le pays d’établissement et le cachet électronique réglementé du
-fournisseur qui délivre le certificat.
-
-3 Le certificat peut également contenir les éléments suivants:
-
-a.
-
-les qualités spécifiques du titulaire de la clé cryptographique privée, telles
-que ses qualifications professionnelles;
-
-b.
-
-si le titulaire est une personne physique, la mention qu’elle est habilitée à
-représenter une entité IDE;
-
-c.
-
-le domaine d’utilisation pour lequel le certificat est prévu;
-
-d.
-
-la valeur limite des transactions pour lesquelles le certificat est prévu.
-
-4 Le Conseil fédéral règle le format des certificats réglementés.
-
-Art. 8
-
-Conditions supplémentaires applicables aux certificats qualifiés
-
-1 Le certificat qualifié ne peut être délivré qu’à une personne physique.
-2 Il contient la mention qu’il est destiné à n’être utilisé que pour la signature électro-
-
-nique.
-3 Il contient, en lieu et place de la mention visée à l’art. 7, al. 2, let. b, la mention
-
-qu’il est délivré à titre de certificat qualifié.
-
-Section 5
-
-Devoirs des fournisseurs reconnus
-
-Art. 9
-
-Délivrance des certificats réglementés
-
-1 Les fournisseurs reconnus exigent de toute personne qui demande la délivrance
-
-d’un certificat réglementé:
-
-5
-
-a.
-
-pour une personne physique: qu’elle se présente en personne et qu’elle apporte la preuve de son identité;
-
-b.
-
-pour une entité IDE qui n’est pas une personne physique: qu’une personne
-habilitée à la représenter se présente en personne et apporte la preuve de son
-identité et de son pouvoir de représentation.
-
-RS 431.03
-
-5
-
-943.03
-
-Exercice du commerce
-
-2 Ils vérifient que les qualifications professionnelles et les autres qualités spécifiques
-
-(art. 7, al. 3, let. a) ont été confirmées par l’organisme compétent.
-3 Ils vérifient que la mention des pouvoirs de représentation (art. 7, al. 3, let. b) a été
-
-approuvée par l’entité IDE représentée.
-4 Le Conseil fédéral désigne les documents de nature à prouver l’identité des per-
-
-sonnes qui demandent un certificat et, le cas échéant, à justifier de leurs qualités
-spécifiques. Il peut prévoir de dispenser les demandeurs de l’obligation de se présenter en personne à certaines conditions.
-5 Les fournisseurs reconnus s’assurent en outre que les personnes qui demandent un
-
-certificat réglementé possèdent la clé cryptographique privée qui s’y rapporte.
-6 Ils peuvent déléguer l’identification d’un requérant à un tiers (bureau d’enregistre-
-
-ment). Ils répondent de l’exécution correcte de cette tâche par ce dernier.
-Art. 10
-
-Obligation d’informer et de documenter
-
-1 Les
-
-fournisseurs reconnus tiennent à la disposition du public leurs conditions
-contractuelles générales et des informations sur leur politique de certification.
-
-2 Ils informent leurs clients, au plus tard lors de la délivrance du certificat régle-
-
-menté, des conséquences de l’utilisation abusive de leur clé cryptographique privée
-et des dispositions à prendre, selon les circonstances, pour assurer la confidentialité
-de cette clé.
-3 Ils tiennent un journal de leurs activités. Le Conseil fédéral fixe la durée pendant
-laquelle le journal et les documents qui s’y rapportent doivent être conservés.
-
-Art. 11
-
-Annulation des certificats réglementés
-
-1 Les fournisseurs reconnus annulent immédiatement le certificat réglementé:
-
-a.
-
-si le titulaire ou son représentant le demande;
-
-b.
-
-s’il s’avère qu’il a été obtenu de manière illicite ou que les renseignements
-visés à l’art. 7, al. 3, ne sont pas ou ne sont plus exacts;
-
-c.
-
-s’il ne permet plus de garantir le lien avec le titulaire.
-
-2 Dans
-
-le cas de l’al. 1, let. a, ils s’assurent que la personne qui a demandé
-l’annulation a qualité pour le faire.
-
-3 Ils informent immédiatement de l’annulation le titulaire du certificat réglementé.
-
-Art. 12
-
-Service d’annuaire pour les certificats réglementés
-
-1 Tout
-
-fournisseur reconnu garantit aux intéressés de pouvoir vérifier de façon
-fiable, en tout temps et selon une procédure usuelle, la validité de tous les certificats
-réglementés qu’il a délivrés.
-
-2 Il peut en outre offrir un service d’annuaire permettant aux intéressés de rechercher
-
-et de consulter les certificats réglementés qu’il a délivrés. Un certificat n’est inscrit
-dans cet annuaire qu’à la demande de son titulaire.
-6
-
-L sur la signature électronique
-
-943.03
-
-3 Les pouvoirs publics peuvent consulter ces données gratuitement.
-4 Le Conseil fédéral détermine la durée minimale pendant laquelle les certificats
-
-réglementés qui ne sont plus valables doivent pouvoir continuer d’être vérifiés.
-Art. 13
-
-Horodatage électronique qualifié
-
-Les fournisseurs reconnus procèdent, sur demande, à un horodatage électronique
-qualifié.
-Art. 14
-
-Cessation d’activité
-
-1 Les fournisseurs reconnus annoncent en temps utile à l’organisme d’accréditation
-
-la cessation de leur activité. Ils lui annoncent immédiatement toute commination de
-faillite qui leur a été notifiée.
-2 L’organisme d’accréditation charge un autre fournisseur reconnu de tenir la liste
-
-des certificats réglementés valables, échus ou annulés et de conserver le journal des
-activités et les documents qui s’y rapportent. Lorsqu’il n’y a pas de fournisseur
-reconnu, le Conseil fédéral désigne l’organisme compétent pour reprendre ces
-tâches. Le fournisseur reconnu qui cesse son activité supporte les frais qui en résultent.
-3 L’al. 2 est également applicable en cas de faillite d’un fournisseur reconnu.
-
-Art. 15
-
-Protection des données
-
-1 Les fournisseurs reconnus et les bureaux d’enregistrement qu’ils ont mandatés ne
-
-peuvent traiter que les données personnelles nécessaires à l’accomplissement de
-leurs tâches. Tout commerce de ces données est interdit.
-2 Au surplus, la législation sur la protection des données est applicable.
-
-Section 6
-
-Surveillance des fournisseurs reconnus
-
-Art. 16
-1 Les organismes de reconnaissance assurent la surveillance des fournisseurs recon-
-
-nus conformément aux règles de la législation sur les entraves techniques au commerce6.
-2 Lorsqu’un organisme de reconnaissance retire la reconnaissance à un fournisseur,
-
-il l’annonce immédiatement à l’organisme d’accréditation. L’art. 14, al. 2, est applicable.
-
-6
-
-RS 946.51, 946.511, 946.512, 946.513.7
-
-7
-
-943.03
-
-Exercice du commerce
-
-Section 7
-
-Responsabilité
-
-Art. 17
-
-Responsabilité des fournisseurs
-
-1 Lorsque les fournisseurs reconnus contreviennent à des obligations découlant de la
-
-présente loi ou de ses dispositions d’exécution, ils répondent du dommage causé au
-titulaire d’un certificat réglementé valable et aux tiers qui se sont fiés à ce certificat.
-2 Il leur incombe d’apporter la preuve qu’ils ont respecté les obligations découlant
-
-de la présente loi et de ses dispositions d’exécution.
-3 Les fournisseurs reconnus ne peuvent exclure leur responsabilité découlant de la
-
-présente loi pour les dommages causés par eux-mêmes ou leurs auxiliaires. Ils ne
-répondent toutefois pas du dommage résultant de l’inobservation ou de la violation
-d’une restriction de l’utilisation du certificat (art. 7, al. 3, let. c et d).
-Art. 18
-
-Responsabilité des organismes de reconnaissance
-
-Lorsque les organismes de reconnaissance contreviennent à des obligations découlant de la présente loi ou de ses dispositions d’exécution, ils répondent du dommage
-causé au titulaire d’un certificat réglementé valable et aux tiers qui se sont fiés à ce
-certificat. L’art. 17, al. 2 et 3, s’applique par analogie.
-Art. 19
-
-Prescription
-
-Les actions prévues par la présente loi se prescrivent par un an à compter du jour où
-la partie lésée a eu connaissance du dommage ainsi que de la personne tenue à
-réparation, et dans tous les cas par dix ans à compter du jour où le fait dommageable
-s’est produit. Les prétentions résultant d’un contrat sont réservées.
-
-Section 8
-
-Conventions internationales
-
-Art. 20
-1 Le Conseil fédéral peut conclure des conventions internationales pour faciliter
-
-l’utilisation et la reconnaissance juridique internationales des signatures électroniques et des autres applications de clés cryptographiques, notamment sur:
-
-8
-
-a.
-
-la reconnaissance des signatures électroniques, des cachets électroniques et
-des certificats numériques;
-
-b.
-
-la reconnaissance des fournisseurs et l’accréditation des organismes de reconnaissance;
-
-c.
-
-la reconnaissance des essais et des évaluations de conformité;
-
-d.
-
-la reconnaissance des marques de conformité;
-
-e.
-
-la reconnaissance des systèmes d’accréditation et des organismes accrédités;
-
-L sur la signature électronique
-
-943.03
-
-f.
-
-l’octroi de mandats de normalisation à des organismes internationaux de
-normalisation, dans la mesure où la législation renvoie à des normes techniques déterminées ou lorsqu’un tel renvoi est prévu;
-
-g.
-
-l’information et la consultation concernant l’élaboration, l’adoption, la modification et l’application de prescriptions ou de normes techniques.
-
-2 Il édicte les dispositions nécessaires à l’application des conventions internationales
-
-portant sur les domaines énumérés à l’al. 1.
-3 Il peut déléguer à des organismes privés des activités relatives à l’information et à
-
-la consultation concernant l’élaboration, l’adoption et la modification de prescriptions ou de normes techniques et prévoir une indemnité à ce titre.
-
-Section 9
-
-Dispositions finales
-
-Art. 21
-
-Exécution
-
-1 Le Conseil fédéral édicte les dispositions d’exécution. Il tient compte du droit
-
-international pertinent et peut déclarer applicables des normes techniques internationales.
-2 Il peut charger l’Office fédéral de la communication d’édicter des prescriptions
-
-administratives et techniques.
-3 Afin d’atteindre le but de la loi, il peut charger une unité administrative fédérale ou
-
-cantonale de délivrer des certificats réglementés, valables aussi dans les rapports
-juridiques de droit privé, ou de participer à l’entreprise d’un fournisseur privé.
-Art. 22
-
-Abrogation et modification d’autres actes
+###### Art. 22 Abrogation et modification d’autres actes
 
 L’abrogation et la modification d’autres actes sont réglées en annexe.
-Art. 23
 
-Référendum et entrée en vigueur
+###### Art. 23 Référendum et entrée en vigueur
 
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+<sup>1</sup> La présente loi est sujette au référendum.
 
-Date de l’entrée en vigueur: 1er janvier 20177
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-7
-
-ACF du 23 nov. 2016.
-
-9
-
-943.03
-
-Exercice du commerce
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2017[^9]
 
 Annexe
+
 (art. 22)
 
-Abrogation et modification d’autres actes
+# Abrogation et modification d’autres actes
+
 I
-La loi du 19 décembre 2003 sur la signature électronique8 est abrogée.
+
+La loi du 19 décembre 2003 sur la signature électronique[^10] est abrogée.
+
 II
+
 Les actes mentionnés ci-après sont modifiés comme suit:
-…9
 
-8
-9
+...[^11]
 
-10
-
-[RO 2004 5085, 2008 3437 ch. II 55]
-Les mod. peuvent être consultées au RO 2016 4651.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2014 957
+[^4]: RS 431.03
+[^5]: RS 946.51, 946.511, 946.512, 946.513.7
+[^6]: RS 431.03
+[^7]: RS 946.51, 946.511, 946.512, 946.513.7
+[^8]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^9]: ACF du 23 nov. 2016.
+[^10]: [RO 2004 5085, 2008 3437 ch. II 55]
+[^11]: Les mod. peuvent être consultées au RO 2016 4651.
