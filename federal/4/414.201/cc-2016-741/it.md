@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Ordinanza del 23 novembre 2016 concernente la legge sulla promozione e sul coordinamento del settore universitario svizzero (O-LPSU)"
 short: "O-LPSU"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-741-20180101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-741-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
