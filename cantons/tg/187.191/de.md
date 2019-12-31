@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.191"
 title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Verwaltung und das Rechnungswesen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/93411/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/214140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18577"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Evangelischen Kirchenrates des Kantons
 Thurgau über die Verwaltung und das Rechnungswesen
-vom 4. Oktober 2017 (Stand 1. Januar 2018)
+vom 4. Oktober 2017 (Stand 1. Januar 2020)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -23,7 +23,7 @@ Zweck
 Einsatz der Mittel soll gefördert und das Haushaltsgleichgewicht gewahrt werden.
 § 2
 Geltungsbereich
-1 Diese Verordnung gilt für die Verwaltung und das Rechnungswesen der Kirchge meinden und der Evangelischen Landeskirche.
+1 Diese Verordnung gilt für die Verwaltung und das Rechnungswesen der Kirchgemeinden und der Evangelischen Landeskirche.
 § 3
 Finanz- und Verwaltungsvermögen
 1 Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträchtigung der
@@ -36,19 +36,22 @@ Einnahmen, Ausgaben
 § 5
 Neue und gebundene Ausgaben
 1 Eine Ausgabe gilt als neu, wenn hinsichtlich der Notwendigkeit des Zeitpunkts ihrer Vornahme oder anderer Umstände ein grosser Handlungsspielraum besteht.
-2 Eine Ausgabe gilt als gebunden, wenn sie nicht als neu im Sinne von Absatz 1 gilt.
+2 Eine Ausgabe gilt als gebunden, wenn sie nicht als neu im Sinne von Abs. 1 gilt.
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 187.191
+§ 6
 
 V des evang. Kirchenrates - Verwaltung und Rechnungswesen
 
-§ 6
 Aufwand und Ertrag
-1 Als Aufwand gilt der Wertverzehr, als Ertrag der Wertzuwachs innerhalb einer bestimmten Periode.
+
+Als Aufwand gilt der Wertverzehr, als Ertrag der Wertzuwachs innerhalb einer bestimmten Periode.
+1
+
 § 7
 Erfolgsrechnung
 1 Die Erfolgsrechnung weist für die Rechnungsperiode die Erträge und Aufwände
@@ -59,11 +62,11 @@ Investitionsrechnung
 aktiviert werden, sowie die damit zusammenhängenden Einnahmen.
 2 Es gelten folgende Aktivierungsgrenzen:
 1.
-Investitionsausgaben bis Fr. 25 000.– werden der Erfolgsrechnung belastet.
+Investitionsausgaben bis Fr. 25'000 werden der Erfolgsrechnung belastet.
 2.
-Beträge ab Fr. 100 000.– sind der Investitionsrechnung zuzuweisen.
+Beträge ab Fr. 100'000 sind der Investitionsrechnung zuzuweisen.
 3.
-Für Beträge zwischen Fr. 25 000.– und Fr. 100 000.– ist der Ertrag von einem
+Für Beträge zwischen Fr. 25'000 und Fr. 100'000 ist der Ertrag von einem
 Steuerprozent der Kirchgemeinde massgebend.
 3 Die Investitionsrechnung wird Ende Jahr durch Aktivierung beziehungsweise Passivierung über die Bilanz abgeschlossen.
 § 9
@@ -75,7 +78,8 @@ den Aufbau des Budgets und der Jahresrechnung verbindlich.
 § 10
 Grundsätze der Haushaltsführung
 1 Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des
-Haushaltsgleichgewichts, der Sparsamkeit, Wahrheit, der Dringlichkeit, der Vollständigkeit, der Klarheit, der Genauigkeit und der Wirtschaftlichkeit und ist der christlichen Ethik verpflichtet.
+Haushaltsgleichgewichts, der Sparsamkeit, Wahrheit, der Dringlichkeit, der Vollständigkeit, der Klarheit, der Genauigkeit und der Wirtschaftlichkeit und ist der
+christlichen Ethik verpflichtet.
 2 Feste Anteile der Kirchensteuer der natürlichen und juristischen Personen sowie
 der Anteil der Grundstückgewinnsteuern dürfen nicht zur Deckung einzelner Ausgaben über Spezialfinanzierungen oder unmittelbar zur Abschreibung bestimmter Ausgaben verwendet werden.
 § 11
@@ -89,7 +93,7 @@ V des evang. Kirchenrates - Verwaltung und Rechnungswesen
 
 187.191
 
-Für kleinere und mittlere Gemeinden (unter 3 000 Gemeindeglieder) ohne geplante
+Für kleinere und mittlere Gemeinden (unter 3'000 Gemeindeglieder) ohne geplante
 Investitionen kann auf einen Finanzplan verzichtet werden.
 3 Der Finanzplan der Kirchgemeinde ist der Kirchgemeindeversammlung, jener der
 Landeskirche der Synode zur Kenntnis zu bringen.
@@ -111,7 +115,7 @@ eine Übersicht über die Entwicklung des Vermögens und der Schulden.
 § 13
 Budget
 1 Die zuständige Behörde erstellt jährlich den Budgetentwurf und legt ihn der Kirchgemeindeversammlung beziehungsweise der Synode zur Genehmigung vor.
-2 Liegt bis zu der in § 62 festgelegten Frist noch kein Budget vor, ist die Kirchenvor steherschaft beziehungsweise der Kirchenrat ermächtigt, die für die ordentliche Aufgabenerfüllung notwendigen Ausgaben zu tätigen.
+2 Liegt bis zu der in § 62 festgelegten Frist noch kein Budget vor, ist die Kirchenvorsteherschaft beziehungsweise der Kirchenrat ermächtigt, die für die ordentliche Aufgabenerfüllung notwendigen Ausgaben zu tätigen.
 § 14
 Budgetgliederung
 1 Das Budget wird nach der funktionalen Gliederung strukturiert. Der Kontenrahmen
@@ -133,18 +137,32 @@ Verfügung über Kredite
 3
 
 187.191
+§ 17
 
 V des evang. Kirchenrates - Verwaltung und Rechnungswesen
 
-§ 17
 Erneuerungsfonds
-1 Die Schaffung oder Aufhebung eines Erneuerungsfonds bedarf der Zustimmung
+
+Die Schaffung oder Aufhebung eines Erneuerungsfonds bedarf der Zustimmung
 der Kirchgemeindeversammlung beziehungsweise der Synode.
 2 Der Erneuerungsfonds gilt als zweckgebundenes Eigenkapital und dient zur langfristigen Vorfinanzierung von Erneuerungs- und Sanierungskosten von Bauten und
 Anlagen.
 3 Einlagen und Entnahmen sind mit dem Budgetbeschluss oder mit dem Beschluss
 über die Verwendung des Rechnungsergebnisses zu genehmigen.
 4 Erneuerungsfonds werden nicht verzinst.
+1
+
+§ 17a * Spendkasse Pfarramt
+1 Die Spendkasse des Pfarramtes gilt als zweckgebundenes Eigenkapital und dient
+dem Pfarramt zur Hilfe für bedürftige Menschen in und ausserhalb der Kirchgemeinde.
+2 Sie wird durch Spenden, Zuwendungen, Einlagen und Kollekten gespiesen und ist
+in der Bilanz als Fonds zu führen und in der Rechnung der Kirchgemeinde auszuweisen.
+3 Einlagen aus allgemeinen Mitteln sind mit dem Budgetbeschluss oder mit dem Beschluss über die Verwendung des Rechnungsergebnisses zu genehmigen.
+4 Pfarrspendekassen-Fonds werden nicht ordentlich budgetiert, nicht intern verzinst
+und benötigen kein Reglement.
+5 Innerhalb der Zweckbestimmung ist der Pfarrer oder die Pfarrerin für die Vergabe
+von Geldern zuständig.
+6 Die Kirchenvorsteherschaft regelt die Führung der Kasse bzw. des Fonds, die Verantwortung, die Kontrolle der Kassenführung und die Revision. Dabei soll die Vertraulichkeit der gewährten Unterstützungsleistungen gewahrt bleiben.
 § 18
 Vorfinanzierungen
 1 Die Bildung von Reserven für noch nicht beschlossene Vorhaben (Vorfinanzierungen) kann budgetiert oder mit dem Rechnungsabschluss vorgenommen werden. Sie
@@ -153,11 +171,20 @@ Synode. Sie werden als ausserordentlicher Aufwand ausgewiesen.
 2 Vorfinanzierungen können nur gebildet werden, wenn die vorgeschriebenen Mindestabschreibungen gedeckt sind und kein Bilanzfehlbetrag vorhanden ist oder dadurch entsteht.
 3 Die Bildung von Vorfinanzierungen zu Lasten des bestehenden Eigenkapitals ist
 nicht zulässig.
-4 Unter Vorbehalt anderer rechtlicher Regelung ist die Vorfinanzierung aufzulösen,
+
+4
+
+V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+
+187.191
+
+Unter Vorbehalt anderer rechtlicher Regelung ist die Vorfinanzierung aufzulösen,
 sobald feststeht, dass das Investitionsvorhaben nicht ausgeführt wird, spätestens jedoch fünf Jahre nach ihrer erstmaligen Bildung.
 5 Die aus allgemeinen Steuermitteln geäufneten Vorfinanzierungen sind nicht zu verzinsen.
 6 Durch Beschluss der Kirchgemeindeversammlung beziehungsweise der Synode
 kann diese Frist verlängert oder der Zweck geändert werden.
+4
+
 § 19
 Spezialfinanzierungen
 1 Spezialfinanzierungen sind durch einen Kirchgemeindebeschluss oder einen Erlass
@@ -169,17 +196,8 @@ oder die veranschlagten Beträge nicht übersteigen.
 den Aufwand vorübergehend nicht decken, zulässig. Saldi von Spezialfinanzierungen werden bilanziert.
 4 Verpflichtungen und Vorschüsse der Spezialfinanzierung sind in der Regel
 marktüblich zu verzinsen. Die zuständige Behörde legt den Zinssatz fest.
-
-4
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
-187.191
-
-Eine Spezialfinanzierung ist aufzulösen, wenn ihr Verwendungszweck entfällt oder
+5 Eine Spezialfinanzierung ist aufzulösen, wenn ihr Verwendungszweck entfällt oder
 seit fünf Jahren nicht mehr verfolgt worden ist.
-5
-
 § 20
 Legate, Schenkungen, Fonds
 1 Für zum Vermögen der Kirchgemeinde oder der Landeskirche gehörende zweckbestimmte Legate, Schenkungen und Fonds sind Konten in der Bilanz und gegebenenfalls in der Erfolgsrechnung zu führen.
@@ -192,8 +210,17 @@ müssen.
 Veräusserungen von Vermögen
 1 Die Veräusserung von unbeweglichem Vermögen sowie von Kult- und Kunstgegenständen unterliegt der Genehmigung durch den Kirchenrat und hat grundsätzlich
 zum Verkehrswert zu erfolgen.
-2 Der Kirchenrat kann die Genehmigung der Veräusserung von unbeweglichem Vermögen im Zusammenhang mit der Verwendung des Verkaufserlöses mit Auflagen
+
+5
+
+187.191
+
+V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+
+Der Kirchenrat kann die Genehmigung der Veräusserung von unbeweglichem Vermögen im Zusammenhang mit der Verwendung des Verkaufserlöses mit Auflagen
 und Bedingungen verbinden.
+2
+
 § 22
 Haushaltsgleichgewicht
 1 Das kumulierte Ergebnis der Erfolgsrechnung muss innert acht Jahren ausgeglichen sein.
@@ -212,30 +239,30 @@ Zinsbelastungsanteil;
 Nettoschuld/Nettovermögen pro Mitglied;
 4.
 Nettoverschuldungsquotient.
-
-5
-
-187.191
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
-Die Kennzahlen können gesamtschweizerischen Entwicklungen und kirchlichen
+3 Die Kennzahlen können gesamtschweizerischen Entwicklungen und kirchlichen
 Empfehlungen angepasst werden.
-3
 
 3. Kreditrecht
 § 24
 Kreditbegriff
 1 Ein Kredit ist die Ermächtigung, für einen bestimmten Zweck bis zu einem be stimmten Betrag finanzielle Verpflichtungen einzugehen.
-2 Kredite sind vor dem Eingehen neuer Verpflichtungen einzuholen. Sie sind in Form
-von Verpflichtungskrediten, Zusatzkrediten, Budgetkrediten oder Nachtragskrediten
-zu beantragen.
+2 Kredite sind vor dem Eingehen neuer Verpflichtungen einzuholen. Sie sind in
+Form von Verpflichtungskrediten, Zusatzkrediten, Budgetkrediten oder Nachtragskrediten zu beantragen.
 3 Sie sind für jenen Zweck zu verwenden, für den sie bewilligt wurden.
 4 Sie werden aufgrund sorgfältiger Schätzungen des voraussichtlichen Bedarfs festgelegt.
 § 25
 Verpflichtungskredit
 1 Objektkredite sind in der Form des Verpflichtungskredits besonders zu beschliessen. Sie erstrecken sich in der Regel über mehr als ein Kalenderjahr.
-2 Der Objektkredit gibt die Ermächtigung, für ein Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
+
+6
+
+V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+
+187.191
+
+Der Objektkredit gibt die Ermächtigung, für ein Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
+2
+
 § 26
 Budgetierung
 1 Der Mittelbedarf aus Verpflichtungskrediten für das Kalenderjahr ist in das jeweilige Budget aufzunehmen.
@@ -249,19 +276,10 @@ Verpflichtungskreditkontrolle
 § 29
 Zusatzkredit für Verpflichtungskredit
 1 Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredits.
-
-6
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
-187.191
-
-Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte,
+2 Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte,
 teuerungsbereinigte Verpflichtungskredit um über 10 %, jedoch um mindestens den
 Betrag für die Aktivierungsgrenze gemäss § 8, überschritten wird, muss die Kirchenvorsteherschaft beziehungsweise der Kirchenrat vor dem Eingehen neuer Verpflichtungen einen Zusatzkredit anfordern.
 3 Mehrkosten aufgrund von gebundenen Ausgaben benötigen keinen Zusatzkredit.
-2
-
 § 30
 Budgetkredit
 1 Mit dem Budgetkredit ermächtigt die Kirchgemeindeversammlung beziehungsweise die Synode die zuständige Behörde, die Jahresrechnung für den angegebenen
@@ -269,23 +287,12 @@ Zweck bis zum festgelegten Betrag zu belasten.
 2 Nicht beanspruchte Kredite verfallen am Ende des Rechnungsjahres.
 § 31
 Sperrvermerk
-1 Voraussehbare Aufwände oder Ausgaben aus Verpflichtungskrediten für die bei der
-Beschlussfassung über das Budget der Entscheid der Kirchgemeindeversammlung
-beziehungsweise der Synode noch aussteht, sind mit einem Sperrvermerk ins Budget
-aufzunehmen. Sie bleiben gesperrt bis die Rechtsgrundlage in Kraft ist.
+1 Voraussehbare Aufwände oder Ausgaben aus Verpflichtungskrediten für die bei
+der Beschlussfassung über das Budget der Entscheid der Kirchgemeindeversammlung beziehungsweise der Synode noch aussteht, sind mit einem Sperrvermerk ins
+Budget aufzunehmen. Sie bleiben gesperrt bis die Rechtsgrundlage in Kraft ist.
 § 32
 Nachtragskredit für Budgetkredit
 1 Der Nachtragskredit ist die Aufstockung eines nicht ausreichenden Budgetkredits.
-2 Zeigt sich vor oder während der Beanspruchung des Budgetkredites, dass der bewilligte Betrag nicht ausreicht, muss die zuständige Behörde vor dem Eingehen neuer Verpflichtungen einen Nachtragskredit anfordern. Vorbehalten bleibt die Kreditüberschreitung für nicht beinflussbare Ausgaben nach § 33.
-3 Würde eine ausserordentliche Versammlung der Kirchgemeinde beziehungsweise
-der Synode zu einem unverhältnismässigen Aufwand führen, ist die Kirchenvorsteherschaft beziehungsweise der Kirchenrat ermächtigt, sie schon vorher zu beschliessen. Sie beziehungsweise er hat beim zuständigen Organ bei dessen nächster Zusam menkunft um Entlastung zu ersuchen.
-4 Über die Nachtragskredite entscheiden die Stimmberechtigten, soweit nicht die
-Kirchenvorsteherschaft beziehungsweise der Kirchenrat zuständig ist.
-§ 33
-Kreditüberschreitung
-1 Erträgt die Vornahme eines Aufwandes oder einer Ausgabe, für die im Budget kein
-ausreichender Kredit bewilligt ist, ohne nachteilige Folgen für die Kirchgemeinde
-beziehungsweise die Landeskirche keinen Aufschub oder handelt es sich um eine gebundene oder nicht beeinflussbare Ausgabe, kann die Kirchenvorsteherschaft beziehungsweise der Kirchenrat eine Kreditüberschreitung beschliessen.
 
 7
 
@@ -293,10 +300,22 @@ beziehungsweise die Landeskirche keinen Aufschub oder handelt es sich um eine ge
 
 V des evang. Kirchenrates - Verwaltung und Rechnungswesen
 
-Kreditüberschreitungen sind ferner zulässig für Aufwände und Ausgaben denen im
+Zeigt sich vor oder während der Beanspruchung des Budgetkredites, dass der bewilligte Betrag nicht ausreicht, muss die zuständige Behörde vor dem Eingehen neuer Verpflichtungen einen Nachtragskredit anfordern. Vorbehalten bleibt die Kreditüberschreitung für nicht beinflussbare Ausgaben nach § 33.
+3 Würde eine ausserordentliche Versammlung der Kirchgemeinde beziehungsweise
+der Synode zu einem unverhältnismässigen Aufwand führen, ist die Kirchenvorsteherschaft beziehungsweise der Kirchenrat ermächtigt, sie schon vorher zu beschliessen. Sie beziehungsweise er hat beim zuständigen Organ bei dessen nächster Zusammenkunft um Entlastung zu ersuchen.
+4 Über die Nachtragskredite entscheiden die Stimmberechtigten, soweit nicht die
+Kirchenvorsteherschaft beziehungsweise der Kirchenrat zuständig ist.
+2
+
+§ 33
+Kreditüberschreitung
+1 Erträgt die Vornahme eines Aufwandes oder einer Ausgabe, für die im Budget kein
+ausreichender Kredit bewilligt ist, ohne nachteilige Folgen für die Kirchgemeinde
+beziehungsweise die Landeskirche keinen Aufschub oder handelt es sich um eine
+gebundene oder nicht beeinflussbare Ausgabe, kann die Kirchenvorsteherschaft beziehungsweise der Kirchenrat eine Kreditüberschreitung beschliessen.
+2 Kreditüberschreitungen sind ferner zulässig für Aufwände und Ausgaben denen im
 gleichen Rechnungsjahr entsprechende sachbezogene Erträge und Einnahmen gegenüberstehen.
 3 Die Kirchenvorsteherschaft beziehungsweise der Kirchenrat hat die Stimmberechtigten über die Kreditüberschreitungen mit dem Rechnungsabschluss unter Darlegung der Begründungen zu orientieren.
-2
 
 4. Rechnungslegung
 § 34
@@ -307,12 +326,23 @@ Grundsätze
 1 Die Rechnungslegung richtet sich nach den Grundsätzen der Bruttodarstellung, der
 Periodenabgrenzung, der Fortführung, der Wesentlichkeit, der Verständlichkeit, der
 Zuverlässigkeit, der Vergleichbarkeit und der Stetigkeit.
+
+8
+
+V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+
 § 36
+
+187.191
+
 Wertberichtigungen
-1 Eine Wertberichtigung wird als ausserplanmässige Abschreibung verbucht. Diese
+
+Eine Wertberichtigung wird als ausserplanmässige Abschreibung verbucht. Diese
 ausserplanmässigen Abschreibungen sind aus betriebswirtschaftlichen Überlegungen
 heraus vorzunehmen. Sie werden in jenen Fällen vorgenommen, wo das Anlagegut
 vor Ablauf der Nutzungsdauer nicht mehr zur Verfügung steht
+1
+
 § 37
 Inhalt Jahresrechnung
 1 Die Jahresrechnung enthält die folgenden Elemente:
@@ -329,19 +359,8 @@ zusätzliche Angaben, die für die finanzielle Beurteilung von Bedeutung sind, a
 § 38
 Bilanz
 1 In der Bilanz werden einander die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände gegenübergestellt.
-
-8
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
-2
-3
-
-187.191
-
-Die Aktiven werden in Finanz- und Verwaltungsvermögen gegliedert.
-Die Passiven werden in Fremdkapital und Eigenkapital gegliedert.
-
+2 Die Aktiven werden in Finanz- und Verwaltungsvermögen gegliedert.
+3 Die Passiven werden in Fremdkapital und Eigenkapital gegliedert.
 § 39
 Erfolgsrechnung
 1 Die Erfolgsrechnung weist auf der ersten Stufe das operative und auf der zweiten
@@ -353,31 +372,34 @@ die Abtragung des Bilanzfehlbetrags sowie Einlagen in und Entnahmen aus Eigenkap
 § 40
 Investitionsrechnung
 1 Die Investitionsrechnung stellt einander die Investitionsausgaben und die Investitionseinnahmen gegenüber.
-§ 41
-Eigenkapitalnachweis
-1 Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals
-auf.
-§ 42
-Beteiligungsspiegel
-1 Im Beteiligungsspiegel sind sowohl die kapitalmässigen Beteiligungen als auch die
-Organisationen aufzuführen, die durch die Kirchgemeinden massgeblich beeinflusst
-werden.
-§ 43
-Gewährleistungsspiegel
-1 Im Gewährleistungsspiegel sind Tatbestände aufzuführen, aus denen sich in Zukunft eine wesentliche Verpflichtung der Kirchgemeinde beziehungsweise der
-Landeskirche ergeben könnte.
-§ 44
-Anlagespiegel
-1 Der Anlagespiegel enthält die Summe der Anlagebuchwerte und die kumulierten
-Abschreibungen (aggregiert mit den kumulierten Wertverlusten) zu Beginn und am
-Ende der Periode.
 
 9
 
 187.191
+§ 41
 
 V des evang. Kirchenrates - Verwaltung und Rechnungswesen
 
+Eigenkapitalnachweis
+
+Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals
+auf.
+1
+
+§ 42
+Anlagespiegel *
+1 Der Anlagespiegel enthält die Summe der Anlagebuchwerte und die kumulierten
+Abschreibungen (aggregiert mit den kumulierten Wertverlusten) zu Beginn und am
+Ende der Periode. *
+§ 43
+Beteiligungsspiegel *
+1 Im Beteiligungsspiegel sind sowohl die kapitalmässigen Beteiligungen als auch die
+Organisationen aufzuführen, die durch die Kirchgemeinden massgeblich beeinflusst
+werden. *
+§ 44
+Gewährleistungsspiegel *
+1 Im Gewährleistungsspiegel sind Tatbestände aufzuführen, aus denen sich in Zukunft eine wesentliche Verpflichtung der Kirchgemeinde beziehungsweise der
+Landeskirche ergeben könnte. *
 § 45
 Bilanzierung
 1 Vermögenswerte im Finanzvermögen werden grundsätzlich zum Einstandswert bilanziert. Wertberichtigungen sind vorzunehmen, sofern der Verkehrswert wesentlich
@@ -390,26 +412,27 @@ der übrigen Anlagen periodisch, stattfindet.
 3 Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 § 47
 Bewertung des Verwaltungsvermögens, Abschreibungen
-1 Anlagen im Verwaltungsvermögen werden zu Anschaffungs- beziehungsweise Herstellkosten bilanziert.
-2 Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben; es sind nur lineare Abschreibungen zulässig. Das Handbuch regelt das Nähere. Die Anlagekategorien und die zugehörigen Abschreibungssätze
-werden im Anhang aufgeführt.
-3 Zusätzliche Abschreibungen sind zulässig. Sie müssen als ausserordentlicher Aufwand gebucht werden. Bei negativem Rechnungsabschluss sind keine zusätzlichen
-Abschreibungen möglich.
-4 Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung
-absehbar, wird deren bilanzierter Wert berichtigt.
-§ 48
-Unterschreitung des Abschreibungssatzes
-1 Die Unterschreitung des gesetzlich vorgeschriebenen Abschreibungssatzes ist mit
-Bewilligung des Kirchenrates möglich, sofern in der Vergangenheit dank zusätzlicher Abschreibungen gesamthaft mehr als minimal verlangt abgeschrieben worden
-ist und die Besserung der Finanzlage in Aussicht steht.
-2 Die Summe der Abschreibungsreduktion darf die Summe der in der Vergangenheit
-vorgenommenen zusätzlichen Abschreibungen nicht übersteigen.
+1 Anlagen im Verwaltungsvermögen werden zu Anschaffungs- beziehungsweise
+Herstellkosten bilanziert.
 
 10
 
 V des evang. Kirchenrates - Verwaltung und Rechnungswesen
 
 187.191
+
+Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben; es sind nur lineare Abschreibungen zulässig. Das Handbuch
+regelt das Nähere. Die Anlagekategorien und die zugehörigen Abschreibungssätze
+werden im Anhang aufgeführt.
+3 Zusätzliche Abschreibungen sind zulässig. Sie müssen als ausserordentlicher Aufwand gebucht werden. Bei negativem Rechnungsabschluss sind keine zusätzlichen
+Abschreibungen möglich.
+4 Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung
+absehbar, wird deren bilanzierter Wert berichtigt.
+2
+
+§ 48 *
+
+…
 
 5. Finanzielle Führung
 § 49
@@ -423,26 +446,37 @@ Buchführung
 2 Die Buchhaltung erfasst chronologisch und systematisch die Geschäftsvorfälle gegen aussen sowie die internen Verrechnungen.
 § 51
 Budget- und Rechnungsvorlage, Kurzfassung von Budget und Rechnung
-1 Die der Kirchgemeinde zum Entscheid vorzulegende Rechnung und des Budgets
-kann detailliert oder in einer Kurzfassung zugestellt werden. In jedem Fall müssen
-auf Verlangen die ausführliche Rechnung und das ausführliche Budget unentgeltlich
-abgegeben werden.
-2 Die Kurzfassung von Budget und Rechnung muss mindestens die Gruppentotale
-von Bilanz und Erfolgsrechnung/Investitionsrechnung enthalten:
-1.
-Bilanz (nur in der Rechnung, Gruppentotal vierstellige Kto-Nr.);
-2.
-Erfolgsrechnung und Investitionsrechnung, (dreistellige Kto-Nr.);
-2.1
-Funktionale Gliederung
-2.2
-Artengliederung
-3.
-Finanzkennzahlen gemäss § 23;
-4.
-Verzeichnis der Vorfinanzierungen gemäss § 18;
-5.
-Anhang gemäss §§ 41–44.
+1 Die der Kirchgemeinde zum Entscheid vorzulegende Rechnung und das Budget
+können detailliert oder in einer Kurzfassung zugestellt werden. In der Botschaft an
+die Stimmberechtigten ist darauf hinzuweisen, dass die ausführliche Rechnung und
+das ausführliche Budget bei der Kirchgemeinde unentgeltlich bezogen werden können. *
+2 Die Kurzfassung von Budget und Rechnung muss mindestens enthalten: *
+1. * Bilanz (nur in der Rechnung, vierstellige Kto-Nr., Anfangs- und Endbestand)
+2. * Erfolgsrechnung
+2.1 * Gestufter Erfolgsausweis (Kostenarten zweistellig)
+2.2 * Funktionale Gliederung (Funktionen dreistellig)
+3. * Investitionsrechnung (Funktionen/Kostenarten, vierstellig)
+
+11
+
+187.191
+4. *
+
+5. *
+
+V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+
+Anhang zur Jahresrechnung:
+4.1 * Zusätzliche Informationen gemäss § 37 Abs. 2 und Abs. 3
+4.2 * Eigenkapitalnachweis gemäss § 41 (inkl. Vorfinanzierungen gemäss
+§ 18)
+4.3 * Anlagenspiegel gemäss § 42
+4.4 * Finanzkennzahlen gemäss § 23 (Zur Veröffentlichung empfohlen)
+4.5 * Revisionsbericht gemäss § 60
+4.6 * Beteiligungsspiegel gemäss § 43
+4.7 * Gewährleistungsspiegel gemäss § 44
+…
+
 § 52
 Aufbewahrung der Belege
 1 Die Kirchgemeinden beziehungsweise die Landeskirche bewahren die Belege zusammen mit der Buchhaltung während zehn Jahren schadensicher auf. Vorbehalten
@@ -451,12 +485,6 @@ bleiben weitergehende Vorschriften in der Spezialgesetzgebung.
 § 53
 Zusammenarbeit mit der Landeskirche
 1 Die Kirchgemeinden sorgen für die ordnungsgemässe Zustellung der vom Kirchenrat verlangten Daten.
-
-11
-
-187.191
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
 
 6. Haushaltskontrolle
 § 54
@@ -482,62 +510,75 @@ Aufgaben der Behörde
 1 Die Kirchenvorsteherschaft prüft die Kirchgemeinderechnung, der Kirchenrat die
 Rechnung der Landeskirche formell und materiell im Hinblick auf die Einhaltung
 der Beschlüsse.
+
+12
+
+V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+
 § 56
+
+187.191
+
 Internes Kontrollsystem
-1 Das interne Kontrollsystem umfasst regulatorische, organisatorische oder technische Massnahmen.
+
+Das interne Kontrollsystem umfasst regulatorische, organisatorische oder technische Massnahmen.
 2 Die Kirchenvorsteherschaft beziehungsweise der Kirchenrat trifft die notwendigen
 Massnahmen, um das Vermögen zu schützen, die zweckmässige Verwendung der
 Mittel sicherzustellen, Fehler und Unregelmässigkeiten bei der Buchführung zu verhindern oder aufzudecken sowie die Ordnungsmässigkeit der Rechnungslegung und
 die verlässliche Berichterstattung zu gewährleisten.
 3 Sie berücksichtigt dabei die Risikolage und das Kosten-Nutzen-Verhältnis sowie
 die Grösse der Kirchgemeinde.
+1
+
 § 57
 
 Aufgaben der Rechnungsprüfungs- und der Geschäftsprüfungskommission
 1 Die Rechnungsprüfungskommission der Kirchgemeinde prüft die Buchhaltung und
-die Jahresrechnung der Kirchgemeinde und von paritätischen Fonds, die Geschäfts prüfungskommission der Synode jene der Landeskirche in formeller und materieller
+die Jahresrechnung der Kirchgemeinde und von paritätischen Fonds, die Geschäftsprüfungskommission der Synode jene der Landeskirche in formeller und materieller
 Hinsicht.
 2 Sie erstellen zuhanden der zuständigen Behörde und der für die Genehmigung zuständigen Organe einen schriftlichen Bericht.
 3 Sie sind berechtigt, die Vorlage der Bücher und Belege wie Rechnungen, Quittungen, Beschlüsse, Verträge und alle weiteren Auskünfte zu verlangen, die sie für die
 Durchführung einer einwandfreien Prüfung als notwendig erachten.
-
-12
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
-187.191
-
 § 58
 Inhalt der Prüfung
 1 Zur Prüfung gehören insbesondere:
 1.
 die Einhaltung des Budgets und der Finanzkompetenzen;
-2.
-die Einhaltung des Kontenplans, der Nummerierung der Erfolgsrechnung nach
-Artengliederung und nach funktionaler Gliederung sowie der Bilanz;
-3.
-die Belegordnung;
-4.
-die rechnerische Richtigkeit der Belege und der Jahresrechnung;
-5.
-der Bestand und die Vollständigkeit der Aktiven und Passiven;
-6.
-die Ordnungsmässigkeit der Bewertung;
-7.
-die Wirtschaftlichkeit der Aufgabenerfüllung.
+2. * die Einhaltung der rechtlichen Bestimmungen betreffend Aktivierungen;
+3. * die Einhaltung der rechtlichen Bestimmungen betreffend Abschreibungen;
+4. * die Einhaltung des Kontenplans;
+5. * die Belegordnung;
+6. * die rechnerische Richtigkeit der Belege und der Jahresrechnung;
+7. * der Bestand und die Vollständigkeit der Aktiven und Passiven;
+8. * die Ordnungsmässigkeit der Bewertung;
+9. * die Wirtschaftlichkeit der Aufgabenerfüllung;
+10. * die Einhaltung der Druckfassung von Budget und Rechnung;
+11. * die Einhaltung der im Revisionsprotokoll vermerkten Änderungen.
 2 Die Rechnungsprüfungskommission der Kirchgemeinde kann zur Prüfung der
 Jahresrechnung Experten beiziehen.
 3 Die Geschäftsprüfungskommission der Synode kann eine Prüfungsgesellschaft mit
 der Prüfung der Rechnung der Landeskirche beauftragen.
+
+13
+
+187.191
 § 59
+
+V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+
 Kontrollen
-1 Die Rechnungsprüfungskommission beziehungsweise die Geschäftsprüfungskommission oder die beauftragte Prüfungsgesellschaft können während des Jahres angemeldete Zwischenrevisionen und unangemeldete Kontrollen des Kassenbestandes,
+
+Die Rechnungsprüfungskommission beziehungsweise die Geschäftsprüfungskommission oder die beauftragte Prüfungsgesellschaft können während des Jahres angemeldete Zwischenrevisionen und unangemeldete Kontrollen des Kassenbestandes,
 der Geldkonten und des Wertschriftenbestandes vornehmen.
+1
+
 § 60
 Berichte
 1 Das Ergebnis der Prüfungen ist in einem von den Mitgliedern der Rechnungsprüfungs- beziehungsweise der Geschäftsprüfungskommission unterzeichneten Bericht
-festzuhalten. Dieser ist im Original der Jahresrechnung beizulegen.
-2 Details zur Prüfung werden in einem internen Bericht zuhanden der Kirchenvorsteherschaft beziehungsweise des Kirchenrates festgehalten.
+festzuhalten. Dieser ist in der Botschaft an die Stimmberechtigten zu veröffentlichen
+und im Original der Jahresrechnung beizulegen. *
+2 Details zur Prüfung werden im Revisionsprotokoll zuhanden der Kirchenvorsteherschaft beziehungsweise des Revisorates und des Kirchenrates festgehalten. *
+3 Das Revisionsprotokoll ist zu unterzeichnen und dient der gegenseitigen Information der Rechnungsprüfung, der Feststellungen und der Nachverfolgung von allfälligen Änderungsvorschlägen. *
 § 61
 Revisorat des Kirchenrates
 1 Die Rechnungen der Kirchgemeinden sind nach der Genehmigung durch die Kirchgemeinde dem Revisorat des Kirchenrates zur Prüfung einzureichen.
@@ -547,16 +588,7 @@ Prüfung eingereicht werden müssen.
 werden namentlich die rechnerische Richtigkeit der Belege und der Jahresrechnung,
 die Belegordnung und die Richtigkeit der Kontenverbuchungen. Ebenso findet keine
 Beurteilung bezüglich Angemessenheit, Wirtschaftlichkeit und Richtigkeit von Finanzbewegungen statt.
-
-13
-
-187.191
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
-Stellt das Revisorat Unkorrektheiten fest, übergibt es die Angelegenheit dem Kirchenrat, der Weisungen erteilen und nötigenfalls Berichtigungen veranlassen kann.
-4
-
+4 Stellt das Revisorat Unkorrektheiten fest, übergibt es die Angelegenheit dem Kirchenrat, der Weisungen erteilen und nötigenfalls Berichtigungen veranlassen kann.
 § 62
 Termine
 1 Es gelten in den Kirchgemeinden als letzte Termine:
@@ -570,11 +602,19 @@ Genehmigung der Jahresrechnung durch die Kirchgemeinde: Ende Juni;
 4.
 Bereitstellung der genehmigten Rechnungen und der Belege zuhanden der
 Aufsichtsinstanzen: Ende Juli.
-2 Als Termine für den Haushalt der Landeskirche gelten:
+
+14
+
+V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+
+187.191
+
+Als Termine für den Haushalt der Landeskirche gelten:
 1.
 Entscheid über das Budget und die Steueransätze in der ordentlichen Herbstsynode;
 2.
 Genehmigung der Jahresrechnung in der ordentlichen Sommersynode.
+2
 
 7. Übergangs-und Schlussbestimmungen
 § 63
@@ -592,29 +632,274 @@ diese aufgrund ihrer Restnutzungsdauer abgeschrieben werden.
 2 Die Kirchgemeinden bestimmen den Zeitpunkt der Umstellung selbst.
 3 Mit der Umstellung werden die Bestimmungen dieser Verordnung für sie rechtswirksam.
 
-14
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+15
 
 187.191
+
+V des evang. Kirchenrates - Verwaltung und Rechnungswesen
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 17a
+§ 42
+§ 42 Abs. 1
+§ 43
+§ 43 Abs. 1
+§ 44
+§ 44 Abs. 1
+§ 48
+§ 51 Abs. 1
+§ 51 Abs. 2
+§ 51 Abs. 2, 1.
+§ 51 Abs. 2, 2.
+§ 51 Abs. 2, 2.,
+2.1
+§ 51 Abs. 2, 2.,
+2.2
+§ 51 Abs. 2, 3.
+§ 51 Abs. 2, 4.
+§ 51 Abs. 2, 4.,
+4.1
+§ 51 Abs. 2, 4.,
+4.2
+§ 51 Abs. 2, 4.,
+4.3
+§ 51 Abs. 2, 4.,
+4.4
+§ 51 Abs. 2, 4.,
+4.5
+§ 51 Abs. 2, 4.,
+4.6
+§ 51 Abs. 2, 4.,
+4.7
+§ 51 Abs. 2, 5.
+§ 58 Abs. 1, 2.
+§ 58 Abs. 1, 3.
+§ 58 Abs. 1, 4.
+§ 58 Abs. 1, 5.
+§ 58 Abs. 1, 6.
+§ 58 Abs. 1, 7.
+§ 58 Abs. 1, 8.
+§ 58 Abs. 1, 9.
+§ 58 Abs. 1, 10.
+§ 58 Abs. 1, 11.
+§ 60 Abs. 1
+
+16
 
 Beschluss
 04.10.2017
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
 
 Inkrafttreten
 01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Amtsblatt
 42/2017
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
 
-15
+20.11.2019
+
+01.01.2020
+
+geändert
+
+49/2019
+
+20.11.2019
+20.11.2019
+20.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+eingefügt
+
+49/2019
+49/2019
+49/2019
+
+20.11.2019
+
+01.01.2020
+
+eingefügt
+
+49/2019
+
+20.11.2019
+
+01.01.2020
+
+eingefügt
+
+49/2019
+
+20.11.2019
+
+01.01.2020
+
+eingefügt
+
+49/2019
+
+20.11.2019
+
+01.01.2020
+
+eingefügt
+
+49/2019
+
+20.11.2019
+
+01.01.2020
+
+eingefügt
+
+49/2019
+
+20.11.2019
+
+01.01.2020
+
+eingefügt
+
+49/2019
+
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+49/2019
+
+V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+
+Element
+§ 60 Abs. 2
+§ 60 Abs. 3
+
+Beschluss
+20.11.2019
+20.11.2019
+
+Inkrafttreten
+01.01.2020
+01.01.2020
+
+Änderung
+geändert
+eingefügt
+
+187.191
+Amtsblatt
+49/2019
+49/2019
+
+17
 
 187.191
 Anhang
