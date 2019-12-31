@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.61"
 title: "Archivverordnung"
 lang: "de"
-version: "2015-07-01"
-source: "https://zh.odat.ch/cc/170.61-089.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/170.61-107.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23953"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -76,44 +76,11 @@ Mit der Übernahme von Akten wird das Staatsarchiv zum verantwortlichen Organ im
 
 <sup>2</sup> Das Staatsarchiv bewertet nach Anhörung der öffentlichen Organe die Archivwürdigkeit der Akten. Es entscheidet abschliessend.
 
-# II. Grundsätze für die Aktenablage der öffentlichen Organe
+# II. Ablieferungspflicht für Amtsdruckschriften[^7]
 
-###### § 7 Leitung
+§§ 7–10.[^8]
 
-<sup>1</sup> Das öffentliche Organ bezeichnet eine für die Aktenablage verantwortliche Person.
-
-<sup>2</sup> Diese arbeitet mit dem Staatsarchiv zusammen.
-
-###### § 8 Organisation
-
-<sup>1</sup> Akten werden nach Möglichkeit im Original aufbewahrt.
-
-<sup>2</sup> Hilfsmittel, die für die Reproduzierung erforderlich sind, werden mitaufbewahrt.
-
-<sup>3</sup> Bei der Ablage wird darauf geachtet, dass
-
-- a. die Akten vollständig und verlässlich sind, so dass die Geschäftsvorgänge daraus jederzeit nachvollziehbar sind,
-- b. die Akten nach Verfahrensart, Sachgebiet, Eingangs-, Erledigungsdatum oder anderen geeigneten und eindeutigen Kriterien geordnet sind,
-- c. die eingesetzten technischen Hilfsmittel, insbesondere im Bereich der Büroautomation, mit den technischen Vorgaben des Kantons übereinstimmen,
-- d. alterungsbeständige Informationsträger sowie Beschreibstoffe und sonstige Hilfsmittel verwendet werden, die Gewähr für eine ausreichende Lebensdauer bieten.
-
-<sup>4</sup> Öffentliche Organe führen Registraturpläne und Verzeichnisse zum Zweck der Erschliessung ihrer Akten.
-
-###### § 9 Räumliche Anforderungen
-
-Die Räume für Aktenablagen müssen abschliessbar sein und die Akten vor schädlichen Einwirkungen, insbesondere durch Feuer, Staub, Feuchtigkeit und Sonnenbestrahlung, schützen.
-
-###### § 10 Anbietungspflicht
-
-<sup>1</sup> Die öffentlichen Organe bieten ihre Akten dem Staatsarchiv an, sobald sie diese nicht mehr benötigen, in der Regel periodisch, spätestens aber zehn Jahre danach.[^4]
-
-<sup>2</sup> Fällt eine öffentliche Aufgabe durch die Auflösung des Organs oder seine Überführung ins Zivilrecht dahin, bietet das Organ die bis zu diesem Zeitpunkt entstandenen Akten dem Staatsarchiv an.
-
-<sup>3</sup> Die öffentlichen Organe sorgen für den Transport der Akten ins Staatsarchiv.
-
-<sup>4</sup> Das Staatsarchiv kann ein öffentliches Organ verpflichten, angebotene archivwürdige Akten weiter aufzubewahren, wenn sie aus Kapazitätsgründen nicht sofort übernommen werden können.
-
-###### § 10a[^2] Ablieferungspflicht
+###### § 10a[^2]
 
 <sup>1</sup> Die öffentlichen Organe stellen dem Staatsarchiv von jeder Amtsdruckschrift unmittelbar nach derer Fertigstellung ein Exemplar zu. Von der Ablieferungspflicht ausgenommen sind Drucksachen mit geringem Informationsgehalt wie Werbematerial, Einladungen und Formulare.
 
@@ -155,15 +122,7 @@ Das Staatsarchiv erlässt eine Ordnung für die Benützung seiner Archivalien un
 
 ## 2. Rechte des Staatsarchivs
 
-###### § 15 Weisungsrecht
-
-Das Staatsarchiv kann für die Anbietung und die Übernahme von Akten Weisungen erlassen.
-
-###### § 16 Zugang zu den Aktenablagen
-
-<sup>1</sup> Das Staatsarchiv hat zu den Aktenablagen der öffentlichen Organe Zugang, soweit es zur sachgerechten und rationellen Erfüllung seiner Aufgaben notwendig ist.
-
-<sup>2</sup> Es wird bei Projekten zur elektronischen Aktenverwaltung angehört.
+§§ 15 und 16.[^8]
 
 ###### § 17 Auslagerung
 
@@ -226,7 +185,7 @@ Betroffene Personen haben keinen Anspruch auf Berichtigung oder Vernichtung von 
 
 # IV. Archivkommission
 
-###### § 26[^7] Zusammensetzung
+###### § 26[^9] Zusammensetzung
 
 Die Archivkommission besteht aus der Generalsekretärin oder dem Generalsekretär der Direktion der Justiz und des Innern, der Staatsarchivarin oder dem Staatsarchivar, den Stadtarchivarinnen oder den Stadtarchivaren von Zürich und Winterthur, weiteren Vertreterinnen oder Vertretern von kommunalen Archiven, der oder dem kantonalen Beauftragten für den Datenschutz sowie einer Vertreterin oder einem Vertreter der obersten kantonalen Gerichte.
 
@@ -248,7 +207,7 @@ Die nachstehenden Verordnungen werden aufgehoben:
 
 <sup>1</sup> Abgelieferte Akten öffentlicher Organe, welche das Staatsarchiv noch nicht übernommen hat, werden bis zur Übernahme oder Rückgabe nach den Bestimmungen über das Aufbewahren im Auftrag behandelt.
 
-<sup>2</sup> Für die aus den Gerichts- und Gemeindearchiven dem Staatsarchiv übergebenen Prozessakten und Spruchbücher gelten bis zur Änderung der Verordnung des Obergerichts über die Archive der Gerichte, der Friedensrichter-, Gemeindeammann-, Stadtammann- und der Betreibungsämter vom 29. Juni 1994[^8] die Schutzfristen des Archivgesetzes[^5] und dieser Verordnung.
+<sup>2</sup> Für die aus den Gerichts- und Gemeindearchiven dem Staatsarchiv übergebenen Prozessakten und Spruchbücher gelten bis zur Änderung der Verordnung des Obergerichts über die Archive der Gerichte, der Friedensrichter-, Gemeindeammann-, Stadtammann- und der Betreibungsämter vom 29. Juni 1994[^10] die Schutzfristen des Archivgesetzes[^5] und dieser Verordnung.
 
 ###### § 30 Inkrafttreten
 
@@ -260,5 +219,7 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 [^4]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 334; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
 [^5]: LS 170.6.
 [^6]: LS 170.4.
-[^7]: Fassung gemäss RRB vom 25. Februar 2015 (OS 70, 112; ABl 2015-03-06). In Kraft seit 1. Juli 2015.
-[^8]: LS 211.16.
+[^7]: Fassung gemäss RRB vom 3. September 2019 (OS 74, 563; ABl 2019-09-13). In Kraft seit 1. Januar 2020.
+[^8]: Aufgehoben durch RRB vom 3. September 2019 (OS 74, 563; ABl 2019-09-13). In Kraft seit 1. Januar 2020.
+[^9]: Fassung gemäss RRB vom 25. Februar 2015 (OS 70, 112; ABl 2015-03-06). In Kraft seit 1. Juli 2015.
+[^10]: LS 211.16.
