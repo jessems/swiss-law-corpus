@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "311.1"
-title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
+title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/96826/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Strafgesetzbuch
 (EGStGB)
-vom 12.05.2016 (Stand 01.01.2018)
+vom 12.05.2016 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 333, 335, 372 und folgende, 381 und folgende und
@@ -594,25 +594,22 @@ Sie beurteilen von Fall zu Fall, ob die Fakten, von denen sie Kenntnis haben, ei
 zu sprechen.
 2
 
-Der in Kenntnis gesetzte Psychiater informiert unverzüglich den Straf- und
-Massnahmenvollzugsrichter (Art. 9) und die Dienststelle (Art. 12 Abs. 1 Bst.
-b) über den ihm gemeldeten rechtserheblichen Sachverhalt, womit für die
-zuständige Strafbehörde die Pflicht entsteht, die nötigen superprovisorischen und vorsorglichen Massnahmen zu ergreifen.
+Der in Kenntnis gesetzte Psychiater informiert unverzüglich die Dienststelle (Art. 12 Abs. 1 Bst. b) über den ihm gemeldeten rechtserheblichen Sachverhalt. Wenn nötig, leitet die Dienststelle die Information unverzüglich weiter, womit für die zuständige Behörde die Pflicht entsteht, die nötigen superprovisorischen und vorsorglichen Massnahmen zu ergreifen. *
 3
 
-Die Dienststelle beruft unverzüglich die Kommission zur Beurteilung der
-Gemeingefährlichkeit ein und informiert sie über den gemeldeten rechtserheblichen Sachverhalt, womit für die Kommission die Pflicht entsteht, die
-Situation des gefährlichen Verurteilten neu einzuschätzen und dem Strafund Massnahmenvollzugsrichter sowie der Dienststelle Bericht zu erstatten.
+Kann die Dienststelle nicht eindeutig feststellen, ob der gemeldete Verurteilte eine Gefahr für die öffentliche Sicherheit darstellt, beruft sie unverzüglich die Kommission zur Beurteilung der Gemeingefährlichkeit ein und informiert sie über den gemeldeten rechtserheblichen Sachverhalt, womit für die
+Kommission die Pflicht entsteht, die Situation des gefährlichen Verurteilten
+neu einzuschätzen und der Dienststelle Bericht zu erstatten. *
 4
 
+11
+
+311.1
 Die für den Straf- und Massnahmenvollzug zuständige Verwaltungs- oder
 Gerichtsbehörde informiert den Psychiater oder den Psychologen über den
 Status des Verurteilten, für den er eine Meldepflicht hat.
 5
 
-11
-
-311.1
 Der Staatsrat erlässt in einer Verordnung die zu meldenden rechtserheblichen Sachverhalte, wobei er die Walliser Ärztegesellschaft und das Spital
 Wallis anhört.
 6
@@ -663,16 +660,16 @@ Von diesem vertraulichen Bericht darf nur gemäss den allgemeinen
 Grundsätzen über den Schutz der Persönlichkeit Gebrauch gemacht werden.
 2
 
+12
+
+311.1
 Art. 31
 1
-
-12
 
 c) Aufschiebende Wirkung
 
 Das Begnadigungsgesuch schiebt die Vollstreckung der Strafe nicht auf.
 
-311.1
 Auf begründetes Begehren hin und sofern das Begnadigungsgesuch formell zulässig ist, kann die aufschiebende Wirkung erteilt werden, wenn folgende Bedingungen kumulativ erfüllt sind:
 2
 
@@ -1794,6 +1791,11 @@ Das vorliegende Gesetz findet auf die bei seinem Inkrafttreten hängigen
 Strafsachen und Verfahren Anwendung.
 1
 
+T2 Übergangsbestimmung der Änderung von 13.09.2019 *
+Art. T2-1 *
+Der vorliegende Rechtserlass findet auf die bei seinem Inkrafttreten hängigen Strafsachen und Verfahren Anwendung.
+1
+
 33
 
 311.1
@@ -1801,8 +1803,6 @@ Strafsachen und Verfahren Anwendung.
 Änderungstabelle - Nach Beschluss
 Beschluss
 12.05.2016
-
-34
 
 Inkrafttreten
 01.01.2018
@@ -1813,9 +1813,51 @@ Erlass
 Änderung
 Erstfassung
 
+13.09.2019
+
+01.01.2020
+
+Art. 28 Abs. 3
+
+geändert
+
+13.09.2019
+
+01.01.2020
+
+Art. 28 Abs. 4
+
+geändert
+
+13.09.2019
+
+01.01.2020
+
+Titel T2
+
+eingefügt
+
+13.09.2019
+
+01.01.2020
+
+Art. T2-1
+
+eingefügt
+
+34
+
 Quelle Publikation
 BO/Abl. 24/2016,
 40/2017
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
 
 311.1
 
@@ -1832,8 +1874,48 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+Art. 28 Abs. 3
+
+13.09.2019
+
+01.01.2020
+
+geändert
+
+Art. 28 Abs. 4
+
+13.09.2019
+
+01.01.2020
+
+geändert
+
+Titel T2
+
+13.09.2019
+
+01.01.2020
+
+eingefügt
+
+Art. T2-1
+
+13.09.2019
+
+01.01.2020
+
+eingefügt
+
 Quelle Publikation
 BO/Abl. 24/2016,
 40/2017
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
 
 35

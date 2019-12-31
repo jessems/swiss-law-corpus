@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "311.1"
-title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
+title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/96826/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 d'application du code pénal
 (LACP)
-du 12.05.2016 (état 01.01.2018)
+du 12.05.2016 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 vu les articles 333, 335, 372 et suivants, 381 et suivants et 391 du code pénal suisse (CP);
@@ -594,15 +594,18 @@ Ils apprécient de cas en cas si l'état de fait dont ils ont connaissance
 constitue un fait pertinent au sens de l'ordonnance, sans pour autant transmettre un diagnostic ni se prononcer sur un risque de récidive.
 2
 
-Le médecin psychiatre ainsi avisé informe immédiatement le juge de l'application des peines et mesures (art. 9) et le service (art. 12 al. 1 let. b) sur
-le fait pertinent qui lui a été signalé, à charge pour l'autorité pénale compétente de prendre les mesures superprovisionnelles et provisionnelles nécessaires.
+Le médecin psychiatre ainsi avisé informe immédiatement le service (art.
+12 al. 1 let. b) sur le fait pertinent qui lui a été signalé. Au besoin, le service
+relaie l'information sans délai, à charge pour l’autorité compétente de
+prendre les mesures super-provisionnelles et provisionnelles nécessaires. *
 3
 
 10
 
 311.1
-Le service convoque sans délai la commission de dangerosité et la renseigne sur le fait pertinent signalé, à charge pour celle-ci d'évaluer la situation du condamné dangereux et de faire rapport au juge de l'application des
-peines et mesures et au service.
+Lorsque le service ne peut déterminer de manière catégorique si le détenu signalé représente un danger pour la sécurité publique, il convoque
+sans délai la commission de dangerosité et la renseigne sur le fait pertinent
+signalé, à charge pour celle-ci d’évaluer la situation du condamné dangereux et de faire rapport au service. *
 4
 
 L'autorité administrative ou judiciaire compétente en matière d'exécution
@@ -1798,16 +1801,18 @@ son entrée en vigueur.
 31
 
 311.1
-
-Tableau des modifications par date de décision
-Décision
-12.05.2016
+T2 Disposition transitoire de la modification du 13.09.2019 *
+Art. T2-1 *
+Le présent acte législatif s'applique aux affaires et procédures pendantes
+lors de son entrée en vigueur.
+1
 
 32
 
-Entrée en
-vigueur
-01.01.2018
+311.1
+
+Tableau des modifications par date de décision
+Décision
 
 Elément
 
@@ -1815,13 +1820,60 @@ Modification
 
 Source publication
 
+12.05.2016
+
+Entrée en
+vigueur
+01.01.2018
+
 Acte législatif
+
+13.09.2019
+
+01.01.2020
+
+Art. 28 al. 3
 
 première
 version
+modifié
+
+13.09.2019
+
+01.01.2020
+
+Art. 28 al. 4
+
+modifié
+
+13.09.2019
+
+01.01.2020
+
+Titre T2
+
+introduit
+
+13.09.2019
+
+01.01.2020
+
+Art. T2-1
+
+introduit
 
 BO/Abl. 24/2016,
 40/2017
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
+
+33
 
 311.1
 
@@ -1838,14 +1890,52 @@ Entrée en
 vigueur
 01.01.2018
 
+Art. 28 al. 3
+
+13.09.2019
+
+Art. 28 al. 4
+
+13.09.2019
+
+Titre T2
+Art. T2-1
+
+34
+
 Modification
 
 Source publication
 
+01.01.2020
+
 première
 version
+modifié
+
+01.01.2020
+
+modifié
+
+13.09.2019
+
+01.01.2020
+
+introduit
+
+13.09.2019
+
+01.01.2020
+
+introduit
 
 BO/Abl. 24/2016,
 40/2017
-
-33
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
+RO/AGS 2020-014,
+2020-015
