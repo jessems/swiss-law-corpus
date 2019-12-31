@@ -2,3340 +2,1903 @@
 jurisdiction: "CH"
 sr: "941.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/363_375_420"
-title: "Verordnung vom 8. Mai 1934 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollverordnung, EMKV)"
+title: "Ordinance of 8 May 1934 on the Control of Trade in Precious Metals and Articles of Precious Metals (Precious Metals Control Ordinance, PMCO)"
+short: "PMCO"
 lang: "en"
-version: "2013-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20130802/en/pdf-a/fedlex-data-admin-ch-eli-cc-50-363_375_420-20130802-en-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20200101/en/xml/fedlex-data-admin-ch-eli-cc-50-363_375_420-20200101-en-xml-1.xml"
+format: "akn"
 ---
 
 941.311
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Ordinance
-on the Control of Trade in Precious Metals
-and Articles of Precious Metals
-(Precious Metals Control Ordinance, PMCO)1
-of 8 May 1934 (Status as of 2 August 2013)
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Ordinance<br>on the Control of Trade in Precious Metals and Articles of Precious Metals
+
+(Precious Metals Control Ordinance, PMCO)**[^1]**
+
+of 8 May 1934 (Status as of 1 January 2020)
 
 The Swiss Federal Council,
-based on Article 59 of the Federal Act of 20 June 19332 on the Control of the Trade
-in Precious Metals and Precious Metal Articles of (hereinafter «the Act»),
+
+based on Article 59 of the Federal Act of 20 June 1933[^2] on the Control of the Trade in Precious Metals and Precious Metal Articles (hereinafter «the Act»),
+
 decrees:
 
-Section 1
+# Section 1 Organisation of official bodies
 
-Organisation of official bodies
+## I. Federal Council
 
-Art. 1
-I. Federal
-Council
+###### Art. 1
 
-The Federal Council is the supreme body in all matters concerning the
-control of trade in precious metals and precious metal articles. Specifically, its duties are to:
-a.
+The Federal Council is the supreme body in all matters concerning the control of trade in precious metals and precious metal articles. Specifically, its duties are to:
 
-appoint the officers of the Federal Central Office for Precious
-Metals Control (hereinafter «the Central Office») in accordance with Article 4 of the Public Officials Regulations I of
-24 October 19303;
+- a. appoint the officers of the Federal Central Office for Precious Metals Control (hereinafter «the Central Office») in accordance with Article 4 of the Public Officials Regulations I of 24 October 1930[^3];
+- b. approve the reports of the Federal Department of Finance[^4];
+- c. issue directives to the Federal Department of Finance, where the latter does not make orders independently under the Act;
+- d.[^5] ...
+- e.[^6] ...
 
-b.
+## II. Department of Finance
 
-approve the reports of the Federal Department of Finance4;
-
-c.
-
-issue directives to the Federal Department of Finance, where
-the latter does not make orders independently under the Act;
-
-d.5 …
-e.6 …
-AS 50 363 and BS 10 147
-1
-Amended by No I of the Ordinance of 17 Feb. 1993, in force since 1 April 1993
-(AS 1993 984).
-2
-SR 941.31
-3
-[BS 1 610; AS 1948 367, 1949 I 133 832, II 1730. AS 1952 659 Art. 76 para. 2].
-See today: the Federal Personnel Act of 24 March 2000 (SR 172.220.1).
-4
-Name in accordance with Art. 1 of the unpublished Federal Council Decree of 23 April
-1980 on the Adaptation of Federal Legislation to the new names of the Departments and
-Offices. This amendment is taken into account throughout the enactment.
-5
-Let. d concerned the now repealed para. 1 and 2 of Art. 54 of the Act.
-6
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-
-1
-
-941.311
-
-Trade
-
-Art. 2
-II. Department of
-Finance
+###### Art. 2
 
 The Federal Department of Finance is responsible for the direct business management. Specifically, its duties are to:
-a.
 
-appraise, submit motions for the attention of the Federal Council and to execute the Decrees of the Federal Council;
+- a. appraise, submit motions for the attention of the Federal Council and to execute the Decrees of the Federal Council;
+- b. supervise the administration of the Central Office;
+- c. report to the Federal Council;
+- d. decide on the establishment of Federal Assay Offices and determine the contribution fee paid by the business sectors involved towards the establishment and operating costs (Art. 6);
+- e. approve the establishment of Assay Offices by cantons, communal authorities or associations (Art. 7);
+- f. decide on the dissolution of cantonal and federal Assay Offices (Art. 9);
+- g. receive the reports of the Central Office and issue the required directives to this body (Art. 4 let. a);
+- h. approve the settlement of fees flowing into the federal coffers (Art. 4 let. n);
+- i. select the officers of the Central Office in accordance with Article 4 of the Public Officials Regulations I of 24 October 1930[^7].
 
-b.
+## III. Central Office
 
-supervise the administration of the Central Office;
+### 1 .Organisation
 
-c.
+###### Art. 3
 
-report to the Federal Council;
+The Central Office is affiliated to the Directorate General of Customs. ...[^8]
 
-d.
+### 2. Duties
 
-decide on the establishment of Federal Assay Offices and determine the contribution fee paid by the business sectors involved towards the establishment and operating costs (Art. 6);
+###### Art. 4
 
-e.
+The Central Office is responsible for all business matters involved in supervising the trade in precious metals and precious metal articles. Specifically, its duties are to:[^9]
 
-approve the establishment of Assay Offices by cantons, communal authorities or associations (Art. 7);
+- a. submit motions and report to the Federal Department of Finance and execute the instructions of the Department;
+- b.[^10] supervise the management of the Assay Offices and of sworn trade assayers (Art. 18, 19, 33 and 34); approve the budgets and annual accounts of the Assay Offices (Art. 19 para. 3);
+- c.[^11] register the responsibility marks (Art. 69–75);
+- d.[^12] supervise the official controlling and hallmarking of precious metal articles and multi–metal articles (Art. 81–123);
+- e.[^13] arrange and supervise the diploma examination for sworn assayers and also issue and withdraw diplomas (Art. 22 and 25);
+- f. issue and withdraw assayer licences as trade assayers (Art. 29 and 34);
+- g.[^14] issue and withdraw melter’s licences (Art. 165, 166a and 166);
+- h. supervise the determinations of the fineness of melt products (Art. 173–178);
+- i.[^15] register and store documents sent by the Assay Offices, by sworn trade assayers and by holders of melter’s licences as well as other correspondence;
+- k.[^16] procure new official stamps/hallmarks and destroy those which have become unusable[^17] (Art. 113 and 114);
+- l.[^18] supervise the domestic market (Art. 15 para. 2);
+- m.[^19] rule on appeals against orders of Assay Offices and trade assayers;
+- n.[^20] keep accounts for the fees flowing into the federal coffers.
 
-f.
+###### Art. 5[^21]
 
-decide on the dissolution of cantonal and federal Assay Offices
-(Art. 9);
+## IV. Assay Offices
 
-g.
+### 1. Organisation
 
-receive the reports of the Central Office and issue the required
-directives to this body (Art. 4 let. a);
+#### a. Establishment
 
-h.
+##### aa. Federal Assay Offices
 
-approve the settlement of fees flowing into the federal coffers
-(Art. 4 let. n);
+###### Art. 6
 
-i.
+<sup>1</sup> Federal Assay Offices shall be established if and when necessary in the country’s economic interests, particularly where a cantonal Assay Office does not exist. A federal Assay Office may be established for an area covering several cantons, or parts of various cantons may be included in its sphere of operation. Establishment is effected by a decision of the Federal Department of Finance.
 
-select the officers of the Central Office in accordance with Article 4 of the Public Officials Regulations I of 24 October
-1930.7
+<sup>2</sup> Before establishment, opinions must be sought from the relevant cantonal governments and the business associations involved, which shall also receive precise details of the financial requirements that are made of them in the event of establishment. The Department may request payment of collateral to secure these financial requirements.
 
-Art. 3
-III. Central
-Office
-1 .Organisation
+<sup>3</sup> The Department shall determine the organisation of the federal Assay Offices. The officers and sworn assayers[^22] are employees of the Customs Administration and are subject to its official regulations.
 
-The Central Office is affiliated to the Directorate General of Customs.
-…8
-Art. 4
+##### bb. Cantonal Assay Offices
 
-2. Duties
+###### Art. 7
 
-The Central Office is responsible for all business matters involved in
-supervising the trade in precious metals and precious metal articles.
-Specifically, its duties are to:9
-a.
+<sup>1</sup> Cantonal Assay Offices are those established by a canton or by the communes or business associations authorised by a canton to do so. Where a canton authorises a commune or a business association to establish an Assay Office, it has the duty to supervise the general management thereof. The Central Office is solely authorised to supervise the technical activities of the Assay Office and to issue technical directives concerning implementation of the Act and its Ordinances.
 
-submit motions and report to the Federal Department of Finance and execute the instructions of the Department;
+<sup>2</sup> Prior to the establishment of an Assay Office, a draft of the Office’s organisational by-laws must be presented to the Federal Department of Finance by way of the cantonal government. If the Assay Office is not established by the canton itself, details must be given on the procurement of the working capital required. The canton shall appoint a supervisory board for each Assay Office. A representative of the Central Office must sit on each supervisory board.
 
-b.10 supervise the management of the Assay Offices and of sworn
-trade assayers (Art. 18, 19, 33 and 34); approve the budgets
-and annual accounts of the Assay Offices (Art. 19 para. 3);
-7
-8
-9
+<sup>3</sup> The Assay Office may not commence operations until its establishment has been approved by the Federal Department of Finance.
 
-2
-
-[BS 1 610; AS 1948 367, 1949 I 133 832, II 1730. AS 1952 659 Art. 76 para 2].
-See today: the Federal Personnel Act of 24 March 2000 (SR 172.220.1).
-Second sentence repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>4</sup> The set-up and operating expenses of cantonal Assay Offices are borne by the establishing canton, communes or associations. The canton shall be liable for any deficit in operating expenses that may occur if the commune or association that set up the Assay Office is not in a position to cover it.
 
-Precious Metals Control Ordinance
+#### b. Staff of Assay Offices
 
-941.311
+###### Art. 8
 
-c.11 register the responsibility marks (Art. 69-75);
-d.12 supervise the official controlling and hallmarking of precious
-metal articles and multi-metal articles (Art. 81-123);
-e.13 arrange and supervise the diploma examination for sworn assayers and also issue and withdraw diplomas (Art. 22 and 25);
-f.
-
-issue and withdraw assayer licences as trade assayers (Art. 29
-and 34);
-
-g.14 issue and withdraw melter’s licences (Art. 165, 166a and 166);
-h.
-
-supervise the determinations of the fineness of melt products
-(Art. 173-178);
-
-i.15 register and store documents sent by the Assay Offices, by
-sworn trade assayers and by holders of melter’s licences as
-well as other correspondence;
-k.16 procure new official stamps/hallmarks and destroy those which
-have become unusable17 (Art. 113 and 114);
-l.18 supervise the domestic market (Art. 15 para. 2);
-m.19 rule on appeals against orders of Assay Offices and trade assayers;
-n.20 keep accounts for the fees flowing into the federal coffers.
-Art. 521
-
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010 (AS 2010
-2219).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995 (AS 1995
-3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995 (AS 1995
-3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995 (AS 1995
-3113).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010 (AS 2010
-2219).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010 (AS 2010
-2219).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995 (AS 1995
-3113).
-The terms «stamp» and «hallmark» have the same meaning here.
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995 (AS 1995
-3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995 (AS 1995
-3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995 (AS 1995
-3113).
-Repealed by No. 1 of the Ordinance of 19 June 1995 (AS 1995 3113).
-
-3
-
-941.311
-
-Trade
-
-Art. 6
-IV. Assay
-Offices
-1. Organisation
-a. Establishment
-aa. Federal
-Assay Offices
-
-1 Federal Assay Offices shall be established if and when necessary in
-
-the country’s economic interests, particularly where a cantonal Assay
-Office does not exist. A federal Assay Office may be established for
-an area covering several cantons, or parts of various cantons may be
-included in its sphere of operation. Establishment is effected by a
-decision of the Federal Department of Finance.
-2 Before
-
-establishment, opinions must be sought from the relevant
-cantonal governments and the business associations involved, which
-shall also receive precise details of the financial requirements that are
-made of them in the event of establishment. The Department may
-request payment of collateral to secure these financial requirements.
-
-3 The Department shall determine the organisation of the federal Assay
-
-Offices. The officers and sworn assayers22 are employees of the Customs Administration and are subject to its official regulations.
-Art. 7
-bb. Cantonal
-Assay Offices
-
-1 Cantonal Assay Offices are those established by a canton or by the
-
-communes or business associations authorised by a canton to do so.
-Where a canton authorises a commune or a business association to
-establish an Assay Office, it has the duty to supervise the general
-management thereof. The Central Office is solely authorised to supervise the technical activities of the Assay Office and to issue technical
-directives concerning implementation of the Act and its Ordinances.
-2 Prior to the establishment of an Assay Office, a draft of the Office’s
-
-organisational by-laws must be presented to the Federal Department of
-Finance by way of the cantonal government. If the Assay Office is not
-established by the canton itself, details must be given on the procurement of the working capital required. The canton shall appoint a supervisory board for each Assay Office. A representative of the Central
-Office must sit on each supervisory board.
-3 The Assay Office may not commence operations until its establish-
-
-ment has been approved by the Federal Department of Finance.
-4 The set-up and operating expenses of cantonal Assay Offices are
-
-borne by the establishing canton, communes or associations. The
-canton shall be liable for any deficit in operating expenses that may
-occur if the commune or association that set up the Assay Office is not
-in a position to cover it.
-
-22
-
-4
-
-Expression in accordance with No I of the Ordinance of 19 June 1995, in force since
-1 Aug. 1995 (AS 1995 3113). This amendment is taken into account in the entire
-enactment.
-
-Precious Metals Control Ordinance
-
-941.311
-
-Art. 8
-b. Staff of Assay
-Offices
-
-1 The number and position of officers working at federal Assay Offices
-
-shall be determined by the Federal Department of Finance. Specifically, the latter shall appoint the senior staff, in response to the proposal
-of the Directorate General of Customs, and appoint the official sworn
-assayers.
-2 Cantonal Assay Offices must have a sufficient number of officers to
-
-ensure the prompt execution of the functions of the Office. The Central
-Office shall determine the required number of sworn assayers.
-3 The sworn assayers working at the Assay Offices, whose duty is to
-
-conduct the official assaying and hallmarking of precious metal articles and ascertain the fineness of melt products, must hold a federal
-diploma as a sworn assayer.
-4 Officers of cantonal Assay Offices are selected as prescribed by the
-
-cantons, communes or associations. Such selection requires the approval of the Federal Department of Finance.
-5 The determination of the remuneration of officers of the cantonal
-
-Assay Offices is subject to approval by the Federal Department of
-Finance, as are the rules drawn up by the cantons, communes or associations on the sureties to be paid by the agencies of the Assay Offices
-they establish.
-Art. 923
-c. Dissolution of
-Assay Offices
-
-1 The relevant cantonal government or the business associations con-
-
-cerned must be notified of the intention to close an Assay Office. In
-the case of a cantonal Assay Office, sufficient notice must be given
-before dissolution.
-2 Where a cantonal Assay Office is to be closed because the facilities
-
-and management no longer meet existing requirements, the canton, or
-the communes or business associations concerned, must be given
-sufficient time to remedy the situation.
-Art. 10–1324
-Art. 14
-2. Duties
-a. Content
-
-23
-24
-
-1 The Assay Offices must perform their duties in accordance with the
-
-statutory provisions and the directives that they receive from the
-Central Office.
-
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
+<sup>1</sup> The number and position of officers working at federal Assay Offices shall be determined by the Federal Department of Finance. Specifically, the latter shall appoint the senior staff, in response to the proposal of the Directorate General of Customs, and appoint the official sworn assayers.
 
-5
-
-941.311
+<sup>2</sup> Cantonal Assay Offices must have a sufficient number of officers to ensure the prompt execution of the functions of the Office. The Central Office shall determine the required number of sworn assayers.
 
-Trade
-
-2 They shall take charge of the official controlling and hallmarking of
+<sup>3</sup> The sworn assayers working at the Assay Offices, whose duty is to conduct the official assaying and hallmarking of precious metal articles and ascertain the fineness of melt products, must hold a federal diploma as a sworn assayer.
 
-precious metal articles (Art. 13-17 of the Act) and determination of the
-fineness of melt material and melt products submitted by private
-customers (Art. 32 of the Act). Melting on behalf of third parties is
-only permitted with the special authorisation of the Federal Department of Finance.
-3 In particular cases, the Central Office may entrust the Assay Office
-
-with the performance of tests and analyses with regard to violations of
-the law.
-4 If the Assay Office becomes aware of an offence or violation of its
+<sup>4</sup> Officers of cantonal Assay Offices are selected as prescribed by the cantons, communes or associations. Such selection requires the approval of the Federal Department of Finance.
 
-own accord, it must draw up the provisional findings required and then
-submit the file to the Central Office. The latter shall decide on any
-further measures to be taken.
-Art. 1525
-b. Determination
-of scope of
-authority
+<sup>5</sup> The determination of the remuneration of officers of the cantonal Assay Offices is subject to approval by the Federal Department of Finance, as are the rules drawn up by the cantons, communes or associations on the sureties to be paid by the agencies of the Assay Offices they establish.
 
-1 The Central Office shall assign the federal and cantonal Assay Offic-
+#### c. Dissolution of Assay Offices
 
-es a specific geographical scope of operation. In the case of cantonal
-Assay Offices, the scope of operation shall, as a rule, not extend beyond the boundary of the canton in question.
-2 The Assay Offices verify in the place of domicile of manufacturers,
+###### Art. 9[^23]
 
-suppliers and dealers in their scope whether the articles governed by
-the Act satisfy its conditions.
-Art. 16
-3. Operations
+<sup>1</sup> The relevant cantonal government or the business associations concerned must be notified of the intention to close an Assay Office. In the case of a cantonal Assay Office, sufficient notice must be given before dissolution.
 
-1 The
+<sup>2</sup> Where a cantonal Assay Office is to be closed because the facilities and management no longer meet existing requirements, the canton, or the communes or business associations concerned, must be given sufficient time to remedy the situation.
 
-Assay Offices shall be assigned suitable premises for their
-offices and laboratories. They shall also be provided with the required
-equipment, tools, materials and technical documentation. The Central
-Office shall issue the directives required in this respect.
+###### Art. 10–13[^24]
 
-2 The official stamps given to the Assay Offices must always be kept
+### 2. Duties
 
-under lock and key, and it must be ensured that they are used only by
-persons authorised to do so.
-3 The hours during which the offices of the Assay Offices are open
+#### a. Content
 
-shall be determined in agreement with the Central Office and publicised.
-4 The working hours of the officers of cantonal Assay Offices shall be
+###### Art. 14
 
-regulated by directive of the Federal Department of Finance.
+<sup>1</sup> The Assay Offices must perform their duties in accordance with the statutory provisions and the directives that they receive from the Central Office.
 
-25
+<sup>2</sup> They shall take charge of the official controlling and hallmarking of precious metal articles (Art. 13–17 of the Act) and determination of the fineness of melt material and melt products submitted by private customers (Art. 32 of the Act). Melting on behalf of third parties is only permitted with the special authorisation of the Federal Department of Finance.
 
-6
+<sup>3</sup> In particular cases, the Central Office may entrust the Assay Office with the performance of tests and analyses with regard to violations of the law.
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>4</sup> If the Assay Office becomes aware of an offence or violation of its own accord, it must draw up the provisional findings required and then submit the file to the Central Office. The latter shall decide on any further measures to be taken.
 
-Precious Metals Control Ordinance
+#### b. Determination of scope of authority
 
-941.311
+###### Art. 15[^25]
 
-Art. 17
-4. Official
-stamps
+<sup>1</sup> The Central Office shall assign the federal and cantonal Assay Offices a specific geographical scope of operation. In the case of cantonal Assay Offices, the scope of operation shall, as a rule, not extend beyond the boundary of the canton in question.
 
-1 The Central Office shall provide the Assay Offices with the official
+<sup>2</sup> The Assay Offices verify in the place of domicile of manufacturers, suppliers and dealers in their scope whether the articles governed by the Act satisfy its conditions.
 
-stamps required for the hallmarking of precious metal articles (Art.
-113 and 114).
-2 Article 30 applies to the appearance of the stamps to confirm the
+### 3. Operations
 
-fineness on melt products.
-Art. 18
-5. Controls
-a. Controls and
-books
+###### Art. 16
 
-1 The Assay Office shall maintain a business log, which continuously
+<sup>1</sup> The Assay Offices shall be assigned suitable premises for their offices and laboratories. They shall also be provided with the required equipment, tools, materials and technical documentation. The Central Office shall issue the directives required in this respect.
 
-records the arrival of articles to be processed, the processing itself and
-the return of the articles. Each job is given a control number.
-2 …26
-3 The Assay Office must keep accounts of its income and expendi-
+<sup>2</sup> The official stamps given to the Assay Offices must always be kept under lock and key, and it must be ensured that they are used only by persons authorised to do so.
 
-tures.
-4 The official registers, books and forms to be used by the Assay
+<sup>3</sup> The hours during which the offices of the Assay Offices are open shall be determined in agreement with the Central Office and publicised.
 
-Offices are drawn up by the Central Office and sold to the Assay
-Offices at cost price.
-Art. 19
-b. Verification
+<sup>4</sup> The working hours of the officers of cantonal Assay Offices shall be regulated by directive of the Federal Department of Finance.
 
-1 The Assay Offices shall provide the Central Office with a monthly
+### 4. Official stamps
 
-and quarterly summary of the checks they have conducted and their
-books, using the official form.
-2 The Central Office shall conduct regular checks of the Assay Offic-
+###### Art. 17
 
-es’ facilities, controls and books.
-3 Cantonal Assay Offices must submit, before 1 December of each
+<sup>1</sup> The Central Office shall provide the Assay Offices with the official stamps required for the hallmarking of precious metal articles (Art. 113 and 114).
 
-year, a budget for the income and expenses expected for the following
-year and the procurement of working capital, using the official form
-(three copies) by way of the appropriate cantonal authority. The budget must be presented to the Central Office for approval. Observations
-made by the Central Office shall be brought to the attention of the
-relevant cantonal authority, which shall take charge of remedying the
-deficiencies identified.
+<sup>2</sup> Article 30 applies to the appearance of the stamps to confirm the fineness on melt products.
 
-26
+### 5. Controls
 
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
+#### a. Controls and books
 
-7
+###### Art. 18
 
-941.311
+<sup>1</sup> The Assay Office shall maintain a business log, which continuously records the arrival of articles to be processed, the processing itself and the return of the articles. Each job is given a control number.
 
-Trade
+<sup>2</sup> ...[^26]
 
-Art. 20
-V. Officially
-sworn assayers
-1. Assayer’s
-diploma27
-a. Content
+<sup>3</sup> The Assay Office must keep accounts of its income and expenditures.
 
-1 Only holders of the federal diploma may be hired as officially sworn
+<sup>4</sup> The official registers, books and forms to be used by the Assay Offices are drawn up by the Central Office and sold to the Assay Offices at cost price.
 
-b. Personal
-requirements
+#### b. Verification
 
-1 Candidates for the federal assayer’s diploma must be at least 20 years
+###### Art. 19
 
-assayers with an Assay Office.
-2 The assayer’s diploma shall be issued by the Central Office to candi-
+<sup>1</sup> The Assay Offices shall provide the Central Office with a monthly and quarterly summary of the checks they have conducted and their books, using the official form.
 
-dates who pass the federal assayer’s diploma examination28, provided
-that they meet the personal requirements.
-Art. 2129
-old and be of good standing. Good standing is to be proven by means
-of an extract from the Swiss Register of Criminal Convictions.30
-2 The candidate must have undergone a corresponding training pro-
+<sup>2</sup> The Central Office shall conduct regular checks of the Assay Offices’ facilities, controls and books.
 
-gramme with a federal or cantonal Assay Office or trade assayer and
-must also have attended the centralised courses at the Central Office
-and the Swiss Federal Institute of Technology. On request, the Central
-Office may exempt candidates from the central courses where they
-have already undergone a training programme that is at least equivalent.
-3 The Federal Department of Finance shall regulate the entry condi-
+<sup>3</sup> Cantonal Assay Offices must submit, before 1 December of each year, a budget for the income and expenses expected for the following year and the procurement of working capital, using the official form (three copies) by way of the appropriate cantonal authority. The budget must be presented to the Central Office for approval. Observations made by the Central Office shall be brought to the attention of the relevant cantonal authority, which shall take charge of remedying the deficiencies identified.
 
-tions for the training programme and issue directives on the content
-and duration of the training and of the central courses as well as on the
-examination requirements.
-4 The
+## V. Officially sworn assayers
 
-Central Office shall determine the curriculum and the programmes for the central courses and the examinations.
-Art. 22
+### 1. Assayer’s diploma[^27]
 
-c. Examination
-aa. Examination
-board
+#### a. Content
 
-1 The
+###### Art. 20
 
-federal assayer’s diploma examination is administered by a
-board of three members. This board comprises a senior officer of the
-Central Office as its Chairman as well as a Professor from the Swiss
-Federal Institute of Technology and an official sworn assayer. The
-latter two members of the board are appointed by the Federal Council
-for a term of three years31.
+<sup>1</sup> Only holders of the federal diploma may be hired as officially sworn assayers with an Assay Office.
 
-2 The examination board meets when convened by its Chairman.
+<sup>2</sup> The assayer’s diploma shall be issued by the Central Office to candidates who pass the federal assayer’s diploma examination[^28], provided that they meet the personal requirements.
 
-27
+#### b. Personal requirements
 
-28
+###### Art. 21[^29]
 
-29
-30
-31
+<sup>1</sup> Candidates for the federal assayer’s diploma must be at least 20 years old and be of good standing. Good standing is to be proven by means of an extract from the Swiss Register of Criminal Convictions.[^30]
 
-8
+<sup>2</sup> The candidate must have undergone a corresponding training programme with a federal or cantonal Assay Office or trade assayer and must also have attended the centralised courses at the Central Office.[^31]
 
-Expression in accordance with No I of the Ordinance of 19 June 1995, in force since
-1 Aug. 1995 (AS 1995 3113). This amendment is taken into account in the entire
-enactment.
-Expression in accordance with No I of the Ordinance of 19 June 1995, in force since
-1 Aug. 1995 (AS 1995 3113). This amendment is taken into account in the entire
-enactment.
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-Today: four years (Art. 14 para. 1 of the Boards Ordinance of 3 June 1996 (SR 172.31)
+<sup>3</sup> The Federal Department of Finance shall regulate the entry conditions for the training programme and issue directives on the content and duration of the training and of the central courses as well as on the examination requirements.
 
-Precious Metals Control Ordinance
+<sup>4</sup> The Central Office shall determine the curriculum and the programmes for the central courses and the examinations.
 
-941.311
+#### c. Examination
 
-3 …32
+##### aa. Examination board
 
-Art. 2333
-bb. Examination
-process
+###### Art. 22
 
-1 The federal assayer’s diploma examinations are conducted as re-
+<sup>1</sup> The federal assayer’s diploma examination is administered by a board of three members. This board comprises a senior employee of the Central Office as its Chairman, an expert in the field and a sworn assayer.[^32] The latter two members of the board are appointed by the Federal Council for a term of three years[^33].
 
-quired on the order of the Central Office.
-2 An application to take the examination must be made in writing to
+<sup>2</sup> The examination board meets when convened by its Chairman.
 
-the Central Office. The application fee must be paid at the same time.
-If the entry conditions are met, the Central Office shall invite the
-candidate to take the examination.
-Art. 24
-cc. Results of the 1 The examination board shall decide on the results after completion of
-examination
+<sup>3</sup> ...[^34]
 
-the examination and shall notify the Central Office and the candidate
-thereof.
+##### bb. Examination process
 
-2 Candidates who have not passed the examination may apply to take it
+###### Art. 23[^35]
 
-again. After three failed examinations, no further attempts may be
-made.
-Art. 25
-d. Swearing in
-and awarding of
-the diploma
+<sup>1</sup> The federal assayer’s diploma examinations are conducted as required on the order of the Central Office.
 
-1 Based on the recommendation of the examination board, the Central
+<sup>2</sup> An application to take the examination must be made in writing to the Central Office. The application fee must be paid at the same time. If the entry conditions are met, the Central Office shall invite the candidate to take the examination.
 
-Office shall issue the federal assayer’s diploma and swear in the candidate, who shall swear an oath or make a solemn promise to faithfully
-discharge the official duties of the profession.
-2 …34
+##### cc. Results of the examination
 
-Art. 26
-2. Duties of the
-profession
+###### Art. 24
 
-1 The official sworn assayers must perform their duties in accordance
+<sup>1</sup> The examination board shall decide on the results after completion of the examination and shall notify the Central Office and the candidate thereof.
 
-with the legal provisions, the associated implementing provisions and
-the specific instructions for the job.
-2 In particular, they may only conduct determinations of the fineness
+<sup>2</sup> Candidates who have not passed the examination may apply to take it again. After three failed examinations, no further attempts may be made.
 
-of melt products if the applicable conditions are met in each specific
-case.
-3 They are bound to secrecy concerning all observations made in the
+#### d. Swearing in and awarding of the diploma
 
-course of their work or which are confidential in nature.
-4 They must immediately notify the head of the Assay Office of any
+###### Art. 25
 
-offences against the provisions of the Act that may come to their
-attention in the course of their work.
-32
-33
-34
+<sup>1</sup> Based on the recommendation of the examination board, the Central Office shall issue the federal assayer’s diploma and swear in the candidate, who shall swear an oath or make a solemn promise to faithfully discharge the official duties of the profession.
 
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
+<sup>2</sup> ...[^36]
 
-9
+### 2. Duties of the profession
 
-941.311
+###### Art. 26
 
-Trade
+<sup>1</sup> The official sworn assayers must perform their duties in accordance with the legal provisions, the associated implementing provisions and the specific instructions for the job.
 
-Art. 2735
-Art. 28
-VI. Trade
-assayers
-1. Definition of
-their work36
+<sup>2</sup> In particular, they may only conduct determinations of the fineness of melt products if the applicable conditions are met in each specific case.
 
-1 Trade assayers are authorised to conduct determinations of the fine-
+<sup>3</sup> They are bound to secrecy concerning all observations made in the course of their work or which are confidential in nature.
 
-ness of melt material and melt products on behalf of third parties.37
-2 They are not permitted to conduct official controlling or hallmarking
+<sup>4</sup> They must immediately notify the head of the Assay Office of any offences against the provisions of the Act that may come to their attention in the course of their work.
 
-of precious metal articles.38
-3 For the acquisition of a melter’s licence, the provisions of Articles
+###### Art. 27[^37]
 
-165-165c apply.39
-Art. 2940
-2. Operating
-licence
+## VI. Trade assayers
 
-1 An assayer licence from the Central Office is required to operate as a
+### 1. Definition of their work[^38]
 
-trade assayer. A company may be issued with an assayer licence as a
-trade assayer if it employs at least one sworn assayer.
-2 The assayer licence as trade assayer must be applied for in writing
+###### Art.28
 
-from the Central Office.
-3 If the requirements are met, the Central Office shall issue the assayer
+<sup>1</sup> Trade assayers are authorised to conduct determinations of the fineness of melt material and melt products on behalf of third parties.[^39]
 
-licence and give notice of this in the Swiss Official Gazette of Commerce.
-4 The Central Office shall maintain a register of the holders of such
+<sup>2</sup> They are not permitted to conduct official controlling or hallmarking of precious metal articles.[^40]
 
-licences and shall periodically publish its content.
-Art. 30
-3. Marking
+<sup>3</sup> For the acquisition of a melter’s licence, the provisions of Articles 165–165*c* apply.[^41]
 
-1 The trade assayer must have a mark which he strikes on the melt
+### 2. Operating licence
 
-products assayed by him (Art. 173-176).
-2 The mark shall comprise the holder’s name, in full or abbreviated
+###### Art. 29[^42]
 
-form, framed and accompanied by the word «Assayer». If the trade
-assayer also holds a melter’s licence (Art. 30 para. 1 of the Act), he
-may register a combined assayer/melter’s mark.41
+<sup>1</sup> An assayer licence from the Central Office is required to operate as a trade assayer. A company may be issued with an assayer licence as a trade assayer if it employs at least one sworn assayer.
 
-35
-36
-37
-38
-39
-40
-41
+<sup>2</sup> The assayer licence as trade assayer must be applied for in writing from the Central Office.
 
-10
+<sup>3</sup> If the requirements are met, the Central Office shall issue the assayer licence and give notice of this in the Swiss Official Gazette of Commerce.
 
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>4</sup> The Central Office shall maintain a register of the holders of such licences and shall periodically publish its content.
 
-Precious Metals Control Ordinance
+### 3. Marking
 
-941.311
+###### Art. 30
 
-3 For the registration of an assayer’s or assayer/melter’s mark, the
+<sup>1</sup> The trade assayer must have a mark which he strikes on the melt products assayed by him (Art. 173–176).
 
-same provisions apply as for the registration of a responsibility mark
-as set out in Section 4.42
-4 Notice of the approved mark shall be given in the Swiss Official
+<sup>2</sup> The mark shall comprise the holder’s name, in full or abbreviated form, framed and accompanied by the word «Assayer». If the trade assayer also holds a melter’s licence (Art. 30 para. 1 of the Act), he may register a combined assayer/melter’s mark.[^43]
 
-Gazette of Commerce at the same time as the operating licence.
-Art. 31
-4. Duties of the
-profession
+<sup>3</sup> For the registration of an assayer’s or assayer/melter’s mark, the same provisions apply as for the registration of a responsibility mark as set out in Section 4.[^44]
 
-1 In conducting determinations of the fineness, the trade assayer must
+<sup>4</sup> Notice of the approved mark shall be given in the Swiss Official Gazette of Commerce at the same time as the operating licence.
 
-comply with the provisions of the Act and the Ordinance and the
-specific directives issued by the Central Office.
-2 If the trade assayer becomes aware of any offences against the Act in
+### 4. Duties of the profession
 
-the course of his work, he must immediately bring this to the attention
-of the Central Office. If he suspects that a different offence has been
-committed, he must file a criminal complaint with the competent
-police or judicial authority.
-Art. 3243
-5. …
+###### Art. 31
 
-Art. 3344
-6. Registration
+<sup>1</sup> In conducting determinations of the fineness, the trade assayer must comply with the provisions of the Act and the Ordinance and the specific directives issued by the Central Office.
 
-1 Trade assayers must register the documents and the accounts, results
+<sup>2</sup> If the trade assayer becomes aware of any offences against the Act in the course of his work, he must immediately bring this to the attention of the Central Office. If he suspects that a different offence has been committed, he must file a criminal complaint with the competent police or judicial authority.
 
-and observations concerning their fineness tests.
-2 These documents must be securely archived for a period of ten years.
+### 5. ...
 
-Art. 34
-7. Responsibility
-and supervision
+###### Art. 32[^45]
 
-1 The trade assayer shall be liable for all losses or damage resulting
+### 6. Registration
 
-from incorrect or negligent performance of his work. The Confederation shall not be held liable in any case. Claims for damages must be
-filed with the competent civil courts.
-2 In cases of serious breaches of the duties incumbent on the trade
+###### Art. 33[^46]
 
-assayer or of proven incompetence, the Central Office may withdraw
-an operating licence that it has previously issued. Before doing so, it
-must grant the trade assayer in question an opportunity to make a
-formal response; this must be submitted in writing with the necessary
-evidence. Notice of withdrawal shall be given in writing and shall
+<sup>1</sup> Trade assayers must register the documents and the accounts, results and observations concerning their fineness tests.
 
-42
-43
-44
+<sup>2</sup> These documents must be securely archived for a period of ten years.
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+### 7. Responsibility and supervision
 
-11
+###### Art. 34
 
-941.311
+<sup>1</sup> The trade assayer shall be liable for all losses or damage resulting from incorrect or negligent performance of his work. The Confederation shall not be held liable in any case. Claims for damages must be filed with the competent civil courts.
 
-Trade
+<sup>2</sup> In cases of serious breaches of the duties incumbent on the trade assayer or of proven incompetence, the Central Office may withdraw an operating licence that it has previously issued. Before doing so, it must grant the trade assayer in question an opportunity to make a formal response; this must be submitted in writing with the necessary evidence. Notice of withdrawal shall be given in writing and shall specify the reasons therefor. ...[^47] Once final, notice of the withdrawal of an operating licence shall be given in the Swiss Official Gazette of Commerce.
 
-specify the reasons therefor. …45 Once final, notice of the withdrawal
-of an operating licence shall be given in the Swiss Official Gazette of
-Commerce.
-3 The Central Office must inspect trade assayers’ business premises,
+<sup>3</sup> The Central Office must inspect trade assayers’ business premises, work, register and accounts maintenance and storage of articles.[^48]
 
-work, register and accounts maintenance and storage of articles.46
+# Section 2[^49] Definitions of Provisions on Article Categories and Fineness[^50]
 
-Section 247
-Definitions of Provisions on Article Categories
-and Fineness48
-Art. 35
-Alloys and
-fineness
+## Alloys and fineness
 
-1 A metal alloy within the meaning of Article 3 paragraph 1 of the Act
+###### Art. 35
 
-is a solid combination of a precious metal with other metals. Products
-made of homogeneous mixtures of precious metals with other substances and products manufactured using other methods such as electroforming or powder metallurgy are classified as alloys.
-2 Objects
+<sup>1</sup> A metal alloy within the meaning of Article 3 paragraph 1 of the Act is a solid combination of a precious metal with other metals. Products made of homogeneous mixtures of precious metals with other substances and products manufactured using other methods such as electroforming or powder metallurgy are classified as alloys.
 
-that have a precious-metal or precious-metal-alloy layer
-produced by electrolysis which is sufficiently thick and resistant to be
-self-supporting when separated from the substrate are classified as
-precious metal articles made by electroforming.
+<sup>2</sup> Objects that have a precious-metal or precious-metal-alloy layer produced by electrolysis which is sufficiently thick and resistant to be self-supporting when separated from the substrate are classified as precious metal articles made by electroforming.
 
-3 For articles made by electroforming, the fineness of the melted object
+<sup>3</sup> For articles made by electroforming, the fineness of the melted object must at least correspond to the applied fineness mark.
 
-must at least correspond to the applied fineness mark.
-Art. 35a49
-Waste products
+## Waste products
 
-45
-46
-47
-48
-49
+###### Art. 35a[^51]
 
-12
+Waste products from the processing of precious metals or their alloys within the meaning of Article 1 paragraph 3 letter b of the Act are defined as:
 
-Waste products from the processing of precious metals or their alloys
-within the meaning of Article 1 paragraph 3 letter b of the Act are
-defined as:
-a.
+- a. filings, turnings, cuttings, polishing waste, waste from silvering, gilding, platinisation and palladisation, ashes, refuse, unprocessed and pre-processed pieces no longer in use, waste from ingots, slabs, wire, rondelles, etc., waste from plating manufacture;
+- b. precious metal waste stemming from dental technology;
+- c. precious metal waste and scrap from all other trades and industries.
 
-filings, turnings, cuttings, polishing waste, waste from silvering, gilding, platinisation and palladisation, ashes, refuse, unprocessed and pre-processed pieces no longer in use, waste
-from ingots, slabs, wire, rondelles, etc., waste from plating
-manufacture;
+## Solders
 
-b.
+###### Art. 36
 
-precious metal waste stemming from dental technology;
+<sup>1</sup> In principle, solders must consist of the same metal and an alloy of the same fineness as the article itself.
 
-Fourth sentence repealed by No IV 82 of the Ordinance of 22 Aug. 2007 on the formal
-adjustment of federal law, in force since 1 Jan. 2008 (AS 2007 4477).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-Inserted in accordance with No I of the Ordinance of 26 May 2010, in force since
-1 July 2010 (AS 2010 2219).
+<sup>2</sup> The Central Office may permit the use of solders of an alloy with a lower fineness or of another material where this is necessary for technical reasons (Art. 7 para. 2 of the Act).
 
-Precious Metals Control Ordinance
+<sup>3</sup> In the case of solders under paragraph 2, a tolerance not exceeding ten parts per thousand is permitted on the fully melted object.
 
-c.
+## Filled-in objects
 
-941.311
+###### Art. 37
 
-precious metal waste and scrap from all other trades and industries.
+<sup>1</sup> Precious metal articles and precious metal parts of multi-metal articles must not contain inside any metals or substances that differ from the precious metal of the main mass.
 
-Art. 36
-Solders
+<sup>2</sup> The Central Office may provide for exceptions for technical reasons (Art. 7 para. 2 of the Act).
 
-1 In principle, solders must consist of the same metal and an alloy of
+## Watch-cases
 
-the same fineness as the article itself.
-2 The Central Office may permit the use of solders of an alloy with a
+###### Art. 38
 
-lower fineness or of another material where this is necessary for technical reasons (Art. 7 para. 2 of the Act).
-3 In the case of solders under paragraph 2, a tolerance not exceeding
+Watch-cases within the meaning of the Act are defined as all surroundings of watch mechanisms. The Central Office shall decide whether and which types of surroundings of watch mechanisms must be classified as watch-cases within the meaning of the Act.
 
-ten parts per thousand is permitted on the fully melted object.
-Art. 37
-Filled-in objects
+## Coins, medals
 
-1 Precious metal articles and precious metal parts of multi-metal arti-
+###### Art. 39
 
-cles must not contain inside any metals or substances that differ from
-the precious metal of the main mass.
-2 The Central Office may provide for exceptions for technical reasons
+<sup>1</sup> Coins are defined as pieces of metal that have been issued as a means of payment by the entity authorised to mint coins or on its behalf and whose weight, fineness and nominal value are specified by law.
 
-(Art. 7 para. 2 of the Act).
-Art. 38
-Watch-cases
+<sup>2</sup> Coins that are out of circulation are classified as coins.
 
-Watch-cases within the meaning of the Act are defined as all surroundings of watch mechanisms. The Central Office shall decide whether
-and which types of surroundings of watch mechanisms must be classified as watch-cases within the meaning of the Act.
+<sup>3</sup> Medals within the meaning of Annex 2 to the Act are metal collector pieces that resemble coins but have no market value. Small bars designed to be used as jewellery items are classified as medals if they have been manufactured by assayers/melters recognised by the Central Office.
 
-Coins, medals
+## Mixed articles
 
-1 Coins are defined as pieces of metal that have been issued as a means
+###### Art. 40
 
-Art. 39
-of payment by the entity authorised to mint coins or on its behalf and
-whose weight, fineness and nominal value are specified by law.
-2 Coins that are out of circulation are classified as coins.
-3 Medals within the meaning of Annex 2 to the Act are metal collector
+Mixed articles are articles that have been manufactured from different precious metals with a legal standard of fineness.
 
-pieces that resemble coins but have no market value. Small bars designed to be used as jewellery items are classified as medals if they
-have been manufactured by assayers/melters recognised by the Central
-Office.
-Art. 40
-Mixed articles
+## Multi-metal articles
 
-Mixed articles are articles that have been manufactured from different
-precious metals with a legal standard of fineness.
+###### Art. 41
 
-13
+The Central Office shall regulate the technical details concerning the requirements for multi-metal articles.
 
-941.311
+## Mechanisms and other components
 
-Trade
+###### Art. 42
 
-Art. 41
-Multi-metal
-articles
+Precious metal articles may have mechanisms and other components made of other materials if this is necessary for technical reasons. The Central Office shall specify the details.
 
-The Central Office shall regulate the technical details concerning the
-requirements for multi-metal articles.
-Art. 42
+## Plated articles
 
-Mechanisms
-and other
-components
+###### Art. 43
 
-Precious metal articles may have mechanisms and other components
-made of other materials if this is necessary for technical reasons. The
-Central Office shall specify the details.
-Art. 43
+<sup>1</sup> With plated articles, the precious metal layer must be applied by a mechanical, electroplating, chemical or physical method at least on the surface that determines the article’s appearance or function.
 
-Plated articles
+<sup>2</sup> The precious metal layer must be of the thickness prescribed in Annex 1 to the Act over the entire surface in accordance with paragraph 1, with the exception of those points that cannot be touched by a sphere measuring 5 mm in diameter.
 
-1 With plated articles, the precious metal layer must be applied by a
+<sup>3</sup> A «coiffe or» within the meaning of Annex 1 to the Act is a gold cap at least 200 microns thick that is inseparably attached to watch-cases and additional parts, specifically watch straps.
 
-mechanical, electroplating, chemical or physical method at least on the
-surface that determines the article’s appearance or function.
-2 The
+<sup>4</sup> The permissible minimum tolerance for the thickness of the precious metal layer is 20 percent.
 
-precious metal layer must be of the thickness prescribed in
-Annex 1 to the Act over the entire surface in accordance with paragraph 1, with the exception of those points that cannot be touched by a
-sphere measuring 5 mm in diameter.
+<sup>5</sup> The mean fineness of the precious metal coating must not fall below the minimum fineness in accordance with Annex 1 to the Act.
 
-3 A «coiffe or» within the meaning of Annex 1 to the Act is a gold cap
+<sup>6</sup> The Central Office shall determine the test and measurement method to be used.
 
-at least 200 microns thick that is inseparably attached to watch-cases
-and additional parts, specifically watch straps.
-4 The permissible minimum tolerance for the thickness of the precious
+## Surface coatings and colour combinations
 
-metal layer is 20 percent.
-5 The mean fineness of the precious metal coating must not fall below
-
-the minimum fineness in accordance with Annex 1 to the Act.
-6 The Central Office shall determine the test and measurement method
-
-to be used.
-Art. 44
-Surface coatings
-and colour
-combinations
-
-14
+###### Art. 44
 
 The Central Office issues the required provisions on:
-a.
 
-the permissible surface coatings for precious metal articles,
-multi-metal articles and plated articles;
+- a. the permissible surface coatings for precious metal articles, multi-metal articles and plated articles;
+- b. the colour combinations of metal alloys in the case of mixed articles and multi-metal articles.
 
-b.
+# Section 3[^52] Fineness Marks, Other Marks and Stamps
 
-the colour combinations of metal alloys in the case of mixed
-articles and multi-metal articles.
+## Exceptions
 
-Precious Metals Control Ordinance
+###### Art. 45
 
-941.311
+<sup>1</sup>
 
-Section 350 Fineness Marks, Other Marks and Stamps
-Art. 45
-Exceptions
+The following items need not be marked:
 
-1 The following items need not be marked:
+- a. precious metal articles for scientific or technical use or for medical or dentistry purposes;
+- b. articles that are over 50 years old;
+- c. musical instruments;
+- d. works of art destined for public collections.
 
-a.
+<sup>2</sup> Any quality indications on the articles mentioned in paragraph 1 or on the associated advertising material must match the actual composition of the articles.
 
-precious metal articles for scientific or technical use or for
-medical or dentistry purposes;
+## Precious metal articles
 
-b.
+###### Art. 46
 
-articles that are over 50 years old;
+<sup>1</sup> Precious metal articles must bear the legal standard of fineness in parts per thousand, struck in Arabic numerals.
 
-c.
+<sup>2</sup> The fineness mark must be applied in a visible, legible and indelible manner and measure at least 0.5 mm in height.
 
-musical instruments;
+<sup>3</sup> If an article comprises parts made of different alloys of the same precious metal, the fineness mark must refer to the lowest standard of fineness used. An exception is made for medals and small bars mounted on a stand made of a lower-quality alloy; in this case, a fineness mark is applied to each part correspondingly.
 
-d.
+<sup>4</sup> Additional marks, particularly the number of carats in the case of gold alloys or the term «Sterling» for silver articles with a standard of fineness of 0.925, are permissible provided that they correspond to the actual composition of the articles.
 
-works of art destined for public collections.
+<sup>5</sup> Fineness marks on platinum and palladium articles must also show the complete or abbreviated name of the metal in question, such as «Pt» or «Pd».
 
-2 Any quality indications on the articles mentioned in paragraph 1 or
+<sup>6</sup> Fully gilded or gold-plated silver articles must be marked as silver.
 
-on the associated advertising material must match the actual composition of the articles.
-Art. 46
-Precious metal
-articles
+## Mixed articles
 
-1 Precious metal articles must bear the legal standard of fineness in
+###### Art. 47
 
-parts per thousand, struck in Arabic numerals.
-2 The fineness mark must be applied in a visible, legible and indelible
+<sup>1</sup> If the precious metals of a mixed article can be distinguished by their colour, the fineness marks must be applied to each precious metal.
 
-manner and measure at least 0.5 mm in height.
-3 If an article comprises parts made of different alloys of the same
+<sup>2</sup> If, for technical or aesthetic reasons, the mark cannot be struck on one part, it may be applied to the other part.
 
-precious metal, the fineness mark must refer to the lowest standard of
-fineness used. An exception is made for medals and small bars mounted on a stand made of a lower-quality alloy; in this case, a fineness
-mark is applied to each part correspondingly.
-4 Additional marks, particularly the number of carats in the case of
+<sup>3</sup> If the precious metals cannot be distinguished by their colour, only the fineness mark for the lowest-value precious metal may be applied. The order in which precious metals are valued is from silver to palladium, and then from gold to platinum.
 
-gold alloys or the term «Sterling» for silver articles with a standard of
-fineness of 0.925, are permissible provided that they correspond to the
-actual composition of the articles.
-5 Fineness marks on platinum and palladium articles must also show
+<sup>4</sup> The Central Office shall regulate the details.
 
-the complete or abbreviated name of the metal in question, such as
-«Pt» or «Pd».
-6 Fully gilded or gold-plated silver articles must be marked as silver.
+## Multi-metal articles
 
-Art. 47
-Mixed articles
+###### Art. 48
 
-1 If the precious metals of a mixed article can be distinguished by their
+<sup>1</sup>
 
-colour, the fineness marks must be applied to each precious metal.
-2 If, for technical or aesthetic reasons, the mark cannot be struck on
+For multi-metal articles, the parts made of precious metal and the parts made of non-precious metal must be marked separately:
 
-one part, it may be applied to the other part.
-50
+- a. with the fineness mark and the responsibility mark on the precious metal parts;
+- b. with the type of metal or the word «Metal» on the parts made of base metal.
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>2</sup> If, for technical or aesthetic reasons, one part cannot be marked, the mark can be applied to the other part.
 
-15
+<sup>3</sup> The Central Office shall regulate the details.
 
-941.311
+## Plated articles
 
-Trade
+###### Art. 49[^53]
 
-3 If the precious metals cannot be distinguished by their colour, only
+<sup>1</sup>
 
-the fineness mark for the lowest-value precious metal may be applied.
-The order in which precious metals are valued is from silver to palladium, and then from gold to platinum.
-4 The Central Office shall regulate the details.
+Plated articles may be marked as follows:
 
-Art. 48
-Multi-metal
-articles
+- a.
+  with the word «Plaqué», together with the type of production, the following letters being used:
+  - 1. «L» for laminated coating,
+  - 3. «G» for electrolytic plating; and
+- b. with a responsibility mark.
 
-1 For multi-metal articles, the parts made of precious metal and the
+<sup>2</sup> The mark under paragraph 2 may be supplemented by the name of the coating metal, the thickness of the layer in micrometres and the word «microns» in full or abbreviated form.
 
-parts made of non-precious metal must be marked separately:
-a.
+<sup>3</sup> The marks may be struck on an unplated part if, for technical or aesthetic reasons, they cannot be applied on the plated part.
 
-with the fineness mark and the responsibility mark on the precious metal parts;
+<sup>4</sup>
 
-b.
+Gold plated watch-cases and accessory parts may be also marked as follows:
 
-with the type of metal or the word «Metal» on the parts made
-of base metal.
+- a.
+  with two letters that indicate the type of plating, the following letters being used:
+  - 1. «GR» for laminated coating,
+  - 2. «GP» for all other types of coating,
+  - 3. «GC» for «gold capped» or «coiffe or»;
+- b. with digits that specify the thickness of the plating in micrometres; and
+- c. with a responsibility mark.
 
-2 If, for technical or aesthetic reasons, one part cannot be marked, the
+<sup>5</sup> The Central Office shall issue directives on the permissibility of other marks or the marking of partially plated articles.
 
-mark can be applied to the other part.
-3 The Central Office shall regulate the details.
+## Prohibited marks on plated articles and imitations
 
-Art. 4951
-Plated articles
+###### Art. 50
 
-1 Plated articles may be marked as follows:
+<sup>1</sup>
 
-a.
+For plated articles and imitations, the following marks are prohibited:
 
-with the word «Plaqué», together with the type of production,
-the following letters being used:
-1. «L» for laminated coating;
-2. «P» for all other types of coating;
-3. «G» for electrolytic plating; and
+- a. fineness marks;
+- b. marks providing information on the proportion or the weight of the precious metal used;
+- c. marks together with the name of precious metals or other information likely to be misleading as to the actual value or the actual composition of the article.
 
-b.
+<sup>2</sup> For imitations, information on the layer thickness is also prohibited.
 
-with a responsibility mark.
+## Tableware and cutlery
 
-2 The mark under paragraph 2 may be supplemented by the name of
+###### Art. 51
 
-the coating metal, the thickness of the layer in micrometres and the
-word «microns» in full or abbreviated form.
-3 The marks may be struck on an unplated part if, for technical or
+Tableware and cutlery may be marked with the silver content. The Central Office shall issue the relevant regulations.
 
-aesthetic reasons, they cannot be applied on the plated part.
-4 Gold plated watch-cases and accessory parts may be also marked as
+## Supplies and semi-finished products
 
-follows:
-a.
+###### Art. 52[^54]
 
-51
+<sup>1</sup> Loose components (supplies) and incomplete articles or parts (semi-finished products) may be given a fineness mark and a responsibility mark. The person who assembles or completes the product is responsible for ensuring that the mark corresponds to the composition of the articles.
 
-16
+<sup>2</sup> Semi-finished products are products destined for the manufacture of articles such as slabs, wires, tubes, profile sections and pre-processed pieces in a legal standard of fineness.
 
-with two letters that indicate the type of plating, the following
-letters being used:
-1. «GR» for laminated coating,
-2. «GP» for all other types of coating,
-3. «GC» for «gold capped» or «coiffe or»;
+###### Art. 53–57
 
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
+*Repealed*
 
-Precious Metals Control Ordinance
+# Section 4[^55] Responsibility Mark
 
-941.311
+## Responsibility
 
-b.
+###### Art. 58[^56]
 
-with digits that specify the thickness of the plating in micrometres, and
+<sup>1</sup> In applying the responsibility mark or having such a mark applied, the owner of the mark becomes responsible for the correctness of the marks on the objects.
 
-c.
+<sup>2</sup> The assayer/melter’s mark provided for in Article 30 is permitted as a responsibility mark.
 
-with a responsibility mark.
+<sup>3</sup>
 
-5 The Central Office shall issue directives on the permissibility of
+The Assay Offices may apply their mark, as per No. 2 of the Annex, to articles instead of a responsibility mark if:
 
-other marks or the marking of partially plated articles.
-Art. 50
-Prohibited marks 1 For plated articles and imitations, the following marks are prohibited:
-on plated articles
-and imitations
-a. fineness marks;
+- a. the articles were made by private individuals who do not have their own responsibility marks;
+- b. the articles do not have any responsibility marks, are destined for sale by public auction, and have been submitted by official institutions such as pawn brokers, lost property offices or debt collection offices.
 
-b.
+<sup>4</sup> These marks may also be used for the correction of contested articles in the supervision of the domestic market.
 
-marks providing information on the proportion or the weight of
-the precious metal used;
+## Distinctiveness
 
-c.
+###### Art. 59
 
-marks together with the name of precious metals or other information likely to be misleading as to the actual value or the
-actual composition of the article.
+<sup>1</sup>
 
-2 For imitations, information on the layer thickness is also prohibited.
+The mark must differ from other responsibility marks already registered:
 
-Art. 51
-Tableware and
-cutlery
+- a. in the combination of letters or digits;
+- b. in the type or form of lettering;
+- c. by adding, removing or modifying the surrounding shapes;
+- d. in the graphical representation.
 
-Tableware and cutlery may be marked with the silver content. The
-Central Office shall issue the relevant regulations.
-Art. 5252
+<sup>2</sup> The difference must be detectable at a magnification of 2.5X.
 
-Supplies and
-semi-finished
-products
+## Collective responsibility mark
 
-1 Loose components (supplies) and incomplete articles or parts (semi-
+###### Art. 60
 
-finished products) may be given a fineness mark and a responsibility
-mark. The person who assembles or completes the product is responsible for ensuring that the mark corresponds to the composition of the
-articles.
-2 Semi-finished products are products destined for the manufacture of
+<sup>1</sup> For watch-cases, several manufacturers may use a collective responsibility mark.
 
-articles such as slabs, wires, tubes, profile sections and pre-processed
-pieces in a legal standard of fineness.
-Art. 53–57
-Repealed
+<sup>2</sup> They must set out the use of the collective responsibility mark in a regulatory document.
 
-52
+<sup>3</sup> The regulatory document must be approved by the Central Office.
 
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
+## Form of the collective responsibility mark
 
-17
+###### Art. 61
 
-941.311
+<sup>1</sup> The collective responsibility mark shall consist of a specific identifying symbol.
 
-Trade
+<sup>2</sup> Each manufacturer shall use a personal control number.
 
-Section 453 Responsibility Mark
-Art. 5854
-Responsibility
+<sup>3</sup> In the mark itself, the symbol must surround the number.
 
-1 In applying the responsibility mark or having such a mark applied,
+## Origin of the right to the mark
 
-the owner of the mark becomes responsible for the correctness of the
-marks on the objects.
-2 The assayer/melter’s mark provided for in Article 30 is permitted as
-
-a responsibility mark.
-3 The Assay Offices may apply their mark, as per No. 2 of the Annex,
-
-to articles instead of a responsibility mark if:
-a.
-
-the articles were made by private individuals who do not have
-their own responsibility marks;
-
-b.
-
-the articles do not have any responsibility marks, are destined
-for sale by public auction, and have been submitted by official
-institutions such as pawn brokers, lost property offices or debt
-collection offices.
-
-4 These marks may also be used for the correction of contested articles
-
-in the supervision of the domestic market.
-Art. 59
-Distinctiveness
-
-1 The mark must differ from other responsibility marks already regis-
-
-tered:
-a.
-
-in the combination of letters or digits;
-
-b.
-
-in the type or form of lettering;
-
-c.
-
-by adding, removing or modifying the surrounding shapes;
-
-d. in the graphical representation.
-2 The difference must be detectable at a magnification of 2.5X.
-Art. 60
-Collective
-responsibility
-mark
-
-1 For watch-cases, several manufacturers may use a collective respon-
-
-sibility mark.
-2 They must set out the use of the collective responsibility mark in a
-
-regulatory document.
-3 The regulatory document must be approved by the Central Office.
-
-53
-54
-
-18
-
-Amended by No I of the Ordinance of 17 Feb. 1993, in force since 1 April 1993
-(AS 1993 984).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-
-Precious Metals Control Ordinance
-
-941.311
-
-Art. 61
-Form of the
-collective
-responsibility
-mark
-
-1 The collective responsibility mark shall consist of a specific identifying symbol.
-2 Each manufacturer shall use a personal control number.
-3 In the mark itself, the symbol must surround the number.
-
-Art. 62
-Origin of the
-right to the mark
+###### Art. 62
 
 The right to the mark originates on entry in the register.
-Art. 63
 
-Priority
+## Priority
 
-The right to the mark belongs to the person who was first to submit the
-reproduction of the responsibility mark to the Central Office.
-Art. 64
+###### Art. 63
 
-Grounds for
-rejection
+The right to the mark belongs to the person who was first to submit the reproduction of the responsibility mark to the Central Office.
+
+## Grounds for rejection
+
+###### Art. 64
 
 The following may not be registered as responsibility marks:
-a.
 
-symbols that do not meet the requirements set out in the Act or
-in the Ordinance;
+- a. symbols that do not meet the requirements set out in the Act or in the Ordinance;
+- b. symbols that do not sufficiently differ from other symbols already registered;
+- c. symbols that are in the public domain;
+- d. symbols that offend against public order, common decency, federal law or state treaties;
+- e. misleading symbols;
+- f. official Swiss, foreign or international assay marks or hallmarks.
 
-b.
+## Application for registration
 
-symbols that do not sufficiently differ from other symbols already registered;
+###### Art. 65
 
-c.
+<sup>1</sup>
 
-symbols that are in the public domain;
+To apply for registration of a mark, the following documents must be submitted to the Central Office:
 
-d.
+- a. the registration application;
+- b. a reproduction of the mark.
 
-symbols that offend against public order, common decency,
-federal law or state treaties;
+<sup>2</sup> For the application, the official forms for this purpose must be used.
 
-e.
+## Registration application
 
-misleading symbols;
+###### Art. 66
 
-f.
+<sup>1</sup>
 
-official Swiss, foreign or international assay marks or hallmarks.
+The registration application for individual marks shall comprise:
 
-Art. 65
-Application for
-registration
+- a. the applicant’s first and last names or company name;
+- b. the place of registration and residence;
+- c. the type of business;
+- d. the date and the signature of the applicant or a representative.
 
-1 To apply for registration of a mark, the following documents must be
+<sup>2</sup>
 
-submitted to the Central Office:
-a.
+The registration application for collective responsibility marks shall comprise:
 
-the registration application;
+- a. the regulatory document;
+- b. the list of the individual manufacturers with the first and last names or company name, personal control number and place of registration and residence;
+- c. the date and the signature of the applicant or a representative.
 
-b.
-
-a reproduction of the mark.
-
-2 For the application, the official forms for this purpose must be used.
-
-Art. 66
-Registration
-application
-
-1 The registration application for individual marks shall comprise:
-
-a.
-
-the applicant’s first and last names or company name;
-
-19
-
-941.311
-
-Trade
-
-b.
-
-the place of registration and residence;
-
-c.
-
-the type of business;
-
-d.
-
-the date and the signature of the applicant or a representative.
-
-2 The registration application for collective responsibility marks shall
-
-comprise:
-a.
-
-the regulatory document;
-
-b.
-
-the list of the individual manufacturers with the first and last
-names or company name, personal control number and place
-of registration and residence;
-
-c.
-
-the date and the signature of the applicant or a representative.
-
-3 The registration application must be accompanied by:
-
-a.
-
-a extract from the commercial register less than one year old
-or, if the applicant is not entered in the commercial register, a
-proof of residence certificate less than one year old;
-
-b.
-
-a power of attorney if the applicant is represented by another
-party.
-
-Art. 67
-Reproduction of
-the mark
+<sup>3</sup>
 
 The registration application must be accompanied by:
-a.
 
-10 black and white reproducible images of the mark, whereby
-the length of the mark image in each direction must be no less
-than 15 mm and no more than 30 mm;
+- a. a extract from the commercial register less than one year old or, if the applicant is not entered in the commercial register, a proof of residence certificate less than one year old;
+- b. a power of attorney if the applicant is represented by another party.
 
-b.
+## Reproduction of the mark
 
-a small metal sheet with several imprints of the mark.
+###### Art. 67
 
-Art. 68
-Examination of
-the application
+The registration application must be accompanied by:
 
-1 The Central Office shall check to ensure that the application meets
-the requirements for registration.
-2 If there is an error in the application, the Central Office shall grant a
+- a. 10 black and white reproducible images of the mark, whereby the length of the mark image in each direction must be no less than 15 mm and no more than 30 mm;
+- b. a small metal sheet with several imprints of the mark.
 
-deadline for rectification of the fault.
-3 If the error is not rectified by the given deadline, the Central Office
+## Examination of the application
 
-shall either issue a further deadline or reject the application.
-Art. 69
-Registration
+###### Art. 68
 
-1 The Central Office shall enter the responsibility mark into the regis-
+<sup>1</sup> The Central Office shall check to ensure that the application meets the requirements for registration.
 
-ter if:
-a. there are no grounds for objection;
-b. the documents submitted are complete and correct;
-c. the registration fee has been paid.
-20
+<sup>2</sup> If there is an error in the application, the Central Office shall grant a deadline for rectification of the fault.
 
-Precious Metals Control Ordinance
+<sup>3</sup> If the error is not rectified by the given deadline, the Central Office shall either issue a further deadline or reject the application.
 
-941.311
+## Registration
 
-2 The Central Office shall issues the owner of the mark with a registra-
+###### Art. 69
 
-tion certificate. This serves as a certificate to use the responsibility
-mark.
-Art. 70
-Extension of
-registration
+<sup>1</sup>
 
-1 The registration period may be extended for a further 20 years in
+The Central Office shall enter the responsibility mark into the register if:
 
-return for payment of a fee before expiry of the current period of
-validity.
-2 The Central Office shall send the owner of the mark or his repre-
+- a. there are no grounds for objection;
+- b. the documents submitted are complete and correct;
+- c. the registration fee has been paid.
 
-sentative a written reminder in advance that the period of validity is
-about to expire.
-Art. 71
-Obligation to
-notify and
-automatic
-instigation of an
-investigation
+<sup>2</sup> The Central Office shall issues the owner of the mark with a registration certificate. This serves as a certificate to use the responsibility mark.
 
-1 The owner of the mark must notify the Central Office of any changes
+## Extension of registration
 
-concerning entries in the register.
-2 If the Central Office learns that a change has not been reported, it
+###### Art. 70
 
-shall set the owner of the mark a deadline for reporting the change. If
-the deadline passes without a result, the Central Office shall conduct
-the necessary investigations ex officio.
-Art. 72
-Modifications
-and deletions
+<sup>1</sup> The registration period may be extended for a further 20 years in return for payment of a fee before expiry of the current period of validity.
 
-1 The Central Office shall enter modifications and delete entries in the
+<sup>2</sup> The Central Office shall send the owner of the mark or his representative a written reminder in advance that the period of validity is about to expire.
 
-register.
-2 The Central Office shall grant the owner of the mark an opportunity
+## Obligation to notify and automatic instigation of an investigation
 
-to make a formal statement before modifying entries in the register on
-the basis of investigations automatically instigated.
-3 Changes made to the register are subject to a fee.
+###### Art. 71
 
-Art. 73
-Register of
-responsibility
-marks
+<sup>1</sup> The owner of the mark must notify the Central Office of any changes concerning entries in the register.
 
-1 The Central Office maintains a register of the responsibility marks.
-2 This register shall contain the following information:
+<sup>2</sup> If the Central Office learns that a change has not been reported, it shall set the owner of the mark a deadline for reporting the change. If the deadline passes without a result, the Central Office shall conduct the necessary investigations *ex officio*.
 
-a.
+## Modifications and deletions
 
-the owner’s first and last names or company name as well as
-their place of registration and residence;
+###### Art. 72
 
-b.
+<sup>1</sup> The Central Office shall enter modifications and delete entries in the register.
 
-the type of business;
+<sup>2</sup> The Central Office shall grant the owner of the mark an opportunity to make a formal statement before modifying entries in the register on the basis of investigations automatically instigated.
 
-c.
+<sup>3</sup> Changes made to the register are subject to a fee.
 
-the control number;
+## Register of responsibility marks
 
-d.
+###### Art. 73
 
-the reproduction of the mark.
+<sup>1</sup> The Central Office maintains a register of the responsibility marks.
 
-e.
+<sup>2</sup>
 
-the submission date;
+This register shall contain the following information:
 
-f.
+- a. the owner’s first and last names or company name as well as their place of registration and residence;
+- b. the type of business;
+- c. the control number;
+- d. the reproduction of the mark;
+- e. the submission date;
+- f. the registration date;
+- g. modifications and deletions.
 
-the registration date;
+<sup>3</sup> The register of responsibility marks shall be open to the public.
 
-g.
+<sup>4</sup> The Assay Offices shall keep a copy of the register.
 
-modifications and deletions.
-21
+## Archiving of files
 
-941.311
+###### Art. 74
 
-Trade
+<sup>1</sup> The Central Office shall maintain a dossier with all documents concerning the marks.
 
-3 The register of responsibility marks shall be open to the public.
-4 The Assay Offices shall keep a copy of the register.
+<sup>2</sup> It keeps the files from applications for a period of five years following deletion of the entry.
 
-Art. 74
-Archiving of
-files
+<sup>3</sup> It keeps the files from applications not resulting in registration for a period of five years.
 
-1 The Central Office shall maintain a dossier with all documents con-
+## Publication
 
-cerning the marks.
-2 It keeps the files from applications for a period of five years follow-
+###### Art. 75
 
-ing deletion of the entry.
-3 It keeps the files from applications not resulting in registration for a
+<sup>1</sup> Notice shall be given of each registered responsibility mark in the Swiss Official Gazette of Commerce.
 
-period of five years.
-Art. 75
-Publication
+<sup>2</sup> The notice shall include the control number, a reproduction of the mark, the owner’s details and the date of registration.
 
-1 Notice shall be given of each registered responsibility mark in the
+<sup>3</sup> In the case of collective responsibility marks, the numbers of the individual participants shall also be published.
 
-Swiss Official Gazette of Commerce.
-2 The notice shall include the control number, a reproduction of the
+<sup>4</sup> Modifications and deletions shall also be published.
 
-mark, the owner’s details and the date of registration.
-3 In the case of collective responsibility marks, the numbers of the
+###### Art. 76–80
 
-individual participants shall also be published.
-4 Modifications and deletions shall also be published.
+*Repealed*
 
-Art. 76-80
-Repealed
+# Section 5 Official Controlling and Hallmarking
 
-Section 5 Official Controlling and Hallmarking
-Art. 81
-I. Purpose of the
-official assay
+## I. Purpose of the official assay
 
-1 The official control serves to ascertain whether precious metal arti-
+###### Art. 81
 
-cles and multi-metal articles have the legal standards of fineness and
-meet the other material requirements and whether they bear the prescribed marks and stamps.55
-2 If the legal requirements have been met, this is certified by stamping
+<sup>1</sup> The official control serves to ascertain whether precious metal articles and multi-metal articles have the legal standards of fineness and meet the other material requirements and whether they bear the prescribed marks and stamps.[^57]
 
-the official hallmark.
+<sup>2</sup> If the legal requirements have been met, this is certified by stamping the official hallmark.
 
-55
+## II. The official assay
 
-22
+### 1. Mandatory
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+###### Art. 82
 
-Precious Metals Control Ordinance
+<sup>1</sup> Watch-cases made of precious metal may not be placed on the market before undergoing official controlling and hallmarking.[^58] This provision also applies to watch-cases that are destined for export and have a standard of fineness required under the legislation of the destination country.
 
-941.311
+<sup>2</sup> Watch-cases are deemed to be placed on the market as soon as they have left the manufacturing plant of the case manufacturer.
 
-Art. 82
-II. The official
-assay
-1. Mandatory
+<sup>3</sup> In accordance with Article 13 paragraph 1 of the Act, the case manufacturer must apply for the official control to the Assay Office of its business area.
 
-1 Watch-cases made of precious metal may not be placed on the mar-
+<sup>4</sup> For watch-cases in an unworked or finished condition that are to be sent directly to states that require the mandatory controlling of watch-cases, the official hallmarking may be dispensed with, subject to the provisions of Article 138. Based on the foreign statutory provisions, the Central Office shall stipulate the cases in which the aforesaid precondition applies and bring this to the attention of interested parties with appropriate presentation of guidelines with periodic updates. These guidelines shall also be forwarded to the customs offices responsible for export clearance.[^59]
 
-ket before undergoing official controlling and hallmarking.56 This
-provision also applies to watch-cases that are destined for export and
-have a standard of fineness required under the legislation of the destination country.
-2 Watch-cases are deemed to be placed on the market as soon as they
+### 2. Hallmarking of multi-metal articles
 
-have left the manufacturing plant of the case manufacturer.
-3 In accordance with Article 13 paragraph 1 of the Act, the case manu-
+###### Art. 83[^60]
 
-facturer must apply for the official control to the Assay Office of its
-business area.
-4 For watch-cases in an unworked or finished condition that are to be
+Only those multi-metal articles bearing a fineness mark and a responsibility mark on their precious metal parts may be given the official hallmark.
 
-sent directly to states that require the mandatory controlling of watchcases, the official hallmarking may be dispensed with, subject to the
-provisions of Article 138. Based on the foreign statutory provisions,
-the Central Office shall stipulate the cases in which the aforesaid
-precondition applies and bring this to the attention of interested parties
-with appropriate presentation of guidelines with periodic updates.
-These guidelines shall also be forwarded to the customs offices responsible for export clearance.57
-Art. 8358
-2. Hallmarking
-of multi-metal
-articles
+## III. Control procedure
 
-Only those multi-metal articles bearing a fineness mark and a responsibility mark on their precious metal parts may be given the official
-hallmark.
-Art. 8459
+### 1. Introduction
 
-III. Control
-procedure
-1. Introduction
-a. Request
+#### a. Request
 
-The request for official hallmarking shall include a precise list of the
-articles submitted.
+###### Art. 84<sup>[^61]</sup>
 
-Art. 85
-b. Enclosure of
-the article
+The request for official hallmarking shall include a precise list of the articles submitted.
 
-56
-57
-58
-59
+#### b. Enclosure of the article
 
-1 The article to be controlled, in a clean condition, shall be enclosed
+###### Art. 85
 
-with the request.
+<sup>1</sup> The article to be controlled, in a clean condition, shall be enclosed with the request.
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by Annex 4 Number 62 of the Customs Ordinance of 1 Nov. 2006, in force
-since 1 May 2007 (SR 631.01).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>2</sup> If the consignment contains articles of different types, these must be arranged for testing by type and by fineness.
 
-23
+<sup>3</sup> Watch-cases must be presented open for official hallmarking.[^62]
 
-941.311
+<sup>4</sup> The articles must be presented in full for official hallmarking. If only parts of an article are officially hallmarked, the applicant shall sign to accept liability that the finished objects meet the statutory requirements.[^63]
 
-Trade
+<sup>5</sup> If possible, the articles are presented in a manufacturing stage at which the risks of damage are kept to a minimum. They must be sufficiently along the manufacturing process that no changes may be made to either the stamped hallmark or the article itself in the finishing stages.[^64]
 
-2 If the consignment contains articles of different types, these must be
+###### Art. 86[^65]
 
-arranged for testing by type and by fineness.
-3 Watch-cases must be presented open for official hallmarking.60
-4 The articles must be presented in full for official hallmarking. If only
+### 2. Formal verification
 
-parts of an article are officially hallmarked, the applicant shall sign to
-accept liability that the finished objects meet the statutory requirements.61
-5 If possible, the articles are presented in a manufacturing stage at
+###### Art. 87[^66]
 
-which the risks of damage are kept to a minimum. They must be
-sufficiently along the manufacturing process that no changes may be
-made to either the stamped hallmark or the article itself in the finishing
-stages.62
-Art. 8663
-Art. 8764
-2. Formal
-verification
+<sup>1</sup> The Assay Office shall check to ensure that the articles presented correspond to the details in the application and their marking complies with the provisions.
 
-1 The Assay Office shall check to ensure that the articles presented
+<sup>2</sup> If so, the request is registered.
 
-correspond to the details in the application and their marking complies
-with the provisions.
-2 If so, the request is registered.
-3 If the articles do not correspond to the details of the request or if they
+<sup>3</sup> If the articles do not correspond to the details of the request or if they are not correctly marked, the Assay Office shall refuse to carry out the official hallmarking.
 
-are not correctly marked, the Assay Office shall refuse to carry out the
-official hallmarking.
-Art. 88–9065
-Art. 9166
-3. Material
-verification
+###### Art. 88–90[^67]
 
-60
-61
-62
-63
-64
-65
-66
+### 3. Material verification
 
-24
+#### a.. ...
 
-1 The determination of the fineness covers all parts of the article.
-2 The Central Office shall decide on the testing methods to be used.
+###### Art. 91<sup>[^68]</sup>
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Inserted in accordance with No I of the Ordinance of 19 June 1995, in force since
-1 Aug. 1995 (AS 1995 3113).
-Repealed by No. 1 of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No. 1 of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>1</sup> The determination of the fineness covers all parts of the article.
 
-Precious Metals Control Ordinance
+<sup>2</sup> The Central Office shall decide on the testing methods to be used.
 
-941.311
+###### Art. 92[^69]
 
-Art. 9267
-a. Determination
-of the fineness
+#### b. Method of sampling
 
-Art. 9368
-b. Method of
-sampling
+###### Art. 93[^70]
 
-For the analytical sample, the required amount of material is either
-scraped or cut from the articles. The sample is taken from clean material, without any surface coating, solder, residue or any other substances.
-Art. 9469
-Art. 95
+For the analytical sample, the required amount of material is either scraped or cut from the articles. The sample is taken from clean material, without any surface coating, solder, residue or any other substances.
 
-c. Return of
-material70
+###### Art. 94[^71]
 
-1 The cornets and the beads remaining in the pan as well as all other
+#### c. Return of material[^72]
 
-waste products from the sampling process must be returned with the
-tested articles.
-2 Where the samples have been taken correctly, no compensation shall
+###### Art. 95
 
-be payable for any loss in weight.
-Art. 96
-d. Touchstone
-testing71
+<sup>1</sup> The cornets and the beads remaining in the pan as well as all other waste products from the sampling process must be returned with the tested articles.
 
-1 Objects with fragile ornamentation, jewellery work, enamel or deco-
+<sup>2</sup> Where the samples have been taken correctly, no compensation shall be payable for any loss in weight.
 
-rations for which the removal of a sufficient amount of metal for
-analytical testing is not advisable may be tested using a touchstone.
-2 Watch-cases and other precious metal articles for which touchstone
+#### d. Touchstone testing[^73]
 
-testing does not produce a conclusive result shall undergo analytical
-testing.
-Art. 9772
-e. Certified
-material
+###### Art. 96
 
-67
-68
-69
-70
-71
-72
+<sup>1</sup> Objects with fragile ornamentation, jewellery work, enamel or decorations for which the removal of a sufficient amount of metal for analytical testing is not advisable may be tested using a touchstone.
 
-A written agreement may be made with the manufacturer on the conformity assessment of certified material.
+<sup>2</sup> Watch-cases and other precious metal articles for which touchstone testing does not produce a conclusive result shall undergo analytical testing.
 
-Repealed by No. 1 of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113). Amended by Art. 21
-of the Ordinance of 17 Aug. 2005 on the fees for precious metal control (SR 941.319).
+#### e. Certified material
 
-25
+###### Art. 97<sup>[^74]</sup>
 
-941.311
+<sup>1</sup> A written agreement may be made with the manufacturer on the conformity assessment of certified material.
 
-Trade
+<sup>2</sup> The Central Office shall issue directives on the general conditions for agreements.[^75]
 
-Art. 98
-IV. Objection
-procedure
-1. Principle
+## IV. Objection procedure
 
-1 If the article submitted for verification does not satisfy the statutory
+### 1. Principle
 
-minimum fineness or if the fineness mark stamped on the article does
-not match the actual fineness, the official hallmarking shall be deferred
-and an objection raised. The same shall apply where an objection is
-raised to a responsibility mark.
-2 The applicant shall receive provisional notification of this measure.
-3 If the objection concerns only individual pieces of the articles sub-
+###### Art. 98
 
-mitted, official hallmarking shall proceed for the remaining pieces.
-Art. 9973
-2. Report to
-Central Office
+<sup>1</sup> If the article submitted for verification does not satisfy the statutory minimum fineness or if the fineness mark stamped on the article does not match the actual fineness, the official hallmarking shall be deferred and an objection raised. The same shall apply where an objection is raised to a responsibility mark.
 
-1 The Assay Office shall send the Central Office a report on the reason
+<sup>2</sup> The applicant shall receive provisional notification of this measure.
 
-for and extent of the objection.
-2 The Central Office shall determine the circumstances in which the
+<sup>3</sup> If the objection concerns only individual pieces of the articles submitted, official hallmarking shall proceed for the remaining pieces.
 
-Assay Office must also send it the contested articles.
-Art. 100
-3. Procedure of
-the Central
-Office in the
-case of an
-objection to the
-fineness
-a. Ordering of a
-second opinion
+### 2. Report to Central Office
 
-1 The Central Office shall order the verification of the articles submit-
+###### Art. 99[^76]
 
-ted to it in a second opinion (Art. 17 para. 1 of the Act).
-2 The second-opinion test shall be conducted by the agencies of the
+<sup>1</sup> The Assay Office shall send the Central Office a report on the reason for and extent of the objection.
 
-Central Office or, exceptionally, by another Assay Office.74
+<sup>2</sup> The Central Office shall determine the circumstances in which the Assay Office must also send it the contested articles.
 
-Art. 10175
-b. Type of
-verification
+### 3. Procedure of the Central Office in the case of an objection to the fineness
 
-1 For the second opinion, Article 93 and 95 are applicable.
-2 The Central Office shall decide on the methods of analysis to be
+#### a. Ordering of a second opinion
 
-used.
-Art. 102
-c. Article found
-to comply
+###### Art. 100
 
-73
-74
-75
+<sup>1</sup> The Central Office shall order the verification of the articles submitted to it in a second opinion (Art. 17 para. 1 of the Act).
 
-26
+<sup>2</sup> The second-opinion test shall be conducted by the agencies of the Central Office or, exceptionally, by another Assay Office.[^77]
 
-1 If the second opinion determines that the article is of the legally
+#### b. Type of verification
 
-prescribed fineness or that the mark affixed to the article corresponds
-to the legal fineness of the article, the Central Office shall order its
-hallmarking.
+###### Art. 101[^78]
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>1</sup> For the second opinion, Article 93 and 95 are applicable.
 
-Precious Metals Control Ordinance
+<sup>2</sup> The Central Office shall decide on the methods of analysis to be used.
 
-941.311
+#### c. Article found to comply
 
-2 The article shall be returned to the Assay Office, which must proceed
+###### Art. 102
 
-with the hallmarking without any further testing.
-3 …76
+<sup>1</sup> If the second opinion determines that the article is of the legally prescribed fineness or that the mark affixed to the article corresponds to the legal fineness of the article, the Central Office shall order its hallmarking.
 
-Art. 103
-d. Confirmation
-of an offence
+<sup>2</sup> The article shall be returned to the Assay Office, which must proceed with the hallmarking without any further testing.
 
-1 If the objection by the Assay Office turns out to be justified and if an
+<sup>3</sup> ...[^79]
 
-offence has been committed in accordance with Article 44 of the Act,
-the Central Office shall seize the article and file a criminal complaint.
-2 The applicant shall be notified of these measures in writing.
+#### d. Confirmation of an offence
 
-Art. 104
-e. Justification of 1 If there is no indication that an offence has been committed, despite
-the objection
-the objection to the article being justified, the Central Office shall
-without an
-offence being
-order the refusal of the official hallmarking. At the same time, it shall
-committed
-arrange for the necessary measures to be taken to prevent the disputed
-aa. Procedure
+###### Art. 103
 
-articles from being placed on the market.
+<sup>1</sup> If the objection by the Assay Office turns out to be justified and if an offence has been committed in accordance with Article 44 of the Act, the Central Office shall seize the article and file a criminal complaint.
 
-2 The applicant shall be notified of these orders and arrangements in
+<sup>2</sup> The applicant shall be notified of these measures in writing.
 
-writing.
-Art. 105
-bb. Safeguarding
-measures
+#### e. Justification of the objection without an offence being committed
 
-1 As a rule, the contested articles must be made unusable. If the objec-
+##### aa. Procedure
 
-tion concerns only individual parts, only these are made unusable.
-2 The objects that have been made unusable are returned to the appli-
+###### Art. 104
 
-cant.77
-3 This provision has effect subject to the provision on the responsibil-
+<sup>1</sup> If there is no indication that an offence has been committed, despite the objection to the article being justified, the Central Office shall order the refusal of the official hallmarking. At the same time, it shall arrange for the necessary measures to be taken to prevent the disputed articles from being placed on the market.
 
-ity of the officers and sworn assayers in the case of unjustified destruction of articles.
-Art. 106
-4. Procedure of
-the Central
-Office in the
-case of an
-objection to the
-responsibility
-mark
+<sup>2</sup> The applicant shall be notified of these orders and arrangements in writing.
 
-1 If an objection is raised to the responsibility mark, the Central Office
+##### bb. Safeguarding measures
 
-shall conduct an investigation.
-2 If the objection is found to be justified and if an offence has been
+###### Art. 105
 
-committed in accordance with Article 47 of the Act, the article shall be
-seized and a criminal complaint filed.
-3 If it cannot be assumed that an offence has been committed, despite
+<sup>1</sup> As a rule, the contested articles must be made unusable. If the objection concerns only individual parts, only these are made unusable.
 
-the objection to the responsibility mark, the Central Office shall impose a fixed penalty on the applicant and order him to affix the correct
-76
-77
+<sup>2</sup> The objects that have been made unusable are returned to the applicant.[^80]
 
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>3</sup> This provision has effect subject to the provision on the responsibility of the officers and sworn assayers in the case of unjustified destruction of articles.
 
-27
+### 4. Procedure of the Central Office in the case of an objection to the responsibility mark
 
-941.311
+###### Art. 106
 
-Trade
+<sup>1</sup> If an objection is raised to the responsibility mark, the Central Office shall conduct an investigation.
 
-responsibility mark. The article shall be returned to the applicant
-unstamped for this purpose.
-Art. 10778
-5. Expenses
+<sup>2</sup> If the objection is found to be justified and if an offence has been committed in accordance with Article 47 of the Act, the article shall be seized and a criminal complaint filed.
 
-1 In the case of a justified objection, the applicant must pay the testing
+<sup>3</sup> If it cannot be assumed that an offence has been committed, despite the objection to the responsibility mark, the Central Office shall impose a fixed penalty on the applicant and order him to affix the correct responsibility mark. The article shall be returned to the applicant unstamped for this purpose.
 
-fee and expenses incurred.
-2 The Central Office’s testing fees and expenses shall be collected by
+### 5. Expenses
 
-the Assay Office along with its own charges.
-Art. 10879
-V. Stamping
-1. Procedure
+###### Art. 107[^81]
 
-1 If the result of the control does not raise any objection, or if any such
+<sup>1</sup> In the case of a justified objection, the applicant must pay the testing fee and expenses incurred.
 
-objection is found to be unjustified by the second opinion, the Assay
-Office must proceed with the hallmarking.
-2 This is performed by stamping the official hallmark in accordance
+<sup>2</sup> The Central Office’s testing fees and expenses shall be collected by the Assay Office along with its own charges.
 
-with the following provisions.
-3 If the article’s size or shape poses difficulties for affixing the hall-
+## V. Stamping
 
-mark, the Assay Office must seek further instructions from the Central
-Office.
-Art. 109
-2. Hallmark
-a. Type
+### 1. Procedure
 
-1 The appearance and size of the official hallmarks are specified in
+###### Art. 108
 
-Number 1 of the Annex.
-2 The Assay Offices’ distinctive symbols are specified in Number 3 of
+<sup>1</sup> If the result of the control does not raise any objection, or if any such objection is found to be unjustified by the second opinion, the Assay Office must proceed with the hallmarking.
 
-the Annex.
-Art. 110–11280
-Art. 113
-b. Delivery of
-the official
-hallmark81
+<sup>2</sup> This is performed by stamping the official hallmark in accordance with the following provisions.
 
-1 The official hallmarks shall be procured by the Central Office and
+<sup>3</sup> If the article’s size or shape poses difficulties for affixing the hallmark, the Assay Office must seek further instructions from the Central Office.
 
-delivered to the Assay Offices. The cantonal Assay Offices shall pay
-the cost price.82
-2 The original hallmarks and dies used to apply the hallmark shall be
+### 2. Hallmark
 
-stored under lock and key by the Central Office.
-78
-79
-80
-81
-82
+#### a. Type
 
-28
+###### Art. 109[^82]
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>1</sup> The appearance and size of the official hallmarks are specified in Number 1 of the Annex.
 
-Precious Metals Control Ordinance
+<sup>2</sup> The Assay Offices’ distinctive symbols are specified in Number 3 of the Annex.
 
-941.311
+###### Art. 110–112[^83]
 
-3 The Central Office shall conduct a manufacturing check and verifies
+#### b. Delivery of the official hallmark[^84]
 
-the hallmarks given to each Assay Office.
-Art. 11483
-c. Storage of the 1 The Assay Offices shall store the hallmarks in a safe place under lock
-hallmarks at the
-Assay Office and and key.
-replacement
-2 Damaged hallmarks must be returned to the Central Office for de-
+###### Art. 113
 
-struction. The Central Office shall provide a replacement. Hallmarks
-that no longer produce a perfect imprint may be withdrawn.
-Art. 115
-d. Periodic
-inspection of the
-hallmarks at the
-Assay Offices
+<sup>1</sup> The official hallmarks shall be procured by the Central Office and delivered to the Assay Offices. The cantonal Assay Offices shall pay the cost price.[^85]
 
-1 The Central Office must arrange for an inventory and inspection of
+<sup>2</sup> The original hallmarks and dies used to apply the hallmark shall be stored under lock and key by the Central Office.
 
-the Assay Offices’ hallmarks to be carried out periodically. The manner in which the hallmarks are stored and used shall also be inspected.
-2 …84
+<sup>3</sup> The Central Office shall conduct a manufacturing check and verifies the hallmarks given to each Assay Office.
 
-Art. 11685
-Art. 11786
-3. Application of
-the hallmarks
-onto objects
+#### c. Storage of the hallmarks at the Assay Office and replacement
 
-1 The Assay Office shall affix the official hallmark as close as possible
-to the fineness mark and the responsibility mark.
-2 At least one official hallmark must be visible on the exterior of the
+###### Art. 114[^86]
 
-stamped object. The Central Office may designate the position at
-which the official hallmark has to be applied.
-3 If, for a watch-case, all marks are applied on the inside, at least a
+<sup>1</sup> The Assay Offices shall store the hallmarks in a safe place under lock and key.
 
-fineness mark must be visible on the exterior.
-Art. 117a87
-4. Agreement
+<sup>2</sup> Damaged hallmarks must be returned to the Central Office for destruction. The Central Office shall provide a replacement. Hallmarks that no longer produce a perfect imprint may be withdrawn.
 
-1 A written agreement may be made with the manufacturer whereby
+#### d. Periodic inspection of the hallmarks at the Assay Offices
 
-the latter may have the hallmark affixed at its place of business with its
-own infrastructure by itself or its own staff.
-2 The hallmarking shall be carried out under the supervision of the
+###### Art. 115
 
-Assay Office.
-83
-84
-85
-86
-87
+<sup>1</sup> The Central Office must arrange for an inventory and inspection of the Assay Offices’ hallmarks to be carried out periodically. The manner in which the hallmarks are stored and used shall also be inspected.
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Inserted in accordance with Art. 21 of the Ordinance of 17. Aug. 2005 on the fees for
-precious metal control (SR 941.319).
+<sup>2</sup> ...[^87]
 
-29
+###### Art. 116[^88]
 
-941.311
+### 3. Application of the hallmarks onto objects
 
-Trade
+###### Art. 117[^89]
 
-Art. 11888
-VI. Procedure
-for returning the
-article
+<sup>1</sup> The Assay Office shall affix the official hallmark as close as possible to the fineness mark and the responsibility mark.
 
-After hallmarking, the Assay Office shall return the article to the
-applicant in return for payment of the fees and expenses.
-Art. 119–12089
-Art. 12190
+<sup>2</sup> At least one official hallmark must be visible on the exterior of the stamped object. The Central Office may designate the position at which the official hallmark has to be applied.
 
-VII. Renewal of
-hallmarks
-1. When
-replacing
-individual parts
-of the hallmarked article
+<sup>3</sup> If, for a watch-case, all marks are applied on the inside, at least a fineness mark must be visible on the exterior.
 
-1 If individual parts of the article on which the Assay Office has ap-
+### 4. Agreement
 
-plied its mark are subsequently to be replaced, an application must be
-made for a new controlling and hallmarking procedure.
-2 The replaced pieces must be presented to the Assay Office for re-
+###### Art. 117a<sup>[^90]</sup>
 
-moval of the hallmark.
-3 To renew the hallmark, the fee charged is half of the fee for a new
+<sup>1</sup> A written agreement may be made with the manufacturer whereby the latter may have the hallmark affixed at its place of business with its own infrastructure by itself or its own staff.
 
-stamp. If pieces are replaced as a result of a manufacturing error, and
-evidence to this effect exists, the hallmark shall be applied free of
-charge.
-4 The Central Office shall regulate the hallmarking of unmachined
+<sup>2</sup> The hallmarking shall be carried out under the supervision of the Assay Office.
 
-parts of precious metal articles and multi-metal articles and the procedure for subsequent submission of additional parts or finished articles
-for official hallmarking.
-Art. 122
-2. Replacement
-of a damaged
-hallmark
+<sup>3</sup> The Central Office shall issue directives on the general conditions for agreements.[^91]
 
-1 If stamped hallmarks are removed or damaged in the finishing and
+## VI. Procedure for returning the article
 
-polishing process, a new hallmark must be obtained from the same
-Assay Office that applied the original one.
-2 If the new pieces to be hallmarked can be proven to correspond to
+###### Art. 118[^92]
 
-those that were previously stamped, the new hallmark shall be applied
-without any further testing of the article. If this cannot be proven, the
-article shall be controlled once again.
-3 The provisions of Article 84-120 apply correspondingly.
-4 No fee shall be charged for a new hallmark if the article is not con-
+After hallmarking, the Assay Office shall return the article to the applicant in return for payment of the fees and expenses.
 
-trolled.
+###### Art. 119–120[^93]
 
-88
-89
-90
+## VII. Renewal of hallmarks
 
-30
+### 1. When replacing individual parts of the hallmarked article
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+###### Art. 121[^94]
 
-Precious Metals Control Ordinance
+<sup>1</sup> If individual parts of the article on which the Assay Office has applied its mark are subsequently to be replaced, an application must be made for a new controlling and hallmarking procedure.
 
-941.311
+<sup>2</sup> The replaced pieces must be presented to the Assay Office for removal of the hallmark.
 
-Art. 12391
-VIII. Retention
-of documents
+<sup>3</sup> To renew the hallmark, the fee charged is half of the fee for a new stamp. If pieces are replaced as a result of a manufacturing error, and evidence to this effect exists, the hallmark shall be applied free of charge.
 
-The Assay Office shall retain all documents concerning the official
-controlling and hallmarking for a period of five years. These shall be
-given the control number of the job in question.
-Art. 124–12592
+<sup>4</sup> The Central Office shall regulate the hallmarking of unmachined parts of precious metal articles and multi-metal articles and the procedure for subsequent submission of additional parts or finished articles for official hallmarking.
 
-Section 6 Import, Export and Transit
-Art. 12693
-I. Import
-1. Permissibility
+### 2. Replacement of a damaged hallmark
 
-1 Precious
+###### Art. 122
 
-metal articles, multi-metal articles, plated articles and
-imitations manufactured abroad may be placed on the market in Switzerland only if they comply with the provisions of the Act.
+<sup>1</sup> If stamped hallmarks are removed or damaged in the finishing and polishing process, a new hallmark must be obtained from the same Assay Office that applied the original one.
 
-2 Watch-cases of precious metals and finished watches with such cases
+<sup>2</sup> If the new pieces to be hallmarked can be proven to correspond to those that were previously stamped, the new hallmark shall be applied without any further testing of the article. If this cannot be proven, the article shall be controlled once again.
 
-may not be placed on the market in Switzerland until they have been
-officially controlled and hallmarked.
-3 This provision has effect subject to the following state treaties:
+<sup>3</sup> The provisions of Article 84–120 apply correspondingly.
 
-91
-92
-93
-94
-95
-96
-97
-98
+<sup>4</sup> No fee shall be charged for a new hallmark if the article is not controlled.
 
-a.
+## VIII. Retention of documents
 
-Convention of 15 November 197294on the Control and Marking of Articles of Precious Metals;
+###### Art. 123[^95]
 
-b.
+The Assay Office shall retain all documents concerning the official controlling and hallmarking for a period of five years. These shall be given the control number of the job in question.
 
-Agreement of 14 February 197295 between the Swiss Confederation and the Republic of Austria on the reciprocal recognition of official hallmarks on watch-cases of precious metals;
+###### Art. 124–125[^96]
 
-c.
+# Section 6 Import, Export and Transit
 
-Exchange of Letters of 30 October 193596 between Switzerland and Spain on the hallmarking of precious metals;
+## I. Import
 
-d.
+### 1. Permissibility
 
-Agreement of 2 June 198797 between the Swiss Federal Council and the Government of the Republic of France on the reciprocal recognition of official hallmarks on precious metal articles;
+###### Art. 126[^97]
 
-e.
+<sup>1</sup> Precious metal articles, multi-metal articles, plated articles and imitations manufactured abroad may be placed on the market in Switzerland only if they comply with the provisions of the Act.
 
-Agreement of 15 January 197098 between the Swiss Confederation and the Republic of Italy on the reciprocal recognition of
-stamps on precious metal articles.
+<sup>2</sup> Watch-cases of precious metals and finished watches with such cases may not be placed on the market in Switzerland until they have been officially controlled and hallmarked.
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-SR 0.941.31
-SR 0.941.316.3
-SR 0.941.333.2
-SR 0.941.334.91
-SR 0.941.345.4
+<sup>3</sup>
 
-31
+This provision has effect subject to the following state treaties:
 
-941.311
+- a. Convention of 15 November 1972[^98] on the Control and Marking of Articles of Precious Metals;
+- b. Agreement of 14 February 1972[^99] between the Swiss Confederation and the Republic of Austria on the reciprocal recognition of official hallmarks on watch-cases of precious metals;
+- c. Exchange of Letters of 30 October 1935[^100] between Switzerland and Spain on the hallmarking of precious metals;
+- d. Agreement of 2 June 1987[^101] between the Swiss Federal Council and the Government of the Republic of France on the reciprocal recognition of official hallmarks on precious metal articles;
+- e. Agreement of 15 January 1970[^102] between the Swiss Confederation and the Republic of Italy on the reciprocal recognition of stamps on precious metal articles;
+- f.[^103] Agreement of 14 December 2011[^104] between the Swiss Federal Council and the Government of the Russian Federation on the reciprocal recognition of official hallmarks on watch industry products made of precious metals.
 
-Trade
+###### Art. 127[^105]
 
-f.99 Agreement of 14 December 2011100 between the Swiss Federal
-Council and the Government of the Russian Federation on the
-reciprocal recognition of official hallmarks on watch industry
-products made of precious metals.
-Art. 127101
-Art. 128102
-2. Exceptions
+### 2. Exceptions
 
-Even if they do not meet the provisions of the Act, the following
-articles are permitted for import:
-a.
+###### Art. 128[^106]
 
-articles for the diplomatic corps;
+Even if they do not meet the provisions of the Act, the following articles are permitted for import:
 
-b.
+- a. articles for the diplomatic corps;
+- b. personal property transferred when moving residence and acquired by inheritance;
+- c. personal effects;
+- d. gifts, souvenirs, etc., addressed to private individuals by private individuals or sent on behalf of private individuals;
+- e.[^107] articles imported as part of the tourist trade, destined exclusively for the personal use of the importer or as a gift;
+- f. awards obtained abroad;
+- g. staff loyalty gifts from firms.
 
-personal property transferred when moving residence and acquired by inheritance;
+### 3. Procedure
 
-c.
+#### a. Clearance offices
 
-personal effects;
+###### Art. 129[^108]
 
-d.
+The Directorate General of Customs shall decide on the customs offices through which articles governed by the Act may be imported.
 
-gifts, souvenirs, etc., addressed to private individuals by private individuals or sent on behalf of private individuals;
+#### b. Import declaration
 
-e.103 articles imported as part of the tourist trade, destined exclusively for the personal use of the importer or as a gift;
-f.
+###### Art. 130[^109]
 
-awards obtained abroad;
+<sup>1</sup> Articles governed by the Act must be declared on import and reported to the relevant Assay Office.
 
-g.
+<sup>2</sup> Watch-cases and watches requiring official hallmarking must be presented to the relevant Assay Office, together with a hallmark request.
 
-staff loyalty gifts from firms.
+#### c. Clearance
 
-Art. 129104
-3. Procedure
-a. Clearance
-offices
+###### Art. 131<sup>[^110]</sup>
 
-The Directorate General of Customs shall decide on the customs
-offices through which articles governed by the Act may be imported.
-Art. 130105
+<sup>1</sup> The Assay Offices may conduct the necessary analytical tests when controlling articles on import. Articles 43 paragraph 6 and 91–96 are applicable.
 
-b. Import
-declaration
+<sup>2</sup> If an offence is established in the course of such testing, the article shall be seized and forwarded to the Central Office for the filing of a criminal complaint.
 
-99
-100
-101
-102
-103
-104
-105
+<sup>3</sup> If the articles do not comply with the provisions but no offence has been committed, they shall be returned on payment of the expenses incurred in the objection procedure.
 
-32
+<sup>4</sup> Articles that comply with the provisions shall be released immediately and free of charge for forwarding to the recipient.
 
-1 Articles governed by the Act must be declared on import and report-
+###### Art. 132–133[^111]
 
-ed to the relevant Assay Office.
+### 4. Temporary import
 
-Inserted by No I of the Ordinance of 2 Nov. 2011, in force since 2 Aug. 2013
-(AS 2013 2345).
-SR 0.941.366.5
-Repealed by No. 1 of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by Annex 4 No. 62 of the Customs Ordinance of 1 Nov. 2006, in force since
-1 May 2007 (SR 631.01).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+###### Art. 134[^112]
 
-Precious Metals Control Ordinance
+Samples of articles imported temporarily within the meaning of Article 20 paragraph 5 of the Act are not required to comply with the legal provisions. A deposit may be payable as collateral to ensure that they are subsequently exported or brought into order.
 
-941.311
+## II. Export
 
-2 Watch-cases
+### 1. Marking the article
 
-and watches requiring official hallmarking must be
-presented to the relevant Assay Office, together with a hallmark request.
-Art. 131106
+###### Art. 135[^113]
 
-c. Clearance
+<sup>1</sup> Articles destined for export may only be given the marks that are prescribed or customary in the destination country if their composition actually matches such marks.
 
-1 The Assay Offices may conduct the necessary analytical tests when
+<sup>2</sup> To confirm fineness marks that comply with the provisions of the destination country (Art. 21 para. 3 of the Act), the official hallmark as per Number 1 of the Annex is used.
 
-controlling articles on import. Articles 43 paragraph 6 and 91-96 are
-applicable.
-2 If an offence is established in the course of such testing, the article
+### 2. Procedure
 
-shall be seized and forwarded to the Central Office for the filing of a
-criminal complaint.
-3 If the articles do not comply with the provisions but no offence has
+#### a. Customs offices
 
-been committed, they shall be returned on payment of the expenses
-incurred in the objection procedure.
-4 Articles that comply with the provisions shall be released immediate-
+###### Art. 136[^114]
 
-ly and free of charge for forwarding to the recipient.
-Art. 132–133107
-Art. 134108
-4. Temporary
-import
+The Directorate General of Customs shall decide which customs offices are to be used for exporting the articles governed by the Act.
 
-Samples of articles imported temporarily within the meaning of Article
-20 paragraph 5 of the Act are not required to comply with the legal
-provisions. A deposit may be payable as collateral to ensure that they
-are subsequently exported or brought into order.
-Art. 135109
+#### b. Export declaration
 
-II. Export
-1. Marking the
-article
+###### Art. 137<sup>[^115]</sup>
 
-1 Articles destined for export may only be given the marks that are
+The articles governed by the Act must be declared on export and reported to the relevant Assay Office.
 
-prescribed or customary in the destination country if their composition
-actually matches such marks.
-2 To confirm fineness marks that comply with the provisions of the
+#### c. Export of unstamped watch-cases
 
-destination country (Art. 21 para. 3 of the Act), the official hallmark as
-per Number 1 of the Annex is used.
+###### Art. 138[^116]
 
-106
+<sup>1</sup> Watch-cases that are sent abroad temporarily in accordance with Article 82 paragraph 4 for assaying and hallmarking are cleared with a free-pass certificate.
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-107 Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-108 Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-109 Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>2</sup> A deposit may be payable as collateral to ensure that the articles are re-imported.
 
-33
+#### d. Clearance
 
-941.311
+###### Art. 139[^117]
 
-Trade
+Article 131 applies to the export control of articles governed by the Act.
 
-Art. 136110
-2. Procedure
-a. Customs
-offices
+## III. Transit
 
-The Directorate General of Customs shall decide which customs
-offices are to be used for exporting the articles governed by the Act.
-Art. 137111
+### 1. Applicability of the legal provisions concerning import
 
-b. Export
-declaration
+###### Art. 140
 
-The articles governed by the Act must be declared on export and
-reported to the relevant Assay Office.
-Art. 138112
+<sup>1</sup> ...[^118]
 
-c. Export of
-unstamped
-watch-cases
+<sup>2</sup> Articles imported from abroad that are not placed on the open market in Switzerland and have been held under customs supervision, but which are to be forwarded unassessed to another country with Swiss transport papers, may only be released for export if they meet the applicable requirements (Art. 126–128) for import into Switzerland (Art. 22 para. 2 of the Act).[^119]
 
-1 Watch-cases
+<sup>3</sup> To determine their existence, the procedure provided for in Art. 129–132 applies correspondingly.
 
-that are sent abroad temporarily in accordance with
-Article 82 paragraph 4 for assaying and hallmarking are cleared with a
-free-pass certificate.
+### 2. Treatment of articles in storage
 
-2 A deposit may be payable as collateral to ensure that the articles are
+###### Art. 141
 
-re-imported.
-Art. 139113
-d. Clearance
+<sup>1</sup> If articles imported from abroad are stored in a open customs warehouse or in a bonded warehouse, the fineness marks, responsibility marks and stamps required for export in accordance with Article 6–9 of the Act may be applied, or an official assaying and hallmarking be arranged, while in storage.[^120]
 
-Article 131 applies to the export control of articles governed by the
-Act.
-Art. 140
+<sup>2</sup> The provisions of Art. 129–132 apply correspondingly.
 
-III. Transit
-1. Applicability
-of the legal
-provisions
-concerning
-import
+# Section 7 ...
 
-1 …114
-2 Articles imported from abroad that are not placed on the open market
+###### Art. 142–144[^121]
 
-in Switzerland and have been held under customs supervision, but
-which are to be forwarded unassessed to another country with Swiss
-transport papers, may only be released for export if they meet the
-applicable requirements (Art. 126-128) for import into Switzerland
-(Art. 22 para. 2 of the Act).115
-3 To determine their existence, the procedure provided for in Art. 129-
+###### Art. 144a and 144b[^122]
 
-132 applies correspondingly.
+###### Art. 145 and 146[^123]
 
-110
-111
-112
-113
-114
-115
+###### Art. 147[^124]
 
-34
+###### Art. 148–152[^125]
 
-Amended by Annex 4 No. 62 of the Customs Ordinance of 1 Nov. 2006, in force since
-1 May 2007 (SR 631.01).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Repealed by No I of the Ordinance of 17 Feb. 1993 (AS 1993 984).
-Amended by Annex 4 No. 62 of the Customs Ordinance of 1 Nov. 2006, in force since
-1 May 2007 (SR 631.01).
+###### Art. 153[^126]
 
-Precious Metals Control Ordinance
+###### Art. 154–161[^127]
 
-941.311
+###### Art. 162–163[^128]
 
-Art. 141
-2. Treatment of
-articles in
-storage
+# Section 8 Manufacture of Melt Products
 
-1 If articles imported from abroad are stored in a open customs ware-
+## I. Definition of commercial activity
 
-house or in a bonded warehouse, the fineness marks, responsibility
-marks and stamps required for export in accordance with Article 6-9 of
-the Act may be applied, or an official assaying and hallmarking be
-arranged, while in storage.116
-2 The provisions of Art. 129-132 apply correspondingly.
+###### Art. 164[^129]
 
-Section 7
+<sup>1</sup> The manufacture of melt products for the purpose of reselling or on behalf of third parties in return for payment is deemed commercial.
 
-…
+<sup>2</sup> The manufacture of melt products for one’s own use is not deemed commercial.
 
-Art. 142–144117
-Art. 144a and 144b118
-Art. 145 and 146119
-Art. 147120
-Art. 148–152121
-Art. 153122
-Art. 154–161123
-Art. 162–163124
+## II. Melter’s licence
 
-116
-117
-118
-119
-120
-121
-122
-123
-124
+### 1. Application
 
-Amended by Annex 4 No. 62 of the Customs Ordinance of 1 Nov. 2006, in force since
-1 May 2007 (SR 631.01).
-Repealed by No I of the Ordinance of 26 May 2010, with effect from 1 July 2010
-(AS 2010 2219).
-Inserted by No I of the Ordinance of 19 June 1995 (AS 1995 3113). Repealed by No I of
-the Ordinance of 26 May, with effect from 1 July 2010 (AS 2010 2219).
-Repealed by No I of the Ordinance of 26 May 2010, with effect from 1 July 2010
-(AS 2010 2219).
-Repealed No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Repealed by No I of the Ordinance of 26 May 2010, with effect from 1 July 2010
-(AS 2010 2219).
-Repealed No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Repealed by No I of the Ordinance of 26 May 2010, with effect from 1 July 2010
-(AS 2010 2219).
-Repealed No I of the Ordinance of 19 June 1995 (AS 1995 3113).
+###### Art. 165[^130]
 
-35
+A melter’s licence must be applied for in writing from the Central Office.
 
-941.311
+### 2. Personal requirement
 
-Trade
+###### Art. 165a[^131]
 
-Section 8
+Good standing in accordance with Article 25 paragraphs 2 and 3 of the Act must be proven by means of an extract from the Swiss Register of Criminal Convictions.
 
-Manufacture of Melt Products
+### 3. Supporting documents
 
-Art. 164125
-I. Definition of
-commercial
-activity
+###### Art. 165b[^132]
 
-1 The manufacture of melt products for the purpose of reselling or on
+<sup>1</sup>
 
-behalf of third parties in return for payment is deemed commercial.
-2 The manufacture of melt products for one’s own use is not deemed
+Individuals must enclose the following with their applications:
 
-commercial.
-Art. 165126
-II. Melter’s
-licence
-1. Application
+- a. an attestation of place of residence, issued by the communal authorities;
+- b. an extract from their entry in the Swiss Commercial Register;
+- c. an extract from the Swiss Register of Criminal Convictions; and
+- d. an attestation from the relevant communal or cantonal authorities showing that the facilities and premises being used for precious metal melting comply with environmental and fire-prevention regulations.
 
-1 A melter’s licence must be applied for in writing from the Central
+<sup>2</sup>
 
-Office.
-Art. 165a127
+Commercial enterprises and cooperatives as well as the Swiss branches of foreign companies must enclose the following with their applications:
 
-2. Personal
-requirement
+- a. an extract from their entry in the Swiss Commercial Register;
+- b. an extract from the Swiss Register of Criminal Convictions for the members of management and for those persons in charge of transactions with melt material and melt products; and
+- c. an attestation from the relevant communal or cantonal authorities showing that the facilities and premises being used for precious metal melting comply with environmental and fire-prevention regulations.
 
-Good standing in accordance with Article 25 paragraphs 2 and 3 of the
-Act must be proven by means of an extract from the Swiss Register of
-Criminal Convictions.
-Art. 165b128
+### 4. Decision on the application
 
-3. Supporting
-documents
+###### Art. 165c[^133]
 
-1 Individuals must enclose the following with their applications:
-a.
+<sup>1</sup> The Central Office shall ensure that the conditions for issuing a melter's licence are met. It may call on Assay Offices to conduct investigations in this respect.
 
-an attestation of place of residence, issued by the communal
-authorities;
+<sup>2</sup> If the conditions are met, the Central Office shall issue the melter's licence.
 
-b.
+### 5. Renewal of the licence
 
-an extract from their entry in the Swiss Commercial Register;
+###### Art. 166[^134]
 
-c.
+For the renewal of the licence, the Central Office may request the same supporting documents as for granting the licence.
 
-an extract from the Swiss Register of Criminal Convictions.
+### 6. Withdrawal of the licence
 
-d.
+###### Art. 166a[^135]
 
-an attestation from the relevant communal or cantonal authorities showing that the facilities and premises being used for
-precious metal melting comply with environmental and fireprevention regulations.
+<sup>1</sup> If any one of the requirements for issuing a melter's licence, as set out in Article 25 of the Act, is no longer met, or if the holder has repeatedly breached his obligations under Articles 168–168*c*, the Central Office shall withdraw the melter's licence.
 
-2 Commercial
+<sup>2</sup> The Assay Offices are obliged to immediately report any such facts to the Central Office, together with any documentary evidence they may have (certificates, witness statements, etc.).
 
-enterprises and cooperatives as well as the Swiss
-branches of foreign companies must enclose the following with their
-applications:
-a.
+<sup>3</sup> The Central Office shall notify the licence holder in writing of the reasons for withdrawal and fix a reasonable deadline for submitting a written formal response.
 
-125
+<sup>4</sup> Once this has been received, it shall order the required inspection measures and make its decision, which it shall forward to the licence holder in writing.
 
-an extract from their entry in the Swiss Commercial Register;
+### 7. Publication
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-126 Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-127 Inserted in accordance with No I of the Ordinance of 26 May 2010, in force since
-1 July 2010 (AS 2010 2219).
-128 Inserted in accordance with No I of the Ordinance of 26 May 2010, in force since
-1 July 2010 (AS 2010 2219).
+###### Art. 166b[^136]
 
-36
+In the notice of the granting or withdrawal of a melter's licence in the Swiss Official Gazette of Commerce, specific mention must be made of the name of the licence holder and, in the case of commercial enterprises and cooperatives, details of the management bodies and business premises.
 
-Precious Metals Control Ordinance
+###### Art. 167[^137]
 
-941.311
+## III. Compliance with the licence
 
-b.
+### 1. General obligations
 
-an extract from the Swiss Register of Criminal Convictions for
-the members of management and for those persons in charge
-of transactions with melt material and melt products.
+###### Art. 168[^138]
 
-c.
+<sup>1</sup> In carrying out its business activities, the holder of a melter’s licence must strictly follow the provisions of the Act, the associated implementing provisions and the special directives of the Central Office and do all in its power to avoid anything that could encourage an offence by third parties.
 
-an attestation from the relevant communal or cantonal authorities showing that the facilities and premises being used for
-precious metal melting comply with environmental and fireprevention regulations.
+<sup>2</sup> The holder is obliged to refer to the fact that it holds a melter’s licence on company nameplates, letterheads, in newspaper advertisements and on the internet.
 
-Art. 165c129
-4. Decision on
-the application
+### 2. Acceptance of melt material
 
-1 The Central Office shall ensure that the conditions for issuing a
+###### Art. 168a[^139]
 
-melter's licence are met. It may call on Assay Offices to conduct
-investigations in this respect.
-2 If the conditions are met, the Central Office shall issue the melter's
+<sup>1</sup> The holder of a melter’s licence is permitted to accept melt material only from persons who can prove their lawful acquisition.
 
-licence.
-Art. 166130
-5. Renewal of
-the licence
+<sup>2</sup> The licence holder must verify the customer’s identity by means of valid documentation such as a passport or identity card.
 
-For the renewal of the licence, the Central Office may request the same
-supporting documents as for granting the licence.
-Art. 166a131
+<sup>3</sup> If there is any doubt concerning the origin of the goods or if the offer originates from unknown parties, it is the licence holder’s duty to clarify in detail the origin of the melt material.
 
-6. Withdrawal of
-the licence
+<sup>4</sup> In relation to the requirement of the holder of a melter’s licence to report any offences against cantonal criminal laws that come to his attention, the provisions of the cantonal laws apply. Any offences against federal provisions that come to its attention must be reported to the Central Office or to the relevant Assay Office or the nearest customs office. In addition, the provisions of the Anti-Money Laundering Act of 10 October 1997[^140] apply.
 
-1 If any one of the requirements for issuing a melter's licence, as set
+<sup>5</sup> If there is any suspicion that the articles on offer have been unlawfully acquired, the relevant police authorities must be informed immediately and their instructions obtained.
 
-out in Article 25 of the Act, is no longer met, or if the holder has
-repeatedly breached his obligations under Articles 168–168c, the
-Central Office shall withdraw the melter's licence.
-2 The Assay Offices are obliged to immediately report any such facts
+### 3. Organisational measures
 
-to the Central Office, together with any documentary evidence they
-may have (certificates, witness statements, etc.).
-3 The Central Office shall notify the licence holder in writing of the
+###### Art. 168b[^141]
 
-reasons for withdrawal and fix a reasonable deadline for submitting a
-written formal response.
-4 Once this has been received, it shall order the required inspection
+<sup>1</sup> The licence holder shall take the necessary organisational measures in its firm to prevent the melting of melt material of unlawful origin. It shall oversee the performance of controls and ensure the existence of appropriate internal supervision and appropriate staff training.
 
-measures and make its decision, which it shall forward to the licence
-holder in writing.
+<sup>2</sup> If, in application of Article 168*a* paragraph 3, there is an obligation to clarify the origin of the article in more detail, the article shall be stored in an unaltered state by the licence holder until the case has been clarified.
 
-129
+<sup>3</sup> The documents on business transactions in melt material and melt products must be stored for a period of ten years.
 
-Inserted in accordance with No I of the Ordinance of 26 May 2010, in force since
-1 July 2010 (AS 2010 2219).
-130 Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-131 Inserted in accordance with No I of the Ordinance of 26 May 2010, in force since
-1 July 2010 (AS 2010 2219).
+## IV. Bookkeeping
 
-37
+###### Art. 168c[^142]
 
-941.311
+<sup>1</sup> The holder of a melter’s licence must keep records of his purchases of melt material and melt products.
 
-Trade
+<sup>2</sup>
 
-Art. 166b132
-7. Publication
+The bookkeeping must include at least the following details:
 
-In the notice of the granting or withdrawal of a melter's licence in the
-Swiss Official Gazette of Commerce, specific mention must be made
-of the name of the licence holder and, in the case of commercial enterprises and cooperatives, details of the management bodies and business premises.
-Art. 167133
+- a. the customer’s name and address;
+- b. the proof of identification prescribed in Article 168*a* paragraph 2;
+- c. the goods acceptance date;
+- d. a precise description of the article, if necessary its composition, and its marking in the case of melt products;
+- e. the weight at the time of acceptance;
+- f. the weight after melting;
+- g. completion of the transaction.
 
-III. …
-IV. Compliance
-with the licence
-1. General
-obligations
+<sup>3</sup> The provisions set out in Article 33 also apply in the case of trade assayers who hold a melter’s licence.
 
-Art. 168134
-1 In carrying out its business activities, the holder of a melter’s licence
+<sup>4</sup> The above provisions do not affect the obligation to keep commercial accounts as stipulated in the Code of Obligations[^143].
 
-must strictly follow the provisions of the Act, the associated implementing provisions and the special directives of the Central Office and
-do all in its power to avoid anything that could encourage an offence
-by third parties.
-2 The holder is obliged to refer to the fact that it holds a melter’s
+## V. Supervision
 
-licence on company nameplates, letterheads, in newspaper advertisements and on the internet.
-Art. 168a135
-2. Acceptance of
-melt material
+###### Art. 168d[^144]
 
-1 The holder of a melter’s licence is permitted to accept melt material
-only from persons who can prove their lawful acquisition.
-2 The licence holder must verify the customer’s identity by means of
+<sup>1</sup> The Central Office shall maintain a register of the holders of melter’s licences and periodically publish the content of this.
 
-valid documentation such as a passport or identity card.
-3 If there is any doubt concerning the origin of the goods or if the offer
+<sup>2</sup> The Central Office shall oversee the operations of holders of melter’s licences. It may delegate this task to Assay Offices.
 
-originates from unknown parties, it is the licence holder’s duty to
-clarify in detail the origin of the melt material.
-4 In relation to the requirement of the holder of a melter’s licence to
-report any offences against cantonal criminal laws that come to his
-attention, the provisions of the cantonal laws apply. Any offences
-against federal provisions that come to its attention must be reported to
-the Central Office or to the relevant Assay Office or the nearest customs office. In addition, the provisions of the Anti-Money Laundering
-Act of 10 October 1997136 apply.
+<sup>3</sup> The supervisory bodies must be permitted to inspect the business documents, commercial accounts and goods storage.
 
-132
-133
-134
-135
-136
+## VI. Melter’s mark[^145]
 
-38
+###### Art. 169[^146]
 
-Inserted in accordance with No I of the Ordinance of 26 May 2010, in force since
-1 July 2010 (AS 2010 2219).
-Repealed by No I of the Ordinance of 26 May 2010, with effect from 1 July 2010
-(AS 2010 2219).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-Inserted by No I of the Ordinance of 19 June 1995 (AS 1995 3113). Amended by No I of
-the Ordinance of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-SR 955.0
+<sup>1</sup> The melter’s mark comprises the holder’s name, in full or abbreviated form, framed and accompanied by the word «Melter». If the melter also holds an assayer licence, he can apply for a combined assayer/melter’s mark.
 
-Precious Metals Control Ordinance
+<sup>2</sup> For the application of the melter’s mark, the same provisions apply as for the application of a responsibility mark as set out in Section 4. The melter’s mark is valid for the same length of time as the melter’s licence.
 
-941.311
+<sup>3</sup> The application to register a melter’s mark must be submitted at the same time as the application for the melter’s licence. The applicant may apply to register two or more melter’s marks.
 
-5 If there is any suspicion that the articles on offer have been unlawful-
+###### Art. 170[^147]
 
-ly acquired, the relevant police authorities must be informed immediately and their instructions obtained.
-Art. 168b137
-3. Organisational 1 The licence holder shall take the necessary organisational measures
-measures
+## VII. Individual melter’s licence
 
-in its firm to prevent the melting of melt material of unlawful origin. It
-shall oversee the performance of controls and ensure the existence of
-appropriate internal supervision and appropriate staff training.
+### 1. Licence[^148]
 
-2 If, in application of Article 168a paragraph 3, there is an obligation
+###### Art. 171[^149]
 
-to clarify the origin of the article in more detail, the article shall be
-stored in an unaltered state by the licence holder until the case has
-been clarified.
-3 The documents on business transactions in melt material and melt
+<sup>1</sup> Manufacturers who themselves melt down their manufacturing waste for sale must hold an individual melter’s licence. They may not perform melting for third parties.
 
-products must be stored for a period of ten years.
-Art. 168c138
-V. Bookkeeping
+<sup>2</sup> Melt products destined for assaying or for sale which originate from holders of an individual melter’s licence must be stamped with the individual melter’s mark.
 
-1 The holder of a melter’s licence must keep records of his purchases
+### 2. Individual melter’s mark[^150]
 
-of melt material and melt products.
-2 The bookkeeping must include at least the following details:
+###### Art. 172[^151]
 
-a. the customer’s name and address;
-b. the proof of identification prescribed in Article 168a paragraph
-2;
-c. the goods acceptance date;
-d. a precise description of the article, if necessary its composition, and its marking in the case of melt products;
-e. the weight at the time of acceptance;
-f. the weight after melting;
-g. completion of the transaction.
-3 The provisions set out in Article 33 also apply in the case of trade
+<sup>1</sup> The individual melter’s mark may not contain the word «Melter».
 
-assayers who hold a melter’s licence.
-4 The above provisions do not affect the obligation to keep commercial
+<sup>2</sup> The image of the individual melter’s mark may correspond to that of the responsibility mark. The mark image applied to the melt products must measure at least 5 mm on its shortest side.
 
-accounts as stipulated in the Code of Obligations139.
+<sup>3</sup> For the registration of the individual melter’s mark, the same provisions apply as for the registration of a responsibility mark as set out in Section 4.
 
-137
+<sup>4</sup> The individual melter’s mark is valid for a period of 20 years; for holders of a responsibility mark, its validity is limited for the same period as the corresponding responsibility mark.
 
-Inserted in accordance with No I of the Ordinance of 26 May 2010, in force since
-1 July 2010 (AS 2010 2219).
-138 Inserted in accordance with No I of the Ordinance of 26 May 2010, in force since
-1 July 2010 (AS 2010 2219).
-139 SR 220
+## VIII. Determination of the fineness of melt products[^152]
 
-39
+### 1. Requirement
 
-941.311
+###### Art. 173
 
-Trade
+<sup>1</sup> Melt products destined for resale must be tested for their fineness and, as proof thereof, bear the stamp of an Assay Office (Number 4 of the Annex) or a sworn trade assayer.[^153]
 
-Art. 168d140
-VI. Supervision
+<sup>2</sup> The holder of the melter’s licence may only apply the fineness mark himself if he also holds an assayer licence as trade assayer.
 
-1 The Central Office shall maintain a register of the holders of melter’s
+### 2 Means of testing
 
-licences and periodically publish the content of this.
-2 The Central Office shall oversee the operations of holders of melter’s
+###### Art. 174
 
-licences. It may delegate this task to Assay Offices.
-3 The supervisory bodies must be permitted to inspect the business
+<sup>1</sup> The purpose of such testing is to determine the actual fineness of the melt product (Art. 32 para. 2 of the Act).[^154]
 
-documents, commercial accounts and goods storage.
-Art. 169141
-VII. Melter’s
-mark142
+<sup>2</sup> For the manner in which the test is conducted, Articles 91, 93 and 95 apply correspondingly.[^155]
 
-1 The melter’s mark comprises the holder’s name, in full or abbreviat-
+<sup>3</sup> The fineness determined must be stated in parts per thousand and fractions thereof.
 
-ed form, framed and accompanied by the word «Melter». If the melter
-also holds an assayer licence, he can apply for a combined assayer/melter’s mark.
-2 For the application of the melter’s mark, the same provisions apply
+<sup>4</sup> The fineness determined is stamped on each tested piece provided that the dimensions of the piece permit this. The mark of the Assay Office or of the trade assayer must also be applied.
 
-as for the application of a responsibility mark as set out in Section 4.
-The melter’s mark is valid for the same length of time as the melter’s
-licence.
-3 The application to register a melter’s mark must be submitted at the
+### 3. Test method
 
-same time as the application for the melter’s licence. The applicant
-may apply to register two or more melter’s marks.
-Art. 170143
-Art. 171144
-VIII. Individual
-melter’s licence
-1. Licence145
+#### a. Test of origin
 
-1 Manufacturers who themselves melt down their manufacturing waste
+###### Art. 175[^156]
 
-for sale must hold an individual melter’s licence. They may not perform melting for third parties.
-2 Melt products destined for assaying or for sale which originate from
+<sup>1</sup> When melt products are submitted to an Assay Office or a trade assayer for testing, the articles must be immediately recorded in the business control or accounting system. The person submitting the article is given a receipt.
 
-holders of an individual melter’s licence must be stamped with the
-individual melter’s mark.
+<sup>2</sup> The assayer checks whether the melt products are marked as set out in Articles 169 and 171. If this is not the case, or if there is any reason to assume that the melt product has been acquired unlawfully, the test is postponed. The case must be reported to the Central Office together with a report and any more specific details. The Central Office shall conduct the necessary investigations and instigates criminal proceedings (Art. 181) if necessary.
 
-140
-141
-142
-143
-144
-145
+<sup>3</sup> If there is any suspicion that the articles submitted for testing have been unlawfully acquired, the relevant police authorities must be informed immediately and further instructions obtained.
 
-40
+#### b. Determination of the fineness and return
 
-Inserted in accordance with No I of the Ordinance of 26 May 2010, in force since
-1 July 2010 (AS 2010 2219).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
+###### Art. 176
 
-Precious Metals Control Ordinance
+<sup>1</sup> If the origin of the article does not raise any objection, or if, after examination, the Central Office declares an objection to be unfounded, the determination of the fineness shall be carried out.
 
-941.311
+<sup>2</sup> The assaying and stamping shall be carried out in accordance with Article 174.
 
-Art. 172146
-2. Individual
-melter’s mark147
+<sup>3</sup> ...[^157]
 
-1 The individual melter’s mark may not contain the word «Melter».
-2 The image of the individual melter’s mark may correspond to that of
-the responsibility mark. The mark image applied to the melt products
-must measure at least 5 mm on its shortest side.
-3 For the registration of the individual melter’s mark, the same provi-
+#### c. Second opinion
 
-sions apply as for the registration of a responsibility mark as set out in
-Section 4.
-4 The individual melter’s mark is valid for a period of 20 years; for
+###### Art. 177<sup>[^158]</sup>
 
-holders of a responsibility mark, its validity is limited for the same
-period as the corresponding responsibility mark.
-Art. 173
-IX. Determination of the
-fineness of melt
-products148
-1. Requirement
+<sup>1</sup> If the owner of the melt product does not agree with the stamped fineness mark, he may request a second opinion from the Central Office.
 
-1 Melt products destined for resale must be tested for their fineness
+<sup>2</sup> The second-opinion test is carried out in accordance with Articles 100 and 101.
 
-and, as proof thereof, bear the stamp of an Assay Office (Number 4 of
-the Annex) or a sworn trade assayer.149
-2 The holder of the melter’s licence may only apply the fineness mark
+<sup>3</sup> If the second opinion reveals that the fineness mark stamped on the melt material is incorrect, the Central Office shall return the article to the office that conducted the original determination of the fineness with an order to make the corresponding change.
 
-himself if he also holds an assayer licence as trade assayer.
-Art. 174
-2 Means of
-testing
+<sup>4</sup> If the determination of the fineness turns out to be correct, the person submitting the article shall be informed and receive the article against payment of the relevant fees.
 
-1 The purpose of such testing is to determine the actual fineness of the
+<sup>5</sup> If the fineness mark has to be corrected, the office that applied it bears the costs of the second opinion.
 
-melt product (Art. 32 para. 2 of the Act).150
-2 For the manner in which the test is conducted, Articles 91, 93 and 95
+### 4. Recognition of foreign determinations of the fineness
 
-apply correspondingly.151
-3 The fineness determined must be stated in parts per thousand and
+###### Art. 178[^159]
 
-fractions thereof.
-4 The fineness determined is stamped on each tested piece provided
+<sup>1</sup> Determinations of the fineness made abroad on melt products are only recognised in Switzerland if they have been made by recognised assayer/melters or if the melt products constitute banking precious metals.
 
-that the dimensions of the piece permit this. The mark of the Assay
-Office or of the trade assayer must also be applied.
+<sup>2</sup>
 
-146
-147
-148
-149
-150
-151
+Banking precious metals are:
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+- a. ingots and granules of gold with a minimum fineness of 995 parts per thousand;
+- b. ingots and granules of silver with a minimum fineness of 999 parts per thousand;
+- c. ingots and sponges of platinum or palladium with a minimum fineness of 999.5 parts per thousand.
 
-41
+<sup>3</sup> Ingots must comply with standard practice on the international precious metal market in terms of shape, size, weight and marks. They must have at least a fineness mark and the stamp of a recognised assayer/melter.
 
-941.311
+<sup>4</sup> Gold and silver granules and platinum and palladium sponges require packaging that is sealed by a recognised assayer/melter.
 
-Trade
+<sup>5</sup> The Central Office shall publish the list of recognised foreign assayer/melters.
 
-Art. 175152
-3. Test method
-a. Test of origin
+# Section 9 Criminal Proceedings
 
-1 When melt products are submitted to an Assay Office or a trade
+## I. Filing a criminal complaint in the case of an offence
 
-assayer for testing, the articles must be immediately recorded in the
-business control or accounting system. The person submitting the
-article is given a receipt.
-2 The assayer checks whether the melt products are marked as set out
+### 1. By holders of melter’s licences and trade assayers[^160]
 
-in Articles 169 and 171. If this is not the case, or if there is any reason
-to assume that the melt product has been acquired unlawfully, the test
-is postponed. The case must be reported to the Central Office together
-with a report and any more specific details. The Central Office shall
-conduct the necessary investigations and instigates criminal proceedings (Art. 181) if necessary.
-3 If there is any suspicion that the articles submitted for testing have
+###### Art. 179
 
-been unlawfully acquired, the relevant police authorities must be
-informed immediately and further instructions obtained.
-Art. 176
-b. Determination
-of the fineness
-and return
+<sup>1</sup> Holders of melter’s licences and sworn trade assayers are obliged to report to the nearest Assay Office any offence against the provisions of the Act that comes to their attention.[^161]
 
-1 If the origin of the article does not raise any objection, or if, after
+<sup>2</sup> Their report must contain as much detail as possible and refer to any evidence that may exist. They are given printed forms for the reporting of offences.
 
-examination, the Central Office declares an objection to be unfounded,
-the determination of the fineness shall be carried out.
-2 The assaying and stamping shall be carried out in accordance with
+<sup>3</sup> Any offences against other criminal laws must be reported to the competent cantonal police and judicial authorities.
 
-Article 174.
-3 …153
+### 2. By Assay Offices and customs offices[^162]
 
-Art. 177154
-c. Second
-opinion
+###### Art. 180
 
-1 If the owner of the melt product does not agree with the stamped
+<sup>1</sup> The Assay Offices are obliged to report to the Central Office any offence against the provisions of the Act that comes to their attention. Article 179 applies correspondingly.
 
-fineness mark, he may request a second opinion from the Central
-Office.
-2 The second-opinion test is carried out in accordance with Articles
+<sup>2</sup> Complaints filed by holders of a melter’s licence and by sworn trade assayers are verified by the Assay Office, supplemented as far as possible, and forwarded to the Central Office.[^163]
 
-100 and 101.
-3 If the second opinion reveals that the fineness mark stamped on the
+<sup>3</sup> The obligation to report offences within the meaning of paragraph 1 also applies to customs offices.[^164]
 
-melt material is incorrect, the Central Office shall return the article to
-the office that conducted the original determination of the fineness
-with an order to make the corresponding change.
-4 If the determination of the fineness turns out to be correct, the person
+## II. Determining and investigating offences
 
-submitting the article shall be informed and receive the article against
-payment of the relevant fees.
-152
+###### Art. 181
 
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-153 Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-154 Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
+<sup>1</sup> If the Central Office receives a report of an offence against the provisions of the Act, it shall take the necessary investigative measures. If these find that an offence has been committed in accordance with the Act, the Central Office shall file a criminal complaint with the competent prosecuting authority.
 
-42
+<sup>2</sup> The Central Office shall proceed similarly if it is made aware of offences against other criminal laws.
 
-Precious Metals Control Ordinance
+###### Art. 182[^165]
 
-941.311
+# Section 10 Appeals
 
-5 If the fineness mark has to be corrected, the office that applied it
+## I. Requirements
 
-bears the costs of the second opinion.
-Art. 178155
-4. Recognition of 1 Determinations of the fineness made abroad on melt products are
-foreign determionly recognised in Switzerland if they have been made by recognised
-nations of the
-fineness
-assayer/melters or if the melt products constitute banking precious
+###### Art. 183
 
-metals.
-2 Banking precious metals are:
+<sup>1</sup> ...[^166]
 
-a.
+<sup>2</sup> An appeal is not permissible against the decisions of Assay Offices and trade assayers that also hold melter’s licences in relation to melting carried out for third parties or the actions of holders of a melter’s licence. Disputes in such cases shall be settled by the competent civil courts by way of civil proceedings.[^167]
 
-ingots and granules of gold with a minimum fineness of 995
-parts per thousand;
+## II. ...
 
-b.
+###### Art. 184–185[^168]
 
-ingots and granules of silver with a minimum fineness of 999
-parts per thousand;
+# Section 11 Fees[^169]
 
-c. ingots and sponges of platinum or palladium with a minimum
-fineness of 999.5 parts per thousand.
-3 Ingots must comply with standard practice on the international pre-
+## I. Fees
 
-cious metal market in terms of shape, size, weight and marks. They
-must have at least a fineness mark and the stamp of a recognised
-assayer/melter.
-4 Gold and silver granules and platinum and palladium sponges require
+###### Art. 186[^170]
 
-packaging that is sealed by a recognised assayer/melter.
-5 The Central Office shall publish the list of recognised foreign assay-
+<sup>1</sup> The Central Office and the Assay Offices shall charge fees for their services and orders.
 
-er/melters.
+<sup>2</sup> The trade assayers charge fees for conducting fineness tests.
 
-Section 9
+<sup>3</sup> The fees are based on the Ordinance of 17 August 2005[^171] on Fees for Precious Metal Controls.[^172]
 
-Criminal Proceedings
+<sup>4</sup> The cantonal Assay Offices and trade assayers shall keep the fees they charge.
 
-Art. 179
-I. Filing a
-criminal
-complaint in the
-case of an
-offence
-1. By holders of
-melter’s licences
-and trade
-assayers156
+###### Art. 187–189[^173]
 
-1 Holders of melter’s licences and sworn trade assayers are obliged to
+## II. Commencement and repeal of previous provisions
 
-report to the nearest Assay Office any offence against the provisions of
-the Act that comes to their attention.157
-2 Their report must contain as much detail as possible and refer to any
+###### Art. 190
 
-evidence that may exist. They are given printed forms for the reporting
-of offences.
-3 Any offences against other criminal laws must be reported to the
+<sup>1</sup> This Ordinance comes into force on 1 July 1934.
 
-competent cantonal police and judicial authorities.
-155
+<sup>2</sup> At this point, all enactments in contradiction hereto shall be repealed, specifically the following decrees and regulations:
 
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-156 Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-157 Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
+Implementing Ordinance of 15 November 1892[^174] on the Control and Guarantee of the Fineness of Gold and Silver Articles;
 
-43
+Federal Council Decree of 25 November 1892[^175] on the Organisation and Powers of the Federal Office for Gold and Silver Articles;
 
-941.311
+Federal Council Decree of 8 June 1896[^176] on the Stamping of Watch-Cases destined for Russia;
 
-Trade
+Federal Council Decree of 23 October 1906[^177] on the Control of Gold Watch-Cases with a Fineness of 14 carats destined for Austria-Hungary;
 
-Art. 180
-2. By Assay
-Offices and
-customs
-offices158
+Federal Council Decree of 10 February 1914[^178] on the Control of Platinum Articles;
 
-1 The Assay Offices are obliged to report to the Central Office any
+Federal Council Decree of 8 September 1916[^179] on the Implementation of Article 1 of the Federal Act on the Control and Guarantee of the Fineness of Gold and Silver Articles;
 
-offence against the provisions of the Act that comes to their attention.
-Article 179 applies correspondingly.
-2 Complaints filed by holders of a melter’s licence and by sworn trade
+Federal Council Decree of 2 February 1917[^180] on the Mandatory Control of Platinum Articles;
 
-assayers are verified by the Assay Office, supplemented as far as
-possible, and forwarded to the Central Office.159
-3 The obligation to report offences within the meaning of paragraph 1
+Federal Council Decree of 16 June 1917[^181] on the Control of Gold, Silver and Platinum Articles presented for Import;
 
-also applies to customs offices.160
-Art. 181
-1 If the Central Office receives a report of an offence against the proviII. Determining
-and investigating
-sions of the Act, it shall take the necessary investigative measures. If
-offences
+Federal Council Decree of 2 July 1918[^182] on Fees for Assaying and Controlling Gold, Silver and Platinum Articles;
 
-these find that an offence has been committed in accordance with the
-Act, the Central Office shall file a criminal complaint with the competent prosecuting authority.
+Federal Council Decree of 31 March 1924[^183] on the Optional Hallmarking of Gold Watch-Cases below the Legal Standard of Fineness;
 
-2 The Central Office shall proceed similarly if it is made aware of
+Federal Council Decree of 15 February 1929[^184] on Fees for Stamping Gold, Silver and Platinum Articles manufactured abroad presented for Import;
 
-offences against other criminal laws.
-Art. 182161
+Federal Council Decree of 2 July 1929[^185] on Gold-Plated or Doubl*é* Articles;
 
-Section 10
+Federal Council Decree of 29 November 1932[^186] on Gold-Plated or Doublé Watch-Cases;
 
-Appeals
+Implementing Ordinance of 29 October 1886[^187] to the Federal Act of 17 June 1886 on the Trade in Gold and Silver Waste and Scrap;
 
-Art. 183
-I. Requirements
+Federal Council Decree of 13 March 1916[^188] on the Trade in Gold, Silver and Platinum Waste and Scrap.
 
-1 …162
-2 An appeal is not permissible against the decisions of Assay Offices
+# Final Provision of 19 June 1995<sup>[^189]</sup>
 
-and trade assayers that also hold melter’s licences in relation to melting carried out for third parties or the actions of holders of a melter’s
-licence. Disputes in such cases shall be settled by the competent civil
-courts by way of civil proceedings.163
+Precious metal articles that satisfy the new conditions but are still stamped with the old official hallmark may continue to be placed on the market.
 
-158
-159
-160
-161
-162
-163
+Annex I
 
-44
+Annex II
 
-Amended by Annex 4 No. 62 of the Customs Ordinance of 1 Nov. 2006, in force since
-1 Mai 2007 (SR 631.01).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
-Amended by Annex 4 No. 62 of the Customs Ordinance of 1 Nov. 2006, in force since
-1 May 2007 (SR 631.01).
-Repealed by the Ordinance of 25 Nov. 1974 (AS 1974 1984).
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 26 May 2010, in force since 1 July 2010
-(AS 2010 2219).
+# Official hallmarks, Assay Offices mark, distinctive symbols of the Assay Offices, Assayer’s Mark of the Assay Offices
 
-Precious Metals Control Ordinance
+- *Number 1* Official national hallmark (guarantee stamp)
+- *Number 2* Assay Office mark
+- *Number 3* Distinctive symbols of the Assay Offices
+- *Number 4* Assayer’s mark of the Assay Offices
 
-941.311
-
-Art. 184–185164
-II. …
-
-Section 11
-
-Fees165
-
-Art. 186166
-I. Fees
-
-1 The Central Office and the Assay Offices shall charge fees for their
-
-services and orders.
-2 The trade assayers charge fees for conducting fineness tests.
-3 The fees are based on the Ordinance of 17 August 2005167 on Fees
-for Precious Metal Controls.168
-4 The cantonal Assay Offices and trade assayers shall keep the fees
-
-they charge.
-Art. 187–189169
-Art. 190
-II. Commencement and repeal
-of previous
-provisions
-
-1 This Ordinance comes into force on 1 July 1934.
-2 At this point, all enactments in contradiction hereto shall be repealed,
-
-specifically the following decrees and regulations:
-Implementing Ordinance of 15 November 1892170 on the Control and
-Guarantee of the Fineness of Gold and Silver Articles;
-Federal Council Decree of 25 November 1892171 on the Organisation
-and Powers of the Federal Office for Gold and Silver Articles;
-Federal Council Decree of 8 June 1896172 on the Stamping of WatchCases destined for Russia;
-Federal Council Decree of 23 October 1906173 on the Control of Gold
-Watch-Cases with a Fineness of 14 carats destined for AustriaHungary;
-
-164
-165
-166
-167
-168
-169
-170
-171
-172
-173
-
-Repealed by No I of the Ordinance of 19 June 1995 (AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-Amended by No I of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-SR 941.319
-Amended by Art. 21 of the Ordinance of 17 Aug. 2005 on Fees for Precious Metal
-Controls (SR 941.319).
-Repealed by No. 1 of the Ordinance of 19 June 1995 (AS 1995 3113).
-[AS 13 146, 15 462, 24 11 184]
-[AS 13 174]
-[AS 15 462]
-[AS 22 639]
-
-45
-
-941.311
-
-Trade
-
-Federal Council Decree of 10 February 1914174 on the Control of
-Platinum Articles;
-Federal Council Decree of 8 September 1916175 on the Implementation
-of Article 1 of the Federal Act on the Control and Guarantee of the
-Fineness of Gold and Silver Articles;
-Federal Council Decree of 2 February 1917176 on the Mandatory
-Control of Platinum Articles;
-Federal Council Decree of 16 June 1917177 on the Control of Gold,
-Silver and Platinum Articles presented for Import;
-Federal Council Decree of 2 July 1918178 on Fees for Assaying and
-Controlling Gold, Silver and Platinum Articles;
-Federal Council Decree of 31 March 1924179 on the Optional Hallmarking of Gold Watch-Cases below the Legal Standard of Fineness;
-Federal Council Decree of 15 February 1929180 on Fees for Stamping
-Gold, Silver and Platinum Articles manufactured abroad presented for
-Import;
-Federal Council Decree of 2 July 1929181 on Gold-Plated or Doublé
-Articles;
-Federal Council Decree of 29 November 1932182 on Gold-Plated or
-Doublé Watch-Cases;
-Implementing Ordinance of 29 October 1886183 to the Federal Act of
-17 June 1886 on the Trade in Gold and Silver Waste and Scrap;
-Federal Council Decree of 13 March 1916184 on the Trade in Gold,
-Silver and Platinum Waste and Scrap.
-
-Final Provision of 19 June 1995185
-Precious metal articles that satisfy the new conditions but are still
-stamped with the old official hallmark may continue to be placed on
-the market.
-
-174
-175
-176
-177
-178
-179
-180
-181
-182
-183
-184
-185
-
-46
-
-[AS 30 56]
-[AS 32 333]
-[AS 33 35]
-[AS 33 378]
-[AS 34 713]
-[AS 40 101]
-[AS 45 38]
-[AS 45 321]
-[AS 48 712]
-[AS 9 291, 37 19]
-[AS 32 85]
-AS 1995 3113
-
-Precious Metals Control Ordinance
-
-941.311
-Annex I186
-
-186
-
-Repealed by Art. 22 of the Ordinance of 4 Nov. 1981 on Fees for Precious Metal Controls
-[AS 1981 1806].
-
-47
-
-941.311
-
-Trade
-
-Annex II187
-
-Official hallmarks, Assay Offices mark, distinctive symbols of the
-Assay Offices, Assayer’s Mark of the Assay Offices
 Number 1
 
-Official national hallmark (guarantee stamp)
+## Image of the official national hallmark (guarantee stamp)
 
-Number 2
-
-Assay Office mark
-
-Number 3
-
-Distinctive symbols of the Assay Offices
-
-Number 4
-
-Assayer’s mark of the Assay Offices
-Number 1
-
-Image of the official national hallmark (guarantee stamp)
 (Art. 109 para. 1)
-Large hallmark:
-Dimensions:
-Height: 1.6 mm
-Width: 2 mm
-Small hallmark:
-Dimensions:
-Height: 0.8 mm
-Width: 1 mm
+
+| Large hallmark:[tab]Dimensions:[tab]Height: 1.6 mm Width: 2 mm | [Bild] |
+|---|---|
+| Small hallmark: |  |
+| [tab]Dimensions:[tab]Height: 0.8 mm Width: 1 mm | [Bild] |
+
 Note:
-The official national hallmark (head of a St. Bernard dog) bears the distinctive
-symbol of the Assay Office, which is positioned at the spot marked with an X.
 
-187
-
-48
-
-Amended by No II of the Ordinance of 19 June 1995, in force since 1 Aug. 1995
-(AS 1995 3113).
-
-941.311
-
-Precious Metals Control Ordinance
+The official national hallmark (head of a St. Bernard dog) bears the distinctive symbol of the Assay Office, which is positioned at the spot marked with an X.
 
 Number 2
 
-Image of the Assay Offices mark
+## Image of the Assay Offices mark
+
 (Art. 58 para. 3)
-Dimensions:
-Side length: 0.8 mm
+
+| Dimensions: Side length: 0.8 mm | [Bild] |
+|---|---|
+
 Note:
-The mark bears the distinctive symbol of the Assay Office, which is positioned at the
-spot marked with an X.
+
+The mark bears the distinctive symbol of the Assay Office, which is positioned at the spot marked with an X.
+
 Number 3
 
-Distinctive symbols of the Assay Offices
+## Distinctive symbols of the Assay Offices
+
 (Art. 109 para. 2)
-Central Office and Biel/Bienne
 
-B
+Central Office and Biel/Bienne B
 
-Basel
+Basel ★
 
-
+Chiasso T
 
-Chiasso
+Geneva and Geneva airport G
 
-T
+La Chaux-de-Fonds C
 
-Geneva and Geneva airport
+Lausanne V
 
-G
+Le Locle L
 
-La Chaux-de-Fonds
+Le Noiremont J
 
-C
+Neuchâtel N
 
-Lausanne
+Romanshorn R
 
-V
+Schaffhausen S
 
-Le Locle
-
-L
-
-Le Noiremont
-
-J
-
-Neuchâtel
-
-N
-
-Romanshorn
-
-R
-
-Schaffhausen
-
-S
-
-Zurich and Zurich airport
-
-Z
-
-49
-
-941.311
-
-Trade
+Zurich and Zurich airport Z
 
 Number 4
 
-Image of the assayer’s mark of the Assay Offices
+## Image of the assayer’s mark of the Assay Offices
+
 (Art. 173)
+
 Examples:
+
 Federal Assay Offices:
+
+[Bild]
 
 Cantonal Assay Offices:
 
-50
+[Bild]
+
+[^1]: Amended by No I of the O of 17 Feb. 1993, in force since 1 April 1993 (AS 1993 984).
+[^2]: SR 941.31
+[^3]: [BS 1 610; AS 1948 367, 1949 I 133 832, II 1730. AS 1952 659 Art. 76 para. 2]. See today: the Federal Personnel Act of 24 March 2000 (SR 172.220.1).
+[^4]: Name in accordance with Art. 1 of the unpublished FCD of 23 April 1980 on the Adaptation of Federal Legislation to the new names of the Departments and Offices. This amendment has been made throughout the text.
+[^5]: Let. d concerned the now repealed para. 1 and 2 of Art. 54 of the Act.
+[^6]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^7]: [BS 1 610; AS 1948 367, 1949 I 133 832, II 1730. AS 1952 659 Art. 76 para 2]. See today: the Federal Personnel Act of 24 March 2000 (SR 172.220.1).
+[^8]: Second sentence repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^9]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^10]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^11]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^12]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^13]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^14]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^15]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^16]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^17]: The terms «stamp» and «hallmark» have the same meaning here.
+[^18]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^19]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^20]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^21]: Repealed by No 1 of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^22]: Expression in accordance with No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113). This amendment has been made throughout the text.
+[^23]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^24]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^25]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^26]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^27]: Expression in accordance with No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113). This amendment has been made throughout the text.
+[^28]: Expression in accordance with No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113). This amendment has been made throughout the text.
+[^29]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^30]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^31]: Amended by No I of the O of 6 Nov. 2019 on Fees for Precious Metal Control, in force from 1 Jan. 2020 (AS 2019 3771).
+[^32]: Second sentence amended by Art. 17 of the O of 6 Nov. 2019 on Fees for Precious Metal Control, in force from 1 Jan. 2020 (AS 2019 3771).
+[^33]: Today: four years (Art. 8g para. 1; SR 172.31)
+[^34]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^35]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^36]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^37]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^38]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^39]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^40]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^41]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^42]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^43]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^44]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^45]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^46]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^47]: Fourth sentence repealed by No IV 82 of the O of 22 Aug. 2007 on the formal adjustment of federal law, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^48]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^49]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^50]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^51]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^52]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^53]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^54]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^55]: Amended by No I of the O of 17 Feb. 1993, in force since 1 April 1993 (AS 1993 984).
+[^56]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^57]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^58]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^59]: Amended by Annex 4 Number 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^60]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^61]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^62]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^63]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^64]: Inserted by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^65]: Repealed by No 1 of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^66]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^67]: Repealed by No 1 of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^68]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^69]: Repealed by No 1 of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^70]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^71]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^72]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^73]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^74]: Repealed by No I of the O of 19 June 1995 (AS 1995 3113). Amended by Art. 21 of the O of 17 Aug. 2005 on Fees for Precious Metal Control (AS 2005 4317).
+[^75]: Inserted by Art. 17 of the O of 6 Nov. 2019 on Fees for Precious Metal Control, in force from 1 Jan. 2020 (AS 2019 3771).
+[^76]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^77]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^78]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^79]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^80]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^81]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^82]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^83]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^84]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^85]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^86]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^87]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^88]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^89]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^90]: Inserted by Art. 21 of the O of 17 Aug. 2005 on Fees for Precious Metal Control (AS 2005 4317).
+[^91]: Inserted by Art. 17 of the O of 6 Nov. 2019 on Fees for Precious Metal Control, in force from 1 Jan. 2020 (AS 2019 3771).
+[^92]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^93]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^94]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^95]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^96]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^97]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^98]: SR 0.941.31
+[^99]: SR 0.941.316.3
+[^100]: SR 0.941.333.2
+[^101]: SR 0.941.334.91
+[^102]: SR 0.941.345.4
+[^103]: Inserted by No I of the O of 2 Nov. 2011, in force since 2 Aug. 2013 (AS 2013 2345).
+[^104]: SR 0.941.366.5
+[^105]: Repealed by No 1 of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^106]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^107]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^108]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^109]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^110]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^111]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^112]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^113]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^114]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^115]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^116]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^117]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^118]: Repealed by No I of the O of 17 Feb. 1993, with effect from 1 Apr. 1995 (AS 1993 984).
+[^119]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^120]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^121]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
+[^122]: Inserted by No I of the O of 19 June 1995 (AS 1995 3113). Repealed by No I of the O of 26 May, with effect from 1 July 2010 (AS 2010 2219).
+[^123]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
+[^124]: Repealed No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^125]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
+[^126]: Repealed No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^127]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
+[^128]: Repealed No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^129]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^130]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^131]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^132]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^133]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^134]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^135]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^136]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^137]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
+[^138]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^139]: Inserted by No I of the O of 19 June 1995 (AS 1995 3113). Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^140]: SR 955.0
+[^141]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^142]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^143]: SR 220
+[^144]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^145]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^146]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^147]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^148]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^149]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^150]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^151]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^152]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^153]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^154]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^155]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^156]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^157]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^158]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^159]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^160]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^161]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^162]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 Mai 2007 (AS 2007 1469).
+[^163]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^164]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^165]: Repealed by the O of 25 Nov. 1974, with effect from 1 Jan. 1975 (AS 1974 1984).
+[^166]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^167]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^168]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^169]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^170]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^171]: [AS 2005 4317, 2010 2219 II. AS 2019 3771 art. 16]. Now the O of 6 Nov. 2010 (SR 941.319).
+[^172]: Amended by Art. 21 of the O of 17 Aug. 2005 on Fees for Precious Metal Controls (AS 2005 4317).
+[^173]: Repealed by No 1 of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^174]: [AS 13 146, 15 462, 24 11 184]
+[^175]: [AS 13 174]
+[^176]: [AS 15 462]
+[^177]: [AS 22 639]
+[^178]: [AS 30 56]
+[^179]: [AS 32 333]
+[^180]: [AS 33 35]
+[^181]: [AS 33 378]
+[^182]: [AS 34 713]
+[^183]: [AS 40 101]
+[^184]: [AS 45 38]
+[^185]: [AS 45 321]
+[^186]: [AS 48 712]
+[^187]: [AS 9 291, 37 19]
+[^188]: [AS 32 85]
+[^189]: AS 1995 3113
