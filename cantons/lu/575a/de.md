@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/52271/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/52273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 575a
 Verordnung
 zum Gesetz über Ausbildungsbeiträge
 (Stipendienverordnung)
-vom 20. Mai 2014 (Stand 1. Januar 2019)
+vom 20. Mai 2014 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4 Absatz 1, 9 Absatz 1, 10 Absatz 4, 13 Absatz 2, 14 Absatz 5, 17 Absatz 4, 19 Absatz 2, 20 Absatz 5, 21 und 22 Absatz 2 des Gesetzes über Ausbildungsbeiträge vom 4. November 20131,
@@ -118,10 +118,10 @@ wenn sie nach einem Abschluss auf der Tertiärstufe für mehr als drei Jahre unt
 § 7
 
 Form der Gewährung
-Für die Erstausbildung auf der Tertiärstufe werden bis zu einem Fehlbetrag von 3000
-Franken Stipendien gewährt. Ist der Fehlbetrag höher, werden für den 3000 Franken
+Für die Erstausbildung auf der Tertiärstufe werden bis zu einem Fehlbetrag von 5000
+Franken Stipendien gewährt. Ist der Fehlbetrag höher, werden für den 5000 Franken
 übersteigenden Teil je zur Hälfte Stipendien und Darlehen gewährt. Absatz 2 und § 28
-bleiben vorbehalten.
+bleiben vorbehalten. *
 1
 
 2
@@ -285,13 +285,12 @@ Nr. 575a
 
 2
 
-Der pauschale Freibetrag besteht aus einem Grundbetrag von 6600 Franken und einem
-Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern
-zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. *
+Der pauschale Freibetrag besteht aus einem Grundbetrag von 14 500 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die
+Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. *
 3
 
 Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um
-25 Prozent reduziert. *
+35 Prozent reduziert. *
 
 § 18
 
@@ -356,17 +355,21 @@ Bei einer Teilzeitausbildung wird vorausgesetzt, dass die Person in Ausbildung e
 angemessenen Erwerbstätigkeit nachgeht. Trifft dies nicht zu, wird ein hypothetisches
 Einkommen angerechnet, es sei denn, eine Erwerbstätigkeit sei wegen Kinderbetreuung
 oder aus anderen wichtigen Gründen unzumutbar.
+2bis
+
+Bei einer berufsbegleitenden Ausbildung auf der Tertiärstufe B wird das während des
+Ausbildungsjahres erzielte Erwerbseinkommen zu 80 Prozent angerechnet. Im Übrigen
+gelten die Absätze 1 und 2 sinngemäss. *
 3
 
 Der Person in Ausbildung wird in jedem Fall ein jährlicher Mindesterwerb angerechnet:
 a. * für die Erstausbildung auf Sekundarstufe II
 Fr. 800.–
 b. * für alle übrigen Ausbildungen
-Fr. 5000.–
+Fr. 3500.–
 4
-Für die Einkommensanrechnung einer Ehegattin oder eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners sowie einer Konkubinatspartnerin
-oder eines Konkubinatspartners bei gemeinsamem Haushalt und gemeinsamen Kindern
-gelten die Absätze 1 und 2 sinngemäss.
+Das Einkommen einer Ehegattin oder eines Ehegatten, einer eingetragenen Partnerin
+oder eines eingetragenen Partners sowie einer Konkubinatspartnerin oder eines Konkubinatspartners wird bei gemeinsamem Haushalt und gemeinsamen Kindern zu 80 Prozent angerechnet. Im Übrigen gelten die Absätze 1 und 2 sinngemäss. *
 
 § 22
 
@@ -479,23 +482,26 @@ Höchst- und Mindestansätze für Ausbildungsbeiträge
 Der jährliche Höchstansatz für Stipendien beträgt auf der Sekundarstufe II und der Tertiärstufe 13 000 Franken.
 1
 
+1bis
+
+Der jährliche Höchstansatz für Stipendien beträgt bei Brückenangeboten 7000 Franken. *
 2
 
-Der jährliche Höchstansatz gemäss Absatz 1 wird bei Personen in Ausbildung, die gegenüber Kindern unterhaltspflichtig sind, um 4000 Franken pro Kind erhöht.
+Die jährlichen Höchstansätze gemäss den Absätzen 1 und 1 bis werden bei Personen in
+Ausbildung, die gegenüber Kindern unterhaltspflichtig sind, um 4000 Franken pro Kind
+erhöht. *
 3
 
-Der jährliche Höchstansatz gemäss Absatz 1 kann für Ausbildungen auf der Sekundarstufe II in begründeten Fällen überschritten werden. Ein begründeter Fall liegt vor, wenn
-ein eigener Haushalt besteht, wenn die Person in Ausbildung eigene Kinder hat oder sie
-in einem Haushalt mit alleinerziehendem Elternteil lebt.
+Der jährliche Höchstansatz gemäss Absatz 1 kann für Ausbildungen auf der Sekundarstufe II in begründeten Fällen bis 5000 Franken überschritten werden. Ein begründeter
+Fall liegt vor, wenn ein eigener Haushalt besteht, wenn die Person in Ausbildung eigene
+Kinder hat oder sie in einem Haushalt mit alleinerziehendem Elternteil lebt. *
 4
 
 Der jährliche Höchstansatz für kantonale Darlehen beträgt 10 000 Franken.
 
 5
 
-Der jährliche Höchstansatz gemäss Absatz 4 kann in begründeten Fällen überschritten
-werden. Ein begründeter Fall liegt vor, wenn ein eigener Haushalt besteht, wenn die Person in Ausbildung eigene Kinder hat, in einem Haushalt mit alleinerziehendem Elternteil
-lebt oder hohe effektive Ausbildungskosten anfallen.
+Der jährliche Höchstansatz gemäss Absatz 4 kann in begründeten Fällen bis 5000 Franken überschritten werden. Ein begründeter Fall liegt vor, wenn ein eigener Haushalt besteht, wenn die Person in Ausbildung eigene Kinder hat, in einem Haushalt mit alleinerziehendem Elternteil lebt oder hohe effektive Ausbildungskosten anfallen. *
 6
 
 Ausbildungsbeiträge werden nur gewährt, wenn der zu deckende Fehlbetrag pro Jahr
@@ -708,12 +714,10 @@ ausserordentliche Ausbildungskosten (§ 23 Abs. 4) maximal Fr. 1000.– pro Jahr
 
 Lebenshaltungskosten im elterlichen Haushalt (§ 24)
 Maximal anrechenbarer Fehlbetrag im Budget der Person in Ausbildung (§ 19 Abs. 2):
-a.
-gemeinsamer Elternhaushalt
-Fr. 6 000.– pro Jahr
-b.
-Alleinerziehende
-Fr. 12 000.– pro Jahr
+a. * gemeinsamer Elternhaushalt
+Fr. 5000.– pro Jahr
+b. * Alleinerziehende
+Fr. 6000.– pro Jahr
 2
 Mehrkosten für auswärtige Verpflegung Fr. 480.– pro Wochentag im Jahr.
 1
@@ -776,18 +780,21 @@ Nr. 575a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 7 Abs. 1
 § 7 Abs. 3
 § 17 Abs. 2
 § 17 Abs. 2
 
 Beschlussdatum
 20.05.2014
+12.11.2019
 13.11.2018
 20.12.2016
 27.06.2017
 
 Inkrafttreten
 19.05.2014
+01.01.2020
 01.01.2019
 01.01.2017
 01.07.2017
@@ -797,29 +804,42 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 
+§ 17 Abs. 2
 § 17 Abs. 2
 § 17 Abs. 3
 
 13.03.2018
+12.11.2019
 27.06.2017
 
 01.04.2018
+01.01.2020
 01.07.2017
 
+geändert
 geändert
 geändert
 
 § 17 Abs. 3
+§ 17 Abs. 3
+§ 21 Abs. 2bis
 § 21 Abs. 3, a.
 
 13.03.2018
+12.11.2019
+12.11.2019
 27.06.2017
 
 01.04.2018
+01.01.2020
+01.01.2020
 01.07.2017
 
 geändert
+geändert
+eingefügt
 geändert
 
 § 21 Abs. 3, b.
@@ -830,9 +850,15 @@ geändert
 
 geändert
 
+§ 21 Abs. 3, b.
+§ 21 Abs. 4
 § 24 Abs. 3
 § 26 Abs. 1
 § 27 Abs. 1
+§ 28 Abs. 1bis
+§ 28 Abs. 2
+§ 28 Abs. 3
+§ 28 Abs. 5
 § 29 Abs. 2
 § 29 Abs. 2
 § 31 Abs. 1
@@ -840,9 +866,15 @@ geändert
 § 32a
 § 32b
 
+12.11.2019
+12.11.2019
 08.03.2016
 08.03.2016
 08.03.2016
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
 08.03.2016
 13.11.2018
 13.11.2018
@@ -850,9 +882,15 @@ geändert
 13.03.2018
 27.06.2017
 
+01.01.2020
+01.01.2020
 01.04.2016
 01.04.2016
 01.04.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.04.2016
 01.01.2019
 01.01.2019
@@ -860,7 +898,13 @@ geändert
 01.04.2018
 01.07.2017
 
+geändert
+geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -870,41 +914,61 @@ eingefügt
 aufgehoben
 eingefügt
 
+§ A1-5 Abs. 1, a.
+§ A1-5 Abs. 1, b.
 § A1-6 Abs. 1, a.
 § A1-7 Abs. 1
 § A1-8
 
+12.11.2019
+12.11.2019
 08.03.2016
 08.03.2016
 08.03.2016
 
+01.01.2020
+01.01.2020
 01.04.2016
 01.04.2016
 01.04.2016
 
+geändert
+geändert
 geändert
 aufgehoben
 eingefügt
 
 Fundstelle G
 G 2014 227
+G 2019-051
 G 2018-069
 G 2016-71
 K 2017 1877 | G 2017078
 G 2018-022
+G 2019-051
 K 2017 1877 | G 2017078
 G 2018-022
+G 2019-051
+G 2019-051
 K 2017 1877 | G 2017078
 K 2017 1877 | G 2017078
+G 2019-051
+G 2019-051
 G 2016 18
 G 2016 18
 G 2016 18
+G 2019-051
+G 2019-051
+G 2019-051
+G 2019-051
 G 2016 18
 G 2018-069
 G 2018-069
 G 2016-71
 G 2018-022
 K 2017 1877 | G 2017078
+G 2019-051
+G 2019-051
 G 2016 18
 G 2016 18
 G 2016 18
@@ -1004,6 +1068,18 @@ eingefügt
 13.11.2018
 13.11.2018
 13.11.2018
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
+12.11.2019
 
 01.04.2018
 01.04.2018
@@ -1011,6 +1087,18 @@ eingefügt
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 § 17 Abs. 2
 § 17 Abs. 3
@@ -1018,10 +1106,34 @@ eingefügt
 § 7 Abs. 3
 § 29 Abs. 2
 § 31 Abs. 1
+§ 7 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 21 Abs. 2bis
+§ 21 Abs. 3, b.
+§ 21 Abs. 4
+§ 28 Abs. 1bis
+§ 28 Abs. 2
+§ 28 Abs. 3
+§ 28 Abs. 5
+§ A1-5 Abs. 1, a.
+§ A1-5 Abs. 1, b.
 
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1048,3 +1160,15 @@ G 2018-022
 G 2018-069
 G 2018-069
 G 2018-069
+G 2019-051
+G 2019-051
+G 2019-051
+G 2019-051
+G 2019-051
+G 2019-051
+G 2019-051
+G 2019-051
+G 2019-051
+G 2019-051
+G 2019-051
+G 2019-051
