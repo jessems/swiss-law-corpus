@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/90962/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/201898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung (RRV BesVO)
-vom 21. September 1999 (Stand 1. Oktober 2019)
+vom 21. September 1999 (Stand 1. Januar 2020)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -90,9 +90,9 @@ Zuordnung der Stellen.
 
 2
 
-177.112
-177.22
-172.33
+RB 177.112
+RB 177.22
+RB 172.33
 
 RRV BesVO
 
@@ -140,7 +140,7 @@ sehr gute Leistungen voraus, welche mit dem Prädikat «A» (mit oder ohne Zusat
 
 1)
 
-177.22
+RB 177.22
 
 3
 
@@ -263,7 +263,7 @@ des Jubiläums.
 
 6
 
-177.22
+RB 177.22
 
 RRV BesVO
 
@@ -414,17 +414,15 @@ während des zweiten Jahres Leistungen in der Höhe von 80 % der bisherigen Beso
 2 Dauert die Dienstaussetzung wegen Krankheit oder Unfall länger als zwölf Monate, ist der Grad der Arbeitsunfähigkeit der anspruchsberechtigten Person monatlich
 dem Lohnbüro zu melden; die aufgrund einer teilweisen Arbeitsfähigkeit auszubezahlende Besoldung, welche 80 % der bisherigen Besoldung übersteigt, wird im Folgemonat ausbezahlt.
 3 Die im zweiten Jahr zu leistenden Pensionskassenbeiträge werden durch das Reglement der Pensionskasse geregelt.
-4 Die Kürzung gemäss § 21 Absatz 1 der Besoldungsverordnung des Grossen Rates 2)
+4 Die Kürzung gemäss § 21 Absatz 1 der Besoldungsverordnung des Grossen Rates
 berücksichtigt die im zweiten Jahr erfolgende Reduktion der Leistungen auf 80 %
 der bisherigen Besoldung.
 
 1)
-2)
 
 10
 
-177.22
-177.22
+RB 177.22
 
 RRV BesVO
 
@@ -509,7 +507,7 @@ Anspruch auf 16 Wochen besoldeten Urlaub ändert nichts.
 
 12
 
-177.22
+RB 177.22
 
 RRV BesVO
 
@@ -544,7 +542,7 @@ Kürzung
 
 1)
 
-177.22
+RB 177.22
 
 13
 
@@ -618,7 +616,7 @@ die Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einze
 
 1)
 
-177.22
+RB 177.22
 
 15
 
@@ -773,7 +771,7 @@ eine Kilometerentschädigung vom Wohnort bis zum Dienstort.
 Kilometerentschädigung
 1 Sämtliche Kosten der Benützung privater Fahrzeuge für Dienstfahrten werden mit
 einer pauschalen Kilometerentschädigung nach folgenden Ansätzen abgegolten:
-1. * Auto: 70 Rp./km;
+1. * Auto: 65 Rp./km;
 2.
 Motorrad: 50 Rp./km;
 3.
@@ -838,28 +836,18 @@ gemäss dem altersabhängigen Stundenteiler festgelegt. *
 Weiteres Personal
 1 Weiteres Personal wird im Rahmen des ordentlichen Budgetverfahrens unter Be rücksichtigung der Geschäftslast beziehungsweise der betrieblichen Situation zugesprochen.
 2 Die entsprechenden Stellen werden in den Stellenplan aufgenommen und zugeordnet.
-§ 72 *
-
-…
-
-§ 73 *
-
-…
+§ 72–73 * …
 
 2.2. Bezirksgerichte
-§ 74 *
-
-…
-
-§ 75 *
-
-…
-
+§ 74–75 * …
 § 76
 Stundenaufwand
 1 Der Stundenaufwand der Bezirksrichterinnen und -richter für Aktenstudium und
 Sitzung wird vom Vorsitz nach Rücksprache mit den betroffenen Richterinnen und
 Richtern festgesetzt.
+
+2.3. Bezirksämter
+§ 77–79 * …
 
 21
 
@@ -867,27 +855,8 @@ Richtern festgesetzt.
 
 RRV BesVO
 
-2.3. Bezirksämter
-§ 77 *
-
-…
-
-§ 78 *
-
-…
-
-§ 79 *
-
-…
-
 2.4. Grundbuchämter und Notariate
-§ 80 *
-
-…
-
-§ 81 *
-
-…
+§ 80–81 * …
 
 2.5. Friedensrichter- und Betreibungsämter
 § 82
@@ -904,38 +873,31 @@ Das Ergebnis wird auf 5 % auf- oder abgerundet. Die Geschäftslast wird alle vie
 Jahre zu Beginn einer neuen Legislaturperiode aufgrund der Durchschnittszahlen der
 letzten Legislaturperiode neu festgelegt. *
 3 … *
-§ 84 *
-
-…
-
-§ 85 *
-
-…
-
-22
-
-RRV BesVO
-
+§ 84–85 * …
 § 86
-
-177.223
-
 Personal
-
-Das Personal der Betreibungsämter wird den einzelnen Ämtern vom Konkursamt
+1 Das Personal der Betreibungsämter wird den einzelnen Ämtern vom Konkursamt
 und Betreibungsinspektorat zugeteilt und nach den gleichen Grundsätzen wie das
 Personal der Zentralverwaltung zugeordnet. *
 2 Die Besoldungsanpassungen gemäss § 12 der Besoldungsverordnung des Grossen
 Rates1) werden auf Vorschlag der leitenden Amtspersonen der Betreibungsämter
 vom Inspektorat vorgenommen. *
-1
 
 3. Übergangs- und Schlussbestimmungen
 § 87
+1)
+
+22
 
 ...2)
 
+RB 177.22
+
+RRV BesVO
+
 § 88 *
+
+177.223
 
 …
 
@@ -956,36 +918,36 @@ Urlaubes nach bisherigem Recht.
 die vor dem 1. Juni 2016 ein Grundbuchamt und Notariat geleitet haben, wird die
 bisherige Besoldung bis zum 31. Dezember 2016 als Besitzstand per 1. Januar 2016
 gewährleistet.
-1)
+2 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 keine Leitung
+eines Grundbuchamtes und Notariates übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 21 bei 148 % eingereiht.
+3 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 eine leitende
+Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 22 bei 148 % eingereiht.
+4 Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
+Funktion und der allgemein gültigen Regelung.
+
 2)
 
-177.22
 Änderung bisherigen Rechtes, ABl. 2008, Seite 2732, in Kraft gesetzt auf den 1. Januar
 2009.
 
 23
 
 177.223
+§ 90c *
 
 RRV BesVO
 
-Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 keine Leitung
-eines Grundbuchamtes und Notariates übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 21 bei 148 % eingereiht.
-3 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 eine leitende
-Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 22 bei 148 % eingereiht.
-4 Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
-Funktion und der allgemein gültigen Regelung.
-2
-
-§ 90c *
 Übergangsrecht Friedensrichter- und Betreibungsämter
-1 Für die Betreibungsbeamtinnen und -beamten sowie die Friedensrichterinnen und richter, die vor dem 1. Juni 2016 ein Betreibungsamt oder ein Friedensrichter- und
+
+Für die Betreibungsbeamtinnen und -beamten sowie die Friedensrichterinnen und richter, die vor dem 1. Juni 2016 ein Betreibungsamt oder ein Friedensrichter- und
 Betreibungsamt geleitet haben, wird die bisherige Besoldung bis zum 31. Dezember 2021 als Besitzstand per 1. Januar 2016 gewährleistet, sofern sie ab dem
 1. Juni 2016 keine Leitung eines Betreibungsamtes oder die Funktion als Friedensrichterin oder -richter übernehmen.
 2 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 eine leitende
 Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 22 bei 148 % eingereiht.
 3 Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
 Funktion und der allgemein gültigen Regelung.
+1
+
 § 91
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
@@ -1261,6 +1223,7 @@ Titel 1.5.3.
 § 61 Abs. 2
 § 64
 § 64 Abs. 1, 1.
+§ 64 Abs. 1, 1.
 § 65
 § 69
 Titel 2.
@@ -1275,7 +1238,6 @@ Titel 2.
 § 78
 § 79
 § 80
-§ 81
 
 26
 
@@ -1313,6 +1275,7 @@ Beschluss
 28.11.2006
 16.01.2006
 19.11.2013
+20.08.2019
 25.05.2004
 06.12.2005
 23.11.2010
@@ -1326,7 +1289,6 @@ Beschluss
 23.11.2010
 23.11.2010
 23.11.2010
-12.01.2016
 12.01.2016
 
 Inkrafttreten
@@ -1361,6 +1323,7 @@ Inkrafttreten
 01.12.2006
 01.01.2006
 01.01.2014
+01.01.2020
 01.06.2004
 01.01.2006
 01.01.2011
@@ -1374,7 +1337,6 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.06.2016
 01.06.2016
 
 Änderung
@@ -1410,10 +1372,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1456,6 +1418,7 @@ Amtsblatt
 48/2006
 3/2006
 47/2013
+34/2019
 21/2004
 49/2005
 47/2010
@@ -1470,13 +1433,13 @@ Amtsblatt
 47/2010
 47/2010
 2/2016
-2/2016
 
 177.223
 
 RRV BesVO
 
 Element
+§ 81
 § 82 Abs. 2
 § 83 Abs. 1
 § 83 Abs. 2
@@ -1495,6 +1458,7 @@ Element
 Anhang 1
 
 Beschluss
+12.01.2016
 23.11.2010
 12.01.2016
 23.11.2010
@@ -1513,6 +1477,7 @@ Beschluss
 12.01.2016
 
 Inkrafttreten
+01.06.2016
 01.01.2011
 01.06.2016
 01.01.2011
@@ -1532,6 +1497,7 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1549,6 +1515,7 @@ eingefügt
 Inhalt geändert
 
 Amtsblatt
+2/2016
 47/2010
 2/2016
 47/2010
@@ -1567,6 +1534,8 @@ Amtsblatt
 2/2016
 
 27
+
+RRV BesVO
 
 177.223
 
@@ -1597,6 +1566,9 @@ und/oder -mitarbeit.
 1
 
 177.223
+
+RRV BesVO
+
 Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
 Klassen 19–25
 Stabs- und/oder Sachbearbeitungsfunktion.
@@ -1625,7 +1597,10 @@ Steuern, Revision, Rechnungswesen, Informatik, Personalwesen und Organisation.
 
 2
 
+RRV BesVO
+
 177.223
+
 Ressortleiterinnen und Ressortleiter
 Klassen 15–19
 Leiterin oder Leiter eines anspruchsvollen, aber begrenzten Bereiches.
@@ -1660,6 +1635,9 @@ Sachgebietes.
 3
 
 177.223
+
+RRV BesVO
+
 Verwaltungsangestellte
 Klassen 5–9
 Ausführende Funktion.
@@ -1695,6 +1673,8 @@ und/oder -mitarbeit.
 
 4
 
+RRV BesVO
+
 177.223
 
 Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
@@ -1725,6 +1705,9 @@ aller Kategorien; Umweltschutz).
 5
 
 177.223
+
+RRV BesVO
+
 Ressortleiterinnen und Ressortleiter
 Klassen 15–19
 Leiterin oder Leiter eines anspruchsvollen, aber begrenzten Bereiches. Führen von
@@ -1756,6 +1739,8 @@ Ausführen einfacher technischer Hilfsarbeiten, z.B. im Labor.
 Arbeiten, die in erster Linie Exaktheit und Zuverlässigkeit verlangen; teilweise erschwerte Arbeitsbedingungen.
 
 6
+
+RRV BesVO
 
 177.223
 
@@ -1792,6 +1777,9 @@ Eventuell Funktion als Hauswartin oder Hauswart.
 7
 
 177.223
+
+RRV BesVO
+
 Gruppenleiterinnen und Gruppenleiter
 Klassen 9–13
 Leiten einer kleinen Gruppe bei der Arbeit.
@@ -1820,7 +1808,10 @@ Ausführen manueller Arbeiten, Bedienen und Überwachen von Maschinen, eventuell
 
 8
 
+RRV BesVO
+
 177.223
+
 Hauspersonal
 Klassen 1–8
 Vorwiegend ausführende Funktionen.
@@ -1852,6 +1843,9 @@ Mitarbeitendenführung, Stellvertretung der Hauptabteilungsleiterin oder des Hau
 9
 
 177.223
+
+RRV BesVO
+
 Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
 Klassen 19–24
 Stabs- und/oder Sachbearbeitungsfunktion.
@@ -1884,6 +1878,8 @@ Verfolgen neuer Arbeits- und Anbaumethoden. Überwachen des Gutsinventars und
 administrative Arbeiten.
 
 10
+
+RRV BesVO
 
 177.223
 
@@ -1920,6 +1916,9 @@ erschwerten Umweltbedingungen.
 11
 
 177.223
+
+RRV BesVO
+
 Forstwartinnen und Forstwarte
 Klassen 9–13
 Ausführende Funktion.
@@ -1949,7 +1948,10 @@ Hohe Anforderungen an das physische Arbeitsvermögen unter oft erschwerten Umwel
 
 12
 
+RRV BesVO
+
 177.223
+
 Forstwirtschaftliches Hilfspersonal
 Klassen 1–5
 Ausführende Funktion.
@@ -1979,6 +1981,9 @@ Amt/die Anstalt.
 13
 
 177.223
+
+RRV BesVO
+
 Abteilungsleiterinnen und Abteilungsleiter
 Klassen 19–25
 Leiterin oder Leiter eines anspruchsvollen Bereiches mit verschiedenartigen Aufgaben und qualifizierten Mitarbeiterinnen und Mitarbeitern.
@@ -2009,7 +2014,10 @@ bzw. eigene aktive Mitarbeit.
 
 14
 
+RRV BesVO
+
 177.223
+
 Unterrichtsassistentinnen und Unterrichtsassistenten
 Klassen 13–16
 Sachbearbeitende und pädagogische Funktion.
@@ -2041,6 +2049,9 @@ Amt/die Anstalt.
 15
 
 177.223
+
+RRV BesVO
+
 Abteilungsleiterinnen und Abteilungsleiter
 Klassen 19–25
 Leiterin oder Leiter eines anspruchsvollen Bereiches mit verschiedenartigen Aufgaben und qualifizierten Mitarbeitenden.
@@ -2070,6 +2081,9 @@ Landwirtschaftsschullehrkräfte
 Klassen 19–23
 
 177.223
+
+RRV BesVO
+
 Pädagogische Therapeutinnen und Therapeuten
 Ausführung heilpädagogischer Massnahmen (z.B.
 Psychomotorik-Therapie).
@@ -2111,6 +2125,9 @@ Klassen 26–27
 17
 
 177.223
+
+RRV BesVO
+
 Hauptabteilungsleiterinnen und Hauptabteilungsleiter
 Klassen 22–27
 Leiterin oder Leiter eines bedeutenden Amtes, einer Anstalt oder der Kanzlei eines
@@ -2150,7 +2167,10 @@ und/oder -mitarbeit.
 
 18
 
+RRV BesVO
+
 177.223
+
 Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
 Klassen 19–25
 Stabs- und/oder Sachbearbeitungsfunktion.
