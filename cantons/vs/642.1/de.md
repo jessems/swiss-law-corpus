@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2019-04-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/2502/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/3152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 10.03.1976 (Stand 15.04.2019)
+vom 10.03.1976 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -58,31 +58,31 @@ beschliesst:
 
 <sup>5</sup> Natürliche Personen sind ferner aufgrund persönlicher Zugehörigkeit am Heimatort steuerpflichtig, wenn sie im Ausland wohnen und dort mit Rücksicht auf ein Arbeitsverhältnis zum Bund oder zu einer anderen öffentlich-rechtlichen Körperschaft oder Anstalt des Inlandes von den Einkommenssteuern ganz oder teilweise befreit sind. Ist der Steuerpflichtige an mehreren Orten heimatberechtigt, so ergibt sich die Steuerpflicht nach dem Bürgerrecht, das er zuletzt erworben hat. Hat er das Schweizer Bürgerrecht nicht, so ist er am Wohnsitz oder am Sitz des Arbeitgebers steuerpflichtig. Die Steuerpflicht erstreckt sich auch auf den Ehegatten und die Kinder, soweit sie durch die steuerpflichtige Person in der Steuerpflicht vertreten werden. \*
 
-###### Art. 3 1.2. Wirtschaftliche Zugehörigkeit a) Geschäftliche Betriebe, Grundstücke und Betriebsstätten
+###### Art. 3 1.2. Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit \*
 
-<sup>1</sup> Natürliche Personen, welche im Kanton keinen steuerrechtlichen Wohnsitz oder Aufenthalt haben, sind kraft wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie:
+<sup>1</sup> Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie im Kanton Geschäftsbetriebe oder Betriebsstätten unterhalten, Grundstücke besitzen, nutzen oder damit handeln. \*
 
-- a) \* Inhaber, Teilhaber oder Nutzniesser von Geschäftsbetrieben im Kanton sind;
-- b) im Kanton Betriebsstätten unterhalten;
-- c) \* an im Kanton gelegenen Grundstücken Eigentum oder dingliche oder diesen wirtschaftlich gleichkommende persönliche Nutzungsrechte haben;
-- d) mit im Kanton gelegenen Grundstücken handeln oder solche vermitteln.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 - e) \* …
 
-<sup>2</sup> Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens oder ein freier Beruf ganz oder teilweise ausgeübt wird. Betriebsstätten sind insbesondere Zweigniederlassungen, Fabrikationsstätten, Werkstätten, Verkaufsstellen, ständige Vertretungen, Bergwerke und andere Stätten der Ausbeutung von Bodenschätzen sowie Bau- und Montagestellen von mindestens zwölf Monaten Dauer. \*
+<sup>2</sup> Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie: \*
 
-###### Art. 4 b) Andere steuerbare Werte
-
-<sup>1</sup> Natürliche Personen, die im Kanton keinen steuerrechtlichen Wohnsitz oder Aufenthalt haben, sind kraft wirtschaftlicher Zugehörigkeit steuerpflichtig, soweit sie:
-
-- a) im Kanton eine persönliche Tätigkeit ausüben und hiefür Entschädigungen beziehen;
-- b) \* als Mitglieder der Verwaltung oder Geschäftsführung von juristischen Personen mit Sitz, Betriebsstätte oder Grundstückbesitz im Kanton Tantiemen, Sitzungsgelder, feste Entschädigungen, Mitarbeiterbeteiligungen oder ähnliche Vergütungen beziehen;
+- a) \* im Kanton eine Erwerbstätigkeit ausüben;
+- b) \* als Mitglieder der Verwaltung oder Geschäftsführung von juristischen Personen mit Sitz oder Betriebsstätte im Kanton Tantiemen, Sitzungsgelder, feste Entschädigungen, Mitarbeiterbeteiligungen oder andere Vergütungen beziehen;
 - c) \* Gläubiger oder Nutzniesser von Forderungen sind, die durch Grund- oder Faustpfand auf Grundstücken im Kanton gesichert sind;
-- d) Pensionen, Ruhegehälter oder andere Vergütungen erhalten, die auf Grund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Ar-beitgeber oder einer Vorsorgekasse mit Sitz oder Betriebsstätte im Kanton ausgerichtet werden;
-- e) \* …
-- f) als Arbeitnehmer bei einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton Lohn oder andere Vergütungen beziehen, sofern die Arbeit im internationalen Verkehr an Bord eines See- oder Binnenschiffes oder Luftfahrzeuges oder bei einem Transport auf der Strasse geleistet wird;
-- g) \* Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge erhalten.
+- d) \* Pensionen, Ruhegehälter oder andere Leistungen erhalten, die aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz im Kanton ausgerichtet werden;
+- e) \* Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge erhalten;
+- f) \* für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten; davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffes;
+- g) \* im Kanton gelegene Grundstücke vermitteln.
 
-<sup>2</sup> Kommen die Entgelte nicht den vorstehend genannten Personen, sondern Dritten zu, so sind diese hiefür steuerpflichtig.
+<sup>3</sup> Kommen die Entgelte nicht den vorstehend genannten Personen, sondern Dritten zu, sind diese hierfür steuerpflichtig. \*
+
+<sup>4</sup> Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens oder ein freier Beruf ganz oder teilweise ausgeübt wird. Betriebsstätten sind insbesondere Zweigniederlassungen, Fabrikationsstätten, Werkstätten, Verkaufsstellen, ständige Vertretungen, Bergwerke und andere Stätten der Ausbeutung von Bodenschätzen sowie Bau- und Montagestellen von mindestens 12 Monaten Dauer. \*
+
+###### Art. 4 \* …
 
 ###### Art. 5 \* 1.3. Umfang der Steuerpflicht
 
@@ -258,6 +258,10 @@ beschliesst:
 
 <sup>2</sup> Die Teilbesteuerung auf Veräusserungsgewinne wird nur gewährt, wenn die veräusserten Beteiligungsrechte mindestens ein Jahr im Eigentum der steuerpflichtigen Person oder des Personenunternehmens bleiben.
 
+###### Art. 14c \* Einkommen aus Patenten und vergleichbaren Rechten bei selbstständiger Erwerbstätigkeit
+
+<sup>1</sup> Für das Einkommen aus Patenten und vergleichbaren Rechten bei selbstständiger Erwerbstätigkeit sind die Artikel 88a und 88b sinngemäss anwendbar.
+
 ###### Art. 15 \* Umstrukturierungen
 
 <sup>1</sup> Stille Reserven einer Personenunternehmung (Einzelfirma, Personengesellschaft) werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz fortbestehen bleibt und die bisher für die Einkommenssteuer massgebenden Werte übernommen werden: \*
@@ -285,16 +289,32 @@ beschliesst:
 
 <sup>2</sup> Der Erlös aus Bezugsrechten gilt nicht als Vermögensertrag, sofern sie zum Privatvermögen des Steuerpflichtigen gehören. \*
 
-<sup>3</sup> Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen, die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden ist, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital. \*
+<sup>3</sup> … \*
 
 ###### Art. 16a \* b) im Besonderen
 
 <sup>1</sup> Als Ertrag aus beweglichem Vermögen im Sinne von Artikel 16 Absatz 1 Buchstabe c gilt auch:
 
 - a) der Erlös aus dem Verkauf einer Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer anderen natürlichen oder einer juristischen Person, soweit innert fünf Jahren nach dem Verkauf, unter Mitwirkung des Verkäufers, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich ausschüttungsfähig war; gleiches gilt, wenn innert fünf Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens 20 Prozent verkauft werden; ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls im Verfahren der Nachsteuer nach Artikel 158 bis 159a nachträglich besteuert;
-- b) der Erlös aus der Übertragung einer Beteiligung von mindestens 5 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung den Nennwert der übertragenen Beteiligung übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
+- b) \* der Erlös aus der Übertragung einer Beteiligung am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung die Summe aus dem Nennwert der übertragenen Beteiligung und den Reserven aus Kapitaleinlagen nach Artikel 16b übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
 
 <sup>2</sup> Mitwirkung im Sinne von Absatz 1 Buchstabe a liegt vor, wenn der Verkäufer weiss oder wissen muss, dass der Gesellschaft zwecks Finanzierung des Kaufpreises Mittel entnommen und nicht wieder zugeführt werden.
+
+###### Art. 16b \* Kapitaleinlagenprinzip
+
+<sup>1</sup> Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen (Reserven aus Kapitaleinlagen), die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital. Absatz 2 bleibt vorbehalten.
+
+<sup>2</sup> Schüttet eine Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, bei der Rückzahlung von Reserven aus Kapitaleinlagen nach Absatz 1 nicht mindestens im gleichen Umfang übrige Reserven aus, so ist die Rückzahlung im Umfang der halben Differenz zwischen der Rückzahlung und der Ausschüttung der übrigen Reserven steuerbar, höchstens aber im Umfang der in der Gesellschaft vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven.
+
+<sup>3</sup> Absatz 2 ist nicht anwendbar auf Reserven aus Kapitaleinlagen:
+
+- a) die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach Artikel 84 Absatz 1 Buchstabe c oder durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft nach Artikel 84 Absatz 1 Buchstabe d nach dem 24. Februar 2008 entstanden sind;
+- b) die zum Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung nach Artikel 84 Absatz 1 Buchstabe b und Absatz 3 oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung nach dem 24. Februar 2008 bereits in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden waren;
+- c) im Falle der Liquidation der Kapitalgesellschaft oder Genossenschaft.
+
+<sup>4</sup> Die Absätze 2 und 3 gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet werden.
+
+<sup>5</sup> Entspricht bei der Rückgabe von Beteiligungsrechten an einer Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, die Rückzahlung der Reserven aus Kapitaleinlagen nicht mindestens der Hälfte des erhaltenen Liquidationsüberschusses, so vermindert sich der steuerbare Anteil dieses Liquidationsüberschusses um die halbe Differenz zwischen diesem Anteil und der Rückzahlung, höchstens aber im Umfang der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen.
 
 ###### Art. 17 1.5. Aus unbeweglichem Vermögen
 
@@ -354,8 +374,11 @@ beschliesst:
 - f) \* der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
 - g) \* die Zahlung von Genugtuungssummen;
 - h) \* die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
-- i) \* die Gewinne aus Glücksspielen in Spielbanken im Sinne des Bundesgesetzes über die Spielbanken vom 18. Dezember 1998;
-- j) \* der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 8'000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
+- i) \* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz (BGS) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
+- i<sup>bis</sup>) \* die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+- i<sup>ter</sup>) \* die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
+- j) \* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2 Buchstaben d und e BGS diesem nicht unterstehen, sofern die Grenze von 1'000 Franken nicht überschritten wird;
+- k) \* der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 8'000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
 
 ###### Art. 21 3. Ermittlung des Reineinkommens 3.1. Regel
 
@@ -424,17 +447,21 @@ beschliesst:
 
 <sup>3</sup> Die Absätze 1 und 2 gelten auch bei der Verlegung des steuerrechtlichen Wohnsitzes oder des Geschäftsortes innerhalb der Schweiz. \*
 
+###### Art. 27a \* Abzug von Forschungs- und Entwicklungsaufwand bei selbstständiger Erwerbstätigkeit
+
+<sup>1</sup> Für den Abzug von Forschungs- und Entwicklungsaufwand bei selbstständiger Erwerbstätigkeit ist Artikel 88e sinngemäss anwendbar.
+
 ###### Art. 28 \* 3.4. Bei Vermögensbesitz
 
 <sup>1</sup> Bei beweglichem Privatvermögen können die Kosten der Verwaltung durch Dritte und die weder rückforderbaren noch anrechenbaren ausländischen Quellensteuern abgezogen werden.
 
-<sup>2</sup> Bei Liegenschaften im Privatvermögen können die für ihren Unterhalt notwendigen Kosten, die Kosten für die Wiederinstandstellung kürzlich erworbener Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden.
+<sup>2</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Den Unterhaltskosten sind Investitionen gleichgestellt, die dem Energiesparen und dem Umweltschutz dienen, soweit sie bei der direkten Bundessteuer abzugsfähig sind. Dasselbe gilt für Rückbaukosten im Hinblick auf einen Ersatzneubau. Es gelten die Abzüge bei der direkten Bundessteuer. \*
 
-Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem Energiesparen und dem Umweltschutz dienen, den Unterhaltskosten gleichgestellt werden können. \*
+<sup>2<sup>bis</sup></sup> Investitionskosten und Rückbaukosten im Hinblick auf einen Ersatzneubau nach Absatz 2 sind in den zwei nachfolgenden Steuerperioden abziehbar, soweit sie in der laufenden Steuerperiode, in der die Aufwendungen angefallen sind, steuerlich nicht vollständig berücksichtigt werden können. \*
 
 <sup>3</sup> Abziehbar sind ferner die Kosten denkmalpflegerischer Arbeiten, die der Steuerpflichtige aufgrund gesetzlicher Vorschriften, im Einvernehmen mit den Behörden oder auf deren Anordnung hin vorgenommen hat, soweit diese Arbeiten nicht subventioniert sind.
 
-<sup>4</sup> Der Steuerpflichtige kann für Grundstücke des Privatvermögens anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Der Staatsrat regelt diesen Pauschalabzug.
+<sup>4</sup> Der Steuerpflichtige kann für Grundstücke des Privatvermögens anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Es gilt der entsprechende Pauschalabzug bei der direkten Bundessteuer. \*
 
 ###### Art. 29 3.5. Allgemeine Abzüge
 
@@ -504,9 +531,9 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 - f) \* für AHV- oder IV-Rentner und Rentnerinnen, die sich in einem anerkannten Pflege- oder Krankenheim aufhalten, wird das steuerbare Einkommen auf Null festgesetzt, sofern
   -  der steuerpflichtigen Person vom Gesamteinkommen mit Einschluss der Ergänzungsleistungen nach Abzug der Heimkosten nur noch die vom Staatsrat festgesetzte freie Quote zur Bestreitung der persönlichen Auslagen übrig bleibt; und
   -  die steuerpflichtige Person über kein steuerbares Vermögen verfügt;
-- g) \* für jeden Schüler der Orientierungs- und Mittelschulstufe pro Jahr maximal 5'000 Franken der effektiven Kosten für Internat oder Gastfamilie;
+- g) \* für jeden Schüler der öffentlichen Orientierungs- und Mittelschulstufe pro Jahr maximal 5'000 Franken der effektiven Kosten für Internat oder Gastfamilie;
 - h) \* für jedes Kind, das eine tertiäre Bildung geniesst und dauerhaft ausserhalb des elterlichen Wohnsitzes logieren muss, 5'000 Franken pro Jahr maximal. Der Abzug wird nicht gewährt, wenn das Kind eine gleichwertige Ausbildung an einer Bildungsanstalt mit Sitz im Kanton Wallis absolvieren kann;
-- i) \* für Steuerpflichtige, welche betagte Personen im Alter von mindestens 65 Jahren oder behinderte Personen mit Anspruch auf eine Entschädigung für Hilfslosigkeit mittleren oder schweren Grades pflegen, 3'000 Franken. Der Abzug wird gewährt, wenn die Pflege regelmässig erbracht wird und wenn feststeht, dass diese Person ohne die entsprechenden Hilfeleistungen in einem Pflegeheim oder in einer Institution untergebracht werden müsste; der Gesundheitszustand der Person und die erbrachte Pflegeleistung müssen durch einen Arzt oder das Sozialmedizinische Zentrum bestätigt werden. Wird die Pflegeleistung zwecks Verbleibs zu Hause durch mehrere Personen erbracht, wird der Abzug unter ihnen aufgeteilt.
+- i) \* für freiwillig Pflegende 5'000 Franken. Der Abzug wird gewährt, wenn die Pflege regelmässig erbracht wird und wenn feststeht, dass diese Person ohne die entsprechenden Hilfeleistungen in einem Pflegeheim oder in einer Institution untergebracht werden müsste; der Gesundheitszustand der Person und die erbrachte Pflegeleistung müssen durch einen Arzt oder das Sozialmedizinische Zentrum bestätigt werden. Wird die Pflegeleistung zwecks Verbleibs zu Hause durch mehrere Personen erbracht, wird der Abzug unter ihnen aufgeteilt.
 
 <sup>2</sup> Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode (Art. 61) oder der Steuerpflicht festgesetzt. \*
 
@@ -550,17 +577,17 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 
 <sup>2</sup> Von 6300 Franken bis und mit 254'100 Franken wird der Steuerfuss nach dem durchschnittlichen Verhältnis berechnet. Restbeträge von weniger als 100 Franken fallen ausser Betracht. Eine dem Gesetz beigefügte Tabelle bestimmt in Abstufungen von 100 Franken den geschuldeten Steuerbetrag. \*
 
-<sup>3</sup> \*
+<sup>3</sup> Abzüge: \*
 
 - a) \* Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene oder ledige Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, ermässigt sich die Steuer um 35 Prozent, jedoch mindestens um 600 Franken und höchstens um 4'500 Franken. Der Grosse Rat kann diese Ermässigung auf maximal 6'000 Franken anheben. Steht das Kind unter der gemeinsamen elterlichen Sorge der getrennt besteuerten Eltern und wird der Sozialabzug für das Kind hälftig unter ihnen aufgeteilt (Art. 31 Abs. 1), hat jeder Elternteil Anspruch auf die Ermässigung von 35 Prozent, reduziert um die Hälfte, jedoch mindestens von 300 Franken und höchstens von 2'250 Franken.
-- b) \* Unter Vorbehalt des nachfolgenden Buchstabens wird den Steuerpflichtigen, die keinen Anspruch auf die Ermässigung laut Buchstabe a haben, ein Abzug vom steuerbaren Nettoeinkommen von 10'200 Franken gewährt. Dieser Abzug nimmt um jeweils 850 Franken für jede weiteren angebrochenen 1700 Franken ab, welche das steuerbare Nettoeinkommen von 10'200 Franken übersteigen. Der Abzug entfällt, sobald das steuerbare Nettoeinkommen 28'900 Franken überschreitet.
+- b) \* Unter Vorbehalt des Buchstabens c wird den Steuerpflichtigen, die keinen Anspruch auf die Ermässigung laut Buchstabe a haben, ein Abzug vom steuerbaren Nettoeinkommen von 20’000 Franken gewährt. Dieser Abzug nimmt um jeweils 2’000 Franken für jede weiteren angebrochenen 1’500 Franken ab, die das steuerbare Nettoeinkommen von 20’000 Franken übersteigen. Der Abzug entfällt, sobald das steuerbare Nettoeinkommen 33’500 Franken überschreitet.
 - c) Die unter den Buchstaben a und b vorgesehenen Abzüge werden nicht gewährt an Personen, die in freier Gemeinschaft zusammenleben.
 
 <sup>4</sup> Jedes Mal, wenn der Index der Konsumentenpreise um 3 Prozent steigt, werden die obigen Ansätze automatisch auf um 3 Prozent höhere Einkommen anwendbar. Wenn es die finanzielle Situation des Kantons erfordert, kann der Grosse Rat beschliessen, die Auswirkungen der kalten Progression nicht oder nur teilweise auszumerzen. Die Änderung von 3 Prozent wird basierend auf den letzten angepassten Steuersätzen berechnet. Massgebend ist der Stand des Indexes am 30. Juni des dem Beginn der Einschätzungsperiode vorangehenden Jahres. Die Veränderung des Indexes, die früher nicht berücksichtigt wurde, wird ebenfalls in Betracht gezogen. Eine Anpassung ist ausgeschlossen, wenn die Teuerung negativ ist. Die Anpassung, die nach einer negativen Teuerung erfolgt, wird basierend auf den letzten angepassten Steuersätzen berechnet. \*
 
 <sup>5</sup> Der Grosse Rat kann zu Beginn jeder Veranlagungsperiode die nachträgliche Ausmerzung der kalten Progression, die bisher nicht korrigiert wurde, beschliessen. \*
 
-<sup>6</sup> Der Steuerpflichtige, der infolge der gesetzlichen Abzüge von der Einkommenssteuer nicht erfasst wird, schuldet eine Mindeststeuer von 10 Franken. Artikel 167 bleibt vorbehalten.
+<sup>6</sup> Der Steuerpflichtige, der von der Einkommenssteuer nicht erfasst wird, schuldet eine Mindeststeuer von 10 Franken. Artikel 167 bleibt vorbehalten. \*
 
 ###### Art. 33 6.2. Kapitalabfindungen für wiederkehrende Leistungen
 
@@ -572,15 +599,15 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 
 <sup>1</sup> Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit wird die Steuer zu einem Steuersatz von 4.5 Prozent und ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge erhoben, vorausgesetzt dass der Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005 entrichtet. Damit sind die Einkommenssteuern von Kanton und Gemeinden abgegolten.
 
-<sup>2</sup> Artikel 108a gilt sinngemäss.
+<sup>2</sup> Artikel 108e Absatz 1 Buchstabe a gilt sinngemäss. \*
 
 <sup>3</sup> Der Schuldner der steuerbaren Leistung ist verpflichtet, die Steuern periodisch der zuständigen AHV-Ausgleichskasse abzuliefern.
 
 <sup>4</sup> Die AHV-Ausgleichskasse stellt dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den Steuerabzug aus. Sie überweist der zuständigen Steuerbehörde die einkassierten Steuern.
 
-<sup>5</sup> Das Recht auf eine Bezugsprovision nach Artikel 108a Absatz 4 wird auf die zuständige AHV-Ausgleichskasse übertragen.
+<sup>5</sup> Das Recht auf eine Bezugsprovision nach Artikel 108e Absatz 4 wird auf die zuständige AHV-Ausgleichskasse übertragen. \*
 
-<sup>6</sup> Der Staatsrat regelt die Einzelheiten unter Berücksichtigung von Artikel 108a.
+<sup>6</sup> Der Staatsrat regelt die Einzelheiten unter Berücksichtigung von Artikel 108e. \*
 
 ###### Art. 33b \* Kapitalleistungen aus Vorsorge
 
@@ -594,9 +621,9 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 
 ###### Art. 33c \* Lotteriegewinne
 
-<sup>1</sup> Gewinne aus Lotterien und lotterieähnlichen Veranstaltungen werden zu 50 Prozent der ordentlichen Tarife besteuert. Die Besteuerung erfolgt gesondert vom übrigen Einkommen in dem Steuerjahr, in dem die Gewinne zugeflossen sind.
+<sup>1</sup> Gewinne aus Lotterien und lotterieähnlichen Veranstaltungen werden zu 50 Prozent der ordentlichen Tarife besteuert. Die Besteuerung erfolgt gesondert vom übrigen Einkommen in dem Steuerjahr, in dem die Gewinne zugeflossen sind. \*
 
-<sup>2</sup> Der um die Einsätze, maximal jedoch in der Höhe von 5 Prozent des Bruttogewinnes reduzierte Gewinn wird nur besteuert, wenn er nach diesem Abzug jährlich mindestens. 5'000 Franken beträgt. Restbeträge unter 100 Franken werden für die Steuerberechnung nicht berücksichtigt. \*
+<sup>2</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Artikel 20 Absatz 1 Buchstaben i<sup>bis</sup> bis j steuerfrei sind, werden 5 Prozent, jedoch höchstens 5'000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Artikel 20 Absatz 1 Buchstaben i<sup>bis</sup> werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25'000 Franken, abgezogen. \*
 
 <sup>3</sup> Ein sich aus den übrigen Einkommensbestandteilen ergebender Verlust wird an den steuerbaren Lotteriegewinn des gleichen Steuerjahres angerechnet.
 
@@ -752,7 +779,7 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 <sup>1</sup> Zum unbeweglichen Vermögen gehören namentlich:
 
 - a) Grundstücke im Sinne von Artikel 655 ZGB unter Einschluss der Bestandteile (Art. 642 ZGB) und der mit ihnen verbundenen Nutzungsrechte, Grundlasten und Dienstbarkeiten (Art. 730 ff. ZGB);
-- b) der Produktion dienende Installationen und Maschinen;
+- b) \* …
 - c) Bauten, die aufgrund eines im Grundbuch eingetragenen unselbständigen Baurechts auf fremdem Boden errichtet worden sind;
 - d) im Grundbuch eingetragene Personaldienstbarkeiten;
 - e) Strom- und Gasleitungen sowie ähnliche andere Anlagen;
@@ -952,17 +979,18 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 
 ###### Art. 74 2.2. Wirtschaftliche Zugehörigkeit
 
-<sup>1</sup> Juristische Personen, welche im Kanton weder den Sitz noch die tatsächliche Verwaltung haben, sind kraft wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie:
+<sup>1</sup> Juristische Personen mit Sitz oder mit tatsächlicher Verwaltung ausserhalb des Kantons sind steuerpflichtig, wenn sie: \*
 
-- a) im Kanton Betriebsstätten unterhalten;
-- b) an geschäftlichen Betrieben im Kanton beteiligt sind;
-- c) an im Kanton gelegenen Grundstücken Eigentum oder dingliche oder diesen wirtschaftlich gleichzuachtende persönliche Nutzungsrechte haben.
+- a) \* Teilhaber an Geschäftsbetrieben im Kanton sind;
+- b) \* im Kanton Betriebsstätten unterhalten;
+- c) \* an Grundstücken im Kanton Eigentum, dingliche Rechte oder diesen wirtschaftlich gleichzuachtende persönliche Nutzungsrechte haben;
+- d) \* mit im Kanton gelegenen Grundstücken handeln.
 
-<sup>2</sup> Juristische Personen mit Sitz und tatsächlicher Verwaltung im Ausland sind ausserdem steuerpflichtig, soweit sie:
+<sup>2</sup> Juristische Personen mit Sitz oder tatsächlicher Verwaltung im Ausland sind ausserdem steuerpflichtig, wenn sie: \*
 
-- a) Gläubiger oder Nutzniesser von Forderungen sind, welche durch im Kanton gelegene Grundstücke mittels Grundpfand oder Faustpfand sichergestellt sind;
+- a) \* Gläubiger oder Nutzniesser von Forderungen sind, die durch Grund- oder Faustpfand auf Grundstücken im Kanton gesichert sind;
 - b) \* …
-- c) mit im Kanton gelegenen Grundstücken handeln oder solche vermitteln.
+- c) \* im Kanton gelegene Grundstücke vermitteln.
 
 <sup>3</sup> Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens ganz oder teilweise ausgeübt wird. Betriebsstätten sind insbesondere Zweigniederlassungen, Fabrikationsstätten, Werkstätten, Verkaufsstellen, ständige Vertretungen, Baustellen, Bergwerke und andere Stätten der Ausbeutung von Bodenschätzen.
 
@@ -1077,9 +1105,11 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 
 <sup>3</sup> Zwischen inländischen Kapitalgesellschaften und Genossenschaften, die nach dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit oder auf andere Weise unter einheitlicher Leitung einer Kapitalgesellschaft oder Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene Beteiligungen von mindestens 20 Prozent am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgebenden Werten übertragen werden. Vorbehalten bleibt die Übertragung auf eine Tochtergesellschaft im Sinne von Absatz 1 Buchstabe d.
 
+<sup>3<sup>bis</sup></sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung auf eine ausländische Konzerngesellschaft, wird für die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung die Besteuerung aufgeschoben. Der Steueraufschub entfällt, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. \*
+
 <sup>4</sup> Werden im Fall einer Übertragung nach Absatz 3 während der nachfolgenden fünf Jahre die übertragenen Vermögenswerte veräussert oder wird während dieser Zeit die einheitliche Leitung aufgegeben, so werden die übertragenen stillen Reserven im Verfahren nach den Artikeln 158 und 159 nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
 
-<sup>5</sup> Über stille Reserven, die im Rahmen einer Umstrukturierung (Art. 84 Abs. 1) oder einer Vermögensübertragung (Art. 84 Abs. 3) in eine Holding- oder Domizilgesellschaft überführt werden, wird steuerlich abgerechnet. Ausgenommen sind stille Reserven auf Beteiligungen (Art. 90) und auf Liegenschaften. Die stillen Reserven auf Beteiligungen werden durch Verfügung festgelegt und unterliegen der Besteuerung nach Artikel 92 Absatz 5. Die stillen Reserven auf Liegenschaften unterliegen der Besteuerung nach Artikel 92 Absätze 4 und 7.
+<sup>5</sup> … \*
 
 <sup>6</sup> Buchmässige Aufwertungen und Ausgleichsleistungen unterliegen der Besteuerung nach den allgemeinen Bestimmungen über die Ermittlung des Reingewinnes.
 
@@ -1115,12 +1145,82 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 
 <sup>3</sup> Die Absätze 1 und 2 gelten auch bei Verlegung des Sitzes oder der tatsächlichen Verwaltung innerhalb der Schweiz. \*
 
+###### Art. 88a \* Patente und vergleichbare Rechte: Begriffe
+
+<sup>1</sup> Als Patente gelten:
+
+- a) Patente nach dem Europäischen Patentübereinkommen vom 5.Oktober 1973 in seiner revidierten Fassung vom 29. November 2000 mit Benennung Schweiz;
+- b) Patente nach dem Patentgesetz vom 25. Juni 1954;
+- c) ausländische Patente, die den Patenten nach den Buchstaben a oder b entsprechen.
+
+<sup>2</sup> Als vergleichbare Rechte gelten:
+
+- a) ergänzende Schutzzertifikate nach dem Patentgesetz vom 25. Juni 1954 und deren Verlängerung;
+- b) Topographien, die nach dem Topographiengesetz vom 9. Oktober 1992 geschützt sind;
+- c) Pflanzensorten, die nach dem Sortenschutzgesetz vom 20. März 1975 geschützt sind;
+- d) Unterlagen, die nach dem Heilmittelgesetz vom 15. Dezember 2000 geschützt sind;
+- e) Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz vom 29. April 1998 ein Berichtschutz besteht;
+- f) ausländische Rechte, die den Rechten nach den Buchstaben a–e entsprechen.
+
+###### Art. 88b \* Patente und vergleichbare Rechte: Besteuerung
+
+<sup>1</sup> Der Reingewinn aus Patenten und vergleichbaren Rechten wird auf Antrag der steuerpflichtigen Person im Verhältnis des qualifizierenden Forschungs-und Entwicklungsaufwands zum gesamten Forschungs- und Entwicklungsaufwand pro Patent oder vergleichbares Recht (Nexusquotient) mit einer Ermässigung von 90 Prozent in die Berechnung des steuerbaren Reingewinns einbezogen.
+
+<sup>2</sup> Der Reingewinn aus Patenten und vergleichbaren Rechten, die in Produkten enthalten sind, ermittelt sich, indem der Reingewinn aus diesen Produkten jeweils um 6 Prozent der diesen Produkten zugewiesenen Kosten sowie um das Markenentgelt vermindert wird.
+
+<sup>3</sup> Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals ermässigt besteuert, so werden der in vergangenen Steuerperioden bereits berücksichtigte Forschungs- und Entwicklungsaufwand sowie ein allfälliger Abzug nach Artikel 88e zum steuerbaren Reingewinn hinzugerechnet. Im Umfang des hinzugerechneten Betrags ist eine versteuerte stille Reserve zu bilden. Auf Antrag der Gesellschaft können die stillen Reserven innert 5 Jahren ab Beginn der ermässigten Besteuerung besteuert werden. Der kantonale und kommunale Steuersatz beträgt jeweils 2 Prozent.
+
+<sup>4</sup> Der Bundesrat erlässt weiterführende Bestimmungen, insbesondere:
+
+- a) zur Berechnung des ermässigt steuerbaren Reingewinns aus Patenten und vergleichbaren Rechten, namentlich zum Nexusquotienten;
+- b) zur Anwendung der Regelung auf Produkte, die nur geringe Abweichungen voneinander aufweisen und denen dieselben Patente und vergleichbaren Rechte zugrunde liegen;
+- c) zu den Dokumentationspflichten;
+- d) zum Beginn und Ende der ermässigten Besteuerung, und
+- e) zur Behandlung der Verluste aus Patenten und vergleichbaren Rechten.
+
+###### Art. 88c \* Berechnung des Reingewinnes. Aufdeckung stiller Reserven bei Beginn der Steuerpflicht
+
+<sup>1</sup> Deckt die steuerpflichtige Person bei Beginn der Steuerpflicht stille Reserven einschliesslich des selbst geschaffenen Mehrwerts auf, so unterliegen diese nicht der Gewinnsteuer. Nicht aufgedeckt werden dürfen stille Reserven einer Kapitalgesellschaft oder Genossenschaft aus Beteiligungen von mindestens 10 Prozent am Grund- oder Stammkapital oder am Gewinn und an den Reserven einer anderen Gesellschaft.
+
+<sup>2</sup> Als Beginn der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrieben, Teilbetrieben oder Funktionen aus dem Ausland in einen inländischen Geschäftsbetrieb oder in eine inländische Betriebsstätte, das Ende einer Steuerbefreiung nach Artikel 79 Absatz 1 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung in die Schweiz.
+
+<sup>3</sup> Die aufgedeckten stillen Reserven sind jährlich zum Satz abzuschreiben, der für Abschreibungen auf den betreffenden Vermögenswerten steuerlich angewendet wird.
+
+<sup>4</sup> Der aufgedeckte selbst geschaffene Mehrwert ist innert zehn Jahren abzuschreiben.
+
+###### Art. 88d \* Besteuerung stiller Reserven am Ende der Steuerpflicht
+
+<sup>1</sup> Endet die Steuerpflicht, werden die zu diesem Zeitpunkt vorhandenen, nicht versteuerten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts besteuert.
+
+<sup>2</sup> Als Ende der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrieben, Teilbetrieben oder Funktionen aus dem Inland in einen ausländischen Geschäftsbetrieb oder in eine ausländische Betriebsstätte, der Übergang zu einer Steuerbefreiung nach Artikel 79 Absatz 1 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung ins Ausland.
+
+###### Art. 88e \* Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
+
+<sup>1</sup> Auf Antrag kann der Steuerpflichtige Forschungs- und Entwicklungsaufwand, welcher der steuerpflichtigen Person direkt oder durch Dritte im Inland indirekt entstanden ist, um höchstens 50 Prozent über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand hinaus als Abzug geltend machen.
+
+<sup>2</sup> Als Forschung und Entwicklung gelten die wissenschaftliche Forschung und die wissenschaftsbasierte Innovation nach Artikel 2 des Bundesgesetzes über die Förderung der Forschung und Innovation.
+
+<sup>3</sup> Ein erhöhter Abzug ist zulässig auf:
+
+- a) dem direkt zurechenbaren Personalaufwand für Forschung und Entwicklung, zuzüglich eines Zuschlags von 35 Prozent dieses Personalaufwands, höchstens aber bis zum gesamten Aufwand der steuerpflichtigen Person;
+- b) 80 Prozent des Aufwands für durch Dritte in Rechnung gestellte Forschung und Entwicklung.
+
+<sup>4</sup> Ist der Auftraggeber der Forschung und Entwicklung abzugsberechtigt, so steht dem Auftragnehmer dafür kein Abzug zu.
+
+###### Art. 88f \* Entlastungsbegrenzung
+
+<sup>1</sup> Die gesamte steuerliche Ermässigung nach den Artikeln 88b Absätze 1 und 2, 88e und T1-2 darf nicht höher sein als 50 Prozent des steuerbaren Gewinns vor Verlustverrechnung, wobei der Nettobeteiligungsertrag nach den Artikel 90 und 91 ausgeklammert wird, und vor Abzug der vorgenommenen Ermässigungen.
+
+<sup>2</sup> Es dürfen weder aus den einzelnen Ermässigungen noch aus der gesamten steuerlichen Ermässigung Verlustvorträge resultieren.
+
 ###### Art. 89 2. Steuerberechnung 2.1. Kapitalgesellschaften und Genossenschaften
 
 <sup>1</sup> Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften wird ratenweise gemäss folgenden Ansätzen erhoben: \*
 
-- a) 3 Prozent für die ersten 150'000 Franken;
-- b) 9.5 Prozent ab 150'001 Franken.
+- a) \* 2,25 Prozent für die ersten 250'000 Franken;
+- b) \* 5,2 Prozent ab 250'001 Franken.
+
+Die Steuer kann jedoch vor den in den Artikeln 88b, 88e und T1-2 vorgesehenen Abzügen nicht weniger als 2,25 Prozent betragen.
 
 <sup>2</sup> … \*
 
@@ -1154,38 +1254,11 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 
 <sup>5</sup> Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Reingewinnes oder zu einer Kürzung der Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen in kausalem Zusammenhang stehen. \*
 
-###### Art. 92 2.3. Holdinggesellschaften \*
+###### Art. 92 \* … \*
 
-<sup>1</sup> Kapitalgesellschaften und Genossenschaften, deren statutarischer Zweck zur Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und die in der Schweiz keine andere Geschäftstätigkeit ausüben, entrichten unter Vorbehalt von Absatz 4 keine Gewinnsteuer. \*
+###### Art. 92a \* …
 
-<sup>2</sup> Eine Kapitalgesellschaft oder Genossenschaft befasst sich zur Hauptsache mit der Verwaltung von Beteiligungen, wenn und solange diese Beteiligungen oder die Erträge aus ihnen mindestens zwei Drittel der gesamten Aktiven oder Erträge ausmachen. Mittelfristige und langfristige Darlehen an verbundene Gesellschaften werden den Beteiligungen und die sich daraus ergebenden Zinsen den Beteiligungserträgen gleichgestellt. \*
-
-<sup>3</sup> Für die Abgrenzung der Erträge aus Beteiligungen von den übrigen Erträgen gilt Artikel 91.
-
-<sup>4</sup> Erträge und Gewinne aus Grundeigentum im Kanton Wallis, das sich im Eigentum dieser Gesellschaften befindet, unterliegen der Gewinnsteuer. Dabei ist der geschäftsmässig begründete Aufwand (Unterhalts-, Betriebs- und Verwaltungsaufwand des Grundeigentums sowie die Schuldzinsen einer üblichen hypothekarischen Belastung) zu berücksichtigen. \*
-
-<sup>5</sup> Innert zehn Jahren realisierte stille Reserven, deren Besteuerung bei der Umstrukturierung einer ordentlich besteuerten juristischen Person (Art. 84 Abs. 1) aufgeschoben wurde (Art. 84 Abs. 5) oder beim Übertrag von Vermögenswerten (Art. 84 Abs. 3), unterliegen der Gewinnsteuer, jedoch höchstens im Ausmass des tatsächlich realisierten oder verbuchten Gewinnes. Bei Kapital- und Aufwertungsgewinnen auf Beteiligungen im Sinne von Artikel 91 Absatz 4 erfolgt die Besteuerung nur im Umfang von früher steuerwirksam vorgenommenen Abschreibungen. \*
-
-<sup>6</sup> Juristische Personen, die im Kanton nur ihren Sitz haben und weder Einnahmen aus Tätigkeit mit Kundschaft in der Schweiz erzielen noch in der Schweiz Ware einkaufen, sind von der Entrichtung der Steuer auf den Reingewinn befreit. \*
-
-<sup>7</sup> Für den Besitz von Grundeigentum dieser Gesellschaften gilt Absatz 4. \*
-
-<sup>8</sup> Juristische Personen, die gemäss Absatz 5 besteuert werden und quellenbesteuerte Einnahmen aus Staaten erhalten, mit denen die Schweiz Staatsverträ-ge abgeschlossen hat, entrichten, sofern sie Vergünstigungen der Doppelbesteuerungsabkommen beanspruchen wollen, auf dem Reingewinn dieser Erträge die Reingewinnsteuer nach Artikel 89. \*
-
-###### Art. 92a \* 2.4. Domizilgesellschaften und gemischte Gesellschaften
-
-<sup>1</sup> Kapitalgesellschaften, Genossenschaften und Stiftungen, die in der Schweiz eine Verwaltungstätigkeit ausüben, entrichten die Gewinnsteuer wie folgt:
-
-- a) Erträge aus Beteiligungen im Sinne der Artikel 90 und 91 sowie Kapital- und Aufwertungsgewinne auf solche Beteiligungen sind steuerfrei;
-- b) die übrigen Einkünfte aus der Schweiz werden ordentlich besteuert;
-- c) die übrigen Einkünfte aus dem Ausland werden nach der Bedeutung der Verwaltungstätigkeit in der Schweiz ordentlich besteuert;
-- d) der geschäftsmässig begründete Aufwand, der mit bestimmten Erträgen und Einkünften in wirtschaftlichem Zusammenhang steht, wird vorher abgezogen. Verluste auf Beteiligungen im Sinne von Buchstabe a können nur mit Erträgen gemäss Buchstabe a verrechnet werden.
-
-<sup>2</sup> Kapitalgesellschaften und Genossenschaften, deren Geschäftstätigkeit überwiegend auslandsbezogen ist und die in der Schweiz nur eine untergeordnete Geschäftstätigkeit ausüben, entrichten die Gewinnsteuer gemäss Absatz 1. Die übrigen Einkünfte aus dem Ausland gemäss Absatz 1 Buchstabe c werden nach Bedeutung der Geschäftstätigkeit in der Schweiz besteuert.
-
-###### Art. 92b \* 2.5. Doppelbesteuerungsabkommen
-
-<sup>1</sup> Von der Ermässigung der Gewinnsteuer nach den Artikeln 92 und 92a sind Einkünfte und Erträge ausgeschlossen, wenn hierfür eine Entlastung von ausländischen Quellensteuern beansprucht wird und das Doppelbesteuerungsabkommen die ordentliche Besteuerung vorsieht.
+###### Art. 92b \* …
 
 ###### Art. 93 2.6. Vereine, Stiftungen und übrige juristische Personen
 
@@ -1213,11 +1286,7 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 
 <sup>2</sup> … \*
 
-###### Art. 97 c) Holdinggesellschaften
-
-<sup>1</sup> Das steuerbare Eigenkapital der Holdinggesellschaften im Sinne von Artikel 92 besteht aus dem einbezahlten Grund- oder Stammkapital, den offenen Reserven und jenem Teil der stillen Reserven, der im Fall der Gewinnbesteuerung aus versteuertem Gewinn gebildet worden wäre.
-
-<sup>2</sup> Artikel 96 ist sinngemäss anwendbar.
+###### Art. 97 \* …
 
 ###### Art. 98 1.3. Vereine, Stiftungen und übrige juristische Personen
 
@@ -1236,19 +1305,19 @@ Die Steuer beträgt mindestens 200 Franken.
 
 <sup>2</sup> Der Grosse Rat kann die in Absatz 1 vorgesehenen Steuersätze um maximal 0.5 Promille abändern. \*
 
-<sup>3</sup> Für die in Artikel 92 erwähnten Gesellschaften beträgt die Steuer 0.1 Promille des steuerbaren Eigenkapitals, mindestens aber 200 Franken. \*
+<sup>3</sup> Eigenkapital, das auf Beteiligungsrechte nach Artikel 90, auf Patente und vergleichbare Rechte nach Artikel 88a sowie auf Darlehen an Konzerngesellschaften entfällt, wird um 90 Prozent reduziert. \*
 
 ###### Art. 100 2.2. Vereine, Stiftungen und übrige juristische Personen
 
 <sup>1</sup> Die Kapitalsteuer des Kantons, der Munizipalgemeinden, der Burgerschaften, der Vereine, Stiftungen und übrigen juristischen Personen wird nach dem für die Vermögenssteuer der natürlichen Personen massgebenden Satz berechnet.
 
-<sup>2</sup> Eigenkapital unter 10 000 Franken wird nicht besteuert.
+<sup>2</sup> Eigenkapital unter 100'000 Franken wird nicht besteuert. \*
 
 ### 1.2.4 Grundstücksteuer
 
 ###### Art. 101 Gegenstand
 
-<sup>1</sup> Die Grundstücksteuer der juristischen Personen wird auf dem Steuerwert der Grundstücke ohne Abzug von Schulden erhoben. Als Grundstücke im Sinne dieser Bestimmung gelten auch Strom- und Gasleitungen sowie ähnliche Anlagen. Artikel 54 wird analog angewendet. \*
+<sup>1</sup> Die Grundstücksteuer der juristischen Personen wird auf dem Steuerwert der Grundstücke ohne Abzug von Schulden erhoben. Artikel 54 gilt sinngemäss. \*
 
 <sup>2</sup> Der Ansatz der Grundstücksteuer beträgt 0.8 Promille. \*
 
@@ -1270,7 +1339,7 @@ Die Steuer beträgt mindestens 200 Franken.
 
 ###### Art. 104 3. Steuersatz
 
-<sup>1</sup> Auf die Bruttoeinnahmen des Detailhandels wird die Steuer zum Ansatz von 2 Promille erhoben. Auf alle übrigen Einnahmen beträgt der Ansatz 0.5 Promille.
+<sup>1</sup> Auf die Bruttoeinnahmen des Detailhandels wird die Steuer zum Ansatz von 1,2 Promille erhoben. Auf alle übrigen Einnahmen beträgt der Ansatz 0,3 Promille. \*
 
 ### 1.2.6 Zeitliche Bemessung
 
@@ -1605,9 +1674,7 @@ Das Finanzdepartement überprüft periodisch diese Beträge unter Berücksichtig
 
 <sup>4</sup> Zustellungen an Ehegatten, die in gerichtlich oder tatsächlich getrennter Ehe leben, erfolgen an jeden Ehegatten gesondert. \*
 
-###### Art. 127 2.5. Notwendige Vertretung
-
-<sup>1</sup> Die Steuerbehörden können verlangen, dass Steuerpflichtige mit Wohnsitz oder Sitz im Ausland einen Vertreter in der Schweiz bezeichnen.
+###### Art. 127 \* …
 
 ###### Art. 128 3. Fristen
 
@@ -1685,9 +1752,15 @@ Das Finanzdepartement überprüft periodisch diese Beträge unter Berücksichtig
 
 <sup>3</sup> Die Art und Weise der Führung und der Aufbewahrung dieser Unterlagen richtet sich nach den Artikeln 957 bis 958f des Obligationenrechts. \*
 
+<sup>4</sup> Zudem haben Kapitalgesellschaften und Genossenschaften das ihrer Veranlagung zur Gewinnsteuer dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Reserven aus Kapitaleinlagen nach Artikel 16b, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt. \*
+
 ###### Art. 134 c) Weitere Obliegenheiten
 
 <sup>1</sup> Im Veranlagungs- und Einspracheverfahren hat der Steuerpflichtige der Veranlagungsbehörde alle Unterlagen und Auskünfte zu geben, die für seine Besteuerung notwendig sind.
+
+###### Art. 134a \* d) Notwendige Vertretung
+
+<sup>1</sup> Die Steuerbehörden können verlangen, dass Steuerpflichtige mit Wohnsitz oder Sitz im Ausland einen Vertreter in der Schweiz bezeichnen.
 
 ###### Art. 135 1.3. Unterlagen
 
@@ -1695,7 +1768,7 @@ Das Finanzdepartement überprüft periodisch diese Beträge unter Berücksichtig
 
 <sup>2</sup> Unterlässt es der Steuerpflichtige, trotz Mahnung, die Bescheinigungen gemäss Absatz 1 beizubringen, so ist die Veranlagungsbehörde befugt, die Bescheinigungen vom Dritten einzufordern. Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
 
-<sup>3</sup> Die Arbeitgeber können dazu verhalten werden, der Veranlagungsbehörde die Lohnausweise ihres Personals abzugeben.
+<sup>3</sup> Die Arbeitgeber können dazu angehalten werden, der Veranlagungsbehörde die Lohnausweise ihres Personals abzugeben. \*
 
 ###### Art. 136 1.4. Meldepflicht Dritter
 
@@ -2200,7 +2273,7 @@ Das Finanzdepartement überprüft periodisch diese Beträge unter Berücksichtig
 
 ###### Art. 177 2. Kopfsteuer
 
-<sup>1</sup> Die Gemeinde erhebt von jeder mündigen natürlichen Person, die ihren Wohnsitz in der Gemeinde hat, eine der Wohndauer entsprechende Kopfsteuer von Franken 12 bis Franken 24.
+<sup>1</sup> Die Gemeinde erhebt von jeder mündigen natürlichen Person, die ihren Wohnsitz in der Gemeinde hat, eine der Wohndauer entsprechende Kopfsteuer von 12 bis 24 Franken pro Jahr. \*
 
 <sup>2</sup> Von der Kopfsteuer sind befreit:
 
@@ -2240,11 +2313,11 @@ Das Finanzdepartement überprüft periodisch diese Beträge unter Berücksichtig
 
 <sup>2</sup> Von Franken 5000 bis und mit Franken 200'000 wird der Steuersatz durch Interpolation berechnet. Beträge unter Franken 100 fallen ausser Betracht. Eine dem Gesetz beigefügte Tabelle bestimmt in Abstufungen von Franken 100 den Betrag der geschuldeten Steuer. \*
 
-<sup>3</sup> \*
+<sup>3</sup> Abzüge: \*
 
-- a) a) Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene oder ledige Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, ermässigt sich die Steuer um 35 Prozent, jedoch mindestens um 600 Franken und höchstens um 4'500 Franken. Der Grosse Rat kann das Maximum auf 6'000 Franken anheben. Steht das Kind unter der gemeinsamen elterlichen Sorge der getrennt besteuerten Eltern und wird der Sozialabzug für das Kind hälftig unter ihnen aufgeteilt (Art. 31 Abs. 1), hat jeder Elternteil Anspruch auf die Ermässigung von 35 Prozent, reduziert um die Hälfte, jedoch mindestens von 300 Franken und höchstens von 2'250 Franken.
-- b) Unter Vorbehalt des nachfolgenden Buchstabens wird den Steuerpflichtigen, die keinen Anspruch auf die Ermässigung laut Buchstabe a haben, ein Abzug vom steuerbaren Nettoeinkommen von 10'200 Franken gewährt. Dieser Abzug nimmt um jeweils 850 Franken für jede weiteren angebrochenen 1'700 Franken ab, welche das steuerbare Nettoeinkommen von 10'200 Franken übersteigen. Der Abzug entfällt, sobald das steuerbare Nettoeinkommen 28'900 Franken überschreitet.
-- c) Die unter den Buchstaben a und b vorgesehenen Abzüge werden nicht gewährt an Personen, die in freier Gemeinschaft zusammenleben.
+- a) \* für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene oder ledige Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, ermässigt sich die Steuer um 35 Prozent, jedoch mindestens um 600 Franken und höchstens um 4'500 Franken. Der Grosse Rat kann das Maximum auf 6'000 Franken anheben. Steht das Kind unter der gemeinsamen elterlichen Sorge der getrennt besteuerten Eltern und wird der Sozialabzug für das Kind hälftig unter ihnen aufgeteilt (Art. 31 Abs. 1), hat jeder Elternteil Anspruch auf die Ermässigung von 35 Prozent, reduziert um die Hälfte, jedoch mindestens von 300 Franken und höchstens von 2'250 Franken;
+- b) \* unter Vorbehalt des Buchstabens c wird den Steuerpflichtigen, die keinen Anspruch auf die Ermässigung laut Buchstabe a haben, ein Abzug vom steuerbaren Nettoeinkommen von 20’000 Franken gewährt. Dieser Abzug nimmt um jeweils 2’000 Franken für jede weiteren angebrochenen 1’500 Franken ab, die das steuerbare Nettoeinkommen von 20’000 Franken übersteigen. Der Abzug entfällt, sobald das steuerbare Nettoeinkommen 33’500 Franken überschreitet;
+- c) \* die unter den Buchstaben a und b vorgesehenen Abzüge werden nicht gewährt an Personen, die in freier Gemeinschaft zusammenleben.
 
 <sup>4</sup> Die Gemeinden wenden auf die vorstehenden Grundansätze einen Koeffizienten von 1 bis 1.5 an.
 
@@ -2260,15 +2333,26 @@ Wenn es die finanzielle Situation der Gemeinde erfordert, kann die Urversammlung
 
 <sup>2</sup> Die Bestimmungen des Absatzes 4 im vorhergehenden Artikel sind sinngemäss anwendbar.
 
-###### Art. 180 5. Ansätze für die juristischen Personen
+###### Art. 180 5. Steuersätze der Mindest- und Kapitalsteuer von juristischen Personen \*
 
-<sup>1</sup> Die Ansätze für die Steuer auf das Kapital und auf den Gewinn sowie gegebenenfalls für die Mindeststeuer (Art. 102 bis 104) sind dieselben wie für die Kantonssteuern. \*
+<sup>1</sup> Die Steuersätze der Kapitalsteuer von juristischen Personen und der Mindeststeuer (Art. 104) sind dieselben wie für die Kantonssteuern. \*
 
 <sup>2</sup> Die Mindeststeuer auf das Kapital von 200 Franken gemäss Artikel 99 gilt nicht für die Gemeindesteuern. \*
 
+###### Art. 180a \* Gewinnsteuersätze von juristischen Personen
+
+<sup>1</sup> Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften wird ratenweise gemäss folgenden Ansätzen erhoben:
+
+- a) 2,75 Prozent für die ersten 250'000 Franken;
+- b) 6,75 Prozent ab 250'001 Franken.
+
+Die Steuer kann jedoch vor den in den Artikeln 88b, 88e und T2-1 vorgesehenen Abzügen nicht weniger als 2,75 Prozent betragen.
+
 ###### Art. 181 \* 6. Grundstücksteuer Gegenstand und Berechnung
 
-<sup>1</sup> Die Gemeinde erhebt alljährlich eine Grundstücksteuer auf alle in ihrem Gebiet gelegenen Grundstücke, berechnet auf den Steuerwert per 31. Dezember, ohne Abzug von Schulden zum Ansatz von 1 Promille für die natürlichen Personen und 1.25 Promille für die juristischen Personen. \*
+<sup>1</sup> Die Gemeinde erhebt alljährlich eine Grundstücksteuer auf alle in ihrem Gebiet gelegenen Grundstücke, berechnet auf den Steuerwert per 31. Dezember, ohne Abzug von Schulden zum Ansatz von 1 Promille für natürliche Personen und 1,25 Promille für juristische Personen. Es sind namentlich die in Artikel 54 aufgezählten Vermögensbestandteile und die der Produktion dienenden Installationen und Maschinen der kommunalen Grundstücksteuer unterstellt. \*
+
+<sup>1<sup>bis</sup></sup> Ab 10 Jahren nach der Inkraftsetzung des vorliegenden Gesetzes werden die Produktionsanlagen und -maschinen von der kommunalen Grundstücksteuer befreit. \*
 
 <sup>2</sup> Für Nichtwohnsässige wird eine Minimal-Grundstücksteuer von Franken 25 erhoben. \*
 
@@ -2504,7 +2588,7 @@ wird mit Busse bestraft. \*
 
 <sup>4</sup> Der Einspracheentscheid unterliegt der Beschwerde an die kantonale Steuerrekurskommission. \*
 
-<sup>5</sup> Das Strafverfahren richtet sich nach den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege. \*
+<sup>5</sup> Die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und das Rekursverfahren gelten sinngemäss. \*
 
 ###### Art. 209 b) Bei Steuerhinterziehung
 
@@ -2514,14 +2598,19 @@ wird mit Busse bestraft. \*
 
 <sup>3</sup> Die Kosten besonderer Untersuchungsmassnahmen (Buchprüfung, Gutachten Sachverständiger usw.) sind in der Regel demjenigen aufzuerlegen, der wegen Hinterziehung bestraft wird; sie können ihm auch bei Einstellung der Untersuchung auferlegt werden, wenn er die Strafverfolgung durch schuldhaftes Verhalten verursacht oder die Untersuchung wesentlich erschwert oder verzögert hat.
 
-###### Art. 210 \* 1.6. Verjährung
+###### Art. 210 \* 1.6. Verjährung der Strafverfolgung \*
 
-<sup>1</sup> Die Strafverfolgung verjährt:
+<sup>1</sup> Die Strafverfolgung wegen Verletzung von Verfahrenspflichten verjährt 3 Jahre und diejenige wegen versuchter Steuerhinterziehung 6 Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt oder die Steuern zu hinterziehen versucht wurden. \*
 
-- a) bei Verletzung von Verfahrenspflichten zwei Jahre und bei versuchter Steuerhinterziehung vier Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt oder die versuchte Steuerhinterziehung begangen wurde;
-- b) bei vollendeter Steuerhinterziehung zehn Jahre nach dem Ablauf der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte, oder zehn Jahre nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahren verheimlicht oder beiseite geschafft wurden.
+- a) \* …
+- b) \* …
 
-<sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber einer der in Artikel 207 genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie gegenüber diesen anderen Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer hinausgeschoben werden.
+<sup>2</sup> Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt 10 Jahre nach Ablauf: \*
+
+- a) \* der Steuerperiode, für welche die steuerpflichtige Person nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte (Art. 203 Abs. 1);
+- b) \* des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde (Art. 203 Abs. 1) oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseitegeschafft wurden (Art. 205a Abs. 1 bis 3).
+
+<sup>3</sup> Die Verjährung tritt nicht mehr ein, wenn die zuständige kantonale Behörde (Art. 219 Abs. 3) vor Ablauf der Verjährungsfrist eine Verfügung erlassen hat. \*
 
 ###### Art. 211 1.7. Bezug und Verjährung der Bussen und Kosten
 
@@ -2529,9 +2618,9 @@ wird mit Busse bestraft. \*
 
 <sup>2</sup> Im Übrigen finden beim Bezug der wegen Übertretungen ausgestellten Bussen und Kosten die Artikel 163 Absatz 1, 170 bis 174 und hinsichtlich ihrer Verjährung Artikel 130 sinngemäss Anwendung.
 
-###### Art. 212 2. Vergehen 2.1. Steuerbetrug
+###### Art. 212 2. Steuervergehen 2.1. Steuerbetrug \*
 
-<sup>1</sup> Wer zum Zwecke einer Steuerhinterziehung im Sinne der Artikel 203 bis 205 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Gefängnis oder mit Busse bis zu 30'000 Franken bestraft. \*
+<sup>1</sup> Wer zum Zweck der Steuerhinterziehung gefälschte, verfälschte oder inhaltlich unwahre Urkunden zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu 3 Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10'000 Franken verbunden werden. \*
 
 <sup>2</sup> … \*
 
@@ -2539,11 +2628,11 @@ wird mit Busse bestraft. \*
 
 <sup>4</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches sind anwendbar, soweit keine anderen gesetzlichen Vorschriften bestehen. \*
 
-<sup>5</sup> Liegt eine Selbstanzeige im Sinne der Artikel 203 Absatz 3 oder 206a Absatz 1 wegen Steuerhinterziehung vor, wird von einer Strafverfolgung wegen allen anderen Straftaten, die zum Zweck der Steuerhinterziehung begangen wurden, abgesehen. Diese Bestimmung ist auch in den Fällen nach den Artikeln 205 Absatz 3 und 206bis Absätze 3 und 4 anwendbar. \*
+<sup>5</sup> Liegt eine Selbstanzeige im Sinne von Artikel 203 Absatz 3 oder 206a Absatz 1 wegen Steuerhinterziehung vor, wird von einer Strafverfolgung wegen allen anderen Straftaten, die zum Zweck der Steuerhinterziehung begangen wurden, abgesehen. Diese Bestimmung ist auch in den Fällen nach den Artikeln 205 Absatz 3 und 206a Absätze 3 und 4 anwendbar. \*
 
 ###### Art. 213 2.2. Veruntreuung von Quellensteuern
 
-<sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines anderen Nutzen verwendet, wird mit Gefängnis oder mit Busse bis zu 30'000 Franken bestraft. \*
+<sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines anderen Nutzens verwendet, wird mit Freiheitsstrafe bis zu 3 Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10'000 Franken verbunden werden. \*
 
 <sup>2</sup> Liegt eine straflose Selbstanzeige wegen Veruntreuung von Quellensteuern vor, wird von einer Strafverfolgung wegen allen anderen Straftaten abgesehen, die zum Zweck der Veruntreuung von Quellensteuern begangen wurden. Diese Bestimmung ist auch in den Fällen nach den Artikeln 205 Absatz 3 und 206a Absätze 3 und 4 anwendbar. \*
 
@@ -2551,15 +2640,15 @@ wird mit Busse bestraft. \*
 
 <sup>1</sup> Vermutet die Steuerbehörde, es sei ein Vergehen nach den Artikeln 212 und 213 begangen worden, so erstattet sie der für die Verfolgung des Steuervergehens zuständigen Behörde Anzeige. \*
 
-<sup>2</sup> Das Verfahren richtet sich nach den Vorschriften des Strafprozessrechtes. \*
+<sup>2</sup> Das Verfahren richtet sich nach den Vorschriften der Strafprozessordnung (StPO). \*
 
-<sup>3</sup> Wird der Täter zu einer Freiheitsstrafe verurteilt, kann gegen das letztinstanzliche kantonale Urteil Nichtigkeitsbeschwerde nach Artikel 268 des Bundesgesetzes über die Bundesstrafrechtspflege erhoben werden. \*
+<sup>3</sup> Wird der Täter zu einer Freiheitsstrafe verurteilt, so kann gegen das letztinstanzliche kantonale Urteil Beschwerde in Strafsachen beim Bundesgericht nach den Artikeln 78 bis 81 des Bundesgerichtsgesetzes vom 17. Juni 2005 erhoben werden. \*
 
-###### Art. 214a \* Verjährung
+###### Art. 214a \* Verjährung der Strafverfolgung \*
 
-<sup>1</sup> Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von zehn Jahren, seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat.
+<sup>1</sup> Die Strafverfolgung der Steuervergehen verjährt 15 Jahre, nachdem der Täter die letzte strafbare Tätigkeit ausgeführt hat. \*
 
-<sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt gegenüber jeder dieser Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben werden.
+<sup>2</sup> Die Verjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist. \*
 
 ###### Art. 215 3. Anwendung des Schweizerischen Strafgesetzbuchs
 
@@ -2594,9 +2683,9 @@ wird mit Busse bestraft. \*
 
 <sup>2</sup> Für selbständige Steuerpflichtige: Die Veranlagungsbehörden für die Einkommens-, Vermögens- und Grundstücksteuer sind die kommunalen Steuerkommissionen oder, auf Delegation der betroffenen Gemeinde hin, die kantonale Steuerverwaltung. Diese Kommissionen setzen sich aus einem Vertreter der kantonalen Steuerverwaltung, der den Vorsitz hat, und zwei Vertretern der betroffenen Gemeinde zusammen.
 
-Die Einsprachebehörde für die Einkommenssteuer ist die kantonale Steuerkommission für die natürlichen Personen. Diese Kommission setzt sich aus einem Vertreter der kantonalen Steuerverwaltung, der den Vorsitz hat, aus zwei Mitgliedern und zwei Stellvertretern, welche vom Staatsrat für vier Jahre ernannt werden, zusammen.
+Die Einsprachebehörde für die Einkommens-, Vermögens- und Grundstückssteuer ist die kantonale Steuerkommission für die natürlichen Personen. Diese Kommission setzt sich aus einem Vertreter der kantonalen Steuerverwaltung, der den Vorsitz hat, aus zwei Mitgliedern und zwei Stellvertretern, welche vom Staatsrat für 4 Jahre ernannt werden, zusammen.
 
-Im Fall der zeitweisen Abwesenheit eines Mitglieds können die Kommissionen weiter amten. Sie können sich von Experten verbeiständen lassen. \*
+Im Fall der zeitweisen Abwesenheit eines Mitglieds können die Kommissionen weiter amten. Sie können Experten beziehen. \*
 
 <sup>3</sup> Für juristische Personen: Die Veranlagungs- und Einsprachebehörde ist die kantonale Steuerkommission für die juristischen Personen. Diese setzt sich zusammen aus einem Beamten der kantonalen Steuerverwaltung, der den Vorsitz hat, sowie aus zwei Mitgliedern und zwei Stellvertretern, die vom Staatsrat für vier Jahre ernannt werden.
 
@@ -2777,6 +2866,8 @@ Die Kommission kann sich von Experten verbeiständen lassen. Sie hört die Gemei
 
 <sup>4</sup> Der Staatsrat erhebt für jeden Entscheid betreffend Steuerbefreiung eine Siegelgebühr von 100 Franken bis 10'000 Franken. \*
 
+<sup>5</sup> Um die Forschung und die Entwicklung zu fördern, können innovative Unternehmen, insbesondere aus dem Umfeld von im Kanton Wallis ansässigen Hochschulen, im ersten Jahr, in dem sie einen steuerbaren Gewinn erzielen, sowie in den 4 folgenden Jahren, jedoch höchstens innerhalb von 10 Jahren nach ihrer Gründung, vollumfänglich von der Steuerpflicht befreit werden. \*
+
 # 7 Übergangs- und Aufhebungsbestimmungen
 
 ###### Art. 239 1. Übergangsbestimmungen a) für juristische Personen
@@ -2934,6 +3025,46 @@ Die Kommission kann sich von Experten verbeiständen lassen. Sie hört die Gemei
 ###### Art. 252 \*
 
 <sup>1</sup> Die Artikel 244 bis 251 kommen für die direkte Bundessteuer analog zur Anwendung.
+
+# T1 Übergangsbestimmungen der Änderung vom 12.03.2020 \*
+
+###### Art. T1-1 \* Übergangsbestimmung zur Anpassung an die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches
+
+<sup>1</sup> Für die Beurteilung von Steuerübertretungen und Steuervergehen (Art. 210, 212 und 213), die in Steuerperioden vor dem 1. Januar 2017 begangen wurden, ist das neue Verjährungsrecht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
+
+###### Art. T1-2 \* Übergangsbestimmung zur Einführung des STAF
+
+<sup>1</sup> Werden juristische Personen unter dem bisherigen Recht nach den Artikeln 92 und 92a besteuert, so werden die bei Inkrafttreten der Änderung bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, soweit diese bisher nicht steuerbar gewesen wären, im Falle ihrer Realisation innert den nächsten 5 Jahren gesondert besteuert. Der kantonale und kommunale Steuersatz beträgt jeweils 2 Prozent.
+
+<sup>2</sup> Die Höhe der bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts ist von der Veranlagungsbehörde mittels Verfügung festzusetzen.
+
+<sup>3</sup> Abschreibungen auf stillen Reserven einschliesslich dem selbstgeschaffenem Mehrwert, die bei Ende der Besteuerung gemäss den Artikeln 92 und 92a aufgedeckt werden, werden in die Berechnung von Artikel 88f einbezogen.
+
+###### Art. T1-3 \* Übergangsbestimmung zur Steuerberechnung: Kapitalgesellschaften und Genossenschaften (Art. 89)
+
+<sup>1</sup> Für das erste Steuerjahr, in dem die Änderung von Artikel 89 in Kraft tritt (Jahr n), und für das folgende Steuerjahr (Jahr n+1) wird die Gewinnsteuer von Kapitalgesellschaften und Genossenschaften ratenweise gemäss folgenden Ansätzen erhoben:
+
+- a) für das erste Steuerjahr, in dem die Änderung in Kraft tritt (Jahr n):
+  -  2,25 Prozent für die ersten 150'000 Franken,
+  -  8,10 Prozent ab 150'001 Franken;
+- b) für das Jahr n+1:
+  -  2,25 Prozent für die ersten 200'000 Franken,
+  -  6,65 Prozent ab 200'001 Franken.
+
+<sup>2</sup> Die Steuer kann jedoch vor den in den Artikeln 88b, 88e und T1-2 vorgesehenen Abzügen nicht weniger als 2,25 Prozent betragen.
+
+###### Art. T1-4 \* Übergangsbestimmung zur Steuerberechnung: Kapitalgesellschaften und Genossenschaften (Art. 180a)
+
+<sup>1</sup> Für das erste Steuerjahr, in dem die Änderung von Artikel 180a in Kraft tritt (Jahr n), und für das folgende Steuerjahr (Jahr n+1) wird die Gewinnsteuer von Kapitalgesellschaften und Genossenschaften ratenweise gemäss folgenden Ansätzen erhoben:
+
+- a) für das erste Steuerjahr, in dem die Änderung in Kraft tritt (Jahr n):
+  -  2,75 Prozent für die ersten 150'000 Franken,
+  -  8,60 Prozent ab 150'001 Franken;
+- b) für das Jahr n+1:
+  -  2,75 Prozent für die ersten 200'000 Franken,
+  -  7,65 Prozent ab 200'001 Franken.
+
+<sup>2</sup> Die Steuer kann jedoch vor den in den Artikeln 88b, 88e und T1-2 vorgesehenen Abzügen nicht weniger als 2,75 Prozent betragen.
 
 CSW RO/AGS 1976 f 203, 262 | d 205, 272
 
@@ -3732,6 +3863,115 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | 10.11.2016 | 01.01.2018 | Art. 180 Abs. 1 | geändert | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 180 Abs. 2 | geändert | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 241h | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| 12.03.2020 | 01.01.2020 | Art. 3 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 1, a) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 1, b) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 1, c) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 1, d) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 2, a) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 2, b) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 2, c) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 2, d) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 2, e) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 2, f) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 2, g) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 3 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 3 Abs. 4 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 4 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 14c | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 16 Abs. 3 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 16a Abs. 1, b) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 16b | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 20 Abs. 1, i) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 20 Abs. 1, i<sup>bis</sup>) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 20 Abs. 1, i<sup>ter</sup>) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 20 Abs. 1, j) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 20 Abs. 1, k) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 27a | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 28 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 28 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 28 Abs. 4 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 31 Abs. 1, g) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 31 Abs. 1, i) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 32 Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 32 Abs. 3, b) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 32 Abs. 6 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 33a Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 33a Abs. 5 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 33a Abs. 6 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 33c Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 33c Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 54 Abs. 1, b) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 Abs. 1, a) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 Abs. 1, b) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 Abs. 1, c) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 Abs. 1, d) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 Abs. 2, a) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 74 Abs. 2, c) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 84 Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 84 Abs. 5 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88a | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88b | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88c | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88d | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88e | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 88f | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 89 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 89 Abs. 1, a) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 89 Abs. 1, b) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 92 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 92a | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 92b | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 97 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 99 Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 100 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 101 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 104 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 127 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 133 Abs. 4 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 134a | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 135 Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 177 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 178 Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 178 Abs. 3, a) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 178 Abs. 3, b) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 178 Abs. 3, c) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 178 Abs. 6 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 180 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 180 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 180a | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 181 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 181 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 208 Abs. 5 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 Abs. 1, a) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 Abs. 1, b) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 Abs. 2, a) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 Abs. 2, b) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 210 Abs. 3 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 212 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 212 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 212 Abs. 5 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 213 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 213 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 214 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 214 Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 214a | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 214a Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 214a Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 218 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 238 Abs. 5 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Titel T1 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. T1-2 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. T1-3 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. T1-4 | eingefügt | RO/AGS 2020-065, 2020-066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -3745,10 +3985,27 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 2 Abs. 3 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 2 Abs. 4 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 2 Abs. 5 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 3 | 12.03.2020 | 01.01.2020 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 3 Abs. 1, a) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 3 Abs. 1, a) | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 1, b) | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 3 Abs. 1, c) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 3 Abs. 1, c) | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 1, d) | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 3 Abs. 1, e) | 26.09.1986 | 01.01.1987 | aufgehoben | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 3 Abs. 2 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 3 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 2, a) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 2, b) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 2, c) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 2, d) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 2, e) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 2, f) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 2, g) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 3 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 3 Abs. 4 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 4 | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 4 Abs. 1, b) | 14.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012; 5/2013 |
 | Art. 4 Abs. 1, c) | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 4 Abs. 1, e) | 15.05.1992 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -3789,6 +4046,7 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 14 Abs. 6 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
 | Art. 14a | 08.11.2007 | 01.01.2008 | eingefügt | BO/Abl. 49/2007 |
 | Art. 14b | 08.11.2007 | 01.01.2007 | eingefügt | BO/Abl. 49/2007 |
+| Art. 14c | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 15 | 17.06.2005 | 01.01.2006 | totalrevidiert | BO/Abl. 28/2005 |
 | Art. 15 | 10.09.2010 | 01.01.2011 | totalrevidiert | BO/Abl. 39/2010 |
 | Art. 15 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
@@ -3807,7 +4065,10 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 16 Abs. 2 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 16 Abs. 3 | 26.09.1986 | 01.01.1987 | aufgehoben | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 16 Abs. 3 | 08.11.2007 | 01.01.2008 | eingefügt | BO/Abl. 49/2007 |
+| Art. 16 Abs. 3 | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 16a | 08.11.2007 | 01.01.2007 | eingefügt | BO/Abl. 49/2007 |
+| Art. 16a Abs. 1, b) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 16b | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 17 Abs. 2 | 26.09.1986 | 01.01.1987 | eingefügt | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 18 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 18 Abs. 3, c) | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
@@ -3831,7 +4092,12 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 20 Abs. 1, h) | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 20 Abs. 1, h) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 20 Abs. 1, i) | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 20 Abs. 1, i) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 20 Abs. 1, i<sup>bis</sup>) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 20 Abs. 1, i<sup>ter</sup>) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 20 Abs. 1, j) | 14.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012, 5/2013 |
+| Art. 20 Abs. 1, j) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 20 Abs. 1, k) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 22 Abs. 1, c) | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 22 Abs. 1, c) | 14.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 5/2013 |
 | Art. 22 Abs. 1, d) | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -3856,9 +4122,13 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 27 Abs. 1 | 13.09.2001 | 01.01.2003 | geändert | BO/Abl. 43/2001 |
 | Art. 27 Abs. 3 | 27.06.2000 | 01.01.2001 | aufgehoben | BO/Abl. 29/2000, 51/2000 |
 | Art. 27 Abs. 3 | 13.09.2001 | 01.01.2003 | eingefügt | BO/Abl. 43/2001 |
+| Art. 27a | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 28 | 26.09.1986 | 01.01.1987 | totalrevidiert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 28 | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
 | Art. 28 Abs. 2 | 12.12.2008 | 01.01.2010 | geändert | BO/Abl. 3/2009 |
+| Art. 28 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 28 Abs. 2<sup>bis</sup> | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 28 Abs. 4 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 29 Abs. 1, a) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 29 Abs. 1, a) | 08.11.2007 | 01.01.2007 | geändert | BO/Abl. 49/2007 |
 | Art. 29 Abs. 1, a) | 10.09.2010 | 01.01.2010 | geändert | BO/Abl. 39/2010 |
@@ -3911,8 +4181,10 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 31 Abs. 1, e) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 31 Abs. 1, f) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 31 Abs. 1, g) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 31 Abs. 1, g) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 31 Abs. 1, h) | 12.12.2008 | 01.01.2009 | eingefügt | BO/Abl. 3/2009 |
 | Art. 31 Abs. 1, i) | 14.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012, 5/2013 |
+| Art. 31 Abs. 1, i) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 31 Abs. 2 | 13.09.2001 | 01.01.2003 | geändert | BO/Abl. 43/2001 |
 | Art. 31 Abs. 3 | 13.09.2001 | 01.01.2003 | geändert | BO/Abl. 43/2001 |
 | Art. 31a | 17.06.2005 | 01.01.2006 | eingefügt | BO/Abl. 28/2005 |
@@ -3922,14 +4194,17 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 32 Abs. 2 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 32 Abs. 3 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 32 Abs. 3 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 32 Abs. 3 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 32 Abs. 3, a) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 32 Abs. 3, a) | 17.06.2005 | 01.01.2006 | geändert | BO/Abl. 28/2005 |
 | Art. 32 Abs. 3, a) | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
 | Art. 32 Abs. 3, b) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 32 Abs. 3, b) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 32 Abs. 4 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 32 Abs. 4 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 32 Abs. 4 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
 | Art. 32 Abs. 5 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 32 Abs. 6 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 33 Abs. 1 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 33 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 33 Abs. 2 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -3937,6 +4212,9 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 33 Abs. 2 | 17.06.2005 | 01.01.2006 | geändert | BO/Abl. 28/2005 |
 | Art. 33 Abs. 2 | 08.11.2007 | 01.01.2008 | aufgehoben | BO/Abl. 49/2007 |
 | Art. 33a | 08.11.2007 | 01.01.2008 | eingefügt | BO/Abl. 49/2007 |
+| Art. 33a Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 33a Abs. 5 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 33a Abs. 6 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 33b | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
 | Art. 33b | 08.11.2007 | 01.01.2008 | totalrevidiert | BO/Abl. 49/2007 |
 | Art. 33b Abs. 1 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
@@ -3944,7 +4222,9 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 33b Abs. 1 | 09.03.2016 | 01.01.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 33b Abs. 4 | 09.03.2016 | 01.01.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 33c | 08.11.2007 | 01.01.2007 | eingefügt | BO/Abl. 49/2007 |
+| Art. 33c Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 33c Abs. 2 | 01.11.2007 | 01.01.2007 | eingefügt | BO/Abl. 49/2007 |
+| Art. 33c Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 33d | 08.11.2007 | 01.01.2007 | eingefügt | BO/Abl. 49/2007 |
 | Art. 33d | 10.09.2010 | 01.01.2011 | Titel geändert | BO/Abl. 39/2010 |
 | Titel 1.1.3 | 26.09.1986 | 01.01.1987 | aufgehoben | RO/AGS 1986 f 18, 221 \| d 19, 234 |
@@ -3988,6 +4268,7 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 53 Abs. 4 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
 | Art. 53a | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
 | Art. 54 | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
+| Art. 54 Abs. 1, b) | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 55 | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
 | Art. 55 Abs. 2 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 56 | 26.09.1986 | 01.01.1987 | aufgehoben | RO/AGS 1986 f 18, 221 \| d 19, 234 |
@@ -4037,7 +4318,15 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 72 Abs. 1, c) | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 72 Abs. 1, c) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 73 Abs. 2 | 10.09.2010 | 01.01.2011 | eingefügt | BO/Abl. 39/2010 |
+| Art. 74 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 74 Abs. 1, a) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 74 Abs. 1, b) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 74 Abs. 1, c) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 74 Abs. 1, d) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 74 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 74 Abs. 2, a) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 74 Abs. 2, b) | 15.05.1992 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 74 Abs. 2, c) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 75 Abs. 3 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 77 | 13.09.2001 | 01.01.2003 | Titel geändert | BO/Abl. 43/2001 |
 | Art. 77 | 01.03.2003 | 01.03.2003 | totalrevidiert | Redaktionelle Berichtigung |
@@ -4081,6 +4370,8 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 84 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 84 Abs. 1, a) | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 84 Abs. 1, d) | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 84 Abs. 3<sup>bis</sup> | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 84 Abs. 5 | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 85 Abs. 1 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 85 Abs. 2 | 26.09.1986 | 01.01.1987 | aufgehoben | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 85 Abs. 2 | 27.06.2000 | 01.01.2001 | wieder in Kraft | BO/Abl. 29/2000, 51/2000 |
@@ -4096,11 +4387,20 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 88 Abs. 1 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 88 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 88 Abs. 3 | 13.09.2001 | 01.01.2003 | eingefügt | BO/Abl. 43/2001 |
+| Art. 88a | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 88b | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 88c | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 88d | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 88e | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 88f | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 89 Abs. 1 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 89 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 89 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 89 Abs. 1 | 17.06.2005 | 01.01.2006 | geändert | BO/Abl. 28/2005 |
 | Art. 89 Abs. 1 | 14.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 5/2013 |
+| Art. 89 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 89 Abs. 1, a) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 89 Abs. 1, b) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 89 Abs. 2 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 89 Abs. 2 | 15.05.1992 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 89 Abs. 3 | 27.06.2000 | 01.01.2001 | aufgehoben | BO/Abl. 29/2000, 51/2000 |
@@ -4117,6 +4417,7 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 92 | 27.06.2000 | 01.01.2001 | Titel geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 92 | 17.06.2005 | 01.01.2006 | Titel geändert | BO/Abl. 28/2005 |
 | Art. 92 | 10.09.2010 | 01.01.2011 | Titel geändert | BO/Abl. 39/2010 |
+| Art. 92 | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 92 Abs. 1 | 17.06.2005 | 01.01.2006 | geändert | BO/Abl. 28/2005 |
 | Art. 92 Abs. 1 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
 | Art. 92 Abs. 2 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -4131,8 +4432,10 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 92 Abs. 8 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
 | Art. 92a | 17.06.2005 | 01.01.2006 | eingefügt | BO/Abl. 28/2005 |
 | Art. 92a | 10.09.2010 | 01.01.2011 | eingefügt | BO/Abl. 39/2010 |
+| Art. 92a | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 92b | 17.06.2005 | 01.01.2006 | eingefügt | BO/ABl. 28/2005 |
 | Art. 92b | 10.09.2010 | 01.01.2011 | eingefügt | BO/Abl. 39/2010 |
+| Art. 92b | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 93 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 93 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 93 Abs. 1 | 17.06.2005 | 01.01.2006 | geändert | BO/Abl. 28/2005 |
@@ -4144,6 +4447,7 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 95 Abs. 2 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 96 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 96 Abs. 2 | 27.06.2000 | 01.01.2001 | aufgehoben | BO/Abl. 29/2000, 51/2000 |
+| Art. 97 | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 98 Abs. 2 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 99 Abs. 1 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 99 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
@@ -4159,12 +4463,16 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 99 Abs. 3 | 10.09.2010 | 01.01.2011 | eingefügt | BO/Abl. 39/2010 |
 | Art. 99 Abs. 3 | 16.12.2014 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 99 Abs. 3 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 99 Abs. 3 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 100 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 101 Abs. 1 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 101 Abs. 1 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
+| Art. 101 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 101 Abs. 2 | 26.09.1986 | 01.01.1987 | eingefügt | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 101 Abs. 2 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 101 Abs. 2 | 17.06.2005 | 01.01.2006 | geändert | BO/Abl. 28/2005 |
 | Art. 101 Abs. 2 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
+| Art. 104 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 106 Abs. 3 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl.29/2000, 51/2000 |
 | Art. 107 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 107 Abs. 2 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -4254,6 +4562,7 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 125 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 126 Abs. 3 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
 | Art. 126 Abs. 4 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 127 | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 129 Abs. 3 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 129 Abs. 4 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 130 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
@@ -4267,6 +4576,9 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 132 Abs. 2a | 09.03.2016 | 01.01.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 133 Abs. 2 | 09.03.2016 | 01.01.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 133 Abs. 3 | 09.03.2016 | 01.01.2016 | eingefügt | BO/Abl. 15/2016 |
+| Art. 133 Abs. 4 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 134a | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 135 Abs. 3 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 136 Abs. 1, d) | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
 | Art. 136 Abs. 1, e) | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
 | Art. 136 Abs. 1, f) | 14.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012, 5/2013 |
@@ -4354,25 +4666,36 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 174 Abs. 3 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
 | Art. 174 Abs. 3 | 14.09.2010 | 01.01.2013 | geändert | BO/Abl. 39/2012, 5/2013 |
 | Art. 174 Abs. 4 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 177 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 178 | 27.06.2000 | 01.01.2001 | totalrevidiert | RO/AGS 2000, 81; BO/Abl. 16/2005 |
 | Art. 178 Abs. 2 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 178 Abs. 3 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 178 Abs. 3 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 178 Abs. 3 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 178 Abs. 3 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
+| Art. 178 Abs. 3 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 178 Abs. 3, a) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 178 Abs. 3, b) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 178 Abs. 3, c) | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 178 Abs. 5 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 178 Abs. 5 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 178 Abs. 5 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 178 Abs. 5 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
 | Art. 178 Abs. 6 | 26.09.1986 | 01.01.1987 | eingefügt | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 178 Abs. 6 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 178 Abs. 6 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 180 | 12.03.2020 | 01.01.2020 | Titel geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 180 Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 180 Abs. 1 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 180 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 180 Abs. 2 | 16.12.2014 | 01.01.2015 | eingefügt | BO/Abl. 4/2015 |
 | Art. 180 Abs. 2 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 180a | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 181 | 13.09.2001 | 01.01.2003 | totalrevidiert | BO/Abl. 43/2001 |
 | Art. 181 Abs. 1 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 181 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 181 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 181 Abs. 1<sup>bis</sup> | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 181 Abs. 2 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 181 Abs. 2 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 182 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -4430,20 +4753,39 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 208 Abs. 4 | 17.06.2005 | 01.01.2006 | geändert | BO/Abl. 28/2005 |
 | Art. 208 Abs. 4 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
 | Art. 208 Abs. 5 | 06.10.1976 | 02.01.1978 | eingefügt | RO/AGS 1976 f 285 \| d 291, RO/AGS 1977 f 175 \| d 138 |
+| Art. 208 Abs. 5 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 209 Abs. 1 | 08.11.2007 | 01.01.2008 | geändert | BO/Abl. 49/2007 |
 | Art. 209 Abs. 2 | 15.05.1992 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 209 Abs. 2 | 08.11.2007 | 01.01.2008 | eingefügt | BO/Abl. 49/2007 |
 | Art. 210 | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
+| Art. 210 | 12.03.2020 | 01.01.2020 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 210 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 210 Abs. 1, a) | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 210 Abs. 1, b) | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 210 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 210 Abs. 2, a) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 210 Abs. 2, b) | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 210 Abs. 3 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 212 | 12.03.2020 | 01.01.2020 | Titel geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 212 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 212 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 212 Abs. 2 | 27.06.2000 | 01.01.2001 | aufgehoben | BO/Abl. 29/2000, 51/2000 |
 | Art. 212 Abs. 4 | 10.09.2010 | 01.01.2010 | eingefügt | BO/Abl. 39/2010 |
 | Art. 212 Abs. 5 | 10.09.2010 | 01.01.2010 | eingefügt | BO/Abl. 39/2010 |
+| Art. 212 Abs. 5 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 213 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 213 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 213 Abs. 2 | 10.09.2010 | 01.01.2010 | eingefügt | BO/Abl. 39/2010 |
+| Art. 213 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 214 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 214 Abs. 2 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 214 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 214 Abs. 3 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 214 Abs. 3 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 214a | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 214a | 12.03.2020 | 01.01.2020 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 214a Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 214a Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 215 Abs. 2 | 10.09.2010 | 01.01.2010 | geändert | BO/Abl. 39/2010 |
 | Art. 216 Abs. 2 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
 | Art. 216 Abs. 3 | 10.09.2010 | 01.01.2010 | eingefügt | BO/Abl. 39/2010 |
@@ -4451,6 +4793,7 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 218 Abs. 2 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 218 Abs. 2 | 12.12.2008 | 01.01.2009 | geändert | BO/Abl. 3/2009 |
 | Art. 218 Abs. 2 | 14.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 5/2013 |
+| Art. 218 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 218 Abs. 3 | 12.12.2008 | 01.01.2009 | geändert | BO/Abl. 3/2009 |
 | Art. 218 Abs. 4 | 13.09.2001 | 01.01.2003 | geändert | BO/Abl. 43/2001 |
 | Art. 218 Abs. 4 | 12.12.2008 | 01.01.2009 | geändert | BO/Abl. 3/2009 |
@@ -4490,6 +4833,7 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 238 | 26.09.1986 | 01.01.1987 | totalrevidiert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 238 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 238 Abs. 4 | 12.12.2008 | 01.01.2009 | geändert | BO/Abl. 3/2009 |
+| Art. 238 Abs. 5 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 239a | 17.02.1995 | 17.02.1995 | eingefügt | RO/AGS 1995 f 55, 101 \| d 57, 103 |
 | Art. 239a Abs. 3 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 239a Abs. 4 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
@@ -4528,3 +4872,8 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 250 | 13.09.2001 | 01.01.2003 | eingefügt | BO/Abl. 43/2001 |
 | Art. 251 | 13.09.2001 | 01.01.2003 | eingefügt | BO/Abl. 43/2001 |
 | Art. 252 | 13.09.2001 | 01.01.2003 | eingefügt | BO/Abl. 43/2001 |
+| Titel T1 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. T1-1 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. T1-2 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. T1-3 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. T1-4 | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
