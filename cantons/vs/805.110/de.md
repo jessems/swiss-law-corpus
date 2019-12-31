@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.110"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime und die Wartebetten in den Spitälern"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.110/versions/2485/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.110/versions/2601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19717"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime und die Wartebetten in den Spitälern
 
-vom 19.12.2018 (Stand 01.01.2018)
+vom 18.12.2019 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -38,7 +38,7 @@ beschliesst:
 - a) die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21 Absatz 2 der Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15. Oktober 2014, und
 - b) die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15. Oktober 2014.
 
-###### Art. 2 Fakturierbare Kosten 2018 und 2019
+###### Art. 2 Fakturierbare Kosten 2020
 
 <sup>1</sup> Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
 
@@ -55,85 +55,77 @@ beschliesst:
 - k) bei einem Pflegebedarf von 201 bis 220 Minuten:
 - l) bei einem Pflegebedarf von mehr als 220 Minuten:
 
-###### Art. 3 Restbeitrag 2018 und 2019
+###### Art. 3 Restbeitrag 2020
 
 <sup>1</sup> Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Tag:
 
 | Pflegestufe | Vermögen des Versicherten | Anteil Kanton (Fr.) | Anteil Gemeinde (Fr.) |
 |---|---|---|---|
-| BESA 1 | < Fr. 100'000 | 3.85 | 1.65 |
-| BESA 1 | von Fr. 100'000 bis Fr. 199'999 | 0.05 | 0.05 |
+| BESA 1 | < Fr. 100'000 | 4.50 | 1.90 |
+| BESA 1 | von Fr. 100'000 bis Fr. 199'999 | 0.45 | 0.20 |
 | BESA 1 | von Fr. 200'000 bis Fr. 499'999 | 0.00 | 0.00 |
 | BESA 1 | ≥ Fr. 500'000 | 0.00 | 0.00 |
-| BESA 2 | < Fr. 100'000 | 7.70 | 3.30 |
-| BESA 2 | von Fr. 100'000 bis Fr. 199'999 | 3.90 | 1.70 |
-| BESA 2 | von Fr. 200'000 bis Fr. 499'999 | 0.15 | 0.05 |
+| BESA 2 | < Fr. 100'000 | 7.55 | 3.25 |
+| BESA 2 | von Fr. 100'000 bis Fr. 199'999 | 3.55 | 1.50 |
+| BESA 2 | von Fr. 200'000 bis Fr. 499'999 | 0.00 | 0.00 |
 | BESA 2 | ≥ Fr. 500'000 | 0.00 | 0.00 |
-| BESA 3 | < Fr. 100'000 | 14.70 | 6.30 |
-| BESA 3 | von Fr. 100'000 bis Fr. 199'999 | 10.90 | 4.70 |
-| BESA 3 | von Fr. 200'000 bis Fr. 499'999 | 7.15 | 3.05 |
+| BESA 3 | < Fr. 100'000 | 14.15 | 6.05 |
+| BESA 3 | von Fr. 100'000 bis Fr. 199'999 | 10.10 | 4.35 |
+| BESA 3 | von Fr. 200'000 bis Fr. 499'999 | 6.10 | 2.60 |
 | BESA 3 | ≥ Fr. 500'000 | 0.00 | 0.00 |
-| BESA 4 | < Fr. 100'000 | 21.00 | 9.00 |
-| BESA 4 | von Fr. 100'000 bis Fr. 199'999 | 17.20 | 7.40 |
-| BESA 4 | von Fr. 200'000 bis Fr. 499'999 | 13.45 | 5.75 |
-| BESA 4 | ≥ Fr. 500'000 | 5.90 | 2.50 |
-| BESA 5 | < Fr. 100'000 | 28.35 | 12.15 |
-| BESA 5 | von Fr. 100'000 bis Fr. 199'999 | 24.55 | 10.55 |
-| BESA 5 | von Fr. 200'000 bis Fr. 499'999 | 20.80 | 8.90 |
-| BESA 5 | ≥ Fr. 500'000 | 13.25 | 5.65 |
-| BESA 6 | < Fr. 100'000 | 34.30 | 14.70 |
-| BESA 6 | von Fr. 100'000 bis Fr. 199'999 | 30.50 | 13.10 |
-| BESA 6 | von Fr. 200'000 bis Fr. 499'999 | 26.75 | 11.45 |
-| BESA 6 | ≥ Fr. 500'000 | 19.20 | 8.20 |
-| BESA 7 | < Fr. 100'000 | 41.65 | 17.85 |
-| BESA 7 | von Fr. 100'000 bis Fr. 199'999 | 37.85 | 16.25 |
-| BESA 7 | von Fr. 200'000 bis Fr. 499'999 | 34.10 | 14.60 |
-| BESA 7 | ≥ Fr. 500'000 | 26.55 | 11.35 |
-| BESA 8 | < Fr. 100'000 | 48.65 | 20.85 |
-| BESA 8 | von Fr. 100'000 bis Fr. 199'999 | 44.85 | 19.25 |
-| BESA 8 | von Fr. 200'000 bis Fr. 499'999 | 41.10 | 17.60 |
-| BESA 8 | ≥ Fr. 500'000 | 33.55 | 14.35 |
-| BESA 9 | < Fr. 100'000 | 56.70 | 24.30 |
-| BESA 9 | von Fr. 100'000 bis Fr. 199'999 | 52.90 | 22.70 |
-| BESA 9 | von Fr. 200'000 bis Fr. 499'999 | 49.15 | 21.05 |
-| BESA 9 | ≥ Fr. 500'000 | 41.60 | 17.80 |
-| BESA 10 | < Fr. 100'000 | 64.05 | 27.45 |
-| BESA 10 | von Fr. 100'000 bis Fr. 199'999 | 60.25 | 25.85 |
-| BESA 10 | von Fr. 200'000 bis Fr. 499'999 | 56.50 | 24.20 |
-| BESA 10 | ≥ Fr. 500'000 | 48.95 | 20.95 |
-| BESA 11 | < Fr. 100'000 | 70.35 | 30.15 |
-| BESA 11 | von Fr. 100'000 bis Fr. 199'999 | 66.55 | 28.55 |
-| BESA 11 | von Fr. 200'000 bis Fr. 499'999 | 62.80 | 26.90 |
-| BESA 11 | ≥ Fr. 500'000 | 55.25 | 23.65 |
-| BESA 12 | < Fr. 100'000 | 86.45 | 37.05 |
-| BESA 12 | von Fr. 100'000 bis Fr. 199'999 | 82.65 | 35.45 |
-| BESA 12 | von Fr. 200'000 bis Fr. 499'999 | 78.90 | 33.80 |
-| BESA 12 | ≥ Fr. 500'000 | 71.35 | 30.55 |
+| BESA 4 | < Fr. 100'000 | 20.00 | 8.60 |
+| BESA 4 | von Fr. 100'000 bis Fr. 199'999 | 16.00 | 6.85 |
+| BESA 4 | von Fr. 200'000 bis Fr. 499'999 | 11.95 | 5.15 |
+| BESA 4 | ≥ Fr. 500'000 | 3.90 | 1.70 |
+| BESA 5 | < Fr. 100'000 | 27.30 | 11.70 |
+| BESA 5 | von Fr. 100'000 bis Fr. 199'999 | 23.30 | 9.95 |
+| BESA 5 | von Fr. 200'000 bis Fr. 499'999 | 19.25 | 8.25 |
+| BESA 5 | ≥ Fr. 500'000 | 11.20 | 4.80 |
+| BESA 6 | < Fr. 100'000 | 31.80 | 13.60 |
+| BESA 6 | von Fr. 100'000 bis Fr. 199'999 | 27.75 | 11.90 |
+| BESA 6 | von Fr. 200'000 bis Fr. 499'999 | 23.75 | 10.15 |
+| BESA 6 | ≥ Fr. 500'000 | 15.70 | 6.70 |
+| BESA 7 | < Fr. 100'000 | 38.70 | 16.60 |
+| BESA 7 | von Fr. 100'000 bis Fr. 199'999 | 34.70 | 14.85 |
+| BESA 7 | von Fr. 200'000 bis Fr. 499'999 | 30.65 | 13.15 |
+| BESA 7 | ≥ Fr. 500'000 | 22.60 | 9.70 |
+| BESA 8 | < Fr. 100'000 | 45.30 | 19.40 |
+| BESA 8 | von Fr. 100'000 bis Fr. 199'999 | 41.25 | 17.70 |
+| BESA 8 | von Fr. 200'000 bis Fr. 499'999 | 37.25 | 15.95 |
+| BESA 8 | ≥ Fr. 500'000 | 29.20 | 12.50 |
+| BESA 9 | < Fr. 100'000 | 52.90 | 22.70 |
+| BESA 9 | von Fr. 100'000 bis Fr. 199'999 | 48.90 | 20.95 |
+| BESA 9 | von Fr. 200'000 bis Fr. 499'999 | 44.85 | 19.25 |
+| BESA 9 | ≥ Fr. 500'000 | 36.80 | 15.80 |
+| BESA 10 | < Fr. 100'000 | 59.85 | 25.65 |
+| BESA 10 | von Fr. 100'000 bis Fr. 199'999 | 55.85 | 23.90 |
+| BESA 10 | von Fr. 200'000 bis Fr. 499'999 | 51.80 | 22.20 |
+| BESA 10 | ≥ Fr. 500'000 | 43.75 | 18.75 |
+| BESA 11 | < Fr. 100'000 | 65.75 | 28.15 |
+| BESA 11 | von Fr. 100'000 bis Fr. 199'999 | 61.70 | 26.45 |
+| BESA 11 | von Fr. 200'000 bis Fr. 499'999 | 57.70 | 24.70 |
+| BESA 11 | ≥ Fr. 500'000 | 49.65 | 21.25 |
+| BESA 12 | < Fr. 100'000 | 81.40 | 34.90 |
+| BESA 12 | von Fr. 100'000 bis Fr. 199'999 | 77.40 | 33.15 |
+| BESA 12 | von Fr. 200'000 bis Fr. 499'999 | 73.35 | 31.45 |
+| BESA 12 | ≥ Fr. 500'000 | 65.30 | 28.00 |
 
 Diese Tarife werden nicht für Personen mit Behinderung in Alters- und Pflegeheimen angewendet.
 
-###### Art. 4 Ausserkantonale Behandlungen von Walliser Versicherten im Jahr 2018
-
-<sup>1</sup> Ohne Abkommen sind die Restbeiträge der Walliser öffentlichen Hand für die ausserkantonal behandelten Versicherten im Maximum diejenigen, die in diesem Beschluss festgelegt sind.
-
-###### Art. 5 Ausserkantonale Behandlungen von Walliser Versicherten im Jahr 2019
-
-<sup>1</sup> Die Restbeiträge der Walliser öffentlichen Hand für die ausserkantonal behandelten Versicherten im Maximum diejenigen, die in diesem Beschluss festgelegt sind. Kann der versicherten Person zum Zeitpunkt des Heimeintritts kein Pflegeheimplatz in geografischer Nähe in ihrem Wohnkanton zur Verfügung gestellt werden, so übernimmt der Wohnkanton die Restfinanzierung nach den Regeln des Standortskantons des Leistungserbringers.
-
-###### Art. 6 Schlussbestimmungen
+###### Art. 4 Schlussbestimmungen
 
 <sup>1</sup> Das für die Gesundheit zuständigen Departements wird mit der Ausführung dieses Beschlusses beauftragt.
 
-CSW RO/AGS 2019-010
+CSW RO/AGS 2020-004
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 19.12.2018 | 01.01.2018 | Erlass | Erstfassung | RO/AGS 2019-010 |
+| 18.12.2019 | 01.01.2020 | Erlass | Erstfassung | RO/AGS 2020-004 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 19.12.2018 | 01.01.2018 | Erstfassung | RO/AGS 2019-010 |
+| Erlass | 18.12.2019 | 01.01.2020 | Erstfassung | RO/AGS 2020-004 |
