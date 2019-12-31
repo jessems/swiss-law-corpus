@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/54357/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/54359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen
-vom 6. Mai 2003 (Stand 1. Januar 2019)
+vom 6. Mai 2003 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -27,7 +27,7 @@ beschliesst:
 1
 
 Zu den allgemeinen Aufgaben der Organe der kantonalen Verwaltung gehören nebst
-den Aufgaben gemäss § 20 des Organisationsgesetzes 2 insbesondere:
+den Aufgaben gemäss § 20 des Organisationsgesetzes2 insbesondere:
 a.
 Vorbereitung und Vollzug von Erlassen, soweit dies der Verwaltung obliegt,
 b.
@@ -176,8 +176,7 @@ k.
 soziale Einrichtungen, soweit nicht andere Departemente zuständig sind,
 l.
 Opferhilfe,
-m.
-Sozialversicherungen,
+m. Sozialversicherungen,
 n.
 Arbeitsmarkt und Arbeitnehmerschutz.
 1
@@ -193,18 +192,19 @@ Datenschutzrecht , Zivilrecht, Zivilprozessrecht, Verwaltungsrechtspflege, Straf
 b.
 Instruktion der Rechtsmittelentscheide des Regierungsrates, welche Beschwerden
 oder Entscheide anderer Departemente betreffen,
+bbis. * Koordination allgemeine Aussenbeziehungen des Kantons,
 c. * …
 d. * …
 e. * …
 f.
 allgemeine Gemeindefragen sowie das Gemeindewesen, soweit nicht andere Departemente zuständig sind,
-g. * Gemeindeförderung,
 1
 
 4
 
 Nr. 37
 
+g. *
 h.
 i.
 j. *
@@ -223,6 +223,7 @@ v.
 w.
 x.
 
+Gemeindeförderung,
 Organisation und Durchführung von Wahlen und Abstimmungen,
 Bürgerrechts- und Zivilstandswesen,
 Zivilsachen,
@@ -250,7 +251,7 @@ a.
 Sekretariat des Regierungsrates,
 b.
 Sekretariat des Kantonsrates3,
-bbis. * Koordination allgemeine Aussenbeziehungen des Kantons,
+bbis. * …
 c.
 Rechtsdienst für den Regierungsrat und den Kantonsrat,
 d.
@@ -361,7 +362,7 @@ f.
 
 Aufhebung eines Erlasses
 Die Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
-Gliederung der Departemente in Dienststellen vom 14. August 20004 wird aufgehoben.
+Gliederung der Departemente in Dienststellen vom 14. August 2000 4 wird aufgehoben.
 1
 
 § 10
@@ -392,12 +393,14 @@ Erlass
 § 4 Abs. 1, i.
 §5
 § 5 Abs. 1, b.
+§ 6 Abs. 1, bbis.
 § 6 Abs. 1, c.
 § 6 Abs. 1, d.
 § 6 Abs. 1, e.
 § 6 Abs. 1, e.
 § 6 Abs. 1, g.
 § 6 Abs. 1, j.
+§ 7 Abs. 1, bbis.
 § 7 Abs. 1, bbis.
 § 8 Abs. 1, a.
 § 8 Abs. 1, a., 3.
@@ -442,6 +445,7 @@ Beschlussdatum
 15.06.2007
 05.06.2007
 30.08.2011
+19.11.2019
 01.09.2015
 01.09.2015
 06.12.2011
@@ -449,6 +453,7 @@ Beschlussdatum
 16.03.2007
 29.11.2005
 01.09.2015
+19.11.2019
 13.02.2004
 29.10.2013
 05.06.2007
@@ -492,6 +497,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.09.2011
+01.01.2020
 01.10.2015
 01.10.2015
 01.01.2012
@@ -499,6 +505,7 @@ Inkrafttreten
 01.07.2007
 01.01.2006
 01.10.2015
+01.01.2020
 01.04.2004
 01.01.2014
 01.01.2008
@@ -542,6 +549,7 @@ geändert
 aufgehoben
 geändert
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 eingefügt
@@ -549,6 +557,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -592,6 +601,7 @@ G 2007 497
 G 2007 208
 G 2007 177
 G 2011 235
+G 2019-057
 G 2015 224
 G 2015 224
 G 2011 380
@@ -599,6 +609,7 @@ G 2015 341
 G 2007 33
 G 2005 404
 G 2015 224
+G 2019-057
 G 2004 76
 G 2013 567
 G 2007 177
@@ -683,6 +694,8 @@ Beschlussdatum
 30.08.2016
 14.03.2017
 20.11.2018
+19.11.2019
+19.11.2019
 
 Inkrafttreten
 01.07.2003
@@ -733,6 +746,8 @@ Inkrafttreten
 01.01.2017
 01.04.2017
 01.01.2019
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -783,6 +798,8 @@ Erlass
 § 8 Abs. 1, d., 4bis.
 § 8 Abs. 1, e., 2.
 § 8 Abs. 1, d., 5.
+§ 6 Abs. 1, bbis.
+§ 7 Abs. 1, bbis.
 
 Änderung
 Erstfassung
@@ -832,6 +849,8 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
+aufgehoben
+eingefügt
 aufgehoben
 
 Fundstelle G
@@ -883,3 +902,5 @@ G 2015 341
 G 2016-38
 G 2017-049
 G 2018-075
+G 2019-057
+G 2019-057
