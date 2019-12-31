@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/125175/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/125189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.05.2019)
+vom 22.02.1995 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -616,7 +616,7 @@ Taxpunkten erhoben.
 Art. 34
 Kurse und Vorträge
 1
-Führt die kantonale Verwaltung Kurse und Vorträge durch, wird von teilnehmenden Dritten pro halben Tag eine Gebühr von 125 bis 400 Taxpunkten erho ben.
+Führt die kantonale Verwaltung Kurse und Vorträge durch, wird von teilnehmenden Dritten pro halben Tag eine Gebühr von 125 bis 400 Taxpunkten erhoben.
 2
 
 Für die Mitarbeit von Staatspersonal an Kursen und Vorträgen wird eine Gebühr nach Zeitaufwand geschuldet.
@@ -690,7 +690,7 @@ Aufgehoben durch Arbeitsmarktverordnung vom 29. 10. 2003, BSG 836.111
 
 12
 
-Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung2)):
+Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung 2)):
 Verordnung vom 21. August 1985 über das Sonderpädagogische Seminar
 für den deutschsprachigen Teil des Kantons Bern2):
 Verordnung vom 28. Mai 1986 über die Sekundarlehrer/innenprüfungen
@@ -699,7 +699,7 @@ Verordnung vom 7. Juli 1982 über die Ausbildung und die Prüfungen von
 Sekundarlehrern im französischsprachigen Teil des Kantons Bern (BSG
 430.213.321.1):
 Verordnung vom 22. November 1977 über die Ausbildung, Prüfung und
-Diplomierung von Kandidaten des Höheren Lehramtes (VHL) 4):
+Diplomierung von Kandidaten des Höheren Lehramtes (VHL)4):
 Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und
 Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum politicarum) 5):
 Verordnung vom 18. September 1974 über die Ausbildung und Prüfung
@@ -721,7 +721,7 @@ BSG 436.911
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
 BSG 436.911
 gültig bis 31. 12. 2003 BAG 00–52
-Aufgehoben; jetzt Verordnung vom 25. 6. 2003 über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie, BSG 431.51
+Aufgehoben; jetzt Verordnung vom 25. 6. 2003 über die Ausbildung und die Diplomierung in Er ziehungsberatung-Schulpsychologie, BSG 431.51
 Aufgehoben; jetzt Mittelschulverordnung vom 7. 11. 2007, BSG 433.121
 Aufgehoben per 31. 12. 2009; jetzt Dekret über das Baubewilligungsverfahren, BSG 725.1
 
@@ -922,7 +922,7 @@ T5 Übergangsbestimmung der Änderung vom 20.06.2007 *
 Art. T5-1 *
 1
 Die Jahresgebühr 2007 der Gemeinden für den Zugriff auf das Grundstückdateninformationssystem GRUDIS berechnet sich nach dieser Änderung, sofern
-dies für die Gemeinde günstiger ist. Andernfalls berechnet sich die Jahresge bühr 2007 nach bisherigem Recht, sofern der Gemeinde das Zugriffsrecht vor
+dies für die Gemeinde günstiger ist. Andernfalls berechnet sich die Jahresgebühr 2007 nach bisherigem Recht, sofern der Gemeinde das Zugriffsrecht vor
 dem Inkrafttreten dieser Änderung erteilt worden ist.
 
 T6 Übergangsbestimmungen der Änderung vom 09.11.2011 *
@@ -1243,9 +1243,9 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2002
-01.08.2001
 01.01.2001
+01.08.2001
+01.01.2002
 01.01.2002
 01.01.2002
 01.01.2002
@@ -2470,8 +2470,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2643,12 +2643,14 @@ BAG-Fundstelle
 18-081
 
 154.21
+
+26
+
 Beschluss
 14.11.2018
 20.03.2019
 20.03.2019
 
-26
 Inkrafttreten
 01.01.2019
 01.05.2019
@@ -2659,16 +2661,132 @@ Anhang 03
 Anhang 02B
 Anhang 02E
 
+23.10.2019
+
+01.01.2020
+
+Anhang 02A
+
+23.10.2019
+
+01.01.2020
+
+Anhang 02C
+
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Anhang 02E
+Anhang 02G
+Anhang 02H
+Anhang 03
+
+23.10.2019
+
+01.01.2020
+
+Anhang 04A
+
+23.10.2019
+
+01.01.2020
+
+Anhang 05A
+
+23.10.2019
+23.10.2019
+
+01.01.2020
+01.01.2020
+
+Anhang 05C
+Anhang 07
+
+23.10.2019
+30.10.2019
+20.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+
+Anhang 08
+Anhang 08
+Anhang 05A
+
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Anhang 05B
+Anhang 05C
+Anhang 05A
+Anhang 05C
+
 Änderung
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+eingefügt
+eingefügt
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Name geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 18-086
 19-017
 19-017
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-065
+19-076
+19-076
+19-078
+19-084
+19-084
 
 27
 
@@ -3182,11 +3300,30 @@ Inhalt geändert
 03-79
 
 154.21
+
+30
+
 Element
 Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
+Anhang 02A
+
+Beschluss
+02.07.2008
+27.05.2009
+22.09.2010
+09.11.2011
+23.10.2019
+
+Inkrafttreten
+01.08.2008
+01.08.2009
+01.01.2011
+01.01.2012
+01.01.2020
+
 Anhang 02B
 Anhang 02B
 Anhang 02B
@@ -3221,20 +3358,12 @@ Anhang 02B
 Anhang 02B
 Anhang 02B
 Anhang 02B
-Anhang 02C
-Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
 
-30
-Beschluss
-02.07.2008
-27.05.2009
-22.09.2010
-09.11.2011
 23.10.1996
 23.10.1996
 11.12.1996
@@ -3274,14 +3403,7 @@ Beschluss
 26.11.1997
 21.10.1998
 27.10.1999
-25.10.2000
-24.10.2001
 
-Inkrafttreten
-01.08.2008
-01.08.2009
-01.01.2011
-01.01.2012
 01.01.1997
 01.01.1997
 01.01.1997
@@ -3291,9 +3413,9 @@ Inkrafttreten
 01.01.2000
 01.08.2000
 01.01.2001
+01.01.2001
 01.08.2001
 01.01.2002
-01.01.2001
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3310,8 +3432,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2014
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2019
@@ -3321,16 +3443,14 @@ Inkrafttreten
 01.02.1998
 01.01.1999
 01.01.2000
-01.01.2001
-01.01.2002
 
 Änderung
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
+Name und Inhalt
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3376,6 +3496,7 @@ BAG-Fundstelle
 09-57
 10-71
 11-134
+19-062
 96-96
 96-97
 97-10
@@ -3415,8 +3536,6 @@ BAG-Fundstelle
 98-2
 98-75
 99-92
-00-114
-01-75
 
 31
 
@@ -3429,6 +3548,32 @@ Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
+Anhang 02C
+Anhang 02C
+Anhang 02C
+
+Beschluss
+25.10.2000
+24.10.2001
+20.10.2004
+09.11.2011
+16.10.2013
+16.10.2013
+21.10.2015
+21.10.2015
+23.10.2019
+
+Inkrafttreten
+01.01.2001
+01.01.2002
+01.01.2005
+01.01.2012
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2020
+
 Anhang 02D
 Anhang 02D
 Anhang 02D
@@ -3449,13 +3594,6 @@ Anhang 02E
 Anhang 02E
 Anhang 02E
 
-Beschluss
-20.10.2004
-09.11.2011
-16.10.2013
-16.10.2013
-21.10.2015
-21.10.2015
 26.11.1997
 21.10.1998
 22.10.2003
@@ -3476,13 +3614,6 @@ Beschluss
 26.10.2016
 20.03.2019
 
-Inkrafttreten
-01.01.2005
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2016
-01.01.2016
 01.02.1998
 01.01.1999
 01.01.2004
@@ -3503,6 +3634,7 @@ Inkrafttreten
 01.01.2017
 01.05.2019
 
+Anhang 02E
 Anhang 02F
 Anhang 02F
 Anhang 02F
@@ -3510,19 +3642,15 @@ Anhang 02F
 Anhang 02F
 Anhang 02F
 Anhang 02F
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
+Anhang 02G
+Anhang 02H
 Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
 
+23.10.2019
 26.11.1997
 21.10.1998
 25.10.2000
@@ -3530,19 +3658,15 @@ Anhang 03
 26.02.2003
 22.10.2003
 09.11.2011
+23.10.2019
+23.10.2019
 29.10.1997
 26.11.1997
 17.06.1998
 18.11.1998
 24.01.2001
-24.10.2001
-19.06.2002
-11.12.2002
-18.12.2002
-20.10.2004
-25.05.2005
-22.11.2006
 
+01.01.2020
 01.02.1998
 01.01.1999
 01.01.2001
@@ -3550,18 +3674,13 @@ Anhang 03
 01.05.2003
 01.01.2004
 01.01.2012
+01.01.2020
+01.01.2020
 01.01.1998
 01.02.1998
 01.09.1998
 01.02.1999
 01.02.2001
-01.01.2002
-01.09.2002
-01.01.2003
-01.01.2003
-01.01.2005
-01.09.2005
-01.02.2007
 
 Änderung
 Inhalt geändert
@@ -3570,9 +3689,723 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
 eingefügt
 Inhalt geändert
 aufgehoben
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+00-114
+01-75
+04-77
+11-134
+13-83
+13-83
+15-81
+15-82
+19-062
+98-2
+98-75
+03-96
+03-96
+96-97
+98-2
+00-114
+01-75
+03-31
+03-96
+04-53
+04-77
+11-134
+15-81
+15-82
+16-044
+16-057
+16-069
+19-017
+19-062
+98-2
+98-75
+00-114
+01-75
+03-31
+03-96
+11-134
+19-062
+19-062
+97-103
+98-2
+98-44
+99-1
+01-16
+
+154.21
+
+32
+
+Element
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+
+Beschluss
+24.10.2001
+19.06.2002
+11.12.2002
+18.12.2002
+20.10.2004
+25.05.2005
+22.11.2006
+26.11.2008
+27.10.2010
+15.12.2010
+09.11.2011
+04.11.2015
+13.12.2017
+17.01.2018
+24.10.2018
+14.11.2018
+23.10.2019
+
+Inkrafttreten
+01.01.2002
+01.09.2002
+01.01.2003
+01.01.2003
+01.01.2005
+01.09.2005
+01.02.2007
+01.02.2009
+01.01.2011
+01.03.2011
+01.01.2012
+01.01.2016
+01.01.2018
+29.01.2018
+01.01.2019
+01.01.2019
+01.01.2020
+
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+
+25.10.1995
+20.10.1999
+25.10.2000
+18.09.2002
+25.06.2003
+17.09.2008
+24.06.2009
+21.10.2009
+25.08.2010
+26.10.2011
+09.11.2011
+08.02.2017
+14.11.2018
+23.10.2019
+
+01.01.1996
+01.01.2000
+01.01.2001
+22.08.2002
+01.09.2003
+01.01.2009
+01.09.2009
+01.01.2010
+01.11.2010
+01.01.2012
+01.01.2012
+01.04.2017
+01.01.2019
+01.01.2020
+
+Anhang 04B
+Anhang 04B
+Anhang 04B
+Anhang 04B
+Anhang 04B
+Anhang 04B
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+
+29.08.2007
+14.10.2009
+09.11.2011
+04.09.2013
+03.09.2014
+03.09.2014
+20.12.1995
+29.05.1996
+28.04.1999
+12.05.1999
+27.10.1999
+17.11.1999
+
+01.11.2007
+01.01.2010
+01.01.2012
+01.01.2014
+01.01.2015
+01.01.2015
+01.03.1996
+01.08.1996
+01.07.1999
+01.08.1999
+01.01.2000
+01.03.2000
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+01-79
+02-40
+03-9
+03-11
+04-80
+05-57
+07-13
+09-2
+10-96
+11-5
+11-134
+15-91
+17-071
+18-010
+18-073
+18-086
+19-062
+95-102
+99-90
+00-110
+02-58
+03-70
+08-107
+09-71
+09-127
+10-68
+11-129
+11-134
+17-006
+18-081
+19-062
+07-93
+09-119
+11-134
+13-72
+14-77
+14-77
+96-11
+96-41
+99-42
+99-51
+99-94
+00-2
+
+33
+
+154.21
+
+Element
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+Anhang 05A
+
+Beschluss
+20.12.2000
+23.10.2002
+17.09.2003
+01.03.2006
+25.10.2006
+12.08.2009
+09.11.2011
+23.05.2012
+11.12.2013
+11.12.2013
+20.09.2017
+23.10.2019
+
+Inkrafttreten
+01.01.2001
+01.10.2002
+01.01.2004
+01.06.2006
+01.01.2007
+01.01.2010
+01.01.2012
+01.08.2012
+01.03.2014
+01.03.2014
+01.01.2018
+01.01.2020
+
+Anhang 05A
+
+20.11.2019
+
+01.01.2020
+
+Anhang 05A
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+
+20.11.2019
+20.12.1995
+24.04.1996
+20.11.1996
+28.10.1998
+24.10.2001
+22.01.2003
+26.02.2003
+20.10.2004
+17.05.2006
+25.10.2006
+20.08.2008
+12.08.2009
+11.01.2012
+19.02.2014
+03.12.2014
+10.02.2016
+25.04.2018
+20.11.2019
+26.02.1997
+17.09.2003
+23.03.2005
+17.10.2007
+29.04.2009
+23.12.2009
+27.10.2010
+03.12.2014
+23.10.2019
+20.11.2019
+20.11.2019
+
+01.01.2020
+01.03.1996
+01.07.1996
+01.01.1997
+01.01.1999
+01.01.2002
+01.04.2003
+01.05.2003
+01.01.2005
+01.01.2007
+01.11.2006
+01.11.2008
+01.11.2009
+01.04.2012
+01.05.2014
+01.02.2015
+01.04.2016
+01.06.2018
+01.01.2020
+01.05.1997
+01.01.2004
+01.06.2005
+01.01.2008
+01.07.2009
+01.03.2010
+01.01.2011
+01.02.2015
+01.01.2020
+01.01.2020
+01.01.2020
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+01-9
+02-78
+03-88
+06-36
+06-115
+09-92
+11-134
+12-45
+14-15
+14-15
+17-046
+19-062
+19-076
+19-084
+96-10
+96-35
+97-1
+98-77
+01-81
+03-19
+03-31
+04-84
+06-66
+06-114
+08-94
+09-91
+12-15
+14-29
+15-4
+16-016
+18-036
+19-076
+97-28
+03-88
+05-25
+07-108
+09-49
+10-10
+10-108
+15-4
+19-062
+19-078
+19-084
+
+154.21
+
+34
+
+Element
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+
+Beschluss
+18.10.1995
+27.11.2002
+20.10.2004
+27.04.2005
+30.06.2010
+09.11.2011
+21.05.2014
+05.11.2014
+16.09.2015
+09.08.1995
+09.10.1996
+18.12.1996
+08.10.1997
+25.10.2000
+27.11.2002
+25.06.2003
+23.06.2004
+30.06.2004
+05.04.2005
+07.11.2007
+07.05.2008
+09.11.2011
+21.05.2014
+26.10.2016
+08.02.2017
+20.09.2017
+22.08.2018
+23.10.2019
+
+Inkrafttreten
+01.01.1996
+01.01.2003
+01.01.2005
+01.07.2005
+01.09.2010
+01.01.2012
+01.08.2014
+01.01.2015
+01.01.2016
+01.10.1995
+01.01.1997
+01.04.1997
+01.01.1998
+01.01.2001
+01.01.2003
+01.08.2003
+01.08.2004
+01.09.2004
+01.08.2005
+01.08.2008
+01.08.2008
+01.01.2012
+01.08.2014
+01.01.2017
+01.04.2017
+01.02.2018
+01.10.2018
+01.01.2020
+
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+
+17.09.1997
+21.01.1998
+24.06.1998
+14.10.1998
+17.03.2004
+20.10.2004
+26.01.2005
+24.08.2005
+26.10.2005
+16.08.2006
+20.06.2007
+29.10.2008
+29.10.2008
+14.10.2009
+22.09.2010
+24.11.2010
+
+01.01.1998
+01.04.1998
+01.10.1998
+28.12.1998
+01.07.2004
+01.01.2005
+01.04.2005
+01.11.2005
+01.01.2006
+01.11.2006
+01.09.2007
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2011
+01.02.2011
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3606,509 +4439,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
-04-77
-11-134
-13-83
-13-83
-15-81
-15-82
-98-2
-98-75
-03-96
-03-96
-96-97
-98-2
-00-114
-01-75
-03-31
-03-96
-04-53
-04-77
-11-134
-15-81
-15-82
-16-044
-16-057
-16-069
-19-017
-98-2
-98-75
-00-114
-01-75
-03-31
-03-96
-11-134
-97-103
-98-2
-98-44
-99-1
-01-16
-01-79
-02-40
-03-9
-03-11
-04-80
-05-57
-07-13
-
-154.21
-Element
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04B
-Anhang 04B
-Anhang 04B
-Anhang 04B
-Anhang 04B
-Anhang 04B
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-Anhang 05A
-
-32
-Beschluss
-26.11.2008
-27.10.2010
-15.12.2010
-09.11.2011
-04.11.2015
-13.12.2017
-17.01.2018
-24.10.2018
-14.11.2018
-25.10.1995
-20.10.1999
-25.10.2000
-18.09.2002
-25.06.2003
-17.09.2008
-24.06.2009
-21.10.2009
-25.08.2010
-26.10.2011
-09.11.2011
-08.02.2017
-14.11.2018
-29.08.2007
-14.10.2009
-09.11.2011
-04.09.2013
-03.09.2014
-03.09.2014
-20.12.1995
-29.05.1996
-28.04.1999
-12.05.1999
-27.10.1999
-17.11.1999
-20.12.2000
-23.10.2002
-17.09.2003
-01.03.2006
-25.10.2006
-12.08.2009
-09.11.2011
-23.05.2012
-11.12.2013
-11.12.2013
-20.09.2017
-
-Inkrafttreten
-01.02.2009
-01.01.2011
-01.03.2011
-01.01.2012
-01.01.2016
-01.01.2018
-29.01.2018
-01.01.2019
-01.01.2019
-01.01.1996
-01.01.2000
-01.01.2001
-22.08.2002
-01.09.2003
-01.01.2009
-01.09.2009
-01.01.2010
-01.11.2010
-01.01.2012
-01.01.2012
-01.04.2017
-01.01.2019
-01.11.2007
-01.01.2010
-01.01.2012
-01.01.2014
-01.01.2015
-01.01.2015
-01.03.1996
-01.08.1996
-01.07.1999
-01.08.1999
-01.01.2000
-01.03.2000
-01.01.2001
-01.10.2002
-01.01.2004
-01.06.2006
-01.01.2007
-01.01.2010
-01.01.2012
-01.08.2012
-01.03.2014
-01.03.2014
-01.01.2018
-
-Änderung
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-BAG-Fundstelle
-09-2
-10-96
-11-5
-11-134
-15-91
-17-071
-18-010
-18-073
-18-086
-95-102
-99-90
-00-110
-02-58
-03-70
-08-107
-09-71
-09-127
-10-68
-11-129
-11-134
-17-006
-18-081
-07-93
-09-119
-11-134
-13-72
-14-77
-14-77
-96-11
-96-41
-99-42
-99-51
-99-94
-00-2
-01-9
-02-78
-03-88
-06-36
-06-115
-09-92
-11-134
-12-45
-14-15
-14-15
-17-046
-
-33
-Element
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-
-154.21
-Beschluss
-20.12.1995
-24.04.1996
-20.11.1996
-28.10.1998
-24.10.2001
-22.01.2003
-26.02.2003
-20.10.2004
-17.05.2006
-25.10.2006
-20.08.2008
-12.08.2009
-11.01.2012
-19.02.2014
-03.12.2014
-10.02.2016
-25.04.2018
-26.02.1997
-17.09.2003
-23.03.2005
-17.10.2007
-29.04.2009
-23.12.2009
-27.10.2010
-03.12.2014
-18.10.1995
-27.11.2002
-20.10.2004
-27.04.2005
-30.06.2010
-09.11.2011
-21.05.2014
-05.11.2014
-16.09.2015
-09.08.1995
-09.10.1996
-18.12.1996
-08.10.1997
-25.10.2000
-27.11.2002
-25.06.2003
-23.06.2004
-30.06.2004
-05.04.2005
-07.11.2007
-
-Inkrafttreten
-01.03.1996
-01.07.1996
-01.01.1997
-01.01.1999
-01.01.2002
-01.04.2003
-01.05.2003
-01.01.2005
-01.01.2007
-01.11.2006
-01.11.2008
-01.11.2009
-01.04.2012
-01.05.2014
-01.02.2015
-01.04.2016
-01.06.2018
-01.05.1997
-01.01.2004
-01.06.2005
-01.01.2008
-01.07.2009
-01.03.2010
-01.01.2011
-01.02.2015
-01.01.1996
-01.01.2003
-01.01.2005
-01.07.2005
-01.09.2010
-01.01.2012
-01.08.2014
-01.01.2015
-01.01.2016
-01.10.1995
-01.01.1997
-01.04.1997
-01.01.1998
-01.01.2001
-01.01.2003
-01.08.2003
-01.08.2004
-01.09.2004
-01.08.2005
-01.08.2008
-
-Änderung
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Name geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-BAG-Fundstelle
-96-10
-96-35
-97-1
-98-77
-01-81
-03-19
-03-31
-04-84
-06-66
-06-114
-08-94
-09-91
-12-15
-14-29
-15-4
-16-016
-18-036
-97-28
-03-88
-05-25
-07-108
-09-49
-10-10
-10-108
-15-4
 95-86
 03-4
 04-86
@@ -4129,198 +4461,6 @@ BAG-Fundstelle
 04-55
 05-32
 08-9
-
-154.21
-Element
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-
-34
-Beschluss
-07.05.2008
-09.11.2011
-21.05.2014
-26.10.2016
-08.02.2017
-20.09.2017
-22.08.2018
-17.09.1997
-21.01.1998
-24.06.1998
-14.10.1998
-17.03.2004
-20.10.2004
-26.01.2005
-24.08.2005
-26.10.2005
-16.08.2006
-20.06.2007
-29.10.2008
-29.10.2008
-14.10.2009
-22.09.2010
-24.11.2010
-04.05.2011
-26.10.2011
-09.11.2011
-25.01.2012
-17.10.2012
-04.09.2013
-18.09.2013
-29.10.2014
-29.10.2014
-05.11.2014
-21.10.2015
-11.11.2015
-25.10.1995
-20.12.1995
-01.04.1998
-12.05.1999
-05.07.2000
-18.09.2002
-14.10.2009
-24.10.2012
-05.12.2012
-05.12.2012
-
-Inkrafttreten
-01.08.2008
-01.01.2012
-01.08.2014
-01.01.2017
-01.04.2017
-01.02.2018
-01.10.2018
-01.01.1998
-01.04.1998
-01.10.1998
-28.12.1998
-01.07.2004
-01.01.2005
-01.04.2005
-01.11.2005
-01.01.2006
-01.11.2006
-01.09.2007
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.2011
-01.02.2011
-01.08.2011
-01.01.2012
-01.01.2012
-01.04.2012
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.1996
-01.03.1996
-01.07.1998
-01.08.1999
-01.10.2000
-22.08.2002
-01.01.2010
-01.01.2013
-01.04.2013
-01.04.2013
-
-Änderung
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-BAG-Fundstelle
 08-57
 11-134
 14-52
@@ -4328,6 +4468,7 @@ BAG-Fundstelle
 17-006
 17-044
 18-059
+19-062
 97-75
 98-7
 98-45
@@ -4344,6 +4485,130 @@ BAG-Fundstelle
 09-118
 10-76
 10-104
+
+35
+Element
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 10
+Anhang 10
+
+154.21
+Beschluss
+04.05.2011
+26.10.2011
+09.11.2011
+25.01.2012
+17.10.2012
+04.09.2013
+18.09.2013
+29.10.2014
+29.10.2014
+05.11.2014
+21.10.2015
+11.11.2015
+23.10.2019
+30.10.2019
+25.10.1995
+20.12.1995
+01.04.1998
+12.05.1999
+05.07.2000
+18.09.2002
+14.10.2009
+24.10.2012
+05.12.2012
+05.12.2012
+08.02.2017
+14.11.2018
+24.10.2012
+15.02.2017
+
+Inkrafttreten
+01.08.2011
+01.01.2012
+01.01.2012
+01.04.2012
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2020
+01.01.2020
+01.01.1996
+01.03.1996
+01.07.1998
+01.08.1999
+01.10.2000
+22.08.2002
+01.01.2010
+01.01.2013
+01.04.2013
+01.04.2013
+01.04.2017
+01.01.2019
+01.01.2013
+01.04.2017
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name geändert
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
 11-44
 11-125
 11-134
@@ -4356,6 +4621,8 @@ BAG-Fundstelle
 14-109
 15-82
 15-95
+19-062
+19-065
 95-101
 96-11
 98-20
@@ -4366,34 +4633,6 @@ BAG-Fundstelle
 12-97
 13-7
 13-7
-
-35
-Element
-Anhang 09
-Anhang 09
-Anhang 10
-Anhang 10
-
-154.21
-Beschluss
-08.02.2017
-14.11.2018
-24.10.2012
-15.02.2017
-
-Inkrafttreten
-01.04.2017
-01.01.2019
-01.01.2013
-01.04.2017
-
-Änderung
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
-
-BAG-Fundstelle
 17-006
 18-078
 12-97
@@ -4644,10 +4883,10 @@ nach Zeitaufwand
 
 154.21-A2A
 
-Anhang 2A: Gebührentarif des Direktionssekretariates der
-Volkswirtschaftsdirektion und ihrer angegliederten
+Anhang 2A: Gebührentarif des Direktionssekretariates der Wirtschafts-,
+Energie- und Umweltdirektion und ihrer angegliederten
 Organisationseinheiten
-(Stand 01.05.1995)
+(Stand 01.01.2020)
 
 Die nachstehenden Gebühren richten sich nach Artikel 8 des allgemeinen Teils.
 Sie sind nicht anwendbar für jene angegliederten Organisationseinheiten, deren
@@ -5379,8 +5618,8 @@ gebührenfrei
 
 154.21-A2C
 
-Anhang 2C: Gebührentarif des Amtes für Wald (KAWA)
-(Stand 01.01.2016)
+Anhang 2C: Gebührentarif des Amtes für Wald und Naturgefahren (AWN)
+(Stand 01.01.2020)
 
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
@@ -5424,7 +5663,7 @@ Bewilligung von Veranstaltungen im Wald
 Bewilligung von Rad- und Reitpisten
 Einschränkung der Zugänglichkeit
 Bewilligung zur Veräusserung und Teilung von Wald (Art. 25 des Bundesgesetzes
-über den Wald vom 4. 10. 1991 [WaG] 1)
+über den Wald vom 4. 10. 1991 [WaG]1)
 Bewilligung von Niederhaltezonen
 ...
 Bewilligung von nachteiligen Nutzungen
@@ -5609,7 +5848,7 @@ gebührenfrei
 154.21-A2E
 
 Anhang 2E: Gebührentarif des Amtes für Wirtschaft (AWI)
-(Stand 01.05.2019)
+(Stand 01.01.2020)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -5640,7 +5879,6 @@ Taxpunkte
 3.2.2
 3.2.3
 3.3
-3.3.1
 
 Arbeitsgesetz
 Amtsbericht Plangenehmigungen
@@ -5674,7 +5912,6 @@ Alle Verfahren, die Personen mit Ausweis N, F und S sowie anerkannte Flüchtling
 …
 …
 …
-…
 
 nach Zeitaufwand
 nach Zeitaufwand
@@ -5694,6 +5931,9 @@ nach Zeitaufwand
 gebührenfrei
 
 2
+
+154.21-A2E
+3.3.1
 3.3.2
 3.4
 3.5
@@ -5731,8 +5971,11 @@ gebührenfrei
 7.1
 7.2
 7.2.1
+7.2.2
+7.2.3
+8.
 
-154.21-A2E
+…
 …
 Familiennachzug (pro Person)
 Sanktionen
@@ -5749,30 +5992,33 @@ Anerkennung im Einzelfall, sofern der Zeitaufwand grösser ist als eine Stunde
 Grundstückerwerb durch Personen im Ausland
 Abklärungen und Verfügungen im Zusammenhang mit der Aufsichtspflicht
 Kontingentszuteilung und Kontrolle der erstinstanzlichen Verfügungen
-Immissionsschutz, Lärmschutz, Luftreinhaltung, nicht ionisierende Strahlungen und Licht
-Abnahme-, Betriebs- und periodische Kontrollen
-Fachberichte, Stellungnahmen und Expertisen
-Sanierungsverfügungen
-Messungen von stationären Anlagen
-Durchführen einer Messung
-Nutzung von Messgeräten, zusätzlich je Gerät pro Einsatz
-Beurteilung einer messpflichtigen Anlage
-Durchführen einer Messung bei Notstrom-Anlagen bis 800 kW
-Feuerungsanlagen Heizöl «Extra leicht» oder Gas bis 1 MW
-Verwaltung (Formulare, Auswertungen) von Feuerungen mit einer Feuerungswärmeleistung bis zu einem Megawatt, die mit Heizöl «Extra leicht» oder Gas betrieben werden, je Feuerungskontrolle
+…
+…
+…
+…
+…
+…
+…
+…
+…
+…
+…
 ...
-Holzfeuerungsanlagen unter 70 kW
-Verwaltung (Formulare, Auswertungen) von mit Holz betriebenen Feuerungen mit
-einer Feuerungswärmeleistung unter 70 kW, je Holzfeuerungskontrolle
-Periodische Messung messpflichtiger Holzfeuerungsanlagen unter 70 kW handbeschickt
-Periodische Messung messpflichtiger Holzfeuerungsanlagen unter 70 kW automatisch
-Zusätzliche Staubmessung
-Klagemessung
+…
+…
+…
+…
+…
+…
 Konsumkredit
 Abklärungen und Verfügungen im Zusammenhang mit der Aufsichtspflicht
 Bewilligung für das gewerbsmässige Gewähren oder Vermitteln von Darlehen und
 Krediten
 Grundgebühr
+Zusatzgebühr bei mehreren beteiligten Personen, je zusätzliche mit der Geschäftsführung befasste Person
+Zusatzgebühr bei Wechsel von mit der Geschäftsführung befassten Personen, je
+andere Person
+Mass und Gewicht
 
 100
 nach Zeitaufwand
@@ -5788,28 +6034,14 @@ nach Zeitaufwand
 120 bis 600
 
 nach Zeitaufwand
-nach Zeitaufwand
-nach Zeitaufwand
-nach Zeitaufwand
-100 bis 500
-50 bis 250
-350 bis 750
-
-16
-
-16
-260
-240
-35
-nach Zeitaufwand
-nach Zeitaufwand
 
 400
+100
+100
 
 3
-7.2.2
-7.2.3
-8.
+
+154.21-A2E
 8.1
 8.2
 8.2.1
@@ -5842,11 +6074,6 @@ nach Zeitaufwand
 11
 11.1
 
-154.21-A2E
-Zusatzgebühr bei mehreren beteiligten Personen, je zusätzliche mit der Geschäftsführung befasste Person
-Zusatzgebühr bei Wechsel von mit der Geschäftsführung befassten Personen, je
-andere Person
-Mass und Gewicht
 …
 Vermieten von Eichamtgewichten
 Bis 100 kg
@@ -5879,9 +6106,6 @@ Zusammenstellen und Auswerten von Daten, sofern der Zeitaufwand grösser ist
 als eine Stunde; je Auswertung
 Tourismusabgaben
 Freiwillige Vorprüfung von Kurtaxen- und Tourismusförderungsabgabereglementen
-
-100
-100
 
 35
 60
@@ -6041,38 +6265,151 @@ nach Aufwand
 
 1
 
+154.21-A2G
+
+Anhang 2G: Gebührentarif des Kantonalen Laboratoriums (KL)
+(Stand 01.01.2020)
+Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
+angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
+Taxpunkte
+Kontrollen beim Vollzug des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz
+(Umweltschutzgesetz, USG)1 sowie Beanstandungen nach der eidgenössischen Chemikalien1.1 gesetzgebung und der Verordnung des Bundesrates vom 15. Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)2
+Für die Lebensmittelkontrolle werden Gebühren in dem von der eidgenössischen Lebensmittel1.2
+gesetzgebung festgesetzten Rahmen erhoben.
+
+1
+2
+
+SR 814.01
+SR 741.622
+
+nach
+Zeitaufwand
+
+1
+
+154.21-A2H
+
+Anhang 2H: Gebührentarif des Amtes für Umwelt und Energie (AUE)
+(Stand 01.01.2020)
+Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
+angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
+
+1.1
+1.2
+1.3
+1.4
+1.4.1
+1.4.2
+1.4.3
+1.4.4
+1.5
+1.5.1
+1.6
+1.6.1
+1.6.2
+1.6.3
+1.6.4
+1.6.5
+
+Abnahme-, Betriebs- und periodische Kontrollen
+Fachberichte, Stellungnahmen und Expertisen
+Sanierungsverfügungen
+Messungen von stationären Anlagen
+Durchführen einer Messung
+Nutzung von Messgeräten, zusätzlich je Gerät pro Einsatz
+Beurteilung einer messpflichtigen Anlage
+Durchführen einer Messung bei Notstrom-Anlagen bis 800 kW
+Feuerungsanlagen Heizöl «Extra leicht» oder Gas bis 1 MW
+Verwaltung (Formulare, Auswertungen) von Feuerungen mit einer Feuerungswärmeleistung bis zu einem Megawatt, die mit Heizöl «Extra leicht» oder Gas betrieben werden, je Feuerungskontrolle
+Holzfeuerungsanlagen unter 70 kW
+Verwaltung (Formulare, Auswertungen) von mit Holz betriebenen Feuerungen mit
+einer Feuerungswärmeleistung unter 70 kW, je Holzfeuerungskontrolle
+Periodische Messung messpflichtiger Holzfeuerungsanlagen unter 70 kW handbeschickt
+Periodische Messung messpflichtiger Holzfeuerungsanlagen unter 70 kW automatisch
+Zusätzliche Staubmessung
+Klagemessung
+
+Taxpunkte
+nach Zeitaufwand
+nach Zeitaufwand
+nach Zeitaufwand
+nach Zeitaufwand
+100 bis 500
+50 bis 250
+350 bis 750
+
+16
+
+16
+260
+240
+35
+nach Zeitaufwand
+
+1
+
 154.21-A3
 
-Anhang 3: Gebührentarif der Gesundheits- und Fürsorgedirektion
-(Stand 01.01.2019)
+Anhang 3: Gebührentarif der Gesundheits-, Sozial- und
+Integrationsdirektion
+(Stand 01.01.2020)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
-1.1
-1.2
-
-2.7
-2.8
 
 Alters- und Behindertenamt
+
+1.1
+
 Berufsausübungsbewilligungen für die Berufe des Pflegewesens
+
+1.2
+
 Betriebsbewilligungen für Heime
-Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern
-einer Berufsausübungsbewilligung
-Betriebsbewilligungen für Organisationen der Hilfe und Pflege zu Hause (SpitexOrganisationen)
+
+2.
+
+Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern einer Berufsausübungsbewilligung
+Betriebsbewilligungen für Organisationen der Hilfe und Pflege zu Hause (Spitex-Organisationen)
 Kantonsarztamt
+
+2.1
+
 Berufsausübungsbewilligungen
+
+2.1.1
+2.1.2
+
 ...
 ...
-Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern
-einer Berufsausübungsbewilligung
+Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern einer Berufsausübungsbewilligung
+
+1.3
+1.4
+
+2.2
+2.3
+
 Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
+
+2.4
+
 Betriebsbewilligungen
+
+2.5
+
 Betriebsbewilligungen und Zulassungen im Desinfektions- und Entwesungswesen
+
+2.7
+
 Bewilligungen für Verschreibung, Abgabe und Verabreichung von Betäubungsmitteln zur
 Behandlung Betäubungsmittelabhängiger
 Ausstellung von Leichenpässen
+
+2.8
+
 Befreiung vom Berufsgeheimnis
 
 2.9
@@ -6080,257 +6417,269 @@ Befreiung vom Berufsgeheimnis
 aufsichtsrechtliche Massnahmen betreffend bewilligungsfreie Tätigkeiten
 
 3.
-3.1
 
 Kantonsapothekeramt
-Berufsausübungsbewilligungen
-Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern
-einer Berufsausübungsbewilligung
-Betriebsbewilligungen
-Bewilligungen im Heilmittelbereich
-Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimittel
-…
-Bewilligungen im Betäubungsmittelbereich
-Betäubungsmittel-Rezeptblöcke, pro Stück
-Betäubungsmittel-Rezeptblöcke, pro Versand
-Inspektionen
-Ordentliche Inspektionen
 
-1.3
-1.4
-2.
-2.1
-2.1.1
-2.1.2
-2.2
-2.3
-2.4
-2.5
-2.6
+3.1
+
+Berufsausübungsbewilligungen
 
 3.2
-3.3
-3.4
-3.4.1
-3.5
-3.6
-3.6.1
-3.6.2
-3.7
-3.7.1
 
-300 bis 700
-200 bis 2000
+Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern einer Berufsausübungsbewilligung
+
+2.6
+
+300 bis
+700
+200 bis
+2000
 50 bis 200
-300 bis 600
-
-300 bis 1000
+300 bis
+600
+300 bis
+1000
 
 50 bis 200
-200 bis 600
-300 bis 700
-100 bis 250
+200 bis
+600
+300 bis
+700
+100 bis
+250
 gebührenfrei
 30
 gebührenfrei
 200 bis
 12’000
-300 bis 700
+300 bis
+700
 50 bis 200
-300 bis 700
-300 bis 700
-20
-300 bis 600
-5
-20
 
 2
 
 154.21-A3
+
+3.3
+
+Betriebsbewilligungen
+
+3.4
+
+Bewilligungen im Heilmittelbereich
+
+3.4.1
+3.5
+
+Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimittel
+…
+
+3.6
+
+Bewilligungen im Betäubungsmittelbereich
+
+3.6.1
+3.6.2
+3.7
+3.7.1
+
+Betäubungsmittel-Rezeptblöcke, pro Stück
+Betäubungsmittel-Rezeptblöcke, pro Versand
+Inspektionen
+Ordentliche Inspektionen
 a Öffentliche Apotheken
 b Spitalapotheken und Blutlager
 c Privatapotheken
 d Drogerien
 
 3.7.2
-3.7.3
+
 4.
+
+Analyse beanstandeter Untersuchungsmuster gemäss Artikel 65 Absatz 4 der Verordnung
+vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen (Gesundheitsverordnung, GesV)1, pauschal
+Spitalamt
+
 4.1
-4.2
+
+Betriebsbewilligungen für Erbringer von Spital- und Rettungsleistungen
+
+3.7.3
+
 5.
+
+Bewilligungen für die Betreuung und Pflege von Personen in privaten Haushalten im
+Suchtbereich
+Amt für Integration und Soziales
+
 5.1
+
+Betriebsbewilligungen für Heime
+
 5.2
+
+…
+Auskünfte im Bereich der Sozialgesetzgebung gegenüber Sozialbehörden, öffentlichen
+und privaten Einrichtungen des Sozialwesens sowie Privatpersonen
+Verfahren über die Gewährung von längerfristiger Hilfe, Entschädigung sowie
+Genugtuung im Sinne von Artikel 30 Abs. 1 des Bundesgesetzes vom 23. März 2007
+über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) 2
+
+4.2
+
 5.3
 5.4
+
+1
+2
+
+Ausserordentliche Inspektionen
+
 5.5
+
+Abrechnung der Sozialhilfeaufwendungen im Lastenausgleich
+
 5.6
+
+Zulassung von Besoldungskosten im Lastenausgleich
+
+BSG 811.111
+SR 312.5
+
+Taxpunkte
+300 bis
+700
+300 bis
+700
+20
+300 bis
+600
+5
+20
+
+300 bis
+700
+nach Zeitaufwand
+300 bis
+500
+200 bis
+500
+nach Zeitaufwand
+200
+
+300 bis
+3000
+100 bis
+300
+200 bis
+2000
+gebührenfrei
+gebührenfrei
+gebührenfrei
+gebührenfrei
+
+3
+
+154.21-A3
+Taxpunkte
 6.
 6.1
-
 6.2
-
 6.3
 6.4
 6.5
 6.5.1
 bis
 6.5.6
-6.6
-bis
+6.6 bis
 6.6.3
 6.7
-
-1
-2
-3
-4
-
-Ausserordentliche Inspektionen
-Analyse beanstandeter Untersuchungsmuster gemäss Artikel 65 Absatz 4 der Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen
-1
-(Gesundheitsverordnung, GesV) , pauschal
-Spitalamt
-Betriebsbewilligungen für Erbringer von Spital- und Rettungsleistungen
-Bewilligungen für die Betreuung und Pflege von Personen in privaten Haushalten im
-Suchtbereich
-Sozialamt
-Betriebsbewilligungen für Heime
-…
-Auskünfte im Bereich der Sozialgesetzgebung gegenüber Sozialbehörden, öffentlichen
-und privaten Einrichtungen des Sozialwesens sowie Privatpersonen
-Verfahren über die Gewährung von längerfristiger Hilfe, Entschädigung sowie
-Genugtuung im Sinne von Artikel 30 Abs. 1 des Bundesgesetz vom 23. März 2007
-über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) 2
-Abrechnung der Sozialhilfeaufwendungen im Lastenausgleich
-Zulassung von Besoldungskosten im Lastenausgleich
-Kantonales Laboratorium
-...
-Kontrollen beim Vollzug des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)3 sowie Beanstandungen nach der eidgenössischen
-Chemikaliengesetzgebung und der Verordnung des Bundesrates vom 15. Juni 2001
-über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene
-und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)4
-Für die Lebensmittelkontrolle werden Gebühren in dem von der eidgenössischen Lebensmittelgesetzgebung festgesetzten Rahmen erhoben.
-...
-…
-...
-
-...
-…
-
-BSG 811.111
-SR 312.5
-SR 814.01
-SR 741.622
-
-Taxpunkte
-300 bis 700
-nach Zeitaufwand
-300 bis 500
-200 bis 500
-nach Zeitaufwand
-200
-
-300 bis 3000
-100 bis 300
-
-200 bis 2000
-
-gebührenfrei
-gebührenfrei
-gebührenfrei
-gebührenfrei
-
-nach Zeitaufwand
-
-3
-
-154.21-A3
-Taxpunkte
-
-8.
-
-…
-…
-…
-...
-Rechtsamt
-Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertragener
-kantonaler Aufgaben verfügt haben
-Diverses
-
-8.1
-
-Mitberichte und Gutachten des Sanitätskollegiums oder der Fachkommissionen
-
-8.2
-
-Bewilligungen, Kontrollmassnahmen und weitere Anordnungen im Bereich des Umweltschutzes
-
-8.3
-
-Mitberichte und Gutachten im Bereich des Umweltschutzes
-
-8.4
-
-Genehmigungen, Kontrollmassnahmen und weitere Anordnungen der Ethikkommission
-
 6.7.1
 6.7.2
 6.7.3
 6.7.4
 7.
-7.1
+
+...
+
+8.
+8.1
+
+Mitberichte und Gutachten des Sanitätskollegiums oder der Fachkommissionen
+
+8.2
+8.3
+
+…
+…
+
+8.4
+
+Genehmigungen, Kontrollmassnahmen und weitere Anordnungen der Ethikkommission
 
 8.5
 9.
 9.1
 9.2
-
-Ermächtigung für die Bereitstellung eines Leistungsangebots der institutionellen Sozialhilfe (Art. 60 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe [Sozialhilfegesetz, SHG]1)
-Gemeinsame Bestimmungen
-Anerkennung ausserkantonaler Berufsausübungsbewilligungen nach den Bestimmungen
-des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz,
-BGBM)2
-Für Erneuerung und Änderung von Bewilligungen gilt der für die Bewilligungserteilung
-festgesetzte Gebührenrahmen.
-
 9.3
-
-Widerruf und Entzug von Bewilligungen
 
 9.4
 
-Die Gebühren für Betriebsinspektionen, die durch die besondere Gesetzgebung vorgeschrieben sind, sind von der inspizierten Person oder dem Betrieb zu tragen. Sie bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand und können für die einzelnen
-Bereiche pauschaliert werden.
+2
+
+...
+
+…
+…
+…
+…
+...
+Rechtsamt
+Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertragener kantonaler Aufgaben verfügt haben
+Diverses
+
+7.1
 
 1
-2
+
+…
+...
+…
+…
+...
+…
+
+gebührenfrei
+100 bis
+10’000
+
+200 bis
+10’000
+
+Ermächtigung für die Bereitstellung eines Leistungsangebots der institutionellen Sozialhilfe
+gebühren(Art. 60 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe [Sozialhilfegesetz,
+frei
+SHG]1)
+Gemeinsame Bestimmungen
+Anerkennung ausserkantonaler Berufsausübungsbewilligungen nach den Bestimmungen
+gebührendes Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz,
+frei
+BGBM)2
+Für Erneuerung und Änderung von Bewilligungen gilt der für die Bewilligungserteilung festgesetzte Gebührenrahmen.
+nach ZeitWiderruf und Entzug von Bewilligungen
+aufwand
+Die Gebühren für Betriebsinspektionen, die durch die besondere Gesetzgebung vorgeschrieben sind, sind von der inspizierten Person oder dem Betrieb zu tragen. Sie bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand und können für die einzelnen Bereiche pauschaliert werden.
 
 BSG 860.1
 SR 943.02
-
-gebührenfrei
-
-100 bis
-10’000
-50 bis 1000
-100 bis
-10’000
-200 bis
-10’000
-gebührenfrei
-
-gebührenfrei
-
-nach Zeitaufwand
 
 1
 
 154.21-A4A
 
-Anhang 4A: Gebührentarif der Justiz-, Gemeinde- und Kirchendirektion
+Anhang 4A: Gebührentarif der Direktion für Inneres und Justiz
 (mit Ausnahme der Grundbuchämter)
-(Stand 01.01.2019)
+(Stand 01.01.2020)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -6350,42 +6699,44 @@ Taxpunkte
 2.11
 2.12
 2.13
+2.14
+2.15
 
 1
 2
 3
 4
+5
 
 Allgemeine Bestimmungen
-Die Vorprüfung von genehmigungspflichtigen, kommunalen und regionalen
-Reglementen sowie Plänen ist gebührenfrei.
+Die Vorprüfung von genehmigungspflichtigen, kommunalen und regionalen Reglementen sowie Plänen ist gebührenfrei.
 Gebühren des Amts für Gemeinden und Raumordnung
 Bewilligung zur Abweichung von den Bestimmungen über den Finanzhaushalt
-Bewilligung der Zweckänderung einer Zuwendung Dritter (unselbstständige
-Stiftung)
+Bewilligung der Zweckänderung einer Zuwendung Dritter (unselbstständige Stiftung)
 Ausnahmebewilligungen vom Mindestabschreibungssatz
-Vorbereitung des Regierungsratsbeschlusses zur Festlegung eines kommunalen
-Voranschlags (Art. 76 GG1)
-Vorprüfung eines Gemeindeerlasses auf Ersuchen der Gemeinde (Art. 55 Abs. 2
-GG)
-Dienstleistungen auf Ersuchen der Gemeinde, wie Mitwirkung bei Amtsübergabe
-und Arbeitsplatzbewertung
+Vorbereitung des Regierungsratsbeschlusses zur Festlegung eines kommunalen Voranschlags (Art. 76 GG1)
+Vorprüfung eines Gemeindeerlasses auf Ersuchen der Gemeinde (Art. 55 Abs. 2 GG)
+Dienstleistungen auf Ersuchen der Gemeinde, wie Mitwirkung bei Amtsübergabe und
+Arbeitsplatzbewertung
 Behandlung mutwilliger Einsprachen (Art. 61 Abs.5 BauG2) in Nutzungsplanverfahren
-Für besonders hohen Arbeitsaufwand beim Entscheid über eine kommunale oder
-eine regionale Planungszone, namentlich bei der Behandlung und Gutheissung
-zahlreicher und schwieriger Einsprachen
+Für besonders hohen Arbeitsaufwand beim Entscheid über eine kommunale oder eine
+regionale Planungszone, namentlich bei der Behandlung und Gutheissung zahlreicher
+und schwieriger Einsprachen
 Genehmigung der Verlängerung einer kommunalen oder einer regionalen Planungszone
 Verfügung betreffend die Zustimmung zum Bauen in einer kantonalen Planungszone
 Ersatzvornahmen im Planungsrecht
 Verfügung betreffend Zustimmung zur vorzeitigen Baubewilligung (Art. 37 Bst. c
 BauG3)
-Verfügung betreffend Zustimmung zum vorzeitigen Baubeginn (Art. 39 Abs. 3
-BewD4)
+Verfügung betreffend Zustimmung zum vorzeitigen Baubeginn (Art. 39 Abs. 3 BewD 4)
+Stellungnahme oder Entscheid über die Zonenkonformität in der Landwirtschaftszone
+und über eine Ausnahmebewilligung nach Art. 24 ff. sowie 37a des Raumplanungsgesetzes5
+Baupolizeiliche Fachberichte und Stellungnahmen in Baubewilligungsverfahren
 
 BSG 170.11
 BSG 721.0
 BSG 721.0
 BSG 725.1
+SR 700
 
 400
 100 bis 2000
@@ -6400,14 +6751,12 @@ nach Zeitaufwand
 nach Zeitaufwand
 300
 300
+50 bis 1000
+nach Zeitaufwand
 
 2
 
 154.21-A4A
-Taxpunkte
-
-2.14
-2.15
 2.16
 2.17
 2.18
@@ -6416,49 +6765,37 @@ Taxpunkte
 2.21
 2.22
 
-Stellungnahme oder Entscheid über die Zonenkonformität in der Landwirtschaftszone und über eine Ausnahmebewilligung nach Art. 24 ff. sowie 37a des Raum1
-planungsgesetzes
-Baupolizeiliche Fachberichte und Stellungnahmen in Baubewilligungsverfahren
-2
-Ausnahmebewilligung von einzelnen Vorschriften nach Art. 6 Abs. 3 SFG
-Verfügung betreffend Zustimmung zum Bauen in einer Uferschutzzone nach Art.
-3
-5 Abs. 3 SFG und im Bauverbotsstreifen nach Art. 8 Abs. 2 SFG
-4
-Verfügung nach Art. 31 Abs. 2 eidg. Lärmschutz-Verordnung (LSV )
+Ausnahmebewilligung von einzelnen Vorschriften nach Art. 6 Abs. 3 SFG1
+Verfügung betreffend Zustimmung zum Bauen in einer Uferschutzzone nach Art. 5
+Abs. 3 SFG und im Bauverbotsstreifen nach Art. 8 Abs. 2 SFG 2
+Verfügung nach Art. 31 Abs. 2 eidg. Lärmschutz-Verordnung (LSV3)
 Zuordnung der Empfindlichkeitsstufen im Einzelfall bei ortsfesten Anlagen
-5
-Sanierungsverfügung im Sinne des Umweltschutzgesetzes
-Behandlung von Voranfragen sowie Geschäften durch die kantonale Kommission
-zur Pflege der Orts- und Landschaftsbilder
-Behandlung von Baugesuchen (in koordinierten Verfahren nach Art. 88 Abs. 6
-BauG6
+Sanierungsverfügung im Sinne des Umweltschutzgesetzes4
+Behandlung von Voranfragen sowie Geschäften durch die kantonale Kommission zur
+Pflege der Orts- und Landschaftsbilder
+Behandlung von Baugesuchen (in koordinierten Verfahren nach Art. 88 Abs. 6 BauG 5
 – ordentliche Baugesuche
 – generelle Baugesuche
+– ordentliche, der generellen Baubewilligung nachfolgende Baugesuche (Ausführungsprojekt)
+Für die Behandlung unerledigter Einsprachen wird zusätzlich eine Gebühr nach Zeitaufwand in Rechnung gestellt.
 
 2.23
 
-– ordentliche, der generellen Baubewilligung nachfolgende Baugesuche (Ausführungsprojekt)
-Für die Behandlung unerledigter Einsprachen wird zusätzlich eine Gebühr nach
-Zeitaufwand in Rechnung gestellt.
-Reproduktion von Luftbildern, Karten, EDVZonenplänen und dgl. (wenn Format >
-A3)
+Reproduktion von Luftbildern, Karten, EDV-Zonenplänen und dgl. (wenn Format > A3)
 
 2.24
-
-Dienstleistungen des Ateliers AGR für Dritte (ausserhalb der JGK)
-
 2.25
 3.
 3.1
 3.2
 
-Zuteilung eines Fahrtenkredits
+…
+…
 Gebühren des Kantonalen Jugendamts
 Verfügungen im Pflegekinderwesen, soweit nicht Kostenfreiheit besteht
 Adoptionsentscheide
-Verfügungen betreffend Absehen von der Zustimmung des leiblichen Elternteils
-für Adoptionen (sofern nicht zur Hauptsache geschlagen)
+Verfügungen betreffend Absehen von der Zustimmung des leiblichen Elternteils für
+Adoptionen (sofern nicht zur Hauptsache geschlagen)
 Verfügungen betreffend Adoptionsvermittlung
 Gebühren des Amts für Sozialversicherungen
 
@@ -6471,28 +6808,19 @@ Gebühren des Amts für Sozialversicherungen
 4.2.1
 4.3 –
 4.3.11
+4.4
+4.4.1
+4.4.2
+4.4.3
+4.4.4
 
 1
 2
 3
 4
 5
-6
 
-...
-...
-...
-...
-
-SR 700
-BSG 704.1
-BSG 704.1
-SR 814.41
-SR 814.01
-BSG 721.0
-
-50 bis 1000
-nach Zeitaufwand
+Taxpunkte
 400
 400
 nach Zeitaufwand
@@ -6509,51 +6837,216 @@ mindestens 500
 
 nach Zeitaufwand,
 mindestens 100
-nach Zeitaufwand
-mindestens 100
-400
+
 100 bis 600
 350 bis 800
 350 bis 500
 300 bis 500
 
-3
-
-154.21-A4A
-Taxpunkte
-
-4.4
-4.4.1
-4.4.2
-4.4.3
-4.4.4
-4.4.5
-4.5
-4.5.1
-4.5.2
-
-1
-
+...
+...
+...
+...
 Krankenpflegeversicherung
 Zuweisen an einen Krankenversicherer
 Aufheben der Zuweisung
 Ausnehmen von der Versicherungspflicht
 Unterstellen unter die
 Versicherungspflicht
-Personen, die Anspruch auf Prämienverbilligung haben, werden von den Gebühren nach den Ziffern 4.4.1 und 4.4.4 befreit.
+
+BSG 704.1
+BSG 704.1
+SR 814.41
+SR 814.01
+BSG 721.0
+
+100
+100
+100
+100
+
+3
+
+154.21-A4A
+Taxpunkte
+4.4.5
+4.5
+4.5.1
+4.5.2
+5.
+5.1
+5.2
+5.3
+
+5.4
+5.5
+
+5.6
+5.6.1
+
+1
+2
+
+Personen, die Anspruch auf Prämienverbilligung haben, werden von den Gebühren
+nach den Ziffern 4.4.1 und 4.4.4 befreit.
 Lastenausgleich zwischen den Familienausgleichskassen
 Mahnung für das Einreichen der Kennzahlen nach Art. 16f KFamZG 1
 Verfügung Lastenanteil (Art. 16d Abs. 2 KFamZG)
+Gebühren des Amts für Geoinformation
+…
+…
+Geografische Daten in numerischer Form
+(Bereitstellungskosten)
+a erster Datensatz pro Bestellung
+b jeder weitere Datensatz der gleichen Bestellung
+Geografische Daten in grafischer Form
+Bearbeitung zuzüglich Materialkosten (Papier, Film usw.)
+Zugriff auf kantonale Geodaten-Infrastruktur
+a Mehranforderungen an technische Infrastruktur
+b Einrichten und Pflege des Zugriffs mit Zugangsberechtigungsstufe B und C
+c kundenspezifische Dienstleistungen
+Zugriff mit Informatikmitteln auf Grundstückdateninformationssysteme
+Grundstückdateninformationssystem GRUDIS je Kalenderjahr
+a Banken, Pensionskassen und Versicherungen
+Bemessungsgrundlage der Gebühr ist das Hypothekarvolumen im Kanton Bern, das
+heisst sämtliche Forderungen, die durch Grundstücke gedeckt werden, die im Kanton
+Bern liegen. Die Hypothekarforderungen umfassen die Hypothekaranlagen und die festen Vorschüsse gegen hypothekarische Deckung. Massgebend ist das Hypothekarvolumen am 31. Dezember des Vorjahres.
+b Gebäudeversicherung
+c Gemeinden
+Bemessungsgrundlage bildet die Anzahl der Gemeindemitglieder (P) am 31. Dezember
+des Vorjahres. Bei Einwohnergemeinden entspricht P der mittleren Wohnbevölkerung
+gemäss Artikel 7 des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)2
+Die Gebühr beträgt höchstens
+Der Zugriff für Gemeindeverbände ist gebührenfrei, sofern alle Mitgliedsgemeinden einen gebührenpflichtigen Zugang auf GRUDIS haben. Ist dies nicht der Fall, so hat der
+Gemeindeverband die Gebühren dieser Gemeinden zu übernehmen.
+d Nachführungsgeometerinnen und Nachführungsgeometer
+Bemessungsgrundlage bildet die Anzahl der Einwohnerinnen und Einwohner (P) am
+31. Dezember des Vorjahres aller Gemeinden, deren amtliche Vermessung die Nachführungsgeometerin bzw. der Nachführungsgeometer nachführt.
+P entspricht der mittleren Wohnbevölkerung gemäss Artikel 7 FILAG
+e Im Notariatsregister des Kantons Bern eingetragene Notarinnen und Notare
+f Versorgungs- und Entsorgungswerke
 
 BSG 832.71
-
-100
-100
-100
-100
+BSG 631.1
 
 25
 60
+
+135
+60
+nach Zeitaufwand
+nach Zeitaufwand
+und betrieblichen
+Mehrkosten
+
+0,01 Promille des
+Hypothekarvolumens
+5000
+
+150 + P * 0.30
+10’000
+
+P * 0.065
+1500
+
+4
+
+154.21-A4A
+Taxpunkte
+
+5.6.2
+
+Bemessungsgrundlage bildet die Anzahl der durch das Werk versorgten Personen (P).
+Die Gebühr berechnet sich nach folgender Formel:
+36 *√P
+Für die Anzahl der versorgten Personen sind die Verhältnisse am 31. Dezember des
+Vorjahres massgebend.
+Die Gebühr beträgt mindestens
+Die Gebühr beträgt höchstens
+Für Werke, deren Anzahl versorgter Personen nicht bestimmbar ist, beträgt die Gebühr
+g Ausgleichskasse des Kantons Bern
+h Behörden des Bundes
+Grundstückdateninformationssystem eGRIS (Terravis)
+a Banken, Pensionskassen und Versicherungen
+Elektronischer Auszug von Grundbuchdaten und Nutzung des elektronischen Geschäftsverkehrs.
+
+5.7
+5.8
+5.9
+
+Bei Nutzung von eGRIS (Terravis) und GRUDIS ist nur eine Gebühr zu entrichten.
+b Urkundspersonen
+Elektronischer Auszug von Grundbuchdaten und Nutzung des elektronischen Geschäftsverkehrs.
+Bei Nutzung von eGRIS (Terravis) und GRUDIS ist nur eine Gebühr zu entrichten.
+Elektronischer Auszug von Grundbuchdaten ohne Nutzung des elektronischen Geschäftsverkehrs: Gebühr pro heruntergeladenen Auszug
+c Rechtsanwältinnen und Rechtsanwälte
+Elektronischer Auszug von Grundbuchdaten ohne Nutzung des elektronischen Geschäftsverkehrs: Gebühr pro heruntergeladenen Auszug
+d Behörden des Bundes
+Elektronischer Auszug von Grundbuchdaten ohne Nutzung des elektronischen Geschäftsverkehrs: Gebühr pro heruntergeladenen Auszug
+Bei Nutzung von eGRIS (Terravis) und GRUDIS ist nur eine Gebühr zu entrichten.
+Vorgefertigte Druckerzeugnisse
+Spezialarbeiten
+Bearbeitungskosten
+Beschaffungswesen
+a Grundgebühr
+b Ausarbeitung der Ausschreibungsunterlagen
+
+5.10
+
+Werkvertragswesen
+a Administration Werkvertragswesen Grundgebühr
+b Bearbeitungsgebühr
+
+5.11
+
+Verschiedenes
+a Porto und Verpackung
+b Express und Fax
+c Vermietung von technischen Instrumenten
+d Kleinbezüge
+
+5000
+25’000
+5000
+gebührenfrei
+3000
+
+0,01 Promille des
+Hypothekarvolumens
+
+1 500
+8
+
+8
+
+8
+3000
+40 bis 200
+nach Zeitaufwand
+500 bis 2500
+bis 2 Prozent des
+Vergabepreises
+500 bis 2500
+bis 4 Promille der
+Abrechnungssumme
+5 bis 25
+5 bis 25
+50 bis 250 pro
+Tag
+10 bis 50
+
+5
+
+154.21-A4A
+Taxpunkte
+5.12
+
+ÖREB-Kataster
+a Unbeglaubigter Auszug pro Grundstück
+b Beglaubigung anlässlich der Erstellung eines Auszugs
+
+50
+10
 
 1
 
@@ -6913,9 +7406,9 @@ BSG 215.326.2
 
 154.21-A5A
 
-Anhang 5A: Gebührentarif der Polizei- und Militärdirektion
+Anhang 5A: Gebührentarif der Sicherheitsdirektion
 (ohne SVSA und Kapo)
-(Stand 01.01.2018)
+(Stand 01.01.2020)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -6932,18 +7425,18 @@ Taxpunkte
 Generalsekretariat
 ...
 ...
-Amt für Migration und Personenstand
+Amt für Bevölkerungsdienste
 Abteilung Zivilstands- und Bürgerrechtsdienst
 Bürgerrechtsdienst
 Erteilung des Kantonsbürgerrechts an Schweizerinnen und Schweizer pro Gesuch
-(Art. 8 Abs. 2 KBüG 1)
+(Art. 8 Abs. 2 KBüG1)
 Prüfung und Beurkundung des kommunalen Einbürgerungsentscheids bei bestehendem Kantonsbürgerrecht pro Gesuch (Art. 8 Abs. 1 KBüG)
 Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Einzelpersonen mit oder ohne minderjährige Kinder pro Gesuch (Art. 16
 KBüG)
 Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, mit oder ohne minderjährige Kinder pro Gesuch (Art. 16 KBüG)
 Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an minderjährige Ausländerinnen und Ausländer, die sich ohne ihre Eltern einbürgern lassen
 (Art. 16 KBüG)
-Nichtigerklärung der ordentlichen Einbürgerung (Art. 36 Abs. 3 BüG 2)
+Nichtigerklärung der ordentlichen Einbürgerung (Art. 36 Abs. 3 BüG2)
 Entlassung aus dem Schweizer Bürgerrecht pro Gesuch
 (Art. 37 Abs. 1 BüG)
 Entlassung aus dem Gemeindebürgerrecht pro Gesuch (Art. 23 Abs. 1 KBüG)
@@ -6956,9 +7449,7 @@ Abweisung des Einbürgerungsgesuchs
 3.1.1.11
 
 Sistierung oder Trennung des Einbürgerungsgesuchs
-Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens
-Zivilstandsdienst
-Behandlung eines Gesuches um Namensänderung (Art. 30 Abs. 1 ZGB 3)
+Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens bei Gesuchen von ausländischen Einzelpersonen mit oder ohne minderjährige Kinder
 
 3.1.1.1
 3.1.1.2
@@ -6971,16 +7462,12 @@ Behandlung eines Gesuches um Namensänderung (Art. 30 Abs. 1 ZGB 3)
 3.1.1.7
 
 3.1.1.12
-3.1.2
-3.1.2.1
 
 1
 2
-3
 
 BSG 121.1
 SR 141.0
-SR 210
 
 120
 80
@@ -6998,15 +7485,18 @@ Gebühr wie
 Ziff. 3.1.1.1
 bis 3.1.1.5
 kostenfrei
-240
-
-100 bis 1000
+240 bis 1000
 
 2
 
 154.21-A5A
 Taxpunkte
 
+3.1.1.13
+
+3.1.1.14
+3.1.2
+3.1.2.1
 3.1.2.2
 
 3.1.2.3
@@ -7017,8 +7507,14 @@ Taxpunkte
 5.
 5.1
 
-Bekanntgabe von Personendaten an die Behörden der Heimatgemeinde (Art. 49 Abs.
-1 ZStV 1 sowie Art. 16 Abs. 1 ZV 2)
+Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens bei Gesuchen von ausländischen Personen, die miteinander verheiratet
+sind oder in eingetragener Partnerschaft leben, mit oder ohne minderjährige Kinder
+Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens bei Gesuchen von minderjährigen Ausländerinnen und Ausländern, die
+sich ohne ihre Eltern einbürgern lassen
+Zivilstandsdienst
+Behandlung eines Gesuches um Namensänderung (Art. 30 Abs. 1 ZGB 1)
+Bekanntgabe von Personendaten an die Behörden der Heimatgemeinde (Art. 49a
+ZStV2 sowie Art. 16 Abs. 1 ZV3)
 a auf Anfrage im Einzelfall
 b systematische Ereignismitteilung, pro Ereignis
 c Bestandeslisten, pro Liste
@@ -7026,8 +7522,7 @@ Bearbeitung von Anträgen zum Bürgerrecht nach Gemeindezusammenschlüssen pro
 Antrag (Art. 3 Abs. 2 und Art. 31 Abs. 1 KBüG)
 Die übrigen Gebühren des Zivilstandsdienstes richten sich nach der Gebührenverordnung des Bundes
 Abteilung Pass- und Identitätskartendienst
-3
-Anbringen einer Richtigkeitsbescheinigung auf einer Ausweiskopie (Art. 15 EV AwG )
+Anbringen einer Richtigkeitsbescheinigung auf einer Ausweiskopie (Art. 15 EV AwG 4)
 Erstellung einer Ausweiskopie (Art. 15 EV AwG)
 Amt für Bevölkerungsschutz, Sport und Militär
 Prüfung von Schutzraum-Baubewilligungsgesuchen nach den «Technischen Weisungen für den privaten Schutzraumbau, TWP 1984»
@@ -7066,28 +7561,22 @@ spezielle Schutzräume, TWS 1982», pro Schutzraum
 ...
 5.4.2
 ...
-Bei nachträglichen Projektänderungen und Änderungsgesuchen von bestehenden
-5.5
-Schutzräumen bzw. für ausserordentliche Abnahmen können die Tarife gemäss 5.1
-bis 5.4 bis zum zweifachen erhöht werden.
-5.6
-Prüfung von Schutzraum-Befreiungsgesuchen, pro Gesuch
-5.7
-Prüfung von Schutzraum-Aufhebungsgesuchen, pro Gesuch
-5.8
-Prüfung von Schutzraumanpassungsgesuchen, pro Gesuch
-Keine Gebühren werden erhoben für den baulichen Zivilschutz betreffend Gesuche
-von Bund, Kanton, Gemeinden, Landeskirchen, Stiftungen und privaten Heimen mit
-5.9
-mehrheitlich öffentlicher Beteiligung sowie für freiwillige Massnahmen.
 
 1
 2
 3
+4
 
+SR 210
 SR 211.112.2
-SR 212.121
+BSG 212.121
 BSG 123.22
+
+240 bis 1500
+
+240 bis 500
+
+100 bis 1000
 
 kostenfrei
 5
@@ -7109,23 +7598,37 @@ kostenfrei
 
 800
 
-180
-210
-210
-
 3
 
 154.21-A5A
 Taxpunkte
 
+5.5
+5.6
+5.7
+5.8
+5.9
 5.10
 5.11
 5.12
 
+Bei nachträglichen Projektänderungen und Änderungsgesuchen von bestehenden
+Schutzräumen bzw. für ausserordentliche Abnahmen können die Tarife gemäss 5.1
+bis 5.4 bis zum zweifachen erhöht werden.
+Prüfung von Schutzraum-Befreiungsgesuchen, pro Gesuch
+Prüfung von Schutzraum-Aufhebungsgesuchen, pro Gesuch
+Prüfung von Schutzraumanpassungsgesuchen, pro Gesuch
+Keine Gebühren werden erhoben für den baulichen Zivilschutz betreffend Gesuche
+von Bund, Kanton, Gemeinden, Landeskirchen, Stiftungen und privaten Heimen mit
+mehrheitlich öffentlicher Beteiligung sowie für freiwillige Massnahmen.
 Abnahme und Betriebsgenehmigung, Kontrolle, Sperrung, teilweise Sperrung und
 Aufhebung von stationären Sportschiessanlagen, pro Anlage
 Betriebsgenehmigung von temporären Sportschiessanlagen, pro Anlage
 Bearbeitung von Plausibilitätsprüfungen, ab dem dritten Fall pro Zivilschutzorganisation und Jahr, pro Stellungnahme
+
+180
+210
+210
 
 200
 50
@@ -7137,7 +7640,7 @@ Bearbeitung von Plausibilitätsprüfungen, ab dem dritten Fall pro Zivilschutzor
 
 Anhang 5B: Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes
 (SVSA)
-(Stand 01.06.2018)
+(Stand01.01.2020)
 Die nachstehenden Gebühren sind in Franken angegeben.
 Franken
 1.
@@ -7180,9 +7683,7 @@ Kontrollprüfungen und Kontrollfahrten aller Kategorien
 1.8.2
 1.8.3
 
-1.8.4
-1.8.5
-1.8.6
+1
 
 Andere, in diesem Tarif nicht ausdrücklich erwähnte praktische Prüfungen für
 Fahrzeugführerinnen und -führer und Schiffsführerinnen und -führer
@@ -7191,6 +7692,7 @@ Schiffen
 a Prüfung in Gruppen
 b Einzelprüfung
 c…
+d Einzelprüfung gemäss Chauffeurzulassungsverordnung (CZV)1
 Eignungsabklärungen
 Prüfung der verkehrspsychologischen Eignung durch Mitarbeiterinnen und
 Mitarbeiter des Strassenverkehrs- und Schifffahrtsamtes
@@ -7204,9 +7706,8 @@ Schwere Motorwagen (ganze Prüfung, Teilprüfung)
 Traktoren, Motorkarren, Motoreinachser (ganze Prüfung, Teilprüfung)
 a landwirtschaftliche
 b gewerbliche
-Leichte Arbeitsmaschinen (ganze Prüfung, Teilprüfung)
-Schwere Arbeitsmaschinen (ganze Prüfung, Teilprüfung)
-Arbeitskarren (gewerbliche und landwirtschaftliche) bis 3'500 kg Gesamtgewicht (ganze Prüfung, Teilprüfung)
+
+SR 741.521
 
 80.– bis 400.–
 80.– bis 400.–
@@ -7218,6 +7719,7 @@ Ansatz gemäss Prüfungsgebühr der entsprechenden Kategorie
 80.– bis 400.–
 
 20.– bis 100.–
+30.– bis 150.–
 60.– bis 300.–
 
 150.– bis 750.–
@@ -7228,15 +7730,11 @@ gebührenfrei
 120.– bis 600.–
 60.– bis 300.–
 120.– bis 600.–
-120.– bis 600.–
-120.– bis 600.–
-60.– bis 300.–
 
 2
-
-154.21-A5B
-Franken
-
+1.8.4
+1.8.5
+1.8.6
 1.8.7
 1.8.8
 1.8.9
@@ -7245,6 +7743,10 @@ Franken
 1.8.12
 1.8.13
 
+154.21-A5B
+Leichte Arbeitsmaschinen (ganze Prüfung, Teilprüfung)
+Schwere Arbeitsmaschinen (ganze Prüfung, Teilprüfung)
+Arbeitskarren (gewerbliche und landwirtschaftliche) bis 3'500 kg Gesamtgewicht (ganze Prüfung, Teilprüfung)
 Arbeitskarren (gewerbliche und landwirtschaftliche) über 3'500 kg Gesamtgewicht (ganze Prüfung, Teilprüfung)
 Anhänger bis 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze Prüfung, Teilprüfung)
 Anhänger über 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze
@@ -7290,13 +7792,11 @@ a Vergnügungsschiffe und Sportboote
 b Schiffe für gewerbsmässigen Personen- und Warentransport
 c Schiffe besonderer Bauart
 d Geräuschmessung
-1.11.2 Administrative Kontrolle bei Beanstandungen
-Behandlung eines Gesuchs zum Ablegen einer Prüfung in einem anderen
-1.12
-Kanton
-1.13
-Verspätetes Abmelden oder Fernbleiben von einer Prüfung
 
+Franken
+120.– bis 600.–
+120.– bis 600.–
+60.– bis 300.–
 120.– bis 600.–
 60.– bis 300.–
 120.– bis 600.–
@@ -7326,13 +7826,17 @@ Fahrzeug pro Person
 150.– bis 750.–
 150.– bis 750.–
 100.– bis 400.–
-30.– bis 120.–
-20.– bis 100.–
 
 3
 
 154.21-A5B
 
+1.11.2 Administrative Kontrolle bei Beanstandungen
+Behandlung eines Gesuchs zum Ablegen einer Prüfung in einem anderen
+1.12
+Kanton
+1.13
+Verspätetes Abmelden oder Fernbleiben von einer Prüfung
 1.13.1 Fernbleiben ohne Abmeldung
 1.13.2
 
@@ -7382,11 +7886,11 @@ Inspektion von Fahrunterricht
 Nichteinhalten der Melde- und Registrierungspflichten im Meldesystem VKU
 und PGS (Erfassen, Löschen, Ändern von Kursen, Terminen, Teilnehmerinnen und Teilnehmern, Kursleiterinnen und Kursleitern usw.)
 a verspätetes Ein- oder Austragen von Kursen oder Schulungen (vor Kursoder Schulungsdurchführung)
-b verspätetes Ein- oder Austragen von Kurs- oder Schulungsteilnehmenden
-(vor Kurs- oder Schulungsdurchführung)
-c Meldung von Kursen oder Schulungen nach deren Durchführung
 
 Franken
+30.– bis 120.–
+20.– bis 100.–
+
 Ansatz gemäss Prüfungsgebühr der entsprechenden Prüfung
 
 30.– bis 150.–
@@ -7410,13 +7914,14 @@ gebührenfrei
 Inspektorin oder Inspektor
 
 30.– bis 150.–
-30.– bis 150.–
-30.– bis 150.–
 
 4
 
 154.21-A5B
 Franken
+b verspätetes Ein- oder Austragen von Kurs- oder Schulungsteilnehmenden
+(vor Kurs- oder Schulungsdurchführung)
+c Meldung von Kursen oder Schulungen nach deren Durchführung
 d Meldung von Kurs- oder Schulungsteilnehmenden (nach Kurs- oder Schulungsdurchführung)
 
 2.2.6
@@ -7440,7 +7945,6 @@ d Meldung von Kurs- oder Schulungsteilnehmenden (nach Kurs- oder Schulungsdurchf
 3.2
 3.2.1
 3.2.2
-3.2.3
 
 Nichtdurchführung oder Abbruch einer Inspektion infolge von Umständen,
 welche die betroffene Person zu vertreten hat
@@ -7477,10 +7981,9 @@ Motorfahrrädern
 Ausstellen einer neuen Kombination Halterin/Halter, Fahrzeug/Schiff, Kontrollschild oder Kennzeichen/Kontrollmarke
 Ausstellen eines Kollektivfahrzeugausweises für Motorfahrzeuge, Anhänger
 oder Schiffe
-Ändern der Haftpflichtversicherung, des Fahrzeugbeschriebes, Eintragen
-oder Löschen von Auflagen, Verfügungen oder Bewilligungen, Verlängern
-eines befristeten Ausweises
 
+30.– bis 150.–
+30.– bis 150.–
 30.– bis 150.–
 Ansatz gemäss Gebühr
 der entsprechenden
@@ -7505,9 +8008,13 @@ Inspektion
 
 20.– bis 100.–
 60.– bis 100.–
-20.– bis 60.–
 
 5
+
+154.21-A5B
+Franken
+
+3.2.3
 3.2.4
 3.2.5
 3.2.6
@@ -7531,9 +8038,9 @@ Inspektion
 3.3
 3.3.1
 
-3.3.2
-
-154.21-A5B
+Ändern der Haftpflichtversicherung, des Fahrzeugbeschriebes, Eintragen
+oder Löschen von Auflagen, Verfügungen oder Bewilligungen, Verlängern
+eines befristeten Ausweises
 Gültigmachen eines annullierten Ausweises
 Austausch eines gültigen Ausweises
 Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer eines Ersatzfahrzeugausweises oder einer Ersatzfahrzeugbewilligung
@@ -7568,10 +8075,8 @@ d übrige motorsportliche Veranstaltungen
 e nautische Veranstaltungen
 f nautische Bewilligungen
 g Zuschlag für aufwändige Korrespondenzen, Besichtigungen oder Besprechungen
-h Zuschlag für beschleunigte Bearbeitung von zu spät eingereichten Gesuchen
-Ausnahmefahrzeuge und Ausnahmetransporte
 
-Franken
+20.– bis 60.–
 20.– bis 60.–
 20.– bis 60.–
 20.– bis 100.–
@@ -7602,12 +8107,13 @@ Franken
 150.– bis 750.–
 150.– bis 750.–
 100.– bis 500.–
-50.– bis 250.–
 
 6
 
 154.21-A5B
 Franken
+
+3.3.2
 
 3.3.3
 
@@ -7622,11 +8128,13 @@ Franken
 
 3.4.2
 3.4.3
-3.4.4
 
+h Zuschlag für beschleunigte Bearbeitung von zu spät eingereichten Gesuchen
+Ausnahmefahrzeuge und Ausnahmetransporte
 a Bewilligungen mit Gesamtgewicht bis 40 Tonnen, Länge bis 25 m, Breite
 bis 3 m, Höhe bis 4 m, Überhang vorne bis 5 m, Überhang hinten bis 7 m,
-bis 3 Fahrten oder Strecken, Gültigkeit höchstens ein Monat
+bis 3 Hin- und Rückfahrten zu einem gleichbleibenden Ablade-/Einsatzort,
+Gültigkeit höchstens ein Monat
 b höchstens einjährige Bewilligungen entsprechend Buchstabe a
 c mehrjährige Bewilligungen entsprechend Buchstabe a
 d Zuschläge für Bewilligungen, bei denen der Rahmen gemäss Buchstabe a
@@ -7640,8 +8148,8 @@ d Zuschläge für Bewilligungen, bei denen der Rahmen gemäss Buchstabe a
 e Dauerbewilligungen für Motorschlitten, Pistenfahrzeuge, landwirtschaftliche Ausnahmefahrzeuge, Schaustellerfahrzeuge
 f Sonderverarbeitung zu spät eingereichter Gesuche
 Sonntags- und Nachtfahrbewilligungen
-a Bewilligungen mit Gültigkeit bis ein Monat sowie Bewilligungen für Fahrten
-im Interesse der Oeffentlichkeit
+a Bewilligungen mit einer Gültigkeit von höchstens einem Monat sowie
+Bewilligungen für Fahrten im Interesse der Öffentlichkeit
 b Bewilligungen mit mehrmonatiger Gültigkeit
 Verwendung von Fahrzeugen ohne Kontrollschilder und ohne Fahrzeugausweis im werkinternen Verkehr auf öffentlichen Strassen
 a Bewilligung für höchstens ein Jahr
@@ -7662,11 +8170,8 @@ b Schilderpaar
 Ausgabe vorübergehend hinterlegter Kontrollschilder für ein Motorfahrzeug
 oder einen Anhänger
 Verlängerung der Hinterlegungsdauer von Kontrollschildern für ein Motorfahrzeug oder einen Anhänger um ein Jahr
-Gebühr für die administrative Übertragung einer Kontrollschildnummer unter
-Motorfahrzeughalterinnen und Motorfahrzeughaltern oder die Übertragung
-auf ein anderes Schiff
-a bei gleich bleibender Kombination Fahrzeug und Kontrollschildnummer
-b in allen übrigen Fällen
+
+50.– bis 250.–
 
 50.– bis 250.–
 80.– bis 400.–
@@ -7698,13 +8203,18 @@ b in allen übrigen Fällen
 20.– bis 60.–
 20.– bis 60.–
 
-100.– bis 300.–
-50.– bis 250.–
-
 7
 
 154.21-A5B
 Franken
+
+3.4.4
+
+Gebühr für die administrative Übertragung einer Kontrollschildnummer unter
+Motorfahrzeughalterinnen und Motorfahrzeughaltern oder die Übertragung
+auf ein anderes Schiff
+a bei gleich bleibender Kombination Fahrzeug und Kontrollschildnummer
+b in allen übrigen Fällen
 c Die Gebühr wird nicht erhoben bei der Übertragung von Kontrollschildern
 für landwirtschaftliche Fahrzeuge, Arbeits- und Ausnahmefahrzeuge sowie
 bei der Übertragung von Kontrollschildern infolge Erbgangs bei gleich bleibender Kombination Fahrzeug und Kontrollschildnummer.
@@ -7720,7 +8230,7 @@ Zuschlag bei Expressbehandlung von Kontrollschilderbestellungen
 3.4.8
 
 Rücktritt nach einem Online-Kontrollschildererwerb (Art. 26a StrVV) bei
-einem Erwerbsbetrag ab CHF 500.–
+einem Erwerbsbetrag ab CHF 100.–
 
 3.4.9
 3.5
@@ -7739,10 +8249,6 @@ einem Erwerbsbetrag ab CHF 500.–
 
 4.1.6
 4.1.7
-4.2
-4.2.1
-4.2.2
-4.2.3
 
 Bewilligung zur Weiterverwendung des bisherigen Schiffskontrollschildes
 ...
@@ -7772,10 +8278,9 @@ Behandlung eines Gesuchs um Rückgabe eines entzogenen Lernfahr- oder
 Führerausweises oder um Aufhebung eines Fahrverbotes oder einer Verweigerungsverfügung.
 Alle übrigen, in Ziffer 4.1 nicht ausdrücklich erwähnten Verfügungen und
 Massnahmen nach SVG, VZV und BSG
-Massnahmen gegenüber Fahrlehrerinnen und Fahrlehrern
-Verwarnungen gemäss Artikel 26 Absatz 1 der eidgenössischen Fahrlehrerverordnung
-Entzug der Fahrlehrerbewilligung
-Anordnung einer Kontrollprüfung gegenüber Fahrlehrerinnen und Fahrlehrern
+
+100.– bis 300.–
+50.– bis 250.–
 
 10.– bis 50.–
 5 bis 15 Prozent des
@@ -7799,15 +8304,15 @@ gebührenfrei
 80.– bis 400.–
 100.– bis 500.–
 
-100.– bis 500.–
-200.– bis 1000.–
-150.– bis 750.–
-
 8
 
 154.21-A5B
 Franken
 
+4.2
+4.2.1
+4.2.2
+4.2.3
 4.2.4
 4.3
 4.3.1
@@ -7822,6 +8327,10 @@ Franken
 5.
 5.1
 
+Massnahmen gegenüber Fahrlehrerinnen und Fahrlehrern
+Verwarnungen gemäss Artikel 26 Absatz 1 der eidgenössischen Fahrlehrerverordnung
+Entzug der Fahrlehrerbewilligung
+Anordnung einer Kontrollprüfung gegenüber Fahrlehrerinnen und Fahrlehrern
 Andere Verfügungen und Massnahmen gegenüber Fahrschulen, Fahrlehrerinnen und Fahrlehrern
 Wiedererwägungsgesuche und Vollzug
 Behandlung eines Wiedererwägungsgesuches im Administrativverfahren
@@ -7867,26 +8376,17 @@ Zugriff auf Daten im elektronischen Abrufverfahren
 Halterauskünfte aufgrund von Nachschlagungen durch die Behörde
 a geringe Anzahl gleichzeitiger, einfacher Abfragen (pauschal)
 b grosse Anzahl einfacher Abfragen und komplexe Abfragen
+Erstellen von Datenauszügen aus Fahrzeugregistern (z.B. für eine Wiederinverkehrsetzung)
 Besonderer Bezugsaufwand bei Verkehrssteuern und Gebühren
 a Halbjährliche Steuerveranlagung je Halbjahr und je Kontrollschild
 b Behandlung von Teilzahlungs- und Stundungsgesuchen bei Fahrzeughaltern mit grossem Fahrzeugbestand
-c schriftliche Androhung einer Betreibung
 
+5.2.5
 5.3
 
-5.4
-
-Verkauf von Drucksachen und Material
-
-5.5
-
-Expressporti, Nachnahmegebühren, Frachtkosten
-Reisekosten (Führer-, Fahrzeugprüfungen, Inspektionen und Instruktionen
-ausserhalb der Verkehrsprüfzentren, Schiffs- und Schiffsführerprüfungen je
-nach Prüfungsort, Augenscheine, Ortsbesichtigungen usw.)
-
-5.6
-
+100.– bis 500.–
+200.– bis 1000.–
+150.– bis 750.–
 100.– bis 500.––
 
 100.– bis 500.–
@@ -7911,16 +8411,28 @@ nach vertraglicher
 Vereinbarung
 20.– bis 100.–
 nach Aufwand
+50.- bis 250.-
+
 10.– bis 50.–
 100.– bis 500.–
-30.– bis 150.–
-nach vertraglicher
-Vereinbarung
-nach Aufwand
 
 9
 
 154.21-A5B
+c schriftliche Androhung einer Betreibung
+
+5.4
+
+Verkauf von Drucksachen und Material
+
+5.5
+
+Expressporti, Nachnahmegebühren, Frachtkosten
+Reisekosten (Führer-, Fahrzeugprüfungen, Inspektionen und Instruktionen
+ausserhalb der Verkehrsprüfzentren, Schiffs- und Schiffsführerprüfungen je
+nach Prüfungsort, Augenscheine, Ortsbesichtigungen usw.)
+
+5.6
 
 a Fahrt zu einem Kunden oder einer Kundin (inkl. Rückfahrt)
 
@@ -7948,6 +8460,11 @@ Veranlasst eine Leistungsempfängerin oder ein Leistungsempfänger eine
 grosse Anzahl gleichartiger Leistungen gleichzeitig, kann der untere Gebührenrahmen für die einzelne Leistung um bis zu 75 Prozent reduziert werden.
 
 Franken
+30.– bis 150.–
+nach vertraglicher
+Vereinbarung
+nach Aufwand
+
 2.– bis 5.–
 pro km
 25.– bis 125.–
@@ -7965,21 +8482,14 @@ nach Aufwand
 154.21-A5C
 
 Anhang 5C: Gebührentarif Kantonspolizei (Kapo)
-(Stand 01.02.2015)
+(Stand 01.01.2020)
 
-Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4, Absatz 2, vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8
-des allgemeinen Teils anzuwenden.
+Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 Absatz 2 vom allgemeinen Teil angegebenen Werts. Für Gebühren nach Zeitaufwand ist Artikel 8 des
+allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
 1.1
-1.2
-1.3
-1.4
-1.5
-1.6
-1.7
-1.8
-1.9
+
 2.
 2.1
 2.1.1
@@ -7994,7 +8504,8 @@ Taxpunkte
 
 Arbeitsleistungen von Mitarbeitenden
 Instruktionen, Vor- und Nachbereitungsarbeiten, Arbeitsstunden vor Ort
-Tatbestandesaufnahmen, Auswertungen, Gutachten und Vorabklärungen in Ermittlungsverfahren (sofern verrechenbar), Spezialmessungen (Lärmakkustik)
+Tatbestandesaufnahmen, Auswertungen, Gutachten und Vorabklärungen in
+Ermittlungsverfahren (sofern verrechenbar), Spezialmessungen (Lärmakkustik)
 Zuführungen von Personen in jegliche Institutionen und Personentransporte für
 Institutionen
 Untersuchungen, Gutachten, Expertisen in Fachbereichen, Teilnahme an Plangenehmigungsverfahren
@@ -8003,8 +8514,7 @@ Arbeiten für Dritte (im Auftragsverhältnis)
 Über den ordentlichen Polizeidienst (Grundversorgung) hinausgehender Sicherheitsdienst inkl. Pikettstellung bei Anlässen und Veranstaltungen, sofern nicht
 anderweitig durch ein anderes Gemeinwesen geregelt
 Suchaktionen (einzelfallweise)
-1
-Verfügungen gestützt auf das Polizeigesetz vom 8. Juni 1997 (PolG ) und das
+Verfügungen gestützt auf das Polizeigesetz vom 8. Juni 1997 (PolG 1) und das
 Konkordat vom 15. November 2007 über Massnahmen gegen Gewalt anlässlich
 von Sportveranstaltungen
 Einsatzmittel, Material und Gerätschaften
@@ -8028,6 +8538,15 @@ Lagerungskosten Material
 
 Vernichtungskosten Material
 Gerätschaften
+
+1.2
+1.3
+1.4
+1.5
+1.6
+1.7
+1.8
+1.9
 
 1
 
@@ -8100,7 +8619,8 @@ Taxpunkte
 3.6
 3.6.1
 
-Pauschale Einsatzgebühr für Apparatebenutzung inkl. Unterhalt des Gerätes (zusätzlich zu Kostenverrechnung Ziffer 1 des Tarifs)
+Pauschale Einsatzgebühr für Apparatebenutzung inkl. Unterhalt des Gerätes
+(zusätzlich zu Kostenverrechnung Ziffer 1 des Tarifs)
 Gerätschaften im Wert bis CHF 5000.–
 Gerätschaften im Wert von CHF 5000.– bis 10’000.–
 Gerätschaften im Wert über CHF 10’000.–
@@ -8118,13 +8638,15 @@ Grundgebühren
 Grundgebühren Motorräder
 Grundgebühren Personenwagen
 Grundgebühren Spezialfahrzeuge
-Grundgebühren Wasserwerferfahrzeug inkl. Begleitmannschaft (sofern nicht anders geregelt)
+Grundgebühren Wasserwerferfahrzeug inkl. Begleitmannschaft (sofern nicht
+anders geregelt)
 Gebrauchsentschädigungen
 Motorräder pro Kilometer
 Personenwagen pro Kilometer
 Spezialfahrzeuge pro Kilometer
 Betriebsstunden Spezialfahrzeuge, wenn keine Kilometerentschädigung geschuldet ist
-Wasserwerferfahrzeug inkl. Begleitmannschaft pro 24 Stunden (sofern nicht anders geregelt)
+Wasserwerferfahrzeug inkl. Begleitmannschaft pro 24 Stunden (sofern nicht
+anders geregelt)
 Boote
 ...
 Boote mit Aussenbordmotor pro Stunde
@@ -8209,10 +8731,13 @@ Taxpunkte
 5.2.1
 5.2.2
 5.2.3
-6.
-6.1
-6.1.1
-6.1.2
+5.3
+5.3.1
+5.3.2
+5.3.3
+5.4
+5.5
+5.6
 
 Einstellgebühr für polizeilich sichergestellte Schiffe aller Art pro Tag (ab Zeitpunkt
 der Freigabe, der Beschlagnahmungsverfügung usw.)
@@ -8227,8 +8752,9 @@ Brandalarmsysteme (Typ F)
 Die jährliche Anschlussgebühr entfällt bei Alarmanlagen aus Objekten, die rein
 ideellen Zwecken dienen (z.B.: Museen)
 Einmalige Behandlungs- und Aufschaltgebühr inkl. Erstellung des Einsatzdispositives, exkl. Brandalarmsysteme
-Gebühr für Fehlalarme (ohne Feueralarme) aus Alarmanlagen mit und ohne direkten Polizeianschluss, wenn dadurch ein Einsatz der Polizei ausgelöst worden ist.
-Verrechnung ab dem 2. Fehlalarm pro Kalenderjahr
+Gebühr für Fehlalarme (ohne Feueralarme) aus Alarmanlagen mit und ohne
+direkten Polizeianschluss, wenn dadurch ein Einsatz der Polizei ausgelöst worden
+ist. Verrechnung ab dem 2. Fehlalarm pro Kalenderjahr
 bei Alarmanlagen mit Polizeianschluss oder Alarmanlagen, deren Alarme von einer
 privaten Alarmzentrale mittels Alarmlink der Kantonspolizei übermittelt werden
 bei Alarmanlagen, deren Alarme von einer privaten Alarmzentrale telefonisch oder
@@ -8250,12 +8776,14 @@ ARV-Angelegenheiten
 Befreiungsverfügung pro Person
 Pauschale für Transportbegleitungen
 Mahnung bei Bewilligungserneuerung
-Verschiedenes
-Die Gebühren dieses Anhangs können reduziert werden, wenn
-die vollumfängliche Gebührenerhebung offensichtlich zu unbilliger Härte führen
-würde
-die Amtshandlung für eine Organisation mit dauerndem oder vorübergehendem
-gemeinnützigen oder wohltätigen Zweck erfolgt
+Vollzug der Gesetzgebung über das Erbringen von Sicherheitsdienstleistungen
+durch Private
+Verfahren auf Erteilung einer Betriebsbewilligung (Erteilung oder Ablehnung)
+Verwarnung oder Entzug einer Betriebsbewilligung
+Kontrolltätigkeit
+Hafterstehungsfähigkeitsprüfung
+Instruktionskurs Verkehrsdienste
+Instruktionskurs Identitätsfeststellung
 
 40
 10
@@ -8280,22 +8808,38 @@ gemeinnützigen oder wohltätigen Zweck erfolgt
 nach Zeitaufwand
 50
 80
-310
+130
 50
 
+500 bis 1000
+300 bis 800
+nach Zeitaufwand
+nach Zeitaufwand
+200 bis 400
+200 bis 400
+
 4
-
-154.21-A5C
-Taxpunkte
-
+5.7
+6.
+6.1
+6.1.1
+6.1.2
 6.1.3
-
 6.2
 
-der Anlass im kulturellen oder wirtschaftlichen, insbesondere touristischen Interesse einer breiteren Öffentlichkeit liegt, der sportlichen Ertüchtigung Vieler dient oder
-im Rahmen der Rechtsordnung politische Zwecke verfolgt
-Über Reduktionsgesuche bis zu einem Verzichtswert von CHF 5000.00 entscheidet das Polizeikommando abschliessend. Diesen Betrag übersteigende Gesuche
-beurteilt die Polizei- und Militärdirektion (POM).
+154.21-A5C
+Instruktionskurs Ordnungsbussen
+Verschiedenes
+Die Gebühren dieses Anhangs können reduziert werden, wenn
+die vollumfängliche Gebührenerhebung offensichtlich zu unbilliger Härte führen
+würde
+die Amtshandlung für eine Organisation mit dauerndem oder vorübergehendem
+gemeinnützigen oder wohltätigen Zweck erfolgt.
+...
+...
+
+Taxpunkte
+200 bis 400
 
 1
 
@@ -8423,8 +8967,8 @@ nach Zeitaufwand
 
 154.21-A7
 
-Anhang 7: Gebührentarif der Erziehungsdirektion
-(Stand 01.10.2018)
+Anhang 7: Gebührentarif der Bildungs- und Kulturdirektion
+(Stand 01.01.2020)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -8478,8 +9022,7 @@ Fachmittelschulausweisprüfung
 Fachmaturitätsprüfung
 Gymnasiale Bildungsgänge
 Maturitätsprüfung
-Einschreibung in gymnasiale Bildungsgänge, die spezifisch auf die Bedürfnisse
-Erwachsener ausgerichtet sind
+Einschreibung in gymnasiale Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind
 Mittelschulen, schriftlicher Verweis
 Berufsmaturitätsschulen für gelernte Berufsleute
 Einschreibung
@@ -8517,11 +9060,9 @@ Fachklassen Grafik
 
 154.21-A7
 
-1
-
 3.7a
 
-Aufnahmeverfahren Brückenangebote; Kosten für Sprachstandtest nach GER
+Aufnahmeverfahren Brückenangebote; Kosten für Sprachstandtest nach GER 1
 
 3.8
 3.8.1
@@ -8536,13 +9077,11 @@ Diplomprüfung
 Passerelle Berufsmaturität – universitäre Hochschule
 Einschreibung
 Abschlussprüfung
-Einschreibung in Vorbereitungskurse auf Fachhochschulstudiengänge in den
-Bereichen Technik und Informationstechnologie, Architektur, Bau- und Planungswesen
+Einschreibung in Vorbereitungskurse auf Fachhochschulstudiengänge in den Bereichen Technik und Informationstechnologie, Architektur, Bau- und Planungswesen
 Berufs-, Studien- und Laufbahnberatung; Berufsinformationszentren, Mahnungen
 Aufgehoben.
 Amt für Kultur
-Abtretungen von Reprographierechten für nicht wissenschaftliche Zwecke pro
-Aufnahme
+Abtretungen von Reprographierechten für nicht wissenschaftliche Zwecke pro Aufnahme
 Inanspruchnahme der Dokumentationsstelle für nicht wissenschaftliche Zwecke
 pro Std.
 Mahnungen und Rückrufe ab 2. Mal
@@ -8565,8 +9104,8 @@ Aufwändige Beantwortung von Voranfragen, Fachberichte, Amtsberichte, Bewilligun
 Gemeinsamer Europäischer Referenzrahmen für Sprachen
 
 Taxpunkte
-nach dem in
-Rechnung gestellten Aufwand
+nach dem in Rechnung gestellten
+Aufwand
 150
 300
 150
@@ -8584,481 +9123,250 @@ Rechnung gestellten Aufwand
 
 154.21-A8
 
-Anhang 8: Gebührentarif der Bau-, Verkehrs- und Energiedirektion
-(Stand 01.01.2016)
+Anhang 8: Gebührentarif der Bau- und Verkehrsdirektion
+(Stand 01.01.2020)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
-Die detaillierten Abstufungen innerhalb der angegebenen Gebührenrahmen
-werden nach sachlichen Kriterien durch die Fachämter vorgenommen. Für weitere, nur in Einzelfällen auftretende und deshalb in der nachfolgenden Zusammenstellung nicht einzeln aufgeführte Gebührentatbestände, werden die Kosten
-nach dem effektiv entstehenden Aufwand berechnet.
-Die Gebühren der nicht aufgeführten Ämter der Bau-, Verkehrs- und Energiedirektion richten sich nach dem allgemeinen Teil der Gebührenverordnung.
+Die Gebühren der nicht aufgeführten Ämter der Bau- und Verkehrsdirektion
+richten sich nach dem allgemeinen Teil der Gebührenverordnung.
 Taxpunkte
 1.
-2.
-2.1
-2.2
-2.3
+1.1
+1.1.1
+1.1.2
+1.1.3
+1.2
+1.2.1
 
-2.4
-2.5
+1.2.2
 
-2.6
-2.6.1
+1.2.3
+1.2.4
+1.2.5
 
-...
-Tarife des Amtes für Geoinformation
-…
-…
-Geografische Daten in numerischer Form
-(Bereitstellungskosten)
-a erster Datensatz pro Bestellung
-b jeder weitere Datensatz der gleichen Bestellung
-Geografische Daten in grafischer Form
-Bearbeitung zuzüglich Materialkosten (Papier, Film usw.)
-Zugriff auf kantonale Geodaten-Infrastruktur
-a Mehranforderungen an technische Infrastruktur
-b Einrichten und Pflege des Zugriffs mit Zugangsberechtigungsstufe B und C
-c kundenspezifische Dienstleistungen
-Zugriff mit Informatikmitteln auf Grundstückdateninformationssysteme
-Grundstückdateninformationssystem GRUDIS je Kalenderjahr
-a Banken, Pensionskassen und Versicherungen
-Bemessungsgrundlage der Gebühr ist das Hypothekarvolumen im Kanton
-Bern, das heisst sämtliche Forderungen, die durch Grundstücke gedeckt
-werden, die im Kanton Bern liegen. Die Hypothekarforderungen umfassen die
-Hypothekaranlagen und die festen Vorschüsse gegen hypothekarische
-Deckung. Massgebend ist das Hypothekarvolumen am 31. Dezember des
-Vorjahres.
-b Gebäudeversicherung
-c Gemeinden
+1.2.6
+1.2.7
+1.2.8
+1.3
+1.3.1
+1.3.2
+1.3.3
 
-135
-60
+Tarife des Amtes für Wasser und Abfall
+Allgemeine Bestimmungen
+Abnahmen und Kontrollen, soweit sie nicht in einem der nachfolgenden Tatbestände geregelt sind
+Fachberichte
+Freiwillige Vorprüfung von Reglementen
+Wassernutzung
+Erteilung, Erneuerung und wesentliche Änderung von Konzessionen und Nutzungsbewilligungen
+a Nutzung der W asserkräfte
+b Nutzung des Wassers als Gebrauchswasser
+Unwesentliche Konzessionsänderungen, Zustimmung zur Übertragung einer Konzession sowie unwesentliche Änderung einer Nutzungsbewilligung
+Baubewilligung nach Art. 18a WNG:
+für die ersten 500'000.-- Baukosten: 5 Promille dieser Baukosten
+für weitere 500'000.-- Baukosten: 3 Promille dieser Baukosten
+für weitere Baukosten: 1 Promille dieser Baukosten
+Bewilligung des vorzeitigen Baubeginns
+Anordnung der erforderlichen Massnahmen zur Stilllegung oder zum Abbruch von
+Wassernutzungsanlagen sowie zur Wiederherstellung des vorherigen Gewässerzustands
+a Nutzung der W asserkräfte
+b Nutzung des Wassers als Gebrauchswasser
+Aufhebung eines ehehaften Rechts (Art. 6 WNG)
+Herabsetzung des jährlichen Wasserzinses nach Art. 18 WAD
+Vorübergehende Einschränkung von Nutzungsrechten im überwiegenden öffentlichen Interesse oder in Trockenzeiten
+Wasserversorgung und Gewässerschutz
+Genehmigung von Reglementen, Organisationsgrundlagen, Verträgen und Plänen
+nach WVG und KGSchG sowie Verfahren betreffend Beiträge aus dem Wasserund Abwasserfonds
+Obligatorische Vorprüfung von Organisationsreglementen
+Behandlung von Baugesuchen im Rahmen von Verfahren für die Sicherung von
+öffentlichen Leitungen
+
+bis 10'000
 nach Zeitaufwand
-nach Zeitaufwand und
-betrieblichen Mehrkosten
+nach Zeitaufwand
 
-0,01 Promille des
-Hypothekarvolumens
+1600 bis 11'400
+350 bis 11'400
+120 bis 2300
+mindestens 500
+bis maximal
+50'000
+360
 
-5000
-v
+1000 bis 10'000
+120 bis 2300
+gebührenfrei
+gebührenfrei
+gebührenfrei
+
+gebührenfrei
+gebührenfrei
+nach Zeitaufwand
 
 2
 
 154.21-A8
+
+1.3.4
+
 Taxpunkte
+170 bis 4590
 
-2.6.2
-
-1
-
-Bemessungsgrundlage bildet die Anzahl der Gemeindemitglieder (P) am 31.
-Dezember des Vorjahres. Bei Einwohnergemeinden entspricht P der mittleren
-Wohnbevölkerung gemäss Artikel 7 des Gesetzes vom 27. November 2000
-über den Finanz- und Lastenausgleich (FILAG) 1
-Die Gebühr beträgt höchstens
-Der Zugriff für Gemeindeverbände ist gebührenfrei, sofern alle Mitgliedsgemeinden einen gebührenpflichtigen Zugang auf GRUDIS haben. Ist dies nicht
-der Fall, so hat der Gemeindeverband die Gebühren dieser Gemeinden zu
-übernehmen.
-d Nachführungsgeometerinnen und Nachführungsgeometer
-Bemessungsgrundlage bildet die Anzahl der Einwohnerinnen und Einwohner
-(P) am 31. Dezember des Vorjahres aller Gemeinden, deren amtliche
-Vermessung der Nachführungsgeometer bzw. die Nachführungsgeometerin
-nachführt.
-P entspricht der mittleren Wohnbevölkerung gemäss Artikel 7 FILAG
-e Im Notariatsregister des Kantons Bern eingetragene Notarinnen und Notare
-f Versorgungs- und Entsorgungswerke
-Bemessungsgrundlage bildet die Anzahl der durch das Werk versorgten
-Personen (P). Die Gebühr berechnet sich nach folgender Formel:
-36 *√P
-Für die Anzahl der versorgten Personen sind die Verhältnisse am 31. Dezember des Vorjahres massgebend.
-Die Gebühr beträgt mindestens
-Die Gebühr beträgt höchstens
-Für Werke, deren Anzahl versorgter Personen nicht bestimmbar ist, beträgt
-die Gebühr
-g Ausgleichskasse des Kantons Bern
-h Behörden des Bundes
-Grundstückdateninformationssystem eGRIS (Terravis)
-a Banken, Pensionskassen und Versicherungen [Buchstabe a Fassung vom
-29. 10. 2014]
-Elektronischer Auszug von Grundbuchdaten und Nutzung des elektronischen
-Geschäftsverkehrs.
-Bei Nutzung von eGRIS (Terravis) und GRUDIS ist nur eine Gebühr zu
-entrichten.
-b Urkundspersonen
-Elektronischer Auszug von Grundbuchdaten und Nutzung des elektronischen
-Geschäftsverkehrs.
-Bei Nutzung von eGRIS (Terravis) und GRUDIS ist nur eine Gebühr zu
-entrichten.
-Elektronischer Auszug von Grundbuchdaten ohne Nutzung des elektronischen Geschäftsverkehrs: Gebühr pro heruntergeladenen Auszug
-c Rechtsanwältinnen und Rechtsanwälte
-Elektronischer Auszug von Grundbuchdaten ohne Nutzung des elektronischen Geschäftsverkehrs: Gebühr pro heruntergeladenen Auszug
-
-BSG 631.1
-
-150 + P * 0.30
-10’000
-
-P * 0.065
-
-1500
-
-5000
-25’000
-5000
-gebührenfrei
-3000
-
-0,01 Promille des
-Hypothekarvolumens
-
-1 500
-
-8
-
-8
-
-3
-
-154.21-A8
-Taxpunkte
-
-2.7
-2.8
-2.9
-
-d Behörden des Bundes
-Elektronischer Auszug von Grundbuchdaten ohne Nutzung des elektronischen Geschäftsverkehrs: Gebühr pro heruntergeladenen Auszug
-Bei Nutzung von eGRIS (Terravis) und GRUDIS ist nur eine Gebühr zu
-entrichten.
-Vorgefertigte Druckerzeugnisse
-Spezialarbeiten
-Bearbeitungskosten
-Beschaffungswesen
-a Grundgebühr
-b Ausarbeitung der Ausschreibungsunterlagen
-
-2.10
-
-Werkvertragswesen
-a Administration Werkvertragswesen Grundgebühr
-b Bearbeitungsgebühr
-
-2.11
-
-2.12
-
-3.
-3.1
-3.2
-3.3
-
-3.3.1
-
-3.3.2
-3.3.3
-3.3.4
-3.3.5
-
-3.3.6
-
-Verschiedenes
-a Porto und Verpackung
-b Express und Fax
-c Vermietung von technischen Instrumenten
-d Kleinbezüge
-ÖREB-Kataster
-a Unbeglaubigter Auszug pro Grundstück
-b Beglaubigung anlässlich der Erstellung eines Auszugs
-Tarife des Amtes für Wasser und Abfall
-Subventionsrückforderungen
-Abnahmen und Kontrollen mit Beanstandungen
-Genehmigung von Linienführungen nach Wasserversorgungsgesetz (WVG)
-und Gewässerschutzgesetz (KGSchG), Schutzzonenverfahren nach WVG
-sowie Nutzung der Wasserkräfte und Gebrauchswasser nach Wassernutzungsgesetz (WNG)
-Genehmigung von Linienführungen nach WVG
-a für besonders hohen Arbeitsaufwand, namentlich bei der Behandlung und
-Gutheissung zahlreicher und schwieriger Einsprachen
-b Behandlung mutwilliger Einsprachen
-Genehmigung von Schutzzonen nach WVG
-Projektierungsbewilligungen nach Art. 17 WNG
-Erteilung und Änderung von Konzessionen und Nutzungsbewilligungen nach
-WNG
-Baubewilligungen nach Art. 19 WNG:
-1 Promille der Baukosten, zusätzlich:
-a Behandlung unerledigter, aufwändiger Einsprachen
-b Behandlung von Ausnahmegesuchen, pro Gesuch
-Weitere Verfügungen nach WNG und nach der Gewässerschutzgesetzgebung
-
-8
-3000
-40 bis 200
-nach Zeitaufwand
-500 bis 2500
-bis 2 Prozent des
-Vergabepreises
-500 bis 2500
-bis 4 Promille der
-Abrechnungssumme
-5 bis 25
-5 bis 25
-50 bis 250 pro Tag
-10 bis 50
-50
-10
-120 bis 580
-120 bis 580
-120 bis 580
-
-nach Zeitaufwand
-460 bis 4590
-230 bis 2290
-gebührenfrei
-350 bis 5730
-350 bis 5730
-120 bis 22’920
-nach Zeitaufwand
-60
-120 bis 2300
-
-4
-
-154.21-A8
-Taxpunkte
-
-3.3.7
-
-3.3.8
-3.4
-3.4.1
-
-3.4.2
-3.4.3
-3.4.4
-3.5
-
-3.6
-3.7
-
-3.8
-
-3.9
-
-1
-
-Wasserbaubewilligungen,
-Wasserbaupolizeibewilligungen:
-a Pauschal-/Grundgebühr
-b Bearbeitungsgebühr
-Spezialfälle im öffentlichen Interesse
-Juragewässerkorrektion und Schwemmholzentsorgung
-Benützung des Transportschiffes pro Stunde
-(ohne Bedienungspersonal):
-a ohne Benützung Ladekran
-b mit Benützung Ladekran
-c mit Benützung Ladekran und Abstützrohren.
-Langzeiteinsätze können pauschal verrechnet werden.
-Je nach Einsatzart kann zusätzlich eine Bereitstellungspauschale erhoben
-werden
-Benützung von zusätzlichem Material
-Mähschiff Wohlensee, pro Betriebsstunde
-Langzeiteinsätze können pauschal verrechnet werden.
-Übrige Wasserfahrzeuge pro Betriebsstunde
-Langzeiteinsätze können pauschal verrechnet werden.
-Benützung Maschinen und Geräte sowie von Fahrzeugen der Juragewässerkorrektion, pro Betriebsstunde
-Umstellungen der Wehrtore aufgrund spezieller Begehren
+Gewässerschutzbewilligung
+Sanierungsverfügungen nach der eidgenössischen Gewässerschutz- und Fische1.3.5
+reigesetzgebung
+Kontrollen von Abwasserreinigungsanlagen
+a periodische Kontrollen von Anlagen > 200 Einwohnerwerten (EW)
+1.3.6
+b stichprobeweise Kontrollen von Anlagen 200 EW
+c übrige Kontrollen
+Schriftliche Erinnerung an die Inhaberinnen und Inhaber von Lageranlagen und
+1.3.7
+Leckanzeigesystemen zu ihrer Kontroll- oder Mängelbehebungspflicht
+1.3.8
+Einsätze des Schadendienstes
+1.4
+Gewässerregulierung
+Umstellung der Wehrtore
 a Grundpauschale
-b zusätzlicher Aufwand während der Arbeitszeit pro Stunde (8 bis 17 Uhr)
-c zusätzlicher Aufwand ausserhalb der Arbeitszeit pro Stunde (17 bis 22 Uhr
-und 6 bis 8 Uhr)
-d zusätzlicher Aufwand während der Nacht pro Stunde (22 bis 6 Uhr)
-Bohrbewilligungen (ohne Bewilligungen nach Bergregalgesetz)
-a Gewässerschutzbewilligungen
-b Stichprobenweise vorgenommene Kontrollen, die zu keinen Beanstandungen führen und die nachfolgend nicht speziell geregelt sind.
-Für Leistungen, die im Rahmen der gesetzlichen Bestimmungen dauernd
-oder gelegentlich durch Private erbracht werden, können von den nachstehenden Gebühren abweichende Tarife festgelegt werden.
-ARA-Beratung und ARA-Kontrolle: Gebührenfrei sind die periodischen Kontrollen bei Kläranlagen über 100 EW und stichprobenweise vorgenommene
-Kontrollen bei Kleinkläranlagen unter 100 EW, die ohne vorherige Mahnung
-durchgeführt werden. In den übrigen Fällen kommen folgende Gebühren zur
-Anwendung:
-a Kleinkläranlagen
-b andere Kläranlagen
-c Zusatzkontrollen
-d Störungsdiagnose und -behebung
-a Empfängerbewilligungen gemäss VeVa 1
+b zusätzlicher Aufwand pro Stunde:
+- werktags zwischen 8 und 17 Uhr
+- werktags zwischen 6 und 8 Uhr bzw. zwischen 17 und 22 Uhr sowie an Wochenenden und Feiertagen zwischen 6 und 22 Uhr
+- nachts zwischen 22 und 6 Uhr
+1.5
+Juragewässerkorrektion
+Verfügung betreffend Gemeindebeitrag an die Kosten des laufenden Unterhalts des
+Kanalnetzes der I. und II. Juragewässerkorrektion
+2.
+Tarife des Tiefbauamtes
+2.1
+Strassengesetzgebung
+2.1.1
+Strassenverkehrsrechtliche Verfügungen
+2.1.2
+Ausnahmebewilligung von einer Verkehrsmassnahme
+Bewilligung des gesteigerten Gemeingebrauchs oder Erteilen einer Sondernut2.1.3
+zungskonzession
+Kontrollen und weitere Verrichtungen im Zusammenhang mit der über den Ge2.1.4
+meingebrauch hinausgehenden Benutzung von Kantonsstrassen
+2.1.5
+Ausnahme vom Strassenabstand
+2.1.6
+Strassenanschlussbewilligung
+2.1.7
+Wiederherstellungsverfügung
+Eigenleistung bei Wiederherstellung übermässig verunreinigter, beschädigter oder
+2.1.8
+übermässig abgenutzter Strassen
+2.1.9
+Fachbericht Fuss- und Wanderwege
+2.1.10 Aufbereiten von Unfalldaten
+2.2
+Wasserbaugesetzgebung
+2.2.1
+Genehmigung von Wasserbauplänen
+2.2.2
+Wasserbaubewilligung
+2.2.3
+Bewilligung der vorzeitigen Ausführung
+2.2.4
+Festlegung des Kostenteilers
+2.2.5
+Abgeltung von besonderen Vorteilen
+Verfügung betreffend Gemeindebeitrag an die Kosten der Wasserbaupflicht an der
+2.2.6
+Aare
+2.2.7
+Verfügung betreffend Beitrag an die Entschädigung in Überflutungsgebieten
+2.2.8
+Verfügung betreffend Mehrkosten infolge von Wassernutzung
+2.2.9
+Verfügung betreffend Vernachlässigung der Wasserbaupflicht
 
-SR 814.610
-
-138
 120 bis 2300
 gebührenfrei
-
-290
-360
-390
-
-120 bis 570
-tatsächlicher Aufwand
-520
-35 bis 170
-20 bis 120
+gebührenfrei
+230 bis 920
+gebührenfrei
+nach Zeitaufwand
 
 170
 140
 170
 230
+
 gebührenfrei
-120 bis 4590
+
+100 bis 2000
+100 bis 1000
+100 bis 2000
+nach Zeitaufwand
+100 bis 2000
+100 bis 2000
+nach Zeitaufwand
+nach Zeitaufwand
+100 bis 1000
 gebührenfrei
+1000 bis 10'000
+500 bis 5000
+200
+nach Zeitaufwand
+nach Zeitaufwand
+gebührenfrei
+gebührenfrei
+nach Zeitaufwand
+nach Zeitaufwand
 
-230 bis 580
-230 bis 920
-350 bis 920
-120 bis 920
-230 bis 3440
-
-5
-
-154.21-A8
-1
-
-3.10
-3.11
-
-3.12 3.12.7
-3.13
-
-4.
-5.
-
-1
-
-b Bewilligungen gemäss Art. 19 des Abfallgesetzes
-c Betriebsbewilligungen für Reaktor- und Reststoffdeponien
-d Betriebsbewilligungen für Inertstoffdeponien
-e Bewilligungen für Gemeindesammelstellen
 3
-Materialentnahmen (pro 100 m )
-Die Gebühr beträgt mindestens 500, maximal 20’000 Taxpunkte
-Tankanlagen
-a Tankbewilligungen: der tiefere Wert gilt für Tanks bis 2,9 m3, der höhere für
-solche von 2501 bis 3000,9 m3. Für Tanks ab 3001 m3 werden je weitere 500
-m3 200 Taxpunkte berechnet. Innerhalb des angegebenen Gebührenrahmens existieren weitere, detaillierte Abstufungen, die sich nach dem Tankinhalt richten.
-b Anordnung der Ersatzvornahme
-c Ersatzvornahme
-d Tankverfügungen (Ausserbetriebnahme)
-e Verfügungen bei Schadenfällen sind gebührenfrei. Die diesbezüglichen
-Kosten werden jedoch in der Schlussabrechnung vollständig berücksichtigt.
-f Kataster- und Computerauszüge, je Adresse
-...
-Gewässer- und Bodenschutzlabor
-a Die Gebühr für Laboruntersuchungen richtet sich grundsätzlich nach dem
-im Zeitpunkt der Auftragserteilung in Kraft stehenden Gebührentarif für die
-amtlichen Laboratorien der Lebensmittelkontrolle der Schweiz.
-b Werden die dem Tarif zugrunde liegenden Untersuchungsmethoden geändert, sind die Ansätze sinngemäss anzupassen.
-c Gebühren für neue Untersuchungsmethoden sowie zusätzliche Erläuterungen zu den zahlenmässigen Ergebnissen werden dem Aufwand entsprechend festgesetzt.
-d Bei gleichzeitiger Untersuchung von mehreren Proben gleicher Art wird ein
-Mengenrabatt gewährt, wenn dabei eine Arbeitseinsparung erzielt werden
-konnte.
-Der Rabatt beträgt ab fünf Proben 10 Prozent, ab zehn Proben 20 Prozent.
-Vorbehalten bleiben besondere Bestimmungen des Bundes über die von ihm
-subventionierten Untersuchungen.
-e Auswärtige Arbeiten werden nach Zeitaufwand und tatsächlichen Auslagen
-zusätzlich zur Gebühr für die Untersuchungen in Rechnung gestellt.
-f Die Rückerstattung der Kosten für gericht- liche Expertisen ist beim zuständigen Gericht zu beantragen, insbesondere auch bei Untersuchungen, die im
-Auftrag der Polizei oder der Fischereiaufsicht durchgeführt werden und im
-Zusammenhang mit einem Tatbestand stehen, der dem Strafrichter angezeigt wird.
-...
-Tarife des Tiefbauamtes
-
-BSG 822.1
-
-Taxpunkte
-230 bis 1720
-1150 bis 3340
-120 bis 860
-120 bis 350
-2 bis 6
-
-130 bis 3100
-
-290
-350
-120
-
-0,2 bis 0,6
-
-6
-
-154.21-A8
-Taxpunkte
-a Strassenbaupolizeiliche und strassenverkehrsrechtliche Verfügungen,
-Amtsberichte, Fachberichte
-
-6.
-6.1
-6.2
-7.
-7.1
-7.2
-
-1
-2
-
-– Pauschal-/Grundgebühr
-– Bearbeitungsgebühr
-b Wasserbaupolizeibewilligungen
-– Pauschal-/Grundgebühr
-– Bearbeitungsgebühr
-c Genehmigung von Wasserbauplänen
-d Verfügung über Beiträge einer Gemeinde an die Wasserbaukosten einer
-1
-anderen Gemeinde gemäss Art. 37 WBG
-– Pauschal-/Grundgebühr
-– Bearbeitungsgebühr
-e Gewässerfeststellungsverfügungen gemäss Art. 38 WBV 2
-– Pauschal-/Grundgebühr
-– Bearbeitungsgebühr
-f Unterirdische Inanspruchnahme von Strassen für Leitungen pro Laufmeter
-g ...
-h ...
-i Oberirdische Inanspruchnahme von Strassen pro Quadratmeter
-3
-k Kiesentnahmegebühr aus Gewässern für gewerbliche Zwecke pro m
-Bei der Gebührenfestsetzung sind das öffentliche Interesse an der Materialentnahme und deren wirtschaftliche Bedeutung für den Bewilligungsnehmer
-zu berücksichtigen. Besondere Vereinbarungen (Pauschalierung) für langfristige Materialentnahmen mit festen Installationen bleiben vorbehalten. Sie
-bedürfen der Zustimmung der Finanzdirektion. Ausstellung der Verfügung
-– Pauschal-/Grundgebühr
-– Bearbeitungsgebühr
+2.2.10 Wiederherstellung des rechtmässigen Zustands
+2.2.11 Wasserbaupolizeibewilligung
+2.2.12 Konzession zur gewerblichen Kiesentnahme
+2.2.13 Bewilligung zur gewerblichen Kiesentnahme
+2.2.14 Gewässerfeststellungsverfügung
+2.3
+Weitere Leistungen
+2.3.1
+Ersatzvornahme gemäss See- und Flussufergesetzgebung
+2.3.2
+Zustimmung zur Baubewilligung in lärmbelasteten Gebieten
+2.3.3
+Strassenbaupolizeilicher Fachbericht
+2.3.4
+Fachbericht Strassenlärm
+2.3.5
+Fachbericht Naturgefahren
+2.3.6
+Fachbericht historische Verkehrswege
+2.3.7
+Übrige Fachberichte
+3.
 Tarife des Amtes für öffentlichen Verkehr und Verkehrskoordination
+3.1
 Jährliche Bewilligungen, Erneuerungen, Kontrollen, Plangenehmigungen
-Erteilung, Erneuerung, Übertragung, Änderung, Widerruf von Personentransportbewilligungen
+Erteilung, Erneuerung, Übertragung, Änderung, Widerruf von Personentransportbe3.2
+willigungen
+4.
 Tarife des Amtes für Grundstücke und Gebäude
-Bewilligung zur Verlegung einer Wasser- oder Kanalisationsleitung in kantonseigenen Grundstücken, wo die Reglemente der öffentlich-rechtlichen
-Körperschaft die Erhebung einer Durchleitungsentschädigung ausdrücklich
-verbieten
+Bewilligung zur Verlegung einer Wasser- oder Kanalisationsleitung in kantonseige4.1
+nen Grundstücken, wo die Reglemente der öffentlich-rechtlichen Körperschaft die
+Erhebung einer Durchleitungsentschädigung ausdrücklich verbieten
+4.2
 Verfügungen betreffend die Inanspruchnahme von öffentlichen Gewässern
 
-BSG 751.11
-BSG 751.111.1
-
-120
-100 bis 800
-120
-100 bis 800
-300 bis 2000
-
-120
-300 bis 3000
-120
-300 bis 2000
-10 bis 40
-
-5 bis 30
-5 bis 15
-
-120
-100 bis 800
+154.21-A8
+Taxpunkte
+nach Zeitaufwand
+nach Zeitaufwand
+1000 bis 10'000
+500 bis 5000
+1000 bis 5000
+nach Zeitaufwand
+nach Zeitaufwand
+nach Zeitaufwand
+150 bis 600
+nach Zeitaufwand
+100 bis 1000
+nach Zeitaufwand
 30 bis 1000
 nach Zeitaufwand
 
