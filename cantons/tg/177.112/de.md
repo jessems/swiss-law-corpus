@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/1563/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/1665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals
 
 (RSV)
 
-vom 09.12.2003 (Stand 01.01.2019)
+vom 09.12.2003 (Stand 01.01.2020)
 
 # 1. Allgemeine Bestimmungen
 
@@ -284,9 +284,15 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 <sup>3<sup>bis</sup></sup> Gesuche sind spätestens bis zur Beendigung des Dienstverhältnisses bei der Wahl- oder Anstellungsinstanz einzureichen; eine spätere Gesuchstellung lässt den Anspruch verwirken. \*
 
-<sup>4</sup> Sofern die Mitarbeiterin oder der Mitarbeiter im gegenseitigen Einvernehmen in den Ruhestand tritt, kann unter der Voraussetzung dass bei Beendigung des Dienstverhältnisses das 60. Altersjahr vollendet wurde, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassen-Sparguthaben und/oder eine Vorzusatzrente gewährt werden. Ausnahmsweise ist eine solche Regelung schon ab vollendetem 58. Altersjahr möglich. Der Regierungsrat regelt die Einzelheiten.
+<sup>4</sup> … \*
 
 <sup>5</sup> Sofern eine Wiederanstellung beim Kanton innerhalb von 2 Jahren nach Auflösung des Anstellungsverhältnisses erfolgt, entscheidet der Regierungsrat über eine vollumfängliche oder teilweise Rückerstattung der Abgangsentschädigung.
+
+###### § 27a \* Sonderleistungen anstelle einer Abgangsentschädigung bei vorzeitiger Pensionierung
+
+<sup>1</sup> Tritt eine Mitarbeiterin oder ein Mitarbeiter im Einvernehmen mit dem Kanton nach Vollendung des 60. Altersjahres in den Ruhestand, kann anstelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassensparguthaben oder – alternativ oder kumulativ – eine Vorzusatzrente in der Höhe der Zusatzrente mit Alter 63 gemäss den Bestimmungen des Reglements der Pensionskasse Thurgau[^8] gewährt werden.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten. Er kann insbesondere vorsehen, dass die Regelung gemäss Absatz 1 in Ausnahmefällen ab vollendetem 58. Altersjahr gewährt wird.
 
 ###### § 28 Sozialplan
 
@@ -308,7 +314,7 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 ###### § 30 Beendigung zufolge Ausschöpfung des Leistungsanspruches bei Krankheit und Unfall \*
 
-<sup>1</sup> Sofern eine Weiterbeschäftigung mit reduziertem Beschäftigungsgrad nicht möglich ist, endet das Dienstverhältnis bei voller oder teilweiser Arbeitsunfähigkeit mit dem Erlöschen des maximalen Anspruchs auf Leistungen bei Krankheit und Unfall unter Berücksichtigung einer allfälligen Wiederherstellung.
+<sup>1</sup> Sofern eine Weiterbeschäftigung mit reduziertem Beschäftigungsgrad nicht möglich ist, endet das Dienstverhältnis bei voller oder teilweiser Arbeitsunfähigkeit mit dem Erlöschen des maximalen Anspruchs auf Leistungen bei Krankheit und Unfall unter Berücksichtigung einer allfälligen Wiederherstellung. Es besteht kein Anspruch auf eine Weiterbeschäftigung mit reduziertem Beschäftigungsgrad. \*
 
 <sup>2</sup> Bei voraussichtlich andauernder Arbeitsunfähigkeit kann die Stelle in der Regel frühestens nach einem Jahr seit Eintritt der Arbeitsunfähigkeit unbefristet besetzt werden. Bei Wiedererlangung der Arbeitsfähigkeit ist diesfalls der Mitarbeiterin oder dem Mitarbeiter nach Möglichkeit eine andere, zumutbare Stelle zuzuweisen.
 
@@ -348,7 +354,7 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 <sup>2</sup> Für die Dienstverhältnisse der vom Grossen Rat gewählten Mitarbeiterinnen und Mitarbeiter sind, sofern nichts abweichend geregelt ist, die §§ 27 bis 30 massgebend. Eine Entlassung vor Ablauf der Amtsdauer ist möglich, wenn ein Amt oder eine Stelle aus betrieblichen Gründen aufgehoben werden muss und eine interne Versetzung nicht möglich ist. Eine solche Entlassung ist mindestens drei Monate im Voraus anzuzeigen.
 
-<sup>3</sup> Die Dienstverhältnisse der vom Volk gewählten Mitarbeiterinnen und Mitarbeiter können, sofern nichts abweichend geregelt ist, seitens des Kantons einzig in Anwendung von § 30 Absatz 1 vor Ablauf der Amtsdauer aufgelöst werden. Auf das Verantwortlichkeitsgesetz[^8] abgestützte Massnahmen bleiben vorbehalten.
+<sup>3</sup> Die Dienstverhältnisse der vom Volk gewählten Mitarbeiterinnen und Mitarbeiter können, sofern nichts abweichend geregelt ist, seitens des Kantons einzig in Anwendung von § 30 Absatz 1 vor Ablauf der Amtsdauer aufgelöst werden. Auf das Verantwortlichkeitsgesetz[^9] abgestützte Massnahmen bleiben vorbehalten.
 
 <sup>4</sup> Die vom Grossen Rat oder Regierungsrat auf Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter können auf ihr begründetes Gesuch hin vor Ablauf der Amtsdauer aus dem Staatsdienst entlassen werden, sofern dadurch keine wesentlichen Interessen des Staates beeinträchtigt werden. Das Gesuch ist unter Berücksichtigung der Kündigungsfristen gemäss § 19 einzureichen.
 
@@ -382,7 +388,7 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 <sup>3</sup> Nach dem Austritt einer Mitarbeiterin oder eines Mitarbeiters bewahren die zuständigen Stellen die notwendigen Personendaten gemäss den gesetzlichen Bestimmungen während der festgelegten Dauer auf. Danach werden sie vorbehältlich der Bestimmungen über die Archivierung vernichtet.
 
-<sup>4</sup> Im Übrigen sind die Bestimmungen des Gesetzes über den Datenschutz[^9] anwendbar.
+<sup>4</sup> Im Übrigen sind die Bestimmungen des Gesetzes über den Datenschutz[^10] anwendbar.
 
 ###### § 38 Rechte bezüglich Personendaten
 
@@ -394,17 +400,17 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 ###### § 39 Besoldung
 
-<sup>1</sup> Die Besoldung, einschliesslich Zulagen, richtet sich nach der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^10] sowie den Vollzugsbestimmungen des Regierungsrates[^11].
+<sup>1</sup> Die Besoldung, einschliesslich Zulagen, richtet sich nach der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^11] sowie den Vollzugsbestimmungen des Regierungsrates[^12].
 
 ## 5.4. Personalvorsorge
 
 ###### § 40 Vorsorge für Alter, Invalidität und Tod
 
-<sup>1</sup> Die Versicherung gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod richtet sich nach dem Reglement des Regierungsrates für die Pensionskasse des Thurgauischen Staatspersonals[^12].
+<sup>1</sup> Die Versicherung gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod richtet sich nach dem Reglement des Regierungsrates für die Pensionskasse des Thurgauischen Staatspersonals[^13].
 
 ###### § 41 Unfallversicherung
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter sind gemäss den Bestimmungen des Bundesgesetzes über die Unfallversicherung[^13] gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter sind gemäss den Bestimmungen des Bundesgesetzes über die Unfallversicherung[^14] gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert.
 
 <sup>2</sup> Für die Versicherung gegen Nichtberufsunfälle haben die Mitarbeiterinnen und Mitarbeiter einen persönlichen Prämienanteil zu leisten.
 
@@ -515,9 +521,9 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 <sup>1</sup> Liegt der Urlaubsgrund vorwiegend im Interesse der Mitarbeiterin oder des Mitarbeiters, kann unbezahlter Urlaub bis zu einer Dauer von zwölf Monaten gewährt werden.
 
-<sup>2</sup> Der Anspruch auf unbezahlten Urlaub von Mitarbeiterinnen nach der Niederkunft richtet sich nach der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^14] sowie den Vollzugsbestimmungen des Regierungsrates[^15].
+<sup>2</sup> Der Anspruch auf unbezahlten Urlaub von Mitarbeiterinnen nach der Niederkunft richtet sich nach der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^15] sowie den Vollzugsbestimmungen des Regierungsrates[^16].
 
-<sup>3</sup> Bei unbezahltem Urlaub leistet der Arbeitgeber seinen Beitragsanteil an die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge leistet er längstens während 12 Monaten, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige Einlagen nach Massgabe der Vorgaben der Pensionskasse des Staatspersonals[^16] kompensiert werden.
+<sup>3</sup> Bei unbezahltem Urlaub leistet der Arbeitgeber seinen Beitragsanteil an die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge leistet er längstens während 12 Monaten, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige Einlagen nach Massgabe der Vorgaben der Pensionskasse des Staatspersonals[^17] kompensiert werden.
 
 ## 5.6. Mitarbeiterbeurteilung und Förderung
 
@@ -613,7 +619,7 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 <sup>2</sup> Auf ihr besonderes Verlangen hat sich das Zeugnis auf Angaben über die Art und Dauer des Dienstverhältnisses zu beschränken.
 
-<sup>3</sup> Der Anspruch auf ein Lehrzeugnis richtet sich nach den Bestimmungen des Schweizerischen Obligationenrechts[^17].
+<sup>3</sup> Der Anspruch auf ein Lehrzeugnis richtet sich nach den Bestimmungen des Schweizerischen Obligationenrechts[^18].
 
 # 6. Pflichten der Mitarbeiterinnen und Mitarbeiter
 
@@ -751,7 +757,7 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 ###### § 72 Feier- und öffentliche Ruhetage
 
-<sup>1</sup> Feier- und öffentliche Ruhetage gemäss § 1 Ziffern 2 und 3 des Gesetzes über die öffentlichen Ruhetage[^18] werden an die Arbeitszeit angerechnet, sofern sie nicht auf Samstage oder Sonntage fallen.
+<sup>1</sup> Feier- und öffentliche Ruhetage gemäss § 1 Ziffern 2 und 3 des Gesetzes über die öffentlichen Ruhetage[^19] werden an die Arbeitszeit angerechnet, sofern sie nicht auf Samstage oder Sonntage fallen.
 
 <sup>2</sup> Vor Neujahr erfolgt der Arbeitsschluss um 12.00 Uhr und vor Karfreitag sowie Auffahrt um 16.00 Uhr. Kein vorzeitiger Arbeitsschluss erfolgt vor 1. Mai, 1. August und 24. Dezember. \*
 
@@ -801,7 +807,7 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 ###### § 77 Ausstandspflicht
 
-<sup>1</sup> Die Ausstandspflicht der Mitarbeiterinnen und Mitarbeiter richtet sich, soweit keine anderen Erlasse anwendbar sind, nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^19].
+<sup>1</sup> Die Ausstandspflicht der Mitarbeiterinnen und Mitarbeiter richtet sich, soweit keine anderen Erlasse anwendbar sind, nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^20].
 
 ###### § 78 Verbot zur Annahme von Geschenken und anderen Vorteilen
 
@@ -829,7 +835,7 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 ###### § 83 Verantwortlichkeit
 
-<sup>1</sup> Die vermögens- und strafrechtliche Verantwortlichkeit der Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Gesetz über die Verantwortlichkeit[^20], soweit keine anderen Erlasse anwendbar sind.
+<sup>1</sup> Die vermögens- und strafrechtliche Verantwortlichkeit der Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Gesetz über die Verantwortlichkeit[^21], soweit keine anderen Erlasse anwendbar sind.
 
 <sup>2</sup> Die disziplinarische Verantwortlichkeit der auf Amtsdauer gewählten Personen richtet sich nach dem Gesetz über die Verantwortlichkeit.
 
@@ -841,11 +847,11 @@ vom 09.12.2003 (Stand 01.01.2019)
 
 ###### § 85 Rechtsschutz
 
-<sup>1</sup> Soweit diese Verordnung nichts Abweichendes regelt, richtet sich der Rechtsschutz betreffend personalrechtlicher Entscheide nach dem Gesetz über die Verwaltungsrechtspflege[^21].
+<sup>1</sup> Soweit diese Verordnung nichts Abweichendes regelt, richtet sich der Rechtsschutz betreffend personalrechtlicher Entscheide nach dem Gesetz über die Verwaltungsrechtspflege[^22].
 
 # 9. Schlussbestimmungen
 
-###### § 86 ...[^22]
+###### § 86 ...[^23]
 
 ###### § 87 \* Übergangsrecht
 
@@ -896,8 +902,11 @@ ABl. 50/2003
 | § 27 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
 | § 27 Abs. 3 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
 | § 27 Abs. 3<sup>bis</sup> | 28.11.2017 | 01.01.2018 | eingefügt | ABl. 48/2017 |
+| § 27 Abs. 4 | 19.11.2019 | 01.01.2020 | aufgehoben | ABl. 47/2019 |
+| § 27a | 19.11.2019 | 01.01.2020 | eingefügt | ABl. 47/2019 |
 | Titel 4.6. | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
 | § 30 | 16.01.2006 | 01.01.2006 | Titel geändert | ABl. 3/2006 |
+| § 30 Abs. 1 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
 | § 31 Abs. 1 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 | § 32 Abs. 2 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 | § 32 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
@@ -932,24 +941,25 @@ ABl. 50/2003
 | § 88a Abs. 2 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 
 [^1]: SR 220
-[^2]: 172.33
-[^3]: 177.22
-[^4]: 170.1
+[^2]: RB 172.33
+[^3]: RB 177.22
+[^4]: RB 170.1
 [^5]: SR 220
 [^6]: SR 220
 [^7]: SR 151.1
-[^8]: 170.3
-[^9]: 170.7
-[^10]: 177.22
-[^11]: 177.223
-[^12]: Jetzt Reglement der Pensionskasse Thurgau; 177.42.
-[^13]: SR 832.20
-[^14]: 177.22
-[^15]: 177.223
-[^16]: Jetzt Pensionskasse Thurgau.
-[^17]: SR 220
-[^18]: 822.9
-[^19]: 170.1
-[^20]: 170.3
-[^21]: 170.1
-[^22]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2003, Seite 2738 ff.; ABl. 2006, Seite 128 ff.; ABl. 2007, Seite 2636 f.
+[^8]: RB 177.42
+[^9]: RB 170.3
+[^10]: RB 170.7
+[^11]: RB 177.22
+[^12]: RB 177.223
+[^13]: Jetzt Reglement der Pensionskasse Thurgau; RB 177.42.
+[^14]: SR 832.20
+[^15]: RB 177.22
+[^16]: RB 177.223
+[^17]: Jetzt Pensionskasse Thurgau.
+[^18]: SR 220
+[^19]: RB 822.9
+[^20]: RB 170.1
+[^21]: RB 170.3
+[^22]: RB 170.1
+[^23]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2003, Seite 2738 ff.; ABl. 2006, Seite 128 ff.; ABl. 2007, Seite 2636 f.
