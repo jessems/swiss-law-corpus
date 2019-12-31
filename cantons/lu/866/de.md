@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/866/versions/3336/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/866/versions/3505/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11023"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verbilligung von Prämien der Krankenversicherung
 
 (Prämienverbilligungsgesetz)
 
-vom 24.01.1995 (Stand 01.01.2019)
+vom 24.01.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -137,7 +137,7 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 ###### § 10 Finanzierung
 
-<sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes und durch die Beiträge des Kantons finanziert. Die Beiträge des Kantons werden zu 50 Prozent von den Gemeinden getragen. \*
+<sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes, des Kantons und der Gemeinden finanziert. Die Beiträge an Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe gemäss § 8 Absatz 3 tragen vollumfänglich die Gemeinden. Die Beiträge an die übrigen Anspruchsberechtigten werden nach Abzug des Beitrages des Bundes je hälftig vom Kanton und den Gemeinden getragen. \*
 
 <sup>2</sup> Das Gesundheits- und Sozialdepartement[^7] macht die Bundesbeiträge geltend.
 
@@ -293,6 +293,7 @@ K 1995 217 | G 1995 72
 | § 8a Abs. 2 | 28.01.2013 | 01.07.2013 | eingefügt | G 2013 149 |
 | § 9 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 10 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 10 Abs. 1 | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
 | § 10 Abs. 3 | 16.09.1996 | 01.01.1997 | eingefügt | G 1996 267 |
 | § 10 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 10a | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
@@ -390,6 +391,7 @@ K 1995 217 | G 1995 72
 | 10.09.2018 | 01.01.2019 | § 20 Abs. 5 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 21 Abs. 1 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 21 Abs. 2 | geändert | G 2018-066 |
+| 18.02.2019 | 01.01.2020 | § 10 Abs. 1 | geändert | G 2019-017 |
 
 [^1]: GR 1994 1201
 [^2]: SRL Nr. 880
