@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "452.010"
 title: "Einführungsverordnung zum Tierschutzgesetz"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/452.010/versions/1246/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/452.010/versions/1710/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1057"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsverordnung zum Tierschutzgesetz \*
 
 (EV TSchG)
 
-vom 19.11.1984 (Stand 01.12.2014)
+vom 19.11.1984 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -109,11 +109,9 @@ beschliesst:
 
 <sup>3</sup> Die daraus entstehenden Kosten werden dem Verursacher überbunden.
 
-# IV. Gebühren
+# IV. … \*
 
-###### Art. 12 \* Gebühren
-
-<sup>1</sup> Die Gebühr für die Erteilung von Bewilligungen im Sinne von Art. 2 Abs. 2 dieser Verordnung sowie für die Vornahme von Kontrollen und andere Verrichtungen in Ausführung der Tierschutzgesetzgebung beträgt Fr. 20.-- bis Fr. 500.--.
+###### Art. 12 \* …
 
 # V. Strafverfolgung
 
@@ -148,6 +146,8 @@ cGS -
 | 23.10.2006 | 23.10.2006 | Art. 12 | geändert | - |
 | 23.10.2006 | 23.10.2006 | Art. 14 | aufgehoben | - |
 | 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 24.06.2019 | 01.01.2020 | Titel IV. | aufgehoben | 2019-19 |
+| 24.06.2019 | 01.01.2020 | Art. 12 | aufgehoben | 2019-19 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -164,7 +164,9 @@ cGS -
 | Art. 8 | 23.10.2006 | 23.10.2006 | geändert | - |
 | Art. 11 Abs. 1 | 23.10.2006 | 23.10.2006 | geändert | - |
 | Art. 11 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Titel IV. | 24.06.2019 | 01.01.2020 | aufgehoben | 2019-19 |
 | Art. 12 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 12 | 24.06.2019 | 01.01.2020 | aufgehoben | 2019-19 |
 | Art. 14 | 23.10.2006 | 23.10.2006 | aufgehoben | - |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
