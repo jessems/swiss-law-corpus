@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "7"
 title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2016-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/7/versions/3384/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/7/versions/3449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11573"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz<br>zum Bundesgesetz über die Ausländerinnen und Ausländer
 
-vom 14.09.2009 (Stand 01.07.2016)
+vom 14.09.2009 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -34,6 +34,8 @@ beschliesst:
 ###### § 2 Amt für Migration
 
 <sup>1</sup> Das Amt für Migration erfüllt als kantonale Ausländer- und Arbeitsmarktbehörde alle Aufgaben im Zusammenhang mit der Ein- und Ausreise, der Aufenthaltsregelung sowie der Erwerbstätigkeit von Ausländerinnen und Ausländern, soweit nicht ausdrücklich eine andere Behörde als zuständig bezeichnet ist.
+
+<sup>2</sup> Bei Widerhandlungen gegen das eidgenössische Ausländerrecht, die das Amt für Migration bei seiner Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, erhebt es wie die Luzerner Polizei Ordnungsbussen. \*
 
 ###### § 3 Luzerner Polizei[^3]
 
@@ -195,6 +197,8 @@ beschliesst:
 
 <sup>1</sup> Widerhandlungen nach den Artikeln 115 ff. AuG werden durch die Strafbehörde beurteilt.
 
+<sup>2</sup> Vorbehalten bleibt das Ordnungsbussenverfahren. \*
+
 # 5 Rechtspflege
 
 ###### § 24 Verfahren
@@ -234,10 +238,12 @@ K 2009 2545 | G 2009 349
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 14.09.2009 | 01.01.2010 | Erstfassung | K 2009 2545 \| G 2009 349 |
+| § 2 Abs. 2 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
 | § 4 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 16 Abs. 3<sup>bis</sup> | 14.09.2015 | 01.07.2016 | eingefügt | G 2016 21 |
 | § 16 Abs. 5 | 14.09.2015 | 01.07.2016 | geändert | G 2016 21 |
 | § 21 Abs. 3 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
+| § 23 Abs. 2 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
 | § 25 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -250,6 +256,8 @@ K 2009 2545 | G 2009 349
 | 10.05.2010 | 01.01.2011 | § 25 | geändert | G 2010 129 |
 | 14.09.2015 | 01.07.2016 | § 16 Abs. 3<sup>bis</sup> | eingefügt | G 2016 21 |
 | 14.09.2015 | 01.07.2016 | § 16 Abs. 5 | geändert | G 2016 21 |
+| 09.09.2019 | 01.01.2020 | § 2 Abs. 2 | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 23 Abs. 2 | eingefügt | G 2019-059 |
 
 [^1]: KR 2009 1219
 [^2]: SR 142.20. Der Titel des Gesetzes lautet seit dem 1. Januar 2019 «Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (AIG)». Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
