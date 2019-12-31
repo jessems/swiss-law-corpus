@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)"
 short: "OASA"
 lang: "fr"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20191101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20191101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’une activité lucrative
 142.201
 
 (OASA)
-du 24 octobre 2007 (Etat le 1er novembre 2019)
+du 24 octobre 2007 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)1,
@@ -115,7 +115,7 @@ Décision concernant l’exercice d’une activité lucrative
 
 décide si l’activité d’un étranger est considérée comme une activité lucrative au sens
 de l’art. 11, al. 2, LEI.
-2 En cas de doute, il soumet le cas, pour décision, au Secrétariat d’Etat aux migrations (SEM)11.
+2 En cas de doute, il soumet le cas, pour décision, au Secrétariat d’État aux migrations (SEM)11.
 
 Chapitre 2
 Section 1
@@ -184,19 +184,19 @@ Pièces de légitimation étrangères
 
 a.
 
-les pièces de légitimation délivrées par un Etat reconnu par la Suisse, qui
-établissent l’identité du titulaire, son appartenance à l’Etat qui l’a délivré et
+les pièces de légitimation délivrées par un État reconnu par la Suisse, qui
+établissent l’identité du titulaire, son appartenance à l’État qui l’a délivré et
 garantissent qu’il peut y retourner en tout temps;
 
 b.
 
 les autres pièces garantissant que le titulaire est autorisé à entrer en tout
-temps dans l’Etat qui les a établies ou sur le territoire indiqué sur la pièce;
+temps dans l’État qui les a établies ou sur le territoire indiqué sur la pièce;
 
 c.
 
 les autres pièces garantissant que le titulaire peut obtenir en tout temps une
-pièce de légitimation l’autorisant à entrer dans l’Etat qui l’a établie ou sur le
+pièce de légitimation l’autorisant à entrer dans l’État qui l’a établie ou sur le
 territoire indiqué sur la pièce.
 
 2 La déclaration d’arrivée peut être effectuée sans pièce de légitimation étrangère
@@ -208,7 +208,7 @@ il est démontré que son acquisition se révèle impossible;
 
 b.
 
-l’on ne peut exiger de l’intéressé qu’il demande l’établissement ou la prolongation d’une pièce de légitimation aux autorités compétentes de son Etat
+l’on ne peut exiger de l’intéressé qu’il demande l’établissement ou la prolongation d’une pièce de légitimation aux autorités compétentes de son État
 d’origine ou de provenance (art. 89 et 90, let. c, LEI);
 
 3
@@ -284,8 +284,7 @@ Art. 11
 
 Prolongation du visa
 
-Les étrangers disposant d’un visa pour un séjour de trois mois au plus doivent
-demander la prolongation de leur visa quatorze jours avant son expiration auprès de
+Les étrangers disposant d’un visa pour un séjour de trois mois au plus doivent demander la prolongation de leur visa quatorze jours avant son expiration auprès de
 l’autorité migratoire cantonale15 (art. 88, al. 1), lorsqu’ils ne peuvent pas quitter la
 Suisse dans les délais fixés par le visa ou lorsque le but de leur séjour a changé.
 
@@ -496,7 +495,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1e
 
 Migration
 
-et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (ALCP)24 ou à la Convention du 4 janvier 1960 instituant
+et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes (ALCP)24 ou à la Convention du 4 janvier 1960 instituant
 l’Association européenne de libre-échange (Convention instituant l’AELE)25 des
 autorisations de séjour de courte durée dans les limites des nombres maximums fixés
 à l’annexe 1, ch. 1, let. a.26
@@ -520,15 +519,14 @@ a.
 
 qui exercent une activité en Suisse durant un total de quatre mois au maximum sur une période de douze mois, pour autant:
 1. que la durée et le but de leur séjour soient fixés d’avance, et
-2. que le nombre d’étrangers occupés durant ces courtes périodes ne
-dépasse le quart de l’effectif total du personnel de l’entreprise que dans
+2. que le nombre d’étrangers occupés durant ces courtes périodes ne dépasse le quart de l’effectif total du personnel de l’entreprise que dans
 des cas exceptionnels dûment motivés;
 
 b.
 
-qui résident en Suisse durant un total de huit mois au maximum sur une
-période de douze mois et qui exercent une activité en qualité d’artistes dans
-les domaines de la musique, de la littérature, du spectacle, des arts plastiques, du cirque ou des variétés.
+qui résident en Suisse durant un total de huit mois au maximum sur une période de douze mois et qui exercent une activité en qualité d’artistes dans les
+domaines de la musique, de la littérature, du spectacle, des arts plastiques,
+du cirque ou des variétés.
 
 Art. 19a27
 
@@ -551,7 +549,7 @@ a.
 
 8
 
-la prestation de services est fournie dans le cadre de l’ALCP29 ou de la Convention instituant l’AELE30; et que
+la prestation de services est fournie dans le cadre de l’ALCP29 ou de la Convention instituant l’AELE30, et que
 
 RS 0.142.112.681
 RS 0.632.31
@@ -579,7 +577,7 @@ al. 2, sont réunies.31
 maximum sur une période de douze mois, pour autant:
 a.
 
-que la durée et le but de leur séjour soient fixés d’avance; et
+que la durée et le but de leur séjour soient fixés d’avance, et
 
 b.
 
@@ -626,7 +624,7 @@ a.
 38
 39
 
-la prestation de services est fournie dans le cadre de l’ALCP38 ou de la Convention instituant l’AELE39; et que
+la prestation de services est fournie dans le cadre de l’ALCP38 ou de la Convention instituant l’AELE39, et que
 
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4441).
@@ -799,10 +797,9 @@ Migration
 3 La direction de l’école doit confirmer que le candidat possède le niveau de forma-
 
 tion et les connaissances linguistiques requis pour suivre la formation ou la formation continue envisagée.49
-4 Dans
+4 Dans des cas dûment motivés, les autorités compétentes peuvent également de-
 
-des cas dûment motivés, les autorités compétentes peuvent également
-demander qu’un test linguistique soit effectué.
+mander qu’un test linguistique soit effectué.
 
 Section 3
 
@@ -822,8 +819,7 @@ d’une activité lucrative;
 
 b.
 
-lorsqu’ils ont des relations étroites avec des parents proches en Suisse
-(parents, enfants, petits-enfants ou frères et sœurs).
+lorsqu’ils ont des relations étroites avec des parents proches en Suisse (parents, enfants, petits-enfants ou frères et sœurs).
 
 3 Ils ne sont pas autorisés à exercer une activité lucrative en Suisse ou à l’étranger, à
 
@@ -949,8 +945,7 @@ formation aux conditions suivantes:
 a.
 
 le requérant a suivi l’école obligatoire de manière ininterrompue durant cinq
-ans au moins en Suisse et a déposé une demande dans les douze mois suivants; la participation à des offres de formation transitoire sans activité
-lucrative est comptabilisée comme temps de scolarité obligatoire;
+ans au moins en Suisse et a déposé une demande dans les douze mois suivants; la participation à des offres de formation transitoire sans activité lucrative est comptabilisée comme temps de scolarité obligatoire;
 
 b.
 
@@ -1020,7 +1015,7 @@ de l’état de santé;
 
 g.
 
-des possibilités de réintégration dans l’Etat de provenance.
+des possibilités de réintégration dans l’État de provenance.
 
 142.201
 
@@ -1220,7 +1215,7 @@ extraprocédurale des témoins:
 a.
 
 en cas de décision exécutoire de mise en place d’un programme de protection des témoins selon l’art. 8 de la loi fédérale du 23 décembre 2011 sur la
-protection extraprocédurale des témoins (LTém)74; ou
+protection extraprocédurale des témoins (LTém)74, ou
 
 b.
 
@@ -1354,7 +1349,7 @@ les conditions de rémunération et de travail sont remplies (art. 22 LEI).
 
 Art. 41
 
-Echanges internationaux
+Échanges internationaux
 (art. 30, al. 1, let. g, LEI)
 
 Des autorisations de séjour ou de courte durée peuvent être accordées en vue de
@@ -1441,8 +1436,7 @@ ou de service en Suisse;
 
 f.
 
-les correspondants qui travaillent exclusivement pour des journaux, des
-revues, des agences de presse et d’information, pour des stations de radio et
+les correspondants qui travaillent exclusivement pour des journaux, des revues, des agences de presse et d’information, pour des stations de radio et
 des chaînes de télévision, dont le siège est à l’étranger, s’ils sont accrédités
 auprès du DFAE ou de l’Office des Nations Unies à Genève;
 
@@ -1515,7 +1509,7 @@ travail ou une offre de travail formelle et si les conditions de rémunération 
 travail prévues à l’art. 22 LEI sont remplies.
 Art. 46
 
-Echange de personnel au sein d’entreprises internationales
+Échange de personnel au sein d’entreprises internationales
 (art. 30, al. 1, let. h, LEI)
 
 Des autorisations de séjour ou de courte durée peuvent être octroyées pour faciliter
@@ -1612,7 +1606,7 @@ Réadmission en Suisse d’étrangers
 d’établissement peuvent obtenir une autorisation de séjour ou de courte durée:
 a.
 
-si leur précédent séjour en Suisse a duré cinq ans au moins et n’était pas seulement de nature temporaire (art. 34, al. 5, LEI); et
+si leur précédent séjour en Suisse a duré cinq ans au moins et n’était pas seulement de nature temporaire (art. 34, al. 5, LEI), et
 
 b.
 
@@ -2231,7 +2225,7 @@ travail de la branche concernée.
 
 Section 5
 
-Etendue territoriale des autorisations
+Étendue territoriale des autorisations
 
 Art. 66
 
@@ -2303,7 +2297,7 @@ l’art. 426 CC120, l’autorisation qu’il a possédée jusqu’alors demeure 
 sa libération.121
 2 Les conditions de séjour doivent être une nouvelle fois fixées au plus tard au
 
-moment de sa libération, conditionnelle ou non, de l’exécution pénale, de l’exécution des mesures ou du placement. Si un transfèrement de la personne dans son Etat
+moment de sa libération, conditionnelle ou non, de l’exécution pénale, de l’exécution des mesures ou du placement. Si un transfèrement de la personne dans son État
 d’origine pour y purger une peine pénale est envisagé, une décision doit immédiatement être prise au sujet de ses conditions de séjour.
 
 115
@@ -2374,7 +2368,7 @@ e.
 la personne qui accompagne la personne citée à l’al. 2 et qui:
 1. bénéficie de privilèges, d’immunités et de facilités,
 2. a un accès facilité au marché du travail suisse en vertu de l’art. 22 de
-l’ordonnance du 7 décembre 2007 sur l’Etat hôte (OLEH)125 et
+l’ordonnance du 7 décembre 2007 sur l’État hôte (OLEH)125 et
 3. exerce effectivement une activité économique sur le marché du travail
 suisse (permis Ci).
 
@@ -2410,16 +2404,15 @@ Titre de séjour non biométrique
 trique aux personnes suivantes:
 a.
 
-aux ressortissants des Etats membres de l’AELE et aux ressortissants des
-Etats parties à l’accord du 21 juin 1999 entre la Confédération suisse, d’une
-part, et la Communauté européenne et ses Etats membres, d’autre part, sur la
+aux ressortissants des États membres de l’AELE et aux ressortissants des
+États parties à l’accord du 21 juin 1999 entre la Confédération suisse, d’une
+part, et la Communauté européenne et ses États membres, d’autre part, sur la
 libre circulation des personnes (ALCP)127;
 
 b.
 
-aux travailleurs détachés en Suisse pour une durée supérieure à 90 jours
-ouvrables sur une année civile par une entreprise établie dans un Etat
-membre de l’AELE ou un Etat partie à l’ALCP;
+aux travailleurs détachés en Suisse pour une durée supérieure à 90 jours ouvrables sur une année civile par une entreprise établie dans un État membre
+de l’AELE ou un État partie à l’ALCP;
 
 c.
 
@@ -2447,7 +2440,7 @@ Art. 71d132
 
 Destinataires du titre de séjour biométrique
 
-1 Les ressortissants d’un Etat non membre de l’UE ou de l’AELE reçoivent un titre
+1 Les ressortissants d’un État non membre de l’UE ou de l’AELE reçoivent un titre
 
 de séjour biométrique, à l’exception des travailleurs détachés pour une durée supérieure à 90 jours ouvrables sur une année civile par une entreprise établie dans un
 126
@@ -2479,18 +2472,17 @@ Nouvelle teneur selon le ch. I de l’O du 13 nov. 2013, en vigueur depuis le 1e
 
 Migration
 
-Etat membre de l’AELE ou dans un Etat partie à l’ALCP133 et des personnes visées
+État membre de l’AELE ou dans un État partie à l’ALCP133 et des personnes visées
 à l’art. 71a, al. 1.
-2 Les ressortissants d’un Etat membre de l’UE mais non partie à l’ALCP reçoivent
+2 Les ressortissants d’un État membre de l’UE mais non partie à l’ALCP reçoivent
 
-un titre de séjour biométrique avec la mention «Etat membre UE (ALCP non applicable)».
+un titre de séjour biométrique avec la mention «État membre UE (ALCP non applicable)».
 3 Un ressortissant au sens de l’al. 1 qui est membre de la famille d’un ressortissant
 
-suisse reçoit un titre de séjour biométrique portant la mention «membre de la
-famille».
+suisse reçoit un titre de séjour biométrique portant la mention «membre de la famille».
 4 Un ressortissant au sens de l’al. 1 qui est membre de la famille d’un ressortissant
 
-d’un Etat membre de l’UE ou de l’AELE faisant usage de son droit à la libre circulation reçoit un titre de séjour biométrique portant la mention «membre de la famille
+d’un État membre de l’UE ou de l’AELE faisant usage de son droit à la libre circulation reçoit un titre de séjour biométrique portant la mention «membre de la famille
 d’un citoyen UE/AELE».
 5 Un ressortissant au sens de l’al. 4 qui obtient un droit de demeurer en vertu de
 
@@ -2498,7 +2490,7 @@ l’annexe I, art. 4, ALCP ou de l’annexe K, appendice 1, art. 4, de la Conven
 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)134
 reçoit un titre de séjour biométrique avec la mention «droit personnel de demeurer»
 en sus de la mention «membre de la famille d’un citoyen UE/AELE». En cas de
-décès du ressortissant d’un Etat membre de l’UE ou de l’AELE, il reçoit un titre de
+décès du ressortissant d’un État membre de l’UE ou de l’AELE, il reçoit un titre de
 séjour biométrique portant la seule mention «droit personnel de demeurer».
 6 Les ressortissants selon les al. 1 et 4 qui sont titulaires soit d’une carte non biomé-
 
@@ -2636,7 +2628,7 @@ séjour nécessaires;
 
 c.
 
-la fiabilité des documents de voyage et d’identité émis par les Etats hors de
+la fiabilité des documents de voyage et d’identité émis par les États hors de
 l’UE et de l’AELE;
 
 d.
@@ -2646,7 +2638,7 @@ la constatation de comportements frauduleux ou de nouveaux modes opératoires n�
 2 Il détermine les lieux et la durée des contrôles.
 3 Il peut conclure des accords internationaux relatifs à la lecture des empreintes
 
-digitales enregistrées dans la puce avec les Etats qui respectent le règlement (CE)
+digitales enregistrées dans la puce avec les États qui respectent le règlement (CE)
 no 1030/2002143 et ses dispositions d’exécution.
 4 Le SEM est autorisé à communiquer les droits de lecture pour les empreintes
 
@@ -2656,7 +2648,7 @@ digitales enregistrées dans la puce:
 
 a.
 
-aux Etats avec lesquels le DFJP a conclu un accord au sens de l’al. 3;
+aux États avec lesquels le DFJP a conclu un accord au sens de l’al. 3;
 
 b.
 
@@ -2771,8 +2763,7 @@ programme de mesures de sécurité présentant notamment les mesures visant
 f.
 
 description des mesures prises en vue d’acquérir, de maintenir à niveau et de
-développer les connaissances spécifiques et les qualifications dans le
-domaine des titres de séjour.
+développer les connaissances spécifiques et les qualifications dans le domaine des titres de séjour.
 
 2 Les comptes annuels doivent être contrôlés chaque année par un organe de révision
 
@@ -3211,8 +3202,8 @@ Aide au retour et à la réintégration
 
 1 Le but de l’aide au retour et à la réintégration est d’encourager les personnes à
 
-quitter la Suisse volontairement et dans les délais prescrits pour rentrer dans l’Etat
-d’origine, l’Etat de provenance ou un Etat tiers.
+quitter la Suisse volontairement et dans les délais prescrits pour rentrer dans l’État
+d’origine, l’État de provenance ou un État tiers.
 2 Les art. 62 à 78 de l’ordonnance 2 du 11 août 1999 sur l’asile relative au finance-
 
 ment162 s’appliquent par analogie.
@@ -3450,16 +3441,16 @@ Art. 82g174
 
 Migration
 
-Communication de données à un Etat Dublin
+Communication de données à un État Dublin
 
 1 Dans le cadre de l’application des accords d’association à Dublin175, avant de
 
-transférer un étranger vers l’Etat responsable lié par un de ces accords (Etat Dublin),
-le SEM transmet à cet Etat les données suivantes:
+transférer un étranger vers l’État responsable lié par un de ces accords (État Dublin),
+le SEM transmet à cet État les données suivantes:
 a.
 
 les données personnelles mentionnées à l’annexe VI du règlement (CE)
-n° 1560/2003176; et
+n° 1560/2003176, et
 
 b.
 
@@ -3540,14 +3531,14 @@ des cas concrets selon l’al. 1, let. c, et l’al. 2.
 Art. 83a179
 
 Reconnaissance des décisions de renvoi prononcées par des
-Etats étrangers
+États étrangers
 
 1 Les autorités cantonales compétentes en matière d’étrangers peuvent renvoyer un
 
-étranger dans son Etat d’origine ou de provenance aux conditions prévues dans la
+étranger dans son État d’origine ou de provenance aux conditions prévues dans la
 directive 2001/40/CE180 lorsqu’une décision exécutoire de renvoi prononcée par un
-Etat lié par les accords d’association à Schengen181 établit que l’étranger ne répondait pas aux conditions d’entrée visées à l’art. 6, par. 1, du code frontières Schengen182.183
-2 Les cantons vérifient si l’exécution du renvoi dans l’Etat d’origine ou de prove-
+État lié par les accords d’association à Schengen181 établit que l’étranger ne répondait pas aux conditions d’entrée visées à l’art. 6, par. 1, du code frontières Schengen182.183
+2 Les cantons vérifient si l’exécution du renvoi dans l’État d’origine ou de prove-
 
 nance est encore licite, raisonnablement exigible et possible et ils rendent une décision.
 
@@ -3916,7 +3907,7 @@ Directives du SEM
 Le SEM édicte les directives nécessaires à l’exécution de la présente ordonnance.
 Art. 89a206
 
-Communication de données personnelles à un Etat qui n’est lié à
+Communication de données personnelles à un État qui n’est lié à
 aucun des accords d’association à Schengen
 
 Il y a protection adéquate de la personne concernée au sens de l’art. 111d LEI lorsque des garanties suffisantes résultant notamment de clauses contractuelles et por205
@@ -3952,7 +3943,7 @@ les autorités habilitées à traiter les données transmises sont clairement d�
 
 e.
 
-la transmission des données à un autre Etat n’assurant pas un niveau de protection adéquat est interdite;
+la transmission des données à un autre État n’assurant pas un niveau de protection adéquat est interdite;
 
 f.
 
@@ -4127,14 +4118,14 @@ b.
 
 Nombre maximum pour les cantons: 2000
 Zurich
-392
+393
 Schaffhouse
 Berne
-241
-Appenzell Rh.-Ext.
+240
+Appenzell Rh.-E.
 Lucerne
 93
-Appenzell Rh.-Int.
+Appenzell Rh.-I.
 Uri
 7
 Saint-Gall
@@ -4151,13 +4142,13 @@ Glaris
 9
 Tessin
 Zoug
-43
+44
 Vaud
 Fribourg
 57
 Valais
 Soleure
-55
+54
 Neuchâtel
 Bâle-Ville
 76
@@ -4171,20 +4162,21 @@ Jura
 3
 116
 49
-132
+133
 52
-94
+93
 176
 67
-43
-143
+42
+144
 17
 
 Nombre maximum pour la Confédération: 2000
 
-2. Ces maximums sont valables du 1er janvier au 31 décembre 2019.
-3. Si le nombre maximum d’autorisations fixé par la modification du 22 novembre
-2017219 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
+2. Ces maximums sont valables du 1er janvier 2020 au 31 décembre 2020.
+3. Si le nombre maximum d’autorisations fixé par la modification du 28 septembre
+2018219 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont imputées sur le nombre maximum de
+la Confédération (ch. 1, let. b).
 4. Le nombre maximum d’autorisations de séjour de courte durée délivrées aux
 personnes visées à l’art. 19a est fixé à 3000 au total:
 1er janvier–31 mars
@@ -4203,13 +4195,15 @@ personnes visées à l’art. 19a est fixé à 3000 au total:
 
 750
 
-5. Ces maximums sont valables du 1er janvier au 31 décembre 2019; les autorisations sont accordées trimestriellement.
+5. Ces maximums sont valables du 1er janvier 2020 au 31 décembre 2020; les autorisations sont accordées trimestriellement.
+6. Si le nombre maximum d’autorisations fixé par la modification du 28 septembre
+2018 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent
 
 218
 
-Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 3347).
-219 RO 2017 6539
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 4289).
+219 RO 2018 3347
 
 58
 
@@ -4217,8 +4211,6 @@ Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
 
-6. Si le nombre maximum d’autorisations fixé par la modification du 22 novembre
-2017 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent
 être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année
 suivante.
 
@@ -4240,14 +4232,14 @@ b.
 
 Nombre maximum pour les cantons: 1250
 Zurich
-245
+246
 Schaffhouse
 Berne
-151
-Appenzell Rh.-Ext.
+150
+Appenzell Rh.-E.
 Lucerne
 58
-Appenzell Rh.-Int.
+Appenzell Rh.-I.
 Uri
 4
 Saint-Gall
@@ -4273,7 +4265,7 @@ Soleure
 34
 Neuchâtel
 Bâle-Ville
-48
+47
 Genève
 Bâle-Campagne
 37
@@ -4282,22 +4274,23 @@ Jura
 11
 6
 2
-72
+73
 31
 83
-32
-59
+33
+58
 110
 42
-27
-89
+26
+90
 11
 
 Nombre maximum pour la Confédération: 3250
 
-2. Ces maximums sont valables du 1er janvier au 31 décembre 2019.
-3. Si le nombre maximum d’autorisations fixé par la modification du 22 novembre
-2017221 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
+2. Ces maximums sont valables du 1er janvier 2020 au 31 décembre 2020.
+3. Si le nombre maximum d’autorisations fixé par la modification du 28 septembre
+2018221 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont imputées sur le nombre maximum de
+la Confédération (ch. 1, let. b).
 4. Le nombre maximum d’autorisations de séjour délivrées aux personnes visées à
 l’art. 20a est fixé à 500 au total:
 1er janvier–31 mars
@@ -4316,15 +4309,15 @@ l’art. 20a est fixé à 500 au total:
 
 125
 
-5. Ces maximums sont valables du 1er janvier au 31 décembre 2019; les autorisations sont accordées trimestriellement.
-6. Si le nombre maximum d’autorisations fixé par la modification du 22 novembre
-2017 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent
+5. Ces maximums sont valables du 1er janvier 2020 au 31 décembre 2020; les autorisations sont accordées trimestriellement.
+6. Si le nombre maximum d’autorisations fixé par la modification du 28 septembre
+2018 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent
 
 220
 
-Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 3347).
-221 RO 2017 6539
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 4289).
+221 RO 2018 3347
 
 60
 
@@ -4373,24 +4366,21 @@ assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs
 c.
 
 Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
-la Confédération suisse sur la participation de ces Etats aux travaux des
-comités qui assistent la Commission européenne dans l’exercice de ses
-pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et
-du développement de l’acquis de Schengen225;
+la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du
+développement de l’acquis de Schengen225;
 
 d.
 
 Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
-permettant de déterminer l’Etat responsable de l’examen d’une demande
+permettant de déterminer l’État responsable de l’examen d’une demande
 d’asile introduite en Suisse, en Islande ou en Norvège226;
 
 e.
 
-Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
-Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne227;
+Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne227;
 
 f.
 
@@ -4428,29 +4418,29 @@ a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
-l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)230;
+l’État responsable de l’examen d’une demande d’asile introduite dans un
+État membre ou en Suisse (AAD)230;
 
 b.
 
 Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
-permettant de déterminer l’Etat responsable de l’examen d’une demande
+permettant de déterminer l’État responsable de l’examen d’une demande
 d’asile introduite en Suisse, en Islande ou en Norvège231;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
-de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse232;
+de détermination de l’État responsable de l’examen d’une demande d’asile
+présentée dans un État membre ou en Suisse232;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
-européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
-responsable de l’examen d’une demande d’asile présentées dans un Etat
+européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État
+responsable de l’examen d’une demande d’asile présentées dans un État
 Membre ou en Suisse233.
 
 Introduite par le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
