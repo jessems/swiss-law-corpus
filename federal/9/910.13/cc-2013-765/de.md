@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"
 short: "DZV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.13
 
 (Direktzahlungsverordnung, DZV)
-vom 23. Oktober 2013 (Stand am 1. Januar 2019)
+vom 23. Oktober 2013 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 70 Absatz 3, 70a Absätze 3–5, 70b Absatz 3, 71 Absatz 2,
@@ -801,7 +801,9 @@ Bemessungsperiode und Erhebung der massgebenden Tierbestände
 1 Für die Bestimmung des Bestands an Nutztieren auf Betrieben ist die Bemessungs-
 
 periode vom 1. Januar bis zum 31. Dezember des Vorjahres massgebend.
+2 Für die Bestimmung der Bestossung von Sömmerungs- und Gemeinschaftsweide-
 
+betrieben sind folgende Bemessungsperioden massgebend:
 27
 28
 29
@@ -817,9 +819,6 @@ Direktzahlungsverordnung
 
 910.13
 
-2 Für die Bestimmung der Bestossung von Sömmerungs- und Gemeinschaftsweide-
-
-betrieben sind folgende Bemessungsperioden massgebend:
 a.30 für Tiere der Rindergattung und Wasserbüffel sowie Tiere der Pferdegattung: das Beitragsjahr bis zum 31. Oktober;
 b.
 
@@ -2446,6 +2445,7 @@ driftreduzierende Spritzgeräte in Dauerkulturen.
 3 Als Unterblattspritztechnik gilt eine Zusatzvorrichtung für konventionelle Pflan-
 
 zenschutzgeräte, die es erlaubt, dass mindestens 50 Prozent der Düsen für die Behandlung der unteren Pflanzenteile sowie der Blattunterseiten eingesetzt werden.
+4 Als driftreduzierende Spritzgeräte gelten:
 
 104
 105
@@ -2469,8 +2469,6 @@ Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 Direktzahlungsverordnung
 
 910.13
-
-4 Als driftreduzierende Spritzgeräte gelten:
 
 a.109 Spritzgebläse mit horizontaler Luftstromlenkung;
 b.
@@ -2971,11 +2969,6 @@ Gesuch
 2 Das Gesuch muss bei der vom Wohnsitzkanton oder, bei juristischen Personen, bei
 
 der vom Sitzkanton bezeichneten Behörde eingereicht werden durch:
-
-125
-126
-127
-
 a.
 
 den Bewirtschafter oder die Bewirtschafterin eines Betriebs nach Artikel 6
@@ -2985,6 +2978,11 @@ den Betrieb am 31. Januar bewirtschaftet;
 b.
 
 den Bewirtschafter oder die Bewirtschafterin eines Sömmerungs- oder Gemeinschaftsweidebetriebs, der oder die den Betrieb am 25. Juli bewirtschaftet.
+
+3 Das Gesuch muss insbesondere folgende Angaben enthalten:
+125
+126
+127
 
 SR 910.15
 SR 919.117.71
@@ -2996,11 +2994,9 @@ Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 
 Direktzahlungsverordnung
 
-910.13
-
-3 Das Gesuch muss insbesondere folgende Angaben enthalten:
-
 a.
+
+910.13
 
 die Direktzahlungsarten nach Artikel 2, für die Beiträge beantragt werden;
 
@@ -3053,6 +3049,7 @@ ob das Gesuch in Papierform oder elektronisch einzureichen ist;
 b.131 ob Gesuche, die elektronisch eingereicht werden, mit einer qualifizierten
 elektronischen Signatur nach Artikel 2 Buchstabe e des Bundesgesetzes vom
 18. März 2016132 über die elektronische Signatur versehen werden können.
+
 129
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
@@ -3675,13 +3672,7 @@ Art. 117
 Änderung anderer Erlasse
 
 Die Änderung anderer Erlasse wird in Anhang 9 geregelt.
-Art. 118
 
-Inkrafttreten
-
-1 Diese Verordnung tritt unter Vorbehalt der Absätze 2 und 3 am 1. Januar 2014 in
-
-Kraft.
 158
 
 Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
@@ -3696,9 +3687,15 @@ Ziff. 4 5453 Anhang 2 Ziff. II 4]
 55
 
 910.13
+Art. 118
 
 Förderung der Landwirtschaft im Allgemeinen
 
+Inkrafttreten
+
+1 Diese Verordnung tritt unter Vorbehalt der Absätze 2 und 3 am 1. Januar 2014 in
+
+Kraft.
 2 …162
 3 Artikel 43 Absatz 1 Buchstabe c sowie Anhang 7 Ziffer 1.2.1 Buchstabe c treten
 
@@ -3762,7 +3759,7 @@ oder Phosphor verwendet wird. Für die Bilanzierung gilt die Methode «Suisse-Bi
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 29. Okt. 2014 (AS 2014 3909), Ziff. II der V
 vom 28. Okt. 2015 (AS 2015 4497), vom 16. Sept. 2016 (AS 2016 3291), Ziff. II
 Abs. 1 der V vom 18. Okt. 2017 (AS 2017 6033) und Ziff. II der V vom 31. Okt. 2018, in
-Kraft seit 1. Jan. 2019 (AS 2018 4149).
+Kraft seit 1. Jan. 2019, Ziff. 2.1.13 seit 1. Jan. 2020 (AS 2018 4149).
 164 Die Wegleitung ist abrufbar unter www.blw.admin.ch > Themen > Direktzahlungen >
 Ökologischer Leistungsnachweis > Ausgeglichene Düngerbilanz und Bodenuntersuchungen (DZV Art. 13) > Wegleitung Suisse-Bilanz Auflage 1.14, April 2017.
 165 Die Wegleitung ist abrufbar unter www.blw.admin.ch > Themen > Direktzahlungen >
@@ -3876,6 +3873,8 @@ Die Wegleitung ist abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlung
 
 Förderung der Landwirtschaft im Allgemeinen
 
+2.1.13 Betriebe, mit Vereinbarungen über die lineare Korrektur gemäss Zusatzmodul 6 oder über die Import/Export-Bilanz gemäss Zusatzmodul 7 der Methode Suisse-Bilanz, Auflage 1.10, müssen für in HODUFLU erfasste Hofdüngerverschiebungen betriebsspezifische Nährstoffgehalte verwenden.
+
 2.2
 
 Bodenuntersuchungen
@@ -3915,23 +3914,9 @@ Probenahmevorschriften.
 
 Die zugelassenen Labors stellen dem BLW die gewünschten Bodenuntersuchungsergebnisse zur statistischen Auswertung zur Verfügung.
 
-3
-
-Anrechenbare und nicht beitragsberechtigte
-Biodiversitätsförderflächen
-Allgemeine Bestimmungen
-
-3.1
-3.1.1
-
 169
 
 60
-
-Es dürfen keine Dünger und keine Pflanzenschutzmittel ausgebracht werden.
-Einzelstockbehandlungen sind nur auf den jeweiligen Pufferstreifen möglich
-(entlang von Gewässern ab dem vierten Meter), nicht aber auf den Objekten
-selbst. Die Fläche der Pufferstreifen ist ebenfalls anrechenbar und wird zusammen mit dem Objekt als Biodiversitätsförderfläche erfasst.
 
 Das Modul «2/ Bodeneigenschaften und Bodenanalysen» ist abrufbar unter
 www.blw.admin.ch > Instrumente > Direktzahlungen > Ökologischer Leistungsnachweis
@@ -3940,7 +3925,19 @@ Grundlagen.
 
 Direktzahlungsverordnung
 
+3
+3.1
+3.1.1
+
 910.13
+
+Anrechenbare und nicht beitragsberechtigte
+Biodiversitätsförderflächen
+Allgemeine Bestimmungen
+Es dürfen keine Dünger und keine Pflanzenschutzmittel ausgebracht werden.
+Einzelstockbehandlungen sind nur auf den jeweiligen Pufferstreifen möglich
+(entlang von Gewässern ab dem vierten Meter), nicht aber auf den Objekten
+selbst. Die Fläche der Pufferstreifen ist ebenfalls anrechenbar und wird zusammen mit dem Objekt als Biodiversitätsförderfläche erfasst.
 
 3.2
 
@@ -3972,6 +3969,12 @@ muss mindestens 3 m betragen.
 Grenze der Betriebsfläche und für solche mit nur einseitigem Pufferstreifen
 werden 1,5 m angerechnet.
 
+61
+
+910.13
+
+Förderung der Landwirtschaft im Allgemeinen
+
 4
 4.1
 
@@ -3985,15 +3988,9 @@ Damit eine Kultur gezählt wird, muss sie mindestens 10 Prozent der Ackerfläche
 4.1.2
 
 Sind mindestens 20 Prozent der Ackerfläche in Form von Kunstwiesen
-genutzt, so zählt die Kunstwiese als zwei Kulturen. Sind mindestens 30 Prozent der Ackerfläche in Form von Kunstwiesen genutzt, so zählt die Kunstwiese als drei Kulturen, unabhängig von der Anzahl der Hauptnutzungsjah-
+genutzt, so zählt die Kunstwiese als zwei Kulturen. Sind mindestens 30 Prozent der Ackerfläche in Form von Kunstwiesen genutzt, so zählt die Kunstwiese als drei Kulturen, unabhängig von der Anzahl der Hauptnutzungsjahre. Gemüseschläge mit mehreren Arten von mindestens zwei Familien
+werden analog der Kunstwiesen angerechnet.
 
-61
-
-910.13
-
-Förderung der Landwirtschaft im Allgemeinen
-
-re. Gemüseschläge mit mehreren Arten von mindestens zwei Familien werden analog der Kunstwiesen angerechnet.
 4.1.3
 
 Auf der Alpensüdseite müssen mindestens drei verschiedene Kulturen ausgewiesen werden.
@@ -4008,7 +4005,7 @@ Der jährliche maximale Anteil der Hauptkulturen an der Ackerfläche wird
 für Betriebe mit mehr als 3 ha offener Ackerfläche wie folgt beschränkt:
 in Prozent
 
-4.2.2
+62
 
 a. Getreide gesamthaft (ohne Mais und Hafer)
 
@@ -4077,6 +4074,12 @@ o. Raps und Sonnenblume
 
 33
 
+Direktzahlungsverordnung
+
+910.13
+
+4.2.2
+
 Bei den übrigen Ackerkulturen muss zwischen zwei Hauptkulturen der
 gleichen Familie eine Anbaupause von mindestens zwei Jahren eingehalten
 werden.
@@ -4096,12 +4099,6 @@ Ziffer 4.2 eingehalten werden.
 Der Bewirtschafter oder die Bewirtschafterin darf frühestens nach Ablauf
 von fünf Jahren von den Regelungen nach den Ziffern 4.1 und 4.2 zu einer
 Regelung mit Anbaupausen nach dieser Ziffer oder umgekehrt wechseln.
-
-62
-
-Direktzahlungsverordnung
-
-910.13
 
 5
 5.1
@@ -4149,6 +4146,17 @@ Die Kontrollen werden gezielt nach Regen-Ereignissen auf gefährdeten
 Standorten durchgeführt. Die zuständigen kantonalen Stellen führen eine
 Liste mit den festgestellten Bodenabträgen.
 
+170
+
+Das Merkblatt ist abrufbar unter www.agridea.ch > Publikationen > Umwelt, Natur,
+Landschaft > Ressourcenschutz (Boden, Wasser, Luft) > Wie-viel-Erde-geht-verloren?
+
+63
+
+910.13
+
+Förderung der Landwirtschaft im Allgemeinen
+
 6
 6.1
 
@@ -4167,17 +4175,6 @@ Für den Pflanzenschutz eingesetzte zapfwellenangetriebene oder selbstfahrende G
 einem Spülwassertank ausgerüstet sein. Die Reinigung der Geräte erfolgt mit
 einer automatischen Spritzeninnenreinigung. Die Spülung von Pumpe, Filter,
 Leitungen und Düsen muss auf dem Feld erfolgen.
-
-170
-
-Das Merkblatt ist abrufbar unter www.agridea.ch > Publikationen > Umwelt, Natur,
-Landschaft > Ressourcenschutz (Boden, Wasser, Luft) > Wie-viel-Erde-geht-verloren?
-
-63
-
-910.13
-
-Förderung der Landwirtschaft im Allgemeinen
 
 6.2
 
@@ -4248,13 +4245,26 @@ gegen Blattläuse: nur mit Produkten
 nach Ziffer 6.2.4.
 
 f. Eiweisserbsen,
-Bandbehandlung, teil- oder breit- Nach Erreichen der Schadschwelle
-Ackerbohnen, Soja, flächige Anwendung
-gegen Blattläuse: nur mit Produkten
+Bandbehandlung, teil- oder breitAckerbohnen, Soja, flächige Anwendung
 Sonnenblumen,
-nach Ziffer 6.2.4.
 Tabak
+
+Nach Erreichen der Schadschwelle
+gegen Blattläuse: nur mit Produkten
+nach Ziffer 6.2.4.
+
+64
+
+910.13
+
+Direktzahlungsverordnung
+
+Kultur
+
+Vorauflauf-Herbizide
+
 g. Grünfläche
+
 Einzelstockbehandlung mit Herbiziden generell erlaubt.
 Vor pflugloser Ansaat einer Ackerkultur: Einsatz von Totalherbiziden
 erlaubt.
@@ -4265,16 +4275,12 @@ Biodiversitätsförderflächen) nur mit Sonderbewilligung.
 
 6.2.4
 
-64
+Insektizide Spritzmittel
 
 Für den ÖLN sind im Acker- und Futterbau bei den Nematiziden, bei den
 Molluskiziden und bei den folgenden Schaderreger-Kultur-Kombinationen
 die folgenden Pflanzenschutzmittel in Spalte 3 frei einsetzbar, diejenigen in
 Spalte 4 nur mit einer Sonderbewilligung nach Ziffer 6.3:
-
-910.13
-
-Direktzahlungsverordnung
 
 Produktkategorie
 
@@ -4348,19 +4354,7 @@ Sonderbewilligungen
 Sonderbewilligungen für Pflanzenschutzmassnahmen sind nach den vom
 BLW genehmigten Weisungen der Konferenz der kantonalen Pflanzenschutzdienste vom 12. Juli 2018171 zu erteilen. Die Sonderbewilligungen
 werden schriftlich und zeitlich befristet in Form von Einzelbewilligungen
-oder in epidemischen Fällen als Bewilligungen für räumlich begrenzte Gebiete erteilt. Sie beinhalten Angaben zur Anlage unbehandelter Kontrollfenster. Einzelbewilligungen sind mit einer Beratung der zuständigen Fachstelle
-zu verbinden. Die Regelung der Kosten liegt im Kompetenzbereich der Kantone.
-
-6.3.2
-
-Die kantonalen Fachstellen für Pflanzenschutz führen eine Liste der erteilten
-Sonderbewilligungen, die Angaben über Betriebe, Kulturen, Flächen und
-Zielorganismen enthält. Sie stellen die Liste dem BLW jährlich zu.
-
-6.3.3
-
-Der Bewirtschafter oder die Bewirtschafterin muss die Sonderbewilligung
-vor der Behandlung einholen.
+oder in epidemischen Fällen als Bewilligungen für räumlich begrenzte Gebiete erteilt. Sie beinhalten Angaben zur Anlage unbehandelter Kontrollfens-
 
 171
 
@@ -4371,6 +4365,19 @@ Die Weisungen sind abrufbar unter www.blw.admin.ch > Instrumente > Direktzahlung
 910.13
 
 Förderung der Landwirtschaft im Allgemeinen
+
+ter. Einzelbewilligungen sind mit einer Beratung der zuständigen Fachstelle
+zu verbinden. Die Regelung der Kosten liegt im Kompetenzbereich der Kantone.
+6.3.2
+
+Die kantonalen Fachstellen für Pflanzenschutz führen eine Liste der erteilten
+Sonderbewilligungen, die Angaben über Betriebe, Kulturen, Flächen und
+Zielorganismen enthält. Sie stellen die Liste dem BLW jährlich zu.
+
+6.3.3
+
+Der Bewirtschafter oder die Bewirtschafterin muss die Sonderbewilligung
+vor der Behandlung einholen.
 
 7
 
@@ -4408,13 +4415,19 @@ Herbizide im Vorauflauf-Verfahren als Flächenspritzung erlaubt.
 d. Gras- und Kleesamenanbau
 – Pflanzenschutz
 
-8
-8.1
+66
 
 Für die Gras- und Kleesamenproduktion sind die für
 Wiesen und Weiden bewilligten Herbizide erlaubt.
 Beim Klee dürfen nur die dafür bewilligten Insektizide
 eingesetzt werden.
+
+Direktzahlungsverordnung
+
+8
+8.1
+
+910.13
 
 Anforderungen an ÖLN-Regelungen von nationalen Fach- und
 Vollzugsorganisationen
@@ -4437,12 +4450,6 @@ c. Schweizerischer Verband für naturnahe Produktion im Weinbau
 
 Das BLW kann die Regelungen nach Ziffer 8.1.2 genehmigen, sofern diese
 als gleichwertig zu den Bestimmungen nach Ziffer 8.1.1 beurteilt werden.
-
-66
-
-Direktzahlungsverordnung
-
-910.13
 
 8.2
 
@@ -4484,10 +4491,20 @@ einem angemessenen Aufwand mechanisch bekämpft werden können.
 
 Es sind anzulegen:
 a. entlang von Waldrändern ein Pufferstreifen von mindestens 3 m Breite;
-b. entlang von Wegen ein Pufferstreifen von mindestens 0,5 m Breite;
+
+67
+
+910.13
+
+Förderung der Landwirtschaft im Allgemeinen
+
+b.
+c.
+
+entlang von Wegen ein Pufferstreifen von mindestens 0,5 m Breite;
 Einzelstockbehandlungen sind nur bei National- und Kantonsstrassen
 zulässig;
-c. entlang von Hecken, Feld- und Ufergehölzen beidseitig ein Pufferstreifen von mindestens 3 m und höchstens 6 m Breite; ein einseitiger Streifen ist ausreichend, wenn die Hecke, das Feld- oder Ufergehölz an eine
+entlang von Hecken, Feld- und Ufergehölzen beidseitig ein Pufferstreifen von mindestens 3 m und höchstens 6 m Breite; ein einseitiger Streifen ist ausreichend, wenn die Hecke, das Feld- oder Ufergehölz an eine
 Strasse, einen Weg, eine Mauer oder einen Wasserlauf grenzt. Sofern
 Hecken oder Feldgehölze im ausgemarchten Perimeter von Nationalund Kantonsstrassen sowie von Eisenbahnlinien liegen, ist auf der angrenzenden landwirtschaftlichen Nutzfläche kein begrünter Pufferstreifen erforderlich.
 
@@ -4501,12 +4518,6 @@ b. die Hecke nicht auf der eigenen Betriebsfläche liegt.
 
 Auf den Flächen, für die der Kanton die Bewilligung nach Ziffer 9.4 erteilt,
 dürfen keine Dünger und Pflanzenschutzmittel ausgebracht werden.
-
-67
-
-910.13
-
-Förderung der Landwirtschaft im Allgemeinen
 
 9.6
 
@@ -5941,7 +5952,8 @@ b. einem nicht eingestreuten Bereich.
 187
 
 Die Norm kann beim Bundesamt für Landwirtschaft, 3003 Bern, kostenlos eingesehen
-oder gegen Bezahlung bei der Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur oder unter www.snv.ch bezogen werden.
+oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung
+(SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 188 SR 916.404.1
 
 90
@@ -7024,13 +7036,13 @@ c. in der Bergzone II
 
 320 Fr.
 
-910.13
-
-Direktzahlungsverordnung
-
 d. in der Bergzone III
 
 340 Fr.
+
+910.13
+
+Direktzahlungsverordnung
 
 e. in der Bergzone IV
 
@@ -7063,6 +7075,10 @@ II
 Fr./ha und Jahr Fr./ha und Jahr
 
 1.
+
+2.
+
+3.
 
 Extensiv genutzte Wiesen
 a. Talzone
@@ -7106,6 +7122,8 @@ b. Bergzone III und IV
 1200
 1000
 
+4.
+
 Extensive Weiden und Waldweiden
 
 450
@@ -7142,12 +7160,6 @@ Ackerschonstreifen
 
 Saum auf Ackerfläche
 
-2.
-
-3.
-
-4.
-
 3300
 
 10. Rebflächen mit natürlicher Artenvielfalt
@@ -7158,8 +7170,15 @@ Saum auf Ackerfläche
 
 450
 
-1100
+12. Artenreiche Grün- und Streueflächen
+im Sömmerungsgebiet
 
+–
+
+1100
+150, max.
+aber 300
+je NST
 105
 
 910.13
@@ -7174,11 +7193,6 @@ II
 
 Fr./ha und Jahr Fr./ha und Jahr
 
-12. Artenreiche Grün- und Streueflächen
-im Sömmerungsgebiet
-
-–
-
 13. Regionsspezifische Biodiversitätsförderflächen
 
 –
@@ -7189,9 +7203,6 @@ im Sömmerungsgebiet
 
 3.1.2
 
-150, max.
-aber 300
-je NST
 –
 
 Die Beiträge betragen für:
@@ -7267,12 +7278,11 @@ b. pro NST des Normalbesatzes auf Sömmerungs- oder Gemeinschaftsweidebetrieben 
 240 Fr.
 
 Der Bund stellt den Kantonen für Landschaftsqualitätsprojekte nach Artikel 64 jährlich pro ha landwirtschaftliche Nutzfläche höchstens 120 Franken
+und pro NST des Normalbesatzes im Sömmerungsgebiet höchstens 80 Franken zur Verfügung.
 
 910.13
 
 Direktzahlungsverordnung
-
-und pro NST des Normalbesatzes im Sömmerungsgebiet höchstens 80 Franken zur Verfügung.
 
 5
 5.1
@@ -7389,6 +7399,21 @@ c. Tierkategorien der Ziegengattung:
 190
 
 d. Tierkategorien der Schafgattung:
+1. weibliche Tiere, über ein Jahr alt
+2. männliche Tiere, über ein Jahr alt
+
+–
+–
+
+190
+190
+
+e. Tierkategorien der Schweinegattung:
+1. Zuchteber, über halbjährig
+
+–
+
+165
 
 107
 
@@ -7398,10 +7423,6 @@ Förderung der Landwirtschaft im Allgemeinen
 
 Tierkategorie
 
-1. weibliche Tiere, über ein Jahr alt
-2. männliche Tiere, über ein Jahr alt
-e. Tierkategorien der Schweinegattung:
-1. Zuchteber, über halbjährig
 2. nicht säugende Zuchtsauen, über halbjährig
 3. säugende Zuchtsauen
 4. abgesetzte Ferkel
@@ -7416,19 +7437,11 @@ BTS
 
 RAUS
 
-–
-–
-
-190
-190
-
-–
 155
 155
 155
 155
 
-165
 370
 165
 165
@@ -7445,8 +7458,8 @@ RAUS
 g. Tierkategorien des Nutzgeflügels:
 280
 1. Bruteier produzierende Hennen und Hähne
-2. Konsumeier produzierende Hennen
 280
+2. Konsumeier produzierende Hennen
 3. Junghennen, Junghähne und Küken für die Eierpro- 280
 duktion
 280
@@ -7494,8 +7507,6 @@ a. für die Direktsaat
 
 6.2.2
 
-108
-
 250 Fr.
 
 b. für die Streifensaat
@@ -7508,10 +7519,6 @@ c. für die Mulchsaat
 
 Der Zusatzbeitrag für den Verzicht auf Herbizid beträgt 200 Franken pro
 Hektare und Jahr.
-
-910.13
-
-Direktzahlungsverordnung
 
 6.3
 
@@ -7526,8 +7533,14 @@ Spritzeinheit.
 6.3.2
 
 Die Beiträge betragen für driftreduzierende Spritzgeräte in Dauerkulturen:
-a. pro Spritzgebläse mit horizontaler Luftstromlenkung 25 Prozent der
-Anschaffungskosten, jedoch maximal 6000 Franken.
+
+108
+
+910.13
+
+Direktzahlungsverordnung
+
+a. pro Spritzgebläse mit horizontaler Luftstromlenkung 25 Prozent der Anschaffungskosten, jedoch maximal 6000 Franken.
 b. pro Spritzgebläse mit Vegetationsdetektor und horizontaler Luftstromlenkung sowie pro Tunnelrecyclingsprühgerät 25 Prozent der Anschaffungskosten, jedoch maximal 10 000 Franken.
 
 6.4
@@ -7594,12 +7607,7 @@ a. Teilverzicht auf Herbizide (Anhang 6a Ziff. 2.1 Bst. a )
 b. Vollständiger Verzicht auf Herbizide (Anhang 6a Ziff. 2.1 Bst. 600
 b)
 
-109
-
-910.13
 6.7.2
-
-Förderung der Landwirtschaft im Allgemeinen
 
 Die Beiträge für reduzierten Fungizideinsatz betragen:
 Massnahme
@@ -7612,20 +7620,24 @@ b. Verzicht auf Fungizide (Anhang 6a Ziff. 2.2 Bst. b)
 200
 300
 
+109
+
+910.13
+
 6.8
+6.8.1
+
+Förderung der Landwirtschaft im Allgemeinen
 
 Beitrag für die Reduktion von Pflanzenschutzmitteln
 im Zuckerrübenanbau
-
-6.8.1
-
 Die Beiträge für reduzierten Herbizideinsatz betragen:
 Massnahme
 
 Fr./ha und Jahr
 
-a. Mechanische Unkrautbekämpfung ab 4-Blatt-Stadium (An200
-hang 6a Ziff. 3.1 Bst. a)
+200
+a. Mechanische Unkrautbekämpfung ab 4-Blatt-Stadium (Anhang 6a Ziff. 3.1 Bst. a)
 b. Mechanische Unkrautbekämpfung ab Saat (Anhang 6a Ziff. 3.1 400
 Bst. b)
 c. Vollständiger Verzicht auf Herbizide (Anhang 6a Ziff. 3.1 Bst. 800
