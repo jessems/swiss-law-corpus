@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "fr"
-version: "2017-02-16"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.1/versions/1998/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.1/versions/2756/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'intégration et l'aide sociale
 
 (LIAS)
 
-du 29.03.1996 (état 16.02.2017)
+du 29.03.1996 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -528,6 +528,24 @@ ordonne:
 
 <sup>3</sup> Les conditions et modalités d'octroi de ces aides sont arrêtées par le Conseil d'Etat. \*
 
+###### Art. 34a \* Fonds cantonal pour l’intégration socio-professionnelle
+
+<sup>1</sup> Le Fonds cantonal pour l’intégration socio-professionnelle est un fonds spécial de financement au sens de l’article 9 de la loi sur la gestion et le contrôle administratifs et financiers du canton.
+
+<sup>2</sup> Le Fonds est alimenté par:
+
+- a) un montant selon les disponibilités financières du canton;
+- b) toute autre attribution décidée par le Conseil d’Etat;
+- c) des dons ou legs.
+
+<sup>3</sup> Les ressources du Fonds servent au financement de tout projet ou objet non couvert par le budget ordinaire du service et lié à l’intégration socio-professionnelle des bénéficiaires de l’aide sociale et/ou des personnes en situation de handicap.
+
+<sup>4</sup> Le Conseil d’Etat désigne l’organe de gestion du Fonds et approuve le règlement du Fonds.
+
+<sup>5</sup> Cet organe établit, à l’attention du Conseil d’Etat, un rapport comptable annuel sur la gestion du Fonds.
+
+<sup>6</sup> Les dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton sont applicables. L’Inspection cantonale des finances fonctionne comme organe de contrôle du Fonds.
+
 ## 7.3 Répartition des frais
 
 ###### Art. 35 \* Répartition des frais
@@ -676,6 +694,7 @@ RCV RO/AGS 1996 f 164 | d 169
 | 16.02.2017 | 16.02.2017 | Art. 24 al. 2 | modifié | BO/Abl. 10/2017 |
 | 16.02.2017 | 16.02.2017 | Titre T2 | introduit | BO/Abl. 10/2017 |
 | 16.02.2017 | 16.02.2017 | Art. T2-1 | introduit | BO/Abl. 10/2017 |
+| 12.03.2020 | 01.01.2020 | Art. 34a | introduit | RO/AGS 2020-065, 2020-066 |
 
 # Tableau des modifications par disposition
 
@@ -780,6 +799,7 @@ RCV RO/AGS 1996 f 164 | d 169
 | Art. 34 al. 1 | 17.03.2011 | 01.01.2012 | modifié | BO/Abl. 15/2011, 50/2011 |
 | Art. 34 al. 2 | 17.03.2011 | 01.01.2012 | modifié | BO/Abl. 15/2011, 50/2011 |
 | Art. 34 al. 3 | 17.03.2011 | 01.01.2012 | modifié | BO/Abl. 15/2011, 50/2011 |
+| Art. 34a | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 35 | 16.06.2010 | 01.01.2011 | révisé totalement | BO/Abl. 28/2010 |
 | Art. 35 | 17.03.2011 | 01.01.2012 | révisé totalement | BO/Abl. 15/2011, 50/2011 |
 | Art. 35a | 16.06.2010 | 01.01.2011 | introduit | BO/Abl. 28/2010 |
