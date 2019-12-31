@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/4/2/1"
 title: "Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/38277/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/242913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7522"
 format: "pdf"
 ---
@@ -12,23 +12,29 @@ format: "pdf"
 III B/4/2/1
 Gebührentarif der Ostschweizer BVG- und
 Stiftungsaufsicht
-Vom 26. November 2010 (Stand 1. Januar 2016)
+Vom 26. November 2010 (Stand 1. Januar 2020)
 
 Die Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht,
 in Anwendung von Artikel 11 Buchstabe h der Interkantonalen Vereinbarung
-über die Ostschweizer BVG- und Stiftungsaufsicht 1), *
+über die Ostschweizer BVG- und Stiftungsaufsicht1), *
 erlässt:
 Art. 1
-1
 
 Gebührenansätze
 
-Für Vorsorgeeinrichtungen gelten folgende Gebührenansätze:
+Für Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der
+beruflichen Vorsorge dienen, gelten folgende Gebührenansätze: *
+1
 
 Nr.
 Franken
 10 jährliche Berichterstattungen
-500 bis 62'500 *
+*
+10.1 Vorsorgeeinrichtungen i. S. v. Art. 1 500 bis 30 000
+Abs. 2 FZG2) *
+10.2 alle übrigen Einrichtungen, die
+500 bis 20 000
+nach ihrem Zweck der beruflichen Vorsorge dienen3) *
 11 Registrierung oder Streichung im Re- 300 bis 5000
 gister für berufliche Vorsorge bzw. in
 der Liste der nicht registrierten Vorsorgeeinrichtungen *
@@ -48,6 +54,19 @@ Mahnungen
 18 aufsichtsrechtliche Massnahmen
 300 bis 5000
 
+1)
+2)
+3)
+
+GS III B/4/2
+SR 831.42
+SR 831.40
+
+SBE XII/1 1
+
+1
+
+III B/4/2/1
 Art. 2
 
 Weiterbelastung von Kosten aus der Oberaufsicht
@@ -58,15 +77,6 @@ Für die Weiterbelastung von Aufsichtsabgabe und Gebühren werden die
 für die Bemessung der jährlichen Aufsichtsabgabe geltenden bundesrechtlichen Bestimmungen sachgemäss angewendet.
 1
 
-1)
-
-GS III B/4/2
-
-SBE XII/1 1
-
-1
-
-III B/4/2/1
 Art. 3
 1
 
@@ -100,23 +110,7 @@ Die Gebühren nach den Artikeln 1 und 3 dieses Erlasses können für aussergewö
 das Doppelte des Höchstansatzes festgesetzt werden.
 1
 
-Art. 5
-
-Aufhebung bisherigen Rechts
-
-Der Gebührentarif vom 26. November 2010 der Ostschweizer BVG- und
-Stiftungsaufsicht wird per 31. Dezember 2015 aufgehoben. *
-1
-
-Art. 6
-
-Vollzugsbeginn
-
-Dieser Erlass wird ab 1. Januar 2016 angewendet. *
-2
-Dieser Erlass wird nach Artikel 7 der Interkantonalen Vereinbarung über die
-Ostschweizer BVG- und Stiftungsaufsicht in den Vereinbarungskantonen publiziert. *
-1
+Art. 5–6 * …
 
 2
 
@@ -196,6 +190,67 @@ SBE 2016 18
 
 ter für berufliche Vorsorge bzw. in der Liste der nicht registrierten
 Vorsorgeeinrichtungen"
+19.06.2019
+
+01.01.2020
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE 2019 32
+
+19.06.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, Tabelle, "10 jährliche Berichterstattungen" / "Fran-
+
+geändert
+
+SBE 2019 32
+
+eingefügt
+
+SBE 2019 32
+
+eingefügt
+
+SBE 2019 32
+
+ken"
+19.06.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, Tabelle, "10.1 Vorsorgeeinrichtungen i. S. v. Art. 1
+Abs. 2 FZG"
+
+19.06.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, Tabelle, "10.2 alle übrigen Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen"
+
+19.06.2019
+
+01.01.2020
+
+Art. 5
+
+aufgehoben
+
+SBE 2019 32
+
+19.06.2019
+
+01.01.2020
+
+Art. 6
+
+aufgehoben
+
+SBE 2019 32
 
 3
 
@@ -222,6 +277,16 @@ geändert
 
 SBE 2015 37
 
+Art. 1 Abs. 1
+
+19.06.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 32
+
 Art. 1 Abs. 1, Tabelle, "10 jährliche Berichterstattungen" / "Fran-
 
 08.07.2015
@@ -232,6 +297,30 @@ geändert
 
 SBE 2015 37
 
+19.06.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 32
+
+19.06.2019
+
+01.01.2020
+
+eingefügt
+
+SBE 2019 32
+
+19.06.2019
+
+01.01.2020
+
+eingefügt
+
+SBE 2019 32
+
 08.07.2015
 
 01.01.2016
@@ -239,6 +328,16 @@ SBE 2015 37
 umbenannt
 
 SBE 2016 18
+
+Art. 5
+
+19.06.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2019 32
 
 Art. 5 Abs. 1
 
@@ -249,6 +348,16 @@ Art. 5 Abs. 1
 geändert
 
 SBE 2015 37
+
+Art. 6
+
+19.06.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2019 32
 
 Art. 6 Abs. 1
 
@@ -271,6 +380,10 @@ geändert
 SBE 2015 37
 
 ken"
+Art. 1 Abs. 1, Tabelle, "10 jährliche Berichterstattungen" / "Franken"
+Art. 1 Abs. 1, Tabelle, "10.1 Vorsorgeeinrichtungen i. S. v. Art. 1
+Abs. 2 FZG"
+Art. 1 Abs. 1, Tabelle, "10.2 alle übrigen Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen"
 Art. 1 Abs. 1, Tabelle, "11 Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der Liste der nicht registrierten
 Vorsorgeeinrichtungen"
 
