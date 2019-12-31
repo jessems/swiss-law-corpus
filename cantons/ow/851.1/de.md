@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.1"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/65243/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/65245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12621"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 851.1
 Einführungsgesetz
 zum Krankenversicherungsgesetz
-vom 28. Januar 1999 (Stand 1. Januar 2014)
+vom 28. Januar 1999 (Stand 1. Januar 2020)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Bundesgesetzes über die Krankenversicherung (KVG)
 vom 18. März 19941),
@@ -43,8 +43,7 @@ Anspruch und Finanzierung der Prämienverbilligung *
 
 Ein Anspruch auf Prämienverbilligung besteht, soweit die kantonalen
 Richtprämien der obligatorischen Krankenpflegegrundversicherung den
-Selbstbehalt gemäss Absatz 2 übersteigen und die Voraussetzungen
-gemäss Art. 7 der Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz (V zum EG KVG) 3) erfüllt sind. *
+Selbstbehalt gemäss Absatz 2 übersteigen und die Voraussetzungen gemäss Art. 7 der Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz (V zum EG KVG) 3) erfüllt sind. *
 
 1)
 2)
@@ -63,11 +62,16 @@ Der Selbstbehalt entspricht einem bestimmten Prozentsatz des anrechenbaren Einko
 3
 
 Für untere und mittlere Einkommen werden die kantonalen Richtprämien
-von Kindern und jungen Erwachsenen in Ausbildung gemäss Art. 7 Abs. 3
-und 4 V zum EG KVG um mindestens 50 Prozent verbilligt (Mindestanspruch). *
+von Kindern um mindestens 80 Prozent und von jungen Erwachsenen in
+Ausbildung um mindestens 50 Prozent gemäss Art. 7 Abs. 3 und 4 V zum
+EG KVG verbilligt (Mindestanspruch). *
 4
 
 Der in das Budget aufzunehmende Kantonsbeitrag entspricht mindestens 8,5 Prozent der Prämienkosten der obligatorischen Krankenpflegeversicherung des Kantons Obwalden. *
+5
+
+Die Prämienverbilligung darf, vorbehältlich bundesrechtlicher Vorgaben,
+die im Anspruchsjahr geschuldeten Prämien für die obligatorische Krankenpflegeversicherung nicht übersteigen. *
 2. Versicherungspflicht
 Art. 3
 
@@ -91,24 +95,20 @@ Personen, die ihrer Versicherungspflicht nicht rechtzeitig nachkommen,
 werden von der Einwohnergemeinde unverzüglich einem Versicherer zugewiesen.
 3. Rechtsschutz
 Art. 5
+1
 
 Zuständige Gerichtsbehörden
 
-1
-
 Kantonales Versicherungsgericht im Regelungsbereich der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung ist das Verwaltungsgericht.
+
+2
+
+851.1
 2
 
 Für Streitigkeiten aus Zusatzversicherungen gemäss Art. 12 Abs. 2
 KVG4) sind die Zivilgerichte zuständig. Das Verfahren bestimmt sich nach
 der Zivilprozessordnung. *
-4)
-
-2
-
-SR 832.10
-
-851.1
 3
 
 Das Schiedsgericht ist gemäss Art. 67a des Gesetzes über die Gerichtsorganisation5) und Art. 89 Abs. 4 KVG6) zusammenzusetzen. *
@@ -146,10 +146,12 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 7) Es unterliegt dem fakultativen Referendum.
 
+4)
 5)
 6)
 7)
 
+SR 832.10
 GDB 134.1
 SR 832.10
 Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
@@ -185,7 +187,10 @@ Jugendstrafrechts(Einführungsgesetz zum AT StGB) vom 14. Oktober
 - Nachtrag vom 27. Januar 2011, in Kraft rückwirkend seit 1. Januar
 2011(OGS 2011, 10 und 17)
 - Nachtrag vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013,
-27 und 32)
+27 und 32),
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 28), Botschaft und Vorlage des
+Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und
+28. Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019, 39)
 Der Nachtrag vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und
 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS
 2016, 15, 52, 53 und 54) abgelehnt.
@@ -222,6 +227,8 @@ Fundstelle
 27.01.2011
 25.04.2013
 25.04.2013
+28.06.2019
+28.06.2019
 
 01.01.1999
 01.01.2000
@@ -240,6 +247,8 @@ Fundstelle
 01.01.2011
 01.01.2014
 01.01.2014
+01.01.2020
+01.01.2020
 
 Erlass
 Art. 2
@@ -258,6 +267,8 @@ Art. 5 Abs. 3
 Art. 2 Abs. 4
 Art. 2 Abs. 1
 Art. 2 Abs. 3
+Art. 2 Abs. 3
+Art. 2 Abs. 5
 
 Erstfassung
 totalrevidiert
@@ -276,6 +287,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 OGS 1999, 64
 OGS 1999, 124
@@ -294,6 +307,8 @@ OGS 2010, 33
 OGS 2011, 10
 OGS 2013, 27
 OGS 2013, 27
+OGS 2019, 28
+OGS 2019, 28
 
 5
 
@@ -323,7 +338,9 @@ Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 2 Abs. 2
 Art. 2 Abs. 3
+Art. 2 Abs. 3
 Art. 2 Abs. 4
+Art. 2 Abs. 5
 Art. 5 Abs. 2
 Art. 5 Abs. 3
 Art. 6 Abs. 1
@@ -341,7 +358,9 @@ Art. 6 Abs. 1
 20.09.2001
 04.12.2008
 25.04.2013
+28.06.2019
 27.01.2011
+28.06.2019
 21.05.2010
 21.05.2010
 14.10.2005
@@ -359,7 +378,9 @@ Art. 6 Abs. 1
 01.01.2002
 01.01.2009
 01.01.2014
+01.01.2020
 01.01.2011
+01.01.2020
 01.01.2011
 01.01.2011
 01.01.2007
@@ -379,6 +400,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 
@@ -395,7 +418,9 @@ OGS 2013, 27
 OGS 2001, 83
 OGS 2008, 108
 OGS 2013, 27
+OGS 2019, 28
 OGS 2011, 10
+OGS 2019, 28
 OGS 2010, 33
 OGS 2010, 33
 OGS 2005, 61
