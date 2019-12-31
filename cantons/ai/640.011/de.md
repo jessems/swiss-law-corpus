@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/2058/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/184171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss zum
 Steuergesetz und zur Steuerverordnung
-vom 5. Dezember 2000 (Stand 1. Januar 2018)
+vom 5. Dezember 2000 (Stand 1. Januar 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf verschiedene Bestimmungen des Steuergesetzes (StG) vom
 25. April 1999 und der dazugehörenden Steuerverordnung (StV) vom
@@ -442,6 +442,10 @@ Für Grundstücke, die dem bäuerlichen Bodenrecht unterstellt sind und alle
 übrigen Grundstücke gilt die amtliche Verkehrswertschätzung unverändert.
 2
 
+Der für die jeweilige Steuerperiode anwendbare Steuerwert wird den Liegenschaftseigentümern mittels Liegenschaftsblatt jährlich im Rahmen des
+Steuererklärungsversands mitgeteilt. *
+3
+
 Art. 13 *
 
 Wechsel vom Quellensteuerabzug zur ordentlichen Veranlagung (Art. 80 StG)
@@ -467,9 +471,6 @@ Art. 15
 Der Steuerabzug an der Quelle wird nach Tarifen bemessen für: *
 
 a)
-b)
-
-c)
 
 8
 
@@ -478,11 +479,11 @@ StG)
 
 ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
 und verwitwete Steuerpflichtige, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
-ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
-in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, bei welchen nur ein Steuerpflichtiger erwerbstätig ist;
 
 Kanton Appenzell Innerrhoden
+b)
+
+c)
 d)
 e)
 
@@ -490,6 +491,9 @@ f)
 
 640.011
 
+ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, bei welchen nur ein Steuerpflichtiger erwerbstätig ist;
 in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die beide hauptberuflich erwerbstätig sind;
 Steuerpflichtige mit Nebenerwerbseinkommen; bei mehreren Erwerbstätigkeiten eines Steuerpflichtigen wird die am höchsten entschädigte nach dem gemäss lit. a bis d dieser Bestimmung geltenden
 Tarif bemessen;
@@ -525,14 +529,14 @@ Künstler, Sportler, Referenten (Art. 86 Abs. 3 und 4 StG)
 Der Pauschalabzug für die mit der Veranstaltung direkt zusammenhängenden Gewinnungskosten beträgt 20% der Bruttoeinkünfte.
 1
 
-Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
-2
-
 9
 
 640.011
 
 Kanton Appenzell Innerrhoden
+
+Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
+2
 
 Art. 17bis * Empfänger von Mitarbeiterbeteiligungen
 Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus gesperrten Mitarbeiteroptionen (Art. 20bis Abs. 3 StG) im Ausland wohnhaft
@@ -579,21 +583,24 @@ Die kantonale Steuerverwaltung bezeichnet die Zuständigkeiten in den einzelnen 
 Die kantonale Steuerverwaltung führt insbesondere:
 
 a)
-b)
-c)
+
 10
 
 die notwendigen Register mit den Stammdaten aller Steuerpflichtigen
 und den übrigen für die Steuererhebung notwendigen Daten in Form
 von Karteien oder elektronischen Datenbanken;
+
+Kanton Appenzell Innerrhoden
+b)
+c)
+
+640.011
+
 führt ein Dossier für jeden Steuerpflichtigen mit den Unterlagen für
 die Veranlagung;
 Listen über die veranlagten und offenen Fälle.
 
-Kanton Appenzell Innerrhoden
 Art. 21
-
-640.011
 
 Meldepflicht (Art. 123 Abs. 2 und 3 StG)
 
@@ -644,8 +651,12 @@ Nachsteuerzins (Art. 153 StG)
 Auf der Nachsteuer werden ab Fälligkeitstermin der nicht erhobenen Steuern Ausgleichszinsen geschuldet.
 1
 
+11
+
+640.011
 Art. 24
 
+Kanton Appenzell Innerrhoden
 Inventarpflicht (Art. 156 StG)
 
 Die Inventarbehörde entscheidet nach dem Tod eines Steuerpflichtigen
@@ -653,17 +664,11 @@ Die Inventarbehörde entscheidet nach dem Tod eines Steuerpflichtigen
 1
 
 a)
-
-die Aufnahme eines amtlichen Inventars;
-11
-
-640.011
 b)
 c)
 2
 
-Kanton Appenzell Innerrhoden
-
+die Aufnahme eines amtlichen Inventars;
 die Einreichung eines Erbeninventars;
 den Verzicht auf Inventaraufnahme.
 
@@ -709,22 +714,23 @@ und die Willensvollstrecker sind verpflichtet:
 1
 
 a)
-b)
-c)
 
 12
 
 über alle Verhältnisse, die für die Feststellung der Steuerfaktoren des
 Erblassers von Bedeutung sein können, wahrheitsgemäss Auskunft
 zu erteilen;
+
+Kanton Appenzell Innerrhoden
+b)
+c)
+
+640.011
+
 alle Bücher, Urkunden, Ausweise und Aufzeichnungen, die über den
 Nachlass Aufschluss verschaffen können, vorzuweisen;
 alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser zur
 Verfügung gestanden haben.
-
-Kanton Appenzell Innerrhoden
-
-640.011
 
 Erben und gesetzliche Vertreter von Erben, die mit dem Erblasser in häuslicher Gemeinschaft gelebt oder Vermögensgegenstände des Erblassers
 verwahrt oder verwaltet haben, müssen auch Einsicht in ihre Räume und
@@ -771,23 +777,55 @@ Die von dieser erstellten Inventare sind der Steuerverwaltung umgehend zur
 Kontrolle zuzustellen. *
 2
 
+13
+
+640.011
 Art. 30
 
+Kanton Appenzell Innerrhoden
 Zinsen und Bezugsuntergrenze (Art. 160 StG)
 
 Die Standeskommission setzt periodisch die Sätze für den Ausgleichs- und
 den Verzugszins aufgrund der Marktverhältnisse durch besonderen Beschluss fest.
 1
 
-13
-
-640.011
-
-Kanton Appenzell Innerrhoden
-
 Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung sowie Verzugszinsen werden nicht bezogen bzw. nicht vergütet,
 wenn sie pro betroffene Steuerperiode nicht mehr als Fr. 40.-- betragen.
 2
+
+Art. 30a * Gebühren
+1
+
+Die Gebühren der Steuerbehörden betragen:
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+
+elektronische oder Papierkopien, pro Stück
+Fr. 1.--;
+Mahnung (Art. 160 StG, Art. 53 Abs. 7 StVO)
+Fr. 30.--;
+Anhebung der Betreibung (Art. 163 StG)
+Fr. 20.-- bis Fr. 200.--;
+Begehren um Rechtsöffnung, dem das Gericht entspricht
+Fr. 60.-- bis Fr. 500.--;
+Stundungsentscheid, einschliesslich Erstellung eines
+allfälligen Abzahlungsplans (Art. 161 StG)
+Fr. 20.-- bis Fr. 400.--.
+Steuererlassentscheid bei Ablehnung mangels erfüllter
+Erlassvoraussetzung oder bei Nichteintreten (Art. 167
+StG)
+Fr. 100.-- bis Fr. 400.--;
+Ausstellen eines Steuerausweises (Art. 122 StG)
+Fr. 30.--;
+Ausstellen individueller Bestätigungen der Steuerbehörden
+nach Aufwand, mindestens Fr. 30.--.
 
 Art. 31
 
@@ -806,6 +844,11 @@ Abschreibungsansätze (Art. 9 StKB zum StG)
 Es gelten folgende Sätze für Normalabschreibungen, Zuschläge für Überabschreibungen und Endwerte:
 1
 
+14
+
+640.011
+
+Kanton Appenzell Innerrhoden
 Gegenstand
 
 Normalabschreibung Zuschlag in % der
@@ -865,34 +908,13 @@ Land zusammen
 
 30
 
+- auf Gebäude allein
+
 8
 
 35
 
 -
-
-Wohnhäuser:
-
-Geschäftshäuser,
-Büro- und Ladengebäude
-
-Gebäude des Gastgewerbes und der Hotellerie
-
-Fabrik- und Gewerbegebäude, Lagerhäuser, Werkstätten, Garagen, Silogebäude
-- auf Gebäude allein
-
-14
-
-640.011
-
-Kanton Appenzell Innerrhoden
-Gegenstand
-
-Normalabschreibung Zuschlag in % der
-in % des Buchwertes Überabschreibung
-
-Endwerte in % des
-Steuerwertes
 
 - auf Gebäude und
 Land zusammen
@@ -935,11 +957,39 @@ Apparate, Maschinen;
 Transportmittel ohne
 Motor
 
-30
-
 02)
 
 -
+
+Wohnhäuser:
+
+Geschäftshäuser,
+Büro- und Ladengebäude
+
+Gebäude des Gastgewerbes und der Hotellerie
+
+Fabrik- und Gewerbegebäude, Lagerhäuser, Werkstätten, Garagen, Silogebäude
+
+30
+
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+2)
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+1)
+
+15
+
+640.011
+Gegenstand
+
+Kanton Appenzell Innerrhoden
+Normalabschreibung Zuschlag in % der
+in % des Buchwertes Überabschreibung
+
+Endwerte in % des
+Steuerwertes
 
 Motor- und Elektrofahr- 45
 zeuge; Maschinen, die
@@ -962,25 +1012,6 @@ Wäsche im Gastgewerbe
 
 -
 
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-2)
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-3)
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-4)
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-1)
-
-15
-
-640.011
-
-Kanton Appenzell Innerrhoden
-
 Der höhere Abschreibungssatz für Gebäude allein setzt voraus, dass Gebäude und Land von Beginn an separat bilanziert werden. Auf dem Land
 können in diesem Fall steuerlich keine Abschreibungen vorgenommen werden.
 2
@@ -997,6 +1028,13 @@ zu berück-sichtigen.
 Für Spezialanlagen und für die Landwirtschaft gelten die von der Eidg.
 Steuerverwaltung erlassenen Richtlinien.
 5
+
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+4)
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+3)
 
 16
 
@@ -1247,6 +1285,26 @@ eingefügt
 
 -
 
+17.09.2019
+
+01.01.2020
+
+Art. 30a
+
+eingefügt
+
+2019-23
+
+17.03.2020
+
+01.01.2020
+
+Art. 12ter Abs. 3
+
+eingefügt
+
+2020-8
+
 17
 
 640.011
@@ -1404,6 +1462,16 @@ eingefügt
 
 -
 
+Art. 12ter Abs. 3
+
+17.03.2020
+
+01.01.2020
+
+eingefügt
+
+2020-8
+
 Art. 13
 
 12.09.2006
@@ -1493,5 +1561,15 @@ Art. 29 Abs. 2
 geändert
 
 -
+
+Art. 30a
+
+17.09.2019
+
+01.01.2020
+
+eingefügt
+
+2019-23
 
 18
