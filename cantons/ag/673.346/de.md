@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.346"
 title: "Tarif für die Feuer- und Elementarschadenversicherung der Aargauischen Gebäudeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.346/versions/1243/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.346/versions/2772/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1550"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Tarif für die Feuer- und Elementarschadenversicherung der Aargauischen Gebäude
 
 (Tarif Feuer Elementar)
 
-Vom 21.10.2011 (Stand 01.01.2012)
+Vom 21.10.2011 (Stand 01.01.2020)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherung,
 
@@ -78,7 +78,9 @@ beschliesst:
 
 ###### § 9 Prämiensätze für freiwillige Zusatzversicherungen
 
-<sup>1</sup> Die Prämiensätze für die freiwillige Zusatzversicherung baulicher Anlagen der Umgebung sowie zusätzlicher Aufräumungskosten gemäss § 33 Abs. 2 lit. a und b GebVG entsprechen demjenigen des betreffenden Gebäudes.
+<sup>1</sup> Der Prämiensatz für die freiwillige Zusatzversicherung baulicher Anlagen der Umgebung gemäss § 33 Abs. 2 lit. a GebVG entspricht demjenigen des betreffenden Gebäudes. \*
+
+<sup>2</sup> Der Prämiensatz für die freiwillige Zusatzversicherung zusätzlicher Aufräumungskosten gemäss § 33 Abs. 2 lit. b GebVG beträgt für alle Gebäudekategorien 0.01 ‰ des jeweiligen Versicherungswerts. Die Minimalprämie beträgt Fr. 5.–, die Maximalprämie Fr. 500.–. \*
 
 ###### § 10 Bauzeitversicherungsprämie
 
@@ -133,11 +135,15 @@ Troglia
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 21.10.2011 | 01.01.2012 | Erlass | Erstfassung | 2011/6-15 |
+| 18.03.2019 | 01.01.2020 | § 9 Abs. 1 | geändert | 2019/7-01 |
+| 18.03.2019 | 01.01.2020 | § 9 Abs. 2 | eingefügt | 2019/7-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.10.2011 | 01.01.2012 | Erstfassung | 2011/6-15 |
+| § 9 Abs. 1 | 18.03.2019 | 01.01.2020 | geändert | 2019/7-01 |
+| § 9 Abs. 2 | 18.03.2019 | 01.01.2020 | eingefügt | 2019/7-01 |
 
 [^1]: SAR 673.100
