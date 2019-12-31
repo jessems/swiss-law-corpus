@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/90337/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/201886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Rechtsstellung
 der Lehrpersonen an den Volksschulen * (RSV VS)
-vom 25. Januar 2005 (Stand 1. August 2019)
+vom 25. Januar 2005 (Stand 1. Januar 2020)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -114,14 +114,7 @@ Wochenlektionenzahl der vom Ausfall betroffenen Klassen und der Schulbetrieb
 können angemessen angepasst werden. *
 3 Bei längerfristigen Verhinderungen kann eine befristet angestellte Stellvertretung
 eingesetzt werden. *
-4 … *
-5 … *
-
-3
-
-411.114
-
-RSV VS
+4–5 … *
 
 3. Beendigung des Arbeitsverhältnisses
 § 12
@@ -129,28 +122,41 @@ Ende des Arbeitsverhältnisses
 1 Das Arbeitsverhältnis endet:
 1.
 mit Fristablauf bei einer befristeten Anstellung;
+
+3
+
+411.114
 2.
+3.
+
+4. *
+5.
+6.
+7.
+8. *
+9. *
+
+RSV VS
+
 mit Ablauf der maximalen Lohnfortzahlung infolge von Unfall oder Krankheit
 im Sinne von § 20 der Verordnung des Grossen Rates über die Besoldung des
 Staatspersonals1), unter Beachtung der Wiederherstellung;
-3.
 bei voraussichtlich andauernder voller oder teilweiser Arbeitsunfähigkeit aufgrund von Krankheit oder Unfall in der Regel auf Ende des Semesters, in welchem das 64. Altersjahr vollendet wurde, sofern während eines Jahres Leistungen zufolge Krankheit oder Unfall ausbezahlt wurden;
-4. * mit Ablauf des Semesters, während welchem das 65. Altersjahr vollendet wurde; es kann weitergeführt werden, wenn dies im Interesse der Schule liegt,
+mit Ablauf des Semesters, während welchem das 65. Altersjahr vollendet wurde; es kann weitergeführt werden, wenn dies im Interesse der Schule liegt,
 wobei es zu befristen ist;
-5.
 bei gegenseitiger Absprache mit dem vereinbarten Termin;
-6.
 bei ordentlicher Kündigung mit dem Eintritt des gesetzlich vorgesehenen oder
 vereinbarten Termins;
-7.
 bei fristloser Kündigung mit dem Empfang der Mitteilung;
-8. * bei Stellvertretungen mit der Rückkehr der vertretenen Lehrperson;
-9. * mit dem Tod der Lehrperson.
+bei Stellvertretungen mit der Rückkehr der vertretenen Lehrperson;
+mit dem Tod der Lehrperson.
+
 § 13
 Auflösung bei fortbestehender Arbeitsunfähigkeit
 1 Im Falle der Auflösung infolge Erschöpfung der Lohnfortzahlungspflicht ist bei
 fortbestehender teilweiser Arbeitsunfähigkeit zu prüfen, ob das Arbeitsverhältnis mit
-einem reduzierten Beschäftigungsgrad weitergeführt werden kann.
+einem reduzierten Beschäftigungsgrad weitergeführt werden kann. Es besteht kein
+Anspruch auf eine Weiterbeschäftigung mit reduziertem Beschäftigungsgrad. *
 2 Bei voraussichtlich andauernder Arbeitsunfähigkeit kann die Stelle in der Regel
 frühestens nach einem Jahr seit Eintritt der Arbeitsunfähigkeit unbefristet besetzt
 werden. Bei Wiedererlangung der Arbeitsfähigkeit ist diesfalls der Mitarbeiterin
@@ -161,6 +167,7 @@ Altersrücktritt
 vollendeten 65. Altersjahr zurückzutreten. Die Altersleistungen richten sich nach
 dem Reglement der Pensionskasse2). *
 2 Die Erklärung des Altersrücktrittes erfolgt in Form einer Kündigung und unter Beachtung der Kündigungsfristen.
+3 Soweit es die betrieblichen Verhältnisse zulassen, kann ein gestaffelter Altersrücktritt im Sinne einer Teilpensionierung bewilligt werden.
 
 1)
 2)
@@ -170,19 +177,20 @@ dem Reglement der Pensionskasse2). *
 RB 177.22
 RB 177.42
 
-RSV VS
-
 411.114
 
-Soweit es die betrieblichen Verhältnisse zulassen, kann ein gestaffelter Altersrücktritt im Sinne einer Teilpensionierung bewilligt werden.
-3
+RSV VS
 
 § 15
+
 Kündigung
-1 Unbefristete oder befristete Arbeitsverhältnisse können beidseitig gekündigt werden.
+
+Unbefristete oder befristete Arbeitsverhältnisse können beidseitig gekündigt werden.
 2 Kündigungen der Lehrpersonen sind in schriftlicher Form bei der Anstellungsinstanz einzureichen. *
 3 Im Falle einer Kündigung aus betrieblichen oder wirtschaftlichen Gründen besteht
 Anspruch auf berufliche Beratung durch den Kanton.
+1
+
 § 16
 Kündigungsfristen und -termine
 1 Arbeitsverhältnisse können unter Vorbehalt abweichender Regelungen beidseitig
@@ -211,22 +219,23 @@ Verletzung arbeitsrechtlicher Pflichten;
 fehlende Eignung oder Wegfall beziehungsweise Nichterfüllen gesetzlicher
 oder vereinbarter Anstellungsvoraussetzungen;
 5. * fehlende Qualifikation für die Schulstufe oder das unterrichtete Fach.
+3 Bevor eine Kündigung aufgrund von Mängeln in der Leistung oder im Verhalten
+ausgesprochen wird, ist ein Gespräch zu führen und in der Regel eine Frist zur positiven Veränderung anzusetzen.
 
 5
 
 411.114
+§ 18
 
 RSV VS
 
-Bevor eine Kündigung aufgrund von Mängeln in der Leistung oder im Verhalten
-ausgesprochen wird, ist ein Gespräch zu führen und in der Regel eine Frist zur positiven Veränderung anzusetzen.
-3
-
-§ 18
 Kündigung bei verbundenen Anstellungen
-1 Sind mehrere Teilzeitanstellungen vertraglich miteinander verbunden und ist vereinbart, dass die Auflösung eines Arbeitsverhältnisses als sachlicher Grund für die
+
+Sind mehrere Teilzeitanstellungen vertraglich miteinander verbunden und ist vereinbart, dass die Auflösung eines Arbeitsverhältnisses als sachlicher Grund für die
 Kündigung des anderen Arbeitsverhältnisses gilt (Jobsharing), hat die erstkündigende Partei ab dem zweiten Anstellungsjahr eine Kündigungsfrist von vier Monaten
 auf Semesterende zu beachten. Im Übrigen sind die Bestimmungen von § 16 anwendbar. Als verbundene Anstellungen gelten Anstellungen, bei welchen die beteiligten Lehrpersonen je ein Minimalpensum von zwölf Lektionen erteilen. *
+1
+
 § 19
 Folgen einer ungerechtfertigten oder diskriminierenden Kündigung
 1 Bei missbräuchlichen oder ohne sachlichen Grund ausgesprochenen Kündigungen
@@ -242,6 +251,13 @@ dessen Vorhandensein die Fortsetzung des Arbeitsverhältnisses nach Treu und Gla
 2 Die fristlose Kündigung hat unverzüglich nach Kenntnis des wichtigen Grundes zu
 erfolgen.
 3 Die Folgen der fristlosen Kündigung richten sich nach den entsprechenden Bestimmungen des Schweizerischen Obligationenrechts.
+§ 21
+Kündigung zur Unzeit
+1 Ausser bei einer fristlosen Kündigung können Lehrpersonen nicht gekündigt werden: *
+1.
+während schweizerischem obligatorischen Militär- oder Schutzdienst oder
+schweizerischem Zivildienst sowie bei einer Dauer der Dienstleistung von
+mehr als elf Kalendertagen während vier Wochen vorher und nachher;
 
 1)
 2)
@@ -251,20 +267,12 @@ erfolgen.
 SR 220
 SR 151.1
 
-411.114
-
 RSV VS
 
-§ 21
+411.114
 
-Kündigung zur Unzeit
-
-Ausser bei einer fristlosen Kündigung können Lehrpersonen nicht gekündigt werden: *
-1.
-während schweizerischem obligatorischen Militär- oder Schutzdienst oder
-schweizerischem Zivildienst sowie bei einer Dauer der Dienstleistung von
-mehr als elf Kalendertagen während vier Wochen vorher und nachher;
 2.
+
 während einer ganzen oder teilweisen Verhinderung an der Arbeitsleistung
 durch Unfall oder Krankheit ohne eigenes, mindestens grobfahrlässiges Verschulden, und zwar während längstens zwei Jahren beziehungsweise bis der
 Lohnfortzahlungsanspruch bei Krankheit und Unfall erlischt;
@@ -282,8 +290,6 @@ Dienstverhältnis endet formlos auf das Monatsende. *
 4 Im Anschluss an eine Sperrfrist kann unter Berücksichtigung einer Frist von drei
 Monaten ohne Beachtung des Semesterendes gekündigt werden, wenn die Sperrfrist
 die rechtzeitige Kündigung auf ein Semesterende verhindert hat.
-1
-
 § 22
 Abgangsentschädigung in Härtefällen *
 1 Einer Lehrperson, deren Arbeitsverhältnis durch die Schulgemeinde gekündigt
@@ -300,6 +306,8 @@ sie beträgt im Regelfall bis höchstens sechs, in Ausnahmefällen bis höchsten
 12 Monatslöhne;
 3. * es sind insbesondere das wirtschaftliche Fortkommen, die Dienstzeit sowie die
 persönlichen Verhältnisse zu berücksichtigen;
+4. * als Bemessungsgrundlage gilt eine Monatsgrundbesoldung (1/12 des Jahreslohnes), bei wechselndem Beschäftigungsgrad ist der durchschnittliche Beschäftigungsgrad der letzten fünf Jahre massgeblich;
+5. * die Ausrichtung einer Abgangsentschädigung von mehr als sechs Monatslöhnen bedarf zusätzlich der Zustimmung des Regierungsrates;
 
 7
 
@@ -307,24 +315,28 @@ persönlichen Verhältnisse zu berücksichtigen;
 
 RSV VS
 
-4. *
-
-als Bemessungsgrundlage gilt eine Monatsgrundbesoldung (1/12 des Jahreslohnes), bei wechselndem Beschäftigungsgrad ist der durchschnittliche Beschäftigungsgrad der letzten fünf Jahre massgeblich;
-5. * die Ausrichtung einer Abgangsentschädigung von mehr als sechs Monatslöhnen bedarf zusätzlich der Zustimmung des Regierungsrates;
 6.
+
 Gesuche sind spätestens bis zur Beendigung des Dienstverhältnisses beim Departement einzureichen; eine spätere Gesuchstellung lässt den Anspruch verwirken.
 2bis Keine Abgangsentschädigung wird ausgerichtet, wenn eine zumutbare Anschlussbeschäftigung vorliegt oder seitens der Schulgemeinde eine andere zumutbare Stelle angeboten wurde. Die gesuchstellende Person kann aufgefordert werden,
 den Nachweis zu erbringen, dass sie sich intensiv um eine neue Stelle bemüht hat. *
-3 Bei einvernehmlicher Versetzung in den Ruhestand kann unter der Voraussetzung,
-dass die Lehrperson bei Beendigung des Arbeitsverhältnisses das 60. Altersjahr
-vollendet hat, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassen-Sparguthaben und/oder eine Vorzusatzrente gewährt werden. Ausnahmsweise
-ist dies schon ab vollendetem 58. Altersjahr möglich. Der Regierungsrat regelt die
-Einzelheiten. *
+3 … *
 4 Bei einer Wiederanstellung im thurgauischen Schuldienst innerhalb zweier Jahre
 nach Auflösung des Arbeitsverhältnisses entscheidet das Departement auf Antrag
 der Schulgemeinde, welche die Abgangsentschädigung ausgerichtet hat, über die
 volle oder teilweise Rückerstattung der Entschädigung und die Verteilung zwischen
 Kanton und Gemeinde.
+§ 22a *
+
+Sonderleistungen anstelle einer Abgangsentschädigung bei vorzeitiger
+Pensionierung
+1 Bei einvernehmlicher Versetzung in den Ruhestand kann unter der Voraussetzung,
+dass die Lehrperson bei Beendigung des Arbeitsverhältnisses das 60. Altersjahr
+vollendet hat, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassensparguthaben oder – alternativ oder kumulativ – eine Vorzusatzrente in der Höhe
+der Zusatzrente mit Alter 63 gemäss den Bestimmungen des Reglements der Pensionskasse Thurgau1) gewährt werden.
+2 Der Regierungsrat regelt die Einzelheiten. Er kann insbesondere vorsehen, dass die
+Regelung gemäss Absatz 1 in Ausnahmefällen ab vollendetem 58. Altersjahr
+gewährt wird.
 § 23
 Einvernehmliche Auflösung
 1 Mit Ausnahme der Abgangsentschädigung kann die Auflösung des Arbeitsverhältnisses mit schriftlicher Vereinbarung abweichend von den Bestimmungen dieser
@@ -336,17 +348,20 @@ Schutz der Persönlichkeit
 1 Die Schulgemeinde achtet und schützt die Persönlichkeit der Lehrpersonen. Sie
 nimmt auf deren Gesundheit gebührend Rücksicht und fördert sie mit geeigneten
 betrieblichen Massnahmen. *
-2 Sie sorgt durch geeignete Massnahmen für den Schutz gegen psychische und physische Belästigungen, insbesondere gegen sexuelle Belästigung, Mobbing und Diskriminierung.
+1)
 
 8
+
+RB 177.42
 
 RSV VS
 
 411.114
 
-Bei Verdacht auf Belästigungen, Mobbing oder Diskriminierung ist auf Hinweis
+Sie sorgt durch geeignete Massnahmen für den Schutz gegen psychische und physische Belästigungen, insbesondere gegen sexuelle Belästigung, Mobbing und Diskriminierung.
+3 Bei Verdacht auf Belästigungen, Mobbing oder Diskriminierung ist auf Hinweis
 der Betroffenen den Vorwürfen nachzugehen, und es sind die geeigneten Massnahmen in die Wege zu leiten. Der Kanton gewährt den Betroffenen Beratung und Un terstützung.
-3
+2
 
 § 25
 Rechtliche Unterstützung
@@ -367,7 +382,6 @@ Verordnung2).
 Vorsorge für Alter, Invalidität und Tod
 1 Die Versicherung gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod
 richtet sich nach dem Reglement der Pensionskasse3).
-
 1)
 2)
 3)
@@ -386,7 +400,7 @@ RSV VS
 Unfallversicherung
 
 Die Lehrpersonen sind gemäss den Bestimmungen des Bundesgesetzes über die
-Unfallversicherung4) gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert. *
+Unfallversicherung1) gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert. *
 2 Für die Versicherung gegen Nichtberufsunfälle leisten sie den gleichen Prämienanteil wie das Staatspersonal.
 1
 
@@ -415,7 +429,7 @@ Bezahlter Urlaub
 persönlichen oder familiären Gründen, sofern die entsprechenden Voraussetzungen
 gegeben sind. *
 
-4)
+1)
 
 10
 
@@ -562,14 +576,13 @@ mit einem Pensum von mindestens 15 Lektionen unterrichten. Diese umfasst je nach
 Pensum bis zu drei Lektionen pro Woche. *
 2 Das Departement erlässt Richtlinien zur Festlegung des Anspruchs und zur Anrechnung verschiedener Tätigkeiten. *
 3 Ab Einräumung einer Altersentlastung dürfen Zusatzlektionen, die nicht kompensiert werden können, nicht mehr erteilt werden. *
-1. * …
-2. * …
 § 39
 Arbeitszeugnis
 1 Jede Lehrperson hat Anspruch auf Ausstellung eines Arbeitszeugnisses, das sich
 über Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr
 Verhalten ausspricht. *
 2 Auf ihr besonderes Verlangen hat sich das Zeugnis auf Angaben über Art und Dauer des Arbeitsverhältnisses zu beschränken.
+
 1)
 2)
 
@@ -970,35 +983,18 @@ und Hauswirtschaft gemäss § 52 gilt ab 1. August 2015. *
 Übergangsrecht
 1 Unter Vorbehalt nachstehender Bestimmungen gilt nach Inkrafttreten dieser Verordnung für alle bisherigen Arbeitsverhältnisse neues Recht.
 2 Unbefristete Anstellungen bleiben unbefristet.
-3 … *
-4 … *
-5 … *
-6 … *
+3–6 … *
 7 Bestehende Jobsharingverträge mit der Absprache der Auflösung der Arbeitsverhältnisse bei Kündigung von oder gegenüber einer Lehrperson gelten als Vereinbarungen im Sinne von § 18. *
 8 … *
-§ 66a *
-
-…
-
-§ 66b *
-
-…
-
-§ 67
-
-…
+§ 66a–67 *
 
 1)
+
+…
 
 RB 177.250
 
 23
-
-411.114
-
-24
-
-RSV VS
 
 411.114
 
@@ -1039,6 +1035,7 @@ Erlasstitel
 § 12 Abs. 1, 4.
 § 12 Abs. 1, 8.
 § 12 Abs. 1, 9.
+§ 13 Abs. 1
 § 13 Abs. 2
 § 14 Abs. 1
 § 14 Abs. 1
@@ -1049,7 +1046,8 @@ Erlasstitel
 § 16 Abs. 4
 § 17 Abs. 2, 5.
 § 18 Abs. 1
-§ 18 Abs. 1
+
+24
 
 Beschluss
 25.01.2005
@@ -1085,6 +1083,7 @@ Beschluss
 28.11.2017
 17.11.2009
 17.11.2009
+19.11.2019
 16.01.2006
 17.11.2009
 03.10.2017
@@ -1095,7 +1094,6 @@ Beschluss
 01.11.2011
 01.11.2011
 16.09.2014
-03.10.2017
 
 Inkrafttreten
 01.08.2005
@@ -1131,6 +1129,7 @@ Inkrafttreten
 01.01.2018
 21.11.2009
 21.11.2009
+01.01.2020
 01.01.2006
 21.11.2009
 01.01.2018
@@ -1141,7 +1140,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2015
-01.01.2018
 
 Änderung
 Erstfassung
@@ -1185,8 +1183,8 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
+eingefügt
 geändert
 
 Amtsblatt
@@ -1223,6 +1221,7 @@ ABl. 5/2005
 48/2017
 47/2009
 47/2009
+47/2019
 3/2006
 47/2009
 40/2017
@@ -1233,12 +1232,13 @@ ABl. 5/2005
 44/2011
 44/2011
 38/2014
-40/2017
-
-25
 
 411.114
+
+RSV VS
+
 Element
+§ 18 Abs. 1
 § 21 Abs. 1
 § 21 Abs. 3
 § 22
@@ -1251,6 +1251,8 @@ Element
 § 22 Abs. 2, 5.
 § 22 Abs. 2bis
 § 22 Abs. 3
+§ 22 Abs. 3
+§ 22a
 Titel 4.
 § 24 Abs. 1
 § 24 Abs. 1
@@ -1282,15 +1284,9 @@ Titel 4.
 § 37a
 § 38 Abs. 1
 § 38 Abs. 1
-§ 38 Abs. 2
-§ 38 Abs. 3
-§ 38 Abs. 3, 1.
-
-26
-
-RSV VS
 
 Beschluss
+03.10.2017
 17.11.2009
 16.01.2006
 28.11.2017
@@ -1303,6 +1299,8 @@ Beschluss
 28.11.2017
 28.11.2017
 17.11.2009
+19.11.2019
+19.11.2019
 17.11.2009
 27.11.2007
 17.11.2009
@@ -1334,11 +1332,9 @@ Beschluss
 28.06.2005
 17.11.2009
 03.10.2017
-03.10.2017
-03.10.2017
-17.11.2009
 
 Inkrafttreten
+01.01.2018
 21.11.2009
 01.01.2006
 01.01.2018
@@ -1351,6 +1347,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 21.11.2009
+01.01.2020
+01.01.2020
 21.11.2009
 01.01.2008
 21.11.2009
@@ -1382,13 +1380,11 @@ Inkrafttreten
 01.07.2005
 21.11.2009
 01.08.2019
-01.08.2019
-01.08.2019
-21.11.2009
 
 Änderung
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1397,6 +1393,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -1412,7 +1411,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
 geändert
 geändert
@@ -1428,13 +1426,11 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 
 Amtsblatt
+40/2017
 47/2009
 3/2006
 48/2017
@@ -1447,6 +1443,8 @@ Amtsblatt
 48/2017
 48/2017
 47/2009
+47/2019
+47/2019
 47/2009
 48/2007
 47/2009
@@ -1478,15 +1476,14 @@ Amtsblatt
 26/2005
 47/2009
 40/2017
-40/2017
-40/2017
-47/2009
+
+25
 
 411.114
-
-RSV VS
-
 Element
+§ 38 Abs. 2
+§ 38 Abs. 3
+§ 38 Abs. 3, 1.
 § 38 Abs. 3, 1.
 § 38 Abs. 3, 2.
 § 39 Abs. 1
@@ -1530,11 +1527,15 @@ Element
 § 46c Abs. 1
 § 46c Abs. 3
 § 47 Abs. 1
-§ 48 Abs. 3
-§ 49 Abs. 1
-§ 49 Abs. 3
+
+26
+
+RSV VS
 
 Beschluss
+03.10.2017
+03.10.2017
+17.11.2009
 03.10.2017
 03.10.2017
 17.11.2009
@@ -1578,11 +1579,11 @@ Beschluss
 01.11.2011
 01.11.2011
 17.11.2009
-03.10.2017
-17.11.2009
-27.11.2007
 
 Inkrafttreten
+01.08.2019
+01.08.2019
+21.11.2009
 01.08.2019
 01.08.2019
 21.11.2009
@@ -1626,11 +1627,11 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 21.11.2009
-01.01.2018
-21.11.2009
-01.01.2008
 
 Änderung
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1674,11 +1675,11 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 
 Amtsblatt
+40/2017
+40/2017
+47/2009
 40/2017
 40/2017
 47/2009
@@ -1722,14 +1723,15 @@ Amtsblatt
 44/2011
 44/2011
 47/2009
-40/2017
-47/2009
-48/2007
-
-27
 
 411.114
+
+RSV VS
+
 Element
+§ 48 Abs. 3
+§ 49 Abs. 1
+§ 49 Abs. 3
 § 50 Abs. 2
 Titel 6.
 § 51 Abs. 1
@@ -1773,15 +1775,11 @@ Titel 6.
 § 66 Abs. 7
 § 66 Abs. 8
 § 66a
-§ 66a
-§ 66a
-§ 66b
-
-28
-
-RSV VS
 
 Beschluss
+03.10.2017
+17.11.2009
+27.11.2007
 16.01.2006
 17.11.2009
 17.11.2009
@@ -1825,11 +1823,11 @@ Beschluss
 17.11.2009
 01.11.2011
 16.01.2006
-17.11.2009
-03.10.2017
-29.05.2007
 
 Inkrafttreten
+01.01.2018
+21.11.2009
+01.01.2008
 01.01.2006
 21.11.2009
 21.11.2009
@@ -1873,11 +1871,11 @@ Inkrafttreten
 21.11.2009
 01.01.2012
 01.01.2006
-21.11.2009
-01.01.2018
-02.06.2007
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1921,11 +1919,11 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
-geändert
-aufgehoben
-eingefügt
 
 Amtsblatt
+40/2017
+47/2009
+48/2007
 3/2006
 47/2009
 47/2009
@@ -1969,25 +1967,33 @@ Amtsblatt
 47/2009
 44/2011
 3/2006
-47/2009
-40/2017
-22/2007
+
+27
 
 411.114
 
 RSV VS
 
 Element
+§ 66a
+§ 66a
+§ 66b
 § 66b
 § 66b
 Anhang 1
 
 Beschluss
+17.11.2009
+03.10.2017
+29.05.2007
 01.11.2011
 16.09.2014
 28.05.2013
 
 Inkrafttreten
+21.11.2009
+01.01.2018
+02.06.2007
 01.01.2012
 01.01.2015
 01.01.2014
@@ -2004,7 +2010,12 @@ Anhang 1
 
 01.01.2017
 
+28
+
 Änderung
+geändert
+aufgehoben
+eingefügt
 geändert
 aufgehoben
 Name und Inhalt
@@ -2014,13 +2025,14 @@ geändert
 Inhalt geändert
 
 Amtsblatt
+47/2009
+40/2017
+22/2007
 44/2011
 38/2014
 22/2013
 38/2014
 33/2016
-
-29
 
 411.114
 Anhang1)
