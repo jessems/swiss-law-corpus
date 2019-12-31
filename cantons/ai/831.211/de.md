@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "831.211"
 title: "Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2017-01-03"
-source: "https://www.lexfind.ch/tolv/5613/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/227112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1484"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss zum Gesetz
 über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung
-(GEL)
-vom 13. Mai 2008 (Stand 3. Januar 2017)
+Hinterlassenen- und Invalidenversicherung *
+(StKB GEL)
+vom 13. Mai 2008 (Stand 1. Januar 2020)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 2 und Art. 5 des Gesetzes über Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung (GEL), *
@@ -30,56 +30,57 @@ Begrenzung der Heim- und Spitaltaxen
 
 Bei einem Aufenthalt in Institutionen der Gesundheitsversorgung werden
 an die nach Abzug der Leistungen der Krankenversicherer verbleibenden
-Heimtaxen höchstens folgende Prozentsätze des allgemeinen Lebensbedarfs für Alleinstehende vergütet: *
+Heimtaxen höchstens folgende Beiträge vergütet: *
 1
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+a) *
+b) *
+c) *
+d) *
+e) *
+f) *
+g) *
+h) *
 
-bei einem Betreuungsaufwand der Stufe 0 des Bewohner*-Einstufungs- und Abrechnungs-Systems (BESA): bis zu 239 Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 1: bis zu 256
-Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 2: bis zu 290
-Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 3: bis zu 314
-Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 4: bis zu 327
-Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 5: bis zu 338
-Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 6: bis zu 348
-Prozent;
-1
+bei einem Betreuungsaufwand der Stufe 0 des Bewohner-Einstufungs- und Abrechnungs-Systems (BESA): bis zu Fr. 143.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 1: bis zu Fr.
+147.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 2: bis zu Fr.
+167.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 3: bis zu Fr.
+176.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 4: bis zu Fr.
+181.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 5: bis zu Fr.
+184.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 6: bis zu Fr.
+190.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 7: bis zu Fr.
+192.-- pro Tag;
 
 * vgl. Änderungstabelle am Schluss des Erlasses
 
+1
+
 831.211
-h)
-i)
-j)
-k)
-l)
-m)
+i) *
+j) *
+k) *
+l) *
+m) *
 
 Kanton Appenzell Innerrhoden
 
-bei einem Betreuungsaufwand gemäss BESA-Stufe 7: bis zu 352
-Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 8: bis zu 352
-Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 9: bis zu 352
-Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 10: bis zu 348
-Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 11: bis zu 327
-Prozent;
-bei einem Betreuungsaufwand gemäss BESA-Stufe 12: bis zu 314
-Prozent.
+bei einem Betreuungsaufwand gemäss BESA-Stufe 8: bis zu Fr.
+192.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 9: bis zu Fr.
+192.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 10: bis zu Fr.
+190.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 11: bis zu Fr.
+184.-- pro Tag;
+bei einem Betreuungsaufwand gemäss BESA-Stufe 12: bis zu Fr.
+176.-- pro Tag.
 
 Bei einem Betreuungsaufwand gemäss BESA-Stufe 0 bis und mit 6 wird
 von einem Aufenthalt in einem Altersheim, ab BESA-Stufe 7 von einem Aufenthalt in einem Pflegeheim ausgegangen. Bei Institutionen, die das BESASystem nicht anwenden, bestimmt die AHV-Ausgleichskasse die Einstufung
@@ -110,17 +111,16 @@ Die AHV-Ausgleichskasse ist ermächtigt, allgemein auf das Datum der
 Rechnungsstellung abzustellen.
 2
 
-2
-
-Kanton Appenzell Innerrhoden
-
-831.211
-
 Fällt die jährliche Ergänzungsleistung für den Berechtigten oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden
 Kosten nach Abs. 1 dieses Artikels zu erfolgen.
 3
 
+2
+
+Kanton Appenzell Innerrhoden
 Art. 3
+
+831.211
 
 Verhältnis zu Leistungen anderer Versicherungen
 
@@ -163,14 +163,14 @@ medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden
 können.
 2
 
+Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet.
+3
+
 3
 
 831.211
 
 Kanton Appenzell Innerrhoden
-
-Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet.
-3
 
 Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft,
 so ist der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er
@@ -571,6 +571,156 @@ geändert
 
 -
 
+05.11.2019
+
+01.01.2020
+
+Erlasstitel
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, a)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, b)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, c)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, d)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, e)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, f)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, g)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, h)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, i)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, j)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, k)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, l)
+
+geändert
+
+2019-41
+
+05.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 1, m)
+
+geändert
+
+2019-41
+
 10
 
 831.211
@@ -597,6 +747,16 @@ Erlass
 Erstfassung
 
 -
+
+Erlasstitel
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
 
 Ingress
 
@@ -627,6 +787,146 @@ Art. 1 Abs. 1
 geändert
 
 -
+
+Art. 1 Abs. 1
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, a)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, b)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, c)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, d)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, e)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, f)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, g)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, h)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, i)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, j)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, k)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, l)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
+
+Art. 1 Abs. 1, m)
+
+05.11.2019
+
+01.01.2020
+
+geändert
+
+2019-41
 
 Art. 1 Abs. 3
 
