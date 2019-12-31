@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4732/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4868/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Notariatsverordnung
 
-Vom 21.08.1959 (Stand 01.07.2018)
+Vom 21.08.1959 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>2</sup> Die Betreibungs- und Konkursämter haben der Staatskanzlei Meldung zu erstatten, wenn Verlustscheine gegen Notare ausgestellt werden.
 
-<sup>3</sup> Fällt der Grund des Entzuges nachträglich weg, so kann der Notar beim Regierungsrat um Aufhebung der getroffenen Massnahme nachsuchen.
+<sup>3</sup> Fällt der Grund des Entzuges nachträglich weg, so kann der Notar beim Regierungsrat um Aufhebung der getroffenen Massnahme nachsuchen. Bei einem Entzug wegen des Fehlens der Voraussetzung nach § 4 Absatz 2 Buchstabe f darf die Bewilligung zur Berufsausübung frühestens fünf Jahre nach der Rechtskraft des Entzuges wieder erteilt werden.\*
 
 ###### § 10 X. Ende der Berufsausübung, Aufbewahrung der Akten
 
@@ -557,6 +557,10 @@ beschliesst:
 
 <sup>3</sup> Beendigt ein solcher Notar die Berufsausübung vor dem 1. Januar 1993, so werden ihm die geleisteten Sicherheiten nach Ablauf eines Jahres zurückgegeben, sofern nicht eine Klage oder ein Disziplinarverfahren hängig ist.
 
+###### § 71<sup>bis</sup>\* Übergangsbestimmung zur Änderung vom 24. September 2019 (§ 9 Abs. 3)
+
+<sup>1</sup> Auf Gesuche um Erteilung der Bewilligung zur Berufsausübung, die bei Inkrafttreten der Änderung von § 9 Absatz 3 hängig sind, ist das neue Recht anwendbar.
+
 ###### § 72 II. Genehmigung von Kompetenz-Delegationen
 
 <sup>1</sup> Die Kompetenz-Delegationen in den §§ 63 und 66-69 sind dem Kantonsrat zur Genehmigung zu unterbreiten.
@@ -629,6 +633,8 @@ GS 81, 168
 | 19.10.2015 | 01.01.2016 | § 60<sup>bis</sup> | eingefügt | GS 2015, 49 |
 | 19.10.2015 | 01.01.2016 | § 66<sup>bis</sup> | eingefügt | GS 2015, 49 |
 | 24.04.2018 | 01.07.2018 | § 4 Abs. 1 | geändert | GS 2018, 8 |
+| 24.09.2019 | 01.01.2020 | § 9 Abs. 3 | geändert | GS 2019, 38 |
+| 24.09.2019 | 01.01.2020 | § 71<sup>bis</sup> | eingefügt | GS 2019, 38 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -643,6 +649,7 @@ GS 81, 168
 | § 7<sup>bis</sup> | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
 | § 8 | 09.11.2010 | 01.02.2011 | aufgehoben | - |
 | § 9 Abs. 1, a) | 09.11.2010 | 01.02.2011 | geändert | - |
+| § 9 Abs. 3 | 24.09.2019 | 01.01.2020 | geändert | GS 2019, 38 |
 | § 10 Abs. 3 | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
 | § 13 | 27.11.1979 | 01.01.1980 | totalrevidiert | - |
 | § 13 Abs. 1, b) | 23.10.2006 | 01.01.2007 | geändert | - |
@@ -688,6 +695,7 @@ GS 81, 168
 | § 66<sup>bis</sup> | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
 | § 67 | 28.09.2010 | 01.01.2011 | totalrevidiert | - |
 | § 71 | 12.02.1991 | 01.05.1991 | totalrevidiert | - |
+| § 71<sup>bis</sup> | 24.09.2019 | 01.01.2020 | eingefügt | GS 2019, 38 |
 
 [^1]: BGS 211.1.
 [^2]: Im ganzen Erlass neue Zuständigkeit vom 28. September 2010.
