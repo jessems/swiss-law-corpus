@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "638.1"
 title: "Verordnung des Grossen Rates über die Gebühren der Strafverfolgungs- und Gerichtsbehörden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/638.1/versions/585/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/638.1/versions/1709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17820"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung des Grossen Rates über die Gebühren der Strafverfolgungs- und Gerichtsbehörden \*
 
-vom 13.05.1992 (Stand 01.01.2013)
+(VGG)
+
+vom 13.05.1992 (Stand 01.01.2020)
 
 # 1. Allgemeines
 
@@ -150,19 +152,19 @@ vom 13.05.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Das Verwaltungsgericht erhebt folgende Gebühren:
 
-- 1. Entscheid im Beschwerdeverfahren
+- 1. \* Entscheid im Beschwerdeverfahren
 - 2. Entscheid über Klagen mit bestimmbarem Streitwert:
   -  bis Fr. 8 000.–
-  -  über Fr. 8 000.– bis Fr. 15 000.–
-  -  über Fr. 15 000.– bis Fr. 100 000.–
-  -  über Fr. 100 000.– bis Fr. 500 000
+  -  über Fr. 8 000.– bis Fr. 30 000.–
+  -  über Fr. 30 000.– bis Fr. 100 000.–
+  -  über Fr. 100 000.– bis Fr. 500 000.–
   -  über Fr. 500 000.– bis Fr. 1 000 000.–
   -  über Fr. 1 000 000.–
 - 3. Entscheid über Klagen ohne bestimmbaren Streitwert
 
 <sup>2</sup> Die übrigen externen Verwaltungsrechtspflegeorgane, die Anwaltskommission sowie die Rekurskommission in Anwaltssachen erheben folgende Gebühren: \*
 
-- 1. Entscheid
+- 1. \* Entscheid
 
 <sup>3</sup> Die Vorsitzenden der Behörden gemäss den Absätzen 1 und 2 erheben folgende Gebühren: \*
 
@@ -205,8 +207,16 @@ ABl. 20/1992
 | § 11 Abs. 1 | 17.06.2009 | 01.01.2011 | geändert | ABl. 26/2009 |
 | § 11 Abs. 1, 4. | 09.06.1999 | 01.01.2000 | geändert | ABl. 23/1999 |
 | § 12 | 09.06.1999 | 01.01.2000 | aufgehoben | ABl. 23/1999 |
-| § 14 Abs. 2 | 19.12.2001 | 01.08.2002 | geändert | - |
-| § 14 Abs. 3 | 19.12.2001 | 01.08.2002 | geändert | - |
+| § 14 Abs. 1, 1. | 05.12.2018 | 01.01.2020 | geändert | ABl. 43/2019 |
+| § 14 Abs. 1, 2., 2.1. | 05.12.2018 | 01.01.2020 | geändert | ABl. 43/2019 |
+| § 14 Abs. 1, 2., 2.2. | 05.12.2018 | 01.01.2020 | geändert | ABl. 43/2019 |
+| § 14 Abs. 1, 2., 2.3. | 05.12.2018 | 01.01.2020 | geändert | ABl. 43/2019 |
+| § 14 Abs. 1, 2., 2.4. | 05.12.2018 | 01.01.2020 | geändert | ABl. 43/2019 |
+| § 14 Abs. 1, 2., 2.5. | 05.12.2018 | 01.01.2020 | geändert | ABl. 43/2019 |
+| § 14 Abs. 1, 2., 2.6. | 05.12.2018 | 01.01.2020 | geändert | ABl. 43/2019 |
+| § 14 Abs. 2 | 19.12.2001 | 01.08.2002 | geändert | ABl. 27/2002 |
+| § 14 Abs. 2, 1. | 05.12.2018 | 01.01.2020 | geändert | ABl. 43/2019 |
+| § 14 Abs. 3 | 19.12.2001 | 01.08.2002 | geändert | ABl. 27/2002 |
 | § 15 | 09.06.1999 | 01.01.2000 | geändert | ABl. 23/1999 |
 
 [^1]: Aufhebung bisherigen Rechtes, ABl. 1992, Seite 927.
