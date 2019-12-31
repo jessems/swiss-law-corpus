@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "456.1"
 title: "Hundegesetz"
 lang: "de"
-version: "2003-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/456.1/versions/168/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/456.1/versions/2873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13961"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Hundegesetz
 
-(HG)
+(HuG)
 
-vom 05.12.1985 (Stand 09.01.2003)
+vom 13.08.2019 (Stand 01.01.2020)
 
-Der Grosse Rat des Kantons St.Gallen
+Der Kantonsrat des Kantons St.Gallen
 
-hat von der Botschaft des Regierungsrates vom 15. Januar 1985[^1] Kenntnis genommen und
+hat von der Botschaft der Regierung vom 16. Oktober 2018[^1] Kenntnis genommen und
 
 erlässt
 
@@ -27,174 +27,270 @@ als Gesetz:[^2]
 
 # (1.) I. Allgemeine Bestimmungen
 
-###### Art. 1 Geltungsbereich
+###### Art. 1 Vollzug a) politische Gemeinde
 
-<sup>1</sup> Dieses Gesetz regelt:
+<sup>1</sup> Für den Vollzug dieses Erlasses ist die politische Gemeinde zuständig, soweit dieser Erlass keine andere Regelung trifft.
 
-- a) Kontrolle und Haltung von Hunden;
-- b) Erhebung der Hundetaxe.
+<sup>2</sup> Die politische Gemeinde erfüllt insbesondere folgende Aufgaben:
 
-###### Art. 2 Zuständigkeit
+- a) Durchführung der Hundekontrolle;
+- b) Erhebung der Hundesteuer;
+- c) Bereitstellung der notwendigen Einrichtungen für die Beseitigung des Hundekots;
+- d) Unterbringung von herrenlosen oder entlaufenen Hunden;
+- e) Zusammenarbeit mit dem Kanton bei der Kontrolle der Umsetzung angeordneter Massnahmen zur Einschränkung der Hundehaltung.
 
-<sup>1</sup> Die politische Gemeinde vollzieht dieses Gesetz.
+###### Art. 2 b) Kanton
 
-# (2.) II. Hundekontrolle
+<sup>1</sup> Die zuständige Stelle des Kantons:
 
-###### Art. 3 Meldepflicht
+- a) ist Meldestelle für Vorfälle mit Hunden, die Mensch oder Tier erheblich verletzt haben oder ein übermässiges Aggressionsverhalten zeigen[^3];
+- b) ordnet Massnahmen zur Einschränkung der Hundehaltung an und kontrolliert deren Umsetzung in Zusammenarbeit mit den politischen Gemeinden;
+- c) bestimmt den Betreiber der Hundedatenbank[^4];
+- d) nimmt Meldungen über von anderen Kantonen angeordnete Massnahmen zur Einschränkung der Hundehaltung entgegen;
+- e) nimmt Meldungen für den Einsatz von Herdenschutzhunden entgegen.
 
-<sup>1</sup> Wer einen mehr als fünf Monate alten Hund hält, hat dies der politischen Gemeinde zu melden, in welcher der Hund vorwiegend gehalten wird.
+###### Art. 3 Meldung von Vorfällen
 
-<sup>2</sup> Die Gemeinde führt ein Hundeverzeichnis.
+<sup>1</sup> Die nach Bundesrecht meldepflichtigen Personen[^5] sowie Polizeikräfte melden der zuständigen Stelle des Kantons Vorfälle betreffend Hunde, die Mensch oder Tier erheblich verletzt haben oder ein übermässiges Aggressionsverhalten zeigen.
 
-###### Art. 4 Tierärztliche Kontrolle
+###### Art. 4 Zusammenarbeit mit ausserkantonalen Behörden
 
-<sup>1</sup> Die politische Gemeinde ordnet jährlich eine tierärztliche Kontrolle der meldepflichtigen Hunde an. Diese ist bis Ende Mai durchzuführen.
+<sup>1</sup> Die zuständige Stelle des Kantons kann ausserkantonalen Behörden Meldungen nach Art. 3 dieses Erlasses, angeordnete Massnahmen zur Einschränkung der Hundehaltung und Strafen im Zusammenhang mit der Hundehaltung mitteilen.
 
-<sup>2</sup> Der Halter hat seinen Hund innert vierzehn Tagen tierärztlich kontrollieren zu lassen, wenn dieser nach der Kontrolle das meldepflichtige Alter erreicht oder im meldepflichtigen Alter in den Kanton eingeführt worden ist.
+###### Art. 5 Herrenlose oder entlaufene Hunde
 
-<sup>3</sup> Das zuständige Departement[^3] kann den Verzicht auf die tierärztliche Kontrolle anordnen, wenn die seuchenpolizeiliche Lage es erlaubt.
+<sup>1</sup> Herrenlose oder entlaufene Hunde werden von der politischen Gemeinde in Gewahrsam genommen und der Hundehalterin oder dem Hundehalter zugeführt.
 
-###### Art. 5 Kontrollzeichen
+<sup>2</sup> Kann die Hundehalterin oder der Hundehalter nicht ermittelt werden, bringt die politische Gemeinde den Hund an einem geeigneten Ort unter. Lässt sich der Hund nach zwei Monaten nicht dauerhaft unterbringen, entscheidet die politische Gemeinde über das weitere Vorgehen. Sie kann als letzte Massnahme den Hund einschläfern lassen.
 
-<sup>1</sup> Die politische Gemeinde gibt ein Kontrollzeichen ab. Es gilt bis Ende Mai des folgenden Jahres.
+<sup>3</sup> Sämtliche Kosten werden von der Hundehalterin oder dem Hundehalter getragen. Kann die Hundehalterin oder der Hundehalter nicht ermittelt werden, trägt die politische Gemeinde die Kosten.
 
-<sup>2</sup> Der Halter sorgt dafür, dass sein Hund im Freien ein Halsband mit dem Kontrollzeichen trägt, ausgenommen während der Jagd und im Einsatz für öffentliche Aufgaben.
+# (2.) II. Hundehaltung
 
-# (3.) III. Hundehaltung
+## (2.1) 1. Sorgfaltspflichten
 
-###### Art. 6 Pflichten des Hundehalters a) allgemeine
+###### Art. 6 Grundsätze
 
-<sup>1</sup> Hunde sind so zu halten, dass sie Menschen und Tiere nicht gefährden oder belästigen und fremdes Eigentum nicht beschädigen.
+<sup>1</sup> Die Hundehalterin oder der Hundehalter sorgt dafür, dass der Hund:
 
-###### Art. 7\* b) besondere Einschränkungen
+- a) Mensch und Tier nicht gefährdet;
+- b) Dritte nicht belästigt;
+- c) fremdes Eigentum nicht beschädigt;
+- d) jederzeit wirksam unter Kontrolle ist;
+- e) sich im öffentlichen Raum nicht unbeaufsichtigt bewegt.
 
-<sup>1</sup> Der Halter sorgt dafür, dass sein Hund ohne Einwilligung des Berechtigten Spiel- und Sportplätze, fremde Gärten, Gemüse- und Beerenkulturen sowie Wiesen und Äcker während des fortgeschrittenen Wachstums nicht betritt.
+<sup>2</sup> Bei Hilfs-, Begleit-, Dienst-, Herdenschutzhunden und dergleichen gelten die Sorgfaltspflichten nach Abs. 1 dieser Bestimmung sowie Art. 8 bis 11 dieses Erlasses unter Berücksichtigung von deren besonderem Einsatzzweck.
 
-<sup>2</sup> Er hat auf Strassen, Trottoirs, Wegen und Plätzen, in öffentlichen Grün- und Parkanlagen den Kot seines Hundes zu beseitigen. Er hat den Hundekot aus Wiesen und Äckern zu beseitigen, wenn kein Betretungsverbot gilt.
+###### Art. 7 Versicherungspflicht
 
-###### Art. 7<sup>bis</sup>\* c) Einschränkungen der politischen Gemeinde
+<sup>1</sup> Die Hundehalterin oder der Hundehalter verfügt über eine Haftpflichtversicherung. Die Versicherungsdeckung schliesst die Haftpflicht der Hundehalterin oder des Hundehalters sowie derjenigen Person, die den Hund tatsächlich beaufsichtigt, mit ein.
 
-<sup>1</sup> Die politische Gemeinde kann weitere Pflichten vorsehen oder Ausnahmen bewilligen, insbesondere:
+###### Art. 8 Leinenpflicht a) Grundsatz
 
-- a) durch Reglement vorschreiben, dass der Hund in öffentlichen Gebäuden, auf verkehrsreichen Strassen, Wegen und Plätzen, in öffentlichen Grün- und Parkanlagen, Naturschutzgebieten sowie Fussgängerzonen an der Leine zu führen ist;
-- b) durch Verfügung und entsprechende Signalisation für ein bestimmtes Gebiet oder Gebäude anordnen, dass der Hund nicht mitgeführt werden darf, an der Leine zu führen oder ihm ein Maulkorb umzubinden ist.
+<sup>1</sup> Wer einen Hund ausführt, hält diesen an der Leine, wenn andere wirksame Kontrollmöglichkeiten fehlen.
 
-###### Art. 8 Aufgaben der politischen Gemeinde a) Einrichtungen
+###### Art. 9 b) an besonderen Orten
 
-<sup>1</sup> Die politische Gemeinde schafft die notwendigen Einrichtungen für die Beseitigung des Hundekots.
+<sup>1</sup> Hunde werden stets an der Leine gehalten:
 
-###### Art. 9\* b) Massnahmen
+- a) auf Schulanlagen;
+- b) auf öffentlichen Spiel- und Sportplätzen;
+- c) in öffentlich zugänglichen Gebäuden;
+- d) in öffentlichen Verkehrsmitteln, an Bahnhöfen und Haltestellen.
 
-<sup>1</sup> Die politische Gemeinde ordnet die erforderlichen Massnahmen an, wenn der Halter den Pflichten nach Art. 6 und 7 dieses Gesetzes nicht nachkommt.
+<sup>2</sup> Die politische Gemeinde kann durch Reglement oder durch Verfügung und entsprechende Signalisation an weiteren Orten die Leinenpflicht vorschreiben.
 
-<sup>2</sup> Sie kann insbesondere:
+###### Art. 10 Zutrittsverbot
 
-- a) Weisungen über Erziehung, Beaufsichtigung, Pflege, Unterbringung oder Haftpflichtversicherung des Hundes erlassen;
-- b) zu einem Hundeerziehungskurs aufbieten;
-- c) verfügen, dass der Hund ausserhalb der Wohnung an der Leine zu führen ist;
-- d) verfügen, dass der Hund ausserhalb der Wohnung einen Maulkorb zu tragen hat;
-- e) verbieten, den Hund bestimmten Personen anzuvertrauen;
-- f) bauliche Massnahmen verlangen, welche Dritte vor Angriffen des Hundes schützen;
-- g) einen Wesenstest des Hundes durch eine Fachperson anordnen;
-- h) verbieten, mehr als einen Hund zu halten;
-- i) verbieten, bestimmte Hunderassen zu halten;
-- k) die Beseitigung des Hundes anordnen;
-- l) die Hundehaltung verbieten. Das Verbot gilt für das ganze Kantonsgebiet.
+<sup>1</sup> Die politische Gemeinde kann durch Reglement oder durch Verfügung und entsprechende Signalisation Orte bezeichnen, zu denen Hunde keinen Zutritt haben.
 
-<sup>3</sup> Die Beseitigung des Hundes und das Verbot der Hundehaltung werden nur angeordnet, wenn der Halter mildere Massnahmen missachtet oder der Hund Mensch oder Tier ernstlich gefährdet.
+###### Art. 11 Beseitigung von Hundekot
 
-###### Art. 10 c) streunende Hunde
+<sup>1</sup> Wer einen Hund ausführt, beseitigt dessen Kot.
 
-<sup>1</sup> Die politische Gemeinde sorgt auf Kosten des Halters für Unterbringung und Pflege streunender Hunde.
+<sup>2</sup> Die politische Gemeinde stellt die notwendigen Einrichtungen für die Beseitigung des Hundekots auf dem Gemeindegebiet bereit und unterhält diese.
 
-<sup>2</sup> Kann der Halter nicht innert zehn Tagen ermittelt werden, so wird der Hund an einen geeigneten Platz gegeben oder nötigenfalls beseitigt. Der Halter hat keinen Anspruch auf Entschädigung.
+###### Art. 12 Massnahmen anderer Kantone
 
-# (4.) IV. Hundetaxe
+<sup>1</sup> Die Hundehalterin oder der Hundehalter meldet der zuständigen Stelle des Kantons innerhalb von zehn Tagen die von einem anderen Kanton angeordneten Massnahmen zur Einschränkung der Hundehaltung.
 
-###### Art. 11\* Pflicht
+###### Art. 13 Herdenschutzhunde
 
-<sup>1</sup> Die politische Gemeinde erhebt vom Hundehalter eine jährliche Taxe.
+<sup>1</sup> Wer einen Herdenschutzhund einsetzt, meldet dies der zuständigen Stelle des Kantons.
 
-<sup>2</sup> Keine Taxe wird erhoben für:
+<sup>2</sup> Die Hundehalterin oder der Hundehalter informiert an den Wanderwegen, die durch das Weidgebiet führen, in geeigneter Weise über die Anwesenheit von Herdenschutzhunden und das korrekte Verhalten gegenüber diesen Hunden.
 
-- a) Hunde, die weniger als fünf Monate alt sind;
-- b) Diensthunde der Armee sowie von Polizei- und Zollorganen;
-- c) Invalidenführhunde;
-- d) ausgebildete Hunde, die für öffentliche Aufgaben zur Verfügung stehen, wenn hiefür ein Bedürfnis besteht;
-- e) Hunde, für welche die Taxe des laufenden Jahres bereits in einer anderen Gemeinde des Kantons bezahlt worden ist;
-- f) Hunde, die im laufenden Jahr als Ersatz für eingegangene Hunde angeschafft werden.
+## (2.2) 2. Registrierung und Hundekontrolle
 
-<sup>3</sup> Die politische Gemeinde kann den Halter, der mit seinem Hund einen Hundeerziehungskurs einer anerkannten Organisation besucht hat, im laufenden oder folgenden Jahr von der Entrichtung der Taxe befreien.
+###### Art. 14 Registrierung
 
-###### Art. 12 Ansätze
+<sup>1</sup> Die Kennzeichnung und Registrierung von Hunden erfolgt nach den Bestimmungen des Bundesrechts[^6].
 
-<sup>1</sup> Die Taxe beträgt für einen Hund Fr. 60.–, für jeden weiteren Hund im gleichen Haushalt Fr. 100.–.
+<sup>2</sup> Die Wohnsitzgemeinde ist zuständige Stelle nach den Bestimmungen des Bundesrechts zur:
 
-<sup>2</sup> Die politische Gemeinde kann durch Reglement die Taxe bis auf das Doppelte dieser Ansätze erhöhen, soweit ihr aus der Hundehaltung besondere Aufwendungen erwachsen. Landwirtschaftliche Hofhunde können von der Erhöhung ausgenommen werden.
+- a) Registrierung von Hundehalterinnen und Hundehaltern in der Hundedatenbank;
+- b) Entgegennahme von Namens- und Adressänderungen sowie deren Erfassung in der Hundedatenbank.
 
-<sup>3</sup> Halter mit einer Bewilligung zum gewerbsmässigen Handel mit Hunden und Züchter bezahlen eine pauschale Taxe von Fr. 200.– bis Fr. 500.–.
+###### Art. 15 Hundekontrolle
 
-###### Art. 13 Schuld
+<sup>1</sup> Die Wohnsitzgemeinde kontrolliert, ob der Hund und die Hundehaltung korrekt in der Hundedatenbank erfasst sind.
 
-<sup>1</sup> Die Taxe ist für ein Kalenderjahr im voraus geschuldet.
+<sup>2</sup> Stellt die Wohnsitzgemeinde fest, dass die registrierten Angaben nicht korrekt erfasst sind, korrigiert sie diese auf der Hundedatenbank oder fordert die Hundehalterin oder den Hundehalter auf, die Angaben zu korrigieren.
 
-<sup>2</sup> Entsteht oder entfällt die Taxpflicht im Verlauf des Jahres, so wird die Taxe für jene Vierteljahre geschuldet, in denen die Taxpflicht ganz oder teilweise bestanden hat.
+###### Art. 16 Zugriff auf die Hundedatenbank
 
-<sup>3</sup> Forderungen verjähren nach fünf Jahren.
+<sup>1</sup> Neben den im Bundesrecht vorgesehenen Personen und Behörden können folgende Behörden in der Hundedatenbank Daten bearbeiten:
 
-# (5.) V. Schlussbestimmungen
+- a) die politische Gemeinde;
+- b) die zuständige Stelle des Kantons.
 
-###### Art. 14\* Strafbestimmung
+<sup>2</sup> Neben den im Bundesrecht vorgesehenen Behörden können folgende Behörden in der Hundedatenbank Daten einsehen:
 
-<sup>1</sup> Mit Busse wird bestraft, wer:
+- a) die kantonale Wildhut;
+- b) Polizeikräfte und Strafverfolgungsbehörden.
 
-- a) einen Hund reizt und dadurch eine Gefahr für Mensch oder Tier in Kauf nimmt;
-- b) einen Hund auf einen Menschen oder ein Tier hetzt;
-- c) einen Hund, der unter seiner Aufsicht steht, von einem Angriff auf einen Menschen oder ein Tier nicht zurückhält.
+<sup>3</sup> Die Regierung kann durch Verordnung weitere Personen und Behörden bezeichnen, die Daten in der Hundedatenbank bearbeiten können oder Einsicht in dieselbe erhalten.
 
-<sup>2</sup> Mit Busse wird der Halter bestraft, der:
+## (2.3) 3. Einschränkungen
 
-- 1. die Meldepflicht oder die Pflicht zur tierärztlichen Kontrolle verletzt;
-- 2. Pflichten nach Art. 7 dieses Erlasses verletzt.
+###### Art. 17 Voraussetzungen
 
-<sup>3</sup> Die fahrlässige Begehung ist strafbar.
+<sup>1</sup> Die zuständige Stelle des Kantons ordnet Einschränkungen der Hundehaltung insbesondere an, wenn:
 
-###### Art. 15 [^4]
+- a) ein Hund:
+  -  Mensch oder Tier erheblich verletzt hat;
+  -  übermässiges Aggressionsverhalten oder andere Verhaltensauffälligkeiten zeigt;
+- b) die Hundehalterin oder der Hundehalter nicht genügend Gewähr für eine sichere und verantwortungsbewusste Hundehaltung bietet.
 
-###### Art. 16 Aufhebung bisherigen Rechts
+###### Art. 18 Massnahmen a) Arten
 
-<sup>1</sup> Das Gesetz über das Halten von Hunden vom 13. Juni 1955[^5] wird aufgehoben.
+<sup>1</sup> Die zuständige Stelle des Kantons kann insbesondere folgende Massnahmen anordnen:
 
-###### Art. 17 Vollzugsbeginn
+- a) Verhaltensüberprüfung des Hundes durch Sachverständige;
+- b) Verpflichtung der Hundehalterin oder des Hundehalters:
+  -  Ausbildungskurse zu besuchen;
+  -  eine Verhaltenstherapie für den Hund zu absolvieren;
+  -  den Hund auf öffentlichem Grund an der Leine zu halten;
+  -  dem Hund einen Maulkorb anzulegen;
+  -  bauliche oder andere Vorkehrungen zu treffen, die verhindern, dass sich der Hund vom privaten Grund entfernen kann;
+- c) Verbot, einen Hund zum Schutzdienst auszubilden oder dafür einzusetzen;
+- d) Bezeichnung der Personen, die den Hund ausführen dürfen;
+- e) vorübergehende Platzierung des Hundes in einem Tierheim oder an einem anderen geeigneten Ort zur Beobachtung;
+- f) Verbot, Hunde auszuführen;
+- g) Verbot, mehr als einen Hund zu halten;
+- h) befristetes oder unbefristetes Verbot des Haltens von Hunden bestimmter Grösse oder von Hunden im Allgemeinen;
+- i) Zuchtverbot oder Auflagen für die Zucht;
+- j) Sterilisation oder Kastration des Hundes;
+- k) Beschlagnahmung und Unterbringung des Hundes;
+- l) Einschläfern des Hundes.
 
-<sup>1</sup> Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.
+<sup>2</sup> Es können mehrere Massnahmen gleichzeitig angeordnet werden.
 
-nGS 20–100
+###### Art. 19 b) Geltungsbereich
+
+<sup>1</sup> Die durch die zuständige Stelle des Kantons angeordneten Massnahmen gelten für das gesamte Kantonsgebiet.
+
+###### Art. 20 c) Kontrolle
+
+<sup>1</sup> Die zuständige Stelle des Kantons und die politische Gemeinde kontrollieren die Einhaltung von Massnahmen zur Einschränkung der Hundehaltung. Sie arbeiten bei der Planung und Durchführung der Kontrollen zusammen.
+
+###### Art. 21 d) vorsorgliche Beschlagnahmung
+
+<sup>1</sup> Geht von einer Hundehaltung eine ernsthafte Gefahr für Mensch oder Tier aus, kann die zuständige Stelle des Kantons den Hund vorsorglich beschlagnahmen und an einem geeigneten Ort unterbringen. Nötigenfalls lässt sie den Hund fremdplatzieren oder einschläfern.
+
+<sup>2</sup> Die zuständige Stelle des Kantons kann mit Tierheimen Leistungsvereinbarungen zur Unterbringung von beschlagnahmten Hunden abschliessen.
+
+###### Art. 22 e) Abwehr unmittelbar drohender Gefahr
+
+<sup>1</sup> Polizeikräfte können zur Abwehr einer unmittelbar drohenden Gefahr für Mensch oder Tier einen Hund insbesondere:
+
+- a) vorübergehend beschlagnahmen und geeignet unterbringen;
+- b) töten.
+
+###### Art. 23 f) Kosten
+
+<sup>1</sup> Die Hundehalterin oder der Hundehalter trägt die Kosten für die vorsorgliche Beschlagnahmung und Unterbringung sowie die angeordneten Massnahmen.
+
+# (3.) III. Hundesteuer
+
+###### Art. 24 Steuerpflicht
+
+<sup>1</sup> Die Hundehalterin oder der Hundehalter entrichtet der Wohnsitzgemeinde für jeden von ihr oder ihm im Kanton gehaltenen Hund, der älter als drei Monate ist, eine Hundesteuer.
+
+<sup>2</sup> Keine Hundesteuer ist zu entrichten für:
+
+- a) Blindenführ- und Behindertenhunde[^7];
+- b) Hunde, für die im gleichen Jahr bereits in einer anderen politischen Gemeinde oder einem anderen Kanton eine Hundesteuer entrichtet wurde;
+- c) Hunde, die im laufenden Jahr als Ersatz für verstorbene Hund angeschafft werden.
+
+###### Art. 25 Steuersatz
+
+<sup>1</sup> Die Hundesteuer beträgt für einen Hund je Kalenderjahr zwischen Fr. 60.– und Fr. 200.–.
+
+<sup>2</sup> Für von der zuständigen Stelle des Kantons bewilligte Tierheime und Zuchtbetriebe[^8] kann die Hundesteuer unabhängig von der Anzahl der gehaltenen Hunde auf eine Pauschale zwischen Fr. 500.– und Fr. 1'000.– je Kalenderjahr festgelegt werden.
+
+<sup>3</sup> Der Gemeinderat legt die Höhe der Hundesteuer fest.
+
+###### Art. 26 Fälligkeit und Steuerbezug
+
+<sup>1</sup> Die Hundesteuer wird zu Beginn des Kalenderjahres fällig. Entsteht die Steuerpflicht im Verlauf des Jahres, wird die Hundesteuer in vollem Umfang am Ende des Kalendermonats, in dem die Steuerpflicht entstanden ist, fällig.
+
+<sup>2</sup> Die Hundesteuer wird von der politischen Gemeinde eingezogen, in der die Hundehalterin oder der Hundehalter bei Fälligkeit Wohnsitz hat.
+
+###### Art. 27 Kantonsanteil
+
+<sup>1</sup> Die politische Gemeinde entrichtet dem Kanton für jeden Hund, für den die Hundesteuer nach Art. 25 Abs. 1 dieses Erlasses bemessen wird, einen Kantonsanteil von höchstens Fr. 10.– je Kalenderjahr.
+
+<sup>2</sup> Die Regierung legt den Kantonsanteil nach Anhörung der politischen Gemeinden durch Verordnung fest.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 28 Strafbestimmungen
+
+<sup>1</sup> Wer mit einem Hund einen Menschen vorsätzlich gefährdet oder verletzt oder ein anderes Tier vorsätzlich verletzt, wird mit Busse von Fr. 1'000.– bis Fr. 20'000.– bestraft.
+
+<sup>2</sup> Mit Busse bis Fr. 10'000.– wird bestraft, wer:
+
+- a) mit einem Hund einen Menschen fahrlässig gefährdet oder verletzt oder ein anderes Tier fahrlässig verletzt;
+- b) einen Hund vorsätzlich reizt;
+- c) gegen störendes Hundegebell oder -geheul des eigenen Hundes vorsätzlich keine geeigneten Massnahmen ergreift;
+- d) vorsätzlich oder fahrlässig gegen eine der folgenden Vorschriften verstösst:
+  -  Versicherungspflicht nach Art. 7 dieses Erlasses;
+  -  Leinenpflicht nach Art. 8 und 9 dieses Erlasses;
+  -  Zutrittsverbot nach Art. 10 dieses Erlasses;
+  -  Pflicht zur Beseitigung von Hundekot nach Art. 11 dieses Erlasses;
+  -  Meldepflichten nach Art. 12 und 13 dieses Erlasses;
+  -  Einschränkungen der Hundehaltung nach Art. 18 dieses Erlasses.
+
+###### Art. 29 Zuständige Stelle des Kantons
+
+<sup>1</sup> Die Regierung bezeichnet durch Verordnung die nach diesem Erlass zuständige Stelle des Kantons.
+
+###### Art. 30 Übergangsbestimmung
+
+<sup>1</sup> Unter dem bisherigen Recht angeordnete Massnahmen zur Einschränkung der Hundehaltung gelten nach Vollzugsbeginn dieses Erlasses fort.
+
+<sup>2</sup> Für Verfahren, die bei Vollzugsbeginn dieses Erlasses hängig sind, gilt das bisherige Recht.
+
+nGS 2019-093
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 20–100 | 05.12.1985 | 01.01.1986 |
-| Art. 7 | geändert | 38–13 | 09.01.2003 | *keine Angabe* |
-| Art. 7<sup>bis</sup> | eingefügt | 38–13 | 09.01.2003 | *keine Angabe* |
-| Art. 9 | geändert | 38–13 | 09.01.2003 | *keine Angabe* |
-| Art. 11 | geändert | 38–13 | 09.01.2003 | *keine Angabe* |
-| Art. 14 | geändert | 38–13 | 09.01.2003 | *keine Angabe* |
+| Erlass | Grunderlass | 2019-093 | 13.08.2019 | 01.01.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 05.12.1985 | 01.01.1986 | Erlass | Grunderlass | 20–100 |
-| 09.01.2003 | *keine Angabe* | Art. 7 | geändert | 38–13 |
-| 09.01.2003 | *keine Angabe* | Art. 7<sup>bis</sup> | eingefügt | 38–13 |
-| 09.01.2003 | *keine Angabe* | Art. 9 | geändert | 38–13 |
-| 09.01.2003 | *keine Angabe* | Art. 11 | geändert | 38–13 |
-| 09.01.2003 | *keine Angabe* | Art. 14 | geändert | 38–13 |
+| 13.08.2019 | 01.01.2020 | Erlass | Grunderlass | 2019-093 |
 
-[^1]: ABl 1985, 208.
-[^2]: Abgekürzt HG. Vom Grossen Rat erlassen am 23. Oktober 1985; nach unbenützter Referendumsfrist rechtsgültig geworden am 5. Dezember 1985; in Vollzug ab 1. Januar 1986.
-[^3]: Volkswirtschaftsdepartement; siehe Art. 21 lit. i GeschR, sGS 141.3.
-[^4]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^5]: nGS 12–98 (sGS 456.1).
+[^1]: ABl 2018, 4136 ff.
+[^2]: Abgekürzt HuG. Vom Kantonsrat erlassen am 13. Juni 2019; nach unbenützter Referendumsfrist rechtsgültig geworden am 13. August 2019; in Vollzug ab 1. Januar 2020.
+[^3]: Art. 78 der eidg Tierschutzverordnung vom 23. April 2008, SR 455.1.
+[^4]: Art. 16 ff. der eidg Tierseuchenverordnung vom 27. Juni 1995, SR 916.401.
+[^5]: Art. 78 der eidg Tierschutzverordnung vom 23. April 2008, SR 455.1.
+[^6]: Art. 30 des eidg Tierseuchengesetzes vom 1. Juli 1966, SR 916.40, und Art. 16 ff. der eidg Tierseuchenverordnung vom 27. Juni 1995, SR 916.401.
+[^7]: Art. 69 Abs. 2 der eidg Tierschutzverordnung vom 23. April 2008, SR 455.1.
+[^8]: Art. 101 ff. der eidg Tierschutzverordnung vom 23. April 2008, SR 455.1.
