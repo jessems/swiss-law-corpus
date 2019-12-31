@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.61"
 title: "Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.61/versions/1096/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.61/versions/2467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18219"
 format: "lexwork"
 ---
@@ -15,29 +15,33 @@ Gesetz über Beitragsleistungen an die Schulgemeinden
 
 (Beitragsgesetz)
 
-vom 03.03.2010 (Stand 01.01.2015)
+vom 03.03.2010 (Stand 01.01.2020)
 
 # 1. Beitragssystem
 
 ###### § 1 Zweck
 
-<sup>1</sup> Das Gesetz bezweckt die Förderung leistungsfähiger Schulgemeinden und den Abbau der Steuerbelastungsunterschiede durch Beiträge des Kantons an den Besoldungsaufwand und den übrigen Aufwand sowie durch Ausgleichszahlungen finanzstarker Schulgemeinden.
+<sup>1</sup> Das Gesetz bezweckt die Förderung leistungsfähiger Schulgemeinden und den Abbau der Steuerbelastungsunterschiede durch kantonale Beiträge an den Besoldungsaufwand und den übrigen Aufwand sowie durch Abschöpfungsbeiträge finanzstarker Schulgemeinden. \*
 
 <sup>2</sup> Im Weiteren regelt es die Finanzierung der sonderpädagogischen Massnahmen.
 
 ###### § 2 Eckwerte
 
-<sup>1</sup> Die Eckwerte für die Berechnung der Beiträge sind so festzusetzen, dass es einer Volksschulgemeinde möglich ist, den Aufwand mit einem Steuerfuss von 100 % zu decken.
+<sup>1</sup> Die Eckwerte für die Berechnung der Beiträge sind so festzusetzen, dass es einer Volksschulgemeinde möglich ist, den Aufwand mit einem Steuerfuss von 93 % zu decken. \*
 
 <sup>2</sup> Für die Ermittlung der Steuerkraft gelten die Bestimmungen der Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden[^1].
 
+<sup>3</sup> Zu den Beitragsleistungen zählen die Beiträge gemäss § 8 und § 9 sowie Beiträge an die Schulgemeinden gemäss § 6 Abs. 3, § 11 und § 13 bis § 15. \*
+
+<sup>4</sup> Der Kanton trägt die Hälfte der Beitragsleistungen. Die andere Hälfte wird aus den Abschöpfungsbeiträgen der finanzstarken Gemeinden gemäss § 10 finanziert. \*
+
 ###### § 3 Ermittlung des Besoldungsaufwandes
 
-<sup>1</sup> Der Besoldungsaufwand für die Berechnung der Beiträge des Kantons und der Ausgleichszahlungen finanzstarker Schulgemeinden wird auf Grund der Anzahl Schülerinnen und Schüler am Schulort gemäss § 36 des Gesetzes über die Volksschule[^2] sowie der Besoldungspauschale und des Zuschlags gemäss den §§ 5 und 6 dieses Gesetzes ermittelt.
+<sup>1</sup> Der Besoldungsaufwand für die Berechnung der Beiträge wird aufgrund der Anzahl Schülerinnen und Schüler am Schulort gemäss § 36 des Gesetzes über die Volksschule[^2] sowie der Besoldungspauschale und des Zuschlags gemäss § 5 und § 6 dieses Gesetzes ermittelt. \*
 
 ###### § 4 Ermittlung des übrigen Aufwandes
 
-<sup>1</sup> Der übrige Aufwand für die Berechnung der Beiträge des Kantons wird auf Grund der durchschnittlichen Anzahl Schülerinnen und Schüler am Schulort gemäss § 36 des Gesetzes über die Volksschule und der Betriebspauschale gemäss § 7 dieses Gesetzes ermittelt.
+<sup>1</sup> Der übrige Aufwand für die Berechnung der Beiträge wird aufgrund der durchschnittlichen Anzahl Schülerinnen und Schüler am Schulort gemäss § 36 des Gesetzes über die Volksschule und der Betriebspauschale gemäss § 7 dieses Gesetzes ermittelt. \*
 
 <sup>2</sup> Die durchschnittliche Anzahl Schülerinnen und Schüler ergibt sich aus dem Durchschnitt der drei Jahre, welche dem Beitragsjahr vorangehen.
 
@@ -61,7 +65,7 @@ vom 03.03.2010 (Stand 01.01.2015)
 
 <sup>2</sup> Der Zuschlag wird jährlich je nach Anteil ausländischer Schülerinnen und Schüler einer Schulgemeinde aus fremdsprachigen Ländern um maximal einen Drittel nach oben oder unten angepasst. Der Regierungsrat legt den Prozentsatz fest.
 
-<sup>3</sup> Entstehen einer Schulgemeinde auf Grund nicht beeinflussbarer Faktoren für sonderpädagogische Massnahmen Kosten, die über dem Zuschlag nach Absatz 1 liegen, kann das Departement auf Gesuch hin den Zuschlag befristet erhöhen.
+<sup>3</sup> Entstehen einer Schulgemeinde auf Grund nicht beeinflussbarer Faktoren für sonderpädagogische Massnahmen Kosten, die über dem Zuschlag nach Abs. 1 liegen, kann das Departement auf Gesuch hin den Zuschlag befristet erhöhen.
 
 ###### § 7 Betriebspauschale
 
@@ -75,35 +79,49 @@ vom 03.03.2010 (Stand 01.01.2015)
 
 # 3. Beiträge
 
-###### § 8 Beitrag des Kantons an den Besoldungsaufwand
+###### § 8 Beitrag an den Besoldungsaufwand oder Abschöpfungspotenzial \*
 
-<sup>1</sup> Der Kanton übernimmt den Anteil am Besoldungsaufwand gemäss § 3, welcher den Ertrag mit folgenden Steuerprozenten der Schulgemeinde übersteigt:
+<sup>1</sup> Der Beitrag umfasst den Betrag, um den der Besoldungsaufwand gemäss § 3 den Ertrag mit nachfolgenden Steuerprozenten der Schulgemeinde übersteigt: \*
 
-- 1. Volksschulgemeinden: 57 %;
-- 2. Primarschulgemeinden: 32 %;
-- 3. Sekundarschulgemeinden: 25 %.
+- 1. \* Volksschulgemeinden: 58 %;
+- 2. \* Primarschulgemeinden: 40 %;
+- 3. \* Sekundarschulgemeinden: 18 %.
 
-###### § 9 Beitrag des Kantons an den übrigen Aufwand
+<sup>2</sup> Das Abschöpfungspotenzial umfasst den Betrag, um den der Ertrag mit den Steuerprozenten gemäss Abs. 1 der Schulgemeinde den Besoldungsaufwand gemäss § 3 übersteigt. \*
 
-<sup>1</sup> Der Kanton übernimmt den Anteil am übrigen Aufwand gemäss § 4 , welcher den Ertrag mit folgenden Steuerprozenten der Schulgemeinde übersteigt:
+###### § 9 Beitrag an den übrigen Aufwand \*
 
-- 1. Volksschulgemeinden: 43 %;
-- 2. Primarschulgemeinden: 30 %;
-- 3. Sekundarschulgemeinden: 13 %.
+<sup>1</sup> Der Beitrag umfasst den Betrag, um den der übrige Aufwand gemäss § 4 den Ertrag mit folgenden Steuerprozenten der Schulgemeinde übersteigt: \*
 
-###### § 10 Ausgleichszahlungen
+- 1. \* Volksschulgemeinden: 35 %;
+- 2. \* Primarschulgemeinden: 24 %;
+- 3. \* Sekundarschulgemeinden: 11 %.
 
-<sup>1</sup> Schulgemeinden, deren Ertrag gemäss § 8 den Besoldungsaufwand gemäss § 3 übersteigt, leisten 75 % der Differenz als Beitrag an den Kanton zur Finanzierung der Beitragsleistungen an die übrigen Schulgemeinden.
+<sup>2</sup> Der Beitrag an den übrigen Aufwand wird um das Abschöpfungspotenzial gekürzt, sofern dieses unter dem Beitrag liegt. \*
+
+###### § 10 Abschöpfungsbeitrag \*
+
+<sup>1</sup> Eine Schulgemeinde hat einen Abschöpfungsbeitrag zu leisten, wenn: \*
+
+- 1. \* ein Abschöpfungspotenzial gemäss § 8 Abs. 2 vorliegt;
+- 2. \* das Abschöpfungspotenzial über einem allfälligen Beitrag an den übrigen Aufwand gemäss § 9 liegt und
+- 3. \* die durchschnittliche Steuerkraft pro Einwohner über dem kantonalen Durchschnitt der Steuerkraft pro Einwohner liegt.
+
+<sup>2</sup> Das Netto-Abschöpfungspotenzial wird durch Verrechnung des Abschöpfungspotenzials mit einem allfällig tiefer liegenden Beitrag an den übrigen Aufwand gemäss § 9 ermittelt. \*
+
+<sup>3</sup> Das Verhältnis der Summe aller Netto-Abschöpfungspotenziale der zur Leistung eines Abschöpfungsbeitrags verpflichteten Schulgemeinden zu den von den Schulgemeinden gesamthaft zu finanzierenden Beitragsleistungen gemäss § 2 Abs. 4 ergibt die Abschöpfungsquote. \*
+
+<sup>4</sup> Der Abschöpfungsbeitrag entspricht dem Ergebnis der Multiplikation von Netto-Abschöpfungspotenzial und Abschöpfungsquote. \*
 
 ###### § 11 Besondere Belastungen
 
-<sup>1</sup> Hat eine Schulgemeinde auf Grund von Faktoren, die sie nicht beeinflussen kann, anerkannte Kosten, die einen Steuerfuss von über 110 % erfordern würden, kann der Regierungsrat auf Gesuch hin befristet höhere Beiträge zusprechen.
+<sup>1</sup> Hat eine Schulgemeinde aufgrund von Faktoren, die sie nicht beeinflussen kann, anerkannte Kosten, die einen Steuerfuss von über 102 % erfordern würden, kann der Regierungsrat auf Gesuch hin befristet höhere Beiträge sprechen. \*
 
 # 4. Weitere Leistungen
 
 ###### § 12 Sonderschulung
 
-<sup>1</sup> Der Kanton finanziert die Sonderschulung, unter Vorbehalt von Platzierungen aus sozialen Gründen oder Platzierungen durch nichtschulische Behörden. Er finanziert die heilpädagogische Früherziehung, spezielle Unterstützungsangebote und die Spitalschulung.
+<sup>1</sup> Der Kanton finanziert die Sonderschulung, unter Vorbehalt von Platzierungen aus sozialen Gründen oder Platzierungen durch nichtschulische Behörden. Er finanziert die heilpädagogische Früherziehung, spezielle Unterstützungsangebote, die Spitalschulung und die nicht durch Sozialversicherungen getragenen Restkosten für die Pflegeleistungen, die während der Dauer des Aufenthalts in einer Sonderschule anfallen. \*
 
 <sup>2</sup> Werden Sonderschulungsmassnahmen in der Regelschule durchgeführt, erhält die Schulgemeinde mindestens die dreifache Besoldungspauschale.
 
@@ -114,6 +132,10 @@ vom 03.03.2010 (Stand 01.01.2015)
 ###### § 14 Kosten des Bildungssemesters
 
 <sup>1</sup> Der Kanton übernimmt den Besoldungsaufwand für das Bildungssemester einer Lehrperson.
+
+###### § 14a \* Integration und Asylwesen
+
+<sup>1</sup> Der Kanton leistet an Schulgemeinden, die im Auftrag des Kantons Schülerinnen und Schüler im Rahmen der Integration oder des Asylwesens unterrichten, Beiträge zur Finanzierung der Mehrkosten. Der Regierungsrat regelt die Einzelheiten.
 
 ###### § 15 Beiträge bei Zusammenschlüssen
 
@@ -159,9 +181,7 @@ vom 03.03.2010 (Stand 01.01.2015)
 
 <sup>1</sup> Beiträge an den Besoldungs- und Verwaltungsaufwand werden auf Grund der Daten des Jahres, in dem das Gesetz in Kraft tritt, berechnet. Die Auszahlung nach neuem Recht erfolgt im Jahr, das dem Inkrafttreten folgt.
 
-<sup>2</sup> Der Gebäudeaufwand gemäss § 7 Absatz 1 Ziffer 2 wird bis zum Beitragsjahr 2011 ersetzt durch individuelle Ansätze je Schulgemeinde.
-
-<sup>3</sup> Schuldzinsen, welche 50 % und höher sind als nach der Berechnung gemäss § 7 Absatz 1 Ziffer 2, werden während drei Jahren nach Inkrafttreten des Gesetzes zu den anerkannten Kosten hinzugerechnet. Für die Berechnung der Schuldzinsen gilt § 7 Absatz 2.
+<sup>2–3</sup> … \*
 
 ###### § 24 Aufhebung bisherigen Rechtes
 
@@ -178,11 +198,42 @@ ABl. 10/2010
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 03.03.2010 | 01.01.2011 | Erstfassung | ABl. 10/2010 |
+| § 1 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 2 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 2 Abs. 3 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 2 Abs. 4 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 3 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 4 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
 | § 6 Abs. 1, 1. | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
 | § 6 Abs. 1, 2. | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 8 | 19.06.2019 | 01.01.2020 | Titel geändert | 26/2019 |
+| § 8 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 8 Abs. 1, 1. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 8 Abs. 1, 2. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 8 Abs. 1, 3. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 8 Abs. 2 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 9 | 19.06.2019 | 01.01.2020 | Titel geändert | 26/2019 |
+| § 9 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 9 Abs. 1, 1. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 9 Abs. 1, 2. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 9 Abs. 1, 3. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 9 Abs. 2 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 | 19.06.2019 | 01.01.2020 | Titel geändert | 26/2019 |
+| § 10 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 10 Abs. 1, 1. | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 Abs. 1, 2. | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 Abs. 1, 3. | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 Abs. 2 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 Abs. 3 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 Abs. 4 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 11 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 12 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 14a | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 23 Abs. 2 | 19.06.2019 | 01.01.2020 | aufgehoben | 26/2019 |
+| § 23 Abs. 3 | 19.06.2019 | 01.01.2020 | aufgehoben | 26/2019 |
 
-[^1]: 131.2
-[^2]: 411.11
-[^3]: 411.11
+[^1]: RB 131.21
+[^2]: RB 411.11
+[^3]: RB 411.11
 [^4]: Änderung bisherigen Rechtes, ABl. 2010, Seiten 657 ff.
 [^5]: In Kraft gesetzt auf den 1. Januar 2011.
