@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2019-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/3420/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/3512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung<br>zum Gesetz über die Volksschulbildung
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.08.2019)
+vom 16.12.2008 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 1999[^1],
+gestützt auf die §§ 37, 61a Absatz 4 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 1999[^1],
 
-auf Antrag des Bildungs- und Kulturdepartementes,
+auf Antrag des Bildungs- und Kulturdepartementes, \*
 
 beschliesst:
 
@@ -323,17 +323,17 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 
 ###### § 22b \* Finanzierung
 
-<sup>1</sup> Die Gemeinden finanzieren die schulinterne Weiterbildung ihrer Schulen.
+<sup>1</sup> Der Kanton und die Gemeinden finanzieren die Weiterbildung je zur Hälfte. \*
 
-<sup>2</sup> Der Kanton beteiligt sich an den Kosten der schulinternen Weiterbildung. Für die Berechnung und die Auszahlung der Kantonsbeiträge ist die Dienststelle Volksschulbildung zuständig.
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Kanton übernimmt vorbehältlich von Absatz 4 die Kosten von Weiterbildungsangeboten an der Pädagogischen Hochschule Luzern.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Pädagogische Hochschule Luzern erhebt bei den Kursteilnehmerinnen und Kursteilnehmern einen Kursgeldbeitrag. Sie legt dessen Höhe je nach Art, Dauer und Umfang des Kurses im Rahmen von 7 bis 20 Franken pro Kursstunde und Teilnehmer oder Teilnehmerin fest.
 
 ###### § 22c \* Stellvertretungskosten, Besoldung und Rückerstattung
 
-<sup>1</sup> Die Dienststelle Volksschulbildung bezeichnet die Weiterbildungsangebote, bei deren Besuch die Stellvertretungskosten durch den Kanton übernommen werden.
+<sup>1</sup> Die Dienststelle Volksschulbildung bezeichnet die Weiterbildungsangebote, bei deren Besuch die Stellvertretungskosten je zur Hälfte durch den Kanton und die Gemeinden übernommen werden. \*
 
 <sup>2</sup> Lehrpersonen, die während ihrer Unterrichtszeit an einer Weiterbildung gemäss Absatz 1 teilnehmen, sind im Umfang ihres Unterrichtspensums besoldet.
 
@@ -393,7 +393,7 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 
 ###### § 28 Beiträge an schul- und familienergänzende Tagesstrukturen
 
-<sup>1</sup> Der Kanton leistet Beiträge an schul- und familienergänzende Tagesstrukturen in Form von Beiträgen an die zur Verfügung stehenden und durchschnittlich belegten Plätze (Stichtag 1. September), sofern die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung sowie die gemeinsam von der Dienststelle Volksschulbildung und dem Verband Luzerner Gemeinden erlassenen Richtlinien eingehalten werden.
+<sup>1</sup> Der Kanton leistet gestützt auf die Anzahl belegter Plätze (Stichtage 1. September und 1. März) Beiträge an schul- und familienergänzende Tagesstrukturen, sofern die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung und die von der Dienststelle Volksschulbildung erlassenen Richtlinien eingehalten werden. \*
 
 <sup>2</sup> Die Beiträge werden als Pauschalen geleistet. Die Pauschale für alle vier Betreuungselemente der schul- und familienergänzenden Tagesstrukturen umfasst 20 Anteile und wird wie folgt auf die einzelnen Elemente aufgeteilt:
 
@@ -402,17 +402,45 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 - c. Betreuungselement III:
 - d. Betreuungselement IV:
 
+<sup>2<sup>bis</sup></sup> Für Lernende, die auf das zweite Semester des Schuljahres in die schul- und familienergänzenden Tagesstrukturen eintreten, wird der Wohnortsgemeinde die Hälfte des jährlichen Kantonsbeitrages ausgerichtet. \*
+
 <sup>3</sup> Sofern Gemeinden schul- und familienergänzende Tagesstrukturen zusammen mit anderen Gemeinden anbieten, haben die Wohnortsgemeinden die Schulgeldkosten zu übernehmen.
 
 ###### § 28a \* Beiträge an die frühe Sprachförderung
 
 <sup>1</sup> Der Kanton leistet den Gemeinden Beiträge an die frühe Sprachförderung von Kindern, die gemäss Sprachstandserhebung im Hinblick auf den Kindergarten über unzureichende Deutschkenntnisse verfügen und im Jahr vor dem obligatorischen Kindergarteneintritt ein Angebot der frühen Sprachförderung besuchen.
 
-<sup>2</sup> Die Beiträge werden in Form von Pauschalen pro Halbtag geleistet, an welchem ein Kind ein Angebot der frühen Sprachförderung gemäss Absatz 1 besucht.
+<sup>2</sup> Die Beiträge werden in Form von Pauschalen pro Halbtag geleistet, an dem ein Kind ein Angebot der frühen Sprachförderung gemäss Absatz 1 besucht. Stichtag ist der 1. September. \*
 
 <sup>3</sup> Die Pauschalen orientieren sich an den Durchschnittskosten entsprechender Angebote und sollen durchschnittlich einen Viertel der Kosten decken.
 
+###### § 28b \* Beiträge an Schulen mit einem hohen Anteil fremdsprachiger Lernender
+
+<sup>1</sup> Der Kanton leistet Schulen mit einem Anteil von mehr als 35 Prozent fremdsprachigen Lernenden pro Schuljahr (Stichtag 1. September) folgende Zusatzbeiträge:
+
+- a. Schulen mit weniger als 100 Lernenden: 40 000 Franken,
+- b. Schulen mit 100 bis 250 Lernenden: 70 000 Franken,
+- c. Schulen mit mehr als 250 Lernenden: 100 000 Franken.
+
 ###### § 29 \* …
+
+###### § 29a \* Gemeindebeiträge
+
+<sup>1</sup> Die Gemeinden entrichten an die dem Kanton entstehenden Kosten gemäss § 61a Absatz 2 des Gesetzes über die Volksschulbildung Beiträge im Umfang von 50 Prozent.
+
+<sup>2</sup> Die Dienststelle Volksschulbildung berechnet jährlich die voraussichtlichen Kosten gemäss Voranschlag des Kantons. Sie stellt jeder Gemeinde ihren Beitrag nach Massgabe ihrer Einwohnerzahl in Rechnung. Berechnungsgrundlage ist die mittlere Wohnbevölkerung nach der kantonalen Bevölkerungsstatistik.
+
+<sup>3</sup> Die Dienststelle Volksschulbildung erstellt jährlich die definitive Kostenabrechnung. Ein allfälliger Überschuss oder ein Fehlbetrag wird bei der nächsten Rechnungstellung berücksichtigt.
+
+###### § 29b \* Ausgleichzahlungen der Gemeinden
+
+<sup>1</sup> Die Gemeinden leisten dem Kanton pro Klasse, welche die Vorgaben der Klassengrössen gemäss § 7 unterschreitet, folgende Ausgleichszahlung:
+
+- a. Kindergarten und Basisstufe: 3750 Franken pro Semester,
+- b. Primarschule: 10 000 Franken pro Schuljahr,
+- c. Sekundarschule: 12 500 Franken pro Schuljahr.
+
+<sup>2</sup> Für die Berechnung der Zahlung ist die Anzahl Lernender am 1. September des Schuljahres massgebend. Werden die Mindestvorgaben im Kindergarten und in der Basisstufe im zweiten Semester erfüllt, ist für dieses Semester keine Zahlung zu leisten.
 
 ###### § 30 Beiträge an private Anbieterinnen
 
@@ -463,6 +491,7 @@ G 2008 478
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | G 2008 478 |
+| Ingress | 17.09.2019 | 01.01.2020 | geändert | G 2019-041 |
 | § 1 Abs. 2 | 29.09.2009 | 01.01.2010 | geändert | G 2009 283 |
 | § 1 Abs. 2 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 2 | 29.09.2009 | 01.01.2010 | geändert | G 2009 283 |
@@ -510,7 +539,11 @@ G 2008 478
 | § 21 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 22a | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-037 |
 | § 22b | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-037 |
+| § 22b Abs. 1 | 17.09.2019 | 01.01.2020 | geändert | G 2019-041 |
+| § 22b Abs. 2 | 17.09.2019 | 01.01.2020 | aufgehoben | G 2019-041 |
+| § 22b Abs. 3 | 17.09.2019 | 01.01.2020 | aufgehoben | G 2019-041 |
 | § 22c | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-037 |
+| § 22c Abs. 1 | 17.09.2019 | 01.01.2020 | geändert | G 2019-041 |
 | § 23 | 24.05.2016 | 01.08.2016 | aufgehoben | G 2016 83 |
 | § 23a | 29.09.2009 | 01.01.2010 | eingefügt | G 2009 283 |
 | § 23a Abs. 1 | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
@@ -526,9 +559,15 @@ G 2008 478
 | § 26 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | G 2017-112 |
 | § 26 Abs. 1<sup>bis</sup> | 12.12.2017 | 01.01.2018 | eingefügt | G 2017-112 |
 | § 27 Abs. 2 | 24.05.2011 | 01.08.2011 | eingefügt | G 2011 162 |
+| § 28 Abs. 1 | 17.09.2019 | 01.01.2020 | geändert | G 2019-041 |
+| § 28 Abs. 2<sup>bis</sup> | 17.09.2019 | 01.01.2020 | eingefügt | G 2019-041 |
 | § 28a | 24.05.2016 | 01.08.2016 | eingefügt | G 2016 83 |
+| § 28a Abs. 2 | 17.09.2019 | 01.01.2020 | geändert | G 2019-041 |
+| § 28b | 17.09.2019 | 01.01.2020 | eingefügt | G 2019-041 |
 | § 29 | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
 | § 29 | 24.05.2016 | 01.08.2016 | aufgehoben | G 2016 83 |
+| § 29a | 17.09.2019 | 01.01.2020 | eingefügt | G 2019-041 |
+| § 29b | 17.09.2019 | 01.01.2020 | eingefügt | G 2019-041 |
 | § 30 Abs. 2 | 05.03.2013 | 01.04.2013 | geändert | G 2013 59 |
 | § 31 | 06.01.2015 | 01.01.2015 | geändert | G 2015 20 |
 | § 33 | 24.05.2011 | 01.08.2011 | Titel geändert | G 2011 162 |
@@ -611,6 +650,17 @@ G 2008 478
 | 11.06.2019 | 01.08.2019 | § 23a Abs. 1 | geändert | G 2019-021 |
 | 11.06.2019 | 01.08.2019 | § 25 Abs. 1 | geändert | G 2019-021 |
 | 11.06.2019 | 01.08.2019 | § 25 Abs. 4 | geändert | G 2019-021 |
+| 17.09.2019 | 01.01.2020 | Ingress | geändert | G 2019-041 |
+| 17.09.2019 | 01.01.2020 | § 22b Abs. 1 | geändert | G 2019-041 |
+| 17.09.2019 | 01.01.2020 | § 22b Abs. 2 | aufgehoben | G 2019-041 |
+| 17.09.2019 | 01.01.2020 | § 22b Abs. 3 | aufgehoben | G 2019-041 |
+| 17.09.2019 | 01.01.2020 | § 22c Abs. 1 | geändert | G 2019-041 |
+| 17.09.2019 | 01.01.2020 | § 28 Abs. 1 | geändert | G 2019-041 |
+| 17.09.2019 | 01.01.2020 | § 28 Abs. 2<sup>bis</sup> | eingefügt | G 2019-041 |
+| 17.09.2019 | 01.01.2020 | § 28a Abs. 2 | geändert | G 2019-041 |
+| 17.09.2019 | 01.01.2020 | § 28b | eingefügt | G 2019-041 |
+| 17.09.2019 | 01.01.2020 | § 29a | eingefügt | G 2019-041 |
+| 17.09.2019 | 01.01.2020 | § 29b | eingefügt | G 2019-041 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
