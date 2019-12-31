@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordonnance du 23 novembre 2005 sur la production primaire (OPPr)"
 short: "OPPr"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20170501-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la production primaire
 916.020
 
 (OPPr)
-du 23 novembre 2005 (Etat le 1er mai 2017)
+du 23 novembre 2005 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -155,8 +155,8 @@ animal ou de toute autre nature et revêtant une importance pour la santé humai
 RS 919.117.71
 Nouvelle teneur selon l’art. 30 ch. 1 de l’O du 23 oct. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4009).
-Nouvelle teneur selon le ch. 9 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
-directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+Nouvelle teneur selon l’annexe 9 ch. 9 de l’O du 23 oct. 2013 sur les paiements directs,
+en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
 RS 910.13
 RS 916.401
 
@@ -259,7 +259,7 @@ Exigences auxquelles les contrôles doivent satisfaire
 1 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des
-objets usuels12 et par l’ordonnance du 23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles13.14
+objets usuels12 et par l’ordonnance du 31 octobre 2018 sur la coordination des contrôles dans les exploitations agricoles13.14
 1bis Les autorités cantonales compétentes veillent à ce que les données de contrôle
 soient saisies ou transférées dans le système d’information centralisé visé à
 l’art. 165d de la loi du du 29 avril 1998 sur l’agriculture.15
@@ -290,16 +290,16 @@ la production primaire dans les cantons. Il peut édicter des instructions sur l
 
 4
 
-Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+Le texte de la norme peut être obtenu contre paiement auprès de l’Association suisse de
+normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 26 oct. 2011 sur la coordination des
 contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 RS 817.032
 RS 910.15
-Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 16 déc. 2016 sur le plan de contrôle
-national de la chaîne alimentaire et des objets usuels, en vigueur depuis le 1er mai 2017
-(RO 2017 339).
-Introduit par le ch. 3 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des contrôles
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 31 oct. 2018 sur la coordination des
+contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2020
+(RO 2018 4171).
+Introduit par l’annexe 3 ch. 3 de l’O du 23 oct. 2013 sur la coordination des contrôles
 dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014 (RO 2013 3867).
 RS 172.021
 Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité

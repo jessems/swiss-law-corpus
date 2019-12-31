@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Verordnung vom 23. November 2005 über die Primärproduktion (VPrP)"
 short: "VPrP"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20170501-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.020
 
 (VPrP)
-vom 23. November 2005 (Stand am 1. Mai 2017)
+vom 23. November 2005 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 des Lebensmittelgesetzes
@@ -225,15 +225,16 @@ nung in die Kontrollen nach der Landwirtschafts-, Tierseuchen- und Heilmittelges
 können zur Kontrolle Stellen beiziehen, die nach der europäischen Norm
 ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen von
 Stellen, die Inspektionen durchführen»10 oder gemäss einer anderen Norm mit einem
-engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind und die
+
 9
 
 10
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-Der Text dieser Norm kann eingesehen und bezogen werden bei der Schweizerischen
-Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden
+bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 
 3
 
@@ -241,6 +242,7 @@ Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 Landwirtschaftliche Produktion
 
+engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind und die
 für eine sachgemässe und unabhängige Kontrolle Gewähr bieten; die Kontrolltätigkeit beigezogener Stellen wird stichprobenweise überprüft.
 4 Die
 
@@ -255,7 +257,7 @@ Anforderungen an die Kontrollen
 
 1 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 16. Dezember 201612 über den nationalen Kontrollplan der Lebensmittelkette und Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 201313
+nung vom 16. Dezember 201612 über den nationalen Kontrollplan der Lebensmittelkette und Gebrauchsgegenstände und nach der Verordnung vom 31. Oktober 201813
 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.14
 1bis Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im
 zentralen Informationssystem nach Artikel 165d des Landwirtschaftsgesetzes vom
@@ -283,7 +285,6 @@ Vorbehalten bleibt Artikel 16 der Milchprüfungsverordnung vom 20. Oktober
 12
 13
 14
-
 15
 16
 17
@@ -291,12 +292,12 @@ Vorbehalten bleibt Artikel 16 der Milchprüfungsverordnung vom 20. Oktober
 
 4
 
-Fassung gemäss Anhang 2 Ziff. 5 der Kontrollkoordinationsverordnung vom
+Fassung gemäss Anhang 2 Ziff. 4 der Kontrollkoordinationsverordnung vom
 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
 SR 817.032
 SR 910.15
-Fassung gemäss Anhang 3 Ziff. 5 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
-(AS 2017 339).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 31. Okt. 2018 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2020 (AS 2018 4171).
 Eingefügt durch Anhang 3 Ziff. 3 der V vom 23. Okt. 2013 über die Koordination der
 Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
 SR 172.021

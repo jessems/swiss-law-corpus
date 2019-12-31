@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordinanza del 23 novembre 2005 concernente la produzione primaria (OPPrim)"
 short: "OPPrim"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20170501-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la produzione primaria
 916.020
 
 (OPPrim)
-del 23 novembre 2005 (Stato 1° maggio 2017)
+del 23 novembre 2005 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3 e 37 della legge del 9 ottobre 19921
@@ -248,11 +248,13 @@ Art. 811
 
 Esigenze relative ai controlli
 
-1 La frequenza e il coordinamento dei controlli sono disciplinati dall’ordinanza del
+1 La
 
+frequenza e il coordinamento dei controlli sono retti dall’ordinanza del
 16 dicembre 201612 sul piano di controllo nazionale della catena alimentare e degli
-oggetti d’uso e dall’ordinanza del 23 ottobre 201313 sul coordinamento dei controlli
+oggetti d’uso e dall’ordinanza del 31 ottobre 201813 sul coordinamento dei controlli
 delle aziende agricole.14
+
 1bis Le competenti autorità cantonali provvedono affinché i dati relativi ai controlli
 vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi dell’articolo 165d della legge del 29 aprile 1998 sull’agricoltura.15
 2 I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di
@@ -273,6 +275,7 @@ aver consultato le competenti autorità cantonali. Sono fatte salve le disposizi
 dellʼarticolo 16 dellʼordinanza del 20 ottobre 201018 sul controllo del latte.
 
 10
+
 11
 12
 13
@@ -284,14 +287,15 @@ dellʼarticolo 16 dellʼordinanza del 20 ottobre 201018 sul controllo del latte.
 
 4
 
-Il testo della norma può essere ottenuto presso l’Associazione svizzera di normalizzazione
-(snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Il testo della norma può essere consultato gratuitamente od ottenuto a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 Nuovo testo giusta il n. 6 dell’all. 2 all’O del 26 ott. 2011 sul coordinamento dei controlli,
 in vigore dal 1° gen. 2012 (RU 2011 5297).
 RS 817.032
 RS 910.15
-Nuovo testo giusta il n. 5 dell’all. 3 all’O del 16 dic. 2016 sul piano di controllo nazionale
-della catena alimentare e degli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 339).
+Nuovo testo giusta il n. 4 dell’all. 2 all’O del 31 31 ott. 2018 sul coordinamento dei
+controlli delle aziende agricole, in vigore dal 1° gen. 2020 (RU 2018 4171).
 Introdotto dal n. 3 dell’all. 3 dell’O del 23 ott. 2013 sul coordinamento dei controlli delle
 aziende agricole, in vigore dal 1° gen. 2014 (RU 2013 3867).
 RS 172.021
