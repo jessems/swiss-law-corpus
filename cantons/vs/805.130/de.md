@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "de"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/2540/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/2598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen
 
-vom 19.06.2019 (Stand 01.01.2019)
+vom 18.12.2019 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -38,25 +38,25 @@ beschliesst:
 - a) die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21 Absatz 2 der Verordnung über die Planung und die Finanzierung der Langzeitpflege, und
 - b) die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
-###### Art. 2 Fakturierbare Kosten 2019
+###### Art. 2 Fakturierbare Kosten 2020
 
 <sup>1</sup> Die fakturierbaren Kosten für die Pflegeleistungen pro Stunde:
 
-- a) 97 Franken für die Leistungen der Abklärung und Beratung;
-- b) 91 Franken für die Leistungen der Untersuchung und Behandlung;
-- c) 72 Franken für die Leistungen der Grundpflege.
+- a) 98 Franken für die Leistungen der Abklärung und Beratung;
+- b) 92 Franken für die Leistungen der Untersuchung und Behandlung;
+- c) 73 Franken für die Leistungen der Grundpflege.
 
-<sup>2</sup> Diese Kosten werden um 10 Prozent für Patienten aus anderen Kantonen oder dem Ausland erhöht.
+<sup>2</sup> abrogé
 
-###### Art. 3 Restbeitrag 2019
+###### Art. 3 Restbeitrag 2020
 
 <sup>1</sup> Die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Stunde:
 
 | Leistung | Anteil Kanton (CHF) | Anteil Gemeinde (CHF) |
 |---|---|---|
-| Abklärung und Beratung | 12,05 | 5,15 |
-| Untersuchung und Behandlung | 17,90 | 7,70 |
-| Grundpflege | 12,20 | 5,20 |
+| Abklärung und Beratung | 14.75 | 6.35 |
+| Untersuchung und Behandlung | 20.30 | 8.70 |
+| Grundpflege | 14.30 | 6.10 |
 
 ###### Art. 4 Entschädigung für die Grundversorgung für öffentliche-rechtliche Organisationen mit kantonalem Leistungsauftrag
 
@@ -66,16 +66,16 @@ beschliesst:
 
 <sup>1</sup> Das für die Gesundheit zuständige Departement wird mit der Ausführung dieses Beschlusses beauftragt.
 
-CSW RO/AGS 2019-062
+CSW RO/AGS 2020-002
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 19.06.2019 | 01.01.2019 | Erlass | Erstfassung | RO/AGS 2019-062 |
+| 18.12.2019 | 01.01.2020 | Erlass | Erstfassung | RO/AGS 2020-002 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 19.06.2019 | 01.01.2019 | Erstfassung | RO/AGS 2019-062 |
+| Erlass | 18.12.2019 | 01.01.2020 | Erstfassung | RO/AGS 2020-002 |
