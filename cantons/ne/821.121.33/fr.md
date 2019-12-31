@@ -1,26 +1,23 @@
 ---
 jurisdiction: "NE"
 number: "821.121.33"
-title: "Arrêté fixant les tarifs des soins de longue durée au sens de l'article 25a LAMal, dispensés par les OSAD et les infirmières et infirmiers indépendant-e-s"
+title: "Arrêté fixant les tarifs des soins de longue durée au sens de l'article 25a LAMal dispensés par les OSAD et les infirmières et infirmiers indépendant-e-s"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/64336/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12321"
 format: "pdf"
 ---
 
 821.121.33
-19
-juin
-2019
+18
+mars
+2020
 
 Arrêté
 fixant les tarifs des soins de longue durée au sens de
-l’article 25a LAMal, dispensés par les OSAD et les
+l’article 25a LAMal dispensés par les OSAD et les
 infirmières et infirmiers indépendant-e-s
-
-État au
-1er janvier 2019
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l’assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -38,9 +35,9 @@ arrête :
 Article premier Les tarifs horaires des soins de longue durée dispensés par
 les organisations d’aide et de soins à domicile (OSAD) et par les infirmières et
 infirmiers indépendant-e-s sont fixés comme suit :
-1) Soins dispensés par NOMAD « Neuchâtel organise le maintien à domicile »,
-par les infirmières et infirmiers indépendant-e-s et par les OSAD qui
-appliquent les Conventions collectives de travail CCT Santé21 :
+1) Soins dispensés par NOMAD « Neuchâtel organise le maintien à domicile »
+et par les OSAD qui appliquent les conventions collectives de travail CCT
+Santé21 :
 Tarifs par heure
 (60 minutes)
 
@@ -62,30 +59,43 @@ Fr.
 a) évaluation et
 conseils
 
-79.80
+76.90
 
-26.60
+29.50
 
 106.40
 
 b) examens et
 traitements
 
-65.40
+63.00
 
-26.70
+29.10
 
 92.10
 
 c) soins de base
 
-54.60
+52.60
 
-22.30
+24.30
 
 76.90
 
-FO 2019 No 25
+Participation du
+canton
+
+Total couvrant les
+frais effectifs
+
+2) Soins dispensés par les autres OSAD :
+Tarifs par heure
+(60 minutes)
+
+Participation des
+assureurs-
+
+FO 2020 No 12
 1) RS 832.10
 2) RS 832.102
 3) RS 832.112.31
@@ -95,7 +105,40 @@ FO 2019 No 25
 1
 
 821.121.33
-2) Soins dispensés par les autres OSAD :
+maladie
+Fr.
+
+Fr.
+
+Fr.
+
+a) évaluation et
+conseils
+
+76.90
+
+13.40
+
+90.30
+
+b) examens et
+traitements
+
+63.00
+
+15.10
+
+78.10
+
+c) soins de base
+
+52.60
+
+12.60
+
+65.20
+
+3) Soins dispensés par les infirmières et infirmiers indépendant-e-s :
 Tarifs par heure
 (60 minutes)
 
@@ -117,32 +160,49 @@ Fr.
 a) évaluation et
 conseils
 
-79.80
+76.90
 
-10.50
+29.50
 
-90.30
+106.40
 
 b) examens et
 traitements
 
-65.40
+63.00
 
-12.70
+29.10
 
-78.10
+92.10
 
 c) soins de base
 
-54.60
+52.60
 
-10.60
+24.30
 
-65.20
+76.90
 
-Art. 2 Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
-2019.
-Art. 3 Le présent arrêté sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+Art. 2 Le présent arrêté abroge et remplace l’arrêté fixant les tarifs des soins
+de longue durée au sens de l’article 25a LAMal, dispensés par les OSAD et les
+infirmières et infirmiers indépendant-e-s, du 19 juin 20196).
+Art. 3
+
+1
+
+Le présent arrêté entre en vigueur rétroactivement au 1er janvier 2020.
 
 2
+
+Il est valable jusqu'au 30 juin 2020.
+
+3
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+6)
+
+2
+
+FO 2019 N° 25
