@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.111"
 title: "Gastgewerbeverordnung"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/99810/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/99813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19503"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'hôtellerie et la restauration (OHR)
-du 13.04.1994 (état au 01.01.2019)
+du 13.04.1994 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 9, 47 et 55 de la loi du 11 novembre 1993 sur l'hôtellerie et la
@@ -140,8 +140,7 @@ l'article 3 LHR
 Art. 6
 Obligation d'informer
 1
-Les personnes qui font valoir une exception selon l'article 3 LHR 2) ont vis-à-vis
-des autorités l'obligation d'informer.
+Les personnes qui font valoir une exception selon l'article 3 LHR 2) ont vis-àvis des autorités l'obligation d'informer.
 2
 
 L'obligation d'informer inclut tous les faits justifiant l'acceptation ou le refus de
@@ -378,18 +377,16 @@ donne, sur la base des pouvoirs qui lui ont été conférés par écrit, les ins
 2
 L'autorité délivrant les autorisations ou la commune peut exiger la communication d'un numéro de téléphone unique permettant de joindre à tout moment
 une personne responsable.
-Art. 18e * Plusieurs établissements
+Art. 18d1 * Contrôle et formation du personnel de sécurité
 1
-Une même personne peut gérer plusieurs établissements à condition qu'elle
-a
-b
-c
+Tous les cinq ans au moins, la personne responsable s'assure, sur la base
+des documents selon l'article 11, alinéa 1 de l'ordonnance du 20 novembre
+2019 sur les prestations des entreprises de sécurité privées (OPESP) 1), que les
+conditions de l'article 21a, alinéa 1, lettres a à c LHR sont remplies.
 
-dispose de l'habilitation requise selon le droit civil;
-soit présente dans ses établissements plusieurs fois par semaine durant
-des plages horaires préalablement définies;
-qu'elle organise le travail de manière à ce que les employés et les employées disposent des qualifications nécessaires pour remplir leurs
-tâches.
+1)
+
+RSB 551.411
 
 935.111
 
@@ -397,6 +394,27 @@ tâches.
 
 2
 
+Elle veille à ce que les employés et employées agissant dans le domaine de
+la sécurité, notamment les portiers et portières, aient suivi dans les trois mois
+suivant leur entrée en fonction une formation de base adaptée à leurs tâches. A
+défaut, ils ne peuvent agir qu'accompagnés d'une personne ayant suivi une
+telle formation.
+3
+
+Une personne engagée pour une période inférieure à trois mois doit avoir effectué la formation de base avant le début de son activité.
+Art. 18e * Plusieurs établissements
+1
+Une même personne peut gérer plusieurs établissements à condition qu'elle
+a
+b
+
+dispose de l'habilitation requise selon le droit civil;
+soit présente dans ses établissements plusieurs fois par semaine durant
+des plages horaires préalablement définies;
+c
+qu'elle organise le travail de manière à ce que les employés et les employées disposent des qualifications nécessaires pour remplir leurs
+tâches.
+2
 Le nombre maximal d'établissements gérés simultanément par une seule et
 même personne responsable dépend notamment de leur distance géographique, du type d'établissements ainsi que des qualifications professionnelles
 dont dispose cette personne.
@@ -415,6 +433,11 @@ Certificat de capacité
 1
 Sous réserve de l'article 19, un certificat de capacité de l'hôtellerie et de la
 restauration au sens de l'alinéa 2 est requis pour la direction d'un établissement.
+
+9
+
+935.111
+
 2
 
 L'octroi du certificat de capacité de l'hôtellerie et de la restauration est subordonné à l'obtention d'un diplôme délivré par GastroBern qui sanctionne la réussite aux examens concluant les deux séminaires de base suivants:
@@ -431,23 +454,14 @@ Art. 19
 1
 Un certificat de capacité de l'hôtellerie et de la restauration ou toute autre formation reconnue n'est pas requis pour *
 a*
-b*
-c*
-d*
-e*
 
 les établissements de restauration publics des hôpitaux, des foyers pour
 personnes âgées et des foyers médicalisés;
-les lieux de rencontre assujettis à la LHR, qui sont tenus par des béné voles;
-…
-les établissements publics en dehors des localités, dans des régions de
+b * les lieux de rencontre assujettis à la LHR, qui sont tenus par des bénévoles;
+c* …
+d * les établissements publics en dehors des localités, dans des régions de
 randonnée pédestre ou de ski, comptant au plus 50 places assises et servant des repas simples;
-…
-
-9
-
-935.111
-
+e* …
 f* …
 g* …
 h* …
@@ -470,6 +484,11 @@ a mis en place un système de répartition du travail et dispose de personnel qu
 4
 Elle peut exiger un concept d'exploitation avec descriptif des postes pour
 prouver que l'établissement dispose de l'organisation appropriée. *
+
+935.111
+
+10
+
 Art. 20
 Formations reconnues
 1
@@ -499,14 +518,6 @@ Le beco délivre également sur demande les attestations requises en vertu de
 l'accord du 21 juin 1999 entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation
 des personnes1). *
 
-1)
-
-RS 0.142.112.681
-
-935.111
-
-10
-
 5a Protection contre le tabagisme passif *
 Art. 20a * Espaces intérieurs accessibles au public
 1
@@ -531,6 +542,14 @@ Les fumoirs sont des locaux annexes fermés de l’établissement, sans installa
 
 Le local de débit principal de l’établissement (salle de restaurant) ne peut pas
 servir de fumoir.
+1)
+
+RS 0.142.112.681
+
+11
+
+935.111
+
 3
 
 Aucune prestation ne peut être offerte dans le fumoir qui ne soit disponible
@@ -559,11 +578,7 @@ plancher de tous les locaux de débit de l’établissement.
 Art. 20d * Accès aux fumoirs
 1
 L’accès aux fumoirs est interdit aux personnes âgées de moins de 18 ans.
-
-11
 2
-
-935.111
 
 L’âge d’admission est clairement indiqué à l’entrée.
 
@@ -585,12 +600,17 @@ L’interdiction de servir de l’alcool de l’article 29, alinéa 2, lettre b 
 a
 b
 c
-d
 
 aux dégustations,
 à l’offre gracieuse d’alcool lors de vernissages, d’inaugurations de magasin et autres,
 au service des membres de la famille et des connaissances qui ont été
 personnellement invités,
+
+935.111
+d
+
+12
+
 à l’inclusion de boissons dans une offre globale pour autant que la part de
 boissons dans l’offre reste secondaire.
 
@@ -619,17 +639,11 @@ Les demandes de reprise d'un établissement sont assorties des annexes suivantes
 a*
 b*
 c*
+d*
 
 l'autorisation d'exploiter précédente;
 une copie du certificat de capacité d'hôtellerie et de restauration;
 un extrait du casier judiciaire;
-
-935.111
-
-12
-
-d*
-
 une copie du contrat de travail, lorsque l'établissement doit être géré par
 un employé ou une employée;
 e * la preuve de l'habilitation selon le droit civil si le ou la propriétaire n'a pas
@@ -655,6 +669,11 @@ un plan de situation.
 Les demandes d’autorisation unique sont assorties d’un modèle en matière
 de protection de la jeunesse et, le cas échéant, de la programmation musicale
 envisagée. *
+
+13
+
+935.111
+
 5
 
 Sont notamment produits à la demande de la commune ou de la préfecture: *
@@ -686,14 +705,6 @@ qui comptent plus de 200 places assises ou qui prévoient la venue de plus de
 
 Les extraits du casier judiciaire et les communiqués de jugements pénaux ne
 doivent pas être conservés plus de cinq ans.1)
-1)
-
-Ancien alinéa 3
-
-13
-
-935.111
-
 Art. 27 *
 
 …
@@ -719,7 +730,14 @@ Les redevances dues pour les autorisations supplémentaires de danse, spectacle 
 la préfète seront perçues à partir du 1er juillet 1994 selon le nouveau droit.
 3
 
+1)
+
 Les redevances payées auparavant seront prises en compte.
+Ancien alinéa 3
+
+935.111
+
+14
 
 Art. 31
 Abrogation de textes législatifs
@@ -745,10 +763,6 @@ Art. T1-1 *
 1
 Les associations souhaitant faire reconnaître leurs locaux en tant qu’exception au sens de l’article 3, alinéa 1, lettre g LHR doivent se manifester auprès
 de l’autorité délivrant les autorisations jusqu’au 31 décembre 2008.
-
-935.111
-
-14
 
 T2 Disposition transitoire de la modification du 19.09.2018 *
 Art. T2-1 *
@@ -1028,6 +1042,7 @@ Décision
 19.09.2018
 19.09.2018
 19.09.2018
+20.11.2019
 
 16
 Entrée en vigueur
@@ -1073,6 +1088,7 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 
 Elément
 
@@ -1122,6 +1138,7 @@ Art. 25 al. 3, a
 Art. 25 al. 4
 Titre T2
 Art. T2-1
+Art. 18d1
 
 modifié
 introduit
@@ -1165,6 +1182,7 @@ modifié
 modifié
 introduit
 introduit
+introduit
 
 18-066
 18-066
@@ -1208,6 +1226,7 @@ introduit
 18-066
 18-066
 18-066
+19-084
 
 17
 
@@ -1247,6 +1266,7 @@ Art. 18b
 Titre 5
 Art. 18c
 Art. 18d
+Art. 18d1
 Art. 18e
 Art. 18f
 Art. 18g
@@ -1258,7 +1278,6 @@ Art. 19 al. 1, c
 Art. 19 al. 1, d
 Art. 19 al. 1, e
 Art. 19 al. 1, f
-Art. 19 al. 1, g
 
 13.04.1994
 19.09.2018
@@ -1289,7 +1308,7 @@ Art. 19 al. 1, g
 19.09.2018
 19.09.2018
 19.09.2018
-19.09.2018
+20.11.2019
 19.09.2018
 19.09.2018
 19.09.2018
@@ -1332,7 +1351,7 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
+01.01.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1381,13 +1400,13 @@ introduit
 introduit
 introduit
 introduit
+introduit
 titre modifié
 modifié
 modifié
 modifié
 abrogé
 modifié
-abrogé
 abrogé
 abrogé
 
@@ -1420,7 +1439,7 @@ abrogé
 18-066
 18-066
 18-066
-18-066
+19-084
 18-066
 18-066
 18-066
@@ -1441,6 +1460,7 @@ Elément
 
 Décision
 
+Art. 19 al. 1, g
 Art. 19 al. 1, h
 Art. 19 al. 2
 Art. 19 al. 2
@@ -1485,6 +1505,7 @@ Titre T2
 Art. T2-1
 
 19.09.2018
+19.09.2018
 20.03.2002
 19.09.2018
 19.09.2018
@@ -1528,6 +1549,7 @@ Art. T2-1
 19.09.2018
 
 Entrée en vigueur
+01.01.2019
 01.01.2019
 01.06.2002
 01.01.2019
@@ -1576,6 +1598,7 @@ Modification
 Référence ROB
 
 abrogé
+abrogé
 modifié
 abrogé
 introduit
@@ -1618,6 +1641,7 @@ introduit
 introduit
 introduit
 
+18-066
 18-066
 02-24
 18-066
