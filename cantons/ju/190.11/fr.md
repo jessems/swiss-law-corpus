@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.11"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/50103/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/251186/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9464"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 190.11
 
 Loi
-sur les communes
+sur les communes (LCom)41)
 du 9 novembre 1978
 
 L'Assemblée constituante de la République et Canton du Jura,
@@ -106,7 +106,7 @@ corps électoral et de 1 000 francs s'il s'agit de règlements établis par une
 autorité communale ou de dispositions d'exécution.18)
 3
 
-Au surplus, les dispositions générales du Code pénal suisse13) sont
+Au surplus, les dispositions générales du Code pénal suisse 13) sont
 applicables par analogie aux faits déclarés punissables par les règlements
 communaux. Sauf disposition contraire, les infractions sont punissables
 même si elles ont été commises par négligence.24)
@@ -159,19 +159,22 @@ la fonction
 
 Art. 11 1 Sont incompatibles avec la qualité de membre d'une autorité
 communale :
-1. les fonctions de membre du Gouvernement et de juge permanent;
-2. la qualité de fonctionnaire communal à plein emploi immédiatement
+1.42) les fonctions de membre du Gouvernement, de procureur et de juge
+permanent;
+2.
+la qualité de fonctionnaire communal à plein emploi immédiatement
 subordonné à cette autorité.
 1bis Les fonctions de maire, de conseiller communal, de président et de vice-
 
 président de l'assemblée communale sont incompatibles.5)
-2 Les communes peuvent, dans leurs règlements, étendre l'incompatibilité à
 
-d'autres fonctions communales.6)
 3
 
 190.11
 
+2 Les communes peuvent, dans leurs règlements, étendre l'incompatibilité à
+
+d'autres fonctions communales.6)
 2. En raison de
 la parenté
 a) Réglementation légale
@@ -222,14 +225,14 @@ selon le même système. En cas d'égalité, le Service des communes procède
 dans un rapport de parenté entraînant l'incompatibilité au sens de l'article 12
 de la présente loi ou selon le règlement communal, son élection est nulle si
 cette personne ne se retire pas.
-2bis Dans les cas visés aux alinéas 1 bis et 2 ci-dessus, la fonction de maire
-
-l'emporte sur celle de conseiller communal.5)
 
 4
 
 190.11
 
+2bis Dans les cas visés aux alinéas 1 bis et 2 ci-dessus, la fonction de maire
+
+l'emporte sur celle de conseiller communal.5)
 4. Procédure
 
 Art. 16 1 Il est possible en tout temps de signaler au Service des communes
@@ -280,7 +283,6 @@ fonctions.
 Le conseil communal peut, même en l'absence de motifs légaux ou
 réglementaires, faire droit à une demande d'excuse si d'autres raisons
 importantes l'exigent.
-
 5
 
 190.11
@@ -506,8 +508,9 @@ répétées aux devoirs de service.
 
 190.11
 
-7 A défaut de dispositions communales particulières, les devoirs de service
+7 A défaut de dispositions communales particulières, les
 
+devoirs de service
 sont identiques à ceux qui incombent au personnel de l'administration
 cantonale.35)
 2. Procédure
@@ -665,7 +668,7 @@ pas l'approbation de l'Etat.
 
 Demeurent réservées les prescriptions d'actes législatifs exigeant une
 approbation dans d'autres cas encore.
-b) Entendue de
+b) Etendue de
 l'examen
 
 Art. 45 A moins que des lois spéciales n'en disposent autrement, le Service
@@ -763,7 +766,7 @@ instruisant les intéressés ou en leur donnant les avertissements voulus.
 
 Gouvernement les mesures provisoires qu'il y aurait lieu de prendre et charge
 le Service des communes, un de ses propres employés ou une personne
-prise en dehors de l'administration de procéder à une enquête.35)
+prise en dehors de l'administration de procéder à une enquête. 35)
 3 L'ouverture de l'enquête est portée à la connaissance du conseil communal.
 
 Celui-ci et les membres d'autorités et fonctionnaires impliqués dans l'enquête
@@ -2044,7 +2047,7 @@ tâches à une autre unité administrative.
 C. Entrée en
 vigueur
 
-Art. 138 Le Gouvernement fixe la date de l'entrée en vigueur 16) de la
+Art. 138 Le Gouvernement fixe la date de l'entrée en vigueur16) de la
 présente loi.
 Delémont, le 9 novembre 1978
 
@@ -2110,13 +2113,13 @@ législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 
 24) Introduit par le ch. Vll de la loi du 22 novembre 2006 modifiant les actes législatifs liés à la
 réforme du Code pénal suisse, en vigueur depuis le 1 er janvier 2007
 25) Introduit par le ch. l de la loi du 17 septembre 2008, en vigueur depuis le 1 er janvier 2009
-26) Introduit(e) par le ch. l de la loi du 23 septembre 2009, en vigueur depuis le 1er janvier
+26) Introduit(e) par le ch. l de la loi du 23 septembre 2009, en vigueur depuis le 1 er janvier
 2010
 27) Nouvelle teneur selon le ch. l de la loi du 23 septembre 2009, en vigueur depuis le
 1er janvier 2010
 28) RSJU 701.1
-29) Nouvelle teneur selon le ch. XIV de la loi du 1er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
+29) Nouvelle teneur selon le ch. XIV de la loi du 1 er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
 30) Nouvelle teneur selon l'art. 74a, chiffre 6, de la loi d'organisation judiciaire, en vigueur
 depuis le 1er janvier 2011 (RSJU 181.1)
 31) Nouvelle teneur selon le ch. l de la loi du 28 septembre 2011, en vigueur depuis le
@@ -2126,7 +2129,7 @@ depuis le 1er janvier 2011 (RSJU 181.1)
 2011
 34) Nouvelle teneur selon le ch. IX de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
-l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
+l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 35) Nouvelle teneur selon le ch. XIII de la loi du 1 er octobre 2014 portant modification des
 actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
 l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
@@ -2145,6 +2148,12 @@ vigueur depuis le 1er janvier 2016
 
 2016
 40) Abrogés par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
+41) Nouvelle teneur du titre selon le ch. I de la loi du 2 octobre 2019, en vigueur depuis le
+
+1er janvier 2020
+42) Nouvelle teneur selon le ch. I de la loi du 2 octobre 2019, en vigueur depuis le 1 er janvier
+
+2020
 
 39
 
