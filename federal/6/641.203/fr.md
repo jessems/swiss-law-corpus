@@ -4,89 +4,52 @@ sr: "641.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1803_1803_1803"
 title: "Loi fédérale du 20 mars 1998 sur le relèvement des taux de la taxe sur la valeur ajoutée en faveur de l'AVS"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1803_1803_1803/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1803_1803_1803-19990101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1803_1803_1803/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1803_1803_1803-20200101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Arrêté fédéral
-sur le relèvement des taux de la taxe
-sur la valeur ajoutée en faveur de l’AVS/AI
-
 641.203
 
-du 20 mars 1998 (Etat le 1er janvier 1999)
+Loi fédérale<br>sur le relèvement des taux de la taxe sur la valeur ajoutée en faveur de l’AVS<sup>[^1]</sup>
+
+du 20 mars 1998 (État le 1<sup>er</sup> janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 41ter, al. 3bis, de la constitution fédérale1;
-vu le message du Conseil fédéral du 1er mai 19972,
+
+vu l’art. 130, al. 3, de la Constitution[^2],[^3]<br>vu le message du Conseil fédéral du 1<sup>er</sup> mai 1997[^4],
+
 arrête:
 
-Art. 1
+###### Art. 1[^5] Relèvement des taux de la TVA
 
-Relèvement des taux de la TVA
+Pour garantir le financement de l’assurance-vieillesse et survivants (AVS), les taux de la taxe sur la valeur ajoutée sont relevés comme suit:
 
-Afin que le financement de l’assurance-vieillesse et survivants et de l’assuranceinvalidité soit garanti, les taux de la taxe sur la valeur ajoutée (TVA) sont relevés
-comme suit:
-a.
+- a. le taux normal, de 1 point;
+- b. le taux réduit, de 0,3 point;
+- c. le taux spécial pour les prestations du secteur de l’hébergement, de 0,5 point.
 
-le taux ordinaire visé aux art. 8, al. 2, let. e, ch. 3, et 8bis des dispositions
-transitoires de la constitution fédérale est relevé de 1 point;
+###### Art. 2 Utilisation des recettes
 
-b.
+<sup>1</sup> La totalité des recettes provenant du relèvement des taux de la TVA est affectée à l’AVS.[^6]
 
-le taux réduit visé aux art. 8, al. 2, let. e, ch. 1 et 2, et let. h, ch. 3, et 8bis des
-dispositions transitoires de la constitution fédérale est relevé de 0,3 point;
+<sup>2 et <sup>3</sup></sup> …[^7]
 
-c.
+<sup>4</sup> Le Conseil fédéral règle la procédure de versement des différentes parts des recettes au fonds de compensation de l’assurance-vieillesse et survivants.
 
-le taux spécial grevant les prestations du secteur de l’hébergement, fixé dans
-l’arrêté fédéral du 22 mars 19963 instituant un taux spécial de la taxe sur la
-valeur ajoutée pour les prestations du secteur de l’hébergement, est relevé de
-0,5 point.
+###### Art. 3 Dispositions finales
 
-Art. 2
+<sup>1</sup> Le présent arrêté, qui est de portée générale, est sujet au référendum facultatif.
 
-Utilisation des recettes
+<sup>2</sup> Il entre en vigueur le 1<sup>er</sup> janvier 1999.
 
-1 La totalité des recettes provenant du relèvement des taux de la TVA est affectée à
+<sup>3</sup> L’Assemblée fédérale abroge le présent arrêté à la demande du Conseil fédéral si les conditions fixées à l’art. 41<sup>ter</sup>, al. 3<sup>bis</sup>, de la constitution fédérale[^8], ne sont plus remplies.
 
-l’assurance-vieillesse et survivants, sous réserve de l’al. 3.
-2 17 % des recettes provenant du relèvement des taux de la TVA sont crédités au fur
-
-et à mesure à la réserve de la Confédération pour l’assurance-vieillesse et survivants.
-Cette réserve ne porte pas intérêt.
-3 Le Conseil fédéral peut disposer que 10 % au plus des recettes provenant du relè-
-
-vement des taux de la TVA soient utilisés pour financer l’augmentation des dépenses de l’assurance-invalidité dues à l’évolution démographique. Dans ce cas, 37,5 %
-de cette part sont crédités à la réserve de la Confédération pour l’assuranceinvalidité.
-
-RO 1998 1803
-1
-[RS 1 3; RO 1994 266]
-2
-FF 1997 III 681
-3
-[RO 1996 2379. RO 2000 1300 art. 91]
-
-1
-
-641.203
-
-Impôts
-
-4 Le Conseil fédéral règle la procédure de versement des différentes parts des recet-
-
-tes au fonds de compensation de l’assurance-vieillesse et survivants.
-Art. 3
-
-Dispositions finales
-
-1 Le présent arrêté, qui est de portée générale, est sujet au référendum facultatif.
-2 Il entre en vigueur le 1er janvier 1999.
-3 L’Assemblée fédérale abroge le présent arrêté à la demande du Conseil fédéral si
-
-les conditions fixées à l’art. 41ter, al. 3bis, de la constitution fédérale, ne sont plus
-remplies.
-
-2
+[^1]: Nouvelle teneur selon le ch. I 6 de la LF du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janvier 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^2]: RS 101
+[^3]: Nouvelle teneur selon le ch. I 6 de la LF du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janvier 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^4]: FF 1997 III 681
+[^5]: Nouvelle teneur selon le ch. I 6 de la LF du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janvier 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^6]: Nouvelle teneur selon le ch. I 6 de la LF du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janvier 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^7]: Abrogés par le ch. I 6 de la LF du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS, avec effet au 1er janvier 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^8]: [RS 1 3. RO 1958 371 art. 2, 1971 907 art. 2, 1975 1205 art. 2, 1982 138, 1994 258, 263 265, 267. RO 1999 2556 ch. II].
