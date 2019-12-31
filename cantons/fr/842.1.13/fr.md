@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.13/versions/6866/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.13/versions/6869/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant la réduction des primes d'assurance-maladie
 
 (ORP)
 
-du 08.11.2011 (version entrée en vigueur le 01.01.2017)
+du 08.11.2011 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -45,7 +45,7 @@ Arrête:
 
 - a) 36'000 francs pour les personnes seules sans enfant;
 - b) 43'400 francs pour les personnes seules avec un ou plusieurs enfants à charge;
-- c) 58'400 francs pour les couples mariés et les partenaires enregistrés.
+- c) 59'000 francs pour les couples mariés et les partenaires enregistrés.
 
 <sup>2</sup> A ces montants s'ajoutent 14'000 francs par enfant à charge.
 
@@ -164,7 +164,7 @@ Pour l'établissement du calcul du revenu déterminant, la colonne «Dét. taux�
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Etendue de la réduction des primes (art. 6 al. 1) (15 LALAMal)](https://bdlf.fr.ch/api/annex_document_dictionaries/179)
+- [Annexe 1: Etendue de la réduction des primes (art. 6 al. 1) (15 LALAMal)](https://bdlf.fr.ch/api/annex_document_dictionaries/2449)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -190,6 +190,7 @@ Pour l'établissement du calcul du revenu déterminant, la colonne «Dét. taux�
 | 11.10.2016 | Art. 5 | modifié | 01.01.2017 | 2016_129 |
 | 11.10.2016 | Art. 6 | modifié | 01.01.2017 | 2016_129 |
 | 11.10.2016 | Annexe 1 | introduit | 01.01.2017 | 2016_129 |
+| 14.10.2019 | Art. 3 al. 1, c) | modifié | 01.01.2020 | 2019_081 |
 | 28.06.2021 | Art. 3 al. 4 | modifié | 01.01.2017 | 2021_077 |
 | 28.06.2021 | Art. 5 al. 5 | modifié | 01.01.2017 | 2021_077 |
 | 28.06.2021 | Art. 5 al. 6, a) | modifié | 01.01.2017 | 2021_077 |
@@ -203,6 +204,7 @@ Pour l'établissement du calcul du revenu déterminant, la colonne «Dét. taux�
 | Art. 2 | modifié | 27.08.2013 | 01.01.2014 | 2013_067 |
 | Art. 3 | modifié | 04.11.2014 | 01.01.2015 | 2014_083 |
 | Art. 3 | modifié | 11.10.2016 | 01.01.2017 | 2016_129 |
+| Art. 3 al. 1, c) | modifié | 14.10.2019 | 01.01.2020 | 2019_081 |
 | Art. 3 al. 4 | modifié | 28.06.2021 | 01.01.2017 | 2021_077 |
 | Art. 4 | modifié | 27.08.2013 | 01.01.2014 | 2013_067 |
 | Art. 4 | modifié | 04.11.2014 | 01.01.2015 | 2014_083 |
