@@ -3,684 +3,485 @@ jurisdiction: "NW"
 number: "854.1"
 title: "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180849/de"
+version: "2020-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/854.1/versions/938/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32104"
-format: "pdf"
+format: "lexwork"
 ---
 
 854.1
-Gesetz
-über das Gastgewerbe und den Handel mit
-alkoholischen Getränken
-(Gastgewerbegesetz, GGG)17
-vom 28. April 19961
 
-D ie Ak tivbü rger von N idwa ld en ,
-gestützt auf Art. 31 und 32quater der Bundesverfassung2 sowie auf Art.
-50 Abs. 2 der Kantonsverfassung,
-beschliessen:
-I.
-Art. 1
+Gesetz<br>über das Gastgewerbe und den Handel mit alkoholischen Getränken
 
-ALLGEMEINE BESTIMMUNGEN
-Zweck
+(Gastgewerbegesetz, GGG)
 
-Dieses Gesetz regelt zum Schutze der Jugend und der Gesundheit, zur
-Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit sowie
-in Vollziehung des Bundesrechts3 die Ausübung gastgewerblicher Tätigkeiten und den Handel mit alkoholischen Getränken.
-Art. 2
+vom 21.11.2018 (Stand 01.01.2020)
 
-Grundsatz
+Der Landrat von Nidwalden,
 
-1 Das Gastgewerbe und der Handel mit alkoholhaltigen Getränken unterstehen der Aufsicht des Kantons.
-2 Gastgewerbliche Tätigkeiten und der Handel mit alkoholhaltigen Getränken können im Rahmen der gesetzlichen Ordnung frei ausgeübt
-werden; Einschränkungen sind nur zulässig, soweit es der Gesetzeszweck erfordert.
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 41a des Bundesgesetzes vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG)[^1],
 
-Art. 3
+beschliesst:
 
-Zuständigkeiten
-1. Direktion
+# 1 Allgemeine Bestimmungen
 
-1 Die zuständige Direktion ist Aufsichtsbehörde und vollzieht alle dem
-Kanton zufallenden Aufgaben, soweit diese nicht anderen Organen
-übertragen sind.
+###### Art. 1 Zweck
 
-Stand: 1. Februar 2017
+<sup>1</sup> Dieses Gesetz regelt das Gastgewerbe und den Handel mit alkoholischen Getränken zum Schutz der Jugend und der Gesundheit sowie zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
 
-1
+###### Art. 2 Gegenstand
 
-854.1
+<sup>1</sup> Als Gastgewerbe gemäss diesem Gesetz gilt:
 
-Gastgewerbegesetz, GGG
+- 1. die gewerbsmässige Abgabe von Speisen und Getränken zum Konsum an Ort und Stelle;
+- 2. die Abgabe von Getränken und Speisen, wenn damit die Pflicht einer Mitgliedschaft oder die Entrichtung eines Eintrittsgeldes verbunden ist;
+- 3. die gewerbsmässige Beherbergung von Gästen.
 
-Sie ist insbesondere zuständig für die:
-Erteilung und den Entzug von Bewilligungen;
-Anerkennung von Fähigkeitsausweisen und Abschlusszeugnissen
-über gastgewerbliche Berufsausbildung;
-3. Festsetzung und den Bezug der Abgaben;
-4. Anordnung von Massnahmen;
-5. Weisungen über die Gästekontrolle.
-2
+<sup>2</sup> Als Handel mit alkoholischen Getränken gemäss diesem Gesetz gilt der Kleinhandel mit nichtgebrannten alkoholischen Getränken sowie mit gebrannten Wassern.
 
-1.
-2.
+# 2 Gastgewerbe
 
-Art. 4
+## 2.1 Bewilligungspflicht
 
-2. Gemeindebehörde
+###### Art. 3 Bewilligung 1. Grundsatz
 
-Die zuständige Gemeindebehörde vollzieht die Aufgaben, die den Gemeinden übertragen sind; sie ist insbesondere zuständig für die:
-1. Bewilligung von Gelegenheitswirtschaften und die Festlegung der
-Betriebszeiten;
-2. Festsetzung und den Bezug der Abgaben für Gelegenheitswirtschaften;
-3. Festsetzung von Freinächten für das Gemeindegebiet.
-Art. 5
+<sup>1</sup> Tätigkeiten gemäss Art. 2 Abs. 1 Ziff. 1 und 2 sind bewilligungspflichtig.
 
-Bewilligung
-1. Erteilung
+<sup>2</sup> Eine Bewilligung wird erteilt, wenn die persönlichen und betrieblichen Voraussetzungen erfüllt sind.
 
-1 Die Bewilligung wird erteilt, wenn die persönlichen und betrieblichen
-Voraussetzungen erfüllt sind.
-2 Aus wichtigen Gründen können Bewilligungen ausnahmsweise und
-befristet auch bei Fehlen einzelner Voraussetzungen erteilt werden.
+<sup>3</sup> Die Bewilligung kann mit Auflagen und Bedingungen verbunden werden; sie kann befristet werden.
 
-Art. 6
+<sup>4</sup> Die Änderung der Betriebsart, die räumliche Veränderung sowie die örtliche Verlegung sind ebenfalls bewilligungspflichtig.
 
-2. persönliche Geltung
+###### Art. 4 2. persönliche Geltung
 
-1 Die Bewilligung lautet auf die für die Betriebsführung verantwortliche
-Person und ist nicht übertragbar.
-2 Im Falle des Todes der für die Betriebsführung verantwortlichen Person, kann die Weiterführung des Betriebs unter einem verantwortlichen
-Leiter oder einer Leiterin für längstens zwei Jahre bewilligt werden.
+<sup>1</sup> Die Bewilligung lautet auf die für die Betriebsführung verantwortliche Person und ist nicht übertragbar.
 
-Art. 7
+###### Art. 5 3. örtliche Geltung
 
-3. örtliche Geltung
+<sup>1</sup> Die Bewilligung wird für einen bestimmten Betrieb ausgestellt.
 
-Die Bewilligung wird auf einen bestimmten Betrieb ausgestellt. Sie gilt
-nur für die genehmigten Räumlichkeiten und Flächen.
+<sup>2</sup> Sie gilt nur für die genehmigten Räumlichkeiten und Flächen.
 
-2
+###### Art. 6 Ausnahmen von der Bewilligungspflicht
 
-Gastgewerbegesetz, GGG
+<sup>1</sup> Von der Bewilligungspflicht sind ausgenommen:
 
-Art. 8
+- 1. Spitäler und Heime mit sozialem Charakter, soweit Speisen und Getränke nur an einzelne Besucher und nicht an Dritte abgegeben werden;
+- 2. Kindertagesstätten, Kinderheime, Erziehungsinstitute und Internate;
+- 3. Kantinen, soweit Speisen und Getränke nur an einzelne Besucher und nicht an Dritte abgegeben werden;
+- 4. Beherbergungsbetriebe, die ihren Gästen ausschliesslich das Frühstück und alkoholfreie Getränke anbieten;
+- 5. Abgabe von Speisen und alkoholfreien Getränken über die Gasse und im Zustelldienst;
+- 6. Automaten für Speisen und alkoholfreie Getränke;
+- 7. gemeinnützige alkoholfreie Gelegenheitswirtschaften.
 
-854.1
+<sup>2</sup> Auf Gesuch hin können von der Bewilligungspflicht befreit werden:
 
-4. Nebenbestimmungen
+- 1. Lokale von Vereinen, die sich keinem wirtschaftlichen Zweck widmen, soweit Speisen und Getränke nur an Mitglieder abgegeben werden;
+- 2. Begegnungsstätten, insbesondere Gemeinschaftszentren und Jugendtreffpunkte, die sich keinem wirtschaftlichen Zweck widmen;
+- 3. Berghütten.
 
-Die Bewilligung kann zum Schutze der Jugend oder zur Aufrechterhaltung von Ruhe, Ordnung und Sicherheit mit Auflagen und Bedingungen
-verbunden oder ergänzt werden.
-II.
+## 2.2 Bewilligungsarten
 
-GASTGEWERBE
+###### Art. 7 Ordentliche Gastwirtschaft
 
-1.
+<sup>1</sup> Die Bewilligung für eine ordentliche Gastwirtschaft berechtigt, Gäste zu bewirten.
 
-Bewilligungspflicht
+###### Art. 8 Gelegenheitswirtschaft
 
-Art. 9
+<sup>1</sup> Die Bewilligung für eine Gelegenheitswirtschaft berechtigt zum Führen einer vorübergehenden, zeitlich genau begrenzten, einmaligen Gastwirtschaft.
 
-Bewilligungspflicht
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in der Verordnung.
 
-Die gewerbsmässige Abgabe von Speisen und Getränken zum Genuss
-an Ort und Stelle ist bewilligungspflichtig.
-Art. 10
+###### Art. 9 Alkoholausschank
 
-Ausnahmen von der Bewilligungspflicht
+<sup>1</sup> Es werden Bewilligungen für Gastwirtschaften mit und ohne Alkoholausschank ausgestellt.
 
-Von der Bewilligungspflicht sind ausgenommen:
-1. Spitäler, Alters- und Pflegeheime sowie übrige Heime und Anstalten mit sozialem Charakter, soweit Speisen und Getränke nicht an
-Dritte abgegeben werden;
-2. Kinderheime, Erziehungsinstitute und Internate;
-3. Beherbergungsbetriebe, die ihren Gästen ausschliesslich das
-Frühstück und alkoholfreie Getränke abgeben;
-4. Ferien- und Erholungsheime;
-5. Abgabe von Speisen und alkoholfreien Getränken über die Gasse
-und im Zustelldienst;
-6. Automaten für Speisen und alkoholfreie Getränke;
-7. gemeinnützige alkoholfreie Gelegenheitswirtschaften.
-Art. 11
+<sup>2</sup> Die Bewilligung für eine ordentliche Gastwirtschaft mit Alkoholausschank beinhaltet das Recht, den Kleinhandel mit alkoholhaltigen Getränken zu betreiben.
 
-Befreiung von der Bewilligungspflicht
+## 2.3 Bewilligungsvoraussetzungen
 
-Von der Bewilligungspflicht können auf Gesuch hin durch die zuständige
-Direktion befreit werden:
-1. Lokale von Vereinen, die sich keinen wirtschaftlichen Zwecken
-widmen, soweit Speisen und Getränke nur an Mitglieder abgegeben werden;
-2. Personal- und Schulkantinen, soweit Speisen und Getränke nur an
-einzelne Besucher und nicht an Dritte abgegeben werden;
-3. Berghütten;
-4. Begegnungsstätten, wie Gemeinschaftszentren, Jugendtreffpunkte
-und dergleichen, die sich keinem wirtschaftlichen Zweck widmen.
-Stand: 1. Februar 2017
+###### Art. 10 Persönliche Voraussetzungen 1. Grundsatz
 
-3
+<sup>1</sup> Bewilligungen werden nur an Personen erteilt, die:
 
-854.1
-2.
+- 1. handlungsfähig sind;
+- 2. über hinreichende Fachkenntnisse verfügen; und
+- 3. Gewähr für eine einwandfreie Führung des Betriebes bieten.
 
-Gastgewerbegesetz, GGG
+###### Art. 11 2. hinreichende Fachkenntnisse
 
-Bewilligungsarten
+<sup>1</sup> Die gesuchstellende Person hat hinreichende Fachkenntnisse nachzuweisen durch:
 
-Art. 12
+- 1. ein Diplom einer anerkannten gastgewerblichen Fachschule;
+- 2. einen anerkannten Fähigkeitsausweis als Wirtin oder Wirt; oder
+- 3. einen eidgenössischen Fähigkeitsausweis über eine vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) anerkannte Berufslehre im Bereich Gastwirtschaft, Hauswirtschaft oder Nahrung und Getränke.
 
-Ordentliche Gastwirtschaft
+<sup>2</sup> Die Direktion bezeichnet die Fähigkeitsausweise und Diplome, die zur Leitung eines Gastgewerbebetriebes berechtigen.
 
-Die Bewilligung für eine ordentliche Gastwirtschaft berechtigt, Gäste zu
-bewirten.
-Art. 13
+<sup>3</sup> Für die folgenden der Bewilligungspflicht unterstehenden Gastwirtschaftsbetriebe entfällt der Nachweis der hinreichenden Fachkenntnisse:
 
-Gelegenheitswirtschaft
+- 1. Spital- und Heimrestaurants, die gegen aussen nicht als Gastwirtschaftsbetrieb in Erscheinung treten und keine Werbung betreiben;
+- 2. Kantinen, die gegen aussen nicht als Gastwirtschaftsbetrieb in Erscheinung treten und keine Werbung betreiben;
+- 3. Kioskwirtschaften und Take-Aways mit bis zu sechs Sitz- oder Stehplätzen;
+- 4. Jugendherbergen für deren Gastwirtschaftsbetrieb, sofern dieser nur den beherbergten Gästen zur Verfügung steht;
+- 5. Alpwirtschaften;
+- 6. ordentliche Gastwirtschaften, die nur bei besonderen Anlässen oder Veranstaltungen geöffnet sind, insbesondere Sportplatzwirtschaften, Theater- und Kinowirtschaften, Schützenstuben, Gastwirtschaften in gemeindeeigenen Räumlichkeiten, Bewirtung in Verkehrsmitteln;
+- 7. Gelegenheitswirtschaften.
 
-Die Bewilligung für eine Gelegenheitswirtschaft berechtigt zum Führen
-einer vorübergehenden, zeitlich genau begrenzten, einmaligen Gastwirtschaft.
-Art. 14
+###### Art. 12 3. einwandfreie Führung
 
-Alkoholausschank
+<sup>1</sup> Die Bewilligung ist zu verweigern, wenn die gesuchstellende Person keine Gewähr für die einwandfreie Führung bietet, insbesondere wenn die gesuchstellende Person:
 
-1 Es werden Bewilligungen für Gastwirtschaften mit und ohne Alkoholausschank ausgestellt.
-2 Die Bewilligung für eine ordentliche Gastwirtschaft mit Alkoholausschank beinhaltet zudem das Recht, den Handel mit alkoholhaltigen
-Getränken zu betreiben.
+- 1. in den letzten zwei Jahren nicht geringfügig gegen eine der folgenden Gesetzgebungen verstossen hat:
+- a. Gastgewerbegesetzgebung[^2];
+- b. Lebensmittelgesetzgebung und Hygiene[^3];
+- c. Suchtprävention (einschliesslich Alkoholgesetzgebung, Betäubungsmittelgesetzgebung sowie Glücksspiel und Automaten);
+- d. Arbeits- und Ausländerrecht[^4];
+- e. Lärmschutzbestimmungen[^5];
+- f. Sozialversicherungsrecht[^6];
+- g. Feuerschutz[^7];
+- 2. nicht über einen unbescholtenen Leumund verfügt.
 
-3.
+###### Art. 13 Betriebliche Voraussetzungen 1. Grundsatz
 
-Bewilligungsvoraussetzungen
+<sup>1</sup> Räume, Plätze und Einrichtungen von Gastwirtschaftsbetrieben müssen hygienisch einwandfrei, betriebssicher, kontrollierbar und so beschaffen sein, dass Personen gegen Lärm und andere übermässige Einwirkungen geschützt sind. Sie müssen insbesondere den bau-, feuer- und lebensmittelpolizeilichen sowie den arbeitsrechtlichen Vorschriften entsprechen.
 
-Art. 15
+<sup>2</sup> Gastwirtschaftsbetriebe müssen Toiletten anbieten.
 
-Persönliche Voraussetzungen
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung; er kann Normen anerkannter Fachverbände verbindlich erklären.
 
-1 Bewilligungen können nur an Personen erteilt werden, die handlungsfähig sind und Gewähr für eine einwandfreie Führung der Gastwirtschaft
-bieten.
-2 Gewähr für eine einwandfreie Führung der Gastwirtschaft bietet insbesondere, wer:
-1. über hinreichende Fachkenntnisse zur Führung einer Gastwirtschaft verfügt;
-2. in den letzten zwei Jahren nicht wiederholt oder in schwerwiegender Weise Vorschriften der Gesundheits-, der Lebensmittel-, der
-Fremden-, der Wirtschaftspolizei, des Arbeitsamtes, des Arbeitsrechts oder der Betäubungsmittelgesetzgebung verletzt hat.
-3 Hinreichende Fachkenntnis kann namentlich nachgewiesen werden
-durch:
-1. ein Diplom einer anerkannten höheren gastgewerblichen Fachschule;
-2. einen anerkannten Fähigkeitsausweis als Wirt;
+###### Art. 14 2. Plangenehmigungsverfahren
 
-4
+<sup>1</sup> Pläne für neue Betriebe sowie für wesentliche Erweiterungen oder Umbauten eines bestehenden Betriebes, insbesondere, wenn Küchen-, Buffet- oder WC-Anlagen neu erstellt oder abgeändert werden, sind mit den erforderlichen Unterlagen beim Amt zur Genehmigung einzureichen.
 
-Gastgewerbegesetz, GGG
+<sup>2</sup> Das Amt überprüft die Pläne auf Übereinstimmung mit den Vorschriften der Gastgewerbegesetzgebung.
 
-3.
+## 2.4 Entzug und Erlöschen der Bewilligung
 
-854.1
+###### Art. 15 Entzug
 
-einen eidgenössischen Fähigkeitsausweis über eine vom Bundesamt für Industrie, Gewerbe und Arbeit anerkannte Berufslehre in
-den Bereichen Gastwirtschaft/Hauswirtschaft oder Nahrung/Getränke und wenigstens drei Jahre Berufserfahrung in einem Gastgewerbebetrieb.
+<sup>1</sup> Die Bewilligung ist zu entziehen, wenn:
 
-4 Über hinreichende Fachkenntnis weist sich aus, soweit sie oder er
-während der letzten fünf Jahre als Stellvertreterin oder Stellvertreter der
-Bewilligungsinhaberin oder des Bewilligungsinhabers im Betrieb gearbeitet hat und keinem anderen Haupterwerb nachgegangen ist:
-1. die überlebende Ehegattin beziehungsweise der überlebende Ehegatte;
-2. die überlebende Partnerin beziehungsweise der überlebende Partner aus eingetragener Partnerschaft;
-3. die Ehegattin beziehungsweise der Ehegatte oder die Partnerin
-beziehungsweise der Partner aus eingetragener Partnerschaft,
-wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber vollinvalid geworden ist.15
+- 1. die Bewilligungsinhaberin oder der Bewilligungsinhaber die persönlichen Voraussetzungen nicht mehr erfüllt; oder
+- 2. die betrieblichen Voraussetzungen nicht mehr gegeben sind und die notwendigen Verbesserungen des Betriebes oder seiner Einrichtungen trotz schriftlicher Mahnung nicht binnen der angesetzten Frist durchgeführt werden.
 
-Art. 16
+<sup>2</sup> In geringfügigen Fällen kann eine Verwarnung ausgesprochen werden.
 
-Gastwirtschaftsbetriebe ohne Fähigkeitsausweis
+###### Art. 16 Erlöschen
 
-Für die folgenden der Bewilligungspflicht unterstehenden Gastwirtschaftsbetriebe entfällt der Nachweis der Fachkenntnisse im Sinne von
-Art. 15 Abs. 2 und 3:
-1. Spital- und Heimrestaurants, die gegen aussen nicht als Gastwirtschaftsbetrieb in Erscheinung treten und keine Werbung betreiben;
-2. Personal- und Schulkantinen, die gegen aussen nicht als Gastwirtschaftsbetrieb in Erscheinung treten und keine Werbung betreiben;
-3. Kioskwirtschaften und Imbissstuben mit nicht mehr als 20 Sitzoder Stehplätzen;
-4. Jugendherbergen für deren Gastwirtschaftsbetrieb, sofern dieser
-nur den beherbergten Gästen zur Verfügung steht;
-5. ordentliche Gastwirtschaften, die nur bei besonderen Anlässen
-oder Veranstaltungen geöffnet sind, insbesondere Sportplatzwirtschaften, Theater- und Kinowirtschaften, Schützenstuben, Gastwirtschaften in gemeindeeigenen Räumlichkeiten, Bewirtung in
-Verkehrsmitteln;
-6. Gelegenheitswirtschaften.
-Art. 17
+<sup>1</sup> Die Bewilligung erlischt, wenn:
 
-Betriebliche Voraussetzungen
+- 1. die Bewilligungsinhaberin oder der Bewilligungsinhaber darauf verzichtet;
+- 2. die Bewilligungsinhaberin oder der Bewilligungsinhaber stirbt; in diesem Fall kann die Weiterführung des Betriebs unter einer verantwortlichen Leiterin oder einem verantwortlichen Leiter für längstens ein Jahr provisorisch bewilligt werden; oder
+- 3. die Bewilligungsabgaben trotz Mahnung nicht fristgerecht bezahlt werden.
 
-1 Räume, Plätze und Einrichtungen von Gastwirtschaftsbetrieben müssen hygienisch einwandfrei, betriebssicher, kontrollierbar und so be-
+## 2.5 Betriebszeiten
 
-Stand: 1. Februar 2017
+###### Art. 17 Schliessungszeit
 
-5
+<sup>1</sup> Gastwirtschaften sind von 0.30 Uhr bis 5.00 Uhr geschlossen zu halten.
 
-854.1
+<sup>2</sup> Die Schliessungszeit gilt nicht für die beherbergten Gäste.
 
-Gastgewerbegesetz, GGG
+<sup>3</sup> Bei ordentlichen Gastwirtschaften, die aufgrund ihres Betriebes nur zu begrenzten Zeiten geöffnet sind, werden die Öffnungszeiten individuell bei der Erteilung der Bewilligung festgelegt.
 
-schaffen sein, dass die Nachbarn gegen Lärm und andere übermässige
-Einwirkungen geschützt sind. Sie müssen insbesondere den bau-, feuer- und lebensmittelpolizeilichen Vorschriften entsprechen.
-2 Der Landrat erlässt in der Vollziehungsverordnung ergänzende Bestimmungen zu den kantonalen und eidgenössischen Vorschriften.
+###### Art. 18 Ausnahmen 1. dauernde
 
-4.
+<sup>1</sup> Dauernde Ausnahmen von der Schliessungszeit werden bewilligt, wenn es die Lage und Art des Betriebs zulassen und die Nachtruhe, die öffentliche Ordnung und Sicherheit nicht beeinträchtigt werden sowie der Jugendschutz gewährleistet ist.
 
-Entzug und Erlöschen von Bewilligungen
+###### Art. 19 2. vorübergehende
 
-Art. 18
+<sup>1</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber oder die gemeldete verantwortliche Person kann in Einzelfällen bis zum Beginn der Schliessungszeit bei der Kantonspolizei um eine Verlängerung der Öffnungszeit nachsuchen.
 
-Entzug
+<sup>2</sup> Die Kantonspolizei meldet dem Amt und der Gemeinde regelmässig die erteilten Verlängerungen.
 
-Bewilligungen sind zu entziehen, wenn:
-der Inhaber oder die Inhaberin wiederholt wegen Zuwiderhandlung
-gegen die Bestimmungen des Gastwirtschaftsgesetzes oder die
-Lebensmittelgesetzgebung4 bestraft worden ist;
-2. die persönlichen Voraussetzungen nicht mehr erfüllt werden und
-keine Gewähr für eine ordentliche und fachgemässe Führung des
-Gastwirtschaftsbetriebs mehr besteht;
-3. die betrieblichen Voraussetzungen nicht mehr gegeben sind und
-die notwendigen Verbesserungen des Betriebes oder seiner Einrichtungen trotz schriftlicher Mahnung nicht binnen der angesetzten
-Frist durchgeführt werden.
-1
+<sup>3</sup> Der Regierungsrat legt die Höchstanzahl der Ausnahmebewilligungen je Betrieb und Jahr in einer Verordnung fest.
 
-1.
+###### Art. 20 Freinacht
 
-2 Vor dem Entzug ist der Bewilligungsinhaber beziehungsweise die
-Bewilligungsinhaberin anzuhören.
-3 In leichten Fällen kann durch die Bewilligungsbehörde eine Verwarnung ausgesprochen werden.
+<sup>1</sup> Die Schliessungszeit ist für das Kantonsgebiet aufgehoben am:
 
-Art. 19
+- 1. 1. August;
+- 2. Tag der kantonalen und eidgenössischen Wahlen;
+- 3. Samstag vor dem Schmutzigen Donnerstag, Schmutzigen Donnerstag, Fasnachtssamstag, Fasnachtsmontag und ‑dienstag;
+- 4. Silvester.
 
-Erlöschen
+<sup>2</sup> Für das Gemeindegebiet ist die Schliessungszeit aufgehoben:
 
-Die Bewilligung erlischt, wenn:
-1. der Bewilligungsinhaber oder die Bewilligungsinhaberin darauf
-verzichtet oder, unter Vorbehalt von Art. 6 Abs. 2, stirbt;
-2. die Abgabe trotz Mahnung nicht bezahlt wird;
-3. der Betrieb aufgegeben wird.
-5.
+- 1. nach den Gemeindeversammlungen;
+- 2. am Tag der Wahl des Gemeinderates und des Schulrates;
+- 3. am Tag des Kirchweih- oder Kapellweihfestes;
+- 4. an Älplerchilbitagen.
 
-Betriebszeiten
+## 2.6 Betriebsführung
 
-Art. 20
+###### Art. 21 Grundsatz
 
-6
+<sup>1</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber sind für die Aufrechterhaltung der Sicherheit, der Ordnung und guten Sitte im Betrieb und dessen unmittelbarer Umgebung persönlich vor Ort verantwortlich.
 
-Schliessungszeit
+<sup>2</sup> Personen, die der Aufforderung der Bewilligungsinhaberin oder des Bewilligungsinhabers und des Personals zur Einhaltung von Ruhe, Ordnung und Anstand nicht Folge leisten, können weggewiesen werden. In begründeten Fällen kann die Hilfe der Polizei in Anspruch genommen werden.
 
-1
+<sup>3</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber hat für die Zeit der persönlichen Abwesenheit eine verantwortliche Person mit der Stellvertretung zu beauftragen. Diese ist bei einer länger als 5 Wochen dauernden Abwesenheit dem Amt zu melden; ihr obliegen die gleichen Rechte und Pflichten.
 
-Gastwirtschaften sind von 0.30 Uhr bis 05.00 Uhr geschlossen zu halten.
+###### Art. 22 Mehrere Betriebe
 
-2
+<sup>1</sup> Eine verantwortliche Person kann mehrere ordentliche Gastwirtschaften gemäss Art. 7 führen.
 
-Die Schliessungszeit gilt nicht für die beherbergten Gäste.
+<sup>2</sup> Für jede Gastwirtschaft ist eine Stellvertretung einzusetzen. Diese ist dem Amt zu melden.
 
-Gastgewerbegesetz, GGG
+###### Art. 23 Kontrolle
 
-Art. 21
+<sup>1</sup> Die Kontrollorgane sind jederzeit befugt, alle Betriebsräume zu kontrollieren.
 
-854.1
+<sup>2</sup> Die Kontrollen dürfen weder verhindert noch erschwert werden.
 
-Begrenzte Öffnungszeit
+<sup>3</sup> Die Kontrollorgane informieren sich gegenseitig über nicht geringfügige Verstösse gegen die Gastgewerbe[^8]- und Lebensmittelgesetzgebung[^9].
 
-Bei ordentlichen Gastwirtschaften, die aufgrund ihres Betriebes nur zu
-begrenzten Zeiten geöffnet sind, werden die Öffnungszeiten individuell
-bei der Erteilung der Bewilligung festgelegt.
-Art. 22
+###### Art. 24 Preisanschrift
 
-Ausnahmen
-1. dauernde
+<sup>1</sup> Art und Endpreise der Speisen und Getränke und anderer Leistungen sind den Gästen in geeigneter Weise bekanntzugeben.
 
-Dauernde Ausnahmen von der Schliessungszeit werden bewilligt, wenn
-die Nachtruhe, die öffentliche Ordnung und Sicherheit nicht beeinträchtigt werden und der Jugendschutz gewährleistet ist. Die zuständige Direktion prüft dabei insbesondere die Betriebsführung, die örtliche Lage
-sowie Art und Umfang des Betriebes.
-Art. 23
+###### Art. 25 Jugendschutz
 
-2. vorübergehende
+<sup>1</sup> Jugendliche unter 12 Jahren dürfen nur in Begleitung von Erwachsenen oder mit Bewilligung der Eltern in Gastwirtschaften geduldet werden.
 
-Für besondere Anlässe kann die zuständige Direktion bei berechtigtem
-Interesse Ausnahmen von der Schliessungszeit bewilligen.
-Art. 24
+<sup>2</sup> Jugendliche unter 16 Jahren, die nicht von Erwachsenen begleitet sind, dürfen in den Gastwirtschaften nach 22.00 Uhr nicht geduldet werden.
 
-Freinacht
+<sup>3</sup> Jugendlichen unter 18 Jahren ist der Zutritt zu Tanzdarbietungen mit Stripteasevorführungen oder ähnlichem zu verweigern.
 
-Der Landrat bezeichnet in der Vollziehungsverordnung5 diejenigen Tage, an denen die Schliessungszeit für das ganze Kantonsgebiet oder
-die jeweiligen Gemeindegebiete aufgehoben ist.
-6.
+###### Art. 26 Alkoholfreie Getränke
 
-Betriebsführung
+<sup>1</sup> In gastgewerblichen Betrieben mit Alkoholausschank sind mindestens drei alkoholfreie Getränke günstiger anzubieten, als das billigste alkoholhaltige Getränk in der gleichen Menge.
 
-Art. 25
+###### Art. 27 Alkoholabgabeverbot
 
-Grundsatz
+<sup>1</sup> Die Abgabe von alkoholhaltigen Getränken an offensichtlich Betrunkene oder offensichtlich unter Drogen stehende Personen sowie an Jugendliche unter 16 Jahren ist verboten.
 
-1 Die Betriebsführung ist für die Aufrechterhaltung von Ordnung und
-guter Sitte im Betrieb verantwortlich. Die nach der Art des Betriebs der
-Betriebsführung obliegenden Pflichten sind persönlich zu erfüllen.
-2 Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat für die
-Zeit der persönlichen Abwesenheit eine verantwortliche Person mit der
-Stellvertretung zu beauftragen. Dieser obliegen die gleichen Pflichten.
+<sup>2</sup> Die Abgabe gebrannter Wasser oder verdünnter alkoholhaltiger Getränke auf der Basis von gebrannten Wassern ist an Jugendliche unter 18 Jahren verboten.
 
-Art. 26
+<sup>3</sup> Das Abgabeverbot für gebrannte Wasser auf allgemein zugänglichen Strassen und Plätzen gemäss Art. 41 Abs. 1 lit. b des Alkoholgesetzes[^10] gilt nicht, wenn dieses durch die Bewilligung für den Umschwung des Gastgewerbebetriebes aufgehoben wird.
 
-Aufsicht
+###### Art. 28 Animierverbot
 
-Den Kontrollorganen ist jederzeit Zugang zu allen Betriebsräumen zu
-gewähren. Sie sind bei der Erfüllung ihrer Aufgaben zu unterstützen.
+<sup>1</sup> Gästen und Angestellten dürfen keine alkoholhaltigen Getränke aufgedrängt werden.
 
-Stand: 1. Februar 2017
+## 2.7 Beherbergung von Gästen
 
-7
+###### Art. 29 Meldepflicht
 
-854.1
-Art. 27
+<sup>1</sup> Wer gewerbsmässig Gäste beherbergt sowie die Inhaberin und der Inhaber von Campingplätzen und Ferienwohnungen, hat von jedem Gast bei dessen Ankunft einen amtlichen Meldeschein ausfüllen zu lassen.
 
-Gastgewerbegesetz, GGG
+<sup>2</sup> Der Gast ist zur wahrheitsgetreuen Ausfüllung des Meldescheines verpflichtet. Die Betriebsführung hat die Angaben des Gastes mit dem Pass oder einem Personalausweis zu überprüfen.
 
-Konsumentenschutz
+<sup>3</sup> Das Meldeverfahren erfolgt nach Richtlinien der Direktion. Sie kann die Kantonspolizei beiziehen.
 
-Art und Preise der Speisen und Getränke und anderer Leistungen sind
-den Gästen in geeigneter Weise bekanntzugeben.
-Art. 28
+# 3 Handel mit alkoholischen Getränken
 
-Alkoholfreie Getränke
+###### Art. 30 Bewilligungspflicht
 
-Alkoholführende Gastwirtschaften haben eine Auswahl alkoholfreier
-Getränke nicht teurer anzubieten, als das billigste alkoholhaltige Getränk in der gleichen Menge.
-Art. 29
+<sup>1</sup> Der Kleinhandel mit gebrannten Wassern sowie alkoholischen Getränken ist bewilligungspflichtig.
 
-Jugendschutz
+###### Art. 31 Bewilligungsinhalt
 
-1 Jugendliche unter 16 Jahren, die nicht von Erwachsenen begleitet sind,
-dürfen in den Gastwirtschaften nach 22.00 Uhr nicht geduldet werden.
-2 Jugendliche unter 12 Jahren dürfen nur in Begleitung von Erwachsenen oder mit Bewilligung der Eltern in Gastwirtschaften geduldet werden.
+<sup>1</sup> Die Bewilligung berechtigt zum Verkauf von alkoholhaltigen Getränken an Endverbraucher.
 
-Art. 30
+<sup>2</sup> Für vorübergehende Betriebe, insbesondere bei Messen und Ausstellungen, können befristete Bewilligungen erteilt werden.
 
-Alkoholabgabeverbot
+###### Art. 32 Bewilligungsvoraussetzungen
 
-Die Abgabe von alkoholhaltigen Getränken an offensichtlich Betrunkene oder offensichtlich unter anderen Drogen stehenden Personen
-sowie an Jugendliche unter 16 Jahren und die Abgabe gebrannter Wasser an Jugendliche unter 18 Jahren ist verboten.
-1
+<sup>1</sup> Bewilligungen können nur an Personen erteilt werden, die handlungsfähig sind und in den letzten zwei Jahren nicht oder nur geringfügig gegen die Vorschriften der Gesundheits-[^11], der Lebensmittel-[^12], der Gastgewerbe-[^13] oder der Betäubungsmittelgesetzgebung[^14] verstossen haben.
 
-2 Werden alkoholhaltige Getränke an offensichtlich Betrunkene oder
-offensichtlich unter anderen Drogen stehenden Personen abgegeben,
-sind daraus entstandene Forderungen nicht klagbar.
-3 Das Abgabeverbot für gebrannte Wasser auf allgemein zugänglichen
-Strassen und Plätzen gemäss Art. 41 Absatz 1 Buchstabe b) des Alkoholgesetzes6 gilt nicht, wenn dieses durch die Bewilligung für den Umschwung des Gastgewerbebetriebes aufgehoben wird.
+<sup>2</sup> Die gesuchstellenden Personen müssen sich darüber ausweisen, dass sie für Verkauf und Lagerung über Räumlichkeiten verfügen, die den lebensmittelpolizeilichen Anforderungen entsprechen.
 
-Art. 31
+###### Art. 33 Alkoholabgabeverbot
 
-Wegweisung von Gästen
+<sup>1</sup> Die Abgabe alkoholhaltiger Getränke zum Konsum in den Verkaufslokalen ist verboten.
 
-1 Gäste, die den geordneten Gastbetrieb stören oder durch ihr Benehmen andere Gäste belästigen, können durch die Betriebsführung weggewiesen werden.
-2 Sind die Betriebsführung und die im Betrieb mitarbeitenden Personen
-ausserstande, die Wegweisung oder Einhaltung der Schliessungszeit
-durchzusetzen, haben sie Anspruch auf die Hilfe der Polizei.
+<sup>2</sup> Davon ausgenommen sind:
 
-8
+- 1. Degustationen nicht gebrannter alkoholhaltiger Getränke;
+- 2. entgeltliche Degustationen gebrannter alkoholhaltiger Getränke.
 
-Gastgewerbegesetz, GGG
+<sup>3</sup> Degustationsveranstaltungen sind dem Amt zu melden.
 
-Art. 32
+<sup>4</sup> Der Verkauf alkoholhaltiger Getränke mittels öffentlich zugänglicher Automaten ist verboten.
 
-854.1
+###### Art. 34 Verkaufsbeschränkungen 1. Grundsatz
 
-Emissionen
+<sup>1</sup> Der Verkauf alkoholhaltiger Getränke an offensichtlich Betrunkene oder offensichtlich unter Drogen stehende Personen ist verboten.
 
-Für Gastwirtschaften, die wegen Lärm oder Unfug wiederholt Anlass
-zum Einschreiten gegeben haben, können betriebliche Auflagen angeordnet werden.
-7.
+###### Art. 35 2. Jugendschutz
 
-Beherbergung von Gästen
+<sup>1</sup> Der Verkauf alkoholhaltiger Getränke an Jugendliche unter 16 Jahren ist verboten.
 
-Art. 33
+<sup>2</sup> Der Verkauf gebrannter Wasser oder verdünnter alkoholhaltiger Getränke auf der Basis von gebrannten Wassern ist an Jugendliche unter 18 Jahren verboten.
 
-Meldepflicht
+###### Art. 36 Entzug und Erlöschen der Bewilligung
 
-1 Wer gewerbsmässig Gäste beherbergt sowie die Inhaber von Campingplätzen und Ferienwohnungen, haben von jedem Gast bei dessen
-Ankunft einen amtlichen Meldeschein ausfüllen zu lassen.
-2 Der Gast ist zur wahrheitsgetreuen Ausfüllung des Meldescheines
-verpflichtet. Die Betriebsführung hat die Angaben des Gastes mit dem
-Pass oder einem Personalausweis zu überprüfen.
-3 Das Meldeverfahren erfolgt nach Weisungen der zuständigen Direktion.
+<sup>1</sup> Für den Entzug und das Erlöschen von Bewilligungen sowie für das Verfahren sind die Bestimmungen über das Gastgewerbe sinngemäss anwendbar.
 
-III.
+# 4 Abgaben und Gebühren
 
-HANDEL MIT ALKOHOLISCHEN GETRÄNKEN
+###### Art. 37 Gastwirtschaften sowie Handelsbetriebe für den Verkauf alkoholischer Getränke 1. Abgabepflicht
 
-Art. 34
+<sup>1</sup> Gastwirtschaften sowie Handelsbetriebe für den Verkauf alkoholischer Getränke müssen bei der Erteilung der Bewilligung für den Ausschank und den Verkauf alkoholischer Getränke eine einmalige Abgabe entrichten.
 
-Bewilligungspflicht
+###### Art. 38 2. Bemessung
 
-Der Kleinhandel mit gebrannten Wassern sowie der Klein- und Mittelhandel mit alkoholischen Getränken ist bewilligungspflichtig.
-Art. 35
+<sup>1</sup> Für die Abgabe gelten folgende Rahmentarife:
 
-Bewilligungsbefugnis
+- 1. für ordentliche Gastwirtschaften: Fr. 200.– bis Fr. 2'000.–;
+- 2. für ordentliche Gastwirtschaften mit dauernden Ausnahmen von der Schliessungszeit: Fr. 200.– bis Fr. 4'000.–;
+- 3. für den Handel mit nicht gebrannten alkoholischen Getränken: Fr. 200.– bis Fr. 500.–;
+- 4. für den Handel mit gebrannten und nicht gebrannten alkoholischen Getränken: Fr. 200.– bis Fr. 1'000.–.
 
-1 Die Bewilligung berechtigt zum Verkauf von alkoholhaltigen Getränken an Endverbraucher.
-2 Für vorübergehende Betriebe, insbesondere bei Messen und Ausstellungen, können befristete Bewilligungen erteilt werden.
+<sup>2</sup> Bei der Festsetzung für den einzelnen Betrieb sind insbesondere die Art, die Grösse und die Betriebszeiten zu berücksichtigen. Der Regierungsrat regelt die Einzelheiten der Bemessung in einer Verordnung; die Direktion erlässt Richtlinien zur Berechnung der Anzahl Sitzplätze.
 
-Art. 36
+<sup>3</sup> Das Amt kann die für die Einschätzung notwendigen Unterlagen von den Bewilligungsinhaberinnen und ‑inhabern einfordern.
 
-Bewilligungsvoraussetzungen
+<sup>4</sup> Werden diesem Gesetz unterstellte Tätigkeiten ohne die erforderliche Bewilligung ausgeübt, wird die entsprechende Abgabe nachträglich erhoben.
 
-1 Bewilligungen können nur an Personen erteilt werden, die handlungsfähig sind und in den letzten zwei Jahren nicht wiederholt oder in
-schwerwiegender Weise Vorschriften der Gesundheits-7, der Lebensmittel-5, der Wirtschaftspolizei8 oder der Betäubungsmittelgesetzgebung9
-verletzt haben.
+###### Art. 39 3. Veränderung des Betriebs
 
-Stand: 1. Februar 2017
+<sup>1</sup> Bei einem Wechsel der Bewilligungsinhaberin oder des Bewilligungsinhabers ist eine neue Bewilligung zu erteilen.
 
-9
+<sup>2</sup> Falls ein Betrieb vergrössert wird, ist die Differenz der Abgaben für den bestehenden zum neuem Betrieb geschuldet.
 
-854.1
+###### Art. 40 Gelegenheitswirtschaften
 
-Gastgewerbegesetz, GGG
+<sup>1</sup> Gelegenheitswirtschaften mit Alkoholausschank sind abgabepflichtig.
 
-2 Die Gesuchsteller müssen sich darüber ausweisen, dass sie über
-Räumlichkeiten verfügen, die den lebensmittelpolizeilichen Anforderungen entsprechen.
+<sup>2</sup> Die Abgabe beträgt Fr. 50.– bis Fr. 400.– und fällt den Gemeinden zu. Sie wird nach Grösse und Dauer der Gelegenheitswirtschaft festgelegt.
 
-Art. 37
+<sup>3</sup> Wird die Gelegenheitswirtschaft anlässlich einer Veranstaltung mit gemeinnützigem Charakter betrieben, kann die Abgabe ganz oder teilweise erlassen werden.
 
-Verbot der Alkoholabgabe
+###### Art. 41 Gebühren
 
-Die Abgabe alkoholhaltiger Getränke zum Genuss in den Verkaufslokalen ist verboten. Davon ausgenommen ist die unentgeltliche Degustation nicht gebrannter alkoholhaltiger Getränke.
-Art. 38
+<sup>1</sup> Die Verfahrensgebühren richten sich nach der Gebührengesetzgebung[^15].
 
-Verbot des Alkoholverkaufs
+# 5 Organisation
 
-1 Der Verkauf von alkoholhaltigen Getränken an offensichtlich Betrunkene oder an offensichtlich unter anderen Drogen stehende Personen
-sowie an Jugendliche unter 16 Jahren und der Verkauf gebrannter
-Wasser an Jugendliche unter 18 Jahren ist verboten.
-2 Der Verkauf alkoholhaltiger Getränke mittels öffentlich zugänglicher
-Automaten ist verboten.
+###### Art. 42 Direktion
 
-Art. 39
+<sup>1</sup> Die Direktion ist die Aufsichtsbehörde.
 
-Entzug und Erlöschen der Bewilligung
+<sup>2</sup> Sie ist zuständig für:
 
-Für den Entzug und das Erlöschen von Bewilligungen sowie für das
-Verfahren sind die entsprechenden Bestimmungen über das Gastgewerbe anwendbar.
-IV.
+- 1. die Bezeichnung und Anerkennung von Fähigkeitsausweisen und Abschlusszeugnissen über die gastgewerbliche Berufsausbildung;
+- 2. den Erlass von Richtlinien über die Gästekontrolle und die Berechnung der Anzahl Sitz- und Stehplätze.
 
-ABGABEN
+###### Art. 43 Amt
 
-Art. 40
+<sup>1</sup> Das Amt vollzieht alle dem Kanton zufallenden Aufgaben, soweit diese nicht anderen Instanzen übertragen sind.
 
-Abgabepflicht
+<sup>2</sup> Es ist insbesondere zuständig für:
 
-Ordentliche Gastwirtschaften sowie Handelsbetriebe für den Verkauf
-von alkoholischen Getränken müssen bei der Erteilung der Bewilligung
-für den Ausschank und den Verkauf von alkoholischen Getränken eine
-einmalige Abgabe entrichten.17
-Art. 41
+- 1. die Erteilung und den Entzug von Bewilligungen;
+- 2. die Festsetzung und den Bezug der Abgaben;
+- 3. die Anordnung von Massnahmen.
 
-Bemessung
+###### Art. 44 Gemeinden
 
-1 Die Abgabe beträgt zwischen Fr. 200.- und Fr. 4 000.-. Sie wird nach
-Art und Bedeutung des Betriebs festgelegt. Bei der Festsetzung für den
-einzelnen Betrieb sind insbesondere Lage und Grösse sowie die Betriebszeiten zu berücksichtigen.17
-2 Die für die richtige Einschätzung notwendigen Unterlagen können
-von den Bewilligungsinhabern eingefordert werden.
+<sup>1</sup> Die Gemeinden vollziehen die ihnen übertragenen Aufgaben; sie sind insbesondere zuständig für:
 
-10
+- 1. die Bewilligung von Gelegenheitswirtschaften und die Festlegung der Betriebszeiten;
+- 2. die Festsetzung und den Bezug der Abgaben für Gelegenheitswirtschaften.
 
-Gastgewerbegesetz, GGG
+# 6 Rechtsschutz und Strafbestimmungen
 
-854.1
+###### Art. 45 Rechtsmittel
 
-3 Werden diesem Gesetz unterstellte Tätigkeiten ohne die erforderlichen Bewilligungen ausgeübt, werden die entsprechenden Abgaben
-nachträglich erhoben.
+<sup>1</sup> Beschwerden gegen die Bewilligung einer Gelegenheitswirtschaft haben keine aufschiebende Wirkung.
 
-Art. 42
+<sup>2</sup> Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz[^16].
 
-…17
+###### Art. 46 Strafen
 
-Art. 43
+<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes und gestützt darauf erlassene Ausführungsbestimmungen oder Verfügungen werden mit Busse bis 5'000 Franken bestraft.
 
-…17
+<sup>2</sup> Strafbar macht sich insbesondere:
 
-Art. 44
+- 1. wer als verantwortliche Person eine gastgewerbliche Tätigkeit oder den Handel mit alkoholischen Getränken ohne Bewilligung ausübt;
+- 2. wer als verantwortliche Person die mit der Bewilligung verbundenen Pflichten oder die gesetzlichen Anforderungen an die Betriebsführung verletzt;
+- 3. wer als Gast den Anordnungen der verantwortlichen Person zur Einhaltung von Ruhe, Ordnung und guter Sitte keine Folge leistet.
 
-Gelegenheitswirtschaften
+<sup>3</sup> Wer als verantwortliche Person die Bestimmungen betreffend die Betriebszeiten verletzt, wird mit einer Busse von Fr. 50.– bis Fr. 500.– bestraft; in geringfügigen Fällen kann auf Strafe verzichtet werden.
 
-1 Gelegenheitswirtschaften mit Alkoholausschank müssen eine Abgabe entrichten.
-2 Die Abgabe beträgt zwischen Fr. 50.- und Fr. 400.- und fällt den Gemeinden zu. Wird die Gelegenheitswirtschaft anlässlich einer Veranstaltung mit gemeinnützigem Charakter betrieben, kann die Abgabe ganz
-oder teilweise erlassen werden.
+<sup>4</sup> Die Strafverfolgung verjährt nach fünf Jahren seit der letzten strafbaren Handlung.
 
-Art. 45
+###### Art. 47 Anzeigepflicht
 
-Verfahrensgebühren12
+<sup>1</sup> Das Amt ist zur Strafanzeige verpflichtet, wenn die Widerhandlung nicht geringfügig ist.
 
-Die Verfahrensgebühren werden nach der Gebührengesetzgebung13
-festgesetzt.
-V.
+# 7 Übergangs- und Schlussbestimmungen
 
-RECHTSSCHUTZ UND STRAFBESTIMMUNGEN
+###### Art. 48 Vollzug
 
-Art. 46
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 
-…16
+###### Art. 49 Übergangsbestimmungen 1. Anpassung der Bewilligungen
 
-Art. 47
+<sup>1</sup> Bestehende Bewilligungen für Gastwirtschaften und den Handel mit alkoholischen Getränken, die nicht der neuen Gesetzgebung entsprechen, sind binnen zweier Jahre nach Inkrafttreten diesem Gesetz anzupassen.
 
-Strafen
+<sup>2</sup> Bewilligungsinhaberinnen und ‑inhaber, die neu den Nachweis von Fachkenntnissen erbringen müssen, haben binnen zweier Jahre nach Inkrafttreten dieses Gesetzes das Gesuch mit dem Nachweis einzureichen.
 
-1 Widerhandlungen gegen Vorschriften dieses Gesetzes sowie darauf
-gestützte Erlasse und Verfügungen werden mit Busse14 bestraft; strafbar ist insbesondere:
-1. wer als verantwortliche Person eine gastgewerbliche Tätigkeit oder
-den Handel mit alkoholischen Getränken ohne Bewilligung ausübt;
-2. wer als verantwortliche Person die Bewilligungsbefugnisse überschreitet oder die gesetzlichen Anforderungen an die Betriebsführung verletzt;
-3. wer als Gast den Anordnungen der verantwortlichen Person zur
-Einhaltung von Ruhe, Ordnung und guter Sitte keine Folge leistet.
-2 Wer als verantwortliche Person die Bestimmungen betreffend die Betriebszeiten verletzt, wird im Wiederholungsfall mit einer Busse von Fr.
+###### Art. 50 2. neue Bewilligungen
 
-Stand: 1. Februar 2017
+<sup>1</sup> Für Tätigkeiten, die neu bewilligungspflichtig sind, ist binnen zweier Jahre nach Inkrafttreten dieses Gesetzes das Gesuch um Erteilung der Bewilligung einzureichen.
 
-11
+###### Art. 51 3. anwendbares Recht
 
-854.1
+<sup>1</sup> Bei Inkrafttreten dieses Gesetzes hängige Bewilligungsverfahren sind nach neuem Recht zu behandeln.
 
-Gastgewerbegesetz, GGG
+###### Art. 52 Änderung des Tourismusförderungsgesetzes
 
-50.- bis Fr. 500.- bestraft; in besonders leichten Fällen kann auf Strafe
-verzichtet werden.
-3 Geeignete Verwaltungsmassnahmen können unabhängig vom Ausgang eines Strafverfahrens angeordnet werden.
+<sup>1</sup> Das Gesetz vom 16. Dezember 2015 über die Förderung des Tourismus (Tourismusförderungsgesetz, TFG)[^17] wird wie folgt geändert: …
 
-VI.
+###### Art. 53 Aufhebung bisherigen Rechts
 
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-Art. 48
+- 1. das Gesetz vom 28. April 1996 über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz, GGG)[^18];
+- 2. die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbeverordnung, GGV)[^19].
 
-Anpassung der Patente und Bewilligungen
+###### Art. 54 Inkrafttreten
 
-Bisherige Patente und Bewilligungen für Gastwirtschaften und den
-Handel mit alkoholischen Getränken bleiben im Rahmen dieses Gesetzes gültig. Sie werden durch Bewilligungen nach neuem Recht ersetzt.
-1
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-2 Bisherige Betriebsinhaber, die sich nicht über hinreichende Fachkenntnisse ausweisen, haben diesen Nachweis bis zum 31. Dezember
-1999 zu erbringen; wird diese Frist nicht eingehalten, wird die Bewilligung mit sofortiger Wirkung entzogen.
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^20].
 
-Art. 49
+A 2018, 2015; A 2019, 2215
 
-Anwendbares Recht
+# Änderungstabelle - Nach Beschluss
 
-Bei Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem
-Recht zu behandeln.
-Art. 50
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.11.2018 | 01.01.2020 | Erlass | Erstfassung | A 2018, 2015; A 2019, 2215 |
 
-Anpasssung an das neue Recht
+# Änderungstabelle - Nach Artikel
 
-Für Betriebsarten, die neu der Bewilligungspflicht unterstellt sind, ist
-durch den Betriebsinhaber ein Gesuch für eine Bewilligung nach neuem
-Recht einzureichen. Diese Betriebe sind bis zum 31. Dezember 1999
-den Vorschriften nach neuem Recht anzupassen.
-Art. 51
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.11.2018 | 01.01.2020 | Erstfassung | A 2018, 2015; A 2019, 2215 |
 
-Änderung des Fremdenverkehrsgesetzes
-
-Das Gesetz vom 25. April 1971 über die Förderung des Fremdenverkehrs (Fremdenverkehrsgesetz)10 lautet neu: ...
-Art. 52
-
-Vollzug
-
-1 Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderliche
-Verordnung5.
-2 Er wird ermächtigt, periodisch die in diesem Gesetz zahlenmässig
-umschriebenen Beträge der Geldentwertung anzupassen.
-
-12
-
-Gastgewerbegesetz, GGG
-
-Art. 53
-
-854.1
-
-Rechtskraft
-
-1 Dieses Gesetz tritt am 1. Januar 1997 in Kraft; es ist im Amtsblatt zu
-veröffentlichen und in die Gesetzessammlung aufzunehmen.
-2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 28. April 1985 über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz)11.
-____________________
-1
-
-A 1996, 615
-SR 101
-3
-SR 680; SR 817; SR 817.421
-4
-NG 717.1
-5
-NG 854.11
-6
-SR 680
-7
-NG 711
-8
-NG 854
-9
-NG 716
-10
-NG 865.1
-11
-A 1985, 575
-12
-Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft seit
-1. Januar 2002
-13
-NG 265.5
-14
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in
-Kraft seit 1. Januar 2007
-15
-Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft
-seit 1. Mai 2008
-16
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-17
-Fassung gemäss Landratsbeschluss vom 16. Dezember 2015, A 2015, 2080; A 2016,
-491; in Kraft seit 1. Januar 2017
-2
-
-Stand: 1. Februar 2017
-
-13
+[^1]: SR 680
+[^2]: NG 854
+[^3]: NG 717.1
+[^4]: SR 82
+[^5]: SR 814.41
+[^6]: SR 83
+[^7]: NG 613
+[^8]: NG 854
+[^9]: NG 717.1
+[^10]: SR 680
+[^11]: NG 711
+[^12]: NG 717.1
+[^13]: NG 854
+[^14]: NG 716
+[^15]: NG 265.5
+[^16]: NG 265.1
+[^17]: NG 865.1
+[^18]: A 1996, 615
+[^19]: A 1996, 1449, 1930
+[^20]: In Kraft seit 1. Januar 2020
