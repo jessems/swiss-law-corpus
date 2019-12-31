@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/118996/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/253569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -14,1360 +14,760 @@ format: "pdf"
 410.11
 
 Loi
-sur les Eglises nationales bernoises * (Loi sur les Eglises, LEgl)
-du 06.05.1945 (état au 01.01.2014)
+sur les Eglises nationales bernoises (Loi sur les Eglises nationales,
+LEgN)
+du 21.03.2018 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
-sur proposition du Conseil-exécutif, *
-décrète:
+vu les articles 121 à 125 de la Constitution cantonale1),
+sur proposition du Conseil-exécutif2),
+arrête:
 
-1 Titre premier
-1.1 Dispositions générales
-Art. 1
-Eglises nationales
+1. Généralités
+Art. 1 Champ d'application
 1
-L'Eglise réformée évangélique, l'Eglise catholique romaine et l'Eglise
-catholique chrétienne sont les Eglises nationales reconnues par le canton. *
+La présente loi définit le statut ainsi que les grandes lignes de l’organisation
+et du financement des Eglises nationales réformée évangélique, catholique romaine et catholique chrétienne reconnues par le canton.
 2
 
-Chaque Eglise nationale est formée de l'ensemble des paroisses qui s'y
-rattachent.
-Art. 2
-Personnalité et statut juridiques
-1
-Les Eglises nationales, leurs paroisses reconnues par le canton et les
-paroisses générales (art. 12) sont des personnes morales de droit public. *
-2
-
-Elles sont régies quant à leurs droits et à leurs obligations par les dispositions
-de la Constitution cantonale1), la présente loi et les prescriptions édictées pour
-son exécution. *
+Elle règle en outre le statut des ecclésiastiques engagés par les Eglises nationales, leurs entités régionales ou les paroisses.
 3
 
-En outre, les arrondissements
-personnalité juridique (art. 62). *
-
-ecclésiastiques
-
-peuvent
-
-acquérir
-
-la
-
-Art. 3
-Tâches
+Elle complète, pour les paroisses et les paroisses générales, les dispositions
+de la loi du 16 mars 1998 sur les communes (LCo)3).
+Art. 2 Statut juridique
 1
-Dans les limites de ces dispositions, les Eglises nationales règlent leurs
-affaires intérieures et administrent leurs biens à titre indépendant.
+Les Eglises nationales sont des collectivités publiques de droit cantonal dotées de la personnalité juridique.
+2
+
+Elles sont autonomes dans les limites du droit cantonal.
+
+3
+
+Elles observent les principes de l’Etat de droit.
 
 1)
 
 RSB 101.1
+Rapport du 29 mars 2017, affaire du Grand Conseil n° 2016.RRGR.835, session de septembre 2017
+3)
+RSB 170.11
 * Tableaux des modifications à la fin du document
-1945 d 81 | f 93
+18-062
+2)
 
 410.11
 
 2
 
+Art. 3 Importance des Eglises nationales pour la société en général
+1
+Les Eglises nationales contribuent, dans l’intérêt de la société en général, à la
+solidarité au sein de la collectivité, à la transmission de valeurs fondamentales,
+à la paix confessionnelle, à la formation religieuse et à la sauvegarde du patrimoine culturel.
+Art. 4 Partenariat
+1
+Le canton et les Eglises nationales travaillent en partenariat.
 2
 
-Tout ce qui concerne la prédication, la doctrine, la cure d'âmes, le culte, la
-tâche religieuse des Eglises nationales, des paroisses et des ecclésiastiques,
-la diaconie ainsi que la mission fait partie des affaires ecclésiastiques
-intérieures. *
+Le canton peut consulter l’Evêque de Bâle et l’Evêque de l’Eglise catholique
+chrétienne de la Suisse au sujet d’affaires qui les concernent.
+Art. 5 Droit de préavis et de proposition
+1
+Les Eglises nationales ont un droit de préavis et de proposition dans les affaires cantonales et intercantonales qui les concernent.
+2
+
+Le canton entend les Eglises nationales lors des procédures de consultation
+qu’il mène.
 3
 
-…*
-
-Art. 3a *
-Droit de proposition des Eglises nationales
+Le canton et les Eglises nationales traitent en règle générale par le truchement de leurs exécutifs.
+Art. 6 Appartenance
 1
-Dans toutes les affaires ecclésiastiques extérieures, les organes des Eglises
-nationales institués à cet effet conformément à la loi ont un droit de préavis et
-de proposition.
+L’appartenance à une Eglise nationale est déterminée par le droit de celle-ci.
 2
 
-L’organe compétent de l’Eglise nationale concernée doit être entendu avant
-que le Grand Conseil n’ordonne une fusion de paroisses au sens de l’article
-108, alinéa 3 ConstC.
-Art. 4 *
-
-…
-
-Art. 5 *
-
-…
-
-Art. 6
-Appartenance aux Eglises nationales
-1
-La qualité de membre d'une Eglise nationale est déterminée par le Statut de
-celle-ci, pour autant qu'il ne soit pas incompatible avec des dispositions
-législatives de l'Etat.
-2
-
-Nul ne peut appartenir simultanément à plusieurs Eglises nationales.
-
+Ce droit règle en particulier le droit de vote des membres de l’Eglise nationale, des paroisses et des paroisses générales.
 3
 
-Dans le cas où la qualité de membre d'une Eglise nationale est litigieuse, la
-Direction de la justice, des affaires communales et des affaires ecclésiastiques
-décide après avoir entendu les organes de l'Eglise intéressée. *
-4
+La sortie d’une Eglise nationale est possible en tout temps par une déclaration écrite.
 
-Les communes municipales et les communes mixtes communiquent aux
-paroisses, en règle générale tous les mois, les données personnelles dont ces
-dernières ont besoin pour tenir et mettre à jour les registres de leurs membres.
-Le Conseil-exécutif fixe le montant de l'indemnité due pour cette prestation. *
+2. Organisation
+2.1 Principes
 Art. 7
-Sortie d'une Eglise nationale
 1
-Tout membre d'une Eglise nationale peut en sortir sur simple déclaration
-écrite adressée au conseil de paroisse. *
+Les Eglises nationales définissent leur organisation selon les principes de la
+démocratie et de l’Etat de droit.
 2
 
-La sortie s'applique à l'Eglise nationale en cause comme telle et déploie ses
-effets sur tout son ressort territorial. Il n'est pas possible de sortir d'une
-paroisse seulement. *
+Elles fixent les grandes lignes de leur organisation ainsi que les compétences
+et la participation de leurs membres dans un acte législatif qu’elles doivent soumettre au vote de ces derniers.
 
-3
 3
 
 410.11
-…*
 
-1.2 Les paroisses
+3
+
+Le canton participe à l’organisation des élections au législatif des Eglises nationales qui lui en font la demande.
+
+2.2 Ressort territorial
 Art. 8
-Circonscription territoriale et formation des paroisses
 1
-La division actuelle du territoire cantonal en paroisses des trois Eglises
-nationales est maintenue. *
+Le ressort territorial des Eglises nationales correspond au territoire du canton.
 2
 
-La création de nouvelles paroisses, de même que la fusion et le remaniement
-territorial de paroisses existantes sont régies par la législation sur les
-communes. *
+Les réglementations dérogatoires de conventions passées par le canton ou
+les Eglises nationales avec les services compétents d’autres cantons sont réservées.
 3
 
-Les remaniements territoriaux de paroisses groupées en paroisse générale
-requièrent l'approbation de l'Office des affaires communales et de
-l'organisation du territoire. *
+Les Eglises nationales peuvent constituer une association de droit public dotée de la personnalité juridique avec les Eglises reconnues d’autres cantons.
+4
+
+Les conventions des Eglises nationales au sens des alinéas 2 et 3 requièrent
+l’approbation du Conseil-exécutif.
+
+2.3 Découpage régional
 Art. 9
-Qualité de membre d'une paroisse
 1
-La paroisse se compose de tous les habitants de son territoire qui, à teneur
-de la présente loi, appartiennent à l'Eglise nationale dont il s'agit.
-Art. 10
-Organisation
-1
-Les paroisses s'organisent conformément aux dispositions légales.
+Les Eglises nationales ou les associations au sens de l’article 8, alinéa 3
+peuvent découper leur ressort territorial en entités régionales et les doter de la
+personnalité juridique.
 2
 
-Leurs règlements concernant l'organisation et l'administration requièrent
-l'approbation de l'Office des affaires communales et de l'organisation du
-territoire. *
-Art. 11 *
-
-Réserve des législations sur les communes, la procédure et la
-juridiction administratives et les droits politiques *
-1
-Les paroisses et les paroisses générales sont soumises à la législation en
-matière communale et à la loi sur la procédure et la juridiction administratives,
-pour autant que la présente loi ne contienne pas de prescriptions particulières.
-2
-
-Chaque paroisse tient un registre de ses membres ayant le droit de vote en
-matière ecclésiastique. Les prescriptions de la législation sur les droits
-politiques relatives au registre des électeurs s’appliquent par analogie. Les
-membres d’une Eglise nationale ont le droit de consulter le registre des
-électeurs de leur Eglise.
-
-410.11
-
-4
-
-Art. 12 *
-Paroisses générales
-1
-Plusieurs paroisses d'une même Eglise nationale peuvent, avec l'assentiment
-de l'Office des affaires communales et de l'organisation du territoire, former une
-paroisse générale pour administrer leurs affaires communes, notamment pour
-gérer leurs biens et percevoir les impôts paroissiaux.
-2
-
-Les organes de la paroisse générale et leurs attributions sont déterminés par
-un règlement qui requiert l'approbation de l'Office des affaires communales et
-de l'organisation du territoire.
-Art. 13 *
-Sections paroissiales
-1
-Les paroisses d'une certaine étendue, notamment celles qui comprennent
-des annexes, peuvent, avec l'assentiment de l'Office des affaires communales
-et de l'organisation du territoire, constituer des sections pour gérer leurs
-intérêts ecclésiastiques particuliers.
-2
-
-Des organes administratifs spéciaux (commissions) peuvent être institués
-pour ces sections. Leurs compétences sont fixées par un règlement qui
-requiert l'approbation de l'Office des affaires communales et de l'organisation
-du territoire.
-Art. 14
-Organes de la paroisse
-1
-Les organes ordinaires de la paroisse sont l'assemblée paroissiale et le
-conseil de paroisse.
-Art. 15 *
-Droit de vote
-1
-Les Eglises nationales fixent dans leur Constitution le droit de vote de leurs
-membres pour leurs propres affaires ainsi que pour celles de leurs paroisses.
-Art. 16 *
-Eligibilité
-1
-Les Eglises nationales réglementent les conditions d’éligibilité des membres
-des autorités et des commissions de leurs paroisses. *
-
-5
-
-410.11
-
-Art. 17
-Obligations et attributions ecclésiastiques des paroisses
-1
-Indépendamment des tâches qui leur sont assignées par la présente loi, la loi
-sur l'organisation communale1) et le règlement de la paroisse, l'assemblée
-paroissiale et le conseil de paroisse ont, quant aux affaires ecclésiastiques
-intérieures, les attributions et obligations qui leur sont déléguées par le Statut
-de l'Eglise nationale dont il s'agit et les décisions rendues par les organes de
-celle-ci en vertu dudit Statut, notamment quant à la sauvegarde et au
-développement de la vie religieuse et morale.
-2
-
-Ils doivent s'acquitter de ces devoirs avec le même soin que pour leurs
-obligations légales et assument à cet égard la même responsabilité.
-Art. 18
-Droit de disposer des bâtiments paroissiaux
-1
-Le conseil de paroisse décide relativement à l'utilisation des bâtiments
-paroissiaux à des fins autres que celles de l'Eglise nationale. Il doit veiller à ce
-que soit sauvegardée la dignité à observer dans l'usage de locaux
-ecclésiastiques même en dehors du culte et, s'il y a lieu, il requiert les
-instructions de l'autorité ecclésiastique supérieure.
-2
-
-Les clauses des actes de classification et d'autres conventions juridiquement
-valides sont réservées.
-Art. 19
-Création de postes d'ecclésiastiques
-1
-Le Grand Conseil fixe par voie d'arrêté pour chaque Eglise nationale le
-nombre de postes d'ecclésiastiques rémunérés par le canton dans les
-paroisses et pour les ministères spéciaux. L'ensemble des postes autorisés
-équivaut à la somme des postes disponibles exprimée en pour cent. *
-2
-
-Les paroisses sont autorisées à créer des postes d'ecclésiastiques à leur
-charge. Les organes ecclésiastiques compétents peuvent réglementer les
-détails. *
+Ce faisant, elles respectent dans la mesure du possible les limites des arrondissements administratifs ou des régions administratives.
 3
 
-Par ailleurs, le Conseil-exécutif peut autoriser une paroisse à instituer des
-postes d'ecclésiastiques auxiliaires.
+Le droit de l’Eglise nationale concernée fixe les détails, et notamment l’organisation et les tâches des entités régionales.
+
+2.4 Paroisses
+2.4.1 Existence
+Art. 10
+1
+Les Eglises nationales sont organisées en paroisses. Elles se composent de
+l’ensemble de leurs paroisses respectives.
+2
+
+Chaque paroisse se compose des personnes domiciliées sur son territoire qui
+sont membres de l’Eglise nationale à laquelle elle est rattachée.
+3
+
+Le Conseil-exécutif fixe le territoire et le nom de chaque paroisse par voie
+d'ordonnance.
+
+410.11
+
 4
 
-Dans les petites paroisses, le Conseil-exécutif, après avoir entendu les
-intéressées, peut confier les fonctions ecclésiastiques au pasteur ou curé d'une
-paroisse voisine, ou à un desservant.
+4
+
+Il entend l’organe compétent de l’Eglise nationale concernée préalablement à
+la création, à la suppression ou à la modification du territoire d’une paroisse
+ainsi qu’à la fusion de paroisses en application de l'article 4h LCo.
 5
 
-Dans les cas des alinéas 2 à 4 ci-dessus, les décisions sont prises après
-consultation de l'autorité ecclésiastique supérieure.
-1)
+Le Grand Conseil est compétent pour ordonner une fusion de paroisses au
+sens de l’article 4i LCo.
 
-Abrogée, actuellement L du 16. 3. 1998 sur les communes; RSB 170.11
+2.4.2 Langue
+Art. 11
+1
+La langue des paroisses est régie par l’article 6 de la Constitution cantonale.
+2
+
+Des paroisses de l’autre langue officielle peuvent exister sur les territoires
+germanophone et francophone du canton. Dans un tel cas, les membres de
+l’Eglise nationale choisissent à quelle paroisse ils veulent appartenir.
+3
+
+Les paroisses bilingues sont possibles. Elles peuvent avoir un territoire différent pour leurs membres germanophones d’une part et francophones d’autre
+part.
+
+2.4.3 Organisation
+Art. 12
+1
+L’organisation des paroisses est régie par la loi sur les communes, pour autant que le droit cantonal n’en dispose pas autrement.
+2
+
+Le droit d’une Eglise nationale peut prévoir des dispositions complémentaires
+sur la collaboration entre les organes et le personnel des paroisses ainsi que
+sur les incompatibilités.
+3
+
+Les paroisses peuvent prévoir dans leur règlement d’organisation des dispositions spéciales sur l’encouragement de la vie de l’Eglise, en particulier sur
+leur organisation décentralisée et sur la protection des minorités confessionnelles.
+4
+
+Les Eglises nationales encouragent la coopération interparoissiale.
+
+2.5 Paroisses générales
+Art. 13
+1
+Des paroisses d’une Eglise nationale peuvent se regrouper en une paroisse
+générale pour accomplir des tâches conjointement.
+
+5
+
+410.11
+
+2
+
+La création d’une paroisse générale ou l’affiliation à une telle collectivité requiert une décision des ayants droit au vote.
+
+3. Ecclésiastiques
+Art. 14 Formation
+1
+Le canton veille à la formation universitaire des ecclésiastiques des Eglises
+nationales réformée évangélique et catholique chrétienne.
+2
+
+L’Université de Berne détermine les exigences de la formation universitaire
+des ecclésiastiques après avoir entendu ces deux Eglises nationales.
+3
+
+Le canton, l’Université de Berne et ces deux Eglises nationales peuvent régler par voie de convention leur collaboration en matière de formation pratique
+des ecclésiastiques.
+4
+
+Le canton institue une commission d’examen pour chacune des trois Eglises
+nationales.
+Art. 15 Rapports de travail
+1
+Le droit des Eglises nationales régit le statut des ecclésiastiques. Les rapports de travail relèvent du droit public.
+2
+
+Le droit des Eglises nationales peut obliger les ecclésiastiques à occuper un
+logement de fonction pendant la durée de leur engagement.
+3
+
+Dans la mesure où les Eglises nationales n’édictent pas de dispositions
+propres, la législation cantonale sur le personnel est applicable par analogie.
+Art. 16 Autorité d’engagement
+1
+Les paroisses engagent leurs ecclésiastiques.
+2
+
+Les Eglises nationales ou leurs entités régionales engagent les autres ecclésiastiques, sous réserve de l'alinéa 3.
+3
+
+Les hôpitaux et les institutions d’exécution judiciaire qui engagent des ecclésiastiques consultent au préalable l’organe compétent de l’Eglise nationale
+concernée.
 
 410.11
 
 6
 
-Art. 19a * Gestion des postes d'ecclésiastiques
+Art. 17 Conditions d’engagement
 1
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques gère les postes d’ecclésiastiques en accord avec les autorités
-ecclésiastiques supérieures. Plusieurs paroisses peuvent être réunies en vue
-de l’attribution des postes d’ecclésiastiques. Le Conseil-exécutif fixe les détails
-par voie d’ordonnance, en ce qui concerne en particulier les principes à
-respecter lors d’une éventuelle suppression de postes. Ce faisant, il tient
-équitablement compte de la situation des deux langues officielles. *
-2
-
-En principe, il y a au moins un poste d'ecclésiastique à plein temps pour
-chaque paroisse. Des dérogations sont autorisées dans le cas où le chiffre de
-population, les conditions locales ou les particularités de l'accompagnement le
-justifient.
-3
-
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques peut gérer les postes en procédant à des modifications du taux
-d'occupation des ecclésiastiques ou en attribuant des tâches
-supplémentaires. *
-4
-
-Elle entend en particulier les paroisses concernées. *
-
-1.3 Les ecclésiastiques
-Art. 20
-Formation des ecclésiastiques
-1
-Le canton veille à la formation universitaire des ecclésiastiques des Eglises
-nationales réformée évangélique et catholique chrétienne. *
-2
-
-…*
-
-3
-
-Les ecclésiastiques de l'Eglise catholique romaine peuvent suivre leur
-formation dans les établissements de formation de l'Evêché de Bâle. *
-4
-
-En sus de la formation universitaire, les futurs ecclésiastiques doivent suivre
-des modules de formation pratiques qui sont sanctionnés par un examen. *
-Art. 21 *
-Commissions d’examen *
-1
-Le Conseil-exécutif institue pour chacune des trois Eglises nationales une
-commission d’examen qui
+L’engagement d’un ou d’une ecclésiastique est soumis aux conditions suivantes:
 a
-b
 
-organise et évalue l’examen de fin d’études;
-décide de l’équivalence des titres obtenus dans des établissements de
-formation autres que l’Université de Berne;
+pour les ecclésiastiques germanophones des Eglises nationales réformée
+évangélique et catholique chrétienne: réussite de l’examen d’Etat ou obtention d’un titre équivalent,
+b
+pour tous les autres ecclésiastiques: obtention d’un titre universitaire de
+master en théologie ou d’un autre titre équivalent et
+c
+pour tous les ecclésiastiques: consécration ou missio canonica valable
+ainsi que réussite de la formation pratique selon les dispositions de
+l’Eglise nationale concernée.
+2
+Les conditions énoncées à l’alinéa 1 doivent être remplies pendant toute la
+durée des rapports de travail.
+3
+
+Le droit des Eglises nationales peut prévoir des conditions d’engagement
+complémentaires.
+
+4. Accès aux données et échange de données
+Art. 18 Accès des ecclésiastiques aux données
+1
+Les ecclésiastiques des Eglises nationales ont accès, au cas par cas et sur
+demande, aux nom et adresse des membres de leur Eglise dont ils ont besoin
+pour l’accompagnement spirituel dans les institutions d'exécution judiciaire ainsi que dans les institutions soumises à la loi du 2 décembre 1984 sur la santé
+publique (LSP)4), à la loi du 13 juin 2013 sur les soins hospitaliers (LSH) 5) ou à
+la loi du 11 juin 2001 sur l’aide sociale (LASoc)6).
+2
+
+Une personne concernée peut s’opposer à la communication de ses données
+sans fournir de motivation.
+Art. 19 Accès des paroisses et des paroisses générales aux données
+1
+Les paroisses et les paroisses générales ont accès, selon une procédure
+d’appel ou d’annonce, aux données des registres du contrôle des habitants des
+communes de domicile dont elles ont besoin pour enregistrer leurs membres,
+tenir le registre des votants ou accomplir les tâches que le droit de l’Eglise nationale leur attribue.
+
+4)
+5)
+6)
+
+RSB 811.01
+RSB 812.11
+RSB 860.1
 
 7
 
 410.11
 
-c
-
-fixe les modules de formation qui doivent avoir été suivis et les examens
-qui doivent avoir été réussis en sus en vue d’obtenir l’équivalence des
-formations suivies et des examens réussis avec la formation pratique et
-l’examen de fin d’études au sens de la lettre a.
-
-Art. 22 *
-Ordonnance *
-1
-Le Conseil-exécutif règle par voie d’ordonnance
-a
-
-la composition des commissions d’examen et la nomination de leurs
-membres,
-les examens de fin d’études,
-la prise en compte des formations suivies et des examens passés dans
-des établissements de formation autres que l’Université de Berne,
-les formations supplémentaires à suivre et les examens supplémentaires
-à passer pour obtenir l’équivalence avec l’examen de fin d’études, au
-sens de l’article 21, lettre a,
-les émoluments.
-
-b
-c
-d
-e
-
-Art. 23
-Admission dans le ministère
-1
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques prononce l'admission dans le clergé bernois sur
-préavis favorable de la commission d'examen et de l'autorité ecclésiastique
-supérieure. *
 2
 
-Demeurent réservés les accords conclus avec d'autres cantons ou Eglises. *
-
-Art. 24 *
-Conditions
-1
-Pour être admis dans le clergé bernois, il faut
-1.
-2.
-3. *
-4.
-
-justifier de la capacité civile et d'une bonne réputation;
-établir avoir passé avec succès un examen de fin d'études reconnu;
-…
-justifier de la missio canonica non limitée dans le temps ou de l'ordination
-par l'autorité ecclésiastique compétente.
-
-Art. 25 *
-
-…
-
-Art. 26 *
-Condition de nomination *
-1
-L’admission au sein du clergé bernois constitue la condition de nomination à
-un poste d’ecclésiastique rémunéré par le canton. *
-Art. 27 *
-
-…
-
-410.11
-Art. 28 *
-
-8
-…
-
-Art. 29 *
-Radiation du clergé bernois
-1
-Sur proposition motivée de l’autorité ecclésiastique supérieure, la Direction de
-la justice, des affaires communales et des affaires ecclésiastiques peut
-prononcer la radiation du clergé bernois d’ecclésiastiques dont les rapports de
-travail ont été résiliés sur la base des articles 25 ou 26 de la loi du 16
-septembre 2004 sur le personnel (LPers) 1) ou lorsque les conditions fixées à
-l’article 24, chiffre 4 ne sont plus remplies.
-Art. 30
-Bases légales des rapports de travail des ecclésiastiques *
-1
-Les dispositions de la législation sur le personnel sont applicables aux
-rapports de travail des titulaires de postes d’ecclésiastique et d’ecclésiastique
-auxiliaire, sous réserve du règlement ecclésiastique et des dispositions de la
-présente loi. *
-2
-
-Le Conseil-exécutif règle par voie d’ordonnance l’octroi de congés de
-formation aux ecclésiastiques et aux ecclésiastiques auxiliaires ainsi que leur
-participation aux frais de suppléance qui en résultent dans leurs paroisses. *
+Les directions d’école leur communiquent gratuitement les listes de classe et
+les autres données nécessaires à l’organisation de l’enseignement religieux.
 3
 
-Les organes ecclésiastiques compétents édictent des directives sur le temps
-de travail et les vacances, congés, jours fériés et jours chômés officiels
-conformément aux dispositions de la législation sur le personnel. *
+L'accès aux données au sens des alinéas 1 et 2 porte aussi, dans la mesure
+où il est nécessaire, sur des données particulièrement dignes de protection.
+Art. 20 Accès des Eglises nationales aux données
+1
+Le canton fournit gratuitement aux Eglises nationales les données dont elles
+ont besoin pour la péréquation financière entre leurs paroisses et paroisses générales ainsi que pour l’attribution des postes d’ecclésiastique.
+Art. 21 Prescriptions complémentaires sur la protection des données
+1
+En matière de protection des données, les Eglises nationales peuvent, pour
+leurs propres besoins, édicter des prescriptions complétant ou précisant la législation cantonale sur la protection des données.
+2
+
+Elles peuvent échanger des données particulièrement dignes de protection
+relatives à leurs membres, dans le cadre de la coopération au sein de leurs organisations propres ou avec d’autres Eglises nationales, pour autant que l’accomplissement de leurs tâches ecclésiastiques l’exige.
+
+5. Voies de droit et responsabilité
+5.1 Voies de droit
+Art. 22 Compétences et procédure
+1
+Dans la mesure où le droit des Eglises nationales n’institue pas d’instances
+ecclésiastiques de recours au sens des articles 23 ou 24, les compétences
+sont régies par les dispositions de la loi du 23 mai 1989 sur la procédure et la
+juridiction administratives (LPJA)7).
+2
+
+Sauf dispositions contraires de la présente loi, la procédure devant les autorités des Eglises nationales et de leurs entités régionales, des paroisses et des
+paroisses générales est régie par les dispositions de la LPJA.
+Art. 23 Instances ecclésiastiques de recours
+1
+Les Eglises nationales peuvent prévoir des instances ecclésiastiques de recours appelées à statuer sur les recours contre les décisions et arrêtés de
+leurs autorités, de leurs entités régionales ainsi que de leurs paroisses et paroisses générales qui se fondent sur leur législation propre.
+7)
+
+RSB 155.21
+
+410.11
+
+8
+
+2
+
+Sont exceptés de la compétence de telles instances les décisions et arrêtés
+rendus
+a
+b
+c
+
+en matière d’élections et de votations,
+sur des affaires relevant du droit du personnel,
+dans toutes les autres affaires soumises, entièrement ou en partie, au
+droit temporel.
+
+Art. 24 Commission des recours de l’Eglise nationale réformée évangélique
+1
+Une Commission des recours statue en dernière instance cantonale sur les
+affaires relevant exclusivement de l’Eglise nationale réformée évangélique.
+2
+
+La Commission des recours doit satisfaire aux exigences imposées à tout tribunal par l’article 30 de la Constitution fédérale du 18 avril 1999 de la Confédération suisse (Cst.)8).
+3
+
+Les articles 79 et 80 à 84 LPJA sont applicables par analogie à la procédure
+devant la Commission des recours.
 4
 
-Le Conseil-exécutif peut régler par voie d’ordonnance les indemnités versées
-aux ecclésiastiques assumant la responsabilité d’une équipe. *
-Art. 30a *
+La saisine de la Commission des recours est exclue contre des arrêtés, décisions et décisions sur recours revêtant un caractère politique prépondérant.
+Art. 25 Conflits de compétence
 1
-Pour l'Eglise réformée évangélique, les désignations telles que
-ecclésiastique, pasteur, vicaire, pasteur auxiliaire, desservant, titulaire,
-candidat, pasteur de région employées dans la présente loi et autres textes
-législatifs s'appliquent par analogie aux femmes pasteurs. *
+Si une autorité de recours ecclésiastique et une autorité de recours cantonale
+s’estiment toutes deux compétentes, ou au contraire incompétentes, et si un
+échange de vues n’a pas abouti, le Tribunal administratif statue.
 
-1)
+5.2 Responsabilité
+Art. 26
+1
+Les dispositions de la loi du 16 septembre 2004 sur le personnel (LPers) 9)
+sont applicables par analogie à la responsabilité des Eglises nationales et de
+leurs entités régionales, exception faite de l’article 104b LPers.
+2
 
+Le droit des Eglises nationales désigne l’organe ecclésiastique compétent
+pour statuer sur les prétentions contestées.
+
+8)
+9)
+
+RS 101
 RSB 153.01
 
 9
 
 410.11
 
-1.4 Début et fin des rapports de travail des titulaires de postes
-d'ecclésiastique et d'ecclésiastique auxiliaire *
-Art. 31 *
-Engagement des ecclésiastiques des paroisses *
+6. Finances
+6.1 Impôts paroissiaux et péréquation financière
+Art. 27
 1
-Le conseil de paroisse engage les titulaires de postes d’ecclésiastique et
-d’ecclésiastique auxiliaire de la paroisse rémunérés par le canton sur la base
-d’un contrat de durée indéterminée conformément aux dispositions de la
-législation sur le personnel. L’alinéa 2 est réservé.
+Les paroisses et les paroisses générales perçoivent l'impôt paroissial auprès
+des membres de leur confession ainsi que des personnes morales conformément à la loi du 16 mars 1994 sur les impôts paroissiaux (LIP)10).
 2
 
-Lorsqu’il s’agit de titulaires de postes d’ecclésiastique, l’assemblée
-paroissiale doit approuver la nomination avant la conclusion du contrat. Les
-paroisses peuvent fixer dans leur règlement d’organisation que l’engagement
-ne requiert pas l’approbation de l’assemblée paroissiale.
-3
+Le droit des Eglises nationales peut prévoir une péréquation financière visant
+à équilibrer la charge fiscale entre les paroisses ou paroisses générales.
 
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques peut refuser une nomination lorsque les conditions
-légales ne sont pas remplies ou si des objections motivées sont formulées.
-4
-
-L’autorité ecclésiastique supérieure peut fixer un taux d’occupation minimum
-pour les titulaires de postes d’ecclésiastique.
-Art. 32
-
-Engagement des titulaires de postes régionaux et de ministères
-spéciaux, ainsi que des desservants et desservantes *
+6.2 Contributions des paroisses et des paroisses générales aux Eglises
+nationales et à leurs entités régionales
+Art. 28
 1
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques engage les titulaires de postes régionaux et de
-ministères spéciaux, ainsi que les desservants et desservantes, sur proposition
-de l’organe compétent. *
+Les paroisses et les paroisses générales versent des contributions à leur
+Eglise nationale et à ses entités régionales.
 2
 
-L’organe compétent pour proposer l’engagement de titulaires de postes
-régionaux ou de ministères spéciaux est l’autorité ecclésiastique supérieure. Le
-Conseil-exécutif fixe par voie d’ordonnance l’organe compétent pour proposer
-l’engagement de desservants et de desservantes. *
+La fixation et la perception de ces contributions incombent aux Eglises nationales.
+
+6.3 Prestations financières du canton en faveur des Eglises nationales
+6.3.1 Contributions de base
+Art. 29 Principe
+1
+Le canton garantit les droits découlant de titres juridiques historiques de
+l’Eglise nationale réformée évangélique et prend en compte la situation historique des Eglises nationales catholique romaine et catholique chrétienne.
+2
+
+A cette fin, il leur verse à chacune une contribution de base.
+
 3
 
-…*
-
-4
-
-…*
-
-5
-
-…*
-
-Art. 33 *
-Période probatoire *
+Les contributions de base doivent être affectées à la rémunération des ecclésiastiques.
+Art. 30 Montant
 1
-Le Conseil-exécutif règle par voie d’ordonnance les conditions permettant de
-renoncer à la période probatoire.
+La contribution de base est de
+a
+b
+c
+10)
+
+34,8 millions de francs pour l’Eglise nationale réformée évangélique,
+8 millions de francs pour l’Eglise nationale catholique romaine,
+440'000 francs pour l’Eglise nationale catholique chrétienne.
+RSB 415.0
 
 410.11
 
 10
 
-Art. 33a * Retraite et limite d’âge *
-1
-Les ecclésiastiques au sens des articles 31 à 33 rémunérés par l'Etat sont
-tenus de prendre leur retraite au plus tard à la fin du mois au cours duquel ils
-ont atteint l'âge de 65 ans.
 2
 
-Lorsque les circonstances l'exigent, les ecclésiastiques retraités peuvent être
-nommés desservants, mais au plus jusqu'à la fin du mois où ils ont atteint l'âge
-de 70 ans. Dans certains cas exceptionnels, le service compétent de la
-Direction de la justice, des affaires communales et des affaires ecclésiastiques
-a la faculté d'autoriser le dépassement de cette limite d'âge. *
+Le montant de la contribution de base est adapté annuellement en fonction de
+la croissance de la masse salariale du canton.
+
+6.3.2 Subventions pour les prestations d’intérêt général
+Art. 31 Principe
+1
+Le canton accorde une subvention aux Eglises nationales pour les prestations
+d’intérêt général qu’elles fournissent en application de l’article 3.
+2
+
+Les prestations d’intérêt général consistent en particulier en
+
+a
+b
+
+offres d’animation de jeunesse,
+consultations conjugales et familiales à l’intention des couples mariés ou
+non,
+c
+offres destinées aux personnes âgées et très âgées,
+d
+offres destinées aux personnes handicapées,
+e
+offres destinées aux personnes socialement défavorisées ou dans le besoin,
+f
+offres destinées aux personnes migrantes ou requérant l’asile,
+g
+formations d’adultes,
+h
+enseignement religieux,
+i
+travail œcuménique et coopération au développement,
+k
+offres culturelles,
+l
+informations sur des thèmes sociaux et sociétaux,
+m prestations d’accompagnement spirituel.
 3
-
-…*
-
-Art. 34 *
-Résiliation des rapports de travail *
+Trois ans avant le début d’une nouvelle période de subventionnement
+(art. 32, al. 1), les Eglises nationales négocient le montant de la subvention au
+sens de l’alinéa 1 avec la Direction compétente.
+Art. 32 Arrêté
 1
-L’autorité de résiliation est le conseil de paroisse.
+Le Grand Conseil arrête définitivement la subvention accordée aux Eglises
+nationales pour une période de six ans.
+Art. 33 Répartition
+1
+Le Conseil-exécutif répartit le montant de la subvention entre les trois Eglises
+nationales en fonction de la part de chacune à l'ensemble des prestations d'intérêt général fournies.
 2
 
-Avant de résilier les rapports de travail d’un ou d’une titulaire de poste
-d’ecclésiastique ou d’ecclésiastique auxiliaire, le conseil de paroisse doit
-prendre l’avis de l’autorité ecclésiastique supérieure.
-Art. 34a *
-
-Approbation de la résiliation des rapports de travail par
-l’assemblée paroissiale
-1
-S’il résilie les rapports de travail d’une personne dont l’engagement avait été
-approuvé par l’assemblée paroissiale, le conseil de paroisse doit, sur demande
-de la personne concernée, requérir l’approbation de l’assemblée paroissiale
-avant de notifier sa décision. Lorsque le poste est supprimé par le canton, la
-personne concernée ne peut pas faire appel à l’assemblée paroissiale.
-2
-
-Au plus tôt quatre ans après l’entrée en fonction d’une personne engagée
-avec l’approbation de l’assemblée paroissiale, il est possible de demander au
-conseil de paroisse qu’il soit statué en assemblée paroissiale sur une
-éventuelle résiliation de l’engagement. La demande doit être signée par au
-moins cinq pour cent du corps électoral de la paroisse, mais par au moins dix
-de ses membres.
-3
-
-Le conseil de paroisse doit soumettre à l’assemblée paroissiale une demande
-au sens de l’alinéa 2 dans un délai de six mois après sa réception.
+Le Conseil-exécutif statue en qualité de dernière instance cantonale.
 
 11
 
 410.11
 
-Art. 35 *
-Licenciement non fautif *
+Art. 34 Compte rendu
 1
-En cas de licenciement, la détermination de la faute au sens des articles 34 et
-35 LPers incombe à la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques, après audition de l’autorité ecclésiastique supérieure
-et d’entente avec la Direction des finances.
+Quatre ans après le début de chaque période de subventionnement, les
+Eglises nationales rendent compte au Conseil-exécutif de l’utilisation des subventions.
 2
 
-Si un licenciement non fautif donne lieu à des prétentions, la paroisse
-rembourse au canton, en totalité ou en partie, l’indemnité de départ qu’il a
-versée en vertu de l’article 32 LPers ou le montant des prestations
-supplémentaires qu’il a restitué à la Caisse de pension bernoise en vertu de
-l’article 36 LPers. Le Conseil-exécutif fixe la part que la paroisse doit
-rembourser au canton par voie de décision.
-3
+Le Grand Conseil prend connaissance des comptes rendus.
 
-Le remboursement dû par la paroisse au sens de l’alinéa 2 tombe lorsque le
-licenciement non fautif est consécutif à une réduction de poste opérée par le
-canton.
-Art. 36 *
+Art. 35 Droit complémentaire
+1
+En l’absence de dispositions particulières dans la présente loi, les subventions pour les prestations d’intérêt général sont régies par la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)11).
 
-…
+6.3.3 Autres subventions
+Art. 36
+1
+D’autres subventions au sens de la loi sur les subventions cantonales
+peuvent être accordées aux Eglises nationales, aux paroisses et aux paroisses
+générales en application de la législation spéciale.
 
-Art. 37 *
+7. Dispositions d’exécution
+Art. 37
+1
+Le Conseil-exécutif édicte les dispositions d’exécution nécessaires.
+2
 
-…
+Il règle par voie d’ordonnance, en particulier,
 
-Art. 38 *
+a
+b
+c
+d
+e
+f
 
-…
+11)
 
-Art. 39 *
-
-…
-
-Art. 40 *
-
-…
-
-Art. 41 *
-
-…
-
-Art. 42 *
-
-…
-
-Art. 43 *
-
-…
-
-Art. 44 *
-
-…
-
-Art. 45 *
-
-…
-
-Art. 46 *
-
-…
-
-Art. 47 *
-
-…
-
-Art. 48 *
-
-…
-
-Art. 49 *
-
-…
+la constatation de l’appartenance à une Eglise nationale par le contrôle
+des habitants,
+la participation des services cantonaux compétents aux élections sur demande de l’Eglise nationale concernée,
+le territoire et le nom de chaque paroisse,
+l’appartenance à une paroisse, et en particulier à une paroisse de langue
+française ou allemande dans une région de l’autre langue,
+le profil des paroisses et paroisses générales pour l’accès aux données
+personnelles contenues dans le registre électronique du contrôle des habitants,
+les prestations et les conseils du canton en faveur des Eglises nationales
+et de leurs paroisses ou paroisses générales, en particulier dans les domaines du droit communal, du personnel, de l’archivage, des marchés publics et des biens immobiliers,
+RSB 641.1
 
 410.11
+g
+h
+i
+k
 
 12
 
-Art. 50 *
+les critères de saisie et les bases de calcul des prestations d’intérêt général,
+les modalités de versement des prestations financières du canton en faveur des Eglises nationales,
+les tâches et les compétences du délégué ou de la déléguée aux affaires
+ecclésiastiques et religieuses et
+les commissions d’examen, leurs tâches et l’examen d’Etat.
 
-…
-
-Art. 51 *
-
-…
-
-Art. 52 *
-
-…
-
-Art. 53 *
-Voies de droit *
+8. Dispositions transitoires et dispositions finales
+Art. 38 Transfert des rapports de travail
 1
-Les voies de droit sont régies par les dispositions de la loi du 23 mai 1989 sur
-la procédure et la juridiction administratives (LPJA) 1).
-
-1.5 Régime des finances *
-Art. 54 *
-Traitement des ecclésiastiques *
-1
-Le canton rémunère tous les ecclésiastiques occupant des postes qu'il a
-créés selon les mêmes principes.
+Tous les rapports de travail auxquels se réfère l’arrêté du Grand Conseil du 4
+septembre 2014 sur le nombre de postes d'ecclésiastique rémunérés par le
+canton12), à l’exception de ceux des 2,8644 postes des paroisses transfrontalières, sont transférés à l’Eglise nationale compétente à la date d’entrée en vigueur de la présente loi.
 2
 
-Il garantit en particulier les droits acquis découlant de titres juridiques
-historiques.
+Les rapports de travail existant à la date d’entrée en vigueur de la présente loi
+avec les ecclésiastiques exerçant leur ministère dans une paroisse transfrontalière sont maintenus tels quels jusqu’à leur dissolution. En cas de nouvel engagement après l’entrée en vigueur de la loi, les rapports de travail seront régis
+par le droit du personnel de la paroisse concernée.
 3
 
-D'autres corporations ne peuvent allouer de traitement complémentaire de
-quelque nature que ce soit.
-Art. 54a * Logement de fonction des ecclésiastiques
+Tous les rapports de travail des stagiaires sont également transférés à
+l’Eglise nationale compétente à la date d’entrée en vigueur de la présente loi.
+4
+
+Les Eglises nationales remplacent les contrats de travail des ecclésiastiques
+et des stagiaires repris du canton par de nouveaux contrats jusqu’au 31 décembre 2020.
+5
+
+Pendant la première période de subventionnement, les Eglises nationales ne
+peuvent pas diminuer le traitement nominal des ecclésiastiques.
+Art. 39 Caisse de pension
 1
-Chaque paroisse fournit un logement de fonction situé sur son territoire
-(partie d’habitation et locaux de service dans le même bâtiment) pour lequel
-elle perçoit une indemnité à un ou une titulaire de poste d’ecclésiastique au
-moins. Lorsque plusieurs paroisses organisent et coordonnent la desserte
-pastorale en commun, le service compétent de la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques peut, sur proposition de
-l’autorité ecclésiastique supérieure, limiter l’obligation de mettre un logement
-de fonction à disposition à un seul poste d’ecclésiastique pour l’ensemble de la
-région.
-2
+Les rapports de travail repris par les Eglises nationales en vertu de l’article 38
+sont transférés à l’institution de prévoyance de l’Eglise nationale concernée
+conformément à la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)13).
 
-Dans les paroisses où le canton est propriétaire de la cure, c’est à lui
-qu’incombe l’obligation de la paroisse prévue à l’alinéa 1.
+12)
+13)
 
-1)
-
-RSB 155.21
+RSB 412.11
+RS 831.40
 
 13
 
 410.11
 
+2
+
+Si les Eglises nationales ont précédemment conclu ou concluent à la date de
+la reprise des contrats de travail un contrat d’affiliation avec la Caisse de pension bernoise (CPB), les ecclésiastiques et les stagiaires concernés restent à
+tout le moins assurés aux conditions du plan de prévoyance standard.
 3
 
-Les titulaires de postes d’ecclésiastique sont tenus d’occuper le logement de
-fonction fourni par la paroisse ou le canton pendant toute la durée de leur
-engagement. Des dérogations peuvent être accordées pour de justes motifs
-par le service compétent de la Direction de la justice, des affaires communales
-et des affaires ecclésiastiques, qui entend préalablement la paroisse. Si le
-logement de fonction est mis à disposition par le canton, l’obligation prévue à
-l’alinéa 2 devient caduque lorsqu’une dérogation a été accordée.
+Le canton verse chaque année aux Eglises nationales assurées auprès de la
+CPB, jusqu’à la recapitalisation de celle-ci, les provisions qu’il a constituées
+pour les cotisations de financement de l’employeur et les contributions de transition. Ces montants restent liés et les Eglises nationales les inscrivent dans
+leurs comptes à titre de provision.
 4
 
-L’indemnité due pour l’utilisation du logement de fonction est déterminée
-conformément aux dispositions de la législation sur le personnel; elle est
-déduite directement du traitement du ou de la titulaire du poste et versée à la
-paroisse ou au canton. Lorsque le canton fournit l’appartement de fonction, il
-présente une facture à la paroisse pour l’utilisation des locaux de service.
+Le Conseil-exécutif est seul compétent pour autoriser les dépenses annuelles
+au sens de l’alinéa 3.
 5
 
-La paroisse met sur son territoire les locaux de service nécessaires à la
-disposition des titulaires de postes d’ecclésiastique qui ne sont pas soumis à
-l’obligation de résidence.
-6
-
-Si les dispositions des alinéas 1 à 5 ne sont pas respectées, la Direction de la
-justice, des affaires communales et des affaires ecclésiastiques peut réduire le
-nombre de pour cent de postes d’ecclésiastique octroyés à la paroisse
-concernée.
-Art. 55 *
-Prestations de corporations
+La CPB garantit financièrement la limite inférieure de rente conformément à
+son règlement de prévoyance.
+Art. 40 Attribution des postes d’ecclésiastique
 1
-Sont réservées les prestations en nature ou les indemnités correspondantes
-en espèces, qui sont fournies par des paroisses ou d'autres corporations en
-vertu de titres particuliers (fondation, servitude, acte de classification, contrat
-de cession de biens curiaux et autres actes juridiques semblables). L'autorité
-compétente en vertu de la loi sur la procédure et la juridiction administratives
-statue sur les contestations relatives à l'exécution des obligations reposant sur
-de pareils titres, après avoir entendu l'autorité ecclésiastique supérieure.
-Art. 56 *
+Jusqu’à ce que les Eglises nationales se dotent de leur propre réglementation, l’attribution des postes d’ecclésiastique est régie par l’ordonnance du 28
+janvier 2015 concernant l'attribution des postes d'ecclésiastique réformé évangélique rémunérés par le canton (OAPR)14) et l’ordonnance du 28 janvier 2015
+concernant l’attribution des postes d’ecclésiastique catholique romain rémunérés par le canton15).
+2
 
-…
-
-Art. 57 *
-Impôts paroissiaux
+Les Eglises nationales désignent l’organe compétent pour l’attribution des
+postes.
+Art. 41 Première période de subventionnement
 1
-Les paroisses sont autorisées à prélever un impôt paroissial conformément
-aux dispositions d'une loi spéciale.
+Les subventions annuelles que le canton verse à chacune des Eglises nationales pendant la première période de subventionnement correspondent à la
+masse salariale des rapports de travail qu’il lui a transférés à la date d’entrée
+en vigueur de la présente loi conformément à l’article 38, alinéas 1 et 3 ainsi
+qu’aux frais de desservance moyens.
+Art. 42 Modification d’actes législatifs
+1
+Les actes législatifs suivants sont modifiés:
+a
+
+14)
+15)
+
+loi du 2 novembre 1993 sur l'information du public (loi sur l'information,
+Lin) (RSB 107.1),
+RSB 412.111
+RSB 412.112
 
 410.11
+b
+c
+d
+e
+f
+g
+h
+i
 
 14
 
+loi cantonale du 19 février 1986 sur la protection des données (LCPD)
+(RSB 152.04),
+loi du 16 septembre 2004 sur le personnel (LPers) (RSB 153.01),
+loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)
+(RSB 155.21),
+loi du 16 mars 1998 sur les communes (LCo) (RSB 170.11),
+loi du 28 janvier 1997 concernant les communautés israélites
+(RSB 410.51),
+loi du 16 mars 1994 sur les impôts paroissiaux (LIP) (RSB 415.0),
+loi du 16 septembre 1992 sur les subventions cantonales (LCSu)
+(RSB 641.1),
+loi du 11 juin 2002 sur les marchés publics (LCMP) (RSB 731.2).
+
+Art. 43 Abrogation d'actes législatifs
+1
+Les actes législatifs suivants sont abrogés:
+a
+b
+c
+d
+
+loi du 6 mai 1945 sur les Eglises nationales bernoises (loi sur les Eglises,
+LEgl) (RSB 410.11),
+décret du 11 décembre 1985 concernant l'élection des délégués au Synode de l'Eglise réformée évangélique (RSB 410.211),
+décret du 13 avril 1877 concernant l'Evêché catholique national
+(RSB 410.41),
+décret du 9 février 1982 sur la compensation financière entre les paroisses réformées évangéliques du canton de Berne (RSB 415.2).
+
+Art. 44 Entrée en vigueur
+1
+La présente loi entre en vigueur le 1er janvier 2020.
 2
 
-Le produit des impôts paroissiaux ne peut être affecté qu'aux dépenses
-découlant de l'accomplissement, dans le cadre de la mission de l'Eglise, des
-tâches dévolues par la loi à la paroisse et aux Eglises nationales concernées. Il
-peut aussi être affecté à des tâches non réservées exclusivement à la
-Confédération, au canton ou aux communes.
-Art. 58 *
-Indemnités
-1
-Les indemnités que doivent verser les communes en dédommagement de
-l'usage des biens appartenant à la paroisse, tels que églises, orgues, cloches,
-horloges, maisons paroissiales, etc., sont fixées dans le cadre d'accords
-particuliers. Si aucun accord n'intervient quant à ces indemnités, le préfet de
-l’arrondissement administratif auquel appartient la paroisse rend une
-décision. *
-Art. 59
-Contributions des paroisses aux Eglises nationales *
-1
-Les contributions des paroisses aux Eglises nationales sont calculées en
-fonction de la capacité financière des paroisses. La fixation et la perception de
-ces contributions incombent aux Eglises nationales. *
-2
+Après avoir entendu les Eglises nationales concernées, le Conseil-exécutif
+fixe la date d’abrogation des décrets suivants:
+a
 
-Toutes contestations entre les organes d'une Eglise nationale et ceux d'une
-paroisse relativement au montant de la contribution requise, sont tranchées par
-le Tribunal administratif. *
+décret du 11 décembre 1985 concernant l’élection des délégués au Synode de l’Eglise réformée évangélique (RSB 410.211),
+b
+décret du 13 avril 1877 concernant l’Evêché catholique national
+(RSB 410.41),
+c
+décret du 9 février 1982 sur la compensation financière entre les paroisses réformées évangéliques du canton de Berne (RSB 415.2).
 3
-
-Si une Eglise nationale en fait la demande, le Grand Conseil peut, par voie de
-décret, introduire la péréquation financière entre les paroisses appartenant à
-cette même Eglise nationale. *
-Art. 59a * Subventions cantonales
-1
-Le canton peut aider financièrement les Eglises nationales
-l'accomplissement de tâches particulièrement importantes pour lui.
-
-dans
+Le Conseil-exécutif peut avancer la date d’entrée en vigueur de la modification d’actes législatifs énumérés à l’article 42.
 
 15
+Berne, le 21 mars 2018
 
 410.11
-
-2 Titre second
-2.1 Dispositions particulières
-2.1.1 L'Eglise nationale réformée évangélique
-Art. 60
-Qualité de membre
-1
-L'Eglise nationale réformée évangélique professe, conformément à son
-Statut, l'Evangile de Jésus-Christ selon les principes de la Réformation. Elle est
-partie intégrante de l'Eglise chrétienne universelle et, avec les autres Eglises
-réformées, rentre dans la Fédération des Eglises protestantes de la Suisse.
-2
-
-Sont membres de l'Eglise nationale réformée évangélique bernoise, tous les
-habitants du canton de Berne se rattachant à la confession évangélique qui
-remplissent les exigences posées dans le Statut ecclésiastique, en quoi la
-liberté de doctrine sur la base de la confession réformée sera sauvegardée.
-3
-
-Les dispositions de l'article 6 demeurent réservées.
-
-Art. 61
-Ressort territorial
-1
-Le ressort territorial de l'Eglise nationale réformée évangélique embrasse les
-paroisses bernoises de cette Eglise ainsi que les paroisses réformées
-soleuroises selon la Convention entre les Etats de Berne et de Soleure 1) du 23
-décembre 1958 et les actes additionnels ultérieurs. *
-2
-
-Pour les affaires ecclésiastiques des paroisses mixtes de Ferenbalm,
-Chiètres et Morat, est réservée la Convention avec l'Etat de Fribourg du 22
-janvier/6 février 1889.2)
-3
-
-L'Eglise nationale réformée évangélique peut constituer une Union synodale
-avec des Eglises d'autres cantons. L'Union synodale est une corporation de
-droit public, sauf quand une réglementation dérogatoire est adoptée. *
-Art. 62
-Arrondissements ecclésiastiques
-1
-Le ressort territorial de l'Eglise est divisé en arrondissements ecclésiastiques,
-pour chacun desquels il est institué un synode régional.
-2
-
-Le territoire d'une Union synodale, constituée conformément à l'article 61, 3 e
-alinéa, est divisé en arrondissements sans qu'il soit tenu compte du ressort
-territorial de l'Eglise nationale. Les arrondissements de l'Eglise nationale et
-ceux de l'Union synodale peuvent coïncider. *
-1)
-2)
-
-RSB 411.232.12
-RSB 411.231.91
+Au nom du Grand Conseil,
+la présidente: Zybach
+le secrétaire général: Trees
 
 410.11
 
 16
 
-3
-
-L'arrondissement acquiert la personnalité juridique par arrêté de la majorité
-des paroisses, lorsque celles-ci comprennent également la majorité des fidèles
-de l'arrondissement (art. 2, 3e al.). *
-4
-
-Le Synode cantonal édicte les dispositions nécessaires sur la circonscription
-des arrondissements ecclésiastiques de même que relativement à la
-composition et à la sphère d'activité des synodes régionaux.
-5
-
-L'arrondissement ecclésiastique disposant de la personnalité juridique fixe
-dans un règlement d'organisation les tâches qu'il doit accomplir. L'exécution
-des tâches qui dépassent le cadre de celles fixées par le Synode
-ecclésiastique (4e al.) nécessite l'accord de la majorité de toutes les
-paroisses. *
-Art. 63 *
-Synode
-1
-La représentation suprême de l'Eglise nationale réformée évangélique est le
-Synode ecclésiastique cantonal, élu pour une durée de quatre ans par les
-personnes ayant droit de vote en matière ecclésiastique.
-2
-
-Sont éligibles tous les citoyens et citoyennes jouissant du droit de vote en
-matière ecclésiastique. *
-3
-
-Si tous les sièges ne peuvent pas être pourvus lors d’une élection de
-renouvellement ou que des membres du Synode se retirent en cours de
-législature, l’organe compétent de l’Eglise nationale peut procéder à une
-élection complémentaire. Le Synode ecclésiastique désigne l’organe
-compétent et règle la procédure. *
-Art. 64 *
-Cercles électoraux procédure électorale
-1
-Les arrondissements ecclésiastiques au sens de l'article 62, 1 er alinéa,
-tiennent lieu de cercles électoraux pour l'élection des délégués au Synode
-ecclésiastique. Les dispositions de la Convention du 23 décembre 1958 entre
-les Etats de Berne et de Soleure 1) avec les compléments subséquents, sont
-réservées.
-2
-
-Le mode de procéder aux élections est fixé par décret du Grand Conseil. Le
-Synode connaît en dernière instance cantonale des recours concernant
-l’élection de délégués. *
-
-1)
-
-RSB 411.232.12
+Extrait du procès-verbal du Conseil-exécutif du 29 août 2018
+Le Conseil-exécutif constate que durant le délai référendaire il n’a pas été fait
+usage du droit de demander le vote populaire contre la loi sur les Eglises nationales bernoises (loi sur les Eglises nationales, LEgN).
+La loi doit être insérée dans le Recueil officiel des lois bernoises.
+Certifié exact
+Le chancelier: Auer
+ACE n° 910 du 29 août 2018:
+Les modifications indirectes et les abrogations adoptées le 21 mars 2018 par
+le Grand Conseil et énumérées ci-après entrent en vigueur comme suit:
+a Le 1er octobre 2018:
+Chiffre II (modification de la loi du 16 mars 1998 sur les communes [LCo; RSB
+170.11], la modification des articles 126, alinéas 1 et 2 et 129, alinéa 1 n’étant
+applicable qu’au 1er janvier 2020).
+Chiffre II (modification de la loi du 28 janvier 1997 concernant les communautés israélites [RSB 410.51]).
+b Le 1er janvier 2020:
+Chiffre III (abrogation du décret du 13 avril 1877 concernant l’Evêché catholique national [RSB 410.41] et du décret du 9 février 1982 sur la compensation
+financière entre les paroisses réformées évangéliques du canton de Berne
+[RSB 415.2]).
+c Le Conseil-exécutif, vu l’article 44, alinéa 2 de la loi sur les Eglises nationales, se prononcera ultérieurement sur l’abrogation du décret du 11 décembre 1985 concernant l’élection des délégués au Synode de l’Eglise réformée évangélique (RSB 410.211), après avoir entendu les responsables de
+l’Eglise nationale réformée évangélique.
 
 17
 
 410.11
 
-Art. 65 *
-Conseil synodal
-1
-L'autorité supérieure d'exécution, d'administration et de surveillance de
-l'Eglise nationale réformée évangélique est le Conseil synodal. *
-2
-
-Ses membres sont choisis librement par le Synode ecclésiastique cantonal
-parmi les électeurs paroissiaux. Ils ne peuvent pas faire en même temps partie
-du Synode, au sein duquel ils ont cependant voix consultative. *
-3
-
-Lorsque dans la présente loi il est question de l'autorité ecclésiastique
-supérieure, il s'agit pour l'Eglise nationale réformée évangélique, du Conseil
-synodal.
-Art. 66
-Attributions
-1
-Le Synode ecclésiastique cantonal et le Conseil synodal ont les attributions
-suivantes:
-1.
-2.
-
-réglementation de toutes les affaires intérieures de l'Eglise nationale
-réformée évangélique;
-présentation de propositions et préconsultation dans les affaires
-extérieures de l'Eglise. Ce droit est exercé:
-a
-par le Synode ecclésiastique cantonal, lorsqu'il s'agit d'édicter ou de
-modifier des prescriptions de l'Etat d'application générale en matière
-cultuelle,
-b
-par le Conseil synodal dans toutes les autres affaires, notamment
-celles d'ordre administratif.
-
-Art. 67
-Statut ecclésiastique et droits populaires
-1
-Sur la base de la législation cantonale et afin de régler les affaires
-ecclésiastiques internes, le Synode édicte un Statut de l'Eglise ainsi que les
-ordonnances d'exécution y relatives. Possibilité sera donnée aux paroisses, sur
-demande motivée, d'être dispensées de l'observation de dispositions et
-décisions du Synode ecclésiastique et du Conseil synodal. Le susdit Statut et
-les modifications qui y seraient apportées doivent être soumis au vote des
-membres de l'Eglise nationale réformée évangélique ayant droit de suffrage en
-matière ecclésiastique.
-2
-
-Les dispositions et décisions du Synode qui concernent les affaires
-ecclésiastiques internes et qui ne sont pas de la compétence souveraine du
-Synode lui-même, aux termes du Statut de l'Eglise, seront soumises à une
-votation générale sur la demande d'un nombre déterminé de membres de
-l'Eglise ayant droit de suffrage, ou de paroisses, fixé par le Statut
-ecclésiastique (droit de referendum).
-
-410.11
-
-18
-
-3
-
-Un nombre déterminé de membres de l'Eglise ayant droit de suffrage, ou de
-paroisses, fixé dans le Statut de l'Eglise nationale réformée évangélique, peut
-demander au Synode cantonal que soit rendu, abrogé ou modifié un acte ou
-une décision relatifs aux affaires ecclésiastiques internes (droit d'initiative). Les
-demandes de cet ordre peuvent revêtir la forme d'une simple motion ou d'un
-projet.
-4
-
-La procédure concernant l'application du droit de referendum, la fixation de
-votations générales et l'exercice du droit d'initiative, est réglée par le Synode
-ecclésiastique.
-
-2.1.2 L'Eglise nationale catholique romaine
-Art. 68
-Qualité de membre
-1
-Sont membres de l'Eglise nationale catholique romaine, tous les habitants du
-canton de Berne qui remplissent les exigences canoniques de cette Eglise. Les
-dispositions de l'article 6 demeurent réservées.
-Art. 69
-Rapports avec l'Evêché de Bâle
-1
-La partie catholique romaine de la population du canton de Berne se rattache
-au Diocèse de Bâle.
-2
-
-Les rapports de ce chef sont réglés par la Convention du 26 mars 1828 sur la
-réorganisation et nouvelle circonscription de l'Evêché de Bâle 1), celle du 28
-mars/24 avril/2 mai 1828 entre les Etats de Lucerne, Berne, Soleure et Zoug
-pour l'organisation de l'Evêché de Bâle 2) et celle du 11/12 juin 1864/28 juillet
-1865 concernant l'incorporation de l'ancienne partie du canton de Berne au
-Diocèse de Bâle3), ainsi que toutes les décisions de la Conférence diocésaine
-de l'Evêché de Bâle prises depuis lors et qui sont encore en vigueur, en tant
-que le canton de Berne leur a donné son agrément.
-3
-
-La représentation de l'Etat à la Conférence diocésaine de l'Evêché de Bâle
-est réglée par le Conseil-exécutif.
-
-1)
-2)
-3)
-
-RSB 410.331
-RSB 410.332
-RSB 410.334
-
-19
-
-410.11
-
-Art. 70 *
-Synode ecclésiastique
-1
-La représentation suprême de l'Eglise nationale catholique romaine est le
-Synode cantonal. Il est élu pour une durée de quatre ans par les citoyens et
-citoyennes jouissant du droit de vote aux termes de l'article 15 de la présente
-loi.
-2
-
-Sont éligibles au Synode tous les citoyens et citoyennes aptes à voter en
-matière ecclésiastique et qui sont domiciliés dans le ressort territorial de
-l'Eglise nationale catholique romaine.
-Art. 71 *
-Ressort territorial, mode de scrutin
-1
-La Constitution de l'Eglise fixe le mode de scrutin applicable à l'élection des
-délégués au Synode.
-2
-
-Le mode de scrutin est régi par des principes démocratiques.
-
-Art. 71a * Conseil synodal; autorité supérieure de l'Eglise
-1
-L'autorité supérieure d'exécution, d'administration et de surveillance de
-l'Eglise nationale catholique romaine est le Conseil synodal.
-2
-
-Lorsque des actes législatifs prévoient une collaboration de l'autorité
-ecclésiastique supérieure, celle-ci est, pour l'Eglise catholique romaine,
-l'Evêque de Bâle.
-Art. 72 *
-Constitution ecclésiastique et droits populaires
-1
-Sur la base de la législation cantonale et afin de régler les affaires
-ecclésiastiques internes, le Synode cantonal édicte une constitution
-ecclésiastique ainsi que les ordonnances d'exécution y relatives (l'art. 78 a
-demeure réservé). La constitution ecclésiastique et les modifications qui y
-seraient apportées doivent être soumises au vote des membres de l'Eglise
-nationale catholique romaine ayant droit de suffrage en matière ecclésiastique.
-2
-
-Les dispositions et décisions du Synode cantonal qui concernent les affaires
-de l'Eglise nationale catholique romaine et qui, aux termes de la constitution
-elle-même, ne sont pas de la compétence souveraine du Synode cantonal,
-doivent, sur la demande d'un nombre – qui sera fixé dans la Constitution – de
-membres de l'Eglise nationale catholique romaine ayant droit de suffrage en
-matière ecclésiastique ou de paroisses, être soumises au vote des membres
-de l'Eglise nationale catholique romaine ayant droit de suffrage en matière
-ecclésiastique (droit de référendum).
-
-410.11
-
-20
-
-3
-
-Un nombre déterminé – qui sera fixé dans la constitution ecclésiastique – de
-membres de l'Eglise ayant droit de suffrage en matière ecclésiastique ou de
-paroisses peut demander au Synode cantonal que soit édicté, abrogé ou
-modifié un acte ou une décision relatifs aux affaires de l'Eglise nationale
-catholique romaine (droit d'initiative). Les demandes de ce genre peuvent
-revêtir la forme d'une simple proposition ou celle d'un projet rédigé de toutes
-pièces.
-4
-
-La procédure à suivre pour l'application du droit de référendum, la fixation des
-votations et l'exercice du droit d'initiative sont réglés par le Synode cantonal.
-Art. 72a * Droit de proposition et de préavis
-1
-La Constitution de l'Eglise détermine à qui revient le droit de proposition et de
-préavis dans les affaires de l'Eglise catholique romaine, dans la mesure où ces
-affaires sont du ressort des autorités de l'Etat. Ce droit peut être exercé par le
-Synode cantonal ou le Conseil synodal.
-
-2.1.3 L'Eglise nationale catholique chrétienne
-Art. 73 *
-Qualité de membre
-1
-Tous les habitants du canton de Berne qui remplissent les exigences
-statutaires de l'Eglise catholique chrétienne sont membres de cette Eglise. Les
-dispositions de l'article 6 sont réservées.
-Art. 74
-Organisation
-1
-Les affaires intérieures de l'Eglise catholique chrétienne sont administrées
-conformément à sa constitution.
-Art. 75
-Commission catholique chrétienne
-1
-Le droit de proposition et de préconsultation en affaires de l'Eglise catholique
-chrétienne appartient à la Commission catholique chrétienne, en tant que ces
-affaires sont du ressort des autorités de l'Etat.
-2
-
-…*
-
-3
-
-L'organisation de la commission est fixée par la Constitution de l'Eglise. *
-
-Art. 76
-Autorité ecclésiastique supérieure
-1
-Lorsque des actes législatifs prévoient une collaboration de l'autorité
-ecclésiastique supérieure, celle-ci est, pour l'Eglise nationale catholique
-chrétienne, l'Evêque de l'Eglise catholique chrétienne de la Suisse.
-
-21
-
-410.11
-
-2.2 Dispositions finales et transitoires
-Art. 77
-Ministère accompli dans des paroisses de la Diaspora
-1
-Le ministère accompli par des ecclésiastiques du clergé bernois dans des
-paroisses de protestants disséminés situées hors du canton, compte
-entièrement pour la fixation de leur traitement.
-2
-
-…*
-
-Art. 78 *
-
-Pension de retraite des ecclésiastiques catholiques
-romains
-1
-Les dispositions de la loi du 11 juin 1922 sur les pensions de retraite des
-ecclésiastiques1) continuent d'être applicables pour les ecclésiastiques
-catholiques romains âgés de plus de 60 ans et qui ont renoncé à entrer dans la
-Caisse d'assurance de l'administration de l'Etat de Berne.
-Art. 78a * Première constitution de l'Eglise nationale catholique romaine
-1
-L'élaboration de la première constitution de l'Eglise nationale catholique
-romaine ainsi que la règlementation de la votation pour son adoption incombe
-à la Commission catholique romaine en fonction jusqu'à présent.
-Art. 79
-Règlements paroissiaux
-1
-Les paroisses mettront leurs règlements en harmonie avec la présente loi
-dans un délai de trois ans et les soumettront à la sanction du Conseil-exécutif.
-Art. 79a * Fin de la période de fonctions
-1
-Les ecclésiastiques, s'ils sont en poste au moment de l'entrée en vigueur de
-l'article 33 a, ont la possibilité de mener à terme leur période de fonctions.
-Cependant, les ecclésiastiques nommés en vertu de l'article 32, 1 er alinéa et
-les ecclésiastiques auxiliaires sont tenus de prendre leur retraite au plus tard à
-la fin de l'année au cours de laquelle ils ont atteint l'âge de 70 ans.
-Art. 80
-Entrée en vigueur et abrogations
-1
-La présente loi entrera en vigueur le 1 er janvier 1946. Dès cette date, seront
-abrogés:
-1.
-
-1)
-
-la loi du 18 janvier 1874 sur l'organisation des cultes dans le canton de
-Berne;
-
-dépassé
-
-410.11
-
-22
-
-2.
-
-la loi du 3 novembre 1929 sur l'élection des ecclésiastiques et l'extension
-du suffrage féminin en matière paroissiale;
-3. tous actes législatifs et dispositions contraires.
-2
-Le Synode réformé évangélique sera élu à nouveau à l'expiration de la
-période de fonctions actuelle.
-3
-
-Le Conseil-exécutif édictera les ordonnances d'application nécessaires.
-
-T1 Dispositions transitoires de la modification du 12.09.1995 *
-Art. T1-1 *
-1
-Jusqu'à l'entrée en vigueur d'une réglementation du droit de vote (art. 15) par
-les Eglises nationales, les hommes et les femmes qui sont domiciliés dans la
-paroisse depuis trois mois, qui disposent du droit de vote en matière cantonale
-et qui font partie de l'Eglise nationale concernée ont le droit de vote en matière
-ecclésiastique.
-2
-
-Le Grand Conseil fixe par voie d'arrêté les postes d'ecclésiastiques existant
-lors de l'entrée en vigueur de la présente modification, conformément à l'article
-19, 1er alinéa.
-3
-
-a
-
-La première période de fonctions unique pour tous les ecclésiastiques du
-canton de Berne au sens de l'article 32 commence le 1er janvier 2002.
-b
-Les réélections intervenant avant le 1 er janvier 2002 ne sont valables que
-jusqu'à cette date.
-4
-Les ecclésiastiques qui reçoivent des allocations paroissiales peuvent
-continuer à les toucher jusqu'au 31 décembre 2001 au plus tard, dans la
-mesure toutefois où le niveau le plus élevé de la classe de traitement leur
-revenant au moment de l'entrée en vigueur de la présente modification ne s'en
-trouve pas dépassé.
-5
-
-Les paroisses auxquelles le canton a versé au cours des 20 dernières années
-des sommes de rachat pour se libérer de l'obligation de fournir des prestations
-en nature rétrocèdent ces sommes au canton dans la mesure où cette période
-de 20 ans n'a pas été entièrement courue.
-6
-
-Le décret du 31 août 1981 sur l'élection des délégués au Synode de l'Eglise
-catholique romaine reste applicable jusqu'à ce que l'élection soit réglée dans la
-Constitution de l'Eglise catholique romaine (art. 71), mais au plus tard jusqu'au
-31 décembre 2001.
-
-23
-
-410.11
-
-T2 Dispositions transitoires de la modification du 05.04.2011 *
-Art. T2-1 *
-1
-Pour les titulaires de postes d'ecclésiastique élus jusqu'au 31 décembre
-2013, le conseil de paroisse se prononce jusqu'au 30 juin 2013 sur la poursuite
-de l'engagement à partir du 1 er janvier 2014 selon les dispositions de la
-présente loi. L'approbation de l'assemblée paroissiale n'est pas requise en cas
-de poursuite de l'engagement. Si le conseil de paroisse entend mettre fin aux
-rapports de travail, il doit appliquer les dispositions des articles 34 et 34a LEgl.
-
-Berne, 24 janvier 1945
-
-Au nom du Grand Conseil,
-le président: Meyer
-le chancelier: Schneider
-
-410.11
-
-24
-
 Tableau des modifications par date de décision
 Décision
-06.05.1945
-28.02.1965
-28.02.1965
-28.02.1965
-29.09.1968
-29.09.1968
-07.06.1970
-07.06.1970
-04.05.1976
-04.05.1976
-04.05.1976
-04.05.1976
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-04.12.1983
-09.12.1985
-09.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
+21.03.2018
 
-Entrée en
-vigueur
-01.01.1946
-01.04.1965
-01.04.1965
-01.04.1965
-01.01.1969
-01.01.1969
-01.01.1971
-01.01.1971
-01.10.1976
-01.10.1976
-01.10.1976
-01.10.1976
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.09.1984
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
+Entrée en vigueur
+01.01.2020
 
 Elément
 
@@ -1376,2026 +776,31 @@ Modification
 Référence ROB
 
 Texte législatif
-Art. 22
-Art. 26
-Art. 30a
-Art. 56
-Art. 58
-Art. 23 al. 1
-Art. 52
-Art. 36
-Art. 56
-Art. 58
-Art. 65
-Art. 4
-Art. 7 al. 2
-Art. 15
-Art. 16
-Art. 20 al. 3
-Art. 23 al. 2
-Art. 61 al. 3
-Art. 62 al. 2
-Art. 65 al. 1
-Art. 65 al. 2
-Art. 70
-Art. 71
-Art. 71a
-Art. 72
-Art. 72a
-Art. 78a
-Art. 15
-Art. 33a
-Art. 79a
-Art. 10 al. 2
-Art. 27
-Art. 29
-Art. 30 al. 1
-Art. 30a al. 1
-Art. 54
-Art. 61 al. 1
-Art. 63
-Art. 64
-Art. 77 al. 2
 
 première version
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
 
-1945 d 81 | f 93
-1965 d 45 | f 41
-1965 d 45 | f 41
-1965 d 45 | f 41
-1968 d 204 | f 195
-1968 d 204 | f 195
-1970 d 207 | f 218
-1970 d 207 | f 218
-1976 d 95 | f 90
-1976 d 95 | f 90
-1976 d 95 | f 90
-1976 d 95 | f 90
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1983 d 323 | f 335
-1986 d 38 | f 42
-1986 d 38 | f 42
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-
-25
-Décision
+18-062
 
 410.11
 
-11.12.1985
-26.11.1989
-17.09.1992
-17.09.1992
-17.09.1992
-17.09.1992
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-10.11.1993
-10.11.1993
-12.09.1995
-
-Entrée en
-vigueur
-01.07.1986
-01.01.1990
-15.12.1992
-15.12.1992
-15.12.1992
-15.12.1992
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.07.1996
-
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.1997
-01.07.1996
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 78
-Art. 15
-Art. 11
-Art. 23 al. 1
-Art. 52
-Art. 55
-Art. 8 al. 3
-Art. 10 al. 2
-Art. 12
-Art. 13
-Art. 33
-Art. 34
-Art. 42
-Art. 50
-Art. 52
-Art. 53
-Art. 6 al. 3
-Art. 23 al. 1
-Titre de l'acte
-législatif
-Préambule
-Art. 1 al. 1
-Art. 2 al. 1
-Art. 2 al. 2
-Art. 2 al. 3
-Art. 3 al. 2
-Art. 3 al. 3
-Art. 4
-Art. 5
-Art. 6 al. 4
-Art. 7 al. 1
-Art. 7 al. 3
-Art. 8 al. 1
-Art. 15
-Art. 19 al. 1
-Art. 19 al. 2
-Art. 19a
-Art. 24
-Art. 24 al. 1, 3.
-Art. 25
-Art. 27
-Art. 28
-Art. 29
-Art. 30 al. 1
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-1986 d 40 | f 44
-1989 d 449 | f 463
-1992 d 332 | f 316
-1992 d 332 | f 316
-1992 d 332 | f 316
-1992 d 332 | f 316
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 696 | f 714
-1993 d 696 | f 714
-96-26
-
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-
-410.11
-Décision
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-
-26
-Entrée en
-vigueur
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.1997
-01.01.1997
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 30 al. 2
-Art. 30 al. 3
-Art. 31
-Art. 32 al. 2
-Art. 32 al. 3
-Art. 32 al. 4
-Art. 32 al. 5
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 50
-Art. 51
-Art. 52
-Art. 53
-Titre 1.5
-Art. 54
-Art. 54
-Art. 54a
-Art. 56
-Art. 57
-Art. 58
-Art. 59
-Art. 59 al. 1
-Art. 59 al. 2
-Art. 59 al. 3
-Art. 59a
-Art. 62 al. 3
-Art. 62 al. 5
-Art. 63 al. 2
-Art. 63 al. 3
-Art. 71
-Art. 73
-Art. 75 al. 2
-
-abrogé
-introduit
-modifié
-modifié
-abrogé
-introduit
-introduit
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-modifié
-modifié
-titre modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-abrogé
-modifié
-modifié
-abrogé
-
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-
-27
-Décision
-
-410.11
-
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1996
-19.04.2004
-16.09.2004
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-28.03.2006
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-29.10.2008
-24.03.2010
-05.04.2011
-
-Entrée en
-vigueur
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.2005
-01.07.2005
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2010
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.11.2010
-01.01.2012
-
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 75 al. 3
-Titre T1
-Art. T1-1
-Art. 8 al. 2
-Art. 54a
-Art. 29
-Art. 11
-Art. 11
-Art. 19a al. 1
-Art. 19a al. 3
-Art. 19a al. 4
-Art. 20 al. 1
-Art. 20 al. 2
-Art. 20 al. 4
-Art. 21
-Art. 21
-Art. 22
-Art. 22
-Art. 26 al. 1
-Art. 30 al. 2
-Art. 32
-Art. 32 al. 2
-Art. 56
-Art. 58 al. 1
-Art. 33
-Art. 53
-Art. 53
-Art. 64 al. 2
-Art. 33
-Art. 8 al. 2
-Titre de l'acte
-législatif
-Art. 16 al. 1
-Art. 26
-Art. 26 al. 1
-Art. 29
-Art. 30
-Art. 30 al. 1
-Art. 30 al. 4
-Titre 1.4
-Art. 31
-Art. 31
-Art. 32
-Art. 32 al. 1
-
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-introduit
-titre modifié
-abrogé
-abrogé
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-96-26
-96-26
-96-26
-96-26
-04-72
-05-45
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-08-134 | 09-90
-08-109
-08-109
-08-109
-08-109
-08-123
-10-75
-11-95
-
-modifié
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-introduit
-modifié
-titre modifié
-modifié
-titre modifié
-modifié
-
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-
-410.11
-Décision
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-04.09.2012
-04.09.2012
-23.09.2012
-23.09.2012
-
-28
-Entrée en
-vigueur
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2013
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 32 al. 2
-Art. 32 al. 4
-Art. 32 al. 5
-Art. 33
-Art. 33
-Art. 33a
-Art. 33a al. 2
-Art. 33a al. 3
-Art. 34
-Art. 34
-Art. 34a
-Art. 35
-Art. 35
-Art. 51
-Art. 54a
-Titre T2
-Art. T2-1
-Art. 63
-Art. 63 al. 3
-Art. 3a
-Art. 8 al. 2
-
-modifié
-abrogé
-abrogé
-modifié
-titre modifié
-titre modifié
-modifié
-abrogé
-titre modifié
-modifié
-introduit
-titre modifié
-modifié
-abrogé
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-13-12
-13-12
-12-83
-12-83
-
-29
-
-410.11
+18
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
+Texte législatif
+
+21.03.2018
+
+Entrée en vigueur
+01.01.2020
+
 Modification
 
 Référence ROB
-
-06.05.1945
-12.09.1995
-
-Entrée en
-vigueur
-01.01.1946
-01.07.1996
-
-Texte législatif
-Titre de l'acte
-législatif
-Titre de l'acte
-législatif
-Préambule
-Art. 1 al. 1
-Art. 2 al. 1
-Art. 2 al. 2
-Art. 2 al. 3
-Art. 3 al. 2
-Art. 3 al. 3
-Art. 3a
-Art. 4
-Art. 4
-Art. 5
-Art. 6 al. 3
-Art. 6 al. 4
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 7 al. 3
-Art. 8 al. 1
-Art. 8 al. 2
-Art. 8 al. 2
-Art. 8 al. 2
-Art. 8 al. 3
-Art. 10 al. 2
-Art. 10 al. 2
-Art. 11
-Art. 11
-Art. 11
-Art. 12
-Art. 13
-Art. 15
-Art. 15
-Art. 15
-Art. 15
-Art. 16
-Art. 16 al. 1
-Art. 19 al. 1
-Art. 19 al. 2
 
 première version
-modifié
 
-1945 d 81 | f 93
-96-26
-
-05.04.2011
-
-01.01.2012
-
-modifié
-
-11-95
-
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-23.09.2012
-05.11.1980
-12.09.1995
-12.09.1995
-10.11.1993
-12.09.1995
-12.09.1995
-05.11.1980
-12.09.1995
-12.09.1995
-12.09.1996
-24.03.2010
-23.09.2012
-23.06.1993
-11.12.1985
-23.06.1993
-17.09.1992
-23.02.2005
-23.02.2005
-23.06.1993
-23.06.1993
-05.11.1980
-04.12.1983
-26.11.1989
-12.09.1995
-05.11.1980
-05.04.2011
-12.09.1995
-12.09.1995
-
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.2013
-01.05.1981
-01.07.1996
-01.07.1996
-01.01.1994
-01.07.1996
-01.07.1996
-01.05.1981
-01.07.1996
-01.07.1996
-01.07.1996
-01.11.2010
-01.01.2013
-01.01.1994
-01.07.1986
-01.01.1994
-15.12.1992
-01.01.2006
-01.01.2006
-01.01.1994
-01.01.1994
-01.05.1981
-01.09.1984
-01.01.1990
-01.07.1996
-01.05.1981
-01.01.2012
-01.07.1996
-01.07.1996
-
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-modifié
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-12-83
-1980 d 243 | f 245
-96-26
-96-26
-1993 d 696 | f 714
-96-26
-96-26
-1980 d 243 | f 245
-96-26
-96-26
-96-26
-10-75
-12-83
-1993 d 425 | f 445
-1986 d 40 | f 44
-1993 d 425 | f 445
-1992 d 332 | f 316
-05-107
-05-107
-1993 d 425 | f 445
-1993 d 425 | f 445
-1980 d 243 | f 245
-1983 d 323 | f 335
-1989 d 449 | f 463
-96-26
-1980 d 243 | f 245
-11-95
-96-26
-96-26
-
-410.11
-
-30
-
-Elément
-
-Décision
-
-Art. 19a
-Art. 19a al. 1
-Art. 19a al. 3
-Art. 19a al. 4
-Art. 20 al. 1
-Art. 20 al. 2
-Art. 20 al. 3
-Art. 20 al. 4
-Art. 21
-Art. 21
-Art. 22
-Art. 22
-Art. 22
-Art. 23 al. 1
-Art. 23 al. 1
-Art. 23 al. 1
-Art. 23 al. 2
-Art. 24
-Art. 24 al. 1, 3.
-Art. 25
-Art. 26
-Art. 26
-Art. 26 al. 1
-Art. 26 al. 1
-Art. 27
-Art. 27
-Art. 28
-Art. 29
-Art. 29
-Art. 29
-Art. 29
-Art. 30
-Art. 30 al. 1
-Art. 30 al. 1
-Art. 30 al. 1
-Art. 30 al. 2
-Art. 30 al. 2
-Art. 30 al. 3
-Art. 30 al. 4
-Art. 30a
-Art. 30a al. 1
-Titre 1.4
-Art. 31
-Art. 31
-
-12.09.1995
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-05.11.1980
-23.02.2005
-23.02.2005
-23.02.2005
-28.02.1965
-23.02.2005
-23.02.2005
-07.06.1970
-17.09.1992
-10.11.1993
-05.11.1980
-12.09.1995
-12.09.1995
-12.09.1995
-28.02.1965
-05.04.2011
-23.02.2005
-05.04.2011
-11.12.1985
-12.09.1995
-12.09.1995
-11.12.1985
-12.09.1995
-16.09.2004
-05.04.2011
-05.04.2011
-11.12.1985
-12.09.1995
-05.04.2011
-12.09.1995
-23.02.2005
-12.09.1995
-05.04.2011
-28.02.1965
-11.12.1985
-05.04.2011
-12.09.1995
-05.04.2011
-
-Entrée en
-vigueur
-01.07.1996
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.05.1981
-01.01.2006
-01.01.2006
-01.01.2006
-01.04.1965
-01.01.2006
-01.01.2006
-01.01.1971
-15.12.1992
-01.01.1994
-01.05.1981
-01.07.1996
-01.07.1996
-01.07.1996
-01.04.1965
-01.01.2012
-01.01.2006
-01.01.2012
-01.07.1986
-01.07.1996
-01.07.1996
-01.07.1986
-01.01.1997
-01.07.2005
-01.01.2012
-01.01.2012
-01.07.1986
-01.07.1996
-01.01.2012
-01.07.1996
-01.01.2006
-01.07.1996
-01.01.2012
-01.04.1965
-01.07.1986
-01.01.2012
-01.07.1996
-01.01.2012
-
-Modification
-
-Référence ROB
-
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-introduit
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-
-96-26
-05-107
-05-107
-05-107
-05-107
-05-107
-1980 d 243 | f 245
-05-107
-05-107
-05-107
-1965 d 45 | f 41
-05-107
-05-107
-1970 d 207 | f 218
-1992 d 332 | f 316
-1993 d 696 | f 714
-1980 d 243 | f 245
-96-26
-96-26
-96-26
-1965 d 45 | f 41
-11-95
-05-107
-11-95
-1986 d 40 | f 44
-96-26
-96-26
-1986 d 40 | f 44
-96-26
-05-45
-11-95
-11-95
-1986 d 40 | f 44
-96-26
-11-95
-96-26
-05-107
-96-26
-11-95
-1965 d 45 | f 41
-1986 d 40 | f 44
-11-95
-96-26
-11-95
-
-31
-
-410.11
-
-Elément
-
-Décision
-
-Art. 31
-Art. 32
-Art. 32
-Art. 32 al. 1
-Art. 32 al. 2
-Art. 32 al. 2
-Art. 32 al. 2
-Art. 32 al. 3
-Art. 32 al. 4
-Art. 32 al. 4
-Art. 32 al. 5
-Art. 32 al. 5
-Art. 33
-Art. 33
-Art. 33
-Art. 33
-Art. 33
-Art. 33a
-Art. 33a
-Art. 33a al. 2
-Art. 33a al. 3
-Art. 34
-Art. 34
-Art. 34
-Art. 34a
-Art. 35
-Art. 35
-Art. 36
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 50
-
-05.04.2011
-23.02.2005
-05.04.2011
-05.04.2011
-12.09.1995
-23.02.2005
-05.04.2011
-12.09.1995
-12.09.1995
-05.04.2011
-12.09.1995
-05.04.2011
-23.06.1993
-10.04.2008
-29.10.2008
-05.04.2011
-05.04.2011
-09.12.1985
-05.04.2011
-05.04.2011
-05.04.2011
-23.06.1993
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-04.05.1976
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-23.06.1993
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-23.06.1993
-
-Entrée en
-vigueur
-01.01.2012
-01.01.2006
-01.01.2012
-01.01.2012
-01.07.1996
-01.01.2006
-01.01.2012
-01.07.1996
-01.07.1996
-01.01.2012
-01.07.1996
-01.01.2012
-01.01.1994
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2012
-01.07.1986
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.1994
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.10.1976
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.1994
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.1994
-
-Modification
-
-Référence ROB
-
-titre modifié
-titre modifié
-titre modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-titre modifié
-introduit
-titre modifié
-modifié
-abrogé
-modifié
-modifié
-titre modifié
-introduit
-modifié
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-
-11-95
-05-107
-11-95
-11-95
-96-26
-05-107
-11-95
-96-26
-96-26
-11-95
-96-26
-11-95
-1993 d 425 | f 445
-08-109
-08-123
-11-95
-11-95
-1986 d 38 | f 42
-11-95
-11-95
-11-95
-1993 d 425 | f 445
-11-95
-11-95
-11-95
-11-95
-11-95
-1976 d 95 | f 90
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-1993 d 425 | f 445
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-1993 d 425 | f 445
-
-410.11
-
-32
-
-Elément
-
-Décision
-
-Art. 50
-Art. 51
-Art. 51
-Art. 52
-Art. 52
-Art. 52
-Art. 52
-Art. 53
-Art. 53
-Art. 53
-Art. 53
-Titre 1.5
-Art. 54
-Art. 54
-Art. 54
-Art. 54a
-Art. 54a
-Art. 54a
-Art. 55
-Art. 56
-Art. 56
-Art. 56
-Art. 56
-Art. 57
-Art. 58
-Art. 58
-Art. 58
-Art. 58 al. 1
-Art. 59
-Art. 59 al. 1
-Art. 59 al. 2
-Art. 59 al. 3
-Art. 59a
-Art. 61 al. 1
-Art. 61 al. 3
-Art. 62 al. 2
-Art. 62 al. 3
-Art. 62 al. 5
-Art. 63
-Art. 63
-Art. 63 al. 2
-Art. 63 al. 3
-Art. 63 al. 3
-Art. 64
-
-12.09.1995
-12.09.1995
-05.04.2011
-07.06.1970
-17.09.1992
-23.06.1993
-12.09.1995
-23.06.1993
-12.09.1995
-10.04.2008
-10.04.2008
-12.09.1995
-11.12.1985
-12.09.1995
-12.09.1995
-12.09.1995
-19.04.2004
-05.04.2011
-17.09.1992
-29.09.1968
-04.05.1976
-12.09.1995
-23.02.2005
-12.09.1995
-29.09.1968
-04.05.1976
-12.09.1995
-28.03.2006
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-11.12.1985
-05.11.1980
-05.11.1980
-12.09.1995
-12.09.1995
-11.12.1985
-04.09.2012
-12.09.1995
-12.09.1995
-04.09.2012
-11.12.1985
-
-Entrée en
-vigueur
-01.07.1996
-01.07.1996
-01.01.2012
-01.01.1971
-15.12.1992
-01.01.1994
-01.07.1996
-01.01.1994
-01.07.1996
-01.01.2009
-01.01.2009
-01.07.1996
-01.07.1986
-01.01.1997
-01.01.1997
-01.07.1996
-01.01.2005
-01.01.2012
-15.12.1992
-01.01.1969
-01.10.1976
-01.07.1996
-01.01.2006
-01.07.1996
-01.01.1969
-01.10.1976
-01.07.1996
-01.01.2010
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1986
-01.05.1981
-01.05.1981
-01.07.1996
-01.07.1996
-01.07.1986
-01.01.2014
-01.07.1996
-01.07.1996
-01.01.2014
-01.07.1986
-
-Modification
-
-Référence ROB
-
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-titre modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-
-96-26
-96-26
-11-95
-1970 d 207 | f 218
-1992 d 332 | f 316
-1993 d 425 | f 445
-96-26
-1993 d 425 | f 445
-96-26
-08-109
-08-109
-96-26
-1986 d 40 | f 44
-96-26
-96-26
-96-26
-04-72
-11-95
-1992 d 332 | f 316
-1968 d 204 | f 195
-1976 d 95 | f 90
-96-26
-05-107
-96-26
-1968 d 204 | f 195
-1976 d 95 | f 90
-96-26
-08-134 | 09-90
-96-26
-96-26
-96-26
-96-26
-96-26
-1986 d 40 | f 44
-1980 d 243 | f 245
-1980 d 243 | f 245
-96-26
-96-26
-1986 d 40 | f 44
-13-12
-96-26
-96-26
-13-12
-1986 d 40 | f 44
-
-33
-
-410.11
-
-Elément
-
-Décision
-
-Art. 64 al. 2
-Art. 65
-Art. 65 al. 1
-Art. 65 al. 2
-Art. 70
-Art. 71
-Art. 71
-Art. 71a
-Art. 72
-Art. 72a
-Art. 73
-Art. 75 al. 2
-Art. 75 al. 3
-Art. 77 al. 2
-Art. 78
-Art. 78a
-Art. 79a
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-
-10.04.2008
-04.05.1976
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-12.09.1995
-05.11.1980
-05.11.1980
-05.11.1980
-12.09.1995
-12.09.1995
-12.09.1995
-11.12.1985
-11.12.1985
-05.11.1980
-09.12.1985
-12.09.1995
-12.09.1995
-05.04.2011
-05.04.2011
-
-Entrée en
-vigueur
-01.01.2009
-01.10.1976
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.07.1996
-01.05.1981
-01.05.1981
-01.05.1981
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1986
-01.07.1986
-01.05.1981
-01.07.1986
-01.07.1996
-01.07.1996
-01.01.2012
-01.01.2012
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-abrogé
-modifié
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-
-08-109
-1976 d 95 | f 90
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-96-26
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-96-26
-96-26
-96-26
-1986 d 40 | f 44
-1986 d 40 | f 44
-1980 d 243 | f 245
-1986 d 38 | f 42
-96-26
-96-26
-11-95
-11-95
+18-062
