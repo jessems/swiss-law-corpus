@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101091/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/101094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ betreffend die Festsetzung der fakturierbaren
 Kosten und der Restbeiträge der öffentlichen
 Hand für die Tages- oder
 Nachtpflegestrukturen
-vom 19.12.2018 (Stand 01.01.2019)
+vom 18.12.2019 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -54,7 +54,7 @@ der Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15.
 805.120
 Art. 2
 
-Fakturierbare Kosten 2019
+Fakturierbare Kosten 2020
 
 Für die die Tages- oder Nachtpflegestrukturen betragen die fakturierbaren
 Kosten für die Pflegeleistungen pro Tag:
@@ -78,11 +78,11 @@ e)
 
 bei einem Pflegebedarf von 81 bis 100 Minuten:
 
-Fr. 14.50
-Fr. 29.00
-Fr. 48.00
-Fr. 66.00
-Fr. 85.50
+Fr. 16.00
+Fr. 30.00
+Fr. 49.00
+Fr. 67.00
+Fr. 87.00
 
 f)
 g)
@@ -110,7 +110,7 @@ Fr. 181.50
 Fr. 199.50
 Fr. 231.50
 
-Restbeitrag 2019
+Restbeitrag 2020
 
 Für die die Tages- oder Nachtpflegestrukturen betragen die Restbeiträge
 der öffentlichen Hand an den Pflegekosten pro Tag:
@@ -130,10 +130,10 @@ d)
 
 bei einem Pflegebedarf von 61 bis 80 Minuten:
 
-Fr. 5.50
-Fr. 11.00
-Fr. 21.00
-Fr. 30.00
+Fr. 6.40
+Fr. 10.80
+Fr. 20.20
+Fr. 28.60
 
 2
 
@@ -152,7 +152,7 @@ bei einem Pflegebedarf von 181 bis 200 Minuten:
 bei einem Pflegebedarf von 201 bis 220 Minuten:
 bei einem Pflegebedarf von mehr als 220 Minuten:
 
-Fr. 40.50
+Fr. 39.00
 
 g)
 h)
@@ -163,13 +163,13 @@ l)
 
 Art. 4
 
-Fr. 49.00
-Fr. 59.50
-Fr. 69.50
-Fr. 81.00
-Fr. 91.50
-Fr. 100.50
-Fr. 123.50
+Fr. 45.40
+Fr. 55.30
+Fr. 64.70
+Fr. 75.60
+Fr. 85.50
+Fr. 93.90
+Fr. 116.30
 
 Schlussbestimmungen
 
@@ -182,12 +182,12 @@ Das für die Gesundheit zuständigen Departements wird mit der Ausführung diese
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-19.12.2018
+18.12.2019
 
 4
 
 Inkrafttreten
-01.01.2019
+01.01.2020
 
 Element
 Erlass
@@ -196,7 +196,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2019-009
+RO/AGS 2020-003
 
 805.120
 
@@ -205,15 +205,15 @@ Element
 Erlass
 
 Beschluss
-19.12.2018
+18.12.2019
 
 Inkrafttreten
-01.01.2019
+01.01.2020
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2019-009
+RO/AGS 2020-003
 
 5
