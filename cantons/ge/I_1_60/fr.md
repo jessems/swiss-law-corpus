@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60"
 title: "Loi sur le tourisme"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/176451/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31512"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ I 1 60
 
 Tableau historique
 du 24 juin 1993
-(Entrée en vigueur : 1 er janvier 1994)
+(Entrée en vigueur : 1er janvier 1994)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -25,8 +25,8 @@ Chapitre I Dispositions générales
 Art. 1 But
 1 La présente loi a pour but de favoriser la promotion et le développement du tourisme.
 2 Elle vise notamment :
-a) à développer un tourisme de qualité correspondant à la demande, mettant en valeur les richesses naturelles et historiques, les événements culturels et sportifs ainsi que les
-traditions du canton de Genève;
+a) à développer un tourisme de qualité correspondant à la demande, mettant en valeur les richesses naturelles, culturelles, agricoles, historiques et industrielles, les événements
+culturels et sportifs ainsi que les traditions du canton de Genève; (16)
 b) à stimuler la promotion du tourisme pour Genève;
 c) à soutenir l’économie par le développement du tourisme.
 Art. 2 (11) Organismes chargés du tourisme
@@ -38,8 +38,8 @@ Chapitre II(11) Fondation Genève Tourisme & Congrès
 Art. 3 Principes
 1 La fondation de droit privé est organisée conformément aux articles 80 à 89 du code civil suisse, du 10 décembre 1907. Elle est déclarée d’utilité publique. (11)
 2 Ses statuts sont soumis à l’approbation du Conseil d’Etat.
-3 L’Etat, la Ville de Genève, l’Association des communes genevoises, les milieux du tourisme ainsi que les milieux économiques concernés sont représentés au sein des instances
-dirigeantes de la fondation. La représentation des milieux du tourisme est majoritaire.(11)
+3 L’Etat, la Ville de Genève, l’Association des communes genevoises, les milieux du tourisme, des experts de la promotionainsi que les milieux économiques concernés sont
+représentés au sein des instances dirigeantes de la fondation. La représentation des milieux du tourisme est majoritaire.(16)
 4 La fondation soumet chaque année un rapport de gestion au Conseil d’Etat; celui-ci est transmis au Grand Conseil pour information. (11)
 5 La fondation est soumise aux contrôles institués par la loi sur la surveillance de l’Etat, du 13 mars 2014. (13)
 6 La fondation veille à une utilisation rationnelle et efficace des ressources mises à sa disposition. (11)
@@ -56,7 +56,12 @@ g) de mettre en œuvre une politique active de promotion touristique de Genève,
 h) de veiller au développement coordonné des activités et de la promotion touristique à l’échelle régionale, nationale et internationale; (11)
 i) de décider de l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du tourisme. (11)
 2 Les décisions de la fondation prises en application de l’alinéa 1, lettre i, sont définitives. (11)
-3 La fondation tient compte, dans l’accomplissement de ses tâches, des exigences liées au développement durable. (11)
+3 La fondation tient compte, dans l’accomplissement de ses tâches, des exigences liées au développement durable et aux nouvelles technologies. (16)
+4 La fondation tient compte, dans l’établissement de son budget, des exigences posées par le Conseil d’Etat concernant l’utilisation des produits des taxes de séjour et de tourisme. Les
+modalités de ce contrôle peuvent être définies dans une convention conclue entre l’Etat de Genève et la fondation.(16)
+Art. 4A (16) Collaboration régionale
+La fondation collabore avec des organismes chargés de tâches similaires ayant leur siège dans la région à condition que les projets soient cofinancés, en principe à part égale, par la
+fondation et l’organisme collaborant.
 Art. 5 Ressources
 Les ressources gérées par la fondation sont constituées par :
 a) les subventions de l’Etat, de la Ville de Genève et des autres communes concernées;
@@ -82,9 +87,10 @@ b) d’aider la fondation dans l’accomplissement de la réalisation des buts d
 
 Chapitre IV(11) Taxe de séjour
 Art. 8 Principe
+
 Il est perçu une taxe de séjour, dont le produit est affecté au financement de l'accueil, de l'information et de l'assistance touristiques, ainsi que de manifestations et d'installations
 directement liées au tourisme, créées pour les hôtes et utiles de manière prépondérante à ceux-ci. Une partie du produit de cette taxe de séjour est également affectée au financement
-d'un titre de transport valable sur Unireso pour la durée du séjour des touristes; la part en est fixée par le Conseil d'Etat.(5)
+d’un titre de transport valable sur Unireso et à d’autres avantages et offres pour la durée du séjour des touristes; la part en est fixée par le Conseil d’Etat.(16)
 Art. 9 Assujettissement
 Sont assujettis à la taxe de séjour tous les hôtes de passage ou en séjour, qui n’ont pas leur domicile fiscal dans le canton et qui bénéficient, sur une base volontaire, d’une prestation
 d’hébergement à titre onéreux.
@@ -92,17 +98,16 @@ Art. 10 Exonération
 Sont exonérés de cette taxe :
 a) les personnes qui ont leur domicile fiscal dans le canton au sens de l'article 2 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009; (8)
 b) les personnes incorporées dans l’armée et la protection civile, lorsqu’elles sont en service commandé;
-
 c) les patients et pensionnaires d’hôpitaux, de cliniques, de homes et d’établissements pour personnes âgées ou handicapées;
 d) les personnes qui séjournent de manière durable dans le canton pour y fréquenter un établissement public d’instruction, un institut ou un pensionnat, ou encore pour y faire un
 apprentissage.
 Art. 11 Mode de perception
 La taxe de séjour est perçue par personne et par nuitée ou par forfait.
 Art. 12(5) Taxe par nuitée
-1 La taxe de séjour, par personne et par nuitée, est comprise entre 1,5 franc et 6 francs, selon la catégorie de l'établissement ou le type d'hébergement. Elle est fixée par le règlement
-d'application de la présente loi.
-2 Le montant de la taxe est adopté par le Conseil d'Etat après consultation des organismes concernés. Il en va de même de toute modification de son montant, à l'exception de
-l'indexation effectuée en application de l'article 33A.
+1 La taxe de séjour, par personne et par nuitée, fait l’objet d’un tarif unique compris entre 3,5 francs et 5 francs, qui est fixé par le règlement d’application de la présente loi. (16)
+2 En dérogation à l’alinéa 1, la taxe de séjour pour les nuitées dans les campings est comprise entre 2 francs et 3 francs. (16)
+3 Le montant de la taxe est adopté par le Conseil d'Etat après consultation des organismes concernés. Il en va de même de toute modification de son montant, à l'exception de
+l'indexation effectuée en application de l'article 33A.(16)
 Art. 13 Taxes forfaitaires
 Assujettissement
 
@@ -111,19 +116,23 @@ camping, ainsi que les membres de leur famille, indépendamment de la durée tot
 Art. 14(5) Montant
 Toute personne assujettie au paiement d’une taxe de séjour forfaitaire s’acquitte d’un montant compris entre 60 francs et 200 francs. Le Conseil d'Etat fixe les modalités.
 Art. 15 Débiteurs de la taxe
-1 Est débiteur de la taxe celui qui exploite un établissement hôtelier ou para-hôtelier, une place de camping, une auberge de jeunesse ou toute autre forme d’établissement
-d’hébergement, ou qui tire profit d’une chose louée.
-2 Le débiteur de la taxe de séjour est responsable de son encaissement auprès des hôtes ou des locataires et de son versement à l’autorité de perception.
-3 Est en outre débiteur de la taxe, pour lui-même ainsi que pour les membres de sa famille, le propriétaire visé à l’article 13. Il est également responsable du versement de la taxe
-forfaitaire annuelle à l’autorité de perception.
+1 Est débiteur de la taxe par personne et par nuitée celui qui exploite un établissement hôtelier ou para-hôtelier, une place de camping, une auberge de jeunesse ou toute autre forme
+d’établissement d’hébergement, ou qui tire profit d’une chose louée.(16)
+2 Le débiteur de la taxe de séjour par personne et par nuitée est responsable de son encaissement auprès des hôtes ou des locataires et de son versement à l’autorité de
+perception.(16)
+3 Le débiteur de la taxe par personne et par nuitée peut conclure un accord avec un exploitant de plateforme électronique d’hébergement portant sur l’encaissement par ce dernier de
+la taxe de séjour par personne et par nuitée auprès du touriste et son versement à l’autorité de perception. Cela présuppose l’existence d’un contrat de prestations entre l’exploitant de
+plateforme électronique d’hébergement et l’autorité compétente en matière de tourisme. (16)
+4 Est en outre débiteur de la taxe, pour lui-même ainsi que pour les membres de sa famille, le propriétaire visé à l’article 13. Il est également responsable du versement de la taxe
+forfaitaire annuelle à l’autorité de perception.(16)
 Art. 16 Perception
-1 Le débiteur de la taxe au sens de l’article 15, alinéa 1, doit verser une fois par trimestre à l’autorité de perception les montants correspondant au nombre de nuitées enregistrées avec
-un relevé de celles-ci et des taxes perçues.
+1 Le débiteur de la taxe par personne et par nuitée ou l’exploitant d’une plateforme électronique d’hébergement doit verser une fois par trimestre à l’autorité de perception les montants
+correspondant au nombre de nuitées enregistrées avec un relevé de celles-ci et des taxes perçues.(16)
 2 Il établit la liste récapitulative des nuitées enregistrées et des taxes perçues durant l’année civile et la remet à l’autorité de perception jusqu’au 31 janvier de l’année suivante au plus
 tard.
 3 L’autorité de perception contrôle la liste récapitulative. Elle rend une décision de taxation motivée lorsqu’elle s’écarte des indications fournies par le débiteur de la taxe.
-4 Le débiteur de la taxe forfaitaire au sens de l’article 15, alinéa 3, remplit chaque année une formule de déclaration. Sur la base de cette formule, l’autorité de perception établit et
-notifie un bordereau de taxation.
+4 Le débiteur de la taxe forfaitaire au sens de l’article 15, alinéa 4, remplit chaque année une formule de déclaration. Sur la base de cette formule, l’autorité de perception établit et
+notifie un bordereau de taxation.(16)
 
 Chapitre V(11) Taxes de tourisme
 Art. 17 Principe
@@ -132,9 +141,9 @@ a)(5)
 b)(5)
 c)(5)
 d) taxe de promotion du tourisme. (5)
-Art. 18(11) Affectation
+Art. 18(16) Affectation
 Le produit des taxes de tourisme est affecté au développement et à la promotion du tourisme, qui comprend notamment le renforcement de la promotion de Genève à l’étranger ainsi
-que le renforcement de la collaboration avec d’autres organismes chargés de tâches similaires, au sens de l’article 4, alinéa 1, lettre h.
+que le renforcement de la collaboration avec d’autres organismes chargés de tâches similaires, au sens des articles 4, alinéa 1, lettre h, et 4A.
 Art. 19(5) Assujettissement
 Sont assujettis au paiement des taxes de tourisme les bénéficiaires économiques directs ou indirects du tourisme, exerçant les activités ou fournissant les prestations énumérées aux
 articles 25 à 27.
@@ -154,6 +163,7 @@ b) importance touristique du secteur géographique où s’exerce l’activité 
 Art. 25A(5) Etablissements d'hébergement
 1 La taxe de promotion du tourisme due par les hôtels et autres établissements voués à l’hébergement prévus par l’article 3, lettre m, de la loi sur la restauration, le débit de boissons,
 l'hébergement et le divertissement, du 19 mars 2015, est déterminée, à l’exclusion des campings et auberges de jeunesse, en fonction de leur classification. (15)
+
 2 Le Conseil d'Etat fixe le montant de la taxe de base dans les limites suivantes :
 a) 1 étoile
 
@@ -181,7 +191,6 @@ au prorata du nombre de mois restant à courir jusqu'à la fin de l'année civil
 cas échéant, rembourse la part de la taxe perçue en trop. Le remboursement intervient sans intérêts.
 Art. 26(5) Perception
 L'autorité de perception établit et notifie les bordereaux de taxation sur la base des formules de déclaration remplies par les débiteurs de la taxe.
-
 Art. 27 Réclamation
 1 Les décisions de taxation rendues conformément à l’article 26 peuvent faire l’objet d’une réclamation motivée auprès de l’autorité de perception.
 Exonération
@@ -240,6 +249,7 @@ règlement d’exécution.
 faillite, du 11 avril 1889.
 Art. 35(6) Prescription
 L'action pénale et la peine se prescrivent par 5 ans.
+
 Art. 36(5) Recours
 Les décisions de l'autorité de perception prises en application de la présente loi peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (10).
 
@@ -296,11 +306,13 @@ Entrée en vigueur
 13.03.2014
 19.03.2015
 19.03.2015
+22.11.2019
 
 12.11.2012
 01.06.2014
 01.01.2016
 01.01.2016
+01.01.2020
 
 Modifications :
 1. n.t. : 20/2
@@ -322,3 +334,5 @@ a. : titre I ( d. : titres II-V >> chap. IV-VIII), 5/2, chap. I du titre III ( d
 13. n.t. : 3/5
 14. n.t. : 30/2
 15. n.t. : 25A/1
+16. n. : 4/4, 4A, ( d. : 12/2 >> 12/3) 12/2, ( d. : 15/3 >> 15/4) 15/3;
+n.t. : 1/2a, 3/3, 4/3, 8 phr. 2, 12/1, 15/1, 15/2, 16/1, 16/4, 18
