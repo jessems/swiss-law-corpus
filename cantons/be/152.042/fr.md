@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.042"
 title: "Verordnung über die Informations- und Telekommunikationstechnik der Kantonsverwaltung"
 lang: "fr"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/134503/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/134504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24115"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les technologies de l’information et de la communication de
 l’administration cantonale (OTIC)
-du 24.01.2018 (état au 01.03.2018)
+du 24.01.2018 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 21, alinéa 1 de la loi du 20 juin 1995 sur l'organisation du Conseilexécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -37,8 +37,7 @@ Elle a pour but de garantir l'efficacité, l'efficience et le pilotage de l'util
 des TIC.
 3
 
-Sont réservées les dispositions de la législation spéciale concernant des aspects particuliers comme la sûreté de l’information et la protection des données
-(SIPD) ou les marchés publics.
+Sont réservées les dispositions de la législation spéciale concernant des aspects particuliers comme la sécurité de l’information et la protection des données (SIPD) ou les marchés publics. *
 Art. 2
 Champ d'application
 1
@@ -297,11 +296,12 @@ Bureau
 L'OIO gère le bureau du CST.
 2
 
+Le bureau du CST
+
 a
 b
 c
 
-Le bureau du CST
 prépare les affaires et les séances du CST;
 dresse le procès-verbal des séances et en assure le suivi;
 se procure des informations sur mandat du CST et accomplit d'autres
@@ -320,11 +320,11 @@ L'OIO assure la fourniture des services de base TIC dans l’administration.
 Pour cela il
 a
 b
-c
+c*
 
 recense les exigences des DIR/CHA/JUS et conçoit les prestations;
 pilote et coordonne les prestataires externes;
-assure la protection fondamentale en matière de sûreté de l'information
+assure la protection fondamentale en matière de sécurité de l'information
 pour les services de base TIC.
 2
 Il achète de manière centralisée les prestations pour les services de base TIC
@@ -490,9 +490,13 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 24.01.2018
+20.11.2019
+20.11.2019
 
 Entrée en vigueur
 01.03.2018
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -501,10 +505,16 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 1 al. 3
+Art. 13 al. 1, c
 
 première version
+modifié
+modifié
 
 18-012
+19-080
+19-080
 
 11
 
@@ -516,16 +526,26 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 3
+Art. 13 al. 1, c
 
 24.01.2018
+20.11.2019
+20.11.2019
 
 Entrée en vigueur
 01.03.2018
+01.01.2020
+01.01.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
 
 18-012
+19-080
+19-080
