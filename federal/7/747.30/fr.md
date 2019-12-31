@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407"
 title: "Loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse"
 short: "LNM"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20170601-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la navigation maritime sous pavillon suisse
 
 747.30
 
-du 23 septembre 1953 (Etat le 1er juin 2017)
+du 23 septembre 1953 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 87 et 122 de la Constitution1,2
@@ -53,12 +53,19 @@ navire suisse arbore le pavillon suisse, à l’exclusion de tout autre.
 2 Le modèle figurant à l’annexe I est déterminant pour la forme, la
 
 couleur et les proportions.5
+Art. 4
+Application du
+droit suisse
+
+1 Le droit fédéral est en vigueur à bord des navires suisses: en haute
+
+mer sans partage; dans les eaux territoriales en tant que la loi de l’État
 
 RO 1956 1395; FF 1952 I 257
 1
 RS 101
 2
-Nouvelle teneur selon le ch. II 4 de l’annexe 3 à la L du 21 juin 2013 sur la protection des
+Nouvelle teneur selon l’annexe 3 ch. II 4 à la L du 21 juin 2013 sur la protection des
 armoiries, en vigueur depuis le 1er janv. 2017 (RO 2015 3679; FF 2009 7711).
 3
 FF 1952 I 257
@@ -66,7 +73,7 @@ FF 1952 I 257
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
 (RO 1966 1503; FF 1965 II 303).
 5
-Nouvelle teneur selon le ch. II 4 de l’annexe 3 à la L du 21 juin 2013 sur la protection des
+Nouvelle teneur selon l’annexe 3 ch. II 4 à la L du 21 juin 2013 sur la protection des
 armoiries, en vigueur depuis le 1er janv. 2017 (RO 2015 3679; FF 2009 7711).
 
 1
@@ -75,13 +82,6 @@ armoiries, en vigueur depuis le 1er janv. 2017 (RO 2015 3679; FF 2009 7711).
 
 Navigation
 
-Art. 4
-Application du
-droit suisse
-
-1 Le droit fédéral est en vigueur à bord des navires suisses: en haute
-
-mer sans partage; dans les eaux territoriales en tant que la loi de l’Etat
 riverain n’est pas déclarée impérative. En cas de naufrage d’un navire
 suisse, il est en vigueur dans la même mesure entre les survivants.
 2 Les infractions au sens du code pénal suisse6 et des autres dispositions pénales du droit fédéral commises à bord d’un navire suisse sont
@@ -105,12 +105,16 @@ peine lui a été remise, ou si elle est prescrite.
 S’il n’a subi à l’étranger qu’une partie de la peine prononcée contre
 lui, cette partie sera imputée sur la peine à prononcer.
 Art. 4a7
-Conclusion de
-conventions
+Conclusion
+de conventions
 internationales
 par le Conseil
 fédéral
 
+1 Le
+
+Conseil fédéral peut conclure des conventions internationales
+adoptées sous l’égide de l’Organisation maritime internationale et portant sur:
 a.
 
 la prévention de la pollution des mers par les navires et la lutte
@@ -128,12 +132,10 @@ d.
 
 les mesures de recherche et de sauvetage en cas de naufrage.
 
-2 Avant
+2 Avant de conclure une convention internationale, il entend les mi-
 
-de conclure une convention internationale, il entend les
-milieux intéressés.
+lieux intéressés.
 Art. 5
-
 Ordonnances du
 Conseil fédéral
 
@@ -171,7 +173,7 @@ exceptionnelles
 
 que l’usage du pavillon suisse sur mer ne puisse compromettre la
 sécurité et la neutralité de la Confédération ou pour éviter des complications internationales.9
-2 A cet effet, le Conseil fédéral peut en particulier réquisitionner ou
+2 À cet effet, le Conseil fédéral peut en particulier réquisitionner ou
 
 exproprier les navires suisses contre une juste indemnité. Les litiges
 concernant son montant sont jugés par le Tribunal fédéral statuant en
@@ -192,7 +194,7 @@ du juge
 règles juridiques internationales auxquelles il est fait renvoi, ne contiennent pas de dispositions applicables, le juge prononce selon les
 principes généraux du droit maritime. Si ces principes font défaut, il
 prononce selon les règles qu’il établirait s’il avait à faire acte de législateur, en tenant compte de la législation, de la coutume, de la doctrine
-et de la jurisprudence des Etats maritimes.
+et de la jurisprudence des États maritimes.
 2 Le juge apprécie librement la valeur et la portée des preuves, notam-
 
 ment celles des inscriptions et autres textes figurant dans les journaux,
@@ -203,8 +205,8 @@ registres, livres, procès-verbaux et rapports établis par le capitaine.
 
 Introduit par le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
 (RO 1989 212; FF 1986 II 741).
-Nouvelle teneur selon le ch. II 4 de l’annexe 2 à la L du 17 juin 2016 sur
-l’approvisionnement du pays, en vigueur depuis le 1er juin 2017 (RO 2017 3097;
+Nouvelle teneur selon l’annexe 2 ch. II 4 de la L du 17 juin 2016 sur l’approvisionnement
+du pays, en vigueur depuis le 1er juin 2017 (RO 2017 3097;
 FF 2014 6859).
 
 3
@@ -238,9 +240,9 @@ maritime
 1 L’Office suisse de la navigation maritime a son siège à Bâle. Il agit
 
 auprès des navires suisses, soit par le moyen de ses propres fonctionnaires, soit par l’entremise des consulats de Suisse.
-2 A cet effet, il traite et correspond directement avec les consulats et
+2 À cet effet, il traite et correspond directement avec les consulats et
 
-consuls de Suisse, ainsi qu’avec les autorités et représentants d’Etats
+consuls de Suisse, ainsi qu’avec les autorités et représentants d’États
 étrangers.
 3 Il peut d’autre part exiger en tout temps des propriétaires, armateurs
 
@@ -335,7 +337,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1
 (RO 1993 1703; FF 1992 II 1533).
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er août 1977
 (RO 1977 1323; FF 1976 II 1153).
-Abrogé par le ch. 81 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+Abrogé par l’annexe ch. 81 de la loi du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 5
@@ -394,9 +396,9 @@ et à l’égard desquels sont remplies les conditions légales de propriété,
 d’admission à la navigation, de dénomination, de procédure, ainsi que
 celles qui se rapportent aux moyens financiers.18
 
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur
+Nouvelle teneur selon l’annexe ch. 17 de la LF du 4 oct. 2002 sur le TPF, en vigueur
 depuis le 1er avril 2004 (RO 2003 2133; FF 2001 4000).
-Abrogé par le ch. II 24 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011
+Abrogé par l’annexe 1 ch. II 24 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011
 (RO 2010 1739; FF 2006 6841).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
 (RO 1989 212; FF 1986 II 741).
@@ -695,7 +697,7 @@ L’Office suisse de la navigation maritime peut fixer les conditions de
 sécurité appropriées et établir les documents nécessaires pour des parcours maritimes isolés de bateaux de la navigation intérieure inscrits
 dans le registre suisse des bateaux qui, en relation avec un transport
 professionnel de marchandises sur des eaux intérieures, effectuent
-aussi une navigation en mer. Sont réservés les règlements des Etats
+aussi une navigation en mer. Sont réservés les règlements des États
 côtiers dans les eaux desquels naviguent les bateaux.
 Art. 31
 
@@ -939,17 +941,17 @@ droit avec la radiation du navire.
 
 mer ne signifient pas une concession par l’autorité.
 Art. 42
-Etablissement et
+Établissement et
 restitution
 
 1 La lettre de mer est établie par l’Office suisse de la navigation mari-
 
 time; elle ne peut être confiée qu’à un armateur suisse.
-2 A titre exceptionnel, et pourvu que l’enregistrement au registre des
+2 À titre exceptionnel, et pourvu que l’enregistrement au registre des
 
 navires suisses ait eu lieu, l’Office suisse de la navigation maritime
 peut faire directement délivrer par un consulat une lettre de mer provisoire d’une validité maximum de trois mois.
-3 A l’expiration de sa validité, ou si elle est renouvelée avant ce terme,
+3 À l’expiration de sa validité, ou si elle est renouvelée avant ce terme,
 
 toute lettre de mer, même si elle était provisoire, doit être restituée par
 l’armateur à l’Office suisse de la navigation maritime.
@@ -1187,7 +1189,7 @@ navire
 2 Il conduit le navire selon les règles de l’art nautique et en se confor-
 
 mant aux accords internationaux, aux usages généralement reconnus
-en matière de navigation maritime et aux règles édictées par les Etats
+en matière de navigation maritime et aux règles édictées par les États
 dans les eaux territoriales desquels le navire se trouve.
 3 Le capitaine doit maintenir le navire en bon état de navigabilité; il
 
@@ -1292,14 +1294,14 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1
 (RO 1966 1503; FF 1965 II 303).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
 (RO 1966 1503; FF 1965 II 303).
-Nouvelle teneur selon le ch. II 24 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Nouvelle teneur selon l’annexe 1 ch. II 24 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 Navigation maritime sous pavillon suisse. LF
 
 747.30
 
-2 A cet effet, il entreprend les actes d’enquêtes qui ne souffrent aucun
+2 À cet effet, il entreprend les actes d’enquêtes qui ne souffrent aucun
 
 retard, et en particulier met en sûreté les traces et les moyens de
 preuves, détermine et interroge les lésés et les suspects et, au besoin,
@@ -1348,8 +1350,8 @@ les papiers de bord.
 63
 
 RS 312.0
-Nouvelle teneur selon le ch. II 24 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Nouvelle teneur selon l’annexe 1 ch. II 24 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 21
 
@@ -1421,14 +1423,14 @@ Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1
 (RO 1993 1703; FF 1992 II 1533).
 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
 (RO 1993 1703; FF 1992 II 1533).
-Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
+Nouvelle teneur selon l’annexe ch. 17 de la loi du 5 oct. 1990 sur les subventions,
 en vigueur depuis le 1er avril 1991 (RO 1991 857; FF 1987 I 369).
 
 Navigation maritime sous pavillon suisse. LF
 
 747.30
 
-délivré soit par l’Office suisse de la navigation maritime, soit par l’autorité compétente d’un autre Etat exerçant la navigation maritime.
+délivré soit par l’Office suisse de la navigation maritime, soit par l’autorité compétente d’un autre État exerçant la navigation maritime.
 3 Peut seul être engagé en qualité de capitaine d’un navire suisse celui
 
 qui est titulaire d’un brevet de capitaine délivré ou reconnu par l’Office suisse de la navigation maritime.
@@ -1437,7 +1439,7 @@ Droit de travail
 et des assurances
 sociales
 
-1 A bord des navires suisses, la législation suisse sur le travail et les
+1 À bord des navires suisses, la législation suisse sur le travail et les
 
 assurances sociales s’applique à l’équipage, à moins que des exceptions ou dérogations ne soient prévues par la loi, par des conventions
 internationales ou par une ordonnance du Conseil fédéral.
@@ -1727,7 +1729,7 @@ salaire convenu, majoré d’un quart.77
 taire pour le travail supplémentaire peut être prévue dans un contrat
 d’engagement.78
 Art. 74
-Echéance et
+Échéance et
 suspension du
 salaire
 
@@ -1804,10 +1806,26 @@ Transfert des
 rapports de
 travail
 
-Si l’employeur transfère l’entreprise à un tiers qui s’engage à reprendre les rapports de travail, ceux-ci passent à l’acquéreur avec tous les
-droits et obligations qui en découlent, au jour du transfert de l’entreprise, à moins que le travailleur ne s’y oppose.
-Art. 77
+1 Si l’employeur transfère l’entreprise à un tiers qui s’engage à repren-
 
+dre les rapports de travail, ceux-ci passent à l’acquéreur avec tous les
+droits et obligations qui en découlent, au jour du transfert de l’entreprise, à moins que le travailleur ne s’y oppose.
+2 En cas d’opposition, les rapports de travail prennent fin à l’expiration
+
+du délai de congé légal; jusque-là, l’acquéreur et le travailleur sont
+tenus d’exécuter le contrat.
+3 L’ancien
+
+employeur et l’acquéreur répondent solidairement des
+créances du travailleur échues dès avant le transfert jusqu’au moment
+où les rapports de travail pourraient normalement prendre fin ou ont
+pris fin par suite de l’opposition du travailleur.
+
+4 Au surplus, l’employeur ne peut pas transférer à un tiers les droits
+
+découlant des rapports de travail, à moins que le contraire n’ait été
+convenu ou ne résulte des circonstances.
+Art. 77
 Expiration du
 contrat
 
@@ -1819,6 +1837,17 @@ d’un voyage est prorogé jusqu’à l’arrivée du navire au prochain port.
 tout temps de part et d’autre moyennant un congé donné par écrit sept
 jours à l’avance, le contrat étant prorogé jusqu’à l’arrivée du navire au
 prochain port si ce délai expire au cours d’un voyage. Il peut prévoir
+80
+
+28
+
+Introduit par le ch. II de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994
+(RO 1994 804; FF 1993 I 757).
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 un délai de congé plus long. Le délai de congé doit être le même pour
 les deux parties.81
 3 Les parties peuvent, en tout temps et sans délai, résilier le contrat
@@ -1828,22 +1857,6 @@ obligations82 dans le domaine du contrat de travail, sont considérés
 comme tels, au premier chef, la violation, par l’armateur ou par le
 capitaine, des prescriptions relatives à l’hygiène et au travail à bord,
 l’abus dans l’exercice de l’autorité ou du pouvoir disciplinaire, les
-80
-81
-82
-
-28
-
-Introduit par le ch. II de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994
-(RO 1994 804; FF 1993 I 757).
-Nouvelle teneur selon l’art. 2 de l’AF du 1er oct. 2010, en vigueur depuis le 20 août 2013
-(RO 2013 2507; FF 2009 8141).
-RS 220
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
 crimes, délits et contraventions commis en mer, les manquements graves à la discipline, ainsi que le fait que le membre de l’équipage doit
 être débarqué pour cause de maladie ou d’accident ou ne remplit plus
 les conditions légales exigées pour son engagement.
@@ -1882,19 +1895,12 @@ certaine, le salaire qui lui était dû doit de même être versé par l’armat
 3 L’Office suisse de la navigation maritime tient ces salaires à la dis-
 
 position des ayants droit.
-Art. 80
-Certificats de
-service
+81
+82
 
-1 Tout membre de l’équipage peut exiger du capitaine une attestation
-
-ne mentionnant que la nature et la durée de son travail à bord.
-2 Lorsqu’un marin, ressortissant suisse, quitte le service du navire, la
-
-nature et la durée de son travail à bord sont inscrits dans son livret.
-3 En outre, le marin a le droit de se faire délivrer un certificat portant
-
-appréciation de ses services et de sa conduite.
+Nouvelle teneur selon l’art. 2 de l’AF du 1er oct. 2010, en vigueur depuis le 20 août 2013
+(RO 2013 2507; FF 2009 8141).
+RS 220
 
 29
 
@@ -1902,6 +1908,18 @@ appréciation de ses services et de sa conduite.
 
 Navigation
 
+Art. 80
+Certificats de
+service
+
+1 Tout membre de l’équipage peut exiger du capitaine une attestation
+ne mentionnant que la nature et la durée de son travail à bord.
+2 Lorsqu’un marin, ressortissant suisse, quitte le service du navire, la
+
+nature et la durée de son travail à bord sont inscrits dans son livret.
+3 En outre, le marin a le droit de se faire délivrer un certificat portant
+
+appréciation de ses services et de sa conduite.
 Art. 8183
 
 Chapitre III De la sécurité sociale
@@ -1942,21 +1960,13 @@ somme forfaitaire correspondant aux frais du rapatriement.
 procurant au marin un emploi convenable à bord d’un autre navire se
 rendant au port de destination du rapatrié ou bien, si le marin doit
 retourner à l’intérieur, au port où, d’après les instructions de l’armateur, il doit entreprendre son voyage de retour par voie de terre.
-Art. 84
-Assurance en cas 1 Sous réserve des parties d’entreprise qui se trouvent en Suisse, l’exd’accidents
-professionnels et ploitation de la navigation maritime n’est pas soumise à l’assurancede maladie
-accidents obligatoire instituée par la Confédération.
-2 L’armateur d’un navire suisse doit assurer son équipage contre la
-
-maladie et les accidents professionnels.
-
 83
 84
 
 30
 
-Abrogé par le ch. III 4 de l’annexe à la L du 26 sept. 2014 sur les Suisses de l’étranger,
-avec effet au 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+Abrogé par l’annexe ch. III 4 de la L du 26 sept. 2014 sur les Suisses de l’étranger, avec
+effet au 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
 Nouvelle teneur selon l’art. 2 de l’AF du 1er oct. 2010, en vigueur depuis le 20 août 2013
 (RO 2013 2507; FF 2009 8141).
 
@@ -1964,6 +1974,13 @@ Navigation maritime sous pavillon suisse. LF
 
 747.30
 
+Art. 84
+Assurance en cas 1 Sous réserve des parties d’entreprise qui se trouvent en Suisse, l’exd’accidents
+professionnels et ploitation de la navigation maritime n’est pas soumise à l’assurancede maladie
+accidents obligatoire instituée par la Confédération.
+2 L’armateur d’un navire suisse doit assurer son équipage contre la
+
+maladie et les accidents professionnels.
 3 Le Conseil fédéral fixera, après consultation des milieux intéressés,
 
 les prestations minimums et les prescriptions de détail auxquelles le
@@ -1978,7 +1995,7 @@ assurance
 
 cas d’accident professionnel ou de maladie, de sa responsabilité pour
 faute légère.
-2 A défaut d’assurance conforme à la présente loi, l’armateur, même si
+2 À défaut d’assurance conforme à la présente loi, l’armateur, même si
 
 aucune faute ne lui est imputable, est débiteur, envers la victime de
 l’accident professionnel ou de la maladie, ou envers ses survivants, de
@@ -1999,6 +2016,12 @@ pendant deux mois au maximum, au taux du salaire prévu par le contrat.
 
 ances de salaire.
 
+31
+
+747.30
+
+Navigation
+
 Titre V
 Chapitre I
 
@@ -2007,8 +2030,7 @@ Dispositions générales
 
 Art. 8785
 Application du
-CO et
-prescription
+CO et prescription
 
 1 Sauf dispositions spéciales de la présente loi, le code des obliga-
 
@@ -2018,22 +2040,6 @@ tions86 s’applique aux contrats pour l’utilisation d’un navire.
 frètement et d’un contrat de transport maritime se prescrivent par un
 an; en cas de contrat de location ou d’affrètement, à partir de l’expiration du contrat et, en cas de contrat de transport, à partir du jour où la
 marchandise a été livrée au destinataire ou aurait dû lui être livrée.87
-85
-86
-87
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-RS 220
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
-(RO 1993 1703; FF 1992 II 1533).
-
-31
-
-747.30
-
-Navigation
-
 Art. 88
 Impossibilité de
 l’exécution
@@ -2058,6 +2064,12 @@ Art. 89
 b. Impossibilité
 temporaire
 
+85
+86
+87
+
+32
+
 1 Si l’impossibilité est temporaire et survient avant le début du voyage,
 
 chaque partie peut, après mise en demeure, résilier le contrat, à l’expiration d’un délai raisonnable. Les frais encourus jusqu’à la résiliation,
@@ -2065,6 +2077,17 @@ y compris les frais éventuels de déchargement et d’un nouvel arrimage, sont 
 lorsque la résiliation et le déchargement de la marchandise sont la
 conséquence d’un ordre de l’autorité, les frais qui en résultent grèvent
 la marchandise, même si la résiliation émane du transporteur.
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+RS 220
+Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
+(RO 1993 1703; FF 1992 II 1533).
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 2 Si l’impossibilité temporaire survient en cours de route, le contrat ne
 
 peut être rompu que d’un commun accord. Cependant, si, selon des
@@ -2080,22 +2103,10 @@ Art. 90
 Définition et
 forme
 
-88
-
-32
-
 1 La location du navire est le contrat par lequel le bailleur s’oblige à
 
 conférer au locataire, contre paiement d’un loyer, l’usage et le contrôle
 d’un navire sans équipage et sans armement.88
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
 2 La validité du contrat est subordonnée à l’observation de la forme
 
 écrite.
@@ -2128,6 +2139,22 @@ dans son état original et dans le port où il l’a reçu.
 3 Le loyer court du jour où le navire a été remis au locataire jusqu’au
 
 jour où celui-ci l’a restitué.
+88
+89
+90
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+RS 220
+Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
+(RO 1993 1703; FF 1992 II 1533).
+
+33
+
+747.30
+
+Navigation
+
 4 Le contrat de location conclu pour une durée indéterminée peut être
 
 résilié en tout temps moyennant un délai de résiliation de quatre mois.91
@@ -2137,33 +2164,9 @@ des navires suisses selon l’art. 261b du code des obligations92.93
 Art. 9394
 Mention
 
-89
-90
-91
-92
-93
-94
-
 Aussi longtemps que la location du navire n’a pas fait l’objet d’une
 mention au registre des navires suisses, le propriétaire répond en tant
 qu’armateur envers tout tiers qui n’avait pas connaissance de la location au moment où son droit est né.
-
-RS 220
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
-(RO 1993 1703; FF 1992 II 1533).
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
-(RO 1993 1703; FF 1992 II 1533).
-RS 220
-Introduit par le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
-(RO 1993 1703; FF 1992 II 1533).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
-
-33
-
-747.30
-
-Navigation
 
 Chapitre III De l’affrètement
 Art. 94
@@ -2195,6 +2198,28 @@ que des papiers de bord nécessaires.
 
 navigabilité du navire, à moins qu’il ne prouve qu’il a exercé, avant le
 voyage et au début du voyage en mer, une diligence raisonnable pour
+91
+92
+93
+94
+95
+
+34
+
+Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
+(RO 1993 1703; FF 1992 II 1533).
+RS 220
+Introduit par le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
+(RO 1993 1703; FF 1992 II 1533).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 mettre le navire en bon état de navigabilité, notamment pour l’armer,
 l’équiper et l’approvisionner convenablement.96
 3 Si, dans les termes d’un affrètement, le fréteur s’est engagé à effec-
@@ -2212,24 +2237,7 @@ capitaine
 ce qui touche à la conduite du navire.
 2 La charte-partie peut en revanche ménager à l’affréteur le droit de
 
-donner au capitaine des ordres concernant l’embarquement, le transport et la délivrance de la cargaison et l’établissement de connaisse95
-96
-97
-
-34
-
-Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
-ments; les actes accomplis par le capitaine en vertu de ces ordres
+donner au capitaine des ordres concernant l’embarquement, le transport et la délivrance de la cargaison et l’établissement de connaissements; les actes accomplis par le capitaine en vertu de ces ordres
 engagent l’affréteur.98
 3 Si, dans ces conditions, le capitaine n’a pas traité avec des tiers
 
@@ -2256,6 +2264,27 @@ en bon état de navigabilité ainsi qu’à le pourvoir de son équipage.
 3 Les indemnités dues aux marins pour travaux supplémentaires sont à
 
 la charge de l’affréteur.
+
+96
+97
+98
+99
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+
+35
+
+747.30
+
+Navigation
+
 Art. 98
 Résiliation du
 contrat
@@ -2272,28 +2301,12 @@ contrat et de répéter la partie de ses avances restée sans contre-prestation.
 Art. 99
 Fin du contrat
 
-1 A l’expiration de l’affrètement au temps, le navire doit se trouver au
+1 À l’expiration de l’affrètement au temps, le navire doit se trouver au
 
 port de départ du premier voyage.
 2 Lorsque la durée convenue dans une charte-partie au temps est dé-
 
-passée par la fin du dernier voyage, la relation contractuelle est proro-
-
-98
-99
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-35
-
-747.30
-
-Navigation
-
-gée jusqu’à l’achèvement du voyage et la rémunération due est augmentée pro rata temporis.
+passée par la fin du dernier voyage, la relation contractuelle est prorogée jusqu’à l’achèvement du voyage et la rémunération due est augmentée pro rata temporis.
 3 Le fréteur peut refuser d’entreprendre un voyage qui, dans des condi-
 
 tions normales, dépasserait sensiblement la durée prévue par une
@@ -2318,6 +2331,12 @@ tination appartient au fréteur.
 
 l’affréteur.
 
+36
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 Chapitre IV Du contrat de transport maritime
 Art. 101100
 I. Généralités.
@@ -2337,33 +2356,10 @@ Art. 102104
 Diligence du
 transporteur
 
-100
-101
-102
-103
-104
-
-36
-
 1 Le transporteur est tenu, avant le voyage, et au début du voyage,
 
 d’exercer une diligence raisonnable pour mettre le navire en état de
-navigabilité, pour l’armer, l’équiper et l’approvisionner convenable-
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis
-le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
-RS 0.747.354.11
-RS 0.747.354.111/.112
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis
-le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
-ment, et pour approprier et mettre en bon état les cales, chambres froides et frigorifiques et toutes les autres parties du navire où des marchandises sont chargées pour leur réception, transport et conservation.
+navigabilité, pour l’armer, l’équiper et l’approvisionner convenablement, et pour approprier et mettre en bon état les cales, chambres froides et frigorifiques et toutes les autres parties du navire où des marchandises sont chargées pour leur réception, transport et conservation.
 2 Le transporteur procédera de façon appropriée et soigneuse au char-
 
 gement, à l’arrimage, au transport, à la garde, à la manutention et au
@@ -2385,6 +2381,30 @@ dont il s’est servi dans l’exécution du transport.
 
 navire, à moins qu’il ne prouve avoir exercé la diligence raisonnable
 prévue à l’art. 102, al. 1.
+100
+101
+102
+103
+104
+105
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis
+le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
+RS 0.747.354.11
+RS 0.747.354.111, RS 0.747.354.112
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis
+le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+
+37
+
+747.30
+
+Navigation
+
 3 Si des réclamations pour perte, destruction ou avarie ou retard sont
 
 dirigées contre le capitaine, l’équipage du navire ou toute autre personne au service du navire ou dont le transporteur s’est servi pour
@@ -2404,26 +2424,13 @@ service du navire dans la navigation ou l’administration du navire, ou
 ont été provoqués par un incendie à bord. Les mesures prises à titre
 principal dans l’intérêt de la cargaison ne sont pas considérées comme
 ayant trait à l’administration du navire.
-
-105
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-106 Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
-107 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-37
-
-747.30
-
-Navigation
-
 2 Le transporteur ne répond pas de la perte, de la destruction ou de
 
 l’avarie de la marchandise, ou du retard, s’il prouve qu’ils résultent de
 l’une des causes suivantes:
+
+106
+
 a.
 
 force majeure, cas fortuit, périls, dangers ou accidents de la
@@ -2464,12 +2471,22 @@ des marques;
 i.
 
 vices cachés du navire échappant à une diligence raisonnable.
-La responsabilité n’est pas exclue lorsqu’il est établi que le
-dommage est imputable à une faute du transporteur ou de ses
-auxiliaires.
 
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+107 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+
+38
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
+La responsabilité n’est pas exclue lorsqu’il est établi que le dommage est
+imputable à une faute du transporteur ou de ses auxiliaires.
 Art. 105108
-Etendue et
+Étendue et
 limitation de la
 responsabilité
 
@@ -2487,18 +2504,7 @@ excède celle qui est prévue pour le cas de perte totale.
 3 La responsabilité du transporteur ne peut, sous réserve de l’art. 105a,
 
 en aucun cas et quelle que soit la base légale invoquée, dépasser les
-montants de la responsabilité fixés par le Conseil fédéral. Ces mon108
-
-38
-
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
-tants sont calculés selon un taux fixé soit par colis ou autre unité de
+montants de la responsabilité fixés par le Conseil fédéral. Ces montants sont calculés selon un taux fixé soit par colis ou autre unité de
 chargement, soit par kilogramme de poids brut de la marchandise perdue ou endommagée, la limite la plus élevée étant applicable.
 4 Le transporteur maritime ne peut se prévaloir de ces limites, si le
 
@@ -2516,23 +2522,34 @@ engin sera considéré dans son ensemble comme colis ou unité.
 
 ensemble d’un montant supérieur à celui dont le transporteur seul
 répondrait.
+
+108
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+
+39
+
+747.30
+
+Navigation
+
 Art. 105a109
 Déchéance du
-droit de
-limitation
+droit de limitation
 
 Ni le transporteur maritime ni ses préposés (art. 103, al. 3) ne pourront
 se prévaloir des exonérations et limitations de responsabilité s’il est
 prouvé que le dommage résulte d’un acte ou d’une omission commis
 soit avec l’intention de provoquer un dommage, soit témérairement et
 avec conscience qu’un dommage en résulterait probablement.
-Art. 106110
 
 Déclarations du
 chargeur
 
 1 Avant le chargement des marchandises à bord, le chargeur est tenu de
 
+Art. 106110
 fournir par écrit au transporteur les indications suivantes concernant
 les marchandises à transporter:
 a.
@@ -2552,20 +2569,6 @@ la nature et la condition des marchandises.
 de l’inexactitude de ses indications concernant les marchandises,
 même si aucune faute ne peut lui être imputée, et, envers les autres
 intéressés à la cargaison, lorsqu’une faute lui est imputable.
-
-109
-
-Introduit par le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
-110 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-39
-
-747.30
-
-Navigation
-
 3 Si le chargeur a fourni sciemment de fausses indications sur la nature
 
 ou la valeur des marchandises, le transporteur ne répond pas des dommages causés aux marchandises ou des autres préjudices dus à
@@ -2589,6 +2592,21 @@ objets, sans que le transporteur soit tenu à réparation.
 sentiment du transporteur ou du capitaine, en connaissance de leur
 nature et caractère dangereux, ils peuvent être déchargés, détruits ou
 rendus inoffensifs de la même manière, sans que le transporteur soit
+109
+
+Introduit par le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+110 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+111 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+
+40
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 tenu à réparation, s’ils mettent en danger le navire, les personnes à
 bord ou le reste de la cargaison.
 Art. 108
@@ -2618,18 +2636,6 @@ art. 88 et 89 étant réservées.
 2 Toutefois, le fret est dû en entier lorsque le défaut de livraison pro-
 
 vient d’un fait imputable au chargeur ou au destinataire ou bien du vice
-
-111
-
-40
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
 propre de la marchandise, lorsque celle-ci, dangereuse ou prohibée, a
 dû être déchargée, détruite ou jetée à la mer en cours de route. …112
 3 S’agissant du transport d’animaux morts en cours de route, le fret est
@@ -2646,6 +2652,19 @@ fret et des autres créances dont la marchandise est grevée.
 
 chargement que si ces créances sont indiquées sur le connaissement ou
 s’il est établi qu’il en a connaissance autrement.
+
+112
+
+Dernière phrase abrogée par le ch. I de la LF du 14 déc. 1965, avec effet au 1er janv. 1967
+(RO 1966 1503;
+FF 1965 II 303).
+
+41
+
+747.30
+
+Navigation
+
 Art. 111113
 Constatation des
 dommages
@@ -2678,27 +2697,13 @@ chargeur lui confie et l’obligation, pour le transporteur, de transporter
 ces marchandises et de les délivrer, au lieu de destination, au porteur
 légitime du titre.
 
-112
-
-Dernière phrase abrogée par le ch. I de la LF du 14 déc. 1965, avec effet au 1er janv. 1967
-(RO 1966 1503;
-FF 1965 II 303).
-113 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-41
-
-747.30
-
-Navigation
-
-Art. 113
-Etablissement et
+Établissement et
 espèces du
 connaissement
 
 1 Lorsque la marchandise a été mise à bord du navire, le chargeur a le
 
+Art. 113
 droit de se faire délivrer un connaissement (connaissement de bord).
 2 Le connaissement peut aussi être établi pour des marchandises accep-
 
@@ -2714,9 +2719,23 @@ Forme et
 contenu du
 connaissement
 
+113
+
 1 Le connaissement énonce les conditions auxquelles l’embarquement,
 
 le transport et la délivrance sont ou seront effectués.
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+114 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+
+42
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 2 Le connaissement doit contenir en particulier les indications suivan-
 
 tes:
@@ -2762,23 +2781,12 @@ commandent.
 
 a.
 
-114
-
-42
-
 les marques d’identification qui ne sont pas imprimées ou apposées sur les marchandises elles-mêmes ou, le cas échéant,
 sur les caisses ou emballages dans lesquels les marchandises
 sont contenues, ou ne sont pas apposées de toute autre façon et
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
 de telle sorte qu’elles devraient normalement rester lisibles
 jusqu’à la fin du voyage;
+
 b.
 
 la quantité, le nombre ou le poids des marchandises, lorsqu’il y
@@ -2796,6 +2804,13 @@ mentions
 1 Le connaissement fait foi pour les rapports juridiques entre le trans-
 
 porteur et le destinataire de la marchandise; il vaut en particulier présomption, jusqu’à preuve du contraire, de la réception par le transporteur de la marchandise telle qu’elle s’y trouve décrite. La preuve du
+
+43
+
+747.30
+
+Navigation
+
 contraire n’est toutefois pas admise lorsque le connaissement a été
 transféré à un tiers de bonne foi.115
 2 Les rapports juridiques entre le transporteur et le chargeur sont régis
@@ -2819,21 +2834,6 @@ donnent droit à la livraison de la marchandise.
 
 délivrée, au lieu de destination, que sur présentation du premier exemplaire original, les autres exemplaires perdant tout effet. Si plusieurs
 exemplaires originaux sont présentés simultanément par plusieurs porteurs, le capitaine dépose la marchandise auprès de l’autorité compétente ou auprès d’un tiers.
-
-115
-
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
-116 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-117 RS 210
-
-43
-
-747.30
-
-Navigation
-
 3 Avant l’arrivée au lieu de destination, le transporteur ne peut délivrer
 
 la marchandise que si tous les exemplaires originaux du connaissement
@@ -2845,11 +2845,27 @@ de tout préjudice pouvant résulter de l’inobservation de ces prescriptions.
 Art. 117118
 Clauses nulles
 
+115
+
 1 Lorsqu’un
 
 connaissement est établi, est nulle toute clause ayant
 directement ou indirectement pour objet de soustraire le transporteur à
 toute ou partie de la responsabilité qui lui incombe en vertu de la présente loi du fait de la perte, de la destruction ou de l’avarie de la marchandise, ou de renverser le fardeau de la preuve de cette responsabilité.
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+116 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+117 RS 210
+118 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+
+44
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
 
 2 Pour le transport d’animaux vivants, pour le chargement de mar-
 
@@ -2871,23 +2887,7 @@ Art. 118119
 1 La responsabilité du transporteur et de ses auxiliaires envers les pas-
 
 sagers et leurs bagages est régie par l’art. 1 et les art. 3 à 21 de la Convention d’Athènes du 13 décembre 1974120 relative au transport par
-mer de passagers et de leurs bagages, ainsi que par les protocoles affé-
-
-118
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-119 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-120 RS 0.747.356.1
-
-44
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
-rents de 1976121 et de 1990122, lorsque ceux-ci seront entrés en vigueur.123
+mer de passagers et de leurs bagages, ainsi que par les protocoles afférents de 1976121 et de 1990122, lorsque ceux-ci seront entrés en vigueur.123
 2 Le transporteur est tenu de délivrer à chaque passager embarquant à
 
 bord d’un navire suisse un titre de passage indiquant la date de l’émission, la date prévue pour le départ, le nom et le type du navire, les
@@ -2900,6 +2900,26 @@ de transport séparé.
 4 Le Conseil fédéral peut arrêter les autres conditions auxquelles le
 
 transport des passagers à bord des navires suisses est subordonné.
+
+119
+120
+121
+122
+123
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+RS 0.747.356.1
+RS 0.747.356.11
+Pas encore publié au RO.
+Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
+(RO 1993 1703; FF 1992 II 1533).
+
+45
+
+747.30
+
+Navigation
 
 Titre VI
 
@@ -2938,23 +2958,6 @@ sauvetage
 
 déterminés par la convention internationale du 23 septembre 1910124
 pour l’unification de certaines règles en matière d’abordage. Doit être
-
-121
-122
-123
-
-RS 0.747.356.11
-Pas encore publié au RO.
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
-(RO 1993 1703; FF 1992 II 1533).
-124 RS 0.747.363.1
-
-45
-
-747.30
-
-Navigation
-
 également considéré comme un abordage tout événement décrit à
 l’art. 13 de la convention, et les dispositions de celle-ci seront applicables par analogie à la collision ou au heurt d’un navire contre
 d’autres objets mobiliers ou immobiliers et à leur endommagement.125
@@ -2963,6 +2966,23 @@ d’autres objets mobiliers ou immobiliers et à leur endommagement.125
 sur l’assistance s’appliquent à la navigation maritime sous pavillon
 suisse. Le paiement de la rémunération doit être effectué par le propriétaire du navire assisté. Celui-ci peut recourir contre les personnes
 qui ont droit aux autres valeurs sauvées en proportion de leur part respective.127
+
+124
+125
+
+RS 0.747.363.1
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+126 RS 0.747.363.4
+127 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er mars 1997
+(RO 1993 1703, 1997 562; FF 1992 II 1533).
+
+46
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 Art. 122128
 Avarie commune 1 Il
 
@@ -2988,34 +3008,6 @@ endommagés. Il porte ces faits le plus rapidement possible à la connaissance d
 tion des pertes (dispache) au plus tard dans le port où le voyage prend
 fin. Il doit, dès son arrivée à ce port, s’adresser à cet effet à l’autorité
 locale compétente.
-
-125
-126
-127
-128
-129
-
-130
-
-46
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-RS 0.747.363.4
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er mars 1997
-(RO 1993 1703, 1997 562; FF 1992 II 1533).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-L’ancienne note a été biffée par la commission de rédaction de l’Ass. féd.
-[art. 33 al. 1 LREC – RO 1974 1051]. Par conséquent, l’annexe IX de la présente loi est
-devenue sans objet.
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
-(RO 1993 1703; FF 1992 II 1533).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
 3 Les divers intéressés au règlement d’avarie commune ont chacun
 
 l’obligation de mettre à la disposition des dispacheurs les pièces justificatives qui sont en leur possession.
@@ -3025,12 +3017,30 @@ procédure
 
 1 Les créances engendrées par l’acte d’avarie commune se prescrivent
 
-par deux ans à partir du jour où la marchandise est arrivée au port de
-destination ou aurait dû y arriver.
+par trois ans à partir du jour où la marchandise est arrivée au port de
+destination ou aurait dû y arriver.131
 2 Le Conseil fédéral réglera la procédure selon laquelle une dispache
 
 concernant un navire suisse peut être homologuée par un tribunal
 suisse.
+
+128
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+129 L’ancienne note a été biffée par la commission de rédaction de l’Ass. féd.
+[art. 33 al. 1 LREC – RO 1974 1051]. Par conséquent, l’annexe IX de la présente loi est
+devenue sans objet.
+130 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
+(RO 1993 1703; FF 1992 II 1533).
+131 Nouvelle teneur selon l’annexe ch. 15 de la LF du 15 juin 2018 (Révision du droit de la
+prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+
+47
+
+747.30
+
+Navigation
 
 Titre VII
 
@@ -3052,7 +3062,7 @@ gistrés dans un registre public, munis ou non de moyens mécaniques
 de propulsion, dont la portée en lourd ou le déplacement atteint ou
 dépasse 15 t et qui sont affectés ou destinés au transport professionnel
 de personnes ou de marchandises.
-3 Echappe toutefois à cette assimilation la navigation intérieure exer-
+3 Échappe toutefois à cette assimilation la navigation intérieure exer-
 
 cée en vertu d’une concession accordée par la Confédération.
 Art. 126
@@ -3067,27 +3077,13 @@ soit à titre de propriétaire ou d’usufruitier, soit à titre de locataire, t
 le bateau en sa possession et contrôle son exploitation.
 2 La responsabilité de l’armateur est régie par les art. 48, al. 1 et 2. La
 
-limitation de sa responsabilité est régie par les dispositions de la Convention de Strasbourg du 4 novembre 1988131 sur la limitation de la
-responsabilité en navigation intérieure.132
-
-131
-132
-
-FF 1995 IV 337
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1996, en vigueur depuis le
-1er nov. 1997 (RO 1997 2184; FF 1995 IV 233).
-
-47
-
-747.30
-
-Navigation
-
+limitation de sa responsabilité est régie par les dispositions de la Convention de Strasbourg du 4 novembre 1988132 sur la limitation de la
+responsabilité en navigation intérieure.133
 3 Lorsqu’un pousseur était, au moment où le dommage a été causé,
 
 accouplé solidement avec des barges en convoi poussé, le montant de
 la responsabilité se calcule en totalité d’après la puissance du pousseur
-et la portée en lourd des barges poussées.133
+et la portée en lourd des barges poussées.134
 Art. 127
 Autres cas
 
@@ -3099,47 +3095,38 @@ l’équipage d’un bateau de la navigation intérieur.
 d’un bateau de la navigation intérieure et au connaissement, à
 l’exception des art. 91, al. 1, 94, al. 3, 96, al. 1, 113, al. 1, et 118, al. 2,
 3 et 4. Les cantons sont autorisés à établir des règles concernant les
-délais de chargement et de déchargement et les montants de surestaries
-pour les ports situés dans leur territoire.134
-3 Les droits et obligations résultant d’un abordage entre bateaux et
 
-d’une collision ou d’un heurt d’un bateau contre d’autres objets mobiles ou immobiles et de leur endommagement sont déterminés par la
-convention du 15 mars 1960135 relative à l’unification de certaines
-règles en matière d’abordage en navigation intérieure.136
-4 Les dispositions de l’art. 121, al. 2, et des art. 122 à 124 s’appliquent
-
-aux cas d’assistance et de sauvetage ainsi que d’avarie commune survenus dans la navigation intérieure; les conventions contraires des
-parties en matière d’avarie commune sont réservées.137
-5 En outre, les art. 7 et 14, al. 3, sont applicables par analogie à la
-
-navigation intérieure.138
-
+132
 133
-134
-135
-136
-137
-138
+
+FF 1995 IV 337
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1996, en vigueur depuis le
+1er nov. 1997 (RO 1997 2184; FF 1995 IV 233).
+134 Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
 
 48
-
-Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-RS 0.747.205
-Nouvelle teneur selon le ch. II de la LF du 8 oct. 1971 modifiant la loi sur le registre des
-bateaux, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-Nouvelle teneur selon le ch. II de la LF du 8 oct. 1971 modifiant la loi sur le registre des
-bateaux, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-Ancien al. 4. Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le
-1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
 
 Navigation maritime sous pavillon suisse. LF
 
 747.30
 
-Titre VIII Dispositions pénales et disciplinaires139
+délais de chargement et de déchargement et les montants de surestaries
+pour les ports situés dans leur territoire.135
+3 Les droits et obligations résultant d’un abordage entre bateaux et
+
+d’une collision ou d’un heurt d’un bateau contre d’autres objets mobiles ou immobiles et de leur endommagement sont déterminés par la
+convention du 15 mars 1960136 relative à l’unification de certaines
+règles en matière d’abordage en navigation intérieure.137
+4 Les dispositions de l’art. 121, al. 2, et des art. 122 à 124 s’appliquent
+
+aux cas d’assistance et de sauvetage ainsi que d’avarie commune survenus dans la navigation intérieure; les conventions contraires des
+parties en matière d’avarie commune sont réservées.138
+5 En outre, les art. 7 et 14, al. 3, sont applicables par analogie à la
+
+navigation intérieure.139
+
+Titre VIII Dispositions pénales et disciplinaires140
 Chapitre I
 Des infractions contre la sécurité du navire et
 de la navigation
@@ -3161,6 +3148,32 @@ mort d’une personne et si le délinquant pouvait le prévoir.
 3 La peine sera l’emprisonnement ou l’amende si le délinquant a agi
 
 par négligence.
+135
+136
+137
+138
+139
+140
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+RS 0.747.205
+Nouvelle teneur selon le ch. II de la LF du 8 oct. 1971 modifiant la loi sur le registre des
+bateaux, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+Nouvelle teneur selon le ch. II de la LF du 8 oct. 1971 modifiant la loi sur le registre des
+bateaux, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+Ancien al. 4. Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le
+1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
+À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
+la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la
+LF du 13 déc. 2002 (RO 2006 3459).
+
+49
+
+747.30
+
+Navigation
+
 Art. 129
 Mise en péril de
 la navigation
@@ -3176,7 +3189,7 @@ la perte d’un navire ou la mort d’une personne et si le délinquant pouvait 
 3 La peine sera l’emprisonnement ou l’amende si le délinquant a agi
 
 par négligence.
-Art. 129a140
+Art. 129a141
 Pollution
 des mers
 
@@ -3184,21 +3197,6 @@ des mers
 
 ordonnances d’exécution, en introduisant ou en déposant en mer à
 partir d’un navire suisse toute matière solide, liquide, gazeuse ou
-
-139
-
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
-la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la
-LF du 13 déc. 2002 (RO 2006 3459).
-140 Introduit par le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
-
-49
-
-747.30
-
-Navigation
-
 radioactive de nature à polluer les eaux ou les fonds marins et leur
 sous-sol, sera puni de l’emprisonnement ou de l’amende.
 2 Si l’auteur de l’infraction a agi par négligence, il sera puni de l’em-
@@ -3230,6 +3228,17 @@ ou approvisionné et aura par là mis en danger le navire ou les personnes se tr
 
 si l’acte a causé la perte du navire ou la mort d’une personne et si le
 délinquant pouvait le prévoir.
+141
+
+50
+
+Introduit par le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 Art. 132
 Contraventions
 aux règles de
@@ -3251,12 +3260,6 @@ perdre en mer, alors qu’il était à même de les secourir sans danger
 sérieux pour son propre navire, son équipage ou ses passagers, sera
 puni de l’emprisonnement.
 2 La peine sera l’amende si le délinquant a agi par négligence.
-
-50
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
 
 Chapitre II
 Des infractions contre la discipline et l’ordre à bord
@@ -3282,9 +3285,7 @@ de l’emprisonnement pour un an au plus ou de l’amende.
 2 La peine sera l’amende si le délinquant a agi par négligence.
 
 Art. 136
-Abus et
-usurpation de
-pouvoir
+Abus et usurpation de pouvoir
 
 1 Le capitaine ou l’officier d’un navire suisse qui aura abusé de son
 
@@ -3296,7 +3297,13 @@ bord d’un navire suisse, se sera arrogé un tel pouvoir,
 sera puni de l’emprisonnement.
 2 La peine sera l’amende si l’infraction est de peu de gravité.
 
-Art. 137141
+51
+
+747.30
+
+Navigation
+
+Art. 137142
 Désertion
 
 1 Le capitaine ou le marin d’un navire qui, en violation de son contrat
@@ -3310,17 +3317,6 @@ amende de 5000 francs au plus.
 
 sonnement ou l’amende. Les instigateurs seront punis plus sévèrement.
 3 L’infraction sera punie disciplinairement si elle est de peu de gravité.
-
-141
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-51
-
-747.30
-
-Navigation
 
 Art. 138
 Abandon
@@ -3358,9 +3354,20 @@ bien l’exécution d’une peine disciplinaire sera puni de l’emprisonnement 
 navire ou des personnes en danger de se perdre en mer, la peine sera
 l’emprisonnement pour un an au plus ou une amende de 5000 francs
 au plus.
+142
+
+52
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 4 Les lésions corporelles simples ou les voies de fait commises par un
 
-marin sur la personne d’un supérieur seront poursuivies d’office.142
+marin sur la personne d’un supérieur seront poursuivies d’office.143
 Art. 141
 Embarquements
 prohibés
@@ -3372,22 +3379,10 @@ notamment des objets dangereux ou prohibés, celui qui, sans autorisation de l�
 l’amende.
 2 L’infraction sera punie disciplinairement si elle est de peu de gravité.
 
-142
-
-52
-
-Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
 Art. 142
-Actes
-préjudiciables à
+Actes préjudiciables à
 l’armateur ou au
-capitaine143
+capitaine144
 
 1 Celui qui, à l’insu de l’armateur ou du capitaine d’un navire suisse,
 
@@ -3415,8 +3410,21 @@ usuelle pour les navires de la catégorie du sien, sera puni de l’amende.
 3 Celui qui aura battu sur mer le pavillon suisse ou un signe analogue
 
 pour couvrir la navigation d’un yacht non inscrit dans le registre des
+143
+
+Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+144 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er août 1977
+(RO 1977 1323; FF 1976 II 1153).
+
+53
+
+747.30
+
+Navigation
+
 yachts suisses ou qui aura battu un pavillon étranger ou un signe analogue étranger pour un yacht inscrit dans le registre des yachts suisses,
-sera puni de l’emprisonnement ou de l’amende.144
+sera puni de l’emprisonnement ou de l’amende.145
 Art. 144
 Fraude dans
 l’enregistrement
@@ -3426,21 +3434,6 @@ l’enregistrement
 registre des navires suisses ou de la procédure de régularisation des
 conditions de propriété, aura fait des déclarations inexactes ou dissimulé des faits essentiels notamment quant aux conditions légales relatives à la propriété, à l’existence de fonds propres, à l’origine des capitaux et à l’absence de tout intérêt étranger non autorisé, sera puni de
 l’emprisonnement ou d’une amende de 50 000 francs au plus.
-
-143
-
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er août 1977
-(RO 1977 1323; FF 1976 II 1153).
-144 Introduit par le ch. I de la LF du 14 déc. 1965 (RO 1966 1503; FF 1965 II 303).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er août 1977
-(RO 1977 1323; FF 1976 II 1153).
-
-53
-
-747.30
-
-Navigation
-
 2 La peine sera une amende de 10 000 francs au plus si le délinquant a
 
 agi par négligence.
@@ -3458,7 +3451,7 @@ qui aura fait des déclarations inexactes ou dissimulé des faits essentiels
 en vue d’obtenir l’enregistrement d’un yacht de plaisance,
 sera puni de l’emprisonnement ou d’une amende de 20 000 francs au
 plus. La peine sera une amende de 5000 francs au plus si le délinquant
-a agi par négligence.145
+a agi par négligence.146
 Art. 145
 1 Celui qui aura soustrait un navire enregistré dans le registre des naviSoustraction du
 navire, violation
@@ -3466,7 +3459,21 @@ d’une disposition res suisses à la saisie, au séquestre, à la vente aux enc
 sition ou à l’expropriation ordonnées par l’autorité suisse compétente
 
 sera puni de l’emprisonnement ou de l’amende pour la valeur du
-navire au plus. Le juge pourra, sur requête, allouer aux lésés le montant de l’amende payée, contre cession par eux à l’Etat d’une part correspondante de leurs créances.
+navire au plus. Le juge pourra, sur requête, allouer aux lésés le montant de l’amende payée, contre cession par eux à l’État d’une part correspondante de leurs créances.
+145
+
+Introduit par le ch. I de la LF du 14 déc. 1965 (RO 1966 1503; FF 1965 II 303).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er août 1977
+(RO 1977 1323; FF 1976 II 1153).
+146 Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+
+54
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 2 Le propriétaire, armateur ou capitaine d’un navire suisse qui n’aura
 
 pas observé une disposition prise par le Conseil fédéral en vertu de
@@ -3481,29 +3488,18 @@ Art. 146
 Aliénation
 irrégulière
 
-145
-
-54
-
 Celui qui cède à un étranger un navire suisse dont la radiation n’a pas
 été autorisée, sera puni de l’emprisonnement ou de l’amende jusqu’à
 concurrence de la valeur marchande du navire.
-
-Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
 Art. 147
+
 Non-restitution
 de la lettre de
 mer
 
 Celui qui, obligé par la loi à restituer la lettre de mer ou tout autre certificat concernant un navire suisse, aura contrevenu à cette obligation,
 sera puni d’une amende de 20 000 francs au plus.
-Art. 148146
+Art. 148147
 
 Négligence dans
 la tenue des
@@ -3538,30 +3534,13 @@ aux dispositions
 sur la nationalité
 et à la législation
 du travail
+147
 
 Le capitaine ou l’armateur d’un navire suisse qui aura violé les dispositions qui, dans la présente loi et les ordonnances et règlements qui la
-compléteront, concernent la nationalité de l’équipage, la durée du travail, l’âge minimum pour l’enrôlement, l’examen médical et les qualités requises pour le service prévu, la procédure d’enrôlement et de
-dérôlement, ainsi que la nourriture et le logement à bord, le capitaine
-qui aura violé les prescriptions concernant l’exécution d’une peine
-disciplinaire, sera puni de l’amende.
-Art. 150a147
-
-Contraventions
-aux dispositions
-de la convention
-du travail
-maritime
-
-Le capitaine ou l’armateur d’un navire suisse qui enfreint les dispositions de la convention du travail maritime du 23 février 2006148 est
-puni de l’amende.
-
-146
+compléteront, concernent la nationalité de l’équipage, la durée du tra-
 
 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
 (RO 1993 1703; FF 1992 II 1533).
-147 Introduit par l’art. 2 de l’AF du 1er oct. 2010, en vigueur depuis le 20 août 2013
-(RO 2013 2507; FF 2009 8141).
-148 RS 0.822.81; RO 2013 2511
 
 55
 
@@ -3569,7 +3548,21 @@ Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1
 
 Navigation
 
+vail, l’âge minimum pour l’enrôlement, l’examen médical et les qualités requises pour le service prévu, la procédure d’enrôlement et de
+dérôlement, ainsi que la nourriture et le logement à bord, le capitaine
+qui aura violé les prescriptions concernant l’exécution d’une peine
+disciplinaire, sera puni de l’amende.
+Art. 150a148
+Contraventions
+aux dispositions
+de la convention
+du travail
+maritime
+
+Le capitaine ou l’armateur d’un navire suisse qui enfreint les dispositions de la convention du travail maritime du 23 février 2006149 est
+puni de l’amende.
 Art. 151
+
 Contraventions
 aux dispositions
 sur le transport
@@ -3583,8 +3576,7 @@ plus.
 
 Chapitre IV Dispositions spéciales
 Art. 152
-Peines
-accessoires
+Peines accessoires
 
 1 Lorsqu’un délinquant a été condamné pour mise en péril du navire ou
 
@@ -3598,14 +3590,29 @@ ainsi que l’interdiction de servir à bord d’un navire suisse.
 fraude dans la procédure d’enregistrement ou pour inobservation d’une
 mesure ordonnée par le Conseil fédéral en vertu de l’art. 6, le juge peut
 prononcer à titre de peine accessoire le retrait de la lettre de mer.
-Art. 153149
+Art. 153150
 Infractions
 commises dans
 une entreprise
 
+148
+
 1 Lorsqu’une infraction est commise dans la gestion d’une personne
 
 morale, d’une société en nom collectif ou en commandite, d’une
+
+Introduit par l’art. 2 de l’AF du 1er oct. 2010, en vigueur depuis le 20 août 2013
+(RO 2013 2507; FF 2009 8141).
+149 RS 0.822.81; RO 2013 2511
+150 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er août 1977
+(RO 1977 1323; FF 1976 II 1153).
+
+56
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
+
 entreprise individuelle ou d’une collectivité sans personnalité juridique
 ou de quelque autre manière dans l’exercice d’une activité pour un
 tiers, les dispositions pénales sont applicables aux personnes physiques
@@ -3620,20 +3627,7 @@ intentionnellement ou par négligence.
 3 Lorsque le chef d’entreprise, l’employeur, le mandant ou le repré-
 
 senté est une personne morale, une société en nom collectif ou en
-commandite, une entreprise individuelle ou une collectivité sans per-
-
-149
-
-56
-
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er août 1977
-(RO 1977 1323; FF 1976 II 1153).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
-sonnalité juridique, l’al. 2 s’applique aux organes et à leurs membres,
+commandite, une entreprise individuelle ou une collectivité sans personnalité juridique, l’al. 2 s’applique aux organes et à leurs membres,
 aux associés gérants, dirigeants effectifs ou liquidateurs fautifs.
 4 Dans les cas prévus aux art. 144 à 146, la personne morale, la société
 
@@ -3645,7 +3639,7 @@ Extradition
 
 Les infractions qui, d’après les dispositions de la présente loi, sont
 punies de l’emprisonnement d’un an ou d’une peine plus sévère, donnent lieu à extradition au sens de la législation suisse sur l’extradition
-aux Etats étrangers.
+aux États étrangers.
 
 Chapitre V Du régime disciplinaire
 Art. 155
@@ -3682,6 +3676,11 @@ le fait de ne pas se présenter au service ou de s’en absenter;
 f.
 
 l’absence irrégulière du bord;
+57
+
+747.30
+
+Navigation
 
 g.
 
@@ -3698,13 +3697,6 @@ toute autre personne à bord.
 choisie et mesurée d’après la culpabilité de l’auteur. Il sera tenu compte des mobiles et du caractère du coupable, de sa conduite à bord,
 ainsi que de la gravité de la faute du point de vue de l’ordre et de la
 sécurité à bord.
-
-57
-
-747.30
-
-Navigation
-
 Art. 156
 Conditions
 personnelles
@@ -3720,10 +3712,10 @@ a.
 pour les marins:
 – la réprimande,
 – la suppression du congé durant un à cinq jours,
-– l’amende disciplinaire de 10 à 250 francs,150
+– l’amende disciplinaire de 10 à 250 francs,151
 – les arrêts d’une durée d’un à trois jours;
 
-b.151 pour les passagers et autres personnes à bord:
+b.152 pour les passagers et autres personnes à bord:
 – la réprimande,
 – l’amende disciplinaire de 50 à 500 francs.
 3 Tout cumul de peines disciplinaires est interdit.
@@ -3743,29 +3735,14 @@ simple faute de discipline, le tribunal, en acquittant le prévenu, peut
 prononcer toutes les peines disciplinaires. Si l’autorité d’instruction
 rend une ordonnance de non-lieu pour les mêmes motifs, elle remet le
 dossier au président du tribunal qui serait compétent en matière pénale.
-Celui-ci peut prononcer toutes les peines disciplinaires requises.152
-3 Si le coupable n’est plus au service d’un navire suisse, une peine
-
-d’arrêts ordinaires de même durée peut être prononcée à la place des
-arrêts disciplinaires.153
-Art. 158
-Exécution des
-peines
-disciplinaires
-
-150
-
-1 La réprimande est infligée oralement ou par écrit. A l’encontre d’un
-
-passager, elle peut, dans des cas spéciaux, être infligée publiquement.
+Celui-ci peut prononcer toutes les peines disciplinaires requises.153
+151
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
 (RO 1989 212; FF 1986 II 741).
-151 Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
 152 Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
 (RO 1989 212; FF 1986 II 741).
-153 Introduit par le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+153 Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
 (RO 1989 212; FF 1986 II 741).
 
 58
@@ -3774,6 +3751,17 @@ Navigation maritime sous pavillon suisse. LF
 
 747.30
 
+3 Si le coupable n’est plus au service d’un navire suisse, une peine
+
+d’arrêts ordinaires de même durée peut être prononcée à la place des
+arrêts disciplinaires.154
+Art. 158
+Exécution des
+peines disciplinaires
+
+1 La réprimande est infligée oralement ou par écrit. À l’encontre d’un
+
+passager, elle peut, dans des cas spéciaux, être infligée publiquement.
 2 La suppression du congé est subie à l’arrivée au prochain port. Le
 
 coupable doit, même pendant les heures libres, se trouver à bord du
@@ -3785,14 +3773,14 @@ Celui qui est mis aux arrêts ne fait pas de service. Les locaux d’arrêts
 doivent être secs, éclairés par la lumière du jour, suffisamment aérés et
 conformes aux exigences d’hygiène auxquelles doivent répondre les
 cabines.
-4 …154
+4 …155
 5 Les amendes doivent être versées à l’Office suisse de la navigation
 
 maritime, qui les utilise à des fins de prévoyance en faveur des marins
 et des membres de leur famille. L’Office suisse de la navigation maritime peut aussi utiliser ces fonds pour soutenir des actions visant
 notamment à promouvoir la navigation maritime sous pavillon suisse
 ou pour verser des primes récompensant des prestations particulières
-fournies par des marins. Le Département fédéral des affaires étrangères édicte un règlement relatif à l’affectation de ces fonds.155
+fournies par des marins. Le Département fédéral des affaires étrangères édicte un règlement relatif à l’affectation de ces fonds.156
 Art. 159
 Prescription
 
@@ -3803,7 +3791,25 @@ fautes de discipline se prescrivent par trois mois.
 
 donne lieu à l’ouverture d’une procédure pénale, la prescription ne
 court qu’à partir de l’arrivée au prochain port, et elle est suspendue
-pendant toute la durée de la procédure.156
+pendant toute la durée de la procédure.157
+
+154
+
+Introduit par le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+155 Abrogé par le ch. I de la LF du 20 mars 1987, avec effet au 1er fév. 1989 (RO 1989 212;
+FF 1986 II 741).
+156 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
+(RO 1993 1703; FF 1992 II 1533).
+157 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+
+59
+
+747.30
+
+Navigation
+
 Art. 160
 Procédure
 
@@ -3818,22 +3824,7 @@ et relaté dans le livre de bord. La communication de la décision est
 attestée dans le livre de bord par l’inculpé et le capitaine; si l’inculpé
 refuse sa signature, un autre officier est appelé à témoigner par écrit du
 prononcé de la peine disciplinaire et de sa communication.
-154
-
-Abrogé par le ch. I de la LF du 20 mars 1987, avec effet au 1er fév. 1989 (RO 1989 212;
-FF 1986 II 741).
-155 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993
-(RO 1993 1703; FF 1992 II 1533).
-156 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-59
-
-747.30
-
-Navigation
-
-Art. 161157
+Art. 161158
 Droit de recours
 
 1 La peine disciplinaire prononcée par le capitaine devient exécutoire
@@ -3849,17 +3840,43 @@ d’arrêts disciplinaires;
 b.
 
 devant l’Office suisse de la navigation maritime contre une
-autre peine disciplinaire.158
+autre peine disciplinaire.159
 
-2 Le recours n’a pas d’effet suspensif.159
+2 Le recours n’a pas d’effet suspensif.160
 3 Les prescriptions de la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative160 s’appliquent conformément au sens de
-cette procédure de recours.161
-4 …162
+procédure administrative161 s’appliquent conformément au sens de
+cette procédure de recours.162
+4 …163
+
+158
+159
+160
+161
+162
+163
+
+60
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+RS 172.021
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
+(RO 1989 212; FF 1986 II 741).
+Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1323; FF 1976 II 1153). Abrogé
+par le ch. 81 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007
+(RO 2006 2197 1069; FF 2001 4000).
+
+Navigation maritime sous pavillon suisse. LF
+
+747.30
 
 Dispositions finales et transitoires
-Art. 162163
+Art. 162164
 Dispositions
 impératives
 
@@ -3869,17 +3886,6 @@ peuvent être modifiées par convention les prescriptions des
 art. 68, al. 1, 76, 91, al. 1, 96, al. 1 et 118, al. 2.
 
 2 Ne peuvent être modifiées par convention:
-
-157
-158
-159
-160
-161
-162
-
-163
-
-60
 
 a.
 
@@ -3895,29 +3901,10 @@ c.
 au détriment d’un passager, les prescriptions impératives sur le
 transport de passagers par mer déclarées applicables selon l’art. 118, al. 1.
 
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
-RS 172.021
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
-(RO 1989 212; FF 1986 II 741).
-Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1323; FF 1976 II 1153). Abrogé
-par le ch. 81 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007
-(RO 2006 2197 1069; FF 2001 4000).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
-(RO 1966 1503; FF 1965 II 303).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-
 Art. 163
 Titre final du CC
 
-Les dispositions du titre final du code civil suisse164 sont applicables
+Les dispositions du titre final du code civil suisse165 sont applicables
 aux matières régies par la présente loi.
 Art. 164
 
@@ -3928,7 +3915,7 @@ pavillon
 
 1 Le droit au pavillon accordé en vertu de l’arrêté du Conseil fédéral
 
-du 9 avril 1941165 concernant la navigation maritime sous pavillon
+du 9 avril 1941166 concernant la navigation maritime sous pavillon
 suisse s’éteint deux ans après l’entrée en vigueur de la présente loi.
 2 Un an au moins avant l’expiration du délai prévu au al. 1, l’Office
 
@@ -3947,13 +3934,26 @@ Les contrats d’engagement existant au moment de l’entrée en vigueur
 de la présente loi doivent être adaptés à ses dispositions dans le délai
 d’une année; passé ce délai, la présente loi s’applique à tous les contrats d’engagement.
 
+164
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967
+(RO 1966 1503; FF 1965 II 303).
+165 RS 210
+166 [RS 7 503; RO 1952 1072 art. 1]
+
+61
+
+747.30
+
+Navigation
+
+Art. 166
 c. Contrats pour
 l’utilisation du
 navire
 
 1 Les
 
-Art. 166
 art. 102 à 117 s’appliquent immédiatement aux contrats de
 transport par mer existant au moment de l’entrée en vigueur de la présente loi.
 
@@ -3966,23 +3966,18 @@ vigueur de la loi
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1er janvier 1957166
+Date de l’entrée en vigueur: 1er janvier 1957167
 
-164
-165
-166
+167
 
-RS 210
-[RS 7 503; RO 1952 1072 art. 1]
+62
+
 ACF du 20 nov. 1956
 
-61
+Navigation maritime sous pavillon suisse. LF
 
 747.30
-
-Navigation
-
-Annexe I167
+Annexe I168
 (art. 3, al. 2)
 
 Le pavillon maritime suisse
@@ -3996,26 +3991,10 @@ Scotchcal 100 -13
 RAL 3020 rouge signalisation
 NCS S 1085-Y90R
 
-167
-
-62
-
-Nouvelle teneur selon le ch. II 4 de l’annexe 3 à la L du 21 juin 2013 sur la protection des
-armoiries, en vigueur depuis le 1er janv. 2017 (RO 2015 3679; FF 2009 7711).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-Annexe II
-(art. 38 de la loi)
-
-Convention internationale
-du 10 avril 1926168 pour l’unification de certaines règles relatives
-aux privilèges et hypothèques maritimes
-
 168
 
-RS 0.747.322.2
+Nouvelle teneur selon l’annexe 3 ch. II 4 de la L du 21 juin 2013 sur la protection des
+armoiries, en vigueur depuis le 1er janv. 2017 (RO 2015 3679; FF 2009 7711).
 
 63
 
@@ -4023,35 +4002,33 @@ RS 0.747.322.2
 
 Navigation
 
-Annexe III
-(art. 48, al. 3, de la loi)
+Annexe II
+(art. 38 de la loi)
 
 Convention internationale
-du 29 novembre 1969169 sur la responsabilité civile pour les
-dommages dus à la pollution par les hydrocarbures et protocoles
-des 19 novembre 1976 et 25 mai 1984
+du 10 avril 1926169 pour l’unification de certaines règles relatives
+aux privilèges et hypothèques maritimes
 
 169
 
 64
 
-RS 0.814.291/.1
+RS 0.747.322.2
 
 Navigation maritime sous pavillon suisse. LF
 
 747.30
-Annexe IV170
-(art. 49, al. 1, de la loi)
+Annexe III
+(art. 48, al. 3, de la loi)
 
 Convention internationale
-du 19 novembre 1976171 sur la limitation de la responsabilité en
-matière de créances maritimes
+du 29 novembre 1969170 sur la responsabilité civile pour les
+dommages dus à la pollution par les hydrocarbures et protocoles
+des 19 novembre 1976 et 25 mai 1984
 
 170
-171
 
-Anciennement annexe III.
-RS 0.747.331.53
+RS 0.814.291, RS 0.814.291.1
 
 65
 
@@ -4059,38 +4036,37 @@ RS 0.747.331.53
 
 Navigation
 
-Annexe V172
-(art. 101 al. 2, de la loi)
+Annexe IV171
+(art. 49, al. 1, de la loi)
 
 Convention internationale
-du 25 août 1924173 pour l’unification de certaines règles en
-matière de connaissement et ses Protocoles
+du 19 novembre 1976172 sur la limitation de la responsabilité en
+matière de créances maritimes
 
+171
 172
-173
 
 66
 
-Anciennement annexe IV.
-RS 0.747.354.11
+Anciennement annexe III.
+RS 0.747.331.53
+
+747.30
 
 Navigation maritime sous pavillon suisse. LF
 
-747.30
-Annexe VI174
-(art. 118, al. 1, de la loi)
+Annexe V173
+(art. 101 al. 2, de la loi)
 
-Convention d’Athènes
-de 1974 relative au transport par mer de passagers et de leurs
-bagages, du 13 décembre 1974175 et protocole de 1976176
+Convention internationale
+du 25 août 1924174 pour l’unification de certaines règles en
+matière de connaissement et ses Protocoles
 
+173
 174
-175
-176
 
-Anciennement annexe V.
-RS 0.747.356.1
-RS 0.747.356.11
+Anciennement annexe IV.
+RS 0.747.354.11
 
 67
 
@@ -4098,36 +4074,38 @@ RS 0.747.356.11
 
 Navigation
 
-Annexe VII177
-(art. 121, al. 1, de la loi)
+Annexe VI175
+(art. 118, al. 1, de la loi)
 
-Convention internationale
-du 23 septembre 1910178 pour l’unification de certaines règles en
-matière d’abordage
+Convention d’Athènes
+de 1974 relative au transport par mer de passagers et de leurs
+bagages, du 13 décembre 1974176 et protocole de 1976177
 
+175
+176
 177
-178
 
 68
 
-Anciennement annexe VI.
-RS 0.747.363.1
+Anciennement annexe V.
+RS 0.747.356.1
+RS 0.747.356.11
 
 Navigation maritime sous pavillon suisse. LF
 
 747.30
-Annexe VIII179
-(art. 121, al. 2, de la loi)
+Annexe VII178
+(art. 121, al. 1, de la loi)
 
 Convention internationale
-du 23 septembre 1910180 pour l’unification de certaines règles en
-matière d’assistance et de sauvetage maritimes
+du 23 septembre 1910179 pour l’unification de certaines règles en
+matière d’abordage
 
+178
 179
-180
 
-Anciennement annexe VII.
-RS 0.747.363.2
+Anciennement annexe VI.
+RS 0.747.363.1
 
 69
 
@@ -4135,40 +4113,54 @@ RS 0.747.363.2
 
 Navigation
 
-Annexe IX181
+Annexe VIII180
+(art. 121, al. 2, de la loi)
+
+Convention internationale
+du 23 septembre 1910181 pour l’unification de certaines règles en
+matière d’assistance et de sauvetage maritimes
+
+180
+181
+
+70
+
+Anciennement annexe VII.
+RS 0.747.363.2
+
+747.30
+
+Navigation maritime sous pavillon suisse. LF
+
+Annexe IX182
 (art. 122, al. 2, de la loi)
 
 Règles d’York et d’Anvers 1974
 Adoptées par le Comité maritime international
 (Conférence de Hambourg 1974)
 
-181
-
-70
+182
 
 Anciennement annexe VIII. Cette annexe devient l’annexe IV de l’O du 20 nov. 1956
 sur la navigation maritime (RS 747.301, voir RO 1993 2284).
-
-Navigation maritime sous pavillon suisse. LF
-
-747.30
-Annexe X182
-(art. 127, al. 3, de la loi)
-
-Convention du 15 mars 1960183
-relative à l’unification de certaines règles en matière d’abordage
-en navigation intérieure
-
-182
-183
-
-Anciennement annexe IX.
-RS 0.747.205
 
 71
 
 747.30
 
+Navigation
+
+Annexe X183
+(art. 127, al. 3, de la loi)
+
+Convention du 15 mars 1960184
+relative à l’unification de certaines règles en matière d’abordage
+en navigation intérieure
+
+183
+184
+
 72
 
-Navigation
+Anciennement annexe IX.
+RS 0.747.205

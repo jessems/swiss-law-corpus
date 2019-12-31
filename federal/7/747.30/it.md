@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407"
 title: "Legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera"
 short: "LNM"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20170601-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla navigazione marittima sotto bandiera svizzera
 
 747.30
 
-del 23 settembre 1953 (Stato 1° giugno 2017)
+del 23 settembre 1953 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 87 e 122 della Costituzione federale1;2
@@ -269,8 +269,8 @@ Nuova denominazione giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° 
 (RU 1989 212; FF 1986 II 541). Di detta mod. è tenuto conto in tutto il presente testo.
 RS 0.822.81
 Introdotto dall’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della
-Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507;
-FF 2009 7831).
+Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF
+2009 7831).
 Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993
 (RU 1993 1703; FF 1992 II 1313).
 
@@ -313,7 +313,7 @@ amministrativa
 
 navigazione marittima è disciplinata secondo le disposizioni generali
 sull’amministrazione della giustizia federale.
-2 ...14
+2 …14
 
 Art. 14
 Giurisdizione
@@ -751,6 +751,8 @@ modificazione dei dati contenuti nella richiesta dev’essere
 comunicata dal proprietario all’Ufficio svizzero del registro del naviglio, che a sua volta ne informa l’Ufficio della navigazione marittima.
 Art. 3434
 
+2. …
+
 Art. 3535
 VII. Navigazione 1 Eccezionalmente, il Dipartimento federale degli affari esteri può
 non professioautorizzare l’iscrizione nel registro del naviglio svizzero di navi apparnale
@@ -763,7 +765,7 @@ che adempiano le condizioni previste dagli articoli 20 e 21 e che utilizzino la 
 navi da diporto in un registro svizzero e determinare le condizioni per
 l’iscrizione e lo statuto giuridico delle navi da diporto iscritte; esso può
 inoltre autorizzare l’Ufficio svizzero della navigazione marittima a
-disciplinare il rilascio di un certificato svizzero di capacità per comandanti di tali navi.
+
 33
 34
 35
@@ -784,6 +786,7 @@ Navigazione marittima sotto bandiera svizzera. LF
 
 747.30
 
+disciplinare il rilascio di un certificato svizzero di capacità per comandanti di tali navi.
 3 Il Consiglio federale può stabilire, con ordinanza, la possibilità di
 
 rilasciare, in circostanze speciali, un certificato di bandiera anche a
@@ -827,10 +830,8 @@ dichiarazione di conformità.
 tanto se l’Ufficio svizzero della navigazione marittima attesta che sono
 adempite le condizioni previste dall’articolo 24 capoverso 1 circa
 l’origine dei capitali mutuati.38
-4 Un usufrutto può essere iscritto nel registro del naviglio svizzero
 
-soltanto a favore di una persona che adempie, secondo un’attestazione
-dell’Ufficio svizzero della navigazione marittima, le condizioni pre37
+37
 38
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989
@@ -844,7 +845,10 @@ Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 199
 
 Navigazione
 
-viste dagli articoli 18 a 23. La procedura di ripristinamento è applicabile per analogia.
+4 Un usufrutto può essere iscritto nel registro del naviglio svizzero
+
+soltanto a favore di una persona che adempie, secondo un’attestazione
+dell’Ufficio svizzero della navigazione marittima, le condizioni previste dagli articoli 18 a 23. La procedura di ripristinamento è applicabile per analogia.
 Art. 38
 Privilegi e
 ipoteche
@@ -1640,8 +1644,7 @@ lavoro, le vacanze e l’assicurazione contro gl’infortuni professionali e le 
 
 g.
 
-la retribuzione, con l’indicazione della moneta in cui sarà
-pagata;
+la retribuzione, con l’indicazione della moneta in cui sarà pagata;
 
 h.
 
@@ -2238,13 +2241,11 @@ contratto.
 derivante da innavigabilità della nave, in quanto non provi, che, prima
 e all’inizio del viaggio, ha esercitato la dovuta diligenza per mettere la
 nave in condizioni di navigabilità, convenientemente armarla, equipaggiarla e approvvigionarla.94
-3 Se
+3 Se il noleggiante si è obbligato, conformemente al contratto di no-
 
-il noleggiante si è obbligato, conformemente al contratto di
-noleggio, a trasportare merce sul mare, le disposizioni sul contratto di
+leggio, a trasportare merce sul mare, le disposizioni sul contratto di
 trasporto marittimo sono applicabili ai suoi diritti verso il caricatore e
 il destinatario e alla sua responsabilità per il trasporto delle merci.95
-
 Art. 96
 Rapporti tra
 l’armatore,
@@ -2321,8 +2322,7 @@ tale pericolo è sorto o è stato conosciuto solo più tardi.
 in tal modo impossibile, il noleggiatore ha diritto di recedere immediatamente dal contratto e di ripetere la parte delle sue anticipazioni
 rimasta senza controprestazione.
 Art. 99
-Fine del
-contratto
+Fine del contratto
 
 1 Alla scadenza del noleggio a tempo, la nave deve trovarsi nel porto
 
@@ -2397,12 +2397,10 @@ anche del ritardo nella riconsegna, in quanto non provi che il danno è
 dovuto a una causa non imputabile a colpa del vettore, del capitano,
 dell’equipaggio, di altre persone in servizio sulla nave o di persone di
 cui il vettore si è servito nell’esecuzione del trasporto.
-2 Se
+2 Se il danno è derivato da innavigabilità della nave, il vettore è re-
 
-il danno è derivato da innavigabilità della nave, il vettore è
-responsabile, in quanto non provi che ha esercitato la dovuta diligenza
+sponsabile, in quanto non provi che ha esercitato la dovuta diligenza
 prescritta nell’articolo 102 capoverso 1.
-
 3 Se pretese per la perdita, la distruzione o l’avaria delle merci o il
 
 ritardo della loro consegna sono dirette contro il capitano, l’equipaggio
@@ -2418,7 +2416,7 @@ ritardo della loro consegna sono dirette contro il capitano, l’equipaggio
 Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967
 (RU 1966 1491; FF 1965 II 1).
 RS 0.747.354.11
-RS 0.747.354.111/.112
+RS 0.747.354.111, 0.747.354.112
 Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989
 (RU 1989 212; FF 1986 II 541).
 Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967
@@ -2654,7 +2652,7 @@ se le merci non sono consegnate al destinatario o messe a sua disposizione nel p
 il nolo deve essere corrisposto integralmente quando la
 mancata consegna delle merci sia dovuta a fatto imputabile al caricatore o al destinatario oppure a un vizio proprio della merce, quando si
 tratti di merci scaricate, distrutte o gettate in mare durante il viaggio
-perché vietate o pericolose. ...110
+perché vietate o pericolose. …110
 
 3 Per gli animali periti in corso di viaggio, il nolo dev’essere corrispo-
 
@@ -3038,10 +3036,10 @@ Art. 124
 Prescrizione e
 procedura
 
-1 I crediti derivanti da atti di avaria comune si prescrivono in due anni
+1 I crediti derivanti da atti di avaria comune si prescrivono in tre anni a
 
-a contare dal giorno in cui le merci sono arrivate o sarebbero dovute
-arrivare nel porto di destinazione.
+contare dal giorno in cui le merci sono arrivate o sarebbero dovute
+arrivare nel porto di destinazione.129
 2 Il Consiglio federale disciplina la procedura che dev’essere seguita
 
 per l’omologazione giudiziale in Svizzera di un regolamento d’avaria.
@@ -3082,26 +3080,25 @@ controlla l’esercizio.
 responsabilità dell’armatore sono applicabili gli articoli 48
 capoversi 1 e 2. La limitazione della sua responsabilità è disciplinata
 dalle disposizioni della Convenzione di Strasburgo del 4 novembre
-1988129 sulla limitazione della responsabilità nella navigazione interna.130
+
 129
-130
 
 48
 
-RS 0.747.206
-Nuovo testo giusta il n. I della LF del 22 mar. 1996, in vigore dal 1° nov. 1997
-(RU 1997 2184; FF 1995 IV 229).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina
+della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 Navigazione marittima sotto bandiera svizzera. LF
 
 747.30
 
+1988130 sulla limitazione della responsabilità nella navigazione interna.131
 3 Se, al momento in cui il danno è stato cagionato, la nave da spinta era
 
 solidamente raccordata con chiatte spinte in modo da formare un
 convoglio a spinta, l’importo della responsabilità è calcolato in totale
 secondo la potenza della nave da spinta e la portata lorda delle chiatte
-spinte.131
+spinte.132
 Art. 127
 Altri casi
 
@@ -3115,28 +3112,33 @@ titolo V sono applicabili ai contratti per l’utilizzazione di una nave
 della navigazione interna e alla polizza di carico. I Cantoni possono
 stabilire, per i porti situati sul loro territorio, norme concernenti i
 termini di stallìa per la caricazione e la scaricazione di una nave della
-navigazione interna e il compenso di controstallìa.132
+navigazione interna e il compenso di controstallìa.133
 3 Quanto ai rapporti giuridici in caso di urto fra navi come anche di
 
 urto o contatto di navi con altri oggetti mobili o immobili e loro danneggiamento sono applicabili le disposizioni della convenzione del
-15 marzo 1960133 per l’unificazione di alcune regole in materia di urto
-fra navi nella navigazione interna.134
+15 marzo 1960134 per l’unificazione di alcune regole in materia di urto
+fra navi nella navigazione interna.135
 4 Le disposizioni degli articoli 121 capoverso 2, 122, 123 e 124 sono
 
 applicabili ai casi di assistenza e di salvataggio come anche ai casi
 d’avaria comune nella navigazione interna, riservate le stipulazioni
-contrarie delle parti in materia di avaria comune.135
+contrarie delle parti in materia di avaria comune.136
 5 Inoltre, gli articoli 7 e 14 capoverso 3 sono applicabili per analogia
 
-alla navigazione interna.136
+alla navigazione interna.137
 
+130
 131
 132
 133
 134
 135
 136
+137
 
+RS 0.747.206
+Nuovo testo giusta il n. I della LF del 22 mar. 1996, in vigore dal 1° nov. 1997
+(RU 1997 2184; FF 1995 IV 229).
 Introdotto dal n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491;
 FF 1965 II 1).
 Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967
@@ -3155,7 +3157,7 @@ Originario cpv. 4. Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigo
 
 Navigazione
 
-Titolo VIII: Disposizioni penali e disciplinari137
+Titolo VIII: Disposizioni penali e disciplinari138
 Capo I:
 Reati contro la sicurezza della nave e della navigazione
 Art. 128
@@ -3196,11 +3198,11 @@ cagionato la perdita della nave o la morte di una persona e se il colpevole pote
 3 Se il colpevole ha agito per negligenza, la pena è della detenzione o
 
 della multa.
-Art. 129a138
+Art. 129a139
 Inquinamento
 marino
 
-137
+138
 
 1 Chiunque viola le norme di convenzioni internazionali, della presente
 
@@ -3210,7 +3212,7 @@ nave svizzera, sostanze solide, liquide, gassose o radioattive, atte a
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
 la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
-138 Introdotto dal n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212;
+139 Introdotto dal n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212;
 FF 1986 II 541).
 
 50
@@ -3311,7 +3313,7 @@ arroga tale potere,
 è punito con la detenzione.
 2 La pena è della multa nei casi di minore importanza.
 
-Art. 137139
+Art. 137140
 Diserzione
 
 1 Il capitano o il membro dell’equipaggio di una nave svizzera che, in
@@ -3337,7 +3339,7 @@ sicurezza della nave o della navigazione è punito con la detenzione
 sino a sei mesi o con la multa sino a duemila franchi.
 2 Nei casi di minore importanza, il reato è punito disciplinarmente.
 
-139
+140
 
 52
 
@@ -3375,24 +3377,22 @@ in pericolo, la pena è della detenzione sino a un anno o della multa
 sino a cinquemila franchi.
 4 Le lesioni personali semplici e le vie di fatto cagionate da un membro
 
-dell’equipaggio a un superiore sono perseguite d’ufficio.140
+dell’equipaggio a un superiore sono perseguite d’ufficio.141
 Art. 141
 Imbarco abusivo
 
-1 Chiunque,
+1 Chiunque, senza l’autorizzazione dell’armatore o del capitano, im-
 
-senza l’autorizzazione dell’armatore o del capitano,
-imbarca, possiede o dissimula a bordo di una nave svizzera degli
-oggetti, in particolare oggetti pericolosi o vietati,
+barca, possiede o dissimula a bordo di una nave svizzera degli oggetti,
+in particolare oggetti pericolosi o vietati,
 chiunque, senza l’autorizzazione dell’armatore o del capitano, imbarca
 o nasconde persone a bordo di una nave svizzera,
 è punito con la detenzione o con la multa.
-
 2 Nei casi di minore importanza, il reato è punito disciplinarmente.
 
 Art. 142
 Pregiudizio da
-infrazioni141
+infrazioni142
 
 1 Chiunque, all’insaputa dell’armatore o del capitano di una nave sviz-
 
@@ -3400,11 +3400,11 @@ zera, si dà al contrabbando o commette altri atti illeciti, esponendo in
 tal modo l’armatore o il capitano al pericolo d’essere punito oppure di
 subire una perdita in seguito al sequestro della nave o del carico, a
 
-140
+141
 
 Introdotto dal n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491;
 FF 1965 II 1).
-141 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° ago. 1977
+142 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° ago. 1977
 (RU 1977 1323; FF 1976 II 1165).
 
 53
@@ -3440,7 +3440,7 @@ navi del medesimo tipo, è punito con la multa.
 
 per una nave di diporto non iscritta nel registro svizzero degli yacht o
 una bandiera straniera o un simbolo straniero analogo per una nave di
-diporto iscritta nel registro svizzero degli yacht, è punito con la detenzione o con la multa.142
+diporto iscritta nel registro svizzero degli yacht, è punito con la detenzione o con la multa.143
 Art. 144
 Frode nella
 procedura
@@ -3461,7 +3461,7 @@ agito per negligenza.
 
 all’autorità competente fatti nuovi tali da provocare la cancellazione
 
-142
+143
 
 54
 
@@ -3484,7 +3484,7 @@ di navi di diporto in un registro svizzero e chiunque, per ottenere
 l’iscrizione di una nave di diporto, fornisce dichiarazioni contrarie alla
 verità o dissimula fatti essenziali, è punito con la detenzione o con la
 multa sino a ventimila franchi. La pena è della multa sino a cinquemila
-franchi, se il colpevole ha agito per negligenza.143
+franchi, se il colpevole ha agito per negligenza.144
 Art. 145
 Sottrazione della
 nave, violazione
@@ -3520,7 +3520,7 @@ Art. 147
 Mancata restituzione dell’atto di
 nazionalità
 
-143
+144
 
 Chiunque contravviene all’obbligo che gli è imposto dalla legge di
 restituire l’atto di nazionalità o qualsiasi altro certificato concernente
@@ -3535,7 +3535,7 @@ FF 1965 II 1).
 
 Navigazione
 
-Art. 148144
+Art. 148145
 Negligenza nella
 tenuta dei libri di
 bordo
@@ -3574,7 +3574,7 @@ richieste per il servizio previsto, la procedura d’arruolamento e di cessazion
 capitano che contravviene alle prescrizioni concernenti l’esecuzione di
 una pena disciplinare,
 è punito con la multa.
-Art. 150a145
+Art. 150a146
 
 Violazione delle
 disposizioni
@@ -3583,16 +3583,16 @@ sul lavoro
 marittimo
 
 Il capitano o l’armatore di una nave svizzera che viola le disposizioni
-della Convenzione del 23 febbraio 2006146 sul lavoro marittimo è
+della Convenzione del 23 febbraio 2006147 sul lavoro marittimo è
 punito con la multa.
-
 Art. 151
+
 Violazione delle
 disposizioni sul
 trasporto dei
 passeggeri
 
-144
+145
 
 Il capitano o l’armatore di una nave svizzera che contravviene alle
 disposizioni della presente legge e delle sue ordinanze e prescrizioni
@@ -3600,10 +3600,10 @@ d’esecuzione concernenti la sicurezza dei trasporti di passeggeri sul
 
 Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993
 (RU 1993 1703; FF 1992 II 1313).
-145 Introdotto dall’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della
+146 Introdotto dall’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della
 Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507;
 FF 2009 7831).
-146 RS 0.822.81
+147 RS 0.822.81
 
 56
 
@@ -3620,17 +3620,14 @@ Pene accessorie
 
 1 Se alcuno fu condannato per esposizione a pericolo della nave o della
 
-navigazione, cattivo stato di navigabilità, omissione di soccorsi,
-abbandono della nave in pericolo, mancato esercizio del comando o
-abbandono del posto, il giudice può pronunciare, a titolo di pena
-accessoria, il ritiro del brevetto o dell’attestato d’idoneità professionale
+navigazione, cattivo stato di navigabilità, omissione di soccorsi, abbandono della nave in pericolo, mancato esercizio del comando o abbandono del posto, il giudice può pronunciare, a titolo di pena accessoria, il ritiro del brevetto o dell’attestato d’idoneità professionale
 come pure il divieto di prestare servizio a bordo di una nave svizzera.
 2 Se il colpevole è stato condannato per abuso della bandiera, per frode
 
 nella procedura d’iscrizione o per inosservanza di una misura presa dal
 Consiglio federale in virtù dell’articolo 6, il giudice può pronunciare a
 titolo di pena accessoria il ritiro dell’atto di nazionalità.
-Art. 153147
+Art. 153148
 Infrazioni
 commesse
 nell’azienda
@@ -3656,7 +3653,7 @@ dirigenti o ai liquidatori colpevoli.
 
 nome collettivo o in accomandita, la ditta individuale o la comunità di
 
-147
+148
 
 Nuovo testo giusta il n. I della LF del 17 dic. 1977, in vigore dal 1° ago. 1977
 (RU 1977 1323; FF 1976 II 1165).
@@ -3714,8 +3711,7 @@ l’assenza ingiustificata da bordo;
 
 g.
 
-l’ebbrezza in servizio; l’ebbrezza fuori servizio, se essa è
-motivo di pubblico scandalo;
+l’ebbrezza in servizio; l’ebbrezza fuori servizio, se essa è motivo di pubblico scandalo;
 
 h.
 
@@ -3738,10 +3734,10 @@ dinamento disciplinare previsto dalla presente legge.
 
 a.
 
+58
+
 per i membri dell’equipaggio:
 l’ammonimento,
-
-58
 
 Navigazione marittima sotto bandiera svizzera. LF
 
@@ -3749,8 +3745,8 @@ Navigazione marittima sotto bandiera svizzera. LF
 
 la consegna a bordo da uno a cinque giorni,
 la multa disciplinare da cinque a cento franchi,
-la multa disciplinare da dieci a duecentocinquanta franchi148;
-b.149 per i passeggeri e le altre persone a bordo:
+la multa disciplinare da dieci a duecentocinquanta franchi149;
+b.150 per i passeggeri e le altre persone a bordo:
 l’ammonimento,
 la multa disciplinare da cinquanta a cinquecento franchi.
 3 Le pene disciplinari non possono essere cumulate.
@@ -3768,11 +3764,11 @@ mente nei casi di minore importanza, è ammesso tale caso o se l’atto
 commesso è considerato come una semplice mancanza disciplinare, il
 tribunale, assolvendo l’autore, può pronunciare tutte le pene disciplinari. Se l’autorità istruttoria ordina per gli stessi motivi il non luogo a
 procedere, essa trasmette l’incarto al presidente del tribunale che
-sarebbe competente per il giudizio penale. Quest’ultimo può pronunciare tutte le pene disciplinari proposte.150
+sarebbe competente per il giudizio penale. Quest’ultimo può pronunciare tutte le pene disciplinari proposte.151
 3 Se il colpevole non è più al servizio di una nave svizzera, una pena
 
 d’arresto della stessa durata può essere pronunciata in luogo e vece
-degli arresti disciplinari.151
+degli arresti disciplinari.152
 Art. 158
 Esecuzione delle
 pene disciplinari
@@ -3790,15 +3786,15 @@ vole deve rimanere a bordo anche durante le sue ore libere.
 dell’equipaggio in un locale a ciò destinato a bordo della nave. In
 quanto il servizio a bordo lo consenta, gli arresti devono essere scontati immediatamente. L’arrestato non presta servizio. I locali per gli
 
-148
+149
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989
 (RU 1989 212; FF 1986 II 541).
-149 Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989
-(RU 1989 212; FF 1986 II 541).
 150 Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989
 (RU 1989 212; FF 1986 II 541).
-151 Introdotto dal n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212;
+151 Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989
+(RU 1989 212; FF 1986 II 541).
+152 Introdotto dal n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212;
 FF 1986 II 541).
 
 59
@@ -3808,7 +3804,7 @@ FF 1986 II 541).
 Navigazione
 
 arresti devono essere asciutti, avere aria e luce sufficienti e corrispondere alle condizioni d’igiene richieste per le cabine.
-4 ...152
+4 …153
 5 Le multe sono versate all’Ufficio svizzero della navigazione marit-
 
 tima, che le destina a scopi di previdenza in favore della gente di mare
@@ -3816,7 +3812,7 @@ e dei loro familiari. L’Ufficio svizzero della navigazione marittima
 può inoltre destinare detti fondi al sostegno di azioni intese in particolare a promuovere la navigazione marittima sotto bandiera svizzera,
 oppure al versamento di premi per ricompensare prestazioni particolari
 fornite da marinai. Il Dipartimento federale degli affari esteri emana
-un regolamento circa la destinazione dei fondi.153
+un regolamento circa la destinazione dei fondi.154
 Art. 159
 Prescrizione
 
@@ -3827,7 +3823,7 @@ ciate per mancanze di disciplina si prescrivono in tre mesi.
 
 è stato aperto un procedimento penale, la prescrizione decorre soltanto
 a contare dal momento dell’arrivo della nave nel prossimo porto ed è
-sospesa fino alla conclusione di siffatto procedimento.154
+sospesa fino alla conclusione di siffatto procedimento.155
 Art. 160
 Procedura
 
@@ -3842,11 +3838,11 @@ della decisione è certificata nel giornale di bordo dall’incolpato e dal
 capitano; se l’incolpato rifiuta di firmare, dev’essere chiamato un altro
 ufficiale, il quale attesta per iscritto che all’incolpato è stata inflitta una
 pena disciplinare e che la relativa decisione gli è stata comunicata.
-Art. 161155
+Art. 161156
 Diritto di
 reclamo
 
-152
+153
 
 1 La pena disciplinare ordinata dal capitano diviene esecutiva con la
 
@@ -3854,11 +3850,11 @@ sua comunicazione all’interessato. Questi, entro il termine di dieci
 
 Abrogato dal n. I della LF del 20 mar. 1987, con effetto dal 1° feb. 1989 (RU 1989 212;
 FF 1986 II 541).
-153 Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993
+154 Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993
 (RU 1993 1703; FF 1992 II 1313).
-154 Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967
-(RU 1966 1491; FF 1965 II 1).
 155 Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967
+(RU 1966 1491; FF 1965 II 1).
+156 Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967
 (RU 1966 1491; FF 1965 II 1).
 
 60
@@ -3876,32 +3872,31 @@ presidente del tribunale menzionato nell’articolo 157 capoverso 2 secondo peri
 b.
 
 contro l’irrogazione di altre pene disciplinari, presso l’Ufficio
-svizzero della navigazione marittima.156
+svizzero della navigazione marittima.157
 
-2 Il reclamo non ha effetto sospensivo.157
+2 Il reclamo non ha effetto sospensivo.158
 3 Alla procedura di reclamo si applicano per analogia le disposizioni
 
-della legge federale del 20 dicembre 1968158 sulla procedura amministrativa.159
-4 ...160
+della legge federale del 20 dicembre 1968159 sulla procedura amministrativa.160
+4 …161
 
 Disposizioni finali e transitorie
-Art. 162161
+Art. 162162
 Disposizioni
 imperative
 
 1 Le disposizioni degli articoli 68 capoverso 1, 76, 91 capoverso 1, 96
 
-capoverso 1, e 118 capoverso 2 non possono essere modificate
-mediante accordo delle parti.
+capoverso 1, e 118 capoverso 2 non possono essere modificate mediante accordo delle parti.
 2 Non possono essere modificate mediante accordo delle parti:
 
-156
 157
 158
 159
 160
-
 161
+
+162
 
 a.
 
@@ -3943,7 +3938,7 @@ Applicazione
 del titolo finale
 del CC
 
-Le disposizioni del titolo finale del Codice civile svizzero162 sono
+Le disposizioni del titolo finale del Codice civile svizzero163 sono
 applicabili alle materie rette dalla presente legge.
 
 Adeguamento
@@ -3957,7 +3952,7 @@ bandiera
 
 Art. 164
 diritto di bandiera conferito in virtù del decreto del Consiglio
-federale del 9 aprile 1941163 concernente la navigazione marittima
+federale del 9 aprile 1941164 concernente la navigazione marittima
 sotto bandiera svizzera si estingue due anni dopo la entrata in vigore
 della presente legge.
 2 Almeno un anno prima della scadenza del termine previsto nel capo-
@@ -3966,9 +3961,10 @@ verso 1, l’Ufficio svizzero della navigazione marittima deve indicare
 d’ufficio ai proprietari e agli armatori delle navi svizzere le nuove
 condizioni che ancora devono essere adempiute affinché l’iscrizione
 delle navi possa sussistere dopo la scadenza del termine.
-3 Il Consiglio federale può, in casi speciali, prorogare i termini, qualora l’Ufficio svizzero della navigazione marittima o il proprietario ne
-faccia domanda.
+3 Il Consiglio federale può, in casi speciali, prorogare i termini, qua-
 
+lora l’Ufficio svizzero della navigazione marittima o il proprietario ne
+faccia domanda.
 Art. 165
 b. Contratti
 d’arruolamento
@@ -4000,11 +3996,11 @@ Entrata in vigore
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente
 legge.
-Data dell’entrata in vigore: 1° gennaio 1957164
+Data dell’entrata in vigore: 1° gennaio 1957165
 
-162
 163
 164
+165
 
 62
 
@@ -4015,7 +4011,7 @@ DCF del 20 nov. 1956.
 Navigazione marittima sotto bandiera svizzera. LF
 
 747.30
-Allegato I165
+Allegato I166
 (art. 3 cpv. 2)
 
 La bandiera marittima svizzera
@@ -4028,7 +4024,7 @@ Esadecimale #FF0000
 Scotchcal 100 -13
 RAL 3020 rosso traffico
 NCS S 1085-Y90R
-165
+166
 
 Nuovo testo giusta il n. II 4 dell’all. 3 alla L del 21 giu. 2013 sulla protezione degli
 stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425).
@@ -4042,11 +4038,11 @@ Navigazione marittima
 Allegato II
 (art. 38 della legge)
 
-Convenzione internazionale del 10 aprile 1926166 per
+Convenzione internazionale del 10 aprile 1926167 per
 l’unificazione di alcune regole relative ai privilegi e alle ipoteche
 navali
 
-166
+167
 
 64
 
@@ -4058,14 +4054,14 @@ Navigazione marittima sotto bandiera svizzera. LF
 Allegato III
 (art. 48 cpv. 3 della legge)
 
-Convenzione internazionale del 29 novembre 1969167 sulla
+Convenzione internazionale del 29 novembre 1969168 sulla
 responsabilità civile per i danni derivanti da inquinamento da
 idrocarburi e protocolli del 19 novembre 1976 e del 25 maggio
 1984
 
-167
+168
 
-RS 0.814.291/.1
+RS 0.814.291, 0.814.291.1
 
 65
 
@@ -4073,15 +4069,15 @@ RS 0.814.291/.1
 
 Navigazione marittima
 
-Allegato IV168
+Allegato IV169
 (art. 49 cpv. 1 della legge)
 
-Convenzione internazionale del 19 novembre 1976169 sulla
+Convenzione internazionale del 19 novembre 1976170 sulla
 limitazione della responsabilità in materia di navigazioni
 marittime
 
-168
 169
+170
 
 66
 
@@ -4091,15 +4087,15 @@ RS 0.747.331.53
 Navigazione marittima sotto bandiera svizzera. LF
 
 747.30
-Allegato V170
+Allegato V171
 (art. 101 cpv. 2 della legge)
 
-Convenzione internazionale del 25 agosto 1924171 su
+Convenzione internazionale del 25 agosto 1924172 su
 l’unificazione di alcune regole in materia di polizza di carico e i
 suoi protocolli
 
-170
 171
+172
 
 Originario all. IV
 RS 0.747.354.11
@@ -4110,14 +4106,14 @@ RS 0.747.354.11
 
 Navigazione marittima
 
-Allegato VI172
+Allegato VI173
 (art. 118 cpv. 1 della legge)
 
 Convenzione d’Atene del 1974 relativa al trasporto per mare di
-passeggeri e dei loro bagagli, del 13 dicembre 1974173
+passeggeri e dei loro bagagli, del 13 dicembre 1974174
 
-172
 173
+174
 
 68
 
@@ -4128,14 +4124,14 @@ RS 747.356.11
 
 Navigazione marittima sotto bandiera svizzera. LF
 
-Allegato VII174
+Allegato VII175
 (art. 121 cpv. 1 della legge)
 
-Convenzione internazionale del 23 settembre 1910175 per
+Convenzione internazionale del 23 settembre 1910176 per
 l’unificazione di alcune regole in materia di urto fra navi
 
-174
 175
+176
 
 Originario all. VI
 RS 0.747.363.1
@@ -4146,14 +4142,14 @@ RS 0.747.363.1
 
 Navigazione marittima
 
-Allegato VIII176
+Allegato VIII177
 (art. 121 cpv. 2 della legge)
 
-Convenzione internazionale del 23 settembre 1910177 per
+Convenzione internazionale del 23 settembre 1910178 per
 l’unificazione di alcune regole in materia di assistenza e di salvataggio marittimi
 
-176
 177
+178
 
 70
 
@@ -4164,13 +4160,13 @@ RS 0.747.363.2
 
 Navigazione marittima sotto bandiera svizzera. LF
 
-Allegato IX178
+Allegato IX179
 (art. 122 cpv. 2 della legge)
 
 Regole di York e di Anversa del 1974 concernenti l’avaria
 comune
 
-178
+179
 
 Originario all. VIII. Questo all. diventa all. IV dell’O del 20 nov. 1956 sulla navigazione
 marittima (vedi RS 747.30).
@@ -4184,10 +4180,10 @@ Navigazione marittima
 Allegato X
 (art. 127 cpv. 3 della legge)
 
-Convenzione del 15 marzo 1960179 per l’unificazione di alcune
+Convenzione del 15 marzo 1960180 per l’unificazione di alcune
 regole in materia di urto fra navi nella navigazione interna
 
-179
+180
 
 72
 
