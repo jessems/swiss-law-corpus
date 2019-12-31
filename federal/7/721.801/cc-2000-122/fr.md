@@ -5,126 +5,78 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/122"
 title: "Ordonnance du 2 février 2000 sur l'utilisation des forces hydrauliques (OFH)"
 short: "OFH"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-122-20061001-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-122-20200101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’utilisation des forces hydrauliques
-
 721.801
+
+Ordonnance <br>sur l’utilisation des forces hydrauliques
 
 (OFH)
-du 2 février 2000 (Etat le 12 septembre 2006)
+
+du 2 février 2000 (État le 1<sup>er</sup> janvier 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 72 de la loi fédérale du 22 décembre 1916 sur l’utilisation
-des forces hydrauliques (LFH)1 ,
+
+vu l’art. 72 de la loi fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques (LFH)[^1] ,
+
 arrête:
-Art. 1
 
-Compétences
+###### Art. 1[^2] Compétences
 
-1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+<sup>1</sup>
 
-communication (département):
-a.
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC):
 
-nomme les membres de la Commission fédérale de l’économie des eaux et
-des délégations suisses auprès des commissions internationales chargées des
-usines hydrauliques frontières, ainsi que les commissaires fédéraux pour les
-aménagements internationaux;
+- a. octroie, modifie, renouvelle et prolonge les concessions qui relèvent de la Confédération et octroie les concessions supplémentaires correspondantes;
+- b. prononce les mesures provisionnelles, dans la mesure où il est compétent sur le fond;
+- c. nomme les membres de la Commission fédérale de l’économie des eaux et les membres des délégations suisses auprès des commissions internationales chargées des aménagements hydro-électriques internationaux, ainsi que les commissaires fédéraux pour les aménagements hydro-électriques internationaux.
 
-b.
+<sup>2</sup>
 
-veille, si les rapports internationaux sont touchés, à ce que chaque modification du taux maximal de la redevance hydraulique fasse l’objet d’un accord
-international (art. 49, al. 1, LFH).
+L’Office fédéral de l’énergie (OFEN) est notamment chargé:
 
-2 L’Office fédéral de l’énergie (office): 2
+- a. d’exercer la haute surveillance sur l’utilisation des forces hydrauliques (art. 1, al. 1, LFH);
+- b. de se concerter avec les autorités étrangères, en particulier en vue de la conclusion de traités internationaux entrant dans le champ d’application de la loi sur les forces hydrauliques, de mener des négociations avec ces autorités et d’entreprendre les travaux nécessaires;
+- c. d’instruire les procédures relatives au droit des eaux, y compris les procédures d’assainissement au sens de l’art. 7, al. 1, let. e, LFH, rend les décisions incidentes nécessaires et accomplit les travaux en amont et en aval de la procédure;
+- d. de mettre en vigueur les concessions octroyées par le DETEC;
+- e. d’autoriser le début anticipé des travaux; sont réservées les prescriptions relatives aux subventions;
+- f. de se prononcer sur les demandes de prolongation de délai relatives à la mise en œuvre d’obligations découlant de la concession et rendues conjointement à la concession;
+- g. de procéder à la réception des installations et des mesures environnementales;
+- h. de surveiller la mise en œuvre des concessions et des autorisations, en faisant exécuter les obligations qu’elles prévoient, et de veiller au respect des actes législatifs et traités internationaux applicables;
+- i. de rendre les décisions nécessaires à l’exécution de la concession et des autorisations rendues conjointement à la concession;
+- j. de prélever les taxes visées à l’art. 49, al. 1, 2<sup>e</sup> phrase, LFH nécessaires au financement des montants compensatoires, et de verser ces derniers;
+- k. d’autoriser les modifications mineures concernant les mesures de construction ou environnementales autorisées par le DETEC ainsi que celles affectant les installations existantes;
+- l. d’autoriser l’expérimentation d’appareils alternatifs pour l’utilisation de la force hydraulique.
 
-a.
+###### Art. 2 Délais pour le traitement des procédures de concession de la Confédération
 
-exerce la haute surveillance sur l’utilisation des forces hydrauliques (art. 1,
-al. 1, LFH);
+<sup>1</sup> L’OFEN[^3] vérifie dans le délai d’un mois si le dossier de demande est suffisant et, au besoin, le fait compléter.
 
-b.
+<sup>2</sup> Si le dossier de demande est complet, l’OFEN le met à l’enquête publique dans le délai d’un mois. Les oppositions doivent être traitées, dans le cadre de négociations, six mois après l’échéance du délai d’opposition.
 
-...3
+<sup>3</sup> Le DETEC[^4] statue dans les quatre mois qui suivent la clôture de la procédure d’instruction relative au projet d’utilisation des forces hydrauliques.
 
-c.
+<sup>4</sup> Ces délais peuvent être prolongés par l’OFEN pour des raisons de coordination avec la procédure d’un état voisin intéressé ou pour d’autres raisons pertinentes.
 
-instruit la procédure relative à l’octroi des concessions fédérales (art. 62a à
-62k LFH);
+###### Art. 3 Allégements à l’égard des petites usines
 
-d.
+<sup>1</sup> Les cantons peuvent décider que les plans des usines hydrauliques d’une puissance inférieure à 300 kW ne doivent pas être mis à l’enquête publique (art. 21, al. 2, LFH), si les plans publiés dans le cadre de la procédure de concession sont exécutés sans changement.
 
-fait exécuter les prescriptions et les charges contenues dans les concessions
-fédérales et surveille l’exercice du droit concédé.
+<sup>2</sup> Pour la construction d’usines hydrauliques d’une puissance inférieure à 300 kW, ils peuvent déclarer applicable le droit d’expropriation cantonal; les art. 10 et 18 de la loi fédérale du 20 juin 1930 sur l’expropriation[^5] sont réservés.[^6]
 
-RO 2000 732
-1
-RS 721.80
-2
-Nouvelle teneur selon le ch. II de l’O du 23 août 2006 sur la modification d’ordonnances
-en relation avec la dissolution de l’Office fédéral des eaux et de la géologie, en vigueur
-depuis le 1er oct. 2006 (RO 2006 3585).
-3
-Abrogée par le ch. II de l’O du 23 août 2006 sur la modification d’ordonnances
-en relation avec la dissolution de l’Office fédéral des eaux et de la géologie, avec effet au
-1er oct. 2006 (RO 2006 3585).
+###### Art. 4 Dispositions finales
 
-1
+<sup>1</sup> Le règlement du 26 décembre 1917 limitant l’application de la loi fédérale sur l’utilisation des forces hydrauliques à l’égard des petites usines<sup>[^7]</sup> est abrogé.
 
-721.801
-Art. 2
+<sup>2</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2000.
 
-Travaux publics
-
-Délais pour le traitement des procédures de concession
-de la Confédération
-
-1 L’office vérifie dans le délai d’un mois si le dossier de demande est suffisant et, au
-
-besoin, le fait compléter.
-
-2 Si le dossier de demande est complet, l’office le met à l’enquête publique dans le
-
-délai d’un mois. Les oppositions doivent être traitées, dans le cadre de négociations,
-six mois après l’échéance du délai d’opposition.
-3 Le département statue dans les quatre mois qui suivent la clôture de la procédure
-
-d’instruction relative au projet d’utilisation des forces hydrauliques.
-4 Ces délais peuvent être prolongés par l’office pour des raisons de
-
-coordination
-avec la procédure d’un Etat voisin intéressé ou pour d’autres raisons pertinentes.
-Art. 3
-
-Allégements à l’égard des petites usines
-
-1 Les cantons peuvent décider que les plans des usines hydrauliques d’une puissance
-
-inférieure à 300 kW ne doivent pas être mis à l’enquête publique (art. 21, al. 2,
-LFH), si les plans publiés dans le cadre de la procédure de concession sont exécutés
-sans changement.
-2 Pour la construction d’usines hydrauliques d’une puissance inférieure à 300 kW,
-
-ils peuvent déclarer applicable le droit d’expropriation cantonal; les art. 10, 18 et 46
-de la loi fédérale du 20 juin 1930 sur l’expropriation4 sont réservés.
-Art. 4
-
-Dispositions finales
-
-1 Le règlement du 26 décembre 1917 limitant l’application de la loi fédérale sur
-
-l’utilisation des forces hydrauliques à l’égard des petites usines5 est abrogé.
-2 La présente ordonnance entre en vigueur le 1er mars 2000.
-
-4
-5
-
-2
-
-RS 711
-[RS 4 779; RO 1996 2243 ch. I 62]
+[^1]: RS 721.80
+[^2]: Nouvelle teneur selon le ch. I de l’O du 13 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3103).
+[^3]: Nouvelle expression selon le ch. I de l’O du 13 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3103). Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: Nouvelle expression selon le ch. I de l’O du 13 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3103). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: RS 711
+[^6]: Nouvelle teneur selon le ch. I de l’O du 13 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3103).
+[^7]: [RS 4 779; RO 1996 2243 ch. I 62]
