@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.9.7"
 title: "RÈGLEMENT sur le dépôt de la déclaration d'impôt des personnes physiques et des personnes morales, en particulier par voie électronique"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/183640/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/211151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24276"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2021 (Actuelle)
+Document généré le : 17.12.2021
 
 RÈGLEMENT
 642.11.9.7
@@ -22,7 +22,6 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu les articles 173, 174, 175 et 179 de la loi du 4 juillet 2000 sur les impôts directs cantonaux
 (LI)[A]
 vu le préavis du Département des finances et des relations extérieures
-
 arrête
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
@@ -37,17 +36,13 @@ les personnes physiques, du certificat de salaire.
 
 Art. 2
 
-Dépôt de la déclaration d'impôt
+Dépôt de la déclaration d'impôt 3
 
 1 Le contribuable peut déposer sa déclaration d'impôt signée par courrier ou la faire parvenir par voie
 
 électronique en utilisant l'application informatique mise en place par l'Administration cantonale des
 impôts (ci-après : l'ACI) disponible sur le site internet de l'Etat de Vaud.
-
-2 Le dépôt de la déclaration par voie électronique n'est pas possible pour les associations, fondations
-
-et autres personnes morales (art. 84 al. 1 let. b et 84 al. 2 LI), ainsi que pour les sociétés ayant leur
-siège hors canton.
+2 ...
 
 Art. 3
 
@@ -61,9 +56,12 @@ nouveaux envois ou faire parvenir sa déclaration d'impôt par courrier.
 
 contribuable par le même canal un récapitulatif des éléments reçus et, à sa demande, par courrier dans
 les 10 jours.
+
+3
 1
 2
 
+Modifié par le règlement du 26.02.2020 entré en vigueur le 01.01.2020
 Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
 Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
 
