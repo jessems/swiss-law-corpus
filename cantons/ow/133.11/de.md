@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2015-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.11/versions/915/show_as_json"
+version: "2020-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.11/versions/1639/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13225"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation des Regierungsrates und der kantonalen Verwaltung
 
-(Organisationsverordnung)
+(Organisationsverordnung, OV)
 
-vom 07.09.1989 (Stand 01.03.2015)
+vom 07.09.1989 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -242,7 +242,7 @@ erlässt als Verordnung:
 <sup>1</sup> Es bestehen folgende Departemente:
 
 - a. das Finanzdepartement;
-- b. das Sicherheits- und Justizdepartement[^3];
+- b. das Sicherheits- und Sozialdepartement[^3];
 - c. das Volkswirtschaftsdepartement;
 - d. das Bildungs- und Kulturdepartement;
 - e. das Bau- und Raumentwicklungsdepartement.[^4]
@@ -271,6 +271,7 @@ erlässt als Verordnung:
 - b. überträgt, soweit erforderlich, die unmittelbare Erfüllung der departementalen Aufgaben auf die unterstellten Amtsstellen sowie Angestellten;
 - c. legt im Rahmen der Gesetzgebung die nähere Organisation des Departements fest;
 - d. informiert den Regierungsrat rechtzeitig über wichtige Vorgänge im Departement und bereitet die dem Regierungsrat zustehenden Entscheide vor;
+- d1. \* kann anstelle des Regierungsrates vorsorgliche Massnahmen und bei unbestrittenem Sachverhalt und klarer Rechtslage Prozessentscheide (Abschreibung, Nichteintreten) treffen;
 - e. trifft die departementalen Entscheide;
 - f. beurteilt die Leistungen und überwacht die Zielerreichung der unterstellten Ämter sowie zugewiesenen Anstalten.
 
@@ -352,7 +353,8 @@ geändert durch
 - Nachtrag zurKantonsverfassung (Staatsleitungsreform zur Verkleinerung des Regierungsrates auf fünf Mitglieder) vom 2. Dezember 2001, in Kraft seit 1. Juli 2002 (OGS 1001, 84, S. 72 und OGS 2001, 73),
 - Nachtrag vom 28. Juni 2002, in Kraft seit 1. Juli 2002 (OGS 2002, 32 und 41),
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III.2. und OGS 2011, 41).
-- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3)
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3),
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 34), Botschaft und Vorlage des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und 28.Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019, 40)
 
 OGS 1989, 128
 
@@ -403,6 +405,7 @@ OGS 1989, 128
 | 21.05.2010 | 01.01.2011 | Art. 19 Abs. 1 | geändert | OGS 2010, 33 |
 | 04.12.2014 | 01.03.2015 | Art. 19 | Titel geändert | OGS 2014, 52 |
 | 04.12.2014 | 01.03.2015 | Art. 19 Abs. 1 | geändert | OGS 2014, 52 |
+| 28.06.2019 | 01.01.2020 | Art. 33 Abs. 2, d1. | eingefügt | OGS 2019, 34 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -443,6 +446,7 @@ OGS 1989, 128
 | Art. 31 | 27.03.1998 | 01.07.1998 | totalrevidiert | OGS 1999, 19 |
 | Art. 32 | 27.03.1998 | 01.07.1998 | totalrevidiert | OGS 1999, 19 |
 | Art. 33 | 27.03.1998 | 01.07.1998 | totalrevidiert | OGS 1999, 19 |
+| Art. 33 Abs. 2, d1. | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 34 |
 | Art. 34 | 27.03.1998 | 01.07.1998 | totalrevidiert | OGS 1999, 19 |
 | Art. 34 | 28.06.2002 | 01.07.2002 | totalrevidiert | OGS 2002, 32 |
 | Art. 35 | 27.03.1998 | 01.07.1998 | totalrevidiert | OGS 1999, 19 |
@@ -454,7 +458,7 @@ OGS 1989, 128
 
 [^1]: GDB 101.0
 [^2]: SR 272
-[^3]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst (OGS 2008, 49)
+[^3]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2008 (OGS 2008, 49) und den 1. Juli 2022 (OGS 2022, 20) angepasst
 [^4]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Januar 2005 angepasst (OGS 2004, 57)
 [^5]: OGS 1973, 13
 [^6]: Vom Regierungsrat auf 1. Mai 1990 in Kraft gesetzt
