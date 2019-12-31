@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.100"
 title: "Kantonales Waldgesetz"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/40105/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/40106/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7781"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.100
 
 Legge cantonale sulle foreste (LCFo)
-del 11 giugno 2012 (stato 1 gennaio 2013)
+del 11 giugno 2012 (stato 1 gennaio 2020)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti l'art. 50 della legge federale sulle foreste 2) e l'art. 31 cpv. 1 della Costituzione
@@ -653,8 +653,10 @@ I comuni possono punire infrazioni al diritto comunale alla stregua di contravve
 Art. 61
 Autorità penali
 1
-Contravvenzioni conformemente all'articolo 34 sono giudicate dai comuni, se non
-trova applicazione la procedura di multa disciplinare secondo il diritto federale.
+I comuni sono competenti per la riscossione di multe disciplinari secondo quanto
+previsto dalla legislazione federale in materia di multe disciplinari 1). *
+1bis
+La procedura si conforma alla legge federale sulle multe disciplinari 2). *
 2
 Il perseguimento penale e il giudizio delle altre infrazioni di diritto forestale com petono alle autorità penali ordinarie.
 Art. 62
@@ -669,8 +671,13 @@ Art. 63
 Abrogazione del diritto previgente
 1
 La legge cantonale forestale del 25 giugno 1995 è abrogata.
+1)
+2)
 
 14
+
+RS 741.03; 741.031
+RS 741.03
 
 920.100
 Art. 64
@@ -704,37 +711,55 @@ Posta in vigore il 1° gennaio 2013 con DG del 6 novembre 2012
 Tabella modifiche - Secondo decisione
 Decisione
 11.06.2012
+31.08.2018
+31.08.2018
 
 16
 
 Entrata in vigore
 01.01.2013
+01.01.2020
+01.01.2020
 
 Elemento
 atto normativo
+Art. 61 cpv. 1
+Art. 61 cpv. 1bis
 
 Cambiamento
 prima versione
+modifica
+introduzione
 
 Rimando AGS
--
+2019-029
+2019-029
 
 920.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 61 cpv. 1
+Art. 61 cpv. 1bis
 
 Decisione
 11.06.2012
+31.08.2018
+31.08.2018
 
 Entrata in vigore
 01.01.2013
+01.01.2020
+01.01.2020
 
 Cambiamento
 prima versione
+modifica
+introduzione
 
 Rimando AGS
--
+2019-029
+2019-029
 
 17
