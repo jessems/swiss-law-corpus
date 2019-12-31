@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.315"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2019-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.315/versions/2692/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.315/versions/2776/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1515"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Vergütung von Krankheits- und Behinderungskosten bei de
 
 (ELKV-AG)
 
-Vom 17.11.2010 (Stand 01.03.2019)
+Vom 17.11.2010 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -204,6 +204,13 @@ beschliesst:
 
 <sup>2</sup> Die Vergütung ist mit detaillierten Rechnungen geltend zu machen. Monatspauschalen werden nicht vergütet.
 
+###### § 18<sup>bis</sup> \* Selbstbestimmtes Wohnen zu Hause
+
+<sup>1</sup> Für ein selbstbestimmtes Wohnen zu Hause von betreuungsbedürftigen Personen wird ein monatlicher Pauschalbetrag von Fr. 300.– gewährt, sofern
+
+- a) die Notwendigkeit der Betreuung ärztlich bescheinigt ist und
+- b) die Betreuung durch eine vom Kanton anerkannte Organisation oder Fachperson erfolgt.
+
 ###### § 19 Vorübergehender Heimaufenthalt
 
 <sup>1</sup> Bei vorübergehendem Aufenthalt in einem Heim gelten die maximal anrechenbaren Tagestaxen gemäss § 2 Abs. 1 lit. a ELG-AG und § 42 Abs. 1 der Pflegeverordnung (PflV) vom 21. November 2012[^10][^11]. Von der anrechenbaren Tagestaxe wird der Betrag für volle Verpflegung gemäss Art. 11 Abs. 2 AHVV in Abzug gebracht. \*
@@ -323,6 +330,7 @@ Dr. Grünenfelder
 | 16.01.2019 | 01.03.2019 | § 20 Abs. 4 | eingefügt | 2019/1-04 |
 | 16.01.2019 | 01.03.2019 | § 21 Abs. 1 | geändert | 2019/1-04 |
 | 16.01.2019 | 01.03.2019 | § 21 Abs. 2 | eingefügt | 2019/1-04 |
+| 02.07.2019 | 01.01.2020 | § 18<sup>bis</sup> | eingefügt | 2019/7-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -345,6 +353,7 @@ Dr. Grünenfelder
 | § 10 Abs. 3 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
 | § 10 Abs. 7 | 16.01.2019 | 01.03.2019 | eingefügt | 2019/1-04 |
 | § 16 Abs. 2 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
+| § 18<sup>bis</sup> | 02.07.2019 | 01.01.2020 | eingefügt | 2019/7-04 |
 | § 19 Abs. 1 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
 | § 20 Abs. 2 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
 | § 20 Abs. 4 | 16.01.2019 | 01.03.2019 | eingefügt | 2019/1-04 |
