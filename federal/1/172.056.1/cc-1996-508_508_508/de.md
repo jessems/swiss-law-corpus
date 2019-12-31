@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 172.056.1
 
 (BöB)
-vom 16. Dezember 1994 (Stand am 1. Januar 2019)
+vom 16. Dezember 1994 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -295,9 +295,9 @@ Verfahrensgrundsätze
 
 4
 
-Bereinigt gemäss Art. 1 der V des WBF vom 22. Nov. 2017 über die Anpassung der
-Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2018 und 2019, in Kraft
-vom 1. Jan. 2018 bis 31. Dez. 2019 (AS 2017 7267).
+Bereinigt gemäss Art. 1 der V des WBF vom 19. Nov. 2019 über die Anpassung der
+Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2020 und 2021, in Kraft
+vom 1. Jan. 2020 bis 31. Dez. 2021 (AS 2019 4101).
 Ausdruck gemäss Ziff. I 2 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
 Kraft seit 1. Jan. 2013 (AS 2012 3655).
 

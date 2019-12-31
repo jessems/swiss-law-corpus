@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.1
 
 (LMP)
-du 16 décembre 1994 (Etat le 1er janvier 2019)
+du 16 décembre 1994 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -136,7 +136,7 @@ aux marchés passés dans le cadre de programmes agricoles ou d’aide alimentai
 
 c.
 
-aux marchés passés sur la base d’un traité international entre les Etats signataires du GPA ou la Suisse et d’autres Etats, qui se rapporte à un objet à réaliser et à supporter en commun;
+aux marchés passés sur la base d’un traité international entre les États signataires du GPA ou la Suisse et d’autres États, qui se rapporte à un objet à réaliser et à supporter en commun;
 
 d.
 
@@ -152,8 +152,8 @@ Introduite par l’art. 27 de la LF du 12 juin 2009 sur les musées et les colle
 en vigueur depuis le 1er janv. 2010 (RO 2009 5113 6427; FF 2007 6437).
 Introduite par l’art. 26 ch. 1 de la LF de l’Ass. féd. du 17 juin 2011 sur l’Institut fédéral
 de métrologie, en vigueur depuis le 1er janv. 2013 (RO 2011 6515; FF 2010 7305).
-Introduite par le ch. II 1 de l’annexe à la L du 16 juin 2017 sur les fonds de compensation,
-en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
+Introduite par l’annexe ch. II 1 de la L du 16 juin 2017 sur les fonds de compensation, en
+vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
 RS 830.2
 
 Marchés publics. LF
@@ -188,11 +188,11 @@ Soumissionnaires étrangers
 La présente loi s’applique aux offres de soumissionnaires provenant:
 a.
 
-des Etats signataires du GPA, dans la mesure où ces Etats accordent la réciprocité;
+des États signataires du GPA, dans la mesure où ces États accordent la réciprocité;
 
 b.
 
-d’autres Etats, pour autant que la Suisse ait conclu avec eux des accords contractuels ou que le Conseil fédéral ait constaté que ces pays garantissent
+d’autres États, pour autant que la Suisse ait conclu avec eux des accords contractuels ou que le Conseil fédéral ait constaté que ces pays garantissent
 l’égalité de traitement aux soumissionnaires suisses.
 
 Art. 5
@@ -276,7 +276,7 @@ même nature, la valeur des marchés sera calculée sur la base:
 a.
 
 de la valeur effective des marchés successifs adjugés au cours des douze
-mois précédents; ou
+mois précédents, ou
 
 b.
 
@@ -295,10 +295,9 @@ Art. 8
 
 Principes
 
-1 Les
+1 Les principes ci-après doivent être observés lors de la passation de marchés pu-
 
-principes ci-après doivent être observés lors de la passation de marchés
-publics:
+blics:
 a.
 
 12
@@ -309,9 +308,9 @@ a.
 
 l’adjudicateur veille à l’égalité de traitement des soumissionnaires suisses et
 étrangers dans toutes les phases de la procédure;
-Mis à jour selon l’art. 1 de l’O du DEFR du 22 nov. 2017 sur l’adaptation des valeurs
-seuils des marchés publics pour les années 2018 et 2019, en vigueur du 1er janv. 2018 au
-31 déc. 2019 (RO 2017 7267).
+Mis à jour selon l’art. 1 de l’O du DEFR du 19 nov. 2019 sur l’adaptation des valeurs
+seuils des marchés publics pour les années 2020 et 2021, en vigueur du 1er janv. 2020 au
+31 déc. 2021 (RO 2019 4101).
 Nouvelle expression selon le ch. I 2 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 
 Marchés publics. LF
@@ -498,7 +497,7 @@ Négociations
 
 a.
 
-l’appel d’offres le prévoit; ou
+l’appel d’offres le prévoit, ou
 
 b.
 
@@ -609,10 +608,10 @@ Publications
 
 8
 
-Introduit par le ch. 1 de l’annexe à la LF du 18 mars 2011 (6e révision de l’AI, premier
-volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
-en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Introduit par l’annexe ch. 1 de la LF du 18 mars 2011 (6e révision de l’AI, premier volet),
+en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
+Nouvelle teneur selon l’annexe ch. 11 de la LF du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 Marchés publics. LF
 
@@ -679,10 +678,10 @@ a.
 
 l’adjudication ou l’interruption d’une procédure d’adjudication;
 RS 172.021
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
-en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
-en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon l’annexe ch. 11 de la LF du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon l’annexe ch. 11 de la LF du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 9
 
@@ -760,10 +759,10 @@ dicateur. Le Conseil fédéral désigne l’organe compétent pour statuer.
 
 10
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
-en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
-en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon l’annexe ch. 11 de la LF du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon l’annexe ch. 11 de la LF du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 170.32
 
 Marchés publics. LF
@@ -809,8 +808,8 @@ Date de l’entrée en vigueur: 1er janvier 199626
 25
 26
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
-en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon l’annexe ch. 11 de la LF du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 La mod. peut être consultée au RO 1996 508.
 ACF du 11 déc. 1995
 
