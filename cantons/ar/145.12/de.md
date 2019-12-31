@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.12"
 title: "Besoldungsverordnung für die gerichtlichen Organe"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/191424/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/192450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2416"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Besoldungsverordnung
 für die gerichtlichen Organe
-vom 13. September 2010 (Stand 1. Juni 2019)
+vom 13. September 2010 (Stand 1. Januar 2020)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 94 Abs. 3 der Verfassung des Kantons Appenzell A.Rh. vom
@@ -75,6 +75,15 @@ oder der Vermittlerin eine Entschädigung von Fr. 45.– pro Stunde zu.
 
 Die Grundentschädigung wird am Ende eines Quartals, die Fallpauschalen
 werden am Jahresende ausbezahlt.
+Art. 3a *
+
+Präsidium Schlichtungsstelle für Miete und nichtlandwirtschaftliche Pacht
+
+1
+
+Die jährliche Grundentschädigung für den Präsidenten oder die Präsidentin
+der Schlichtungsstelle für Miete und nichtlandwirtschaftliche Pacht beträgt
+Fr. 3'000.–.
 Art. 4
 
 Präsident oder Präsidentin, Vizepräsidenten und Vizepräsidentinnen des Kantonsgerichtes
@@ -100,11 +109,22 @@ nach sechzehn Dienstjahren
 103%,
 106%
 
-des Mittelwertes der Gehaltsklasse 18 des Anhangs 1 zur Besoldungsverordnung2).
+des Mittelwertes der Gehaltsklasse 18 des Anhangs 1 zur Besoldungsverordnung1).
 2
 
 Der Präsident oder die Präsidentin bezieht zusätzlich eine jährliche Präsidialzulage von Fr. 5 000–.
+
+1)
+
+2
+
+BVO (bGS 142.211)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 5
+
+145.12
 
 Präsident oder Präsidentin, Vizepräsidenten und Vizepräsidentinnen des Obergerichtes
 
@@ -114,30 +134,18 @@ Die Jahresbesoldung des Präsidenten oder der Präsidentin des Obergerichtes bet
 a)
 b)
 c)
-2)
-
-2
+d)
+e)
 
 im 1. – 4. Amtsjahr
 nach vier Amtsjahren
 nach acht Amtsjahren
-
-BVO (bGS 142.211)
+nach zwölf Amtsjahren
+nach sechzehn Amtsjahren
 
 99%,
 102,5%,
 106%,
-
-Ausserrhodische Gesetzessammlung
-
-d)
-e)
-
-145.12
-
-nach zwölf Amtsjahren
-nach sechzehn Amtsjahren
-
 109,5%,
 113%
 
@@ -176,6 +184,18 @@ Bei der Anfangseinstufung wird eine frühere Tätigkeit in einem Gerichtspräsid
 
 Die Anfangseinstufung wird vom zuständigen Organ des Kantonsrates abschliessend festgelegt. *
 
+1)
+2)
+
+BVO (bGS 142.211)
+BVO (bGS 142.211)
+
+3
+
+145.12
+
+Ausserrhodische Gesetzessammlung
+
 III. Entschädigungen an nebenamtliche Richter und
 Richterinnen sowie an Mitglieder der Schlichtungsstellen
 Art. 7
@@ -202,25 +222,12 @@ Fr. 125.–.
 Die Mitglieder der Schlichtungsstellen beziehen für Kommissionssitzungen
 folgende Taggelder:
 a)
-1)
-2)
-
-Ganzer Tag
-
-Fr. 320.–;
-
-BVO (bGS 142.211)
-BVO (bGS 142.211)
-
-3
-
-145.12
 b)
 
-Ausserrhodische Gesetzessammlung
-
+Ganzer Tag
 Halber Tag
 
+Fr. 320.–;
 Fr. 160.–.
 
 3
@@ -274,12 +281,12 @@ Art. 10
 
 145.12
 
-Anpassung an veränderte Lebenskosten
+Anpassung an veränderte Lebenshaltungskosten *
 
 1
 
-Die Entschädigungen gemäss Art. 3 und 7–9 werden vom zuständigen Organ des Kantonsrates regelmässig überprüft. Es erstattet dem Kantonsrat
-Bericht und stellt bei Bedarf Antrag. *
+Die Entschädigungen gemäss Art. 3 und 7–9 werden vom zuständigen Organ des Kantonsrates in Bezug auf die Anpassung an veränderte Lebenshaltungskosten regelmässig überprüft. Es erstattet dem Kantonsrat Bericht
+und stellt bei Bedarf Antrag. *
 
 IV. Schlussbestimmungen
 Art. 11
@@ -333,6 +340,9 @@ Beschluss
 04.06.2012
 24.09.2018
 24.09.2018
+02.11.2020
+02.11.2020
+02.11.2020
 
 6
 
@@ -344,6 +354,9 @@ Inkrafttreten
 01.07.2012
 01.06.2019
 01.06.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. 3 Abs. 1
@@ -352,6 +365,9 @@ Art. 3 Abs. 1, b)
 Art. 3 Abs. 1, c)
 Art. 3 Abs. 1bis
 Art. 6 Abs. 2
+Art. 10 Abs. 1
+Art. 3a
+Art. 10
 Art. 10 Abs. 1
 
 Änderung
@@ -362,6 +378,9 @@ aufgehoben
 eingefügt
 geändert
 geändert
+eingefügt
+Titel geändert
+geändert
 
 Lf. Nr. / Abl.
 1222 / 2012, S. 703
@@ -371,6 +390,9 @@ Lf. Nr. / Abl.
 1222 / 2012, S. 703
 1368 / 2018, S. 1357
 1368 / 2018, S. 1357
+1408 / 06.11.2020
+1408 / 06.11.2020
+1408 / 06.11.2020
 
 Ausserrhodische Gesetzessammlung
 
@@ -383,7 +405,10 @@ Art. 3 Abs. 1, a)
 Art. 3 Abs. 1, b)
 Art. 3 Abs. 1, c)
 Art. 3 Abs. 1bis
+Art. 3a
 Art. 6 Abs. 2
+Art. 10
+Art. 10 Abs. 1
 Art. 10 Abs. 1
 
 Beschluss
@@ -392,8 +417,11 @@ Beschluss
 04.06.2012
 04.06.2012
 04.06.2012
+02.11.2020
 24.09.2018
+02.11.2020
 24.09.2018
+02.11.2020
 
 Inkrafttreten
 01.07.2012
@@ -401,8 +429,11 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.07.2012
+01.01.2020
 01.06.2019
+01.01.2020
 01.06.2019
+01.01.2020
 
 Änderung
 geändert
@@ -410,6 +441,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+geändert
+Titel geändert
 geändert
 geändert
 
@@ -419,7 +453,10 @@ Lf. Nr. / Abl.
 1222 / 2012, S. 703
 1222 / 2012, S. 703
 1222 / 2012, S. 703
+1408 / 06.11.2020
 1368 / 2018, S. 1357
+1408 / 06.11.2020
 1368 / 2018, S. 1357
+1408 / 06.11.2020
 
 7
