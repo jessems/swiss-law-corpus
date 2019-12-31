@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.11"
 title: "Reglement über die familienergänzenden Tagesbetreuungseinrichtungen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.11/versions/5679/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.11/versions/6421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4766"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les structures d'accueil extrafamilial de jour
 
 (RStE)
 
-du 27.09.2011 (version entrée en vigueur le 01.01.2014)
+du 27.09.2011 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -134,6 +134,26 @@ Arrête:
 
 <sup>6</sup> L'Inspection des finances contrôle les comptes du fonds.
 
+###### Art. 8b Soutien financier du fonds «réforme fiscale»
+
+<sup>1</sup> Dans les limites des montants disponibles, le fonds «réforme fiscale» a pour but d'apporter un soutien financier aux mesures énoncées à l'article 10a LStE. Il n'y a pas de droit à l'obtention d'un soutien.
+
+<sup>2</sup> Le fonds est alimenté par les recettes provenant de la taxe introduite par l'article 5 al. 1 let. c de la loi du 13 décembre 2018 sur la mise en œuvre de la réforme fiscale.
+
+<sup>3</sup> Les ressources sont réparties comme il suit entre les trois secteurs du fonds:
+
+- a) inciter la création de nouvelles places d'accueil extrafamilial: 1 million de francs par année pendant les cinq premières années;
+- b) développer des modèles de prise en charge innovants (notamment le service de garde d'urgence, les structures dans des lieux stratégiques ou les prestations pour des bénéficiaires avec des besoins particuliers): 230'000 francs par année;
+- c) baisser les tarifs des places d'accueil extrafamilial préscolaire: le solde de la taxe affectée au présent fonds, mais en principe 3,75 millions de francs les cinq premières années et 4,75 millions de francs par année par la suite.
+
+<sup>4</sup> Le Conseil d'Etat détermine le début des versements affectés à la baisse des tarifs au sens de l'alinéa 3 let. c.
+
+<sup>5</sup> La Direction décide de l'utilisation du fonds.
+
+<sup>6</sup> La Direction ou le Service peuvent spécifier les critères d'obtention légaux.
+
+<sup>7</sup> Le fonds est géré par le Service, conformément aux dispositions de la loi sur les finances de l'Etat. Il est intégré au bilan de l'Etat. L'Inspection des finances contrôle les comptes du fonds.
+
 ###### Art. 9 Soutien financier des communes (art. 11 LStE)
 
 <sup>1</sup> Les communes adaptent leur soutien financier afin de permettre aux structures d'accueil d'introduire des barèmes dégressifs.
@@ -177,6 +197,10 @@ Arrête:
 <sup>2</sup> Le soutien entier est versé pour les places ouvertes durablement pendant trois unités d'accueil par jour sur cinq jours de la semaine et quarante-cinq semaines par année. Le soutien est réduit au prorata de l'offre effective pour les structures qui proposent moins d'unités d'accueil.
 
 <sup>3</sup> La Direction fixe les modalités et émet des directives d'application.
+
+###### Art. 16a Dispositions transitoires – Fonds «réforme fiscale» (art. 10a LStE)
+
+<sup>1</sup> En 2020, les montants attribués aux différents secteurs du fonds «réforme fiscale» sont réduits de moitié.
 
 ###### Art. 17 Abrogation
 
@@ -237,6 +261,8 @@ Arrête:
 | 02.10.2012 | Art. 8 | modifié | 01.01.2013 | 2012_094 |
 | 04.02.2013 | Art. 8a | introduit | 01.01.2013 | 2013_004 |
 | 11.11.2013 | Art. 12 | modifié | 01.01.2014 | 2013_114 |
+| 10.12.2019 | Art. 8b | introduit | 01.01.2020 | 2019_099 |
+| 10.12.2019 | Art. 16a | introduit | 01.01.2020 | 2019_099 |
 
 # Tableau des modifications – Par article
 
@@ -247,7 +273,9 @@ Arrête:
 | Art. 8 | introduit | 27.09.2011 | 01.01.2012 | 2011_090 |
 | Art. 8 | modifié | 02.10.2012 | 01.01.2013 | 2012_094 |
 | Art. 8a | introduit | 04.02.2013 | 01.01.2013 | 2013_004 |
+| Art. 8b | introduit | 10.12.2019 | 01.01.2020 | 2019_099 |
 | Art. 9 | introduit | 27.09.2011 | 01.01.2012 | 2011_090 |
 | Art. 10 | introduit | 27.09.2011 | 01.01.2012 | 2011_090 |
 | Art. 12 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 15 | introduit | 27.09.2011 | 01.01.2012 | 2011_090 |
+| Art. 16a | introduit | 10.12.2019 | 01.01.2020 | 2019_099 |
