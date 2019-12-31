@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "648.11"
 title: "LOI concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/183991/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/212799/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20265"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 (Actuelle)
-Document généré le : 28.02.2020
+Entrée en vigueur dès le 01.01.2020 (Actuelle)
+Document généré le : 02.01.2022
 
 LOI
 648.11
@@ -20,7 +20,6 @@ et l'impôt sur les successions et donations
 du 27 février 1963
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Titre I
@@ -43,10 +42,9 @@ un impôt sur les successions et sur les donations.
 imposition [A] et, dans les relations internationales, les conventions tendant à éviter la double
 imposition [B] .
 
-[A] Voir les différentes conventions intercantonales concernant la réciprocité en matière d'impôt
+[A] Voir les différentes conventions intercantonales concernant la réciprocité en matière d'impôt sur
 
-sur les successions et donations (BLV 670.95.1 et ss)
-
+les successions et donations (BLV 670.95.1 et ss)
 [B] Voir les différentes conventions internationales à ce sujet (RS 0.672 et ss) ainsi que l'arrêté du
 
 22.06.1951 concernant l'exécution des conventions internationales conclues par la Confédération
@@ -96,8 +94,6 @@ d.
 lorsque le propriétaire d'un fonds concède à un tiers le droit d'en exploiter la substance (carrière,
 gravière, tourbière et fonds semblables).
 
-2
-
 Art. 3
 
 b) exceptions 1, 4, 9, 12, 13, 14, 17, 19, 20, 23
@@ -106,117 +102,115 @@ b) exceptions 1, 4, 9, 12, 13, 14, 17, 19, 20, 23
 
 a.
 
-sur les transferts immobiliers à la Confédération et aux établissements de droit public fédéral,
-dans les limites fixées par la législation fédérale [C] ;
+sur les transferts immobiliers à la Confédération et aux établissements de droit public fédéral, dans
+les limites fixées par la législation fédérale[C];
 
-abis.sur les transferts immobiliers à l'Etat de Vaud, aux communes, aux associations de communes,
-aux fédérations de communes et aux agglomérations vaudoises ;
+abis. sur les transferts immobiliers à l'Etat de Vaud, aux communes, aux associations de communes, aux
+fédérations de communes et aux agglomérations vaudoises;
 b.
 
-sur les transferts immobiliers aux personnes morales de droit public cantonal, pour les
-immeubles directement affectés à des services publics improductifs ;
+sur les transferts immobiliers aux personnes morales de droit public cantonal, pour les immeubles
+directement affectés à des services publics improductifs;
 
-bbis sur les transferts immobiliers aux entreprises de transport et d'infrastructure au sens de
-.
-l'article 90, alinéa 2 de la loi du 4 juillet 2000 sur les impôts directs cantonaux, pour les
-immeubles acquis en vue de faire durablement partie de l'exploitation principale
+bbis. sur les transferts immobiliers aux entreprises de transport et d'infrastructure au sens de l'article 90,
+alinéa 2 de la loi du 4 juillet 2000 sur les impôts directs cantonaux[D], pour les immeubles acquis en
+vue de faire durablement partie de l'exploitation principale;
 c.
 
-sur les transferts immobiliers aux Eglises reconnues de droit public (art. 170, al. 1 Cst-VD [D] ), aux
+sur les transferts immobiliers aux Eglises reconnues de droit public (art. 170, al. 1 Cst- VD[E]), aux
 paroisses et aux personnes juridiques à but non lucratif qui, à des fins désintéressées, aident les
-Eglises dans l'accomplissement de leurs tâches, aux communautés religieuses reconnues
-d'intérêt public (art. 171 Cst-VD), à des institutions ayant leur siège dans le canton qui se vouent,
-d'une manière désintéressée, à la bienfaisance, à l'éducation, à l'instruction ou à d'autres buts de
-pure utilité publique, ou à des entreprises d'intérêt public à caractère improductif, pour les
-immeubles directement affectés au but poursuivi ; s'agissant d'immeubles de placement, le droit
-peut, selon les circonstances, être réduit ou supprimé ;
-
-d.
-
-sur les échanges de parcelles qui s'effectuent en exécution de la législation relative à la police
-des constructions [E] , aux améliorations foncières [F] , ainsi que sur les autres échanges de
-terrains non bâtis réalisés dans un but analogue ; la soulte éventuelle est toutefois imposée ;
-
-e.
-
-en cas de constitution d'un droit réel restreint selon l'article 612a CCS [G] , ainsi que sur le partage
-d'immeubles en propriété commune et sur les cessions entre indivis de parts d'immeubles,
-lorsque les immeubles ont été acquis par succession et donation ; la plus-value réalisée depuis
-l'acquisition est toutefois imposée, sous réserve de la disposition de l'article 2, alinéa 3, lettre c, si
-son application est plus favorable au contribuable ;
-
-f.
-
-sur les transferts immobiliers entre époux et entre partenaires enregistrés ou entre ex-époux et
-entre ex-partenaires enregistrés et résultant des effets accessoires du divorce ou de la séparation
-[H] ;
-
-1
-4
-9
-12
-13
-14
-17
-19
-20
-23
+Eglises dans l'accomplissement de leurs tâches, aux communautés religieuses reconnues d'intérêt
+public (art. 171 Cst- VD[E]), à des institutions ayant leur siège dans le canton qui se vouent, d'une
+manière désintéressée, à la bienfaisance, à l'éducation, à l'instruction ou à d'autres buts de pure
+utilité publique, ou à des entreprises d'intérêt public à caractère improductif, pour les immeubles
+directement affectés au but poursuivi; s'agissant d'immeubles de placement, le droit peut, selon les
+circonstances, être réduit ou supprimé;
 
 Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
 Modifié par la loi du 10.11.1998 entrée en vigueur le 01.01.1999
+9
 Modifié par la loi du 03.05.2005 entrée en vigueur le 01.07.2005
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 09.01.2007 entrée en vigueur le 01.01.2007
-Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 17.12.2008 entrée en vigueur le 01.07.2009
-Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 11.10.2011 entrée en vigueur le 01.01.2012
+12 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+13 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+14 Modifié par la loi du 09.01.2007 entrée en vigueur le 01.01.2007
+17 Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
+19 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.07.2009
+20 Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+23 Modifié par la loi du 11.10.2011 entrée en vigueur le 01.01.2012
+1
+4
 
-3
+2
 
-fbis. en cas de constitution d'un droit réel restreint selon les articles 219 et 244 CCS, ainsi que sur les
+d.
+
+sur les échanges de parcelles qui s'effectuent en exécution de la législation relative à la police des
+constructions[F] , aux améliorations foncières[G], ainsi que sur les autres échanges de terrains non
+bâtis réalisés dans un but analogue; la soulte éventuelle est toutefois imposée;
+
+e.
+
+en cas de constitution d'un droit réel restreint selon l'article 612a CCS[H], ainsi que sur le partage
+d'immeubles en propriété commune et sur les cessions entre indivis de parts d'immeubles, lorsque
+les immeubles ont été acquis par succession et donation; la plus-value réalisée depuis l'acquisition
+est toutefois imposée, sous réserve de la disposition de l'article 2, alinéa 3, lettre c, si son application
+est plus favorable au contribuable;
+
+f.
+
+sur les transferts immobiliers entre époux et entre partenaires enregistrés ou entre ex-époux et entre
+ex-partenaires enregistrés et résultant des effets accessoires du divorce ou de la séparation[I];
+
+fbis. en cas de constitution d'un droit réel restreint selon les articles 219 et 244 CCS[J], ainsi que sur les
 transferts d'immeubles en faveur du conjoint survivant en paiement de la part au bénéfice qui lui
-revient à la liquidation du régimematrimonial, et cela jusqu'à concurrence du montant de cette
-part. Il en va de mêmepour l'un des partenaires enregistrés au partage ensuite du décès de l'autre,
-en cas de convention sur les biens (art 25 LPart)
+revient à la liquidation du régime matrimonial , et cela jusqu'à concurrence du montant de cette part.
+Il en va de même pour l'un des partenaires enregistrés au partage ensuite du décès de l'autre, en cas
+de convention sur les biens (art 25 LPart);
 fter. sur les transferts d'immeubles en faveur du conjoint survivant en paiement de la contribution
-extraordinaire de l'article 165 CCS, et cela jusqu'à concurrence de son montant net non encore
-prescrit
+extraordinaire de l'article 165 CCS[H], et cela jusqu'à concurrence de son montant net non encore
+prescrit;
 g.
 
 ...
 
 h.
 
-en cas de donation immobilière pour les dettes en relation directe avec l'immeuble qui sont
-reprises par le donataire. Font partie des dettes en relation directe avec l'immeuble celles
-garanties par un gage immobilier, sans égard à leur date de constitution ;
+en cas de donation immobilière pour les dettes en relation directe avec l'immeuble qui sont reprises
+par le donataire. Font partie des dettes en relation directe avec l'immeuble celles garanties par un
+gage immobilier, sans égard à leur date de constitution;
 
 i.
 
-sur les transferts d'immeubles lors de restructurations au sens des articles 22,
-alinéas 1 et 3 et 97, alinéas 1 et 3 de la loi du 4 juillet 2000 sur les impôts directs cantonaux. Le
-droit de mutation est cependant perçu en cas de rappel d'impôt au sens des articles 22,
-alinéa 2 et 97, alinéa 2 de la loi du 4 juillet 2000 sur les impôts directes cantonaux [I] .
-[C] Voir notamment art. 10 de la loi fédérale du 26.03.1934 sur les garanties politiques et de police
+sur les transferts d'immeubles lors de restructurations au sens des articles 22, alinéas 1 et 3 et 97,
+alinéas 1 et 3 de la loi du 4 juillet 2000 sur les impôts directs cantonaux[D]. Le droit de mutation est
+cependant perçu en cas de rappel d'impôt au sens des articles 22, alinéa 2 et 97, alinéa 2 de la loi
+du 4 juillet 2000 sur les impôts directes cantonaux[D].
 
-en faveur de la Confédération (RS 170.21); art.123 de la loi fédérale du 03.02.1995 sur l'armée et
-l'administration militaire (RS 510.10); art.21 de la loi fédérale du 20.03.1998 sur les Chemins de
-fer fédéraux (RS 742.31); art. 71 al.4 de la loi fédérale du 21.06.1932 sur l'alcool (RS 680); art.17
-de la loi fédérale du 18.03.1994 sur l'assurance-maladie (RS 832.10); art.8 de la loi fédérale du
-03.10.2003 sur la Banque Nationale (RS 951.11); art.94 al.1 de la loi fédérale du 20.12.1946 sur
-l'assurance-vieillesse et survivants (RS 831.10)
-[D] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[E] Voir loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et le
-règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
-les constructions (BLV 700.11.1)
-[F] Voir loi du 29.11.1961 sur les améliorations foncières (BLV 913.11) et le règlement du
+3
+
+[C]
+
+Voir notamment art.10 de la loi fédérale du 26.03.1934 sur les garanties politiques et de police en
+faveur de la Confédération (RS 170.21); art.123 de la loi fédérale du 03.02.1995 sur l'armée et
+l'administration militaire (RS 510.10); art.21 de la loi fédérale du 20.03.1998 sur les Chemins de fer
+fédéraux (RS 742.31); art. 71 al.4 de la loi fédérale du 21.06.1932 sur l'alcool (RS 680); art.17 de la loi
+fédérale du 18.03.1994 sur l'assurance-maladie (RS 832.10); art.8 de la loi fédérale du 03.10.2003 sur la
+Banque Nationale (RS 951.11); art.94 al.1 de la loi fédérale du 20.12.1946 sur l'assurance-vieillesse et
+survivants (RS 831.10)
+[D] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[E] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[F] Voir la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)) et le
+
+règlement du 19.09.1986 d'application de la loi du 4 décembre 1985 sur l'aménagement du
+territoire et les constructions (BLV 700.11.1)
+[G] Voir la loi du 29.11.1961 sur les améliorations foncières (BLV 913.11) et le règlement du
+
 13.01.1988 d'application de la loi du 29.11.1961 sur les améliorations foncières (BLV 913.11.1)
-[G] Code civil suisse du 10.12.1907 (RS 210)
-[H] Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS
-211.231)
-[I] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[H] Code civil suisse du 10 décembre 1907, RS 210
+[I] Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS
+
+211.231
+[J] Art. 551ss du Code civil suisse du 10.12.1907 (Code civil suisse, RS 210)
 
 Art. 4
 
@@ -238,8 +232,6 @@ c.
 
 par la personne qui cède le droit d'acquérir un immeuble ou y renonce.
 
-4
-
 3 Si les parties n'ont pas dérogé à la présomption de l'alinéa 2, lettre a, et que le vendeur, en raison de la
 
 responsabilité solidaire prévue à l'alinéa premier, ait cependant dû acquitter le droit, il est subrogé aux
@@ -251,15 +243,17 @@ Art. 5
 le droit est dû par ses coassociés en proportion de leur part aux actifs sociaux. Pour le calcul du droit
 de mutation, les associés sont présumés avoir des parts égales, sauf preuve du contraire.
 
+4
+
 Art. 6
 
 Bases de calcul 17, 24
 
 a) en général
 
-1 Le droit de mutation se calcule sur la valeur de l'immeuble y compris les accessoires (art. 644 CCS) [G]
+1 Le droit de mutation se calcule sur la valeur de l'immeuble y compris les accessoires (art. 644 CCS[H]) ,
 
-, ou sur celle du droit constitué, transféré ou éteint.
+ou sur celle du droit constitué, transféré ou éteint.
 
 2 Les parties ont l'obligation d'indiquer dans l'acte le prix réellement convenu; celui-ci est présumé
 
@@ -292,7 +286,7 @@ sur les successions et les donations.
 
 part d'immeuble aux enchères publiques.
 
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[H] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 7
 
@@ -305,13 +299,6 @@ valeur des prestations échangées à titre onéreux.
 2 Le droit est réduit de moitié sur le montant correspondant aux dettes en relation directe avec
 
 l'immeuble qui sont reprises par le donataire.
-17
-24
-
-Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-
-5
 
 Art. 8
 
@@ -325,6 +312,14 @@ c) échange, cession ou renonciation
 
 droit (art. 2, al. 2) se calcule sur la moitié du prix convenu entre le vendeur et le cédant ou le renonçant.
 
+17
+24
+
+Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+
+5
+
 Art. 9
 
 d) prestations périodiques
@@ -333,9 +328,9 @@ d) prestations périodiques
 
 le calcul du droit de mutation à titre de prix ou d'objet sont estimés pour leur valeur capitalisée selon un
 barème adapté aux normes usuelles des compagnies d'assurance.
-2 Ce barème est arrêté par le Conseil d'Etat [J] .
+2 Ce barème est arrêté par le Conseil d'Etat [K] .
 
-[J] Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation
+[K] Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation
 
 sur les transferts immobiliers et l’impôt sur les successions et donations (BLV 648.11.1)
 
@@ -369,25 +364,21 @@ internationale en matière de double imposition attribue le pouvoir d'imposer à
 
 2 Sont également soumis à l'impôt sur les successions :
 
-a. le transfert, pour cause de mort, de biens dans une fondation, un trust irrévocable ou toute
+a.
+
+le transfert, pour cause de mort, de biens dans une fondation, un trust irrévocable ou toute
 forme juridique étrangère assimilée à un trust irrévocable sur le plan fiscal, nouveaux ou
-préexistants ;
-b. les biens détenus dans un trust révocable ou toute forme juridique étrangère assimilée à un
-trust révocable sur le plan fiscal, dont le défunt était le bénéficiaire ou l'ayant droit économique ;
+préexistants;
 
-1
-12
-25
+b.
 
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+les biens détenus dans un trust révocable ou toute forme juridique étrangère assimilée à un trust
+révocable sur le plan fiscal, dont le défunt était le bénéficiaire ou l'ayant droit économique;
 
-6
+c.
 
-c. les prestations versées ensuite de décès provenant d'assurances de capitaux privées
-susceptibles de rachat ainsi que d'assurances de rentes viagères relevant de la prévoyance
-individuelle libre.
+les prestations versées ensuite de décès provenant d'assurances de capitaux privées susceptibles
+de rachat ainsi que d'assurances de rentes viagères relevant de la prévoyance individuelle libre.
 
 Art. 12
 
@@ -399,6 +390,15 @@ a.
 
 d'immeubles ou de parts d'immeubles situés dans le canton, de droits réels grevant des immeubles
 situés dans le canton, quel que soit le domicile du donateur ou du donataire;
+
+Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+1
+
+12
+
+6
 
 b.
 
@@ -417,13 +417,13 @@ en cas d'avancement d'hoirie, qu'il soit sujet au rapport ou non ;
 
 c.
 
-en cas de conclusion d'un pacte successoral de renonciation à titre onéreux (art. 495 CCS) [G] pour
+en cas de conclusion d'un pacte successoral de renonciation à titre onéreux (art. 495 CCS) [H] pour
 les prestations qui en résultent ;
 
 d.
 
 en cas de remise de dette en faveur d'un débiteur solvable.
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[H] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 13
 
@@ -446,18 +446,6 @@ démontrent qu'elles n'ont pas entendu faire une libéralité.
 
 consistent en la reprise par le donataire des dettes en relation directe avec l'immeuble donné.
 
-25
-1
-7
-17
-
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
-
-7
-
 Art. 16
 
 Prestations exonérées 1, 7, 25
@@ -466,40 +454,46 @@ Prestations exonérées 1, 7, 25
 
 a.
 
-sur les prestations à des parents en ligne directe et à des frères et soeurs, nécessaires à
-l'éducation ou à la formation professionnelle du bénéficiaire, ou effectuées en vertu d'un devoir
-d'assistance ;
+sur les prestations à des parents en ligne directe et à des frères et soeurs, nécessaires à l'éducation
+ou à la formation professionnelle du bénéficiaire, ou effectuées en vertu d'un devoir d'assistance;
 
 b.
 
-sur les prestations à des parents en ligne directe et à des frères et soeurs, effectuées à titre de
-dot ou de paiement de frais d'établissement jusqu'à concurrence de 10'000 francs ;
+sur les prestations à des parents en ligne directe et à des frères et soeurs, effectuées à titre de dot
+ou de paiement de frais d'établissement jusqu'à concurrence de 10'000 francs;
 
 c.
 
 sur les donations inférieures à 10'000 francs par bénéficiaire dans le courant de la même année;
 
-cbis sur les donations inférieures à 50'000 francs par enfant dans la ligne directe descendante dans le
-.
+cbis. sur les donations inférieures à 50'000 francs par enfant dans la ligne directe descendante dans le
 courant de la même année;
 d.
 
-sur les indemnités prévues aux articles 334 ss CCS [G] et sur les prestations et libéralités d'un
+sur les indemnités prévues aux articles 334ss CCS[H] et sur les prestations et libéralités d'un
 employeur à ses employés ensuite d'un rapport de service, lorsqu'elles sont imposables
 comme revenu;
 
+Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+17 Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
+25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+1
+7
+
+7
+
 e.
 
-sur les biens faisant retour au donateur, lorsque la clause de retour a été stipulée par le donateur
-en cas de prédécès du donataire (art. 247 CO) [K] .
+sur les biens faisant retour au donateur, lorsque la clause de retour a été stipulée par le donateur en
+cas de prédécès du donataire (art. 247 CO[L]);
 
 f.
 
-sur les donations effectuées par une institution de pure utilité publique selon l'article 20, lettre d,
-qui sont inférieures à 50'000 francs par bénéficiaire.
-[G] Code civil suisse du 10.12.1907 (RS 210)
-
-[K] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+sur les donations effectuées par une institution de pure utilité publique selon l'article 20, lettre d, qui
+sont inférieures à 50'000 francs par bénéficiaire.
+[H] Code civil suisse du 10 décembre 1907, RS 210
+[L] Code des obligations du 30 mars 1911, RS 220
 
 Art. 17
 1 L'affectation irrévocable de biens par un employeur à la création d'une institution de prévoyance en
@@ -510,28 +504,23 @@ employeur à l'institution, sont exonérées de l'impôt prévu aux articles 11,
 
 Art. 18
 
-Contribuables, débiteurs de l'impôt 25
+Contribuables, débiteurs de l'impôt 25, 26
 
 1 L'impôt sur les successions est dû par les héritiers, par les bénéficiaires des prestations désignées à
 
-l'article 11, alinéa 2 ou par les administrateurs ou gestionnaires de biens d'un trust ou d'une
-forme juridique étrangère assimilée à un trust, qui en répondent solidairement entre eux. Les héritiers
-sont tenus de payer l'impôt sur les legs, sauf à eux de se le faire restituer par les légataires.
+l'article 11, alinéa 2, par les ayants-droit lors de la liquidation par voie de faillite d'une succession
+répudiée ou par les administrateurs ou gestionnaires de biens d'un trust ou d'une forme juridique
+étrangère assimilée à un trust, qui en répondent solidairement entre eux. Les héritiers sont tenus de
+payer l'impôt sur les legs, sauf à eux de se le faire restituer par les légataires.
 
 1bis La responsabilité des administrateurs ou gestionnaires de biens d'un trust ou d'une forme juridique
 
 étrangère assimilée à un trust demeure jusqu'à concurrence de l'actif net sous gestion au jour du
 décès.
 
-1
-7
-25
+1ter Les ayants-droit bénéficient des mêmes droits et obligations découlant de la présente loi que les
 
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-
-8
+héritiers.
 
 2 L'impôt sur les donations est dû par le donataire, les bénéficiaires des prestations désignées à
 
@@ -551,6 +540,14 @@ par les bénéficiaires.
 des héritiers, des bénéficiaires ou des donataires dans la mesure où ils ont un pouvoir de disposition
 sur les biens soumis à l'impôt sur les successions ou les donations.
 
+25
+26
+
+Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+
+8
+
 Art. 19
 1 L'impôt sur les biens grevés d'usufruit, calculé conformément à l'article 32, est dû par le nu-
 
@@ -566,26 +563,24 @@ Exemptions 7, 13, 14
 a.
 
 la Confédération et les établissements de droit public fédéral, dans les limites fixées par la
-législation fédérale [C] ;
+législation fédérale;
 
 b.
 
-l'Etat de Vaud et les communes vaudoises ;
+l'Etat de Vaud et les communes vaudoises;
 
 c.
 
 les personnes morales de droit public cantonal pour les biens qui sont affectés à des services
-publics ;
+publics;
 
-cbis les Eglises reconnues de droit public (art. 170, al. 1 Cst-VD [D] ), les paroisses et les personnes
-.
-juridiques à but non lucratif qui, à des fins désintéressées, aident les Eglises dans
-l'accomplissement de leurs tâches, et les communautés religieuses reconnues d'intérêt public
-(art. 171Cst-VD) ;
+cbis. les Eglises reconnues de droit public (art. 170, al . 1 Cst- VD[E]), les paroisses et les personnes
+juridiques à but non lucratif qui, à des fins désintéressées, aident les Eglises dans l'accomplissement
+de leurs tâches, et les communautés religieuses reconnues d'intérêt public (art. 171 Cst - VD[E]);
 d.
 
 les institutions ayant leur siège dans le canton qui se vouent, d'une manière désintéressée, à la
-bienfaisance, à l'éducation, à l'instruction ou à d'autres buts de pure utilité publique ;
+bienfaisance, à l'éducation, à l'instruction ou à d'autres buts de pure utilité publique;
 
 e.
 
@@ -595,28 +590,11 @@ le conjoint ou le partenaire enregistré du défunt ou du donateur.
 
 cantons et qui ont un but de pure utilité publique, peuvent être exonérés de l'impôt sur les successions
 et sur les donations à condition que ces cantons garantissent la réciprocité.
-7
-13
-14
+3 Le Conseil d'Etat est compétent pour conclure des accords de réciprocité [M] .
 
-Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 09.01.2007 entrée en vigueur le 01.01.2007
+[E] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[M] Voir arrêtés du Conseil d'Etat accordant la réciprocité intercantonale en matière d'impôt sur les
 
-9
-
-3 Le Conseil d'Etat est compétent pour conclure des accords de réciprocité [L] .
-
-[C] Voir notamment art. 10 de la loi fédérale du 26.03.1934 sur les garanties politiques et de police
-
-en faveur de la Confédération (RS 170.21); art.123 de la loi fédérale du 03.02.1995 sur l'armée et
-l'administration militaire (RS 510.10); art.21 de la loi fédérale du 20.03.1998 sur les Chemins de
-fer fédéraux (RS 742.31); art. 71 al.4 de la loi fédérale du 21.06.1932 sur l'alcool (RS 680); art.17
-de la loi fédérale du 18.03.1994 sur l'assurance-maladie (RS 832.10); art.8 de la loi fédérale du
-03.10.2003 sur la Banque Nationale (RS 951.11); art.94 al.1 de la loi fédérale du 20.12.1946 sur
-l'assurance-vieillesse et survivants (RS 831.10)
-[D] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[L] Voir arrêtés du Conseil d'Etat accordant la réciprocité intercantonale en matière d'impôt sur les
 successions et donations (BLV 670.95.1 et ss)
 
 Art. 21
@@ -637,6 +615,15 @@ en cas de donation, lorsque la libéralité devient effective;
 c.
 
 en cas de libéralité soumise à condition suspensive, au moment où la condition se réalise.
+
+Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+14 Modifié par la loi du 09.01.2007 entrée en vigueur le 01.01.2007
+7
+
+13
+
+9
 
 Art. 22
 1 L'estimation du mobilier de ménage, des machines, du matériel et du mobilier d'exploitation est
@@ -665,22 +652,14 @@ b) agricoles
 
 1 Si, lors du partage, un immeuble rural est attribué pour une valeur inférieure à 80 % de l'estimation
 
-fiscale (art. 617 et 620 CCS) [G] , l'estimation faite en vertu de l'article 23 est ramenée à la valeur
+fiscale (art. 617 et 620 CCS[H]) , l'estimation faite en vertu de l'article 23 est ramenée à la valeur
 d'attribution et l'impôt restitué pour la différence.
-
-1
-12
-
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-
-10
 
 2 Lorsque, dans les quinze ans après l'attribution, l'héritier aliène l'immeuble pour un prix supérieur à
 
 celui pour lequel il l'a obtenu, un impôt complémentaire lui est réclamé sur la différence entre la valeur
 d'attribution lors du partage et 80 % de l'estimation fiscale déterminée conformément à l'article 23.
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[H] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 25
 
@@ -699,6 +678,16 @@ selon le barème prévu à l'article 9.
 2 Les assurances dévolues gratuitement, qui ne sont pas échues au décès du défunt ou lors de leur
 
 donation, sont estimées à leur valeur de rachat.
+
+1
+12
+7
+
+Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+
+10
 
 Art. 26
 
@@ -721,18 +710,6 @@ d'habitation, etc.), l'estimation en est faite sans déduction de la valeur de c
 constitution de celle-ci donne ou a donné lieu, directement ou indirectement, à perception d'un droit de
 mutation ou d'un impôt sur les successions ou les donations.
 
-1
-7
-12
-17
-
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
-
-11
-
 Art. 28
 
 b) en cas de succession 1, 7, 8
@@ -741,38 +718,33 @@ b) en cas de succession 1, 7, 8
 
 a.
 
-les dettes dont le défunt répondait personnellement à l'ouverture de sa succession ;
+les dettes dont le défunt répondait personnellement à l'ouverture de sa succession;
 
 b.
 
 les frais funéraires usuels, les frais de l'office du juge de paix, les frais relatifs à l'établissement de
-l'inventaire au sens de l'arrêté du 19 juillet 1963 d'application de la loi
-du 27 février 1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les
-successions et donations [M] , l'entretien pendant un mois des héritiers qui faisaient ménage
-commun avec le défunt (art. 606 CCS [G] ), les honoraires de l'exécuteur testamentaire (art. 517,
-al. 3 CCS), ainsi que les frais engagés par la succession pour faire valoir ses droits ;
+l'inventaire au sens de l'arrêté du 19 juillet 1963 d'application de la loi du 27 février 1963 concernant
+le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations,
+l'entretien pendant un mois des héritiers qui faisaient ménage commun avec le défunt
+(art. 606 CCS[H]), les honoraires de l'exécuteur testamentaire (art. 517, al . 3 CCS[H]), ainsi que les
+frais engagés par la succession pour faire valoir ses droits;
 
 c.
 
-les indemnités prévues aux articles 334 ss CCS et les prestations et libéralités d'un employeur à
+les indemnités prévues aux articles 334 ss CCS[H] et les prestations et libéralités d'un employeur à
 ses employés ensuite d'un rapport de service, lorsqu'elles sont imposables comme revenu;
 
 d.
 
-les indemnités prélevées par les enfants du défunt en application de l'article 631, alinéa 2 CCS, à
-concurrence d'un montant équitable qui ne peut dépasser toutefois 10'000 francs pour les
-enfants qui ne sont pas élevés au moment du décès et 20'000 francs pour ceux qui sont infirmes ;
+les indemnités prélevées par les enfants du défunt en application de l'article 631, alinéa 2 CCS[H], à
+concurrence d'un montant équitable qui ne peut dépasser toutefois 10'000 francs pour les enfants
+qui ne sont pas élevés au moment du décès et 20'000 francs pour ceux qui sont infirmes;
 
-dbis ...
-.
+dbis. ...
 e.
 
 l'impôt étranger sur les successions en cas de double imposition effective.
-[G] Code civil suisse du 10.12.1907 (RS 210)
-
-[M] Actuellement arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de
-
-mutation sur les transferts immobiliers et l’impôt sur les successions et donations (BLV 648.11.1)
+[H] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 29
 
@@ -781,6 +753,18 @@ c) en cas de donation 17
 1 Les dettes du donateur mises à la charge du donataire par l'acte de donation sont déduites de la
 
 valeur, au sens de la présente loi, des biens donnés.
+
+1
+17
+7
+8
+
+Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+
+11
 
 Art. 29a
 
@@ -797,19 +781,6 @@ participation dans une société de capitaux ou une société coopérative, si c
 exploitation commerciale et le siège dans le canton et si l'héritier ou le donataire occupe une fonction
 dirigeante en tant qu'employé de l'entreprise et qu'il est domicilié dans le Canton de Vaud au regard du
 droit fiscal.
-
-1
-7
-8
-17
-
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
-
-12
-
 3 La même réduction est consentie pour les participations à une holding. L'abattement ne porte
 
 toutefois que sur la valeur de l'entreprise détenue par la société holding, aux conditions prévues à
@@ -853,6 +824,15 @@ constituant du trust et le bénéficiaire le plus éloigné.
 sur les donations postérieures se calcule en tenant compte des donations antérieures, y compris les
 donations exonérées de l'impôt conformément aux dispositions de l'article 16, lettres a et b, pour fixer
 le taux d'imposition.
+
+7
+25
+
+Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+
+12
+
 4 De même, lorsqu'un donataire devient plus tard héritier ou légataire du donateur, il est tenu compte
 
 des donations antérieures, y compris les donations exonérées de l'impôt en application des
@@ -870,16 +850,6 @@ Montant exonéré 1, 7
 1 Pour le calcul de l'impôt successoral, il est déduit 250'000 francs du montant net de la part revenant à
 
 chaque souche héréditaire de la première parentèle, lorsque cette part n'atteint pas 251'000 francs.
-
-7
-25
-1
-
-Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-
-13
 
 2 Si la part atteint 251'000 francs, la déduction est réduite de 1/250e par tranche de mille francs à partir
 
@@ -903,8 +873,8 @@ de parenté entre le défunt ou le donateur et le nu-propriétaire.
 3 La détermination de la valeur capitalisée de l'usufruit s'opère d'après le barème prévu à l'article 9. Le
 
 Conseil d'Etat fixera, en outre, des règles permettant de faciliter le calcul du rendement moyen supputé
-des biens grevés [J] .
-[J] Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation
+des biens grevés [K] .
+[K] Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation
 
 sur les transferts immobiliers et l’impôt sur les successions et donations (BLV 648.11.1)
 
@@ -921,6 +891,15 @@ l'appelé, d'autre part.
 
 à la différence entre l'impôt payé et l'impôt calculé d'après le degré de parenté entre le disposant et le
 grevé. Le taux d'intérêt est fixé par le Conseil d'Etat [N] .
+
+Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
+Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+11 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+1
+7
+
+13
+
 [N] Voir règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
 
 Art. 33a
@@ -944,14 +923,6 @@ a) généralités
 1 L'impôt sur les successions ou sur les donations est perçu d'après les barèmes annexés à la présente
 
 loi.
-
-1
-11
-
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-
-14
 
 2 Lorsqu'une partie seulement de la succession ou de la donation est imposable dans le canton, l'impôt
 
@@ -990,6 +961,16 @@ d'activité lucrative, et pour la part de la masse successorale qui est entière
 canton de Vaud, sans participation étrangère due à l'application d'une convention de double
 imposition.
 
+11
+13
+1
+
+Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
+
+14
+
 Titre IV
 
 Application de la loi
@@ -1012,19 +993,6 @@ opération imposable en vertu de la présente loi.
 
 chaque mois, un exemplaire à l'Administration cantonale des impôts et un exemplaire au préposé aux
 impôts de son district.
-
-13
-1
-6
-11
-
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-
-15
-
 3 En outre, le conservateur désigne à l'Administration cantonale des impôts et au préposé aux impôts
 
 de son district les transferts d'immeubles provenant de successions ouvertes hors du canton ainsi que
@@ -1049,18 +1017,28 @@ connaissance à l'Administration cantonale des impôts.
 Art. 39
 1 Le Conseil d'Etat arrête les dispositions d'application relatives à la désignation des actes de transfert
 
-et opérations qui leur sont assimilées [J] .
+et opérations qui leur sont assimilées [K] .
 
-[J] Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation
+[K] Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation
 
 sur les transferts immobiliers et l’impôt sur les successions et donations (BLV 648.11.1)
+
+6
+11
+8
+
+Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
+Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+
+15
 
 Chapitre II
 Art. 40
 
 Inventaire successoral
 
-Annonce du décès et mesures conservatoires 6, 8, 11, 25
+Annonce du décès et mesures conservatoires 6, 8, 11, 25, 26
 
 1 L'officier de l'état civil informe immédiatement le préposé aux impôts et le juge de paix compétents,
 
@@ -1069,7 +1047,7 @@ ainsi que l'Administration cantonale des impôts, de tout décès survenu dans s
 2 Un représentant de l'Administration cantonale des impôts prend contact avec le juge de paix qui le
 
 renseigne sur les constatations faites et sur les mesures conservatoires prises en application de la loi
-civile [O] .
+civile [J] .
 3 Un représentant de l'Administration cantonale des impôts peut assister aux séances de mesures
 
 conservatoires.
@@ -1082,26 +1060,13 @@ l'interdiction de disposer des avoirs de la succession (art. 45).
 4bis L'Administration cantonale des impôts renonce à requérir des mesures conservatoires aux
 
 conditions cumulatives suivantes :
-
-8
-6
-11
-25
-
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-
-16
-
 1.
 
-L'exécuteur testamentaire est solidairement responsable pour le paiement de l'impôt ;
+L'exécuteur testamentaire est solidairement responsable pour le paiement de l'impôt;
 
 2.
 
-Il a son domicile en Suisse ;
+Il a son domicile en Suisse;
 
 3.
 
@@ -1120,11 +1085,27 @@ Celui-ci peut toutefois se dessaisir du dossier. L'article 41, alinéa 4 est alo
 
 héritiers et légataires.
 
-[O] Art. 551ss du Code civil suisse du 10.12.1907 (RS 210)
+7 Lorsque la liquidation par voie de faillite d'une succession répudiée présente un solde en faveur des
+
+ayants-droit, l'Office des faillites en informe l'autorité fiscale. Il diffère la délivrance aux ayants-droit des
+titres et autres valeurs de la succession jusqu'au paiement de l'impôt. Si ce différé ne se justifie pas,
+l'Administration cantonale des impôts en informe par écrit l'Office des faillites. La procédure
+d'inventaire et de taxation se déroule selon l'article 41, alinéa 2bis et 3, et l'article 49, alinéa 2.
+[J] Art. 551ss du Code civil suisse du 10.12.1907 (Code civil suisse, RS 210)
+
+Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+11 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+6
+8
+
+16
 
 Art. 41
 
-Inventaire 6, 8, 21
+Inventaire 6, 8, 21, 26
 
 1 L'Administration cantonale des impôts établit un inventaire fiscal, sauf s'il s'agit d'une personne
 
@@ -1135,10 +1116,15 @@ l'article 31.
 régime matrimonial sur le plan fiscal, de dresser l'inventaire des actifs et des passifs du défunt et de
 son conjoint, comprenant les dettes mentionnées à l'article 28 et les biens inventoriés qui sont
 revendiqués par le conjoint survivant, les héritiers, les parents du défunt ou des tiers. Les règles de la
-loi sur le notariat [P] concernant la récusation sont applicables par analogie.
-3 L'Administration cantonale des impôts communique au notaire chargé de l'inventaire fiscal toutes les
+loi sur le notariat [O] concernant la récusation sont applicables par analogie.
+2bis Dans les cas prévus à l'article 40, alinéa 7, première phrase, l'Office des faillites transmet à
 
-informations dont elle dispose et qui sont nécessaires à l'accomplissement de sa tâche.
+l'Administration cantonale des impôts un inventaire détaillé des actifs et passifs.
+
+3 L'Administration cantonale des impôts communique au notaire chargé de l'inventaire fiscal et à
+
+l'Office des faillites toutes les informations dont elle dispose et qui sont nécessaires à
+l'accomplissement de leur tâche.
 
 4 Lorsque le notaire est empêché dans l'accomplissement de son mandat, il en avise immédiatement
 
@@ -1159,17 +1145,7 @@ l'inventaire fiscal.
 8 La forme de l'inventaire est régie par les règles du code de droit privé judiciaire vaudois.
 9 Un émolument est perçu auprès des héritiers pour couvrir les frais de l'inventaire.
 
-6
-8
-21
-
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-17
-
-[P] Loi du 29.06.2004 sur le notariat (BLV 178.11)
+[O] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
 Art. 42
 
@@ -1184,6 +1160,17 @@ biens revendiqués par des tiers.
 
 investigations et recherches ; il prend toutes mesures utiles pour s'assurer de l'état véritable de la
 succession. Un expert peut être désigné ; l'assistance du juge de paix peut également être requise.
+Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+21 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+7
+Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
+6
+8
+
+17
+
 4 L'Administration cantonale des impôts complète l'inventaire si elle apprend l'existence d'éléments
 
 nouveaux qui n'ont pas été annoncés ou dont les héritiers ont nié l'existence ou la valeur lorsque
@@ -1192,15 +1179,13 @@ l'inventaire a été établi. L'article 41, alinéas 1 et 2 est applicable.
 
 Art. 43
 
-Obligations des héritiers et du notaire 6, 8, 25
+Obligations des contribuables, des débiteurs de l'impôt et du notaire 6, 8, 25, 26
 
-1 Les héritiers, leurs représentants légaux, l'exécuteur testamentaire, le bénéficiaire des prestations
+1 Les contribuables et débiteurs de l'impôt désignés à l'article 18 sont tenus de renseigner le notaire
 
-désignées à l'article 11, alinéa 2, le conseil de fondation et les administrateurs ou gestionnaires d'un
-trust ou d'une forme juridique étrangère assimilée à un trust sont tenus de renseigner le notaire chargé
-de l'inventaire fiscal et l'Administration cantonale des impôts sur tous faits et circonstances utiles pour
-établir l'inventaire et, si elle le demande, d'ouvrir tous locaux et meubles et de produire tous livres,
-documents et pièces justificatives, quel qu'en soit le support.
+chargé de l'inventaire fiscal et l'Administration cantonale des impôts sur tous faits et circonstances
+utiles pour établir l'inventaire et, si elle le demande, d'ouvrir tous locaux et meubles et de produire tous
+livres, documents et pièces justificatives, quel qu'en soit le support.
 2 Si, malgré sommation du notaire chargé de l'inventaire fiscal ou de l'Administration cantonale des
 
 impôts, les héritiers, leurs représentants légaux, l'exécuteur testamentaire, le conseil de fondation et les
@@ -1222,21 +1207,6 @@ immeubles situés dans le canton, ou des biens mobiliers dans les cas prévus à
 lettre c doit produire à l'Administration cantonale des impôts les titres et pièces justificatives de sa
 qualité.
 2 Les biens sont inventoriés conformément aux dispositions de la présente loi.
-
-6
-7
-8
-25
-24
-
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-
-18
-
 3 Si les biens de la succession, imposables dans le canton, sont exclusivement des immeubles, l'héritier
 
 ou le légataire a la faculté, au lieu d'avoir recours à la procédure des alinéas 1 et 2, de demander à un
@@ -1252,6 +1222,16 @@ Défense de disposer des biens successoraux
 
 garde ou l'administration de biens du défunt ne peuvent disposer de ces biens ni s'en dessaisir tant
 qu'ils n'ont pas été inventoriés. L'article 60 est réservé.
+
+Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+24 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+6
+8
+
+18
 
 Art. 46
 
@@ -1283,42 +1263,45 @@ Art. 48a
 
 6, 8
 
-1 Le Conseil d'Etat arrête les dispositions d'application relatives à l'inventaire fiscal [J] et à la
+1 Le Conseil d'Etat arrête les dispositions d'application relatives à l'inventaire fiscal [K] et à la
 
 désignation du notaire.
 
-[J] Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation
+[K] Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation
 
 sur les transferts immobiliers et l’impôt sur les successions et donations (BLV 648.11.1)
-
-2
-5
-6
-8
-11
-
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-
-19
 
 Chapitre III
 Art. 49
 
 Procédure de taxation
 
-Taxation 2, 8, 18
+Taxation 2, 8, 18, 26
 
 1 L'autorité fiscale arrête le montant du droit de mutation et celui de l'impôt sur les successions et les
 
 donations.
 
-2 L'Administration cantonale des impôts notifie l'inventaire fiscal aux héritiers ou à leur représentant en
+2 L'Administration cantonale des impôts notifie l'inventaire fiscal aux contribuables et débiteurs de
 
-même temps que la décision relative à l'impôt sur les successions.
+l'impôt désignés à l'article 18, ou à leur représentant en même temps que la décision relative à l'impôt
+sur les successions. L'Administration cantonale des impôts notifie à l'Office des faillites une copie de
+la décision de taxation de l'impôt sur les successions, lorsque la succession, bien que répudiée et
+traitée par voie de faillite, donne lieu à un impôt.
+
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
+6
+Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
+8
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+11 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+2
+5
+
+19
 
 3 A cet effet, elle vérifie les actes, désignations ou déclarations et procède à toutes les investigations
 
@@ -1328,13 +1311,12 @@ nécessaires.
 
 motivé.
 
-5 Les dispositions générales de la loi sur les impôts directs cantonaux [I] concernant les procédures de
+5 Les dispositions générales de la loi sur les impôts directs cantonaux [D] concernant les procédures de
 
 taxation et de réclamation sont applicables par analogie. Pour le surplus, la loi sur la procédure
-administrative [Q] est applicable.
-[I] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-[Q] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+administrative [P] est applicable.
+[D] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[P] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 49a
 
@@ -1344,15 +1326,14 @@ Secret fiscal 8
 
 secret sur les faits dont elles ont connaissance dans l'exercice de leurs fonctions ainsi que sur les
 délibérations des autorités et refuser aux tiers la consultation des dossiers fiscaux. Les dispositions de
-la loi cantonale du 12 novembre 2001 sur le personnel de l'Etat de Vaud [R] et celles du Code pénal
-suisse [S] sont applicables.
+la loi cantonale du 12 novembre 2001 sur le personnel de l'Etat de Vaud [Q] et celles du Code pénal
+suisse[R] sont applicables.
 2 Des renseignements peuvent être communiqués dans la mesure où une base légale fédérale ou
 
 cantonale le prévoit expressément.
 
-[R] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-[S] Code pénal suisse du 21.12.1937 (RS 311.0)
+[Q] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[R] Code pénal suisse du 21 décembre 1937, RS 311.0
 
 Chapitre IV
 Art. 50
@@ -1363,32 +1344,29 @@ Réclamation 2, 5, 18
 
 1 Le contribuable peut former une réclamation contre la décision de l'autorité de taxation.
 2…
-
-2
-8
-18
-5
-
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
-
-20
-
 3 Les dispositions de la loi sur les impôts directs cantonaux relatives à la procédure de réclamation
 
-s'appliquent par analogie (art. 185 à 188 LI [I] ). Pour le surplus, la loi sur la procédure administrative [Q]
+s'appliquent par analogie (art. 185 à 188 LI [D] ). Pour le surplus, la loi sur la procédure administrative [P]
 est applicable.
-[I] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-[Q] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[D] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[P] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 51
 
 Effet suspensif 2
 
 1 En cas de réclamation, l'impôt est dû sur les éléments admis par le contribuable.
+
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+5
+Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
+18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+8
+2
+
+20
+
 2…
 
 Art. 52
@@ -1405,17 +1383,16 @@ Art. 53
 
 Recours 2, 5, 15, 18
 
-1 Les dispositions de la loi sur les impôts directs cantonaux [I] relatives au droit de recours s'appliquent
+1 Les dispositions de la loi sur les impôts directs cantonaux [D] relatives au droit de recours s'appliquent
 
 par analogie au recours contre les décisions sur réclamation. Pour le surplus, la loi sur la procédure
-administrative [Q] est applicable.
+administrative [P] est applicable.
 2…
 3…
 4 En cas de recours, l'impôt est dû sur les éléments admis par le contribuable.
 
-[I] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-[Q] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[D] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[P] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Chapitre V
 Art. 54
@@ -1428,20 +1405,8 @@ Révision à la demande du contribuable
 
 a.
 
-2
-5
-15
-18
-
 lorsque l'autorité de taxation ou de recours n'a pas tenu compte de faits importants qui ressortent du
 dossier;
-
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-
-21
 
 b.
 
@@ -1456,6 +1421,15 @@ dans la procédure de taxation ou de recours.
 
 tard, pour les cas visés sous lettres a et b, dans les quatre ans dès la communication de la décision
 attaquée et, pour le cas prévu sous lettre c, dans les dix ans dès ladite communication.
+
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
+15 Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+2
+5
+
+21
 
 Art. 55
 
@@ -1509,6 +1483,13 @@ jours dès la notification du bordereau provisoire ou définitif.
 2 Lorsque les circonstances le justifient, l'autorité de perception peut prolonger le délai de paiement ou
 
 autoriser un paiement par acomptes. Elle peut alors exiger des sûretés.
+
+3 Le Conseil d'Etat fixe le taux de l'intérêt [N] à bonifier pour le droit ou l'impôt payé avant la notification
+
+du bordereau et le taux de l'intérêt de retard dû dès l'exigibilité.
+
+[N] Voir règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
+
 2
 1
 3
@@ -1518,12 +1499,6 @@ Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
 Modifié par la loi du 26.02.1997 entrée en vigueur le 26.02.1997
 
 22
-
-3 Le Conseil d'Etat fixe le taux de l'intérêt [N] à bonifier pour le droit ou l'impôt payé avant la notification
-
-du bordereau et le taux de l'intérêt de retard dû dès l'exigibilité.
-
-[N] Voir règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
 
 Art. 58a
 
@@ -1552,13 +1527,14 @@ présente loi aient été réalisées.
 
 Art. 60
 
-Sûretés 8, 11, 16, 25
+Sûretés 8, 11, 16, 25, 26
 
-1 Si le donataire, l'héritier ou le bénéficiaire des prestations désignées aux articles 11, alinéa 2 et 12,
+1 Si le donataire, l'héritier, l'ayant-droit lors de la liquidation par voie de faillite d'une succession
 
-alinéa 2, n'a pas de domicile en Suisse ou n'est pas connu, ou si les droits de l'Etat sont en péril,
-l'autorité fiscale peut exiger des sûretés même avant la fixation définitive du montant de droit de
-mutation ou de l'impôt sur les successions et les donations.
+répudiée ou le bénéficiaire des prestations désignées aux articles 11, alinéa 2 et 12, alinéa 2, n'a pas de
+domicile en Suisse ou n'est pas connu, ou si les droits de l'Etat sont en péril, l'autorité fiscale peut
+exiger des sûretés même avant la fixation définitive du montant de droit de mutation ou de l'impôt sur
+les successions et les donations.
 1bis La demande de sûretés indique le montant à garantir et peut être dirigée contre tous les
 
 contribuables et débiteurs de l'impôt désignés à l'article 18.
@@ -1576,15 +1552,14 @@ jusqu'au moment où ils auront fourni les garanties prévues par le présent art
 
 l'objet d'un recours au Tribunal cantonal.
 
-8
-11
-16
-25
-
 Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+16 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+8
+
+11
 
 23
 
@@ -1599,14 +1574,14 @@ Hypothèque légale privilégiée 2, 5, 20, 21
 1 Le paiement du droit de mutation ou de l'impôt sur les successions et les donations, dans la mesure
 
 où la contribution se rapporte à des immeubles, est garanti par une hypothèque légale privilégiée,
-conformément au code de droit privé judiciaire vaudois [T] .
+conformément au code de droit privé judiciaire vaudois [S] .
 
 2 L'hypothèque d'un montant supérieur à 1'000 francs est inscrite au registre foncier sur la réquisition
 
 de l'autorité fiscale indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La
 réquisition est accompagnée d'une copie du bordereau certifiée conforme à l'original, ainsi que, le cas
 échéant, des décisions prises par l'autorité de réclamation ou de recours.
-[T] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[S] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Art. 62a
 
@@ -1615,12 +1590,22 @@ Art. 62a
 1 Lors des opérations visées à l'article 2 LMSD, donnant lieu à la perception d'un droit de mutation, les
 
 parties doivent consigner le 2,2% du prix de vente indiqué dans l'acte authentique, augmenté de la part
-communale (art. 23 LICom [U] ), auprès d'un officier public ou d'un établissement reconnu à cet effet.
+communale (art. 23 LICom [T] ), auprès d'un officier public ou d'un établissement reconnu à cet effet.
 2 Cette consignation est libératoire de la solidarité entre parties et de l'hypothèque légale privilégiée
 
 (art. 62) à concurrence du montant consigné.
 
-[U] Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
+[T] Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
+
+Art. 62b
+
+Paiement de l'impôt par l'Office des faillites 26
+
+1 L'Office des faillites verse à l'Administration cantonale des impôts le montant de l'impôt sur les
+
+successions dû par les ayants-droit lors de la liquidation par voie de faillite d'une succession répudiée
+après que la décision de taxation définitive soit entrée en force.
+2 L'Office des faillites peut également s'acquitter d'un bordereau provisoire.
 
 Art. 63
 
@@ -1630,33 +1615,29 @@ Exécution forcée 2, 11, 22
 
 prononcés d'amende et les listes de frais de recouvrement qui sont entrés en force, ainsi que les
 demandes de sûretés (art. 60), ont force exécutoire, au sens de l'article 80 de la loi fédérale
-du 11 avril 1889 sur la poursuite pour dettes et la faillite [V] .
+du 11 avril 1889 sur la poursuite pour dettes et la faillite [U] .
 
 2 Les autorités fiscales sont dispensées de produire leurs créances dans les inventaires officiels et les
 
 appels aux créanciers.
 
-[V] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-
-2
-16
-5
-20
-21
-17
-22
-11
-
 Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+5
 Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
-Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
-Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+20 Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+21 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+17 Modifié par la loi du 02.09.2008 entrée en vigueur le 01.01.2009
+22 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+26 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+11 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+2
+
+16
 
 24
+
+[U] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 64
 
@@ -1686,13 +1667,13 @@ révision;
 
 c.
 
-dans le cas de l'article 86 de la loi fédérale sur la poursuite pour dettes et la faillite [V] .
+dans le cas de l'article 86 de la loi fédérale sur la poursuite pour dettes et la faillite [U] .
 
 2 La restitution se fait avec intérêt. Le droit à la restitution se prescrit par un an à dater du moment où
 
 le contribuable a connaissance de son droit à la restitution et, au plus tard, par cinq ans après le
 paiement.
-[V] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[U] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 66
 
@@ -1715,21 +1696,18 @@ Dation en paiement 10
 
 1 Exceptionnellement, l'impôt sur les successions et sur les donations peut être acquitté au moyen de
 
-biens culturels d'importance majeure [W] , moyennant l'accord du contribuable et de l'Etat.
+biens culturels d'importance majeure [V] , moyennant l'accord du contribuable et de l'Etat.
 
-[W] Voir loi du 27.09.2005 sur la dation en paiement d'impôt sur les successions et donations (BLV
+[V] Voir loi du 27.09.2005 sur la dation en paiement d'impôt sur les successions et donations (BLV
 
 648.21)
 
-20
-2
-16
-10
-
 Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
 Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 27.09.2005 entrée en vigueur le 01.01.2006
+16 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+10 Modifié par la loi du 27.09.2005 entrée en vigueur le 01.01.2006
+20
+2
 
 25
 
@@ -1792,13 +1770,11 @@ Participation et infraction à l'inventaire 8, 12
 la présente loi est frappé d'une amende pouvant atteindre cinq fois le montant du droit ou de l'impôt
 soustrait.
 
-16
-8
-12
-
 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
 Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+12 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+16
+8
 
 26
 
@@ -1837,9 +1813,9 @@ réclamation. Les articles 50 à 53 sont applicables.
 
 2 Les prononcés d'amende du département en charge des finances peuvent faire l'objet d'un recours,
 
-conformément à la loi sur la procédure administrative [Q] .
+conformément à la loi sur la procédure administrative [P] .
 
-[Q] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[P] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 74
 
@@ -1863,13 +1839,11 @@ Décès du contrevenant
 
 passe à ses héritiers; cette obligation ne peut excéder le montant de leur part héréditaire.
 
-8
-2
-18
-
 Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
 Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+18 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+8
+2
 
 27
 
@@ -1896,9 +1870,9 @@ Art. 78
 Prescription 8
 
 1 Les créances découlant de la présente loi se prescrivent par cinq ans dès leur exigibilité.
-2 L'article 170, alinéas 2 et 3 LI [I] est applicable.
+2 L'article 170, alinéas 2 et 3 LI [D] est applicable.
 
-[I] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[D] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Chapitre IX
 Art. 79
@@ -1934,13 +1908,12 @@ Art. 79c
 
 ouvertes et aux donations faites dès le 1er janvier 2018.
 
-8
-11
-25
-
 Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
 Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+25 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+8
+
+11
 
 28
 
@@ -1969,13 +1942,11 @@ Exécution
 Annexes 1, 7, 13
 1. pdf-648.11.annexe
 
-1
-7
-13
-
 Modifié par la loi du 08.12.1987 entrée en vigueur le 01.01.1988
 Modifié par la loi du 02.03.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+13 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+1
+7
 
 29
 
