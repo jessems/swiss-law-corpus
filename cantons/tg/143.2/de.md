@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "143.2"
 title: "Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/143.2/versions/378/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/143.2/versions/2016/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18103"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige
 
-vom 16.02.2010 (Stand 01.03.2012)
+vom 16.02.2010 (Stand 01.01.2020)
 
 ###### § 1 Geltungsbereich
 
@@ -33,23 +33,25 @@ vom 16.02.2010 (Stand 01.03.2012)
 
 ###### § 5 Polizeistelle
 
-<sup>1</sup> Zuständige Polizeistelle im Sinne von Artikel 12 Absatz 2 Buchstaben d und e AwG ist das Polizeikommando.
+<sup>1</sup> Zuständige Polizeistelle im Sinne von Art. 12 Abs. 2 lit. d und lit. e AwG ist das Polizeikommando.
 
 ###### § 6 Meldepflicht
 
-<sup>1</sup> Die Strafverfolgungs- und Strafvollzugsbehörden, die Gerichte, die Vormundschaftsbehörden und die für Erwerb und Verlust des Kantons- und Gemeindebürgerrechts zuständigen Behörden erstatten der kantonalen Ausweisstelle die in Artikel 13 Absatz 1 AwG[^4] vorgesehenen Meldungen.
+<sup>1</sup> Die Strafverfolgungs- und Strafvollzugsbehörden, die Gerichte, die Vormundschaftsbehörden und die für Erwerb und Verlust des Kantons- und Gemeindebürgerrechts zuständigen Behörden erstatten der kantonalen Ausweisstelle die in Art. 13 Abs. 1 AwG[^4] vorgesehenen Meldungen.
 
 ###### § 7 Antrag auf Ausstellung
 
 <sup>1</sup> Wer bei der ausstellenden Behörde einen Ausweis beantragen will, muss grundsätzlich vor der persönlichen Vorsprache seine Personendaten mittels Internet oder Telefon übermitteln.
 
-<sup>2</sup> Das Mitbringen einer digitalen Fotografie durch die antragstellende Person ist grundsätzlich ausgeschlossen. Digitale Fotografien von Fotohandelsbetrieben können zugelassen werden, sofern sie den bundesrechtlichen Qualitätsanforderungen genügen und das Einlesen technisch möglich ist.
+<sup>2</sup> Die digitale Fotografie wird von der ausstellenden Behörde erfasst. Mitgebrachte Fotografien werden nicht verwendet. \*
 
 ###### § 8 Gebühren
 
-<sup>1</sup> Die Gebühren für das Ausstellen der Ausweise und für weitere Dienstleistungen im Sinne von Artikel 46 VAwG richten sich nach Anhang 2 der VAwG[^5].
+<sup>1</sup> Die Gebühren für das Ausstellen der Ausweise und für weitere Dienstleistungen im Sinne von Art. 46 VAwG richten sich nach Anhang 2 der VAwG[^5].
 
-<sup>2</sup> Die Gebühren für Auslagen im Sinne von Artikel 49 VAwG richten sich nach den Gebührenbestimmungen der leistungserbringenden Behörde.
+<sup>2</sup> Die Gebühren für Auslagen im Sinne von Art. 49 VAwG richten sich nach den Gebührenbestimmungen der leistungserbringenden Behörde.
+
+<sup>3</sup> Bei persönlicher Vorsprache ohne vorgängigen Antrag auf Ausstellung nach § 7 Abs. 1 wird pro Antrag ein Gebührenzuschlag von Fr. 20 nach Art. 46 Abs. 2 lit. a VAwG erhoben. \*
 
 ###### § 9 Gebührenverteilung
 
@@ -57,13 +59,13 @@ vom 16.02.2010 (Stand 01.03.2012)
 
 <sup>2</sup> Von den Gebühreneinnahmen für einzelne Identitätskarten ohne Datenchip gemäss Anhang 3 der VAwG stehen dem Kanton 60 % und den Gemeinden 40 % zu. \*
 
-<sup>3</sup> Die Gebühren für weitere Dienstleistungen oder Auslagen im Sinne der Artikel 46 und 49 VAwG fallen der leistungserbringenden Behörde zu.
+<sup>3</sup> Die Gebühren für weitere Dienstleistungen oder Auslagen im Sinne der Art. 46 und Art. 49 VAwG fallen der leistungserbringenden Behörde zu.
 
 ###### § 10 Inkasso
 
 <sup>1</sup> Die Gebühren für die Ausweise sind im Falle von § 3 der antragstellenden und in den übrigen Fällen der ausstellenden Behörde zu entrichten.
 
-<sup>2</sup> Die Gebühren für weitere Dienstleistungen und Auslagen im Sinne der Artikel 46 und 49 VAwG sind der leistungserbringenden Behörde zu entrichten.
+<sup>2</sup> Die Gebühren für weitere Dienstleistungen und Auslagen im Sinne der Art. 46 und Art. 49 VAwG sind der leistungserbringenden Behörde zu entrichten.
 
 ###### § 11 Gebührenabrechnung
 
@@ -85,6 +87,8 @@ ABl. 7/2010
 |---|---|---|---|---|
 | Erlass | 16.02.2010 | 01.03.2010 | Erstfassung | ABl. 7/2010 |
 | § 3 Abs. 1 | 21.02.2012 | 01.03.2012 | geändert | ABl. 8/2012 |
+| § 7 Abs. 2 | 10.12.2019 | 01.01.2020 | geändert | ABl. 50/2019 |
+| § 8 Abs. 3 | 10.12.2019 | 01.01.2020 | eingefügt | ABl. 50/2019 |
 | § 9 Abs. 2 | 21.02.2012 | 01.03.2012 | geändert | ABl. 8/2012 |
 
 [^1]: SR 143.1
