@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2019-12-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/2598/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/2695/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütung von Mandaten an unselbständig Erwerbende
 
-Vom 12.03.2013 (Stand 01.12.2019)
+Vom 12.03.2013 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### § 5 Inkonvenienzen
 
-<sup>1</sup> Dort, wo keine abweichenden Regelungen vorgesehen sind und keine Pauschalen vereinbart wurden, wird der ordentliche Vergütungsansatz für Einsätze an Sonn- und Feiertagen und zwischen 20.00 Uhr und 6.00 Uhr um CHF 10.– je Stunde erhöht.
+<sup>1</sup> Dort, wo keine abweichenden Regelungen vorgesehen sind und keine Pauschalen vereinbart wurden, wird der ordentliche Vergütungsansatz für Einsätze an Sonn- und Feiertagen und zwischen 20.00 Uhr und 06.00 Uhr um CHF 10.– je Stunde erhöht.
 
 <sup>2</sup> Pikettentschädigungen werden nur gewährt, wenn solche Entschädigungen für die entsprechende Tätigkeit in dieser Verordnung explizit genannt sind und die Vergütung nicht als Pauschale vereinbart wurde.
 
@@ -87,7 +87,7 @@ beschliesst:
 
 ###### § 11 Abrechnung
 
-<sup>1</sup> Die Abrechnung der Vergütung erfolgt in der Regel monatlich, aber mindestens einmal jährlich.
+<sup>1</sup> Die Abrechnung der Vergütung erfolgt in der Regel monatlich, aber mindestens 1-mal jährlich.
 
 ###### § 12 Vergütungsfortzahlung
 
@@ -233,16 +233,16 @@ beschliesst:
 - f. Leitung einer Veranstaltung: stundenweise CHF 50.–; ganztägig: max. CHF 200.–; Pauschalvergütung für Vereine/Organisationen: pauschal CHF 200.–;
 - g. Betreuung und Begleitung durch Sportamt-Mitarbeitende: stundenweise CHF 40.–; ganztägig max. CHF 200.–;
 - h. Ausbildungskurse:
-  -  verantwortliche Kursleitung, ganztägig, mind. 6 Std.: CHF 300.–;
+  -  verantwortliche Kursleitung, ganztägig, mind. 6 Std.: CHF 360.–;
   -  Vor- und Nachbereitung: GK, pauschal: CHF 250.–, MF, pauschal: CHF 130.–;
-  -  Klassenleitung: ganztägig, mind. 6 Std.: CHF 300.–; stundenweise für kürzere Einsätze: CHF 50.–;
-- i. Kursleitung in der Lehrerfortbildung: stundenweise: CHF 100.–; ganztägig: max. CHF 600.–;
+  -  Klassenleitung: ganztägig, mind. 6 Std.: CHF 360.–; stundenweise für kürzere Einsätze: CHF 60.–;
+- i. \* Kursleitung in der Lehrerfortbildung: stundenweise: CHF 100.–;
 - j. Lagerleitung:
-  -  Lagerleitung in Sportwochen: ganztägig, 6–12 Std., mit Übernachtung: CHF 200.–; ganztägig, 6–12 Std., ohne Übernachtung: CHF 170.–;
-  -  Lagerleitung ohne anerkannte Ausbildung für Sportwochen: ganztägig, mit Übernachtung: CHF 120.–; ganztägig, ohne Übernachtung: CHF 80.–;
+  -  Lagerleitung in Sportwochen: ganztägig, 6–12 Std., mit Übernachtung: CHF 300.–; ganztägig, 6–12 Std., ohne Übernachtung: CHF 220.–;
+  -  Lagerleitung ohne anerkannte Ausbildung für Sportwochen: ganztägig, mit Übernachtung: CHF 150.–; ganztägig, ohne Übernachtung: CHF 100.–;
   -  Rekognoszierung: ganztägig, mit Übernachtung: CHF 200.–; ganztägig, ohne Übernachtung: CHF 150.–;
 - k. Klassenleitung:
-  -  Klassenleitung für J+S/ESA Leitende und Spezialisten mit Ausbildung (z.B. Sozialpädagogen, Physiotherapeuten): ganztägig, mit Übernachtung: CHF 150.–; ganztägig, ohne Übernachtung: CHF 120.–;
+  -  Klassenleitung für J+S/ESA Leitende und Spezialisten mit Ausbildung (z.B. Sozialpädagogen, Physiotherapeuten): ganztägig, mit Übernachtung: CHF 200.–; ganztägig, ohne Übernachtung: CHF 170.–;
   -  Schlusstag nach Aufwand: stundenweise: CHF 25–50.–;
   -  Spezialisten, z.B. Bergführer: ganztägig, mit Übernachtung: CHF 450.–;
 - l. Talent Eye-Hauptleiter:
@@ -258,7 +258,7 @@ beschliesst:
 
 ###### § 31 Wachbeauftragte in Bezirksgefängnissen
 
-<sup>1</sup> Ein Wachauftrag von 17.15 Uhr bis 7.30 Uhr in den Bezirksgefängnissen wird pauschal mit CHF 225.– entschädigt. Die Pauschale beinhaltet auch die Inkonvenienzzulagen, die Pikettentschädigung, die Nacht- und Schichtzulagen.
+<sup>1</sup> Ein Wachauftrag von 17.15 Uhr bis 07.30 Uhr in den Bezirksgefängnissen wird pauschal mit CHF 225.– entschädigt. Die Pauschale beinhaltet auch die Inkonvenienzzulagen, die Pikettentschädigung, die Nacht- und Schichtzulagen.
 
 <sup>2</sup> Beauftragte zur Besuchsüberwachung in den Gefängnissen werden pauschal mit CHF 50.– pro Stunde entschädigt.
 
@@ -303,6 +303,12 @@ GS 38.0081
 | 14.05.2019 | 01.01.2019 | § 21 Abs. 3, Bst. a. | eingefügt | GS 2019.023 |
 | 14.05.2019 | 01.01.2019 | § 21 Abs. 3, Bst. b. | eingefügt | GS 2019.023 |
 | 26.11.2019 | 01.12.2019 | § 32a | aufgehoben | GS 2019.068 |
+| 10.03.2020 | 01.01.2020 | § 30 Abs. 1, Bst. h., 1. | geändert | GS 2020.021 |
+| 10.03.2020 | 01.01.2020 | § 30 Abs. 1, Bst. h., 3. | geändert | GS 2020.021 |
+| 10.03.2020 | 01.01.2020 | § 30 Abs. 1, Bst. i. | geändert | GS 2020.021 |
+| 10.03.2020 | 01.01.2020 | § 30 Abs. 1, Bst. j., 1. | geändert | GS 2020.021 |
+| 10.03.2020 | 01.01.2020 | § 30 Abs. 1, Bst. j., 2. | geändert | GS 2020.021 |
+| 10.03.2020 | 01.01.2020 | § 30 Abs. 1, Bst. k., 1. | geändert | GS 2020.021 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -313,6 +319,12 @@ GS 38.0081
 | § 21 Abs. 3, Bst. a. | 14.05.2019 | 01.01.2019 | eingefügt | GS 2019.023 |
 | § 21 Abs. 3, Bst. b. | 14.05.2019 | 01.01.2019 | eingefügt | GS 2019.023 |
 | § 27 | 04.06.2013 | 01.06.2013 | aufgehoben | GS 38.133 |
+| § 30 Abs. 1, Bst. h., 1. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
+| § 30 Abs. 1, Bst. h., 3. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
+| § 30 Abs. 1, Bst. i. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
+| § 30 Abs. 1, Bst. j., 1. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
+| § 30 Abs. 1, Bst. j., 2. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
+| § 30 Abs. 1, Bst. k., 1. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
 | § 32a | 03.12.2013 | 01.01.2014 | eingefügt | wg. GS 38.318 |
 | § 32a | 26.11.2019 | 01.12.2019 | aufgehoben | GS 2019.068 |
 
