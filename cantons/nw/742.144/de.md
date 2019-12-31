@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "742.144"
-title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2019 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
+title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2020 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/69255/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13543"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 742.144
 Regierungsratsbeschluss
 über die Festlegung der Referenztarife für das Jahr
-2019 für stationäre Behandlungen im Rahmen der
-obligatorischen Krankenpflegeversicherung
-vom 12. Februar 20191
+2020 für stationäre Behandlungen im Rahmen der
+obligatorischen Krankenpflege
+vom 3. März 20201
 
 Der R e g ier u ngs r a t v on N i d wa ld e n,
 gestützt auf Art. 41 des Bundesgesetzes vom 18. März 1994 über die
@@ -34,15 +34,15 @@ gilt eine Referenzbaserate in der Höhe von 9‘800 Franken (SwissDRG,
 CW 1.0).
 3 Für den Bereich der spezialisierten universitären Leistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von 10‘650 Franken
 (SwissDRG, CW 1.0).
-4 Für den Bereich der Erwachsenenpsychiatrie gilt eine Referenzbaserate in der Höhe von 660 Franken (TARPSY, CW 1.0).
+4 Für den Bereich der Erwachsenenpsychiatrie gilt eine Referenzbaserate in der Höhe von 640 Franken (TARPSY, CW 1.0).
 
-Stand: 1. März 2019
+Stand: 1. Juni 2020
 
 1
 
 742.144
-5 Für den Bereich der Kinder- und Jugendpsychiatrie gilt eine Referenzbaserate in der Höhe von 660 Franken (TARPSY, CW 1.0).
-6 Für die Bereiche der Rehabilitation gelten folgende pauschalen Referenztarife je Tag:
+5 Für den Bereich der Kinder- und Jugendpsychiatrie gilt eine Referenzbaserate in der Höhe von 640 Franken (TARPSY, CW 1.0).
+6 Für die Bereiche der Rehabilitation gelten folgende pauschale Referenztarife je Tag:
 1. Kardiovaskuläre Rehabilitation
 600 Franken
 2. Muskuloskelettale Rehabilitation
@@ -56,16 +56,16 @@ Stand: 1. März 2019
 6. Psychosomatisch-sozialmedizinische Rehabilitation 510 Franken
 
 3.
-Die Referenztarife gelten rückwirkend ab 1. Januar 2019.
+Die Referenztarife gelten rückwirkend ab 1. Januar 2020.
 4.
 1 Der Regierungsrat behält sich vor, bei wesentlichen Änderungen, insbesondere bei endgültig genehmigten oder festgesetzten Tarifen, die Referenztarife anzupassen.
 2 Die rückwirkende Geltendmachung allfälliger Tarifdifferenzen durch
 die Spitäler oder die Krankenversicherer und den Kanton bleibt vorbehalten.
 
 5.
-Der Regierungsratsbeschluss vom 20. Februar 2018 über die Festlegung
-der Höhe der Referenztarife für das Jahr 2018 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung4 wird
-aufgehoben.
+Der Regierungsratsbeschluss vom 12. Februar 2019 über die Festlegung
+der Referenztarife für das Jahr 2019 für stationäre Behandlungen im
+Rahmen der obligatorischen Krankenpflegeversicherung4 wird aufgehoben.
 6.
 1 Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Veröffentlichung beim Regierungsrat Einsprache erhoben werden (Art. 29
 Abs. 1 kKVG3).
@@ -78,14 +78,14 @@ Wirkung entzogen.
 _____________________
 1
 
-A 2019, 297
+A 2020, 554
 SR 832.10
 3
 NG 742.1
 4
-A 2018, 436
+A 2019, 297
 2
 
-Stand: 1. März 2019
+Stand: 1. Juni 2020
 
 3
