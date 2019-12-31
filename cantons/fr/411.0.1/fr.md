@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/25492/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/25493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
 
 411.0.1
 Loi sur la scolarité obligatoire (loi scolaire, LS)
-du 09.09.2014 (version entrée en vigueur le 01.08.2019)
+du 09.09.2014 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'Accord intercantonal du 14 juin 2007 sur l'harmonisation de la scolarité
@@ -329,7 +329,8 @@ La Direction fixe et publie les plans d'études ainsi que le nombre d'unités
 d'enseignement hebdomadaires attribué à chaque discipline, en se conformant
 aux plans d'études intercantonaux.
 2
-La Direction établit la liste des moyens d'enseignement reconnus.
+La Direction établit la liste des moyens d'enseignement reconnus et des
+fournitures scolaires.
 Art. 23
 Enseignement religieux confessionnel
 1
@@ -845,8 +846,7 @@ Scolarité obligatoire - L
 c)
 
 engager le personnel administratif et technique nécessaire au bon fonctionnement de l'établissement;
-d) procurer aux élèves et au corps enseignant le matériel et les fournitures
-scolaires nécessaires;
+d) procurer aux élèves et au corps enseignant le matériel scolaire nécessaire;
 e) créer et gérer une bibliothèque ou en permettre facilement et gratuitement l'accès aux élèves;
 f)
 approuver l'organisation de l'année scolaire;
@@ -981,8 +981,9 @@ Les communes supportent, sous déduction de la part de l'Etat fixée à l'articl
 67, tous les frais afférents à la création et au fonctionnement de l'école primaire.
 2
 En plus de sa participation fixée à l'article 67, l'Etat assume l'entier des frais
-de traitement des autorités scolaires et des charges y relatives ainsi que des
-moyens d'enseignement.
+de traitement des autorités scolaires et des charges y relatives ainsi que les
+frais des moyens d'enseignement reconnus et des fournitures scolaires, y
+compris leur gestion administrative.
 Art. 67
 
 Frais scolaires communs – Répartition entre les communes et
@@ -994,7 +995,9 @@ a) les frais de traitement du corps enseignant et les charges y relatives;
 b) les frais de traitement du personnel socio-éducatif et les charges y relatives;
 c) les frais des mesures liées à la prise de la retraite du corps enseignant et
 du personnel socio-éducatif avant l'âge limite;
-d) les indemnités de déplacement du corps enseignant et du personnel socio-éducatif itinérants;
+d)
+
+les indemnités de déplacement du corps enseignant et du personnel socio-éducatif itinérants;
 e) les frais de scolarisation des enfants de requérants ou requérantes
 d'asile, de requérants ou requérantes d'asile déboutés, de personnes
 frappées d'une décision de non-entrée en matière, d'étrangers ou d'étrangères admis provisoirement en Suisse et de personnes à protéger qui y
@@ -1038,8 +1041,9 @@ Les communes du cercle scolaire supportent, sous déduction de la part de
 l'Etat fixée à l'article 72, tous les frais afférents à la création et au fonctionnement de leur école du cycle d'orientation.
 2
 En plus de sa participation fixée à l'article 72, l'Etat assume l'entier des frais
-de traitement des autorités scolaires et des charges y relatives ainsi que des
-moyens d'enseignement.
+de traitement des autorités scolaires et des charges y relatives ainsi que les
+frais des moyens d'enseignement reconnus et des fournitures scolaires, y
+compris leur gestion administrative.
 Art. 72
 Frais répartis entre l'Etat et les communes – Répartition
 1
@@ -1053,7 +1057,6 @@ des frais de traitement du personnel des classes relais et des charges y
 relatives, des frais de location, d'équipement et de fonctionnement de
 ces classes ainsi que des frais de fournitures et d'activités scolaires;
 e) la participation éventuelle à la rémunération de l'enseignement religieux;
-
 22
 
 411.0.1
@@ -1514,6 +1517,10 @@ Elément touché
 27.03.2019
 27.03.2019
 27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
 
 Acte
 Art. 18
@@ -1527,8 +1534,12 @@ Art. 10 al. 4
 Art. 10 al. 5
 Art. 10 al. 6
 Art. 16 al. 2
+Art. 22 al. 2
 Art. 41 al. 4
+Art. 57 al. 2, d)
+Art. 66 al. 2
 Art. 67 al. 1, g)
+Art. 71 al. 2
 Art. 72 al. 1, d)
 Art. 72 al. 3
 Art. 81 al. 2
@@ -1549,8 +1560,12 @@ introduit
 introduit
 introduit
 modifié
+modifié
 introduit
+modifié
+modifié
 introduit
+modifié
 modifié
 introduit
 modifié
@@ -1571,8 +1586,12 @@ vigueur
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2020
 01.08.2019
+01.01.2020
+01.01.2020
 01.08.2019
+01.01.2020
 01.08.2019
 01.08.2019
 01.08.2019
@@ -1592,16 +1611,15 @@ vigueur
 01.08.2015
 01.08.2019
 01.08.2016
+01.01.2020
 01.07.2018
 01.08.2019
+01.01.2020
 01.07.2018
 01.07.2018
+01.01.2020
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.01.2019
+01.01.2020
 
 Source (ROF depuis 2002)
 
@@ -1611,6 +1629,10 @@ Source (ROF depuis 2002)
 2017_102
 2017_102
 2017_102
+2019_020
+2019_020
+2019_020
+2019_020
 2019_020
 2019_020
 2019_020
@@ -1636,16 +1658,15 @@ Art. 10 al. 6
 Art. 12
 Art. 16 al. 2
 Art. 18
+Art. 22 al. 2
 Art. 23 al. 2
 Art. 41 al. 4
+Art. 57 al. 2, d)
 Art. 57 al. 2bis
 Art. 63 al. 2
+Art. 66 al. 2
 Art. 67 al. 1, g)
-Art. 72 al. 1, d)
-Art. 72 al. 3
-Art. 81 al. 2
-Art. 81 al. 3
-Art. 104a
+Art. 71 al. 2
 
 Type de
 modification
@@ -1659,8 +1680,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
 modifié
 introduit
 modifié
@@ -1668,6 +1687,7 @@ introduit
 modifié
 modifié
 introduit
+modifié
 
 Adoption
 09.09.2014
@@ -1679,13 +1699,12 @@ Adoption
 13.03.2015
 27.03.2019
 09.09.2014
-17.11.2017
 27.03.2019
 17.11.2017
+27.03.2019
+27.03.2019
 17.11.2017
-27.03.2019
-27.03.2019
-27.03.2019
+17.11.2017
 27.03.2019
 27.03.2019
 27.03.2019
@@ -1701,11 +1720,52 @@ Adoption
 2014_068a
 2019_020
 2014_068
+2019_020
 2017_102
+2019_020
 2019_020
 2017_102
 2017_102
 2019_020
+2019_020
+2019_020
+
+411.0.1
+
+Scolarité obligatoire - L
+Elément touché
+Art. 72 al. 1, d)
+Art. 72 al. 3
+Art. 81 al. 2
+Art. 81 al. 3
+Art. 104a
+
+Type de
+modification
+modifié
+introduit
+modifié
+modifié
+introduit
+
+Adoption
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+
+33
+
+Entrée en
+vigueur
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.01.2019
+
+Source (ROF depuis 2002)
 2019_020
 2019_020
 2019_020
