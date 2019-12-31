@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/58268/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/58269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Verbilligung von Prämien der
 Krankenversicherung
 (Prämienverbilligungsverordnung)
-vom 12. Dezember 1995 (Stand 1. Januar 2019)
+vom 12. Dezember 1995 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2, 6, 7 Absatz 3, 17 Absatz 3 und 20 Absätze 2 und 4 des Prämienverbilligungsgesetzes vom 24. Januar 19951,
@@ -44,9 +44,9 @@ Nr. 866a
 2 Anspruch auf Prämienverbilligung *
 § 2*
 
-Genereller Anspruch für das Jahr 2019 *
-Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2019, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2019 mindestens 10 Prozent. Für jeden Franken des massgebenden
-Einkommens steigt er um 0,00020 Prozentpunkte an. *
+Genereller Anspruch für das Jahr 2020 *
+Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2020, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2020 mindestens 10 Prozent. Für jeden Franken des massgebenden
+Einkommens steigt er um 0,00015 Prozentpunkte an. *
 a. * …
 b. * …
 2
@@ -60,30 +60,34 @@ b. * …
 § 2a *
 
 Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene
-für das Jahr 2019 *
+für das Jahr 2020 *
 1
 Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr
-leben, haben für das Jahr 2019 Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des
+leben, haben für das Jahr 2020 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des
 Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn
-von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 78 154 Franken nicht übersteigt. *
+von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2020 *
+a. * bei Eltern
+Fr. 76496.–
+b. * bei einem Elternteil
+Fr. 61197.–
 2
-
 Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für
-das Jahr 2019 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen
+das Jahr 2020 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen
 gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage
 gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006 2 begründet.
-Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der Anspruch auf eine hälftige Verbilligung der Prämien zudem nur, wenn
-das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 78 154 Franken nicht übersteigt. *
+Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder
+einem unterhaltspflichtigen Elternteil wohnen, besteht der Anspruch auf eine hälftige
+Verbilligung der anrechenbaren Prämien für das Jahr 2020 zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2020 *
+a. * bei Eltern
+Fr. 76496.–
+b. * bei einem Elternteil
+Fr. 61197.–
 2bis
-
-Personen, die für das Jahr 2019 kein Gesuch um Verbilligung der Prämien für Kinder
-und junge Erwachsene in Ausbildung gestellt haben, können dies bis Ende Oktober 2019
-nachholen. *
+…*
 2ter
 
-Das Sozialversicherungszentrum des Kantons Luzern prüft die abgewiesenen Gesuche und die neu eingereichten Gesuche um Verbilligung von Prämien für Kinder und
-junge Erwachsene in Ausbildung für das Jahr 2019 gestützt auf die Einkommensgrenze
-gemäss den Absätzen 1 und 2. Allfällige geschuldete Beträge sind den Krankenversicherern auszuzahlen. *
+…*
+
 2
 
 SR 836.2
@@ -109,30 +113,30 @@ Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 f
 § 3*
 
 Anrechenbare Prämien
-Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2019 gelten in
+Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2020 gelten in
 den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: *
 a.
 Prämienregion 1:
 1. * Erwachsene
-4488.–
+4500.–
 2. * junge Erwachsene
-3528.–
+3420.–
 3. * Kinder
 1056.–
 b.
 Prämienregion 2:
 1. * Erwachsene
-4128.–
+4140.–
 2. * junge Erwachsene
-3180.–
+3120.–
 3. * Kinder
 972.–
 c.
 Prämienregion 3:
 1. * Erwachsene
-3960.–
+3984.–
 2. * junge Erwachsene
-3036.–
+3000.–
 3. * Kinder
 936.–
 2
@@ -372,28 +376,33 @@ Titel geändert
 
 §2
 §2
+§2
 § 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
 
 19.12.2017
 20.11.2018
+19.11.2019
 15.12.2015
 07.02.2017
 12.09.2017
 
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2016
 01.01.2017
 01.01.2017
 
 Titel geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
 
+§ 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1, a.
@@ -405,6 +414,7 @@ geändert
 
 19.12.2017
 20.11.2018
+19.11.2019
 07.02.2017
 19.12.2017
 07.02.2017
@@ -414,6 +424,7 @@ geändert
 
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2017
 01.01.2018
 01.01.2017
@@ -421,6 +432,7 @@ geändert
 01.01.2017
 01.01.2017
 
+geändert
 geändert
 geändert
 eingefügt
@@ -464,24 +476,28 @@ Titel geändert
 
 § 2a
 § 2a
+§ 2a
 § 2a Abs. 1
 § 2a Abs. 1
 § 2a Abs. 1
 
 19.12.2017
 20.11.2018
+19.11.2019
 15.12.2015
 07.02.2017
 12.09.2017
 
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2016
 01.01.2017
 01.01.2017
 
 Titel geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -489,6 +505,9 @@ geändert
 § 2a Abs. 1
 § 2a Abs. 1
 § 2a Abs. 1
+§ 2a Abs. 1
+§ 2a Abs. 1, a.
+§ 2a Abs. 1, b.
 § 2a Abs. 2
 § 2a Abs. 2
 § 2a Abs. 2
@@ -496,6 +515,9 @@ geändert
 19.12.2017
 20.11.2018
 05.02.2019
+19.11.2019
+19.11.2019
+19.11.2019
 15.12.2015
 07.02.2017
 12.09.2017
@@ -503,6 +525,9 @@ geändert
 01.01.2018
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2016
 01.01.2017
 01.01.2017
@@ -511,38 +536,128 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 
 § 2a Abs. 2
 § 2a Abs. 2
 § 2a Abs. 2
+§ 2a Abs. 2
+§ 2a Abs. 2, a.
+§ 2a Abs. 2, b.
+§ 2a Abs. 2bis
 § 2a Abs. 2bis
 § 2a Abs. 2ter
-§ 2a Abs. 3
-§ 2a Abs. 3
+§ 2a Abs. 2ter
 
 19.12.2017
 20.11.2018
 05.02.2019
+19.11.2019
+19.11.2019
+19.11.2019
 05.02.2019
+19.11.2019
 05.02.2019
-07.02.2017
-12.09.2017
+19.11.2019
 
 01.01.2018
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2019
+01.01.2020
 01.01.2019
-01.01.2017
-01.01.2017
+01.01.2020
 
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+
+Fundstelle G
+K 1995 3554 | G 1995 502
+G 2013 276
+G 2002 142
+G 2006 358
+G 2014 416
+K 2017 393 | G 2017-016
+K 2017 2559 | G 2017093
+G 2017-118
+G 2018-074
+G 2019-055
+G 2015 373
+K 2017 393 | G 2017-016
+K 2017 2559 | G 2017093
+G 2017-118
+G 2018-074
+G 2019-055
+K 2017 393 | G 2017-016
+G 2017-118
+K 2017 393 | G 2017-016
+G 2017-118
+K 2017 393 | G 2017-016
+K 2017 2559 | G 2017093
+K 2017 393 | G 2017-016
+K 2017 2559 | G 2017093
+G 2017-118
+G 2014 416
+K 2017 393 | G 2017-016
+K 2017 2559 | G 2017093
+G 2017-118
+G 2018-074
+G 2019-055
+G 2015 373
+K 2017 393 | G 2017-016
+K 2017 2559 | G 2017093
+G 2017-118
+G 2018-074
+G 2019-007
+G 2019-055
+G 2019-055
+G 2019-055
+G 2015 373
+K 2017 393 | G 2017-016
+K 2017 2559 | G 2017093
+G 2017-118
+G 2018-074
+G 2019-007
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-007
+G 2019-055
+G 2019-007
+G 2019-055
+
+8
+
+Nr. 866a
+
+Element
+§ 2a Abs. 3
+§ 2a Abs. 3
+
+Beschlussdatum
+07.02.2017
+12.09.2017
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+
+Änderung
 eingefügt
 aufgehoben
 
@@ -563,80 +678,7 @@ geändert
 §3
 § 3 Abs. 1
 § 3 Abs. 1
-
-19.12.2017
-28.11.2006
-17.11.2009
-09.12.2014
-15.12.2015
-
-01.01.2018
-01.01.2007
-01.01.2010
-01.01.2015
-01.01.2016
-
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-
-Fundstelle G
-K 1995 3554 | G 1995 502
-G 2013 276
-G 2002 142
-G 2006 358
-G 2014 416
-K 2017 393 | G 2017-016
-K 2017 2559 | G 2017093
-G 2017-118
-G 2018-074
-G 2015 373
-K 2017 393 | G 2017-016
-K 2017 2559 | G 2017093
-G 2017-118
-G 2018-074
-K 2017 393 | G 2017-016
-G 2017-118
-K 2017 393 | G 2017-016
-G 2017-118
-K 2017 393 | G 2017-016
-K 2017 2559 | G 2017093
-K 2017 393 | G 2017-016
-K 2017 2559 | G 2017093
-G 2017-118
-G 2014 416
-K 2017 393 | G 2017-016
-K 2017 2559 | G 2017093
-G 2017-118
-G 2018-074
-G 2015 373
-K 2017 393 | G 2017-016
-K 2017 2559 | G 2017093
-G 2017-118
-G 2018-074
-G 2019-007
-G 2015 373
-K 2017 393 | G 2017-016
-K 2017 2559 | G 2017093
-G 2017-118
-G 2018-074
-G 2019-007
-G 2019-007
-G 2019-007
-K 2017 393 | G 2017-016
-K 2017 2559 | G 2017093
-K 2017 393 | G 2017-016
-K 2017 2559 | G 2017093
-G 2017-118
-G 2006 358
-G 2009 382
-G 2014 416
-G 2015 373
-
-8
-Element
+§ 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 1
@@ -644,6 +686,8 @@ Element
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 2.
 § 3 Abs. 1, a., 2.
 § 3 Abs. 1, a., 2.
 § 3 Abs. 1, a., 2.
@@ -656,6 +700,8 @@ Element
 § 3 Abs. 1, b., 1.
 § 3 Abs. 1, b., 1.
 § 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 2.
 § 3 Abs. 1, b., 2.
 § 3 Abs. 1, b., 2.
 § 3 Abs. 1, b., 2.
@@ -668,6 +714,8 @@ Element
 § 3 Abs. 1, c., 1.
 § 3 Abs. 1, c., 1.
 § 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 2.
@@ -684,30 +732,26 @@ Element
 § 4 Abs. 3
 §5
 § 5 Abs. 1
-§ 5 Abs. 2
-§ 5 Abs. 2
-§6
-§ 6 Abs. 1
-§ 6 Abs. 1
-§ 6 Abs. 2
-§ 6 Abs. 2
-§ 6 Abs. 2
-§ 6 Abs. 3
-§ 6a
-§ 6a Abs. 4
-§ 6b
-§ 6c
-Titel 4
-§ 6d
-§ 6d Abs. 1
-§ 6d Abs. 2
-§ 6e
 
-Nr. 866a
-Beschlussdatum
+19.12.2017
+28.11.2006
+17.11.2009
+09.12.2014
+15.12.2015
 15.11.2016
 07.11.2017
 20.11.2018
+19.11.2019
+15.12.2015
+15.11.2016
+07.11.2017
+20.11.2018
+19.11.2019
+15.12.2015
+15.11.2016
+07.11.2017
+20.11.2018
+19.11.2019
 15.12.2015
 15.11.2016
 07.11.2017
@@ -716,6 +760,12 @@ Beschlussdatum
 15.11.2016
 07.11.2017
 20.11.2018
+19.11.2019
+15.12.2015
+15.11.2016
+07.11.2017
+20.11.2018
+19.11.2019
 15.12.2015
 15.11.2016
 07.11.2017
@@ -724,22 +774,12 @@ Beschlussdatum
 15.11.2016
 07.11.2017
 20.11.2018
+19.11.2019
 15.12.2015
 15.11.2016
 07.11.2017
 20.11.2018
-15.12.2015
-15.11.2016
-07.11.2017
-20.11.2018
-15.12.2015
-15.11.2016
-07.11.2017
-20.11.2018
-15.12.2015
-15.11.2016
-07.11.2017
-20.11.2018
+19.11.2019
 15.12.2015
 15.11.2016
 07.11.2017
@@ -752,93 +792,79 @@ Beschlussdatum
 20.11.2018
 19.11.1996
 12.12.2000
-12.12.2000
-20.11.2018
-10.12.1996
-17.11.2009
-15.11.2016
-11.06.2013
-15.11.2016
-20.11.2018
-18.11.1997
-14.05.2002
-11.06.2013
-11.06.2013
-11.06.2013
-11.06.2013
-11.06.2013
-20.11.2018
-20.11.2018
-11.06.2013
 
-Inkrafttreten
-01.01.2017
 01.01.2018
-01.01.2019
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.07.2013
-01.07.2013
-01.01.2001
-01.07.2013
-01.01.2019
-01.01.2019
-01.01.1997
-01.01.2001
-01.01.2001
-01.01.2019
-01.01.1997
+01.01.2007
 01.01.2010
+01.01.2015
+01.01.2016
 01.01.2017
-01.07.2013
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2016
 01.01.2017
+01.01.2018
 01.01.2019
-01.01.1998
-01.06.2002
+01.01.2020
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
 01.07.2013
 01.07.2013
-01.07.2013
-01.07.2013
+01.01.2001
 01.07.2013
 01.01.2019
 01.01.2019
-01.07.2013
+01.01.1997
+01.01.2001
 
-Änderung
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -886,29 +912,31 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
 
 Fundstelle G
+K 2017 393 | G 2017-016
+K 2017 2559 | G 2017093
+K 2017 393 | G 2017-016
+K 2017 2559 | G 2017093
+G 2017-118
+G 2006 358
+G 2009 382
+G 2014 416
+G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
+G 2019-055
+G 2015 373
+G 2016-52
+G 2017-099
+G 2018-074
+G 2019-055
+G 2015 373
+G 2016-52
+G 2017-099
+G 2018-074
+G 2019-055
 G 2015 373
 G 2016-52
 G 2017-099
@@ -917,6 +945,12 @@ G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
+G 2019-055
+G 2015 373
+G 2016-52
+G 2017-099
+G 2018-074
+G 2019-055
 G 2015 373
 G 2016-52
 G 2017-099
@@ -925,22 +959,12 @@ G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
+G 2019-055
 G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
-G 2015 373
-G 2016-52
-G 2017-099
-G 2018-074
-G 2015 373
-G 2016-52
-G 2017-099
-G 2018-074
-G 2015 373
-G 2016-52
-G 2017-099
-G 2018-074
+G 2019-055
 G 2015 373
 G 2016-52
 G 2017-099
@@ -953,6 +977,106 @@ G 2018-089
 G 2018-089
 G 1996 301
 G 2000 430
+
+Nr. 866a
+Element
+§ 5 Abs. 2
+§ 5 Abs. 2
+§6
+§ 6 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 2
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6a
+§ 6a Abs. 4
+§ 6b
+§ 6c
+Titel 4
+§ 6d
+§ 6d Abs. 1
+§ 6d Abs. 2
+§ 6e
+§ 6e Abs. 1
+§7
+§ 7a
+§ 7a Abs. 1
+
+9
+Beschlussdatum
+12.12.2000
+20.11.2018
+10.12.1996
+17.11.2009
+15.11.2016
+11.06.2013
+15.11.2016
+20.11.2018
+18.11.1997
+14.05.2002
+11.06.2013
+11.06.2013
+11.06.2013
+11.06.2013
+11.06.2013
+20.11.2018
+20.11.2018
+11.06.2013
+20.11.2018
+09.12.2008
+18.11.1997
+20.11.2018
+
+Inkrafttreten
+01.01.2001
+01.01.2019
+01.01.1997
+01.01.2010
+01.01.2017
+01.07.2013
+01.01.2017
+01.01.2019
+01.01.1998
+01.06.2002
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.01.2019
+01.01.2019
+01.07.2013
+01.01.2019
+01.01.2009
+01.01.1998
+01.01.2019
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+
+Fundstelle G
 G 2000 430
 G 2018-089
 G 1996 364
@@ -971,34 +1095,6 @@ G 2013 276
 G 2018-089
 G 2018-089
 G 2013 276
-
-Nr. 866a
-Element
-§ 6e Abs. 1
-§7
-§ 7a
-§ 7a Abs. 1
-
-9
-Beschlussdatum
-20.11.2018
-09.12.2008
-18.11.1997
-20.11.2018
-
-Inkrafttreten
-01.01.2019
-01.01.2009
-01.01.1998
-01.01.2019
-
-Änderung
-geändert
-geändert
-eingefügt
-geändert
-
-Fundstelle G
 G 2018-089
 G 2008 470
 G 1997 413
@@ -1659,24 +1755,114 @@ Beschlussdatum
 05.02.2019
 05.02.2019
 05.02.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
 
 Nr. 866a
 Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 2a Abs. 2
 § 2a Abs. 2bis
 § 2a Abs. 2ter
+§2
+§ 2 Abs. 1
+§ 2a
+§ 2a Abs. 1
+§ 2a Abs. 1, a.
+§ 2a Abs. 1, b.
+§ 2a Abs. 2
+§ 2a Abs. 2, a.
+§ 2a Abs. 2, b.
+§ 2a Abs. 2bis
+§ 2a Abs. 2ter
+§ 3 Abs. 1
+§ 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 2.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 2.
 
 Änderung
 geändert
 eingefügt
 eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2019-007
 G 2019-007
 G 2019-007
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
+G 2019-055
