@@ -5,361 +5,204 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/890"
 title: "Verordnung vom 4. Dezember 2015 über die Lärmsanierung der Eisenbahnen (VLE)"
 short: "VLE"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/890/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-890-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/890/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2015-890-20200101-de-xml-7.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Lärmsanierung der Eisenbahnen
-
 742.144.1
+
+Verordnung<br>über die Lärmsanierung der Eisenbahnen
 
 (VLE)
-vom 4. Dezember 2015 (Stand am 1. Januar 2016)
+
+vom 4. Dezember 2015 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4 Absätze 2–5, 7 Absatz 4, 7a Absatz 2 und 11
-des Bundesgesetzes vom 24. März 20001 über die Lärmsanierung der Eisenbahnen
-(BGLE)
-sowie die Artikel 12, 16 Absatz 2 und 39 Absätze 1 und 1bis des
-Umweltschutzgesetzes vom 7. Oktober 19832 (USG),
+
+gestützt auf die Artikel 4 Absätze 2–5, 7 Absatz 4, 7*a* Absatz 2 und 11<br>des Bundesgesetzes vom 24. März 2000[^1] <br>über die Lärmsanierung der Eisenbahnen (BGLE) <br>sowie die Artikel 12, 16 Absatz 2 und 39 Absätze 1 und 1<sup>bis</sup> <br>des Umweltschutzgesetzes vom 7. Oktober 1983[^2] (USG),
+
 verordnet:
 
-Art. 1
-
-Gegenstand
+###### Art. 1 Gegenstand
 
 Diese Verordnung regelt:
-a.
 
-die Emissionsbegrenzungen für Güterwagen (Art. 4 Abs. 2 und 3 BGLE);
+- a. die Emissionsbegrenzungen für Güterwagen (Art. 4 Abs. 2 und 3 BGLE);
+- b. die ergänzenden Massnahmen an der Fahrbahn und auf dem Ausbreitungsweg des Schalls (Art. 7*a* BGLE) an ortsfesten Eisenbahnanlagen, die vor dem 1. Januar 1985 rechtskräftig bewilligt worden sind;
+- c. die Investitionsförderung sowie die Ressortforschung (Art. 10*a* BGLE).
 
-b.
+###### Art. 2 Verhältnis zur Lärmschutz-Verordnung
 
-die ergänzenden Massnahmen an der Fahrbahn und auf dem Ausbreitungsweg des Schalls (Art. 7a BGLE) an ortsfesten Eisenbahnanlagen, die vor
-dem 1. Januar 1985 rechtskräftig bewilligt worden sind;
+<sup>1</sup> Soweit diese Verordnung keine abweichenden Bestimmungen enthält, gilt die Lärmschutz-Verordnung vom 15. Dezember 1986[^3] (LSV).
 
-c.
+<sup>2</sup> Änderungen im Betrieb oder an der Infrastruktur ortsfester Eisenbahnanlagen, die nicht zu einer Überschreitung der nach Artikel 37*a* Absatz 1 LSV festgelegten zulässigen Immissionen führen, gelten nicht als wesentliche Änderungen im Sinne von Artikel 8 Absätze 2 und 3 LSV.
 
-die Investitionsförderung sowie die Ressortforschung (Art. 10a BGLE).
+###### Art. 3 Emissionskataster
 
-Art. 2
+<sup>1</sup> Das Bundesamt für Verkehr (BAV) führt einen Emissionskataster zur Kontrolle, ob die nach Artikel 37*a* Absatz 1 LSV[^4] festgelegten zulässigen Immissionen nicht überschritten werden.
 
-Verhältnis zur Lärmschutz-Verordnung
+<sup>2</sup>
 
-1 Soweit
+Der Emissionskataster umfasst für jeden Streckenabschnitt des Eisenbahnnetzes:
 
-diese Verordnung keine abweichenden Bestimmungen enthält, gilt die
-Lärmschutz-Verordnung vom 15. Dezember 19863 (LSV).
+- a. den Beurteilungs-Emissionspegel (Lr,e) wie er für die Festlegung der zulässigen Immissionen verwendet worden ist;
+- b. die Emissionen des tatsächlichen Betriebs.
 
-2 Änderungen im Betrieb oder an der Infrastruktur ortsfester Eisenbahnanlagen, die
+<sup>3</sup> Die Infrastrukturbetreiberinnen ermitteln die Emissionen des tatsächlichen Betriebs periodisch und stellen die Daten dem BAV zu.
 
-nicht zu einer Überschreitung der nach Artikel 37a Absatz 1 LSV festgelegten
-zulässigen Immissionen führen, gelten nicht als wesentliche Änderungen im Sinne
-von Artikel 8 Absätze 2 und 3 LSV.
-Art. 3
+<sup>4</sup> Der Emissionskataster ist öffentlich.
 
-Emissionskataster
+###### Art. 4 Emissionsgrenzwert für Güterwagen
 
-1 Das Bundesamt für Verkehr (BAV) führt einen Emissionskataster zur Kontrolle,
+<sup>1</sup> Auf dem Schweizer Normalspurnetz verkehrende Güterwagen müssen den Emissionsgrenzwert für das Vorbeifahrgeräusch gemäss der Verordnung (EU) Nr. 1304/2014[^5] einhalten. Bei Güterwagen mit Verbundstoff-Bremssohlen wird ohne Prüfung davon ausgegangen, dass sie diese Anforderung erfüllen.
 
-ob die nach Artikel 37a Absatz 1 LSV4 festgelegten zulässigen Immissionen nicht
-überschritten werden.
+<sup>2</sup> Der Emissionsgrenzwert gilt nicht für Spezialfahrzeuge mit geringer Laufleistung und historische Fahrzeuge.
 
-AS 2015 5691
-1
-SR 742.144
-2
-SR 814.01
-3
-SR 814.41
-4
-SR 814.41
+<sup>3</sup> Überschreitungen des Emissionsgrenzwerts nach Absatz 1 werden mit Busse nach Artikel 61 Absatz 1 Buchstabe a USG bestraft.
 
-1
+###### Art. 5 Wirtschaftlichkeit ergänzender Massnahmen
 
-742.144.1
+<sup>1</sup> Die Wirtschaftlichkeit ergänzender Massnahmen ergibt sich aus dem Verhältnis zwischen den Kosten der Massnahmen und dem Nutzen für die von Überschreitungen der Immissionsgrenzwerte betroffene Bevölkerung.
 
-Eisenbahnen
+<sup>2</sup> Die Berechnung der Kosten, die Ermittlung des Nutzens und die Beurteilung der Wirtschaftlichkeit werden in Anhang 1 geregelt.
 
-2 Der Emissionskataster umfasst für jeden Streckenabschnitt des Eisenbahnnetzes:
+###### Art. 6 Dringlichkeit ergänzender Massnahmen
 
-a.
+<sup>1</sup> Die Dringlichkeit ergänzender Massnahmen ergibt sich insbesondere aus dem Ausmass der Überschreitung der Immissionsgrenzwerte und der Anzahl hiervon betroffener Personen.
 
-den Beurteilungs-Emissionspegel (Lr,e) wie er für die Festlegung der zulässigen Immissionen verwendet worden ist;
+<sup>2</sup> Das BAV legt die Dringlichkeit der Realisierung ergänzender Massnahmen nach Anhörung des Bundesamtes für Umwelt (BAFU) streckenweise fest. Es berücksichtigt dabei die Entwicklung der Emissionen bis 2025.
 
-b.
+###### Art. 7 Überwachung der Schienenrauheit
 
-die Emissionen des tatsächlichen Betriebs.
+<sup>1</sup> Die Infrastrukturbetreiberinnen müssen die Schienenrauheit ihrer Anlagen überwachen. Das BAV kann sie für die Überwachung mit Pauschalbeiträgen entschädigen.
 
-3 Die Infrastrukturbetreiberinnen ermitteln die Emissionen des tatsächlichen Betriebs
+<sup>2</sup> Werden in dicht besiedelten Gebieten die massgebenden Immissionsgrenzwerte überschritten, so muss die Infrastrukturbetreiberin ab 1. Januar 2020 die mittlere Schienenrauheit gewährleisten; diese berechnet sich nach Anhang 2.
 
-periodisch und stellen die Daten dem BAV zu.
-4 Der Emissionskataster ist öffentlich.
+<sup>3</sup> Das BAV kann höhere Anforderungen an die Schienenrauheit stellen.
 
-Art. 45
-Art. 5
+###### Art. 8 Beiträge für ergänzende Massnahmen
 
-Wirtschaftlichkeit ergänzender Massnahmen
+<sup>1</sup> Die Beiträge für ergänzende Massnahmen bemessen sich nach den Kosten für die Projektierung und Realisierung der vom BAV im Rahmen der Plangenehmigung bewilligten ergänzenden Massnahmen.
 
-1 Die Wirtschaftlichkeit ergänzender Massnahmen ergibt sich aus dem Verhältnis
+<sup>2</sup> Die Kosten für den Unterhalt und die Erneuerung der sanierten Teile der Anlagen gehen zulasten der Infrastrukturbetreiberin.
 
-zwischen den Kosten der Massnahmen und dem Nutzen für die von Überschreitungen der Immissionsgrenzwerte betroffene Bevölkerung.
-2 Die Berechnung der Kosten, die Ermittlung des Nutzens und die Beurteilung der
+<sup>3</sup> Das Plangenehmigungsgesuch der Infrastrukturbetreiberin gilt als Beitragsgesuch nach Artikel 11 Absatz 1 des Subventionsgesetzes vom 5. Oktober 1990[^6]. Die rechtskräftige Plangenehmigung gilt als Beitragszusicherung. Die Höhe des Beitrags wird anhand des Bauprojekts festgelegt.
 
-Wirtschaftlichkeit werden in Anhang 1 geregelt.
-Art. 6
+<sup>4</sup> Das BAV kann Pauschalbeiträge festlegen.
 
-Dringlichkeit ergänzender Massnahmen
+###### Art. 9 Investitionsförderung
 
-1 Die
+<sup>1</sup>
 
-Dringlichkeit ergänzender Massnahmen ergibt sich insbesondere aus dem
-Ausmass der Überschreitung der Immissionsgrenzwerte und der Anzahl hiervon
-betroffener Personen.
+Finanzhilfen nach Artikel 10*a* Absatz 1 BGLE werden gewährt, wenn nachgewiesen wird, dass:
 
-2 Das BAV legt die Dringlichkeit der Realisierung ergänzender Massnahmen nach
+- a. der Emissionsgrenzwert nach Artikel 4 um mindestens 4 dB(A) unterschritten wird;
+- b. die Laufleistung der Güterwagen in der Schweiz mindestens 5000 km beträgt;
+- c. die Investitionskosten pro Drehgestell grundsätzlich maximal 200 Prozent, bei Kleinserien maximal 260 Prozent der Investitionskosten eines konventionellen Drehgestells betragen.
 
-Anhörung des Bundesamtes für Umwelt (BAFU) streckenweise fest. Es berücksichtigt dabei die Entwicklung der Emissionen bis 2025.
-Art. 7
+<sup>2</sup> Die Höhe der Finanzhilfen richtet sich nach der Lärmverminderung und dem Beitrag an die Innovation im Schienengüterverkehr, namentlich bezüglich Energie und Sicherheit. Die Finanzhilfe beträgt im Jahr 2016 maximal 70 Prozent der Differenz zu den Investitionskosten eines konventionellen Drehgestells. Sie wird in den folgenden zwei Jahren schrittweise auf maximal 50 Prozent der Kostendifferenz reduziert. Das BAFU legt die Kriterien im Einzelnen fest und regelt die Berechnung der Finanzhilfen.
 
-Überwachung der Schienenrauheit
+<sup>3</sup> Gesuche um Finanzhilfen können von Unternehmen mit Sitz in der Schweiz bis 31. Dezember 2025 beim BAFU eingereicht werden.
 
-1 Die Infrastrukturbetreiberinnen müssen die Schienenrauheit ihrer Anlagen überwa-
+<sup>4</sup> Das BAFU entscheidet über die Gesuche nach Anhörung des BAV.
 
-chen. Das BAV kann sie für die Überwachung mit Pauschalbeiträgen entschädigen.
-2 Werden in dicht besiedelten Gebieten die massgebenden Immissionsgrenzwerte
+###### Art. 10 Ressortforschung
 
-überschritten, so muss die Infrastrukturbetreiberin ab 1. Januar 2020 die mittlere
-Schienenrauheit gewährleisten; diese berechnet sich nach Anhang 2.
-3 Das BAV kann höhere Anforderungen an die Schienenrauheit stellen.
+<sup>1</sup> Der Bund kann Forschungs- und Entwicklungsvorhaben im Stadium der Entwicklung, Erprobung, Adaptierung oder Zulassung von emissionsbegrenzenden Massnahmen unterstützen oder in Auftrag geben.
 
-Art. 8
+<sup>2</sup> Das BAFU entscheidet über die Vorhaben nach Anhörung des BAV.
 
-Beiträge für ergänzende Massnahmen
+###### Art. 11 Anpassung an die Teuerung
 
-1 Die Beiträge für ergänzende Massnahmen bemessen sich nach den Kosten für die
+Das BAV bestimmt im Einvernehmen mit der Eidgenössischen Finanzverwaltung den Teuerungsindex für den Verpflichtungskredit zur Ausrichtung der Beiträge und Finanzhilfen.
 
-Projektierung und Realisierung der vom BAV im Rahmen der Plangenehmigung
-bewilligten ergänzenden Massnahmen.
-
-5
-
-2
-
-Tritt am 1. Jan. 2020 in Kraft.
-
-Lärmsanierung der Eisenbahnen. V
-
-742.144.1
-
-2 Die Kosten für den Unterhalt und die Erneuerung der sanierten Teile der Anlagen
-
-gehen zulasten der Infrastrukturbetreiberin.
-3 Das Plangenehmigungsgesuch der Infrastrukturbetreiberin gilt als Beitragsgesuch
-
-nach Artikel 11 Absatz 1 des Subventionsgesetzes vom 5. Oktober 19906. Die
-rechtskräftige Plangenehmigung gilt als Beitragszusicherung. Die Höhe des Beitrags
-wird anhand des Bauprojekts festgelegt.
-4 Das BAV kann Pauschalbeiträge festlegen.
-
-Art. 9
-
-Investitionsförderung
-
-1 Finanzhilfen nach Artikel 10a Absatz 1 BGLE werden gewährt, wenn nachgewie-
-
-sen wird, dass:
-a.
-
-der Emissionsgrenzwert nach Artikel 4 um mindestens 4 dB(A) unterschritten wird;
-
-b.
-
-die Laufleistung der Güterwagen in der Schweiz mindestens 5000 km beträgt;
-
-c.
-
-die Investitionskosten pro Drehgestell grundsätzlich maximal 200 Prozent,
-bei Kleinserien maximal 260 Prozent der Investitionskosten eines konventionellen Drehgestells betragen.
-
-2 Die
-
-Höhe der Finanzhilfen richtet sich nach der Lärmverminderung und dem
-Beitrag an die Innovation im Schienengüterverkehr, namentlich bezüglich Energie
-und Sicherheit. Die Finanzhilfe beträgt im Jahr 2016 maximal 70 Prozent der Differenz zu den Investitionskosten eines konventionellen Drehgestells. Sie wird in den
-folgenden zwei Jahren schrittweise auf maximal 50 Prozent der Kostendifferenz
-reduziert. Das BAFU legt die Kriterien im Einzelnen fest und regelt die Berechnung
-der Finanzhilfen.
-
-3 Gesuche um Finanzhilfen können von Unternehmen mit Sitz in der Schweiz bis
-
-31. Dezember 2025 beim BAFU eingereicht werden.
-4 Das BAFU entscheidet über die Gesuche nach Anhörung des BAV.
-
-Art. 10
-
-Ressortforschung
-
-1 Der Bund kann Forschungs- und Entwicklungsvorhaben im Stadium der Entwick-
-
-lung, Erprobung, Adaptierung oder Zulassung von emissionsbegrenzenden Massnahmen unterstützen oder in Auftrag geben.
-2 Das BAFU entscheidet über die Vorhaben nach Anhörung des BAV.
-
-Art. 11
-
-Anpassung an die Teuerung
-
-Das BAV bestimmt im Einvernehmen mit der Eidgenössischen Finanzverwaltung
-den Teuerungsindex für den Verpflichtungskredit zur Ausrichtung der Beiträge und
-Finanzhilfen.
-6
-
-SR 616.1
-
-3
-
-742.144.1
-Art. 12
-
-Eisenbahnen
-
-Überwachung der Lärmentwicklung
+###### Art. 12 Überwachung der Lärmentwicklung
 
 Das BAV führt Erhebungen über die Entwicklung des Eisenbahnlärms durch.
-Art. 13
 
-Information der Öffentlichkeit
+###### Art. 13 Information der Öffentlichkeit
 
-1 Das BAV sorgt für die Information der Öffentlichkeit über die Lärmsanierung und
+<sup>1</sup> Das BAV sorgt für die Information der Öffentlichkeit über die Lärmsanierung und Lärmentwicklung der Eisenbahnen.
 
-Lärmentwicklung der Eisenbahnen.
-2 Nach Absprache mit dem BAV sorgen die Eisenbahnunternehmen für die Informa-
+<sup>2</sup> Nach Absprache mit dem BAV sorgen die Eisenbahnunternehmen für die Information der Öffentlichkeit über die Umsetzung ergänzender Massnahmen nach Artikel 7*a* BGLE.
 
-tion der Öffentlichkeit über die Umsetzung ergänzender Massnahmen nach Artikel 7a BGLE.
-Art. 14
+###### Art. 14 Aufhebung eines anderen Erlasses
 
-Aufhebung eines anderen Erlasses
+Die Verordnung vom 14. November 2001[^7] über die Lärmsanierung der Eisenbahnen wird aufgehoben.
 
-Die Verordnung vom 14. November 20017 über die Lärmsanierung der Eisenbahnen
-wird aufgehoben.
-Art. 15
+###### Art. 15 Änderung eines anderen Erlasses
 
-Änderung eines anderen Erlasses
+…[^8]
 
-…8
-Art. 16
+###### Art. 16 Übergangsbestimmung
 
-Übergangsbestimmung
+Für Lärmsanierungsmassnahmen, die vor dem Inkrafttreten dieser Verordnung erstinstanzlich genehmigt worden sind, gilt das bisherige Recht.
 
-Für Lärmsanierungsmassnahmen, die vor dem Inkrafttreten dieser Verordnung
-erstinstanzlich genehmigt worden sind, gilt das bisherige Recht.
-Art. 17
+###### Art. 17 Inkrafttreten und Geltungsdauer
 
-Inkrafttreten und Geltungsdauer
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2016 in Kraft.
 
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2016 in Kraft.
-2 Artikel 4 tritt am 1. Januar 2020 in Kraft.
-3 Die Verordnung gilt bis zum 31. Dezember 2028.
+<sup>2</sup> Artikel 4 tritt am 1. Januar 2020 in Kraft.
 
-7
-8
+<sup>3</sup> Die Verordnung gilt bis zum 31. Dezember 2028.
 
-4
-
-[AS 2001 2990, 2005 1053]
-Die Änderung kann unter AS 2015 5691 konsultiert werden.
-
-Lärmsanierung der Eisenbahnen. V
-
-742.144.1
 Anhang 1
+
 (Art. 5 Abs. 2)
 
-Verhältnismässigkeit ergänzender Massnahmen
-1
+# Verhältnismässigkeit ergänzender Massnahmen
 
-Grundsatz
+## 1 Grundsatz
 
 Die Wirtschaftlichkeit ergänzender Massnahmen wird auf dem gesamten Normalspurnetz nach einheitlichen Kriterien beurteilt.
 
-2
-2.1
+## 2 Kosten und Nutzen
 
-Kosten und Nutzen
-Berechnung der Jahreskosten
+### 2.1 Berechnung der Jahreskosten
 
-Bei der Berechnung der Jahreskosten sind die erwartete Nutzungsdauer (Abschreibungen), ein über die gesamte Sanierungsdauer einheitlicher Ansatz der Kapitalkosten (Verzinsung) sowie allfällige Unterhaltskosten zu berücksichtigen. Die Kostenannahmen sind durch die Infrastrukturbetreiberin im Antrag zur Plangenehmigung
-darzulegen.
+Bei der Berechnung der Jahreskosten sind die erwartete Nutzungsdauer (Abschreibungen), ein über die gesamte Sanierungsdauer einheitlicher Ansatz der Kapitalkosten (Verzinsung) sowie allfällige Unterhaltskosten zu berücksichtigen. Die Kostenannahmen sind durch die Infrastrukturbetreiberin im Antrag zur Plangenehmigung darzulegen.
 
-2.2
+### 2.2 Ermittlung des Nutzens
 
-Ermittlung des Nutzens
+1. Der Nutzen einer ergänzenden Lärmsanierungsmassnahme errechnet sich aus der ungewichteten Differenz der Lärmbelastung mit und ohne diese Massnahme, multipliziert mit der Anzahl betroffener Personen.
 
-1. Der Nutzen einer ergänzenden Lärmsanierungsmassnahme errechnet sich aus der
-ungewichteten Differenz der Lärmbelastung mit und ohne diese Massnahme, multipliziert mit der Anzahl betroffener Personen.
-2. In die Ermittlung des Nutzens werden nur die von einer Grenzwertüberschreitung
-betroffenen, vor dem 1. Januar 1985 rechtskräftig bewilligten Gebäude und die vor
-dem 1. Januar 1985 erschlossenen Parzellen einbezogen. Die Ermittlung des Nutzens erfolgt pro Geschoss.
-3. Die Bestimmung der lärmempfindlichen Räume (Art. 1 Abs. 2 LSV9) erfolgt
-grundsätzlich vor Ort.
-4. Die Ermittlung der Anzahl betroffener Personen für die Berechnung erfolgt vor
-Ort und in Abhängigkeit der Nutzung der lärmempfindlichen Räume:
+2. In die Ermittlung des Nutzens werden nur die von einer Grenzwertüberschreitung betroffenen, vor dem 1. Januar 1985 rechtskräftig bewilligten Gebäude und die vor dem 1. Januar 1985 erschlossenen Parzellen einbezogen. Die Ermittlung des Nutzens erfolgt pro Geschoss.
 
-9
+3. Die Bestimmung der lärmempfindlichen Räume (Art. 1 Abs. 2 LSV[^9]) erfolgt grundsätzlich vor Ort.
 
-a.
+4. Die Ermittlung der Anzahl betroffener Personen für die Berechnung erfolgt vor Ort und in Abhängigkeit der Nutzung der lärmempfindlichen Räume:
 
-Wohnen: Es gilt ein einheitlicher, pauschaler Ansatz von drei Personen pro
-Wohneinheit (Wohnung, Einfamilienhaus).
+- a. Wohnen: Es gilt ein einheitlicher, pauschaler Ansatz von drei Personen pro Wohneinheit (Wohnung, Einfamilienhaus).
+- b. Andere Nutzungen: Für Betriebsräume ohne erheblichen Betriebslärm, Büros, Restaurants, Schulen, öffentliche Gebäude usw. ist die aktuelle, mittlere Anzahl Personen pro Beurteilungszeitraum (tags und/oder nachts) einzusetzen, die sich in der Regel dauernd in den Räumen aufhalten (Mitarbeiter/innen, Schüler/innen usw.; jedoch ohne Gäste oder Besucher/innen). Bei Gästezimmern in Hotels ist von der üblichen Zimmerbelegung auszugehen.
+- c. Nicht überbaute, vor dem 1. Januar 1985 erschlossene Parzellen: Sofern keine konkreten Pläne vorliegen, ist die potenzielle Anzahl betroffener Personen aufgrund des Nutzungs- und Zonenplans abzuschätzen. Für Wohnnutzungen wird eine Person pro 30 m<sup>2</sup> Bruttogeschossfläche angenommen.
 
-b.
+### 2.3 Richtwerte für eine genügende Wirtschaftlichkeit
 
-Andere Nutzungen: Für Betriebsräume ohne erheblichen Betriebslärm, Büros, Restaurants, Schulen, öffentliche Gebäude usw. ist die aktuelle, mittlere
-Anzahl Personen pro Beurteilungszeitraum (tags und/oder nachts) einzusetzen, die sich in der Regel dauernd in den Räumen aufhalten (Mitarbeiter/innen, Schüler/innen usw.; jedoch ohne Gäste oder Besucher/innen). Bei
-Gästezimmern in Hotels ist von der üblichen Zimmerbelegung auszugehen.
+1. Als Richtwert für eine genügende Wirtschaftlichkeit ergänzender Massnahmen gilt:
 
-SR 814.41
+- Investitionskosten je ∑ (∆dB(A) × Personen): 3000 Franken (Preisstand Oktober 1998)
 
-5
+2. Bei Stahlbrücken ist die weitreichende Wahrnehmbarkeit und Störwirkung des Brückendröhnens besonders zu berücksichtigen.
 
-742.144.1
-c.
-
-2.3
-
-Eisenbahnen
-
-Nicht überbaute, vor dem 1. Januar 1985 erschlossene Parzellen: Sofern keine konkreten Pläne vorliegen, ist die potenzielle Anzahl betroffener Personen aufgrund des Nutzungs- und Zonenplans abzuschätzen. Für Wohnnutzungen wird eine Person pro 30 m2 Bruttogeschossfläche angenommen.
-
-Richtwerte für eine genügende Wirtschaftlichkeit
-
-1. Als Richtwert für eine genügende Wirtschaftlichkeit ergänzender Massnahmen
-gilt:
-Investitionskosten je ∑ (∆dB(A) × Personen): 3000 Franken (Preisstand
-Okt. 1998)
-2. Bei Stahlbrücken ist die weitreichende Wahrnehmbarkeit und Störwirkung des
-Brückendröhnens besonders zu berücksichtigen.
-
-6
-
-Lärmsanierung der Eisenbahnen. V
-
-742.144.1
 Anhang 2
+
 (Art. 7 Abs. 2)
 
-Mittlere Schienenrauheit
+# Mittlere Schienenrauheit
+
 Die mittlere Schienenrauheit berechnet sich nach folgender Formel:
-4 dB ≤ Lλ,CA ≤ 10 dB
-Dabei wird der Rauheitspegel Lλ,CA aus dem gemessenen Rauheitsspektrum R(λ),
-einem Korrekturspektrum Λ(λ), einem Kontaktfilter C(λ) und dem A-Bewertungspegel für Schalldrucksignale Abew(f(λ, v)) berechnet.
 
-7
+4 dB ≤ L<sub>λ,CA</sub> ≤ 10 dB
 
-742.144.1
+Dabei wird der Rauheitspegel L<sub>λ,CA</sub> aus dem gemessenen Rauheitsspektrum R(λ), einem Korrekturspektrum Λ(λ), einem Kontaktfilter C(λ) und dem A-Bewertungspegel für Schalldrucksignale A<sub>bew</sub>(f(λ, v)) berechnet.
 
-8
-
-Eisenbahnen
+[^1]: SR 742.144
+[^2]: SR 814.01
+[^3]: SR 814.41
+[^4]: SR 814.41
+[^5]: Verordnung (EU) Nr. 1304/2014 der Kommission vom 26. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems «Fahrzeuge – Lärm» sowie zur Änderung der Entscheidung 2008/232/EG und Aufhebung des Beschlusses 2011/229/EU, ABl. L 356 vom 12. Dezember 2014, S. 421.
+[^6]: SR 616.1
+[^7]: [AS 2001 2990, 2005 1053]
+[^8]: Die Änderung kann unter AS 2015 5691 konsultiert werden.
+[^9]: SR 814.41
