@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/119689/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/119692/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 1. 17 - 95
+1. 1. 20 - 107
 
 1
 
@@ -132,7 +132,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 1. 17 - 95
+1. 1. 20 - 107
 
 3
 
@@ -163,13 +163,13 @@ Existenzminimum
 
 § 17. 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
 der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) vom
-April 2005 (4. überarbeitete Ausgabe) in der ab 1. Januar 2017 geltenden Fassung*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.22
+April 2005 (4. überarbeitete Ausgabe) in der ab 1. Januar 2020 geltenden Fassung (einschliesslich der ab diesem Datum geltenden Teuerungsanpassung für den Grundbedarf für den Lebensunterhalt)*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.22
 2 Soweit in Abs. 1 nichts anderes geregelt wird, gelangt die in den
 SKOS-Richtlinien vorgesehene Teuerungsanpassung nicht zur Anwendung.
 3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung
 der SKOS-Richtlinien.
 
-* Bezugsquelle: Schweizerische Konferenz für Sozialhilfe, Monbijoustrasse 22,
+*Bezugsquelle: Schweizerische Konferenz für Sozialhilfe, Monbijoustrasse 22,
 Postfach, 3000 Bern 14. Einsicht in die Richtlinien unter www.skos.ch.
 
 4
@@ -218,7 +218,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 1. 17 - 95
+1. 1. 20 - 107
 
 5
 
@@ -310,7 +310,7 @@ zuständige Behörde geltend gemacht.
 die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
 Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
 Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
-1. 1. 17 - 95
+1. 1. 20 - 107
 
 7
 
@@ -403,7 +403,7 @@ c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. N
 d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
 1978.
 
-1. 1. 17 - 95
+1. 1. 20 - 107
 
 9
 
@@ -452,6 +452,10 @@ Verordnung zum Sozialhilfegesetz (SHV)
 (OS 71, 453)
 Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätestens ab dem 1. Mai 2017 an.
 
+Übergangsbestimmung zur Änderung vom 17. April 2019 (OS 74, 386)
+Die Gemeinden wenden die Teuerungsanpassung spätestens nach
+vier Monaten nach Inkrafttreten der Verordnungsänderung an.
+
 1
 
 OS 48, 255.
@@ -480,7 +484,19 @@ seit 1. Juli 2010.
 seit 1. Juli 2010.
 17 Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft
 seit 1. August 2011.
-18 Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In
+2
+
+1. 1. 20 - 107
+
+11
+
+851.11
+
+18
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
+Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In
 Kraft seit 1. Januar 2012.
 19 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886).
 In Kraft seit 1. Januar 2012.
@@ -488,10 +504,7 @@ In Kraft seit 1. Januar 2012.
 In Kraft seit 1. Januar 2013.
 21 Fassung gemäss RRB vom 4. Dezember 2012 (OS 68, 96; ABl 2012-12-14). In
 Kraft seit 1. April 2013.
-22 Fassung gemäss RRB vom 7. September 2016 (OS 71, 453; ABl 2016-09-16).
-In Kraft seit 1. Januar 2017.
-2
+22 Fassung gemäss RRB vom 17. April 2019 (OS 74, 386; ABl 2019-04-26). In Kraft
+seit 1. Januar 2020.
 
-1. 1. 17 - 95
-
-11
+12
