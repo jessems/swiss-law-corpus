@@ -3,437 +3,265 @@ jurisdiction: "NW"
 number: "867.11"
 title: "Vollzugsverordnung zum Gesetz über die Nidwaldner Sachversicherung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/180822/de"
+version: "2020-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/867.11/versions/670/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32101"
-format: "pdf"
+format: "lexwork"
 ---
 
 867.11
-Vollzugsverordnung
-zum Gesetz über die Nidwaldner Sachversicherung
+
+Vollzugsverordnung<br>zum Gesetz über die Nidwaldner Sachversicherung
+
 (Sachversicherungsverordnung, NSVV)
-vom 27. März 20181
 
-Der R e g ier u ngs r a t v on N i d wa ld e n ,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 67
-des Gesetzes vom 13. Dezember 2017 über die Nidwaldner Sachversicherung (Sachversicherungsgesetz, NSVG)2,
-bes c h l ies s t:
+vom 27.03.2018 (Stand 01.01.2020)
 
-I.
+Der Regierungsrat von Nidwalden,
 
-DIE NIDWALDNER SACHVERSICHERUNG
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 67 des Gesetzes vom 13. Dezember 2017 über die Nidwaldner Sachversicherung (Sachversicherungsgesetz, NSVG)[^1],
 
-§1
+beschliesst:
 
-Aktuarin oder Aktuar
-1. Anforderungen
+# 1 Die Nidwaldner Sachversicherung
 
-Die Aktuarin oder der Aktuar muss über den Titel „Aktuar SAV“ oder einen
-gleichwertigen Titel verfügen und einen guten Ruf geniessen.
-§2
+###### § 1 Aktuarin oder Aktuar 1. Anforderungen
 
-2. Aufgaben
+<sup>1</sup> Die Aktuarin oder der Aktuar muss über den Titel «Aktuar SAV» oder einen gleichwertigen Titel verfügen und einen guten Ruf geniessen.
 
-Die Aktuarin oder der Aktuar ist verantwortlich dafür, dass:
-die Solvabilitätsspanne richtig berechnet wird;
-ausreichend technische Rückstellungen gebildet werden;
-die Vermögenswerte entsprechend dem Gesichtspunkt der Sicherheit ausgewählt sind;
-4. sachgemässe Rechnungsgrundlagen verwendet werden.
-1
+###### § 2 2. Aufgaben
 
-1.
-2.
-3.
+<sup>1</sup> Die Aktuarin oder der Aktuar ist verantwortlich dafür, dass:
 
-2 Die Nidwaldner Sachversicherung (NSV) gewährt ihr oder ihm Zugang
-zu allen Geschäftsunterlagen.
-3 Stellt die Aktuarin oder der Aktuar Unregelmässigkeiten fest, informiert
-sie oder er unverzüglich den Verwaltungsrat der NSV.
+- 1. die Solvabilitätsspanne richtig berechnet wird;
+- 2. ausreichend technische Rückstellungen gebildet werden;
+- 3. die Vermögenswerte entsprechend dem Gesichtspunkt der Sicherheit ausgewählt sind;
+- 4. sachgemässe Rechnungsgrundlagen verwendet werden.
 
-Stand: 1. Juli 2018
+<sup>2</sup> Die Nidwaldner Sachversicherung (NSV) gewährt ihr oder ihm Zugang zu allen Geschäftsunterlagen.
 
-1
+<sup>3</sup> Stellt die Aktuarin oder der Aktuar Unregelmässigkeiten fest, informiert sie oder er unverzüglich den Verwaltungsrat der NSV.
 
-867.11
-§3
+###### § 3 3. Bericht
 
-Sachversicherungsverordnung, NSVV
+<sup>1</sup> Die Aktuarin oder der Aktuar erstellt jährlich einen Bericht an den Verwaltungsrat.
 
-3. Bericht
+<sup>2</sup> Der Bericht stellt den aktuellen Stand und mögliche Entwicklungen der NSV aus versicherungstechnischer Sicht dar. Er enthält alle notwendigen Informationen zu den Aufgaben gemäss § 2 Abs. 1.
 
-1 Die Aktuarin oder der Aktuar erstellt jährlich einen Bericht an den Verwaltungsrat.
-2 Der Bericht stellt den aktuellen Stand und mögliche Entwicklungen der
-NSV aus versicherungstechnischer Sicht dar. Er enthält alle notwendigen
-Informationen zu den Aufgaben gemäss § 2 Abs. 1.
+###### § 4 Revisionsstelle
 
-§4
+<sup>1</sup> Die Revisionsstelle muss ein als Revisionsexperte zugelassenes Revisionsunternehmen gemäss dem Bundesgesetz über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG)[^2] sein. \*
 
-Revisionsstelle
+<sup>2</sup> Sie nimmt eine ordentliche Revision vor.
 
-1 Die Revisionsstelle muss über eine Zulassung der Eidgenössischen
-Revisionsaufsichtsbehörde für die Prüfung nach der Finanzmarktaufsichtsgesetzgebung3 verfügen.
-2
+# 2 Gebäudeversicherung
 
-Sie nimmt eine ordentliche Revision vor.
+###### § 5 Ausnahmen vom Obligatorium
 
-II.
-§5
+<sup>1</sup> Vom Versicherungsobligatorium sind Gebäude ausgenommen, deren Neuwert Fr. 10'000.– nicht übersteigt.
 
-GEBÄUDEVERSICHERUNG
-Ausnahmen vom Obligatorium
+###### § 6 Ausschluss von der Versicherung
 
-Vom Versicherungsobligatorium sind Gebäude ausgenommen, deren
-Neuwert Fr. 10'000.- nicht übersteigt.
-§6
+<sup>1</sup> Bevor ein Gebäude von der Versicherung ausgeschlossen wird, hat die NSV die Eigentümerin oder den Eigentümer zu ermahnen, die Gefährdung binnen dreier Monate zu beheben.
 
-Ausschluss von der Versicherung
+<sup>2</sup> Liegen besondere Umstände vor, kann die NSV diese Frist erstrecken oder eine kürzere Frist ansetzen.
 
-1 Bevor ein Gebäude von der Versicherung ausgeschlossen wird, hat
-die NSV die Eigentümerin oder den Eigentümer zu ermahnen, die Gefährdung binnen dreier Monate zu beheben.
-2 Liegen besondere Umstände vor, kann die NSV diese Frist erstrecken
-oder eine kürzere Frist ansetzen.
-3 Der rechtsgültig gewordene Ausschluss ist dem Grundbuchamt mitzuteilen, welches die Grundpfandgläubiger zu orientieren hat.
+<sup>3</sup> Der rechtsgültig gewordene Ausschluss ist dem Grundbuchamt mitzuteilen, welches die Grundpfandgläubiger zu orientieren hat.
 
-§7
+###### § 7 Zeitwert oder feste Versicherungssumme
 
-Zeitwert oder feste Versicherungssumme
+<sup>1</sup> Wichtige Gründe im Sinne von Art. 19 NSVG[^3] für eine Versicherung zum Zeitwert oder eine feste Versicherungssumme liegen namentlich vor, wenn:
 
-Wichtige Gründe im Sinne von Art. 19 NSVG2 für eine Versicherung zum
-Zeitwert oder eine feste Versicherungssumme liegen namentlich vor,
-wenn:
-1. der Zeitwert des Gebäudes bei der Einschätzung weniger als
-50 Prozent des Neuwerts beträgt;
-2. das Gebäude sich in einem bau- oder feuerpolizeiwidrigen Zustand
-befindet oder mangelhaft unterhalten ist;
+- 1. der Zeitwert des Gebäudes bei der Einschätzung weniger als 50 Prozent des Neuwerts beträgt;
+- 2. das Gebäude sich in einem bau- oder feuerpolizeiwidrigen Zustand befindet oder mangelhaft unterhalten ist;
+- 3. das Gebäude besonders elementarschadengefährdet ist;
+- 4. die oder der Versicherte glaubhaft macht, dass das Gebäude oder Gebäudeteile nach einem Schadenfall nicht mehr wiederhergestellt würden;
+- 5. wenn das Gebäude oder Gebäudeteile Kunst-, Altertums-, Liebhaber oder andere ideelle Werte aufweisen.
 
-2
+###### § 8 Bauzeitversicherung
 
-Sachversicherungsverordnung, NSVV
+<sup>1</sup> Neubauten oder wertvermehrende Änderungen an bestehenden Bauten sind zum steigenden Bauwert zu versichern, wenn ihr Wert Fr. 10'000.– übersteigt.
 
-3.
-4.
+###### § 9 Abbruch- und Aufräumungskosten
 
-5.
+<sup>1</sup> Die Abbruchkosten sind die Kosten des Abbruchs von Gebäuderesten, welche bei der Schadenabschätzung als wertlos bezeichnet werden.
 
-§8
+<sup>2</sup> Die Aufräumungskosten beinhalten den Aufwand für die Aufräumung der Schadenstätte von Überresten versicherter Gebäude, deren Abfuhr bis zum nächsten geeigneten Ablagerungsort sowie für Ablagerungs- und Vernichtungskosten.
 
-867.11
+###### § 10 Verzinsung
 
-das Gebäude besonders elementarschadengefährdet ist;
-die oder der Versicherte glaubhaft macht, dass das Gebäude oder
-Gebäudeteile nach einem Schadenfall nicht mehr wiederhergestellt
-würden;
-wenn das Gebäude oder Gebäudeteile Kunst-, Altertums-, Liebhaber oder andere ideelle Werte aufweisen.
-Bauzeitversicherung
+<sup>1</sup> Der Mindestbetrag der Vorleistungen für deren Verzinsung gemäss Art. 25 NSVG[^4] beträgt Fr. 20'000.–.
 
-Neubauten oder wertvermehrende Änderungen an bestehenden Bauten
-sind zum steigenden Bauwert zu versichern, wenn ihr Wert Fr. 10'000.übersteigt.
-§9
+###### § 11 Auszahlung 1. Zeitpunkt
 
-Abbruch- und Aufräumungskosten
+<sup>1</sup> Bei Wiederherstellung wird die Entschädigung ausbezahlt, wenn der Schaden behoben und der Kostennachweis erbracht ist.
 
-1 Die Abbruchkosten sind die Kosten des Abbruchs von Gebäuderesten,
-welche bei der Schadenabschätzung als wertlos bezeichnet werden.
-2 Die Aufräumungskosten beinhalten den Aufwand für die Aufräumung
-der Schadenstätte von Überresten versicherter Gebäude, deren Abfuhr
-bis zum nächsten geeigneten Ablagerungsort sowie für Ablagerungs- und
-Vernichtungskosten.
+<sup>2</sup> Bei einer Versicherung zum Zeitwert oder bei einer festen Versicherungssumme erfolgt die Auszahlung, wenn der Nachweis erbracht ist, dass die Instandstellungskosten mindestens diesen Wert beziehungsweise die Summe erreichen.
 
-§ 10
+<sup>3</sup> Bei grossen Schäden sind nach dem Baufortschritt Teilzahlungen zu leisten, sofern die Entschädigungspflicht der NSV unbestritten ist.
 
-Verzinsung
+<sup>4</sup> Bei Nichtwiederherstellung erfolgt die Zahlung frühestens, wenn der Schadenplatz geräumt ist.
 
-Der Mindestbetrag der Vorleistungen für deren Verzinsung gemäss
-Art. 25 NSVG2 beträgt Fr. 20'000.-.
-§ 11
+###### § 12 2. Zahlungsempfänger
 
-Auszahlung
-1. Zeitpunkt
+<sup>1</sup> Die Auszahlung erfolgt an die Versicherte oder den Versicherten, sofern das Gebäude nicht verpfändet ist oder wenn die Pfandgläubiger im Rahmen der Pfandhaft in die Auszahlung einwilligen. Die oder der Versicherte hat der Anstalt einen Grundbuchauszug über die Pfandrechte vorzulegen.
 
-1 Bei Wiederherstellung wird die Entschädigung ausbezahlt, wenn der
-Schaden behoben und der Kostennachweis erbracht ist.
-2 Bei einer Versicherung zum Zeitwert oder bei einer festen Versicherungssumme erfolgt die Auszahlung, wenn der Nachweis erbracht ist,
-dass die Instandstellungskosten mindestens diesen Wert beziehungsweise die Summe erreichen.
-3 Bei grossen Schäden sind nach dem Baufortschritt Teilzahlungen zu
-leisten, sofern die Entschädigungspflicht der NSV unbestritten ist.
-4 Bei Nichtwiederherstellung erfolgt die Zahlung frühestens, wenn der
-Schadenplatz geräumt ist.
+<sup>2</sup> Die NSV kann in Absprache mit der oder dem Versicherten die Baurechnungen den Leistungserbringern direkt vergüten. Eine Einwilligung der Pfandgläubiger ist nicht erforderlich.
 
-Stand: 1. Juli 2018
+<sup>3</sup> Die Auszahlung erfolgt an das Grundbuchamt zur Ablösung der Pfandrechte, wenn die Eigentümerin oder der Eigentümer eines Gebäudes dieses nicht wieder aufbauen will.
 
-3
+<sup>4</sup> Das Grundbuchamt nimmt die erforderlichen Löschungen vor und zahlt den Rest der oder dem Versicherten aus, unter Mitteilung an die NSV. Die Pfandgläubiger sind verpflichtet, die Rückzahlung ohne Rücksicht auf vertragliche Kündigungsfristen anzunehmen.
 
-867.11
-§ 12
+# 3 Mobiliarversicherung
 
-Sachversicherungsverordnung, NSVV
+###### § 13 Ausnahmen vom Obligatorium
 
-2. Zahlungsempfänger
+<sup>1</sup> Dem Obligatorium nicht unterstellt sind Gegenstände von künstlerischem beziehungsweise kulturellem Wert, wenn dieser je Einzelobjekt Fr. 10'000.– übersteigt.
 
-1 Die Auszahlung erfolgt an die Versicherte oder den Versicherten, sofern das Gebäude nicht verpfändet ist oder wenn die Pfandgläubiger im
-Rahmen der Pfandhaft in die Auszahlung einwilligen. Die oder der Versicherte hat der Anstalt einen Grundbuchauszug über die Pfandrechte vorzulegen.
-2 Die NSV kann in Absprache mit der oder dem Versicherten die Baurechnungen den Leistungserbringern direkt vergüten. Eine Einwilligung
-der Pfandgläubiger ist nicht erforderlich.
-3 Die Auszahlung erfolgt an das Grundbuchamt zur Ablösung der Pfandrechte, wenn die Eigentümerin oder der Eigentümer eines Gebäudes dieses nicht wieder aufbauen will.
-4 Das Grundbuchamt nimmt die erforderlichen Löschungen vor und
-zahlt den Rest der oder dem Versicherten aus, unter Mitteilung an die
-NSV. Die Pfandgläubiger sind verpflichtet, die Rückzahlung ohne Rücksicht auf vertragliche Kündigungsfristen anzunehmen.
+<sup>2</sup> Als Warenlager im Freien im Sinne von Art. 27 Abs. 2 Ziff. 7 NSVG[^5] gilt auch der Inhalt von ober- und unterirdischen Behältern aller Art, sofern die Behälter nicht in einem Gebäude integriert sind.
 
-III.
+<sup>3</sup> Unter den Begriff Nutzvieh fallen jene Tiere, die zu Erwerbszwecken für die Milch-, Fleisch- oder Eierproduktion gehalten werden.
 
-MOBILIARVERSICHERUNG
+###### § 14 Ausnahmen von der Neuwertversicherung
 
-§ 13
+<sup>1</sup> Die NSV kann bewegliche Sachen aus wichtigen Gründen zum Zeitwert versichern oder hierfür eine feste Versicherungssumme vereinbaren.
 
-Ausnahmen vom Obligatorium
+<sup>2</sup> Solche Gründe liegen namentlich vor:
 
-1 Dem Obligatorium nicht unterstellt sind Gegenstände von künstlerischem beziehungsweise kulturellem Wert, wenn dieser je Einzelobjekt
-Fr. 10'000.- übersteigt.
+- 1. bei Gegenständen mit ideellem Wert;
+- 2. bei technischen Einrichtungen nach Erreichen der Lebensdauer;
+- 3. sofern bei den Privatversicherern die Zeitwertversicherung üblich ist;
+- 4. wenn der Neuwert aus anderen Gründen keine befriedigende Versicherungsgrundlage abgeben würde.
 
-2
-2 Als Warenlager im Freien im Sinne von Art. 27 Abs. 2 Ziff. 7 NSVG
-gilt auch der Inhalt von ober- und unterirdischen Behältern aller Art, sofern die Behälter nicht in einem Gebäude integriert sind.
-3 Unter den Begriff Nutzvieh fallen jene Tiere, die zu Erwerbszwecken
-für die Milch-, Fleisch- oder Eierproduktion gehalten werden.
+###### § 15 Auszahlung
 
-§ 14
+<sup>1</sup> Die Auszahlung der Schadenvergütung erfolgt, sobald der Entschädigungsbetrag rechtsgültig festgesetzt ist.
 
-Ausnahmen von der Neuwertversicherung
+<sup>2</sup> Die Auszahlung erfolgt an die Versicherte oder den Versicherten, sofern der NSV nicht ein Pfandrecht oder eine Abtretung schriftlich mitgeteilt wurde.
 
-1 Die NSV kann bewegliche Sachen aus wichtigen Gründen zum Zeitwert versichern oder hierfür eine feste Versicherungssumme vereinbaren.
-2
+# 4 Gemeinsame Bestimmungen
 
-1.
-2.
+###### § 16 Versicherte Elementargefahren 1. Sturm
 
-4
+<sup>1</sup> Das Vorliegen eines Sturms wird vermutet, wenn in der Umgebung des versicherten Objekts an einer Mehrzahl von ordnungsgemäss erstellten und unterhaltenen Gebäuden insbesondere Dächer ganz oder zum Teil abgedeckt oder gesunde Bäume erheblich beschädigt werden.
 
-Solche Gründe liegen namentlich vor:
-bei Gegenständen mit ideellem Wert;
-bei technischen Einrichtungen nach Erreichen der Lebensdauer;
+<sup>2</sup> Ist das Kollektivschadenbild nicht in der in Abs. 1 verlangten Intensität gegeben, kann die NSV den Schaden vergüten, wenn bezüglich des versicherten Objekts die Windgeschwindigkeit von mindestens 63 km/h im 10-Minuten-Mittel oder mehrere Böenspitzen von mindestens 100 km/h gemessen wurden.
 
-Sachversicherungsverordnung, NSVV
+<sup>3</sup> Liegt aus umgebungsbedingten Gründen kein Schadenbild gemäss Abs. 1 vor und können Messwerte gemäss Abs. 2 nicht auf das versicherte Objekt angewendet werden, kann die NSV den Schaden vergüten, wenn aufgrund des Schadenbilds am versicherten Objekt von einem Sturm im Sinne von Abs. 1 ausgegangen werden muss.
 
-3.
-4.
+###### § 17 2. Hagel
 
-§ 15
+<sup>1</sup> Hagel ist ein wetterbedingter Niederschlag in Form von Eiskörnern, der an einem versicherten Objekt einen Schaden durch direkte oder indirekte Einwirkung verursacht.
 
-867.11
+<sup>2</sup> Nicht gedeckt sind:
 
-sofern bei den Privatversicherern die Zeitwertversicherung üblich ist;
-wenn der Neuwert aus anderen Gründen keine befriedigende Versicherungsgrundlage abgeben würde.
-Auszahlung
+- 1. die Beschädigung von ständig der Witterung ausgesetzten Bauteilen und Gegenständen, die aufgrund ihrer Beschaffenheit oder alterungsbedingt einen Widerstand gegenüber Hagelkörnern von weniger als einem Zentimeter Durchmesser aufweisen (HW < 1);
+- 2. Hagelschäden an nicht hagelgeschützten Kunststoffbahnen für die Abdichtung und Isolation wie Flachdachabdeckungen.
 
-1 Die Auszahlung der Schadenvergütung erfolgt, sobald der Entschädigungsbetrag rechtsgültig festgesetzt ist.
-2 Die Auszahlung erfolgt an die Versicherte oder den Versicherten, sofern der NSV nicht ein Pfandrecht oder eine Abtretung schriftlich mitgeteilt
-wurde.
+<sup>3</sup> Volle Versicherungsdeckung besteht für Bauteile mit einem Widerstand gegenüber Hagelkörnern von bis zu drei Zentimetern Durchmesser (HW 3).
 
-IV.
-§ 16
+###### § 18 3. Hochwasser, Überschwemmungen
 
-GEMEINSAME BESTIMMUNGEN
-Versicherte Elementargefahren
-1. Sturm
+<sup>1</sup> Hochwasser ist ein deutlich über dem langjährigen Mittelwert oder über den festgelegten Pegeln oder Abflussmengen liegender Wasserstand oder ‑abfluss in einem stehenden oder fliessenden Gewässer, der durch Niederschläge oder Schmelzwasser ausgelöst wurde.
 
-1 Das Vorliegen eines Sturms wird vermutet, wenn in der Umgebung des
-versicherten Objekts an einer Mehrzahl von ordnungsgemäss erstellten
-und unterhaltenen Gebäuden insbesondere Dächer ganz oder zum Teil
-abgedeckt oder gesunde Bäume erheblich beschädigt werden.
-2 Ist das Kollektivschadenbild nicht in der in Abs. 1 verlangten Intensität
-gegeben, kann die NSV den Schaden vergüten, wenn bezüglich des versicherten Objekts die Windgeschwindigkeit von mindestens 63 km/h im
-10-Minuten-Mittel oder mehrere Böenspitzen von mindestens 100 km/h
-gemessen wurden.
-3 Liegt aus umgebungsbedingten Gründen kein Schadenbild gemäss
-Abs. 1 vor und können Messwerte gemäss Abs. 2 nicht auf das versicherte Objekt angewendet werden, kann die NSV den Schaden vergüten,
-wenn aufgrund des Schadenbilds am versicherten Objekt von einem
-Sturm im Sinne von Abs. 1 ausgegangen werden muss.
+<sup>2</sup> Überschwemmung ist die vorübergehende Bedeckung einer Landfläche mit Wasser, die direkt durch Niederschläge oder Schmelzwasser oder durch Hochwasser gemäss Abs. 1 ausgelöst wurde.
 
-§ 17
+<sup>3</sup> Unter Grundwasser wird alles Wasser verstanden, das sich unter der Erdoberfläche befindet, unabhängig davon, ob es sich um Wasser des Grundwasserstroms, um Hang- oder Sickerwasser handelt.
 
-2. Hagel
+<sup>4</sup> Nicht gedeckt sind:
 
-1 Hagel ist ein wetterbedingter Niederschlag in Form von Eiskörnern, der
-an einem versicherten Objekt einen Schaden durch direkte oder indirekte
-Einwirkung verursacht.
+- 1. \* Hochwasserschäden in Räumen, die Öffnungen unterhalb einer Hochwasserstandskote des Vierwaldstättersees von 434.5 m über Meer aufweisen;
+- 2. Schäden an Gebäudeteilen, die ständig in einem stehenden oder fliessenden Gewässer stehen.
 
-Stand: 1. Juli 2018
+###### § 19 4. Lawinen
 
-5
+<sup>1</sup> Eine Lawine liegt vor, wenn natürlich angesammelte Schnee- oder Eismassen plötzlich und unaufhaltsam ins Rutschen geraten und an einem versicherten Objekt durch die Massen selbst oder durch den sie begleitenden Luftdruck Schaden entsteht.
 
-867.11
+###### § 20 5. Schneerutsch
 
-Sachversicherungsverordnung, NSVV
+<sup>1</sup> Schneerutsch ist das unvermittelte beschleunigte Abgleiten einer sich natürlich angesammelten Schnee- oder Eismasse im freien Gelände.
 
-Nicht gedeckt sind:
-die Beschädigung von ständig der Witterung ausgesetzten Bauteilen
-und Gegenständen, die aufgrund ihrer Beschaffenheit oder alterungsbedingt einen Widerstand gegenüber Hagelkörnern von weniger als einem Zentimeter Durchmesser aufweisen (HW < 1);
-2. Hagelschäden an nicht hagelgeschützten Kunststoffbahnen für die
-Abdichtung und Isolation wie Flachdachabdeckungen.
-2
+<sup>2</sup> Schäden, die auf das Abrutschen von Schnee oder Eis von Gebäudedächern zurückzuführen sind, gelten nicht als versicherte Schneerutschschäden.
 
-1.
+###### § 21 6. Schneedruck
 
-3 Volle Versicherungsdeckung besteht für Bauteile mit einem Widerstand gegenüber Hagelkörnern von bis zu drei Zentimetern Durchmesser
-(HW 3).
+<sup>1</sup> Schneedruck ist die Einwirkung des Gewichts einer ruhenden Schnee- oder Eismasse, die sich natürlich angesammelt hat.
 
-§ 18
+<sup>2</sup> Nicht gedeckt sind:
 
-3. Hochwasser, Überschwemmungen
+- 1. Schäden, die nur Ziegel, anderes Bedachungsmaterial, Dachrinnen oder Wasserabfallrohre betreffen;
+- 2. Schäden an Gebäuden, deren Tragwerkkonstruktion nicht die nach den Regeln der Baukunde erforderliche Widerstandskraft gegenüber Schneedruck aufweist.
 
-1 Hochwasser ist ein deutlich über dem langjährigen Mittelwert oder
-über den festgelegten Pegeln oder Abflussmengen liegender Wasserstand oder -abfluss in einem stehenden oder fliessenden Gewässer, der
-durch Niederschläge oder Schmelzwasser ausgelöst wurde.
-2 Überschwemmung ist die vorübergehende Bedeckung einer Landfläche mit Wasser, die direkt durch Niederschläge oder Schmelzwasser oder durch Hochwasser gemäss Abs. 1 ausgelöst wurde.
-3 Unter Grundwasser wird alles Wasser verstanden, das sich unter der
-Erdoberfläche befindet, unabhängig davon, ob es sich um Wasser des
-Grundwasserstroms, um Hang- oder Sickerwasser handelt.
-4 Nicht gedeckt sind:
-1.7 Hochwasserschäden in Räumen, die Öffnungen unterhalb einer
-Hochwasserstandskote des Vierwaldstättersees von 434,5 m über
-Meer aufweisen;
-2. Schäden an Gebäudeteilen, die ständig in einem stehenden oder
-fliessenden Gewässer stehen.
+###### § 22 7. Felssturz, Steinschlag
 
-§ 19
+<sup>1</sup> Ein Felssturz oder Steinschlag liegt vor, wenn Gesteinsbrocken oder Fels- und Gesteinsmassen im Gelände auf natürliche Art und Weise abstürzen oder niedergehen.
 
-4. Lawinen
+<sup>2</sup> Nicht gedeckt sind Schäden infolge Felssturz und Steinschlag in Felsabbaugebieten und Steinbrüchen.
 
-Eine Lawine liegt vor, wenn natürlich angesammelte Schnee- oder Eismassen plötzlich und unaufhaltsam ins Rutschen geraten und an einem
-versicherten Objekt durch die Massen selbst oder durch den sie begleitenden Luftdruck Schaden entsteht.
+###### § 23 8. Erdrutsch, Erdfall
 
-6
+<sup>1</sup> Ein Erdrutsch liegt vor, wenn gewachsenes Erdreich auf natürliche Art und Weise unaufhaltsam ins Rutschen gerät.
 
-Sachversicherungsverordnung, NSVV
+<sup>2</sup> Ein Erdrutsch wird vermutet, wenn in der Umgebung des versicherten Objekts zum Zeitpunkt des Schadeneintritts namentlich weitere Gebäude beschädigt wurden, Risse und Brüche im Erdreich entstanden sind oder Bäume, Masten oder Zäune schräg gestellt wurden.
 
-§ 20
+<sup>3</sup> Erdfall liegt vor, wenn sich der Boden spontan in einer schnellen, vertikalen, oft trichterförmigen Bewegung auf natürliche Art und Weise absenkt.
 
-867.11
+###### § 24 Betriebs- und Bewirtschaftungsschäden
 
-5. Schneerutsch
+<sup>1</sup> Nicht gedeckt sind Betriebs- und Bewirtschaftungsschäden, mit denen erfahrungsgemäss gerechnet werden muss, wie Schäden bei Hoch- und Tiefbauten, Stollenbauten oder bei der Gewinnung von Steinen, Kies, Sand und Lehm.
 
-1 Schneerutsch ist das unvermittelte beschleunigte Abgleiten einer sich
-natürlich angesammelten Schnee- oder Eismasse im freien Gelände.
-2 Schäden, die auf das Abrutschen von Schnee oder Eis von Gebäudedächern zurückzuführen sind, gelten nicht als versicherte Schneerutschschäden.
+###### § 25 Elementarschadenverhütung 1. Schutzziel
 
-§ 21
+<sup>1</sup> Das versicherungsrechtliche Schutzziel der Elementarschadenverhütung richtet sich in erster Linie nach den Vorschriften der Planungs- und Baugesetzgebung[^6] über das Bauen in den Gefahrenzonen sowie den massgebenden Regeln der Baukunde.
 
-6. Schneedruck
+<sup>2</sup> Soweit für die versicherten Gefahren keine solche Baunormen bestehen, sind geeignete Massnahmen zu treffen, die das versicherte Objekt weitgehend vor drohenden Elementarschäden schützen.
 
-1 Schneedruck ist die Einwirkung des Gewichts einer ruhenden Schneeoder Eismasse, die sich natürlich angesammelt hat.
+###### § 26 2. verbindliche Normen und Richtlinien
 
-Nicht gedeckt sind:
-Schäden, die nur Ziegel, anderes Bedachungsmaterial, Dachrinnen
-oder Wasserabfallrohre betreffen;
-2. Schäden an Gebäuden, deren Tragwerkkonstruktion nicht die nach
-den Regeln der Baukunde erforderliche Widerstandskraft gegenüber
-Schneedruck aufweist.
-2
+<sup>1</sup> Für die Beurteilung der Eignung und Wirksamkeit sowie des Kosten-Nutzen-Verhältnisses von Präventionsmassnahmen sind die folgenden Wegleitungen der Vereinigung Kantonaler Feuerversicherungen[^7] verbindlich:
 
-1.
+- 1. Objektschutz gegen gravitative Naturgefahren;
+- 2. Objektschutz gegen meteorologische Naturgefahren.
 
-§ 22
+# 5 Prävention und Intervention
 
-7. Felssturz, Steinschlag
+###### § 27 Beiträge von Privatversicherungen
 
-1 Ein Felssturz oder Steinschlag liegt vor, wenn Gesteinsbrocken oder
-Fels- und Gesteinsmassen im Gelände auf natürliche Art und Weise abstürzen oder niedergehen.
-2 Nicht gedeckt sind Schäden infolge Felssturz und Steinschlag in Felsabbaugebieten und Steinbrüchen.
+<sup>1</sup> Der Präventions- und Interventionsbeitrag der Privatversicherer beträgt 0.05 Promille des versicherten Kapitals.
 
-§ 23
+# 6 Schlussbestimmungen
 
-8. Erdrutsch, Erdfall
+###### § 28 Änderung der Regierungsratsverordnung
 
-1 Ein Erdrutsch liegt vor, wenn gewachsenes Erdreich auf natürliche Art
-und Weise unaufhaltsam ins Rutschen gerät.
-2 Ein Erdrutsch wird vermutet, wenn in der Umgebung des versicherten
-Objekts zum Zeitpunkt des Schadeneintritts namentlich weitere Gebäude
-beschädigt wurden, Risse und Brüche im Erdreich entstanden sind oder
-Bäume, Masten oder Zäune schräg gestellt wurden.
-3 Erdfall liegt vor, wenn sich der Boden spontan in einer schnellen, vertikalen, oft trichterförmigen Bewegung auf natürliche Art und Weise absenkt.
+<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung, RRV)[^8] wird wie folgt geändert: …
 
-Stand: 1. Juli 2018
+###### § 29 Inkrafttreten
 
-7
-
-867.11
-§ 24
-
-Sachversicherungsverordnung, NSVV
-
-Betriebs- und Bewirtschaftungsschäden
-
-Nicht gedeckt sind Betriebs- und Bewirtschaftungsschäden, mit denen
-erfahrungsgemäss gerechnet werden muss, wie Schäden bei Hoch- und
-Tiefbauten, Stollenbauten oder bei der Gewinnung von Steinen, Kies,
-Sand und Lehm.
-§ 25
-
-Elementarschadenverhütung
-1. Schutzziel
-
-1 Das versicherungsrechtliche Schutzziel der Elementarschadenverhütung richtet sich in erster Linie nach den Vorschriften der Planungs- und
-Baugesetzgebung4 über das Bauen in den Gefahrenzonen sowie den
-massgebenden Regeln der Baukunde.
-2 Soweit für die versicherten Gefahren keine solche Baunormen bestehen, sind geeignete Massnahmen zu treffen, die das versicherte Objekt
-weitgehend vor drohenden Elementarschäden schützen.
-
-§ 26
-
-2. verbindliche Normen und Richtlinien
-
-Für die Beurteilung der Eignung und Wirksamkeit sowie des Kosten-Nutzen-Verhältnisses von Präventionsmassnahmen sind die folgenden
-Wegleitungen der Vereinigung Kantonaler Feuerversicherungen5 verbindlich:
-1. Objektschutz gegen gravitative Naturgefahren;
-2. Objektschutz gegen meteorologische Naturgefahren.
-
-V.
-§ 27
-
-PRÄVENTION UND INTERVENTION
-Beiträge von Privatversicherungen
-
-Der Präventions- und Interventionsbeitrag der Privatversicherer beträgt
-0,05 Promille des versicherten Kapitals.
-
-VI.
-§ 28
-
-SCHLUSSBESTIMMUNGEN
-Änderung der Regierungsratsverordnung
-
-Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über
-die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung, RRV)6 wird wie folgt geändert: …
-8
-
-Sachversicherungsverordnung, NSVV
-
-§ 29
-
-867.11
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 2018 in Kraft.
-_____________________
-1
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2018 in Kraft.
 
 A 2018, 631
-NG 867.1
-SR 956.1
-4
-NG 611.1
-5
-www.vkf.ch
-6
-NG 152.11
-7
-Fassung gemäss Regierungsratsbeschluss vom 22. Mai 2018, A 2018, 982; in Kraft seit
-1. Juli 2018
-2
-3
 
-Stand: 1. Juli 2018
+# Änderungstabelle - Nach Beschluss
 
-9
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.03.2018 | 01.07.2018 | Erlass | Erstfassung | A 2018, 631 |
+| 22.05.2018 | 01.07.2018 | § 18 Abs. 4, 1. | geändert | A 2018, 982 |
+| 29.10.2019 | 01.01.2020 | § 4 Abs. 1 | geändert | A 2019, 1896 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.03.2018 | 01.07.2018 | Erstfassung | A 2018, 631 |
+| § 4 Abs. 1 | 29.10.2019 | 01.01.2020 | geändert | A 2019, 1896 |
+| § 18 Abs. 4, 1. | 22.05.2018 | 01.07.2018 | geändert | A 2018, 982 |
+
+[^1]: NG 867.1
+[^2]: SR 221.203
+[^3]: NG 867.1
+[^4]: NG 867.1
+[^5]: NG 867.1
+[^6]: NG 611.1
+[^7]: www.vkf.ch
+[^8]: NG 152.11
