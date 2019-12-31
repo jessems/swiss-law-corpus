@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.312.51"
 title: "Verordnung über die Unterhalts-, Betriebs- und Verwaltungskosten von Grundstücken"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/109666/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/109670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20570"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Unterhalts-, Betriebs- und Verwaltungskosten von Grundstücken
 (VUBV)
-vom 12.11.1980 (Stand 01.01.2010)
+vom 12.11.1980 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 34 Absatz 2 des Gesetzes vom 29. Oktober 1944 über die
@@ -33,7 +33,7 @@ a
 b
 c
 d
-e
+e*
 
 f*
 
@@ -47,9 +47,9 @@ Unterhaltskosten für die Gemeinschaftsanlagen verwendet werden;
 der Gartenunterhalt (Pflege und Ersatz der Pflanzen, die das Jahr überdauern, Zaunreparaturen, Wegausbesserungen usw.), soweit es sich nicht
 um Privataufwand (Rasenmähen, Schneeräumen, Gartenreinigungs- und
 -räumungsarbeiten, Aufwand für Blumen- und Gemüsekulturen) handelt
-oder bei Fremdnutzung den Mietern dafür nicht gesondert Rechnung gestellt wird.
+oder bei Fremdnutzung den Mietern dafür nicht gesondert Rechnung gestellt wird;
 Investitionen, die zur rationellen Energieverwendung oder zur Nutzung erneuerbarer Energien beitragen. Diese Massnahmen beziehen sich auf
-den Ersatz von veralteten und die erstmalige Anbringung von neuen Bauteilen oder Installationen in bestehenden Gebäuden.
+den Ersatz von veralteten und die erstmalige Anbringung von neuen Bauteilen oder Installationen in bestehenden Gebäuden;
 
 Aufgehoben durch Steuergesetz vom 21. 5. 2000; BSG 661.11
 * Änderungstabellen am Schluss des Erlasses
@@ -64,7 +64,8 @@ g*
 die Kosten denkmalpflegerischer Arbeiten, die die steuerpflichtige Person
 aufgrund gesetzlicher Vorschriften im Einvernehmen mit den Behörden
 oder auf deren Anordnung hin vorgenommen hat, soweit diese Arbeiten
-nicht subventioniert sind.
+nicht subventioniert sind;
+h * die Rückbaukosten im Hinblick auf einen Ersatzneubau.
 2
 Nicht abziehbar sind insbesondere:
 a*
@@ -76,6 +77,57 @@ b
 Planungs- und Vermessungskosten, Handänderungs- und Pfandrechtsabgaben, Notariatsgebühren, Kosten für die Errichtung von Grundpfandschulden, Vermittlungsprovisionen sowie weitere Kosten, die mit dem Erwerb oder der Veräusserung von Grundstücken verbunden sind.
 3
 …*
+Art. 1a *
+Rückbaukosten im Hinblick auf einen Ersatzneubau
+1
+Als abziehbare Rückbaukosten im Hinblick auf den Ersatzneubau (Art. 1 Abs.
+1 Bst. h) gelten die Kosten der Demontage von Installationen, des Abbruchs
+des vorbestehenden Gebäudes sowie des Abtransports und der Entsorgung
+des Bauabfalls.
+2
+
+Nicht abziehbar sind insbesondere die Kosten von Altlastensanierungen des
+Bodens sowie von Geländeverschiebungen, Rodungen, Planierungsarbeiten
+und Aushubarbeiten im Hinblick auf den Ersatzneubau.
+3
+
+Die steuerpflichtige Person hat der zuständigen Steuerbehörde die abziehbaren Kosten, gegliedert nach Demontage-, Abbruch-, Abtransport- und Entsorgungskosten, in einer separaten Abrechnung auszuweisen.
+4
+
+Rückbaukosten sind nur insoweit abziehbar, als der Ersatzneubau durch dieselbe steuerpflichtige Person vorgenommen wird.
+5
+
+Als Ersatzneubau gilt ein Bau, der nach Abschluss des Rückbaus eines
+Wohngebäudes oder eines gemischt genutzten Gebäudes innert angemessener Frist auf dem gleichen Grundstück errichtet wird und eine gleichartige Nutzung aufweist.
+
+3
+
+661.312.51
+
+Art. 1b *
+Übertrag auf zwei nachfolgende Steuerperioden
+1
+Können die dem Energiesparen und dem Umweltschutz dienenden Investitionskosten oder die Rückbaukosten im Hinblick auf den Ersatzneubau im Jahr
+der angefallenen Aufwendungen nicht vollständig steuerlich berücksichtigt werden, so können die verbleibenden Kosten auf die folgende Steuerperiode übertragen werden.
+2
+
+Können die übertragenen Kosten auch in dieser Steuerperiode nicht vollständig steuerlich berücksichtigt werden, so können die verbleibenden Kosten auf
+die folgende Steuerperiode übertragen werden.
+3
+
+Der Übertrag erfolgt, sofern das Reineinkommen negativ ist.
+
+4
+
+Werden Kosten auf eine folgende Steuerperiode übertragen, so kann auch in
+dieser Steuerperiode kein Pauschalabzug geltend gemacht werden.
+5
+
+Erfolgt nach Vornahme des Ersatzneubaus ein Wohnsitzwechsel innerhalb
+der Schweiz oder eine Eigentumsübertragung der Liegenschaft, so behält die
+steuerpflichtige Person das Recht, die verbleibenden übertragbaren Kosten
+abzuziehen. Dies gilt auch bei Wegzug ins Ausland, wenn die Liegenschaft im
+Eigentum der steuerpflichtigen Person verbleibt.
 Art. 2
 Betrieb
 1
@@ -101,11 +153,13 @@ a
 
 die Prämien für Mobiliarversicherung;
 
-3
-
 661.312.51
-
 b
+
+c*
+d*
+
+4
 
 einmalige Grundeigentümerbeiträge, wie Strassen-, Trottoir-, Schwellen-,
 Werkleitungsbeiträge, Anschlussgebühren für Kanalisation, Abwasserreinigung (inkl. Abwasserfondsbeitrag), Wasser (inkl. Bereitstellungsgebühren und Löschbeiträge), Gas, Strom, Fernseh- und Gemeinschaftsantennen usw.;
@@ -113,9 +167,6 @@ Heizungs- und Warmwasseraufbereitungskosten, die mit dem Betrieb der
 Heizanlage oder der zentralen Warmwasseraufbereitungsanlage direkt
 zusammenhängen, insbesondere Energiekosten;
 Kehrichtsackgebühren und Wasserzins.
-
-c*
-d*
 
 Art. 3 *
 Verwaltung
@@ -147,9 +198,9 @@ Bei Grundstücken, die zum Geschäftsvermögen gehören, und bei Grundstücken d
 Nutzung können nur die tatsächlichen Kosten gemäss Absatz 2 Buchstabe a
 abgezogen werden. *
 
-661.312.51
+5
 
-4
+661.312.51
 
 2
 
@@ -195,9 +246,9 @@ der Liegenschaftssteuer bei der Veranlagung der direkten Staats- und Gemeindeste
 
 Entspricht dem bisherigen Absatz 3
 
-5
-
 661.312.51
+
+6
 
 Art. 9
 Aufhebung eines Erlasses
@@ -237,9 +288,9 @@ Im Namen des Regierungsrates
 Der Präsident: Favre
 Die Vizestaatsschreiberin: Etter
 
-661.312.51
+7
 
-6
+661.312.51
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -265,6 +316,12 @@ Beschluss
 28.01.2009
 28.01.2009
 28.10.2009
+04.09.2019
+04.09.2019
+04.09.2019
+04.09.2019
+04.09.2019
+04.09.2019
 
 Inkrafttreten
 01.01.1981
@@ -289,6 +346,12 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2010
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -313,6 +376,12 @@ Art. 6
 Art. 1 Abs. 3
 Art. 5a Abs. 1
 Art. 2 Abs. 2, c
+Art. 1 Abs. 1, e
+Art. 1 Abs. 1, f
+Art. 1 Abs. 1, g
+Art. 1 Abs. 1, h
+Art. 1a
+Art. 1b
 
 Änderung
 Erstfassung
@@ -337,6 +406,12 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 1980 d 270 | f 272
@@ -361,19 +436,31 @@ BAG-Fundstelle
 09-20
 09-20
 09-130
-
-7
+19-046
+19-046
+19-046
+19-046
+19-046
+19-046
 
 661.312.51
+
+8
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Ingress
+Art. 1 Abs. 1, e
+Art. 1 Abs. 1, f
 Art. 1 Abs. 1, f
 Art. 1 Abs. 1, g
+Art. 1 Abs. 1, g
+Art. 1 Abs. 1, h
 Art. 1 Abs. 2, a
 Art. 1 Abs. 3
+Art. 1a
+Art. 1b
 Art. 2 Abs. 1, b
 Art. 2 Abs. 2, c
 Art. 2 Abs. 2, d
@@ -394,10 +481,16 @@ Art. T2-1
 Beschluss
 12.11.1980
 19.10.1994
+04.09.2019
 19.10.1994
+04.09.2019
 18.10.2000
+04.09.2019
+04.09.2019
 18.10.2000
 28.01.2009
+04.09.2019
+04.09.2019
 19.10.1994
 28.10.2009
 10.10.1990
@@ -418,10 +511,16 @@ Beschluss
 Inkrafttreten
 01.01.1981
 01.01.1995
+01.01.2020
 01.01.1995
+01.01.2020
 01.01.2001
+01.01.2020
+01.01.2020
 01.01.2001
 01.01.2009
+01.01.2020
+01.01.2020
 01.01.1995
 01.01.2010
 01.01.1991
@@ -442,10 +541,16 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 aufgehoben
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -466,10 +571,16 @@ eingefügt
 BAG-Fundstelle
 1980 d 270 | f 272
 94-110
+19-046
 94-110
+19-046
 00-95
+19-046
+19-046
 00-95
 09-20
+19-046
+19-046
 94-110
 09-130
 1990 d 444 | f 460
