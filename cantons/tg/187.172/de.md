@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.172"
 title: "Verordnung des Kirchenrates zur Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/184597/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18529"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung des Kirchenrates zur Verordnung der
 Evangelischen Synode des Kantons Thurgau über
 Leistungen der Landeskirche zu Gunsten von
 finanzschwachen Kirchgemeinden
-vom 24. Februar 2010 (Stand 1. Januar 2011)
+vom 24. Februar 2010 (Stand 1. Januar 2020)
 
 1. Statistische Grundlagen
 § 1
@@ -72,7 +72,7 @@ Nachweis der Notwendigkeit des Bauvorhabens.
 § 6
 Mindestquotient für Baubeiträge
 1 Der für die Ausrichtung von Baubeiträgen massgebende Mindestquotient beträgt
-bei Inkrafttreten dieser Verordnung: 3,0.
+2.2. *
 2 Der Kirchenrat kann diesen Quotienten durch Beschluss geänderten Verhältnissen
 anpassen. Er fasst gegebenenfalls diesen Beschluss bis 30. Juni mit Wirkung ab dem
 Folgejahr und teilt ihn den Kirchgemeinden mit.
@@ -90,7 +90,7 @@ Kirchgemeindebeschluss über Art der Amortisation;
 
 2
 
-187.19
+RB 187.191
 
 V des Kirchenrates - Leistungen der Landeskirchen
 
@@ -113,8 +113,7 @@ der Kirchenrat die Gewährung von Baubeiträgen mit der Auflage verbinden, dass
 die Kirchgemeinden zur zusätzlichen Amortisation auch Beträge in maximal derselben Höhe zu Lasten des Eigenkapitals einsetzen.
 § 9
 Gemeindezusammenschlüsse
-1 Der
-Kirchenrat entscheidet gleichzeitig mit der Genehmigung von Gemeindezusammenschlüssen über Anspruch und Dauer von allfälligen Beiträgen.
+1 Der Kirchenrat entscheidet gleichzeitig mit der Genehmigung von Gemeindezusammenschlüssen über Anspruch und Dauer von allfälligen Beiträgen.
 2 Verbessert sich die Finanzlage der aus dem Zusammenschluss hervorgegangenen
 Gemeinde unvorhergesehen und massiv, kann der Kirchenrat die in Aussicht gestellte Dauer der Beiträge nachträglich kürzen.
 
@@ -149,17 +148,22 @@ V des Kirchenrates - Leistungen der Landeskirchen
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 6 Abs. 1
 
 Beschluss
 24.02.2010
+28.05.2019
 
 Inkrafttreten
 01.01.2011
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
 
 Amtsblatt
 9/2010
+23/2019
 
 5
