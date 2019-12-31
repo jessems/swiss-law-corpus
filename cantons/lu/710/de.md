@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/710/versions/2939/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/710/versions/3456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11534"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Natur- und Landschaftsschutzverordnung \*
 
 (NLV)
 
-vom 04.06.1991 (Stand 01.01.2017)
+vom 04.06.1991 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,6 +35,8 @@ beschliesst:
 - b. handelt als Instruktionsinstanz, wenn der Regierungsrat über kantonale Schutzverordnungen entscheidet.
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald nimmt die im Gesetz über den Natur- und Landschaftsschutz der zuständigen Dienstelle übertragenen Aufgaben und Befugnisse wahr. \*
+
+<sup>3</sup> Die Wildhüterinnen und -hüter gemäss § 47 des Kantonalen Jagdgesetzes vom 4. Dezember 2017[^3] erheben bei Widerhandlungen gegen eidgenössisches und kantonales Naturschutzrecht, die sie bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, wie die Luzerner Polizei Ordnungsbussen. \*
 
 # 2 Ersatzabgaben \*
 
@@ -97,7 +99,7 @@ beschliesst:
 
 <sup>2</sup> Für Streuflächen ausserhalb der landwirtschaftlichen Nutzfläche beträgt der Pflegebeitrag pro Jahr und Are Fr. 13.–.
 
-<sup>3</sup> Für Zusatzleistungen auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen innerhalb der landwirtschaftlichen Nutzfläche, für welche keine Beiträge nach der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung) vom 23. Oktober 2013[^3] ausgerichtet werden, sowie auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen ausserhalb der landwirtschaftlichen Nutzfläche richtet sich der Pflegebeitrag nach der Erschwernisstufe. Der Pflegebeitrag beträgt pro Jahr und Are:
+<sup>3</sup> Für Zusatzleistungen auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen innerhalb der landwirtschaftlichen Nutzfläche, für welche keine Beiträge nach der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung) vom 23. Oktober 2013[^4] ausgerichtet werden, sowie auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen ausserhalb der landwirtschaftlichen Nutzfläche richtet sich der Pflegebeitrag nach der Erschwernisstufe. Der Pflegebeitrag beträgt pro Jahr und Are:
 
 - a. Erschwernisstufe 1: Einsatz eines Einachs-Motormähers: Fr. 2.–
 - b. Erschwernisstufe 2: Schnittgut muss von Hand trocken zusammengenommen und ausserhalb der Teilfläche verladen werden: Fr. 3.–
@@ -170,7 +172,7 @@ beschliesst:
 
 ###### § 22 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965[^4] wird aufgehoben.
+<sup>1</sup> Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965[^5] wird aufgehoben.
 
 ###### § 23 Inkrafttreten
 
@@ -187,6 +189,7 @@ K 1991 1409 | G 1991 137
 | Titel 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
 | § 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
 | § 1 Abs. 2 | 18.12.2009 | 01.01.2010 | geändert | G 2009 470 |
+| § 1 Abs. 3 | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-063 |
 | Titel 2 | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 176 |
 | § 1a | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 176 |
 | Titel 3.1 | 30.11.2007 | 01.01.2008 | geändert | G 2007 412 |
@@ -249,8 +252,10 @@ K 1991 1409 | G 1991 137
 | 06.12.2013 | 01.01.2014 | § 13 | geändert | G 2013 643 |
 | 06.12.2016 | 01.01.2017 | § 13 Abs. 1, a., 1. | geändert | G 2016-61 |
 | 06.12.2016 | 01.01.2017 | § 13 Abs. 1, a., 2. | geändert | G 2016-61 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3 | eingefügt | G 2019-063 |
 
 [^1]: SRL Nr. 709a
 [^2]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^3]: SR 910.13. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^4]: V XVI 1032 (SRL Nr. 710)
+[^3]: SRL Nr. 725
+[^4]: SR 910.13. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^5]: V XVI 1032 (SRL Nr. 710)
