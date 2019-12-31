@@ -5,478 +5,237 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/443"
 title: "Bundesgesetz vom 17. Dezember 2004 zum Zinsbesteuerungsabkommen mit der Europäischen Gemeinschaft (Zinsbesteuerungsgesetz, ZBstG)"
 short: "ZBstG"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20130201-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2005-443-20200101-de-xml-6.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-zum Zinsbesteuerungsabkommen
-mit der Europäischen Gemeinschaft
-
 641.91
+
+Bundesgesetz<br>zum Zinsbesteuerungsabkommen <br>mit der Europäischen Gemeinschaft
 
 (Zinsbesteuerungsgesetz, ZBstG)
-vom 17. Dezember 2004 (Stand am 1. Februar 2013)
+
+vom 17. Dezember 2004 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
-in Ausführung des Abkommens vom 26. Oktober 20042 zwischen der
-Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über
-Regelungen, die den in der Richtlinie 2003/48/EG des Rates vom 3. Juni 2003
-im Bereich der Besteuerung von Zinserträgen festgelegten Regelungen gleichwertig
-sind (Abkommen),
-nach Einsicht in die Botschaft des Bundesrates vom 1. Oktober 20043,
-beschliesst:4
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+gestützt auf Artikel 173 Absatz 2 der Bundesverfassung[^1], <br>in Ausführung des Abkommens vom 26. Oktober 2004[^2] zwischen der <br>Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über <br>Regelungen, die den in der Richtlinie 2003/48/EG des Rates vom 3. Juni 2003 <br>im Bereich der Besteuerung von Zinserträgen festgelegten Regelungen gleichwertig sind (Abkommen), <br>nach Einsicht in die Botschaft des Bundesrates vom 1. Oktober 2004[^3],
 
-Gegenstand
+beschliesst:[^4]
 
-1 Zur Umsetzung des Abkommens regelt dieses Gesetz:
+# 1. Kapitel: Allgemeine Bestimmungen
 
-a.
+###### Art. 1 Gegenstand
 
-den Steuerrückbehalt auf Zinszahlungen, die freiwillige Offenlegung von
-Zinszahlungen und die Strafen für Widerhandlungen gegen diese Bestimmungen;
+<sup>1</sup>
 
-b.
+Zur Umsetzung des Abkommens regelt dieses Gesetz:
 
-die Amtshilfe zwischen der Schweiz und den Mitgliedstaaten der Europäischen Union bei Steuerbetrug im Sinne von Artikel 10 Absatz 1 des Abkommens.
+- a. den Steuerrückbehalt auf Zinszahlungen, die freiwillige Offenlegung von Zinszahlungen und die Strafen für Widerhandlungen gegen diese Bestimmungen;
+- b. die Amtshilfe zwischen der Schweiz und den Mitgliedstaaten der Europäischen Union bei Steuerbetrug im Sinne von Artikel 10 Absatz 1 des Abkommens.
 
-2 Die
+<sup>2</sup> Die Bestimmungen des Abkommens sind für die schweizerischen Zahlstellen direkt anwendbar.
 
-Bestimmungen des Abkommens sind für die schweizerischen Zahlstellen
-direkt anwendbar.
-Art. 2
-
-Begriffe
+###### Art. 2 Begriffe
 
 In diesem Gesetz werden die nachstehenden Begriffe wie folgt verwendet:
-a.
 
-Zahlstelle: im Sinne von Artikel 6 des Abkommens;
+- a. *Zahlstelle:* im Sinne von Artikel 6 des Abkommens;
+- b. *Zinszahlung:* im Sinne von Artikel 7 des Abkommens;
+- c. *nutzungsberechtigte Person:* im Sinne von Artikel 4 des Abkommens.
 
-b.
+# 2. Kapitel: Steuerrückbehalt und freiwillige Offenlegung
 
-Zinszahlung: im Sinne von Artikel 7 des Abkommens;
+## 1. Abschnitt: Pflichten der Zahlstellen
 
-c.
+###### Art. 3 Anmeldung als Zahlstelle
 
-nutzungsberechtigte Person: im Sinne von Artikel 4 des Abkommens.
+<sup>1</sup> Die Zahlstellen haben sich unaufgefordert bei der Eidgenössischen Steuerverwaltung anzumelden.
 
-AS 2005 2558
-1
-SR 101
-2
-SR 0.641.926.81
-3
-BBl 2004 5965
-4
-Art. 2 des BB vom 17. Dez. 2004 (AS 2005 2557)
+<sup>2</sup>
 
-1
+In der Anmeldung hat die Zahlstelle anzugeben:
 
-641.91
+- a. ihren Namen (ihre Firma) und ihren Sitz oder Wohnsitz; handelt es sich um eine juristische Person oder um eine Gesellschaft ohne juristische Persönlichkeit mit statutarischem Sitz im Ausland oder um ein Einzelunternehmen mit Wohnsitz im Ausland: den Namen (die Firma), den Ort der Hauptniederlassung und die Adresse der inländischen Leitung;
+- b. die Art der Tätigkeit;
+- c. das Datum der Aufnahme der Tätigkeit.
 
-Steuern
+<sup>3</sup> Banken im Sinne des Bankengesetzes vom 8. November 1934[^5] und Wertpapierhäuser im Sinne des Finanzinstitutsgesetzes vom 15. Juni 2018[^6] gelten als angemeldet, sofern sie ihre Geschäftstätigkeit vor dem 1. Juli 2005 aufgenommen haben.[^7]
 
-2. Kapitel: Steuerrückbehalt und freiwillige Offenlegung
-1. Abschnitt: Pflichten der Zahlstellen
-Art. 3
+###### Art. 4 Steuerrückbehalt
 
-Anmeldung als Zahlstelle
+<sup>1</sup> Die Zahlstellen nehmen einen Steuerrückbehalt auf Zinszahlungen nach Massgabe der Artikel 1, 3–5, 7 und 16 des Abkommens vor.
 
-1 Die Zahlstellen haben sich unaufgefordert bei der Eidgenössischen Steuerverwal-
+<sup>2</sup> Ein zu Unrecht erhobener Steuerrückbehalt kann durch die Zahlstelle innerhalb von fünf Jahren berichtigt werden, sofern sichergestellt ist, dass für die entsprechende Zinszahlung im Ansässigkeitsstaat des Zinsempfängers weder eine Anrechnung noch eine Rückerstattung beansprucht worden ist oder noch beansprucht wird.
 
-tung anzumelden.
-2 In der Anmeldung hat die Zahlstelle anzugeben:
+###### Art. 5 Überweisung des Rückbehalts
 
-a.
+<sup>1</sup> Die Zahlstellen überweisen die Rückbehaltsbeträge jährlich spätestens bis zum 31. März des auf die Zinszahlung folgenden Jahres an die Eidgenössische Steuerverwaltung; Artikel 6 Absatz 1 bleibt vorbehalten.
 
-ihren Namen (ihre Firma) und ihren Sitz oder Wohnsitz; handelt es sich um
-eine juristische Person oder um eine Gesellschaft ohne juristische Persönlichkeit mit statutarischem Sitz im Ausland oder um ein Einzelunternehmen
-mit Wohnsitz im Ausland: den Namen (die Firma), den Ort der Hauptniederlassung und die Adresse der inländischen Leitung;
+<sup>2</sup> Die Zahlstellen geben bei der Überweisung an, wie die Beträge den Mitgliedstaaten der Europäischen Union zuzuordnen sind.
 
-b.
+<sup>3</sup> Der Steuerrückbehalt wird in Franken berechnet und abgezogen. Geht die Zinszahlung in Fremdwährung ein, so nimmt die Zahlstelle die Umrechnung zum Kurs am Tag der Kundenabrechnung vor.
 
-die Art der Tätigkeit;
+<sup>4</sup> Auf Rückbehaltsbeträgen, die nach dem 31. März des auf die Zinszahlung folgenden Jahres vergütet werden, ist ohne Mahnung ein Verzugszins ab dem 1. April bis zum Datum des Eingangs geschuldet. Das Eidgenössische Finanzdepartement bestimmt den Zinssatz.
 
-c.
+###### Art. 6 Freiwillige Offenlegung
 
-das Datum der Aufnahme der Tätigkeit.
+<sup>1</sup> Liegt eine ausdrückliche Ermächtigung durch die nutzungsberechtigte Person vor, so meldet die Zahlstelle Zinszahlungen der Eidgenössischen Steuerverwaltung in Anwendung von Artikel 2 des Abkommens. Die Meldung tritt an die Stelle des Rückbehalts.
 
-3 Banken im Sinne von Artikel 1 des Bankengesetzes vom 8. November 19345 und
+<sup>2</sup> Eine einmal erteilte Ermächtigung bleibt bis zum Eintreffen des ausdrücklichen Widerrufs durch die nutzungsberechtigte Person oder ihren Rechtsnachfolger bei der Zahlstelle gültig. Der Widerruf ist nur gültig, wenn die nutzungsberechtigte Person oder ihr Rechtsnachfolger den an Stelle der Meldung geschuldeten Steuerrückbehalt gegenüber der Zahlstelle sicherstellt.
 
-Effektenhändler im Sinne von Artikel 10 des Börsengesetzes vom 24. März 19956
-gelten als angemeldet, sofern sie ihre Geschäftstätigkeit vor dem 1. Juli 2005 aufgenommen haben.
-Art. 4
+<sup>3</sup> Die Zahlstellen erstatten die Zinsmeldungen jährlich spätestens bis zum 31. März des auf die Zinszahlung folgenden Jahres.
 
-Steuerrückbehalt
+<sup>4</sup> Die Zahlstelle kann eine bereits erfolgte Zinsmeldung spätestens bis zum 31. Mai des Jahres, in dem die Meldung erfolgt ist, widerrufen. Muss in diesem Fall ein Steuerrückbehalt vorgenommen werden, so hat die Zahlstelle diesen unverzüglich der Eidgenössischen Steuerverwaltung abzuliefern.
 
-1 Die Zahlstellen nehmen einen Steuerrückbehalt auf Zinszahlungen nach Massgabe
+###### Art. 7 Verjährung
 
-der Artikel 1, 3–5, 7 und 16 des Abkommens vor.
-2 Ein zu Unrecht erhobener Steuerrückbehalt kann durch die Zahlstelle innerhalb
+<sup>1</sup> Die Forderung auf Ablieferung des Steuerrückbehalts oder auf Abgabe der Meldung verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem der Rückbehalt abzuliefern oder die Meldung abzugeben war.
 
-von fünf Jahren berichtigt werden, sofern sichergestellt ist, dass für die entsprechende Zinszahlung im Ansässigkeitsstaat des Zinsempfängers weder eine Anrechnung
-noch eine Rückerstattung beansprucht worden ist oder noch beansprucht wird.
-Art. 5
+<sup>2</sup> Die Verjährung wird unterbrochen durch jede auf die Geltendmachung des Rückbehaltsanspruchs oder die Zinsmeldung gerichtete Amtshandlung, die einer Zahlstelle zur Kenntnis gebracht wird. Mit der Unterbrechung beginnt die Verjährung von neuem.
 
-Überweisung des Rückbehalts
+<sup>3</sup> Die absolute Verjährungsfrist beträgt 15 Jahre.
 
-1 Die Zahlstellen überweisen die Rückbehaltsbeträge jährlich spätestens bis zum
+## 2. Abschnitt: Organisation und Verfahren
 
-31. März des auf die Zinszahlung folgenden Jahres an die Eidgenössische Steuerverwaltung; Artikel 6 Absatz 1 bleibt vorbehalten.
-2 Die Zahlstellen geben bei der Überweisung an, wie die Beträge den Mitgliedstaa-
+###### Art. 8 Aufgaben und Zuständigkeiten der Eidgenössischen Steuerverwaltung
 
-ten der Europäischen Union zuzuordnen sind.
-3 Der Steuerrückbehalt wird in Franken berechnet und abgezogen. Geht die Zinszah-
+<sup>1</sup> Die Eidgenössische Steuerverwaltung sorgt für die richtige Anwendung der Vorschriften des Abkommens und dieses Gesetzes über den Steuerrückbehalt und über die freiwillige Offenlegung.
 
-lung in Fremdwährung ein, so nimmt die Zahlstelle die Umrechnung zum Kurs am
-Tag der Kundenabrechnung vor.
+<sup>2</sup> Sie fällt alle Verfügungen und Entscheide, die für die Anwendung der Vorschriften notwendig sind.
 
-5
-6
+<sup>3</sup> Sie kann die Verwendung bestimmter Formulare auf Papier oder in elektronischer Form vorschreiben und Weisungen erlassen.
 
-2
+<sup>4</sup>
 
-SR 952.0
-SR 954.1
+Sie kann zur Abklärung des Sachverhalts:
 
-Zinsbesteuerungsgesetz
+- a. die Geschäftsbücher, die Belege und andere Urkunden der Zahlstelle an Ort und Stelle einverlangen und überprüfen;
+- b. Auskünfte schriftlich und mündlich einholen;
+- c. Vertreterinnen und Vertreter der Zahlstelle zur Einvernahme vorladen.
 
-641.91
+<sup>5</sup> Stellt sie fest, dass die Zahlstelle ihren Pflichten nicht oder mangelhaft nachgekommen ist, so gibt sie ihr Gelegenheit, zu den festgestellten Mängeln Stellung zu nehmen.
 
-4 Auf Rückbehaltsbeträgen, die nach dem 31. März des auf die Zinszahlung fol-
+<sup>6</sup> Kommt es zwischen der Zahlstelle und der Eidgenössischen Steuerverwaltung nicht zu einer Einigung, so erlässt die Eidgenössische Steuerverwaltung eine Verfügung.
 
-genden Jahres vergütet werden, ist ohne Mahnung ein Verzugszins ab dem 1. April
-bis zum Datum des Eingangs geschuldet. Das Eidgenössische Finanzdepartement
-bestimmt den Zinssatz.
-Art. 6
+<sup>7</sup> Auf Antrag erlässt die Eidgenössische Steuerverwaltung vorsorglich eine Feststellungsverfügung über die Zahlstelleneigenschaft, die Grundlagen der Rückbehaltsberechnung oder den Inhalt der Zinsmeldung.
 
-Freiwillige Offenlegung
+###### Art. 9 Rechtsmittel
 
-1 Liegt eine ausdrückliche Ermächtigung durch die nutzungsberechtigte Person vor,
+<sup>1</sup> Gegen Verfügungen der Eidgenössischen Steuerverwaltung kann innert 30 Tagen nach der Eröffnung schriftlich Einsprache erhoben werden.
 
-so meldet die Zahlstelle Zinszahlungen der Eidgenössischen Steuerverwaltung in
-Anwendung von Artikel 2 des Abkommens. Die Meldung tritt an die Stelle des
-Rückbehalts.
-2 Eine einmal erteilte Ermächtigung bleibt bis zum Eintreffen des ausdrücklichen
+<sup>2</sup> Die Einsprache hat die Anträge zu enthalten und die zur Begründung dienenden Tatsachen anzugeben.
 
-Widerrufs durch die nutzungsberechtigte Person oder ihren Rechtsnachfolger bei der
-Zahlstelle gültig. Der Widerruf ist nur gültig, wenn die nutzungsberechtigte Person
-oder ihr Rechtsnachfolger den an Stelle der Meldung geschuldeten Steuerrückbehalt
-gegenüber der Zahlstelle sicherstellt.
-3 Die Zahlstellen erstatten die Zinsmeldungen jährlich spätestens bis zum 31. März
+<sup>3</sup> Ist gültig Einsprache erhoben worden, so überprüft die Eidgenössische Steuerverwaltung die Verfügung ohne Bindung an die gestellten Anträge.
 
-des auf die Zinszahlung folgenden Jahres.
-4 Die Zahlstelle kann eine bereits erfolgte Zinsmeldung spätestens bis zum 31. Mai
+<sup>4</sup> Sie begründet den Einspracheentscheid und fügt ihm eine Rechtsmittelbelehrung an.
 
-des Jahres, in dem die Meldung erfolgt ist, widerrufen. Muss in diesem Fall ein
-Steuerrückbehalt vorgenommen werden, so hat die Zahlstelle diesen unverzüglich
-der Eidgenössischen Steuerverwaltung abzuliefern.
-Art. 7
+<sup>5</sup> Der Einspracheentscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^8]
 
-Verjährung
+<sup>6 und <sup>7</sup></sup> …[^9]
 
-1 Die Forderung auf Ablieferung des Steuerrückbehalts oder auf Abgabe der Mel-
+###### Art. 10 Schweigepflicht
 
-dung verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem der Rückbehalt
-abzuliefern oder die Meldung abzugeben war.
-2 Die Verjährung wird unterbrochen durch jede auf die Geltendmachung des Rück-
+<sup>1</sup> Wer mit dem Vollzug der Bestimmungen des Abkommens und dieses Gesetzes über den Steuerrückbehalt und die freiwillige Offenlegung betraut ist oder zu deren Vollzug beigezogen wird, hat gegenüber andern Amtsstellen und Privaten über die in Ausübung dieser Tätigkeit gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern.
 
-behaltsanspruchs oder die Zinsmeldung gerichtete Amtshandlung, die einer Zahlstelle zur Kenntnis gebracht wird. Mit der Unterbrechung beginnt die Verjährung von
-neuem.
-3 Die absolute Verjährungsfrist beträgt 15 Jahre.
+<sup>2</sup>
 
-2. Abschnitt: Organisation und Verfahren
-Art. 8
+Keine Geheimhaltungspflicht besteht:
 
-Aufgaben und Zuständigkeiten der Eidgenössischen
-Steuerverwaltung
+- a. für die Eidgenössische Steuerverwaltung bei Zinsmeldungen an Mitgliedstaaten der Europäischen Union gemäss Artikel 2 des Abkommens;
+- b. gegenüber Organen der Rechtspflege und der Verwaltung im Verfahren gemäss den Artikeln 8 und 9 dieses Gesetzes;
+- c. bei Feststellungen über Widerhandlungen gegen eidgenössische oder kantonale Verwaltungsgesetze oder gegen das Strafgesetzbuch (StGB)[^10], wenn das Eidgenössische Finanzdepartement die Ermächtigung zur Anzeige erteilt.
 
-1 Die Eidgenössische Steuerverwaltung sorgt für die richtige Anwendung der Vor-
+<sup>3</sup> Feststellungen über Dritte, die anlässlich einer Prüfung nach Artikel 8 Absatz 4 bei einer Zahlstelle gemacht werden, dürfen nur für die Durchführung des Steuerrückbehalts und der freiwilligen Offenlegung verwendet werden.
 
-schriften des Abkommens und dieses Gesetzes über den Steuerrückbehalt und über
-die freiwillige Offenlegung.
-2 Sie fällt alle Verfügungen und Entscheide, die für die Anwendung der Vorschriften
-notwendig sind.
+<sup>4</sup> Das Bankgeheimnis und andere gesetzlich geschützte Berufsgeheimnisse sind zu wahren.
 
-3
+###### Art. 11 Ertrag des Steuerrückbehalts
 
-641.91
+<sup>1</sup> Die Kantone sind an dem der Schweiz verbleibenden Anteil des EU-Steuerrückbehalts zu zehn Prozent beteiligt.
 
-Steuern
+<sup>2</sup> Die Verteilung auf die einzelnen Kantone erfolgt jährlich per 30. Juni nach einem vom Eidgenössischen Finanzdepartement in Zusammenarbeit mit den Kantonen festzulegenden Schlüssel.
 
-3 Sie kann die Verwendung bestimmter Formulare auf Papier oder in elektronischer
+## 3. Abschnitt: Strafbestimmungen
 
-Form vorschreiben und Weisungen erlassen.
-4 Sie kann zur Abklärung des Sachverhalts:
+###### Art. 12 Hinterziehung, Verletzung der Meldepflicht
 
-a.
+<sup>1</sup>
 
-die Geschäftsbücher, die Belege und andere Urkunden der Zahlstelle an Ort
-und Stelle einverlangen und überprüfen;
+Mit Busse bis zu 250 000 Franken wird bestraft, sofern nicht die Strafbestimmungen der Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^11] über das Verwaltungsstrafrecht (VStrR) anwendbar sind, wer vorsätzlich zum eigenen Vorteil oder zum Vorteil einer anderen Person:
 
-b.
+- a.
+  eine Hinterziehung begeht, indem er oder sie:
+  - 1. der Pflicht zur Vornahme eines Steuerrückbehalts nach Artikel 4 nicht nachkommt,
+  - 2. einen Steuerrückbehalt nicht nach Artikel 5 Absatz 1 der Eidgenössischen Steuerverwaltung abliefert;
+- b. die Pflicht zur Zinsmeldung nach Artikel 6 Absatz 1 verletzt.
 
-Auskünfte schriftlich und mündlich einholen;
+<sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 100 000 Franken.
 
-c.
-
-Vertreterinnen und Vertreter der Zahlstelle zur Einvernahme vorladen.
-
-5 Stellt sie fest, dass die Zahlstelle ihren Pflichten nicht oder mangelhaft nachge-
-
-kommen ist, so gibt sie ihr Gelegenheit, zu den festgestellten Mängeln Stellung zu
-nehmen.
-6 Kommt
-
-es zwischen der Zahlstelle und der Eidgenössischen Steuerverwaltung
-nicht zu einer Einigung, so erlässt die Eidgenössische Steuerverwaltung eine Verfügung.
-
-7 Auf Antrag erlässt die Eidgenössische Steuerverwaltung vorsorglich eine Feststel-
-
-lungsverfügung über die Zahlstelleneigenschaft, die Grundlagen der Rückbehaltsberechnung oder den Inhalt der Zinsmeldung.
-Art. 9
-
-Rechtsmittel
-
-1 Gegen Verfügungen der Eidgenössischen Steuerverwaltung kann innert 30 Tagen
-
-nach der Eröffnung schriftlich Einsprache erhoben werden.
-2 Die Einsprache hat die Anträge zu enthalten und die zur Begründung dienenden
-
-Tatsachen anzugeben.
-3 Ist gültig Einsprache erhoben worden, so überprüft die Eidgenössische Steuerver-
-
-waltung die Verfügung ohne Bindung an die gestellten Anträge.
-4 Sie begründet den Einspracheentscheid und fügt ihm eine Rechtsmittelbelehrung
-
-an.
-5 Der
-
-Einspracheentscheid der Eidgenössischen Steuerverwaltung unterliegt der
-Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.7
-
-6 und 7 …8
-
-Art. 10
-
-Schweigepflicht
-
-1 Wer mit dem Vollzug der Bestimmungen des Abkommens und dieses Gesetzes
-
-über den Steuerrückbehalt und die freiwillige Offenlegung betraut ist oder zu deren
-Vollzug beigezogen wird, hat gegenüber andern Amtsstellen und Privaten über die
-in Ausübung dieser Tätigkeit gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern.
-7
-8
-
-4
-
-Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-Zinsbesteuerungsgesetz
-
-641.91
-
-2 Keine Geheimhaltungspflicht besteht:
-
-a.
-
-für die Eidgenössische Steuerverwaltung bei Zinsmeldungen an Mitgliedstaaten der Europäischen Union gemäss Artikel 2 des Abkommens;
-
-b.
-
-gegenüber Organen der Rechtspflege und der Verwaltung im Verfahren gemäss den Artikeln 8 und 9 dieses Gesetzes;
-
-c.
-
-bei Feststellungen über Widerhandlungen gegen eidgenössische oder kantonale Verwaltungsgesetze oder gegen das Strafgesetzbuch (StGB)9, wenn
-das Eidgenössische Finanzdepartement die Ermächtigung zur Anzeige erteilt.
-
-3 Feststellungen über Dritte, die anlässlich einer Prüfung nach Artikel 8 Absatz 4 bei
-
-einer Zahlstelle gemacht werden, dürfen nur für die Durchführung des Steuerrückbehalts und der freiwilligen Offenlegung verwendet werden.
-4 Das Bankgeheimnis und andere gesetzlich geschützte Berufsgeheimnisse sind zu
-
-wahren.
-Art. 11
-
-Ertrag des Steuerrückbehalts
-
-1 Die
-
-Kantone sind an dem der Schweiz verbleibenden Anteil des EU-Steuerrückbehalts zu zehn Prozent beteiligt.
-
-2 Die Verteilung auf die einzelnen Kantone erfolgt jährlich per 30. Juni nach einem
-
-vom Eidgenössischen Finanzdepartement in Zusammenarbeit mit den Kantonen
-festzulegenden Schlüssel.
-
-3. Abschnitt: Strafbestimmungen
-Art. 12
-
-Hinterziehung, Verletzung der Meldepflicht
-
-1 Mit Busse bis zu 250 000 Franken wird bestraft, sofern nicht die Strafbestimmun-
-
-gen der Artikel 14–16 des Bundesgesetzes vom 22. März 197410 über das Verwaltungsstrafrecht (VStrR) anwendbar sind, wer vorsätzlich zum eigenen Vorteil oder
-zum Vorteil einer anderen Person:
-a.
-
-eine Hinterziehung begeht, indem er oder sie:
-1. der Pflicht zur Vornahme eines Steuerrückbehalts nach Artikel 4 nicht
-nachkommt,
-2. einen Steuerrückbehalt nicht nach Artikel 5 Absatz 1 der Eidgenössischen Steuerverwaltung abliefert;
-
-b.
-
-die Pflicht zur Zinsmeldung nach Artikel 6 Absatz 1 verletzt.
-
-2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 100 000 Franken.
-
-9
-10
-
-SR 311.0
-SR 313.0
-
-5
-
-641.91
-
-Steuern
-
-Art. 13
-
-Gefährdung des Steuerrückbehalts und der freiwilligen Offenlegung
+###### Art. 13 Gefährdung des Steuerrückbehalts und der freiwilligen Offenlegung
 
 Mit Busse bis zu 20 000 Franken wird bestraft, wer die Durchführung des Abkommens und dieses Gesetzes gefährdet, indem er oder sie vorsätzlich oder fahrlässig:
-a.
 
-im Verfahren zur Erhebung eines Steuerrückbehalts oder zur Abgabe von
-Zinsmeldungen der Pflicht zur Einreichung von Aufstellungen und Abrechnungen, zur Erteilung von Auskünften und zur Vorlage von Belegen nicht
-nachkommt;
+- a. im Verfahren zur Erhebung eines Steuerrückbehalts oder zur Abgabe von Zinsmeldungen der Pflicht zur Einreichung von Aufstellungen und Abrechnungen, zur Erteilung von Auskünften und zur Vorlage von Belegen nicht nachkommt;
+- b. als zum Steuerrückbehalt oder zur Abgabe von Zinsmeldungen verpflichtete Person eine unrichtige Abrechnung aufstellt oder unrichtige Auskünfte erteilt;
+- c. der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der Geschäftsbücher und Belege nicht nachkommt; eine Strafverfolgung nach Artikel 166 StGB[^12] bleibt vorbehalten;
+- d. die ordnungsgemässe Durchführung einer Buchprüfung oder einer anderen amtlichen Kontrolle erschwert, behindert oder verunmöglicht; eine Strafverfolgung nach den Artikeln 285 und 286 StGB bleibt vorbehalten;
+- e. den Anforderungen an die Überweisung des Steuerrückbehalts oder an die Abgabe der Zinsmeldungen nicht nachkommt.
 
-b.
-
-als zum Steuerrückbehalt oder zur Abgabe von Zinsmeldungen verpflichtete
-Person eine unrichtige Abrechnung aufstellt oder unrichtige Auskünfte erteilt;
-
-c.
-
-der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der Geschäftsbücher und Belege nicht nachkommt; eine Strafverfolgung nach Artikel 166 StGB11 bleibt vorbehalten;
-
-d.
-
-die ordnungsgemässe Durchführung einer Buchprüfung oder einer anderen
-amtlichen Kontrolle erschwert, behindert oder verunmöglicht; eine Strafverfolgung nach den Artikeln 285 und 286 StGB bleibt vorbehalten;
-
-e.
-
-den Anforderungen an die Überweisung des Steuerrückbehalts oder an die
-Abgabe der Zinsmeldungen nicht nachkommt.
-
-Art. 14
-
-Ordnungswidrigkeiten
+###### Art. 14 Ordnungswidrigkeiten
 
 Mit Busse bis zu 5000 Franken wird bestraft, wer vorsätzlich oder fahrlässig:
-a.
 
-dem Abkommen, diesem Gesetz, einer Ausführungsverordnung oder allgemeinen Weisungen zuwiderhandelt;
+- a. dem Abkommen, diesem Gesetz, einer Ausführungsverordnung oder allgemeinen Weisungen zuwiderhandelt;
+- b. gegen eine an ihn oder sie gerichtete amtliche Verfügung verstösst, welche auf die Strafandrohung dieses Artikels hinweist.
 
-b.
+###### Art. 15 Verfahren
 
-gegen eine an ihn oder sie gerichtete amtliche Verfügung verstösst, welche
-auf die Strafandrohung dieses Artikels hinweist.
+<sup>1</sup> Die Eidgenössische Steuerverwaltung teilt der betroffenen Person die Einleitung eines Strafverfahrens schriftlich mit. Es wird ihr Gelegenheit gegeben, sich zu den erhobenen Anschuldigungen zu äussern.
 
-Art. 15
+<sup>2</sup> Nach Abschluss der Untersuchung erlässt die Eidgenössische Steuerverwaltung eine Straf- oder Einstellungsverfügung und eröffnet diese der betroffenen Person schriftlich.
 
-Verfahren
+<sup>3</sup> Die Straf- oder Einstellungsverfügung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^13]
 
-1 Die Eidgenössische Steuerverwaltung teilt der betroffenen Person die Einleitung
+<sup>4</sup> Würde die Ermittlung der strafbaren natürlichen Personen Untersuchungsmassnahmen bedingen, welche im Hinblick auf die Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen Abstand genommen und an ihrer Stelle die Zahlstelle zur Bezahlung der Busse verurteilt werden.
 
-eines Strafverfahrens schriftlich mit. Es wird ihr Gelegenheit gegeben, sich zu den
-erhobenen Anschuldigungen zu äussern.
-2 Nach Abschluss der Untersuchung erlässt die Eidgenössische Steuerverwaltung
+# 3. Kapitel: Amtshilfe bei Steuerbetrug gemäss Artikel 10 des Abkommens
 
-eine Straf- oder Einstellungsverfügung und eröffnet diese der betroffenen Person
-schriftlich.
-3 Die Straf- oder Einstellungsverfügung unterliegt der Beschwerde nach den allge-
+###### Art. 16[^14]
 
-meinen Bestimmungen über die Bundesrechtspflege.12
+Die Amtshilfe nach dem Abkommen richtet sich nach dem Steueramtshilfegesetz vom 28. September 2012[^15].
 
-11
-12
+###### Art. 17–24[^16]
 
-6
+# 4. Kapitel: Schlussbestimmungen
 
-SR 311.0
-Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+###### Art. 25 Ausführungsbestimmungen
 
-Zinsbesteuerungsgesetz
+Der Bundesrat kann Ausführungsbestimmungen zum Abkommen und zu diesem Gesetz erlassen.
 
-641.91
+###### Art. 26 Aussetzung der Anwendung und Ausserkrafttreten gemäss <br>Abkommen
 
-4 Würde die Ermittlung der strafbaren natürlichen Personen Untersuchungsmass-
+<sup>1</sup> Wird die Anwendung des Abkommens gemäss Artikel 18 Absatz 4 oder 5 des Abkommens ausgesetzt, so setzt der Bundesrat die Anwendung dieses Gesetzes zeitgleich aus.
 
-nahmen bedingen, welche im Hinblick auf die Strafe unverhältnismässig wären, so
-kann von einer Verfolgung dieser Personen Abstand genommen und an ihrer Stelle
-die Zahlstelle zur Bezahlung der Busse verurteilt werden.
+<sup>2</sup> Tritt das Abkommen gemäss Artikel 17 Absatz 4 des Abkommens ausser Kraft, so setzt der Bundesrat dieses Gesetz zeitgleich ausser Kraft.
 
-3. Kapitel:
-Amtshilfe bei Steuerbetrug gemäss Artikel 10 des Abkommens
-Art. 1613
-Die Amtshilfe nach dem Abkommen richtet sich nach dem Steueramtshilfegesetz
-vom 28. September 201214.
-Art. 17–2415
+Datum des Inkrafttretens: 1. Juli 2005[^17]
 
-4. Kapitel: Schlussbestimmungen
-Art. 25
-
-Ausführungsbestimmungen
-
-Der Bundesrat kann Ausführungsbestimmungen zum Abkommen und zu diesem
-Gesetz erlassen.
-Art. 26
-
-Aussetzung der Anwendung und Ausserkrafttreten gemäss
-Abkommen
-
-1 Wird die Anwendung des Abkommens gemäss Artikel 18 Absatz 4 oder 5 des
-
-Abkommens ausgesetzt, so setzt der Bundesrat die Anwendung dieses Gesetzes
-zeitgleich aus.
-2 Tritt das Abkommen gemäss Artikel 17 Absatz 4 des Abkommens ausser Kraft, so
-
-setzt der Bundesrat dieses Gesetz zeitgleich ausser Kraft.
-Datum des Inkrafttretens: 1. Juli 200516
-
-13
-14
-15
-16
-
-Fassung gemäss Anhang Ziff. 4 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
-seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-SR 672.5
-Aufgehoben durch Anhang Ziff. 4 des Steueramtshilfegesetzes vom 28. Sept. 2012, mit
-Wirkung seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-BRB vom 11. Mai 2005
-
-7
-
-641.91
-
-8
-
-Steuern
+[^1]: SR 101
+[^2]: SR 0.641.926.81
+[^3]: BBl 2004 5965
+[^4]: Art. 2 des BB vom 17. Dez. 2004 (AS 2005 2557).
+[^5]: SR 952.0
+[^6]: SR 954.1
+[^7]: Fassung gemäss Anhang Ziff. II 9 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247; 2019 4631; BBl 2015 8901).
+[^8]: Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^9]: Aufgehoben durch Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^10]: SR 311.0
+[^11]: SR 313.0
+[^12]: SR 311.0
+[^13]: Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^14]: Fassung gemäss Anhang Ziff. 4 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^15]: SR 651.1
+[^16]: Aufgehoben durch Anhang Ziff. 4 des Steueramtshilfegesetzes vom 28. Sept. 2012, mit Wirkung seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^17]: BRB vom 11. Mai 2005.
