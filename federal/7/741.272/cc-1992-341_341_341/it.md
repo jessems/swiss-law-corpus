@@ -4,8 +4,8 @@ sr: "741.272"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/341_341_341"
 title: "Ordinanza del 18 dicembre 1991 concernente le strade di grande transito"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/341_341_341/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-341_341_341-20160101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/341_341_341/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-341_341_341-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente le strade di grande transito
 
 741.272
 
-del 18 dicembre 1991 (Stato 1° gennaio 2016)
+del 18 dicembre 1991 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoversi 1 lettera a e 3 nonché 57 capoversi 1 e 2 della legge
@@ -58,14 +58,14 @@ loro attribuiti figurano nell’allegato 3.
 zioni, designa esattamente tali tratti. 3
 
 RU 1992 341
+1
 RS 741.01
+2
 Nuovo testo giusta il n. I dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016
 (RU 2015 2281).
 3
 Nuovo testo giusta l’art. 3 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
 (RU 1998 1796).
-1
-2
 
 1
 
@@ -106,82 +106,64 @@ La presente ordinanza entra in vigore il 1° febbraio 1992.
 
 Nuovo testo giusta il n. 9 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
-(RS 172.217.1).
+(RU 2000 243).
 [RU 1983 678]
+
+741.272
 
 Strade di grande transito. O
 
-741.272
 Allegato 16
-(art. 2)
+(art. 1, 2 e 6)
 
 Elenco delle autostrade e semiautostrade
+Legenda:
+N
+(D)
+
+= strada nazionale
+= confine nazionale con la Germania
+
 A. Autostrade e semiautostrade nazionali
-Il decreto federale del 21 giugno 19607 concernente la rete delle strade nazionali
+Il decreto federale del 10 dicembre 20127 concernente la rete delle strade nazionali
 definisce le autostrade e semiautostrade nazionali (strade nazionali di prima e seconda classe).
 
 B. Autostrade cantonali
-Lyss (Nord)–Schönbühl (N1)
-Muri (N6)–Rüfenacht (H10)
-Reinach–Hagnau (N2)
-Augst (N2)–Liestal (Nord)
-Liestal (Süd)–Sissach (N2)
-Rohr–Aarau (Ost) (N1)
-Baar (N4)–Walterswil (ZG)
 Umfahrung Glattfelden
-Bülach (Nord)–Kloten (N1b)
-Brüttisellen (N1)–Volketswil–Uster (Ost)
-Hinwiler Kreuz–Rüti–(ZH/SG)
-Eschenbach–Reichenburg (N3)
-Crêt du Locle–La Chaux-de-Fonds (Ouest)
-Les Hauts-Geneveys–Neuchâtel-Vauseyon (N5)
+Bülach (Nord)–Kloten (N11)
 
 C. Semiautostrade cantonali
-Biel-Brüggmoos (N5)–Lyss (Nord)
-Eggfluhtunnel
-Aesch (BL) (H18)–Reinach
-Liestal (Nord)–Liestal (Süd)
+Umfahrung Kirchberg (BE)
 Umfahrung Sissach
-(ZH/SG)–Eschenbach
-La Chaux-de-Fonds (Sud)–Les Hauts-Geneveys
-Gals–Ins
-Martigny-Expo (N9)–Martigny-Croix
-Frasnacht–Rorschach
-Aeroporto Locarno–Ascona
-Mendrisio (N2)–Stabio (Est)
-Spiez (N8)–Mülenen
-6
-7
-
-Nuovo testo giusta il n. II dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016
-(RU 2015 2281).
-RS 725.113.11
-
-3
-
-741.272
-Umfahrung Zurzach
+Umfahrung Bad Zurzach
 Oensingen (N1)–Äussere Klus
 Werthenstein–Blatten
 Zumikon–Forch–Hinwiler Kreuz
 Hinwil–Hinwiler Kreuz
 Lustmühle–Teufen
 Umfahrung Hausen
-Thayngen–Mutzentäli (N4)
+(D)–Bargen SH–Merishausen–Schweizerbild
 Umfahrung Bazenheid
+Umfahrung Bütschwil
 Umfahrung Lichtensteig
 Umfahrung Wattwil
 Umfahrung Ebnat-Kappel
 
-4
+6
+7
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2020
+(RU 2017 7119).
+FF 2017 6695
+
+3
+
+741.272
 
 Circolazione stradale
 
-Strade di grande transito. O
-
-741.272
 Allegato 28
-(art. 3)
+(art. 1, 3 e 6)
 
 Elenco delle strade principali
 Legenda:
@@ -189,14 +171,16 @@ N
 H
 (N1//H4)
 (D/F/I/A/FL)
+(...)
 
 = strada nazionale
 = strada principale
 = intersezione/svincolo strada nazionale/nodo strada principale
 = confini nazionali
+= tratto interrotto
 
-A. Strade principali contrassegnate con «tavoletta numerata per strade
-principali» (4.57)
+A. Strade principali contrassegnate con la tavoletta numerata per
+strade principali (4.57)
 1.
 
 Genève–Lausanne–Murten–Bern–Rothrist–Lenzburg–Wohlen–
@@ -205,7 +189,7 @@ Winterthur–Frauenfeld–Müllheim–Engwilen–Neuwilen–Kreuzlingen–(D)
 
 2.
 
-(D)–Basel–Muttenz–Liestal–Sissach–Olten–Zofingen–Dagmersellen–
+(F)–Basel–Muttenz–Liestal–Sissach–Olten–Zofingen–Dagmersellen–
 Sursee–Luzern–Küssnacht–Arth–Seewen–Ibach–Brunnen–Göschenen–
 Andermatt–St. Gotthard-Pass–Motto Bartola–Airolo–Bellinzona–Lugano–
 Chiasso–(I)
@@ -221,13 +205,13 @@ Küssnacht–Weggis–Vitznau–Gersau–Brunnen
 3.
 
 (D)–Basel–Stein–Frick–Brugg–Baden–Zürich (Berner Strasse)–Wädenswil–
-Pfäffikon–Näfels–Murg–Walenstadt–Sargans–Chur– Lenzerheide/Lai–
-Tiefencastel–Julierpass/Pass dal Güglia–Silvaplana–Malojapass–
+Pfäffikon–Näfels–Murg–Walenstadt–Sargans–Chur– Lenzerheide/
+Lai–Tiefencastel–Julierpass/Pass dal Güglia–Silvaplana–Malojapass–
 Castasegna–(I)
 
 4.
 
-(D)–Bargen–Schaffhausen–Neuhausen am Rheinfall–(D) –Bülach–Zürich
+(D) –Bargen–Schaffhausen–Neuhausen am Rheinfall–(D) –Bülach–Zürich
 (Leimbach)–Adliswil–Baar–Zug–Luzern–Horw–Hergiswil–Sarnen–Brünig–
 Brienzwiler (H6)
 
@@ -245,19 +229,18 @@ Gletsch
 
 7.
 
-(D)–Basel–Stein–Laufenburg–Koblenz–Zurzach–Kaiserstuhl–Winterthur–
-Wil–St. Gallen–Rorschach–St. Margrethen–Rheinstrasse–(A)
+(D)–Basel–Stein–Laufenburg–Koblenz–BadZurzach–Kaiserstuhl–Winterthur–Wil–St. Gallen–Rorschach–St. Margrethen–Rheinstrasse–(A)
 
 8
 
-Nuovo testo giusta il n. II dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016
-(RU 2015 2281).
+4
 
-5
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2020
+(RU 2017 7119).
+
+Strade di grande transito. O
 
 741.272
-
-Circolazione stradale
 
 8.
 
@@ -276,9 +259,8 @@ Langnau–Wolhusen–Emmenbrücke–Luzern
 
 11.
 
-Vionnaz (H21)–Aigle (N9)–Aigle–Le Sépey–Col des Mosses–
-Château-d’Oex–Saanen–Zweisimmen–Spiez–Interlaken–Innertkirchen–
-Sustenpass–Wassen
+Vionnaz (H21)–Aigle (N9)–Aigle–Le Sépey–Col des Mosses–Châteaud’Oex–Saanen–Zweisimmen–Spiez–Interlaken–Innertkirchen–Sustenpass–
+Wassen
 
 12.
 
@@ -289,8 +271,7 @@ Liestal–Muttenz–Basel–(St-Louis)
 
 (D)–Trasadingen–Neunkirch–Neuhausen am Rheinfall–Schaffhausen–
 Feuerthalen–Steckborn–Kreuzlingen–Romanshorn–Rorschach–Altstätten–
-Buchs–Sargans–Chur–Thusis (Hinterrhein–San Bernardino–Pass–
-Mesocco)9–Bellinzona–Brissago
+Buchs–Sargans (H3)–(…)–Chur (H3)–Thusis (Hinterrhein–San BernardinoPass–San Bernardino)9–Mesocco–Bellinzona–Brissago
 
 14.
 
@@ -326,7 +307,7 @@ d’Ursera–Disentis/Mustér–Ilanz–Flims–Reichenau
 
 21.
 
-St–Gingolph–Monthey–Bex–St-Maurice–Martigny–Orsières–Grand
+St-Gingolph–Monthey–Bex–St-Maurice–Martigny–Orsières–Grand
 St-Bernard–(I)
 
 22.
@@ -359,20 +340,20 @@ Silvaplana–St. Moritz–Samedan–Zuoz–Zernez–Scuol–Martina–Vinadi
 10
 11
 
-Su questi tratti parziali la larghezza massima segnalata è di 2,30 m (cfr. allegato 2 lett. C)
-Su questi tratti parziali la larghezza massima segnalata è di 2,30 m (cfr. allegato 2 lett. C)
-Su questi tratti parziali la larghezza massima segnalata è di 2,30 m (cfr. allegato 2 lett. C)
+Su questi tratti parziali la larghezza massima segnalata è di 2,30 m (cfr. lett. C)
+Su questi tratti parziali la larghezza massima segnalata è di 2,30 m (cfr. lett. C)
+Su questi tratti parziali la larghezza massima segnalata è di 2,30 m (cfr. lett. C)
 
-6
-
-Strade di grande transito. O
+5
 
 741.272
 
+Circolazione stradale
+
 28.
 
-Landquart–Klosters–Davos–Flüelapass–Susch–Zernez–Ofenpass/Pass dal
-Fuorn–Müstair
+Landquart–Klosters–Davos–Flüelapass–Susch (H27)–(…)Zernez (H27)–
+Ofenpass/Pass dal Fuorn–Müstair
 
 29.
 
@@ -382,8 +363,8 @@ Samedan–Pontresina–Berninapass–Poschiavo–Campocologno–(I)
 
 La Cibourg–Sonceboz–Moutier–Balsthal
 
-B. Strade principali non contrassegnate con «tavoletta numerata per
-strade principali» (4.57)
+B. Strade principali non contrassegnate con la tavoletta numerata
+per strade principali (4.57)
 N.
 
 Ct.
@@ -448,6 +429,8 @@ VD
 VD
 VD
 
+6
+
 Genève–Meyrin–(F)
 Genève–Moillesulaz–(F)
 Genève–Chancy–(F)
@@ -460,8 +443,8 @@ Route du Mandement
 Genève (Malagnou)–Sous-Moulin–Thônex–(F)
 Genève–Veyrier
 Route du Val d’Arve–avenue Louis-Aubert–chemin Rieu:
-route de raccordement entre la route de St-Julien et la route de
-Malagnou
+route de raccordement entre la route de St-Julien et la route
+de Malagnou
 Vésenaz–Hermance
 Carouge–Croix-de-Rozon
 Thonex–Puplinge–Jussy–Monniaz–(F)
@@ -479,11 +462,8 @@ Morges–Lully–Bussy–Apples–Ballens–Bière
 Morges–Cossonay–L’Isle–Col du Mollendruz–Le Pont
 Yverdon–Orbe–Croy–Vaulion–Pétra–Félix–Mont du Lac–
 L’Abbaye–Le Brassus–Le Lieu–Le Pont
-7
 
-741.272
-
-Circolazione stradale
+Strade di grande transito. O
 
 N.
 
@@ -527,7 +507,8 @@ VD
 157
 157.1
 168
-8
+
+741.272
 
 Le Pont–L’Abbaye
 Le Brassus–Le Lieu–Le Pont
@@ -565,11 +546,11 @@ Massongex–St-Maurice
 VD
 (H9)–Ollon–Villars–Barboleusaz (Gryon)
 VD
-En Marin-sur-Lausanne–La Claie-aux-Moines–Savigny–Le
-Pigeon (H140)
+En Marin-sur-Lausanne–La Claie-aux-Moines–Savigny–
+Le Pigeon (H140)
 VD-NE
-Ste-Croix–Fleurier–La Brévine–Le Cerneux–Péquignot–Col
-des Roches
+Ste-Croix–Fleurier–La Brévine–Le Cerneux–Péquignot–
+Col des Roches
 VD-FR
 Lausanne–Le Mont–Bottens–Possens–Thierrens–
 Combremont–Vesin–Estavayer-le-Lac
@@ -594,8 +575,11 @@ VD-FR
 Avenches–Misery–(H157)
 NE-JU
 La Chaux-de-Fonds–Biaufond–(F)
+7
 
-Strade di grande transito. O
+741.272
+
+Circolazione stradale
 
 N.
 
@@ -671,7 +655,7 @@ FR
 FR-VD
 FR
 FR
-FR
+FR-VD
 VS
 VS
 VS
@@ -681,7 +665,7 @@ VS
 VS
 VS
 
-741.272
+8
 
 Le Locle–Les Brenets
 Corcelles–La Tourne–Le Locle
@@ -698,10 +682,10 @@ Fribourg–Marly–La Roche–Botterens–Bataille
 Bourguillon–Marly–Tentlingen
 Payerne (N1)–contournement de Payerne–Prez-vers-Noréaz–
 Fribourg
-Avry-sur-Matran (H181)–Matran–Matran (N12)
+Avry-sur-Matran (H181)–Matran–Posieux H12)
 Belle-Croix (H181)–Villars-sur-Glâne–Daillettes (H12)
 Fribourg–Courtepin–Murten (H1)
-(H22) –Sugiez–Ins
+Löwenberg (H22) –Sugiez–Ins
 Fribourg–Tafers–Heitenried–Schwarzenburg–Riggisberg–
 (H221)
 Vesin–Ménières–Granges–Marnand (H1)
@@ -722,11 +706,8 @@ Sembrancher–Le Châble–Verbier
 Sion–Vex–Les Haudères
 Sion–Haute–Nendaz
 Sierre–Montana–Crans
-9
 
-741.272
-
-Circolazione stradale
+Strade di grande transito. O
 
 N.
 
@@ -750,37 +731,29 @@ Ct.
 222
 223
 223.1
-224
-
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-
-225
-
-BE
-
 226
 227
 228
 229
 
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
 BE
 BE
 BE
@@ -802,6 +775,9 @@ BE-LU
 229.8
 230
 230.1
+231
+232
+232.1
 
 BE
 BE
@@ -809,8 +785,11 @@ BE
 BE
 BE
 BE
+BE
+BE
+BE
 
-10
+741.272
 
 Montana–Vermala
 Sierre–Corin–Chermignon–Crans
@@ -830,8 +809,6 @@ Belp–Rubigen–Worb–Enggistein–Metzgerhüsi
 Zweilütschinen–Lauterbrunnen–Stechelberg
 Spiez–Frutigen–Kandersteg
 Frutigen–Adelboden
-(H6/H11)–Verzweigung südlich Meiringen–nördlichen Eingang Aareschlucht
-(H6/H11)–Verzweigung südlich Meiringen–Station Reichenbachfall
 Brünig–Meiringen–(H6)
 Gwatt–(H11) Einmündung Wimmis/Erlenbach
 Münsingen–Konolfingen–Zäziwil
@@ -849,20 +826,19 @@ Siehenstrasse: (H229.3)–Schallenbergstrasse
 Schangnau–Kemmeriboden
 Riggisberg–Burgistein Dorf–Wattenwil–Reutigen (H227)
 Riggisberg–Rüti bei Riggisberg–Gurnigel
+Wattenwil–Burgistein Station
+Bern–Schwarzenburg–Milken–Riffenmatt
+Schwarzenburg–Riedstätt–Kalchstätten–Guggisberg–
+Riffenmatt
+9
 
-Strade di grande transito. O
+741.272
+
+Circolazione stradale
 
 N.
 
 Ct.
-
-231
-232
-232.1
-
-BE
-BE
-BE
 
 233
 233.1
@@ -919,6 +895,10 @@ NE-BE
 245
 245.1
 245.2
+245.3
+246
+246.1
+247
 
 BE
 BE
@@ -935,13 +915,13 @@ BE
 BE
 BE
 BE
+BE
+JU
+JU
+JU
 
-741.272
+10
 
-Wattenwil–Burgistein Station
-Bern–Schwarzenburg–Milken–Riffenmatt
-Schwarzenburg–Riedstätt–Kalchstätten–Guggisberg–
-Riffenmatt
 Laupen–Neuenegg–(H12)
 Neuenegg–Flamatt–Albligen–Lanzenhäusern
 Bern (Schermenweg)–Deisswil–Boll–Worb
@@ -977,20 +957,17 @@ Huttwil–Eriswil
 Hindelbank–Burgdorf–Heimiswil
 Fraubrunnen–Kernenried–(H1)
 Krauchthal–Hindelbank
-11
+Pleerstrasse: (H234.5)–(H245)
+(F)–Fahy–Courtedoux
+Grandgourt–Lugnez–Beurnevésin
+(F)–Damvant–Porrentruy–Lucelle
 
-741.272
-
-Circolazione stradale
+Strade di grande transito. O
 
 N.
 
 Ct.
 
-245.3
-246
-246.1
-247
 247.1
 247.2
 247.3
@@ -1002,10 +979,6 @@ Ct.
 248.4
 249
 
-BE
-JU
-JU
-JU
 JU
 JU
 JU
@@ -1035,15 +1008,14 @@ JU
 266
 266.1
 267
-
+268
+268.1
+269
+270
 12
 
-12
+741.272
 
-Pleerstrasse: (H234.5)–(H245)
-(F)–Fahy–Courtedoux
-Grandgourt–Lugnez–Beurnevésin
-(F)–Damvant–Porrentruy–Lucelle
 Alle–Bonfol–Beurnevésin–(F)
 Miécourt–(F)
 Cornol–Fregiécourt–Charmoille
@@ -1059,7 +1031,7 @@ JU
 La Caquerelle–La Roche
 JU
 Lucelle–Bourrignon–Develier
-BE-JU
+BL-JU
 Neumühle–Movelier–Soyhières
 JU
 Delémont–Vicques–Mervelier
@@ -1075,7 +1047,7 @@ SO
 Schnottwil–Hessigkofen–Lüterkofen–Lohn
 SO-BE
 Grenchen–Arch
-BE-SO
+BL-SO
 Zwingen–Brislach–Breitenbach
 BE-SO
 Koppigen–Recherswil–Derendingen–Riedholz
@@ -1091,73 +1063,43 @@ SO-AG
 Niedergösgen–Erlinsbach–Aarau
 SO-AG
 Wöschnau–Schachen–Aarau Nordumfahrung
-SO-BE
+SO-BL
 Kleinlützel–Laufen–Breitenbach–Büsserach–Passwang–
 Mümliswil– Balsthal
+SO-AG
+Oensingen–Kestenholz–Murgenthal
+SO
+Kestenholz–Neuendorf–Kappel–Wangen
+SO-BE
+Solothurn–Derendingen–Oberönz
+SO-BE
+Biberist–Gerlafingen–Koppigen
 
-Su questo tratto parziale la larghezza massima segnalata è di 2,30 m (cfr. allegato 2
-lett. C)
+Su questo tratto parziale la larghezza massima segnalata è di 2,30 m (cfr. lett. C)
 
-Strade di grande transito. O
+11
+
+741.272
+
+Circolazione stradale
 
 N.
 
 Ct.
 
-268
-268.1
-269
-270
 271
 272
 273
 
-SO-AG
 SO
-SO-BE
-SO-BE
-SO
-SO–BL
-SO-BL-BS
-
-274
-275
-276
-277
-278
-279
-280
-280.1
-280.2
-281
-282
-283
-284
-285
-285.1
-285.2
-286
-286.1
-287
-288
-288.1
-289
-290
-291
-292
-
-741.272
-
-Oensingen–Kestenholz–Murgenthal
-Kestenholz–Neuendorf–Kappel–Wangen
-Solothurn–Derendingen–Oberönz
-Biberist–Gerlafingen–Koppigen
 Gerlafingen–Kriegstetten
+SO–BL
 Breitenbach–Reigoldswil–Bad Bubendorf
-(F)–Flüh–Bättwil–Aesch–Dornachbrugg–Münchenstein
+SO-BL-BS (F)–Flüh–Bättwil–Aesch–Dornachbrugg–Münchenstein
 (Schwertrain)–Basel
-BE-SO-BL Röschenz–Challhöhe–Metzerlen–Mariastein–Flüh–Bättwil–
-Biel–Benken–Oberwil–Binningen
+SO-BL
+Röschenz–Challhöhe–Metzerlen–Mariastein–Flüh–Bättwil–
+Biel-Benken–Oberwil–Binningen
 AG
 Rheinfelden (N3)–Rheinfelden–Riburg–Möhlin
 SO-AG
@@ -1192,7 +1134,8 @@ Kölliken–Muhen
 AG
 Kölliken–Holziken
 AG
-Schöftland–Muhen–Oberentfelden–Unterentfelden (Distelberg)
+Schöftland–Muhen–Oberentfelden–Unterentfelden
+(Distelberg)
 AG
 Schöftland Zentrum–Schöftland Süd
 AG
@@ -1210,26 +1153,53 @@ AG
 Boniswil–Meisterschwanden
 AG
 Meisterschwanden–Fahrwangen
+AG
+Villmergen–Wohlen (Bullenberg)
+AG
+Eiken–Hardwald–(H7) Laufenburg
+AG
+Eiken–Sisseln
+AG-ZH
+Siggenthal Station–Ennetbaden–Wettingen–Würenlos–
+Weiningen–Zürich (Höngg)
 
-13
-
-741.272
-
-Circolazione stradale
-
-N.
-
-Ct.
-
+274
+275
+276
+277
+278
+279
+280
+280.1
+280.2
+281
+282
+283
+284
+285
+285.1
+285.2
+286
+286.1
+287
+288
+288.1
+289
+290
+291
+292
 293
 294
 294.1
 295
 
-AG
-AG
-AG
-AG-ZH
+12
+
+Strade di grande transito. O
+
+N.
+
+Ct.
 
 295.1
 295.2
@@ -1282,6 +1252,11 @@ BL-SO
 329
 329.1
 330
+331
+332
+332.1
+336
+337
 
 BL-SO
 BL-BS
@@ -1298,18 +1273,18 @@ BS
 SH
 TG
 SH
+SH
+SH
+TG
+ZH
+ZH
 
-14
+741.272
 
-Villmergen–Wohlen (Bullenberg)
-Eiken–Hardwald–(H7) Laufenburg
-Eiken–Sisseln
-Siggenthal Station–Ennetbaden–Wettingen–Würenlos–
-Weiningen–Zürich (Höngg)
-Siggenthal Station–Würenlingen–Tegerfelden–Zurzach
+Siggenthal Station–Würenlingen–Tegerfelden–Bad Zurzach
 Würenlingen–Endingen
 Frankental (Zürich)–Grünwald–Regensdorf (H17)
-Rheinbrücke Zurzach (H7)–(D)
+Rheinbrücke Bad Zurzach (H7)–(D)
 Windisch–Birrhard–Mellingen–Göslikon–Fischbach–
 Bremgarten–Mühlau–Sins–Gisikon–Inwil–Eschenbach–Rain–
 Sempach–Lippenrütti (H2)
@@ -1340,27 +1315,25 @@ Riehen–(D Weil)
 Schaffhausen–(D)–Laag–(D)–Ramsen–(H332)
 Ratihart (H13)–Diessenhofen–Bleichi–(H13)
 Stein am Rhein–(D)
+Thayngen (Anschluss West)–Hofen–(D)
+(D)–Ramsen–Hemishofen–Stein-am-Rhein-(H330)
+(SH)–Hemishofen–(H13)
+Hombrechtikon–Rüti
+Uster–Pfäffikon–Saland
+13
 
-Strade di grande transito. O
+741.272
+
+Circolazione stradale
 
 N.
 
 Ct.
 
-331
-332
-332.1
-336
-337
 338
 339
 
-SH
-SH
-TG
-ZH
-ZH
-ZH
+ZH-ZG
 ZH
 
 340
@@ -1389,14 +1362,13 @@ ZH
 363
 363.1
 363.2
+364
+364.1
+365
+366
+367
+14
 
-741.272
-
-Thayngen (Anschluss West)–Hofen–(D)
-(D)–Ramsen–Hemishofen–Stein-am-Rhein-(H330)
-(SH)–Hemishofen–(H13)
-Hombrechtikon–Rüti
-Uster–Pfäffikon–Saland
 Sihlbrugg–Wädenswil
 Illnau–Uster–Mönchaltorf–Esslingen–Oetwil am See–
 Hombrechtikon–Feldbach
@@ -1420,7 +1392,7 @@ ZH
 Zürich–Forch–Esslingen
 ZH
 Oetwil am See–Lehrüti (Anschluss Forch–Autostrasse)–
-Gossau–Grüt
+Gossau– Grüt
 ZH
 Ottikon (Anschluss Forch–Autostrasse)–Grüt–Wetzikon–
 Bäretswil–Bauma
@@ -1456,21 +1428,23 @@ LU
 Beromünster–Neudorf–Rothenburg–Emmen (Sprengi)
 LU
 Emmen–Süd (N2)–Sedel–Luzern (H4)
-15
+LU
+Wolhusen–Ruswil
+LU
+(H10 Landbrügg)–Flühli–Sörenberg
+LU
+Gettnau–Willisau
+LU
+Mosen–Aesch
+LU
+(H26)–Mettlen–Oberhofen–Ebikon
 
-741.272
-
-Circolazione stradale
+Strade di grande transito. O
 
 N.
 
 Ct.
 
-364
-364.1
-365
-366
-367
 368
 369
 370
@@ -1487,11 +1461,6 @@ Ct.
 382.2
 383
 
-LU
-LU
-LU
-LU
-LU
 ZG-SZ
 SZ
 SZ
@@ -1542,13 +1511,20 @@ TI
 TI
 TI
 
-16
+397
+398
+399
+399.1
+399.2
 
-Wolhusen–Ruswil
-(H10 Landbrügg)–Flühli–Sörenberg
-Gettnau–Willisau
-Mosen–Aesch
-(H26)–Mettlen–Oberhofen–Ebikon
+TI
+TI
+TI
+TI
+TI
+
+741.272
+
 Sins–Hünenberg–Holzhäusern–Risch–Küssnacht am Rigi
 Goldau–Steinen–Schwyz
 Wolfsprung (H2)–Morschach (Schwyzerhöhe–Rüti)
@@ -1583,29 +1559,27 @@ Bisio Balerna–Viasottobisio–Chiasso–Pobbia Novazzano
 Novazzano Boscherina–Marcetto–(I)
 Mendrisio–Genestrerio–Croce Grande–Boscherina–Brusata di
 Novazzano–(I)
+Chiasso–Pizzamiglio–(I)
+(I)–Fornasette–Ponte Tresa–Agno–Lamone (Ostarietta)
+Agno–Lugano–Gandria–(I)
+Lugano–Canobbio–Tesserete
+Viganello–Ruvigliana (Fulmignano/strada di Gandria)
+15
 
-Strade di grande transito. O
+741.272
+
+Circolazione stradale
 
 N.
 
 Ct.
 
-397
-398
-399
-399.1
-399.2
 400
 401
 402
 403
 404
 
-TI
-TI
-TI
-TI
-TI
 TI
 TI
 TI
@@ -1661,6 +1635,11 @@ GR
 422
 426
 427
+427.1
+428
+429
+430
+430.1
 
 GR
 GR
@@ -1669,14 +1648,14 @@ GR
 GL
 SG
 SZ-SG
+SG
+SG
+SG
+SG
+SG
 
-741.272
+16
 
-Chiasso–Pizzamiglio–(I)
-(I)–Fornasette–Ponte Tresa–Agno–Lamone (Ostarietta)
-Agno–Lugano–Gandria–(I)
-Lugano–Canobbio–Tesserete
-Viganello–Ruvigliana (Fulmignano/strada di Gandria)
 Manno–Cadempino
 Bioggio–Crespera–Cinque Vie–Lugano–Massagno
 Lugano Cornaredo–Ponte sul Cassarate–Piano Stampa
@@ -1711,21 +1690,20 @@ La Motta (H29)–Forcola di Livigno–(I)
 Schwanden–Elm
 Uznaberg–Neuhaus
 Reichenburg–Kaltbrunn–Gommiswald–Ricken
-17
+Bilten (N3)–Schänis (H17)
+Eschenbach–Schmerikon
+Ziegelbrücke–Weesen–Amden
+Wil–Oberuzwil–Flawil–Gossau
+Rickenbach–Kirchberg–Gähwil
+
+Strade di grande transito. O
 
 741.272
-
-Circolazione stradale
 
 N.
 
 Ct.
 
-427.1
-428
-429
-430
-430.1
 431
 432
 433
@@ -1752,112 +1730,82 @@ Ct.
 453
 454
 458
-458.1
 459
 462
 463
 465
 466
 466.1
-
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-SG-TG
-SG
-SG
-SG
-SG
-SG-TG
-SG-AR
-SG-AR
-SG-AR
-SG-AR-AI
-SG-GR
-SG-TG
-SG-TG
-SG
-SG
-SG
-AI
-AI
-AI-AR
-AR
-AR-SG
-TG
-TG
-TG
-
-18
-
-Bilten (N3)–Schänis (H17)
-Eschenbach–Schmerikon
-Ziegelbrücke–Weesen–Amden
-Wil–Oberuzwil–Flawil–Gossau
-Rickenbach–Kirchberg–Gähwil
-Lütisburg–Flawil
-Flawil–Degersheim
-Gams–Haag–(FL)
-Sevelen (H13)–(FL)
-Trübbach (H13)–(FL)
-Oberriet–(A)
-(H13)–Sennwald (N13)–(FL)
-Berneck–Au–(A)
-(H7)–St. Margrethen (N1)–(H13)
-Wil–Mettlen–Bürglen–Kehlhof
-Kriessern–Autostrasse (N13)
-Sargans (Postplatz/Schwefelbadplatz)–Sargans (N3)
-St. Gallen (Bild)–Abtwil
-(H16)–Autostrasse Ostumfahrung Wil
-Oberuzwil–Uzwil (N1)–Oberbüren–Niederbüren–Bischofszell
-St. Gallen–Eggersriet–Heiden–Berneck–Diepoldsau–(A)
-St. Gallen–Speicher–Trogen
-St. Gallen–Teufen–Gais–Altstätten
-Neu St. Johann–Schwägalp–Urnäsch–Appenzell–Gais
-Bad Ragaz–Maienfeld
-Lömmenschwil–Neukirch–Egnach
-Wittenbach–Arbon
-Kohlengruben (N1)–Goldach (H7)
-(H3)–Flums–Flumserberg
-(H7)–St. Gallen–Spisegg/St. Josefen–Engelburg (Kirchplatz)
-Appenzell–Weissbad–Wasserauen
-(H448)–Steinegg
-Appenzell–Hundwil
-Urnäsch–Waldstatt
-Waldstatt–Hundwil–Teufen–Trogen–Heiden–Rheineck
-Frauenfeld–Hüttwilen
-Frauenfeld–Wängi–Lommis–Affeltrangen–Märwil–Mettlen
-Aadorf–Matzingen (Alp)
-
-Strade di grande transito. O
-
-741.272
-
-N.
-
-Ct.
-
 467
 468
 468.1
 469
 470
 471
-472
-473
-474
 
+SG
+Lütisburg–Flawil
+SG
+Flawil–Degersheim
+SG
+Gams–Haag–(FL)
+SG
+Sevelen (H13)–(FL)
+SG
+Trübbach (H13)–(FL)
+SG
+Oberriet–(A)
+SG
+(H13)–Sennwald (N13)–(FL)
+SG
+Berneck–Au–(A)
+SG
+(H7)–St. Margrethen (N1)–(H13)
+SG-TG
+Wil–Mettlen–Bürglen–Kehlhof
+SG
+Kriessern–Autostrasse (N 13)
+SG
+Sargans (Postplatz/Schwefelbadplatz)–Sargans (N3)
+SG
+St. Gallen (Bild)–Abtwil
+SG
+(H16)–Autostrasse Ostumfahrung Wil
+SG-TG
+Oberuzwil–Uzwil (N1)–Oberbüren–Niederbüren–Bischofszell
+SG-AR
+St. Gallen–Eggersriet–Heiden–Berneck–Diepoldsau–(A)
+SG-AR
+St. Gallen–Speicher–Trogen
+SG-AR
+St. Gallen–Teufen–Gais–Altstätten
+SG-AR-AI Neu St. Johann–Schwägalp–Urnäsch–Appenzell–Gais
+SG-GR
+Bad Ragaz–Maienfeld
+SG-TG
+Lömmenschwil–Neukirch–Egnach
+SG-TG
+Wittenbach–Arbon
+SG
+Kohlengruben (N1)–Goldach (H7)
+SG
+(H3)–Flums–Flumserberg
+SG
+(H7)–St. Gallen–Spisegg/St. Josefen–Engelburg (Kirchplatz)
+AI
+Appenzell (H448)–Steinegg–Weissbad–Wasserauen
+AI-AR
+Appenzell–Hundwil
+AR
+Urnäsch–Waldstatt
+AR-SG
+Waldstatt–Hundwil–Teufen–Trogen–Heiden–Rheineck
+TG
+Frauenfeld–Hüttwilen
+TG
+Frauenfeld–Wängi–Lommis–Affeltrangen–Märwil–Mettlen
+TG
+Aadorf–Matzingen (Alp)
 TG
 Pfyn–Steckborn
 TG
@@ -1869,14 +1817,29 @@ Weinfelden–Mauren
 TG-SG-AR (D)–Kreuzlingen–Sulgen–Bischofszell–Gossau–Herisau
 TG-SG
 Scherzingen–Oberaach–Amriswil–St. Gallen
+17
+
+741.272
+
+Circolazione stradale
+
+N.
+
+Ct.
+
+472
+473
+474
+
 TG
+TG
+TG
+
 Bischofszell–Zihlschlacht–Amriswil–Schrofen
-TG
 Amriswil–Kesswil
-TG
 Amriswil–Neukirch–Arbon
 
-C. Strade principali aperte solo a veicoli larghi fino a 2,30 m13
+C. Strade principali aperte solo a veicoli larghi fino a 2,30 m
 N.
 
 Ct.
@@ -1897,23 +1860,25 @@ BE-JU
 541
 556
 558
+
+AG-SO
+AG-BL
+UR-GL
+GR
+
 559
 560
 561
 566
 567
 
-AG-SO
-AG-BL
-UR-GL
-GR
 GR
 TI
 TI
 GR
 GR
 
-13
+18
 
 Jaun–(BE)
 Orsières–Champex
@@ -1923,22 +1888,18 @@ Gorges du Pichoux (Hôtel de la Couronne)–Undervelier
 (Partie de la H248.4)
 Erlinsbach–Saalhöhe–Kienberg
 Rheinfelden (N3)–Magden–Buus–Gelterkinden
-Unterschächen–Klausenpass–Linthal (Teil der H17)
-Hinterrhein–San Bernardino–Pass–Mesocco (Teil der H13)
-Sta. Maria–Umbrailpass–(I)
+Bürglen Brügg–Klausenpass–Linthal (Teil der H17)
+Hinterrhein–San Bernardino-Pass–San Bernardino
+(Teil der H13)
+Umbrailpass–(I)
 (Domodossola)–Camedo–Intragna
-Passo del San Gottardo–Motto Bartola («Tremola»)
+St. Gotthardpass–Motto Bartola («Tremola»)
 Chur–Arosa
 Splügen–Splügenpass–(Chiavenna)
 
-Queste strade sono contrassegnate con il segnale «Larghezza massima 2,30 m» conformemente all’art. 5 cpv. 1 LCStr.
-
-19
+Strade di grande transito. O
 
 741.272
-
-Circolazione stradale
-
 Allegato 3
 (art. 4)
 
@@ -1968,4 +1929,10 @@ E 62
 E 712
 Genève–(Chambéry)
 
+19
+
+741.272
+
 20
+
+Circolazione stradale
