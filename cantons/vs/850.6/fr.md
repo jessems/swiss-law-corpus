@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.6/versions/2284/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.6/versions/2754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur l'intégration des personnes handicapées
 
-du 31.01.1991 (état 01.01.2018)
+du 31.01.1991 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -314,6 +314,10 @@ arrête:
 
 <sup>1</sup> Les décisions du département peuvent être attaquées auprès du Conseil d'Etat par un recours administratif. Pour le surplus, la loi sur la procédure et la juridiction administratives du 6 octobre 1976 s'applique.
 
+###### Art. 39a \* Fonds cantonal pour l'intégration socio-professionnelle
+
+<sup>1</sup> Le fonds cantonal pour l'intégration socio-professionnelle prévue dans la loi sur l'intégration et l'aide social peut être utilisé pour des personnes en situation de handicap.
+
 # 7 Dispositions finales
 
 ###### Art. 40 Dispositions d'application
@@ -356,6 +360,7 @@ RCV RO/AGS 1992 f 7 | d 9
 | 15.09.2011 | 01.01.2012 | Art. 35 al. 1 | modifié | BO/Abl. 38/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 35 al. 2 | abrogé | BO/Abl. 38/2011 |
 | 15.12.2016 | 01.01.2018 | Art. 22 al. 4 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 12.03.2020 | 01.01.2020 | Art. 39a | introduit | RO/AGS 2020-065, 2020-066 |
 
 # Tableau des modifications par disposition
 
@@ -376,3 +381,4 @@ RCV RO/AGS 1992 f 7 | d 9
 | Art. 35 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011 |
 | Art. 35 al. 2 | 16.06.2010 | 01.01.2011 | modifié | BO/Abl. 28/2010, 51/2010 |
 | Art. 35 al. 2 | 15.09.2011 | 01.01.2012 | abrogé | BO/Abl. 38/2011 |
+| Art. 39a | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |

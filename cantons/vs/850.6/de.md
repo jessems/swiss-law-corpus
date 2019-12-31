@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.6/versions/2284/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.6/versions/2754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Eingliederung behinderter Menschen
 
-vom 31.01.1991 (Stand 01.01.2018)
+vom 31.01.1991 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -314,6 +314,10 @@ beschliesst:
 
 <sup>1</sup> Gegen die Verfügungen des Departements kann beim Staatsrat Beschwerde eingereicht werden. Darüber hinaus sind die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 anwendbar.
 
+###### Art. 39a \* Kantonaler Fonds für die soziale und berufliche Integration
+
+<sup>1</sup> Der im Gesetz über die Eingliederung und die Sozialhilfe vorgesehene kantonale Fonds für die soziale und berufliche Integration kann zugunsten von Menschen mit Behinderung verwendet werden.
+
 # 7 Schlussbestimmungen
 
 ###### Art. 40 Vollzugsbestimmungen
@@ -356,6 +360,7 @@ CSW RO/AGS 1992 f 7 | d 9
 | 15.09.2011 | 01.01.2012 | Art. 35 Abs. 1 | geändert | BO/Abl. 38/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 35 Abs. 2 | aufgehoben | BO/Abl. 38/2011 |
 | 15.12.2016 | 01.01.2018 | Art. 22 Abs. 4 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 12.03.2020 | 01.01.2020 | Art. 39a | eingefügt | RO/AGS 2020-065, 2020-066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -376,3 +381,4 @@ CSW RO/AGS 1992 f 7 | d 9
 | Art. 35 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011 |
 | Art. 35 Abs. 2 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
 | Art. 35 Abs. 2 | 15.09.2011 | 01.01.2012 | aufgehoben | BO/Abl. 38/2011 |
+| Art. 39a | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
