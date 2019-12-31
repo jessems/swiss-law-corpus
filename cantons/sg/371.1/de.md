@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "371.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/78826/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/78827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15835"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur Bundesgesetzgebung über die Familienzulagen
-vom 27. Juni 2017 (Stand 1. Januar 2018)
+vom 27. Juni 2017 (Stand 1. Januar 2020)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 27. September 20161 Kenntnis genommen und
@@ -65,6 +65,12 @@ SR 836.1.
 nGS 2017-063
 
 371.1
+Art. 1a*
+
+Höhe der Familienzulagen
+
+Die Kinderzulage und die Ausbildungszulage liegen je Fr. 30.– über den Mindestansätzen nach der Bundesgesetzgebung über die Familienzulagen.
+1
 
 II. Zulagenordnung für Erwerbstätige in nichtlandwirtschaftlichen
 Berufen
@@ -116,6 +122,9 @@ zuständigen Departement ihre Tätigkeit als Durchführungsorgan im Kanton
 St.Gallen.
 1
 
+2
+
+371.1
 Art. 5
 
 Kantonale Familienausgleichskasse
@@ -125,9 +134,6 @@ Die kantonale Familienausgleichskasse ist eine selbständige öffentlich-rechtli
 Anstalt mit eigener Rechtspersönlichkeit und Sitz in St.Gallen.
 1
 
-2
-
-371.1
 Sie wird von der kantonalen AHV-Ausgleichskasse geführt und vergütet dieser
 die Verwaltungskosten.
 2
@@ -173,6 +179,13 @@ Die Zugehörigkeit zu einer Familienausgleichskasse richtet sich grundsätzlich
 nach der bereits bestehenden Mitgliedschaft bei einer AHV-Ausgleichskasse.
 1
 
+8
+
+sGS 350.1.
+
+3
+
+371.1
 Führt die jeweilige AHV-Ausgleichskasse keine eigene Familienausgleichskasse
 im Kanton und sind Arbeitgebende oder Selbständigerwerbende Mitglied eines
 Verbands, der eine Familienausgleichskasse nach Art. 3 dieses Erlasses führt,
@@ -181,14 +194,8 @@ schliessen sie sich dieser an.
 
 3
 
-8
-
 In allen anderen Fällen ist die kantonale Familienausgleichskasse zuständig.
-sGS 350.1.
 
-3
-
-371.1
 Die kantonale Familienausgleichskasse kontrolliert die Kassenzugehörigkeit von
 Arbeitgebenden und Selbständigerwerbenden.
 4
@@ -220,8 +227,8 @@ Art. 11
 Abrechnungsstellen
 
 Die kantonale Familienausgleichskasse kann den AHV-Ausgleichskassen, die
-keine Familienausgleichskasse im Kanton führen, auf Gesuch hin die Erhebung der
-Beiträge sowie die Feststellung des Anspruchs auf Familienzulagen übertragen.
+keine Familienausgleichskasse im Kanton führen, auf Gesuch hin die Erhebung
+der Beiträge sowie die Feststellung des Anspruchs auf Familienzulagen übertragen.
 1
 
 3. Finanzierung
@@ -238,17 +245,17 @@ des Mittelbedarfs der Familienausgleichskasse. Die Beiträge werden den Arbeitne
 Der Mittelbedarf ergibt sich aus:
 a) den Zulagenzahlungen;
 b) den Verwaltungskosten;
-c) den Einlagen in die Schwankungsreserve;
-d) der Ausgleichsabgabe.
 2
-
-Die Familienausgleichskasse legt für die angeschlossenen Beitragspflichtigen
-einen einheitlichen Beitragssatz fest. Für Selbständigerwerbende kann ein abweichender Beitragssatz bestimmt werden.
-3
 
 4
 
 371.1
+c) den Einlagen in die Schwankungsreserve;
+d) der Ausgleichsabgabe.
+Die Familienausgleichskasse legt für die angeschlossenen Beitragspflichtigen
+einen einheitlichen Beitragssatz fest. Für Selbständigerwerbende kann ein abweichender Beitragssatz bestimmt werden.
+3
+
 Art. 13
 
 Lastenausgleich
@@ -266,8 +273,8 @@ Art. 14
 
 b) Ausgleichsbeitrag
 
-Die Familienausgleichskassen, die eine Mehrbelastung aus den Zulagenzahlungen
-an Arbeitnehmerinnen und Arbeitnehmer oder an Selbständigerwerbende aufweisen, erhalten einen jährlichen Ausgleichsbeitrag.
+Die Familienausgleichskassen, die eine Mehrbelastung aus den Zulagenzahlungen an Arbeitnehmerinnen und Arbeitnehmer oder an Selbständigerwerbende
+aufweisen, erhalten einen jährlichen Ausgleichsbeitrag.
 1
 
 Als Mehrbelastung gelten die gewichteten Aufwendungen für die gesetzlichen
@@ -291,16 +298,9 @@ Die Familienausgleichskassen entrichten eine jährliche Ausgleichsabgabe.
 Das zuständige Departement setzt die Höhe der Ausgleichsabgabe fest.
 
 Die Ausgleichsabgabe übersteigt 0,3 Prozent der nach Art. 16 des Bundesgesetzes
-über die Familienzulagen vom 24. März 2006 10 beitragspflichtigen Einkommen
+über die Familienzulagen vom 24. März 200610 beitragspflichtigen Einkommen
 nicht.
 3
-
-Art. 16
-
-d) Vollzug
-
-Die vom zuständigen Departement bezeichnete Stelle erhebt die Ausgleichsabgaben und richtet die Ausgleichsbeiträge gestützt auf die Zahlen des Vorjahres aus.
-1
 
 9
 10
@@ -311,6 +311,13 @@ SR 836.2.
 5
 
 371.1
+Art. 16
+
+d) Vollzug
+
+Die vom zuständigen Departement bezeichnete Stelle erhebt die Ausgleichsabgaben und richtet die Ausgleichsbeiträge gestützt auf die Zahlen des Vorjahres aus.
+1
+
 Deckt der Ertrag aus den Ausgleichsabgaben die Summe aller Mehrbelastungen
 nicht, wird er unter die beitragsberechtigten Familienausgleichskassen im Verhältnis ihrer Mehrbelastung aufgeteilt und wird der Ausgleichsbeitrag entsprechend
 gekürzt.
@@ -324,7 +331,7 @@ Art. 17
 Durchführung
 
 Die Durchführung der Zulagenordnung für Nichterwerbstätige richtet sich nach
-Art. 19 und 20 des Bundesgesetzes über die Familienzulagen vom 24. März 200611.
+Art. 19 und 20 des Bundesgesetzes über die Familienzulagen vom 24. März 2006 11.
 1
 
 Die kantonale Familienausgleichskasse ist Durchführungsorgan. Sie besorgt die
@@ -386,29 +393,37 @@ nGS 48–35.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1a
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 nGS-Fundstelle
 2017-063
+2019-046
 
 Erlassdatum Vollzugsbeginn
 27.06.2017
 01.01.2018
+24.04.2019
+01.01.2020
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 27.06.2017
 01.01.2018
+Erlass
+24.04.2019
+01.01.2020
+Art. 1a
 
 8
 
-Bestimmung
-Erlass
-
 Änderungstyp
 Grunderlass
+eingefügt
 
 nGS-Fundstelle
 2017-063
+2019-046
