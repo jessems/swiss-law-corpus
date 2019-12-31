@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.11"
 title: "Fischereigesetz"
 lang: "de"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/100216/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/100222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19558"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 923.11
 
 Fischereigesetz (FiG)
-vom 21.06.1995 (Stand 01.11.2009)
+vom 21.06.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 22 Absatz 2 des Bundesgesetzes vom 21. Juni 1991 über
@@ -402,7 +402,7 @@ Fischnährtiere sowie deren Lebensräume beschaffen.
 
 Sie kann weitere Angaben, insbesondere eine Statistik über Besatzmassnahmen verlangen.
 
-3 Fischereiregal
+3 Fischereiregal und Hegebeitrag *
 Art. 28
 Grundsatz
 1
@@ -457,7 +457,7 @@ Art. 33
 1
 Die Inhaberinnen und die Inhaber eines Angelfischerpatentes sind verpflichtet, bei der Ausübung der Fischerei Patent, Fangstatistik und die weiteren erforderlichen Ausweise auf sich zu tragen und den Aufsichtsorganen auf Aufforderung hin vorzuweisen. *
 Art. 34
-5. Jugendliche
+5. Jugendliche, Auszubildende *
 1
 Jugendlichen wird bis zum Ende des Kalenderjahres, in welchem sie das 16.
 Altersjahr erreichen, eine Jugendkarte erteilt.
@@ -469,6 +469,9 @@ hat und selbst im Besitze eines Patentes ist.
 
 Diese Einschränkung gilt nicht für die Ausübung der Freiangelei.
 
+4
+
+Auszubildenden wird ab dem Kalenderjahr, in dem sie das 17. Altersjahr erreichen, bis zum Ende des Kalenderjahres, in dem sie das 25. Altersjahr erreichen, eine Ausbildungskarte erteilt. *
 Art. 35
 Pacht
 1
@@ -497,20 +500,50 @@ Regalgebühren
 Der Kanton erhebt für die von ihm erteilten Patente Regalgebühren.
 2
 
-Von Jugendlichen wird ein ermässigter Ansatz erhoben.
-
-3
-
-Für Kollektivpatente werden lediglich Verwaltungsgebühren erhoben.
+Von Jugendlichen und Auszubildenden wird ein ermässigter Ansatz erhoben. *
 
 923.11
+3
 
 10
+
+Für Kollektivpatente werden lediglich Verwaltungsgebühren erhoben.
 
 Art. 38
 2. Angelfischerpatent
 1
 Die Gebührenhöhe für Angelfischerpatente richtet sich nach der Gültigkeitsdauer, wobei folgende Ansätze gelten: *
+a * für ein Kalenderjahr:
+CHF 250
+b * für ein Kalenderjahr (einschliesslich Köderfischfang):
+CHF 280
+c * für 30 Tage:
+CHF 180
+d * für sieben Tage:
+CHF 100
+e * für einen Tag:
+CHF 32
+f * Gastpatent während eines Kalenderjahres:
+CHF 85
+2
+Personen ohne Wohnsitz im Kanton entrichten für Angelfischerpatente nach
+Absatz 1 Buchstaben a bis c die doppelten Gebühren. *
+3
+
+Die Gebühren für die Jugendkarten betragen für alle Bewerberinnen und Bewerber *
+a * für ein Kalenderjahr:
+CHF 72
+b * für ein Kalenderjahr (einschliesslich Köderfischfang):
+CHF 96
+c * für 30 Tage:
+CHF 48
+d * für sieben Tage:
+CHF 34
+e * für einen Tag:
+CHF 20
+3a
+Die Gebühren für die Ausbildungskarten betragen für alle Bewerberinnen und
+Bewerber *
 a
 b
 c
@@ -519,39 +552,17 @@ e
 f
 
 für ein Kalenderjahr:
-CHF 200
+CHF 125
 für ein Kalenderjahr (einschliesslich Köderfischfang):
-CHF 225
+CHF 140
 für 30 Tage:
-CHF 150
+CHF 90
 für sieben Tage:
+CHF 50
+für einen Tag:
+CHF 26
+Gastpatent während eines Kalenderjahres:
 CHF 85
-für einen Tag:
-CHF 28
-Gastpatent während eines Kalenderjahrs:
-CHF 70
-2
-Personen ohne Wohnsitz im Kanton entrichten für Angelfischereipatente nach
-Absatz 1 Buchstaben a bis c die doppelten Gebühren. *
-3
-
-Die Gebühren für die Jugendkarten betragen für alle Bewerberinnen und Bewerber *
-a
-b
-c
-d
-e
-
-für ein Kalenderjahr:
-CHF 60
-für ein Kalenderjahr (einschliesslich Köderfischfang):
-CHF 80
-für 30 Tage:
-CHF 40
-für sieben Tage:
-CHF 28
-für einen Tag:
-CHF 17
 4
 Aus besonderen Gründen, namentlich für Organe der Fischereiaufsicht und
 zu Promotionszwecken, können Gratispatente abgegeben werden. *
@@ -560,6 +571,11 @@ Art. 39
 1
 Personen mit Wohnsitz in anderen Kantonen entrichten die einfachen Gebühren, wenn der betreffende Kanton grundsätzlich jedermann zum Fischfang in
 den hierzu geeigneten Gewässern zulässt und hinsichtlich Gebühren Gegenrecht hält.
+
+11
+
+923.11
+
 2
 
 Der Regierungsrat kann durch Verordnung weitere Gebietskörperschaften bezeichnen, für welche die Regelung gemäss Absatz 1 gelten soll.
@@ -573,18 +589,13 @@ b
 für ein Patent der Kategorie I:
 für ein Patent der Kategorie II:
 
+CHF 1350
+CHF 675
+
 Art. 41
 5. Teuerungsanpassung
 1
 Der Regierungsrat passt die Ansätze periodisch der Teuerung an.
-
-CHF 1350
-CHF 675
-
-11
-
-923.11
-
 Art. 42
 6. Rückerstattung
 1
@@ -593,6 +604,16 @@ Art. 43
 7. Zweckbindung
 1
 Mindestens fünf Prozent der Gebühreneinnahmen sind für Renaturierungsund Bewirtschaftungsmassnahmen Dritter zu verwenden.
+Art. 43a * Hegearbeit und Hegebeitrag
+1
+Beim Erwerb eines Angelfischerpatentes gemäss Artikel 38 Absatz 1 Buchstaben a und b ist der Nachweis für geleistete Hegearbeit zu erbringen.
+2
+
+Wird dieser Nachweis nicht erbracht, ist zusätzlich zur Regalgebühr ein Hegebeitrag geschuldet.
+3
+
+Der jährliche Hegebeitrag beträgt mindestens 20 Franken und höchstens 100
+Franken.
 Art. 44
 
 Private Fischereirechte
@@ -612,6 +633,11 @@ Art. 45
 1
 Bei der Veräusserung eines privaten Fischereirechts steht dem Kanton ein
 Vorkaufsrecht zu.
+
+923.11
+
+12
+
 2
 
 Die Veräusserung ist der zuständigen Stelle der Volkswirtschaftsdirektion anzuzeigen.
@@ -627,7 +653,7 @@ Der Kanton kann im Rahmen des Voranschlags Abgeltungen gewähren
 a
 b
 
-1)
+c*
 
 für Sanierungsmassnahmen bei konzessionsbedürftigen Anlagen, welche
 die Fischwanderung erschweren oder verhindern, falls diese Massnahmen ohne die Abgeltung wirtschaftlich nicht tragbar wären,
@@ -636,14 +662,6 @@ Massnahmen zur Verbesserung der Lebensbedingungen der Fische,
 Krebse und Fischnährtiere sowie zur lokalen Wiederherstellung zerstörter
 Lebensräume, sofern diese Massnahmen ausschliesslich im Interesse der
 Fischerei liegen,
-
-SR 210
-
-923.11
-c*
-
-12
-
 für Tätigkeiten im Zusammenhang mit der Ausgabe von Angelfischerpatenten sowie der Erfassung und Auswertung der Fischfangstatistik.
 
 Art. 47
@@ -672,6 +690,14 @@ Art. 48
 Nebenbestimmungen
 1
 Die Beitragsgewährung kann mit Bedingungen und Auflagen versehen werden.
+1)
+
+SR 210
+
+13
+
+923.11
+
 Art. 49
 Rückforderung
 1
@@ -688,10 +714,6 @@ Die zuständige Stelle der Volkswirtschaftsdirektion sorgt für eine angemessene
 2
 
 Sie koordiniert ihre Öffentlichkeitsarbeit mit jener von Dritten.
-
-13
-
-923.11
 
 Art. 51
 Fischzuchtanlagen
@@ -720,7 +742,15 @@ Die Aufsichtsorgane vertreten sich gegenseitig, wo es die Aufgabe erlaubt
 oder die Situation es erfordert. *
 3
 
+1)
+
 Das Kantonsgebiet wird in Fischereiaufsichtskreise eingeteilt.1)
+
+Entspricht dem bisherigen Absatz 2
+
+923.11
+
+14
 
 Art. 53
 Rechte der Fischereiaufsichtsorgane
@@ -741,19 +771,11 @@ Die kantonalen Fischereiaufseherinnen und Fischereiaufseher sind insbesondere ve
 a
 b
 c
-1)
 
 die Leitung der Aufsichtskreise,
 den Betrieb der kantonalen Fischzuchtanlagen und
 die Überwachung der Berufs- und Angelfischerei.
-Entspricht dem bisherigen Absatz 2
-
-923.11
-
-14
-
 3
-
 Die zuständige Stelle der Volkswirtschaftsdirektion zieht zur Unterstützung
 der kantonalen Aufsichtsorgane freiwillige Fischereiaufseherinnen und Fischereiaufseher bei.
 Art. 55
@@ -777,13 +799,20 @@ Die Haftpflichtbestimmungen der Bundesgesetzgebung sind anwendbar.
 2
 
 a
-b
-c
 
 Bei der Berechnung des Schadens sind insbesondere zu berücksichtigen
 die Verminderung des Ertragsvermögens der geschädigten Fischgewässer,
+
+15
+
+923.11
+
+b
+
 die Aufwendungen für die Durchführung von Massnahmen zur Wiederherstellung des ursprünglichen Zustandes und
 die durch das Schadenereignis verursachten Umtriebe.
+
+c
 
 Art. 57
 Kosten für vorsorgliche Massnahmen
@@ -800,11 +829,6 @@ Art. 59
 Streitigkeiten
 1
 Die zuständige Stelle der Volkswirtschaftsdirektion macht ihre Ansprüche gegen die haftpflichtige Person mittels Verfügung geltend.
-
-15
-
-923.11
-
 2
 
 Das Verwaltungsgericht beurteilt öffentlichrechtliche Ansprüche von Privatpersonen gegen den Kanton im Klageverfahren.
@@ -820,19 +844,25 @@ Art. 60
 Mit Busse bis zu 20'000 Franken wird bestraft, wer *
 a
 b
+c
+d
 
 die Fischerei ohne Berechtigung ausübt;
 ohne Bewilligung eine bewilligungspflichtige Handlung vornimmt oder eine
 Bewilligung verletzt;
-c
 eine Handlung begeht, die zu einer nachhaltigen Schädigung der Fische,
 Krebse oder Fischnährtiere führt;
-d
 die Vorschriften über die Schongebiete und -zeiten, die Fang- und Bewirtschaftungsbeschränkungen, die Fischereiverbote, die Sorgfaltspflichten,
 die Fang- und Hilfsgeräte, die Fangmethoden, die Fangmindestmasse,
 den Laichfischfang, den Fang von Köderfischen und Fischnährtieren, die
 Wettfischen, die Schutz- und Nutzungsvorschriften missachtet;
+
+923.11
+
+16
+
 e
+
 ohne Zustimmung der zuständigen Stelle der Volkswirtschaftsdirektion die
 Begehung der Ufer mit kantonalem Fischereirecht behindert oder verunmöglicht;
 f * die Pflicht zur Führung und Einreichung der Fangstatistik missachtet oder
@@ -852,11 +882,6 @@ Art. 62
 Strafverfolgung
 1
 Die Strafverfolgung obliegt den ordentlichen Behörden der Strafrechtspflege.
-
-923.11
-
-16
-
 2
 
 Die zuständige Stelle der Volkswirtschaftsdirektion kann im Strafverfahren
@@ -882,6 +907,11 @@ Die zuständige Stelle der Volkswirtschaftsdirektion kann die Patenterteilung
 verweigern oder ein erteiltes Patent entziehen, falls jemand in schwerer Weise
 oder wiederholt gegen Fischereivorschriften verstossen oder beim Patentbezug
 falsche oder irreführende Angaben gemacht hat.
+
+17
+
+923.11
+
 Art. 66
 Mitteilung
 1
@@ -903,11 +933,6 @@ Art. 67
 Vollzug
 1
 Soweit dieses Gesetz nichts anderes bestimmt, obliegt der Vollzug der eidgenössischen und kantonalen Vorschriften der Fischereigesetzgebung der zuständigen Stelle der Volkswirtschaftsdirektion.
-
-17
-
-923.11
-
 2
 
 Die zuständige Stelle der Volkswirtschaftsdirektion kann für die Erfüllung ihrer
@@ -921,61 +946,55 @@ Ausführungsverordnung
 Der Regierungsrat bezeichnet in der Verordnung die Patentgewässer.
 2
 
-Er erlässt Ausführungsvorschriften, insbesondere über
-
 a
 b
 c
 d
 e
-f
-g
-h
-i
-k
-l
-m
-n
-o
-p*
-q
-r
-s
-t*
-1)
 
+Er erlässt Ausführungsvorschriften, insbesondere über
 den Schutz vor Beeinträchtigungen während der Schonzeit,
 die Beschränkung der Ausübung von sportlichen Aktivitäten in Gewässern,
 allgemeine zeitliche Beschränkungen der Ausübung der Fischerei,
 die Gewährung von Beiträgen,
 Fang- und Bewirtschaftungsbeschränkungen sowie Fischereiverbote zum
 Schutz der gefährdeten Arten und Rassen sowie deren Lebensräume,
-die Vorbereitung und Durchführung von Massnahmen für Neuanlagen gemäss Artikel 9 Absatz 1 des Bundesgesetzes über die Fischerei 1) sowie
-von Verbesserungs- und Wiederherstellungsmassnahmen,
-Fanggeräte und -methoden, einschliesslich der Grundsätze über die Festlegung der Anzahl der von den Berufsfischern einzusetzenden Fanggeräte,
-die Schongebiete,
-Fangzahlbeschränkungen,
-die Sorgfaltspflichten beim Umgang mit Wassertieren,
-den Fang von Laich- und Köderfischen sowie von Fischnährtieren,
-Sonderfänge,
-Fangstatistiken,
-die Freiangelei,
-die Abgabe von unpersönlichen Gastpatenten und Kollektivpatenten,
-die Verpachtung der Fischgewässer, einschliesslich der Grundsätze über
-deren Bewirtschaftung sowie über die Ausübung der Fischerei in diesen,
-die Aufteilung des Kantonsgebietes in Fischereiaufsichtskreise,
-die Dauer der Schonzeiten und über die Fangmindestmasse unter Vorbehalt der bundesrechtlichen Vorschriften und
-die Modalitäten der Patentausgabe.
-
-SR 923.0
 
 923.11
 
 18
 
-3
+f
 
-Er kann seine Befugnisse gemäss Absatz 2 Buchstabe e bis t an die Volkswirtschaftsdirektion übertragen. *
+die Vorbereitung und Durchführung von Massnahmen für Neuanlagen gemäss Artikel 9 Absatz 1 des Bundesgesetzes über die Fischerei 1) sowie
+von Verbesserungs- und Wiederherstellungsmassnahmen,
+g
+Fanggeräte und -methoden, einschliesslich der Grundsätze über die Festlegung der Anzahl der von den Berufsfischern einzusetzenden Fanggeräte,
+h
+die Schongebiete,
+i
+Fangzahlbeschränkungen,
+k
+die Sorgfaltspflichten beim Umgang mit Wassertieren,
+l
+den Fang von Laich- und Köderfischen sowie von Fischnährtieren,
+m Sonderfänge,
+n
+Fangstatistiken,
+o
+die Freiangelei,
+p * die Abgabe von unpersönlichen Gastpatenten und Kollektivpatenten,
+q
+die Verpachtung der Fischgewässer, einschliesslich der Grundsätze über
+deren Bewirtschaftung sowie über die Ausübung der Fischerei in diesen,
+r
+die Aufteilung des Kantonsgebietes in Fischereiaufsichtskreise,
+s * die Dauer der Schonzeiten und über die Fangmindestmasse unter Vorbehalt der bundesrechtlichen Vorschriften,
+t * die Modalitäten der Patentausgabe und
+u * die Erbringung des Nachweises für geleistete Hegearbeit und die Höhe
+des Hegebeitrags.
+3
+Er kann seine Befugnisse gemäss Absatz 2 Buchstaben e bis u an die Volkswirtschaftsdirektion übertragen. *
 Art. 69
 Verwaltungsrechtspflege
 1
@@ -988,7 +1007,17 @@ Beschwerde an die Volkswirtschaftsdirektion. *
 3
 
 Im Übrigen gelten die Vorschriften des Gesetzes vom 23. Mai 1989 über die
-Verwaltungsrechtspflege (VRPG)1). *
+Verwaltungsrechtspflege (VRPG)2). *
+
+1)
+2)
+
+SR 923.0
+BSG 155.21
+
+19
+
+923.11
 
 9 Übergangs- und Schlussbestimmungen
 Art. 70
@@ -997,7 +1026,7 @@ Vorschriften zur Beschränkung der Ausübung sportlicher Aktivitäten
 1
 Bis der erforderliche Schutz in allgemeinverbindlich erklärten Vereinbarungen
 gemäss Artikel 14 Absatz 2 geregelt ist, kann der Regierungsrat die notwendigen Einschränkungen nach Anhören der betroffenen Kreise durch Verordnung
-erlassen.2)
+erlassen.1)
 Art. 71
 Anwendbares Recht
 1
@@ -1011,40 +1040,22 @@ Folgende Erlasse werden geändert:
 2.
 3.
 
-Gesetz vom 3. Dezember 1950 über die Nutzung des Wassers 3):
-Gesetz vom 9. April 1967 über Jagd, Wild- und Vogelschutz4):
-Naturschutzgesetz vom 15. September 19925):
+Gesetz vom 3. Dezember 1950 über die Nutzung des Wassers 2):
+Gesetz vom 9. April 1967 über Jagd, Wild- und Vogelschutz3):
+Naturschutzgesetz vom 15. September 19924):
 
 Art. 73
 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
-1)
-2)
-
-3)
-4)
-5)
+2.
+3.
 
 Gesetz vom 4. Dezember 1960 über die Fischerei,
-BSG 155.21
-Durch die Redaktionskommission am 4. August 1995 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
-Aufgehoben durch Wassernutzungsgesetz vom 23.11. 1997; BSG 752.41
-Aufgehoben durch G vom 25. 3. 2002 über Jagd und Wildtierschutz; BSG 922.11
-BSG 426.11
-
-19
-
-923.11
-
-2.
-
 Gesetz vom 14. Dezember 1865 über die Bereinigung und den Loskauf
 der Fischezenrechte,
 Dekret vom 13. November 1991 über die Fischereigebühren.
-
-3.
 
 Art. 74
 Inkrafttreten
@@ -1053,18 +1064,33 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Bern, 21. Juni 1995
 
+1)
+
+2)
+3)
+4)
+
 Im Namen des Grossen Rates
 Der Präsident: Emmenegger
 Der Staatsschreiber: Nuspliger
+
+Durch die Redaktionskommission am 4. August 1995 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+Aufgehoben durch Wassernutzungsgesetz vom 23.11. 1997; BSG 752.41
+Aufgehoben durch G vom 25. 3. 2002 über Jagd und Wildtierschutz; BSG 922.11
+BSG 426.11
+
+923.11
+
+20
 
 RRB Nr. 3301 vom 29. November 1995:
 Inkraftsetzung auf den 1. Januar 1996
 Vom Eidgenössischen Departement des Innern genehmigt am 13. September
 1995.
 
-923.11
+21
 
-20
+923.11
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1098,6 +1124,18 @@ Beschluss
 20.11.2008
 20.11.2008
 20.11.2008
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
 
 Inkrafttreten
 01.01.1996
@@ -1130,6 +1168,18 @@ Inkrafttreten
 01.11.2009
 01.11.2009
 01.11.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -1162,6 +1212,18 @@ Art. 68 Abs. 2, p
 Art. 68 Abs. 2, t
 Art. 68 Abs. 3
 Art. 69 Abs. 1
+Titel 3
+Art. 34
+Art. 34 Abs. 4
+Art. 37 Abs. 2
+Art. 38 Abs. 1, a
+Art. 38 Abs. 1, b
+Art. 38 Abs. 1, c
+Art. 38 Abs. 1, d
+Art. 38 Abs. 1, e
+Art. 38 Abs. 1, f
+Art. 38 Abs. 2
+Art. 38 Abs. 3, a
 
 Änderung
 Erstfassung
@@ -1192,6 +1254,18 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -1226,8 +1300,82 @@ BAG-Fundstelle
 09-100
 09-100
 09-100
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
 
-21
+923.11
+Beschluss
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+
+22
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Art. 38 Abs. 3, b
+Art. 38 Abs. 3, c
+Art. 38 Abs. 3, d
+Art. 38 Abs. 3, e
+Art. 38 Abs. 3a
+Art. 43a
+Art. 68 Abs. 2, s
+Art. 68 Abs. 2, t
+Art. 68 Abs. 2, u
+Art. 68 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+
+BAG-Fundstelle
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+
+23
 
 923.11
 
@@ -1235,17 +1383,35 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 17 Abs. 2
+Titel 3
 Art. 31
 Art. 31 Abs. 3
 Art. 32
 Art. 33 Abs. 1
+Art. 34
+Art. 34 Abs. 4
 Art. 36
+Art. 37 Abs. 2
 Art. 38 Abs. 1
+Art. 38 Abs. 1, a
+Art. 38 Abs. 1, b
+Art. 38 Abs. 1, c
+Art. 38 Abs. 1, d
+Art. 38 Abs. 1, e
+Art. 38 Abs. 1, f
+Art. 38 Abs. 2
 Art. 38 Abs. 2
 Art. 38 Abs. 2
 Art. 38 Abs. 3
+Art. 38 Abs. 3, a
+Art. 38 Abs. 3, b
+Art. 38 Abs. 3, c
+Art. 38 Abs. 3, d
+Art. 38 Abs. 3, e
+Art. 38 Abs. 3a
 Art. 38 Abs. 4
 Art. 40
+Art. 43a
 Art. 46 Abs. 1, c
 Art. 52 Abs. 1, a
 Art. 52 Abs. 1, b
@@ -1257,27 +1423,39 @@ Art. 60 Abs. 1, f
 Art. 60 Abs. 1, i
 Art. 65
 Art. 67 Abs. 2
-Art. 68 Abs. 2, p
-Art. 68 Abs. 2, t
-Art. 68 Abs. 3
-Art. 69 Abs. 1
-Art. 69 Abs. 2
-Art. 69 Abs. 3
 
 Beschluss
 21.06.1995
 20.11.2008
+06.06.2018
 20.11.2008
 20.11.2008
 20.11.2008
 20.11.2008
+06.06.2018
+06.06.2018
 20.11.2008
+06.06.2018
 20.11.2008
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
 25.03.2002
 20.11.2008
+06.06.2018
+20.11.2008
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
 20.11.2008
 20.11.2008
-20.11.2008
+06.06.2018
 20.11.2008
 25.03.2002
 25.03.2002
@@ -1289,27 +1467,39 @@ Beschluss
 20.11.2008
 20.11.2008
 20.11.2008
-20.11.2008
-20.11.2008
-20.11.2008
-20.11.2008
-10.04.2008
-10.04.2008
 
 Inkrafttreten
 01.01.1996
 01.11.2009
+01.01.2020
 01.11.2009
 01.11.2009
 01.11.2009
 01.11.2009
+01.01.2020
+01.01.2020
 01.11.2009
+01.01.2020
 01.11.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.05.2003
 01.11.2009
+01.01.2020
+01.11.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.11.2009
 01.11.2009
-01.11.2009
+01.01.2020
 01.11.2009
 01.05.2003
 01.05.2003
@@ -1321,15 +1511,14 @@ Inkrafttreten
 01.11.2009
 01.11.2009
 01.11.2009
-01.11.2009
-01.11.2009
-01.11.2009
-01.11.2009
-01.01.2009
-01.01.2009
 
 Änderung
 Erstfassung
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
 geändert
 Titel geändert
 eingefügt
@@ -1340,8 +1529,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1352,28 +1554,40 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
 geändert
 
 BAG-Fundstelle
 95-110
 09-100
+18-091
 09-100
 09-100
 09-100
 09-100
+18-091
+18-091
 09-100
+18-091
 09-100
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
 02-68, 03-33
 09-100
+18-091
+09-100
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
 09-100
 09-100
-09-100
+18-091
 09-100
 02-68, 03-33
 02-68, 03-33
@@ -1385,9 +1599,65 @@ BAG-Fundstelle
 09-100
 09-100
 09-100
+
+923.11
+Element
+Art. 68 Abs. 2, p
+Art. 68 Abs. 2, s
+Art. 68 Abs. 2, t
+Art. 68 Abs. 2, t
+Art. 68 Abs. 2, u
+Art. 68 Abs. 3
+Art. 68 Abs. 3
+Art. 69 Abs. 1
+Art. 69 Abs. 2
+Art. 69 Abs. 3
+
+24
+Beschluss
+20.11.2008
+06.06.2018
+20.11.2008
+06.06.2018
+06.06.2018
+20.11.2008
+06.06.2018
+20.11.2008
+10.04.2008
+10.04.2008
+
+Inkrafttreten
+01.11.2009
+01.01.2020
+01.11.2009
+01.01.2020
+01.01.2020
+01.11.2009
+01.01.2020
+01.11.2009
+01.01.2009
+01.01.2009
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
 09-100
+18-091
 09-100
+18-091
+18-091
 09-100
+18-091
 09-100
 08-109
 08-109
