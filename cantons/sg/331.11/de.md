@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/74730/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/74732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur Bundesgesetzgebung über die Krankenversicherung
-vom 9. November 1995 (Stand 1. Januar 2015)
+vom 9. November 1995 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 23. Mai 19951 Kenntnis genommen und
@@ -43,7 +43,7 @@ Art. 2*
 Departement
 
 Das zuständige Departement vollzieht die Bundes- und die kantonale Gesetzgebung über die Krankenversicherung, soweit dieses Gesetz sowie das Gesetz über
-die Spitalplanung und -finanzierung vom 31. Januar 20124 keine andere Zuständigkeit vorsehen.
+die Spitalplanung und -finanzierung vom 31. Januar 2012 4 keine andere Zuständigkeit vorsehen.
 1
 
 1
@@ -111,8 +111,18 @@ Versicherung erteilt oder nicht versichert ist, auf, sich unverzüglich versiche
 lassen.
 2
 
-Sie weist eine versicherungspflichtige Person, die nicht innert vierzehn Tagen dieser Aufforderung nachgekommen ist, einem Versicherer zur Aufnahme zu.
+Sie weist eine versicherungspflichtige Person, die nicht innert vierzehn Tagen
+dieser Aufforderung nachgekommen ist, einem Versicherer zur Aufnahme zu.
 3
+
+Art. 7
+
+Auskunft
+a) versicherungspflichtige Person
+
+Eine versicherungspflichtige Person erteilt der Kontrollstelle Auskunft, bei wem
+sie versichert ist.
+1
 
 5
 
@@ -122,15 +132,6 @@ Art. 89 des BG über die Krankenversicherung vom 18. März 1994 (Referendumsvorl
 BBl 1994 II, 236).
 
 331.11
-Art. 7
-
-Auskunf
-a) versicherungspflichtige Person
-
-Eine versicherungspflichtige Person erteilt der Kontrollstelle Auskunft, bei wem
-sie versichert ist.
-1
-
 Art. 8
 
 b) Versicherer
@@ -174,13 +175,6 @@ Die zuständige politische Gemeinde teilt der Sozialversicherungsanstalt mit, ob
 die betroffene versicherte Person finanzielle Sozialhilfe bezieht.
 2
 
-6
-
-sGS 381.1.
-
-3
-
-331.11
 Art. 8c*
 
 Liste der betriebenen versicherten Personen
@@ -192,11 +186,22 @@ Art. 64 a Abs. 7 des Bundesgesetzes über die Krankenversicherung vom 18. März
 1
 
 Von der Aufnahme in die Liste sind ausgenommen:
-a) versicherte Personen, die finanzielle Sozialhilfe 8 beziehen;
-b) versicherte Personen, die Ergänzungsleistungen beziehen;
-c) Kinder bis zum vollendeten 18. Altersjahr.
+a) versicherte Personen, die finanzielle Sozialhilfe8 beziehen;
 2
 
+6
+7
+8
+
+sGS 381.1.
+SR 832.10.
+Art. 9 bis 27 des Sozialhilfegesetzes vom 27. September 1998, sGS 381.1.
+
+3
+
+331.11
+b) versicherte Personen, die Ergänzungsleistungen beziehen;
+c) Kinder bis zum vollendeten 18. Altersjahr.
 Die Sozialversicherungsanstalt streicht die versicherte Person aus der Liste, nachdem der Versicherer die Aufhebung der Leistungssistierung mitgeteilt hat.
 3
 
@@ -236,17 +241,6 @@ Die Sozialversicherungsanstalt protokolliert die Einsichtnahme.
 
 Die Einsichtnahme in die Liste ist kostenlos.
 
-7
-8
-9
-
-4
-
-SR 832.10.
-Art. 9 bis 27 des Sozialhilfegesetzes vom 27. September 1998, sGS 381.1.
-SR 832.10.
-
-331.11
 Art. 8f*
 
 d) Leistungssistierung
@@ -256,15 +250,25 @@ und im Betreibungsverfahren ein Fortsetzungsbegehren gestellt wurde.
 1
 
 Die Leistungssistierung beginnt am Tag der Mitteilung an die versicherte Person
-durch den Versicherer. Sie erfasst jene Leistungen, die während der Dauer der Sis tierung erbracht werden.
+durch den Versicherer. Sie erfasst jene Leistungen, die während der Dauer der Sistierung erbracht werden.
 2
 
 Die Leistungssistierung endet:
 a) mit dem Eintritt der versicherten Person in die finanzielle Sozialhilfe;
 b) mit der Ausrichtung von Ergänzungsleistungen an die versicherte Person;
-c) mit dem zustimmenden oder ablehnenden Entscheid der Sozialversicherungsanstalt über die Übernahme des nach Art. 64a Abs. 4 des Bundesgesetzes über
-die Krankenversicherung vom 18. März 199410 auf den Kanton fallenden Anteils der Forderung, die Gegenstand des Fortsetzungsbegehrens war.
 3
+
+9
+
+4
+
+SR 832.10.
+
+331.11
+c)
+
+mit dem zustimmenden oder ablehnenden Entscheid der Sozialversicherungsanstalt über die Übernahme des nach Art. 64a Abs. 4 des Bundesgesetzes über
+die Krankenversicherung vom 18. März 199410 auf den Kanton fallenden Anteils der Forderung, die Gegenstand des Fortsetzungsbegehrens war.
 
 1ter. Uneinbringliche Prämien und Kostenbeteiligungen*
 Art. 8g*
@@ -277,8 +281,7 @@ Der Versicherer meldet der Sozialversicherungsanstalt den Gesamtbetrag der
 Forderungen, die zur Ausstellung des Verlustscheins oder eines diesem gleichzusetzenden Rechtstitels geführt haben.
 1
 
-Dem Verlustschein sind rechtskräftige Verfügungen über die Leistung finanzieller
-Sozialhilfe gleichgesetzt.
+Dem Verlustschein sind rechtskräftige Verfügungen über die Leistung finanzieller Sozialhilfe gleichgesetzt.
 2
 
 Art. 8h*
@@ -297,18 +300,9 @@ Verlustscheine.
 Der Sozialversicherungsanstalt werden die nach Abs. 1 und 2 dieser Bestimmung
 ermittelten Nettokosten vergütet:
 a) durch den Kanton zu 77 Prozent;
+b) durch die politischen Gemeinden zu 23 Prozent.
 3
 
-10
-11
-
-SR 832.10.
-SR 832.102.
-
-5
-
-331.11
-b) durch die politischen Gemeinden zu 23 Prozent.
 Der Anteil der politischen Gemeinden wird nach der Bevölkerung gemäss der
 letzten Erhebung der kantonalen Statistikstelle berechnet.*
 4
@@ -320,10 +314,18 @@ Art. 9*
 
 Grundsatz
 
-Der Kanton gewährt Versicherten in bescheidenen wirtschaftlichen Verhältnissen
-eine Prämienverbilligung.
+Der Kanton gewährt Versicherten in bescheidenen wirtschaftlichen Verhältnissen eine Prämienverbilligung.
 1
 
+10
+11
+
+SR 832.10.
+SR 832.102.
+
+5
+
+331.11
 Art. 10
 
 Voraussetzungen
@@ -352,15 +354,6 @@ im Kanton;
 c)* Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, die in einem Arbeitsverhältnis im Kanton stehen.
 3
 
-12
-13
-
-6
-
-SR 836.2.
-SR 836.1.
-
-331.11
 Art. 11
 
 b) Einkommen
@@ -377,12 +370,20 @@ Entspricht das ermittelte Einkommen offensichtlich nicht der wirtschaftlichen
 Leistungsfähigkeit, wird auf diese abgestellt.
 3
 
+12
+13
+
+6
+
+SR 836.2.
+SR 836.1.
+
+331.11
 Art. 11bis*
 
 c) Anmeldung
 
-Der Anspruch auf Prämienverbilligung setzt eine Anmeldung bei der Sozialversicherungsanstalt bis am 31. März des Jahres voraus, für das die Prämienverbilligung
-beansprucht wird.
+Der Anspruch auf Prämienverbilligung setzt eine Anmeldung bei der Sozialversicherungsanstalt bis am 31. März des Jahres voraus, für das die Prämienverbilligung beansprucht wird.
 1
 
 Für folgende Personen bestimmt die Regierung die Frist zur Anmeldung der Prämienverbilligung durch Verordnung:
@@ -391,7 +392,9 @@ im Kanton;
 b) Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, die in einem Arbeitsverhältnis im Kanton stehen.
 2
 
-Für Anmeldungen, die nicht fristgemäss eingereicht werden, gilt Art. 41 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 200014 sachgemäss.
+Für Anmeldungen, die nicht fristgemäss eingereicht werden, gilt Art. 41 des
+Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom
+6. Oktober 200014 sachgemäss.
 3
 
 Art. 12
@@ -417,6 +420,18 @@ den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 200015 sachgem
 
 …*
 
+Art. 14*
+
+Finanzierung
+
+Für die Prämienverbilligung werden eingesetzt:
+a) die Beiträge des Bundes;
+b)* ein vom Kantonsrat mit dem Budget festgelegter Kantonsbeitrag.
+1
+
+Der Kantonsbeitrag beträgt wenigstens 45,4 und höchstens 54,6 Prozent der Beiträge des Bundes.*
+2
+
 14
 15
 
@@ -426,21 +441,6 @@ SR 830.1.
 7
 
 331.11
-Art. 14*
-
-Finanzierung
-
-Für die Prämienverbilligung werden eingesetzt:
-a) die Beiträge des Bundes;
-b) ein vom Kantonsrat mit dem Voranschlag festgelegter Kantonsbeitrag.
-1
-
-Bundes- und Kantonsbeitrag einschliesslich der Vergütungen des Kantons an die
-politischen Gemeinden für Prämien und Verzugszinsen nach Art. 14bis dieses Erlasses betragen im Jahr 2008 zusammen wenigstens 152 und höchstens
-162 Mio. Franken. Diese Grenzwerte verändern sich in den folgenden Jahren im
-gleichen prozentualen Umfang, wie sich der Bundesbeitrag gegenüber dem jeweiligen Vorjahr verändert.
-2
-
 Unterschreitungen des unteren Grenzwerts werden in den Folgejahren im Ausmass von je einem Fünftel zum oberen und unteren Grenzwert hinzugezählt.
 Überschreitungen des oberen Grenzwerts werden in den Folgejahren im Ausmass
 von je einem Fünftel vom oberen und unteren Grenzwert abgezogen.
@@ -463,7 +463,8 @@ Der Kanton vergütet der politischen Gemeinde die ihr entstandenen Kosten aus
 der Übernahme von Prämien und Verzugszinsen.
 2
 
-Die Regierung kann die Zuständigkeit für die Auszahlung der Prämien an die Sozialversicherungsanstalt übertragen.
+Die Regierung kann die Zuständigkeit für die Auszahlung der Prämien an die
+Sozialversicherungsanstalt übertragen.
 3
 
 Art. 14bis*
@@ -478,16 +479,24 @@ Die Regierung regelt das Verfahren der Durchführung der Prämienverbilligung
 sowie die Mitwirkung der politischen Gemeinden und der Versicherer durch Verordnung.
 1
 
-8
-
-331.11
 Art. 16*
 
 Einsprache
 
 Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen
-seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts 16 sachgemäss angewendet.
+seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die
+Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des
+Sozialversicherungsrechts16 sachgemäss angewendet.
 1
+
+16
+
+8
+
+Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
+2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
+
+331.11
 
 IIbis. Mammographie-Screening-Programm*
 Art. 16bis*
@@ -528,31 +537,10 @@ Aufhebung bisherigen Rechts
 (3.)
 
 Aufgehoben werden:
-a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;20
+a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966; 20
 b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;21
+c) Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964. 22
 1
-
-16
-17
-18
-19
-20
-21
-
-Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
-2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
-SR 832.102.4.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 26–130 (sGS 331.11).
-sGS 311.1.
-
-9
-
-331.11
-c)
-
-Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.22
 
 Art. 20*
 
@@ -562,6 +550,23 @@ a) Kantonsbeiträge zur Ermässigung der Kinderprämien
 Kantonsbeiträge zur Ermässigung der Kinderprämien werden den nach bisherigem Recht beitragsberechtigten Krankenkassen letztmals im Jahr 1995 ausgerichtet.
 1
 
+17
+18
+19
+20
+21
+22
+
+SR 832.102.4.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 26–130 (sGS 331.11).
+sGS 311.1.
+sGS 381.1.
+
+9
+
+331.11
 Art. 21*
 
 b) Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege
@@ -576,9 +581,17 @@ ausgerichtet.
 Grundlage bilden die anrechenbaren Leistungen des Jahres 1995.
 
 Soweit Krankenkassen die bisherigen Leistungen ohne Verpflichtung durch die
-Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre Kantonsbeiträge
-nach bisherigem Recht.
+Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre Kantonsbeiträge nach bisherigem Recht.
 3
+
+Art. 21a*
+
+c) des VIII. Nachtrags vom 17. November 2019 23
+
+Bei der Korrektur der Grenzwerte nach Art. 14 Abs. 3 und 4 dieses Erlasses werden Über- und Unterschreitungen der Grenzwerte nicht berücksichtigt, die vor
+Vollzugsbeginn des VIII. Nachtrags vom 17. November 201924 nach Massgabe des
+bisherigen Rechts eingetreten sind.
+1
 
 Art. 22
 1
@@ -587,20 +600,21 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-Übergangsbestimmung des V. Nachtrags vom 26. Juni 201223
+Übergangsbestimmung des V. Nachtrags vom 26. Juni 201225
 II.
-Art. 14bis Abs. 1 Bst. b und Abs. 2 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995 in der Fassung vor der
-Aufhebung durch diesen Erlass werden auf Prämien oder Kostenbeteiligungen mit
-Fälligkeit vor dem 1. Januar 2012 angewendet, wenn die erstmalige Betreibung im
-Kanton St.Gallen angehoben und ein Pfändungsverlustschein ausgestellt worden
-ist.
+Art. 14bis Abs. 1 Bst. b und Abs. 2 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995 in der Fassung vor
+der Aufhebung durch diesen Erlass werden auf Prämien oder Kostenbeteiligungen
+mit Fälligkeit vor dem 1. Januar 2012 angewendet, wenn die erstmalige Betreibung
+im Kanton St.Gallen angehoben und ein Pfändungsverlustschein ausgestellt worden ist.
 
-22
 23
+24
+25
 
 10
 
-sGS 381.1.
+nGS 2019-092.
+nGS 2019-092.
 nGS 47–90.
 
 331.11
@@ -637,6 +651,8 @@ Art. 13, Abs. 1
 Art. 13, Abs. 2
 Art. 14
 Art. 14
+Art. 14, Abs. 1, b)
+Art. 14, Abs. 2
 Art. 14a
 Art. 14bis
 Art. 14bis
@@ -645,7 +661,6 @@ Art. 16
 Gliederungstitel 2bis.
 Art. 16bis
 Art. 16ter
-Art. 20
 
 Änderungstyp
 Grunderlass
@@ -678,6 +693,8 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -686,7 +703,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
 
 nGS-Fundstelle
 43–131
@@ -719,6 +735,8 @@ nGS-Fundstelle
 2015-012
 43–40
 45–49
+2019-092
+2019-092
 47–90
 43–40
 47–90
@@ -727,7 +745,6 @@ nGS-Fundstelle
 43–130
 43–130
 43–130
-42–66
 
 Erlassdatum
 09.11.1995
@@ -760,6 +777,8 @@ Erlassdatum
 18.11.2014
 23.09.2007
 20.04.2010
+17.11.2019
+17.11.2019
 26.06.2012
 23.09.2007
 26.06.2012
@@ -768,7 +787,6 @@ Erlassdatum
 29.07.2008
 29.07.2008
 29.07.2008
-29.11.2006
 
 Vollzugsbeginn
 01.01.1996
@@ -801,11 +819,12 @@ keine Angabe
 01.01.2015
 keine Angabe
 keine Angabe
+01.01.2020
+01.01.2020
 01.01.2012
 keine Angabe
 01.01.2012
 01.01.2012
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -815,17 +834,105 @@ keine Angabe
 
 331.11
 Bestimmung
+Art. 20
 Art. 21
+Art. 21a
 
 Änderungstyp
 geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 42–66
+42–66
+2019-092
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 29.11.2006
+29.11.2006
+17.11.2019
+
+Vollzugsbeginn
 keine Angabe
+keine Angabe
+01.01.2020
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+43–131
+42–66
+42–66
+42–66
+42–55
+43–40
+43–40
+43–130
+43–130
+43–130
+45–49
+47–44
+47–44
+47–90
+47–90
+47–90
+47–90
+47–90
+47–90
+47–90
+47–90
+47–90
+47–90
+47–90
+47–90
+47–90
+47–90
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -856,7 +963,6 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
-18.11.2014
 18.11.2014
 18.11.2014
 18.11.2014
@@ -906,7 +1012,6 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
 
 Bestimmung
 Erlass
@@ -945,110 +1050,51 @@ Art. 10, Abs. 3
 Art. 10, Abs. 3, a)
 Art. 10, Abs. 3, b)
 Art. 10, Abs. 3, c)
-Art. 11, Abs. 2
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-nGS-Fundstelle
-43–131
-42–66
-42–66
-42–66
-42–55
-43–40
-43–40
-43–130
-43–130
-43–130
-45–49
-47–44
-47–44
-47–90
-47–90
-47–90
-47–90
-47–90
-47–90
-47–90
-47–90
-47–90
-47–90
-47–90
-47–90
-47–90
-47–90
-2015-012
-2015-012
-2015-012
-2015-012
-2015-012
-2015-012
-2015-012
-2015-012
-2015-012
-2015-012
 
 331.11
 Erlassdatum
 18.11.2014
 18.11.2014
 18.11.2014
+18.11.2014
+17.11.2019
+17.11.2019
+17.11.2019
 
 Vollzugsbeginn
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2015
+01.01.2020
+01.01.2020
+01.01.2020
 
 Bestimmung
+Art. 11, Abs. 2
 Art. 11bis
 Art. 13, Abs. 1
 Art. 13, Abs. 2
+Art. 14, Abs. 1, b)
+Art. 14, Abs. 2
+Art. 21a
 
 Änderungstyp
+geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 2015-012
 2015-012
 2015-012
+2015-012
+2019-092
+2019-092
+2019-092
 
 13
