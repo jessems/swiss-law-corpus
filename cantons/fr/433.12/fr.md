@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.12"
 title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg"
 lang: "fr"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.12/versions/5216/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.12/versions/6442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6595"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant les taxes et contributions dues par les étudiants et étudiantes de la Haute Ecole pédagogique fribourgeoise
 
-du 23.04.2012 (version entrée en vigueur le 01.01.2014)
+du 23.04.2012 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -54,7 +54,7 @@ Arrête:
 
 <sup>2</sup> La taxe semestrielle d'études est réduite à 150 francs en cas de congé.
 
-<sup>3</sup> La Direction de l'instruction publique, de la culture et du sport peut, exceptionnellement, accorder aux étudiants et étudiantes dont la situation financière le justifie, et sur requête motivée, une dispense totale ou partielle de la taxe d'études.
+<sup>3</sup> Le conseil de direction de la HEP-PH FR peut, exceptionnellement, accorder aux étudiants et étudiantes dont la situation financière le justifie, et sur requête motivée, une dispense totale ou partielle de la taxe d'études.
 
 <sup>4</sup> La taxe d'études ne fait pas l'objet de remboursement.
 
@@ -94,6 +94,7 @@ Arrête:
 |---|---|---|---|---|
 | 23.04.2012 | Acte | acte de base | 01.06.2012 | 2012_036 |
 | 27.08.2013 | Art. 2 | modifié | 01.01.2014 | 2013_065 |
+| 14.01.2020 | Art. 2 al. 3 | modifié | 01.01.2020 | 2020_008 |
 
 # Tableau des modifications – Par article
 
@@ -101,5 +102,6 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 23.04.2012 | 01.06.2012 | 2012_036 |
 | Art. 2 | modifié | 27.08.2013 | 01.01.2014 | 2013_065 |
+| Art. 2 al. 3 | modifié | 14.01.2020 | 01.01.2020 | 2020_008 |
 
 [^1]: Acte classé sous 412.2.12 jusqu'au 31.12.2015.

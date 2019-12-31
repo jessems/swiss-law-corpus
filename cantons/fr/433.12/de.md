@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.12"
 title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg"
 lang: "de"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.12/versions/5216/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.12/versions/6442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6595"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg
 
-vom 23.04.2012 (Fassung in Kraft getreten am 01.01.2014)
+vom 23.04.2012 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -54,7 +54,7 @@ beschliesst:
 
 <sup>2</sup> Während eines Urlaubssemesters wird die Studiengebühr auf 150 Franken reduziert.
 
-<sup>3</sup> Die Direktion für Erziehung, Kultur und Sport kann Studierenden auf Gesuch hin die Studiengebühr ausnahmsweise ganz oder teilweise erlassen, wenn dies aufgrund ihrer finanziellen Situation gerechtfertigt ist.
+<sup>3</sup> Der Direktionsrat der HEP-PH FR kann Studierenden auf Gesuch hin die Studiengebühr ausnahmsweise ganz oder teilweise erlassen, wenn dies aufgrund ihrer finanziellen Situation gerechtfertigt ist.
 
 <sup>4</sup> Die Studiengebühr kann nicht rückerstattet werden.
 
@@ -94,6 +94,7 @@ beschliesst:
 |---|---|---|---|---|
 | 23.04.2012 | Erlass | Grunderlass | 01.06.2012 | 2012_036 |
 | 27.08.2013 | Art. 2 | geändert | 01.01.2014 | 2013_065 |
+| 14.01.2020 | Art. 2 Abs. 3 | geändert | 01.01.2020 | 2020_008 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -101,5 +102,6 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.04.2012 | 01.06.2012 | 2012_036 |
 | Art. 2 | geändert | 27.08.2013 | 01.01.2014 | 2013_065 |
+| Art. 2 Abs. 3 | geändert | 14.01.2020 | 01.01.2020 | 2020_008 |
 
 [^1]: Erlass bis 31.12.2015 unter 412.2.12 eingeordnet.
