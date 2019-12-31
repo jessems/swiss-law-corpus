@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Verordnung vom 2. September 2015 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV)"
 short: "HasLV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Herkunftsangaben für Lebensmittel
 232.112.1
 
 (HasLV)
-vom 2. September 2015 (Stand am 1. Januar 2019)
+vom 2. September 2015 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 48 Absatz 4, 48b Absätze 1 und 4 sowie 50
@@ -134,21 +134,26 @@ des erforderlichen Mindestanteils zu 80 Prozent berücksichtigt.
 3 Soweit Naturprodukte aus der Schweiz stammen, können sie bei der Bestimmung,
 
 ob der erforderliche Mindestanteil erfüllt ist, immer berücksichtigt werden. Ausgenommen sind:
-a.
 
 3
 
 2
 
-Wasser, das nach Artikel 3 Absatz 3 erster Satz bei der Berechnung des erforderlichen Mindestanteils nicht berücksichtigt werden darf; und
-
-SR 817.02
+[AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5
+Ziff. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. II 3,
+2012 4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073
+Anhang 11 Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5. AS 2017 283
+Art. 94 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.02).
 
 Verwendung von schweizerischen Herkunftsangaben für Lebensmittel. V
 
-b.
-
 232.112.1
+
+a.
+
+Wasser, das nach Artikel 3 Absatz 3 erster Satz bei der Berechnung des erforderlichen Mindestanteils nicht berücksichtigt werden darf; und
+
+b.
 
 Produkte, die nach Artikel 3 Absatz 4 bei der Berechnung vernachlässigt
 werden.
@@ -190,6 +195,9 @@ Davon ausgenommen ist die Angabe der schweizerischen Herkunft eines einzelnen
 Rohstoffes, der zu 100 Prozent aus der Schweiz kommt, für das Lebensmittel gewichtsmässig bedeutend und entweder namensgebend oder wesensbestimmend ist
 und Bestandteil eines Lebensmittels ist, das vollständig in der Schweiz hergestellt
 worden ist; dabei gilt Folgendes:
+
+4
+
 a.
 
 Die Angabe der schweizerischen Herkunft des Rohstoffes darf nicht in grösserer Schrift als die Sachbezeichnung des Lebensmittels erfolgen.
@@ -202,21 +210,22 @@ c.
 
 Die Angabe der schweizerischen Herkunft des Rohstoffes darf nicht den
 Eindruck entstehen lassen, dass sie sich auf das Lebensmittel als Ganzes bezieht.
-
-6 Die Pflicht, nach der Lebensmittelgesetzgebung das Produktionsland anzugeben,
-
-bleibt bestehen.
-
-4
-
-SR 817.02
+[AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5
+Ziff. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. II 3,
+2012 4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073
+Anhang 11 Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5. AS 2017 283
+Art. 94 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.02).
 
 3
 
 232.112.1
-Art. 6
 
 Gewerblicher Rechtsschutz
+
+6 Die Pflicht, nach der Lebensmittelgesetzgebung das Produktionsland anzugeben,
+
+bleibt bestehen.
+Art. 6
 
 Nicht verfügbare Naturprodukte
 
@@ -263,23 +272,21 @@ das Naturprodukt oder die daraus hergestellten Lebensmittel repräsentativ sind,
 eingereicht werden. Die Organisationen müssen zuvor weitere vom Begehren betroffene Organisationen konsultieren.
 3 Das Begehren muss insbesondere Folgendes enthalten:
 
-4
-
 a.
+
+4
 
 den Nachweis, dass sich die in der Schweiz produzierten Naturprodukte
 nicht für die Herstellung des Lebensmittels eignen;
 
-b.
-
-den Nachweis, dass das Lebensmittel nicht anders hergestellt werden kann.
-
 Verwendung von schweizerischen Herkunftsangaben für Lebensmittel. V
 
+b.
 Art. 10
 
 232.112.1
 
+den Nachweis, dass das Lebensmittel nicht anders hergestellt werden kann.
 Verwendung von schweizerischen Herkunftsangaben
 nach einer Änderung der Anhänge
 
@@ -341,15 +348,15 @@ Weichweizen
 Getreide, andere
 wie Wildreis
 
-49,8
+55,7
 <5
 <5
 <5
 <5
 <5
-85,2
-61,2
-14,8
+76,8
+60,3
+24,6
 
 Kartoffeln und sonstige Wurzeln
 und Knollen
@@ -359,7 +366,7 @@ Zichorienwurzel
 Wurzeln und Knollen,
 andere
 
-70,6
+74,7
 <5
 <5
 
@@ -371,8 +378,8 @@ Zuckerrohr
 Zuckerrüben
 Glucose
 
-31,7
-54,3
+30,5
+53,1
 
 Hülsenfrüchte, getrocknet
 
@@ -380,7 +387,7 @@ Nüsse
 
 6
 
-56,2
+55,2
 <5
 
 Johannisbrot
@@ -405,14 +412,14 @@ Cashewnüsse
 <5
 <5
 <5
-15,1
+14,5
 <5
 <5
 
 x
 
-Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4315).
+Fassung gemäss Ziff. I der V des WBF vom 19. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 4293).
 
 232.112.1
 
@@ -495,36 +502,36 @@ in % (Art. 7)
 
 <5
 
-12,3
-10,7
+12,5
+9,7
 <5
 x
-83,8
+71,2
 x
 <5
 <5
 x
 x
-10,4
-7,5
+11,2
+9,1
 <5
-43,1
-98,1
+44,2
+97,4
 100
-88,2
-95,4
-66,5
-78,8
-96,9
-67,1
+87,0
+95,8
+66,9
+70,2
+97,8
+65,0
 <5
-76,7
-67,8
-36,5
-47,5
-31,7
-93,2
-71,8
+77,8
+70,0
+34,5
+47,7
+32,5
+92,1
+73,3
 
 7
 
@@ -535,6 +542,20 @@ Gruppe
 Gewerblicher Rechtsschutz
 
 Untergruppe
+
+Salatartiges Blattgemüse
+
+Anderes Blattgemüse sowie
+Stängelgemüse
+
+Fruchtgemüse
+
+Leguminosen
+
+Gemüsemais
+Pilze
+
+8
 
 Naturprodukt
 
@@ -549,8 +570,7 @@ Rotkohl
 Weisskohl
 Wirsing
 Kohlarten, andere
-Salatartiges Blatt- Chicorée
-gemüse
+Chicorée
 Eisbergsalat
 Endiviensalat
 Feldsalat
@@ -560,15 +580,13 @@ Radicchio
 Trevisana
 Zuckerhut
 Blattsalate, andere
-Anderes Blattgemü- Mangold
-se sowie Stängelge- Rhabarber
-müse
+Mangold
+Rhabarber
 Spargeln
 Spinat
 Stangensellerie
 Blatt- und Stängelgemüse,
 andere wie Kresse, Petersilie, Artischocken, Löwenzahn, Küchenkräuter
-Fruchtgemüse
 Auberginen
 Gurken
 Kürbis
@@ -578,57 +596,52 @@ Tomaten
 Wassermelonen
 x
 Zucchetti
-Leguminosen
 Bohnen
 Erbsen
 Kefen
-Gemüsemais
 Zuckermais
-Pilze
 Champignons
 Pilze, andere
-
-8
 
 Selbstversorgungsgrad
 in % (Art. 7)
 
-54,7
-40,1
-26,8
-97,2
-94,6
-96,1
+53,7
+37,7
+28,2
+97,7
+93,4
+96,7
 <5
-59,8
-56,1
-47,8
-93,6
-<5
-72,6
-80,0
-39,9
-77,1
-100
-69,9
-78,4
-5,9
-92,1
 59,1
-44,1
+56,3
+45,4
+92,2
+<5
+72,2
+82,2
+39,4
+73,3
+100
+67,9
+76,0
+6,1
+91,6
+56,8
+43,8
 
-35,3
-36,3
-65,6
+34,5
+35,7
+67,0
 <5
 <5
-29,4
-34,6
-57,6
+29,6
+34,4
+58,0
+52,5
+<5
+<5
 49,3
-5,1
-<5
-50,1
 <5
 
 232.112.1
@@ -705,32 +718,32 @@ Selbstversorgungsgrad
 in % (Art. 7)
 
 <5
-82,2
-74,6
-84,0
+80,6
 100
-86,0
-51,9
-49,4
-29,4
-42,5
-56,8
-30,9
+86,2
+89,2
+100
+55,7
+50,7
+30,3
+44,0
+50,0
+31,0
 <5
-21,8
-59,8
-74,1
-91,2
+25,8
+50,2
+75,6
+92,9
 31,1
-5,3
-43,3
-86,8
-87,6
+<5
+45,2
+90,6
+88,8
 <5
 
 <5
-45,2
-64,9
+50,8
+73,6
 <5
 
 <5
@@ -799,12 +812,12 @@ Tiere ohne Fisch, andere
 
 96,9
 9,4
-71,0
-36,2
-79,9
-63,6
-56,2
-12,9
+71,8
+38,6
+78,7
+65,9
+57,4
+14,7
 <5
 
 Hühnereier (Eier von
@@ -812,7 +825,7 @@ Gallus Domesticus)
 Eier, andere wie von
 Strauss, Wachtel, Ente
 
-56,2
+57,3
 
 Tiere
 
@@ -824,11 +837,11 @@ Eier
 
 Naturprodukt
 
-45,8
-28,2
+45,0
+30,1
 <5
 
-81,1
+83,9
 
 Fische und Wassertiere
 
@@ -841,7 +854,7 @@ Milch
 Kuh-, Ziegen-, Schaf- und
 Büffelmilch
 
-88,8
+88,1
 
 Sonstige
 
@@ -855,5 +868,5 @@ Speisesalz (ohne Meersalz)
 
 10
 
-17,4
+18,6
 x

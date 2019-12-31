@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Ordinanza del 2 settembre 2015 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA)"
 short: "OIPSDA"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per le derrate alimentari
 232.112.1
 
 (OIPSDA)
-del 2 settembre 2015 (Stato 1° gennaio 2019)
+del 2 settembre 2015 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 48 capoverso 4, 48b capoversi 1, 4 e 50 della legge del
@@ -141,10 +141,19 @@ Disposizioni particolari
 1 Se una derrata alimentare è etichettata indicando una regione o una località sviz-
 
 zera, deve soddisfare condizioni supplementari se:
-
 3
 
 2
+
+[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
+2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041
+n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all.
+n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e
+gli oggetti d’uso (RS 817.02).
+
+Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
+
+232.112.1
 
 a.
 
@@ -154,12 +163,6 @@ viene sostanzialmente attribuita alla sua origine geografica; oppure
 b.
 
 la regione o la località ha una particolare notorietà per la derrata alimentare.
-
-RS 817.02
-
-Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
-
-232.112.1
 
 2 Se una derrata alimentare è composta da più prodotti naturali, si applicano le
 
@@ -204,7 +207,21 @@ Art. 6
 Prodotti naturali non disponibili
 
 Il DEFR può modificare nell’allegato 1 l’elenco dei prodotti naturali che non possono essere ottenuti in Svizzera a causa di caratteristiche naturali.
+
+4
+
+[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
+2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041
+n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all.
+n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e
+gli oggetti d’uso (RS 817.02).
+
+3
+
+232.112.1
 Art. 7
+
+Proprietà industriale
 
 Definizione del grado di autoapprovvigionamento di prodotti
 naturali
@@ -217,16 +234,6 @@ naturali è riportato nell’allegato 1.
 2 Per grado di autoapprovvigionamento s’intende la quota della produzione indigena
 
 rispetto al consumo interno. Il consumo interno equivale alla somma della produzione indigena e delle importazioni di materie prime meno le variazioni delle scorte.
-4
-
-RS 817.02
-
-3
-
-232.112.1
-
-Proprietà industriale
-
 Nel consumo interno è compreso anche il consumo per la fabbricazione di prodotti
 d’esportazione.
 3 La variazione delle scorte si ottiene sottraendo dall’inventario di fine anno quello
@@ -272,6 +279,12 @@ modifica degli allegati
 
 Qualora con una modifica di un allegato risultino requisiti più elevati per l’utilizzo
 di indicazioni di provenienza svizzere per una derrata alimentare, per 12 mesi
+4
+
+Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
+
+232.112.1
+
 dall’entrata in vigore della modifica è ancora possibile effettuare il calcolo in base al
 diritto precedente e utilizzare un’indicazione di provenienza svizzera, a condizione
 che la derrata alimentare soddisfi le rispettive condizioni previgenti.
@@ -281,14 +294,7 @@ Disposizione transitoria
 
 Per le derrate alimentari prodotte prima dell’entrata in vigore della presente ordinanza possono essere utilizzate fino al 31 dicembre 2018 indicazioni di provenienza
 corrispondenti al diritto precedente.
-
-4
-
-Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
-
 Art. 12
-
-232.112.1
 
 Entrata in vigore
 
@@ -324,7 +330,8 @@ in % (art. 7)
 Avena
 Grano duro
 Grano tenero
-Granoturco, senza granoturco verdura
+Granoturco, senza
+granoturco verdura
 Orzo
 Riso
 Segale
@@ -334,7 +341,7 @@ wild rice)
 
 <5
 <5
-61,2
+60,3
 <5
 
 Patate, altre radici
@@ -344,7 +351,7 @@ Patate
 Radici di cicoria
 Radici e tuberi, altri
 
-70,6
+74,7
 <5
 <5
 
@@ -378,25 +385,25 @@ Nocciole
 
 <5
 <5
-85,2
-49,8
-14,8
+76,8
+55,7
+24,6
 
-56,2
+55,2
 x
 <5
-31,7
-54,3
+30,5
+53,1
 <5
 x
 <5
 <5
 <5
-15,1
+14,5
 <5
 
-Nuovo testo giusta il n. I dell’O del DEFR del 7 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4315).
+Nuovo testo giusta il n. I dell’O del DEFR del 19 nov. 2019, in vigore dal 1° gen. 2020
+(RU 2019 4293).
 
 Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
 
@@ -457,8 +464,8 @@ Frutta a guscio,
 altra
 Semi oleosi
 
-Ortaggi, funghi incl. Ortaggi a radice e
-a tubero
+Ortaggi, funghi incl. Ortaggi a radice
+e a tubero
 
 Agliacee
 
@@ -484,31 +491,31 @@ Broccoli
 
 <5
 <5
-83,8
+71,2
 x
-7,5
+9,1
 x
-12,3
-10,7
+12,5
+9,7
 x
 <5
 x
-10,4
+11,2
 <5
-95,4
-98,1
-43,1
-66,5
-96,9
-88,2
-78,8
+95,8
+97,4
+44,2
+66,9
+97,8
+87,0
+70,2
 100
-67,1
+65,0
 <5
-67,8
-76,7
-36,5
-31,7
+70,0
+77,8
+34,5
+32,5
 
 7
 
@@ -549,8 +556,8 @@ Cavolo riccio
 Cavolo rosso
 Verza
 Cavoli, altri
-Atreplici (bietoloni rossi o
-dei giardini)
+Atreplici (bietoloni rossi
+o dei giardini)
 Cicoria
 Cicoria bianca
 Indivia
@@ -581,43 +588,43 @@ Fagioli
 Piselli
 Taccole
 
-47,5
-26,8
-94,6
-93,2
-40,1
-54,7
-71,8
-97,2
-96,1
-<5
-<5
-59,8
-77,1
-47,8
-72,6
-56,1
-80,0
-39,9
-93,6
-100
-5,9
-69,9
-78,4
-59,1
+47,7
+28,2
+93,4
 92,1
-44,1
+37,7
+53,7
+73,3
+97,7
+96,7
+<5
+<5
+59,1
+73,3
+45,4
+72,2
+56,3
+82,2
+39,4
+92,2
+100
+6,1
+67,9
+76,0
+56,8
+91,6
+43,8
 
-36,3
-35,3
+35,7
+34,5
 <5
 <5
-29,4
-65,6
-34,6
-57,6
-49,3
-5,1
+29,6
+67,0
+34,4
+58,0
+52,5
+<5
 
 Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
 
@@ -660,7 +667,7 @@ Funghi, altri
 Ortaggi, altri
 
 <5
-50,1
+49,3
 <5
 <5
 
@@ -674,11 +681,12 @@ Pere, altre
 Albicocche
 Ciliegie da tavola
 Ciliegie per la distillazione
-Ciliegie, altre (come conserve di ciliegie)
+Ciliegie, altre (come
+conserve di ciliegie)
 Pesche
 Prugne e susine da tavola
-Prugne e susine per la
-distillazione
+Prugne e susine per
+la distillazione
 Fragole
 Lamponi
 Mirtilli
@@ -700,35 +708,35 @@ Banane da cuocere
 x
 Agrumi
 x
-Frutta e bacche, tropicali e x
-subtropicali
+Frutta e bacche, tropicali x
+e subtropicali
 
-49,4
-74,6
-82,2
-84,0
-86,0
+50,7
 100
-51,9
-29,4
-42,5
-56,8
-30,9
+80,6
+86,2
+100
+89,2
+55,7
+30,3
+44,0
+50,0
+31,0
 <5
-21,8
-59,8
+25,8
+50,2
 31,1
-43,3
-5,3
-74,1
-86,8
-91,2
-87,6
+45,2
+<5
+75,6
+90,6
+92,9
+88,8
 <5
 
 <5
-64,9
-45,2
+73,6
+50,8
 <5
 
 9
@@ -771,12 +779,8 @@ Pollame
 
 Conigli
 Selvaggina
-Animali,
-pesci escl., altri
+Animali, pesci escl., altri
 Uova
-
-Pesci e animali
-Acquatici
 
 Non
 Grado di
@@ -805,18 +809,20 @@ Vitelli
 Galline da ingrasso e
 ovaiole
 Tacchini
-Pollame, altro (come anatre, oche, galline faraone)
+Pollame, altro
+(come anatre, oche,
+galline faraone)
 Conigli
 Selvaggina
 Animali, pesci escl., altri
 
-71,0
-63,6
+71,8
+65,9
 9,4
-36,2
-79,9
+38,6
+78,7
 96,9
-56,2
+57,4
 
 Uova di gallina (uova
 di Gallus domesticus)
@@ -824,29 +830,29 @@ Uova, altre (come di
 struzzo, di quaglia,
 d’anatra)
 
-56,2
+57,3
+
+14,7
+<5
+45,0
+30,1
+<5
+
+83,9
+
+Pesci e animali
+acquatici
 
 Pesci d’acqua dolce
 Pesci e animali acquatici,
 altri
-
-12,9
-<5
-45,8
-28,2
-<5
-
-81,1
-
-17,4
-x
 
 Latte
 
 Latte di vacca, di capra,
 di pecora, di bufala
 
-88,8
+88,1
 
 Altro
 
@@ -859,3 +865,6 @@ Sale (escl. sale marino)
 100
 
 10
+
+18,6
+x
