@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "300"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/54829/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10314"
 format: "pdf"
 ---
@@ -12,43 +12,45 @@ format: "pdf"
 Nr. 300
 Übertretungsstrafgesetz
 (UeStG)
-vom 14. September 1976 (Stand 1. Januar 2013)
+vom 14. September 1976 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 2. Februar 1976 1, *
+nach Einsicht in die Botschaft des Regierungsrates vom 2. Februar 19761, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
 
-Verhältnis zum StGB
-Die allgemeinen Bestimmungen des StGB finden auf die nach dem kantonalen Strafrecht strafbaren Tatbestände unter Vorbehalt der nachstehenden Vorschriften Anwendung.
+Anwendung von StGB und OBG *
+Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 19372 (StGB) finden auf die nach dem kantonalen Strafrecht strafbaren Tatbestände unter Vorbehalt der nachstehenden Vorschriften Anwendung. *
 1
+
+Das Ordnungsbussengesetz (OBG) vom 18. März 20163 gilt auch für Verfahren in Anwendung des kantonalen Ordnungsbussenrechts. *
+2
 
 § 2
 
 Vorsatz und Fahrlässigkeit
-Die nach dem kantonalen Recht unter Strafe gestellten Übertretungen sind auch strafbar, wenn sie fahrlässig begangen werden, sofern nicht nach dem Sinn der Vorschrift nur
-die vorsätzliche Begehung strafbar sein soll.
+Die nach dem kantonalen Recht unter Strafe gestellten Übertretungen sind auch strafbar, wenn sie fahrlässig begangen werden, sofern nicht nach dem Sinn der Vorschrift
+nur die vorsätzliche Begehung strafbar sein soll.
 1
 
 § 3
 1
 2
 
-Strafen
-Zuwiderhandlungen gegen dieses Gesetz werden mit Busse bestraft. *
-In leichten Fällen kann ein Verweis ausgesprochen werden.
-
-3
-
-Enthalten behördliche Erlasse nur eine allgemeine Strafandrohung, ist die Strafe Busse. *
-
 1
+2
+3
 
 *
 
+Strafen
+Zuwiderhandlungen gegen dieses Gesetz werden mit Busse bestraft. *
+In leichten Fällen kann ein Verweis ausgesprochen werden.
 GR 1976 172
+SR 311.0.
+SR 314.1 (AS 2017 6559). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 1976 223
@@ -56,6 +58,10 @@ G 1976 223
 2
 
 Nr. 300
+
+3
+
+Enthalten behördliche Erlasse nur eine allgemeine Strafandrohung, ist die Strafe Busse. *
 
 § 4
 
@@ -75,17 +81,17 @@ nur auf Anzeige der Gemeinde. *
 § 5*
 
 Ordnungsbussen
-Der Regierungsrat bestimmt, bei welchen geringfügigen Übertretungen die Polizeiorgane Ordnungsbussen erheben dürfen, wenn der Fehlbare damit einverstanden ist.
+Die Luzerner Polizei und die in Spezialerlassen bezeichneten Vollzugsbehörden erheben bei Übertretungen gegen kantonales Recht, auf die das Ordnungsbussenverfahren
+angewendet wird, die Ordnungsbussen. *
 1
 
 2
 
-Er bestimmt, wie hoch die Bussen für die einzelnen Übertretungen sind und welches
-Verfahren anzuwenden ist. Die Höchstgrenze der Ordnungsbussen entspricht derjenigen
-des Ordnungsbussengesetzes vom 24. Juni 19702.
+Der Regierungsrat regelt durch Verordnung, für welche geringfügigen Übertretungen gegen kantonales Recht eine Ordnungsbusse erhoben wird und wie hoch die Bussen
+für die einzelnen Übertretungen sind. *
 3
 
-Die Ordnungsbussen nach dem Ordnungsbussengesetz bleiben vorbehalten.
+Er bestimmt die für die Erhebung von Ordnungsbussen des eidgenössischen Rechts zuständigen Behörden. *
 
 2 Die einzelnen Übertretungen
 2.1 Übertretungen gegen Leib und Leben
@@ -93,7 +99,7 @@ Die Ordnungsbussen nach dem Ordnungsbussengesetz bleiben vorbehalten.
 
 Vernachlässigung von Aufsicht und Pflege
 
-Wer eine ihm anvertraute, hilfsbedürftige Person vernachlässigt, wird mit Busse 3 bestraft, wenn die Tat nicht unter die Art. 134 und 219 StGB4 fällt.
+Wer eine ihm anvertraute hilfsbedürftige Person vernachlässigt, wird mit Busse4 bestraft, wenn die Tat nicht unter den Artikel 219 StGB fällt. *
 1
 
 2
@@ -102,17 +108,12 @@ Der Richter verständigt die Kindes- und Erwachsenenschutzbehörde. *
 
 § 7*
 
-2
-3
-
 4
 
 …
 
-SR 741.03
 Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde
 in den §§ 6–13, 15, 17, 18, 20–26, 29 und 31–35 der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 300
 
@@ -126,8 +127,7 @@ Wer unbefugt auf öffentlichem oder privatem Eigentum Zeichen, Inschriften oder 
 1
 
 wer öffentliches oder privates Eigentum verunreinigt oder verunstaltet, namentlich durch
-das Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen
-oder Sammelstellen,
+das Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen,
 wird mit Busse bestraft. *
 2
 
@@ -144,8 +144,8 @@ Wer durch pflichtwidriges Verhalten bei der Ausübung eines Sportes, bei der Auf
 § 9a *
 
 Vermummung
-Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen oder sonstigen
-bewilligungspflichtigen Menschenansammlungen auf öffentlichem Grund durch Vermummung unkenntlich macht, wird mit Busse bestraft.
+Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen oder sonstigen bewilligungspflichtigen Menschenansammlungen auf öffentlichem Grund durch
+Vermummung unkenntlich macht, wird mit Busse bestraft.
 1
 
 2
@@ -177,8 +177,7 @@ Nr. 300
 § 12
 
 Halten gefährlicher Tiere
-Wer ein gefährliches oder ein bösartiges Tier nicht gehörig verwahrt oder beaufsichtigt,
-wird mit Busse bestraft.
+Wer ein gefährliches oder ein bösartiges Tier nicht gehörig verwahrt oder beaufsichtigt, wird mit Busse bestraft.
 1
 
 2
@@ -206,7 +205,8 @@ mit Busse bestraft.
 § 15
 
 Aufforderung zu Vergehen und Ungehorsam
-Wer öffentlich zu Vergehen oder Ungehorsam gegen Erlasse oder Anordnungen der Behörden auffordert, wird mit Busse bestraft.
+Wer öffentlich zu Vergehen oder Ungehorsam gegen Erlasse oder Anordnungen der
+Behörden auffordert, wird mit Busse bestraft.
 1
 
 § 16 *
@@ -267,8 +267,7 @@ wird mit Busse bestraft.
 § 23
 
 Beistandspflicht gegenüber einem Polizeibeamten
-Wer der Aufforderung eines Polizeibeamten, ihm Nothilfe zu leisten, nicht nachkommt,
-obwohl es ihm nach den Umständen zugemutet werden kann,
+Wer der Aufforderung eines Polizeibeamten, ihm Nothilfe zu leisten, nicht nachkommt, obwohl es ihm nach den Umständen zugemutet werden kann,
 1
 
 wer andere davon abhält oder sie dabei vorsätzlich stört,
@@ -288,16 +287,16 @@ Versuch und Gehilfenschaft sind strafbar.
 § 25
 
 Unbefugte Berufsausübung und Titelanmassung
-Wer ohne die erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe oder ein Handelsgeschäft betreibt oder die in der Bewilligung enthaltenen Befugnisse überschreitet,
+Wer ohne die erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe oder ein
+Handelsgeschäft betreibt oder die in der Bewilligung enthaltenen Befugnisse überschreitet,
 1
-
-wer unberechtigt einen Titel oder eine Berufsbezeichnung (einen akademischen Titel,
-Diplom, Patent usw.) führt, um den Anschein besonderer Auszeichnungen oder Fähigkeiten zu erwecken,
 
 6
 
 Nr. 300
 
+wer unberechtigt einen Titel oder eine Berufsbezeichnung (einen akademischen Titel,
+Diplom, Patent usw.) führt, um den Anschein besonderer Auszeichnungen oder Fähigkeiten zu erwecken,
 wird mit Busse bestraft.
 
 § 26
@@ -329,22 +328,24 @@ durch eine Verordnung.
 
 Falsche Angaben in Zivil- oder Verwaltungsverfahren
 Wer in einem Zivil- oder Verwaltungsverfahren als Auskunftsperson, Sachverständiger
-oder Übersetzer sowie bei der Parteieinvernahme im Zivilverfahren nach Ermahnung
-zur Wahrheit unter Hinweis auf diese Strafbestimmung vorsätzlich falsche Angaben
-macht und diese unterschriftlich bestätigt, wird, sofern nicht die Art. 307 oder 309 StGB
-anwendbar sind, mit Busse bestraft.
+oder Übersetzer sowie bei der Parteieinvernahme im Zivilverfahren nach Ermahnung zur
+Wahrheit unter Hinweis auf diese Strafbestimmung vorsätzlich falsche Angaben macht
+und diese unterschriftlich bestätigt, wird, sofern nicht die Art. 307 oder 309 StGB anwendbar sind, mit Busse bestraft.
 1
 
 § 30 *
+§ 31
 
 …
-
-§ 31
 
 Unerlaubte Selbsthilfe
 Wer unter Umgehung des Rechtsweges eigenmächtige Handlungen vornimmt, um ein
 wirkliches oder vermeintliches Recht durchzusetzen, wird, auf Antrag, mit Busse bestraft.
 1
+
+Nr. 300
+
+7
 
 § 32
 
@@ -355,10 +356,6 @@ Wer ohne Erlaubnis mit Gefangenen in Verkehr tritt oder Sachen in die Anstalt hi
 2
 
 Versuch und Gehilfenschaft sind strafbar.
-
-Nr. 300
-
-7
 
 3
 
@@ -382,7 +379,8 @@ mit Busse bestraft.
 
 2
 
-Diese Anzeigepflicht gilt für Verbrechen gegen Leib und Leben, gegen die Freiheit, gegen die öffentliche Gesundheit, gegen den Staat und die Landesverteidigung sowie für
+Diese Anzeigepflicht gilt für Verbrechen gegen Leib und Leben, gegen die Freiheit,
+gegen die öffentliche Gesundheit, gegen den Staat und die Landesverteidigung sowie für
 gemeingefährliche Verbrechen.
 3
 
@@ -408,6 +406,14 @@ Genehmigung und Bereinigung von Gemeindestrafrecht
 Vor Inkrafttreten dieses Gesetzes erlassene Strafbestimmungen der Gemeinden bedürfen der Genehmigung des Regierungsrates, auch wenn der betreffende Erlass schon früher genehmigt worden ist.
 1
 
+5
+
+G XII 290
+
+8
+
+Nr. 300
+
 2
 
 Geltende Strafbestimmungen, die innert Jahresfrist seit Inkrafttreten dieses Gesetzes
@@ -416,13 +422,6 @@ nicht genehmigt werden, treten auf diesen Zeitpunkt ausser Kraft.
 
 Soweit Strafbestimmungen kommunaler Erlasse als Strafe Haft oder Busse androhen,
 tritt an deren Stelle Busse.
-5
-
-G XII 290
-
-8
-
-Nr. 300
 
 § 37
 
@@ -459,10 +458,17 @@ Nr. 300
 Element
 Erlass
 Ingress
+§1
+§ 1 Abs. 1
+§ 1 Abs. 2
 § 3 Abs. 1
 § 3 Abs. 3
 § 4 Abs. 3
 §5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 6 Abs. 1
 § 6 Abs. 2
 §7
 § 8 Abs. 1
@@ -479,10 +485,17 @@ Ingress
 Beschlussdatum
 14.09.1976
 28.04.2008
+09.09.2019
+09.09.2019
+09.09.2019
 11.09.2006
 11.09.2006
 19.03.2007
 28.04.2008
+09.09.2019
+09.09.2019
+09.09.2019
+09.09.2019
 13.12.2011
 28.04.2008
 28.04.2008
@@ -499,10 +512,17 @@ Beschlussdatum
 Inkrafttreten
 01.01.1977
 01.08.2008
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2007
 01.01.2007
 01.01.2008
 08.02.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2013
 08.02.2009
 08.02.2009
@@ -519,10 +539,17 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+Titel geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -539,10 +566,17 @@ geändert
 Fundstelle G
 G 1976 223
 G 2008 256
+G 2019-059
+G 2019-059
+G 2019-059
 G 2006 277
 G 2006 277
 G 2007 108
 G 2009 19
+G 2019-059
+G 2019-059
+G 2019-059
+G 2019-059
 G 2012 45
 G 2009 19
 G 2009 19
@@ -580,6 +614,13 @@ Beschlussdatum
 28.04.2008
 28.04.2008
 13.12.2011
+09.09.2019
+09.09.2019
+09.09.2019
+09.09.2019
+09.09.2019
+09.09.2019
+09.09.2019
 
 Inkrafttreten
 01.01.1977
@@ -600,6 +641,13 @@ Inkrafttreten
 08.02.2009
 08.02.2009
 01.01.2013
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -620,6 +668,13 @@ Ingress
 § 8 Abs. 1
 § 16
 § 6 Abs. 2
+§1
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 6 Abs. 1
 
 Änderung
 Erstfassung
@@ -639,6 +694,13 @@ eingefügt
 aufgehoben
 geändert
 aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -660,3 +722,10 @@ G 2009 19
 G 2009 19
 G 2009 19
 G 2012 45
+G 2019-059
+G 2019-059
+G 2019-059
+G 2019-059
+G 2019-059
+G 2019-059
+G 2019-059
