@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/7/1"
 title: "Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2016-05-24"
-source: "https://www.lexfind.ch/tolv/38163/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/194020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7506"
 format: "pdf"
 ---
@@ -13,69 +13,20 @@ III B/7/1
 Verordnung mit Gebührentarif zum Schweizerischen
 Zivilgesetzbuch und zum Schweizerischen
 Obligationenrecht *
-Vom 16. Februar 1949 (Stand 24. Mai 2016)
+Vom 16. Februar 1949 (Stand 1. Januar 2020)
 
 (Erlassen vom Landrat am 16. Februar 1949)
 (Genehmigt vom Bundesrat am 6. April 1949)
 
 1. Öffentliche Beurkundung und Beglaubigung
 1.1. Allgemeine Bestimmungen
-Art. 1 *
-
-……
-
-Art. 2 *
-
-……
-
-Art. 3 *
-
-……
-
-Art. 4 *
-
-……
-
-Art. 5 *
-
-……
+Art. 1–5 * ……
 
 1.2. Öffentliche Beurkundung
-Art. 6 *
+Art. 6–11 * ……
 
-……
-
-Art. 7 *
-
-……
-
-Art. 8 *
-
-……
-
-Art. 9 *
-
-……
-
-Art. 10 *
-
-……
-
-Art. 11 *
-
-……
-
-N 13 772
-
-1
-
-III B/7/1
 1.3. Beglaubigung
-Art. 12 *
-
-……
-
-Art. 13 *
+Art. 12–13 *
 
 ……
 
@@ -91,6 +42,11 @@ betreffend das Grundbuch und des kantonalen Einführungsgesetzes
 (Art. 250) weiter zu führen.
 1
 
+N 13 772
+
+1
+
+III B/7/1
 Art. 15
 
 Aufnahme der Grundstücke in die bestehenden Bücher
@@ -120,9 +76,6 @@ Art. 18 *
 Die gesetzlichen Grundpfandrechte werden im laufenden Rang in der Abteilung Grundpfandrechte eingetragen.
 1
 
-2
-
-III B/7/1
 2.3. Titelumwandlung
 Art. 19
 
@@ -142,11 +95,31 @@ Fertigung neuer Titel
 
 Undeutliche, schadhafte oder vollbeschriebene Titel sind zu löschen und
 neu zu fertigen.
+1
+
+1)
+
+2)
+
+3)
+
 2
+
+Als Folge des durch die Landsgemeinde am 6. Mai 1962 revidierten Art. 249 EG
+ZGB sind die Bestimmungen über die Titelumwandlung mit Ausnahme von Art. 22
+gegenstandslos geworden. Bereinigt durch LBK
+Als Folge des durch die Landsgemeinde am 6. Mai 1962 revidierten Art. 249 EG
+ZGB sind die Bestimmungen über die Titelumwandlung mit Ausnahme von Art. 22
+gegenstandslos geworden. Bereinigt durch LBK
+Als Folge des durch die Landsgemeinde am 6. Mai 1962 revidierten Art. 249 EG
+ZGB sind die Bestimmungen über die Titelumwandlung mit Ausnahme von Art. 22
+gegenstandslos geworden. Bereinigt durch LBK
+
+III B/7/1
 Für Grundpfandverschreibungen tritt an Stelle des alten Titels ein Auszug
 aus dem Grundbuch über den Eintrag dieser Grundpfandart (Art. 825 Abs. 2
 ZGB).
-1
+2
 
 2.4. Grundbuchbereinigung
 Art. 23
@@ -170,25 +143,6 @@ dass es sich um alte Übung handle. Die Frist hiefür beträgt sechs Monate. In
 begründeten Fällen kann das Grundbuchamt eine Fristverlängerung gewähren.
 1
 
-1)
-
-2)
-
-3)
-
-Als Folge des durch die Landsgemeinde am 6. Mai 1962 revidierten Art. 249 EG
-ZGB sind die Bestimmungen über die Titelumwandlung mit Ausnahme von Art. 22
-gegenstandslos geworden. Bereinigt durch LBK
-Als Folge des durch die Landsgemeinde am 6. Mai 1962 revidierten Art. 249 EG
-ZGB sind die Bestimmungen über die Titelumwandlung mit Ausnahme von Art. 22
-gegenstandslos geworden. Bereinigt durch LBK
-Als Folge des durch die Landsgemeinde am 6. Mai 1962 revidierten Art. 249 EG
-ZGB sind die Bestimmungen über die Titelumwandlung mit Ausnahme von Art. 22
-gegenstandslos geworden. Bereinigt durch LBK
-
-3
-
-III B/7/1
 Art. 25 *
 
 Bereinigung und Sühneverfahren an Ort und Stelle
@@ -215,6 +169,9 @@ Nach Ablauf des in Artikel 25 vorgesehenen Verfahrens werden die bereinigten Ein
 umgeschrieben.
 1
 
+3
+
+III B/7/1
 Art. 27 *
 
 Auflage des Hauptbuches
@@ -242,9 +199,6 @@ Ist diese hergestellt, so folgt die Parzellar-Vermessung und gleichzeitig mit
 ihr die Vermarkung, alles gemäss den Bundeserlassen über die Grundbuchvermessungen. Bei der Vermarkung haben ein Geometer und die Grundeigentümer mitzuwirken. *
 1
 
-4
-
-III B/7/1
 Art. 29
 
 Vermessung
@@ -272,10 +226,14 @@ Art. 31
 Planauflage
 
 Ist die Vermessung in einer Gemeinde durchgeführt, so werden die bereinigten Pläne auf der Gemeindekanzlei zur Einsicht für jedermann aufgelegt.
-2
+1
+
+4
+
+III B/7/1
 Die Auflegung wird durch Auskündung im Amtsblatt bekannt gegeben, unter Ansetzung einer zerstörlichen Frist von sechs Monaten, innerhalb welcher Ansprüche und Abänderungsbegehren schriftlich beim Grundbuchamt
 anzumelden sind.
-1
+2
 
 Art. 32
 
@@ -289,9 +247,6 @@ Nach Erledigung aller Anstände wird der bereinigte Plan, wie das Grundbuch (Art
 rechtsverbindlich erklärt und jeder derartige Beschluss im Amtsblatt veröffentlicht.
 1
 
-5
-
-III B/7/1
 3. Gebührentarif
 Art. 33 *
 
@@ -307,29 +262,16 @@ Ersatz der Barauslagen
 
 Zusätzlich zu den in den Artikeln 36–45 bestimmten Gebühren sind von den
 Beteiligten Kanzleigebühren für Porti, Telefongespräche und Telegramme zu
-entrichten sowie Barauslagen für Fahrkosten und dergleichen zu entschädigen. *
+entrichten sowie Barauslagen für Fahrkosten und dergleichen zu entschädi gen. *
 2
 In den Fällen von Artikel 5 ist ausser den Reisespesen und dergleichen
 eine angemessene Entschädigung für Zeitaufwand zu entrichten.
 1
 
-Art. 35 *
-
-……
-
-Art. 36 *
-
-……
-
-Art. 37 *
-
-……
-
-Art. 38 *
-
-……
-
+Art. 35–38 *
 Art. 39 *
+
+……
 
 Zivilstandswesen; Gebühren anderer kantonaler Behörden *
 
@@ -339,40 +281,43 @@ a.
 Namensänderung (Art. 30 ZGB) 200.– bis 1000.–
 b.
 Adoptionen (Art. 264ff. ZGB) 200.– bis 1000.–
-2
-Falls ein Geschäft einen besonders hohen Zeit- oder Kostenaufwand erfordert, können diese Gebühren bis auf das Doppelte erhöht werden; der Entscheid darüber ist zu begründen.
 1
-
-Art. 40 *
 
 1)
 2)
 3)
 
-6
-
-……
-
 GS III B/1/1
 GS III G/2
 GS II C/2/2; nun Personalverordnung, GS II A/6/2
 
+5
+
 III B/7/1
+Falls ein Geschäft einen besonders hohen Zeit- oder Kostenaufwand erfordert, können diese Gebühren bis auf das Doppelte erhöht werden; der Entscheid darüber ist zu begründen.
+2
+
+Art. 40 *
+
+……
+
 Art. 40a * Kindes- und Erwachsenenschutzrecht und Erbrecht
 Die Kosten der Kindes- und Erwachsenenschutzbehörde (KESB) bestehen
 aus den Gebühren für die amtliche Tätigkeit und allfälligen Barauslagen:
 a.
-Spruchgebühr für Beschlüsse und Verfügungen der KESB 200 Franken
-pro Erlass;
+Spruchgebühr für Beschlüsse und Verfügungen der KESB 200
+Franken pro Erlass;
 b.
-Verfahrensleitende Beschlüsse und Verfügungen der KESB 100 Franken pro Erlass;
+Verfahrensleitende Beschlüsse und Verfügungen der KESB 100
+Franken pro Erlass;
 c.
 Gebühr für Anhörungen durch die KESB 200 Franken pro Anhörung;
 d.
-Abklärungen durch KESB-Mitglieder oder unterstützende Dienste sowie Nachlasssicherung und Erbenermittlung 80 Franken pro Stunde;
+Abklärungen durch KESB-Mitglieder oder unterstützende Dienste
+sowie Nachlasssicherung und Erbenermittlung 80 Franken pro
+Stunde;
 e.
-Prüfung und Abnahme von Rechenschaftsberichten ohne Vermögen
-100 Franken;
+Prüfung und Abnahme von Rechenschaftsberichten ohne Vermögen 100 Franken;
 f.
 Prüfung und Abnahme von Rechenschaftsberichten bei Vermögen
 über 20'000 Franken 100–5'000 Franken;
@@ -386,8 +331,8 @@ j.
 Hinterlegung von Patientenverfügungen und Vorsorgeaufträgen 50
 Franken pro Person;
 k.
-Pauschalgebühr für allgemeinen Verwaltungsaufwand 80 Franken pro
-Erlass;
+Pauschalgebühr für allgemeinen Verwaltungsaufwand 80 Franken
+pro Erlass;
 l.
 Gutachten, Barauslagen nach Aufwand.
 2
@@ -403,134 +348,178 @@ Art. 41 *
 Grundbuchwesen
 
 Dem Grundbuchamt sind zuhanden der Staatskasse zu bezahlen:
+1a
 Eintragungen Grundeigentum1)
 0
-(Ist kein Erwerbspreis vereinbart oder liegt er deutlich unter dem Steu erwert, ist dieser massgebend.)
+(Ist kein Erwerbspreis vereinbart oder liegt er deutlich unter dem
+Steuerwert, ist dieser massgebend.)
 1
-Übertragung von Grundeigentum: 5 Promille des Erwerbspreises (Ausnahmen: Nrn. 2–5), mindestens 100 Franken
-2
-Erwerb von Grundeigentum infolge Erbgang 100 Franken
-3
-Erwerb von Grundeigentum infolge Erbteilung, Vermächtnis, Erbanteilsabtretung: 3 Promille des Steuerwertes, mindestens 100 Franken
-1
-
-1a
 
 1)
 
+6
+
 Ziff. 4 geändert und 4.1 neu (per 01.01.2012)
 
-7
-
 III B/7/1
-Fusion 100–500 Franken
-4.1. Spaltung und Vermögensübertragung nach Fusionsgesetz: 1
-Promille des Erwerbpreises oder des allfälligen höheren Steuerwerts 100–5000 Franken (mindestens bis maximal)
-5
-Eintragung einer Änderung im Grundeigentum, die nach ehelichem Güterrecht eintritt (Art. 665 Abs. 3 ZGB): 3 Promille des anteiligen Steuerwertes, mindestens aber 100 Franken
+1*
+
+Übertragung von Grundeigentum: 3,5 Promille des Erwerbspreises
+(Ausnahmen: Nrn. 2–5), mindestens 100 Franken
+2
+Erwerb von Grundeigentum infolge Erbgang 100 Franken
+3*
+Erwerb von Grundeigentum infolge Erbteilung, Vermächtnis,
+Erbanteilsabtretung: 2 Promille des Steuerwertes, mindestens
+100 Franken
+4*
+Fusion 100–5000 Franken
+4.1.
+Spaltung und Vermögensübertragung nach Fusionsgesetz: 1 Promille des Erwerbpreises oder des allfälligen
+höheren Steuerwerts 100–5000 Franken (mindestens bis
+maximal)
+5*
+Eintragung einer Änderung im Grundeigentum, die nach ehelichem
+Güterrecht eintritt (Art. 665 Abs. 3 ZGB): 2 Promille des anteiligen
+Steuerwertes, mindestens aber 100 Franken
 6
 Erwerb von Grundeigentum infolge Sacheinlage/Sachübernahme:
 5 Promille des Buchwertes; mindestens aber 100 Franken
 7
-Erwerb von Grundeigentum infolge Ein- und Austritt von Mitgliedern einer Gemeinschaft zur gesamten Hand: Gebühr gemäss Nr. 1 bezogen
-auf die anwachsende Anteilsberechtigung, mindestens aber 100 Franken
+Erwerb von Grundeigentum infolge Ein- und Austritt von Mitgliedern einer Gemeinschaft zur gesamten Hand: Gebühr gemäss Nr.
+1 bezogen auf die anwachsende Anteilsberechtigung, mindestens
+aber 100 Franken
 8
-Grenzänderungen, Teilung oder Vereinigung von Grundstücken (bei
-Eigentumsübertragungen gilt Nr. 1) 100 Franken
+Grenzänderungen, Teilung oder Vereinigung von Grundstücken
+(bei Eigentumsübertragungen gilt Nr. 1) 100 Franken
 9
 Begründung, Änderung oder Aufhebung von gewöhnlichem und
-subjektiv-dinglichem Miteigentum durch den Eigentümer je Stammgrundstück 100 Franken
-10 Begründung, Änderung oder Aufhebung von Stockwerkeigentum, je
-Gemeinschaft 100 Franken
-11 Aufnahme neuer Grundstücke (auch bei Teilung oder Vereinigung von
-Grundstücken sowie bei Stockwerkeigentum und Miteigentum), je
-Grundbuchblatt 50 Fanken
-12 Umwandlung von Gesamteigentum in Miteigentum oder umgekehrt
-(bei Änderung der Beteiligung gilt Nr. 1) 100 Franken
-13 Änderung der Gesellschafts- oder Gemeinschaftsform, des Namens,
-der Firma oder des Sitzes 50 Franken
-13.1 Zuschlag je weiteres Grundbuchblatt 5 Franken
+subjektiv-dinglichem Miteigentum durch den Eigentümer je
+Stammgrundstück 100 Franken
+10
+Begründung, Änderung oder Aufhebung von Stockwerkeigentum,
+je Gemeinschaft 100 Franken
+11
+Aufnahme neuer Grundstücke (auch bei Teilung oder Vereinigung
+von Grundstücken sowie bei Stockwerkeigentum und Miteigentum), je Grundbuchblatt 50 Fanken
+12
+Umwandlung von Gesamteigentum in Miteigentum oder umgekehrt (bei Änderung der Beteiligung gilt Nr. 1) 100 Franken
+13
+Änderung der Gesellschafts- oder Gemeinschaftsform, des Namens, der Firma oder des Sitzes 50 Franken
+13.1
+Zuschlag je weiteres Grundbuchblatt 5 Franken
 1b
 Eintragungen Grundpfandrechte1)
-14 Errichtung oder Erhöhung eines Grundpfandrechtes: 3 Promille der
-Pfandsumme bzw. des Erhöhungsbetrages, mindestens aber 50 Franken
-15 Neuausfertigung eines Grundpfandtitels ohne Erhöhung der Pfandsumme 50 Fanken
-16 Neuausfertigung eines Grundpfandtitels anstelle eines entkräfteten
-(Art. 152 Abs. 2 GBV) 50 Franken
-17 Umwandlung von Pfandrechten 50 Franken
-18 Pfandzuschreibung, Pfandvermehrung oder Pfandentlassung, je
-Pfandrecht 20 Franken
-19 Herabsetzung der Pfandsumme, je Pfandrecht je 20 Franken
-20 Rang- und/oder Vorgangsänderung, je Pfandrecht 20 Franken
-4
-
+14
+Errichtung oder Erhöhung eines Grundpfandrechtes: 3 Promille
+der Pfandsumme bzw. des Erhöhungsbetrages, mindestens aber
+50 Franken
+15
+Neuausfertigung eines Grundpfandtitels ohne Erhöhung der
+Pfandsumme 50 Fanken
 1)
-
-8
 
 14, 16, 17 geändert, 18 bisher aufgehoben, 19–24 bisher zu 18–23, 25 bisher aufgehoben, 26 bisher zu 24; neue Nrn. 23 und 24 zudem geändert (per 01.01.2012)
 
+7
+
 III B/7/1
-Eintragung einer leeren Pfandstelle oder eines vorbehaltenen Vorgangs 20 Franken
-22 Änderung der Zins-, Kündigungs- oder Abzahlungsbestimmungen, je
+Neuausfertigung eines Grundpfandtitels anstelle eines entkräfteten (Art. 152 Abs. 2 GBV) 50 Franken
+17 *
+Umwandlung von Pfandrechten 80 Franken
+18
+Pfandzuschreibung, Pfandvermehrung oder Pfandentlassung, je
 Pfandrecht 20 Franken
-23 Einschreibung im Gläubigerregister oder Gläubigerwechsel, je Pfandrecht 30 Franken
-24 Errichtung von gesetzlichen Pfandrechten, je Pfandrecht 50 Franken
+19
+Herabsetzung der Pfandsumme, je Pfandrecht je 20 Franken
+20
+Rang- und/oder Vorgangsänderung, je Pfandrecht 20 Franken
+21
+Eintragung einer leeren Pfandstelle oder eines vorbehaltenen Vorgangs 20 Franken
+22
+Änderung der Zins-, Kündigungs- oder Abzahlungsbestimmungen,
+je Pfandrecht 20 Franken
+23 *
+Einschreibung im Gläubigerregister oder Gläubigerwechsel, je
+Pfandrecht 50 Franken
+24
+Errichtung von gesetzlichen Pfandrechten, je Pfandrecht 50 Franken
 1c
 Eintragungen Dienstbarkeiten und Grundlasten 1)
-25 Eintragung oder Änderung einer Dienstbarkeit / Grundlast 50 Franken
-25.1 Zuschlag je weiteres Grundbuchblatt 5 Franken
-26 Rangänderung einer Dienstbarkeit oder Grundlast 50 Franken
-26.1 Zuschlag je weiteres Grundbuchblatt 5 Franken
-27 Behandlung der Dienstbarkeiten und Grundlasten bei Grenzänderung,
-Teilung oder Vereinigung von Grundstücken, je eingetragenes Recht
-10 Franken
+25
+Eintragung oder Änderung einer Dienstbarkeit / Grundlast 50 Franken
+25.1
+Zuschlag je weiteres Grundbuchblatt 5 Franken
+26
+Rangänderung einer Dienstbarkeit oder Grundlast 50 Franken
+26.1
+Zuschlag je weiteres Grundbuchblatt 5 Franken
+27
+Behandlung der Dienstbarkeiten und Grundlasten bei Grenzänderung, Teilung oder Vereinigung von Grundstücken, je eingetragenes Recht 10 Franken
 1d
 Eintragungen Vormerkungen2)
-28 Einschreibung oder Änderung einer Vormerkung 50 Franken
-28.1 Zuschlag je weiteres Grundbuchblatt 5 Franken
-29 Einschreibung einer Vormerkung im Betreibungsverfahren (Verfügungsbeschränkung) gebührenfrei
-30 Behandlung der Vormerkung bei Grenzänderung, Teilung oder Vereinigung von Grundstücken, je vorgemerktes Recht 10 Franken
+28
+Einschreibung oder Änderung einer Vormerkung 50 Franken
+28.1
+Zuschlag je weiteres Grundbuchblatt 5 Franken
+29
+Einschreibung einer Vormerkung im Betreibungsverfahren (Verfügungsbeschränkung) gebührenfrei
+30
+Behandlung der Vormerkung bei Grenzänderung, Teilung oder
+Vereinigung von Grundstücken, je vorgemerktes Recht 10 Franken
 1e
 Eintragungen Anmerkungen3)
-31 Einschreibung oder Änderung einer Anmerkung 50 Franken
-31.1 Zuschlag je weiteres Grundbuchblatt 5 Franken
-32 Einschreibung einer Anmerkung im Konkursverfahren (Verfügungsbeschränkung) gebührenfrei
-33 Behandlung der Anmerkungen bei Grenzänderung, Teilung oder Vereinigung von Grundstücken, je angemerktes Verhältnis 10 Franken
-34 Einschreibung oder Änderung von Anmerkungen öffentlich-rechtlicher
-Eigentumsbeschränkungen und Anmerkungen von Amtes wegen gebührenfrei
-1f
-Eintragungen Anzeigen, Auszüge, Auskünfte, Verschiedenes 4)
-35 Grundbuchauszug, auf Papier oder elektronisch, je Grundbuchblatt 25
+31
+Einschreibung oder Änderung einer Anmerkung 50 Franken
+31.1
+Zuschlag je weiteres Grundbuchblatt 5 Franken
+32
+Einschreibung einer Anmerkung im Konkursverfahren (Verfügungsbeschränkung) gebührenfrei
+33
+Behandlung der Anmerkungen bei Grenzänderung, Teilung oder
+Vereinigung von Grundstücken, je angemerktes Verhältnis 10
 Franken
-35.1 Elektronische Grundstückabfrage, je Abfrage 2 bis 10 Franken
-36 Schuldübernahmeanzeigen (Art. 834 ZGB) 20 Franken
-37 andere Anzeigen 10 bis 50 Franken
-21
+16
 
 1)
 2)
 3)
-4)
+
+8
 
 27 bisher zu 25, 28 bisher aufgehoben, 29 und 30 bisher zu 26 und 27 (per
 01.01.2012)
 31 bisher zu 28, 32 bisher aufgehoben, 33 und 34 bisher zu 29 und 30 (per
 01.01.2012)
 35 bisher zu 31, 36 bisher aufgehoben, 37–39 bisher zu 32 und 34 (per 01.01.2012)
-40 bisher zu 35, 35.1 neu, 41–43 bisher zu 36–38, 44 bisher aufgehoben, 45 und 46
-bisher zu 39 und 40; neue Nrn. 35, 38 und 40 zudem geändert (per 01.01.2012)
-
-9
 
 III B/7/1
-Abweisung einer Anmeldung oder andere Verfügung 100 bis 300 Franken
-39 besondere Aufwendungen wie Vorbereitung von Vollmachten, Erklärungen usw. 20 bis 300 Franken
-40 Vorprüfung eines Rechtsgeschäftes je nach Schwierigkeit und Arbeitsaufwand pro Stunde 150, mindestens aber 40 Franken
+Einschreibung oder Änderung von Anmerkungen öffentlich-rechtlicher Eigentumsbeschränkungen und Anmerkungen von Amtes
+wegen gebührenfrei
+1f
+Eintragungen Anzeigen, Auszüge, Auskünfte, Verschiedenes 4)
+35
+Grundbuchauszug, auf Papier oder elektronisch, je Grundbuchblatt 25 Franken
+35.1
+Elektronische Grundstückabfrage, je Abfrage 2 bis 10
+Franken
+36
+Schuldübernahmeanzeigen (Art. 834 ZGB) 20 Franken
+37
+andere Anzeigen 10 bis 50 Franken
+38
+Abweisung einer Anmeldung oder andere Verfügung 100 bis 300
+Franken
+39
+besondere Aufwendungen wie Vorbereitung von Vollmachten, Erklärungen usw. 20 bis 300 Franken
+40
+Vorprüfung eines Rechtsgeschäftes je nach Schwierigkeit und
+Arbeitsaufwand pro Stunde 150, mindestens aber 40 Franken
 1g
 Eintragungen Löschungen
-41 Die Löschung von Dienstbarkeiten, Grundlasten, Pfandrechten, Vormerkungen, Anmerkungen sowie Gläubigerregister-Einschreibungen
-erfolgt gebührenfrei.
+41
+Die Löschung von Dienstbarkeiten, Grundlasten, Pfandrechten,
+Vormerkungen, Anmerkungen sowie Gläubigerregister-Einschreibungen erfolgt gebührenfrei.
 2
 Die Grundbuchgebühren und die Auslagen des Grundbuchamtes sind sofort zu bezahlen oder sicherzustellen. Solange dies nicht erfolgt ist, besteht
 kein Anspruch auf Vornahme von Amtshandlungen.
@@ -540,7 +529,7 @@ Umstände dies rechtfertigen, namentlich wenn der Gebührenpflichtige sich
 in einer Notlage befindet oder die Bezahlung der Gebühr für ihn eine grosse
 Härte bedeuten würde. Das Gesuch um Gebührenerlass muss schriftlich
 beim Departement Volkswirtschaft und Inneres eingereicht werden, das darüber entscheidet.
-38
+34
 
 Art. 42 *
 
@@ -554,6 +543,14 @@ Die bei der Führung des Güterrechtsregisters zu beziehenden Gebühren
 richten sich nach den Bestimmungen des Bundesrechts (derzeit Gebührentarif für das Güterrechtsregister vom 18. März 1960) und fallen in die Staatskasse.
 1
 
+4)
+
+40 bisher zu 35, 35.1 neu, 41–43 bisher zu 36–38, 44 bisher aufgehoben, 45 und 46
+bisher zu 39 und 40; neue Nrn. 35, 38 und 40 zudem geändert (per 01.01.2012)
+
+9
+
+III B/7/1
 Art. 44 *
 
 Eintragung der Eigentumsvorbehalte
@@ -569,37 +566,34 @@ Staatskanzlei
 Die Staatskanzlei und andere kantonale Verwaltungsstellen erheben von
 Privaten, Gemeinden oder Korporationen zuhanden der Staatskasse folgende Gebühren: *
 1.
-für die Ausstellung einer Apostille für geschäftliche Zwecke 25 Franken;
-2. * für die Ausstellung einer Apostille für private Zwecke 20 Franken;
-3. * ……
-1
-
-10
-
-III B/7/1
-für andere Bescheinigungen, Bestätigungen und dergleichen 20-100
-Franken, je nach Arbeitsaufwand.
+für die Ausstellung einer Apostille für geschäftliche Zwecke
+25 Franken;
+2. *
+für die Ausstellung einer Apostille für private Zwecke 20 Franken;
+3. *
+……
+4.
+für andere Bescheinigungen, Bestätigungen und dergleichen 20100 Franken, je nach Arbeitsaufwand.
 2
 Für Abschriften, Fotokopien, Vervielfältigungen usw. sind der Arbeitsaufwand (50 Franken pro Stunde) und die effektiven Kosten in Rechnung zu
 stellen.
-4.
+1
 
 4. Schlussbestimmungen
 Art. 46
 1
-
-Dieser Gebührentarif tritt am 1. April 1949 in Kraft.
 
 Art. 47
 1
 
 Inkrafttreten
 
+Dieser Gebührentarif tritt am 1. April 1949 in Kraft.
 Vollzug
 
 Der Regierungsrat ist mit dem Vollzug beauftragt.
 
-11
+10
 
 III B/7/1
 
@@ -984,7 +978,7 @@ totalrevidiert
 
 SBE VIII/8 482
 
-12
+11
 
 III B/7/1
 Beschluss
@@ -1347,7 +1341,67 @@ aufgehoben
 
 SBE 2016 11
 
-13
+13.02.2019
+
+01.01.2020
+
+Art. 41 Abs. 1a, 1
+
+geändert
+
+SBE 2019 05
+
+13.02.2019
+
+01.01.2020
+
+Art. 41 Abs. 1a, 3
+
+geändert
+
+SBE 2019 05
+
+13.02.2019
+
+01.01.2020
+
+Art. 41 Abs. 1a, 4
+
+geändert
+
+SBE 2019 05
+
+13.02.2019
+
+01.01.2020
+
+Art. 41 Abs. 1a, 5
+
+geändert
+
+SBE 2019 05
+
+13.02.2019
+
+01.01.2020
+
+Art. 41 Abs. 1b, 17
+
+geändert
+
+SBE 2019 05
+
+13.02.2019
+
+01.01.2020
+
+Art. 41 Abs. 1b, 23
+
+geändert
+
+SBE 2019 05
+
+12
 
 III B/7/1
 
@@ -1732,7 +1786,7 @@ totalrevidiert
 
 N 27 1768
 
-14
+13
 
 III B/7/1
 Element
@@ -1965,6 +2019,66 @@ totalrevidiert
 
 SBE XII/3 219
 
+Art. 41 Abs. 1a, 1
+
+13.02.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 05
+
+Art. 41 Abs. 1a, 3
+
+13.02.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 05
+
+Art. 41 Abs. 1a, 4
+
+13.02.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 05
+
+Art. 41 Abs. 1a, 5
+
+13.02.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 05
+
+Art. 41 Abs. 1b, 17
+
+13.02.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 05
+
+Art. 41 Abs. 1b, 23
+
+13.02.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 05
+
 Art. 42
 
 15.02.2006
@@ -2094,5 +2208,9 @@ Art. 45 Abs. 1, 3.
 aufgehoben
 
 SBE 2015 42
+
+14
+
+III B/7/1
 
 15
