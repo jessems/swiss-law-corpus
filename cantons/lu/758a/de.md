@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "758a"
 title: "Weggesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/758a/versions/2482/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/758a/versions/3478/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11291"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Weggesetz
 
 (WegG)
 
-vom 23.10.1990 (Stand 01.01.2014)
+vom 23.10.1990 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -170,7 +170,7 @@ beschliesst:
 
 <sup>2</sup> Die Vorschriften in den §§ 7–14 über den Bau und Unterhalt von Fuss- und Wanderwegen finden sinngemäss Anwendung. Bei Reitwegen können die Gemeinden mit privaten Reitorganisationen öffentlich-rechtliche Verträge über die Kosten für den Bau und den Unterhalt abschliessen.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Strassengesetzes über Wege, die Bestandteile einer Strasse sind, und jene über Uferwege in § 9 des Wasserbaugesetzes.
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Strassengesetzes über Wege, die Bestandteile einer Strasse sind, und jene des Wasserbaugesetzes über Wege für den Gewässerunterhalt. \*
 
 ###### § 24 \* …
 
@@ -297,6 +297,7 @@ K 1990 2155 | G 1991 3
 | § 20 | 19.01.2004 | 01.04.2004 | aufgehoben | G 2004 120 |
 | § 21 | 19.01.2004 | 01.04.2004 | aufgehoben | G 2004 120 |
 | § 23 | 19.01.2004 | 01.04.2004 | geändert | G 2004 120 |
+| § 23 Abs. 3 | 17.06.2019 | 01.01.2020 | geändert | G 2019-043 |
 | § 24 | 19.01.2004 | 01.04.2004 | aufgehoben | G 2004 120 |
 | § 25 | 19.01.2004 | 01.04.2004 | aufgehoben | G 2004 120 |
 | § 26 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
@@ -361,6 +362,7 @@ K 1990 2155 | G 1991 3
 | 28.04.2008 | 01.08.2008 | Ingress | geändert | G 2008 256 |
 | 17.06.2013 | 01.01.2014 | § 1 | geändert | G 2013 490 |
 | 17.06.2013 | 01.01.2014 | § 2 | geändert | G 2013 490 |
+| 17.06.2019 | 01.01.2020 | § 23 Abs. 3 | geändert | G 2019-043 |
 
 [^1]: GR 1989 848
 [^2]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
