@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/1684/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/1760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung
 
-vom 02.04.1996 (Stand 01.01.2019)
+vom 02.04.1996 (Stand 01.01.2020)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -195,11 +195,7 @@ beschliesst:
 
 # V. Schlussbestimmung
 
-###### Art. 15b \* Übergangsbestimmung
-
-<sup>1</sup> Die Frist für den Ausbildungsnachweis gemäss Art. 5a Abs. 5 läuft im Jahr 2019 am 30. Juni ab.
-
-<sup>2</sup> Dieser Artikel gilt per 31. Dezember 2019 als aufgehoben.
+###### Art. 15b \* …
 
 ###### Art. 16 \* Inkrafttreten
 
@@ -209,12 +205,12 @@ beschliesst:
 
 ###### Art. A1-1 \*
 
-<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2019 gilt: \*
+<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2020 gilt: \*
 
-- 1. \* Die Richtprämien betragen für das Jahr 2019:
-  -  für Kinder (Jahrgang 2001 und jünger) Fr. 798.--
-  -  für junge Erwachsene (Jahrgang 1994 bis 2000) Fr. 2'626.--
-  -  für Erwachsene (Jahrgang 1993 und älter) Fr. 3'501.--
+- 1. \* Die Richtprämien betragen für das Jahr 2020:
+  -  für Kinder (Jahrgang 2002 und jünger) Fr. 815.--;
+  -  für junge Erwachsene (Jahrgang 1995 bis 2001) Fr. 2'673.--;
+  -  für Erwachsene (Jahrgang 1994 und älter) Fr. 3'563.--.
 - 2. Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie folgt festgelegt:
   -  8% bei einem massgebenden Gesamteinkommen unter Fr. 40'000.--;
   -  13% bei einem massgebenden Gesamteinkommen von Fr. 80'000.-- und darüber;
@@ -325,6 +321,12 @@ cGS -
 | 16.04.2019 | 01.01.2019 | Art. 5 Abs. 5, d) | aufgehoben | 2019-4 |
 | 16.04.2019 | 01.01.2019 | Art. 5a Abs. 5 | eingefügt | 2019-4 |
 | 16.04.2019 | 01.01.2019 | Art. 15b | eingefügt | 2019-4 |
+| 05.11.2019 | 01.01.2020 | Art. 15b | aufgehoben | 2019-42 |
+| 05.11.2019 | 01.01.2020 | Art. A1-1 Abs. 1 | geändert | 2019-42 |
+| 05.11.2019 | 01.01.2020 | Art. A1-1 Abs. 1, 1. | geändert | 2019-42 |
+| 05.11.2019 | 01.01.2020 | Art. A1-1 Abs. 1, 1., a) | geändert | 2019-42 |
+| 05.11.2019 | 01.01.2020 | Art. A1-1 Abs. 1, 1., b) | geändert | 2019-42 |
+| 05.11.2019 | 01.01.2020 | Art. A1-1 Abs. 1, 1., c) | geändert | 2019-42 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -395,6 +397,7 @@ cGS -
 | Art. 15 | 30.08.2005 | 30.08.2005 | aufgehoben | - |
 | Art. 15a | 04.12.2018 | 01.01.2019 | eingefügt | -- |
 | Art. 15b | 16.04.2019 | 01.01.2019 | eingefügt | 2019-4 |
+| Art. 15b | 05.11.2019 | 01.01.2020 | aufgehoben | 2019-42 |
 | Art. 16 | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. A1-1 | 18.02.1997 | 18.02.1997 | geändert | - |
 | Art. A1-1 | 18.11.1997 | 18.11.1997 | geändert | - |
@@ -422,10 +425,15 @@ cGS -
 | Art. A1-1 | 06.12.2016 | 01.01.2017 | geändert | - |
 | Art. A1-1 | 21.11.2017 | 01.01.2018 | geändert | - |
 | Art. A1-1 Abs. 1 | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1 | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1. | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 1. | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 1., a) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 1., b) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., c) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 1., c) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 2., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 2., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 2., c) | 04.12.2018 | 01.01.2019 | geändert | -- |
