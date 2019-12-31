@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "714b"
 title: "Verordnung zum Schutze des Wauwilermooses"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/714b/versions/2183/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/714b/versions/3457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11477"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Schutze des Wauwilermooses
 
-vom 10.07.1970 (Stand 01.01.2014)
+vom 10.07.1970 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -117,7 +117,9 @@ beschliesst:
 
 <sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. \*
 
-<sup>2</sup> Wer gegen die Vorschriften in den §§ 4, 5 Absatz 1, 6 Absatz 1, 7, 8 Absätze 1 und 3 sowie 9 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
+<sup>2</sup> Wer gegen die Vorschriften in den §§ 4, 5 Absatz 1, 6 Absatz 1, 7, 8 Absätze 1 und 3 sowie 9 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren. \*
+
+<sup>3</sup> Im übrigen bleiben die Strafbestimmungen des eidgenössischen und des kantonalen Jagdrechts, insbesondere hinsichtlich des Schutzgebietes gemäss Verordnung über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (WZVV) vom 21. Januar 1991[^7] vorbehalten. \*
 
 ###### § 16 \* Inkrafttreten
 
@@ -143,6 +145,8 @@ V XVII 871
 | Titel 5 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
 | § 15 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
 | § 15 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | G 2006 451 |
+| § 15 Abs. 2 | 26.11.2019 | 01.01.2020 | geändert | G 2019-065 |
+| § 15 Abs. 3 | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-065 |
 | § 16 | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 176 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -164,6 +168,8 @@ V XVII 871
 | 23.03.2004 | 01.04.2004 | § 16 | eingefügt | G 2004 176 |
 | 12.12.2006 | 01.01.2007 | § 15 Abs. 1 | geändert | G 2006 451 |
 | 11.12.2007 | 01.01.2008 | § 2 Abs. 3 | geändert | G 2007 445 |
+| 26.11.2019 | 01.01.2020 | § 15 Abs. 2 | geändert | G 2019-065 |
+| 26.11.2019 | 01.01.2020 | § 15 Abs. 3 | eingefügt | G 2019-065 |
 
 [^1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 6 und 12 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
@@ -171,3 +177,4 @@ V XVII 871
 [^4]: SRL Nr. 735
 [^5]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
 [^6]: SRL Nr. 736
+[^7]: SR 922.32
