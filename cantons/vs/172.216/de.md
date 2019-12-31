@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.216"
 title: "Reglement betreffend die Personen in der beruflichen Grundbildung der Kantonsverwaltung"
 lang: "de"
-version: "2016-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.216/versions/1625/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.216/versions/2824/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32188"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>betreffend die Personen in der beruflichen Grundbildung der Kantonsverwaltung
 
-vom 22.06.2016 (Stand 01.08.2016)
+vom 22.06.2016 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -234,13 +234,13 @@ beschliesst:
 
 # 4 Folgen der Dienstpflichtverletzung
 
-###### Art. 28 Disziplinarfälle
+###### Art. 28 Grundsatz der administrativen Verantwortlichkeit \*
 
 <sup>1</sup> Im Falle vorsätzlicher oder fahrlässiger Verletzung der Dienstpflicht ist die Person in BGB haftbar.
 
-###### Art. 29 Disziplinarmassnahmen
+###### Art. 29 Administrative Massnahmen \*
 
-<sup>1</sup> Für die Disziplinarmassnahmen sind die entsprechenden Bestimmungen im Gesetz und in der Verordnung über das Personal des Staates Wallis anwendbar.
+<sup>1</sup> Für die administrativen Massnahmen sind die entsprechenden Bestimmungen im Gesetz und in der Verordnung über das Personal des Staates Wallis anwendbar. \*
 
 <sup>2</sup> Straf- und Zivilverfahren bleiben vorbehalten.
 
@@ -259,9 +259,15 @@ CSW BO/Abl. 27/2016
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 22.06.2016 | 01.08.2016 | Erlass | Erstfassung | BO/Abl. 27/2016 |
+| 18.12.2019 | 01.01.2020 | Art. 28 | Titel geändert | RO/AGS 2020-011 |
+| 18.12.2019 | 01.01.2020 | Art. 29 | Titel geändert | RO/AGS 2020-011 |
+| 18.12.2019 | 01.01.2020 | Art. 29 Abs. 1 | geändert | RO/AGS 2020-011 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 22.06.2016 | 01.08.2016 | Erstfassung | BO/Abl. 27/2016 |
+| Art. 28 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
+| Art. 29 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
+| Art. 29 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
