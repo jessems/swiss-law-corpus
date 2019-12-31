@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2016-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.251/versions/2248/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.251/versions/2754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Beteiligung der Gemeinden am Personalaufwand der Volkssc
 
 (Gemeindebeteiligungsverordnung, GbV)
 
-Vom 16.11.2005 (Stand 01.08.2016)
+Vom 16.11.2005 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,33 +23,29 @@ gestützt auf § 2 Abs. 2 des Dekrets über die Beteiligung am Personalaufwand d
 
 beschliesst:
 
-###### § 1 Zuordnung
+###### § 1 \* …
 
-<sup>1</sup> Die Funktion «Einschulungsklasse» gemäss Einreihungsplan des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004[^2] wird der Kategorie «Primarschule» gemäss § 2 Abs. 1 des Gemeindebeteiligungsdekrets zugeordnet.
+###### § 2 Ausschluss der Kostenbeteiligung der Gemeinden a) Generell \*
 
-<sup>2</sup> Die Funktion «Kleinklasse» gemäss Einreihungsplan des Lohndekrets Lehrpersonen wird der Kategorie «Sekundarstufe I» gemäss § 2 Abs. 1 des Gemeindebeteiligungsdekrets zugeordnet. \*
-
-###### § 2 Ausschluss der Kostenbeteiligung der Gemeinden a) Funktionen
-
-<sup>1</sup> Der Kanton übernimmt im Rahmen des lehrplanmässigen Unterrichts für folgende Funktionen den vollen Personalaufwand ohne Beteiligung der Gemeinden:
+<sup>1</sup> Der Kanton übernimmt den vollen Personalaufwand für die Erteilung des lehrplanmässigen Instrumentalunterrichts, die regionalen Integrations- und Berufsfindungsklassen, die regionalen Integrationskurse, die Einschulungsvorbereitungskurse sowie in Bezug auf diejenigen Ressourcen, die im Rahmen der Zusatzkomponente 1 gemäss Verordnung über die Ressourcierung der Volksschule (Ressourcenverordnung) vom 20. März 2019 anfallen. \*
 
 - a) \* …
-- b) Deutsch als Zweitsprache,
-- c) Instrumentalunterricht Volksschule,
+- b) \* …
+- c) \* …
 - d) \* …
 - e) \* …
 - f) \* …
 - g) \* …
-- h) \* Assistenzperson Volksschule und Lehrperson im Bereich der Krisenassistenz sowie im Bereich der vom Kanton zugeteilten Zusatzlektionen für Gemeinden mit erheblicher sozialer Belastung,
-- i) \* Externe Fachperson I und II.
+- h) \* …
+- i) \* …
 
-<sup>2</sup> Nicht unter Absatz 1 lit. h fallen diejenigen Zusatzlektionen, die Gemeinden oder Gemeindeverbände wegen ausserordentlich sozial belasteter Klassensituationen zugeteilt erhalten. \*
+<sup>2</sup> … \*
 
-###### § 3 b) Spezielle Massnahmen
+###### § 3 b) Individuell \*
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Der Kanton übernimmt den Anteil an den Kosten für den Personalaufwand gemäss § 5a der Verordnung über das Schulgeld vom 16. Dezember 1985[^3]
+<sup>2</sup> Der Kanton übernimmt den Anteil an den Kosten für den Personalaufwand gemäss § 5a der Verordnung über das Schulgeld vom 16. Dezember 1985[^2]
 
 - a) für Schülerinnen und Schüler, die in Deutschland wohnen und die aargauische Volksschule besuchen;
 - b) für Schülerinnen und Schüler aus anderen Kantonen oder Ländern, die im Austausch mit anderen Schülerinnen und Schülern die aargauische Volksschule besuchen, nach aargauischem Recht aber nicht mehr schulpflichtig sind.
@@ -88,6 +84,15 @@ Dr. Grünenfelder
 | 21.01.2015 | 01.08.2015 | § 2 Abs. 1, lit. e) | aufgehoben | 2015/2-03 |
 | 09.12.2015 | 01.08.2016 | § 2 Abs. 1, lit. a) | aufgehoben | 2016/3-08 |
 | 09.12.2015 | 01.08.2016 | § 2 Abs. 1, lit. f) | aufgehoben | 2016/3-09 |
+| 20.03.2019 | 01.01.2020 | § 1 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 2 | Titel geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 2 Abs. 1 | geändert | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 2 Abs. 1, lit. b) | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 2 Abs. 1, lit. c) | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 2 Abs. 1, lit. h) | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 2 Abs. 1, lit. i) | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 2 Abs. 2 | aufgehoben | 2019/6-01 |
+| 20.03.2019 | 01.01.2020 | § 3 | Titel geändert | 2019/6-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -95,17 +100,25 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 16.11.2005 | 01.01.2006 | Erstfassung | 2005 S. 700 |
 | Erlasstitel | 16.12.2009 | 01.01.2010 | geändert | 2010 S.28 |
+| § 1 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 1 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-30 |
+| § 2 | 20.03.2019 | 01.01.2020 | Titel geändert | 2019/6-01 |
+| § 2 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 2 Abs. 1, lit. a) | 09.12.2015 | 01.08.2016 | aufgehoben | 2016/3-08 |
+| § 2 Abs. 1, lit. b) | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
+| § 2 Abs. 1, lit. c) | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 2 Abs. 1, lit. d) | 16.12.2009 | 01.01.2010 | aufgehoben | 2010 S. 28 |
 | § 2 Abs. 1, lit. e) | 21.01.2015 | 01.08.2015 | aufgehoben | 2015/2-03 |
 | § 2 Abs. 1, lit. f) | 09.12.2015 | 01.08.2016 | aufgehoben | 2016/3-09 |
 | § 2 Abs. 1, lit. g) | 16.12.2009 | 01.01.2010 | aufgehoben | 2010 S. 28 |
 | § 2 Abs. 1, lit. h) | 27.06.2012 | 01.08.2013 | eingefügt | 2012/7-13 |
+| § 2 Abs. 1, lit. h) | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 2 Abs. 1, lit. i) | 27.06.2012 | 01.08.2013 | eingefügt | 2012/7-13 |
+| § 2 Abs. 1, lit. i) | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 2 Abs. 2 | 26.03.2014 | 01.08.2014 | eingefügt | 2014/3-14 |
+| § 2 Abs. 2 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
+| § 3 | 20.03.2019 | 01.01.2020 | Titel geändert | 2019/6-01 |
 | § 3 Abs. 1 | 16.12.2009 | 01.01.2010 | aufgehoben | 2010 S. 28 |
 
 [^1]: SAR 411.250
-[^2]: SAR 411.210
-[^3]: SAR 403.151
+[^2]: SAR 403.151
