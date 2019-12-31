@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20190201-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Februar 2019)
+vom 25. November 1998 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47, 57c Absatz 2 und 57g Absatz 1 des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
@@ -3069,7 +3069,7 @@ Schweizerschulenverordnung vom 28. Nov. 2014 (AS 2014 4605), Ziff. I der V vom
 1. Juli 2015 (AS 2015 2239), Ziff. II der V vom 9. Dez. 2016 (AS 2016 4813), Anhang
 Ziff. 1 der V vom 15. Nov. 2017 (AS 2017 6607), Ziff. I der V vom 21. Sept. 2018
 (AS 2018 3475), Ziff. II der V vom 17. Okt. 2018 (AS 2018 3843) und vom
-14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+14. Dez. 2018, in Kraft seit 1. Jan. 2020 (AS 2019 155).
 
 49
 
@@ -3155,7 +3155,6 @@ Eidgenössische Designkommission
 Eidgenössische Ernährungskommission
 Eidgenössische Filmkommission
 Eidgenössische Kommission der Gottfried-Keller-Stiftung
-Eidgenössische Kommission für Alkoholfragen
 Eidgenössische Kommission für allgemeine Leistungen und
 Grundsatzfragen
 Eidgenössische Kommission für Analysen, Mittel und Gegenstände
@@ -3165,14 +3164,13 @@ Eidgenössische Kommission für die berufliche Vorsorge
 Eidgenössische Kommission für Familienfragen
 Eidgenössische Kommission für Fragen zu sexuell übertragbaren
 Infektionen
+Eidgenössische Kommission für Fragen zu Sucht und Prävention
+nichtübertragbarer Krankheiten
 Eidgenössische Kommission für Frauenfragen
 Eidgenössische Kommission für Impffragen
-Eidgenössische Kommission für internationale Lebensmittelsicherheit
 Eidgenössische Kommission für Kinder- und Jugendfragen
 Eidgenössische Kommission für Pandemievorbereitung und
 -bewältigung
-Eidgenössische Kommission für Suchtfragen
-Eidgenössische Kommission für Tabakprävention
 Eidgenössische Kommission gegen Rassismus
 Eidgenössische Kunstkommission
 Fachkommission Filmförderung
@@ -3181,6 +3179,7 @@ Kommission der Schweizerischen Nationalbibliothek
 Kommission für die Bundesstatistik
 Kommission für die Vermittlung schweizerischer Bildung im Ausland
 Eidgenössische Kommission für die Belange des Artenschutzübereinkommens
+Kommission für Stalleinrichtungen
 
 EDI
 
@@ -3188,14 +3187,13 @@ EDI
 
 172.010.1
 
+Bundesrat und Bundesverwaltung
+
 Zuständiges
 Departement
 
-Bundesrat und Bundesverwaltung
-
 Ausserparlamentarische Kommission
 
-Kommission für Stalleinrichtungen
 EFD
 
 Kommission für die Harmonisierung der direkten Steuern des
@@ -3214,10 +3212,7 @@ Beratende Kommission für Landwirtschaft
 Tripartite eidgenössische Kommission für Angelegenheiten der IAO
 Eidgenössische Arbeitskommission
 Eidgenössische Berufsbildungskommission
-Eidgenössische Kommission für Berufsbildungsverantwortliche
-Eidgenössische Kommission für höhere Fachschulen
 Eidgenössische Kommission für Konsumentenfragen
-Eidgenössische Kommission für Ursprungsbezeichnungen und geografische Angaben
 Eidgenössische Kommission für Weltraumfragen
 Eidgenössische Kommission für Wohnungswesen
 Eidgenössische Akkreditierungskommission
@@ -3234,8 +3229,13 @@ Schweizerisches nationales FAO-Komitee
 Tripartite Kommission des Bundes im Rahmen der flankierenden
 Massnahmen zum freien Personenverkehr
 Eidgenössische Kommission zur Beratung des Nationalen Kontaktpunktes für die OECD-Leitsätze für multinationale Unternehmen
+Eidgenössische Arbeitszeitgesetzkommission
+Fachkommission für die VOC-Lenkungsabgabe
+Kommission für Forschung im Strassenwesen
 
 WBF
+
+UVEK
 
 110
 
@@ -3252,17 +3252,12 @@ Departement
 
 Ausserparlamentarische Kommission
 
-UVEK
+VBS
 
-Eidgenössische Arbeitszeitgesetzkommission
-Fachkommission für die VOC-Lenkungsabgabe
-Kommission für Forschung im Strassenwesen
 Eidgenössische Kommission für Jugend- und Rekrutenbefragungen
 Eidgenössische Kommission für Telematik im Bereich Rettung und
 Sicherheit
 Rüstungskommission
-
-VBS
 
 2. Marktorientierte Kommissionen: Entschädigungskategorien,
 Pauschalen und Zuordnung zu den Departementen
