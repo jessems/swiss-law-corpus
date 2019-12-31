@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.3"
 title: "Verordnung über die Aufnahme von Pflege- und Tagespflegekindern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.3/versions/1460/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.3/versions/2866/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16353"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Aufnahme von Pflege- und Tagespflegekindern
 
 (PKV)
 
-vom 04.12.2012 (Stand 01.01.2013)
+vom 04.12.2012 (Stand 01.01.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -124,14 +124,14 @@ als Verordnung:[^3]
 
 ###### Art. 16 Entschädigung der Pflegeeltern
 
-<sup>1</sup> Das Departement des Innern erlässt Richtlinien über die Entschädigung der Pflegeeltern.
+<sup>1</sup> Die Entschädigung der Pflegeeltern richtet sich nach der Verordnung über die anrechenbaren Kosten bei Unterbringung Minderjähriger vom 17. Dezember 2019[^8].\*
 
 ###### Art. 17 Beizug von Sachverständigen
 
 <sup>1</sup> Die für den Vollzug zuständigen Stellen können sachverständige Personen beiziehen und ihnen insbesondere die folgenden Aufgaben übertragen:
 
 - a) Eignungsabklärung;
-- b) Aufsicht über bewilligte Pflegeverhältnisse nach Art. 10 der eidgenössischen Verordnung über die Aufnahme von Pflegekindern vom 19. Oktober 1977[^8].
+- b) Aufsicht über bewilligte Pflegeverhältnisse nach Art. 10 der eidgenössischen Verordnung über die Aufnahme von Pflegekindern vom 19. Oktober 1977[^9].
 
 <sup>2</sup> Sachverständig ist, wer:
 
@@ -140,23 +140,23 @@ als Verordnung:[^3]
 
 ###### Art. 18 Dienstleistungsangebote in der Familienpflege
 
-<sup>1</sup> Das Amt für Soziales ist zentrale Behörde nach Art. 20 a der eidgenössischen Verordnung über die Aufnahme von Pflegekindern vom 19. Oktober 1977[^9].
+<sup>1</sup> Das Amt für Soziales ist zentrale Behörde nach Art. 20 a der eidgenössischen Verordnung über die Aufnahme von Pflegekindern vom 19. Oktober 1977[^10].
 
 <sup>2</sup> Es beaufsichtigt die Anbieter von entgeltlichen oder unentgeltlichen Dienstleistungen in der Familienpflege.
 
 # (4.) IV. Schlussbestimmungen
 
-###### Art. 19 [^10]
+###### Art. 19 [^11]
 
-###### Art. 20 [^11]
+###### Art. 20 [^12]
 
-###### Art. 21 [^12]
+###### Art. 21 [^13]
 
-###### Art. 22 [^13]
+###### Art. 22 [^14]
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Pflegekinderverordnung vom 28. Februar 1978[^14] wird aufgehoben.
+<sup>1</sup> Die Pflegekinderverordnung vom 28. Februar 1978[^15] wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen
 
@@ -177,12 +177,14 @@ nGS 48–46
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 48–46 | 04.12.2012 | 01.01.2013 |
+| Art. 16, Abs. 1 | geändert | 2019-103 | 17.12.2019 | 01.01.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 04.12.2012 | 01.01.2013 | Erlass | Grunderlass | 48–46 |
+| 17.12.2019 | 01.01.2020 | Art. 16, Abs. 1 | geändert | 2019-103 |
 
 [^1]: SR 211.222.338.
 [^2]: sGS 911.1.
@@ -191,10 +193,11 @@ nGS 48–46
 [^5]: SR 211.222.338.
 [^6]: SR 211.222.338.
 [^7]: Art. 3 Abs. 2 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338.
-[^8]: SR 211.222.338.
+[^8]: sGS 381.21.
 [^9]: SR 211.222.338.
-[^10]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^10]: SR 211.222.338.
 [^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^14]: nGS 31–111 (sGS 912.3).
+[^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^15]: nGS 31–111 (sGS 912.3).
