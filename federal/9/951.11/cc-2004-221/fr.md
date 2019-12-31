@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Loi fédérale du 3 octobre 2003 sur la Banque nationale suisse (Loi sur la Banque nationale, LBN)"
 short: "LBN"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20160101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la Banque nationale suisse
 951.11
 
 (Loi sur la Banque nationale, LBN)
-du 3 octobre 2003 (Etat le 1er janvier 2016)
+du 3 octobre 2003 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 99, 100 et 123 de la Constitution1,
@@ -180,8 +180,7 @@ ouvrir des comptes auprès de banques et d’autres intervenants sur les marché
 
 c.
 
-opérer sur les marchés financiers, soit en achetant et en vendant, au comptant et à terme, soit en prêtant et empruntant des créances et des valeurs
-mobilières libellées en francs suisses et en monnaies étrangères ainsi que des
+opérer sur les marchés financiers, soit en achetant et en vendant, au comptant et à terme, soit en prêtant et empruntant des créances et des valeurs mobilières libellées en francs suisses et en monnaies étrangères ainsi que des
 métaux précieux et des créances en métaux précieux;
 
 d.
@@ -267,37 +266,41 @@ Art. 15
 
 Obligation de renseigner
 
-1 Les banques, les infrastructures des marchés financiers, les négociants en valeurs
+1 Les banques, les infrastructures des marchés financiers, les établissements finan-
 
-mobilières et les titulaires d’une autorisation visés à l’art. 13, al. 2, de la loi du
-23 juin 2006 sur les placements collectifs5 sont tenus de fournir à la Banque nationale des données statistiques sur leurs activités.6
-2 La Banque nationale peut collecter auprès d’autres personnes physiques et morales,
-
-notamment auprès des émetteurs d’instruments de paiement ou des exploitants de
+ciers énumérés à l’art. 2, al. 1, de la loi fédérale du 15 juin 2018 sur les établissements financiers5 ainsi que les titulaires d’une autorisation énumérés à l’art. 13,
+al. 2, de la loi du 23 juin 2006 sur les placements collectifs6 sont tenus de fournir à la
+Banque nationale des données statistiques sur leurs activités.7
 4
 
 5
 6
+7
 
 4
 
-Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon l’annexe ch. 13 de la loi du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
+RS 954.1
 RS 951.31
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon l’annexe ch. II 12 de la LF du 15 juin 2018 sur les établissements
+financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631;
+FF 2015 8101).
 
 L sur la Banque nationale
 
 951.11
 
+2 La Banque nationale peut collecter auprès d’autres personnes physiques et morales,
+
+notamment auprès des émetteurs d’instruments de paiement ou des exploitants de
 systèmes de traitement, de compensation et de règlement du trafic des paiements,
 des assurances, des institutions de prévoyance professionnelle, des sociétés de
 placement et des sociétés holding, des données statistiques relatives à leurs activités
 dans la mesure où ces données sont nécessaires pour suivre l’évolution des marchés
 financiers, pour acquérir une vue d’ensemble du trafic des paiements et pour établir
-la balance des paiements et la statistique de la position extérieure nette.7
+la balance des paiements et la statistique de la position extérieure nette.8
 3 La Banque nationale fixe la nature de ces données et la fréquence de leur remise
 
 dans une ordonnance; elle règle également l’organisation et la procédure après avoir
@@ -316,17 +319,22 @@ autorités et organisations visées à l’art. 14, al. 2.
 4 Elle est autorisée à échanger les données collectées avec les autorités suisses char-
 
 gées de la surveillance des marchés financiers.
-5 Au demeurant la loi fédérale du 19 juin 1992 sur la protection des données8 est
+5 Au demeurant la loi fédérale du 19 juin 1992 sur la protection des données9 est
 
 applicable.
 
-Section 1a9 Stabilité du système financier
+Section 1a10 Stabilité du système financier
 Art. 16a
 1 Les participants aux marchés financiers fournissent à la Banque nationale, lorsque
 
 celle-ci le demande, tous les renseignements et documents dont elle a besoin pour
 s’acquitter de ses tâches au sens de l’art. 5, al. 2, let. e. Ils fournissent notamment
 des informations sur:
+
+8
+9
+10
+
 a.
 
 leur évaluation de l’évolution du marché et l’identification des facteurs de
@@ -341,16 +349,10 @@ c.
 leur capacité de résistance face aux atteintes portées à la stabilité du système
 financier.
 
-2 La Banque nationale informe la FINMA de son intention de demander des renseignements et des documents. Elle renonce à sa demande si les informations sont
-disponibles ailleurs ou accessibles facilement, notamment auprès de la FINMA.
-7
-8
-9
-
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 RS 235.1
-Introduite par le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+Introduite par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
 financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 
 5
@@ -359,6 +361,8 @@ financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 
 Instituts de crédit
 
+2 La Banque nationale informe la FINMA de son intention de demander des renseignements et des documents. Elle renonce à sa demande si les informations sont
+disponibles ailleurs ou accessibles facilement, notamment auprès de la FINMA.
 3 Elle informe le participant aux marchés financiers concerné:
 
 a.
@@ -407,7 +411,7 @@ terme les engagements à vue ou d’une durée résiduelle de trois mois au plus
 que les engagements résultant de dépôts de clients résiliables (sans les capitaux de la
 prévoyance liée). Dans la mesure où le but de la loi le permet, certaines catégories
 d’engagements peuvent être libérées partiellement ou totalement de l’obligation
-d’être couvertes par des réserves minimales.10
+d’être couvertes par des réserves minimales.11
 3 La Banque nationale applique par analogie les dispositions sur les réserves mini-
 
 males aux catégories de banques qui détiennent leurs liquidités de manière collective. Elle peut obliger des groupes bancaires à détenir sur une base consolidée les
@@ -415,22 +419,23 @@ réserves minimales prescrites.
 4 Les banques fournissent régulièrement à la Banque nationale un relevé attestant la
 
 détention des réserves minimales prescrites.
-5 La Banque nationale fixe les modalités dans une ordonnance. Elle consulte au pré-
 
-alable l’autorité suisse chargée de la surveillance des marchés financiers.
-
-10
+11
 
 6
 
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 
 L sur la Banque nationale
 
 951.11
 
-Section 311
+5 La Banque nationale fixe les modalités dans une ordonnance. Elle consulte au pré-
+
+alable l’autorité suisse chargée de la surveillance des marchés financiers.
+
+Section 312
 Surveillance des infrastructures des marchés financiers d’importance
 systémique
 Art. 19
@@ -440,15 +445,14 @@ Principe
 1 Pour préserver la stabilité du système financier, la Banque nationale surveille les
 
 contreparties centrales, les dépositaires centraux et les systèmes de paiement d’importance systémique au sens de l’art. 22 de la loi du 19 juin 2015 sur l’infrastructure
-des marchés financiers (LIMF)12 (infrastructures des marchés financiers d’importance systémique).
+des marchés financiers (LIMF)13 (infrastructures des marchés financiers d’importance systémique).
 2 La
 
 surveillance porte également sur les infrastructures des marchés financiers
 d’importance systémique ayant leur siège à l’étranger si elles:
 a.
 
-possèdent des parties d’entreprises importantes ou ont des participants
-déterminants en Suisse;
+possèdent des parties d’entreprises importantes ou ont des participants déterminants en Suisse;
 
 b.
 
@@ -472,23 +476,17 @@ signaler immédiatement à la Banque nationale tout événement revêtant une im
 
 marchés financiers d’importance systémique ou les faire effectuer par des sociétés
 d’audit mandatées par les infrastructures des marchés financiers conformément à
-l’art. 84 LIMF13.
+l’art. 84 LIMF14.
 4 Si l’infrastructure des marchés financiers mandate une société d’audit, elle doit lui
 
 fournir toutes les informations dont celle-ci a besoin pour s’acquitter de ses tâches.
 5 La Banque nationale règle les modalités par voie d’ordonnance.
 
-Art. 21
-
-Collaboration avec des autorités étrangères
-
-La Banque nationale peut, à des fins de surveillance des infrastructures des marchés
-financiers d’importance systémique:
-11
 12
 13
+14
 
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 RS 958.1
 RS 958.1
@@ -499,6 +497,12 @@ RS 958.1
 
 Instituts de crédit
 
+Art. 21
+
+Collaboration avec des autorités étrangères
+
+La Banque nationale peut, à des fins de surveillance des infrastructures des marchés
+financiers d’importance systémique:
 a.
 
 collaborer avec des autorités de surveillance étrangères et leur demander des
@@ -506,8 +510,7 @@ informations;
 
 b.
 
-transmettre aux autorités de surveillance étrangères des informations non
-accessibles au public concernant des infrastructures des marchés financiers
+transmettre aux autorités de surveillance étrangères des informations non accessibles au public concernant des infrastructures des marchés financiers
 d’importance systémique, pour autant que ces autorités:
 1. utilisent de telles informations exclusivement à des fins de surveillance
 directe de ces infrastructures des marchés financiers ou de leurs participants, et qu’elles
@@ -522,23 +525,43 @@ Art. 22
 Contrôle du respect des obligations de renseigner et de détenir des
 réserves minimales
 
-1 Les sociétés d’audit s’assurent, lors de l’audit effectué en vertu de l’art. 24 de la loi
-du 22 juin 2007 sur la surveillance des marchés financiers14, que l’obligation de
-renseigner est respectée et, en ce qui concerne les banques, que l’obligation de
-détenir des réserves minimales est elle aussi respectée. Elles consignent le résultat de
-leur contrôle dans le rapport d’audit. Si elles constatent des irrégularités, notamment
-des données inexactes ou des infractions à l’obligation de détenir des réserves minimales, elles en informent la Banque nationale et l’autorité de surveillance compétente.15
-2 La Banque nationale peut vérifier ou faire vérifier par des réviseurs que les obliga-
+1 La Banque nationale invite les sociétés d’audit et les organismes de surveillance
 
-tions de renseigner et de détenir des réserves minimales sont respectées. S’il y a
-infraction aux prescriptions, les coûts du contrôle sont à la charge de la personne
-soumise à l’obligation de renseigner ou de détenir des réserves minimales.
+compétents à vérifier que l’obligation de renseigner et, en ce qui concerne les
+banques, l’obligation de détenir des réserves minimales sont respectées, et à en
+rendre compte à la Banque nationale. Si les sociétés d’audit et les organismes de
+surveillance constatent des irrégularités, notamment des données inexactes ou des
+infractions à l’obligation de détenir des réserves minimales, elles en informent la
+Banque nationale et l’autorité de surveillance compétente.15
+2 La Banque nationale peut vérifier ou faire vérifier par des sociétés d’audit ou des
+
+organismes de surveillance que les obligations de renseigner et de détenir des réserves minimales sont respectées. S’il y a infraction aux prescriptions, les coûts du
+contrôle sont à la charge de la personne soumise à l’obligation de renseigner ou de
+détenir des réserves minimales.16
 3 S’il y a infraction à l’obligation de renseigner ou à l’obligation de fournir le relevé
 
 attestant la détention des réserves minimales prescrites, ou s’il y a obstruction à un
 contrôle ordonné ou effectué par la Banque nationale, celle-ci dénonce le cas au
 Département fédéral des finances (département).
+
+15
+
+16
+
+8
+
+Nouvelle teneur selon l’annexe ch. II 12 de la LF du 15 juin 2018 sur les établissements
+financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631;
+FF 2015 8101).
+Nouvelle teneur selon l’annexe ch. II 12 de la LF du 15 juin 2018 sur les établissements
+financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631;
+FF 2015 8101).
+
+L sur la Banque nationale
+
 Art. 23
+
+951.11
 
 Sanctions de droit administratif
 
@@ -550,22 +573,9 @@ taux peut dépasser de 5 points au maximum le taux appliqué sur le marché mon�
 2 Lorsque la Banque nationale constate qu’une infrastructure des marchés financiers
 
 d’importance systémique ne remplit pas les exigences spéciales visées à l’art. 23,
-14
-15
-
-8
-
-RS 956.1
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-
-L sur la Banque nationale
-
-951.11
-
-LIMF16, elle en informe la FINMA ainsi que les autres autorités de surveillance
+LIMF17, elle en informe la FINMA ainsi que les autres autorités de surveillance
 suisses et étrangères compétentes. Elle respecte en l’occurrence les conditions fixées
-à l’art. 21, let. b, de la présente loi.17
+à l’art. 21, let. b, de la présente loi.18
 3 La Banque nationale peut en outre:
 
 a.
@@ -578,15 +588,15 @@ b.
 si l’infrastructure refuse de se soumettre à une décision exécutoire, publier
 celle-ci dans la Feuille officielle suisse du commerce ou la porter d’une autre
 manière à la connaissance du public, à condition que cette mesure ait été
-précédée d’une mise en demeure.18
+précédée d’une mise en demeure.19
 
 Art. 24
 
-Disposition pénale19
+Disposition pénale20
 
 1 Sera
 
-puni d’une amende de 200 000 francs au plus quiconque, intentionnellement:20
+puni d’une amende de 200 000 francs au plus quiconque, intentionnellement:21
 a.
 
 n’aura pas fourni à la Banque nationale les renseignements et relevés exigés
@@ -602,38 +612,25 @@ aura fait obstruction à un contrôle effectué ou ordonné par la Banque nation
 plus.
 3 Les infractions sont poursuivies et jugées par le département conformément aux
 
-dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif21.
-3bis Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars
-1974 sur le droit pénal administratif) aux conditions suivantes:
+dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif22.
 
-16
 17
 18
 19
-
 20
+
 21
-
-a.
-
-l’enquête devait rendre nécessaires à l’égard des personnes punissables selon
-l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif des
-mesures d’instruction hors de proportion avec la peine encourue;
-
-b.
-
-l’amende entrant en ligne de compte pour les infractions aux dispositions
-pénales de la présente loi ou de l’une des lois sur les marchés financiers
+22
 
 RS 958.1
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Introduit par le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
 financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal, dans la teneur de la LF du
 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 RS 313.0
 
@@ -643,9 +640,20 @@ RS 313.0
 
 Instituts de crédit
 
-visées à l’art. 1 de la loi du 22 juin 2007 sur la surveillance des marchés
-financiers22 ne dépasse pas 50 000 francs.23
-4 La poursuite des infractions se prescrit par sept ans.24
+3bis Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars
+1974 sur le droit pénal administratif) aux conditions suivantes:
+
+a.
+
+l’enquête devrait rendre nécessaires à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif
+des mesures d’instruction hors de proportion avec la peine encourue;
+
+b.
+
+l’amende entrant en ligne de compte pour les infractions aux dispositions
+pénales de la présente loi ou de l’une des lois sur les marchés financiers visées à l’art. 1 de la loi du 22 juin 2007 sur la surveillance des marchés financiers23 ne dépasse pas 50 000 francs.24
+
+4 La poursuite des infractions se prescrit par sept ans.25
 
 Chapitre 4
 Section 1
@@ -676,21 +684,12 @@ au registre des actions. Le conseil de banque règle les modalités de l’inscr
 
 d’un actionnaire est limitée à 100 actions. Cette restriction ne
 s’applique pas aux collectivités et aux établissements suisses de droit public ni aux
-banques cantonales au sens de l’art. 3a de la loi du 8 novembre 1934 sur les banques25.
+banques cantonales au sens de l’art. 3a de la loi du 8 novembre 1934 sur les banques26.
 3 L’inscription est refusée si l’acquéreur, en dépit de la demande de la Banque natio-
 
 nale, ne déclare pas expressément qu’il a acquis et qu’il détient les actions en son
 propre nom et pour son propre compte.
-Art. 2726
 
-Dispositions régissant la cotation en bourse
-
-Si les actions de la Banque nationale sont cotées à une bourse suisse, les organes
-compétents tiennent compte de la nature particulière de la Banque nationale dans
-l’application des dispositions régissant la cotation, notamment de celles qui concernent le contenu et la fréquence des informations financières à publier, de même que
-la publicité ad hoc.
-
-22
 23
 24
 25
@@ -699,19 +698,25 @@ la publicité ad hoc.
 10
 
 RS 956.1
-Introduit par le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
 financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 RS 952.0
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 
 L sur la Banque nationale
 
-Art. 28
+Art. 2727
 
 951.11
+
+Dispositions régissant la cotation en bourse
+
+Si les actions de la Banque nationale sont cotées à une bourse suisse, les organes
+compétents tiennent compte de la nature particulière de la Banque nationale dans
+l’application des dispositions régissant la cotation, notamment de celles qui concernent le contenu et la fréquence des informations financières à publier, de même que
+la publicité ad hoc.
+Art. 28
 
 Communications
 
@@ -723,12 +728,12 @@ Section 2
 
 Détermination et répartition du bénéfice
 
-Art. 2927
+Art. 2928
 
 Comptes annuels
 
 Les comptes annuels de la Banque nationale, composés du compte de résultat, du
-bilan et de l’annexe, sont établis conformément aux dispositions du titre trentedeuxième du CO28 sur la comptabilité commerciale et la présentation des comptes.
+bilan et de l’annexe, sont établis conformément aux dispositions du titre trentedeuxième du CO29 sur la comptabilité commerciale et la présentation des comptes.
 Dans la mesure où la nature particulière de la Banque nationale l’exige, il est possible de déroger aux règles du CO. La Banque nationale est notamment dispensée de
 dresser un tableau des flux de trésorerie.
 Art. 30
@@ -752,26 +757,15 @@ capital-actions est versé.
 
 tion et pour deux tiers aux cantons. Le département et la Banque nationale conviennent pour une période donnée du montant annuel du bénéfice versé à la Confédération et aux cantons, dans le but d’assurer une répartition constante à moyen terme.
 Les cantons sont informés préalablement.
-3 La part revenant aux cantons est répartie en fonction de leur population résidante.
-
-Le Conseil fédéral règle les modalités après avoir entendu les cantons.29
-Art. 32
-
-Liquidation
-
-1 La société anonyme Banque nationale suisse peut être liquidée par une loi fédérale.
-
-Cette dernière règle également la procédure de liquidation.
 27
 28
 29
 
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 RS 220
-Nouvelle teneur selon le ch. II 33 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 11
 
@@ -779,6 +773,16 @@ en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 Instituts de crédit
 
+3 La part revenant aux cantons est répartie en fonction de leur population résidante.
+
+Le Conseil fédéral règle les modalités après avoir entendu les cantons.30
+Art. 32
+
+Liquidation
+
+1 La société anonyme Banque nationale suisse peut être liquidée par une loi fédérale.
+
+Cette dernière règle également la procédure de liquidation.
 2 Si la Banque nationale est liquidée, les actionnaires reçoivent un montant corres-
 
 pondant à la valeur nominale de leurs actions, auquel s’ajoute un intérêt équitable
@@ -822,6 +826,18 @@ président du conseil de banque convoque l’assemblée générale, par écrit,
 
 conseil de banque. Sont également portées à l’ordre du jour les propositions présentées par 20 actionnaires au moins, pour autant que ces propositions aient été soumises au président du conseil de banque par écrit et suffisamment tôt avant l’envoi de
 la convocation.
+30
+
+12
+
+Nouvelle teneur selon le ch. II 33 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+
+L sur la Banque nationale
+
+951.11
+
 3 Aucune décision ne peut être prise sur des objets qui n’ont pas été portés à l’ordre
 du jour.
 
@@ -830,9 +846,6 @@ Art. 36
 Attributions
 
 L’assemblée générale a les attributions suivantes:
-
-12
-
 a.
 
 elle élit cinq membres du conseil de banque;
@@ -848,10 +861,6 @@ elle approuve le rapport annuel et les comptes annuels;
 d.
 
 elle décide de l’affectation du bénéfice porté au bilan;
-
-L sur la Banque nationale
-
-951.11
 
 e.
 
@@ -900,7 +909,13 @@ membres et l’assemblée générale en élit cinq.
 4 Le mandat des membres du conseil de banque est renouvelable. La durée totale de
 
 leur mandat ne peut excéder douze ans.
+
+13
+
+951.11
 Art. 40
+
+Instituts de crédit
 
 Conditions
 
@@ -910,12 +925,7 @@ d’une réputation irréprochable et avoir des connaissances reconnues dans les
 économique ou des sciences. Ils ne sont pas tenus d’être actionnaires.
 2 Les différentes régions géographiques et linguistiques du pays doivent y être représentées équitablement.
 
-13
-
-951.11
 Art. 41
-
-Instituts de crédit
 
 Démission, révocation et remplacement de membres
 
@@ -940,8 +950,6 @@ Tâches
 nationale; il s’assure en particulier que la loi, les règlements et les directives sont
 respectés.
 2 Il a notamment les tâches suivantes:
-
-30
 
 14
 
@@ -982,6 +990,10 @@ h.
 
 il établit les propositions de nomination des membres de la direction générale et de leurs suppléants et peut proposer des révocations au Conseil fédéral;
 
+L sur la Banque nationale
+
+951.11
+
 i.
 
 il nomme les membres de la direction dans les sièges, les succursales et les
@@ -991,14 +1003,8 @@ j.
 
 il fixe dans un règlement le montant des indemnités de ses membres ainsi
 que le salaire des membres de la direction générale; l’art. 6a, al. 1 à 6, de la
-loi du 24 mars 2000 sur le personnel de la Confédération30 est applicable par
+loi du 24 mars 2000 sur le personnel de la Confédération31 est applicable par
 analogie;
-
-RS 172.220.1
-
-L sur la Banque nationale
-
-951.11
 
 k.
 
@@ -1054,6 +1060,16 @@ Révocation et nomination d’un remplaçant
 
 Conseil fédéral pendant la durée de son mandat, sur proposition du conseil de banque, s’il ne remplit plus les conditions nécessaires à l’exercice de son mandat ou s’il
 a commis une faute grave.
+31
+
+RS 172.220.1
+
+15
+
+951.11
+
+Instituts de crédit
+
 2 En pareil cas, le Conseil fédéral nomme un remplaçant conformément à l’art. 43.
 
 Le remplaçant est nommé pour le reste de la durée du mandat.
@@ -1065,12 +1081,6 @@ Tâches
 
 représente la Banque nationale auprès du public et assume l’obligation de rendre
 compte prévue à l’art. 7.
-15
-
-951.11
-
-Instituts de crédit
-
 2 La direction générale a notamment les tâches suivantes:
 
 a.
@@ -1113,14 +1123,14 @@ Organe de révision
 
 Art. 47
 
-Election et conditions
+Élection et conditions
 
 1 L’assemblée générale élit l’organe de révision. Cet organe peut être constitué
 
 d’une ou de plusieurs personnes physiques ou morales. Les réviseurs sont élus pour
 un an. Leur mandat est renouvelable.
 2 Les réviseurs doivent avoir les qualifications professionnelles particulières définies
-à l’art. 727b CO31; ils doivent être indépendants du conseil de banque, de la direction générale et des principaux actionnaires.
+à l’art. 727b CO32; ils doivent être indépendants du conseil de banque, de la direction générale et des principaux actionnaires.
 
 Art. 48
 
@@ -1129,12 +1139,8 @@ Tâches
 1 L’organe de révision vérifie si la comptabilité, les comptes annuels et la proposi-
 
 tion d’affectation du bénéfice porté au bilan sont conformes aux exigences légales.
-2 L’organe de révision peut se renseigner en tout temps sur la gestion de la Banque
 
-nationale. Celle-ci tient tous les documents usuels à sa disposition et lui donne toutes
-les informations dont il a besoin pour remplir son obligation de vérification.
-
-31
+32
 
 16
 
@@ -1143,6 +1149,11 @@ RS 220
 L sur la Banque nationale
 
 951.11
+
+2 L’organe de révision peut se renseigner en tout temps sur la gestion de la Banque
+
+nationale. Celle-ci tient tous les documents usuels à sa disposition et lui donne toutes
+les informations dont il a besoin pour remplir son obligation de vérification.
 
 Section 6
 Obligation de garder le secret, échange d’informations et responsabilité
@@ -1159,11 +1170,11 @@ d’affaires.
 mandat ou leurs rapports de travail ont pris fin.
 3 Toute personne qui viole le secret de fonction ou le secret d’affaires est punie
 
-d’une peine privative de liberté n’excédant pas trois ans ou d’une peine pécuniaire.32
+d’une peine privative de liberté n’excédant pas trois ans ou d’une peine pécuniaire.33
 4 N’est pas punissable la personne qui a divulgué un secret avec le consentement
 
 écrit de l’autorité supérieure.
-Art. 5033
+Art. 5034
 
 Collaboration avec les autorités suisses
 
@@ -1175,7 +1186,7 @@ elles ont besoin pour s’acquitter de leurs tâches.
 
 mations non accessibles au public sur certains participants aux marchés financiers si
 cela sert à maintenir la stabilité du système financier.
-Art. 50a34
+Art. 50a35
 
 Collaboration avec les banques centrales étrangères
 
@@ -1185,33 +1196,32 @@ nale peut collaborer avec les banques centrales étrangères et la Banque des r�
 2 Elle ne peut transmettre aux banques centrales étrangères et à la BRI des informa-
 
 tions non accessibles au public relatives à certains participants aux marchés financiers que si:
+a.
 
-32
 33
 34
-
-a.
+35
 
 ces informations sont utilisées exclusivement pour accomplir des tâches qui
 correspondent à celles de la Banque nationale;
 
-b.
-
-le maintien du secret est garanti.
-
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Introduit par le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
 financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 
 17
 
 951.11
-Art. 50b35
+b.
 
 Instituts de crédit
+
+le maintien du secret est garanti.
+
+Art. 50b36
 
 Collaboration avec les organisations et les organes internationaux
 
@@ -1237,7 +1247,7 @@ Responsabilité
 
 1 La responsabilité de la Banque nationale, de ses organes et de ses employés est
 
-régie par la loi du 14 mars 1958 sur la responsabilité36.
+régie par la loi du 14 mars 1958 sur la responsabilité37.
 2 Pour les actes relevant du droit privé, la responsabilité de la Banque nationale, de
 
 ses organes et de ses employés est régie par le droit privé.
@@ -1252,43 +1262,43 @@ Décisions
 
 1 Les décisions prises par la Banque nationale en vertu des art. 15, 16a, 18, 20, 22 et
 
-23 de la présente loi, de l’art. 8 de la loi du 8 novembre 1934 sur les banques37 ainsi
-que des art. 23 et 25, LIMF38 sont rendues sous la forme de décisions sujettes à
-recours.39
+23 de la présente loi, de l’art. 8 de la loi du 8 novembre 1934 sur les banques38 ainsi
+que des art. 23 et 25, LIMF39 sont rendues sous la forme de décisions sujettes à
+recours.40
 2 Les décisions entrées en force qui ordonnent le paiement d’une somme d’argent
 
 sont assimilées à des jugements exécutoires au sens de l’art. 80 de la loi fédérale du
-11 avril 1889 sur la poursuite pour dettes et la faillite40.
+11 avril 1889 sur la poursuite pour dettes et la faillite41.
 
-35
 36
 37
 38
 39
 40
+41
 
 18
 
-Introduit par le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
 financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 RS 170.32
 RS 952.0
 RS 958.1
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 RS 281.1
 
 L sur la Banque nationale
 
-Art. 5341
+Art. 5342
 
 951.11
 
-Voies de droit42
+Voies de droit43
 
 1 Les voies de droit contre les décisions de la Banque nationale sont régies par les
-dispositions générales de la procédure fédérale.43
-1bis La Banque nationale a qualité pour recourir devant le Tribunal fédéral.44
+dispositions générales de la procédure fédérale.44
+1bis La Banque nationale a qualité pour recourir devant le Tribunal fédéral.45
 2 Une action peut être portée devant le Tribunal fédéral en cas de contestation oppo-
 
 sant la Confédération aux cantons au sujet de la convention sur la répartition du
@@ -1313,10 +1323,10 @@ Section 2
 
 Dispositions transitoires
 
-Art. 56 et 5745
+Art. 56 et 5746
 Art. 58
 
-…46
+...47
 
 1 Les créances qui sont inscrites au livre de la dette de la Confédération au moment
 
@@ -1325,25 +1335,24 @@ de l’émission correspondante et gardées, sans frais, au nom du dernier créa
 2 L’ancien droit reste applicable à la comptabilisation au bilan des créances inscrites
 
 au livre de la dette qui, au moment de l’entrée en vigueur de la présente loi, ont été
-41
 42
 43
 44
 45
 46
+47
 
-Nouvelle teneur selon le ch. 142 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 142 de la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
 marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Introduit par le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
 financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Abrogés par le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+Abrogés par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
 financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Abrogé par le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Abrogé par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 
 19
 
@@ -1364,10 +1373,10 @@ Art. 59
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:47 1er mai 2004
+Date de l’entrée en vigueur:48 1er mai 2004
 Annexe ch. II/5 art. 4: 1er janvier 2005
 
-47
+48
 
 20
 
@@ -1384,31 +1393,31 @@ I
 Les actes mentionnés ci-après sont abrogés:
 1.
 
-la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération48;
+la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération49;
 
 2.
 
-la loi du 23 décembre 1953 sur la Banque nationale49;
+la loi du 23 décembre 1953 sur la Banque nationale50;
 
 3.
 
 l’arrêté fédéral du 26 juin 1930 sur la participation de la Banque nationale
-suisse à la Banque des Règlements Internationaux50;
+suisse à la Banque des Règlements Internationaux51;
 
 4.
 
 l’arrêté fédéral du 28 novembre 1996 renouvelant le privilège d’émission de
-la Banque nationale suisse51.
+la Banque nationale suisse52.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…52
+...53
 
-48
 49
 50
 51
 52
+53
 
 [RS 6 10]
 [RO 1954 613, 1979 983 1376, 1993 399, 1997 2252, 1998 2847 annexe ch. 7,
