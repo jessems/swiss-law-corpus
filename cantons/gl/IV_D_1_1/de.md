@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IV D/1/1"
 title: "Gesetz über die Förderung von Turnen und Sport"
 lang: "de"
-version: "2018-05-06"
-source: "https://www.lexfind.ch/tolv/34001/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/34004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6895"
 format: "pdf"
 ---
 
 IV D/1/1
 Gesetz über die Förderung von Turnen und Sport
-Vom 6. Mai 1973 (Stand 6. Mai 2018)
+Vom 6. Mai 1973 (Stand 1. Januar 2020)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1973)
 
@@ -143,14 +143,7 @@ der verfassungsmässigen Kompetenzordnung.
 
 Art. 9e *
 
-Abschreibung Gemeindeanteil für erweiterte Beiträge gemäss
-Artikel 9c
-
-Der Anteil der Standortgemeinde an Projekten, die mit erweiterten
-Kantonsbeiträgen unterstützt werden, kann in Abweichung zu Artikel 61 Absatz 2 des Gesetzes über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden1) über die Nutzungsdauer linear abgeschrieben werden.
-2
-Die Gemeindeversammlung entscheidet mit der Bemessung des Gemeindeanteils über die anzuwendende Abschreibungsmethode.
-1
+……
 
 Art. 10 *
 
@@ -188,10 +181,6 @@ Subventionierung von Anlagen für sportliche Ausbildung gelten ab 1. Januar
 1973.
 1
 2
-
-1)
-
-GS VI A/1/2
 
 3
 
@@ -651,6 +640,16 @@ aufgehoben
 
 SBE 2018 25
 
+05.05.2019
+
+01.01.2020
+
+Art. 9e
+
+aufgehoben
+
+SBE 2019 20
+
 5
 
 IV D/1/1
@@ -976,6 +975,16 @@ eingefügt
 
 SBE 2018 25
 
+Art. 9e
+
+05.05.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2019 20
+
 Art. 10
 
 04.05.2014
@@ -1026,16 +1035,6 @@ geändert
 
 SBE XI/5 339
 
-Art. 10 Abs. 2
-
-04.05.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 38
-
 6
 
 IV D/1/1
@@ -1048,6 +1047,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 10 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 38
 
 Art. 11
 
