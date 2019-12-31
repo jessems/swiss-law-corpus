@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Protocole additionnel du 18 décembre 1997 à la Convention sur le transfèrement des personnes condamnées"
 lang: "fr"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20160721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20160721-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,21 +15,21 @@ Texte original
 
 Protocole additionnel
 à la Convention sur le transfèrement
-des personnes condamnées
+des personnes condamnées1
 Conclu à Strasbourg le 18 décembre 1997
-Approuvé par l’Assemblée fédérale le 19 décembre 20031
+Approuvé par l’Assemblée fédérale le 19 décembre 20032
 Instrument de ratification déposé par la Suisse le 18 juin 2004
 Entré en vigueur pour la Suisse le 1er octobre 2004
 
-(Etat le 21 juillet 2016)
+(Etat le 1er janvier 2020)
 
 Préambule
-Les Etats membres du Conseil de l’Europe,
-et les autres Etats signataires du présent Protocole,
-désireux de faciliter l’application de la Convention sur le transfèrement des personnes condamnées2, qui a été ouverte à la signature à Strasbourg le 21 mars 1983 (ciaprès dénommée «la Convention») et, en particulier, de poursuivre ses objectifs
+Les États membres du Conseil de l’Europe,
+et les autres États signataires du présent Protocole,
+désireux de faciliter l’application de la Convention sur le transfèrement des personnes condamnées3, qui a été ouverte à la signature à Strasbourg le 21 mars 1983 (ciaprès dénommée «la Convention») et, en particulier, de poursuivre ses objectifs
 énoncés de servir les intérêts d’une bonne administration de la justice et de favoriser
-la réinsertion sociale des personnes condamnées;
-conscients du fait que de nombreux Etats ne peuvent pas extrader leurs propres ressortissants;
+la réinsertion sociale des personnes condamnées,
+conscients du fait que de nombreux États ne peuvent pas extrader leurs propres ressortissants,
 considérant qu’il est par ailleurs souhaitable de compléter la Convention à certains
 égards,
 sont convenus de ce qui suit:
@@ -41,27 +41,43 @@ Dispositions générales
 1. Les termes et expressions employés dans le présent Protocole doivent être interprétés au sens de la Convention.
 2. Les dispositions de la Convention sont applicables dans la mesure où elles sont
 compatibles avec les dispositions du présent Protocole.
-Art. 2
 
-Personnes évadées de l’Etat de condamnation
-
-1. Lorsqu’un ressortissant d’une Partie, qui a fait l’objet d’une condamnation définitive prononcée sur le territoire d’une autre Partie, vise à se soustraire à l’exécution
-ou à la poursuite de l’exécution de la condamnation dans l’Etat de condamnation, en
-se réfugiant sur le territoire de la première Partie avant d’avoir accompli la condamRO 2004 4307; FF 2002 4036
+RO 2004 4307; FF 2002 4036
 1
-Art. 1 al. 1 de l’AF du 19 déc. 2003 (RO 2004 4161).
+Les mod. du 22 nov. 2017 (RS 0.343.11; RO 2019 5025) ont été insérées dans le présent
+Prot. add. et sont applicables à la Suisse seulement dans ses rapports avec les États ayant
+fait une déclaration d’application provisoire de ces mod. Voir à ce sujet le champ
+d’application du texte susmentionné.
 2
+Art. 1 al. 1 de l’AF du 19 déc. 2003 (RO 2004 4161).
+3
 RS 0.343
 
 1
 
 0.343.1
+Art. 2
 
 Exécution des peines
 
-nation, l’Etat de condamnation peut adresser à la première Partie une requête tendant
-à ce que celle-ci se charge de l’exécution de la condamnation.
-2. A la demande de la Partie requérante, la Partie requise peut, avant la réception
+Personnes ayant quitté l’État de condamnation avant l’exécution
+totale de la peine4
+
+1 Lorsqu’un ressortissant d’une Partie fait l’objet d’une condamnation définitive,
+l’État de condamnation peut adresser à l’État de nationalité une requête tendant à ce
+que celui-ci se charge de l’exécution de la condamnation dans les circonstances
+suivantes:
+a)
+
+lorsque le ressortissant s’est enfui ou est retourné d’une autre manière dans
+l’État de sa nationalité en ayant connaissance de la procédure pénale en instance à son encontre dans l’État de condamnation, ou
+
+b)
+
+lorsque le ressortissant s’est enfui ou est retourné d’une autre manière dans
+l’État de sa nationalité en sachant qu’un jugement a été rendu à son encontre.5
+
+2. À la demande de la Partie requérante, la Partie requise peut, avant la réception
 des pièces à l’appui de la requête ou dans l’attente de la décision relative à cette requête, procéder à l’arrestation de la personne condamnée ou prendre toute autre mesure propre à garantir qu’elle demeure sur son territoire dans l’attente d’une décision
 concernant la requête. Toute demande dans ce sens est accompagnée des informations mentionnées dans le par. 3 de l’art. 4 de la Convention. L’arrestation à ce titre
 de la personne condamnée ne peut pas conduire à une aggravation de sa situation
@@ -72,83 +88,87 @@ Art. 3
 Personnes condamnées frappées d’une mesure d’expulsion ou de
 reconduite à la frontière
 
-1. Sur demande de l’Etat de condamnation, l’Etat d’exécution peut, sous réserve de
-l’application des dispositions de cet article, donner son accord au transfèrement
-d’une personne condamnée sans le consentement de cette dernière lorsque la condamnation prononcée à l’encontre de celle-ci, ou une décision administrative prise à
-la suite de cette condamnation, comportent une mesure d’expulsion ou de reconduite
-à la frontière ou toute autre mesure en vertu de laquelle cette personne, une fois mise
-en liberté, ne sera plus admise à séjourner sur le territoire de l’Etat de condamnation.
-2. L’Etat d’exécution ne donne son accord aux fins du par. 1 qu’après avoir pris en
+1. Sur demande de l’État de condamnation, l’État d’exécution peut, sous réserve des
+dispositions de cet article, donner son accord au transfèrement d’une personne
+condamnée sans le consentement de cette dernière, lorsque la condamnation prononcée à l’encontre de celle-ci, ou une décision administrative, comporte une mesure
+d’expulsion ou de reconduite à la frontière ou toute autre mesure en vertu de laquelle
+cette personne, une fois mise en liberté, ne sera plus admise à séjourner sur le territoire de l’État de condamnation.6
+2. L’État d’exécution ne donne son accord aux fins du par. 1 qu’après avoir pris en
 considération l’avis de la personne condamnée.
-3. Aux fins de l’application de cet article, l’Etat de condamnation fournit à l’Etat
-d’exécution:
-a)
 
-une déclaration contenant l’avis de la personne condamnée en ce qui concerne son transfèrement envisagé, et
+4
 
-b)
+5
 
-une copie de la mesure d’expulsion ou de reconduite à la frontière ou de
-toute autre mesure en vertu de laquelle la personne condamnée, une fois
-mise en liberté, ne sera plus admise à séjourner sur le territoire de l’Etat de
-condamnation.
-
-4. Toute personne qui a été transférée en application de cet article n’est ni poursuivie, ni jugée, ni détenue en vue de l’exécution d’une peine ou d’une mesure de sûreté, ni soumise à toute autre restriction de sa liberté individuelle, pour un fait quelconque antérieur au transfèrement, autre que celui ayant motivé la condamnation
-exécutoire, sauf dans les cas suivants:
-a)
+6
 
 2
 
-lorsque l’Etat de condamnation l’autorise: une demande est présentée à cet
-effet, accompagnée des pièces pertinentes et d’un procès-verbal judiciaire
-consignant les déclarations de la personne condamnée; cette autorisation est
-donnée lorsque l’infraction pour laquelle elle est demandée entraînerait ellemême l’extradition aux termes de la législation de l’Etat de condamnation,
+Nouvelle teneur selon l’art. 1 du Prot. du 22 nov. 2017, approuvé par l’Ass. féd. le
+21 juin 2019 et appliqué provisoirement dès le 1er janv. 2020 (RO 2019 5025 5023;
+FF 2018 3863).
+Nouvelle teneur selon l’art. 1 du Prot. du 22 nov. 2017, approuvé par l’Ass. féd. le
+21 juin 2019 et appliqué provisoirement dès le 1er janv. 2020 (RO 2019 5025 5023;
+FF 2018 3863).
+Nouvelle teneur selon l’art. 2 du Prot. du 22 nov. 2017, approuvé par l’Ass. féd. le
+21 juin 2019 et appliqué provisoirement dès le 1er janv. 2020 (RO 2019 5025 5023;
+FF 2018 3863).
 
 Transfèrement des personnes condamnées. Prot. add.
 
 0.343.1
 
+3. Aux fins de l’application de cet article, l’État de condamnation fournit à l’État
+d’exécution:
+a)7 une déclaration contenant l’avis de la personne condamnée en ce qui concerne son transfèrement envisagé, ou une déclaration indiquant que la personne condamnée refuse de donner un avis à cet égard, et
+b)
+
+une copie de la mesure d’expulsion ou de reconduite à la frontière ou de
+toute autre mesure en vertu de laquelle la personne condamnée, une fois
+mise en liberté, ne sera plus admise à séjourner sur le territoire de l’État de
+condamnation.
+
+4. Toute personne qui a été transférée en application de cet article n’est ni poursuivie, ni jugée, ni détenue en vue de l’exécution d’une peine ou d’une mesure de
+sûreté, ni soumise à toute autre restriction de sa liberté individuelle, pour un fait
+quelconque antérieur au transfèrement, autre que celui ayant motivé la condamnation exécutoire, sauf dans les cas suivants:
+a)
+
+lorsque l’État de condamnation l’autorise: une demande est présentée à cet
+effet, accompagnée des pièces pertinentes et d’un procès-verbal judiciaire
+consignant les déclarations de la personne condamnée; cette autorisation est
+donnée lorsque l’infraction pour laquelle elle est demandée entraînerait ellemême l’extradition aux termes de la législation de l’État de condamnation,
 ou lorsque l’extradition serait exclue uniquement à raison du montant de la
-peine;
+peine. La décision sera prise le plus tôt possible et dans un délai n’excédant
+pas 90 jours suivant la réception de la demande de consentement. Lorsqu’il
+n’est pas possible pour l’État de condamnation de respecter le délai prévu au
+présent paragraphe, il en informe l’État d’exécution, en lui précisant les raisons du retard et le temps nécessaire estimé pour prendre la décision;
+
 b)
 
 lorsque, ayant eu la possibilité de le faire, la personne condamnée n’a pas
-quitté, dans les 45 jours qui suivent son élargissement définitif, le territoire
-de l’Etat d’exécution, ou si elle y est retournée après l’avoir quitté.
+quitté, dans les 30 jours qui suivent son élargissement définitif, le territoire
+de l’État d’exécution, ou si elle y est retournée après l’avoir quitté.8
 
-5. Nonobstant les dispositions du par. 4 du présent article, l’Etat d’exécution peut
+5. Nonobstant les dispositions du par. 4 du présent article, l’État d’exécution peut
 prendre les mesures nécessaires conformément à sa législation, y compris le recours
 à une procédure par défaut, en vue d’une interruption de la prescription.
-6. Tout Etat contractant peut, par une déclaration adressée au Secrétaire Général du
+6. Tout État contractant peut, par une déclaration adressée au Secrétaire Général du
 Conseil de l’Europe, indiquer qu’il ne prendra pas en charge l’exécution de condamnations sous les conditions énoncées dans le présent article.
 Art. 4
 
 Signature et entrée en vigueur
 
-1. Le présent Protocole est ouvert à la signature des Etats membres du Conseil de
-l’Europe et des autres Etats signataires de la Convention. Il sera soumis à ratification, acceptation ou approbation. Un signataire ne peut ratifier, accepter ou approuver le présent Protocole sans avoir antérieurement ou simultanément ratifié, accepté
-ou approuvé la Convention. Les instruments de ratification, d’acceptation ou
-d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
-2. Le présent Protocole entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt du troisième instrument de
-ratification, d’acceptation ou d’approbation.
-3. Pour tout Etat signataire qui déposera ultérieurement son instrument de ratification, d’acceptation ou d’approbation, le Protocole entrera en vigueur le premier jour
-du mois qui suit l’expiration d’une période de trois mois après la date du dépôt.
-Art. 5
+1. Le présent Protocole est ouvert à la signature des États membres du Conseil de
+l’Europe et des autres États signataires de la Convention. Il sera soumis à ratifica7
 
-Adhésion
+8
 
-1. Tout Etat non membre qui a adhéré à la Convention pourra adhérer au présent
-Protocole après son entrée en vigueur.
-2. Pour tout Etat adhérant, le Protocole entrera en vigueur le premier jour du mois
-qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion.
-Art. 6
-
-Application territoriale
-
-1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera le présent Protocole.
-2. Tout Etat contractant peut, à tout autre moment par la suite, par une déclaration
-adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application du présent Protocole à tout autre territoire désigné dans la déclaration. Le Protocole entrera
-en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration
+Nouvelle teneur selon l’art. 2 du Prot. du 22 nov. 2017, approuvé par l’Ass. féd. le
+21 juin 2019 et appliqué provisoirement dès le 1er janv. 2020 (RO 2019 5025 5023;
+FF 2018 3863).
+Nouvelle teneur selon l’art. 2 du Prot. du 22 nov. 2017, approuvé par l’Ass. féd. le
+21 juin 2019 et appliqué provisoirement dès le 1er janv. 2020 (RO 2019 5025 5023;
+FF 2018 3863).
 
 3
 
@@ -156,6 +176,29 @@ en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’e
 
 Exécution des peines
 
+tion, acceptation ou approbation. Un signataire ne peut ratifier, accepter ou approuver le présent Protocole sans avoir antérieurement ou simultanément ratifié, accepté
+ou approuvé la Convention. Les instruments de ratification, d’acceptation ou
+d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
+2. Le présent Protocole entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt du troisième instrument de
+ratification, d’acceptation ou d’approbation.
+3. Pour tout État signataire qui déposera ultérieurement son instrument de ratification, d’acceptation ou d’approbation, le Protocole entrera en vigueur le premier jour
+du mois qui suit l’expiration d’une période de trois mois après la date du dépôt.
+Art. 5
+
+Adhésion
+
+1. Tout État non membre qui a adhéré à la Convention pourra adhérer au présent
+Protocole après son entrée en vigueur.
+2. Pour tout État adhérant, le Protocole entrera en vigueur le premier jour du mois
+qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion.
+Art. 6
+
+Application territoriale
+
+1. Tout État peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera le présent Protocole.
+2. Tout État contractant peut, à tout autre moment par la suite, par une déclaration
+adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application du présent Protocole à tout autre territoire désigné dans la déclaration. Le Protocole entrera
+en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration
 d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
 3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification
 adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois qui
@@ -170,7 +213,14 @@ Art. 8
 
 Dénonciation
 
-1. Tout Etat contractant peut à tout moment dénoncer le présent Protocole en adressant une notification au Secrétaire Général du Conseil de l’Europe.
+1. Tout État contractant peut à tout moment dénoncer le présent Protocole en adressant une notification au Secrétaire Général du Conseil de l’Europe.
+
+4
+
+Transfèrement des personnes condamnées. Prot. add.
+
+0.343.1
+
 2. La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une
 période de trois mois après la date de réception de la notification par le Secrétaire
 Général.
@@ -180,7 +230,7 @@ Art. 9
 
 Notifications
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à tout Signataire, à toute Partie et à tout autre Etat qui a été invité à
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil de l’Europe, à tout Signataire, à toute Partie et à tout autre État qui a été invité à
 adhérer à la Convention:
 a)
 
@@ -201,16 +251,9 @@ d)
 tout autre acte, déclaration, notification ou communication ayant trait au présent Protocole.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
-
-4
-
-Transfèrement des personnes condamnées. Prot. add.
-
-0.343.1
-
 Fait à Strasbourg, le 18 décembre 1997, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du
-Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe,
-aux autres Etats signataires de la Convention et à tout Etat invité à adhérer à la
+Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe,
+aux autres États signataires de la Convention et à tout État invité à adhérer à la
 Convention.
 (Suivent les signatures)
 
@@ -220,8 +263,8 @@ Convention.
 
 Exécution des peines
 
-Champ d’application le 21 juillet 20163
-Etats parties
+Champ d’application le 21 juillet 20169
+États parties
 
 Ratification
 Adhésion (A)
@@ -297,7 +340,7 @@ Suède
 26 septembre
 24 novembre
 
-3
+9
 
 6
 
@@ -408,7 +451,7 @@ Entrée en vigueur
 2014
 2001
 
-RO 2004 4312, 2007 1375, 2010 3457, 2016 2853.
+RO 2004 4307, 2007 1375, 2010 3457, 2016 2853.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -416,7 +459,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Transfèrement des personnes condamnées. Prot. add.
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
