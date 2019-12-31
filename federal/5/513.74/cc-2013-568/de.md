@@ -5,401 +5,228 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/568"
 title: "Verordnung vom 21. August 2013 über die Unterstützung ziviler oder ausserdienstlicher Tätigkeiten mit militärischen Mitteln (VUM)"
 short: "VUM"
 lang: "de"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/568/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-568-20150401-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/568/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2013-568-20200101-de-xml-1.xml"
+format: "akn"
 ---
 
 513.74
-Verordnung
-über die Unterstützung ziviler oder ausserdienstlicher
-Tätigkeiten mit militärischen Mitteln
+
+Verordnung<br>über die Unterstützung ziviler oder ausserdienstlicher <br>Tätigkeiten mit militärischen Mitteln
+
 (VUM)
-vom 21. August 2013 (Stand am 1. April 2015)
+
+vom 21. August 2013 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19951,
+
+gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^1],
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-1 Diese Verordnung regelt die Unterstützung ziviler oder ausserdienstlicher Tätig-
+<sup>1</sup> Diese Verordnung regelt die Unterstützung ziviler oder ausserdienstlicher Tätigkeiten mit militärischen Mitteln.
 
-keiten mit militärischen Mitteln.
-2 Die Unterstützung erfolgt durch:
+<sup>2</sup>
 
-a.
+Die Unterstützung erfolgt durch:
 
-Truppen im Ausbildungsdienst;
+- a. Truppen im Ausbildungsdienst;
+- b. Berufsformationen zu Ausbildungszwecken;
+- c. Logistikbetriebe der Militärverwaltung;
+- d. Armeematerial.
 
-b.
+###### Art. 2 Voraussetzungen
 
-Berufsformationen zu Ausbildungszwecken;
+<sup>1</sup> Zivile oder ausserdienstliche Tätigkeiten dürfen nur unterstützt werden, wenn mit der Unterstützung für die eingesetzten Personen ein wesentlicher Ausbildungs- oder Trainingseffekt in ihren Funktionen verbunden ist.
 
-c.
+<sup>2</sup> Zudem müssen zivile Tätigkeiten von nationaler oder internationaler Bedeutung oder von öffentlichem Interesse sein, ausserdienstliche Tätigkeiten von nationaler oder internationaler Bedeutung.
 
-Logistikbetriebe der Militärverwaltung;
+<sup>3</sup>
 
-d.
+Darüber hinaus müssen die folgenden Voraussetzungen erfüllt sein:
 
-Armeematerial.
+- a. Die Gesuchsteller können die Tätigkeiten nachweisbar weder mit eigenen Mitteln noch mit Hilfe von zivilen oder militärischen Vereinen, Verbänden und Organisationen, noch mit der Unterstützung des Zivildiensts oder Zivilschutzes bewältigen.
+- b. Die eingesetzten Personen sind aufgrund ihrer Ausbildung und Ausrüstung geeignet, die Unterstützung zu leisten.
+- c. Die eingesetzten Personen leisten die Unterstützung unbewaffnet und haben keine Aufgaben zu erfüllen, die Polizeigewalt voraussetzen.
+- d. Die Sicherheit der eingesetzten Personen ist gewährleistet.
+- e. Die Einsatzfähigkeit der Truppe und die Bereitschaft der Armee werden nicht beeinträchtigt.
+- f. Die Ausbildungsprogramme von Schulen und Kursen werden nicht wesentlich beeinträchtigt.
+- g. Private Gesuchsteller erklären sich vertraglich bereit, einen angemessenen Teil eines allfälligen Gewinns an den Ausgleichsfonds der Erwerbersatzordnung zu überweisen (Art. 9 Abs. 5).
 
-Art. 2
+<sup>4</sup>
 
-Voraussetzungen
+Unterstützungsleistungen im Rahmen der fachtechnischen Ausbildung sind auch zulässig, wenn die Voraussetzungen nach den Absätzen 2 und 3 Buchstabe a nicht erfüllt sind für:
 
-1 Zivile oder ausserdienstliche Tätigkeiten dürfen nur unterstützt werden, wenn mit
+- a. die Rettungs- und Genietruppen im Bereich der Ausbildungsobjekte;
+- b. die Luftwaffe im Bereich des Luftrettungsdienstes der Armee.[^2]
 
-der Unterstützung für die eingesetzten Personen ein wesentlicher Ausbildungs- oder
-Trainingseffekt in ihren Funktionen verbunden ist.
-2 Zudem müssen zivile Tätigkeiten von nationaler oder internationaler Bedeutung
+###### Art. 3 Vorbehalt
 
-oder von öffentlichem Interesse sein, ausserdienstliche Tätigkeiten von nationaler
-oder internationaler Bedeutung.
-3 Darüber hinaus müssen die folgenden Voraussetzungen erfüllt sein:
+Die entscheidende Stelle kann die Unterstützung jederzeit und ohne Kostenfolge begrenzen oder abbrechen, falls die bewilligten Mittel aufgrund besonderer Ereignisse für Aufgaben der Armee benötigt werden.
 
-a.
+# 2. Abschnitt: Verfahren
 
-Die Gesuchsteller können die Tätigkeiten nachweisbar weder mit eigenen
-Mitteln noch mit Hilfe von zivilen oder militärischen Vereinen, Verbänden
-und Organisationen, noch mit der Unterstützung des Zivildiensts oder Zivilschutzes bewältigen.
+###### Art. 4 Gesuch
 
-b.
+<sup>1</sup>
 
-Die eingesetzten Personen sind aufgrund ihrer Ausbildung und Ausrüstung
-geeignet, die Unterstützung zu leisten.
+Gesuche von Privaten um Unterstützung sind der für den Unterstützungsort zuständigen Territorialdivision[^3] wie folgt einzureichen:[^4]
 
-AS 2013 2767
-1
-SR 510.10
+- a. bei Grossanlässen mindestens zwei Jahre im Voraus;
+- b. bei sonstigen Anlässen mindestens sechs Monate im Voraus.
 
-1
+<sup>2</sup> Diese Fristen gelten nicht für Gesuche um Unterstützung im Anschluss an eine Hilfeleistung nach der Verordnung vom 29. Oktober 2003[^5] über die militärische Katastrophenhilfe im Inland sowie für Gesuche um Unterstützung durch die Luftwaffe.
 
-513.74
+<sup>3</sup> Gesuche von kantonalen und kommunalen Behörden sind möglichst frühzeitig der für den Unterstützungsort zuständigen Territorialdivision einzureichen.[^6]
 
-Organisation der Armee
+<sup>4</sup> Gesuche von Bundesbehörden sind möglichst frühzeitig direkt dem Kommando Operationen[^7] einzureichen.[^8]
 
-c.
+<sup>5</sup>
 
-Die eingesetzten Personen leisten die Unterstützung unbewaffnet und haben
-keine Aufgaben zu erfüllen, die Polizeigewalt voraussetzen.
+Dringliche Gesuche von Behörden um Unterstützung durch die Luftwaffe sind möglichst frühzeitig direkt der Luftwaffe einzureichen, wenn mit dem Begehren einer der folgenden Zwecke verfolgt wird:
 
-d.
+- a. Verhinderung und Bekämpfung schwerer Gewalttaten;
+- b. Gefahrenabwehr an der Landesgrenze;
+- c. Durchführung von Such- und Rettungseinsätzen;
+- d.[^9] Grossbrandbekämpfung aus der Luft;
+- e.[^10] nachrichtendienstliche Informationsbeschaffung nach dem Nachrichtendienstgesetz vom 25. September 2015[^11].[^12]
 
-Die Sicherheit der eingesetzten Personen ist gewährleistet.
+<sup>6</sup> Gesuche von kantonalen Behörden um Unterstützung in der Kampfmittelbeseitigung sind direkt bei der Blindgängermeldezentrale der Armee (BMZ) einzureichen.[^13]
 
-e.
+###### Art. 5 Entscheid
 
-Die Einsatzfähigkeit der Truppe und die Bereitschaft der Armee werden
-nicht beeinträchtigt.
+<sup>1</sup> Die Territorialdivisionen und die BMZ unterbreiten die Gesuche dem Kommando Operationen mit Antrag.[^14]
 
-f.
+<sup>2</sup> Handelt es sich um Unterstützungsleistungen zugunsten von Sportveranstaltungen, so sind die Gesuche vor dem Entscheid zur Stellungnahme dem Bundesamt für Sport (BASPO) zuzustellen. Das BASPO kann Auflagen machen.
 
-Die Ausbildungsprogramme von Schulen und Kursen werden nicht wesentlich beeinträchtigt.
+<sup>3</sup>
 
-g.
+Über die Bewilligung der Gesuche entscheidet:
 
-Private Gesuchsteller erklären sich vertraglich bereit, einen angemessenen
-Teil eines allfälligen Gewinns an den Ausgleichsfonds der Erwerbersatzordnung zu überweisen (Art. 9 Abs. 5).
+- a. das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) auf Antrag des Kommandos Operationen: bei Anlässen von besonderer politischer Tragweite; insbesondere wenn luftgestützte Überwachungsmittel bei Veranstaltungen und Demonstrationen oder Angehörige der Militärischen Sicherheit eingesetzt werden;
+- b. die Luftwaffe: bei dringlichen Gesuchen nach Artikel 4 Absatz 5, sofern der Gesuchsgegenstand nicht von besonderer politischer Tragweite ist;
+- c. das Kommando Operationen: in allen übrigen Fällen.[^15]
 
-4 Unterstützungsleistungen der Rettungs- oder Genietruppen an Ausbildungsobjek-
+<sup>4</sup> Das VBS und die Luftwaffe informieren das Kommando Operationen umgehend über die von ihnen getroffenen Entscheide.[^16]
 
-ten im Rahmen der fachtechnischen Ausbildung sind auch zulässig, wenn die Voraussetzungen nach Absatz 2 und Absatz 3 Buchstabe a nicht erfüllt sind.
-Art. 3
+<sup>5</sup> Für Bewilligungen nach Absatz 3 Buchstaben b und c kann die Gruppe Verteidigung ein vereinfachtes Entscheidverfahren vorsehen.[^17]
 
-Vorbehalt
+# 3. Abschnitt: Leistungserbringung
 
-Die entscheidende Stelle kann die Unterstützung jederzeit und ohne Kostenfolge
-begrenzen oder abbrechen, falls die bewilligten Mittel aufgrund besonderer Ereignisse für Aufgaben der Armee benötigt werden.
+###### Art. 6 Führung und Verantwortung
 
-2. Abschnitt: Verfahren
-Art. 4
+<sup>1</sup> Die in der Bewilligung bezeichnete Stelle organisiert die Unterstützungsleistung der Truppe in Absprache mit dem Gesuchsteller.
 
-Gesuch
+<sup>2</sup> Der Gesuchsteller trägt die Verantwortung für das Zusammenwirken mit der Truppe.
 
-1 Gesuche von Privaten um Unterstützung sind der für den Unterstützungsort zu-
+<sup>3</sup> Die Truppenkommandantin oder der Truppenkommandant führt die Truppe.
 
-ständigen Territorialregion wie folgt einzureichen:2
-a.
+###### Art. 7 …[^18]
 
-bei Grossanlässen mindestens zwei Jahre im Voraus;
+<sup>1</sup> und <sup>2</sup> …[^19]
 
-b.
+<sup>3</sup> …[^20]
 
-bei sonstigen Anlässen mindestens sechs Monate im Voraus.
+###### Art. 8 Armeematerial[^21]
 
-2 Diese Fristen gelten nicht für Gesuche um Unterstützung im Anschluss an eine
+<sup>1</sup> Die Truppe führt das Armeematerial gemäss Grundausrüstungsetat mit.
 
-Hilfeleistung nach der Verordnung vom 29. Oktober 20033 über die militärische
-Katastrophenhilfe im Inland sowie für Gesuche um Unterstützung durch die Luftwaffe.
-3 Gesuche von kantonalen und kommunalen Behörden sind möglichst frühzeitig der
+<sup>2</sup> Das Kommando Operationen kann anordnen, dass zusätzliches Armeematerial eingesetzt wird, sofern dies im Gesuch beantragt wird oder für die Unterstützungsleistung notwendig ist.[^22]
 
-für den Unterstützungsort zuständigen Territorialregion einzureichen.4
-4 Gesuche von Bundesbehörden sind möglichst frühzeitig direkt dem Führungsstab
+# 4. Abschnitt: Kosten, Rechte an Werken und Haftung
 
-der Armee einzureichen.5
-2
-3
-4
-5
+###### Art. 9 Kostenübernahme
 
-2
+<sup>1</sup> Der Gesuchsteller übernimmt sämtliche Kosten für Verpflegung, Unterkunft und Treibstoff, die gegenüber dem normalen Ausbildungsdienst oder Personaleinsatz zusätzlich entstehen.
 
-Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 777).
-SR 513.75
-Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 777).
-Eingefügt durch Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 777).
+<sup>2</sup> Werden Angehörige der Armee bei ausserdienstlichen Tätigkeiten militärischer Verbände, Vereine und Organisationen als Funktionärinnen oder Funktionäre oder als Dienstpersonal eingesetzt, so übernimmt die Truppe beziehungsweise das VBS die Verpflegungskosten.
 
-Unterstützung ziviler oder ausserdienstlicher Tätigkeiten mit militärischen Mitteln. V 513.74
+<sup>3</sup> …[^23]
 
-5 Dringliche Gesuche von Behörden um Unterstützung durch die Luftwaffe sind
+<sup>4</sup> Zusätzliches Armeematerial nach Artikel 8 Absatz 2 muss vom Gesuchsteller gemietet werden. Das VBS regelt die Mietpreise in Weisungen über die gewerblichen Tätigkeiten im VBS. Armeematerial für ausserdienstliche Tätigkeiten wird unentgeltlich abgegeben.[^24]
 
-möglichst frühzeitig direkt der Luftwaffe einzureichen, wenn mit dem Begehren
-einer der folgenden Zwecke verfolgt wird:
-a.
+<sup>5</sup> Erwirtschaftet der Gesuchsteller mit dem Anlass einen namhaften Gewinn, so kann er vom Generalsekretariat des VBS verpflichtet werden, einen angemessenen Teil des Gewinns an den Ausgleichsfonds der Erwerbsersatzordnung zu überweisen; der zu überweisende Betrag entspricht maximal der Summe des nach der Erwerbsersatzordnung an die eingesetzten Armeeangehörigen ausbezahlten Erwerbsersatzes. Der Gesuchsteller ist verpflichtet, dem Generalsekretariat des VBS auf Verlangen die Schlussabrechnung des Anlasses vorzulegen.
 
-Verhinderung und Bekämpfung schwerer Gewalttaten;
+<sup>6</sup> …[^25]
 
-b.
+###### Art. 10 Kostenerlass
 
-Gefahrenabwehr an der Landesgrenze;
+<sup>1</sup> Das Generalsekretariat des VBS kann in Ausnahmefällen einen Kostenerlass bewilligen. Es berücksichtigt bei seinem Entscheid insbesondere die allgemeine finanzielle Situation des Gesuchstellers, die von ihm beabsichtigte Verwendung eines allfälligen Gewinns, die Bemühungen des Gesuchstellers zur Ausgabenminimierung, die Bedeutung des Anlasses sowie allfällige Gegenleistungen des Gesuchstellers.
 
-c.
+<sup>2</sup> Der Kostenerlass kann erst nach Abschluss des Anlasses beantragt werden. Der Antrag ist schriftlich zu begründen und zusammen mit der Schlussabrechnung dem Generalsekretariat des VBS einzureichen.
 
-Durchführung von Such- und Rettungseinsätzen.6
+###### Art. 11 Rechte an Werken
 
-Art. 5
+Sollen im Rahmen der Unterstützungsleistung Werke erstellt werden, so sind deren Übergabe, Nutzung, Eigentumsverhältnisse sowie diese betreffende Auflagen zwischen dem Gesuchsteller, dem VBS und allenfalls beteiligten Dritten vorgängig vertraglich zu regeln.
 
-Entscheid
+###### Art. 12 Haftung
 
-1 Die Territorialregionen unterbreiten die Gesuche dem Führungsstab der Armee mit
+<sup>1</sup>
 
-Antrag.
-2 Handelt es sich um Unterstützungsleistungen zugunsten von Sportveranstaltungen,
+Der Gesuchsteller verpflichtet sich mit der Einreichung des Gesuchs um Unterstützung:
 
-so sind die Gesuche vor dem Entscheid zur Stellungnahme dem Bundesamt für
-Sport (BASPO) zuzustellen. Das BASPO kann Auflagen machen.
-3 Über die Bewilligung der Gesuche entscheidet:
+- a. den Bund für sämtliche Haftungsleistungen gegenüber Dritten schadlos zu halten;
+- b. auf jegliche Schadenersatz- und Genugtuungsansprüche gegenüber dem Bund zu verzichten.[^26]
 
-a.
+<sup>2</sup> Vorbehalten bleiben Ansprüche aus grobfahrlässiger oder vorsätzlicher Schadenszufügung.
 
-das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und
-Sport (VBS) auf Antrag des Führungsstabs der Armee: bei Anlässen von besonderer politischer Tragweite; insbesondere wenn luftgestützte Überwachungsmittel bei Veranstaltungen und Demonstrationen oder Angehörige
-der Militärischen Sicherheit eingesetzt werden;
+<sup>3</sup> Das Kommando Operationen legt fest, ob der Gesuchsteller vor der Bewilligung der Unterstützungsleistung einen speziellen Versicherungsschutz abschliessen muss.
 
-b.
+<sup>4</sup> Die Truppe kündigt Unterstützungsleistungen, bei denen mit Land- und Sachschäden zu rechnen ist, rechtzeitig dem Schadenzentrum des VBS an.
 
-die Luftwaffe: bei dringlichen Gesuchen nach Artikel 4 Absatz 5, sofern der
-Gesuchsgegenstand nicht von besonderer politischer Tragweite ist;
+<sup>5</sup> Die Pflicht zur Schadloshaltung nach Absatz 1 Buchstabe a gilt nicht für Haftpflichtschäden, die durch Luftfahrzeuge des Bundes verursacht werden.[^27]
 
-c.
+# 5. Abschnitt: Schlussbestimmungen
 
-der Führungsstab der Armee: in allen übrigen Fällen.7
+###### Art. 13 Vollzug
 
-4 Das VBS und die Luftwaffe informieren den Führungsstab der Armee umgehend
+<sup>1</sup> Das Generalsekretariat des VBS erlässt in Absprache mit dem Generalsekretariat des Eidgenössischen Departements des Innern Weisungen für den Vollzug von Artikel 9 Absatz 5.
 
-über die von ihnen getroffenen Entscheide.8
+<sup>2</sup> Im Übrigen vollzieht der Chef der Armee diese Verordnung und erlässt die notwendigen Weisungen.
 
-3. Abschnitt: Leistungserbringung
-Art. 6
+<sup>3</sup> Er kann seine Weisungskompetenz ganz oder teilweise an das Kommando Operationen delegieren.
 
-Führung und Verantwortung
+###### Art. 14 Aufhebung bisherigen Rechts
 
-1 Die in der Bewilligung bezeichnete Stelle organisiert die Unterstützungsleistung
+Die Verordnung vom 8. Dezember 1997[^28] über den Einsatz militärischer Mittel für zivile und ausserdienstliche Tätigkeiten wird aufgehoben.
 
-der Truppe in Absprache mit dem Gesuchsteller.
-2 Der
+###### Art. 15 Übergangsbestimmung
 
-Gesuchsteller trägt die Verantwortung für das Zusammenwirken mit der
-Truppe.
+Artikel 9 Absatz 5 ist nur anwendbar bei Unterstützungsleistungen, für die das Gesuch nach Inkrafttreten dieser Verordnung eingereicht wurde.
 
-3 Die Truppenkommandantin oder der Truppenkommandant führt die Truppe.
-
-6
-7
-8
-
-Eingefügt durch Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 777).
-Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 777).
-Eingefügt durch Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 777).
-
-3
-
-513.74
-Art. 7
-
-Organisation der Armee
-
-Flugdienstleistungen
-
-1 und 2 …9
-3 Die
-
-Luftwaffe erfasst ihre erbrachten Flugdienstleistungen für die statistische
-Auswertung und meldet diese monatlich dem Führungsstab der Armee.
-Art. 8
-
-Armeematerial10
-
-1 Die Truppe führt das Armeematerial gemäss Grundausrüstungsetat mit.
-2 Der
-
-Führungsstab der Armee kann anordnen, dass zusätzliches Armeematerial
-eingesetzt wird, sofern dies im Gesuch beantragt wird oder für die Unterstützungsleistung notwendig ist.11
-
-4. Abschnitt: Kosten, Rechte an Werken und Haftung
-Art. 9
-
-Kostenübernahme
-
-1 Der Gesuchsteller übernimmt sämtliche Kosten für Verpflegung, Unterkunft und
-
-Treibstoff, die gegenüber dem normalen Ausbildungsdienst oder Personaleinsatz
-zusätzlich entstehen.
-2 Werden Angehörige der Armee bei ausserdienstlichen Tätigkeiten militärischer
-
-Verbände, Vereine und Organisationen als Funktionärinnen oder Funktionäre oder
-als Dienstpersonal eingesetzt, so übernimmt die Truppe beziehungsweise das VBS
-die Verpflegungskosten.
-3 …12
-4 Zusätzliches
-
-Armeematerial nach Artikel 8 Absatz 2 muss vom Gesuchsteller
-gemietet werden. Das VBS regelt die Mietpreise in Weisungen über die gewerblichen Tätigkeiten im VBS. Armeematerial für ausserdienstliche Tätigkeiten wird
-unentgeltlich abgegeben.13
-
-5 Erwirtschaftet der Gesuchsteller mit dem Anlass einen namhaften Gewinn, so kann
-er vom Generalsekretariat des VBS verpflichtet werden, einen angemessenen Teil
-des Gewinns an den Ausgleichsfonds der Erwerbsersatzordnung zu überweisen; der
-
-9
-10
-11
-12
-13
-
-4
-
-Aufgehoben durch Ziff. I der V vom 25. Febr. 2015, mit Wirkung seit 1. April 2015
-(AS 2015 777).
-Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 777).
-Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 777).
-Aufgehoben durch Ziff. I der V vom 25. Febr. 2015, mit Wirkung seit 1. April 2015
-(AS 2015 777).
-Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 777).
-
-Unterstützung ziviler oder ausserdienstlicher Tätigkeiten mit militärischen Mitteln. V 513.74
-
-zu überweisende Betrag entspricht maximal der Summe des nach der Erwerbsersatzordnung an die eingesetzten Armeeangehörigen ausbezahlten Erwerbsersatzes.
-Der Gesuchsteller ist verpflichtet, dem Generalsekretariat des VBS auf Verlangen
-die Schlussabrechnung des Anlasses vorzulegen.
-6 …14
-
-Art. 10
-
-Kostenerlass
-
-1 Das
-
-Generalsekretariat des VBS kann in Ausnahmefällen einen Kostenerlass
-bewilligen. Es berücksichtigt bei seinem Entscheid insbesondere die allgemeine
-finanzielle Situation des Gesuchstellers, die von ihm beabsichtigte Verwendung
-eines allfälligen Gewinns, die Bemühungen des Gesuchstellers zur Ausgabenminimierung, die Bedeutung des Anlasses sowie allfällige Gegenleistungen des Gesuchstellers.
-
-2 Der Kostenerlass kann erst nach Abschluss des Anlasses beantragt werden. Der
-
-Antrag ist schriftlich zu begründen und zusammen mit der Schlussabrechnung dem
-Generalsekretariat des VBS einzureichen.
-Art. 11
-
-Rechte an Werken
-
-Sollen im Rahmen der Unterstützungsleistung Werke erstellt werden, so sind deren
-Übergabe, Nutzung, Eigentumsverhältnisse sowie diese betreffende Auflagen zwischen dem Gesuchsteller, dem VBS und allenfalls beteiligten Dritten vorgängig
-vertraglich zu regeln.
-Art. 12
-
-Haftung
-
-1 Der Gesuchsteller verpflichtet sich mit der Einreichung des Gesuchs um Unterstüt-
-
-zung:
-a.
-
-den Bund für Leistungen an Dritte schadlos zu halten;
-
-b.
-
-auf jegliche Schadenersatzansprüche gegenüber dem Bund zu verzichten.
-
-2 Vorbehalten bleiben Ansprüche aus grobfahrlässiger oder vorsätzlicher Schadens-
-
-zufügung.
-3 Der Führungsstab der Armee legt fest, ob der Gesuchsteller vor der Bewilligung
-
-der Unterstützungsleistung einen speziellen Versicherungsschutz abschliessen muss.
-4 Die Truppe kündigt Unterstützungsleistungen, bei denen mit Land- und Sachschä-
-
-den zu rechnen ist, rechtzeitig dem Schadenzentrum des VBS an.
-
-14
-
-Aufgehoben durch Ziff. I der V vom 25. Febr. 2015, mit Wirkung seit 1. April 2015
-(AS 2015 777).
-
-5
-
-513.74
-
-Organisation der Armee
-
-5. Abschnitt: Schlussbestimmungen
-Art. 13
-
-Vollzug
-
-1 Das Generalsekretariat des VBS erlässt in Absprache mit dem Generalsekretariat
-
-des Eidgenössischen Departements des Innern Weisungen für den Vollzug von
-Artikel 9 Absatz 5.
-2 Im Übrigen vollzieht der Chef der Armee diese Verordnung und erlässt die not-
-
-wendigen Weisungen.
-3 Er kann seine Weisungskompetenz ganz oder teilweise an den Führungsstab der
-
-Armee delegieren.
-Art. 14
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 8. Dezember 199715 über den Einsatz militärischer Mittel für
-zivile und ausserdienstliche Tätigkeiten wird aufgehoben.
-Art. 15
-
-Übergangsbestimmung
-
-Artikel 9 Absatz 5 ist nur anwendbar bei Unterstützungsleistungen, für die das
-Gesuch nach Inkrafttreten dieser Verordnung eingereicht wurde.
-Art. 16
-
-Inkrafttreten
+###### Art. 16 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2013 in Kraft.
 
-15
-
-6
-
-[AS 1998 214, 2003 5093, 2006 4647 Art. 9, 2009 6667 Anhang 36 Ziff. 1]
+[^1]: SR 510.10
+[^2]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4325).
+[^3]: Ausdruck gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4325). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^4]: Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015 (AS 2015 777).
+[^5]: [AS 2003 3997. AS 2018 4635 Art. 12]. Siehe heute: die V vom 21. Nov. 2018 (SR 513.75).
+[^6]: Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015 (AS 2015 777).
+[^7]: Ausdruck gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4325). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^8]: Eingefügt durch Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015 (AS 2015 777).
+[^9]: Eingefügt durch Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4325).
+[^10]: Eingefügt durch Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4325).
+[^11]: SR 121
+[^12]: Eingefügt durch Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015 (AS 2015 777).
+[^13]: Eingefügt durch Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4325).
+[^14]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4325).
+[^15]: Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015 (AS 2015 777).
+[^16]: Eingefügt durch Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015 (AS 2015 777).
+[^17]: Eingefügt durch Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4325).
+[^18]: Aufgehoben durch Ziff. I der V vom 20. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4325).
+[^19]: Aufgehoben durch Ziff. I der V vom 25. Febr. 2015, mit Wirkung seit 1. April 2015 (AS 2015 777).
+[^20]: Aufgehoben durch Ziff. I der V vom 20. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4325).
+[^21]: Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015 (AS 2015 777).
+[^22]: Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015 (AS 2015 777).
+[^23]: Aufgehoben durch Ziff. I der V vom 25. Febr. 2015, mit Wirkung seit 1. April 2015 (AS 2015 777).
+[^24]: Fassung gemäss Ziff. I der V vom 25. Febr. 2015, in Kraft seit 1. April 2015 (AS 2015 777).
+[^25]: Aufgehoben durch Ziff. I der V vom 25. Febr. 2015, mit Wirkung seit 1. April 2015 (AS 2015 777).
+[^26]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4325).
+[^27]: Eingefügt durch Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4325).
+[^28]: [AS 1998 214, 2003 5093, 2006 4647 Art. 9, 2009 6667 Anhang 36 Ziff. 1]
