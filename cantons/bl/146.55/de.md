@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.55"
 title: "Dienstordnung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH)"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/17980/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4195"
 format: "pdf"
 ---
@@ -16,25 +16,24 @@ format: "pdf"
 Dienstordnung
 der Dienststelle Berufsbildung, Mittelschulen und
 Hochschulen (BMH)
-Vom 10. April 2018 (Stand 1. Juli 2018)
+Vom 10. April 2018 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 21 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft
-(Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG
-BL),
+gestützt auf § 21 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL),
 beschliesst:
 § 1
 Unterstellung
 1
-Die Dienststelle Berufsbildung, Mittelschulen, Hochschulen («BMH») untersteht der Vorsteherin oder dem Vorsteher der Bildungs-, Kultur- und Sportdi rektion («Direktion»).
+Die Dienststelle Berufsbildung, Mittelschulen, Hochschulen («BMH») untersteht der Vorsteherin oder dem Vorsteher der Bildungs-, Kultur- und Sportdirektion («Direktion»).
 § 2
 Aufgaben
 1
 Die Dienststelle BMH ist zuständig für die Planung der Bildungspolitik in den
-Bereichen Berufsbildung und Berufsberatung, Mittelschulen und Hochschulen
-und verfolgt dazu die Entwicklungen auf kantonaler, eidgenössischer und internationaler Ebene.
+Bereichen Berufsbildung, Mittelschulen und Hochschulen und verfolgt dazu die
+Entwicklungen auf kantonaler, eidgenössischer und internationaler Ebene. *
 2
-Sie vertritt die Berufsbildung und Berufsberatung, Mittelschulen sowie Hochschulen in der Öffentlichkeit und gegenüber den Behörden, setzt die Entscheide der vorgesetzten Behörde um und koordiniert die schulübergreifenden Geschäfte der Berufsbildung, Mittel- und Hochschulen des Kantons.
+Sie vertritt die Berufsbildung, Mittelschulen und Hochschulen in der Öffentlichkeit und gegenüber den Behörden, setzt die Entscheide der vorgesetzten
+Behörde um und koordiniert die schulübergreifenden Geschäfte der Berufsbildung, Mittel- und Hochschulen des Kantons. *
 3
 Sie ist zuständig für die Koordination, Planung und Weiterentwicklung der
 Berufsbildung, Mittelschulen und Hochschulen in pädagogischen, organisatorischen, personellen, qualitativen, administrativen und finanziellen Belangen.
@@ -44,22 +43,20 @@ Organisation
 Die Dienststelle BMH gliedert sich in:
 a.
 Dienststellenleitung,
-b.
-Hauptabteilung Berufsbildung und Berufsberatung,
+b. * Hauptabteilung Berufsbildung,
 c.
 Hauptabteilung Mittelschulen,
+d.
+Hauptabteilung Hochschulen.
 1) GS 2017.083, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.026
 
-146.55
-
 2
-d.
 
-Hauptabteilung Hochschulen.
+146.55
 
 § 4
 Dienststellenleitung
@@ -92,31 +89,27 @@ die Weiterentwicklung der Berufsbildung, Mittelschulen und Hochschulen.
 Die Stellvertretung übernimmt bei Abwesenheit der Dienststellenleitung deren
 Aufgaben mit allen dazu gehörenden Rechten und Pflichten.
 § 5
-Hauptabteilung Berufsbildung und Berufsberatung
+Hauptabteilung Berufsbildung *
 1
-Die Hauptabteilung Berufsbildung und Berufsberatung verantwortet die von
-Bund und Kanton der Direktion übertragenen Aufgaben in den Bereichen
-Berufsbildung, Berufs-, Studien- und Laufbahnberatung, Berufsintegration und
-Ausrichtung von Ausbildungsbeiträgen.
+Die Hauptabteilung Berufsbildung verantwortet die von Bund und Kanton der
+Direktion übertragenen Aufgaben in den Bereichen Berufsbildung, Berufs-, Studien- und Laufbahnberatung, Berufsintegration und Ausrichtung von Ausbildungsbeiträgen. *
 2
 Sie gliedert sich in:
-a.
-Hauptabteilungsleitung Berufsbildung und Berufsberatung;
+a. * Hauptabteilungsleitung und Stabsstelle;
 b.
 Abteilung Betriebliche Ausbildung;
+*
 c.
-Abteilung Berufs-, Studien- und Laufbahnberatung;
-d.
-Abteilung Berufsintegration;
+Abteilung Laufbahn und Integration;
+d. * …
 e.
 Abteilung Ausbildungsbeiträge;
-f.
-Stabsstelle Berufsbildung und Berufsberatung.
+f. * …
 3
-Der Hauptabteilung Berufsbildung und Berufsberatung sind die kantonalen
-Berufsfachschulen unterstellt.
+Der Hauptabteilung Berufsbildung sind die kantonalen Berufsfachschulen unterstellt. *
 4
-Bei den Berufsfachschulen in privatrechtlicher Trägerschaft übt sie die Auf sicht aus.
+Bei den Berufsfachschulen in privatrechtlicher Trägerschaft übt sie die Aufsicht aus.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.026
@@ -126,7 +119,7 @@ GS 2018.026
 146.55
 
 § 6
-Hauptabteilungsleitung Berufsbildung und Berufsberatung
+Hauptabteilungsleitung und Stabstelle *
 1
 Zu den Aufgaben der Hauptabteilungsleitung gehören insbesondere:
 a.
@@ -137,26 +130,28 @@ c.
 die Verantwortung des Finanzplanungs- und Rechnungslegungsprozesses innerhalb der Hauptabteilung;
 d.
 die Verantwortung für Personalfragen innerhalb der Hauptabteilung;
-e.
-die einheitliche Gestaltung der Prozesse in den Bereichen Administration,
-Personalwesen und Informatik in den ihr unterstellten Schulen;
-f.
-die Koordination und Beaufsichtigung der Berufsfachschulen und der
-Angebote der höheren Berufsbildung;
-g.
-die Weiterentwicklung der Berufsbildung und Berufsberatung;
-h.
-die Förderung der dienststellen- und direktionsübergreifenden Abstimmung zu Fragestellungen der Laufbahnorientierung, des Fachkräftebedarfs und den Bedürfnissen der Wirtschaft.
+e. * die einheitliche Gestaltung der Prozesse in den Bereichen Administration,
+Finanzen, Personalwesen und Informatik in den ihr unterstellten Schulen;
+f. * die Koordination und Beaufsichtigung der Berufsfachschulen, der Lehrbetriebe, der überbetrieblichen Kurse und der Angebote der höheren
+Berufsbildung;
+g. * die Weiterentwicklung der Berufsbildung, Berufs-, Studien- und Laufbahnberatung sowie der Berufsintegration;
+h. * die Förderung der dienststellen- und direktionsübergreifenden Abstimmung zu Fragestellungen der Laufbahnorientierung, des Fachkräftebedarfs und den Bedürfnissen der Wirtschaft;
+*
+i.
+die Vorbereitung von politischen Geschäften;
+j. * die Ausarbeitung von Leistungsvereinbarungen;
+k. * die Koordination von abteilungsübergreifenden Projekten.
 § 7
 Abteilung Betriebliche Ausbildung
 1
-Der Abteilung Betriebliche Ausbildung obliegen insbesondere folgende Aufgaben:
+Zu den Aufgaben der Abteilung Betriebliche Ausbildung gehören insbesondere: *
 a.
 die Lehraufsicht;
 b.
 die Förderung der lernortsübergreifenden Qualitätssicherung und -entwicklung;
 c.
-die Unterstützung der Ausbildungsbereitschaft der Betriebe zur Sicherung eines ausreichenden und adressatengerechten Angebots an Ausbildungsplätzen;
+die Unterstützung der Ausbildungsbereitschaft der Betriebe zur Sicherung
+eines ausreichenden und adressatengerechten Angebots an Ausbildungsplätzen;
 d.
 die Beratung bei Fragen und Problemen in der Ausbildung Lernender;
 e.
@@ -165,66 +160,64 @@ f.
 die Aufsicht über die Überbetrieblichen Kurse;
 g.
 die Organisation, Durchführung und Aufsicht über die Qualifikationsverfahren der beruflichen Grundbildung;
+*
 h.
-die Mitarbeit in fachspezifischen Gremien der Berufsbildung auf kantonaler, regionaler und schweizerischer Ebene.
-§ 8
-Abteilung Berufs-, Studien- und Laufbahnberatung
-1
-Die Abteilung Berufs-, Studien- und Laufbahnberatung besteht aus den
-Berufs-, Studien- und Laufbahnberatungsstellen Liestal und Bottmingen.
-2
-Der Hauptabteilung Berufs-, Studien- und Laufbahnberatung obliegen insbesondere folgende Aufgaben:
-a.
-die Berufs-, Studien- und Laufbahnberatung von Jugendlichen und Erwachsenen;
+die Mitarbeit in fachspezifischen Gremien der Berufsbildung auf kantonaler, regionaler und schweizerischer Ebene;
+*
+i.
+die Führung des Lehrstellennachweises.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.026
 
-4
-
 146.55
 
-b.
+4
 
+§ 8
+Abteilung Laufbahn und Integration *
+1
+*
+…
+2
+Zu den Aufgaben der Abteilung Laufbahn und Integration gehören insbesondere: *
+a.
+die Berufs-, Studien- und Laufbahnberatung von Jugendlichen und Erwachsenen;
+b.
 der Betrieb von öffentlichen Berufsinformationszentren (BIZ) in Liestal
 und Bottmingen mit Informationen zum gesamten Aus- und Weiterbildungsangebot und zu allen Berufsfeldern;
+c.
 die Beratung für von Arbeitslosigkeit bedrohte oder betroffene erwachsene Erwerbstätige in Zusammenarbeit mit dem Kantonalen Amt für
 Industrie, Gewerbe und Arbeit;
+d.
 die Beratung, Unterstützung und Information von Schulen und weiteren
 Bildungsinstitutionen in Berufswahl-, Studien- und Laufbahnfragen;
-die Führung des Lehrstellennachweises;
-die Förderung der Zusammenarbeit an der Schnittstelle Bildung-Arbeitsmarkt;
-die Bildungsberatung für Firmen;
-die Mitarbeit in fachspezifischen Gremien der Berufs-, Studien- und Laufbahnberatung auf kantonaler, regionaler und schweizerischer Ebene.
-
-c.
-
-d.
-e.
-f.
+e. * …
+f. * die Pflege der Schnittstellen zu Bildung und Arbeitsmarkt;
 g.
+die Bildungsberatung für Firmen;
+*
 h.
-
-§ 9
-Abteilung Berufsintegration
-1
-Der Abteilung Berufsintegration obliegen insbesondere folgende Aufgaben:
-a.
+die Mitarbeit in fachspezifischen Gremien der Berufs-, Studien- und Laufbahnberatung auf kantonaler, regionaler und schweizerischer Ebene;
+*
+i.
 die Führung der kantonalen Koordinationsstelle Brückenangebote;
-b.
-die Koordination der Brückenangebote in Zusammenarbeit mit dem
+j. * die Koordination der Brückenangebote in Zusammenarbeit mit dem
 Kanton Basel-Stadt;
-c.
-die Führung des Zentrums Berufsintegration;
-d.
-die Führung der Fachstelle Mentoring für Jugendliche in Kooperation mit
-Basel-Stadt;
-e.
-die Mitarbeit in fachspezifischen Gremien der Berufsintegration auf kantonaler, regionaler und schweizerischer Ebene.
+k. * die Führung des Zentrums Berufsintegration;
+l. * die Führung der Fachstelle Mentoring für Jugendliche in Zusammenarbeit
+mit Basel-Stadt;
+m. * die Koordination des Angebots check-in aprentas;
+n. * die Mitarbeit in fachspezifischen Gremien der Berufsintegration auf kantonaler, regionaler und schweizerischer Ebene.
+§ 9*
+
+…
+
 § 10
 Abteilung Ausbildungsbeiträge
 1
-Der Abteilung Ausbildungsbeiträge obliegen insbesondere folgende Aufgaben:
+Zu den Aufgaben der Abteilung Ausbildungsbeiträge gehören insbesondere: *
 a.
 die Information und Beratung über Ausbildungsbeiträge;
 b.
@@ -234,10 +227,6 @@ die Entscheide über die Gewährung und Rückzahlung von Stipendien in
 von der Kommission für Ausbildungsbeiträge bezeichneten Routinefällen;
 d.
 die interkantonale Koordination der Gewährung von Ausbildungsbeiträgen durch Kontakt mit Dienststellen des Bundes und der Kantone;
-e.
-die Mitarbeit in fachspezifischen Gremien der Ausbildungsbeiträge auf
-kantonaler, regionaler und schweizerischer Ebene.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.026
@@ -246,12 +235,16 @@ GS 2018.026
 
 146.55
 
+e.
+
+die Mitarbeit in fachspezifischen Gremien der Ausbildungsbeiträge auf
+kantonaler, regionaler und schweizerischer Ebene.
+
 § 11
 Hauptabteilung Mittelschulen
 1
-Die Hauptabteilung Mittelschulen ist zuständig für die Planung der Bildungspolitik im Bereich der Gymnasien (Maturitätsschulen und Fachmittelschulen)
-im kantonalen, eidgenössischen, und internationalen Kontext sowie für die Koordination, Planung und Weiterentwicklung der Gymnasien in pädagogischen,
-organisatorischen, personellen, administrativen und finanziellen Belangen.
+Die Hauptabteilung Mittelschulen ist zuständig für die Planung der Bildungspolitik im Bereich der Gymnasien (Maturitätsschulen und Fachmittelschulen) im
+kantonalen, eidgenössischen, und internationalen Kontext sowie für die Koordination, Planung und Weiterentwicklung der Gymnasien in pädagogischen, organisatorischen, personellen, administrativen und finanziellen Belangen.
 2
 Ihr sind die kantonalen Gymnasien unterstellt.
 3
@@ -260,8 +253,9 @@ a.
 die Vertretung der Hauptabteilung gegen innen und gegen aussen;
 b.
 die Leitung der Schulleitungskonferenz der Gymnasien;
+*
 c.
-die Verantwortung für den Finanzplanungs- und Rechnungslegungsprozess innerhalb der Hauptabteilungsleitung;
+die Verantwortung für den Finanzplanungs- und Rechnungslegungsprozess innerhalb der Hauptabteilung;
 d.
 die Verantwortung der Klassenbildungspläne gegenüber der Dienststellenleitung;
 e.
@@ -271,7 +265,7 @@ f.
 die Koordination der externen Evaluation der Gymnasien;
 g.
 die Koordination der Gymnasien bei der übergreifenden Zusammenarbeit
-im Bereich der Personalressourcen, insbesondere bei Planung und Ein satz;
+im Bereich der Personalressourcen, insbesondere bei Planung und Einsatz;
 h.
 die Förderung der dienststellen- und direktionsübergreifenden Abstimmung zu Fragestellungen der Laufbahnorientierung, des Fachkräftebedarfs und den Bedürfnissen der Wirtschaft.
 4
@@ -282,17 +276,14 @@ Wahrnehmung ihrer Aufgaben erforderliche Weisungsbefugnis.
 Hauptabteilung Hochschulen
 1
 Die Hauptabteilung Hochschulen ist zuständig für die Trägerschaftsverantwortung für die Universität Basel, der Fachhochschule Nordwestschweiz sowie
-dem Swiss Tropical and Public Health Institute sowie die finanzielle Unterstützung des Centre Suisse d'Electronique et de Microtechnique (CSEM) in Mut tenz im Rahmen der kantonalen Innovationsförderung.
+dem Swiss Tropical and Public Health Institute sowie die finanzielle Unterstützung des Centre Suisse d'Electronique et de Microtechnique (CSEM) in Muttenz im Rahmen der kantonalen Innovationsförderung.
+1bis
+Die Hauptabteilung Hochschulen ist im Weiteren zuständig für die Allgemeine Weiterbildung. *
 2
-Zu den Aufgaben der Hauptabteilung gehören insbesondere:
+Zu den Aufgaben der Hauptabteilung im Bereich der Hochschulen gehören
+insbesondere: *
 a.
 die Vertretung der Hauptabteilung gegen innen und gegen aussen;
-b.
-die Verantwortung des Finanzplanungs- und Rechnungslegungsprozesses innerhalb der Hauptabteilung;
-c.
-die Ausarbeitung von mehrjährigen Leistungsaufträgen für die kantonalen
-Hochschulinstitutionen;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.026
@@ -301,22 +292,34 @@ GS 2018.026
 
 146.55
 
-d.
+b.
 
+die Verantwortung des Finanzplanungs- und Rechnungslegungsprozesses innerhalb der Hauptabteilung;
+c.
+die Ausarbeitung von mehrjährigen Leistungsaufträgen für die kantonalen
+Hochschulinstitutionen;
+d.
 die Koordination und Bearbeitung von Projekten der Hochschulentwicklung sowie Fragestellungen von Forschungsschwerpunkten und der Innovationsförderung im Verantwortungsbereich der Trägerschaft;
-die Abstimmung mit der Pädagogischen Hochschule in Gestaltungsfragen einer qualitätsorientierten kantonalen Lehrerausbildung;
+e.
+die Abstimmung mit der Pädagogischen Hochschule in Gestaltungsfragen
+einer qualitätsorientierten kantonalen Lehrerausbildung;
+f.
 die Aufsicht und Fachführung im Rahmen der Trägerschaftsverantwortung für die Hochschulen;
+g.
 die Förderung der dienststellen- und direktionsübergreifenden Abstimmung zu Fragestellungen der Laufbahnorientierung, des Fachkräftebedarfs und den Bedürfnissen der Wirtschaft;
+h.
 die Koordination und Begleitung von trinationalen Projekten im Hochschulbereich;
+i.
 die Mitwirkung in fachspezifischen Gremien der Hochschulkoordination
 auf kantonaler, regionaler, schweizerischer Ebene.
-
-e.
-f.
-g.
-
-h.
-i.
+3
+Zu den Aufgaben der Hauptabteilung im Bereich der Allgemeinen Weiterbildung gehören insbesondere: *
+a.
+die subsidiäre Unterstützung von Massnahmen und Angeboten der Allgemeinen Weiterbildung;
+b.
+die Erarbeitung der kantonalen Förderprogramme, Konzepte und Richtlinien, insbesondere in den Bereichen Sprachförderung, Grundkompetenzenförderung und Elternbildung;
+c.
+die Repräsentation und Mitarbeit in fachspezifischen Gremien auf kantonaler, regionaler und nationaler Ebene.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -347,6 +350,376 @@ Erstfassung
 
 GS 2018.026
 
+14.01.2020
+
+01.01.2020
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 3 Abs. 1, lit. b.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§5
+
+Titel geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 5 Abs. 2, lit. a.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 5 Abs. 2, lit. c.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 5 Abs. 2, lit. d.
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 5 Abs. 2, lit. f.
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 5 Abs. 3
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§6
+
+Titel geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 6 Abs. 1, lit. e.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 6 Abs. 1, lit. f.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 6 Abs. 1, lit. g.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 6 Abs. 1, lit. h.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 6 Abs. 1, lit. i.
+
+eingefügt
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 6 Abs. 1, lit. j.
+
+eingefügt
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 6 Abs. 1, lit. k.
+
+eingefügt
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 7 Abs. 1, lit. h.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 7 Abs. 1, lit. i.
+
+eingefügt
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§8
+
+Titel geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 1
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 2, lit. e.
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 2, lit. f.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 2, lit. h.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 2, lit. i.
+
+eingefügt
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 2, lit. j.
+
+eingefügt
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 2, lit. k.
+
+eingefügt
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 2, lit. l.
+
+eingefügt
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 2, lit. m.
+
+eingefügt
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 8 Abs. 2, lit. n.
+
+eingefügt
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§9
+
+aufgehoben
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 11 Abs. 3, lit. c.
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 12 Abs. 1bis
+
+eingefügt
+
+GS 2020.005
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.026
@@ -354,6 +727,43 @@ GS 2018.026
 146.55
 
 8
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+14.01.2020
+
+01.01.2020
+
+§ 12 Abs. 2
+
+geändert
+
+GS 2020.005
+
+14.01.2020
+
+01.01.2020
+
+§ 12 Abs. 3
+
+eingefügt
+
+GS 2020.005
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.026
+
+146.55
+
+9
 
 Änderungstabelle - Nach Artikel
 Element
@@ -375,6 +785,413 @@ Erlass
 Erstfassung
 
 GS 2018.026
+
+§ 2 Abs. 1
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 2 Abs. 2
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 3 Abs. 1, lit. b.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§5
+
+14.01.2020
+
+01.01.2020
+
+Titel geändert
+
+GS 2020.005
+
+§ 5 Abs. 1
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 5 Abs. 2, lit. a.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 5 Abs. 2, lit. c.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 5 Abs. 2, lit. d.
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 5 Abs. 2, lit. f.
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 5 Abs. 3
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§6
+
+14.01.2020
+
+01.01.2020
+
+Titel geändert
+
+GS 2020.005
+
+§ 6 Abs. 1, lit. e.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 6 Abs. 1, lit. f.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 6 Abs. 1, lit. g.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 6 Abs. 1, lit. h.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 6 Abs. 1, lit. i.
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+§ 6 Abs. 1, lit. j.
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+§ 6 Abs. 1, lit. k.
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+§ 7 Abs. 1
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 7 Abs. 1, lit. h.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 7 Abs. 1, lit. i.
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+§8
+
+14.01.2020
+
+01.01.2020
+
+Titel geändert
+
+GS 2020.005
+
+§ 8 Abs. 1
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 8 Abs. 2
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 8 Abs. 2, lit. e.
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 8 Abs. 2, lit. f.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 8 Abs. 2, lit. h.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 8 Abs. 2, lit. i.
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+§ 8 Abs. 2, lit. j.
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+§ 8 Abs. 2, lit. k.
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+§ 8 Abs. 2, lit. l.
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+§ 8 Abs. 2, lit. m.
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+§ 8 Abs. 2, lit. n.
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+§9
+
+14.01.2020
+
+01.01.2020
+
+aufgehoben
+
+GS 2020.005
+
+§ 10 Abs. 1
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 11 Abs. 3, lit. c.
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 12 Abs. 1bis
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.026
+
+146.55
+
+10
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 12 Abs. 2
+
+14.01.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.005
+
+§ 12 Abs. 3
+
+14.01.2020
+
+01.01.2020
+
+eingefügt
+
+GS 2020.005
 
 * Änderungstabellen am Schluss des Erlasses
 
