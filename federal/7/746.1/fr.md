@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1964/99_95_95"
 title: "Loi fédérale du 4 octobre 1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux (Loi sur les installations de transport par conduites, LITC)"
 short: "LITC"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20180101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-746.1
 Loi fédérale
 sur les installations de transport par conduites de
 combustibles ou carburants liquides ou gazeux
+
+746.1
+
 (Loi sur les installations de transport par conduites, LITC1)
-du 4 octobre 1963 (Etat le 1er janvier 2018)
+du 4 octobre 1963 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 23, 24quater, 26bis, 64 et 64bis de la constitution2,3
@@ -44,6 +46,12 @@ aux conduites traversant la frontière nationale. Sont exceptées,
 à moins d’être visées par la let. a, les conduites qui distribuent
 du gaz de ville dans les limites d’un territoire restreint constituant la zone normale de distribution d’une usine à gaz.
 
+3 Les conduites non visées par l’al. 2 sont soumises aux règles spé-
+
+ciales du chap. IV.
+4 Le Conseil fédéral peut déclarer la loi inapplicable aux conduites de
+
+faible longueur, notamment lorsqu’elles font partie intégrante d’une
 RO 1964 95
 1
 Abréviation introduite par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
@@ -53,7 +61,7 @@ simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 [RS 1 3; RO 1961 486, 1976 711]. Aux disp. mentionnées correspondent actuellement les
 art. 81, 91, 122 et 123 de la Cst. du 18 avr. 1999 (RS 101).
 3
-Nouvelle teneur selon le ch. 21 de l’annexe à la L du 24 mars 2000 sur les fors, en vigueur
+Nouvelle teneur selon l’annexe ch. 21 de la L du 24 mars 2000 sur les fors, en vigueur
 depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 4
 FF 1962 II 788
@@ -68,12 +76,6 @@ FF 1998 2221).
 
 Installations de transport par conduites
 
-3 Les conduites non visées par l’al. 2 sont soumises aux règles spé-
-
-ciales du chap. IV.
-4 Le Conseil fédéral peut déclarer la loi inapplicable aux conduites de
-
-faible longueur, notamment lorsqu’elles font partie intégrante d’une
 installation pour l’entreposage, le transbordement, le traitement ou
 l’utilisation de combustibles ou de carburants.
 5 …6
@@ -118,17 +120,18 @@ radicale suffit, assortie de charges ou de conditions:10
 a.
 
 si la construction ou l’exploitation de l’installation devaient
-mettre en danger des personnes, des choses ou des droits
-importants, notamment si elles risquaient de contaminer les
-eaux ou de porter sensiblement atteinte aux sites et au paysage;
+mettre en danger des personnes, des choses ou des droits importants, notamment si elles risquaient de contaminer les eaux
+ou de porter sensiblement atteinte aux sites et au paysage;
 
 b.
 
 s’il devait y avoir dommage pour un ouvrage public existant
 ou si la construction d’un ouvrage public projeté devait en être
 empêchée ou fortement entravée et que d’autre part des intérêts
+publics prédominants militent en faveur de l’existence ou de la
+construction de l’ouvrage;
 
-Abrogé par le ch. 78 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+Abrogé par l’annexe ch. 78 de la L du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
@@ -145,8 +148,6 @@ L sur les installations de transport par conduites
 
 746.1
 
-publics prédominants militent en faveur de l’existence ou de la
-construction de l’ouvrage;
 c.
 
 s’il y a lieu de tenir compte, pour la création ou la sauvegarde
@@ -182,6 +183,12 @@ Art. 1015
 3. Droit
 d’expropriation
 
+L’entreprise qui sollicite l’approbation des plans dispose du droit d’expropriation.
+Art. 11
+
+4. Droit au croisement de voies
+de communications16
+
 11
 
 12
@@ -191,7 +198,12 @@ d’expropriation
 14
 15
 
-L’entreprise qui sollicite l’approbation des plans dispose du droit d’expropriation.
+16
+
+1 L’entreprise a droit, contre le versement d’une indemnité équitable,
+
+au croisement de voies de communications, à la condition qu’après la
+construction du croisement, les mesures de sécurité nécessaires garan-
 
 Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
@@ -207,6 +219,9 @@ procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 22
 Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
 
 3
 
@@ -214,14 +229,7 @@ simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 
 Installations de transport par conduites
 
-Art. 11
-4. Droit au croisement de voies
-de communications16
-
-1 L’entreprise a droit, contre le versement d’une indemnité équitable,
-
-au croisement de voies de communications, à la condition qu’après la
-construction du croisement, les mesures de sécurité nécessaires garantissent pleinement le trafic et que le croisement ne gêne pas un aménagement projeté des voies de communication. Pendant la construction
+tissent pleinement le trafic et que le croisement ne gêne pas un aménagement projeté des voies de communication. Pendant la construction
 du croisement, le trafic ne peut être restreint que dans la mesure nécessaire à la réalisation des travaux.17
 2 En cas de différend, la LEx18 est applicable pour établir si les conditions prévues à l’al. 1 sont remplies et pour déterminer le montant de
 l’indemnité.
@@ -244,8 +252,7 @@ l’entreprise doit conclure un contrat et arrête les conditions contractuelles
 3 Les tribunaux civils connaissent des revendications de droit civil
 
 découlant du contrat.23
-
-16
+Art. 14 et 1524
 
 17
 
@@ -259,11 +266,10 @@ découlant du contrat.23
 
 23
 
+24
+
 4
 
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
 Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).
@@ -283,12 +289,12 @@ simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).
+Abrogés par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 
 L sur les installations de transport par conduites
 
 746.1
-
-Art. 14 et 1524
 
 II. Surveillance, construction et exploitation
 1. Surveillance
@@ -317,7 +323,7 @@ tions de sécurité des installations de transport par conduites.
 Art. 1827
 3. Objet
 
-L’office arrête les instructions nécessaires à la protection des personnes, des choses et des droits importants. A cet effet, il peut ordonner
+L’office arrête les instructions nécessaires à la protection des personnes, des choses et des droits importants. À cet effet, il peut ordonner
 que l’installation soit dotée d’un équipement adapté aux nouvelles
 technologies.
 Art. 19
@@ -329,15 +335,16 @@ Art. 19
 d’une installation doivent avoir en tout temps libre accès à toutes les
 parties de l’installation et pouvoir obtenir tous les renseignements
 désirés.
-24
+2 Le personnel et le matériel nécessaires à l’exécution de ces contrôles
+
+doivent être mis gratuitement à disposition.
+
 25
 
 26
 
 27
 
-Abrogés par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).
@@ -354,9 +361,6 @@ simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 
 Installations de transport par conduites
 
-2 Le personnel et le matériel nécessaires à l’exécution de ces contrôles
-
-doivent être mis gratuitement à disposition.
 Art. 20
 5. Rapport de
 gestion; données
@@ -398,6 +402,9 @@ mise à l’enquête
 prononcer dans les trois mois. Si la situation le justifie, il peut exceptionnellement prolonger ce délai.
 2 La demande doit être publiée dans les organes officiels des cantons et
 des communes concernés et mise à l’enquête pendant 30 jours.
+3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à
+
+44 LEx32.
 
 28
 
@@ -406,6 +413,8 @@ des communes concernés et mise à l’enquête pendant 30 jours.
 30
 
 31
+
+32
 
 6
 
@@ -422,27 +431,24 @@ FF 1998 2221).
 Introduit par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
+RS 711
 
 L sur les installations de transport par conduites
 
 746.1
 
-3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à
-
-44 LEx32.
 Art. 2233
-d. Avis
-personnel
+d. Avis personnel
 
 L’entreprise doit adresser aux intéressés, au plus tard lors de la mise à
 l’enquête de la demande, un avis personnel les informant des droits à
 exproprier conformément à l’art. 31 LEx34.
-Art. 22a35
 
 e. Opposition
 
 1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 dé-
 
+Art. 22a35
 cembre 1968 sur la procédure administrative36 ou de la LEx37 peut
 faire opposition auprès de l’office pendant le délai de mise à l’enquête.
 Toute personne qui n’a pas fait opposition est exclue de la suite de la
@@ -455,13 +461,31 @@ en vertu des art. 39 à 41 LEx doivent être adressées à l’office.
 3 Les communes font valoir leurs droits par voie d’opposition.
 
 Art. 22b38
-f. Elimination
+f. Élimination
 des divergences
 au sein de
 l’administration
 fédérale
 
-32
+La procédure d’élimination des divergences au sein de l’administration
+fédérale est régie par l’art. 62b de la loi fédérale du 21 mars 1997 sur
+l’organisation du gouvernement et de l’administration39.
+Art. 2340
+
+2. Décision
+d’approbation
+des plans; durée
+de validité;
+recours
+
+1 Lorsqu’il approuve les plans, l’office statue également sur les oppo-
+
+sitions en matière d’expropriation.
+2 L’approbation des plans est caduque si la réalisation du projet de
+
+construction n’a pas commencé dans l’année qui suit l’entrée en force
+de la décision. Si des raisons majeures le justifient, l’office peut pro-
+
 33
 
 34
@@ -472,12 +496,8 @@ fédérale
 38
 
 39
+40
 
-La procédure d’élimination des divergences au sein de l’administration
-fédérale est régie par l’art. 62b de la loi fédérale du 21 mars 1997 sur
-l’organisation du gouvernement et de l’administration39.
-
-RS 711
 Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).
@@ -491,6 +511,9 @@ Introduit par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la sim
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
 RS 172.010
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
 
 7
 
@@ -498,20 +521,7 @@ RS 172.010
 
 Installations de transport par conduites
 
-Art. 2340
-2. Décision
-d’approbation
-des plans; durée
-de validité;
-recours
-
-1 Lorsqu’il approuve les plans, l’office statue également sur les oppo-
-
-sitions en matière d’expropriation.
-2 L’approbation des plans est caduque si la réalisation du projet de
-
-construction n’a pas commencé dans l’année qui suit l’entrée en force
-de la décision. Si des raisons majeures le justifient, l’office peut prolonger en conséquence la durée de validité de la décision d’approbation des plans.
+longer en conséquence la durée de validité de la décision d’approbation des plans.
 3 …41
 
 Art. 2442
@@ -546,37 +556,35 @@ faire opposition dans un délai de 30 jours, sauf s’ils ont donné auparavant 
 4 Au surplus, la procédure ordinaire est applicable. En cas de doute,
 
 cette dernière est appliquée.
-
-40
+Art. 25
+4. Début des
+travaux44
 
 41
 42
 
 43
+44
 
 8
 
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-Abrogé par le ch. 78 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+Les travaux de construction ne doivent pas commencer avant l’approbation définitive des plans.
+
+Abrogé par l’annexe ch. 78 de la L du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).
 RO 2012 937
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
 
 L sur les installations de transport par conduites
 
 746.1
 
-Art. 25
-4. Début des
-travaux44
-
-Les travaux de construction ne doivent pas commencer avant l’approbation définitive des plans.
 Art. 2645
-
 5. Procédure
 d’estimation;
 envoi en possession anticipé
@@ -613,35 +621,17 @@ dans la mesure requise par l’intérêt public.
 3 L’utilisation économique de la propriété foncière devra être assurée
 
 pendant la construction.
-
-44
+Art. 2848
+7. Projets de
+construction de
+tiers
 
 45
 
 46
 47
 
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-RS 711
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-
-9
-
-746.1
-
-Installations de transport par conduites
-
-Art. 2848
-7. Projets de
-construction de
-tiers
+48
 
 L’établissement et la modification de constructions ou d’installations
 de tiers ne peuvent être autorisés qu’avec l’accord de l’office si la
@@ -654,6 +644,23 @@ b.
 
 risque de compromettre la sécurité de l’installation de transport
 par conduites.
+
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+RS 711
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+
+9
+
+746.1
+
+Installations de transport par conduites
 
 Art. 29
 8. Frais49
@@ -678,15 +685,6 @@ d’exploiter
 est subordonnée à l’autorisation de l’office.
 2 L’autorisation d’exploiter est accordée si:
 
-48
-
-49
-
-50
-51
-
-10
-
 a.
 
 l’installation respecte la loi, ses dispositions d’exécution et la
@@ -701,21 +699,6 @@ c.
 
 l’assurance-responsabilité civile prescrite est conclue.
 
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-RS 711
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-
-L sur les installations de transport par conduites
-
-746.1
-
 Art. 3152
 2. Fonctionnement et sécurité
 des installations
@@ -726,11 +709,36 @@ Art. 32
 3. Détérioration
 de l’installation
 
+49
+
+50
+51
+
+52
+
+10
+
 1 Dès qu’une installation n’est plus étanche, l’entreprise doit prendre
 
 immédiatement toutes les mesures appropriées pour empêcher qu’un
 dommage ne se produise ou ne s’étende et pour remédier ou parer au
 plus tôt à des dommages.
+
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+RS 711
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+
+L sur les installations de transport par conduites
+
+746.1
+
 2 L’office et le service d’alerte désigné par le gouvernement cantonal
 
 doivent être avisés sans délai.
@@ -761,7 +769,16 @@ Art. 32c55
 
 6. Propriété
 
-52
+Sauf disposition contraire, l’installation appartient à l’entreprise titulaire de l’autorisation d’exploitation.
+
+III. Responsabilité civile et assurance
+Art. 33
+1. Responsabilité 1 Lorsque la mort d’une personne, une atteinte à la santé ou un domcivile
+mage matériel est causé par l’exploitation d’une installation de transa. Principe
+
+port par conduites, par le défaut ou la manipulation défectueuse d’une
+telle installation qui n’est pas en exploitation, l’entreprise est responsable du dommage. Si l’installation n’appartient pas à l’entreprise, le
+propriétaire répond solidairement.
 
 53
 
@@ -769,11 +786,6 @@ Art. 32c55
 
 55
 
-Sauf disposition contraire, l’installation appartient à l’entreprise titulaire de l’autorisation d’exploitation.
-
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
 Introduit par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
@@ -789,15 +801,6 @@ FF 1998 2221).
 746.1
 
 Installations de transport par conduites
-
-III. Responsabilité civile et assurance
-Art. 33
-1. Responsabilité 1 Lorsque la mort d’une personne, une atteinte à la santé ou un domcivile
-mage matériel est causé par l’exploitation d’une installation de transa. Principe
-
-port par conduites, par le défaut ou la manipulation défectueuse d’une
-telle installation qui n’est pas en exploitation, l’entreprise est responsable du dommage. Si l’installation n’appartient pas à l’entreprise, le
-propriétaire répond solidairement.
 
 2 L’entreprise ou le propriétaire est libéré de sa responsabilité civile
 
@@ -844,24 +847,6 @@ b.
 3 Lorsque l’intérêt public le permet ou l’exige, ces montants peuvent
 
 être réduits ou augmentés par la décision d’approbation des plans58.
-
-56
-57
-58
-
-12
-
-RS 220
-RS 220
-Nouvelle expression selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221). Il a été tenu compte de cette modification dans tout
-le présent texte.
-
-L sur les installations de transport par conduites
-
-746.1
-
 4 L’office peut dispenser entièrement ou partiellement de l’obligation
 
 de s’assurer la personne qui fournit des sûretés équivalentes.
@@ -872,11 +857,33 @@ Art. 36
 b. Suspension et
 cessation de
 l’assurance
+56
+57
+58
+
+59
+
+12
 
 Si l’assurance est suspendue ou cesse, l’assureur en informe l’office59.
 La suspension et la cessation ne produisent leurs effets que trente jours
-après réception de la notification de l’assureur, à moins que l’assurance n’ait été entre-temps remplacée par une autre.
 
+RS 220
+RS 220
+Nouvelle expression selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221). Il a été tenu compte de cette modification dans tout
+le présent texte.
+Nouvelle expression selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+
+L sur les installations de transport par conduites
+
+746.1
+
+après réception de la notification de l’assureur, à moins que l’assurance n’ait été entre-temps remplacée par une autre.
+Art. 37
 c. Action contre
 l’assureur,
 exceptions, droit
@@ -884,7 +891,6 @@ de recours
 
 1 Le lésé peut intenter une action directe contre l’assureur dans la
 
-Art. 37
 limite du montant prévu par le contrat d’assurance.
 2 Les exceptions découlant du contrat d’assurance ou de la loi fédérale
 
@@ -916,14 +922,27 @@ premier lieu, sans égard aux autres prétentions.
 
 la part lui revenant, parce qu’il ignorait l’existence d’autres prétentions, est libéré à l’égard des autres lésés jusqu’à concurrence de la
 somme versée.
-59
+Art. 3961
+3. Dispositions
+communes
+a. Prescription
 
+1 Les actions en dommages-intérêts ou en réparation du tort moral
+
+relatives à des sinistres causés par une installation de transport par
+conduites se prescrivent conformément aux dispositions du code des
+obligations62 sur les actes illicites.
+2 Les recours que peuvent exercer entre elles les personnes civilement
+
+responsables d’un sinistre et le recours de l’assureur se prescrivent par
 60
+61
+62
 
-Nouvelle expression selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
 RS 221.229.1
+Nouvelle teneur selon l’annexe ch. 13 de la LF du 15 juin 2018 (Révision du droit de la
+prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+RS 220
 
 13
 
@@ -931,32 +950,9 @@ RS 221.229.1
 
 Installations de transport par conduites
 
-Art. 39
-3. Dispositions
-communes
-a. Prescriptions
-
-1 Les
-
-actions en dommages-intérêts et en réparation du tort moral
-relatives à des sinistres causés par une installation de transport par
-conduites se prescrivent par deux ans à compter du jour où le lésé a eu
-connaissance du dommage et de la personne tenue à réparation, mais
-en tout cas par dix ans dès le jour où le sinistre s’est produit. Si
-l’action dérive d’un acte punissable soumis par le droit pénal à une
-prescription plus longue, celle-ci vaut aussi en matière civile.
-
-2 La prescription interrompue contre la personne civilement respon-
-
-sable l’est également contre l’assureur et vice versa.
-3 Les recours que peuvent exercer entre elles les personnes civilement
-
-responsables d’un sinistre et le recours de l’assureur se prescrivent par
-deux ans à partir du jour où la prestation a été complètement effectuée
-et où le responsable a été connu.
-4 Pour le reste, le code des obligations61 est applicable.
-
-Art. 4062
+trois ans à compter du jour où la prestation est complètement effectuée
+et le responsable connu.
+Art. 4063
 b. …
 
 IV. Installations sous la surveillance des cantons
@@ -967,7 +963,7 @@ Les installations qui ne sont pas visées par l’art. 1, al. 2, et qui ne font
 pas l’objet d’une exception en vertu de l’art. 1, al. 4, sont soumises
 non seulement aux dispositions du présent chapitre, mais aussi aux
 dispositions sur l’obligation de transporter (art. 13), sur la responsabilité civile et l’assurance (chap. III), sur les peines et les mesures administratives (chap. V), ainsi qu’aux prescriptions de sécurité édictées
-par le Conseil fédéral.63
+par le Conseil fédéral.64
 Art. 42
 
 2. Régime de
@@ -981,33 +977,30 @@ gouvernement cantonal ou du service qu’il a désigné.
 2 L’autorisation ne peut être refusée ou assortie de conditions et char-
 
 ges restrictives que pour les motifs énoncés à l’art. 3, let. a à d. Sont
-
-61
-62
-63
-
-14
-
-RS 220
-Abrogé par le ch. 21 de l’annexe à la L du 24 mars 2000 sur les fors, avec effet au
-1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-Nouvelle teneur selon le ch. II 11 de l’annexe à la L du 30 sept. 2016 sur l’énergie, en
-vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-
-L sur les installations de transport par conduites
-
-746.1
-
 réservées les conditions et charges servant à assurer l’exécution du
 reste de la législation.
 Art. 43
 3. Surveillance et
 haute surveillance
 
+63
+64
+
+14
+
 Les installations subordonnées à une autorisation cantonale selon
 l’art. 42 sont soumises à la surveillance du canton et à la haute surveillance de la Confédération.
 
-V. Peines et mesures administratives64
+Abrogé par l’annexe ch. 21 de la L du 24 mars 2000 sur les fors, avec effet au
+1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+Nouvelle teneur selon l’annexe ch. II 11 de la L du 30 sept. 2016 sur l’énergie, en vigueur
+depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+
+L sur les installations de transport par conduites
+
+746.1
+
+V. Peines et mesures administratives65
 Art. 44
 1 Celui qui, intentionnellement, aura endommagé une installation de
 1. Endommagement
@@ -1032,8 +1025,6 @@ Art. 45
 2. Infractions
 à la loi
 
-64
-
 1. Celui qui aura donné des renseignements inexacts ou incomplets en
 vue d’obtenir une décision d’approbation des plans,
 celui qui, sans y être autorisé, aura commencé les travaux de construction d’une installation de transport par conduites ou l’exécution d’un
@@ -1045,8 +1036,18 @@ décision d’approbation des plans ou une autorisation ou n’aura pas
 rempli son obligation concernant l’assurance ou les sûretés à fournir,
 celui qui, dès qu’une installation de transport par conduites n’est plus
 étanche, n’aura pas immédiatement pris les mesures et avisé les autorités conformément à l’art. 32,
+sera, s’il a agi intentionnellement et à moins qu’un délit plus grave
+n’ait été commis, puni des arrêts ou de l’amende jusqu’à 20 000 francs
+au plus. La tentative et la complicité sont punissables.
+Si les conditions ou charges inobservées ont été prévues pour sauvegarder la sécurité du pays, l’indépendance ou la neutralité de la Suisse
+ou pour empêcher une dépendance économique contraire à l’intérêt
+général du pays, la peine pourra être l’emprisonnement.
+2. Si le délinquant a agi par négligence, la peine sera une amende de
+10 000 francs au plus.
 
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
+65
+
+À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
 la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du
 13 déc. 2002 (RO 2006 3459).
 
@@ -1056,36 +1057,28 @@ la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneu
 
 Installations de transport par conduites
 
-sera, s’il a agi intentionnellement et à moins qu’un délit plus grave
-n’ait été commis, puni des arrêts ou de l’amende jusqu’à 20 000 francs
-au plus. La tentative et la complicité sont punissables.
-Si les conditions ou charges inobservées ont été prévues pour sauvegarder la sécurité du pays, l’indépendance ou la neutralité de la Suisse
-ou pour empêcher une dépendance économique contraire à l’intérêt
-général du pays, la peine pourra être l’emprisonnement.
-2. Si le délinquant a agi par négligence, la peine sera une amende de
-10 000 francs au plus.
 3. Le Conseil fédéral peut prévoir les mêmes peines pour les infractions aux dispositions d’exécution.
-4. …65
-Art. 45a66
+4. …66
+Art. 45a67
 2a. Autres
 dispositions
 pénales
 
 Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le
-droit pénal administratif67 (art. 14 à 18) sont applicables.
-Art. 4668
+droit pénal administratif68 (art. 14 à 18) sont applicables.
+Art. 4669
 
 3. Dispositions
 générales
 
-1 Les dispositions générales du code pénal suisse69 sont applicables
+1 Les dispositions générales du code pénal suisse70 sont applicables
 
 aux infractions visées à l’art. 44.
 2 Les dispositions générales de la loi fédérale du 22 mars 1974 sur le
 
-droit pénal administratif70 (art. 2 à 13) sont applicables aux infractions
+droit pénal administratif71 (art. 2 à 13) sont applicables aux infractions
 visées aux art. 45 et 45a.
-Art. 46a71
+Art. 46a72
 3a. Procédure et
 compétence
 
@@ -1094,37 +1087,8 @@ compétence
 rale.
 2 Conformément à la procédure prévue par la loi fédérale du 22 mars
 
-1974 sur le droit pénal administratif72 , la poursuite et le jugement des
+1974 sur le droit pénal administratif73 , la poursuite et le jugement des
 infractions visées aux art. 45 et 45a incombent à l’office.
-
-65
-66
-67
-68
-69
-70
-71
-72
-
-16
-
-Abrogé par le ch. 14 de l’annexe au DPA, avec effet au 1er janv. 1975 (RO 1974 1857;
-FF 1971 I 1017).
-Introduit par le ch. 14 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RO 1974 1857; FF 1971 I 1017).
-RS 313.0
-Nouvelle teneur selon le ch. 14 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RO 1974 1857; FF 1971 I 1017).
-RS 311.0
-RS 313.0
-Introduit par le ch. 14 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RO 1974 1857; FF 1971 I 1017).
-RS 313.0
-
-L sur les installations de transport par conduites
-
-746.1
-
 Art. 47
 4. Mesures
 administratives
@@ -1134,9 +1098,40 @@ administratives
 mation, à une décision de l’office, celui-ci peut l’exécuter ou la faire
 exécuter aux frais de la personne en demeure, indépendamment de
 l’ouverture ou du résultat d’une procédure pénale.
-2 …73
+2 …74
 
-Art. 47a74
+66
+67
+68
+69
+70
+71
+72
+73
+74
+
+16
+
+Abrogé par l’annexe ch. 14 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857;
+FF 1971 I 1017).
+Introduit par l’annexe ch. 14 du DPA, en vigueur depuis le 1er janv. 1975
+(RO 1974 1857; FF 1971 I 1017).
+RS 313.0
+Nouvelle teneur selon l’annexe ch. 14 du DPA, en vigueur depuis le 1er janv. 1975
+(RO 1974 1857; FF 1971 I 1017).
+RS 311.0
+RS 313.0
+Introduit par l’annexe ch. 14 du DPA, en vigueur depuis le 1er janv. 1975
+(RO 1974 1857; FF 1971 I 1017).
+RS 313.0
+Abrogé par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+
+L sur les installations de transport par conduites
+
+746.1
+
+Art. 47a75
 5. Traitement de
 données
 personnelles
@@ -1151,8 +1146,7 @@ de la présente loi.
 
 VI. Dispositions transitoires et finales
 Art. 48
-1. Droit
-transitoire
+1. Droit transitoire
 a. Principe
 
 1 Dès son entrée en vigueur, la présente loi s’applique également, sous
@@ -1169,9 +1163,6 @@ d’une autorisation ou
 concession
 cantonale
 
-73
-74
-
 1 Les droits acquis en vertu d’une autorisation ou d’une concession
 
 cantonale seront reconnus au sens de l’al. 2.
@@ -1182,9 +1173,16 @@ vigueur de la présente loi, l’entreprise est dispensée de solliciter une
 concession fédérale. Elle doit, dans un délai de deux ans à compter de
 la même date, s’adapter aux dispositions de l’art. 4. Les droits et obligations de l’entreprise découlant d’une autorisation ou d’une concession, accordée par le canton avant l’entrée en vigueur de la présente
 loi, pour la construction et l’exploitation d’une installation de transport
+par conduites ne peuvent, en vertu de la présente loi, être modifiés à
+son détriment que pour des raisons impérieuses d’intérêt public.
+3 Les cantons fourniront au département dans les trois mois qui suivent
 
-Abrogé par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+l’entrée en vigueur de la présente loi toute documentation utile au sujet
+des installations mentionnées à l’art. 1, al. 2, qui aurait déjà fait l’objet
+d’une autorisation ou d’une concession de leur part.
+
+75
+
 Introduit par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
@@ -1195,13 +1193,6 @@ FF 1998 2221).
 
 Installations de transport par conduites
 
-par conduites ne peuvent, en vertu de la présente loi, être modifiés à
-son détriment que pour des raisons impérieuses d’intérêt public.
-3 Les cantons fourniront au département dans les trois mois qui suivent
-
-l’entrée en vigueur de la présente loi toute documentation utile au sujet
-des installations mentionnées à l’art. 1, al. 2, qui aurait déjà fait l’objet
-d’une autorisation ou d’une concession de leur part.
 Art. 50
 c. Installations
 sans autorisation
@@ -1221,7 +1212,7 @@ octroyer l’autorisation ou la concession ne prenne une décision contraire.
 3 L’autorisation ou la concession doit être accordée, sauf si des raisons
 
 impérieuses d’intérêt public s’y opposent.
-Art. 5175
+Art. 5176
 2. Dispositions
 transitoires
 concernant la
@@ -1249,17 +1240,6 @@ modification, la Confédération verse au concessionnaire une indemnité
 équitable pour le dommage qui en résulte.
 Art. 52
 3. Exécution
-75
-
-18
-
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071
-3124; FF 1998 2221).
-
-L sur les installations de transport par conduites
-
-746.1
 
 1 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
 
@@ -1267,7 +1247,25 @@ loi.
 2 Il
 
 édicte les dispositions d’exécution nécessaires, qui indiquent
-notamment:76
+notamment:77
+
+76
+
+77
+
+18
+
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071
+3124; FF 1998 2221).
+Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071 3124; FF 1998 2221).
+
+L sur les installations de transport par conduites
+
+746.1
+
 1.
 
 les services fédéraux chargés de l’exécution, leurs tâches et la
@@ -1279,24 +1277,19 @@ les exigences auxquelles doivent répondre les installations en
 ce qui concerne la protection des personnes, des choses et
 d’autres droits importants;
 
-3.77 la procédure d’approbation des plans;
-4.78 les émoluments à percevoir pour l’activité de l’office.
+3.78 la procédure d’approbation des plans;
+4.79 les émoluments à percevoir pour l’activité de l’office.
 3 Les cantons déterminent, au besoin, les autorités compétentes pour
 
 l’accomplissement des tâches qui leur sont attribuées et règlent la procédure à suivre en l’occurrence.
-Date de l’entrée en vigueur: 1er mars 196479
-
-76
-
-77
+Date de l’entrée en vigueur: 1er mars 196480
 
 78
 
 79
 
-Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+80
+
 Nouvelle teneur selon le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).

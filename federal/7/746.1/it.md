@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1964/99_95_95"
 title: "Legge federale del 4 ottobre 1963 sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi (Legge sugli impianti di trasporto in condotta, LITC)"
 short: "LITC"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20180101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di combustibili e carburanti liquidi o gassosi
 746.1
 
 (Legge sugli impianti di trasporto in condotta, LITC1)
-del 4 ottobre 1963 (Stato 1° gennaio 2018)
+del 4 ottobre 1963 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 23, 24quater, 26bis, 64 e 64bis della Costituzione federale2;3
@@ -531,8 +531,7 @@ terzi e hanno soltanto ripercussioni insignificanti sulla pianificazione del ter
 
 c.
 
-impianti di trasporto in condotta che sono rimossi entro tre
-anni al più tardi.
+impianti di trasporto in condotta che sono rimossi entro tre anni al più tardi.
 
 2 Ai piani particolareggiati che si basano su un progetto già approvato
 
@@ -913,33 +912,25 @@ RS 221.229.1
 
 Impianti di trasporto in condotta
 
-Art. 39
+Art. 3958
 3. Disposizioni
 comuni
 a. Prescrizione
 
 1 L’azione di risarcimento o di riparazione per danni cagionati da un
 
-impianto di trasporto in condotta si prescrive in 2 anni dal giorno in
-cui il danneggiato conobbe il danno e la persona responsabile, ma, in
-ogni caso, nel termine di 10 anni dal giorno dell’evento dannoso. Se
-l’azione deriva da un atto punibile, riguardo al quale la legislazione
-penale stabilisca una prescrizione più lunga, questa si applica anche
-all’azione civile.
-2 L’interruzione della prescrizione verso la persona civilmente respon-
+impianto di trasporto in condotta si prescrive secondo le disposizioni
+del Codice delle obbligazioni59 concernenti gli atti illeciti.
+2 Il regresso tra le persone civilmente responsabili d’un evento dan-
 
-sabile vale anche verso l’assicuratore, e viceversa.
-3 Il regresso tra le persone civilmente responsabili d’un evento danno-
-
-so e il regresso dell’assicuratore si prescrivono in 2 anni dal giorno in
-cui la prestazione fu interamente fornita e il responsabile fu noto.
-4 Nel rimanente, è applicabile il Codice delle obbligazioni58.
-
-Art. 4059
+noso e il regresso dell’assicuratore si prescrivono in tre anni dal giorno
+in cui la prestazione è stata interamente fornita e il responsabile è
+noto.
+Art. 4060
 b. …
 
 IV. Impianti sottoposti alla vigilanza dei Cantoni
-Art. 4160
+Art. 4161
 1. Principio
 
 Gli impianti non considerati nell’articolo 1 capoverso 2 e non esentati
@@ -961,12 +952,22 @@ del Governo cantonale o d’un ufficio da esso designato.
 restrittivi, se non nei casi previsti nell’articolo 3 capoverso 1 lettere a a
 d. Sono riservati le condizioni e gli oneri che servono all’applicazione
 di altre norme legali.
+Art. 43
+3. Vigilanza e
+alta vigilanza
+
 58
 59
 60
+61
 
 14
 
+Gli impianti con licenza cantonale secondo l’articolo 42 soggiacciono
+alla vigilanza del Cantone e all’alta vigilanza della Confederazione.
+
+Nuovo testo giusta il n. 13 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina
+della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 RS 220
 Abrogato dal n. 21 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2017
 (RU 2000 2355; FF 1999 2427).
@@ -977,14 +978,7 @@ L sugli impianti di trasporto in condotta
 
 746.1
 
-Art. 43
-3. Vigilanza e
-alta vigilanza
-
-Gli impianti con licenza cantonale secondo l’articolo 42 soggiacciono
-alla vigilanza del Cantone e all’alta vigilanza della Confederazione.
-
-V. Pene e misure amministrative61
+V. Pene e misure amministrative62
 Art. 44
 1 Chiunque intenzionalmente guasta un impianto di trasporto in con1. Danneggiamento di impiandotta e con ciò, in particolare cagionando un inquinamento o altro
 ti di trasporti in
@@ -1019,11 +1013,14 @@ nell’articolo 32,
 più grave, con l’arresto o con la multa fino a 20 000 franchi. Il tentativo e la complicità sono punibili.
 Se le condizioni o gli oneri inosservati sono stati posti per tutelare la
 sicurezza del Paese, l’indipendenza o la neutralità della Svizzera o per
+evitare una dipendenza economica incompatibile con l’interesse generale del Paese, può essere pronunciata la detenzione.
+2. La pena è della multa fino a 10 000 franchi, se il colpevole ha agito
+per negligenza.
 
-61
+62
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
 
 15
@@ -1032,29 +1029,26 @@ della LF del 13. dic. 2002 (RU 2006 3459).
 
 Impianti di trasporto in condotta
 
-evitare una dipendenza economica incompatibile con l’interesse generale del Paese, può essere pronunciata la detenzione.
-2. La pena è della multa fino a 10 000 franchi, se il colpevole ha agito
-per negligenza.
 3. Il Consiglio federale può comminare le stesse pene per le infrazioni
 delle disposizioni d’applicazione.
-4. …62
-Art. 45a63
+4. …63
+Art. 45a64
 2a Altre disposizioni penali
 
-Le disposizioni speciali della legge federale del 22 marzo 197464 sul
+Le disposizioni speciali della legge federale del 22 marzo 197465 sul
 diritto penale amministrativo (art. 14 a 18) sono applicabili.
-Art. 4665
+Art. 4666
 
 3. Disposizioni
 generali
 
-1 Le disposizioni generali del Codice penale svizzero66 si applicano
+1 Le disposizioni generali del Codice penale svizzero67 si applicano
 alle infrazioni di cui all’articolo 44.
-2 Le disposizioni generali della legge federale del 22 marzo 197467 sul
+2 Le disposizioni generali della legge federale del 22 marzo 197468 sul
 diritto penale amministrativo (art. 2 a 13) si applicano alle infrazioni
 di cui agli articoli 45 e 45a.
 
-Art. 46a68
+Art. 46a69
 3a Procedura e
 competenza
 
@@ -1063,11 +1057,17 @@ competenza
 penale federale.
 2 Le infrazioni di cui agli articoli 45 e 45a sono perseguite e giudicate
 
-dall’Ufficio federale, secondo le norme procedurali della legge federale del 22 marzo 197469. sul diritto penale amministrativo
+dall’Ufficio federale, secondo le norme procedurali della legge federale del 22 marzo 197470. sul diritto penale amministrativo
 Art. 47
 4. Misure amministrative
 
-62
+1 Qualora, nonostante un avvertimento, non sia osservata, nel termine
+
+stabilito, una decisione dell’Ufficio federale, questa può eseguirla o
+farla eseguire a spese dell’inadempiente, senza pregiudizio dell’azione
+penale.
+2 …71
+
 63
 64
 65
@@ -1075,14 +1075,10 @@ Art. 47
 67
 68
 69
+70
+71
 
 16
-
-1 Qualora, nonostante un avvertimento, non sia osservata, nel termine
-
-stabilito, una decisione dell’Ufficio federale, questa può eseguirla o
-farla eseguire a spese dell’inadempiente, senza pregiudizio dell’azione
-penale.
 
 Abrogato dal n. 14 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857;
 FF 1971 I 727).
@@ -1095,14 +1091,15 @@ RS 313.0
 Introdotto dal n. 14 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
 FF 1971 I 727).
 RS 313.0
+Abrogato dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF
+1998 2029).
 
 L sugli impianti di trasporto in condotta
 
 746.1
 
-2 …70
-
-Art. 47a71
+Art. 47a72
 5. Trattamento
 di dati personali
 
@@ -1147,15 +1144,10 @@ imperative d’interesse pubblico.
 
 3 Nel termine di 3 mesi dall’entrata in vigore della presente legge, i
 
-Cantoni trasmettono al Dipartimento tutti i documenti circa gli im-
+Cantoni trasmettono al Dipartimento tutti i documenti circa gli impianti considerati nell’articolo 1 capoverso 2 da essi autorizzati o conceduti.
 
-70
+72
 
-71
-
-Abrogato dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071;
-FF 1998 2029).
 Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
 3124; FF 1998 2029).
@@ -1166,7 +1158,6 @@ delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999
 
 Impianti di trasporto in condotta
 
-pianti considerati nell’articolo 1 capoverso 2 da essi autorizzati o conceduti.
 Art. 50
 c. Impianti senza 1 L’impresa per il quale non sia stata accordata una licenza o una conlicenza o concescessione cantonale, deve, entro tre mesi dall’entrata in vigore della
 sione cantonale
@@ -1184,7 +1175,7 @@ competente ad accordare la licenza o la concessione.
 3 La licenza o la concessione dev’essere accordata, sempreché non
 
 ostino cause imperative d’interesse pubblico.
-Art. 5172
+Art. 5173
 2. Disposizioni
 transitorie relative alla
 modifica del
@@ -1212,24 +1203,13 @@ Art. 52
 presente legge.
 2 Esso emana le necessarie prescrizioni d’applicazione, che indicano
 
-segnatamente:73
-
-72
+segnatamente:74
 
 73
 
+74
+
 18
-
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU
-1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-
-L sugli impianti di trasporto in condotta
-
-746.1
 
 1.
 
@@ -1241,18 +1221,29 @@ loro collaborazione con gli altri uffici interessati;
 i requisiti che gli impianti devono avere a tutela delle persone,
 delle cose e dei diritti importanti;
 
-3.74 la procedura di approvazione dei piani;
-4.75 le tasse per l’attività dell’Ufficio federale.
+Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071 3124; FF 1998 2029).
+Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071 3124; FF 1998 2029).
+
+L sugli impianti di trasporto in condotta
+
+746.1
+
+3.75 la procedura di approvazione dei piani;
+4.76 le tasse per l’attività dell’Ufficio federale.
 3 I Cantoni regolano, in quanto occorra, le competenze per i compiti
 
 loro assegnati e la procedura applicabile.
-Data dell’entrata in vigore: 1° marzo 196476.
-
-74
+Data dell’entrata in vigore: 1° marzo 196477.
 
 75
 
-76
+75
+
+77
 
 Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
