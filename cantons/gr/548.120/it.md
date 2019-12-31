@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/44307/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/44310/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge sugli assegni familiari (DE
 LAF)
-del 28 ottobre 2008 (stato 1 gennaio 2018)
+del 28 ottobre 2008 (stato 1 gennaio 2020)
 
 emanate dal Governo il 28 ottobre 2008
 
@@ -99,7 +99,6 @@ Il rimborso avviene di regola nei giorni determinanti per il versamento dei cont
 3
 Durante l'anno, le prestazioni vengono stabilite sulla base degli assegni decisi o
 sulla base di conteggi precedenti.
-
 2
 
 548.120
@@ -185,9 +184,15 @@ dell'1,65 per cento del reddito soggetto all'AVS. *
 Art. 14 *
 Determinazione dei contributi
 1
-I contributi delle persone esercitanti un'attività lucrativa indipendente e dei dipendenti con datori di lavoro non soggetti al pagamento dei contributi vengono di norma determinati sulla base della decisione di contribuzione AVS per l'anno di riferi mento. Se la decisione di contribuzione AVS per l'anno di riferimento non è ancora
-definitiva, vale provvisoriamente la decisione di contribuzione in acconto più recente.
-
+I contributi delle persone esercitanti un'attività lucrativa indipendente e dei dipendenti con datori di lavoro non soggetti al pagamento dei contributi vengono di norma
+determinati sulla base della decisione di contribuzione AVS per l'anno di riferimento.
+Se la decisione di contribuzione AVS per l'anno di riferimento non è ancora definitiva, vale provvisoriamente la decisione di contribuzione in acconto più recente.
+Art. 15
+Compensazione degli oneri
+1
+Sono considerati ulteriori utili e spese computabili:
+a)
+ammortamenti, riduzioni ed esenzioni da contributi;
 1)
 
 4
@@ -195,12 +200,6 @@ definitiva, vale provvisoriamente la decisione di contribuzione in acconto più 
 RS 836.21
 
 548.120
-Art. 15
-Compensazione degli oneri
-1
-Sono considerati ulteriori utili e spese computabili:
-a)
-ammortamenti, riduzioni ed esenzioni da contributi;
 b)
 ammortamenti ed esenzioni di pretese di rimborso;
 c)
@@ -220,7 +219,7 @@ interessi di mora sui contributi.
 2
 La valutazione degli attivi e dei passivi si conforma alle direttive valide per le casse di compensazione AVS.
 3
-La tassa di compensazione ammonta allo 0,07 per cento delle masse salariali sog gette a contributi, rispettivamente al reddito sottoposto all'AVS sino all'importo massimo conformemente all'articolo 16 capoverso 4 LAFam. *
+La tassa di compensazione ammonta allo 0,1 per cento delle masse salariali soggette a contributi, rispettivamente al reddito sottoposto all'AVS sino all'importo massimo conformemente all'articolo 16 capoverso 4 LAFam. *
 
 4. Rimedi legali
 Art. 16
@@ -239,27 +238,21 @@ sono abrogate.
 Art. 18 *
 Accordi intercantonali
 1
-La Cassa di compensazione per assegni familiari del Cantone dei Grigioni può pattuire con altri Cantoni o con casse di compensazione per assegni familiari extracan tonali regolamentazioni divergenti dalla LAFam per l'assoggettamento di succursali.
-
-1)
-2)
-
-CSC 548.100
-AGS 2004, FUC 4281; AGS 2006, FUC 4409 e AGS 2006 FUC 4410
-
-5
-
-548.120
+La Cassa di compensazione per assegni familiari del Cantone dei Grigioni può pattuire con altri Cantoni o con casse di compensazione per assegni familiari extracantonali regolamentazioni divergenti dalla LAFam per l'assoggettamento di succursali.
 Art. 19
 Entrata in vigore
 1
-Il Governo stabilisce la data dell'entrata in vigore 1) delle presenti disposizioni esecutive.
+Il Governo stabilisce la data dell'entrata in vigore 3) delle presenti disposizioni esecutive.
 
 1)
+2)
+3)
 
-6
-
+CSC 548.100
+AGS 2004, FUC 4281; AGS 2006, FUC 4409 e AGS 2006 FUC 4410
 Poste in vigore il 1° gennaio 2009 con DG del 28 ottobre 2008
+
+5
 
 548.120
 
@@ -278,6 +271,9 @@ Decisione
 22.04.2014
 22.04.2014
 24.10.2017
+12.11.2019
+
+6
 
 Entrata in vigore
 01.01.2009
@@ -293,6 +289,7 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2018
+01.01.2020
 
 Elemento
 atto normativo
@@ -307,6 +304,7 @@ Art. 15 cpv. 3
 Art. 18
 Art. 13 cpv. 1
 Art. 13 cpv. 2
+Art. 15 cpv. 3
 Art. 15 cpv. 3
 
 Cambiamento
@@ -323,11 +321,11 @@ revisione totale
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
 2017-036
-
-7
+2019-023
 
 548.120
 
@@ -345,9 +343,8 @@ Art. 13 cpv. 2
 Art. 14
 Art. 15 cpv. 3
 Art. 15 cpv. 3
+Art. 15 cpv. 3
 Art. 18
-
-8
 
 Decisione
 28.10.2008
@@ -362,6 +359,7 @@ Decisione
 18.12.2012
 18.12.2012
 24.10.2017
+12.11.2019
 18.12.2012
 
 Entrata in vigore
@@ -377,6 +375,7 @@ Entrata in vigore
 01.01.2013
 01.01.2013
 01.01.2018
+01.01.2020
 01.01.2013
 
 Cambiamento
@@ -392,8 +391,12 @@ modifica
 revisione totale
 modifica
 modifica
+modifica
 revisione totale
 
 Rimando AGS
 2017-036
+2019-023
 -
+
+7

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/44307/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/44310/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha davart ils supplements
 da famiglia (DERtLSF)
-dals 28-10-2008 (versiun dals 01-01-2018)
+dals 28-10-2008 (versiun dals 01-01-2020)
 
 relaschadas da la regenza ils 28 d'october 2008
 
@@ -161,12 +161,7 @@ chantun;
 d)
 ina glista da las lavurantas e dals lavurants che vegnan occupads da lur
 commembras e da lur commembers sin territori chantunal.
-3
-Patrunas e patruns, persunas cun activitad da gudogn independenta sco er
-lavurantas e lavurants da patrunas e da patruns che n'han betg in'obligaziun da pajar
-contribuziuns e che appartegnan ad ina cassa da cumpensaziun da la AVS, che maina
-ina cassa da cumpensaziun per famiglias en il chantun Grischun, ston sa participar a
-questa cassa da cumpensaziun per famiglias. *
+
 1)
 2)
 
@@ -176,8 +171,14 @@ DG 548.100
 3
 
 548.120
-4
+3
 
+Patrunas e patruns, persunas cun activitad da gudogn independenta sco er
+lavurantas e lavurants da patrunas e da patruns che n'han betg in'obligaziun da pajar
+contribuziuns e che appartegnan ad ina cassa da cumpensaziun da la AVS, che maina
+ina cassa da cumpensaziun per famiglias en il chantun Grischun, ston sa participar a
+questa cassa da cumpensaziun per famiglias. *
+4
 Ad ina cassa da cumpensaziun per famiglias tenor l'artitgel 14 litera c LSFam che
 n'observan betg las prescripziuns chantunalas e che na garantescha uschia betg
 in'execuziun confurma a la LSFam ed a las disposiziuns chantunalas poi vegnir
@@ -216,11 +217,6 @@ Las patrunas ed ils patruns ch'èn associads a la cassa da cumpensaziun per
 famiglias dal chantun Grischun prestan ina contribuziun dad 1,65 pertschient da
 l'entrada da las lavurantas e dals lavurants ch'è suttamessa a las contribuziuns da la
 AVS. *
-2
-Las persunas cun activitad da gudogn independenta e las lavurantas ed ils lavurants
-ch'èn associads ad ellas e che han patrunas e patruns che n'han betg in'obligaziun da
-pajar contribuziuns, prestan ina contribuziun dad 1,65 pertschient da l'entrada ch'è
-suttamessa a las contribuziuns da la AVS. *
 
 1)
 
@@ -229,6 +225,12 @@ suttamessa a las contribuziuns da la AVS. *
 CS 836.21
 
 548.120
+2
+
+Las persunas cun activitad da gudogn independenta e las lavurantas ed ils lavurants
+ch'èn associads ad ellas e che han patrunas e patruns che n'han betg in'obligaziun da
+pajar contribuziuns, prestan ina contribuziun dad 1,65 pertschient da l'entrada ch'è
+suttamessa a las contribuziuns da la AVS. *
 Art. 14 *
 Fixaziun da las contribuziuns
 1
@@ -264,13 +266,10 @@ tschains da retard sin contribuziuns.
 La valitaziun da las activas e da las passivas sa drizza tenor las directivas che valan
 per las cassas da cumpensaziun da la AVS.
 3
-La taxa da gulivaziun importa 0,07 pertschient da las summas dal salari ch'èn
+La taxa da gulivaziun importa 0,1 pertschient da las summas dals salaris ch'èn
 suttamessas a las contribuziuns respectivamain da las entradas ch'èn suttamessas a
 las contribuziuns da la AVS e ch'èn limitadas tenor l'artitgel 16 alinea 4 LSFam. *
 
-5
-
-548.120
 4. Giurisdicziun
 Art. 16
 Dispitas pervia da l'appartegnientscha a la cassa
@@ -279,6 +278,13 @@ La cumpetenza da decider davart dispitas pervia da l'appartegnientscha a la cass
 en il senn da l'artitgel 23 alinea 1 LSF 1) vegn surdada al departament d'economia
 publica e fatgs socials.
 
+1)
+
+DG 548.100
+
+5
+
+548.120
 5. Disposiziuns finalas
 Art. 17
 Aboliziun dal dretg vertent
@@ -297,14 +303,12 @@ Entrada en vigur
 La regenza fixescha il termin da l'entrada en vigur da questas disposiziuns
 executivas4).
 
-1)
 2)
 3)
 4)
 
 6
 
-DG 548.100
 CUL 2004, FUC 4281; CUL 2006, FUC 4409 e CUL 2006, FUC 4410
 CS 836.2
 messas en vigur cun CR dals 28 d'october 2008 per il 1. da schaner 2009
@@ -326,6 +330,7 @@ Conclus
 22-04-2014
 22-04-2014
 24-10-2017
+12-11-2019
 
 Entrada en vigur
 01-01-2009
@@ -341,6 +346,7 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2018
+01-01-2020
 
 Element
 relasch
@@ -355,6 +361,7 @@ Art. 15 al. 3
 Art. 18
 Art. 13 al. 1
 Art. 13 al. 2
+Art. 15 al. 3
 Art. 15 al. 3
 
 Modificaziun
@@ -371,9 +378,11 @@ revisiun totala
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2017-036
+2019-023
 
 7
 
@@ -393,6 +402,7 @@ Art. 13 al. 2
 Art. 14
 Art. 15 al. 3
 Art. 15 al. 3
+Art. 15 al. 3
 Art. 18
 
 8
@@ -410,6 +420,7 @@ Conclus
 18-12-2012
 18-12-2012
 24-10-2017
+12-11-2019
 18-12-2012
 
 Entrada en vigur
@@ -425,6 +436,7 @@ Entrada en vigur
 01-01-2013
 01-01-2013
 01-01-2018
+01-01-2020
 01-01-2013
 
 Modificaziun
@@ -440,8 +452,10 @@ midada
 revisiun totala
 midada
 midada
+midada
 revisiun totala
 
 Publicaziun en la CUL
 2017-036
+2019-023
 -
