@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.51"
 title: "Verordnung über die Namen der Gemeinden und deren Zugehörigkeit zu den Verwaltungsbezirken"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/32362/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/32364/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6631"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 112.51
 Ordonnance indiquant les noms des communes et leur
 rattachement aux districts administratifs (ONCD)
-du 24.11.2015 (version entrée en vigueur le 01.01.2017)
+du 24.11.2015 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 2 al. 2 de la Constitution du canton de Fribourg du 16 mai 2004;
-Vu les articles 2 et 3 de la loi du 17 mars 2015 adaptant la législation fri bourgeoise à la législation fédérale sur la géoinformation;
+Vu les articles 2 et 3 de la loi du 17 mars 2015 adaptant la législation fribourgeoise à la législation fédérale sur la géoinformation;
 Vu la loi du 11 février 1988 déterminant le nombre et la circonscription des
 districts administratifs;
 Vu l'article 7 de la loi du 25 septembre 1980 sur les communes;
@@ -47,11 +47,12 @@ pour l'orthographe des noms de communes. L'article 10 de la présente ordonnance
 112.51
 
 Noms des communes – O
-2
 
 Dans d'autres actes que la présente ordonnance, les adjonctions distinctives
 telles que «(FR)» peuvent être omises lorsque le risque de confusion avec le
 nom d'une autre commune suisse paraît exclu.
+2
+
 2
 
 Communes par district administratif
@@ -59,10 +60,9 @@ Communes par district administratif
 Art. 3
 District de la Sarine
 1
-Le district de la Sarine est composé des trente communes suivantes:
-Arconciel, Autigny, Avry, Belfaux, La Brillaz, Chénens, Corminbœuf, Corserey, Cottens (FR), Ependes (FR), Ferpicloz, Fribourg, Gibloux, Givisiez,
-Granges-Paccot, Grolley, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz (FR), Noréaz, Pierrafortscha, Ponthaux, Prez-vers-Noréaz, Senèdes, La
-Sonnaz, Treyvaux, Villarsel-sur-Marly, Villars-sur-Glâne.
+Le district de la Sarine est composé des vingt-huit communes suivantes:
+Arconciel, Autigny, Avry, Belfaux, La Brillaz, Chénens, Corminbœuf, Cottens (FR), Ependes (FR), Ferpicloz, Fribourg, Gibloux, Givisiez, GrangesPaccot, Grolley, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz (FR),
+Pierrafortscha, Ponthaux, Prez, Senèdes, La Sonnaz, Treyvaux, Villarsel-surMarly, Villars-sur-Glâne.
 Art. 4
 District de la Singine
 1
@@ -75,9 +75,9 @@ District de la Gruyère
 1
 Le district de la Gruyère est composé des vingt-cinq communes suivantes:
 Bas-Intyamon, Botterens, Broc, Bulle, Châtel-sur-Montsalvens, Corbières,
-Crésuz, Echarlens, Grandvillard, Gruyères, Hauteville, Haut-Intyamon,
-Jaun, Marsens, Morlon, Le Pâquier (FR), Pont-en-Ogoz, Pont-la-Ville, Riaz,
-La Roche, Sâles, Sorens, Val-de-Charmey, Vaulruz, Vuadens.
+Crésuz, Echarlens, Grandvillard, Gruyères, Hauteville, Haut-Intyamon, Jaun,
+Marsens, Morlon, Le Pâquier (FR), Pont-en-Ogoz, Pont-la-Ville, Riaz, La
+Roche, Sâles, Sorens, Val-de-Charmey, Vaulruz, Vuadens.
 Art. 6
 District du Lac
 1
@@ -87,7 +87,7 @@ Greng, Gurmels, Kerzers, Kleinbösingen, Meyriez, Misery-Courtion, MontVully, Mo
 Art. 7
 District de la Glâne
 1
-Le district de la Glâne est composé des dix-neuf communes suivantes:
+Le district de la Glâne est composé des dix-huit communes suivantes:
 
 1)
 
@@ -100,8 +100,7 @@ Note d'auteur: Usage selon l'article 10 al.1; dans le répertoire fédéral, le 
 Noms des communes – O
 
 Auboranges, Billens-Hennens, Chapelle (Glâne), Le Châtelard, Châtonnaye,
-Ecublens (FR), La Folliaz, Grangettes, Massonnens, Mézières (FR), Montet
-(Glâne), Romont (FR), Rue, Siviriez, Torny, Ursy, Villaz-Saint-Pierre, Vil lorsonnens, Vuisternens-devant-Romont.
+Ecublens (FR), Grangettes, Massonnens, Mézières (FR), Montet (Glâne), Romont (FR), Rue, Siviriez, Torny, Ursy, Villaz, Villorsonnens, Vuisternensdevant-Romont.
 Art. 8
 District de la Broye
 1
@@ -120,8 +119,8 @@ propres à l'autre langue officielle (exonymes)
 
 Art. 10
 1
-Les noms de communes suivants sont utilisés dans la forme linguistique
-qui correspond à la langue officielle du contexte:
+Les noms de communes suivants sont utilisés dans la forme linguistique qui
+correspond à la langue officielle du contexte:
 a) Fribourg et Morat en français;
 b) Freiburg et Murten en allemand.
 2
@@ -133,29 +132,30 @@ Modification d'un nom de commune en cas de fusion
 Art. 11
 Examen préalable
 1
-Le ou les nouveaux noms projetés doivent faire l'objet d'un examen préalable au sens des articles 13 et 14 ONGéo avant que le texte de la conven tion de fusion ne soit définitivement arrêté.
+Le ou les nouveaux noms projetés doivent faire l'objet d'un examen préalable au sens des articles 13 et 14 ONGéo avant que le texte de la convention
+de fusion ne soit définitivement arrêté.
 2
-Le Service des communes lance la procédure d'examen préalable sur la
-base d'une demande des communes parties au projet ou d'une demande de
-leur mandataire pour la fusion.
+Le Service des communes lance la procédure d'examen préalable sur la base
+d'une demande des communes parties au projet ou d'une demande de leur
+mandataire pour la fusion.
 
 3
 
 112.51
 
 Noms des communes – O
-3
 
-Le préavis de la Commission de nomenclature est joint à la demande
-d'examen adressée à l'autorité fédérale. En cas d'urgence, le préavis de la
-Commission de nomenclature peut être requis simultanément au dépôt de la
-demande d'examen préalable.
+Le préavis de la Commission de nomenclature est joint à la demande d'examen adressée à l'autorité fédérale. En cas d'urgence, le préavis de la Commission de nomenclature peut être requis simultanément au dépôt de la demande
+d'examen préalable.
 4
 A défaut d'accord sur le nom proposé dans un projet de convention de fusion, le Conseil d'Etat se détermine. La procédure fédérale demeure réservée.
+3
+
 Art. 12
 Examen final
 1
-L'approbation de la convention de fusion par le Grand Conseil vaut examen final du nom de la nouvelle commune sur le plan cantonal. La procédure fédérale au sens des articles 15 et 16 ONGéo demeure réservée.
+L'approbation de la convention de fusion par le Grand Conseil vaut examen
+final du nom de la nouvelle commune sur le plan cantonal. La procédure fédérale au sens des articles 15 et 16 ONGéo demeure réservée.
 Art. 13
 Directives
 1
@@ -169,10 +169,7 @@ Art. 14
 Les articles 11 à 13 s'appliquent par analogie à une commune souhaitant
 modifier son nom indépendamment d'une fusion. L'approbation cantonale
 prévue à l'article 12 relève toutefois du Conseil d'Etat.
-6
-
-Service compétent
-
+6 Service compétent
 Art. 15
 1
 Le service compétent au sens des articles 13 et 18 let. b et d ONGéo est le
@@ -184,8 +181,13 @@ Dispositions finales
 Art. 16
 Droit transitoire des modifications de noms de communes
 1
-La présente ordonnance s'applique aux modifications de noms de com munes dont l'examen préalable, au sens de l'article 11, n'a pas encore débuté
+La présente ordonnance s'applique aux modifications de noms de communes dont l'examen préalable, au sens de l'article 11, n'a pas encore débuté
 lors de l'entrée en vigueur de la présente ordonnance.
+Art. 17
+Modifications
+1
+L'adaptation éventuelle des actes législatifs utilisant le nom d'une commune
+existante ou fusionnée se fera ultérieurement et par acte législatif séparé.
 
 4
 
@@ -193,19 +195,15 @@ lors de l'entrée en vigueur de la présente ordonnance.
 
 Noms des communes – O
 
-Art. 17
-Modifications
-1
-L'adaptation éventuelle des actes législatifs utilisant le nom d'une com mune existante ou fusionnée se fera ultérieurement et par acte législatif séparé.
 Art. 18
 Suppression de la publication d'une liste
 1
 La liste chronologique des fusions, divisions et changements de noms des
-communes (RSF 141.1.2) est retirée des publications systématiques de la lé gislation.
+communes (RSF 141.1.2) est retirée des publications systématiques de la législation.
 Art. 19
 Entrée en vigueur
 1
-La présente ordonnance entre en vigueur le 1 er janvier 2016.
+La présente ordonnance entre en vigueur le 1er janvier 2016.
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
@@ -228,6 +226,9 @@ Elément touché
 31.10.2016
 31.10.2016
 31.10.2016
+27.08.2019
+27.08.2019
+27.08.2019
 
 Acte
 Art. 3
@@ -235,12 +236,18 @@ Art. 4
 Art. 6
 Art. 8
 Annexe 1
+Art. 3 al. 1
+Art. 7 al. 1
+Annexe 1
 
 Type de
 modification
 acte de base
 modifié
 modifié
+modifié
+modifié
+contenu modifié
 modifié
 modifié
 contenu modifié
@@ -253,6 +260,9 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
 
 Source (ROF depuis 2002)
 
@@ -260,10 +270,13 @@ Entrée en
 vigueur
 01.01.2016
 01.01.2017
+01.01.2020
 01.01.2017
 01.01.2017
+01.01.2020
 01.01.2017
 01.01.2017
+01.01.2020
 
 Source (ROF depuis 2002)
 
@@ -273,14 +286,20 @@ Source (ROF depuis 2002)
 2016_134
 2016_134
 2016_134
+2019_067
+2019_067
+2019_067
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 3
+Art. 3 al. 1
 Art. 4
 Art. 6
+Art. 7 al. 1
 Art. 8
+Annexe 1
 Annexe 1
 
 Type de
@@ -290,24 +309,33 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+contenu modifié
 contenu modifié
 
 Adoption
 24.11.2015
 31.10.2016
+27.08.2019
 31.10.2016
 31.10.2016
+27.08.2019
 31.10.2016
 31.10.2016
+27.08.2019
 
 6
 
 2015_119
 2016_134
+2019_067
 2016_134
 2016_134
+2019_067
 2016_134
 2016_134
+2019_067
 
 112.51
 
@@ -1322,11 +1350,42 @@ Loi
 
 16.12.2015
 
+Corserey, Noréaz,
+Prez-vers-Noréaz
+
+Prez
+
+01.01.2020 Décret
+
+25.06.2019
+
 8
 
 112.51
 
 Noms des communes – O
+
+Noms des anciennes
+communes
+
+Noms des nouvelles
+communes
+
+La Folliaz, VillazVillaz
+Saint-Pierre
+
+Entrée
+en vigueur
+
+Acte d’approbation
+du Grand Conseil
+Forme
+
+01.01.2020 Décret
+
+Date
+
+25.06.2019
 
 3. Mutations dues à des changements de nom d’une commune
 Entrée
