@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.31"
 title: "Arrêté concernant le fonds de désendettement et de prévention à l'endettement"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/64699/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/184007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12448"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le fonds de désendettement et de prévention à
 l'endettement
 
 Etat au
-1er janvier 2018
+1er janvier 2020
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide au désendettement et à la prévention de l'endettement, du
@@ -37,9 +37,9 @@ arrête:
 Article premier2) 1Le prêt de 1.500.000 francs accordé par l'Etat au fonds de
 désendettement et de prévention à l'endettement, au titre de capital de
 dotation, porte intérêt à 0% l'an, pendant une période transitoire de trois ans.
-2
+La période transitoire est prorogée jusqu’au 31 décembre 2020.
 
-La période transitoire est prorogée jusqu’au 31 décembre 2019.
+2
 
 Art. 23) Les nouveaux prêts accordés par la fondation pendant cette période
 ne portent pas d'intérêt.
@@ -57,27 +57,16 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 Le Département de l'économie et de l'action sociale est chargé de l'application
 du présent arrêté qui sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
-o
-
-FO 2012 N 10
-1)
-RSN 831.3
-2)
-er
-Teneur selon A du 11 janvier 2016 (FO 2016 N° 2) avec effet rétroactif au 1 janvier 2015, A
-du 30 novembre 2016 (FO 2016 N° 48) avec effet immédiat et A du 13 décembre 2017 (FO
-er
-2017 N° 50) avec effet au 1 janvier 2018
-3)
-er
-Teneur selon A du 11 janvier 2016 (FO 2016 N° 2) avec effet rétroactif au 1 janvier 2015, A
-du 30 novembre 2016 (FO 2016 N° 48) avec effet immédiat et A du 13 décembre 2017 (FO
-er
-2017 N° 50) avec effet au 1 janvier 2018
-4)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+FO 2012 No 10
+1) RSN 831.3
+2) Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet immédiat, A du 13
+décembre 2017 (FO 2017 N° 50) avec effet au 1 er janvier 2018 et A du 17 février 2020 (FO
+2020 N° 8) avec effet rétroactif au 1er janvier 2020
+3) Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet immédiat et A du 13
+décembre 2017 (FO 2017 N° 50) avec effet au 1 er janvier 2018 et A du 17 février 2020 (FO
+2020 N° 8) avec effet rétroactif au 1er janvier 2020
+4) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
 
 1
