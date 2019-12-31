@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 833.11
 
 (MVV)
-vom 10. November 1993 (Stand am 1. Januar 2019)
+vom 10. November 1993 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -956,7 +956,7 @@ Art. 28a
 
 Prämie für Leistungen bei Krankheit
 
-1 Die monatliche Prämie für Leistungen bei Krankheit beträgt 346 Franken.74
+1 Die monatliche Prämie für Leistungen bei Krankheit beträgt 349 Franken.74
 2 Bei beruflich Versicherten, deren Lohn in einer der folgenden Bandbreiten liegt,
 
 wird die Prämie wie folgt reduziert:
@@ -986,7 +986,7 @@ Prämie für Leistungen bei Unfall der bei der freiwilligen
 Grundversicherung Versicherten
 
 Der als Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung
-Versicherten (freiwillig Versicherte) vorgesehene Zuschlag zur Prämie für Leistungen bei Krankheit beträgt 30 Franken pro Monat.
+Versicherten (freiwillig Versicherte) vorgesehene Zuschlag zur Prämie für Leistungen bei Krankheit beträgt 35 Franken pro Monat.
 Art. 28c
 
 Prämienerhebung bei beruflich Versicherten
@@ -1003,11 +1003,11 @@ Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
 Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6345).
-Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4145).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3419).
 SR 172.220.111.3
-Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4145).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3419).
 
 15
 
