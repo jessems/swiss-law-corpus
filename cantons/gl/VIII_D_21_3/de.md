@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/21/3"
 title: "Verordnung über die Prämienverbilligung"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/3/versions/1921/show_as_json"
+version: "2020-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/3/versions/2130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7037"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Prämienverbilligung
 
 (Prämienverbilligungsverordnung; PVV)
 
-Vom 21.12.2016 (Stand 01.01.2017)
+Vom 21.12.2016 (Stand 01.01.2020)
 
 Der Landrat,
 
@@ -52,10 +52,7 @@ erlässt:
 
 ###### Art. 4 Grenzbeträge
 
-<sup>1</sup> Die Grenzbeträge im Sinne von Artikel 16 Absatz 3 EG KVG betragen:
-
-- a. für Alleinstehende:
-- b. für Ehepaare und Personen in eheähnlicher Gemeinschaft:
+<sup>1</sup> Der Grenzbetrag im Sinne von Artikel 16 Absatz 3 EG KVG beträgt 85 000 Franken. \*
 
 SBE 2017 01
 
@@ -64,11 +61,17 @@ SBE 2017 01
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.12.2016 | 01.01.2017 | Erlass | Erstfassung | SBE 2017 01 |
+| 06.11.2019 | 01.01.2020 | Art. 4 Abs. 1 | geändert | SBE 2019 34 |
+| 06.11.2019 | 01.01.2020 | Art. 4 Abs. 1, a. | aufgehoben | SBE 2019 34 |
+| 06.11.2019 | 01.01.2020 | Art. 4 Abs. 1, b. | aufgehoben | SBE 2019 34 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2016 | 01.01.2017 | Erstfassung | SBE 2017 01 |
+| Art. 4 Abs. 1 | 06.11.2019 | 01.01.2020 | geändert | SBE 2019 34 |
+| Art. 4 Abs. 1, a. | 06.11.2019 | 01.01.2020 | aufgehoben | SBE 2019 34 |
+| Art. 4 Abs. 1, b. | 06.11.2019 | 01.01.2020 | aufgehoben | SBE 2019 34 |
 
 [^1]: VIII D/21/1
