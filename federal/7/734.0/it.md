@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/19/259_252_257"
 title: "Legge federale del 24 giugno 1902 concernente gli impianti elettrici a corrente forte e a corrente debole (Legge sugli impianti elettrici, LIE)"
 short: "LIE"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20190601-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e a corrente debole
 734.0
 
 (Legge sugli impianti elettrici, LIE)1
-del 24 giugno 1902 (Stato 1° giugno 2019)
+del 24 giugno 1902 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 81, 87, 89 e 91 capoverso 1 della Costituzione federale2;3
@@ -90,7 +90,7 @@ la costruzione e il mantenimento di ferrovie elettriche;
 d.8
 
 la protezione del traffico delle telecomunicazioni e della radiodiffusione
-(art. 37 della legge del 21 giugno 19919 sulle telecomunicazioni) dalle perturbazioni elettromagnetiche.
+(art. 37 della L del 21 giu. 19919 sulle telecomunicazioni) dalle perturbazioni elettromagnetiche.
 
 3 Nel compilare ed eseguire le dette prescrizioni, il Consiglio federale avrà riguardo
 
@@ -936,9 +936,6 @@ un’altra, agli esercenti le due parti, in solido fra loro.
 
 ha diritto di regresso contro l’esercente la parte dell’impianto dove si è prodotta la
 causa del danno.
-Art. 29
-Le indennità per danni derivanti da un incendio causato dall’esercizio di un impianto
-elettrico, sono regolate dalle disposizioni del Codice federale delle obbligazioni81.
 
 79
 80
@@ -956,6 +953,9 @@ L sugli impianti elettrici
 
 734.0
 
+Art. 29
+Le indennità per danni derivanti da un incendio causato dall’esercizio di un impianto
+elettrico, sono regolate dalle disposizioni del Codice delle obbligazioni81.
 Art. 30
 Se nascono dei danni dall’incontro di varie linee elettriche, le imprese ne sono
 responsabili in solido. Il danno si ripartisce in parti eguali fra le varie imprese interessate, eccetto che non sia provato che la colpa è imputabile a una o all’altra di
@@ -979,20 +979,16 @@ dell’infortunio il Governo cantonale, affinché ne dia comunicazione al DATEC.
 Art. 33
 L’eccezione di forza maggiore nel senso della presente legge, non potrà essere invocata nel caso di danni che si sarebbero potuti evitare facendo uso di congegni rispondenti alle prescrizioni da emanarsi in conformità dell’articolo 3 della presente
 legge.
-Art. 34
-1 I gestori degl’impianti elettrici sono responsabili di tutte le persone di cui si servo-
-
-no per l’esercizio di essi impianti.
-2 I gestori responsabili d’impianti elettrici hanno diritto di regresso contro queste
-
-persone, quando il danno sia ad esse imputabile.
 
 81
+
 82
 83
 
 [RU 5 577, 11 490, 24 718 art. 103 cpv. 1. RU 27 377 disp. trans., 53 189 in fine, art. 18
-disp. fin. e trans. tit. XXIV–XXXIII]. Ora: dalle disposizioni del CO (RS 220).
+disp. fin. e trans. tit. XXIV–XXXIII]. Ora: dalle disposizioni del CO (RS 220). Nuova
+espr. giusta l’all. n. 11 alla LF del 25 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211). Di detta mod. é tenuto
+conto in tutto il presente testo.
 [RU 3 241. CS 8 3 art. 95 cpv. 1]. Ancorchè le disp. cit. non siano state riprese nella legislazione federale, il presente articolo è sempre applicato.
 Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
@@ -1003,6 +999,11 @@ Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la se
 
 Impianti elettrici
 
+Art. 34
+1 I gestori degl’impianti elettrici sono responsabili di tutte le persone di cui si servono per l’esercizio di essi impianti.
+2 I gestori responsabili d’impianti elettrici hanno diritto di regresso contro queste
+
+persone, quando il danno sia ad esse imputabile.
 Art. 35
 Se può esser provato che l’ucciso o il ferito, o la persona lesa nella sua proprietà, si
 erano posti a contatto coll’impianto elettrico commettendo un atto illecito o violando
@@ -1011,9 +1012,9 @@ potrà domandare il risarcimento dei danni nel senso degli articoli 27 e 28 dell
 presente legge, nemmeno nel caso che l’infortunio sia avvenuto senza colpa del
 danneggiato.
 Art. 36
-1 Per la determinazione delle indennità fanno regola le disposizioni del Codice fede-
+1 Per la determinazione delle indennità fanno regola le disposizioni del Codice delle
 
-rale delle obbligazioni84.
+obbligazioni84.
 2 Nel caso di danni cagionati a persone l’indennità pel mantenimento o il guadagno
 
 futuro è fissata dal tribunale sotto forma di un capitale o d’una rendita annua.
@@ -1022,61 +1023,57 @@ futuro è fissata dal tribunale sotto forma di un capitale o d’una rendita ann
 apprezzate al momento in cui è pronunziata la sentenza, il giudice può eccezionalmente riservare una revisione ulteriore del giudicato, tanto pel caso di morte o d’un
 peggioramento, quanto pel caso d’un miglioramento nello stato del ferito. Le domande in proposito devono essere presentate, al più tardi, entro un anno dalla data
 della sentenza.
-Art. 37
-Le domande per risarcimento di danni menzionate nella presente legge si prescrivono in due anni dal giorno in cui è avvenuto il danno. Per l’interruzione della prescrizione fanno regola le disposizioni del Codice federale delle obbligazioni85.
+Art. 3785
+Le domande per risarcimento di danni menzionate nella presente legge si prescrivono secondo le disposizioni del Codice delle obbligazioni86 sugli atti illeciti.
 Art. 38
 Nelle cause concernenti simili domande d’indennità il tribunale pronunzia sui fatti,
 dopo averne verificata l’esattezza, e sull’importo dell’indennità, apprezzando liberamente l’insieme della causa, senza esser vincolato dalle norme delle leggi di procedura in materia di prove.
-Art. 39
-I regolamenti, le pubblicazioni o gli accordi speciali, con cui venisse esclusa o limitata in anticipazione la responsabilità secondo le disposizioni della presente legge,
-non hanno forza giuridica.
 
 84
 85
+86
 
 18
 
 Ora: le disposizioni del CO (RS 220).
-Ora: le disposizioni del CO (RS 220).
+Nuovo testo giusta l’all. n. 11 alla LF del 25 giu. 2018 (Revisione della disciplina della
+prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+RS 220
 
 L sugli impianti elettrici
 
 734.0
 
-Art. 4086
+Art. 39
+I regolamenti, le pubblicazioni o gli accordi speciali, con cui venisse esclusa o limitata in anticipazione la responsabilità secondo le disposizioni della presente legge,
+non hanno forza giuridica.
+Art. 4087
 Art. 41
 Le disposizioni concernenti la responsabilità, contenute nel capitolo V, non sono
 applicabili agl’impianti domestici.
 
 VI. Espropriazione
-Art. 4287
-Art. 4388
+Art. 4288
+Art. 4389
 1 All’impresa che domanda un’approvazione dei piani spetta il diritto di espropria-
 
 zione.
 2 Il DATEC può accordare il diritto di espropriazione agli utenti d’energia elettrica.
 
-Art. 4489
+Art. 4490
 Il diritto di espropriazione può essere fatto valere, nel singolo caso, per la costruzione e la modifica di installazioni per il trasporto e la distribuzione di energia
 elettrica, nonché degli impianti a corrente debole necessari per il loro esercizio.
-Art. 4590
+Art. 4591
 1 Dopo la conclusione della procedura d’approvazione dei piani è eseguita, se neces-
 
-sario, la procedura di stima davanti alla Commissione federale di stima (Commissione di stima) secondo le disposizioni della LEspr91. Vengono discusse soltanto le
-pretese annunciate.
-2 L’autorità competente per l’approvazione dei piani trasmette al presidente della
+sario, la procedura di stima davanti alla Commissione federale di stima (Commis-
 
-Commissione di stima i piani approvati, il piano di espropriazione, la tabella dei
-fondi di cui si chiede l’espropriazione e le pretese annunciate.
-
-86
 87
-
 88
 
 89
-90
 
+90
 91
 
 Abrogato dall’art. 128 della LF del 13 giu. 1911 sull’assicurazione contro le malattie, con
@@ -1090,7 +1087,6 @@ Nuovo testo giusta il n. 3 dell’all. alla L del 23 mar. 2007 sull’approvvigi
 elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
 Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
-RS 711
 
 19
 
@@ -1098,41 +1094,43 @@ RS 711
 
 Impianti elettrici
 
+sione di stima) secondo le disposizioni della LEspr92. Vengono discusse soltanto le
+pretese annunciate.
+2 L’autorità competente per l’approvazione dei piani trasmette al presidente della
+
+Commissione di stima i piani approvati, il piano di espropriazione, la tabella dei
+fondi di cui si chiede l’espropriazione e le pretese annunciate.
 3 Il presidente della Commissione di stima può, sulla base di una decisione esecutiva
 
 d’approvazione dei piani, autorizzare l’immissione in possesso anticipata. Si presume che, senza l’immissione in possesso anticipata, l’espropriante subirebbe un
 significativo pregiudizio. Per il rimanente si applica l’articolo 76 LEspr.
-Art. 46 a 5092
-Art. 51 e 5293
-Art. 5394
-Art. 53bis 95
-Art. 5496
+Art. 46 a 5093
+Art. 51 e 5294
+Art. 5395
+Art. 53bis 96
+Art. 5497
 
 VII. Disposizioni penali
-Art. 5597
-1 È punito con la multa sino a 100 000 franchi, sempre che il Codice penale98 non
+Art. 5598
+1 È punito con la multa sino a 100 000 franchi, sempre che il Codice penale99 non
 
 commini una pena più severa, chiunque intenzionalmente:
-a.99 in qualità di gestore dell’impianto costruisce o modifica, o fa costruire o modificare, un impianto elettrico senza aver prima ottenuto la necessaria approvazione dei piani ai sensi dell’articolo 16;
-b.
 
 92
-
 93
-94
 
+94
 95
 
 96
+
 97
 98
 99
 
 20
 
-attiva o fa attivare arbitrariamente impianti elettrici la cui tensione, per ordine della competente istanza di controllo, è stata disinserita a causa di difetti
-pericolosi.
-
+RS 711
 Abrogati dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF
 1998 2029).
@@ -1150,43 +1148,43 @@ Abrogato dall’art. 121 lett. f della LF del 20 giu. 1930 sull’espropriazione
 Nuovo testo giusta il n. 3 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
 RS 311.0
-Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
-delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 
 L sugli impianti elettrici
 
 734.0
 
-2 Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.100
+a.100 in qualità di gestore dell’impianto costruisce o modifica, o fa costruire o modificare, un impianto elettrico senza aver prima ottenuto la necessaria approvazione dei piani ai sensi dell’articolo 16;
+b.
+
+attiva o fa attivare arbitrariamente impianti elettrici la cui tensione, per ordine della competente istanza di controllo, è stata disinserita a causa di difetti
+pericolosi.
+
+2 Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.101
 2bis Se la multa applicabile non supera i 20 000 franchi e se la determinazione delle
-persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974101 sul
+persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974102 sul
 diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati
 all’entità della pena, l’autorità può prescindere da un procedimento contro dette
 persone e, in loro vece, condannare al pagamento della multa l’impresa commerciale
-(art. 7 DPA).102
+(art. 7 DPA).103
 3 Il Consiglio federale può comminare le medesime pene per le infrazioni alle prescrizioni d’esecuzione che, per determinate attività, prevedono l’obbligo dell’autorizzazione.
 
-Art. 56103
+Art. 56104
 1 Chiunque, nonostante diffida con comminatoria della pena prevista nel presente
 
 articolo, disattende una norma della presente legge o di una pertinente ordinanza o
 una decisione ufficiale presa in virtù di norme siffatte, è punito con una multa disciplinare fino a 5000 franchi.
 2 Rimane riservato il rinvio a giudizio in virtù degli articoli 285 o 286 del Codice
 
-penale svizzero104.
-Art. 57105
-1 La legge federale del 24 marzo 1974106 sul diritto penale amministrativo è applica-
+penale svizzero105.
+Art. 57106
+1 La legge federale del 24 marzo 1974107 sul diritto penale amministrativo è applica-
 
 bile. L’autorità amministrativa incaricata del procedimento e del giudizio in virtù di
 quella legge è, riservati i capoversi 2 e 3, l’UFE.
 2 Il DATEC può affidare l’inchiesta e, per gradi, anche il giudizio delle infrazioni
 
-all’Ispettorato.107
-3 Se nella costruzione o nell’esercizio di ferrovie o di altre imprese di trasporto pub-
+all’Ispettorato.108
 
-bliche concessionarie, è commessa, a tenore dell’articolo 55 o 56, un’infrazione che
-ricade nell’ambito delle competenze dell’autorità di vigilanza delle ferrovie, il procedimento penale è introdotto su denuncia di questa autorità. La competenza a procedere e la procedura si determinano secondo l’articolo 88 capoverso 4 della legge
-federale del 20 dicembre 1957108 sulle ferrovie.
 100
 101
 102
@@ -1196,8 +1194,8 @@ federale del 20 dicembre 1957108 sulle ferrovie.
 106
 107
 
-108
-
+Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
 delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 RS 313.0
@@ -1207,9 +1205,6 @@ Nuovo testo giusta il n. 12 dell’all. alla LF del 22 mar. 1974 sul diritto pen
 RS 311.0
 Nuovo testo giusta il n. 12 dell’all. alla LF del 22 mar. 1974 sul diritto penale amministrativo, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 RS 313.0
-Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071; FF 1998 2029).
-RS 742.101
 
 21
 
@@ -1217,25 +1212,26 @@ RS 742.101
 
 Impianti elettrici
 
-Art. 58 e 59109
-Art. 60110
+3 Se nella costruzione o nell’esercizio di ferrovie o di altre imprese di trasporto pub-
+
+bliche concessionarie, è commessa, a tenore dell’articolo 55 o 56, un’infrazione che
+ricade nell’ambito delle competenze dell’autorità di vigilanza delle ferrovie, il procedimento penale è introdotto su denuncia di questa autorità. La competenza a procedere e la procedura si determinano secondo l’articolo 88 capoverso 4 della legge
+federale del 20 dicembre 1957109 sulle ferrovie.
+Art. 58 e 59110
+Art. 60111
 
 VIII. Disposizioni finali
 Art. 61
-La legge federale del 26 giugno 1889111 sull’impianto di linee telegrafiche e telefoniche e l’articolo 66 del Codice penale federale del 4 febbraio 1853112, sono abrogati.
-Art. 62113
-Art. 63114
+La legge federale del 26 giugno 1889112 sull’impianto di linee telegrafiche e telefoniche e l’articolo 66 del Codice penale federale del 4 febbraio 1853113, sono abrogati.
+Art. 62114
+Art. 63115
 1 Le domande pendenti al momento dell’entrata in vigore della modifica del 18 giu-
 
 gno 1999 della presente legge sono giudicate secondo il nuovo diritto. Nel caso di
 espropriazioni va attuata la procedura d’opposizione eventualmente omessa.
 2 Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-Art. 64115
-L’articolo 15c non si applica alle domande di approvazione dei piani depositate
-prima dell’entrata in vigore della modifica del 15 dicembre 2017.
-Data dell’entrata in vigore:116 1° febbraio 1903
-art. 19: 17 ottobre 1902
+108
 
 109
 110
@@ -1243,12 +1239,13 @@ art. 19: 17 ottobre 1902
 112
 113
 114
-
 115
-116
 
 22
 
+Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071; FF 1998 2029).
+RS 742.101
 Abrogati (art. 398 cpv. 2 lett. e CP – CS 3 187). Vedi ora l’art. 146 CP (RS 311.0).
 Abrogato dal n. 12 dell’all. alla LF del 22 mar. 1974 sul diritto penale amministrativo,
 con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
@@ -1260,6 +1257,27 @@ diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Introdotto dal n. 8 I della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
+
+L sugli impianti elettrici
+
+734.0
+
+Art. 64116
+L’articolo 15c non si applica alle domande di approvazione dei piani depositate
+prima dell’entrata in vigore della modifica del 15 dicembre 2017.
+Data dell’entrata in vigore:117 1° febbraio 1903
+art. 19: 17 ottobre 1902
+
+116
+
 Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
 reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-DCF del 17 ott. 1902.
+117 DCF del 17 ott. 1902.
+
+23
+
+734.0
+
+24
+
+Impianti elettrici

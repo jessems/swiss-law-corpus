@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/19/259_252_257"
 title: "Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen Schwach- und Starkstromanlagen (Elektrizitätsgesetz, EleG)"
 short: "EleG"
 lang: "de"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20190601/de/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20190601-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ betreffend die elektrischen Schwachund Starkstromanlagen
 734.0
 
 (Elektrizitätsgesetz, EleG)1
-vom 24. Juni 1902 (Stand am 1. Juni 2019)
+vom 24. Juni 1902 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 81, 87, 89 und 91 Absatz 1 der Bundesverfassung2,3
@@ -902,9 +902,6 @@ wird, die Inhaber des einen und des andern Teiles solidarisch.
 
 belangt, so hat er das Rückgriffsrecht auf den Inhaber des Teiles der Anlage, welcher
 den Schaden verursacht hat.
-Art. 29
-In Fällen von Sachbeschädigung infolge eines durch den Betrieb einer elektrischen
-Anlage verursachten Brandes gelten die Bestimmungen des Obligationenrechtes73.
 
 71
 72
@@ -921,6 +918,9 @@ Krankenversicherungsgesetzes [BS 8 281] und Art. 44 Abs. 2 des Unfallversicherun
 
 Elektrische Anlagen
 
+Art. 29
+In Fällen von Sachbeschädigung infolge eines durch den Betrieb einer elektrischen
+Anlage verursachten Brandes gelten die Bestimmungen des Obligationenrechtes73.
 Art. 30
 Wenn Schädigungen zufolge des Zusammentreffens von verschiedenen elektrischen
 Leitungen entstehen, so haben die beteiligten Unternehmungen den Schaden gegenüber dem Geschädigten unter Solidarhaft zu tragen; unter sich, soweit nicht das Verschulden der einen Anlage nachgewiesen werden kann oder anderweitige Verständigungen getroffen werden, zu gleichen Teilen. Solche Verständigungen können auch
@@ -943,13 +943,7 @@ Art. 33
 Die Einrede der höhern Gewalt im Sinne dieses Gesetzes kann nicht geltend gemacht
 werden bei Schädigungen, die durch Einrichtungen, welche den gemäss Artikel 3 zu
 erlassenden Vorschriften entsprechen, hätten abgewendet werden können.
-Art. 34
-1 Die Betriebsinhaber der elektrischen Anlagen haften für alle Personen, deren sie
 
-sich zum Betrieb der elektrischen Anlagen bedienen.
-2 Das Rückgriffsrecht auf diese Personen bleibt im Falle deren Verschuldens den
-
-haftpflichtigen Betriebsinhabern elektrischer Anlagen vorbehalten.
 73
 74
 
@@ -970,6 +964,13 @@ Elektrizitätsgesetz
 
 734.0
 
+Art. 34
+1 Die Betriebsinhaber der elektrischen Anlagen haften für alle Personen, deren sie
+
+sich zum Betrieb der elektrischen Anlagen bedienen.
+2 Das Rückgriffsrecht auf diese Personen bleibt im Falle deren Verschuldens den
+
+haftpflichtigen Betriebsinhabern elektrischer Anlagen vorbehalten.
 Art. 35
 Wenn nachgewiesen werden kann, dass der Getötete oder Verletzte oder der an seinem Eigentum Geschädigte sich durch eine widerrechtliche Handlung oder mit wissentlicher Übertretung von bekannt gegebenen Schutzvorschriften, Warnungen
 u. dgl. mit der elektrischen Anlage in Berührung gebracht hat, so kann kein Schadenersatz im Sinne der Artikel 27 und 28 dieses Gesetzes gefordert werden, selbst wenn
@@ -991,23 +992,23 @@ Fall des nachfolgenden Todes oder einer Verschlimmerung als auch im Falle einer
 Verbesserung des Gesundheitszustandes des Verletzten eine spätere Berichtigung
 des Urteils vorbehalten. Ein bezügliches Begehren muss längstens innert Jahresfrist
 nach Ausfällung des Urteils gestellt werden.
-Art. 37
-Die in diesem Gesetze erwähnten Schadenersatzansprüche für Personen und Sachen
-verjähren in zwei Jahren von dem Tage an, an welchem die Schädigung stattgefunden hat. Für die Unterbrechung der Verjährung gelten die Bestimmungen des Obligationenrechtes77.
+Art. 3777
+Die in diesem Gesetz erwähnten Schadenersatzansprüche für Personen und Sachen
+verjähren nach den Bestimmungen des Obligationenrechts78 über die unerlaubten
+Handlungen.
 Art. 38
 Bei Streitigkeiten über solche Schadenersatzansprüche haben die Gerichte über die
 Wahrheit der tatsächlichen Behauptungen und über die Höhe des Schadenersatzes
 nach freier Würdigung des gesamten Inhaltes der Verhandlungen zu entscheiden,
 ohne an die Beweisgrundsätze der einschlagenden Prozessgesetze gebunden zu sein.
-Art. 39
-Reglemente, Publikationen oder spezielle Vereinbarungen, durch welche die Haftpflicht nach den Bestimmungen dieses Gesetzes zum voraus wegbedungen oder
-beschränkt wird, haben keine rechtliche Wirkung.
 
 76
 77
+78
 
 Heute: die Bestimmungen des OR (SR 220).
-Heute: die Bestimmungen des OR (SR 220).
+Fassung gemäss Anhang Ziff. 11 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+SR 220
 
 17
 
@@ -1015,39 +1016,34 @@ Heute: die Bestimmungen des OR (SR 220).
 
 Elektrische Anlagen
 
-Art. 4078
+Art. 39
+Reglemente, Publikationen oder spezielle Vereinbarungen, durch welche die Haftpflicht nach den Bestimmungen dieses Gesetzes zum voraus wegbedungen oder
+beschränkt wird, haben keine rechtliche Wirkung.
+Art. 4079
 Art. 41
 Die Haftpflichtbestimmungen des Abschnitts V finden keine Anwendung auf elektrische Hausinstallationen.
 
-VI. Enteignung79
-Art. 4280
-Art. 4381
+VI. Enteignung80
+Art. 4281
+Art. 4382
 1 Der Unternehmung, die um eine Plangenehmigung nachsucht, steht das Enteig-
 
 nungsrecht zu.
 2 Das UVEK kann den Bezügern von elektrischer Energie das Enteignungsrecht
 
 erteilen.
-Art. 4482
+Art. 4483
 Das Enteignungsrecht kann für die Erstellung und Änderung von Einrichtungen zur
 Fortleitung und Verteilung elektrischer Energie und der für deren Betrieb notwendigen Schwachstromanlagen im Einzelfall geltend gemacht werden.
-Art. 4583
-1 Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das
 
-Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG84 durchgeführt. Es werden nur
-angemeldete Forderungen behandelt.
-
-78
 79
-
 80
 
 81
 
 82
-83
 
-84
+83
 
 18
 
@@ -1064,15 +1060,16 @@ Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Fassung gemäss Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007, in
 Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
-Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
-BBl 1998 2591).
-SR 711
 
 Elektrizitätsgesetz
 
 734.0
 
+Art. 4584
+1 Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das
+
+Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG85 durchgeführt. Es werden nur
+angemeldete Forderungen behandelt.
 2 Die Genehmigungsbehörde übermittelt dem Präsidenten der Schätzungskommis-
 
 sion die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die
@@ -1082,31 +1079,28 @@ angemeldeten Forderungen.
 Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird
 vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende
 Nachteile entstünden. Im Übrigen gilt Artikel 76 EntG.
-Art. 46–5085
-Art. 51–5286
-Art. 5387
-Art. 53bis 88
-Art. 5489
+Art. 46–5086
+Art. 51–5287
+Art. 5388
+Art. 53bis 89
+Art. 5490
 
-VII. Strafbestimmungen
-Art. 5590
-1 Mit Busse bis zu 100 000 Franken wird bestraft, sofern nicht nach dem Straf-
-
-gesetzbuch91 eine schwerere Strafe verwirkt ist, wer vorsätzlich:
-a.92 als Betriebsinhaber eine elektrische Anlage ohne die nach Artikel 16 erforderliche Plangenehmigung erstellt, ändert oder sie erstellen oder ändern lässt;
+84
 
 85
-
 86
-87
 
+87
 88
 
 89
-90
-91
-92
 
+90
+
+Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
 Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
@@ -1119,11 +1113,6 @@ Eingefügt durch Art. 121 Bst. e des Enteignungsgesetzes vom 20. Juni 1930 (AS 4
 BBl 1926 II 1). Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000
 (AS 1999 3071; BBl 1998 2591).
 Aufgehoben durch Art. 121 Bst. f des Enteignungsgesetzes vom 20. Juni 1930, mit Wirkung seit 1. Jan. 1932 (AS 47 689; BBl 1926 II 1).
-Fassung gemäss Anhang Ziff. 1 des Stromversorgungsgesetzes vom 23. März 2007, in
-Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
-SR 311.0
-Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der
-Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
 
 19
 
@@ -1131,22 +1120,28 @@ Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
 
 Elektrische Anlagen
 
+VII. Strafbestimmungen
+Art. 5591
+1 Mit Busse bis zu 100 000 Franken wird bestraft, sofern nicht nach dem Straf-
+
+gesetzbuch92 eine schwerere Strafe verwirkt ist, wer vorsätzlich:
+a.93 als Betriebsinhaber eine elektrische Anlage ohne die nach Artikel 16 erforderliche Plangenehmigung erstellt, ändert oder sie erstellen oder ändern lässt;
 b.
 
 eine elektrische Anlage, die auf Weisung der zuständigen Kontrollstelle wegen gefährlicher Mängel spannungslos gemacht worden ist, eigenmächtig in
 Betrieb setzt oder setzen lässt.
 
-2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.93
-2bis Fällt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 197494 über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen,
+2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.94
+2bis Fällt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 197495 über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen,
 die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die
 Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den
-Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.95
+Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.96
 3 Der
 
 Bundesrat kann Widerhandlungen gegen Ausführungsvorschriften, durch
 welche bestimmte Tätigkeiten bewilligungspflichtig erklärt werden, mit den gleichen
 Strafen bedrohen.
-Art. 5696
+Art. 5697
 
 1 Wer trotz Mahnung und Hinweis auf die Strafdrohung dieses Artikels einer Vor-
 
@@ -1155,63 +1150,61 @@ einer solchen Vorschrift getroffenen amtlichen Verfügung nicht nachkommt, wird
 mit Ordnungsbusse bis zu 5000 Franken bestraft.
 2 Vorbehalten bleibt die Überweisung an den Strafrichter auf Grund von Artikel 285
 
-oder 286 des Strafgesetzbuches97.
-Art. 5798
-1 Das Bundesgesetz vom 22. März 197499 über das Verwaltungsstrafrecht findet
+oder 286 des Strafgesetzbuches98.
 
-Anwendung. Verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist unter Vorbehalt der Absätze 2 und 3 das BFE.
-2 Das UVEK kann die Untersuchung und in Abstufungen auch die Beurteilung von
-
-Widerhandlungen dem Inspektorat übertragen.100
-
+91
+92
 93
-
-Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der
-Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
 94
-SR 313.0
 95
-Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der
-Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
 96
-Fassung gemäss Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
 97
-SR 311.0
 98
-Fassung gemäss Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-99
-SR 313.0
-100 Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
-BBl 1998 2591).
 
 20
+
+Fassung gemäss Anhang Ziff. 1 des Stromversorgungsgesetzes vom 23. März 2007, in
+Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
+SR 311.0
+Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der
+Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der
+Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+SR 313.0
+Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der
+Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+Fassung gemäss Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+SR 311.0
 
 Elektrizitätsgesetz
 
 734.0
 
+Art. 5799
+1 Das Bundesgesetz vom 22. März 1974100 über das Verwaltungsstrafrecht findet
+
+Anwendung. Verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist unter Vorbehalt der Absätze 2 und 3 das BFE.
+2 Das UVEK kann die Untersuchung und in Abstufungen auch die Beurteilung von
+
+Widerhandlungen dem Inspektorat übertragen.101
 3 Wird beim Bau oder Betrieb von Eisenbahnen oder andern öffentlichen konzessio-
 
 nierten Transportunternehmen eine in den Aufsichtsbereich der Eisenbahnaufsichtsbehörde fallende Widerhandlung im Sinne von Artikel 55 oder 56 begangen, so wird
 die Strafverfolgung auf Anzeige dieser Behörde eingeleitet. Die Zuständigkeit zur
-Strafverfolgung und das Verfahren richten sich nach Artikel 88 Absatz 4 des Eisenbahngesetzes vom 20. Dezember 1957101.
-Art. 58–59102
-Art. 60103
+Strafverfolgung und das Verfahren richten sich nach Artikel 88 Absatz 4 des Eisenbahngesetzes vom 20. Dezember 1957102.
+Art. 58–59103
+Art. 60104
 
 VIII. Schlussbestimmungen
 Art. 61
-Das Bundesgesetz vom 26. Juni 1889104 betreffend die Erstellung von Telegraphenund Telephonlinien und der Artikel 66 des Bundesstrafrechtes der Schweizerischen
-Eidgenossenschaft vom 4. Februar 1853105 werden mit dem Inkrafttreten des gegenwärtigen Gesetzes aufgehoben.
-Art. 62106
-Art. 63107
-1 Gesuche, die bei Inkrafttreten der Änderung vom 18. Juni 1999 dieses Gesetzes
+Das Bundesgesetz vom 26. Juni 1889105 betreffend die Erstellung von Telegraphenund Telephonlinien und der Artikel 66 des Bundesstrafrechtes der Schweizerischen
+Eidgenossenschaft vom 4. Februar 1853106 werden mit dem Inkrafttreten des gegenwärtigen Gesetzes aufgehoben.
+Art. 62107
 
-hängig sind, werden nach neuem Verfahrensrecht beurteilt. Bei Enteignungen ist
-nötigenfalls das Einspracheverfahren nachzuholen.
-2 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
-
+99
+100
 101
+
 102
 103
 104
@@ -1219,6 +1212,11 @@ nötigenfalls das Einspracheverfahren nachzuholen.
 106
 107
 
+Fassung gemäss Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+SR 313.0
+Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
 SR 742.101
 Aufgehoben (Art. 398 Abs. 2 Bst. e StGB – BS 3 203). Siehe heute Art. 146 StGB
 (SR 311.0).
@@ -1228,9 +1226,6 @@ Aufgehoben durch Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwal
 Ziff. 3. AS 54 757 Art. 398 Abs. 2 Bst. a]
 Aufgehoben durch Ziff. II 30 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
-BBl 1998 2591).
 
 21
 
@@ -1238,15 +1233,25 @@ BBl 1998 2591).
 
 Elektrische Anlagen
 
-Art. 64108
+Art. 63108
+1 Gesuche, die bei Inkrafttreten der Änderung vom 18. Juni 1999 dieses Gesetzes
+
+hängig sind, werden nach neuem Verfahrensrecht beurteilt. Bei Enteignungen ist
+nötigenfalls das Einspracheverfahren nachzuholen.
+2 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
+
+Art. 64109
 Artikel 15c ist nicht anwendbar für Plangenehmigungsgesuche, die vor dem Inkrafttreten der Änderung vom 15. Dezember 2017 eingereicht wurden.
-Datum des Inkrafttretens:109 1. Februar 1903
+Datum des Inkrafttretens:110 1. Februar 1903
 Art. 19: 17. Oktober 1902
 
 108
 
-Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der
+Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+109 Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der
 Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-109 BRB vom 17. Okt. 1902
+110 BRB vom 17. Okt. 1902
 
 22

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/19/259_252_257"
 title: "Loi fédérale du 24 juin 1902 concernant les installations électriques à faible et à fort courant (Loi sur les installations électriques, LIE)"
 short: "LIE"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20190601-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et à fort courant
 734.0
 
 (Loi sur les installations électriques, LIE)1
-du 24 juin 1902 (Etat le 1er juin 2019)
+du 24 juin 1902 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse
 vu les art. 81, 87, 89 et 91, al. 1, de la Constitution2,3
@@ -924,13 +924,11 @@ dommageable est survenu, celui-ci pourra exercer un recours contre l’entrepren
 exploitant la subdivision où la cause du dommage s’est produite.
 Art. 29
 Les indemnités pour dommages provenant d’un incendie causé par l’exploitation
-d’une installation électrique sont réglées par les dispositions du code fédéral des
-obligations du 14 juin 188173.
+d’une installation électrique sont réglées par les dispositions du code des obligations73.
 Art. 30
 Lorsque des dommages se produisent par le contact de différentes lignes électriques,
 les entreprises en sont solidairement responsables. Le dommage se répartit par fractions égales entre les diverses entreprises intéressées, à moins que la faute de l’une
-d’entre elles ne puisse être établie, ou qu’elles n’aient conclu des conventions dérogeant au principe de la répartition par fractions égales. De telles conventions peuvent
-être stipulées d’avance.
+d’entre elles ne puisse être établie, ou qu’elles n’aient conclu des conventions déro-
 
 72
 
@@ -944,12 +942,16 @@ du 13 juin 1911 sur l’assurance-maladie [RS 8 283] et l’art. 44 al. 2 de la 
 1981 sur l’assurance-accidents (RS 832.20).
 [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2, 2 189 in fine,
 art. 18 disp. fin. et trans. tit. XXIV à XXXIII]. Actuellement: les dispositions du CO
-(RS 220).
+(RS 220). Nouvelle expression selon l’annexe ch. 11 de la LF du 15 juin 2018 (Révision
+du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343;
+FF 2014 221). Il a été tenu compte de cette mod. dans tout le texte.
 
 L sur les installations électriques
 
 734.0
 
+geant au principe de la répartition par fractions égales. De telles conventions peuvent
+être stipulées d’avance.
 Art. 31
 Lorsque des entreprises électriques se causent réciproquement un dommage, elles
 s’en répartissent la responsabilité dans une proportion juste et équitable, à moins
@@ -981,7 +983,6 @@ la personne tuée ou blessée, ou que la personne lésée dans sa propriété s�
 en contact avec l’installation électrique en commettant un acte délictueux ou illégal,
 ou en violant sciemment des prescriptions protectrices rendues publiques, avertissement, défense, etc., même si l’accident s’est produit sans la faute de la personne
 lésée.
-
 74
 75
 
@@ -997,9 +998,9 @@ FF 1998 2221).
 Installations électriques
 
 Art. 36
-1 Le montant des indemnités est réglé suivant les dispositions du code fédéral des
+1 Le montant des indemnités est réglé suivant les dispositions du code des obliga-
 
-obligations du 14 juin 188176.
+tions76.
 2 En cas de lésion corporelle, l’indemnité pour l’entretien ou le gain futur est fixée
 
 par le tribunal sous la forme d’un capital ou d’une rente annuelle.
@@ -1009,10 +1010,9 @@ où le jugement est rendu, le juge pourra exceptionnellement réserver une revis
 ultérieure de sa décision, aussi bien pour le cas de mort ou d’aggravation que pour le
 cas d’une amélioration de l’état du blessé. La demande de revision doit être faite
 dans l’année qui suit le jugement.
-Art. 37
-Les actions en dommages-intérêts sont prescrites dans les deux ans à partir du jour
-où le dommage a été causé. L’interruption de la prescription est réglée par le code
-fédéral des obligations du 14 juin 188177.
+Art. 3777
+L’action en réparation d’un dommage se prescrit conformément aux dispositions du
+code des obligations78 sur les actes illicites.
 Art. 38
 Dans toute action en indemnité de cette nature, le tribunal prononce sur les faits et
 sur le montant de l’indemnité, en appréciant librement l’ensemble de la cause, sans
@@ -1020,7 +1020,7 @@ sur le montant de l’indemnité, en appréciant librement l’ensemble de la ca
 Art. 39
 Sont sans valeur légale les règlements, publications ou conventions spéciales qui
 excluraient ou limiteraient d’avance la responsabilité telle qu’elle résulte des dispositions de la présente loi.
-Art. 4078
+Art. 4079
 Art. 41
 Les dispositions du chapitre V touchant la responsabilité ne sont pas applicables aux
 installations intérieures.
@@ -1028,11 +1028,14 @@ installations intérieures.
 76
 77
 78
+79
 
 18
 
 Actuellement: suivant les dispositions du CO (RS 220).
-Actuellement: par le CO (RS 220).
+Nouvelle teneur selon l’annexe ch. 11 de la LF du 15 juin 2018 (Révision du droit de la
+prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+RS 220
 Abrogé. Voir art. 128 de la LF du 13 juin 1911 sur l’assurance-maladie, avec effet au
 1er avril 1918 (RS 8 283).
 
@@ -1041,20 +1044,20 @@ L sur les installations électriques
 734.0
 
 VI. Expropriation
-Art. 4279
-Art. 4380
+Art. 4280
+Art. 4381
 1 L’entreprise qui sollicite l’approbation des plans dispose du droit d’expropriation.
 2 Le DETEC peut accorder ce droit aux preneurs d’énergie.
 
-Art. 4481
+Art. 4482
 Le droit d’expropriation peut être exercé le cas échéant pour la construction et la
 transformation d’installations de transport et de distribution d’énergie électrique et
 des installations à courant faible nécessaires à leur exploitation.
-Art. 4582
+Art. 4583
 1 Après clôture de la procédure d’approbation des plans, une procédure d’estimation
 
 est ouverte, au besoin, devant la commission d’estimation, conformément à la
-LEx83. Seules les prétentions qui ont été produites sont prises en considération.
+LEx84. Seules les prétentions qui ont été produites sont prises en considération.
 2 L’autorité chargée de l’approbation des plans transmet au président de la commis-
 
 sion d’estimation les plans approuvés, le plan d’expropriation, le tableau des droits
@@ -1064,18 +1067,18 @@ expropriés ainsi que les prétentions qui ont été produites.
 anticipé lorsque la décision d’approbation des plans est exécutoire. L’expropriant est
 présumé subir un préjudice sérieux s’il ne bénéficie pas de l’entrée en possession
 anticipée. Au surplus, l’art. 76 LEx est applicable.
-Art. 46 à 5084
-Art. 51 et 5285
+Art. 46 à 5085
+Art. 51 et 5286
 
-79
 80
-
 81
-82
 
+82
 83
+
 84
 85
+86
 
 Abrogé par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 3071).
@@ -1097,42 +1100,42 @@ Abrogés par l’art. 121 let. c de la LF du 20 juin 1930 sur l’expropriation,
 
 Installations électriques
 
-Art. 5386
-Art. 53bis 87
-Art. 5488
+Art. 5387
+Art. 53bis 88
+Art. 5489
 
 VII. Dispositions pénales
-Art. 5589
-1 Est puni d’une amende de 100 000 francs au plus, à moins que le code pénal90
+Art. 5590
+1 Est puni d’une amende de 100 000 francs au plus, à moins que le code pénal91
 
 prévoie une peine plus sévère, celui qui, intentionnellement:
-a.91 en tant qu’exploitant, construit ou modifie, ou fait construire ou modifier,
+a.92 en tant qu’exploitant, construit ou modifie, ou fait construire ou modifier,
 une installation électrique sans avoir fait approuver les plans conformément
 à l’art. 16;
 b.
 
 remet ou fait remettre en service de son propre chef une installation électrique qui, sur l’ordre de l’office de contrôle compétent, a été mise hors circuit pour cause de défectuosité dangereuse.
 
-2 La négligence est punie d’une amende de 20 000 francs au plus.92
+2 La négligence est punie d’une amende de 20 000 francs au plus.93
 2bis Lorsque l’amende entrant en considération ne dépasse pas 20 000 francs et que
 l’enquête impliquerait à l’égard des personnes punissables en vertu de l’art. 6 de la
-loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)93 des mesures
+loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)94 des mesures
 d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à
 poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) à leur place au
-paiement de l’amende.94
+paiement de l’amende.95
 
-86
 87
-
 88
+
 89
 90
 91
-
 92
 
 93
+
 94
+95
 
 20
 
@@ -1164,7 +1167,7 @@ L sur les installations électriques
 3 Le Conseil fédéral peut prévoir les mêmes peines pour les infractions aux disposi-
 
 tions d’exécution qui soumettent certaines activités à autorisation.
-Art. 5695
+Art. 5696
 1 Celui qui, en dépit d’un avertissement et bien qu’il ait été menacé de la peine pré-
 
 vue au présent article, ne se conforme pas à une disposition de la présente loi ou
@@ -1172,40 +1175,44 @@ d’une ordonnance d’exécution de cette loi ou à une décision officielle fo
 telle disposition sera puni d’une amende d’ordre de 5000 francs au plus.
 2 Le renvoi du contrevenant devant le juge pour infraction aux art. 285 ou 286 du
 
-code pénal suisse96 est réservé.
-Art. 5797
-1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif98 est applicable.
+code pénal suisse97 est réservé.
+Art. 5798
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif99 est applicable.
 L’OFEN est, sous réserve des al. 2 et 3, l’autorité administrative compétente pour
 poursuivre et juger.
 2 Le DETEC peut déléguer l’instruction uniquement ou l’instruction et le jugement à
-l’inspection.99
+l’inspection.100
 3 La poursuite d’infractions visées aux art. 55 ou 56, commises dans le domaine
 
 soumis à l’autorité de surveillance des chemins de fer, lors de la construction ou de
 l’exploitation de chemins de fer ou d’autres moyens de transport concessionnés, est
 ouverte sur plainte de ladite autorité. La compétence en matière de poursuite pénale
 de même que la procédure sont réglées par art. 88, al. 4, de la loi fédérale du 20
-décembre 1957 sur les chemins de fer100.
-Art. 58 et 59101
-Art. 60102
+décembre 1957 sur les chemins de fer101.
+Art. 58 et 59102
+Art. 60103
 
-95
-
-Nouvelle teneur selon l’annexe ch. 12 de la LF du 22 mars 1974 sur sur le droit pénal
-administratif, en vigueur depuis le 1er janv. 1975 (RO 54 781; FF 1971 I 1017).
 96
-RS 311.0
 97
+98
+99
+100
+
+101
+102
+103
+
 Nouvelle teneur selon l’annexe ch. 12 de la LF du 22 mars 1974 sur sur le droit pénal
 administratif, en vigueur depuis le 1er janv. 1975 (RO 54 781; FF 1971 I 1017).
-98
+RS 311.0
+Nouvelle teneur selon l’annexe ch. 12 de la LF du 22 mars 1974 sur sur le droit pénal
+administratif, en vigueur depuis le 1er janv. 1975 (RO 54 781; FF 1971 I 1017).
 RS 313.0
-99
 Nouvelle teneur selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
-100 RS 742.101
-101 Abrogés (art. 398 al. 2 let. e CP – RS 3 193). Voir actuellement l’art. 146 CP (RS 311.0).
-102 Abrogé par l’annexe ch. 12 de la LF du 22 mars 1974 sur sur le droit pénal administratif,
+RS 742.101
+Abrogés (art. 398 al. 2 let. e CP – RS 3 193). Voir actuellement l’art. 146 CP (RS 311.0).
+Abrogé par l’annexe ch. 12 de la LF du 22 mars 1974 sur sur le droit pénal administratif,
 avec effet au 1er janv. 1975 (RO 54 781; FF 1971 I 1017).
 
 21
@@ -1217,28 +1224,28 @@ Installations électriques
 VIII. Dispositions finales
 Art. 61
 La loi fédérale du 26 juin 1889 concernant l’établissement de lignes télégraphiques
-et téléphoniques103 et l’art. 66 du code pénal fédéral du 4 février 1853104 sont abrogés par l’entrée en vigueur de la présente loi.
-Art. 62105
-Art. 63106
+et téléphoniques104 et l’art. 66 du code pénal fédéral du 4 février 1853105 sont abrogés par l’entrée en vigueur de la présente loi.
+Art. 62106
+Art. 63107
 1 Les demandes d’approbation des plans en cours d’examen lors de l’entrée en
 
 vigueur de la modification du 18 juin 1999 de la présente loi sont régies par les nouvelles règles de procédure. En cas d’expropriation, la procédure d’opposition est au
 besoin mise en œuvre a posteriori.
 2 Les recours pendants sont régis par les anciennes règles de procédure.
 
-Art. 64107
+Art. 64108
 L’art. 15c n’est pas applicable aux demandes d’approbation des plans déposées
 avant l’entrée en vigueur de la modification du 15 décembre 2017.
-Date de l’entrée en vigueur:108 1er février 1903
+Date de l’entrée en vigueur:109 1er février 1903
 Art. 19: 17 octobre 1902
 
-103
 104
 105
 106
-
 107
+
 108
+109
 
 22
 
