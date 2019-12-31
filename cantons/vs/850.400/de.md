@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "de"
-version: "2016-12-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2167/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2694/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend verschiedene Einrichtungen für die Jugend
 
 (VJ)
 
-vom 09.05.2001 (Stand 15.12.2016)
+vom 09.05.2001 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -938,7 +938,7 @@ verordnet:
 
 ###### Art. 93a \* Beitrag an die Betriebskosten der sozialpädagogischen Einrichtungen anerkannt nur durch den Kanton
 
-<sup>1</sup> Der Staat beteiligt sich monatlich an den Betriebskosten mittels einer Tagespauschale pro Kind. Dieser Betrag wird durch einen Beschluss des Staatsrates, welcher im Amtsblatt veröffentlicht wird, festgelegt.
+<sup>1</sup> Der Staat beteiligt sich an den anerkannten Betriebskosten. Die Subventionierung stützt sich auf die Anzahl Tage der platzierten und im Wallis wohnhaften Kinder. Diese Betriebssubvention kann nicht 100 Prozent der Kosten der anerkannten Leistungen überschreiten. \*
 
 <sup>2</sup> Die Platzierungskosten, welche einem Beherbergungsbeitrag und dem persönlichen Budget entsprechen, werden in erster Linie durch das Kind oder seine Eltern getragen und erst subsidiär durch die verantwortliche Körperschaft gemäss den kantonalen Bestimmungen über die Eingliederung und die Sozialhilfe übernommen.
 
@@ -1320,6 +1320,7 @@ CSW BO/Abl. 20/2001
 | 02.11.2016 | 15.12.2016 | Art. 34 Abs. 1, k) | geändert | BO/Abl. 46/2016 |
 | 02.11.2016 | 15.12.2016 | Art. 45 Abs. 6 | eingefügt | BO/Abl. 46/2016 |
 | 02.11.2016 | 15.12.2016 | Art. 45 Abs. 7 | eingefügt | BO/Abl. 46/2016 |
+| 21.08.2020 | 01.01.2020 | Art. 93a Abs. 1 | geändert | RO/AGS 2020-060 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1391,6 +1392,7 @@ CSW BO/Abl. 20/2001
 | Art. 93 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | BO/Abl. 48/2012 |
 | Art. 93 Abs. 2 | 14.01.2015 | 01.01.2015 | aufgehoben | BO/Abl. 4/2015 |
 | Art. 93a | 14.01.2015 | 01.01.2015 | eingefügt | BO/Abl. 4/2015 |
+| Art. 93a Abs. 1 | 21.08.2020 | 01.01.2020 | geändert | RO/AGS 2020-060 |
 | Art. 95 | 14.01.2015 | 01.01.2015 | Titel geändert | BO/Abl. 4/2015 |
 | Titel 9.7 | 21.12.2011 | 01.01.2012 | eingefügt | BO/Abl. 52/2011 |
 | Art. 98a | 21.11.2012 | 01.01.2013 | eingefügt | BO/Abl. 48/2012 |

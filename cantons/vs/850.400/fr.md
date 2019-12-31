@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "fr"
-version: "2016-12-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2167/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2694/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur les différentes structures en faveur de la jeunesse
 
 (OJe)
 
-du 09.05.2001 (état 15.12.2016)
+du 09.05.2001 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -938,7 +938,7 @@ ordonne:
 
 ###### Art. 93a \* Contribution aux frais d'exploitation des institutions d'éducation spécialisée reconnues uniquement par le canton
 
-<sup>1</sup> L'Etat prend en charge mensuellement les frais d'exploitation par un montant forfaitaire à la journée par enfant. Ce montant est fixé par un arrêté du Conseil d'Etat publié dans le Bulletin officiel.
+<sup>1</sup> L’Etat participe aux frais d’exploitation sur la base des charges d’exploitation reconnues du nombre de journées concernant les enfants placés qui sont domiciliés en Valais. Cette subvention ne peut cependant pas excéder 100 pour cent du coût des prestations reconnues. \*
 
 <sup>2</sup> Les frais de placement correspondant à une participation aux frais d'hébergement ainsi qu'au budget personnel sont supportés en premier lieu par l'enfant ou ses parents, subsidiairement par les corporations responsables selon les dispositions cantonales réglant l'intégration et l'aide sociale.
 
@@ -1320,6 +1320,7 @@ RCV BO/Abl. 20/2001
 | 02.11.2016 | 15.12.2016 | Art. 34 al. 1, k) | modifié | BO/Abl. 46/2016 |
 | 02.11.2016 | 15.12.2016 | Art. 45 al. 6 | introduit | BO/Abl. 46/2016 |
 | 02.11.2016 | 15.12.2016 | Art. 45 al. 7 | introduit | BO/Abl. 46/2016 |
+| 21.08.2020 | 01.01.2020 | Art. 93a al. 1 | modifié | RO/AGS 2020-060 |
 
 # Tableau des modifications par disposition
 
@@ -1391,6 +1392,7 @@ RCV BO/Abl. 20/2001
 | Art. 93 al. 1 | 21.11.2012 | 01.01.2013 | modifié | BO/Abl. 48/2012 |
 | Art. 93 al. 2 | 14.01.2015 | 01.01.2015 | abrogé | BO/Abl. 4/2015 |
 | Art. 93a | 14.01.2015 | 01.01.2015 | introduit | BO/Abl. 4/2015 |
+| Art. 93a al. 1 | 21.08.2020 | 01.01.2020 | modifié | RO/AGS 2020-060 |
 | Art. 95 | 14.01.2015 | 01.01.2015 | titre modifié | BO/Abl. 4/2015 |
 | Titre 9.7 | 21.12.2011 | 01.01.2012 | introduit | BO/Abl. 52/2011 |
 | Art. 98a | 21.11.2012 | 01.01.2013 | introduit | BO/Abl. 48/2012 |
