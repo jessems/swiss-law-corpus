@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2015-12-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/3636/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/4736/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt
 
 (Polizeigesetz, PolG[^1])
 
-Vom 13. November 1996 (Stand 13. Dezember 2015)
+Vom 13. November 1996 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -329,45 +329,92 @@ auf Verlangen Rechtsschutz gewähren.
 
 <sup>2</sup> Der in Gewahrsam genommenen Person ist der Grund des Gewahrsams anzugeben. Nach Wegfall dieses Grundes, in den Fällen von Ziffern 1 und 2 spätestens nach 24 Stunden, ist die Person zu entlassen oder der erforderlichen Obhut zuzuführen.
 
-###### § 37a \* Wegweisung und Rückkehrverbot bei häuslicher Gewalt
+###### § 37a Häusliche Gewalt \*
 
-<sup>1</sup> Gefährdet eine mündige Person eine andere mündige Person innerhalb einer bestehenden oder aufgelösten familiären oder partnerschaftlichen Beziehung oder droht sie mit einer ernsthaften Gefährdung, kann die Polizei sie aus dem gemeinsamen Wohnraum beziehungsweise dem Wohnraum der gefährdeten Person und der unmittelbaren Umgebung wegweisen und ihr die Rückkehr dahin sowie jegliche Form der Kontaktaufnahme für zwölf Tage verbieten.
+<sup>1</sup> Häusliche Gewalt liegt vor, wenn eine Person im Rahmen einer bestehenden oder aufgelösten familiären oder partnerschaftlichen Beziehung in ihrer körperlichen, sexuellen oder psychischen Integrität verletzt oder gefährdet wird, \*
 
-<sup>2</sup> Die Wegweisung und das Rückkehrverbot erfolgen unter Strafandrohung gemäss Art. 292 des Schweizerischen Strafgesetzbuches.
+- a) \* durch Ausübung oder Androhung von Gewalt oder
+- b) \* durch mehrmaliges Belästigen, Auflauern oder Nachstellen,
 
-<sup>3</sup> Mit der Wegweisung können weitere Massnahmen angeordnet werden.
+unabhängig davon, ob die gefährdende Person und die gefährdete Person den selben Wohnsitz haben oder hatten.
 
-###### § 37b \* Zustelladresse bei Wegweisungen
+<sup>2</sup> … \*
 
-<sup>1</sup> Eine im Sinn von § 37a weggewiesene Person hat eine Zustelladresse zu bezeichnen. Unterlässt sie dies, können behördliche Zustellungen während der Dauer der Wegweisung durch Hinterlegung bei der Polizei erfolgen.
+<sup>3</sup> … \*
 
-###### § 37c \* Informations- und Meldepflicht
+###### § 37b Anordnung von Schutzmassnahmen \*
 
-<sup>1</sup> Die Polizei informiert die Parteien über die Tragweite der angeordneten Massnahmen, die Folgen der Missachtung der amtlichen Verfügung, die Beratungsangebote sowie über die Möglichkeiten an das Einzelgericht des Zivilgerichts zu gelangen.
+<sup>1</sup> Liegt ein Fall von Häuslicher Gewalt gemäss § 37a dieses Gesetzes vor, stellt die Polizei den Sachverhalt fest und ordnet umgehend die zum Schutz der gefährdeten Person notwendigen Massnahmen an. \*
 
-<sup>2</sup> Die Polizei übermittelt die Adresse der gefährdeten sowie der weggewiesenen Person umgehend von Amtes wegen an die zuständigen Beratungsstellen. Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Daten von den Beratungsstellen vernichtet.
+<sup>2</sup> Die Polizei kann gegenüber volljährigen gefährdenden Personen folgende Massnahmen anordnen: \*
 
-<sup>3</sup> Erscheinen Kindes- oder Erwachsenenschutzmassnahmen angezeigt, so macht die Polizei Meldung an die zuständige Behörde. \*
+- a) Sie weist diese aus der Wohnung oder aus dem Haus weg (Wegweisung);
+- b) Sie untersagt diesen, ein von der Polizei bezeichnetes eng umgrenztes Gebiet zu betreten (Rayonverbot);
+- c) Sie verbietet diesen, mit der gefährdeten Person und deren nahestehenden Personen in irgendeiner Form Kontakt aufzunehmen (Kontaktverbot).
 
-###### § 37d \* Verlängerung der Wegweisung und des Rückkehrverbotes
+<sup>3</sup> Die Polizei kann gegenüber minderjährigen gefährdenden Personen ein Rayon- und/oder ein Kontaktverbot anordnen, wenn es sich um Gewalt in einer Paarbeziehung handelt. \*
 
-<sup>1</sup> Hat die gefährdete Person innert zehn Tagen seit der Wegweisung beim Zivilgericht um Anordnung von Schutzmassnahmen ersucht, verlängern sich die Wegweisung und das Rückkehrverbot bis zum Entscheid des Gerichts, längstens aber um vierzehn Tage, falls vom Gericht nicht etwas anderes bestimmt wird.
+<sup>4</sup> Die Schutzmassnahmen gelten während 14 Tagen ab Mitteilung an die gefährdende Person. \*
 
-<sup>2</sup> Das Gericht informiert die Polizei über den Eingang des Gesuchs und teilt den Betroffenen die Verlängerung mit.
+<sup>5</sup> Die Anordnung von Schutzmassnahmen erfolgt unter Strafandrohung gemäss Art. 292 des Schweizerischen Strafgesetzbuches. \*
 
-<sup>3</sup> Die Wegweisungs- und Rückkehrverbotsverfügung fällt bei Anordnung von zivilrechtlichen Schutzmassnahmen dahin.
+<sup>6</sup> Die Schutzmassnahmen werden durch die Anordnung von anderweitigen polizeilichen oder von strafprozessualen Zwangsmassnahmen nicht aufgehoben. \*
 
-###### § 37e \* Rechtsschutz
+###### § 37c Mitteilung bei Schutzmassnahmen \*
 
-<sup>1</sup> Die weggewiesene Person kann innert fünf Tagen seit Eröffnung der Wegweisung und des Rückkehrverbots beim Einzelgericht des Zivilgerichts schriftlich und begründet Beschwerde erheben.
+<sup>1</sup> Die Polizei teilt die angeordneten Schutzmassnahmen schriftlich mit. In der Regel händigt sie die Verfügung der gefährdenden und der gefährdeten Person zusammen mit einer Information über das weitere Verfahren persönlich aus. \*
+
+<sup>2</sup> Ist die persönliche Aushändigung an die gefährdende Person trotz sachdienlicher Nachforschungen nicht möglich, wird sie durch geeignete Bekanntmachung am Ort, wo sie wohnt oder sich gewöhnlich aufhält, aufgefordert, sich sofort bei der Polizei zu melden. \*
+
+<sup>3</sup> Eine im Sinne von § 37b Abs. 2 lit. a weggewiesene Person hat eine Zustelladresse zu bezeichnen. Unterlässt sie dies, können behördliche Zustellungen während der Dauer der Wegweisung durch Hinterlegung bei der Polizei erfolgen und gelten als zugestellt. \*
+
+###### § 37d Informations- und Meldepflichten \*
+
+<sup>1</sup> Die Polizei informiert die Parteien über die Tragweite der angeordneten Massnahmen, die Folgen der Missachtung der amtlichen Verfügung, die Beratungsangebote sowie über die Möglichkeiten an das Einzelgericht des Zivilgerichts zu gelangen. \*
+
+<sup>2</sup> Wurde eine Schutzmassnahme angeordnet, übermittelt die Polizei für die Gefährderansprache und für die Opferansprache den Polizeirapport umgehend von Amtes wegen an die zuständigen Beratungsstellen. \*
+
+<sup>3</sup> Wurde keine Schutzmassnahme angeordnet, übermittelt die Polizei für die Gefährderansprache von Amtes wegen und für die Opferansprache nach Einwilligung des Opfers den Polizeirapport bei Vorliegen mindestens einer der folgenden Voraussetzungen umgehend an die zuständigen Beratungsstellen: \*
+
+- a) \* Es liegt ein Wiederholungsfall von Häuslicher Gewalt vor;
+- b) \* Es liegt ein Offizialdelikt gemäss Schweizerischem Strafgesetzbuch vor;
+- c) \* Es liegt ein Antragsdelikt mit Strafantrag vor.
+
+<sup>4</sup> Die übermittelten Informationen dürfen nur von den zuständigen Beratungsstellen, im Umfang ihrer gesetzlichen Aufgaben, bearbeitet werden. Es gelten die Vorgaben des Informations- und Datenschutzgesetzes. Der Regierungsrat kann weitere Vorschriften erlassen. \*
+
+<sup>5</sup> Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Daten vernichtet, sobald die Beratungsstelle sie zu ihrer Aufgabenerfüllung nicht mehr benötigt. \*
+
+<sup>6</sup> Erscheinen andere Massnahmen, insbesondere des Kindes- und Erwachsenenschutzes, angezeigt, so macht die Polizei Meldung an die zuständigen Behörden. \*
+
+<sup>7</sup> Die polizeilichen Akten werden der zuständigen Kindes- und Erwachsenenschutzbehörde und den Organen der Zivilrechtspflege auf Anfrage zugestellt. \*
+
+###### § 37e Verlängerung der Schutzmassnahmen \*
+
+<sup>1</sup> Hat die gefährdete Person innert zehn Tagen seit Anordnung der polizeilichen Schutzmassnahmen beim Zivilgericht um Anordnung von zivilrechtlichen Schutzmassnahmen ersucht, verlängern sich die polizeilichen Schutzmassnahmen bis zum Entscheid des Gerichts, längstens aber um 14 Tage, falls vom Gericht nicht etwas anderes bestimmt wird. \*
+
+<sup>2</sup> Das Gericht informiert die Polizei über den Eingang des Gesuchs und teilt den Betroffenen die Verlängerung mit. \*
+
+<sup>3</sup> Die Polizeilichen Schutzmassnahmen fallen bei Anordnung von zivilrechtlichen Schutzmassnahmen dahin. \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> … \*
+
+###### § 37f \* Rechtspflege
+
+<sup>1</sup> Die gefährdende Person kann innert fünf Tagen seit Anordnung der Schutzmassnahme beim Einzelgericht des Zivilgerichts schriftlich und begründet Beschwerde erheben.
 
 <sup>2</sup> Die Beschwerde hat keine aufschiebende Wirkung.
 
-<sup>3</sup> Die Überprüfung der Wegweisungs- und Rückkehrverbotsverfügung erfolgt im summarischen Verfahren. Die Anhörung der Parteien kann schriftlich oder mündlich erfolgen. Das Verfahren ist kostenpflichtig.
+<sup>3</sup> Die Überprüfung der Schutzmassnahmenverfügung erfolgt im summarischen Verfahren. Die Anhörung der Parteien kann schriftlich oder mündlich erfolgen. Das Verfahren ist kostenpflichtig.
 
-<sup>4</sup> Das Einzelgericht des Zivilgerichts entscheidet innert drei Arbeitstagen seit Eingang der Beschwerde. Der Entscheid unterliegt dem Rekurs an das Verwaltungsgericht. \*
+<sup>4</sup> Das Einzelgericht des Zivilgerichts entscheidet innert drei Arbeitstagen seit Eingang der Beschwerde. Der Entscheid unterliegt dem Rekurs an das Verwaltungsgericht.
 
-<sup>5</sup> Bei Aufhebung der Wegweisungs- und Rückkehrverbotsverfügung fällt eine bereits gewährte Verlängerung der Wegweisung im Sinn von § 37d dahin und später eingereichte Anträge auf Schutzmassnahmen können keine Verlängerung der Verfügung mehr bewirken.
+<sup>5</sup> Bei Aufhebung der Schutzmassnahmenverfügung fällt eine bereits gewährte Verlängerung der Schutzmassnahme im Sinne von § 37e dahin und später eingereichte Anträge auf Schutzmassnahmen können keine Verlängerung der Verfügung mehr bewirken.
+
+###### § 37g \* Berichterstattung
+
+<sup>1</sup> Die Polizei liefert der vom Regierungsrat ernannten kantonalen Stelle sämtliche Daten zur Veröffentlichung, welche für die Fortentwicklung und Wirksamkeit der im Rahmen der Häuslichen Gewalt getroffenen Massnahmen notwendig sind. Der Regierungsrat regelt die Einzelheiten.
 
 ###### § 38 Zuführung
 
@@ -734,22 +781,51 @@ KB 16.11.1996
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.11.1996 | 01.07.1997 | Erlass | Erstfassung | KB 16.11.1996 |
-| 21.03.2007 | 01.07.2007 | § 37a | eingefügt | - |
-| 21.03.2007 | 01.07.2007 | § 37b | eingefügt | - |
-| 21.03.2007 | 01.07.2007 | § 37c | eingefügt | - |
-| 21.03.2007 | 01.07.2007 | § 37d | eingefügt | - |
 | 15.10.2008 | 01.04.2009 | § 42a | eingefügt | - |
-| 14.10.2009 | 29.11.2009 | § 37e | eingefügt | - |
-| 14.10.2009 | 29.11.2009 | § 37e Abs. 4 | geändert | - |
 | 11.11.2009 | 01.05.2010 | § 43a Abs. 1 | eingefügt | - |
 | 11.11.2009 | 01.05.2010 | § 43a Abs. 2 | eingefügt | - |
-| 12.09.2012 | 01.01.2013 | § 37c Abs. 3 | geändert | - |
 | 16.01.2013 | 01.07.2013 | § 33a | eingefügt | - |
 | 16.01.2013 | 01.07.2013 | § 33b | eingefügt | - |
 | 10.04.2013 | 26.05.2013 | § 43a Abs. 3 | geändert | - |
 | 28.10.2015 | 13.12.2015 | § 20 Abs. 1, lit. 2. | geändert | KB 31.10.2015 |
 | 28.10.2015 | 13.12.2015 | § 20 Abs. 3 | geändert | KB 31.10.2015 |
 | 28.10.2015 | 13.12.2015 | § 29 Abs. 3 | geändert | KB 31.10.2015 |
+| 13.02.2019 | 01.01.2020 | § 37a | Titel geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37a Abs. 1 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37a Abs. 1, lit. a) | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37a Abs. 1, lit. b) | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37a Abs. 2 | aufgehoben | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37a Abs. 3 | aufgehoben | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37b | Titel geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37b Abs. 1 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37b Abs. 2 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37b Abs. 3 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37b Abs. 4 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37b Abs. 5 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37b Abs. 6 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37c | Titel geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37c Abs. 1 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37c Abs. 2 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37c Abs. 3 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d | Titel geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d Abs. 1 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d Abs. 2 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d Abs. 3 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d Abs. 3, lit. a) | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d Abs. 3, lit. b) | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d Abs. 3, lit. c) | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d Abs. 4 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d Abs. 5 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d Abs. 6 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37d Abs. 7 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37e | Titel geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37e Abs. 1 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37e Abs. 2 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37e Abs. 3 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37e Abs. 4 | aufgehoben | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37e Abs. 5 | aufgehoben | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37f | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.01.2020 | § 37g | eingefügt | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -761,13 +837,42 @@ KB 16.11.1996
 | § 29 Abs. 3 | 28.10.2015 | 13.12.2015 | geändert | KB 31.10.2015 |
 | § 33a | 16.01.2013 | 01.07.2013 | eingefügt | - |
 | § 33b | 16.01.2013 | 01.07.2013 | eingefügt | - |
-| § 37a | 21.03.2007 | 01.07.2007 | eingefügt | - |
-| § 37b | 21.03.2007 | 01.07.2007 | eingefügt | - |
-| § 37c | 21.03.2007 | 01.07.2007 | eingefügt | - |
-| § 37c Abs. 3 | 12.09.2012 | 01.01.2013 | geändert | - |
-| § 37d | 21.03.2007 | 01.07.2007 | eingefügt | - |
-| § 37e | 14.10.2009 | 29.11.2009 | eingefügt | - |
-| § 37e Abs. 4 | 14.10.2009 | 29.11.2009 | geändert | - |
+| § 37a | 13.02.2019 | 01.01.2020 | Titel geändert | KB 16.02.2019 |
+| § 37a Abs. 1 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37a Abs. 1, lit. a) | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37a Abs. 1, lit. b) | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37a Abs. 2 | 13.02.2019 | 01.01.2020 | aufgehoben | KB 16.02.2019 |
+| § 37a Abs. 3 | 13.02.2019 | 01.01.2020 | aufgehoben | KB 16.02.2019 |
+| § 37b | 13.02.2019 | 01.01.2020 | Titel geändert | KB 16.02.2019 |
+| § 37b Abs. 1 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37b Abs. 2 | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37b Abs. 3 | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37b Abs. 4 | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37b Abs. 5 | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37b Abs. 6 | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37c | 13.02.2019 | 01.01.2020 | Titel geändert | KB 16.02.2019 |
+| § 37c Abs. 1 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37c Abs. 2 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37c Abs. 3 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37d | 13.02.2019 | 01.01.2020 | Titel geändert | KB 16.02.2019 |
+| § 37d Abs. 1 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37d Abs. 2 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37d Abs. 3 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37d Abs. 3, lit. a) | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37d Abs. 3, lit. b) | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37d Abs. 3, lit. c) | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37d Abs. 4 | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37d Abs. 5 | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37d Abs. 6 | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37d Abs. 7 | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37e | 13.02.2019 | 01.01.2020 | Titel geändert | KB 16.02.2019 |
+| § 37e Abs. 1 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37e Abs. 2 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37e Abs. 3 | 13.02.2019 | 01.01.2020 | geändert | KB 16.02.2019 |
+| § 37e Abs. 4 | 13.02.2019 | 01.01.2020 | aufgehoben | KB 16.02.2019 |
+| § 37e Abs. 5 | 13.02.2019 | 01.01.2020 | aufgehoben | KB 16.02.2019 |
+| § 37f | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 37g | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
 | § 42a | 15.10.2008 | 01.04.2009 | eingefügt | - |
 | § 43a Abs. 1 | 11.11.2009 | 01.05.2010 | eingefügt | - |
 | § 43a Abs. 2 | 11.11.2009 | 01.05.2010 | eingefügt | - |
