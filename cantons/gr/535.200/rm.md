@@ -3,388 +3,203 @@ jurisdiction: "GR"
 number: "535.200"
 title: "Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45054/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/263159/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8390"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-535.200
-
 Contract normal da lavur per l'economia da chasa
-dals 07-09-1987 (versiun dals 01-01-2011)
 
-sa basond sin ils art. 359, 359a e 360 dal dretg d'obligaziuns (DO) 1) e sin l'art. 14 da
-l'ordinaziun respectiva dal cussegl grond 2)
-relaschà da la regenza ils 7 da settember 1987
+dals 26-11-2019 (versiun dals 01-01-2020)
 
-1. Champ d'applicaziun
-Art. 1
-Champ d'applicaziun territorial e material
-1
-En il chantun Grischun vala quest contract da lavur normal per la relaziun da lavur
-tranter las emploiadas respectivamain tranter ils emploiads da chasa e lur patrunas
-respectivamain lur patruns, uschenavant che las partidas na concludan betg en scrit
-divergenzas.
-2
-Exceptadas èn relaziuns da lavur ch'èn regladas en auters contracts normals da
-lavur, en contracts collectivs da lavur u tras prescripziuns da dretg public.
-Art. 2
-Champ d'applicaziun persunal
-1
-Emploiadas ed emploiads da chasa en il senn da quest contract normal da lavur èn
-exclusivamain persunas ch'èn occupadas regularmain l'entir di u en lavur parziala en
-chasadas privatas ed en pensiuns privatas sco gidantras da chasa, chasarinas,
-cuschinunzas, fantschellas da cuschina, tgirunzas d'uffants, mattas da chombras u
-autras emploiadas respectivamain auters emploiads da chasa er sch'ellas u sch'els na
-vivan betg en la chasada da la patruna u dal patrun.
+Sa basond sin l'art. 359, l'art. 359a e l'art. 360 dal dretg d'obligaziuns svizzer[^1] e sin l'art. 10 da la lescha introductiva tar il dretg d'obligaziuns svizzer[^2]
 
-1)
-2)
+relaschada da la regenza ils 26 da november 2019
 
-CS 220
-DG 210.200
+# 1. Disposiziuns generalas
 
-* tabellas da las modificaziuns a la fin dal relasch
+###### Art. 1 Champ d'applicaziun
 
-1
+<sup>1</sup> En il chantun Grischun vala quest contract normal da lavur per la relaziun da lavur tranter las lavurantas ed ils lavurants che pratitgeschan activitads d'economia da chasa en ina chasada privata (emploiadas ed emploiads da chasa), e lur patrunas e patruns.
 
-535.200
-2. Obligaziuns da la lavuranta u dal lavurant
-Art. 3
-Temp da lavur normal
-1
-Il temp da lavur per emna importa 44 uras. Ina ura da chombra ed il temp necessari
-per mangiar ils pasts, per lavar il resti persunal e per metter en urden l'atgna
-chombra na vegnan betg quintads sco temp da lavur.
-2
-Il temp da lavur duai per regla esser terminà a las 19.30.
-Art. 4
-Uras da lavur supplementaras
-1
-Sch'igl è necessari da prestar uras da lavur supplementaras cumpareglià cun il temp
-da lavur normal, èn las emploiadas u ils emploiads da chasa obligads da prestar
-quellas, uschenavant ch'ellas u ch'els èn en cas da las prestar e che talas pon vegnir
-pretendidas dad ellas u dad els tenor buna fai.
-2
-Emploiadas ed emploiads da chasa sut deschnov onns dastgan prestar uras da lavur
-supplementaras mo en cas d'urgenza imprevis.
-3
-En enclegientscha cun la lavuranta u cun il lavurant po la patruna u il patrun
-cumpensar il temp da lavur supplementar entaifer maximalmain trais mais cun temp
-liber d'almain la medema durada. Sch'ina tala cumpensaziun na succeda betg, sto
-vegnir pajà il salari normal plus in supplement d'almain in quart per las uras da lavur
-supplementaras.
+<sup>2</sup> Quest contract normal da lavur è applitgabel en spezial er per emploiadas ed emploiads da chasa che pratitgeschan – en il rom d'ina assistenza durant 24 uras u d'ina assistenza d'ina dimensiun sumeglianta – activitads da tegnairchasa per persunas che basegnan sustegn e che vivan perquai per regla en la chasada da talas.
 
-3. Obligaziuns da la patruna u dal patrun
-Art. 5
-Dunsena e chombra
-1
-La dunsena sto esser suffizienta e sto esser adequata per manar la chasada. La
-chombra da las emploiadas u dals emploiads da chasa sto correspunder a las
-pretensiuns da sanadad, sto esser serrabla cun la clav e stgaudabla e sto cuntegnair il
-mobigliar necessari.
-Art. 6
-Salari
-1
-La patruna u il patrun ha da pajar a la lavuranta u al lavurant il salari ch'è usità per
-la professiun e ch'è vegnì fixà en scrit. Sche la lavuranta u sch'il lavurant viva en
-cuminanza chasana cun la patruna u cun il patrun, importan il mantegniment en
-chasa, l'alimentaziun e l'alloschi ina part dal salari.
-Art. 7
-Pajament e rendaquint
-1
-Per la fin da mintga mais sto vegnir pajà il salari en la valuta legala cun in
-rendaquint en scrit.
+<sup>3</sup> Prestaziuns da tgira medicalas u medicinalas en il rom da l'assicuranza obligatorica per la tgira da persunas malsaunas[^3] n'èn betg talas prestaziuns da tegnairchasa.
 
-2
+<sup>4</sup> Exceptads èn relaziuns da lavur e fatgs, per ils quals è applitgabel in contract collectiv da lavur cun vigur lianta u in auter contract normal da lavur.
 
-535.200
-Art. 8
-Retenziun dal salari
-1
-Dal salari che sto vegnir pajà il singul di da pajament na dastga betg vegnir retegnì
-dapli ch'in dieschavel ed en tut betg dapli ch'in salari per in'emna da lavur. Il salari
-retegnì dastga mo esser destinà sco garanzia per las pretensiuns da la patruna u dal
-patrun or da la relaziun da lavur.
-Art. 9
-Salari en cas d'impediment da lavur
-1
-Sche la lavuranta u sch'il lavurant vegn impedì da prestar sia lavur per motivs che
-dependan da la patruna u dal patrun, sto la patruna u il patrun pajar ad ella u ad el il
-salari per quest temp, senza che la lavuranta u ch'il lavurant saja obligà ad ina
-prestaziun posteriura. La lavuranta u il lavurant sto sa laschar metter a quint quai
-ch'ella u quai ch'el ha spargnà durant l'impediment da lavur, quai ch'ella u quai ch'el
-ha gudagnà cun in'autra lavur u quai ch'ella u quai ch'el ha sapientivamain tralaschà
-da gudagnar.
-2
-Sche la lavuranta u sch'il lavurant vegn impedì senza sia culpa da prestar sia lavur
-per motivs che dependan da sia atgna persuna, sco malsogna, accident, adempliment
-d'incumbensas legalas, execuziun d'in uffizi public u per motivs sumegliants, ha ella
-u el – suenter la scadenza dal temp d'emprova – il dretg dal salari cunvegnì inclusiv
-ina indemnisaziun per il salari en natiralias che croda davent. Il dretg importa:
-a)
-l'emprim ed il segund onn da servetsch: 1 mais
-b)
-il terz fin il tschintgavel onn da servetsch: 2 mais
-c)
-dal sisavel fin il dieschavel onn da servetsch: 3 mais
-d)
-a partir dal indeschavel onn da servetsch: 4 mais
-Art. 10
-Temp liber
-1
-La patruna u il patrun sto conceder a la lavuranta u al lavurant mintga emna in di
-liber, normalmain la dumengia, almain duas dumengias per mais. Vitiers vegn in
-mez di liber per mintga emna. Cun il consentiment da la lavuranta u dal lavurant pon
-vegnir concedids ensemen plirs, dentant betg dapli che quatter dis libers u –
-excepziunalmain – empè d'in entir di liber dus mezs dis libers.
-2
-In di liber cumpiglia 24 uras, in mez di liber dura da las 14.30 fin al paus da notg.
-3
-Durant il temp liber han las emploiadas u ils emploiads da chasa il dretg d'ina
-alimentaziun u d'ina indemnisaziun almain tenor las tariffas da la AVS 1).
-4
-A las emploiadas u als emploiads da chasa sto vegnir dà mintga dumengia e mintga
-firà la pussaivladad da frequentar il cult divin. La commembranza en uniuns, la
-frequentaziun da curs facultativs e da referats duain sche pussaivel vegnir
-permessas, tar persunas minorennas mo cun il consentiment dals geniturs u da
-l'avugada respectivamain da l'avugà.
+###### Art. 2 Cunvegnas divergentas e dretg subsidiar
 
-1)
+<sup>1</sup> Cunvegnas che divergeschan da quest contract normal da lavur ston vegnir concludidas en scrit per esser valaivlas.
 
-vesair en quest connex la tabella da valitaziun dal salari en natiralias da la cassa da
-cumpensaziun dal chantun Grischun (betg cuntegnida en il DG)
+<sup>2</sup> Uschenavant che quest contract normal da lavur u che cunvegnas divergentas fixadas en scrit na cuntegnan naginas prescripziuns, valan cumplementarmain las disposiziuns dal dretg d'obligaziuns[^4].
 
-3
+# 2. Obligaziuns da las emploiadas e dals emploiads da chasa
 
-535.200
-Art. 11
-Vacanzas
-1
-La lavuranta u il lavurant ha il dretg da las suandantas vacanzas pajadas:
-a)
-persunas giuvnas fin ch'ellas han cumplenì il 20avel onn da vegliadetgna: 5
-emnas
-b)
-lavurantas u lavurants sur 50 onns suenter 5 onns da servetsch: 5 emnas
-c)
-tut las autras lavurantas u tut ils auters lavurants: 4 emnas
-2
-Per in onn da servetsch nunfinì ston vegnir concedidas las vacanzas che
-correspundan a la durada da la relaziun da lavur durant l'onn da servetsch respectiv.
-Art. 12
-Termin e repartiziun da las vacanzas
-1
-La patruna u il patrun fixescha il termin da las vacanzas e piglia en quest connex
-resguard sin ils giavischs da la lavuranta u dal lavurant, uschenavant che quai po
-vegnir cumbinà cun ils interess da la chasada.
-2
-Las vacanzas ston per regla vegnir concedidas sco unitad ed en l'onn da servetsch
-respectiv, il pli tard dentant durant il proxim onn da servetsch. Almain duas emnas
-da vacanzas na dastgan betg vegnir interruttas.
-Art. 13
-Salari da vacanzas
-1
-Durant las vacanzas sto vegnir pajà il salari en daner blut ed ina indemnisaziun per
-il salari en natiralias che croda eventualmain che correspunda almain a las tariffas da
-la AVS2).
-2
-Durant la relaziun da lavur na dastgan las vacanzas betg vegnir cumpensadas da
-prestaziuns finanzialas u d'autras reducziuns.
+###### Art. 3 Temp da lavur per emna
 
-4. Assicuranza da persunas malsaunas e d'accidents
-Art. 14
-Assicuranza da malsauns
-1
-La patruna u il patrun è obligà da sa persvader che la lavuranta u ch'il lavurant haja
-fatg in contract d'assicuranza da persunas malsaunas. En cas da basegn ha ella u el
-da far in tal per la lavuranta u per il lavurant, e quai cun il consentiment da tala u da
-tal.
-2
-L'assicuranza cumpiglia ils custs per la tgira da persunas malsaunas (media u medi,
-medicaments e custs da l'ospital) sco er ina diaria per persunas malsaunas che
-correspunda almain ad 80% dal salari.
-3
-Las premias per l'assicuranza fundamentala porta la patruna u il patrun, talas per
-l'assicuranza da diarias van – mintgamai per la mesadad – a donn e cust da la
-patruna u dal patrun e da la lavuranta u dal lavurant.
+<sup>1</sup> Il temp da lavur per emna importa 44 uras. Il temp da preschientscha e las pausas na valan en general betg sco temp da lavur.
 
-2)
+<sup>2</sup> Sco temp da preschientscha vala quel temp, durant il qual las emploiadas ed ils emploiads da chasa ston esser disponibels sin clom.
 
-4
+###### Art. 4 Metter a quint il temp da preschientscha sco temp da lavur
 
-vesair en quest connex la tabella da valitaziun dal salari en natiralias da la cassa da
-cumpensaziun dal chantun Grischun (betg cuntegnida en il DG)
+<sup>1</sup> Sch'il temp da lavur durant il medem di importa main che 7 uras e sch'il temp da preschientscha plus il temp da lavur importa dapli che 7 uras, vegnan messas a quint almain 7 uras sco temp da lavur.
 
-535.200
-4
+<sup>2</sup> La part dal temp da preschientscha che vegn messa a quint sco temp da lavur, na vegn betg resguardada tar la remuneraziun dal temp da preschientscha.
 
-En cas da malsogna da la lavuranta u dal lavurant ha la patruna u il patrun il dretg
-da deducir dal salari debità l'indemnisaziun per la malsogna che vegn pajada da
-l'assicuranza.
-Art. 15
-Assicuranza cunter accidents
-1
-La patruna u il patrun è obligà d'assicurar la lavuranta u il lavurant tenor las
-prescripziuns da la lescha federala davart l'assicuranza d'accidents (LAA) 1) tar ina
-cassa da persunas malsaunas renconuschida u tar ina societad d'assicuranza cunter
-accidents, e quai cunter accidents da lavur e cunter accidents ordaifer la professiun.
-Cunter accidents ordaifer la professiun ston mo vegnir assicurads lavurantas u
-lavurants che lavuran en media almain 12 uras per emna.
-2
-Las premias per l'assicuranza dals accidents da lavur e da las malsognas da lavur
-porta la patruna u il patrun, talas per l'assicuranza cunter accidents ordaifer la
-professiun la lavuranta u il lavurant.
-3
-Sche la lavuranta u sch'il lavurant è impedì da prestar sia lavur pervi d'in accident u
-pervi d'ina malsogna da lavur , survegn la patruna u il patrun l'indemnisaziun per la
-perdita da salari durant ch'il salari vegn pajà vinavant (art. 9 al. 2).
+<sup>3</sup> Per calcular il temp da lavur per emna vala mo il temp da lavur prestà.
 
-5. Finiziun da la relaziun da lavur
-Art. 16
-Temp d'emprova
-1
-Las emprimas duas emnas suenter il cumenzament da la lavur valan sco temp
-d'emprova.
-Art. 17
-Desditga
-1
-La relaziun da lavur po vegnir desditga da la patruna u dal patrun sco suonda:
-a)
-durant il temp d'emprova per la fin dal terz di che suonda la desditga;
-b)
-suenter la scadenza dal temp d'emprova fin e cun il 5avel onn da servetsch cun
-in termin da desditga da 2 mais per la fin d'in mais;
-c)
-a partir dal 6avel onn da servetsch cun in termin da desditga da 3 mais per la
-fin d'in mais.
-2
-Sche la patruna u sch'il patrun ha surlaschà in'abitaziun a la lavuranta u al lavurant,
-scada er il dretg d'utilisaziun da questa abitaziun cun la schliaziun da la relaziun da
-lavur.
+###### Art. 5 Uras supplementaras
 
-1)
+<sup>1</sup> Sch'i ston vegnir prestadas uras supplementaras, èn las emploiadas ed ils emploiads da chasa tant enavant obligads da las prestar, uschenavant ch'ellas ed els èn en cas da las prestar ed uschenavant che quai po vegnir pretendì dad ellas e dad els en buna fai.
 
-CS 832.20
+<sup>2</sup> Emploiadas ed emploiads da chasa sut 18 onns dastgan prestar uras supplementaras mo en cas d'urgenza.
 
-5
+<sup>3</sup> Cun il consentiment da las emploiadas e dals emploiads da chasa pon las uras supplementaras vegnir cumpensadas entaifer maximalmain 3 mais tras temp liber d'almain la medema durada. Sch'ina tala cumpensaziun n'ha betg lieu, sto vegnir pajà il salari cun in supplement d'almain 25 pertschient per las uras supplementaras.
 
-535.200
-Art. 18
-Prevenziun professiunala ed indemnisaziun da partenza
-1
-Per lavurantas e per lavurants che n'èn betg suttamess a la prevenziun professiunala
-obligatorica ha la patruna u il patrun – en cas che la relaziun da lavur cun
-in'emploiada u cun in emploià d'almain 50 onns cun 20 onns da servetsch u dapli
-vegn desditga – da pajar la suandanta indemnisaziun da partenza:
-a)
-20 – 25 onns da servetsch: 2 salaris mensils
-b)
-26 – 30 onns da servetsch: 3 salaris mensils
-c)
-31 – 35 onns da servetsch: 4 salaris mensils
-d)
-36 – 40 onns da servetsch: 5 salaris mensils
-e)
-passa 40 onns da servetsch: 6 salaris mensils
+# 3. Obligaziuns da las patrunas e dals patruns
 
-6. Dispitas
-Art. 19 *
-Dretg applitgabel
-1
-La procedura en cas da dispitas da relaziuns da lavur en l'economia da chasa sa
-drizza tenor las disposiziuns dal cudesch da procedura civila 1) e da la legislaziun
-introductiva chantunala2).
+###### Art. 6 Alloschi ed alimentaziun
 
-7. Disposiziuns finalas
-Art. 20
-Dretg cumplementar
-1
-Per tut las dumondas da la relaziun da lavur che na vegnan betg regladas tras quest
-contract da lavur normal u tras cunvegnas en scrit che divergeschan da quel valan las
-prescripziuns dal dretg d'obligaziuns (DO) 3), per persunas da l'exteriur valan ultra da
-quai las disposiziuns che valan spezialmain per ellas.
-Art. 21
-Consegna dal contract normal da lavur
-1
-Tar il cumenzament da la relaziun da lavur ha la patruna u il patrun da surdar a la
-lavuranta u al lavurant in exemplar dal contract normal da lavur.
-Art. 22
-Aboliziun dal dretg vertent
-1
-Il contract normal da lavur per il servetsch da chasa, relaschà ils 28 d'avust 1972 4),
-vegn abolì.
+<sup>1</sup> Sche las emploiadas ed ils emploiads da chasa vivan en la chasada, en la quala ellas ed els lavuran, han ellas ed els il dretg d'in alloschi e d'ina alimentaziun suffizienta areguard la quantitad ed areguard la qualitad, en spezial:
 
-1)
-2)
-3)
-4)
+- a) d'ina chombra singula serrabla cun la clav ch'è gronda avunda, ch'è mobigliada suffizientamain e che ha in access a l'internet illimità che garantescha la protecziun da datas;
+- b) d'ina cunutilisaziun illimitada dals indrizs sanitars;
+- c) d'ina atgna preparaziun da pasts e da la cunutilisaziun da la cuschina inclusiv l'equipament;
+- d) d'ina cunutilisaziun da la lavandaria.
 
-6
+<sup>2</sup> Las patrunas ed ils patruns e las persunas ch'èn responsablas per il tegnairchasa stattan solidaricamain bunas per il dretg d'in alloschi e d'ina alimentaziun suffizienta da las emploiadas e dals emploiads da chasa.
 
-CS 272
-DG 320.100
-CS 220
-CUL 1972, 159
+###### Art. 7 Salari per il temp da lavur
 
-535.200
-Art. 23
-Entrada en vigur
-1
-Quest contract normal da lavur entra en vigur cun l'integraziun en la collecziun
-uffiziala da leschas2).
+<sup>1</sup> Per il temp da lavur prestà e mess a quint ston las patrunas ed ils patruns pajar a las emploiadas ed als emploiads da chasa il salari cunvegnì, minimalmain il salari minimal ch'è obligatoric tenor il dretg federal[^5].
 
-2)
+<sup>2</sup> Per il temp da lavur prestà durant la notg sto vegnir pajà in supplement da paja da 25 pertschient.
 
-publitgà en la CUL 1987, 1844
+###### Art. 8 Salari per il temp da preschientscha
 
-7
+<sup>1</sup> Per il temp da preschientscha ston las patrunas ed ils patruns pajar a las emploiadas ed als emploiads da chasa il salari fixà minimalmain la suandanta part dal salari minimal ch'è obligatoric tenor il dretg federal[^6]:
 
-535.200
+- a) 25 pertschient en cas d'acziuns da lavur raras durant la notg;
+- b) 35 pertschient en cas d'acziuns da lavur regularas durant la notg;
+- c) 50 pertschient en cas d'acziuns da lavur frequentas durant la notg.
+
+<sup>2</sup> En la media d'in mais valan sco raras fin a trais acziuns da lavur durant la notg per emna, sco regularas fin ad in'acziun da lavur per notg e sco frequentas pliras acziuns da lavur per notg.
+
+###### Art. 9 Salari en cas d'in impediment da lavurar
+
+<sup>1</sup> En cas d'in impediment da lavurar da las emploiadas e dals emploiads da chasa vala l'obligaziun da cuntinuar cun il pajament dal salari a partir da l'emprim di dal contract da lavur, e quai independentamain da la durada concludida da la relaziun da lavur.
+
+###### Art. 10 Pajament e rendaquint
+
+<sup>1</sup> Il salari sto vegnir pajà a la fin da mintga mais, en cas da periodas da lavur pli curtas u che van a fin amez in mais, a la fin dal mais respectiv. Il medem mument vegn er surdà in rendaquint detaglià dal salari.
+
+<sup>2</sup> Ils custs per l'alloschi e per l'alimentaziun da las emploiadas e dals emploiads da chasa tenor l'artitgel 6 furman ina part dal salari (salari en natiralias). La valur dal salari en natiralias sa drizza segund las tariffas tenor il dretg federal davart l'assicuranza per vegls e survivents[^7]. En il rendaquint dal salari po vegnir deducì in import correspundent. Sch'i na vegn betg fatg diever da l'alloschi e da l'alimentaziun, particularmain durant las vacanzas u durant il temp liber, na dastga vegnir fatga nagina deducziun respectivamain sto il salari en natiralias pers vegnir cumpensà.
+
+###### Art. 11 Spesas da viadi
+
+<sup>1</sup> Sche las emploiadas ed ils emploiads da chasa vivan en la chasada, nua ch'ellas ed els lavuran, ston las patrunas ed ils patruns indemnisar ils custs da viadi tenor il med da transport cunvegnì per l'emprim viadi d'arriv dal lieu d'abitar oriund al lieu da lavur.
+
+###### Art. 12 pausas
+
+<sup>1</sup> La lavur sto vegnir interrutta tras pausas che duran almain:
+
+- a) in quart d'ura tar in temp da lavur quotidian da passa 5 1/2 uras;
+- b) ina mesa ura tar in temp da lavur quotidian da passa 7 uras;
+- c) ina ura tar in temp da lavur quotidian da passa 9 uras.
+
+###### Art. 13 Lavur da notg
+
+<sup>1</sup> Durant la notg na dastga vegnir planisà nagin temp da lavur. Sco notg vala il temp tranter las 23.00 e las 6.00.
+
+<sup>2</sup> Emploiadas ed emploiads da chasa sut 18 onns na dastgan betg vegnir occupads durant la notg, er betg per temp da preschientscha.
+
+###### Art. 14 Temp liber
+
+<sup>1</sup> Las emploiadas ed ils emploiads da chasa han mintga emna il dretg d'in entir sco er d'in mez di temp liber, independentamain da las uras supplementaras che ston vegnir prestadas. Il temp liber sto en mintga cas vegnir retratg entaifer 14 dis.
+
+<sup>2</sup> In entir di liber cumpiglia 24 uras, in mez di liber 8 uras ordaifer la notg.
+
+<sup>3</sup> Durant il temp liber na dastga vegnir prestà nagin temp da preschientscha.
+
+###### Art. 15 Vacanzas
+
+<sup>1</sup> Las emploiadas ed ils emploiads da chasa han il dretg da las suandantas vacanzas pajadas:
+
+- a) fin al 20avel onn da vegliadetgna cumplenì: 5 emnas
+- b) a partir dal 50avel onn da vegliadetgna cumplenì suenter 5 onns da servetsch: 5 emnas
+- c) uschiglio: 4 emnas
+
+<sup>2</sup> Per in onn da servetsch nunfinì ston vegnir concedidas las vacanzas che correspundan a la durada da la relaziun da lavur durant l'onn da servetsch respectiv.
+
+###### Art. 16 Termin e repartiziun da las vacanzas
+
+<sup>1</sup> Las patrunas ed ils patruns fixeschan la data da las vacanzas, resguardond ils giavischs da las emploiadas e dals emploiads da chasa, uschenavant che quels èn cumpatibels cun ils interess da la chasada.
+
+<sup>2</sup> Las vacanzas ston per regla vegnir concedidas sco unitad e durant l'onn da servetsch respectiv, il pli tard dentant durant il proxim onn da servetsch. Almain 2 emnas da vacanzas na dastgan betg vegnir interruttas.
+
+###### Art. 17 Documentaziun
+
+<sup>1</sup> Il temp da lavur ed il temp da preschientscha prestà, il temp da lavur prestà durant il temp da preschientscha, il temp da lavur durant la notg, las uras supplementaras sco er las pausas, il temp liber e las vacanzas ston vegnir documentads da las patrunas e dals patruns. La documentaziun sto vegnir visada mintga emna da las patrunas e dals patruns e da las emploiadas e dals emploiads da chasa. Ina copia da la documentaziun sto vegnir surdada a las emploiadas ed als emploiads da chasa. Las patrunas ed ils patruns ston tegnair en salv la documentaziun durant 5 onns.
+
+<sup>2</sup> Al cumenzament da la relaziun da lavur ston las patrunas ed ils patruns surdar a las emploiadas ed als emploiads da chasa in exemplar da quest contract normal da lavur e da l'eventual contract da lavur.
+
+# 4. Assicuranza da malsauns ed assicuranza cunter accidents
+
+###### Art. 18 assicuranza da malsauns
+
+<sup>1</sup> Las patrunas ed ils patruns ston s'atschertar che las emploiadas ed ils emploiads da chasa han in'assicuranza obligatorica per la tgira da persunas malsaunas. Sche necessari ston ellas far ina tala per las emploiadas ed ils emploiads da chasa.
+
+<sup>2</sup> Las premias per l'assicuranza obligatorica per la tgira da persunas malsaunas pajan las emploiadas ed ils emploiads da chasa, talas per in'eventuala assicuranza individuala facultativa per l'indemnisaziun da diarias van mintgamai per la mesadad a las patrunas ed als patruns ed a las emploiadas ed als emploiads da chasa.
+
+###### Art. 19 Assicuranza d'accidents
+
+<sup>1</sup> Tenor il dretg federal davart l'assicuranza d'accidents[^8] ston las patrunas ed ils patruns assicurar las emploiadas ed ils emploiads da chasa cunter accidents da lavur. Cunter accidents ordaifer la lavur ston vegnir assicurads mo emploiadas ed emploiads da chasa che prestan en media in temp da lavur per emna d'almain 8 uras.
+
+<sup>2</sup> Las premias per l'assicuranza dals accidents da lavur pajan las patrunas ed ils patruns, talas per l'assicuranza cunter accidents ordaifer la lavur las emploiadas ed ils emploiads da chasa.
+
+# 5. Finiziun da la relaziun da lavur
+
+###### Art. 20 Temp d'emprova
+
+<sup>1</sup> Las emprimas 2 emnas suenter il cumenzament da la lavur valan sco temp d'emprova.
+
+###### Art. 21 Desditga
+
+<sup>1</sup> La relaziun da lavur po vegnir desditga sco suonda:
+
+- a) durant il temp d'emprova cun in termin da disditga da 3 dis per la fin dal di;
+- b) suenter la scadenza dal temp d'emprova durant l'emprim onn da servetsch observond in termin da disditga dad 1 mais, durant il segund fin e cun il 9avel onn da servetsch observond in termin da disditga da 2 mais, ed a partir dal 10avel onn da servetsch observond in termin da disditga da 3 mais, e quai mintgamai per la fin d'in mais.
+
+###### Art. 22 Indemnisaziun da partenza
+
+<sup>1</sup> Sche la relaziun da servetsch vegn annullada, han emploiadas ed emploiads da chasa ch'èn pli vegls che 50 onns, che han prestà almain 20 onns da servetsch tar las medemas patrunas e tar ils medems patruns e che na suttastattan betg al provediment professiunal obligatoric, il dretg da la suandanta indemnisaziun da partenza:
+
+- a) 20 fin 25 onns da servetsch: 2 salaris mensils
+- b) 26 fin 30 onns da servetsch: 3 salaris mensils
+- c) 31 fin 35 onns da servetsch: 4 salaris mensils
+- d) 36 fin 40 onns da servetsch: 5 salaris mensils
+- e) sur 40 onns da servetsch: 6 salaris mensils
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-07-09-1987
-21-12-2010
 
-8
-
-Entrada en vigur
-01-12-1987
-01-01-2011
-
-Element
-relasch
-Art. 19
-
-Modificaziun
-emprima versiun
-revisiun totala
-
-Publicaziun en la CUL
--
-
-535.200
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 26-11-2019 | 01-01-2020 | relasch | emprima versiun | 2019-028 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 19
 
-Conclus
-07-09-1987
-21-12-2010
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 26-11-2019 | 01-01-2020 | emprima versiun | 2019-028 |
 
-Entrada en vigur
-01-12-1987
-01-01-2011
-
-Modificaziun
-emprima versiun
-revisiun totala
-
-Publicaziun en la CUL
--
-
-9
+[^1]: CS 220
+[^2]: DG 210.200
+[^3]: CS 832.10
+[^4]: CS 220
+[^5]: CS 221.215.329.4
+[^6]: CS 221.215.329.4
+[^7]: CS 831.101
+[^8]: CS 832.20

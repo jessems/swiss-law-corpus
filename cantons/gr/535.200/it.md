@@ -3,334 +3,203 @@ jurisdiction: "GR"
 number: "535.200"
 title: "Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45054/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/263159/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8390"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-535.200
+Contratto normale di lavoro per il personale domestico
 
-Contratto normale di lavoro per l'economia domestica
-del 7 settembre 1987 (stato 1 gennaio 2011)
+del 26 novembre 2019 (stato 1 gennaio 2020)
 
-emanato dal Governo il 7 settembre 1987
-giusta gli art. 359, 359a e 360 del codice svizzero delle obbligazioni (CO) 1) e l'art. 14
-della relativa ordinanza del Gran Consiglio 2)
+emanato dal Governo il 26 novembre 2019
 
-1. Campo di validità
-Art. 1
-Campo di validità per luogo e per materia
-1
-Il presente contratto normale di lavoro viene applicato a tutti i rapporti di lavoro tra
-gli aiuti delle economie domestiche private e i loro datori di lavoro nel Cantone dei
-Grigioni, per quanto le parti non concordino delle deroghe per iscritto.
-2
-Sono esclusi i rapporti di lavoro regolati in altri contratti normali di lavoro, in contratti collettivi di lavoro o da norme del diritto pubblico.
-Art. 2
-Campo di validità personale
-1
-Sono considerati aiuti domiciliari ai sensi del presente contratto normale di lavoro
-le persone occupate esclusivamente e regolarmente a tempo pieno o parziale in economie domestiche private e in pensioni private quali le donne di servizio, le governanti, le cuoche, le ragazze di cucina, le bambinaie, le cameriere o altri impiegati do miciliari anche se non abitano nell'economia domestica del datore di lavoro.
+visti l'art. 359, l'art. 359a e l'art. 360 del Codice svizzero delle obbligazioni[^1] nonché l'art. 10 della legge d'introduzione al Codice svizzero delle obbligazioni[^2]
 
-2. Obblighi degli aiuti domiciliari
-Art. 3
-Orario di lavoro normale
-1
-L'orario di lavoro settimanale comporta 44 ore. Non vengono computati quale orario di lavoro un'ora di pausa e il tempo necessario per consumare i pasti, per curare
-la propria biancheria e la propria camera.
-1)
-2)
+# 1. Disposizioni generali
 
-RS 220
-CSC 210.200
+###### Art. 1 Campo d'applicazione
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> Nel Cantone dei Grigioni, per disciplinare il rapporto di lavoro tra lavoratori dipendenti che svolgono lavori di economia domestica in un'economia domestica privata (lavoratori domestici) e i loro datori di lavoro si applica il presente contratto normale di lavoro.
 
-1
+<sup>2</sup> Il presente contratto normale di lavoro è applicabile in particolare anche a lavoratori domestici che, nel quadro di un'assistenza 24 ore su 24 o di un'assistenza in misura analoga, svolgono attività di economia domestica a favore di persone bisognose di aiuto e che perciò vivono di norma all'interno dell'economia domestica di queste ultime.
 
-535.200
-2
+<sup>3</sup> Prestazioni mediche o di cura nel quadro dell'assicurazione obbligatoria delle cure medico-sanitarie[^3] non costituiscono simili prestazioni di economia domestica.
 
-L'orario di lavoro di regola dovrà essere terminato verso le 19.30.
+<sup>4</sup> Fanno eccezione rapporti di lavoro e fattispecie alle quali è applicabile un contratto collettivo di lavoro dichiarato di obbligatorietà generale oppure un altro contratto normale di lavoro.
 
-Art. 4
-Lavoro straordinario
-1
-Quando le circostanze esigono una durata del lavoro superiore a quella normale, gli
-aiuti domiciliari vi sono tenuti nella misura in cui siano in grado di farlo e lo si possa
-pretendere da loro secondo la buona fede.
-2
-Gli aiuti domiciliari con meno di diciannove anni possono prestare lavoro straordinario soltanto in casi d'emergenza imprevisti.
-3
-Con il consenso dell'aiuto domiciliare il datore di lavoro può compensare entro tre
-mesi al massimo il lavoro straordinario con tempo libero di almeno pari durata. Se
-un simile compenso non avviene, per il lavoro straordinario deve essere corrisposto
-il salario normale più un supplemento di almeno un quarto.
+###### Art. 2 Accordi divergenti e diritto sussidiario
 
-3. Obblighi del datore di lavoro
-Art. 5
-Vitto e camera
-1
-Il vitto deve essere sufficiente e adeguato al tenore dell'economia domestica. La camera degli aiuti domiciliari deve corrispondere alle norme igieniche, potersi chiudere e riscaldare e deve essere dotata dei mobili necessari.
-Art. 6
-Salario
-1
-Il datore di lavoro deve corrispondere all'aiuto domiciliare il salario d'uso, concordato per iscritto. Se l'aiuto domiciliare vive nella comunità domestica del datore di
-lavoro, il mantenimento in casa con vitto e alloggio costituisce parte del salario.
-Art. 7
-Versamento e conteggi
-1
-Il salario deve essere versato alla fine di ogni mese nella valuta legale con un con teggio scritto.
-Art. 8
-Trattenuta
-1
-La trattenuta non può superare un decimo del salario dovuto il giorno di paga; nel
-complesso non può essere trattenuto più del salario di una settimana di lavoro. Il sa lario trattenuto vale solo come garanzia per i crediti del datore di lavoro derivanti dal
-rapporto di lavoro.
+<sup>1</sup> Per essere validi, accordi divergenti dal presente contratto normale di lavoro necessitano della forma scritta.
 
-2
+<sup>2</sup> Per quanto il presente contratto normale di lavoro o accordi scritti da esso divergenti non prevedano alcuna prescrizione, fanno stato a titolo integrativo le disposizioni del Codice delle obbligazioni[^4].
 
-535.200
-Art. 9
-Salario in caso di impedimento al lavoro
-1
-Se l'aiuto domiciliare per motivi imputabili al datore di lavoro non può lavorare, il
-datore di lavoro deve versargli il salario per questo periodo senza che l'aiuto domiciliare sia obbligato a ricuperare il lavoro. L'aiuto domiciliare deve lasciarsi dedurre
-dal salario quanto ha risparmiato causa l'impedimento al lavoro, ha guadagnato con
-un altro lavoro oppure ha omesso intenzionalmente di guadagnare.
-2
-Se l'aiuto domiciliare senza sua colpa è impedito a lavorare per motivi inerenti alla
-sua persona quale malattia, infortunio, adempimento di obblighi legali, funzione
-pubblica o per altri motivi analoghi, trascorso il periodo di prova egli ha diritto al salario concordato compreso un indennizzo per il mancato salario in natura. Il diritto
-comporta:
-a)
-nel primo e secondo anno di servizio: 1 mese
-b)
-dal terzo al quinto anno di servizio: 2 mesi
-c)
-dal sesto al decimo anno di servizio: 3 mesi
-d)
-dall'undicesimo anno di servizio in poi: 4 mesi
-Art. 10
-Tempo libero
-1
-Il datore di lavoro deve concedere all'aiuto domiciliare un giorno libero per settimana, di solito la domenica, almeno comunque due domeniche al mese, e in più una
-mezza giornata libera alla settimana. Con il consenso dell'aiuto domiciliare possono
-essere concessi più giorni liberi raggruppati, però non più di quattro, oppure in via
-eccezionale invece di un'intera giornata libera due mezze giornate libere.
-2
-Un giorno libero comprende 24 ore, una mezza giornata libera dura dalle 14.30
-fino al riposo notturno.
-3
-Durante il tempo libero gli aiuti domiciliari hanno diritto al vitto oppure a un'indennità corrispondente almeno alle quote AVS.1)
-4
-Agli aiuti domiciliari si darà la possibilità di assistere a un culto ogni domenica e
-giorno festivo. Si dovranno permettere per quanto possibile l'adesione ad associazioni e la frequenza di corsi facoltativi e di conferenze, ai minorenni però solo previo
-consenso dei genitori o del tutore.
-Art. 11
-Vacanze
-1
-L'aiuto domiciliare ha diritto alle seguenti vacanze pagate:
-a)
-giovani fino ai 20 anni compiuti: 5 settimane
-b)
-aiuti domiciliari di oltre 50 anni dopo 5 anni di servizio: 5 settimane
-c)
-tutti gli altri aiuti domiciliari: 4 settimane
-2
-Per un anno di servizio non terminato le vacanze devono essere concesse in proporzione alla durata dal rapporto di lavoro nel relativo anno di servizio.
+# 2. Obblighi dei lavoratori domestici
 
-1)
+###### Art. 3 Orario di lavoro settimanale
 
-Vedi al riguardo le tabelle di valutazione del salario in natura della Cassa di compensazione
-dei Grigioni (non contenute nella CSC)
+<sup>1</sup> L'orario di lavoro ammonta a 44 ore a settimana. In linea di principio le ore di presenza e le pause non sono considerate quali ore di lavoro.
 
-3
+<sup>2</sup> Sono considerate ore di presenza le ore durante le quali i lavoratori domestici devono essere reperibili.
 
-535.200
-Art. 12
-Periodo e distribuzione delle vacanze
-1
-Il datore di lavoro stabilisce il periodo delle vacanze tenendo conto dei desideri
-dell'aiuto domiciliare per quanto compatibili con gli interessi dell'economia domestica.
-2
-Di regola le vacanze devono essere concesse per intero e nel relativo anno di servi zio, al più tardi comunque in quello successivo. Almeno due settimane di vacanze
-devono essere consecutive.
-Art. 13
-Salario durante le vacanze
-1
-Durante le vacanze deve essere versato il salario in contanti più un'indennità per
-l'eventuale perdita del salario in natura, corrispondente almeno alle quote AVS. 1)
-2
-Finché dura il rapporto di lavoro, le vacanze non possono essere compensate in denaro o con altri vantaggi.
+###### Art. 4 Computo delle ore di presenza quali ore di lavoro
 
-4. Assicurazione malattie e infortuni
-Art. 14
-Assicurazioni malattie
-1
-Il datore di lavoro ha l'obbligo di accertarsi che l'aiuto domiciliare abbia stipulato
-un contratto di assicurazione malattie. All'occorrenza e con il consenso dell'aiuto do miciliare egli deve stipularne uno a favore dello stesso.
-2
-L'assicurazione comprende le spese per la cura (medico, medicinali e spese ospedaliere), come pure un'indennità giornaliera per malattia che corrisponda almeno all'80
-percento del salario.
-3
-I premi per l'assicurazione base sono a carico dell'aiuto domiciliare, quelli per
-l'assicurazione delle indennità giornaliere sono per metà a carico del datore di lavoro
-e per metà a carico dell'aiuto domiciliare.
-4
-In caso di malattia dell'aiuto domiciliare il datore di lavoro ha il diritto di detrarre
-dal salario dovuto l'indennità per malattia pagata dall'assicurazione.
-Art. 15
-Assicurazione infortuni
-1
-Il datore di lavoro ha l'obbligo di assicurare l'aiuto domiciliare contro gli infortuni
-professionali e non professionali secondo le norme della legge federale sull'assicurazione contro gli infortuni (LAINF)2) presso una cassa malati o compagnia di assicurazione contro gli infortuni riconosciuta. Contro gli infortuni non professionali devono essere assicurati soltanto gli aiuti domiciliari che in media lavorano almeno 12
-ore alla settimana.
+<sup>1</sup> Se nello stesso giorno le ore di lavoro sono meno di sette e le ore di presenza sommate alle ore di lavoro superano le sette ore, almeno sette ore vengono computate quali ore di lavoro.
 
-1)
+<sup>2</sup> Le ore di presenza computate quali ore di lavoro non vengono più tenute in considerazione per la retribuzione delle ore di presenza.
 
-2)
+<sup>3</sup> Per il calcolo delle ore di lavoro settimanali vengono considerate soltanto le ore di lavoro prestate.
 
-4
+###### Art. 5 Straordinari
 
-Vedi al riguardo le tabelle di valutazione del salario in natura della Cassa di compensazione
-dei Grigioni (non contenute nella CSC)
-RS 832.20
+<sup>1</sup> Se si rendono necessari degli straordinari, i lavoratori domestici sono tenuti a prestarli soltanto nella misura in cui siano in grado di farlo e lo si possa in buona fede pretendere da loro.
 
-535.200
-2
+<sup>2</sup> I lavoratori domestici che hanno meno di 18 anni possono prestare straordinari solo in casi di emergenza.
 
-I premi per l'assicurazione contro gli infortuni e le malattie professionali sono a carico del datore di lavoro, quelli per l'assicurazione contro gli infortuni non professionali sono a carico dell'aiuto domiciliare.
-3
-Se l'aiuto domiciliare é inabilitato al lavoro a causa di un infortunio o di una malat tia professionale, per la durata del versamento del salario (art. 9 cpv. 2) l'indennità
-per perdita di guadagno spetta al datore di lavoro.
+<sup>3</sup> Con il consenso dei lavoratori domestici, gli straordinari possono essere compensati entro al massimo tre mesi mediante tempo libero di almeno pari durata. In assenza di una simile compensazione, per gli straordinari deve essere corrisposto il salario più un supplemento di almeno il 25 per cento.
 
-5. Fine del rapporto di lavoro
-Art. 16
-Periodo prova
-1
-Le prime due settimane dall'entrata in servizio valgono quale periodo di prova.
-Art. 17
-Disdetta
-1
-Il rapporto di lavoro può essere disdetto dal datore di lavoro e dall'aiuto domiciliare
-come segue:
-a)
-durante il periodo di prova per la fine del terzo giorno successivo alla disdetta;
-b)
-trascorso il periodo di prova fino al 5o anno di servizio compreso con un preavviso di 2 mesi per la fine di un mese;
-c)
-a partire dal 6o anno di servizio con un preavviso di 3 mesi per la fine di un
-mese.
-2
-Se il datore di lavoro ha messo a disposizione dell'aiuto domiciliare una abitazione,
-con la rescissione del rapporto di lavoro si estingue anche il diritto all'uso dell'abita zione.
-Art. 18
-Previdenza professionale e indennità di buonuscita
-1
-Per gli aiuti domiciliari non soggetti alla previdenza professionale obbligatoria il
-datore di lavoro all'atto delle rescissione del rapporto di servizio di un aiuto domici liare almeno cinquantenne con 20 o più anni di servizio deve versare la seguente indennità di buonuscita:
-a)
-20-25 anni di servizio: 2 mensili
-b)
-26-30 anni di servizio: 3 mensili
-c)
-31-35 anni di servizio: 4 mensili
-d)
-36-40 anni di servizio: 5 mensili
-e)
-oltre 40 anni di servizio: 6 mensili
+# 3. Obblighi dei datori di lavoro
 
-5
+###### Art. 6 Vitto e alloggio
 
-535.200
-6. Controversie
-Art. 19 *
-Diritto applicabile
-1
-La procedura in caso di controversie scaturienti da rapporti di lavoro di economia
-domestica si conforma alle disposizioni del codice di procedura civile 1) e della legge
-cantonale d'applicazione2).
+<sup>1</sup> Se i lavoratori domestici vivono all'interno dell'economia domestica nella quale lavorano, hanno diritto a vitto e alloggio quantitativamente e qualitativamente sufficienti, in particolare hanno diritto:
 
-7. Disposizioni finali
-Art. 20
-Diritto completivo
-1
-Per tutte le questioni concernenti il rapporto di lavoro che non sono regolate dal
-presente contratto normale di lavoro o da accordi differenti stipulati per iscritto, valgono le norme del codice svizzero delle obbligazioni (CO). 3) Per gli stranieri valgono inoltre le disposizioni speciali che li concernono.
-Art. 21
-Consegna del contratto normale di lavoro
-1
-All'inizio del rapporto di lavoro il datore di lavoro deve consegnare all'aiuto domiciliare una copia del contratto normale di lavoro.
-Art. 22
-Abrogazioni
-1
-Viene abrogato il contratto normale di lavoro per il servizio domestico del 28 agosto 1972.4)
-Art. 23
-Entrata in vigore
-1
-Il presente contratto normale di lavoro entra in vigore con il suo inserimento nella
-Amtliche Gesetzessammlung. 5)
+- a) a una camera singola che possa essere chiusa a chiave e sia sufficientemente arredata e grande, con accesso illimitato a internet che garantisca la protezione dei dati;
+- b) al co-utilizzo illimitato delle installazioni sanitarie;
+- c) a preparare autonomamente i pasti e al co-utilizzo della cucina e delle sue installazioni;
+- d) al co-utilizzo della lavanderia.
 
-1)
-2)
-3)
-4)
-5)
+<sup>2</sup> I datori di lavoro e le persone responsabili per l'economia domestica rispondono in solido per quanto riguarda il diritto dei lavoratori domestici ad alloggio e vitto sufficienti.
 
-6
+###### Art. 7 Salario per le ore di lavoro
 
-RS 312.0
-CSC 320.100
-RS 220
-RC 1972, 159
-Pubblicato soltanto in tedesco nella AGS
+<sup>1</sup> I datori di lavoro devono corrispondere ai lavoratori domestici il salario convenuto per le ore di lavoro prestate e per quelle computate, almeno il salario minimo obbligatorio previsto dal diritto federale[^5].
 
-535.200
+<sup>2</sup> Per le ore di lavoro prestate di notte è dovuto un supplemento salariale del 25 per cento.
+
+###### Art. 8 Salario per le ore di presenza
+
+<sup>1</sup> I datori di lavoro devono corrispondere ai lavoratori domestici il salario convenuto per le ore di presenza, almeno la quota seguente del salario minimo obbligatorio previsto dal diritto federale[^6]:
+
+- a) 25 per cento in caso di interventi lavorativi rari durante la notte;
+- b) 35 per cento in caso di interventi lavorativi regolari durante la notte;
+- c) 50 per cento in caso di interventi lavorativi frequenti durante la notte.
+
+<sup>2</sup> Nella media mensile sono considerati rari fino a tre interventi lavorativi a settimana durante la notte, regolari fino a un intervento lavorativo per notte e frequenti diversi interventi lavorativi per notte.
+
+###### Art. 9 Salario in caso di impedimento al lavoro
+
+<sup>1</sup> L'obbligo di continuare a versare il salario in caso di impedimento al lavoro dei lavoratori domestici vale a partire dal primo giorno di validità del contratto di lavoro, indipendentemente dalla durata convenuta del rapporto di lavoro.
+
+###### Art. 10 Versamento e conteggio
+
+<sup>1</sup> Il salario deve essere versato, corredato di un conteggio dettagliato, alla fine di ogni mese; in caso di periodi di lavoro più brevi o che terminano nel corso di un mese, il salario deve essere versato alla fine del periodo di lavoro.
+
+<sup>2</sup> Le spese per l'alloggio e il vitto dei lavoratori domestici conformemente all'articolo 6 fanno parte del salario (salario in natura). Il valore del salario in natura si conforma alle aliquote previste dal diritto federale sull'assicurazione per la vecchiaia e per i superstiti[^7]. Nel conteggio del salario può essere dedotto un importo corrispondente. Quando alloggio e vitto non vengono sfruttati, segnatamente durante le vacanze o il tempo libero, non si può procedere a una deduzione, ovvero per il salario in natura non percepito si deve versare un indennizzo.
+
+###### Art. 11 Spese di viaggio
+
+<sup>1</sup> Se i lavoratori domestici vivono all'interno dell'economia domestica nella quale lavorano, i datori di lavoro devono rimborsare le spese di viaggio con il mezzo di trasporto convenuto per la prima trasferta dal luogo di abitazione al luogo di lavoro.
+
+###### Art. 12 Pause
+
+<sup>1</sup> Il lavoro deve essere interrotto da pause aventi la seguente durata minima:
+
+- a) un quarto d'ora se le ore di lavoro quotidiane sono più di cinque e mezza;
+- b) mezz'ora se le ore di lavoro quotidiane sono più di sette;
+- c) un'ora se le ore di lavoro quotidiane sono più di nove.
+
+###### Art. 13 Lavoro notturno
+
+<sup>1</sup> Non possono essere pianificate ore di lavoro durante la notte. È considerato notte il periodo tra le ore 23 e le ore 6.
+
+<sup>2</sup> I lavoratori domestici che hanno meno di 18 anni non possono essere impiegati durante la notte, nemmeno per le ore di presenza.
+
+###### Art. 14 Tempo libero
+
+<sup>1</sup> Ogni settimana ai lavoratori domestici spettano una giornata intera nonché una mezza giornata quale tempo libero, indipendentemente dagli straordinari da prestare. In ogni caso si deve usufruire del tempo libero entro 14 giorni.
+
+<sup>2</sup> Una giornata intera libera comprende 24 ore, una mezza giornata otto ore al di fuori della notte.
+
+<sup>3</sup> Durante il tempo libero non si possono prestare ore di presenza.
+
+###### Art. 15 Vacanze
+
+<sup>1</sup> I lavoratori domestici hanno diritto alle seguenti vacanze pagate:
+
+- a) fino ai 20 anni compiuti: 5 settimane
+- b) a partire da 50 anni dopo 5 anni di servizio: 5 settimane
+- c) altrimenti: 4 settimane
+
+<sup>2</sup> Per un anno di servizio non terminato le vacanze devono essere concesse in proporzione alla durata dal rapporto di lavoro nel relativo anno di servizio.
+
+###### Art. 16 Periodo e distribuzione delle vacanze
+
+<sup>1</sup> I datori di lavoro stabiliscono il periodo delle vacanze tenendo conto dei desideri dei lavoratori domestici, per quanto compatibili con gli interessi dell'economia domestica.
+
+<sup>2</sup> Di regola le vacanze devono essere concesse in blocchi e nel relativo anno di servizio, al più tardi comunque in quello successivo. Almeno due settimane di vacanze devono essere consecutive.
+
+###### Art. 17 Documentazione
+
+<sup>1</sup> I datori di lavoro devono documentare le ore di lavoro prestate, l'orario di presenza, le ore di lavoro prestate durante l'orario di presenza, le ore di lavoro prestate durante la notte, gli straordinari, nonché le pause, il tempo libero e le vacanze. Ogni settimana i datori di lavoro e i lavoratori domestici devono apporre il visto alla documentazione. Una copia della stessa deve essere consegnata ai lavoratori domestici. I datori di lavoro devono conservare la documentazione per cinque anni.
+
+<sup>2</sup> All'inizio del rapporto di lavoro i datori di lavoro devono consegnare ai lavoratori domestici un esemplare del presente contratto normale di lavoro e dell'eventuale contratto di lavoro.
+
+# 4. Assicurazione malattia e contro gli infortuni
+
+###### Art. 18 Assicurazione malattia
+
+<sup>1</sup> I datori di lavoro devono accertarsi che i lavoratori domestici dispongano di un'assicurazione obbligatoria delle cure medico-sanitarie. Se necessario devono stipulare una tale assicurazione per i lavoratori domestici.
+
+<sup>2</sup> I premi dell'assicurazione obbligatoria delle cure medico-sanitarie sono a carico dei lavoratori domestici, quelli di un'eventuale assicurazione d'indennità giornaliera facoltativa sono a carico dei datori di lavoro e dei lavoratori domestici in ragione della metà ciascuno.
+
+###### Art. 19 Assicurazione contro gli infortuni
+
+<sup>1</sup> I datori di lavoro devono assicurare i lavoratori domestici contro gli infortuni professionali conformemente al diritto federale sull'assicurazione contro gli infortuni[^8]. Contro gli infortuni non professionali devono essere assicurati soltanto i lavoratori domestici che in media prestano almeno otto ore di lavoro a settimana.
+
+<sup>2</sup> I premi per l'assicurazione contro gli infortuni professionali sono a carico dei datori di lavoro, quelli per l'assicurazione contro gli infortuni non professionali sono a carico dei lavoratori domestici.
+
+# 5. Cessazione del rapporto di lavoro
+
+###### Art. 20 Periodo di prova
+
+<sup>1</sup> Le prime due settimane dall'entrata in servizio valgono quale periodo di prova.
+
+###### Art. 21 Disdetta
+
+<sup>1</sup> Il rapporto di lavoro può essere disdetto come segue:
+
+- a) durante il periodo di prova con un termine di disdetta di tre giorni per la fine di un giorno;
+- b) dopo il periodo di prova, nel primo anno di servizio con un termine di disdetta di un mese, dal secondo al nono anno di servizio con un termine di due mesi e a partire dal decimo anno di servizio con un termine di tre mesi per la fine di un mese.
+
+###### Art. 22 Indennità di partenza
+
+<sup>1</sup> In caso di scioglimento del rapporto di servizio, i lavoratori domestici che hanno più di 50 anni, che hanno prestato servizio per almeno 20 anni presso lo stesso datore di lavoro e che non sono soggetti alla previdenza professionale obbligatoria hanno diritto alla seguente indennità di partenza:
+
+- a) da 20 a 25 anni di servizio: 2 mensilità
+- b) da 26 a 30 anni di servizio: 3 mensilità
+- c) da 31 a 35 anni di servizio: 4 mensilità
+- d) da 36 a 40 anni di servizio: 5 mensilità
+- e) oltre 40 anni di servizio: 6 mensilità
 
 Tabella modifiche - Secondo decisione
-Decisione
-07.09.1987
-21.12.2010
 
-Entrata in vigore
-01.12.1987
-01.01.2011
-
-Elemento
-atto normativo
-Art. 19
-
-Cambiamento
-prima versione
-revisione totale
-
-Rimando AGS
--
-
-7
-
-535.200
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 26.11.2019 | 01.01.2020 | atto normativo | prima versione | 2019-028 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 19
 
-8
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 26.11.2019 | 01.01.2020 | prima versione | 2019-028 |
 
-Decisione
-07.09.1987
-21.12.2010
-
-Entrata in vigore
-01.12.1987
-01.01.2011
-
-Cambiamento
-prima versione
-revisione totale
-
-Rimando AGS
--
+[^1]: RS 220
+[^2]: CSC 210.200
+[^3]: RS 832.10
+[^4]: RS 220
+[^5]: RS 221.215.329.4
+[^6]: RS 221.215.329.4
+[^7]: RS 831.101
+[^8]: RS 832.20
