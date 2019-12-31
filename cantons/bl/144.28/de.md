@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.28"
 title: "Verordnung über das Parkieren auf Staatsareal"
 lang: "de"
-version: "2012-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/144.28/versions/1981/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/144.28/versions/2521/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3129"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Parkieren auf Staatsareal
 
-Vom 14.02.2012 (Stand 01.06.2012)
+Vom 14.02.2012 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -110,11 +110,15 @@ beschliesst:
 
 <sup>3</sup> Voraussetzung für die Parkierberechtigung nach § 4 und § 7 dieser Verordnung ist der Abschluss eines Mietvertrages mit dem Hochbauamt.
 
-<sup>4</sup> Das parkierberechtigte Fahrzeug ist mit einer gut sichtbaren, vom Hochbauamt herausgegebenen Parkiervignette zu versehen.
+<sup>4</sup> … \*
 
 <sup>5</sup> Die Gebühren für die zugeteilten Parkplätze werden vom Lohn abgezogen.
 
 <sup>6</sup> Die Berechtigung zum Parkieren erlischt bei Kündigung des Mietvertrages zur Parkierberechtigung, bei Beendigung des Mandats oder des Arbeitsverhältnisses.
+
+###### § 11a \* Kontrolle
+
+<sup>1</sup> Die Kontrolle der Parkierberechtigung erfolgt über die im Zusammenhang mit einem Mietvertrag erfassten Kontrollschilder.
 
 ###### § 12 Einrichtungen zur Erhebung von Gebühren
 
@@ -126,7 +130,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung vom 10. November 1992[^3] über das Parkieren auf Staatsareal wird aufgehoben.
 
-<sup>2</sup> Die mit der bisherigen Verordnung ausgegebenen Parkiervignetten verlieren per 1. Juni 2012 ihre Gültigkeit.
+<sup>2</sup> Die mit der bisherigen Verordnung ausgegebenen Parkiervignetten verlieren per 1. Januar 2020 ihre Gültigkeit. \*
 
 ###### § 14 Inkrafttreten
 
@@ -141,12 +145,18 @@ GS 37.0825
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 14.02.2012 | 01.06.2012 | Erlass | Erstfassung | GS 37.0825 |
+| 10.12.2019 | 01.01.2020 | § 11 Abs. 4 | aufgehoben | GS 2019.077 |
+| 10.12.2019 | 01.01.2020 | § 11a | eingefügt | GS 2019.077 |
+| 10.12.2019 | 01.01.2020 | § 13 Abs. 2 | geändert | GS 2019.077 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 14.02.2012 | 01.06.2012 | Erstfassung | GS 37.0825 |
+| § 11 Abs. 4 | 10.12.2019 | 01.01.2020 | aufgehoben | GS 2019.077 |
+| § 11a | 10.12.2019 | 01.01.2020 | eingefügt | GS 2019.077 |
+| § 13 Abs. 2 | 10.12.2019 | 01.01.2020 | geändert | GS 2019.077 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In Kraft seit 1. August 2012.
