@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/38979/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/194021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7642"
 format: "pdf"
 ---
 
 III F/1/1
 Kantonale Ordnungsbussenverordnung
-Vom 17. September 2013 (Stand 1. Juli 2018)
+Vom 17. September 2013 (Stand 1. Januar 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 28 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG
@@ -40,11 +40,12 @@ Das Ordnungsbussenverfahren ist anwendbar, wenn das zuständige Polizei- oder Ko
 Nicht zur Anwendung gelangt das Ordnungsbussenverfahren, wenn:
 a.
 die beschuldigte Person jemanden gefährdet oder verletzt oder erheblichen Sachschaden verursacht hat;
-b. * der beschuldigten Person eine Widerhandlung vorgeworfen wird, die
-im konkreten Fall offensichtlich nicht mehr leicht wiegt;
+b. *
+der beschuldigten Person eine Widerhandlung vorgeworfen wird,
+die im konkreten Fall offensichtlich nicht mehr leicht wiegt;
 c.
-die beschuldigte Person das Ordnungsbussenverfahren für die ihr vorgeworfene Widerhandlung oder für einen Teil der ihr vorgeworfenen
-Widerhandlungen ablehnt.
+die beschuldigte Person das Ordnungsbussenverfahren für die ihr
+vorgeworfene Widerhandlung oder für einen Teil der ihr vorgeworfenen Widerhandlungen ablehnt.
 3
 Liegt nur ein geringfügiges Versehen vor, kann vom zuständigen Polizeioder Kontrollorgan von einer Ordnungsbusse abgesehen werden.
 1
@@ -90,14 +91,14 @@ Zuständige Polizei- und Kontrollorgane
 
 Neben den Angehörigen der Kantonspolizei sind zur Erhebung von Ordnungsbussen ermächtigt:
 a.
-die Jagdaufsichtsorgane gemäss Artikel 27 der Jagdverordnung 1) im
-Bereich der Jagd;
+die Jagdaufsichtsorgane gemäss Artikel 27 der Jagdverordnung 1)
+im Bereich der Jagd;
 b.
 die Organe der Fischereiaufsicht gemäss Artikel 10 des kantonalen Fischereigesetzes2) im Bereich der Fischerei;
 c.
-die Aufsichtsorgane über den Natur- und Heimatschutz gemäss Artikel
-40 der kantonalen Natur- und Heimatschutzverordnung 3) im Bereich
-des Natur- und Heimatschutzes.
+die Aufsichtsorgane über den Natur- und Heimatschutz gemäss
+Artikel 40 der kantonalen Natur- und Heimatschutzverordnung 3) im
+Bereich des Natur- und Heimatschutzes.
 2
 Die Bussen dürfen nur vor Ort erhoben werden, wenn die Polizei- und
 Kontrollorgane die Widerhandlung in amtlicher Funktion festgestellt haben.
@@ -183,13 +184,15 @@ Ruhe, Ordnung, Sicherheit, Rechtspflege
 (alle Beträge in Bussenkatalog und -tarif in Fr.):
 1.
 Nichtbefolgen von Anordnungen, Verfahrensdisziplin
-(Art. 5 Einführungsgesetz zum Schweizerischen Strafgesetzbuch [EG StGB]) 1)
+(Art. 5 Einführungsgesetz zum Schweizerischen
+Strafgesetzbuch [EG StGB]) 1)
 150.–
 2.
 Nichtangabe des Namens (Art. 6 EG StGB)
 100.–
 3.
-Unberechtigtes Tragen einer Uniform (Art. 7 EG StGB)
+Unberechtigtes Tragen einer Uniform (Art. 7 EG
+StGB)
 150.–
 4.
 Ruhestörung (Art. 10 EG StGB)
@@ -204,38 +207,48 @@ Grober Unfug (Art. 10 EG StGB)
 Bettelei (Art. 11 EG StGB)
 100.–
 8.
-Nicht gehörige Verwahrung oder Unterlassung von Vorsichtsmassnah-men beim Halten gefährlicher Tiere (Art.
-12 EG StGB)
+Nicht gehörige Verwahrung oder Unterlassung von
+Vorsichtsmassnah-men beim Halten gefährlicher
+Tiere (Art. 12 EG StGB)
 150.–
 9.
 Herbeiführen einer Gefahr durch Reizen oder Scheumachen von Tieren (Art. 13 EG StGB)
 150.–
-10. Verrichten der Notdurft (Art. 15 Abs. 1 EG StGB)
+10.
+Verrichten der Notdurft (Art. 15 Abs. 1 EG StGB)
 100.–
-11. Verunreinigungen von Gebäuden und Anlagen (Art. 15
-Abs. 2 EG StGB)
+11.
+Verunreinigungen von Gebäuden und Anlagen (Art.
+15 Abs. 2 EG StGB)
 150.–
-12. Verbotenes Beseitigen von Kleinabfällen, sog. Littering
-(Art. 15 Abs. 3 EG StGB)
+12. *
+Littering (Art. 15 Abs. 3 EG StGB):
+a. *
+einzelne Abfälle (Zigarettenstummel, Getränkedosen usw.)
 60.–
-13. Plakatentfernung (Art. 16 EG StGB)
+b. *
+mehrere Abfälle bis zum Volumen von fünf
+Litern, Aschenbecherinhalt
 150.–
-14. Unbewilligtes Anbringen von Reklamen an Kantonsstrassen (Art. 4 Abs. 2 Reklameverordnung)2)
+c. *
+Kehrichtsack
+300.–
+13.
+Plakatentfernung (Art. 16 EG StGB)
 150.–
-15. Ausübung verbotener Tätigkeiten an öffentlichen Ruhetagen (Art. 3 Ruhetagsgesetz)3)
+14.
+Unbewilligtes Anbringen von Reklamen an Kantonsstrassen (Art. 4 Abs. 2 Reklameverordnung)2)
+150.–
+15.
+Ausübung verbotener Tätigkeiten an öffentlichen
+Ruhetagen (Art. 3 Ruhetagsgesetz) 3)
 300.–
-16. Ausübung verbotener Tätigkeiten an hohen Feiertagen
-(Art. 4 Ruhetagsgesetz)
+16.
+Ausübung verbotener Tätigkeiten an hohen Feiertagen (Art. 4 Ruhetagsgesetz)
 300.–
-17. Missachtung der Bewilligungspflicht für die Ausübung
-einer gastgewerblichen Tätigkeit (Art. 6 Gastgewerbegesetz)4)
+17.
+Missachtung der Bewilligungspflicht für die Ausübung einer gastgewerblichen Tätigkeit (Art. 6 Gastgewerbegesetz)4)
 300.–
-18. Eröffnung und Betrieb von Spielsalons und ähnlichen
-Lokalitäten ohne Bewilligung (Art. 18 Abs. 3 Gastgewerbegesetz)
-300.–
-19. Aufstellen von Spielautomaten ohne Bewilligung (Art. 18
-Abs. 3 Gastgewerbegesetz)
-200.–
 1
 
 1)
@@ -251,6 +264,8 @@ GS IX B/21/1
 GS IX B/22/1
 
 III F/1/1
+18.
+19.
 20.
 
 21.
@@ -266,38 +281,44 @@ III F/1/1
 30.
 
 31.
-32.
 
-1)
-2)
-3)
+4)
+5)
 
-Missachtung der Schliessungs- und Öffnungszeiten (Art.
-12 ff. Gastgewerbegesetz; Art. 13 Verordnung über
-Spiel- und Musikautomaten, Spielsalons und Diskotheken1))
+Eröffnung und Betrieb von Spielsalons und ähnlichen Lokalitäten ohne Bewilligung (Art. 18 Abs. 3
+Gastgewerbegesetz)
+Aufstellen von Spielautomaten ohne Bewilligung
+(Art. 18 Abs. 3 Gastgewerbegesetz)
+Missachtung der Schliessungs- und Öffnungszeiten
+(Art. 12 ff. Gastgewerbegesetz; Art. 13 Verordnung
+über Spiel- und Musikautomaten, Spielsalons und
+Diskotheken4))
 Belästigung der Nachbarschaft durch übermässige
 Einwirkungen (Art. 15 Abs. 2 Bst. a Gastgewerbegesetz)
-Missachtung des Verbots der Abgabe von alkoholischen
-Getränken (Art. 16 Gastgewerbegesetz)
-Missachtung des Verbots der Abgabe von gebrannten
-Wassern (Art. 21 Gastgewerbegesetz)
-Aufhalten in einem Betrieb nach Ablauf der Karenzzeit
-(Art. 24 Abs. 2 Gastgewerbegesetz; Art. 13 Abs. 2 Verordnung über Spiel- und Musikautomaten, Spielsalons
-und Diskotheken)
-Missachtung des Konsumationsverbots (Art. 16 Verordnung über Spiel- und Musikautomaten, Spielsalons und
+Missachtung des Verbots der Abgabe von alkoholischen Getränken (Art. 16 Gastgewerbegesetz)
+Missachtung des Verbots der Abgabe von gebrannten Wassern (Art. 21 Gastgewerbegesetz)
+Aufhalten in einem Betrieb nach Ablauf der Karenzzeit (Art. 24 Abs. 2 Gastgewerbegesetz; Art. 13 Abs.
+2 Verordnung über Spiel- und Musikautomaten,
+Spielsalons und Diskotheken)
+Missachtung des Konsumationsverbots (Art. 16 Verordnung über Spiel- und Musikautomaten, Spielsalons und Diskotheken)
+Missachtung der Kontrollpflicht (Art. 19 Verordnung
+über Spiel- und Musikautomaten, Spielsalons und
 Diskotheken)
-Missachtung der Kontrollpflicht (Art. 19 Verordnung über
-Spiel- und Musikautomaten, Spielsalons und Diskotheken)
 Verbotene Benützung von Fussgängerwegen durch
-Fahrzeuge (Art. 23 Strassengesetz) 2)
-Verbotene Beförderung von Gegenständen (Art. 27 Bst.
-a Strassengesetz)
+Fahrzeuge (Art. 23 Strassengesetz) 5)
+Verbotene Beförderung von Gegenständen (Art. 27
+Bst. a Strassengesetz)
 Verbotene Einleitung von Flüssigkeiten in die
-Strassenentwässerungsanlagen (Art. 27 Bst. b Strassengesetz)
-Anpflanzungen, Hecken, Einfriedungen, Abschrankungen, Materialablagerungen, Verkaufsstände und dergleichen, welche die Sicherheit oder die Flüssigkeit des Verkehrs beeinträchtigen können (Art. 76 Abs. 1 Strassengesetz)
-Einzäunung mit scharfen Spitzen (Stacheldraht) an öffentlichen Strassen (Art. 76 Abs. 2 Strassengesetz)
-Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege (Art. 1 Gesetz über die
-Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege)3)
+Strassenentwässerungsanlagen (Art. 27 Bst. b
+Strassengesetz)
+Anpflanzungen, Hecken, Einfriedungen, Abschrankungen, Materialablagerungen, Verkaufsstände und
+dergleichen, welche die Sicherheit oder die Flüssigkeit des Verkehrs beeinträchtigen können (Art. 76
+Abs. 1 Strassengesetz)
+Einzäunung mit scharfen Spitzen (Stacheldraht) an
+öffentlichen Strassen (Art. 76 Abs. 2 Strassengesetz)
+
+300.–
+200.–
 
 300.–
 200.–
@@ -314,49 +335,53 @@ Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege)3)
 100.–
 100.–
 
-200.–
-
 GS IX B/22/7
 GS VII C/11/1
-GS VII D/11/3
 
 5
 
 III F/1/1
+32.
+
 Art. 13
+
+Verwendung von Motorfahrzeugen ausserhalb der
+öffentlichen Strassen und Wege (Art. 1 Gesetz über
+die Verwendung von Motorfahrzeugen ausserhalb
+der öffentlichen Strassen und Wege)1)
+
+200.–
 
 Natur- und Heimatschutz
 
 Übertretungen in diesem Bereich werden mit folgenden Bussen geahndet:
 1.
-Sammeln von mehr als 2 kg Pilzen pro Tag (Art. 1 Abs. 1
-Verordnung über den Schutz der Pilze)1)
+Sammeln von mehr als 2 kg Pilzen pro Tag (Art. 1
+Abs. 1 Verordnung über den Schutz der Pilze) 2)
 200.–
 2.
-Sammeln von Pilzen ausserhalb der erlaubten Zeit (Art. 1
-Abs. 2 Verordnung über den Schutz der Pilze)
+Sammeln von Pilzen ausserhalb der erlaubten Zeit
+(Art. 1 Abs. 2 Verordnung über den Schutz der Pilze)
 200.–
 3.
-Sammeln von Pilzen an organisierten Veranstaltungen
-(Art. 2 Verordnung über den Schutz der Pilze)
+Sammeln von Pilzen an organisierten Veranstaltungen (Art. 2 Verordnung über den Schutz der Pilze)
 200.–
 4.
 Verstoss gegen die Bestimmungen über geschützte
-Pflanzenarten und Tiere (Art. 2, 3 und 5 Verordnung über
-den Arten und Biotopschutz)2)
+Pflanzenarten und Tiere (Art. 2, 3 und 5 Verordnung
+über den Arten und Biotopschutz)3)
 250.–
 5.
-Verstoss gegen die Leinenpflicht in vom Regierungsrat
-bestimmten Schutzgebieten (Art. 11 Abs. 1 Gesetz über
-den Natur- und Heimatschutz)3)
+Verstoss gegen die Leinenpflicht in vom Regierungsrat bestimmten Schutzgebieten (Art. 11 Abs. 1
+Gesetz über den Natur- und Heimatschutz)4)
 100.–
 6.
-Widerhandlungen gegen Natur- und Heimatschutz i.S.v.
-Artikel 702 ZGB (Art. 14 EG StGB)4)
+Widerhandlungen gegen Natur- und Heimatschutz
+i.S.v. Artikel 702 ZGB (Art. 14 EG StGB)5)
 150.–
 7.
-Missachtung der Massnahmen bei Weidezäunen (Art. 14
-Kantonales Tierschutz- und Tierseuchengesetz) 5)
+Missachtung der Massnahmen bei Weidezäunen
+(Art. 14 Kantonales Tierschutz- und Tierseuchengesetz)6)
 150.–
 1
 
@@ -366,26 +391,16 @@ Umweltschutz
 
 Übertretungen in diesem Bereich werden mit folgenden Bussen geahndet:
 1.
-Missachtung der Strafbestimmungen des Gewässerschutzgesetzes (Art. 24 Einführungsgesetz zum Gewässerschutzgesetz)6)
+Missachtung der Strafbestimmungen des Gewässerschutzgesetzes (Art. 24 Einführungsgesetz zum
+Gewässerschutzgesetz)7)
 300.–
 2.
-Verbrennen von Abfällen im Freien (Art. 16 Abs. 1 Kantonales Umwelt-schutzgesetz)7)
+Verbrennen von Abfällen im Freien (Art. 16 Abs. 1
+Kantonales Umwelt-schutzgesetz)8)
 200.–
 3.
-Abbrennen von dürrem Gras, Streue, Schilf oder Hecken
-(Art. 22 Abs. 3 Kantonale Natur- und Heimatschutzverordnung
+Abbrennen von dürrem Gras, Streue, Schilf oder Hecken (Art. 22 Abs. 3 Kantonale Natur- und Heimatschutzverordnung
 100.–
-4.
-Ausführen oder ausführen lassen gewerbsmässiger
-Holzernte- und Motorsägearbeiten ohne Grundausbildung (Art. 27 Einführungsgesetz zum Bundesgesetz
-über den Wald)8)
-150.–
-5.
-Unrechtmässiges Entfachen von Feuer im Wald (Art. 26
-Einführungsgesetz zum Bundesgesetz über den Wald)
-200.–
-6. * ……
-7. * ……
 1
 
 1)
@@ -399,6 +414,7 @@ Einführungsgesetz zum Bundesgesetz über den Wald)
 
 6
 
+GS VII D/11/3
 GS IV G/3/3
 GS IV G/3/1
 GS IV G/1/1
@@ -406,74 +422,106 @@ GS III E/1
 GS IV G/3/2
 GS VIII B/21/1
 GS VIII B/1/3
-GS IX E/1/1
 
 III F/1/1
-8. * ……
-9. * ……
+4.
+
+5.
+6.–9. *
 Art. 15
+
+Ausführen oder ausführen lassen gewerbsmässiger
+Holzernte- und Motorsägearbeiten ohne Grundausbildung (Art. 27 Einführungsgesetz zum Bundesgesetz über den Wald)2)
+Unrechtmässiges Entfachen von Feuer im Wald (Art.
+26 Einführungsgesetz zum Bundesgesetz über den
+Wald)
+……
+
+150.–
+200.–
 
 Jagd
 
 Übertretungen in diesem Bereich werden mit folgenden Bussen geahndet:
-1.
-Nichtmitführen des Jagdpatents (Art. 21 Jagdverordnung)
-40.–
+1. *
+……
 2.
-Leisten von Jagdbeihilfe ohne Jagdberechtigung (Art. 24
-Jagdverordnung)
+Leisten von Jagdbeihilfe ohne Jagdberechtigung
+(Art. 24 Jagdverordnung)
 150.–
-3. * Unnötige Beunruhigung oder Störung des Wildes (Art. 33
-Abs. 1 Jagdverordnung, Art. 5 Wildruhezonenverordnung)
+3. *
+Unnötige Beunruhigung oder Störung des Wildes
+(Art. 33 Abs. 1 Jagdverordnung, Art. 5 Wildruhezonenverordnung)
 150.–
-4. * Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1 Jagdverordnung, Art. 6 Abs. 1 Bst. a Wildruhezonenverordnung)
+4. *
+Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1
+Jagdverordnung, Art. 6 Abs. 1 Bst. a Wildruhezonenverordnung)
 100.–
 5.
 Verstoss gegen den Einsatz von Jagdhunden (Art. 4
 Jagdhundeverordnung)3)
 100.–
 6.
-Verstoss gegen das Führen von Hunden auf der Jagd
-(Art. 8 Jagdhundeverordnung)
+Verstoss gegen das Führen von Hunden auf der
+Jagd (Art. 8 Jagdhundeverordnung)
 100.–
+6a. *
+Verstoss gegen die Markierungspflicht bei erlegtem
+Schalenwild (Art. 7 Abs. 1 Bst. c Jagdgesetz, Jagdvorschriften).
+40.–
 7.
-Verstoss gegen die Vorweisungspflicht bei markierten
-Tieren (Art. 7 Abs. 3 Jagdgesetz,4) Jagdvorschriften)
+Verstoss gegen die Vorweisungspflicht bei markierten Tieren (Art. 7 Abs. 3 Jagdgesetz,4) Jagdvorschriften)
 100.–
 8.
-Unvollständiges Ausfüllen der Abschussmeldung ohne
-die zwingenden Angaben wie Geschlecht des Schalenwildes, Laktationszustand des Gesäuges (Art. 7 Abs. 3
-Jagdgesetz; Jagdvorschriften)
+Unvollständiges Ausfüllen der Abschussmeldung
+ohne die zwingenden Angaben wie Geschlecht des
+Schalenwildes, Laktationszustand des Gesäuges
+(Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 40.–
 9.
-Nichtmitführen der Abschussmeldung oder des Abschusskontrollbuches während dem Wildtransport (Art.
-7 Abs. 3 Jagdgesetz; Jagdvorschriften)
+Nichtmitführen der Abschussmeldung oder des Abschusskontrollbuches während dem Wildtransport
+(Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 100.–
-10. Verstoss gegen die Bestimmungen über die Benützung
-von Motorfahrzeugen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
+10.
+Verstoss gegen die Bestimmungen über die Benützung von Motorfahrzeugen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 100.–
-11. Verstoss gegen die Deklarationspflicht von Fahrzeugen
-inklusive unerlaubtes Parkieren auf Waldstrassen während der Jagd (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
-40.–
-12. Verstoss gegen die Kennzeichnungspflicht von Kastenfallen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
-50.–
-13. * Betreten der Wildruhezonen mit Hängegleitern, Fallschirmen und ähnlichen Fluggeräten (Art. 6 Abs. 1 Bst. c
-Wildruhezonenverordnung)
-150.–
-14. * Starten, Landen und Überfliegen mit unbemannten Fluggeräten bis 30 Kilogramm (Art. 6 Abs. 1 Bst. d Wildruhezonenverordnung)
-200.–
 1
 
+2)
 3)
 4)
 
+GS IX E/1/1
 GS VI E/212/3
 GS VI E/211/1
 
 7
 
 III F/1/1
+11.
+
+12.
+13. *
+14. *
+
 Art. 16
+
+Verstoss gegen die Deklarationspflicht von Fahrzeugen inklusive unerlaubtes Parkieren auf Waldstrassen während der Jagd (Art. 7 Abs. 3 Jagdgesetz;
+Jagdvorschriften)
+Verstoss gegen die Kennzeichnungspflicht von Kastenfallen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
+Betreten der Wildruhezonen mit Hängegleitern, Fallschirmen
+und
+ähnlichen
+Fluggeräten
+(Art. 6 Abs. 1 Bst. c Wildruhezonenverordnung)
+Starten, Landen und Überfliegen mit unbemannten
+Fluggeräten bis 30 Kilogramm (Art. 6 Abs. 1 Bst. d
+Wildruhezonenverordnung)
+
+40.–
+50.–
+100.–
+200.–
 
 Fischerei
 
@@ -482,41 +530,64 @@ Fischerei
 Fischen ohne Patent (Art. 12 Kantonales Fischereigesetz)
 200.–
 2.
-Missachtung eines Uferbegehungsverbotes (Art. 13 Abs.
-3 Kantonales Fischereigesetz)
+Missachtung eines Uferbegehungsverbotes (Art. 13
+Abs. 3 Kantonales Fischereigesetz)
 100.–
 3.
-Betreten und Befischen von Schilfgebieten in stehenden
-Gewässern (Art. 14 Kantonales Fischereigesetz)
+Betreten und Befischen von Schilfgebieten in stehenden Gewässern (Art. 14 Kantonales Fischereigesetz)
 100.–
-4.
-Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern vom 1. Oktober bis 31. März (Art. 16
-Kantonales Fischereigesetz)
-100.–
+4. *
+……
 5.
-Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1 Verordnung über die Fischerei)2)
+Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1
+Verordnung über die Fischerei) 1)
 40.–
-6. * Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1
-Abs. 2 Verordnung über die Fischerei; Art. 6 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung3))
+6. *
+Verstoss gegen die zulässige Anzahl Angelgeräte
+(Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 6
+Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung2))
 150.–
-7. * Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 9
-Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
+7. *
+Fischen von einem Boot oder einem anderen
+schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 9 Abs. 1 Verordnung über den Vollzug
+zur Fischereigesetzgebung)
 100.–
-8. * Verstoss gegen das Wat- und Betretungsverbot (Art. 14
-Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung)
+8. *
+Verstoss gegen das Wat- und Betretungsverbot (Art.
+14 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung)
 200.–
-9. * Verstoss gegen das Nachtfangverbot (Art. 14 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
+9. *
+Verstoss gegen das Nachtfangverbot (Art. 14 Abs. 1
+Verordnung über den Vollzug zur Fischereigesetzgebung)
 100.–
-10. * Unterschreitung des festgelegten Schonmasses bis 2
-cm (Art. 17 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
-100.–
-11. * Nichtmitführen, unkorrektes oder verspätetes Ausfüllen
-der Fischfangstatistik (Art. 19 Abs. 1, 4 und 5 Verordnung über den Vollzug zur Fischereigesetzgebung)
+10. *
+……
+1
+
+1)
+2)
+
+8
+
+GS VI E/31/2
+GS VI E/31/3
+
+III F/1/1
+11. *
+
+12. *
+
+13. *
+
+Nichtmitführen, unkorrektes oder verspätetes Ausfüllen der Fischfangstatistik (Art. 19 Abs. 1, 4 und 5
+Verordnung über den Vollzug zur Fischereigesetzgebung)
+Verwendung unerlaubter Köder, Verwendung lebender Köderfische und Anfütterung der Fische (Art. 10
+Abs. 1 bis 3 Verordnung über den Vollzug zur Fischereigesetzgebung)
+Verstoss gegen die Bestimmungen über die Verwendung von Widerhaken (Art. 6 Abs. 3 und 4 Verordnung über den Vollzug der Fischereigesetzgebung)
+
 50.–
-12. * Verwendung unerlaubter Köder, Verwendung lebender
-Köderfische und Anfütterung der Fische (Art. 10 Abs. 1
-bis 3 Verordnung über den Vollzug zur Fischereigesetzgebung)
-100.1
+
+100.150.–
 
 4. Übergangsbestimmung
 Art. 17
@@ -524,13 +595,7 @@ Das Ordnungsbussenverfahren ist anwendbar auf Übertretungen, die nach
 Inkrafttreten dieser Verordnung begangen werden.
 1
 
-2)
-3)
-
-8
-
-GS VI E/31/2
-GS VI E/31/3
+9
 
 III F/1/1
 
@@ -715,7 +780,107 @@ aufgehoben
 
 SBE 2018 19
 
-9
+18.02.2020
+
+01.01.2020
+
+Art. 12 Abs. 1, 12.
+
+geändert
+
+SBE 2020 04
+
+18.02.2020
+
+01.01.2020
+
+Art. 12 Abs. 1, 12., a.
+
+eingefügt
+
+SBE 2020 04
+
+18.02.2020
+
+01.01.2020
+
+Art. 12 Abs. 1, 12., b.
+
+eingefügt
+
+SBE 2020 04
+
+18.02.2020
+
+01.01.2020
+
+Art. 12 Abs. 1, 12., c.
+
+eingefügt
+
+SBE 2020 04
+
+18.02.2020
+
+01.01.2020
+
+Art. 15 Abs. 1, 1.
+
+aufgehoben
+
+SBE 2020 04
+
+18.02.2020
+
+01.01.2020
+
+Art. 15 Abs. 1, 6a.
+
+eingefügt
+
+SBE 2020 04
+
+18.02.2020
+
+01.01.2020
+
+Art. 15 Abs. 1, 13.
+
+geändert
+
+SBE 2020 04
+
+18.02.2020
+
+01.01.2020
+
+Art. 16 Abs. 1, 4.
+
+aufgehoben
+
+SBE 2020 04
+
+18.02.2020
+
+01.01.2020
+
+Art. 16 Abs. 1, 10.
+
+aufgehoben
+
+SBE 2020 04
+
+18.02.2020
+
+01.01.2020
+
+Art. 16 Abs. 1, 13.
+
+eingefügt
+
+SBE 2020 04
+
+10
 
 III F/1/1
 
@@ -739,6 +904,46 @@ Art. 2 Abs. 2, b.
 geändert
 
 SBE 2018 19
+
+Art. 12 Abs. 1, 12.
+
+18.02.2020
+
+01.01.2020
+
+geändert
+
+SBE 2020 04
+
+Art. 12 Abs. 1, 12., a.
+
+18.02.2020
+
+01.01.2020
+
+eingefügt
+
+SBE 2020 04
+
+Art. 12 Abs. 1, 12., b.
+
+18.02.2020
+
+01.01.2020
+
+eingefügt
+
+SBE 2020 04
+
+Art. 12 Abs. 1, 12., c.
+
+18.02.2020
+
+01.01.2020
+
+eingefügt
+
+SBE 2020 04
 
 Art. 14 Abs. 1, 6.
 
@@ -780,6 +985,16 @@ aufgehoben
 
 SBE 2018 19
 
+Art. 15 Abs. 1, 1.
+
+18.02.2020
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 04
+
 Art. 15 Abs. 1, 3.
 
 25.10.2016
@@ -800,6 +1015,16 @@ geändert
 
 SBE 2016 31
 
+Art. 15 Abs. 1, 6a.
+
+18.02.2020
+
+01.01.2020
+
+eingefügt
+
+SBE 2020 04
+
 Art. 15 Abs. 1, 13.
 
 25.10.2016
@@ -810,6 +1035,16 @@ eingefügt
 
 SBE 2016 31
 
+Art. 15 Abs. 1, 13.
+
+18.02.2020
+
+01.01.2020
+
+geändert
+
+SBE 2020 04
+
 Art. 15 Abs. 1, 14.
 
 25.10.2016
@@ -819,6 +1054,16 @@ Art. 15 Abs. 1, 14.
 eingefügt
 
 SBE 2016 31
+
+Art. 16 Abs. 1, 4.
+
+18.02.2020
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 04
 
 Art. 16 Abs. 1, 6.
 
@@ -870,6 +1115,16 @@ geändert
 
 SBE 2015 01
 
+Art. 16 Abs. 1, 10.
+
+18.02.2020
+
+01.01.2020
+
+aufgehoben
+
+SBE 2020 04
+
 Art. 16 Abs. 1, 11.
 
 25.11.2014
@@ -900,4 +1155,14 @@ eingefügt
 
 SBE 2015 01
 
-10
+Art. 16 Abs. 1, 13.
+
+18.02.2020
+
+01.01.2020
+
+eingefügt
+
+SBE 2020 04
+
+11
