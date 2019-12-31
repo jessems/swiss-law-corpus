@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.353"
 title: "Reglement über die Einschätzung und Schadenerledigung bei Gebäuden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/180585/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/180587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32077"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 über die Einschätzung und Schadenerledigung bei
 Gebäuden (Schätzungsreglement)
-Vom 7. Dezember 2007 (Stand 1. Januar 2015)
+Vom 7. Dezember 2007 (Stand 1. Januar 2020)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherungsanstalt,
 gestützt auf § 16 des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) 1) vom 19. September 2006,
@@ -22,18 +22,13 @@ beschliesst:
 
 1. Organisation
 § 1
-1
-Die Geschäftsleitung setzt für die Einschätzung und Schadenerledigung bei Gebäuden Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen
+1 Die Geschäftsleitung setzt für die Einschätzung und Schadenerledigung bei Gebäuden Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen
 und -experten ein. *
-2
-Sie sorgt dabei für eine zweckmässige Arbeitsaufteilung.
-2bis
-Die Schätzungsexpertinnen und -experten beziehungsweise die Schadenexpertinnen und -experten werden nach Bedarf örtlich auf Regionen zugeteilt. *
-3
-Die Geschäftsleitung kann vorübergehend Hilfskräfte für Schätzungsarbeiten einstellen, sofern der Arbeitsanfall dies erfordert. *
+2 Sie sorgt dabei für eine zweckmässige Arbeitsaufteilung.
+2bis Die Schätzungsexpertinnen und -experten beziehungsweise die Schadenexpertinnen und -experten werden nach Bedarf örtlich auf Regionen zugeteilt. *
+3 Die Geschäftsleitung kann vorübergehend Hilfskräfte für Schätzungsarbeiten einstellen, sofern der Arbeitsanfall dies erfordert. *
 § 2
-1
-Die Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen
+1 Die Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen
 und -experten führen Einschätzungen, Schadenerledigungen und Schätzungsrevisionen durch und nehmen Aufgaben im Zusammenhang mit der Elementarschadenprävention wahr. *
 
 1)
@@ -46,35 +41,28 @@ AGS 2008 S. 4
 1
 
 673.353
-2
+2 Zur Ermittlung von speziellen Versicherungswerten können die Schätzungsexper-
 
-Zur Ermittlung von speziellen Versicherungswerten können die Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen und -experten in Absprache mit der Chefschätzerin beziehungsweise dem Chefschätzer externe Beratende beiziehen. *
+tinnen und -experten beziehungsweise Schadenexpertinnen und -experten in Absprache mit der Chefschätzerin beziehungsweise dem Chefschätzer externe Beratende beiziehen. *
 § 3
-1
-Den Versicherten ist der Zeitpunkt der Schätzung rechtzeitig bekannt zu geben.
-2
-Die Versicherten haben der Schätzung beizuwohnen oder sich vertreten zu lassen.
+1 Den Versicherten ist der Zeitpunkt der Schätzung rechtzeitig bekannt zu geben.
+2 Die Versicherten haben der Schätzung beizuwohnen oder sich vertreten zu lassen.
 Es ist Zutritt zu allen Räumen zu gewähren, auch zu jenen anderer Nutzungsberechtigter.
-3
-Die Versicherten sind verpflichtet, den Schätzungsexpertinnen und -experten auf
+3 Die Versicherten sind verpflichtet, den Schätzungsexpertinnen und -experten auf
 Verlangen alle wünschbaren Auskünfte, insbesondere hinsichtlich der gefahrenerhöhenden Umstände, zu erteilen und die notwendigen Unterlagen (Baupläne, Bauabrechnungen usw.) vorzulegen. *
-4
-Die Gebäudeversicherung hat insbesondere von sich aus eine Schätzung anzuordnen, wenn in Erfahrung gebracht wird, dass der Wert eines Gebäudes der Einschätzung nicht mehr entspricht.
+4 Die Gebäudeversicherung hat insbesondere von sich aus eine Schätzung anzuordnen, wenn in Erfahrung gebracht wird, dass der Wert eines Gebäudes der Einschätzung nicht mehr entspricht.
 § 4
-1
-Die Schätzung erfolgt auf Grund einer eingehenden Besichtigung des Gebäudes
+1 Die Schätzung erfolgt auf Grund einer eingehenden Besichtigung des Gebäudes
 nach den in diesem Reglement enthaltenen Bewertungsnormen.
 
 2. Einschätzung der Gebäude
 § 5
-1
-Bei allen Gebäuden sind der Neuwert und der Zeitwert zu schätzen.
+1 Bei allen Gebäuden sind der Neuwert und der Zeitwert zu schätzen.
 § 6
-Als Neuwert eines Gebäudes gelten die mittleren Reproduktionskosten, welche für
+1 Als Neuwert eines Gebäudes gelten die mittleren Reproduktionskosten, welche für
 die Erstellung eines gleichartigen Gebäudes im Zeitpunkt der Schätzung erforderlich
 wären. Inbegriffen sind die Kosten für Honorare, Bauplatzinstallationen sowie Baureinigung.
-2
-Bei der Schätzung des Neuwerts sind die Kosten für folgende Aufwendungen nicht
+2 Bei der Schätzung des Neuwerts sind die Kosten für folgende Aufwendungen nicht
 zu berücksichtigen:
 a)
 Bodenerwerb,
@@ -82,7 +70,6 @@ b)
 Arbeiten für die Vorbereitung und den Aushub der Baugrube,
 c)
 Besondere bauliche Vorrichtungen zur Verstärkung des Baugrundes (Spezialfundationen),
-1
 
 2
 
@@ -99,56 +86,43 @@ aufweisen wie Einfriedigungen, Stützmauern, freiliegende Treppen und Terrassen,
 usw. Diese Anlagen können in die freiwillige Umgebungsversicherung eingeschlossen werden.
 
 § 7
-Sollen Bestandteile der Liegenschaft, auf der das Gebäude steht, gestützt auf § 33
+1 Sollen Bestandteile der Liegenschaft, auf der das Gebäude steht, gestützt auf § 33
 Abs. 2 lit. a GebVG freiwillig mitversichert werden (Umgebungsversicherung), sind
 sie im Schätzungsprotokoll mit Wertangabe aufzuführen.
-2
-Zusätzliche Aufräumungskosten können, soweit sie in der Grunddeckung nicht
-enthalten sind, als feste Summe oder in Prozenten der Versicherungssumme vereinbart werden.
-1
-
+2 Zusätzliche Aufräumungskosten können, soweit sie in der Grunddeckung nicht
+enthalten sind, freiwillig versichert werden (Aufräumungskostenversicherung). *
+3 Die Entschädigung für die Aufräumungskostenversicherung ist auf maximal den
+für das versicherte Gebäude festgelegten Versicherungswert beschränkt. *
+4 Bei Abbruchobjekten ist die Entschädigung für die Aufräumungskostenversicherung auf maximal den für das versicherte Gebäude festgelegten Versicherungswert
+beschränkt, den es vor der Einschätzung als Abbruchobjekt hatte. *
 § 8
-Der Neuwert des Gebäudes errechnet sich durch Multiplikation der ermittelten
-Summe der kostenverursachenden Einheiten (Kubikinhalt) mit den Kosten je Einheit
-(Kubikmeterpreis).
-2
-Der für das Gebäude beziehungsweise für die einzelnen Gebäudeteile massgebliche Einheitspreis richtet sich nach den Aufwendungen für Bauten mit gleicher
-Bauweise. Massgebend sind die mittleren Reproduktionskosten, welche am Standort
-des Gebäudes gelten. Zu berücksichtigen sind dabei auch Transportkosten, die durch
+1 Der Neuwert des Gebäudes errechnet sich durch Multiplikation der ermittelten
+Summe der kostenverursachenden Einheit (Geschossfläche) mit den Kosten je Einheit (Quadratmeterpreis). *
+2 Der für das Gebäude beziehungsweise für die einzelnen Gebäudeteile massgebliche Einheitspreis richtet sich nach den Aufwendungen für Bauten mit gleicher Bauweise. Massgebend sind die mittleren Reproduktionskosten, welche am Standort des
+Gebäudes gelten. Zu berücksichtigen sind dabei auch Transportkosten, die durch
 Höhenlage, Entfernungen und Transporterschwernisse bedingt sind.
-3
-Bei Altbauten gelten die mittleren Reproduktionskosten, wie sich diese bei einem
+3 Bei Altbauten gelten die mittleren Reproduktionskosten, wie sich diese bei einem
 Wiederaufbau in der vorhandenen Bauweise und mit gleichen Bauelementen ergeben würden, ohne Rücksicht darauf, dass die vorhandene Bauart nicht mehr üblich
 ist.
-4
-Bei Umbauten ist zu beachten, dass die Aufwendungen zum Teil auf Abbrucharbeiten entfallen, die keine Werterhöhung bewirken.
-1
-
-§ 9
-1
-Das Schätzungsergebnis ist mit vorhandenen Bauabrechnungen zu vergleichen. Im
-Einzelfall ausnahmsweise günstige Erstellungskosten (besondere Preisvergünstigungen, Abgebote, Eigenlieferungen und Eigenleistungen usw.) wie auch ungewöhnlich
-hohe Baukosten (zum Beispiel zufolge Umdispositionen bei der Planung und Überbauung), die auf ausserordentliche Umstände zurückgehen und die sich bei einem
-allfälligen Wiederaufbau nicht wiederholen, sind nicht zu berücksichtigen.
+4 Bei Umbauten ist zu beachten, dass die Aufwendungen zum Teil auf Abbrucharbeiten entfallen, die keine Werterhöhung bewirken.
 
 3
 
 673.353
-2
-
-Die kostenverursachende Einheit ist der Kubikmeter umbauten Raumes.
-Wo einzelne Gebäudeteile hinsichtlich Bauart, Ausbau, Alter oder Zustand Unterschiede aufweisen, ist die Schätzung der einzelnen Gebäudeteile vorzunehmen.
-4
-Die Ausmasse sind bei jeder Revisionsschätzung nachzuprüfen.
-3
-
+§ 9
+1 Das Schätzungsergebnis ist mit vorhandenen Bauabrechnungen zu vergleichen. Im
+Einzelfall ausnahmsweise günstige Erstellungskosten (besondere Preisvergünstigungen, Abgebote, Eigenlieferungen und Eigenleistungen usw.) wie auch ungewöhnlich
+hohe Baukosten (zum Beispiel zufolge Umdispositionen bei der Planung und Überbauung), die auf ausserordentliche Umstände zurückgehen und die sich bei einem
+allfälligen Wiederaufbau nicht wiederholen, sind nicht zu berücksichtigen.
+2 Die kostenverursachende Einheit ist der Quadratmeter allseitig umschlossener und
+überdeckter Grundrissfläche der zugänglichen Geschosse einschliesslich der Konstruktionsflächen (Geschossfläche). *
+3 Wo einzelne Gebäudeteile hinsichtlich Bauart, Ausbau, Alter oder Zustand Unterschiede aufweisen, ist die Schätzung der einzelnen Gebäudeteile vorzunehmen.
+4 Die Ausmasse sind bei jeder Revisionsschätzung nachzuprüfen.
 § 10
-1
-Als Zeitwert gilt der Zustandswert eines Gebäudes im Zeitpunkt der Schätzung. Er
+1 Als Zeitwert gilt der Zustandswert eines Gebäudes im Zeitpunkt der Schätzung. Er
 wird ermittelt, indem vom geschätzten Neuwert die technische Entwertung in Abzug
 gebracht wird.
-2
-Bei der technischen Entwertung handelt es sich um die wertmässige Einbusse, die
+2 Bei der technischen Entwertung handelt es sich um die wertmässige Einbusse, die
 der Neuwert seit der Erbauung zufolge Alters und Abnützung oder aus anderen
 Gründen erlitten hat. Hierbei sind insbesondere von Bedeutung:
 a)
@@ -158,90 +132,87 @@ die Abnützung, die durch die Zweckbestimmung, die Nutzungsintensität oder
 die Betriebsart bedingt ist,
 c)
 der ordentliche und ebenso der überdurchschnittlich gute oder schlechte Unterhalt, der für das zu erwartende Höchstalter eines Gebäudes von Einfluss ist.
-3
-Die technische Entwertung ist in Prozenten des Neuwerts des Gebäudes beziehungsweise der betreffenden Gebäudeteile zu bestimmen.
-4
-Wenn der Neuwert nach einzelnen Gebäudeteilen ermittelt wurde, ist auch die
+3 Die technische Entwertung ist in Prozenten des Neuwerts des Gebäudes beziehungsweise der betreffenden Gebäudeteile zu bestimmen.
+4 Wenn der Neuwert nach einzelnen Gebäudeteilen ermittelt wurde, ist auch die
 technische Entwertung für diese Teile gesondert zu schätzen. Wo für einzelne Bauteile, die unterschiedlich abgenützt oder unterhalten sind, die Neuwertschätzung
 nicht getrennt erfolgte, ist die durchschnittliche technische Entwertung zu schätzen.
 § 11
-1
-Sachen, die bisher mit dem Gebäude versichert waren, nach der Richtlinie Vollzug
+1 Sachen, die bisher mit dem Gebäude versichert waren, nach der Richtlinie Vollzug
 Abgrenzung jedoch nicht mehr unter die Gebäudeversicherung fallen, bleiben bis
 zur Versicherung der Fahrhabe, längstens aber 2 Monate nachdem eine Nachschätzung rechtskräftig geworden ist, mit dem Gebäude versichert.
-2
-Sachen, die bisher als Fahrhabe oder nicht versichert waren und nach der Richtlinie
+2 Sachen, die bisher als Fahrhabe oder nicht versichert waren und nach der Richtlinie
 Vollzug Abgrenzung nun unter die Gebäudeversicherung fallen, sind bei der Nachschätzung des Gebäudes zu berücksichtigen.
-3
-Die Gebäudeeigentümerin beziehungsweise der Gebäudeeigentümer ist anlässlich
-der Schätzung auf die Änderungen aufmerksam zu machen.
-§ 12
-1
-Die Versicherungswerte werden für alle versicherten Gebäude auf den Prämienverfall (1. Januar) angepasst, wenn sich der Zürcher Index für Wohnbaupreise, ausgehend von der letzten Anpassung der Versicherungswerte, um 2 % oder mehr verändert hat. Bruchteile von Indexpunkten werden bis 0,4 ab- und ab 0,5 aufgerundet.
-2
-Die angepassten Versicherungswerte werden den Versicherten zusammen mit der
-Jahresprämienrechnung eröffnet.
+
 4
 
 673.353
+3 Die Gebäudeeigentümerin beziehungsweise der Gebäudeeigentümer ist anlässlich
+
+der Schätzung auf die Änderungen aufmerksam zu machen.
+§ 12
+1 Die Versicherungswerte werden für alle versicherten Gebäude auf den Prämienverfall (1. Januar) angepasst, wenn sich der Zürcher Index für Wohnbaupreise, ausgehend von der letzten Anpassung der Versicherungswerte, um 2 % oder mehr verändert hat. Bruchteile von Indexpunkten werden bis 0,4 ab- und ab 0,5 aufgerundet.
+2 Die angepassten Versicherungswerte werden den Versicherten zusammen mit der
+Jahresprämienrechnung eröffnet.
+
 3. Schadenerledigung
 § 13
-1
-Die Abschätzung der Brand- und Elementarschäden erfolgt auf Grund einer eingehenden Besichtigung des beschädigten Gebäudes.
-2
-Den Versicherten ist der Zeitpunkt der Abschätzung rechtzeitig bekannt zu geben.
+1 Die Abschätzung der Brand- und Elementarschäden erfolgt auf Grund einer eingehenden Besichtigung des beschädigten Gebäudes.
+2 Den Versicherten ist der Zeitpunkt der Abschätzung rechtzeitig bekannt zu geben.
 Sie sind berechtigt, hiezu auf eigene Kosten eine Sachverständige beziehungsweise
 einen Sachverständigen beizuziehen. Das Resultat der Schätzung wird in einem
 Abschätzungsformular festgehalten.
-3
-Die Schätzungsexpertinnen und -experten beziehungsweise die Schadenexpertinnen und -experten haben Umfang und Ursache des Schadens festzustellen. Hiezu
+3 Die Schätzungsexpertinnen und -experten beziehungsweise die Schadenexpertinnen und -experten haben Umfang und Ursache des Schadens festzustellen. Hiezu
 sind sie berechtigt, Mauerwerk oder Holzteile freizulegen, Böden aufbrechen zu
 lassen etc. Ebenso können sie Kostenvoranschläge einverlangen. *
-4
-Bei einem Gebäude, das steigend versichert ist, erfolgt die Abschätzung gestützt
+4 Bei einem Gebäude, das steigend versichert ist, erfolgt die Abschätzung gestützt
 auf den vom Eigentümer beziehungsweise der Eigentümerin nachzuweisenden Versicherungswert im Zeitpunkt des Schadeneintritts.
 § 14
-1
-Die Entschädigung für Bauteile und Installationen erfolgt im Ausmass, das einem
+1 Die Entschädigung für Bauteile und Installationen erfolgt im Ausmass, das einem
 gleichwertigen Ersatz entspricht.
 § 15
-1
-Als Abnützungs- und Betriebsschäden werden nicht vergütet Schäden, die an Gebäudebestandteilen entstehen, die bestimmungsgemäss der Wirkung von Feuer,
+1 Als Abnützungs- und Betriebsschäden werden nicht vergütet Schäden, die an Gebäudebestandteilen entstehen, die bestimmungsgemäss der Wirkung von Feuer,
 grosser Hitze oder der Elektrizität ausgesetzt sind. Da-runter fallen zum Beispiel das
 Schmelzen von Sicherungen, die Beschädigung elektrischer Einrichtungen durch
 Kurzschluss, durch die Stromwirkung selbst, durch Unterbrechungs- und Lichtbogen
 oder infolge Überlastung und Abschwächung der Isolation durch irgendwelche Einflüsse.
-2
-Dagegen gelten die in Absatz 1 genannten Schäden als ersatzpflichtig, soweit sie
+
+5
+
+673.353
+2 Dagegen gelten die in Absatz 1 genannten Schäden als ersatzpflichtig, soweit sie
+
 über die betreffenden Gebäudebestandteile hinausgreifen.
 
 4. Nebenleistungen
 § 16
-1
-Aufräumungskosten, die von der Gebäudeversicherung vergütet werden, sind die
+1 Aufräumungskosten, die von der Gebäudeversicherung vergütet werden, sind die
 Kosten für die Abtragung und Entsorgung ganz abgeschätzter Gebäudeteile sowie
 die Aufräumung des Gebäudeplatzes. Kosten für die Entsorgung oder Dekontamination (Recycling) von Luft, Wasser (auch Löschwasser) und Erdreich (inklusive Fauna und Flora), und zwar auch dann, wenn sie mit versicherten Sachen durchmischt
 oder belegt sind, werden nicht entschädigt.
-5
+§ 17
+1 Unter Kulturen gemäss § 25 lit. c GebVG werden von Menschen angepflanzte,
+gepflegte, meist auch gezüchtete Zier- und Nutzpflanzen verstanden.
+2 Der Ersatz erfolgt in handelsüblicher Pflanzengrösse.
+3 Vergütet werden auch Schäden an baulichen Umgebungsarbeiten, wobei nur der
+Zeitwert vergütet wird, wenn keine Neuwertversicherung bei der Aargauischen Gebäudeversicherung (AGV) besteht.
+
+5. Schluss- und Übergangsbestimmungen *
+§ 18
+1 Dieses Reglement tritt rückwirkend auf den 1. Januar 2008 in Kraft und ersetzt das
+Reglement über die Einschätzung und Schadenerledigung bei Gebäuden (Schätzungsreglement) vom 25. Oktober 1996 1).
+2 Dieses Reglement ist in der Gesetzessammlung zu publizieren.
+
+1)
+
+6
+
+AGS 1996 S. 430
 
 673.353
-§ 17
-Unter Kulturen gemäss § 25 lit. c GebVG werden von Menschen angepflanzte,
-gepflegte, meist auch gezüchtete Zier- und Nutzpflanzen verstanden.
-2
-Der Ersatz erfolgt in handelsüblicher Pflanzengrösse.
-3
-Vergütet werden auch Schäden an baulichen Umgebungsarbeiten, wobei nur der
-Zeitwert vergütet wird, wenn keine Neuwertversicherung bei der Aargauischen Gebäudeversicherung (AGV) besteht.
-1
 
-5. Publikation, Inkrafttreten, Aufhebung bisherigen Rechts
-§ 18
-1
-Dieses Reglement tritt rückwirkend auf den 1. Januar 2008 in Kraft und ersetzt das
-Reglement über die Einschätzung und Schadenerledigung bei Gebäuden (Schätzungsreglement) vom 25. Oktober 1996 1).
-2
-Dieses Reglement ist in der Gesetzessammlung zu publizieren.
+§ 19 * Übergangsbestimmung zur Änderung vom 30. August 2019
+1 Gebäude, die nach Kubikinhalt und Kubikmeterpreis geschätzt sind, werden nur
+bei einer neuen Schätzung nach Geschossfläche und Quadratmeterpreis geschätzt.
 
 Aarau, 7. Dezember 2007
 
@@ -252,11 +223,7 @@ WÜRGLER
 Protokollführer
 RICKENBACH
 
-1)
-
-6
-
-AGS 1996 S. 430
+7
 
 673.353
 
@@ -269,6 +236,15 @@ Beschluss
 20.03.2015
 20.03.2015
 20.03.2015
+18.03.2019
+18.03.2019
+18.03.2019
+30.08.2019
+30.08.2019
+30.08.2019
+30.08.2019
+
+8
 
 Inkrafttreten
 01.01.2015
@@ -278,6 +254,13 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 1 Abs. 1
@@ -287,6 +270,13 @@ Element
 § 2 Abs. 2
 § 3 Abs. 3
 § 13 Abs. 3
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7 Abs. 4
+§ 8 Abs. 1
+§ 9 Abs. 2
+Titel 5.
+§ 19
 
 Änderung
 geändert
@@ -296,6 +286,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2015/3-9
@@ -305,8 +302,13 @@ AGS 2015/3-9
 AGS 2015/3-9
 AGS 2015/3-9
 AGS 2015/3-9
-
-7
+AGS 2019/7-02
+AGS 2019/7-02
+AGS 2019/7-02
+AGS 2019/7-05
+AGS 2019/7-05
+AGS 2019/7-05
+AGS 2019/7-05
 
 673.353
 
@@ -318,9 +320,14 @@ Element
 § 2 Abs. 1
 § 2 Abs. 2
 § 3 Abs. 3
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7 Abs. 4
+§ 8 Abs. 1
+§ 9 Abs. 2
 § 13 Abs. 3
-
-8
+Titel 5.
+§ 19
 
 Beschluss
 20.03.2015
@@ -329,7 +336,14 @@ Beschluss
 20.03.2015
 20.03.2015
 20.03.2015
+18.03.2019
+18.03.2019
+18.03.2019
+30.08.2019
+30.08.2019
 20.03.2015
+30.08.2019
+30.08.2019
 
 Inkrafttreten
 01.01.2015
@@ -338,7 +352,14 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2015
+01.01.2020
+01.01.2020
 
 Änderung
 geändert
@@ -348,6 +369,13 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2015/3-9
@@ -356,4 +384,13 @@ AGS 2015/3-9
 AGS 2015/3-9
 AGS 2015/3-9
 AGS 2015/3-9
+AGS 2019/7-02
+AGS 2019/7-02
+AGS 2019/7-02
+AGS 2019/7-05
+AGS 2019/7-05
 AGS 2015/3-9
+AGS 2019/7-05
+AGS 2019/7-05
+
+9
