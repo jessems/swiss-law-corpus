@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/170935/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -32,32 +32,41 @@ d'application, pour autant que la législation fédérale ou cantonale ne désig
 de la loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987 (ci-après : la loi), et que la législation fédérale n'attribue pas à une autre autorité. (26)
 3 La police est compétente pour placer les signaux indiquant des mesures temporaires ne dépassant pas 8 jours ainsi que pour placer ou enlever les signaux ne faisant pas l’objet
 d’une réglementation locale du trafic au sens de l’article 3 de la loi.
-4 Toutefois, le département est l'autorité compétente pour les mesures temporaires de chantier, y incluses celles ne dépassant pas 8 jours. Il est également habilité, en sus de la police,
-à dénoncer les chauffeurs de camions qui commettent des infractions liées aux chantiers.
+4 Toutefois, le département est l'autorité compétente pour les mesures temporaires de chantier, y incluses celles ne dépassant pas 8 jours, sous réserve de l'article 2A de la loi. Il est
+également habilité, en sus de la police, à dénoncer les chauffeurs de camions qui commettent des infractions liées aux chantiers. (35)
 5 Le département chargé de la sécurité (34) est l'autorité d'exécution des articles 9A à 11 de la loi. (26)
 Art. 1A (31) Communes
-1 Sont de la compétence des communes, au sens de l'article 2, alinéa 3, de la loi :
+1 Sont de la compétence des communes sur l'ensemble de leur réseau de voies publiques :
 a) la pose de signaux de danger;
 b) la pose des signaux indicateurs de direction prévus à l'annexe 2 de l'ordonnance fédérale sur la signalisation routière, du 5 septembre 1979 (4.29, 4.30 et 4.45 à 4.52);
-c) le marquage et la pose de signaux pour les cases de stationnement destinées aux personnes handicapées;
-d) le marquage des emplacements interdits au parcage;
-e) la pose de miroirs à un accès privé ou postérieurement à la pose d’un signal « STOP ».
+c) le marquage des emplacements interdits au parcage;
+d) la pose de miroirs à un accès privé ou postérieurement à la pose d'un signal « STOP ». (35)
 2 Les communes avisent préalablement le département des mesures qu’elles souhaitent mettre en œuvre en application de l’alinéa 1. Elles communiquent sans délai au département
 les mesures réalisées, sur support numérique permettant notamment la mise à jour des données collectées sur le système d’information du territoire à Genève (SITG).
+3 Si un projet communal prend place à la fois sur le réseau de quartier non structurant au sens de l'article 2A de la loi et sur le réseau structurant, le département applique la procédure
+qui relève de sa compétence pour l'ensemble du projet en collaboration avec la commune.(35)
 
 Chapitre II Réglementation locale du trafic
 Art. 2 Enquête publique
 1 Le département désigne ceux de ses services auprès desquels les dossiers des projets de réglementation locale du trafic faisant l’objet d’une enquête publique peuvent être
 consultés.
 2 Le département peut également prévoir la consultation de ces dossiers auprès de l’autorité administrative de la commune de site.
+3 S'agissant des dossiers de projets de réglementation locale du trafic relevant de la compétence des communes au sens de l'article 2A de la loi, la commune de site détermine les
+modalités de consultation.(35)
 Art. 3 (12) Préavis du département chargé de l’économie (34)
 Le préavis du département chargé de l’économie (34), au sens de l’article 5, alinéa 2, de la loi, se fonde sur une analyse des conséquences économiques de la réglementation
 envisagée et doit tenir compte, notamment, de l’accessibilité du public dans les zones d’intense activité commerciale prises en considération.
 Art. 4 Coordination
-1 Lorsqu’un projet de réglementation locale du trafic implique des aménagements de voirie ou d’autres modifications des lieux, le département ainsi que les autres départements
-intéressés coordonnent les publications de leurs enquêtes publiques et de leurs décisions y relatives.
+1 Lorsqu'un projet de réglementation locale du trafic implique des aménagements de voirie ou d'autres modifications des lieux, le département, les autres départements intéressés,
+ainsi que la commune de site lorsqu'elle est compétente au sens de l'article 2A de la loi, coordonnent les publications et leurs décisions y relatives.(35)
 2 Lorsqu’un projet de réglementation locale du trafic est lié à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril
 1988, s'applique.(25)
+Art. 4A (35) Consultation
+1 La consultation du département par la commune de site dans le cadre d’un projet de réglementation locale du trafic impactant plusieurs communes au sens de l'article 5A de la loi a
+lieu lors d'une séance entre les services des deux autorités ou prend la forme d'un document décrivant le projet, afin que le département puisse se déterminer et en informer les
+communes impactées.
+2 Une modification de schéma de circulation (sens de circulation, mouvements autorisés, etc.) ou un abaissement de vitesse pour mettre en place une zone 30 ou une zone de
+rencontre, ou pour passer du 80 au 50 kilomètres/heure autorisés, constituent notamment des mesures pouvant impacter plusieurs communes.
 Art. 5 (21) Parcomètres
 Aux endroits où la durée de parcage des voitures automobiles est contrôlée au moyen de parcomètres ou horodateurs, le conducteur doit acquitter une taxe horaire selon le tarif
 suivant :
@@ -68,7 +77,6 @@ Cheval-Blanc du numéro 3 à la route des Acacias sur la rive gauche du Rhône e
 de l’Amandolier, route de Chêne, avenue Godefroy, avenue de la Gare-des-Eaux-Vives, chemin Frank-Thomas, route de Frontenex, avenue William-Favre, rue des Eaux-Vives,
 quai Gustave-Ador jusqu’à la place de Traînant sur la rive droite de l’Arve et la rive gauche du Rhône et du lac;
 b) 1,50 franc en dehors de la zone définie à la lettre a et dans tout le reste du canton.
-Art. 5A (27)
 Art. 6 Heures de pointe
 1 Les heures de pointe de la circulation sont :
 a) de 7 h à 8 h 30;
@@ -80,6 +88,7 @@ Art. 7 (14) Signalisation pour des tiers
 Le département perçoit un émolument de 400 francs pour les frais de procédure relatifs aux décisions prises en application de l'article 8 de la loi.
 
 Chapitre IIA(6) Zones de parcage
+
 Art. 7A (12) Secteurs
 1 Dans les secteurs délimités par le plan annexé, la réglementation locale du trafic limite la durée du parcage des véhicules automobiles sur la voie publique, au moins du lundi au
 vendredi et de 9 h à 17 h, à l'exception des voitures automobiles des résidents ou identifiées par un macaron multizones.
@@ -92,7 +101,6 @@ dispose pas déjà d'une place de parking en tant que propriétaire ou locataire
 b) les voitures automobiles utilisées professionnellement pour l'exercice d'une activité établie dans le secteur, jusqu'à deux véhicules par exploitation. Le département, sur préavis
 du département chargé de la sécurité(34), peut, dans des cas dûment justifiés, admettre un nombre supplémentaire de voitures automobiles par exploitation. (12)
 Art. 7C (9) Macarons
-
 1 L'autorisation pour les voitures automobiles des résidents peut être délivrée soit sous forme électronique, soit sous forme papier. Elle est liée à un numéro d'immatriculation, comporte
 la désignation du secteur et une date de fin de validité.(33)
 2 L'autorisation pour les voitures en libre-service peut être délivrée soit sous forme électronique, soit sous forme papier. Elle est liée à un numéro d'immatriculation et comporte une date
@@ -156,6 +164,7 @@ Art. 7J(32) Modalités de prise en compte de places de stationnement disponibles
 S'agissant de la prise en compte des places dans des parkings privés à usage privé, la compensation s'exerce sur la base des places vacantes communiquées par les différents
 propriétaires immobiliers ou leurs représentants. Une base de données est établie par le département et est mise à jour annuellement.
 Art. 7K (23) Zones denses
+
 Les zones denses sont représentées par le plan figurant en annexe 2. Le Conseil d'Etat adapte son périmètre en fonction de l'évolution du nombre de logements et d’emplois.
 Art. 7L (23) Offre de référence
 L'offre de référence 2011 est constituée de 22 289 places de stationnement existantes en surface sur domaine public et situées dans la zone dense. Elle comprend les places en zones
@@ -172,7 +181,6 @@ Art. 7N (23) Simultanéité
 circonstances particulières préalablement communiquées au comité de suivi, au sens de l’article 7O, alinéa 2. La suppression des places de stationnement à usage public sur voirie
 n’intervient qu'à ce moment.
 Art. 7O(23) Comité de suivi
-
 1 Un comité de suivi sous l’égide du département, comprenant les villes de Genève et de Carouge, les membres du Conseil des déplacements, la Fondation des parkings, Socopark,
 des représentants de la Gérance immobilière municipale et de la Caisse de prévoyance de l’Etat de Genève, se réunit 2 fois par an pour examiner la mise en œuvre du principe de
 compensation. Sa composition évolue en fonction de l'extension de la zone dense.
@@ -236,6 +244,7 @@ Art. 12(20)
 
 Chapitre VI Disposition pénale
 Art. 13 Disposition pénale
+
 1 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police.
 2 La complicité est punissable.
 
@@ -259,7 +268,6 @@ Modification du 17 décembre 2003
 
 4 La Commission consultative de la circulation continue son mandat en gardant ses précédentes attributions jusqu'au terme de la législature en cours. Le Conseil des déplacements
 débute son mandat dès la nomination de ses membres. (10)
-
 Modification du 30 janvier 2008
 
 5 Le montant de la redevance, contre paiement de laquelle la brigade du trafic délivre la vignette annuelle prévue à l'article 5A, est diminué si les conducteurs handicapés n'ont pas la
@@ -267,7 +275,7 @@ possibilité d'acquérir ladite vignette dès le 1er janvier de l'année de sa m
 chaque mois. Les principales associations de défense des intérêts des personnes handicapées sont dûment informées de la date de mise à disposition de la vignette, au plus tard deux
 semaines avant cette date.(15)
 Annexe 1 (33)
-Annexe 2 (23)
+Annexe 2(23)
 
 RSG
 
@@ -284,6 +292,28 @@ Entrée en vigueur
 30.01.1989
 
 15.02.1989
+
+1. n.t. : 8/2-3
+2. n. : 11/1r-u
+3. n. : chap. IIIA, 9A
+4. n.t. : dénomination du département (1/1, 10/1)
+5. n.t. : 9A/1a-b
+6. n. : chap. IIA (7A-7F), annexe;
+n.t. : 5, 9/1
+7. n.t. : 5, 7A, annexe
+8. n.t. : 9
+9. n. : 16/3;
+n.t. : 1, 7A-7C, 7D/1, 7E/1, 10-11,
+chap. V, 12
+10. n. : 11A-11C, 16/4; n.t. : 11
+11. n.t. : 5b, 9/1, annexe
+12. n. : 7G;
+n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe 1
+13. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 7B)
+14. n.t. : 7
+15. n. : 5A, 16/5
+16. a. : 11A/2, 11A/3
+17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/5, 3 (note), 3, 7B/b)
 
 27.11.1989
 11.06.1990
@@ -320,42 +350,84 @@ Entrée en vigueur
 30.01.2008
 10.03.2010
 18.05.2010
-13.10.2010
-01.01.2011
-29.06.2011
-21.12.2011
-03.09.2012
-19.06.2013
-15.05.2014
-28.01.2015
-15.04.2015
-19.08.2015
-19.08.2015
-16.12.2015
-20.04.2016
-29.06.2016
-01.03.2017
-07.06.2017
 
 30.05.2006
 21.12.2006
 07.02.2008
 01.06.2010
 18.05.2010
+
+18. n.t. : 7G
+
+13.10.2010
+
 01.01.2011
+
+19. n.t. : chap. V, 12
+20. n.t. : 5A/3; a. : 2°cons., 10, chap. V, 12
+
+01.01.2011
+29.06.2011
+
 01.01.2011
 07.07.2011
+
+21. n.t. : 5, 7E
+22. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/5)
+23. n. : chap. IIB, 7H, 7I, 7J, 7K, 7L, 7M, 7N, 7O, annexe 2
+
+21.12.2011
+03.09.2012
+19.06.2013
+
 01.03.2012
 03.09.2012
 26.06.2013
+
+24. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/5, 3 (note), 3, 7B/b)
+25. n. : 4/2
+
+15.05.2014
+28.01.2015
+
 15.05.2014
 04.02.2015
+
+26. n. : 2°cons.; n.t. : 1/2, 1/5
+27. a. : 5A
+
+15.04.2015
+19.08.2015
+
 22.04.2015
 26.08.2015
+
+28. n.t. : 9/1
+29. n.t. : 11A
+
+19.08.2015
+16.12.2015
+
 26.08.2015
 19.12.2015
+
+30. n. : (d. : 7G/5 >> 7G/6) 7G/5
+31. n. : 1A
+
+20.04.2016
+29.06.2016
+
 27.04.2016
 01.01.2017
+
+32. n. : 7I/7; n.t. : 7I/1d, 7I/5, 7J
+33. n. : (d. : 7C/2-4 >> 7C/5-7) 7C/2, 7C/3, 7C/4;
+n.t. : 7B/a, 7C/1, 7E/2, 7G/6, annexe 1
+34. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/5, 3 (note), 3, 7B/b)
+
+01.03.2017
+07.06.2017
+
 08.03.2017
 01.07.2017
 
@@ -363,43 +435,10 @@ Entrée en vigueur
 
 18.02.2019
 
+35. n. : 1A/3, 2/3, 4A; n.t. : 1/4, 1A/1, 4/1
+
+29.01.2020
+
+01.01.2020
+
 Modifications :
-1. n.t. : 8/2-3
-2. n. : 11/1r-u
-3. n. : chap. IIIA, 9A
-4. n.t. : dénomination du département (1/1, 10/1)
-5. n.t. : 9A/1a-b
-6. n. : chap. IIA (7A-7F), annexe;
-n.t. : 5, 9/1
-7. n.t. : 5, 7A, annexe
-8. n.t. : 9
-9. n. : 16/3;
-n.t. : 1, 7A-7C, 7D/1, 7E/1, 10-11,
-chap. V, 12
-10. n. : 11A-11C, 16/4; n.t. : 11
-11. n.t. : 5b, 9/1, annexe
-12. n. : 7G;
-n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe 1
-13. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 7B)
-14. n.t. : 7
-15. n. : 5A, 16/5
-16. a. : 11A/2, 11A/3
-17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/5, 3 (note), 3, 7B/b)
-18. n.t. : 7G
-19. n.t. : chap. V, 12
-20. n.t. : 5A/3; a. : 2°cons., 10, chap. V, 12
-21. n.t. : 5, 7E
-22. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/5)
-23. n. : chap. IIB, 7H, 7I, 7J, 7K, 7L, 7M, 7N, 7O, annexe 2
-24. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/5, 3 (note), 3, 7B/b)
-25. n. : 4/2
-26. n. : 2°cons.; n.t. : 1/2, 1/5
-27. a. : 5A
-28. n.t. : 9/1
-29. n.t. : 11A
-30. n. : (d. : 7G/5 >> 7G/6) 7G/5
-31. n. : 1A
-32. n. : 7I/7; n.t. : 7I/1d, 7I/5, 7J
-33. n. : (d. : 7C/2-4 >> 7C/5-7) 7C/2, 7C/3, 7C/4;
-n.t. : 7B/a, 7C/1, 7E/2, 7G/6, annexe 1
-34. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/5, 3 (note), 3, 7B/b)
