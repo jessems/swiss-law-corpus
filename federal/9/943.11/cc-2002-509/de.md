@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Verordnung vom 4. September 2002 über das Gewerbe der Reisenden (RGV)"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20180701-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 943.11
 
 (RGV)1
-vom 4. September 2002 (Stand am 1. Juli 2018)
+vom 4. September 2002 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 23. März 20012 über das Gewerbe der
@@ -321,9 +321,10 @@ Pflichten der Reisenden
 
 1 Die Reisenden müssen die auf ihren Namen ausgestellte Ausweiskarte während der
 
-Ausübung der Geschäftstätigkeit auf sich tragen. Auf Verlangen müssen sie sie den
-Konsumentinnen und Konsumenten und den mit der Kontrolle beauftragten Organen
-vorweisen.
+Ausübung der Geschäftstätigkeit auf sich tragen. Auf Verlangen müssen sie sie der
+Kundschaft und den mit der Kontrolle beauftragten Organen vorweisen; dies gilt
+auch im Rahmen von Kontrollen durch die Eidgenössische Zollverwaltung gestützt
+auf Artikel 100 des Zollgesetzes vom 18. März 200513.14
 2 Sie
 
 dürfen die Ausweiskarte im Rahmen ihrer geschäftlichen Aktivitäten nur
@@ -337,8 +338,13 @@ Zusammenhang relevanten Vorschriften einzuhalten, insbesondere Elektroinstallati
 Bewilligungsunterlagen nach Artikel 4 des Gesetzes sofort melden.
 
 12
+13
+14
 
 Fassung gemäss Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+SR 631.0
+Fassung gemäss Anhang 3 Ziff. 3 der Ordnungsbussenverordnung vom 16. Jan. 2019, in
+Kraft seit 1. Jan. 2020 (AS 2019 529).
 
 5
 
@@ -558,13 +564,13 @@ f.
 
 Überdachungen von weniger als fünf Metern Höhe;
 
-g.13 aufblasbare Anlagen, es sei denn:
+g.15 aufblasbare Anlagen, es sei denn:
 1. deren betretbarer Bereich überschreitet die Höhe von fünf Metern,
 2. die Anlage verfügt über einen überdachten Bereich, der mehr als drei
 Meter oder, falls dessen Absinken konstruktiv verhindert wird, zehn
 Meter vom Ausgang entfernt ist.
 
-13
+15
 
 8
 
@@ -582,7 +588,7 @@ Anforderungen an die Inspektionsstelle
 
 a.
 
-bei der Schweizerischen Akkreditierungsstelle (SAS) nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199614 akkreditiert sein;
+bei der Schweizerischen Akkreditierungsstelle (SAS) nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199616 akkreditiert sein;
 
 b.
 
@@ -656,9 +662,9 @@ Nebenbestimmungen wie Auflagen oder Ausnahmen.
 
 4 Stellt sie bei der Prüfung fest, dass eine Anlage die Voraussetzungen für die
 
-Sicherheit nicht oder nicht mehr erfüllt, so meldet sie dies dem SECO.15
-14
-15
+Sicherheit nicht oder nicht mehr erfüllt, so meldet sie dies dem SECO.17
+16
+17
 
 SR 946.512
 Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
@@ -671,7 +677,7 @@ Ausübung des Handels
 
 5 Das SECO ist ermächtigt, Weisungen über die Ausstellung des Sicherheitsnach-
 
-weises zu erlassen.16
+weises zu erlassen.18
 Art. 24
 
 Nachweis einer ausreichenden Haftpflichtversicherung
@@ -728,7 +734,7 @@ Aufsicht und Vollzug
 
 sowie der Schausteller und Zirkusbetreiber auf ihrem Territorium.
 
-16
+18
 
 10
 
@@ -811,7 +817,7 @@ Art. 29
 men und Branchenverbände sind für die Sicherheit der von ihnen bearbeiteten Personendaten verantwortlich. Sie treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 2 Die Personendaten müssen spätestens 10 Jahre nach ihrer Erhebung vernichtet
 
-werden. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 199817 oder
+werden. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 199819 oder
 der kantonalen Archivgesetze bleiben vorbehalten.
 
 7. Abschnitt: Schlussbestimmungen
@@ -821,7 +827,7 @@ Internationale Gewerbelegitimationskarte für Grossreisende
 
 1 Im schweizerischen Handelsregister eingetragene Unternehmen, die für ihre Gross-
 
-reisenden eine internationale Gewerbelegitimationskarte im Sinne des Internationalen Abkommens vom 3. November 192318 zur Vereinfachung der Zollförmlichkeiten wünschen, können die Ausstellung der Karte mit schriftlichem Gesuch beim
+reisenden eine internationale Gewerbelegitimationskarte im Sinne des Internationalen Abkommens vom 3. November 192320 zur Vereinfachung der Zollförmlichkeiten wünschen, können die Ausstellung der Karte mit schriftlichem Gesuch beim
 SECO beantragen.
 2 Als Grossreisende gelten Personen, die bei Geschäftsleuten, privaten oder öffent-
 
@@ -846,8 +852,8 @@ Nachweis der Sicherheit von Anlagen gilt die nachfolgende Übergangsregelung.
 Fristen zu erbringen:
 a.
 
-17
-18
+19
+20
 
 12
 
@@ -862,10 +868,10 @@ b.
 
 943.11
 
-für Anlagen des Zirkusgewerbes: bis zum 31. Dezember 2005.19
+für Anlagen des Zirkusgewerbes: bis zum 31. Dezember 2005.21
 
 2bis Bis zur erstmaligen Erbringung des Nachweises nach Artikel 21 erfolgt der
-Sicherheitsnachweis nach den geltenden kantonalen Vorschriften.20
+Sicherheitsnachweis nach den geltenden kantonalen Vorschriften.22
 3 Für Anlagen, die nicht über ein Prüf- oder Revisionsbuch, das die Voraussetzungen
 
 nach Artikel 23 Absatz 3 erfüllt, verfügen, muss durch eine Inspektionsstelle
@@ -881,7 +887,7 @@ für Anlagen der in Anhang 2 aufgeführten Kategorie 3: bis zum 31. Dezember 200
 
 c.
 
-für Anlagen der in Anhang 2 aufgeführten Kategorie 4: bis zum 31. Dezember 2010.21
+für Anlagen der in Anhang 2 aufgeführten Kategorie 4: bis zum 31. Dezember 2010.23
 
 4 Bis zur Erstellung des Revisionsbuches nach Absatz 3 wird die Sicherheit von
 
@@ -890,23 +896,23 @@ geprüft. Der Nachweis der Sicherheit muss in einem Dokument ausgestellt werden,
 das die in Artikel 23 Absatz 3 aufgeführten Angaben enthält.
 5 Schaustellanlagen und Zirkuszelte, die neu in der Schweiz in Verkehr gesetzt
 
-werden, müssen ab 1. Januar 2005 über ein Prüfbuch verfügen.22
+werden, müssen ab 1. Januar 2005 über ein Prüfbuch verfügen.24
 Art. 32
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 5. Juni 193123 zum Bundesgesetz über die Handelsreisenden wird aufgehoben.
+Die Vollziehungsverordnung vom 5. Juni 193125 zum Bundesgesetz über die Handelsreisenden wird aufgehoben.
 Art. 33
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-19
-20
 21
 22
 23
+24
+25
 
 Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
 Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
@@ -921,7 +927,7 @@ Ziff. 26]
 
 Ausübung des Handels
 
-Anhang 124
+Anhang 126
 (Art. 3)
 
 Waren, die Reisende nur eingeschränkt oder gar nicht
@@ -936,7 +942,7 @@ verbunden ist;
 
 b.
 
-Medizinprodukte für die In-vitro-Diagnostik nach der Medizinprodukteverordnung vom 17. Oktober 200125;
+Medizinprodukte für die In-vitro-Diagnostik nach der Medizinprodukteverordnung vom 17. Oktober 200127;
 
 c.
 
@@ -950,13 +956,13 @@ vergorene Getränke sowie die Bestellungsaufnahme und der Verkauf vergorener Get
 
 2.
 
-24
-25
 26
 27
 28
 29
+
 30
+31
 
 14
 
@@ -966,15 +972,15 @@ nicht vertreiben:
 a.
 
 Edelmetallwaren, Mehrmetallwaren, Plaquéwaren und Ersatzwaren nach
-Artikel 23 des Edelmetallkontrollgesetzes vom 20. Juni 193326;
+Artikel 23 des Edelmetallkontrollgesetzes vom 20. Juni 193328;
 
 b.
 
-Lose nach den Artikeln 9 und 40 des Bundesgesetzes vom 8. Juni 192327 betreffend die Lotterien und gewerbsmässigen Wetten;
+Lose nach den Artikeln 9 und 40 des Bundesgesetzes vom 8. Juni 192329 betreffend die Lotterien und gewerbsmässigen Wetten;
 
 c.
 
-Sprengmittel und pyrotechnische Gegenstände nach Artikel 15 des Sprengstoffgesetzes vom 25. März 197728;
+Sprengmittel und pyrotechnische Gegenstände nach Artikel 15 des Sprengstoffgesetzes vom 25. März 197730;
 
 d.
 
@@ -983,34 +989,37 @@ d.
 e.
 
 Arzneimittel der Abgabekategorien A, B, C und D nach Artikel 23 des
-Heilmittelgesetzes vom 15. Dezember 200029;
+Heilmittelgesetzes vom 15. Dezember 200031;
 
 f.
 
-Konsumeier nach Artikel 5 der Eierverordnung vom 7. Dezember 199830,
+Konsumeier nach Artikel 5 der Eierverordnung vom 7. Dezember 199832,
 Fleisch und Konsumeier nach Artikel 2 der landwirtschaftlichen DeklaratiBereinigt gemäss Anhang Ziff. 5 der V vom 20. Juni 2014 (AS 2014 2243) und Ziff. II
 Abs. 1 der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
 SR 812.213
 SR 941.31
-SR 935.51
+[BS 10 255; AS 2006 2197 Anhang Ziff. 132, 2008 3437 Ziff. II 54, 2010 1881 Anhang 1
+Ziff. II 31. AS 2018 5103 Anhang Ziff. I 1]. Siehe heute: das Geldspielgesetz vom
+29. Sept. 2017 (SR 935.51).
 SR 941.41
 SR 812.21
-[AS 1999 126, 2001 2513, 2002 2841. AS 2003 4947 Art. 11]. Siehe heute: Art. 4 der V
-vom 26. Nov. 2003 (SR 916.371).
 
 Gewerbe der Reisenden. V
 
 943.11
 
-onsverordnung vom 3. November 199931 sowie allenfalls andere nach Artikel 18 des Landwirtschaftsgesetzes vom 29. April 199832 der Deklarationspflicht unterstellte landwirtschaftliche Erzeugnisse;
+onsverordnung vom 3. November 199933 sowie allenfalls andere nach Artikel 18 des Landwirtschaftsgesetzes vom 29. April 199834 der Deklarationspflicht unterstellte landwirtschaftliche Erzeugnisse;
 g.
 
-31
 32
 33
+34
+35
 
-Tiere nach Artikel 21 des Tierseuchengesetzes vom 1. Juli 196633.
+Tiere nach Artikel 21 des Tierseuchengesetzes vom 1. Juli 196635.
 
+[AS 1999 126, 2001 2513, 2002 2841. AS 2003 4947 Art. 11]. Siehe heute: Art. 4 der V
+vom 26. Nov. 2003 (SR 916.371).
 [AS 1999 2854. AS 2003 4957 Art. 15]. Heute: der V vom 26. Nov. 2003 (SR 916.51).
 SR 910.1
 SR 916.40
@@ -1021,7 +1030,7 @@ SR 916.40
 
 Ausübung des Handels
 
-Anhang 234
+Anhang 236
 (Art. 21)
 
 Periodizitäten für die Erneuerung des Sicherheitsnachweises
@@ -1050,7 +1059,7 @@ Auto-Scooter, Geisterbahnen, Kinder-Karusselle, Laufgeschäfte,
 Bodenkarusselle, Rutschbahnen, einfache Konstruktionen
 4 Jahre
 
-34
+36
 
 16
 
@@ -1061,7 +1070,7 @@ Fassung gemäss Ziff. II der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004
 
 Gewerbe der Reisenden. V
 
-Anhang 335
+Anhang 337
 (Art. 24 Abs. 2)
 
 Liste der Deckungssummen
@@ -1105,7 +1114,7 @@ Auto-Scooter, Geisterbahnen, Kinder-Karusselle,
 Laufgeschäfte, Bodenkarusselle, Rutschbahnen,
 aufblasbare Anlagen, einfache Konstruktionen
 
-35
+37
 
 5
 
