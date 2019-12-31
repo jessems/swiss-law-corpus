@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.15.1"
 title: "RÈGLEMENT d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7d315b00-6f37-4f05-8ee6-a6d3bc65991e/html"
+version: "2020-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0554779d-630d-4057-afa7-854327e51670/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20109"
 format: "portal-html"
 ---
@@ -27,13 +27,13 @@ arrête
 
 ###### Art. 1 Autorité compétente
 
-<sup>1</sup> Le département en charge du logement (ci-après : le département) exerce les compétences que lui attribue la LPPPL par l'intermédiaire de son service en charge du logement (ci-après : le service).
+<sup>1</sup> Le département en charge du logement (ci-après : le département) exerce les compétences que lui attribue la LPPPL[^1] par l'intermédiaire de son service en charge du logement (ci-après : le service).
 
 # Chapitre I Préservation du parc locatif
 
 ###### Art. 2 Champ d'application territorial
 
-<sup>1</sup> Le Conseil d'Etat publie la liste des districts concernés par la pénurie au sens de l'article 2 LPPPL en principe en janvier de chaque année ; elle vaut pour l'année en cours.
+<sup>1</sup> Le Conseil d'Etat publie la liste des districts concernés par la pénurie au sens de l'article 2 LPPPL[^1] en principe en janvier de chaque année ; elle vaut pour l'année en cours.
 
 <sup>2</sup> La commune ou le groupe de communes se trouvant dans une même situation en termes de logement qui souhaite faire valoir sa situation particulière pour être inscrit sur la liste prévue à l'article 2, alinéa 2 de la LPPPL ou en être retiré, adresse sa requête motivée au Conseil d'Etat.
 
@@ -45,7 +45,7 @@ arrête
 
 <sup>1</sup> Pour les immeubles à affectation mixte, la valeur à neuf assurance incendie (ECA) de référence correspond au ratio de la partie logement, y compris les parties communes, caves ou galetas.
 
-<sup>2</sup> L'indice ECA de référence (base 100 = 1990) est celui valable au jour où le propriétaire dépose sa demande de démolition, de rénovation, de transformation, de changement d'affectation ou d'aliénation aux autorités compétentes ou accomplit l'acte qui, sans exclusion au sens de l'article 3, alinéa 1, lettre c LPPPL, serait soumis à cette loi.
+<sup>2</sup> L'indice ECA de référence (base 100 = 1990) est celui valable au jour où le propriétaire dépose sa demande de démolition, de rénovation, de transformation, de changement d'affectation ou d'aliénation aux autorités compétentes ou accomplit l'acte qui, sans exclusion au sens de l'article 3, alinéa 1, lettre c LPPPL[^1], serait soumis à cette loi.
 
 <sup>3</sup> Le propriétaire produit les documents justificatifs en particulier la police ECA complète, avec le détail des volumes et valeurs, aux autorités concernées, notamment la commune et le département en charge du logement.
 
@@ -61,7 +61,7 @@ arrête
 
 ###### Art. 6 Principe de l'assujettissement
 
-<sup>1</sup> Lorsqu'il existe un doute sur le principe de l'assujettissement à la loi en cas de démolition, de transformation, de rénovation, de changement d'affectation ou d'aliénation, le propriétaire peut demander au département de statuer.
+<sup>1</sup> Lorsqu'il existe un doute sur le principe de l'assujettissement à la loi[^1] en cas de démolition, de transformation, de rénovation, de changement d'affectation ou d'aliénation, le propriétaire peut demander au département de statuer.
 
 ###### Art. 7 Présentation de la demande de démolition, de rénovation ou de transformation
 
@@ -102,7 +102,7 @@ arrête
 
 ###### Art. 11 Préavis communal
 
-<sup>1</sup> La commune motive son préavis lorsque son appréciation découle du critère de l'intérêt général, au sens de l'article 13, alinéa 1, lettre b de la loi.
+<sup>1</sup> La commune motive son préavis lorsque son appréciation découle du critère de l'intérêt général, au sens de l'article 13, alinéa 1, lettre b de la loi[^1].
 
 <sup>2</sup> La commune requiert du propriétaire tout complément d'information qu'elle juge utile à l'établissement de son préavis.
 
@@ -132,9 +132,9 @@ arrête
 
 ###### Art. 16 Affectation temporaire en logement – rôle des communes
 
-<sup>1</sup> En tant qu'autorité compétente pour délivrer les permis de construire, d'habiter ou d'utiliser, la commune du lieu de situation de l'immeuble est responsable de l'application de l'article 12, alinéa 2 LPPPL.
+<sup>1</sup> En tant qu'autorité compétente pour délivrer les permis de construire, d'habiter ou d'utiliser, la commune du lieu de situation de l'immeuble est responsable de l'application de l'article 12, alinéa 2 LPPPL[^1].
 
-<sup>2</sup> Le propriétaire a l'obligation d'annoncer à la commune tout nouveau changement d'affectation dont il aurait connaissance, avec ou sans travaux, les procédures liées à la législation sur l'aménagement du territoire et les constructions étant réservées.
+<sup>2</sup> Le propriétaire a l'obligation d'annoncer à la commune tout nouveau changement d'affectation dont il aurait connaissance, avec ou sans travaux, les procédures liées à la législation sur l'aménagement du territoire et les constructions[^3] étant réservées.
 
 ###### Art. 17 Motivation de la requête – justificatifs techniques
 
@@ -160,11 +160,11 @@ arrête
 
 <sup>1</sup> L'autorisation de changement d'affectation peut être limitée à un bénéficiaire précis, pour ses besoins propres et exclusifs.
 
-<sup>2</sup> Si le bénéficiaire n'a plus besoin des locaux, le propriétaire en informe le département et les réaffecte immédiatement à leur vocation initiale de logement loué. L'appartement ainsi remis sur le marché fait l'objet d'un contrôle de son loyer conformément à l'article 14 LPPPL.
+<sup>2</sup> Si le bénéficiaire n'a plus besoin des locaux, le propriétaire en informe le département et les réaffecte immédiatement à leur vocation initiale de logement loué. L'appartement ainsi remis sur le marché fait l'objet d'un contrôle de son loyer conformément à l'article 14 LPPPL[^1].
 
 ###### Art. 21 Vente de l'immeuble durant la période de contrôle
 
-<sup>1</sup> La vente de l'immeuble en cours de travaux ou durant la période de contrôle instaurée par le département ne peut être admise que pour autant que l'acquéreur reprenne expressément, dans une clause de l'acte de vente, les obligations du vendeur découlant de l'application de la loi.
+<sup>1</sup> La vente de l'immeuble en cours de travaux ou durant la période de contrôle instaurée par le département ne peut être admise que pour autant que l'acquéreur reprenne expressément, dans une clause de l'acte de vente, les obligations du vendeur découlant de l'application de la loi[^1].
 
 ###### Art. 22 Examen des motifs d'autorisation
 
@@ -172,7 +172,7 @@ arrête
 
 ###### Art. 23 Conditions
 
-<sup>1</sup> Le département peut fixer un prix de vente et un niveau de loyer net (sans les frais accessoires de chauffage et d'eau chaude, ni les taxes d'épuration et d'évacuation des déchets) maximum sur la base de son appréciation de la valeur objective du logement. Il applique les mêmes critères que ceux pris en compte en cas de travaux de rénovation, de transformation ou de démolition soumis à la LPPPL.
+<sup>1</sup> Le département peut fixer un prix de vente et un niveau de loyer net (sans les frais accessoires de chauffage et d'eau chaude, ni les taxes d'épuration et d'évacuation des déchets) maximum sur la base de son appréciation de la valeur objective du logement. Il applique les mêmes critères que ceux pris en compte en cas de travaux de rénovation, de transformation ou de démolition soumis à la LPPPL[^1].
 
 ###### Art. 24 Interventions entreprises sans autorisation – rôle des communes
 
@@ -184,10 +184,10 @@ arrête
 
 <sup>1</sup> Un logement conserve le statut de LLA et est soumis aux obligations qui en découlent :
 
-- a. aussi longtemps que l'imposent les plans et règlements d'affectation fixant des quotas de LUP, au sens de l'article 28, alinéa 1, lettre b LPPPL ;
+- a. aussi longtemps que l'imposent les plans et règlements d'affectation fixant des quotas de LUP, au sens de l'article 28, alinéa 1, lettre b LPPPL[^1] ;
 - b. à défaut de tels quotas, durant 25 ans à compter de sa première location après que la reconnaissance d'utilité publique lui a été octroyée.
 
-<sup>2</sup> Les logements construits ou rénovés grâce à une aide financière au sens de la loi du 9 septembre 1975 sur le logement (LL), à la fin de la période de contrôle du loyer fondée sur cette loi, acquièrent d'office le statut de LLA s'ils sont inclus dans des quotas de LUP au sens de l'article 28, alinéa 1, lettre b LPPPL ou s'ils ont bénéficié d'un bonus de surface brute de plancher, au sens des articles 28, alinéa 1, lettre a et 29, alinéa 1 LPPPL.
+<sup>2</sup> Les logements construits ou rénovés grâce à une aide financière au sens de la loi du 9 septembre 1975 sur le logement (LL)[^4], à la fin de la période de contrôle du loyer fondée sur cette loi, acquièrent d'office le statut de LLA s'ils sont inclus dans des quotas de LUP au sens de l'article 28, alinéa 1, lettre b LPPPL ou s'ils ont bénéficié d'un bonus de surface brute de plancher, au sens des articles 28, alinéa 1, lettre a et 29, alinéa 1 LPPPL.
 
 <sup>3</sup> Les logements visés à l'article 27, alinéa 1, lettres b et c LPPPL qui ne bénéficient d'aucune aide financière de l'Etat peuvent obtenir le statut de LUP pour autant qu'ils répondent aux critères prévus dans le présent règlement en matière de LLA.
 
@@ -225,7 +225,7 @@ arrête
 
 <sup>6</sup> Le service en charge des assurances sociales et de l'hébergement doit valider les plans des logements protégés répondant aux critères LLA.
 
-###### Art. 28 Limites des loyers[^3]
+###### Art. 28 Limites des loyers[^5]
 
 <sup>1</sup> Les loyers des LLA ne sont pas soumis au contrôle de l'Etat. Cependant, le revenu locatif annuel des LLA de l'immeuble doit respecter les plafonds fixés à l'alinéa 2.
 
@@ -250,7 +250,7 @@ arrête
 
 <sup>5</sup> Le service peut, sur production d'une analyse spécifique, augmenter les valeurs plafond de l'alinéa 2 d'au maximum 5 %, en fonction de performances énergétiques accrues.
 
-<sup>6</sup> Le service peut, sur production d'une analyse spécifique, augmenter les valeurs plafond de l'alinéa 2 d'au maximum 5% pour tenir compte des caractéristiques des logements protégés ainsi que des logements pour étudiants.
+<sup>6</sup> Le service peut, sur production d'une analyse spécifique, augmenter les valeurs plafond de l'alinéa 2 d'au maximum 5 % pour tenir compte des caractéristiques des logements protégés, des logements pour étudiants ou des logements d'une société coopérative reconnue d'utilité publique par la Confédération et ayant adhéré à la charte vaudoise pour la promotion des logements coopératifs innovants et participatifs.
 
 <sup>7</sup> Les valeurs plafond de l'alinéa 2 sont augmentées de 5% pour les LLA non soumis à quotas qui ne sont pas des logements protégés ni pour étudiants.
 
@@ -286,9 +286,9 @@ arrête
 
 <sup>2</sup> Les surfaces de plancher habitable de LUP imposées par un quota de LUP ne sont pas prises en considération dans les composantes du calcul de l'alinéa 1.
 
-###### Art. 34 Droit de préemption exercé par la commune[^4]
+###### Art. 34 Droit de préemption exercé par la commune[^6]
 
-<sup>1</sup> Au moins 70 % des SUP selon la norme SIA 416 édition 2003, existantes sur un bien-fonds acquis au moyen du droit de préemption prévu par les articles 31 et suivants de la loi doivent être vouées aux LUP. Ce ratio est ramené à 65 % dans le cas où une part de ces surfaces de plancher est affectée à d'autres fonctions que l'habitation.
+<sup>1</sup> Au moins 70 % des SUP selon la norme SIA 416 édition 2003, existantes sur un bien-fonds acquis au moyen du droit de préemption prévu par les articles 31 et suivants de la loi[^1] doivent être vouées aux LUP. Ce ratio est ramené à 65 % dans le cas où une part de ces surfaces de plancher est affectée à d'autres fonctions que l'habitation.
 
 <sup>2</sup> Les nouvelles SUP selon la norme SIA 416 édition 2003 construites sur un bien-fonds acquis au moyen du droit de préemption prévu par les articles 31 et suivants de la loi doivent être vouées aux LUP au moins à 75%, sous réserve du cas d'application de l'article 35, alinéa 2 de la loi.
 
@@ -302,7 +302,7 @@ arrête
 
 [^1]: Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 [^2]: Historique: Modif. 1 du 28.08.2019 (Modification Al. 2; entrée en vigueur au 01.07.2022)
-[^3]: Historique: Modif. 2 du 09.10.2019 (Modification Al. 6; entrée en vigueur au 01.01.2020)
-[^4]: Historique: Modif. 3 du 01.11.2023 (Modification Al. 3; entrée en vigueur au 01.11.2023; Introduction Art. 34b; entrée en vigueur au 01.11.2023; Introduction Art. 34c; entrée en vigueur au 01.11.2023; Introduction Art. 34d; entrée en vigueur au 01.11.2023; Introduction Art. 34e; entrée en vigueur au 01.11.2023; Introduction Art. 34f; entrée en vigueur au 01.11.2023; Introduction Art. 34g; entrée en vigueur au 01.11.2023; Introduction Art. 34h; entrée en vigueur au 01.11.2023)
-[^5]: Loi du 04.12.1985 l'aménagement du territoire et les constructions (BLV 700.11); règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
-[^6]: Loi du 09.09.1975 sur le logement (BLV 840.11)
+[^3]: Loi du 04.12.1985 l'aménagement du territoire et les constructions (BLV 700.11); règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^4]: Loi du 09.09.1975 sur le logement (BLV 840.11)
+[^5]: Historique: Modif. 2 du 09.10.2019 (Modification Al. 6; entrée en vigueur au 01.01.2020)
+[^6]: Historique: Modif. 3 du 01.11.2023 (Modification Al. 3; entrée en vigueur au 01.11.2023; Introduction Art. 34b; entrée en vigueur au 01.11.2023; Introduction Art. 34c; entrée en vigueur au 01.11.2023; Introduction Art. 34d; entrée en vigueur au 01.11.2023; Introduction Art. 34e; entrée en vigueur au 01.11.2023; Introduction Art. 34f; entrée en vigueur au 01.11.2023; Introduction Art. 34g; entrée en vigueur au 01.11.2023; Introduction Art. 34h; entrée en vigueur au 01.11.2023)
