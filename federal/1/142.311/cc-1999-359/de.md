@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20191101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20191101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1
 142.311
 
 (Asylverordnung 1, AsylV 1)
-vom 11. August 1999 (Stand am 1. November 2019)
+vom 11. August 1999 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG2),
@@ -2037,8 +2037,8 @@ Basel-Landschaft
 
 32
 
-17,7
-12,2
+17,8
+12,1
 4,8
 0,4
 1,9
@@ -2074,12 +2074,12 @@ Jura
 2,3
 7,9
 3,2
-4,2
-9,3
+4,1
+9,4
 4,0
 2,1
 5,8
 0,9
 
 Eingefügt durch Ziff. II der V vom 8. Juni 2018 (AS 2018 2857). Fassung gemäss Ziff. I
-der V vom 10. Mai 2019, in Kraft seit 1. März 2019 (AS 2019 1607).
+der V des EJPD vom 19. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4099).
