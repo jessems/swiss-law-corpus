@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Ordonnance du 2 septembre 2015 sur l'utilisation des indications de provenance suisses pour les denrées alimentaires (OIPSD)"
 short: "OIPSD"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’utilisation des indications de provenance suisses
 pour les denrées alimentaires
 (OIPSD)
-du 2 septembre 2015 (Etat le 1er janvier 2019)
+du 2 septembre 2015 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 48, al. 4, 48b, al. 1 et 4, et 50 de la loi du 28 août 1992 sur la protection
@@ -53,8 +53,7 @@ conformément à l’art. 48, al. 4, LPM:
 a.
 
 les surfaces des exploitations agricoles suisses qui sont situées en zone frontière étrangère au sens de l’art. 43 de la loi du 18 mars 2005 sur les douanes2
-et qui ont été exploitées sans interruption par ces exploitations au moins
-depuis le 1er janvier 2014;
+et qui ont été exploitées sans interruption par ces exploitations au moins depuis le 1er janvier 2014;
 
 b.
 
@@ -67,7 +66,7 @@ par tradition dans des exploitations d’estivage transfrontalières ou proches 
 frontière:
 a.
 
-si les conditions fixées dans la présente ordonnance sont remplies; et
+si les conditions fixées dans la présente ordonnance sont remplies, et
 
 RO 2015 3659
 1
@@ -79,13 +78,11 @@ RS 631.0
 
 232.112.1
 b.
+Art. 3
 
 Propriété industrielle
 
 si la denrée alimentaire est produite dans l’exploitation d’estivage.
-
-Art. 3
-
 Calcul de la proportion minimale requise
 
 1 Le calcul de la proportion minimale requise se fonde sur la recette de fabrication.
@@ -103,8 +100,7 @@ al. 1, let. k, l et n, de l’ordonnance du 23 novembre 2005 sur les denrées al
 et les objets usuels (ODAlOUs)3 peuvent être exclus du calcul:
 a.
 
-s’ils ne donnent pas leur nom au produit et ne confèrent pas à la denrée
-alimentaire ses caractéristiques essentielles; et
+s’ils ne donnent pas leur nom au produit et ne confèrent pas à la denrée alimentaire ses caractéristiques essentielles, et
 
 b.
 
@@ -130,32 +126,35 @@ minimale requise est atteinte.
 3 Les produits naturels qui proviennent de Suisse peuvent toujours être pris en
 compte pour déterminer si la proportion minimale requise est atteinte. Font exception:
 
+3
+
+2
+
 a.
 
-l’eau qui ne peut pas être prise en compte dans le calcul de la proportion
-minimale requise en vertu de l’art. 3, al. 3, 1re phrase;
+l’eau qui ne peut pas être prise en compte dans le calcul de la proportion minimale requise en vertu de l’art. 3, al. 3, 1re phrase;
 
 b.
 
 les produits exclus du calcul en vertu de l’art. 3, al. 4.
 
+[RO 2005 5451, 2006 4909, 2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8
+5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713
+6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3,
+2015 5201 annexe ch. II 2, 2016 277 annexe ch. 5. RO 2017 283 art. 94 al. 3]. Voir actuellement l’O du 16 déc. 2016 (RS 817.02).
+
+Utilisation des indications de provenance suisses
+pour les denrées alimentaires. O
+
 Art. 5
+
+232.112.1
 
 Dispositions spéciales
 
 1 Une denrée alimentaire désignée par une indication faisant référence à une région
 
 ou à un lieu doit remplir des conditions supplémentaires dans les cas suivants:
-3
-
-2
-
-RS 817.02
-
-Utilisation des indications de provenance suisses pour les denrées alimentaires. O
-
-232.112.1
-
 a.
 
 une de ses qualités particulières ou une autre caractéristique est essentiellement attribuable à sa provenance géographique;
@@ -169,8 +168,7 @@ la région ou le lieu de sa provenance lui confère une réputation particulièr
 tions visées à l’art. 48b, al. 2, LPM s’appliquent.
 3 Les indications de provenance suisses ne peuvent pas être utilisées pour les denrées
 
-alimentaires se composant exclusivement de produits naturels importés et de
-matières premières qui en sont issues.
+alimentaires se composant exclusivement de produits naturels importés et de matières premières qui en sont issues.
 4 Elles peuvent être utilisées pour le chocolat s’il comprend uniquement des produits
 
 naturels qui ne peuvent être produits en Suisse en raison des conditions naturelles si
@@ -181,7 +179,7 @@ café si les grains de café ont été entièrement transformés en Suisse.
 denrée alimentaire ne remplit pas les conditions d’utilisation des
 indications de provenance suisses, l’indication de provenance des matières premières qui entrent dans sa composition ne peut figurer que dans une couleur, un
 format et un style de caractères identiques à ceux des autres indications de la liste
-des ingrédients visées à l’art. 26 ODAlOUs 4. Lorsqu’une matière première provient
+des ingrédients visées à l’art. 26 ODAlOUs4. Lorsqu’une matière première provient
 à 100 % de Suisse, que son poids est considérable dans la denrée alimentaire, qu’elle
 lui confère soit son nom, soit ses caractéristiques essentielles et qu’elle entre dans la
 composition d’une denrée alimentaire entièrement fabriquée en Suisse, une indication de provenance suisse peut être utilisée aux conditions suivantes:
@@ -206,7 +204,19 @@ Produits naturels non disponibles
 
 Le DEFR peut modifier dans l’annexe 1 la liste des produits naturels qui ne peuvent
 être produits en Suisse en raison des conditions naturelles.
+4
+
+[RO 2005 5451, 2006 4909, 2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8
+5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713
+6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3,
+2015 5201 annexe ch. II 2, 2016 277 annexe ch. 5. RO 2017 283 art. 94 al. 3]. Voir actuellement l’O du 16 déc. 2016 (RS 817.02).
+
+3
+
+232.112.1
 Art. 7
+
+Propriété industrielle
 
 Détermination du taux d’auto-approvisionnement
 des produits naturels
@@ -215,16 +225,6 @@ des produits naturels
 
 fixe tous les ans, en se fondant sur la moyenne des taux d’auto-approvisionnement
 de trois années civiles consécutives. Le taux d’auto-approvisionnement des différents produits naturels est fixé dans l’annexe 1.
-4
-
-RS 817.02
-
-3
-
-232.112.1
-
-Propriété industrielle
-
 2 Par taux d’auto-approvisionnement, on entend la part de la production suisse à la
 consommation indigène. La consommation indigène correspond à la somme de la
 production suisse et des importations de matières premières, déduction faite des
@@ -257,6 +257,8 @@ du secteur agroalimentaire qui sont représentatives du produit naturel considé
 des denrées alimentaires qui en sont issues. Ces organisations doivent avoir préalablement consulté d’autres organisations concernées par la demande.
 3 La demande doit notamment comprendre les éléments suivants:
 
+4
+
 a.
 
 la preuve que les produits naturels produits en Suisse ne conviennent pas à la
@@ -266,7 +268,12 @@ b.
 
 la preuve que la denrée alimentaire ne peut pas être fabriquée autrement.
 
+Utilisation des indications de provenance suisses
+pour les denrées alimentaires. O
+
 Art. 10
+
+232.112.1
 
 Utilisation des indications de provenance suisses après
 une modification des annexes
@@ -277,14 +284,7 @@ conformément à l’ancien droit et l’indication de provenance suisse être u
 pendant les douze mois qui suivent l’entrée en vigueur de la modification, pour
 autant que la denrée alimentaire satisfasse aux anciennes conditions d’utilisation de
 l’indication de provenance.
-
-4
-
-Utilisation des indications de provenance suisses pour les denrées alimentaires. O
-
 Art. 11
-
-232.112.1
 
 Disposition transitoire
 
@@ -329,7 +329,7 @@ Céréales
 Avoine
 Blé dur
 Blé tendre
-Epeautre
+Épeautre
 Maïs, sans le maïs-légume
 Orge
 Riz
@@ -339,13 +339,13 @@ le riz sauvage
 
 <5
 <5
-61,2
-49,8
+60,3
+55,7
 <5
 <5
 <5
-85,2
-14,8
+76,8
+24,6
 
 Pommes de terre,
 autres racines et
@@ -356,7 +356,7 @@ Racines de chicorée
 Racines et tubercules,
 autres
 
-70,6
+74,7
 <5
 <5
 
@@ -368,8 +368,7 @@ Glucose
 Miel
 Saccharose
 
-Légumineuses
-séchées
+Légumineuses séchées
 
 Noix
 
@@ -386,30 +385,28 @@ Noix non tropicales Châtaignes
 Noisettes
 Noix
 
-56,2
+55,2
 x
 <5
-31,7
-54,3
+30,5
+53,1
 <5
 <5
 x
 <5
 <5
 <5
-15,1
+14,5
 
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 nov. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 4315).
-
-Utilisation des indications de provenance suisses pour les denrées alimentaires. O
+Nouvelle teneur selon le ch. I de l’O du DEFR du 19 nov. 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 4293).
 
 232.112.1
 
-Groupe
+Utilisation des indications de provenance suisses
+pour les denrées alimentaires. O
 
-Taux d’autoapprovisionnement en %
-(art. 7)
+Groupe
 
 Sous-groupe
 
@@ -463,37 +460,8 @@ Fruit oléagineux
 Légumes, y compris
 champignons
 
-Légumes-racines
-et légumestubercules
-
-Légumes du genre
-Allium
-
-Choux
-
-<5
-
-<5
-83,8
-x
-12,3
-10,7
-x
-x
-7,5
-x
-x
-<5
-<5
-10,4
-<5
-
-Betteraves rouges
-Carottes
-
-95,4
-98,1
-
+Légumes-racines et Betteraves rouges
+légumes-tubercules Carottes
 Céleris-pommes
 Fenouils
 Navets
@@ -502,25 +470,45 @@ Radis long
 Scorsonères
 Légumes-racines, autres,
 comme le persil racine
-Ail
+Légumes du genre Ail
+Allium
 Oignons
 Poireaux
 Légumes du genre Allium,
 autres
-Brocoli
 
-100
-43,1
-96,9
-88,2
-66,5
-78,8
-67,1
+Taux d’autoapprovisionnement en %
+(art. 7)
+
 <5
-67,8
-76,7
-36,5
-31,7
+
+<5
+71,2
+x
+12,5
+9,7
+x
+x
+9,1
+x
+x
+<5
+<5
+11,2
+<5
+95,8
+97,4
+100
+44,2
+97,8
+87,0
+66,9
+70,2
+65,0
+<5
+70,0
+77,8
+34,5
 
 7
 
@@ -532,24 +520,11 @@ Propriété industrielle
 
 Sous-groupe
 
-Salades
-
-Autres légumes à
-feuilles et à tiges
-
-Légumes-fruits
-
-Légumineuses
-
-8
-
 Produit naturel
 
-Produits
-naturels
-non disponibles
-(art. 6)
+Choux
 
+Brocoli
 Chou blanc
 Chou chinois
 Chou de Bruxelles
@@ -573,7 +548,7 @@ Salades à feuilles, autres
 Asperges
 Bettes
 Céleri en branches
-Epinards
+Épinards
 Rhubarbe
 Légumes à feuilles et à tige,
 autres, comme cresson,
@@ -590,80 +565,93 @@ Poivron
 Tomates
 Haricots
 Petits pois
-Pois mange-tout
+
+Salades
+
+Autres légumes à
+feuilles et à tiges
+
+Légumes-fruits
+
+Légumineuses
+
+8
+
+Produits
+naturels
+non disponibles
+(art. 6)
 
 Taux d’autoapprovisionnement en %
 (art. 7)
 
-94,6
-93,2
-26,8
-96,1
-97,2
-71,8
-47,5
-54,7
-40,1
-<5
-<5
-39,9
-47,8
-59,8
-56,1
-93,6
-77,1
-80,0
-72,6
-100
-5,9
-69,9
-59,1
+32,5
+93,4
 92,1
-78,4
-44,1
-
-35,3
-36,3
-65,6
-34,6
+28,2
+96,7
+97,7
+73,3
+47,7
+53,7
+37,7
 <5
 <5
-29,4
-57,6
-49,3
-5,1
+39,4
+45,4
+59,1
+56,3
+92,2
+73,3
+82,2
+72,2
+100
+6,1
+67,9
+56,8
+91,6
+76,0
+43,8
 
-Utilisation des indications de provenance suisses pour les denrées alimentaires. O
+34,5
+35,7
+67,0
+34,4
+<5
+<5
+29,6
+58,0
+52,5
 
 232.112.1
 
-Groupe
+Utilisation des indications de provenance suisses
+pour les denrées alimentaires. O
 
-Taux d’autoapprovisionnement en %
-(art. 7)
+Groupe
 
 Sous-groupe
 
-Produit naturel
-
 Maïs (légume)
 Champignons
-
-Maïs doux
-Champignons de Paris
-Champignons, autres
-Légumes, autres
-
 Autres types de
 légumes
 Fruits
 
 Fruits à pépins
 
+Produit naturel
+
 Produits
 naturels
 non disponibles
 (art. 6)
+
+Pois mange-tout
+Maïs doux
+Champignons de Paris
+Champignons, autres
+Légumes, autres
 
 Coings
 Poires à cidre
@@ -706,35 +694,39 @@ Agrumes
 Agrumes
 x
 
+Taux d’autoapprovisionnement en %
+(art. 7)
+
 <5
-50,1
+<5
+49,3
 <5
 <5
-49,4
-86,0
+50,7
 100
-51,9
-74,6
-82,2
-84,0
-29,4
-42,5
-56,8
-30,9
+89,2
+55,7
+100
+80,6
+86,2
+30,3
+44,0
+50,0
+31,0
 <5
-59,8
-21,8
-91,2
+50,2
+25,8
+92,9
 31,1
-43,3
-87,6
-86,8
-74,1
-5,3
-<5
-<5
-64,9
 45,2
+88,8
+90,6
+75,6
+<5
+<5
+<5
+73,6
+50,8
 <5
 
 9
@@ -745,7 +737,7 @@ Groupe
 
 Stimulants
 
-Epices
+Épices
 
 Propriété industrielle
 
@@ -782,9 +774,9 @@ Maté
 Thé noir
 Stimulants, autres
 
-Epices
+Épices
 
-Epices
+Épices
 
 <5
 
@@ -803,22 +795,21 @@ Lapin
 Gibier
 Animaux sans les poissons, autres
 
-71,0
+71,8
 9,4
-63,6
-36,2
-79,9
+65,9
+38,6
+78,7
 96,9
-12,9
-56,2
+14,7
+57,4
 
-Œufs de poule
-(Gallus domesticus)
+Œufs de poule (Gallus domesticus)
 Œufs, autres, comme
-d’autruche, de caille, de
-canard
+d’autruche, de caille,
+de canard
 
-56,2
+57,3
 
 Animaux
 
@@ -844,11 +835,11 @@ x
 <5
 
 <5
-45,8
-28,2
+45,0
+30,1
 <5
 
-81,1
+83,9
 
 Poissons et animaux
 aquatiques
@@ -857,7 +848,7 @@ Poissons d’eau douce
 Poissons et animaux aqua- x
 tiques, autres
 
-17,4
+18,6
 
 Lait (vache, chèvre,
 brebis, bufflonne)
@@ -865,37 +856,40 @@ brebis, bufflonne)
 Lait de vache, chèvre,
 brebis et bufflonne
 
-88,8
+88,1
+
+Autres
+
+Éthanol
+Maltodextrine
+
+<5
+<5
 
 10
 
-Utilisation des indications de provenance suisses pour les denrées alimentaires. O
-
 232.112.1
 
+Utilisation des indications de provenance suisses
+pour les denrées alimentaires. O
+
 Groupe
-
-Taux d’autoapprovisionnement en %
-(art. 7)
-
-Autres
 
 Sous-groupe
 
 Produit naturel
 
-Ethanol
-Maltodextrine
-Sel de cuisine (excepté le
-sel marin)
+Sel de cuisine (excepté
+le sel marin)
 
 Produits
 naturels
 non disponibles
 (art. 6)
 
-<5
-<5
+Taux d’autoapprovisionnement en %
+(art. 7)
+
 100
 
 11
