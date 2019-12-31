@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordinanza del 3 ottobre 1994 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Ordinanza sul libero passaggio, OLP)"
 short: "OLP"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20170101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.425
 
 (Ordinanza sul libero passaggio, OLP)
-del 3 ottobre 1994 (Stato 1° gennaio 2017)
+del 3 ottobre 1994 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 capoverso 1 della legge del 17 dicembre 19931 sul libero passaggio
@@ -54,7 +54,7 @@ RS 210
 3
 RS 221.229.1
 4
-Nuovo testo giusta il n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2347).
 5
 Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del
@@ -121,18 +121,17 @@ ridotto al massimo:
 
 2
 
-Nuovo testo giusta il n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2347).
 RS 831.40
 
-Ordinanza sul libero passaggio
+O sul libero passaggio
 
 831.425
 
 a.
 
-nel caso dei fondi di risparmio: al tasso d’interesse applicato all’avere a
-risparmio;
+nel caso dei fondi di risparmio: al tasso d’interesse applicato all’avere a risparmio;
 
 b.
 
@@ -178,11 +177,11 @@ Il tasso d’interesse tecnico è fissato in un intervallo tra il 2,5 e il 4,5 p
 12
 13
 
-Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
 Introdotto dal n. II dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3086).
 RS 831.441.1
-Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
 RS 831.40
 Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013
@@ -256,16 +255,16 @@ Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazion
 la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 RS 831.441.1
 RS 831.40
-Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
 Introdotto dal n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
 la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-Abrogato dal n. 3 dell’all. all’O del 27 ott. 2004, con effetto dal 1° gen. 2005
+Abrogato dall’all. n. 3 dell’O del 27 ott. 2004, con effetto dal 1° gen. 2005
 (RU 2004 4643).
 RS 831.40
 
-Ordinanza sul libero passaggio
+O sul libero passaggio
 
 831.425
 
@@ -354,8 +353,7 @@ b.29
 
 in caso di decesso, nel seguente ordine:
 1.30 i superstiti ai sensi degli articoli 19, 19a e 20 LPP31;
-2. le persone fisiche al cui sostentamento la persona assicurata ha provveduto in modo considerevole oppure la persona che ha convissuto ininterrottamente con quest’ultima durante i cinque anni precedenti il
-decesso o deve provvedere al sostentamento di uno o più figli comuni;
+2. le persone fisiche al cui sostentamento la persona assicurata ha provveduto in modo considerevole oppure la persona che ha convissuto ininterrottamente con quest’ultima durante i cinque anni precedenti il decesso o deve provvedere al sostentamento di uno o più figli comuni;
 3. i figli del defunto che non adempiono le condizioni di cui all’articolo 20
 LPP, i genitori o i fratelli e le sorelle;
 4. gli altri eredi legali, ad esclusione dell’ente pubblico.
@@ -392,21 +390,21 @@ consenso o quest’ultimo gli è negato, egli può rivolgersi al giudice civile.
 
 6
 
-Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
 Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
 la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 RS 831.40
-Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997
 (RU 1996 3450).
 RS 831.40
-Introdotto dal n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+Introdotto dall’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2347).
 
-Ordinanza sul libero passaggio
+O sul libero passaggio
 
 Art. 1736
 
@@ -467,12 +465,11 @@ all’assicurato.
 43
 
 Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del
-18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 RS 831.40
 RS 220
-Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010
-4431).
+Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4431).
 RS 952.0
 RS 831.40
 RS 831.441.1
@@ -488,11 +485,11 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 OPP 244. Per la valutazione della capacità di rischio e della diversificazione in diverse
 categorie di investimenti si può tenere conto dell’ammontare del capitale di previdenza su conti di libero passaggio sotto forma di risparmio puro.
-3 I titoli devono essere depositati presso banche o commercianti di valori mobiliari
+3 I titoli devono essere depositati presso banche o società di intermediazione mobiliare
+soggette alla vigilanza della FINMA. Le società di intermediazione mobiliare devono
+disporre di un’autorizzazione della FINMA alla custodia in deposito. Sono ammessi i
+seguenti investimenti:45
 
-soggetti alla vigilanza della FINMA. I commercianti di valori mobiliari devono
-disporre di un’autorizzazione della FINMA alla custodia in deposito. Sono ammesse
-le seguenti possibilità di investimento:
 a.
 
 obbligazioni con garanzia diretta o indiretta della Confederazione o dei
@@ -502,31 +499,51 @@ svizzeri; si può rinunciare ad applicare le limitazioni per i singoli debitori;
 
 b.
 
-investimenti collettivi di capitale soggetti alla vigilanza della FINMA,
-distribuiti con la sua autorizzazione o emessi da fondazioni d’investimento
+investimenti collettivi di capitale soggetti alla vigilanza della FINMA, distribuiti con la sua autorizzazione o emessi da fondazioni d’investimento
 svizzere;
 
-c.
+c.46 investimenti nel quadro di un contratto di gestione patrimoniale concluso
+dalla fondazione di libero passaggio con banche, società di intermediazione
+mobiliare, direzioni dei fondi o gestori di patrimoni collettivi secondo
+l’articolo 24 della legge del 15 giugno 201847 sugli istituti finanziari soggetti
+alla vigilanza della FINMA; la determinazione, l’acquisto e la vendita delle
+quote di questo tipo di investimenti, gli interessi degli assicurati che vi partecipano e la copertura dei diritti di partecipazione devono essere costantemente chiaramente garantiti; il contratto di gestione patrimoniale deve prevedere esplicitamente il rispetto per analogia degli articoli 49–58 OPP 2.
 
-investimenti nel quadro di un contratto di gestione patrimoniale concluso
-dalla fondazione di libero passaggio con banche, commercianti di valori
-mobiliari, direzioni di fondi o gerenti patrimoniali di investimenti collettivi di
-capitale svizzeri soggetti alla vigilanza della FINMA; la determinazione,
-l’acquisto e la vendita delle quote di questo tipo di investimenti, gli interessi
-degli assicurati che vi partecipano e la copertura dei diritti di partecipazione
-devono essere costantemente chiaramente garantiti; il contratto di gestione
-patrimoniale deve prevedere esplicitamente il rispetto per analogia degli
-articoli 49–58 OPP 2.
-
-Sezione 2a:45 Ufficio centrale del 2° pilastro
-Art. 19abis46
-
-Registro delle persone iscritte con averi di previdenza47
-
+Sezione 2a:48 Ufficio centrale del 2° pilastro
+Art. 19abis 49 Registro delle persone iscritte con averi di previdenza50
 1 L’Ufficio centrale del 2° pilastro tiene un registro centrale (registro) nel quale sono
 
 iscritte le persone con averi di previdenza, annunciate conformemente all’articolo 24a
-LFLP.48
+LFLP.51
+
+44
+45
+46
+47
+48
+49
+50
+51
+
+8
+
+RS 831.441.1
+Nuovo testo giusta l’all. 1 n. II 6 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore
+dal 1° gen. 2020 (RU 2019 4633).
+Nuovo testo giusta l’all. 1 n. II 6 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore
+dal 1° gen. 2020 (RU 2019 4633).
+RS 954.1
+Introdotta dal n. I dell’O del 19 apr. 1999, in vigore dal 1° mag. 1999 (RU 1999 1773).
+Originario art. 19a.
+Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+(RU 2016 2347).
+Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+(RU 2016 2347).
+
+O sul libero passaggio
+
+831.425
+
 2 Il Fondo di garanzia è responsabile della gestione e dell’amministrazione del regi-
 
 stro. Provvede segnatamente all’osservanza delle disposizioni della legislazione sulla
@@ -534,35 +551,16 @@ protezione dei dati e alla sicurezza dei dati.
 3 Nel registro sono iscritti i seguenti dati:
 
 a.
-44
-45
-46
-47
-48
-
-8
 
 cognome e nome, data di nascita e numero AVS degli assicurati, nonché
-RS 831.441.1
-Introdotta dal n. I dell’O del 19 apr. 1999, in vigore dal 1° mag. 1999 (RU 1999 1773).
-Originario art. 19a.
-Nuovo testo giusta il n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
-(RU 2016 2347).
-Nuovo testo giusta il n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
-(RU 2016 2347).
-
-Ordinanza sul libero passaggio
 
 b.
 
-831.425
-
-il nome degli istituti di previdenza o degli istituti che gestiscono conti o
-polizze di libero passaggio per gli assicurati interessati.
+il nome degli istituti di previdenza o degli istituti che gestiscono conti o polizze di libero passaggio per gli assicurati interessati.
 
 4 Nel registro è menzionato se l’istituto di previdenza o di libero passaggio sia ancora
 
-in grado o meno di stabilire un contatto con la persona annunciata.49
+in grado o meno di stabilire un contatto con la persona annunciata.52
 Art. 19b
 
 Consultazione del registro
@@ -576,8 +574,8 @@ b.
 
 dalle autorità cantonali di sorveglianza;
 
-c.50 dalla Commissione di alta vigilanza.
-Art. 19c51
+c.53 dalla Commissione di alta vigilanza.
+Art. 19c54
 
 Averi di previdenza dimenticati e averi di previdenza di persone
 irreperibili
@@ -585,17 +583,17 @@ irreperibili
 1 Sono considerati averi di previdenza da annunciare quali averi dimenticati confor-
 
 memente all’articolo 24d capoverso 2 LFLP gli averi di persone che hanno raggiunto
-l’età conferente il diritto alla rendita secondo l’articolo 13 capoverso 1 LPP52 e non
+l’età conferente il diritto alla rendita secondo l’articolo 13 capoverso 1 LPP55 e non
 hanno ancora fatto valere il loro diritto al pagamento delle prestazioni di vecchiaia.
 2 Sono considerati averi di previdenza di persone irreperibili gli averi di persone con
 
 cui l’istituto di previdenza o di libero passaggio non è più in grado di stabilire un
 contatto.
 3 Quando effettuano l’annuncio di cui all’articolo 24a LFLP, gli istituti di previdenza
+
 o di libero passaggio comunicano all’Ufficio centrale del 2° pilastro per quali persone
 fra quelle annunciate essi gestiscono un avere di previdenza di persone irreperibili.
-
-Art. 19d53
+Art. 19d56
 
 Rilascio di informazioni a assicurati e beneficiari
 
@@ -603,32 +601,32 @@ Rilascio di informazioni a assicurati e beneficiari
 
 richiesta quali istituti hanno annunciato di gestire nel dicembre dell’anno precedente
 un avere di previdenza a loro nome.
-2 Lo stesso obbligo di informazione esiste nei confronti del giudice in una procedura
-
-di divorzio in corso e dei beneficiari dopo il decesso dell’assicurato.
-
-49
-50
-51
 52
 53
+54
+55
+56
 
-Introdotto dal n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+Introdotto dall’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2347).
-Introdotta dal n. 2 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012
+Introdotta dall’all. n. 2 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012
 (RU 2011 3435).
-Nuovo testo giusta il n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2347).
 RS 831.40
-Nuovo testo giusta il n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2347).
 
 9
 
 831.425
-Art. 19e
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+2 Lo stesso obbligo di informazione esiste nei confronti del giudice in una procedura
+
+di divorzio in corso e dei beneficiari dopo il decesso dell’assicurato.
+Art. 19e
 
 Rapporti
 
@@ -642,13 +640,13 @@ Finanziamento
 1 Il Fondo di garanzia copre i costi dell’Ufficio centrale del 2° pilastro, da contabi-
 
 lizzare separatamente nel rendiconto annuale, con i mezzi di cui all’articolo 12a
-dell’ordinanza del 22 giugno 199854 sul Fondo di garanzia LPP.55
+dell’ordinanza del 22 giugno 199857 sul Fondo di garanzia LPP.58
 2 Il Fondo di garanzia può riscuotere dagli istituti che gestiscono conti o polizze di
 
 libero passaggio, alla fine di ogni anno civile, un contributo destinato a coprire le
 spese risultanti dai casi trasmessi.
 
-Sezione 2b:56
+Sezione 2b:59
 Divorzio e scioglimento giudiziale dell’unione domestica registrata
 Art. 19g
 
@@ -673,19 +671,19 @@ pagamenti delle rendite tra il raggiungimento dell’età di pensionamento stabi
 regolamento e il passaggio in giudicato della sentenza di divorzio, se fossero stati
 calcolati sulla base di un avere diminuito della parte della prestazione d’uscita trasferita. La riduzione è divisa a metà tra i coniugi.
 
-54
-55
-56
+57
+58
+59
 
 10
 
 RS 831.432.1
-Nuovo testo giusta il n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2347).
-Introdotta dal n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+Introdotta dall’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2347).
 
-Ordinanza sul libero passaggio
+O sul libero passaggio
 
 Art. 19h
 
@@ -697,7 +695,7 @@ Conversione della parte di rendita in una rendita vitalizia
 1 L’istituto di previdenza del coniuge debitore converte la parte di rendita assegnata al
 
 coniuge creditore in una rendita vitalizia applicando la formula indicata nell’allegato.
-L’UFAS mette a disposizione gratuitamente un programma di conversione elettronico57.
+L’UFAS mette a disposizione gratuitamente un programma di conversione elettronico60.
 2 Il momento determinante per tale conversione è quello del passaggio in giudicato
 
 della sentenza di divorzio.
@@ -741,7 +739,7 @@ successivi all’istituto collettore finché non riceve l’informazione ai sens
 annuale un interesse, che corrisponde alla metà del saggio d’interesse stabilito dal
 regolamento per l’anno in questione.
 
-57
+60
 
 Il programma di conversione elettronico è disponibile a partire dal 1° gennaio 2017
 all’indirizzo www.ufas.admin.ch/olp19h-conversione.
@@ -799,24 +797,24 @@ rendita d’invalidità in caso di soppressione della rendita d’invalidità;
 i.
 
 la riduzione della rendita d’invalidità secondo l’articolo 24 capoverso 5
-LPP58;
+LPP61;
 
 j.
 
 altre informazioni necessarie per l’esecuzione del conguaglio della previdenza professionale.
 
 Sezione 3: Disposizioni finali
-Art. 2059
+Art. 2062
 Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 12 novembre 198660 sul mantenimento della previdenza e del libero
+L’ordinanza del 12 novembre 198663 sul mantenimento della previdenza e del libero
 passaggio è abrogata.
 
-58
-59
-60
+61
+62
+63
 
 12
 
@@ -825,7 +823,7 @@ Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento fo
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [RU 1986 2008]
 
-Ordinanza sul libero passaggio
+O sul libero passaggio
 
 Art. 22
 
@@ -833,34 +831,34 @@ Art. 22
 
 Modifica del diritto vigente
 
-...61
-Art. 2362
-Art. 23a63
+…64
+Art. 2365
+Art. 23a66
 Art. 24
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Disposizione finale della modifica del 19 settembre 200864
-Disposizione finale della modifica del 17 settembre 201065
+Disposizione finale della modifica del 19 settembre 200867
+Disposizione finale della modifica del 17 settembre 201068
 L’investimento dei fondi delle fondazioni di libero passaggio dev’essere adeguato
-entro il 1° gennaio 2012 alle disposizioni delle modifiche del 19 settembre 200866 e
+entro il 1° gennaio 2012 alle disposizioni delle modifiche del 19 settembre 200869 e
 del 17 settembre 2010.
 
-Disposizione transitoria della modifica del 10 giugno 201667
+Disposizione transitoria della modifica del 10 giugno 201670
 Nell’anno 2017 gli istituti di previdenza e gli istituti che gestiscono conti o polizze di
 libero passaggio devono adempiere il loro obbligo d’annuncio di cui all’articolo 24a
 LFLP entro il 31 marzo.
 
-61
-62
-63
-
 64
 65
 66
+
 67
+68
+69
+70
 
 Le mod. possono essere consultate alla RU 1994 2399.
 Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
@@ -880,7 +878,7 @@ RU 2016 2347
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Allegato68
+Allegato71
 (art. 19h)
 
 Conversione della parte di rendita in una rendita vitalizia
@@ -899,14 +897,13 @@ il rapporto tra l’importo della rendita vedovile stabilita dal regolamento e
 quello della rendita corrente del coniuge debitore.
 3. I valori attuali e le aspettative sono calcolati utilizzando le basi tecniche LPP 2015.
 Sono impiegate le tavole generazionali non consolidate applicabili nell’anno civile del
-calcolo e il tasso d’interesse tecnico di riferimento69 della Camera svizzera degli
+calcolo e il tasso d’interesse tecnico di riferimento72 della Camera svizzera degli
 esperti di casse pensioni.
 
-68
-69
+71
+72
 
 14
 
-Introdotto dal n. 1 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
-(RU 2016 2347).
+Introdotto dall’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
 www.skpe.ch
