@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordinanza del 18 marzo 2004 relativa alla legge federale sulla Banca nazionale svizzera (Ordinanza sulla Banca nazionale, OBN)"
 short: "OBN"
 lang: "it"
-version: "2018-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180130-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 relativa alla legge federale sulla Banca nazionale svizzera
 (Ordinanza sulla Banca nazionale, OBN)
-del 18 marzo 2004 (Stato 30 gennaio 2018)
+del 18 marzo 2004 (Stato 1° gennaio 2020)
 
 La Banca nazionale svizzera,
 visti gli articoli 15 capoverso 3, 17 capoverso 2, 18 capoverso 5, 20 capoverso 31 e
@@ -36,8 +36,7 @@ b.
 
 l’obbligo delle banche di mantenere riserve minime;
 
-c.3 la sorveglianza sulle infrastrutture del mercato finanziario di rilevanza
-sistemica.
+c.3 la sorveglianza sulle infrastrutture del mercato finanziario di rilevanza sistemica.
 Art. 2
 
 Definizioni
@@ -49,14 +48,10 @@ a.
 banca: ogni persona e società che dispone di un’autorizzazione ai sensi
 dell’articolo 3 della legge dell’8 novembre 19344 sulle banche;
 
-b.
-
-commerciante di valori mobiliari: ogni persona e società che dispone di
-un’autorizzazione ai sensi dell’articolo 10 della legge federale del 24 marzo
-19955 sulle borse;
-
-c.6 direzione del fondo di un fondo d’investimento: ogni società ai sensi
-dell’articolo 28 della legge del 23 giugno 20067 sugli investimenti collettivi;
+b.5 società di intermediazione mobiliare: ogni società ai sensi dell’articolo 41
+della legge del 15 giugno 20186 sugli istituti finanziari;
+c.7 direzione del fondo: ogni società ai sensi dell’articolo 32 della legge sugli
+istituti finanziari;
 
 RU 2004 2033
 1
@@ -69,12 +64,13 @@ Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1�
 4
 RS 952.0
 5
-RS 954.1
+Nuovo testo giusta il n. I dell’O della BNS del 31 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3909).
 6
-Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2791).
+RS 954.1
 7
-RS 951.31
+Nuovo testo giusta il n. I dell’O della BNS del 31 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3909).
 
 1
 
@@ -82,14 +78,14 @@ RS 951.31
 
 Istituti di credito
 
-d.8 rappresentante di un fondo d’investimento estero: ogni persona e società ai
-sensi dell’articolo 123 delle legge del 23 giugno 2006 sugli investimenti collettivi (LICol);
-e.9 assicurazione: ogni istituto ai sensi dell’articolo 2 della legge federale del
-17 dicembre 200410 sulla sorveglianza delle imprese di assicurazione;
+d.8 rappresentante di investimenti collettivi di capitale esteri: ogni persona e
+società ai sensi dell’articolo 123 della legge del 23 giugno 20069 sugli investimenti collettivi;
+e.10 assicurazione: ogni istituto ai sensi dell’articolo 2 della legge federale del
+17 dicembre 200411 sulla sorveglianza delle imprese di assicurazione;
 f.
 
 istituto di previdenza professionale: ogni istituto di previdenza iscritto nel
-registro della previdenza professionale presso l’autorità di vigilanza preposta, conformemente all’articolo 48 della legge federale del 25 giugno 198211
+registro della previdenza professionale presso l’autorità di vigilanza preposta, conformemente all’articolo 48 della legge federale del 25 giugno 198212
 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità;
 
 g.
@@ -99,17 +95,16 @@ corporazione di diritto pubblico, il cui scopo consiste principalmente
 nell’amministrazione duratura di partecipazioni e che adempie le condizioni
 stabilite nell’allegato alla presente ordinanza;
 
-h.12 infrastruttura del mercato finanziario di rilevanza sistemica: un sistema di
+h.13 infrastruttura del mercato finanziario di rilevanza sistemica: un sistema di
 pagamento, un depositario centrale o una controparte centrale ai sensi
-dell’articolo 22 capoverso 1 della legge del 19 giugno 201513 sull’infrastruttura finanziaria (LInFi);
-i.14 sistema di pagamento: un’istituzione ai sensi dell’articolo 81 LInFi;
-j.15 ...
-k.16 depositario centrale: un gestore ai sensi dell’articolo 61 capoverso 1 LInFi;
-l.17 controparte centrale: un’istituzione ai sensi dell’articolo 48 LInFi;
-m.18 esercente: un depositario centrale nonché ogni persona e società che gestisce
+dell’articolo 22 capoverso 1 della legge del 19 giugno 201514 sull’infrastruttura finanziaria (LInFi);
+i.15 sistema di pagamento: un’istituzione ai sensi dell’articolo 81 LInFi;
+j.16 …
+k.17 depositario centrale: un gestore ai sensi dell’articolo 61 capoverso 1 LInFi;
+l.18 controparte centrale: un’istituzione ai sensi dell’articolo 48 LInFi;
+m.19 esercente: un depositario centrale nonché ogni persona e società che gestisce
 un sistema di pagamento o una controparte centrale;
-n.19 partecipante indiretto: ogni persona ai sensi dell’articolo 2 lettera e LInFi;
-
+n.20 partecipante indiretto: ogni persona ai sensi dell’articolo 2 lettera e LInFi;
 8
 9
 10
@@ -122,11 +117,13 @@ n.19 partecipante indiretto: ogni persona ai sensi dell’articolo 2 lettera e L
 17
 18
 19
+20
 
 2
 
-Nuovo testo giusta il n. I dell’O della BNS del 12 apr. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2791).
+Nuovo testo giusta il n. I dell’O della BNS del 31 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3909).
+RS 951.31
 Nuovo testo giusta il n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1987).
 RS 961.01
@@ -151,18 +148,17 @@ O sulla Banca nazionale
 
 951.131
 
-o.20 rischio operativo: il rischio che l’inadeguatezza o la disfunzione di procedure interne, risorse umane e sistemi interni, nonché eventi esogeni, possano
-pregiudicare il funzionamento dell’infrastruttura del mercato finanziario
-oppure causare perdite finanziarie;
-p.21 rischio aziendale generale: rischio che l’esercente di un’infrastruttura del
+o.21 rischio operativo: il rischio che l’inadeguatezza o la disfunzione di procedure interne, risorse umane e sistemi interni, nonché eventi esogeni, possano
+pregiudicare il funzionamento dell’infrastruttura del mercato finanziario oppure causare perdite finanziarie;
+p.22 rischio aziendale generale: rischio che l’esercente di un’infrastruttura del
 mercato finanziario subisca perdite non direttamente collegate all’inadempienza di un partecipante o ad altri rischi legati ai crediti e alla liquidità. Il
 rischio aziendale generale comprende anche il rischio di perdite finanziarie
 derivanti da rischi operativi o strategici.
-q.22 fondi propri: fondi propri di base di qualità primaria ai sensi degli articoli
-21–26 dell’ordinanza del 1° giugno 201223 sui fondi propri;
-r.24 liquidità netta: valori patrimoniali utilizzabili a breve termine, dedotti gli
+q.23 fondi propri: fondi propri di base di qualità primaria ai sensi degli articoli
+21–26 dell’ordinanza del 1° giugno 201224 sui fondi propri;
+r.25 liquidità netta: valori patrimoniali utilizzabili a breve termine, dedotti gli
 impegni a breve termine;
-s.25 condizioni di mercato estreme ma plausibili: per accertarle vanno considerate le oscillazioni di prezzo massime osservate negli ultimi trent’anni o ritenute possibili in futuro.
+s.26 condizioni di mercato estreme ma plausibili: per accertarle vanno considerate le oscillazioni di prezzo massime osservate negli ultimi trent’anni o ritenute possibili in futuro.
 2 La Banca nazionale fornisce ulteriori definizioni nell’allegato alla presente ordi-
 
 nanza e nel modulo di notifica.
@@ -170,7 +166,7 @@ nanza e nel modulo di notifica.
 
 complemento sono determinanti le definizioni contenute nelle prescrizioni
 dell’Autorità federale di vigilanza sui mercati finanziari (FINMA) in materia di
-presentazione dei conti di banche26.27
+presentazione dei conti di banche27.28
 
 Capitolo 2: Rilevazioni statistiche
 Sezione 1: Campo d’applicazione
@@ -181,7 +177,6 @@ Oggetto
 La Banca nazionale svizzera effettua le rilevazioni statistiche necessarie:
 a.
 
-20
 21
 22
 23
@@ -189,6 +184,7 @@ a.
 25
 26
 27
+28
 
 per l’adempimento dei suoi compiti di politica monetaria e valutaria;
 
@@ -214,8 +210,7 @@ Nuovo testo giusta il n. I dell’O della BNS del 3 set. 2009, in vigore dal 1°
 
 Istituti di credito
 
-b.28 per l’adempimento dei suoi compiti nell’ambito della sorveglianza sulle
-infrastrutture del mercato finanziario di rilevanza sistemica;
+b.29 per l’adempimento dei suoi compiti nell’ambito della sorveglianza sulle infrastrutture del mercato finanziario di rilevanza sistemica;
 c.
 
 nell’ambito del suo contributo alla stabilità del sistema finanziario svizzero;
@@ -255,6 +250,10 @@ Rilevazioni
 
 1 L’allegato alla presente ordinanza stabilisce per ogni rilevazione:
 
+29
+
+4
+
 a.
 
 la denominazione;
@@ -274,8 +273,7 @@ le persone tenute a fornire informazioni;
 e.
 
 l’eventuale estensione, nel caso di una persona integrata in più unità organizzate in modo autonomo, all’ufficio (incluse le filiali in Svizzera), a tutta
-l’impresa (incluse le filiali all’estero) oppure a tutto il gruppo (incluse le
-filiali e le succursali in Svizzera e all’estero);
+l’impresa (incluse le filiali all’estero) oppure a tutto il gruppo (incluse le filiali e le succursali in Svizzera e all’estero);
 
 f.
 
@@ -289,14 +287,6 @@ h.
 
 le altre modalità della stessa.
 
-2 Se la Banca nazionale ha assolutamente bisogno dei dati di una determinata rileva-
-
-zione per l’adempimento di un suo compito legale, essa può, per un periodo limitato,
-stabilire il termine d’inoltro e la periodicità in deroga all’allegato.
-28
-
-4
-
 Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5307).
 
@@ -304,7 +294,11 @@ O sulla Banca nazionale
 
 951.131
 
-3 ...29
+2 Se la Banca nazionale ha assolutamente bisogno dei dati di una determinata rileva-
+
+zione per l’adempimento di un suo compito legale, essa può, per un periodo limitato,
+stabilire il termine d’inoltro e la periodicità in deroga all’allegato.
+3 …30
 
 Art. 6
 
@@ -362,15 +356,8 @@ alla rilevazione.
 2 Esse devono fornire le informazioni in modo veritiero, tempestivo e gratuito non-
 
 ché nella forma prescritta.
-Art. 9
 
-Ricorso a terzi
-
-1 Se la Banca nazionale ricorre a terzi per effettuare le rilevazioni, essi sono contrat-
-
-tualmente obbligati in particolare a:
-
-29
+30
 
 Abrogato dal n. I dell’O della BNS del 10 giu. 2013, con effetto dal 1° lug. 2013
 (RU 2013 1987).
@@ -378,9 +365,15 @@ Abrogato dal n. I dell’O della BNS del 10 giu. 2013, con effetto dal 1° lug. 
 5
 
 951.131
+Art. 9
 
 Istituti di credito
 
+Ricorso a terzi
+
+1 Se la Banca nazionale ricorre a terzi per effettuare le rilevazioni, essi sono contrat-
+
+tualmente obbligati in particolare a:
 a.
 
 utilizzare unicamente in esecuzione di questo mandato i dati, che sono loro
@@ -399,7 +392,7 @@ della Banca nazionale.
 3 I terzi devono provare di avere adottato le misure tecniche e organizzative neces-
 
 sarie all’elaborazione di questi dati conformemente all’ordinanza del 14 giugno
-199330 relativa alla legge federale sulla protezione dei dati.
+199331 relativa alla legge federale sulla protezione dei dati.
 Art. 10
 
 Forma delle dichiarazioni
@@ -417,7 +410,7 @@ Confidenzialità e protezione dei dati
 confidenziale i dati raccolti. Esse provvedono affinché i dati raccolti siano conservati in un luogo sicuro.
 2 La conservazione delle dichiarazioni delle persone tenute a informare dopo la loro
 
-elaborazione è retta dalla legge federale del 26 giugno 199831 sull’archiviazione.
+elaborazione è retta dalla legge federale del 26 giugno 199832 sull’archiviazione.
 
 Capitolo 3: Riserve minime
 Art. 12
@@ -428,6 +421,19 @@ Campo d’applicazione
 2 I gruppi di banche che detengono liquidità collettive adempiono l’obbligo di man-
 
 tenere riserve minime a livello di gruppo.
+
+31
+32
+
+6
+
+RS 235.11
+RS 152.1
+
+951.131
+
+O sulla Banca nazionale
+
 Art. 13
 
 Attivi computabili
@@ -436,22 +442,10 @@ Per l’adempimento dell’obbligo di mantenere riserve minime sono computabili 
 seguenti attivi delle banche espressi in franchi svizzeri:
 a.
 
-30
-31
-
-6
-
 monete circolanti
 (senza monete commemorative e d’investimento)
 
-RS 235.11
-RS 152.1
-
 al 100 per cento
-
-951.131
-
-O sulla Banca nazionale
 
 b.
 
@@ -465,7 +459,7 @@ avere in conto giro presso la Banca nazionale
 
 al 100 per cento
 
-Art. 1432
+Art. 1433
 
 Impegni determinanti
 
@@ -494,16 +488,16 @@ e.
 
 gli impegni risultanti da obbligazioni di cassa esigibili entro tre mesi;
 
-f.
+f.34
 
-gli impegni esigibili entro tre mesi che risultano da operazioni di finanziamento tramite titoli;
+…
 
 1bis Non sono determinanti per il calcolo gli impegni nei confronti di banche tenute
+
 esse stesse a mantenere riserve minime conformemente agli articoli 17 e 18 della
 LBN.
-2 Non sono determinanti per il calcolo gli impegni monetari risultanti da operazioni
+2 …35
 
-pronti contro termine con banche e con la Banca nazionale.
 Art. 15
 
 Importo delle riserve minime e adempimento delle esigenze di
@@ -516,23 +510,30 @@ periodo di riferimento.
 2 Le esigenze di riserve minime devono essere adempiute mediamente nel rispettivo
 
 periodo di riferimento dal 20 di ogni mese al 19 del mese successivo.
+
+33
+34
+35
+
+Nuovo testo giusta il n. I dell’O della BNS del 7 mag. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3023).
+Abrogata dal n. I dell’O della BNS del 31 ott. 2019, con effetto dal 1° gen. 2020
+(RU 2019 3909).
+Abrogato dal n. I dell’O della BNS del 31 ott. 2019, con effetto dal 1° gen. 2020
+(RU 2019 3909).
+
+7
+
+951.131
+
+Istituti di credito
+
 3 La media di cui al capoverso 2 è calcolata in base al rapporto tra la somma degli
 
 attivi secondo l’articolo 13 al momento della chiusura dei conti e il numero dei
 giorni civili del periodo di riferimento. Per i sabati, le domeniche e i giorni festivi
 vengono inseriti le consistenze dell’ultimo giorno feriale precedente.
-
-32
-
-Nuovo testo giusta il n. I dell’O della BNS del 7 mag. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3023).
-
-7
-
-951.131
 Art. 16
-
-Istituti di credito
 
 Onere della prova
 
@@ -550,16 +551,16 @@ periodo di riferimento, un interesse sull’importo mancante. Il saggio d’inte
 supera di 4 punti percentuali il tasso overnight per gli investimenti in franchi, che
 doveva essere versato nella media del rispettivo periodo di riferimento. La base è
 costituita dal SARON (fixing alla fine della giornata di negoziazione). In caso di
-inadempimento è dovuto un importo di almeno 500 franchi.33
-2 La Banca nazionale impone alla banca di pagare l’interesse fino alla fine del
+inadempimento è dovuto un importo di almeno 500 franchi.36
+2 La Banca nazionale impone alla banca di pagare l’interesse fino alla fine del se-
 
-secondo mese successivo alla chiusura del periodo di riferimento. La banca che non
-è d’accordo di pagare l’interesse può chiedere entro 30 giorni una decisione impugnabile ai sensi dell’articolo 52 della legge sulla Banca nazionale.
+condo mese successivo alla chiusura del periodo di riferimento. La banca che non è
+d’accordo di pagare l’interesse può chiedere entro 30 giorni una decisione impugnabile ai sensi dell’articolo 52 della legge sulla Banca nazionale.
 
 Capitolo 4:
 Sorveglianza sulle infrastrutture del mercato finanziario di rilevanza
-sistemica34
-Sezione 1:35
+sistemica37
+Sezione 1:38
 Designazione delle infrastrutture del mercato finanziario e dei processi
 operativi di rilevanza sistemica
 Art. 18
@@ -568,10 +569,15 @@ Obbligo di pubblicità
 
 1 L’obbligo di pubblicità di cui all’articolo 20 capoverso 1 LBN si applica a:
 
+36
+37
+38
+
+8
+
 a.
 
-sistemi di pagamento tramite i quali sono regolati pagamenti per importi
-superiori a 25 miliardi di franchi (lordi) per esercizio commerciale;
+sistemi di pagamento tramite i quali sono regolati pagamenti per importi superiori a 25 miliardi di franchi (lordi) per esercizio commerciale;
 
 b.
 
@@ -580,19 +586,6 @@ depositari centrali;
 c.
 
 controparti centrali.
-
-2 L’obbligo di pubblicità si applica già prima che il sistema di pagamento, il deposi-
-
-tario centrale o la controparte centrale inizino la propria attività, tuttavia soltanto
-qualora si preveda che nell’anno successivo all’inizio dell’attività sia raggiunto
-l’importo di cui al capoverso 1 lettera a.
-
-33
-34
-35
-
-8
-
 Nuovo testo giusta il n. I dell’O della BNS del 3 set. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6373).
 Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
@@ -602,16 +595,21 @@ Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1�
 
 O sulla Banca nazionale
 
-Art. 19
-
 951.131
+
+2 L’obbligo di pubblicità si applica già prima che il sistema di pagamento, il deposi-
+
+tario centrale o la controparte centrale inizino la propria attività, tuttavia soltanto
+qualora si preveda che nell’anno successivo all’inizio dell’attività sia raggiunto
+l’importo di cui al capoverso 1 lettera a.
+Art. 19
 
 Procedura
 
 1 La Banca nazionale designa mediante decisione le infrastrutture del mercato finan-
 
 ziario di rilevanza sistemica e i loro processi operativi di rilevanza sistemica di cui
-all’articolo 22 LInFi36.
+all’articolo 22 LInFi39.
 2 La Banca nazionale richiede dall’esercente i dati e i documenti necessari, fissa un
 
 termine per il loro inoltro e stabilisce la forma della notifica.
@@ -619,15 +617,18 @@ termine per il loro inoltro e stabilisce la forma della notifica.
 
 sistemica e quali dei suoi processi operativi sono di rilevanza sistemica, la Banca
 nazionale offre all’esercente la possibilità di prendere posizione in merito. Qualora
-si tratti di un’infrastruttura del mercato finanziario soggetta ad autorizzazione
-secondo l’articolo 4 LInFi, la Banca nazionale consulta la FINMA.
+si tratti di un’infrastruttura del mercato finanziario soggetta ad autorizzazione secondo l’articolo 4 LInFi, la Banca nazionale consulta la FINMA.
 Art. 20
 
 Criteri per le infrastrutture del mercato finanziario di rilevanza
 sistemica
 
 Per determinare se un sistema di pagamento, un depositario centrale o una controparte centrale è rilevante per la stabilità del sistema finanziario svizzero ai sensi
-dell’articolo 22 capoverso 1 LInFi37, la Banca nazionale considera in particolare:
+dell’articolo 22 capoverso 1 LInFi40, la Banca nazionale considera in particolare:
+
+39
+40
+
 a.
 
 le operazioni compensate o regolate attraverso l’infrastruttura del mercato
@@ -656,6 +657,15 @@ f.
 
 i collegamenti dell’infrastruttura con altre infrastrutture del mercato finanziario;
 
+RS 958.1
+RS 958.1
+
+9
+
+951.131
+
+Istituti di credito
+
 g.
 
 la possibilità per i partecipanti dell’infrastruttura di ricorrere in tempi brevi a
@@ -669,29 +679,18 @@ del mercato finanziario.
 
 Art. 20a e 21
 Abrogati
-36
-37
 
-RS 958.1
-RS 958.1
-
-9
-
-951.131
-
-Istituti di credito
-
-Sezione 2:38
+Sezione 2:41
 Requisiti particolari per le infrastrutture del mercato finanziario di
-rilevanza sistemica39
-Art. 21a40
+rilevanza sistemica42
+Art. 21a43
 
 Applicabilità dei requisiti particolari
 
 1 Per le infrastrutture del mercato finanziario di rilevanza sistemica non soggette
 
 all’obbligo di autorizzazione e alla vigilanza della FINMA ai sensi dell’articolo 4
-LInFi 41 valgono i requisiti particolari seguenti.
+LInFi 44 valgono i requisiti particolari seguenti.
 2 Per
 
 le infrastrutture del mercato finanziario di rilevanza sistemica soggette
@@ -706,6 +705,14 @@ Governance aziendale e organizzazione
 
 dispone di regole e procedure adeguate in materia di governance
 aziendale. Queste contemplano in particolare:
+
+41
+42
+43
+44
+
+10
+
 a.
 
 una struttura organizzativa e basi organizzative che regolano i compiti, le
@@ -721,10 +728,22 @@ c.
 un sistema di controlli interni che assicuri, fra l’altro, la conformità alle
 norme legali, regolamentari e aziendali («compliance»).
 
+Nuovo testo giusta il n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1987).
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+Introdotto dal n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+RS 958.1
+
+O sulla Banca nazionale
+
+951.131
+
 2 L’esercente dispone di meccanismi che consentono di rilevare le esigenze dei
 
 partecipanti in ordine ai servizi dell’infrastruttura del mercato finanziario.
-3 e 4 ...42
+3 e 4 …45
 
 Art. 22a
 
@@ -735,29 +754,6 @@ Consiglio di amministrazione, direzione e revisione interna
 zione irreprensibile e dispongono dell’esperienza e della capacità necessarie per
 assolvere i loro compiti. Il consiglio di amministrazione sottopone regolarmente a
 valutazione il proprio operato.
-
-38
-39
-40
-41
-42
-
-10
-
-Nuovo testo giusta il n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1987).
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-Introdotto dal n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-RS 958.1
-Abrogati dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
-(RU 2015 5307).
-
-O sulla Banca nazionale
-
-951.131
-
 2 Il consiglio di amministrazione comprende anche membri non appartenenti alla
 
 direzione.
@@ -770,7 +766,7 @@ strategia e i piani di continuità operativa di cui all’articolo 32b capoverso
 ministrazione o a uno dei suoi comitati. Essa dispone di risorse sufficienti e ha un
 diritto di verifica incondizionato, nonché un diritto di accesso illimitato a tutti i
 documenti, supporti di dati e sistemi di elaborazione delle informazioni.
-5 ...43
+5 …46
 
 Art. 22b
 
@@ -779,7 +775,7 @@ Documentazione e conservazione
 1 L’esercente registra i servizi prestati e le attività svolte essenziali, e conserva la
 
 totalità delle registrazioni per un periodo di dieci anni.
-2 e 3 ...44
+2 e 3 …47
 
 Art. 23
 
@@ -788,6 +784,11 @@ Basi contrattuali
 1 Le basi contrattuali di un’infrastruttura del mercato finanziario stabiliscono in
 
 particolare:
+
+45
+46
+47
+
 a.
 
 i presupposti per la partecipazione e i criteri per la sospensione e
@@ -804,6 +805,19 @@ le regole e le procedure per l’esercizio dell’infrastruttura del mercato fin
 d.
 
 le regole e le procedure nel caso di inadempienza di un partecipante;
+
+Abrogati dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
+(RU 2015 5307).
+Abrogato dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
+(RU 2015 5307).
+Abrogati dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
+(RU 2015 5307).
+
+11
+
+951.131
+
+Istituti di credito
 
 e.
 
@@ -825,20 +839,8 @@ Trasparenza
 
 cernenti l’infrastruttura del mercato finanziario, e in particolare:
 a.
-43
-44
 
 le modalità di funzionamento dell’infrastruttura del mercato finanziario;
-Abrogato dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
-(RU 2015 5307).
-Abrogati dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
-(RU 2015 5307).
-
-11
-
-951.131
-
-Istituti di credito
 
 b.
 
@@ -857,12 +859,15 @@ e.
 
 le regole e le procedure previste in caso di inadempienza di un partecipante;
 
-f.45 ...
+f.48
+
+…
+
 g.
 
 i volumi e gli importi aggregati delle transazioni;
 
-h.46 ...
+h.49 …
 i.
 
 i prezzi e le tasse richiesti per i servizi prestati dall’infrastruttura del mercato
@@ -889,6 +894,20 @@ concorrenza.
 4 L’esercente sorveglia costantemente l’adempimento dei presupposti per la parteci-
 
 pazione.
+48
+49
+
+12
+
+Abrogata dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
+(RU 2015 5307).
+Abrogata dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
+(RU 2015 5307).
+
+O sulla Banca nazionale
+
+951.131
+
 5 L’esercente definisce i criteri e la procedura per la sospensione e l’esclusione di
 
 partecipanti che non adempiono più i requisiti per la partecipazione.
@@ -904,21 +923,6 @@ Inadempienza di un partecipante
 partecipante e ridurre al minimo i rischi di credito e di liquidità per l’infrastruttura
 del mercato finanziario e per i suoi partecipanti. Tali regole e procedure consentono
 all’esercente di onorare regolarmente i propri impegni a scadenza.
-
-45
-46
-
-12
-
-Abrogata dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
-(RU 2015 5307).
-Abrogata dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
-(RU 2015 5307).
-
-O sulla Banca nazionale
-
-951.131
-
 2 Le regole e le procedure stabiliscono in particolare:
 
 a.
@@ -943,7 +947,7 @@ dall’inadempienza di un partecipante.
 
 3 L’esercente riesamina e collauda dette regole e procedure almeno una volta l’anno.
 
-Art. 24b47
+Art. 24b50
 Art. 25
 
 Mezzi di pagamento
@@ -961,6 +965,9 @@ Finalità
 
 1 Le regole dell’infrastruttura del mercato finanziario stabiliscono il momento in cui:
 
+50
+51
+
 a.
 
 l’ordine di pagamento di un partecipante non può più essere modificato o
@@ -968,27 +975,9 @@ revocato;
 
 b.
 
-un pagamento è regolato. 48
-
-2 L’infrastruttura del mercato finanziario effettua i pagamenti e i trasferimenti di
-
-titoli in tempo reale, e comunque non oltre il giorno di valuta.
-Art. 25b49
-
-Regolamento di impegni reciproci
-
-L’esercente di un’infrastruttura del mercato finanziario consente ai partecipanti di
-evitare il rischio di inadempienza della controparte garantendo che, in caso di
-impegni reciproci, il regolamento di un impegno avvenga soltanto se e quando è
-assicurato il regolamento dell’impegno corrispondente.
-
-47
-48
-49
+un pagamento è regolato. 51
 
 Abrogato dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
-(RU 2015 5307).
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5307).
 Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5307).
@@ -996,9 +985,19 @@ Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1�
 13
 
 951.131
-Art. 25c50
 
 Istituti di credito
+
+2 L’infrastruttura del mercato finanziario effettua i pagamenti e i trasferimenti di
+
+titoli in tempo reale, e comunque non oltre il giorno di valuta.
+Art. 25b52
+
+Regolamento di impegni reciproci
+
+L’esercente di un’infrastruttura del mercato finanziario consente ai partecipanti di
+evitare il rischio di inadempienza della controparte garantendo che, in caso di impegni reciproci, il regolamento di un impegno avvenga soltanto se e quando è assicurato il regolamento dell’impegno corrispondente.
+Art. 25c53
 
 Depositario centrale
 
@@ -1036,32 +1035,19 @@ Principi per la gestione dei rischi
 1 L’esercente dispone di una strategia per identificare, misurare, controllare e sorve-
 
 gliare su base integrata i rischi importanti, e in particolare i rischi legali, di credito,
-di liquidità, generali di impresa e operativi.51
+di liquidità, generali di impresa e operativi.54
 2 Nel definire le procedure e gli strumenti per la gestione dei rischi di credito e di
 liquidità, l’esercente tiene conto del loro possibile impatto sui partecipanti e sul
 sistema finanziario; mira in particolare a evitare effetti prociclici.
-3 L’esercente mette a disposizione strumenti e crea incentivi affinché i partecipanti
 
-possano controllare e limitare in modo continuativo i rischi che sorgono per se stessi
-e per l’infrastruttura del mercato finanziario.
-Art. 28
-
-Gestione dei rischi di credito
-
-1 L’esercente
-
-identifica, misura, controlla e sorveglia i propri rischi di credito
-mediante procedure e strumenti appropriati.
-
-2 L’esercente dispone di garanzie di cui all’articolo 28a sufficienti per coprire con
-
-un elevato livello di confidenza i rischi di credito correnti e potenziali nei confronti
-
-50
-51
+52
+53
+54
 
 14
 
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
 Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5307).
 Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
@@ -1071,6 +1057,20 @@ O sulla Banca nazionale
 
 951.131
 
+3 L’esercente mette a disposizione strumenti e crea incentivi affinché i partecipanti
+
+possano controllare e limitare in modo continuativo i rischi che sorgono per se stessi
+e per l’infrastruttura del mercato finanziario.
+Art. 28
+
+Gestione dei rischi di credito
+
+1 L’esercente identifica, misura, controlla e sorveglia i propri rischi di credito me-
+
+diante procedure e strumenti appropriati.
+2 L’esercente dispone di garanzie di cui all’articolo 28a sufficienti per coprire con
+
+un elevato livello di confidenza i rischi di credito correnti e potenziali nei confronti
 di ogni singolo partecipante. Esso verifica regolarmente l’adempimento di questo
 requisito.
 Art. 28a
@@ -1087,7 +1087,7 @@ stessi a intervalli regolari.
 3 L’esercente evita rischi di concentrazione connessi con le garanzie. Al fine di
 
 diversificare le garanzie, stabilisce limiti di concentrazione e ne sorveglia il rispetto.
-L’esercente si assicura inoltre che nessun partecipante fornisca garanzie che subirebbero una forte perdita di valore in caso di sua inadempienza.52
+L’esercente si assicura inoltre che nessun partecipante fornisca garanzie che subirebbero una forte perdita di valore in caso di sua inadempienza.55
 4 L’esercente si assicura di poter disporre delle garanzie in modo tempestivo. Ciò
 
 vale in particolare per le garanzie:
@@ -1117,17 +1117,7 @@ partecipanti ai prezzi di mercato correnti e richiede il versamento di margini (
 e di variazione) almeno una volta al giorno qualora siano superati valori soglia
 prestabiliti. La controparte centrale è inoltre autorizzata e in grado di effettuare
 richiami di margini anche su base infragiornaliera.
-3 I margini e i contributi al fondo di garanzia coprono i rischi di credito correnti e
-
-potenziali in una pluralità di scenari. Fra questi figura anche l’inadempienza del
-partecipante o del gruppo di partecipanti e l’inadempienza dei due partecipanti o dei
-due gruppi di partecipanti, nei confronti dei quali una controparte centrale presenta i
-maggiori rischi di credito potenziali in condizioni di mercato estreme ma plausibili.
-Un gruppo di partecipanti è costituito da tutti i partecipanti appartenenti a un medesimo gruppo societario.
-4 Per coprire le eventuali perdite causate dall’inadempienza di un partecipante la
-
-controparte centrale utilizza le garanzie e i fondi propri nell’ordine seguente:
-52
+55
 
 Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5307).
@@ -1138,6 +1128,16 @@ Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1�
 
 Istituti di credito
 
+3 I margini e i contributi al fondo di garanzia coprono i rischi di credito correnti e
+
+potenziali in una pluralità di scenari. Fra questi figura anche l’inadempienza del
+partecipante o del gruppo di partecipanti e l’inadempienza dei due partecipanti o dei
+due gruppi di partecipanti, nei confronti dei quali una controparte centrale presenta i
+maggiori rischi di credito potenziali in condizioni di mercato estreme ma plausibili.
+Un gruppo di partecipanti è costituito da tutti i partecipanti appartenenti a un medesimo gruppo societario.
+4 Per coprire le eventuali perdite causate dall’inadempienza di un partecipante la
+
+controparte centrale utilizza le garanzie e i fondi propri nell’ordine seguente:
 a.
 
 i margini versati dal partecipante inadempiente;
@@ -1165,13 +1165,13 @@ gono per la controparte centrale in caso di inadempienza del partecipante stesso
 causa delle variazioni attese del prezzo di mercato lungo un orizzonte temporale
 adeguato, con un livello di confidenza minimo del 99 per cento. Per i derivati negoziati fuori borsa («OTC») il livello di confidenza minimo è del 99,5 per cento, a
 meno che essi presentino le stesse caratteristiche di rischio dei derivati negoziati in
-borsa.53
+borsa.56
 2 L’orizzonte temporale adeguato di cui al capoverso 1 corrisponde al periodo inter-
 
 corrente fra l’ultimo versamento di margini di variazione e la prevista liquidazione o
 copertura delle posizioni creditorie e debitorie in caso di inadempienza di un partecipante. Esso è pari ad almeno due giorni lavorativi. Per i derivati negoziati fuori
 borsa («OTC») l’orizzonte temporale minimo è di cinque giorni lavorativi, a meno
-che essi presentino le stesse caratteristiche di rischio dei derivati negoziati in borsa.54
+che essi presentino le stesse caratteristiche di rischio dei derivati negoziati in borsa.57
 3 Per il calcolo dei margini iniziali una controparte centrale utilizza le variazioni del
 
 prezzo di mercato degli strumenti finanziari sottostanti ai crediti e agli impegni
@@ -1180,6 +1180,21 @@ periodi diversi o periodi aggiuntivi se ne conseguono margini iniziali superiori
 4 Se nel calcolare i margini iniziali di un partecipante una controparte centrale compensa i crediti e gli impegni di quest’ultimo, le ipotesi che essa assume circa le
 correlazioni fra gli strumenti finanziari sottostanti a tali posizioni sono adeguate
 anche in condizioni di mercato estreme ma plausibili.
+
+56
+57
+
+16
+
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+
+O sulla Banca nazionale
+
+951.131
+
 5 I margini di variazione coprono i rischi di credito correnti che risultano dalle
 
 variazioni dei prezzi di mercato osservate, tenuto conto dei valori soglia prestabiliti.
@@ -1191,22 +1206,8 @@ Controllo del rischio presso una controparte centrale
 
 a.
 
-53
-54
-
-16
-
 su base giornaliera, mediante test retrospettivi, se i margini iniziali richiesti
 soddisfano i requisiti di cui all’articolo 28c capoverso 1;
-
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-
-O sulla Banca nazionale
-
-951.131
 
 b.
 
@@ -1260,27 +1261,17 @@ c.
 l’inadempienza del principale fornitore di liquidità per ognuna delle cinque
 valute in cui l’infrastruttura del mercato finanziario presenta i maggiori impegni di pagamento;
 
-4 Per liquidità in una valuta di cui al capoverso 2 si intendono il contante, le linee di
-
-credito e le garanzie ai sensi degli articoli 50 capoverso 1 e 58 capoverso 1
-dell’ordinanza del 25 novembre 201555 sull’infrastruttura finanziaria (OInFi).56
-5 L’esercente diversifica i propri fornitori di liquidità ed evita rischi di concentrazione in relazione alle garanzie e ai valori patrimoniali ai sensi degli articoli 50 capoverso 1 lettere d ed e nonché 58 capoverso 1 lettere d ed e OInFi.57
-55
-56
-57
-
-RS 958.11
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-
 17
 
 951.131
 
 Istituti di credito
 
+4 Per liquidità in una valuta di cui al capoverso 2 si intendono il contante, le linee di
+
+credito e le garanzie ai sensi degli articoli 50 capoverso 1 e 58 capoverso 1
+dell’ordinanza del 25 novembre 201558 sull’infrastruttura finanziaria (OInFi).59
+5 L’esercente diversifica i propri fornitori di liquidità ed evita rischi di concentrazione in relazione alle garanzie e ai valori patrimoniali ai sensi degli articoli 50 capoverso 1 lettere d ed e nonché 58 capoverso 1 lettere d ed e OInFi.60
 6 L’esercente verifica:
 
 a.
@@ -1326,8 +1317,25 @@ esercizio correnti durante un periodo di almeno sei mesi.
 3 Le garanzie e gli altri mezzi finanziari destinati ad assorbire le perdite derivanti
 
 dall’inadempienza di partecipanti o da altri rischi di credito e di liquidità ai sensi
+
+58
+59
+60
+
+18
+
+RS 958.11
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+
+O sulla Banca nazionale
+
+951.131
+
 degli articoli 28 e 29 non sono computabili ai fini dell’adempimento del requisito di
-cui al capoverso 2.58
+cui al capoverso 2.61
 4 L’esercente dispone di un piano per reperire fondi propri addizionali allorché i
 
 fondi propri esistenti non soddisfano più il requisito di cui al capoverso 2.
@@ -1338,18 +1346,7 @@ Gestione dei rischi operativi
 L’esercente identifica, misura, controlla e sorveglia i propri rischi operativi mediante
 procedure e strumenti idonei in particolare a garantire la sicurezza dell’informazione
 e la continuità operativa. Al riguardo, prende a riferimento standard riconosciuti.
-58
-
-18
-
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-
-O sulla Banca nazionale
-
 Art. 32a
-
-951.131
 
 Sicurezza dell’informazione
 
@@ -1366,6 +1363,9 @@ particolare dei dati relativi a operazioni computate o gestite attraverso l’in
 
 vi di sicurezza dell’informazione sia in regime di esercizio normale sia nel corso di
 lavori di sviluppo e di manutenzione e in periodi di accresciuto volume di transazioni. In particolare esso adotta misure precauzionali al fine di:
+
+61
+
 a.
 
 identificare, analizzare e valutare minacce interne ed esterne alla sicurezza
@@ -1405,27 +1405,23 @@ registrare e verificare le operazioni in tutte le fasi importanti del trattament
 e in particolare all’ingresso nel sistema di elaborazione dei dati e all’uscita
 da quest’ultimo.
 
-i.
-
-registrare e sorvegliare gli interventi al sistema di elaborazione dei dati,
-come modifiche del software o dei parametri;
-
-j.59 registrare, valutare prontamente e in forma standardizzata e correggere eventuali errori nel trattamento delle operazioni e disfunzioni nel sistema di elaborazione dei dati, nonché evitare che si ripresentino.
-4 L’esercente verifica regolarmente l’appropriatezza e il conseguimento degli obiet-
-
-tivi di sicurezza dell’informazione di cui al capoverso 2.
-
-59
-
 Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5307).
 
 19
 
 951.131
-Art. 32b
+i.
 
 Istituti di credito
+
+registrare e sorvegliare gli interventi al sistema di elaborazione dei dati, come modifiche del software o dei parametri;
+
+j.62 registrare, valutare prontamente e in forma standardizzata e correggere eventuali errori nel trattamento delle operazioni e disfunzioni nel sistema di elaborazione dei dati, nonché evitare che si ripresentino.
+4 L’esercente verifica regolarmente l’appropriatezza e il conseguimento degli obiet-
+
+tivi di sicurezza dell’informazione di cui al capoverso 2.
+Art. 32b
 
 Continuità operativa
 
@@ -1468,6 +1464,18 @@ Centri di calcolo
 per quanto concerne in particolare la sicurezza fisica, la protezione antincendio,
 l’approvvigionamento di energia, i sistemi di raffreddamento e l’infrastruttura delle
 telecomunicazioni.
+
+62
+
+20
+
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+
+O sulla Banca nazionale
+
+951.131
+
 2 L’esercente stabilisce l’ubicazione dei centri di calcolo sulla base di un’analisi dei
 rischi e si assicura che essi abbiano differenti profili di rischio e offrano un’adeguata
 protezione anche nel caso di incidenti che interessano una vasta area geografica.
@@ -1478,14 +1486,7 @@ degli obiettivi di ripristino di cui agli articoli 32a e 32b. In particolare, in
 avaria di uno dei centri di calcolo, l’esercente assicura che i processi operativi di
 rilevanza sistemica possano essere riattivati entro due ore presso un altro centro
 senza la perdita di nessuna fase di trattamento confermata ai partecipanti.
-
-20
-
-O sulla Banca nazionale
-
-Art. 32d60
-
-951.131
+Art. 32d63
 
 Esternalizzazione
 
@@ -1527,13 +1528,20 @@ dai collegamenti con altre infrastrutture dei mercati finanziari.
 
 un depositario centrale istituisce un collegamento con un altro depositario
 centrale:
-
-60
-
 a.
 
-copre con un elevato livello di confidenza mediante adeguate garanzie il
-rischio di controparte risultante dalla concessione di credito all’altro depositario centrale;
+63
+
+copre con un elevato livello di confidenza mediante adeguate garanzie il rischio di controparte risultante dalla concessione di credito all’altro depositario centrale;
+
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+
+21
+
+951.131
+
+Istituti di credito
 
 b.
 
@@ -1550,18 +1558,10 @@ d.
 procede quotidianamente alla riconciliazione dei titoli che custodisce in via
 indiretta con quelli che detiene presso altri depositari centrali e altri depositari;
 
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-
-21
-
-951.131
 e.
 
-Istituti di credito
-
 nella misura in cui ciò è praticabile, permette di regolare mediante «consegna contro pagamento» le transazioni fra i partecipanti dei depositari centrali
-collegati.61
+collegati.64
 
 3 Se una controparte centrale istituisce un collegamento con un’altra controparte
 
@@ -1570,23 +1570,23 @@ livello di confidenza richiedendo all’altra controparte centrale il deposito d
 ai sensi dell’articolo 28a.
 
 Sezione 3:
-Valutazione dell’adempimento dei requisiti particolari62
-Art. 3563
+Valutazione dell’adempimento dei requisiti particolari65
+Art. 3566
 
 Dovere di notifica
 
 L’esercente è tenuto a fornire alla Banca nazionale o a una parte terza da essa designata tutte le informazioni e i documenti di cui questa necessita per poter valutare
 l’adempimento dei requisiti particolari stabiliti nel presente capitolo.
-Art. 3664
+Art. 3667
 
 Obbligo di rendicontazione e di informazione
 
 1 L’esercente fornisce alla Banca nazionale i documenti e le informazioni seguenti:
 
-61
-62
-63
 64
+65
+66
+67
 
 22
 
@@ -1614,6 +1614,19 @@ f.
 
 informazioni sui partecipanti;
 
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+Nuovo testo giusta il n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1987).
+
+O sulla Banca nazionale
+
+951.131
+
 g.
 
 dati concernenti il computo e la gestione di pagamenti e di strumenti finanziari, nonché la custodia accentrata di titoli;
@@ -1628,19 +1641,6 @@ i.
 i risultati del controllo dei rischi di cui agli articoli 27–32a e agli articoli 33
 e 34;
 
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-Nuovo testo giusta il n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1987).
-
-O sulla Banca nazionale
-
-951.131
-
 j.
 
 informazioni sulla disponibilità del sistema di elaborazione dei dati e sulle
@@ -1654,12 +1654,11 @@ continuità operativa di cui all’articolo 32b capoversi 2–4;
 
 l.
 
-i risultati dei test sui piani di continuità operativa di cui all’articolo 32b
-capoverso 5;
+i risultati dei test sui piani di continuità operativa di cui all’articolo 32b capoverso 5;
 
 m. in caso di inadempienza di un partecipante, un rapporto sullo svolgimento
 della procedura di esclusione;
-n.65 un rapporto sull’adempimento dei requisiti particolari stabiliti nel presente
+n.68 un rapporto sull’adempimento dei requisiti particolari stabiliti nel presente
 capitolo.
 2 L’esercente
 
@@ -1687,8 +1686,7 @@ i presupposti per la partecipazione all’infrastruttura del mercato finanziario
 
 f.
 
-la gestione del rischio, in particolare le procedure e gli strumenti per la
-gestione dei rischi di credito e di liquidità;
+la gestione del rischio, in particolare le procedure e gli strumenti per la gestione dei rischi di credito e di liquidità;
 
 g.
 
@@ -1706,9 +1704,19 @@ a.
 
 importanti vertenze legali;
 
-b. 66 eventi che pregiudicano seriamente il conseguimento degli obiettivi di sicurezza dell’informazione di cui all’articolo 32a e degli obiettivi di continuità
+b. 69 eventi che pregiudicano seriamente il conseguimento degli obiettivi di sicurezza dell’informazione di cui all’articolo 32a e degli obiettivi di continuità
 operativa di cui all’articolo 32b;
+68
+
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
+
+23
+
+951.131
 c.
+
+Istituti di credito
 
 la mancata osservanza dei requisiti posti alla gestione dei rischi di credito e
 di liquidità di cui agli articoli 28, 28b, 28c, 28d e 29.
@@ -1716,32 +1724,17 @@ di liquidità di cui agli articoli 28, 28b, 28c, 28d e 29.
 4 L’esercente informa immediatamente la Banca nazionale, la FINMA e altre autori-
 
 tà di vigilanza competenti in merito alla sospensione o all’esclusione di un partecipante.
-
-65
-66
-
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5307).
-
-23
-
-951.131
-
-Istituti di credito
-
 5 D’intesa con l’esercente la Banca nazionale fissa le cadenze, i termini e la forma
 
 per la presentazione dei documenti e delle notifiche di cui ai capoversi 1–4.
-Art. 3767
+Art. 3770
 
 Controlli in loco
 
 1 Per valutare l’adempimento dei requisiti particolari stabiliti nel presente capitolo la
 
 Banca nazionale può effettuare controlli in loco presso l’infrastruttura del mercato
-finanziario o incaricare di tali controlli una parte terza.68
+finanziario o incaricare di tali controlli una parte terza.71
 2 L’esercente fa verificare a intervalli regolari da un’istanza qualificata interna o
 
 esterna, l’appropriatezza e l’efficacia del sistema di gestione del rischio. La Banca
@@ -1752,7 +1745,7 @@ di tale verifica.
 l’appropriatezza e l’efficacia dei procedimenti e degli strumenti impiegati per la
 gestione dei rischi operativi. D’intesa con l’esercente la Banca nazionale stabilisce
 l’estensione e il grado di approfondimento di tale verifica.
-Art. 3869
+Art. 3872
 
 Procedura in caso di mancato adempimento di requisiti particolari
 
@@ -1768,17 +1761,18 @@ Banca nazionale emana una decisione.
 
 emanare una decisione secondo il capoverso 2, la Banca nazionale offre all’esercente la possibilità di prendere posizione. Se l’infrastruttura del mercato finanziario
 è soggetta all’obbligo di autorizzazione e alla vigilanza della FINMA ai sensi
-dell’articolo 4 LInFi70, la Banca nazionale consulta preventivamente la FINMA.
-Art. 3971
+dell’articolo 4 LInFi73, la Banca nazionale consulta preventivamente la FINMA.
 
-67
-68
 69
 70
 71
+72
+73
 
 24
 
+Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5307).
 Nuovo testo giusta il n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1987).
 Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
@@ -1786,28 +1780,28 @@ Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1�
 Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5307).
 RS 958.1
-Abrogato dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
-(RU 2015 5307).
 
 O sulla Banca nazionale
 
 951.131
 
+Art. 3974
+
 Capitolo 5: Controllo
-Art. 4072
+Art. 4075
 1 Le società di audit verificano l’adempimento degli obblighi di segnalazione stati-
 
 stica e dell’obbligo di mantenere riserve minime e inoltrano alla Banca nazionale un
 rapporto separato in materia.
 2 Di regola tale verifica avviene simultaneamente alla verifica di cui all’articolo 24
 
-della legge del 22 giugno 200773 sulla vigilanza dei mercati finanziari.
+della legge del 22 giugno 200776 sulla vigilanza dei mercati finanziari.
 Nell’effettuare la verifica vanno evitati per quanto possibile i doppioni. Il rapporto
 deve essere presentato alla Banca nazionale entro sei mesi dalla chiusura
 dell’esercizio.
 
 Capitolo 6: Disposizioni finali
-Art. 4174
+Art. 4177
 
 Disposizioni transitorie
 
@@ -1816,7 +1810,7 @@ Disposizioni transitorie
 le infrastrutture del mercato finanziario di rilevanza sistemica soggette
 all’obbligo di autorizzazione e alla vigilanza della FINMA, i requisiti particolari di
 cui agli articoli 21a–34 e gli obblighi di cui all’articolo 36 si applicano a partire dal
-passaggio in giudicato della decisione di autorizzazione di cui all’articolo 25 LInFi75. Fino a quel momento vigono i requisiti e gli obblighi corrispondenti previsti dal
+passaggio in giudicato della decisione di autorizzazione di cui all’articolo 25 LInFi78. Fino a quel momento vigono i requisiti e gli obblighi corrispondenti previsti dal
 diritto anteriore.
 2 Per le infrastrutture del mercato finanziario di rilevanza sistemica non soggette
 
@@ -1829,11 +1823,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2004.
 
-72
-73
 74
 75
+76
+77
+78
 
+Abrogato dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016
+(RU 2015 5307).
 Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5307).
 RS 956.1
@@ -1847,20 +1844,19 @@ RS 958.1
 
 Istituti di credito
 
-Allegato76
+Allegato79
 (art. 5 cpv. 1)
 
 Rilevazioni
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Bilancio mensile dettagliato
 
 Oggetto della rilevazione:
 
-Poste di bilancio e operazioni fiduciarie conformemente alle disposizioni del Consiglio federale77 e
+Poste di bilancio e operazioni fiduciarie conformemente alle disposizioni del Consiglio federale80 e
 della FINMA concernenti la presentazione dei conti
-di banche78; suddivisione per durata residua, valuta
+di banche81; suddivisione per durata residua, valuta
 (franco svizzero, dollaro USA, euro, yen), sede o
 domicilio dei clienti in Svizzera o all’estero nonché
 settori economici; registrazione dei crediti e impegni
@@ -1900,10 +1896,10 @@ Disposizioni speciali:
 
 –
 
-76
+79
 
-77
-78
+80
+81
 
 26
 
@@ -1912,7 +1908,8 @@ dal n. I dell’O della BNS del 23 giu. 2011 (RU 2011 5043), dal n. II dell’O 
 10 giu. 2013 (RU 2013 1987), dal n. II dell’O della BNS del 7 mag. 2014 (RU 2014
 3023), correzioni del 24 feb. 2015 (RU 2015 643), del 10 mar. 2015 (RU 2015 765), dal
 n. II dell’O della BNS del 26 nov. 2015 (RU 2015 5307), dal n. I dell’O della BNS dell’8
-giu. 2017 (RU 2017 6495). Correzione del 30 gen. 2018 (RU 2018 527).
+giu. 2017 (RU 2017 6495), dalla correzione del 30 gen. 2018 (RU 2018 527) e dal n. II
+dell’O della BNS del 31 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3909).
 Cap. 4 art. 25–42 dell’O del 30 apr. 2014 sulle banche (RS 952.02).
 Circolare FINMA 2015/1 del 27 mar. 2014 Direttive contabili-banche.
 
@@ -1920,22 +1917,19 @@ Circolare FINMA 2015/1 del 27 mar. 2014 Direttive contabili-banche.
 
 O sulla Banca nazionale
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Cifre d’affari concernenti i titoli
 
 Oggetto della rilevazione:
 
 Cifre d’affari concernenti depositi aperti dei clienti,
-provenienti da operazioni di compravendita;
-ripartizione dei titolari di deposito per sede o
-domicilio in Svizzera o all’estero; ripartizione delle
-cifre d’affari per categorie di titoli (in particolare
-valori del mercato monetario, obbligazioni di cassa,
-obbligazioni, azioni, quote di investimenti collettivi
-di capitale, prodotti strutturati), per provenienza
-dell’emittente (Svizzera o estero) e per valuta
+provenienti da operazioni di compravendita; ripartizione dei titolari di deposito per sede o domicilio in
+Svizzera o all’estero; ripartizione delle cifre d’affari
+per categorie di titoli (in particolare valori del mercato monetario, obbligazioni di cassa, obbligazioni,
+azioni, quote di investimenti collettivi di capitale,
+prodotti strutturati), per provenienza dell’emittente
+(Svizzera o estero) e per valuta
 
 Tipo di rilevazione:
 
@@ -1944,8 +1938,7 @@ Rilevazione parziale
 Istituti tenuti a informare:
 
 Le banche, i depositari centrali e le controparti
-centrali che devono notificare mensilmente la
-rilevazione delle entità dei portafogli titoli
+centrali che devono notificare mensilmente la rilevazione delle entità dei portafogli titoli
 
 Livello della rilevazione:
 
@@ -2054,8 +2047,7 @@ Disposizioni speciali:
 
 Istituti di credito
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Inchiesta sulla concessione di crediti
 
@@ -2107,8 +2099,7 @@ Disposizioni speciali:
 
 O sulla Banca nazionale
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Nuove ipoteche
 
@@ -2157,8 +2148,7 @@ Disposizioni speciali:
 
 Istituti di credito
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Pagamenti della clientela
 
@@ -2203,22 +2193,18 @@ Disposizioni speciali:
 
 O sulla Banca nazionale
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Portafogli titoli
 
 Oggetto della rilevazione:
 
-Entità dei titoli nei depositi aperti dei clienti;
-ripartizione per categorie di titoli (in particolare
-valori del mercato monetario, obbligazioni di cassa,
-obbligazioni, azioni, quote di investimenti collettivi
-di capitale, prodotti strutturati), per provenienza
-dell’emittente (Svizzera o estero) e per valuta;
-ripartizione dei titolari di deposito per settori
-economici e per sede o domicilio in Svizzera o
-all’estero; entità dei titoli prestati
+Entità dei titoli nei depositi aperti dei clienti; ripartizione per categorie di titoli (in particolare valori del
+mercato monetario, obbligazioni di cassa, obbligazioni, azioni, quote di investimenti collettivi di
+capitale, prodotti strutturati), per provenienza
+dell’emittente (Svizzera o estero) e per valuta; ripartizione dei titolari di deposito per settori economici e
+per sede o domicilio in Svizzera o all’estero; entità
+dei titoli prestati
 
 Tipo di rilevazione:
 
@@ -2257,8 +2243,7 @@ Notifica annuale: 3 mesi
 
 Istituti di credito
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Poste di bilancio scelte per la statistica relativa
 alla massa monetaria
@@ -2309,7 +2294,8 @@ Rilevazione delle divise e dei derivati
 Oggetto della rilevazione:
 
 Operazioni di cambio e sui derivati conformemente
-alle disposizioni della Banca dei regolamenti internazionali; consistenze; cifre d’affari
+alle disposizioni della Banca dei regolamenti
+internazionali; consistenze; cifre d’affari
 
 Tipo di rilevazione:
 
@@ -2320,14 +2306,15 @@ Istituti tenuti a informare:
 Statistica semestrale: i 2 maggiori gruppi di società
 bancari
 Ogni tre anni: banche il cui volume contrattuale degli
-strumenti finanziari derivati non scaduti supera 8
-miliardi di franchi (per la statistica relativa alle cifre
-d’affari), rispettivamente 3,5 miliardi di franchi (per
-la statistica relativa alle consistenze)
+strumenti finanziari derivati non scaduti supera
+8 miliardi di franchi (per la statistica relativa alle
+cifre d’affari), rispettivamente 30 miliardi di franchi
+(per la statistica relativa alle consistenze)
 
 Livello della rilevazione:
 
-Direzione (cifre d’affari); gruppo di società (consistenze)
+Direzione (cifre d’affari); gruppo di società
+(consistenze)
 
 Periodicità:
 
@@ -2337,7 +2324,7 @@ Consistenze: semestralmente e ogni 3 anni
 Termine d’inoltro dopo il
 giorno di riferimento:
 
-2 mesi
+1 mese (cifre d’affari); 2 mesi (consistenze)
 
 Disposizioni speciali:
 
@@ -2353,9 +2340,9 @@ Denominazione della
 rilevazione:
 
 Rilevazione dettagliata relativa alle banche
-di rilevanza sistemica globale (FSB Survey
-on Granular Institution-to-Aggregate Assets
-and Liabilities)
+di rilevanza sistemica globale (FSB Survey on
+Granular Institution-to-Aggregate Assets and
+Liabilities)
 
 Oggetto della rilevazione:
 
@@ -2363,8 +2350,9 @@ Ripartizione per Stato delle posizioni attive, passive
 e fuori bilancio, dei derivati finanziari e dei derivati
 su valute estere; ripartizione per settori, valuta e
 durata residua; la rilevazione concerne i diversi
-perimetri di consolidamento. La rilevazione è effettuata conformemente alle raccomandazioni del
-Consiglio per la stabilità finanziaria (Financial
+perimetri di consolidamento. La rilevazione è
+effettuata conformemente alle raccomandazioni
+del Consiglio per la stabilità finanziaria (Financial
 Stability Board, FSB)
 
 Tipo di rilevazione:
@@ -2384,10 +2372,10 @@ Periodicità:
 
 Trimestrale
 
-Termine d’inoltro dopo
-il giorno di riferimento:
+Termine d’inoltro dopo il
+giorno di riferimento:
 
-40 giorni
+2 mesi
 
 Disposizioni speciali:
 
@@ -2399,11 +2387,9 @@ Disposizioni speciali:
 
 O sulla Banca nazionale
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
-Rilevazione relative ai legami patrimoniali
-internazionali
+Rilevazione relative ai legami patrimoniali internazionali
 
 Oggetto della rilevazione:
 
@@ -2411,7 +2397,7 @@ Flussi internazionali di capitali (transazioni), consistenze patrimoniali (attiv
 del mondo) e redditi di capitale conformemente alle
 direttive del Fondo monetario internazionale (FMI) e
 ai requisiti dell’Unione europea (UE) secondo
-l’accordo del 26 ottobre 200479 tra la Confederazione
+l’accordo del 26 ottobre 200482 tra la Confederazione
 Svizzera e la Comunità europea sulla cooperazione
 nel settore statistico. La rilevazione include sia i
 rapporti interni al gruppo di società (investimenti
@@ -2451,7 +2437,7 @@ se l’oggetto della rilevazione è comunicato dalla
 banca che partecipa alle operazioni di pagamento o
 che è incaricata di custodire le attività all’estero
 
-79
+82
 
 Notifica annuale: 3 mesi
 
@@ -2463,8 +2449,7 @@ RS 0.431.026.81
 
 Istituti di credito
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Rilevazioni relative alla bilancia delle partite
 correnti
@@ -2477,7 +2462,7 @@ lavorazione per conto di terzi e alla produzione
 all’estero, redditi internazionali da lavoro e capitale,
 nonché trasferimenti conformemente alle direttive
 del Fondo monetario internazionale (FMI) e ai requisiti dell’Unione europea (UE) secondo l’accordo del
-26 ottobre 200480 tra la Confederazione Svizzera e la
+26 ottobre 200483 tra la Confederazione Svizzera e la
 Comunità europea sulla cooperazione nel settore
 statistico. Ripartizione per Stati, tipo di transazione e
 settori economici
@@ -2508,7 +2493,7 @@ Disposizioni speciali:
 L’obbligo di fornire informazioni è adempiuto anche
 se la transazione è annunciata dalla banca che partecipa alle operazioni di pagamento
 
-80
+83
 
 38
 
@@ -2520,8 +2505,7 @@ Notifica annuale: 3 mesi
 
 O sulla Banca nazionale
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Ripartizione per Stato dei portafogli titoli (IMF
 Coordinated Portfolio Investment Survey)
@@ -2575,8 +2559,9 @@ Rischi di controparte in ambito interbancario
 Oggetto della rilevazione:
 
 Annotazione delle 10 rispettivamente 20 maggiori
-posizioni relative a crediti e impegni nei confronti di
-altre banche rispettivamente gruppi bancari in Svizzera e all’estero
+posizioni relative a crediti e impegni nei confronti
+di altre banche rispettivamente gruppi bancari in
+Svizzera e all’estero
 
 Tipo di rilevazione:
 
@@ -2597,22 +2582,21 @@ Trimestrale
 Termine d’inoltro dopo il
 giorno di riferimento:
 
-2 mesi
+6 settimane
 
 Disposizioni speciali:
-
-40
 
 Se le condizioni dell’articolo 5 capoverso 2 OBN
 sono adempiute, il termine d’inoltro può essere
 ridotto a 24 ore
 
+40
+
 951.131
 
 O sulla Banca nazionale
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Statistica delle divise in euro
 (BIS Locational Banking Statistics)
@@ -2658,16 +2642,15 @@ Disposizioni speciali:
 
 Istituti di credito
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Statistica dettagliata di fine anno
 
 Oggetto della rilevazione:
 
-Poste di bilancio e operazioni fuori bilancio conformemente alle prescrizioni del Consiglio federale81 e
+Poste di bilancio e operazioni fuori bilancio conformemente alle prescrizioni del Consiglio federale84 e
 della FINMA concernenti la presentazione dei conti
-di banche82; suddivisione per durata residua, valuta
+di banche85; suddivisione per durata residua, valuta
 (franco svizzero, dollaro USA, euro, yen), sede o
 domicilio dei clienti in Svizzera o all’estero; conto
 economico e dati complementari; ripartizione per
@@ -2703,8 +2686,8 @@ Disposizioni speciali:
 
 –
 
-81
-82
+84
+85
 
 42
 
@@ -2715,8 +2698,7 @@ Circolare FINMA 2015/1 del 27 mar. 2014 Direttive contabili–banche.
 
 O sulla Banca nazionale
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Statistica relativa agli interessi del credito
 
@@ -2767,17 +2749,20 @@ Statistica relativa agli investimenti collettivi
 
 Oggetto della rilevazione:
 
-Situazione e variazione della sostanza degli investimenti collettivi di capitale; valore delle quote emesse
-e riscattate dagli investimenti collettivi di capitale;
-ripartizione dei valori patrimoniali in Svizzera e
-all’estero per valuta e categorie d’investimento
-(strumenti del mercato monetario, crediti da operazioni di pensione, obbligazioni, azioni e altri titoli di
-partecipazione, quote di altri investimenti collettivi
-di capitale, fondi e immobili, prodotti strutturati, altri
-titoli); ripartizione degli impegni in Svizzera e all’estero; ripartizione degli investimenti collettivi di
-capitale secondo la forma giuridica e secondo il tipo
-di investimento collettivo aperto previsto dalla legge;
-conto economico
+Situazione e variazione della sostanza degli
+investimenti collettivi di capitale; valore delle quote
+emesse e riscattate dagli investimenti collettivi di
+capitale; ripartizione dei valori patrimoniali in
+Svizzera e all’estero per valuta e categorie
+d’investimento (strumenti del mercato monetario,
+crediti da operazioni di pensione, obbligazioni,
+azioni e altri titoli di partecipazione, quote di altri
+investimenti collettivi di capitale, fondi e immobili,
+prodotti strutturati, altri titoli); ripartizione degli
+impegni in Svizzera e all’estero; ripartizione degli
+investimenti collettivi di capitale secondo la forma
+giuridica e secondo il tipo di investimento collettivo
+aperto previsto dalla legge; conto economico
 
 Tipo di rilevazione:
 
@@ -2785,9 +2770,10 @@ Rilevazione totale
 
 Istituti tenuti a informare:
 
-Direzioni di fondi svizzeri, società svizzere per
-investimenti collettivi di capitale secondo la legge
-del 23 giugno 200683 sugli investimenti collettivi
+Direzioni di fondi svizzeri e società svizzere per
+investimenti collettivi di capitale secondo
+l’articolo 13 capoverso 2 della legge del
+23 giugno 200686 sugli investimenti collettivi
 
 Livello della rilevazione:
 
@@ -2806,7 +2792,7 @@ Disposizioni speciali:
 
 –
 
-83
+86
 
 44
 
@@ -2823,11 +2809,14 @@ Statistica relativa ai tassi d’interesse
 
 Oggetto della rilevazione:
 
-Tassi d’interesse pubblicati alla fine del mese per le
-nuove operazioni; tassi d’interesse su ipoteche variabili, ipoteche a tasso fisso, ipoteche legate al Libor e
-crediti al consumo; tassi d’interesse su depositi della
-clientela (ripartiti secondo le caratteristiche del
-prodotto), su investimenti finanziari a termine nonché su obbligazioni di cassa
+Tassi d’interesse pubblicati alla fine del mese per
+le nuove operazioni; tassi d’interesse su ipoteche
+variabili, ipoteche a tasso fisso, ipoteche legate ai
+tassi del mercato monetario e crediti al consumo;
+tassi d’interesse su depositi della clientela (ripartiti
+secondo le caratteristiche del prodotto), su
+investimenti finanziari a termine nonché su
+obbligazioni di cassa
 
 Tipo di rilevazione:
 
@@ -2835,8 +2824,8 @@ Rilevazione parziale
 
 Istituti tenuti a informare:
 
-Banche il cui totale dei depositi della clientela in
-franchi svizzeri e delle obbligazioni di cassa in
+Banche il cui totale dei depositi della clientela e delle
+obbligazioni di cassa in franchi svizzeri su conti in
 Svizzera supera 500 milioni di franchi (senza i
 banchieri privati che non si rivolgono al pubblico
 per raccogliere depositi di capitali)
@@ -2850,7 +2839,7 @@ Periodicità:
 Mensile
 
 Termine d’inoltro dopo
-il giorni di riferimento:
+il giorno di riferimento:
 
 10 giorni
 
@@ -2864,8 +2853,7 @@ Disposizioni speciali:
 
 Istituti di credito
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Statistica relativa al volume dei crediti
 
@@ -2952,8 +2940,7 @@ Disposizioni speciali:
 
 Istituti di credito
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Traffico scritturale dei pagamenti – carte
 di pagamento e altri strumenti di pagamento
@@ -3014,8 +3001,7 @@ Disposizioni speciali:
 
 O sulla Banca nazionale
 
-Denominazione della
-rilevazione:
+Denominazione della rilevazione:
 
 Traffico scritturale dei pagamenti – sistemi
 di pagamento
