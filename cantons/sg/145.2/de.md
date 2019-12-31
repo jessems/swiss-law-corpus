@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "145.2"
 title: "Verordnung über die Höhe, Ausrichtung und Ablieferung von Vergütungen im Zusammenhang mit der Einsitznahme in Organe von Organisationen mit kantonaler Beteiligung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/85194/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/85196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17278"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung
 im Zusammenhang mit der Einsitznahme in Organe von
 Organisationen mit kantonaler Beteiligung
 (Vergütungsverordnung)*
-vom 6. Oktober 2015 (Stand 1. August 2019)
+vom 6. Oktober 2015 (Stand 1. Januar 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -214,13 +214,6 @@ der Arbeitszeit ausgeübt werden kann;
 b)* zum Fachbereich des betroffenen Mitglieds gehört.
 2
 
-4
-
-4
-
-sGS 143.1.
-
-145.2
 Art. 12
 
 Ausschluss von bezahltem Urlaub und von
@@ -234,6 +227,17 @@ Für die Tätigkeit von Mitgliedern der Organe von Organisationen mit kantonaler
 Beteiligung werden keine Inkonvenienzentschädigungen nach Art. 87 ff. der Personalverordnung vom 13. Dezember 20116 gewährt.*
 2
 
+4
+5
+6
+
+4
+
+sGS 143.1.
+sGS 143.11.
+sGS 143.11.
+
+145.2
 Art. 13
 
 Abrechnung
@@ -270,19 +274,6 @@ mit kantonaler Beteiligung, die nach Art. 2 des Personalgesetzes vom 25. Januar 
 2. abgelieferte Vergütungen.
 1
 
-5
-6
-7
-8
-
-sGS 143.11.
-sGS 143.11.
-sGS 143.1.
-sGS 143.1.
-
-5
-
-145.2
 2
 
 Die Regierung nimmt die Übersicht zur Kenntnis.
@@ -297,7 +288,13 @@ Die Regierung erstattet dem Kantonsrat jährlich mit der Botschaft zur Staatsrec
 Die Regierung erstattet der Kommission des Kantonsrates, die Geschäfte des Finanzhaushalts behandelt, einmal je Amtsdauer Bericht über den Vollzug dieses Erlasses und Anpassungen in Anhang 1 zu diesem Erlass.
 2
 
-6
+7
+8
+
+sGS 143.1.
+sGS 143.1.
+
+5
 
 145.2
 
@@ -344,6 +341,8 @@ Art. 14, Abs. 1, a), 2.
 Art. 14, Abs. 1, a), 3.
 Art. 14, Abs. 1, b)
 
+6
+
 Änderungstyp
 Grunderlass
 geändert
@@ -512,36 +511,40 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 
-7
-
 145.2
 Bestimmung
 Art. 14, Abs. 1, b), 1.
 Art. 15, Abs. 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 geändert
 geändert
+Inhalt geändert
 Name und Inhalt geändert
 
 nGS-Fundstelle
 2019-051
 2019-051
+2019-076
 2019-051
 
 Erlassdatum
 02.07.2019
 02.07.2019
+02.04.2019
 02.07.2019
 
 Vollzugsbeginn
 01.08.2019
 01.08.2019
+01.01.2020
 01.08.2019
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 geändert
 geändert
 geändert
@@ -574,13 +577,10 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 2016-040
-2019-051
-2019-051
+2019-076
 2019-051
 2019-051
 2019-051
@@ -617,6 +617,7 @@ nGS-Fundstelle
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 06.10.2015
+02.04.2019
 02.07.2019
 02.07.2019
 02.07.2019
@@ -649,15 +650,10 @@ Erlassdatum
 02.07.2019
 02.07.2019
 02.07.2019
-02.07.2019
-02.07.2019
-
-8
 
 Vollzugsbeginn
 01.06.2016
-01.08.2019
-01.08.2019
+01.01.2020
 01.08.2019
 01.08.2019
 01.08.2019
@@ -693,6 +689,7 @@ Vollzugsbeginn
 
 Bestimmung
 Erlass
+Anhang 1
 Erlasstitel
 Art. 1, Abs. 1
 Art. 1, Abs. 2
@@ -725,8 +722,8 @@ Art. 11, Abs. 2, b)
 Art. 12, Abs. 1
 Art. 12, Abs. 2
 Art. 13, Abs. 1
-Art. 13, Abs. 1, a)
-Art. 13, Abs. 1, b)
+
+7
 
 145.2
 Erlassdatum
@@ -738,6 +735,10 @@ Erlassdatum
 02.07.2019
 02.07.2019
 02.07.2019
+02.07.2019
+02.07.2019
+
+8
 
 Vollzugsbeginn
 01.08.2019
@@ -748,8 +749,12 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2019
+01.08.2019
 
 Bestimmung
+Art. 13, Abs. 1, a)
+Art. 13, Abs. 1, b)
 Art. 13, Abs. 2
 Art. 14, Abs. 1, a)
 Art. 14, Abs. 1, a), 2.
@@ -760,6 +765,8 @@ Art. 15, Abs. 1
 Anhang 1
 
 Änderungstyp
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -778,11 +785,11 @@ nGS-Fundstelle
 2019-051
 2019-051
 2019-051
-
-9
+2019-051
+2019-051
 
 145.2
-Anhang1
+Anhang 11
 Ansätze feste Vergütungen
 Gebäudeversicherung
 Funktion
@@ -810,6 +817,19 @@ Feste Vergütung
 –
 –
 
+Ost – Ostschweizer Fachhochschule2
+Funktion
+Präsidentin oder Präsident
+Mitglied
+Leitung Ausschuss
+Mitglied in einem Ausschuss
+
+Feste Vergütung
+Fr. 60 000.–
+Fr. 25 000.–
+Fr. 5 000.–
+Fr. 3 500.–
+
 Pädagogische Hochschule
 Funktion
 Präsidentin oder Präsident
@@ -817,12 +837,19 @@ Mitglied
 Leitung Ausschuss
 Mitglied in einem Ausschuss
 
+1
+2
+
+Geändert durch II. Nachtrag vom 2. Juli 2019, nGS 2019-051.
+Eingefügt durch Nachtrag vom 2. April 2019, nGS 2019-076.
+
 Feste Vergütung
 Fr. 15 000.–
 Fr. 7 500.–
 Fr. 5 000.–
 Fr. 3 500.–
 
+145.2
 Psychiatrieverbunde
 Funktion
 Präsidentin oder Präsident
@@ -830,17 +857,12 @@ Mitglied
 Leitung Ausschuss
 Mitglied in einem Ausschuss
 
-1
-
-Geändert durch II. Nachtrag vom 2. Juli 2019, nGS 2019-051.
-
 Feste Vergütung
 Fr. 40 000.–
 Fr. 20 000.–
 Fr. 5 000.–
 Fr. 3 500.–
 
-145.2
 Rheinunternehmen
 Funktion
 Präsidentin oder Präsident
@@ -893,6 +915,7 @@ Fr. 12 500.–
 Fr. 5 000.–
 Fr. 3 500.–
 
+145.2
 Zentrum für Labormedizin
 Funktion
 Präsidentin oder Präsident
