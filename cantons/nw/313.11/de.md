@@ -3,1015 +3,550 @@ jurisdiction: "NW"
 number: "313.11"
 title: "Vollzugsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/181151/de"
+version: "2020-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/313.11/versions/557/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32126"
-format: "pdf"
+format: "lexwork"
 ---
 
 313.11
-Vollzugsverordnung
-zum Einführungsgesetz zur Bundesgesetzgebung über
-die Berufsbildung
+
+Vollzugsverordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung
+
 (Kantonale Berufsbildungsverordnung, kBBV)
-vom 01. Juli 20081
 
-De r Regieru ngsr a t von Nidwal den,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
-von Art. 39 des Einführungsgesetzes vom 23. Januar 2008 zur Bundesgesetzgebung über die Berufsbildung (Kantonales Berufsbildungsgesetz, kBBG)2 und Art. 26 des Gesetzes vom 17. April 2002 über das
-Bildungswesen (Bildungsgesetz)3,
-b e sch li e s st:
-I.
+vom 01.07.2008 (Stand 01.01.2020)
 
-BERUFLICHE GRUNDBILDUNG
+Der Regierungsrat von Nidwalden,
 
-A.
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 39 des Einführungsgesetzes vom 23. Januar 2008 zur Bundesgesetzgebung über die Berufsbildung (Kantonales Berufsbildungsgesetz, kBBG)[^1] und Art. 26 des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)[^2],
 
-Bildung in beruflicher Praxis
+beschliesst:
 
-§1
+# 1 Berufliche Grundbildung
 
-Lehrstellenangebot
+## 1.1 Bildung in beruflicher Praxis
 
-Der Kanton fördert die Erhaltung und Schaffung von Ausbildungsplätzen in beruflicher Praxis.
-1
+###### § 1 Lehrstellenangebot
 
-Zur Aufrechterhaltung und Erweiterung des Lehrstellenangebots trifft
-das Amt für Berufsbildung und Mittelschule (Amt) insbesondere folgende Massnahmen:
-1. Unterstützung von Schülerinnen und Schülern beim Übertritt von
-der obligatorischen Schule in die berufliche Grundbildung;
-2. Begleitung und Beratung von Anbietern der Bildung in beruflicher
-Praxis;
-3. Information und Kommunikation;
-4. Unterstützung von Lehrbetriebsverbünden.
-2
+<sup>1</sup> Der Kanton fördert die Erhaltung und Schaffung von Ausbildungsplätzen in beruflicher Praxis.
 
-Stand: 1. Januar 2016
+<sup>2</sup> Zur Aufrechterhaltung und Erweiterung des Lehrstellenangebots trifft das Amt für Berufsbildung und Mittelschule (Amt) insbesondere folgende Massnahmen:
 
-1
+- 1. Unterstützung von Schülerinnen und Schülern beim Übertritt von der obligatorischen Schule in die berufliche Grundbildung;
+- 2. Begleitung und Beratung von Anbietern der Bildung in beruflicher Praxis;
+- 3. Information und Kommunikation;
+- 4. Unterstützung von Lehrbetriebsverbünden.
 
-313.11
-§2
+###### § 2 Zulassung
 
-Kantonale Berufsbildungsverordnung, kBBV
+<sup>1</sup> Zur beruflichen Grundbildung wird zugelassen, wer das 15. Altersjahr vollendet und die obligatorische Schulpflicht abgeschlossen hat. Über Ausnahmen entscheidet das Amt.
 
-Zulassung
+###### § 3 Beginn und Dauer
 
-Zur beruflichen Grundbildung wird zugelassen, wer das 15. Altersjahr
-vollendet und die obligatorische Schulpflicht abgeschlossen hat. Über
-Ausnahmen entscheidet das Amt.
-§3
+<sup>1</sup> Die berufliche Grundbildung beginnt frühestens jeweils am 1. Juli und spätestens bei Schuljahresbeginn der Berufsfachschule. Über Ausnahmen entscheidet das Amt nach Anhörung der betroffenen Lernorte.
 
-Beginn und Dauer
+<sup>2</sup> Das Amt genehmigt die Verlängerung oder Verkürzung der Bildungsdauer.
 
-Die berufliche Grundbildung beginnt frühestens jeweils am 1. Juli und
-spätestens bei Schuljahresbeginn der Berufsfachschule. Über Ausnahmen entscheidet das Amt nach Anhörung der betroffenen Lernorte.
-1
+###### § 4 Lehr- und Praktikumsvertrag
 
-Das Amt genehmigt die Verlängerung oder Verkürzung der Bildungsdauer.
-2
+<sup>1</sup> Der Lehrvertrag ist mittels des einheitlichen Vertragsformulars abzuschliessen und dem Amt in der Regel bis Ende Mai, spätestens jedoch vor Beginn der Ausbildung, einzureichen.
 
-§4
+<sup>2</sup> Praktikumsverträge sind dem Amt zur Genehmigung einzureichen, wenn das Praktikum länger als sechs Monate dauert.
 
-Lehr- und Praktikumsvertrag
+<sup>3</sup> Das Amt genehmigt die Lehr- und Praktikumsverträge, wenn die gesetzlichen Bestimmungen erfüllt sind.
 
-Der Lehrvertrag ist mittels des einheitlichen Vertragsformulars abzuschliessen und dem Amt in der Regel bis Ende Mai, spätestens jedoch
-vor Beginn der Ausbildung, einzureichen.
-1
+<sup>4</sup> Es kann im Rahmen seiner Aufsicht die Genehmigung eines Lehrvertrages widerrufen, insbesondere wenn der Bildungserfolg gefährdet ist oder die Berufsbildnerinnen beziehungsweise Berufsbildner gegen die gesetzlichen Bestimmungen verstossen.
 
-Praktikumsverträge sind dem Amt zur Genehmigung einzureichen,
-wenn das Praktikum länger als sechs Monate dauert.
-2
+###### § 5 Beratung und Begleitung 1. allgemein
 
-Das Amt genehmigt die Lehr- und Praktikumsverträge, wenn die gesetzlichen Bestimmungen erfüllt sind.
-3
+<sup>1</sup> Das Amt berät die Lehrvertragsparteien in allen Fragen der beruflichen Grundbildung und versucht bei Uneinigkeit zu vermitteln.
 
-Es kann im Rahmen seiner Aufsicht die Genehmigung eines Lehrvertrages widerrufen, insbesondere wenn der Bildungserfolg gefährdet ist
-oder die Berufsbildnerinnen beziehungsweise Berufsbildner gegen die
-gesetzlichen Bestimmungen verstossen.
-4
+###### § 6 2. individuelle Begleitung
 
-§5
+<sup>1</sup> Ist der Bildungserfolg von Lernenden in der zweijährigen beruflichen Grundbildung gefährdet oder der Übertritt in eine drei- oder vierjährige berufliche Grundbildung möglich, entscheidet das Amt auf Antrag einer Lehrvertragspartei oder eines Bildungsanbieters über eine fachkundige individuelle Begleitung.
 
-Beratung und Begleitung
-1. allgemein
+<sup>2</sup> Für die Einsetzung einer Begleitung ist die Zustimmung der oder des Lernenden und des Inhabers der elterlichen Sorge erforderlich.
 
-Das Amt berät die Lehrvertragsparteien in allen Fragen der beruflichen
-Grundbildung und versucht bei Uneinigkeit zu vermitteln.
-§6
+###### § 7 Lehraufsicht
 
-2. individuelle Begleitung
+<sup>1</sup> Das Amt übt die Aufsicht über die berufliche Grundbildung gemäss Art. 24 BBG[^3] aus.
 
-Ist der Bildungserfolg von Lernenden in der zweijährigen beruflichen
-Grundbildung gefährdet oder der Übertritt in eine drei- oder vierjährige
-berufliche Grundbildung möglich, entscheidet das Amt auf Antrag einer
-Lehrvertragspartei oder eines Bildungsanbieters über eine fachkundige
-individuelle Begleitung.
-1
+<sup>2</sup> Die Lehraufsicht wird insbesondere wahrgenommen durch:
 
-2
+- 1. Betriebsbesuche;
+- 2. die Anordnung von Zwischenqualifizierungen;
+- 3. die Durchführung und Auswertung von Evaluationen in der beruflichen Praxis;
+- 4. die Auswertung der Ergebnisse von Qualifikationsverfahren;
+- 5. die Kontrolle der Einhaltung der Lehrverträge durch die Lehrvertragsparteien.
 
-Kantonale Berufsbildungsverordnung, kBBV
+<sup>3</sup> Das Amt kann zur Wahrnehmung der Lehraufsicht Fachberaterinnen oder Fachberater beiziehen.
 
-313.11
+<sup>4</sup> Die Anbieter der Bildung in beruflicher Praxis haben dem Amt Zutritt zu gewähren und die erforderlichen Auskünfte zu erteilen.
 
-Für die Einsetzung einer Begleitung ist die Zustimmung der oder des
-Lernenden und des Inhabers der elterlichen Sorge erforderlich.
-2
+<sup>5</sup> Das Amt kann den Anbietern der Bildung in beruflicher Praxis die Anwendung bestimmter Instrumente vorschreiben, insbesondere wenn deren Bildungsangebot mangelhaft ist.
 
-§7
+###### § 8 Bildungsbewilligung 1. Erteilung
 
-Lehraufsicht
+<sup>1</sup> Das Amt erteilt den Anbietern der Bildung in beruflicher Praxis die Bildungsbewilligung, wenn die gesetzlichen Anforderungen erfüllt sind.
 
-Das Amt übt die Aufsicht über die berufliche Grundbildung gemäss
-Art. 24 BBG4 aus.
-1
+<sup>2</sup> Die Bildungsbewilligung kann mit Auflagen verbunden werden, insbesondere wenn der Anbieter in beruflicher Praxis noch nicht alle Anforderungen erfüllt.
 
-Die Lehraufsicht wird insbesondere wahrgenommen durch:
-1. Betriebsbesuche;
-2. die Anordnung von Zwischenqualifizierungen;
-3. die Durchführung und Auswertung von Evaluationen in der beruflichen Praxis;
-4. die Auswertung der Ergebnisse von Qualifikationsverfahren;
-5. die Kontrolle der Einhaltung der Lehrverträge durch die Lehrvertragsparteien.
-2
+<sup>3</sup> Ist gemäss der Berufsbildungsgesetzgebung des Bundes für die Berufsbildnerinnen und Berufsbildner ein Abschluss der höheren Berufsbildung erforderlich, kann die Bildungsbewilligung trotz fehlendem Abschluss ausnahmsweise erteilt werden.
 
-Das Amt kann zur Wahrnehmung der Lehraufsicht Fachberaterinnen
-oder Fachberater beiziehen.
-3
+<sup>4</sup> Eine Ausnahmebewilligung kann erteilt werden, wenn die Berufsbildnerin beziehungsweise der Berufsbildner folgende Voraussetzungen erfüllt:
 
-Die Anbieter der Bildung in beruflicher Praxis haben dem Amt Zutritt
-zu gewähren und die erforderlichen Auskünfte zu erteilen.
-4
+- 1. eidgenössisches Fähigkeitszeugnis im betreffenden Beruf oder gleichwertiger Abschluss;
+- 2. Tätigkeit seit mindestens einem Jahr im Ausbildungsbetrieb;
+- 3. mindestens fünfjährige einschlägige Berufserfahrung oder mindestens dreijährige einschlägige Berufserfahrung mit Führungsfunktion in einem entsprechenden Betrieb.
 
-Das Amt kann den Anbietern der Bildung in beruflicher Praxis die
-Anwendung bestimmter Instrumente vorschreiben, insbesondere wenn
-deren Bildungsangebot mangelhaft ist.
-5
+<sup>5</sup> Das Amt kann zur Abklärung Fachberaterinnen oder Fachberater beiziehen.
 
-§8
+###### § 9 2. Verweigerung und Entzug
 
-Bildungsbewilligung
-1. Erteilung
+<sup>1</sup> Das Amt kann die Bildungsbewilligung verweigern oder entziehen, wenn:
 
-Das Amt erteilt den Anbietern der Bildung in beruflicher Praxis die
-Bildungsbewilligung, wenn die gesetzlichen Anforderungen erfüllt sind.
-1
+- 1. die Bildung in beruflicher Praxis ungenügend ist;
+- 2. die Berufsbildnerin beziehungsweise der Berufsbildner nicht über die notwendigen fachlichen und persönlichen Eigenschaften verfügt;
+- 3. die Berufsbildnerin beziehungsweise der Berufsbildner die Pflichten verletzt;
+- 4. der Ausbildungsbetrieb betriebliche oder andere gesetzliche Voraussetzungen nicht erfüllt.
 
-Die Bildungsbewilligung kann mit Auflagen verbunden werden, insbesondere wenn der Anbieter in beruflicher Praxis noch nicht alle Anforderungen erfüllt.
-2
+###### § 10 Überschreitung der Höchstzahl
 
-Ist gemäss der Berufsbildungsgesetzgebung des Bundes für die Berufsbildnerinnen und Berufsbildner ein Abschluss der höheren Berufsbildung erforderlich, kann die Bildungsbewilligung trotz fehlendem Abschluss ausnahmsweise erteilt werden.
-3
+<sup>1</sup> Das Amt kann einem Anbieter der Bildung in beruflicher Praxis aus wichtigen Gründen die Überschreitung der Höchstzahl der Ausbildungsverhältnisse in einem Beruf bewilligen.
 
-Eine Ausnahmebewilligung kann erteilt werden, wenn die Berufsbildnerin beziehungsweise der Berufsbildner folgende Voraussetzungen
-erfüllt:
-4
+###### § 11 Berufsbildnerinnen und Berufsbildner 1. Kursangebote
 
-Stand: 1. Januar 2016
+<sup>1</sup> Das Amt sorgt für ein ausreichendes Angebot an Kursen für Berufsbildnerinnen und Berufsbildner.
 
-3
+<sup>2</sup> Es kann die Durchführung von Kursen Dritten übertragen, sofern diese die festgelegten Qualitätsanforderungen erfüllen.
 
-313.11
-1.
-2.
-3.
+###### § 12 2. Kursbesuch
 
-Kantonale Berufsbildungsverordnung, kBBV
+<sup>1</sup> Jede Berufsbildnerin beziehungsweise jeder Berufsbildner hat die vom Amt vorgeschriebenen Kurse zu besuchen. Wurden die geforderten Kompetenzen anderweitig erworben, kann das Amt die Berufsbildnerin beziehungsweise den Berufsbildner ganz oder teilweise vom Kursbesuch befreien.
 
-eidgenössisches Fähigkeitszeugnis im betreffenden Beruf oder
-gleichwertiger Abschluss;
-Tätigkeit seit mindestens einem Jahr im Ausbildungsbetrieb;
-mindestens fünfjährige einschlägige Berufserfahrung oder mindestens dreijährige einschlägige Berufserfahrung mit Führungsfunktion
-in einem entsprechenden Betrieb.
+## 1.2 Überbetriebliche Kurse
 
-Das Amt kann zur Abklärung Fachberaterinnen oder Fachberater
-beiziehen.
-5
+###### § 13 Aufgaben des Kantons
 
-§9
+<sup>1</sup> Der Kanton unterstützt die Durchführung überbetrieblicher Kurse durch die Organisationen der Arbeitswelt mittels Beratung, Beiträgen und Förderung der Zusammenarbeit beim Kursangebot.
 
-2. Verweigerung und Entzug
+<sup>2</sup> Beiträge werden ausgerichtet, wenn die Angebote den Vorschriften und Qualitätsanforderungen der jeweiligen Bildungsverordnungen des Bundesamtes und den entsprechenden Bildungsplänen genügen. Für neue Angebote werden Beiträge nur dann ausgerichtet, wenn die bestehenden Angebote den Bedarf nicht decken.
 
-Das Amt kann die Bildungsbewilligung verweigern oder entziehen,
-wenn:
-1. die Bildung in beruflicher Praxis ungenügend ist;
-2. die Berufsbildnerin beziehungsweise der Berufsbildner nicht über die
-notwendigen fachlichen und persönlichen Eigenschaften verfügt;
-3. die Berufsbildnerin beziehungsweise der Berufsbildner die Pflichten
-verletzt;
-4. der Ausbildungsbetrieb betriebliche oder andere gesetzliche Voraussetzungen nicht erfüllt.
-§ 10
+<sup>3</sup> Das Amt ermöglicht bei Bedarf den Besuch ausserkantonaler Kurse. Es kann bei fehlenden Trägerschaften in Zusammenarbeit mit den Anbietern der Bildung in beruflicher Praxis selbst Kurse anbieten.
 
-Überschreitung der Höchstzahl
+<sup>4</sup> Im Übrigen gelten die Bestimmungen über die Aufsicht gemäss § 7 sinngemäss.
 
-Das Amt kann einem Anbieter der Bildung in beruflicher Praxis aus
-wichtigen Gründen die Überschreitung der Höchstzahl der Ausbildungsverhältnisse in einem Beruf bewilligen.
-§ 11
+<sup>5</sup> Bei Mängeln ergreift das Amt die notwendigen Massnahmen. Es kann im Bedarfsfall die Durchführung überbetrieblicher Kurse anderen Organisationen der Arbeitswelt, Berufsfachschulen oder Dritten übertragen.
 
-Berufsbildnerinnen und Berufsbildner
-1. Kursangebote
+###### § 14 Kursbesuch
 
-Das Amt sorgt für ein ausreichendes Angebot an Kursen für Berufsbildnerinnen und Berufsbildner.
-1
+<sup>1</sup> Der Besuch der überbetrieblichen Kurse gemäss den jeweiligen Bildungsverordnungen und Bildungsplänen ist obligatorisch.
 
-Es kann die Durchführung von Kursen Dritten übertragen, sofern diese die festgelegten Qualitätsanforderungen erfüllen.
-2
+<sup>2</sup> Die Anbieter der Bildung in beruflicher Praxis sind zuständig für die Anmeldung und haben den Lernenden den Besuch der Kurse zu ermöglichen.
 
-§ 12
+## 1.3 Schulische Bildung
 
-2. Kursbesuch
+### 1.3.1 Allgemeine Bestimmungen
 
-Jede Berufsbildnerin beziehungsweise jeder Berufsbildner hat die vom
-Amt vorgeschriebenen Kurse zu besuchen. Wurden die geforderten
-Kompetenzen anderweitig erworben, kann das Amt die Berufsbildnerin
-beziehungsweise den Berufsbildner ganz oder teilweise vom Kursbesuch befreien.
-4
+###### § 15 Lernortkooperation
 
-Kantonale Berufsbildungsverordnung, kBBV
+<sup>1</sup> Die Berufsfachschule arbeitet eng mit den Anbietern der Bildung in beruflicher Praxis und der überbetrieblichen Kurse zusammen.
 
-B.
-§ 13
+<sup>2</sup> Sie unterstützt die Durchführung der überbetrieblichen Kurse mittels Informationen und durch organisatorische Massnahmen. Die Infrastruktur der Berufsfachschule steht nach Möglichkeit für überbetriebliche Kurse gegen Entschädigung zur Verfügung.
 
-313.11
+###### § 16 Schulort
 
-Überbetriebliche Kurse
-Aufgaben des Kantons
+<sup>1</sup> Führt der Kanton in einem Beruf keine eigenen Fachklassen, weist das Amt die Lernenden ausserkantonalen Schulangeboten zu. Vorbehalten bleiben Schulorte interkantonaler Fachkurse, die durch interkantonale Absprachen festgelegt werden.
 
-Der Kanton unterstützt die Durchführung überbetrieblicher Kurse
-durch die Organisationen der Arbeitswelt mittels Beratung, Beiträgen
-und Förderung der Zusammenarbeit beim Kursangebot.
-1
+<sup>2</sup> Lernende mit Lehrvertrag haben den Unterricht an jener Berufsfachschule zu besuchen, welcher der Beruf zugewiesen ist. Über Ausnahmen entscheidet das Amt in der Regel nach Rücksprache mit den betroffenen Schulleitungen und den Anbietern der Bildung in beruflicher Praxis.
 
-Beiträge werden ausgerichtet, wenn die Angebote den Vorschriften
-und Qualitätsanforderungen der jeweiligen Bildungsverordnungen des
-Bundesamtes und den entsprechenden Bildungsplänen genügen. Für
-neue Angebote werden Beiträge nur dann ausgerichtet, wenn die bestehenden Angebote den Bedarf nicht decken.
-2
+###### § 17 Schulbesuch
 
-Das Amt ermöglicht bei Bedarf den Besuch ausserkantonaler Kurse.
-Es kann bei fehlenden Trägerschaften in Zusammenarbeit mit den Anbietern der Bildung in beruflicher Praxis selbst Kurse anbieten.
-3
+<sup>1</sup> Das Amt meldet die Lernenden nach Genehmigung des Lehrvertrages bei der Berufsfachschule an.
 
-Im Übrigen gelten die Bestimmungen über die Aufsicht gemäss § 7
-sinngemäss.
-4
+<sup>2</sup> Der Besuch der Berufsfachschule ist obligatorisch. Die Anbieter der Bildung in beruflicher Praxis haben den Lernenden den Schulbesuch gemäss Stundenplan zu ermöglichen. Absenzen aus betrieblichen oder überbetrieblichen Gründen sind nicht zulässig.
 
-Bei Mängeln ergreift das Amt die notwendigen Massnahmen. Es
-kann im Bedarfsfall die Durchführung überbetrieblicher Kurse anderen
-Organisationen der Arbeitswelt, Berufsfachschulen oder Dritten übertragen.
-5
+<sup>3</sup> Die Schulleitung kann die Teilnahme an Schulanlässen ausserhalb des Stundenplans für obligatorisch erklären. Die Interessen der Anbieter der Bildung in beruflicher Praxis sind dabei zu berücksichtigen.
 
-§ 14
+<sup>4</sup> Können sich die Lehrvertragsparteien über den Besuch von Stütz- und Förderangeboten oder der Berufsmittelschule nicht einigen, entscheidet das Amt.
 
-Kursbesuch
+###### § 17a \* Zeugnisse
 
-Der Besuch der überbetrieblichen Kurse gemäss den jeweiligen Bildungsverordnungen und Bildungsplänen ist obligatorisch.
-1
+<sup>1</sup> Zeugnisse geben am Ende jedes Semesters Auskunft über Schulbesuch und Leistungen sowie über die Promotion in das nächste Semester, sofern das Bundesrecht diese vorsieht.
 
-Die Anbieter der Bildung in beruflicher Praxis sind zuständig für die
-Anmeldung und haben den Lernenden den Besuch der Kurse zu ermöglichen.
-2
+<sup>2</sup> Die Schulleitung stellt das Zeugnis auf Antrag der Lehrpersonen aus.
 
-C.
+###### § 18 \* Schuljahr
 
-Schulische Bildung
+<sup>1</sup> Das Schuljahr umfasst 38 bis 39 Unterrichtswochen.
 
-1.
+### 1.3.2 Absenzen
 
-Allgemeine Bestimmungen
+###### § 19 Grundsatz
 
-§ 15
+<sup>1</sup> Als Absenz gilt jede nicht besuchte Unterrichtsstunde.
 
-Lernortkooperation
+###### § 20 Nicht vorhersehbare Absenzen
 
-Die Berufsfachschule arbeitet eng mit den Anbietern der Bildung in
-beruflicher Praxis und der überbetrieblichen Kurse zusammen.
-1
+<sup>1</sup> Als nicht vorhersehbare Absenzen gelten insbesondere Absenzen wegen Krankheit und Unfall.
 
-Stand: 1. Januar 2016
+<sup>2</sup> Nicht vorhersehbare Absenzen sind dem Sekretariat umgehend zu melden.
 
-5
+<sup>3</sup> Nach einer nicht vorhersehbaren Absenz ist der Klassenlehrperson binnen zwei Wochen eine begründete Entschuldigung vorzulegen. Diese muss von der verantwortlichen Berufsbildnerin oder vom verantwortlichen Berufsbildner und von den Inhabern der elterlichen Sorge unterzeichnet sein.
 
-313.11
+###### § 21 Vorhersehbare Absenzen
 
-Kantonale Berufsbildungsverordnung, kBBV
+<sup>1</sup> Als Gründe für vorhersehbare Absenzen gelten insbesondere:
 
-Sie unterstützt die Durchführung der überbetrieblichen Kurse mittels
-Informationen und durch organisatorische Massnahmen. Die Infrastruktur der Berufsfachschule steht nach Möglichkeit für überbetriebliche
-Kurse gegen Entschädigung zur Verfügung.
-2
+- 1. wichtige Anlässe in der Familie;
+- 2. Militär-, Zivilschutz- oder Feuerwehrdienst;
+- 3. Urlaub für ausserschulische Jugendarbeit gemäss Art. 329e OR[^4];
+- 4. die Teilnahme an Leiterkursen von Jugend und Sport.
 
-§ 16
+<sup>2</sup> Für vorhersehbare Absenzen ist der Schulleitung spätestens drei Wochen vor der Abwesenheit ein begründetes Gesuch einzureichen.
 
-Schulort
+<sup>3</sup> Die Schulleitung entscheidet über das Gesuch und orientiert die Gesuchstellerin oder den Gesuchsteller, den Anbieter der Bildung in beruflicher Praxis sowie die betroffenen Lehrpersonen.
 
-Führt der Kanton in einem Beruf keine eigenen Fachklassen, weist
-das Amt die Lernenden ausserkantonalen Schulangeboten zu. Vorbehalten bleiben Schulorte interkantonaler Fachkurse, die durch interkantonale Absprachen festgelegt werden.
-1
+<sup>4</sup> Termine für ärztliche Behandlungen, Beratungen usw. sind nach Möglichkeit auf die unterrichtsfreie Zeit zu legen.
 
-Lernende mit Lehrvertrag haben den Unterricht an jener Berufsfachschule zu besuchen, welcher der Beruf zugewiesen ist. Über Ausnahmen entscheidet das Amt in der Regel nach Rücksprache mit den betroffenen Schulleitungen und den Anbietern der Bildung in beruflicher
-Praxis.
-2
+<sup>5</sup> Gesuche um Ferienverlängerung werden grundsätzlich nicht bewilligt.
 
-§ 17
+###### § 22 Dispensationen
 
-Schulbesuch
+<sup>1</sup> Die Dispensation von Teilen des Qualifikationsverfahrens beinhaltet auch die Dispensation vom Besuch des entsprechenden Berufsfachschulunterrichts; das Amt beurteilt die Dispensationsgesuche.
 
-Das Amt meldet die Lernenden nach Genehmigung des Lehrvertrages bei der Berufsfachschule an.
-1
+<sup>2</sup> Die Schulleitung kann in besonderen Fällen Lernende vom Besuch eines oder mehrerer Fächer beziehungsweise einzelner Lektionen dispensieren. Dispensationsgesuche müssen von der Berufsbildnerin beziehungsweise vom Berufsbildner sowie den Inhabern der elterlichen Sorge mitunterzeichnet werden.
 
-Der Besuch der Berufsfachschule ist obligatorisch. Die Anbieter der
-Bildung in beruflicher Praxis haben den Lernenden den Schulbesuch
-gemäss Stundenplan zu ermöglichen. Absenzen aus betrieblichen oder
-überbetrieblichen Gründen sind nicht zulässig.
-2
+<sup>3</sup> Dispensationsgesuchen aus gesundheitlichen Gründen ist ein ärztliches Zeugnis beizulegen.
 
-Die Schulleitung kann die Teilnahme an Schulanlässen ausserhalb
-des Stundenplans für obligatorisch erklären. Die Interessen der Anbieter
-der Bildung in beruflicher Praxis sind dabei zu berücksichtigen.
-3
+<sup>4</sup> Bei Dispensationen vom Besuch des Sportunterrichts hat die Lernende oder der Lernende grundsätzlich in der Sportstunde anwesend zu sein; die Fachlehrperson entscheidet über die Anwesenheit.
 
-Können sich die Lehrvertragsparteien über den Besuch von Stützund Förderangeboten oder der Berufsmittelschule nicht einigen, entscheidet das Amt.
-4
+###### § 23 Nacharbeit
 
-§ 17a
+<sup>1</sup> Die Lernenden sind verpflichtet, den versäumten Unterrichtsstoff so rasch als möglich selbständig nachzuarbeiten.
 
-Zeugnisse11
+###### § 24 Absenzenkontrolle
 
-Zeugnisse geben am Ende jedes Semesters Auskunft über Schulbesuch und Leistungen sowie über die Promotion in das nächste Semester, sofern das Bundesrecht diese vorsieht.
-1
+<sup>1</sup> Die Schulleitung regelt die Absenzenkontrolle.
 
-2
+###### § 25 Unentschuldigte Absenzen
 
-6
+<sup>1</sup> Als unentschuldigt gilt:
 
-Die Schulleitung stellt das Zeugnis auf Antrag der Lehrpersonen aus.
+- 1. jede nicht bewilligte Absenz;
+- 2. jede Absenz, deren Entschuldigung von der Klassenlehrperson oder der Schulleitung als unbegründet abgelehnt wurde.
 
-Kantonale Berufsbildungsverordnung, kBBV
+<sup>2</sup> Bei unentschuldigten Absenzen trifft die Klassenlehrperson disziplinarische Massnahmen gemäss Art. 32 Abs. 1 kBBG[^5]; vorbehalten bleiben Massnahmen der Schulleitung oder des Amtes gemäss Art. 32 Abs. 2 und 3 kBBG sowie die Einreichung eines Strafantrages gemäss § 60.
 
-§ 18
+### 1.3.3 Unterricht
 
-313.11
+###### § 26 Gestaltung des Unterrichts
 
-Schuljahr9
+<sup>1</sup> Die Lehrperson hat das Recht, im Rahmen des Lehrplans und unter Verwendung der obligatorischen Lehrmittel den Unterricht frei zu gestalten.
 
-Das Schuljahr umfasst 38 bis 39 Unterrichtswochen.
-2.
+###### § 27 Stütz- und Fördermassnahmen
 
-Absenzen
+<sup>1</sup> Die Berufsfachschule fördert Lernende mit besonderen schulischen Fähigkeiten oder besonders hoher Leistungsbereitschaft mit Freikursen und anderen geeigneten Angeboten.
 
-§ 19
+<sup>2</sup> Für den Besuch von Freikursen kann die Schulleitung eine Einschreibegebühr festlegen.
 
-Grundsatz
+<sup>3</sup> Die Berufsfachschule fördert Lernende mit schulischen Defiziten mit Stützkursen und anderen geeigneten Angeboten. Der angeordnete Besuch von Stütz- und Förderangeboten ist für die Lernenden unentgeltlich; sie tragen die Kosten für persönliche Lehrmittel und Schulmaterialien (Anschaffungspreise).
 
-Als Absenz gilt jede nicht besuchte Unterrichtsstunde.
-§ 20
+###### § 28 Bildungserfolg
 
-Nicht vorhersehbare Absenzen
+<sup>1</sup> Ist der Bildungserfolg gefährdet, sorgt die Berufsfachschule für den notwendigen Kontakt zum Anbieter der Bildung in beruflicher Praxis sowie den Inhabern der elterlichen Sorge und zieht das Amt bei.
 
-Als nicht vorhersehbare Absenzen gelten insbesondere Absenzen
-wegen Krankheit und Unfall.
-1
+<sup>2</sup> In schwerwiegenden Fällen kann die Schulleitung dem Amt den Widerruf der Genehmigung des Lehrvertrages beantragen.
 
-Nicht vorhersehbare Absenzen sind dem Sekretariat umgehend zu
-melden.
-2
+###### § 29 Disziplin
 
-Nach einer nicht vorhersehbaren Absenz ist der Klassenlehrperson
-binnen zwei Wochen eine begründete Entschuldigung vorzulegen. Diese muss von der verantwortlichen Berufsbildnerin oder vom verantwortlichen Berufsbildner und von den Inhabern der elterlichen Sorge unterzeichnet sein.
-3
+<sup>1</sup> Die Schulleitung und die Lehrpersonen benachrichtigen spätestens bei wiederholten disziplinarischen Verstössen den Anbieter der Bildung in beruflicher Praxis sowie die Inhaber der elterlichen Sorge.
 
-§ 21
+###### § 29a \* Unregelmässigkeiten bei Prüfungen
 
-Vorhersehbare Absenzen
+<sup>1</sup> Die Benützung unerlaubter Hilfsmittel sowie andere Unregelmässigkeiten führen zu einer Bewertung der Prüfung mit der Note 1 (sehr schwach).
 
-Als Gründe für vorhersehbare Absenzen gelten insbesondere:
-1. wichtige Anlässe in der Familie;
-2. Militär-, Zivilschutz- oder Feuerwehrdienst;
-3. Urlaub für ausserschulische Jugendarbeit gemäss Art. 329e OR5;
-4. die Teilnahme an Leiterkursen von Jugend und Sport.
-1
+<sup>2</sup> Liegt lediglich der Verdacht einer Unregelmässigkeit vor, hat die Lernende oder der Lernende die Prüfung mit neuen Aufgaben zu wiederholen.
 
-Für vorhersehbare Absenzen ist der Schulleitung spätestens drei
-Wochen vor der Abwesenheit ein begründetes Gesuch einzureichen.
-2
+### 1.3.4 Lehrpersonen
 
-Die Schulleitung entscheidet über das Gesuch und orientiert die Gesuchstellerin oder den Gesuchsteller, den Anbieter der Bildung in beruflicher Praxis sowie die betroffenen Lehrpersonen.
-3
+###### § 30 Beruflicher Auftrag
 
-Termine für ärztliche Behandlungen, Beratungen usw. sind nach
-Möglichkeit auf die unterrichtsfreie Zeit zu legen.
-4
+<sup>1</sup> Der berufliche Auftrag richtet sich nach Art. 22 des Bildungsgesetzes[^6].
 
-5
+<sup>2</sup> Die Lehrpersonen sind verpflichtet, an Lehrerkonferenzen sowie schulinternen Weiterbildungen teilzunehmen und sich für die Übernahme von Schulämtern zur Verfügung zu stellen, insbesondere als Klassenlehrperson, als Mitglied in einer Kommission oder Arbeitsgruppe wie auch für die Durchführung von Sonderwochen, Sporttagen und anderen schulbezogenen Veranstaltungen.
 
-Gesuche um Ferienverlängerung werden grundsätzlich nicht bewilligt.
+###### § 31 Klassenlehrperson
 
-Stand: 1. Januar 2016
+<sup>1</sup> Die Schulleitung bestimmt für jede Klasse eine verantwortliche Klassenlehrperson.
 
-7
+<sup>2</sup> Die Klassenlehrperson ist Kontaktperson zwischen Schule und Klasse und ist erste Ansprechperson für Lernende, die Inhaber der elterlichen Sorge und die Anbieter der Bildung in beruflicher Praxis.
 
-313.11
-§ 22
+<sup>3</sup> Sie ist insbesondere zuständig für die Beratung der Lernenden in schulischen und persönlichen Fragen.
 
-Kantonale Berufsbildungsverordnung, kBBV
+<sup>4</sup> Sie kann die Lehrpersonen ihrer Klasse zu Besprechungen einladen.
 
-Dispensationen
+###### § 32 Mentorat
 
-Die Dispensation von Teilen des Qualifikationsverfahrens beinhaltet
-auch die Dispensation vom Besuch des entsprechenden Berufsfachschulunterrichts; das Amt beurteilt die Dispensationsgesuche.
-1
+<sup>1</sup> Das Mentorat bezweckt:
 
-Die Schulleitung kann in besonderen Fällen Lernende vom Besuch
-eines oder mehrerer Fächer beziehungsweise einzelner Lektionen dispensieren. Dispensationsgesuche müssen von der Berufsbildnerin beziehungsweise vom Berufsbildner sowie den Inhabern der elterlichen
-Sorge mitunterzeichnet werden.
-2
+- 1. Lehrpersonen ohne Unterrichtserfahrung auf der Sekundarstufe II in den Beruf einzuführen;
+- 2. neue Lehrpersonen in den Schulbetrieb zu integrieren.
 
-Dispensationsgesuchen aus gesundheitlichen Gründen ist ein ärztliches Zeugnis beizulegen.
-3
+<sup>2</sup> Das Verfahren und die Aufgaben des Mentorats werden im Qualitätskonzept geregelt.
 
-Bei Dispensationen vom Besuch des Sportunterrichts hat die Lernende oder der Lernende grundsätzlich in der Sportstunde anwesend
-zu sein; die Fachlehrperson entscheidet über die Anwesenheit.
-4
+### 1.3.5 Qualitätssicherung und ‑entwicklung
 
-§ 23
+###### § 33 Konzept
 
-Nacharbeit
+<sup>1</sup> Die Schulleitung erarbeitet unter Mitwirkung der Lehrerkonferenz ein Konzept zur Qualitätssicherung und ‑entwicklung.
 
-Die Lernenden sind verpflichtet, den versäumten Unterrichtsstoff so
-rasch als möglich selbständig nachzuarbeiten.
-§ 24
+<sup>2</sup> Es berücksichtigt die Interessen der Schule als Betrieb sowie diejenigen aller Beteiligten und verpflichtet sie zur kontinuierlichen Schulentwicklung.
 
-Absenzenkontrolle
+<sup>3</sup> Es wird von der Berufsbildungskommission auf Antrag des Amtes genehmigt.
 
-Die Schulleitung regelt die Absenzenkontrolle.
-§ 25
+###### § 34 Anforderungen
 
-Unentschuldigte Absenzen
+<sup>1</sup> Im Konzept legt die Berufsfachschule ihre Qualitätsanforderungen für den Unterricht und die Schule fest.
 
-Als unentschuldigt gilt:
-1. jede nicht bewilligte Absenz;
-2. jede Absenz, deren Entschuldigung von der Klassenlehrperson
-oder der Schulleitung als unbegründet abgelehnt wurde.
-1
+<sup>2</sup> Die Anforderungen sind für alle Beteiligten verbindlich, realisierbar und überprüfbar.
 
-Bei unentschuldigten Absenzen trifft die Klassenlehrperson disziplinarische Massnahmen gemäss Art. 32 Abs. 1 kBBG2; vorbehalten bleiben Massnahmen der Schulleitung oder des Amtes gemäss Art. 32
-Abs. 2 und 3 kBBG sowie die Einreichung eines Strafantrages gemäss
-§ 60.
-2
+###### § 35 Verfahren
 
-8
+<sup>1</sup> Das Konzept regelt insbesondere die Verfahren:
 
-Kantonale Berufsbildungsverordnung, kBBV
+- 1. zur periodischen Beurteilung der Lehrpersonen;
+- 2. zur Förderung und Entwicklung der Lehrpersonen;
+- 3. zum Vorgehen bei erheblichen individuellen Qualitätsdefiziten von Lehrpersonen;
+- 4. zur periodischen Überprüfung der Schulorganisation und des Schulbetriebs.
 
-3.
-§ 26
+<sup>2</sup> Die Beurteilung des übrigen Personals erfolgt gemäss der Personalgesetzgebung[^7].
 
-313.11
+###### § 36 Organisation
 
-Unterricht
-Gestaltung des Unterrichts
+<sup>1</sup> Im Konzept werden die Aufgaben und Zuständigkeiten für die Qualitätssicherung und ‑entwicklung geregelt.
 
-Die Lehrperson hat das Recht, im Rahmen des Lehrplans und unter Verwendung der obligatorischen Lehrmittel den Unterricht frei zu gestalten.
-§ 27
+###### § 37 Dokumentation
 
-Stütz- und Fördermassnahmen
+<sup>1</sup> Die Aktivitäten im Bereich der Qualitätssicherung und ‑entwicklung werden dokumentiert.
 
-Die Berufsfachschule fördert Lernende mit besonderen schulischen
-Fähigkeiten oder besonders hoher Leistungsbereitschaft mit Freikursen
-und anderen geeigneten Angeboten.
-1
+<sup>2</sup> Das Konzept regelt den Zugang zu den Dokumenten.
 
-Für den Besuch von Freikursen kann die Schulleitung eine Einschreibegebühr festlegen.
-2
+## 1.4 Qualifikationsverfahren
 
-Die Berufsfachschule fördert Lernende mit schulischen Defiziten mit
-Stützkursen und anderen geeigneten Angeboten. Der angeordnete Besuch von Stütz- und Förderangeboten ist für die Lernenden unentgeltlich; sie tragen die Kosten für persönliche Lehrmittel und Schulmaterialien (Anschaffungspreise).
-3
+### 1.4.1 Organisation
 
-§ 28
+###### § 38 Zusammenarbeit
 
-Bildungserfolg
+<sup>1</sup> Das Amt arbeitet bei der Organisation und der Durchführung von Qualifikationsverfahren mit den Organisationen der Arbeitswelt und anderen Kantonen zusammen.
 
-Ist der Bildungserfolg gefährdet, sorgt die Berufsfachschule für den
-notwendigen Kontakt zum Anbieter der Bildung in beruflicher Praxis
-sowie den Inhabern der elterlichen Sorge und zieht das Amt bei.
-1
+###### § 39 Übertragung
 
-In schwerwiegenden Fällen kann die Schulleitung dem Amt den Widerruf der Genehmigung des Lehrvertrages beantragen.
-2
+<sup>1</sup> Das Amt kann die Durchführung von Qualifikationsverfahren ganz oder teilweise Organisationen der Arbeitswelt oder ausserkantonalen Prüfungsorganisationen übertragen.
 
-§ 29
+###### § 40 Zuständigkeit
 
-Disziplin
+<sup>1</sup> Das Amt überwacht den Vollzug der Bestimmungen über den Nachweis der beruflichen Qualifikationen. Es vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und anderen Kantonen.
 
-Die Schulleitung und die Lehrpersonen benachrichtigen spätestens bei
-wiederholten disziplinarischen Verstössen den Anbieter der Bildung in
-beruflicher Praxis sowie die Inhaber der elterlichen Sorge.
-§ 29a
+<sup>2</sup> Es ist insbesondere zuständig für:
 
-Unregelmässigkeiten bei Prüfungen10
+- 1. die Befreiung von Lernenden von Teilen des Qualifikationsverfahrens sowie für die Gewährung von Prüfungserleichterungen gemäss Art. 35 Abs. 3 BBV[^8];
+- 2. die Ernennung der Expertinnen und Experten sowie der Kantonsvertreterinnen und Kantonsvertreter in ausserkantonalen Prüfungsgremien;
+- 3. die Überwachung des ordnungsgemässen Ablaufs der Qualifikationsverfahren;
+- 4. den Erlass von Anordnungen und Weisungen;
+- 5. die Erstellung des jährlichen Prüfungsprogramms;
+- 6. die Ausstellung des eidgenössischen Berufsattestes und des eidgenössischen Fähigkeitszeugnisses sowie allfälliger kantonaler Ausweise.
 
-Die Benützung unerlaubter Hilfsmittel sowie andere Unregelmässigkeiten führen zu einer Bewertung der Prüfung mit der Note 1 (sehr
-schwach).
-1
+###### § 41 Benutzung der Infrastruktur
 
-Liegt lediglich der Verdacht einer Unregelmässigkeit vor, hat die Lernende oder der Lernende die Prüfung mit neuen Aufgaben zu wiederholen.
-2
+<sup>1</sup> Für Qualifikationsverfahren sind verfügbare Räume und Einrichtungen von überbetrieblichen Kursen und der Berufsfachschule gegen entsprechende Abgeltung zur Verfügung zu stellen.
 
-Stand: 1. Januar 2016
+### 1.4.2 Rechte und Pflichten der Lernenden
 
-9
+###### § 42 Verhinderung
 
-313.11
-4.
+<sup>1</sup> Wer ein Qualifikationsverfahren oder Teile davon aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Prüfungsleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Amt kann bei begründeter Absenz besondere Nachprüfungen anordnen.
 
-Lehrpersonen
+<sup>2</sup> Bei unbegründeter Absenz hat die angemeldete Person die von ihr verursachten Kosten zu tragen. Die verpassten Teile des Qualifikationsverfahrens gelten als nicht bestanden.
 
-§ 30
-1
+###### § 43 Unregelmässigkeiten
 
-Kantonale Berufsbildungsverordnung, kBBV
+<sup>1</sup> Die Benützung unerlaubter Hilfsmittel sowie jede andere Unregelmässigkeit bei Qualifikationsverfahren hat den Ausschluss vom betreffenden Teil des Qualifikationsverfahrens oder die Verweigerung beziehungsweise Ungültigkeitserklärung des entsprechenden Ausweises zur Folge.
 
-Beruflicher Auftrag
+<sup>2</sup> Liegt lediglich der Verdacht einer Unregelmässigkeit vor, erhält die angemeldete Person im betreffenden Qualifikationsverfahren neue Aufgaben.
 
-Der berufliche Auftrag richtet sich nach Art. 22 des Bildungsgesetzes3.
+<sup>3</sup> Die angemeldeten Personen sind vor der Prüfung auf diese Bestimmung aufmerksam zu machen.
 
-Die Lehrpersonen sind verpflichtet, an Lehrerkonferenzen sowie
-schulinternen Weiterbildungen teilzunehmen und sich für die Übernahme von Schulämtern zur Verfügung zu stellen, insbesondere als Klassenlehrperson, als Mitglied in einer Kommission oder Arbeitsgruppe wie
-auch für die Durchführung von Sonderwochen, Sporttagen und anderen
-schulbezogenen Veranstaltungen.
-2
+###### § 44 Prüfungserleichterungen
 
-§ 31
+<sup>1</sup> Kandidatinnen und Kandidaten mit einer Behinderung können beim Amt ein Gesuch um Prüfungserleichterungen stellen.
 
-Klassenlehrperson
+<sup>2</sup> Das Gesuch ist mit der Anmeldung zum Qualifikationsverfahren unter Beilage von Arztzeugnissen einzureichen.
 
-Die Schulleitung bestimmt für jede Klasse eine verantwortliche Klassenlehrperson.
-1
+### 1.4.3 Anerkennung und Validierung von Lernleistungen
 
-Die Klassenlehrperson ist Kontaktperson zwischen Schule und Klasse und ist erste Ansprechperson für Lernende, die Inhaber der elterlichen Sorge und die Anbieter der Bildung in beruflicher Praxis.
-2
+###### § 45 Anerkennung von Lernleistungen
 
-Sie ist insbesondere zuständig für die Beratung der Lernenden in
-schulischen und persönlichen Fragen.
-3
+<sup>1</sup> Das Amt entscheidet in Zusammenarbeit mit den betroffenen Organisationen der Arbeitswelt über die Anerkennung erworbener, nicht formalisierter Bildung und die Zulassung zu Qualifikationsverfahren.
 
-4
+###### § 46 Validierung
 
-Sie kann die Lehrpersonen ihrer Klasse zu Besprechungen einladen.
+<sup>1</sup> Das Amt stellt einen Ausweis für die erworbene, nicht formalisierte Bildung aus wenn:
 
-§ 32
+- 1. die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche Praxiserfahrung erworben worden sind, zusammengestellt und dokumentiert sind;
+- 2. diese Kompetenzen durch die vom Amt bezeichnete Stelle (Betrieb, Schule, Organisation der Arbeitswelt) institutionell überprüft und anerkannt worden sind.
 
-Mentorat
+###### § 47 Nachholbildung
 
-Das Mentorat bezweckt:
-1. Lehrpersonen ohne Unterrichtserfahrung auf der Sekundarstufe II
-in den Beruf einzuführen;
-2. neue Lehrpersonen in den Schulbetrieb zu integrieren.
-1
+<sup>1</sup> Das Amt sorgt im Rahmen der regionalen Koordination für den Zugang zur Nachholbildung.
 
-Das Verfahren und die Aufgaben des Mentorats werden im Qualitätskonzept geregelt.
-2
+<sup>2</sup> Es prüft die Voraussetzungen, welche die Lernenden mitbringen müssen und legt die noch zu erbringenden Lernleistungen fest.
 
-5.
-§ 33
+# 2 Höhere Berufsbildung
 
-Qualitätssicherung und -entwicklung
-Konzept
+###### § 48 Höhere Fachschulen
 
-Die Schulleitung erarbeitet unter Mitwirkung der Lehrerkonferenz ein
-Konzept zur Qualitätssicherung und -entwicklung.
-1
+<sup>1</sup> Bildungsgänge an einer höheren Fachschule bedürfen einer eidgenössischen Anerkennung.
 
-10
+<sup>2</sup> Anerkennungsgesuche betreffend Bildungsangebote von nicht gesamtschweizerisch tätigen Organisationen der Arbeitswelt sind dem Amt einzureichen.
 
-Kantonale Berufsbildungsverordnung, kBBV
+###### § 49 Vorbereitungsangebote für eidgenössische Berufs- und höhere Fachprüfungen
 
-313.11
+<sup>1</sup> Berufsverbände, weitere Bildungsinstitutionen sowie die Berufsfachschule können Vorbereitungskurse für eidgenössische Berufs- und höhere Fachprüfungen anbieten.
 
-Es berücksichtigt die Interessen der Schule als Betrieb sowie diejenigen aller Beteiligten und verpflichtet sie zur kontinuierlichen Schulentwicklung.
-2
+# 3 Weiterbildung
 
-Es wird von der Berufsbildungskommission auf Antrag des Amtes
-genehmigt.
-3
+###### § 50 Aufgaben
 
-§ 34
+<sup>1</sup> Das Amt fördert die Weiterbildung durch Information und Beiträge im Rahmen der verfügbaren Mittel.
 
-Anforderungen
+<sup>2</sup> Es vertritt den Kanton in regionalen und eidgenössischen Gremien und sorgt für die Koordination der kantonalen Weiterbildungsangebote.
 
-Im Konzept legt die Berufsfachschule ihre Qualitätsanforderungen für
-den Unterricht und die Schule fest.
-1
+<sup>3</sup> Die Berufsfachschule kann Räume und Einrichtungen gegen Entschädigung zur Verfügung stellen.
 
-Die Anforderungen sind für alle Beteiligten verbindlich, realisierbar
-und überprüfbar.
-2
+###### § 51 Förderungs- und Beitragskriterien
 
-§ 35
+<sup>1</sup> Angebote und Massnahmen, die zur Integration in die Gesellschaft und in die Arbeitswelt beitragen, können gemäss Art. 10 Abs. 3 kBBG[^9] durch Kantonsbeiträge unterstützt werden.
 
-Verfahren
+<sup>2</sup> Gefördert werden insbesondere Angebote und Massnahmen:
 
-Das Konzept regelt insbesondere die Verfahren:
-1. zur periodischen Beurteilung der Lehrpersonen;
-2. zur Förderung und Entwicklung der Lehrpersonen;
-3. zum Vorgehen bei erheblichen individuellen Qualitätsdefiziten von
-Lehrpersonen;
-4. zur periodischen Überprüfung der Schulorganisation und des
-Schulbetriebs.
-1
+- 1. für situationsbedingt benachteiligte Bevölkerungsgruppen;
+- 2. zu spezifischen Sachgebieten und Themen, welche die Kultur, den gesellschaftlichen Zusammenhalt und Wandel betreffen;
+- 3. zur Unterstützung von Personen, welche von tiefgreifenden wirtschaftlichen oder technologischen Veränderungen betroffen sind.
 
-Die Beurteilung des übrigen Personals erfolgt gemäss der Personalgesetzgebung6.
-2
+<sup>3</sup> Beitragsgesuche können von Institutionen eingereicht werden, die über ein anerkanntes Qualitätssicherungssystem verfügen.
 
-§ 36
+# 4 Berufs-, Studien- und Laufbahnberatung
 
-Organisation
+###### § 52 Zusammenarbeit
 
-Im Konzept werden die Aufgaben und Zuständigkeiten für die Qualitätssicherung und -entwicklung geregelt.
-§ 37
+<sup>1</sup> Die kantonale Berufs-, Studien- und Laufbahnberatung unterstützt die Lehrpersonen der Sekundarstufen I und II in der Berufs- und Studienwahlvorbereitung der Lernenden.
 
-Dokumentation
+<sup>2</sup> Sie arbeitet mit den Anbietern der Bildung in beruflicher Praxis und mit Bildungsinstitutionen aller Stufen sowie den Berufs- und Laufbahnberatungen anderer Kantone zusammen.
 
-Die Aktivitäten im Bereich der Qualitätssicherung und -entwicklung
-werden dokumentiert.
-1
+<sup>3</sup> Sie koordiniert das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden sowie mit Massnahmen, die von anderen Behörden und Institutionen im Bereich der beruflichen Integration getragen werden.
 
-2
+###### § 53 Kostenpflicht
 
-Das Konzept regelt den Zugang zu den Dokumenten.
+<sup>1</sup> Leistungen im Rahmen von Vereinbarungen sowie erweiterte diagnostische Testverfahren sind kostenpflichtig.
 
-Stand: 1. Januar 2016
+# 5 Finanzierung
 
-11
+###### § 54 Kostentragung
 
-313.11
+<sup>1</sup> Der Kanton trägt, nach Abzug der Beiträge Dritter, die Kosten für:
 
-Kantonale Berufsbildungsverordnung, kBBV
+- 1. den obligatorischen Unterricht im Rahmen der Vorbereitung auf die berufliche Grundbildung, sofern die Brückenangebote vom Kanton geführt werden;
+- 2. den obligatorischen Berufsfachschul- und Berufsmaturitätsunterricht an der kantonalen Berufsfachschule;
+- 3. die Durchführung von Prüfungen und anderen Qualifikationsverfahren der beruflichen Grundbildung, soweit diese Vollzugsverordnung keine abweichenden Bestimmungen enthält;
+- 4. die höhere Berufsbildung an der kantonalen Berufsfachschule;
+- 5. die Bildung von Berufsbildungsverantwortlichen, insbesondere Prüfungsexpertinnen und Prüfungsexperten;
+- 6. die fachkundige individuelle Begleitung in der zweijährigen beruflichen Grundbildung gemäss Art. 18 BBG[^10];
+- 7. die Beratungs- und Informationsdienstleistungen der Berufs-, Studien- und Laufbahnberatung für Personen aller Bildungsstufen, soweit diese Vollzugsverordnung keine abweichenden Bestimmungen enthält.
 
-D.
+<sup>2</sup> Für den Besuch von Freikursen und Weiterbildungskursen im Rahmen der Vorbereitung auf die berufliche Grundbildung und der beruflichen Grundbildung kann die Schulleitung Gebühren festlegen.
 
-Qualifikationsverfahren
+###### § 55 Kantonsbeiträge 1. Grundsätze
 
-1.
+<sup>1</sup> Der Kanton leistet Beiträge an Dritte, denen er Aufgaben gemäss Art. 53 Abs. 2 BBG[^11] überträgt.
 
-Organisation
+<sup>2</sup> Die Höhe der Kantonsbeiträge richtet sich grundsätzlich nach den Bundesvorgaben und den interkantonalen Vereinbarungen.
 
-§ 38
+<sup>3</sup> Die Kantonsbeiträge werden in der Regel als Pauschalen entrichtet.
 
-Zusammenarbeit
+<sup>4</sup> Das Amt ist zuständig, Kostengutsprachen gegenüber Bildungsanbietern zu leisten.
 
-Das Amt arbeitet bei der Organisation und der Durchführung von Qualifikationsverfahren mit den Organisationen der Arbeitswelt und anderen
-Kantonen zusammen.
-§ 39
+###### § 56 2. Höhere Berufsbildung
 
-Übertragung
+<sup>1</sup> An private Anbieterinnen oder Anbieter, die im Kanton Angebote der höheren Berufsbildung führen, kann der Kanton zusätzlich einen Standortbeitrag von höchstens 50 Prozent der ordentlichen Pauschalbeiträge gemäss § 55 entrichten.
 
-Das Amt kann die Durchführung von Qualifikationsverfahren ganz oder
-teilweise Organisationen der Arbeitswelt oder ausserkantonalen Prüfungsorganisationen übertragen.
-§ 40
+###### § 57 3. Kurse für Berufsbildnerinnen und Berufsbildner
 
-Zuständigkeit
+<sup>1</sup> Der Kanton leistet Pauschalbeiträge an die obligatorischen Kurse für Berufsbildnerinnen und Berufsbildner gemäss Art. 45 BBG[^12]. Diese betragen 50 bis 80 Prozent der anerkannten Kosten.
 
-Das Amt überwacht den Vollzug der Bestimmungen über den Nachweis der beruflichen Qualifikationen. Es vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und anderen Kantonen.
-1
+###### § 58 4. Weiterbildung
 
-Es ist insbesondere zuständig für:
-1. die Befreiung von Lernenden von Teilen des Qualifikationsverfahrens sowie für die Gewährung von Prüfungserleichterungen gemäss Art. 35 Abs. 3 BBV7;
-2. die Ernennung der Expertinnen und Experten sowie der Kantonsvertreterinnen und Kantonsvertreter in ausserkantonalen Prüfungsgremien;
-3. die Überwachung des ordnungsgemässen Ablaufs der Qualifikationsverfahren;
-4. den Erlass von Anordnungen und Weisungen;
-5. die Erstellung des jährlichen Prüfungsprogramms;
-6. die Ausstellung des eidgenössischen Berufsattestes und des eidgenössischen Fähigkeitszeugnisses sowie allfälliger kantonaler
-Ausweise.
-2
+<sup>1</sup> Der Kanton kann im Rahmen der verfügbaren Mittel Beiträge an die Kosten der Weiterbildung gemäss § 51 entrichten. Diese betragen höchstens 50 Prozent der anerkannten Kosten.
 
-§ 41
+###### § 59 5. Projekte
 
-Benutzung der Infrastruktur
+<sup>1</sup> Der Kanton kann im Rahmen der verfügbaren Mittel Beiträge an Pilotprojekte gemäss Art. 14 kBBG[^13] entrichten. Diese decken höchstens 60 Prozent der anerkannten Kosten.
 
-Für Qualifikationsverfahren sind verfügbare Räume und Einrichtungen
-von überbetrieblichen Kursen und der Berufsfachschule gegen entsprechende Abgeltung zur Verfügung zu stellen.
-12
+# 7 Straf-, Übergangs- und Schlussbestimmungen
 
-Kantonale Berufsbildungsverordnung, kBBV
+###### § 60 \* Strafantrag
 
-2.
-§ 42
+<sup>1</sup> Die Berufsbildungskommission ist zuständig, bei Verstössen gemäss Art. 38 bei der Staatsanwaltschaft einen Strafantrag einzureichen.
 
-313.11
+###### § 61 Aufhebung bisherigen Rechts
 
-Rechte und Pflichten der Lernenden
-Verhinderung
+<sup>1</sup> Das Reglement vom 23. September 2003 über die Lehrabschlussprüfung im Fach Allgemeinbildung für gewerblich-industrielle Berufe (Prüfungsreglement ABU)[^14] wird aufgehoben.
 
-Wer ein Qualifikationsverfahren oder Teile davon aus wichtigen
-Gründen nicht antreten oder zu Ende führen kann, hat die Prüfungsleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis
-beizubringen. Das Amt kann bei begründeter Absenz besondere Nachprüfungen anordnen.
-1
+###### § 62 Übergangsbestimmung
 
-Bei unbegründeter Absenz hat die angemeldete Person die von ihr
-verursachten Kosten zu tragen. Die verpassten Teile des Qualifikationsverfahrens gelten als nicht bestanden.
-2
+<sup>1</sup> Die Lehrabschlussprüfung im Fach Allgemeinbildung für gewerblich-industrielle Berufe richtet sich für Lernende, die ihre Ausbildung vor dem 1. August 2007 begonnen haben, nach dem Prüfungsreglement ABU vom 23. September 2003[^15].
 
-§ 43
+<sup>2</sup> Im Rahmen der regionalen Koordination kann das Amt während drei Jahren nach Inkrafttreten dieser Vollzugsverordnung im Einzelfall zusätzliche Beiträge an die Kosten der überbetrieblichen Kurse entrichten.
 
-Unregelmässigkeiten
+###### § 63 Inkrafttreten
 
-Die Benützung unerlaubter Hilfsmittel sowie jede andere Unregelmässigkeit bei Qualifikationsverfahren hat den Ausschluss vom betreffenden Teil des Qualifikationsverfahrens oder die Verweigerung beziehungsweise Ungültigkeitserklärung des entsprechenden Ausweises zur
-Folge.
-1
-
-Liegt lediglich der Verdacht einer Unregelmässigkeit vor, erhält die
-angemeldete Person im betreffenden Qualifikationsverfahren neue Aufgaben.
-2
-
-Die angemeldeten Personen sind vor der Prüfung auf diese Bestimmung aufmerksam zu machen.
-3
-
-§ 44
-
-Prüfungserleichterungen
-
-Kandidatinnen und Kandidaten mit einer Behinderung können beim
-Amt ein Gesuch um Prüfungserleichterungen stellen.
-1
-
-Das Gesuch ist mit der Anmeldung zum Qualifikationsverfahren unter
-Beilage von Arztzeugnissen einzureichen.
-2
-
-3.
-§ 45
-
-Anerkennung und Validierung von Lernleistungen
-Anerkennung von Lernleistungen
-
-Das Amt entscheidet in Zusammenarbeit mit den betroffenen Organisationen der Arbeitswelt über die Anerkennung erworbener, nicht formalisierter Bildung und die Zulassung zu Qualifikationsverfahren.
-
-Stand: 1. Januar 2016
-
-13
-
-313.11
-§ 46
-
-Kantonale Berufsbildungsverordnung, kBBV
-
-Validierung
-
-Das Amt stellt einen Ausweis für die erworbene, nicht formalisierte Bildung aus wenn:
-1. die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch
-berufliche oder ausserberufliche Praxiserfahrung erworben worden
-sind, zusammengestellt und dokumentiert sind;
-2. diese Kompetenzen durch die vom Amt bezeichnete Stelle (Betrieb, Schule, Organisation der Arbeitswelt) institutionell überprüft
-und anerkannt worden sind.
-§ 47
-
-Nachholbildung
-
-Das Amt sorgt im Rahmen der regionalen Koordination für den Zugang zur Nachholbildung.
-1
-
-Es prüft die Voraussetzungen, welche die Lernenden mitbringen
-müssen und legt die noch zu erbringenden Lernleistungen fest.
-2
-
-II.
-§ 48
-
-HÖHERE BERUFSBILDUNG
-Höhere Fachschulen
-
-Bildungsgänge an einer höheren Fachschule bedürfen einer eidgenössischen Anerkennung.
-1
-
-Anerkennungsgesuche betreffend Bildungsangebote von nicht gesamtschweizerisch tätigen Organisationen der Arbeitswelt sind dem Amt
-einzureichen.
-2
-
-§ 49
-
-Vorbereitungsangebote für eidgenössische
-Berufs- und höhere Fachprüfungen
-
-Berufsverbände, weitere Bildungsinstitutionen sowie die Berufsfachschule können Vorbereitungskurse für eidgenössische Berufs- und höhere Fachprüfungen anbieten.
-III.
-§ 50
-
-WEITERBILDUNG
-Aufgaben
-
-Das Amt fördert die Weiterbildung durch Information und Beiträge im
-Rahmen der verfügbaren Mittel.
-1
-
-14
-
-Kantonale Berufsbildungsverordnung, kBBV
-
-313.11
-
-Es vertritt den Kanton in regionalen und eidgenössischen Gremien
-und sorgt für die Koordination der kantonalen Weiterbildungsangebote.
-2
-
-Die Berufsfachschule kann Räume und Einrichtungen gegen Entschädigung zur Verfügung stellen.
-3
-
-§ 51
-
-Förderungs- und Beitragskriterien
-
-Angebote und Massnahmen, die zur Integration in die Gesellschaft
-und in die Arbeitswelt beitragen, können gemäss Art. 10 Abs. 3 kBBG2
-durch Kantonsbeiträge unterstützt werden.
-1
-
-Gefördert werden insbesondere Angebote und Massnahmen:
-1. für situationsbedingt benachteiligte Bevölkerungsgruppen;
-2. zu spezifischen Sachgebieten und Themen, welche die Kultur, den
-gesellschaftlichen Zusammenhalt und Wandel betreffen;
-3. zur Unterstützung von Personen, welche von tiefgreifenden wirtschaftlichen oder technologischen Veränderungen betroffen sind.
-2
-
-Beitragsgesuche können von Institutionen eingereicht werden, die
-über ein anerkanntes Qualitätssicherungssystem verfügen.
-3
-
-IV.
-§ 52
-
-BERUFS-, STUDIEN- UND LAUFBAHNBERATUNG
-Zusammenarbeit
-
-Die kantonale Berufs-, Studien- und Laufbahnberatung unterstützt die
-Lehrpersonen der Sekundarstufen I und II in der Berufs- und Studienwahlvorbereitung der Lernenden.
-1
-
-Sie arbeitet mit den Anbietern der Bildung in beruflicher Praxis und
-mit Bildungsinstitutionen aller Stufen sowie den Berufs- und Laufbahnberatungen anderer Kantone zusammen.
-2
-
-Sie koordiniert das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden sowie mit Massnahmen, die von anderen Behörden
-und Institutionen im Bereich der beruflichen Integration getragen werden.
-3
-
-§ 53
-
-Kostenpflicht
-
-Leistungen im Rahmen von Vereinbarungen sowie erweiterte diagnostische Testverfahren sind kostenpflichtig.
-
-Stand: 1. Januar 2016
-
-15
-
-313.11
-V.
-
-Kantonale Berufsbildungsverordnung, kBBV
-
-FINANZIERUNG
-
-§ 54
-
-Kostentragung
-
-Der Kanton trägt, nach Abzug der Beiträge Dritter, die Kosten für:
-1. den obligatorischen Unterricht im Rahmen der Vorbereitung auf die
-berufliche Grundbildung, sofern die Brückenangebote vom Kanton
-geführt werden;
-2. den obligatorischen Berufsfachschul- und Berufsmaturitätsunterricht an der kantonalen Berufsfachschule;
-3. die Durchführung von Prüfungen und anderen Qualifikationsverfahren der beruflichen Grundbildung, soweit diese Vollzugsverordnung keine abweichenden Bestimmungen enthält;
-4. die höhere Berufsbildung an der kantonalen Berufsfachschule;
-5. die Bildung von Berufsbildungsverantwortlichen, insbesondere
-Prüfungsexpertinnen und Prüfungsexperten;
-6. die fachkundige individuelle Begleitung in der zweijährigen beruflichen Grundbildung gemäss Art. 18 BBG4;
-7. die Beratungs- und Informationsdienstleistungen der Berufs-, Studien- und Laufbahnberatung für Personen aller Bildungsstufen, soweit diese Vollzugsverordnung keine abweichenden Bestimmungen
-enthält.
-1
-
-Für den Besuch von Freikursen und Weiterbildungskursen im Rahmen der Vorbereitung auf die berufliche Grundbildung und der beruflichen Grundbildung kann die Schulleitung Gebühren festlegen.
-2
-
-§ 55
-
-Kantonsbeiträge
-1. Grundsätze
-
-Der Kanton leistet Beiträge an Dritte, denen er Aufgaben gemäss
-Art. 53 Abs. 2 BBG4 überträgt.
-1
-
-Die Höhe der Kantonsbeiträge richtet sich grundsätzlich nach den
-Bundesvorgaben und den interkantonalen Vereinbarungen.
-2
-
-3
-
-Die Kantonsbeiträge werden in der Regel als Pauschalen entrichtet.
-
-Das Amt ist zuständig, Kostengutsprachen gegenüber Bildungsanbietern zu leisten.
-4
-
-§ 56
-
-2. Höhere Berufsbildung
-
-An private Anbieterinnen oder Anbieter, die im Kanton Angebote der
-höheren Berufsbildung führen, kann der Kanton zusätzlich einen Stand16
-
-Kantonale Berufsbildungsverordnung, kBBV
-
-313.11
-
-ortbeitrag von höchstens 50 Prozent der ordentlichen Pauschalbeiträge
-gemäss § 55 entrichten.
-§ 57
-
-3. Kurse für Berufsbildnerinnen und Berufsbildner
-
-Der Kanton leistet Pauschalbeiträge an die obligatorischen Kurse für
-Berufsbildnerinnen und Berufsbildner gemäss Art. 45 BBG4. Diese
-betragen 50 bis 80 Prozent der anerkannten Kosten.
-§ 58
-
-4. Weiterbildung
-
-Der Kanton kann im Rahmen der verfügbaren Mittel Beiträge an die
-Kosten der Weiterbildung gemäss § 51 entrichten. Diese betragen
-höchstens 50 Prozent der anerkannten Kosten.
-§ 59
-
-5. Projekte
-
-Der Kanton kann im Rahmen der verfügbaren Mittel Beiträge an Pilotprojekte gemäss Art. 14 kBBG2 entrichten. Diese decken höchstens 60
-Prozent der anerkannten Kosten.
-VII.
-§ 60
-
-STRAF-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Strafantrag
-
-Die Berufsbildungskommission ist zuständig, bei Verstössen gemäss
-Art. 38 kBBG2 beim Verhöramt einen Strafantrag einzureichen.
-§ 61
-
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 23. September 2003 über die Lehrabschlussprüfung im Fach Allgemeinbildung für gewerblich-industrielle Berufe (Prüfungsreglement ABU)8 wird aufgehoben.
-§ 62
-
-Übergangsbestimmung
-
-Die Lehrabschlussprüfung im Fach Allgemeinbildung für gewerblichindustrielle Berufe richtet sich für Lernende, die ihre Ausbildung vor dem
-01. August 2007 begonnen haben, nach dem Prüfungsreglement ABU
-vom 23. September 20038.
-1
-
-Im Rahmen der regionalen Koordination kann das Amt während drei
-Jahren nach Inkrafttreten dieser Vollzugsverordnung im Einzelfall zusätzliche Beiträge an die Kosten der überbetrieblichen Kurse entrichten.
-2
-
-Stand: 1. Januar 2016
-
-17
-
-313.11
-§ 63
-
-Kantonale Berufsbildungsverordnung, kBBV
-
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. August 2008 in Kraft.
-_____________________
-1
+<sup>1</sup> Diese Verordnung tritt auf den 1. August 2008 in Kraft.
 
 A 2008, 1481
-NG 313.1
-3
-NG 311.1
-4
-SR 412.10
-5
-SR 220
-6
-NG 165.1, 165.111
-7
-SR 412.101
-8
-A 2003, 1395
-9
-Fassung gemäss Regierungsratsbeschluss vom 13. Juli 2010, A 2010, 1382, in Kraft
-seit 1. August 2010
-10
-Fassung gemäss Regierungsratsbeschluss vom 1. Juli 2014, A 2014, 1281; in Kraft seit
-1. August 2014
-11
-Fassung gemäss Regierungsratsbeschluss vom 3. November 2015; A 2015, 1771, in
-Kraft seit 1. Januar 2016
-2
 
-18
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.07.2008 | 01.08.2008 | Erlass | Erstfassung | A 2008, 1481 |
+| 13.07.2010 | 01.08.2010 | § 18 | totalrevidiert | A 2010, 1382 |
+| 01.07.2014 | 01.08.2014 | § 29a | eingefügt | A 2014, 1281 |
+| 03.11.2015 | 01.01.2016 | § 17a | eingefügt | A 2015, 1771 |
+| 10.12.2019 | 01.01.2020 | § 60 | totalrevidiert | A 2019, 2233 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.07.2008 | 01.08.2008 | Erstfassung | A 2008, 1481 |
+| § 17a | 03.11.2015 | 01.01.2016 | eingefügt | A 2015, 1771 |
+| § 18 | 13.07.2010 | 01.08.2010 | totalrevidiert | A 2010, 1382 |
+| § 29a | 01.07.2014 | 01.08.2014 | eingefügt | A 2014, 1281 |
+| § 60 | 10.12.2019 | 01.01.2020 | totalrevidiert | A 2019, 2233 |
+
+[^1]: NG 313.1
+[^2]: NG 311.1
+[^3]: SR 412.10
+[^4]: SR 220
+[^5]: NG 313.1
+[^6]: NG 311.1
+[^7]: NG 165.1, 165.111
+[^8]: SR 412.101
+[^9]: NG 313.1
+[^10]: SR 412.10
+[^11]: SR 412.10
+[^12]: SR 412.10
+[^13]: NG 313.1
+[^14]: A 2003, 1395
+[^15]: A 2003, 1395
