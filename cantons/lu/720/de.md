@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "720"
 title: "Fischereigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/720/versions/2191/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/720/versions/3459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11451"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Fischereigesetz
 
 (FiG)
 
-vom 30.06.1997 (Stand 01.01.2011)
+vom 30.06.1997 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -77,6 +77,8 @@ beschliesst:
 <sup>2</sup> Pächterinnen und Pächter sowie Inhaberinnen und Inhaber von Sonderrechten können auf ihre Kosten private Fischereiaufseherinnen und -aufseher einsetzen. Deren Einsatz bedarf der Genehmigung der zuständigen Dienststelle.
 
 <sup>3</sup> … \*
+
+<sup>3<sup>bis</sup></sup> Die kantonalen Fischereiaufseherinnen und -aufseher erheben bei Widerhandlungen gegen eidgenössisches oder kantonales Fischereirecht, die sie bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, wie die Luzerner Polizei Ordnungsbussen. \*
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere, insbesondere die Befugnisse und Pflichten sowie die Aus- und Weiterbildung der kantonalen und der privaten Fischereiaufseherinnen und -aufseher.
 
@@ -271,11 +273,11 @@ beschliesst:
 
 <sup>1</sup> Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 11 Absatz 2, 19, 20 Absatz 2, 23, 28, 31 Absatz 2 und 33 dieses Gesetzes oder gegen ein Verbot, das in der gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, werden mit Busse bestraft. \*
 
-<sup>2</sup> Vorbehalten bleiben die Artikel 16 und 17 des Bundesgesetzes über die Fischerei.
+<sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundesrechts. \*
 
 ###### § 39 \* Strafverfolgung
 
-<sup>1</sup> Die Verfolgung und die Verurteilung von Widerhandlungen richten sich nach den Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^5].
+<sup>1</sup> Die Verfolgung und die Verurteilung von Widerhandlungen richten sich nach den Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^5]. Vorbehalten bleibt das Ordnungsbussenverfahren. \*
 
 ###### § 40 \* Entzug der Fischereiberechtigung
 
@@ -316,6 +318,7 @@ K 1997 1889 | G 1997 285
 | § 5a | 19.01.2004 | 01.04.2004 | eingefügt | G 2004 92 |
 | § 5b | 19.01.2004 | 01.04.2004 | eingefügt | G 2004 92 |
 | § 5b Abs. 3 | 28.04.2008 | 01.08.2008 | aufgehoben | G 2008 286 |
+| § 5b Abs. 3<sup>bis</sup> | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
 | § 7 | 19.01.2004 | 01.04.2004 | geändert | G 2004 92 |
 | § 8 Abs. 1 | 19.01.2004 | 01.04.2004 | geändert | G 2004 92 |
 | § 9 | 19.01.2004 | 01.04.2004 | geändert | G 2004 92 |
@@ -340,7 +343,9 @@ K 1997 1889 | G 1997 285
 | § 36 | 19.01.2004 | 01.04.2004 | aufgehoben | G 2004 92 |
 | § 37 | 19.01.2004 | 01.04.2004 | aufgehoben | G 2004 92 |
 | § 38 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 38 Abs. 2 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
 | § 39 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
+| § 39 Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
 | § 40 | 19.01.2004 | 01.04.2004 | geändert | G 2004 92 |
 | § 41 | 19.01.2004 | 01.04.2004 | geändert | G 2004 92 |
 
@@ -380,6 +385,9 @@ K 1997 1889 | G 1997 285
 | 28.04.2008 | 01.08.2008 | Ingress | geändert | G 2008 256 |
 | 28.04.2008 | 01.08.2008 | § 5b Abs. 3 | aufgehoben | G 2008 286 |
 | 10.05.2010 | 01.01.2011 | § 39 | geändert | G 2010 129 |
+| 09.09.2019 | 01.01.2020 | § 5b Abs. 3<sup>bis</sup> | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 38 Abs. 2 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 39 Abs. 1 | geändert | G 2019-059 |
 
 [^1]: GR 1996 1094
 [^2]: SR 923.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
