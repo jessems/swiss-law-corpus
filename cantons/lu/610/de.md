@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "610"
 title: "Gesetz über den Finanzausgleich"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51993/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/51994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9812"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 610
 Gesetz
 über den Finanzausgleich
 (FAG)
-vom 5. März 2002 (Stand 1. Januar 2013)
+vom 5. März 2002 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 25. September 2001 1,
@@ -32,8 +32,8 @@ c.
 eine Verringerung der Unterschiede bei der Steuerbelastung innerhalb des
 Kantons.
 2
-Der Regierungsrat unterbreitet dem Kantonsrat2 alle vier Jahre einen Bericht über die
-Wirkungen und die Zielerreichung des Finanzausgleichs und schlägt allenfalls Massnahmen vor.
+Der Regierungsrat unterbreitet dem Kantonsrat2 alle sechs Jahre einen Bericht über die
+Wirkungen und die Zielerreichung des Finanzausgleichs und schlägt allenfalls Massnahmen vor. *
 1
 
 § 2
@@ -96,8 +96,7 @@ a.
 die ordentlichen Gemeindesteuern bei mittlerem Steuerfuss, inklusive Nachsteuern und Steuerstrafen,
 b.
 der Gemeindeanteil an der Personalsteuer,
-c.
-der Gemeindeanteil an der Liegenschaftssteuer,
+c. * …
 d.
 der Gemeindeanteil an der Grundstückgewinnsteuer,
 e.
@@ -106,8 +105,7 @@ f.
 der Gemeindeanteil an der Erbschafts- und Schenkungssteuer ohne Nachkommenserbschaftssteuer,
 g.
 der Gemeindeanteil an der Motorfahrzeugsteuer,
-h.
-die Erträge aus Regalien und die Konzessionsgebühren,
+h. * die Konzessionsgebühren,
 i.
 die positiven Nettovermögenserträge.
 3
@@ -119,8 +117,7 @@ Die absolute Steuerkraft ist der Ertrag einer Einheit der ordentlichen Gemeindes
 Der Steuerertrag der beschränkt Steuerpflichtigen bei mittlerem Steuerfuss gemäss Absatz 2a wird bei der Berechnung des Ressourcenpotenzials zur Hälfte berücksichtigt.
 5
 
-Die Erträge aus Regalien und die Konzessionsgebühren gemäss Absatz 2h werden bei
-der Berechnung des Ressourcenpotenzials zur Hälfte berücksichtigt.
+Die Konzessionsgebühren gemäss Absatz 2h werden bei der Berechnung des Ressourcenpotenzials zur Hälfte berücksichtigt. *
 
 Nr. 610
 
@@ -128,11 +125,9 @@ Nr. 610
 
 6
 
-Die Nettovermögenserträge gemäss Absatz 2i werden ermittelt, indem von den Vermögenserträgen der Aufwand für Liegenschaften des Finanzvermögens und die Passivzinsen abgezogen werden. Als Vermögenserträge gelten Aktivzinsen und andere Erträge aus
-den Geld- und Kapitalanlagen des Finanz- und Verwaltungsvermögens, inklusive abgelieferter Gewinne der unselbständigen eigenen Anstalten sowie Liegenschaftserträgen
-des Finanz- und Verwaltungsvermögens. Gewinne aus der Veräusserung von Anlagen
-des Finanzvermögens werden zur Hälfte berücksichtigt. Diese Zurechnung erfolgt erstmals im Finanzausgleich 2015 mit den Gewinnen aus der Veräusserung von Anlagen des
-Finanzvermögens aus dem Jahr 2012. Der Regierungsrat regelt die Einzelheiten.
+Die Nettovermögenserträge gemäss Absatz 2i werden ermittelt, indem vom Finanzertrag der Aufwand für Liegenschaften des Finanzvermögens und der Finanzaufwand abgezogen werden. Als Finanzertrag gelten Aktivzinsen und andere Erträge aus den Geldund Kapitalanlagen des Finanz- und Verwaltungsvermögens, inklusive abgelieferter
+Gewinne der unselbständigen eigenen Anstalten sowie Liegenschaftserträgen des Finanz- und Verwaltungsvermögens. Gewinne aus der Veräusserung von Anlagen des Finanzvermögens werden zur Hälfte berücksichtigt. Diese Zurechnung erfolgt erstmals im
+Finanzausgleich 2015 mit den Gewinnen aus der Veräusserung von Anlagen des Finanzvermögens aus dem Jahr 2012. Der Regierungsrat regelt die Einzelheiten. *
 7
 
 Der Ressourcenindex ergibt sich aus dem Verhältnis des Ressourcenpotenzials pro
@@ -161,41 +156,44 @@ Der Regierungsrat regelt die Einzelheiten der Festlegung der Mindestausstattung.
 § 6*
 
 Finanzierung der Mindestausstattung
-Drei Viertel der Mindestausstattung gemäss § 5 werden durch den Kanton aufgebracht,
-ein Viertel durch den horizontalen Finanzausgleich unter den Gemeinden.
+53 Prozent der Mindestausstattung gemäss § 5 werden durch den Kanton aufgebracht,
+47 Prozent durch den horizontalen Finanzausgleich unter den Gemeinden. *
 1
 
 § 7
 
 Horizontaler Finanzausgleich
-Gemeinden, deren Ressourcenindex mehr als 100 Punkte beträgt, bezahlen Beiträge an
-den Disparitätenabbau (horizontaler Finanzausgleich).
+Gemeinden, deren Ressourcenindex mehr als 86,4 Punkte beträgt, bezahlen Beiträge an
+den Disparitätenabbau (horizontaler Finanzausgleich). *
 1
 
 2
 
-Die Beiträge an den Disparitätenabbau werden von dem das kantonale Mittel übersteigenden Ressourcenpotenzial pro Einwohner berechnet. Die Beiträge bemessen sich nach
-einem Grundbeitrag und einem einheitlichen Korrekturfaktor.
+Die Beiträge an den Disparitätenabbau werden von dem Betrag an berechnet, der 86,4
+Prozent des mittleren kantonalen Ressourcenpotenzials pro Einwohner und Einwohnerin
+übersteigt. Die Beiträge bemessen sich nach einem Grundbeitrag und einem einheitlichen Korrekturfaktor. *
 3
 
-Der Grundbeitrag beträgt *
+Der Grundbeitrag beträgt für die ersten 400 Franken *
 a.
 für das Hauptzentrum 9 Prozent,
 b.
 für Regionalzentren 14 Prozent,
-c.
-für die übrigen Gemeinden 17 Prozent.
-4
-Als Hauptzentrum und als Regionalzentren gelten Gemeinden, die im kantonalen
-Richtplan so bezeichnet sind. *
 
 4
 
 Nr. 610
 
+c.
+für die übrigen Gemeinden 17 Prozent.
+Für jeden weiteren Franken beträgt der Grundbeitrag für das Hauptzentrum 5,4, für Regionalzentren 8,4 und für die übrigen Gemeinden 10,2 Prozent.
+4
+
+Als Hauptzentrum und als Regionalzentren gelten Gemeinden, die im kantonalen
+Richtplan so bezeichnet sind. *
 5
 
-Der Korrekturfaktor stellt sicher, dass die Abschöpfung insgesamt dem in § 6 festgelegten Anteil von einem Viertel entspricht. *
+Der Korrekturfaktor stellt sicher, dass die Abschöpfung insgesamt dem in § 6 festgelegten Anteil entspricht. *
 6
 
 Der Beitrag, den eine Gemeinde an den Disparitätenabbau zu bezahlen hat, ist im Maximum begrenzt auf 40 Prozent des Ertrags einer Einheit der Gemeindesteuern in den
@@ -223,8 +221,7 @@ a.
 Fläche der landwirtschaftlichen Erschwerniszonen,
 b.
 Länge der Gemeindestrassen 1. Klasse sowie der Güterstrassen 1. und 2. Klasse,
-c.
-Länge der Fliessgewässer.
+c. * …
 3
 Der Regierungsrat berechnet aufgrund der Faktoren gemäss Absatz 2 für jede Gemeinde den Belastungswert. Er kann die einzelnen Faktoren gewichten und die gemäss § 11
 dieses Gesetzes für den topografischen Lastenausgleich zur Verfügung gestellten Mittel
@@ -243,6 +240,11 @@ a.
 einen Ausgleich für höhere Bildungslasten,
 b.
 einen Ausgleich für höhere Lasten aus der Bevölkerungszusammensetzung,
+
+Nr. 610
+
+5
+
 c.
 einen Ausgleich für höhere Lasten aus der Infrastruktur.
 3
@@ -252,14 +254,7 @@ Anteil der Schülerinnen und Schüler in der obligatorischen Schulpflicht an der
 Wohnbevölkerung,
 b.
 Anteil der Wohnbevölkerung, die das 80. Altersjahr überschritten hat,
-
-Nr. 610
-
-5
-
-c. *
-
-Anteil der Wohnbevölkerung, die durch Sozialhilfe unterstützt wird und das
+c. * Anteil der Wohnbevölkerung, die durch Sozialhilfe unterstützt wird und das
 65. Altersjahr noch nicht erreicht hat,
 d. * Verhältnis der Beschäftigten im 2. und 3. Wirtschaftssektor zur Wohnbevölkerung
 (Arbeitsplatzdichte),
@@ -271,7 +266,7 @@ Der soziodemografische Lastenausgleich wird für jeden Bereich gemäss Absatz 2 
 § 11
 
 Finanzierung des Lastenausgleichs
-Die Mittel für den topografischen und den soziodemografischen Lastenausgleich werden durch den Kanton aufgebracht. Sie betragen 70 bis 100 Prozent der Mittel für die
+Die Mittel für den topografischen und den soziodemografischen Lastenausgleich werden durch den Kanton aufgebracht. Sie betragen 50 bis 100 Prozent der Mittel für die
 Mindestausstattung gemäss § 5. Der Regierungsrat legt jährlich den genauen Betrag fest.
 Gegenüber dem Vorjahr dürfen diese Mittel real nicht gesenkt werden. *
 1
@@ -299,19 +294,21 @@ Der Regierungsrat regelt das Verfahren über die Beitragszusprechung, soweit die
 Gesetz keine Bestimmungen enthält.
 1
 
+6
+
+Nr. 610
+
 § 12a *
 1
-2
 
 Fonds
 Der Kanton unterhält für die besonderen Beiträge an Gemeinden einen Fonds.
 
-Über Einlagen in den Fonds beschliesst der Kantonsrat im Rahmen seiner Zuständigkeit.
+2
 
-6
+Über Einlagen in den Fonds beschliesst der Kantonsrat im Rahmen seiner Zuständigkeit.
 3
 
-Nr. 610
 Der Regierungsrat verfügt in eigener abschliessender Kompetenz über den Fonds.
 
 4.2 Sonderbeiträge an einzelne Gemeinden *
@@ -355,15 +352,16 @@ Der Kanton entrichtet die Beiträge an Gemeindefusionen in der Form von Pro-Kopf
 1
 
 2
-3
 
 Die Beiträge können einmalig oder verteilt über maximal vier Jahre ausbezahlt werden.
-
-Die Gesuche um Ausrichtung des Pro-Kopf-Beitrags und um Zusprechung eines Zusatzbeitrags sind von den beteiligten Gemeinden gemeinsam und gleichzeitig zu stellen.
 
 Nr. 610
 
 7
+
+3
+
+Die Gesuche um Ausrichtung des Pro-Kopf-Beitrags und um Zusprechung eines Zusatzbeitrags sind von den beteiligten Gemeinden gemeinsam und gleichzeitig zu stellen.
 
 § 13c *
 
@@ -422,6 +420,10 @@ Ein Rechtsanspruch besteht nicht.
 Der Regierungsrat kann den Zusatzbeitrag angemessen erhöhen, wenn dessen Begrenzung gemäss Absatz 2 eine Fusion unverhältnismässig erschwert, weil sich eine der beteiligten Gemeinden in einer finanziellen Notlage gemäss § 13 Absatz 2 dieses Gesetzes
 befindet und nur durch eine Fusion wirksam und nachhaltig saniert werden kann.
 
+8
+
+Nr. 610
+
 4.4 Beiträge für die Zusammenarbeit von
 Gemeinden *
 § 13e *
@@ -429,10 +431,6 @@ Gemeinden *
 Beitragsberechtigte Projekte
 Der Kanton fördert Projekte, die im Interesse mehrerer Gemeinden liegen und der Zusammenarbeit von Gemeinden dienen.
 1
-
-8
-
-Nr. 610
 
 2
 
@@ -520,21 +518,36 @@ ausbezahlt.
 
 Das Inkasso der von den Gemeinden zu leistenden Beiträge an den horizontalen Finanzausgleich erfolgt per 30. April des Bezugsjahres.
 
+§ 17a *
+
+Nachträgliche Korrektur
+Das zuständige Departement korrigiert fehlerhafte Finanzausgleichsleistungen nachträglich, wenn der Fehler
+a.
+auf einer unrichtigen Erfassung, Übermittlung oder Verarbeitung der Daten
+beruht,
+b.
+Werte der Bemessungsjahre für laufende oder künftige Bezugsjahre betrifft und
+c.
+für eine Gemeinde mit erheblichen finanziellen Auswirkungen verbunden ist.
+2
+Der Regierungsrat regelt die Einzelheiten in der Verordnung.
+1
+
+10
+
+Nr. 610
+
 7 Rechtsmittel *
 § 18
 
 Rechtsmittel
-Die Verfügungen des zuständigen Departements können mit Verwaltungsbeschwerde
-angefochten werden. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+Die Verfügungen und Beschwerdeentscheide des zuständigen Departementes können
+mit Verwaltungsbeschwerde angefochten werden. *
 1
 
 2
 
 Gegen Entscheide des Regierungsrates über die Zusprechung von Sonderbeiträgen, Zusatzbeiträgen und Beiträgen für die Zusammenarbeit von Gemeinden ist die Verwaltungsgerichtsbeschwerde ausgeschlossen. *
-
-10
-
-Nr. 610
 
 8 Übergangs- und Schlussbestimmungen
 § 19
@@ -542,7 +555,7 @@ Nr. 610
 
 Aufhebung eines Erlasses
 
-Das Gesetz über den direkten Finanzausgleich vom 22. Juni 1987 3 wird aufgehoben.
+Das Gesetz über den direkten Finanzausgleich vom 22. Juni 19873 wird aufgehoben.
 
 § 20
 
@@ -564,20 +577,8 @@ Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr
 vom 21. Mai 199610,
 g.
 Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 199511,
-h.
-Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 199212,
-i.
-Gesetz über die Ergänzungsleistungen zur AHV/IV vom 27. Oktober 1987 13,
-j.
-Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung
-vom 7. September 199214,
-k.
-Sozialhilfegesetz vom 24. Oktober 198915,
-l.
-Heimfinanzierungsgesetz vom 16. September 198616.
 1
 
-§ 21 *
 3
 4
 
@@ -588,13 +589,6 @@ Heimfinanzierungsgesetz vom 16. September 198616.
 9
 10
 11
-12
-13
-14
-15
-16
-
-…
 
 G 1987 214 (SRL Nr. 610)
 Die Erlassänderungen, die der Grosse Rat am 5. März 2002 zusammen mit dem Gesetz über den Finanzausgleich beschlossen hat, bilden gemäss § 20 einen Bestandteil dieses Gesetzes. Sie wurden in
@@ -608,17 +602,92 @@ SRL Nr. 620
 SRL Nr. 645
 SRL Nr. 775
 SRL Nr. 866
+
+Nr. 610
+h.
+i.
+j.
+k.
+l.
+
+11
+
+Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 199212,
+Gesetz über die Ergänzungsleistungen zur AHV/IV vom 27. Oktober 198713,
+Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung
+vom 7. September 199214,
+Sozialhilfegesetz vom 24. Oktober 198915,
+Heimfinanzierungsgesetz vom 16. September 198616.
+
+§ 20a *
+
+Übergangsbestimmung der Änderung vom 28. Januar 2019
+Die Berechnung des Ressourcenpotenzials gemäss den Kontenrahmen nach § 47 des
+Gesetzes über den Finanzhaushalt der Gemeinden (FHGG) vom 20. Juni 2016 17 erfolgt
+für die Testgemeinden gemäss § 71 FHGG ab dem Rechnungsjahr 2018, für die übrigen
+Gemeinden ab dem Rechnungsjahr 2019.
+1
+
+2
+
+Der nächste Bericht über die Wirkungen und die Zielerreichung des Finanzausgleichs
+gemäss § 1 Absatz 2 ist zusammen mit dem Wirkungsbericht zur Aufgaben- und Finanzreform 18 zu erstellen. Der Regierungsrat unterbreitet ihn dem Kantonsrat spätestens im
+Jahr 2024.
+
+§ 20b *
+
+Aussetzung Vorgabe zur Finanzierung des Lastenausgleichs
+Das Verbot, die Mittel des Lastenausgleichs gegenüber dem Vorjahr real zu senken,
+wird für das Bezugsjahr 2020 ausgesetzt.
+1
+
+§ 20c *
+
+Härteausgleich zur Aufgaben- und Finanzreform 18
+Die Gemeinden gleichen die finanziellen Auswirkungen gemäss der Globalbilanz 3 der
+Aufgaben- und Finanzreform 18 untereinander während sechs Jahren wie folgt aus:
+a.
+Gemeinden, die eine Belastung von mehr als 60 Franken pro Einwohner und
+Einwohnerin ausweisen, wird der darüber hinausgehende Betrag jährlich vergütet
+(Härteausgleich),
+b.
+Gemeinden, die eine Entlastung von mehr als 60 Franken pro Einwohner und
+Einwohnerin ausweisen, bezahlen jährliche Beiträge an die Finanzierung des Härteausgleichs.
+1
+
+12
+13
+14
+15
+16
+17
+
 SRL Nr. 880
 SRL Nr. 881
 SRL Nr. 882
 SRL Nr. 892
 SRL Nr. 894
+SRL Nr. 160
+
+12
 
 Nr. 610
 
+2
+
+Das Total der Beiträge der Gemeinden an die Finanzierung des Härteausgleichs errechnet sich aus der Summe der Belastungen von mehr als 60 Franken pro Einwohner und
+Einwohnerin gemäss der Globalbilanz 3. Der Anteil der einzelnen Gemeinde bestimmt
+sich nach ihrer der Globalbilanz 3 zugrundeliegenden Einwohnerzahl. Die Beiträge bleiben während sechs Jahren unverändert.
+3
+
+Das Inkasso und die Vergütung der Beiträge erfolgen mit der jährlichen Finanzausgleichsleistung, erstmals für das Bezugsjahr 2020.
+
+§ 21 *
+
+…
+
 § 22 *
 
-11
 …
 
 § 23 *
@@ -635,7 +704,8 @@ sechs Jahren voll garantiert. Im siebten Jahr beträgt die Zahlung 50 Prozent de
 Besitzstandbetrages. Ab dem achten Jahr entfällt die Besitzstandzahlung.
 3
 
-Gemeinden, die bis und mit dem 1. Januar 2016 fusionieren, wird die volle Besitzstandwahrung wie folgt gewährt:
+Gemeinden, die bis und mit dem 1. Januar 2016 fusionieren, wird die volle
+Besitzstandwahrung wie folgt gewährt:
 a.
 bei Fusionen bis zum 1. Januar 2013: nach bisherigem Recht,
 b.
@@ -665,6 +735,10 @@ Der Regierungsrat regelt das Nähere.
 
 …
 
+Nr. 610
+
+13
+
 § 24 *
 
 …
@@ -683,50 +757,58 @@ Inkrafttreten
 
 1
 
-17
+Das Gesetz unterliegt der Volksabstimmung.18
 
-Das Gesetz unterliegt der Volksabstimmung. 17
-In der Volksabstimmung vom 2. Juni 2002 wurde das Gesetz über den Finanzausgleich angenom-
-
-12
 2
+
+Der Regierungsrat bestimmt das Inkrafttreten. 19
 
 18
 
-Nr. 610
+19
 
-Der Regierungsrat bestimmt das Inkrafttreten. 18
-
-men (K 2002 1454).
+In der Volksabstimmung vom 2. Juni 2002 wurde das Gesetz über den Finanzausgleich angenommen (K 2002 1454).
 Der Regierungsrat setzte das Finanzausgleichsgesetz am 24. September 2002 auf den 1. Januar
 2003 in Kraft. Mit dem Gesetz wurde auch das Erziehungsgesetz geändert. Den mit dieser Änderung
 in das Erziehungsgesetz eingefügten § 153bis setzte der Regierungsrat auf den 1. Oktober 2002 in
 Kraft (K 2002 2333).
 
-Nr. 610
+14
 
-13
+Nr. 610
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 2
 § 2 Abs. 1
 § 2 Abs. 2
 § 3 Abs. 2
 § 3 Abs. 3
 §4
+§ 4 Abs. 2, c.
+§ 4 Abs. 2, h.
+§ 4 Abs. 5
+§ 4 Abs. 6
 § 5 Abs. 1
 § 5 Abs. 2
 §6
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 3
 § 7 Abs. 3
 § 7 Abs. 4
 § 7 Abs. 5
+§ 7 Abs. 5
 § 9 Abs. 2
+§ 9 Abs. 2, c.
 § 9 Abs. 3
 § 10 Abs. 3, c.
 § 10 Abs. 3, d.
 § 10 Abs. 3, e.
 § 10 Abs. 3, f.
+§ 11 Abs. 1
 § 11 Abs. 1
 Titel 4
 Titel 4.1
@@ -745,36 +827,51 @@ Titel 4.4
 Titel 6
 § 16
 § 17 Abs. 1, a.
+§ 17a
 Titel 7
+§ 18 Abs. 1
 § 18 Abs. 2
+§ 20a
+§ 20b
+§ 20c
 § 21
 § 22
 § 23
 § 23a
 § 24
-§ 25
-§ 26
 
 Beschlussdatum
 05.03.2002
+28.01.2019
 18.06.2012
 07.11.2011
 07.11.2011
 07.11.2011
+07.11.2011
+28.01.2019
+28.01.2019
+28.01.2019
+28.01.2019
+07.11.2011
+07.11.2011
+10.09.2007
+18.02.2019
+18.02.2019
+18.02.2019
+10.09.2007
+18.02.2019
+07.11.2011
+10.09.2007
+18.02.2019
+10.09.2007
+18.02.2019
+10.09.2007
 07.11.2011
 07.11.2011
 07.11.2011
 10.09.2007
-10.09.2007
 07.11.2011
-10.09.2007
-10.09.2007
-10.09.2007
-07.11.2011
-07.11.2011
-07.11.2011
-10.09.2007
-07.11.2011
+18.02.2019
 18.06.2012
 18.06.2012
 18.06.2012
@@ -792,10 +889,13 @@ Beschlussdatum
 18.06.2012
 07.11.2011
 07.11.2011
+28.01.2019
 18.06.2012
+28.01.2019
 18.06.2012
-07.11.2011
-07.11.2011
+28.01.2019
+18.02.2019
+18.02.2019
 07.11.2011
 07.11.2011
 07.11.2011
@@ -804,23 +904,36 @@ Beschlussdatum
 
 Inkrafttreten
 01.01.2003
+01.01.2020
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2013
+01.01.2013
+01.01.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2009
+01.01.2020
+01.01.2013
+01.01.2009
+01.01.2020
+01.01.2009
+01.01.2020
+01.01.2009
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2009
-01.01.2009
 01.01.2013
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2009
+01.01.2020
 01.01.2013
 01.01.2013
 01.01.2013
@@ -838,11 +951,13 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2020
 01.01.2013
+01.01.2020
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2013
 01.01.2013
 01.01.2013
@@ -852,22 +967,34 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 eingefügt
@@ -888,62 +1015,102 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 geändert
 aufgehoben
 aufgehoben
+
+Fundstelle G
+K 2002 549 | G 2002 257
+G 2019-012
+G 2012 307
+G 2012 13
+G 2012 13
+G 2012 13
+G 2012 13
+G 2019-012
+G 2019-012
+G 2019-012
+G 2019-012
+G 2012 13
+G 2012 13
+G 2007 313
+G 2019-017
+G 2019-017
+G 2019-017
+G 2007 313
+G 2019-017
+G 2012 13
+G 2007 313
+G 2019-017
+G 2007 313
+G 2019-017
+G 2007 313
+G 2012 13
+G 2012 13
+G 2012 13
+G 2007 313
+G 2012 13
+G 2019-017
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 307
+G 2012 13
+G 2012 13
+G 2019-012
+G 2012 307
+G 2019-012
+G 2012 307
+G 2019-012
+G 2019-017
+G 2019-017
+G 2012 13
+G 2012 13
+G 2012 13
+G 2012 13
+G 2012 13
+
+Nr. 610
+Element
+§ 25
+§ 26
+
+15
+Beschlussdatum
+07.11.2011
+07.11.2011
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+
+Änderung
 aufgehoben
 aufgehoben
 
 Fundstelle G
-K 2002 549 | G 2002 257
-G 2012 307
-G 2012 13
-G 2012 13
-G 2012 13
-G 2012 13
-G 2012 13
-G 2012 13
-G 2007 313
-G 2007 313
-G 2012 13
-G 2007 313
-G 2007 313
-G 2007 313
-G 2012 13
-G 2012 13
-G 2012 13
-G 2007 313
-G 2012 13
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 307
-G 2012 13
-G 2012 13
-G 2012 307
-G 2012 307
-G 2012 13
-G 2012 13
-G 2012 13
-G 2012 13
-G 2012 13
 G 2012 13
 G 2012 13
 
-14
+16
 
 Nr. 610
 
@@ -994,6 +1161,21 @@ Beschlussdatum
 18.06.2012
 18.06.2012
 18.06.2012
+28.01.2019
+28.01.2019
+28.01.2019
+28.01.2019
+28.01.2019
+28.01.2019
+28.01.2019
+28.01.2019
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
 
 Inkrafttreten
 01.01.2003
@@ -1041,6 +1223,21 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -1088,6 +1285,21 @@ Titel 4.4
 Titel 6
 Titel 7
 § 18 Abs. 2
+§ 1 Abs. 2
+§ 4 Abs. 2, c.
+§ 4 Abs. 2, h.
+§ 4 Abs. 5
+§ 4 Abs. 6
+§ 17a
+§ 18 Abs. 1
+§ 20a
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7 Abs. 5
+§ 9 Abs. 2, c.
+§ 11 Abs. 1
 
 Änderung
 Erstfassung
@@ -1135,6 +1347,21 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 
 Fundstelle G
 K 2002 549 | G 2002 257
@@ -1182,3 +1409,40 @@ G 2012 307
 G 2012 307
 G 2012 307
 G 2012 307
+G 2019-012
+G 2019-012
+G 2019-012
+G 2019-012
+G 2019-012
+G 2019-012
+G 2019-012
+G 2019-012
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
+
+Nr. 610
+Beschlussdatum
+18.02.2019
+18.02.2019
+
+17
+Inkrafttreten
+01.01.2020
+01.01.2020
+
+Element
+§ 20b
+§ 20c
+
+Änderung
+eingefügt
+eingefügt
+
+Fundstelle G
+G 2019-017
+G 2019-017
