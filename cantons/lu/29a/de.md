@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "29a"
 title: "Geoinformationsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/54929/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/54930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10328"
 format: "pdf"
 ---
 
 Nr. 29a
 Geoinformationsverordnung
-vom 13. Februar 2004 (Stand 1. Januar 2017)
+vom 13. Februar 2004 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4, 7 Absatz 2, 9 Absatz 4, 10 Absatz 2, 12 Absatz 4, 16 Absatz 3, 17
@@ -33,22 +33,13 @@ Der Regierungsrat legt den Inhalt des kantonalen Datensatzes fest und erlässt d
 Er beschliesst über kantonale Erweiterungen des Datenmodells der amtlichen Vermessung im Sinn von Artikel 10 der Verordnung über die amtliche Vermessung (VAV) vom
 18. November 19922.
 
-§ 2
-
-Zuständiges Departement
-Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach
-dem Gesetz über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 20033.
-1
-
 1
 2
-3
 
 *
 
 SRL Nr. 29
 SR 211.432.2. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 29. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 2004 54
@@ -56,6 +47,13 @@ G 2004 54
 2
 
 Nr. 29a
+
+§ 2
+
+Zuständiges Departement
+Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach
+dem Gesetz über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 20033.
+1
 
 2
 
@@ -66,7 +64,7 @@ oder Dritte beigezogen werden.
 
 Zuständige Dienststelle
 
-Die Dienststelle Raum und Wirtschaft 4 nimmt die Vermessungsaufsicht im Sinn von
+Die Dienststelle Raum und Wirtschaft4 nimmt die Vermessungsaufsicht im Sinn von
 Artikel 42 VAV und die in § 6 des Geoinformationsgesetzes der zuständigen kantonalen
 Dienststelle übertragenen Aufgaben wahr, soweit in dieser Verordnung nichts anderes
 geregelt ist.
@@ -97,6 +95,19 @@ g.
 pflegt Kontakte zu Dritten, namentlich zu Bund, Kantonen, Gemeinden und Herstellerfirmen von Software.
 1
 
+3
+4
+
+SRL Nr. 29. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in
+den §§ 3–5, 7, 8, 13, 15–17, 20, 23, 25, 29, 33–36, 46, 55 und 56 die Bezeichnung «Dienststelle
+Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und
+Wirtschaft» ersetzt.
+
+Nr. 29a
+
+3
+
 § 5
 
 Aufgaben im Bereich der amtlichen Vermessung
@@ -108,30 +119,18 @@ sorgt für die Umsetzung des Datenmodells der amtlichen Vermessung und schlägt
 Erweiterungen vor,
 c.
 erlässt technische und administrative Weisungen,
-1
-
-4
-
-Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in
-den §§ 3–5, 7, 8, 13, 15–17, 20, 23, 25, 29, 33–36, 46, 55 und 56 die Bezeichnung «Dienststelle
-Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und
-Wirtschaft» ersetzt.
-
-Nr. 29a
 d.
-e.
-f.
-g.
-
-3
-
 leitet und überwacht die Tätigkeiten der Nachführungsgeometerinnen und -geometer,
+e.
 führt die Verifikation (Qualitätsprüfung) durch und sorgt für die Genehmigung
 und Anerkennung,
+f.
 ist für den Unterhalt der kantonalen Lage- und Höhenfixpunkte (LFP2 und HFP2)
 verantwortlich und führt die Übersichtspläne,
+g.
 veranlasst die Sicherung der Datenbestände, die Sicherheit und Versicherung der
 Vermessungswerke.
+1
 
 1.2 Verknüpfung, Abgabe und Bezug von raumbezogenen
 Daten
@@ -164,6 +163,10 @@ und -geometer oder durch die Dienststelle Raum und Wirtschaft abgegeben.
 
 4
 
+Nr. 29a
+
+4
+
 Den kantonalen Behörden, Gemeinden oder Dritten ist es untersagt, von den in ihrem
 Besitz befindlichen Auswertungen und Auszügen von kantonalen raumbezogenen Daten
 (Pläne usw.) Kopien anfertigen zu lassen oder an Drittpersonen abzugeben, sofern keine
@@ -172,10 +175,6 @@ gegen Entrichtung einer besonderen Gebühr zulässig.
 5
 
 Wer Daten abgibt, ist für die Einhaltung der Bestimmungen über den Datenschutz verantwortlich. Im Besonderen zu beachten ist § 9 des Geoinformationsgesetzes.
-
-4
-
-Nr. 29a
 
 § 8
 
@@ -225,6 +224,10 @@ Jede Person hat das Recht, raumbezogene Daten einzusehen oder von den Behörden
 Auskünfte über den Inhalt raumbezogener Daten zu erhalten.
 1
 
+Nr. 29a
+
+5
+
 2
 
 Der Zugang zu raumbezogenen Daten kann eingeschränkt, aufgeschoben oder verweigert werden, insbesondere wenn
@@ -238,10 +241,6 @@ d.
 die Privatsphäre Dritter beeinträchtigt werden könnte.
 3
 Der Zugang zu raumbezogenen Daten kann kantonalen Behörden und Gemeinden verweigert werden, wenn diese nicht glaubhaft machen können, dass sie die Daten zur Erfüllung einer öffentlichen Aufgabe benötigen.
-
-Nr. 29a
-
-5
 
 2 Geografisches Informationssystem
 § 13
@@ -285,6 +284,10 @@ zentral an oder verwaltet sie zentral, wenn sie von mehreren kantonalen Behörde
 Dritten benötigt werden.
 1
 
+6
+
+Nr. 29a
+
 2
 
 Sie kann auch andere raumbezogene Daten anbieten und verwalten, sofern sich eine
@@ -306,13 +309,7 @@ ein.
 Zu diesem Zweck haben sie
 a.
 die vorgeschriebenen Datenmodelle und Schnittstellen zu benutzen,
-
-6
-
-Nr. 29a
-
 b.
-
 die Datenbeschaffung und -verwaltung mit der Dienststelle Raum und Wirtschaft
 abzusprechen und zu koordinieren,
 c.
@@ -350,6 +347,10 @@ die Koordination, den Austausch und die Zugänglichkeit raumbezogener Daten auf 
 Gebiet des Kantons Luzern bezweckt und auf eine wirtschaftliche Nutzung der Geoinformation hinzielt.
 1
 
+Nr. 29a
+
+7
+
 2
 
 Die Rechte und Interessen des Kantons im Verein nimmt das Bau-, Umwelt- und
@@ -362,10 +363,6 @@ Wirtschaftsdepartement wahr.
 
 Organisation der Nachführung
 Der Kanton ist in die im Anhang angeführten Nachführungskreise eingeteilt.
-
-Nr. 29a
-
-7
 
 2
 
@@ -397,6 +394,10 @@ Die Nachführungsgeometerin oder der Nachführungsgeometer führt ein Verzeichni
 über die in Auftrag gegebenen, die gemeldeten und die ausgeführten Änderungen des Inhalts der amtlichen Vermessung (Mutationen). Darin werden insbesondere deren Zeitpunkte und Rechtszustände aufgeführt.
 1
 
+8
+
+Nr. 29a
+
 § 22
 
 Grundbuchliche Erledigung
@@ -410,10 +411,6 @@ Datensatz als rechtsgültig und macht in den Registern und Dateien die endgülti
 Unerledigte Mutationen
 Die Grundbuchverwalterin oder der Grundbuchverwalter informiert die Nachführungsgeometerin oder den Nachführungsgeometer über diejenigen Mutationen, die nicht innert sechs Monaten seit Ablieferung zur grundbuchlichen Behandlung angemeldet werden.
 1
-
-8
-
-Nr. 29a
 
 2
 
@@ -446,6 +443,15 @@ vermuteten Bodenverschiebungen im Sinn von Artikel 660 ff. des Schweizerischen Z
 
 Die Dienststelle sorgt für die Bestandesaufnahme und lässt die entsprechenden Pläne
 erstellen.
+
+5
+
+SR 210
+
+Nr. 29a
+
+9
+
 3
 
 Sie führt eine Planauflage und ein Einspracheverfahren durch und setzt den Perimeter
@@ -463,17 +469,7 @@ Einzelheiten regeln die Dienstverträge.
 
 § 27 *
 
-5
-6
-
 …
-
-SR 210
-Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
-
-Nr. 29a
-
-9
 
 § 28
 
@@ -514,7 +510,16 @@ b.
 die Baubehörden Bewilligungen und die Vollendung von Bauten und Anlagen,
 c.
 die Gebäudeversicherung Luzern7 Änderungen der Gebäudeversicherungsnummern,
+6
+
+Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+
+10
+
+Nr. 29a
+
 d.
+
 die jeweils zuständigen Behörden
 1.
 Änderungen an kulturtechnischen Bauten, Strassen, Wegen und anderen
@@ -527,19 +532,7 @@ Objekten der Bodenbedeckung,
 bauliche Veränderungen an öffentlichen Gewässern,
 e.
 die Werkeigentümerinnen und -eigentümer Veränderungen von Starkstromfreileitungen und von Rohrleitungen im Sinn von Artikel 6 Absatz 2 VAV.
-
-7
-
-Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde
-die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern»
-ersetzt.
-
-10
-
-Nr. 29a
-
 3
-
 Mit der Erteilung der Baubewilligung wird die zuständige Nachführungsgeometerin
 oder der zuständige Nachführungsgeometer mit der Nachführung beauftragt. Die Grundeigentümerinnen und -eigentümer im Zeitpunkt der Ausführung der Nachführungsarbeiten tragen die Kosten dafür. *
 4
@@ -574,6 +567,17 @@ Die kantonalen Behörden erhalten Meldungen bei Veränderungen in ihrem Sachbere
 Die Nachführungsgeometerinnen und -geometer übermitteln dem Grundbuchamt und
 den Gemeinden periodisch die neuen Pläne für das Grundbuch oder den Datensatz mit
 dem aktuellen Zustand.
+
+7
+
+Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde
+die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern»
+ersetzt.
+
+Nr. 29a
+
+11
+
 4
 
 Gleichzeitig mit der Zustellung der Pläne oder des Datensatzes ist Rechnung zu stellen.
@@ -586,10 +590,6 @@ Unterlassen der Meldepflicht
 Werden die Meldungen unterlassen, ordnet die Dienststelle Raum und Wirtschaft die
 notwendigen Massnahmen an. Sie kann nötigenfalls die Ersatzvornahme verfügen.
 1
-
-Nr. 29a
-
-11
 
 § 34
 
@@ -628,6 +628,11 @@ Die Zuschläge sind Beiträge an die übrigen Aufwendungen der amtlichen Vermess
 insbesondere an die Erneuerung, die Erhaltung und die periodische Nachführung. Sie
 werden anlässlich der laufenden Nachführung erhoben und fallen grundsätzlich dem
 Staat zu.
+
+12
+
+Nr. 29a
+
 5
 
 Die Vergütungen gelten die privatrechtlichen Leistungen der Dienststelle Raum und
@@ -646,15 +651,9 @@ Lediglich der Bearbeitungsgebühr unterliegen
 a.
 der gelegentliche Bezug von einzelnen Auszügen in gedruckter Form (höchstens
 Format A3 im Originalmassstab),
-
-12
-
-Nr. 29a
-
 b.
-c.
-
 der Bezug von Auszügen in gedruckter Form durch Gemeinden,
+c.
 der Bezug von Auszügen zu wissenschaftlichen Zwecken und für den Unterricht
 an Schulen,
 d.
@@ -695,17 +694,13 @@ Wer den Bestimmungen in § 10 Absätze 1 und 2 zuwiderhandelt, kann zur Bezahlun
 eines Betrags bis zur dreifachen Höhe der vorenthaltenen Gebühren verpflichtet werden.
 1
 
-2
-
-Soweit diese Verordnung keine spezielle Regelung vorsieht, findet ergänzend der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 8 Anwendung.
-
-8
-
-SRL Nr. 681
-
 Nr. 29a
 
 13
+
+2
+
+Soweit diese Verordnung keine spezielle Regelung vorsieht, findet ergänzend der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 8 Anwendung.
 
 4.2 Gebühren und Zuschläge
 § 40
@@ -755,6 +750,14 @@ Die Ansätze für Datengebühren der amtlichen Vermessung richten sich nach Flä
 Zone und Informationsebene.
 1
 
+8
+
+SRL Nr. 681
+
+14
+
+Nr. 29a
+
 2
 
 Die Datengebühren für Auszüge mit den vollständigen Datensätzen in digitaler Form
@@ -766,13 +769,7 @@ b. * für weitere Bezüge derselben Daten (Abonnement) jährlich 10 Franken inne
 und 40 Rappen ausserhalb der Bauzonen, für Mitglieder der Mitgliedergruppen A
 und B des Vereins Raumdatenpool Kanton Luzern jährlich 5 Franken innerhalb
 und 20 Rappen ausserhalb der Bauzonen.
-
-14
-
-Nr. 29a
-
 3
-
 Die Datengebühren für reduzierte Datensätze in digitaler Form betragen in Prozenten
 der Gebühr nach Absatz 2:
 a.
@@ -817,6 +814,11 @@ beträgt pauschal 20 Prozent der Kosten für die laufende Nachführung. *
 2
 
 Er wird durch die Nachführungsgeometerinnen und -geometer zusammen mit den Entschädigungen für die Kosten der laufenden Nachführung erhoben.
+
+Nr. 29a
+
+15
+
 3
 
 Kein Zuschlag wird erhoben
@@ -827,17 +829,14 @@ für die Rekonstruktion von Grenz- und Vermessungszeichen.
 
 § 44
 1
-2
 
 Bearbeitungsgebühren
 Für die Bearbeitungsgebühren gilt der Tarif im Anhang.
 
+2
+
 Soweit im Anhang keine besonderen Tarife vorgesehen sind, betragen die Gebühren
 pro Stunde 50 bis 200 Franken.
-
-Nr. 29a
-
-15
 
 4.3 Entschädigung der Nachführungsgeometerinnen und
 -geometer
@@ -882,6 +881,10 @@ Anwendungsfaktor
 Die Einheitspreise gemäss der HO33 werden mittels Festlegung eines Anwendungsfaktors an die Teuerung und die Entwicklung der Gemeinkosten angepasst.
 1
 
+16
+
+Nr. 29a
+
 2
 
 Das Bau-, Umwelt und Wirtschaftsdepartement bestimmt den Anwendungsfaktor. Es
@@ -896,10 +899,6 @@ Rabatte
 Auf den Einheitspreisen nach der HO33 ist ein Rabatt von mindestens 5 Prozent zu
 gewähren.
 1
-
-16
-
-Nr. 29a
 
 § 49
 
@@ -940,6 +939,10 @@ Für das Erteilen von Auskünften kann nach dem tatsächlichen Aufwand Rechnung 
 Weitere Auslagen
 Weitere Auslagen (Porto, Telefon usw.) sind gesondert zu vergüten.
 
+Nr. 29a
+
+17
+
 4.4 Rechnungstellung und Gebührenbezug *
 § 55 *
 
@@ -952,10 +955,6 @@ und 4 Rechnung.
 2
 
 Sie rechnen mit der Dienststelle Raum und Wirtschaft halbjährlich über ihre Tätigkeiten ab.
-
-Nr. 29a
-
-17
 
 § 56
 
@@ -989,6 +988,14 @@ Die Verteilung der Kosten auf die Beteiligten erfolgt nach Fläche und Anzahl de
 Soweit diese Verordnung keine spezielle Regelung enthält, findet die Verordnung über
 Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 19699 Anwendung.
 
+9
+
+SRL Nr. 732
+
+18
+
+Nr. 29a
+
 5 Übergangs- und Schlussbestimmungen
 § 58
 
@@ -996,48 +1003,31 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 Verordnung über den Einsatz von geographischen Informationssystemen in der
-kantonalen Verwaltung (GIS-Verordnung) vom 5. September 1995 10,
+kantonalen Verwaltung (GIS-Verordnung) vom 5. September 199510,
 b.
 Verordnung über die Gebühr für die Benützung der Grundbuchvermessungswerke
 vom 16. August 198811,
 c.
 Verordnung über die Gebühren für den Bezug von Auszügen und Auswertungen
 der amtlichen Vermessung vom 6. Dezember 199412,
-1
-
-9
-10
-11
-12
-
-SRL Nr. 732
-G 1995 378 (SRL Nr. 39a)
-G 1988 142 (SRL Nr. 229)
-G 1994 473 (SRL Nr. 229a)
-
-18
-
-Nr. 29a
-
 d.
-
 Verordnung betreffend die Anmerkung von Vermessungszeichen für die Grundbuchvermessungen in den Grundbüchern (Kaufsprotokollen) der Gemeinde- und
 Hypothekarkanzleien vom 6. Mai 192513,
+e.
 Beschluss über die Versicherung der Grundbuchvermessungswerke sowie die Erstellung von Mikrofilmen über die Akten der Grundbuchvermessung vom 23. Dezember 196314,
+f.
 Verordnung über die Einführungspläne vom 5. Januar 196815,
+g.
 Reglement über die Nachführung der Grundbuchvermessung im Kanton Luzern
 vom 12. Juni 195816,
-Regulativ für den Kantonsgeometer vom 21. Dezember 191117,
+h.
+Regulativ für den Kantonsgeometer vom 21. Dezember 1911 17,
+i.
 Regulativ für die Vermessungskommissionen der Grundbuchvermessung vom
 26. Oktober 193318,
-Verordnung über die Honorarordnung für die Nachführung der amtlichen Vermessung vom 16. Februar 200119.
-
-e.
-f.
-g.
-h.
-i.
 j.
+Verordnung über die Honorarordnung für die Nachführung der amtlichen Vermessung vom 16. Februar 200119.
+1
 
 § 59
 
@@ -1049,19 +1039,9 @@ j.
 
 1
 
-... *
-
-2
-
-Solange keine Online-Verbindungen zwischen den Grundbuchämtern, den Gemeinden
-und den Nachführungsgeometerinnen und -geometern bestehen, führen diese die Handänderungen nach und stellen dem Kanton dafür Rechnung nach den Ansätzen der HO33.
-3
-
-... *
-
-§ 61
-1
-
+10
+11
+12
 13
 14
 15
@@ -1071,9 +1051,11 @@ und den Nachführungsgeometerinnen und -geometern bestehen, führen diese die Ha
 19
 20
 
-Inkrafttreten
-Die Verordnung tritt am 1. April 2004 in Kraft. Sie ist zu veröffentlichen.
+... *
 
+G 1995 378 (SRL Nr. 39a)
+G 1988 142 (SRL Nr. 229)
+G 1994 473 (SRL Nr. 229a)
 V X 168 (SRL Nr. 241)
 V XVI 770 (SRL Nr. 242)
 V XVII 441 (SRL Nr. 243)
@@ -1085,8 +1067,25 @@ Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Besti
 betreffend Fremdänderungen aus dem Erlass entfernt.
 
 Nr. 29a
+2
 
 19
+
+Solange keine Online-Verbindungen zwischen den Grundbuchämtern, den Gemeinden
+und den Nachführungsgeometerinnen und -geometern bestehen, führen diese die Handänderungen nach und stellen dem Kanton dafür Rechnung nach den Ansätzen der HO33.
+3
+
+... *
+
+§ 61
+1
+
+Inkrafttreten
+Die Verordnung tritt am 1. April 2004 in Kraft. Sie ist zu veröffentlichen.
+
+20
+
+Nr. 29a
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1109,6 +1108,7 @@ Titel 4.4
 § 60 Abs. 1
 § 60 Abs. 3
 Anhang 1
+Anhang 1
 
 Beschlussdatum
 13.02.2004
@@ -1130,6 +1130,7 @@ Beschlussdatum
 28.09.2010
 28.09.2010
 04.12.2012
+20.08.2019
 
 Inkrafttreten
 01.04.2004
@@ -1151,6 +1152,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2013
+01.01.2020
 
 Änderung
 Erstfassung
@@ -1171,6 +1173,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -1193,10 +1196,11 @@ G 2010 232
 G 2010 232
 G 2010 232
 G 2012 349
-
-20
+G 2019-036
 
 Nr. 29a
+
+21
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1219,6 +1223,7 @@ Beschlussdatum
 28.09.2010
 04.12.2012
 06.12.2016
+20.08.2019
 
 Inkrafttreten
 01.04.2004
@@ -1240,6 +1245,7 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.01.2017
+01.01.2020
 
 Element
 Erlass
@@ -1261,6 +1267,7 @@ Titel 4.4
 § 60 Abs. 3
 Anhang 1
 § 43 Abs. 1
+Anhang 1
 
 Änderung
 Erstfassung
@@ -1282,6 +1289,7 @@ aufgehoben
 aufgehoben
 Inhalt geändert
 geändert
+Inhalt geändert
 
 Fundstelle G
 G 2004 54
@@ -1303,12 +1311,13 @@ G 2010 232
 G 2010 232
 G 2012 349
 G 2016-60
+G 2019-036
 
 Nr. 29a-A1
 
 1
 Anhang 1
-(Stand 01.01.2013)
+(Stand 01.01.2020)
 
 I. Nachführungskreise
 Der Kanton ist in die folgenden Nachführungskreise eingeteilt:
@@ -1322,9 +1331,8 @@ c. Nachführungskreis Nord, bestehend aus den Gemeinden Beromünster, Büron,
 Buttisholz, Eich, Geuensee, Grosswangen, Hildisrieden, Knutwil, Mauensee, Neuenkirch, Nottwil, Oberkirch, Rickenbach, Schenkon, Schlierbach, Sempach, Sursee,
 Triengen,
 d. Nachführungskreis West, bestehend aus den Gemeinden Alberswil, Altbüron,
-Altishofen, Dagmersellen, Ebersecken, Egolzwil, Ettiswil, Fischbach, Gettnau,
-Grossdietwil, Hergiswil, Luthern, Menznau, Nebikon, Pfaffnau, Reiden, Roggliswil,
-Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell,
+Altishofen, Dagmersellen, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil,
+Hergiswil, Luthern, Menznau, Nebikon, Pfaffnau, Reiden, Roggliswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell,
 e. Nachführungskreis Süd, bestehend aus den Gemeinden Doppleschwand, Entlebuch,
 Escholzmatt-Marbach, Flühli, Hasle, Malters, Romoos, Ruswil, Schüpfheim,
 Schwarzenberg, Werthenstein, Wolhusen.
