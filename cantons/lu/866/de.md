@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/58310/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/58313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11023"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über die Verbilligung von Prämien der
 Krankenversicherung
 (Prämienverbilligungsgesetz)
-vom 24. Januar 1995 (Stand 1. Januar 2019)
+vom 24. Januar 1995 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994 1,
@@ -117,8 +117,6 @@ a.
 die Bevölkerung angemessen zu informieren und allgemeine Auskünfte im Einzelfall zu erteilen,
 b. * bei der Kontrolle des bundesrechtlichen Versicherungsobligatoriums mitzuwirken,
 c. * …
-d.
-weitere Aufgaben nach Weisung der Ausgleichskasse zu erfüllen.
 2
 3
 
@@ -126,10 +124,12 @@ SRL Nr. 880
 SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 866
-3
 
 3
 
+d.
+weitere Aufgaben nach Weisung der Ausgleichskasse zu erfüllen.
+3
 …*
 
 2 Prämienverbilligung und obligatorische
@@ -299,13 +299,13 @@ sinngemäss anwendbar.
 § 10
 
 Finanzierung
-Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes und durch die Beiträge des Kantons finanziert. Die Beiträge des Kantons
-werden zu 50 Prozent von den Gemeinden getragen. *
+Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes, des Kantons und der Gemeinden finanziert. Die Beiträge an Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe gemäss § 8 Absatz 3 tragen vollumfänglich die Gemeinden. Die Beiträge an die übrigen Anspruchsberechtigten werden
+nach Abzug des Beitrages des Bundes je hälftig vom Kanton und den Gemeinden getragen. *
 1
 
 2
 
-Das Gesundheits- und Sozialdepartement 7 macht die Bundesbeiträge geltend.
+Das Gesundheits- und Sozialdepartement7 macht die Bundesbeiträge geltend.
 
 3
 
@@ -317,7 +317,7 @@ Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzer
 
 Grundsatz
 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren bei Gesuchen
-um Prämienverbilligung nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 8.
+um Prämienverbilligung nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 20008.
 1
 
 § 11
@@ -617,6 +617,7 @@ Erlass
 § 8a Abs. 2
 § 9 Abs. 2
 § 10 Abs. 1
+§ 10 Abs. 1
 § 10 Abs. 3
 § 10 Abs. 3
 § 10a
@@ -677,6 +678,7 @@ Beschlussdatum
 28.01.2013
 10.09.2018
 10.09.2007
+18.02.2019
 16.09.1996
 10.09.2018
 28.01.2013
@@ -737,6 +739,7 @@ Inkrafttreten
 01.07.2013
 01.01.2019
 01.01.2008
+01.01.2020
 01.01.1997
 01.01.2019
 01.07.2013
@@ -795,6 +798,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -857,6 +861,7 @@ G 2006 201
 G 2013 149
 G 2018-066
 G 2007 342
+G 2019-017
 G 1996 267
 G 2018-066
 G 2013 149
@@ -956,6 +961,7 @@ Beschlussdatum
 10.09.2018
 10.09.2018
 10.09.2018
+18.02.2019
 
 Inkrafttreten
 01.04.1995
@@ -1016,6 +1022,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 
 Element
 Erlass
@@ -1076,6 +1083,7 @@ Erlass
 § 20 Abs. 5
 § 21 Abs. 1
 § 21 Abs. 2
+§ 10 Abs. 1
 
 Änderung
 Erstfassung
@@ -1120,6 +1128,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1196,3 +1205,8 @@ G 2018-066
 G 2018-066
 G 2018-066
 G 2018-066
+G 2019-017
+
+Nr. 866
+
+13
