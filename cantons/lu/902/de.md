@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "902"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/902/versions/3381/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/902/versions/3506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10878"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonales Landwirtschaftsgesetz
 
 (KLwG)
 
-vom 12.09.1995 (Stand 01.01.2019)
+vom 12.09.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -417,7 +417,7 @@ beschliesst:
 
 ###### § 63a \* Öko-Qualitätsbeiträge
 
-<sup>1</sup> Die Standortgemeinden tragen die nach Abzug der Finanzhilfen des Bundes verbleibenden Restkosten für die Öko-Qualitätsbeiträge, die nach der Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft vom 4. April 2001[^15] an die Bewirtschafterinnen und die Bewirtschafter ausgerichtet werden.
+<sup>1</sup> … \*
 
 ###### § 64 Förderung der Erhaltung von Erbgut
 
@@ -582,7 +582,7 @@ beschliesst:
 
 ###### § 93 Normalarbeitsvertrag
 
-<sup>1</sup> Der Regierungsrat erlässt gemäss Artikel 359 des schweizerischen Obligationenrechts (OR)[^16] einen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis.
+<sup>1</sup> Der Regierungsrat erlässt gemäss Artikel 359 des schweizerischen Obligationenrechts (OR)[^15] einen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis.
 
 <sup>2</sup> Der Normalarbeitsvertrag gilt auch für landwirtschaftliche Lehrverhältnisse, soweit er für die Lehrlinge im Vergleich zum Lehrvertrag günstiger ist.
 
@@ -592,9 +592,9 @@ beschliesst:
 
 ###### § 94 \* Rechtsmittel
 
-<sup>1</sup> Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^17] angefochten werden.
+<sup>1</sup> Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^16] angefochten werden.
 
-<sup>2</sup> Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes[^18], des Strassengesetzes[^19], des Weggesetzes[^20] oder des Wasserbaugesetzes[^21] anfechtbar.
+<sup>2</sup> Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes[^17], des Strassengesetzes[^18], des Weggesetzes[^19] oder des Wasserbaugesetzes[^20] anfechtbar.
 
 <sup>3</sup> Verfügungen im Verfahren für landwirtschaftliche Güterzusammenlegungen sind nach den massgebenden Vorschriften des Planungs- und Baugesetzes anfechtbar, soweit für dieses Verfahren die §§ 86–101 des Planungs- und Baugesetzes Anwendung finden.
 
@@ -616,18 +616,18 @@ beschliesst:
 
 <sup>2</sup> Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz nicht widersprechen.
 
-###### § 97 Änderung von Erlassen[^22]
+###### § 97 Änderung von Erlassen[^21]
 
 ###### § 98 Aufhebung von Gesetzen
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Gesetz über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Hang- und Steillagen vom 30. November 1981[^23],
-- b. Gesetz über die Unterstützung der Bodenverbesserungen vom 14. Mai 1957[^24],
-- c. Gesetz betreffend Güterzusammenlegungen und Siedelungen vom 14. Juli 1930[^25],
-- d. Gesetz über die Förderung der Tierzucht vom 27. Juni 1961[^26],
-- e. Gesetz über die Viehversicherung vom 15. Mai 1946[^27],
-- f. Gesetz über den Schutz von Pflanzen vor gemeingefährlichen Krankheiten vom 5. Dezember 1989[^28].
+- a. Gesetz über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Hang- und Steillagen vom 30. November 1981[^22],
+- b. Gesetz über die Unterstützung der Bodenverbesserungen vom 14. Mai 1957[^23],
+- c. Gesetz betreffend Güterzusammenlegungen und Siedelungen vom 14. Juli 1930[^24],
+- d. Gesetz über die Förderung der Tierzucht vom 27. Juni 1961[^25],
+- e. Gesetz über die Viehversicherung vom 15. Mai 1946[^26],
+- f. Gesetz über den Schutz von Pflanzen vor gemeingefährlichen Krankheiten vom 5. Dezember 1989[^27].
 
 ###### § 99 Hängige Verfahren
 
@@ -635,11 +635,11 @@ beschliesst:
 
 ###### § 99a \* Übergangsbestimmung Steillagen
 
-<sup>1</sup> Wer bisher jährliche Bewirtschaftungsbeiträge für die landwirtschaftliche Nutzung von Steillagen bezogen hat, ist bis zum 1. Juli 2001 im Hinblick auf Pflegevereinbarungen nach dem Gesetz über den Natur- und Landschaftsschutz[^29] prioritär zu berücksichtigen.
+<sup>1</sup> Wer bisher jährliche Bewirtschaftungsbeiträge für die landwirtschaftliche Nutzung von Steillagen bezogen hat, ist bis zum 1. Juli 2001 im Hinblick auf Pflegevereinbarungen nach dem Gesetz über den Natur- und Landschaftsschutz[^28] prioritär zu berücksichtigen.
 
 ###### § 100 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum[^30].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum[^29].
 
 K 1995 2576 | G 1995 421
 
@@ -702,6 +702,7 @@ K 1995 2576 | G 1995 421
 | § 59 Abs. 1, b. | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 61 | 19.01.2004 | 01.04.2004 | geändert | G 2004 150 |
 | § 63a | 14.06.2004 | 01.01.2005 | eingefügt | G 2004 371 |
+| § 63a Abs. 1 | 18.02.2019 | 01.01.2020 | aufgehoben | G 2019-017 |
 | § 66 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 68 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 69 | 19.01.2004 | 01.04.2004 | aufgehoben | G 2004 150 |
@@ -796,6 +797,7 @@ K 1995 2576 | G 1995 421
 | 22.10.2018 | 01.01.2019 | § 58 Abs. 1, a. | eingefügt | G 2018-102 |
 | 22.10.2018 | 01.01.2019 | § 58 Abs. 1, b. | eingefügt | G 2018-102 |
 | 22.10.2018 | 01.01.2019 | § 58 Abs. 1, c. | eingefügt | G 2018-102 |
+| 18.02.2019 | 01.01.2020 | § 63a Abs. 1 | aufgehoben | G 2019-017 |
 
 [^1]: GR 1994 1228
 [^2]: SRL Nr. 38
@@ -811,19 +813,18 @@ K 1995 2576 | G 1995 421
 [^12]: Vom Bund genehmigt am 23. Juni 1997.
 [^13]: SR 221.213.2
 [^14]: Vom Bund genehmigt am 23. Juni 1997.
-[^15]: SR 910.14
-[^16]: SR 220
-[^17]: SRL Nr. 40
-[^18]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^19]: SRL Nr. 755
-[^20]: SRL Nr. 758a
-[^21]: SRL Nr. 760
-[^22]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^23]: G 1982 57 (SRL Nr. 914)
-[^24]: G XV 212 (SRL Nr. 920)
-[^25]: G XI 227 (SRL Nr. 922)
-[^26]: G XVI 160 (SRL Nr. 923)
-[^27]: G XIII 236 (SRL Nr. 938)
-[^28]: G 1990 340 (SRL Nr. 941)
-[^29]: SRL Nr. 709a
-[^30]: Die Referendumsfrist lief am 17. November 1995 unbenützt ab (K 1995 3328).
+[^15]: SR 220
+[^16]: SRL Nr. 40
+[^17]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^18]: SRL Nr. 755
+[^19]: SRL Nr. 758a
+[^20]: SRL Nr. 760
+[^21]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^22]: G 1982 57 (SRL Nr. 914)
+[^23]: G XV 212 (SRL Nr. 920)
+[^24]: G XI 227 (SRL Nr. 922)
+[^25]: G XVI 160 (SRL Nr. 923)
+[^26]: G XIII 236 (SRL Nr. 938)
+[^27]: G 1990 340 (SRL Nr. 941)
+[^28]: SRL Nr. 709a
+[^29]: Die Referendumsfrist lief am 17. November 1995 unbenützt ab (K 1995 3328).
