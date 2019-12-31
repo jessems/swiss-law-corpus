@@ -3,1673 +3,943 @@ jurisdiction: "VS"
 number: "400.2"
 title: "Gesetz über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/99818/de"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.2/versions/2605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19507"
-format: "pdf"
+format: "lexwork"
 ---
 
 400.2
 
-Gesetz
-über das Personal der obligatorischen
-Schulzeit und der allgemeinen Mittelschule
-und Berufsfachschule
+Gesetz<br>über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule
+
 (GPOS)
-vom 14.09.2011 (Stand 01.12.2016)
+
+vom 14.09.2011 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der
-Kantonsverfassung;
+
+eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der Kantonsverfassung;
+
 eingesehen das Gesetz über das Personal des Staates Wallis vom 19. November 2010;
-eingesehen die Artikel 1 bis 4 des Weiterbildungsgesetzes vom 2. Februar
-2001;
+
+eingesehen die Artikel 1 bis 4 des Weiterbildungsgesetzes vom 2. Februar 2001;
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1 Allgemeines
-Art. 1
+# 1 Allgemeines
 
-Ziel und Zweck
+###### Art. 1 Ziel und Zweck
 
-Das vorliegende Gesetz regelt die Dienstverhältnisse - nach öffentlichem
-Recht - der Lehrpersonen, der Schuldirektoren und Rektoren (nachstehend: Schuldirektoren), der Inhaber anderer hierarchischer Funktionen und
-der Inspektoren der obligatorischen Schulzeit (inkl. Kindergarten) und der
-allgemeinen Mittelschule und Berufsfachschule (nachfolgend: Personal).
-Vorbehalten bleiben:
-1
+<sup>1</sup> Das vorliegende Gesetz regelt die Dienstverhältnisse - nach öffentlichem Recht - der Lehrpersonen, der Schuldirektoren und Rektoren (nachstehend: Schuldirektoren), der Inhaber anderer hierarchischer Funktionen und der Inspektoren der obligatorischen Schulzeit (inkl. Kindergarten) und der allgemeinen Mittelschule und Berufsfachschule (nachfolgend: Personal). Vorbehalten bleiben:
 
-a)
-b)
-c)
+- a) die subsidiäre Anwendung des Gesetzes über das Personal des Staates Wallis;
+- b) das interkantonale Recht;
+- c) das Bundesrecht, das dem kantonalen Recht vorgeht;
+- d) Kompetenzen, die mit dem vorliegenden Gesetz den kommunalen oder interkommunalen Behörden zugeordnet werden.
 
-die subsidiäre Anwendung des Gesetzes über das Personal des Staates Wallis;
-das interkantonale Recht;
-das Bundesrecht, das dem kantonalen Recht vorgeht;
+<sup>2</sup> Es legt die Anstellungs-, Arbeits- und Entlassungsbedingungen dieses Personals sowie dessen Rechte und Pflichten fest und bestimmt die Anstellungsbehörden.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 2 Personalpolitik
 
-1
+<sup>1</sup> Der Staatsrat definiert unter besonderer Berücksichtigung des Unterrichtswesens die Personalpolitik, basierend auf derjenigen des Staates.
 
-400.2
-d)
+###### Art. 3 Geltungsbereich
 
-Kompetenzen, die mit dem vorliegenden Gesetz den kommunalen
-oder interkommunalen Behörden zugeordnet werden.
+<sup>1</sup> Das vorliegende Gesetz bezieht sich auf das Personal:
 
-Es legt die Anstellungs-, Arbeits- und Entlassungsbedingungen dieses
-Personals sowie dessen Rechte und Pflichten fest und bestimmt die Anstellungsbehörden.
-2
+- a) der Kindergarten- und Primarstufe;
+- b) der Sekundarstufe I;
+- c) des Sonderschulwesens der obligatorischen Schule;
+- d) der allgemeinen Mittelschule;
+- e) der Berufsfachschulen sowie auf die Personen, die in diesen Schulen im pädagogischen Bereich tätig sind;
+- f) der Privatschulen, die vom Staat anerkannt werden und durch eine Vereinbarung an ihn gebunden sind.
 
-Art. 2
+<sup>2</sup> Das Statut des Personals der vom Staat anerkannten und subventionierten Sonderschulen und privaten Erziehungseinrichtungen wird analog festgelegt. \*
 
-Personalpolitik
+###### Art. 4 Fachberater
 
-Der Staatsrat definiert unter besonderer Berücksichtigung des Unterrichtswesens die Personalpolitik, basierend auf derjenigen des Staates.
-1
+<sup>1</sup> Die Fachberater sind in der Regel Lehrpersonen, die vom Departement (nachstehend: Departement) je nach Bedarf Teilzeit und/oder für eine befristete Dauer angestellt werden, um besondere Aufgaben oder pädagogische Aufträge wahrzunehmen. Die pädagogischen Aufträge der Fachberater werden in einem Pflichtenheft und in einem Aktionsplan beschrieben.
 
-Art. 3
-1
+###### Art. 5 Lehrpersonen - Zusammensetzung
 
-Geltungsbereich
+<sup>1</sup> Zu den Lehrpersonen gehören:
 
-Das vorliegende Gesetz bezieht sich auf das Personal:
+- a) Lehrpersonen mit anerkannten Diplomen für die jeweilige Schulstufe;
+- b) schulische Heilpädagogen für die Schulen der obligatorischen Schulzeit;
+- c) Lehrpersonen für Spezialfächer.
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>2</sup> Die Verordnung regelt die für den Unterricht in den Spezialfächern verlangten Diplome.
 
-der Kindergarten- und Primarstufe;
-der Sekundarstufe I;
-des Sonderschulwesens der obligatorischen Schule;
-der allgemeinen Mittelschule;
-der Berufsfachschulen sowie auf die Personen, die in diesen Schulen
-im pädagogischen Bereich tätig sind;
-der Privatschulen, die vom Staat anerkannt werden und durch eine
-Vereinbarung an ihn gebunden sind.
+###### Art. 6 Schuldirektoren - Obligatorische Schulzeit
 
-Das Statut des Personals der vom Staat anerkannten und subventionierten Sonderschulen und privaten Erziehungseinrichtungen wird analog festgelegt. *
-2
+<sup>1</sup> Die Leitung einer Schule oder zusammengeschlossener Schulen der obligatorischen Schulzeit wird einem Schuldirektor übertragen, dem die Verantwortung obliegt. Für den spezifischen pädagogischen Bereich untersteht der Schuldirektor dem Departement, vertreten durch den Schulinspektor.
 
-Art. 4
+<sup>2</sup> Die kommunale oder interkommunale Behörde definiert in Absprache mit dem Departement periodisch die Aufgaben, mit denen sie den Schuldirektor betrauen will, namentlich die Organisation des Schulunterrichts, die Zusammenarbeit mit den Eltern, die Organisation des Studiums, das Sicherstellen der Logistik sowie die Instandhaltung der Ausstattung und der Gebäude. In diesen Bereichen untersteht der Schuldirektor der kommunalen oder interkommunalen Behörde.
 
-Fachberater
+<sup>3</sup> Die Kompetenzen der Schuldirektoren werden in der Verordnung geregelt.
 
-Die Fachberater sind in der Regel Lehrpersonen, die vom Departement
-(nachstehend: Departement) je nach Bedarf Teilzeit und/oder für eine befristete Dauer angestellt werden, um besondere Aufgaben oder pädagogische Aufträge wahrzunehmen. Die pädagogischen Aufträge der Fachberater werden in einem Pflichtenheft und in einem Aktionsplan beschrieben.
-1
+###### Art. 7 Schuldirektoren - Allgemeine Mittelschulen und Berufsfachschulen
 
-Art. 5
-1
+<sup>1</sup> Die Schuldirektoren der allgemeinen Mittelschulen und Berufsfachschulen tragen die allgemeine Verantwortung für die Schule und sind direkt dem Departement unterstellt.
 
-Zu den Lehrpersonen gehören:
+<sup>2</sup> Ihre Kompetenzen werden in der Verordnung geregelt.
 
-a)
+###### Art. 8 Pädagogische Berater
 
-2
+<sup>1</sup> Die pädagogischen Berater des Sonderschulwesens unterstehen im Bereich der Planung der Betreuung von Kindern und Jugendlichen mit besonderen Bedürfnissen im vorschulpflichtigen, schulpflichtigen und postobligatorischen Alter dem Amt für Sonderschulwesen.
 
-Lehrpersonen - Zusammensetzung
+###### Art. 9 Inspektoren - Obligatorische Schulzeit
 
-Lehrpersonen mit anerkannten Diplomen für die jeweilige Schulstufe;
+<sup>1</sup> Die vom Staatsrat ernannten Schulinspektoren übernehmen im Auftrag des Departements die pädagogische Verantwortung einer Schulregion gemäss einem spezifischen Pflichtenheft.
 
-400.2
-b)
-c)
+<sup>2</sup> Ihnen können andere Aufträge zugewiesen werden.
 
-schulische Heilpädagogen für die Schulen der obligatorischen Schulzeit;
-Lehrpersonen für Spezialfächer.
+###### Art. 10 Inspektoren - Allgemeine Mittel- und Berufsfachschulen
 
-Die Verordnung regelt die für den Unterricht in den Spezialfächern verlangten Diplome.
-2
+<sup>1</sup> Der Staatsrat kann Inspektoren anstellen, deren Aufträge in einem vom Departement definierten Pflichtenheft festgelegt sind.
 
-Art. 6
+###### Art. 11 Ausschreibung
 
-Schuldirektoren - Obligatorische Schulzeit
+<sup>1</sup> Jede freie Stelle an einer Schule, Lehranstalt, muss mindestens im Amtsblatt ausgeschrieben werden.
 
-Die Leitung einer Schule oder zusammengeschlossener Schulen der obligatorischen Schulzeit wird einem Schuldirektor übertragen, dem die Verantwortung obliegt. Für den spezifischen pädagogischen Bereich untersteht
-der Schuldirektor dem Departement, vertreten durch den Schulinspektor.
-1
+###### Art. 12 Anstellungsbedingungen
 
-Die kommunale oder interkommunale Behörde definiert in Absprache mit
-dem Departement periodisch die Aufgaben, mit denen sie den Schuldirektor
-betrauen will, namentlich die Organisation des Schulunterrichts, die Zusammenarbeit mit den Eltern, die Organisation des Studiums, das Sicherstellen
-der Logistik sowie die Instandhaltung der Ausstattung und der Gebäude. In
-diesen Bereichen untersteht der Schuldirektor der kommunalen oder interkommunalen Behörde.
-2
+<sup>1</sup> Für eine Anstellung auf bestimmte oder unbestimmte Zeit an einer Schule, Lehranstalt oder Sonderschule, die dem vorliegenden Gesetz unterstellt ist, muss die interessierte Person: \*
 
-3
+- a) im Besitz der Diplome oder Titel gemäss den geltenden Bestimmungen sein;
+- b) über die für die Stelle erforderlichen menschlichen und beruflichen Qualitäten, Fähigkeiten und die entsprechende Motivation verfügen;
+- c) teamfähig sein;
+- d) die für die Ausübung der Funktion notwendige psychische und physische Gesundheit besitzen;
+- e) handlungsfähig sein;
+- f) frei von jeglicher mit der Ausübung der Funktion unvereinbaren strafrechtlichen Verurteilung sein; der Bewerbung ist ein Auszug aus dem Strafregister beizulegen.
 
-Die Kompetenzen der Schuldirektoren werden in der Verordnung geregelt.
+<sup>1<sup>bis</sup></sup> Die Anstellungsbehörde kann eine ergänzende psychologische Untersuchung oder eine Sicherheitskontrolle verlangen. \*
 
-Art. 7
+<sup>2</sup> Bei Lehrermangel kann die Anstellungsbehörde zeitweise von Buchstabe a des vorliegenden Artikels abweichen. In diesem Fall wird die entsprechende Lehrperson als Stellvertretung für die maximale Dauer eines Verwaltungsjahres angestellt. Die Stelle muss für das folgende Schuljahr neu ausgeschrieben werden.
 
-Schuldirektoren - Allgemeine Mittelschulen und Berufsfachschulen
+<sup>3</sup> Schuldirektoren, Inhaber einer hierarchischen Funktion und Inspek-toren müssen die Bedingungen von Absatz 1 des vorliegenden Artikels erfüllen, praktische Unterrichtserfahrung vorweisen und eine vom Departement anerkannte spezifische Ausbildung absolviert haben. Falls erforderlich, verpflichten sie sich, eine solche Ausbildung zu den vom Departement vorgegebenen Bedingungen und innerhalb der festgesetzten Frist zu besuchen.
 
-Die Schuldirektoren der allgemeinen Mittelschulen und Berufsfachschulen
-tragen die allgemeine Verantwortung für die Schule und sind direkt dem
-Departement unterstellt.
-1
+<sup>4</sup> Der Dienstchef, beziehungsweise die Anstellungsbehörde, kann nach der Anstellung vom Mitglied des durch dieses Gesetz geregelten Personals jederzeit den Nachweis verlangen, dass es die in diesem Artikel aufgeführten Bedingungen für die Ausübung seiner Funktion immer noch erfüllt. \*
 
-2
+###### Art. 13 Anstellungs- und Kündigungsbehörde für die Lehrpersonen der obligatorischen Schulzeit
 
-Ihre Kompetenzen werden in der Verordnung geregelt.
+<sup>1</sup> Lehrpersonen der obligatorischen Schulzeit werden auf Vorschlag der kommunalen oder interkommunalen Behörden durch den Staatsrat angestellt beziehungsweise entlassen. Dieser kann diese Kompetenz auf dem Verordnungsweg dem Departementsvorsteher übertragen.
 
-Art. 8
+<sup>2</sup> Lehrpersonen mit einem besonderen pädagogischen Auftrag (Fachberater, Mandatsträger) werden auf Vorschlag der betroffenen Dienststellen durch das Departement angestellt.
 
-Pädagogische Berater
+###### Art. 14 Anstellungsbehörde für die Lehrpersonen der allgemeinen Mittelschulen und Berufsfachschulen
 
-Die pädagogischen Berater des Sonderschulwesens unterstehen im Bereich der Planung der Betreuung von Kindern und Jugendlichen mit besonderen Bedürfnissen im vorschulpflichtigen, schulpflichtigen und postobligatorischen Alter dem Amt für Sonderschulwesen.
-1
+<sup>1</sup> Lehrpersonen der allgemeinen Mittelschulen und der Berufsfachschulen werden vom Staatsrat angestellt. Der Staatsrat kann diese Kompetenz auf dem Verordnungsweg dem Departementsvorsteher übertragen. Vorbehalten bleiben die Sonderfälle des vorliegenden Gesetzes.
 
-3
+<sup>2</sup> Für die Anstellung der Lehrperson gibt der Schuldirektor seine Vormeinung ab.
 
-400.2
-Art. 9
+# 2 Erforderliche Titel
 
-Inspektoren - Obligatorische Schulzeit
+###### Art. 15 Kindergarten- und Primarstufe
 
-Die vom Staatsrat ernannten Schulinspektoren übernehmen im Auftrag
-des Departements die pädagogische Verantwortung einer Schulregion gemäss einem spezifischen Pflichtenheft.
-1
+<sup>1</sup> Die Lehrpersonen der Kindergarten- und Primarstufe müssen im Besitz eines der folgenden Titel sein:
 
-2
+- a) pädagogisches Reifezeugnis - Lehrpatent und Fähigkeitszeugnis;
+- b) Lehrdiplom für die Vorschulstufe und die Primarstufe, das vom Departement verliehen wird;
+- c) anderes Lehrdiplom für die Vorschulstufe und die Primarstufe, das den interkantonalen Normen der EDK entspricht und/oder vom Departement anerkannt wird.
 
-Ihnen können andere Aufträge zugewiesen werden.
+###### Art. 16 Sekundarstufe I
 
-Art. 10
+<sup>1</sup> Die Lehrpersonen der Sekundarstufe I müssen im Besitz einer Unterrichtsberechtigung sein, die den interkantonalen Normen (EDK-Normen) entspricht und/oder vom Departement anerkannt wird.
 
-Inspektoren - Allgemeine Mittel- und Berufsfachschulen
+<sup>2</sup> Als solche werden Titel anerkannt, die Folgendes einschliessen:
 
-Der Staatsrat kann Inspektoren anstellen, deren Aufträge in einem vom
-Departement definierten Pflichtenheft festgelegt sind.
-1
+- a) ein zertifizierter universitärer Bachelor oder eine polytechnische Ausbildung in mindestens einem Fach, das auf dieser Schulstufe unterrichtet wird; und
+- b) eine zertifizierte Berufsausbildung "Master in secondary education", erteilt von einer anerkannten Fachhochschule, welche die Unterrichtsberechtigung in den Schulen der Sekundarstufe I bestätigt.
 
-Art. 11
+<sup>3</sup> Das Departement kann andere Titel als gleichwertig anerkennen.
 
-Ausschreibung
+<sup>4</sup> Grundsätzlich muss der Titel der Lehrperson für Hauptfächer dem Fach(den Fächern), das(die) sie unterrichtet, entsprechen.
 
-Jede freie Stelle an einer Schule, Lehranstalt, muss mindestens im Amts blatt ausgeschrieben werden.
-1
+###### Art. 17 Allgemeine Mittelschule
 
-Art. 12
+<sup>1</sup> Die Lehrpersonen der allgemeinen Mittelschulen müssen im Besitz einer Unterrichtsberechtigung sein, die den interkantonalen Normen (EDK-Normen) entspricht und/oder vom Departement anerkannt wird.
 
-Anstellungsbedingungen
+<sup>2</sup> Als solche werden Titel anerkannt, die Folgendes einschliessen:
 
-Für eine provisorische Anstellung auf bestimmte oder unbestimmte Zeit an
-einer Schule, Lehranstalt oder Sonderschule, die dem vorliegenden Gesetz
-unterstellt ist, muss die interessierte Person: *
-1
+- a) ein Master, der eine universitäre oder polytechnische Ausbildung in den zu unterrichtenden Fächern attestiert; und
+- b) eine Berufsausbildung zum Unterrichten in den allgemeinen Mittelschulen, zertifiziert durch eine anerkannte tertiäre Schule.
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>3</sup> Das Departement kann andere Titel als gleichwertig anerkennen.
 
-im Besitz der Diplome oder Titel gemäss den geltenden Bestimmungen sein;
-über die für die Stelle erforderlichen menschlichen und beruflichen
-Qualitäten, Fähigkeiten und die entsprechende Motivation verfügen;
-teamfähig sein;
-die für die Ausübung der Funktion notwendige psychische und physische Gesundheit besitzen;
-handlungsfähig sein;
-frei von jeglicher mit der Ausübung der Funktion unvereinbaren strafrechtlichen Verurteilung sein; der Bewerbung ist ein Auszug aus dem
-Strafregister beizulegen.
+###### Art. 18 Qualifikationen für Lehrpersonen des Berufschulunterrichts
 
-Bei Lehrermangel kann die Anstellungsbehörde zeitweise von Buchstabe
-a des vorliegenden Artikels abweichen. In diesem Fall wird die entsprechende Lehrperson als Stellvertretung für die maximale Dauer eines Verwaltungsjahres angestellt. Die Stelle muss für das folgende Schuljahr neu
-ausgeschrieben werden.
-2
+<sup>1</sup> Die Ausbildung der Lehrpersonen des Berufschulunterrichts wird im Einführungsgesetz zum Bundesgesetz über die Berufsbildung geregelt.
 
-4
+###### Art. 19 Zusatzausbildung
 
-400.2
-Schuldirektoren, Inhaber einer hierarchischen Funktion und Inspek-toren
-müssen die Bedingungen von Absatz 1 des vorliegenden Artikels erfüllen,
-praktische Unterrichtserfahrung vorweisen und eine vom Departement anerkannte spezifische Ausbildung absolviert haben. Falls erforderlich, verpflichten sie sich, eine solche Ausbildung zu den vom Departement vorgegebenen Bedingungen und innerhalb der festgesetzten Frist zu besuchen.
-3
+<sup>1</sup> Die Inhaber anderer universitärer Titel, die den Bestimmungen der Artikel 16, 17 und 18 im Bereich der psychopädagogischen, didaktischen und praktischen Ausbildung nicht entsprechen, müssen diese ergänzende Ausbildung gemäss den vom Departement festgelegten Bestimmungen und Anforderungen erwerben.
 
-Art. 13
+###### Art. 20 Validierung der Bildungsleistungen
 
-Anstellungs- und Kündigungsbehörde für die Lehrpersonen der
-obligatorischen Schulzeit
+<sup>1</sup> Das Departement gewährleistet die Einsetzung von Verfahren zur Validierung von Bildungsleistungen gemäss dem kantonalen Weiterbildungsgesetz.
 
-Lehrpersonen der obligatorischen Schulzeit werden auf Vorschlag der
-kommunalen oder interkommunalen Behörden durch den Staatsrat angestellt beziehungsweise entlassen. Dieser kann diese Kompetenz auf dem
-Verordnungsweg dem Departementsvorsteher übertragen.
-1
+<sup>2</sup> Die Validierung von Bildungsleistungen ermöglicht den Erlass eines Teils des Ausbildungsprogramms oder eines ergänzenden Studiums zum Erwerb eines Diploms oder einer gleichwertigen Ausbildung.
 
-Lehrpersonen mit einem besonderen pädagogischen Auftrag (Fachberater, Mandatsträger) werden auf Vorschlag der betroffenen Dienststellen
-durch das Departement angestellt.
-2
+<sup>3</sup> Der Kandidat muss den vorgängig zum Validierungsverfahren erlassenen Einschreibebedingungen entsprechen.
 
-Art. 14
+###### Art. 21 Qualifikationen der Lehrpersonen des Sonderschulunterrichts
 
-Anstellungsbehörde für die Lehrpersonen der allgemeinen Mittelschulen und Berufsfachschulen
+<sup>1</sup> Personen, denen die Unterrichtsverantwortung oder die Durchführung besonderer schulischer Massnahmen anvertraut werden, müssen in der Regel eine anerkannte Grundausbildung der Vorschulstufe oder der obligatorischen Schulzeit absolviert haben sowie Inhaber des Diploms "Schulischer Heilpädagoge (EDK)" oder eines vom Departement anerkannten Titels sein. In beson-deren Fällen entscheidet das Departement.
 
-Lehrpersonen der allgemeinen Mittelschulen und der Berufsfachschulen
-werden vom Staatsrat angestellt. Der Staatsrat kann diese Kompetenz auf
-dem Verordnungsweg dem Departementsvorsteher übertragen. Vorbehalten bleiben die Sonderfälle des vorliegenden Gesetzes.
-1
+# 3 Besondere Fälle
 
-Für die Anstellung der Lehrperson gibt der Schuldirektor seine Vormeinung ab.
-2
+###### Art. 22 Lehrpersonen in Ausbildung auf der Sekundarstufe I und II
 
-2 Erforderliche Titel
-Art. 15
+<sup>1</sup> Als Lehrpersonen in Ausbildung werden Lehrpersonen bezeichnet, die entweder ihre pädagogische oder akademische Ausbildung oder eine andere vom Departement als gleichwertig anerkannte Ausbildung nicht beendet haben.
 
-Kindergarten- und Primarstufe
+<sup>2</sup> Diese Lehrpersonen werden vom Departement auf Vorschlag der kommunalen oder interkommunalen Behörden und nach Vormeinung des Direktors für die Sekundarstufe I und der Schuldirektion für die allgemeine Mittelschule und die Berufsfachschule angestellt. Des Weiteren gelten die entsprechenden Bestimmungen des vorliegenden Gesetzes.
 
-Die Lehrpersonen der Kindergarten- und Primarstufe müssen im Besitz eines der folgenden Titel sein:
-1
+<sup>3</sup> Sobald diese Lehrpersonen ihre Berufsausbildung beendet haben, können sie sich um eine Festanstellung bewerben.
 
-a)
-b)
+###### Art. 23 Spezialausbildung
 
-pädagogisches Reifezeugnis - Lehrpatent und Fähigkeitszeugnis;
-Lehrdiplom für die Vorschulstufe und die Primarstufe, das vom Departement verliehen wird;
+<sup>1</sup> Lehrpersonen, die im ordentlichen Verfahren angestellt wurden und im Laufe ihrer Tätigkeit eine anerkannte Ausbildung in Teilzeit und zu den vom Departement erlassenen Bedingungen absolvieren, fallen nur in Bezug auf diese Spezialausbildung unter die Bestimmungen des vorherigen Artikels. Im Übrigen behalten sie das Statut, das der Stelle entspricht, für die sie angestellt wurden.
 
-5
+###### Art. 24 Stellvertreter
 
-400.2
-c)
+<sup>1</sup> Grundsätzlich müssen Stellvertreter dieselben Anstellungsbedingungen erfüllen wie die Bewerber in Festanstellung.
 
-anderes Lehrdiplom für die Vorschulstufe und die Primarstufe, das
-den interkantonalen Normen der EDK entspricht und/oder vom Departement anerkannt wird.
+<sup>2</sup> Sie erfüllen dieselben Aufgaben wie die Lehrpersonen, die sie vertreten.
 
-Art. 16
+###### Art. 25 Stellvertreter - Anstellungsbehörde
 
-Sekundarstufe I
+<sup>1</sup> In den Schulen der obligatorischen Schulzeit und für die allgemeinen Mittelschulen und Berufsfachschulen ist der Schuldirektor für die Anstellung des nötigen Personals für Stellvertretungen, die weniger als ein Schuljahr dauern, zuständig. Die Stellen für Stellvertreter werden nicht ausgeschrieben.
 
-Die Lehrpersonen der Sekundarstufe I müssen im Besitz einer Unterrichtsberechtigung sein, die den interkantonalen Normen (EDK-Normen)
-entspricht und/oder vom Departement anerkannt wird.
-1
+<sup>2</sup> Das Personal für Stellvertretungen, die ein ganzes Schuljahr dauern, wird auf Vorschlag der zuständigen Behörde vom Departement angestellt.
 
-2
+<sup>3</sup> Stellen, die für ein ganzes Schuljahr mit einem Stellvertreter besetzt werden, müssen im darauf folgenden Schuljahr wieder ausgeschrieben werden.
 
-Als solche werden Titel anerkannt, die Folgendes einschliessen:
+###### Art. 26 Nebenamtlehrer in der Berufsbildung
 
-a)
+<sup>1</sup> Zu Beginn jedes Schuljahres kann die Dienststelle für Berufsbildung Nebenamtlehrer für den Berufsschulunterricht anstellen, um damit nicht vorhersehbare Schwankungen bei den Schülerzahlen aufzufangen.
 
-b)
+<sup>2</sup> Die Nebenamtlehrer werden für eine befristete Zeit angestellt. \*
 
-3
+<sup>3</sup> Die befristet angestellten Nebenamtlehrer werden vom Departement angestellt und erhalten einen Monatslohn gemäss dem Gesetz über die Besoldung des Lehrpersonals, basierend auf dem Beschäftigungsgrad des gesamten Jahres. \*
 
-ein zertifizierter universitärer Bachelor oder eine polytechnische Ausbildung in mindestens einem Fach, das auf dieser Schulstufe unterrichtet wird; und
-eine zertifizierte Berufsausbildung "Master in secondary education",
-erteilt von einer anerkannten Fachhochschule, welche die Unterrichtsberechtigung in den Schulen der Sekundarstufe I bestätigt.
+<sup>4</sup> Stellen, die für ein ganzes Schuljahr von einem Nebenamtlehrer besetzt werden, müssen im darauf folgenden Schuljahr neu ausgeschrieben werden.
 
-Das Departement kann andere Titel als gleichwertig anerkennen.
+###### Art. 27 Lehrbeauftragte in der Berufsbildung
 
-Grundsätzlich muss der Titel der Lehrperson für Hauptfächer dem
-Fach(den Fächern), das(die) sie unterrichtet, entsprechen.
-4
+<sup>1</sup> Berufsfachschulen können für Kurse in beruflichen Spezialfächern und Weiterbildungskursen, die sie organisieren, auf Lehrbeauftragte zurückgreifen. Die Anstellungskompetenz liegt beim Schuldirektor.
 
-Art. 17
+<sup>2</sup> Lehrbeauftragte in der Berufsbildung, die aus den jeweiligen Berufszweigen stammen, unterrichten punktuell und werden entsprechend dem Besoldungsgesetz im Stundenlohn bezahlt.
 
-Allgemeine Mittelschule
+###### Art. 28 Überbetriebliche Kurse
 
-Die Lehrpersonen der allgemeinen Mittelschulen müssen im Besitz einer
-Unterrichtsberechtigung sein, die den interkantonalen Normen (EDK-Normen) entspricht und/oder vom Departement anerkannt wird.
-1
+<sup>1</sup> Das Statut der Personen, die in überbetrieblichen Kursen zum Einsatz kommen, wird in einer Verordnung geregelt.
 
-2
+###### Art. 29 Unterbruch und Wiederaufnahme der Unterrichtstätigkeit
 
-Als solche werden Titel anerkannt, die Folgendes einschliessen:
+<sup>1</sup> Jede Lehrperson, die ihre Unterrichtstätigkeit während fünf aufeinander folgender Jahre vollständig unterbricht, kann nach einer individuellen Beurteilung dazu verpflichtet werden, eine vom Departement festgelegte Weiterbildung zu absolvieren.
 
-a)
-b)
-3
+<sup>2</sup> Die Bedingungen für diese Weiterbildung und die entsprechenden Kosten sind in den Weisungen des Departements geregelt.
 
-ein Master, der eine universitäre oder polytechnische Ausbildung in
-den zu unterrichtenden Fächern attestiert; und
-eine Berufsausbildung zum Unterrichten in den allgemeinen Mittelschulen, zertifiziert durch eine anerkannte tertiäre Schule.
+# 4 Lehrpersonen
 
-Das Departement kann andere Titel als gleichwertig anerkennen.
+## 4.1 Jährlicher Berufsauftrag
 
-Art. 18
+###### Art. 30 Auftrag der Lehrperson - Grundsätze
 
-Qualifikationen für Lehrpersonen des Berufschulunterrichts
+<sup>1</sup> Die Lehrperson hat einen umfassenden Jahresauftrag mit folgenden Aufgaben zu erfüllen:
 
-Die Ausbildung der Lehrpersonen des Berufschulunterrichts wird im Einführungsgesetz zum Bundesgesetz über die Berufsbildung geregelt.
-1
+- a) Unterricht und Erziehung der ihr anvertrauten Schüler;
+- b) Zusammenarbeit und verschiedene Aufgaben;
+- c) eigene Weiterbildung.
 
-6
+<sup>2</sup> Sie arbeitet gemäss ihrem Berufsauftrag und dem kantonalen Pflichtenheft.
 
-400.2
-Art. 19
+<sup>3</sup> Im Rahmen ihrer Aktivitäten und in Respektierung ihres Pflichtenhefts bedeutet dies insbesondere:
 
-Zusatzausbildung
+- a) den Bildungs- und Erziehungsauftrag bei den ihr anvertrauten Schülern oder Lernenden (nachstehend: Schüler) umzusetzen;
+- b) die Entwicklung und das Lernverhalten ihrer Schüler zu erfassen und durch geeignete Massnahmen zu unterstützen, sie in ihrer Wahl zu begleiten;
+- c) eine für die Arbeit in der Schule günstige Atmosphäre zu schaffen;
+- d) den Respekt der Schüler vor Menschen und Sachen zu fördern;
+- e) jegliche Form von Gewalt und Diskriminierung zu verhindern;
+- f) der Schuldirektion oder der sie vertretenden Behörde gegebenenfalls gesundheitliche Probleme oder Gefährdung der Entwicklung zu melden, die sie bei den ihr anvertrauten Schülern feststellt;
+- g) mit den anderen Lehrpersonen, der Schuldirektion und den Schulbehörden zusammenzuarbeiten;
+- h) mit den Eltern und andern Schulpartnern zusammenzuarbeiten;
+- i) verschiedene, von der zuständigen Behörde bestimmte Aufgaben, zu erledigen;
+- j) den eigenen Weiterbildungsbedarf zu evaluieren und die nötigen Massnahmen zu ergreifen.
 
-Die Inhaber anderer universitärer Titel, die den Bestimmungen der Artikel
-16, 17 und 18 im Bereich der psychopädagogischen, didaktischen und
-praktischen Ausbildung nicht entsprechen, müssen diese ergänzende Ausbildung gemäss den vom Departement festgelegten Bestimmungen und
-Anforderungen erwerben.
-1
+## 4.2 Gemeinsame Anstellungsbedingungen
 
-Art. 20
+###### Art. 31 Verwaltungsjahr
 
-Validierung der Bildungsleistungen
+<sup>1</sup> Das Verwaltungsjahr beginnt am 1. September und endet am 31. August.
 
-Das Departement gewährleistet die Einsetzung von Verfahren zur Validierung von Bildungsleistungen gemäss dem kantonalen Weiterbildungsgesetz.
-1
+<sup>2</sup> Den neu angestellten Lehrpersonen wird die vor Beginn des Verwaltungsjahres geleistete Arbeit pro rata temporis entlöhnt.
 
-Die Validierung von Bildungsleistungen ermöglicht den Erlass eines Teils
-des Ausbildungsprogramms oder eines ergänzenden Studiums zum Erwerb
-eines Diploms oder einer gleichwertigen Ausbildung.
-2
+###### Art. 32 Nebenbeschäftigung
 
-Der Kandidat muss den vorgängig zum Validierungsverfahren erlassenen
-Einschreibebedingungen entsprechen.
-3
+<sup>1</sup> Das dem vorliegenden Gesetz unterstellte Personal darf einer Nebenbeschäftigung nachgehen, solange sich diese nicht nachteilig auf seine Tätigkeit, auf die Institution, die Schule oder auf seine Funktion auswirkt.
 
-Art. 21
+<sup>2</sup> Unvereinbar mit einer Vollzeitanstellung sind:
 
-Qualifikationen der Lehrpersonen des Sonderschulunterrichts
+- a) jede Ausübung eines Gewerbes und jeder Betrieb von Handelsgeschäften mit gewinnbringendem Zweck;
+- b) die Mitgliedschaft in einem Verwaltungsrat oder die Leitung einer Erwerbsgesellschaft, es sei denn, die Lehrperson handle im Auftrag des Staatsrates oder mit dessen Bewilligung im Auftrag eines Gemeinwesens.
 
-Personen, denen die Unterrichtsverantwortung oder die Durchführung besonderer schulischer Massnahmen anvertraut werden, müssen in der Regel eine anerkannte Grundausbildung der Vorschulstufe oder der obligatorischen Schulzeit absolviert haben sowie Inhaber des Diploms "Schulischer
-Heilpädagoge (EDK)" oder eines vom Departement anerkannten Titels sein.
-In beson-deren Fällen entscheidet das Departement.
-1
+<sup>3</sup> Vor der Ausübung einer bezahlten Nebenbeschäftigung muss eine Lehrperson mit einem Beschäftigungsgrad von über 75 Prozent bei der zuständigen Behörde einen schriftlichen Antrag auf eine Bewilligung einreichen und diese erlangen.
 
-3 Besondere Fälle
-Art. 22
+<sup>4</sup> Ausnahmen können zugelassen werden, wenn es sich um Unternehmen mit Familiencharakter oder mit hauptsächlich allgemeinen Interessen handelt und wenn die durch die Tätigkeit beanspruchte Zeit und das dadurch erzielte Einkommen in einem kleinen Rahmen bleiben.
 
-Lehrpersonen in Ausbildung auf der Sekundarstufe I und II
+###### Art. 33 Öffentliches Amt
 
-Als Lehrpersonen in Ausbildung werden Lehrpersonen bezeichnet, die
-entweder ihre pädagogische oder akademische Ausbildung oder eine andere vom Departement als gleichwertig anerkannte Ausbildung nicht beendet
-haben.
-1
+<sup>1</sup> Jede wählbare Lehrperson kann für ein öffentliches Amt kandidieren.
 
-7
+<sup>2</sup> Eine Lehrperson, die für ein öffentliches Amt kandidieren will, muss den Staatsrat schriftlich darüber informieren. Dieser nimmt davon Kenntnis, informiert die Lehrperson über allfällige Unvereinbarkeiten und macht sie auf die Konsequenzen aufmerksam.
 
-400.2
-Diese Lehrpersonen werden vom Departement auf Vorschlag der kommunalen oder interkommunalen Behörden und nach Vormeinung des Direktors
-für die Sekundarstufe I und der Schuldirektion für die allgemeine Mittelschule und die Berufsfachschule angestellt. Des Weiteren gelten die entsprechenden Bestimmungen des vorliegenden Gesetzes.
-2
+<sup>3</sup> Die gewählte Lehrperson muss den Staatsrat über ihre Wahl und deren Annahme informieren.
 
-Sobald diese Lehrpersonen ihre Berufsausbildung beendet haben, können
-sie sich um eine Festanstellung bewerben.
-3
+<sup>4</sup> Der Staatsrat beschliesst die nötigen Massnahmen im Zusammenhang mit einer allfälligen tatsächlichen oder rechtlichen Unvereinbarkeit.
 
-Art. 23
+<sup>5</sup> Der Staatsrat regelt auf dem Verordnungsweg die Sonderurlaube für Lehrpersonen, die ein öffentliches Amt bekleiden.
 
-Spezialausbildung
+###### Art. 34 Allgemeine Pflichten
 
-Lehrpersonen, die im ordentlichen Verfahren angestellt wurden und im
-Laufe ihrer Tätigkeit eine anerkannte Ausbildung in Teilzeit und zu den vom
-Departement erlassenen Bedingungen absolvieren, fallen nur in Bezug auf
-diese Spezialausbildung unter die Bestimmungen des vorherigen Artikels.
-Im Übrigen behalten sie das Statut, das der Stelle entspricht, für die sie
-angestellt wurden.
-1
+<sup>1</sup> Das dem vorliegenden Gesetz unterstellte Personal ist verpflichtet, Leistungen von Qualität zu erbringen. Es erfüllt seine Aufgaben im Bemühen um Wirksamkeit, berufliches Pflichtbewusstsein, Verschwiegenheit, Loyalität und Treue zu seinem Arbeitgeber. Es arbeitet in einer Gesinnung der gegenseitigen Unterstützung und der Zusammenarbeit.
 
-Art. 24
+<sup>2</sup> Das Personal muss unter allen Umständen professionell und gemäss den Interessen des Staates und des öffentlichen Dienstes in Beachtung der gelten den Normen, Aufgaben, Zielsetzungen und Weisungen seiner Vorgesetzten handeln.
 
-Stellvertreter
+<sup>3</sup> Im Rahmen der Bildung und Erziehung der Schüler/Lernenden (nachstehend: Schüler), die ihr anvertraut sind, arbeitet die Lehrperson, unter der Verantwortung des Schuldirektors, eng mit der Schulbehörde, den gesetzlichen Vertretern, den Lehrmeistern sowie den Berufsorganisationen und -verbänden zusammen. Sie ist ebenfalls verpflichtet, an den Aktivitäten aus dem Tätigkeitsfeld "Zusammenarbeit und verschiedene Aufgaben", zu denen sie aufgefordert wird, teilzunehmen sowie sich beruflich fort- beziehungsweise weiterzubilden.
 
-Grundsätzlich müssen Stellvertreter dieselben Anstellungsbedingungen
-erfüllen wie die Bewerber in Festanstellung.
-1
+<sup>4</sup> Die Beteiligung an einer Arbeitsniederlegung gilt als Verletzung der Dienstpflicht.
 
-2
+###### Art. 35 Berufsgeheimnis
 
-Sie erfüllen dieselben Aufgaben wie die Lehrpersonen, die sie vertreten.
+<sup>1</sup> Das dem vorliegenden Gesetz unterstellte Personal unterliegt dem Berufsgeheimnis.
 
-Art. 25
+<sup>2</sup> Es darf sich vor Gericht über Tatsachen, von denen es in Ausübung seines Amtes Kenntnis erlangt, nur mit Ermächtigung der zuständigen Behörde äussern. Diese Ermächtigung ist auch nach Auflösung des Dienstverhältnisses erforderlich.
 
-Stellvertreter - Anstellungsbehörde
+###### Art. 36 Vernehmlassung und Information
 
-In den Schulen der obligatorischen Schulzeit und für die allgemeinen Mittelschulen und Berufsfachschulen ist der Schuldirektor für die Anstellung
-des nötigen Personals für Stellvertretungen, die weniger als ein Schuljahr
-dauern, zuständig. Die Stellen für Stellvertreter werden nicht ausgeschrieben.
-1
+<sup>1</sup> Die pädagogischen Verbände, die als Partner anerkannt sind, werden vom Departement in Angelegenheiten zum Statut des Lehrpersonals vorab angehört und informiert.
 
-Das Personal für Stellvertretungen, die ein ganzes Schuljahr dauern, wird
-auf Vorschlag der zuständigen Behörde vom Departement angestellt.
-2
+<sup>2</sup> Das dem vorliegenden Gesetz unterstellte Personal wird von den zuständigen Schulbehörden zu wichtigen schulischen Themen vorab angehört und informiert.
 
-Stellen, die für ein ganzes Schuljahr mit einem Stellvertreter besetzt werden, müssen im darauf folgenden Schuljahr wieder ausgeschrieben werden.
-3
+###### Art. 37 Personaldossier
 
-8
+<sup>1</sup> Das dem vorliegenden Gesetz unterstellte Personal kann bei der zuständigen kantonalen Dienststelle sein Personaldossier einsehen.
 
-400.2
-Art. 26
+###### Art. 38 Wohnsitz
 
-Nebenamtlehrer in der Berufsbildung
+<sup>1</sup> Das dem vorliegenden Gesetz unterstellte Personal kann seinen Wohnsitz in jeder Gemeinde wählen.
 
-Zu Beginn jedes Schuljahres kann die Dienststelle für Berufsbildung
-Nebenamtlehrer für den Berufsschulunterricht anstellen, um damit nicht
-vorhersehbare Schwankungen bei den Schülerzahlen aufzufangen.
-1
+###### Art. 39 Pensionskasse
 
-2
+<sup>1</sup> Unter Vorbehalt der Spezialgesetzgebung ist das Personal gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der PKWAL versichert.
 
-Diese Nebenamtlehrer erhalten einen befristeten Vertrag.
+###### Art. 40 Erwerbsausfallversicherung
 
-Nebenamtlehrer mit befristetem Vertrag werden vom Departement angestellt und erhalten einen Monatslohn gemäss dem Gesetz über die Besoldung des Lehrpersonals, basierend auf dem Beschäftigungsgrad des gesamten Jahres.
-3
+<sup>1</sup> Der Staat Wallis kann für das dem vorliegenden Gesetz unterstellte Personal eine Erwerbsausfallversicherung abschliessen, die im Falle von Arbeitsunfähigkeit zum Tragen kommt.
 
-Stellen, die für ein ganzes Schuljahr von einem Nebenamtlehrer besetzt
-werden, müssen im darauf folgenden Schuljahr neu ausgeschrieben werden.
-4
+###### Art. 41 Rechtliches Gehör
 
-Art. 27
+<sup>1</sup> Das dem vorliegenden Gesetz unterstellte Personal hat seinen Vorgesetzten gegenüber das Recht auf Anhörung zu einer Angelegenheit, die das vorliegende Gesetz und das Personal persönlich betrifft.
 
-Lehrbeauftragte in der Berufsbildung
+###### Art. 41a \* Information bei Strafverfolgung
 
-Berufsfachschulen können für Kurse in beruflichen Spezialfächern und
-Weiterbildungskursen, die sie organisieren, auf Lehrbeauftragte zurückgreifen. Die Anstellungskompetenz liegt beim Schuldirektor.
-1
+<sup>1</sup> Ein Mitglied des durch dieses Gesetz geregelten Personals, das aufgrund eines Verbrechens oder Vergehens, das in Zusammenhang mit der Natur seiner beruflichen Tätigkeit steht oder dem Ansehen des Arbeitgebers schaden könnte, strafrechtlich verfolgt wird, ist verpflichtet, den Staatsrat unverzüglich darüber zu informieren. Es übermittelt dem Staatsrat umgehend den in der Sache definitiv ergangenen rechtskräftigen Entscheid.
 
-Lehrbeauftragte in der Berufsbildung, die aus den jeweiligen Berufszweigen stammen, unterrichten punktuell und werden entsprechend dem Besoldungsgesetz im Stundenlohn bezahlt.
-2
+<sup>2</sup> Die Strafjustizbehörden und die Staatsanwaltschaft, die sich mit einem Fall befassen, in dem ein Mitglied des durch dieses Gesetz geregelten Personals für ein Verbrechen oder ein Vergehen beschuldigt beziehungsweise angeklagt wird, das in Zusammenhang mit der Natur seiner beruflichen Tätigkeit steht oder dem Ansehen des Arbeitgebers schaden könnte, können den Staatsrat unverzüglich darüber informieren. Sie können dem Staatsrat den in der Sache definitiv ergangenen rechtskräftigen Entscheid übermitteln.
 
-Art. 28
+## 4.3 Spezifische Anstellungsbedingungen für das Lehrpersonal
 
-Überbetriebliche Kurse
+###### Art. 42 Hierarchie
 
-Das Statut der Personen, die in überbetrieblichen Kursen zum Einsatz
-kommen, wird in einer Verordnung geregelt.
-1
+<sup>1</sup> Die Lehrperson ist pädagogisch und administrativ direkt dem Schuldirektor unterstellt.
 
-Art. 29
+###### Art. 43 Jährliche Arbeitszeit
 
-Unterbruch und Wiederaufnahme der Unterrichtstätigkeit
+<sup>1</sup> Die jährliche Arbeitszeit oder ihre Aufteilung, die Anzahl wöchentlicher Unterrichtslektionen und deren Dauer sind im Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule geregelt.
 
-Jede Lehrperson, die ihre Unterrichtstätigkeit während fünf aufeinander
-folgender Jahre vollständig unterbricht, kann nach einer individuellen Beurteilung dazu verpflichtet werden, eine vom Departement festgelegte Weiterbildung zu absolvieren.
-1
+###### Art. 44 Aufteilung nach Tätigkeitsfeldern
 
-Die Bedingungen für diese Weiterbildung und die entsprechenden Kosten
-sind in den Weisungen des Departements geregelt.
-2
+<sup>1</sup> Die jährliche Arbeitszeit einer Lehrperson mit Vollpensum teilt sich grundsätzlich folgendermassen auf:
 
-9
+- a) Bildung - Erziehung;
+- b) Zusammenarbeit und verschiedene Aufgaben, die in der Verordnung geregelt sind;
+- c) Weiterbildung.
 
-400.2
-4 Lehrpersonen
-4.1 Jährlicher Berufsauftrag
-Art. 30
+<sup>2</sup> Bei Teilzeitangestellten wird diese Aufteilung entsprechend angepasst. Das Pflichtenheft regelt die zwingenden Aufgaben im Zusammenhang mit bestimmten Tätigkeitsfeldern.
 
-Auftrag der Lehrperson - Grundsätze
+###### Art. 45 Pflichtenheft
 
-Die Lehrperson hat einen umfassenden Jahresauftrag mit folgenden Aufgaben zu erfüllen:
-1
+<sup>1</sup> Jede Lehrperson besitzt ein kantonal festgelegtes Rahmen-Pflichtenheft, das ihre Aufgaben regelt.
 
-a)
-b)
-c)
+<sup>2</sup> Je nach den Bedürfnissen der Schule und den speziell zugeteilten Aufgaben kann die zuständige Behörde auf Vorschlag der Schuldirektion das Pflichtenheft in Absprache mit der betroffenen Lehrperson anpassen.
 
-Unterricht und Erziehung der ihr anvertrauten Schüler;
-Zusammenarbeit und verschiedene Aufgaben;
-eigene Weiterbildung.
+<sup>3</sup> Alle zwingenden Aktivitäten sind im Pflichtenheft ausdrücklich aufgeführt.
 
-Sie arbeitet gemäss ihrem Berufsauftrag und dem kantonalen Pflichtenheft.
-2
+###### Art. 45a \* Grundsatz der administrativen Verantwortlichkeit
 
-Im Rahmen ihrer Aktivitäten und in Respektierung ihres Pflichtenhefts bedeutet dies insbesondere:
-3
+<sup>1</sup> Die Lehrperson, die vorsätzlich oder fahrlässig ihre Dienstpflicht verletzt, ist für ihr Handeln haftbar.
 
-a)
-b)
+<sup>2</sup> Das Recht, administrative Massnahmen zu ergreifen, bleibt unabhängig von der Eröffnung eines Zivil- oder Strafverfahrens, das in Anbetracht derselben Tatsachen eingeleitet wurde, fortbestehen.
 
-c)
-d)
-e)
-f)
+###### Art. 46 Administrative Massnahmen \*
 
-g)
-h)
-i)
-j)
+<sup>1</sup> Nach Anhörung der Lehrperson kann die Anstellungsbehörde folgende administrativen Massnahmen anordnen: \*
 
-10
+- a) \* Verwarnung, sofern möglich mit Verbesserungsmassnahmen;
+- b) \* Kürzung der Besoldung um bis zu einem Drittel des Monatslohnes während höchstens eines Jahres;
+- c) \* Versetzung in eine andere Funktion oder an eine andere Stelle, die gleich oder tiefer eingestuft ist, mit einer der neuen Situation entsprechenden Besoldung;
+- d) \* fristlose Entlassung ohne Entschädigung.
+- e) \* …
 
-den Bildungs- und Erziehungsauftrag bei den ihr anvertrauten Schülern oder Lernenden (nachstehend: Schüler) umzusetzen;
-die Entwicklung und das Lernverhalten ihrer Schüler zu erfassen und
-durch geeignete Massnahmen zu unterstützen, sie in ihrer Wahl zu
-begleiten;
-eine für die Arbeit in der Schule günstige Atmosphäre zu schaffen;
-den Respekt der Schüler vor Menschen und Sachen zu fördern;
-jegliche Form von Gewalt und Diskriminierung zu verhindern;
-der Schuldirektion oder der sie vertretenden Behörde gegebenenfalls
-gesundheitliche Probleme oder Gefährdung der Entwicklung zu melden, die sie bei den ihr anvertrauten Schülern feststellt;
-mit den anderen Lehrpersonen, der Schuldirektion und den Schulbehörden zusammenzuarbeiten;
-mit den Eltern und andern Schulpartnern zusammenzuarbeiten;
-verschiedene, von der zuständigen Behörde bestimmte Aufgaben, zu
-erledigen;
-den eigenen Weiterbildungsbedarf zu evaluieren und die nötigen
-Massnahmen zu ergreifen.
+<sup>2</sup> Die administrative Massnahme wird nach der Schwere der Dienstpflichtverletzung und unter Berücksichtigung des bisherigen Verhaltens der Lehrperson festgesetzt. \*
 
-400.2
-4.2 Gemeinsame Anstellungsbedingungen
-Art. 31
-1
+<sup>3</sup> Wenn es die Umstände erfordern, können verschiedene administrative Massnahmen miteinander verbunden werden. \*
 
-Verwaltungsjahr
+<sup>4</sup> Falls die betroffene Lehrperson ihre Kündigung einreicht, kann die Anstellungsbehörde auf eine administrative Massnahme verzichten und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist. \*
 
-Das Verwaltungsjahr beginnt am 1. September und endet am 31. August.
+###### Art. 46a \* Anrufung der Disziplinarkommission
 
-Den neu angestellten Lehrpersonen wird die vor Beginn des Verwaltungsjahres geleistete Arbeit pro rata temporis entlöhnt.
-2
+<sup>1</sup> Die Anstellungsbehörde kann dem Staatsrat gegebenenfalls vorschlagen, die Disziplinarkommission anzurufen. Die Bestimmungen betreffend diese Kommission gelten für das Lehrpersonal.
 
-Art. 32
+###### Art. 46b \* Verwaltungsverfahren
 
-Nebenbeschäftigung
+<sup>1</sup> Die zuständige Behörde unterrichtet die Lehrperson schriftlich über die gegen sie erhobenen Vorwürfe. Die Lehrperson hat namentlich das Recht, sich in ausreichender Weise zu äussern, alle zu ihrer Entlastung dienenden Tatsachen vorzubringen und Beweismittel einzubringen.
 
-Das dem vorliegenden Gesetz unterstellte Personal darf einer Nebenbeschäftigung nachgehen, solange sich diese nicht nachteilig auf seine Tätigkeit, auf die Institution, die Schule oder auf seine Funktion auswirkt.
-1
+<sup>2</sup> Die Lehrperson kann sich von einem Vertreter verbeiständen lassen.
 
-2
+<sup>3</sup> Der Verwaltungsentscheid muss der Lehrperson begründet, in schriftlicher Form sowie unter Angabe der Rechtsmittel und der geltenden Fristen eröffnet werden.
 
-Unvereinbar mit einer Vollzeitanstellung sind:
+###### Art. 46c \* Disziplinarkommission
 
-a)
-b)
+<sup>1</sup> Der Staatsrat ernennt eine Disziplinarkommission mit drei bis fünf Mitgliedern.
 
-jede Ausübung eines Gewerbes und jeder Betrieb von Handelsgeschäften mit gewinnbringendem Zweck;
-die Mitgliedschaft in einem Verwaltungsrat oder die Leitung einer Erwerbsgesellschaft, es sei denn, die Lehrperson handle im Auftrag des
-Staatsrates oder mit dessen Bewilligung im Auftrag eines Gemeinwesens.
+<sup>2</sup> Die Disziplinarkommission befasst sich mit Fällen von Belästigung und anderen Fällen, die der Staatsrat wegen ihrer Komplexität an sie überweist.
 
-Vor der Ausübung einer bezahlten Nebenbeschäftigung muss eine Lehrperson mit einem Beschäftigungsgrad von über 75 Prozent bei der zuständigen Behörde einen schriftlichen Antrag auf eine Bewilligung einreichen
-und diese erlangen.
-3
+<sup>3</sup> Die Disziplinarkommission hat die Aufgabe, die ihr unterbreiteten Fälle zu prüfen und Vorschläge zuhanden der Anstellungsbehörde zu erarbeiten. Die Disziplinarkommission befragt die Lehrperson und stellt sicher, dass alle dienlichen Untersuchungen durchgeführt werden.
 
-Ausnahmen können zugelassen werden, wenn es sich um Unternehmen
-mit Familiencharakter oder mit hauptsächlich allgemeinen Interessen handelt und wenn die durch die Tätigkeit beanspruchte Zeit und das dadurch
-erzielte Einkommen in einem kleinen Rahmen bleiben.
-4
+<sup>4</sup> Eine Verordnung präzisiert die Zusammensetzung, die Organisation und die Funktionsweise der Disziplinarkommission.
 
-Art. 33
-1
+<sup>5</sup> Auf Antrag der Disziplinarkommission oder unter Umständen von Amtes wegen überträgt der Staatsrat die Prüfung eines Falls einem oder mehreren unabhängigen externen Spezialisten.
 
-Öffentliches Amt
+###### Art. 46d \* Vorsorgliche Massnahmen
 
-Jede wählbare Lehrperson kann für ein öffentliches Amt kandidieren.
+<sup>1</sup> Die Anstellungsbehörde kann jederzeit vorsorgliche Massnahmen treffen, mit voller, teilweiser oder ohne Besoldung.
 
-Eine Lehrperson, die für ein öffentliches Amt kandidieren will, muss den
-Staatsrat schriftlich darüber informieren. Dieser nimmt davon Kenntnis, informiert die Lehrperson über allfällige Unvereinbarkeiten und macht sie auf
-die Konsequenzen aufmerksam.
-2
+<sup>2</sup> Diese Massnahmen unterliegen einer Interessenabwägung und müssen dem überwiegenden öffentlichen Interesse dienen.
 
-Die gewählte Lehrperson muss den Staatsrat über ihre Wahl und deren
-Annahme informieren.
-3
+<sup>3</sup> Unter Vorbehalt der Dringlichkeit muss die Lehrperson vorweg über die vorgesehenen Massnahmen informiert worden sein und die Gelegenheit erhalten haben, sich dazu zu äussern.
 
-11
+###### Art. 46e \* Verjährung
 
-400.2
-Der Staatsrat beschliesst die nötigen Massnahmen im Zusammenhang
-mit einer allfälligen tatsächlichen oder rechtlichen Unvereinbarkeit.
-4
+<sup>1</sup> Die administrative Verantwortlichkeit der Lehrperson verjährt, wenn innert Frist eines Jahres nach Bekanntwerden der Dienstpflichtverletzung kein Verwaltungsverfahren eingeleitet wurde und in jedem Fall fünf Jahre nach der letzten Verletzung dieser Pflichten.
 
-Der Staatsrat regelt auf dem Verordnungsweg die Sonderurlaube für Lehrpersonen, die ein öffentliches Amt bekleiden.
-5
+<sup>2</sup> Während eines Beschwerdeverfahrens betreffend das Verwaltungsverfahren wird die Verjährung unterbrochen.
 
-Art. 34
+###### Art. 46f \* Strafrechtliche Verantwortlichkeit
 
-Allgemeine Pflichten
+<sup>1</sup> Für die strafrechtliche Verantwortlichkeit der Lehrperson gelten die Bestimmungen der eidgenössischen und der kantonalen Strafgesetzgebung.
 
-Das dem vorliegenden Gesetz unterstellte Personal ist verpflichtet, Leistungen von Qualität zu erbringen. Es erfüllt seine Aufgaben im Bemühen
-um Wirksamkeit, berufliches Pflichtbewusstsein, Verschwiegenheit, Loyalität und Treue zu seinem Arbeitgeber. Es arbeitet in einer Gesinnung der
-gegenseitigen Unterstützung und der Zusammenarbeit.
-1
+###### Art. 46g \* Zivilrechtliche Verantwortlichkeit
 
-Das Personal muss unter allen Umständen professionell und gemäss den
-Interessen des Staates und des öffentlichen Dienstes in Beachtung der gelten den Normen, Aufgaben, Zielsetzungen und Weisungen seiner Vorgesetzten handeln.
-2
+<sup>1</sup> Die zivilrechtliche Verantwortlichkeit der Lehrperson wird durch die Bestimmungen des kantonalen Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger geregelt.
 
-Im Rahmen der Bildung und Erziehung der Schüler/Lernenden (nachstehend: Schüler), die ihr anvertraut sind, arbeitet die Lehrperson, unter der
-Verantwortung des Schuldirektors, eng mit der Schulbehörde, den gesetzlichen Vertretern, den Lehrmeistern sowie den Berufsorganisationen und
--verbänden zusammen. Sie ist ebenfalls verpflichtet, an den Aktivitäten aus
-dem Tätigkeitsfeld "Zusammenarbeit und verschiedene Aufgaben", zu denen sie aufgefordert wird, teilzunehmen sowie sich beruflich fort- beziehungsweise weiterzubilden.
-3
+## 4.4 Rechte des Lehrpersonals
 
-Die Beteiligung an einer Arbeitsniederlegung gilt als Verletzung der Dienstpflicht.
-4
+###### Art. 47 Besoldung
 
-Art. 35
+<sup>1</sup> Das Lehrpersonal hat Anrecht auf eine Besoldung, deren Komponenten im Gesetz über die Besoldung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule geregelt sind.
 
-Berufsgeheimnis
+<sup>2</sup> Die Besoldung entspricht der Jahresarbeitszeit und umfasst alle Bestandteile des Auftrags der Lehrperson.
 
-Das dem vorliegenden Gesetz unterstellte Personal unterliegt dem
-Berufsgeheimnis.
-1
+###### Art. 48 Ferien - Urlaub
 
-Es darf sich vor Gericht über Tatsachen, von denen es in Ausübung seines Amtes Kenntnis erlangt, nur mit Ermächtigung der zuständigen Behörde äussern. Diese Ermächtigung ist auch nach Auflösung des Dienstverhältnisses erforderlich.
-2
+<sup>1</sup> Lehrpersonen haben Anrecht auf Ferien und Urlaub gemäss Verordnung.
 
-12
+###### Art. 49 Sonderurlaube
 
-400.2
-Art. 36
+<sup>1</sup> Die Sonderurlaube (Eheschliessung, Geburt, Todesfall usw.) des Lehrpersonals sind in der Spezialgesetzgebung geregelt.
 
-Vernehmlassung und Information
+###### Art. 50 Bildungsurlaub
 
-Die pädagogischen Verbände, die als Partner anerkannt sind, werden
-vom Departement in Angelegenheiten zum Statut des Lehrpersonals vorab
-angehört und informiert.
-1
+<sup>1</sup> Die zuständige Behörde kann den Lehrpersonen einen Bildungsurlaub gewähren. Die Modalitäten des Anspruchs sind in einer Verordnung geregelt. Folgende Voraussetzungen müssen erfüllt sein:
 
-Das dem vorliegenden Gesetz unterstellte Personal wird von den zuständigen Schulbehörden zu wichtigen schulischen Themen vorab angehört und
-informiert.
-2
+- a) ein Minimum an Dienstjahren;
+- b) ein vom Departement validiertes Bildungsvorhaben mit direktem Bezug zum Unterricht;
+- c) Garantie, dass die Lehrperson nach dem Bildungsurlaub für eine bestimmte Anzahl Jahre im Kanton unterrichtet.
 
-Art. 37
+<sup>2</sup> Der Bildungsurlaub kann nicht mit einem unbezahlten Langzeiturlaub gemäss Artikel 51 kumuliert werden.
 
-Personaldossier
+###### Art. 51 Unbezahlter Langzeiturlaub
 
-Das dem vorliegenden Gesetz unterstellte Personal kann bei der zuständigen kantonalen Dienststelle sein Personaldossier einsehen.
-1
+<sup>1</sup> Ein unbezahlter Urlaub von bis zu zwei Jahren kann einer Lehrperson, die auf unbestimmte Zeit angestellt ist, gewährt werden. Sonderfälle bleiben vorbehalten, insbesondere für Lehrpersonen an Schweizer Schulen im Ausland oder andere vergleichbare Fälle. In diesen letztgenannten Fällen kann der Lehrperson ein unbezahlter Urlaub von bis zu drei Jahren gewährt werden.
 
-Art. 38
+<sup>2</sup> Bei Lehrpersonen der obligatorischen Schulzeit, der allgemeinen Mittelschulen und der Berufsfachschulen wird der Antrag dem Departement vorgelegt.
 
-Wohnsitz
+<sup>3</sup> Der Schuldirektor gibt seine Vormeinung zu den Anträgen.
 
-Das dem vorliegenden Gesetz unterstellte Personal kann seinen Wohnsitz
-in jeder Gemeinde wählen.
-1
+<sup>4</sup> Die Lehrperson, der ein solcher Urlaub gewährt wird, bleibt Stelleninhaberin unter Vorbehalt der Kündigungsgründe, die für alle ernannten Lehrpersonen gelten.
 
-Art. 39
+###### Art. 52 Betreuung
 
-Pensionskasse
+<sup>1</sup> Jede Lehrperson kann in Absprache mit dem Schuldirektor oder auf dessen Verlangen die Ressourcen pädagogischer Natur (Beratung, Betreuung usw.) in Anspruch nehmen, die schulintern oder von den betroffenen Dienststellen zur Verfügung gestellt werden. Gegebenenfalls wird die Lehrperson vom Departement an weitere Anlaufstellen weitergeleitet.
 
-Unter Vorbehalt der Spezialgesetzgebung ist das Personal gegen die
-wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der PKWAL versichert.
-1
+<sup>2</sup> Um den Unterricht der Lehrperson zu verbessern, erstellt das Departement eine Kompetenzbilanz und definiert weitere Unterstützungsmassnahmen.
 
-Art. 40
+<sup>3</sup> Das dem vorliegenden Gesetz unterstellte Personal hat Anspruch auf die im Gesetz über das Personal des Staates Wallis vorgesehenen Bestimmungen über die Vereinbarkeit von Berufs- und Familienleben, den Schutz der Persönlichkeit, der Gesundheit und der Personendaten.
 
-Erwerbsausfallversicherung
+## 4.5 Pflichten des Lehrpersonals
 
-Der Staat Wallis kann für das dem vorliegenden Gesetz unterstellte Personal eine Erwerbsausfallversicherung abschliessen, die im Falle von
-Arbeitsunfähigkeit zum Tragen kommt.
-1
+###### Art. 53 Arbeitszeit
 
-Art. 41
+<sup>1</sup> Die Lehrperson muss ihrer Funktion die gesamte Zeit, für die sie angestellt ist, widmen. Die Arbeitszeit des Lehrpersonals versteht sich als Jahresarbeitszeit.
 
-Rechtliches Gehör
+###### Art. 54 Präsenzzeit am Schulort
 
-Das dem vorliegenden Gesetz unterstellte Personal hat seinen Vorgesetzten gegenüber das Recht auf Anhörung zu einer Angelegenheit, die das
-vorliegende Gesetz und das Personal persönlich betrifft.
-1
+<sup>1</sup> Die Lehrperson muss die ganze für die Ausübung ihrer Funktion und den reibungslosen Betrieb der Schule notwendige Zeit am Schulort anwesend sein.
 
-13
+<sup>2</sup> Die Lehrpersonen der obligatorischen Schulzeit müssen vor und nach dem Unterricht beim Empfang der Schüler beziehungsweise bei Schulschluss am Unterrichtsort anwesend sein.
 
-400.2
-4.3 Spezifische Anstellungsbedingungen für das Lehrpersonal
-Art. 42
+<sup>3</sup> Die nötige Zeit für die Erfüllung der Aufgaben, die ausserhalb des Unterrichts vor den Schülern vorgesehen sind, liegt grundsätzlich ausserhalb der Schülerpräsenzzeit.
 
-Hierarchie
+###### Art. 55 Weiterbildung
 
-Die Lehrperson ist pädagogisch und administrativ direkt dem Schuldirektor unterstellt.
-1
+<sup>1</sup> Die Lehrperson ist für ihre Weiterbildung verantwortlich und muss sich deshalb über die didaktische, pädagogische, wissenschaftliche und technische Entwicklung und den sozialen Wandel auf dem Laufenden halten.
 
-Art. 43
+<sup>2</sup> Die Weiterbildung umfasst folgende Elemente:
 
-Jährliche Arbeitszeit
+- a) einen obligatorischen Teil, kollektiv oder individuell, der mit Genehmigung des Departements oder von einer vom Departement beauftragten Institution organisiert wird; unabhängig vom Beschäftigungsgrad ist dieser Teil für alle Lehrpersonen verpflichtend;
+- b) einen freiwilligen, individuell wählbaren Teil aus dem vom Departement anerkannten Kursangebot;
+- c) einen von der Lehrperson selbst gewählten Teil.
 
-Die jährliche Arbeitszeit oder ihre Aufteilung, die Anzahl wöchentlicher Unterrichtslektionen und deren Dauer sind im Gesetz über die Besoldung des
-Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule
-und Berufsfachschule geregelt.
-1
+<sup>3</sup> Der Lehrperson kann der Besuch einer Weiterbildung während der Unterrichtszeit gestattet werden. Entsprechende schriftliche Gesuche sind im Voraus, mit Vormeinung der Schuldirektion und in Berücksichtigung des Zeitrahmens, der für die Bearbeitung nötig ist, an die zuständige Dienststelle zu richten.
 
-Art. 44
+<sup>4</sup> Das Departement bestimmt die Modalitäten und Bedingungen für den Besuch der Weiterbildungskurse, je nachdem ob diese während oder ausserhalb der Unterrichtszeit organisiert werden.
 
-Aufteilung nach Tätigkeitsfeldern
+###### Art. 56 Pflicht zur Übernahme von Stellvertretungen
 
-Die jährliche Arbeitszeit einer Lehrperson mit Vollpensum teilt sich grundsätzlich folgendermassen auf:
-1
+<sup>1</sup> Im Falle einer kurzen Abwesenheit einer Lehrperson trifft die Schuldirektion die nötigen Massnahmen für deren Stellvertretung.
 
-a)
-b)
-c)
+<sup>2</sup> Die Schuldirektion setzt in erster Linie die anderen verfügbaren Lehrpersonen ein.
 
-Bildung - Erziehung;
-Zusammenarbeit und verschiedene Aufgaben, die in der Verordnung
-geregelt sind;
-Weiterbildung.
+<sup>3</sup> An der Orientierungsschule, der allgemeinen Mittelschule und der Berufsfachschule kann die Schuldirektion eine Lehrperson beauftragen, einen Kollegen in Übereinstimmung mit den Bestimmungen der Verordnung zu vertreten, ohne dafür zusätzlich entlöhnt zu werden.
 
-Bei Teilzeitangestellten wird diese Aufteilung entsprechend angepasst.
-Das Pflichtenheft regelt die zwingenden Aufgaben im Zusammenhang mit
-bestimmten Tätigkeitsfeldern.
-2
+###### Art. 57 Abwesenheiten
 
-Art. 45
+<sup>1</sup> Die Lehrperson darf der Schule nicht ohne triftige und durch ihre direkten Vorgesetzten akzeptierte Gründe fernbleiben.
 
-Pflichtenheft
+<sup>2</sup> Wenn eine Lehrperson gezwungen ist, der Schule fernzubleiben, muss sie die Schuldirektion ihrer Schule oder ihren direkten Vorgesetzten sofort davon in Kenntnis setzen, welche(r) die notwendigen Vorkehrungen für ihre Stellvertretung trifft.
 
-Jede Lehrperson besitzt ein kantonal festgelegtes Rahmen-Pflichtenheft,
-das ihre Aufgaben regelt.
-1
+## 4.6 Dienstverhältnisse
 
-Je nach den Bedürfnissen der Schule und den speziell zugeteilten Aufgaben kann die zuständige Behörde auf Vorschlag der Schuldirektion das
-Pflichtenheft in Absprache mit der betroffenen Lehrperson anpassen.
-2
+###### Art. 58 Statut der Lehrperson
 
-3
+<sup>1</sup> Als Lehrperson im Sinne des vorliegenden Gesetzes gilt die Person, die für eine bestimmte oder unbestimmte Zeit gemäss öffentlichem Recht durch die zuständige Behörde angestellt ist. \*
 
-14
+###### Art. 59 Anstellungsverfügung
 
-Alle zwingenden Aktivitäten sind im Pflichtenheft ausdrücklich aufgeführt.
+<sup>1</sup> Das dem vorliegenden Gesetz unterstellte Lehrpersonal wird mittels einer schriftlichen Verfügung der zuständigen Behörde angestellt.
 
-400.2
-Art. 46
+<sup>2</sup> Die Verfügung beinhaltet:
 
-Disziplinarmassnahmen
+- a) \* die Art der Anstellung (bestimmte oder unbestimmte Zeit);
+- b) die zu besetzende(n) Stelle(n);
+- c) den Beschäftigungsgrad, gegebenenfalls die Anstellungsrate;
+- d) die Lohnklasse und die Berechnungskriterien;
+- e) die Pensionskasse;
+- f) \* das Datum des Stellenantritts;
+- g) \* die Dauer der Probezeit.
 
-Gegen das Personal der obligatorischen Schulzeit, der allgemeinen Mittelschulen und der Berufsfachschulen, das seine Pflichten vernachlässigt,
-grobfahrlässig handelt, sich Misshandlungen zu schulden kommen lässt
-oder sich schlecht benimmt, kann das Departement nach begründetem Bericht der zuständigen Behörde folgende Sanktionen aussprechen:
-1
+###### Art. 60 Probezeit \*
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Das Lehrpersonal ist einer Probezeit von maximal einem Jahr unterworfen. \*
 
-schriftlicher Verweis;
-Gehaltskürzung;
-Änderung der von der Progression abhängigen Erfahrungsanteile;
-Suspendierung ohne Lohnzahlung;
-Entlassung.
+<sup>2</sup> In der Regel wird die Probezeit nicht verlängert. Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht erfolgt eine entsprechende Verlängerung der Probezeit. \*
 
-Das Departement kann im Sinne vorsorglicher Massnahmen eine Lehrkraft, gegen die eine administrative und/oder strafrechtliche Untersuchung
-hängig ist, während deren Dauer suspendieren.
-2
+<sup>2<sup>bis</sup></sup> Im Verlaufe dieser Zeit findet ein Beurteilungsgespräch statt. \*
 
-Die Beschwerde an den Staatsrat beziehungsweise an das Kantonsgericht und das Recht auf Anhörung bleiben vorbehalten.
-3
+<sup>3</sup> Die zuständige Behörde kann von der Probezeit absehen und eine Lehrperson direkt auf unbestimmte Zeit anstellen, wenn die betroffene Lehrperson bereits eine fünfjährige Unterrichtserfahrung vorweisen kann und an ihrer früheren Stelle auf unbestimmte Zeit angestellt war. \*
 
-4.4 Rechte des Lehrpersonals
-Art. 47
+<sup>4</sup> … \*
 
-Besoldung
+###### Art. 60a \* Kündigung während der Probezeit
 
-Das Lehrpersonal hat Anrecht auf eine Besoldung, deren Komponenten
-im Gesetz über die Besoldung des Lehrpersonals der obligatorischen
-Schulzeit und der allgemeinen Mittelschule und Berufsfachschule geregelt
-sind.
-1
+<sup>1</sup> Während der Probezeit kann die Anstellung von beiden Seiten nur auf Ende eines Monats mit einer Voranzeige von zwei Wochen gekündigt werden.
 
-Die Besoldung entspricht der Jahresarbeitszeit und umfasst alle Bestandteile des Auftrags der Lehrperson.
-2
+###### Art. 61 Anstellung auf unbestimmte Zeit
 
-Art. 48
-1
+<sup>1</sup> Im Allgemeinen werden Lehrpersonen auf unbestimmte Zeit angestellt. \*
 
-Ferien - Urlaub
+<sup>2</sup> … \*
 
-Lehrpersonen haben Anrecht auf Ferien und Urlaub gemäss Verordnung.
+###### Art. 62 Anstellung auf bestimmte Zeit
 
-Art. 49
+<sup>1</sup> Die Anstellung auf bestimmte Zeit bildet grundsätzlich eine Ausnahme und muss entweder durch spezielle Umstände (namentlich die Auflösung von Klassen) oder durch persönliche Gründe der Lehrperson (namentlich Pensionierung oder für die erwarteten Dauer der Ausbildung einer Lehrperson) gerechtfertigt sein oder im gegenseitigen Einvernehmen erfolgen. \*
 
-Sonderurlaube
+###### Art. 63 Beendigung des Dienstverhältnisses ohne Kündigung
 
-Die Sonderurlaube (Eheschliessung, Geburt, Todesfall usw.) des Lehrpersonals sind in der Spezialgesetzgebung geregelt.
-1
+<sup>1</sup> Das Dienstverhältnis endet ohne Kündigung:
 
-15
+- a) \* am Ende des laufenden Monats, in dem die Lehrperson das gesetzliche AHV-Alter erreicht, das Arbeitsverhältnis kann höchstens bis zum Schuljahresende des Jahres, in dem die Lehrperson das 70. Altersjahr erreicht, verlängert werden, der Staatsrat legt die Ausführungsbestimmungen auf dem Verordnungswege fest;
+- b) beim Tod des Betroffenen;
+- c) drei Monate nach dem Verschollensein des Betroffenen bei Todesgefahr oder ohne Nachricht zu hinterlassen;
+- d) nach Ablauf der Anstellung auf bestimmte Zeit, ausser bei einer Verlängerung der Anstellung.
 
-400.2
-Art. 50
+###### Art. 64 Ordentliche Kündigung einer Anstellung auf unbestimmte Zeit durch die zuständige Behörde
 
-Bildungsurlaub
+<sup>1</sup> Nach Ablauf der Probezeit kann die zuständige Behörde eine Anstellung auf unbestimmte Zeit aus objektiven Gründen auf Ende des Verwaltungsjahres durch eine spätestens bis zum 1. Mai eröffnete Verfügung kündigen. \*
 
-Die zuständige Behörde kann den Lehrpersonen einen Bildungsurlaub
-gewähren. Die Modalitäten des Anspruchs sind in einer Verordnung geregelt. Folgende Voraussetzungen müssen erfüllt sein:
-1
+<sup>2</sup> Ein solcher Grund liegt namentlich in folgenden Fällen vor: \*
 
-a)
-b)
-c)
+- a) wiederholte oder dauerhafte Mängel bei den Leistungen und/oder beim Verhalten;
+- b) mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen Aufgaben zu erfüllen;
+- c) Wegfall einer der in der Verordnung oder Anstellungsverfügung festgelegten Anstellungsbedingungen.
 
-ein Minimum an Dienstjahren;
-ein vom Departement validiertes Bildungsvorhaben mit direktem Bezug zum Unterricht;
-Garantie, dass die Lehrperson nach dem Bildungsurlaub für eine bestimmte Anzahl Jahre im Kanton unterrichtet.
+<sup>3</sup> Im Falle einer Arbeitsunfähigkeit infolge Krankheit oder Unfalls während der Kündigungsfrist, wird die Kündigungsfrist von vier Monaten um die Dauer der effektiven Anzahl Tage der Arbeitsunfähigkeit, höchstens aber um 30 Tage während des ersten Dienstjahres, um 90 Tage während des zweiten und dritten Dienstjahres sowie um 180 Tage ab dem vierten Dienstjahr verlängert. \*
 
-Der Bildungsurlaub kann nicht mit einem unbezahlten Langzeiturlaub gemäss Artikel 51 kumuliert werden.
-2
+###### Art. 65 Kündigung einer unbefristeten Anstellung durch die zuständige Anstellungsbehörde bei bleibender Arbeitsunfähigkeit \*
 
-Art. 51
+<sup>1</sup> Für das dem vorliegenden Gesetz unterstellte Personal sind die Bestimmungen des Gesetzes über das Personal des Staates Wallis anwendbar.
 
-Unbezahlter Langzeiturlaub
+###### Art. 65a \* Vorzeitige Versetzung in den Ruhestand
 
-Ein unbezahlter Urlaub von bis zu zwei Jahren kann einer Lehrperson, die
-auf unbestimmte Zeit angestellt ist, gewährt werden. Sonderfälle bleiben
-vorbehalten, insbesondere für Lehrpersonen an Schweizer Schulen im Ausland oder andere vergleichbare Fälle. In diesen letztgenannten Fällen kann
-der Lehrperson ein unbezahlter Urlaub von bis zu drei Jahren gewährt werden.
-1
+<sup>1</sup> Die Anstellungsbehörde kann eine Lehrperson, die die Anforderungen an ihre Funktion aufgrund ihrer Leistung, ihres Verhaltens oder ihrer Fähigkeiten nicht mehr vollständig erfüllt, vorzeitig gänzlich oder teilweise in den Ruhestand versetzen.
 
-Bei Lehrpersonen der obligatorischen Schulzeit, der allgemeinen Mittelschulen und der Berufsfachschulen wird der Antrag dem Departement vorgelegt.
-2
+<sup>2</sup> Die Ausführungsbestimmungen für die vorzeitige Versetzung in den Ruhestand werden vom Staatsrat auf dem Verordnungswege festgelegt.
 
-3
+###### Art. 66 Kündigung
 
-Der Schuldirektor gibt seine Vormeinung zu den Anträgen.
+<sup>1</sup> Nach Ablauf der Probezeit kann die auf unbestimmte Zeit angestellte Lehrperson das Arbeitsverhältnis auf Ende des laufenden Verwaltungsjahres mittels schriftlicher Kündigung spätestens bis zum 1. Mai auflösen. \*
 
-Die Lehrperson, der ein solcher Urlaub gewährt wird, bleibt Stelleninhaberin unter Vorbehalt der Kündigungsgründe, die für alle ernannten Lehrpersonen gelten.
-4
+<sup>2</sup> Die zuständige Behörde kann auf Antrag der betreffenden Lehrperson auf eine Kündigung während des Schuljahres eintreten, sofern der Unterricht nicht darunter leidet.
 
-Art. 52
+<sup>3</sup> Unter Wahrung derselben Frist hat die Lehrperson nach Eintritt des Mindestalters der flexiblen Rente das Recht, entsprechend der durch den Staatsrat in einer Verordnung festgelegten Modalitäten, in Rente zu gehen. \*
 
-Betreuung
+###### Art. 67 Aufhebung einer Stelle
 
-Jede Lehrperson kann in Absprache mit dem Schuldirektor oder auf dessen Verlangen die Ressourcen pädagogischer Natur (Beratung, Betreuung
-usw.) in Anspruch nehmen, die schulintern oder von den betroffenen
-Dienststellen zur Verfügung gestellt werden. Gegebenenfalls wird die Lehrperson vom Departement an weitere Anlaufstellen weitergeleitet.
-1
+<sup>1</sup> Wird eine Stelle ganz oder teilweise aufgehoben, kann das Dienstverhältnis einer Lehrperson, die auf bestimmte oder unbestimmte Zeit angestellt ist, durch eine spätestens bis zum 1. Mai eröffnete Verfügung ganz oder teilweise auf Ende des Verwaltungsjahres aufgelöst werden. Erfolgt der Entscheid nach diesem Datum, beträgt die Kündigungsfrist vier Monate auf das Ende des Monats ab Datum der Eröffnung. \*
 
-Um den Unterricht der Lehrperson zu verbessern, erstellt das Departement eine Kompetenzbilanz und definiert weitere Unterstützungsmassnahmen.
-2
+<sup>2</sup> In diesen Fällen schlägt die Anstellungsbehörde der betroffenen Lehrperson nach Möglichkeit eine entsprechende Stelle auf derselben Stufe vor.
 
-16
+###### Art. 68 Auflösung des Dienstverhältnisses aus wichtigen Gründen
 
-400.2
-Das dem vorliegenden Gesetz unterstellte Personal hat Anspruch auf die
-im Gesetz über das Personal des Staates Wallis vorgesehenen Bestimmungen über die Vereinbarkeit von Berufs- und Familienleben, den Schutz
-der Persönlichkeit, der Gesundheit und der Personendaten.
-3
+<sup>1</sup> Die zuständige Behörde kann die Anstellung einer Lehrperson unabhängig der Art ihrer Anstellung (für eine bestimmte oder unbestimmte Zeit) jederzeit aus wichtigen Gründen auflösen. \*
 
-4.5 Pflichten des Lehrpersonals
-Art. 53
+<sup>2</sup> Als wichtiger Grund gilt namentlich jeder Umstand, unter welchem dem Arbeitgeber nach Treu und Glauben die Fortsetzung des Dienstverhältnisses nicht mehr zugemutet werden kann.
 
-Arbeitszeit
+###### Art. 69 Auswirkungen einer rechtlich unbegründeten Kündigung
 
-Die Lehrperson muss ihrer Funktion die gesamte Zeit, für die sie angestellt ist, widmen. Die Arbeitszeit des Lehrpersonals versteht sich als
-Jahresarbeitszeit.
-1
+<sup>1</sup> Erweist sich eine Kündigung als rechtlich unbegründet, wird die Lehrperson wieder in die Funktion eingegliedert, falls sie selbst und die Anstellungsbehörde diese Wiedereingliederung akzeptieren.
 
-Art. 54
+<sup>2</sup> Falls eine der Parteien die Wiedereingliederung verweigert, hat die Lehrperson Anspruch auf eine Entschädigung, die aufgrund des Alters und der Anzahl Dienstjahre berechnet wird, und deren Betrag höchstens einem Jahresgehalt entspricht, falls die zuständige Behörde die Wiedereingliederung verweigert, und Anspruch auf höchstens sechs Monatsgehälter, falls die Lehrperson ihre Wiedereingliederung verweigert.
 
-Präsenzzeit am Schulort
+# 5 Schuldirektion der obligatorischen Schulzeit, der allgemeinen Mittelschulen und der Berufsfachschulen
 
-Die Lehrperson muss die ganze für die Ausübung ihrer Funktion und den
-reibungslosen Betrieb der Schule notwendige Zeit am Schulort anwesend
-sein.
-1
+###### Art. 70 Schuldirektion der obligatorischen Schulzeit
 
-Die Lehrpersonen der obligatorischen Schulzeit müssen vor und nach
-dem Unterricht beim Empfang der Schüler beziehungsweise bei Schulschluss am Unterrichtsort anwesend sein.
-2
+<sup>1</sup> Grundsätzlich verfügt jede Schule oder Schulgruppierung unter Vorbehalt von Absatz 5 über eine Schuldirektion. Die Verordnung legt die Bedingungen fest, die Anrecht auf die Anstellung eines Schuldirektors, gegebenenfalls eines Stellvertreters oder mehrerer Stellvertreter geben, dessen(deren) Titel und Aufgaben in der Verordnung geregelt sind.
 
-Die nötige Zeit für die Erfüllung der Aufgaben, die ausserhalb des Unterrichts vor den Schülern vorgesehen sind, liegt grundsätzlich ausserhalb der
-Schülerpräsenzzeit.
-3
+<sup>2</sup> Mehrere Gemeinden, die nur über eine kleine Schülerzahl verfügen, müssen sich zusammenschliessen, um die Bedingungen für die Anstellung eines Schuldirektors zu erfüllen.
 
-Art. 55
+<sup>3</sup> Dem Schuldirektor obliegt die Verantwortung für eine Primarschule und/oder eine Orientierungsschule.
 
-Weiterbildung
+<sup>4</sup> Gemäss den Bestimmungen der Verordnung und der Pflichtenhefte erstreckt sich der Autoritätsbereich des Schuldirektors auf alle Lehrpersonen und Schüler.
 
-Die Lehrperson ist für ihre Weiterbildung verantwortlich und muss sich
-deshalb über die didaktische, pädagogische, wissenschaftliche und technische Entwicklung und den sozialen Wandel auf dem Laufenden halten.
-1
+<sup>5</sup> Ist aufgrund der lokalen beziehungsweise regionalen Bedingungen oder aufgrund der Schülerzahlen die Ernennung eines Schuldirektors nicht möglich, wird ein Schulverantwortlicher eingesetzt.
 
-2
+###### Art. 71 Anstellungsbehörde für die Schuldirektoren oder die Schulverantwortlichen der obligatorischen Schulzeit
 
-Die Weiterbildung umfasst folgende Elemente:
+<sup>1</sup> Die kommunale oder interkommunale Behörde ist für die Anstellung beziehungsweise Entlassung des Schuldirektors oder des Schulverantwortlichen zuständig.
 
-a)
+<sup>2</sup> Der Schuldirektor gibt für die Kandidaten einer hierarchischen Funktion seine Vormeinung ab.
 
-b)
-c)
+###### Art. 72 Schuldirektion der allgemeinen Mittelschulen und der Berufsfachschulen
 
-einen obligatorischen Teil, kollektiv oder individuell, der mit Genehmigung des Departements oder von einer vom Departement beauftragten Institution organisiert wird; unabhängig vom Beschäftigungsgrad
-ist dieser Teil für alle Lehrpersonen verpflichtend;
-einen freiwilligen, individuell wählbaren Teil aus dem vom Departement anerkannten Kursangebot;
-einen von der Lehrperson selbst gewählten Teil.
+<sup>1</sup> Die kantonalen Schulen der allgemeinen Mittelschulen und der Berufsfachschulen werden von einer Schuldirektion geführt, die aus einem Schuldirektor besteht, unterstützt von Stellvertretern, deren Titel und Aufgaben in der Verordnung des Staatsrates nach Schulkategorien definiert sind.
 
-17
+###### Art. 73 Anstellungsbehörde für die Schuldirektoren der allgemeinen Mittelschulen und der Berufsfachschulen
 
-400.2
-Der Lehrperson kann der Besuch einer Weiterbildung während der Unterrichtszeit gestattet werden. Entsprechende schriftliche Gesuche sind im
-Voraus, mit Vormeinung der Schuldirektion und in Berücksichtigung des
-Zeitrahmens, der für die Bearbeitung nötig ist, an die zuständige Dienststelle zu richten.
-3
+<sup>1</sup> Auf Vorschlag des Departements werden die Schuldirektoren und Inhaber hierarchischer Funktionen vom Staatsrat angestellt.
 
-Das Departement bestimmt die Modalitäten und Bedingungen für den Besuch der Weiterbildungskurse, je nachdem ob diese während oder ausserhalb der Unterrichtszeit organisiert werden.
-4
+<sup>2</sup> Der Schuldirektor gibt für die Kandidaten einer hierarchischen Funktion seine Vormeinung ab.
 
-Art. 56
+###### Art. 74 Dienstverhältnisse
 
-Pflicht zur Übernahme von Stellvertretungen
+<sup>1</sup> Das Dienstverhältnis der Schuldirektoren und die Anwendung der Disziplinarmassnahmen unterliegen denselben Bestimmungen wie jene der Lehrpersonen. Die Bestimmungen dieses Kapitels bleiben vorbehalten.
 
-Im Falle einer kurzen Abwesenheit einer Lehrperson trifft die Schuldirektion die nötigen Massnahmen für deren Stellvertretung.
-1
+###### Art. 75 Allgemeiner Auftrag
 
-Die Schuldirektion setzt in erster Linie die anderen verfügbaren Lehrpersonen ein.
-2
+<sup>1</sup> Die Schuldirektion übernimmt die allgemeine pädagogische und administrative Verwaltung der Schule, die sie leitet. Der Schuldirektor ist der direkte Vorgesetzte der unter seiner Verantwortung stehenden Lehrpersonen.
 
-An der Orientierungsschule, der allgemeinen Mittelschule und der Berufsfachschule kann die Schuldirektion eine Lehrperson beauftragen, einen
-Kollegen in Übereinstimmung mit den Bestimmungen der Verordnung zu
-vertreten, ohne dafür zusätzlich entlöhnt zu werden.
-3
+###### Art. 76 Pädagogische Hierarchie der obligatorischen Schulzeit
 
-Art. 57
+<sup>1</sup> In allen pädagogischen Fragen ist der Schuldirektor dem Departement unterstellt, das vom Schulinspektor vertreten wird.
 
-Abwesenheiten
+###### Art. 77 Ausbildung
 
-Die Lehrperson darf der Schule nicht ohne triftige und durch ihre direkten
-Vorgesetzten akzeptierte Gründe fernbleiben.
-1
+<sup>1</sup> Die Mitglieder der Schuldirektion müssen die vom Departement verlangte spezifische Ausbildung absolvieren. Dieses kann gleichwertige Ausbildungen anerkennen.
 
-Wenn eine Lehrperson gezwungen ist, der Schule fernzubleiben, muss sie
-die Schuldirektion ihrer Schule oder ihren direkten Vorgesetzten sofort davon in Kenntnis setzen, welche(r) die notwendigen Vorkehrungen für ihre
-Stellvertretung trifft.
-2
+###### Art. 78 Rechte und Befugnisse
 
-4.6 Dienstverhältnisse
-Art. 58
+<sup>1</sup> Der Schuldirektor trägt die Hauptverantwortung für die Schule, für die er ernannt ist.
 
-Statut der Lehrperson
+<sup>2</sup> Die Befugnisse der Schuldirektion werden in der Verordnung und in den Pflichtenheften geregelt.
 
-Als Lehrperson im Sinne des vorliegenden Gesetzes gilt die Person, die
-für eine bestimmte oder unbestimmte Zeit gemäss öffentlichem Recht
-durch die zuständige Behörde angestellt ist und entsprechend dem Gesetz
-über die Besoldung entlöhnt wird.
-1
+# 6 Pädagogische Berater
 
-18
+###### Art. 79 Allgemeiner Auftrag
 
-400.2
-Art. 59
+<sup>1</sup> Im Bereich des Sonderschulwesens sind die pädagogischen Berater damit beauftragt, die Abklärung zu koordinieren, über die Umsetzung der verschiedenen im Gesetz über das Sonderschulwesen vorgesehenen Massnahmen und Strukturen zu informieren und diese Umsetzung zu überwachen.
 
-Anstellungsverfügung
+<sup>2</sup> Sie arbeiten namentlich mit den Eltern, den Schulinspektoren, den kommunalen oder interkommunalen Behörden sowie mit den Verantwortlichen der Kinder mit besonderen Bedürfnissen zusammen.
 
-Das dem vorliegenden Gesetz unterstellte Lehrpersonal wird mittels einer
-schriftlichen Verfügung der zuständigen Behörde angestellt.
-1
+###### Art. 80 Dienstverhältnisse
 
-2
+<sup>1</sup> Die Dienstverhältnisse der pädagogischen Berater werden unter Vorbehalt der im vorliegenden Kapitel vorgesehenen Bestimmungen von den gleichen Bestimmungen geregelt wie die Dienstverhältnisse der Schulinspektoren.
 
-Die Verfügung beinhaltet:
+# 7 Inspektoren der Schulen der obligatorischen Schulzeit
 
-a)
-b)
-c)
-d)
-e)
-f)
+###### Art. 81 Allgemeiner Auftrag
 
-die Art der Anstellung (provisorisch, bestimmte oder unbestimmte
-Zeit);
-die zu besetzende(n) Stelle(n);
-den Beschäftigungsgrad, gegebenenfalls die Anstellungsrate;
-die Lohnklasse und die Berechnungskriterien;
-die Pensionskasse;
-das Datum des Stellenantritts.
+<sup>1</sup> Der Schulinspektor ist der Vertreter des Departements in den Schulen. In dieser Funktion koordiniert und leitet er sämtliche pädagogischen Belange der Schulen der ihm anvertrauten Schulregion.
 
-Art. 60
-1
+<sup>2</sup> Er wacht über die Anwendung der kantonalen Bildungs- und Erziehungspolitik. Die Funktion des Inspektors beinhaltet Direktions- und Kontrollaufgaben, Beratung, Koordination und pädagogische Begleitung, Zusammenarbeit, Beziehungen und Vorausplanung. Das Departement kann ihm spezielle Mandate übertragen.
 
-Probezeit
+<sup>3</sup> Ihm obliegt die Beaufsichtigung des Unterrichts. Er fördert eine angenehme Schulatmosphäre.
 
-Im Allgemeinen werden Lehrpersonen für ein Jahr auf Probe angestellt.
+<sup>4</sup> Er entwickelt im Rahmen von Arbeitsgruppen Verfahren zur Evaluation der Schulen.
 
-Die zuständige Behörde kann die Anstellung auf Probe um ein Jahr verlängern, um es der Lehrperson zu ermöglichen, ihre pädagogischen Leistungen oder ihr Verhalten zu verbessern. Die Verlängerung wird bis zum 1.
-Mai mitgeteilt. *
-2
+###### Art. 82 Anstellungsbehörde
 
-Die zuständige Behörde kann von einer Anstellung auf Probe absehen
-und eine Lehrperson direkt auf unbestimmte Zeit anstellen, wenn die
-betroffene Lehrperson bereits eine fünfjährige Unterrichtserfahrung vorweisen kann und sie an ihrer früheren Stelle ebenso lange angestellt war.
-3
+<sup>1</sup> Der Staatsrat stellt die Schulinspektoren an. Er legt ihr Pflichtenheft fest.
 
-Während einer Anstellung auf Probe kann das Dienstverhältnis beidseitig
-grundsätzlich nur auf Ende des Verwaltungsjahres durch eine spätestens
-bis zum 1. Mai eröffnete Verfügung gekündigt werden. Diese Fristen können im gegenseitigen Einverständnis geändert werden. *
-4
+###### Art. 83 Administrative und pädagogische Aufgaben
 
-Art. 61
+<sup>1</sup> Der Schulinspektor hat pädagogische und administrative Aufgaben zu erfüllen. Er führt die administrativen Aufgaben im Zusammenhang mit seiner Funktion aus und gibt seiner Dienststelle ausserdem periodisch Rechenschaft über seine Tätigkeit ab.
 
-Anstellung auf unbestimmte Zeit
+<sup>2</sup> Die Aufgaben des Schulinspektors sind der Schulstufe entsprechend im Pflichtenheft detailliert aufgeführt.
 
-Im Allgemeinen folgt auf eine Anstellung auf Probe die Anstellung auf unbestimmte Zeit.
-1
+###### Art. 84 Anstellungsbedingungen
 
-Die Anstellung auf unbestimmte Zeit erfolgt basierend auf einem Bericht
-der Schuldirektion und des Schulinspektors per schriftlichen Neuentscheid
-der zuständigen Behörde.
-2
+<sup>1</sup> Der Kandidat für das Amt als Schulinspektor hat folgende Bedingungen zu erfüllen:
 
-19
+- a) menschliche Qualitäten und berufliche Kompetenzen nachweisen;
+- b) im Besitz der durch das Gesetz vorgesehenen oder als gleichwertig anerkannten Titel sein;
+- c) über pädagogische Erfahrung verfügen;
+- d) die vom Departement verlangte Ausbildung absolvieren.
 
-400.2
-Art. 62
+<sup>2</sup> Das Departement kann zusätzliche Anforderungen stellen.
 
-Anstellung auf bestimmte Zeit
+###### Art. 85 Besonderheiten des Statuts des Schulinspektors
 
-Am Ende der Anstellung auf Probe und soweit die Person zufrieden stellend arbeitet, bildet die Anstellung auf bestimmte Zeit eine Ausnahme und
-muss durch spezielle Umstände (namentlich Auflösung von Klassen), durch
-persönliche Gründe der Lehrperson (namentlich Pensionierung) oder durch
-gegenseitige Vereinbarung gerechtfertigt sein.
-1
+<sup>1</sup> Die Bestimmungen des Gesetzes über das Personal des Staates Wallis werden für die Schulinspektoren in den folgenden Punkten angewendet:
 
-Art. 63
-1
+- a) jährliche Arbeitszeit;
+- b) tägliche Arbeitszeit;
+- c) Ferienanspruch;
+- d) Disziplinarmassnahmen.
 
-Beendigung des Dienstverhältnisses ohne Kündigung
+###### Art. 86 Administrative Zugehörigkeit
 
-Das Dienstverhältnis endet ohne Kündigung:
+<sup>1</sup> Das Departement bestimmt die administrative Zugehörigkeit des Schulinspektors.
 
-a)
-b)
-c)
-d)
+###### Art. 87 Besoldung
 
-bei der von der AHV gesetzlich vorgesehenen Altersgrenze;
-beim Tod des Betroffenen;
-drei Monate nach dem Verschollensein des Betroffenen bei Todesgefahr oder ohne Nachricht zu hinterlassen;
-nach Ablauf der Anstellung auf bestimmte Zeit, ausser bei einer Verlängerung der Anstellung.
+<sup>1</sup> Die Besoldung wird im Gesetz über die Besoldung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule geregelt.
 
-Art. 64
+# 7a Rechtsmittel \*
 
-Ordentliche Kündigung einer Anstellung auf unbestimmte Zeit
-durch die zuständige Behörde
+###### Art. 87a \* Rechtsmittel
 
-Während einer Anstellung auf unbestimmte Zeit kann die zuständige Behörde aus objektiven Gründen das Dienstverhältnis auf Ende des Verwaltungsjahres durch eine spätestens bis zum 1. Mai eröffnete Verfügung kündigen.
-1
+<sup>1</sup> Die von einem Dienstchef erlassene Verfügung kann innert 30 Tagen seit ihrer Eröffnung beim Staatsrat angefochten werden. Innert derselben Frist kann die vom Departementsvorsteher oder vom Staatsrat erlassene Verfügung mittels Verwaltungsgerichtsbeschwerde bei der öffentlich-rechtlichen Abteilung des Kantonsgerichts angefochten werden.
 
-2
+<sup>2</sup> Die Beschwerde hat keine aufschiebende Wirkung. Die Verfügungs- oder Beschwerdeinstanz kann der mit dem Besoldungsanspruch verbundenen aufschiebenden Wirkung im Falle einer Beschwerde gegen einen Entscheid, der das Ende des Dienstverhältnisses vorsieht, zustimmen beziehungsweise sie wiederherstellen, sofern die betroffene Person belegen kann, dass sie ein Besoldungsausfall in eine heikle finanzielle Situation bringen würde und dass sie auf keine andere ausreichende Einnahmequelle zurückgreifen kann.
 
-Ein solcher Grund liegt namentlich in folgenden Fällen vor: *
+<sup>3</sup> Wird die Beschwerde abgewiesen, sind die unter aufschiebender Wirkung erhaltenen Leistungen stets zurückzuerstatten.
 
-a)
-b)
-c)
+<sup>4</sup> Im Übrigen sind die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
 
-wiederholte oder dauerhafte Mängel bei den Leistungen und/oder
-beim Verhalten;
-mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen
-Aufgaben zu erfüllen;
-Wegfall einer der in der Verordnung oder Anstellungsverfügung festgelegten Anstellungsbedingungen.
+# 8 Übergangs- und Schlussbestimmungen
 
-Im Falle einer Arbeitsunfähigkeit infolge Krankheit oder Unfalls während
-der Kündigungsfrist, wird die Kündigungsfrist von vier Monaten um die Dauer der effektiven Anzahl Tage der Arbeitsunfähigkeit, höchstens aber um 30
-Tage während des ersten Dienstjahres, um 90 Tage während des zweiten
-und dritten Dienstjahres sowie um 180 Tage ab dem vierten Dienstjahr verlängert. *
-3
+###### Art. 88 Bestehende Dienstverhältnisse
 
-20
+<sup>1</sup> Vor Inkrafttreten des vorliegenden Gesetzes bereits bestehende Dienstverhältnisse werden automatisch gemäss den neuen Gesetzesbestimmungen übernommen, ausser wenn sie aufgrund des alten Gesetzes durch eine Auflösung oder Nichterneuerung aufgehoben wurden.
 
-400.2
-Art. 65
+###### Art. 89 Hängige Verfahren
 
-Kündigung einer unbefristeten Anstellung durch die zuständige
-Anstellungsbehörde bei bleibender Arbeitsunfähigkeit - Pensionierung
+<sup>1</sup> Vor dem Inkrafttreten des vorliegenden Gesetzes bereits eröffnete Verfahren werden nach altem Recht weiterbehandelt.
 
-Für das dem vorliegenden Gesetz unterstellte Personal sind die Bestimmungen des Gesetzes über das Personal des Staates Wallis anwendbar.
-1
+###### Art. 90 \* …
 
-Art. 66
+###### Art. 91 \* …
 
-Kündigung
+###### Art. 92 Änderung des geltenden Rechts
 
-Die auf unbestimmte Zeit angestellte Lehrperson kann das Arbeitsverhältnis auf Ende des laufenden Schuljahres mittels schriftlicher Kündigung spätestens bis zum 1. Mai auflösen. *
-1
+<sup>1</sup> Das Ausführungsgesetz über die Fachhochschule Wallis (HES-SO Wallis) vom 22. September 1999 wird geändert.
 
-Die zuständige Behörde kann auf Antrag der betreffenden Lehrperson auf
-eine Kündigung während des Schuljahres eintreten, sofern der Unterricht
-nicht darunter leidet.
-2
+<sup>2</sup> Das Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH Wallis) vom 26. Juni 2000 wird geändert.
 
-Art. 67
+<sup>3</sup> Das Gesetz über die Pädagogische Hochschule Wallis (PH-VS) vom 4.Oktober 1996 wird geändert.
 
-Aufhebung einer Stelle
+<sup>4</sup> Das Gesetz über die Besoldung des Lehrpersonals der Lehranstaltendes Kantons Wallis für eine höhere berufliche Ausbildung vom 13.Dezember 1995 wird geändert.
 
-Wird eine Stelle ganz oder teilweise aufgehoben, kann das Dienstverhältnis einer Lehrperson, die auf bestimmte oder unbestimmte Zeit angestellt
-ist, durch eine spätestens bis zum 1. Mai eröffnete Verfügung ganz oder
-teilweise auf Ende des Verwaltungsjahres aufgelöst werden. Erfolgt der
-Entscheid nach diesem Datum, beträgt die Kündigungsfrist vier Monate auf
-das Ende des Monats ab Datum der Eröffnung. *
-1
+<sup>5</sup> Das Gesetz über die Schaffung eines sozialpädagogischen Ausbildungszentrums vom 25. Januar 1989 wird geändert.
 
-In diesen Fällen schlägt die Anstellungsbehörde der betroffenen Lehrperson nach Möglichkeit eine entsprechende Stelle auf derselben Stufe vor.
-2
+###### Art. 93 Aufhebungen
 
-Art. 68
+<sup>1</sup> Das vorliegende Gesetz hebt alle ihm zuwiderlaufenden kantonalen Bestimmungen auf, namentlich:
 
-Auflösung des Dienstverhältnisses aus wichtigen Gründen
+- a) die Artikel 13, 75 bis 80, 82, 83 bis 88, 89d, 90 bis 90c, 95, 96, 98 und 103 bis 105 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962;
+- b) das Reglement über die Anstellungsbedingungen des Lehrpersonals der Primar-, der Sekundar- und der Mittelschulen vom 20. Juni 1963.
 
-Die zuständige Behörde kann die Anstellung einer Lehrperson unabhängig
-der Art ihrer Anstellung (für eine bestimmte oder unbestimmte Zeit) jederzeit aus wichtigen Gründen auflösen.
-1
+# T1 Übergangsbestimmungen der Änderung vom 09.05.2019 \*
 
-Als wichtiger Grund gilt namentlich jeder Umstand, unter welchem dem
-Arbeitgeber nach Treu und Glauben die Fortsetzung des Dienstverhältnisses nicht mehr zugemutet werden kann.
-2
+###### Art. T1-1 \* Hängige Verfahren
 
-Art. 69
+<sup>1</sup> Zum Zeitpunkt des Inkrafttretens der Änderung des vorliegenden Gesetzes hängige Verfahren werden nach den Bestimmungen des bisherigen Rechts zu Ende geführt.
 
-Auswirkungen einer rechtlich unbegründeten Kündigung
+###### Art. T1-2 \* Zum Zeitpunkt des Inkrafttretens der Änderung bestehende Dienstverhältnisse
 
-Erweist sich eine Kündigung als rechtlich unbegründet, wird die Lehrperson wieder in die Funktion eingegliedert, falls sie selbst und die Anstellungsbehörde diese Wiedereingliederung akzeptieren.
-1
+<sup>1</sup> Für das Lehrpersonal, das zum Zeitpunkt des Inkrafttretens der Änderung dieses Gesetzes auf Probe angestellt ist, kann das Dienstverhältnis beidseitig grundsätzlich nur auf Ende des Verwaltungsjahres durch eine spätestens bis zum 1. Mai eröffnete Verfügung gekündigt werden. Diese Fristen können im gegenseitigen Einverständnis geändert werden.
 
-21
+<sup>2</sup> Die zuständige Behörde kann die Anstellung auf Probe um ein Jahr verlängern, um es der unter Absatz 1 genannten Lehrperson zu ermöglichen, ihre pädagogischen Leistungen oder ihr Verhalten zu verbessern. Die Verlängerung wird bis zum 1. Mai mitgeteilt.
 
-400.2
-Falls eine der Parteien die Wiedereingliederung verweigert, hat die Lehrperson Anspruch auf eine Entschädigung, die aufgrund des Alters und der
-Anzahl Dienstjahre berechnet wird, und deren Betrag höchstens einem
-Jahresgehalt entspricht, falls die zuständige Behörde die Wiedereingliederung verweigert, und Anspruch auf höchstens sechs Monatsgehälter, falls
-die Lehrperson ihre Wiedereingliederung verweigert.
-2
+<sup>3</sup> Die Anstellung auf bestimmte oder unbestimmte Zeit einer zum Zeitpunkt des Inkrafttretens der Änderung des vorliegenden Gesetzes auf Probe angestellten Lehrperson ist Gegenstand eines schriftlichen Neuentscheids der zuständigen Behörde.
 
-5 Schuldirektion der obligatorischen Schulzeit, der allgemeinen
-Mittelschulen und der Berufsfachschulen
-Art. 70
+CSW BO/Abl. 38/2011, 52/2011
 
-Schuldirektion der obligatorischen Schulzeit
+# Änderungstabelle - Nach Beschluss
 
-Grundsätzlich verfügt jede Schule oder Schulgruppierung unter Vorbehalt
-von Absatz 5 über eine Schuldirektion. Die Verordnung legt die Bedingungen fest, die Anrecht auf die Anstellung eines Schuldirektors, gegebenenfalls eines Stellvertreters oder mehrerer Stellvertreter geben, dessen(deren) Titel und Aufgaben in der Verordnung geregelt sind.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 14.09.2011 | 01.09.2012 | Erlass | Erstfassung | BO/Abl. 38/2011, 52/2011 |
+| 18.12.2014 | 01.08.2015 | Art. 60 Abs. 2 | geändert | BO/Abl. 5/2015, 24/2015 |
+| 18.12.2014 | 01.08.2015 | Art. 60 Abs. 4 | geändert | BO/Abl. 5/2015, 24/2015 |
+| 18.12.2014 | 01.08.2015 | Art. 64 Abs. 2 | eingefügt | BO/Abl. 5/2015, 24/2015 |
+| 18.12.2014 | 01.08.2015 | Art. 64 Abs. 3 | eingefügt | BO/Abl. 5/2015, 24/2015 |
+| 18.12.2014 | 01.08.2015 | Art. 66 Abs. 1 | geändert | BO/Abl. 5/2015, 24/2015 |
+| 18.12.2014 | 01.08.2015 | Art. 67 Abs. 1 | geändert | BO/Abl. 5/2015, 24/2015 |
+| 12.05.2016 | 01.12.2016 | Art. 3 Abs. 2 | geändert | BO/Abl. 24/2016, 42/2016 |
+| 12.05.2016 | 01.12.2016 | Art. 12 Abs. 1 | geändert | BO/Abl. 24/2016, 42/2016 |
+| 14.12.2018 | 01.01.2020 | Art. 63 Abs. 1, a) | geändert | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 65 | Titel geändert | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 65a | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 66 Abs. 3 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 09.05.2019 | 01.01.2020 | Art. 12 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 12 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 12 Abs. 4 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 26 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 26 Abs. 3 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 41a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 45a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1, a) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1, b) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1, c) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1, d) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 1, e) | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 3 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46 Abs. 4 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46b | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46c | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46d | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46e | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46f | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 46g | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 58 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 59 Abs. 2, a) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 59 Abs. 2, f) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 59 Abs. 2, g) | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 Abs. 3 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60 Abs. 4 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 60a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 61 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 61 Abs. 2 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 62 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 64 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 66 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 68 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titel 7a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 87a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 90 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 91 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titel T1 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-2 | eingefügt | RO/AGS 2020-007, 2020-008 |
 
-Mehrere Gemeinden, die nur über eine kleine Schülerzahl verfügen, müssen sich zusammenschliessen, um die Bedingungen für die Anstellung eines Schuldirektors zu erfüllen.
-2
+# Änderungstabelle - Nach Artikel
 
-Dem Schuldirektor obliegt die Verantwortung für eine Primarschule
-und/oder eine Orientierungsschule.
-3
-
-Gemäss den Bestimmungen der Verordnung und der Pflichtenhefte erstreckt sich der Autoritätsbereich des Schuldirektors auf alle Lehrpersonen
-und Schüler.
-4
-
-Ist aufgrund der lokalen beziehungsweise regionalen Bedingungen oder
-aufgrund der Schülerzahlen die Ernennung eines Schuldirektors nicht möglich, wird ein Schulverantwortlicher eingesetzt.
-5
-
-Art. 71
-
-Anstellungsbehörde für die Schuldirektoren oder die Schulverantwortlichen der obligatorischen Schulzeit
-
-Die kommunale oder interkommunale Behörde ist für die Anstellung beziehungsweise Entlassung des Schuldirektors oder des Schulverantwortlichen
-zuständig.
-1
-
-Der Schuldirektor gibt für die Kandidaten einer hierarchischen Funktion
-seine Vormeinung ab.
-2
-
-22
-
-400.2
-Art. 72
-
-Schuldirektion der allgemeinen Mittelschulen und der Berufsfachschulen
-
-Die kantonalen Schulen der allgemeinen Mittelschulen und der Berufsfachschulen werden von einer Schuldirektion geführt, die aus einem Schuldirektor besteht, unterstützt von Stellvertretern, deren Titel und Aufgaben in
-der Verordnung des Staatsrates nach Schulkategorien definiert sind.
-1
-
-Art. 73
-
-Anstellungsbehörde für die Schuldirektoren der allgemeinen
-Mittelschulen und der Berufsfachschulen
-
-Auf Vorschlag des Departements werden die Schuldirektoren und Inhaber
-hierarchischer Funktionen vom Staatsrat angestellt.
-1
-
-Der Schuldirektor gibt für die Kandidaten einer hierarchischen Funktion
-seine Vormeinung ab.
-2
-
-Art. 74
-
-Dienstverhältnisse
-
-Das Dienstverhältnis der Schuldirektoren und die Anwendung der Disziplinarmassnahmen unterliegen denselben Bestimmungen wie jene der
-Lehrpersonen. Die Bestimmungen dieses Kapitels bleiben vorbehalten.
-1
-
-Art. 75
-
-Allgemeiner Auftrag
-
-Die Schuldirektion übernimmt die allgemeine pädagogische und
-administrative Verwaltung der Schule, die sie leitet. Der Schuldirektor ist
-der direkte Vorgesetzte der unter seiner Verantwortung stehenden Lehrpersonen.
-1
-
-Art. 76
-
-Pädagogische Hierarchie der obligatorischen Schulzeit
-
-In allen pädagogischen Fragen ist der Schuldirektor dem Departement unterstellt, das vom Schulinspektor vertreten wird.
-1
-
-Art. 77
-
-Ausbildung
-
-Die Mitglieder der Schuldirektion müssen die vom Departement verlangte
-spezifische Ausbildung absolvieren. Dieses kann gleichwertige Ausbildungen anerkennen.
-1
-
-23
-
-400.2
-Art. 78
-
-Rechte und Befugnisse
-
-Der Schuldirektor trägt die Hauptverantwortung für die Schule, für die er
-ernannt ist.
-1
-
-Die Befugnisse der Schuldirektion werden in der Verordnung und in den
-Pflichtenheften geregelt.
-2
-
-6 Pädagogische Berater
-Art. 79
-
-Allgemeiner Auftrag
-
-Im Bereich des Sonderschulwesens sind die pädagogischen Berater damit
-beauftragt, die Abklärung zu koordinieren, über die Umsetzung der verschiedenen im Gesetz über das Sonderschulwesen vorgesehenen Massnahmen und Strukturen zu informieren und diese Umsetzung zu überwachen.
-1
-
-Sie arbeiten namentlich mit den Eltern, den Schulinspektoren, den kommunalen oder interkommunalen Behörden sowie mit den Verantwortlichen
-der Kinder mit besonderen Bedürfnissen zusammen.
-2
-
-Art. 80
-
-Dienstverhältnisse
-
-Die Dienstverhältnisse der pädagogischen Berater werden unter Vorbehalt
-der im vorliegenden Kapitel vorgesehenen Bestimmungen von den gleichen
-Bestimmungen geregelt wie die Dienstverhältnisse der Schulinspektoren.
-1
-
-7 Inspektoren der Schulen der obligatorischen Schulzeit
-Art. 81
-
-Allgemeiner Auftrag
-
-Der Schulinspektor ist der Vertreter des Departements in den Schulen. In
-dieser Funktion koordiniert und leitet er sämtliche pädagogischen Belange
-der Schulen der ihm anvertrauten Schulregion.
-1
-
-Er wacht über die Anwendung der kantonalen Bildungs- und Erziehungspolitik. Die Funktion des Inspektors beinhaltet Direktions- und Kontrollaufgaben, Beratung, Koordination und pädagogische Begleitung, Zusammenarbeit, Beziehungen und Vorausplanung. Das Departement kann ihm spezielle Mandate übertragen.
-2
-
-24
-
-400.2
-Ihm obliegt die Beaufsichtigung des Unterrichts. Er fördert eine angenehme Schulatmosphäre.
-3
-
-Er entwickelt im Rahmen von Arbeitsgruppen Verfahren zur Evaluation der
-Schulen.
-4
-
-Art. 82
-1
-
-Anstellungsbehörde
-
-Der Staatsrat stellt die Schulinspektoren an. Er legt ihr Pflichtenheft fest.
-
-Art. 83
-
-Administrative und pädagogische Aufgaben
-
-Der Schulinspektor hat pädagogische und administrative Aufgaben zu erfüllen. Er führt die administrativen Aufgaben im Zusammenhang mit seiner
-Funktion aus und gibt seiner Dienststelle ausserdem periodisch Rechenschaft über seine Tätigkeit ab.
-1
-
-Die Aufgaben des Schulinspektors sind der Schulstufe entsprechend im
-Pflichtenheft detailliert aufgeführt.
-2
-
-Art. 84
-
-Anstellungsbedingungen
-
-Der Kandidat für das Amt als Schulinspektor hat folgende Bedingungen zu
-erfüllen:
-1
-
-a)
-b)
-c)
-d)
-2
-
-menschliche Qualitäten und berufliche Kompetenzen nachweisen;
-im Besitz der durch das Gesetz vorgesehenen oder als gleichwertig
-anerkannten Titel sein;
-über pädagogische Erfahrung verfügen;
-die vom Departement verlangte Ausbildung absolvieren.
-
-Das Departement kann zusätzliche Anforderungen stellen.
-
-Art. 85
-
-Besonderheiten des Statuts des Schulinspektors
-
-Die Bestimmungen des Gesetzes über das Personal des Staates Wallis
-werden für die Schulinspektoren in den folgenden Punkten angewendet:
-1
-
-a)
-b)
-c)
-d)
-
-jährliche Arbeitszeit;
-tägliche Arbeitszeit;
-Ferienanspruch;
-Disziplinarmassnahmen.
-
-25
-
-400.2
-Art. 86
-
-Administrative Zugehörigkeit
-
-Das Departement bestimmt die administrative Zugehörigkeit des Schulinspektors.
-1
-
-Art. 87
-
-Besoldung
-
-Die Besoldung wird im Gesetz über die Besoldung des Lehrpersonals der
-obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule geregelt.
-1
-
-8 Übergangs- und Schlussbestimmungen
-Art. 88
-
-Bestehende Dienstverhältnisse
-
-Vor Inkrafttreten des vorliegenden Gesetzes bereits bestehende Dienstverhältnisse werden automatisch gemäss den neuen Gesetzesbestimmungen übernommen, ausser wenn sie aufgrund des alten Gesetzes durch
-eine Auflösung oder Nichterneuerung aufgehoben wurden.
-1
-
-Art. 89
-
-Hängige Verfahren
-
-Vor dem Inkrafttreten des vorliegenden Gesetzes bereits eröffnete Verfahren werden nach altem Recht weiterbehandelt.
-1
-
-Art. 90
-
-Beschwerdeinstanzen
-
-Gegen Entscheide des Departements im Zusammenhang mit dem vorliegenden Gesetz kann beim Staatsrat Beschwerde eingereicht werden; vorbehalten bleibt die Beschwerde an das Kantonsgericht.
-1
-
-Gegen Entscheide des Staatsrates im Zusammenhang mit dem vorliegenden Gesetz kann beim Kantonsgericht Beschwerde eingereicht werden.
-2
-
-Art. 91
-
-Verfahren
-
-Das Beschwerdeverfahren wird im Gesetz über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege geregelt.
-1
-
-26
-
-400.2
-Art. 92
-
-Änderung des geltenden Rechts
-
-Das Ausführungsgesetz über die Fachhochschule Wallis (HES-SO Wallis)
-vom 22. September 1999 wird geändert.
-1
-
-Das Gesetz über das Dienstverhältnis des Personals der Fachhochschule
-Wallis (FH Wallis) vom 26. Juni 2000 wird geändert.
-2
-
-Das Gesetz über die Pädagogische Hochschule Wallis (PH-VS) vom
-4.Oktober 1996 wird geändert.
-3
-
-Das Gesetz über die Besoldung des Lehrpersonals der Lehranstaltendes
-Kantons Wallis für eine höhere berufliche Ausbildung vom 13.Dezember
-1995 wird geändert.
-4
-
-Das Gesetz über die Schaffung eines sozialpädagogischen Ausbildungszentrums vom 25. Januar 1989 wird geändert.
-5
-
-Art. 93
-
-Aufhebungen
-
-Das vorliegende Gesetz hebt alle ihm zuwiderlaufenden kantonalen Bestimmungen auf, namentlich:
-1
-
-a)
-
-b)
-
-die Artikel 13, 75 bis 80, 82, 83 bis 88, 89d, 90 bis 90c, 95, 96, 98 und
-103 bis 105 des Gesetzes über das öffentliche Unterrichtswesen vom
-4. Juli 1962;
-das Reglement über die Anstellungsbedingungen des Lehrpersonals
-der Primar-, der Sekundar- und der Mittelschulen vom 20. Juni 1963.
-
-27
-
-400.2
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-14.09.2011
-
-Inkrafttreten
-01.09.2012
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-18.12.2014
-
-01.08.2015
-
-Art. 60 Abs. 2
-
-geändert
-
-18.12.2014
-
-01.08.2015
-
-Art. 60 Abs. 4
-
-geändert
-
-18.12.2014
-
-01.08.2015
-
-Art. 64 Abs. 2
-
-eingefügt
-
-18.12.2014
-
-01.08.2015
-
-Art. 64 Abs. 3
-
-eingefügt
-
-18.12.2014
-
-01.08.2015
-
-Art. 66 Abs. 1
-
-geändert
-
-18.12.2014
-
-01.08.2015
-
-Art. 67 Abs. 1
-
-geändert
-
-12.05.2016
-
-01.12.2016
-
-Art. 3 Abs. 2
-
-geändert
-
-12.05.2016
-
-01.12.2016
-
-Art. 12 Abs. 1
-
-geändert
-
-28
-
-Quelle Publikation
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 24/2016,
-42/2016
-BO/Abl. 24/2016,
-42/2016
-
-400.2
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-14.09.2011
-
-Inkrafttreten
-01.09.2012
-
-Änderung
-Erstfassung
-
-Art. 3 Abs. 2
-
-12.05.2016
-
-01.12.2016
-
-geändert
-
-Art. 12 Abs. 1
-
-12.05.2016
-
-01.12.2016
-
-geändert
-
-Art. 60 Abs. 2
-
-18.12.2014
-
-01.08.2015
-
-geändert
-
-Art. 60 Abs. 4
-
-18.12.2014
-
-01.08.2015
-
-geändert
-
-Art. 64 Abs. 2
-
-18.12.2014
-
-01.08.2015
-
-eingefügt
-
-Art. 64 Abs. 3
-
-18.12.2014
-
-01.08.2015
-
-eingefügt
-
-Art. 66 Abs. 1
-
-18.12.2014
-
-01.08.2015
-
-geändert
-
-Art. 67 Abs. 1
-
-18.12.2014
-
-01.08.2015
-
-geändert
-
-Quelle Publikation
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 24/2016,
-42/2016
-BO/Abl. 24/2016,
-42/2016
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 5/2015,
-24/2015
-BO/Abl. 5/2015,
-24/2015
-
-29
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 14.09.2011 | 01.09.2012 | Erstfassung | BO/Abl. 38/2011, 52/2011 |
+| Art. 3 Abs. 2 | 12.05.2016 | 01.12.2016 | geändert | BO/Abl. 24/2016, 42/2016 |
+| Art. 12 Abs. 1 | 12.05.2016 | 01.12.2016 | geändert | BO/Abl. 24/2016, 42/2016 |
+| Art. 12 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 12 Abs. 1<sup>bis</sup> | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 12 Abs. 4 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 26 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 26 Abs. 3 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 41a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 45a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46 | 09.05.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1, a) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1, b) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1, c) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1, d) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 1, e) | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 3 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 46 Abs. 4 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46b | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46c | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46d | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46e | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46f | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 46g | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 58 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 59 Abs. 2, a) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 59 Abs. 2, f) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 59 Abs. 2, g) | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 60 | 09.05.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 60 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 60 Abs. 2 | 18.12.2014 | 01.08.2015 | geändert | BO/Abl. 5/2015, 24/2015 |
+| Art. 60 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 60 Abs. 2<sup>bis</sup> | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 60 Abs. 3 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 60 Abs. 4 | 18.12.2014 | 01.08.2015 | geändert | BO/Abl. 5/2015, 24/2015 |
+| Art. 60 Abs. 4 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 60a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 61 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 61 Abs. 2 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 62 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 63 Abs. 1, a) | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 64 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 64 Abs. 2 | 18.12.2014 | 01.08.2015 | eingefügt | BO/Abl. 5/2015, 24/2015 |
+| Art. 64 Abs. 3 | 18.12.2014 | 01.08.2015 | eingefügt | BO/Abl. 5/2015, 24/2015 |
+| Art. 65 | 14.12.2018 | 01.01.2020 | Titel geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 65a | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 66 Abs. 1 | 18.12.2014 | 01.08.2015 | geändert | BO/Abl. 5/2015, 24/2015 |
+| Art. 66 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 66 Abs. 3 | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 67 Abs. 1 | 18.12.2014 | 01.08.2015 | geändert | BO/Abl. 5/2015, 24/2015 |
+| Art. 68 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Titel 7a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 87a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 90 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 91 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Titel T1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. T1-1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. T1-2 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
