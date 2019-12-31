@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "956"
 title: "Gewerbepolizeiverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/956/versions/2641/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/956/versions/3520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10827"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gewerbepolizeiverordnung
 
 (GPV)
 
-vom 04.04.1995 (Stand 01.01.2014)
+vom 04.04.1995 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9a, 10 Absatz 3, 15 Absatz 2, 17 Absatz 2, 20a Absatz 3 und 22 Absatz 2 des Gewerbepolizeigesetzes vom 23. Januar 1995[^1],
+gestützt auf die §§ 9a, 10 Absatz 3, 15 Absatz 2, 17 Absatz 2, 20a Absatz 3, 22 Absatz 2 und 29e Absatz 2 des Gewerbepolizeigesetzes vom 23. Januar 1995[^1],
 
 auf Antrag des Polizei- und Umweltschutzdepartementes, \*
 
@@ -202,18 +202,69 @@ beschliesst:
 
 <sup>1</sup> Erlischt eine Bewilligung während einer Steuerperiode, wird die Steuer für die restlichen vollen Monate gutgeschrieben oder auf Gesuch zurückerstattet.
 
+# 7a Sexgewerbe \*
+
+###### § 18a \* Bewilligungsbehörde
+
+<sup>1</sup> Die Luzerner Polizei ist zuständig für die Erteilung von Bewilligungen für das Anbieten von Sexarbeit und das Zurverfügungstellen von Räumlichkeiten für Sexarbeit.
+
+###### § 18b \* Gesuchsbeilagen
+
+<sup>1</sup> Die gesuchstellende Person hat dem Gesuch um Bewilligung für das Anbieten von Sexarbeit oder für das Zurverfügungstellen von Räumlichkeiten für Sexarbeit beizulegen:
+
+- a. die Bescheinigung ihrer Handlungsfähigkeit,
+- b. eine Kopie ihres Passes oder ihrer Identitätskarte,
+- c den Beleg über ihre Aufenthaltsberechtigung mit Berechtigung zur Erwerbstätigkeit,
+- d. einen Strafregisterauszug.
+
+<sup>2</sup> Auf Verlangen der Luzerner Polizei hat sie zudem allfällige Strafurteile sowie Dokumentationen über die räumlichen Verhältnisse des Betriebs vorzulegen.
+
+###### § 18c \* Räumliche Vorschriften
+
+<sup>1</sup> Der Zugang zu Sexbetrieben aus bewilligten Gastgewerbebetrieben im Sinn von § 5 Absatz 1 des Gesetzes über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht vom 15. September 1997[^9] ist gestattet.
+
+<sup>2</sup> Sexbetriebe ab einer Grösse von 5 zur selben Zeit anwesenden Sexarbeiterinnen oder -arbeitern müssen über Rückzugsmöglichkeiten, namentlich Aufenthaltsräume oder Küchen mit Sitzgelegenheiten, sowie über Überwachungskameras bei den Eingängen verfügen.
+
+<sup>3</sup> Sexbetriebe ab einer Grösse von 10 zur selben Zeit anwesenden Sexarbeiterinnen oder -arbeitern müssen zusätzlich einen behindertengerechten Zugang haben und über ein rollstuhlgängiges Klosett sowie über Notrufknöpfe in den Zimmern verfügen.
+
+<sup>4</sup> Sexbetriebe ab einer Grösse von 20 zur selben Zeit anwesenden Personen müssen zusätzlich über Notausgänge verfügen.
+
+###### § 18d \* Vorbehalt für bestehende Betriebe
+
+<sup>1</sup> Für bewilligungspflichtige bestehende Betriebe sind die räumlichen Vorschriften anwendbar, soweit deren Befolgung technisch möglich, finanziell zumutbar und zweckmässig ist.
+
+###### § 18e \* Betriebliche Mindeststandards
+
+<sup>1</sup> Die Sexarbeiterinnen und -arbeiter dürfen maximal zu einer Abgabe von 40 Prozent des Entgelts für die angebotenen sexuellen Dienstleistungen verpflichtet werden. Mit der Abgabe sind allfällige von den Sexarbeiterinnen und -arbeitern zu bezahlende Eintrittsgebühren und Gebühren für die Benützung der Räume sowie für weitere Dienstleistungen der Bewilligungsinhaberinnen und -inhaber, wie Administration, Werbung oder Wäsche, ebenfalls abgegolten.
+
+<sup>2</sup> Die Bewilligungsinhaberinnen und -inhaber haben zu gewährleisten, dass die Sexarbeiterinnen und -arbeiter ihre Kundinnen und Kunden sowie die Art der sexuellen Dienstleistungen frei wählen können.
+
+###### § 18f \* Durchführung der Kontrolle
+
+<sup>1</sup> Zuständig für die Kontrollen nach § 29g des Gewerbepolizeigesetzes[^10] ist die Luzerner Polizei. Sie kann das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums des Kantons Luzern beiziehen.
+
+###### § 18g \* Gebühren
+
+<sup>1</sup> Die Gebühren für die Erteilung, die Verweigerung und den Entzug der Bewilligung betragen:
+
+- a. für Betriebe mit maximal 4 zur selben Zeit anwesenden Sexarbeiterinnen oder -arbeitern
+- b. für Betriebe mit 5 bis 9 zur selben Zeit anwesenden Sexarbeiterinnen oder -arbeitern
+- c. für Betriebe mit 10 und mehr zur selben Zeit anwesenden Sexarbeiterinnen oder -arbeitern
+
+<sup>2</sup> Im Übrigen richten sich die Gebühren nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^11].
+
 ## 8 Schlussbestimmungen
 
-###### § 19 Änderung von Erlassen[^9]
+###### § 19 Änderung von Erlassen[^12]
 
 ###### § 20 Aufhebung von Erlassen
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Verordnung über Automaten und Spiellokale vom 16. Oktober 1978[^10],
-- b. Verordnung über die Patenttaxen der Handelspolizei vom 18. Dezember 1978[^11],
-- c. Vollziehungsverordnung über die Ausverkäufe und Sonderverkäufe vom 28. Juni 1971[^12],
-- d. Vollziehungsverordnung zu den Gesetzen über die gewerbsmässige Vermittlung im Grundstückverkehr sowie über den gewerbsmässigen Handel mit Gülten und Schuldbriefen vom 6. August 1956[^13].
+- a. Verordnung über Automaten und Spiellokale vom 16. Oktober 1978[^13],
+- b. Verordnung über die Patenttaxen der Handelspolizei vom 18. Dezember 1978[^14],
+- c. Vollziehungsverordnung über die Ausverkäufe und Sonderverkäufe vom 28. Juni 1971[^15],
+- d. Vollziehungsverordnung zu den Gesetzen über die gewerbsmässige Vermittlung im Grundstückverkehr sowie über den gewerbsmässigen Handel mit Gülten und Schuldbriefen vom 6. August 1956[^16].
 
 ###### § 21 Inkrafttreten
 
@@ -227,6 +278,7 @@ G 1995 94
 |---|---|---|---|---|
 | Erlass | 04.04.1995 | 01.05.1995 | Erstfassung | G 1995 94 |
 | Ingress | 22.02.2005 | 01.04.2005 | geändert | G 2005 38 |
+| Ingress | 19.11.2019 | 01.01.2020 | geändert | G 2019-054 |
 | Titel 1 | 22.02.2005 | 01.04.2005 | aufgehoben | G 2005 38 |
 | § 1 | 22.02.2005 | 01.04.2005 | aufgehoben | G 2005 38 |
 | § 2 | 08.04.2003 | 01.01.2003 | aufgehoben | G 2003 78 |
@@ -244,6 +296,14 @@ G 1995 94
 | § 11a | 22.02.2005 | 01.04.2005 | eingefügt | G 2005 38 |
 | § 12 | 22.02.2005 | 01.04.2005 | geändert | G 2005 38 |
 | § 14 | 22.02.2005 | 01.04.2005 | geändert | G 2005 38 |
+| Titel 7a | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-054 |
+| § 18a | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-054 |
+| § 18b | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-054 |
+| § 18c | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-054 |
+| § 18d | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-054 |
+| § 18e | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-054 |
+| § 18f | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-054 |
+| § 18g | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-054 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -268,6 +328,15 @@ G 1995 94
 | 27.11.2012 | 01.01.2013 | § 3b Abs. 1 | geändert | G 2012 328 |
 | 30.04.2013 | 01.01.2014 | Titel 3 | eingefügt | G 2013 185 |
 | 30.04.2013 | 01.01.2014 | § 2b | eingefügt | G 2013 185 |
+| 19.11.2019 | 01.01.2020 | Ingress | geändert | G 2019-054 |
+| 19.11.2019 | 01.01.2020 | Titel 7a | eingefügt | G 2019-054 |
+| 19.11.2019 | 01.01.2020 | § 18a | eingefügt | G 2019-054 |
+| 19.11.2019 | 01.01.2020 | § 18b | eingefügt | G 2019-054 |
+| 19.11.2019 | 01.01.2020 | § 18c | eingefügt | G 2019-054 |
+| 19.11.2019 | 01.01.2020 | § 18d | eingefügt | G 2019-054 |
+| 19.11.2019 | 01.01.2020 | § 18e | eingefügt | G 2019-054 |
+| 19.11.2019 | 01.01.2020 | § 18f | eingefügt | G 2019-054 |
+| 19.11.2019 | 01.01.2020 | § 18g | eingefügt | G 2019-054 |
 
 [^1]: SRL Nr. 955
 [^2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 2a und 10 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
@@ -277,8 +346,11 @@ G 1995 94
 [^6]: Gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38), wurde in den §§ 4, 9 und 11 die Bezeichnung «Unterhaltungsgerät» durch «Geschicklichkeitsspielgerät» ersetzt.
 [^7]: SRL Nr. 955. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^8]: SRL Nr. 980
-[^9]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^10]: G 1978 118 (SRL Nr. 990)
-[^11]: G 1978 207 (SRL Nr. 959)
-[^12]: V XVIII 158 (SRL Nr. 956)
-[^13]: V XV 278 (SRL Nr. 967)
+[^9]: SRL Nr. 980
+[^10]: SRL Nr. 955
+[^11]: SRL Nr. 681
+[^12]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^13]: G 1978 118 (SRL Nr. 990)
+[^14]: G 1978 207 (SRL Nr. 959)
+[^15]: V XVIII 158 (SRL Nr. 956)
+[^16]: V XV 278 (SRL Nr. 967)
