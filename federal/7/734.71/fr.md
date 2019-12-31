@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20190601-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.71
 
 (OApEl)
-du 14 mars 2008 (Etat le 1er juin 2019)
+du 14 mars 2008 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 30, al. 2, de la loi fédérale du 23 mars 2007 sur l’approvisionnement en
@@ -211,12 +211,20 @@ Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur du 1er juin 2
 Installations électriques
 
 consommation propre, n’excédant pas 5000 MWh, il prend en compte, en dérogation
-à la méthode reposant sur les coûts de revient (al. 2), les frais d’acquisition, y compris les coûts destinés aux garanties d’origine, et ce jusqu’à concurrence du taux de
-rétribution déterminant, fixé aux annexes 1.1 à 1.5 de l’ordonnance du
-1er novembre 2017 sur l’encouragement de la production d’électricité issue
-d’énergies renouvelables (OEneR)9. Les taux de rétribution déterminants pour les
-installations de production mises en service avant le 1er janvier 2013 sont ceux
-applicables au 1er janvier 2013.
+à la méthode reposant sur les coûts de revient (al. 2), les frais d’acquisition, y
+compris les coûts destinés aux garanties d’origine, et ce jusqu’à concurrence du taux
+de rétribution déterminant, fixé aux annexes 1.1 à 1.5 de l’ordonnance du 1er novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables (OEneR)9. Sont déterminants:
+a.
+
+pour les installations de production mises en service avant le 1er janvier
+2013: les taux de rétribution applicables au 1er janvier 2013;
+
+b.
+
+pour les installations photovoltaïques d’une puissance inférieure à 100 kW:
+les taux de rétribution selon l’appendice 1.2 de l’ordonnance du 7 décembre
+1998 sur l’énergie, dans sa version en vigueur le 1er janvier 201710.11
+
 4 Si le gestionnaire du réseau de distribution fournit de l’électricité à ses consomma-
 
 teurs finaux avec approvisionnement de base conformément à l’art. 6, al. 5bis, LApEl, il utilise pour le marquage de l’électricité les garanties d’origine établies pour
@@ -226,7 +234,7 @@ cette électricité.
 système de rétribution de l’injection, qui obtiennent un financement des frais supplémentaires ou qui bénéficient de mesures de soutien cantonales ou communales
 comparables ne peuvent pas être pris en compte conformément à l’art. 6, al. 5bis,
 LApEl.
-Art. 4a10
+Art. 4a12
 
 Déduction des mesures de soutien en cas de prise en compte des frais
 d’acquisition dans la composante tarifaire due pour la fourniture
@@ -237,42 +245,42 @@ d’énergie
 installations de production du gestionnaire du réseau de distribution, celui-ci tient
 compte, dans le calcul des coûts maximaux pouvant être pris en compte dans ses
 tarifs, des rétributions uniques et contributions d’investissement, comme suit:
+a.
 
 9
 10
 11
+12
+13
 
 4
-
-a.
 
 rétribution unique allouée pour les installations photovoltaïques:
 1. si la rétribution unique a été fixée définitivement avant l’acquisition, le
 montant de celle-ci est déduit,
 2. si la rétribution unique n’a pas encore été fixée définitivement, une déduction est effectuée dès que le projet est inscrit sur la liste d’attente;
-cette déduction est déterminée sur la base des art. 7 et 38 OEneR11,
+cette déduction est déterminée sur la base des art. 7 et 38 OEneR13,
 3. si les frais d’acquisition sont pris en compte (art. 4, al. 3), 20 % du taux
 de rétribution déterminant sont déduits à titre forfaitaire, indépendamment du fait qu’une rétribution unique ait été accordée ou non;
-
-b.
-
-contribution d’investissement allouée pour les installations hydroélectriques
-ou pour les installations de biomasse:
-1. si la contribution d’investissement a été fixée définitivement avant
-l’acquisition, le montant de celle-ci est déduit,
-
 RS 730.03
+RO 1999 207, 2016 4617
+Nouvelle teneur selon le ch. III de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3479).
 Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur du 1er juin 2019 au 31 déc. 2022
 (RO 2019 1381).
 RS 730.03
 
 Approvisionnement en électricité. O
 
-2.
+b.
 
 734.71
 
-dans les autres cas, une déduction correspondant au montant maximal
+contribution d’investissement allouée pour les installations hydroélectriques
+ou pour les installations de biomasse:
+1. si la contribution d’investissement a été fixée définitivement avant
+l’acquisition, le montant de celle-ci est déduit,
+2. dans les autres cas, une déduction correspondant au montant maximal
 fixé par voie de décision est effectuée à partir de l’octroi de la garantie
 de principe (art. 54, let. b, et 75, let. b, OEneR).
 
@@ -285,7 +293,7 @@ règle ne s’applique pas si une déduction forfaitaire doit être pratiquée c
 3 D’autres mesures de soutien comparables, mesures cantonales ou communales
 
 comprises, sont prises en compte par analogie.
-Art. 4b12
+Art. 4b14
 
 Communication de la modification des tarifs de l’électricité
 
@@ -297,7 +305,7 @@ l’origine de la hausse ou de la baisse.
 2 Le gestionnaire du réseau de distribution est tenu d’annoncer à l’ElCom les
 hausses des tarifs d’électricité ainsi que la justification communiquée aux consommateurs finaux au plus tard le 31 août.
 
-Art. 4c13
+Art. 4c15
 
 Obligation de fournir des preuves et obligation d’annoncer liées à la
 fourniture d’électricité visée à l’art. 6, al. 5bis, LApEl
@@ -314,17 +322,9 @@ naire du réseau de distribution, celui-ci annonce chaque année à l’ElCom, a
 de contrôle de plausibilité, les quantités fournies et la moyenne du prix pris en
 compte dans son tarif pour chaque technologie de production. Concernant les grands
 aménagements hydroélectriques d’une puissance supérieure à 10 MW, il communique ces données pour chaque installation de production.
-Art. 5
 
-Mesures visant à assurer un réseau sûr, performant et efficace
-
-1 La société nationale du réseau de transport, les gestionnaires de réseau, les produc-
-
-teurs et les autres acteurs concernés prennent les mesures préventives nécessaires
-pour assurer l’exploitation sûre du réseau. Pour ce faire, ils tiennent compte des
-dispositions contraignantes ainsi que:
-12
-13
+14
+15
 
 Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur du 1er juin 2019 au 31 déc. 2022
 (RO 2019 1381).
@@ -337,6 +337,15 @@ Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur du 1er juin 2019 au 3
 
 Installations électriques
 
+Art. 5
+
+Mesures visant à assurer un réseau sûr, performant et efficace
+
+1 La société nationale du réseau de transport, les gestionnaires de réseau, les produc-
+
+teurs et les autres acteurs concernés prennent les mesures préventives nécessaires
+pour assurer l’exploitation sûre du réseau. Pour ce faire, ils tiennent compte des
+dispositions contraignantes ainsi que:
 a.
 
 des réglementations, des normes et des recommandations des organisations
@@ -345,7 +354,7 @@ System Operators for Electricity (ENTSO-E);
 
 b.
 
-des recommandations de l’Inspection fédérale de la sécurité nucléaire.14
+des recommandations de l’Inspection fédérale de la sécurité nucléaire.16
 
 2 La société nationale du réseau de transport règle de façon uniforme, dans une
 
@@ -371,24 +380,17 @@ civile.
 6 L’Office fédéral de l’énergie (OFEN) peut fixer des exigences techniques et admi-
 
 nistratives minimales concernant un réseau sûr, performant et efficace; il peut déclarer obligatoires des dispositions internationales techniques ou administratives et des
-normes ou des recommandations édictées par des organisations techniques reconnues.15
-Art. 5a16
+normes ou des recommandations édictées par des organisations techniques reconnues.17
+Art. 5a18
 
 Scénario-cadre
 
 Une fois approuvé, le scénario-cadre (art. 9a LApEl) est vérifié tous les quatre ans
 et, le cas échéant, actualisé.
-Art. 5b17
 
-Principes pour la planification du réseau
-
-Les principes pour la planification du réseau décrivent notamment la méthodologie
-et les critères d’évaluation à utiliser pour l’évaluation des réseaux électriques.
-
-14
-15
 16
 17
+18
 
 6
 
@@ -398,14 +400,18 @@ Nouvelle teneur selon le ch. I de l’O du 30 janv. 2013, en vigueur depuis le 1
 (RO 2013 559).
 Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
 (RO 2019 1381).
-Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1381).
 
 Approvisionnement en électricité. O
 
-Art. 5c18
+Art. 5b19
 
 734.71
+
+Principes pour la planification du réseau
+
+Les principes pour la planification du réseau décrivent notamment la méthodologie
+et les critères d’évaluation à utiliser pour l’évaluation des réseaux électriques.
+Art. 5c20
 
 Coordination de la planification du réseau
 
@@ -435,9 +441,9 @@ coupures de courant («Customer Average Interruption Duration Index» CAIDI), la
 durée moyenne de non-disponibilité du système («System Average Interruption
 Duration Index» SAIDI) et la fréquence moyenne des coupures de courant («System
 Average Interruption Frequency Index» SAIFI).
-Art. 6a19
+Art. 6a21
 
-Art. 6b20
+Art. 6b22
 
 Information du public par les cantons
 
@@ -445,22 +451,13 @@ Dans la convention de prestations visée à l’art. 9e, al. 2, LApEl le canton 
 être indemnisé que pour les tâches d’information assumées au-delà de son mandat de
 base et pour les tâches d’information qu’il effectue sur mandat de la Confédération.
 
-Chapitre 3 Utilisation du réseau
-Section 1
-Comptes annuels, comptabilité analytique,
-système de mesure et information
-Art. 7
-
-Comptes annuels et comptabilité analytique
-
-1 Les gestionnaires et les propriétaires de réseau de distribution et de réseau de
-
-transport peuvent fixer eux-mêmes les dates de l’exercice. Celui-ci peut correspondre en particulier à l’année civile ou à l’année hydrologique.
-
-18
 19
 20
+21
+22
 
+Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
+(RO 2019 1381).
 Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
 (RO 2019 1381).
 Entre en vigueur le 1er juin 2021 (RO 2019 1381).
@@ -473,6 +470,17 @@ Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 20
 
 Installations électriques
 
+Chapitre 3 Utilisation du réseau
+Section 1
+Comptes annuels, comptabilité analytique,
+système de mesure et information
+Art. 7
+
+Comptes annuels et comptabilité analytique
+
+1 Les gestionnaires et les propriétaires de réseau de distribution et de réseau de
+
+transport peuvent fixer eux-mêmes les dates de l’exercice. Celui-ci peut correspondre en particulier à l’année civile ou à l’année hydrologique.
 2 Les gestionnaires et les propriétaires de réseau définissent une méthode uniforme
 
 de comptabilité analytique et édictent des directives transparentes à ce sujet.
@@ -504,14 +512,17 @@ f.
 
 les coûts des systèmes de mesure et d’information;
 
-fbis.21 les coûts des systèmes de mesure intelligents;
+fbis.23 les coûts des systèmes de mesure intelligents;
 g.
 
 les coûts administratifs;
 
-h.22 les coûts des renforcements du réseau nécessaires à l’injection d’énergie
+h.24
+
+les coûts des renforcements du réseau nécessaires à l’injection d’énergie
 électrique provenant d’installations visées aux art. 15 et 19 de la loi du
-30 septembre 2016 sur l’énergie (LEne)23;
+30 septembre 2016 sur l’énergie (LEne)25;
+
 i.
 
 les coûts des raccordements au réseau et des contributions aux coûts de réseau;
@@ -528,18 +539,9 @@ l.
 
 les impôts directs;
 
-m.24 les coûts des systèmes de commande et de réglage intelligents, indemnités
+m.26 les coûts des systèmes de commande et de réglage intelligents, indemnités
 incluses;
-n.25 les coûts des mesures novatrices, et
-o.26 les coûts de sensibilisation dans le domaine de la réduction de la consommation.
-4 Chaque gestionnaire et chaque propriétaire de réseau doit faire connaître les règles
 
-selon lesquelles les investissements sont portés à l’actif.
-5 Il doit imputer les coûts directs directement au réseau et les coûts indirects selon
-
-une clé de répartition établie dans le respect du principe de causalité. Cette clé doit
-21
-22
 23
 24
 25
@@ -554,15 +556,19 @@ Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1
 RS 730.0
 Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 7109).
-Introduite par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1381).
-Introduite par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1381).
 
 Approvisionnement en électricité. O
 
 734.71
 
+n.27 les coûts des mesures novatrices, et
+o.28 les coûts de sensibilisation dans le domaine de la réduction de la consommation.
+4 Chaque gestionnaire et chaque propriétaire de réseau doit faire connaître les règles
+
+selon lesquelles les investissements sont portés à l’actif.
+5 Il doit imputer les coûts directs directement au réseau et les coûts indirects selon
+
+une clé de répartition établie dans le respect du principe de causalité. Cette clé doit
 faire l’objet d’une définition écrite pertinente et vérifiable et respecter le principe de
 constance.
 6 Les propriétaires de réseau fournissent aux gestionnaires de réseau les indications
@@ -570,7 +576,7 @@ constance.
 nécessaires pour établir la comptabilité analytique.
 7 Les gestionnaires de réseau présentent leur comptabilité analytique à l’ElCom au
 
-plus tard le 31 août.27
+plus tard le 31 août.29
 Art. 8
 
 Système de mesure et processus d’information
@@ -586,6 +592,13 @@ fourniture de prestations dans le cadre du système de mesure et d’information
 3 Les gestionnaires de réseau mettent à la disposition des acteurs concernés, dans les
 
 délais convenus et de façon uniforme et non discriminatoire, les mesures et les informations nécessaires:
+
+27
+28
+29
+30
+31
+
 a.
 
 à l’exploitation du réseau;
@@ -608,49 +621,42 @@ au calcul de la rémunération de l’utilisation du réseau;
 
 f.
 
-aux processus de facturation découlant de la LEne28 et de l’ordonnance du
-1er novembre 2017 sur l’énergie (OEne)29;
+aux processus de facturation découlant de la LEne30 et de l’ordonnance du
+1er novembre 2017 sur l’énergie (OEne)31;
 
 g.
 
 à la commercialisation directe, et
 
-h.
-
-à l’utilisation de systèmes de commande et de réglage intelligents.30
-
-3bis Ils ne doivent pas facturer les prestations visées à l’al. 3 aux acquéreurs en sus de
-la rémunération perçue pour l’utilisation du réseau. Si les prestations visées à l’al. 3
-sont fournies par des tiers, ils sont tenus d’indemniser ces derniers de manière équitable.31
-4 Sur demande et contre un dédommagement couvrant les frais, les gestionnaires de
-
-réseau fournissent des données et informations supplémentaires aux responsables de
-27
-28
-29
-30
-31
-
+Introduite par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
+(RO 2019 1381).
+Introduite par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
+(RO 2019 1381).
 Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
 RS 730.0
 RS 730.01
-Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7109).
-Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7109).
 
 9
 
 734.71
+h.
 
 Installations électriques
 
+à l’utilisation de systèmes de commande et de réglage intelligents.32
+
+3bis Ils ne doivent pas facturer les prestations visées à l’al. 3 aux acquéreurs en sus de
+la rémunération perçue pour l’utilisation du réseau. Si les prestations visées à l’al. 3
+sont fournies par des tiers, ils sont tenus d’indemniser ces derniers de manière équitable.33
+4 Sur demande et contre un dédommagement couvrant les frais, les gestionnaires de
+
+réseau fournissent des données et informations supplémentaires aux responsables de
 groupes-bilan ainsi qu’aux autres acteurs concernés, avec l’accord des consommateurs finaux ou des producteurs concernés. Tous les chiffres relevés au cours des
 cinq années précédentes doivent être livrés.
-5 …32
+5 …34
 
-Art. 8a33
+Art. 8a35
 
 Systèmes de mesure intelligents
 
@@ -658,15 +664,26 @@ Systèmes de mesure intelligents
 
 des systèmes de mesure intelligents installés chez les consommateurs finaux, les
 installations de production et les agents de stockage. Ces systèmes comportent les
-éléments suivants:34
+éléments suivants:36
+
+32
+33
+34
+35
+36
+37
+38
+
+10
+
 a.
 
 un compteur électrique électronique installé chez le consommateur final,
-l’agent de stockage ou dans l’installation de production, qui:35
+l’agent de stockage ou dans l’installation de production, qui:37
 1. enregistre l’énergie active et l’énergie réactive,
 2. calcule les courbes de charge avec une période de mesure de quinze
 minutes et les enregistre pendant au moins 60 jours,
-3.36 dispose d’interfaces, en particulier une pour la communication bidirectionnelle avec un système de traitement des données et une autre permettant au minimum au consommateur final, au producteur ou à
+3.38 dispose d’interfaces, en particulier une pour la communication bidirectionnelle avec un système de traitement des données et une autre permettant au minimum au consommateur final, au producteur ou à
 l’exploitant de stockage concerné de lire les valeurs de mesure lors de
 leur saisie et de consulter les courbes de charge visées au ch. 2, et
 4. enregistre et consigne les interruptions de l’approvisionnement en électricité;
@@ -676,31 +693,10 @@ b.
 un système de communication numérique garantissant la transmission automatique des données entre le compteur électrique et le système de traitement
 des données, et
 
-c.
-
-un système de traitement des données qui permet de consulter les données.
-
-2 Les éléments d’un système de mesure intelligent de ce type interagissent de façon à
-
-pouvoir:
-
-32
-33
-34
-35
-36
-
-10
-
-a.
-
-identifier et gérer divers types de compteurs électriques à des fins d’interopérabilité;
-
-b.
-
-mettre à jour l’élément du logiciel des compteurs électriques visés à l’al. 1,
-let. a, qui n’a pas de répercussions sur les caractéristiques métrologiques;
-
+Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7109).
+Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7109).
 Abrogé par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7109).
 Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 7109).
@@ -713,9 +709,25 @@ Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er
 
 Approvisionnement en électricité. O
 
+c.
+
 734.71
 
-c.37 présenter de manière compréhensible au consommateur final, au producteur
+un système de traitement des données qui permet de consulter les données.
+
+2 Les éléments d’un système de mesure intelligent de ce type interagissent de façon à
+
+pouvoir:
+a.
+
+identifier et gérer divers types de compteurs électriques à des fins d’interopérabilité;
+
+b.
+
+mettre à jour l’élément du logiciel des compteurs électriques visés à l’al. 1,
+let. a, qui n’a pas de répercussions sur les caractéristiques métrologiques;
+
+c.39 présenter de manière compréhensible au consommateur final, au producteur
 ou à l’exploitant de stockage concerné ses données de mesure, notamment
 les valeurs de courbe de charge;
 d.
@@ -732,46 +744,37 @@ détecter, consigner et signaler les manipulations et autres interventions exté
 a.
 
 dans les constructions et les ouvrages soumis à la loi fédérale du
-23 juin 1950 concernant la protection des ouvrages militaires38;
+23 juin 1950 concernant la protection des ouvrages militaires40;
 
 b.
 
-lors de raccordements au réseau de transport.39
+lors de raccordements au réseau de transport.41
 
-3bis L’ElCom peut accorder des exemptions temporaires ou permanentes de
+3bis L’ElCom
+
+peut accorder des exemptions temporaires ou permanentes de
 l’obligation d’utiliser des systèmes de mesure intelligents si cette utilisation impliquait des coûts disproportionnés ou si elle s’avère inadéquate en raison des exigences métrologiques concrètes. Peuvent faire l’objet d’une exemption de ce type,
 dans une situation concrète:
-
 a.
 
 des consommateurs finaux, des producteurs ou des agents de stockage individuels ou regroupés;
 
 b.
 
-l’ensemble du système de mesure ou des éléments et des caractéristiques isolés de celui-ci.40
+l’ensemble du système de mesure ou des éléments et des caractéristiques isolés de celui-ci.42
 
 3ter S’il n’est pas possible d’installer un système de mesure intelligent parce que le
 consommateur final, le producteur ou l’exploitant de stockage refuse son utilisation,
-le gestionnaire de réseau peut facturer individuellement les coûts de mesure supplémentaires qui en découlent à partir du moment où l’utilisation a été refusée.41
+le gestionnaire de réseau peut facturer individuellement les coûts de mesure supplémentaires qui en découlent à partir du moment où l’utilisation a été refusée.43
 4 Les compteurs électriques électroniques visés à l’al. 1, let. a, relèvent de l’ordon-
 
-nance du 15 février 2006 sur les instruments de mesure42 et des dispositions
-d’exécution correspondantes du Département fédéral de justice et police, pour autant
-qu’ils entrent dans leur champ d’application.
-Art. 8b43
-
-Vérification de la sécurité des données
-
-1 Seuls peuvent être utilisés des systèmes de mesure intelligents dont les éléments
-
-ont été soumis à une vérification réussie destinée à garantir la sécurité des données.
-37
-38
+nance du 15 février 2006 sur les instruments de mesure44 et des dispositions
 39
 40
 41
 42
 43
+44
 
 Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
 (RO 2019 1381).
@@ -783,8 +786,6 @@ Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 20
 Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
 (RO 2019 1381).
 RS 941.210
-Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7109).
 
 11
 
@@ -792,13 +793,22 @@ Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv.
 
 Installations électriques
 
+d’exécution correspondantes du Département fédéral de justice et police, pour autant
+qu’ils entrent dans leur champ d’application.
+Art. 8b45
+
+Vérification de la sécurité des données
+
+1 Seuls peuvent être utilisés des systèmes de mesure intelligents dont les éléments
+
+ont été soumis à une vérification réussie destinée à garantir la sécurité des données.
 2 Sur la base d’une analyse des besoins de protection effectuée par l’OFEN, les
 
 gestionnaires de réseau et les fabricants établissent pour cette vérification des directives définissant les éléments à vérifier, les exigences auxquelles ces derniers doivent répondre et les modalités de la vérification.
 3 La vérification est effectuée par l’Institut fédéral de métrologie. Ce dernier peut
 
 confier cette tâche en tout ou partie à des tiers.
-Art. 8c44
+Art. 8c46
 
 Systèmes de commande et de réglage intelligents pour l’exploitation
 du réseau
@@ -807,7 +817,7 @@ du réseau
 
 sent à ce qu’un système de commande et de réglage visant à assurer une exploitation
 sûre, performante et efficace du réseau soit utilisé, il convient avec le gestionnaire de
-réseau notamment des éléments suivants:45
+réseau notamment des éléments suivants:47
 a.
 
 l’installation du système;
@@ -826,25 +836,22 @@ les modalités de rétribution de l’utilisation du système.
 3 Le gestionnaire de réseau publie toutes les informations déterminantes pour la
 
 conclusion d’un contrat sur la commande et le réglage, notamment les taux de rétribution.
-4 …46
+4 …48
 5 Il peut installer un système de commande et de réglage intelligent sans le consen-
 
 tement du consommateur final, du producteur ou de l’exploitant de stockage concerné en vue d’éviter une mise en péril immédiate et importante de la sécurité de
-l’exploitation du réseau.47
-6 En cas de mise en péril, il peut également utiliser ce système sans le consentement
+l’exploitation du réseau.49
 
-du consommateur final, du producteur ou de l’exploitant de stockage concerné. Une
-telle utilisation est prioritaire par rapport à la commande par des tiers. Le gestionnaire de réseau informe les acteurs concernés, au moins une fois par année et sur
-demande, des utilisations qui ont été effectuées en vertu du présent alinéa.48
-
-44
 45
 46
 47
 48
+49
 
 12
 
+Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7109).
 Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 7109).
 Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
@@ -852,14 +859,17 @@ Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er
 Abrogé par le ch. I de l’O du 3 avr. 2019, avec effet au 1er juin 2019 (RO 2019 1381).
 Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
 (RO 2019 1381).
-Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1381).
 
 Approvisionnement en électricité. O
 
-Art. 8d49
-
 734.71
+
+6 En cas de mise en péril, il peut également utiliser ce système sans le consentement
+
+du consommateur final, du producteur ou de l’exploitant de stockage concerné. Une
+telle utilisation est prioritaire par rapport à la commande par des tiers. Le gestionnaire de réseau informe les acteurs concernés, au moins une fois par année et sur
+demande, des utilisations qui ont été effectuées en vertu du présent alinéa.50
+Art. 8d51
 
 Traitement des données enregistrées au moyen de systèmes de
 mesure, de commande et de réglage intelligents
@@ -901,18 +911,15 @@ consultation plus fréquente.
 5 Il garantit la sécurité des données des systèmes de mesure, de commande et de
 
 réglage. A cet égard, il tient notamment compte des art. 8 à 10 de l’ordonnance du
-14 juin 1993 relative à la loi fédérale sur la protection des données50 ainsi que des
+14 juin 1993 relative à la loi fédérale sur la protection des données52 ainsi que des
 normes et recommandations internationales édictées par les organisations spécialisées reconnues.
-Art. 9
 
-Facturation
-
-A la demande du consommateur final, le gestionnaire de réseau remet la facture
-d’utilisation du réseau au fournisseur d’énergie. Le consommateur final reste débiteur de la rémunération.
-
-49
 50
+51
+52
 
+Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
+(RO 2019 1381).
 Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 7109).
 RS 235.11
@@ -920,9 +927,15 @@ RS 235.11
 13
 
 734.71
-Art. 10
+Art. 9
 
 Installations électriques
+
+Facturation
+
+A la demande du consommateur final, le gestionnaire de réseau remet la facture
+d’utilisation du réseau au fournisseur d’énergie. Le consommateur final reste débiteur de la rémunération.
+Art. 10
 
 Publication des informations
 
@@ -969,12 +982,11 @@ Art. 12
 
 Coûts d’exploitation imputables
 
-1 …51
+1 …53
 2 Les gestionnaires de réseau fixent des directives transparentes, uniformes et non
 
 discriminatoires sur la manière de déterminer les coûts d’exploitation.
-
-51
+53
 
 14
 
@@ -1005,12 +1017,12 @@ a.
 
 Peuvent compter comme valeurs patrimoniales nécessaires à l’exploitation
 des réseaux, au maximum:
-1. les valeurs résiduelles à l’achat ou à la fabrication des installations existantes résultant des amortissements au sens de l’al. 2 à la fin de l’exercice; et
+1. les valeurs résiduelles à l’achat ou à la fabrication des installations existantes résultant des amortissements au sens de l’al. 2 à la fin de l’exercice, et
 2. le capital de roulement net nécessaire à l’exploitation.
 
-b.52 Le taux d’intérêt calculé correspond au coût moyen pondéré du capital investi (Weighted Average Cost of Capital, WACC).
+b.54 Le taux d’intérêt calculé correspond au coût moyen pondéré du capital investi (Weighted Average Cost of Capital, WACC).
 3bis Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication (DETEC) fixe le WACC chaque année conformément aux dispositions de l’annexe 1.53
+communication (DETEC) fixe le WACC chaque année conformément aux dispositions de l’annexe 1.55
 4 Si, exceptionnellement, il n’est plus possible de déterminer les coûts d’acquisition
 
 ou de fabrication des installations, il faut les calculer comme suit: les coûts de remplacement sont déterminés de manière transparente sur la base d’indices des prix
@@ -1018,11 +1030,11 @@ officiels et appropriés, rétroactivement à la date d’acquisition ou de fabr
 coûts déjà facturés d’exploitation ou de capital des valeurs patrimoniales nécessaires
 à l’exploitation doivent être déduits. Dans tous les cas, seule entre en considération
 la valeur d’une installation comparable. 20 % de la valeur ainsi calculée doivent être
-déduits.54
+déduits.56
 
-52
-53
 54
+55
+56
 
 Nouvelle teneur selon le ch. I de l’O du 30 janv. 2013, en vigueur depuis le 1er mars 2013
 (RO 2013 559).
@@ -1037,7 +1049,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1
 
 Installations électriques
 
-Art. 13a55
+Art. 13a57
 
 Coûts imputables des systèmes de mesure, de commande et
 de réglage
@@ -1048,9 +1060,9 @@ a.
 les coûts de capital et d’exploitation des systèmes de mesure visés dans la
 présente ordonnance;
 
-b.56 les coûts de capital et d’exploitation des systèmes de commande et de réglage utilisés en vertu de l’art. 8c, y compris la rétribution versée (art. 8c,
+b.58 les coûts de capital et d’exploitation des systèmes de commande et de réglage utilisés en vertu de l’art. 8c, y compris la rétribution versée (art. 8c,
 al. 1, let. c).
-Art. 13b57
+Art. 13b59
 
 Coûts imputables des mesures novatrices pour des réseaux
 intelligents
@@ -1077,7 +1089,7 @@ b.
 
 documentation. Ils décrivent notamment le projet, la méthode utilisée, les utilisations
 prévues et concrétisées ainsi que les frais. L’ElCom peut fixer des exigences minimales.
-Art. 13c58
+Art. 13c60
 
 Coûts imputables des mesures de sensibilisation dans le domaine de
 la réduction de la consommation
@@ -1090,10 +1102,10 @@ finaux de sa zone de desserte de manière à permettre à ces derniers de compar
 consommation d’électricité individuelle sur différentes périodes à celle d’autres
 consommateurs finaux présentant similaires caractéristiques de consommation.
 
-55
-56
 57
 58
+59
+60
 
 16
 
@@ -1114,7 +1126,7 @@ Approvisionnement en électricité. O
 
 tables du gestionnaire de réseau pour l’année concernée à hauteur de 0,5 % au
 maximum, mais ne peuvent excéder la somme de 250 000 francs par année.
-Art. 13d59
+Art. 13d61
 
 Coûts imputables des mesures d’information et de l’information
 du public
@@ -1160,7 +1172,7 @@ Imputation des coûts du réseau de transport
 
 a.
 
-59
+61
 
 aux gestionnaires de réseau et aux consommateurs finaux raccordés directement au réseau de transport, les coûts de compensation des pertes et de fourniture d’énergie réactive qu’ils ont occasionnés;
 
@@ -1187,13 +1199,13 @@ règles dérogatoires pour l’octroi des exceptions visées à l’art. 17, al.
 
 directement au réseau de transport, en proportion de l’énergie électrique soutirée par
 les consommateurs finaux:
-a.60 les coûts de gestion des systèmes, de gestion des mesures, de capacité de
+a.62 les coûts de gestion des systèmes, de gestion des mesures, de capacité de
 démarrage autonome et de fonctionnement en îlotage des équipements producteurs, de maintien de la tension, de réglage primaire, ainsi que les parts
 de réserve de puissance pour les réglages secondaire et tertiaire qui ne peuvent être imputés à un groupe-bilan. Leur montant maximum est fixé chaque
 année par l’ElCom;
-b.61 les coûts des renforcements du réseau nécessaires à l’injection d’énergie
-électrique provenant des installations visées aux art. 15 et 19 LEne62;
-c.63 …
+b.63 les coûts des renforcements du réseau nécessaires à l’injection d’énergie
+électrique provenant des installations visées aux art. 15 et 19 LEne64;
+c.65 …
 3 Elle facture aux consommateurs finaux et aux gestionnaires de réseau raccordés
 
 directement au réseau de transport le solde des coûts imputables ainsi que les taxes
@@ -1224,10 +1236,10 @@ Imputation des coûts du réseau de distribution
 prestations fournies aux collectivités publiques ainsi que la participation à un réseau
 de niveau supérieur sont imputés aux consommateurs finaux et aux gestionnaires de
 réseau raccordés directement au réseau concerné, de la façon suivante:
-60
-61
 62
 63
+64
+65
 
 18
 
@@ -1269,7 +1281,7 @@ maximale
 
 Les gestionnaires de réseau fixent des directives transparentes et non discriminatoires qui régissent l’imputation des coûts entre les réseaux de même niveau directement reliés entre eux et la détermination uniforme de la moyenne annuelle de
 puissance maximale mensuelle effective.
-Art. 1864
+Art. 1866
 
 Tarifs d’utilisation du réseau
 
@@ -1289,7 +1301,7 @@ sommateurs finaux avec mesure de puissance, ils peuvent également proposer des
 tarifs d’utilisation du réseau présentant une composante de travail (ct./kWh) non
 dégressive inférieure à 70 %.
 
-64
+66
 
 Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
 (RO 2019 1381).
@@ -1319,7 +1331,7 @@ des tarifs d’utilisation du réseau ou à des tarifs d’électricité trop é
 Section 3
 Congestions dans les fournitures transfrontalières, exceptions portant
 sur l’accès au réseau et le calcul des coûts de réseau imputables
-Art. 2065
+Art. 2067
 
 Mise en œuvre de la réglementation des priorités pour les fournitures
 transfrontalières
@@ -1354,7 +1366,7 @@ discriminatoire et transparente.
 
 génère un bénéfice ou un déficit, le montant en sera pris en compte dans le calcul
 des coûts au sens de l’art. 15, al. 2, let. a.
-65
+67
 
 20
 
@@ -1367,8 +1379,8 @@ Approvisionnement en électricité. O
 
 3 Les renforcements de réseau qui sont nécessaires pour les injections d’énergie
 
-électrique provenant des installations visées aux art. 15 et 19 LEne66 font partie des
-services-système de la société nationale du réseau de transport.67
+électrique provenant des installations visées aux art. 15 et 19 LEne68 font partie des
+services-système de la société nationale du réseau de transport.69
 4 Les indemnités pour les renforcements de réseau visés à l’al. 3 sont soumises à
 
 l’approbation de l’ElCom.
@@ -1395,9 +1407,9 @@ discriminatoires. Elle le fait en tenant compte des besoins des petits groupes-b
 
 le représente vis-à-vis de la société nationale du réseau de transport et vis-à-vis des
 tiers.
-5 …68
+5 …70
 
-Art. 2469
+Art. 2471
 
 Groupe-bilan pour les énergies renouvelables
 
@@ -1407,17 +1419,17 @@ après consultation de la société nationale du réseau de transport.
 2 Le responsable du groupe-bilan pour les énergies renouvelables édicte des direc-
 
 tives transparentes et non discriminatoires régissant l’injection d’électricité au prix
-de de référence de marché visé aux art. 14, al. 1, et 105, al. 1, OEneR70.71 Ces directives sont soumises à l’approbation de l’OFEN.
+de de référence de marché visé aux art. 14, al. 1, et 105, al. 1, OEneR72.73 Ces directives sont soumises à l’approbation de l’OFEN.
 3 Il établit des programmes prévisionnels et les communique à la société nationale
 
 du réseau de transport.
 
-66
-67
 68
 69
 70
 71
+72
+73
 
 RS 730.0
 Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
@@ -1441,28 +1453,29 @@ responsable du groupe-bilan pour les énergies renouvelables demande à
 l’OFEN que les coûts inévitables de l’énergie d’ajustement de son groupe-bilan et
 ses coûts d’exécution soient pris en charge par le fonds alimenté par le supplément
 perçu sur le réseau.
-Art. 24a et 24b72
+Art. 24a et 24b74
 
-Art. 2573
+Art. 2575
 
 Attribution des points d’injection
 
 1 Les points d’injection dont la puissance de raccordement ne dépasse pas 30 kVA,
 
 où le courant est repris au prix de référence de marché visé aux art. 14, al. 1, et 105,
-al. 1, OEneR74 et qui ne sont pas équipés d’un dispositif de mesure de la courbe de
+al. 1, OEneR76 et qui ne sont pas équipés d’un dispositif de mesure de la courbe de
 charge avec transmission automatique des données ou d’un système de mesure
 intelligent, ainsi que les points d’injection où le courant est repris au sens de
-l’art. 73, al. 4, LEne75, sont attribués, à hauteur de l’électricité reprise, au groupebilan qui alimente les consommateurs finaux de l’aire de réseau correspondante.
-2 Les points d’injection où le courant est repris au prix de référence de marché visé
+l’art. 73, al. 4, LEne77, sont attribués, à hauteur de l’électricité reprise, au groupebilan qui alimente les consommateurs finaux de l’aire de réseau correspondante.
+2 Les points d’injection où le courant est repris au prix de référence du marché à des
 
-aux art. 14, al. 1, et 105, al. 1, OEneR, et qui sont équipés d’un dispositif de mesure
-de la courbe de charge avec transmission automatique des données ou d’un système
-de mesure intelligent relèvent, à hauteur de l’électricité reprise, du groupe-bilan pour
-les énergies renouvelables.
+installations d’une puissance inférieure à 100 kW (art. 14, al. 1, OEneR) ou à des
+installations d’une puissance égale ou supérieure à 100 kW mais inférieure à
+500 kW qui reçoivent déjà une rétribution selon l’ancien droit et qui sont équipés
+d’un dispositif de mesure de la courbe de charge avec transmission automatique des
+données ou d’un système de mesure intelligent sont attribués, à hauteur de l’électricité reprise, au groupe-bilan pour les énergies renouvelables.78
 Art. 26
 
-Energie de réglage et d’ajustement
+Énergie de réglage et d’ajustement
 
 1 Pour les besoins d’énergie de réglage, la société nationale du réseau de transport
 
@@ -1470,21 +1483,19 @@ donne la préférence à l’électricité issue d’énergies renouvelables.
 2 Lorsque la technique le permet, l’énergie de réglage peut être acquise en-dehors
 
 des frontières nationales.
-3 Si un producteur dont l’installation injecte de l’électricité selon l’art. 15 LEne76 ou
+3 Si un producteur dont l’installation injecte de l’électricité selon l’art. 15 LEne79 ou
 
-au prix de référence de marché visé aux art. 14, al. 1, et 105, al. 1, OEneR77, vend
+au prix de référence de marché visé aux art. 14, al. 1, et 105, al. 1, OEneR80, vend
 tout ou partie de l’électricité livrée physiquement à la société nationale du réseau de
 transport en tant qu’énergie de réglage, il n’obtient pour cette électricité aucune
-rétribution selon l’art. 15 LEne ni le prix de marché de référence visé à l’art. 25,
-al. 1, let. b, OEneR.78
 
-72
-73
 74
 75
 76
 77
 78
+79
+80
 
 22
 
@@ -1494,16 +1505,19 @@ Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1
 (RO 2017 7109).
 RS 730.03
 RS 730.0
+Nouvelle teneur selon le ch. III de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3479).
 RS 730.0
 RS 730.03
-Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7109).
 
 Approvisionnement en électricité. O
 
 734.71
 
-Chapitre 4a79
+rétribution selon l’art. 15 LEne ni le prix de marché de référence visé à l’art. 25,
+al. 1, let. b, OEneR.81
+
+Chapitre 4a82
 Informations relatives au marché de gros de l’électricité
 Art. 26a
 
@@ -1511,8 +1525,8 @@ Devoir d’information
 
 1 Quiconque a son siège ou son domicile en Suisse, participe à un marché de gros de
 
-l’électricité dans l’UE et est tenu, en vertu du règlement (UE) no 1227/201180, de
-fournir des informations aux autorités de l’UE ou des Etats membres, doit communiquer, simultanément et sous la même forme, les mêmes informations à l’ElCom.
+l’électricité dans l’UE et est tenu, en vertu du règlement (UE) no 1227/201183, de
+fournir des informations aux autorités de l’UE ou des États membres, doit communiquer, simultanément et sous la même forme, les mêmes informations à l’ElCom.
 2 Doivent notamment être fournies à l’ElCom les indications concernant:
 
 a.
@@ -1539,6 +1553,11 @@ pour les marchés de l’électricité.
 6 Sont considérés comme produits de gros, indépendamment du fait qu’ils soient
 
 négociés à la bourse ou d’une autre manière:
+
+81
+82
+83
+
 a.
 
 les contrats concernant le transport et la fourniture d’électricité n’impliquant
@@ -1549,18 +1568,8 @@ b.
 les produits dérivés concernant la production, le commerce, la livraison et le
 transport d’électricité.
 
-Art. 26b
-
-Traitement par l’ElCom
-
-1 L’ElCom peut traiter les données qu’elle a reçues des personnes soumises au
-
-devoir d’information.
-2 Elle détermine quand elles sont fournies pour la première fois.
-
-79
-80
-
+Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7109).
 Introduit par le ch. I de l’O du 30 janv. 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 559).
 R (UE) no 1227/2011 du Parlement européen et du Conseil du 25 oct. 2011 concernant
@@ -1570,9 +1579,18 @@ l’intégrité et la transparence du marché de gros de l’énergie (REMIT), v
 23
 
 734.71
-Art. 26c
+Art. 26b
 
 Installations électriques
+
+Traitement par l’ElCom
+
+1 L’ElCom peut traiter les données qu’elle a reçues des personnes soumises au
+
+devoir d’information.
+2 Elle détermine quand elles sont fournies pour la première fois.
+
+Art. 26c
 
 Système d’information
 
@@ -1606,12 +1624,12 @@ après l’entrée en vigueur de l’ordonnance, sur l’opportunité, l’effic
 al. 2, 13, al. 1, 17 et 23, al. 2, les gestionnaires de réseau consultent en particulier les
 représentants des consommateurs finaux et des producteurs. Ils publient les directives sur un site internet unique librement accessible. S’ils ne peuvent pas s’entendre
 en temps utile sur les directives à adopter ou si celles-ci ne sont pas appropriées,
-l’OFEN peut fixer des dispositions d’exécution dans les domaines concernés.81
-5 L’art. 67 LEne82 est applicable par analogie au recours à des organisations privées.83
+l’OFEN peut fixer des dispositions d’exécution dans les domaines concernés.84
+5 L’art. 67 LEne85 est applicable par analogie au recours à des organisations privées.86
 
-81
-82
-83
+84
+85
+86
 
 24
 
@@ -1636,7 +1654,7 @@ Section 3
 
 Dispositions transitoires
 
-Art. 2984
+Art. 2987
 Art. 30
 
 Adaptation des contrats existants
@@ -1660,7 +1678,7 @@ proposition visée à l’art. 20, al. 1, doit faire état des autres coûts à 
 réseau de transport et expliquer dans quelle mesure ils ne sont pas couverts par la
 rémunération perçue pour l’utilisation du réseau.
 
-Section 485
+Section 488
 Dispositions transitoires relatives à la modification 12 décembre 2008
 Art. 31a
 
@@ -1671,11 +1689,8 @@ et facteur de correction
 
 à l’exploitation des installations mises en service avant le 1er janvier 2004 est inférieur d’un point au taux d’intérêt défini à l’art. 13, al. 3, let. b. Le taux d’intérêt visé
 à l’art 13, al. 3, let. b, s’applique aux investissements effectués dans de telles installations après le 31 décembre 2003.
-2 Les exploitants des installations visées à l’al. 1 qui n’ont pas été réévaluées ou qui
-
-ont été amorties sur une durée d’utilisation, uniforme et appropriée fixée en vertu de
-84
-85
+87
+88
 
 Abrogé par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7109).
 Introduite par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
@@ -1687,6 +1702,9 @@ Introduite par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv
 
 Installations électriques
 
+2 Les exploitants des installations visées à l’al. 1 qui n’ont pas été réévaluées ou qui
+
+ont été amorties sur une durée d’utilisation, uniforme et appropriée fixée en vertu de
 l’art. 13, al. 1, ou qui ont été amorties de façon linéaire sur une période plus longue
 peuvent demander à l’ElCom que le taux d’intérêt sans la réduction prévue à l’al. 1
 leur soit appliqué.
@@ -1695,7 +1713,7 @@ rémunération perçue pour l’utilisation du réseau en 2008, l’ElCom peut a
 l’application à l’année 2009 de la rémunération perçue pour l’utilisation du réseau
 en 2008.
 
-Art. 31b86
+Art. 31b89
 Art. 31c
 
 Application des nouveaux tarifs, publication et remboursement
@@ -1722,7 +1740,7 @@ n’a été interjeté, peuvent être adaptées sur demande ou d’office aux ar
 al. 2, let. a, et 31a à 31c si l’intérêt public à l’applicabilité de la présente disposition
 prime l’intérêt privé au maintien de la décision.
 
-Section 4a87
+Section 4a90
 Disposition transitoire relative à la modification du 1er novembre 2017
 Art. 31e
 
@@ -1733,11 +1751,8 @@ Introduction de systèmes de mesure intelligents
 d’entre elles, aux exigences visées aux art. 8a et 8b dans les dix ans qui suivent
 l’entrée en vigueur de la modification du 1er novembre 2017. Les 20 % d’installations restantes peuvent être utilisées aussi longtemps que leur bon fonctionnement
 est assuré.
-2 Pendant le délai transitoire visé à l’al. 1, le gestionnaire de réseau détermine la date
-
-à laquelle il souhaite équiper les consommateurs finaux ou les producteurs d’un
-86
-87
+89
+90
 
 26
 
@@ -1749,6 +1764,9 @@ Approvisionnement en électricité. O
 
 734.71
 
+2 Pendant le délai transitoire visé à l’al. 1, le gestionnaire de réseau détermine la date
+
+à laquelle il souhaite équiper les consommateurs finaux ou les producteurs d’un
 système de mesure intelligent visé aux art. 8a et 8b. Doivent dans tous les cas être
 équipés d’un système de mesure de ce type les acteurs suivants:
 a.
@@ -1759,7 +1777,7 @@ b.
 
 les producteurs qui raccordent une nouvelle installation de production au réseau électrique.
 
-3 et 4 …88
+3 et 4 …91
 5 Les amortissements exceptionnels nécessaires dus au démontage d’installations de
 
 mesure du gestionnaire de réseau non encore entièrement amorties sont également
@@ -1787,9 +1805,9 @@ qui injectent au prix de référence
 Le groupe-bilan pour les énergies renouvelables, les autres groupes-bilan et les
 gestionnaires de réseau doivent reprendre et rétribuer conformément à l’ancien droit
 et jusqu’au 31 décembre 2018 l’électricité provenant d’installations qui injectent au
-prix de marché de référence visé aux art. 14, al. 1, ou 105, al. 1, OEneR89.
+prix de marché de référence visé aux art. 14, al. 1, ou 105, al. 1, OEneR92.
 
-Section 4b90 Dispositions transitoires relatives à la modification
+Section 4b93 Dispositions transitoires relatives à la modification
 du 3 avril 2019
 Art. 31i
 
@@ -1799,11 +1817,9 @@ Transfert des départs
 
 avec une centrale nucléaire qui sont en sa possession au moment de l’entrée en
 vigueur de la modification du 3 avril 2019 mais ne comptent pas au nombre des
-composants du réseau de transport au sens de l’art. 2, al. 2, let. d, dans les deux ans
-
-88
-89
-90
+91
+92
+93
 
 Abrogés par le ch. I de l’O du 3 avr. 2019, avec effet au 1er juin 2019 (RO 2019 1381).
 RS 730.03
@@ -1816,6 +1832,7 @@ Introduite par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2
 
 Installations électriques
 
+composants du réseau de transport au sens de l’art. 2, al. 2, let. d, dans les deux ans
 au propriétaire de la centrale, moyennant indemnité pleine et entière. L’art. 33, al. 5
 et 6, LApEl s’applique par analogie à la procédure de transfert.
 2 En cas d’arrêt définitif du fonctionnement de puissance d’une centrale nucléaire
@@ -1871,11 +1888,11 @@ Approvisionnement en électricité. O
 
 Section 5
 
-Entrée en vigueur91
+Entrée en vigueur94
 
 Art. 32
 
-…92
+…95
 
 734.71
 
@@ -1883,11 +1900,11 @@ Art. 32
 ci-après.
 2 L’art. 11, al. 1 et 4, entre en vigueur le 1er janvier 2009.
 3 L’art. 2, al. 2, let. d, entre en vigueur le 1er janvier 2010.
-4 …93
+4 …96
 
-91
-92
-93
+94
+95
+96
 
 Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
@@ -1900,7 +1917,7 @@ Abrogé par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO
 
 Installations électriques
 
-Annexe 194
+Annexe 197
 (art. 13, al. 3bis)
 
 Détermination du coût moyen pondéré du capital
@@ -1966,7 +1983,7 @@ fonction du taux d’intérêt sans risque pour les fonds étrangers. Si ce dern
 est inférieur ou égal à 0,5 %, la prime de risque d’insolvabilité est calculée
 sur la moyenne des cinq années précédentes. S’il est supérieur à 0,5 %, la
 
-94
+97
 
 30
 
@@ -2185,14 +2202,14 @@ en fonction de l’ancien droit.
 
 Installations électriques
 
-Annexe 295
+Annexe 298
 (art. 28)
 
 Modification du droit actuel
-…96
+…99
 
-95
-96
+98
+99
 
 34
 
