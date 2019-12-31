@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.1"
 title: "Gesetz über die Wirtschaftsförderung"
 lang: "fr"
-version: "2018-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.1/versions/6324/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.1/versions/7229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la promotion économique
 
 (LPEc)
 
-du 03.10.1996 (version entrée en vigueur le 01.10.2018)
+du 03.10.1996 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -162,7 +162,7 @@ Décrète:
 - a) l'acquisition, l'équipement de terrains et le service de la rente, dans le cas de droits de superficie;
 - b) l'acquisition, la construction et la mise à disposition de bâtiments.
 
-<sup>3</sup> Afin de répondre à des besoins économiques stratégiques, il peut acquérir des terrains et des bâtiments.
+<sup>3</sup> …
 
 ## 3.4 …
 
@@ -283,9 +283,7 @@ Décrète:
 
 <sup>4</sup> Les modalités de fonctionnement du Fonds sont précisées dans le règlement.
 
-###### Art. 25b Financement pour l'acquisition d'immeubles
-
-<sup>1</sup> Les montants destinés à l'acquisition de terrains et de bâtiments, selon l'article 15 al. 3, sont portés au budget de la Direction chargée de l'aménagement du territoire[^4].
+###### Art. 25b …
 
 ###### Art. 25c Financement du soutien à la création et au développement de nouvelles entreprises
 
@@ -347,7 +345,7 @@ Décrète:
 
 ###### Art. 33 Exécution et entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^5]
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^4]
 
 <sup>2</sup> Cette loi est soumise au referendum financier facultatif.
 
@@ -448,6 +446,8 @@ BL/AGS 1996 f 460 / d 465
 | 24.05.2018 | Art. 25e | introduit | 01.10.2018 | 2018_032 |
 | 24.05.2018 | Art. 29 al. 2 | introduit | 01.10.2018 | 2018_032 |
 | 24.05.2018 | Art. 32 al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 18.10.2019 | Art. 15 al. 3 | abrogé | 01.01.2020 | 2019_083 |
+| 18.10.2019 | Art. 25b | abrogé | 01.01.2020 | 2019_083 |
 
 # Tableau des modifications – Par article
 
@@ -500,6 +500,7 @@ BL/AGS 1996 f 460 / d 465
 | Section 3.3 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 14 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 15 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 15 al. 3 | abrogé | 18.10.2019 | 01.01.2020 | 2019_083 |
 | Section 3.4 | abrogé | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 16 | abrogé | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Section 3.4a | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
@@ -537,6 +538,7 @@ BL/AGS 1996 f 460 / d 465
 | Art. 25a al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25a al. 4 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25b | introduit | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 25b | abrogé | 18.10.2019 | 01.01.2020 | 2019_083 |
 | Art. 25c | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25d | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25e | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
@@ -545,8 +547,7 @@ BL/AGS 1996 f 460 / d 465
 | Art. 30 | abrogé | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 32 al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
 
-[^1]: Actuellement: Direction de l'économie et de l'emploi.
+[^1]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 [^2]: Actuellement: Promotion économique du canton de Fribourg.
-[^3]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
-[^4]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
-[^5]: Date d'entrée en vigueur: 1<sup>er</sup> février 1997 (ACE 04.02.1997).
+[^3]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
+[^4]: Date d'entrée en vigueur: 1<sup>er</sup> février 1997 (ACE 04.02.1997).
