@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.11"
 title: "Reglement über die Berufsbildung"
 lang: "de"
-version: "2018-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.11/versions/5655/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.11/versions/6420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5190"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Berufsbildung
 
 (BBiR)
 
-vom 23.03.2010 (Fassung in Kraft getreten am 01.08.2018)
+vom 23.03.2010 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -539,6 +539,18 @@ beschliesst:
 
 <sup>1</sup> Das Amt zieht die Beiträge der Gemeinden und Arbeitgeber jährlich ein.
 
+###### Art. 64a Mittel aus dem Steuerreform-Fonds (Art. 70a BBiG)
+
+<sup>1</sup> Mit dem Steuerreform-Fonds (der Fonds) sollen im Rahmen der verfügbaren Mittel die Massnahmen nach Artikel 70a BBG mitfinanziert werden. Es besteht kein Rechtsanspruch auf Unterstützung.
+
+<sup>2</sup> Der Fonds wird aus den Einnahmen aus der mit Artikel 5 Abs. 1 Bst. a des Gesetzes vom 13. Dezember 2018 über die Umsetzung der Steuerreform eingeführten Abgabe finanziert.
+
+<sup>3</sup> Die Direktion entscheidet über die Verwendung des Fonds.
+
+<sup>4</sup> Die Direktion oder das Amt können rechtliche Kriterien für den Erhalt von Fondsmitteln festlegen.
+
+<sup>5</sup> Der Fonds wird vom Amt nach den Vorgaben des Gesetzes über den Finanzhaushalt des Staates verwaltet. Der Fonds wird in der Staatsbilanz ausgewiesen. Das Finanzinspektorat kontrolliert die Rechnung des Fonds.
+
 ###### Art. 65 Gebühren, Schulgelder, Bussen und Entschädigungen
 
 <sup>1</sup> Die Höhe der Gebühren, Schulgelder und Bussen sowie der gewährten Entschädigungen wird in einer Verordnung des Staatsrats festgelegt.
@@ -576,6 +588,7 @@ beschliesst:
 | 11.11.2013 | Art. 60 | geändert | 01.01.2014 | 2013_114 |
 | 07.12.2015 | Art. 43 | geändert | 01.01.2016 | 2015_133 |
 | 03.07.2018 | Art. 60 Abs. 1 | geändert | 01.08.2018 | 2018_053 |
+| 10.12.2019 | Art. 64a | eingefügt | 01.01.2020 | 2019_099 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -585,3 +598,4 @@ beschliesst:
 | Art. 43 | geändert | 07.12.2015 | 01.01.2016 | 2015_133 |
 | Art. 60 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 60 Abs. 1 | geändert | 03.07.2018 | 01.08.2018 | 2018_053 |
+| Art. 64a | eingefügt | 10.12.2019 | 01.01.2020 | 2019_099 |
