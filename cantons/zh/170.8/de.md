@@ -1,165 +1,146 @@
 ---
 jurisdiction: "ZH"
 number: "170.8"
-title: "Informatiksicherheitsverordnung"
+title: "Verordnung über die Informationsverwaltung und -sicherheit"
 lang: "de"
-version: "1998-04-01"
-source: "https://zh.odat.ch/cc/170.8-021.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/170.8-107.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22755"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Informatiksicherheitsverordnung
+Verordnung über die Informationsverwaltung und -sicherheit (IVSV)
 
-(vom 17. Dezember 1997)[^1]
+(vom 3. September 2019)[^1][^2]
 
-# I. Allgemeine Bestimmungen
+Der Regierungsrat,
 
-###### § 1 Geltungsbereich
+gestützt auf §§ 5 Abs. 4 und 13 Abs. 2 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^3],
 
-Diese Verordnung gilt für die kantonale Verwaltung, die Bezirksverwaltungen und die unselbständigen Anstalten.
+beschliesst:
 
-Sie gilt auch für Gemeinden, soweit sie gemeinsam mit den vorgenannten Stellen Informatiksysteme oder -anwendungen betreiben oder mit ihnen Daten austauschen.
+# A. Geltungsbereich
 
-###### § 2 Grundsatz
+###### § 1
 
-Informatiksysteme und -anwendungen sind durch angemessene organisatorische und technische Massnahmen vor äussern Einwirkungen und vor unbefugtem Zugriff zu schützen.
+Diese Verordnung regelt die Verwaltung und den Schutz von Informationen der öffentlichen Organe von Kanton und Gemeinden.
 
-###### § 3 Begriffe
+# B. Ordnungssystem und Dossiers
 
-Die folgenden Ausdrücke bedeuten:
+###### § 2 Ordnungssystem
 
-- a) Informatiksysteme: Geräte und Einrichtungen sowie die dazugehörende Infrastruktur und Betriebssoftware, die zur elektronischen Bearbeitung von Daten eingesetzt werden.
-- b) Informatikanwendungen: Programme, welche die Nutzung von Informatiksystemen für die Erfüllung oder Unterstützung bestimmter Aufgaben ermöglichen, einschliesslich der dabei bearbeiteten Daten.
-- c) Daten: Alle digitalen Informationen, die mit Informatiksystemen bearbeitet werden.
+Das öffentliche Organ verwaltet seine Geschäftsfälle mit einem Ordnungssystem, das eine eindeutige Zuordnung und eine zielgerichtete Suche von Informationen ermöglicht.
 
-###### § 4 Verantwortlichkeiten
+###### § 3 Dossiers
 
-Die Amtsstellen beurteilen die Risiken, legen die Sicherheitsstufen fest und ermitteln die Schutzziele. Sie beantragen die Sicherheitsmassnahmen für ihre Informatiksysteme und -anwendungen.
+<sup>1</sup> Das öffentliche Organ legt alle für die Bearbeitung und die Nachvollziehbarkeit eines Geschäftsfalls notwendigen Informationen in einem Dossier ab.
 
-Die vorgesetzte Direktion oder die Staatskanzlei legt die Sicherheitsmassnahmen fest und kontrolliert deren Umsetzung und Einhaltung durch die Amtsstellen.
+<sup>2</sup> Auf Informationen, die aus technischen, organisatorischen oder rechtlichen Gründen gesondert abgelegt werden, wird im Dossier verwiesen.
 
-Die Gemeinden regeln die Verantwortlichkeiten selbst.
+###### § 4 Federführung
 
-###### § 5 Unterstützung
+<sup>1</sup> Das öffentliche Organ bezeichnet für jeden Geschäftsfall eine federführende Stelle.
 
-Die Informatikfachstellen, insbesondere das Amt für Informatikdienste, die Abteilung für Informatikplanung, die Informatikverantwortlichen der Direktionen, die betrieblichen Sicherheitsbeauftragten, die Informatikrevision der Finanzkontrolle sowie die oder der Beauftragte für den Datenschutz beraten die Amtsstellen bei der Risikobeurteilung, der Festlegung der Sicherheitsstufen, der Ermittlung der Schutzziele sowie bei der Bestimmung, Umsetzung und Überprüfung der Sicherheitsmassnahmen.
+<sup>2</sup> Diese ist für die Vollständigkeit des Dossiers verantwortlich.
 
-# II. Sicherheitsstufen und Schutzziele
+###### § 5 Metadaten
 
-###### § 6 Risikobeurteilung
+<sup>1</sup> Dossiers werden mit Informationen versehen, die für die Bearbeitung und die Zuordnung eines Geschäftsfalls sowie für den Schutz der dazugehörigen Informationen nötig sind (Metadaten).
 
-Die Amtsstellen prüfen für ihre Informatiksysteme und -anwendungen je einzeln die Gefährdung insbesondere durch unvorsichtiges oder böswilliges Verhalten von Mitarbeitenden und Aussenstehenden, technische Mängel an Geräten und Gebäuden sowie durch Feuer und Elementarereignisse.
+<sup>2</sup> Sie enthalten insbesondere folgende Metadaten:
 
-Sie berücksichtigen die Eintretenswahrscheinlichkeit und beurteilen die möglichen Negativfolgen.
+- a. Titel des Geschäftsfalls,
+- b. Eröffnungs- und Abschlussdatum,
+- c. federführende Stelle.
 
-###### § 7 Negativfolgen
+###### § 6 Dossierabschluss
 
-Die Negativfolgen gelten als klein, wenn der Ausfall des Informatiksystems oder der -anwendung oder der Verlust oder das unbefugte Bearbeiten von Daten nur zu geringen Schäden führen, keine Persönlichkeitsrechte gefährden, die Einhaltung gesetzlicher und vertraglicher Pflichten nicht einschränken und die Aufgabenerfüllung höchstens geringfügig beeinträchtigen kann.
+<sup>1</sup> Ist ein Geschäftsfall beendet, überprüft die federführende Stelle die Vollständigkeit des Dossiers und schliesst es ab.
 
-Mittlere Negativfolgen liegen vor, wenn der Ausfall des Informatiksystems oder der -anwendung oder der Verlust oder das unbefugte Bearbeiten von Daten zu grösseren, aber überblickbaren Schäden führen, Persönlichkeitsrechte gefährden, die Einhaltung gesetzlicher und vertraglicher Pflichten einschränken oder die Erfüllung wesentlicher Aufgaben beeinträchtigen kann.
+<sup>2</sup> Sie kann Informationen, die für die Nachvollziehbarkeit des Geschäftsfalls nicht notwendig sind, entfernen.
 
-Die Negativfolgen gelten als gross, wenn der Ausfall des Informatiksystems oder der -anwendung oder der Verlust oder das unbefugte Bearbeiten von Daten zu grossen Schäden führen, Persönlichkeitsrechte in hohem Masse gefährden, die Einhaltung gesetzlicher oder vertraglicher Pflichten stark einschränken oder die Erfüllung wesentlicher Aufgaben verunmöglichen kann.
+# C. Informationsträger
 
-###### § 8 Sicherheitsstufen
+###### § 7 Wahl des Informationsträgers
 
-Bei kleinen Negativfolgen gehören Informatiksysteme und -anwendungen zur Sicherheitsstufe 1. Ein Grundschutz ist zu gewährleisten.
+<sup>1</sup> Das öffentliche Organ legt fest, in welcher Form es seine Dossiers führt. Es führt die Dossiers in elektronischer Form, soweit dies möglich und wirtschaftlich ist. Im Übrigen führt es die Dossiers in physischer Form oder aus besonderen Gründen in gemischter Form.
 
-Bei mittleren Negativfolgen gehören Informatiksysteme und -anwendungen zur Sicherheitsstufe 2. Ein mittlerer Schutz ist zu gewährleisten.
+<sup>2</sup> Es legt zudem fest:
 
-Bei grossen Negativfolgen gehören Informatiksysteme und -anwendungen zur Sicherheitsstufe 3. Ein hoher Schutz ist zu gewährleisten.
+- a. für Dossiers in elektronischer Form: den Umgang mit physischen Informationen, insbesondere solchen, die zur Wahrung der Rechtswirksamkeit oder zu Beweiszwecken im Original aufbewahrt werden müssen,
+- b. für Dossiers in physischer Form: den Umgang mit elektronischen Informationen.
 
-###### § 9 Schutzziele
+<sup>3</sup> Führt das öffentliche Organ seine Dossiers nicht ausschliesslich in elektronischer Form, erstattet es der vorgesetzten Stelle oder der Aufsichtsbehörde jährlich Bericht über die Gründe.
 
-Entsprechend der Art und Grösse der Negativfolgen legen die Amtsstellen im Rahmen der Sicherheitsstufen Schutzziele fest bezüglich
+###### § 8 Technische Mittel
 
-- a) Verhinderung einer unbefugten Kenntnisnahme von Daten (Vertraulichkeit),
-- b) Verhinderung einer unbefugten Veränderung von Daten oder Zugriffsrechten (Integrität und Authentizität) und
-- c) höchstzulässiger Dauer eines Ausfalls der Informatiksysteme und -anwendungen (Verfügbarkeit).
+<sup>1</sup> Führt ein öffentliches Organ neue technische Mittel, insbesondere neue Informationsverwaltungssysteme, ein, stellt es sicher, dass die vorhandenen Informationen und Metadaten weiter verwendet werden können.
 
-# III. Umsetzung der Sicherheitsmassnahmen
+<sup>2</sup> Es verwendet technische Mittel, welche die Übertragung der verwalteten Informationen in archivtaugliche Formate ermöglichen.
 
-###### § 10 Massnahmenplan
+# D. Anbietungspflicht und Archivierung
 
-Die Amtsstellen erstellen einen Plan der organisatorischen und technischen Massnahmen, um für ihre Informatiksysteme und -anwendungen die ermittelten Schutzziele zu erreichen.
+###### § 9 Anbietungspflicht
 
-Sie berücksichtigen dabei den Grundsatz der Verhältnismässigkeit, den Stand der Technik und die verfügbaren Mittel.
+<sup>1</sup> Das öffentliche Organ sondert Dossiers aus, wenn
 
-Die Massnahmen können der Verkleinerung des Risikos dienen (Zutrittskontrollen, Zugriffsschutz, Verschlüsselung usw.) oder der Milderung der Folgen (Alarmsysteme, Protokollierung, Sicherungskopien, Ausweichsysteme usw.).
+- a. ihre Aufbewahrungsfrist abgelaufen ist,
+- b. die entsprechende öffentliche Aufgabe dahingefallen ist.
 
-Zu den einzelnen Massnahmen wird angegeben,
+<sup>2</sup> Es bietet die ausgesonderten Dossiers zusammen mit den dazugehörigen Metadaten dem zuständigen Archiv an und liefert die vom Archiv ausgewählten Dossiers ab.
 
-- a) wie sie die Risiken oder die möglichen Negativfolgen verringern;
-- b) was sie kosten;
-- c) in welchen Schritten und Fristen sie umgesetzt werden sollen.
+<sup>3</sup> Es vernichtet oder löscht unwiederbringlich:
 
-###### § 11 Umsetzung
+- a. die vom Archiv nicht übernommenen Dossiers,
+- b. Doppel der dem Archiv abgelieferten Informationen.
 
-Die Sicherheitsmassnahmen und der Zeitplan ihrer Umsetzung werden im Entscheid über die Neu- oder Ersatzbeschaffung von Informatiksystemen und -anwendungen festgelegt.
+<sup>4</sup> Archivwürdige Dossiers, die das Archiv aus Kapazitätsgründen nicht sofort übernehmen kann, bewahrt das öffentliche Organ weiter auf.
 
-Sind Amtsstellen für Beschaffungen zuständig, bleibt die Zustimmung gemäss § 4 Abs. 2 vorbehalten.
+###### § 10 Übrige Pflichten des öffentlichen Organs
 
-###### § 12 Instruktion des Personals
+Das öffentliche Organ
 
-Die Amtsstellen informieren die Mitarbeitenden über die Sicherheitsmassnahmen, die sie zu beachten haben.
+- a. gewährt dem Archiv Zugang zu seinen Informationen, soweit dies für dessen Aufgabenerfüllung notwendig ist,
+- b. hört das Archiv bei Projekten zur elektronischen Informationsverwaltung an.
 
-Sie sorgen für die nötige Ausbildung.
+###### § 11 Weisungsrecht
 
-# IV. Datenbearbeitung ausserhalb der Amtsstelle
+Das Archiv kann für die Anbietung und die Übernahme von Informationen Weisungen erlassen.
 
-###### § 13 Zusammenarbeit mehrerer Amtsstellen
+# E. Informationssicherheit
 
-Wenn eine Amtsstelle Daten durch andere Amtsstellen bearbeiten lässt oder sie mit diesen austauscht, werden die Sicherheitsstufen und -massnahmen sowie die Verantwortlichkeiten bei der Umsetzung gemeinsam festgelegt.
+###### § 12 Zuständigkeit
 
-Dasselbe gilt bei einer Zusammenarbeit mit zürcherischen Gemeinden.
+<sup>1</sup> Die federführende Stelle beurteilt die Risiken und den Schutzbedarf für die von ihr verwalteten Informationen. Sie weist diese einer der vom Regierungsrat festgelegten Schutzstufen zu.
 
-###### § 14 Zusammenarbeit mit Dritten
+<sup>2</sup> Das öffentliche Organ legt gestützt darauf in einem Plan angemessene Massnahmen zum Schutz der Informationen fest. Es gibt dazu die Wirkung, die Kosten und die Termine an.
 
-Wenn eine Amtsstelle Daten durch Stellen, welche dieser Verordnung nicht unterstehen, bearbeiten lässt, wird im Zusammenarbeitsvertrag vereinbart, welche Massnahmen der Beauftragte zu treffen hat und wie ihre Einhaltung kontrolliert wird.
+###### § 13 Massnahmen
 
-###### § 15 Datenaustausch über öffentliche Netze
+Zur Erreichung der Schutzziele gemäss § 7 Abs. 2 IDG prüft das öffentliche Organ insbesondere folgende Massnahmen:
 
-Der Datenaustausch über öffentliche Netze ist nur über gesicherte Zugangspunkte zulässig.
+- a. für das Schutzziel Vertraulichkeit: die Definition und Vergabe restriktiver Berechtigungen, die Verschlüsselung sowie die Anonymisierung bei der Übermittlung,
+- b. für das Schutzziel Unversehrtheit: die Verwendung alterungsbeständiger Informationsträger und deren sichere Aufbewahrung,
+- c. für das Schutzziel Verfügbarkeit: den Aufbau von Redundanzen sowie die Umsetzung von Vorsorgemassnahmen für Notfälle und Krisenlagen,
+- d. für das Schutzziel Zurechenbarkeit: die Verwendung digitaler Zertifikate und Signaturen,
+- e. für das Schutzziel Nachvollziehbarkeit: die Protokollierung und Überwachung von Zugriffen und Änderungen,
+- f. für alle Schutzziele: Personensicherheitsprüfungen sowie die Sensibilisierung der Mitarbeitenden im sicheren Umgang mit Informationen.
 
-Als öffentlich gelten alle Netze ausserhalb des kantonsinternen Netzes (KZH-Netz), insbesondere Anschlüsse an das Netz der Kantonsverwaltungen (KOMBV-KTV), Informationsverbreitung über Internet und Verbindungen zu Herstellern und Dienstleistungsanbietern.
+# F. Qualitätssicherung
 
-Der Zugriff von aussen auf das kantonsinterne Netz muss über die vom Netzwerkbetreiber bereitgestellten gesicherten Netzwerkübergänge erfolgen. Der Netzwerkbetreiber kann Ausnahmen bewilligen.
+###### § 14 Überprüfung
 
-###### § 16 Informatikarbeitsplätze ausserhalb der Verwaltung
+<sup>1</sup> Das öffentliche Organ stellt die Einhaltung dieser Verordnung durch seine Verwaltungseinheiten sicher.
 
-Die Zulässigkeit der Bearbeitung von Daten ausserhalb der Amtsräume und der Verwendung von Programmen der Verwaltung auf privaten Geräten wird im Massnahmenplan geregelt.
+<sup>2</sup> Es überprüft regelmässig die Einhaltung der Verordnung und die Zweckmässigkeit der getroffenen Massnahmen zum Schutz der Informationen. Werden die Schutzziele gemäss § 7 Abs. 2 IDG nicht mehr erreicht, passt es die Massnahmen an.
 
-# V. Überprüfung der Sicherheitsmassnahmen
+<sup>3</sup> Es dokumentiert die Ergebnisse der Überprüfung und die Anpassung der Massnahmen.
 
-###### § 17 Amtsinterne Überprüfung
+###### § 15 Informationsbearbeitung durch Dritte
 
-Die Amtsstellen überprüfen periodisch die Einhaltung und die Angemessenheit der Sicherheitsmassnahmen.
+Beauftragt das öffentliche Organ Dritte mit der Informationsbearbeitung, sorgt es dafür, dass die Vorgaben dieser Verordnung eingehalten werden.
 
-Ändern Aufgaben, Organisation oder eingesetzte Informatiksysteme oder -anwendungen einer Amtsstelle, überprüft sie die Sicherheitsstufen und Schutzziele sowie die Angemessenheit der Sicherheitsmassnahmen.
-
-###### § 18 Kontrolle
-
-Die Amtsstellen lassen nach den Weisungen der vorgesetzten Direktion bzw. der Staatskanzlei die Sicherheitsmassnahmen periodisch durch unabhängige interne oder externe Stellen überprüfen.
-
-Die Finanzkontrolle und die oder der Beauftragte für den Datenschutz können in die Berichte Einsicht nehmen.
-
-# VI. Schlussbestimmungen
-
-###### § 19 Richtlinien der AGIK
-
-Die Arbeitsgruppe Planung und Steuerung der Informatik und Kommunikation (AGIK) erlässt Richtlinien über die Konkretisierung der Schutzziele und legt Mindestanforderungen an die Sicherheitsmassnahmen pro Sicherheitsstufe fest.
-
-Vor ihrem Entscheid holt sie die Stellungnahmen der oder des Beauftragten für den Datenschutz und der Finanzkontrolle ein.
-
-###### § 20 Übergangsbestimmung
-
-Für bestehende Informatiksysteme und -anwendungen haben die Amtsstellen innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung die Risiken zu beurteilen und die Sicherheitsstufen, Schutzziele, Sicherheitsmassnahmen sowie den Zeitplan ihrer Umsetzung festzulegen.
-
-Einfache und kostengünstige Sicherheitsmassnahmen, vor allem solche organisatorischer Art, sind nach Möglichkeit schon vorher umzusetzen.
-
-###### § 21 Inkrafttreten
-
-Diese Verordnung tritt am 1. April 1998 in Kraft.
-
-[^1]: OS 54, 481.
+[^1]: OS 74, 558; Begründung siehe ABl 2019-09-13.
+[^2]: Inkrafttreten: 1. Januar 2020.
+[^3]: LS 170.4.
