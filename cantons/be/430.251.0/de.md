@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/116815/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/116821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.08.2019)
+vom 28.03.2007 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -596,19 +596,20 @@ BSG 153.011.1
 Art. 35
 Arztzeugnis *
 1
-Bei Abwesenheit von mehr als fünf Tagen wegen Krankheit oder Unfall ist der
-Schulleitung spätestens am fünften Tag ein Arztzeugnis zuzustellen, das über
-die voraussichtliche Dauer der Abwesenheit Auskunft gibt.
+Jede krankheits- und unfallbedingte Abwesenheit ist umgehend der Schulleitung zu melden. Bei Abwesenheiten infolge Unfall ist spätestens nach dem dritten Tag ein Arztzeugnis einzureichen, bei Abwesenheiten infolge Krankheit
+spätestens nach dem fünften Tag. Das Arztzeugnis soll über die voraussichtliche Dauer der Abwesenheit Auskunft geben. *
 2
 
 Treten wiederholt kurze Krankheitsabsenzen von einem bis fünf Tagen auf,
 kann die Schulleitung das Arztzeugnis früher verlangen. *
 3
 
-Dauert die Krankheit länger an, ist alle zwei Monate ein neues Arztzeugnis
-einzureichen. Die Anstellungsbehörde kann ein Arztzeugnis verlangen, das
-Aussagen über den Zeitpunkt enthält, an dem die Arbeit ganz oder teilweise
-wieder aufgenommen werden kann, sowie über die Erforderlichkeit von Massnahmen, die die Wiedereingliederung in den Arbeitsprozess unterstützen würden. *
+Dauert eine krankheits- oder unfallbedingte Abwesenheit länger an, ist alle
+zwei Monate ein neues Arztzeugnis einzureichen. Die Anstellungsbehörde
+kann ein Arztzeugnis verlangen, das Aussagen über den Zeitpunkt enthält, an
+dem die Arbeit ganz oder teilweise wieder aufgenommen werden kann, sowie
+über die Erforderlichkeit von Massnahmen, die die Wiedereingliederung in den
+Arbeitsprozess unterstützen würden. *
 4
 
 Die Schulleitung leitet das Arztzeugnis an die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste der Erziehungsdirektion weiter. *
@@ -1671,7 +1672,7 @@ Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der Erz
 ERZ1)):
 Kindergartenverordnung vom 30. Januar 1985 (KGV) 2):
 Volksschulverordnung vom 4. August 1993 (VSV3)):
-Maturitätsschulverordnung vom 27. November 1996 (MaSV 4)):
+Maturitätsschulverordnung vom 27. November 1996 (MaSV4)):
 Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV5)):
 Verordnung vom 5. April 2005 über die kantonalen Fachmittelschulen mit
 Fachmaturität (FMSV6)):
@@ -2951,6 +2952,8 @@ Beschluss
 30.05.2018
 30.05.2018
 19.09.2018
+06.11.2019
+06.11.2019
 
 42
 Inkrafttreten
@@ -2967,6 +2970,8 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2019
+01.01.2020
+01.01.2020
 
 Element
 Anhang 1
@@ -2982,6 +2987,8 @@ Titel 9.2b
 Anhang 1
 Anhang 1A
 Anhang 4
+Art. 35 Abs. 1
+Art. 35 Abs. 3
 
 Änderung
 Inhalt geändert
@@ -2997,6 +3004,8 @@ geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-071
@@ -3012,6 +3021,8 @@ BAG-Fundstelle
 18-044
 18-044
 18-067
+19-066
+19-066
 
 43
 
@@ -3483,7 +3494,9 @@ Art. 33 Abs. 6
 Art. 34
 Art. 34 Abs. 1
 Art. 35
+Art. 35 Abs. 1
 Art. 35 Abs. 2
+Art. 35 Abs. 3
 Art. 35 Abs. 3
 Art. 35 Abs. 4
 Art. 35 Abs. 5
@@ -3520,8 +3533,6 @@ Art. 50 Abs. 1
 Art. 60 Abs. 3
 Art. 61 Abs. 1
 Art. 61 Abs. 1
-Art. 61 Abs. 1
-Art. 66 Abs. 1
 
 430.251.0
 Beschluss
@@ -3531,8 +3542,10 @@ Beschluss
 26.10.2016
 26.10.2016
 26.02.2014
+06.11.2019
 26.02.2014
 26.02.2014
+06.11.2019
 26.02.2014
 26.02.2014
 26.02.2014
@@ -3568,8 +3581,6 @@ Beschluss
 10.01.2013
 03.03.2010
 10.01.2013
-26.02.2014
-03.03.2010
 
 Inkrafttreten
 01.01.2009
@@ -3578,8 +3589,10 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2014
+01.01.2020
 01.08.2014
 01.08.2014
+01.01.2020
 01.08.2014
 01.08.2014
 01.08.2014
@@ -3615,8 +3628,6 @@ Inkrafttreten
 01.08.2013
 01.08.2010
 01.08.2013
-01.08.2014
-01.08.2010
 
 Änderung
 aufgehoben
@@ -3628,27 +3639,19 @@ Titel geändert
 geändert
 geändert
 geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 geändert
 geändert
 aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3658,6 +3661,14 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3672,8 +3683,10 @@ BAG-Fundstelle
 16-071
 16-071
 14-31
+19-066
 14-31
 14-31
+19-066
 14-31
 14-31
 14-31
@@ -3709,11 +3722,11 @@ BAG-Fundstelle
 13-9
 10-27
 13-9
-14-31
-10-27
 
 430.251.0
 Element
+Art. 61 Abs. 1
+Art. 66 Abs. 1
 Art. 66 Abs. 2, a
 Art. 66 Abs. 2, a
 Art. 66 Abs. 2, b
@@ -3757,11 +3770,11 @@ Art. 91 Abs. 1
 Art. 91 Abs. 1
 Art. 91 Abs. 1
 Art. 91 Abs. 2
-Art. 91 Abs. 2
-Art. 92
 
 46
 Beschluss
+26.02.2014
+03.03.2010
 03.03.2010
 10.01.2013
 10.01.2013
@@ -3805,10 +3818,10 @@ Beschluss
 10.01.2013
 26.02.2014
 10.01.2013
-26.02.2014
-26.02.2014
 
 Inkrafttreten
+01.08.2014
+01.08.2010
 01.08.2010
 01.08.2013
 01.08.2013
@@ -3852,10 +3865,10 @@ Inkrafttreten
 01.08.2013
 01.08.2015
 01.08.2013
-01.08.2015
-01.08.2015
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3899,10 +3912,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-Titel geändert
 
 BAG-Fundstelle
+14-31
+10-27
 10-27
 13-9
 13-9
@@ -3946,11 +3959,11 @@ BAG-Fundstelle
 13-9
 14-31
 13-9
-14-31
-14-31
 
 47
 Element
+Art. 91 Abs. 2
+Art. 92
 Art. 92 Abs. 1
 Art. 92 Abs. 2
 Art. 92 Abs. 2
@@ -3994,11 +4007,11 @@ Anhang 1
 Anhang 1A
 Anhang 1A
 Anhang 1A
-Anhang 1A
-Anhang 2
 
 430.251.0
 Beschluss
+26.02.2014
+26.02.2014
 26.02.2014
 10.01.2013
 26.02.2014
@@ -4042,10 +4055,10 @@ Beschluss
 26.02.2014
 26.10.2016
 15.02.2017
-30.05.2018
-03.03.2010
 
 Inkrafttreten
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2013
 01.08.2015
@@ -4089,10 +4102,10 @@ Inkrafttreten
 01.08.2014
 01.08.2017
 01.08.2017
-01.08.2018
-01.08.2010
 
 Änderung
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -4136,10 +4149,10 @@ Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+14-31
+14-31
 14-31
 13-9
 14-31
@@ -4183,11 +4196,11 @@ BAG-Fundstelle
 14-31
 16-071
 17-010
-18-044
-10-27
 
 430.251.0
 Element
+Anhang 1A
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 3A
@@ -4204,6 +4217,8 @@ Anhang 4
 
 48
 Beschluss
+30.05.2018
+03.03.2010
 26.02.2014
 26.10.2016
 03.03.2010
@@ -4219,6 +4234,8 @@ Beschluss
 19.09.2018
 
 Inkrafttreten
+01.08.2018
+01.08.2010
 01.08.2014
 01.08.2017
 01.08.2010
@@ -4247,8 +4264,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+18-044
+10-27
 14-31
 16-071
 10-27
