@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2019-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/6105/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/6114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement de la loi sur la scolarité obligatoire
 
 (RLS)
 
-du 19.04.2016 (version entrée en vigueur le 01.08.2019)
+du 19.04.2016 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -1338,17 +1338,17 @@ Arrête:
 
 # 8 Financement de l'école
 
-###### Art. 133 Frais des moyens d'enseignement (art. 22 al. 2, 66 al. 2 et 71 al. 2 LS)
+###### Art. 133 Frais des moyens d'enseignement et des fournitures scolaires (art. 22 al. 2, 66 al. 2 et 71 al. 2 LS)
 
-<sup>1</sup> La Direction établit annuellement la liste des moyens d'enseignement reconnus.
+<sup>1</sup> La Direction établit annuellement et par degré d'enseignement la liste des moyens d'enseignement reconnus et des fournitures scolaires.
 
-<sup>2</sup> Les établissements passent les commandes auprès de l'Office cantonal du matériel scolaire et contrôlent les livraisons.
+<sup>2</sup> Les établissements passent les commandes auprès de l'Office cantonal du matériel scolaire et contrôlent les livraisons. S'agissant des fournitures spécifiques destinées à une activité créatrice particulière et à l'économie familiale, les établissements peuvent s'approvisionner auprès des commerces de proximité si les fournitures ne sont pas disponibles à l'Office cantonal du matériel scolaire.
 
-<sup>3</sup> La Direction paie l'Office cantonal du matériel scolaire en fonction du forfait reconnu par élève.
+<sup>3</sup> La Direction paie l'Office cantonal du matériel scolaire en fonction du forfait reconnu par élève. Les achats effectués dans les commerces de proximité et validés par les directions d'établissement sont payés selon des modalités définies par la Direction.
 
 <sup>4</sup> Sur la base d'une demande préalable et motivée des directions d'établissement, les communes peuvent prendre en charge ce qui dépasse le forfait ou les moyens d'enseignement non reconnus.
 
-<sup>5</sup> Les moyens d'enseignement peuvent être facturés aux parents dans la mesure où leur enfant les perd ou n'en prend pas normalement soin.
+<sup>5</sup> Les moyens d'enseignement et les fournitures scolaires peuvent être facturés aux parents dans la mesure où leur enfant les perd ou n'en prend pas normalement soin.
 
 ###### Art. 134 Frais de traitement du corps enseignant et du personnel socio-éducatif (art. 67 al. 1 let. a, b et c et 72 al. 1 let. a, b et c LS)
 
@@ -1650,6 +1650,11 @@ Arrête:
 | 24.09.2019 | Art. 108 al. 1 | modifié | 01.08.2019 | 2019_075 |
 | 24.09.2019 | Art. 108 al. 4 | introduit | 01.08.2019 | 2019_075 |
 | 24.09.2019 | Art. 127 al. 1 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 133 | titre modifié | 01.01.2020 | 2019_075 |
+| 24.09.2019 | Art. 133 al. 1 | modifié | 01.01.2020 | 2019_075 |
+| 24.09.2019 | Art. 133 al. 2 | modifié | 01.01.2020 | 2019_075 |
+| 24.09.2019 | Art. 133 al. 3 | modifié | 01.01.2020 | 2019_075 |
+| 24.09.2019 | Art. 133 al. 5 | modifié | 01.01.2020 | 2019_075 |
 | 24.09.2019 | Art. 139 al. 1 | modifié | 01.08.2019 | 2019_075 |
 | 24.09.2019 | Art. 139 al. 1, a) | modifié | 01.08.2019 | 2019_075 |
 
@@ -1726,6 +1731,11 @@ Arrête:
 | Art. 108 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 108 al. 4 | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 127 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 133 | titre modifié | 24.09.2019 | 01.01.2020 | 2019_075 |
+| Art. 133 al. 1 | modifié | 24.09.2019 | 01.01.2020 | 2019_075 |
+| Art. 133 al. 2 | modifié | 24.09.2019 | 01.01.2020 | 2019_075 |
+| Art. 133 al. 3 | modifié | 24.09.2019 | 01.01.2020 | 2019_075 |
+| Art. 133 al. 5 | modifié | 24.09.2019 | 01.01.2020 | 2019_075 |
 | Art. 139 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 139 al. 1, a) | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 157 al. 1 | modifié | 18.12.2018 | 01.01.2019 | 2018_127 |
