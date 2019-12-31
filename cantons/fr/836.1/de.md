@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.1/versions/5568/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.1/versions/6353/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Familienzulagen
 
 (FZG)
 
-vom 26.09.1990 (Fassung in Kraft getreten am 01.01.2013)
+vom 26.09.1990 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -155,13 +155,13 @@ beschliesst:
 
 <sup>1</sup> Die monatliche Kinderzulage beträgt mindestens:
 
-- a) 245 Franken für jedes der beiden ersten Kinder;
-- b) 265 Franken für das dritte und jedes weitere Kind.
+- a) 265 Franken für jedes der beiden ersten Kinder;
+- b) 285 Franken für das dritte und jedes weitere Kind.
 
 <sup>2</sup> Die monatliche Ausbildungszulage beträgt mindestens:
 
-- a) 305 Franken für jedes der beiden ersten Kinder;
-- b) 325 Franken für das dritte und jedes weitere Kind.
+- a) 325 Franken für jedes der beiden ersten Kinder;
+- b) 345 Franken für das dritte und jedes weitere Kind.
 
 <sup>2<sup>bis</sup></sup> Für im Ausland wohnende Kinder reduziert sich die Kinder- und Ausbildungszulage im Verhältnis zur Kaufkraft im Wohnstaat.
 
@@ -380,12 +380,12 @@ BL/AGS 1990 f 428 / d 436
 | 14.11.2002 | Art. 34 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 35 | geändert | 01.01.2003 | 2002_120 |
 | 10.02.2004 | Art. 8 | geändert | 01.04.2004 | 2004_021 |
-| 13.01.2006 | Art. 12 | geändert | 01.03.1991 | 2006/2 (f) |
+| 13.01.2006 | Art. 12 | geändert | 01.03.1991 | 2006/2 |
 | 12.05.2006 | Art. 18 | geändert | 01.07.2006 | 2006_036 |
 | 26.06.2006 | Art. 7 | geändert | 01.01.2007 | 2006_058 |
 | 26.06.2006 | Art. 9 | geändert | 01.01.2007 | 2006_058 |
 | 06.10.2006 | Art. 42 | geändert | 01.01.2007 | 2006_120 |
-| 14.11.2007 | Art. 39 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 39 | geändert | 01.01.2008 | 2008_001 |
 | 08.10.2008 | Ingress | geändert | 01.01.2009 | 2008_117 |
 | 08.10.2008 | Art. 2 | geändert | 01.01.2009 | 2008_117 |
 | 08.10.2008 | Art. 5 | geändert | 01.01.2009 | 2008_117 |
@@ -421,6 +421,10 @@ BL/AGS 1990 f 428 / d 436
 | 12.06.2012 | Art. 29 | geändert | 01.01.2013 | 2012_050 |
 | 12.06.2012 | Art. 34 | geändert | 01.01.2013 | 2012_050 |
 | 12.06.2012 | Art. 35 | geändert | 01.01.2013 | 2012_050 |
+| 13.12.2018 | Art. 19 Abs. 1, a) | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 19 Abs. 1, b) | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 19 Abs. 2, a) | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 19 Abs. 2, b) | geändert | 01.01.2020 | 2018_124 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -442,12 +446,16 @@ BL/AGS 1990 f 428 / d 436
 | Art. 8 | geändert | 10.02.2004 | 01.04.2004 | 2004_021 |
 | Art. 8 | geändert | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 9 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
-| Art. 12 | geändert | 13.01.2006 | 01.03.1991 | 2006/2 (f) |
+| Art. 12 | geändert | 13.01.2006 | 01.03.1991 | 2006/2 |
 | Art. 16 | geändert | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 17 | geändert | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 18 | geändert | 12.05.2006 | 01.07.2006 | 2006_036 |
 | Art. 18 | geändert | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 19 | geändert | 08.10.2008 | 01.01.2009 | 2008_117 |
+| Art. 19 Abs. 1, a) | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 19 Abs. 1, b) | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 19 Abs. 2, a) | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 19 Abs. 2, b) | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 20 | aufgehoben | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 21 | geändert | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 21 | geändert | 12.06.2012 | 01.01.2013 | 2012_050 |
@@ -474,7 +482,7 @@ BL/AGS 1990 f 428 / d 436
 | Art. 37 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 159 |
 | Art. 39 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 39 | geändert | 23.11.1994 | 01.04.1995 | BL/AGS 1994 f 596 / d 601 |
-| Art. 39 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 39 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 40 | geändert | 25.09.1991 | 01.01.1992 | AGS 1991 d 455 |
 | Art. 40 | geändert | 23.11.1994 | 01.04.1995 | AGS 1994 d 601 |
 | Art. 41 | aufgehoben | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
