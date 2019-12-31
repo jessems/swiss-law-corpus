@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20180301-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les services de télécommunication
 784.101.1
 
 (OST)
-du 9 mars 2007 (Etat le 1er mars 2018)
+du 9 mars 2007 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2 et 3, 11, al. 3, 12a, al. 1 et 2, 12b, 12c, al. 4, 12d, al. 2, 13a, al. 3,
@@ -436,7 +436,7 @@ les recettes directes et indirectes doivent être déduites des coûts.
 séparément pour chaque prestation, déduction faite des avantages immatériels.
 3 Les données utilisées pour le calcul doivent être étayées, c’est-à-dire être transpa-
 
-rentes et provenir de sources fiables. A cette fin, les recommandations relatives à
+rentes et provenir de sources fiables. À cette fin, les recommandations relatives à
 6
 
 Services de télécommunication. O
@@ -474,11 +474,8 @@ une inscription dans l’annuaire du service téléphonique public en cas
 d’utilisation d’un service visé à la let. a ou b; les ménages ont droit à deux
 inscriptions;
 
-d.
-
-le service d’accès à Internet garantissant un débit de transmission de
-3000/300 kbit/s;
-
+d.13 le service d’accès à Internet garantissant un débit de transmission de
+10/1 Mbit/s;
 e.
 
 les services pour malentendants suivants:
@@ -498,16 +495,17 @@ fournisseurs du service téléphonique public en Suisse et la mise à dispositio
 d’un service de commutation 24 heures sur 24 (numéro 1145); pour autant
 que le concessionnaire du service universel offre un service d’établissement
 de communications, le service de commutation permet aussi d’atteindre les
-clients qui ne sont pas inscrits dans l’annuaire, mais qui consentent à être
-atteints dans le cadre d’un service d’établissement de communications au
-sens de l’art. 31, al. 2bis.13
+clients qui ne sont pas inscrits dans l’annuaire, mais qui consentent à être atteints dans le cadre d’un service d’établissement de communications au sens
+de l’art. 31, al. 2bis.14
 
 2 Le concessionnaire du service universel est tenu de fournir ces prestations pendant
 
 toute la durée de la concession.
-
 13
+14
 
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3487).
 Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018
 (RO 2017 13).
 
@@ -520,7 +518,7 @@ Télécommunications
 3 L’OFCOM fixe les spécifications applicables aux prestations du service universel.
 
 Ces spécifications se basent sur les normes internationales harmonisées.
-Art. 1614
+Art. 1615
 
 Raccordement
 
@@ -585,7 +583,7 @@ l’endroit où se situe le point d’introduction au bâtiment.
 4 Pour les installations déjà mises à disposition, le concessionnaire ne peut pas
 
 exiger la modification du point d’introduction au bâtiment.
-14
+15
 
 8
 
@@ -599,7 +597,7 @@ Services de télécommunication. O
 5 L’OFCOM peut édicter des prescriptions techniques relatives au point d’introduc-
 
 tion au bâtiment.
-Art. 1815
+Art. 1816
 
 Raccordements hors des zones habitées
 
@@ -621,7 +619,7 @@ service universel.
 4 Lorsque le client participe au financement, l’étendue des prestations ne peut pas
 
 être réduite en vertu de l’art. 16, al. 2, let. a.
-Art. 19 et 2016
+Art. 19 et 2017
 Art. 21
 
 Qualité du service universel
@@ -631,8 +629,8 @@ Qualité du service universel
 universel en fonction des critères suivants et établit chaque année un rapport à
 l’attention de l’OFCOM:
 
-15
 16
+17
 
 a.
 
@@ -669,7 +667,7 @@ Télécommunications
 
 qualité de transmission des données;
 
-temps de réponse des services pour personnes handicapées.17
+temps de réponse des services pour personnes handicapées.18
 
 2 L’OFCOM règle les détails techniques et fixe les valeurs à atteindre concernant les
 
@@ -677,12 +675,12 @@ différents critères de qualité. Il tient compte de l’évolution de la quali
 3 Le concessionnaire du service universel est tenu de garantir à l’OFCOM l’accès
 
 aux installations de manière à ce que celui-ci puisse contrôler le respect des valeurs
-à atteindre concernant les critères de qualité.18
+à atteindre concernant les critères de qualité.19
 4 L’OFCOM peut mandater un expert indépendant afin de contrôler le respect des
 
 valeurs à atteindre concernant les critères de qualité. Les résultats de cette expertise
-peuvent être publiés.19
-Art. 2220
+peuvent être publiés.20
+Art. 2221
 
 Prix plafonds
 
@@ -690,10 +688,10 @@ Prix plafonds
 
 cables:
 
-17
 18
 19
 20
+21
 
 10
 
@@ -788,11 +786,11 @@ l’art. 14.
 2 Le coût prévisionnel doit parvenir à l’OFCOM avant le 31 juillet de l’année précé-
 
 dant celle pour laquelle le budget est réalisé. Lorsque la concession de service universel fait l’objet d’un appel d’offres public, le coût prévisionnel pendant les deux
-premières années doit ressortir directement du dossier de candidature du concessionnaire du service universel.21
+premières années doit ressortir directement du dossier de candidature du concessionnaire du service universel.22
 3 Le coût effectif doit parvenir à l’OFCOM au plus tard deux mois après l’année
 
 écoulée. Le concessionnaire du service universel est tenu de livrer à l’OFCOM
-toutes les données nécessaires au contrôle du coût effectif.22
+toutes les données nécessaires au contrôle du coût effectif.23
 4 La ComCom détermine la compensation financière sur la base du coût effectif. Les
 différences entre le coût prévisionnel et le coût effectif doivent être justifiées par des
 motifs valables pour faire l’objet d’une compensation.
@@ -801,8 +799,8 @@ motifs valables pour faire l’objet d’une compensation.
 concessionnaire avance la compensation financière annuelle. L’avance est
 rémunérée au taux d’intérêt applicable, au moment de l’indemnisation, pour les
 
-21
 22
+23
 
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4161).
@@ -819,7 +817,7 @@ obligations fédérales portant sur une période identique ou comparable de mêm
 durée.
 6 L’OFCOM peut demander un audit relatif aux données comptables et au calcul du
 
-coût.23
+coût.24
 7 Si le concessionnaire n’a pas livré les informations requises douze mois après
 
 l’année écoulée, le droit à la compensation financière se périme.
@@ -868,7 +866,7 @@ techniques et administratives à cet effet.
 3 Les frais imputables à la gestion du mécanisme de financement sont couverts par
 
 les redevances destinées au financement du service universel.
-23
+24
 
 12
 
@@ -879,9 +877,9 @@ Services de télécommunication. O
 
 784.101.1
 
-Chapitre 424
+Chapitre 425
 Obligations découlant de la fourniture de services spécifiques
-Art. 26a25
+Art. 26a26
 
 Transmission de numéros d’appel
 
@@ -907,7 +905,7 @@ transmission de ces numéros.
 leurs numéros sans en avoir le droit, les fournisseurs du service téléphonique public,
 d’entente avec ces clients, peuvent bloquer tous les appels au cours desquels ces
 numéros sont transmis. Sont exceptés les appels qui proviennent effectivement des
-raccordements des clients concernés.26
+raccordements des clients concernés.27
 4 La transmission de numéros d’appel est accompagnée d’un indicateur signalant
 
 s’ils reposent sur les données fournies par le client appelant ou sur les informations
@@ -923,14 +921,14 @@ Accès aux services d’appels d’urgence
 1 L’accès aux services d’appels d’urgence (numéros 112, 117, 118, 143, 144 et 147)
 
 doit être assuré à partir de n’importe quel raccordement téléphonique. L’accès aux
-numéros 112, 117, 118, 144 et 147 doit être gratuit. Une taxe forfaitaire de 20 centimes peut être prélevée pour le numéro 143.27
+numéros 112, 117, 118, 144 et 147 doit être gratuit. Une taxe forfaitaire de 20 centimes peut être prélevée pour le numéro 143.28
 2 Les fournisseurs de services de télécommunication mobiles par satellite relevant du
 
 service universel auxquels des ressources d’adressage ont été attribuées par l’Union
-24
 25
 26
 27
+28
 
 Anciennement avant l’art. 27.
 Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
@@ -988,11 +986,11 @@ Dispositions particulières sur les appels d’urgence
 ment correct des appels d’urgence n’est pas techniquement réalisable pour tous les
 emplacements, il ne doit être assuré que pour les appels provenant de l’emplacement
 principal indiqué dans le contrat. Il en va de même pour la localisation des appels
-d’urgence lorsque le numéro d’appel du client est transmis au sens de l’art. 26a.28
+d’urgence lorsque le numéro d’appel du client est transmis au sens de l’art. 26a.29
 1bis Les fournisseurs s’assurent que les clients sont informés de ces restrictions et
 qu’ils confirment expressément en avoir pris connaissance. Ils leur signalent qu’ils
 
-28
+29
 
 14
 
@@ -1004,7 +1002,7 @@ Services de télécommunication. O
 784.101.1
 
 doivent utiliser, autant que possible, un moyen de communication plus approprié
-pour les appels d’urgence.29
+pour les appels d’urgence.30
 2 Dans la mesure où la technique choisie le permet, les appels d’urgence dans des
 
 situations extraordinaires ne peuvent pas être interrompus par l’acheminement
@@ -1044,18 +1042,18 @@ son adresse complète;
 
 c.
 
-la ressource d’adressage par laquelle il peut être contacté.30
+la ressource d’adressage par laquelle il peut être contacté.31
 
 2ter Ils informent de manière claire et circonstanciée leurs clients du fait que si ceux-
 
-ci consentent à être atteints dans le cadre d’un service d’établissement de communications, les données mentionnées à l’al. 2bis doivent être transmises à tout fournisseur d’un tel service qui le demande.31
+ci consentent à être atteints dans le cadre d’un service d’établissement de communications, les données mentionnées à l’al. 2bis doivent être transmises à tout fournisseur d’un tel service qui le demande.32
 3 Aux fins de la réalisation de leurs obligations au sens des al. 1, 2 et 2bis, ils peuvent
-faire appel à des tiers dans le cadre d’une relation contractuelle.32
+faire appel à des tiers dans le cadre d’une relation contractuelle.33
 
-29
 30
 31
 32
+33
 
 Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
@@ -1073,12 +1071,12 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er
 Télécommunications
 
 4 Quiconque a obtenu les données d’annuaire visées aux al. 2 et 2bis doit respecter
-leur intégrité; il ne peut en aucun cas en modifier le contenu.33
+leur intégrité; il ne peut en aucun cas en modifier le contenu.34
 4bis Les fournisseurs qui ont accès aux données mentionnées à l’al. 2bis ne peuvent
 
 traiter ces données que pour fournir un service d’établissement de communications.
 Ils ne peuvent notamment ni les publier, ni les utiliser à des fins de prospection
-publicitaire, ni les communiquer à des tiers.34
+publicitaire, ni les communiquer à des tiers.35
 5 L’OFCOM édicte les prescriptions techniques et administratives.
 
 Art. 32
@@ -1088,7 +1086,7 @@ Interopérabilité
 1 Quiconque fournit une prestation relevant du service universel au sens de l’art. 15
 
 doit assurer la capacité de communication entre les utilisateurs de cette prestation
-(art. 21a, al. 1, LTC). A cet effet, le fournisseur doit garantir l’interconnexion soit
+(art. 21a, al. 1, LTC). À cet effet, le fournisseur doit garantir l’interconnexion soit
 directement, soit indirectement. Il doit respecter les dispositions sur:
 a.
 
@@ -1131,8 +1129,8 @@ Lignes louées
 nales ne sont pas disponibles ou ne le sont qu’en partie malgré une demande suffisante,
 la ComCom peut obliger les fournisseurs de services de télécommunication à en four-
 
-33
 34
+35
 
 16
 
@@ -1146,7 +1144,7 @@ Services de télécommunication. O
 784.101.1
 
 nir dans leur zone. Ce faisant, elle tient compte de l’infrastructure présente dans la
-zone en question et soumet à l’obligation le fournisseur le plus approprié.35
+zone en question et soumet à l’obligation le fournisseur le plus approprié.36
 2 Lorsqu’une zone donnée n’est couverte par aucun fournisseur de services de télé-
 
 communication, la ComCom soumet à l’obligation le fournisseur dont l’infrastructure est la plus proche.
@@ -1165,7 +1163,7 @@ Chapitre 5
 
 Services à valeur ajoutée
 
-Art. 3536
+Art. 3537
 
 Applicabilité à des ressources d’adressage déterminées
 
@@ -1188,17 +1186,17 @@ les utilisateurs.
 2 Les services à valeur ajoutée offerts par l’intermédiaire de ressources d’adressage
 
 du plan de numérotation E.164 ne peuvent être fournis que par les numéros d’appel
-attribués individuellement au sens des art. 24b à 24i ORAT37 et par les numéros
-courts au sens des art. 29 à 32 et 54 ORAT.38
+attribués individuellement au sens des art. 24b à 24i ORAT38 et par les numéros
+courts au sens des art. 29 à 32 et 54 ORAT.39
 3 Les services à valeur ajoutée offerts par l’intermédiaire de services SMS ou MMS
 
 ne peuvent être fournis que par les numéros courts pour services SMS et MMS au
 sens des art. 15a à 15f ORAT.
 
-35
 36
 37
 38
+39
 
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
@@ -1214,7 +1212,7 @@ Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er
 
 Télécommunications
 
-3bis Les titulaires de numéros au sens des al. 2 et 3 sont considérés comme fournisseurs de services à valeur ajoutée même lorsqu’ils ne les offrent pas eux-mêmes.39
+3bis Les titulaires de numéros au sens des al. 2 et 3 sont considérés comme fournisseurs de services à valeur ajoutée même lorsqu’ils ne les offrent pas eux-mêmes.40
 4 Les services à valeur ajoutée qui ne sont fournis ni au moyen d’une ressource
 
 d’adressage du plan de numérotation E.164, ni par SMS ou MMS doivent être
@@ -1222,13 +1220,13 @@ clairement et expressément désignés comme tels.
 5 Les services à valeur ajoutée à caractère érotique ou pornographique doivent faire
 
 l’objet d’une catégorie à part, clairement identifiable par le client.
-Art. 3740
+Art. 3741
 
 Obligation de siège ou de succursale
 
 Les fournisseurs de services à valeur ajoutée sont tenus d’exploiter leurs services à
-partir d’un siège ou d’une succursale située dans un Etat partie à la Convention de
-Lugano du 30 octobre 200741.
+partir d’un siège ou d’une succursale située dans un État partie à la Convention de
+Lugano du 30 octobre 200742.
 Art. 38
 
 Facturation des services à valeur ajoutée
@@ -1270,9 +1268,9 @@ ou résilier le contrat pour ce motif avant la résolution du litige. Cela vaut 
 lorsque le service à valeur ajoutée n’est pas fourni, mais seulement offert par le biais
 d’un service de télécommunication. Le fournisseur de services de télécommunication peut toutefois bloquer l’accès aux services à valeur ajoutée.
 
-39
 40
 41
+42
 
 18
 
@@ -1288,7 +1286,7 @@ Art. 39
 
 784.101.1
 
-Prix plafonds des services à valeur ajoutée en général42
+Prix plafonds des services à valeur ajoutée en général43
 
 1 Ni les taxes de base ni les taxes fixes perçues pour les services à valeur ajoutée ne
 
@@ -1302,7 +1300,7 @@ transmises par le fournisseur en l’espace d’une minute ne peuvent excéder 5
 4 La somme de toutes les taxes (taxe de base, taxes fixes et taxes calculées en fonc-
 
 tion du temps d’utilisation du service) ne peut pas excéder 400 francs par communication ou par inscription.
-Art. 39a43
+Art. 39a44
 
 Prix plafonds des services à valeur ajoutée de type 084x, 0878,
 0800 et 00800
@@ -1316,26 +1314,26 @@ arrondi aux 10 centimes supérieurs.
 2 Pour les communications vers des numéros de type 0800 et 00800, les fournisseurs
 
 de services de télécommunication ne peuvent facturer aucune taxe à leurs clients.
-Art. 39b44
+Art. 39b45
 
 Transparence des prix des services à valeur ajoutée
 
 1 Pour les communications vers des numéros de type 090x et des numéros courts au
 
-sens des art. 29 à 32 et 54 ORAT45, les fournisseurs de services de télécommunication ne peuvent facturer à leurs clients que le prix qui est convenu pour un appel sur
+sens des art. 29 à 32 et 54 ORAT46, les fournisseurs de services de télécommunication ne peuvent facturer à leurs clients que le prix qui est convenu pour un appel sur
 le numéro entre le titulaire du numéro et le fournisseur auprès duquel le numéro est
-en service et qui est indiqué selon les art. 11a et 13a OIP46.
+en service et qui est indiqué selon les art. 11a et 13a OIP47.
 2 Aucun supplément ne peut être perçu en sus des prix réglés à l’al. 1 et à l’art. 39a
 
 pour les liaisons vers des numéros de type 0800, 00800, 084x, 0878 et 090x et vers
-des numéros courts au sens des art. 29 à 32 et 54 ORAT.47
+des numéros courts au sens des art. 29 à 32 et 54 ORAT.48
 
-42
 43
 44
 45
 46
 47
+48
 
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4161).
@@ -1360,13 +1358,13 @@ Blocage de l’accès aux services à valeur ajoutée
 1 Les fournisseurs de services de télécommunication doivent offrir à leurs clients la
 
 possibilité de bloquer l’accès à l’ensemble des numéros de type 090x ou seulement
-aux numéros de type 0906 réservés aux contenus à caractère érotique ou pornographique.48
+aux numéros de type 0906 réservés aux contenus à caractère érotique ou pornographique.49
 2 Les fournisseurs de services de télécommunication qui offrent l’accès aux numéros
 
-courts pour services SMS et MMS (art. 15a à 15f ORAT49) donnent à leurs clients la
+courts pour services SMS et MMS (art. 15a à 15f ORAT50) donnent à leurs clients la
 possibilité de bloquer l’accès à tous les services SMS et MMS ou seulement aux
 services à caractère érotique ou pornographique. Cette possibilité doit comprendre le
-blocage de la réception des services SMS et MMS correspondants.50
+blocage de la réception des services SMS et MMS correspondants.51
 3 Les fournisseurs de services de télécommunication donnent à leurs clients la possi-
 
 bilité de bloquer l’accès à l’ensemble des services à valeur ajoutée au sens de
@@ -1380,7 +1378,7 @@ l’art. 38, al. 4, 3e phrase, et à l’art. 41.
 
 ces possibilités de blocage à leurs clients lors de la conclusion du contrat, puis au
 moins une fois par année.
-Art. 4151
+Art. 4152
 
 Protection des mineurs
 
@@ -1390,28 +1388,25 @@ aussi longtemps que le client ou l’utilisateur principal est âgé de moins de
 pour autant qu’ils aient pu prendre connaissance de cette information:
 a.
 
-l’accès aux numéros de services à valeur ajoutée à caractère érotique ou
-pornographique (numéros 0906);
+l’accès aux numéros de services à valeur ajoutée à caractère érotique ou pornographique (numéros 0906);
 
 b.
 
-l’accès aux numéros courts pour les services SMS et MMS à caractère
-érotique ou pornographique;
+l’accès aux numéros courts pour les services SMS et MMS à caractère érotique ou pornographique;
 
 c.
 
 l’accès aux services à valeur ajoutée à caractère érotique ou pornographique
-qui ne sont fournis ni au moyen d’une ressource d’adressage du plan de
-numérotation E.164, ni par SMS ou MMS.
+qui ne sont fournis ni au moyen d’une ressource d’adressage du plan de numérotation E.164, ni par SMS ou MMS.
 
 2 Pour déterminer s’il y a lieu de bloquer les accès, les fournisseurs de services de
 
 télécommunication mobiles:
 
-48
 49
 50
 51
+52
 
 20
 
@@ -1474,7 +1469,7 @@ l’ensemble de la collectivité, et s’engage en particulier à publier chaque
 3 L’OFCOM désigne le délégataire pour une durée déterminée. Il peut le faire en
 
 lançant un appel d’offres public qui n’est pas soumis aux art. 32 ss de l’ordonnance
-du 11 décembre 1995 sur les marchés publics52.
+du 11 décembre 1995 sur les marchés publics53.
 4 La délégation doit revêtir la forme d’un contrat de droit administratif.
 5 L’OFCOM approuve la nomination de la personne physique désignée en tant que
 
@@ -1489,7 +1484,7 @@ entre un client et son fournisseur de services de télécommunication ou son fou
 2 Il exerce sa tâche de conciliation de manière indépendante, impartiale, transparente
 
 et efficace. Il ne peut être soumis à aucune directive générale ou particulière concernant la solution d’un litige.
-52
+53
 
 RS 172.056.11
 
@@ -1580,7 +1575,7 @@ fournisseurs de services de télécommunication informent leurs clients de
 l’existence de l’organe de conciliation sur chaque facture. Ils sont tenus de le faire
 lors de chaque recharge pour leurs clients titulaires d’un raccordement avec prépaiement des frais de communication. Chaque information doit signaler que l’organe
 de conciliation connaît également des différends en matière de services à valeur
-ajoutée.53
+ajoutée.54
 Art. 48
 
 Protection des données
@@ -1589,10 +1584,10 @@ Protection des données
 
 ties à un litige si cela est nécessaire à l’accomplissement de sa tâche et à l’obtention
 du paiement dû par les parties. Il peut conserver ces données au maximum pendant
-cinq ans après la fin d’une procédure de conciliation.54
+cinq ans après la fin d’une procédure de conciliation.55
 2 Les personnes chargées d’accomplir une tâche pour l’organe de conciliation sont
 
-tenues au secret de fonction au sens de l’art. 320 du code pénal55.56
+tenues au secret de fonction au sens de l’art. 320 du code pénal56.57
 3 L’organe de conciliation peut demander à l’OFCOM de lui transmettre des infor-
 
 mations personnelles qui se révèlent nécessaires pour résoudre un litige. Il peut en
@@ -1603,7 +1598,7 @@ tions de conciliation sur Internet, à l’exception du nom et d’autres indica
 propositions.
 5 Il est tenu de communiquer gratuitement à un nouveau délégataire ou à l’OFCOM
 
-les données personnelles qu’il détient au moment où il cesse ses activités de conciliation.57
+les données personnelles qu’il détient au moment où il cesse ses activités de conciliation.58
 Art. 49
 
 Financement
@@ -1615,11 +1610,11 @@ sources de revenus destinés à assurer le financement de l’organe de concilia
 
 des procédures de conciliation ouvertes de manière manifestement abusive par un
 client.
-53
 54
 55
 56
 57
+58
 
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5821).
@@ -1713,10 +1708,10 @@ relatives de manière non discriminatoire.
 2 Les autres fournisseurs doivent bénéficier au moins des mêmes conditions que les
 
 services commerciaux, les filiales et les autres partenaires du fournisseur occupant
-une position dominante sur le marché.58
+une position dominante sur le marché.59
 2bis La différence entre les prix d’accès proposés par le fournisseur occupant une
 position dominante sur le marché et ses prix de détail doit permettre à un fournisseur
-efficace comparable de réaliser des recettes couvrant les coûts.59
+efficace comparable de réaliser des recettes couvrant les coûts.60
 3 Le fournisseur occupant une position dominante sur le marché ne peut constituer
 
 que les réserves techniques nécessaires à l’exploitation, à l’entretien et au remplacement actuels de ses propres installations. Sur demande, il doit permettre aux autres
@@ -1751,8 +1746,8 @@ modifications peuvent être apportées à tout moment avec l’accord de ce dern
 
 tique sur ses prestations en matière d’accès et de colocalisation comprenant des
 informations pertinentes sur la demande, la disponibilité effective et les délais de
-58
 59
+60
 
 Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014
 (RO 2014 729).
@@ -1767,7 +1762,7 @@ Télécommunications
 
 mise à disposition. Pour les prestations semblables, il compare les informations sur
 ses propres clients avec celles valables pour d’autres fournisseurs.
-Art. 5460
+Art. 5461
 
 Alignement des prix sur les coûts: principe
 
@@ -1784,8 +1779,7 @@ les coûts correspondent aux investissements de renouvellement d’une infrastru
 b.
 
 sont pris en compte les coûts additionnels à long terme des composants de
-réseau pris en considération ainsi que les coûts additionnels à long terme
-découlant exclusivement de la fourniture d’une prestation en matière d’accès
+réseau pris en considération ainsi que les coûts additionnels à long terme découlant exclusivement de la fourniture d’une prestation en matière d’accès
 (long run incremental costs, LRIC);
 
 c.
@@ -1802,7 +1796,7 @@ vigueur dans le secteur, du capital utilisé pour les investissements.
 3 Les prestations en matière d’accès doivent être calculées et facturées séparément
 
 des autres services.
-Art. 54a61
+Art. 54a62
 
 Alignement des prix sur les coûts: évaluation des canalisations
 de câbles
@@ -1811,13 +1805,11 @@ de câbles
 
 maintien et d’aménagement des canalisations de câbles consentis par le fournisseur
 occupant une position dominante sur le marché.
-2 Les
+2 Les coûts d’amortissement correspondent à la moyenne des investissements con-
 
-coûts d’amortissement correspondent à la moyenne des investissements
-consentis et planifiés dans l’infrastructure de canalisations de câbles sur un nombre
+sentis et planifiés dans l’infrastructure de canalisations de câbles sur un nombre
 d’années approprié (charge pour le maintien et l’adaptation de l’infrastructure). Ils
 sont indiqués pour une année civile.
-
 3 Les intérêts du capital investi sont calculés sur la base du coût du capital (taux) du
 
 fournisseur occupant une position dominante sur le marché.
@@ -1825,8 +1817,8 @@ fournisseur occupant une position dominante sur le marché.
 
 règles suivantes:
 
-60
 61
+62
 
 26
 
@@ -1843,19 +1835,16 @@ a.
 
 la première année, le capital moyen immobilisé se calcule en soustrayant la
 charge pour le maintien et l’adaptation de l’infrastructure de la moitié des
-investissements de renouvellement consentis dans l’infrastructure de canalisations de câbles par un fournisseur efficace, puis en ajoutant au résultat
-obtenu les investissements consentis l’année précédente par le fournisseur
-occupant une position dominante sur le marché;
+investissements de renouvellement consentis dans l’infrastructure de canalisations de câbles par un fournisseur efficace, puis en ajoutant au résultat obtenu les investissements consentis l’année précédente par le fournisseur occupant une position dominante sur le marché;
 
 b.
 
 les années suivantes, le capital moyen immobilisé se calcule en indexant la
 valeur de l’année précédente à l’aide d’un indice pondéré des coûts de production dans les catégories des conduites industrielles et du revêtement, dans
 un rapport de 7 à 3; ensuite, on soustrait de la valeur ainsi obtenue la charge
-pour le maintien et l’adaptation de l’infrastructure, puis on ajoute les investissements consentis l’année précédente par le fournisseur occupant une
-position dominante sur le marché.
+pour le maintien et l’adaptation de l’infrastructure, puis on ajoute les investissements consentis l’année précédente par le fournisseur occupant une position dominante sur le marché.
 
-Art. 54b62
+Art. 54b63
 
 Alignement des prix sur les coûts: prix plancher
 
@@ -1868,7 +1857,7 @@ composent des coûts additionnels à court terme des composants de réseau pris 
 considération, des coûts additionnels à court terme découlant exclusivement de la
 fourniture d’une prestation en matière d’accès ainsi que des coûts joints et des frais
 généraux (short run incremental costs plus, SRIC+).
-Art. 54c63
+Art. 54c64
 
 Alignement des prix sur les coûts: discrimination par les prix
 
@@ -1878,7 +1867,7 @@ occupant une position dominante sur le marché au moyen des services fournis sur
 base d’une forme d’accès spécifique, les coûts en aval consentis pour la mise à
 disposition de ces services, puis en ramenant le résultat obtenu à une unité (retail
 minus).
-Art. 5564
+Art. 5565
 
 Interfaces
 
@@ -1888,9 +1877,9 @@ leurs spécifications techniques. Ce faisant, il doit privilégier les interface
 2 Les autres fournisseurs peuvent exiger du fournisseur occupant une position domi-
 
 nante sur le marché la mise en œuvre des interfaces recommandées par l’OFCOM et
-62
 63
 64
+65
 
 Introduit par le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014
 (RO 2014 729).
@@ -1913,7 +1902,7 @@ qu’elles respectent les normes harmonisées à l’échelle internationale;
 
 b.
 
-qu’elles soient techniquement réalisables; et
+qu’elles soient techniquement réalisables, et
 
 c.
 
@@ -2040,14 +2029,14 @@ moderne équivalente (méthode du quotient);
 d.
 
 les coûts de renouvellement s’obtiennent en multipliant le quotient par les
-coûts de renouvellement de l’infrastructure moderne équivalente.65
+coûts de renouvellement de l’infrastructure moderne équivalente.66
 
 4 En cas d’accès à une partie de la boucle locale, le fournisseur occupant une position dominante sur le marché peut réserver la place qui lui est nécessaire dans ses
 répartiteurs de quartiers pour satisfaire la demande de ses propres clients, attendue
 dans un proche avenir, en matière de services fournis par l’intermédiaire de ces
 répartiteurs. Sur demande, il fournit les informations et les justifications nécessaires
 sur la demande attendue et les réserves prévues.
-65
+66
 
 Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014
 (RO 2014 729).
@@ -2103,7 +2092,7 @@ base du prix du raccordement demandé par le fournisseur occupant une position
 dominante sur le marché:
 a.
 
-en déduisant les coûts que ce fournisseur supporte parce qu’il facture le raccordement à tous ses clients; et
+en déduisant les coûts que ce fournisseur supporte parce qu’il facture le raccordement à tous ses clients, et
 
 b.
 
@@ -2161,7 +2150,7 @@ fournisseurs, nécessaire à la liaison des services.
 fournisseur occupant une position dominante sur le marché offre des prix
 d’accès non seulement à la minute et par appel, mais également basés sur la capacité
 (capacity based charges), en fonction de la largeur de bande maximale demandée
-par le partenaire d’interconnexion.66
+par le partenaire d’interconnexion.67
 4 Si, pour la fixation des coûts de renouvellement d’une infrastructure moderne
 
 équivalente selon l’art. 54, al. 2, let. a, il convient de se baser sur une nouvelle
@@ -2181,7 +2170,7 @@ pour deux tiers à ceux de la nouvelle infrastructure;
 c.
 
 les années suivantes, les coûts définis à l’art. 54, al. 2, correspondent à ceux
-de la nouvelle infrastructure.67
+de la nouvelle infrastructure.68
 
 Art. 62
 
@@ -2206,8 +2195,8 @@ les spécifications des interfaces.
 2 Si, pour la fixation des coûts de renouvellement d’une infrastructure moderne
 
 équivalente selon l’art. 54, al. 2, let. a, il convient de se baser sur une nouvelle
-66
 67
+68
 
 Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014
 (RO 2014 729).
@@ -2236,7 +2225,7 @@ pour deux tiers à ceux de la nouvelle infrastructure;
 c.
 
 les années suivantes, les coûts définis à l’art. 54, al. 2, correspondent à ceux
-de la nouvelle infrastructure.68
+de la nouvelle infrastructure.69
 
 Art. 63
 
@@ -2281,7 +2270,7 @@ Accords en matière d’accès
 Tout accord en matière d’accès doit être rédigé par écrit et comprendre au moins les
 points suivants:
 
-68
+69
 
 32
 
@@ -2394,10 +2383,10 @@ b.
 
 les faits principaux;
 
-c.69 le formulaire de l’OFCOM, si la demande est motivée par la position dominante de la partie intimée et que celle-ci conteste le fait qu’elle occupe une
+c.70 le formulaire de l’OFCOM, si la demande est motivée par la position dominante de la partie intimée et que celle-ci conteste le fait qu’elle occupe une
 position dominante.
-d.70 …
-2 …71
+d.71 …
+2 …72
 3 L’OFCOM instruit la demande. S’il la juge incomplète ou pas claire, il impartit au
 requérant un court délai supplémentaire pour la régulariser. Il l’avise que si les
 défauts ne sont pas corrigés dans ce délai, il proposera à la ComCom de la déclarer
@@ -2436,9 +2425,9 @@ marché et du secteur en question.
 respecte le principe de l’alignement sur les coûts, la ComCom décide sur la base de
 valeurs comparables conformes aux usages du marché et du secteur en question. Elle
 peut également fixer les prix sur la base de ses propres modélisations des prix et des
-69
 70
 71
+72
 
 34
 
@@ -2556,7 +2545,7 @@ Chapitre 9
 
 Secret des télécommunications et protection des données
 
-Art. 8072
+Art. 8073
 
 Traitement des données relatives au trafic et à la facturation
 
@@ -2564,7 +2553,7 @@ Les fournisseurs de services de télécommunication traitent les données person
 concernant leurs clients dans la mesure où et aussi longtemps que cela est nécessaire
 à l’établissement des communications, au respect de leurs obligations en vertu de la
 loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et
-télécommunication (LSCPT)73 et à l’obtention du paiement dû pour leurs prestations.
+télécommunication (LSCPT)74 et à l’obtention du paiement dû pour leurs prestations.
 Art. 81
 
 Communication des données relatives au trafic et à la facturation
@@ -2575,9 +2564,9 @@ exiger de leur fournisseur de services de télécommunication qu’il leur commu
 ponctuellement ou de manière permanente à l’occasion de l’établissement de chaque
 facture, toutes les données utilisées pour la facturation. Si les numéros d’appel de
 
-72
-
 73
+
+74
 
 36
 
@@ -2591,7 +2580,7 @@ Services de télécommunication. O
 784.101.1
 
 raccordements appelants sont utilisés pour la facturation, ils doivent être indiqués
-sans les quatre derniers chiffres.74
+sans les quatre derniers chiffres.75
 2 Les données ne doivent pas être communiquées en cas d’appels au numéro 147.
 3 Les données doivent être fournies sur demande pour les raccordements avec pré-
 
@@ -2630,7 +2619,7 @@ données nécessaires et communiquer au client celles qui sont exigibles.
 proviennent d’un client d’un autre fournisseur, ce dernier doit livrer les données au
 fournisseur du client ayant émis la requête. Les fournisseurs qui ne font que transmettre les communications abusives ou les envois de publicité de masse déloyale
 sont tenus d’indiquer au fournisseur du client ayant émis la requête de quel autre
-fournisseur ils ont reçu ces communications ou envois.75
+fournisseur ils ont reçu ces communications ou envois.76
 Art. 83
 
 Publicité de masse déloyale
@@ -2638,8 +2627,8 @@ Publicité de masse déloyale
 1 Les fournisseurs de services de télécommunication sont tenus de protéger leurs
 
 clients contre l’envoi de publicité de masse déloyale, pour autant que cela soit techniquement possible.
-74
 75
+76
 
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4161).
@@ -2666,7 +2655,7 @@ est transmise par le biais de son réseau.
 ger les clients contre l’envoi de publicité de masse déloyale.
 6 En cas de violation de l’art. 3, let. o, de la loi fédérale du 19 décembre 1986 contre
 
-la concurrence déloyale (LCD)76 ou de dispositions étrangères similaires, l’autorité
+la concurrence déloyale (LCD)77 ou de dispositions étrangères similaires, l’autorité
 fédérale compétente peut demander aux fournisseurs de services de télécommunication de lui fournir les informations et les documents nécessaires pour exercer son
 droit d’action et pour garantir l’entraide administrative selon la LCD.
 Art. 84
@@ -2700,7 +2689,7 @@ leur ligne sur l’installation du client appelant.
 
 cription d’un abonnement.
 
-76
+77
 
 38
 
@@ -2735,7 +2724,7 @@ Annuaires
 
 qu’ils ne souhaitent pas recevoir de messages publicitaires de tiers et que les données les concernant ne peuvent pas être communiquées à des fins de prospection
 publicitaire directe.
-2 et 3 …77
+2 et 3 …78
 4 Le fournisseur d’un annuaire en ligne doit prendre les mesures techniques et orga-
 
 nisationnelles appropriées pour empêcher que le contenu d’un enregistrement ou
@@ -2745,7 +2734,7 @@ Art. 89
 Législation sur la protection des données
 
 Dans la mesure où la présente ordonnance ne contient pas de disposition particulière,
-la loi fédérale du 19 juin 1992 sur la protection des données78 est applicable.
+la loi fédérale du 19 juin 1992 sur la protection des données79 est applicable.
 
 Chapitre 10
 Section 1
@@ -2759,8 +2748,8 @@ Prestations
 
 les prestations suivantes en faveur des organismes chargés de faire face à des situations extraordinaires, visés à l’art. 91:
 
-77
 78
+79
 
 a.
 
@@ -2820,7 +2809,7 @@ c.
 
 les organes pouvant être engagés pour fournir une aide aux autorités civiles
 au sens de l’art. 67 de la loi fédérale du 3 février 1995 sur l’armée et
-l’administration militaire79.
+l’administration militaire80.
 
 Art. 92
 
@@ -2844,20 +2833,19 @@ Indemnisation
 
 prestations est réglée par contrat avec les organismes chargés de préparer les transmissions dans des situations extraordinaires. Elle se base sur les éléments de coûts
 suivants:
+a.
 
-79
+80
 
 40
+
+les prix usuels pour l’utilisation des services publics;
 
 RS 510.10
 
 Services de télécommunication. O
 
 784.101.1
-
-a.
-
-les prix usuels pour l’utilisation des services publics;
 
 b.
 
@@ -2908,7 +2896,7 @@ surcharge de leur réseau. Ils en informent immédiatement l’OFCOM.
 4 L’OFCOM
 
 peut édicter des prescriptions techniques et administratives sur la
-restriction des télécommunications civiles lors de situations extraordinaires.80
+restriction des télécommunications civiles lors de situations extraordinaires.81
 
 Art. 95
 
@@ -2917,7 +2905,8 @@ Mesures préparatoires
 1 Les organes désignés par le Conseil fédéral pour la coordination de la télématique
 
 prennent les mesures prévues à l’art. 94, al. 1 et 2, en collaboration avec les fournisseurs de services de télécommunication.
-80
+
+81
 
 RO 2012 7505
 
@@ -2945,7 +2934,7 @@ nombre élevé de clients.
 peut édicter des prescriptions techniques et administratives sur la
 gestion de la sécurité de l’information, sur l’obligation d’annoncer des perturbations
 dans l’exploitation du réseau ainsi que sur toute autre mesure susceptible de contribuer à la sécurité et à la disponibilité des infrastructures et services de télécommunication. Il peut déclarer applicables des normes techniques internationales sur la
-sécurité et la disponibilité des infrastructures et services de télécommunication.81
+sécurité et la disponibilité des infrastructures et services de télécommunication.82
 
 Chapitre 11
 Art. 97
@@ -2964,7 +2953,7 @@ statistiques dans le cadre de l’al. 1.
 3 Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statis-
 
 tique en application de l’ordonnance du 30 juin 1993 concernant l’organisation de la
-statistique fédérale82.
+statistique fédérale83.
 Art. 98
 
 Données collectées par l’OFCOM
@@ -2975,8 +2964,8 @@ données nécessaires à l’établissement de la statistique officielle sur les
 législation sur les télécommunications et à celles acquises par d’autres autorités en
 application du droit fédéral.
 
-81
 82
+83
 
 42
 
@@ -3089,7 +3078,7 @@ pas d’identifier les personnes concernées;
 d.
 
 que tout porte à croire que le destinataire respectera le secret statistique et la
-législation fédérale en matière de protection des données; et
+législation fédérale en matière de protection des données, et
 
 e.
 
@@ -3139,7 +3128,7 @@ Art. 104
 
 seurs dont les services sont susceptibles de causer des brouillages préjudiciables ont
 le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union
-internationale des télécommunications du 22 décembre 199283 (Convention de
+internationale des télécommunications du 22 décembre 199284 (Convention de
 l’UIT).
 2 L’OFCOM peut reconnaître comme «membre des Secteurs» (art. 19 de la Conven-
 
@@ -3168,17 +3157,17 @@ Art. 106
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 31 octobre 2001 sur les services de télécommunication84 est abrogée.
-Art. 106a85
+L’ordonnance du 31 octobre 2001 sur les services de télécommunication85 est abrogée.
+Art. 106a86
 
 Abrogation d’un autre acte
 
-L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées86 est abrogée.
+L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées87 est abrogée.
 
-83
 84
 85
 86
+87
 
 RS 0.784.02
 [RO 2001 2759, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
@@ -3195,7 +3184,7 @@ Télécommunications
 
 Modification du droit en vigueur
 
-…87
+…88
 
 Section 3
 
@@ -3207,9 +3196,9 @@ Siège ou établissement en Suisse
 
 Les fournisseurs de services à valeur ajoutée dont le siège se trouve à l’étranger au
 moment de l’entrée en vigueur de la présente ordonnance doivent indiquer dans un
-délai de six mois un siège ou un établissement dans un Etat partie à la Convention
-du 16 septembre 1988 concernant la compétence judiciaire et l’exécution des décisions en matière civile et commerciale88, conformément à l’art. 37, al. 2.
-Art. 108a89
+délai de six mois un siège ou un établissement dans un État partie à la Convention
+du 16 septembre 1988 concernant la compétence judiciaire et l’exécution des décisions en matière civile et commerciale89, conformément à l’art. 37, al. 2.
+Art. 108a90
 
 Disposition transitoire relative à la modification du 2 décembre 2016
 
@@ -3231,9 +3220,9 @@ Art. 109
 2008.
 3 L’art. 9 entre en vigueur le 1er octobre 2008.
 
-87
 88
 89
+90
 
 46
 
