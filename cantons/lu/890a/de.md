@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/57991/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/57992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10969"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 890a
 Verordnung
 über die Arbeitslosenversicherung
 und den Arbeitslosenhilfsfonds
-vom 5. November 2002 (Stand 1. Januar 2019)
+vom 5. November 2002 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 2, 3 Absatz 4, 12 Absatz 2 und 14 Absätze 3 und 5 des Gesetzes
@@ -73,9 +73,9 @@ b. * Arbeitsvermittlungsregion II a: bestehend aus den Gemeinden Aesch, Altwis,
 Ballwil, Emmen, Ermensee, Eschenbach, Hitzkirch, Hochdorf, Hohenrain, Inwil,
 Ortsteil Littau der Gemeinde Luzern, Rain, Römerswil, Rothenburg, Schongau
 c. * Arbeitsvermittlungsregion II b: bestehend aus den Gemeinden Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Greppen, Honau, Horw, Kriens, Meggen, Meierskappel, Root, Udligenswil, Vitznau, Weggis
-d. * Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee,
-Hildisrieden, Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch,
-Pfaffnau, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon
+d. * Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden,
+Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden,
+Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon
 e. * Arbeitsvermittlungsregion IV: bestehend aus den Gemeinden Alberswil, Altbüron,
 Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli,
 Gettnau, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau, Zell
@@ -217,6 +217,7 @@ Ingress
 § 2 Abs. 1, b.
 § 2 Abs. 1, c.
 § 2 Abs. 1, d.
+§ 2 Abs. 1, d.
 § 2 Abs. 1, e.
 § 3 Abs. 1
 § 3 Abs. 2
@@ -245,6 +246,7 @@ Beschlussdatum
 20.10.2009
 16.03.2007
 04.12.2012
+20.08.2019
 04.12.2012
 20.11.2018
 23.03.2004
@@ -273,6 +275,7 @@ Inkrafttreten
 01.01.2010
 01.04.2007
 01.01.2013
+01.01.2020
 01.01.2013
 01.01.2019
 01.04.2004
@@ -291,6 +294,7 @@ Erstfassung
 geändert
 Titel geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -329,6 +333,7 @@ G 2009 319
 G 2009 319
 G 2007 40
 G 2012 349
+G 2019-036
 G 2012 349
 G 2018-091
 G 2004 250
@@ -374,6 +379,7 @@ Beschlussdatum
 20.11.2018
 20.11.2018
 20.11.2018
+20.08.2019
 
 Inkrafttreten
 01.12.2002
@@ -402,6 +408,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 
 Element
 Erlass
@@ -430,6 +437,7 @@ Titel 2
 § 3 Abs. 2
 § 3 Abs. 2, c., 2.
 § 6a Abs. 1
+§ 2 Abs. 1, d.
 
 Änderung
 Erstfassung
@@ -451,6 +459,7 @@ eingefügt
 eingefügt
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -486,3 +495,4 @@ G 2018-091
 G 2018-091
 G 2018-091
 G 2018-091
+G 2019-036
