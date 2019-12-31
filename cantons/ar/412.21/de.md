@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "412.21"
 title: "Verordnung über die Anstellung der Lehrenden an den Volksschulen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/7905/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/7906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2166"
 format: "pdf"
 ---
@@ -111,6 +111,10 @@ d)
 e)
 f)
 g)
+Art. 6
+1
+
+Befristete und unbefristete Arbeitsverhältnisse
 
 mit Erreichen des ordentlichen Rentenalters;
 …
@@ -119,12 +123,6 @@ bei vollständiger Invalidität der oder des Lehrenden;
 mit Ablauf der vereinbarten Dauer;
 durch ordentliche oder fristlose Kündigung;
 mit Tod der oder des Lehrenden.
-
-Art. 6
-1
-
-Befristete und unbefristete Arbeitsverhältnisse
-
 Kündigung
 
 Die Anstellung kann von jeder Partei auf Ende eines Schulsemesters
@@ -175,13 +173,14 @@ g)
 
 1)
 
-wegen einer Eigenschaft, die der oder dem Lehrenden kraft ihrer oder
-seiner Persönlichkeit zusteht, es sei denn, diese Eigenschaft stehe in
-einem Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige
-wesentlich die Zusammenarbeit;
-weil die oder der Lehrende ein verfassungsmässiges Recht ausübt, es
-sei denn, die Rechtsausübung verletze eine Pflicht aus dem Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit;
-ausschliesslich um die Entstehung von Ansprüchen der oder des Lehrenden aus dem Arbeitsverhältnis zu vereiteln;
+wegen einer Eigenschaft, die der oder dem Lehrenden kraft ihrer
+oder seiner Persönlichkeit zusteht, es sei denn, diese Eigenschaft
+stehe in einem Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit;
+weil die oder der Lehrende ein verfassungsmässiges Recht ausübt,
+es sei denn, die Rechtsausübung verletze eine Pflicht aus dem
+Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit;
+ausschliesslich um die Entstehung von Ansprüchen der oder des
+Lehrenden aus dem Arbeitsverhältnis zu vereiteln;
 weil die oder der Lehrende nach Treu und Glauben Ansprüche aus
 dem Arbeitsverhältnis geltend macht;
 weil die oder der Lehrende schweizerischen obligatorischen Militäroder Schutzdienst, oder schweizerischen Zivildienst leistet, oder eine
@@ -217,8 +216,9 @@ b)
 c)
 d)
 
-Während die oder der Lehrende schweizerischen obligatorischen Militär- oder Schutzdienst leistet sowie während vier Wochen vorher und
-nachher, sofern die Dienstleistung mehr als elf Kalendertage dauert;
+Während die oder der Lehrende schweizerischen obligatorischen Militär- oder Schutzdienst leistet sowie während vier Wochen vorher
+und nachher, sofern die Dienstleistung mehr als elf Kalendertage
+dauert;
 Während 180 Kalendertagen, an denen die oder der Lehrende ohne
 eigenes Verschulden durch Krankheit oder Unfall ganz oder teilweise
 an der Arbeitsleistung verhindert ist;
@@ -491,7 +491,8 @@ Lohnkategorien gemäss Art. 22 eingereiht:
 
 8
 
-Kategorie I: Lehrpersonen der Primarstufe sowie Lehrpersonen im Kindergarten;
+Kategorie I: Lehrpersonen der Primarstufe sowie Lehrpersonen im
+Kindergarten;
 Kategorie II:
 a)
 Lehrpersonen auf der Sekundarstufe I;
@@ -527,104 +528,98 @@ II.
 
 A1
 
-71'793
+72'224
 
-92'653
+93'209
 
 A2
 
-75'834
+76'289
 
-96'657
+97'237
 
 A3
 
-79'231
+79'706
 
-100'660
+101'264
 
 A4
 
-79'231
+79'706
 
-100'660
+101'264
 
 B1
 
-82'624
+83'120
 
-104'664
+105'292
 
 B2
 
-86'020
+86'536
 
-108'667
+109'319
 
 B3
 
-89'415
+89'951
 
-112'670
+113'346
 
 B4
 
-92'812
+93'369
 
-116'791
+117'492
 
 B5
 
-96'303
+96'881
 
-116'791
+117'492
 
 B6
 
-96'398
+96'976
 
-116'791
+117'492
 
 B7
 
-96'398
+96'976
 
-116'791
+117'492
 
 B8
 
-96'398
+96'976
 
-116'791
+117'492
 
 C1
 
-98'666
+99'258
 
-120'916
+121'641
 
 C2
 
-101'500
+102'109
 
-124'927
+125'677
 
 C3
 
-104'336
+104'962
 
-128'938
-
-C4
-
-107'170
-
-132'950
+129'712
 
 1)
 
-Gemäss Beschluss des Regierungsrates vom 11. Dezember 2018 wurden die Werte
-2018 für das Jahr 2019 übernommen; Abl. 2018, S. 1715 ff.)
+Mit Beschluss des Regierungsrates vom 17. Dezember 2019 (RRB-2019-566) wurden die Werte gemäss Art. 22 Abs. 4 per 1. Januar 2020 um 0.6 % erhöht;
+Abl. 2019, S. 1705)
 
 9
 
@@ -638,59 +633,65 @@ I.
 
 II.
 
+C4
+
+107'813
+
+133'748
+
 C5
 
-110'115
+110'776
 
-136'961
+137'783
 
 C6
 
-110'115
+110'776
 
-137'230
+138'053
 
 C7
 
-110'115
+110'776
 
-137'230
+138'053
 
 C8
 
-110'224
+110'885
 
-137'230
+138'053
 
 C9
 
-110'224
+110'885
 
-137'230
+138'053
 
 D1
 
-112'497
+113'172
 
-137'807
+138'634
 
 D2
 
-114'314
+115'000
 
-138'653
+139'485
 
 D3
 
-116'019
+116'715
 
-139'228
+140'063
 
 D4
 
-118'074
+118'782
 
-140'077
+140'917
 
 2
 
@@ -724,17 +725,18 @@ A besoldet.
 Müssen ausnahmsweise Personen mit einem Lehrdiplom für eine Lehrtätigkeit auf einer anderen Stufe eingesetzt werden, werden sie nach der Stufe
 besoldet, für welche sie ein Lehrdiplom besitzen, höchstens aber auf der
 Höhe der zu unterrichtenden Stufe.
-9
 
-Ändern sich die Ausbildungsvoraussetzungen für einzelne Kategorien von
-Lehrenden wesentlich, kann der Regierungsrat die Besoldungen anpassen.
 10
 
 Ausserrhodische Gesetzessammlung
 
-Art. 23
-
 412.21
+
+9
+
+Ändern sich die Ausbildungsvoraussetzungen für einzelne Kategorien von
+Lehrenden wesentlich, kann der Regierungsrat die Besoldungen anpassen.
+Art. 23
 
 Besoldungseinstufung
 
@@ -787,16 +789,16 @@ durchschnittlichen Beschäftigungsgrad der letzten zehn Jahre.
 3
 
 …*
+11
+
+412.21
+
+Ausserrhodische Gesetzessammlung
 
 4
 
 Andere als die gesetzlich vorgesehenen Zulagen zu den Besoldungen dürfen nicht ausgerichtet werden. Ausgenommen sind Besoldungsabweichungen gemäss Art. 25 Abs. 1.
-11
-
-412.21
 Art. 25
-
-Ausserrhodische Gesetzessammlung
 
 Besoldungsabweichung
 
@@ -841,9 +843,6 @@ a)
 b)
 c) *
 d)
-e)
-f)
-
 12
 
 in gemeinde- oder schulinternen Fort- und Weiterbildungen;
@@ -851,12 +850,16 @@ durch individuelle Fort- und Weiterbildung in Kursen öffentlicher oder
 privater Anbieterinnen und Anbieter;
 an Arbeitstagungen oder Kursen, welche die Schule oder das Departement Bildung und Kultur anordnet;
 in der Intensivweiterbildung;
-an Veranstaltungen der Organisationen von Lehrenden;
-in der Mitarbeit an Projekten der Schulentwicklung oder in Arbeitsgruppen.
 
 Ausserrhodische Gesetzessammlung
 
+e)
+f)
+
 412.21
+
+an Veranstaltungen der Organisationen von Lehrenden;
+in der Mitarbeit an Projekten der Schulentwicklung oder in Arbeitsgruppen.
 
 4
 
@@ -904,7 +907,6 @@ Die Angebote gemäss Art. 27 und 28 gelten grundsätzlich auch für Lehrende mit
 
 Bei der Verpflichtung zur Weiterbildung, bei der Bewilligung von freiwilligen
 Weiterbildungen und bei der Kostenbeteiligung der Lehrenden wird das Teilpensum angemessen berücksichtigt. Der Regierungsrat erlässt dazu Weisungen.
-
 13
 
 412.21
@@ -1072,22 +1074,26 @@ Tod
 Im Todesfall einer oder eines Lehrenden richtet der Arbeitgeber den Lohn
 während drei Monaten weiter aus und zwar an:
 a)
-die hinterbliebene Ehegattin oder den hinterbliebenen Ehegatten;
-b) * hinterbliebene Kinder, welche zum Anspruch auf Kinder- und Ausbildungszulagen nach dem Bundesgesetz über die Familienzulagen berechtigen, sofern keine Auszahlung nach lit. a und c erfolgt;
+b) *
 
 16
 
+die hinterbliebene Ehegattin oder den hinterbliebenen Ehegatten;
+hinterbliebene Kinder, welche zum Anspruch auf Kinder- und Ausbildungszulagen nach dem Bundesgesetz über die Familienzulagen berechtigen, sofern keine Auszahlung nach lit. a und c erfolgt;
+
 Ausserrhodische Gesetzessammlung
+
+c)
+d) *
 
 412.21
 
-c)
 hinterbliebene Personen in eingetragener Partnerschaft;1)
-d) * die hinterbliebene Konkubinatspartnerin oder den hinterbliebenen
-Konkubinatspartner, wenn mit der verstorbenen Person unmittelbar vor
-deren Ableben nachweisbar mindestens fünf Jahre eine eheähnliche
-Gemeinschaft bestanden hat und sofern keine Auszahlung nach lit. a,
-b oder c erfolgt.
+die hinterbliebene Konkubinatspartnerin oder den hinterbliebenen
+Konkubinatspartner, wenn mit der verstorbenen Person unmittelbar
+vor deren Ableben nachweisbar mindestens fünf Jahre eine eheähnliche Gemeinschaft bestanden hat und sofern keine Auszahlung nach
+lit. a, b oder c erfolgt.
+
 2
 
 Führt der Todesfall bei den anspruchsberechtigten Hinterbliebenen zu einer
@@ -1342,10 +1348,8 @@ b)
 Altersjahr vollendet wird.
 Sofern das Anstellungsverhältnis zum Zeitpunkt der Pensionierung
 mindestens fünf Jahre gedauert hat, bezahlt der Arbeitgeber bis zum
-Eintritt der ordentlichen AHV-Rente eine der mutmasslichen einfachen
-AHV-Altersrente entsprechende Überbrückungsrente. Die individuell
-berechnete Überbrückungsrente ergibt sich aus der mutmasslichen
-einfachen AHV-Altersrente im Verhältnis zum durchschnittlichen Beschäftigungsgrad der letzten fünf Jahre.
+Eintritt der ordentlichen AHV-Rente eine der mutmasslichen einfachen AHV-Altersrente entsprechende Überbrückungsrente. Die individuell berechnete Überbrückungsrente ergibt sich aus der mutmasslichen einfachen AHV-Altersrente im Verhältnis zum durchschnittlichen
+Beschäftigungsgrad der letzten fünf Jahre.
 
 …*
 
@@ -1379,8 +1383,8 @@ b)
 1)
 2)
 
-Verordnung vom 26. März 2001 über die Anstellung der Lehrenden an
-den Volksschulen1);
+Verordnung vom 26. März 2001 über die Anstellung der Lehrenden
+an den Volksschulen1);
 Art. 29 der Verordnung vom 26. März 2001 zum Gesetz über Schule
 und Bildung2).
 
