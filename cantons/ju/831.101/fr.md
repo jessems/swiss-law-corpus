@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.101"
 title: "Ordonnance d'exécution de la loi du 26 octobre 1978 portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45116/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/45118/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8406"
 format: "pdf"
 ---
@@ -444,6 +444,9 @@ années 2018 et 2019.17)
 10
 
 831.101
+4 La durée de validité de la présente modification est prolongée pour les
+
+années 2020 et 2021.18)
 
 1)
 
@@ -480,6 +483,8 @@ vigueur depuis le 1er janvier 2009
 1er janvier 2016
 17) Introduit par le ch. l de l'ordonnance du 28 novembre 2017, en vigueur depuis le
 1er janvier 2018
+18) Introduit par le ch. l de l'ordonnance du 12 novembre 2019, en vigueur depuis le
+1er janvier 2020
 2)
 
 11
