@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/851.11-095.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/851.11-107.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -136,11 +136,11 @@ Personen, die Hilfesuchende beraten und betreuen, müssen aufgrund ihrer Ausbild
 
 ###### § 17 Soziales Existenzminimum
 
-<sup>1</sup> Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) vom April 2005 (4. überarbeitete Ausgabe) in der ab 1. Januar 2017 geltenden Fassung\* . Vorbehalten bleiben begründete Abweichungen im Einzelfall.[^13]
+<sup>1</sup> Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) vom April 2005 (4. überarbeitete Ausgabe) in der ab 1. Januar 2020 geltenden Fassung (einschliesslich der ab diesem Datum geltenden Teuerungsanpassung für den Grundbedarf für den Lebensunterhalt)\* . Vorbehalten bleiben begründete Abweichungen im Einzelfall.[^13]
 
 <sup>2</sup> Soweit in Abs. 1 nichts anderes geregelt wird, gelangt die in den SKOS-Richtlinien vorgesehene Teuerungsanpassung nicht zur Anwendung.
 
-<sup>3</sup> Die Sicherheitsdirektion[^6] erlässt Weisungen über die Anwendung der SKOS-Richtlinien. \* Bezugsquelle: Schweizerische Konferenz für Sozialhilfe, Monbijoustrasse 22, Postfach, 3000 Bern 14. Einsicht in die Richtlinien unter www.skos.ch.
+<sup>3</sup> Die Sicherheitsdirektion[^6] erlässt Weisungen über die Anwendung der SKOS-Richtlinien. \*Bezugsquelle: Schweizerische Konferenz für Sozialhilfe, Monbijoustrasse 22, Postfach, 3000 Bern 14. Einsicht in die Richtlinien unter www.skos.ch.
 
 ###### § 18 Besondere Formen der Hilfe – 1. Zahlungsarten
 
@@ -355,6 +355,12 @@ Die Gemeinden wenden die geänderten Bestimmungen der SKOS-Richtlinien späteste
 
 Die Gemeinden wenden die geänderten Bestimmungen der SKOS-Richtlinien spätestens ab dem 1. Mai 2017 an.
 
+# Übergangsbestimmung zur Änderung vom 17. April 2019
+
+(OS 74, 386)
+
+Die Gemeinden wenden die Teuerungsanpassung spätestens nach vier Monaten nach Inkrafttreten der Verordnungsänderung an.
+
 [^1]: Fassung gemäss RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft seit 1. September 2008.
 [^2]: OS 48, 255.
 [^3]: LS 131.1.
@@ -367,7 +373,7 @@ Die Gemeinden wenden die geänderten Bestimmungen der SKOS-Richtlinien späteste
 [^10]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
 [^11]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 619; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
 [^12]: Eingefügt durch RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft seit 1. September 2008.
-[^13]: Fassung gemäss RRB vom 7. September 2016 (OS 71, 453; ABl 2016-09-16). In Kraft seit 1. Januar 2017.
+[^13]: Fassung gemäss RRB vom 17. April 2019 (OS 74, 386; ABl 2019-04-26). In Kraft seit 1. Januar 2020.
 [^14]: Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April 2005.
 [^15]: LS 175.2.
 [^16]: SR 851.1.
