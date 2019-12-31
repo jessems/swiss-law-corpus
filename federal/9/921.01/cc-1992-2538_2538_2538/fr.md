@@ -5,2155 +5,974 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Ordonnance du 30 novembre 1992 sur les forêts (OFo)"
 short: "OFo"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20180101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20200101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les forêts
-
 921.01
+
+Ordonnance<br>sur les forêts
 
 (OFo)
-du 30 novembre 1992 (Etat le 1er janvier 2020)
+
+du 30 novembre 1992 (Etat le 1<sup>er</sup> janvier 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 49 de la loi du 4 octobre 1991 sur les forêts (LFo)1,
-vu l’art. 29 de la loi du 7 octobre 1983 sur la protection de l’environnement2,
+
+vu l’art. 49 de la loi du 4 octobre 1991 sur les forêts (LFo)[^1],<br>vu l’art. 29 de la loi du 7 octobre 1983 sur la protection de l’environnement[^2],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Définition de la forêt
 
-Définition de la forêt
+###### Art. 1 Définition de la forêt (art. 2, al. 4<sup>[^3]</sup>)
 
-Art. 1
+<sup>1</sup>
 
-Définition de la forêt
-(art. 2, al. 43)
+Les cantons précisent les valeurs requises pour qu’une surface boisée soit reconnue comme forêt, dans les limites suivantes:
 
-1 Les cantons précisent les valeurs requises pour qu’une surface boisée soit reconnue
+- a. surface comprenant une lisière appropriée: 200 à 800 m<sup>2</sup>;
+- b. largeur comprenant une lisière appropriée: 10 à 12 m;
+- c. âge du peuplement sur une surface conquise par la forêt: 10 à 20 ans.
 
-comme forêt, dans les limites suivantes:
-a.
+<sup>2</sup> Si le peuplement exerce une fonction sociale ou protectrice particulièrement importante, il doit être considéré comme forêt, indépendamment de sa surface, de sa largeur ou de son âge.
 
-surface comprenant une lisière appropriée: 200 à 800 m2;
+###### Art. 2 Pâturages boisés (art. 2, al. 2)
 
-b.
+Les pâturages boisés sont des surfaces sur lesquelles alternent, en forme de mosaïque, des peuplements boisés et des pâturages sans couvert et qui servent aussi bien à la production animale qu’à l’économie forestière.
 
-largeur comprenant une lisière appropriée: 10 à 12 m;
+###### Art. 3 Installations de barrage et terrain devant la digue (art. 2, al. 3)
 
-c.
+<sup>1</sup> Les installations de barrage sont des ouvrages qui empêchent l’écoulement naturel de l’eau et provoquent un exhaussement du plan d’eau.
 
-âge du peuplement sur une surface conquise par la forêt: 10 à 20 ans.
+<sup>2</sup> On entend par terrain à proximité immédiate des installations de barrage, le terrain qui se trouve immédiatement contre le pied aval des barrages. Il comprend, en règle générale, une bande de 10 m de largeur.
 
-2 Si le peuplement exerce une fonction sociale ou protectrice particulièrement impor-
+# Chapitre 2 Protection des forêts contre les atteintes
 
-tante, il doit être considéré comme forêt, indépendamment de sa surface, de sa largeur ou de son âge.
-Art. 2
+## Section 1 Défrichement
 
-Pâturages boisés
-(art. 2, al. 2)
-
-Les pâturages boisés sont des surfaces sur lesquelles alternent, en forme de mosaïque, des peuplements boisés et des pâturages sans couvert et qui servent aussi bien à
-la production animale qu’à l’économie forestière.
-Art. 3
-
-Installations de barrage et terrain devant la digue
-(art. 2, al. 3)
-
-1 Les installations de barrage sont des ouvrages qui empêchent l’écoulement naturel
-
-de l’eau et provoquent un exhaussement du plan d’eau.
-
-RO 1992 2538
-1
-RS 921.0
-2
-RS 814.01
-3
-Les indications qui suivent les titres des chapitres et des articles sont des références aux
-articles de la L sur les forêts.
-
-1
-
-921.01
-
-Forêts
-
-2 On entend par terrain à proximité immédiate des installations de barrage, le terrain
-
-qui se trouve immédiatement contre le pied aval des barrages. Il comprend, en règle
-générale, une bande de 10 m de largeur.
-
-Chapitre 2
-Section 1
-
-Protection des forêts contre les atteintes
-Défrichement
-
-Art. 4
-
-Définition
-(art. 4 et 12)
+###### Art. 4 Définition (art. 4 et 12)
 
 Ne sont pas considérées comme défrichement:
-a.
 
-l’affectation du sol forestier à des constructions et installations forestières, de
-même qu’à des petites constructions et installations non forestières;
+- a. l’affectation du sol forestier à des constructions et installations forestières, de même qu’à des petites constructions et installations non forestières;
+- b. l’attribution de forêt à une zone de protection au sens de l’art. 17 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)[^4], si le but de la protection est compatible avec la conservation de la forêt.
 
-b.
+###### Art. 5[^5] Autorisation de défrichement, dépôt public
 
-l’attribution de forêt à une zone de protection au sens de l’art. 17 de la loi
-fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)4, si le but de
-la protection est compatible avec la conservation de la forêt.
+<sup>1</sup> La demande de défrichement doit être présentée à l’autorité unique de la Confédération compétente pour autoriser l’ouvrage ou, si l’ouvrage relève de la compétence des cantons, à l’autorité compétente en vertu du droit cantonal.
 
-Art. 55
+<sup>2</sup> L’autorité publie la demande et dépose le dossier publiquement.
 
-Autorisation de défrichement, dépôt public
+<sup>3</sup> L’Office fédéral de l’environnement[^6] (OFEV[^7]) édicte des directives concernant le contenu d’une demande de défrichement.
 
-1 La demande de défrichement doit être présentée à l’autorité unique de la Confédé-
+###### Art. 6[^8] Collaboration de l’OFEV et des cantons
 
-ration compétente pour autoriser l’ouvrage ou, si l’ouvrage relève de la compétence
-des cantons, à l’autorité compétente en vertu du droit cantonal.
-2 L’autorité publie la demande et dépose le dossier publiquement.
-3 L’Office fédéral de l’environnement6 (OFEV7) édicte des directives concernant le
-contenu d’une demande de défrichement.
+<sup>1</sup> Lorsque la Confédération est compétente pour autoriser le défrichement, la collaboration de l’OFEV et des cantons est régie par l’art. 49, al. 2, LFo. Les cantons soutiennent les autorités fédérales dans l’établissement des faits.
 
-Art. 68
+<sup>2</sup>
 
-Collaboration de l’OFEV et des cantons
+Pour calculer la surface déterminant l’obligation de consulter l’OFEV (art. 6, al. 2, LFo), il faut additionner tous les défrichements:
 
-1 Lorsque la Confédération est compétente pour autoriser le défrichement, la collabo-
+- a. faisant l’objet de la demande;
+- b. exécutés pour le même ouvrage au cours des quinze années précédant la demande ou qui bénéficient encore d’une autorisation.
 
-ration de l’OFEV et des cantons est régie par l’art. 49, al. 2, LFo. Les cantons soutiennent les autorités fédérales dans l’établissement des faits.
-2 Pour calculer la surface déterminant l’obligation de consulter l’OFEV (art. 6, al. 2,
+###### Art. 7 Décision de défrichement
 
-LFo), il faut additionner tous les défrichements:
+<sup>1</sup>
 
-4
-5
-6
-7
+La décision de défrichement précise:
 
-8
+- a. les surfaces des défrichements autorisés et refusés, ainsi que les immeubles touchés, avec indication de leurs coordonnées;
+- b. le genre et l’ampleur de la compensation du défrichement, ainsi que les immeubles touchés, avec indication de leurs coordonnées;
+- c. les délais pour faire usage de l’autorisation de défrichement et pour remplir les obligations y relatives, en particulier celles concernant la compensation du défrichement;
+- d. les oppositions non liquidées;
+- e. d’autres conditions et obligations le cas échéant.
 
-2
+<sup>2</sup> L’OFEV tient une statistique des défrichements autorisés par la Confédération et par les cantons. Les cantons mettent à la disposition de l’OFEV les données nécessaires.[^9]
 
-RS 700
-Nouvelle teneur selon le ch. II 17 de l’O du 2 fév. 2000 (Coordination et simplification
-des procédures de décision), en vigueur depuis le 1er mars 2000 (RO 2000 703).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-Nouvelle expression selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans
-le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016
-(RO 2015 427). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. II 17 de l’O du 2 fév. 2000 (Coordination et simplification
-des procédures de décision), en vigueur depuis le 1er mars 2000 (RO 2000 703).
+###### Art. 8 Compensation en nature (art. 7, al. 1)[^10]
 
-921.01
+<sup>1</sup> La compensation en nature est fournie, lorsqu’une forêt de même étendue est créée dans une station offrant des conditions qualitatives similaires à celles de la surface défrichée.
 
-Forêts. O
+<sup>2</sup> Elle inclut la mise à disposition du terrain, la plantation ainsi que toutes les mesures nécessaires au maintien durable de la surface de compensation.
 
-a.
+<sup>3</sup> Des surfaces conquises par la forêt et des surfaces reboisées volontairement peuvent être admises comme compensation en nature si elles ne sont pas encore forêts.
 
-faisant l’objet de la demande;
+###### Art. 8a[^11] Régions où la surface forestière augmente (art. 7, al. 2, let. a)
 
-b.
+Les cantons désignent les régions où la surface forestière augmente, après avoir consulté l’OFEV. La délimitation de ces régions s’appuie sur les relevés de la Confédération et des cantons, suit en principe les limites des unités topographiques et tient compte de l’utilisation du sol et des constructions existantes.
 
-exécutés pour le même ouvrage au cours des quinze années précédant la
-demande ou qui bénéficient encore d’une autorisation.
+###### Art. 9 Préservation des terres agricoles et des zones d’une grande valeur écologique ou paysagère[^12] (art. 7, al. 2, let. b)
 
-Art. 7
+<sup>1</sup> Il est possible de renoncer à la compensation en nature en particulier sur des surfaces d’assolement.[^13]
 
-Décision de défrichement
+<sup>2</sup>
 
-1 La décision de défrichement précise:
+Sont de grande valeur écologique en particulier:
 
-a.
+- a. les biotopes au sens de l’art. 18, al. 1, de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)[^14];
+- b. les territoires qui sont désignés comme zones de protection naturelle au sens de l’art. 17 LAT[^15].
 
-les surfaces des défrichements autorisés et refusés, ainsi que les immeubles
-touchés, avec indication de leurs coordonnées;
+<sup>3</sup>
 
-b.
+Sont de grande valeur paysagère en particulier:
 
-le genre et l’ampleur de la compensation du défrichement, ainsi que les
-immeubles touchés, avec indication de leurs coordonnées;
+- a. les objets qualifiés d’importance nationale selon l’ordonnance du 10 août 1977 concernant l’inventaire fédéral des paysages, sites et monuments naturels (OIFP)[^16];
+- b. les sites marécageux d’une beauté particulière et d’importance nationale au sens de l’art. 24<sup>sexies</sup>, al. 5, de la constitution[^17];
+- c. les territoires considérés comme zones de protection paysagère au sens de l’art. 17 LAT.
 
-c.
+###### Art. 9a[^18] Renonciation à la compensation du défrichement (art. 7, al. 3, let. b)
 
-les délais pour faire usage de l’autorisation de défrichement et pour remplir
-les obligations y relatives, en particulier celles concernant la compensation
-du défrichement;
+Dans des projets de protection contre les crues ou de revitalisation des eaux, il est possible de renoncer à la compensation du défrichement, en particulier sur des surfaces qui ne peuvent plus être reboisées.
 
-d.
+###### Art. 10[^19]
 
-les oppositions non liquidées;
+###### Art. 11 Mention au registre foncier et information
 
-e.
+<sup>1</sup>
 
-d’autres conditions et obligations le cas échéant.
+Sur demande de l’autorité compétente selon l’art. 6, al. 1, LFo, il doit être mentionné au registre foncier l’obligation:[^20]
 
-2 L’OFEV tient une statistique des défrichements autorisés par la Confédération et
+- a. de fournir une compensation en nature ou de prendre des mesures en faveur de la protection de la nature et du paysage;
+- b. de fournir une compensation ultérieurement en cas de changement de l’utilisation au sens de l’art. 7, al. 4, LFo.[^21]
 
-par les cantons. Les cantons mettent à la disposition de l’OFEV les données nécessaires.9
-Art. 8
+<sup>2</sup> Les cantons surveillent l’exécution de toutes les mesures de compensation et informent l’OFEV de la réception des travaux.
 
-Compensation en nature
-(art. 7, al. 1)10
+## Section 2 Constatation de la nature forestière[^22]
 
-1 La compensation en nature est fournie, lorsqu’une forêt de même étendue est créée
+###### Art. 12 Décision de constatation de la nature forestière[^23] (art. 10, al. 1)
 
-dans une station offrant des conditions qualitatives similaires à celles de la surface
-défrichée.
-2 Elle inclut la mise à disposition du terrain, la plantation ainsi que toutes les mesures
+<sup>1</sup> La décision de constatation de la nature forestière indique si une surface boisée ou non boisée est considérée comme forêt et en donne les coordonnées.
 
-nécessaires au maintien durable de la surface de compensation.
-3 Des surfaces conquises par la forêt et des surfaces reboisées volontairement peu-
+<sup>2</sup> Elle indique sur un plan la situation et les dimensions de la forêt ainsi que la situation des immeubles touchés.
 
-vent être admises comme compensation en nature si elles ne sont pas encore forêts.
-Art. 8a11
-
-Régions où la surface forestière augmente
-(art. 7, al. 2, let. a)
-
-Les cantons désignent les régions où la surface forestière augmente, après avoir
-consulté l’OFEV. La délimitation de ces régions s’appuie sur les relevés de la Confédération et des cantons, suit en principe les limites des unités topographiques et
-tient compte de l’utilisation du sol et des constructions existantes.
-
-9
-10
-11
-
-Introduit par le ch. II 17 de l’O du 2 fév. 2000 (Coordination et simplification des procédures de décision), en vigueur depuis le 1er mars 2000 (RO 2000 703).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-
-3
-
-921.01
-
-Forêts
-
-Art. 9
-
-Préservation des terres agricoles et des zones d’une grande valeur
-écologique ou paysagère12
-(art. 7, al. 2, let. b)
-
-1 Il est possible de renoncer à la compensation en nature en particulier sur des sur-
-
-faces d’assolement.13
-2 Sont de grande valeur écologique en particulier:
-
-a.
-
-les biotopes au sens de l’art. 18, al. 1, de la loi fédérale du 1er juillet 1966 sur
-la protection de la nature et du paysage (LPN)14;
-
-b.
-
-les territoires qui sont désignés comme zones de protection naturelle au sens
-de l’art. 17 LAT15.
-
-3 Sont de grande valeur paysagère en particulier:
-
-a.
-
-les objets qualifiés d’importance nationale selon l’ordonnance du 10 août
-1977 concernant l’inventaire fédéral des paysages, sites et monuments naturels (OIFP)16;
-
-b.
-
-les sites marécageux d’une beauté particulière et d’importance nationale au
-sens de l’art. 24sexies, al. 5, de la constitution17;
-
-c.
-
-les territoires considérés comme zones de protection paysagère au sens de
-l’art. 17 LAT.
-
-Art. 9a18
-
-Renonciation à la compensation du défrichement
-(art. 7, al. 3, let. b)
-
-Dans des projets de protection contre les crues ou de revitalisation des eaux, il est
-possible de renoncer à la compensation du défrichement, en particulier sur des surfaces qui ne peuvent plus être reboisées.
-Art. 1019
-Art. 11
-
-Mention au registre foncier et information
-
-1 Sur demande de l’autorité compétente selon l’art. 6, al. 1, LFo, il doit être mention-
-
-né au registre foncier l’obligation:20
-
-12
-13
-14
-15
-16
-17
-18
-19
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-RS 451
-RS 700
-[RO 1977 1962, 1983 1942, 1996 3264, 1998 788, 2010 1593 annexe ch. 2.
-RO 2017 2815 art. 11]. Voir actuellement l’O du 29 mars 2017 (RS 451.11).
-[RS 1 3; RO 1988 352]. Voir actuellement l’art. 78, al. 5 de la Cst. du 18 avril 1999
-(RS 101).
-Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1983).
-
-921.01
-
-Forêts. O
-
-a.
-
-de fournir une compensation en nature ou de prendre des mesures en faveur
-de la protection de la nature et du paysage;
-
-b.
-
-de fournir une compensation ultérieurement en cas de changement de l’utilisation au sens de l’art. 7, al. 4, LFo.21
-
-2 Les cantons surveillent l’exécution de toutes les mesures de compensation et infor-
-
-ment l’OFEV de la réception des travaux.
-
-Section 2
-
-Constatation de la nature forestière22
-
-Art. 12
-
-Décision de constatation de la nature forestière23
-(art. 10, al. 1)
-
-1 La décision de constatation de la nature forestière indique si une surface boisée ou
-
-non boisée est considérée comme forêt et en donne les coordonnées.
-2 Elle indique sur un plan la situation et les dimensions de la forêt ainsi que la situa-
-
-tion des immeubles touchés.
-Art. 12a24
-
-Détermination de limites forestières statiques en dehors des
-zones à bâtir
-(art. 10, al. 2, let. b)
+###### Art. 12a[^24] Détermination de limites forestières statiques en dehors des zones à bâtir (art. 10, al. 2, let. b)
 
 Les régions où le canton veut empêcher une croissance de la surface forestière doivent être désignées dans le plan directeur cantonal.
 
-Section 3
+## Section 3 Circulation des véhicules à moteur (art. 15, al. 1)
 
-Circulation des véhicules à moteur
-(art. 15, al. 1)
+###### Art. 13
 
-Art. 13
-1 Les véhicules à moteur peuvent utiliser les routes forestières dans les buts suivants:
+<sup>1</sup>
 
-20
-21
-22
-23
-24
+Les véhicules à moteur peuvent utiliser les routes forestières dans les buts suivants:
 
-a.
+- a. sauvetage;
+- b. contrôle policier;
+- c. exercices militaires;
+- d. mesures de protection contre les catastrophes naturelles;
+- e.[^25] entretien du réseau de lignes des fournisseurs de services de télécommunications.
 
-sauvetage;
+<sup>2</sup> Les véhicules à moteur ne peuvent circuler en forêt hors des routes forestières que si c’est indispensable pour remplir un des buts visés à l’al. 1.
 
-b.
+<sup>3</sup> Les manifestations organisées avec des véhicules à moteur sont interdites en forêt et sur les routes forestières.
 
-contrôle policier;
+## Section 4 Constructions et installations en forêt[^26]
 
-c.
+###### Art. 13a[^27] Constructions et installations forestières (art. 2, al. 2, let. b, et 11, al. 1)
 
-exercices militaires;
+<sup>1</sup> Une construction ou installation forestière, telle que entrepôt forestier, dépôt couvert pour bois d’énergie ou route forestière, peut être créée ou transformée avec l’autorisation de l’autorité compétente, conformément à l’art. 22 LAT[^28].
 
-d.
+<sup>2</sup>
 
-mesures de protection contre les catastrophes naturelles;
+L’autorisation est délivrée si:
 
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
+- a. la construction ou l’installation sert à la gestion régionale de la forêt;
+- b. sa nécessité est démontrée, le site est approprié et le dimensionnement est adapté aux conditions régionales; et si
+- c. aucun intérêt public prépondérant ne s’y oppose.
 
-5
+<sup>3</sup> Le droit fédéral et le droit cantonal peuvent poser d’autres conditions.
 
-921.01
+###### Art. 14 Consultation de l’autorité forestière cantonale[^29] (art. 11, al. 1, et 16)
 
-Forêts
+<sup>1</sup> Avant de délivrer une autorisation pour des constructions ou installations forestières en forêt, au sens de l’art. 22 LAT[^30], on entendra l’autorité forestière cantonale compétente.
 
-e.25 entretien du réseau de lignes des fournisseurs de services de télécommunications.
-2 Les véhicules à moteur ne peuvent circuler en forêt hors des routes forestières que
-si c’est indispensable pour remplir un des buts visés à l’al. 1.
-3 Les manifestations organisées avec des véhicules à moteur sont interdites en forêt
+<sup>2</sup> Des autorisations exceptionnelles pour construire en forêt de petites constructions ou installations non forestières, au sens de l’art. 24 LAT, ne peuvent être délivrées qu’en accord avec l’autorité forestière cantonale compétente.
 
-et sur les routes forestières.
+# Chapitre 3 Protection contre les catastrophes naturelles
 
-Section 4
+###### Art. 15 Documents de base
 
-Constructions et installations en forêt26
+<sup>1</sup>
 
-Art. 13a27
+Les cantons établissent les documents de base pour la protection contre les catastrophes naturelles. Ils:
 
-Constructions et installations forestières
-(art. 2, al. 2, let. b, et 11, al. 1)
+- a. dressent des inventaires répertoriant les ouvrages et les installations importants pour la protection contre les catastrophes naturelles (cadastre des ouvrages de protection);
+- b. documentent les sinistres (cadastre des événements) et analysent en cas de besoin les sinistres d’une certaine gravité;
+- c. élaborent des cartes des dangers et des plans d’urgence en cas de sinistre et les tiennent à jour.[^31]
 
-1 Une construction ou installation forestière, telle que entrepôt forestier, dépôt cou-
+<sup>2</sup> Lors de l’établissement des documents de base, les cantons tiennent compte des travaux exécutés par les services spécialisés de la Confédération et de ses directives techniques.
 
-vert pour bois d’énergie ou route forestière, peut être créée ou transformée avec
-l’autorisation de l’autorité compétente, conformément à l’art. 22 LAT28.
-2 L’autorisation est délivrée si:
+<sup>3</sup> Ils tiennent compte des documents de base lors de toute activité ayant des effets sur l’organisation du territoire, en particulier dans l’établissement des plans directeurs et d’affectation.
 
-a.
+<sup>4</sup> Sur demande, ils mettent les documents de base à la disposition de l’OFEV et les rendent accessibles au public sous une forme adaptée.[^32]
 
-la construction ou l’installation sert à la gestion régionale de la forêt;
+###### Art. 16 Services d’alerte
 
-b.
+<sup>1</sup> Dans les endroits où la protection de la population et de valeurs matérielles considérables l’exige, les cantons instituent des services d’alerte. Ils pourvoient à l’aménagement et à l’exploitation des stations de mesure et des systèmes d’information nécessaires.
 
-sa nécessité est démontrée, le site est approprié et le dimensionnement est
-adapté aux conditions régionales; et si
+<sup>2</sup> Lors de la mise sur pied et de l’exploitation des services d’alerte, les cantons tiennent compte des travaux exécutés par les services spécialisés de la Confédération et de ses directives techniques.
 
-c.
+<sup>3</sup> Ils veillent à ce que les données des stations de mesure et des systèmes d’information soient mises à la disposition de l’OFEV si celui-ci en fait la demande et soient rendues accessibles au public sous une forme adaptée.[^33]
 
-aucun intérêt public prépondérant ne s’y oppose.
+###### Art. 17 Sécurité des territoires dangereux (art. 19)
 
-3 Le droit fédéral et le droit cantonal peuvent poser d’autres conditions.
+<sup>1</sup>
 
-Art. 14
+La sécurité des territoires dangereux comprend:
 
-Consultation de l’autorité forestière cantonale29
-(art. 11, al. 1, et 16)
+- a. des mesures sylvicoles;
+- b. des constructions pour empêcher les dégâts d’avalanches et exceptionnellement l’aménagement d’installations pour le déclenchement préventif d’avalanches;
+- c. des mesures concomitantes dans le lit des torrents, liées à la conservation des forêts (endiguement forestier);
+- d. des travaux contre les glissements de terrain et le ravinement, les drainages nécessaires et la protection contre l’érosion;
+- e. des travaux de défense et ouvrages de réception contre les chutes de pierres et de rochers, ainsi qu’à titre exceptionnel le minage préventif de matériaux risquant de tomber;
+- f. le transfert, dans des endroits sûrs, de constructions et d’installations menacées.
 
-1 Avant de délivrer une autorisation pour des constructions ou installations forestiè-
+<sup>2</sup> Les travaux doivent être combinés, dans la mesure du possible, avec des mesures d’ingénierie biologiques et sylvicoles.
 
-res en forêt, au sens de l’art. 22 LAT30, on entendra l’autorité forestière cantonale
-compétente.
-2 Des autorisations exceptionnelles pour construire en forêt de petites constructions
+<sup>3</sup> Les cantons veillent à une planification intégrale; celle-ci tiendra compte en particulier des intérêts de la gestion forestière, de la protection de la nature et du paysage, de la construction hydraulique, de l’agriculture et de l’aménagement du territoire.
 
-ou installations non forestières, au sens de l’art. 24 LAT, ne peuvent être délivrées
-qu’en accord avec l’autorité forestière cantonale compétente.
+# Chapitre 4 Entretien et exploitation de la forêt
 
-25
-26
-27
-28
-29
-30
+## Section 1 Gestion de la forêt
 
-6
+###### Art. 18 Planification forestière (art. 20, al. 2)
 
-Nouvelle teneur selon le ch. II 61 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-RS 700
-Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1983).
-RS 700
+<sup>1</sup>
 
-921.01
+Les cantons édictent des prescriptions pour la planification de la gestion forestière. Celles-ci fixeront en particulier:
 
-Forêts. O
+- a. les sortes de plans et leur contenu;
+- b. les responsables de la planification;
+- c. les buts de la planification;
+- d. la manière d’obtenir et d’utiliser les bases de planification;
+- e. la procédure de planification et de contrôle;
+- f. le réexamen périodique des plans.
 
-Chapitre 3
+<sup>2</sup> Dans les documents de planification forestière, on consignera au moins les conditions de station, les fonctions de la forêt ainsi que leur importance.
 
-Protection contre les catastrophes naturelles
+<sup>3</sup>
 
-Art. 15
+Lors de planifications dépassant le cadre d’une entreprise, les cantons veilleront à ce que le public:
 
-Documents de base
+- a. soit renseigné sur les objectifs et le déroulement de la planification;
+- b. puisse y être associé de façon adéquate;
+- c. puisse en prendre connaissance.
 
-1 Les cantons établissent les documents de base pour la protection contre les catas-
+<sup>4</sup> Ils tiennent compte, dans leur planification directrice, des résultats de la planification forestière qui ont des effets sur l’organisation du territoire.[^34]
 
-trophes naturelles. Ils:
-a.
+###### Art. 19 Mesures sylvicoles (art. 20)
 
-dressent des inventaires répertoriant les ouvrages et les installations importants pour la protection contre les catastrophes naturelles (cadastre des
-ouvrages de protection);
+<sup>1</sup> Sont considérés comme mesures sylvicoles tous les soins culturaux contribuant à la conservation ou à la restauration de la stabilité ou de la qualité du peuplement.
 
-b.
+<sup>2</sup>
 
-documentent les sinistres (cadastre des événements) et analysent en cas de
-besoin les sinistres d’une certaine gravité;
+Les soins aux jeunes peuplements comprennent:
 
-c.
+- a.[^35] les soins aux recrûs et aux fourrés, ainsi que les éclaircies dans les perchis, pour créer des peuplements conformes à la station, résistants et capables de s’adapter;
+- b. les soins spécifiques aux recrûs dans les forêts jardinées, les autres forêts étagées, dans les taillis sous futaie et les taillis simples ainsi que dans les lisières étagées;
+- c. les mesures de protection contre les dégâts du gibier;
+- d. l’aménagement de sentiers dans les zones d’accès difficile.
 
-élaborent des cartes des dangers et des plans d’urgence en cas de sinistre et
-les tiennent à jour.31
+<sup>3</sup>
 
-2 Lors de l’établissement des documents de base, les cantons tiennent compte des tra-
+Les mesures d’éclaircies et de régénération comprennent:
 
-vaux exécutés par les services spécialisés de la Confédération et de ses directives
-techniques.
-3 Ils tiennent compte des documents de base lors de toute activité ayant des effets sur
+- a. le nettoiement du parterre de coupe et la création d’un nouveau peuplement ainsi que les mesures d’accompagnement nécessaires;
+- b. l’exploitation et le transport des bois.
 
-l’organisation du territoire, en particulier dans l’établissement des plans directeurs et
-d’affectation.
-4 Sur demande, ils mettent les documents de base à la disposition de l’OFEV et les
-rendent accessibles au public sous une forme adaptée.32
+<sup>4</sup> Des mesures de soins minimums pour garantir la fonction protectrice sont des interventions se limitant à assurer durablement la stabilité du peuplement; les bois abattus sont laissés ou utilisés sur place, s’il n’en résulte aucun danger.
 
-Art. 16
+###### Art. 20 Coupe rase (art. 22)
 
-Services d’alerte
+<sup>1</sup> Par coupe rase, on entend l’enlèvement total ou quasi total d’un peuplement, qui soumet le parterre de coupe aux conditions écologiques des terrains découverts ou qui provoque des inconvénients graves pour la station ou les peuplements voisins.
 
-1 Dans les endroits où la protection de la population et de valeurs matérielles consi-
+<sup>2</sup> Il n’y a pas de coupe rase, lorsque seul le vieux peuplement est enlevé après une régénération suffisante et assurée.
 
-dérables l’exige, les cantons instituent des services d’alerte. Ils pourvoient à l’aménagement et à l’exploitation des stations de mesure et des systèmes d’information
-nécessaires.
-2 Lors de la mise sur pied et de l’exploitation des services d’alerte, les cantons tien-
+## Section 2 Matériel forestier de reproduction
 
-nent compte des travaux exécutés par les services spécialisés de la Confédération et
-de ses directives techniques.
-3 Ils
+###### Art. 21 Production et utilisation (art. 24)
 
-veillent à ce que les données des stations de mesure et des systèmes
-d’information soient mises à la disposition de l’OFEV si celui-ci en fait la demande
-et soient rendues accessibles au public sous une forme adaptée.33
+<sup>1</sup> Les cantons assurent l’approvisionnement du matériel forestier de reproduction appropriée.
 
-31
+<sup>2</sup> L’autorité forestière cantonale compétente choisit les peuplements forestiers qui fourniront le matériel forestier de reproduction (peuplements semenciers). Elle en informe l’OFEV.
 
-32
+<sup>3</sup> Elle contrôle la production à titre commercial de semences et parties de plantes et établit les certificats de provenance.
 
-33
+<sup>4</sup> Seul le matériel de reproduction de provenance attestée peut être utilisé à des fins forestières.
 
-Nouvelle teneur selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le
-domaine de l’environnement, liées en particulier aux conventions-programmes à conclure
-pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
-Introduit par le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RO 2007 5823). Nouvelle teneur selon l’annexe 2 ch. 13 de l’O du 21 mai 2008 sur la géoinformation, en
-vigueur depuis le 1er juil. 2008 (RO 2008 2809).
-Introduit par le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RO 2007 5823). Nouvelle teneur selon l’annexe 2 ch. 13 de l’O du 21 mai 2008 sur la géoinformation, en
-vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+<sup>5</sup>
 
-7
+L’OFEV conseille les cantons s’agissant de:
 
-921.01
+- a. production, approvisionnement et utilisation du matériel forestier de reproduction;
+- b. garantie de la diversité génétique.
 
-Forêts
+<sup>6</sup> Il tient un cadastre des peuplements semenciers et un cadastre des réserves génétiques.
 
-Art. 17
+###### Art. 22 Importation et exportation (art. 24)
 
-Sécurité des territoires dangereux
-(art. 19)
+<sup>1</sup> L’importation de matériel forestier de reproduction est soumise à l’autorisation de l’OFEV.
 
-1 La sécurité des territoires dangereux comprend:
+<sup>2</sup>
 
-a.
+L’autorisation est délivrée si:
 
-des mesures sylvicoles;
+- a. le matériel forestier de reproduction est approprié à la culture et l’origine attestée par un certificat officiel; ou
+- b. la personne qui l’importe déclare par écrit que le matériel forestier de reproduction sera utilisé exclusivement hors de la forêt.
 
-b.
+<sup>2bis</sup> Les dispositions de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^36] sont applicables pour l’autorisation d’importation de matériel forestier de reproduction génétiquement modifié; en pareil cas, les dispositions de la présente ordonnance doivent également être observées.[^37]
 
-des constructions pour empêcher les dégâts d’avalanches et exceptionnellement l’aménagement d’installations pour le déclenchement préventif d’avalanches;
+<sup>3</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^38] (DETEC[^39]) édicte des prescriptions sur l’établissement de documents d’exportation du matériel forestier de reproduction.
 
-c.
+###### Art. 23 Gestion (art. 24)
 
-des mesures concomitantes dans le lit des torrents, liées à la conservation des
-forêts (endiguement forestier);
+<sup>1</sup> Les sécheries privées et publiques, les pépinières forestières et les commerces doivent tenir un contrôle de la provenance, de la préparation, de la multiplication et de la remise du matériel forestier de reproduction ainsi que de leurs réserves.
 
-d.
+<sup>2</sup> Dans leurs offres, leurs factures et sur la marchandise, ils renseignent leur clientèle sur les catégories et les provenances du matériel forestier de reproduction.
 
-des travaux contre les glissements de terrain et le ravinement, les drainages
-nécessaires et la protection contre l’érosion;
+<sup>3</sup> L’OFEV contrôle leur gestion. Il peut pour cela requérir l’aide des cantons.
 
-e.
+###### Art. 24 Dispositions techniques
 
-des travaux de défense et ouvrages de réception contre les chutes de pierres
-et de rochers, ainsi qu’à titre exceptionnel le minage préventif de matériaux
-risquant de tomber;
+<sup>1</sup> Le DETEC édicte une ordonnance sur l’exécution des dispositions contenues dans la présente section.
 
-f.
+<sup>2</sup> Il peut prévoir la possibilité d’importer et d’utiliser à des fins scientifiques du matériel forestier de reproduction dont l’aptitude et la provenance ne sont pas attestées.
 
-le transfert, dans des endroits sûrs, de constructions et d’installations menacées.
+## Section 3 Utilisation de substances dangereuses pour l’environnement
 
-2 Les travaux doivent être combinés, dans la mesure du possible, avec des mesures
+###### Art. 25[^40]
 
-d’ingénierie biologiques et sylvicoles.
-3 Les cantons veillent à une planification intégrale; celle-ci tiendra compte en parti-
+L’utilisation exceptionnelle en forêt de substances dangereuses pour l’environnement est régie par l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^41].
 
-culier des intérêts de la gestion forestière, de la protection de la nature et du paysage,
-de la construction hydraulique, de l’agriculture et de l’aménagement du territoire.
+###### Art. 26 et 27[^42]
 
-Chapitre 4
-Section 1
+## Section 4 Prévention et réparation des dégâts aux forêts
 
-Entretien et exploitation de la forêt
-Gestion de la forêt
+###### Art. 28[^43] Principes (art. 26)
 
-Art. 18
+<sup>1</sup>
 
-Planification forestière
-(art. 20, al. 2)
+Sont réputés dégâts aux forêts les dégâts qui mettent gravement en danger les fonctions des forêts et qui sont causés par:
 
-1 Les cantons édictent des prescriptions pour la planification de la gestion forestière.
+- a. des événements naturels tels que tempêtes, incendies ou sécheresses;
+- b. des organismes nuisibles tels que virus, bactéries, vers, insectes, champignons ou plantes.
 
-Celles-ci fixeront en particulier:
-a.
+<sup>2</sup> La surveillance des organismes nuisibles particulièrement dangereux et la lutte contre ces organismes sont régies par les dispositions de l’ordonnance du 31 octobre 2018 sur la santé des végétaux[^44].[^45]
 
-les sortes de plans et leur contenu;
+###### Art. 29[^46] Prévention et réparation des dégâts aux forêts (art. 27, al. 1)
 
-b.
+Les cantons prennent les mesures suivantes pour prévenir et réparer les dégâts aux forêts:
 
-les responsables de la planification;
+- a. mesures techniques et sylvicoles visant à prévenir et à combattre les incendies;
+- b. mesures visant à réduire les atteintes physiques aux sols;
+- c. mesures visant à surveiller et à combattre les organismes nuisibles, à savoir élimination, confinement ou limitation des dégâts.
 
-c.
+###### Art. 30[^47] Compétences de la Confédération (art. 26, al. 3, et 27a, al. 2)
 
-les buts de la planification;
+<sup>1</sup> L’OFEV pourvoit aux bases permettant la prévention et la réparation des dégâts aux forêts. Il coordonne les mesures de portée supracantonale et en définit au besoin.
 
-d.
+<sup>2</sup>
 
-la manière d’obtenir et d’utiliser les bases de planification;
+L’Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL) accomplit les tâches suivantes, dans le cadre de sa mission de base:
 
-e.
+- a. il organise avec les services forestiers cantonaux le relevé de données importantes pour la protection de la forêt;
+- b. il informe de l’apparition d’organismes nuisibles et d’autres facteurs pouvant nuire à la forêt;
+- c. il conseille les services forestiers cantonaux et fédéraux en matière de protection des forêts.
 
-la procédure de planification et de contrôle;
+## Section 5 Dégâts causés par le gibier (art. 27, al. 2)
 
-f.
+###### Art. 31
 
-le réexamen périodique des plans.
+<sup>1</sup> Si des dégâts causés par le gibier se produisent malgré la régulation du cheptel, on établira une stratégie pour leur prévention.[^48]
 
-2 Dans les documents de planification forestière, on consignera au moins les condi-
+<sup>2</sup> Celle-ci comprendra des mesures forestières, des mesures cynégétiques, des mesures pour améliorer et tranquilliser les habitats naturels, ainsi qu’un contrôle des résultats.[^49]
 
-tions de station, les fonctions de la forêt ainsi que leur importance.
+<sup>3</sup> Elle fera partie intégrante de la planification forestière.
 
-8
+# Chapitre 5 Formation professionnelle et bases[^50]
 
-921.01
+## Section 1 Formation de base et formation continue[^51]
 
-Forêts. O
+###### Art. 32[^52] Formation de base et continue théorique et pratique (art. 29, al. 1 et 2)
 
-3 Lors de planifications dépassant le cadre d’une entreprise, les cantons veilleront à
+<sup>1</sup> En collaboration avec les hautes écoles, les cantons et d’autres organisations concernées, l’OFEV veille à l’entretien des connaissances et aptitudes acquises pendant les études, ainsi qu’à l’introduction de nouveautés théoriques et pratiques.
 
-ce que le public:
-a.
+<sup>2</sup>
 
-soit renseigné sur les objectifs et le déroulement de la planification;
+Les cantons offrent des places de formation continue pratique en nombre suffisant et en assurent la coordination. La formation continue pratique doit en particulier:
 
-b.
+- a. porter sur la planification forestière, la gestion et la conservation des forêts dans l’optique de l’ensemble des fonctions forestières;
+- b. encourager les compétences directionnelles et les connaissances administratives;
+- c. être sanctionnée par une attestation des compétences et connaissances acquises.
 
-puisse y être associé de façon adéquate;
+###### Art. 33[^53] Personnel forestier (art. 29, al. 4 et 51, al. 2)
 
-c.
+<sup>1</sup>
 
-puisse en prendre connaissance.
+Les cantons veillent:
 
-4 Ils tiennent compte, dans leur planification directrice, des résultats de la planifi-
+- a. à la formation professionnelle des gardes forestiers et gèrent les écoles professionnelles supérieures ad hoc;
+- b. à la formation continue du personnel forestier, en collaboration avec les organisations compétentes du monde du travail.
 
-cation forestière qui ont des effets sur l’organisation du territoire.34
-Art. 19
+<sup>2</sup> L’OFEV doit être entendu avant l’édiction ou l’adoption de prescriptions sur la formation du personnel forestier telle qu’elle est définie aux art. 19, al. 1, 28, al. 2, et 29, al. 3, de la loi du 13 décembre 2002 sur la formation professionnelle (LFPr)[^54].
 
-Mesures sylvicoles
-(art. 20)
+###### Art. 34[^55] Sécurité au travail (art. 21a et 30)
 
-1 Sont considérés comme mesures sylvicoles tous les soins culturaux contribuant à la
+<sup>1</sup> En collaboration avec des organisations spécialisées, les cantons veillent à ce que des cours destinés à améliorer la sécurité au travail lors des travaux de récolte du bois en forêt soient proposés à la main-d’œuvre sans formation forestière.
 
-conservation ou à la restauration de la stabilité ou de la qualité du peuplement.
-2 Les soins aux jeunes peuplements comprennent:
+<sup>2</sup> Les cours reconnus par la Confédération doivent porter sur les bases de la sécurité au travail, en particulier l’abattage, l’ébranchage, le débitage et le débardage d’arbres et de troncs dans les règles et en toute sécurité; ils doivent totaliser au minimum dix jours.
 
-a.35 les soins aux recrûs et aux fourrés, ainsi que les éclaircies dans les perchis,
-pour créer des peuplements conformes à la station, résistants et capables de
-s’adapter;
-b.
+###### Art. 35 Coordination et documentation (art. 29, al. 1)
 
-les soins spécifiques aux recrûs dans les forêts jardinées, les autres forêts étagées, dans les taillis sous futaie et les taillis simples ainsi que dans les lisières
-étagées;
+<sup>1</sup> …[^56]
 
-c.
+<sup>2</sup> L’OFEV gère un service central de coordination et de documentation pour la formation forestière.
 
-les mesures de protection contre les dégâts du gibier;
+## Section 2 …
 
-d.
+###### Art. 36 et 37[^57]
 
-l’aménagement de sentiers dans les zones d’accès difficile.
+## Section 3[^58] Relevés
 
-3 Les mesures d’éclaircies et de régénération comprennent:
+###### Art. 37a[^59] (art. 33 et 34)
 
-a.
+<sup>1</sup> L’OFEV a compétence pour relever les données relatives à la forêt.
 
-le nettoiement du parterre de coupe et la création d’un nouveau peuplement
-ainsi que les mesures d’accompagnement nécessaires;
+<sup>2</sup>
 
-b.
+En collaboration avec le WSL, il relève:
 
-l’exploitation et le transport des bois.
+- a. les données de base relatives aux stations forestières, aux fonctions forestières et à l’état des forêts dans le cadre de l’inventaire forestier national;
+- b. les processus d’évolution à long terme dans les réserves forestières naturelles.
 
-4 Des mesures de soins minimums pour garantir la fonction protectrice sont des
+<sup>3</sup> Le WSL, dans le cadre de sa mission de base, relève les atteintes à l’écosystème forestier, par le biais de programmes de recherche à long terme.
 
-interventions se limitant à assurer durablement la stabilité du peuplement; les bois
-abattus sont laissés ou utilisés sur place, s’il n’en résulte aucun danger.
-Art. 20
+<sup>4</sup> L’OFEV informe les autorités et le public des relevés effectués.
 
-Coupe rase
-(art. 22)
+## Section 4[^60] Promotion du bois
 
-1 Par coupe rase, on entend l’enlèvement total ou quasi total d’un peuplement, qui
+###### Art. 37b Vente et valorisation du bois produit selon les principes du développement durable (art. 34a)
 
-soumet le parterre de coupe aux conditions écologiques des terrains découverts ou
-qui provoque des inconvénients graves pour la station ou les peuplements voisins.
+<sup>1</sup> La vente et la valorisation du bois produit selon les principes du développement durable bénéficient de promotion exclusivement dans les domaines préconcurrentiel et interentreprise.
 
-34
+<sup>2</sup> Peuvent être soutenus en particulier les projets innovants de recherche et développement qui, au titre de la gestion durable des forêts, améliorent les données de base, les possibilités de vente et de valorisation ou l’efficacité des ressources, ainsi que le travail de relations publiques.
 
-35
+<sup>3</sup> Les connaissances et les résultats découlant des activités bénéficiant de soutien doivent, sur demande, être mis à la disposition de l’OFEV.
 
-Introduit par le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de
-l’environnement, liées en particulier aux conventions-programmes à conclure pour la
-période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
+###### Art. 37c Utilisation de bois pour les constructions et les installations de la Confédération (art. 34b)
 
-9
+<sup>1</sup> La conception, la planification, la construction et l’exploitation des constructions et installations de la Confédération doivent tenir compte de l’objectif d’encouragement de l’utilisation du bois et de ses produits dérivés.
 
-921.01
+<sup>2</sup> Pour évaluer le caractère durable du bois et des produits dérivés, il convient de suivre les directives et recommandations existantes, comme celles de la Conférence de coordination des services de la construction et des immeubles des maîtres d’ouvrage publics.
 
-Forêts
+# Chapitre 6[^61] Aides financières (sans crédits d’investissement) et indemnités
 
-2 Il n’y a pas de coupe rase, lorsque seul le vieux peuplement est enlevé après une
+## Section 1 Dispositions générales[^62] (art. 35)
 
-régénération suffisante et assurée.
+###### Art. 38
 
-Section 2
-
-Matériel forestier de reproduction
-
-Art. 21
-
-Production et utilisation
-(art. 24)
-
-1 Les cantons assurent l’approvisionnement du matériel forestier de reproduction
-
-appropriée.
-2 L’autorité forestière cantonale compétente choisit les peuplements forestiers qui
-
-fourniront le matériel forestier de reproduction (peuplements semenciers). Elle en
-informe l’OFEV.
-3 Elle contrôle la production à titre commercial de semences et parties de plantes et
-
-établit les certificats de provenance.
-4 Seul le matériel de reproduction de provenance attestée peut être utilisé à des fins
-
-forestières.
-5 L’OFEV conseille les cantons s’agissant de:
-
-a.
-
-production, approvisionnement et utilisation du matériel forestier de reproduction;
-
-b.
-
-garantie de la diversité génétique.
-
-6 Il tient un cadastre des peuplements semenciers et un cadastre des réserves généti-
-
-ques.
-Art. 22
-
-Importation et exportation
-(art. 24)
-
-1 L’importation de matériel forestier de reproduction est soumise à l’autorisation de
-
-l’OFEV.
-2 L’autorisation est délivrée si:
-
-10
-
-a.
-
-le matériel forestier de reproduction est approprié à la culture et l’origine
-attestée par un certificat officiel; ou
-
-b.
-
-la personne qui l’importe déclare par écrit que le matériel forestier de reproduction sera utilisé exclusivement hors de la forêt.
-
-921.01
-
-Forêts. O
-
-2bis Les dispositions de l’ordonnance du 10 septembre 2008 sur la dissémination dans
-l’environnement36 sont applicables pour l’autorisation d’importation de matériel
-forestier de reproduction génétiquement modifié; en pareil cas, les dispositions de la
-présente ordonnance doivent également être observées.37
-3 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-
-communication38 (DETEC39) édicte des prescriptions sur l’établissement de documents d’exportation du matériel forestier de reproduction.
-Art. 23
-
-Gestion
-(art. 24)
-
-1 Les sécheries privées et publiques, les pépinières forestières et les commerces doivent tenir un contrôle de la provenance, de la préparation, de la multiplication et de
-la remise du matériel forestier de reproduction ainsi que de leurs réserves.
-2 Dans leurs offres, leurs factures et sur la marchandise, ils renseignent leur clientèle
-
-sur les catégories et les provenances du matériel forestier de reproduction.
-3 L’OFEV contrôle leur gestion. Il peut pour cela requérir l’aide des cantons.
-
-Art. 24
-
-Dispositions techniques
-
-1 Le DETEC édicte une ordonnance sur l’exécution des dispositions contenues dans
-
-la présente section.
-2 Il peut prévoir la possibilité d’importer et d’utiliser à des fins scientifiques du maté-
-
-riel forestier de reproduction dont l’aptitude et la provenance ne sont pas attestées.
-
-36
-37
-
-38
-39
-
-RS 814.911
-Introduit par l’art. 51 ch. 3 de l’O du 28 fév. 2001 sur la protection des végétaux,
-(RO 2001 1191). Nouvelle teneur selon l’annexe 5 ch. 16 de l’O du 10 sept. 2008 sur la
-dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008
-(RO 2008 4377).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-Nouvelle expression selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans
-le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016
-(RO 2015 427). Il a été tenu compte de cette mod. dans tout le texte.
-
-11
-
-921.01
-
-Forêts
-
-Section 3
-Utilisation de substances dangereuses pour l’environnement
-Art. 2540
-L’utilisation exceptionnelle en forêt de substances dangereuses pour l’environnement
-est régie par l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques41.
-Art. 26 et 2742
-
-Section 4
-
-Prévention et réparation des dégâts aux forêts
-
-Art. 2843
-
-Principes
-(art. 26)
-
-1 Sont réputés dégâts aux forêts les dégâts qui mettent gravement en danger les
-
-fonctions des forêts et qui sont causés par:
-a.
-
-des événements naturels tels que tempêtes, incendies ou sécheresses;
-
-b.
-
-des organismes nuisibles tels que virus, bactéries, vers, insectes, champignons ou plantes.
-
-2 La surveillance des organismes nuisibles particulièrement dangereux et la lutte
-
-contre ces organismes sont régies par les dispositions de l’ordonnance du 31 octobre
-2018 sur la santé des végétaux44.45
-Art. 2946
-
-Prévention et réparation des dégâts aux forêts
-(art. 27, al. 1)
-
-Les cantons prennent les mesures suivantes pour prévenir et réparer les dégâts aux
-forêts:
-a.
-
-40
-
-41
-42
-
-43
-44
-45
-46
-
-12
-
-mesures techniques et sylvicoles visant à prévenir et à combattre les incendies;
-
-Nouvelle teneur selon le ch. II 21 de l’O du 18 mai 2005 sur l’abrogation et la mod. du
-droit en vigueur du fait de la L sur les produits chimiques, en vigueur depuis le
-1er août 2005 (RO 2005 2695).
-RS 814.81
-Abrogés par le ch. II 21 de l’O du 18 mai 2005 sur l’abrogation et la mod. du droit en
-vigueur du fait de la L sur les produits chimiques, avec effet au 1er août 2005
-(RO 2005 2695).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-RS 916.20
-Nouvelle teneur selon l’annexe 8 ch. 7 de l’O du 31 oct. 2018 sur la santé des végétaux, en
-vigueur depuis le 1er janv. 2020 (RO 2018 4209).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-
-921.01
-
-Forêts. O
-
-b.
-
-mesures visant à réduire les atteintes physiques aux sols;
-
-c.
-
-mesures visant à surveiller et à combattre les organismes nuisibles, à savoir
-élimination, confinement ou limitation des dégâts.
-
-Art. 3047
-
-Compétences de la Confédération
-(art. 26, al. 3, et 27a, al. 2)
-
-1 L’OFEV pourvoit aux bases permettant la prévention et la réparation des dégâts
-
-aux forêts. Il coordonne les mesures de portée supracantonale et en définit au besoin.
-2 L’Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL) accomplit
-
-les tâches suivantes, dans le cadre de sa mission de base:
-a.
-
-il organise avec les services forestiers cantonaux le relevé de données
-importantes pour la protection de la forêt;
-
-b.
-
-il informe de l’apparition d’organismes nuisibles et d’autres facteurs pouvant
-nuire à la forêt;
-
-c.
-
-il conseille les services forestiers cantonaux et fédéraux en matière de protection des forêts.
-
-Section 5
-
-Dégâts causés par le gibier
-(art. 27, al. 2)
-
-Art. 31
-1 Si des dégâts causés par le gibier se produisent malgré la régulation du cheptel, on
-
-établira une stratégie pour leur prévention.48
-2 Celle-ci comprendra des mesures forestières, des mesures cynégétiques, des me-
-
-sures pour améliorer et tranquilliser les habitats naturels, ainsi qu’un contrôle des
-résultats.49
-3 Elle fera partie intégrante de la planification forestière.
-
-47
-48
-49
-
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-
-13
-
-921.01
-
-Forêts
-
-Chapitre 5
-Section 1
-
-Formation professionnelle et bases50
-Formation de base et formation continue51
-
-Art. 3252
-
-Formation de base et continue théorique et pratique
-(art. 29, al. 1 et 2)
-
-1 En collaboration avec les hautes écoles, les cantons et d’autres organisations con-
-
-cernées, l’OFEV veille à l’entretien des connaissances et aptitudes acquises pendant
-les études, ainsi qu’à l’introduction de nouveautés théoriques et pratiques.
-2 Les cantons offrent des places de formation continue pratique en nombre suffisant
-
-et en assurent la coordination. La formation continue pratique doit en particulier:
-a.
-
-porter sur la planification forestière, la gestion et la conservation des forêts
-dans l’optique de l’ensemble des fonctions forestières;
-
-b.
-
-encourager les compétences directionnelles et les connaissances administratives;
-
-c.
-
-être sanctionnée par une attestation des compétences et connaissances acquises.
-
-Art. 3353
-
-Personnel forestier
-(art. 29, al. 4 et 51, al. 2)
-
-1 Les cantons veillent:
-
-a.
-
-à la formation professionnelle des gardes forestiers et gèrent les écoles professionnelles supérieures ad hoc;
-
-b.
-
-à la formation continue du personnel forestier, en collaboration avec les
-organisations compétentes du monde du travail.
-
-2 L’OFEV doit être entendu avant l’édiction ou l’adoption de prescriptions sur la
-
-formation du personnel forestier telle qu’elle est définie aux art. 19, al. 1, 28, al. 2, et
-29, al. 3, de la loi du 13 décembre 2002 sur la formation professionnelle (LFPr)54.
-
-50
-51
-52
-53
-54
-
-14
-
-Nouvelle teneur selon l’annexe 2 ch. 13 de l’O du 21 mai 2008 sur la géoinformation, en
-vigueur depuis le 1er juil. 2008 (RO 2008 2809).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2018
-(RO 2016 3215).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2018
-(RO 2016 3215).
-Nouvelle teneur selon l’annexe ch. II 2 de l’O du 19 nov. 2003 sur la formation
-professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 5047).
-RS 412.10
-
-921.01
-
-Forêts. O
-
-Art. 3455
-
-Sécurité au travail
-(art. 21a et 30)
-
-1 En collaboration avec des organisations spécialisées, les cantons veillent à ce que
-
-des cours destinés à améliorer la sécurité au travail lors des travaux de récolte du
-bois en forêt soient proposés à la main-d’œuvre sans formation forestière.
-2 Les cours reconnus par la Confédération doivent porter sur les bases de la sécurité
-
-au travail, en particulier l’abattage, l’ébranchage, le débitage et le débardage d’arbres
-et de troncs dans les règles et en toute sécurité; ils doivent totaliser au minimum dix
-jours.
-Art. 35
-
-Coordination et documentation
-(art. 29, al. 1)
-
-1 …56
-2 L’OFEV gère un service central de coordination et de documentation pour la for-
-
-mation forestière.
-
-Section 2
-
-…
-
-Art. 36 et 3757
-
-Section 358
-
-Relevés
-
-Art. 37a59
-(art. 33 et 34)
-1 L’OFEV a compétence pour relever les données relatives à la forêt.
-2 En collaboration avec le WSL, il relève:
-
-a.
-
-les données de base relatives aux stations forestières, aux fonctions forestières et à l’état des forêts dans le cadre de l’inventaire forestier national;
-
-b.
-
-les processus d’évolution à long terme dans les réserves forestières naturelles.
-
-3 Le WSL, dans le cadre de sa mission de base, relève les atteintes à l’écosystème
-
-forestier, par le biais de programmes de recherche à long terme.
-55
-56
-57
-58
-59
-
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Abrogé par le ch. I 7.4 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
-Abrogés par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2018 (RO 2016 3215).
-Introduite par l’annexe 2 ch. 13 de l’O du 21 mai 2008 sur la géoinformation, en vigueur
-depuis le 1er juil. 2008 (RO 2008 2809).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-
-15
-
-921.01
-
-Forêts
-
-4 L’OFEV informe les autorités et le public des relevés effectués.
-
-Section 460
-
-Promotion du bois
-
-Art. 37b
-
-Vente et valorisation du bois produit selon les principes du
-développement durable
-(art. 34a)
-
-1 La vente et la valorisation du bois produit selon les principes du développement
-
-durable bénéficient de promotion exclusivement dans les domaines préconcurrentiel
-et interentreprise.
-2 Peuvent être soutenus en particulier les projets innovants de recherche et dévelop-
-
-pement qui, au titre de la gestion durable des forêts, améliorent les données de base,
-les possibilités de vente et de valorisation ou l’efficacité des ressources, ainsi que le
-travail de relations publiques.
-3 Les connaissances et les résultats découlant des activités bénéficiant de soutien
-
-doivent, sur demande, être mis à la disposition de l’OFEV.
-Art. 37c
-
-Utilisation de bois pour les constructions et les installations
-de la Confédération
-(art. 34b)
-
-1 La conception, la planification, la construction et l’exploitation des constructions et
-
-installations de la Confédération doivent tenir compte de l’objectif d’encouragement
-de l’utilisation du bois et de ses produits dérivés.
-2 Pour évaluer le caractère durable du bois et des produits dérivés, il convient de
-
-suivre les directives et recommandations existantes, comme celles de la Conférence
-de coordination des services de la construction et des immeubles des maîtres
-d’ouvrage publics.
-
-60
-
-16
-
-Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-
-921.01
-
-Forêts. O
-
-Chapitre 661
-Aides financières (sans crédits d’investissement) et indemnités
-Section 1
-Dispositions générales62
-(art. 35)
-
-Art. 38
 Les aides financières et les indemnités de la Confédération ne sont allouées que si:
-a.
 
-les mesures correspondent à la planification forestière;
+- a. les mesures correspondent à la planification forestière;
+- b. les mesures sont nécessaires et adéquates;
+- c. les mesures répondent aux exigences techniques, économiques et écologiques;
+- d. les autres conditions prévues par le droit fédéral sont remplies;
+- e. les mesures sont coordonnées avec les intérêts publics relevant d’autres secteurs;
+- f. l’entretien ultérieur est garanti.
 
-b.
+###### Art. 38a[^63] Coûts imputables
 
-les mesures sont nécessaires et adéquates;
+<sup>1</sup> Pour le versement des indemnités visées aux art. 39, al. 1 et 2, et 40, al. 1, let. c, seuls sont imputables les coûts effectifs et directement nécessaires à l’accomplissement adéquat de la tâche qui donne droit à des indemnités. En font partie les coûts de l’étude de projet, de l’acquisition de terrain et de l’exécution des travaux ainsi que du bornage.
 
-c.
+<sup>2</sup> Les taxes et les impôts en particulier ne sont pas imputables ni les coûts qui peuvent être mis à la charge des tiers qui, de manière déterminante, sont bénéficiaires ou responsables de dégâts.
 
-les mesures répondent aux exigences techniques, économiques et écologiques;
+## Section 2 Mesures
 
-d.
+###### Art. 39[^64] Protection contre les catastrophes naturelles (art. 36)
 
-les autres conditions prévues par le droit fédéral sont remplies;
+<sup>1</sup>
 
-e.
+Les indemnités pour les mesures et l’établissement des documents de base sur les dangers sont en règle générale allouées sous forme globale. Le montant des indemnités globales est négocié entre l’office et le canton concerné et est fonction:
 
-les mesures sont coordonnées avec les intérêts publics relevant d’autres secteurs;
+- a. des dangers potentiels et des risques de dommages;
+- b. de l’ampleur et de la qualité des mesures ainsi que de leur planification.
 
-f.
+<sup>2</sup>
 
-l’entretien ultérieur est garanti.
+Les indemnités peuvent être allouées au cas par cas lorsque les mesures:
 
-Art. 38a63
+- a. présentent une dimension intercantonale;
+- b. touchent des zones protégées ou des objets inscrits dans des inventaires fédéraux;
+- c. requièrent dans une mesure particulière une évaluation complexe ou spécifique par des experts en raison des variantes possibles ou pour d’autres motifs; ou
+- d. n’étaient pas prévisibles.
 
-Coûts imputables
+<sup>3</sup>
 
-1 Pour le versement des indemnités visées aux art. 39, al. 1 et 2, et 40, al. 1, let. c,
+La contribution au financement des mesures visées à l’al. 2 est comprise entre 35 et 45 % des coûts et est fonction:
 
-seuls sont imputables les coûts effectifs et directement nécessaires à l’accomplissement adéquat de la tâche qui donne droit à des indemnités. En font partie les coûts
-de l’étude de projet, de l’acquisition de terrain et de l’exécution des travaux ainsi que
-du bornage.
-2 Les taxes et les impôts en particulier ne sont pas imputables ni les coûts qui peu-
+- a. des dangers potentiels et des risques de dommages;
+- b. du degré de prise en compte effective des risques;
+- c. de l’ampleur et de la qualité des mesures ainsi que de leur planification.
 
-vent être mis à la charge des tiers qui, de manière déterminante, sont bénéficiaires ou
-responsables de dégâts.
+<sup>4</sup> Si un canton assume des charges considérables en raison de mesures de protection extraordinaires, notamment à la suite de dommages dus à des intempéries, la contribution visée à l’al. 3 pourra être exceptionnellement relevée à 65 % au plus du coût des mesures.
 
-61
+<sup>5</sup>
 
-62
+Aucune indemnité n’est allouée pour:
 
-63
+- a.[^65]
+  des mesures visant à protéger des bâtiments et des installations qui ont été construits:
+  - 1. dans des zones alors déjà définies comme dangereuses ou réputées dangereuses, et
+  - 2. sans être alors liés impérativement à cet emplacement;
+- b. des mesures visant à protéger des bâtiments et des installations touristiques telles que téléphériques, remontées mécaniques, pistes de ski ou sentiers pédestres qui se trouvent en dehors des zones habitées.
 
-Nouvelle teneur selon le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le
-domaine de l’environnement, liées en particulier aux conventions-programmes à conclure
-pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
-Introduit par le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de
-l’environnement, liées en particulier aux conventions-programmes à conclure pour la
-période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
+###### Art. 40 Forêts protectrices (art. 37)
 
-17
+<sup>1</sup>
 
-921.01
+Le montant des indemnités globales en faveur des mesures nécessaires afin que les forêts protectrices puissent remplir leur fonction dépend:
 
-Forêts
+- a. des dangers potentiels et des risques de dommages;
+- b. du nombre d’hectares de forêt protectrice à entretenir;
+- c. de l’ampleur et de la planification de l’infrastructure nécessaire à l’entretien des forêts protectrices;
+- d. de la qualité de la fourniture des prestations.
 
-Section 2
+<sup>2</sup> Le montant est négocié entre l’OFEV et le canton concerné.
 
-Mesures
+<sup>3</sup> Les indemnités allouées par voie de décision aux projets lancés à la suite d’événements naturels extraordinaires se montent à 40 % des frais au plus et sont régies par l’al. 1, let. a, c et d.[^66]
 
-Art. 3964
+###### Art. 40a[^67] Mesures contre les dégâts aux forêts hors forêts protectrices (art. 37a)
 
-Protection contre les catastrophes naturelles
-(art. 36)
+<sup>1</sup>
 
-1 Les indemnités pour les mesures et l’établissement des documents de base sur les
+Le montant des indemnités globales en faveur de mesures de prévention et de réparation des dégâts aux forêts hors forêts protectrices est fonction des éléments suivants:
 
-dangers sont en règle générale allouées sous forme globale. Le montant des indemnités globales est négocié entre l’office et le canton concerné et est fonction:
-a.
+- a. la mise en danger des fonctions de la forêt;
+- b. le nombre d’hectares qui font l’objet de mesures;
+- c. la qualité des prestations fournies.
 
-des dangers potentiels et des risques de dommages;
+<sup>2</sup> Le montant est négocié entre l’OFEV et le canton concerné.
 
-b.
+<sup>3</sup> Les indemnités peuvent être allouées au cas par cas, lorsque les mesures n’étaient pas prévisibles et qu’elles sont en outre particulièrement coûteuses. La contribution se monte à 40 % des frais au plus et est régie par l’al. 1, let. a et c.
 
-de l’ampleur et de la qualité des mesures ainsi que de leur planification.
+###### Art. 40b[^68] Indemnisation des frais (art. 37b)
 
-2 Les indemnités peuvent être allouées au cas par cas lorsque les mesures:
+<sup>1</sup> Une indemnisation peut être versée dans des cas de rigueur lorsque des particuliers sont très durement touchés et qu’il n’est raisonnablement pas possible d’exiger d’eux qu’ils supportent seuls les frais des dégâts.
 
-a.
+<sup>2</sup> Les demandes d’indemnisation dûment fondées sont présentées au service cantonal compétent une fois les dégâts constatés, mais au plus tard un an après la réalisation des mesures.
 
-présentent une dimension intercantonale;
+<sup>3</sup> Il n’est pas alloué d’indemnisation pour des pertes de rendement ou des dommages immatériels.
 
-b.
+<sup>4</sup> La Confédération rembourse aux cantons entre 35 et 50 % des dépenses générées par l’indemnisation, dans le cadre des indemnités globales visées à l’art. 40*a*.
 
-touchent des zones protégées ou des objets inscrits dans des inventaires fédéraux;
+###### Art. 41 Diversité biologique de la forêt (art. 38, al. 1)[^69]
 
-c.
+<sup>1</sup>
 
-requièrent dans une mesure particulière une évaluation complexe ou spécifique par des experts en raison des variantes possibles ou pour d’autres motifs; ou
+Le montant des aides financières globales aux mesures destinées au maintien et à l’amélioration de la diversité biologique de la forêt est fonction:
 
-d.
+- a. du nombre d’hectares de réserves forestières à délimiter et à entretenir;
+- b.[^70] …
+- c. du nombre d’hectares de biotopes à entretenir, notamment des lisières de forêt qui servent à la mise en réseau;
+- d. de l’ampleur et de la qualité des mesures destinées à valoriser les espèces animales et végétales qui doivent être préservées en priorité au nom de la diversité biologique;
+- e.[^71] du nombre d’hectares de surfaces à délimiter en dehors des réserves forestières ayant une forte proportion de vieux arbres et de bois mort, ou ayant suffisamment d’arbres possédant des propriétés particulièrement précieuses pour la diversité biologique de la forêt (arbres-habitats);
+- f. du nombre d’hectares des formes de culture à entretenir dans le cadre de la gestion forestière, telles que les pâturages boisés, les taillis sous futaie et les taillis simples ainsi que les selves;
+- g. de la qualité de la fourniture des prestations.
 
-n’étaient pas prévisibles.
+<sup>2</sup> Le montant est négocié entre l’OFEV et le canton concerné.
 
-3 La contribution au financement des mesures visées à l’al. 2 est comprise entre 35 et
+<sup>3</sup> Les aides financières ne peuvent être octroyées que si la protection des surfaces écologiques, visées à l’al. 1, let. a, et c à f, est garantie par contrat ou de toute autre manière appropriée.
 
-45 % des coûts et est fonction:
-a.
+<sup>4</sup> …[^72]
 
-des dangers potentiels et des risques de dommages;
+###### Art. 42[^73]
 
-b.
+###### Art. 43 Gestion des forêts (art. 38a)
 
-du degré de prise en compte effective des risques;
+<sup>1</sup>
 
-c.
+Le montant des aides financières globales aux mesures destinées à améliorer la rentabilité de la gestion des forêts est fonction:
 
-de l’ampleur et de la qualité des mesures ainsi que de leur planification.
+- a.[^74] pour les bases de planification des cantons: de la surface des forêts du canton et de la surface des forêts prise en compte dans la planification ou dans une analyse des effets;
+- b.[^75] pour les mesures d’amélioration des conditions de gestion des exploitations forestières: de l’ampleur et de la qualité des mesures d’optimisation planifiées et mises en œuvre par le canton;
+- c. de la quantité de bois que le marché ne peut momentanément pas absorber, lorsqu’il faut entreposer du bois en cas de surproduction exceptionnelle;
+- d. de la qualité de la fourniture des prestations;
+- e.[^76] pour l’encouragement à la formation des ouvriers forestiers: du nombre de jours de cours suivis reconnus par la Confédération;
+- f.[^77] pour la formation pratique des spécialistes forestiers issus des hautes écoles: du nombre de jours de formation accomplis;
+- g.[^78] pour les soins aux jeunes peuplements: du nombre d’hectares de jeunes peuplements à entretenir;
+- h.[^79] pour l’adaptation ciblée de peuplements forestiers aux changements climatiques: du nombre d’hectares bénéficiant de mesures;
+- i.[^80] pour la production de plants et de semences forestières: de l’infrastructure et de l’équipement des sécheries, ainsi que du nombre des essences importantes pour la diversité génétique dans les plantations d’arbres semenciers;
+- j.[^81] pour l’adaptation ou la remise en état d’équipements de desserte: du nombre d’hectares de la forêt desservie.
 
-4 Si un canton assume des charges considérables en raison de mesures de protection
+<sup>2</sup> Le montant est négocié entre l’OFEV et le canton concerné.
 
-extraordinaires, notamment à la suite de dommages dus à des intempéries, la contribution visée à l’al. 3 pourra être exceptionnellement relevée à 65 % au plus du coût
-des mesures.
-5 Aucune indemnité n’est allouée pour:
+<sup>3</sup>
 
-a.65 des mesures visant à protéger des bâtiments et des installations qui ont été
-construits:
-1. dans des zones alors déjà définies comme dangereuses ou réputées dangereuses, et
-2. sans être alors liés impérativement à cet emplacement;
+Des aides financières globales destinées à améliorer les conditions de gestion des exploitations forestières ne peuvent être octroyées:
 
-64
+- a. qu’en présence d’une coopération ou d’une fusion des entreprises concernées s’inscrivant dans la durée;
+- b. que si une quantité de bois économiquement importante est utilisée ou commercialisée en commun;
+- c. que s’il existe une comptabilité commerciale.
 
-65
+<sup>4</sup> Les aides financières globales pour les soins aux jeunes peuplements et pour l’adaptation ciblée de peuplements forestiers aux changements climatiques ne sont allouées que si les mesures tiennent compte de la sylviculture proche de la nature.[^82]
 
-18
+<sup>5</sup> Les aides financières globales destinées à acquérir des plants et semences d’essences forestières ne sont allouées que s’il a été établi un projet de construction ou un concept d’exploitation approuvé par le canton avec devis et garantie de financement.[^83]
 
-Nouvelle teneur selon le ch. I 3 de l’O du 2 fév. 2011 (Développement des conventionsprogrammes dans le domaine de l’environnement), en vigueur depuis le 1er mars 2011
-(RO 2011 649).
-Nouvelle teneur selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le
-domaine de l’environnement, liées en particulier aux conventions-programmes à conclure
-pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
+###### Art. 44 Encouragement de la formation professionnelle (art. 39)
 
-921.01
+<sup>1</sup> …[^84]
 
-Forêts. O
+<sup>2</sup> Comme compensation des frais spécifiques à la formation pratique du personnel forestier sur le terrain, la Confédération alloue au cas par cas des aides financières sous la forme d’un forfait s’élevant à 10 % des coûts de formation des écoles et des cours pour gardes forestiers.
 
-b.
+<sup>3</sup> La Confédération alloue au cas par cas des aides financières allant jusqu’à 50 % des coûts reconnus pour la création du matériel didactique destiné au personnel forestier.
 
-des mesures visant à protéger des bâtiments et des installations touristiques
-telles que téléphériques, remontées mécaniques, pistes de ski ou sentiers
-pédestres qui se trouvent en dehors des zones habitées.
+<sup>4</sup> …[^85]
 
-Art. 40
+###### Art. 45 Recherche et développement (art. 31)
 
-Forêts protectrices
-(art. 37)
+<sup>1</sup> La Confédération peut allouer au cas par cas des aides financières de 50 % au plus des coûts de projets de recherche et développement dont elle n’est pas elle-même le mandant.
 
-1 Le montant des indemnités globales en faveur des mesures nécessaires afin que les
+<sup>2</sup> Elle peut allouer au cas par cas des aides financières à des organisations encourageant et coordonnant la recherche et développement, jusqu’à concurrence du montant engagé par les tiers, pour autant qu’un droit de codécision convenable lui soit accordé dans ces organisations.
 
-forêts protectrices puissent remplir leur fonction dépend:
-a.
+## Section 3 Procédure pour l’octroi d’indemnités ou d’aides financières globales
 
-des dangers potentiels et des risques de dommages;
+###### Art. 46 Demande
 
-b.
+<sup>1</sup> Le canton présente la demande d’indemnités ou d’aides financières globales à l’OFEV.
 
-du nombre d’hectares de forêt protectrice à entretenir;
+<sup>2</sup>
 
-c.
+La demande contient les informations relatives:
 
-de l’ampleur et de la planification de l’infrastructure nécessaire à l’entretien
-des forêts protectrices;
+- a. aux objectifs à atteindre;
+- b. aux mesures probablement nécessaires pour atteindre les objectifs et à leur réalisation;
+- c. à l’efficacité des mesures.
 
-d.
+<sup>3</sup> Pour les mesures dont les effets dépassent les frontières cantonales, le canton assure la coordination des demandes avec les autres cantons concernés.
 
-de la qualité de la fourniture des prestations.
+###### Art. 47 Convention-programme
 
-2 Le montant est négocié entre l’OFEV et le canton concerné.
-3 Les indemnités allouées par voie de décision aux projets lancés à la suite d’événe-
+<sup>1</sup> L’OFEV conclut la convention-programme avec l’autorité cantonale compétente.
 
-ments naturels extraordinaires se montent à 40 % des frais au plus et sont régies par
-l’al. 1, let. a, c et d.66
-Art. 40a67
+<sup>2</sup>
 
-Mesures contre les dégâts aux forêts hors forêts protectrices
-(art. 37a)
+La convention-programme a notamment pour objets:
 
-1 Le montant des indemnités globales en faveur de mesures de prévention et de
+- a. les objectifs stratégiques à atteindre en commun;
+- b. la prestation du canton;
+- c. la contribution fournie par la Confédération;
+- d. le controlling.
 
-réparation des dégâts aux forêts hors forêts protectrices est fonction des éléments
-suivants:
-a.
+<sup>3</sup> La durée de la convention-programme est de quatre ans au plus.
 
-la mise en danger des fonctions de la forêt;
+<sup>4</sup> L’OFEV édicte des directives sur la procédure à suivre dans le cadre des conventions-programmes et sur les informations et documents relatifs aux objets de celles-ci.
 
-b.
-
-le nombre d’hectares qui font l’objet de mesures;
-
-c.
-
-la qualité des prestations fournies.
-
-2 Le montant est négocié entre l’OFEV et le canton concerné.
-3 Les indemnités peuvent être allouées au cas par cas, lorsque les mesures n’étaient
-
-pas prévisibles et qu’elles sont en outre particulièrement coûteuses. La contribution
-se monte à 40 % des frais au plus et est régie par l’al. 1, let. a et c.
-
-66
-67
-
-Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-
-19
-
-921.01
-
-Forêts
-
-Art. 40b68
-
-Indemnisation des frais
-(art. 37b)
-
-1 Une indemnisation peut être versée dans des cas de rigueur lorsque des particuliers
-
-sont très durement touchés et qu’il n’est raisonnablement pas possible d’exiger d’eux
-qu’ils supportent seuls les frais des dégâts.
-2 Les demandes d’indemnisation dûment fondées sont présentées au service cantonal
-
-compétent une fois les dégâts constatés, mais au plus tard un an après la réalisation
-des mesures.
-3 Il n’est pas alloué d’indemnisation pour des pertes de rendement ou des dommages
-immatériels.
-4 La Confédération rembourse aux cantons entre 35 et 50 % des dépenses générées
-
-par l’indemnisation, dans le cadre des indemnités globales visées à l’art. 40a.
-Art. 41
-
-Diversité biologique de la forêt
-(art. 38, al. 1)69
-
-1 Le montant des aides financières globales aux mesures destinées au maintien et à
-l’amélioration de la diversité biologique de la forêt est fonction:
-
-a.
-
-du nombre d’hectares de réserves forestières à délimiter et à entretenir;
-
-b.70
-
-…
-
-c.
-
-du nombre d’hectares de biotopes à entretenir, notamment des lisières de
-forêt qui servent à la mise en réseau;
-
-d.
-
-de l’ampleur et de la qualité des mesures destinées à valoriser les espèces
-animales et végétales qui doivent être préservées en priorité au nom de la
-diversité biologique;
-
-e.71 du nombre d’hectares de surfaces à délimiter en dehors des réserves forestières ayant une forte proportion de vieux arbres et de bois mort, ou ayant
-suffisamment d’arbres possédant des propriétés particulièrement précieuses
-pour la diversité biologique de la forêt (arbres-habitats);
-f.
-
-du nombre d’hectares des formes de culture à entretenir dans le cadre de la
-gestion forestière, telles que les pâturages boisés, les taillis sous futaie et les
-taillis simples ainsi que les selves;
-
-g.
-
-de la qualité de la fourniture des prestations.
-
-2 Le montant est négocié entre l’OFEV et le canton concerné.
-
-68
-69
-70
-71
-
-20
-
-Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Abrogée par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2017 (RO 2016 3215).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-
-921.01
-
-Forêts. O
-
-3 Les aides financières ne peuvent être octroyées que si la protection des surfaces
-
-écologiques, visées à l’al. 1, let. a, et c à f, est garantie par contrat ou de toute autre
-manière appropriée.
-4 …72
-
-Art. 4273
-Art. 43
-
-Gestion des forêts
-(art. 38a)
-
-1 Le montant des aides financières globales aux mesures destinées à améliorer la
-
-rentabilité de la gestion des forêts est fonction:
-a.74 pour les bases de planification des cantons: de la surface des forêts du canton
-et de la surface des forêts prise en compte dans la planification ou dans une
-analyse des effets;
-b.75 pour les mesures d’amélioration des conditions de gestion des exploitations
-forestières: de l’ampleur et de la qualité des mesures d’optimisation planifiées et mises en œuvre par le canton;
-c.
-
-de la quantité de bois que le marché ne peut momentanément pas absorber,
-lorsqu’il faut entreposer du bois en cas de surproduction exceptionnelle;
-
-d.
-
-de la qualité de la fourniture des prestations;
-
-e.76 pour l’encouragement à la formation des ouvriers forestiers: du nombre de
-jours de cours suivis reconnus par la Confédération;
-f.77 pour la formation pratique des spécialistes forestiers issus des hautes écoles:
-du nombre de jours de formation accomplis;
-g.78 pour les soins aux jeunes peuplements: du nombre d’hectares de jeunes peuplements à entretenir;
-h.79 pour l’adaptation ciblée de peuplements forestiers aux changements climatiques: du nombre d’hectares bénéficiant de mesures;
-
-72
-73
-74
-75
-
-76
-77
-78
-79
-
-Abrogé par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2017 (RO 2016 3215).
-Abrogé par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2017 (RO 2016 3215).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Nouvelle teneur selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le
-domaine de l’environnement, liées en particulier aux conventions-programmes à conclure
-pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
-Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-
-21
-
-921.01
-
-Forêts
-
-i.80 pour la production de plants et de semences forestières: de l’infrastructure et
-de l’équipement des sécheries, ainsi que du nombre des essences importantes
-pour la diversité génétique dans les plantations d’arbres semenciers;
-j.81 pour l’adaptation ou la remise en état d’équipements de desserte: du nombre
-d’hectares de la forêt desservie.
-2 Le montant est négocié entre l’OFEV et le canton concerné.
-3 Des aides financières globales destinées à améliorer les conditions de gestion des
-
-exploitations forestières ne peuvent être octroyées:
-a.
-
-qu’en présence d’une coopération ou d’une fusion des entreprises concernées
-s’inscrivant dans la durée;
-
-b.
-
-que si une quantité de bois économiquement importante est utilisée ou commercialisée en commun;
-
-c.
-
-que s’il existe une comptabilité commerciale.
-
-4 Les
-
-aides financières globales pour les soins aux jeunes peuplements et pour
-l’adaptation ciblée de peuplements forestiers aux changements climatiques ne sont
-allouées que si les mesures tiennent compte de la sylviculture proche de la nature.82
-
-5 Les
-
-aides financières globales destinées à acquérir des plants et semences
-d’essences forestières ne sont allouées que s’il a été établi un projet de construction
-ou un concept d’exploitation approuvé par le canton avec devis et garantie de financement.83
-
-Art. 44
-
-Encouragement de la formation professionnelle
-(art. 39)
-
-1 …84
-2 Comme compensation des frais spécifiques à la formation pratique du personnel
-
-forestier sur le terrain, la Confédération alloue au cas par cas des aides financières
-sous la forme d’un forfait s’élevant à 10 % des coûts de formation des écoles et des
-cours pour gardes forestiers.
-3 La Confédération alloue au cas par cas des aides financières allant jusqu’à 50 %
-
-des coûts reconnus pour la création du matériel didactique destiné au personnel
-forestier.
-4 …85
-
-80
-81
-82
-83
-84
-85
-
-22
-
-Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3215).
-Abrogé par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2017 (RO 2016 3215).
-Abrogé par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2017 (RO 2016 3215).
-
-921.01
-
-Forêts. O
-
-Art. 45
-
-Recherche et développement
-(art. 31)
-
-1 La Confédération peut allouer au cas par cas des aides financières de 50 % au plus
-
-des coûts de projets de recherche et développement dont elle n’est pas elle-même le
-mandant.
-2 Elle peut allouer au cas par cas des aides financières à des organisations encoura-
-
-geant et coordonnant la recherche et développement, jusqu’à concurrence du montant
-engagé par les tiers, pour autant qu’un droit de codécision convenable lui soit accordé dans ces organisations.
-
-Section 3
-Procédure pour l’octroi d’indemnités ou d’aides financières globales
-Art. 46
-
-Demande
-
-1 Le canton présente la demande d’indemnités ou d’aides financières globales à
-
-l’OFEV.
-2 La demande contient les informations relatives:
-
-a.
-
-aux objectifs à atteindre;
-
-b.
-
-aux mesures probablement nécessaires pour atteindre les objectifs et à leur
-réalisation;
-
-c.
-
-à l’efficacité des mesures.
-
-3 Pour les mesures dont les effets dépassent les frontières cantonales, le canton assure
-
-la coordination des demandes avec les autres cantons concernés.
-Art. 47
-
-Convention-programme
-
-1 L’OFEV conclut la convention-programme avec l’autorité cantonale compétente.
-2 La convention-programme a notamment pour objets:
-
-a.
-
-les objectifs stratégiques à atteindre en commun;
-
-b.
-
-la prestation du canton;
-
-c.
-
-la contribution fournie par la Confédération;
-
-d.
-
-le controlling.
-
-3 La durée de la convention-programme est de quatre ans au plus.
-4 L’OFEV édicte des directives sur la procédure à suivre dans le cadre des conven-
-
-tions-programmes et sur les informations et documents relatifs aux objets de cellesci.
-Art. 48
-
-Versement
+###### Art. 48 Versement
 
 Les indemnités et aides financières globales sont versées par paiements échelonnés.
-23
 
-921.01
+###### Art. 49 Compte rendu et contrôle
 
-Forêts
+<sup>1</sup> Le canton rend compte chaque année à l’OFEV de l’utilisation des subventions globales.
 
-Art. 49
+<sup>2</sup>
 
-Compte rendu et contrôle
+L’OFEV contrôle par sondages:
 
-1 Le canton rend compte chaque année à l’OFEV de l’utilisation des subventions
+- a. l’exécution de certaines mesures en fonction des objectifs;
+- b. l’utilisation des subventions versées.
 
-globales.
-2 L’OFEV contrôle par sondages:
+###### Art. 50 Exécutionimparfaite et désaffectation
 
-a.
+<sup>1</sup>
 
-l’exécution de certaines mesures en fonction des objectifs;
+L’OFEV retient tout ou partie des paiements échelonnés, pendant la durée du programme, si le canton:
 
-b.
+- a. ne s’acquitte pas de son devoir de compte rendu (art. 49, al.1);
+- b. entrave considérablement et par sa propre faute l’exécution de sa prestation.
 
-l’utilisation des subventions versées.
+<sup>2</sup> Si, après la durée du programme, il s’avère que la prestation a été fournie de manière imparfaite, l’OFEV en exige l’exécution correcte par le canton; il lui fixe un délai raisonnable à cet effet.
 
-Art. 50
+<sup>3</sup> Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides financières sont affectées à un autre but, l’OFEV peut exiger du canton qu’il renonce à cette désaffectation ou l’annule, dans un délai raisonnable.
 
-Exécution imparfaite et désaffectation
+<sup>4</sup> Si le canton n’exécute pas correctement la prestation malgré l’injonction de l’OFEV ou s’il ne renonce pas à la désaffectation ou ne l’annule pas, la restitution est régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)[^86].
 
-1 L’OFEV retient tout ou partie des paiements échelonnés, pendant la durée du
+## Section 4 Procédure pour l’octroi d’indemnités ou d’aides financières au cas par cas
 
-programme, si le canton:
-a.
+###### Art. 51 Demandes
 
-ne s’acquitte pas de son devoir de compte rendu (art. 49, al.1);
+<sup>1</sup> Les demandes d’indemnités ou d’aides financières allouées au cas par cas sans participation du canton sont à adresser à l’OFEV, toutes les autres demandes au canton.
 
-b.
+<sup>2</sup> Le canton examine les dossiers qui lui ont été présentés et les transmet à l’OFEV avec sa proposition dûment motivée, les autorisations cantonales déjà délivrées et la décision cantonale de subventionnement.
 
-entrave considérablement et par sa propre faute l’exécution de sa prestation.
+<sup>3</sup> L’OFEV édicte des directives sur les informations et les documents relatifs à la demande.
 
-2 Si, après la durée du programme, il s’avère que la prestation a été fournie de ma-
+###### Art. 52 Octroi et versement des subventions
 
-nière imparfaite, l’OFEV en exige l’exécution correcte par le canton; il lui fixe un
-délai raisonnable à cet effet.
-3 Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides
+<sup>1</sup> L’OFEV fixe le montant des indemnités ou des aides financières par voie de décision ou conclut un contrat à cet effet avec le bénéficiaire.
 
-financières sont affectées à un autre but, l’OFEV peut exiger du canton qu’il renonce
-à cette désaffectation ou l’annule, dans un délai raisonnable.
-4 Si
+<sup>2</sup> L’OFEV verse les subventions en fonction de l’avancement des mesures.
 
-le canton n’exécute pas correctement la prestation malgré l’injonction de
-l’OFEV ou s’il ne renonce pas à la désaffectation ou ne l’annule pas, la restitution est
-régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)86.
+###### Art. 53 Exécution imparfaite et désaffectation
 
-Section 4
-Procédure pour l’octroi d’indemnités ou d’aides financières
-au cas par cas
-Art. 51
+<sup>1</sup> Si, en dépit d’une mise en demeure, le bénéficiaire d’une indemnité ou d’une aide financière octroyée n’exécute pas la mesure ou l’exécute de manière imparfaite, l’indemnité ou l’aide financière n’est pas versée ou est réduite.
 
-Demandes
+<sup>2</sup> Si des indemnités ou aides financières ont été versées et que le bénéficiaire, en dépit d’une mise en demeure, n’exécute pas pas la mesure ou l’exécute de manière imparfaite, la restitution est régie par l’art. 28 LSu[^87].
 
-1 Les demandes d’indemnités ou d’aides financières allouées au cas par cas sans
+<sup>3</sup> Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides financières sont affectées à un autre but, l’OFEV peut exiger du canton qu’il renonce à cette désaffectation ou l’annule, dans un délai raisonnable.
 
-participation du canton sont à adresser à l’OFEV, toutes les autres demandes au
-canton.
-2 Le canton examine les dossiers qui lui ont été présentés et les transmet à l’OFEV
+<sup>4</sup> Si le canton ne renonce pas à la désaffectation ou ne n’annule pas, la restitution est régie par l’art. 29 LSu.
 
-avec sa proposition dûment motivée, les autorisations cantonales déjà délivrées et la
-décision cantonale de subventionnement.
-3 L’OFEV édicte des directives sur les informations et les documents relatifs à la
-
-demande.
-
-86
-
-24
-
-RS 616.1
-
-921.01
-
-Forêts. O
-
-Art. 52
-
-Octroi et versement des subventions
-
-1 L’OFEV fixe le montant des indemnités ou des aides financières par voie de déci-
-
-sion ou conclut un contrat à cet effet avec le bénéficiaire.
-2 L’OFEV verse les subventions en fonction de l’avancement des mesures.
-
-Art. 53
-
-Exécution imparfaite et désaffectation
-
-1 Si, en dépit d’une mise en demeure, le bénéficiaire d’une indemnité ou d’une aide
-
-financière octroyée n’exécute pas la mesure ou l’exécute de manière imparfaite,
-l’indemnité ou l’aide financière n’est pas versée ou est réduite.
-2 Si des indemnités ou aides financières ont été versées et que le bénéficiaire, en
-
-dépit d’une mise en demeure, n’exécute pas pas la mesure ou l’exécute de manière
-imparfaite, la restitution est régie par l’art. 28 LSu87.
-3 Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides
-
-financières sont affectées à un autre but, l’OFEV peut exiger du canton qu’il renonce
-à cette désaffectation ou l’annule, dans un délai raisonnable.
-4 Si le canton ne renonce pas à la désaffectation ou ne n’annule pas, la restitution est
-
-régie par l’art. 29 LSu.
-Art. 54
-
-Compte rendu et contrôle
+###### Art. 54 Compte rendu et contrôle
 
 En matière de compte rendu et de contrôle l’art. 49 s’applique par analogie.
-Art. 55 à 59
+
+###### Art. 55 à 59
+
 Abrogés
 
-Chapitre 7
+# Chapitre 7 Crédits d’investissement
 
-Crédits d’investissement
+###### Art. 60 Conditions
 
-Art. 60
+<sup>1</sup>
 
-Conditions
+Des crédits d’investissement seront alloués si:
 
-1 Des crédits d’investissement seront alloués si:
+- a. l’investissement est nécessaire et approprié pour la protection contre les catastrophes naturelles ou pour l’entretien et l’exploitation des forêts; et
+- b. la situation financière des requérants l’exige.
 
-a.
+<sup>2</sup> La charge totale qui en résulte doit être supportable pour les requérants.
 
-l’investissement est nécessaire et approprié pour la protection contre les
-catastrophes naturelles ou pour l’entretien et l’exploitation des forêts; et
+<sup>3</sup> Les requérants doivent épuiser leurs propres moyens financiers et faire valoir leurs droits aux prestations de tiers.
 
-b.
+<sup>4</sup> Les crédits d’investissement ne doivent pas être cumulés avec des crédits alloués en vertu de la loi fédérale du 23 mars 1962 sur les crédits d’investissement dans l’agriculture et l’aide aux exploitations paysannes[^88] ou de la loi fédérale du 28 juin 1974 sur l’aide en matière d’investissements dans les régions de montagne[^89].
 
-la situation financière des requérants l’exige.
+<sup>5</sup> Les cantons ne reçoivent aucun crédit pour leurs propres investissements.
 
-2 La charge totale qui en résulte doit être supportable pour les requérants.
-3 Les requérants doivent épuiser leurs propres moyens financiers et faire valoir leurs
+<sup>6</sup> …[^90]
 
-droits aux prestations de tiers.
-4 Les crédits d’investissement ne doivent pas être cumulés avec des crédits alloués en
+###### Art. 61 Crédits fédéraux
 
-vertu de la loi fédérale du 23 mars 1962 sur les crédits d’investissement dans l’agri-
+<sup>1</sup> L’OFEV accorde des prêts globaux aux cantons pour le versement de crédits d’investissement. Ces prêts sont sans intérêt et limités à 20 ans.
 
-87
+<sup>2</sup> Le canton communique chaque année à l’OFEV ses besoins probables pour les prêts de l’année suivante.
 
-RS 616.1
+<sup>3</sup> La répartition des fonds s’effectue sur la base des besoins.[^91]
 
-25
+###### Art. 62 Demandes (art. 40, al. 3)
 
-921.01
+<sup>1</sup> Les demandes de crédits d’investissement seront présentées au canton.
 
-Forêts
+<sup>2</sup>
 
-culture et l’aide aux exploitations paysannes88 ou de la loi fédérale du 28 juin 1974
-sur l’aide en matière d’investissements dans les régions de montagne89.
-5 Les cantons ne reçoivent aucun crédit pour leurs propres investissements.
-6 …90
+On joindra à la demande:
 
-Art. 61
+- a. la planification générale de l’entreprise;
+- b. le compte d’exploitation;
+- c. la présentation de la situation financière des requérants.
 
-Crédits fédéraux
+<sup>3</sup> Les entreprises qui entretiennent et exploitent des forêts à titre professionnel et en qualité de mandataires joignent à leur demande le bilan et le compte de pertes et profits des deux dernières années.
 
-1 L’OFEV
+###### Art. 63 Montant des crédits et intérêts (art. 40, al. 1)
 
-accorde des prêts globaux aux cantons pour le versement de crédits
-d’investissement. Ces prêts sont sans intérêt et limités à 20 ans.
+<sup>1</sup>
 
-2 Le canton communique chaque année à l’OFEV ses besoins probables pour les
+Les crédits d’investissement sont alloués:
 
-prêts de l’année suivante.
-3 La répartition des fonds s’effectue sur la base des besoins.91
+- a. comme crédits de construction, jusqu’à 80 % des frais de construction;
+- b.[^92] pour financer le solde des frais des mesures prévues aux art. 39, 40 et 43;
+- c. pour l’achat de véhicules, de machines et d’outillages forestiers, jusqu’à 80 % des frais;
+- d. pour la construction d’installations destinées à l’exploitation forestière, jusqu’à 80 % des frais.
 
-Art. 62
+<sup>2</sup> Les crédits d’investissement sont en général alloués sans intérêt. Si la charge totale grevant les requérants le permet, un taux d’intérêt convenable sera exigé.
 
-Demandes
-(art. 40, al. 3)
+<sup>3</sup> Il ne sera pas accordé de prêt inférieur à 1000 francs.
 
-1 Les demandes de crédits d’investissement seront présentées au canton.
-2 On joindra à la demande:
+###### Art. 64 Durée, remboursement et restitution (art. 40)
 
-a.
+<sup>1</sup> Les crédits d’investissement sont alloués pour une durée maximale de 20 ans.
 
-la planification générale de l’entreprise;
+<sup>2</sup> Les annuités pour le remboursement sont fixées selon le genre de mesures et en tenant compte des possibilités économiques des bénéficiaires du crédit.
 
-b.
+<sup>3</sup>
 
-le compte d’exploitation;
+Le remboursement commence:
 
-c.
+- a. un an après la fin du projet, pour les investissements selon l’art. 63, al. 1, let. a et b, mais au plus tard cinq ans après le versement de la première tranche de crédit;
+- b. pour les autres investissements, l’année civile qui suit celle du versement.
 
-la présentation de la situation financière des requérants.
+<sup>4</sup> Les bénéficiaires peuvent en tout temps et sans résiliation préalable rembourser tout ou partie du prêt.
 
-3 Les entreprises qui entretiennent et exploitent des forêts à titre professionnel et en
+<sup>5</sup> …[^93]
 
-qualité de mandataires joignent à leur demande le bilan et le compte de pertes et profits des deux dernières années.
-Art. 63
+<sup>6</sup> Les annuités et crédits pour le remboursement, échus et non payés, sont frappés d’un intérêt de 5 %.
 
-Montant des crédits et intérêts
-(art. 40, al. 1)
+# Chapitre 8 Dispositions finales
 
-1 Les crédits d’investissement sont alloués:
+## Section 1 Exécution
 
-a.
+###### Art. 65 Exécution par la Confédération (art. 49)
 
-comme crédits de construction, jusqu’à 80 % des frais de construction;
+<sup>1</sup> Le DETEC est habilité à régler lui-même les affaires ressortissant de l’exécution de la LFo.
 
-b.92 pour financer le solde des frais des mesures prévues aux art. 39, 40 et 43;
-88
-89
+<sup>2</sup> Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’OFEV et des cantons est régie par l’art. 49, al. 2, LFo; les dispositions légales sur l’obligation de garder le secret sont réservées.[^94]
 
-90
+###### Art. 66 Exécution par les cantons (art. 50)
 
-91
+<sup>1</sup> Les cantons édictent les dispositions d’exécution de la LFo et de la présente ordonnance dans les cinq ans suivant l’entrée en vigueur de la loi.
 
-92
+<sup>2</sup> Ils communiquent à l’OFEV les prononcés et décisions de défrichement.[^95]
 
-26
+###### Art. 66a[^96] Géoinformation
 
-[RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52 857
-appendice ch. 27, 1992 288 annexe ch. 47 2104. RO 1998 3033 annexe let. f]
-[RO 1975 392, 1980 1798, 1985 387, 1991 857 appendice ch. 24, 1992 288 annexe ch. 43.
-RO 1997 2995 art. 25]. Voir actuellement la LF du 6 oct. 2006 sur la politique régionale
-(RS 901.0).
-Abrogé par le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et
-de la répartition des tâches entre la Confédération et les cantons, avec effet au
-1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^97].
 
-921.01
+## Section 2 Abrogation et modification du droit en vigueur
 
-Forêts. O
-
-c.
-
-pour l’achat de véhicules, de machines et d’outillages forestiers, jusqu’à
-80 % des frais;
-
-d.
-
-pour la construction d’installations destinées à l’exploitation forestière, jusqu’à 80 % des frais.
-
-2 Les crédits d’investissement sont en général alloués sans intérêt. Si la charge totale
-
-grevant les requérants le permet, un taux d’intérêt convenable sera exigé.
-3 Il ne sera pas accordé de prêt inférieur à 1000 francs.
-
-Art. 64
-
-Durée, remboursement et restitution
-(art. 40)
-
-1 Les crédits d’investissement sont alloués pour une durée maximale de 20 ans.
-2 Les annuités pour le remboursement sont fixées selon le genre de mesures et en
-
-tenant compte des possibilités économiques des bénéficiaires du crédit.
-3 Le remboursement commence:
-
-a.
-
-un an après la fin du projet, pour les investissements selon l’art. 63, al. 1,
-let. a et b, mais au plus tard cinq ans après le versement de la première tranche de crédit;
-
-b.
-
-pour les autres investissements, l’année civile qui suit celle du versement.
-
-4 Les bénéficiaires peuvent en tout temps et sans résiliation préalable rembourser tout
-
-ou partie du prêt.
-5 …93
-6 Les annuités et crédits pour le remboursement, échus et non payés, sont frappés
-
-d’un intérêt de 5 %.
-
-Chapitre 8
-Section 1
-
-Dispositions finales
-Exécution
-
-Art. 65
-
-Exécution par la Confédération
-(art. 49)
-
-1 Le DETEC est habilité à régler lui-même les affaires ressortissant de l’exécution de
-
-la LFo.
-2 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords inter-
-
-nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collabora-
-
-93
-
-Abrogé par le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et
-de la répartition des tâches entre la Confédération et les cantons, avec effet au
-1er janv. 2008 (RO 2007 5823).
-
-27
-
-921.01
-
-Forêts
-
-tion de l’OFEV et des cantons est régie par l’art. 49, al. 2, LFo; les dispositions
-légales sur l’obligation de garder le secret sont réservées.94
-Art. 66
-
-Exécution par les cantons
-(art. 50)
-
-1 Les cantons édictent les dispositions d’exécution de la LFo et de la présente ordon-
-
-nance dans les cinq ans suivant l’entrée en vigueur de la loi.
-2 Ils communiquent à l’OFEV les prononcés et décisions de défrichement.95
-
-Art. 66a96
-
-Géoinformation
-
-L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est
-désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation97.
-
-Section 2
-
-Abrogation et modification du droit en vigueur
-
-Art. 67
-
-Abrogation du droit en vigueur
+###### Art. 67 Abrogation du droit en vigueur
 
 Sont abrogés:
 
-94
+- a. l’ordonnance du 1<sup>er</sup> octobre 1965 concernant la haute surveillance de la Confédération sur la police des forêts[^98];
+- b. l’ordonnance du 23 mai 1973 concernant l’éligibilité des agents forestiers supérieurs[^99];
+- c. l’ordonnance du 28 novembre 1988 sur les mesures extraordinaires pour la conservation de la forêt[^100];
+- d. les art. 2 à 5 de l’ordonnance du 16 octobre 1956 sur la protection des forêts[^101];
+- e. l’arrêté du Conseil fédéral du 16 octobre 1956 concernant la provenance et l’utilisation de semences forestières et de plants forestiers[^102];
+- f. l’ordonnance du 22 juin 1970 concernant des crédits d’investissement pour l’économie forestière en montagne[^103].
 
-a.
+###### Art. 68 Modification du droit en vigueur
 
-l’ordonnance du 1er octobre 1965 concernant la haute surveillance de la Confédération sur la police des forêts98;
+…[^104]
 
-b.
+## Section 3 Entrée en vigueur
 
-l’ordonnance du 23 mai 1973 concernant l’éligibilité des agents forestiers
-supérieurs99;
+###### Art. 69
 
-c.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1993, à l’exception des art. 60 à 64 et 67, let. f.
 
-l’ordonnance du 28 novembre 1988 sur les mesures extraordinaires pour la
-conservation de la forêt100;
+<sup>2</sup> Les art. 60 à 64 et 67, let. f, entrent en vigueur le 1<sup>er</sup> janvier 1994.
 
-d.
+# Disposition transitoire de la modification du 2 février 2000[^105]
 
-les art. 2 à 5 de l’ordonnance du 16 octobre 1956 sur la protection des
-forêts101;
+Les demandes de défrichement pendantes le 1<sup>er</sup> janvier 2000 qui portent sur des ouvrages ressortissant de la compétence cantonale sont régies par l’ancien droit.
 
-e.
+# Disposition transitoire de la modification du 17 août 2016[^106]
 
-l’arrêté du Conseil fédéral du 16 octobre 1956 concernant la provenance et
-l’utilisation de semences forestières et de plants forestiers102;
+<sup>1</sup> En lieu et place du critère défini à l’art. 40*a*, al. 1, le montant des indemnités pour mesures de lutte contre les dégâts aux forêts hors forêts protectrices réalisées avant le 31 décembre 2019 peut être déterminé en fonction de l’ampleur et de la qualité des mesures.
 
-Introduit par le ch. II 17 de l’O du 2 fév. 2000 (Coordination et simplification des procédures de décision;) en vigueur depuis le 1er mars 2000 RO 2000 703).
-95
-Introduit par le ch. II 17 de l’O du 2 fév. 2000 (Coordination et simplification des procédures de décision), en vigueur depuis le 1er mars 2000 (RO 2000 703).
-96
-Introduit par l’annexe 2 ch. 13 de l’O du 21 mai 2008 sur la géoinformation, en vigueur
-depuis le 1er juil. 2008 (RO 2008 2809).
-97
-RS 510.620
-98
-[RO 1965 869, 1971 1193, 1977 2273 ch. I 18.1, 1985 670 ch. I 3 685 ch. I 6 2022]
-99
-[RO 1973 964, 1987 608 art. 16 al. 1 let. e]
-100 [RO 1988 2057, 1990 874 ch. I, II]
-101 [RO 1956 1303, 1959 1680, 1977 2325 ch. I 19, 1986 1254 art. 70 ch. 3, 1987 2538,
-1989 1124 art. 2 ch. 2, 1992 1749 ch. II 4. RO 1993 104 art. 42 let. a]
-102 [RO 1956 1311, 1959 1682, 1975 402 ch. I 15, 1987 2540]
+<sup>2</sup> En lieu et place des critères définis à l’art. 43, al. 1, let. j, le montant des aides financières pour les équipements de desserte adaptés ou remis en état avant le 31 décembre 2024 peut être déterminé en fonction de l’ampleur et de la qualité des mesures.[^107]
 
-28
+Annexe
 
-921.01
-
-Forêts. O
-
-f.
-
-l’ordonnance du 22 juin 1970 concernant des crédits d’investissement pour
-l’économie forestière en montagne103.
-
-Art. 68
-
-Modification du droit en vigueur
-
-…104
-
-Section 3
-
-Entrée en vigueur
-
-Art. 69
-1 La présente ordonnance entre en vigueur le 1er janvier 1993, à l’exception des
-art. 60 à 64 et 67, let. f.
-2 Les art. 60 à 64 et 67, let. f, entrent en vigueur le 1er janvier 1994.
-
-Disposition transitoire de la modification du 2 février 2000105
-Les demandes de défrichement pendantes le 1er janvier 2000 qui portent sur des
-ouvrages ressortissant de la compétence cantonale sont régies par l’ancien droit.
-
-Disposition transitoire de la modification du 17 août 2016106
-1 En lieu et place du critère défini à l’art. 40a, al. 1, le montant des indemnités pour
-mesures de lutte contre les dégâts aux forêts hors forêts protectrices réalisées avant le
-31 décembre 2019 peut être déterminé en fonction de l’ampleur et de la qualité des
-mesures.
-2 En lieu et place des critères définis à l’art. 43, al. 1, let. j, le montant des aides
-
-financières pour les équipements de desserte adaptés ou remis en état avant le
-31 décembre 2024 peut être déterminé en fonction de l’ampleur et de la qualité des
-mesures.107
-
-103
-104
-105
-106
-107
-
-[RO 1970 764, 1978 1819]
-Les mod. peuvent être consultées au RO 1992 2538.
-RO 2000 703
-RO 2016 3215
-Nouvelle teneur selon le ch. I 2 de l’O du 17 avr. 2019 sur les adaptations d’ordonnances
-au développement des conventions-programmes dans le domaine de l’environnement pour
-la période 2020-2024, en vigueur depuis le 1er janv. 2020 (RO 2019 1487).
-
-29
-
-921.01
-
-Forêts
-
-Annexe108
-
-108
-
-30
-
-Abrogée par le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons, avec effet au
-1er janv. 2008 (RO 2007 5823).
+[^1]: RS 921.0
+[^2]: RS 814.01
+[^3]: Les indications qui suivent les titres des chapitres et des articles sont des références aux articles de la L sur les forêts.
+[^4]: RS 700
+[^5]: Nouvelle teneur selon le ch. II 17 de l’O du 2 fév. 2000 (Coordination et simplification des procédures de décision), en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^6]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^7]: Nouvelle expression selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Nouvelle teneur selon le ch. II 17 de l’O du 2 fév. 2000 (Coordination et simplification des procédures de décision), en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^9]: Introduit par le ch. II 17 de l’O du 2 fév. 2000 (Coordination et simplification des procédures de décision), en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^11]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^14]: RS 451
+[^15]: RS 700
+[^16]: [RO 1977 1962, 1983 1942, 1996 3264, 1998 788, 2010 1593 annexe ch. 2. RO 2017 2815 art. 11]. Voir actuellement l’O du 29 mars 2017 (RS 451.11).
+[^17]: [RS 1 3; RO 1988 352]. Voir actuellement l’art. 78, al. 5 de la Cst. du 18 avril 1999 (RS 101).
+[^18]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^19]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1983).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^23]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^24]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^25]: Nouvelle teneur selon le ch. II 61 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2779).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^27]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^28]: RS 700
+[^29]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1983).
+[^30]: RS 700
+[^31]: Nouvelle teneur selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
+[^32]: Introduit par le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RO 2007 5823). Nouvelle teneur selon l’annexe 2 ch. 13 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^33]: Introduit par le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RO 2007 5823). Nouvelle teneur selon l’annexe 2 ch. 13 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^34]: Introduit par le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^36]: RS 814.911
+[^37]: Introduit par l’art. 51 ch. 3 de l’O du 28 fév. 2001 sur la protection des végétaux, (RO 2001 1191). Nouvelle teneur selon l’annexe 5 ch. 16 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+[^38]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^39]: Nouvelle expression selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427). Il a été tenu compte de cette mod. dans tout le texte.
+[^40]: Nouvelle teneur selon le ch. II 21 de l’O du 18 mai 2005 sur l’abrogation et la mod. du droit en vigueur du fait de la L sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695).
+[^41]: RS 814.81
+[^42]: Abrogés par le ch. II 21 de l’O du 18 mai 2005 sur l’abrogation et la mod. du droit en vigueur du fait de la L sur les produits chimiques, avec effet au 1er août 2005 (RO 2005 2695).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^44]: RS 916.20
+[^45]: Nouvelle teneur selon l’annexe 8 ch. 7 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^50]: Nouvelle teneur selon l’annexe 2 ch. 13 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 3215).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 3215).
+[^53]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 19 nov. 2003 sur la formation professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 5047).
+[^54]: RS 412.10
+[^55]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^56]: Abrogé par le ch. I 7.4 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
+[^57]: Abrogés par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2018 (RO 2016 3215).
+[^58]: Introduite par l’annexe 2 ch. 13 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^60]: Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^61]: Nouvelle teneur selon le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^62]: Nouvelle teneur selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
+[^63]: Introduit par le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
+[^64]: Nouvelle teneur selon le ch. I 3 de l’O du 2 fév. 2011 (Développement des conventions-programmes dans le domaine de l’environnement), en vigueur depuis le 1er mars 2011 (RO 2011 649).
+[^65]: Nouvelle teneur selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
+[^66]: Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^67]: Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^68]: Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^70]: Abrogée par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2017 (RO 2016 3215).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^72]: Abrogé par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2017 (RO 2016 3215).
+[^73]: Abrogé par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2017 (RO 2016 3215).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^75]: Nouvelle teneur selon le ch. I 5 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
+[^76]: Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^77]: Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^78]: Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^79]: Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^80]: Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^81]: Introduite par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^82]: Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^83]: Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3215).
+[^84]: Abrogé par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2017 (RO 2016 3215).
+[^85]: Abrogé par le ch. I de l’O du 17 août 2016, avec effet au 1er janv. 2017 (RO 2016 3215).
+[^86]: RS 616.1
+[^87]: RS 616.1
+[^88]: [RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52 857 appendice ch. 27, 1992 288 annexe ch. 47 2104. RO 1998 3033 annexe let. f]
+[^89]: [RO 1975 392, 1980 1798, 1985 387, 1991 857 appendice ch. 24, 1992 288 annexe ch. 43. RO 1997 2995 art. 25]. Voir actuellement la LF du 6 oct. 2006 sur la politique régionale (RS 901.0).
+[^90]: Abrogé par le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, avec effet au 1er janv. 2008 (RO 2007 5823).
+[^91]: Nouvelle teneur selon le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^92]: Nouvelle teneur selon le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^93]: Abrogé par le ch. I 21 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, avec effet au 1er janv. 2008 (RO 2007 5823).
+[^94]: Introduit par le ch. II 17 de l’O du 2 fév. 2000 (Coordination et simplification des procédures de décision;) en vigueur depuis le 1er mars 2000 RO 2000 703).
+[^95]: Introduit par le ch. II 17 de l’O du 2 fév. 2000 (Coordination et simplification des procédures de décision), en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^96]: Introduit par l’annexe 2 ch. 13 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^97]: RS 510.620
+[^98]: [RO 1965 869, 1971 1193, 1977 2273 ch. I 18.1, 1985 670 ch. I 3 685 ch. I 6 2022]
+[^99]: [RO 1973 964, 1987 608 art. 16 al. 1 let. e]
+[^100]: [RO 1988 2057, 1990 874 ch. I, II]
+[^101]: [RO 1956 1303, 1959 1680, 1977 2325 ch. I 19, 1986 1254 art. 70 ch. 3, 1987 2538, 1989 1124 art. 2 ch. 2, 1992 1749 ch. II 4. RO 1993 104 art. 42 let. a]
+[^102]: [RO 1956 1311, 1959 1682, 1975 402 ch. I 15, 1987 2540]
+[^103]: [RO 1970 764, 1978 1819]
+[^104]: Les mod. peuvent être consultées au RO 1992 2538.
+[^105]: RO 2000 703
+[^106]: RO 2016 3215
+[^107]: Nouvelle teneur selon le ch. I 2 de l’O du 17 avr. 2019 sur les adaptations d’ordonnances au développement des conventions-programmes dans le domaine de l’environnement pour la période 2020-2024, en vigueur depuis le 1er janv. 2020 (RO 2019 1487).
