@@ -1,311 +1,341 @@
 ---
 jurisdiction: "SZ"
 number: "217.111"
-title: "Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
+title: "Kantonaler Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/83511/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16912"
 format: "pdf"
 ---
 
 217.111
-Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer
-
-1
-
-(Vom 5. August 1997)
-
+Kantonaler Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer 1
+(Vom 20. August 2019)
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf Art. 359 des Schweizerischen Obligationenrechts (OR) 2 sowie § 1
-Ziff. 4 des Einführungsgesetzes zum Schweizerischen Obligationenrecht 3 und zu
-den dazugehörenden Ausführungserlassen,
+gestützt auf Art. 359 des Schweizerischen Obligationenrechts (OR)2 sowie § 1
+Ziff. 4 des Einführungsgesetzes zum Schweizerischen Obligationenrecht3,
+erlässt folgenden Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer:
+I.
 
-erlässt folgenden Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmerinnen und Arbeitnehmer:
-I. Allgemeine Bestimmungen
+Allgemeine Bestimmungen
+
 §1
-
-Personenbezeichnungen
-
-Im Normalarbeitsvertrag (NAV) enthaltene Personenbezeichnungen beziehen
-sich in gleicher Weise auf Frauen und Männer.
-§2
 
 Geltungsbereich
 
-Der NAV gilt für das ganze Gebiet des Kantons Schwyz.
-Er findet Anwendung auf Arbeitsverhältnisse zwischen Arbeitnehmern, die
-ausschliesslich oder überwiegend hauswirtschaftliche Arbeiten verrichten, und
-ihren Arbeitgebern.
-3
-Au-pair- und Volontärverhältnisse sind eingeschlossen.
-4
-Der NAV gilt nicht:
-a) für landwirtschaftliche Arbeitsverhältnisse, die einem besonderen NAV unterstehen;
-b) für anerkannte Haushaltslehrverhältnisse;
-c) für hauswirtschaftliche Arbeitnehmer, die dem öffentlichen Recht des Bundes, des Kantons oder einer Gemeinde unterstehen.
-1
-2
+1 Dieser Normalarbeitsvertrag (NAV) findet Anwendung auf Voll- und Teilzeitar-
 
+beitsverhältnisse zwischen Arbeitnehmern, die ausschliesslich oder überwiegend
+hauswirtschaftliche Arbeiten im Kanton Schwyz verrichten, und ihren Arbeitgebern.
+2 Eingeschlossen sind namentlich:
+a) Au-pairs und Volontäre;
+b) Arbeitnehmer, die im Haushalt der zu betreuenden Person wohnen und ihre
+Arbeit im Rahmen einer 24-Stunden-Betreuung erbringen, wobei Jugendliche
+unter 18 Jahren nicht für diese Art der Betreuung angestellt werden dürfen.
+§2
+
+Ausnahmen vom Geltungsbereich
+
+1 Dieser NAV gilt nicht für:
+
+a) landwirtschaftliche Arbeitsverhältnisse, die einem besonderen NAV unterstehen;
+b) anerkannte Haushaltslehrverhältnisse;
+c) hauswirtschaftliche Arbeitnehmer, die öffentlich-rechtlich angestellt sind;
+d) die ärztliche oder medizinische Pflege im Sinne der Krankenpflege-Leistungsverordnung4.
+2 Für hauswirtschaftliche Arbeitnehmer, die einem allgemeinverbindlich erklärten
+Gesamtarbeitsvertrag (AVE GAV) unterstehen, kommt dieser NAV lediglich für die
+im AVE GAV nicht geregelten Punkte zur Anwendung.
 §3
 
 Wirkung
 
-Der NAV gilt unmittelbar für die ihm unterstellten Arbeitsverhältnisse, soweit
-Arbeitgeber und Arbeitnehmer nicht für einzelne Bestimmungen schriftlich
-etwas anderes vereinbart haben.
-2
-Soweit dieser NAV keine Regelung enthält und die Parteien keine Vereinbarung
-getroffen haben, gelten die Bestimmungen des Obligationenrechts über den
-Einzelarbeitsvertrag. 4
-3
-Von den in Art. 361 OR genannten Vorschriften darf weder zuungunsten des
-Arbeitgebers noch des Arbeitnehmers abgewichen werden.
-4
-Von den in Art. 362 OR genannten Vorschriften darf zuungunsten des Arbeitnehmers nicht abgewichen werden.
-1
+1 Der NAV gilt unmittelbar für die ihm unterstellten Arbeitsverhältnisse, soweit
 
-SRSZ 1.1.2015
+Arbeitgeber und Arbeitnehmer für einzelne Bestimmungen schriftlich nicht etwas
+anderes vereinbart haben.
+2 Soweit dieser NAV keine Regelung enthält und die Parteien keine Vereinbarung
+getroffen haben, gelten die Bestimmungen des OR über den Einzelarbeitsvertrag5.
+
+SRSZ 1.2.2020
 
 1
 
 217.111
+II. Arbeits- und Freizeit sowie Ferien
 §4
 
-Teilzeitbeschäftigte
+Arbeitszeit
+a) Grundsatz
 
-Die Bestimmungen des NAV gelten sinngemäss auch für teilzeitbeschäftigte
-Arbeitnehmer.
+1 Der Arbeitnehmer leistet seine Arbeit durch:
+
+a) aktive Arbeitszeit, während der er die zu betreuende Person unterstützt oder
+ihr Gesellschaft leistet;
+b) Präsenzzeit, während der er sich im Haushalt oder in den Räumen der zu betreuenden Person aufhält und sich der betreuenden Person zur Verfügung
+halten muss, ohne dass ein aktiver Arbeitseinsatz erfolgt;
+c) Rufbereitschaft, während der er ausserhalb des Hauses jederzeit gewährleisten muss, erreichbar zu sein.
+2 Die Zeit für gemeinsame Essen, für Aktivitäten mit der zu betreuenden Person
+und für den Weg vom Ort der Rufbereitschaft an den effektiven Arbeitsort gilt als
+aktive Arbeitszeit.
+3 Es ist nicht zulässig, einen Arbeitnehmer, der zur Erfüllung der Arbeitsleistung
+im Haushalt der zu betreuenden Person wohnt, nur für Präsenzzeit und Rufbereitschaft anzustellen. Für neun Stunden geleistete Arbeit müssen mindestens vier
+Stunden als aktive Arbeitszeit angerechnet werden.
 §5
 
-Vertragsabschluss
+Wöchentliche Arbeitszeit
 
-Der Arbeitgeber übergibt dem Arbeitnehmer vor dem Abschluss des Arbeitsvertrages ein Exemplar des NAV.
-II. Arbeitszeit und Ferien
+1 Für die Berechnung der wöchentlichen Arbeitszeit zählt nur die aktive Arbeits-
+
+zeit, ohne Präsenzzeit, Rufbereitschaft und Pausen.
+2 Die wöchentliche Arbeitszeit beträgt maximal 45 Stunden.
+3 Die über die wöchentliche Höchstarbeitszeit hinausgehende, begründete Überzeit, darf elf Stunden pro Woche nicht überschreiten und nicht mehr als 260 Stunden pro Kalenderjahr betragen.
 §6
 
-Arbeitszeit
+Nachtruhe
 
-1
-Die tägliche Arbeitszeit beträgt höchstens neun Stunden und endet in der
-Regel spätestens um 19.30 Uhr. Sie muss in einem Zeitraum von zwölf Stunden
-liegen.
-2
-Jugendliche unter 16 Jahren dürfen in der Zeit von 20 Uhr bis 6 Uhr nicht
-beschäftigt werden.
-3
-Die wöchentliche Arbeitszeit darf 45 Stunden nicht überschreiten.
-4
-Die über die Höchstarbeitszeit hinausgehende Überzeitarbeit darf pro Tag zwei
-Stunden nicht überschreiten und im Kalenderjahr nicht mehr als 260 Stunden
-betragen.
-
+Zwischen 23 Uhr und 6 Uhr besteht Nachtruhe. In dieser Zeit wird keine aktive
+Arbeitszeit geplant.
 §7
 
-Ruhezeit und Pausen
+Pausen
 
-Dem Arbeitnehmer ist eine zusammenhängende Ruhezeit von mindestens 11
-Stunden zu gewähren.
-2
-Die Arbeit ist durch Pausen von folgender Mindestdauer zu unterbrechen:
-a) eine Viertelstunde bei einer täglichen Arbeitszeit von mehr als viereinhalb
-Stunden;
-b) eine halbe Stunde bei einer täglichen Arbeitszeit von mehr als sechs Stunden;
-c) eine Stunde bei einer täglichen Arbeitszeit von mehr als acht Stunden.
-1
+1 Als Pause gilt die Zeit, in welcher der Arbeitnehmer das Haus verlassen kann,
 
+der zu betreuenden Person nicht zur Verfügung steht und keine Rufbereitschaft
+leistet.
+2 Der Arbeitnehmer hat Anspruch auf mindestens zwei Stunden Pause pro Tag.
 §8
 
 Freizeit
+b) Wöchentliche Freizeit
 
-Der Arbeitnehmer hat jede Woche Anspruch auf einen ganzen und einen halben
-freien Tag ohne Verpflichtung zur Arbeitsbereitschaft am Abend. Der ganze freie
-Tag soll, wenn möglich, am Sonntag gewährt werden.
-2
-Erlaubt das Arbeitsverhältnis nicht regelmässig die Freigabe des ganzen Sonntags, ist ein Wochentag als wöchentlicher Ruhetag zu bestimmen. Am Sonntag
-und an gesetzlich anerkannten Feiertagen ist die Arbeit auf das dringend Notwendige zu beschränken.
-3
-Wenn ein Arbeitnehmer an einem gesetzlich anerkannten Feiertag, der nicht
-auf einen Sonntag fällt, Arbeit zu leisten hat, ist ihm ein zusätzlicher freier
-Halbtag zu gewähren.
-1
+1 Während der Freizeit darf der Arbeitnehmer das Haus verlassen, steht der zu
 
+betreuenden Person nicht zur Verfügung und leistet keine Rufbereitschaft. Die
+Überwachung der zu betreuenden Person oder die Hilfestellung bei Bedarf muss
+anderweitig sichergestellt werden.
 2
 
 217.111
-Mit Zustimmung des Arbeitnehmers können ausnahmsweise mehrere freie
-Halbtage zusammengelegt oder es kann ein ganzer freier Tag in Halbtage aufgeteilt werden.
-5
-Dem Arbeitnehmer sind die üblichen freien Stunden und nach erfolgter Kündigung die für das Aufsuchen einer anderen Arbeitsstelle erforderliche Zeit zu
-gewähren. Der Arbeitnehmer hat insbesondere Anspruch auf folgende bezahlte
-Freizeit:
-a) 3 Tage: Todesfall im eigenen Haushalt;
-b) 2 Tage: eigene Heirat;
-c) 1 Tag:
-Todesfall in der Familie, Niederkunft der Ehefrau, Trauung in der
-eigenen Familie; Wohnungswechsel.
-4
+2 Der Arbeitnehmer hat jede Woche Anspruch auf einen ganzen und einen halben
 
+freien Tag. Diese Freizeit muss jede Woche gewährt werden und kann nicht verschoben oder zusammengelegt werden.
+3 Der ganze freie Tag beinhaltet keine Verpflichtung zur Arbeitsbereitschaft am
+Abend und soll, wenn möglich, am Sonntag gewährt werden. Ist es nicht möglich,
+den ganzen freien Tag regelmässig am Sonntag zu gewähren, ist ein anderer Wochentag als wöchentlicher Ruhetag zu bestimmen.
 §9
+
+b) Zusätzliche Freizeit
+
+1 Arbeitet ein Arbeitnehmer an einem gesetzlich anerkannten Feiertag, der nicht
+
+auf einen Sonntag fällt, hat er Anspruch auf einen zusätzlichen freien Halbtag.
+2 Dem Arbeitnehmer sind die üblichen freien Stunden und nach erfolgter Kündi-
+
+gung, die für das Aufsuchen einer anderen Arbeitsstelle erforderliche Zeit, zu
+gewähren. Er hat insbesondere Anspruch auf folgende bezahlte Freitage:
+a) Geburt eines eigenen Kindes oder Adoption
+3 Tage
+b) Todesfall im eigenen Haushalt
+3 Tage
+c) Todesfall in der Familie
+1 Tag
+d) Eigene Trauung oder Eintragung der Partnerschaft
+2 Tage
+e) Trauung oder Eintragung der Partnerschaft in der eigenen Familie
+1 Tag
+f) Wohnungswechsel
+1 Tag
+§ 10
 
 Ferien
 
-Der Arbeitgeber hat dem Arbeitnehmer jedes Dienstjahr wenigstens vier Wochen, dem Arbeitnehmer bis zum vollendeten 20. Altersjahr wenigstens fünf
-Wochen Ferien zu gewähren.
-2
-Arbeitnehmer, die das 50. Altersjahr zurückgelegt haben, haben nach fünf
+1 Der Arbeitgeber hat dem Arbeitnehmer jedes Dienstjahr wenigstens vier Wochen,
+
+dem Arbeitnehmer bis zum vollendeten 20. Altersjahr wenigstens fünf Wochen
+Ferien zu gewähren.
+2 Arbeitnehmer, die das 50. Altersjahr zurückgelegt haben, haben nach fünf
 Dienstjahren Anspruch auf fünf Wochen Ferien.
-3
-Die Zeit, während der sich der Arbeitnehmer mit dem Arbeitgeber auf Reisen
-oder in den Ferien befindet, gilt ohne besondere Abmachung nicht als Ferien.
-1
-
+3 Die Zeit, in welcher sich der Arbeitnehmer mit dem Arbeitgeber auf Reisen oder
+in den Ferien befindet, gilt ohne besondere Abmachung nicht als Ferien.
 III. Entlöhnung
-§ 10
-
-Entlöhnung
-
-Der Arbeitgeber hat dem Arbeitnehmer den Lohn zu entrichten, der verabredet
-oder üblich ist.
-2
-Lebt der Arbeitnehmer in Hausgemeinschaft mit dem Arbeitgeber, so bildet der
-Unterhalt im Hause mit Unterkunft und Verpflegung einen Teil des Lohnes,
-sofern nichts anderes verabredet oder üblich ist.
-3
-Die Verpflegung muss gesund und ausreichend sein. Der Arbeitnehmer hat
-Anspruch auf ein eigenes und abschliessbares Zimmer, welches den üblichen
-gesundheitlichen Anforderungen genügt.
-4
-Wird der Naturallohn nicht oder nicht vollständig gewährt, oder vom Arbeitnehmer nicht in Anspruch genommen (Ferien, Freizeit), so tritt an seine Stelle
-eine Barentschädigung nach den Ansätzen der AHV-Gesetzgebung.
-1
-
 § 11
 
-Lohnanspruch bei Verhinderung des Arbeitnehmers
+Lohn für aktive Arbeitszeit
 
-Wird der Arbeitnehmer aus Gründen, die in seiner Person liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen
-Amtes, ohne sein Verschulden an der Arbeitsleistung verhindert, so hat ihm der
-Arbeitgeber für eine beschränkte Zeit den darauf entfallenden Lohn zu entrichten, samt einer angemessenen Vergütung für ausfallenden Naturallohn, sofern
-das Arbeitsverhältnis mehr als drei Monate gedauert hat oder für mehr als drei
-Monate eingegangen ist.
+1 Für die Vergütung der aktiven Arbeitszeit gelten die im NAV Hauswirtschaft Bund
 
-1
+festgelegten Mindestansätze.
+2 Für aktive Arbeitsstunden während der Nachtruhe ist ein Nachtzeitzuschlag von
 
-SRSZ 1.1.2015
-
-3
-
-217.111
-Die Lohnfortzahlungspflicht dauert
-im ersten Dienstjahr
-3 Wochen;
-im zweiten Dienstjahr
-8 Wochen;
-im dritten Dienstjahr
-9 Wochen;
-im vierten Dienstjahr
-10 Wochen;
-im fünften Dienstjahr
-11 Wochen;
-pro weiteres Dienstjahr
-je eine weitere Woche.
-3
-Bei Schwangerschaft und Niederkunft der Arbeitnehmerin hat der Arbeitgeber
-den Lohn im gleichen Umfang zu entrichten.
-2
+25 Prozent geschuldet.
+aktive Arbeitsstunden, welche die wöchentliche Höchstarbeitszeit überschreiten, ist ein Zuschlag von 25 Prozent geschuldet.
+3 Für
 
 § 12
 
-Pflege und ärztliche Behandlung bei Hausgemeinschaft
+Lohn für Präsenzzeit und Rufbereitschaft
 
-1
-Wird der Arbeitnehmer ohne sein Verschulden durch Krankheit oder Unfall an
-der Arbeitsleistung verhindert, so hat ihm der Arbeitgeber während der Dauer der
-Lohnfortzahlungspflicht nach § 11 Pflege und ärztliche Behandlung zu gewähren.
-2
-Vorbehalten bleiben Leistungen, die von einem Versicherungsträger erbracht
-werden.
+Solange der Bund keine verbindlichen Mindestansätze festlegt, ist der Arbeitnehmer für die Präsenzzeit und die Rufbereitschaft am Tag wie während der Nachtruhe wie folgt zu entschädigen:
+SRSZ 1.2.2020
 
-IV. Schutz und Beschäftigung bei Mutterschaft
+3
+
+217.111
+a) bis 12 Einsätze während der Nachtruhe während eines Monats, zu 25 Prozent
+des Stundenlohns, mindestens Fr. 5.-- pro Stunde;
+b) bei durchschnittlich 13 bis 30 Einsätzen während der Nachtruhe während eines
+Monats, zu 35 Prozent des Stundenlohns, mindestens Fr. 7.-- pro Stunde;
+c) bei durchschnittlich mehr als 30 Einsätzen während der Nachtruhe während
+eines Monats, zu 50 Prozent des Stundenlohns, mindestens Fr. 10.-- pro
+Stunde.
 § 13
 
-Gesundheitsschutz
+Abzüge für Naturallohn
 
-Der Arbeitgeber hat schwangere Frauen und stillende Mütter so zu beschäftigen
-und ihre Arbeitsbedingungen so zu gestalten, dass ihre Gesundheit und die
-Gesundheit des ungeborenen Kindes nicht beeinträchtigt wird.
+Für tatsächlich erbrachte und ausgewiesene Unterkunft und Verpflegung können
+maximal die in Art. 11 der Verordnung über die Alters- und Hinterlassenenversicherung6 festgelegten Ansätze in Abzug gebracht werden.
 § 14
 
-Beschäftigung
+Sozialversicherungen
 
-Schwangere und stillende Frauen dürfen nur mit ihrem Einverständnis beschäftigt werden.
-2
-Schwangere dürfen auf blosse Anzeige hin von der Arbeit fernbleiben oder die
-Arbeit verlassen. Stillenden Müttern ist die erforderliche Zeit zum Stillen freizugeben.
-3
-Wöchnerinnen dürfen während acht Wochen nach der Niederkunft nicht beschäftigt werden.
-4
-Schwangere Frauen dürfen ab der achten Woche vor der Niederkunft nicht und
-während der übrigen Zeit der Schwangerschaft nur mit ihrem Einverständnis
-zwischen 19.30 Uhr und 6 Uhr beschäftigt werden.
-1
-
-V. Beendigung des Arbeitsverhältnisses
+Sowohl der Arbeitgeber als auch der Arbeitnehmer sind grundsätzlich den Schweizer Sozialversicherungen unterstellt und beitragspflichtig. Die geschuldeten Sozialversicherungsbeiträge sind vom Arbeitgeber zu entrichten.
 § 15
 
-Kündigung
+Lohnfortzahlung bei Arbeitsunfähigkeit
 
-Das Arbeitsverhältnis kann während der Probezeit jederzeit mit einer Kündigungfrist von sieben Tagen gekündigt werden. Als Probezeit gilt der erste Monat
-eines Arbeitsverhältnisses.
+1 Die Lohnfortzahlung bei Arbeitsunfähigkeit entsteht, sofern das Arbeitsverhält-
 
-1
+nis mehr als drei Monate gedauert hat oder für mehr als drei Monate eingegangen
+ist. Sie ist unabhängig von der vereinbarten Dauer des Arbeitsverhältnisses ab
+Beginn des Arbeitsverhältnisses geschuldet.
+2 Die Lohnfortzahlungspflicht dauert:
+a) im ersten Dienstjahr
+3 Wochen;
+b) im zweiten Dienstjahr
+8 Wochen;
+c) pro weiteres Dienstjahr
+eine zusätzliche Woche.
+3 Im Übrigen gelten die Art. 324a und 324b OR7.
+IV. Fürsorge- und Dokumentationspflichten
+§ 16
 
+Gesundheitsschutz und Beschäftigung bei Mutterschaft
+
+Betreffend den Gesundheitsschutz und die Beschäftigung bei Mutterschaft sind
+die Art. 6, 35, 35a und 36a ArG8 anwendbar.
+§ 17
+
+Unterkunft und Verpflegung
+
+1 Arbeitnehmer, die im gleichen privaten Haushalt mit der zu betreuenden Person
+
+wohnen, haben Anspruch auf:
+a) eine gesunde und ausreichende Verpflegung;
+b) ein Einzelzimmer;
+c) Mitbenützung der sanitären Einrichtungen und der Waschküche;
+d) unlimitierten und kostenlosen Internetzugang, sofern die zu betreuende Person über einen Internetzugang verfügt.
 4
 
 217.111
-Das Arbeitsverhältnis kann im ersten Dienstjahr mit einer Kündigungsfrist von
-einem Monat, im zweiten bis und mit dem neunten Dienstjahr mit einer Frist
-von zwei Monaten und nachher mit einer Frist von drei Monaten je auf das Ende
-eines Monats gekündigt werden.
+2 Der Arbeitnehmer kann verlangen, dass er sein eigenes Essen selbst zubereiten
 
-2
+und dazu die Küche und die Küchenutensilien mitbenützen darf.
+3 Das Einzelzimmer muss
 
-§ 16
+a)
+b)
+c)
+d)
+e)
+
+abschliessbar sein;
+den hygienischen Anforderungen entsprechen;
+mit Tageslicht und künstlichem Licht gut beleuchtet sein;
+geheizt und belüftet sein;
+ausreichend gross und möbliert sein, um insbesondere die Präsenzzeit und die
+Freizeit darin verbringen zu können.
+
+§ 18
+
+Dokumentationspflichten
+
+1 Der Arbeitgeber übergibt dem Arbeitnehmer vor dem Abschluss des Arbeitsver-
+
+trages ein Exemplar dieses NAV.
+2 Der Arbeitgeber sorgt dafür, dass er oder der Arbeitnehmer in der Arbeitszeitdokumentation die geleisteten aktiven Arbeitsstunden und Präsenzzeiten, die
+Pausen, die während der Präsenzzeiten geleisteten Arbeitseinsätze, die Arbeitsstunden in der Nacht und die Überstunden festhält. Dieses Dokument ist wöchentlich durch alle Vertragsparteien zu visieren.
+3 Der Arbeitgeber erstellt monatlich eine detaillierte Lohnabrechnung und händigt
+diese innerhalb von sieben Arbeitstagen dem Arbeitnehmer aus.
+V. Beendigung des Arbeitsverhältnisses
+§ 19
+
+Kündigung
+
+1 Ein befristetes Arbeitsverhältnis endet nach Ablauf der vereinbarten Dauer ohne
+
+Kündigung.
+2 Ein unbefristetes Arbeitsverhältnis kann von beiden Parteien gekündigt werden.
+
+Die Art. 335 ff. OR9 sind anwendbar.
+3 Beim Tod oder einer Heimeinweisung der zu betreuenden Person endet das an-
+
+getretene Arbeitsverhältnis frühestens nach 30 Tagen seit diesem Ereignis.
+§ 20
 
 Abgangsentschädigung
 
-Endet das Arbeitsverhältnis eines mindestens 50 Jahre alten Arbeitnehmers
+1 Endet
+
+das Arbeitsverhältnis eines mindestens 50 Jahre alten Arbeitnehmers
 nach 20 oder mehr Dienstjahren, so hat ihm der Arbeitgeber eine Abgangsentschädigung in Höhe von mindestens sechs Monatslöhnen zu entrichten.
-2
-Die sich aus Arbeitgeberbeiträgen ergebenden Leistungen einer Personalfürsorgeeinrichtung können auf die Abgangsentschädigung angerechnet werden.
-1
-
+2 Die sich aus Arbeitgeberbeiträgen ergebenden Leistungen einer Personalfürsorgeeinrichtung können auf die Abgangsentschädigung angerechnet werden.
 VI. Schlussbestimmungen
-§ 17
+§ 21
 
-Inkrafttreten
+Aufhebung eines Erlasses
+
+Der Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer vom 5. August
+1997 wird aufgehoben.
+SRSZ 1.2.2020
+
+5
+
+217.111
+§ 22
+
+Übergangsbestimmung
+
+Der vorliegende Normalarbeitsvertrag ist auch auf bestehende Arbeitsverhältnisse
+anwendbar.
+§ 23
+
+Inkrafttreten und Veröffentlichung
+
+1 Der NAV tritt am 1. Januar 2020 in Kraft.
+2 Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
+
+lung aufgenommen.
 
 1
-Der NAV tritt am 1. Januar 1998 in Kraft. Der NAV vom 5. November 1985 5
-wird gleichzeitig aufgehoben.
 2
-Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-
-1
-
-Abl 1997 1221.
-SR 220.
 3
-SRSZ 217.110.
 4
+5
+6
+7
+8
+9
+
+6
+
+GS 25-60.
 SR 220.
-2
-
-5
-
-GS 17-573.
-
-SRSZ 1.1.2015
-
-5
+SRSZ 217.110.
+SR 832.112.31.
+SR 220.
+SR 831.101.
+SR 220.
+SR 822.11.
+SR 220.
