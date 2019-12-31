@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
