@@ -1,180 +1,89 @@
 ---
 jurisdiction: "ZH"
 number: "817.1"
-title: "Kantonale Lebensmittel- und Gebrauchsgegenständeverordnung"
+title: "Vollzugsverordnung zur Lebensmittel- und Gebrauchsgegenständegesetzgebung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/130235/de"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/817.1-107.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23153"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Lebensmittel- und Gebrauchsgegenständeverordnung (KLGV)
+Vollzugsverordnung zur Lebensmittel- und Gebrauchsgegenständegesetzgebung (VVLG)
 
-817.1
+(vom 5. März 2019)[^1][^2]
 
-Kantonale Lebensmittelund Gebrauchsgegenständeverordnung (KLGV)
-(vom 10. September 2014)1, 2
 Der Regierungsrat,
-gestützt auf § 45 des Gesundheitsgesetzes vom 2. April 20073,
+
+gestützt auf Art. 50 Abs. 1 des Bundesgesetzes vom 20. Juni 2014 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz)[^3] und auf § 45 des Gesundheitsgesetzes vom 2. April 2007[^4],
+
 beschliesst:
-§ 1. 1 Soweit der Vollzug der Bundesgesetzgebung über Lebens- Zuständigkeiten
-mittel und Gebrauchsgegenstände dem Kanton übertragen ist, ist a. Kantonales
-unter Vorbehalt von §§ 2–4 das Kantonale Labor zuständig. Dies gilt Labor
-insbesondere für folgende Betriebe und Aufgaben:
-a. bewilligungspflichtige Betriebe im Sinne von Art. 13 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November
-2005 (LGV)5,
-b. Drogerien und Apotheken,
-c. Hauptsitze von Handelsketten und Grossverteilern,
-d. Betriebe, für die das Kantonale Labor Exportzertifikate ausstellt,
-e. selbstkelternde Weinbaubetriebe,
-f. Kontrolle der Trinkwasserqualität,
-g. Entgegennahme und Sicherstellung der Bearbeitung von Aufträgen
-und Meldungen von Bundesstellen betreffend Lebensmittel und
-Gebrauchsgegenstände.
-2 Das Kantonale Labor übt die Aufsicht über die Lebensmittel- und
-Gebrauchsgegenständekontrolle durch die Gemeinden aus. Es ist insbesondere befugt, Anordnungen der Gemeindebehörden aufzuheben
-oder zu ändern und unmittelbar einzuschreiten.
-3 Es kann für Amtsstellen und für Private Laboruntersuchungen
-durchführen und weitere Dienstleistungen erbringen. Es erhebt dafür
-kostendeckende Gebühren.
-§ 2. Das Veterinäramt ist in folgenden Bereichen für den Vollzug b. Veterinäramt
-der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände
-zuständig:
-a. Tierproduktion und Primärproduktion von tierischen Lebensmitteln,
-b. Schlachten und Fleischkontrolle,
-c. bewilligungspflichtige Zerlegereien, soweit diese keine andere bewilligungspflichtige Tätigkeit gemäss Art. 13 Abs. 1 LGV ausüben,
-1. 1. 15 - 87
 
-1
+###### § 1 Zuständigkeiten – a. Grundsatz
 
-817.1
+<sup>1</sup> Das Kantonale Labor Zürich (KLZH) ist für den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände zuständig, soweit dieser dem Kanton übertragen ist.
 
-Lebensmittel- und Gebrauchsgegenständeverordnung (KLGV)
+<sup>2</sup> Es kann für Amtsstellen und Private Laboruntersuchungen durchführen und weitere Dienstleistungen erbringen. Es erhebt dafür kostendeckende Gebühren.
 
-d. Überwachung der Einhaltung der Bestimmungen über die Ausschlachtung und das Schlachtgewicht.
-c. Amt für Landschaft und Natur
+###### § 2 b. Ausnahmen
 
-§ 3. Das Amt für Landschaft und Natur (ALN) ist in folgenden
-Bereichen für den Vollzug der Bundesgesetzgebung über Lebensmittel
-und Gebrauchsgegenstände zuständig:
-a. Primärproduktion von Pflanzen,
-b. Art. 19 und 21 der Weinverordnung vom 14. November 20079,
-c. Führung der Koordinationsstelle gemäss Art. 7 Abs. 1 der Verordnung vom 23. Oktober 2013 über die Koordination der Kontrollen
-auf Landwirtschaftsbetrieben7.
+<sup>1</sup> Das Veterinäramt (VETA) ist in folgenden Bereichen zuständig:
 
-d. Gemeinden
+- a. Tierproduktion und Primärproduktion von tierischen Lebensmitteln,
+- b. Schlachten und Fleischkontrolle,
+- c. bewilligungspflichtige Zerlegereien, soweit diese keine andere bewilligungspflichtige Tätigkeit gemäss Art. 21 Abs. 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016 (LGV)[^5] ausüben.
 
-§ 4. 1 Die Gemeinden sind für die Kontrollen gemäss Art. 24 ff.
-des Lebensmittelgesetzes vom 9. Oktober 1992 (LMG)4 auf ihrem
-Gemeindegebiet zuständig, soweit hierfür nicht das Kantonale Labor
-gemäss § 1 Abs. 1 lit. a–g, das Veterinäramt oder das ALN zuständig
-ist.
-2 Sie können diese Kontrollen gegen kostendeckende Entschädigung im Rahmen von Vereinbarungen dem Kantonalen Labor übertragen.
+<sup>2</sup> Das Amt für Landschaft und Natur (ALN) ist im Bereich der Primärproduktion von Pflanzen zuständig.
 
-Aus- und Weiterbildung der
-Lebensmittelkontrolleurinnen
-und Lebensmittelkontrolleure
+###### § 3 Häufigkeit der Betriebskontrollen
 
-§ 5. 1 Die Gemeinden sorgen für die Aus- und Weiterbildung ihrer
-Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure.
-2 Für die Ausbildung erstellen sie ein Konzept. Dieses bedarf der
-vorgängigen Genehmigung des Kantonalen Labors.
-3 Die Gemeinden können die Lebensmittelkontrolleurinnen und
-Lebensmittelkontrolleure durch das Kantonale Labor ausbilden lassen,
-soweit dieses entsprechende Ausbildungsangebote bereitstellt.
-4 Das Kantonale Labor führt die praktische Prüfung durch und
-erhebt dafür von den Gemeinden eine Gebühr von Fr. 1500 pro Person.
+Soweit das Bundesrecht nichts anderes vorschreibt, richtet sich die Häufigkeit der Kontrollen nach dem gesundheitlichen Gefährdungspotenzial eines Betriebs und den bisherigen Kontrollergebnissen. Meldepflichtige Änderungen im Betrieb können Anlass für zusätzliche Kontrollen sein.
 
-Häufigkeit
-der Betriebskontrollen
+###### § 4 Meldestellen und Betriebsregister
 
-§ 6. 1 Soweit das Bundesrecht nichts anderes vorschreibt, richtet
-sich die Häufigkeit der Kontrollen nach dem gesundheitlichen Gefährdungspotenzial eines Betriebs und den bisherigen Kontrollergebnissen. Meldepflichtige Änderungen im Betrieb können Anlass für zusätzliche Kontrollen sein.
-2 Ist das Kantonale Labor oder die Gemeinde für die Kontrollen
-zuständig, finden diese mindestens alle acht Jahre statt.
+<sup>1</sup> Die Betriebe reichen die Meldungen bei folgenden Stellen ein:
 
-Kontrollbefugnisse
+- a. dem VETA Meldungen gemäss Art. 20 Abs. 1 und 3 LGV in den Bereichen gemäss § 2 Abs. 1,
+- b. dem KLZH Meldungen gemäss Art. 20 Abs. 1 und 3 LGV in den übrigen Bereichen,
+- c. dem ALN Meldungen gemäss Art. 3 Abs. 1 der Verordnung vom 23. November 2005 über die Primärproduktion[^6].
 
-§ 7. Die Kontrollorgane von Kanton und Gemeinden sind befugt,
-jederzeit unangemeldet Kontrollen und Inspektionen durchzuführen,
-Beweismittel zu erheben und zur Beseitigung von Missständen Anordnungen zu treffen.
-2
+<sup>2</sup> Das KLZH führt über die Meldungen nach Abs. 1 lit. b ein Betriebsregister.
 
-Lebensmittel- und Gebrauchsgegenständeverordnung (KLGV)
+<sup>3</sup> Das ALN führt über die Meldungen nach Abs. 1 lit. a und c ein Betriebsregister. Das ALN und das VETA nutzen dieses, soweit es zur Erfüllung ihrer Aufgaben geeignet und erforderlich ist.
 
-817.1
+###### § 5 Pilzkontrolle
 
-§ 8. 1 Die Betriebe erstatten die Meldungen gemäss Art. 12 Abs. 1 Meldestellen
-und 3 LGV unter Vorbehalt von Abs. 2 und 3 dem Kantonalen Labor. und BetriebsDieses führt ein Betriebsregister und informiert die Gemeinden über register
-die erhaltenen Daten. Die Gemeinden überprüfen deren Richtigkeit
-und weisen säumige Betriebe auf ihre Meldepflicht hin.
-2 Die Betriebe erstatten die Meldungen gemäss Art. 12 Abs. 1 und 3
-LGV in den Bereichen gemäss § 2 dem Veterinäramt.
-3 Die Betriebe erstatten die Meldungen gemäss Art. 3 Abs. 1 der
-Verordnung vom 23. November 2005 über die Primärproduktion8 dem
-ALN. Dieses führt darüber sowie über die Meldungen gemäss Abs. 2
-ein Betriebsregister.
-4 Das ALN und das Veterinäramt dürfen auf die Daten des Betriebsregisters gemäss Abs. 3 zugreifen, soweit dies zur Erfüllung der gesetzlich umschriebenen Aufgaben geeignet und erforderlich ist.
-§ 9. 1 Die Gemeinden melden dem Kantonalen Labor Anfang BerichtJahr die Ergebnisse der von ihnen im vergangenen Jahr vorgenomme- erstattung
-nen Kontrollen gemäss § 4 Abs. 1 nach Vorgabe des Bundes. Das Kantonale Labor bestimmt die Form der Meldung und stellt eine Meldevorlage zur Verfügung.
-2 Stellen die Gemeinden schwerwiegende Mängel fest, erstatten sie
-dem Kantonalen Labor unverzüglich Bericht.
-§ 10. Die Vergütung für nicht beanstandete Warenproben gemäss Vergütung für
-Art. 87 der Verordnung vom 23. November 2005 über den Vollzug der Warenproben
-Lebensmittelgesetzgebung6 ist von dem Gemeinwesen zu entrichten,
-das die Warenprobe erhoben hat.
-§ 11. 1 Die Gemeinden stellen sicher, dass Private ihre selbst ge- Pilzkontrolle
-sammelten Pilze kontrollieren lassen können. Sie bestellen hierfür
-Pilzkontrolleurinnen und Pilzkontrolleure und melden diese dem Kantonalen Labor.
-2 Die Pilzkontrolleurinnen und Pilzkontrolleure müssen die Prüfung der Schweizerischen Vereinigung amtlicher Pilzkontrollorgane
-(VAPKO) oder die Prüfung gemäss der früheren Pilzfachleute-Verordnung vom 26. Juni 1995* bestanden haben.
+<sup>1</sup> Die Gemeinden stellen sicher, dass Private ihre selbst gesammelten Pilze kontrollieren lassen können. Sie bestellen hierfür Pilzkontrolleurinnen und Pilzkontrolleure und melden diese dem KLZH.
 
-*Aufgehoben am 31. Dezember 2011.
-1. 1. 15 - 87
+<sup>2</sup> Die Pilzkontrolleurinnen und Pilzkontrolleure müssen die Prüfung der Schweizerischen Vereinigung amtlicher Pilzkontrollorgane oder die Prüfung gemäss der früheren Pilzfachleute-Verordnung vom 26. Juni 1995 bestanden haben.
 
-3
+###### § 6 Datenaustausch zwischen dem KLZH und den Gemeinden
 
-817.1
+<sup>1</sup> Das KLZH und die Gemeinden tauschen Personendaten aus, die sie benötigen, um ihre gesetzlichen Aufgaben im Rahmen der Lebensmittelkontrolle sowie kommunale Aufgaben, insbesondere in den Bereichen der Wirtschafts- und der Baupolizei, zu erfüllen.
 
-Lebensmittel- und Gebrauchsgegenständeverordnung (KLGV)
+<sup>2</sup> Das KLZH übermittelt den Gemeinden jährlich ein Verzeichnis der Lebensmittelbetriebe und eine statistische Auswertung der Ergebnisse der kontrollierten Betriebe. Es stellt den Gemeinden laufend folgende Informationen zur Verfügung:
 
-Meldepflicht bei
-Strafverfahren
+- a. Mutationen im Betriebsregister,
+- b. Meldungen schwerwiegender Verstösse gegen die Lebensmittel- und Gebrauchsgegenständegesetzgebung.
 
-§ 12. 1 Die Strafverfolgungsbehörden und Gerichte melden den
-gemäss §§ 1–4 zuständigen Stellen die Erledigung von Verfahren
-wegen Verstössen gegen das Lebensmittelgesetz.
-2 Soweit es sich um strafbare Handlungen aus dem Zuständigkeitsbereich des Kantonalen Labors oder der Gemeinden handelt (§ 1 Abs. 1
-lit. a–g und § 4), erfolgen die Meldungen auch an die Gemeinden, in
-denen die strafbaren Handlungen begangen worden sind.
+###### § 7 Meldepflichten bei Strafverfahren
 
-Gebühren
+<sup>1</sup> Die Strafverfolgungsbehörden und die Gerichte melden den zuständigen Stellen die Erledigung von Verfahren wegen Verstössen gegen das Lebensmittelgesetz.
 
-§ 13. 1 Die kantonalen Stellen gemäss §§ 1–3 erheben Gebühren für die Probenahmen, Untersuchungen, Kontrollen und anderen
-Amtstätigkeiten. Bei kleinem Aufwand können sie auf die Gebührenerhebung verzichten.
-2 Der Personalaufwand wird zu einem Stundenansatz von Fr. 130
-bis Fr. 170 verrechnet, der Sachaufwand nach den anfallenden Kosten.
-Zusätzlich werden Schreibgebühren erhoben.
-3 Die kantonalen Stellen können Pauschalen festlegen. Diese richten sich nach den Durchschnittswerten der gemäss Abs. 2 berechneten
-Gebühren.
+<sup>2</sup> Sie melden strafbare Handlungen aus dem Zuständigkeitsbereich gemäss § 1 Abs. 1 auch den Gemeinden, in denen die strafbaren Handlungen begangen worden sind.
 
-Rechtsschutz
+###### § 8 Gebühren
 
-§ 14. Gegen Einspracheentscheide der Gemeinden gemäss Art. 52
-LMG kann bei der Gesundheitsdirektion Rekurs erhoben werden.
+<sup>1</sup> Die zuständigen Stellen erheben unter Beachtung der bundesrechtlichen Vorgaben Gebühren für Probenahmen, Untersuchungen, Kontrollen und andere Amtstätigkeiten. Bei kleinem Aufwand können sie auf die Gebührenerhebung verzichten.
 
-1
+<sup>2</sup> Der Personalaufwand wird mit einem Stundenansatz bis Fr. 220 verrechnet. Für den Sachaufwand werden die anfallenden Kosten in Rechnung gestellt. Zusätzlich werden Schreibgebühren erhoben.
 
-OS 69, 395; Begründung siehe ABl 2014-09-26.
-Inkrafttreten: 1. Januar 2015.
-3 LS 810.1.
-4 SR 817.0.
-5 SR 817.02.
-6 SR 817.025.21.
-7 SR 910.15.
-8 SR 916.020.
-9 SR 916.140.
-2
+<sup>3</sup> Die zuständigen Stellen können Pauschalen festlegen. Diese richten sich nach den Durchschnittswerten der gemäss Abs. 2 berechneten Gebühren.
 
-4
+[^1]: OS 74, 252; Begründung siehe ABl 2019-03-15.
+[^2]: Inkrafttreten: 1. Januar 2020.
+[^3]: SR 817.0.
+[^4]: LS 810.1.
+[^5]: SR 817.02.
+[^6]: SR 916.020.
