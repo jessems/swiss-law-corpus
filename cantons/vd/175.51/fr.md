@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "175.51"
 title: "LOI sur les péréquations intercommunales"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/183292/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/245845/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18568"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2024 (Actuelle)
+Document généré le : 24.09.2024
 
 LOI
 sur les péréquations intercommunales
@@ -22,9 +22,8 @@ du 15 juin 2010
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu l'article 168 de la Constitution du Canton de Vaud du 14 avril 2003 [A]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
-[A] Constitution du 14.04.2003 du Canton de Vaud (BLV 101.01)
+[A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 
 Art. 1
 
@@ -125,7 +124,7 @@ compensation fédérale des pertes fiscalesdécoulant de la mise en oeuvre de la
 
 Art. 2a
 
-Compensation financière liée à la mise en œuvre de la RIE III 2
+Compensation financière liée à la mise en œuvre de la RIE III 2, 4
 
 1 Le canton attribue aux communes une partie de la compensation fédérale consentie pour les pertes
 
@@ -135,14 +134,13 @@ fiscales découlant de la mise en œuvre de la RIE III.
 
 bénéfice et le capital.
 
-3 Le montant correspondant est réparti entre les communes en fonction du nombre d'emplois (ETP) sur
+3 Le montant correspondant est réparti entre les communes en fonction des rendements des impôts
 
-leur territoire.
+sur les personnes morales.
 
 4 Le Conseil d'Etat fixe dans un règlement les modalités du calcul de la compensation financière
 
-attribuée aux communes, ainsi que la manière de déterminer le nombre d'emplois par commune et les
-modalités de versement du montant dû à chaque commune.
+attribuée aux communes ainsi que du versement du montant dû à chaque commune.
 
 Art. 3
 
@@ -164,8 +162,10 @@ b.
 [B] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 2
+4
 
 Modifié par la loi du 13.09.2016 entrée en vigueur le 01.01.2019
+Modifié par la loi du 18.12.2019 entrée en vigueur le 01.01.2020
 
 2
 
@@ -285,16 +285,15 @@ Art. 10
 
 Gestion
 
-1 Le département en charge des relations avec les communes (ci-après : le département) [C] gère les
+1 Le département en charge des relations avec les communes (ci-après : le département)[C] gère les
 
 mécanismes péréquatifs. Il récolte les données nécessaires auprès des communes et procède au
 calcul des montants dus et à recevoir par les communes, ainsi qu'aux travaux de mise en oeuvre. Il
 collabore avec les autres départements concernés par la gestion des mécanismes péréquatifs.
-
 2 La gestion des mécanismes de péréquation directe par l'Etat donne lieu à un émolument prélevé sur le
 
 fonds de péréquation directe. Le montant de l'émolument est déterminé par décret.
-[C] Actuellement Département des institutions et de la sécurité
+[C] Voir l'organigramme de l'Etat de Vaud
 
 Art. 11
 
