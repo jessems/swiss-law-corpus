@@ -3,19 +3,15 @@ jurisdiction: "BL"
 number: "831.11"
 title: "Verordnung zum Einführungsgesetz über die Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/831.11/versions/2052/show_as_json"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/252187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3499"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-831.11
+Verordnung zum Einführungsgesetz über die Alters-, Hinterlassenen- und Invalidenversicherung (EG AHVG/IVG-BL)
 
-Verordnung<br>zum Einführungsgesetz über die Alters-, Hinterlassenen- und Invalidenversicherung
-
-(EG AHVG/IVG-BL)
-
-Vom 20.12.1994 (Stand 01.01.2018)
+Vom 20. Dezember 1994 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -23,11 +19,13 @@ gestützt auf das kantonale Einführungsgesetz vom 22. September 1994[^1] zum Bu
 
 beschliesst:
 
-###### § 1 \* Aufsichtskommission
+###### § 1 <sup>\*</sup>Aufsichtskommission
 
-<sup>1</sup> Die Aufsichtskommission besteht aus 5 Mitgliedern. Der Regierungsrat wählt die vorsitzende Person und die übrigen 4 Mitglieder für eine Amtsdauer von 4 Jahren. Die Mitglieder der Geschäftsleitung nehmen an den Sitzungen mit beratender Stimme teil. \*
+<sup>1</sup> Die Aufsichtskommission besteht aus 5 Mitgliedern. Der Regierungsrat wählt die vorsitzende Person und die übrigen 4 Mitglieder für eine Amtsdauer von 4 Jahren. Die Mitglieder der Geschäftsleitung nehmen an den Sitzungen mit beratender Stimme teil. <sup>\*</sup>
 
 <sup>2</sup> Die Aufsichtskommission erlässt das Geschäftsreglement der Sozialversicherungsanstalt. Sie ist zuständig für Anstellung und Entlassung der Mitglieder der Geschäftsleitung.
+
+<sup>2bis</sup> Die Aufsichtskommission kann auf Antrag der Geschäftsleitung jährlich eine in Prozenten festgelegte Rückvergütung der Verwaltungskosten für die Arbeitgebenden beschliessen. <sup>\*</sup>
 
 <sup>3</sup> Die Entschädigung wird durch die Aufsichtskommission festgesetzt. Sie besteht aus einem Fixum, einem Sitzungsgeld sowie einer Spesenpauschale pro Sitzung.
 
@@ -39,7 +37,7 @@ beschliesst:
 - b. sie koordiniert die Arbeiten zwischen der Ausgleichskasse und der IV-Stelle;
 - c. sie gibt Richtlinien für eine gemeinsame Personalpolitik und Unternehmenskultur.
 
-<sup>2</sup> Der oder die Vorsitzende vertritt die SoziaIversicherungsanstaIt nach aussen in allgemeinen Belangen, soweit nicht die selbständigen Versicherungsorgane Ausgleichskasse, Familienausgleichskasse und IV-Stelle zuständig sind. Er oder sie leitet die Sitzungen der GeschäftsIeitung. \*
+<sup>2</sup> Der oder die Vorsitzende vertritt die SoziaIversicherungsanstaIt nach aussen in allgemeinen Belangen, soweit nicht die selbständigen Versicherungsorgane Ausgleichskasse, Familienausgleichskasse und IV-Stelle zuständig sind. Er oder sie leitet die Sitzungen der GeschäftsIeitung. <sup>\*</sup>
 
 ###### § 3 Der Leiter oder die Leiterin der Ausgleichskasse
 
@@ -51,10 +49,10 @@ beschliesst:
 - d. er oder sie ordnet die erforderlichen Arbeitgeberkontrollen an und sorgt für deren Durchführung nach den Bundesvorschriften;
 - e. er oder sie verhängt die Ordnungsbussen und zeigt strafbare Handlungen bei den Strafuntersuchungsbehörden an;
 - f. er oder sie unterbreitet dem Bundesamt für Sozialversicherung und der zentralen Ausgleichsstelle die Rechnungsabschlüsse gemäss Bundesvorschriften;
-- g. \* ...
-- h. \* er oder sie führt den Vorsitz in der GeschäftsIeitung der SoziaIversicherungsanstaIt.
+- g. <sup>\*</sup>...
+- h. <sup>\*</sup>er oder sie führt den Vorsitz in der GeschäftsIeitung der SoziaIversicherungsanstaIt.
 
-<sup>2</sup> Der Leiter oder die Leiterin der AusgIeichskasse führt für aIIe Korrespondenzen und Verfügungen Einzelunterschrift. Er oder sie regelt die Unterschriftsberechtigung der übrigen Mitarbeiter oder Mitarbeiterinnen der Ausgleichskasse. Für den Geldverkehr der AusgIeichskasse besteht KoIIektivunterschrift gemäss separatem Reglement. \*
+<sup>2</sup> Der Leiter oder die Leiterin der AusgIeichskasse führt für aIIe Korrespondenzen und Verfügungen Einzelunterschrift. Er oder sie regelt die Unterschriftsberechtigung der übrigen Mitarbeiter oder Mitarbeiterinnen der Ausgleichskasse. Für den Geldverkehr der AusgIeichskasse besteht KoIIektivunterschrift gemäss separatem Reglement. <sup>\*</sup>
 
 ###### § 4 Der Leiter oder die Leiterin der IV-Stelle
 
@@ -63,76 +61,76 @@ beschliesst:
 - a. Er oder sie vertritt die IV-Stelle nach aussen und verkehrt direkt mit den Bundesstellen;
 - b. er oder sie unterbreitet dem Bundesamt die Geschäftsordnung, das Organigramm und den Stellenplan zur Genehmigung;
 - c. er oder sie unterbreitet dem Bundesamt den Voranschlag und die Kostenaufstellung zur Genehmigung;
-- d. \* ...
+- d. <sup>\*</sup>...
 - e. er oder sie nimmt Einsitz in der Geschäftsleitung der Sozialversicherungsanstalt.
 
-<sup>2</sup> Der Leiter oder die Leiterin der IV-Stelle führt für aIIe Korrespondenzen und Verfügungen Einzelunterschrift. Er oder sie regelt die Unterschriftsberechtigung der übrigen Mitarbeiter oder Mitarbeiterinnen der IV-Stelle. \*
+<sup>2</sup> Der Leiter oder die Leiterin der IV-Stelle führt für aIIe Korrespondenzen und Verfügungen Einzelunterschrift. Er oder sie regelt die Unterschriftsberechtigung der übrigen Mitarbeiter oder Mitarbeiterinnen der IV-Stelle. <sup>\*</sup>
 
 ###### § 5 Der Leiter oder die Leiterin Verwaltungsdienste
 
 <sup>1</sup> Der Leiter oder die Leiterin der Verwaltungsdienste ist verantwortlich für die Logistik. Er oder sie hat insbesondere folgende Rechte und Pflichten:
 
 - a. Er oder sie ist dafür verantwortlich, dass der Ausgleichskasse und der IV-Stelle die für die rationelle und kostengünstige Erfüllung der Aufgaben notwendige Infrastruktur zur Verfügung steht;
-- b. \* ...
+- b. <sup>\*</sup>...
 - c. er oder sie nimmt Einsitz in der Geschäftsleitung der Sozialversicherungsanstalt.
 
 ###### § 6 Anstellung der Mitarbeiter und Mitarbeiterinnen
 
-<sup>1</sup> Die AnsteIIung und Entlassung des Kaderpersonals erfolgt durch die Geschäftsleitung, des anderen Personals durch die Bereichsleiterinnen oder Bereichsleiter. \*
+<sup>1</sup> Die AnsteIIung und Entlassung des Kaderpersonals erfolgt durch die Geschäftsleitung, des anderen Personals durch die Bereichsleiterinnen oder Bereichsleiter. <sup>\*</sup>
 
-<sup>2</sup> Die SoziaIversicherungsanstaIt ist der Basellandschaftlichen Pensionskasse angeschlossen. Der Beitritt zur Basellandschaftlichen Pensionskasse ist für aIIe Mitarbeiter und Mitarbeiterinnen obligatorisch. \*
+<sup>2</sup> Die SoziaIversicherungsanstaIt ist der Basellandschaftlichen Pensionskasse angeschlossen. Der Beitritt zur Basellandschaftlichen Pensionskasse ist für aIIe Mitarbeiter und Mitarbeiterinnen obligatorisch. <sup>\*</sup>
 
 <sup>3</sup> Bezüglich Haftung ist das Gesetz für Verantwortlichkeit der Behörden und Beamten des Kantons Basel-Landschaft sinngemäss anwendbar.
 
-###### § 7 \* Verwaltungskostenbeitrag der Arbeitgebenden
+###### § 7 <sup>\*</sup>Verwaltungskostenbeitrag der Arbeitgebenden
 
-<sup>1</sup> Der Verwaltungskostenbeitrag der Arbeitgebenden richtet sich nach den AHV/IV/EO-Beiträgen und beträgt bei einer Lohnsumme: \*
+<sup>1</sup> Der Verwaltungskostenbeitrag der Arbeitgebenden richtet sich nach den AHV/IV/EO-Beiträgen und beträgt bei einer Lohnsumme: <sup>\*</sup>
 
-- a. \* bis CHF 99'999
-- b. \* von CHF 100'000 bis 199'999
-- c. \* von CHF 200'000 bis 299'999
-- d. \* von CHF 300'000 bis 399'999
-- e. \* von CHF 400'000 bis 499'999
-- f. \* von CHF 500'000 bis 749'999
-- g. \* von CHF 750'000 bis 999'999
-- h. \* von CHF 1'000'000 bis 4'999'999
-- i. \* von CHF 5'000'000 bis 9'999'999
-- j. \* von CHF 10'000'000 bis 49'999'999
-- k. \* ab CHF 50'000'000
+- a. <sup>\*</sup>bis CHF 99'999 4,30% der Beiträge;
+- b. <sup>\*</sup>von CHF 100'000 bis 199'999 4,00% der Beiträge;
+- c. <sup>\*</sup>von CHF 200'000 bis 299'999 2,70% der Beiträge;
+- d. <sup>\*</sup>von CHF 300'000 bis 399'999 2,25% der Beiträge;
+- e. <sup>\*</sup>von CHF 400'000 bis 499'999 2,10% der Beiträge;
+- f. <sup>\*</sup>von CHF 500'000 bis 749'999 1,95% der Beiträge;
+- g. <sup>\*</sup>von CHF 750'000 bis 999'999 1,65% der Beiträge;
+- h. <sup>\*</sup>von CHF 1'000'000 bis 4'999'999 1,50% der Beiträge;
+- i. <sup>\*</sup>von CHF 5'000'000 bis 9'999'999 1,40% der Beiträge;
+- j. <sup>\*</sup>von CHF 10'000'000 bis 49'999'999 1,30% der Beiträge;
+- k. <sup>\*</sup>ab CHF 50'000'000 1,20% der Beiträge.
 
-<sup>2</sup> … \*
+<sup>2</sup> … <sup>\*</sup>
 
-<sup>3</sup> … \*
+<sup>3</sup> … <sup>\*</sup>
 
-###### § 7a \* Verwaltungskostenbeitrag der Selbständigerwerbenden
+###### § 7a <sup>\*</sup>Verwaltungskostenbeitrag der Selbständigerwerbenden
 
 <sup>1</sup> Der Verwaltungskostenbeitrag der Selbständigerwerbenden richtet sich nach den AHV/IV/-EO-Beiträgen und beträgt bei einem AHV-pflichtigen Einkommen:
 
-- a. bis CHF 50'000
-- b. von CHF 50'001 bis 60'000
-- c. von CHF 60'001 bis 70'000
-- d. von CHF 70'001 bis 80'000
-- e. von CHF 80'001 bis 100'000
-- f. von CHF 100'001 bis 200'000
-- g. von CHF 200'001 bis 400'000
-- h. über CHF 400'000
+- a. bis CHF 50'000 5,0% der Beiträge;
+- b. von CHF 50'001 bis 60'000 4,0% der Beiträge;
+- c. von CHF 60'001 bis 70'000 3,5% der Beiträge;
+- d. von CHF 70'001 bis 80'000 3,0% der Beiträge;
+- e. von CHF 80'001 bis 100'000 2,5% der Beiträge;
+- f. von CHF 100'001 bis 200'000 2,0% der Beiträge;
+- g. von CHF 200'001 bis 400'000 1,5% der Beiträge;
+- h. über CHF 400'000 1,0% der Beiträge.
 
-###### § 7b \* Verwaltungskostenbeitrag der Nichterwerbstätigen
+###### § 7b <sup>\*</sup>Verwaltungskostenbeitrag der Nichterwerbstätigen
 
 <sup>1</sup> Der Verwaltungskostenbeitrag der Nichterwerbstätigen richtet sich nach den AHV/IV/EO-Bei-trägen und beträgt bei einer Bemessungsgrundlage gemäss Artikel 28 der Verordnung über die Alters- und Hinterlassenenversicherung[^2]:
 
-- a. bis CHF 2'000'000
-- b. von CHF 2'000'001 bis 3'000'000
-- c. von CHF 3'000'001 bis 3'900'000
-- d. über CHF 3'900'000
+- a. bis CHF 2'000'000 5% der Beiträge;
+- b. von CHF 2'000'001 bis 3'000'000 4% der Beiträge;
+- c. von CHF 3'000'001 bis 3'900'000 3% der Beiträge;
+- d. über CHF 3'900'000 2% der Beiträge.
 
-###### § 7c \* Verwaltungskostenbeitrag der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender
+###### § 7c <sup>\*</sup>Verwaltungskostenbeitrag der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender
 
-<sup>1</sup> Der Verwaltungskostenbeitrag der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender richtet sich nach § 7. \*
+<sup>1</sup> Der Verwaltungskostenbeitrag der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender richtet sich nach § 7. <sup>\*</sup>
 
 ###### § 8 Gemeindezweigstellen
 
-<sup>1</sup> Die Gemeindezweigstellen arbeiten nach den Weisungen der Sozialversicherungsanstalt des Kantons Basel-Landschaft. Es sind ihnen folgende Aufgaben übertragen: \*
+<sup>1</sup> Die Gemeindezweigstellen arbeiten nach den Weisungen der Sozialversicherungsanstalt des Kantons Basel-Landschaft. Es sind ihnen folgende Aufgaben übertragen: <sup>\*</sup>
 
 - a. Sie erteilen Auskunft über Fragen, die mit der Durchführung der AHV/IV und anderer übertragener Aufgaben zusammenhängen;
 - b. sie nehmen Korrespondenzen entgegen und leiten sie nötigenfalls mit ihrer Stellungnahme an die Sozialversicherungsanstalt weiter;
@@ -172,9 +170,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt zusammen mit dem Einführungsgesetz über die AHV/IV in Kraft. Sie unterliegt der Genehmigung durch die Bundesbehörden[^6].
 
-GS 31.888
-
-# Änderungstabelle - Nach Beschlussdatum
+Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
@@ -211,14 +207,16 @@ GS 31.888
 | 25.10.2016 | 01.01.2017 | § 7 Abs. 3 | aufgehoben | GS 2016.055 |
 | 25.10.2016 | 01.01.2017 | § 7c Abs. 1 | geändert | GS 2016.055 |
 | 12.12.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | GS 2017.078 |
+| 20.08.2019 | 01.01.2020 | § 1 Abs. 2<sup>bis</sup> | eingefügt | GS 2019.044 |
 
-# Änderungstabelle - Nach Paragraf
+Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 20.12.1994 | 01.01.1995 | Erstfassung | GS 31.888 |
 | § 1 | 20.04.2004 | 01.05.2004 | totalrevidiert | GS 35.91 |
 | § 1 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | GS 2017.078 |
+| § 1 Abs. 2<sup>bis</sup> | 20.08.2019 | 01.01.2020 | eingefügt | GS 2019.044 |
 | § 2 Abs. 2 | 20.04.2004 | 01.05.2004 | geändert | GS 35.91 |
 | § 3 Abs. 1, Bst. g. | 20.04.2004 | 01.05.2004 | aufgehoben | GS 35.91 |
 | § 3 Abs. 1, Bst. h. | 20.04.2004 | 01.05.2004 | geändert | GS 35.91 |
