@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/88139/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/88141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Beitragsleistungen an die Schulgemeinden
 (Beitragsverordnung)
-vom 28. September 2010 (Stand 1. Januar 2019)
+vom 28. September 2010 (Stand 1. Januar 2020)
 
 1. Beiträge an den Besoldungsaufwand
 1.1. Besoldungspauschale
@@ -24,7 +24,7 @@ Durchschnittliche Lehrerbesoldung pro Lektion
 Lektion dient die gesamte Bruttolohnsumme des Kantons pro Stufe. Die entsprechende Besoldung wird durch das erteilte Pensum pro Stufe dividiert.
 2 Der Regierungsrat legt die durchschnittliche Lehrerbesoldung pro Lektion jährlich
 fest.
-3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 20 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. *
+3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 20.1 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. *
 § 2
 Lektionenfaktor
 1 Zur Berechnung des Lektionenfaktors werden folgende Grössen verwendet:
@@ -46,8 +46,7 @@ Kindergarten:
 2.10.
 § 3
 Besoldung Schulleitung
-1 Als anrechenbare Besoldung der Schulleitung gilt die Lohnklasse 22, Normalzone
-125 %.
+1 Als anrechenbare Besoldung der Schulleitung gilt die Lohnklasse 22, Aufstiegszone 135 %. *
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -58,7 +57,7 @@ Besoldung Schulleitung
 Beitragsverordnung
 
 Die anrechenbare Besoldung der Schulleitung pro Schülerin oder Schüler ergibt
-sich aus der Berechnung des Minimalpensums gemäss § 19 Absatz 1 der Verordnung des Regierungsrates über die Volksschule 1).
+sich aus der Berechnung des Minimalpensums gemäss § 19 Absatz 1 der Verordnung des Regierungsrates über die Volksschule1).
 3 Die anrechenbare Besoldung der Schulleitung erhöht sich um den in § 1 Absatz 3
 festgelegten Satz zur Deckung der Besoldungsnebenkosten. *
 2
@@ -71,7 +70,7 @@ Besoldungspauschale
 § 5
 Beitrag für Mehrklassen auf der Primarstufe und für die Basisstufe *
 1 Als zusätzlicher Beitrag für Schülerinnen und Schüler der Basisstufe oder auf der
-Primarstufe in Mehrklassen mit drei oder mehr Klassen wird 10 % der durchschnittlichen Lehrerbesoldung pro Lektion gemäss § 1 Absatz 1 angerechnet. *
+Primarstufe in Mehrklassen mit drei oder mehr Klassen wird 10 % der durchschnittlichen Lehrerbesoldung pro Lektion gemäss § 1 Absatz 3 angerechnet. *
 § 6
 Beitrag aufgrund der Grösse einer Sekundarschule
 1 Der zusätzliche Beitrag für Sekundarschulen wird auf der Basis des Lektionenfaktors mit folgenden zusätzlichen Lektionenfaktoren angerechnet:
@@ -79,11 +78,10 @@ Beitrag aufgrund der Grösse einer Sekundarschule
 0.40;
 2. * Schulen ab 121 bis 180 Schülerinnen und Schüler:
 0.23.
-2 Schulgemeinden, bei welchen der Wechsel zur nächsten Kategorie zu einer Reduktion der Anzahl Lektionen führt, wird die Differenz zum Faktor aufgerechnet. Ausgangspunkt ist die Situation vor dem Wechsel der Kategorie.
+2 Schulgemeinden, bei welchen der Wechsel zur nächsten Kategorie zu einer Reduktion der Anzahl Lektionen führt, wird die Differenz zum Faktor aufgerechnet. Aus gangspunkt ist die Situation vor dem Wechsel der Kategorie.
 § 7
 Anzahl ausländische Schülerinnen und Schüler
-1 Die Bestimmung der Anzahl ausländischer Schülerinnen und Schüler aus fremdsprachigen Ländern richtet sich nach deren Nationalität. Doppelbürgerinnen und
--bürger mit Schweizer Bürgerrecht gelten als Schweizer.
+1 Die Bestimmung der Anzahl ausländischer Schülerinnen und Schüler aus fremdsprachigen Ländern richtet sich nach deren Nationalität. Doppelbürgerinnen und bürger mit Schweizer Bürgerrecht gelten als Schweizer.
 § 8
 Beitrag für gezielte Entlastungen
 1 Für die gezielte Entlastung von einzelnen Lehrpersonen wird den Schulgemeinden
@@ -93,7 +91,7 @@ ein Beitrag in der Höhe von Fr. 30.– pro Schülerin oder Schüler angerechnet
 
 2
 
-411.111
+RB 411.111
 
 Beitragsverordnung
 
@@ -105,8 +103,8 @@ Gebäudeaufwand
 1 Der Gebäudeaufwand ergibt sich aus dem Betrag für die Abschreibung und Verzinsung sowie dem Gebäudeunterhalt.
 2 Das Departement legt zur Berechnung der Abschreibung und Verzinsung den Investitionswert pro Schülerin oder Schüler für eine durchschnittliche Schulgemeinde
 fest, welcher sich aus dem Sollraumprogramm ergibt.
-3 Die Abschreibungsdauer beträgt linear 33 Jahre. Der Zinssatz liegt bei 2 %. Der
-Gebäudeunterhalt wird mit 2 % des Investitionswertes in der Betriebspauschale berücksichtigt. *
+3 Die Abschreibungsdauer beträgt linear 33 Jahre. Der Zinssatz liegt bei 1.5 %. Der
+Gebäudeunterhalt wird mit 3 % des Investitionswertes in der Betriebspauschale berücksichtigt. *
 4 Das Departement erlässt eine Richtlinie über die Schulbauten.
 § 10
 Betriebspauschale
@@ -116,8 +114,8 @@ Betriebspauschale
 3. * Sekundarschule:
 
 Fr. 4 500.–;
-Fr. 6 400.–;
-Fr. 8 600.–.
+Fr. 6 700.–;
+Fr. 9 000.–.
 
 3. Weitere Leistungen
 § 11
@@ -138,13 +136,17 @@ Fr. 500.– pro anerkannte Schülerin oder anerkannten Schüler aus. *
 3
 
 411.611
+§ 13a *
 
 Beitragsverordnung
 
-§ 13a * Integrationsklassen
-1 Der Kanton leistet für Mehrkosten, die mit der Führung der Integrationskurse im
+Integrationsklassen
+
+Der Kanton leistet für Mehrkosten, die mit der Führung der Integrationskurse im
 Rahmen des kantonalen Integrationsprogramms anfallen, eine jährliche Pauschale
 von Fr. 70 000.– pro Integrationsklasse. Das Departement schliesst mit den verantwortlichen Schulgemeinden Leistungsvereinbarungen ab.
+1
+
 § 14
 Abgangsentschädigung
 1 Abgangsentschädigungen nach § 22 der Verordnung des Regierungsrates über die
@@ -176,7 +178,7 @@ fest, welche zur Festlegung der Berechnungselemente notwendig sind. *
 
 4
 
-411.114
+RB 411.114
 
 Beitragsverordnung
 
@@ -234,17 +236,21 @@ Element
 Erlass
 § 1 Abs. 3
 § 1 Abs. 3
+§ 1 Abs. 3
 § 2 Abs. 1, 3.
 § 2 Abs. 2
 § 2 Abs. 2, 2.
 § 2 Abs. 2, 2.
 § 2 Abs. 2, 3.
+§ 3 Abs. 1
 § 3 Abs. 3
 § 4 Abs. 1
 §5
 § 5 Abs. 1
+§ 5 Abs. 1
 § 6 Abs. 1, 1.
 § 6 Abs. 1, 2.
+§ 9 Abs. 3
 § 9 Abs. 3
 § 10 Abs. 1, 1.
 § 10 Abs. 1, 1.
@@ -252,6 +258,8 @@ Erlass
 § 10 Abs. 1, 2.
 § 10 Abs. 1, 2.
 § 10 Abs. 1, 2.
+§ 10 Abs. 1, 2.
+§ 10 Abs. 1, 3.
 § 10 Abs. 1, 3.
 § 10 Abs. 1, 3.
 § 10 Abs. 1, 3.
@@ -274,27 +282,33 @@ Beschluss
 28.09.2010
 20.12.2011
 17.12.2013
+17.12.2019
 12.08.2014
 20.12.2011
 06.12.2016
 11.12.2018
 12.08.2014
+17.12.2019
 18.12.2012
 12.12.2017
 28.05.2013
 28.05.2013
+17.12.2019
 12.08.2014
 12.08.2014
 17.12.2013
-17.12.2013
-12.08.2014
-06.12.2016
-17.12.2013
-12.08.2014
-06.12.2016
+17.12.2019
 17.12.2013
 12.08.2014
 06.12.2016
+17.12.2013
+12.08.2014
+06.12.2016
+17.12.2019
+17.12.2013
+12.08.2014
+06.12.2016
+17.12.2019
 12.08.2014
 12.08.2014
 06.12.2016
@@ -312,27 +326,33 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2014
+01.01.2020
 01.01.2015
 01.01.2012
 01.01.2017
 01.01.2019
 01.01.2015
+01.01.2020
 01.01.2013
 01.01.2018
 01.01.2014
 01.01.2014
+01.01.2020
 01.01.2015
 01.01.2015
 01.01.2014
-01.01.2014
-01.01.2015
-01.01.2017
-01.01.2014
-01.01.2015
-01.01.2017
+01.01.2020
 01.01.2014
 01.01.2015
 01.01.2017
+01.01.2014
+01.01.2015
+01.01.2017
+01.01.2020
+01.01.2014
+01.01.2015
+01.01.2017
+01.01.2020
 01.01.2015
 01.01.2015
 01.01.2017
@@ -357,7 +377,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -388,27 +414,33 @@ Amtsblatt
 ABl. 39/2010
 51/2011
 51/2013
+51/2019
 33/2014
 51/2011
 49/2016
 50/2018
 33/2014
+51/2019
 51/2012
 50/2017
 22/2013
 22/2013
+51/2019
 33/2014
 33/2014
 51/2013
-51/2013
-33/2014
-49/2016
-51/2013
-33/2014
-49/2016
+51/2019
 51/2013
 33/2014
 49/2016
+51/2013
+33/2014
+49/2016
+51/2019
+51/2013
+33/2014
+49/2016
+51/2019
 33/2014
 33/2014
 49/2016
