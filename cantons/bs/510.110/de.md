@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/4441/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/4789/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt[^1]
 
 (Polizeiverordnung, PolV)
 
-Vom 3. Juni 1997 (Stand 1. Juli 2018)
+Vom 3. Juni 1997 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,12 +31,7 @@ beschliesst:
 
 <sup>2</sup> Die mit der Rheinpolizei sowie der Jagd- und Tierpolizei betrauten Personen sind befugt, die nötigen Anordnungen zu treffen und entsprechende Kontrollen durchzuführen.
 
-###### § 1a \* Zuständige Polizeiorgane zur Erhebung von Ordnungsbussen
-
-<sup>1</sup> Uniformierte Angehörige der Kantonspolizei sind gestützt auf folgende Bundeserlasse zur Erhebung von Ordnungsbussen ermächtigt :
-
-- a) Ordnungsbussengesetz vom 24. Juni 1970[^3].
-- b) Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz) vom 3. Oktober 1951[^4].
+###### § 1a \* …
 
 ###### § 2 Aufnahmebedingungen
 
@@ -101,6 +96,16 @@ beschliesst:
 - 3. nachdem der Rechtsgrund für eine Auslieferungshaft, Landesverweisung oder Einreisesperre entfallen ist;
 - 4. nachdem der Grund für die erkennungsdienstliche Behandlung entfallen ist und diese auf einer anderen Rechtsgrundlage beruhte.
 
+###### § 10a \* Vorgaben für Beratungsstellen nach § 37d PolG
+
+<sup>1</sup> Die zuständigen Beratungsstellen nach § 37d PolG nehmen mit der betroffenen Person innert einer Kalenderwoche Kontakt auf.
+
+<sup>2</sup> Sie erarbeiten gemeinsam mit dem Fachdepartement Datenschutzrichtlinien und lassen diese vom kantonalen Datenschutzbeauftragten prüfen.
+
+<sup>3</sup> Sie vernichten die im Rahmen von § 37d Abs. 2 und 3 PolG erhaltenen Informationen spätestens nach Ablauf von zwei Jahren seit dem letzten Datenzuwachs.
+
+<sup>4</sup> Sie liefern anonymisierte Daten zur statistischen Auswertung an das Justiz- und Sicherheitsdepartement.
+
 ###### § 11 Einsatzmittel
 
 <sup>1</sup> Einsatzmittel wie Reizstoff- und Gummischrotgewehre gelten nicht als Schusswaffen im Sinne von § 48 des Polizeigesetzes; ihre Verwendung erfolgt nach den Bestimmungen über den unmittelbaren Zwang (§ 46 PolG).
@@ -145,7 +150,7 @@ beschliesst:
 - 4. \* ein Alarmeinsatzdispositiv erarbeitet wird, das den polizeitaktischen Gegebenheiten Rechnung trägt;
 - 5. \* ...
 - 6. die Alarme still erfolgen; Ausnahmen können bewilligt werden:
-  -  wenn die Alarmierung zur Kantonspolizei gestört ist,[^5]
+  -  wenn die Alarmierung zur Kantonspolizei gestört ist,[^3]
   -  für abgelegene Objekte mit langer Anfahrtszeit,
   -  für speziell gefährdete Objekte, um die Aufmerksamkeit von Passanten zu erhöhen;
 - 7. \* der Zutritt grundsätzlich durch eine Kontaktperson, welche mit den örtlichen Gegebenheiten und spezifischen Eigenheiten vertraut ist, innerhalb von 15 Minuten gewährleistet werden kann.
@@ -241,7 +246,7 @@ unterschieden werden kann.
 
 ###### § 20 Wirksamkeit
 
-<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1997 wirksam.[^6]
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1997 wirksam.[^4]
 
 KB 11.06.1997
 
@@ -266,21 +271,23 @@ KB 11.06.1997
 | 17.05.2011 | 22.05.2011 | § 18 Abs. 1, lit. 5. | geändert | - |
 | 17.05.2011 | 22.05.2011 | § 18 Abs. 1, lit. 6. | geändert | - |
 | 17.05.2011 | 22.05.2011 | § 18 Abs. 1, lit. 7. | geändert | - |
-| 28.06.2016 | 01.07.2016 | § 1a | eingefügt | KB 02.07.2016 |
 | 22.08.2017 | 01.01.2018 | § 7 Abs. 1 | geändert | KB 26.08.2017 |
 | 29.08.2017 | 01.07.2018 | § 18 Abs. 1, lit. 7., ba) | geändert | KB 02.09.2017 |
 | 29.08.2017 | 01.07.2018 | § 18 Abs. 1, lit. 7., bb) | geändert | KB 02.09.2017 |
 | 29.08.2017 | 01.07.2018 | § 18 Abs. 1, lit. 7., bc) | geändert | KB 02.09.2017 |
 | 29.08.2017 | 01.07.2018 | § 18 Abs. 1, lit. 7., c) | eingefügt | KB 02.09.2017 |
 | 29.08.2017 | 01.07.2018 | § 18 Abs. 3 | aufgehoben | KB 02.09.2017 |
+| 17.12.2019 | 01.01.2020 | § 1a | aufgehoben | KB 21.12.2019 |
+| 17.12.2019 | 01.01.2020 | § 10a | eingefügt | KB 11.01.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.06.1997 | 01.07.1997 | Erstfassung | KB 11.06.1997 |
-| § 1a | 28.06.2016 | 01.07.2016 | eingefügt | KB 02.07.2016 |
+| § 1a | 17.12.2019 | 01.01.2020 | aufgehoben | KB 21.12.2019 |
 | § 7 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | KB 26.08.2017 |
+| § 10a | 17.12.2019 | 01.01.2020 | eingefügt | KB 11.01.2020 |
 | § 13a | 16.12.1997 | 01.01.1998 | eingefügt | - |
 | § 17 Abs. 1 | 17.05.2011 | 22.05.2011 | geändert | - |
 | § 17 Abs. 1, lit. 4. | 17.05.2011 | 22.05.2011 | geändert | - |
@@ -305,7 +312,5 @@ KB 11.06.1997
 
 [^1]: Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 51 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 18 Abs. 1 Ziff. 3 Lemma 1 und 4 sowie Abs. 3).
 [^2]: SG 510.100.
-[^3]: SR 741.03
-[^4]: SR 812.121
-[^5]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^6]: § 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Polizeigesetzes auf den 1. 7. 1999 wirksam erklärt.
+[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^4]: § 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Polizeigesetzes auf den 1. 7. 1999 wirksam erklärt.
