@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "833.11"
 title: "Verordnung zum Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/14627/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/193579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3492"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Verordnung
 zum Ergänzungsleistungsgesetz zur AHV und IV
-Vom 18. Dezember 2007 (Stand 1. Januar 2018)
+Vom 18. Dezember 2007 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf die §§ 2, 2a Abs. 1, 2c Abs. 1 sowie 16 Abs. 2 des Ergänzungsleistungsgesetzes vom 15. Februar 19731) zur AHV und IV,
+gestützt auf die §§ 2, 2a Abs. 1, 2c Abs. 1 sowie 16 Abs. 2 des Ergänzungsleistungsgesetzes zur AHV und IV vom 15. Februar 19731),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -41,7 +41,7 @@ Aufgaben der Gemeindezweigstellen
 Die Gemeindezweigstelle hat derjenigen Person, die für sich oder einer Drittperson eine Ergänzungsleistung geltend macht, nötigenfalls beim Ausfüllen
 des Anmeldeformulars behilflich zu sein.
 
-1) GS 25.130, SGS 833
+1) SGS 833
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -80,30 +80,32 @@ auf CHF 190.– pro Tag;
 c.
 im Jahr 2020
 auf CHF 180.– pro Tag;
-d.
-ab dem Jahr 2021
-auf CHF 170.– pro Tag.
+d. * im Jahr 2021
+auf CHF 170.– pro Tag;
+e. * ab dem Jahr 2022
+auf CHF 160.– pro Tag.
 2
 Der Kostenanteil der Personen gemäss Abs. 1 für Pflegeleistungen ist vollumfänglich anrechenbar.
 § 4b *
 Zusatzbeiträge
 1
-Die Finanzierungslücke für die Zusatzbeiträge gemäss § 2abis ELG AHV/IV1)
-entspricht der Differenz zwischen einerseits den anerkannten Ausgaben ohne
-Berücksichtigung der Obergrenze und andererseits der Summe aus den anrechenbaren Einnahmen gemäss Art. 11 ELG2) und der verfügten Höhe der Ergänzungsleistungen gemäss Art. 9 Abs. 1 ELG3).
+Die Finanzierungslücke für die Zusatzbeiträge gemäss § 2abis Ergänzungsleistungsgesetz zur AHV und IV 1) entspricht der Differenz zwischen einerseits
+den anerkannten Ausgaben ohne Berücksichtigung der Obergrenze und andererseits der Summe aus den anrechenbaren Einnahmen gemäss Art. 11 ELG2)
+und der verfügten Höhe der Ergänzungsleistungen gemäss Art. 9 Abs. 1 ELG3).
 2
-Die Datenmeldung gemäss § 6 Abs. 3 ELG AHV/IV4) der kantonalen Ausgleichskasse an die Einwohnergemeinden umfasst die Zusendung der Kopien
-der EL-Verfügungen an diese.
+Die Datenmeldung gemäss § 6 Abs. 3 Ergänzungsleistungsgesetz zur AHV
+und IV4) der kantonalen Ausgleichskasse an die Einwohnergemeinden umfasst
+die Zusendung der Kopien der EL-Verfügungen an diese.
 
 1)
 2)
 3)
 4)
 
-GS 2017.046, SGS 833
+SGS 833
 SR 831.30
 SR 831.30
-GS 2017.046, SGS 833
+SGS 833
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -116,12 +118,13 @@ GS 36.0471
 § 4c *
 Zusatzbeiträge, Gesuch und Verfügung
 1
-Das Gesuch um Zusatzbeiträge gemäss § 2abis ELG AHV/IV1) ist zusammen
-mit dem Antrag auf Ergänzungsleistungen der Gemeindezweigstelle einzureichen.
+Das Gesuch um Zusatzbeiträge gemäss § 2abis Ergänzungsleistungsgesetz
+zur AHV und IV1) ist zusammen mit dem Antrag auf Ergänzungsleistungen der
+Gemeindezweigstelle einzureichen.
 2
 Die Gemeindezweigstelle leitet das Gesuch um Zusatzbeiträge im Falle von
-§ 2ater Abs. 1 ELG AHV/IV2) an den Gemeinderat weiter, im Falle von
-§ 2ater Abs. 3 ELG AHV/IV3) an die kantonale Ausgleichskasse.
+§ 2ater Abs. 1 Ergänzungsleistungsgesetz zur AHV und IV 2) an den Gemeinderat weiter, im Falle von § 2ater Abs. 3 Ergänzungsleistungsgesetz zur AHV und
+IV3)an die kantonale Ausgleichskasse.
 3
 Der Gemeinderat bzw. die kantonale Ausgleichskasse verfügt die Zusatzbeiträge auf der Grundlage der Ergänzungsleistungsverfügung der kantonalen
 Ausgleichskasse.
@@ -156,9 +159,9 @@ Sie führt vor der Festlegung eine Bedarfsabklärung durch und kann dazu externe
 3)
 4)
 
-GS 2017.046, SGS 833
-GS 2017.046, SGS 833
-GS 2017.046, SGS 833
+SGS 833
+SGS 833
+SGS 833
 SR 831.30
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1203,6 +1206,26 @@ eingefügt
 
 GS 2017.047
 
+15.10.2019
+
+01.01.2020
+
+§ 4a Abs. 1, lit. d.
+
+geändert
+
+GS 2019.054
+
+15.10.2019
+
+01.01.2020
+
+§ 4a Abs. 1, lit. e.
+
+eingefügt
+
+GS 2019.054
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0471
@@ -1281,6 +1304,26 @@ GS 2017.047
 eingefügt
 
 GS 2017.047
+
+§ 4a Abs. 1, lit. d.
+
+15.10.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.054
+
+§ 4a Abs. 1, lit. e.
+
+15.10.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.054
 
 § 4b
 
@@ -1582,6 +1625,23 @@ geändert
 
 GS 37.393
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+14
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 18 Abs. 5
 
 09.05.2017
@@ -1601,23 +1661,6 @@ GS 2017.027
 geändert
 
 GS 2016.072
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-833.11
-
-14
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 18 Abs. 5, lit. c.
 
