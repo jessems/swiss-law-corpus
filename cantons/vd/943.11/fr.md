@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "943.11"
 title: "LOI sur les procédés de réclame"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/181584/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/241722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32163"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.06.2013 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 08.10.2019
+Entrée en vigueur dès le 01.01.2020 jusqu'au 14.07.2024 (Actuelle)
+Document généré le : 08.07.2024
 
 LOI
 sur les procédés de réclame
@@ -21,7 +21,6 @@ sur les procédés de réclame
 du 6 décembre 1988
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Titre I
@@ -38,10 +37,10 @@ sites, le repos public et la sécurité de la circulation des piétons et des v�
 
 la circulation routière et de ses dispositions d'application [A] .
 
-[A] Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01), ordonnance du 13.11.1962
+[A] Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01), ordonnance du 13.11.1962 sur
 
-sur les règles de la circulation routière (RS 741.11) et loi du 25.11.1974 sur la circulation routière
-(BLV 741.01)
+les règles de la circulation routière (RS 741.11) et loi du 25.11.1974 sur la circulation routière (BLV
+741.01)
 
 Art. 2
 
@@ -65,12 +64,13 @@ procédés de réclame de quelque nature qu'ils soient, perceptibles à l'extér
 a.
 
 sur un véhicule à moteur ou une remorque immatriculés, soumis à l'ordonnance fédérale
-du 27 août 1969 sur la construction et l'équipement des véhicules [C] à moins que ces véhicules
-ne soient utilisés dans un but exclusivement publicitaire ;
+du 27 août 1969 sur la construction et l'équipement des véhicules [C] à moins que ces véhicules ne
+soient utilisés dans un but exclusivement publicitaire ;
 
 b.
 
 sur des bateaux, planches à voiles et leurs accessoires ;
+
 1
 
 c.
@@ -97,25 +97,26 @@ les plaques professionnelles de petites dimensions;
 
 b.
 
-le matériel de présentation et les objets utilisés de façon temporaire dans les vitrines
-d'exposition des commerces, industries et artisanats;
+le matériel de présentation et les objets utilisés de façon temporaire dans les vitrines d'exposition
+des commerces, industries et artisanats;
 
 c.
 
-la pose temporaire d'affiches sur des bâtiments, dans le cadre de l'exercice des droits politiques
-ou religieux, ainsi que pour des manifestations organisées par des associations sans but
-lucratif.
+la pose temporaire d'affiches sur des bâtiments, dans le cadre de l'exercice des droits politiques ou
+religieux, ainsi que pour des manifestations organisées par des associations sans but lucratif.
 
 4 La signalisation touristique et la signalisation directionnelle en faveur des hôtels, restaurants et
 
 autres établissements publics, ainsi que des entreprises, sont régies par l'ordonnance fédérale
 du 5 septembre 1979 sur la signalisation routière [E] .
-[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de
 
-réclame (RSV 943.11.1)
+[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de réclame
+
+(BLV 943.11.1)
 [C] Ordonnance du 19.06.1995 concernant les exigences techniques requises pour les voitures
+
 automobiles de transport et leur remorques (RS 741.412)
-[D] Actuellement ordonnance du 14.11.1973 sur l'aviation (RS 748.01)
+[D] Ordonnance du 14.11.1973 sur l'aviation (RS 748.01)
 [E] Ordonnance du 05.09.1979 sur la signalisation routière (RS 741.21)
 
 Art. 4
@@ -128,11 +129,14 @@ dimensions, leur éclairage, le genre des sujets représentés, leur motif ou le
 nuisent au bon aspect ou à la tranquillité d'un site, d'un point de vue, d'une localité, d'un quartier, d'une
 voie publique, d'un lac ou d'un cours d'eau ou qui peuvent porter atteinte à la sécurité routière,
 notamment :
+
+6
+
 a.
 
-tout procédé de réclame sur un lac, un cours d'eau, ou sur sa rive, sauf dérogations accordées
-par le service en charge de la police des eaux[F] , à l'occasion de manifestations d'intérêt général,
-sur préavis de la municipalité ;
+tout procédé de réclame sur un lac, un cours d'eau, ou sur sa rive, sauf dérogations accordées par le
+service en charge de la police des eaux , à l'occasion de manifestations d'intérêt général, sur préavis
+de la municipalité ;
 
 b.
 
@@ -141,23 +145,22 @@ les ballons captifs publicitaires ou arborant de la publicité ;
 c.
 
 tout procédé de réclame sonore à l'extérieur, sauf dérogations accordées par la municipalité à
-l'occasion de manifestations d'intérêt général ou lors de campagnes politiques, pendant une
-période limitée ;
+l'occasion de manifestations d'intérêt général ou lors de campagnes politiques, pendant une période
+limitée ;
 
 d.
 
-tout procédé de réclame susceptible de créer une confusion avec les marques et signaux
-routiers ou de diminuer leur efficacité ;
+tout procédé de réclame susceptible de créer une confusion avec les marques et signaux routiers ou
+de diminuer leur efficacité ;
 
-6 Modifié par la Loi du 26.03.2013 entrée en vigueur le 01.06.2013
+Modifié par la loi du 26.03.2013 entrée en vigueur le 01.06.2013
 
 2
 
 e.
 
-l'utilisation d'un véhicule dépourvu de plaques de contrôle à des fins de réclame autres que
-celles destinées à vendre le véhicule.
-[F] Actuellement Direction générale de l'environnement
+l'utilisation d'un véhicule dépourvu de plaques de contrôle à des fins de réclame autres que celles
+destinées à vendre le véhicule.
 
 Art. 5
 
@@ -175,13 +178,31 @@ dépendance{4} 4
 
 1 Les procédés de réclame pour le tabac, les alcools de plus de 15 pour cent volume ainsi que les
 
-boissons distillées sucrées au sens de l'article 23bis, alinéa 2bis, de la loi fédérale sur l'alcool [G]
+boissons distillées sucrées au sens de l'article 23bis, alinéa 2bis, de la loi fédérale sur l'alcool [F]
 (alcopops), sont interdits sur le domaine public et sur le domaine privé, visible du domaine public.
-[G] Loi fédérale du 21.06.1932 sur l’alcool (RS 680)
+[F] Loi fédérale du 21.06.1932 sur l’alcool (RS 680)
+
+Art. 5b
+
+Interdiction des procédés de réclame sexistes 7
+
+1 Les procédés de réclame sexistes sont interdits sur le domaine public et sur le domaine privé, visible
+
+du domaine public.
+
+2 Est considéré comme sexiste tout procédé de réclame dans lequel : des hommes ou des femmes sont
+
+affublés de stéréotypes sexuels mettant en cause l'égalité entre les sexes ; est représentée une forme
+de soumission ou d'asservissement ou est suggéré que des actions de violence ou de domination sont
+tolérables ; les enfants ou les adolescents ne sont pas respectés par un surcroît de retenue dû à leur
+âge ; il n'existe pas de lien naturel entre la manière dont la personne est représentée et le produit vanté
+; la personne sert d'aguiche, dans une représentation purement décorative ; la sexualité est traitée de
+manière dégradante.
 
 Art. 6
 
 Autorisation préalable 6
+
 a) Principe
 
 1 Doivent être préalablement autorisées par l'autorité compétente, l'apposition, l'installation, l'utilisation
@@ -191,12 +212,20 @@ ou la modification d'un procédé de réclame.
 2 Toutes les demandes de pose d'un procédé de réclame, même dans une zone de compétence
 
 communale, doivent être soumises au préavis du département en charge des monuments, sites et
-archéologie[H] , s'il s'agit d' un site archéologique ou protégé à titre de patrimoine bâti, d'un bâtiment ou
-d'un ensemble de bâtiments classés ou figurant à l'inventaire et du département en charge de la
-nature[I] , s'il s'agit d'un site protégé au titre d'élément naturel ou paysager.
-[H] Actuellement Département des finances et des relations extérieures
+archéologie[G] , s'il s'agit d' un site archéologique ou protégé à titre de patrimoine bâti, d'un bâtiment ou
+d'un ensemble de bâtiments classés ou figurant à l'inventaire et du département en charge de la nature
+, s'il s'agit d'un site protégé au titre d'élément naturel ou paysager.
+[G] Voir l'organigramme de l'Etat de Vaud
 
-[I] Actuellement Département du territoire et de l'environnement
+4
+7
+6
+
+Modifié par la loi du 13.12.2006 entrée en vigueur le 01.07.2007
+Modifié par la loi du 18.06.2019 entrée en vigueur le 01.01.2020
+Modifié par la loi du 26.03.2013 entrée en vigueur le 01.06.2013
+
+3
 
 Art. 7
 
@@ -207,8 +236,8 @@ b) Dispense d'autorisation
 d'information ou de propagande utilisés:
 a.
 
-dans le cadre de l'exercice des droits politiques (sous réserve des articles 3, alinéa 3, lettre c et
-4, lettre c) ou religieux;
+dans le cadre de l'exercice des droits politiques (sous réserve des articles 3, alinéa 3, lettre c et 4,
+lettre c) ou religieux;
 
 b.
 
@@ -216,13 +245,8 @@ pour les communications officielles des autorités fédérales, cantonales ou co
 
 c.
 
-dans l'intérêt exclusif du public et sans aucun but de réclame: poteaux indicateurs, avis
-signalant un danger, horaires de transports publics notamment.
-
-4 Modifié par la Loi du 13.12.2006 entrée en vigueur le 01.07.2007
-6 Modifié par la Loi du 26.03.2013 entrée en vigueur le 01.06.2013
-
-3
+dans l'intérêt exclusif du public et sans aucun but de réclame: poteaux indicateurs, avis signalant un
+danger, horaires de transports publics notamment.
 
 2 De plus, le règlement communal peut prévoir la dispense d'autorisation préalable pour les procédés
 
@@ -231,6 +255,7 @@ de réclame posés sur un panneau d'affichage autorisé.
 Art. 8
 
 Péremption
+
 a) Procédés permanents
 
 1 L'autorisation est périmée après une année, si le requérant n'a pas installé le procédé de réclame
@@ -255,9 +280,9 @@ partie d'un procédé de réclame contraire à la présente loi ou à ses dispos
 
 d'un procédé de réclame mal entretenu, devenu sans objet ou dangereux.
 
-[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de
+[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de réclame
 
-réclame (RSV 943.11.1)
+(BLV 943.11.1)
 
 Titre II
 Art. 10
@@ -273,6 +298,8 @@ ou les idées pour lesquels ils font de la réclame.
 
 réclames pour compte de tiers.
 
+4
+
 3 Les enseignes sont des procédés de réclame pour compte propre, fixés à demeure, sur une ou des
 
 façades, ou à proximité immédiate de l'immeuble abritant le commerce ou l'entreprise, qui le signalent
@@ -282,6 +309,7 @@ services qu'il offre au public.
 Art. 11
 
 Procédés de réclame pour compte propre
+
 a) Nombre
 
 1 Sous réserve de l'article 13, un seul commerce - ou entreprise - ne pourra pas disposer de plus de trois
@@ -292,8 +320,6 @@ de ses activités ou des produits vendus.
 2 Il ne peut pas y avoir plus de deux procédés de réclame pour compte de tiers par façade, un seul s'il y
 
 a déjà deux autres procédés de réclame pour compte propre.
-
-4
 
 3 Ces procédés peuvent être lumineux ou éclairés pour autant que leur éclairage respecte les principes
 
@@ -323,9 +349,9 @@ enseignes.
 
 4 Le règlement alloue une surface totale pour l'ensemble des procédés apposés sur une même façade.
 
-[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de
+[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de réclame
 
-réclame (RSV 943.11.1)
+(BLV 943.11.1)
 
 Art. 13
 
@@ -336,6 +362,13 @@ c) Distance à la chaussée 2
 commerce et par entreprise et par sens de circulation. Les enseignes d'entreprise ayant leur propre
 support se trouveront à dix mètres au moins du bord extérieur de la bande d'arrêt d'urgence ou de la
 chaussée.
+
+2
+
+Modifié par la loi du 20.06.1995 entrée en vigueur le 29.08.1995
+
+5
+
 2 Au bord d'une route cantonale ou communale hors localités, seuls les procédés de réclame pour
 
 compte propre sont autorisés. Ils seront posés à une distance suffisante pour ne constituer aucun
@@ -358,11 +391,6 @@ d) Procédés de réclame en zone piétonne
 
 restreindre ou interdire les procédés de réclame posés à même le sol ou contre les devantures des
 commerces s'ils gênent le cheminement des piétons ou des handicapés.
-
-2 Modifié par la Loi du 20.06.1995 entrée en vigueur le 29.08.1995
-
-5
-
 2 Le règlement communal peut prévoir des autorisations limitées pour les ventes de soldes et
 
 liquidations.
@@ -381,29 +409,35 @@ des garages et des établissements publics.
 
 temporaires.
 
-[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de
+[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de réclame
 
-réclame (RSV 943.11.1)
+(BLV 943.11.1)
 
 Art. 16
 
 Procédés de réclame pour compte de tiers 6
+
 a) Hors des localités
 
 1 Les procédés de réclame pour compte de tiers sont interdits hors des localités.
-2 Le département en charge des procédés de réclame (ci-après : le département)[J] , après avoir pris
+2 Le département en charge des procédés de réclame (ci-après : le département) , après avoir pris l'avis
 
-l'avis des communes intéressées ou sur leurs propositions, peut accorder des dérogations à cette
-règle :
+des communes intéressées ou sur leurs propositions, peut accorder des dérogations à cette règle :
+
+6
+
 a.
 
 en faveur de manifestations d'intérêt général ;
 
 b.
 
-à l'occasion de manifestations d'intérêt général, à leurs abords immédiats et pendant la durée
-des manifestations uniquement.
-[J] Actuellement Département des infrastructures et des ressources humaines
+à l'occasion de manifestations d'intérêt général, à leurs abords immédiats et pendant la durée des
+manifestations uniquement.
+
+Modifié par la loi du 26.03.2013 entrée en vigueur le 01.06.2013
+
+6
 
 Art. 17
 
@@ -418,10 +452,6 @@ cet effet, de façon permanente ou temporaire, par l'autorité compétente.
 
 du public. Elles veilleront au bon ordre de ces emplacements.
 
-6 Modifié par la Loi du 26.03.2013 entrée en vigueur le 01.06.2013
-
-6
-
 Titre III
 Art. 18
 
@@ -434,9 +464,9 @@ d'application de la présente loi, destiné à assurer la protection des sites e
 public et la sécurité de la circulation des piétons et des véhicules.
 2 En l'absence de règlement communal [B] , les dispositions du règlement cantonal s'appliquent.
 
-[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de
+[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de réclame
 
-réclame (RSV 943.11.1)
+(BLV 943.11.1)
 
 Art. 19
 
@@ -454,9 +484,15 @@ Art. 20
 1 L'autorisation d'un procédé de réclame fait l'objet d'un émolument perçu par l'autorité compétente.
 2 Le tarif des émoluments est fixé par voie réglementaire [B] .
 
-[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de
+[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de réclame
 
-réclame (RSV 943.11.1)
+(BLV 943.11.1)
+
+3
+
+Modifié par la loi du 03.05.2005 entrée en vigueur le 01.07.2005
+
+7
 
 Titre V
 Art. 21
@@ -479,11 +515,6 @@ c.
 
 il approuve les règlements communaux;
 
-3 Modifié par la Loi du 03.05.2005 entrée en vigueur le 01.07.2005
-1 Modifié par la Loi du 27.02.1991 entrée en vigueur le 01.07.1991
-
-7
-
 Art. 22
 
 Département 2, 4, 6
@@ -501,19 +532,46 @@ Art. 23
 
 Municipalité 2
 
-1 La municipalité est chargée de l'application de la loi et de ses dispositions d'exécution sur tout le
+1 La municipalité est chargée de l'application de la loi et de ses dispositions d'exécution[B] sur tout le
 
 territoire communal, à l'exception d'une bande de dix mètres depuis le bord de la bande d'arrêt
 d'urgence ou de la chaussée le long d'une autoroute ou d'une semi-autoroute.
 
+[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de réclame
+
+(BLV 943.11.1)
+
 Art. 24
 
-Commission consultative sur les procédés de réclame
+Commission consultative sur les procédés de réclame 7
 
 1 La Commission consultative sur les procédés de réclame désignée par le Conseil d'Etat préavise sur
 
-toutes les questions qui relèvent de l'application de la loi et de ses dispositions d'exécution et qui lui
-sont soumises par le département ou les municipalités.
+toutes les questions qui relèvent de l'application de la loi et de ses dispositions d'exécution[B].
+
+2 Elle peut être saisie notamment par l'administration cantonale, les municipalités, les sociétés
+
+d'affichage ou la population.
+
+[B] Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de réclame
+
+(BLV 943.11.1)
+
+1
+3
+2
+4
+6
+7
+
+Modifié par la loi du 27.02.1991 entrée en vigueur le 01.07.1991
+Modifié par la loi du 03.05.2005 entrée en vigueur le 01.07.2005
+Modifié par la loi du 20.06.1995 entrée en vigueur le 29.08.1995
+Modifié par la loi du 13.12.2006 entrée en vigueur le 01.07.2007
+Modifié par la loi du 26.03.2013 entrée en vigueur le 01.06.2013
+Modifié par la loi du 18.06.2019 entrée en vigueur le 01.01.2020
+
+8
 
 Art. 25
 
@@ -544,16 +602,9 @@ conditions de l'autorisation ou du permis écrits;
 
 b.
 
-qui, en qualité de bénéficiaires de la réclame, de propriétaires, locataires ou gérants des
-immeubles ou meubles utilisés pour la réclame, tolèrent l'apposition, l'installation ou l'utilisation
-d'un procédé de réclame contraire aux dispositions légales ou réglementaires.
-
-2 Modifié par la Loi du 20.06.1995 entrée en vigueur le 29.08.1995
-4 Modifié par la Loi du 13.12.2006 entrée en vigueur le 01.07.2007
-6 Modifié par la Loi du 26.03.2013 entrée en vigueur le 01.06.2013
-1 Modifié par la Loi du 27.02.1991 entrée en vigueur le 01.07.1991
-
-8
+qui, en qualité de bénéficiaires de la réclame, de propriétaires, locataires ou gérants des immeubles
+ou meubles utilisés pour la réclame, tolèrent l'apposition, l'installation ou l'utilisation d'un procédé de
+réclame contraire aux dispositions légales ou réglementaires.
 
 Art. 28
 
@@ -568,14 +619,22 @@ Art. 29
 
 Poursuite des infractions 5
 
-1 Les contraventions se poursuivent conformément à la loi sur les contraventions [K] .
+1 Les contraventions se poursuivent conformément à la loi sur les contraventions [H] .
 2 Dans les limites de leurs compétences, les communes répriment les infractions à la présente loi
 
 conformément à la loi sur les contraventions.
 
 3 La poursuite des infractions tombant sous le coup d'autres lois pénales demeure réservée.
 
-[K] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[H] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+
+1
+5
+
+Modifié par la loi du 27.02.1991 entrée en vigueur le 01.07.1991
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+
+9
 
 Titre VII
 
@@ -605,7 +664,8 @@ Art. 32
 l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
 vigueur.
 
-5 Modifié par la Loi du 19.05.2009 entrée en vigueur le 01.01.2011
-4 Modifié par la Loi du 13.12.2006 entrée en vigueur le 01.07.2007
+4
 
-9
+Modifié par la loi du 13.12.2006 entrée en vigueur le 01.07.2007
+
+10
