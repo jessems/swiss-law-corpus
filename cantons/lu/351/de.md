@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/54465/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/54466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Januar 2019)
+vom 6. April 2004 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998 1, auf § 81 des Personalgesetzes vom 26. Juni 20012 und auf Artikel 7 des Polizeikonkordats Zentralschweiz
@@ -297,7 +297,7 @@ Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 Willisau: Willisau, Gettnau, Hergiswil, Menznau
 2.
 Pfaffnau: Pfaffnau, Roggliswil
-3. * Schötz: Schötz, Alberswil, Ebersecken, Egolzwil, Ettiswil, Nebikon, Wauwil
+3. * Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
 4.
 Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
 5.
@@ -349,8 +349,7 @@ k.
 Leutnant
 l.
 Oberleutnant
-m.
-Hauptmann
+m. Hauptmann
 n.
 Major
 o.
@@ -369,10 +368,10 @@ Den einzelnen Funktionen werden in der Regel folgende Grade zugeordnet:
 
 Funktionen
 
-Dienstgrade
-
 Allgemeiner Polizeidienst:
 Leitung Dienst- oder Fachgruppe:
+
+Dienstgrade
 
 Anwärter, Polizist, Gefreiter, Korporal
 Korporal, Wachtmeister, Wachtmeister
@@ -387,14 +386,15 @@ Oberleutnant, Hauptmann, Major, Oberstleutnant
 2
 Ist zur Ausübung einer Tätigkeit ein höherer Dienstgrad angezeigt, kann die zuständige
 Wahlbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad zuweisen.
-3
-
-Der Dienstgrad der Kommandantin oder des Kommandanten wird von der Vorsteherin
-oder vom Vorsteher des Justiz- und Sicherheitsdepartementes festgelegt.
 
 Nr. 351
 
 7
+
+3
+
+Der Dienstgrad der Kommandantin oder des Kommandanten wird von der Vorsteherin
+oder vom Vorsteher des Justiz- und Sicherheitsdepartementes festgelegt.
 
 § 12
 
@@ -520,6 +520,7 @@ Ingress
 § 9 Abs. 1, f., 2.
 § 9 Abs. 1, f., 6.
 § 9 Abs. 1, g., 3.
+§ 9 Abs. 1, g., 3.
 § 9 Abs. 1, g., 6.
 § 9 Abs. 1, h., 3.
 Titel 5
@@ -574,6 +575,7 @@ Beschlussdatum
 04.12.2012
 09.12.2008
 04.12.2012
+20.08.2019
 13.12.2005
 04.12.2012
 14.12.2010
@@ -628,6 +630,7 @@ Inkrafttreten
 01.01.2013
 01.01.2009
 01.01.2013
+01.01.2020
 01.01.2006
 01.01.2013
 01.01.2011
@@ -671,6 +674,7 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -736,6 +740,7 @@ G 2008 476
 G 2012 349
 G 2008 476
 G 2012 349
+G 2019-036
 G 2005 501
 G 2012 349
 G 2010 358
@@ -800,6 +805,7 @@ Beschlussdatum
 27.11.2018
 27.11.2018
 27.11.2018
+20.08.2019
 
 Inkrafttreten
 01.05.2004
@@ -854,6 +860,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 
 Element
 Erlass
@@ -908,6 +915,7 @@ Ingress
 § 8 Abs. 2
 § 8a
 § 8a Abs. 1
+§ 9 Abs. 1, g., 3.
 
 Änderung
 Erstfassung
@@ -961,6 +969,7 @@ eingefügt
 eingefügt
 geändert
 Titel geändert
+geändert
 geändert
 
 Fundstelle G
@@ -1016,3 +1025,4 @@ G 2018-097
 G 2018-097
 G 2018-097
 G 2018-097
+G 2019-036
