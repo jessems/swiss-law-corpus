@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.100"
 title: "Reglement welches die Ausführungsbestimmungen zum Schutz gegen Feuer und Naturelemente festlegt"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.100/versions/1446/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.100/versions/2628/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18947"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>organisant l'exécution du service de protection contre l'incendie
 
 (RPIEN)
 
-du 12.12.2001 (état 01.01.2012)
+du 12.12.2001 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -259,9 +259,9 @@ arrête:
 
 <sup>1</sup> Le réseau d'hydrantes est constitué de telle façon que les sapeurs-pompiers soient assurés d'une pression de cinq bars à la lance lorsqu'ils interviennent au niveau le plus élevé des immeubles desservis par une borne hydrante.
 
-<sup>2</sup> En cas de nécessité, pour les bâtiments élevés, une pompe assurant la pression nécessaire pourra être exigée comme moyen de protection intérieure de l'immeuble.
+<sup>2</sup> En cas de nécessité, pour les bâtiments élevés, une pompe assurant la pression nécessaire pourra être exigée comme moyen de protection intérieure de l'immeuble. \*
 
-<sup>3</sup> Dans les localités équipées d'hydrantes, chaque immeuble doit être protégé par une borne, d'un type reconnu par l'OCF, sise dans un rayon de 100 mètres.
+<sup>3</sup> Dans les zones à bâtir, chaque immeuble doit être protégé par une borne hydrante, d'un type reconnu par l'OCF, sise à une distance maximale de 100 mètres. Hors zones à bâtir, la distance maximale est fixée à 400 mètres. \*
 
 ###### Art. 21 Corps de sapeurs-pompiers d'établissements (art. 18 LPIEN)
 
@@ -470,7 +470,7 @@ arrête:
 
 ###### Art. 40 Subventionnement aux communes (art. 38 LPIEN)
 
-<sup>1</sup> Les subventions sont uniquement octroyées aux communes dont le service du feu respecte les exigences du concept cantonal. \*
+<sup>1</sup> Les subventions sont uniquement octroyées aux communes respectant les directives du département et dont le service du feu respecte les exigences du concept cantonal. \*
 
 - a) \* …
 - b) \* …
@@ -481,10 +481,20 @@ arrête:
 
 <sup>3</sup> Les subventions suivantes sont octroyées, sur présentation des factures originales acquittées: \*
 
-- a) \* 43 pour cent du prix d'achat des effets d'habillement, équipement, engins et véhicules des CSP et pour la construction de locaux pour le service du feu;
+- a) \* 43 pour cent du prix d'achat des effets d'habillement, équipement, matériel de radiocommunication Polycom et d’alarme, engins et véhicules des CSP et pour la construction de locaux pour le service du feu;
 - b) \* …
-- c) \* 13 pour cent du coût effectif des travaux de construction de réservoirs et d'adductions d'eau pour desservir des hydrantes, après déduction des parts évaluées par le service de travaux exécutés pour les besoins de l'alimentation en eau potable ou pour l'irrigation.
+- c) \* un montant forfaitaire de 1'000 francs pour la pose d'une nouvelle borne hydrante, selon les modalités fixées par le département.
 - d) \* …
+
+<sup>3<sup>bis</sup></sup> Un montant forfaitaire annuel, fixé par le département, est octroyé pour chaque borne hydrante opérationnelle de manière permanente, sur présentation d'un justificatif. Ce montant couvre: \*
+
+- a) la planification générale et les plans des hydrantes;
+- b) les projets, les plans de construction et les travaux de construction;
+- c) l'approvisionnement en eau;
+- d) les stations de pompage, les réservoirs, la réserves incendie et les télécommandes;
+- e) les travaux de canalisation;
+- f) les colonnes sèches;
+- g) le contrôle et l'entretien des installations.
 
 <sup>4</sup> … \*
 
@@ -493,7 +503,8 @@ arrête:
 - a) sur le prix d'achat de terrains en faveur du service du feu;
 - b) sur les taxes d'autorisations de construire, impôts, intérêts de construction, frais d'inauguration;
 - c) sur les acquisitions de matériel d'occasion, à moins que celui-ci ait été expertisé préalablement par le service et reconnu particulièrement avantageux;
-- d) sur les travaux de contrôle et d'entretien du matériel et des installations.
+- d) \* sur les travaux de contrôle et d'entretien du matériel et des installations, excepté pour les cas prévus à l'al. 3<sup>bis</sup>, let. g;
+- e) \* pour le remplacement d'une borne hydrante existante.
 
 <sup>6</sup> Le droit aux subventions est lié aux règlements concernant les adjudications de travaux subventionnés et aux formalités de contrôle ordonnées par l'Etat. \*
 
@@ -548,6 +559,14 @@ arrête:
 <sup>2</sup> Durant cette période, les communes qui ne correspondent pas au concept cantonal obtiennent pour le matériel des sapeurs-pompiers une subvention de 33 pour cent.
 
 <sup>3</sup> Dès le 1<sup>er</sup> janvier 2013, pour les corps de sapeurs-pompiers des communes qui ne respectent pas le concept cantonal, plus aucune subvention ne sera octroyée.
+
+# T3 Disposition transitoire de la modification du 12.02.2020 \*
+
+###### Art. T3-1 \*
+
+<sup>1</sup> L'ancien droit reste applicable pour les demandes de subvention pendantes lors de l'entrée en vigueur du nouveau système de subventionnement des bornes hydrantes jusqu'à l'envoi du décompte final à l'OCF, mais jusqu'au 31 décembre 2023 au plus tard.
+
+<sup>2</sup> Durant la phase d’introduction du nouveau matériel de radiocommunication Polycom et d’alarme, le taux de subvention est de 60 pour cent jusqu’à l’équipement initial complet des CSP, mais jusqu’au 31 décembre 2024 au plus tard.
 
 RCV BO/Abl. 51/2001
 
@@ -647,6 +666,16 @@ RCV BO/Abl. 51/2001
 | 21.12.2011 | 01.01.2012 | Art. 40 al. 4 | abrogé | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Titre T2 | introduit | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. T2-1 | introduit | BO/Abl. 52/2011 |
+| 12.02.2020 | 01.01.2020 | Art. 20 al. 2 | modifié | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 20 al. 3 | modifié | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 al. 1 | modifié | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 al. 3, a) | modifié | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 al. 3, c) | modifié | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 al. 3<sup>bis</sup> | introduit | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 al. 5, d) | modifié | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. 40 al. 5, e) | introduit | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Titre T3 | introduit | RO/AGS 2020-023 |
+| 12.02.2020 | 01.01.2020 | Art. T3-1 | introduit | RO/AGS 2020-023 |
 
 # Tableau des modifications par disposition
 
@@ -684,6 +713,8 @@ RCV BO/Abl. 51/2001
 | Art. 17 al. 1, c) | 25.06.2008 | 01.01.2009 | abrogé | BO/Abl. 30/2008 |
 | Art. 17 al. 2 | 25.06.2008 | 01.01.2009 | introduit | BO/Abl. 30/2008 |
 | Art. 17 al. 3 | 25.06.2008 | 01.01.2009 | introduit | BO/Abl. 30/2008 |
+| Art. 20 al. 2 | 12.02.2020 | 01.01.2020 | modifié | RO/AGS 2020-023 |
+| Art. 20 al. 3 | 12.02.2020 | 01.01.2020 | modifié | RO/AGS 2020-023 |
 | Art. 21 al. 1 | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
 | Art. 21 al. 2 | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
 | Art. 22 | 25.06.2008 | 01.01.2009 | révisé totalement | BO/Abl. 30/2008 |
@@ -712,6 +743,7 @@ RCV BO/Abl. 51/2001
 | Art. 36 al. 3 | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
 | Art. 38 al. 1, c) | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
 | Art. 40 al. 1 | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
+| Art. 40 al. 1 | 12.02.2020 | 01.01.2020 | modifié | RO/AGS 2020-023 |
 | Art. 40 al. 1, a) | 25.06.2008 | 01.01.2009 | abrogé | BO/Abl. 30/2008 |
 | Art. 40 al. 1, b) | 25.06.2008 | 01.01.2009 | abrogé | BO/Abl. 30/2008 |
 | Art. 40 al. 1, c) | 25.06.2008 | 01.01.2009 | abrogé | BO/Abl. 30/2008 |
@@ -720,14 +752,19 @@ RCV BO/Abl. 51/2001
 | Art. 40 al. 3 | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
 | Art. 40 al. 3, a) | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
 | Art. 40 al. 3, a) | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
+| Art. 40 al. 3, a) | 12.02.2020 | 01.01.2020 | modifié | RO/AGS 2020-023 |
 | Art. 40 al. 3, b) | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
 | Art. 40 al. 3, b) | 21.12.2011 | 01.01.2012 | abrogé | BO/Abl. 52/2011 |
 | Art. 40 al. 3, c) | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
 | Art. 40 al. 3, c) | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
+| Art. 40 al. 3, c) | 12.02.2020 | 01.01.2020 | modifié | RO/AGS 2020-023 |
 | Art. 40 al. 3, d) | 25.06.2008 | 01.01.2009 | abrogé | BO/Abl. 30/2008 |
+| Art. 40 al. 3<sup>bis</sup> | 12.02.2020 | 01.01.2020 | introduit | RO/AGS 2020-023 |
 | Art. 40 al. 4 | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
 | Art. 40 al. 4 | 21.12.2011 | 01.01.2012 | abrogé | BO/Abl. 52/2011 |
 | Art. 40 al. 5 | 25.06.2008 | 01.01.2009 | introduit | BO/Abl. 30/2008 |
+| Art. 40 al. 5, d) | 12.02.2020 | 01.01.2020 | modifié | RO/AGS 2020-023 |
+| Art. 40 al. 5, e) | 12.02.2020 | 01.01.2020 | introduit | RO/AGS 2020-023 |
 | Art. 40 al. 6 | 25.06.2008 | 01.01.2009 | introduit | BO/Abl. 30/2008 |
 | Art. 41 al. 1 | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
 | Art. 42 al. 1 | 25.06.2008 | 01.01.2009 | modifié | BO/Abl. 30/2008 |
@@ -744,3 +781,5 @@ RCV BO/Abl. 51/2001
 | Art. T1-1 | 25.06.2008 | 01.01.2009 | introduit | BO/Abl. 30/2008 |
 | Titre T2 | 21.12.2011 | 01.01.2012 | introduit | BO/Abl. 52/2011 |
 | Art. T2-1 | 21.12.2011 | 01.01.2012 | introduit | BO/Abl. 52/2011 |
+| Titre T3 | 12.02.2020 | 01.01.2020 | introduit | RO/AGS 2020-023 |
+| Art. T3-1 | 12.02.2020 | 01.01.2020 | introduit | RO/AGS 2020-023 |
