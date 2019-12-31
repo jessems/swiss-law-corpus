@@ -5,658 +5,326 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/752"
 title: "Legge federale del 18 marzo 2016 sui servizi di certificazione nel campo della firma elettronica e di altre applicazioni di certificati digitali (Legge sulla firma elettronica)"
 short: "FiEle"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/752/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-752-20170101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/752/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2016-752-20200101-it-xml-5.xml"
+format: "akn"
 ---
 
-Legge federale
-sui servizi di certificazione nel campo della firma
-elettronica e di altre applicazioni di certificati digitali
-
 943.03
+
+Legge federale <br>sui servizi di certificazione nel campo della firma <br>elettronica e di altre applicazioni di certificati digitali
 
 (Legge sulla firma elettronica, FiEle)
-del 18 marzo 2016 (Stato 1° gennaio 2017)
+
+del 18 marzo 2016 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 95 capoverso 1 e 122 capoverso 1 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 15 gennaio 20142,
+
+visti gli articoli 95 capoverso 1 e 122 capoverso 1 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 15 gennaio 2014[^2],
+
 decreta:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto e scopo
+###### Art. 1 Oggetto e scopo
 
-1 La presente legge definisce:
+<sup>1</sup>
 
-a.
+La presente legge definisce:
 
-i requisiti posti alla qualità di determinati certificati digitali e alla loro utilizzazione;
+- a. i requisiti posti alla qualità di determinati certificati digitali e alla loro utilizzazione;
+- b. le condizioni alle quali i prestatori di servizi di certificazione nel campo della firma elettronica e di altre applicazioni di certificati digitali (servizi di certificazione) possono essere riconosciuti;
+- c. i diritti e gli obblighi dei prestatori di servizi di certificazione riconosciuti.
 
-b.
+<sup>2</sup> Essa non disciplina gli effetti giuridici dell’utilizzazione di certificati digitali, ad eccezione della responsabilità di cui agli articoli 17 e 18.
 
-le condizioni alle quali i prestatori di servizi di certificazione nel campo della firma elettronica e di altre applicazioni di certificati digitali (servizi di certificazione) possono essere riconosciuti;
+<sup>3</sup>
 
-c.
+Ha lo scopo di:
 
-i diritti e gli obblighi dei prestatori di servizi di certificazione riconosciuti.
+- a. promuovere un’ampia offerta di servizi di certificazione sicuri;
+- b. favorire l’utilizzazione di certificati digitali, firme elettroniche e sigilli elettronici;
+- c. permettere il riconoscimento internazionale dei prestatori di servizi di certificazione e delle loro prestazioni.
 
-2 Essa non disciplina gli effetti giuridici dell’utilizzazione di certificati digitali, ad
-
-eccezione della responsabilità di cui agli articoli 17 e 18.
-3 Ha lo scopo di:
-
-a.
-
-promuovere un’ampia offerta di servizi di certificazione sicuri;
-
-b.
-
-favorire l’utilizzazione di certificati digitali, firme elettroniche e sigilli elettronici;
-
-c.
-
-permettere il riconoscimento internazionale dei prestatori di servizi di certificazione e delle loro prestazioni.
-
-Art. 2
-
-Definizioni
+###### Art. 2 Definizioni
 
 Nella presente legge s’intende per:
-a.
 
-firma elettronica: dati in forma elettronica allegati oppure connessi tramite
-associazione logica ad altri dati elettronici e utilizzati per la loro autenticazione;
+- a. *firma elettronica**:*dati in forma elettronica allegati oppure connessi tramite associazione logica ad altri dati elettronici e utilizzati per la loro autenticazione;
+- b.
+  *firma elettronica avanzata**:*firma elettronica che soddisfa i seguenti requisiti:
+  - 1. è attribuita esclusivamente al titolare,
+  - 2. permette di identificare il titolare,
+  - 3. è creata con mezzi sui quali il titolare può conservare il proprio controllo esclusivo,
+  - 4. è collegata ai dati ai quali si riferisce in modo tale che una successiva modifica dei dati sia riconoscibile;
+- c. *firma elettronica regolamentata:*firma elettronica avanzata creata utilizzando un dispositivo sicuro per la creazione della firma secondo l’articolo 6 e fondata su un certificato regolamentato e rilasciato a una persona fisica valido al momento della creazione della firma elettronica;
+- d. *sigillo elettronico regolamentato:*firma elettronica avanzata creata utilizzando un dispositivo sicuro per la creazione del sigillo secondo l’articolo 6 e fondata su un certificato regolamentato rilasciato a un’unità IDI secondo l’articolo 3 capoverso 1 lettera c della legge federale del 18 giugno 2010[^3] sul numero d’identificazione delle imprese (LIDI) valido al momento della creazione del sigillo elettronico;
+- e. *firma elettronica qualificata**:*firma elettronica regolamentata fondata su un certificato qualificato;
+- f. *certificato digitale*: attestato digitale che attribuisce la chiave pubblica di una coppia asimmetrica di chiavi crittografiche al suo titolare;
+- g. *certificato regolamentato:* certificato digitale che soddisfa i requisiti dell’articolo 7 ed è stato rilasciato da un prestatore di servizi di certificazione riconosciuto secondo la presente legge;
+- h. *certificato qualificato**:*certificato regolamentato che soddisfa i requisiti dell’articolo 8;
+- i. *marca temporale elettronica**:*conferma dell’esistenza di determinati dati digitali in un dato momento;
+- j. *marca temporale elettronica qualificata**:*marca temporale elettronica generata da un prestatore di servizi di certificazione riconosciuto secondo la presente legge e corredata di un sigillo elettronico regolamentato;
+- k. *prestatore di servizi di certificazione**:* organismo che certifica dati in ambito elettronico e che rilascia a tal fine certificati digitali;
+- l. *organismo di riconoscimento**:* organismo che, in base alla legislazione federale sugli ostacoli tecnici al commercio[^4], è accreditato per riconoscere e sorvegliare i prestatori di servizi di certificazione.
 
-RU 2016 4651
-1
-RS 101
-2
-FF 2014 913
+# Sezione 2: Riconoscimento dei prestatori di servizi di certificazione
 
-1
+###### Art. 3 Condizioni del riconoscimento
 
-943.03
+<sup>1</sup>
 
-3
-4
+Quali prestatori di servizi di certificazione possono essere riconosciute le persone fisiche o giuridiche che:
 
-2
+- a. sono iscritte nel registro di commercio;
+- b. sono in grado di fornire e gestire certificati qualificati conformemente ai requisiti della presente legge;
+- c. impiegano personale munito delle conoscenze, dell’esperienza e delle qualifiche necessarie;
+- d. utilizzano sistemi e prodotti informatici, in particolare dispositivi affidabili e sicuri per la creazione di una firma e di un sigillo;
+- e. possiedono risorse o garanzie finanziarie sufficienti;
+- f. stipulano le assicurazioni necessarie alla copertura della responsabilità prevista dall’articolo 17 e delle spese che possono comportare le misure previste nell’articolo 14 capoversi 2 e 3;
+- g. assicurano l’osservanza del diritto applicabile, in particolare della presente legge e delle relative disposizioni d’esecuzione.
 
-Esercizio del commercio
+<sup>2</sup>
 
-b.
+Le condizioni previste nel capoverso 1 si applicano anche ai prestatori di servizi di certificazione esteri. Se un prestatore estero è già riconosciuto da un organismo estero, l’organismo svizzero può riconoscerlo se è provato che:
 
-firma elettronica avanzata: firma elettronica che soddisfa i seguenti requisiti:
-1. è attribuita esclusivamente al titolare,
-2. permette di identificare il titolare,
-3. è creata con mezzi sui quali il titolare può conservare il proprio controllo esclusivo,
-4. è collegata ai dati ai quali si riferisce in modo tale che una successiva
-modifica dei dati sia riconoscibile;
+- a. il riconoscimento è stato accordato secondo il diritto estero;
+- b. le norme del diritto estero determinanti per il riconoscimento sono equivalenti a quelle del diritto svizzero;
+- c. l’organismo di riconoscimento estero possiede qualifiche equivalenti a quelle richieste all’organismo di riconoscimento svizzero;
+- d. l’organismo di riconoscimento estero garantisce all’organismo di riconoscimento svizzero di collaborare per la sorveglianza in Svizzera del prestatore.
 
-c.
+<sup>3</sup> Le unità amministrative della Confederazione, dei Cantoni e dei Comuni possono essere riconosciute quali prestatori di servizi di certificazione anche se non sono iscritte nel registro di commercio.
 
-firma elettronica regolamentata: firma elettronica avanzata creata utilizzando un dispositivo sicuro per la creazione della firma secondo l’articolo 6 e
-fondata su un certificato regolamentato e rilasciato a una persona fisica valido al momento della creazione della firma elettronica;
+###### Art. 4 Designazione dell’organismo di accreditamento
 
-d.
+<sup>1</sup> Il Consiglio federale designa l’organismo competente per l’accreditamento degli organismi di riconoscimento (organismo di accreditamento).
 
-sigillo elettronico regolamentato: firma elettronica avanzata creata utilizzando un dispositivo sicuro per la creazione del sigillo secondo l’articolo 6 e
-fondata su un certificato regolamentato rilasciato a un’unità IDI secondo
-l’articolo 3 capoverso 1 lettera c della legge federale del 18 giugno 20103 sul
-numero d’identificazione delle imprese (LIDI) valido al momento della
-creazione del sigillo elettronico;
+<sup>2</sup> Se nessun organismo è stato accreditato per il riconoscimento, il Consiglio federale designa l’organismo di accreditamento o un altro organismo appropriato quale organismo di riconoscimento.
 
-e.
+###### Art. 5 Lista dei prestatori di servizi di certificazione riconosciuti
 
-firma elettronica qualificata: firma elettronica regolamentata fondata su un
-certificato qualificato;
+<sup>1</sup> Gli organismi di riconoscimento annunciano all’organismo di accreditamento i prestatori di servizi di certificazione da essi riconosciuti.
 
-f.
+<sup>2</sup> L’organismo di accreditamento mette a disposizione del pubblico la lista dei prestatori di servizi di certificazione riconosciuti.
 
-certificato digitale: attestato digitale che attribuisce la chiave pubblica di una
-coppia asimmetrica di chiavi crittografiche al suo titolare;
+# Sezione 3: Generazione, memorizzazione e utilizzazione di chiavi crittografiche
 
-g.
+###### Art. 6
 
-certificato regolamentato: certificato digitale che soddisfa i requisiti dell’articolo 7 ed è stato rilasciato da un prestatore di servizi di certificazione
-riconosciuto secondo la presente legge;
+<sup>1</sup> Il Consiglio federale disciplina la generazione, la memorizzazione e l’utilizzazione di chiavi crittografiche che possono essere oggetto di certificati regolamentati ai sensi della presente legge; garantisce in proposito un elevato livello di sicurezza, conforme all’evoluzione tecnologica.
 
-h.
+<sup>2</sup>
 
-certificato qualificato: certificato regolamentato che soddisfa i requisiti
-dell’articolo 8;
+I sistemi di generazione, memorizzazione e utilizzazione di chiavi crittografiche private, in particolare i dispositivi per la creazione di una firma e di un sigillo, devono almeno garantire che le chiavi:
 
-i.
+- a. possano comparire in pratica soltanto una volta e la loro segretezza sia sufficientemente assicurata;
+- b. non possano, con un margine di sicurezza sufficiente, essere individuate per deduzione e che la loro utilizzazione sia protetta da contraffazioni grazie all’impiego della tecnologia disponibile;
+- c. possano essere protette in modo affidabile dal legittimo titolare contro l’abuso da parte di terzi.
 
-marca temporale elettronica: conferma dell’esistenza di determinati dati digitali in un dato momento;
+# Sezione 4: Certificati regolamentati
 
-j.
+###### Art. 7 Requisiti per tutti i certificati regolamentati
 
-marca temporale elettronica qualificata: marca temporale elettronica generata da un prestatore di servizi di certificazione riconosciuto secondo la presente legge e corredata di un sigillo elettronico regolamentato;
+<sup>1</sup> Un certificato regolamentato può essere rilasciato a persone fisiche e unità IDI.
 
-k.
+<sup>2</sup>
 
-prestatore di servizi di certificazione: organismo che certifica dati in ambito
-elettronico e che rilascia a tal fine certificati digitali;
+Contiene le seguenti informazioni:
 
-l.
+- a. il numero di serie;
+- b. l’indicazione che si tratta di un certificato regolamentato;
+- c. il nome o la designazione del titolare della relativa chiave crittografica privata; in caso di possibile confusione, il nome o la designazione devono essere completati da un attributo distintivo;
+- d. per le persone fisiche, se del caso lo pseudonimo, designato come tale, al posto del nome;
+- e. per le unità IDI, il numero di identificazione dell’impresa secondo la LIDI[^5];
+- f. la chiave crittografica pubblica;
+- g. la durata di validità;
+- h. il nome, lo Stato di domicilio e il sigillo elettronico regolamentato del prestatore di servizi di certificazione che rilascia il certificato.
 
-organismo di riconoscimento: organismo che, in base alla legislazione federale sugli ostacoli tecnici al commercio4, è accreditato per riconoscere e sorvegliare i prestatori di servizi di certificazione.
+<sup>3</sup>
 
-RS 431.03
-RS 946.51, 946.511, 946.512, 946.513.7
+Il certificato può inoltre contenere gli elementi seguenti:
 
-L sulla firma elettronica
+- a. le qualità specifiche del titolare della relativa chiave crittografica privata, ad esempio la qualifica professionale;
+- b. per le persone fisiche, l’indicazione che sono autorizzate a rappresentare una determinata unità IDI;
+- c. l’ambito di validità per il quale è previsto;
+- d. il valore massimo delle transazioni per le quali è previsto.
 
-943.03
+<sup>4</sup> Il Consiglio federale disciplina il formato dei certificati regolamentati.
 
-Sezione 2: Riconoscimento dei prestatori di servizi di certificazione
-Art. 3
+###### Art. 8 Requisiti supplementari per i certificati qualificati
 
-Condizioni del riconoscimento
+<sup>1</sup> Un certificato qualificato può essere rilasciato soltanto a una persona fisica.
 
-1 Quali prestatori di servizi di certificazione possono essere riconosciute le persone
+<sup>2</sup> Contiene un’iscrizione secondo cui è previsto soltanto per la firma elettronica.
 
-fisiche o giuridiche che:
-a.
+<sup>3</sup> Al posto dell’indicazione di cui all’articolo 7 capoverso 2 lettera b, nel certificato va inserita l’indicazione che si tratta di un certificato qualificato.
 
-sono iscritte nel registro di commercio;
+# Sezione 5: Obblighi dei prestatori di servizi di certificazione riconosciuti
 
-b.
+###### Art. 9 Rilascio dei certificati regolamentati
 
-sono in grado di fornire e gestire certificati qualificati conformemente ai requisiti della presente legge;
+<sup>1</sup>
 
-c.
+I prestatori di servizi di certificazione riconosciuti esigono dalle persone che chiedono il rilascio di un certificato regolamentato:
 
-impiegano personale munito delle conoscenze, dell’esperienza e delle qualifiche necessarie;
+- a. che si presentino personalmente e provino la loro identità, se sono persone fisiche;
+- b. che un loro rappresentante si presenti personalmente e provi la sua identità e il potere di rappresentanza, se sono unità IDI e non persone fisiche.
 
-d.
+<sup>2</sup> I prestatori di servizi di certificazione verificano che le qualifiche professionali e le altre qualità specifiche (art. 7 cpv. 3 lett. a) siano state confermate dall’organismo competente.
 
-utilizzano sistemi e prodotti informatici, in particolare dispositivi affidabili e
-sicuri per la creazione di una firma e di un sigillo;
+<sup>3</sup> Nel caso sia indicato un potere di rappresentanza (art. 7 cpv. 3 lett. b), i prestatori di servizi di certificazione verificano che l’unità IDI abbia dato il proprio consenso.
 
-e.
+<sup>4</sup> Il Consiglio federale designa i documenti per mezzo dei quali chi chiede un certificato può provare la propria identità ed eventualmente le proprie qualità specifiche. Può prevedere che, a determinate condizioni, il richiedente non sia tenuto a presentarsi personalmente.
 
-possiedono risorse o garanzie finanziarie sufficienti;
+<sup>5</sup> I prestatori di servizi di certificazione riconosciuti si accertano inoltre che la persona che chiede un certificato regolamentato sia in possesso della relativa chiave crittografica privata.
 
-f.
+<sup>6</sup> I prestatori di servizi di certificazione riconosciuti possono delegare a terzi (uffici di registrazione) l’dentificazione di un richiedente. Rispondono della corretta esecuzione di questo compito da parte dell’ufficio di registrazione.
 
-stipulano le assicurazioni necessarie alla copertura della responsabilità prevista dall’articolo 17 e delle spese che possono comportare le misure previste nell’articolo 14 capoversi 2 e 3;
+###### Art. 10 Obbligo di informazione e documentazione
 
-g.
+<sup>1</sup> I prestatori di servizi di certificazione riconosciuti devono rendere accessibili al pubblico le loro condizioni contrattuali generali e le informazioni sulla loro politica di certificazione.
 
-assicurano l’osservanza del diritto applicabile, in particolare della presente
-legge e delle relative disposizioni d’esecuzione.
+<sup>2</sup> Al più tardi in occasione del rilascio dei certificati regolamentati, i prestatori di servizi di certificazione riconosciuti devono rendere attenti i loro clienti alle conseguenze dell’utilizzazione abusiva della chiave crittografica privata, come pure alle misure da prendere, secondo le circostanze, per mantenere segreta la chiave.
 
-2 Le condizioni previste nel capoverso 1 si applicano anche ai prestatori di servizi di
-certificazione esteri. Se un prestatore estero è già riconosciuto da un organismo
-estero, l’organismo svizzero può riconoscerlo se è provato che:
+<sup>3</sup> I prestatori di servizi di certificazione riconosciuti tengono un libro giornale delle attività. Il Consiglio federale disciplina il termine di conservazione del libro giornale e dei relativi documenti giustificativi.
 
-a.
+###### Art. 11 Annullamento dei certificati regolamentati
 
-il riconoscimento è stato accordato secondo il diritto estero;
+<sup>1</sup>
 
-b.
+I prestatori di servizi di certificazione riconosciuti annullano senza indugio un certificato regolamentato se:
 
-le norme del diritto estero determinanti per il riconoscimento sono equivalenti a quelle del diritto svizzero;
+- a. il titolare o il suo rappresentante lo chiede;
+- b. emerge che è stato ottenuto illecitamente o che le informazioni di cui all’articolo 7 capoverso 3 non sono o non sono più esatte;
+- c. il legame di attribuzione con il suo titolare non è più garantito.
 
-c.
+<sup>2</sup> In caso di annullamento secondo il capoverso 1 lettera a, i prestatori di servizi di certificazione riconosciuti devono accertarsi che il richiedente sia autorizzato a chiedere l’annullamento.
 
-l’organismo di riconoscimento estero possiede qualifiche equivalenti a quelle richieste all’organismo di riconoscimento svizzero;
+<sup>3</sup> I prestatori di servizi di certificazione riconosciuti informano senza indugio dell’avvenuto annullamento il titolare del certificato regolamentato.
 
-d.
+###### Art. 12 Servizi relativi alle liste dei certificati regolamentati
 
-l’organismo di riconoscimento estero garantisce all’organismo di riconoscimento svizzero di collaborare per la sorveglianza in Svizzera del prestatore.
+<sup>1</sup> Ogni prestatore di servizi di certificazione riconosciuto garantisce che le persone interessate possano verificare in maniera affidabile, in ogni momento e mediante una procedura usuale, la validità di tutti i certificati regolamentati che ha rilasciato.
 
-3 Le unità amministrative della Confederazione, dei Cantoni e dei Comuni possono
+<sup>2</sup> Può inoltre offrire un servizio che permetta alle persone interessate di ricercare nella lista e richiamare i certificati regolamentati che ha rilasciato. Un certificato è iscritto nella lista solo su richiesta del titolare.
 
-essere riconosciute quali prestatori di servizi di certificazione anche se non sono
-iscritte nel registro di commercio.
-Art. 4
+<sup>3</sup> Le consultazioni da parte di enti pubblici sono gratuite.
 
-Designazione dell’organismo di accreditamento
+<sup>4</sup> Il Consiglio federale stabilisce il periodo minimo durante il quale deve essere possibile la verifica dei certificati regolamentati non più validi.
 
-1 Il Consiglio federale designa l’organismo competente per l’accreditamento degli
+###### Art. 13 Marca temporale elettronica qualificata
 
-organismi di riconoscimento (organismo di accreditamento).
-2 Se nessun organismo è stato accreditato per il riconoscimento, il Consiglio federale
+Su richiesta, i prestatori di servizi di certificazione riconosciuti generano marche temporali elettroniche qualificate.
 
-designa l’organismo di accreditamento o un altro organismo appropriato quale organismo di riconoscimento.
+###### Art. 14 Cessazione d’attività
 
-3
+<sup>1</sup> I prestatori di servizi di certificazione riconosciuti notificano in tempo utile all’organismo di accreditamento la cessazione della loro attività. Gli notificano senza indugio eventuali comminatorie di fallimento ricevute.
 
-943.03
-Art. 5
+<sup>2</sup> L’organismo di accreditamento incarica un altro prestatore di servizi di certificazione riconosciuto di tenere la lista dei certificati regolamentati validi, scaduti o annullati e di conservare il libro giornale delle attività nonché i relativi documenti giustificativi. Nel caso in cui non fosse disponibile un prestatore di servizi di certificazione riconosciuto, il Consiglio federale designa un organismo idoneo per la ripresa dell’attività dismessa. Il prestatore di servizi di certificazione riconosciuto che cessa la sua attività si assume le spese che ne risultano.
 
-Esercizio del commercio
+<sup>3</sup> Il capoverso 2 si applica anche in caso di fallimento di un prestatore di servizi di certificazione riconosciuto.
 
-Lista dei prestatori di servizi di certificazione riconosciuti
+###### Art. 15 Protezione dei dati
 
-1 Gli organismi di riconoscimento annunciano all’organismo di accreditamento i
+<sup>1</sup> I prestatori di servizi di certificazione riconosciuti e gli uffici di registrazione da loro incaricati possono trattare soltanto i dati personali necessari all’adempimento dei loro compiti. Qualsiasi commercio di questi dati è vietato.
 
-prestatori di servizi di certificazione da essi riconosciuti.
-2 L’organismo di accreditamento mette a disposizione del pubblico la lista dei pre-
+<sup>2</sup> Per il resto, è applicabile la legislazione sulla protezione dei dati.
 
-statori di servizi di certificazione riconosciuti.
+# Sezione 6: Sorveglianza sui prestatori di servizi di certificazione riconosciuti
 
-Sezione 3:
-Generazione, memorizzazione e utilizzazione di chiavi crittografiche
-Art. 6
-1 Il Consiglio federale disciplina la generazione, la memorizzazione e l’utilizzazione
+###### Art. 16
 
-di chiavi crittografiche che possono essere oggetto di certificati regolamentati ai
-sensi della presente legge; garantisce in proposito un elevato livello di sicurezza,
-conforme all’evoluzione tecnologica.
-2 I sistemi di generazione, memorizzazione e utilizzazione di chiavi crittografiche
+<sup>1</sup> La sorveglianza sui prestatori di servizi di certificazione riconosciuti è svolta dagli organismi di riconoscimento in base alle norme della legislazione federale sugli ostacoli tecnici al commercio[^6].
 
-private, in particolare i dispositivi per la creazione di una firma e di un sigillo, devono almeno garantire che le chiavi:
-a.
+<sup>2</sup> L’organismo di riconoscimento che revoca il riconoscimento di un prestatore di servizi di certificazione ne dà immediata comunicazione all’organismo di accreditamento. È applicabile l’articolo 14 capoverso 2.
 
-possano comparire in pratica soltanto una volta e la loro segretezza sia sufficientemente assicurata;
+# Sezione 7: Responsabilità
 
-b.
+###### Art. 17 Responsabilità dei prestatori di servizi di certificazione
 
-non possano, con un margine di sicurezza sufficiente, essere individuate per
-deduzione e che la loro utilizzazione sia protetta da contraffazioni grazie
-all’impiego della tecnologia disponibile;
+<sup>1</sup> I prestatori di servizi di certificazione riconosciuti che violano gli obblighi imposti dalla presente legge e dalle relative disposizioni d’esecuzione rispondono del danno causato al titolare di un certificato regolamentato valido e ai terzi che si sono fidati di tale certificato.
 
-c.
+<sup>2</sup> I prestatori di servizi di certificazione riconosciuti devono provare di aver ottemperato agli obblighi derivanti dalla presente legge e dalle disposizioni d’esecuzione.
 
-possano essere protette in modo affidabile dal legittimo titolare contro
-l’abuso da parte di terzi.
+<sup>3</sup> I prestatori di servizi di certificazione riconosciuti non possono escludere la responsabilità derivante dalla presente legge per i danni causati da loro stessi o dai loro ausiliari. Non rispondono tuttavia del danno risultante dall’inosservanza o dalla violazione di una restrizione dell’utilizzazione del certificato (art. 7 cpv. 3 lett. c e d).
 
-Sezione 4: Certificati regolamentati
-Art. 7
+###### Art. 18 Responsabilità degli organismi di riconoscimento
 
-Requisiti per tutti i certificati regolamentati
+Gli organismi di riconoscimento che violano gli obblighi imposti dalla presente legge e dalle relative disposizioni d’esecuzione rispondono del danno causato al titolare di un certificato regolamentato valido e ai terzi che si sono fidati di tale certificato. L’articolo 17 capoversi 2 e 3 si applica per analogia.
 
-1 Un certificato regolamentato può essere rilasciato a persone fisiche e unità IDI.
-2 Contiene le seguenti informazioni:
+###### Art. 19[^7] Prescrizione
 
-4
+<sup>1</sup> Le pretese fondate sulla presente legge si prescrivono in tre anni dal giorno in cui l’avente diritto ha avuto conoscenza del danno e della persona responsabile, ma in ogni caso in dieci anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
 
-a.
+<sup>2</sup> Se il fatto dannoso commesso dalla persona responsabile costituisce un fatto punibile, la pretesa di risarcimento del danno si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, la pretesa si prescrive al più presto in tre anni dalla comunicazione della sentenza.
 
-il numero di serie;
+<sup>3</sup> Sono fatte salve le pretese risultanti da un contratto.
 
-b.
+# Sezione 8: Convenzioni internazionali
 
-l’indicazione che si tratta di un certificato regolamentato;
+###### Art. 20
 
-c.
+<sup>1</sup>
 
-il nome o la designazione del titolare della relativa chiave crittografica privata; in caso di possibile confusione, il nome o la designazione devono essere
-completati da un attributo distintivo;
+Per facilitare l’utilizzazione e il riconoscimento giuridico internazionali di firme elettroniche e di altre applicazioni di chiavi crittografiche, il Consiglio federale può concludere convenzioni internazionali riguardanti segnatamente:
 
-d.
+- a. il riconoscimento delle firme elettroniche, dei sigilli elettronici e dei certificati digitali;
+- b. il riconoscimento dei prestatori di servizi di certificazione e degli organismi di riconoscimento;
+- c. il riconoscimento delle verifiche e delle valutazioni di conformità;
+- d. il riconoscimento dei marchi di conformità;
+- e. il riconoscimento dei sistemi di accreditamento e degli organismi accreditati;
+- f. il conferimento di mandati di normazione a organismi internazionali di normazione nella misura in cui la legislazione rimandi a determinate norme tecniche o quando un tale rimando è previsto;
+- g. l’informazione e la consultazione riguardo all’elaborazione, all’emanazione, alla modifica e all’applicazione di prescrizioni o norme tecniche.
 
-per le persone fisiche, se del caso lo pseudonimo, designato come tale, al posto del nome;
+<sup>2</sup> Il Consiglio federale emana le prescrizioni necessarie per l’applicazione delle convenzioni internazionali che riguardano gli ambiti di cui al capoverso 1.
 
-L sulla firma elettronica
+<sup>3</sup> Può delegare a privati attività relative all’informazione e alla consultazione riguardanti l’elaborazione, l’emanazione e la modifica di prescrizioni o norme tecniche e prevedere la loro rimunerazione.
 
-943.03
+# Sezione 9: Disposizioni finali
 
-e.
+###### Art. 21 Esecuzione
 
-per le unità IDI, il numero di identificazione dell’impresa secondo la LIDI5;
+<sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione. Tiene conto del diritto internazionale afferente e può dichiarare applicabili norme tecniche internazionali.
 
-f.
+<sup>2</sup> Può incaricare l’Ufficio federale delle comunicazioni di emanare prescrizioni amministrative e tecniche.
 
-la chiave crittografica pubblica;
+<sup>3</sup> Per conseguire gli scopi della legge, il Consiglio federale può affidare a un’unità amministrativa federale o cantonale il compito di rilasciare certificati regolamentati anche per le transazioni di diritto privato o di partecipare all’impresa di un prestatore di servizi di certificazione privato.
 
-g.
-
-la durata di validità;
-
-h.
-
-il nome, lo Stato di domicilio e il sigillo elettronico regolamentato del prestatore di servizi di certificazione che rilascia il certificato.
-
-3 Il certificato può inoltre contenere gli elementi seguenti:
-
-a.
-
-le qualità specifiche del titolare della relativa chiave crittografica privata, ad
-esempio la qualifica professionale;
-
-b.
-
-per le persone fisiche, l’indicazione che sono autorizzate a rappresentare una
-determinata unità IDI;
-
-c.
-
-l’ambito di validità per il quale è previsto;
-
-d.
-
-il valore massimo delle transazioni per le quali è previsto.
-
-4 Il Consiglio federale disciplina il formato dei certificati regolamentati.
-
-Art. 8
-
-Requisiti supplementari per i certificati qualificati
-
-1 Un certificato qualificato può essere rilasciato soltanto a una persona fisica.
-2 Contiene un’iscrizione secondo cui è previsto soltanto per la firma elettronica.
-3 Al posto dell’indicazione di cui all’articolo 7 capoverso 2 lettera b, nel certificato
-
-va inserita l’indicazione che si tratta di un certificato qualificato.
-
-Sezione 5:
-Obblighi dei prestatori di servizi di certificazione riconosciuti
-Art. 9
-
-Rilascio dei certificati regolamentati
-
-1 I prestatori di servizi di certificazione riconosciuti esigono dalle persone che chie-
-
-dono il rilascio di un certificato regolamentato:
-a.
-
-che si presentino personalmente e provino la loro identità, se sono persone
-fisiche;
-
-b.
-
-che un loro rappresentante si presenti personalmente e provi la sua identità e
-il potere di rappresentanza, se sono unità IDI e non persone fisiche.
-
-2 I prestatori di servizi di certificazione verificano che le qualifiche professionali e le
-
-altre qualità specifiche (art. 7 cpv. 3 lett. a) siano state confermate dall’organismo
-competente.
-3 Nel caso sia indicato un potere di rappresentanza (art. 7 cpv. 3 lett. b), i prestatori
-
-di servizi di certificazione verificano che l’unità IDI abbia dato il proprio consenso.
-
-5
-
-RS 431.03
-
-5
-
-943.03
-
-Esercizio del commercio
-
-4 Il Consiglio federale designa i documenti per mezzo dei quali chi chiede un certifi-
-
-cato può provare la propria identità ed eventualmente le proprie qualità specifiche.
-Può prevedere che, a determinate condizioni, il richiedente non sia tenuto a presentarsi personalmente.
-5 I prestatori di servizi di certificazione riconosciuti si accertano inoltre che la persona che chiede un certificato regolamentato sia in possesso della relativa chiave
-crittografica privata.
-6 I prestatori di servizi di certificazione riconosciuti possono delegare a terzi (uffici
-
-di registrazione) l’dentificazione di un richiedente. Rispondono della corretta esecuzione di questo compito da parte dell’ufficio di registrazione.
-Art. 10
-
-Obbligo di informazione e documentazione
-
-1 I prestatori di servizi di certificazione riconosciuti devono rendere accessibili al
-
-pubblico le loro condizioni contrattuali generali e le informazioni sulla loro politica
-di certificazione.
-2 Al più tardi in occasione del rilascio dei certificati regolamentati, i prestatori di
-
-servizi di certificazione riconosciuti devono rendere attenti i loro clienti alle conseguenze dell’utilizzazione abusiva della chiave crittografica privata, come pure alle
-misure da prendere, secondo le circostanze, per mantenere segreta la chiave.
-3 I prestatori di servizi di certificazione riconosciuti tengono un libro giornale delle
-
-attività. Il Consiglio federale disciplina il termine di conservazione del libro giornale
-e dei relativi documenti giustificativi.
-Art. 11
-
-Annullamento dei certificati regolamentati
-
-1 I prestatori di servizi di certificazione riconosciuti annullano senza indugio un
-
-certificato regolamentato se:
-a.
-
-il titolare o il suo rappresentante lo chiede;
-
-b.
-
-emerge che è stato ottenuto illecitamente o che le informazioni di cui
-all’articolo 7 capoverso 3 non sono o non sono più esatte;
-
-c.
-
-il legame di attribuzione con il suo titolare non è più garantito.
-
-2 In caso di annullamento secondo il capoverso 1 lettera a, i prestatori di servizi di
-
-certificazione riconosciuti devono accertarsi che il richiedente sia autorizzato a
-chiedere l’annullamento.
-3 I prestatori di servizi di certificazione riconosciuti informano senza indugio del-
-
-l’avvenuto annullamento il titolare del certificato regolamentato.
-Art. 12
-
-Servizi relativi alle liste dei certificati regolamentati
-
-1 Ogni prestatore di servizi di certificazione riconosciuto garantisce che le persone
-
-interessate possano verificare in maniera affidabile, in ogni momento e mediante una
-procedura usuale, la validità di tutti i certificati regolamentati che ha rilasciato.
-
-6
-
-L sulla firma elettronica
-
-943.03
-
-2 Può inoltre offrire un servizio che permetta alle persone interessate di ricercare
-
-nella lista e richiamare i certificati regolamentati che ha rilasciato. Un certificato è
-iscritto nella lista solo su richiesta del titolare.
-3 Le consultazioni da parte di enti pubblici sono gratuite.
-4 Il Consiglio federale stabilisce il periodo minimo durante il quale deve essere
-
-possibile la verifica dei certificati regolamentati non più validi.
-Art. 13
-
-Marca temporale elettronica qualificata
-
-Su richiesta, i prestatori di servizi di certificazione riconosciuti generano marche
-temporali elettroniche qualificate.
-Art. 14
-
-Cessazione d’attività
-
-1I
-
-prestatori di servizi di certificazione riconosciuti notificano in tempo utile
-all’organismo di accreditamento la cessazione della loro attività. Gli notificano
-senza indugio eventuali comminatorie di fallimento ricevute.
-
-2 L’organismo di accreditamento incarica un altro prestatore di servizi di certifica-
-
-zione riconosciuto di tenere la lista dei certificati regolamentati validi, scaduti o
-annullati e di conservare il libro giornale delle attività nonché i relativi documenti
-giustificativi. Nel caso in cui non fosse disponibile un prestatore di servizi di certificazione riconosciuto, il Consiglio federale designa un organismo idoneo per la
-ripresa dell’attività dismessa. Il prestatore di servizi di certificazione riconosciuto
-che cessa la sua attività si assume le spese che ne risultano.
-3 Il capoverso 2 si applica anche in caso di fallimento di un prestatore di servizi di
-certificazione riconosciuto.
-
-Art. 15
-
-Protezione dei dati
-
-1 I prestatori di servizi di certificazione riconosciuti e gli uffici di registrazione da
-
-loro incaricati possono trattare soltanto i dati personali necessari all’adempimento
-dei loro compiti. Qualsiasi commercio di questi dati è vietato.
-2 Per il resto, è applicabile la legislazione sulla protezione dei dati.
-
-Sezione 6:
-Sorveglianza sui prestatori di servizi di certificazione riconosciuti
-Art. 16
-1 La sorveglianza sui prestatori di servizi di certificazione riconosciuti è svolta dagli
-
-organismi di riconoscimento in base alle norme della legislazione federale sugli
-ostacoli tecnici al commercio6.
-
-6
-
-RS 946.51, 946.511, 946.512, 946.513.7
-
-7
-
-943.03
-
-Esercizio del commercio
-
-2 L’organismo di riconoscimento che revoca il riconoscimento di un prestatore di
-
-servizi di certificazione ne dà immediata comunicazione all’organismo di accreditamento. È applicabile l’articolo 14 capoverso 2.
-
-Sezione 7: Responsabilità
-Art. 17
-
-Responsabilità dei prestatori di servizi di certificazione
-
-1 I prestatori di servizi di certificazione riconosciuti che violano gli obblighi imposti
-
-dalla presente legge e dalle relative disposizioni d’esecuzione rispondono del danno
-causato al titolare di un certificato regolamentato valido e ai terzi che si sono fidati
-di tale certificato.
-2 I prestatori di servizi di certificazione riconosciuti devono provare di aver ottempe-
-
-rato agli obblighi derivanti dalla presente legge e dalle disposizioni d’esecuzione.
-3 I prestatori di servizi di certificazione riconosciuti non possono escludere la re-
-
-sponsabilità derivante dalla presente legge per i danni causati da loro stessi o dai
-loro ausiliari. Non rispondono tuttavia del danno risultante dall’inosservanza o dalla
-violazione di una restrizione dell’utilizzazione del certificato (art. 7 cpv. 3 lett. c
-e d).
-Art. 18
-
-Responsabilità degli organismi di riconoscimento
-
-Gli organismi di riconoscimento che violano gli obblighi imposti dalla presente
-legge e dalle relative disposizioni d’esecuzione rispondono del danno causato al
-titolare di un certificato regolamentato valido e ai terzi che si sono fidati di tale
-certificato. L’articolo 17 capoversi 2 e 3 si applica per analogia.
-Art. 19
-
-Prescrizione
-
-Le pretese fondate sulla presente legge si prescrivono in un anno dal giorno in cui
-l’avente diritto ha avuto conoscenza del danno e della persona responsabile e, in
-ogni caso, in dieci anni dal giorno in cui l’evento dannoso si è prodotto. Sono fatte
-salve le pretese risultanti da un contratto.
-
-Sezione 8: Convenzioni internazionali
-Art. 20
-1 Per facilitare l’utilizzazione e il riconoscimento giuridico internazionali di firme
-elettroniche e di altre applicazioni di chiavi crittografiche, il Consiglio federale può
-concludere convenzioni internazionali riguardanti segnatamente:
-
-a.
-
-8
-
-il riconoscimento delle firme elettroniche, dei sigilli elettronici e dei certificati digitali;
-
-L sulla firma elettronica
-
-b.
-
-943.03
-
-il riconoscimento dei prestatori di servizi di certificazione e degli organismi
-di riconoscimento;
-
-c.
-
-il riconoscimento delle verifiche e delle valutazioni di conformità;
-
-d.
-
-il riconoscimento dei marchi di conformità;
-
-e.
-
-il riconoscimento dei sistemi di accreditamento e degli organismi accreditati;
-
-f.
-
-il conferimento di mandati di normazione a organismi internazionali di normazione nella misura in cui la legislazione rimandi a determinate norme tecniche o quando un tale rimando è previsto;
-
-g.
-
-l’informazione e la consultazione riguardo all’elaborazione, all’emanazione,
-alla modifica e all’applicazione di prescrizioni o norme tecniche.
-
-2 Il
-
-Consiglio federale emana le prescrizioni necessarie per l’applicazione delle
-convenzioni internazionali che riguardano gli ambiti di cui al capoverso 1.
-
-3 Può delegare a privati attività relative all’informazione e alla consultazione riguardanti l’elaborazione, l’emanazione e la modifica di prescrizioni o norme tecniche e
-prevedere la loro rimunerazione.
-
-Sezione 9: Disposizioni finali
-Art. 21
-
-Esecuzione
-
-1 Il Consiglio federale emana le disposizioni d’esecuzione. Tiene conto del diritto
-
-internazionale afferente e può dichiarare applicabili norme tecniche internazionali.
-2 Può incaricare l’Ufficio federale delle comunicazioni di emanare prescrizioni am-
-
-ministrative e tecniche.
-3 Per conseguire gli scopi della legge, il Consiglio federale può affidare a un’unità
-
-amministrativa federale o cantonale il compito di rilasciare certificati regolamentati
-anche per le transazioni di diritto privato o di partecipare all’impresa di un prestatore
-di servizi di certificazione privato.
-Art. 22
-
-Abrogazione e modifica di altri atti normativi
+###### Art. 22 Abrogazione e modifica di altri atti normativi
 
 L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’allegato.
-Art. 23
 
-Referendum ed entrata in vigore
+###### Art. 23 Referendum ed entrata in vigore
 
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-Data dell’entrata in vigore: 1° gennaio 20177
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-7
-
-DCF del 23 nov. 2016.
-
-9
-
-943.03
-
-Esercizio del commercio
+Data dell’entrata in vigore: 1° gennaio 2017[^8]
 
 Allegato
+
 (art. 22)
 
-Abrogazione e modifica di altri atti normativi
+# Abrogazione e modifica di altri atti normativi
+
 I
-La legge del 19 dicembre 20038 sulla firma elettronica è abrogata.
+
+La legge del 19 dicembre 2003[^9] sulla firma elettronica è abrogata.
+
 II
+
 Le leggi federali qui appresso sono modificate come segue:
-...9
 
-8
-9
+...[^10]
 
-10
-
-[RU 2004 5085, 2008 3437 II 55]
-Le mod. possono essere consultate alla RU 2016 4651.
+[^1]: RS 101
+[^2]: FF 2014 913
+[^3]: RS 431.03
+[^4]: RS 946.51, 946.511, 946.512, 946.513.7
+[^5]: RS 431.03
+[^6]: RS 946.51, 946.511, 946.512, 946.513.7
+[^7]: Nuovo testo giusta il n. 27 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^8]: DCF del 23 nov. 2016.
+[^9]: [RU 2004 5085, 2008 3437 II 55]
+[^10]: Le mod. possono essere consultate alla RU 2016 4651.
