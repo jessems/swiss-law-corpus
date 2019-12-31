@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.03"
 title: "Steuerverordnung Nr. 3: Erhebung der Quellensteuer"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.03/versions/4432/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.03/versions/4881/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15468"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 3: Erhebung der Quellensteuer
 
-Vom 27.09.1994 (Stand 01.01.2016)
+Vom 27.09.1994 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -184,7 +184,7 @@ Für Kapitalleistungen ab 600‘000 Franken beträgt die Steuer 8,6%.\*
 
 <sup>1</sup> Verletzt der Schuldner oder die Schuldnerin der steuerbaren Leistung seine oder ihre Verfahrenspflichten, wird die Bezugsprovision auf die Hälfte herabgesetzt.
 
-<sup>2</sup> Sie entfällt ganz, wenn das Kantonale Steueramt eine Schätzung der Quellensteuer vornehmen muss, weil der Schuldner oder die Schuldnerin der steuerbaren Leistung keine Abrechnung eingereicht hat, oder wenn er betrieben werden muss.
+<sup>2</sup> Sie entfällt ganz, wenn das Kantonale Steueramt eine Schätzung der Quellensteuer vornehmen muss, weil der Schuldner oder die Schuldnerin der steuerbaren Leistung keine Abrechnung eingereicht hat.\*
 
 ###### § 16 5. Bezugsminima
 
@@ -208,7 +208,7 @@ Für Kapitalleistungen ab 600‘000 Franken beträgt die Steuer 8,6%.\*
 
 <sup>5</sup> Die aufgrund einer ergänzenden oder nachträglichen ordentlichen Veranlagung (§§ 5 und 6) erhobenen Steuern werden nach Massgabe der in der Steuerperiode geltenden Steuerfüsse auf den Staat und die steuerberechtigten Gemeinden aufgeteilt.\*
 
-<sup>6</sup> Das Kantonale Steueramt überweist den berechtigten Gemeinden die eingegangenen Steuerbeträge jeweils bis zum Ende des nachfolgenden Quartals. Die Abrechnung erfolgt per 30. Juni des folgenden Jahres.\*
+<sup>6</sup> Das Kantonale Steueramt überweist den berechtigten Gemeinden ihren Anteil an den vollständig ausgeglichenen Quellensteuerrechnungen jeweils bis zum Ende des nachfolgenden Quartals.\*
 
 ###### § 18 7. Rückerstattung der Kirchensteuer und der Feuerwehrersatzabgabe; §§ 155 und 156 Abs. 3 und 4 StG
 
@@ -281,6 +281,8 @@ GS 93, 273
 | 14.05.2013 | 01.01.2014 | § 13 Abs. 3 | geändert | GS 2013, 16 |
 | 31.08.2015 | 01.01.2016 | Ingress | geändert | GS 2015, 35 |
 | 31.08.2015 | 01.01.2016 | § 11 Abs. 3 | eingefügt | GS 2015, 35 |
+| 29.10.2019 | 01.01.2020 | § 15 Abs. 2 | geändert | GS 2019, 40 |
+| 29.10.2019 | 01.01.2020 | § 17 Abs. 6 | geändert | GS 2019, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -329,9 +331,11 @@ GS 93, 273
 | § 13 Abs. 3 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
 | § 14 Abs. 4 | 12.09.2000 | 01.01.2001 | geändert | - |
 | § 14<sup>bis</sup> | 12.09.2000 | 01.01.2001 | eingefügt | - |
+| § 15 Abs. 2 | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
 | § 17 Abs. 1 | 23.09.2003 | 01.01.2004 | geändert | - |
 | § 17 Abs. 5 | 12.09.2000 | 01.01.2001 | geändert | - |
 | § 17 Abs. 6 | 12.09.2000 | 01.01.2001 | geändert | - |
+| § 17 Abs. 6 | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
 | § 18 Abs. 4 | 12.09.2000 | 01.01.2001 | geändert | - |
 
 [^1]: BGS 614.11.
