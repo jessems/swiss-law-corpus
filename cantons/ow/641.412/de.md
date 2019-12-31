@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.412"
 title: "Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/66973/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/66974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13019"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über den steuerlichen Abzug von Berufskosten
 bei unselbstständiger Erwerbstätigkeit
-vom 3. Januar 1995 (Stand 1. Januar 2019)
+vom 3. Januar 1995 (Stand 1. Januar 2020)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 12 der Vollziehungsverordnung zum Steuergesetz (VV
 zum StG) vom 18. November 19941),
@@ -66,6 +66,9 @@ werden. Der Nachweis höherer berufsnotwendiger Kosten bleibt vorbehalten (Art. 
 Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die
 Höhe des vollen Abzugs für auswärtige Verpflegung (Art. 4 Abs. 1 dieser
 Ausführungsbestimmungen) beschränkt. *
+5
+
+Der Fahrkostenabzug ist auf Fr. 10 000.– beschränkt. Bei der Fahrkos tenbeschränkung werden sämtliche entstandenen Fahrkosten berücksichtigt (öffentliche Verkehrsmittel, Fahrrad, Motorfahrrad, Motorrad, Privatauto inkl. der Fahrkosten bei Wochenaufenthalt). *
 Art. 4
 
 Mehrkosten für Verpflegung
@@ -100,14 +103,13 @@ eingenommen werden können.
 
 Die Anzahl Tage mit Schicht- oder Nachtarbeit ist vom Arbeitgeber oder
 der Arbeitgeberin im Lohnausweis anzugeben.
+2
+
+641.412
 6
 
 Der Pauschalabzug nach Absatz 1 oder 2 kann nicht gleichzeitig mit jenem nach Art. 7 Abs. 2 dieser Ausführungsbestimmungen beansprucht
 werden.
-
-2
-
-641.412
 Art. 5
 
 Übrige Berufskosten
@@ -145,6 +147,10 @@ Wochenaufenthalt ist ein Pauschalabzug gemäss Anhang zulässig. Vorbehalten ble
 4
 
 Als notwendige Fahrkosten sind abziehbar die Kosten der regelmässigen Heimkehr an den steuerlichen Wohnsitz sowie die Fahrkosten zwischen auswärtiger Unterkunft und Arbeitsstätte gemäss Art. 3 dieser Ausführungsbestimmungen.
+
+3
+
+641.412
 Art. 8
 
 Gelegentlicher Nebenerwerb
@@ -152,9 +158,6 @@ Gelegentlicher Nebenerwerb
 1
 
 Für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Berufskosten ist ein Pauschalabzug gemäss Anhang zulässig. Der Nachweis höherer Kosten bleibt vorbehalten (Art. 9 dieser Ausführungsbestimmungen).
-3
-
-641.412
 Art. 9
 
 Nachweis höherer Kosten bei Pauschalansätzen
@@ -165,14 +168,16 @@ Werden anstelle einer Pauschale gemäss Art. 3 Abs. 3, Art. 5 Abs. 1 und
 Art. 8 dieser Ausführungsbestimmungen höhere Kosten geltend gemacht,
 so sind die gesamten tatsächlichen Auslagen und deren berufliche Notwendigkeit nachzuweisen.
 Art. 10
+1
 
 Inkrafttreten
-
-1
 
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
 1995 in Kraft.
 
+4
+
+641.412
 Informationen zum Erlass
 Urpsüngliche Fundstelle: OGS 1995, 57
 Ursprüngliches Inkrafttreten: 1. Januar 1995
@@ -197,8 +202,10 @@ Geändert durch:
 2016, 57),
 - Nachtrag vom 18. Dezember 2018, in Kraft seit 1. Januar 2019 (OGS
 2018, 56)
+- Nachtrag vom 29. Oktober 2019, in Kraft seit 1. Januar 2020 (OGS
+2019, 52)
 
-4
+5
 
 641.412
 
@@ -219,6 +226,8 @@ Fundstelle
 01.12.2015
 18.10.2016
 18.12.2018
+29.10.2019
+29.10.2019
 
 01.01.1995
 01.01.1997
@@ -226,12 +235,16 @@ Fundstelle
 01.01.2016
 01.01.2017
 01.01.2019
+01.01.2020
+01.01.2020
 
 Erlass
 Art. 3 Abs. 4
 Art. 6
 Anhang 1
 Anhang 1
+Anhang 1
+Art. 3 Abs. 5
 Anhang 1
 
 Erstfassung
@@ -240,6 +253,8 @@ aufgehoben
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
+Name und Inhalt geändert
 
 OGS 1995, 57
 OGS 1997, 46
@@ -247,8 +262,10 @@ OGS 2015, 66
 OGS 2015, 66
 OGS 2016, 57
 OGS 2018, 56
+OGS 2019, 52
+OGS 2019, 52
 
-5
+6
 
 641.412
 
@@ -265,40 +282,50 @@ Fundstelle
 
 Erlass
 Art. 3 Abs. 4
+Art. 3 Abs. 5
 Art. 6
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
 
 03.01.1995
 10.12.1996
+29.10.2019
 01.12.2015
 01.12.2015
 18.10.2016
 18.12.2018
+29.10.2019
 
 01.01.1995
 01.01.1997
+01.01.2020
 01.01.2016
 01.01.2016
 01.01.2017
 01.01.2019
+01.01.2020
 
 Erstfassung
 geändert
+eingefügt
 aufgehoben
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Name und Inhalt geändert
 
 OGS 1995, 57
 OGS 1997, 46
+OGS 2019, 52
 OGS 2015, 66
 OGS 2015, 66
 OGS 2016, 57
 OGS 2018, 56
+OGS 2019, 52
 
-6
+7
 
 641.412
 
@@ -308,13 +335,15 @@ steuerlichen Abzug von Berufskosten bei
 unselbstständiger Erwerbstätigkeit
 vom 3. Januar 19951
 Die Pauschalansätze für Berufskosten je Bemessungsjahr betragen:
+
 1.2 Fahrkosten privater Fahrzeuge (Art. 3 Abs. 3 AB)
+Der Betrag des Abzugs ist auf Fr. 10 000.– begrenzt.
+Im Übrigen gelten die folgenden Abzüge für:
 Fahrräder, Motorfahrräder, Kleinmotorräder bis 50 cm³ Hubraum
 (gelbes Kontrollschild)
 
-im Jahr
-
 Fr.
+im Jahr
 
 700.–
 
@@ -363,10 +392,12 @@ auf den vollen Abzug für auswärtige Verpflegung (Art. 3 Abs. 4 AB).
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
 2000, Nachtrag vom 26. November 2002, Nachtrag vom 5. Dezember 2006,
 Nachtrag vom 9. Dezember 2008, Nachtrag vom 18. Oktober 2011, Nachtrag vom
-1. Dezember 2015 und Nachtrag vom 18. Oktober 2016
+1. Dezember 2015 und Nachtrag vom 18. Oktober 2016, Nachtrag vom 29. Oktober
+2019
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
 2000, Nachtrag vom 26. November 2002, Nachtrag vom 9. Dezember 2008,
-Nachtrag vom 18. Oktober 2011 und Nachtrag vom 1. Dezember 2015
+Nachtrag vom 18. Oktober 2011 und Nachtrag vom 1. Dezember 2015, Nachtrag
+vom 29. Oktober 2019
 
 641.412
 
