@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20181201-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Erhebungen des Bundes
 431.012.1
 
 (Statistikerhebungsverordnung)1
-vom 30. Juni 1993 (Stand am 1. Dezember 2018)
+vom 30. Juni 1993 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1, 6 Absatz 4, 10 Absatz 3quinquies, 14a Absatz 1,
@@ -782,8 +782,8 @@ vom 29. Aug. 2012 (AS 2012 4651), Ziff. II der V vom 18. Dez. 2013 (AS 2013 5399
 Ziff. I der V vom 29. Okt. 2014 (AS 2014 3629), vom 28. Okt. 2015 (AS 2015 4311),
 vom 16. Nov. 2016 (AS 2016 3957), Anhang 2 Ziff. II 1 der V vom 9. Juni 2017 über das
 eidgenössische Gebäude- und Wohnungsregister (AS 2017 3459), Ziff. I der V vom
-31. Jan. 2018 (AS 2018 775) und vom 7. Nov. 2018, in Kraft seit 1. Dez. 2018
-(AS 2018 4095).
+31. Jan. 2018 (AS 2018 775) und Anhang 2 Ziff. 1 der Krebsregistrierungsverordnung
+vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2019).
 
 11
 
@@ -1197,13 +1197,7 @@ Mitwirkende bei der Durchführung:
 Eidgenössisches Amt für das Zivilstandswesen und andere Bundesstellen, kantonale Aufsichtsbehörden im
 Zivilstandswesen
 
-19
-
-431.012.1
-
 Besondere Bestimmungen:
-
-Statistik
 
 1. Die Meldung der Todesursachen
 erfolgt elektronisch oder auf dem
@@ -1218,7 +1212,18 @@ Bundesamt für Gesundheit (BAG)
 die zur Erfüllung seiner Aufgaben
 notwendigen Angaben weiter. Das
 BAG darf die Personendaten nicht
+19
+
+431.012.1
+
+Statistik
+
 an Dritte weitergeben. Es vernichtet sie nach Abschluss der Abklärungen.
+2bis. Stehen Todesfälle im Zusammenhang mit einer Krebserkrankung, so gibt das BFS in Abweichung zu Artikel 8 dem zuständigen kantonalen Krebsregister oder dem Kinderkrebsregister die notwendigen Daten
+zur Erfüllung der Aufgaben nach
+Artikel 9 Absatz 3 und 11 des
+Krebsregistrierungsgesetzes vom
+18. März 201636 weiter.
 3. Für die medizinische Forschung
 dürfen die Erhebungspapiere in
 Abweichung von Artikel 11 auch
@@ -1234,7 +1239,11 @@ Form aufbewahrt werden.
 
 11. Aufgehoben
 
+36
+
 20
+
+SR 818.33
 
 431.012.1
 
@@ -2646,56 +2655,11 @@ Besondere Bestimmungen:
 
 –
 
-Erhebungsorgan:
-
-Bundesamt für Statistik
-
-Erhebungsgegenstand:
-
-Schwere Sachentransportfahrzeuge
-mit Immatrikulation in der Schweiz,
-Leistungen (Kilometer), Gewicht
-(Tonnen) und Art der transportierten
-Güter, Frachtart, Art des Verkehrs,
-Auf- und Abladeorte, Leerfahrten
-
-Art der Erhebung und Erhebungsmethode:
-
-Stichprobenerhebung auf dem Korrespondenzweg oder mittels InternetBefragung; Verknüpfung von Daten
-aus folgenden Quellen: Informationssystem Verkehrszulassung (IVZRegister) des Bundesamts für Strassen, Daten zur Leistungsabhängigen
-Schwerverkehrsabgabe (LSVA) der
-Eidgenössischen Zollverwaltung
-
-Befragte:
-
-Halter/innen von schweren Sachentransportfahrzeugen mit Immatrikulation in der Schweiz
-
-Auskunftspflicht:
-
-Obligatorisch
-
-Zeitpunkt der Durchführung:
-
-Referenzperioden über das Jahr
-verteilt
-
-Periodizität:
-
-Laufend
 47
 
 431.012.1
 
 Statistik
-
-Mitwirkende bei der Durchführung:
-
-Eidgenössische Zollverwaltung,
-Bundesamt für Strassen
-
-Besondere Bestimmungen:
-
-–
 
 41. Bau- und Wohnbaustatistik
 Erhebungsorgan:
@@ -2732,7 +2696,7 @@ Zeitpunkt der Durchführung:
 Periodizität:
 
 Vierteljährlich in Übereinstimmung
-mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 201736 über das
+mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 201737 über das
 eidgenössische Gebäude- und Wohnungsregister; jährlich für ausgewählte Erhebungsstellen
 
 Mitwirkende bei der Durchführung:
@@ -2747,7 +2711,7 @@ Enthält auch Auskünfte gemäss
 Artikel 45 Absatz 2 der Raumplanungsverordnung vom
 28. Juni 2000 (SR 700.1).
 
-36
+37
 
 48
 
@@ -2788,7 +2752,7 @@ Zeitpunkt der Durchführung:
 Periodizität:
 
 Vierteljährlich in Übereinstimmung
-mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 201737 über das
+mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 201738 über das
 eidgenössische Gebäude- und Wohnungsregister
 
 Mitwirkende bei der Durchführung:
@@ -2801,7 +2765,7 @@ Besondere Bestimmungen:
 
 –
 
-37
+38
 
 SR 431.841
 
@@ -5524,24 +5488,32 @@ Erhebungsgegenstand:
 
 Merkmale nach Artikel 6 des Registerharmonisierungsgesetzes vom
 23. Juni 2006 (RHG; SR 431.02) und
-des Erhebungsprogramms nach
-Artikel 9 der Volkszählungsverordnung vom 19. Dezember 2008
+des Erhebungsprogramms nach Artikel 9 der Volkszählungsverordnung
+vom 19. Dezember 2008
 (SR 431.112.1) sowie ausgewählte
 Angaben aus Personenregistern über
-Bestand und Bewegungen (Geburten, Todesfälle, Zivilstandswechsel,
-Wanderungsbewegungen, Erwerb
-des Schweizer Bürgerrechts, Wechsel des Aufenthaltsstatus usw.) der
-ständigen schweizerischen und ausländischen Wohnbevölkerung, der
-nichtständigen ausländischen Wohnbevölkerung und der Wohnbevölkerung am Nebenwohnsitz, Gebäudekoordinaten; AHV-Versichertennummer
+Bestand und Bewegungen (Geburten,
+Todesfälle, Zivilstandswechsel, Wanderungsbewegungen, Erwerb des
+Schweizer Bürgerrechts, Wechsel des
+Aufenthaltsstatus usw.) der ständigen
+schweizerischen und ausländischen
+Wohnbevölkerung, der nichtständigen
+ausländischen Wohnbevölkerung und
+der Wohnbevölkerung am Nebenwohnsitz, Gebäudekoordinaten;
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
 Vollerhebung, Registererhebung;
-Verknüpfung von Daten aus folgenden Quellen: kantonale und kommunale Einwohnerregister, Informatisiertes Standesregister (Infostar),
-zentrales Migrationsinformationssystem (ZEMIS), Informationssystem
-Ordipro, Zentrales Versichertenregister (Unique Person Identification,
-UPI), eidgenössisches Gebäude- und
-Wohnungsregister (GWR).
+Verknüpfung von Daten aus folgenden
+Quellen: kantonale und kommunale
+Einwohnerregister, Informatisiertes
+Standesregister (Infostar), zentrales
+Migrationsinformationssystem
+(ZEMIS), Informationssystem Ordipro,
+Zentrales Versichertenregister (Unique
+Person Identification, UPI), eidgenössisches Gebäude- und Wohnungsregister
+(GWR).
 
 Aufstockungsmöglichkeit:
 
@@ -5569,16 +5541,17 @@ Mitwirkende bei der Durchführung:
 Registerführende Stellen bei Bund,
 Kantonen und Gemeinden
 
-96
+Besondere Bestimmungen:
 
-Statistikerhebungsverordnung
+Die Daten dürfen länger als 30 Jahre in
+pseudonymisierter Form aufbewahrt
+werden.
+
+96
 
 431.012.1
 
-Besondere Bestimmungen:
-
-Die Daten dürfen länger als 30 Jahre
-in pseudonymisierter Form aufbewahrt werden.
+Statistikerhebungsverordnung
 
 100. Gebäude und Wohnungsstatistik (GWS)
 Erhebungsorgan:
@@ -5638,6 +5611,7 @@ gemeinnützigen Bauträgern
 Besondere Bestimmungen:
 
 –
+
 97
 
 431.012.1
@@ -9258,29 +9232,31 @@ Statistik
 187. Nationale Krebsstatistik
 Erhebungsorgan:
 
-Bundesamt für Gesundheit
+Nationale Krebsregistrierungsstelle
 
 Erhebungsgegenstand:
 
-Daten zur Inzidenz und Prävalenz
-der Krebserkrankungen
+Daten zur Inzidenz und Prävalenz der
+Krebserkrankungen
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung der Krebserkrankungen in den Kantonen mit Krebsregister
+Vollerhebung der Krebserkrankungen
+durch die kantonalen Krebsregister und
+das Kinderkrebsregister
 
 Befragte:
 
-Kantonale Krebsregister und
-Schweizerisches Kinderkrebsregister
+Meldepflichtige Personen und Institutionen nach Artikel 3 des Krebsregistrierungsgesetzes vom 18. März
+201639.
 
 Auskunftspflicht:
 
-Freiwillig
+obligatorisch
 
 Zeitpunkt der Durchführung:
 
-Seit 2008
+Seit 2020
 
 Periodizität:
 
@@ -9288,14 +9264,21 @@ Laufend
 
 Mitwirkende bei der Durchführung:
 
-Nationales Institut für Krebsepidemiologie und -registrierung
-(NICER), BFS
+BFS
 
 Besondere Bestimmungen:
 
-–
+Ein Abgleich mit den Daten der Todesursachenstatistik wird durchgeführt
+(Art. 22 Abs. 2 und 3 des Krebsregistrierungsgesetzes).
+Die vor 2020 erhobenen Daten können
+weiterhin für statistische Berichte
+ausgewertet werden.
+
+39
 
 152
+
+SR 818.33
 
 431.012.1
 
