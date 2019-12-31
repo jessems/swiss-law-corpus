@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "371.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/371.1/versions/2323/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/371.1/versions/2801/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15835"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz<br>zur Bundesgesetzgebung über die Familienzulagen
 
-vom 27.06.2017 (Stand 01.01.2018)
+vom 27.06.2017 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -36,6 +36,10 @@ als Gesetz:[^2]
 - c) das Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^6].
 
 <sup>3</sup> Die Zulagenordnung für landwirtschaftliche Arbeitnehmerinnen und Arbeitnehmer sowie selbständigerwerbende Landwirtinnen und Landwirte richtet sich nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^7].
+
+###### Art. 1a\* Höhe der Familienzulagen
+
+<sup>1</sup> Die Kinderzulage und die Ausbildungszulage liegen je Fr. 30.– über den Mindestansätzen nach der Bundesgesetzgebung über die Familienzulagen.
 
 # (2.) II. Zulagenordnung für Erwerbstätige in nichtlandwirtschaftlichen Berufen
 
@@ -203,12 +207,14 @@ nGS 2017-063
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2017-063 | 27.06.2017 | 01.01.2018 |
+| Art. 1a | eingefügt | 2019-046 | 24.04.2019 | 01.01.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 27.06.2017 | 01.01.2018 | Erlass | Grunderlass | 2017-063 |
+| 24.04.2019 | 01.01.2020 | Art. 1a | eingefügt | 2019-046 |
 
 [^1]: ABl 2016, 2945 ff.
 [^2]: Abgekürzt EG-FamZG. Vom Kantonsrat erlassen am 25. April 2017; nach unbenützter Referendumsfrist rechtsgültig geworden am 27. Juni 2017; in Vollzug ab 1. Januar 2018.
