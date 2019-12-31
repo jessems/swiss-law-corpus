@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.010"
 title: "Steuerverordnung"
 lang: "de"
-version: "2017-10-23"
-source: "https://ai.clex.ch/api/de/texts_of_law/640.010/versions/1573/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/640.010/versions/1842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 20.11.2000 (Stand 23.10.2017)
+vom 20.11.2000 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>2</sup> Liegen keine kaufmännisch geführten Bücher vor, wird der Kapitalgewinn nach dem Differenzbetrag zwischen dem Erlös und den ausgewiesenen Gestehungskosten berechnet. Die steuerlich berücksichtigten Abschreibungen werden von den Gestehungskosten abgerechnet.
 
-<sup>3</sup> Bei der Überführung von Bestandteilen des Geschäftsvermögens in das Privatvermögen gilt der tatsächliche Verkehrswert als massgebender Überführungswert. Bei Liegenschaften gilt der amtliche Verkehrswert als Basiswert. Bei gewerblich genutzten Liegenschaften wird auf den amtlich geschätzten Verkehrswert, bei Wohnliegenschaften auf den um 30% erhöhten amtlich geschätzten Verkehrswert abgestellt. Fehlt eine aktuelle Schätzung, kann vom Eigentümer oder von der Steuerbehörde eine Neuschätzung verlangt werden.
+<sup>3</sup> Bei der Überführung von Bestandteilen des Geschäftsvermögens in das Privatvermögen gilt der tatsächliche Verkehrswert als massgebender Überführungswert. Bei Liegenschaften gilt der amtliche Verkehrswert als Basiswert. Bei gewerblich genutzten Liegenschaften wird auf den amtlich geschätzten Verkehrswert, bei Wohnliegenschaften auf den um 15% erhöhten amtlich geschätzten Verkehrswert abgestellt; fehlt eine aktuelle Schätzung, können der Eigentümer oder die Steuerbehörde eine Neuschätzung verlangen; auf Antrag des Eigentümers und auf dessen Kosten holt die Steuerbehörde für Wohnliegenschaften eine Schätzung des Marktwerts ein, der ohne Zuschlag zur Anwendung gelangt. \*
 
 <sup>4</sup> Bei der Überführung einer dem bäuerlichen Bodenrecht unterstellten Liegenschaft in das Privatvermögen ist der im Zeitpunkt der Überführung in guten Treuen realisierbare Verkaufspreis massgebend. Erscheint infolge Verpachtung eine spätere Wiederaufnahme des Landwirtschaftsbetriebes durch den Betriebsinhaber oder einen direkten Nachkommen als wahrscheinlich, so verbleibt die landwirtschaftliche Liegenschaft auf Begehren des Steuerpflichtigen gegen Revers weiterhin im Geschäftsvermögen. Die Überführung ins Privatvermögen kann aufgeschoben werden, sofern die Liegenschaft weiterhin dem bäuerlichen Bodenrecht unterstellt bleibt und ernsthaft damit zu rechnen ist, dass diese später wieder vom Eigentümer selbst oder von einem direkten Nachkommen landwirtschaftlich genutzt wird. Ein Revers kann in der Regel für die Erstpachtdauer vereinbart werden. Sind die vorgenannten Voraussetzungen nach der Erstpachtdauer weiterhin erfüllt, kann der Revers ausnahmsweise bis höchstens 15 Jahre ab Beginn der Verpachtung verlängert werden.
 
@@ -434,6 +434,10 @@ beschliesst:
 
 <sup>7</sup> Die Einkommenssteuerwerte und die Endwerte im Sinne von Abs. 3 und 4 dieses Artikels werden bei der Veranlagung der beteiligten steuerpflichtigen natürlichen Personen für das Steuerjahr 2001 in einer anfechtbaren Verfügung, gegen welche Einsprache und Beschwerde erhoben werden kann, festgelegt.
 
+###### Art. 58<sup>bis</sup> \* Einkünfte aus selbständiger Erwerbstätigkeit
+
+<sup>1</sup> Für bis 31. Dezember 2019 vorgenommene Überführungen von Wohnliegenschaften aus dem Geschäftsvermögen in das Privatvermögen gilt Art. 7 Abs. 3 dieser Verordnung in der bisherigen Fassung.
+
 # XII. Schlussbestimmungen
 
 ###### Art. 59 \* …
@@ -476,6 +480,8 @@ cGS -
 | 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
 | 01.12.2014 | 01.12.2014 | Art. 23 | Titel geändert | - |
 | 23.10.2017 | 23.10.2017 | Art. 38 Abs. 3 | eingefügt | - |
+| 22.06.2020 | 01.01.2020 | Art. 7 Abs. 3 | geändert | 2020-24 |
+| 22.06.2020 | 01.01.2020 | Art. 58<sup>bis</sup> | eingefügt | 2020-24 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -487,6 +493,7 @@ cGS -
 | Art. 2<sup>bis</sup> | 20.11.2006 | 01.01.2007 | eingefügt | - |
 | Art. 3 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 | Art. 4 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
+| Art. 7 Abs. 3 | 22.06.2020 | 01.01.2020 | geändert | 2020-24 |
 | Art. 8 | 26.06.2007 | 01.01.2007 | aufgehoben | - |
 | Art. 13 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 | Art. 19 Abs. 4 | 25.10.2010 | 01.01.2011 | aufgehoben | - |
@@ -505,6 +512,7 @@ cGS -
 | Art. 52 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 53 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 56 Abs. 1 | 26.06.2006 | 01.01.2007 | geändert | - |
+| Art. 58<sup>bis</sup> | 22.06.2020 | 01.01.2020 | eingefügt | 2020-24 |
 | Art. 59 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 | Art. 60 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 
