@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.52"
 title: "Verordnung über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.52/versions/719/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.52/versions/2865/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16621"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale
 
-vom 04.12.2007 (Stand 01.01.2013)
+vom 04.12.2007 (Stand 01.01.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -39,7 +39,7 @@ als Verordnung[^2]
 
 ###### Art. 1b\* c) für Kinder in Pflegefamilien
 
-<sup>1</sup> Bei Aufenthalt von Waisen in bewilligten Pflegefamilien beträgt die anrechenbare Tagespauschale höchstens Fr.145.–.
+<sup>1</sup> Bei Aufenthalt von Waisen in bewilligten Pflegefamilien beträgt die anrechenbare Tagespauschale höchstens Fr. 230.–.\*
 
 <sup>2</sup> Bei Aufenthalt in bewilligten Pflegefamilien von Kindern, die einen Anspruch auf eine Kinderrente der Alters- oder Invalidenversicherung begründen, entspricht die anrechenbare Tagespauschale höchstens dem Ansatz für Verpflegung und Unterkunft nach Art. 11 Abs. 1 der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947[^6]
 
@@ -61,6 +61,7 @@ nGS 43–13
 | Art. 1 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
 | Art. 1a | eingefügt | 47–14 | 20.12.2011 | *keine Angabe* |
 | Art. 1b | eingefügt | 48–46 | 04.12.2012 | *keine Angabe* |
+| Art. 1b, Abs. 1 | geändert | 2019-103 | 17.12.2019 | 01.01.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -70,6 +71,7 @@ nGS 43–13
 | 20.12.2011 | *keine Angabe* | Art. 1a | eingefügt | 47–14 |
 | 04.12.2012 | *keine Angabe* | Art. 1b | eingefügt | 48–46 |
 | 11.12.2012 | 01.01.2013 | Art. 1 | geändert | 48–38 |
+| 17.12.2019 | 01.01.2020 | Art. 1b, Abs. 1 | geändert | 2019-103 |
 
 [^1]: sGS 351.5.
 [^2]: nGS 43–13. Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3603 f.; in Vollzug ab 1. Januar 2008.
