@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "471.1"
 title: "Loi concernant les rapports entre les Eglises et I’Etat"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/50074/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9462"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ format: "pdf"
 
 Loi
 concernant les rapports entre les Eglises et I’Etat
+(LREE)10)
 du 26 octobre 19781)
 
 L'Assemblée constituante de la République et Canton du Jura,
@@ -236,12 +237,15 @@ Impôts
 
 Art. 17 1 Les impôts ecclésiastiques sont perçus en pour cent des
 impôts de l'Etat fixés par taxation exécutoire :
-a) du revenu et de la fortune des personnes physiques et des
+a)
+
+du revenu et de la fortune des personnes physiques et des
 contribuables qui leur sont assimilés par la loi fiscale cantonale;
-b) du bénéfice et du capital des sociétés anonymes, des sociétés en
-commandite par actions, des sociétés à responsabilité limitée et des
-sociétés coopératives au sens du Code des obligations;
-c) des gains immobiliers et des gains de loterie.4)
+11)
+b)
+du bénéfice et du capital des personnes morales;
+c)
+des gains immobiliers et des gains de loterie.4)
 2 La modification de la taxation en procédure de rectification, de révision,
 
 de rappel d'impôt ou d'amende est également valable pour les impôts
@@ -283,15 +287,15 @@ impôts
 Art. 204) 1 L'autorité fiscale est chargée de calculer et de percevoir les
 impôts pour le compte des Eglises reconnues et des paroisses, d'après
 les taux qui lui sont communiqués.
+2
+
+Elle en verse le produit aux autorités ecclésiastiques compétentes,
+sans prélever de commission.
 
 5
 
 471.1
 
-2
-
-Elle en verse le produit aux autorités ecclésiastiques compétentes,
-sans prélever de commission.
 Remises,
 facilités de
 paiement,
@@ -317,13 +321,8 @@ dispositions de la loi d'impôt2).
 Partage
 d'impôts4)
 
-Art. 224) 1 La législation fiscale cantonale relative au partage de l'impôt
-entre les communes jurassiennes est applicable par analogie au partage
-des impôts ecclésiastiques entre les paroisses.
-2 Le Gouvernement peut toutefois exclure le partage de l'impôt entre les
+Art. 224)11) Le partage de l'impôt entre les paroisses est exclu.
 
-paroisses, notamment en cas de répartition forfaitaire de l'impôt entre les
-communes.
 Hypothèque
 légale4)
 
@@ -339,12 +338,8 @@ Droit subsidiaire
 Art. 24 La législation fiscale cantonale est applicable à titre subsidiaire
 aux questions qui n'ont pas été réglées par les dispositions fiscales de la
 présente loi ou par les prescriptions des Eglises reconnues.
-
-6
-
-471.1
-
 CHAPITRE PREMIERBIS : Affectation de l'impôt ecclésiastique5)
+
 Dépenses
 d'administration
 
@@ -359,6 +354,10 @@ cloches, tours, églises, maisons paroissiales, etc.
 
 Le juge administratif statue sur les litiges relatifs aux conventions
 visées à l'alinéa 2.
+
+6
+
+471.1
 4 Les prestations dues à une paroisse par des communes, en vertu des
 
 conventions passées conformément à la loi du 9 novembre 1978
@@ -388,18 +387,13 @@ critères de calcul uniformes.
 3 L'organe supérieur de l'Eglise reconnue est compétent pour décider la
 
 levée de telles contributions et pour fixer les critères de calcul.
-
-7
-
-471.1
-
-CHAPITRE ll : Exonération des impôts cantonaux et communaux
+CHAPITRE II : Exonération des impôts cantonaux et communaux
 Art. 25 Les Eglises reconnues, les paroisses qui en dépendent, les
 associations de paroisses, les établissements ecclésiastiques, les
 bénéfices curiaux et autres fondations semblables sont exonérés de
 l'impôt cantonal et communal conformément aux dispositions de la
 législation fiscale cantonale.
-CHAPITRE lll : Subsides
+CHAPITRE III : Subsides
 Subsides
 annuels
 
@@ -408,6 +402,11 @@ Art. 264) 1 L'Etat verse un subside annuel aux Eglises reconnues.
 
 postes occupés dans les Eglises reconnues ainsi que de la charge brute
 liée à ces postes.
+
+7
+
+471.1
+
 3 Après négociations avec les Eglises reconnues, le Gouvernement fixe
 
 souverainement, par voie d'arrêté, au préalable et tous les quatre ans, le
@@ -434,10 +433,6 @@ a) des subventions destinées à l'entretien et à la rénovation de
 monuments et d'objets d'intérêt historique, artistique ou culturel qui
 font partie du patrimoine ecclésiastique conformément à la législation
 en la matière;
-
-8
-
-471.1
 b) des participations aux frais de construction et d'entretien de bâtiments
 et autres installations ecclésiastiques servant aussi à des fins d'utilité
 publique;
@@ -450,6 +445,11 @@ CHAPITRE IV : Péréquation financière
 Art. 30 1 Les Eglises reconnues prennent les mesures nécessaires pour
 atténuer les disparités financières entre paroisses et pour financer des
 tâches supraparoissiales.
+
+8
+
+471.1
+
 2
 
 Elles peuvent prélever en particulier des contributions financières
@@ -489,10 +489,6 @@ comptes
 
 Art. 34 1 Les Eglises reconnues et les paroisses qui en dépendent
 soumettent leurs comptes à un organe de contrôle.
-
-9
-
-471.1
 2
 
 Les comptes annuels des Eglises reconnues et des paroisses sont
@@ -506,6 +502,10 @@ Art. 35 1 A la demande de l'Eglise catholique romaine du canton du Jura
 et sous réserve du droit fédéral, la République et Canton du Jura peut
 adhérer aux conventions concernant l'Evêché de Bâle.
 2 La présente loi s'applique sous réserve desdites conventions.
+
+9
+
+471.1
 
 Paroisses
 frontalières
@@ -542,10 +542,6 @@ Les Eglises reconnues jugent les contestations de leur
 compétence dans les limites de la présente loi et des Constitutions
 ecclésiastiques.
 
-10
-
-471.1
-
 Procédure
 
 Art. 39 Les autorités des Eglises reconnues et des paroisses, et celles
@@ -555,8 +551,12 @@ où leurs décisions sont sujettes à recours auprès de la juridiction
 administrative ou constitutionnelle cantonale.
 TITRE CINQUIEME : Régime transitoire6)
 Art. 40 à 506)
-TITRE SIXIEME : Dispositions transitoires et finales4)
 
+10
+
+471.1
+
+TITRE SIXIEME : Dispositions transitoires et finales4)
 Disposition
 transitoire
 
@@ -589,10 +589,6 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : Francois Lachat
 Le secrétaire général : Joseph Boinay
 
-11
-
-471.1
-
 1)
 2)
 3)
@@ -603,25 +599,34 @@ Le secrétaire général : Joseph Boinay
 6)
 
 7)
-8)
-
-9)
 
 Nouvelle teneur (modifications formelles) du 6 décembre 1978
 RSJU 641.11
 1er janvier 1979
-Nouvelle teneur selon le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1er
+Nouvelle teneur selon le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1 er
 janvier 2003
 Introduit par le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1 er janvier
 2003
-Abrogé(s) par le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1 er janvier
+Abrogé(s) par le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1er janvier
 2003
 RSJU 190.614.1
+
+11
+
+471.1
+
+8)
+
 Nouvelle teneur selon le ch. XXlV de l'annexe à la loi du 22 novembre 2006 portant
 application de la loi fédérale sur le partenariat enregistré entre personnes du même
 sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
+9)
 Nouvelle teneur selon le ch. XVl de la loi du 23 mai 2012 portant modification des
 actes législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+10) Nouvelle teneur du titre selon le ch. l de la loi du 30 octobre 2019, en vigueur depuis
+le 1er janvier 2020
+11) Nouvelle teneur selon le ch. l de la loi du 30 octobre 2019, en vigueur depuis le
+1er janvier 2020
 
 12
