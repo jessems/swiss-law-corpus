@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.23"
 title: "Verordnung über die Berufsmaturität des Kantons Basel-Landschaft"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.23/versions/1238/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.23/versions/2444/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4096"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Berufsmaturität des Kantons Basel-Landschaft
 
 (Vo BM)
 
-Vom 10.03.2015 (Stand 01.01.2015)
+Vom 10.03.2015 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufnahme in die Berufsmaturitätsschule nach Abschluss der Sekundarstufe I richtet sich nach den §§ 51, 53 und 54 der Verordnung vom 11. Juni 2013[^4] über die schulische Laufbahn (Laufbahnverordnung).
 
-<sup>2</sup> Die Aufnahme in die Wirtschaftsmittelschule nach Abschluss eines Brückenangebots richtet sich nach den §§ 55 und 56 der Laufbahnverordnung[^5].
+<sup>2</sup> Die Aufnahme in die Wirtschaftsmittelschule nach Abschluss eines Brückenangebots richtet sich nach § 55a der Laufbahnverordnung[^5]. \*
 
 <sup>3</sup> Alle weiteren Aufnahmen und Übertritte richten sich nach § 67 der Laufbahnverordnung[^6] sowie nach dem Reglement vom 15. Mai 2007[^7] über die Aufnahmen und Übertritte an die Berufsmaturitätsschule (BM) und an die Wirtschaftsmittelschule (WMS).
 
@@ -210,12 +210,14 @@ GS 2015.015
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 10.03.2015 | 01.01.2015 | Erlass | Erstfassung | GS 2015.015 |
+| 18.06.2019 | 01.01.2020 | § 3 Abs. 2 | geändert | GS 2019.035 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.03.2015 | 01.01.2015 | Erstfassung | GS 2015.015 |
+| § 3 Abs. 2 | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 
 [^1]: SR 412.103.1
 [^2]: SGS 100, GS 29.276
