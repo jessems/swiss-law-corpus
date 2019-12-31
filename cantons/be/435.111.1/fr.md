@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/115100/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/115104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (ODFOP)
-du 06.04.2006 (état au 01.03.2019)
+du 06.04.2006 (état au 01.01.2020)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 141 de l’ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP) 1),
@@ -1521,7 +1521,7 @@ Admission sans examen
 1
 Est admis sans examen en MP orientation Economie et services, type «économie» quiconque obtient une moyenne d'au moins 4,8 au cinquième semestre
 de la formation professionnelle initiale menant au CFC d'employé de commerce/employée de commerce (profil E) en tenant compte des branches suivantes: allemand, français, anglais et économie et société (compte double). La
-note du quatrième semestre compte si une langue n'est plus enseignée au cinquième semestre. *
+note du quatrième semestre compte si une langue n'est plus enseignée au cin quième semestre. *
 
 27
 
@@ -1862,8 +1862,9 @@ c*
 Art. 59a * Certificats de maturité professionnelle
 1
 Les certificats de maturité professionnelle et les bulletins de notes égarés
-sont remplacés par un duplicata signé par le chef ou la cheffe de la Section
-des écoles professionnelles de l'Office de l'enseignement secondaire du 2 e degré et de la formation professionnelle.
+sont remplacés par un duplicata signé par le chef ou la cheffe de la Section des
+écoles professionnelles de l'Office de l'enseignement secondaire du 2 e degré et
+de la formation professionnelle.
 Art. 60 *
 
 …
@@ -1887,7 +1888,7 @@ La répétition de l'examen de maturité professionnelle est régie par l'articl
 OMPr. *
 2
 
-L’examen peut en règle générale être répété après une année. La CCMP sta tue par voie de décision sur les exceptions. *
+L’examen peut en règle générale être répété après une année. La CCMP statue par voie de décision sur les exceptions. *
 3
 
 …*
@@ -2106,7 +2107,7 @@ de la formation continue et de la formation professionnelle supérieure de l'Off
 3
 
 Un éventuel excédent de revenus nets de l’institution ne doit pas dépasser
-cinq pour cent des frais totaux de la formation encouragée. Il doit être exclusi vement affecté aux intérêts de la formation en question. L’organisation formatrice rend des comptes sur son utilisation. *
+cinq pour cent des frais totaux de la formation encouragée. Il doit être exclusivement affecté aux intérêts de la formation en question. L’organisation formatrice rend des comptes sur son utilisation. *
 Art. 75 *
 
 …
@@ -2470,7 +2471,7 @@ L’Office de l’enseignement secondaire du 2 e degré et de la formation profe
 6.2 Cantines et internats
 Art. 89
 1
-Afin de décider si une cantine peut être exploitée selon le principe de la couverture des coûts, les chiffres indicatifs suivants sont recueillis: *
+Afin de décider si une cantine peut être exploitée selon le principe de la cou verture des coûts, les chiffres indicatifs suivants sont recueillis: *
 a
 coût de la marchandise par rapport au chiffre d’affaires,
 b
@@ -2494,8 +2495,8 @@ Art. 91
 1. Membres de la CEC et spécialistes de la pratique professionnelle
 1
 L’indemnité versée aux membres de la Commission cantonale d’examen
-(CEC) et aux spécialistes de la pratique professionnelle se monte à 30 francs
-l’heure. Le temps de déplacement est pris en compte.
+(CEC) et aux spécialistes de la pratique professionnelle se monte à 45 francs
+l’heure. Le temps de déplacement est pris en compte. *
 1a
 
 L'indemnité versée aux spécialistes de la pratique professionnelle pour les
@@ -2517,8 +2518,8 @@ au personnel du canton.
 Art. 92
 2. Experts et expertes en chef, experts et expertes
 1
-L’indemnité versée aux experts et expertes en chef ainsi qu’aux experts et expertes se monte à 30 francs l’heure. Le temps de déplacement est pris en
-compte.
+L’indemnité versée aux experts et expertes en chef ainsi qu’aux experts et expertes se monte à 45 francs l’heure. Le temps de déplacement est pris en
+compte. *
 2
 
 Les heures de travail des experts et expertes en chef réalisées en raison de
@@ -2571,7 +2572,7 @@ montant versé par école équivaut à huit examens au moins. *
 
 Le président ou la présidente de la commission d’examen ou l’expert principal
 ou l’experte principale peut octroyer une indemnité de 30 francs par heure pour
-les activités des experts et des expertes ou des experts principaux et des expertes principales qui dépassent largement les exigences normales, en particulier pour celles liées à une procédure de recours. *
+les activités des experts et des expertes ou des experts principaux et des ex pertes principales qui dépassent largement les exigences normales, en particulier pour celles liées à une procédure de recours. *
 4
 
 Le remboursement des frais est soumis aux dispositions applicables au personnel du canton.1)
@@ -2643,7 +2644,7 @@ régis par les dispositions en vigueur jusqu’ici.
 Art. 98
 Entrée en vigueur
 1
-Le tarif d’indemnisation prévu aux articles 91 et 92 s’applique avec effet rétro actif au 1er janvier 2006.
+Le tarif d’indemnisation prévu aux articles 91 et 92 s’applique avec effet rétroactif au 1er janvier 2006.
 2
 
 Les dispositions régissant l’admission dans les écoles de maturité professionnelle contenues dans les articles 35 à 49 s’appliquent à partir du 1 er août 2006.
@@ -2676,7 +2677,7 @@ qui échouent à l'examen de diplôme répètent cet examen selon l'ancien droit
 T2 Dispositions transitoires de la modification du 18.06.2013 *
 Art. T2-1 *
 1
-Est admis sans examen dans une EMP 2 commerciale au 1 er août 2013
+Est admis sans examen dans une EMP 2 commerciale au 1er août 2013
 quiconque obtient une moyenne d'au moins 4,8 dans le bulletin de 5 e semestre d'une école professionnelle en allemand, français et anglais ainsi
 qu'en économie et société (compte double), et n'a aucune note insuffisante dans ces branches;
 b
@@ -2707,7 +2708,7 @@ T3 Dispositions transitoires de la modification du 12.12.2014 *
 Art. T3-1 *
 1
 L'ancien droit s'applique aux candidats et aux candidates qui ont commencé
-la formation menant à la maturité professionnelle avant le 1er janvier 2015.
+la formation menant à la maturité professionnelle avant le 1 er janvier 2015.
 2
 
 L'examen de maturité professionnelle est répété selon l'ancien droit pour la
@@ -5034,6 +5035,8 @@ Décision
 25.01.2019
 25.01.2019
 25.01.2019
+04.12.2019
+04.12.2019
 
 58
 Entrée en vigueur
@@ -5052,6 +5055,8 @@ Entrée en vigueur
 01.03.2019
 01.03.2019
 01.03.2019
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -5074,6 +5079,8 @@ Art. 79 al. 2, e
 Art. 91 al. 1a
 Art. 92a
 Art. 95 al. 2
+Art. 91 al. 1
+Art. 92 al. 1
 
 modifié
 modifié
@@ -5090,6 +5097,8 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
 
 19-007
 19-007
@@ -5106,6 +5115,8 @@ introduit
 19-007
 19-007
 19-007
+19-085
+19-085
 
 59
 
@@ -7209,15 +7220,15 @@ Titre 6.3
 Titre 6.3
 Art. 90
 Art. 90
+Art. 91 al. 1
 Art. 91 al. 1a
+Art. 92 al. 1
 Art. 92 al. 2
 Art. 92 al. 3
 Art. 92 al. 4
 Art. 92a
 Art. 93 al. 1
 Art. 93 al. 1
-Art. 93 al. 2
-Art. 93 al. 3
 
 12.12.2014
 12.12.2014
@@ -7254,15 +7265,15 @@ Art. 93 al. 3
 06.02.2018
 12.12.2014
 06.02.2018
+04.12.2019
 25.01.2019
+04.12.2019
 01.05.2015
 01.05.2015
 01.05.2015
 25.01.2019
 12.12.2014
 27.05.2015
-27.05.2015
-18.06.2013
 
 Entrée en vigueur
 01.01.2015
@@ -7300,15 +7311,15 @@ Entrée en vigueur
 01.02.2018
 01.01.2015
 01.02.2018
+01.01.2020
 01.03.2019
+01.01.2020
 01.07.2015
 01.07.2015
 01.07.2015
 01.03.2019
 01.01.2015
 01.01.2016
-01.01.2016
-01.08.2013
 
 Modification
 
@@ -7349,13 +7360,13 @@ modifié
 abrogé
 modifié
 abrogé
-introduit
-modifié
-modifié
 modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 
@@ -7394,15 +7405,15 @@ modifié
 18-014
 15-8
 18-014
+19-085
 19-007
+19-085
 15-39
 15-39
 15-39
 19-007
 15-8
 15-47
-15-47
-13-57
 
 69
 
@@ -7412,6 +7423,8 @@ Elément
 
 Décision
 
+Art. 93 al. 2
+Art. 93 al. 3
 Art. 93 al. 3
 Art. 93 al. 5
 Art. 95 al. 2
@@ -7429,6 +7442,8 @@ Annexe 2
 Annexe 3
 
 27.05.2015
+18.06.2013
+27.05.2015
 30.06.2017
 25.01.2019
 27.05.2011
@@ -7445,6 +7460,8 @@ Annexe 3
 01.05.2015
 
 Entrée en vigueur
+01.01.2016
+01.08.2013
 01.01.2016
 01.08.2017
 01.03.2019
@@ -7467,6 +7484,8 @@ Référence ROB
 
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -7481,6 +7500,8 @@ Contenu modifié
 Contenu modifié
 introduit
 
+15-47
+13-57
 15-47
 17-034
 19-007
