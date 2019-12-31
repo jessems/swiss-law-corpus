@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/52252/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/52253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (RVzEGzStPO)
-Vom 21. Dezember 2010 (Stand 1. Januar 2019)
+Vom 21. Dezember 2010 (Stand 1. Januar 2020)
 
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) sowie Art. 7 Abs. 4,
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) sowie Art. 7 Abs. 4,
 Art. 11 Abs. 2, Art. 29 Abs. 2, Art. 34 Abs. 1 lit. c und d, Art. 34 Abs. 2,
 Art. 37 Abs. 4 lit. a und Art. 41 Abs. 2 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung2)
@@ -37,8 +37,7 @@ b)
 Kanzlei;
 c)
 Jugendanwaltschaft;
-d)
-Abteilung Vergehen und Verbrechen;
+d) * Abteilungen Vergehen und Verbrechen;
 e)
 Abteilung Übertretungen;
 f)
@@ -143,7 +142,7 @@ Soweit das Inkasso der Finanzverwaltung obliegt, sind ihr die Entscheide im Disp
 4
 Entscheide, in denen unentgeltliche Rechtspflege gewährt wird, sind der Steuerverwaltung im Dispositiv mitzuteilen.
 5
-Dem Amt für Migration und Zivilrecht sind die rechtskräftigen Entscheide mitzu teilen, für deren Vollzug es zuständig ist. *
+Dem Amt für Migration und Zivilrecht sind die rechtskräftigen Entscheide mitzuteilen, für deren Vollzug es zuständig ist. *
 6
 Der Kantonspolizei sind Verurteilungen, Freisprüche, Einstellungen und Nichtanhandnahmeverfügungen mitzuteilen. *
 Art. 7
@@ -231,11 +230,11 @@ Art. 9
 Amtliche Sachverständige
 1. Institutionen
 1
-Als amtliche oder dauernd bestellte Sachverständige im Sinn der Strafprozessord nung1) und der kantonalen Einführungsgesetzgebung 2) werden bezeichnet:
+Als amtliche oder dauernd bestellte Sachverständige im Sinn der Strafprozessordnung1) und der kantonalen Einführungsgesetzgebung2) werden bezeichnet:
 a)
 als rechtsmedizinisches Institut: die Abteilung für Rechtsmedizin des Kantonsspitals Graubünden;
-b)
-als Institution für Kinder- und Jugendpsychiatrie: die Stiftung Kinder- und Jugendpsychiatrie Graubünden;
+b) * als Institution für Kinder- und Jugendpsychiatrie: die Psychiatrischen Dienste
+Graubünden, Kinder- und Jugendpsychiatrie;
 1)
 2)
 
@@ -253,7 +252,7 @@ Graubünden.
 Art. 10
 2. Fachbereiche
 1
-Die Anerkennung als amtliche oder dauernd bestellte Sachverständige gilt für fol gende Bereiche:
+Die Anerkennung als amtliche oder dauernd bestellte Sachverständige gilt für folgende Bereiche:
 a) * Amtsärztinnen und -ärzte:
 1.
 einfache Abklärung von aussergewöhnlichen Todesfällen (Legalinspektion).
@@ -290,7 +289,16 @@ Institution für Kindesschutz:
 1.
 Betreuung bei Kindern und Jugendlichen, bei denen der Verdacht auf
 jegliche Art von Misshandlung besteht.
+Art. 10a *
+Lernprogramme gegen Gewalt
+1
+Die Beratungsstelle für Gewalt ausübende Personen führt die von der Staatsanwaltschaft und den Gerichten angeordneten Lernprogramme gegen Gewalt durch.
+2
+Sie verlangt für diese Leistung eine Gebühr von 50 bis 500 Franken.
 
+5
+
+350.110
 3. Gebühren für Verfahren vor Verwaltungsbehörden und der
 Staatsanwaltschaft
 Art. 11
@@ -298,19 +306,14 @@ Art. 11
 Gebührentarif
 1. Staatsanwaltschaft
 1
-Die Gebühr zur Deckung des Aufwands von Strafverfahren vor der Staatsanwalt schaft beträgt:
+Die Gebühr zur Deckung des Aufwands von Strafverfahren vor der Staatsanwaltschaft beträgt:
 a)
 Entscheid über die Zuständigkeit
 Fr. 50.– bis 500.–
 b)
 Untersuchung und Entscheid im Strafbefehlsverfahren bei Übertretungen
 Fr. 100.– bis 1000.–
-
-5
-
-350.110
 c)
-
 Untersuchung und Entscheid in anderen Strafbefehlsverfahren
 Fr. 100.– bis
 2000.–
@@ -320,7 +323,7 @@ Fr. 200.– bis 20 000.–
 e)
 Erlass von nachträglichen und selbstständigen Entscheiden Fr. 50.– bis 2000.–
 2
-In Strafverfahren nach der Jugendstrafprozessordnung 1) ist der Gebührenrahmen
+In Strafverfahren nach der Jugendstrafprozessordnung1) ist der Gebührenrahmen
 um die Hälfte zu reduzieren.
 3
 In Strafverfahren von ausserordentlichem Umfang, von besonderer Schwierigkeit
@@ -334,6 +337,20 @@ Art. 12
 Die Gebühr zur Deckung des Aufwands von Strafverfahren vor Verwaltungsbehörden setzt sich aus einer Staatsgebühr und den Gebühren für Ausfertigung und Mitteilungen zusammen.
 2
 Die Gebührenansätze richten sich nach den für das Verwaltungsverfahren geltenden Bestimmungen3).
+
+1)
+2)
+
+3)
+
+6
+
+SR 312.1
+Art. 72 VRG. BR 370.100 und VO über die Kosten in Verwaltungsverfahren (VKV) BR
+370.120
+VO über die Kosten in Verwaltungsverfahren, BR 370.120 oder spezialgesetzliche Regelung
+
+350.110
 Art. 13
 Zeugenentschädigung
 1
@@ -344,7 +361,7 @@ Wird ein höherer Erwerbsausfall geltend gemacht, ist dieser von der Zeugin oder
 dem Zeugen nachzuweisen. Die Entschädigung beträgt höchstens 500 Franken pro
 Tag.
 3
-Spesen nach kantonalem Personalrecht4) werden auf Verlangen ausgerichtet.
+Spesen nach kantonalem Personalrecht1) werden auf Verlangen ausgerichtet.
 
 4. Rechnungswesen
 Art. 14
@@ -355,22 +372,6 @@ Die im Untersuchungsverfahren entstandenen Auslagen werden von der Staatsanwalts
 Sicherheitsleistungen und Beschlagnahmen zur Kostendeckung sind unverzüglich
 der Finanzverwaltung zu überweisen. Nach Schluss der Untersuchungen macht ihr
 die Staatsanwaltschaft Mitteilung über die weitere Verwendung.
-1)
-2)
-
-3)
-
-4)
-
-6
-
-SR 312.1
-Art. 72 VRG. BR 370.100 und VO über die Kosten in Verwaltungsverfahren (VKV) BR
-370.120
-VO über die Kosten in Verwaltungsverfahren, BR 370.120 oder spezialgesetzliche Regelung
-Art. 26 ff. PV, BR 170.410
-
-350.110
 Art. 15
 Regionalgerichte *
 1
@@ -387,6 +388,13 @@ darf erst erfolgen, wenn der Schuldner erfolglos betrieben worden oder die Einle
 4
 Die Entschädigung für die amtliche Verteidigung ist durch die Regionalgerichtskasse auszuzahlen. *
 
+1)
+
+Art. 26 ff. PV, BR 170.410
+
+7
+
+350.110
 5. Schlussbestimmungen
 Art. 16
 Aufhebung von Erlassen
@@ -408,27 +416,6 @@ Art. 17
 Änderung bisherigen Rechts
 1
 Die Änderung von Regierungsverordnungen wird im Anhang8) geregelt.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-AGS 1974, 682
-AGS 1974, 628
-AGS 1974, 687
-AGS 1975, 723
-SR 312.0
-SR 312.1
-BR 350.100
-Der Anhang ist nicht im BR enthalten, siehe KA 2010, S. 4814 ff.
-
-7
-
-350.110
 Art. 18
 Zuständigkeit von Verwaltungsstrafbehörden
 1
@@ -438,7 +425,25 @@ Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
 
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+
 8
+
+AGS 1974, 682
+AGS 1974, 628
+AGS 1974, 687
+AGS 1975, 723
+SR 312.0
+SR 312.1
+BR 350.100
+Der Anhang ist nicht im BR enthalten, siehe KA 2010, S. 4814 ff.
 
 350.110
 
@@ -453,6 +458,9 @@ Beschluss
 24.05.2016
 20.09.2016
 18.12.2018
+12.11.2019
+12.11.2019
+12.11.2019
 
 Inkrafttreten
 01.01.2011
@@ -464,6 +472,9 @@ Inkrafttreten
 01.01.2017
 01.10.2016
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -475,6 +486,9 @@ Art. 15 Abs. 3
 Art. 15 Abs. 4
 Art. 6 Abs. 5
 Art. 6 Abs. 6
+Art. 1 Abs. 1, d)
+Art. 9 Abs. 1, b)
+Art. 10a
 
 Änderung
 Erstfassung
@@ -486,6 +500,9 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2015-019
@@ -495,6 +512,9 @@ AGS Fundstelle
 2016-010
 2016-021
 2018-024
+2019-025
+2019-025
+2019-025
 
 9
 
@@ -503,10 +523,13 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1, d)
 Art. 2 Abs. 2
 Art. 6 Abs. 5
 Art. 6 Abs. 6
+Art. 9 Abs. 1, b)
 Art. 10 Abs. 1, a)
+Art. 10a
 Art. 15
 Art. 15 Abs. 1
 Art. 15 Abs. 3
@@ -516,10 +539,13 @@ Art. 15 Abs. 4
 
 Beschluss
 21.12.2010
+12.11.2019
 26.11.2013
 20.09.2016
 18.12.2018
+12.11.2019
 23.06.2015
+12.11.2019
 24.05.2016
 24.05.2016
 24.05.2016
@@ -527,10 +553,13 @@ Beschluss
 
 Inkrafttreten
 01.01.2011
+01.01.2020
 01.01.2014
 01.10.2016
 01.01.2019
+01.01.2020
 01.01.2016
+01.01.2020
 01.01.2017
 01.01.2017
 01.01.2017
@@ -539,18 +568,24 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 Titel geändert
 geändert
 geändert
 geändert
 
 AGS Fundstelle
+2019-025
 2016-021
 2018-024
+2019-025
 2015-019
+2019-025
 2016-010
 2016-010
 2016-010
