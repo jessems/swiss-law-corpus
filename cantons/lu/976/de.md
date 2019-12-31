@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "976"
 title: "Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "2010-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/976/versions/2638/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/976/versions/3475/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10825"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Bundesgesetz über Waffen, Waffenzubehör und Munition
 
 (WaVo)
 
-vom 15.12.1998 (Stand 01.01.2010)
+vom 15.12.1998 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -32,6 +32,8 @@ beschliesst:
 <sup>1</sup> Die Luzerner Polizei ist zuständig für den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition (WG) vom 20. Juni 1997[^4] und der dazugehörenden Verordnungen.
 
 <sup>2</sup> Sie ist die kantonale Meldestelle nach Artikel 38a[^5] WG. \*
+
+<sup>3</sup> Sie erhebt bei Widerhandlungen gegen das eidgenössische Waffenrecht, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen. \*
 
 ###### § 2 Beschlagnahmung
 
@@ -58,6 +60,7 @@ G 1998 602
 | Erlass | 15.12.1998 | 01.01.1999 | Erstfassung | G 1998 602 |
 | Ingress | 04.09.2007 | 01.01.2008 | geändert | G 2007 291 |
 | § 1 Abs. 2 | 04.09.2007 | 01.01.2008 | eingefügt | G 2007 291 |
+| § 1 Abs. 3 | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-071 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -66,6 +69,7 @@ G 1998 602
 | 15.12.1998 | 01.01.1999 | Erlass | Erstfassung | G 1998 602 |
 | 04.09.2007 | 01.01.2008 | Ingress | geändert | G 2007 291 |
 | 04.09.2007 | 01.01.2008 | § 1 Abs. 2 | eingefügt | G 2007 291 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3 | eingefügt | G 2019-071 |
 
 [^1]: Der Verweis auf Artikel 38a WG ist überholt. Die Bestimmung ist seit dem 12. Dezember 2008 unter Artikel 31b WG zu finden.
 [^2]: SR 514.54
