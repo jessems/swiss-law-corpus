@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "645"
 title: "Gesetz über die Handänderungssteuer"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/51543/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9766"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 645
 Gesetz
 über die Handänderungssteuer
 (HStG)
-vom 28. Juni 1983 (Stand 1. Januar 2018)
+vom 28. Juni 1983 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 15. Oktober 1982 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 15. Oktober 19821,
 beschliesst:
 
 1 Steuerhoheit, Steuerobjekt und Steuerpflicht
@@ -58,10 +58,9 @@ b.
 c.
 
 die Übertragung eines Kaufrechts und den Eintritt in einen Kauf- oder
-Kaufvorvertrag. Als Handänderung gilt auch der Verzicht auf die Rechte aus
-Kaufrechts-, Kauf- oder Kaufvorvertrag, sofern dadurch beabsichtigt wird,
-einem Dritten den Erwerb des Eigentums am Grundstück zu ermöglichen,
-und das Eigentum in der Folge auf diesen übertragen wird,
+Kaufvorvertrag. Als Handänderung gilt auch der Verzicht auf die Rechte
+aus Kaufrechts-, Kauf- oder Kaufvorvertrag, sofern dadurch beabsichtigt
+wird, einem Dritten den Erwerb des Eigentums am Grundstück zu ermöglichen, und das Eigentum in der Folge auf diesen übertragen wird,
 die Belastung eines Grundstücks mit einer Dienstbarkeit, wenn diese die
 unbeschränkte Bewirtschaftung oder den Veräusserungswert des Grundstücks dauernd und wesentlich beeinträchtigt, insbesondere durch die Einräumung eines Baurechts oder eines Bauverbots.
 
@@ -70,9 +69,9 @@ unbeschränkte Bewirtschaftung oder den Veräusserungswert des Grundstücks daue
 Steuerfreie Handänderungen
 Steuerfreie Handänderungen sind:
 1. * der Übergang eines Grundstücks im Zusammenhang mit Landumlegungen und
-Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes 3 und
+Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes3 und
 im Zusammenhang mit Güterzusammenlegungen nach den Bestimmungen des
-Gesetzes über die Unterstützung der Bodenverbesserungen 4, des Gesetzes betreffend Güterzusammenlegungen und Siedlungen 5 und des Forstgesetzes6.
+Gesetzes über die Unterstützung der Bodenverbesserungen4, des Gesetzes betreffend Güterzusammenlegungen und Siedlungen5 und des Forstgesetzes6.
 2. * Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern, zwischen Lebenspartnern, die
 während mindestens zwei Jahren in einer eheähnlichen Beziehung zusammengelebt haben, sowie zwischen Verwandten in auf- und absteigender Linie einschliesslich ihrer Partner (Ehegatten, eingetragene Partner oder Lebenspartner),
 3. * der Erbgang (Erbfolge, Erbteilung, Vermächtnis),
@@ -175,8 +174,8 @@ Bei Tauschverträgen ist die Steuer für jedes beteiligte Grundstück gesondert 
 Erfolgt ein Tausch ohne Aufzahlung, so gilt als Handänderungswert für beide Grundstücke der höhere, nach § 7 Absatz 2 berechnete Ersatzwert.
 3
 
-Wird eine Aufzahlung geleistet, so gilt je als Handänderungswert der nach § 7 Absatz 2
-berechnete Wert des in Tausch gegebenen Grundstücks, zuzüglich eine geleistete oder
+Wird eine Aufzahlung geleistet, so gilt je als Handänderungswert der nach § 7 Absatz
+2 berechnete Wert des in Tausch gegebenen Grundstücks, zuzüglich eine geleistete oder
 abzüglich eine empfangene Aufzahlung.
 
 § 9
@@ -208,7 +207,7 @@ Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes 
 5
 
 Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter
-gelten zusätzlich die Bestimmungen des Steuergesetzes 8 sinngemäss.
+gelten zusätzlich die Bestimmungen des Steuergesetzes8 sinngemäss.
 
 § 11
 
@@ -254,17 +253,16 @@ fünf Jahren nach der Eröffnung auf Antrag oder von Amtes wegen von der Behörd
 
 Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden.
 
-§ 12b *
-
-Nachsteuer
-Für die Nachsteuer sind die Bestimmungen des Steuergesetzes anzuwenden. Zuständig
-ist die Veranlagungsbehörde.
+§ 12b * Nachsteuer
 1
 
+Für die Nachsteuer sind die Bestimmungen des Steuergesetzes anzuwenden. Zuständig
+ist die Veranlagungsbehörde.
 2
 
 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach erfolgter
-Handänderung, für welche eine Veranlagung zu Unrecht unterblieben ist oder keine vollständige rechtskräftige Veranlagung vorgenommen wurde.
+Handänderung, für welche eine Veranlagung zu Unrecht unterblieben ist oder keine
+vollständige rechtskräftige Veranlagung vorgenommen wurde.
 3
 
 Das Recht, die Nachsteuer festzusetzen, erlischt fünfzehn Jahre nach erfolgter Handänderung.
@@ -324,7 +322,7 @@ Für den Bezug gelten die §§ 19–21.
 § 18
 
 Einsprache und Verwaltungsgerichtsbeschwerde
-Gegen Entscheide der Veranlagungsbehörde ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes 9 und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht 10 steht auch die Ermessenskontrolle zu. *
+Gegen Entscheide der Veranlagungsbehörde ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes9 und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht10 steht auch die Ermessenskontrolle zu. *
 1
 
 2
@@ -343,8 +341,7 @@ Wenn im Beschwerdeverfahren der Kanton und die veranlagende Gemeinde unterliegen
 10
 
 SRL Nr. 40
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 
 Nr. 645
 
@@ -414,10 +411,9 @@ Nr. 645
 
 Anteile am Steuerertrag
 Der Steuerertrag, einschliesslich der Bussen, wird wie folgt aufgeteilt: *
-a.
-½ an die Einwohnergemeinde, in welcher das Grundstück liegt;
-b
-½ an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
+a. * 30 Prozent an die Einwohnergemeinde, in welcher das Grundstück liegt,
+b * 70 Prozent an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden
+Veranlagungs- und Inkassoprovision.
 1
 
 § 23 *
@@ -488,9 +484,10 @@ den übrigen Katasterwerten wird die Steuer nach dem bisherigen Recht berechnet.
 Aufhebung bestehenden Rechts
 Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 a.
-Gesetz betreffend die Handänderungsgebühren vom 30. November 1897 12,
+Gesetz betreffend die Handänderungsgebühren vom 30. November 189712,
 b.
-Verordnung über den Bezug der Handänderungsgebühren vom 11. Februar 189813.
+Verordnung über den Bezug der Handänderungsgebühren vom 11. Februar
+189813.
 1
 
 § 29
@@ -515,6 +512,19 @@ nach altem Recht ausgesprochen, sofern das neue Recht für die betroffene Person
 milder ist. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am
 1. Januar 2001 noch nicht eingetreten ist.
 
+12
+13
+14
+
+G VIII 22 und Z II 669
+VII 397 und Z II 672
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
+
+10
+
+Nr. 645
+
 § 30
 
 Inkrafttreten
@@ -522,21 +532,13 @@ Dieses Gesetz tritt am 1. Januar 1984 in Kraft. Es ist zu veröffentlichen und u
 dem fakultativen Referendum15.
 1
 
-12
-13
-14
-
 15
 
-G VIII 22 und Z II 669
-VII 397 und Z II 672
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
-Dieses Gesetz wurde am 2. Juli 1983 im Kantonsblatt veröffentlicht (K 1983 836). Die Referendums-
-
-10
+Dieses Gesetz wurde am 2. Juli 1983 im Kantonsblatt veröffentlicht (K 1983 836). Die Referendumsfrist lief am 31. August 1983 unbenützt ab.
 
 Nr. 645
+
+11
 
 Änderungstabelle - nach Paragraf
 Element
@@ -573,6 +575,8 @@ Erlass
 § 21 Abs. 2
 § 21 Abs. 3
 § 22 Abs. 1
+§ 22 Abs. 1, a.
+§ 22 Abs. 1, b
 § 23
 § 25
 § 26
@@ -613,6 +617,8 @@ Beschlussdatum
 19.03.2007
 19.03.2007
 10.09.2007
+18.02.2019
+18.02.2019
 05.03.2002
 17.06.2013
 22.11.1999
@@ -653,13 +659,13 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2020
+01.01.2020
 01.01.2003
 01.07.2014
 01.01.2001
 01.01.1989
 01.01.2001
-
-frist lief am 31. August 1983 unbenützt ab.
 
 Änderung
 Erstfassung
@@ -690,6 +696,8 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -735,15 +743,17 @@ G 2000 1
 G 2007 108
 G 2007 108
 G 2007 342
+G 2019-017
+G 2019-017
 G 2002 257
 G 2014 41
 G 2000 1
 G 1988 125
 G 2000 1
 
-Nr. 645
+12
 
-11
+Nr. 645
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -785,6 +795,8 @@ Beschlussdatum
 17.06.2013
 12.12.2016
 12.12.2016
+18.02.2019
+18.02.2019
 
 Inkrafttreten
 01.01.1984
@@ -825,6 +837,8 @@ Inkrafttreten
 01.07.2014
 01.01.2018
 01.01.2018
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -865,6 +879,8 @@ Erlass
 § 25
 § 3 Abs. 1, 2.
 § 3 Abs. 1, 3.
+§ 22 Abs. 1, a.
+§ 22 Abs. 1, b
 
 Änderung
 Erstfassung
@@ -890,6 +906,8 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -945,3 +963,5 @@ G 2014 41
 G 2014 41
 G 2017-035
 G 2017-035
+G 2019-017
+G 2019-017
