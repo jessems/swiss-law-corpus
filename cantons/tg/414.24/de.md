@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.24"
 title: "Gebührenreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2019-09-16"
-source: "https://www.lexfind.ch/tolv/181138/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/214234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32125"
 format: "pdf"
 ---
@@ -13,34 +13,36 @@ format: "pdf"
 
 Gebührenreglement der Pädagogischen Hochschule
 Thurgau
-vom 18. August 2003 (Stand 16. September 2019)
+vom 21. November 2019 (Stand 1. Januar 2020)
 
+Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf
+§ 13 Abs. 1 Ziff. 8 des Gesetzes über die tertiäre Bildung (Tertiärbildungsgesetz)1).
 § 1
-Grundsatz
-1 Für Leistungen der Pädagogischen Hochschule Thurgau werden Gebühren erhoben.
-2 Interkantonale oder internationale Vereinbarungen gehen dem Gebührenreglement
-vor.
+Gebührenerhebung
+1 Für Leistungen der Pädagogischen Hochschule Thurgau (PHTG) werden Gebühren
+erhoben.
+2 Die Hochschulleitung kann die Gebühren in besonderen Fällen ganz oder teilweise
+erlassen.
 § 2
-Erlass
-1 Die Schulleitung kann die Gebühren in Sonderfällen ganz oder teilweise erlassen.
-2 Die Gebühr kann insbesondere erlassen werden, wenn der Wohnsitzstaat oder kanton Gegenrecht hält.
-3 Der Schulrat kann für den Erlass Richtlinien vorsehen.
+Bemessung
+1 Die Höhe der Gebühren richtet sich unter Berücksichtigung des Nutzens der Leistung nach dem Kostendeckungsprinzip, dem Leistungsauftrag der PHTG und den
+Grundsätzen dieses Reglements samt den Ansätzen im Anhang. Als Berechnungsgrundlage können Tarife festgelegt werden.
+2 Die Hochschulleitung legt die Höhe der Gebühren und Tarife fest, soweit sie im
+Anhang nicht geregelt ist.
 § 3
-Bemessung der Gebühren
-1 Die Höhe der Gebühren richtet sich unter Berücksichtigung des Nutzens der Leistung nach dem Kostendeckungsprinzip und den Grundsätzen dieses Reglementes
-samt den Ansätzen im Anhang.
-2 Innerhalb eines Gebührenrahmens legt die Schulleitung die Gebühren nach dem
-Aufwand und der Bedeutung der Sache fest.
-3 Bei besonders grossem Aufwand kann die Schulleitung die Ansätze im Einzelfall
-bis maximal zum doppelten Betrag überschreiten. Die Überschreitung ist zu begründen.
-4 Sieht das Gebührenreglement nichts anderes vor, besteht für Teilzeitstudien kein
-Anspruch auf Gebührenreduktion.
-§ 4
 Anmeldegebühr
-1 Wer einen Ausbildungsgang, eine Zusatzausbildung, ein Nachdiplomstudium oder
-das Allgemeinbildende Studienjahr der Pädagogischen Hochschule Thurgau besuchen will, zahlt eine Anmeldegebühr.
-2 Keine Anmeldegebühr zahlt, wer Weiterbildungskurse belegt oder den Status als
-Hörer oder Hörerin respektive Gaststudent oder Gaststudentin hat.
+1 Wer einen Bachelor- oder Masterstudiengang, eine Stufenerweiterung, eine Facherweiterung, das Allgemeinbildende Studienjahr oder einen Weiterbildungsstudiengang absolvieren will, zahlt eine Anmeldegebühr.
+2 Für Studiengänge, die nicht gemäss Interkantonaler Fachhochschulvereinbarung ab
+2005 vom 12. Juni 2003 (FHV)2) anerkannt sind, kann die Hochschulleitung von einer Anmeldegebühr absehen.
+§ 4
+Gebühren Aufnahmeverfahren
+1 Für Standortbestimmungen im Aufnahmeverfahren, Aufnahmeprüfungen und Verfahren sur dossier werden Gebühren erhoben.
+
+1)
+2)
+
+RB 414.2
+RB 412.618
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -49,181 +51,152 @@ Hörer oder Hörerin respektive Gaststudent oder Gaststudentin hat.
 414.24
 § 5
 
-Pädagogische Hochschule - Gebührenreglement
+Gebührenreglement PHTG
 
 Semestergebühr
 
-Die Semestergebühr beinhaltet namentlich die Abgabe einer Legitimationskarte,
-die Überlassung eines E-mail-accounts und die Benutzung der Infrastruktur zu Studienzwecken.
+Wer einen Bachelor- oder Masterstudiengang, eine Stufenerweiterung, eine Facherweiterung, das Allgemeinbildende Studienjahr oder einen Weiterbildungsstudiengang absolvieren will, zahlt eine Semestergebühr.
+2 Für Studiengänge, die nicht gemäss FHV anerkannt sind, kann die Hochschulleitung von einer Semestergebühr absehen.
+3 Wer ein Angebot als Hörer oder Hörerin besuchen will, zahlt eine Gebühr.
+4 Für Freifächer kann eine zusätzliche Gebühr erhoben werden.
 1
 
 § 6
-Schulgeld Ausbildungsgänge Vorschul- und Primarstufe
-1 Die Höhe richtet sich nach den Ansätzen der Interkantonalen Fachhochschulvereinbarung1).
-2 Personen mit stipendienrechtlichem Wohnsitz im Kanton Thurgau zahlen kein
-Schulgeld für die Ausbildungsgänge zur Lehrkraft für die Vorschul- und Primarstufe.
-§ 7
-Schulgeld Zusatzausbildungen
-1 Für Vollzeitausbildungen richtet sich der Ansatz nach den Kosten für die Diplomstudiengänge gemäss Interkantonaler Fachhochschulvereinbarung, für berufsbegleitende Ausbildungsgänge nach dem Anhang.
-2 Personen mit stipendienrechtlichem Wohnsitz im Kanton Thurgau zahlen für Zusatzausbildungen kein Schulgeld.
-§ 8
 Schulgeld Allgemeinbildendes Studienjahr
-1 Die Schulleitung legt das Schulgeld für das Allgemeinbildende Studienjahr gestaffelt nach der Anzahl der zu besuchenden Module fest.
-2 Personen mit stipendienrechtlichem Wohnsitz im Kanton Thurgau zahlen für das
-Studienjahr kein Schulgeld.
-3 Personen, die in einem anderen Kanton stipendienrechtlichen Wohnsitz im Sinne
-des Thurgauer Stipendienrechts haben, zahlen die Hälfte des ordentlichen Schulgeldes.
-§ 9
-Gebühren Weiterbildung und Nachdiplomkurse
-1 Bei der Festlegung der Gebühren für Weiterbildung und Nachdiplomkurse kann
-vom Kostendeckungsprinzip nach unten abgewichen werden, wenn
+1 Studierende mit einem stipendienrechtlichen Wohnsitz ausserhalb des Kantons
+zahlen für das Allgemeinbildende Studienjahr anstatt Semestergebühren ein Schulgeld.
+§ 7
+Gebühren Weiterbildungen und Dienstleistungen
+1 Für Weiterbildungen und Dienstleistungen werden Gebühren erhoben.
+2 Es kann vom Kostendeckungsprinzip nach unten abgewichen werden, wenn
 1.
 die Bedürfnisse der Hochschule dies verlangen;
 2.
 der Markt dies erfordert.
-2 Lehrkräften im thurgauischen Schuldienst können die Gebühren reduziert oder erlassen werden. Spezialbestimmungen des Regierungsrates zur Regelung der Kostenfrage in der Weiterbildung für Lehrkräfte bleiben vorbehalten.
-3 Der Schulrat kann Richtlinien erlassen.
-1)
+§ 8
+Gebühren qualifizierende Elemente
+1 Für qualifizierende Elemente wie Prüfungen, Leistungs- und Kompetenznachweise
+können Gebühren erhoben werden.
+2 Besondere Aufwendungen für die Bearbeitung qualifizierender Elemente, insbesondere bei Nachleistungen und Wiederholungen, können mit einer zusätzlichen Gebühr belegt werden.
+§ 9
+Zusätzliche Kosten und Gebühren
+1 Kosten für Material, Lehrmittel, Exkursionen und Sonderveranstaltungen sind in
+der Regel gesondert abzugelten. Sie bemessen sich am tatsächlichen Aufwand und
+können als Pauschale erhoben werden.
+2 Die Studierenden leisten für die Finanzierung des Studierendenrats eine Unterstützungsgebühr.
+§ 10
+Gebühren Benutzung der Infrastruktur und Ausstattung
+1 Für die ausserordentliche Benutzung der Infrastruktur und Ausstattung der PHTG
+ist eine Bewilligung der Verwaltungsdirektion einzuholen.
+2 Es wird eine Gebühr erhoben.
 
 2
 
-412.618
-
-Pädagogische Hochschule - Gebührenreglement
-
-§ 10
+Gebührenreglement PHTG
 
 414.24
 
-Benutzung
-
-Für die ausserordentliche Benutzung der Infrastruktur ist eine Bewilligung der
-Schulleitung einzuholen. Die Schulleitung setzt die Gebühr fest.
-2 Die Gebührenhöhe kann nach dem Benutzungszweck abgestuft werden. Für wissenschaftliche, kulturelle und ähnliche Veranstaltungen ist sie zu reduzieren oder zu
-erlassen.
-1
+Die Höhe der Gebühr richtet sich nach dem Benutzungszweck. Für wissenschaftliche, kulturelle und ähnliche Veranstaltungen kann die Gebühr reduziert oder erlassen werden.
+3
 
 § 11
-Kanzleigebühren, Barauslagen und Leistungen für Dritte
-1 Für Kanzleigebühren, Barauslagen und Leistungen für Dritte gelten die Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden 1)
-und die zugehörige Verordnung des Regierungsrates2) sinngemäss.
+Verfahrensgebühren, Kanzleigebühren und Barauslagen
+1 Im Verwaltungsverfahren können Gebühren erhoben werden.
+2 Für Kanzleigebühren und Barauslagen gilt die Verordnung des Grossen Rates über
+die Gebühren der kantonalen Verwaltungsbehörden1) sinngemäss.
 § 12
-Zahlungsfristen
-1 Anmelde- und Prüfungsgebühren sind mit der Anmeldung zu zahlen. Ohne Zahlung ist die Anmeldung wirkungslos.
-2 Für andere Gebühren gilt:
-1.
-sie sind vor Beginn des Leistungsbezugs zu zahlen;
-2.
-es werden Zahlungstermine festgelegt;
-3.
-erfolgt die Zahlung auch nicht innerhalb einer angesetzten Nachfrist, erlischt
-der Anspruch auf die entsprechende Leistung.
+Zahlungsausstand
+1 Werden Gebühren trotz Mahnung nicht bezahlt, kann die PHTG auf die Erbringung
+der nachgefragten Dienstleistung verzichten, namentlich die Zulassung zu Anmeldeund Aufnahmeverfahren sowie zu Aus- und Weiterbildungsveranstaltungen verweigern und den Ausschluss oder die Exmatrikulation anordnen.
 § 13
-Abmeldungen und Austritte
-1 Hat die Hochschule zur Leistungserbringung schon Vorbereitungen getroffen, hat
-sie trotz Abmeldungen oder Austritten Anspruch auf allfällige Anmeldegebühren
-und die ganze Gebühr für die betreffende Leistung.
-2 Im Falle von Gebührenreduktionen oder -erlassen kann ein Annulationskostenbeitrag nachgefordert werden.
-3 Bei Abmeldungen für Aufnahme- oder Prüfungsverfahren bis 30 Tage vor Beginn
-des Verfahrens entfallen die entsprechenden Gebühren.
-4 Bei Austritten bis Ende August oder Ende Februar entfällt die Gebühr für das nachfolgende Semester.
-§ 14
-Anpassung
-1 Der Schulrat ist berechtigt, die Gebühren der Teuerung anzupassen.
+Abmeldungen, Austritte und Annullationen
+1 Die PHTG behält vorbehältlich Abs. 2 und Abs. 3 trotz Abmeldung, Austritt oder
+Annullation Anspruch auf die betreffenden Gebühren.
+2 Erfolgt eine schriftliche Abmeldung von einem Bachelor- oder Masterstudiengang,
+von einer Stufenerweiterung, einer Facherweiterung oder vom Allgemeinbildenden
+Studienjahr für das Herbstsemester bis spätestens Ende August und für das Frühlingssemester bis spätestens Ende Januar, wird für das nachfolgende Semester keine
+Semestergebühr erhoben.
+3 Die Hochschulleitung kann abweichende Annullationsbedingungen vorsehen.
+4 Es können zusätzliche Bearbeitungsgebühren erhoben werden. Im Falle von Gebührenreduktionen oder -erlassen kann ein Annullationskostenbeitrag eingefordert
+werden.
 
 1)
-2)
 
-631.1
-631.11
+RB 631.1
 
 3
 
 414.24
-§ 15
 
-Pädagogische Hochschule - Gebührenreglement
-
-Inkrafttreten
-
-Das Gebührenreglement tritt nach Genehmigung des Regierungsrates mit der Veröffentlichung im Amtsblatt in Kraft3).
-1
-
-3)
-
-4
-
-Vom Regierungsrat genehmigt am 9. September 2003, in Kraft getreten am 13. September
-2003.
-
-414.24
-
-Pädagogische Hochschule - Gebührenreglement
+Gebührenreglement PHTG
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
-Anhang 1
-Anhang 1
+
+4
 
 Beschluss
-18.08.2003
-03.09.2012
-03.09.2018
+21.11.2019
 
 Inkrafttreten
-13.09.2003
-06.10.2012
-16.09.2019
+01.01.2020
 
 Änderung
 Erstfassung
-Inhalt geändert
-Inhalt geändert
 
 Amtsblatt
-ABl. 36/2003
-ABl. 40/2012
-ABl. 43/2018
+49/2019
 
-5
+Gebührenreglement PHTG
 
 414.24
 
-Anhang:
-
-(Fassung vom 3. September 2018, vom Regierungsrat genehmigt am 23. Oktober
-2018, in Kraft getreten am 16. September 2019.)
-
+Anhang
 Höhe der Gebühren
 Gegenstand
+
+Betrag in Fr.
+
 Standortbestimmung im Aufnahmeverfahren
-Anmeldegebühr Studiengänge
-Semestergebühr für Studiengänge Vorschul- und
+Verfahren sur dossier
+Anmeldegebühr
+
+100
+bis 300
+bis 300
+
+Semestergebühr Studiengänge Vorschul- und
 Primarstufe, Sekundarstufe I, Sekundarstufe II
 Semestergebühr Masterstudiengang Frühe Kindheit
-Semestergebühr Facherweiterungen Primarstufe,
-Sekundarstufe I und Sekundarstufe II
-Semestergebühr Hörer oder Hörerin
+Semestergebühr Masterstudiengang Schulentwicklung
+Semestergebühr Stufenerweiterung und Facherweiterung
 Semestergebühr Allgemeinbildendes Studienjahr
-ab Studienjahr 2013/2014
-Schulgeld Allgemeinbildendes Studienjahr
-ab Studienjahr 2012/2013
-Fakultativer Instrumentalunterricht pro Lektion
+Schulgeld Allgemeinbildendes Studienjahr (einmalig)
+
+700
+900
+3'800
+700
+700
+12'000
+
+Gebühr Hörer und Hörerinnen für ein Angebot
+Fakultativer Instrumental- und Gesangsunterricht, pro Lektion
+
+bis 300
+bis 100
+
 Gebühr Aufnahme- oder Diplomprüfung
+Gebühr für weitere qualifizierende Elemente
 
-Betrag in Fr. 1
-100.–
-200.–
-700.–
-900.–
-700.–
-50.– bis 350.–
-700.–
-17 000.– bis 24 000.–
-30.– bis 100.–
-100.– bis 300.–
+bis 300
+bis 600
 
-1 Diese Beträge basieren auf dem Indexstand von 102,8 (Basis Mai 2000).
+Verfahrensgebühr Verwaltungsverfahren
+Unterstützungsbeitrag Studierendenrat, pro Semester
+
+bis 2'500
+5
 
 1
