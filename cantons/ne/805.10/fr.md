@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.10"
 title: "Loi sur la protection et la gestion des eaux"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/56104/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188097/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10565"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la protection et la gestion des eaux (LPGE)
 
 Etat au
-1er mai 2019
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéas 1, lettres j et l, et 2, et 55 de la Constitution de la
@@ -1720,15 +1720,15 @@ L'approvisionnement doit permettre de couvrir les besoins ordinaires. La
 fourniture de quantités d'eau supplémentaires ne doit pas affecter la
 couverture des besoins ordinaires.
 Construction de
-Art. 124 1Tout projet de conduites, canaux et autres ouvrages est soumis à
+Art. 12413) 1Tout projet de conduites, canaux et autres ouvrages est soumis à
 conduites et autres
 permis de construire.
 ouvrages
 2
 
 Tout travaux de rénovations de conduites, canaux et autres ouvrages sous les
-routes cantonales doivent être approuvés par le département en charge de la
-gestion du territoire.
+routes cantonales doivent être approuvés par le service en charge des routes
+publiques.
 Frais
 
 Art. 125 1La répartition des frais d’équipement entre les communes et les
@@ -1743,15 +1743,21 @@ CHAPITRE 3
 Garantie d'approvisionnement en eau potable en cas de crise
 Tâches du canton
 
+13)
+
+Teneur selon L du 21 janvier 2020 (RSN 735.10; FO 2020 N° 6) avec effet rétroactif au 1er
+janvier 2020
+
+23
+
+805.10
 Art. 126 1Le service chargé de l’exécution du droit alimentaire exécute les
 prescriptions fédérales relatives à la garantie de l'approvisionnement en eau
 potable en temps de crise (AEC).
 2
 
 En temps de crise, il exerce la surveillance sur l'AEC.
-23
 
-805.10
 3
 
 Le département compétent peut, moyennant un dédommagement équitable,
@@ -1814,21 +1820,18 @@ aux dispositions de droit fédéral.
 Les dispositions de la législation, fédérale et cantonale, notamment en
 matière d'aménagement du territoire, de protection de la nature et du paysage,
 de forêts, de pêche et de police des constructions demeurent réservées.
+24
+
+805.10
 Espace réservé
 aux eaux
 
-Art. 12913)
-13)
-
-24
+Art. 12914)
 
 1
 
 Le département, en collaboration avec les services concernés:
 
-Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1 er mai 2019
-
-805.10
 a) fixe l’espace réservé aux eaux au sens du droit fédéral;
 b) est l'autorité compétente pour octroyer des dérogations à l'espace réservé
 aux eaux conformément au droit fédéral.
@@ -1890,13 +1893,18 @@ Travaux:
 
 Art. 134 1Les travaux d'aménagement, de réfection et d'entretien, prévus par
 les plans de gestion des bassins versants, sont exécutés:
+
+14)
+
+Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1 er mai 2019
+
+25
+
+805.10
 a) par l'Etat pour ses eaux;
 b) par les communes pour les eaux de domanialité communale qui sont dans
 le périmètre du bassin versant; elles peuvent les déléguer au syndicat, si
 ces travaux se trouvent dans un périmètre d'améliorations foncières;
-25
-
-805.10
 c) par les ayants droit ou, à défaut, par les propriétaires pour les cours d'eau
 de propriété privée.
 2
@@ -1956,18 +1964,19 @@ a) à c) est une autorisation spéciale au sens de la législation sur les
 constructions.
 Procédure
 
+26
+
 Art. 138 1La construction, la correction, de même que la réfection ou
 l’entretien important d'ouvrages, ainsi que les aménagements sur les lacs et
 les cours d'eau sont soumis à la procédure de permis de construire,
 conformément à la législation en matière de constructions.
+
+805.10
 L’article 135 et les dispositions spéciales, de droit fédéral et cantonal
 concernant les installations portuaires et les débarcadères, demeurent
 réservés.
 2
 
-26
-
-805.10
 Surveillance
 
 Art. 139 La surveillance générale des travaux, qui sont au bénéfice de
@@ -1976,12 +1985,11 @@ avec les autres services intéressés.
 
 Mesures en cas de Art. 140
 catastrophes
-d'autres
 
 1
 
 En cas d'inondation, d'éboulement, de tremblement de terre ou
-catastrophes changeant ou pouvant changer le régime d'eaux
+d'autres catastrophes changeant ou pouvant changer le régime d'eaux
 publiques ou privées, endommageant ou menaçant d'endommager les biensfonds sis dans la contrée de ces eaux, l'office peut ordonner immédiatement
 toutes les mesures utiles.
 2
@@ -2036,14 +2044,14 @@ de l'Etat, ainsi que ceux des travaux nécessités par les catastrophes, sont
 répartis entre l'Etat, les propriétaires des fonds concernés et les
 concessionnaires d'eau d'usage industriel, agricole ou piscicole, de force
 hydraulique ou d'hydrothermie.
-2
-
-Les frais peuvent être, en tout ou partie, compensés avec les indemnités
-légales.
 
 27
 
 805.10
+2
+
+Les frais peuvent être, en tout ou partie, compensés avec les indemnités
+légales.
 3
 
 Les propriétaires et les concessionnaires intéressés sont exonérés de toute
@@ -2125,11 +2133,10 @@ l'Etat propriétaire
 
 28
 
+805.10
 Art. 152 La participation de l'Etat, en tant que propriétaire riverain ou
 intéressé, ainsi que la participation pour le domaine public cantonal, sont
 fixées par le département.
-
-805.10
 Cours d'eau
 formant limite
 
@@ -2357,8 +2364,7 @@ Section 2: Protection des eaux en agriculture
 Exploitations
 agricoles
 
-Art. 172
-Concernant les exploitations agricoles, l'Etat a notamment les
+Art. 172 Concernant les exploitations agricoles, l'Etat a notamment les
 compétences suivantes:
 a) réduire le nombre d'unités de gros bétails-fumure (UGBF) par hectare, en
 fonction de la charge du sol en polluants, de l'altitude et des conditions
@@ -2743,8 +2749,8 @@ Dispositions
 modifiées
 
 Art. 203 La loi concernant l'introduction du code civil suisse (LI-CC), du 22
-mars 191014), est modifiée comme suit:
-14)
+mars 191015), est modifiée comme suit:
+15)
 
 36
 
@@ -2759,7 +2765,7 @@ mesures ordonnées par substitution en application de la loi sur la
 protection des eaux (LPGE), du 2 octobre 2012.
 
 Art. 204 La loi cantonale sur l’aménagement du territoire (LCAT), du 2
-octobre 198115), est modifiée comme suit:
+octobre 198116), est modifiée comme suit:
 Art. 17, al. 1, let. d (nouvelle)
 1…
 
@@ -2769,7 +2775,7 @@ la protection et la gestion des eaux (LPGE), du 2 octobre 2012.
 
 Abrogé.
 
-Art. 205 La loi sur l’utilisation du domaine public (LUDP), du 25 mars 199616),
+Art. 205 La loi sur l’utilisation du domaine public (LUDP), du 25 mars 199617),
 est modifiée comme suit:
 Article premier, al. 2
 
@@ -2780,10 +2786,10 @@ l’eau, les concessions sur les grèves… (suite inchangée)
 Abrogation
 
 Art. 206 Sont abrogés:
-a) la loi sur la protection des eaux, du 15 octobre 198417);
-b) la loi sur les eaux, du 24 mars 195318);
+a) la loi sur la protection des eaux, du 15 octobre 198418);
+b) la loi sur les eaux, du 24 mars 195319);
 c) le décret concernant les dépenses d'entretien et de correction des cours
-d'eau, du 19 novembre 195819).
+d'eau, du 19 novembre 195820).
 
 Promulgation
 
@@ -2804,13 +2810,13 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 26 mai 2015.
 L'entrée en vigueur est fixée avec effet au 1er juin 2015.
 
-15)
+16)
 
 RSN 701.0
 RSN 727.0
-17) RLN X 436
-18) RLN II 451
-19) RLN II 737
-16)
+18) RLN X 436
+19) RLN II 451
+20) RLN II 737
+17)
 
 37
