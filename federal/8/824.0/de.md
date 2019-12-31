@@ -5,2500 +5,1199 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Bundesgesetz vom 6. Oktober 1995 über den zivilen Ersatzdienst (Zivildienstgesetz, ZDG)"
 short: "ZDG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20200101-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über den zivilen Ersatzdienst
-
 824.0
+
+Bundesgesetz <br>über den zivilen Ersatzdienst
 
 (Zivildienstgesetz, ZDG)
-vom 6. Oktober 1995 (Stand am 1. Januar 2018)
+
+vom 6. Oktober 1995 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 18 Absatz 1 der Bundesverfassung1,2
-nach Einsicht in die Botschaft des Bundesrates vom 22. Juni 19943,
+
+gestützt auf Artikel 18 Absatz 1 der Bundesverfassung[^1],[^2] <br>nach Einsicht in die Botschaft des Bundesrates vom 22. Juni 1994[^3],
+
 beschliesst:
 
-Erstes Kapitel: Allgemeine Bestimmungen
-Art. 14
+# Erstes Kapitel: Allgemeine Bestimmungen
 
-Grundsatz
+###### Art. 1[^4] Grundsatz
 
-Militärdienstpflichtige, die den Militärdienst mit ihrem Gewissen nicht vereinbaren
-können, leisten auf Gesuch hin einen länger dauernden zivilen Ersatzdienst (Zivildienst) nach diesem Gesetz.
-Art. 2
+Militärdienstpflichtige, die den Militärdienst mit ihrem Gewissen nicht vereinbaren können, leisten auf Gesuch hin einen länger dauernden zivilen Ersatzdienst (Zivildienst) nach diesem Gesetz.
 
-Zweck
+###### Art. 2 Zweck
 
-1 Der Zivildienst kommt dort zum Einsatz, wo Ressourcen für die Erfüllung wichti-
+<sup>1</sup> Der Zivildienst kommt dort zum Einsatz, wo Ressourcen für die Erfüllung wichtiger Aufgaben der Gemeinschaft fehlen oder nicht ausreichen.[^5]
 
-ger Aufgaben der Gemeinschaft fehlen oder nicht ausreichen.5
-2 Er dient zivilen Zwecken und wird ausserhalb der Armee geleistet.
-3 Wer Zivildienst leistet, erbringt eine Arbeitsleistung, die im öffentlichen Interesse
+<sup>2</sup> Er dient zivilen Zwecken und wird ausserhalb der Armee geleistet.
 
-liegt.
-Art. 3
+<sup>3</sup> Wer Zivildienst leistet, erbringt eine Arbeitsleistung, die im öffentlichen Interesse liegt.
 
-Arbeit im öffentlichen Interesse
+###### Art. 3 Arbeit im öffentlichen Interesse
 
-Eine Arbeitsleistung liegt im öffentlichen Interesse, wenn die zivildienstleistende
-Person sie bei einer öffentlichen Institution absolviert oder sie bei einer privaten
-Institution erbringt, welche in gemeinnütziger Weise tätig ist.
+Eine Arbeitsleistung liegt im öffentlichen Interesse, wenn die zivildienstleistende Person sie bei einer öffentlichen Institution absolviert oder sie bei einer privaten Institution erbringt, welche in gemeinnütziger Weise tätig ist.
 
-AS 1996 1445
-1
-[BS 1 3; AS 1958 362, 1992 1578]. Der genannten Bestimmung entspricht heute Art. 59
-Abs. 1 der BV vom 18. April 1999 (SR 101).
-2
-Fassung gemäss Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-3
-BBl 1994 III 1609
-4
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-5
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
+###### Art. 3a[^6] Ziele
 
-1
+<sup>1</sup>
 
-824.0
+Der Zivildienst leistet Beiträge, um:
 
-Arbeitsleistung im öffentlichen Interesse
+- a. den sozialen Zusammenhalt zu stärken, insbesondere die Situation Betreuungs‑, Hilfe- und Pflegebedürftiger zu verbessern;
+- b. friedensfähige Strukturen aufzubauen und Gewaltpotenziale zu reduzieren;
+- c. die natürlichen Lebensgrundlagen zu schützen und zu erhalten sowie die nachhaltige Entwicklung zu fördern;
+- d. das kulturelle Erbe zu erhalten;
+- e.[^7] die schulische Bildung und Erziehung zu unterstützen.
 
-Art. 3a6
+<sup>2</sup> Er leistet Beiträge im Rahmen der Aufgaben des Sicherheitsverbundes Schweiz.[^8]
 
-Ziele
+###### Art. 4 Tätigkeitsbereiche
 
-1 Der Zivildienst leistet Beiträge, um:
+<sup>1</sup>
 
-a.
+Der Zivildienst setzt seine Ziele in folgenden Tätigkeitsbereichen um:[^9]
 
-den sozialen Zusammenhalt zu stärken, insbesondere die Situation Betreuungs-, Hilfe- und Pflegebedürftiger zu verbessern;
+- a. Gesundheitswesen;
+- b. Sozialwesen;
+- b<sup>bis</sup>.[^10] Schulwesen: Vorschulstufe bis Sekundarstufe II;
+- c.[^11] Kulturgütererhaltung;
+- d.[^12] Umwelt- und Naturschutz, Landschaftspflege und Wald;
+- e.[^13] …
+- f. Landwirtschaft;
+- g. Entwicklungszusammenarbeit und humanitäre Hilfe;
+- h.[^14] Vorbeugung und Bewältigung von Katastrophen und Notlagen sowie Regeneration nach solchen Ereignissen.
 
-b.
+<sup>1bis</sup> Ist absehbar, dass die Zahl der Einsatzmöglichkeiten in den Tätigkeitsbereichen nach Absatz 1 kleiner sein wird als die Nachfrage, so kann der Bundesrat versuchsweise und für begrenzte Zeit Einsätze in weiteren Tätigkeitsbereichen vorsehen, um deren Eignung abzuklären.[^15]
 
-friedensfähige Strukturen aufzubauen und Gewaltpotenziale zu reduzieren;
+<sup>2</sup>
 
-c.
+Sind die Anforderungen nach Artikel 3 nicht erfüllt, so sind in landwirtschaftlichen Betrieben Einsätze in den Tätigkeitsbereichen Umwelt- und Naturschutz, Landschaftspflege und Wald sowie Landwirtschaft erlaubt, wenn sie im Rahmen von Projekten oder Programmen geleistet werden, die folgenden Zwecken dienen:
 
-die natürlichen Lebensgrundlagen zu schützen und zu erhalten sowie die
-nachhaltige Entwicklung zu fördern;
+- a. Erhaltung der natürlichen Lebensgrundlagen;
+- b. Pflege der Kulturlandschaft;
+- c. Strukturverbesserung in Betrieben, die dafür Investitionshilfen erhalten.[^16]
 
-d.
+<sup>2bis</sup>
 
-das kulturelle Erbe zu erhalten;
+Der Bundesrat legt fest:
 
-e.7
+- a. welche Projekte und Programme berücksichtigt werden;
+- b. in welchen Fällen Einsätze auch ausserhalb der Projekte und Programme erlaubt sind.[^17]
 
-die schulische Bildung und Erziehung zu unterstützen.
+<sup>2ter</sup> Die Vorschriften zur Verhütung von Unfällen sind einzuhalten.[^18]
 
-2 Er leistet Beiträge im Rahmen der Aufgaben des Sicherheitsverbundes Schweiz.8
+<sup>3</sup> Einsätze zur Bewältigung von Katastrophen und Notlagen sind auch dann erlaubt, wenn die Voraussetzungen nach Artikel 3 nicht erfüllt sind.[^19]
 
-Art. 4
+<sup>4</sup> Der Zivildienst führt nach Bedarf bezüglich der Tätigkeitsbereiche Schwerpunktprogramme durch und überprüft deren Wirksamkeit regelmässig. Der Bundesrat kann ihm Aufträge betreffend Schwerpunktprogramme erteilen.[^20]
 
-Tätigkeitsbereiche
-
-1 Der Zivildienst setzt seine Ziele in folgenden Tätigkeitsbereichen um:9
-
-a.
-
-Gesundheitswesen;
-
-b.
-
-Sozialwesen;
-
-bbis.10 Schulwesen: Vorschulstufe bis Sekundarstufe II;
-c.11 Kulturgütererhaltung;
-d.12 Umwelt- und Naturschutz, Landschaftspflege und Wald;
-e.13 …
-f.
-
-Landwirtschaft;
-
-g.
-
-Entwicklungszusammenarbeit und humanitäre Hilfe;
-
-h.14 Vorbeugung und Bewältigung von Katastrophen und Notlagen sowie Regeneration nach solchen Ereignissen.
-
-6
-7
-8
-9
-10
-11
-12
-13
-14
-
-2
-
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-
-824.0
-
-Zivildienstgesetz
-
-1bis Ist absehbar, dass die Zahl der Einsatzmöglichkeiten in den Tätigkeitsbereichen
-nach Absatz 1 kleiner sein wird als die Nachfrage, so kann der Bundesrat versuchsweise und für begrenzte Zeit Einsätze in weiteren Tätigkeitsbereichen vorsehen, um
-deren Eignung abzuklären.15
-2 Sind die Anforderungen nach Artikel 3 nicht erfüllt, so sind in landwirtschaftlichen
-
-Betrieben Einsätze in den Tätigkeitsbereichen Umwelt- und Naturschutz, Landschaftspflege und Wald sowie Landwirtschaft erlaubt, wenn sie im Rahmen von
-Projekten oder Programmen geleistet werden, die folgenden Zwecken dienen:
-a.
-
-Erhaltung der natürlichen Lebensgrundlagen;
-
-b.
-
-Pflege der Kulturlandschaft;
-
-c.
-
-Strukturverbesserung in Betrieben, die dafür Investitionshilfen erhalten.16
-
-2bis Der Bundesrat legt fest:
-
-a.
-
-welche Projekte und Programme berücksichtigt werden;
-
-b.
-
-in welchen Fällen Einsätze auch ausserhalb der Projekte und Programme erlaubt sind.17
-
-2ter Die Vorschriften zur Verhütung von Unfällen sind einzuhalten.18
-3 Einsätze zur Bewältigung von Katastrophen und Notlagen sind auch dann erlaubt,
-
-wenn die Voraussetzungen nach Artikel 3 nicht erfüllt sind.19
-4 Der Zivildienst führt nach Bedarf bezüglich der Tätigkeitsbereiche Schwerpunkt-
-
-programme durch und überprüft deren Wirksamkeit regelmässig. Der Bundesrat
-kann ihm Aufträge betreffend Schwerpunktprogramme erteilen.20
-Art. 4a21
-
-Ausschluss von Einsätzen
+###### Art. 4a[^21] Ausschluss von Einsätzen
 
 Nicht erlaubt sind Einsätze:
-a.22 in einer Institution:
 
-15
-16
-17
+- a.[^22]
+  in einer Institution:
+  - 1. für welche die zivildienstpflichtige Person bereits ausserhalb des Zivildienstes gegen Entgelt oder im Rahmen einer Aus- oder Weiterbildung tätig ist oder während des vorangehenden Jahres tätig war,
+  - 2. zu der die zivildienstpflichtige Person eine andere besonders enge Beziehung, namentlich durch eine langfristige oder intensive ehrenamtliche Mitarbeit oder durch eine Führungsposition im Ehrenamt, unterhält, oder
+  - 3. in welcher der zivildienstpflichtigen Person nahestehende Personen auf den Einsatz Einfluss nehmen können;
+- b.[^23] die ausschliesslich zugunsten von Personen geleistet werden, die der zivildienstpflichtigen Person nahestehen;
+- c. die bezwecken, den Prozess der politischen Meinungsbildung zu beeinflussen oder religiöses oder weltanschauliches Gedankengut zu verbreiten oder zu vertiefen;
+- d.[^24] die primär privaten Zwecken der zivildienstpflichtigen Person, insbesondere der Aus- oder Weiterbildung, dienen.
 
-18
-19
-20
-21
-22
+###### Art. 5 Gleichwertigkeit
 
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
+Die Belastung einer zivildienstleistenden Person durch die ordentlichen Zivildiensteinsätze muss insgesamt derjenigen eines Soldaten in seinen Ausbildungsdiensten entsprechen.
 
-3
+###### Art. 6 Arbeitsmarktneutralität
 
-824.0
+<sup>1</sup>
 
-Arbeitsleistung im öffentlichen Interesse
+Die Vollzugsstelle des Bundes für den Zivildienst[^25] (Vollzugsstelle) sorgt dafür, dass der Einsatz zivildienstleistender Personen:
 
-1.
-2.
+- a. keine bestehenden Arbeitsplätze gefährdet;
+- b. die Lohn- und Arbeitsbedingungen im Einsatzbetrieb nicht verschlechtert; und
+- c. die Wettbewerbsbedingungen nicht verfälscht.
 
-3.
+<sup>2</sup> Die Anerkennung (Art. 41–43) gibt Einsatzbetrieben keinen Anspruch auf Zuweisung zivildienstleistender Personen.
 
-für welche die zivildienstpflichtige Person bereits ausserhalb des Zivildienstes gegen Entgelt oder im Rahmen einer Aus- oder Weiterbildung
-tätig ist oder während des vorangehenden Jahres tätig war,
-zu der die zivildienstpflichtige Person eine andere besonders enge Beziehung, namentlich durch eine langfristige oder intensive ehrenamtliche Mitarbeit oder durch eine Führungsposition im Ehrenamt, unterhält, oder
-in welcher der zivildienstpflichtigen Person nahestehende Personen auf
-den Einsatz Einfluss nehmen können;
+<sup>3</sup> Der Bundesrat kann weitere Massnahmen zum Schutz des Arbeitsmarktes vorsehen.
 
-b.23 die ausschliesslich zugunsten von Personen geleistet werden, die der zivildienstpflichtigen Person nahestehen;
-c.
+###### Art. 7[^26] Einsätze im Ausland
 
-die bezwecken, den Prozess der politischen Meinungsbildung zu beeinflussen oder religiöses oder weltanschauliches Gedankengut zu verbreiten oder
-zu vertiefen;
+<sup>1</sup> Zivildienstpflichtige Personen können zu Einsätzen im Ausland aufgeboten werden, wenn sie dazu ihre Einwilligung gegeben haben.
 
-d.24 die primär privaten Zwecken der zivildienstpflichtigen Person, insbesondere
-der Aus- oder Weiterbildung, dienen.
-Art. 5
+<sup>2</sup> Für Einsätze zur Bewältigung von Katastrophen und Notlagen im grenznahen Ausland kann von der Einwilligung abgesehen werden.
 
-Gleichwertigkeit
+<sup>3</sup>
 
-Die Belastung einer zivildienstleistenden Person durch die ordentlichen Zivildiensteinsätze muss insgesamt derjenigen eines Soldaten in seinen Ausbildungsdiensten
-entsprechen.
-Art. 6
+Auslandeinsätze dienen:
 
-Arbeitsmarktneutralität
+- a. der Entwicklungszusammenarbeit und der humanitären Hilfe;
+- b. der Vorbeugung und Bewältigung von Katastrophen und Notlagen sowie der Regeneration nach solchen Ereignissen;
+- c. der zivilen Friedensförderung.
 
-1 Die Vollzugsstelle des Bundes für den Zivildienst (Vollzugsstelle) sorgt dafür, dass
+<sup>4</sup>
 
-der Einsatz zivildienstleistender Personen:
-a.
+Der Bundesrat legt fest:
 
-keine bestehenden Arbeitsplätze gefährdet;
+- a. welche Anforderungen die zivildienstpflichtigen Personen und die Einsatzbetriebe erfüllen müssen;
+- b. wie die Sicherheit der zivildienstleistenden Person gewährleistet werden muss;
+- c. die Zusammenarbeit der Vollzugsstelle mit Fachinstanzen;
+- d. in welchen weiteren Fällen in Tätigkeitsbereichen nach Artikel 4 Absatz 1 Auslandeinsätze möglich sind.
 
-b.
+###### Art. 7a[^27] Einsätze im Zusammenhang mit Katastrophen und Notlagen und im Rahmen von Schwerpunktprogrammen[^28]
 
-die Lohn- und Arbeitsbedingungen im Einsatzbetrieb nicht verschlechtert; und
+<sup>1</sup> Die Vollzugsstelle kann bei Einsätzen im Zusammenhang mit Katastrophen und Notlagen sowie im Rahmen von Schwerpunktprogrammen selbst die Rechte und Pflichten eines Einsatzbetriebs übernehmen.[^29]
 
-c.
+<sup>2</sup> Sie koordiniert die Einsätze mit den betroffenen Führungsorganen und den zuständigen Fachinstanzen.
 
-die Wettbewerbsbedingungen nicht verfälscht.
+<sup>3</sup> Sie kann die zusätzlichen ungedeckten Kosten dieser Einsätze im Rahmen der bewilligten Kredite ganz oder teilweise übernehmen. Der Bundesrat regelt die Voraussetzungen der Kostenübernahme.
 
-2 Die Anerkennung (Art. 41–43) gibt Einsatzbetrieben keinen Anspruch auf Zuwei-
+###### Art. 8[^30] Dauer der ordentlichen Zivildienstleistungen
 
-sung zivildienstleistender Personen.
-3 Der Bundesrat kann weitere Massnahmen zum Schutz des Arbeitsmarktes vor-
+<sup>1</sup> Der Zivildienst dauert 1,5-mal so lange wie die Gesamtdauer der noch nicht geleisteten Ausbildungsdienste nach der Militärgesetzgebung. Für zivildienstpflichtige Personen, die höhere Unteroffiziere oder Offiziere waren, dauert er 1,1-mal so lange. Für Spezialfälle, insbesondere frühere Fachoffiziere und Kader, die den praktischen Dienst noch nicht geleistet haben, regelt der Bundesrat, wie die Dauer des Zivildienstes zu berechnen ist.
 
-sehen.
+<sup>2</sup> Zivildienstpflichtige Personen, welche Einsätze im Ausland leisten, können sich zu längeren Dienstleistungen verpflichten. Die Gesamtdauer der Zivildienstleistungen nach Absatz 1 darf dabei um höchstens die Hälfte überschritten werden.
 
-23
-24
-
-4
-
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-
-824.0
-
-Zivildienstgesetz
-
-Art. 725
-
-Einsätze im Ausland
-
-1 Zivildienstpflichtige Personen können zu Einsätzen im Ausland aufgeboten wer-
-
-den, wenn sie dazu ihre Einwilligung gegeben haben.
-2 Für
-
-Einsätze zur Bewältigung von Katastrophen und Notlagen im grenznahen
-Ausland kann von der Einwilligung abgesehen werden.
-
-3 Auslandeinsätze dienen:
-
-a.
-
-der Entwicklungszusammenarbeit und der humanitären Hilfe;
-
-b.
-
-der Vorbeugung und Bewältigung von Katastrophen und Notlagen sowie der
-Regeneration nach solchen Ereignissen;
-
-c.
-
-der zivilen Friedensförderung.
-
-4 Der Bundesrat legt fest:
-
-a.
-
-welche Anforderungen die zivildienstpflichtigen Personen und die Einsatzbetriebe erfüllen müssen;
-
-b.
-
-wie die Sicherheit der zivildienstleistenden Person gewährleistet werden
-muss;
-
-c.
-
-die Zusammenarbeit der Vollzugsstelle mit Fachinstanzen;
-
-d.
-
-in welchen weiteren Fällen in Tätigkeitsbereichen nach Artikel 4 Absatz 1
-Auslandeinsätze möglich sind.
-
-Art. 7a26
-
-Einsätze im Zusammenhang mit Katastrophen und Notlagen und
-im Rahmen von Schwerpunktprogrammen27
-
-1 Die Vollzugsstelle kann bei Einsätzen im Zusammenhang mit Katastrophen und
-
-Notlagen sowie im Rahmen von Schwerpunktprogrammen selbst die Rechte und
-Pflichten eines Einsatzbetriebs übernehmen.28
-2 Sie koordiniert die Einsätze mit den betroffenen Führungsorganen und den zustän-
-
-digen Fachinstanzen.
-3 Sie kann die zusätzlichen ungedeckten Kosten dieser Einsätze im Rahmen der
-
-bewilligten Kredite ganz oder teilweise übernehmen. Der Bundesrat regelt die Voraussetzungen der Kostenübernahme.
-
-25
-26
-27
-28
-
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-
-5
-
-824.0
-
-Arbeitsleistung im öffentlichen Interesse
-
-Art. 829
-
-Dauer der ordentlichen Zivildienstleistungen
-
-1 Der Zivildienst dauert 1,5-mal so lange wie die Gesamtdauer der noch nicht geleis-
-
-teten Ausbildungsdienste nach der Militärgesetzgebung. Für zivildienstpflichtige
-Personen, die höhere Unteroffiziere oder Offiziere waren, dauert er 1,1-mal so lange.
-Für Spezialfälle, insbesondere frühere Fachoffiziere und Kader, die den praktischen
-Dienst noch nicht geleistet haben, regelt der Bundesrat, wie die Dauer des Zivildienstes zu berechnen ist.
-2 Zivildienstpflichtige Personen, welche Einsätze im Ausland leisten, können sich zu
-
-längeren Dienstleistungen verpflichten. Die Gesamtdauer der Zivildienstleistungen
-nach Absatz 1 darf dabei um höchstens die Hälfte überschritten werden.
-Art. 930
-
-Inhalt der Zivildienstpflicht
+###### Art. 9[^31] Inhalt der Zivildienstpflicht
 
 Die Zivildienstpflicht umfasst die Pflicht zur:
-a.31 Vorsprache bei der Vollzugsstelle (Art. 19 Abs. 1);
-b.32 Vorstellung im Einsatzbetrieb, wenn dieser es verlangt (Art. 19 Abs. 1);
-c.33 Teilnahme an den vorgeschriebenen Ausbildungskursen (Art. 36);
-d.
 
-Erbringung ordentlicher Zivildienstleistungen, bis die Gesamtdauer nach Artikel 8 erreicht ist;
+- a.[^32] Vorsprache bei der Vollzugsstelle (Art. 19 Abs. 1);
+- b.[^33] Vorstellung im Einsatzbetrieb, wenn dieser es verlangt (Art. 19 Abs. 1);
+- c.[^34] Teilnahme an den vorgeschriebenen Ausbildungskursen (Art. 36);
+- d. Erbringung ordentlicher Zivildienstleistungen, bis die Gesamtdauer nach Artikel 8 erreicht ist;
+- e. Erbringung ausserordentlicher Zivildienstleistungen auch über die Gesamtdauer nach Artikel 8 hinaus (Art. 14).
 
-e.
+###### Art. 10[^35] Beginn der Zivildienstpflicht
 
-Erbringung ausserordentlicher Zivildienstleistungen auch über die Gesamtdauer nach Artikel 8 hinaus (Art. 14).
+<sup>1</sup> Die Zivildienstpflicht beginnt, sobald der Entscheid für die Zulassung zum Zivildienst rechtskräftig geworden ist. Gleichzeitig endet die Militärdienstpflicht.
 
-Art. 1034
+<sup>2</sup> Die Pflicht zur sicheren Aufbewahrung und zur Instandhaltung der persönlichen Ausrüstung, die administrative Abwicklung der Entlassung aus der Militärdienstpflicht sowie die Rückgabe der persönlichen Ausrüstung richten sich nach der Militärgesetzgebung.
 
-Beginn der Zivildienstpflicht
+###### Art. 11 Ende der Zivildienstpflicht
 
-1 Die Zivildienstpflicht beginnt, sobald der Entscheid für die Zulassung zum Zivil-
+<sup>1</sup> Die Zivildienstpflicht endet mit der Entlassung oder dem Ausschluss aus dem Zivildienst.
 
-dienst rechtskräftig geworden ist. Gleichzeitig endet die Militärdienstpflicht.
-2 Die Pflicht zur sicheren Aufbewahrung und zur Instandhaltung der persönlichen
+<sup>2</sup>
 
-Ausrüstung, die administrative Abwicklung der Entlassung aus der Militärdienstpflicht sowie die Rückgabe der persönlichen Ausrüstung richten sich nach der Militärgesetzgebung.
+Die Entlassung aus dem Zivildienst erfolgt für die nachstehenden zivildienstpflichtigen Personen innerhalb der folgenden Fristen:
 
-29
-30
-31
-32
-33
-34
+- a. Personen, die nicht in die Armee eingeteilt waren: zwölf Jahre nach Beginn des Jahres, das der rechtskräftigen Zulassung folgt;
+- b. Personen, die in die Armee eingeteilt waren: bis zum Ende des Jahres, in dem sie nach der Militärgesetzgebung aus der Militärdienstpflicht entlassen worden wären.[^36]
 
-6
+<sup>2bis</sup> Zivildienstpflichtige Personen können bei Auslandeinsätzen und in Härtefällen längstens zwölf Jahre über das ordentliche Ende der Zivildienstpflicht hinaus Zivildienst leisten, wenn sie dazu ihre Einwilligung gegeben haben.[^37]
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Anhang Ziff. 8 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
-(AS 2016 4277, 2017 2297; BBl 2014 6955).
+<sup>3</sup>
 
-824.0
+Die Vollzugsstelle verfügt die vorzeitige Entlassung aus dem Zivildienst, wenn die zivildienstpflichtige Person:
 
-Zivildienstgesetz
+- a. voraussichtlich dauerhaft arbeitsunfähig ist;
+- b. gesundheitlich beeinträchtigt ist und für sie im Zivildienst keine mit der Beeinträchtigung vereinbare Einsatzmöglichkeit besteht;
+- c. im Zusammenhang mit ihrer Zivildienstpflicht gegenüber einer Person in einem solchen Ausmass gedroht hat, Gewalt anzuwenden, oder Gewalt angewendet hat, dass sie für den Zivildienst untragbar ist;
+- d. auf ihr Gesuch hin zur Militärdienstleistung zugelassen worden ist; ein Gesuch um Zulassung zum Militärdienst kann nur stellen, wer seinen ersten Zivildiensteinsatz ordentlich beendet hat.[^38]
 
-Art. 11
+<sup>4</sup> …[^39]
 
-Ende der Zivildienstpflicht
+###### Art. 12[^40] Ausschluss aus dem Zivildienst oder von der Zivildienstleistung
 
-1 Die Zivildienstpflicht endet mit der Entlassung oder dem Ausschluss aus dem
+<sup>1</sup> Die Vollzugsstelle kann eine zivildienstpflichtige Person aus dem Zivildienst ausschliessen, wenn sie infolge eines Strafurteils wegen eines Verbrechens oder Vergehens oder infolge einer freiheitsentziehenden Massnahme für den Zivildienst untragbar geworden ist.
 
-Zivildienst.
-2 Die Entlassung aus dem Zivildienst erfolgt für die nachstehenden zivildienstpflich-
+<sup>2</sup> Sie kann eine zivildienstpflichtige Person vorübergehend von der Zivildienstleistung ausschliessen, wenn aufgrund eines hängigen Strafverfahrens berechtigte Zweifel bestehen, dass sie für den Zivildienst tragbar ist.
 
-tigen Personen innerhalb der folgenden Fristen:
-a.
+<sup>3</sup> Für ihren Entscheid über den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung kann sie nach Artikel 367 Absätze 2 Buchstabe j und 4 des Strafgesetzbuches (StGB)[^41] in Verbindung mit Artikel 365 Absatz 2 Buchstabe l StGB Einsicht in die Strafregisterdaten über Urteile sowie über hängige Strafverfahren nehmen.
 
-Personen, die nicht in die Armee eingeteilt waren: zwölf Jahre nach Beginn
-des Jahres, das der rechtskräftigen Zulassung folgt;
+<sup>4</sup>
 
-b.
+Sofern es für den Entscheid notwendig ist, kann sie die nachstehenden Behörden schriftlich um Folgendes ersuchen:
 
-Personen, die in die Armee eingeteilt waren: bis zum Ende des Jahres, in
-dem sie nach der Militärgesetzgebung aus der Militärdienstpflicht entlassen
-worden wären.35
+- a. die urteilende Behörde um ergänzende Auskünfte und um Einsicht in das Urteil oder die Strafakten, die dem Eintrag zugrunde liegen;
+- b. die Staatsanwaltschaft um ergänzende Auskünfte und um Einsicht in die dem Eintrag zugrunde liegenden Strafakten.
 
-2bis Zivildienstpflichtige Personen können bei Auslandeinsätzen und in Härtefällen
-längstens zwölf Jahre über das ordentliche Ende der Zivildienstpflicht hinaus Zivildienst leisten, wenn sie dazu ihre Einwilligung gegeben haben.36
-3 Die Vollzugsstelle verfügt die vorzeitige Entlassung aus dem Zivildienst, wenn die
+<sup>5</sup> Die urteilende Behörde beziehungsweise die Staatsanwaltschaft leistet dem Ersuchen Folge, es sei denn, dass dadurch Persönlichkeitsrechte Dritter beeinträchtigt werden oder der Untersuchungszweck gefährdet wird.
 
-zivildienstpflichtige Person:
-a.
+###### Art. 13 Dienstbefreiung für unentbehrliche Tätigkeiten
 
-voraussichtlich dauerhaft arbeitsunfähig ist;
+<sup>1</sup> Für die Befreiung vom Zivildienst gelten die Artikel 17 und 18 des Militärgesetzes vom 3. Februar 1995[^42] sinngemäss.
 
-b.
+<sup>2</sup> Dienstbefreiungen werden durch die Vollzugsstelle verfügt.
 
-gesundheitlich beeinträchtigt ist und für sie im Zivildienst keine mit der Beeinträchtigung vereinbare Einsatzmöglichkeit besteht;
+###### Art. 14[^43] Ausserordentliche Zivildienstleistungen
 
-c.
+<sup>1</sup> Der Bundesrat kann ausserordentliche Zivildienstleistungen zur Bewältigung der Folgen besonderer und ausserordentlicher Lagen anordnen. Unterstützungsbedürftige Kantone können bei der zuständigen Stelle des Bundes entsprechende Anträge einreichen.
 
-im Zusammenhang mit ihrer Zivildienstpflicht gegenüber einer Person in
-einem solchen Ausmass gedroht hat, Gewalt anzuwenden, oder Gewalt angewendet hat, dass sie für den Zivildienst untragbar ist;
+<sup>2</sup> Für ausserordentliche Zivildienstleistungen sind die Artikel 4*a* Buchstaben a und b, 6 Absatz 1, 19 sowie 28 Absatz 2 nicht anwendbar.
 
-d.
+<sup>3</sup>
 
-auf ihr Gesuch hin zur Militärdienstleistung zugelassen worden ist; ein Gesuch um Zulassung zum Militärdienst kann nur stellen, wer seinen ersten Zivildiensteinsatz ordentlich beendet hat.37
+Für ausserordentliche Zivildienstleistungen gelten folgende Bestimmungen:
 
-4 …38
+- a. Die Vollzugsstelle kann neu zum Zivildienst zugelassene Personen sofort aufbieten.
+- b. Die Beschwerde gegen die Umteilung zu einer ausserordentlichen Zivildienstleistung hat keine aufschiebende Wirkung.
+- c. Einsatzbetriebe erhalten von der Vollzugsstelle eine vorläufige Anerkennung. Die Artikel 41–43 sind nicht anwendbar.
+- d. Die Haftungsbestimmungen der Militärgesetzgebung gelten sinngemäss.
 
-Art. 1239
+<sup>4</sup> Der Bundesrat regelt die finanziellen Folgen ausserordentlicher Zivildienstleistungen. Er kann dabei von den Bestimmungen der Artikel 7*a* Absatz 3, 29, 37 Absatz 2, 46 Absätze 1 und 2 sowie 47 abweichen.
 
-Ausschluss aus dem Zivildienst oder von der Zivildienstleistung
+<sup>5</sup>
 
-1 Die
+Die Vollzugsstelle:
 
-Vollzugsstelle kann eine zivildienstpflichtige Person aus dem Zivildienst
-ausschliessen, wenn sie infolge eines Strafurteils wegen eines Verbrechens oder
-Vergehens oder infolge einer freiheitsentziehenden Massnahme für den Zivildienst
-untragbar geworden ist.
+- a. legt die Dauer der ausserordentlichen Zivildienstleistungen der betroffenen Personen fest;
+- b. kann Entlassungen aus der Zivildienstpflicht später verfügen als in Artikel 11 vorgesehen;
+- c. kann Pikettdienst anordnen;
+- d.[^44] …
+- e. kann selbst die Rechte und Pflichten eines Einsatzbetriebes übernehmen.
 
-35
-36
+<sup>6</sup> Einsatzbetriebe können ihr Weisungsrecht nach Artikel 49 zeitlich befristet unterstützungsbedürftigen Dritten übertragen.
 
-37
-38
-39
+<sup>7</sup> Zivildienstleistenden Personen werden ausserordentliche Einsätze gleich angerechnet wie den Militärdienstleistenden.
 
-Fassung gemäss Anhang Ziff. 8 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
-(AS 2016 4277, 2017 2297; BBl 2014 6955).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
+###### Art. 15 Wehrpflichtersatz
 
-7
+<sup>1</sup> Männer, die ihre Zivildienstpflicht nicht oder nur teilweise durch persönliche Dienstleistung erfüllen, leisten einen Ersatz in Geld.
 
-824.0
+<sup>2</sup> Die Ersatzpflicht wird durch das Bundesgesetz vom 12. Juni 1959[^45] über den Wehrpflichtersatz geregelt.
 
-Arbeitsleistung im öffentlichen Interesse
+###### Art. 15a[^46] Information
 
-2 Sie kann eine zivildienstpflichtige Person vorübergehend von der Zivildienstleis-
+<sup>1</sup> Die Vollzugsstelle informiert die Öffentlichkeit und die interessierten Personen über den Zivildienst.
 
-tung ausschliessen, wenn aufgrund eines hängigen Strafverfahrens berechtigte
-Zweifel bestehen, dass sie für den Zivildienst tragbar ist.
-3 Für ihren Entscheid über den Ausschluss aus dem Zivildienst oder von der Zivil-
+<sup>2</sup> Die zuständigen Behörden informieren die Stellungspflichtigen insbesondere anlässlich der Orientierungstage über den Zivildienst.
 
-dienstleistung kann sie nach Artikel 367 Absätze 2 Buchstabe j und 4 des Strafgesetzbuches (StGB)40 in Verbindung mit Artikel 365 Absatz 2 Buchstabe l StGB
-Einsicht in die Strafregisterdaten über Urteile sowie über hängige Strafverfahren
-nehmen.
-4 Sofern es für den Entscheid notwendig ist, kann sie die nachstehenden Behörden
+# Zweites Kapitel: Zulassung zum Zivildienst
 
-schriftlich um Folgendes ersuchen:
-a.
+###### Art. 16[^47] Zeitpunkt der Gesuchseinreichung
 
-die urteilende Behörde um ergänzende Auskünfte und um Einsicht in das
-Urteil oder die Strafakten, die dem Eintrag zugrunde liegen;
+Militärdienstpflichtige können jederzeit ein Gesuch um Zulassung zum Zivildienst einreichen.
 
-b.
+###### Art. 16a[^48] Form des Gesuchs
 
-die Staatsanwaltschaft um ergänzende Auskünfte und um Einsicht in die
-dem Eintrag zugrunde liegenden Strafakten.
+<sup>1</sup> Die gesuchstellende Person reicht das Gesuch schriftlich bei der Vollzugsstelle ein.
 
-5 Die urteilende Behörde beziehungsweise die Staatsanwaltschaft leistet dem Ersu-
+<sup>2</sup> Der Bundesrat regelt die Form des Gesuchs.[^49]
 
-chen Folge, es sei denn, dass dadurch Persönlichkeitsrechte Dritter beeinträchtigt
-werden oder der Untersuchungszweck gefährdet wird.
-Art. 13
+###### Art. 16b[^50] Inhalt des Gesuchs
 
-Dienstbefreiung für unentbehrliche Tätigkeiten
+<sup>1</sup> Das Gesuch muss eine Erklärung der gesuchstellenden Person enthalten, dass sie den Militärdienst mit ihrem Gewissen nicht vereinbaren kann und bereit ist, Zivildienst nach diesem Gesetz zu leisten.
 
-1 Für die Befreiung vom Zivildienst gelten die Artikel 17 und 18 des Militärgesetzes
+<sup>2</sup> Die Erklärung darf weder mit Vorbehalten noch mit Bedingungen verbunden sein.
 
-vom 3. Februar 199541 sinngemäss.
-2 Dienstbefreiungen werden durch die Vollzugsstelle verfügt.
+<sup>3</sup> Der Bundesrat legt fest, welche Angaben zur Person und zu ihrer Militärdienstpflicht erforderlich sind.
 
-Art. 1442
+###### Art. 16c[^51] Bekanntgabe von Personendaten
 
-Ausserordentliche Zivildienstleistungen
+Die zuständige Amtsstelle des Eidgenössischen Departementes für Verteidigung, Bevölkerungsschutz und Sport (VBS) liefert der Vollzugsstelle auf deren Gesuch hin die folgenden Angaben betreffend die gesuchstellende Person:
 
-1 Der Bundesrat kann ausserordentliche Zivildienstleistungen zur Bewältigung der
+- a. Angaben zur Militärdiensttauglichkeit;
+- b. Daten zur Berechnung der Anzahl der zu leistenden Zivildiensttage;
+- c.[^52] Einteilung in die Armee und voraussichtliches Ende der Militärdienstpflicht.
 
-Folgen besonderer und ausserordentlicher Lagen anordnen. Unterstützungsbedürftige Kantone können bei der zuständigen Stelle des Bundes entsprechende Anträge
-einreichen.
-2 Für ausserordentliche Zivildienstleistungen sind die Artikel 4a Buchstaben a und b,
-6 Absatz 1, 19 sowie 28 Absatz 2 nicht anwendbar.
-3 Für ausserordentliche Zivildienstleistungen gelten folgende Bestimmungen:
+###### Art. 17 Wirkung der Gesuchstellung
 
-40
-41
-42
+<sup>1</sup> Die gesuchstellende Person, welche ihr Gesuch spätestens drei Monate vor der nächsten Militärdienstleistung einreicht, ist nicht einrückungspflichtig, solange über ihr Gesuch nicht rechtskräftig entschieden ist. Später eingereichte Gesuche entbinden bis zur Zustellung des Zulassungsentscheides nicht von der Pflicht, die Militärdienstleistung zu erbringen.[^53]
 
-8
+<sup>1bis</sup> …[^54]
 
-a.
+<sup>2</sup> Der Bundesrat regelt, in welchen Fällen von den Grundsätzen nach Absatz 1 abgewichen werden kann.
 
-Die Vollzugsstelle kann neu zum Zivildienst zugelassene Personen sofort
-aufbieten.
+###### Art. 17a[^55] Einführungstag
 
-b.
+<sup>1</sup> Die gesuchstellende Person nimmt innerhalb von drei Monaten, nachdem sie das Gesuch eingereicht hat, an einem Einführungstag teil.
 
-Die Beschwerde gegen die Umteilung zu einer ausserordentlichen Zivildienstleistung hat keine aufschiebende Wirkung.
+<sup>2</sup> Die Vollzugsstelle ist für die Durchführung der Einführungstage zuständig.
 
-SR 311.0
-SR 510.10
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
+<sup>3</sup> Der Bund trägt die Reise- und Verpflegungskosten.
 
-824.0
+###### Art. 18[^56] Zulassung
 
-Zivildienstgesetz
+<sup>1</sup> Zum Zivildienst zugelassen wird, wer den Einführungstag vollständig besucht und sein Gesuch danach bestätigt hat. Die Vollzugsstelle legt die Anzahl der zu leistenden Zivildiensttage und die Dauer der Zivildienstpflicht fest.
 
-c.
+<sup>2</sup> Die Vollzugsstelle schreibt das Gesuch als gegenstandslos ab, falls die gesuchstellende Person den Einführungstag nicht innerhalb von drei Monaten, nachdem sie das Gesuch eingereicht hat, besucht hat.
 
-Einsatzbetriebe erhalten von der Vollzugsstelle eine vorläufige Anerkennung. Die Artikel 41–43 sind nicht anwendbar.
+<sup>3</sup> Hat die gesuchstellende Person ihr Gesuch nicht innerhalb der vom Bundesrat festgelegten Frist bestätigt, so tritt die Vollzugsstelle auf das Gesuch nicht ein.
 
-d.
+###### Art. 18a[^57] Eröffnung des Entscheids
 
-Die Haftungsbestimmungen der Militärgesetzgebung gelten sinngemäss.
+<sup>1</sup> Die Vollzugsstelle eröffnet ihren Entscheid der gesuchstellenden Person und der zuständigen Stelle des VBS.
 
-4 Der Bundesrat regelt die finanziellen Folgen ausserordentlicher Zivildienstleistun-
+<sup>2</sup> Hat die Vollzugsstelle den Entscheid eröffnet, so kann das Gesuch nicht mehr zurückgezogen werden.
 
-gen. Er kann dabei von den Bestimmungen der Artikel 7a Absatz 3, 29, 37 Absatz 2,
-46 Absätze 1 und 2 sowie 47 abweichen.
-5 Die Vollzugsstelle:
+###### Art. 18b[^58] Teilnahme am Einführungstag und Zulassung während einer Militärdienstleistung
 
-a.
+<sup>1</sup> Das zuständige militärische Kommando erlaubt der Person, deren Gesuch während ihrer Militärdienstleistung hängig ist, am Einführungstag teilzunehmen.
 
-legt die Dauer der ausserordentlichen Zivildienstleistungen der betroffenen
-Personen fest;
+<sup>2</sup> Wer den Entscheid über die Zulassung zum Zivildienst während einer Militärdienstleistung erhält, wird wenn möglich am gleichen, spätestens aber am folgenden Tag aus der Militärdienstleistung entlassen.
 
-b.
-
-kann Entlassungen aus der Zivildienstpflicht später verfügen als in Artikel 11 vorgesehen;
-
-c.
-
-kann Pikettdienst anordnen;
-
-d.43
-
-…
-
-e.
-
-kann selbst die Rechte und Pflichten eines Einsatzbetriebes übernehmen.
-
-6 Einsatzbetriebe können ihr Weisungsrecht nach Artikel 49 zeitlich befristet unter-
-
-stützungsbedürftigen Dritten übertragen.
-7 Zivildienstleistenden Personen werden ausserordentliche Einsätze gleich angerech-
-
-net wie den Militärdienstleistenden.
-Art. 15
-
-Wehrpflichtersatz
-
-1 Männer,
-
-die ihre Zivildienstpflicht nicht oder nur teilweise durch persönliche
-Dienstleistung erfüllen, leisten einen Ersatz in Geld.
-
-2 Die Ersatzpflicht wird durch das Bundesgesetz vom 12. Juni 195944 über den
-
-Wehrpflichtersatz geregelt.
-Art. 15a45
-
-Information
-
-1 Die Vollzugsstelle informiert die Öffentlichkeit und die interessierten Personen
-
-über den Zivildienst.
-2 Die
-
-zuständigen Behörden informieren die Stellungspflichtigen insbesondere
-anlässlich der Orientierungstage über den Zivildienst.
-
-43
-44
-45
-
-Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-SR 661. Heute: das BG über die Wehrpflichtersatzabgabe.
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-
-9
-
-824.0
-
-Arbeitsleistung im öffentlichen Interesse
-
-Zweites Kapitel: Zulassung zum Zivildienst
-Art. 1646
-
-Zeitpunkt der Gesuchseinreichung
-
-Militärdienstpflichtige können jederzeit ein Gesuch um Zulassung zum Zivildienst
-einreichen.
-Art. 16a47
-
-Form des Gesuchs
-
-1 Die gesuchstellende Person reicht das Gesuch schriftlich bei der Vollzugsstelle ein.
-2 Der Bundesrat regelt die Form des Gesuchs.48
-
-Art. 16b49
-
-Inhalt des Gesuchs
-
-1 Das Gesuch muss eine Erklärung der gesuchstellenden Person enthalten, dass sie
-
-den Militärdienst mit ihrem Gewissen nicht vereinbaren kann und bereit ist, Zivildienst nach diesem Gesetz zu leisten.
-2 Die Erklärung darf weder mit Vorbehalten noch mit Bedingungen verbunden sein.
-3 Der Bundesrat legt fest, welche Angaben zur Person und zu ihrer Militärdienst-
-
-pflicht erforderlich sind.
-Art. 16c50
-
-Bekanntgabe von Personendaten
-
-Die zuständige Amtsstelle des Eidgenössischen Departementes für Verteidigung,
-Bevölkerungsschutz und Sport (VBS) liefert der Vollzugsstelle auf deren Gesuch hin
-die folgenden Angaben betreffend die gesuchstellende Person:
-a.
-
-Angaben zur Militärdiensttauglichkeit;
-
-b.
-
-Daten zur Berechnung der Anzahl der zu leistenden Zivildiensttage;
-
-c.51 Einteilung in die Armee und voraussichtliches Ende der Militärdienstpflicht.
-Art. 17
-
-Wirkung der Gesuchstellung
-
-1 Die gesuchstellende Person, welche ihr Gesuch spätestens drei Monate vor der
-
-nächsten Militärdienstleistung einreicht, ist nicht einrückungspflichtig, solange über
-46
-47
-
-48
-49
-50
-51
-
-10
-
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Eingefügt durch Anhang Ziff. 8 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
-(AS 2016 4277, 2017 2297; BBl 2014 6955).
-
-824.0
-
-Zivildienstgesetz
-
-ihr Gesuch nicht rechtskräftig entschieden ist. Später eingereichte Gesuche entbinden bis zur Zustellung des Zulassungsentscheides nicht von der Pflicht, die Militärdienstleistung zu erbringen.52
-1bis …53
-2 Der Bundesrat regelt, in welchen Fällen von den Grundsätzen nach Absatz 1 ab-
-
-gewichen werden kann.
-Art. 17a54
-
-Einführungstag
-
-1 Die gesuchstellende Person nimmt innerhalb von drei Monaten, nachdem sie das
-
-Gesuch eingereicht hat, an einem Einführungstag teil.
-2 Die Vollzugsstelle ist für die Durchführung der Einführungstage zuständig.
-3 Der Bund trägt die Reise- und Verpflegungskosten.
-
-Art. 1855
-
-Zulassung
-
-1 Zum Zivildienst zugelassen wird, wer den Einführungstag vollständig besucht und
-
-sein Gesuch danach bestätigt hat. Die Vollzugsstelle legt die Anzahl der zu leistenden Zivildiensttage und die Dauer der Zivildienstpflicht fest.
-2 Die Vollzugsstelle schreibt das Gesuch als gegenstandslos ab, falls die gesuchstel-
-
-lende Person den Einführungstag nicht innerhalb von drei Monaten, nachdem sie das
-Gesuch eingereicht hat, besucht hat.
-3 Hat die gesuchstellende Person ihr Gesuch nicht innerhalb der vom Bundesrat
-
-festgelegten Frist bestätigt, so tritt die Vollzugsstelle auf das Gesuch nicht ein.
-Art. 18a56
-
-Eröffnung des Entscheids
-
-1 Die Vollzugsstelle eröffnet ihren Entscheid der gesuchstellenden Person und der
-
-zuständigen Stelle des VBS.
-2 Hat die Vollzugsstelle den Entscheid eröffnet, so kann das Gesuch nicht mehr
-
-zurückgezogen werden.
-
-52
-53
-
-54
-55
-56
-
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 1093; BBl 2008 2707).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127).
-Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-
-11
-
-824.0
-
-Arbeitsleistung im öffentlichen Interesse
-
-Art. 18b57
-
-Teilnahme am Einführungstag und Zulassung während
-einer Militärdienstleistung
-
-1 Das zuständige militärische Kommando erlaubt der Person, deren Gesuch während
-
-ihrer Militärdienstleistung hängig ist, am Einführungstag teilzunehmen.
-2 Wer den Entscheid über die Zulassung zum Zivildienst während einer Militär-
-
-dienstleistung erhält, wird wenn möglich am gleichen, spätestens aber am folgenden
-Tag aus der Militärdienstleistung entlassen.
-Art. 18c58
-
-Verfahrenskosten
+###### Art. 18c[^59] Verfahrenskosten
 
 Das Zulassungsverfahren ist kostenlos.
-Art. 18d59
 
-Drittes Kapitel: Leistung des Zivildienstes
-Art. 1960
+###### Art. 18d[^60]
 
-Vorbereitung der Einsätze
+# Drittes Kapitel: Leistung des Zivildienstes
 
-1 Die Vollzugsstelle informiert die zivildienstpflichtige Person über ihre Rechte und
+###### Art. 19[^61] Vorbereitung der Einsätze
 
-Pflichten. Sie kann sie zu einer Vorsprache bei der Vollzugsstelle und einem Vorstellungsgespräch im Einsatzbetrieb aufbieten.
-2 Der Einsatzbetrieb beurteilt die Eignung der zivildienstpflichtigen Person für den
+<sup>1</sup> Die Vollzugsstelle informiert die zivildienstpflichtige Person über ihre Rechte und Pflichten. Sie kann sie zu einer Vorsprache bei der Vollzugsstelle und einem Vorstellungsgespräch im Einsatzbetrieb aufbieten.
 
-vorgesehenen Einsatz und prüft, ob die Anforderungen nach dem Pflichtenheft
-erfüllt sind.
-3 Die Vollzugsstelle prüft:
+<sup>2</sup> Der Einsatzbetrieb beurteilt die Eignung der zivildienstpflichtigen Person für den vorgesehenen Einsatz und prüft, ob die Anforderungen nach dem Pflichtenheft erfüllt sind.
 
-57
+<sup>3</sup>
 
-58
+Die Vollzugsstelle prüft:
 
-59
+- a. den Leumund der zivildienstpflichtigen Person, wenn das Pflichtenheft dies vorsieht;
+- b. ob das bisherige Verhalten der zivildienstpflichtigen Person im Zivildienst Anlass zu begründeten Zweifeln an der Eignung für den vorgesehenen Einsatz gibt;
+- c. bei Auslandeinsätzen anhand von Belegen, ob die fachliche Qualifikation nach dem Pflichtenheft vorliegt.
 
-60
+<sup>4</sup> Für die Prüfung des Leumunds nach Absatz 3 Buchstabe a kann sie nach Artikel 367 Absätze 2 Buchstabe j und 4 StGB[^62] in Verbindung mit Artikel 365 Absatz 2 Buchstabe m StGB Einsicht in die Strafregisterdaten über Urteile sowie über hängige Strafverfahren nehmen.
 
-12
+<sup>5</sup>
 
-a.
+Sofern es für die Prüfung des Leumunds notwendig ist, kann die Vollzugsstelle die nachstehenden Behörden schriftlich um Folgendes ersuchen:
 
-den Leumund der zivildienstpflichtigen Person, wenn das Pflichtenheft dies
-vorsieht;
+- a. die urteilende Behörde um ergänzende Auskünfte und um Einsicht in das Urteil oder die Strafakten, die dem Eintrag zugrunde liegen;
+- b. die Staatsanwaltschaft um ergänzende Auskünfte und um Einsicht in die dem Eintrag zugrunde liegenden Strafakten.
 
-b.
+<sup>6</sup> Die urteilende Behörde beziehungsweise die Staatsanwaltschaft leistet dem Ersuchen Folge, es sei denn, dass dadurch Persönlichkeitsrechte Dritter beeinträchtigt werden oder der Untersuchungszweck gefährdet wird.
 
-ob das bisherige Verhalten der zivildienstpflichtigen Person im Zivildienst
-Anlass zu begründeten Zweifeln an der Eignung für den vorgesehenen Einsatz gibt;
+<sup>7</sup> Zwischen der zivildienstpflichtigen Person und dem Einsatzbetrieb wird eine Einsatzvereinbarung abgeschlossen. Diese bedarf der Genehmigung durch die Vollzugsstelle.
 
-c.
+<sup>8</sup> Die Vollzugsstelle verweigert die Genehmigung, wenn der Leumund der zivildienstpflichtigen Person den Einsatz nicht zulässt oder die fachliche Qualifikation für den Auslandeinsatz nicht vorliegt. Sie kann die Genehmigung verweigern, wenn sie begründete Zweifel hat, dass sich die zivildienstpflichtige Person für den Einsatz eignet.
 
-bei Auslandeinsätzen anhand von Belegen, ob die fachliche Qualifikation
-nach dem Pflichtenheft vorliegt.
+###### Art. 20[^63] Aufteilbarkeit des Zivildienstes
 
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127).
-Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
+Der Zivildienst wird in einem oder mehreren Einsätzen geleistet. Der Bundesrat regelt die Mindestdauer und die zeitliche Abfolge der Einsätze.
 
-824.0
+###### Art. 21 Beginn des ersten Einsatzes
 
-Zivildienstgesetz
+<sup>1</sup> Die zivildienstpflichtige Person beginnt den ersten Einsatz spätestens in dem Kalenderjahr, das der rechtskräftigen Zulassung zum Zivildienst folgt.[^64]
 
-4 Für die Prüfung des Leumunds nach Absatz 3 Buchstabe a kann sie nach Arti-
+<sup>2</sup> Der Bundesrat regelt die Ausnahmen.
 
-kel 367 Absätze 2 Buchstabe j und 4 StGB61 in Verbindung mit Artikel 365 Absatz
-2 Buchstabe m StGB Einsicht in die Strafregisterdaten über Urteile sowie über hängige Strafverfahren nehmen.
-5 Sofern es für die Prüfung des Leumunds notwendig ist, kann die Vollzugsstelle die
-nachstehenden Behörden schriftlich um Folgendes ersuchen:
+###### Art. 22 Aufgebot
 
-a.
+<sup>1</sup> Die Vollzugsstelle bietet die zivildienstpflichtige Person zum Zivildienst auf.
 
-die urteilende Behörde um ergänzende Auskünfte und um Einsicht in das
-Urteil oder die Strafakten, die dem Eintrag zugrunde liegen;
+<sup>2</sup> Sie eröffnet der zivildienstpflichtigen Person und dem Einsatzbetrieb das Aufgebot spätestens drei Monate vor Beginn des Einsatzes.[^65]
 
-b.
+<sup>3</sup> Der Bundesrat regelt, in welchen Fällen kürzere Aufgebotsfristen gelten.[^66]
 
-die Staatsanwaltschaft um ergänzende Auskünfte und um Einsicht in die
-dem Eintrag zugrunde liegenden Strafakten.
+<sup>4</sup> Zivildienstpflichtige Personen können auf freiwilliger Basis in Pikettelementen mit kürzeren Aufgebotsfristen mitwirken.[^67]
 
-6 Die urteilende Behörde beziehungsweise die Staatsanwaltschaft leistet dem Ersu-
+###### Art. 23 Vorzeitiger Abbruch eines Einsatzes
 
-chen Folge, es sei denn, dass dadurch Persönlichkeitsrechte Dritter beeinträchtigt
-werden oder der Untersuchungszweck gefährdet wird.
-7 Zwischen
+<sup>1</sup> Die Vollzugsstelle kann einen Einsatz aus wichtigen Gründen vorzeitig abbrechen.
 
-der zivildienstpflichtigen Person und dem Einsatzbetrieb wird eine
-Einsatzvereinbarung abgeschlossen. Diese bedarf der Genehmigung durch die Vollzugsstelle.
+<sup>2</sup> Gegen diese Verfügung können die zivildienstleistende Person und der Einsatzbetrieb Beschwerde erheben.
 
-8 Die Vollzugsstelle verweigert die Genehmigung, wenn der Leumund der zivil-
-
-dienstpflichtigen Person den Einsatz nicht zulässt oder die fachliche Qualifikation
-für den Auslandeinsatz nicht vorliegt. Sie kann die Genehmigung verweigern, wenn
-sie begründete Zweifel hat, dass sich die zivildienstpflichtige Person für den Einsatz
-eignet.
-Art. 2062
-
-Aufteilbarkeit des Zivildienstes
-
-Der Zivildienst wird in einem oder mehreren Einsätzen geleistet. Der Bundesrat
-regelt die Mindestdauer und die zeitliche Abfolge der Einsätze.
-Art. 21
-
-Beginn des ersten Einsatzes
-
-1 Die
-
-zivildienstpflichtige Person beginnt den ersten Einsatz spätestens in dem
-Kalenderjahr, das der rechtskräftigen Zulassung zum Zivildienst folgt.63
-
-2 Der Bundesrat regelt die Ausnahmen.
-
-Art. 22
-
-Aufgebot
-
-1 Die Vollzugsstelle bietet die zivildienstpflichtige Person zum Zivildienst auf.
-2 Sie eröffnet der zivildienstpflichtigen Person und dem Einsatzbetrieb das Aufgebot
-
-spätestens drei Monate vor Beginn des Einsatzes.64
-61
-62
-63
-64
-
-SR 311.0
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-
-13
-
-824.0
-
-Arbeitsleistung im öffentlichen Interesse
-
-3 Der Bundesrat regelt, in welchen Fällen kürzere Aufgebotsfristen gelten.65
-4 Zivildienstpflichtige Personen können auf freiwilliger Basis in Pikettelementen mit
-
-kürzeren Aufgebotsfristen mitwirken.66
-Art. 23
-
-Vorzeitiger Abbruch eines Einsatzes
-
-1 Die Vollzugsstelle kann einen Einsatz aus wichtigen Gründen vorzeitig abbrechen.
-2 Gegen diese Verfügung können die zivildienstleistende Person und der Einsatz-
-
-betrieb Beschwerde erheben.
-Art. 24
-
-Dienstverschiebung; Anrechnung von Diensttagen
+###### Art. 24 Dienstverschiebung; Anrechnung von Diensttagen
 
 Der Bundesrat erlässt Vorschriften über die Behandlung von Gesuchen um Dienstverschiebung und über die Anrechnung der Diensttage an die Erfüllung der Zivildienstpflicht.
 
-Viertes Kapitel: Stellung der zivildienstpflichtigen Person
-1. Abschnitt: Allgemeine Rechte und Pflichten
-Art. 25
+# Viertes Kapitel: Stellung der zivildienstpflichtigen Person
 
-Verfassungsmässige und gesetzliche Rechte
+## 1. Abschnitt: Allgemeine Rechte und Pflichten
 
-Der zivildienstleistenden Person stehen die verfassungsmässigen und gesetzlichen
-Rechte auch während ihres Einsatzes zu. Einschränkungen sind nur zulässig, soweit
-sie verhältnismässig und zur Leistung des Zivildienstes notwendig sind.
-Art. 26
+###### Art. 25 Verfassungsmässige und gesetzliche Rechte
 
-Beratung und Unterstützung
+Der zivildienstleistenden Person stehen die verfassungsmässigen und gesetzlichen Rechte auch während ihres Einsatzes zu. Einschränkungen sind nur zulässig, soweit sie verhältnismässig und zur Leistung des Zivildienstes notwendig sind.
 
-1 Die
+###### Art. 26 Beratung und Unterstützung
 
-zivildienstpflichtige Person erhält im Zusammenhang mit dem Zivildienst
-soweit notwendig soziale und rechtliche Beratung.67
+<sup>1</sup> Die zivildienstpflichtige Person erhält im Zusammenhang mit dem Zivildienst soweit notwendig soziale und rechtliche Beratung.[^68]
 
-2 …68
-3 Für die soziale Beratung und Unterstützung zivildienstleistender Personen gilt das
+<sup>2</sup> …[^69]
 
-Zuständigkeitsgesetz vom 24. Juni 197769 sinngemäss.
-4 und 5 …70
+<sup>3</sup> Für die soziale Beratung und Unterstützung zivildienstleistender Personen gilt das Zuständigkeitsgesetz vom 24. Juni 1977[^70] sinngemäss.
 
-65
-66
-67
-68
-69
-70
+<sup>4</sup> und <sup>5</sup> …[^71]
 
-14
+###### Art. 27 Grundpflichten
 
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-SR 851.1
-Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
+<sup>1</sup> Die zivildienstleistende Person handelt bei der Ausübung ihrer Rechte und bei der Erfüllung ihrer Pflichten nach den Grundsätzen von Treu und Glauben.
 
-824.0
+<sup>2</sup> Sie achtet die Rechte und Pflichten des Einsatzbetriebes und trägt insbesondere Sorge zu dem ihr anvertrauten Gut.
 
-Zivildienstgesetz
+<sup>3</sup>
 
-Art. 27
+Sie befolgt:
 
-Grundpflichten
+- a. die Weisungen und Anordnungen des Einsatzbetriebes oder der von ihm beauftragten Personen;
+- b. die Aufgebote und Weisungen der Vollzugsstelle oder der von ihr beauftragten Personen.
 
-1 Die zivildienstleistende Person handelt bei der Ausübung ihrer Rechte und bei der
+<sup>4</sup> Sie ist an Weisungen nicht gebunden, die von ihr ein unrechtmässiges Verhalten verlangen.
 
-Erfüllung ihrer Pflichten nach den Grundsätzen von Treu und Glauben.
-2 Sie achtet die Rechte und Pflichten des Einsatzbetriebes und trägt insbesondere
+<sup>5</sup> Sie achtet die Rechte anderer zivildienstleistender Personen und übernimmt die bei Gruppeneinsätzen zusätzlich anfallenden Aufgaben.
 
-Sorge zu dem ihr anvertrauten Gut.
-3 Sie befolgt:
+## 2. Abschnitt: Rechte gegenüber dem Einsatzbetrieb
 
-a.
+###### Art. 28 Arbeits- und Ruhezeit
 
-die Weisungen und Anordnungen des Einsatzbetriebes oder der von ihm beauftragten Personen;
+<sup>1</sup> Die Arbeits- und Ruhezeiten der zivildienstleistenden Person entsprechen denjenigen der Arbeitnehmerinnen und Arbeitnehmer des Einsatzbetriebes.
 
-b.
+<sup>2</sup> Ist die Übernahme dieser Zeiten nicht möglich, so gelten die orts- und berufsüblichen Arbeits- und Ruhezeiten.
 
-die Aufgebote und Weisungen der Vollzugsstelle oder der von ihr beauftragten Personen.
+<sup>3</sup> Der Einsatzbetrieb behandelt zivildienstleistende Personen bezüglich der Anordnung von Überstunden sowie von Schicht‑, Nacht- und Wochenendarbeit gleich wie seine Arbeitnehmerinnen und Arbeitnehmer.
 
-4 Sie ist an Weisungen nicht gebunden, die von ihr ein unrechtmässiges Verhalten
+<sup>4</sup>
 
-verlangen.
-5 Sie achtet die Rechte anderer zivildienstleistender Personen und übernimmt die bei
+Ausgeschlossen sind:
 
-Gruppeneinsätzen zusätzlich anfallenden Aufgaben.
+- a. die finanzielle Abgeltung von Überstunden sowie von Schicht‑, Nacht- und Wochenendarbeit;
+- b.[^72] die Gewährung eines Zeitzuschlags infolge von Schicht‑, Nacht- und Wochenendarbeit.
 
-2. Abschnitt: Rechte gegenüber dem Einsatzbetrieb
-Art. 28
+###### Art. 29 Leistungen zugunsten der zivildienstleistenden Person
 
-Arbeits- und Ruhezeit
+<sup>1</sup>
 
-1 Die Arbeits- und Ruhezeiten der zivildienstleistenden Person entsprechen denjeni-
+Der Einsatzbetrieb erbringt zugunsten der zivildienstleistenden Person für jeden anrechenbaren Diensttag folgende Leistungen:
 
-gen der Arbeitnehmerinnen und Arbeitnehmer des Einsatzbetriebes.
-2 Ist die Übernahme dieser Zeiten nicht möglich, so gelten die orts- und berufs-
+- a. Er richtet ihr ein Taschengeld im Umfang des Soldes eines Soldaten aus.
+- b. Er stellt ihr die notwendigen besonderen Arbeitskleider und Schuhe zur Verfügung.
+- c. Er verpflegt sie.
+- d. Er stellt ihr eine Unterkunft zur Verfügung.
+- e. Er vergütet ihr die ausnahmsweise notwendigen Kosten für den täglichen Arbeitsweg.
+- f. Er kommt für die besonderen Kosten auf, die im Zusammenhang mit einem Einsatz im Ausland anfallen.
 
-üblichen Arbeits- und Ruhezeiten.
-3 Der Einsatzbetrieb behandelt zivildienstleistende Personen bezüglich der Anord-
+<sup>2</sup> Ist der Einsatzbetrieb nicht in der Lage, Leistungen nach Absatz 1 Buchstabe b, c oder d zu erbringen, so richtet er der zivildienstleistenden Person eine angemessene finanzielle Entschädigung aus. Eine Entschädigung für nicht erbrachte Leistungen nach Absatz 1 Buchstabe d muss er nicht ausrichten, wenn die zivildienstleistende Person ihre Privatunterkunft benützt.[^73]
 
-nung von Überstunden sowie von Schicht-, Nacht- und Wochenendarbeit gleich wie
-seine Arbeitnehmerinnen und Arbeitnehmer.
-4 Ausgeschlossen sind:
+<sup>3</sup> Der Bund trägt die Kosten nach Absatz 1, die im Zusammenhang mit den Ausbildungskursen nach Artikel 36 anfallen.[^74]
 
-a.
+<sup>4</sup> Kann der Einsatzbetrieb die Leistungen nach Absatz 1 nicht erbringen, weil er zahlungsunfähig geworden ist, so richtet der Bund der zivildienstleistenden Person entsprechende Geldleistungen aus. Die Ansprüche der zivildienstleistenden Person gegenüber dem Einsatzbetrieb gehen auf den Bund über.[^75]
 
-die finanzielle Abgeltung von Überstunden sowie von Schicht-, Nacht- und
-Wochenendarbeit;
+###### Art. 30 Urlaub
 
-b.71 die Gewährung eines Zeitzuschlags infolge von Schicht-, Nacht- und Wochenendarbeit.
-Art. 29
+Der Einsatzbetrieb gewährt Urlaub. Der Bundesrat legt die Voraussetzungen für die Gewährung des Urlaubs und die Dauer fest und bestimmt die Fälle, in denen der Einsatzbetrieb mit der Vollzugsstelle Rücksprache nehmen muss.
 
-Leistungen zugunsten der zivildienstleistenden Person
+###### Art. 31[^76] Arbeitszeugnis
 
-1 Der Einsatzbetrieb erbringt zugunsten der zivildienstleistenden Person für jeden
+Die zivildienstleistende Person erhält nach dem Einsatz ein Arbeitszeugnis des Einsatzbetriebs. Dauert der Einsatz weniger als 54 Tage, so genügt eine Arbeitsbestätigung.
 
-anrechenbaren Diensttag folgende Leistungen:
-a.
+## 3. Abschnitt: Pflichten gegenüber Behörden und Einsatzbetrieb
 
-71
+###### Art. 32[^77] Melde- und Auskunftspflicht
 
-Er richtet ihr ein Taschengeld im Umfang des Soldes eines Soldaten aus.
+<sup>1</sup> Der Bundesrat regelt Melde- und Auskunftspflicht der zivildienstpflichtigen und der aus dem Zivildienst ausgeschlossenen Personen.
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
+<sup>2</sup> Anlässlich der Einführungstage und Ausbildungskurse und während ordentlichen Zivildienstleistungen können Befragungen zu wissenschaftlichen Zwecken durchgeführt werden.
 
-15
+###### Art. 33 Ärztliche Untersuchungen und vorbeugende medizinische <br>Massnahmen
 
-824.0
+<sup>1</sup> Die zivildienstpflichtige Person unterzieht sich den zur Abklärung der Arbeitsfähigkeit oder einer gesundheitlichen Beeinträchtigung erforderlichen ärztlichen Untersuchungen.[^78]
 
-Arbeitsleistung im öffentlichen Interesse
+<sup>2</sup> Sofern es der Gesundheitszustand einer zivildienstpflichtigen Person gerechtfertigt erscheinen lässt, kann die Vollzugsstelle bereits vor dem Einsatz zu Lasten der Militärversicherung medizinische Untersuchungen zur Abklärung der Arbeitsfähigkeit und vorbeugende medizinische Massnahmen anordnen.
 
-b.
-
-Er stellt ihr die notwendigen besonderen Arbeitskleider und Schuhe zur Verfügung.
-
-c.
-
-Er verpflegt sie.
-
-d.
-
-Er stellt ihr eine Unterkunft zur Verfügung.
-
-e.
-
-Er vergütet ihr die ausnahmsweise notwendigen Kosten für den täglichen
-Arbeitsweg.
-
-f.
-
-Er kommt für die besonderen Kosten auf, die im Zusammenhang mit einem
-Einsatz im Ausland anfallen.
-
-2 Ist der Einsatzbetrieb nicht in der Lage, Leistungen nach Absatz 1 Buchstabe b, c
-oder d zu erbringen, so richtet er der zivildienstleistenden Person eine angemessene
-finanzielle Entschädigung aus. Eine Entschädigung für nicht erbrachte Leistungen
-nach Absatz 1 Buchstabe d muss er nicht ausrichten, wenn die zivildienstleistende
-Person ihre Privatunterkunft benützt.72
-3 Der Bund trägt die Kosten nach Absatz 1, die im Zusammenhang mit den Ausbil-
-
-dungskursen nach Artikel 36 anfallen.73
-4 Kann der Einsatzbetrieb die Leistungen nach Absatz 1 nicht erbringen, weil er
-
-zahlungsunfähig geworden ist, so richtet der Bund der zivildienstleistenden Person
-entsprechende Geldleistungen aus. Die Ansprüche der zivildienstleistenden Person
-gegenüber dem Einsatzbetrieb gehen auf den Bund über.74
-Art. 30
-
-Urlaub
-
-Der Einsatzbetrieb gewährt Urlaub. Der Bundesrat legt die Voraussetzungen für die
-Gewährung des Urlaubs und die Dauer fest und bestimmt die Fälle, in denen der
-Einsatzbetrieb mit der Vollzugsstelle Rücksprache nehmen muss.
-Art. 3175
-
-Arbeitszeugnis
-
-Die zivildienstleistende Person erhält nach dem Einsatz ein Arbeitszeugnis des
-Einsatzbetriebs. Dauert der Einsatz weniger als 54 Tage, so genügt eine Arbeitsbestätigung.
-
-72
-73
-74
-75
-
-16
-
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-
-824.0
-
-Zivildienstgesetz
-
-3. Abschnitt: Pflichten gegenüber Behörden und Einsatzbetrieb
-Art. 3276
-
-Melde- und Auskunftspflicht
-
-1 Der Bundesrat regelt Melde- und Auskunftspflicht der zivildienstpflichtigen und
-
-der aus dem Zivildienst ausgeschlossenen Personen.
-2 Anlässlich der Einführungstage und Ausbildungskurse und während ordentlichen
-
-Zivildienstleistungen können Befragungen zu wissenschaftlichen Zwecken durchgeführt werden.
-Art. 33
-
-Ärztliche Untersuchungen und vorbeugende medizinische
-Massnahmen
-
-1 Die zivildienstpflichtige Person unterzieht sich den zur Abklärung der Arbeits-
-
-fähigkeit oder einer gesundheitlichen Beeinträchtigung erforderlichen ärztlichen
-Untersuchungen.77
-2 Sofern es der Gesundheitszustand einer zivildienstpflichtigen Person gerechtfertigt
-erscheinen lässt, kann die Vollzugsstelle bereits vor dem Einsatz zu Lasten der Militärversicherung medizinische Untersuchungen zur Abklärung der Arbeitsfähigkeit
-und vorbeugende medizinische Massnahmen anordnen.
-
-Art. 34
-
-Schweigepflicht
+###### Art. 34 Schweigepflicht
 
 Die zivildienstleistende Person untersteht der betriebsüblichen Schweigepflicht.
-Art. 35
 
-Erwerbstätigkeit im Einsatzbetrieb
+###### Art. 35 Erwerbstätigkeit im Einsatzbetrieb
 
-Die zivildienstleistende Person darf während des Einsatzes keine Erwerbstätigkeit
-innerhalb des Einsatzbetriebes ausüben.
+Die zivildienstleistende Person darf während des Einsatzes keine Erwerbstätigkeit innerhalb des Einsatzbetriebes ausüben.
 
-4. Abschnitt: Ausbildung78
-Art. 3679
+## 4. Abschnitt: Ausbildung[^79]
 
-Ausbildungskurse
+###### Art. 36[^80] Ausbildungskurse
 
-1 Wer Zivildienst leistet, besucht die von der Vollzugsstelle vorgeschriebenen Aus-
+<sup>1</sup> Wer Zivildienst leistet, besucht die von der Vollzugsstelle vorgeschriebenen Ausbildungskurse.
 
-bildungskurse.
-2 Der Bundesrat legt fest:
+<sup>2</sup>
 
-a.
-76
-77
-78
-79
+Der Bundesrat legt fest:
 
-welche Ausbildungskurse die Vollzugsstelle anbietet;
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
+- a. welche Ausbildungskurse die Vollzugsstelle anbietet;
+- b. wann die Ausbildungskurse besucht werden müssen;
+- c. die Dauer der Ausbildungskurse;
+- d. wie viele Zivildiensttage im Verhältnis zur Anzahl Ausbildungskurstage geleistet werden müssen;
+- e. wer keinen Ausbildungskurs besuchen muss.
 
-17
+<sup>3</sup> Die Vollzugsstelle legt die Ausbildungsziele fest und überprüft, ob die Ziele erreicht wurden.
 
-824.0
+<sup>4</sup> Wer einen Ausbildungskurs vollständig besucht hat, erhält eine Kursbestätigung.
 
-Arbeitsleistung im öffentlichen Interesse
-
-b.
-
-wann die Ausbildungskurse besucht werden müssen;
-
-c.
-
-die Dauer der Ausbildungskurse;
-
-d.
-
-wie viele Zivildiensttage im Verhältnis zur Anzahl Ausbildungskurstage geleistet werden müssen;
-
-e.
-
-wer keinen Ausbildungskurs besuchen muss.
-
-3 Die Vollzugsstelle legt die Ausbildungsziele fest und überprüft, ob die Ziele er-
-
-reicht wurden.
-4 Wer einen Ausbildungskurs vollständig besucht hat, erhält eine Kursbestätigung.
-
-Art. 36a80
-
-Ausbildungszentrum
+###### Art. 36a[^81] Ausbildungszentrum
 
 Die Vollzugsstelle betreibt ein Ausbildungszentrum.
-Art. 37
 
-Kosten
+###### Art. 37 Kosten
 
-1 Der Bund trägt die Kosten für die Ausbildungskurse nach Artikel 36.81
-2 Er kann sich beteiligen:
+<sup>1</sup> Der Bund trägt die Kosten für die Ausbildungskurse nach Artikel 36.[^82]
 
-a.
+<sup>2</sup>
 
-an den Kosten der Erarbeitung von Konzepten;
+Er kann sich beteiligen:
 
-b.
+- a. an den Kosten der Erarbeitung von Konzepten;
+- b. an den Einführungskosten der Einsatzbetriebe, wenn die Einführung durch Dritte vermittelt werden muss und damit besondere Aufwendungen verbunden sind.
 
-an den Einführungskosten der Einsatzbetriebe, wenn die Einführung durch
-Dritte vermittelt werden muss und damit besondere Aufwendungen verbunden sind.
+## 5. Abschnitt: Geldwerte Leistungen des Bundes
 
-5. Abschnitt: Geldwerte Leistungen des Bundes
-Art. 3882
+###### Art. 38[^83] Erwerbsersatz
 
-Erwerbsersatz
+Wer Zivildienst leistet, hat Anspruch auf eine Entschädigung für den Erwerbsausfall nach dem Erwerbsersatzgesetz vom 25. September 1952[^84].
 
-Wer Zivildienst leistet, hat Anspruch auf eine Entschädigung für den Erwerbsausfall
-nach dem Erwerbsersatzgesetz vom 25. September 195283.
-Art. 39
-
-Transport- und Gepäckgutscheine
+###### Art. 39 Transport- und Gepäckgutscheine
 
 Die zivildienstleistende Person erhält für Reisen im Inland die notwendigen Transport- und Gepäckgutscheine. Der Bund trägt die Kosten.
 
-80
-81
-82
-83
+## 6. Abschnitt: Versicherung
 
-18
+###### Art. 40[^85]
 
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-SR 834.1
+Wer Zivildienst leistet, ist nach dem Bundesgesetz vom 19. Juni 1992[^86] über die Militärversicherung versichert; für Personenschäden richtet sich die Haftung des Bundes ausschliesslich nach diesem Gesetz.
 
-824.0
+## 7. Abschnitt:[^87] Kennzeichnung von zivildienstleistenden Personen, Einsatzbetrieben und Gruppeneinsätzen
 
-Zivildienstgesetz
+###### Art. 40a
 
-6. Abschnitt: Versicherung
-Art. 4084
-Wer Zivildienst leistet, ist nach dem Bundesgesetz vom 19. Juni 199285 über die
-Militärversicherung versichert; für Personenschäden richtet sich die Haftung des
-Bundes ausschliesslich nach diesem Gesetz.
+<sup>1</sup>
 
-7. Abschnitt:86
-Kennzeichnung von zivildienstleistenden Personen, Einsatzbetrieben
-und Gruppeneinsätzen
-Art. 40a
-1 Die Vollzugsstelle kann:
+Die Vollzugsstelle kann:
 
-a.
+- a. zivildienstpflichtigen Personen Ausrüstungsgegenstände zu ihrer Kennzeichnung als Zivildienstleistende abgeben;
+- b. Einsatzbetrieben Beschriftungstafeln zur Verfügung stellen;
+- c. Material für die Kennzeichnung von Gruppeneinsätzen bereitstellen.
 
-zivildienstpflichtigen Personen Ausrüstungsgegenstände zu ihrer Kennzeichnung als Zivildienstleistende abgeben;
+<sup>2</sup> Der Bundesrat regelt die mit der Kennzeichnung verbundenen Rechte und Pflichten der zivildienstpflichtigen Personen und der Einsatzbetriebe.
 
-b.
+# Fünftes Kapitel: Anerkennung als Einsatzbetrieb
 
-Einsatzbetrieben Beschriftungstafeln zur Verfügung stellen;
+###### Art. 41 Gesuch
 
-c.
+<sup>1</sup> Institutionen, welche zivildienstpflichtige Personen beschäftigen wollen, stellen bei der Vollzugsstelle ein schriftliches Gesuch um Anerkennung als Einsatzbetrieb. Der Bundesrat erlässt Vorschriften über den Inhalt des Gesuchs, dessen Beilagen sowie die Gesuchseinreichung auf dem Weg der elektronischen Datenübermittlung.[^88]
 
-Material für die Kennzeichnung von Gruppeneinsätzen bereitstellen.
+<sup>2</sup> Die Vollzugsstelle benötigt zur Beschäftigung zivildienstleistender Personen keine Anerkennung.
 
-2 Der Bundesrat regelt die mit der Kennzeichnung verbundenen Rechte und Pflich-
+###### Art. 42[^89] Anerkennungsentscheid
 
-ten der zivildienstpflichtigen Personen und der Einsatzbetriebe.
+<sup>1</sup> Über die Anerkennung als Einsatzbetrieb entscheidet die Vollzugsstelle.
 
-Fünftes Kapitel: Anerkennung als Einsatzbetrieb
-Art. 41
+<sup>2</sup> Die Vollzugsstelle heisst das Gesuch gut, wenn die gesuchstellende Institution die Anforderungen nach den Artikeln 2–6 erfüllt.[^90]
 
-Gesuch
+<sup>2bis</sup> Erfüllt die gesuchstellende Institution die Anforderungen nach Artikel 4 Absatz 1 nicht, so kann die Vollzugsstelle das Gesuch gutheissen, sofern die Pflichtenhefte für zivildienstleistende Personen ausschliesslich Aufgaben enthalten, die den Tätigkeitsbereichen nach Artikel 4 Absatz 1 entsprechen.[^91]
 
-1 Institutionen, welche zivildienstpflichtige Personen beschäftigen wollen, stellen bei
+<sup>2ter</sup> Die Vollzugsstelle lehnt das Gesuch ab, wenn die gesuchstellende Institution oder die vorgesehene Tätigkeit dem Wesen des Zivildienstes nicht gerecht wird.[^92]
 
-der Vollzugsstelle ein schriftliches Gesuch um Anerkennung als Einsatzbetrieb. Der
-Bundesrat erlässt Vorschriften über den Inhalt des Gesuchs, dessen Beilagen sowie
-die Gesuchseinreichung auf dem Weg der elektronischen Datenübermittlung.87
-2 Die Vollzugsstelle benötigt zur Beschäftigung zivildienstleistender Personen keine
+<sup>3</sup>
 
-Anerkennung.
+Sie kann das Gesuch ablehnen, wenn:
 
-84
-85
-86
-87
+- a. in einem Tätigkeitsbereich die Zahl der Einsatzmöglichkeiten bedeutend grösser ist als die Nachfrage nach entsprechenden Einsätzen;
+- b. die gesuchstellende Institution keine Einsätze in einem Tätigkeitsbereich anbietet, der Teil eines Schwerpunktprogramms ist.
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-SR 833.1
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+<sup>4</sup> Die Anerkennung kann mit Bedingungen und Auflagen verbunden und befristet werden.
 
-19
+###### Art. 43[^93] Anerkennungsverfahren
 
-824.0
+<sup>1</sup> Die Vollzugsstelle kann das Gesuch sachkundigen schweizerischen Amtsstellen und allenfalls weiteren spezialisierten Institutionen zur Begutachtung unterbreiten.
 
-Arbeitsleistung im öffentlichen Interesse
+<sup>2</sup> Das Verfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^94] über das Verwaltungsverfahren.
 
-Art. 4288
+<sup>3</sup> …[^95]
 
-Anerkennungsentscheid
+# Sechstes Kapitel: Stellung des Einsatzbetriebes
 
-1 Über die Anerkennung als Einsatzbetrieb entscheidet die Vollzugsstelle.
-2 Die Vollzugsstelle heisst das Gesuch gut, wenn die gesuchstellende Institution die
+## 1. Abschnitt: Verhältnis zu den Behörden
 
-Anforderungen nach den Artikeln 2–6 erfüllt.89
-2bis Erfüllt die gesuchstellende Institution die Anforderungen nach Artikel 4 Ab-
+###### Art. 44 Weisungen und Inspektionen
 
-satz 1 nicht, so kann die Vollzugsstelle das Gesuch gutheissen, sofern die Pflichtenhefte für zivildienstleistende Personen ausschliesslich Aufgaben enthalten, die den
-Tätigkeitsbereichen nach Artikel 4 Absatz 1 entsprechen.90
-2ter Die Vollzugsstelle lehnt das Gesuch ab, wenn die gesuchstellende Institution
+Der Einsatzbetrieb befolgt die Weisungen und Anordnungen der Vollzugsstelle und duldet Inspektionen am Arbeitsplatz der zivildienstleistenden Person und in der ihr zur Verfügung gestellten Unterkunft.
 
-oder die vorgesehene Tätigkeit dem Wesen des Zivildienstes nicht gerecht wird.91
-3 Sie kann das Gesuch ablehnen, wenn:
-
-a.
-
-in einem Tätigkeitsbereich die Zahl der Einsatzmöglichkeiten bedeutend
-grösser ist als die Nachfrage nach entsprechenden Einsätzen;
-
-b.
-
-die gesuchstellende Institution keine Einsätze in einem Tätigkeitsbereich anbietet, der Teil eines Schwerpunktprogramms ist.
-
-4 Die Anerkennung kann mit Bedingungen und Auflagen verbunden und befristet
-
-werden.
-Art. 4392
-
-Anerkennungsverfahren
-
-1 Die Vollzugsstelle kann das Gesuch sachkundigen schweizerischen Amtsstellen
-
-und allenfalls weiteren spezialisierten Institutionen zur Begutachtung unterbreiten.
-2 Das Verfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des Bundes-
-
-gesetzes vom 20. Dezember 196893 über das Verwaltungsverfahren.
-3 …94
-
-88
-89
-90
-91
-92
-93
-94
-
-20
-
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-SR 172.021
-Aufgehoben durch Anhang Ziff. II 4 des BG vom 20. März 2008 (Neuordnung der
-ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009
-(AS 2008 5941 5944; BBl 2007 6641).
-
-824.0
-
-Zivildienstgesetz
-
-Sechstes Kapitel: Stellung des Einsatzbetriebes
-1. Abschnitt: Verhältnis zu den Behörden
-Art. 44
-
-Weisungen und Inspektionen
-
-Der Einsatzbetrieb befolgt die Weisungen und Anordnungen der Vollzugsstelle und
-duldet Inspektionen am Arbeitsplatz der zivildienstleistenden Person und in der ihr
-zur Verfügung gestellten Unterkunft.
-Art. 45
-
-Auskunftspflicht
+###### Art. 45 Auskunftspflicht
 
 Der Einsatzbetrieb erteilt der Vollzugsstelle die erforderlichen Auskünfte, insbesondere:
-a.
 
-zur Führung der Kontrolle der geleisteten Diensttage;
+- a. zur Führung der Kontrolle der geleisteten Diensttage;
+- b. im Zusammenhang mit Straf- und Disziplinarverfahren sowie Haftpflichtfällen;
+- c. zur Auswertung der Einsätze und zu statistischen Zwecken.
 
-b.
+###### Art. 46 Abgaben des Einsatzbetriebes
 
-im Zusammenhang mit Straf- und Disziplinarverfahren sowie Haftpflichtfällen;
+<sup>1</sup> Die Vollzugsstelle erhebt vom Einsatzbetrieb für jeden anrechenbaren Tag der ihm zugewiesenen zivildienstleistenden Person eine Abgabe als Ausgleich für die erhaltene Arbeitskraft. Der Bundesrat setzt die Höhe der Abgabe fest und regelt die Bemessungsgrundlagen.
 
-c.
+<sup>1bis</sup> Von Institutionen des Bundes wird keine Abgabe erhoben.[^96]
 
-zur Auswertung der Einsätze und zu statistischen Zwecken.
+<sup>2</sup> Der Bundesrat kann den Vollzug von Absatz 1 aussetzen, wenn die Wirtschaftslage oder die Nachfrage nach zivildienstleistenden Personen eine Erhebung der Abgabe nicht gestatten.
 
-Art. 46
+<sup>3</sup>
 
-Abgaben des Einsatzbetriebes
+Die Vollzugsstelle kann von der Erhebung der Abgabe absehen:
 
-1 Die Vollzugsstelle erhebt vom Einsatzbetrieb für jeden anrechenbaren Tag der ihm
+- a. bei Einsatzbetrieben, an deren Mitwirkung im Vollzug ein besonderes Interesse besteht und die sonst nicht in der Lage wären, zivildienstleistende Personen zu beschäftigen;
+- b. wenn ein Einsatzbetrieb eine zivildienstleistende Person beschäftigt, die im Einsatz speziell betreut oder geführt werden muss;
+- c. bei Einsätzen, für die der Einsatzbetrieb Finanzhilfe nach Artikel 47 erhält;
+- d. bei Einsätzen im Tätigkeitsbereich nach Artikel 4 Absatz 1 Buchstabe h;
+- e. bei Probeeinsätzen.[^97]
 
-zugewiesenen zivildienstleistenden Person eine Abgabe als Ausgleich für die erhaltene Arbeitskraft. Der Bundesrat setzt die Höhe der Abgabe fest und regelt die
-Bemessungsgrundlagen.
-1bis Von Institutionen des Bundes wird keine Abgabe erhoben.95
-2 Der Bundesrat kann den Vollzug von Absatz 1 aussetzen, wenn die Wirtschaftslage
-oder die Nachfrage nach zivildienstleistenden Personen eine Erhebung der Abgabe
-nicht gestatten.
-3 Die Vollzugsstelle kann von der Erhebung der Abgabe absehen:
+<sup>4</sup> Artikel 6 bleibt vorbehalten.
 
-a.
+###### Art. 47 Finanzhilfe zugunsten des Einsatzbetriebes
 
-bei Einsatzbetrieben, an deren Mitwirkung im Vollzug ein besonderes Interesse besteht und die sonst nicht in der Lage wären, zivildienstleistende Personen zu beschäftigen;
+<sup>1</sup> Der Bund kann im Rahmen der bewilligten Kredite ausnahmsweise Projekte finanziell unterstützen, die der Kulturgütererhaltung, dem Umwelt‑ und Naturschutz, der Landschaftspflege oder dem Wald dienen.[^98]
 
-b.
+<sup>2</sup> Der Bundesrat regelt die weiteren Voraussetzungen für die Gewährung seiner finanziellen Unterstützung und die anrechenbaren Projektkosten.
 
-wenn ein Einsatzbetrieb eine zivildienstleistende Person beschäftigt, die im
-Einsatz speziell betreut oder geführt werden muss;
+## 2. Abschnitt: Verhältnis zu den zivildienstleistenden Personen
 
-c.
+###### Art. 48[^99] Pflichten des Einsatzbetriebes
 
-bei Einsätzen, für die der Einsatzbetrieb Finanzhilfe nach Artikel 47 erhält;
+<sup>1</sup> Der Einsatzbetrieb sorgt für eine sinnvolle Ausgestaltung des Zivildienstes.
 
-d.
+<sup>2</sup> Er führt die zivildienstleistende Person in ihre Aufgaben nach dem Pflichtenheft ein.
 
-bei Einsätzen im Tätigkeitsbereich nach Artikel 4 Absatz 1 Buchstabe h;
+<sup>3</sup> Er darf sie nicht für Arbeiten einsetzen, für die ihr die notwendigen Kenntnisse und Fähigkeiten fehlen.
 
-e.
+<sup>4</sup> Er achtet die Persönlichkeit der zivildienstleistenden Person. Er darf von ihr kein unrechtmässiges Verhalten verlangen.
 
-bei Probeeinsätzen.96
+<sup>5</sup> Er behandelt die zivildienstleistende Person insbesondere bezüglich Arbeitssicherheit und Gesundheitsschutz gleich wie Arbeitnehmerinnen und Arbeitnehmer, die dieselben oder vergleichbare Arbeiten ausführen.
 
-4 Artikel 6 bleibt vorbehalten.
+###### Art. 49 Weisungsrecht
 
-95
-96
+<sup>1</sup> Der Einsatzbetrieb hat gegenüber der zivildienstleistenden Person ein Weisungsrecht.
 
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
+<sup>2</sup>
 
-21
+Er kann die Ausübung des Weisungsrechts seinen Hilfspersonen übertragen. Er kann sie ferner Dritten übertragen, welche:
 
-824.0
+- a. die zivildienstleistende Person einführen;
+- b. er im Rahmen seiner Zweckbestimmung unterstützt und denen er die bei ihm Zivildienst leistenden Personen zur Verfügung stellt.
 
-Arbeitsleistung im öffentlichen Interesse
+###### Art. 50[^100] Übertragung von Rechten und Pflichten
 
-Art. 47
+<sup>1</sup>
 
-Finanzhilfe zugunsten des Einsatzbetriebes
+Der Einsatzbetrieb kann mit Zustimmung der Vollzugsstelle seine Rechte und Pflichten auf andere Institutionen übertragen, welche die Anforderungen nach den Artikeln 2–6 erfüllen und:
 
-1 Der Bund kann im Rahmen der bewilligten Kredite ausnahmsweise Projekte finan-
+- a. durch ihn im Rahmen seiner Zweckbestimmung unterstützt werden; oder
+- b. ihm unterstellt sind.
 
-ziell unterstützen, die der Kulturgütererhaltung, dem Umwelt- und Naturschutz, der
-Landschaftspflege oder dem Wald dienen.97
-2 Der
+<sup>2</sup> Er darf den begünstigten Institutionen höchstens die effektiven Kosten seiner Vermittlungstätigkeit belasten.
 
-Bundesrat regelt die weiteren Voraussetzungen für die Gewährung seiner
-finanziellen Unterstützung und die anrechenbaren Projektkosten.
+<sup>3</sup> Der Verleih von zivildienstleistenden Personen ist ausgeschlossen.
 
-2. Abschnitt: Verhältnis zu den zivildienstleistenden Personen
-Art. 4898
+###### Art. 51 Einarbeitung
 
-Pflichten des Einsatzbetriebes
+Der Einsatzbetrieb arbeitet die zivildienstleistende Person ein, informiert sie über ihre Aufgaben und Pflichten und leitet sie zu einer effizienten Aufgabenerfüllung an.
 
-1 Der Einsatzbetrieb sorgt für eine sinnvolle Ausgestaltung des Zivildienstes.
-2 Er führt die zivildienstleistende Person in ihre Aufgaben nach dem Pflichtenheft
+# Siebentes Kapitel: Haftung für Schäden
 
-ein.
-3 Er darf sie nicht für Arbeiten einsetzen, für die ihr die notwendigen Kenntnisse und
+###### Art. 52 Schädigung des Einsatzbetriebes
 
-Fähigkeiten fehlen.
-4 Er achtet die Persönlichkeit der zivildienstleistenden Person. Er darf von ihr kein
+Der Bund haftet für den Schaden, den die zivildienstleistende Person in Erfüllung ihrer Zivildienstpflicht dem Einsatzbetrieb zufügt, sofern dieser in sinngemässer Anwendung von Artikel 321*e*des Obligationenrechts[^101] einen Schadenersatz beanspruchen kann.
 
-unrechtmässiges Verhalten verlangen.
-5 Er behandelt die zivildienstleistende Person insbesondere bezüglich Arbeitssicher-
+###### Art. 53 Schädigung von Dritten und Rückgriff des Einsatzbetriebes
 
-heit und Gesundheitsschutz gleich wie Arbeitnehmerinnen und Arbeitnehmer, die
-dieselben oder vergleichbare Arbeiten ausführen.
-Art. 49
+<sup>1</sup> Für den Schaden, den eine zivildienstleistende Person in Erfüllung ihrer Zivildienstpflicht Dritten zufügt, haftet der Einsatzbetrieb wie für das Verhalten seiner Arbeitnehmerinnen und Arbeitnehmer.
 
-Weisungsrecht
+<sup>2</sup>
 
-1 Der Einsatzbetrieb hat gegenüber der zivildienstleistenden Person ein Weisungs-
+Der Bund ist nach den Haftungsbestimmungen ersatzpflichtig, die auf Arbeitnehmerinnen und Arbeitnehmer des Einsatzbetriebes anwendbar sind:
 
-recht.
-2 Er kann die Ausübung des Weisungsrechts seinen Hilfspersonen übertragen. Er
+- a. wenn der Einsatzbetrieb eine öffentlich-rechtliche juristische Person ist und deren Haftungsbestimmungen keinen direkten Anspruch gegen sie vorsehen;
+- b.[^102] …
 
-kann sie ferner Dritten übertragen, welche:
-a.
+<sup>3</sup> Hat der Einsatzbetrieb Ersatz geleistet, so kann er auf den Bund Rückgriff nehmen, soweit er in sinngemässer Anwendung von Artikel 321*e*des Obligationenrechts[^103] von der zivildienstleistenden Person Schadenersatz beanspruchen könnte.
 
-die zivildienstleistende Person einführen;
+###### Art. 54 Schädigung der zivildienstleistenden Person
 
-b.
+<sup>1</sup> Der Einsatzbetrieb haftet der zivildienstleistenden Person für den Schaden, den er ihr zufügt, in gleicher Weise wie seinen Arbeitnehmerinnen und Arbeitnehmern.
 
-er im Rahmen seiner Zweckbestimmung unterstützt und denen er die bei ihm
-Zivildienst leistenden Personen zur Verfügung stellt.
+<sup>2</sup> Wenn ihr aufgrund eines Schadenereignisses Ansprüche gegen die Militärversicherung zustehen, hat sie keine Ansprüche gegen den Einsatzbetrieb und dessen Arbeitnehmerinnen und Arbeitnehmer.
 
-Art. 5099
+<sup>3</sup> Die Militärversicherung kann nur dann auf den Einsatzbetrieb sowie dessen Arbeitnehmerinnen und Arbeitnehmer nach dem Bundesgesetz vom 19. Juni 1992[^104] über die Militärversicherung Rückgriff nehmen, wenn die belangte Person den Schaden vorsätzlich oder grobfahrlässig verursacht hat.
 
-Übertragung von Rechten und Pflichten
+###### Art. 55 Haftung der zivildienstleistenden Person
 
-1 Der Einsatzbetrieb kann mit Zustimmung der Vollzugsstelle seine Rechte und
+<sup>1</sup> Die zivildienstleistende Person kann für den Schaden, den sie in Erfüllung ihrer Zivildienstpflicht verursacht hat, von den Geschädigten nicht direkt belangt werden.
 
-Pflichten auf andere Institutionen übertragen, welche die Anforderungen nach den
-Artikeln 2–6 erfüllen und:
-97
-98
-99
+<sup>2</sup> Hat der Bund Ersatz geleistet, so steht ihm der Rückgriff auf die zivildienstleistende Person zu, sofern sie den Schaden vorsätzlich oder grobfahrlässig verursacht hat.
 
-22
+<sup>3</sup> Ist der Bund Geschädigter, so steht ihm ein Anspruch gegen die zivildienstleistende Person zu, sofern sie den Schaden vorsätzlich oder grobfahrlässig verursacht hat.
 
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
+###### Art. 56 Verlust oder Beschädigung von Gegenständen der <br>zivildienstleistenden Person
 
-824.0
+<sup>1</sup> Die zivildienstleistende Person muss für Verlust und Beschädigung ihrer privaten Gegenstände selbst aufkommen.
 
-Zivildienstgesetz
+<sup>2</sup>
 
-a.
+Der Bund richtet ihr eine angemessene Entschädigung aus. Er berücksichtigt dabei insbesondere, ob:
 
-durch ihn im Rahmen seiner Zweckbestimmung unterstützt werden; oder
+- a. der Schaden unmittelbar im Zusammenhang mit der Erfüllung der Zivildienstpflicht verursacht wurde;
+- b. die zivildienstleistende Person ein Selbstverschulden trifft;
+- c. die zivildienstleistende Person zur Erfüllung der Zivildienstpflicht auf die Mitnahme oder Verwendung privater Gegenstände angewiesen war;
+- d. die zivildienstleistende Person für den Schaden bereits auf eine andere Weise entschädigt wird oder wurde.
 
-b.
+###### Art. 57 Haftungsgrundsätze
 
-ihm unterstellt sind.
+<sup>1</sup> Die Artikel 42, 43 Absatz 1, 44 Absatz 1, 45–47, 49, 50 Absatz 1 sowie 51–53 des Obligationenrechts[^105] finden sinngemäss Anwendung.
 
-2 Er
+<sup>2</sup> Bei der Haftung der zivildienstleistenden Person werden ihre persönlichen Verhältnisse sowie ihr bisheriges Verhalten während des Zivildienstes und die besonderen Umstände des Einsatzes angemessen berücksichtigt.
 
-darf den begünstigten Institutionen höchstens die effektiven Kosten seiner
-Vermittlungstätigkeit belasten.
+###### Art. 58 Verjährung, Allgemeines
 
-3 Der Verleih von zivildienstleistenden Personen ist ausgeschlossen.
+<sup>1</sup> Über Begehren auf Schadenersatz oder Genugtuung sowie über Rückgriffsansprüche entscheidet die zuständige Behörde erstinstanzlich mittels Verfügung.
 
-Art. 51
+<sup>2</sup> Zuständig für den Erlass von Verfügungen im Sinne von Absatz 1 sind die Generaldirektionen und die Kreisdirektionen der PTT-Betriebe[^106] und der Schweizerischen Bundesbahnen sowie der ETH-Rat, soweit sie Einsatzbetriebe sind, in den übrigen Fällen das Eidgenössische Finanzdepartement.
 
-Einarbeitung
+<sup>3</sup> …[^107]
 
-Der Einsatzbetrieb arbeitet die zivildienstleistende Person ein, informiert sie über
-ihre Aufgaben und Pflichten und leitet sie zu einer effizienten Aufgabenerfüllung an.
+###### Art. 59[^108] Verjährung, Allgemeines
 
-Siebentes Kapitel: Haftung für Schäden
-Art. 52
+<sup>1</sup> Schadenersatz- und Genugtuungsansprüche gegen den Bund verjähren nach den Bestimmungen des Obligationenrechts[^109] über die unerlaubten Handlungen.
 
-Schädigung des Einsatzbetriebes
+<sup>2</sup> Schadenersatzansprüche des Bundes verjähren innerhalb von drei Jahren, nachdem der Bund vom Schaden und von der ersatzpflichtigen Person Kenntnis erhalten hat, jedenfalls aber mit Ablauf von zehn Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
 
-Der Bund haftet für den Schaden, den die zivildienstleistende Person in Erfüllung
-ihrer Zivildienstpflicht dem Einsatzbetrieb zufügt, sofern dieser in sinngemässer
-Anwendung von Artikel 321e des Obligationenrechts100 einen Schadenersatz beanspruchen kann.
-Art. 53
+<sup>3</sup> Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch des Bundes auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.
 
-Schädigung von Dritten und Rückgriff des Einsatzbetriebes
+###### Art. 60 Verjährung von Rückgriffsansprüchen
 
-1 Für den Schaden, den eine zivildienstleistende Person in Erfüllung ihrer Zivil-
+<sup>1</sup> Für die Verjährung des Rückgriffsanspruches des Einsatzbetriebs gegen den Bund gelten die Haftungsbestimmungen, denen der Einsatzbetrieb untersteht.
 
-dienstpflicht Dritten zufügt, haftet der Einsatzbetrieb wie für das Verhalten seiner
-Arbeitnehmerinnen und Arbeitnehmer.
-2 Der Bund ist nach den Haftungsbestimmungen ersatzpflichtig, die auf Arbeitneh-
+<sup>2</sup> Der Rückgriffanspruch des Bundes gegenüber einer zivildienstleistenden Person verjährt innert drei Jahren seit der Anerkennung oder der rechtskräftigen Feststellung der Schadenersatzpflicht des Bundes, jedenfalls aber mit Ablauf von zehn Jahren, bei Tötung eines Menschen oder bei Körperverletzung mit Ablauf von zwanzig Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.[^110]
 
-merinnen und Arbeitnehmer des Einsatzbetriebes anwendbar sind:
-a.
+###### Art. 61 Unterbrechung und Geltendmachung der Verjährung
 
-wenn der Einsatzbetrieb eine öffentlich-rechtliche juristische Person ist und
-deren Haftungsbestimmungen keinen direkten Anspruch gegen sie vorsehen;
+<sup>1</sup> Für die Unterbrechung und Geltendmachung der Verjährung gelten die Artikel 135–138 und 142 des Obligationenrechts[^111] sinngemäss.
 
-b.101 …
-3 Hat der Einsatzbetrieb Ersatz geleistet, so kann er auf den Bund Rückgriff nehmen,
+<sup>2</sup> Als Klage gilt auch die schriftliche Geltendmachung des Schadenersatzanspruches bei den Generaldirektionen und den Kreisdirektionen der PTT-Betriebe[^112] und der Schweizerischen Bundesbahnen sowie beim ETH-Rat, soweit sie Einsatzbetriebe sind, und beim Eidgenössischen Finanzdepartement.
 
-soweit er in sinngemässer Anwendung von Artikel 321e des Obligationenrechts102
-von der zivildienstleistenden Person Schadenersatz beanspruchen könnte.
-Art. 54
+# Achtes Kapitel: Rechtsschutz
 
-Schädigung der zivildienstleistenden Person
+###### Art. 62 Unterredung mit dem Einsatzbetrieb; Anzeige
 
-1 Der Einsatzbetrieb haftet der zivildienstleistenden Person für den Schaden, den er
+<sup>1</sup> Ist die zivildienstleistende Person der Ansicht, der Einsatzbetrieb habe ihr Unrecht zugefügt, so kann sie beim Einsatzbetrieb eine Unterredung im Beisein einer Vertretung der Vollzugsstelle verlangen.
 
-ihr zufügt, in gleicher Weise wie seinen Arbeitnehmerinnen und Arbeitnehmern.
+<sup>2</sup> Kommt keine Einigung zustande, so kann die zivildienstleistende Person bei der Vollzugsstelle eine Anzeige gegen den Einsatzbetrieb einreichen. Die Vollzugsstelle hört die Beteiligten unverzüglich an und ergreift die erforderlichen Massnahmen.[^113]
 
-100
-101
+###### Art. 63[^114] Beschwerde an das Bundesverwaltungsgericht
 
-SR 220
-Aufgehoben durch Anhang Ziff. 6 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-102 SR 220
+<sup>1</sup> Gegen erstinstanzliche Verfügungen kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
-23
+<sup>2</sup> Die örtlich zuständigen kantonalen Arbeitsmarktbehörden sind beschwerdeberechtigt gegen Anerkennungsentscheide nach Artikel 42, wenn sie eine Verletzung von Artikel 6 geltend machen.
 
-824.0
+<sup>3</sup> Die Vollzugsstelle ist beschwerdeberechtigt gegen Verfügungen von nach Artikel 79 Absatz 2 beauftragten Dritten.
 
-Arbeitsleistung im öffentlichen Interesse
+###### Art. 64[^115]
 
-2 Wenn ihr aufgrund eines Schadenereignisses Ansprüche gegen die Militärversiche-
+###### Art. 65[^116] Verfahren vor dem Bundesverwaltungsgericht
 
-rung zustehen, hat sie keine Ansprüche gegen den Einsatzbetrieb und dessen Arbeitnehmerinnen und Arbeitnehmer.
-3 Die Militärversicherung kann nur dann auf den Einsatzbetrieb sowie dessen Ar-
+<sup>1</sup> Das Verfahren vor dem Bundesverwaltungsgericht ist kostenlos, sofern es sich nicht um eine mutwillige Beschwerdeführung handelt. Es werden keine Parteientschädigungen ausgerichtet.
 
-beitnehmerinnen und Arbeitnehmer nach dem Bundesgesetz vom 19. Juni 1992103
-über die Militärversicherung Rückgriff nehmen, wenn die belangte Person den
-Schaden vorsätzlich oder grobfahrlässig verursacht hat.
-Art. 55
+<sup>2</sup> Keine aufschiebende Wirkung haben Beschwerden gegen Verfügungen, mit denen zivildienstpflichtige Personen zu Einsätzen zwecks Bewältigung von Katastrophen und Notlagen aufgeboten oder umgeteilt werden (Art. 7*a* und 23).
 
-Haftung der zivildienstleistenden Person
+<sup>3</sup> Die Vollzugsstelle kann Beschwerden gegen Aufgebote zu Einsätzen im Rahmen von Schwerpunktprogrammen die aufschiebende Wirkung entziehen.
 
-1 Die zivildienstleistende Person kann für den Schaden, den sie in Erfüllung ihrer
+<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-Zivildienstpflicht verursacht hat, von den Geschädigten nicht direkt belangt werden.
-2 Hat der Bund Ersatz geleistet, so steht ihm der Rückgriff auf die zivildienstleis-
+###### Art. 66 Beschwerdefristen
 
-tende Person zu, sofern sie den Schaden vorsätzlich oder grobfahrlässig verursacht
-hat.
-3 Ist der Bund Geschädigter, so steht ihm ein Anspruch gegen die zivildienstleisten-
+Die Frist zur Beschwerde an das Bundesverwaltungsgericht beträgt:[^117]
 
-de Person zu, sofern sie den Schaden vorsätzlich oder grobfahrlässig verursacht hat.
-Art. 56
+- a.[^118] zehn Tage für Beschwerden gegen Disziplinarmassnahmen, Aufgebote sowie Abbrüche und Verlängerungen von Einsätzen;
+- b. 30 Tage in den übrigen Fällen.
 
-Verlust oder Beschädigung von Gegenständen der
-zivildienstleistenden Person
+# Neuntes Kapitel: Disziplinarverfahren und Strafbestimmungen
 
-1 Die zivildienstleistende Person muss für Verlust und Beschädigung ihrer privaten
+## 1. Abschnitt: Disziplinarverfahren
 
-Gegenstände selbst aufkommen.
-2 Der Bund richtet ihr eine angemessene Entschädigung aus. Er berücksichtigt dabei
+###### Art. 67 Disziplinarfehler
 
-insbesondere, ob:
-a.
+<sup>1</sup> Verletzt die zivildienstpflichtige Person vorsätzlich oder fahrlässig Pflichten, die ihr das Gesetz oder darauf gestützte Verordnungen auferlegen, so kann die Vollzugsstelle eine Disziplinarmassnahme verfügen; vorbehalten bleiben die Strafbestimmungen der Artikel 72–78.
 
-der Schaden unmittelbar im Zusammenhang mit der Erfüllung der Zivildienstpflicht verursacht wurde;
+<sup>2</sup> Die Massnahme kann unterbleiben, wenn Belehrung und Ermahnung durch den Einsatzbetrieb ausreichen.
 
-b.
-
-die zivildienstleistende Person ein Selbstverschulden trifft;
-
-c.
-
-die zivildienstleistende Person zur Erfüllung der Zivildienstpflicht auf die
-Mitnahme oder Verwendung privater Gegenstände angewiesen war;
-
-d.
-
-die zivildienstleistende Person für den Schaden bereits auf eine andere Weise entschädigt wird oder wurde.
-
-Art. 57
-
-Haftungsgrundsätze
-
-1 Die Artikel 42, 43 Absatz 1, 44 Absatz 1, 45–47, 49, 50 Absatz 1 sowie 51–53 des
-
-Obligationenrechts104 finden sinngemäss Anwendung.
-2 Bei der Haftung der zivildienstleistenden Person werden ihre persönlichen Ver-
-
-hältnisse sowie ihr bisheriges Verhalten während des Zivildienstes und die besonderen Umstände des Einsatzes angemessen berücksichtigt.
-
-103
-104
-
-24
-
-SR 833.1
-SR 220
-
-824.0
-
-Zivildienstgesetz
-
-Art. 58
-
-Verfahren
-
-1 Über Begehren auf Schadenersatz oder Genugtuung sowie über Rückgriffsansprü-
-
-che entscheidet die zuständige Behörde erstinstanzlich mittels Verfügung.
-2 Zuständig für den Erlass von Verfügungen im Sinne von Absatz 1 sind die Gene-
-
-raldirektionen und die Kreisdirektionen der PTT-Betriebe105 und der Schweizerischen Bundesbahnen sowie der ETH-Rat, soweit sie Einsatzbetriebe sind, in den
-übrigen Fällen das Eidgenössische Finanzdepartement.
-3 …106
-
-Art. 59
-
-Verjährung, Allgemeines
-
-1 Schadenersatz- und Genugtuungsansprüche gegen den Bund sowie Schadenersatz-
-
-ansprüche des Bundes verjähren innerhalb eines Jahres, nachdem die geschädigte
-Person vom Schaden und der Person des Haftpflichtigen Kenntnis erhalten hat, auf
-alle Fälle in fünf Jahren seit dem Tag der schädigenden Handlung.
-2 Werden die Ansprüche aus einem strafbaren Verhalten hergeleitet, für welches das
-
-Strafrecht eine längere Verjährung vorsieht, so gilt diese Frist.
-Art. 60
-
-Verjährung von Rückgriffsansprüchen
-
-1 Für die Verjährung des Rückgriffsanspruches des Einsatzbetriebs gegen den Bund
-
-gelten die Haftungsbestimmungen, denen der Einsatzbetrieb untersteht.
-2 Der Rückgriffsanspruch des Bundes gegenüber einer zivildienstleistenden Person
-
-verjährt innerhalb eines Jahres nach der Anerkennung oder gerichtlichen Feststellung der Schadenersatzpflicht des Bundes.
-Art. 61
-
-Unterbrechung und Geltendmachung der Verjährung
-
-1 Für
-
-die Unterbrechung und Geltendmachung der Verjährung gelten die Artikel 135–138 und 142 des Obligationenrechts107 sinngemäss.
-
-2 Als Klage gilt auch die schriftliche Geltendmachung des Schadenersatzanspruches
-
-bei den Generaldirektionen und den Kreisdirektionen der PTT-Betriebe108 und der
-Schweizerischen Bundesbahnen sowie beim ETH-Rat, soweit sie Einsatzbetriebe
-sind, und beim Eidgenössischen Finanzdepartement.
-
-105
-106
-
-Heute: die Schweizerische Post.
-Aufgehoben durch Anhang Ziff. 105 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-107 SR 220
-108 Heute: die Schweizerische Post.
-
-25
-
-824.0
-
-Arbeitsleistung im öffentlichen Interesse
-
-Achtes Kapitel: Rechtsschutz
-Art. 62
-
-Unterredung mit dem Einsatzbetrieb; Anzeige
-
-1 Ist die zivildienstleistende Person der Ansicht, der Einsatzbetrieb habe ihr Unrecht
-
-zugefügt, so kann sie beim Einsatzbetrieb eine Unterredung im Beisein einer Vertretung der Vollzugsstelle verlangen.
-2 Kommt keine Einigung zustande, so kann die zivildienstleistende Person bei der
-
-Vollzugsstelle eine Anzeige gegen den Einsatzbetrieb einreichen. Die Vollzugsstelle
-hört die Beteiligten unverzüglich an und ergreift die erforderlichen Massnahmen.109
-Art. 63110
-
-Beschwerde an das Bundesverwaltungsgericht
-
-1 Gegen
-
-erstinstanzliche Verfügungen kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
-
-2 Die örtlich zuständigen kantonalen Arbeitsmarktbehörden sind beschwerdeberech-
-
-tigt gegen Anerkennungsentscheide nach Artikel 42, wenn sie eine Verletzung von
-Artikel 6 geltend machen.
-3 Die Vollzugsstelle ist beschwerdeberechtigt gegen Verfügungen von nach Artikel 79 Absatz 2 beauftragten Dritten.
-Art. 64111
-Art. 65112
-
-Verfahren vor dem Bundesverwaltungsgericht
-
-1 Das Verfahren vor dem Bundesverwaltungsgericht ist kostenlos, sofern es sich
-
-nicht um eine mutwillige Beschwerdeführung handelt. Es werden keine Parteientschädigungen ausgerichtet.
-2 Keine aufschiebende Wirkung haben Beschwerden gegen Verfügungen, mit denen
-
-zivildienstpflichtige Personen zu Einsätzen zwecks Bewältigung von Katastrophen
-und Notlagen aufgeboten oder umgeteilt werden (Art. 7a und 23).
-3 Die Vollzugsstelle kann Beschwerden gegen Aufgebote zu Einsätzen im Rahmen
-
-von Schwerpunktprogrammen die aufschiebende Wirkung entziehen.
-4 Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen
-
-über die Bundesrechtspflege.
-
-109
-
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
-110 Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-111 Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-112 Fassung gemäss Ziff. I 13 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-
-26
-
-824.0
-
-Zivildienstgesetz
-
-Art. 66
-
-Beschwerdefristen
-
-Die Frist zur Beschwerde an das Bundesverwaltungsgericht beträgt:113
-a.114 zehn Tage für Beschwerden gegen Disziplinarmassnahmen, Aufgebote sowie Abbrüche und Verlängerungen von Einsätzen;
-b.
-
-30 Tage in den übrigen Fällen.
-
-Neuntes Kapitel: Disziplinarverfahren und Strafbestimmungen
-1. Abschnitt: Disziplinarverfahren
-Art. 67
-
-Disziplinarfehler
-
-1 Verletzt die zivildienstpflichtige Person vorsätzlich oder fahrlässig Pflichten, die
-
-ihr das Gesetz oder darauf gestützte Verordnungen auferlegen, so kann die Vollzugsstelle eine Disziplinarmassnahme verfügen; vorbehalten bleiben die Strafbestimmungen der Artikel 72–78.
-2 Die Massnahme kann unterbleiben, wenn Belehrung und Ermahnung durch den
-
-Einsatzbetrieb ausreichen.
-Art. 68
-
-Disziplinarmassnahmen
+###### Art. 68 Disziplinarmassnahmen
 
 Die Vollzugsstelle kann die folgenden Disziplinarmassnahmen verfügen:
-a.
 
-schriftlichen Verweis;
+- a. schriftlichen Verweis;
+- b. Busse bis zu 2000 Franken.
 
-b.
+###### Art. 69 Bemessung
 
-Busse bis zu 2000 Franken.
+Die Vollzugsstelle bestimmt die Disziplinarmassnahme nach dem Verschulden; sie berücksichtigt Beweggründe, Vorleben, persönliche Verhältnisse und die bisherige Führung im Zivildienst.
 
-Art. 69
+###### Art. 70 Verjährung
 
-Bemessung
+<sup>1</sup> Die Verfolgung eines Disziplinarfehlers und die Vollstreckung einer Disziplinarmassnahme verjähren nach zwölf Monaten.
 
-Die Vollzugsstelle bestimmt die Disziplinarmassnahme nach dem Verschulden; sie
-berücksichtigt Beweggründe, Vorleben, persönliche Verhältnisse und die bisherige
-Führung im Zivildienst.
-Art. 70
+<sup>2</sup> Die Unterbrechung der Verjährung ist ausgeschlossen.
 
-Verjährung
+<sup>3</sup> Die Verfolgungsverjährung ruht während eines gerichtlichen Verfahrens.
 
-1 Die Verfolgung eines Disziplinarfehlers und die Vollstreckung einer Disziplinar-
+###### Art. 71 Verfahren
 
-massnahme verjähren nach zwölf Monaten.
-2 Die Unterbrechung der Verjährung ist ausgeschlossen.
-3 Die Verfolgungsverjährung ruht während eines gerichtlichen Verfahrens.
+<sup>1</sup> Die Vollzugsstelle leitet ein Disziplinarverfahren von Amtes wegen ein oder wenn der Einsatzbetrieb eine Pflichtverletzung anzeigt. Sie teilt dies der betroffenen zivildienstpflichtigen Person schriftlich mit. Sie kann eine sofortige Unterbrechung des Einsatzes anordnen, wenn die Interessen des Einsatzbetriebes oder der Untersuchung dies verlangen.
 
-113
+<sup>2</sup> Sie führt das Verfahren innerhalb von 60 Tagen durch und erledigt es mit einer Verfügung.[^119]
 
-Fassung gemäss Anhang Ziff. 105 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-114 Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
+## 2. Abschnitt: Strafbestimmungen
 
-27
+###### Art. 72 Zivildienstverweigerung
 
-824.0
-Art. 71
+<sup>1</sup> Wer in der Absicht, den Zivildienst zu verweigern, eine Zivildienstleistung, zu der er aufgeboten ist, nicht antritt, seinen Einsatzbetrieb ohne Erlaubnis verlässt oder nach einer rechtmässigen Abwesenheit nicht zu ihm zurückkehrt, wird mit Freiheitsstrafe bis zu 18 Monaten oder Geldstrafe bestraft.[^120]
 
-Arbeitsleistung im öffentlichen Interesse
+<sup>2</sup> Wer eine ausserordentliche Zivildienstleistung verweigert, wird mit Freiheitsstrafe oder Geldstrafe bestraft.[^121]
 
-Verfahren
+<sup>3</sup> …[^122]
 
-1 Die Vollzugsstelle leitet ein Disziplinarverfahren von Amtes wegen ein oder wenn
+<sup>4</sup> Die fehlbare Person bleibt unter Vorbehalt von Artikel 75 straflos, wenn sie wegen Arbeitsunfähigkeit vorzeitig aus dem Zivildienst entlassen wird und die Arbeitsunfähigkeit bereits im Zeitpunkt der Tat bestanden hat.
 
-der Einsatzbetrieb eine Pflichtverletzung anzeigt. Sie teilt dies der betroffenen zivildienstpflichtigen Person schriftlich mit. Sie kann eine sofortige Unterbrechung des
-Einsatzes anordnen, wenn die Interessen des Einsatzbetriebes oder der Untersuchung
-dies verlangen.
-2 Sie führt das Verfahren innerhalb von 60 Tagen durch und erledigt es mit einer
+###### Art. 73 Zivildienstversäumnis
 
-Verfügung.115
+<sup>1</sup> Wer ohne die Absicht, den Zivildienst zu verweigern, eine Zivildienstleistung, zu der er aufgeboten ist, nicht antritt, seinen Einsatzbetrieb ohne Erlaubnis verlässt oder nach einer rechtmässigen Abwesenheit nicht zu ihm zurückkehrt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.<sup>[^123]</sup>
 
-2. Abschnitt: Strafbestimmungen
-Art. 72
+<sup>2</sup> Wer eine ausserordentliche Zivildienstleistung versäumt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.<sup>[^124]</sup>
 
-Zivildienstverweigerung
+<sup>3</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-1 Wer in der Absicht, den Zivildienst zu verweigern, eine Zivildienstleistung, zu der
+<sup>4</sup> Nimmt die fehlbare Person nachträglich aus eigenem Antrieb die Arbeit auf, so kann das Gericht die Strafe mildern.[^125]
 
-er aufgeboten ist, nicht antritt, seinen Einsatzbetrieb ohne Erlaubnis verlässt oder
-nach einer rechtmässigen Abwesenheit nicht zu ihm zurückkehrt, wird mit Freiheitsstrafe bis zu 18 Monaten oder Geldstrafe bestraft.116
-2 Wer eine ausserordentliche Zivildienstleistung verweigert, wird mit Freiheitsstrafe
+<sup>5</sup> Die fehlbare Person bleibt unter Vorbehalt von Artikel 75 straflos, wenn sie wegen Arbeitsunfähigkeit vorzeitig aus dem Zivildienst entlassen wird und die Arbeitsunfähigkeit bereits im Zeitpunkt der Tat bestanden hat.
 
-oder Geldstrafe bestraft.117
-3 …118
-4 Die fehlbare Person bleibt unter Vorbehalt von Artikel 75 straflos, wenn sie wegen
+###### Art. 74 Fahrlässiges Zivildienstversäumnis
 
-Arbeitsunfähigkeit vorzeitig aus dem Zivildienst entlassen wird und die Arbeitsunfähigkeit bereits im Zeitpunkt der Tat bestanden hat.
-Art. 73
+<sup>1</sup> Wer fahrlässig eine Zivildienstleistung, zu der er aufgeboten ist, nicht antritt, seinen Einsatzbetrieb ohne Erlaubnis verlässt oder nach einer rechtmässigen Abwesenheit nicht oder nicht rechtzeitig zu ihm zurückkehrt, wird mit Busse bestraft.<sup>[^126]</sup>
 
-Zivildienstversäumnis
+<sup>2</sup> Versäumt die fehlbare Person fahrlässig eine ausserordentliche Zivildienstleistung, so kann das Gericht eine Geldstrafe bis zu 90 Tagessätzen verhängen.[^127]
 
-1 Wer ohne die Absicht, den Zivildienst zu verweigern, eine Zivildienstleistung, zu
+<sup>3</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-der er aufgeboten ist, nicht antritt, seinen Einsatzbetrieb ohne Erlaubnis verlässt oder
-nach einer rechtmässigen Abwesenheit nicht zu ihm zurückkehrt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.119
-2 Wer eine ausserordentliche Zivildienstleistung versäumt, wird mit Freiheitsstrafe
+<sup>4</sup> Die fehlbare Person bleibt unter Vorbehalt von Artikel 75 straflos, wenn sie wegen Arbeitsunfähigkeit vorzeitig aus dem Zivildienst entlassen wird und die Arbeitsunfähigkeit bereits im Zeitpunkt der Tat bestanden hat.
 
-bis zu drei Jahren oder Geldstrafe bestraft.120
-3 In leichten Fällen erfolgt disziplinarische Bestrafung.
-115
-116
-117
-118
-119
-120
+###### Art. 75 Missachtung eines Aufgebotes zum Zivildienst
 
-28
+<sup>1</sup> Wer reisefähig ist und einem Aufgebot zum Zivildienst nicht Folge leistet, ohne sich damit der Zivildienstverweigerung, des Zivildienstversäumnisses oder des fahrlässigen Zivildienstversäumnisses schuldig zu machen, wird mit Busse bestraft.[^128]
 
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
-(AS 2006 3389; BBl 1999 1979).
-Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
-(AS 2006 3389; BBl 1999 1979).
-Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
-(AS 2006 3389; BBl 1999 1979).
+<sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-824.0
+###### Art. 76[^129] Schwere Pflichtverletzung
 
-Zivildienstgesetz
+<sup>1</sup> Wer sich wiederholt schwerwiegende Disziplinarfehler zuschulden kommen lässt, wird mit Busse bestraft.
 
-4 Nimmt die fehlbare Person nachträglich aus eigenem Antrieb die Arbeit auf, so
+<sup>2</sup> Verletzt die fehlbare Person ihre Pflichten während einer ausserordentlichen Zivildienstleistung schwer, so kann das Gericht eine Geldstrafe bis zu 90 Tagessätzen verhängen.[^130]
 
-kann das Gericht die Strafe mildern.121
-5 Die fehlbare Person bleibt unter Vorbehalt von Artikel 75 straflos, wenn sie wegen
-
-Arbeitsunfähigkeit vorzeitig aus dem Zivildienst entlassen wird und die Arbeitsunfähigkeit bereits im Zeitpunkt der Tat bestanden hat.
-Art. 74
-
-Fahrlässiges Zivildienstversäumnis
-
-1 Wer fahrlässig eine Zivildienstleistung, zu der er aufgeboten ist, nicht antritt, sei-
-
-nen Einsatzbetrieb ohne Erlaubnis verlässt oder nach einer rechtmässigen Abwesenheit nicht oder nicht rechtzeitig zu ihm zurückkehrt, wird mit Busse bestraft.122
-2 Versäumt die fehlbare Person fahrlässig eine ausserordentliche Zivildienstleistung,
-
-so kann das Gericht eine Geldstrafe bis zu 90 Tagessätzen verhängen.123
-3 In leichten Fällen erfolgt disziplinarische Bestrafung.
-4 Die fehlbare Person bleibt unter Vorbehalt von Artikel 75 straflos, wenn sie wegen
-
-Arbeitsunfähigkeit vorzeitig aus dem Zivildienst entlassen wird und die Arbeitsunfähigkeit bereits im Zeitpunkt der Tat bestanden hat.
-Art. 75
-
-Missachtung eines Aufgebotes zum Zivildienst
-
-1 Wer reisefähig ist und einem Aufgebot zum Zivildienst nicht Folge leistet, ohne
-
-sich damit der Zivildienstverweigerung, des Zivildienstversäumnisses oder des fahrlässigen Zivildienstversäumnisses schuldig zu machen, wird mit Busse bestraft.124
-2 In leichten Fällen erfolgt disziplinarische Bestrafung.
-
-Art. 76125
-
-Schwere Pflichtverletzung
-
-1 Wer sich wiederholt schwerwiegende Disziplinarfehler zuschulden kommen lässt,
-
-wird mit Busse bestraft.
-2 Verletzt die fehlbare Person ihre Pflichten während einer ausserordentlichen Zivil-
-
-dienstleistung schwer, so kann das Gericht eine Geldstrafe bis zu 90 Tagessätzen
-verhängen.126
-
-121
-122
-123
-124
-125
-126
-
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
-(AS 2006 3389; BBl 1999 1979).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
-(AS 2006 3389; BBl 1999 1979).
-Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
-(AS 2006 3389; BBl 1999 1979).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-
-29
-
-824.0
-Art. 77127
-
-Arbeitsleistung im öffentlichen Interesse
-
-Begehung von Delikten im Ausland
+###### Art. 77[^131] Begehung von Delikten im Ausland
 
 Strafbar nach den Artikeln 72–76 ist auch, wer das Delikt im Ausland begeht.
-Art. 78
 
-Ergänzende Strafbestimmungen, Strafverfolgung
+###### Art. 78 Ergänzende Strafbestimmungen, Strafverfolgung
 
-1 Der Bundesrat kann Widerhandlungen gegen einzelne Ausführungsbestimmungen
+<sup>1</sup> Der Bundesrat kann Widerhandlungen gegen einzelne Ausführungsbestimmungen zu diesem Gesetz für strafbar erklären und die Übertretung dieser Bestimmungen mit Busse bedrohen.[^132]
 
-zu diesem Gesetz für strafbar erklären und die Übertretung dieser Bestimmungen
-mit Busse bedrohen.128
-2 Die Strafverfolgung erfolgt auf Anzeige der Vollzugsstelle; sie obliegt den Kantonen.
+<sup>2</sup> Die Strafverfolgung erfolgt auf Anzeige der Vollzugsstelle; sie obliegt den Kantonen.
 
-Art. 78a129
+###### Art. 78a[^133] Mitteilungspflichten und Beschwerderecht
 
-Mitteilungspflichten und Beschwerderecht
+<sup>1</sup> Die zuständigen kantonalen Stellen teilen der Vollzugsstelle Strafentscheide, Nichtanhandnahme- und Einstellungsverfügungen unverzüglich und unentgeltlich in vollständiger Ausführung mit.
 
-1 Die
+<sup>2</sup> Gegen Nichtanhandnahme- und Einstellungsverfügungen kann die Vollzugsstelle Beschwerde erheben.
 
-zuständigen kantonalen Stellen teilen der Vollzugsstelle Strafentscheide,
-Nichtanhandnahme- und Einstellungsverfügungen unverzüglich und unentgeltlich in
-vollständiger Ausführung mit.
+# Zehntes Kapitel: Schlussbestimmungen
 
-2 Gegen Nichtanhandnahme- und Einstellungsverfügungen kann die Vollzugsstelle
-Beschwerde erheben.
+## 1. Abschnitt: Vollzug
 
-Zehntes Kapitel: Schlussbestimmungen
-1. Abschnitt: Vollzug
-Art. 79
+###### Art. 79 Allgemeines
 
-Allgemeines
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen. Er kann die Vollzugsstelle mit dem Erlass allgemeiner Dienstanweisungen für den Vollzug in Form von Verordnungen oder Reglementen betrauen.
 
-1 Der Bundesrat erlässt die Ausführungsbestimmungen. Er kann die Vollzugsstelle
+<sup>2</sup> Die Vollzugsstelle kann einzelne Vollzugsaufgaben an Dritte übertragen. Diese können für ihre Mitarbeit entschädigt werden.
 
-mit dem Erlass allgemeiner Dienstanweisungen für den Vollzug in Form von Verordnungen oder Reglementen betrauen.
-2 Die Vollzugsstelle kann einzelne Vollzugsaufgaben an Dritte übertragen. Diese
+<sup>3</sup> Der Bundesrat regelt die Zusammenarbeit zwischen der Vollzugsstelle und den nach Absatz 2 beauftragten Dritten sowie die Bemessung der Entschädigung für ihre Mitarbeit.
 
-können für ihre Mitarbeit entschädigt werden.
-3 Der Bundesrat regelt die Zusammenarbeit zwischen der Vollzugsstelle und den
+###### Art. 80 Aufbau eines Informationssystems
 
-nach Absatz 2 beauftragten Dritten sowie die Bemessung der Entschädigung für ihre
-Mitarbeit.
-Art. 80
+<sup>1</sup> Die Vollzugsstelle entwickelt und betreibt ein automatisiertes Informationssystem für die Erfüllung der Aufgaben nach diesem Gesetz.
 
-Aufbau eines Informationssystems
+<sup>1bis</sup>
 
-1 Die Vollzugsstelle entwickelt und betreibt ein automatisiertes Informationssystem
+Sie kann besonders schützenswerte Personendaten bearbeiten über:
 
-für die Erfüllung der Aufgaben nach diesem Gesetz.
-1bis Sie kann besonders schützenswerte Personendaten bearbeiten über:
+- a.[^134] …
+- b. die Militärdiensttauglichkeit der gesuchstellenden Personen;
+- c. Ausbildung sowie Eignungen und Neigungen der zivildienstpflichtigen Personen, soweit dies für die Vermittlung von Zivildiensteinsätzen massgeblich ist;
+- d. den Gesundheitszustand der zivildienstpflichtigen Personen;
+- e. Disziplinar- und Strafverfahren nach diesem Gesetz.[^135]
 
-127
+<sup>1ter</sup> Sie ist berechtigt, die Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^136] über die Alters- und Hinterlassenenversicherung für die Erfüllung der Aufgaben nach diesem Gesetz systematisch zu verwenden.[^137]
 
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-128 Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
-(AS 2006 3389; BBl 1999 1979).
-129 Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
+<sup>1quater</sup> Sie kann Daten über Strafurteile, hängige Strafverfahren und freiheitsentziehende Massnahmen speichern, soweit dies zur Begründung eines Entscheids betreffend den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung oder zur Prüfung des Leumunds für bestimmte Einsätze notwendig ist.[^138]
 
-30
+<sup>2</sup>
 
-Zivildienstgesetz
+An das Informationssystem können direkt (online) angeschlossen werden:[^139]
 
-824.0
+- a.[^140] die zuständigen Stellen des VBS für die Übermittlung von Daten im Zusammenhang mit der Gesuchsbehandlung und dem Erlöschen der Militärdienstpflicht;
+- b.[^141] …
+- c. die Militärversicherung[^142] für die Bearbeitung von Versicherungsfällen;
+- d.[^143] die Organe nach Artikel 21 des Erwerbsersatzgesetzes vom 25. September 1952[^144] für Abklärungen im Zusammenhang mit der Bezugsberechtigung;
+- e. die Behörden des Wehrpflichtersatzes für ersatzrechtliche Handlungen;
+- f. Dritte, denen Vollzugsaufgaben der Vollzugsstelle übertragen wurden, für die Wahrnehmung dieser Aufgaben.
 
-a.130 …
-b.
+<sup>3</sup> …[^145]
 
-die Militärdiensttauglichkeit der gesuchstellenden Personen;
+<sup>4</sup>
 
-c.
+Der Bundesrat regelt insbesondere:
 
-Ausbildung sowie Eignungen und Neigungen der zivildienstpflichtigen Personen, soweit dies für die Vermittlung von Zivildiensteinsätzen massgeblich
-ist;
+- a. Organisation und Betrieb des Informationssystems;
+- b. die Verantwortung für die Datenbearbeitung;
+- c. die Kategorien der zu erfassenden Daten;
+- d. die Zugriffs- und Bearbeitungsberechtigungen;
+- e. die Zusammenarbeit mit den beteiligten Organen;
+- f. die Datensicherheit;
+- g. die Aufbewahrungsdauer der Daten.[^146]
 
-d.
+###### Art. 80a[^147] Verwaltung von Akten
 
-den Gesundheitszustand der zivildienstpflichtigen Personen;
+<sup>1</sup>
 
-e.
+Für die Erfüllung der Aufgaben nach diesem Gesetz bearbeitet die Vollzugsstelle die Akten von:
 
-Disziplinar- und Strafverfahren nach diesem Gesetz.131
+- a. Personen, die ein Gesuch um Zulassung zum Zivildienst eingereicht haben;
+- b. Personen, die zum Zivildienst zugelassen worden sind;
+- c. Institutionen, die ein Gesuch um Anerkennung als Einsatzbetrieb gestellt haben;
+- d. anerkannten Einsatzbetrieben.
 
-1ter Sie ist berechtigt, die Versichertennummer nach Artikel 50c des Bundesgesetzes
+<sup>2</sup> Sie kann in den Akten besonders schützenswerte Personendaten nach Artikel 80 Absatz 1<sup>bis</sup> bearbeiten.
 
-vom 20. Dezember 1946132 über die Alters- und Hinterlassenenversicherung für die
-Erfüllung der Aufgaben nach diesem Gesetz systematisch zu verwenden.133
-1quater Sie kann Daten über Strafurteile, hängige Strafverfahren und freiheitsentziehende Massnahmen speichern, soweit dies zur Begründung eines Entscheids
-betreffend den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung oder
-zur Prüfung des Leumunds für bestimmte Einsätze notwendig ist.134
-2 An das Informationssystem können direkt (online) angeschlossen werden:135
+###### Art. 80b[^148] Bekanntgabe von Personendaten
 
-a.136 die zuständigen Stellen des VBS für die Übermittlung von Daten im Zusammenhang mit der Gesuchsbehandlung und dem Erlöschen der Militärdienstpflicht;
-b.137 …
-c.
+<sup>1</sup>
 
-die Militärversicherung138 für die Bearbeitung von Versicherungsfällen;
+Die Vollzugsstelle gibt nachstehenden Stellen Personendaten bekannt, soweit dies zur Erfüllung folgender Aufgaben notwendig ist:
 
-d.139 die Organe nach Artikel 21 des Erwerbsersatzgesetzes vom 25. September
-1952140 für Abklärungen im Zusammenhang mit der Bezugsberechtigung;
-e.
-130
-131
+- a. den Einsatzbetrieben zur Beurteilung der Eignung und zum Vollzug des Aufgebots von zivildienstpflichtigen Personen sowie von Personen, die zu einer Arbeitsleistung im öffentlichen Interesse verpflichtet sind (arbeitspflichtige Personen);
+- b.[^149] den Ausbildungsinstitutionen zur Durchführung von Ausbildungskursen;
+- c. den Vertrauensärzten und -ärztinnen sowie dem Militärärztlichen Dienst zur Abklärung der Arbeitsfähigkeit und der Militärdiensttauglichkeit;
+- d. den zuständigen Militärbehörden zur Kontrolle über die Erfüllung der Militärdienstpflicht nach den Artikeln 7–27 des Militärgesetzes vom 3. Februar 1995[^150] und der Arbeitsleistung infolge Militärdienstverweigerung nach Artikel 81 des Militärstrafgesetzes vom 13. Juni 1927[^151];
+- e. den Militärjustizbehörden zur Beurteilung von Verletzungen der Pflicht zur Militärdienstleistung;
+- f.[^152] den Strafbehörden zur Beurteilung von Widerhandlungen gegen dieses Gesetz;
+- g. dem Bundesamt für Polizei zur Ausschreibung von zivildienst- und von arbeitspflichtigen Personen im automatisierten Fahndungssystem zwecks Ermittlung ihres Aufenthalts und zur Revokation der Ausschreibung nach erfolgter Ermittlung;
+- h. dem Eidgenössischen Finanzdepartement, der Schweizerischen Post, den SBB und dem ETH-Rat zur Behandlung von Schadenersatzbegehren;
+- i. den kantonalen Arbeitsmarktbehörden zur Stellungnahme zu Gesuchen um Anerkennung als Einsatzbetrieb und zu Anerkennungsentscheiden;
+- j. den Zivilschutzstellen der Wohngemeinden zur Koordination von Aufgeboten für arbeitspflichtige Personen;
+- k. den kantonalen Behörden für die Wehrpflichtersatzabgabe zur Veranlagung und zur Rückerstattung der Wehrpflichtersatzabgabe;
+- l. den kantonalen oder kommunalen Sozialhilfebehörden zur Unterstützung von zivildienst- und arbeitspflichtigen Personen;
+- m. den Betreibungs- und Konkursämtern zur Feststellung des Rechtsstillstandes und der Unpfändbarkeit von Vermögenswerten.
 
-132
-133
-134
+<sup>2</sup> Sie gibt Dritten, denen sie einzelne Vollzugsaufgaben übertragen hat (Art. 79 Abs. 2), die erforderlichen Personendaten bekannt.
 
-135
-136
-137
-138
+<sup>3</sup> Die beauftragten Dritten geben im Rahmen ihrer Vollzugsaufgaben den Stellen nach Absatz 1 die erforderlichen Personendaten bekannt.
 
-139
-140
+## 2. Abschnitt: …
 
-die Behörden des Wehrpflichtersatzes für ersatzrechtliche Handlungen;
-Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Eingefügt durch Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-SR 831.10
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4843; BBl 2001 6127).
-Ausdruck gemäss Ziff. II Abs. 1 Bst. e des BG vom 18. März 2005 über die Übertragung
-der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
-(AS 2005 2881; BBl 2004 2851).
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-SR 834.1
+###### Art. 81–82[^153]
 
-31
+###### Art. 83[^154]
 
-824.0
+###### Art. 83a[^155]
 
-Arbeitsleistung im öffentlichen Interesse
+## 2a. Abschnitt: …
 
-f.
+###### Art. 83b[^156]
 
-Dritte, denen Vollzugsaufgaben der Vollzugsstelle übertragen wurden, für
-die Wahrnehmung dieser Aufgaben.
+## 2b. Abschnitt:[^157] Übergangsbestimmung zur Änderung vom 25. September 2015
 
-3 …141
-4 Der Bundesrat regelt insbesondere:
+###### Art. 83c
 
-a.
+Zivildienstpflichtige Personen, die vor Inkrafttreten der Änderung vom 25. September 2015 ein Gesuch um Zulassung zum Zivildienst eingereicht haben, besuchen den Einführungskurs nach bisherigem Recht.
 
-Organisation und Betrieb des Informationssystems;
+## 2c. Abschnitt:[^158] Übergangsbestimmungen zur Änderung vom 18. März 2016
 
-b.
+###### Art. 83d Anpassung der Dauer der ordentlichen Zivildienstleistungen
 
-die Verantwortung für die Datenbearbeitung;
+<sup>1</sup> Die Vollzugsstelle reduziert die Anzahl der am Tag des Inkrafttretens der Änderung vom 18. März 2016 noch nicht geleisteten Zivildiensttage um das anderthalbfache der Herabsetzung der Anzahl Militärdiensttage nach der revidierten Militärgesetzgebung.
 
-c.
+<sup>2</sup> Ergeben sich keine ganzen Zahlen, so wird auf die nächste ganze Zahl abgerundet.
 
-die Kategorien der zu erfassenden Daten;
+###### Art. 83e Entlassung aus der Zivildienstpflicht
 
-d.
+<sup>1</sup> Die ordentliche Entlassung von zivildienstpflichtigen Personen, die vor dem Inkrafttreten der Änderung vom 18. März 2016 zum Zivildienst zugelassen worden sind, richtet sich nach bisherigem Recht.
 
-die Zugriffs- und Bearbeitungsberechtigungen;
+<sup>2</sup> Die Zivildienstpflicht von Personen, die nicht in die Armee eingeteilt waren, von Angehörigen der Mannschaft und von Unteroffizieren endet jedoch spätestens zwölf Jahre nach Beginn des Jahres, das der rechtskräftigen Zulassung folgt. Vorbehalten bleiben nach Artikel 11 Absatz 2<sup>bis</sup> abgeschlossene Vereinbarungen betreffend das Entlassungsalter.
 
-e.
+<sup>3</sup> Personen, deren Zivildienstpflicht infolge von Absatz 2 mit dem Inkrafttreten der Änderung vom 18. März 2016 endet, werden auch dann entlassen, wenn sie ihre ordentliche Zivildienstleistung nicht vollständig erbracht haben.
 
-die Zusammenarbeit mit den beteiligten Organen;
+## 3. Abschnitt: Referendum und Inkrafttreten
 
-f.
+###### Art. 84
 
-die Datensicherheit;
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-g.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-die Aufbewahrungsdauer der Daten.142
-
-Art. 80a143
-
-Verwaltung von Akten
-
-1 Für die Erfüllung der Aufgaben nach diesem Gesetz bearbeitet die Vollzugsstelle
-
-die Akten von:
-a.
-
-Personen, die ein Gesuch um Zulassung zum Zivildienst eingereicht haben;
-
-b.
-
-Personen, die zum Zivildienst zugelassen worden sind;
-
-c.
-
-Institutionen, die ein Gesuch um Anerkennung als Einsatzbetrieb gestellt haben;
-
-d.
-
-anerkannten Einsatzbetrieben.
-
-2 Sie kann in den Akten besonders schützenswerte Personendaten nach Artikel 80
-
-Absatz 1bis bearbeiten.
-Art. 80b144
-
-Bekanntgabe von Personendaten
-
-1 Die Vollzugsstelle gibt nachstehenden Stellen Personendaten bekannt, soweit dies
-
-zur Erfüllung folgender Aufgaben notwendig ist:
-a.
-
-141
-
-den Einsatzbetrieben zur Beurteilung der Eignung und zum Vollzug des
-Aufgebots von zivildienstpflichtigen Personen sowie von Personen, die zu
-einer Arbeitsleistung im öffentlichen Interesse verpflichtet sind (arbeitspflichtige Personen);
-
-Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-142 Fassung gemäss Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-143 Eingefügt durch Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten
-(AS 2000 1891; BBl 1999 9005). Fassung gemäss Ziff. I des BG vom 3. Okt. 2008,
-in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
-144 Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009
-(AS 2009 1093; BBl 2008 2707).
-
-32
-
-Zivildienstgesetz
-
-824.0
-
-b.145 den Ausbildungsinstitutionen zur Durchführung von Ausbildungskursen;
-c.
-
-den Vertrauensärzten und -ärztinnen sowie dem Militärärztlichen Dienst zur
-Abklärung der Arbeitsfähigkeit und der Militärdiensttauglichkeit;
-
-d.
-
-den zuständigen Militärbehörden zur Kontrolle über die Erfüllung der Militärdienstpflicht nach den Artikeln 7–27 des Militärgesetzes vom 3. Februar
-1995146 und der Arbeitsleistung infolge Militärdienstverweigerung nach Artikel 81 des Militärstrafgesetzes vom 13. Juni 1927147;
-
-e.
-
-den Militärjustizbehörden zur Beurteilung von Verletzungen der Pflicht zur
-Militärdienstleistung;
-
-f.148 den Strafbehörden zur Beurteilung von Widerhandlungen gegen dieses Gesetz;
-g.
-
-dem Bundesamt für Polizei zur Ausschreibung von zivildienst- und von arbeitspflichtigen Personen im automatisierten Fahndungssystem zwecks Ermittlung ihres Aufenthalts und zur Revokation der Ausschreibung nach erfolgter Ermittlung;
-
-h.
-
-dem Eidgenössischen Finanzdepartement, der Schweizerischen Post, den
-SBB und dem ETH-Rat zur Behandlung von Schadenersatzbegehren;
-
-i.
-
-den kantonalen Arbeitsmarktbehörden zur Stellungnahme zu Gesuchen um
-Anerkennung als Einsatzbetrieb und zu Anerkennungsentscheiden;
-
-j.
-
-den Zivilschutzstellen der Wohngemeinden zur Koordination von Aufgeboten für arbeitspflichtige Personen;
-
-k.
-
-den kantonalen Behörden für die Wehrpflichtersatzabgabe zur Veranlagung
-und zur Rückerstattung der Wehrpflichtersatzabgabe;
-
-l.
-
-den kantonalen oder kommunalen Sozialhilfebehörden zur Unterstützung
-von zivildienst- und arbeitspflichtigen Personen;
-
-m. den Betreibungs- und Konkursämtern zur Feststellung des Rechtsstillstandes
-und der Unpfändbarkeit von Vermögenswerten.
-2 Sie
-
-gibt Dritten, denen sie einzelne Vollzugsaufgaben übertragen hat (Art. 79
-Abs. 2), die erforderlichen Personendaten bekannt.
-
-3 Die beauftragten Dritten geben im Rahmen ihrer Vollzugsaufgaben den Stellen
-
-nach Absatz 1 die erforderlichen Personendaten bekannt.
-
-145
-
-Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-146 SR 510.10
-147 SR 321.0
-148 Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-
-33
-
-824.0
-
-Arbeitsleistung im öffentlichen Interesse
-
-2. Abschnitt: …
-Art. 81–82149
-Art. 83150
-Art. 83a151
-
-2a. Abschnitt: …
-Art. 83b152
-
-2b. Abschnitt:153
-Übergangsbestimmung zur Änderung vom 25. September 2015
-Art. 83c
-Zivildienstpflichtige Personen, die vor Inkrafttreten der Änderung vom 25. September 2015 ein Gesuch um Zulassung zum Zivildienst eingereicht haben, besuchen den
-Einführungskurs nach bisherigem Recht.
-
-2c. Abschnitt:154
-Übergangsbestimmungen zur Änderung vom 18. März 2016
-Art. 83d
-
-Anpassung der Dauer der ordentlichen Zivildienstleistungen
-
-1 Die Vollzugsstelle reduziert die Anzahl der am Tag des Inkrafttretens der Ände-
-
-rung vom 18. März 2016 noch nicht geleisteten Zivildiensttage um das anderthalbfache der Herabsetzung der Anzahl Militärdiensttage nach der revidierten Militärgesetzgebung.
-2 Ergeben sich keine ganzen Zahlen, so wird auf die nächste ganze Zahl abgerundet.
-149
-150
-151
-152
-
-153
-154
-
-34
-
-Aufgehoben durch Ziff. II 37 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Aufgehoben durch Ziff. II 37 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707).
-Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 1883; BBl 2014 6741).
-Eingefügt durch Anhang Ziff. 8 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
-(AS 2016 4277, 2017 2297; BBl 2014 6955).
-
-824.0
-
-Zivildienstgesetz
-
-Art. 83e
-
-Entlassung aus der Zivildienstpflicht
-
-1 Die ordentliche Entlassung von zivildienstpflichtigen Personen, die vor dem In-
-
-krafttreten der Änderung vom 18. März 2016 zum Zivildienst zugelassen worden
-sind, richtet sich nach bisherigem Recht.
-2 Die Zivildienstpflicht von Personen, die nicht in die Armee eingeteilt waren, von
-
-Angehörigen der Mannschaft und von Unteroffizieren endet jedoch spätestens zwölf
-Jahre nach Beginn des Jahres, das der rechtskräftigen Zulassung folgt. Vorbehalten
-bleiben nach Artikel 11 Absatz 2bis abgeschlossene Vereinbarungen betreffend das
-Entlassungsalter.
-3 Personen, deren Zivildienstpflicht infolge von Absatz 2 mit dem Inkrafttreten der
-
-Änderung vom 18. März 2016 endet, werden auch dann entlassen, wenn sie ihre
-ordentliche Zivildienstleistung nicht vollständig erbracht haben.
-
-3. Abschnitt: Referendum und Inkrafttreten
-Art. 84
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens:155
-Art. 18, 42, 43, 79 und 80: 1. Juni 1996
-Anhang Ziff. 9: 1. Januar 1997
-alle übrigen Bestimmungen: 1. Oktober 1996
-
-155
-
-BRB vom 8. Mai 1996
-
-35
-
-824.0
-
-Arbeitsleistung im öffentlichen Interesse
+Datum des Inkrafttretens:[^159] <br>Art. 18, 42, 43, 79 und 80: 1. Juni 1996 <br>Anhang Ziff. 9: 1. Januar 1997 <br>alle übrigen Bestimmungen: 1. Oktober 1996
 
 Anhang
 
-Änderung anderer Erlasse
-…156
+# Änderung anderer Erlasse
 
-156
+…[^160]
 
-36
-
-Die Änderungen können unter AS 1996 1445 konsultiert werden.
+[^1]: [BS 1 3; AS 1958 362, 1992 1578]. Der genannten Bestimmung entspricht heute Art. 59 Abs. 1 der BV vom 18. April 1999 (SR 101).
+[^2]: Fassung gemäss Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^3]: BBl 1994 III 1609
+[^4]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^5]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^6]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^7]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^8]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^9]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^10]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^11]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^12]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^13]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^14]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^15]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^16]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^17]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707). Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^18]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^19]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^20]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^21]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^22]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^23]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^24]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^25]: Seit 1.1.2019: Bundesamt für Zivildienst.
+[^26]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^27]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^28]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^29]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^30]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^31]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^32]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^33]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^34]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^35]: Fassung gemäss Anhang Ziff. 8 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^36]: Fassung gemäss Anhang Ziff. 8 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^37]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127). Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^38]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^39]: Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^40]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^41]: SR 311.0
+[^42]: SR 510.10
+[^43]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^44]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^45]: SR 661. Heute: das BG über die Wehrpflichtersatzabgabe.
+[^46]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^47]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^48]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127). Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^49]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^50]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^51]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^52]: Eingefügt durch Anhang Ziff. 8 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^53]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^54]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127). Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^55]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^56]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^57]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127). Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^58]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127). Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^59]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127). Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^60]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4843; BBl 2001 6127). Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^61]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^62]: SR 311.0
+[^63]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^64]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^65]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^66]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^67]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^68]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^69]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^70]: SR 851.1
+[^71]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^72]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^73]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^74]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^75]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^76]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^77]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^78]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^79]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^80]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^81]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^82]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^83]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^84]: SR 834.1
+[^85]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^86]: SR 833.1
+[^87]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^88]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^89]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^90]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^91]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^92]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^93]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^94]: SR 172.021
+[^95]: Aufgehoben durch Anhang Ziff. II 4 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
+[^96]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^97]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^98]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^99]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^100]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^101]: SR 220
+[^102]: Aufgehoben durch Anhang Ziff. 6 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^103]: SR 220
+[^104]: SR 833.1
+[^105]: SR 220
+[^106]: Heute: die Schweizerische Post.
+[^107]: Aufgehoben durch Anhang Ziff. 105 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^108]: Fassung gemäss Anhang Ziff. 20 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^109]: SR 220
+[^110]: Fassung gemäss Anhang Ziff. 20 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^111]: SR 220
+[^112]: Heute: die Schweizerische Post.
+[^113]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^114]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^115]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^116]: Fassung gemäss Ziff. I 13 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
+[^117]: Fassung gemäss Anhang Ziff. 105 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^118]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^119]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^120]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^121]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^122]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^123]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^124]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^125]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^126]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^127]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^128]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^129]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^130]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^131]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^132]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^133]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^134]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^135]: Eingefügt durch Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^136]: SR 831.10
+[^137]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^138]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707). Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^139]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^140]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^141]: Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^142]: Ausdruck gemäss Ziff. II Abs. 1 Bst. e des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881; BBl 2004 2851).
+[^143]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^144]: SR 834.1
+[^145]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^146]: Fassung gemäss Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^147]: Eingefügt durch Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten (AS 2000 1891; BBl 1999 9005). Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^148]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^149]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^150]: SR 510.10
+[^151]: SR 321.0
+[^152]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^153]: Aufgehoben durch Ziff. II 37 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^154]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^155]: Aufgehoben durch Ziff. II 37 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^156]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707). Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^157]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^158]: Eingefügt durch Anhang Ziff. 8 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^159]: BRB vom 8. Mai 1996
+[^160]: Die Änderungen können unter AS 1996 1445 konsultiert werden.
