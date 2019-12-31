@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "836.01"
 title: "LOI d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/108739/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/200460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20447"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2019 (Actuelle)
-Document généré le : 31.12.2019
+Entrée en vigueur dès le 01.01.2020 (Actuelle)
+Document généré le : 25.02.2021
 
 LOI
 836.01
@@ -22,11 +22,9 @@ LE GRAND CONSEIL DU CANTON DE VAUD
 vu la loi fédérale du 24 mars 2006 sur les allocations familiales (LAFam) [A]
 vu les articles 35 et 63, alinéa 1 de la Constitution du Canton de Vaud du 14 avril 2003 [B]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 [A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
-
-[B] Constitution du canton de Vaud du 14.03.2003 (BLV 101.01)
+[B] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 
 Titre I
 Art. 1
@@ -63,7 +61,7 @@ Art. 2
 
 Organes d'exécution
 
-1 Sont compétentes pour l'exécution de la LAFam :
+1 Sont compétentes pour l'exécution de la LAFam[A] :
 
 a.
 
@@ -72,6 +70,7 @@ la Caisse cantonale d'allocations familiales (ci-après : CCAF) ;
 b.
 
 les caisses d'allocations familiales au sens de l'article 14, lettres a) et c) LAFam.
+[A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
 
 Art. 3
 
@@ -214,20 +213,23 @@ d'administration.
 
 2 Les frais d'administration s'élèvent au maximum à 0.12% du revenu soumis à cotisations selon la
 
-LAFam.
+LAFam[A].
+
+[A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
 
 Art. 7
 
 Fonds de surcompensation pour les salariés exerçant une activité lucrative non
-agricole 2, 3
+agricole 2, 3, 6
 
 1 Le Fonds de surcompensation est une association au sens des articles 60 et suivants du Code civil
 
-suisse (ci-après : CC). Le règlement du Fonds de surcompensation définit son financement, son
+suisse (ci-après : CC)[E]. Le règlement du Fonds de surcompensation définit son financement, son
 fonctionnement et ses attributions. Il précise également les règles relatives à la compensation des
 dépenses entre les caisses d'allocations familiales admises par le canton. Ce règlement est soumis à
 l'approbation du Conseil d'Etat.
-2 La CCAF et les caisses au sens de l'article 14, lettres a) et c) LAFam contribuent au Fonds de
+1bis Le taux de surcompensation est fixé à 100%.
+2 La CCAF et les caisses au sens de l'article 14, lettres a) et c) LAFam[A] contribuent au Fonds de
 
 surcompensation, pour leurs affiliés au sens de l'article 11, alinéa 1 LAFam. Ce Fonds a les objectifs
 suivants :
@@ -242,7 +244,7 @@ b.
 c.
 
 participer au financement de la Fondation pour l'accueil de jour des enfants ; le taux est fixé
-confromément aux dispositions de la loi du 20 juin 2006 sur l'accueil de jour des enfants ;
+confromément aux dispositions de la loi du 20 juin 2006 sur l'accueil de jour des enfants[F] ;
 
 d.
 
@@ -258,15 +260,21 @@ par le Conseil de Fondation et ratifié par le Conseil d'Etat. Il ne peut dépas
 
 différents Fonds. Le Conseil d'Etat fixe les modalités.
 
-3 Un rapport annuel sur la surcompensation est soumis à l'approbation du Conseil d'Etat.
-
 2
 3
+6
 
 Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.09.2016
+Modifié par la loi du 05.11.2019 entrée en vigueur le 01.01.2020
 
 4
+
+3 Un rapport annuel sur la surcompensation est soumis à l'approbation du Conseil d'Etat.
+
+[A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[E] Code civil suisse du 10.12.1907 (RS 210)
+[F] Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
 
 Art. 7a
 
@@ -321,8 +329,13 @@ e.
 les conjoints séparés sans activité lucrative d'assurés exerçant une activité lucrative, au sens de
 l'article 3, alinéa 3, lettre a) LAVS[D] , en l'absence d'enfants communs.
 [A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
-
 [D] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+
+2
+
+Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+
+5
 
 Art. 9
 
@@ -330,17 +343,12 @@ Organes d'exécution
 
 1 La CCAF est compétente pour l'octroi et le versement des allocations aux personnes sans activité
 
-lucrative ; toutefois, le règlement [F] peut, pour certaines catégories de bénéficiaires, confier cette
+lucrative ; toutefois, le règlement [G] peut, pour certaines catégories de bénéficiaires, confier cette
 compétence à d'autres autorités.
 
-[F] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
+[G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
 
 familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
-2
-
-Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
-
-5
 
 Art. 10
 
@@ -352,19 +360,18 @@ Art. 11
 
 Financement des allocations
 
-1 L'Etat verse à la CCAF, aux conditions prévues par le règlement [F] , un montant correspondant aux
+1 L'Etat verse à la CCAF, aux conditions prévues par le règlement [G] , un montant correspondant aux
 
 allocations versées aux personnes sans activité lucrative.
 
 2 La répartition des dépenses et revenus entre Etat et communes, engagés à ce titre, s'effectue selon
 
-les principes établis dans la loi sur l'organisation et le financement de la politique sociale [G] .
+les principes établis dans la loi sur l'organisation et le financement de la politique sociale [H] .
 
-[F] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
+[G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
 
 familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
-
-[G] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[H] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 Art. 12
 
@@ -422,7 +429,7 @@ Femmes salariées ou indépendantes 2
 1 Les femmes salariées ou indépendantes, domiciliées depuis 9 mois au moins dans le canton, ont droit
 
 durant 98 jours aux prestations dont elles sont exclues par la loi fédérale du 25 septembre 1952 sur les
-allocations pour perte de gain en cas de service et de maternité (ci-après : LAPG) [H] :
+allocations pour perte de gain en cas de service et de maternité (ci-après : LAPG) [I] :
 a.
 
 soit parce qu'elles ne remplissent pas les conditions d'assurance au sens de l'article 16b LAPG ;
@@ -435,13 +442,13 @@ autre que celui du conjoint.
 c.
 
 si la naissance se produit avant terme, la durée requise de domicile est calculée conformément à
-l'article 2, alinéa 3, lettre b) OAFam[I] .
+l'article 2, alinéa 3, lettre b) OAFam[J] .
 
 2 Le droit aux prestations débute à la naissance ou à l'accueil de l'enfant pour adoption. En cas de
 
 reprise de l'activité lucrative avant la fin des 98 jours, le droit aux prestations s'éteint. En cas d'accueil
 de l'enfant pour adoption, le droit peut être ouvert au père. Le versement des prestations peut
-concerner une période précédant l'autorisation citée à l'alinéa 1, lettre b). Le règlement[F] fixe les
+concerner une période précédant l'autorisation citée à l'alinéa 1, lettre b). Le règlement[G] fixe les
 modalités.
 3 La disposition de l'article 16c, alinéa 2 LAPG s'applique par analogie en cas de report du droit.
 3bis Le montant de l'allocation est calculée selon les modalités prévues par la LAPG, applicable par
@@ -457,7 +464,7 @@ Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
 4 Si, malgré l'obtention des allocations de maternité fédérales selon la LAPG ou cantonales selon
 
 l'alinéa 1, le revenu familial net est inférieur aux limites fixées par la loi sur les prestations
-complémentaires AVS/AI (ci-après : PC AVS/AI)[J] , il peut être accordé une allocation complémentaire
+complémentaires AVS/AI (ci-après : PC AVS/AI)[K] , il peut être accordé une allocation complémentaire
 durant 6 mois. Cette allocation s'élève au moins au montant de l'allocation prévue pour les
 femmes sans activité lucrative.
 5 Dans des cas d'exception, l'allocation au sens de l'alinéa 4 peut être accordée au père lorsqu'il subit
@@ -466,26 +473,27 @@ lui-même une perte de gain non compensée par des prestations d'assurance. Le C
 modalités d'octroi.
 6 Pour le surplus, les alinéas 3 à 6 de l'article 21 s'appliquent par analogie.
 
-[F] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
+[G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
 
 familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
-[H] Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de
+[I] Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de
+
 maternité (RS 834.1)
-[I] Ordonnance du 31.10.2007 sur les allocations familiales (RS 836.21)
-[J] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[J] Ordonnance du 31.10.2007 sur les allocations familiales (RS 836.21)
+[K] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 
 Art. 21
 
 Femmes sans activité lucrative 1, 2
 
-1 Si leur revenu familial net est inférieur aux limites fixées par la loi sur les PC AVS/AI [J] , les
+1 Si leur revenu familial net est inférieur aux limites fixées par la loi sur les PC AVS/AI [K] , les
 
 femmes sans activité lucrative, domiciliées dans le canton depuis 9 mois au moins, peuvent prétendre
 durant 6 mois à une allocation en cas de maternité ou à une allocation en cas d'adoption d'un enfant de
 moins de 12 ans autre que celui du conjoint.
 1bis Si la naissance se produit avant terme, la durée requise de domicile est calculée conformément à
 
-l'article 2, alinéa 3, lettre b) OAFam[I] .
+l'article 2, alinéa 3, lettre b) OAFam[J] .
 
 2 Le Conseil d'Etat fixe par voie réglementaire le montant mensuel de l'allocation.
 3 Le droit à l'allocation peut être prolongé pendant 1 à 6 mois au plus si la santé de la mère ou de
@@ -505,9 +513,8 @@ de 12 mois au plus si la décision d'octroi de l'API n'a pu être rendue.
 
 d'adoption au sens des alinéas 3 à 5.
 
-[I] Ordonnance du 31.10.2007 sur les allocations familiales (RS 836.21)
-
-[J] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[J] Ordonnance du 31.10.2007 sur les allocations familiales (RS 836.21)
+[K] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 
 1
 2
@@ -524,9 +531,9 @@ Art. 21a
 1 Pour l'attribution de prestations au sens des articles 20 et 21, la loi sur l'harmonisation et la
 
 coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales
-vaudoises [K] est applicable en ce qui concerne le calcul du revenu déterminant et la composition de
+vaudoises [L] est applicable en ce qui concerne le calcul du revenu déterminant et la composition de
 l'unité économique de référence.
-[K] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+[L] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 
 d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 
@@ -606,16 +613,19 @@ Art. 24
 
 Financement
 
-1 L'Etat verse à la CCAF, aux conditions prévues par le règlement, un montant correspondant aux
+1 L'Etat verse à la CCAF, aux conditions prévues par le règlement[G], un montant correspondant aux
 
 allocations de maternité ou d'adoption versées.
 
 2 La répartition des dépenses et revenus entre Etat et communes, engagés à ce titre, s'effectue selon
 
-les principes établis dans la loi sur l'organisation et le financement de la politique sociale [G] .
+les principes établis dans la loi sur l'organisation et le financement de la politique sociale [H] .
 3 L'Etat couvre les frais administratifs engagés par la CCAF.
 
-[G] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
+
+familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
+[H] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 Chapitre III
 Art. 25
@@ -650,26 +660,27 @@ b.
 
 un montant mensuel variable, déterminé en fonction de l'intensité de l'assistance prodiguée par le
 parent. Ce montant ne peut excéder 16% du montant maximal de la rente mensuelle de vieillesse au
-sens de l'article 34 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants.
+sens de l'article 34 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants[D].
+[D] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 27
 
 Adaptation du montant
 
-1 Le Conseil d'Etat [F] adapte le montant de l'allocation fixe et le montant maximum de l'allocation
+1 Le Conseil d'Etat [G] adapte le montant de l'allocation fixe et le montant maximum de l'allocation
 
 variable selon les règles fixées par la LAFam [A] pour les montants minimaux des allocations familiales.
-[A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
-
-[F] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
-
-familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
 
 4
 
 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
 
 10
+
+[A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
+
+familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
 
 Art. 28
 
@@ -681,7 +692,7 @@ conditions cumulatives suivantes :
 a.
 
 l'enfant est âgé de moins de 18 ans et bénéficie d'une allocation pour impotent octroyée en
-application de la loi fédérale du 19 juin 1959 sur l'assurance-invalidité (ci-après : LAI) [L] . A défaut
+application de la loi fédérale du 19 juin 1959 sur l'assurance-invalidité (ci-après : LAI) [M] . A défaut
 d'une telle allocation, l'enfant doit présenter une atteinte à la santé et des limitations fonctionnelles
 analogues aux exigences de la LAI en matière d'allocation pour impotent ;
 
@@ -695,28 +706,29 @@ c.
 les familles doivent justifier d'un revenu et d'une fortune égaux ou inférieurs :
 -
 
-à Fr. 70'000.- selon le revenu imposable au sens de la loi sur les impôts directs cantonaux [M]
+à Fr. 70'000.- selon le revenu imposable au sens de la loi sur les impôts directs cantonaux [N]
 pour l'allocation fixe de l'article 26, lettre a) ;
 
 -
 
-aux limites fixées par la loi sur les PC à l'AVS/AI [N] pour l'allocation de l'article 26, lettre b).
+aux limites fixées par la loi sur les PC à l'AVS/AI [O] pour l'allocation de l'article 26, lettre b).
 
 2 La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation
 
-et au logement cantonales vaudoises [K] est applicable en ce qui concerne le calcul du revenu
+et au logement cantonales vaudoises [L] est applicable en ce qui concerne le calcul du revenu
 déterminant et la composition de l'unité économique de référence.
 
 3 Le Conseil d'Etat peut prévoir des dérogations aux conditions d'octroi afin de tenir compte de
 
 situations particulièrement pénibles et dignes d'intérêt, au titre de cas de rigueur.
 
-[K] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+[L] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 
 d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-[L] Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
-[M] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[N] Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse,
+[M] Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
+[N] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[O] Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse,
+
 survivants et invalidité (RS 831.30)
 
 Art. 29
@@ -731,13 +743,6 @@ mineur handicapé à domicile.
 
 l'approbation du Conseil d'Etat.
 
-3 Lorsqu'il statue sur une requête d'une famille où le parent qui soutient l'enfant handicapé n'exerçait
-
-pas d'activité lucrative avant la naissance (art. 25, al. 2), l'OAI se fonde sur le préavis d'une commission
-composée d'un représentant du service en charge des allocations familiales, d'un représentant de Pro
-Infirmis et d'un représentant de l'office. Le préavis de la commission lie l'office.
-4 Le Conseil d'Etat [F] fixe des objectifs de gestion à l'OAI.
-
 1
 5
 
@@ -746,7 +751,14 @@ Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
 
 11
 
-[F] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
+3 Lorsqu'il statue sur une requête d'une famille où le parent qui soutient l'enfant handicapé n'exerçait
+
+pas d'activité lucrative avant la naissance (art. 25, al. 2), l'OAI se fonde sur le préavis d'une commission
+composée d'un représentant du service en charge des allocations familiales, d'un représentant de Pro
+Infirmis et d'un représentant de l'office. Le préavis de la commission lie l'office.
+4 Le Conseil d'Etat [G] fixe des objectifs de gestion à l'OAI.
+
+[G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
 
 familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
 
@@ -797,9 +809,15 @@ s'occupant d'un mineur handicapé à domicile sont inscrites au budget de l'Etat
 
 2 La répartition des dépenses et revenus entre Etat et communes, engagés à ce titre, s'effectue selon
 
-les principes établis dans la loi sur l'organisation et le financement de la politique sociale [G] .
+les principes établis dans la loi sur l'organisation et le financement de la politique sociale [H] .
 
-[G] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[H] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+
+2
+
+Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+
+12
 
 Chapitre IV
 Art. 31
@@ -810,14 +828,6 @@ Aides du Fonds cantonal pour la famille
 
 1 ...
 2 ...
-
-2
-5
-
-Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-12
 
 Art. 32
 
@@ -854,17 +864,24 @@ Surveillance et conventions intercantonales 2
 
 1 Le Conseil d'Etat assure la surveillance de la CCAF. Il peut déléguer cette compétence au département
 
-en charge de l'action sociale (ci-après : le département) [O] . Le règlement [F] précise les modalités.
+en charge de l'action sociale (ci-après : le département)[P] . Le règlement [G] précise les modalités.
 
 2 Le Conseil d'Etat est autorisé à passer avec d'autres cantons des conventions relatives aux mesures
 
 d'exécution de la présente loi.
 
-[F] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
+[G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
 
 familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
+[P] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
-[O] Actuellement Département de la santé et de l'action sociale
+5
+2
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+
+13
 
 Art. 35
 
@@ -873,15 +890,10 @@ Caisse cantonale d'allocations familiales (CCAF) 4
 1 La CCAF est un établissement de droit public doté de la personnalité morale. Son siège est à Vevey.
 
 Elle est gérée par la Caisse cantonale de compensation AVS conformément à l'article 2, alinéa 1 de la
-loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation[P] .
+loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation[Q] .
 2 Elle est exemptée de tous les impôts cantonaux et communaux, y compris du droit de timbre, à
 
 l'exception :
-
-2
-5
-4
-
 a.
 
 de l'impôt foncier communal sans défalcation des dettes ;
@@ -893,14 +905,7 @@ du droit de mutation sur les transferts immobiliers ;
 c.
 
 de l'impôt sur les gains immobiliers.
-
-Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-
-13
-
-[P] Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (BLV 831.11)
+[Q] Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (BLV 831.11)
 
 Art. 36
 
@@ -938,12 +943,22 @@ Conseil d'administration 2
 
 1 La CCAF est administrée par le Conseil d'administration de la CCAVS institué conformément à la loi
 
-du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation [P] .
+du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation [Q] .
 2…
 3…
 4…
 
-[P] Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (BLV 831.11)
+[Q] Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (BLV 831.11)
+
+4
+2
+5
+
+Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+14
 
 Art. 39
 
@@ -972,13 +987,6 @@ d.
 3 La CCAF est engagée à l'égard des tiers par deux membres du conseil d'administration de la CCAVS
 
 signant conjointement.
-2
-5
-
-Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-14
 
 4 Le conseil d'administration de la CCAVS soumet ses rapports et comptes annuels à l'approbation du
 
@@ -1011,10 +1019,13 @@ Art. 41a
 
 Tâches de contrôle et de surveillance 2, 5
 
-1 Le département, par le service en charge des assurances sociales, surveille et contrôle l'application
+1 Le département, par le service en charge des assurances sociales[P], surveille et contrôle l'application
 
 générale de la loi. Il peut déléguer à la CCAVS tout ou partie des tâches de surveillance et de contrôle.
 2 Il est notamment compétent pour :
+
+2
+5
 
 a.
 
@@ -1023,7 +1034,12 @@ la révocation de cette reconnaissance ;
 
 b.
 
-vérifier l'application de la loi par les caisses au sens de l'article 14 LAFam ;
+vérifier l'application de la loi par les caisses au sens de l'article 14 LAFam[A] ;
+
+Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+15
 
 c.
 
@@ -1033,7 +1049,7 @@ d.
 
 procéder à la révision des caisses et au contrôle des employeurs.
 
-3 Le règlement [F] précise les modalités y compris celles liées à l'établissement de conventions ou
+3 Le règlement [G] précise les modalités y compris celles liées à l'établissement de conventions ou
 
 l'octroi de mandats en vue de réaliser la mission de contrôle du département.
 
@@ -1041,17 +1057,11 @@ l'octroi de mandats en vue de réaliser la mission de contrôle du département.
 
 au sens de l'alinéa 2.
 
-[F] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
+[A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
 
 familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
-
-2
-5
-
-Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-15
+[P] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
 Art. 41b
 
@@ -1096,7 +1106,7 @@ Contrôle des employeurs 5
 
 1 Les caisses doivent contrôler périodiquement le respect des dispositions légales par les employeurs
 
-affiliés à la caisse de compensation pour allocations familiales, conformément à l'article 68 LAVS.
+affiliés à la caisse de compensation pour allocations familiales, conformément à l'article 68 LAVS[D].
 
 2 Le rapport de l'organe de révision mentionne si la caisse de compensation pour allocations familiales
 
@@ -1105,6 +1115,14 @@ a effectué le contrôle des employeurs conformément à la législation.
 3 Les contrôles des employeurs doivent en particulier porter sur les salaires soumis à l'AVS, sur le
 
 prélèvement des cotisations ainsi que sur le paiement des allocations familiales.
+
+[D] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+
+5
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+16
 
 Art. 42
 
@@ -1124,14 +1142,6 @@ régularisée.
 3 Les caisses professionnelles reconnues ne peuvent pas refuser l'affiliation d'un membre de
 
 l'association fondatrice.
-
-5
-2
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
-
-16
 
 4 Les caisses professionnelles sont tenues d'organiser le contrôle paritaire de leur gestion, lorsque le
 
@@ -1165,6 +1175,9 @@ Obligations des caisses de compensation pour allocations familiales professionne
 
 1 Les caisses au sens de l'article 14, lettre a) LAFam [A] doivent :
 
+2
+5
+
 a.
 
 faire homologuer par le département l'adoption et la révision de leurs statuts et règlements, ainsi que
@@ -1173,6 +1186,11 @@ le taux de cotisation et les montants des allocations ;
 b.
 
 adopter pour les taux de cotisations et d'allocations un barème uniforme pour tous les affiliés ;
+
+Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+17
 
 c.
 
@@ -1203,24 +1221,16 @@ h.
 effectuer le contrôle des employeurs, conformément à l'article 41c.
 [A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
 
-2
-5
-
-Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-17
-
 Art. 45
 
 Obligations des caisses de compensation pour allocations familiales gérées par
 des caisses de compensation AVS 5
 
-1 Les caisses au sens de l'article 14, lettre c) LAFam doivent respecter les dispositions de l'article 44,
+1 Les caisses au sens de l'article 14, lettre c) LAFam[A] doivent respecter les dispositions de l'article 44,
 
 alinéa 1, lettres c) à h) de la présente loi.
 
-2 Elles doivent s'annoncer auprès du département en charge de l'action sociale [Q] en joignant la
+2 Elles doivent s'annoncer auprès du département en charge de l'action sociale[P] en joignant la
 
 déclaration de satisfaire aux conditions de l'alinéa 1. L'annonce doit être effectuée au plus tard trois
 mois avant le début de leur activité.
@@ -1229,7 +1239,8 @@ mois avant le début de leur activité.
 l'alinéa 1 sont remplies. Il peut révoquer sa décision si ces conditions ne sont pas respectées et si,
 après une mise en demeure préalable écrite du département et écoulement du délai imparti à cet effet,
 la situation n'est pas régularisée.
-[Q] Département de la santé et de l'action sociale
+[A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[P] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
 Art. 46
 
@@ -1248,12 +1259,19 @@ l'application de la présente loi et à l'exécution de leurs tâches.
 
 renseignements complets sur sa situation personnelle et financière.
 
+5
+2
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+
+18
+
 4 Elle signale sans retard tout changement de sa situation pouvant entraîner la réduction ou la
 
 suppression de ladite prestation.
 
 [C] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
-
 [D] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 46a
@@ -1271,15 +1289,6 @@ documents nécessaires à établir son droit à la prestation financière.
 
 déjà, l'autorité compétente peut exiger de cette dernière qu'elle autorise des personnes ou instances
 nommément désignées à fournir tout renseignement relatif à établir son droit à la prestation financière.
-
-5
-2
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
-
-18
-
 3 Pour fixer la prestation financière, l'administration fiscale fournit au moyen d'une procédure d'appel à
 
 l'autorité compétente les renseignements nécessaires concernant la personne sollicitant une aide.
@@ -1294,9 +1303,12 @@ Art. 47
 Voies de droit, restitution et dispositions pénales
 Procédure 5
 
-1 Les dispositions de la LPGA, à l'exception des articles 76, alinéa 2 et 78 s'appliquent par analogie aux
+1 Les dispositions de la LPGA[C], à l'exception des articles 76, alinéa 2 et 78 s'appliquent par analogie
 
-prestations prévues par la présente loi qui ne relèvent pas de la LAFam.
+aux prestations prévues par la présente loi qui ne relèvent pas de la LAFam[A].
+[A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+
+[C] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
 
 Art. 48
 
@@ -1305,24 +1317,31 @@ Contravention de droit cantonal
 1 Celui qui, pour se procurer ou procurer à un tiers un avantage illicite, aura sciemment contrevenu aux
 
 dispositions des Titres III et IV de la présente loi, sera puni d'une amende d'un montant de dix mille
-francs au plus. La poursuite a lieu conformément à la loi sur les contraventions.
+francs au plus. La poursuite a lieu conformément à la loi sur les contraventions[R].
+[R] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+
+5
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+19
 
 Titre VI
 48a
 
 Dispositions finales et transitoires
-Dispositions transitoires de la loi du 11 décembre 2012[R]
+Dispositions transitoires de la loi du 11 décembre 2012[S]
 
 1 Les familles bénéficiant de l'allocation augmentée au sens de l'article 3, alinéa 1 ter de la loi, pour
 
 jeunes en formation et pour lesquelles, du fait de la modification du montant de l'allocation augmentée,
 le montant total des allocations familiales reçues serait diminué, restent au bénéfice du montant versé
 précédemment.
-[R] Correspond à l'article 2 de la loi modifiante du 11.12.2012
+[S] Correspond à l'article 2 de la loi modifiante du 11.12.2012
 
 48b
 
-Dispositions transitoires de la loi du 29 septembre 2015[S]
+Dispositions transitoires de la loi du 29 septembre 2015[T]
 
 1 Le montant minimum de l'allocation pour enfant au sens de l'article 3, alinéa 1, de la loi s'élève
 
@@ -1337,17 +1356,11 @@ la loi s'élève à 300 francs jusqu'au 31 août 2016. Il est fixé à 330 franc
 
 à 140 francs jusqu'au 31 août 2016. Cette augmentation est fixée à 120 francs à compter du 1er
 septembre 2016 et à 80 francs du 1er janvier 2019 au 31 décembre 2021.
-[S] Correspond à l'article 2 de la loi modifiante du 29.09.2015
-
-5
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-19
+[T] Correspond à l'article 2 de la loi modifiante du 29.09.2015
 
 48c
 
-Dispositions transitoires de la loi du 29 septembre 2015[T]
+Dispositions transitoires de la loi du 29 septembre 2015[U]
 
 1 La charge financière en lien avec les hausses suivantes est supportée par l'Etat pour la période
 
@@ -1366,17 +1379,19 @@ baisse de l'allocation augmentée de 140 à 120 francs.
 
 2 Le Conseil d'Etat fixe les modalités de prise en charge des montants correspondants.
 
-[T] Correspond à l'article 3 de la loi modifiante du 29.09.2015
+[U] Correspond à l'article 3 de la loi modifiante du 29.09.2015
 
 48d
 
-Dispositions transitoires de la loi du 29 septembre 2015[U]
+Dispositions transitoires de la loi du 29 septembre 2015[V]
 
 1 Le montant total des allocations perçues par un ayant droit au 31 décembre 2021 ne sera pas réduit
 
 conformément aux nouvelles dispositions en vigueur dès le 1er janvier 2022, tant et aussi longtemps
 que le nombre d'enfants de la famille et le type d'allocations versées restent identiques.
-[U] Correspond à l'article 4 de la loi modifiante du 29.09.2015
+[V] Correspond à l'article 4 de la loi modifiante du 29.09.2015
+
+20
 
 Art. 49
 
@@ -1393,4 +1408,4 @@ Entrée en vigueur et exécution
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-20
+21
