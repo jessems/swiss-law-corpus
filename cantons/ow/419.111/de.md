@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "419.111"
 title: "Ausführungsbestimmungen über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2017-02-09"
-source: "https://gdb.ow.ch/api/de/texts_of_law/419.111/versions/1178/show_as_json"
+version: "2020-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/419.111/versions/1405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13269"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Ausrichtung von Ausbildungsbeiträgen
 
-vom 10.06.2014 (Stand 09.02.2017)
+vom 10.06.2014 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -91,7 +91,7 @@ beschliesst:
 <sup>1</sup> Als allgemeine Lebenshaltungskosten werden folgende Beträge anerkannt:
 
 - a. Krankenkassenprämie abzüglich der entsprechenden, ausbezahlten Prämienverbilligung;
-- b. übrige Kosten wie Kleider, Wäsche und Taschengeld: bis 18 Jahre 0 Franken, ab 18 Jahren 2 500 Franken.
+- b. \* übrige Kosten wie Kleider, Wäsche und Taschengeld: 2 500 Franken.
 
 <sup>2</sup> Ist der gesuchstellenden Person das Wohnen bei den Erziehungsberechtigten aus Gründen wie Alter oder persönlicher Verhältnisse nicht zumutbar, werden die Lebenshaltungskosten mit folgenden Pauschalbeträgen berücksichtigt:
 
@@ -149,15 +149,15 @@ beschliesst:
 
 ###### Art. 14 Verzinsung
 
-<sup>1</sup> Darlehen sind ab dem auf den Abschluss oder Abbruch der Ausbildung folgenden Monat zu verzinsen. Der Beginn der Verzinsung kann in begründeten Fällen aufgeschoben werden.
+<sup>1</sup> Darlehen sind erstmals ab 1. Dezember nach Abschluss oder Abbruch der Ausbildung zu verzinsen. Der Beginn der Verzinsung kann in begründeten Fällen aufgeschoben werden. \*
 
 <sup>2</sup> Zur Anwendung kommt der Zinssatz “variable Hypotheken – Hypothek Wohnbau” der Obwaldner Kantonalbank. Stichtag für die Festlegung des Satzes ist jeweils der 1. Oktober.
 
 ###### Art. 15 Beginn der Rückzahlungspflicht
 
-<sup>1</sup> Die Rückzahlungspflicht beginnt spätestens ein Jahr nach Abschluss oder Abbruch der Ausbildung. Die Darlehen sind innerhalb von höchstens sechs Jahren nach Abschluss oder Abbruch der Ausbildung in Raten zurückzuzahlen. Die jährliche Rückzahlungsrate beträgt mindestens 1 000 Franken.
+<sup>1</sup> Die Rückzahlungspflicht beginnt am 1. Dezember nach Abschluss oder Abbruch der Ausbildung. Die Darlehen sind innerhalb von sechs Jahren seit Beginn der Rückzahlungspflicht in Raten zurückzuzahlen. Die jährliche Rückzahlungsrate beträgt mindestens 1 000 Franken. \*
 
-<sup>2</sup> Die Fachstelle Ausbildungsbeiträge vereinbart den Beginn der Rückzahlungspflicht im Darlehensvertrag.
+<sup>2</sup> Die Fachstelle Ausbildungsbeiträge regelt die Rückzahlungsmodalitäten. \*
 
 # 5. Verfahren
 
@@ -199,7 +199,9 @@ AB über Ausbildungsbeiträge vom 30. Juni 1992 ( OGS 1993, 41, OGS 1997, 100, O
 
 Geändert durch:
 
-Nachtrag vom 7. Februar 2017, in Kraft seit 9. Februar 2017 (OGS 2017, 7)
+Nachtrag vom 7. Februar 2017, in Kraft seit 9. Februar 2017 (OGS 2017, 7),
+
+Nachtrag vom 10. Dezember 2019, in Kraft seit 1. Januar 2020 (OGS 2019, 58)
 
 OGS 2014, 28
 
@@ -209,12 +211,20 @@ OGS 2014, 28
 |---|---|---|---|---|
 | 10.06.2014 | 01.08.2014 | Erlass | Erstfassung | OGS 2014, 28 |
 | 07.02.2017 | 09.02.2017 | Art. 13 Abs. 1 | geändert | OGS 2017, 7 |
+| 10.12.2019 | 01.01.2020 | Art. 8 Abs. 1, b. | geändert | OGS 2019, 58 |
+| 10.12.2019 | 01.01.2020 | Art. 14 Abs. 1 | geändert | OGS 2019, 58 |
+| 10.12.2019 | 01.01.2020 | Art. 15 Abs. 1 | geändert | OGS 2019, 58 |
+| 10.12.2019 | 01.01.2020 | Art. 15 Abs. 2 | geändert | OGS 2019, 58 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.06.2014 | 01.08.2014 | Erstfassung | OGS 2014, 28 |
+| Art. 8 Abs. 1, b. | 10.12.2019 | 01.01.2020 | geändert | OGS 2019, 58 |
 | Art. 13 Abs. 1 | 07.02.2017 | 09.02.2017 | geändert | OGS 2017, 7 |
+| Art. 14 Abs. 1 | 10.12.2019 | 01.01.2020 | geändert | OGS 2019, 58 |
+| Art. 15 Abs. 1 | 10.12.2019 | 01.01.2020 | geändert | OGS 2019, 58 |
+| Art. 15 Abs. 2 | 10.12.2019 | 01.01.2020 | geändert | OGS 2019, 58 |
 
 [^1]: GDB 419.11
