@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.100"
 title: "Kantonales Waldgesetz"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/40105/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/40106/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7781"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.100
 
 Lescha chantunala davart il guaud (LCG)
-dals 11-06-2012 (versiun dals 01-01-2013)
+dals 11-06-2012 (versiun dals 01-01-2020)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 50 da la lescha federala davart il guaud 2) e sin l'art. 31 al. 1 da la
@@ -741,9 +741,10 @@ chantunal.
 Art. 61
 Autoritads penalas
 1
-Surpassaments tenor l'artitgel 34 vegnan giuditgads da las vischnancas,
-uschenavant ch'i vegn applitgada la procedura da multas disciplinaras tenor il dretg
-federal.
+Las vischnancas èn cumpetentas per incassar multas disciplinaras tenor la
+legislaziun federala davart las multas disciplinaras 1). *
+1bis
+La procedura sa drizza tenor la lescha federala davart las multas disciplinaras 2). *
 2
 La persecuziun ed il giudicament da las ulteriuras cuntravenziuns cunter il dretg
 forestal èn chaussa da las autoritads penalas ordinarias.
@@ -755,7 +756,13 @@ Il departament po ordinar ch'il stadi legal vegnia restabilì.
 En cas d'omissiun ha lieu in'execuziun d'uffizi sin donn e cust da las persunas che
 fissan obligadas da restabilir il stadi legal.
 
+1)
+2)
+
 14
+
+CS 741.03; 741.031
+CS 741.03
 
 920.100
 10. Disposiziuns finalas
@@ -798,37 +805,55 @@ mess en vigur cun CR dals 6 da november 202 per il 1. da schaner 2013
 Tabella da las modificaziuns - tenor conclus
 Conclus
 11-06-2012
+31-08-2018
+31-08-2018
 
 16
 
 Entrada en vigur
 01-01-2013
+01-01-2020
+01-01-2020
 
 Element
 relasch
+Art. 61 al. 1
+Art. 61 al. 1bis
 
 Modificaziun
 emprima versiun
+midada
+integraziun
 
 Publicaziun en la CUL
--
+2019-029
+2019-029
 
 920.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 61 al. 1
+Art. 61 al. 1bis
 
 Conclus
 11-06-2012
+31-08-2018
+31-08-2018
 
 Entrada en vigur
 01-01-2013
+01-01-2020
+01-01-2020
 
 Modificaziun
 emprima versiun
+midada
+integraziun
 
 Publicaziun en la CUL
--
+2019-029
+2019-029
 
 17
