@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "840.15.1"
 title: "RÈGLEMENT d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/105155/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/219214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20109"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 15.11.2019
+Entrée en vigueur dès le 01.01.2020 jusqu'au 30.06.2022 (Actuelle)
+Document généré le : 17.06.2022
 
 RÈGLEMENT
 840.15.1
@@ -21,7 +21,6 @@ du 25 octobre 2017
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (LPPPL)[A]
 vu le préavis du Département des institutions et de la sécurité
-
 arrête
 [A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
@@ -31,7 +30,8 @@ Autorité compétente
 
 1 Le département en charge du logement (ci-après : le département) exerce les compétences que lui
 
-attribue la LPPPL par l'intermédiaire de son service en charge du logement (ci-après : le service).
+attribue la LPPPL[A] par l'intermédiaire de son service en charge du logement (ci-après : le service).
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
 Chapitre I
 Art. 2
@@ -39,7 +39,7 @@ Art. 2
 Préservation du parc locatif
 Champ d'application territorial
 
-1 Le Conseil d'Etat publie la liste des districts concernés par la pénurie au sens de l'article 2 LPPPL en
+1 Le Conseil d'Etat publie la liste des districts concernés par la pénurie au sens de l'article 2 LPPPL[A] en
 
 principe en janvier de chaque année ; elle vaut pour l'année en cours.
 
@@ -56,6 +56,9 @@ l'article 2, alinéa 2 de la LPPPL ou en être retiré, adresse sa requête moti
 termes des besoins de la population, de taux de logements vacants sur le territoire, de planification
 (plans de quartier récemment adoptés ou en cours d'élaboration, etc.) ou de permis de construire
 récemment délivrés pour la construction de logements en location.
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
+
+1
 
 Art. 3
 
@@ -65,13 +68,11 @@ Calcul de la valeur à neuf assurance incendie
 
 correspond au ratio de la partie logement, y compris les parties communes, caves ou galetas.
 
-1
-
 2 L'indice ECA de référence (base 100 = 1990) est celui valable au jour où le propriétaire dépose sa
 
 demande de démolition, de rénovation, de transformation, de changement d'affectation ou d'aliénation
 aux autorités compétentes ou accomplit l'acte qui, sans exclusion au sens de l'article 3, alinéa 1, lettre
-c LPPPL, serait soumis à cette loi.
+c LPPPL[A], serait soumis à cette loi.
 3 Le propriétaire produit les documents justificatifs en particulier la police ECA complète, avec le détail
 
 des volumes et valeurs, aux autorités concernées, notamment la commune et le département en
@@ -83,6 +84,7 @@ rénové, transformé ou reconstruit après démolition, le propriétaire ne peu
 de cet immeuble rénové, transformé ou reconstruit serait supérieure à la valeur à neuf assurance
 incendie de référence pour échapper au contrôle des loyers ; il ne pourra pas non plus se prévaloir de
 cette valeur de référence pour vendre un appartement loué soumis à un tel contrôle du loyer.
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
 Art. 4
 
@@ -108,10 +110,11 @@ Art. 6
 
 Principe de l'assujettissement
 
-1 Lorsqu'il existe un doute sur le principe de l'assujettissement à la loi en cas de démolition, de
+1 Lorsqu'il existe un doute sur le principe de l'assujettissement à la loi[A] en cas de démolition, de
 
 transformation, de rénovation, de changement d'affectation ou d'aliénation, le propriétaire peut
 demander au département de statuer.
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
 Art. 7
 
@@ -128,6 +131,8 @@ b.
 une copie récente de la police assurance incendie (ECA) complète, avec le détail des volumes et
 valeurs ;
 
+2
+
 c.
 
 un rapport technique ou une expertise sur l'état de l'immeuble ;
@@ -138,10 +143,8 @@ un descriptif des travaux et des coûts ;
 
 e.
 
-un jeu de plans au 1 : 100 avec l'état ancien en teinte grise, les parties démolies en teinte jaune
-et les modifications projetées en teinte rouge.
-
-2
+un jeu de plans au 1 : 100 avec l'état ancien en teinte grise, les parties démolies en teinte jaune et les
+modifications projetées en teinte rouge.
 
 Art. 8
 
@@ -160,8 +163,8 @@ les motifs et le bénéficiaire de la demande ;
 c.
 
 en cas de travaux, le descriptif et le coût de ces derniers et un jeu de plans au 1 : 100, avec l'état
-ancien en teinte grise, les parties démolies en teinte jaune et les modifications projetées en
-teinte rouge.
+ancien en teinte grise, les parties démolies en teinte jaune et les modifications projetées en teinte
+rouge.
 
 Art. 9
 
@@ -192,8 +195,8 @@ un descriptif des travaux et des coûts ;
 
 f.
 
-en cas de restructuration ou de transformation, un jeu de plans au 1 : 100, avec l'état ancien en
-teinte grise, les parties démolies en teinte jaune et les modifications projetées en teinte rouge.
+en cas de restructuration ou de transformation, un jeu de plans au 1 : 100, avec l'état ancien en teinte
+grise, les parties démolies en teinte jaune et les modifications projetées en teinte rouge.
 
 Art. 10
 
@@ -212,6 +215,9 @@ démarches entreprises auprès des locataires, notamment une copie des informati
 type adressés à ces derniers. Lorsque cela s'avère indispensable à l'analyse d'un dossier, notamment
 sous l'angle de l'appréciation technique des travaux, le département peut requérir du propriétaire qu'il
 lui communique les réponses reçues des locataires.
+
+3
+
 3 L'information chiffrée du propriétaire relative à la répercussion probable sur le revenu locatif annuel
 
 net des logements de l'immeuble peut s'exprimer en CHF ou en CHF m²/an, et dans tous les cas, en
@@ -223,13 +229,13 @@ Préavis communal
 
 1 La commune motive son préavis lorsque son appréciation découle du critère de l'intérêt général, au
 
-sens de l'article 13, alinéa 1, lettre b de la loi.
-
-3
+sens de l'article 13, alinéa 1, lettre b de la loi[A].
 
 2 La commune requiert du propriétaire tout complément d'information qu'elle juge utile à
 
 l'établissement de son préavis.
+
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
 Art. 12
 
@@ -283,6 +289,7 @@ soustrait du marché de la location d'habitation ordinaire.
 logements du parc standard de la location par leur mise à disposition sous forme de location meublée
 avec services ou sur des plateformes d'économie collaborative. Une offre occasionnelle ou de brève
 durée est tolérée.
+4
 
 Art. 16
 
@@ -291,14 +298,18 @@ Affectation temporaire en logement – rôle des communes
 1 En tant qu'autorité compétente pour délivrer les permis de construire, d'habiter ou d'utiliser, la
 
 commune du lieu de situation de l'immeuble est responsable de l'application de l'article 12,
-alinéa 2 LPPPL.
+alinéa 2 LPPPL[A].
 
 2 Le propriétaire a l'obligation d'annoncer à la commune tout nouveau changement d'affectation dont il
 
 aurait connaissance, avec ou sans travaux, les procédures liées à la législation sur l'aménagement du
-territoire et les constructions étant réservées.
+territoire et les constructions[B] étant réservées.
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
-4
+[B] Loi du 04.12.1985 l'aménagement du territoire et les constructions (BLV 700.11); règlement du
+
+19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les
+constructions (BLV 700.11.1)
 
 Art. 17
 
@@ -338,6 +349,8 @@ d'évacuation des déchets). Ce sera le cas, notamment, lorsqu'un immeuble aura 
 manifestement surfait ou que les loyers avant travaux sont excessifs en regard de la valeur objective
 de l'immeuble.
 
+5
+
 Art. 19
 
 Modification du projet et imprévus en cours d'exécution
@@ -364,9 +377,8 @@ propres et exclusifs.
 2 Si le bénéficiaire n'a plus besoin des locaux, le propriétaire en informe le département et les réaffecte
 
 immédiatement à leur vocation initiale de logement loué. L'appartement ainsi remis sur le marché fait
-l'objet d'un contrôle de son loyer conformément à l'article 14 LPPPL.
-
-5
+l'objet d'un contrôle de son loyer conformément à l'article 14 LPPPL[A].
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
 Art. 21
 
@@ -375,7 +387,8 @@ Vente de l'immeuble durant la période de contrôle
 1 La vente de l'immeuble en cours de travaux ou durant la période de contrôle instaurée par le
 
 département ne peut être admise que pour autant que l'acquéreur reprenne expressément, dans une
-clause de l'acte de vente, les obligations du vendeur découlant de l'application de la loi.
+clause de l'acte de vente, les obligations du vendeur découlant de l'application de la loi[A].
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
 Art. 22
 
@@ -395,7 +408,8 @@ Conditions
 
 chauffage et d'eau chaude, ni les taxes d'épuration et d'évacuation des déchets) maximum sur la base
 de son appréciation de la valeur objective du logement. Il applique les mêmes critères que ceux pris en
-compte en cas de travaux de rénovation, de transformation ou de démolition soumis à la LPPPL.
+compte en cas de travaux de rénovation, de transformation ou de démolition soumis à la LPPPL[A].
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
 Art. 24
 
@@ -404,6 +418,8 @@ Interventions entreprises sans autorisation – rôle des communes
 1 La commune signale sans délai au département les interventions entreprises sans autorisation et
 
 contrôle l'exécution des travaux ayant fait l'objet d'une autorisation.
+
+6
 
 Chapitre II
 Art. 25
@@ -416,8 +432,8 @@ Logements à loyers abordables (LLA)
 
 a.
 
-aussi longtemps que l'imposent les plans et règlements d'affectation fixant des quotas de LUP,
-au sens de l'article 28, alinéa 1, lettre b LPPPL ;
+aussi longtemps que l'imposent les plans et règlements d'affectation fixant des quotas de LUP, au
+sens de l'article 28, alinéa 1, lettre b LPPPL[A] ;
 
 b.
 
@@ -426,8 +442,8 @@ reconnaissance d'utilité publique lui a été octroyée.
 
 2 Les logements construits ou rénovés grâce à une aide financière au sens de la loi
 
-du 9 septembre 1975 sur le logement (LL), à la fin de la période de contrôle du loyer fondée sur cette loi,
-acquièrent d'office le statut de LLA s'ils sont inclus dans des quotas de LUP au sens de l'article 28,
+du 9 septembre 1975 sur le logement (LL)[C], à la fin de la période de contrôle du loyer fondée sur cette
+loi, acquièrent d'office le statut de LLA s'ils sont inclus dans des quotas de LUP au sens de l'article 28,
 alinéa 1, lettre b LPPPL ou s'ils ont bénéficié d'un bonus de surface brute de plancher, au sens des
 articles 28, alinéa 1, lettre a et 29, alinéa 1 LPPPL.
 3 Les logements visés à l'article 27, alinéa 1, lettres b et c LPPPL qui ne bénéficient d'aucune aide
@@ -438,12 +454,12 @@ dans le présent règlement en matière de LLA.
 
 le statut de LLA jusqu'à ce que 25 ans se soient écoulés depuis la première mise en location à un loyer
 contrôlé sur la base de la LL.
-6
-
 5 Le contrôle du respect des obligations découlant du statut de LLA visés à l'alinéa 1a, est réalisé par le
 
 département durant les 25 premières années. Il incombe ensuite à la commune du lieu de situation des
 logements.
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
+[C] Loi du 09.09.1975 sur le logement (BLV 840.11)
 
 Art. 26
 
@@ -467,6 +483,9 @@ Limites des surfaces
 édition 2003 :
 
 1 pièce2 pièces3 pièces4 pièces5 pièces
+
+7
+
 Min. 30 m2 50 m2
 
 60 m2
@@ -504,7 +523,7 @@ logements protégés répondant aux critères LLA.
 
 Art. 28
 
-Limites des loyers
+Limites des loyers 2
 
 1 Les loyers des LLA ne sont pas soumis au contrôle de l'Etat. Cependant, le revenu locatif annuel des
 
@@ -515,8 +534,6 @@ LLA de l'immeuble doit respecter les plafonds fixés à l'alinéa 2.
 compris à l'exception des frais de chauffage et d'eau chaude et des taxes d'épuration et d'évacuation
 des déchets, ne peuvent pas dépasser les limites définies par le tableau ci-dessous, en fonction de la
 taille et de la situation géographique du LLA (CHF m²/an) :
-7
-
 Zone géographique / Collocation de la commune
 VI
 
@@ -603,6 +620,12 @@ Type CHF m2/anCHF m2/anCHF m2/anCHF m2/anCHF m2/anCHF m2/an
 
 3 Les limites de l'alinéa 2 sont fondées sur les indices suivants:
 
+2
+
+Modifié par le règlement du 09.10.2019 entré en vigueur le 01.01.2020
+
+8
+
 -
 
 Indice suisse des prix à la consommation (ISPC) mars 2017 = 100.7 (indice de base 100.0 =
@@ -610,8 +633,8 @@ décembre 2015)
 
 -
 
-Indice zurichois (indice ZH) des coûts de la construction : avril 2016 = 99.2 (indice de
-base 100.0 = avril 2010)
+Indice zurichois (indice ZH) des coûts de la construction : avril 2016 = 99.2 (indice de base 100.0 =
+avril 2010)
 
 4 Les zones géographiques sont celles établies par l'office fédéral en charge du logement dans le cadre
 
@@ -622,8 +645,10 @@ l'alinéa 2 d'au maximum 5 %, en fonction de performances énergétiques accrues
 
 6 Le service peut, sur production d'une analyse spécifique, augmenter les valeurs plafond de
 
-l'alinéa 2 d'au maximum 5% pour tenir compte des caractéristiques des logements protégés ainsi que
-des logements pour étudiants.
+l'alinéa 2 d'au maximum 5 % pour tenir compte des caractéristiques des logements protégés, des
+logements pour étudiants ou des logements d'une société coopérative reconnue d'utilité publique par
+la Confédération et ayant adhéré à la charte vaudoise pour la promotion des logements coopératifs
+innovants et participatifs.
 7 Les valeurs plafond de l'alinéa 2 sont augmentées de 5% pour les LLA non soumis à quotas qui ne
 
 sont pas des logements protégés ni pour étudiants.
@@ -645,8 +670,6 @@ département, au 1er septembre de chaque année, en tenant compte de 80% de l'é
 notamment en cas de variation rapide, de revalorisation ou de dévalorisation persistante par rapport à
 celui pris en compte en dernier lieu, le Conseil d'Etat peut, après consultation de la CCCL, ordonner une
 adaptation des limites de loyers au nouvel état de fait.
-
-8
 
 Art. 30
 
@@ -673,6 +696,9 @@ compté à 80%.
 
 rapide, de revalorisation ou de dévalorisation persistante de ce taux par rapport à celui pris en compte
 en dernier lieu, le département peut adapter ce plafond au nouvel état de fait.
+
+9
+
 3 La variation est calculée annuellement par le département et communiquée au propriétaire ou à son
 
 mandataire jusqu'au 30 juin de l'année considérée.
@@ -705,7 +731,7 @@ Droit de préemption exercé par la commune
 
 1 Au moins 70 % des SUP selon la norme SIA 416 édition 2003, existantes sur un bien-fonds acquis au
 
-moyen du droit de préemption prévu par les articles 31 et suivants de la loi doivent être vouées aux
+moyen du droit de préemption prévu par les articles 31 et suivants de la loi[A] doivent être vouées aux
 LUP. Ce ratio est ramené à 65 % dans le cas où une part de ces surfaces de plancher est affectée à
 d'autres fonctions que l'habitation.
 2 Les nouvelles SUP selon la norme SIA 416 édition 2003 construites sur un bien-fonds acquis au
@@ -716,7 +742,7 @@ LUP au moins à 75%, sous réserve du cas d'application de l'article 35, alinéa
 
 reconnaitre le caractère d'utilité publique. Sur demande motivée, le département peut prolonger ce
 délai de 2 ans au maximum.
-9
+[A] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
 Chapitre III
 Art. 35
