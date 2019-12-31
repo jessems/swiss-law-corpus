@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/1911/show_as_json"
+version: "2020-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2125/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Erg
 
 (Ergänzungsleistungsverordnung, ELV)
 
-Vom 27.11.2007 (Stand 01.01.2017)
+Vom 27.11.2007 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -252,14 +252,14 @@ verordnet:
 - c. KLV (Pflege)
   -  Stufe 1
   -  Stufe 2
-  -  Stufe 3
-  -  ab Stufe 4
+  -  ab Stufe 3
+  -  …
 
 <sup>2</sup> Dabei gilt:
 
 - 1. \* Bei der Berechnung der EL werden grundsätzlich diejenigen plausibilisierten Pensionstaxen übernommen, die im jeweiligen Heim im Jahr 2005 Gültigkeit hatten, jedoch höchstens bis zum Maximalbetrag (92.85 Fr.). Spätere Taxerhöhungen bis zum Maximalbeitrag sind nur massgebend, soweit sie vom Departement als begründet erachtet wurden.
 - 2. \* Die Beiträge für die Pension und die Betreuungs- und N-KLV werden anhand des Landesindexes der Konsumentenpreise indexiert (100 Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um mehr als fünf Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
-- 3. Beiträge an die berechtigten Pflegekosten werden nur ausgerichtet, soweit die Krankenversichererbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG). Als berechtigt gelten die effektiven Pflegekosten bis zum Maximalwert von 0.84 Franken je Pflegeminute.
+- 3. \* Beiträge an die berechtigten Pflegekosten (Ø Pflegeminuten pro Stufe x 1.10 Franken) werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge (9.60 Franken pro Stufe) diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG; 23.04 Franken).
 
 ###### Art. A1-2 \* Betreuung von Kindern und Jugendlichen
 
@@ -390,6 +390,12 @@ SBE X/6 414
 | 01.12.2015 | 01.01.2016 | Art. A1-2 | eingefügt | SBE 2015 58 |
 | 22.11.2016 | 01.01.2017 | Art. 1 Abs. 1 | geändert | SBE 2016 28 |
 | 22.11.2016 | 01.01.2017 | Art. 21a | eingefügt | SBE 2016 28 |
+| 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 1, a. | geändert | SBE 2019 30 |
+| 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 1, c., 1. | geändert | SBE 2019 30 |
+| 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 1, c., 2. | geändert | SBE 2019 30 |
+| 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 1, c., 3. | geändert | SBE 2019 30 |
+| 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 1, c., 4. | aufgehoben | SBE 2019 30 |
+| 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 2, 3. | geändert | SBE 2019 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -459,8 +465,14 @@ SBE X/6 414
 | Art. A1-1 | 23.10.2012 | 01.01.2013 | totalrevidiert | SBE XII/5 |
 | Art. A1-1 | 01.12.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 58 |
 | Art. A1-1 Abs. 1, a. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
+| Art. A1-1 Abs. 1, a. | 01.10.2019 | 01.01.2020 | geändert | SBE 2019 30 |
+| Art. A1-1 Abs. 1, c., 1. | 01.10.2019 | 01.01.2020 | geändert | SBE 2019 30 |
+| Art. A1-1 Abs. 1, c., 2. | 01.10.2019 | 01.01.2020 | geändert | SBE 2019 30 |
+| Art. A1-1 Abs. 1, c., 3. | 01.10.2019 | 01.01.2020 | geändert | SBE 2019 30 |
+| Art. A1-1 Abs. 1, c., 4. | 01.10.2019 | 01.01.2020 | aufgehoben | SBE 2019 30 |
 | Art. A1-1 Abs. 2, 1. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
 | Art. A1-1 Abs. 2, 2. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
+| Art. A1-1 Abs. 2, 3. | 01.10.2019 | 01.01.2020 | geändert | SBE 2019 30 |
 | Art. A1-2 | 01.12.2015 | 01.01.2016 | eingefügt | SBE 2015 58 |
 
 [^1]: GS VIII D/13/1
