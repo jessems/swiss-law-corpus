@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.07"
 title: "Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/4435/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/4882/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15762"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte
 
-Vom 01.07.1986 (Stand 01.01.2016)
+Vom 01.07.1986 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -124,6 +124,7 @@ beschliesst:
   -  der Inanspruchnahme der Verwandtenunterstützungspflicht,
   -  der Ausrichtung und Rückforderung von Genugtuung und Entschädigung nach Opferhilfegesetz[^13],
   -  der Ausrichtung und dem Inkasso von Alimentenbevorschussungen,
+  -  der Ausrichtung und Rückerstattung von Ergänzungsleistungen an einkommensschwache Familien,
   -  der Bewirtschaftung von Verlustscheinen in Zusammenhang mit diesen Aufgaben;
 - c) die Ausgleichskasse des Kantons Solothurn zur Abklärung der wirtschaftlichen Verhältnisse im Zusammenhang mit
   -  dem Vollzug der Prämienverbilligung in der obligatorischen Krankenpflegeversicherung,
@@ -212,6 +213,8 @@ GS 90, 494
 | 31.08.2015 | 01.01.2016 | § 5 Abs. 3 | eingefügt | GS 2015, 38 |
 | 31.08.2015 | 01.01.2016 | § 8 Abs. 1 | geändert | GS 2015, 38 |
 | 31.08.2015 | 01.01.2016 | § 9<sup>bis</sup> Abs. 1, a) | geändert | GS 2015, 38 |
+| 29.10.2019 | 01.01.2020 | § 9<sup>bis</sup> Abs. 1, b), 5. | geändert | GS 2019, 40 |
+| 29.10.2019 | 01.01.2020 | § 9<sup>bis</sup> Abs. 1, b), 6. | eingefügt | GS 2019, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -246,6 +249,8 @@ GS 90, 494
 | § 9<sup>bis</sup> | 26.09.2006 | 01.01.2007 | totalrevidiert | - |
 | § 9<sup>bis</sup> Abs. 1, a) | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 38 |
 | § 9<sup>bis</sup> Abs. 1, b) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 9<sup>bis</sup> Abs. 1, b), 5. | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
+| § 9<sup>bis</sup> Abs. 1, b), 6. | 29.10.2019 | 01.01.2020 | eingefügt | GS 2019, 40 |
 | § 9<sup>bis</sup> Abs. 1, h) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 9<sup>bis</sup> Abs. 1, i) | 29.10.2007 | 01.01.2008 | eingefügt | - |
 | § 9<sup>bis</sup> Abs. 1, j) | 29.10.2007 | 01.01.2008 | eingefügt | - |
