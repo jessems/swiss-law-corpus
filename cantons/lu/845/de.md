@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "845"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/58611/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/58612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11077"
 format: "pdf"
 ---
 
 Nr. 845
 Kantonale Tierseuchenverordnung
-vom 22. November 2011 (Stand 1. März 2019)
+vom 22. November 2011 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 59 Absatz 1 des Tierseuchengesetzes vom 1. Juli 1966 1 und auf die
@@ -319,7 +319,9 @@ Nebenprodukte bezeichneten Anlage zu übergeben.
 Die Verbringung von Grossvieh-Tierkörpern sowie von grösseren Mengen von Kleinvieh-Tierkörpern richtet sich nach den Weisungen der Entsorgungsanlage.
 3
 
-Die Inhaberinnen und Inhaber von Schlachtbetrieben und Metzgereien, die Direktvermarkterinnen und -vermarkter sowie die Halterinnen und Halter von aus wirtschaftlichen Gründen nicht zur Fleischgewinnung getöteten Tieren sind für die vorschriftsgemässe Entsorgung der bei ihnen anfallenden tierischen Nebenprodukte selbst verantwortlich.
+Die Inhaberinnen und Inhaber von Schlachtbetrieben und Metzgereien, die Direktvermarkterinnen und -vermarkter sowie die Halterinnen und Halter von aus wirtschaftlichen
+Gründen nicht zur Fleischgewinnung getöteten Tieren sind für die vorschriftsgemässe
+Entsorgung der bei ihnen anfallenden tierischen Nebenprodukte selbst verantwortlich.
 
 § 18
 
@@ -330,7 +332,9 @@ anderes vorgesehen ist.
 
 2
 
-Die Inhaberinnen und Inhaber von Schlachtbetrieben und Metzgereien, die Direktvermarkterinnen und -vermarkter sowie die Halterinnen und Halter von aus wirtschaftlichen Gründen nicht zur Fleischgewinnung getöteten Tieren tragen die Kosten der Entsorgung und der von ihnen benützten Behälter.
+Die Inhaberinnen und Inhaber von Schlachtbetrieben und Metzgereien, die Direktvermarkterinnen und -vermarkter sowie die Halterinnen und Halter von aus wirtschaftlichen
+Gründen nicht zur Fleischgewinnung getöteten Tieren tragen die Kosten der Entsorgung
+und der von ihnen benützten Behälter.
 3
 
 Die Gemeinden können für das Verbringen von tierischen Nebenprodukten in die Sammelstelle sowie für spezielle Aufwendungen bei der Annahme und Entsorgung von Tierkörpern durch die Wasenmeisterinnen und -meister Gebühren erheben.
@@ -360,11 +364,10 @@ Beiträge
 Für Tierhaltungen im Kanton Luzern sind folgende Beiträge an die Tierseuchenkasse
 zu leisten:
 a. * Beiträge des Kantons
-1.
-Fr. 1.– je Einwohner und Einwohnerin
+1. * Fr. 2.– je Einwohner und Einwohnerin
 2.
 Fr. 0.– zusätzlicher Beitrag
-b. * Beitrag der Einwohnergemeinde: Fr. 1.– je Einwohner und Einwohnerin
+b. * Beitrag der Einwohnergemeinde: Fr. 2.– je Einwohner und Einwohnerin
 c. * Beitrag für Tiere der Rindergattung, inkl. Büffel, Yak, Bisons usw.: Fr. 4.– je Tier
 gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag bzw.
 für Bisons je Tier gemäss Bestand am Stichtag.
@@ -382,6 +385,7 @@ h. * Beitrag für Tiere der Equiden: Fr. 10.– je Tier gemäss Bestand am Stich
 i. * Beitrag für Geflügel: Fr. –.05 je Tier gemäss Durchschnittsbestand in den letzten
 12 Monaten vor dem Stichtag
 j. * Beitrag für Lamas und Alpakas: Fr. 2.– je Tier gemäss Bestand am Stichtag
+k. * Beitrag für Bienen: Fr. 5.– je Volk gemäss Bestand am Stichtag
 2
 Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen
 Daten der Dienststelle Landwirtschaft und Wald festgesetzt. Beiträge unter 20 Franken
@@ -396,7 +400,6 @@ Der Veterinärdienst sorgt für den Einzug der Beiträge. *
 
 Wird die Angabe der Tierzahlen anlässlich der ordentlichen Erhebung der Tierzahlen
 verweigert, werden die Kosten für den dadurch verursachten Zusatzaufwand zur Erhebung der Tierzahlen dem Tierhalter oder der Tierhalterin überbunden.
-
 13
 
 SR 916.441.22
@@ -553,6 +556,8 @@ Ingress
 § 16 Abs. 3
 § 19 Abs. 1
 § 20 Abs. 1, a.
+§ 20 Abs. 1, a., 1.
+§ 20 Abs. 1, b.
 § 20 Abs. 1, b.
 § 20 Abs. 1, c.
 § 20 Abs. 1, d.
@@ -562,6 +567,7 @@ Ingress
 § 20 Abs. 1, h.
 § 20 Abs. 1, i.
 § 20 Abs. 1, j.
+§ 20 Abs. 1, k.
 § 20 Abs. 3
 § 22
 § 22 Abs. 1
@@ -599,7 +605,9 @@ Beschlussdatum
 22.01.2019
 22.01.2019
 21.08.2012
+29.10.2019
 21.08.2012
+29.10.2019
 02.11.2012
 02.11.2012
 02.11.2012
@@ -608,6 +616,7 @@ Beschlussdatum
 02.11.2012
 02.11.2012
 02.11.2012
+29.10.2019
 22.01.2019
 22.01.2019
 22.01.2019
@@ -645,6 +654,9 @@ Inkrafttreten
 01.03.2019
 01.03.2019
 01.01.2012
+01.01.2020
+01.01.2012
+01.01.2020
 01.01.2012
 01.01.2012
 01.01.2012
@@ -653,7 +665,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
+01.01.2020
 01.03.2019
 01.03.2019
 01.03.2019
@@ -701,6 +713,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -737,7 +752,9 @@ G 2019-002
 G 2019-002
 G 2019-002
 G 2012 218
+G 2019-048
 G 2012 218
+G 2019-048
 G 2012 270
 G 2012 270
 G 2012 270
@@ -746,6 +763,7 @@ G 2012 270
 G 2012 270
 G 2012 270
 G 2012 270
+G 2019-048
 G 2019-002
 G 2019-002
 G 2019-002
@@ -808,6 +826,9 @@ Beschlussdatum
 22.01.2019
 22.01.2019
 22.01.2019
+29.10.2019
+29.10.2019
+29.10.2019
 
 Inkrafttreten
 01.01.2012
@@ -854,6 +875,9 @@ Inkrafttreten
 01.03.2019
 01.03.2019
 01.03.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -900,6 +924,9 @@ Ingress
 § 24 Abs. 2, b.
 § 24 Abs. 2, c.
 § 25 Abs. 1
+§ 20 Abs. 1, a., 1.
+§ 20 Abs. 1, b.
+§ 20 Abs. 1, k.
 
 Änderung
 Erstfassung
@@ -946,6 +973,9 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2011 345
@@ -992,3 +1022,6 @@ G 2019-002
 G 2019-002
 G 2019-002
 G 2019-002
+G 2019-048
+G 2019-048
+G 2019-048
