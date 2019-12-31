@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/4803/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/4867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.01.2019)
+Vom 29.10.2007 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>1</sup> Der Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Überprüfung der Aus- und Weiterbildungsverpflichtung werden an die Stiftung OdA Gesundheit und Soziales im Kanton Solothurn (SOdAS) delegiert.
 
-<sup>2</sup> Das Reglement der SOdAS über die Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung vom 24. August 2017 für verbindlich erklärt.
+<sup>2</sup> Das Reglement der SOdAS über die Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung vom 5. September 2019 für verbindlich erklärt.\*
 
 ###### § 3<sup>quater</sup>\* Mitwirkungspflicht und Datenbearbeitung bei der Aus- und Weiterbildung
 
@@ -1027,6 +1027,7 @@ GS 102, 237
 | 04.12.2018 | 01.01.2019 | Titel 4.6. | eingefügt | GS 2018, 27 |
 | 04.12.2018 | 01.01.2019 | § 91<sup>ter</sup> | eingefügt | GS 2018, 27 |
 | 04.12.2018 | 01.01.2019 | § 91<sup>quater</sup> | eingefügt | GS 2018, 27 |
+| 24.09.2019 | 01.01.2020 | § 3<sup>ter</sup> Abs. 2 | geändert | GS 2019, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1035,6 +1036,7 @@ GS 102, 237
 | Erlass | 29.10.2007 | 01.01.2008 | Erstfassung | GS 102, 237 |
 | § 3<sup>bis</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
 | § 3<sup>ter</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
+| § 3<sup>ter</sup> Abs. 2 | 24.09.2019 | 01.01.2020 | geändert | GS 2019, 36 |
 | § 3<sup>quater</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
 | § 6 | 17.06.2008 | 01.01.2009 | totalrevidiert | - |
 | § 6 Abs. 1 | 25.08.2014 | 01.01.2015 | geändert | GS 2014, 32 |
