@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/56088/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur la taxe des véhicules automobiles, des remorques et
 des bateaux (LTVRB)1)
 
 Etat au
-er
-1 janvier 2019
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -70,16 +69,10 @@ ces services de transport, pour autant qu'ils soient exclusivement utilisés à
 ces fins.
 1)
 
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 RLN XVI 588
-2)
-er
-Teneur selon L du 26 juin 1995 (FO 1995 N° 51) avec effet au 1 janvier 1996, L du 4
-er
-er
-novembre 2003 (FO 2003 N° 87) et L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1
+2) Teneur selon L du 26 juin 1995 (FO 1995 N° 51) avec effet au 1 er janvier 1996, L du 4
+novembre 2003 (FO 2003 N° 87) et L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1 er
 janvier 2014.
 
 1
@@ -161,15 +154,11 @@ Taxe = part fixe + part variable avec critère environnemental et d'usure.
 
 La désignation du département a été adaptée en application de l'article 2 de la L portant
 modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-er
-25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
+25 juin 2013 (FO 2013 N° 27), avec effet au 1er août 2013.
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
-er
-Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 1 octobre 2013 (FO 2013 N°
-er
-er
-42) avec effet au 1 janvier 2014 et L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1
+Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 1er octobre 2013 (FO 2013 N°
+42) avec effet au 1er janvier 2014 et L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er
 janvier 2018
 
 761.20
@@ -247,26 +236,11 @@ de 2 à 99 véhicules sous le même numéro de plaques.
 Art. 10 12)
 7)
 
-er
-
-er
-
-Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-er
-er
-Teneur selon L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-9)
-er
-er
-Teneur selon L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-10)
-er
-er
-Teneur selon L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-11)
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
+Abrogé par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
+Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
+9) Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
+10) Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014
+11) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
 8)
 
 3
@@ -294,10 +268,9 @@ compétente
 
 Art. 1313) 1La taxe est perçue et les plaques de contrôle ou les vignettes sont
 délivrées par le service cantonal des automobiles et de la navigation.
-2
-
 Le département peut déléguer cette compétence s’il s’agit d’un cyclomoteur.
 
+2
 3
 
 Le Conseil d'Etat peut prescrire dans un règlement spécial les mesures
@@ -324,9 +297,11 @@ supplémentaire égal au montant de cette taxe.
 produit de la
 taxe
 
-Art. 1615) 1Les 4% du produit des taxes, y compris les droits supplémentaires
-perçus en vertu de l'article précédent, sont versés dans un fonds spécial
-dénommé "fonds des routes communales", géré par l'Etat.
+Art. 1615) 1Les 3% du produit des taxes, y compris les droits supplémentaires
+perçus en vertu de l'article précédent, sont versés aux communes qui affectent
+le montant perçu à la planification, la construction, l’entretien constructif,
+l'aménagement, l'entretien courant et l'exploitation des routes sous leur
+responsabilité.
 2
 
 Le solde est attribué à l'Etat et le Conseil d'Etat décide de son utilisation.
@@ -344,17 +319,11 @@ des remorques et des bateaux est attribuée à l'entité qui gère ces tâches.
 
 Abrogé par L du 26 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
-14)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-er
-45) avec effet au 1 janvier 2011
-15)
-er
-Teneur selon L du 2 décembre 2008 (FO 2008 N° 56), modification temporaire du 1 janvier
-er
-2009 au 31 décembre 2011, L du 2 décembre 2009 (FO 2009 N° 49) et L du 1 octobre
-er
-2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
+14) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+45) avec effet au 1er janvier 2011
+15) Teneur selon L du 2 décembre 2009 (FO 2009 N° 49), L du 1er octobre 2013 (FO 2013 N°
+42) avec effet au 1er janvier 2014 et L du 21 janvier 2020 (RSN 735.10 ; FO 2020 N° 6) avec
+effet rétroactif au 1er janvier 2020
 13)
 
 4
@@ -423,7 +392,7 @@ exclusif qu'après l’écoulement du délai légal d'attente.
 
 Il n'a pas droit à un remplacement par équivalent.
 
-II Taxe sur les bateaux
+II. Taxe sur les bateaux
 1. Assujettissement
 
 Art. 1721) 1Les bateaux qui sont soumis à la surveillance du canton et qui ont
@@ -438,26 +407,13 @@ septembre. La taxe n'est pas remboursable en cas d'annulation du permis de
 navigation.
 16)
 
-er
-
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
-er
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
-18)
-er
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
-19)
-er
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
-20)
-er
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
-21)
-o
-er
-Teneur selon L du 26 mars 1996 (FO 1996 N 26) et L du 1 octobre 2013 (FO 2013 N°42)
-er
-avec effet au 1 janvier 2014
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
+18) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
+19) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+20) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
+21) Teneur selon L du 26 mars 1996 (FO 1996 N o 26) et L du 1er octobre 2013 (FO 2013 N°42)
+avec effet au 1er janvier 2014
 17)
 
 5
@@ -547,11 +503,8 @@ facturées au prix coûtant.
 22)
 
 Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
-er
-Teneur selon L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
-24)
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
+Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
+24) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
 23)
 
 6
@@ -622,24 +575,13 @@ Disposition finale à la modification du 28 mars 199532)
 25)
 
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-27)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-28)
-RSN 152.130
-29)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-30)
-RLN IX 30
-31)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-32)
-er
-Abrogée par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+27) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+28) RSN 152.130
+29) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+30) RLN IX 30
+31) Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+32) Abrogée par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 26)
 
 7
@@ -661,7 +603,7 @@ CO2 (g/km)
 
 01. Voiture de tourisme
 
-220.00 Valeur négative = 0
+235.00 Valeur négative = 0
 
 Age du
 véhicule
@@ -790,13 +732,9 @@ Aucun
 
 8
 
-er
-
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 janvier 2018, A du 22
-er
-décembre 2017 (FO 2017 N° 52) avec effet au 1 janvier 2018 et A du 14 novembre 2018
-er
-(FO 2018 N° 46) avec effet au 1 janvier 2019
+Teneur selon A du 22 décembre 2017 (FO 2017 N° 52) avec effet au 1 er janvier 2018, A du
+14 novembre 2018 (FO 2018 N° 46) avec effet au 1 er janvier 2019 et A du 23 octobre 2019
+(FO 2019 N° 43) avec effet au 1er janvier 2020
 
 761.20
 50. Machine de travail
