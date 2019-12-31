@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.23"
 title: "Verordnung über die Berufsmaturität des Kantons Basel-Landschaft"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/17706/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/252801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4096"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über die Berufsmaturität des Kantons Basel-Landschaft
 (Vo BM)
-Vom 10. März 2015 (Stand 1. Januar 2015)
-
+Vom 10. März 2015 (Stand 1. Januar 2020)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt
 auf
@@ -35,7 +34,8 @@ Diese Verordnung regelt für die eidgenössische Berufsmaturität die Aufnahme, 
 § 2
 Bildungsstandorte
 1
-Die Bildungs-, Kultur- und Sportdirektion legt fest, welche Ausrichtung der Berufsmaturität an welchem Standort angeboten wird.
+Die Bildungs-, Kultur- und Sportdirektion legt fest, welche Ausrichtung der
+Berufsmaturität an welchem Standort angeboten wird.
 
 2 Zulassungsvoraussetzungen und –verfahren
 § 3
@@ -60,18 +60,19 @@ GS 2015.015
 643.23
 
 2
-2
 
-Die Aufnahme in die Wirtschaftsmittelschule nach Abschluss eines Brückenangebots richtet sich nach den §§ 55 und 56 der Laufbahnverordnung1).
+Die Aufnahme in die Wirtschaftsmittelschule nach Abschluss eines Brückenangebots richtet sich nach § 55a der Laufbahnverordnung5). *
 3
-Alle weiteren Aufnahmen und Übertritte richten sich nach § 67 der Laufbahnverordnung2) sowie nach dem Reglement vom 15. Mai 20073) über die Aufnahmen und Übertritte an die Berufsmaturitätsschule (BM) und an die Wirtschaftsmittelschule (WMS).
+Alle weiteren Aufnahmen und Übertritte richten sich nach § 67 der Laufbahnverordnung6) sowie nach dem Reglement vom 15. Mai 20077) über die Aufnahmen und Übertritte an die Berufsmaturitätsschule (BM) und an die Wirtschaftsmittelschule (WMS).
+2
 
 3 Unterricht und Promotion
 § 4
 Unterricht
 1
 Der Inhalt, die Struktur und der Umfang des Unterrichts richten sich nach der
-Verordnung vom 24. Juni 20094) über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV), dem Rahmenlehrplan des Bundes vom
+Verordnung vom 24. Juni 20098) über die eidgenössische Berufsmaturität
+(Berufsmaturitätsverordnung, BMV), dem Rahmenlehrplan des Bundes vom
 18. Dezember 2012 und den von den Schulleitungskonferenzen der berufsbildenden Schulen der Kantone Basel-Landschaft (SKBB) und Basel-Stadt
 gemeinsam erlassenen kantonalen Fachlehrplänen und den von der Schulleitung der jeweiligen Schule erlassenen Schullehrplänen für die entsprechenden
 Berufsmaturitätsausrichtungen.
@@ -88,7 +89,7 @@ Englisch (3. Sprache).
 § 6
 Promotion
 1
-Die Promotion richtet sich nach Artikel 17 der Berufsmaturitätsverordnung5).
+Die Promotion richtet sich nach Artikel 17 der Berufsmaturitätsverordnung9).
 
 4 Berufsmaturitätsprüfung
 § 7
@@ -97,11 +98,11 @@ Zulassung
 Zur Prüfung zugelassen werden Lernende, die den Unterricht in einer nachfolgend genannten Ausbildungsform und Ausbildungsinstitution besucht haben:
 a.
 im Rahmen der beruflichen Grundbildung in lehrbegleitenden Berufsmaturitätsschulen;
-1)
-2)
-3)
-4)
 5)
+6)
+7)
+8)
+9)
 
 SGS 640.21, GS 38.0147
 SGS 640.21, GS 38.0147
@@ -124,7 +125,8 @@ das Betriebspraktikum über einen gültigen Praktikumsvertrag verfügen;
 c.
 nach einer beruflichen Grundbildung in Lehrgängen an Vollzeit- oder Teilzeitschulen.
 2
-Der ordnungsgemässe Besuch des Berufsmaturitätsunterrichts nach einer beruflichen Grundbildung in Lehrgängen an Vollzeit- und Teilzeitschulen muss
+Der ordnungsgemässe Besuch des Berufsmaturitätsunterrichts nach einer
+beruflichen Grundbildung in Lehrgängen an Vollzeit- und Teilzeitschulen muss
 mindestens 80% des Gesamtunterrichts betragen. Die Schulleitung regelt die
 Anwesenheitspflicht in der Absenzenordnung.
 3
@@ -152,11 +154,12 @@ den abschliessenden Unterricht erteilt haben. Sie sind grundsätzlich für die
 Ausarbeitung der Prüfungsaufgaben, die Durchführung der Prüfung sowie die
 Korrektur und Bewertung verantwortlich und legen in Absprache mit den Expertinnen und Experten die Prüfungsnote fest.
 2
-Als Expertinnen und Experten werden in der Regel Dozierende der Fachhochschulen und Lehrpersonen von Gymnasien oder Berufsmaturitätsschulen eingesetzt. Sie werden durch die Prüfungsleitung ernannt.
+Als Expertinnen und Experten werden in der Regel Dozierende der Fachhochschulen und Lehrpersonen von Gymnasien oder Berufsmaturitätsschulen
+eingesetzt. Sie werden durch die Prüfungsleitung ernannt.
 3
 Schriftliche Prüfungen, die gemäss dem Rahmenlehrplan des Bundes dieselben Fachkompetenzen vorgeben, werden in der Regel je Fach unter der Leitung der Hauptexpertinnen oder -experten der Kantone Basel-Landschaft und
-Basel-Stadt durch die zuständigen Fachgruppen jeweils für alle Berufsmaturitätsausrichtungen gemeinsam erstellt. Die Schulleitungskonferenzen der berufsbildenden Schulen der Kantone Basel-Landschaft (SKBB) und Basel-Stadt
-entscheiden über Ausnahmen aus organisatorischen Gründen.
+Basel-Stadt durch die zuständigen Fachgruppen jeweils für alle Berufsmaturitätsausrichtungen gemeinsam erstellt. Die Schulleitungskonferenzen der
+berufsbildenden Schulen der Kantone Basel-Landschaft (SKBB) und BaselStadt entscheiden über Ausnahmen aus organisatorischen Gründen.
 4
 Schriftliche Prüfungen werden nach den Vorgaben der Bildungs-, Kultur- und
 Sportdirektion vierkantonal zusammen mit den Kantonen Aargau, Basel-Stadt
@@ -172,9 +175,10 @@ GS 2015.015
 § 10
 Prüfungsfächer und -stoff
 1
-Die Prüfungsfächer und der Prüfungsstoff richten sich nach Artikel 21 der Berufsmaturitätsverordnung1).
+Die Prüfungsfächer und der Prüfungsstoff richten sich nach Artikel 21 der
+Berufsmaturitätsverordnung10).
 2
-Eine allfällige Anerkennung von Fremdsprachendiplomen richtet sich nach Artikel 23 der Berufsmaturitätsverordnung 2). Über den Einbezug anerkannter
+Eine allfällige Anerkennung von Fremdsprachendiplomen richtet sich nach Artikel 23 der Berufsmaturitätsverordnung11). Über den Einbezug anerkannter
 Sprachdiplome in den Berufsmaturitätsabschluss mit oder ohne Einrechnung in
 die Fachnote entscheidet die Prüfungsleitung.
 § 11
@@ -213,16 +217,16 @@ Basel-Stadt, fest.
 Wer unentschuldigt oder ohne zwingende Gründe einer Prüfung fernbleibt
 oder von dieser zurücktritt, hat die Prüfung nicht bestanden. Die betroffene
 Prüfung gilt jedoch als absolviert.
-1) SR 412.103.1
-2) SR 412.103.1
+10) SR 412.103.1
+11) SR 412.103.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.015
 
-643.23
-
 5
+
+643.23
 
 § 13
 Unregelmässigkeiten, Unredlichkeiten
@@ -236,11 +240,12 @@ Die Wiederholung richtet sich nach § 19 dieser Verordnung.
 § 14
 Notenberechnung
 1
-Die Notenberechnung richtet sich nach Artikel 24 der Berufsmaturitätsverordnung1).
+Die Notenberechnung richtet sich nach Artikel 24 der Berufsmaturitätsverordnung12).
 § 15
 Bestehen der Prüfung
 1
-Das Bestehen der Berufsmaturitätsprüfung richtet sich nach Artikel 25 der Berufsmaturitätsverordnung2).
+Das Bestehen der Berufsmaturitätsprüfung richtet sich nach Artikel 25 der
+Berufsmaturitätsverordnung13).
 2
 Nach Abschluss der Prüfungen treten auf Einladung der Prüfungsleitung die
 Examinatorinnen und Examinatoren zu einer Prüfungskonferenz zusammen.
@@ -248,7 +253,7 @@ Examinatorinnen und Examinatoren zu einer Prüfungskonferenz zusammen.
 Diese überprüft die Abschlussnoten und stellt Antrag an die Prüfungsleitung
 zur Erteilung oder Verweigerung des Berufsmaturitätszeugnisses.
 4
-Ist eine der Bestehensvoraussetzungen gemäss Artikel 25 Berufsmaturitätsverordnung3) nicht erfüllt, würdigt die Prüfungskonferenz die Gesamtleistung
+Ist eine der Bestehensvoraussetzungen gemäss Artikel 25 Berufsmaturitätsverordnung14) nicht erfüllt, würdigt die Prüfungskonferenz die Gesamtleistung
 der Kandidatin oder des Kandidaten.
 5
 Die zuständige Prüfungsleitung entscheidet über das Bestehen oder Nichtbestehen der Berufsmaturitätsprüfung.
@@ -259,21 +264,17 @@ Die Prüfungsleitung eröffnet den Prüfungsentscheid schriftlich mit Rechtsmitt
 § 17
 Folgen des Nichtbestehens
 1
-Die Folgen des Nichtbestehens der Berufsmaturitätsprüfung während der beruflichen Grundbildung richten sich nach Artikel 27 der Berufsmaturitätsverordnung4).
+Die Folgen des Nichtbestehens der Berufsmaturitätsprüfung während der
+beruflichen Grundbildung richten sich nach Artikel 27 der Berufsmaturitätsverordnung15).
 2
 Wer den Berufsmaturitätsunterricht bis und mit Abschlussprüfungen besucht,
 gilt im Fach Allgemeinbildung als dispensiert, mit Ausnahme der Berufsgruppe
 Kaufleute.
 
-1)
-2)
-3)
-4)
-
-SR 412.103.1
-SR 412.103.1
-SR 412.103.1
-SR 412.103.1
+12) SR 412.103.1
+13) SR 412.103.1
+14) SR 412.103.1
+15) SR 412.103.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -294,8 +295,8 @@ der Berufsmaturität erfüllen, können auf Gesuch hin anstelle der Wiederholung
 der Berufsmaturitätsprüfung die nächstfolgende ordentliche Abschlussprüfung
 der beruflichen Grundbildung ablegen. Die zuständige Prüfungsleitung entscheidet über das Gesuch.
 2
-Für Lernende, die das Eidgenössische Fähigkeitszeugnis, nicht aber die Berufsmaturität, bestanden haben und die Berufsmaturitätsprüfung wiederholen,
-bleiben die Noten des bereits erworbenen Eidgenössischen Fähigkeitszeugnisses bestehen.
+Für Lernende, die das Eidgenössische Fähigkeitszeugnis, nicht aber die
+Berufsmaturität, bestanden haben und die Berufsmaturitätsprüfung wiederholen, bleiben die Noten des bereits erworbenen Eidgenössischen Fähigkeitszeugnisses bestehen.
 3
 Lernende der schulisch organisierten Grundbildung, die die schulischen Abschlussprüfungen nicht bestanden haben, können der Schulleitung im Einvernehmen mit dem Praktikumsbetrieb die Zulassung zum Betriebspraktikum beantragen:
 a.
@@ -304,13 +305,12 @@ Fächern;
 b.
 ohne Unterrichtsbesuch in den zu wiederholenden Fächern.
 4
-Sie können, sofern sie im schulischen Notenausweis den Teil für die Berufsmaturität nicht erfüllt, die Anforderungen für den schulischen Teil des Eidgenössischen Fähigkeitszeugnisses jedoch erfüllt haben, der Schulleitung die
-Zulassung zum Betriebspraktikum ohne Wiederholung der Berufsmaturitätsprüfung beantragen.
+Sie können, sofern sie im schulischen Notenausweis den Teil für die Berufsmaturität nicht erfüllt, die Anforderungen für den schulischen Teil des Eidgenössischen Fähigkeitszeugnisses jedoch erfüllt haben, der Schulleitung die Zulassung zum Betriebspraktikum ohne Wiederholung der Berufsmaturitätsprüfung beantragen.
 § 19
 Wiederholung
 1
 Die Wiederholung der Berufsmaturitätsprüfung richtet sich nach Artikel 26 der
-Berufsmaturitätsverordnung1).
+Berufsmaturitätsverordnung16).
 2
 Sie findet in der Regel frühestens nach 1 und spätestens nach 2 Jahren an
 der gleichen Schule statt, an welcher die 1. Berufsmaturitätsprüfung absolviert
@@ -319,10 +319,11 @@ wurde.
 Erteilung und Verweigerung des Berufsmaturitätszeugnisses
 1
 Die Erteilung oder Verweigerung des Berufsmaturitätszeugnisses richtet sich
-nach Artikel 39 des Bundesgesetzes vom 13. Dezember 2002 2) über die Berufsbildung (Berufsbildungsgesetz, BBG).
+nach Artikel 39 des Bundesgesetzes vom 13. Dezember 2002 17) über die
+Berufsbildung (Berufsbildungsgesetz, BBG).
 
-1) SR 412.103.1
-2) SR 412.10
+16) SR 412.103.1
+17) SR 412.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -332,12 +333,8 @@ GS 2015.015
 
 643.23
 
+Wer die Berufsmaturitätsprüfung nicht, das Eidgenössische Fähigkeitszeugnis jedoch bestanden hat, erhält im Letzteren den Eintrag "Von der Allgemeinbildung dispensiert". Ausgenommen sind Lernende der Berufsgruppe Kaufleute, welche das Eidgenössische Fähigkeitszeugnis mit Notenausweis in sämtlichen Fächern erhalten.
 2
-
-Wer die Berufsmaturitätsprüfung nicht, das Eidgenössische Fähigkeitszeugnis
-jedoch bestanden hat, erhält im Letzteren den Eintrag "Von der Allgemeinbildung dispensiert". Ausgenommen sind Lernende der Berufsgruppe Kaufleute,
-welche das Eidgenössische Fähigkeitszeugnis mit Notenausweis in sämtlichen
-Fächern erhalten.
 
 5 Rechtsmittel und Übergangsbestimmungen
 § 21
@@ -352,10 +349,10 @@ Diese Verordnung gilt für Lernende, die ab dem Schuljahr 2015/2016 in eine
 Berufsmaturitätsausbildung eintreten, mit Ausnahme der Bestimmungen über
 die Aufnahmen und Übertritte gemäss § 3 dieser Verordnung. Diese richten
 sich bis und mit Schuljahr 2018/2019 nach § 70 Absatz 2 Buchstabe c der
-Laufbahnverordnung1).
+Laufbahnverordnung18).
 2
-Die Verordnung vom 8. März 20052) über die Berufsmaturitätsprüfungen technischer sowie gesundheitlicher und sozialer Richtung an den Berufsfachschulen des Kantons Basel-Landschaft (VO BMP) gilt für Lernende der technischen
-sowie der gesundheitlichen und sozialen Richtung, die die Berufsmaturitätsprüfung absolvieren, im Rahmen einer:
+Die Verordnung vom 8. März 200519) über die Berufsmaturitätsprüfungen
+technischer sowie gesundheitlicher und sozialer Richtung an den Berufsfachschulen des Kantons Basel-Landschaft (VO BMP) gilt für Lernende der technischen sowie der gesundheitlichen und sozialen Richtung, die die Berufsmaturitätsprüfung absolvieren, im Rahmen einer:
 a.
 berufsbegleitenden BM 2 bis ins Schuljahr 2016/2017;
 b.
@@ -363,18 +360,18 @@ b.
 c.
 4-jährigen BM 1 bis ins Schuljahr 2018/2019.
 3
-Die Verordnung vom 7. Juni 20113) über die schulischen und betrieblichen Abschlussprüfungen zur Erlangung des Eidgenössischen Fähigkeitszeugnisses
-(EFZ) Kauffrau EFZ/Kaufmann EFZ und der Berufsmaturität an der Wirtschaftsmittelschule gilt für Lernende, die die Berufsmaturitätsprüfung in dieser
-Richtung bis im Schuljahr 2017/2018 sowie die betrieblichen Abschlussprüfungen bis ins Schuljahr 2018/2019 absolvieren. Bei den Sportklassen verlängern
-sich diese Fristen um 1 Jahr.
+Die Verordnung vom 7. Juni 201120) über die schulischen und betrieblichen
+Abschlussprüfungen zur Erlangung des Eidgenössischen Fähigkeitszeugnisses (EFZ) Kauffrau EFZ/Kaufmann EFZ und der Berufsmaturität an der
+Wirtschaftsmittelschule gilt für Lernende, die die Berufsmaturitätsprüfung in
+dieser Richtung bis im Schuljahr 2017/2018 sowie die betrieblichen Abschlussprüfungen bis ins Schuljahr 2018/2019 absolvieren. Bei den Sportklassen verlängern sich diese Fristen um 1 Jahr.
 4
 Bei Wiederholungen kann die Berufsmaturitätsprüfung jeweils bis 1 weiteres
 Jahr nach den bisherigen Verordnungen gemäss Absätzen 2 und 3 absolviert
 werden.
 
-1) SGS 640.21, GS 38.0147
-2) SGS 643.22, GS 35.0470
-3) SGS 683.31, GS 37.0561
+18) SGS 640.21, GS 38.0147
+19) SGS 643.22, GS 35.0470
+20) SGS 683.31, GS 37.0561
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -384,8 +381,8 @@ GS 2015.015
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -404,6 +401,16 @@ Erlass
 Erstfassung
 
 GS 2015.015
+
+18.06.2019
+
+01.01.2020
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2019.035
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -413,10 +420,10 @@ GS 2015.015
 
 9
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -433,6 +440,16 @@ Erlass
 Erstfassung
 
 GS 2015.015
+
+§ 3 Abs. 2
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.035
 
 * Änderungstabellen am Schluss des Erlasses
 
