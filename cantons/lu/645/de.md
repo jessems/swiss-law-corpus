@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "645"
 title: "Gesetz über die Handänderungssteuer"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/645/versions/3166/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/645/versions/3499/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9766"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Handänderungssteuer
 
 (HStG)
 
-vom 28.06.1983 (Stand 01.01.2018)
+vom 28.06.1983 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -213,8 +213,8 @@ beschliesst:
 
 <sup>1</sup> Der Steuerertrag, einschliesslich der Bussen, wird wie folgt aufgeteilt: \*
 
-- a. ½ an die Einwohnergemeinde, in welcher das Grundstück liegt;
-- b ½ an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
+- a. \* 30 Prozent an die Einwohnergemeinde, in welcher das Grundstück liegt,
+- b \* 70 Prozent an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
 
 ###### § 23 \* …
 
@@ -306,6 +306,8 @@ G 1983 151
 | § 21 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 21 Abs. 3 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 22 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 22 Abs. 1, a. | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
+| § 22 Abs. 1, b | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
 | § 23 | 05.03.2002 | 01.01.2003 | aufgehoben | G 2002 257 |
 | § 25 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 26 | 22.11.1999 | 01.01.2001 | geändert | G 2000 1 |
@@ -354,6 +356,8 @@ G 1983 151
 | 17.06.2013 | 01.07.2014 | § 25 | geändert | G 2014 41 |
 | 12.12.2016 | 01.01.2018 | § 3 Abs. 1, 2. | geändert | G 2017-035 |
 | 12.12.2016 | 01.01.2018 | § 3 Abs. 1, 3. | geändert | G 2017-035 |
+| 18.02.2019 | 01.01.2020 | § 22 Abs. 1, a. | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 22 Abs. 1, b | geändert | G 2019-017 |
 
 [^1]: GR 1982 905
 [^2]: SR 210
