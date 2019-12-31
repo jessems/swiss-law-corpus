@@ -1,266 +1,179 @@
 ---
 jurisdiction: "NE"
 number: "731.223"
-title: "Arrêté sur les taxes et redevances relatives aux concessions portant sur les eaux de l'Etat"
+title: "Arrêté sur les redevances, émoluments administratifs et taxes en matière d’usage réservé des eaux"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55245/fr"
+version: "2020-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/731.223.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10401"
-format: "pdf"
+format: "portal-html"
 ---
 
-731.223
-15
-avril
-1981
+11 décembre 2019
 
-Arrêté
-sur les taxes et redevances relatives aux concessions
-portant sur les eaux de l'Etat
+Arrêté<br>sur les redevances, émoluments administratifs et taxes en matière d’usage réservé des eaux
 
-Etat au
-er
-1 août 2013
+[^1]
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'utilisation des forces hydrauliques, du 22 décembre
-19161), modifiée par la loi fédérale des 20 juin 1952 et 8 octobre 1976;
-vu le règlement du Conseil fédéral concernant le calcul des redevances en
-matière de droits d'eau, du 12 février 1918, modifié le 12 janvier 19772);
-vu la loi sur les eaux, du 24 mars 1953, révisée le 24 mars 19583);
-sur la proposition du conseiller d'Etat, chef du département des Travaux
-publics,
-arrête:
+État au<br>1<sup>er</sup> janvier 2020
 
-Dispositions générales
-Article premier
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-1
+vu la loi fédérale sur l’utilisation des forces hydrauliques (LFH), du 22 décembre 1916[^2] ;
 
-Les concessions sont soumises:
+vu le règlement fédéral concernant le calcul des redevances en matière de droits d'eau (RDE), du 2 février 1918[^3] ;
 
-a) à une taxe d'octroi, de renouvellement ou de transfert;
-b) à une redevance annuelle.
-2
+vu la loi cantonale concernant les émoluments, du 10 novembre 1920[^4] ;
 
-Les concessions d'eau de consommation publique accordées aux communes
-sont franches de la redevance.
-Art. 2
+vu la loi cantonale sur la protection et la gestion des eaux (LPGE), du 2 octobre 2012[^5] ;
 
-1
+vu le règlement d'exécution de la loi cantonale sur la protection et la gestion des eaux (RLPGE), du 10 juin 2015[^6] ;
 
-La redevance se paie à la fin de chaque année civile.
+sur la proposition du conseiller d'État, chef du Département du développement territorial et de l'environnement,
 
-2
+arrête :
 
-Elle peut être réduite la première et la dernière année de la concession si
-l'eau, la force ou la chaleur n'a été prélevée ou utilisée que pendant une partie
-seulement de ces années.
-Art. 3 1Tout prélèvement d'eau ou toute utilisation de force ou de chaleur
-dépassant la quantité octroyée se paie au double du prix fixé dans l'acte de
-concession.
-2
+# CHAPITRE PREMIER Dispositions générales
 
-En cas d'abus graves, l'article 87, alinéa 2, de la loi sur les eaux4) est
-applicable.
+###### Article premier Objet
 
-RLN VII 1115
-1)
-RS 721.80
-2)
-RS 721.831
-3)
-RSN 731.101
-4)
-RSN 731.101
+Le présent arrêté fixe les redevances, émoluments administratifs et taxes perçus par le service des ponts et chaussées (ci-après : le service) en matière d’usage réservé des eaux.
 
-1
+###### Art. 2 Redevance annuelle
 
-731.223
-Art. 45) Le Département du développement territorial et de l'environnement
-(ci-après: le département) peut prescrire toutes les mesures permettant le
-contrôle des quantités d'eau, de force ou de chaleur prélevées ou utilisées.
+<sup>1</sup> La redevance est la contrepartie d’un droit concédé ou d’un usage réservé de l’eau. Elle est due au mois ou à l'année pour toute concession.
 
-Concessions d'eau d'usage industriel, agricole, piscicole ou d'eau
-de consommation et d'hydrothermie
-Art. 5 1La taxe d'octroi des concessions du Conseil d'Etat est de 400 francs et
-celle des concessions du département de 100 francs.
-2
+<sup>2</sup> Elle se paie au cours du premier trimestre de chaque année civile.
 
-La taxe de renouvellement ou de transfert est de 100 francs pour les
-concessions du Conseil d'Etat et de 40 francs pour celles du département.
-Art. 6 1La redevance annuelle pour les concessions portant sur les lacs, les
-canaux et les cours d'eau de l'Etat, se calcule à raison de:
-Fr.
+<sup>3</sup> Si l’application des présents tarifs aboutit au calcul d’une redevance manifestement disproportionnée au regard du droit concédé, le Conseil d’État peut, à titre exceptionnel, la réduire. Il n’y a pas de droit à la réduction.
 
-0,60
+###### Art. 3 Exceptions
 
-par litre à la minute d'eau d'usage agricole ou piscicole,
+<sup>1</sup> Les concessions pour l’usage d'eau potable accordées aux communes sont franches de redevance.
 
-Fr.
+<sup>2</sup> Les prélèvements relevant de l'usage commun ou soumis à annonce sont francs d’émolument, de taxe et de redevance.
 
-1.—
+###### Art. 4 Émolument administratif
 
-par litre à la minute d'eau d'usage industriel,
+<sup>1</sup> L’émolument administratif est le prix de la prestation effectuée par le service en faveur d’un particulier.
 
-Fr.
+<sup>2</sup> L'émolument perçu pour l'étude administrative des dossiers est proportionnel à l'importance du projet.
 
-30.—
+<sup>3</sup> L'émolument maximum peut être augmenté jusqu'au double du tarif défini ci-dessous lorsque le dossier présente des difficultés particulières ou nécessite un travail important pour l'autorité compétente.
 
-par litre à la minute d'eau de consommation publique,
+###### Art. 5 Taxe
 
-Fr.
+La taxe est le coût de délivrance d’un document officiel.
 
-0,002
+###### Art. 6 Débiteur
 
-par kilocalorie utilisée à l'heure pour la production de chaleur,
+Le débiteur de la redevance, de l’émolument administratif et de la taxe est le bénéficiaire du droit concédé ou de l’usage réservé.
 
-Fr.
+###### Art. 7 Contrôle
 
-0,004
+Le service peut prescrire toutes les mesures permettant le contrôle des quantités d'eau, de force ou de chaleur prélevées ou utilisées, utiles au calcul de la taxe et de la redevance.
 
-par kilocalorie rejetée à l'heure pour refroidissement.
+# CHAPITRE 2 Redevances
 
-2
+## Section 1 : concession d’usage industriel, agricole, piscicole, d’eau potable et d’hydrothermie
 
-Pour les concessions portant sur les eaux souterraines, le tarif est doublé.
+###### Art. 8 Calcul de la redevance annuelle
 
-3
+<sup>1</sup> La redevance se calcule sur la base du débit maximum prélevé, quel que soit le volume d’eau pompé annuellement.
 
-Toute redevance est d'au moins 60 francs.
+<sup>2</sup> La redevance pour les concessions se calcule à raison de :
 
-Art. 7 Pour l'hydrothermie et pour l'eau d'usage industriel ou agricole, la
-redevance est réduite de:
-¼ si le prélèvement dure de 11 à 17 heures par jour, ou de 5 à 8 mois par
-année à 24 heures par jour,
-½ si le prélèvement dure de 5 à 11 heures par jour, ou de 2 à 5 mois par
-année à 24 heures par jour,
-¾ si le prélèvement ne dépasse pas 5 heures par jour, ou 2 mois par année à
-24 heures par jour.
-Art. 8 Si les prélèvements sont limités à la fois dans la journée et dans
-l'année, ou s'ils sont fréquemment inférieurs au débit concédé en raison de
-conditions atmosphériques défavorables, la redevance est fixée
-proportionnellement à la durée des prises d'eau.
-Art. 9 Les communes concessionnaires d'eau de consommation ne peuvent
-vendre leur eau, pour l'usage industriel ou agricole, à des tarifs inférieurs à
-ceux du présent règlement.
-Art. 10 L'autorité concédante peut modifier la redevance
-renouvellement ou du transfert, ainsi que tous les cinq ans.
+- a) 70 centimes par litre à la minute d'eau d'usage agricole ou piscicole ;
+- b) 1.20 franc par litre à la minute d'eau d'usage industriel, y compris pour le refroidissement des machines ;
+- c) 30 francs par litre à la minute pour l’usage d'eau potable ;
+- d) 2 francs 20 par kW pour l’hydrothermie (chauffage des locaux). La puissance thermique est calculée en multipliant le débit d’eau prélevé par la différence de température entre le prélèvement et le rejet ;
+- e) 4 francs 40 par kW utilisé pour l’hydrothermie (refroidissement des locaux). La puissance thermique est calculée en multipliant le débit d’eau prélevé par la différence de température entre le prélèvement et le rejet.
 
-5)
+<sup>3</sup> Pour les concessions portant sur les eaux souterraines, le tarif est doublé.
 
-2
+<sup>4</sup> La redevance annuelle minimale est fixée à 80 francs.
 
-lors
+###### Art. 9 Réduction de la redevance annuelle
 
-du
+<sup>1</sup> Lors de l’octroi, la redevance peut être réduite de :
 
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+- a) ¼ si les prélèvements cumulés ne dépassent pas 6'570 heures par année ;
+- b) ½ si les prélèvements cumulés ne dépassent pas 4'380 heures par année ;
+- c) ¾ si les prélèvements cumulés ne dépassent pas 2'190 heures par année.
 
-731.223
-Art. 11 1L'acte de concession d'eau d'usage industriel ou d'eau de
-consommation peut prévoir la livraison d'eau à des collectivités publiques ou à
-des particuliers.
-2
+<sup>2</sup> Si les prélèvements sont fréquemment inférieurs au débit concédé en raison de conditions atmosphériques défavorables, la redevance peut être adaptée proportionnellement au débit réellement prélevé.
 
-Pour les concessions d'hydrothermie, les dispositions des articles 17 à 20 du
-présent arrêté sont applicables par analogie.
+###### Art. 10 Adaptation de la redevance
 
-Concessions de force hydraulique
-Art.12 Les taxes et les redevances de concessions de force hydraulique se
-calculent d'après la puissance théorique moyenne de l'année définie par les
-dispositions fédérales concernant le calcul des redevances en matière de
-droits d'eau.
-Art. 13
+L'autorité concédante peut modifier la redevance lors du renouvellement ou du transfert de la concession, ainsi que tous les cinq ans.
 
-1
+###### Art. 11 Livraison d'eau à des tiers
 
-Fr.
+L'acte de concession peut prévoir la livraison d'eau à des collectivités publiques ou à des particuliers.
 
-4.–
+## Section 2 : concession de force hydraulique
 
-par cheval théorique, pour les usines d'une puissance
-inférieure à 100 chevaux,
+###### Art. 12 Redevance annuelle
 
-Fr.
+<sup>1</sup> La redevance est basée sur la puissance théorique de l'installation déterminée conformément au droit fédéral.
 
-8.–
+<sup>2</sup> La redevance hydraulique annuelle est calculée sur la base du taux maximal prévu par le droit fédéral ; ce taux est fixé sous la forme d’un montant par kilowatt théorique.
 
-par cheval théorique, pour les usines d'une puissance
-comprise entre 100 et 500 chevaux,
+<sup>3</sup> La redevance est habituellement calculée chaque année à partir de la moyenne des puissances théoriques mesurées les dix années précédentes.
 
-Fr.
+###### Art. 13 Réduction de la redevance annuelle
 
-10.–
+Le Conseil d'État peut réduire la redevance annuelle :
 
-par cheval théorique, pour les usines d'une puissance
-supérieure à 500 chevaux.
+- a) durant la période de construction, en application du droit fédéral ;
+- b) lors de l'octroi de la concession, lorsque celle-ci se rapporte à un cours d'eau de régime hydrologique très irrégulier ;
+- c) en cas d'interruption d’exploitation pendant 30 jours consécutifs au minimum. Le concessionnaire doit en faire la demande par écrit dans les trente jours qui suivent l'arrêt de l'installation.
 
-La taxe d'octroi des concessions de force hydraulique est de:
+# CHAPITRE 3 Émoluments administratifs et taxe
 
-2
+###### Art. 14 Émoluments
 
-Elle est au minimum de 100 francs.
+<sup>1</sup> En matière de concession d’eau d’usage industriel, agricole, piscicole, d’eau potable ou d’hydrothermie, l’émolument administratif dû pour :
 
-Art. 14 La taxe de renouvellement ou de transfert s'élève au quart de la taxe
-d'octroi et, au minimum, à 40 francs.
-Art. 15 1La redevance annuelle s'élève au maximum fixé par la législation
-fédérale.
-2
+- a) l’octroi d’un permis d’étude est de 100 à 1'000 francs ;
+- b) l’octroi d’une concession est équivalent au montant dû pour la redevance annuelle (art. 8 ci-dessus). Il s’élève au minimum à 300 francs et n’excède pas 5'000 francs ;
+- c) le renouvellement, le transfert ou toute autre modification d’une concession existante dépend de l’ampleur du travail administratif. Il s’élève au minimum à 100 francs et au maximum à l’émolument d’octroi.
 
-Elle est au minimum de 100 francs.
+<sup>2</sup> En matière de concession de force hydraulique, l’émolument administratif dû pour :
 
-Art. 16 1Le Conseil d'Etat a la faculté de réduire la redevance du quart ou de
-la moitié:
-a) lors de l'octroi de la concession, lorsque celle-ci se rapporte à un cours
-d'eau de régime très irrégulier ou lorsque sa mise en œuvre entraîne des
-frais considérables en regard de l'énergie obtenue;
-b) lors du renouvellement ou du transfert de la concession, ou de dix en dix
-ans, si le total des charges imposées à l'ayant droit grève sensiblement
-l'utilisation de la force.
-2
+| *a)* l’octroi d’un permis d’étude est de 500 à 5'000 francs ; |  |
+|---|---|
+| *b)* l’octroi d’une concession est de, pour les usines d’une puissance : |  |
+| - inférieure à 75 kWth…….......................................... | 8 francs par kW théorique |
+| - comprise entre 75 et 370 kWth……………………… | 16 francs par kW théorique |
+| - supérieure à 370 kWth………………………………. | 20 francs par kW théorique |
 
-La réduction peut être modifiée ou supprimée lors du renouvellement ou du
-transfert de la concession ou de dix en dix ans.
-Art. 17 Outre la redevance, d'autres prestations, notamment la livraison d'eau
-ou d'énergie et la participation de l'Etat aux bénéfices, peuvent être imposées
-au concessionnaires, dans la mesure prévue par l'article 48, alinéa 2, de la loi
-fédérale sur l'utilisation des forces hydrauliques, du 22 décembre 19166).
+- c) le renouvellement, le transfert ou toute autre modification d’une concession existante dépend de l’ampleur du travail administratif. Il s’élève au minimum à 500 francs et au maximum à l’émolument d’octroi.
 
-6)
+###### Art. 15 Taxe
 
-RS 721.80
+La taxe due pour l’autorisation temporaire de prélèvement d’eau d’usage réservé est de 100 francs.
 
-3
+# CHAPITRE 4 Dispositions finales
 
-731.223
-Art. 18 En cas d'extension de la concession, la force gagnée est soumise,
-dès son utilisation, à la taxe d'octroi afférente à la puissance nouvelle de
-l'usine et à la redevance calculée d'après la valeur du cheval théorique avant
-l'extension.
-Art. 19 1En cas d'interruption de la production d'énergie, la redevance peut
-être réduite, pour l'année en cours, d'un nombre de douzièmes égal aux
-périodes de trente jours consécutifs pendant lesquelles l'exploitation n'a pas eu
-lieu.
-2
+###### Art. 16 Champ d’application temporel
 
-Le concessionnaire doit en faire la demande par écrit dans les huit jours qui
-suivent l'arrêt des machines.
-Art. 20 Les réductions de redevance durant la période de construction se
-déterminent en application de la législation fédérale.
-Art. 21 Dès leur renouvellement ou leur transfert, les concessions antérieures
-au présent arrêté sont soumises aux règles nouvelles en ce qui concerne la
-redevance et les taxes de renouvellement et de transfert.
-Art. 22 Le présent arrêté abroge l'arrêté sur les taxes et redevances relatives
-aux concessions portant sur les eaux de l'Etat, du 12 janvier 19547).
-Art. 23 Le présent arrêté entre immédiatement en vigueur. Il sera inséré au
-Recueil de la législation neuchâteloise.
+Le présent arrêté s’applique à tous les octrois, renouvellements, transferts ou modifications de droit concédé ou d’usage réservé prononcés dès son entrée en vigueur, sous réserve de disposition contraire issue d’une concession valable.
 
-7)
+###### Art. 17 Abrogation
 
-4
+Le présent arrêté abroge l'arrêté sur les taxes et redevances relatives aux concessions portant sur les eaux de l'État, du 15 avril 1981[^7].
 
-RLN II 513
+###### Art. 18 Entrée en vigueur
+
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2020.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la législation neuchâteloise.
+
+[^1]: FO 2019 No 50
+[^2]: RS 720.80
+[^3]: RS 720.831
+[^4]: RSN 152.150
+[^5]: RSN 805.10
+[^6]: RSN 805.100
+[^7]: RLN VII 1115
