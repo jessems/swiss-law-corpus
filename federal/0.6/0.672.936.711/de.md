@@ -4,8 +4,8 @@ sr: "0.672.936.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/319_329_337"
 title: "Abkommen vom 30. September 1954 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen"
 lang: "de"
-version: "2019-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/20190607/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-20190607-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19542
 Ratifikationsurkunden ausgetauscht am 23. Februar 1955
 In Kraft getreten am 23. Februar 1955
 
-(Stand am 7. Juni 2019)
+(Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat
 und
@@ -65,14 +65,11 @@ Die Stempelabgabe auf Coupons wird nicht mehr erhoben (Art. 71 Abs. 1 des BG vom
 
 Doppelbesteuerung
 
-2 Das vorliegende Abkommen soll auch auf alle anderen ihrem Wesen nach ähn-
-
-lichen Steuern Anwendung finden, die nach seiner Unterzeichnung im Vereinigten
+2 Das vorliegende Abkommen soll auch auf alle anderen ihrem Wesen nach ähnlichen Steuern Anwendung finden, die nach seiner Unterzeichnung im Vereinigten
 Königreich oder in der Schweiz erhoben werden.
-Art. II
-1 In diesem Abkommen bedeuten, sofern sich aus dem Zusammenhang nichts ande-
 
-res ergibt:
+Art. II
+1 In diesem Abkommen bedeuten, sofern sich aus dem Zusammenhang nichts anderes ergibt:
 
 2
 
@@ -131,7 +128,7 @@ j.
 Die Ausdrücke «Unternehmen des Vereinigten Königreichs» und «schweizerisches Unternehmen» je nach dem, eine von einem Bewohner des Ver-
 
 Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen. Abk. von 1954 mit dem Vereinigten Königreich
+vom Einkommen. Abk. mit dem Vereinigten Königreich
 
 0.672.936.711
 
@@ -190,7 +187,6 @@ Personengesellschaft, welcher bei Anwendung der Steuer des Vereinigten Königrei
 darauf, ob er auch bei Anwendung der schweizerischen Steuer als in der Schweiz
 wohnhaft betrachtet wird oder nicht), für seinen Anteil an den Einkünften der Personengesellschaft zu besteuern; indessen sollen derartige Einkünfte für die Anwendung von Artikel XV als Einkommen aus schweizerischen Quellen gelten.
 4 Geniesst nach einer Bestimmung dieses Abkommens ein Nachlass als Bewohner
-
 der Schweiz für irgendwelche Einkünfte Befreiung von der Steuer des Vereinigten
 Königreichs, so soll das Vereinigte Königreich dadurch nicht verpflichtet werden,
 Befreiung von der Steuer des Vereinigten Königreichs für den Teil der Einkünfte zu
@@ -216,7 +212,7 @@ unterworfen werden, es sei denn, das Unternehmen unterhalte im Vereinigten Köni
 4
 
 Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen. Abk. von 1954 mit dem Vereinigten Königreich
+vom Einkommen. Abk. mit dem Vereinigten Königreich
 
 0.672.936.711
 
@@ -230,7 +226,6 @@ sie als selbständiges Unternehmen mit gleicher oder ähnlicher Geschäftstätig
 unter denselben oder ähnlichen Bedingungen und ohne jede Abhängigkeit vom
 Unternehmen, dessen Betriebsstätte sie ist, hätte erzielen können.
 4 Erzielt ein Unternehmen des einen Landes aus in diesem Lande abgeschlossenen
-
 Verträgen Gewinne aus dem Verkauf von Gütern oder Waren, die in einem Lagerhaus im andern Lande eingelagert sind, so sollen solche Gewinne nicht einer Betriebsstätte des Unternehmens in diesem andern Lande zugerechnet werden, und
 zwar auch dann nicht, wenn die Bestellungen von einem Vertreter in diesem andern
 Lande entgegengenommen und von ihm zur Annahme an das Unternehmen weitergeleitet worden sind.
@@ -286,6 +281,7 @@ Vereinigten Königreichs tatsächlich einem niedrigeren Satz der Gewinnsteuer de
 Vereinigten Königreichs als verteilte Gewinne solcher Unternehmen unterliegen, der
 Gewinnsteuern des Vereinigten Königreichs nur zu dem niedrigeren Satz unterworfen werden.
 3 Verfügt eine Gesellschaft, die ein Bewohner der Schweiz ist, direkt oder indirekt
+
 über nicht weniger als 50 Prozent der Stimmrechte in einer Gesellschaft, welche ein
 Bewohner des Vereinigten Königreichs ist, so sollen alle Gewinnausschüttungen
 dieser Gesellschaft an die erstgenannte und an jede andere Gesellschaft, die ein
@@ -317,7 +313,7 @@ Ist der Bewohner des Vereinigten Königreichs eine natürliche Person, bei
 der der tatsächliche Satz der Steuer des Vereinigten Königreichs 5 Prozent
 
 Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen. Abk. von 1954 mit dem Vereinigten Königreich
+vom Einkommen. Abk. mit dem Vereinigten Königreich
 
 0.672.936.711
 
@@ -388,7 +384,6 @@ und andere Vergütungen für die Ausbeutung von Bergwerken, Steinbrüchen
 oder andern Bodenschätzen.
 
 3 Ein aus dem Verkauf von Vermögenswerten oder Rechten der in Absatz 2, Bst. b,
-
 dieses Artikels bezeichneten Art erzielter Kapitalbetrag, der aus im einen Lande
 gelegenen Quellen stammt, soll in diesem Lande von der Steuer befreit sein, sofern
 der Empfänger ein Bewohner des andern Landes ist.
@@ -416,7 +411,7 @@ befreit sein (es sei denn, solche Gewinne seien nach den Gesetzen dieses andern
 8
 
 Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen. Abk. von 1954 mit dem Vereinigten Königreich
+vom Einkommen. Abk. mit dem Vereinigten Königreich
 
 0.672.936.711
 
@@ -449,9 +444,7 @@ schaft, ein Kanton oder ein von ihnen geschaffener Fonds an eine natürliche Per
 für der Schweiz erbrachte Staatsdienste ausrichten, sollen von der Steuer des Vereinigten Königreichs befreit sein; die Befreiung soll jedoch keine Anwendung finden
 auf Vergütungen, ausgenommen Pensionen, die einem britischen Staatsangehörigen,
 der nicht gleichzeitig Schweizer Bürger ist, ausgerichtet werden.
-3 Die Bestimmungen der Absätze 1 und 2 dieses Artikels sollen nicht gelten für Ent-
-
-schädigungen für Dienstleistungen, die im Zusammenhang mit einer von einer der
+3 Die Bestimmungen der Absätze 1 und 2 dieses Artikels sollen nicht gelten für Entschädigungen für Dienstleistungen, die im Zusammenhang mit einer von einer der
 vertragschliessenden Parteien oder von einem schweizerischen Kanton zu Gewinnzwecken betriebenen Geschäftstätigkeit erbracht werden.
 4 Die Bestimmungen dieses Abkommens berühren in keiner Weise das Recht auf
 
@@ -522,7 +515,7 @@ Der Ausdruck «Pensionen» periodische Vergütungen, die im Hinblick auf
 frühere Dienstleistungen oder zum Ausgleich erlittener körperlicher Nachteile ausgerichtet werden;
 
 Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen. Abk. von 1954 mit dem Vereinigten Königreich
+vom Einkommen. Abk. mit dem Vereinigten Königreich
 
 b.
 
@@ -561,7 +554,6 @@ Art. XV
 des in jedem der Länder erzielten Einkommens massgebend sein, sofern das vorliegende Abkommen nicht ausdrücklich etwas Gegenteiliges bestimmt. Unterliegen
 Einkünfte der Steuer in beiden Ländern, so ist einer Doppelbesteuerung nach Massgabe der folgenden Absätze dieses Artikels zu begegnen.
 2 Vorbehältlich der Bestimmungen des Rechts des Vereinigten Königreichs über die
-
 Anrechnung der in einem Lande ausserhalb des Vereinigten Königreichs zu entrichtenden Steuern an die Steuer des Vereinigten Königreichs wird die schweizerische
 Steuer, die unmittelbar oder im Abzugswege auf Einkünften aus schweizerischen
 Quellen zu entrichten ist, an die auf diesem gleichen Einkommen geschuldete Steuer
@@ -569,6 +561,7 @@ des Vereinigten Königreichs angerechnet. Handelt es sich bei diesen Einkünften
 eine Dividende, die von einer Gesellschaft, welche ein Bewohner der Schweiz ist, an
 eine Gesellschaft gezahlt wird, welche direkt oder indirekt über mindestens 50 Prozent des Stimmrechte in der dividendenzahlenden Gesellschaft verfügt, so soll bei
 dieser Anrechnung (neben der schweizerischen Steuer auf der Dividende) auch die
+
 11
 
 0.672.936.711
@@ -621,7 +614,7 @@ Die Stempelabgabe auf Coupons wird nicht mehr erhoben (Art. 71 Abs.1 des BG vom
 13. Okt. 1965 über die Verrechnungssteuer – SR 642.21).
 
 Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen. Abk. von 1954 mit dem Vereinigten Königreich
+vom Einkommen. Abk. mit dem Vereinigten Königreich
 
 0.672.936.711
 
@@ -639,11 +632,11 @@ Art. XVII
 gen, Abzüge, Steuergutschriften oder andere Vergünstigungen, die derzeit oder inskünftig durch die im Gebiete einer der vertragschliessenden Parteien in Kraft stehenden Gesetze bei der Steuerfestsetzung eingeräumt werden, in keiner Weise
 beschränkt.
 2 Durch die Bestimmungen dieses Abkommens sollen die Steuerpflichtigen keiner
-
 Rechte oder Vorteile verlustig gehen, die ihnen durch das am 17. Oktober 19315
 zwischen der Regierung des Vereinigten Königreichs und dem Schweizerischen
 Bundesrat abgeschlossene Abkommen betreffend die gegenwärtige Steuerbefreiung
 der durch Agenturen erzielten Erträge und Gewinne eingeräumt werden
+
 Art. XVIII
 1 Die
 
@@ -653,9 +646,7 @@ belastender sind als die Besteuerung und die damit im Zusammenhang stehenden
 Anforderungen, denen die Angehörigen dieser anderen Partei unter gleichartigen
 Umständen unterworfen sind oder künftig unterworfen werden.
 
-2 Die von einer Gesellschaft, einer Personenverbindung oder von natürlichen Perso-
-
-nen (allein oder in Form einer Personengesellschaft) betriebenen Unternehmen des
+2 Die von einer Gesellschaft, einer Personenverbindung oder von natürlichen Personen (allein oder in Form einer Personengesellschaft) betriebenen Unternehmen des
 einen Landes dürfen im andern Lande für die Einkünfte, die Gewinne oder das Kapital, die ihren dortigen Betriebsstätten zurechenbar sind, keiner Besteuerung unterworfen werden, die anders, höher oder belastender ist als die Besteuerung, welcher
 gleichartig betriebene Unternehmen dieses andern Landes für ähnliche Einkünfte
 und Gewinne und ähnliches Kapital unterworfen sind oder künftig unterworfen werden.
@@ -724,7 +715,7 @@ Bezug auf die Gegenstand des Abkommens bildenden Steuern. Jede auf diese Weise
 14
 
 Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen. Abk. von 1954 mit dem Vereinigten Königreich
+vom Einkommen. Abk. mit dem Vereinigten Königreich
 
 0.672.936.711
 
@@ -733,25 +724,24 @@ werden, der sich nicht mit der Veranlagung oder dem Bezug der Gegenstand des
 Abkommens bildenden Steuern befasst. Auskünfte, die irgendein Handels- oder
 Geschäfts-, gewerbliches oder Berufsgeheimnis oder ein Geschäftsverfahren offenbaren würden, dürfen nicht ausgetauscht werden.
 2 Die Bestimmungen dieses Artikels dürfen auf keinen Fall dahin ausgelegt werden,
-
 dass sie einer der vertragschliessenden Parteien die Verpflichtung auferlegen, Verwaltungsmassnahmen durchzuführen, die von ihren Vorschriften oder von ihrer
 Verwaltungspraxis abweichen, oder die ihrer Souveränität, Sicherheit oder dem
 Ordre public widersprechen, oder Angaben zu vermitteln, die nicht auf Grund ihrer
 eigenen und auf Grund der Gesetzgebung der ersuchenden Partei beschafft werden
 können.
+
 Art. XXI
 1 Dieses Abkommen kann entweder unverändert oder mit Änderungen auf irgendein
-
 Gebiet ausgedehnt werden, für dessen internationale Beziehungen das Vereinigte
 Königreich zuständig ist und das ihrem Wesen nach ähnliche Steuern erhebt wie die
 Gegenstand dieses Abkommens bildenden Steuern; jede derartige Ausdehnung soll
 von dem Datum an und mit den Abweichungen und Bedingungen (einschliesslich
 Kündigungsbedingungen) wirksam sein, welche in den zwischen den vertragschliessenden Parteien zu diesem Zwecke auszutauschenden Noten bestimmt und vereinbart werden.6
 2 Die Beendigung dieses Abkommens gemäss Artikel XXIV mit Bezug auf die
-
 Schweiz oder das Vereinigte Königreich soll auch der Anwendbarkeit des Abkommens auf irgendein Gebiet, auf das es gemäss diesem Artikel ausgedehnt worden ist,
 ein Ende setzen, sofern die vertragschliessenden Parteien nicht ausdrücklich etwas
 anderes vereinbart haben oder vereinbaren.
+
 Art. XXII
 1 Das vorliegende Abkommen soll ratifiziert und die Ratifikationsurkunden sollen so
 
@@ -791,8 +781,8 @@ In der Schweiz:
 auf jedes Steuerjahr, das am oder nach dem 1. Januar 1953 beginnt.
 
 2 Die in Artikel V vorgesehene Steuerbefreiung soll auf die am oder nach dem
-
 6. April 1946 beginnenden Steuerjahre Anwendung finden.
+
 Art. XXIV
 Dieses Abkommen soll auf unbestimmte Zeit in Kraft bleiben, kann aber von jeder
 vertragschliessenden Partei am oder vor dem 30. Juni eines jeden Kalenderjahres,
@@ -821,7 +811,7 @@ folgenden Kalenderjahres beginnt.
 16
 
 Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen. Abk. von 1954 mit dem Vereinigten Königreich
+vom Einkommen. Abk. mit dem Vereinigten Königreich
 
 0.672.936.711
 
@@ -876,7 +866,7 @@ Die britische Note ist in englischer Sprache abgefasst.
 0.672.936.711
 
 Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen. Abk. von 1954 mit dem Vereinigten Königreich
+vom Einkommen. Abk. mit dem Vereinigten Königreich
 
 Anhang8
 
@@ -906,11 +896,6 @@ Einkommenssteuer
 Einkommenssteuer
 Einkommenssteuer
 Einkommenssteuer
-
-1. Januar 1961
-1. Januar 1961
-1. Januar 1961
-
 Einkommenssteuer
 Einkommenssteuer
 Einkommenssteuer
@@ -925,10 +910,12 @@ Grenada
 Jungfern-Inseln
 Montserrat
 St. Christopher, Nevis
-und Anguilla
 St. Lucia
 St. Vincent
 
+1. Januar 1961
+1. Januar 1961
+1. Januar 1961
 1. Januar 1961
 1. Januar 1961
 1. Januar 1961
@@ -949,7 +936,8 @@ Anhang beigefügt ist, wären.
 
 8
 
-AS 1964 698, 1966 1312, 1972 1660, 1974 1637, 1977 2433, 1982 1648, 1996 2770
+AS 1964 698, 1966 1312, 1972 1660, 1974 1637, 1977 2433, 1982 1648, 1996 2770,
+2020 1123
 
 19
 
@@ -996,7 +984,7 @@ an Personen ausgerichtet werden, welche nicht in diesem anderen Lande
 20
 
 Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen. Abk. von 1954 mit dem Vereinigten Königreich
+vom Einkommen. Abk. mit dem Vereinigten Königreich
 
 0.672.936.711
 
