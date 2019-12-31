@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2019-12-01"
-source: "https://www.lexfind.ch/tolv/182051/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 betreffend das Gesetz über den Anwaltsberuf
 (RAnwG)
-vom 20.02.2002 (Stand 01.12.2019)
+vom 20.02.2002 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 4 Absatz 2, 9, 13 Absatz 7, 15 und 23 Absatz 2 des
@@ -240,7 +240,7 @@ Die Mitglieder der Prüfungskommission werden wie folgt entschädigt: *
 
 a) * 300 Franken für die Vorbereitung der Themen;
 b) * 150 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
-c) * 300 Franken pro Kandidat, für die mündlichen Prüfungen;
+c) * 450 Franken pro Kandidat, für die mündlichen Prüfungen;
 d) * 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
 Im Übrigen ist der Beschluss über die Kommissionsentschädigungen anwendbar. *
 2
@@ -557,6 +557,13 @@ Der vorliegende Rechtserlass gilt erstmals für alle Kandidaten, die für die
 Prüfungssession im Frühling 2020 eingeschrieben sind.
 1
 
+T2 Übergangsbestimmung der Änderung vom 18. Dezember
+2019 *
+Art. T2-1 *
+Der vorliegende Rechtserlass gilt erstmals für die Prüfungssession im
+Frühling 2020.
+1
+
 10
 
 177.101
@@ -597,6 +604,9 @@ Beschluss
 16.10.2019
 16.10.2019
 16.10.2019
+18.12.2019
+18.12.2019
+18.12.2019
 
 Inkrafttreten
 01.06.2002
@@ -633,6 +643,9 @@ Inkrafttreten
 01.12.2019
 01.12.2019
 01.12.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -669,6 +682,9 @@ Art. 16 Abs. 3
 Art. 16 Abs. 4
 Titel T1
 Art. T1-1
+Art. 12 Abs. 1, c)
+Titel T2
+Art. T2-1
 
 Änderung
 Erstfassung
@@ -703,6 +719,9 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -741,6 +760,9 @@ RO/AGS 2019-089
 RO/AGS 2019-089
 RO/AGS 2019-089
 RO/AGS 2019-089
+RO/AGS 2020-005
+RO/AGS 2020-005
+RO/AGS 2020-005
 
 11
 
@@ -770,6 +792,7 @@ Art. 12 Abs. 1
 Art. 12 Abs. 1, a)
 Art. 12 Abs. 1, b)
 Art. 12 Abs. 1, c)
+Art. 12 Abs. 1, c)
 Art. 12 Abs. 1, d)
 Art. 12 Abs. 2
 Art. 16 Abs. 3
@@ -782,6 +805,8 @@ Art. 25
 Art. 25 Abs. 1, a)
 Titel T1
 Art. T1-1
+Titel T2
+Art. T2-1
 
 12
 
@@ -808,6 +833,7 @@ Beschluss
 07.09.2005
 07.09.2005
 07.09.2005
+18.12.2019
 07.09.2005
 07.09.2005
 16.10.2019
@@ -820,6 +846,8 @@ Beschluss
 13.04.2016
 16.10.2019
 16.10.2019
+18.12.2019
+18.12.2019
 
 Inkrafttreten
 01.06.2002
@@ -844,6 +872,7 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2006
+01.01.2020
 01.01.2006
 01.01.2006
 01.12.2019
@@ -856,6 +885,8 @@ Inkrafttreten
 01.01.2017
 01.12.2019
 01.12.2019
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
@@ -881,6 +912,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -890,6 +922,8 @@ geändert
 aufgehoben
 totalrevidiert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -916,6 +950,7 @@ BO/Abl. 46/2005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
+RO/AGS 2020-005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
 RO/AGS 2019-089
@@ -928,3 +963,5 @@ BO/Abl. 19/2012
 BO/Abl. 17/2016
 RO/AGS 2019-089
 RO/AGS 2019-089
+RO/AGS 2020-005
+RO/AGS 2020-005

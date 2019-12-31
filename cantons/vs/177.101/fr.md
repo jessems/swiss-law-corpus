@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2019-12-01"
-source: "https://www.lexfind.ch/tolv/182051/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 concernant la loi sur la profession d'avocat
 (RLPAv)
-du 20.02.2002 (état 01.12.2019)
+du 20.02.2002 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 4 alinéa 2, 9, 13 alinéa 7, 15 et 23 alinéa 2 de la loi sur la
@@ -233,7 +233,7 @@ Les membres de la commission d'examen perçoivent les indemnités suivantes: *
 
 a) * 300 francs pour la préparation des thèmes;
 b) * 150 francs par candidat, pour la correction des épreuves écrites;
-c) * 300 francs par candidat, pour les épreuves orales;
+c) * 450 francs par candidat, pour les épreuves orales;
 4
 
 177.101
@@ -554,6 +554,16 @@ candidats inscrits à la session d'examen du printemps 2020.
 9
 
 177.101
+T2 Disposition transitoire de la modification du 18 décembre
+2019 *
+Art. T2-1 *
+Le présent acte législatif produit ses effets la première fois pour la session
+d'examen du printemps 2020.
+1
+
+10
+
+177.101
 
 Tableau des modifications par date de décision
 Décision
@@ -637,6 +647,9 @@ Art. 2 al. 2, a)
 16.10.2019
 16.10.2019
 16.10.2019
+18.12.2019
+18.12.2019
+18.12.2019
 
 01.03.2014
 01.03.2014
@@ -659,6 +672,9 @@ Art. 2 al. 2, a)
 01.12.2019
 01.12.2019
 01.12.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Art. 2 al. 2, b)
 Art. 2 al. 2, c)
@@ -681,6 +697,9 @@ Art. 16 al. 3
 Art. 16 al. 4
 Titre T1
 Art. T1-1
+Art. 12 al. 1, c)
+Titre T2
+Art. T2-1
 
 première
 version
@@ -719,8 +738,9 @@ modifié
 introduit
 introduit
 introduit
-
-10
+modifié
+introduit
+introduit
 
 BO/Abl. 46/2005
 BO/Abl. 46/2005
@@ -755,6 +775,11 @@ RO/AGS 2019-089
 RO/AGS 2019-089
 RO/AGS 2019-089
 RO/AGS 2019-089
+RO/AGS 2020-005
+RO/AGS 2020-005
+RO/AGS 2020-005
+
+11
 
 177.101
 
@@ -801,6 +826,7 @@ Art. 12 al. 1
 Art. 12 al. 1, a)
 Art. 12 al. 1, b)
 Art. 12 al. 1, c)
+Art. 12 al. 1, c)
 Art. 12 al. 1, d)
 Art. 12 al. 2
 Art. 16 al. 3
@@ -829,6 +855,7 @@ Art. 25
 07.09.2005
 07.09.2005
 07.09.2005
+18.12.2019
 07.09.2005
 07.09.2005
 16.10.2019
@@ -857,6 +884,7 @@ Art. 25
 01.01.2006
 01.01.2006
 01.01.2006
+01.01.2020
 01.01.2006
 01.01.2006
 01.12.2019
@@ -870,14 +898,22 @@ Art. 25
 Art. 25 al. 1, a)
 Titre T1
 Art. T1-1
+Titre T2
+Art. T2-1
 
 13.04.2016
 16.10.2019
 16.10.2019
+18.12.2019
+18.12.2019
 
 01.01.2017
 01.12.2019
 01.12.2019
+01.01.2020
+01.01.2020
+
+12
 
 Modification
 
@@ -908,6 +944,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 introduit
@@ -918,6 +955,8 @@ abrogé
 révisé
 totalement
 modifié
+introduit
+introduit
 introduit
 introduit
 
@@ -943,6 +982,7 @@ BO/Abl. 46/2005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
+RO/AGS 2020-005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
 RO/AGS 2019-089
@@ -955,5 +995,5 @@ BO/Abl. 19/2012
 BO/Abl. 17/2016
 RO/AGS 2019-089
 RO/AGS 2019-089
-
-11
+RO/AGS 2020-005
+RO/AGS 2020-005
