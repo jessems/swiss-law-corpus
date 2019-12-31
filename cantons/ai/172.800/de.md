@@ -1,612 +1,444 @@
 ---
 jurisdiction: "AI"
 number: "172.800"
-title: "Datenschutzgesetz"
+title: "Datenschutz-, Informations- und Archivgesetz"
 lang: "de"
-version: "2016-04-24"
-source: "https://www.lexfind.ch/tolv/4160/de"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.800/versions/1849/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1199"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 172.800
 
-Datenschutzgesetz
-(DSchG)
-vom 30. April 2000 (Stand 24. April 2016)
-Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 37 des Bundesgesetzes über den Datenschutz vom 19. Juli
-1992 sowie gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+Datenschutz-, Informations- und Archivgesetz
+
+(DIAG)
+
+vom 28.04.2019 (Stand 01.01.2020)
+
+Die Landsgemeinde des Kantons Appenzell I.Rh.,
+
+in Ausführung von Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# I. Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Das Gesetz dient dem Schutz der Personen vor unbefugtem Bearbeiten
-und der Bekanntgabe von Personendaten durch Organe der öffentlichen
-Verwaltung.
-1
+<sup>1</sup> Dieses Gesetz regelt den Umgang von öffentlichen Organen mit Daten, insbesondere mit Personendaten.
 
-Art. 2
+<sup>2</sup> Es regelt die diesbezüglichen Ansprüche der Betroffenen und der Öffentlichkeit und legt die Grundsätze für die Archivierung und Aufbewahrung fest.
 
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
-Das Gesetz gilt für die öffentliche Verwaltung, die Bezirke, Gemeinden, sowie die öffentlich-rechtlichen Korporationen und Anstalten.
-1
+<sup>1</sup> Das Gesetz gilt für den Kanton, die Bezirke, die Gemeinden, die öffentlich-rechtlichen Korporationen und, soweit sie öffentliche Aufgaben wahrnehmen, die öffentlich-rechtlichen Anstalten mit Sitz im Kanton. Es gilt nicht für die Appenzeller Kantonalbank.
 
-2
+<sup>2</sup> Werden öffentliche Aufgaben durch Dritte wahrgenommen, gilt das Gesetz sinngemäss.
 
-Es wird nicht angewendet:
+<sup>3</sup> Die Rechte und Ansprüche in hängigen Verfahren der Zivil-, Straf- und Verwaltungsrechtspflege richten sich nach dem jeweiligen Verfahrensrecht. Die Bearbeitung von Personendaten in diesen Verfahren untersteht nicht der Aufsicht des oder der Datenschutzbeauftragten.
 
-a)
-b)
-c)
-Art. 3
+###### Art. 3 Begriffe im Geltungsbereich des Gesetzes
 
-in Zivilprozessen und Strafverfahren sowie Verfahren vor Verwaltungsgericht;
-auf öffentliche Register;
-auf Akten im Landesarchiv.
-Begriffe
+<sup>1</sup> Öffentliche Organe sind Behörden, Kommissionen, Amtsstellen und Vertretungen, die für eine Körperschaft, eine Korporation oder eine Anstalt handeln, sowie Private, soweit sie öffentliche Aufgaben wahrnehmen.
 
-Personendaten sind Angaben, die sich auf eine bestimmte oder bestimmbare natürliche oder juristische Person oder Personengemeinschaft beziehen.
-1
+<sup>2</sup> Als verantwortliche Organe gelten öffentliche Organe, die für Pflichten nach diesem Gesetz die Verantwortung tragen.
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>3</sup> Amtliche Dokumente sind von öffentlichen Organen verwaltete Schriftstücke.
 
-172.800
-2
+<sup>4</sup> Daten sind, ungeachtet der Darstellungsform und des Datenträgers, alle der Erfüllung öffentlicher Aufgaben dienenden Aufzeichnungen.
 
-Kanton Appenzell Innerrhoden
+<sup>5</sup> Personendaten sind Angaben über bestimmte oder bestimmbare natürliche Personen.
 
-Besonders schützenswerte Personendaten sind Angaben über
+<sup>6</sup> Besonders schützenswert sind Personendaten, deren Bearbeitung eine erhöhte Gefahr von Grundrechtsverletzungen enthält, namentlich Angaben über
 
-a)
-b)
-c)
-d)
-e)
+- a) politische Meinungen, religiöse oder weltanschauliche Überzeugungen und die Zugehörigkeit zu einem politischen oder sozialpartnerschaftlichen Verband oder Verein;
+- b) die ethnische Herkunft oder Zugehörigkeit;
+- c) das Sexualleben oder die sexuelle Orientierung;
+- d) die Gesundheit sowie genetische und biometrische Daten;
+- e) Verfahren und Massnahmen der Sozialhilfe sowie des Kindes- und Erwachsenenschutzes;
+- f) administrative und strafrechtliche Massnahmen und Sanktionen.
 
-Die religiösen, weltanschaulichen, politischen oder gewerkschaftlichen Haltungen und Tätigkeiten;
-Die Intimsphäre, Gesundheit oder ethnische Zugehörigkeit;
-Verfahren und Massnahmen der Sozialhilfe;
-Administrative oder strafrechtliche Massnahmen und Sanktionen;
-Daten, die in einer Zusammenstellung die Beurteilung wesentlicher
-Aspekte der natürlichen Personen (Persönlichkeitsprofil) erlauben.
+<sup>7</sup> Datensammlungen sind Bestände von Personendaten, die nach Personen erschlossen oder erschliessbar sind.
 
-Bearbeiten von Personendaten ist – unabhängig von den angewendeten
-Mitteln und Verfahren – jeder Umgang mit Daten, wie Erheben, Beschaffen,
-Aufbewahren, Verwenden, Verändern, Bekanntgeben, Archivieren und Vernichten.
-3
+<sup>8</sup> Profiling ist die Auswertung von Daten zur Analyse von persönlichen Merkmalen oder zur Vorhersage von Entwicklungen, insbesondere hinsichtlich der Arbeitsleistung, Gesundheit, Intimsphäre oder Mobilität. Ergebnisse aus dem Profiling gelten als besonders schützenswerte Personendaten.
 
-Datensammlung ist ein Bestand von Personendaten, der nach Personen
-erschlossen oder erschliessbar ist.
-4
+# II. Datenschutz
 
-Organe sind Behörden und Dienststellen, die für ein Gemeinwesen handeln, sowie private Personen, soweit ihnen öffentliche Aufgaben übertragen
-sind.
-5
+## 1. Bearbeiten von Personendaten
 
-II. Bearbeiten von Personendaten
-Art. 4
+###### Art. 4 Bearbeiten
 
-Verantwortung und Sicherung
+<sup>1</sup> Das Bearbeiten von Personendaten umfasst, unabhängig von den angewendeten Mitteln und Verfahren, jede Form des Umgangs mit ihnen, namentlich das Erheben, Übertragen, Aufbewahren, Verwenden, Verändern, Bekanntgeben, Archivieren und Löschen von Informationen.
 
-Für den Datenschutz und die Datensicherung ist das Organ verantwortlich,
-welches Personendaten bearbeitet oder bearbeiten lässt.
-1
+###### Art. 5 Voraussetzungen für das Bearbeiten
 
-Bearbeiten mehrere Organe Personendaten aus einer gleichen Datensammlung, trägt in erster Linie der Inhaber der Datensammlung die Verantwortung. Jedes Organ bleibt für seinen Bereich verantwortlich.
-2
+<sup>1</sup> Öffentliche Organe dürfen Personendaten bearbeiten, wenn dies für den Vollzug von Bundes- oder kantonalem Recht notwendig ist.
 
-Art. 5
+<sup>2</sup> Das Bearbeiten von besonders schützenswerten Personendaten oder ein Profiling sind zulässig, wenn
 
-Voraussetzungen für die Bearbeitung
+- a) dies gesetzlich vorgesehen ist oder für eine gesetzlich umschriebene Aufgabe erforderlich ist oder
+- b) die betroffene Person die Daten bereits selber allgemein zugänglich gemacht hat oder
+- c) die betroffene Person in die Bearbeitung eingewilligt hat oder die Einwilligung nicht oder nur mit unverhältnismässigem Aufwand erhältlich gemacht werden kann, die Bearbeitung aber in ihrem Interesse liegt.
 
-Personendaten dürfen bearbeitet werden, wenn dies für den Vollzug von
-Bundes- und kantonalem Recht notwendig ist. Sie dürfen nicht wider Treu
-und Glauben bearbeitet werden, müssen richtig und zur Aufgabenerfüllung
-geeignet sein.
-1
+<sup>3</sup> Das verantwortliche Organ muss nachweisen können, dass es die Datenschutzbestimmungen einhält.
 
-2
+<sup>4</sup> Personendaten müssen richtig sowie zur Aufgabenerfüllung geeignet und erforderlich sein. Sie dürfen nicht wider Treu und Glauben bearbeitet werden.
 
-Besonders schützenswerte Daten dürfen nur bearbeitet werden, wenn:
+###### Art. 6 Übertragung an Dritte
 
-a)
-2
+<sup>1</sup> Das Bearbeiten von Personendaten kann übertragen werden, wenn
 
-es für eine gesetzlich umschriebene Aufgabe unentbehrlich ist oder
+- a) dafür eine generell-abstrakte oder schriftliche vertragliche Regelung besteht,
+- b) der Auftrag klar umschrieben ist und
+- c) die Einhaltung der gesetzlichen Vorgaben durch geeignete Massnahmen sichergestellt ist.
 
-Kanton Appenzell Innerrhoden
-b)
+<sup>2</sup> Das beauftragende öffentliche Organ bleibt mitverantwortlich. Eine Weiterübertragung ist nur mit seiner schriftlichen Zustimmung möglich.
 
-172.800
+###### Art. 7 Nichtpersonenbezogene Bearbeitung
 
-die Person im Einzelfall einwilligt oder Daten selbst allgemein zugänglich gemacht hat.
+<sup>1</sup> Personendaten dürfen für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung und Statistik, bearbeitet werden, wenn
 
-Art. 6
+- a) sie anonymisiert werden, sobald es der Bearbeitungszweck erlaubt, und
+- b) das Ergebnis so veröffentlicht wird, dass Rückschlüsse auf die betroffenen Personen nicht möglich sind.
 
-Erhebung von Daten *
+<sup>2</sup> Personendaten können auch Privaten für einen nicht personenbezogenen Zweck überlassen werden, wenn sie die Einhaltung der Vorgaben dieser Bestimmung und die Geheimhaltung gewährleisten.
 
-Personendaten werden grundsätzlich bei den betroffenen Personen erhoben und, wenn besondere Umstände es erfordern, bei Dritten.
-1
+###### Art. 8 Folgenabschätzung
 
-Bei systematischen Erhebungen, insbesonders durch Formular oder Fragebogen, gibt das Organ den Zweck und die Rechtsgrundlage der Bearbeitung bekannt, ferner die Datenempfänger.
-2
+<sup>1</sup> Führt eine Datenbearbeitung voraussichtlich zu einem erhöhten Risiko für die Persönlichkeit oder die Grundrechte der betroffenen Person, führt das verantwortliche Organ vorgängig eine Datenschutzfolgenabschätzung durch.
 
-Art. 6a *
+<sup>2</sup> Diese enthält mindestens
 
-Einsatz von Überwachungsgeräten
+- a) eine allgemeine Beschreibung der geplanten Bearbeitungsvorgänge,
+- b) eine Bewertung der möglichen Beeinträchtigung der Persönlichkeit und der Grundrechte der betroffenen Personen und
+- c) eine Darstellung und Bewertung der geplanten Vorkehren zum Schutz der Grundrechte der betroffenen Personen, die vorgesehen sind, um die Gefahr einer Verletzung der Persönlichkeit und der Grundrechte der betroffenen Personen zu verringern.
 
-Öffentliche Organe dürfen zum Schutz von Personen und Sachen öffentlich
-zugängliche Orte mit technischen Geräten überwachen, wenn
-1
+###### Art. 9 Schutz und Verantwortung
 
-a)
-b)
-c)
+<sup>1</sup> Personendaten sind durch technische und organisatorische Massnahmen angemessen gegen unbefugtes Bearbeiten zu schützen.
 
-die Überwachung in geeigneter Weise erkennbar gemacht ist,
-die gespeicherten Personendaten nach spätestens 100 Tagen gelöscht oder innerhalb dieser Frist mit einer Strafanzeige den Strafverfolgungsbehörden übergeben werden und
-der Datenschutzbeauftragte über die Überwachung informiert ist.
+<sup>2</sup> Für den Schutz und die Sicherheit von Daten ist das Organ verantwortlich, welches diese bearbeitet oder bearbeiten lässt.
 
-Der Einsatz von Überwachungsgeräten wird vom obersten Exekutivorgan
-der Körperschaft oder Anstalt angeordnet, welcher das Benützungsrecht
-oder die Hoheit über den zu überwachenden Ort zusteht.
-2
+<sup>3</sup> Bearbeiten mehrere Organe einen gemeinsamen Datenbestand, trägt in erster Linie der Inhaber oder die Inhaberin des Bestandes die Verantwortung. Jedes Organ bleibt für seinen Bereich verantwortlich.
 
-Das Organ sorgt dafür, dass die Personendaten vor dem Zugriff unbefugter
-Personen geschützt sind. Es legt die Zugangsberechtigung fest.
-3
+###### Art. 10 Anonymisierung und Löschung
 
-Art. 7
+<sup>1</sup> Nicht mehr benötigte Personendaten sind zu anonymisieren oder zu löschen.
 
-Bearbeitung für die Forschung usw.
+## 2. Erheben von Personendaten
 
-Zu einem nicht personenbezogenen Zweck, insbesonders für Forschung,
-Planung und Statistik, können Personendaten bearbeitet werden, wenn sie
-anonymisiert werden, sobald es der Erhebungszweck erlaubt, und wenn das
-Ergebnis der Bearbeitung so bekannt gegeben wird, dass Rückschlüsse auf
-die betroffenen Personen nicht mehr möglich sind.
-1
+###### Art. 11 Grundsatz für Erhebung
 
-Daten können auch Privaten für einen nichtpersonenbezogenen Zweck
-überlassen werden, wenn der Empfänger sich verpflichtet und Gewähr bietet, dass er nach Abs. 1 vorgeht und die Daten nicht weitergibt.
-2
+<sup>1</sup> Personendaten dürfen nur bei Vorliegen besonderer Umstände auf andere Weise als bei den betroffenen Personen erhoben werden.
 
-3
+###### Art. 12 Einsatz von Überwachungsgeräten
 
-172.800
-Art. 8
+<sup>1</sup> Personendaten dürfen zum Schutz von Personen und Sachen an öffentlich zugänglichen Orten mit technischen Geräten erfasst werden, wenn
 
-Kanton Appenzell Innerrhoden
-Anonymisierung und Vernichtung
+- a) die Überwachung in geeigneter Weise erkennbar gemacht ist,
+- b) die gespeicherten Personendaten nach spätestens 100 Tagen gelöscht oder innerhalb dieser Frist mit einer Strafanzeige den Strafverfolgungsbehörden übergeben werden und
+- c) der oder die Datenschutzbeauftragte über die Überwachung informiert ist.
 
-Das Organ anonymisiert oder vernichtet Personendaten, die nicht mehr benötigt werden.
-1
+<sup>2</sup> Der Einsatz von Überwachungsgeräten wird vom obersten Exekutivorgan der Körperschaft, Korporation oder Anstalt angeordnet, welcher das Benützungsrecht oder die Hoheit über den zu überwachenden Ort zusteht.
 
-Aufbewahrung zu Beweis- und Sicherungszwecken sowie Archivvorschriften bleiben vorbehalten.
-2
+###### Art. 13 Informationspflicht
 
-III. Bekanntgabe von Personendaten
-Art. 9
-1
+<sup>1</sup> Das verantwortliche Organ informiert die betroffenen Personen über
 
-Öffentliche Organe können sich Personendaten bekannt geben, wenn:
+- a) die Erhebung von Personendaten,
+- b) die Rechtsgrundlage,
+- c) die Art der Daten,
+- d) den Zweck der Bearbeitung und
+- e) ihre Rechte.
 
-a)
-b)
-c)
+<sup>2</sup> Es gibt die an der Datensammlung Beteiligten sowie allfällige Empfänger und Empfängerinnen von Personendaten bekannt.
 
-2
+<sup>3</sup> Die Informationspflicht entfällt, wenn das Bearbeiten der Personendaten gesetzlich vorgesehen ist, die betroffene Person bereits über die Information verfügt oder die Information nur mit unverhältnismässigem Aufwand möglich wäre.
 
-Voraussetzungen
-eine Rechtsgrundlage besteht; für besonders schützenswerte Daten
-und Persönlichkeitsprofile muss eine gesetzliche Grundlage vorhanden sein; oder
-die Personendaten für den Empfänger zur Erfüllung einer gesetzlichen Aufgabe unentbehrlich sind; oder
-die Bekanntgabe im Interesse der betroffenen Personen liegt und
-diese ausdrücklich zugestimmt hat oder, falls sie dazu nicht in der
-Lage ist, ihre Zustimmung vorausgesetzt werden darf.
+## 3. Bekanntgabe von Personendaten
 
-An Private dürfen Personendaten nur herausgegeben werden, wenn:
+###### Art. 14 Voraussetzungen für Bekanntgabe
 
-a)
-b)
-c)
+<sup>1</sup> Personendaten dürfen bekannt gegeben werden, wenn und soweit dafür die gesetzlichen Voraussetzungen für das Bearbeiten erfüllt sind.
 
-ein Rechtssatz dazu verpflichtet oder ermächtigt; oder
-die betroffenen Personen eingewilligt haben oder, falls sie dazu nicht
-in der Lage ist, ihre Zustimmung vorausgesetzt werden kann; oder
-der Empfänger ein schutzwürdiges Interesse glaubhaft macht, welches die Interessen der Geheimhaltung überwiegt.
+<sup>2</sup> Nicht besonders schützenswerte Daten dürfen zudem bekannt gegeben werden an
 
-Art. 10
+- a) öffentliche Organe, wenn dies für die Erfüllung einer gesetzlichen Aufgabe unentbehrlich ist, insbesondere für die Wahrnehmung einer Aufsichtspflicht;
+- b) Private, wenn diese ein schutzwürdiges Interesse glaubhaft machen, welches die Interessen der Geheimhaltung überwiegt.
 
-Besondere Fälle
+<sup>3</sup> Die Standeskommission kann für die Bekanntgabe von Daten an öffentliche Organe das Erforderliche regeln.
 
-Die Einwohnerkontrolle kann Name, Vorname, Geburtsdatum und Adresse
-bzw. nach einem Wegzug die neue Adresse auf Anfrage bekannt geben,
-und diese Daten auch – nach bestimmten Gesichtspunkten geordnet – an
-Private bekannt geben. Sie kann weitere Daten – ausgenommen besonders
-schützenswerte Personendaten – herausgeben, soweit ein berechtigtes Interesse glaubhaft gemacht wird.
-1
+###### Art. 15 Daten der Einwohnerkontrolle
 
-Personendaten, die schon in allgemein zugänglichen amtlichen oder amtlich bewilligten Veröffentlichungen enthalten sind, dürfen in dem Umfang und
-in der Ordnung bekannt gegeben werden, wie sie veröffentlicht sind.
-2
+<sup>1</sup> Die Einwohnerkontrolle kann Privaten auf Ersuchen folgende Personendaten bekannt geben:
 
-4
+- a) Name, Vorname, Geburtsdatum und Adresse, im Falle eines Wegzugs auch die neue Adresse;
+- b) weitere Daten, wenn es sich nicht um besonders schützenswerte Personendaten handelt und ein berechtigtes Interesse glaubhaft gemacht wird.
 
-Kanton Appenzell Innerrhoden
+<sup>2</sup> Werden Personendaten ausschliesslich für nicht kommerzielle Zwecke verwendet, können sie geordnet bekannt gegeben werden.
 
-172.800
+<sup>3</sup> Personendaten, die in allgemein zugänglichen amtlichen oder amtlich bewilligten Veröffentlichungen enthalten sind, dürfen in dem Umfang und in der Ordnung bekannt gegeben werden, wie sie veröffentlicht sind.
 
-Art. 10bis * Datenübermittlung ins Ausland
-Personendaten dürfen nicht ins Ausland bekannt gegeben werden, wenn
-dadurch die Persönlichkeit der betroffenen Person schwerwiegend gefährdet
-würde, namentlich weil eine Gesetzgebung fehlt, die einen angemessenen
-Schutz gewährleistet.
-1
+###### Art. 16 Bekanntgabe ins Ausland
 
-Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet,
-so können Personendaten ins Ausland nur bekannt gegeben werden, wenn:
-2
+<sup>1</sup> Personendaten dürfen öffentlichen Organen im Ausland bekannt gegeben werden, wenn auch dort ein angemessener Datenschutz gewährleistet ist.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, ist die Bekanntgabe erlaubt, wenn
 
-e)
-f)
-g)
+- a) hinreichende anderweitige Garantien, insbesondere durch Vertrag, einen angemessenen Schutz im Ausland gewährleisten oder
+- b) die betroffene Person im Einzelfall eingewilligt oder die Daten allgemein und vorbehaltlos zugänglich gemacht hat.
 
-hinreichende Garantien, insbesondere durch Vertrag, einen angemessenen Schutz im Ausland gewährleisten;
-die betroffene Person im Einzelfall eingewilligt hat;
-die Bearbeitung in unmittelbarem Zusammenhang mit dem Abschluss oder der Abwicklung eines Vertrags steht und es sich um
-Personendaten des Vertragspartners handelt;
-die Bekanntgabe im Einzelfall entweder für die Wahrung eines überwiegenden öffentlichen Interesses oder für die Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht unerlässlich ist;
-die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die
-körperliche Integrität der betroffenen Person zu schützen;
-die betroffene Person die Daten allgemein zugänglich gemacht und
-eine Bearbeitung nicht ausdrücklich untersagt hat;
-die Bekanntgabe innerhalb derselben juristischen Person oder Gesellschaft oder zwischen juristischen Personen oder Gesellschaften,
-die einer einheitlichen Leitung unterstehen, stattfindet, sofern die Beteiligten Datenschutzregeln unterstehen, welche einen angemessenen Schutz gewährleisten.
+<sup>3</sup> Im Einzelfall ist die Bekanntgabe erlaubt, wenn sie unerlässlich ist für
 
-IV. Rechte der betroffenen Personen
-Art. 11
+- a) die Wahrung eines überwiegenden öffentlichen Interesses,
+- b) die Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht oder
+- c) den Schutz des Lebens oder der körperlichen Integrität der betroffenen Person.
 
-Register
+## 4. Ansprüche der Öffentlichkeit und der Betroffenen
 
-Das Datenschutzregister enthält die Datensammlungen der kantonalen
-Verwaltung, der Bezirke, der Gemeinden sowie der öffentlich-rechtlichen
-Korporationen und Anstalten.
-1
+###### Art. 17 Register
 
-Jedes Organ meldet die von ihm geführten Datensammlungen dem Datenschutzbeauftragten. Es meldet auch den Eintritt wesentlicher Veränderungen.
-2
+<sup>1</sup> Der Kanton führt ein zentrales öffentliches Register mit den Sammlungen über Personendaten.
 
-5
+<sup>2</sup> Das Register enthält
 
-172.800
+- a) die Bezeichnung der Datensammlung,
+- b) die Kategorien der Betroffenen und deren Zahl,
+- c) den Zweck der Sammlung und die Rechtsgrundlage,
+- d) die Art der Angaben,
+- e) das für die Datensammlung verantwortliche Organ,
+- f) die regelmässigen Empfänger oder Empfängerinnen der Personendaten und
+- g) die Art der Bearbeitung.
 
-Kanton Appenzell Innerrhoden
+<sup>3</sup> Dem oder der Datenschutzbeauftragten sind die registrierten Datensammlungen und daran vorgenommene wesentliche Veränderungen regelmässig zu melden.
 
-Die Meldung enthält die Bezeichnung der Datensammlung, die Zuordnung,
-die Kategorien der Betroffenen und deren Zahl, den Zweck der Sammlung
-und die Rechtsgrundlage, die Art der Angaben, den Inhaber der Datensammlung, die regelmässigen Empfänger der Personendaten, die Art der
-Bearbeitung, das Vorhandensein von Kopien und von Hilfsdateien.
-3
+###### Art. 18 Sperrung
 
-4
+<sup>1</sup> Jede Person kann unter Glaubhaftmachung eines schutzwürdigen Interesses verlangen, dass bestimmte, sie betreffende Personendaten gesperrt werden.
 
-Das Register der Datensammlung ist öffentlich.
+<sup>2</sup> Trotz bestehender Sperrung dürfen Personendaten unter vorgängiger Möglichkeit der Stellungnahme durch die betroffene Person bekannt gegeben werden, wenn
 
-Art. 12
+- a) eine gesetzliche Pflicht zur Bekanntgabe besteht,
+- b) die Erfüllung einer Aufgabe sonst gefährdet wäre oder
+- c) die empfangende Person glaubhaft macht, dass die Daten zur Durchsetzung ihrer Rechtsansprüche erforderlich sind oder eine Sperrung rechtsmissbräuchlich erwirkt wurde.
 
-Auskunft und Einsicht
+###### Art. 19 Berichtigung und Unterlassung
 
-Jede Person kann vom verantwortlichen Organ Auskunft über die Daten
-verlangen, die über sie in einer im Register enthaltenen Datensammlung
-vorhanden sind. Sie wird auf Verlangen schriftlich erteilt.
-1
+<sup>1</sup> Jede Person kann vom Inhaber oder von der Inhaberin einer Datensammlung verlangen, dass
 
-Einsicht ins Register ist zu gewähren, wenn das Verfahren der Bearbeitung
-es zulässt.
-2
+- a) unrichtige Personendaten über sie berichtigt werden,
+- b) das unberechtigte Bearbeiten von Personendaten unterlassen wird,
+- c) die Widerrechtlichkeit eines unrechtmässigen Bearbeitens festgestellt wird,
+- d) die Folgen des unrechtmässigen Bearbeitens beseitigt werden und
+- e) die entsprechenden Daten gelöscht oder gesperrt werden.
 
-Auskunft und Einsicht können eingeschränkt werden, wenn wichtige öffentliche oder schutzwürdige private Interessen dies erfordern. Verursacht die
-Auskunft der betroffenen Person schwere Nachteile, so wird sie einer geeigneten Vertrauensperson erteilt.
-3
+<sup>2</sup> Bestreitet das Organ die Unrichtigkeit der Personendaten, obliegt ihm der Beweis der Richtigkeit. Die betroffene Person hat bei der Abklärung im Rahmen des Zumutbaren mitzuwirken.
 
-Art. 13
+<sup>3</sup> Lassen sich weder die Richtigkeit noch Unrichtigkeit von Personendaten nachweisen, so ist bei den entsprechenden Daten ein Vermerk anzubringen und die Bearbeitung gegebenenfalls einzuschränken.
 
-Berichtigung und Unterlassung
+###### Art. 20 Meldepflicht
 
-Jede Person kann vom Inhaber der Datensammlung verlangen, dass unrichtige Personendaten über sie berichtigt, die Folgen des unrechtmässigen
-Bearbeitens beseitigt werden oder das unberechtigte Bearbeiten von Personendaten unterlassen wird.
-1
+<sup>1</sup> Wurden bearbeitete Personendaten unbeabsichtigt oder unrechtmässig gelöscht, verändert oder offengelegt oder Unbefugten zugänglich gemacht, meldet das verantwortliche Organ dies dem oder der Datenschutzbeauftragten.
 
-Lassen sich weder die Richtigkeit noch Unrichtigkeit von Personendaten
-nachweisen, so ist bei den entsprechenden Daten ein Vermerk anzubringen.
-2
+<sup>2</sup> In Absprache mit dem oder der Datenschutzbeauftragten ist die Meldung auch gegenüber den betroffenen Personen sowie den Empfängern und Empfängerinnen der Personendaten vorzunehmen.
 
-Art. 14
+<sup>3</sup> Auf eine Meldung kann verzichtet werden, wenn der Vorgang die Grundrechte der betroffenen Personen nicht gefährdet oder wenn öffentliche oder private Geheimhaltungsinteressen überwiegen. Gegenüber Empfängern und Empfängerinnen von Daten kann sie zudem unterbleiben, wenn sie nicht oder nur mit unverhältnismässigem Aufwand möglich ist.
 
-Sperrung
+<sup>4</sup> Das verantwortliche Organ meldet wesentliche Änderungen bei den Personendaten den Auftragsbearbeitenden; diese wiederum melden dem verantwortlichen Organ umgehend unbefugte Bearbeitungen von Personendaten.
 
-Das Organ sperrt die Bekanntgabe bestimmter Personendaten, wenn die
-betroffene Person schutzwürdige Interessen glaubhaft macht.
-1
+# III. Datenschutzbeauftragter oder -beauftragte
 
-2
+###### Art. 21 Ernennung
 
-Trotz Sperrung gibt das Organ Personendaten bekannt, wenn:
+<sup>1</sup> Die Standeskommission ernennt unter dem Vorbehalt der Genehmigung durch den Grossen Rat für eine Amtsdauer von vier Jahren eine in Datenschutzfragen ausgewiesene Fachperson als Datenschutzbeauftragten oder Datenschutzbeauftragte. Wiederernennungen sind möglich.
 
-a)
-b)
-c)
+<sup>2</sup> Der oder die Datenschutzbeauftragte ist unabhängig und nicht weisungsgebunden.
 
-6
+<sup>3</sup> Der Grosse Rat ist befugt, die Funktion des oder der Datenschutzbeauftragten einer kantonsübergreifenden oder einer ausserkantonalen Datenschutzstelle zu übertragen.
 
-eine gesetzliche Pflicht zur Bekanntgabe besteht;
-die Erfüllung einer Aufgabe sonst gefährdet wäre;
-der Empfänger glaubhaft macht, dass eine Sperrung rechtsmissbräuchlich erwirkt wurde.
+###### Art. 22 Aufgaben und Kompetenzen
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Der oder die Datenschutzbeauftragte hat folgende Aufgaben und Kompetenzen:
 
-172.800
+- a) Verfolgung der für den Schutz von Personendaten massgeblichen Entwicklungen,
+- b) selbständige oder auf Anzeige der betroffenen Personen hin stichprobenweise Überprüfung der Einhaltung der Datenschutzbestimmungen,
+- c) Sensibilisierung der Bevölkerung, insbesondere schutzbedürftige Personen, in Bezug auf den Datenschutz,
+- d) Beratung der öffentlichen Organe und der betroffenen Personen in Fragen des Datenschutzes und Abgabe von Empfehlungen für die Bearbeitung von Personendaten,
+- e) Vorprüfen von Bearbeitungsmethoden, die geeignet sind, die Persönlichkeit einer grösseren Anzahl von Personen zu verletzen,
+- f) Behandlung aufsichtsrechtlicher Anzeigen Betroffener in Sachen Datenschutz, wobei über das Ergebnis oder den Stand der Abklärungen innert dreier Monate zu informieren ist,
+- g) Stellungnahmen zu Erlassen und Projekten, soweit sie für den Datenschutz erheblich sind, sowie zu technischen und organisatorischen Massnahmen zur Gewährleistung des Datenschutzes,
+- h) Befugnis, im Bereich des Datenschutzes Verfügungen anzufechten und Beschwerde zu führen sowie gegen Verstösse Aufsichtsanzeige zu erstatten,
+- i) Zusammenarbeit mit den Datenschutzorganen der anderen Kantone, des Bundes und des Auslandes zur Erfüllung der Kontrollaufgaben,
+- j) jährliches Einreichen des Budgets, welches die Standeskommission unverändert an den Grossen Rat weiterleitet, und
+- k) jährliche Berichterstattung an die Standeskommission zuhanden des Grossen Rates.
 
-Vor der Bekanntgabe ist der betroffenen Person Gelegenheit zur Stellungnahme zu geben.
-3
+<sup>2</sup> Die verantwortlichen Organe sind verpflichtet, dem oder der Datenschutzbeauftragten Auskünfte über die Datenbearbeitung sowie Einsicht in ihre Unterlagen zu gewähren.
 
-Art. 15
-1
+<sup>3</sup> Befolgt ein Organ Empfehlungen nicht, kann der oder die Datenschutzbeauftragte, wenn das Interesse an der Durchsetzung schwer wiegt, eine Verfügung erlassen.
 
-Rechtsschutz
+###### Art. 23 Vorabkonsultation
 
-Gegen Verfügungen des Organs kann Beschwerde erhoben werden.
+<sup>1</sup> Das verantwortliche öffentliche Organ legt dem oder der Datenschutzbeauftragten Rechtsetzungsprojekte, die den Datenschutz betreffen, und Vorhaben zur Bearbeitung von Personendaten, welche die Gefahr der Beeinträchtigung von Grundrechten beinhalten, sowie Datenschutzfolgenabschätzungen frühzeitig zur Vorabkonsultation vor.
 
-V. Aufsicht
-Art. 16 *
+<sup>2</sup> Der oder die Datenschutzbeauftragte kann eine Liste der Bearbeitungsvorgänge erstellen, die vorab zur Konsultation zu unterbreiten sind.
 
-Datenschutzbeauftragter
+# IV. Information, Einsicht und Auskunft
 
-Die Standeskommission ernennt unter dem Vorbehalt der Genehmigung
-durch den Grossen Rat für eine Amtsdauer von vier Jahren einen unabhängigen und nicht weisungsgebundenen Datenschutzbeauftragten.
-1
+###### Art. 24 Information über amtliche Tätigkeit
 
-2
+<sup>1</sup> Die Öffentlichkeit ist über wichtige Tätigkeiten und allgemein interessierende Angelegenheiten in angemessener Form und möglichst unter Wahrung berechtigter Drittinteressen zu informieren.
 
-Die Wiederwahl ist möglich.
+<sup>2</sup> Die Information wird üblicherweise mittels öffentlicher Orientierungsversammlungen, amtlicher Publikationen, Medienmitteilungen oder Bereitstellung auf dem Internet vorgenommen.
 
-Administrativ ist der Datenschutzbeauftragte1) dem Justiz-, Polizei- und Militärdepartement zugeordnet.
-3
+<sup>3</sup> Die Information unterbleibt, wenn sie gesetzlich verboten ist oder ihr überwiegende öffentliche oder private Interessen entgegenstehen.
 
-Der Grosse Rat ist befugt, die Aufgaben des Datenschutzbeauftragten einer kantonsübergreifenden Datenschutzstelle zu übertragen.
-4
+<sup>4</sup> Über hängige Verfahren kann informiert werden, wenn dies zur Berichtigung oder Vermeidung falscher Meldungen erforderlich ist oder in besonders schweren oder Aufsehen erregenden Fällen angezeigt ist. Vorbehalten bleiben abweichende Regelungen gemäss dem anwendbaren Verfahrensrecht.
 
-Art. 17
-1
+###### Art. 25 Einsicht in amtliche Dokumente
 
-Der Datenschutzbeauftragte hat folgende Aufgaben: *
+<sup>1</sup> Auf Gesuch hin können bestehende amtliche Dokumente eingesehen werden.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Es besteht kein Anspruch darauf, dass amtliche Daten für die Einsicht aufbereitet werden.
 
-1)
+###### Art. 26 Kein Einsichtsrecht
 
-Aufgaben
+<sup>1</sup> Kein Einsichtsrecht in amtliche Dokumente besteht, soweit
 
-Er führt das Register über die Datensammlungen und regelt das Einsichtsrecht.
-Er überprüft selbständig oder auf Anzeige der betroffenen Personen
-stichprobenweise die Einhaltung der Bestimmungen über den Datenschutz.
-Er berät die Organe der öffentlichen Verwaltung und die betroffenen
-Personen in Fragen des Datenschutzes.
-Er kann Stellung nehmen zu Erlassen und Projekten, soweit sie für
-den Datenschutz erheblich sind sowie zu technischen und organisatorischen Massnahmen zur Gewährleistung des Datenschutzes.
+- a) ihm abweichende Regelungen in anderen Erlassen oder überwiegende öffentliche oder private Interessen entgegenstehen,
+- b) es um Steuerakten geht oder
+- c) es sich um Protokolle von nicht öffentlichen Sitzungen handelt; Sitzungen öffentlicher Organe gelten als nicht öffentlich, ausser sie sind ausdrücklich als öffentlich erklärt.
 
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>2</sup> Keine Einsicht wird zudem gewährt in Daten, die
 
-7
+- a) durch eine Behörde kommerziell genutzt werden,
+- b) sich auf Verhandlungspositionen beziehen,
+- c) noch in Bearbeitung sind, beispielsweise in nicht abgeschlossenen Verfahren oder in der Vorbereitung von Entscheiden, oder
+- d) zum persönlichen Gebrauch bestimmt sind, namentlich Arbeitsnotizen.
 
-172.800
-e)
-f)
-g)
-h)
+###### Art. 27 Einschränkungen
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Kann überwiegenden öffentlichen oder privaten Interessen mit angemessenem Aufwand durch eine Anonymisierung von Daten oder durch eine Aussonderung von Teilen genügend Rechnung getragen werden, wird eine entsprechende Teileinsicht oder eine zusammenfassende Auskunft gewährt.
 
-Er ist im Rahmen der Gesetzgebung befugt, Entscheide eines Organs oder einer vorgesetzten Instanz beim Kantonsgericht bzw. beim
-Verwaltungsgericht anzufechten;
-Er arbeitet zur Erfüllung der Kontrollaufgaben mit den Kontrollorganen der anderen Kantone, des Bundes und des Auslandes zusammen;
-Er reicht jährlich sein Budget ein, welches die Standeskommission
-unverändert an den Grossen Rat weiterleitet;
-Er erstattet der Standeskommission zu Handen des Grossen Rates
-jährlich Bericht.
+<sup>2</sup> Lässt sich entgegenstehenden Interessen nicht anderweitig mit angemessenem Aufwand genügend Rechnung tragen, kann die Einsicht oder Auskunft unter Auflagen erteilt werden.
 
-Die verantwortlichen Organe sind verpflichtet, dem Datenschutzbeauftragten Auskünfte über die Datenbearbeitung sowie Einsicht in die Unterlagen
-und Akten zu gewähren.
-2
+<sup>3</sup> Korporationen und Anstalten können das Einsichtsrecht so gewähren, dass ein besonderes Interesse nachgewiesen werden muss.
 
-Art. 18
+<sup>4</sup> Weitere Einschränkungen können sich auch aus der Art des Auftrags oder aus Spezialerlassen ergeben, beispielsweise im medizinischen Bereich.
 
-Kosten
+###### Art. 28 Allgemeine Auskünfte
 
-Die Behandlung eines Gesuchs um Auskunft und Einsicht durch das verantwortliche Organ ist unentgeltlich.
-1
+<sup>1</sup> Die öffentlichen Organe können auf Anfrage allgemeine Auskünfte über die amtliche Tätigkeit geben, insbesondere über bereits veröffentlichte Sachverhalte.
 
-Eine Gebühr kann verlangt werden, insbesonders wenn ein Gesuch unverhältnismässigen Aufwand erfordert oder der Gesuchsteller in den letzten
-zwölf Monaten die gleiche Auskunft erhielt.
-2
+<sup>2</sup> Die Auskunft wird in der Regel in der gleichen Form wie die Anfrage gegeben.
 
-VI. Inkrafttreten
-Art. 19
-1
+<sup>3</sup> Ein Anspruch auf Erteilung der gewünschten Auskunft besteht nicht.
 
-8
+###### Art. 29 Eigene Personendaten
 
-Inkrafttreten
+<sup>1</sup> Jede Person kann Auskunft über die Personendaten verlangen, die über sie in einer Datensammlung vorhanden sind.
 
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
+<sup>2</sup> Einsicht in diese Daten ist zu gewähren, wenn das Bearbeitungsverfahren dies zulässt.
 
-172.800
+<sup>3</sup> Bringt die Einsicht in Personendaten für die betroffene Person voraussichtlich schwere Nachteile, kann die Einsicht im Bedarfsfall einer Vertrauensperson gewährt werden, welche die betroffene Person in geeigneter Weise informiert.
 
-Kanton Appenzell Innerrhoden
+<sup>4</sup> Auskunft und Einsicht können eingeschränkt werden, wenn wichtige öffentliche oder schutzwürdige private Interessen dies erfordern.
 
-Änderungstabelle – Nach Beschluss
-Beschluss
+###### Art. 30 Gesuche
 
-Inkrafttreten
+<sup>1</sup> Einsichts- oder Auskunftsgesuche sind schriftlich und unterschrieben einzureichen.
 
-Element
+<sup>2</sup> Die Dokumente, für die Einsicht verlangt wird, sind möglichst genau zu beschreiben, mindestens aber soweit, dass sie durch das Organ bestimmbar sind.
 
-Änderung
+<sup>3</sup> Wird Einsicht in Dokumentenreihen mit grossem Umfang gewünscht, kann das öffentliche Organ verlangen, dass eine Einschränkung auf Dokumente zu einem bestimmten Sachverhalt vorgenommen wird.
 
-cGS Publikation
+<sup>4</sup> Die Gesuche werden durch das oberste Organ der Körperschaft, Anstalt oder Institution behandelt. Dieses kann für die Behandlung eine andere Zuständigkeit festlegen.
 
-30.04.2000
+<sup>5</sup> Anfragen um allgemeine Auskünfte können ohne schriftliches Gesuch bei der sachlich zuständigen Stelle gestellt werden.
 
-30.04.2000
+###### Art. 31 Form der Einsicht
 
-Erlass
+<sup>1</sup> Die Einsicht wird überlicherweise gewährt durch
 
-Erstfassung
+- a) Bereitstellung der Dokumente vor Ort,
+- b) Abgabe von Kopien oder
+- c) elektronische Zustellung.
 
--
+<sup>2</sup> Es besteht kein Anspruch auf eine bestimmte Einsichtsform.
 
-27.04.2008
+###### Art. 32 Einigungsverfahren
 
-27.04.2008
+<sup>1</sup> Wird die Einsicht oder Auskunft in Personendaten oder die Einsicht in amtliche Dokumente verweigert, kann innert 30 Tagen nach Mitteilung der Verweigerung bei dem oder der Datenschutzbeauftragten ein Einigungsverfahren verlangt werden.
 
-Art. 10bis
+<sup>2</sup> Bleibt es nach Abschluss des Einigungsverfahrens bei der Verweigerung, erlässt das öffentliche Organ auf einfaches schriftliches Verlangen eine Verfügung.
 
-eingefügt
+# V. Archivierung und Aufbewahrung
 
--
+###### Art. 33 Archivierungspflicht
 
-27.04.2008
+<sup>1</sup> Die öffentlichen Organe sind verpflichtet, amtliche Daten sicherzustellen und geordnet abzulegen, soweit sie für die Öffentlichkeit, die Nachvollziehbarkeit staatlichen Handelns oder die Überlieferung des kulturellen Erbes von Bedeutung sind.
 
-27.04.2008
+<sup>2</sup> Sie sind verpflichtet, die Daten dem Landesarchiv anzubieten.
 
-Art. 16
+###### Art. 34 Schutzfristen
 
-geändert
+<sup>1</sup> Für Archivgut gilt eine Schutzfrist von 30 Jahren; enthält es besonders schützenswerte Personendaten, gilt eine Schutzfrist von 90 Jahren.
 
--
+<sup>2</sup> Während der Schutzfrist gilt das Einsichtsrecht für amtliche Dokumente sinngemäss, danach ist das Archivgut öffentlich.
 
-27.04.2008
+###### Art. 35 Aufbewahrungspflicht
 
-27.04.2008
+<sup>1</sup> Daten, die nicht ins Landesarchiv gehen, sind so lange aufzubewahren, als sie für die Erfüllung der öffentlichen Aufgabe von Bedeutung sind.
 
-Art. 17 Abs. 1
+<sup>2</sup> Vorbehalten sind gesetzliche Aufbewahrungsfristen.
 
-geändert
+###### Art. 36 Weiterführende Regelung
 
--
+<sup>1</sup> Die Standeskommission regelt für die Archivierung das Weitere und kann auch für die Aufbewahrung das Erforderliche festlegen.
 
-24.04.2016
+<sup>2</sup> Sie kann von den Bestimmungen des Titels über den Datenschutz abweichen.
 
-24.04.2016
+# VI. Schlussbestimmungen
 
-Art. 6
+###### Art. 37 Gebühren
 
-Titel geändert
+<sup>1</sup> Für Verrichtungen und Dienstleistungen werden Gebühren gemäss dem verursachten Arbeits- und Materialaufwand und den angefallenen Barauslagen erhoben.
 
--
+<sup>2</sup> In folgenden Fällen werden unter Vorbehalt missbräuchlichen Verhaltens und des Ersatzes von Barauslagen keine Gebühren erhoben:
 
-24.04.2016
+- a) einfache mündliche Auskünfte;
+- b) Auskunft über und Einsicht in eigene Daten;
+- c) Verrichtungen des oder der Datenschutzbeauftragten.
 
-24.04.2016
+<sup>3</sup> Der Grosse Rat regelt das Erforderliche; er kann Pauschalen festlegen und für besondere Fälle Ermässigungen oder Kostenfreiheit vorsehen.
 
-Art. 6a
+###### Art. 38 Ausführungsrecht
 
-eingefügt
+<sup>1</sup> Soweit dieses Gesetz keine andere Zuständigkeit vorsieht, regelt der Grosse Rat für den Vollzug das Erforderliche.
 
--
+###### Art. 39 Übergangsrecht
 
-9
+<sup>1</sup> Laufende Bearbeitungsschritte können nach bisherigem Recht abgeschlossen werden.
 
-172.800
+<sup>2</sup> Rechtmässig angelegte Informationen, für die nach neuem Recht abweichende Vorgaben gelten, können belassen bleiben.
 
-Kanton Appenzell Innerrhoden
+<sup>3</sup> Das Recht auf Einsicht in amtliche Dokumente gilt für Dokumente, die nach dem Inkrafttreten von einem öffentlichen Organ erstellt oder empfangen wurden.
 
-Änderungstabelle – Nach Artikel
-Element
+###### Art. 40 Inkrafttreten
 
-Beschluss
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2020 in Kraft.
 
-Inkrafttreten
+cGS 2019-29
 
-Änderung
+# Änderungstabelle – Nach Beschluss
 
-cGS Publikation
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 28.04.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-29 |
 
-Erlass
+# Änderungstabelle – Nach Artikel
 
-30.04.2000
-
-30.04.2000
-
-Erstfassung
-
--
-
-Art. 6
-
-24.04.2016
-
-24.04.2016
-
-Titel geändert
-
--
-
-Art. 6a
-
-24.04.2016
-
-24.04.2016
-
-eingefügt
-
--
-
-Art. 10bis
-
-27.04.2008
-
-27.04.2008
-
-eingefügt
-
--
-
-Art. 16
-
-27.04.2008
-
-27.04.2008
-
-geändert
-
--
-
-Art. 17 Abs. 1
-
-27.04.2008
-
-27.04.2008
-
-geändert
-
--
-
-10
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 28.04.2019 | 01.01.2020 | Erstfassung | 2019-29 |
