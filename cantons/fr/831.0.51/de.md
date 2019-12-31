@@ -3,154 +3,110 @@ jurisdiction: "FR"
 number: "831.0.51"
 title: "Verordnung über die Errichtung eines Entschuldungsfonds für natürliche Personen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/20174/de"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.51/versions/6418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4640"
-format: "pdf"
+format: "lexwork"
 ---
 
 831.0.51
-Verordnung über die Errichtung eines Entschuldungsfonds
-für natürliche Personen
-vom 29.11.2005 (Fassung in Kraft getreten am 01.01.2007)
+
+Verordnung über die Errichtung eines Entschuldungsfonds für natürliche Personen
+
+vom 29.11.2005 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 11 Abs. 4 des Lotteriegesetzes vom 14. Dezember
-2000;
+
+gestützt auf den Artikel 11 Abs. 4 des Lotteriegesetzes vom 14. Dezember 2000;
+
 gestützt auf die Verordnung vom 6. Oktober 2003 über den Fonds der Lotterieabgaben;
+
 nach Einsicht in den Schlussbericht der vom Staatsrat eingesetzten Kommission «Verschuldete Personen»;
+
 auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
-Art. 1
-Errichtung
-1
-Für verschuldete natürliche Personen wird ein kantonaler Entschuldungsfonds (der Fonds) errichtet.
-2
-Die Fondsmittel dürfen höchstens 1'400'000 Franken erreichen.
-Art. 2
-Zweck
-1
-Der Fonds hat zum Zweck, für die Entschuldung natürlicher Personen Darlehen von 5000 bis 30'000 Franken je Person zu erteilen. Die Darlehen müs sen über einen Zeitraum von längstens vier Jahren zurückgezahlt werden.
-Art. 3
-Mittel
-1
-Der Fonds wird gespeist durch:
-a) den kantonalen Sozialfonds;
-b) Legate und Schenkungen;
-c) den Ertrag aus dem Vermögen des Fonds;
-d) die Rückzahlung von Darlehen;
-e) weitere Mittel, die ihm zugeteilt werden können.
 
-1
+###### Art. 1 Errichtung
 
-831.0.51
+<sup>1</sup> Für verschuldete natürliche Personen wird ein kantonaler Entschuldungsfonds (der Fonds) errichtet.
 
-Entschuldungsfond für natürliche Personen – V
+<sup>2</sup> Die Fondsmittel dürfen höchstens 1'400'000 Franken erreichen.
 
-Art. 4
-Verwendung des Fonds
-1
-Es wird eine Kommission für die Verwendung des Fonds eingesetzt (die
-Kommission).
-2
-Die Kommission entscheidet über die Erteilung und die Höhe der Darlehen nach Artikel 2.
-3
-Sie erstattet dem Staatsrat alljährlich Bericht.
-Art. 5
+###### Art. 2 Zweck
 
-Zusammensetzung, Organisation und Arbeitsweise der Kommission
-1
-Die Präsidentin oder der Präsident sowie die Mitglieder der Kommission
-werden vom Staatsrat ernannt.
-2
-Die Kommission zählt 9-11 Mitglieder.
-3
-Sie wird so zusammengesetzt, dass die Finanz-, Sozial- und Bankkreise
-vertreten sind.
-4
-Sie konstituiert sich selbst, nachdem die Mitglieder ernannt sind.
-5
-Sie wird administrativ der Direktion zugewiesen.
-6
-Das Sekretariat wird vom Kantonalen Sozialamt geführt.
-7
-Für ihre Arbeitsweise, namentlich die Häufigkeit der Sitzungen, die Einberufung, den Ausstand, das Quorum, die Abstimmungen, das Verfahren, das
-Protokoll, hält sich die Kommission an die üblichen Regeln.
-Art. 6
-Aufsicht und Verwaltung des Fonds
-1
-Die Verwendung des Fonds wird in einer Verordnung näher geregelt.
-2
-Die Verwendung des Fonds wird von der Direktion beaufsichtigt.
-3
-Der Fonds wird vom Kantonalen Sozialamt verwaltet. Er wird in die Bilanz des Staates aufgenommen.
-4
-Die Finanzinspektion kontrolliert die Geschäftsrechnung des Fonds. Sie erstellt einen Bericht zuhanden der Kommission und schickt eine Kopie an
-die Direktion und an die Finanzverwaltung.
-Art. 7
-Darlehensempfängerinnen und -empfänger
-1
-Nur natürliche Personen, die seit mindestens zwei Jahren im Kanton Frei burg wohnen, können in den Genuss von Fondsmitteln kommen.
-2
-Niemand hat einen Rechtsanspruch auf Darlehen des Fonds.
-3
-Es kann kein neues Gesuch eingereicht werden, bevor das erste Darlehen
-zurückbezahlt ist.
+<sup>1</sup> Der Fonds hat zum Zweck, für die Entschuldung natürlicher Personen Darlehen von 5000 bis 30'000 Franken je Person zu erteilen. Die Darlehen müssen über einen Zeitraum von längstens vier Jahren zurückgezahlt werden.
 
-2
+###### Art. 3 Mittel
 
-831.0.51
+<sup>1</sup> Der Fonds wird gespeist durch:
 
-Entschuldungsfond für natürliche Personen – V
+- a) den kantonalen Sozialfonds;
+- b) Legate und Schenkungen;
+- c) den Ertrag aus dem Vermögen des Fonds;
+- d) die Rückzahlung von Darlehen;
+- e) weitere Mittel, die ihm zugeteilt werden können.
 
-Art. 8
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2006 in Kraft.
+###### Art. 4 Verwendung des Fonds
 
-3
+<sup>1</sup> Es wird eine Kommission für die Verwendung des Fonds eingesetzt (die Kommission).
 
-831.0.51
+<sup>2</sup> Die Kommission entscheidet über die Erteilung und die Höhe der Darlehen nach Artikel 2.
 
-Entschuldungsfond für natürliche Personen – V
+<sup>3</sup> …
 
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-29.11.2005
-05.12.2006
+###### Art. 5 Zusammensetzung, Organisation und Arbeitsweise der Kommission
 
-Berührtes Element
-Erlass
-Art. 3
+<sup>1</sup> Die Präsidentin oder der Präsident sowie die Mitglieder der Kommission werden vom Staatsrat ernannt.
 
-Änderungstyp
-Grunderlass
-geändert
+<sup>2</sup> Die Kommission zählt 9-11 Mitglieder.
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2006
+<sup>3</sup> Sie wird so zusammengesetzt, dass die Finanz-, Sozial- und Bankkreise vertreten sind.
+
+<sup>4</sup> Sie konstituiert sich selbst, nachdem die Mitglieder ernannt sind.
+
+<sup>5</sup> Sie wird administrativ der Direktion zugewiesen.
+
+<sup>6</sup> Das Sekretariat wird vom Kantonalen Sozialamt geführt.
+
+<sup>7</sup> Für ihre Arbeitsweise, namentlich die Häufigkeit der Sitzungen, die Einberufung, den Ausstand, das Quorum, die Abstimmungen, das Verfahren, das Protokoll, hält sich die Kommission an die üblichen Regeln.
+
+###### Art. 6 Aufsicht und Verwaltung des Fonds
+
+<sup>1</sup> Die Verwendung des Fonds wird in einer Verordnung näher geregelt.
+
+<sup>2</sup> Die Verwendung des Fonds wird von der Direktion beaufsichtigt.
+
+<sup>3</sup> Der Fonds wird vom Kantonalen Sozialamt verwaltet. Er wird in die Bilanz des Staates aufgenommen.
+
+<sup>4</sup> Die Finanzinspektion kontrolliert die Geschäftsrechnung des Fonds. Sie erstellt einen Bericht zuhanden der Kommission und schickt eine Kopie an die Direktion und an die Finanzverwaltung.
+
+###### Art. 7 Darlehensempfängerinnen und -empfänger
+
+<sup>1</sup> Nur natürliche Personen, die seit mindestens zwei Jahren im Kanton Freiburg wohnen, können in den Genuss von Fondsmitteln kommen.
+
+<sup>2</sup> Niemand hat einen Rechtsanspruch auf Darlehen des Fonds.
+
+<sup>3</sup> Es kann kein neues Gesuch eingereicht werden, bevor das erste Darlehen zurückbezahlt ist.
+
+###### Art. 8 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2006 in Kraft.
+
 2005_124
-01.01.2007
-2006_158
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 3
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
-geändert
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 29.11.2005 | Erlass | Grunderlass | 01.01.2006 | 2005_124 |
+| 05.12.2006 | Art. 3 | geändert | 01.01.2007 | 2006_158 |
+| 10.12.2019 | Art. 4 Abs. 3 | aufgehoben | 01.01.2020 | 2019_098 |
 
-Beschluss
-29.11.2005
-05.12.2006
+# Änderungstabelle – Nach Artikel
 
-4
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2006
-2005_124
-01.01.2007
-2006_158
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 29.11.2005 | 01.01.2006 | 2005_124 |
+| Art. 3 | geändert | 05.12.2006 | 01.01.2007 | 2006_158 |
+| Art. 4 Abs. 3 | aufgehoben | 10.12.2019 | 01.01.2020 | 2019_098 |
