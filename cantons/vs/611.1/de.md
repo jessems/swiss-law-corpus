@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/97651/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/97654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetz
 Finanzhaushalt des Kantons und deren
 Kontrolle
 (FHG)
-vom 24.06.1980 (Stand 01.09.2017)
+vom 24.06.1980 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 erwägend, dass es notwendig ist, die Grundsätze der Geschäftsführung
@@ -806,6 +806,24 @@ begrenzt.
 16
 
 611.1
+Art. 22c * Fonds PKWAL
+Ein Spezialfinanzierungsfonds im Sinne von Artikel 9 des vorliegenden
+Gesetzes, genannt "Fonds PKWAL", wird errichtet.
+1
+
+Der Fonds dient der Äufnung der erforderlichen Rückstellung zur Finanzierung der Strukturreform in Anwendung des Gesetzes über die Pensionskasse das Kantons Wallis (PKWAL) sowie zur Deckung der Verpflichtungen
+bezüglich der durch den Staat der PKWAL gewährten Garantien. Die Rückstellung wird in der Bilanz des Staates ausgewiesen. Für ihre Verwendung
+ist der Staatsrat zuständig, der die Ausführungsbestimmungen auf dem Reglementsweg festlegt, sobald das Gesetz über die Pensionskasse das
+Kantons Wallis (PKWAL) in Kraft tritt.
+2
+
+Der Fonds wird ganz oder teilweise durch die Überschüsse der Erfolgsrechnung des Staates Wallis geäufnet.
+3
+
+4
+
+Die Nachfinanzierung des Fonds ist zulässig.
+
 1.4 Integrierte Mehrjahresplanung - Budget - Rechnung Verwaltungsbericht *
 Art. 23 *
 
@@ -834,6 +852,9 @@ eingestuften Investitionen und Investitionsbeteiligungen enthalten sowie die
 vom Staat und von der Verwaltung zu erzielenden Wirkungen und Resultate aufzeigen. Die Gliederung der integrierten Mehrjahresplanung ist identisch mit jener der politischen Leistungsaufträge, die in Artikel 15e dargestellt wird. *
 1
 
+17
+
+611.1
 2
 
 Sie gibt einen Überblick über: *
@@ -860,9 +881,6 @@ Der Staatsrat legt dem Grossen Rat den Entwurf samt Botschaft auf die
 Novembersession vor.
 2
 
-17
-
-611.1
 Art. 26
 
 Inhalt und Gliederung
@@ -889,6 +907,9 @@ Bei einer Nichtgenehmigung des Budgets durch den Grossen Rat wird der
 Staatsrat ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen. *
 5
 
+18
+
+611.1
 Art. 27
 
 Staatsrechnung und Geschäftsbericht - Zuständigkeit
@@ -917,10 +938,6 @@ a) * der Jahresrechnung, welche die Bilanz, die Erfolgsrechnung, die Investition
 Anhang umfasst;
 b) * der Finanzstatistik, die auf die eidgenössischen Vorgaben abgestimmt
 wird;
-
-18
-
-611.1
 c) * die Controllingberichte, die den Stand der Umsetzung der politischen
 Leistungsaufträge aufzeigen, indem die strategischen und operativen
 Controllingberichte konsolidiert werden.
@@ -945,6 +962,9 @@ wird einheitlich auf einen Betrag von vier Millionen Franken festgelegt. Der
 Grosse Rat kann diesen Betrag durch Beschluss ändern. *
 2
 
+19
+
+611.1
 Art. 30
 
 Staatsrat
@@ -965,9 +985,6 @@ mit den Änderungen verbundenen finanziellen Auswirkungen weder 10 Prozent der u
 gemäss Artikel 29 Absatz 2 übersteigen.
 2
 
-19
-
-611.1
 Die dem Grossen Rat nicht unterbreiteten Programmvereinbarungen können vom Staatsrat geändert werden, unter Vorbehalt der Genehmigung
 durch den Grossen Rat, wenn der Gesamtbetrag des Bruttoaufwands des
 Kantons zehn Millionen Franken übersteigt.
@@ -995,6 +1012,10 @@ der Investitionsrechnung für jede Dienststelle die Globalbudgets, geordnet nach
 c) * legt die integrierte Mehrjahresplanung fest und passt diese laufend
 an;
 d) * geht die im Budget vorgesehenen Ausgabenverbindlichkeiten ein, soweit hierfür nicht die einzelnen Departemente zuständig sind;
+
+20
+
+611.1
 e) * entscheidet über die vorzeitige Beanspruchung eines Kredites gemäss Artikel 21 Absatz 2 und Artikel 22;
 f) * entscheidet über die Zusatz- und Nachtragskredite und die Kreditüberschreitungen innerhalb der Grenzen gemäss den Artikeln 19, 21
 und 22;
@@ -1006,9 +1027,6 @@ Die finanziellen Zuständigkeiten werden aufgrund der Gesamtausgabe für
 den gleichen Gegenstand bestimmt.
 1
 
-20
-
-611.1
 Jede Ausgabe wird global berechnet. Es ist nicht zulässig, die Kosten für
 den gleichen Gegenstand zur Erreichung einer Zuständigkeit aufzuteilen.
 2
@@ -1038,11 +1056,15 @@ Departemente
 Die Departemente sind verantwortlich für:
 
 a)
+b)
 
 die sparsame und wirtschaftliche Verwendung ihrer Kredite und der
 ihnen anvertrauten Vermögenswerte;
-b)
 die Geltendmachung ihrer finanziellen Ansprüche gegenüber Dritten;
+
+21
+
+611.1
 c) * die vorschriftsgemässe Kontrolle der Kredite sowie die vorschriftsgemässe Führung der Bücher und Inventare;
 d)
 die Bereitstellung der Unterlagen und Abrechnungen für die Haushaltsführung;
@@ -1065,10 +1087,6 @@ Es obliegen ihm namentlich folgende Pflichten:
 a)
 
 die Organisation des gesamten Rechnungswesens und der Belegaufbewahrung;
-
-21
-
-611.1
 b) * die Antragsstellung für die integrierte Mehrjahresplanung, das Budget,
 die Nachtragskredite und die Staatsrechnung;
 c)
@@ -1095,6 +1113,9 @@ vermögensrechtlicher Ansprüche vor Gericht; anderslautende gesetzliche
 Bestimmungen bleiben vorbehalten.
 5
 
+22
+
+611.1
 Art. 34a * Inkasso- und Eintreibungsverfahren
 Im Falle des Bestreitens einer öffentlichrechtlichen Forderung des Staates
 erlässt das Departement, in dessen Tätigkeitsbereich die Angelegenheit
@@ -1106,9 +1127,6 @@ Steuerdaten einsehen und verwenden, soweit diese zur Erfüllung der vorerwähnte
 das Personal des Staates Wallis. *
 2
 
-22
-
-611.1
 Im Weiteren erlässt der Staatsrat auf dem Verordnungswege Regeln über
 das Inkasso- und Eintreibungsverfahren von Forderungen (Rechnungsstellung, Mahnung, Zahlungsaufforderung, Betreibung, Verrechnung, Zahlungserleichterungen, Schuldenerlass, Verzugszins, Gebühren, Weiterverfolgung der Verlustscheine usw.). Diese Regeln sollen in gerechter Weise
 einerseits der Situation und dem Verhalten der Schuldner, und andererseits
@@ -1131,10 +1149,14 @@ Ausführungsreglemente sind anwendbar:
 
 a)
 
-b)
-
 auf die rechtlich oder rechnungsmässig selbständigen Betriebe, Körperschaften, Anstalten und Fonds des Kantons sowie seine privatrechtlichen Zweckvermögen und die von ihm verwalteten Vermögen
 von Stiftungen und Anstalten mit eigener Rechtspersönlichkeit;
+
+23
+
+611.1
+b)
+
 auf Körperschaften, Anstalten und Organisationen, die nicht zur
 kantonalen Verwaltung gehören, denen aber der Staat eine öffentliche
 Aufgabe übertragen hat oder an denen er finanziell beteiligt ist (Subventionen, Darlehen, Vorschüsse). Vorbehalten bleiben die Bestimmungen betreffend die Gemeindeautonomie.
@@ -1150,9 +1172,6 @@ Die Oberaufsicht und Aufsicht über die Geschäftsführung besteht in der
 Überprüfung der richtigen Anwendung der Grundsätze der Geschäftsführung: der Gesetzmässigkeit, der Verhältnismässigkeit, der Leistungsfähigkeit und der Zweckmässigkeit.
 1
 
-23
-
-611.1
 2
 
 Sie umfassen insbesondere:
@@ -1182,12 +1201,15 @@ b)
 c)
 d)
 
+24
+
 die Prüfung einzugehender Ausgabenverpflichtungen;
 die Prüfung der finanziellen Auswirkungen von Entwürfen für Erlasse,
 Beschlüsse und Verträge;
 die Prüfung des Voranschlages, der Staatsrechnung, der Verpflichtungskredite und der Buchhaltung;
 die Prüfung bereffend die Verwendung der vom Grossen Rat beschlossenen Voranschlagskredite.
 
+611.1
 2.2 Kompetenz und Verfahren betreffend die Oberaufsicht und
 Aufsicht über die Geschäfts- führung und die Finanzkontrolle
 Art. 38
@@ -1214,11 +1236,9 @@ die Kontrolle des Finanzhaushalts.
 …*
 
 Art. 40 *
-24
 
 …
 
-611.1
 Art. 41 *
 
 …
@@ -1241,6 +1261,9 @@ Rat, der Finanzkommission und der Geschäftsprüfungskommission bei der
 Erfüllung ihrer Kontrollpflichten. *
 1
 
+25
+
+611.1
 Das Finanzinspektorat ist fachlich selbständig und unabhängig.
 Administrativ ist es dem Präsidium des Staatsrates unterstellt. Sein Vorsteher und die Revisoren werden nach Rücksprache mit der Finanzkommission vom Staatsrat ernannt. Das Finanzinspektorat hat alle Kontrollbefugnisse und kann jederzeit und ohne Voranzeige von sich aus oder im Auftrag
 des Staatsrates oder der Finanzkommission und der Geschäftsprüfungskommission Kontrollen durchführen. *
@@ -1265,10 +1288,6 @@ zweckbestimmten Verwendung der Kredite;
 d)
 die Überprüfung von Buchhaltung und Beständen;
 e) * die Kontrolle über die Verwirklichung der Leistungsaufträge.
-
-25
-
-611.1
 Art. 46
 
 Mitarbeit an Vorschriften, Begutachtung und Beratung
@@ -1298,6 +1317,9 @@ Staates an Dritte im Sinne des Artikels 35.
 Der Finanzhaushalt der Gerichte ist ebenfalls der Kontrolle des Finanzinspektorates unterstellt.
 2
 
+26
+
+611.1
 Art. 48
 1
 
@@ -1330,9 +1352,6 @@ Sie leiten dem Finanzinspektorat jede Amtshilfe, die für die Erfüllung seiner 
 Erfordert ein Kontrollauftrag besondere Fachkenntnisse, kann das Finanzinspektorat Sachverständige beiziehen.
 4
 
-26
-
-611.1
 Art. 50
 
 Bericht
@@ -1355,6 +1374,9 @@ Bis zum endgültigen Entscheid dürfen weder Verpflichtungen eingegangen noch Za
 dem Antrag betroffen sind.
 5
 
+27
+
+611.1
 Stellt das Finanzinspektorat eine möglicherweise strafbare Handlung fest,
 die von Amtes wegen verfolgt wird, erstattet es sofort dem zuständigen
 Richter, dem Staatsrat und den Präsidenten der Geschäftsprüfungs- und
@@ -1382,9 +1404,6 @@ Der Staatsrat erlässt die Ausführungsbestimmungen dieses Gesetzes in
 Verordnungen und Reglementen. Das Reglement über das Finanzinspektorat bedarf der Genehmigung des Grossen Rates. *
 1
 
-27
-
-611.1
 Art. 53
 
 Abänderung bestehender Bestimmungen
@@ -1414,6 +1433,9 @@ anwendbar, soweit sie mit den Bestimmungen dieses Gesetzes nicht im
 Widerspruch stehen.
 1
 
+28
+
+611.1
 Art. 55
 
 Inkraftsetzung und Übergangsbestimmungen
@@ -1433,9 +1455,6 @@ Jahrüber Leistungsaufträge verwaltet werden. Er informiert darüber innert
 gleicher Frist den Grossen Rat. Die allgemeine Einführung der Verwaltungsführung über Leistungsaufträge wird grundsätzlich bis zum Voranschlag 2008 abgeschlossen sein.
 2
 
-28
-
-611.1
 T2 Übergangsbestimmung der Änderung vom 11.11.2016 *
 Art. T2-1 *
 Die Rechnung 2017 wird in Anwendung der bisherigen gesetzlichen Bestimmungen, die vor dem 1. September 2017 in Kraft waren, erstellt.
@@ -3833,6 +3852,14 @@ Art. T2-1
 
 eingefügt
 
+14.12.2018
+
+01.01.2020
+
+Art. 22c
+
+eingefügt
+
 38
 
 Quelle Publikation
@@ -3860,6 +3887,8 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
+RO/AGS 2019-105,
+2019-106
 
 611.1
 
@@ -5377,6 +5406,14 @@ Art. 22b Abs. 1
 
 geändert
 
+Art. 22c
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
 Titel 1.4
 
 15.12.2004
@@ -5505,14 +5542,6 @@ Art. 26 Abs. 3
 
 geändert
 
-Art. 26 Abs. 4
-
-15.12.2004
-
-01.05.2005
-
-eingefügt
-
 44
 
 Quelle Publikation
@@ -5537,6 +5566,8 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
+RO/AGS 2019-105,
+2019-106
 BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
@@ -5569,20 +5600,26 @@ BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
 26/2017
-BO/Abl. 2/2005,
-17/2005
 
 611.1
 Element
 Art. 26 Abs. 4
 
 Beschluss
-11.11.2016
+15.12.2004
 
 Inkrafttreten
-01.09.2017
+01.05.2005
 
 Änderung
+eingefügt
+
+Art. 26 Abs. 4
+
+11.11.2016
+
+01.09.2017
+
 geändert
 
 Art. 26 Abs. 5
@@ -5793,15 +5830,9 @@ Art. 31 Abs. 1, c)
 
 geändert
 
-Art. 31 Abs. 1, d)
-
-15.12.2004
-
-01.05.2005
-
-geändert
-
 Quelle Publikation
+BO/Abl. 2/2005,
+17/2005
 BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
@@ -5856,8 +5887,6 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 2/2005,
 17/2005
-BO/Abl. 2/2005,
-17/2005
 
 45
 
@@ -5866,12 +5895,20 @@ Element
 Art. 31 Abs. 1, d)
 
 Beschluss
-11.11.2016
+15.12.2004
 
 Inkrafttreten
-01.09.2017
+01.05.2005
 
 Änderung
+geändert
+
+Art. 31 Abs. 1, d)
+
+11.11.2016
+
+01.09.2017
+
 geändert
 
 Art. 31 Abs. 1, e)
@@ -6082,17 +6119,11 @@ Art. 42
 
 aufgehoben
 
-Art. 43
-
-28.03.1996
-
-01.03.1997
-
-aufgehoben
-
 46
 
 Quelle Publikation
+BO/Abl. 2/2005,
+17/2005
 BO/Abl. 49/2016,
 26/2017
 BO/Abl. 30/2004,
@@ -6147,20 +6178,26 @@ RO/AGS 1997 f 7, 266 |
 d 8, 275
 RO/AGS 1997 f 7, 266 |
 d 8, 275
-RO/AGS 1997 f 7, 266 |
-d 8, 275
 
 611.1
 Element
-Art. 44 Abs. 1
+Art. 43
 
 Beschluss
-13.05.2004
+28.03.1996
 
 Inkrafttreten
-01.12.2004
+01.03.1997
 
 Änderung
+aufgehoben
+
+Art. 44 Abs. 1
+
+13.05.2004
+
+01.12.2004
+
 geändert
 
 Art. 44 Abs. 1
@@ -6252,6 +6289,8 @@ Art. T2-1
 eingefügt
 
 Quelle Publikation
+RO/AGS 1997 f 7, 266 |
+d 8, 275
 BO/Abl. 30/2004,
 49/2004
 BO/Abl. 2/2005,

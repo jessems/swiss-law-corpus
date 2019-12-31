@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "fr"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/97651/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/97654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 sur la gestion et le contrôle administratifs et
 financiers du canton
 (LGCAF)
-du 24.06.1980 (état 01.09.2017)
+du 24.06.1980 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 vu la nécessité d'une codification des principes relatifs à la gestion administrative et financière;
@@ -831,6 +831,26 @@ Le fonds ne peut pas être négatif et son avoir est limité au maximum à 10
 pour cent des recettes fiscales et des recettes fédérales non affectées.
 4
 
+Art. 22c * Fonds CPVAL
+Un fonds spécial de financement au sens de l’article 9 de la présente loi,
+dénommé "fonds CPVAL", est institué.
+1
+
+Le fonds sert à l’alimentation de la provision nécessaire à la couverture du
+financement de la réforme structurelle en application de la loi CPVAL ainsi
+qu’à la couverture des engagements liés à la garantie accordée par l’Etat à
+CPVAL. La provision est constituée au bilan de l’Etat. Son utilisation est de
+la compétence du Conseil d’Etat qui fixe par règlement, à l’entrée en vigueur de la loi CPVAL, les modalités d’exécution.
+2
+
+Le fonds est alimenté par tout ou partie des excédents de revenus du
+compte de l’Etat du Valais.
+3
+
+4
+
+Le postfinancement du fonds est autorisé.
+
 1.4 Planification intégrée pluriannuelle - Budget - Compte - Rapport de
 gestion *
 Art. 23 *
@@ -850,8 +870,11 @@ budget. *
 
 3
 
+16
+
 …
 
+611.1
 Art. 24 *
 
 Contenu et structure
@@ -875,9 +898,6 @@ l'estimation des ressources humaines, des besoins financiers et des
 possibilités de financement;
 d)
 l'évolution de la fortune et de l'endettement.
-16
-
-611.1
 Art. 25
 1
 
@@ -910,6 +930,9 @@ déclinés par le Conseil d'Etat en termes de mandats de prestations stratégiqu
 Un projet de budget complémentaire est élaboré si la situation économique le requiert. Le Conseil d'Etat peut proposer son approbation sous réserve. *
 4
 
+17
+
+611.1
 Si le budget n'est pas approuvé par le Grand Conseil, le Conseil d'Etat est
 autorisé à engager les dépenses indispensables au fonctionnement de l'administration. *
 5
@@ -933,9 +956,6 @@ Le compte de l'Etat a la même structure que le budget. Il est soumis aux
 mêmes principes. *
 1
 
-17
-
-611.1
 2
 
 Le compte de l'Etat comprend: *
@@ -963,6 +983,9 @@ réserve de dispositions légales spéciales, décidées par le Grand Conseil, e
 approuvées avec le budget. *
 1
 
+18
+
+611.1
 La compétence déléguée au Conseil d'Etat, sur la base de dispositions
 spéciales, de décider un crédit d'engagement concernant une dépense
 nouvelle est fixée de façon uniforme à un montant de quatre millions de
@@ -983,9 +1006,6 @@ Grand Conseil pour les conventions dont le montant des dépenses brutes à
 charge du canton dépasse dix millions de francs.
 1
 
-18
-
-611.1
 Les conventions-programmes approuvées par le Grand Conseil ne
 peuvent être modifiées sans nouvelle approbation de ce dernier, sauf si les
 incidences financières afférentes aux modifications ne dépassent pas le dix
@@ -1020,6 +1040,9 @@ b) * définit pour chaque service, les budgets globaux par objectif politique
 et groupe de produits sur la base des budgets annuels du compte de
 résultats et du compte des investissements;
 c) * établit et met à jour la planification intégrée pluriannuelle;
+19
+
+611.1
 d) * engage les dépenses prévues au budget sous réserve des compétences des départements;
 e) * décide de l'utilisation anticipée d'un crédit conformément à l'article 21
 alinéa 2 et à l'article 22;
@@ -1029,10 +1052,6 @@ g) * décide des transactions immobilières jusqu'à concurrence du montant
 délégué pour les crédits d'objet, sans autorisation du Grand Conseil;
 h) * décide des emprunts nécessaires à la couverture de l'insuffisance de
 financement approuvée par le Grand Conseil, ainsi qu'au refinancement des emprunts arrivant à échéance.
-
-19
-
-611.1
 Art. 31a * Critères de compétence déterminants
 Les compétences financières se déterminent sur la dépense totale pour
 un seul objet.
@@ -1065,14 +1084,18 @@ donner des ordres de paiement dans le cadre du budget. *
 Art. 33
 1
 
-Départements
-
 Les départements sont responsables:
 
 a)
 
+20
+
+Départements
+
 de la gestion économique et judicieuse des crédits et des éléments
 de patrimoine mis à leur disposition;
+
+611.1
 b)
 de la défense de leurs droits pécuniaires à l'égard de tiers;
 c) * du respect des règles relatives au contrôle des crédits et de la tenue
@@ -1094,9 +1117,6 @@ Le Département en charge des finances dirige l'Administration cantonale
 des finances. *
 1
 
-20
-
-611.1
 2
 
 Les tâches suivantes lui incombent:
@@ -1129,6 +1149,9 @@ nécessité et l'opportunité des dépenses du compte de résultats et du
 compte des investissements. *
 4
 
+21
+
+611.1
 Sous réserve de dispositions légales contraires, il représente le canton
 devant les tribunaux pour le recouvrement de prétentions financières ou
 pour la défense d'intérêts patrimoniaux.
@@ -1144,9 +1167,6 @@ nécessaires à l'accomplissement des tâches précitées. Les données fiscales
 l’article 21 de loi sur le personnel de l’Etat du Valais. *
 2
 
-21
-
-611.1
 Par voie d'ordonnance, le Conseil d'Etat édicte pour le surplus les règles
 concernant les procédures d'encaissement et de recouvrement de
 créances (facturation, rappel, sommation, poursuite, compensation, facilités de paiement, remises de dettes, intérêts moratoires, émoluments, suivi
@@ -1156,6 +1176,9 @@ et, d'autre part, de l'intérêt public à une gestion rationnelle des créances
 l'Etat.
 3
 
+22
+
+611.1
 2 Haute surveillance et surveillance de la gestion administrative
 et contrôle de la gestion financière
 2.1 Champ d'application, but et genre de haute surveillance et de
@@ -1195,9 +1218,6 @@ La haute surveillance et la surveillance de la gestion administrative ont
 pour but de s'assurer de la juste application des principes de la gestion administrative, à savoir: la légalité, la proportionnalité, l'efficacité et la rationalité.
 1
 
-22
-
-611.1
 2
 
 Entre autres tâches:
@@ -1211,6 +1231,9 @@ en matière de gestion du personnel, de locaux et de matériel; elles
 agissent de même pour les institutions dépendant de l'Etat ou subventionnées par lui;
 elles examinent la manière dont les biens de l'Etat ont été gérés.
 
+23
+
+611.1
 Art. 37
 
 But, contenu et genre de contrôle financier
@@ -1264,9 +1287,7 @@ Le Grand Conseil assume la haute surveillance sur la gestion administra tive et 
 Art. 40 *
 
 …
-23
 
-611.1
 Art. 41 *
 
 …
@@ -1279,6 +1300,9 @@ Art. 43 *
 
 …
 
+24
+
+611.1
 2.3 Le contrôle exercé par l'inspection des finances
 Art. 44
 
@@ -1316,10 +1340,6 @@ instances compétentes;
 d)
 de vérifier les comptabilités et les inventaires;
 e) * de contrôler la réalisation des mandats de prestations.
-
-24
-
-611.1
 Art. 46
 
 Collaboration à l'élaboration des prescriptions, expertises et
@@ -1333,6 +1353,9 @@ Elle donne son avis sur toutes les questions qui touchent au contrôle de la
 gestion financière.
 2
 
+25
+
+611.1
 Art. 47
 1
 
@@ -1380,9 +1403,6 @@ Sur requête directe de l'inspection des finances, les institutions soumises
 à son contrôle lui remettent toutes les pièces et renseignements utiles.
 2
 
-25
-
-611.1
 Elles sont tenues de lui apporter l'aide nécessaire à l'exécution de sa mission.
 3
 
@@ -1398,6 +1418,9 @@ L'Inspection des finances consigne par écrit le résultat de toutes ses investi
 présidents des commissions des finances et de gestion du Grand Conseil. *
 1
 
+26
+
+611.1
 Elle donne connaissance à l'instance contrôlée de ses observations.
 Celles-ci sont accompagnées d'une proposition.
 2
@@ -1431,9 +1454,6 @@ Elle établit chaque année à l'intention du Grand Conseil et du Conseil
 d'Etat un rapport d'activité.
 2
 
-26
-
-611.1
 3 Dispositions finales
 Art. 52
 
@@ -1452,10 +1472,14 @@ pour l'accomplissement des tâches qui lui étaient dévolues par les dispositio
 1
 
 a)
+
+des articles 197 et 219 alinéa 5 de la loi fiscale du 10 mars 1976;
+27
+
+611.1
 b)
 2
 
-des articles 197 et 219 alinéa 5 de la loi fiscale du 10 mars 1976;
 des articles 1 et 2 du règlement sur la péréquation financière intercommunale du 8 septembre 1976.
 
 …*
@@ -1482,9 +1506,6 @@ Les dispositions relatives à la gestion par mandats de prestations s’applique
 adopté sous cette forme.
 1
 
-27
-
-611.1
 Le Conseil d’Etat décide, au plus tard pour la fin du 1er semestre de
 chaque année civile, des nouvelles unités organisationnelles gérées par
 mandats de prestations l’année suivante. Il en informe le Grand Conseil
@@ -3921,6 +3942,14 @@ Art. T2-1
 
 introduit
 
+14.12.2018
+
+01.01.2020
+
+Art. 22c
+
+introduit
+
 BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
@@ -3959,6 +3988,8 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
+RO/AGS 2019-105,
+2019-106
 
 37
 
@@ -5494,6 +5525,14 @@ Art. 22b al. 1
 
 modifié
 
+Art. 22c
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
 Titre 1.4
 
 15.12.2004
@@ -5582,14 +5621,6 @@ Art. 26 al. 1
 
 modifié
 
-Art. 26 al. 1
-
-11.11.2016
-
-01.09.2017
-
-modifié
-
 BO/Abl. 49/2016,
 26/2017
 BO/Abl. 24/2007,
@@ -5621,6 +5652,8 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
+RO/AGS 2019-105,
+2019-106
 BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
@@ -5643,8 +5676,6 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 2/2005,
 17/2005
-BO/Abl. 49/2016,
-26/2017
 
 43
 
@@ -5657,16 +5688,24 @@ Modification
 
 Source publication
 
-15.12.2004
+11.11.2016
 
 Entrée en
 vigueur
-01.05.2005
+01.09.2017
 
-Art. 26 al. 2
+Art. 26 al. 1
 Art. 26 al. 2
 
 modifié
+
+15.12.2004
+
+01.05.2005
+
+modifié
+
+Art. 26 al. 2
 
 11.11.2016
 
@@ -5866,14 +5905,8 @@ Art. 30a
 
 introduit
 
-Art. 31 al. 1, a)
-
-13.05.2004
-
-01.12.2004
-
-modifié
-
+BO/Abl. 49/2016,
+26/2017
 BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
@@ -5926,8 +5959,6 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 28/2010,
 51/2010
-BO/Abl. 30/2004,
-49/2004
 
 44
 
@@ -5940,16 +5971,24 @@ Modification
 
 Source publication
 
-15.12.2004
+13.05.2004
 
 Entrée en
 vigueur
-01.05.2005
+01.12.2004
 
 Art. 31 al. 1, a)
 Art. 31 al. 1, a)
 
 modifié
+
+15.12.2004
+
+01.05.2005
+
+modifié
+
+Art. 31 al. 1, a)
 
 11.11.2016
 
@@ -6149,14 +6188,8 @@ Art. 34 al. 2, g)
 
 modifié
 
-Art. 34 al. 4
-
-11.11.2016
-
-01.09.2017
-
-modifié
-
+BO/Abl. 30/2004,
+49/2004
 BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
@@ -6209,8 +6242,6 @@ BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
 26/2017
-BO/Abl. 49/2016,
-26/2017
 
 45
 
@@ -6223,16 +6254,24 @@ Modification
 
 Source publication
 
-13.05.2004
+11.11.2016
 
 Entrée en
 vigueur
+01.09.2017
+
+Art. 34 al. 4
+Art. 34a
+
+modifié
+
+13.05.2004
+
 01.12.2004
 
-Art. 34a
-Art. 34a al. 2
-
 introduit
+
+Art. 34a al. 2
 
 19.11.2010
 
@@ -6376,6 +6415,8 @@ Art. T2-1
 
 introduit
 
+BO/Abl. 49/2016,
+26/2017
 BO/Abl. 30/2004,
 49/2004
 BO/Abl. 48/2010,
