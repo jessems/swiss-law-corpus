@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2019-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190219-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza sulle
-indennità di perdita di guadagno
+Ordinanza
+sulle indennità di perdita di guadagno
 
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 19 febbraio 2019)
+del 24 novembre 2004 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -863,21 +863,21 @@ Tasso di contributo in percentuale del
 reddito dell’attività lucrativa
 
 0,242
-0,248
-0,254
-0,260
-0,265
-0,271
-0,283
-0,294
-0,306
-0,317
-0,329
-0,340
-0,358
+0,247
+0,253
+0,258
+0,264
+0,269
+0,281
+0,292
+0,303
+0,314
+0,325
+0,336
+0,353
 
 RS 831.10
-Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 con effetto sino
+Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 con effetto fino
 al 31 dic. 2020 (RU 2015 3079).
 RS 831.101
 
@@ -903,10 +903,10 @@ ma inferiore a fr.
 Tasso di contributo in percentuale del
 reddito dell’attività lucrativa
 
-0,375
-0,392
-0,410
-0,427
+0,369
+0,386
+0,403
+0,419
 
 .21
 
@@ -947,8 +947,8 @@ tori salariati.
 23
 24
 
-Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 con effetto
-sino al 31 dic. 2020 (RU 2018 3539). Correzione del 19 feb. 2019 (RU 2019 691).
+Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 con effetto
+sino al 31 dic. 2020 (RU 2019 3761).
 RS 836.1
 RS 831.101
 Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
