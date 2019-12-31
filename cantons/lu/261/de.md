@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "261"
 title: "Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/62464/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/62465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11804"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kantonsratsbeschluss
 über die Sitze der Gerichte und
 Schlichtungsbehörden und die Einteilung
 des Kantons in Gerichtsbezirke
-vom 10. Mai 2010 (Stand 1. Juni 2013)
+vom 10. Mai 2010 (Stand 1. Januar 2020)
 
 Der Kantonsrat des Kantons Luzern,
 gestützt auf die §§ 5 und 24 Absatz 2 des Gesetzes über die Organisation der Gerichte
@@ -31,7 +31,7 @@ Das Kantonsgericht hat seinen Sitz in Luzern.
 2 Bezirksgerichte
 § 2
 1
-2
+
 1
 2
 3
@@ -40,7 +40,6 @@ Das Kantonsgericht hat seinen Sitz in Luzern.
 
 Bezirksgericht Luzern
 Das Bezirksgericht Luzern hat seinen Sitz in Luzern.
-Der Gerichtsbezirk Luzern umfasst die Gemeinde Luzern.
 SRL Nr. 260 (G 2010 129)
 KR 2010 534
 Gemäss Beschluss über die Änderung von Parlamentsverordnungen im Zusammenhang mit der
@@ -51,8 +50,10 @@ Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 K 2010 1467 | G 2010 182
 
 2
+2
 
 Nr. 261
+Der Gerichtsbezirk Luzern umfasst die Gemeinde Luzern.
 
 § 3
 1
@@ -84,12 +85,8 @@ Das Bezirksgericht Willisau hat seinen Sitz in Willisau.
 2
 
 Der Gerichtsbezirk Willisau umfasst die Gemeinden Alberswil, Altbüron, Altishofen,
-Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil,
-Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee,
-Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach,
-Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach,
-Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und
-Zell. *
+Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee,
+Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell. *
 
 3 Arbeitsgericht
 § 6
@@ -138,15 +135,15 @@ Die Schlichtungsbehörde Miete und Pacht hat ihren Sitz in Luzern.
 
 Die Schlichtungsbehörde Arbeit hat ihren Sitz beim Arbeitsgericht in Luzern.
 
+4
+
+Nr. 261
+
 10 Schlichtungsbehörde Gleichstellung
 § 13
 1
 
 Die Schlichtungsbehörde Gleichstellung hat ihren Sitz beim Arbeitsgericht in Luzern.
-
-4
-
-Nr. 261
 
 11 Schlussbestimmungen
 § 14
@@ -168,22 +165,27 @@ Nr. 261
 Element
 Erlass
 § 5 Abs. 2
+§ 5 Abs. 2
 
 Beschlussdatum
 10.05.2010
 14.05.2012
+18.06.2019
 
 Inkrafttreten
 01.01.2011
 01.01.2013
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 Fundstelle G
 K 2010 1467 | G 2010 182
 G 2012 122|167|169|171
+G 2019-027
 
 6
 
@@ -193,19 +195,24 @@ Nr. 261
 Beschlussdatum
 10.05.2010
 14.05.2012
+18.06.2019
 
 Inkrafttreten
 01.01.2011
 01.01.2013
+01.01.2020
 
 Element
 Erlass
+§ 5 Abs. 2
 § 5 Abs. 2
 
 Änderung
 Erstfassung
 geändert
+geändert
 
 Fundstelle G
 K 2010 1467 | G 2010 182
 G 2012 122|167|169|171
+G 2019-027
