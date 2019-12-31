@@ -3,22 +3,23 @@ jurisdiction: "FR"
 number: "631.32"
 title: "Verordnung über die Quellensteuer"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/27602/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/27604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5921"
 format: "pdf"
 ---
 
 631.32
 Ordonnance relative à la perception de l'impôt à la source
-du 03.12.2013 (version entrée en vigueur le 01.01.2019)
+du 03.12.2013 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 38a, 71 à 89, 170 à 173 et 208 de la loi du 6 juin 2000 sur les
 impôts cantonaux directs (LICD);
 Considérant:
-Aux termes de ces dispositions légales, il appartient au Conseil d'Etat de
-fixer les barèmes et l'échéance de l'impôt à la source et d'édicter les pres criptions nécessaires.
+Aux termes de ces dispositions légales, il appartient au Conseil d'Etat de fixer
+les barèmes et l'échéance de l'impôt à la source et d'édicter les prescriptions
+nécessaires.
 Sur la proposition de la Direction des finances,
 
 Arrête:
@@ -28,20 +29,25 @@ Personnes physiques domiciliées ou en séjour dans le canton au
 regard du droit fiscal
 
 Art. 1
+
 Barèmes pour les travailleurs
-1
+
 La retenue d'impôt est effectuée au moyen d'un barème pour:
-a) les personnes célibataires, divorcées, séparées judiciairement ou de
-fait ou veuves, qui ne vivent pas en ménage commun avec des enfants
-ou des personnes nécessiteuses (barème A);
+a) les personnes célibataires, divorcées, séparées judiciairement ou de fait
+ou veuves, qui ne vivent pas en ménage commun avec des enfants ou
+des personnes nécessiteuses (barème A);
 b) les couples mariés vivant en ménage commun, dont seul un conjoint
 exerce une activité lucrative (barème B);
 c) les couples mariés vivant en ménage commun, dont les deux conjoints
 exercent une activité lucrative (barème C);
-d) les personnes exerçant une activité lucrative accessoire et les personnes qui perçoivent des revenus acquis en compensation au sens de
-l'article 2 versés par l'assureur, pour ces revenus (barème D);
+d) les personnes exerçant une activité lucrative accessoire et les personnes
+qui perçoivent des revenus acquis en compensation au sens de l'article 2
+versés par l'assureur, pour ces revenus (barème D);
 e) les personnes imposées selon la procédure simplifiée prévue aux articles 26 à 30 (barème E);
+1
+
 f)
+
 les frontaliers italiens dont le conjoint exerce une activité lucrative en
 dehors de la Suisse (barème F);
 
@@ -53,10 +59,8 @@ Perception de l'impôt à la source – O
 
 g)
 
-les personnes célibataires, divorcées, séparées judiciairement ou de
-fait ou veuves, vivant en ménage commun avec des enfants ou des
-personnes nécessiteuses et qui assument l'essentiel de l'entretien de ces
-derniers (barème H);
+les personnes célibataires, divorcées, séparées judiciairement ou de fait
+ou veuves, vivant en ménage commun avec des enfants ou des personnes nécessiteuses et qui assument l'essentiel de l'entretien de ces derniers (barème H);
 h) les frontaliers allemands qui remplissent les conditions pour l'octroi du
 barème A (barème L);
 i)
@@ -75,21 +79,21 @@ Le barème pour activité accessoire, selon l'alinéa 1 let. d, n'est applicable
 que si la durée du travail hebdomadaire ne dépasse pas quinze heures et que
 le revenu mensuel brut n'excède pas 1000 francs.
 3
-Est déterminante, pour la retenue de l'impôt, la situation au moment du
-paiement, du virement, de l'inscription au crédit ou de l'imputation de la
-prestation imposable.
+Est déterminante, pour la retenue de l'impôt, la situation au moment du paiement, du virement, de l'inscription au crédit ou de l'imputation de la prestation imposable.
 Art. 2
 Revenus acquis en compensation
 1
-Sont imposés à la source, selon l'article 72 al. 2 let. b LICD, tous les reve nus acquis en remplacement des revenus du travail ainsi que ceux qui proviennent de l'assurance-maladie, de l'assurance-accidents, de l'assurance-invalidité et de l'assurance-chômage. En font notamment partie les indemnités
-et les allocations journalières, les rentes partielles et les prestations en capi tal remplaçant des prestations périodiques.
+Sont imposés à la source, selon l'article 72 al. 2 let. b LICD, tous les revenus acquis en remplacement des revenus du travail ainsi que ceux qui proviennent de l'assurance-maladie, de l'assurance-accidents, de l'assurance-invalidité et de l'assurance-chômage. En font notamment partie les indemnités
+et les allocations journalières, les rentes partielles et les prestations en capital
+remplaçant des prestations périodiques.
 2
-Sont ainsi imposés à la source sur la base du barème correspondant en ver tu de l'article 1 al. 1:
+Sont ainsi imposés à la source sur la base du barème correspondant en vertu
+de l'article 1 al. 1:
 a) les indemnités en capital remplaçant des prestations périodiques, séparément des revenus du travail;
-b) les allocations journalières et les autres revenus acquis en compensation et versés par l'employeur, avec les revenus de l'activité lucrative;
-c) les allocations journalières et les autres revenus acquis en compensation et versés directement par l'assureur à l'assuré, avec les revenus de
-l'activité lucrative s'il s'agit de prestations périodiques, séparément des
-revenus du travail s'il s'agit d'indemnités en capital.
+b) les allocations journalières et les autres revenus acquis en compensation
+et versés par l'employeur, avec les revenus de l'activité lucrative;
+c) les allocations journalières et les autres revenus acquis en compensation
+et versés directement par l'assureur à l'assuré, avec les revenus de l'activité lucrative s'il s'agit de prestations périodiques, séparément des revenus du travail s'il s'agit d'indemnités en capital.
 
 2
 
@@ -100,12 +104,14 @@ Perception de l'impôt à la source – O
 Art. 3
 Déduction des cotisations versées pour un 3e pilier a
 1
-Les cotisations versées au titre du 3 e pilier a ne sont pas prises en considération dans le calcul des barèmes.
+Les cotisations versées au titre du 3e pilier a ne sont pas prises en considération dans le calcul des barèmes.
 2
-Pour en obtenir la déduction, le travailleur étranger qui paie de telles coti sations doit, au plus tard jusqu'au 30 juin de l'année suivante, fournir les attestations y relatives au Service cantonal des contributions qui établira ensuite un décompte rectificatif.
+Pour en obtenir la déduction, le travailleur étranger qui paie de telles cotisations doit, au plus tard jusqu'au 30 juin de l'année suivante, fournir les attestations y relatives au Service cantonal des contributions qui établira ensuite un
+décompte rectificatif.
 Art. 4
 
-Déduction de la pension alimentaire et des frais de garde prouvés des enfants
+Déduction de la pension alimentaire et des frais de garde prouvés
+des enfants
 1
 Le travailleur étranger doit formellement revendiquer la déduction pour la
 pension alimentaire qu'il verse à l'épouse dont il est divorcé ou séparé ainsi
@@ -113,26 +119,26 @@ que pour les contributions d'entretien versées pour les enfants mineurs. Il en
 va de même pour les frais de garde prouvés des enfants (moins de 14 ans le
 31 décembre).
 2
-La requête doit être adressée par écrit au Service cantonal des contributions, jusqu'au 30 juin de l'année suivante, et doit être accompagnée d'un
-certificat établi par l'autorité judiciaire compétente, attestant l'obligation
-d'entretien incombant au travailleur étranger. Les frais de garde des enfants
-doivent être établis avec pièces justificatives à l'appui.
+La requête doit être adressée par écrit au Service cantonal des contributions,
+jusqu'au 30 juin de l'année suivante, et doit être accompagnée d'un certificat
+établi par l'autorité judiciaire compétente, attestant l'obligation d'entretien incombant au travailleur étranger. Les frais de garde des enfants doivent être
+établis avec pièces justificatives à l'appui.
 Art. 5
 Déduction des frais liés au handicap
 1
 Les frais liés au handicap à la charge du contribuable ou d'une personne à
 l'entretien de laquelle il subvient doivent être formellement revendiqués.
 2
-La requête doit être adressée par écrit au Service cantonal des contributions, jusqu'au 30 juin de l'année suivante, et doit être accompagnée de tous
-les justificatifs nécessaires.
+La requête doit être adressée par écrit au Service cantonal des contributions,
+jusqu'au 30 juin de l'année suivante, et doit être accompagnée de tous les justificatifs nécessaires.
 Art. 6
-Rachats d'années d'assurance (2 e pilier, caisse de pension)
+Rachats d'années d'assurance (2e pilier, caisse de pension)
 1
-Seules les sommes affectées aux rachats d'années d'assurance sont déduc tibles dans la mesure où aucune prestation sous forme de capital n'est versée
+Seules les sommes affectées aux rachats d'années d'assurance sont déductibles dans la mesure où aucune prestation sous forme de capital n'est versée
 pendant les trois ans qui suivent.
 2
-La requête doit être adressée par écrit au Service cantonal des contributions, jusqu'au 30 juin de l'année suivante, et doit être accompagnée d'une
-attestation de l'établissement de prévoyance mentionnant le montant maxi mal du rachat autorisé.
+La requête doit être adressée par écrit au Service cantonal des contributions,
+jusqu'au 30 juin de l'année suivante, et doit être accompagnée d'une attestation de l'établissement de prévoyance mentionnant le montant maximal du rachat autorisé.
 
 3
 
@@ -143,21 +149,19 @@ Perception de l'impôt à la source – O
 Art. 7
 Restitution de l'impôt ecclésiastique
 1
-Le travailleur étranger qui ne fait partie ni de l'Eglise catholique romaine
-ni de l'Eglise évangélique réformée ni de la Communauté israélite du canton de Fribourg peut demander au Service cantonal des contributions le
-remboursement de l'impôt ecclésiastique retenu à la source.
+Le travailleur étranger qui ne fait partie ni de l'Eglise catholique romaine ni
+de l'Eglise évangélique réformée ni de la Communauté israélite du canton de
+Fribourg peut demander au Service cantonal des contributions le remboursement de l'impôt ecclésiastique retenu à la source.
 2
-La demande doit être formulée par écrit et envoyée jusqu'au 30 juin de
-l'année suivante. Le remboursement éventuel a lieu après cette échéance.
+La demande doit être formulée par écrit et envoyée jusqu'au 30 juin de l'année suivante. Le remboursement éventuel a lieu après cette échéance.
 Art. 8
 Taxation ordinaire ultérieure
 1
-Conformément à l'article 78 al. 2 LICD, si les revenus bruts imposables à
-la source d'un contribuable ou de son conjoint dépassent, au cours de l'an née civile, 120'000 francs, une taxation ordinaire est établie ultérieurement
-pour cette année et les années suivantes jusqu'à la fin de l'assujettissement à
-l'impôt à la source, avec imputation sans intérêts des impôts perçus à la
-source. Cette règle reste applicable même lorsque la limite précitée n'est
-plus atteinte temporairement ou durablement.
+Conformément à l'article 78 al. 2 LICD, si les revenus bruts imposables à la
+source d'un contribuable ou de son conjoint dépassent, au cours de l'année civile, 120'000 francs, une taxation ordinaire est établie ultérieurement pour
+cette année et les années suivantes jusqu'à la fin de l'assujettissement à l'impôt à la source, avec imputation sans intérêts des impôts perçus à la source.
+Cette règle reste applicable même lorsque la limite précitée n'est plus atteinte
+temporairement ou durablement.
 2
 Dans les cas donnant lieu à une taxation ordinaire ultérieure, il est possible
 de renoncer au prélèvement de l'impôt à la source si l'employeur fournit des
@@ -177,8 +181,8 @@ suisse ou titulaire d'un permis d'établissement.
 Si, au cours de la même période fiscale, un revenu est d'abord imposé à la
 source puis imposé selon la procédure ordinaire, ou vice-versa, le passage
 d'une imposition à l'autre a, en ce qui concerne ce revenu, les mêmes effets
-qu'un transfert à l'étranger du domicile du contribuable ou qu'une élection
-de domicile en Suisse.
+qu'un transfert à l'étranger du domicile du contribuable ou qu'une élection de
+domicile en Suisse.
 Art. 10
 Taxation ordinaire en cas de rémunération de l'étranger
 1
@@ -191,10 +195,11 @@ stable en Suisse, il est imposé selon la procédure ordinaire.
 631.32
 
 Perception de l'impôt à la source – O
-2
 
 Dans ces cas, le contribuable a l'obligation de déposer, dans les délais, une
 déclaration d'impôt.
+2
+
 2
 
 Personnes physiques et morales sans domicile ni séjour en Suisse au
@@ -205,7 +210,7 @@ Travailleurs
 1
 Les travailleurs mentionnés à l'article 80 LICD sont imposés selon les
 mêmes barèmes que les travailleurs domiciliés ou en séjour dans le canton
-(art. 71 LICD). Les articles 3 à 6 de la présente ordonnance leur sont égale ment applicables.
+(art. 71 LICD). Les articles 3 à 6 de la présente ordonnance leur sont également applicables.
 Art. 12
 Artistes, sportifs et conférenciers
 1
@@ -215,34 +220,35 @@ manifestation (al. 3), divisés par le nombre de jours de représentation et de
 répétition.
 2
 Pour les groupes, on calcule la recette journalière moyenne par personne
-pour fixer le taux de l'impôt si la part de chaque membre n'est pas connue
-ou est difficile à déterminer.
+pour fixer le taux de l'impôt si la part de chaque membre n'est pas connue ou
+est difficile à déterminer.
 3
 Pour la déduction des frais d'acquisition du revenu, un montant forfaitaire
 de 20 % des revenus bruts est admis. La justification de frais plus élevés demeure réservée.
-4
 Les prestations en nature sont généralement évaluées selon les normes en
 vigueur pour l'assurance fédérale vieillesse et survivants.
+4
+
 Art. 13
 Bénéficiaires de rentes domiciliés à l'étranger
 1
 Selon l'article 84 LICD, les rentes sont soumises à l'impôt à la source, sous
 réserve des dispositions contraires des conventions de double imposition.
 2
-Si la retenue à la source n'a pas lieu parce que la compétence d'imposer
-appartient à l'autre Etat, le débiteur de la prestation imposable se fera
-confirmer par écrit que le domicile du bénéficiaire est à l'étranger et le vérifiera périodiquement.
+Si la retenue à la source n'a pas lieu parce que la compétence d'imposer appartient à l'autre Etat, le débiteur de la prestation imposable se fera confirmer
+par écrit que le domicile du bénéficiaire est à l'étranger et le vérifiera périodiquement.
 Art. 14
 Bénéficiaires de prestations en capital domiciliés à l'étranger
 1
-Nonobstant les règles des conventions de double imposition, les prestations en capital visées à l'article 84 al. 1 let. a et b LICD sont toujours soumises à l'impôt à la source, conformément à l'article 84 al. 3 et 3 bis LICD.
+Nonobstant les règles des conventions de double imposition, les prestations
+en capital visées à l'article 84 al. 1 let. a et b LICD sont toujours soumises à
+l'impôt à la source, conformément à l'article 84 al. 3 et 3bis LICD.
 
 5
 
 631.32
 
 Perception de l'impôt à la source – O
-2
 
 Sous réserve des règles des conventions de double imposition, l'impôt à la
 source prélevé sera remboursé sans intérêt lorsque le bénéficiaire de la prestation en capital:
@@ -251,12 +257,14 @@ et
 b) joint à sa demande une attestation de l'autorité fiscale compétente de
 l'autre Etat contractant, certifiant qu'elle a connaissance du versement
 de ce capital.
+2
+
 Art. 15
 Travailleurs dans une entreprise de transports internationaux
 1
 Les travailleurs mentionnés à l'article 85 LICD sont imposés selon les
 mêmes barèmes que les travailleurs domiciliés ou en séjour dans le canton
-(art. 71 LICD). Les articles 3 à 6 de la présente ordonnance leur sont égale ment applicables.
+(art. 71 LICD). Les articles 3 à 6 de la présente ordonnance leur sont également applicables.
 Art. 16
 Courtiers en immeubles
 1
@@ -270,10 +278,9 @@ Les avantages appréciables en argent sont imposables selon l'article 86a
 LICD au moment de l'encaissement de l'indemnité.
 2
 Si le contribuable n'était ni domicilié ni en séjour en Suisse au regard du
-droit fiscal pendant tout l'intervalle entre l'acquisition et la naissance du
-droit d'exercice de l'option de collaborateur non négociable, les avantages
-appréciables en argent dérivant de cette option sont imposés proportionnellement au rapport entre la totalité de cet intervalle et la période passée en
-Suisse.
+droit fiscal pendant tout l'intervalle entre l'acquisition et la naissance du droit
+d'exercice de l'option de collaborateur non négociable, les avantages appréciables en argent dérivant de cette option sont imposés proportionnellement
+au rapport entre la totalité de cet intervalle et la période passée en Suisse.
 3
 
 Dispositions générales
@@ -281,48 +288,54 @@ Dispositions générales
 Art. 18
 Commission de perception
 1
-Pour sa collaboration, le débiteur de la prestation imposable reçoit une
-commission de 3 % des impôts prélevés.
-
-6
-
-631.32
-
-Perception de l'impôt à la source – O
-
+Pour sa collaboration, le débiteur de la prestation imposable reçoit une commission de 3 % des impôts prélevés.
 Art. 19
 Obligation d'annoncer des employeurs
 1
 Les employeurs qui engagent des personnes soumises à l'imposition à la
 source en vertu de l'article 71 ou 80 LICD ont l'obligation de les annoncer à
 l'autorité fiscale compétente, dans les huit jours suivant le début de leur occupation, au moyen de la formule prévue à cet effet.
-2
+6
+
+631.32
+
+Perception de l'impôt à la source – O
+
 Les employeurs peuvent procéder à l'annonce via le décompte mensuel en
 cas de transmission du décompte de l'impôt à la source par voie électronique.
 3
 Les employeurs qui accordent des participations de collaborateurs à leurs
 employés doivent fournir toutes les données nécessaires à la taxation.
+2
+
 Art. 20
 Compétence territoriale
 1
-Sous réserve de l'alinéa 2, le débiteur de la prestation imposable doit prélever l'impôt à la source conformément aux barèmes et aux instructions en vi gueur dans le canton où il a son domicile, son siège ou son établissement
+Sous réserve de l'alinéa 2, le débiteur de la prestation imposable doit prélever l'impôt à la source conformément aux barèmes et aux instructions en vigueur dans le canton où il a son domicile, son siège ou son établissement
 stable et doit le verser à ce même canton. Si la personne soumise à l'impôt à
-la source n'est pas assujettie à l'impôt dans le canton, le Service cantonal
-des contributions remet les montants perçus à l'autorité fiscale du canton au quel appartient le droit d'imposer.
+la source n'est pas assujettie à l'impôt dans le canton, le Service cantonal des
+contributions remet les montants perçus à l'autorité fiscale du canton auquel
+appartient le droit d'imposer.
 2
 Dans les cas se rapportant à l'alinéa 1, 2 e phr., le débiteur de la prestation
-imposable peut, en accord avec le Service cantonal des contributions et l'au torité fiscale de l'autre canton concerné, retenir l'impôt à la source en appliquant directement les tarifs du canton compétent et verser ensuite la retenue
+imposable peut, en accord avec le Service cantonal des contributions et l'autorité fiscale de l'autre canton concerné, retenir l'impôt à la source en appliquant directement les tarifs du canton compétent et verser ensuite la retenue
 directement à ce canton.
 Art. 21
 For de l'imposition communale et ecclésiastique
 1
 Le for de l'imposition communale et ecclésiastique se trouve:
-a) dans les communes et paroisses du canton dans lesquelles le tra vailleur étranger qui ne bénéficie pas d'un permis d'établissement (art.
-71 LICD) a son séjour fiscal;
+a) dans les communes et paroisses du canton dans lesquelles le travailleur
+étranger qui ne bénéficie pas d'un permis d'établissement (art. 71 LICD)
+a son séjour fiscal;
 b) dans les communes et paroisses du canton dans lesquelles les travailleurs étrangers visés à l'article 80 LICD exercent une activité lucrative dépendante;
 c) dans les communes et paroisses du canton dans lesquelles les artistes,
-sportifs et conférenciers domiciliés à l'étranger (art. 81 LICD)
-exercent leur activité;
+sportifs et conférenciers domiciliés à l'étranger (art. 81 LICD) exercent
+leur activité;
+d) dans les communes et paroisses du canton dans lesquelles est situé l'immeuble, lorsque des personnes physiques ou morales domiciliées à
+l'étranger (art. 83 LICD) sont titulaires ou usufruitières de créances garanties par un gage immobilier sur cet immeuble ou ont servi d'intermédiaires dans des opérations immobilières portant sur cet immeuble (art.
+86 LICD);
+e) dans les communes et paroisses du canton dans lesquelles sont domiciliés ou ont leur siège ou leur établissement stable les débiteurs des
+autres prestations imposables à la source (art. 82, 84 et 85 LICD).
 
 7
 
@@ -330,28 +343,16 @@ exercent leur activité;
 
 Perception de l'impôt à la source – O
 
-d)
-
-e)
-
-dans les communes et paroisses du canton dans lesquelles est situé
-l'immeuble, lorsque des personnes physiques ou morales domiciliées à
-l'étranger (art. 83 LICD) sont titulaires ou usufruitières de créances
-garanties par un gage immobilier sur cet immeuble ou ont servi d'in termédiaires dans des opérations immobilières portant sur cet immeuble (art. 86 LICD);
-dans les communes et paroisses du canton dans lesquelles sont domiciliés ou ont leur siège ou leur établissement stable les débiteurs des
-autres prestations imposables à la source (art. 82, 84 et 85 LICD).
-
 Art. 22
 Echéance de l'impôt
 1
-L'impôt perçu à la source est échu au moment du paiement, du virement,
-de l'inscription au crédit ou de l'imputation de la prestation imposable. Il
-doit être acquitté au plus tard le trentième jour qui suit cette échéance.
+L'impôt perçu à la source est échu au moment du paiement, du virement, de
+l'inscription au crédit ou de l'imputation de la prestation imposable. Il doit
+être acquitté au plus tard le trentième jour qui suit cette échéance.
 2
 Les intérêts moratoires (en raison d'un paiement tardif) et rémunératoires
-(en raison d'un paiement excédentaire) prévus à l'article 208 LICD sont
-fixés dans l'ordonnance de la Direction des finances relative aux échéances
-spéciales et aux taux des intérêts.
+(en raison d'un paiement excédentaire) prévus à l'article 208 LICD sont fixés
+dans l'ordonnance de la Direction des finances relative aux échéances spéciales et aux taux des intérêts.
 3
 Le prélèvement de l'impôt doit être opéré sans tenir compte d'éventuelles
 objections (art. 171 LICD) ou de saisies de salaire.
@@ -359,30 +360,23 @@ Art. 23
 Répartition de l'impôt
 1
 Le Service cantonal des contributions répartit l'impôt à la source, après déduction de l'impôt fédéral direct, à raison de 52,5 % au canton, 40,5 % à la
-commune, 4,0 % à la paroisse, le solde de 3 % représentant la commission
-de perception du débiteur des prestations imposables.
+commune, 4,0 % à la paroisse, le solde de 3 % représentant la commission de
+perception du débiteur des prestations imposables.
 2
-Le Service cantonal des contributions établit chaque année le décompte
-(art. 77 et 89 LICD) des parts revenant à la Confédération, au canton, aux
-communes et aux paroisses.
+Le Service cantonal des contributions établit chaque année le décompte (art.
+77 et 89 LICD) des parts revenant à la Confédération, au canton, aux communes et aux paroisses.
 Art. 24
 Barèmes
 1
-Les barèmes de l'annexe 1 font partie intégrante de la présente ordon nance.
+Les barèmes de l'annexe 1 font partie intégrante de la présente ordonnance.
 2
-Les barèmes A, B et C sont calculés sur la base d'un coefficient cantonal
-de 100 %, conformément à l'article 1 al. 2 de la loi du 2 novembre 2016
-fixant le coefficient annuel des impôts cantonaux directs de la période fiscale 2017.
+Les barèmes A, B et C sont calculés sur la base d'un coefficient cantonal de
+100 %, conformément à l'article 1 al. 2 de la loi du 2 novembre 2016 fixant le
+coefficient annuel des impôts cantonaux directs de la période fiscale 2017.
 Art. 25
 Partenaires enregistrés
 1
 Les partenaires enregistrés sont assimilés aux époux.
-8
-
-631.32
-
-Perception de l'impôt à la source – O
-
 4
 
 Procédure simplifiée selon l'article 38a LICD
@@ -391,8 +385,15 @@ Art. 26
 Droit applicable
 1
 Les dispositions de la LICD sur l'imposition à la source et celles de la présente ordonnance s'appliquent par analogie à la procédure simplifiée, à la
-condition que l'article 38a LICD et les dispositions de la présente section
-n'y dérogent pas.
+condition que l'article 38a LICD et les dispositions de la présente section n'y
+dérogent pas.
+
+8
+
+631.32
+
+Perception de l'impôt à la source – O
+
 Art. 27
 Base d'imposition
 1
@@ -407,16 +408,16 @@ décompte et au versement de l'impôt à la source à la caisse de compensation
 AVS compétente.
 2
 Si, après sommation de la caisse de compensation AVS, l'employeur ne
-verse pas l'impôt, la caisse informe le Service cantonal des contributions.
-Ce dernier procède alors au recouvrement de l'impôt conformément à la législation sur les impôts.
+verse pas l'impôt, la caisse informe le Service cantonal des contributions. Ce
+dernier procède alors au recouvrement de l'impôt conformément à la législation sur les impôts.
 Art. 29
 Versement de l'impôt à la source
 1
-Après déduction de la provision à laquelle elle a droit, la caisse de compensation AVS verse les impôts encaissés au Service cantonal des contribu tions.
+Après déduction de la provision à laquelle elle a droit, la caisse de compensation AVS verse les impôts encaissés au Service cantonal des contributions.
 Art. 30
 Répartition de l'impôt
 1
-L'impôt perçu en procédure simplifiée est réparti entre le canton, les com munes, les paroisses et l'impôt fédéral direct.
+L'impôt perçu en procédure simplifiée est réparti entre le canton, les communes, les paroisses et l'impôt fédéral direct.
 5
 
 Dispositions finales
@@ -429,20 +430,14 @@ source (RSF 631.32) est abrogée.
 Art. 32
 Entrée en vigueur
 1
-La présente ordonnance entre en vigueur le 1 er janvier 2014.
-
-9
-
-631.32
-
-Perception de l'impôt à la source – O
+La présente ordonnance entre en vigueur le 1er janvier 2014.
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 
 Barèmes (art. 24)
 
-10
+9
 
 631.32
 
@@ -462,6 +457,7 @@ Elément touché
 10.12.2018
 10.12.2018
 10.12.2018
+10.12.2019
 
 Acte
 Art. 23
@@ -472,6 +468,7 @@ Art. 24
 Annexe 1
 Art. 23 al. 1
 Art. 23 al. 2
+Annexe 1
 Annexe 1
 
 Type de
@@ -486,6 +483,7 @@ contenu modifié
 modifié
 modifié
 contenu modifié
+contenu modifié
 
 Entrée en
 vigueur
@@ -499,6 +497,7 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 
 Source (ROF depuis 2002)
 
@@ -514,6 +513,7 @@ vigueur
 01.01.2016
 01.01.2017
 01.01.2019
+01.01.2020
 
 Source (ROF depuis 2002)
 
@@ -527,6 +527,7 @@ Source (ROF depuis 2002)
 2018_119
 2018_119
 2018_119
+2019_100
 
 Tableau des modifications – Par article
 Elément touché
@@ -540,6 +541,7 @@ Art. 24
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 Type de
 modification
@@ -550,6 +552,7 @@ modifié
 modifié
 modifié
 modifié
+contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
@@ -565,8 +568,9 @@ Adoption
 14.12.2015
 12.12.2016
 10.12.2018
+10.12.2019
 
-11
+10
 
 2013_120
 2015_141
@@ -578,6 +582,7 @@ Adoption
 2015_141
 2016_166
 2018_119
+2019_100
 
 631.32
 
@@ -592,12 +597,11 @@ Le barème B est applicable aux couples mariés vivant en ménage commun,
 avec ou sans enfants à charge, et disposant d’un seul gain.
 Voir annexe.
 Le barème C est applicable aux couples mariés vivant en ménage commun,
-avec ou sans enfants à charge, et dont les deux conjoints réalisent un
-salaire.
+avec ou sans enfants à charge, et dont les deux conjoints réalisent un salaire.
 Voir annexe.
 Le barème D est applicable aux personnes exerçant une activité lucrative
-dépendante accessoire et aux personnes qui perçoivent des revenus acquis
-en compensation au sens de l’article 2 versés par l’assureur.
+dépendante accessoire et aux personnes qui perçoivent des revenus acquis en
+compensation au sens de l’article 2 versés par l’assureur.
 Le taux total s’élève à 10 %.
 Le barème E est applicable pour les petites rémunérations provenant d’une
 activité salariée imposée selon la procédure simplifiée.
@@ -716,9 +720,9 @@ sur les
 
 14,60
 
-Si la prestation en capital est supérieure à 900 000 francs, le Service
-cantonal des contributions détermine, sur demande et sans délai, le montant
-de l’impôt, conformément aux dispositions légales applicables (art. 84 al. 3
+Si la prestation en capital est supérieure à 900 000 francs, le Service cantonal
+des contributions détermine, sur demande et sans délai, le montant de
+l’impôt, conformément aux dispositions légales applicables (art. 84 al. 3
 LICD et ch. 3 de l’appendice de l’ordonnance fédérale sur l’imposition à la
 source [OIS]).
 Le barème J2 est applicable pour les prestations en capital versées à des
@@ -795,8 +799,8 @@ sur les
 
 2,60
 
-Le montant des autres impôts se calcule comme il suit sur les prestations
-en capital totales, mais après déduction de 5000 francs :
+Le montant des autres impôts se calcule comme il suit sur les prestations en
+capital totales, mais après déduction de 5000 francs :
 Fr.
 
 %
@@ -841,21 +845,31 @@ sur les
 
 12,00
 
-Si la prestation en capital est supérieure à 900 000 francs, le Service
-cantonal des contributions détermine, sur demande et sans délai, le montant
-de l’impôt, conformément aux dispositions légales applicables (art. 84 al. 3
-et 3bis LICD et ch. 3 de l’appendice de l’ordonnance fédérale sur
-l’imposition à la source [OIS]).
+Si la prestation en capital est supérieure à 900 000 francs, le Service cantonal
+des contributions détermine, sur demande et sans délai, le montant de
+l’impôt, conformément aux dispositions légales applicables (art. 84 al. 3 et
+3bis LICD et ch. 3 de l’appendice de l’ordonnance fédérale sur l’imposition à
+la source [OIS]).
 Le barème K est applicable aux artistes, sportifs et conférenciers.
 Le taux total s’élève à :
-– 9,8 % lorsque le revenu brut journalier, après déduction des frais, est
+–
+
+9,8 % lorsque le revenu brut journalier, après déduction des frais, est
 inférieur ou égal à 200 francs ;
-– 15,4 % lorsque le revenu brut journalier, après déduction des frais, est
+
+–
+
+15,4 % lorsque le revenu brut journalier, après déduction des frais, est
 supérieur à 200 francs et inférieur ou égal à 1000 francs ;
-– 23 % lorsque le revenu brut journalier, après déduction des frais, est
+23 % lorsque le revenu brut journalier, après déduction des frais, est
 supérieur à 1000 francs et inférieur ou égal à 3000 francs ;
-– 29 % lorsque le revenu brut journalier, après déduction des frais, est
+
+–
+–
+
+29 % lorsque le revenu brut journalier, après déduction des frais, est
 supérieur à 3000 francs.
+
 Le barème L est applicable aux frontaliers allemands qui remplissent les
 conditions pour l’octroi du barème A.
 3
@@ -894,14 +908,12 @@ Perception de l'impôt à la source – O
 BARÈME A
 Le barème A est applicable aux personnes seules (célibataires, veuves,
 séparées, divorcées), sans enfants à charge.
-Revenu brut mensuel
+Revenu brut
+mensuel
 Fr.
 
 Revenu brut annuel
 Fr.
-
-0 enfant
-%
 
 501
 551
@@ -1150,10 +1162,10 @@ Fr.
 24 000
 
 1,88
-2,08
-2,33
-2,49
-2,75
+2,04
+2,28
+2,45
+2,71
 
 2 001
 2 051
@@ -1191,8 +1203,8 @@ Fr.
 26 400
 27 000
 
-2,92
-3,19
+2,88
+3,14
 3,37
 3,65
 3,83
@@ -1241,14 +1253,21 @@ Fr.
 
 5
 
+0 enfant
+%
+
 631.32
 
 Perception de l'impôt à la source – O
-Revenu brut mensuel
+Revenu brut
+mensuel
 Fr.
 
 Revenu brut annuel
 Fr.
+
+0 enfant
+%
 
 2 501
 2 551
@@ -1287,10 +1306,10 @@ Fr.
 33 000
 
 5,20
-5,47
-5,60
-5,82
-5,95
+5,42
+5,55
+5,77
+5,90
 
 2 751
 2 801
@@ -1328,10 +1347,10 @@ Fr.
 35 400
 36 000
 
-6,17
-6,30
-6,52
-6,65
+6,12
+6,25
+6,47
+6,60
 6,82
 
 3 001
@@ -1413,10 +1432,10 @@ Fr.
 42 000
 
 7,58
-7,75
-7,88
-8,00
-8,13
+7,70
+7,83
+7,95
+8,08
 
 3 501
 3 551
@@ -1454,11 +1473,11 @@ Fr.
 44 400
 45 000
 
-8,25
-8,38
-8,50
-8,60
-8,70
+8,20
+8,33
+8,45
+8,56
+8,66
 
 3 751
 3 801
@@ -1496,7 +1515,7 @@ Fr.
 47 400
 48 000
 
-8,80
+8,76
 8,90
 8,99
 9,09
@@ -1538,11 +1557,11 @@ Fr.
 50 400
 51 000
 
-9,33
-9,42
-9,52
-9,62
-9,71
+9,29
+9,38
+9,48
+9,57
+9,67
 
 4 251
 4 301
@@ -1580,11 +1599,11 @@ Fr.
 53 400
 54 000
 
-9,81
-9,90
-10,00
-10,09
-10,19
+9,77
+9,86
+9,96
+10,05
+10,15
 
 4 501
 4 551
@@ -1622,8 +1641,8 @@ Fr.
 56 400
 57 000
 
-10,28
-10,38
+10,24
+10,34
 10,47
 10,56
 10,67
@@ -1664,21 +1683,19 @@ Fr.
 59 400
 60 000
 
-10,83
-10,94
-11,04
-11,15
-11,26
+10,78
+10,89
+11,00
+11,11
+11,21
 
 6
-
-0 enfant
-%
 
 631.32
 
 Perception de l'impôt à la source – O
-Revenu brut mensuel
+Revenu brut
+mensuel
 Fr.
 
 Revenu brut annuel
@@ -1723,11 +1740,11 @@ Fr.
 62 400
 63 000
 
-11,36
-11,47
-11,58
-11,68
-11,79
+11,32
+11,43
+11,53
+11,64
+11,74
 
 5 251
 5 301
@@ -1765,11 +1782,11 @@ Fr.
 65 400
 66 000
 
-11,89
-11,97
-12,05
-12,12
-12,23
+11,85
+11,93
+12,01
+12,08
+12,20
 
 5 501
 5 551
@@ -1807,11 +1824,11 @@ Fr.
 68 400
 69 000
 
-12,31
-12,38
-12,45
-12,52
-12,60
+12,27
+12,34
+12,42
+12,49
+12,56
 
 5 751
 5 801
@@ -1849,11 +1866,11 @@ Fr.
 71 400
 72 000
 
-12,67
-12,74
-12,82
-12,89
-12,96
+12,63
+12,70
+12,78
+12,85
+12,92
 
 6 001
 6 051
@@ -1891,11 +1908,11 @@ Fr.
 74 400
 75 000
 
-13,03
-13,10
-13,18
-13,25
-13,35
+12,99
+13,06
+13,14
+13,21
+13,28
 
 6 251
 6 301
@@ -1933,11 +1950,11 @@ Fr.
 77 400
 78 000
 
-13,42
-13,50
-13,57
+13,36
+13,46
+13,53
+13,60
 13,64
-13,71
 
 6 501
 6 551
@@ -1975,11 +1992,11 @@ Fr.
 80 400
 81 000
 
+13,71
 13,78
-13,82
-13,89
-13,96
-14,03
+13,85
+13,92
+13,99
 
 6 751
 6 801
@@ -2017,11 +2034,11 @@ Fr.
 83 400
 84 000
 
-14,09
-14,16
-14,23
-14,30
-14,36
+14,06
+14,13
+14,19
+14,26
+14,29
 
 7 001
 7 051
@@ -2059,11 +2076,11 @@ Fr.
 86 400
 87 000
 
+14,36
 14,43
 14,49
-14,52
-14,59
-14,65
+14,56
+14,62
 
 7 251
 7 301
@@ -2101,18 +2118,19 @@ Fr.
 89 400
 90 000
 
-14,72
-14,78
-14,84
-14,91
-14,97
+14,68
+14,75
+14,81
+14,87
+14,94
 
 7
 
 631.32
 
 Perception de l'impôt à la source – O
-Revenu brut mensuel
+Revenu brut
+mensuel
 Fr.
 
 Revenu brut annuel
@@ -2157,11 +2175,11 @@ Fr.
 92 400
 93 000
 
-15,03
+14,97
+15,04
 15,10
 15,16
-15,20
-15,26
+15,22
 
 7 751
 7 801
@@ -2199,11 +2217,11 @@ Fr.
 95 400
 96 000
 
-15,34
-15,42
-15,50
-15,57
-15,65
+15,30
+15,38
+15,45
+15,53
+15,61
 
 8 001
 8 051
@@ -2241,11 +2259,11 @@ Fr.
 98 400
 99 000
 
-15,73
-15,80
-15,88
-15,95
-16,02
+15,66
+15,74
+15,82
+15,89
+15,96
 
 8 251
 8 301
@@ -2283,11 +2301,11 @@ Fr.
 101 400
 102 000
 
-16,05
-16,10
-16,16
-16,22
-16,27
+16,02
+16,07
+16,13
+16,19
+16,24
 
 8 501
 8 551
@@ -2325,11 +2343,11 @@ Fr.
 104 400
 105 000
 
+16,27
 16,33
-16,39
+16,38
 16,44
-16,50
-16,55
+16,49
 
 8 751
 8 801
@@ -2367,11 +2385,11 @@ Fr.
 107 400
 108 000
 
-16,61
-16,64
-16,69
-16,74
-16,80
+16,55
+16,60
+16,65
+16,71
+16,77
 
 9 001
 9 051
@@ -2409,11 +2427,11 @@ Fr.
 110 400
 111 000
 
+16,82
 16,85
 16,90
 16,95
 17,00
-17,06
 
 9 251
 9 301
@@ -2451,11 +2469,11 @@ Fr.
 113 400
 114 000
 
+17,06
 17,11
 17,16
-17,19
-17,24
-17,29
+17,21
+17,26
 
 9 501
 9 551
@@ -2493,11 +2511,11 @@ Fr.
 116 400
 117 000
 
+17,31
 17,34
 17,39
 17,44
 17,49
-17,54
 
 9 751
 9 801
@@ -2529,18 +2547,19 @@ Fr.
 119 400
 120 000
 
-17,59
+17,54
+17,58
 17,64
 17,69
 17,74
-17,76
 
 8
 
 631.32
 
 Perception de l'impôt à la source – O
-Revenu brut mensuel
+Revenu brut
+mensuel
 Fr.
 
 Revenu brut annuel
@@ -2555,17 +2574,11 @@ Fr.
 10 151
 10 201
 
-–
-–
-–
-–
-–
-
-10 050
-10 100
-10 150
-10 200
-10 250
+– 10 050
+– 10 100
+– 10 150
+– 10 200
+– 10 250
 
 120 001
 120 601
@@ -2585,11 +2598,11 @@ Fr.
 122 400
 123 000
 
+17,78
 17,81
 17,86
-17,91
-17,96
-18,01
+17,90
+17,95
 
 10 251
 10 301
@@ -2597,17 +2610,11 @@ Fr.
 10 401
 10 451
 
-–
-–
-–
-–
-–
-
-10 300
-10 350
-10 400
-10 450
-10 500
+– 10 300
+– 10 350
+– 10 400
+– 10 450
+– 10 500
 
 123 001
 123 601
@@ -2627,11 +2634,11 @@ Fr.
 125 400
 126 000
 
+18,00
 18,05
-18,10
-18,15
+18,09
+18,14
 18,19
-18,24
 
 10 501
 10 551
@@ -2639,17 +2646,11 @@ Fr.
 10 651
 10 701
 
-–
-–
-–
-–
-–
-
-10 550
-10 600
-10 650
-10 700
-10 750
+– 10 550
+– 10 600
+– 10 650
+– 10 700
+– 10 750
 
 126 001
 126 601
@@ -2669,11 +2670,11 @@ Fr.
 128 400
 129 000
 
-18,29
-18,31
-18,36
-18,40
-18,45
+18,23
+18,28
+18,32
+18,38
+18,42
 
 10 751
 10 801
@@ -2681,17 +2682,11 @@ Fr.
 10 901
 10 951
 
-–
-–
-–
-–
-–
-
-10 800
-10 850
-10 900
-10 950
-11 000
+– 10 800
+– 10 850
+– 10 900
+– 10 950
+– 11 000
 
 129 001
 129 601
@@ -2711,11 +2706,11 @@ Fr.
 131 400
 132 000
 
-18,49
-18,54
+18,46
+18,51
+18,56
 18,59
-18,65
-18,70
+18,64
 
 11 001
 11 051
@@ -2723,17 +2718,11 @@ Fr.
 11 151
 11 201
 
-–
-–
-–
-–
-–
-
-11 050
-11 100
-11 150
-11 200
-11 250
+– 11 050
+– 11 100
+– 11 150
+– 11 200
+– 11 250
 
 132 001
 132 601
@@ -2753,11 +2742,11 @@ Fr.
 134 400
 135 000
 
+18,70
 18,75
 18,80
 18,85
 18,90
-18,95
 
 11 251
 11 301
@@ -2765,17 +2754,11 @@ Fr.
 11 401
 11 451
 
-–
-–
-–
-–
-–
-
-11 300
-11 350
-11 400
-11 450
-11 500
+– 11 300
+– 11 350
+– 11 400
+– 11 450
+– 11 500
 
 135 001
 135 601
@@ -2795,11 +2778,11 @@ Fr.
 137 400
 138 000
 
+18,95
 19,00
 19,05
 19,10
-19,16
-19,20
+19,15
 
 11 501
 11 551
@@ -2807,17 +2790,11 @@ Fr.
 11 651
 11 701
 
-–
-–
-–
-–
-–
-
-11 550
-11 600
-11 650
-11 700
-11 750
+– 11 550
+– 11 600
+– 11 650
+– 11 700
+– 11 750
 
 138 001
 138 601
@@ -2837,11 +2814,11 @@ Fr.
 140 400
 141 000
 
+19,20
 19,25
 19,30
-19,35
-19,40
-19,44
+19,34
+19,39
 
 11 751
 11 801
@@ -2849,17 +2826,11 @@ Fr.
 11 901
 11 951
 
-–
-–
-–
-–
-–
-
-11 800
-11 850
-11 900
-11 950
-12 000
+– 11 800
+– 11 850
+– 11 900
+– 11 950
+– 12 000
 
 141 001
 141 601
@@ -2879,11 +2850,11 @@ Fr.
 143 400
 144 000
 
-19,50
+19,44
+19,49
 19,54
 19,59
-19,64
-19,69
+19,63
 
 12 001
 12 051
@@ -2891,17 +2862,11 @@ Fr.
 12 151
 12 201
 
-–
-–
-–
-–
-–
-
-12 050
-12 100
-12 150
-12 200
-12 250
+– 12 050
+– 12 100
+– 12 150
+– 12 200
+– 12 250
 
 144 001
 144 601
@@ -2921,11 +2886,11 @@ Fr.
 146 400
 147 000
 
+19,68
 19,73
-19,78
+19,77
 19,82
-19,88
-19,92
+19,87
 
 12 251
 12 301
@@ -2933,17 +2898,11 @@ Fr.
 12 401
 12 451
 
-–
-–
-–
-–
-–
-
-12 300
-12 350
-12 400
-12 450
-12 500
+– 12 300
+– 12 350
+– 12 400
+– 12 450
+– 12 500
 
 147 001
 147 601
@@ -2963,11 +2922,11 @@ Fr.
 149 400
 150 000
 
-19,97
+19,92
+19,96
 20,01
-20,06
+20,05
 20,10
-20,15
 
 9
 
@@ -3500,8 +3459,8 @@ Fr.
 0,70
 0,72
 0,74
-0,80
-0,86
+0,77
+0,85
 
 0,39
 0,38
@@ -3575,10 +3534,10 @@ Fr.
 29 400
 30 000
 
-0,94
+0,91
 1,00
-1,09
-1,15
+1,06
+1,14
 1,21
 
 0,34
@@ -3681,8 +3640,8 @@ Fr.
 
 0,31
 0,30
-0,33
-0,35
+0,32
+0,34
 0,37
 
 0,31
@@ -3754,8 +3713,8 @@ Fr.
 1,68
 1,77
 1,84
-1,94
-2,01
+1,90
+2,00
 
 0,39
 0,41
@@ -3829,11 +3788,11 @@ Fr.
 38 400
 39 000
 
-2,16
-2,23
-2,38
-2,45
-2,60
+2,07
+2,22
+2,29
+2,44
+2,51
 
 0,49
 0,50
@@ -3907,17 +3866,17 @@ Fr.
 41 400
 42 000
 
-2,68
-2,83
-2,91
+2,67
+2,74
+2,90
 2,97
 3,13
 
 0,69
 0,75
 0,80
-0,87
-0,92
+0,84
+0,91
 
 0,24
 0,23
@@ -3989,13 +3948,13 @@ Fr.
 3,37
 3,44
 3,61
-3,69
+3,67
 
-0,99
+0,96
 1,04
-1,11
-1,17
-1,24
+1,09
+1,16
+1,22
 
 0,22
 0,24
@@ -4063,17 +4022,17 @@ Fr.
 47 400
 48 000
 
-3,85
-3,93
-4,10
-4,18
-4,40
+3,81
+3,92
+4,05
+4,16
+4,30
 
-1,30
-1,38
-1,44
-1,52
-1,58
+1,29
+1,35
+1,43
+1,49
+1,57
 
 0,31
 0,32
@@ -4141,22 +4100,22 @@ Fr.
 50 400
 51 000
 
-4,49
-4,67
-4,76
-4,94
-5,03
+4,47
+4,62
+4,74
+4,89
+5,01
 
 1,67
 1,75
 1,85
 1,93
-2,04
+2,03
 
 0,38
-0,41
-0,45
-0,49
+0,39
+0,44
+0,48
 0,53
 
 0,19
@@ -4219,23 +4178,23 @@ Fr.
 53 400
 54 000
 
-5,21
-5,30
+5,16
+5,28
 5,39
 5,47
 5,58
 
-2,12
-2,23
-2,32
-2,43
-2,52
+2,09
+2,22
+2,29
+2,42
+2,48
 
-0,58
+0,57
 0,62
-0,68
+0,66
 0,72
-0,78
+0,76
 
 0,18
 0,18
@@ -4298,26 +4257,26 @@ Fr.
 57 000
 
 5,66
-5,76
-5,84
-5,95
-6,03
+5,75
+5,81
+5,93
+5,99
 
-2,63
-2,72
-2,83
-2,93
-3,04
+2,62
+2,69
+2,82
+2,89
+3,03
 
 0,82
 0,86
 0,92
 0,97
-1,03
+1,01
 
 0,17
 0,17
-0,19
+0,18
 0,20
 0,21
 
@@ -4375,27 +4334,27 @@ Fr.
 59 400
 60 000
 
-6,14
-6,21
-6,32
-6,40
-6,50
+6,12
+6,18
+6,30
+6,36
+6,49
 
-3,14
-3,25
-3,35
-3,47
+3,10
+3,24
+3,31
+3,46
 3,53
 
 1,08
-1,15
-1,20
-1,27
-1,35
+1,13
+1,19
+1,24
+1,34
 
 0,23
 0,24
-0,26
+0,25
 0,27
 0,28
 
@@ -4473,29 +4432,29 @@ Fr.
 62 400
 63 000
 
-6,58
-6,69
-6,76
-6,87
-6,95
+6,54
+6,67
+6,73
+6,85
+6,91
 
 3,68
-3,75
-3,90
-3,97
-4,12
+3,74
+3,86
+3,96
+4,09
 
-1,42
+1,39
 1,50
-1,57
-1,66
-1,74
+1,55
+1,65
+1,71
 
+0,29
 0,30
-0,31
 0,33
 0,35
-0,39
+0,38
 
 0,16
 0,15
@@ -4551,28 +4510,28 @@ Fr.
 65 400
 66 000
 
-7,05
-7,13
-7,22
-7,27
-7,40
+7,03
+7,09
+7,18
+7,26
+7,36
 
-4,20
-4,32
-4,37
-4,48
-4,53
+4,19
+4,29
+4,36
+4,45
+4,51
 
-1,83
-1,90
-2,00
-2,08
-2,17
+1,82
+1,88
+1,99
+2,05
+2,16
 
-0,43
-0,47
+0,42
+0,46
 0,50
-0,55
+0,53
 0,58
 
 0,15
@@ -4629,35 +4588,35 @@ Fr.
 68 400
 69 000
 
-7,45
-7,53
-7,58
-7,66
-7,71
+7,44
+7,49
+7,57
+7,62
+7,70
 
-4,63
-4,69
-4,79
-4,85
-4,95
+4,61
+4,67
+4,77
+4,83
+4,93
 
-2,25
-2,34
-2,40
-2,52
-2,59
+2,22
+2,31
+2,39
+2,49
+2,58
 
-0,63
-0,67
-0,72
-0,76
-0,81
+0,62
+0,66
+0,70
+0,75
+0,79
 
 0,14
 0,14
 0,14
+0,15
 0,16
-0,17
 
 0,14
 0,14
@@ -4707,29 +4666,29 @@ Fr.
 71 400
 72 000
 
-7,79
-7,84
-7,92
-7,97
-8,04
+7,75
+7,83
+7,88
+7,95
+8,01
 
-5,00
-5,11
-5,17
-5,25
-5,31
+4,99
+5,08
+5,12
+5,23
+5,28
 
-2,71
-2,77
-2,90
+2,68
+2,76
+2,87
 2,96
-3,09
+3,06
 
 0,85
-0,91
-0,95
-1,00
-1,05
+0,89
+0,94
+0,99
+1,04
 
 0,18
 0,19
@@ -4785,35 +4744,35 @@ Fr.
 74 400
 75 000
 
-8,10
-8,18
-8,24
-8,32
-8,38
+8,08
+8,14
+8,23
+8,29
+8,33
 
-5,41
-5,47
-5,57
-5,63
-5,73
+5,39
+5,44
+5,55
+5,60
+5,71
 
-3,16
-3,29
-3,36
-3,49
-3,56
+3,15
+3,26
+3,35
+3,46
+3,55
 
-1,13
-1,18
+1,11
+1,15
 1,24
-1,31
+1,29
 1,38
 
+0,23
 0,24
-0,25
 0,26
-0,28
-0,31
+0,27
+0,30
 
 0,13
 0,13
@@ -4863,33 +4822,33 @@ Fr.
 77 400
 78 000
 
-8,46
-8,51
-8,57
-8,65
-8,70
+8,41
+8,47
+8,55
+8,61
+8,69
 
-5,79
-5,89
-5,96
-6,05
-6,12
+5,77
+5,88
+5,93
+6,04
+6,09
 
-3,66
-3,71
-3,81
-3,85
-3,93
+3,64
+3,70
+3,77
+3,82
+3,92
 
-1,45
+1,42
 1,52
-1,59
-1,67
-1,74
+1,57
+1,66
+1,72
 
-0,34
+0,33
 0,37
-0,41
+0,39
 0,43
 0,46
 
@@ -4941,34 +4900,34 @@ Fr.
 80 400
 81 000
 
-8,78
-8,84
-8,89
-8,97
-9,02
+8,75
+8,79
+8,87
+8,93
+9,01
 
-6,16
-6,21
-6,27
-6,32
-6,39
+6,13
+6,19
+6,24
+6,31
+6,35
 
-3,99
-4,08
-4,14
-4,21
-4,26
+3,97
+4,07
+4,11
+4,15
+4,25
 
-1,82
-1,87
-1,97
-2,03
-2,13
+1,81
+1,86
+1,95
+2,02
+2,11
 
-0,50
+0,49
 0,53
-0,58
-0,61
+0,56
+0,59
 0,64
 
 0,12
@@ -5019,38 +4978,38 @@ Fr.
 83 400
 84 000
 
-9,10
-9,17
-9,22
-9,29
-9,34
+9,07
+9,11
+9,20
+9,25
+9,32
 
-6,43
-6,48
-6,56
-6,62
-6,70
+6,40
+6,47
+6,52
+6,60
+6,65
 
-4,36
-4,41
-4,51
-4,55
-4,60
+4,30
+4,40
+4,44
+4,52
+4,59
 
-2,19
-2,27
-2,34
+2,15
+2,26
+2,32
 2,43
-2,51
+2,48
 
-0,68
+0,67
 0,72
-0,77
-0,80
-0,84
+0,75
+0,79
+0,83
 
+0,14
 0,15
-0,16
 0,16
 0,17
 0,18
@@ -5097,41 +5056,41 @@ Fr.
 86 400
 87 000
 
+9,37
 9,41
-9,46
-9,50
-9,56
-9,62
+9,48
+9,53
+9,60
 
-6,76
-6,84
-6,93
-6,99
-7,08
+6,74
+6,81
+6,90
+6,95
+7,04
 
-4,70
-4,75
-4,85
-4,88
-4,97
+4,67
+4,74
+4,81
+4,86
+4,96
 
-2,60
-2,66
-2,77
-2,83
-2,95
+2,53
+2,65
+2,71
+2,82
+2,87
 
-0,89
-0,95
-1,00
-1,06
-1,10
+0,87
+0,94
+0,98
+1,04
+1,09
 
 0,19
 0,20
 0,21
 0,22
-0,24
+0,23
 
 0,11
 0,11
@@ -5175,41 +5134,41 @@ Fr.
 89 400
 90 000
 
-9,68
-9,73
-9,77
-9,83
-9,88
+9,63
+9,69
+9,75
+9,80
+9,87
 
-7,13
-7,22
-7,30
-7,39
-7,44
+7,12
+7,21
+7,27
+7,35
+7,41
 
-5,03
-5,12
-5,19
-5,26
-5,31
+5,01
+5,08
+5,15
+5,23
+5,30
 
-3,01
-3,06
-3,15
-3,19
-3,28
+2,97
+3,05
+3,13
+3,18
+3,25
 
-1,18
+1,16
 1,22
-1,30
-1,35
+1,28
+1,32
 1,41
 
-0,26
-0,29
-0,31
+0,25
+0,28
+0,30
 0,34
-0,37
+0,36
 
 0,11
 0,11
@@ -5273,41 +5232,41 @@ Fr.
 92 400
 93 000
 
+9,90
 9,95
-9,99
-10,04
-10,10
-10,15
+10,02
+10,07
+10,13
 
-7,54
-7,60
-7,70
-7,79
-7,85
+7,50
+7,59
+7,68
+7,74
+7,80
 
-5,37
-5,42
-5,46
-5,53
-5,58
+5,35
+5,39
+5,45
+5,50
+5,57
 
-3,31
-3,39
-3,45
-3,52
-3,58
+3,29
+3,38
+3,43
+3,51
+3,55
 
-1,47
+1,45
 1,54
-1,61
-1,67
+1,58
+1,63
 1,72
 
-0,40
+0,38
 0,42
-0,46
-0,49
-0,52
+0,45
+0,48
+0,51
 
 0,10
 0,10
@@ -5351,44 +5310,44 @@ Fr.
 95 400
 96 000
 
+10,17
 10,22
-10,25
-10,30
+10,28
+10,33
 10,36
-10,41
 
-7,93
-8,01
-8,07
-8,15
-8,19
+7,90
+7,97
+8,02
+8,09
+8,17
 
-5,64
-5,69
-5,73
-5,79
-5,84
+5,60
+5,65
+5,72
+5,77
+5,83
 
-3,65
-3,69
-3,78
-3,83
-3,92
+3,63
+3,68
+3,76
+3,80
+3,89
 
-1,81
-1,86
-1,96
-2,00
-2,06
+1,77
+1,84
+1,90
+1,98
+2,05
 
-0,55
+0,54
 0,58
-0,62
+0,61
 0,65
-0,69
+0,68
 
+0,11
 0,12
-0,13
 0,13
 0,14
 0,15
@@ -5429,46 +5388,46 @@ Fr.
 98 400
 99 000
 
+10,43
 10,48
-10,51
-10,56
+10,54
+10,59
 10,62
-10,67
 
-8,26
-8,34
-8,39
-8,47
-8,51
+8,23
+8,31
+8,35
+8,43
+8,49
 
-5,91
-5,96
-5,99
-6,10
-6,15
+5,87
+5,92
+5,98
+6,07
+6,14
 
-3,96
-4,03
-4,09
-4,17
-4,23
+3,93
+4,02
+4,07
+4,11
+4,20
 
-2,15
-2,21
-2,30
-2,35
-2,44
+2,13
+2,18
+2,27
+2,33
+2,43
 
-0,73
-0,76
-0,82
-0,86
-0,92
+0,71
+0,75
+0,81
+0,85
+0,90
 
 0,16
 0,17
+0,17
 0,18
-0,19
 0,19
 
 8 251
@@ -5507,47 +5466,47 @@ Fr.
 101 400
 102 000
 
+10,69
 10,73
-10,77
-10,81
+10,80
+10,83
 10,88
-10,93
 
-8,59
-8,65
-8,73
-8,78
-8,85
+8,57
+8,62
+8,69
+8,74
+8,82
 
-6,25
-6,30
-6,37
-6,44
-6,53
+6,21
+6,26
+6,36
+6,41
+6,49
 
-4,30
-4,35
-4,44
-4,48
-4,58
+4,24
+4,34
+4,37
+4,45
+4,51
 
-2,51
-2,60
-2,67
-2,73
-2,77
+2,48
+2,56
+2,64
+2,71
+2,76
 
-0,96
+0,94
 1,01
-1,06
-1,12
-1,17
+1,05
+1,08
+1,15
 
-0,21
+0,20
 0,23
-0,26
-0,28
-0,30
+0,25
+0,27
+0,29
 
 8 501
 8 551
@@ -5585,47 +5544,47 @@ Fr.
 104 400
 105 000
 
+10,95
 11,00
-11,04
-11,09
+11,07
+11,10
 11,15
-11,20
 
-8,90
-8,97
-9,02
-9,08
-9,12
+8,89
+8,92
+8,98
+9,04
+9,09
 
-6,59
-6,68
-6,73
-6,85
-6,91
+6,55
+6,64
+6,71
+6,82
+6,87
 
-4,61
-4,66
-4,72
-4,77
-4,81
+4,59
+4,65
+4,69
+4,74
+4,80
 
-2,85
-2,89
-2,97
-3,00
-3,07
+2,82
+2,86
+2,94
+2,99
+3,06
 
-1,24
+1,19
 1,27
-1,35
-1,39
-1,47
+1,31
+1,37
+1,43
 
-0,33
-0,35
-0,38
-0,40
-0,43
+0,32
+0,34
+0,37
+0,39
+0,42
 
 8 751
 8 801
@@ -5663,47 +5622,47 @@ Fr.
 107 400
 108 000
 
-11,24
-11,31
-11,36
-11,42
-11,47
+11,22
+11,27
+11,34
+11,37
+11,43
 
-9,17
+9,16
+9,19
 9,24
-9,29
-9,33
-9,39
+9,31
+9,36
 
-7,01
-7,06
-7,15
-7,21
-7,30
+6,97
+7,03
+7,13
+7,18
+7,23
 
-4,87
-4,91
-4,97
-5,02
-5,06
+4,84
+4,90
+4,94
+4,99
+5,05
 
-3,13
-3,20
-3,23
-3,31
-3,35
+3,10
+3,14
+3,22
+3,27
+3,33
 
-1,51
-1,56
-1,64
-1,68
-1,77
+1,49
+1,55
+1,62
+1,66
+1,74
 
-0,46
-0,49
-0,52
-0,55
-0,58
+0,45
+0,47
+0,51
+0,54
+0,57
 
 9 001
 9 051
@@ -5741,46 +5700,46 @@ Fr.
 110 400
 111 000
 
-11,51
+11,49
+11,54
 11,58
-11,62
+11,64
 11,69
-11,74
 
-9,44
-9,50
-9,55
-9,59
-9,66
+9,40
+9,46
+9,51
+9,58
+9,63
 
-7,37
-7,44
-7,50
-7,60
-7,65
+7,33
+7,38
+7,48
+7,52
+7,61
 
-5,12
-5,17
-5,23
-5,28
-5,31
+5,10
+5,13
+5,20
+5,24
+5,30
 
-3,44
-3,48
+3,38
+3,45
 3,51
-3,60
-3,64
+3,58
+3,61
 
-1,81
+1,79
 1,88
-1,95
-2,02
-2,08
+1,92
+1,99
+2,06
 
-0,61
-0,64
-0,68
-0,73
+0,60
+0,63
+0,67
+0,71
 0,76
 
 9 251
@@ -5819,47 +5778,47 @@ Fr.
 113 400
 114 000
 
-11,77
+11,76
+11,81
 11,84
-11,89
+11,91
 11,96
-12,00
 
-9,71
+9,67
+9,74
 9,79
-9,84
-9,88
-9,95
+9,86
+9,91
 
-7,75
-7,79
-7,84
-7,94
-7,99
+7,68
+7,76
+7,83
+7,90
+7,95
 
-5,42
-5,48
-5,58
-5,63
-5,73
+5,41
+5,45
+5,49
+5,60
+5,66
 
-3,72
-3,77
-3,83
-3,89
-3,96
+3,70
+3,74
+3,82
+3,87
+3,93
 
-2,15
+2,13
 2,20
-2,30
-2,35
-2,43
+2,27
+2,32
+2,40
 
-0,82
-0,85
-0,91
-0,94
-1,00
+0,80
+0,83
+0,90
+0,93
+0,99
 
 9 501
 9 551
@@ -5897,47 +5856,47 @@ Fr.
 116 400
 117 000
 
-12,04
+12,02
+12,06
 12,10
-12,15
-12,21
-12,26
+12,17
+12,22
 
-10,00
+9,95
+10,02
 10,07
-10,12
-10,16
-10,22
+10,14
+10,18
 
-8,09
-8,13
-8,22
-8,28
-8,34
+8,05
+8,11
+8,18
+8,24
+8,30
 
-5,77
-5,88
-5,94
-6,05
-6,09
+5,76
+5,80
+5,91
+5,96
+6,06
 
-4,01
-4,09
+3,99
+4,06
 4,12
-4,18
-4,22
+4,15
+4,20
 
-2,46
-2,52
-2,57
-2,63
-2,68
+2,44
+2,47
+2,55
+2,58
+2,66
 
-1,05
-1,10
-1,15
-1,20
-1,24
+1,03
+1,06
+1,13
+1,17
+1,22
 
 9 751
 9 801
@@ -5969,47 +5928,47 @@ Fr.
 119 400
 120 000
 
-12,30
+12,28
+12,31
 12,36
-12,41
-12,47
-12,51
+12,43
+12,48
 
-10,28
-10,34
-10,39
-10,43
-10,50
+10,23
+10,30
+10,35
+10,42
+10,46
 
-8,40
-8,44
-8,49
-8,56
-8,61
+8,36
+8,41
+8,45
+8,52
+8,57
 
-6,13
-6,23
-6,28
-6,37
-6,40
+6,10
+6,19
+6,25
+6,34
+6,38
 
-4,28
-4,33
-4,36
-4,42
-4,46
+4,25
+4,30
+4,35
+4,39
+4,43
 
-2,74
-2,78
-2,85
-2,89
-2,92
+2,70
+2,75
+2,80
+2,86
+2,91
 
-1,31
-1,35
-1,41
-1,46
-1,51
+1,27
+1,33
+1,39
+1,45
+1,48
 
 13
 
@@ -6067,47 +6026,47 @@ Fr.
 122 400
 123 000
 
-12,56
+12,55
+12,58
 12,63
-12,68
+12,70
 12,75
-12,79
 
-10,55
-10,61
+10,51
+10,57
+10,62
 10,66
-10,71
-10,77
+10,73
 
-8,66
-8,72
-8,78
-8,85
-8,90
+8,64
+8,70
+8,74
+8,81
+8,86
 
-6,49
-6,53
-6,63
-6,67
-6,77
+6,46
+6,50
+6,59
+6,65
+6,74
 
-4,52
-4,56
-4,60
-4,66
-4,70
+4,49
+4,54
+4,59
+4,63
+4,67
 
-3,00
-3,04
-3,11
-3,15
-3,21
+2,98
+3,01
+3,09
+3,13
+3,20
 
-1,58
-1,63
-1,69
-1,74
-1,81
+1,56
+1,60
+1,68
+1,72
+1,79
 
 10 251
 10 301
@@ -6145,47 +6104,47 @@ Fr.
 125 400
 126 000
 
-12,84
-12,90
+12,79
+12,86
+12,91
 12,95
-13,00
-13,02
+12,99
 
-10,82
-10,88
-10,92
-10,97
-11,04
+10,78
+10,84
+10,89
+10,93
+10,99
 
-8,94
-9,01
-9,06
-9,13
-9,18
+8,92
+8,97
+9,02
+9,09
+9,14
 
-6,84
-6,94
-6,99
-7,09
-7,14
+6,80
+6,90
+6,96
+7,06
+7,10
 
-4,76
-4,80
-4,84
-4,96
-5,01
+4,73
+4,78
+4,81
+4,93
+4,98
 
-3,26
-3,33
-3,38
-3,44
-3,48
+3,24
+3,30
+3,35
+3,42
+3,47
 
-1,87
-1,94
+1,85
+1,92
 1,98
-2,07
-2,11
+2,04
+2,09
 
 10 501
 10 551
@@ -6223,47 +6182,47 @@ Fr.
 128 400
 129 000
 
-13,06
-13,11
-13,14
+13,02
+13,07
+13,10
+13,15
 13,19
-13,23
 
-11,09
+11,04
+11,11
 11,15
-11,20
-11,24
-11,31
+11,22
+11,27
 
-9,22
-9,29
-9,34
-9,40
-9,46
+9,20
+9,25
+9,30
+9,37
+9,42
 
-7,24
-7,31
-7,41
-7,47
-7,58
+7,16
+7,27
+7,32
+7,43
+7,50
 
-5,12
-5,17
-5,27
-5,33
-5,43
+5,09
+5,14
+5,26
+5,30
+5,40
 
-3,56
-3,60
-3,68
-3,72
-3,77
+3,53
+3,57
+3,65
+3,69
+3,74
 
-2,18
-2,22
-2,29
-2,32
-2,37
+2,16
+2,20
+2,26
+2,30
+2,33
 
 10 751
 10 801
@@ -6301,47 +6260,47 @@ Fr.
 131 400
 132 000
 
+13,24
 13,28
 13,30
-13,34
-13,39
-13,42
+13,35
+13,38
 
-11,36
-11,43
-11,48
-11,55
-11,60
+11,32
+11,39
+11,44
+11,50
+11,56
 
-9,52
-9,57
+9,48
+9,53
+9,60
 9,64
-9,68
-9,73
+9,69
 
-7,62
-7,69
-7,74
-7,81
-7,86
+7,59
+7,65
+7,71
+7,77
+7,82
 
-5,49
-5,59
-5,64
-5,74
-5,77
+5,46
+5,57
+5,62
+5,71
+5,76
 
-3,81
-3,85
-3,90
-3,94
-4,00
+3,79
+3,84
+3,87
+3,92
+3,97
 
-2,42
-2,48
-2,52
-2,58
-2,63
+2,40
+2,43
+2,50
+2,54
+2,61
 
 11 001
 11 051
@@ -6379,47 +6338,47 @@ Fr.
 134 400
 135 000
 
+13,43
 13,47
-13,51
-13,56
-13,59
-13,62
+13,52
+13,55
+13,58
 
+11,63
 11,67
-11,71
-11,76
+11,72
+11,78
 11,83
-11,87
 
-9,79
-9,85
-9,91
-9,96
-10,03
+9,76
+9,81
+9,87
+9,92
+9,99
 
-7,93
-7,98
-8,03
-8,09
-8,14
+7,89
+7,94
+8,01
+8,05
+8,11
 
-5,87
-5,91
-6,02
-6,06
-6,16
+5,84
+5,88
+5,99
+6,03
+6,13
 
-4,04
-4,09
-4,13
-4,19
-4,22
+4,01
+4,07
+4,11
+4,16
+4,20
 
-2,69
-2,72
-2,79
-2,83
-2,89
+2,64
+2,70
+2,74
+2,80
+2,85
 
 11 251
 11 301
@@ -6457,47 +6416,47 @@ Fr.
 137 400
 138 000
 
+13,63
 13,67
-13,71
+13,72
 13,76
-13,80
-13,85
+13,81
 
+11,88
 11,92
-11,96
-12,01
+11,97
+12,00
 12,04
-12,08
 
+10,02
 10,07
-10,12
-10,18
-10,24
-10,31
+10,14
+10,20
+10,26
 
-8,21
-8,26
-8,32
-8,38
-8,44
+8,17
+8,22
+8,29
+8,34
+8,40
 
-6,20
+6,17
+6,28
 6,31
-6,34
-6,43
-6,48
+6,35
+6,45
 
-4,27
-4,32
-4,36
-4,42
-4,53
+4,24
+4,29
+4,34
+4,39
+4,43
 
-2,93
-3,00
-3,04
-3,07
-3,15
+2,91
+2,96
+3,02
+3,05
+3,12
 
 11 501
 11 551
@@ -6535,47 +6494,47 @@ Fr.
 140 400
 141 000
 
-13,89
-13,91
+13,85
+13,87
+13,92
 13,96
-14,00
-14,05
+14,01
 
+12,09
 12,13
-12,17
+12,18
 12,21
-12,25
-12,30
+12,26
 
-10,36
+10,32
+10,38
 10,43
 10,48
-10,52
-10,59
+10,55
 
-8,48
-8,54
-8,60
-8,65
-8,71
+8,45
+8,50
+8,56
+8,61
+8,68
 
-6,59
-6,65
-6,76
+6,49
+6,62
+6,67
+6,79
 6,83
-6,93
 
+4,55
 4,58
-4,61
-4,73
-4,79
-4,91
+4,70
+4,76
+4,88
 
-3,18
-3,26
-3,30
-3,37
-3,41
+3,16
+3,23
+3,27
+3,35
+3,39
 
 11 751
 11 801
@@ -6613,47 +6572,47 @@ Fr.
 143 400
 144 000
 
-14,09
+14,05
+14,10
 14,14
-14,18
-14,22
-14,25
+14,16
+14,21
 
-12,34
-12,37
+12,29
+12,33
+12,38
 12,42
-12,46
-12,51
+12,47
 
-10,64
-10,71
-10,76
-10,83
-10,88
+10,60
+10,67
+10,72
+10,78
+10,84
 
-8,77
+8,73
+8,79
 8,83
-8,87
-8,92
-8,98
+8,88
+8,95
 
-6,98
-7,11
-7,16
-7,22
-7,27
+6,95
+7,01
+7,12
+7,19
+7,24
 
-4,95
-5,07
-5,12
-5,22
-5,25
+4,92
+5,04
+5,09
+5,18
+5,23
 
-3,46
-3,49
-3,53
-3,58
-3,62
+3,42
+3,47
+3,51
+3,56
+3,60
 
 12 001
 12 051
@@ -6691,47 +6650,47 @@ Fr.
 146 400
 147 000
 
+14,25
 14,29
-14,34
-14,37
+14,33
+14,38
 14,42
-14,46
 
-12,55
-12,60
-12,64
-12,68
-12,73
+12,51
+12,56
+12,59
+12,63
+12,69
 
-10,91
-10,96
-11,00
+10,88
+10,93
+10,97
+11,02
 11,06
-11,10
 
-9,04
-9,10
-9,16
+9,00
+9,06
+9,12
+9,18
 9,23
-9,28
 
+7,30
 7,34
 7,39
-7,43
-7,49
-7,55
+7,46
+7,51
 
-5,36
-5,40
-5,50
-5,55
-5,66
+5,33
+5,37
+5,48
+5,52
+5,63
 
-3,67
-3,71
-3,76
-3,80
-3,84
+3,65
+3,69
+3,72
+3,77
+3,81
 
 12 251
 12 301
@@ -6769,47 +6728,47 @@ Fr.
 149 400
 150 000
 
-14,51
+14,45
+14,49
 14,53
-14,57
+14,58
 14,62
-14,67
 
-12,77
+12,73
+12,78
 12,82
-12,86
+12,87
 12,91
-12,95
 
+11,11
 11,15
-11,19
-11,24
+11,18
+11,23
 11,27
-11,31
 
-9,32
-9,39
-9,44
-9,51
-9,56
+9,28
+9,35
+9,40
+9,47
+9,52
 
-7,61
-7,66
-7,72
-7,77
-7,84
+7,57
+7,62
+7,69
+7,73
+7,78
 
-5,70
-5,80
-5,83
-5,94
-5,99
+5,66
+5,77
+5,81
+5,92
+5,96
 
-3,89
-3,93
-3,98
-4,02
-4,07
+3,86
+3,90
+3,95
+3,99
+4,05
 
 14
 
@@ -6819,8 +6778,7 @@ Perception de l'impôt à la source – O
 
 BARÈME C
 Le barème C est applicable aux couples mariés vivant en ménage commun,
-avec ou sans enfants à charge, et dont les deux conjoints réalisent un
-salaire.
+avec ou sans enfants à charge, et dont les deux conjoints réalisent un salaire.
 Revenu brut mensuel
 Fr.
 
@@ -7187,8 +7145,8 @@ Fr.
 1,40
 1,55
 1,70
-1,86
-2,02
+1,82
+1,98
 
 0,26
 0,25
@@ -7262,10 +7220,10 @@ Fr.
 23 400
 24 000
 
-2,18
-2,39
-2,56
-2,78
+2,14
+2,35
+2,51
+2,73
 2,90
 
 0,33
@@ -7349,8 +7307,8 @@ Fr.
 0,64
 0,74
 0,84
-0,96
-1,07
+0,93
+1,04
 
 0,19
 0,19
@@ -7424,17 +7382,17 @@ Fr.
 4,74
 4,86
 
-1,19
-1,31
-1,44
-1,56
-1,70
+1,16
+1,28
+1,40
+1,53
+1,66
 
-0,25
-0,28
+0,24
+0,27
 0,30
-0,33
-0,40
+0,32
+0,38
 
 0,17
 0,17
@@ -7468,10 +7426,8 @@ Perception de l'impôt à la source – O
 Revenu brut mensuel
 Fr.
 
-Revenu brut annuel
+Revenu brut annuel 0 enfant 1 enfant 2 enfants 3 enfants 4 enfants 5 enfants 6 enfants
 Fr.
-
-0 enfant 1 enfant 2 enfants 3 enfants 4 enfants 5 enfants 6 enfants
 %
 %
 %
@@ -7516,11 +7472,11 @@ Fr.
 32 400
 33 000
 
-5,03
-5,15
-5,31
-5,43
-5,60
+4,98
+5,10
+5,27
+5,39
+5,55
 
 1,80
 1,93
@@ -7528,8 +7484,8 @@ Fr.
 2,21
 2,36
 
-0,48
-0,56
+0,46
+0,54
 0,62
 0,71
 0,81
@@ -7594,11 +7550,11 @@ Fr.
 35 400
 36 000
 
-5,72
-5,88
-6,01
-6,17
-6,30
+5,67
+5,84
+5,96
+6,12
+6,29
 
 2,50
 2,65
@@ -7672,29 +7628,29 @@ Fr.
 38 400
 39 000
 
-6,47
-6,60
-6,73
-6,86
-6,99
+6,42
+6,55
+6,68
+6,81
+6,94
 
-3,26
-3,42
-3,58
-3,69
-3,80
+3,22
+3,38
+3,53
+3,65
+3,76
 
 1,44
-1,56
-1,68
-1,80
-1,93
+1,53
+1,65
+1,77
+1,90
 
 0,30
 0,36
 0,43
-0,50
-0,57
+0,48
+0,56
 
 0,13
 0,13
@@ -7750,35 +7706,35 @@ Fr.
 41 400
 42 000
 
-7,12
-7,25
-7,38
+7,07
+7,20
+7,33
 7,46
-7,60
+7,59
 
-3,91
-4,02
-4,13
-4,24
-4,36
+3,88
+3,99
+4,10
+4,21
+4,32
 
-2,06
-2,19
-2,32
-2,45
-2,59
+2,02
+2,15
+2,28
+2,42
+2,55
 
-0,65
-0,73
-0,82
-0,91
-1,00
+0,63
+0,72
+0,80
+0,89
+0,98
 
 0,12
-0,14
-0,16
-0,18
-0,20
+0,13
+0,15
+0,17
+0,19
 
 0,12
 0,12
@@ -7832,7 +7788,7 @@ Fr.
 7,85
 7,98
 8,11
-8,24
+8,19
 
 4,43
 4,58
@@ -7840,23 +7796,23 @@ Fr.
 4,84
 4,95
 
-2,73
-2,87
+2,69
+2,83
 2,97
 3,10
 3,20
 
-1,10
-1,20
-1,30
-1,40
+1,08
+1,17
+1,28
+1,38
 1,49
 
-0,22
-0,25
-0,31
-0,36
-0,43
+0,21
+0,24
+0,30
+0,35
+0,41
 
 0,11
 0,11
@@ -7906,31 +7862,31 @@ Fr.
 47 400
 48 000
 
-8,34
-8,44
-8,54
-8,64
-8,75
+8,30
+8,40
+8,50
+8,60
+8,71
 
 5,10
-5,21
-5,36
-5,48
-5,63
+5,18
+5,33
+5,44
+5,59
 
 3,30
 3,41
 3,51
-3,61
-3,72
+3,58
+3,69
 
 1,59
 1,71
 1,82
 1,94
-2,05
+2,03
 
-0,49
+0,48
 0,54
 0,61
 0,69
@@ -7984,41 +7940,41 @@ Fr.
 50 400
 51 000
 
-8,86
-8,97
-9,08
-9,19
-9,30
+8,82
+8,93
+9,04
+9,15
+9,26
 
-5,74
-5,89
-6,00
-6,16
-6,27
+5,70
+5,85
+5,97
+6,12
+6,23
 
-3,82
-3,93
-4,06
-4,17
-4,30
+3,79
+3,89
+4,03
+4,14
+4,27
 
-2,18
-2,30
-2,42
-2,55
-2,67
+2,15
+2,27
+2,39
+2,52
+2,64
 
 0,85
-0,93
-1,02
-1,11
-1,20
+0,91
+1,00
+1,09
+1,18
 
 0,17
 0,19
 0,22
-0,27
-0,32
+0,26
+0,31
 
 0,10
 0,10
@@ -8062,47 +8018,47 @@ Fr.
 53 400
 54 000
 
-9,41
-9,52
-9,60
+9,36
+9,48
+9,59
 9,71
 9,83
 
-6,42
-6,54
-6,70
-6,83
+6,38
+6,50
+6,66
+6,79
 6,94
 
-4,41
-4,55
-4,65
-4,79
-4,90
+4,38
+4,52
+4,62
+4,76
+4,87
 
-2,76
-2,86
-2,95
-3,05
-3,14
+2,74
+2,83
+2,93
+3,02
+3,12
 
-1,29
-1,39
-1,49
-1,59
-1,70
+1,27
+1,37
+1,47
+1,57
+1,67
 
-0,37
-0,43
-0,49
-0,55
-0,62
+0,36
+0,42
+0,47
+0,54
+0,60
 
 0,09
 0,09
 0,09
 0,11
-0,13
+0,12
 
 4 501
 4 551
@@ -8140,46 +8096,46 @@ Fr.
 56 400
 57 000
 
-9,95
-10,06
-10,17
-10,29
-10,40
+9,94
+10,02
+10,13
+10,24
+10,36
 
 7,05
-7,20
-7,31
-7,46
-7,58
+7,19
+7,30
+7,39
+7,54
 
-5,04
+5,01
 5,12
 5,26
 5,36
-5,51
+5,47
 
-3,24
-3,33
-3,43
+3,21
+3,31
+3,40
 3,53
 3,63
 
-1,80
-1,91
-2,02
-2,14
-2,25
+1,78
+1,89
+2,00
+2,11
+2,22
 
-0,69
-0,76
-0,84
-0,92
-1,00
+0,67
+0,75
+0,82
+0,90
+0,98
 
 0,14
-0,16
+0,15
 0,17
-0,21
+0,20
 0,25
 
 4 751
@@ -8218,46 +8174,46 @@ Fr.
 59 400
 60 000
 
-10,51
-10,62
-10,73
-10,85
-10,95
+10,47
+10,58
+10,69
+10,80
+10,91
 
-7,73
-7,85
-8,00
-8,11
-8,26
+7,66
+7,81
+7,92
+8,07
+8,19
 
-5,61
-5,76
-5,87
-6,01
-6,11
+5,58
+5,72
+5,83
+5,98
+6,08
 
 3,75
-3,85
-3,98
-4,08
-4,21
+3,82
+3,95
+4,05
+4,18
 
 2,34
 2,43
 2,51
-2,60
-2,69
+2,58
+2,66
 
-1,08
-1,17
+1,06
+1,15
 1,23
 1,33
-1,42
+1,40
 
-0,30
-0,35
-0,40
-0,46
+0,29
+0,34
+0,39
+0,45
 0,50
 
 16
@@ -8316,47 +8272,47 @@ Fr.
 62 400
 63 000
 
-11,06
-11,17
-11,28
-11,40
-11,51
+11,02
+11,13
+11,24
+11,36
+11,47
 
-8,37
-8,53
-8,64
-8,79
-8,90
+8,34
+8,45
+8,60
+8,71
+8,86
 
-6,23
-6,32
-6,44
-6,53
-6,67
+6,20
+6,29
+6,41
+6,50
+6,63
 
-4,31
-4,44
-4,54
-4,67
-4,77
+4,28
+4,41
+4,51
+4,64
+4,74
 
-2,78
-2,86
-2,95
-3,04
-3,16
+2,75
+2,84
+2,93
+3,02
+3,13
 
-1,51
-1,61
-1,71
-1,81
-1,94
+1,49
+1,59
+1,69
+1,79
+1,91
 
 0,56
-0,63
-0,69
-0,78
-0,85
+0,61
+0,68
+0,76
+0,84
 
 5 251
 5 301
@@ -8394,47 +8350,47 @@ Fr.
 65 400
 66 000
 
-11,63
-11,75
-11,82
-11,93
-11,98
+11,59
+11,70
+11,78
+11,89
+11,95
 
-9,05
-9,16
-9,30
+8,97
+9,12
+9,23
+9,37
 9,41
-9,45
 
-6,78
-6,93
-7,04
-7,19
-7,26
+6,75
+6,89
+7,01
+7,15
+7,22
 
-4,90
-5,00
-5,14
-5,24
-5,34
+4,87
+4,97
+5,11
+5,21
+5,31
 
-3,25
-3,36
-3,46
-3,57
-3,65
+3,22
+3,34
+3,43
+3,55
+3,62
 
-2,04
-2,14
-2,22
-2,30
-2,38
+2,02
+2,12
+2,20
+2,28
+2,36
 
-0,93
-1,00
+0,91
+0,99
 1,08
-1,18
-1,24
+1,17
+1,22
 
 5 501
 5 551
@@ -8472,47 +8428,47 @@ Fr.
 68 400
 69 000
 
-12,03
+11,99
+12,05
 12,09
-12,13
+12,15
 12,19
-12,23
 
-9,55
-9,62
-9,72
-9,80
-9,90
+9,51
+9,58
+9,68
+9,76
+9,86
 
-7,36
-7,42
-7,52
-7,59
-7,68
+7,32
+7,38
+7,48
+7,55
+7,65
 
-5,40
-5,49
-5,56
-5,63
-5,69
+5,37
+5,46
+5,52
+5,60
+5,66
 
-3,75
-3,81
-3,91
-3,97
-4,06
+3,72
+3,79
+3,88
+3,94
+4,03
 
-2,44
-2,50
-2,56
-2,62
-2,72
+2,42
+2,48
+2,54
+2,60
+2,70
 
-1,30
-1,37
-1,43
-1,50
-1,56
+1,28
+1,35
+1,41
+1,48
+1,54
 
 5 751
 5 801
@@ -8550,47 +8506,47 @@ Fr.
 71 400
 72 000
 
-12,28
-12,33
-12,38
-12,43
-12,48
+12,25
+12,29
+12,35
+12,39
+12,44
 
-9,96
-10,06
-10,14
-10,23
-10,30
+9,92
+10,02
+10,10
+10,19
+10,26
 
-7,75
-7,85
-7,93
-8,02
-8,09
+7,71
+7,81
+7,89
+7,99
+8,05
 
-5,77
-5,85
-5,93
-5,99
-6,07
+5,74
+5,83
+5,91
+5,96
+6,04
 
-4,14
-4,23
-4,30
-4,39
-4,49
+4,12
+4,20
+4,28
+4,36
+4,42
 
-2,78
-2,85
-2,92
-3,01
-3,07
+2,75
+2,83
+2,90
+2,99
+3,05
 
-1,63
-1,70
-1,77
-1,84
-1,90
+1,61
+1,68
+1,75
+1,82
+1,88
 
 6 001
 6 051
@@ -8628,47 +8584,47 @@ Fr.
 74 400
 75 000
 
-12,53
+12,49
+12,54
 12,58
 12,62
-12,67
-12,71
+12,66
 
-10,40
-10,47
-10,53
-10,60
-10,67
+10,35
+10,43
+10,49
+10,57
+10,63
 
-8,18
-8,26
-8,35
-8,42
-8,51
+8,15
+8,22
+8,32
+8,38
+8,48
 
-6,13
-6,23
-6,30
-6,38
-6,45
+6,11
+6,21
+6,27
+6,35
+6,41
 
-4,55
-4,65
-4,71
-4,79
-4,88
+4,52
+4,59
+4,68
+4,75
+4,84
 
-3,15
-3,21
-3,29
-3,37
-3,44
+3,13
+3,19
+3,26
+3,34
+3,42
 
-1,97
-2,06
-2,12
-2,20
-2,27
+1,95
+2,02
+2,10
+2,17
+2,23
 
 6 251
 6 301
@@ -8706,47 +8662,47 @@ Fr.
 77 400
 78 000
 
+12,70
 12,76
-12,79
-12,84
-12,89
-12,94
+12,80
+12,85
+12,90
 
+10,70
 10,74
 10,80
 10,88
-10,91
-10,98
+10,93
 
-8,59
-8,69
-8,76
-8,85
-8,93
+8,56
+8,66
+8,72
+8,82
+8,89
 
-6,57
-6,63
-6,73
-6,80
-6,89
+6,52
+6,60
+6,69
+6,77
+6,86
 
-4,97
-5,04
-5,12
-5,18
-5,27
+4,94
+5,01
+5,10
+5,16
+5,24
 
-3,51
-3,59
-3,66
-3,75
-3,80
+3,49
+3,57
+3,62
+3,71
+3,78
 
-2,33
-2,41
-2,46
-2,53
-2,59
+2,31
+2,37
+2,44
+2,51
+2,57
 
 6 501
 6 551
@@ -8784,47 +8740,47 @@ Fr.
 80 400
 81 000
 
-12,99
-13,03
-13,06
-13,11
-13,15
+12,95
+12,97
+13,02
+13,07
+13,12
 
-11,05
-11,10
+11,01
+11,06
+11,09
 11,15
-11,18
-11,23
+11,19
 
-9,02
-9,09
-9,16
-9,22
-9,30
+8,99
+9,05
+9,13
+9,19
+9,26
 
-6,96
-7,05
-7,12
-7,21
-7,29
+6,93
+7,02
+7,09
+7,18
+7,25
 
-5,34
-5,44
-5,50
-5,58
-5,64
+5,31
+5,40
+5,46
+5,55
+5,61
 
-3,88
-3,95
-4,03
-4,08
-4,16
+3,86
+3,92
+4,00
+4,06
+4,14
 
-2,66
-2,71
-2,78
-2,84
-2,91
+2,64
+2,69
+2,76
+2,82
+2,89
 
 6 751
 6 801
@@ -8862,47 +8818,47 @@ Fr.
 83 400
 84 000
 
-13,21
-13,25
-13,27
-13,32
-13,37
+13,17
+13,19
+13,24
+13,29
+13,33
 
-11,28
+11,25
+11,30
 11,33
-11,37
-11,41
-11,46
+11,38
+11,43
 
-9,36
-9,44
-9,50
-9,58
-9,65
+9,33
+9,40
+9,46
+9,54
+9,60
 
-7,38
-7,49
-7,55
-7,64
-7,72
+7,35
+7,41
+7,50
+7,58
+7,68
 
-5,71
-5,76
-5,85
-5,90
-5,97
+5,69
+5,74
+5,81
+5,87
+5,95
 
-4,23
-4,30
-4,36
-4,44
-4,51
+4,20
+4,28
+4,34
+4,41
+4,48
 
-2,97
-3,04
-3,10
-3,17
-3,24
+2,94
+3,01
+3,07
+3,14
+3,20
 
 7 001
 7 051
@@ -8940,47 +8896,47 @@ Fr.
 86 400
 87 000
 
-13,42
-13,46
-13,48
-13,53
-13,57
+13,37
+13,40
+13,45
+13,50
+13,54
 
-11,52
-11,57
-11,62
-11,67
-11,75
+11,49
+11,53
+11,59
+11,64
+11,71
 
+9,67
 9,73
-9,80
-9,86
-9,93
-9,99
+9,81
+9,88
+9,94
 
-7,81
-7,87
-7,95
-8,01
-8,09
+7,75
+7,84
+7,92
+7,98
+8,05
 
-6,03
-6,11
-6,15
-6,23
-6,29
+6,01
+6,08
+6,13
+6,20
+6,26
 
-4,58
-4,64
-4,73
-4,81
-4,88
+4,56
+4,61
+4,69
+4,76
+4,84
 
-3,31
-3,36
-3,43
-3,49
-3,56
+3,27
+3,34
+3,41
+3,47
+3,54
 
 7 251
 7 301
@@ -9018,47 +8974,47 @@ Fr.
 89 400
 90 000
 
-13,62
-13,67
-13,69
+13,56
+13,61
+13,65
+13,70
 13,74
-13,78
 
-11,80
-11,88
-11,93
-11,98
-12,03
+11,77
+11,82
+11,87
+11,95
+11,99
 
-10,06
-10,12
-10,19
-10,25
-10,32
+10,03
+10,09
+10,16
+10,22
+10,29
 
-8,15
-8,22
-8,29
-8,36
-8,43
+8,12
+8,19
+8,25
+8,33
+8,39
 
-6,37
-6,43
-6,53
-6,60
-6,68
+6,34
+6,40
+6,48
+6,56
+6,64
 
-4,96
-5,02
-5,10
-5,16
-5,24
+4,89
+4,97
+5,05
+5,13
+5,20
 
-3,61
-3,69
-3,75
-3,82
-3,87
+3,59
+3,66
+3,73
+3,80
+3,85
 
 17
 
@@ -9116,47 +9072,47 @@ Fr.
 92 400
 93 000
 
-13,83
+13,76
+13,82
 13,86
-13,90
+13,91
 13,95
-13,99
 
-12,10
-12,16
-12,20
-12,27
-12,33
+12,07
+12,12
+12,17
+12,22
+12,29
 
-10,39
-10,46
-10,51
-10,57
-10,62
+10,35
+10,42
+10,48
+10,53
+10,58
 
-8,50
-8,57
-8,65
-8,72
-8,78
+8,46
+8,52
+8,60
+8,67
+8,73
 
-6,75
-6,83
-6,91
-6,98
-7,04
+6,70
+6,79
+6,88
+6,94
+7,01
 
-5,30
-5,38
-5,44
-5,51
-5,57
+5,28
+5,33
+5,41
+5,48
+5,55
 
-3,95
-4,01
-4,08
-4,15
-4,22
+3,92
+3,98
+4,06
+4,11
+4,18
 
 7 751
 7 801
@@ -9194,47 +9150,47 @@ Fr.
 95 400
 96 000
 
-14,05
-14,07
-14,11
-14,16
-14,20
+13,98
+14,04
+14,08
+14,13
+14,15
 
-12,37
+12,34
+12,39
 12,44
-12,50
-12,54
-12,59
+12,51
+12,56
 
-10,68
-10,73
+10,64
+10,69
+10,75
 10,80
 10,86
-10,91
 
-8,85
-8,91
-8,98
-9,04
-9,11
+8,80
+8,86
+8,93
+9,01
+9,08
 
-7,12
-7,18
-7,25
-7,31
-7,39
+7,08
+7,15
+7,21
+7,28
+7,36
 
-5,64
-5,68
-5,75
-5,82
-5,89
+5,59
+5,66
+5,72
+5,79
+5,83
 
-4,28
-4,35
-4,41
-4,49
-4,54
+4,24
+4,32
+4,38
+4,45
+4,50
 
 8 001
 8 051
@@ -9272,47 +9228,47 @@ Fr.
 98 400
 99 000
 
-14,26
-14,28
-14,32
-14,37
-14,41
+14,19
+14,25
+14,29
+14,34
+14,38
 
-12,66
-12,71
+12,63
+12,67
+12,72
 12,77
-12,83
-12,87
+12,84
 
-10,96
+10,91
+10,99
 11,04
-11,08
-11,16
-11,21
+11,13
+11,18
 
-9,17
-9,24
-9,30
-9,37
-9,44
+9,14
+9,21
+9,27
+9,34
+9,40
 
-7,45
-7,52
-7,58
-7,67
-7,73
+7,42
+7,49
+7,55
+7,62
+7,68
 
-5,95
-6,02
-6,06
-6,12
-6,16
+5,90
+5,96
+6,03
+6,07
+6,13
 
-4,61
-4,67
-4,75
-4,80
-4,87
+4,59
+4,65
+4,72
+4,77
+4,85
 
 8 251
 8 301
@@ -9350,47 +9306,47 @@ Fr.
 101 400
 102 000
 
+14,43
 14,47
-14,53
-14,58
-14,63
-14,67
+14,52
+14,56
+14,61
 
-12,92
-13,00
-13,04
+12,89
+12,93
+12,99
+13,06
 13,10
-13,15
 
-11,28
-11,33
-11,40
-11,46
-11,53
+11,25
+11,30
+11,37
+11,43
+11,50
 
-9,50
-9,57
-9,63
-9,72
-9,78
+9,47
+9,52
+9,60
+9,66
+9,73
 
-7,80
-7,86
-7,93
-7,99
-8,06
+7,75
+7,81
+7,88
+7,94
+8,01
 
-6,22
-6,28
-6,36
-6,42
-6,49
+6,19
+6,25
+6,32
+6,38
+6,46
 
-4,94
-5,01
-5,07
-5,15
-5,20
+4,91
+4,99
+5,04
+5,11
+5,17
 
 8 501
 8 551
@@ -9428,47 +9384,47 @@ Fr.
 104 400
 105 000
 
-14,72
-14,75
-14,80
-14,84
-14,89
+14,65
+14,70
+14,74
+14,79
+14,83
 
-13,21
+13,16
+13,20
 13,26
-13,31
+13,30
 13,36
-13,40
 
-11,58
-11,65
-11,70
+11,54
+11,61
+11,67
+11,73
 11,78
-11,85
 
-9,85
-9,91
-9,98
-10,04
-10,11
+9,79
+9,86
+9,93
+9,99
+10,07
 
-8,13
-8,19
-8,26
-8,31
-8,38
+8,07
+8,15
+8,21
+8,28
+8,34
 
-6,55
-6,62
-6,68
-6,75
-6,82
+6,52
+6,59
+6,65
+6,72
+6,78
 
-5,28
-5,35
-5,42
-5,47
-5,52
+5,25
+5,30
+5,37
+5,44
+5,49
 
 8 751
 8 801
@@ -9506,47 +9462,47 @@ Fr.
 107 400
 108 000
 
-14,93
-14,98
-15,02
+14,90
+14,95
+14,99
+15,04
 15,08
-15,12
 
-13,46
+13,40
+13,45
 13,50
 13,55
-13,60
-13,65
+13,62
 
-11,91
+11,85
+11,90
 11,97
 12,02
-12,08
-12,14
+12,09
 
-10,16
-10,22
-10,27
-10,32
-10,37
+10,12
+10,18
+10,24
+10,30
+10,34
 
-8,44
-8,51
-8,57
-8,64
-8,71
+8,41
+8,47
+8,54
+8,61
+8,66
 
-6,89
-6,96
-7,01
-7,09
-7,14
+6,85
+6,91
+6,98
+7,03
+7,10
 
-5,57
-5,62
-5,66
-5,72
-5,76
+5,53
+5,59
+5,63
+5,69
+5,74
 
 9 001
 9 051
@@ -9584,47 +9540,47 @@ Fr.
 110 400
 111 000
 
+15,13
 15,17
-15,21
-15,28
+15,22
+15,26
 15,31
-15,36
 
-13,69
-13,74
-13,79
+13,66
+13,71
+13,75
+13,80
 13,84
-13,88
 
+12,14
 12,21
-12,26
-12,33
-12,38
-12,45
+12,28
+12,35
+12,40
 
-10,43
-10,51
+10,40
+10,45
+10,53
 10,57
-10,64
-10,71
+10,66
 
-8,78
-8,84
-8,91
-8,97
-9,04
+8,73
+8,79
+8,86
+8,92
+8,99
 
-7,21
-7,27
-7,34
-7,40
-7,47
+7,16
+7,23
+7,29
+7,35
+7,42
 
-5,81
-5,86
-5,91
-5,96
-6,02
+5,79
+5,84
+5,89
+5,93
+5,99
 
 9 251
 9 301
@@ -9662,47 +9618,47 @@ Fr.
 113 400
 114 000
 
-15,41
-15,45
-15,50
-15,54
-15,59
+15,35
+15,40
+15,44
+15,49
+15,53
 
-13,93
-14,00
-14,04
+13,90
+13,94
+13,99
+14,03
 14,09
-14,14
 
-12,50
-12,57
-12,62
-12,69
-12,76
+12,46
+12,52
+12,59
+12,63
+12,70
 
-10,78
-10,82
+10,71
+10,79
+10,85
 10,91
 10,96
-11,04
 
-9,10
-9,17
-9,24
-9,30
-9,37
+9,05
+9,12
+9,18
+9,25
+9,31
 
-7,52
-7,59
-7,65
-7,71
-7,77
+7,49
+7,56
+7,62
+7,68
+7,74
 
-6,09
-6,16
-6,22
-6,28
-6,35
+6,05
+6,12
+6,17
+6,24
+6,30
 
 9 501
 9 551
@@ -9740,47 +9696,47 @@ Fr.
 116 400
 117 000
 
-15,62
-15,67
+15,57
+15,61
+15,66
 15,71
-15,76
-15,81
+15,77
 
-14,19
-14,23
+14,13
+14,18
+14,22
 14,28
 14,32
-14,38
 
+12,75
 12,80
 12,85
 12,90
 12,95
-12,99
 
-11,08
-11,16
-11,21
+11,05
+11,09
+11,17
+11,22
 11,30
-11,35
 
-9,42
-9,49
-9,55
-9,62
-9,68
+9,39
+9,45
+9,52
+9,58
+9,65
 
-7,85
-7,90
-7,97
-8,04
-8,10
+7,81
+7,86
+7,93
+7,99
+8,06
 
-6,40
-6,47
-6,53
-6,59
-6,65
+6,36
+6,42
+6,49
+6,56
+6,61
 
 9 751
 9 801
@@ -9812,47 +9768,47 @@ Fr.
 119 400
 120 000
 
+15,82
 15,86
-15,90
+15,91
 15,95
-15,99
-16,06
+16,00
 
-14,42
-14,47
-14,51
-14,56
-14,61
+14,37
+14,41
+14,48
+14,53
+14,57
 
-13,05
+12,99
+13,04
 13,09
 13,14
 13,19
-13,24
 
-11,42
-11,47
+11,36
+11,44
+11,50
 11,56
 11,61
-11,68
 
-9,76
-9,82
+9,70
+9,77
+9,84
 9,88
-9,93
-9,98
+9,94
 
-8,17
-8,22
-8,29
-8,35
-8,42
+8,11
+8,18
+8,24
+8,31
+8,37
 
-6,72
-6,77
-6,84
-6,91
-6,96
+6,68
+6,74
+6,81
+6,87
+6,93
 
 18
 
@@ -9910,47 +9866,47 @@ Fr.
 122 400
 123 000
 
-16,11
-16,15
-16,19
-16,23
-16,28
+16,04
+16,09
+16,13
+16,18
+16,22
 
+14,62
 14,66
-14,70
-14,76
-14,81
-14,85
+14,71
+14,75
+14,80
 
-13,28
-13,33
-13,38
-13,43
-13,49
+13,24
+13,30
+13,35
+13,40
+13,44
 
+11,70
 11,74
-11,81
+11,82
 11,87
 11,95
-12,00
 
-10,03
+9,98
+10,04
 10,08
 10,17
-10,21
-10,30
+10,22
 
-8,48
-8,55
-8,61
-8,67
-8,73
+8,44
+8,49
+8,56
+8,63
+8,70
 
-7,03
-7,08
-7,16
-7,21
-7,28
+6,99
+7,06
+7,11
+7,18
+7,23
 
 10 251
 10 301
@@ -9988,47 +9944,47 @@ Fr.
 125 400
 126 000
 
-16,32
-16,37
-16,41
-16,46
-16,50
+16,27
+16,31
+16,36
+16,40
+16,45
 
-14,90
-14,94
+14,84
+14,89
+14,93
 14,99
 15,03
-15,09
 
-13,55
-13,60
+13,50
+13,54
+13,59
 13,64
-13,70
-13,74
+13,69
 
-12,07
-12,12
+12,03
+12,08
+12,14
 12,20
-12,24
-12,33
+12,28
 
-10,34
-10,43
+10,30
+10,35
+10,44
 10,48
-10,57
-10,61
+10,59
 
-8,80
-8,85
-8,93
-9,00
-9,06
+8,77
+8,82
+8,89
+8,95
+9,01
 
-7,33
-7,40
-7,45
-7,52
-7,58
+7,29
+7,35
+7,41
+7,47
+7,54
 
 10 501
 10 551
@@ -10066,47 +10022,47 @@ Fr.
 128 400
 129 000
 
-16,56
-16,60
-16,67
-16,72
-16,76
+16,50
+16,57
+16,62
+16,66
+16,71
 
-15,13
+15,08
+15,12
 15,18
-15,23
+15,24
 15,28
-15,34
 
+13,73
 13,79
 13,83
-13,89
-13,93
-13,98
+13,88
+13,95
 
-12,37
+12,33
+12,38
 12,43
 12,47
 12,52
-12,57
 
-10,70
-10,76
-10,85
-10,90
-10,99
+10,66
+10,72
+10,81
+10,86
+10,94
 
-9,13
-9,18
-9,25
-9,31
-9,37
+9,07
+9,14
+9,20
+9,26
+9,32
 
-7,65
-7,70
-7,77
-7,84
-7,91
+7,59
+7,66
+7,73
+7,80
+7,87
 
 10 751
 10 801
@@ -10144,47 +10100,47 @@ Fr.
 131 400
 132 000
 
-16,81
-16,85
+16,75
+16,80
+16,84
 16,90
-16,94
-17,02
+16,96
 
+15,33
 15,38
-15,43
+15,42
 15,47
 15,52
-15,57
 
-14,05
-14,09
-14,14
+13,99
+14,04
+14,08
+14,13
 14,18
-14,23
 
-12,62
+12,58
+12,63
 12,69
-12,73
+12,74
 12,79
-12,84
 
-11,04
-11,12
-11,17
-11,26
-11,32
+10,99
+11,08
+11,14
+11,22
+11,27
 
-9,43
-9,51
-9,57
-9,62
-9,68
+9,40
+9,46
+9,52
+9,59
+9,63
 
-7,97
-8,03
-8,10
-8,15
-8,22
+7,92
+7,99
+8,04
+8,11
+8,18
 
 11 001
 11 051
@@ -10222,47 +10178,47 @@ Fr.
 134 400
 135 000
 
-17,07
-17,11
-17,16
-17,20
-17,26
+17,00
+17,06
+17,10
+17,15
+17,19
 
+15,58
 15,62
 15,68
-15,73
-15,78
-15,82
+15,72
+15,77
 
-14,27
-14,33
+14,23
+14,28
+14,34
 14,39
-14,44
-14,49
+14,43
 
+12,84
 12,89
 12,94
-12,99
-13,04
-13,10
+13,00
+13,05
 
-11,40
-11,45
+11,35
+11,41
+11,48
 11,54
-11,58
-11,67
+11,61
 
+9,69
 9,73
-9,78
-9,83
+9,79
+9,89
 9,93
-9,98
 
-8,29
-8,35
-8,42
-8,47
-8,54
+8,25
+8,31
+8,37
+8,43
+8,49
 
 11 251
 11 301
@@ -10300,47 +10256,47 @@ Fr.
 137 400
 138 000
 
-17,29
-17,33
-17,39
-17,43
-17,47
+17,24
+17,30
+17,34
+17,38
+17,41
 
+15,82
 15,87
-15,92
-15,97
-16,04
-16,08
+15,91
+15,98
+16,03
 
+14,48
 14,53
 14,58
-14,63
+14,62
 14,68
-14,73
 
+13,10
 13,15
-13,19
+13,20
 13,25
 13,30
-13,35
 
-11,72
+11,68
+11,76
 11,81
-11,85
+11,89
 11,94
-11,99
 
-10,08
-10,12
-10,22
-10,28
-10,35
+10,03
+10,09
+10,18
+10,23
+10,31
 
-8,59
-8,66
-8,73
-8,79
-8,86
+8,55
+8,62
+8,68
+8,75
+8,81
 
 11 501
 11 551
@@ -10378,47 +10334,47 @@ Fr.
 140 400
 141 000
 
-17,51
-17,55
-17,59
-17,63
-17,69
+17,46
+17,49
+17,54
+17,58
+17,64
 
-16,13
+16,07
+16,12
 16,17
-16,23
+16,22
 16,27
-16,33
 
-14,79
-14,84
-14,88
+14,74
+14,78
+14,83
+14,87
 14,93
-14,97
 
-13,40
+13,35
+13,41
 13,45
 13,50
 13,55
-13,60
 
+12,03
 12,07
-12,12
+12,13
 12,18
-12,23
-12,28
+12,24
 
-10,42
-10,50
-10,55
-10,64
-10,74
+10,37
+10,45
+10,51
+10,60
+10,65
 
-8,91
-8,98
-9,03
-9,10
-9,17
+8,87
+8,92
+8,99
+9,04
+9,11
 
 11 751
 11 801
@@ -10456,47 +10412,47 @@ Fr.
 143 400
 144 000
 
-17,74
-17,78
-17,82
-17,86
-17,90
+17,69
+17,72
+17,77
+17,81
+17,85
 
+16,32
 16,39
-16,44
-16,49
-16,53
-16,59
+16,43
+16,48
+16,52
 
-15,03
-15,08
-15,14
-15,19
-15,23
+14,97
+15,02
+15,09
+15,13
+15,18
 
+13,60
 13,65
 13,70
 13,75
 13,81
-13,86
 
+12,28
 12,34
 12,39
 12,43
 12,49
-12,53
 
-10,79
+10,74
+10,80
 10,87
-10,92
-11,01
-11,06
+10,93
+11,02
 
-9,24
-9,30
-9,36
+9,18
+9,25
+9,32
+9,37
 9,43
-9,47
 
 12 001
 12 051
@@ -10534,47 +10490,47 @@ Fr.
 146 400
 147 000
 
-17,95
-18,01
-18,05
-18,09
-18,13
+17,89
+17,94
+17,99
+18,04
+18,08
 
+16,58
 16,63
-16,69
+16,68
 16,74
 16,80
-16,85
 
+15,23
 15,28
 15,33
 15,38
 15,43
-15,49
 
+13,86
 13,90
-13,96
+13,95
 14,00
 14,05
-14,10
 
+12,54
 12,60
 12,64
-12,69
+12,70
 12,75
-12,79
 
+11,06
 11,15
 11,21
-11,30
+11,31
 11,35
-11,43
 
-9,52
-9,58
+9,48
+9,53
+9,59
 9,63
-9,73
-9,78
+9,74
 
 12 251
 12 301
@@ -10612,47 +10568,47 @@ Fr.
 149 400
 150 000
 
-18,17
-18,21
-18,25
-18,31
-18,35
+18,12
+18,16
+18,20
+18,24
+18,30
 
-16,89
-16,94
-16,98
-17,03
-17,09
+16,84
+16,88
+16,93
+16,97
+17,02
 
+15,48
 15,54
-15,59
+15,58
 15,64
-15,69
-15,74
+15,68
 
-14,15
+14,10
+14,14
 14,21
 14,25
-14,31
-14,35
+14,30
 
+12,79
 12,84
 12,89
 12,95
 13,00
-13,05
 
-11,49
-11,57
-11,62
-11,72
-11,77
+11,43
+11,50
+11,58
+11,63
+11,73
 
-9,87
-9,92
-10,01
+9,79
+9,88
+9,93
+10,02
 10,07
-10,17
 
 19
 
@@ -10665,26 +10621,19 @@ Le barème H est applicable aux personnes célibataires, divorcées, séparées
 judiciairement ou de fait ou veuves, vivant en ménage commun avec des
 enfants ou des personnes nécessiteuses et qui assument l’essentiel de
 l’entretien de ces derniers.
-Revenu brut mensuel
+Revenu brut
+mensuel
 Fr.
 
 Revenu brut annuel
 Fr.
 
-1 enfant
-%
-
-2 enfants 3 enfants
+1 enfant 2 enfants 3 enfants 4 enfants 5 enfants 6 enfants
 %
 %
-
-4 enfants
 %
-
-5 enfants
 %
-
-6 enfants
+%
 %
 
 501
@@ -11268,22 +11217,19 @@ Fr.
 631.32
 
 Perception de l'impôt à la source – O
-Revenu brut mensuel
+Revenu brut
+mensuel
 Fr.
 
 Revenu brut annuel
 Fr.
 
-1 enfant
+1 enfant 2 enfants 3 enfants 4 enfants 5 enfants 6 enfants
 %
-
-4 enfants
 %
-
-5 enfants
 %
-
-6 enfants
+%
+%
 %
 
 2 501
@@ -11398,7 +11344,7 @@ Fr.
 0,45
 0,47
 0,49
-0,51
+0,50
 
 0,28
 0,28
@@ -11466,11 +11412,11 @@ Fr.
 38 400
 39 000
 
-0,53
+0,52
 0,57
-0,63
+0,61
 0,68
-0,75
+0,72
 
 0,26
 0,25
@@ -11538,7 +11484,7 @@ Fr.
 41 400
 42 000
 
-0,80
+0,79
 0,86
 0,92
 0,99
@@ -11548,7 +11494,7 @@ Fr.
 0,23
 0,23
 0,23
-0,24
+0,23
 
 0,24
 0,23
@@ -11613,11 +11559,11 @@ Fr.
 1,11
 1,17
 1,25
-1,33
-1,39
+1,30
+1,38
 
-0,26
-0,28
+0,25
+0,27
 0,29
 0,31
 0,33
@@ -11682,17 +11628,17 @@ Fr.
 47 400
 48 000
 
-1,47
-1,53
-1,61
-1,71
-1,79
+1,44
+1,52
+1,58
+1,70
+1,76
 
 0,34
 0,36
 0,38
 0,39
-0,42
+0,40
 
 0,21
 0,20
@@ -11755,16 +11701,16 @@ Fr.
 51 000
 
 1,89
-1,98
+1,95
 2,09
 2,17
 2,28
 
-0,46
-0,51
+0,45
+0,49
 0,54
-0,60
-0,64
+0,58
+0,63
 
 0,19
 0,19
@@ -11827,14 +11773,14 @@ Fr.
 54 000
 
 2,37
-2,52
-2,58
-2,72
-2,79
+2,48
+2,57
+2,69
+2,78
 
-0,69
-0,74
-0,80
+0,68
+0,73
+0,78
 0,84
 0,90
 
@@ -11842,7 +11788,7 @@ Fr.
 0,18
 0,18
 0,18
-0,18
+0,17
 
 0,18
 0,18
@@ -11898,22 +11844,22 @@ Fr.
 56 400
 57 000
 
-2,93
-3,00
-3,14
-3,21
-3,36
+2,90
+2,99
+3,11
+3,20
+3,32
 
 0,95
 1,01
-1,08
+1,06
 1,13
-1,20
+1,18
 
 0,19
-0,21
+0,20
 0,22
-0,24
+0,23
 0,25
 
 0,17
@@ -11970,22 +11916,22 @@ Fr.
 59 400
 60 000
 
-3,43
-3,58
-3,65
-3,80
+3,42
+3,54
+3,64
+3,76
 3,88
 
 1,25
-1,35
-1,41
-1,51
+1,30
+1,40
+1,45
 1,56
 
-0,27
+0,26
 0,28
 0,29
-0,31
+0,30
 0,32
 
 0,16
@@ -12008,29 +11954,22 @@ Fr.
 
 21
 
-2 enfants 3 enfants
-%
-%
-
 631.32
 
 Perception de l'impôt à la source – O
-Revenu brut mensuel
+Revenu brut
+mensuel
 Fr.
 
 Revenu brut annuel
 Fr.
 
-1 enfant
+1 enfant 2 enfants 3 enfants 4 enfants 5 enfants 6 enfants
 %
-
-4 enfants
 %
-
-5 enfants
 %
-
-6 enfants
+%
+%
 %
 
 5 001
@@ -12070,22 +12009,22 @@ Fr.
 63 000
 
 4,03
-4,19
-4,27
-4,40
-4,45
+4,10
+4,26
+4,33
+4,44
 
-1,67
-1,73
-1,84
-1,90
-2,01
+1,61
+1,72
+1,78
+1,89
+1,95
 
 0,35
-0,39
+0,38
 0,42
-0,46
-0,50
+0,45
+0,49
 
 0,16
 0,15
@@ -12141,23 +12080,23 @@ Fr.
 65 400
 66 000
 
-4,56
-4,61
-4,72
-4,77
-4,88
+4,49
+4,60
+4,65
+4,76
+4,81
 
-2,07
+2,06
 2,19
-2,28
-2,38
-2,46
+2,25
+2,37
+2,43
 
-0,54
+0,53
 0,58
-0,63
-0,67
-0,72
+0,61
+0,66
+0,70
 
 0,15
 0,15
@@ -12213,25 +12152,25 @@ Fr.
 68 400
 69 000
 
-4,93
-5,04
-5,10
-5,21
-5,26
+4,92
+4,97
+5,08
+5,14
+5,25
 
-2,56
-2,65
-2,75
-2,84
-2,94
+2,55
+2,62
+2,74
+2,81
+2,93
 
-0,76
-0,81
-0,87
+0,75
+0,79
+0,85
 0,91
-0,97
+0,95
 
-0,16
+0,15
 0,17
 0,18
 0,19
@@ -12285,25 +12224,25 @@ Fr.
 71 400
 72 000
 
-5,38
-5,45
-5,54
-5,61
-5,71
+5,30
+5,42
+5,53
+5,58
+5,69
 
-3,03
-3,14
-3,23
-3,34
-3,43
+3,00
+3,13
+3,20
+3,33
+3,40
 
 1,01
-1,07
+1,05
 1,14
-1,20
-1,28
+1,18
+1,27
 
-0,22
+0,21
 0,23
 0,24
 0,25
@@ -12357,29 +12296,29 @@ Fr.
 74 400
 75 000
 
-5,77
-5,87
-5,94
-6,03
-6,10
+5,74
+5,86
+5,91
+6,02
+6,07
 
-3,54
-3,65
-3,75
-3,80
-3,90
+3,53
+3,60
+3,72
+3,79
+3,88
 
-1,34
-1,42
-1,48
-1,56
-1,63
+1,32
+1,41
+1,46
+1,55
+1,61
 
-0,29
-0,32
-0,35
+0,28
+0,31
+0,34
 0,38
-0,42
+0,40
 
 0,13
 0,13
@@ -12429,28 +12368,28 @@ Fr.
 77 400
 78 000
 
-6,19
-6,26
-6,31
-6,38
-6,45
+6,18
+6,23
+6,30
+6,35
+6,43
 
-3,95
-4,05
-4,10
-4,20
-4,25
+3,94
+4,02
+4,09
+4,17
+4,24
 
-1,71
-1,78
-1,89
-1,94
+1,70
+1,76
+1,86
+1,91
 2,02
 
-0,45
-0,49
-0,52
-0,56
+0,44
+0,47
+0,51
+0,55
 0,59
 
 0,12
@@ -12501,31 +12440,37 @@ Fr.
 80 400
 81 000
 
-6,53
-6,59
-6,67
-6,73
+6,49
+6,58
+6,64
+6,72
+6,78
 
-4,35
-4,40
-4,50
-4,54
+4,32
+4,36
+4,46
+4,51
+4,61
 
-2,10
-2,19
-2,26
-2,35
+2,07
+2,18
+2,24
+2,34
+2,40
 
-0,64
+0,62
 0,67
-0,72
-0,76
+0,70
+0,74
+0,78
 
 0,13
 0,14
 0,15
 0,16
+0,17
 
+0,12
 0,12
 0,12
 0,12
@@ -12567,42 +12512,36 @@ Fr.
 83 400
 84 000
 
-6,81
-6,88
-6,97
-7,02
-7,11
-7,19
+6,83
+6,91
+7,00
+7,06
+7,16
 
-4,62
-4,69
-4,77
-4,84
-4,92
-4,99
+4,66
+4,76
+4,81
+4,91
+4,96
 
-2,43
-2,52
-2,60
-2,70
-2,78
-2,87
+2,51
+2,57
+2,66
+2,74
+2,84
 
-0,80
-0,84
-0,88
-0,95
-0,99
-1,07
+0,82
+0,87
+0,91
+0,98
+1,03
 
-0,17
 0,18
 0,19
 0,20
 0,21
 0,22
 
-0,12
 0,12
 0,11
 0,11
@@ -12645,35 +12584,35 @@ Fr.
 86 400
 87 000
 
-7,29
-7,35
-7,45
-7,53
-7,63
+7,24
+7,33
+7,40
+7,50
+7,58
 
-5,07
-5,14
-5,23
-5,29
-5,37
+5,06
+5,11
+5,15
+5,25
+5,30
 
-2,93
-3,05
-3,11
-3,20
-3,25
+2,92
+3,02
+3,10
+3,18
+3,24
 
-1,11
-1,19
+1,10
+1,15
 1,23
-1,31
-1,36
+1,27
+1,33
 
-0,24
-0,26
+0,23
+0,25
 0,28
-0,31
-0,34
+0,30
+0,33
 
 0,11
 0,11
@@ -12717,35 +12656,35 @@ Fr.
 89 400
 90 000
 
-7,70
-7,79
-7,88
-7,97
-8,03
+7,68
+7,73
+7,83
+7,89
+7,99
 
-5,42
-5,48
-5,53
-5,60
-5,65
+5,41
+5,46
+5,52
+5,57
+5,64
 
-3,34
-3,38
-3,47
-3,52
-3,61
+3,32
+3,37
+3,45
+3,49
+3,58
 
-1,44
-1,48
+1,39
+1,47
 1,53
-1,62
-1,67
+1,60
+1,66
 
-0,37
+0,36
 0,39
-0,43
-0,46
-0,50
+0,42
+0,45
+0,48
 
 0,11
 0,11
@@ -12755,29 +12694,22 @@ Fr.
 
 22
 
-2 enfants 3 enfants
-%
-%
-
 631.32
 
 Perception de l'impôt à la source – O
-Revenu brut mensuel
+Revenu brut
+mensuel
 Fr.
 
 Revenu brut annuel
 Fr.
 
-1 enfant
+1 enfant 2 enfants 3 enfants 4 enfants 5 enfants 6 enfants
 %
-
-4 enfants
 %
-
-5 enfants
 %
-
-6 enfants
+%
+%
 %
 
 7 501
@@ -12816,41 +12748,41 @@ Fr.
 92 400
 93 000
 
-8,09
-8,19
-8,26
-8,34
-8,40
+8,07
+8,17
+8,23
+8,31
+8,38
 
-5,71
-5,76
-5,83
-5,88
-5,94
+5,69
+5,75
+5,79
+5,84
+5,90
 
-3,65
-3,72
-3,78
-3,86
-3,92
+3,62
+3,71
+3,76
+3,85
+3,90
 
-1,76
+1,74
 1,81
-1,91
-1,96
-2,06
+1,88
+1,95
+2,03
 
-0,53
-0,56
-0,60
+0,51
+0,55
+0,58
 0,62
-0,67
+0,65
 
 0,11
 0,12
 0,13
+0,13
 0,14
-0,15
 
 7 751
 7 801
@@ -12888,35 +12820,35 @@ Fr.
 95 400
 96 000
 
-8,48
-8,54
-8,62
-8,68
-8,76
+8,46
+8,50
+8,58
+8,63
+8,71
 
-5,99
-6,03
-6,10
-6,15
-6,25
+5,95
+6,02
+6,07
+6,13
+6,22
 
-4,00
-4,06
-4,14
-4,20
-4,27
+3,99
+4,03
+4,13
+4,16
+4,21
 
-2,11
-2,21
-2,26
-2,34
-2,41
+2,08
+2,18
+2,23
+2,33
+2,39
 
 0,70
-0,74
-0,78
-0,84
-0,88
+0,73
+0,77
+0,83
+0,87
 
 0,15
 0,16
@@ -12960,40 +12892,40 @@ Fr.
 98 400
 99 000
 
-8,80
-8,87
-8,94
-9,02
-9,07
+8,78
+8,86
+8,91
+8,99
+9,05
 
-6,30
-6,40
-6,45
-6,56
-6,63
+6,29
+6,38
+6,41
+6,52
+6,59
 
-4,34
-4,41
-4,45
-4,55
-4,59
+4,30
+4,35
+4,44
+4,49
+4,58
 
-2,50
-2,57
-2,66
-2,73
-2,80
+2,49
+2,55
+2,65
+2,71
+2,78
 
-0,95
-0,98
-1,05
-1,09
-1,17
+0,93
+0,96
+1,03
+1,07
+1,15
 
-0,20
-0,22
-0,24
-0,26
+0,19
+0,21
+0,23
+0,25
 0,28
 
 8 251
@@ -13032,41 +12964,41 @@ Fr.
 101 400
 102 000
 
-9,15
-9,21
-9,26
-9,33
-9,38
+9,13
+9,17
+9,22
+9,29
+9,34
 
-6,75
-6,81
-6,91
-6,99
-7,09
+6,71
+6,77
+6,89
+6,96
+7,08
 
-4,69
-4,73
-4,80
-4,84
-4,90
+4,63
+4,72
+4,77
+4,81
+4,87
 
-2,86
-2,92
-2,98
-3,05
-3,08
+2,83
+2,90
+2,95
+3,02
+3,07
 
-1,20
-1,27
-1,32
-1,39
-1,44
+1,19
+1,26
+1,30
+1,38
+1,43
 
-0,31
-0,34
-0,37
-0,39
-0,42
+0,30
+0,32
+0,35
+0,38
+0,41
 
 8 501
 8 551
@@ -13104,41 +13036,41 @@ Fr.
 104 400
 105 000
 
+9,40
 9,45
-9,48
-9,53
-9,60
-9,65
+9,52
+9,57
+9,63
 
-7,17
-7,26
-7,33
-7,41
-7,48
+7,14
+7,24
+7,30
+7,37
+7,44
 
-4,95
-5,01
-5,06
-5,12
-5,16
+4,92
+4,98
+5,03
+5,09
+5,14
 
-3,16
-3,21
-3,29
-3,33
-3,41
+3,14
+3,20
+3,27
+3,32
+3,39
 
-1,51
-1,57
-1,64
-1,70
-1,77
+1,46
+1,55
+1,59
+1,68
+1,72
 
-0,45
+0,44
 0,47
-0,51
-0,54
-0,57
+0,50
+0,53
+0,56
 
 8 751
 8 801
@@ -13176,41 +13108,41 @@ Fr.
 107 400
 108 000
 
-9,72
-9,77
-9,84
-9,89
-9,96
+9,68
+9,75
+9,79
+9,85
+9,92
 
-7,57
-7,64
-7,72
-7,77
-7,87
+7,53
+7,59
+7,68
+7,75
+7,84
 
-5,21
-5,27
-5,32
-5,38
-5,43
+5,20
+5,25
+5,31
+5,36
+5,39
 
-3,46
-3,54
-3,59
-3,67
-3,71
+3,43
+3,51
+3,56
+3,64
+3,68
 
-1,84
-1,90
+1,81
+1,86
 1,95
-2,04
+2,00
 2,09
 
 0,60
-0,64
-0,67
-0,73
-0,76
+0,63
+0,66
+0,70
+0,75
 
 9 001
 9 051
@@ -13248,41 +13180,41 @@ Fr.
 110 400
 111 000
 
-10,01
-10,08
-10,13
-10,18
-10,24
+9,97
+10,04
+10,09
+10,16
+10,21
 
-7,92
-8,02
-8,07
-8,17
-8,22
+7,91
+7,99
+8,06
+8,13
+8,19
 
-5,49
-5,60
-5,64
-5,75
-5,81
+5,45
+5,56
+5,61
+5,72
+5,78
 
-3,80
-3,83
-3,91
-3,96
-4,04
+3,77
+3,81
+3,90
+3,94
+4,03
 
-2,19
-2,24
-2,33
-2,38
-2,47
+2,14
+2,21
+2,27
+2,36
+2,42
 
-0,82
-0,86
-0,92
-0,95
-0,99
+0,79
+0,84
+0,88
+0,94
+0,98
 
 9 251
 9 301
@@ -13320,41 +13252,41 @@ Fr.
 113 400
 114 000
 
-10,29
-10,36
-10,42
-10,48
-10,53
+10,28
+10,33
+10,37
+10,44
+10,49
 
-8,32
-8,38
-8,48
-8,53
-8,60
+8,29
+8,34
+8,44
+8,49
+8,56
 
-5,89
-5,96
-6,07
-6,11
-6,22
+5,88
+5,93
+6,04
+6,10
+6,19
 
-4,09
-4,17
-4,23
-4,27
-4,33
+4,06
+4,11
+4,20
+4,24
+4,30
 
-2,51
-2,58
-2,61
+2,49
+2,53
+2,60
 2,65
-2,73
+2,71
 
-1,05
+1,04
 1,09
-1,16
-1,20
-1,27
+1,14
+1,18
+1,25
 
 9 501
 9 551
@@ -13392,41 +13324,41 @@ Fr.
 116 400
 117 000
 
-10,60
-10,65
+10,55
+10,61
+10,67
 10,72
-10,77
-10,81
+10,79
 
-8,64
-8,70
-8,77
-8,82
-8,89
+8,61
+8,68
+8,73
+8,78
+8,85
 
-6,28
-6,38
-6,42
-6,51
-6,58
+6,25
+6,35
+6,39
+6,48
+6,54
 
-4,37
-4,43
-4,47
-4,51
-4,57
+4,34
+4,40
+4,45
+4,50
+4,55
 
-2,77
-2,84
-2,88
-2,96
-3,00
+2,76
+2,82
+2,86
+2,93
+2,97
 
-1,31
-1,38
-1,43
-1,50
-1,54
+1,29
+1,36
+1,40
+1,48
+1,52
 
 9 751
 9 801
@@ -13458,67 +13390,60 @@ Fr.
 119 400
 120 000
 
-10,87
-10,92
+10,84
+10,90
+10,94
 10,99
-11,04
-11,10
+11,06
 
-8,94
-9,01
-9,06
-9,13
-9,18
+8,90
+8,97
+9,02
+9,09
+9,14
 
-6,68
-6,72
-6,83
-6,88
-6,99
+6,65
+6,70
+6,81
+6,87
+6,95
 
-4,61
-4,67
-4,72
-4,78
-4,82
+4,58
+4,64
+4,69
+4,75
+4,79
 
-3,07
-3,11
-3,19
-3,23
-3,29
+3,05
+3,09
+3,16
+3,21
+3,28
 
-1,61
-1,66
-1,73
-1,79
-1,86
+1,60
+1,64
+1,71
+1,76
+1,83
 
 23
-
-2 enfants 3 enfants
-%
-%
 
 631.32
 
 Perception de l'impôt à la source – O
-Revenu brut mensuel
+Revenu brut
+mensuel
 Fr.
 
 Revenu brut annuel
 Fr.
 
-1 enfant
+1 enfant 2 enfants 3 enfants 4 enfants 5 enfants 6 enfants
 %
-
-4 enfants
 %
-
-5 enfants
 %
-
-6 enfants
+%
+%
 %
 
 10 001
@@ -13551,41 +13476,41 @@ Fr.
 122 400
 123 000
 
-11,15
-11,21
-11,27
-11,33
-11,38
+11,11
+11,17
+11,22
+11,29
+11,34
 
-9,25
-9,29
-9,35
-9,41
-9,47
+9,21
+9,26
+9,33
+9,38
+9,42
 
-7,05
-7,16
-7,21
-7,32
-7,39
+7,02
+7,12
+7,18
+7,29
+7,35
 
-4,88
-4,93
-5,05
-5,08
-5,13
+4,85
+4,90
+4,95
+5,06
+5,12
 
-3,34
-3,41
-3,46
-3,53
-3,58
+3,32
+3,38
+3,44
+3,50
+3,56
 
-1,92
-1,99
-2,05
-2,12
-2,19
+1,89
+1,96
+2,02
+2,10
+2,16
 
 10 251
 10 301
@@ -13617,41 +13542,41 @@ Fr.
 125 400
 126 000
 
-11,45
-11,49
-11,54
-11,61
-11,66
+11,40
+11,46
+11,52
+11,57
+11,62
 
-9,53
-9,58
-9,65
-9,70
-9,77
+9,49
+9,54
+9,61
+9,66
+9,72
 
-7,50
-7,56
-7,66
-7,71
-7,82
+7,46
+7,52
+7,63
+7,69
+7,80
 
-5,25
-5,30
-5,42
-5,46
-5,59
+5,23
+5,26
+5,39
+5,43
+5,55
 
-3,65
-3,70
-3,77
-3,83
-3,87
+3,62
+3,68
+3,75
+3,80
+3,84
 
-2,24
+2,22
 2,27
-2,34
-2,38
-2,44
+2,33
+2,36
+2,42
 
 10 501
 10 551
@@ -13683,41 +13608,41 @@ Fr.
 128 400
 129 000
 
-11,73
-11,78
-11,85
-11,90
-11,97
+11,68
+11,74
+11,80
+11,86
+11,93
 
-9,82
-9,88
-9,93
-10,00
-10,05
+9,78
+9,84
+9,89
+9,96
+10,01
 
-7,88
-7,94
-8,00
-8,06
-8,13
+7,85
+7,90
+7,97
+8,02
+8,09
 
-5,63
-5,75
-5,79
-5,89
-5,93
+5,60
+5,72
+5,76
+5,86
+5,90
 
-3,92
-3,96
-4,00
-4,05
-4,10
+3,90
+3,94
+3,99
+4,04
+4,09
 
-2,48
-2,55
-2,59
-2,66
-2,69
+2,46
+2,53
+2,57
+2,63
+2,67
 
 10 751
 10 801
@@ -13749,41 +13674,41 @@ Fr.
 131 400
 132 000
 
-12,02
+11,98
+12,04
 12,09
-12,14
+12,16
 12,20
-12,24
 
+10,07
 10,12
-10,17
-10,23
-10,28
-10,35
+10,19
+10,24
+10,31
 
-8,18
-8,25
-8,30
-8,36
-8,42
+8,14
+8,21
+8,26
+8,32
+8,38
 
-6,04
-6,08
-6,18
-6,22
-6,33
+6,01
+6,05
+6,16
+6,19
+6,30
 
-4,15
+4,13
 4,19
-4,25
-4,29
-4,35
+4,23
+4,26
+4,32
 
-2,76
-2,80
-2,87
-2,91
-2,98
+2,74
+2,78
+2,85
+2,89
+2,96
 
 11 001
 11 051
@@ -13815,41 +13740,41 @@ Fr.
 134 400
 135 000
 
+12,25
 12,29
-12,33
+12,34
 12,38
-12,42
-12,47
+12,43
 
-10,40
-10,48
-10,53
-10,60
-10,65
+10,37
+10,43
+10,49
+10,55
+10,61
 
-8,48
-8,54
-8,60
-8,65
-8,72
+8,44
+8,50
+8,56
+8,61
+8,68
 
-6,37
-6,48
-6,54
-6,66
-6,71
+6,34
+6,45
+6,50
+6,62
+6,68
 
-4,39
-4,45
-4,49
-4,54
-4,66
+4,36
+4,42
+4,46
+4,52
+4,64
 
-3,02
-3,09
-3,13
-3,21
-3,25
+3,00
+3,07
+3,11
+3,18
+3,22
 
 11 251
 11 301
@@ -13881,41 +13806,41 @@ Fr.
 137 400
 138 000
 
+12,47
 12,51
 12,55
-12,59
+12,60
 12,64
-12,68
 
-10,72
-10,77
-10,81
-10,88
-10,93
+10,67
+10,73
+10,79
+10,84
+10,89
 
-8,77
-8,83
-8,88
-8,95
-9,00
+8,73
+8,79
+8,85
+8,91
+8,96
 
-6,84
-6,89
-7,01
-7,07
-7,19
+6,80
+6,85
+6,98
+7,03
+7,16
 
-4,71
-4,83
-4,88
-5,01
-5,05
+4,68
+4,80
+4,86
+4,98
+5,02
 
-3,32
-3,36
-3,43
-3,47
-3,52
+3,30
+3,34
+3,41
+3,45
+3,50
 
 11 501
 11 551
@@ -13947,41 +13872,41 @@ Fr.
 140 400
 141 000
 
+12,69
 12,73
-12,77
+12,78
 12,82
-12,87
-12,92
+12,88
 
-11,00
-11,05
-11,12
-11,17
-11,23
+10,96
+11,01
+11,07
+11,13
+11,19
 
-9,07
-9,12
-9,18
-9,24
-9,30
+9,03
+9,08
+9,14
+9,20
+9,26
 
-7,25
-7,37
-7,42
-7,49
-7,54
+7,21
+7,33
+7,39
+7,45
+7,50
 
-5,17
-5,22
-5,33
-5,37
-5,48
+5,14
+5,20
+5,31
+5,34
+5,45
 
-3,56
-3,62
-3,66
-3,71
-3,75
+3,54
+3,59
+3,63
+3,68
+3,72
 
 11 751
 11 801
@@ -14013,41 +13938,41 @@ Fr.
 143 400
 144 000
 
-12,96
+12,92
+12,97
 13,01
-13,05
+13,06
 13,10
-13,14
 
-11,27
-11,32
-11,36
-11,41
-11,45
+11,23
+11,29
+11,33
+11,38
+11,42
 
-9,36
-9,43
-9,48
-9,55
-9,60
+9,32
+9,39
+9,44
+9,51
+9,56
 
-7,61
+7,57
+7,62
 7,66
-7,72
-7,77
-7,83
+7,73
+7,78
 
-5,53
-5,63
-5,67
-5,78
-5,83
+5,50
+5,61
+5,65
+5,76
+5,80
 
-3,80
-3,84
-3,89
-3,93
-3,98
+3,77
+3,81
+3,87
+3,91
+3,96
 
 12 001
 12 051
@@ -14079,41 +14004,41 @@ Fr.
 146 400
 147 000
 
+13,15
 13,19
-13,23
+13,24
 13,28
-13,32
-13,37
+13,33
 
+11,46
 11,50
-11,54
+11,55
 11,59
-11,63
-11,69
+11,65
 
-9,67
-9,72
-9,78
-9,84
-9,91
+9,63
+9,68
+9,75
+9,80
+9,87
 
+7,84
 7,89
 7,95
-8,00
-8,04
-8,11
+8,01
+8,07
 
-5,94
-5,98
-6,09
-6,14
-6,25
+5,91
+5,95
+6,06
+6,11
+6,22
 
-4,03
-4,08
-4,12
-4,17
-4,21
+4,00
+4,05
+4,09
+4,14
+4,19
 
 12 251
 12 301
@@ -14145,44 +14070,40 @@ Fr.
 149 400
 150 000
 
-13,41
+13,37
+13,42
 13,46
-13,50
-13,55
-13,59
+13,51
+13,54
 
-11,73
-11,78
-11,82
-11,87
-11,92
+11,69
+11,74
+11,79
+11,84
+11,88
 
-9,96
-10,02
-10,08
-10,14
-10,20
+9,92
+9,98
+10,04
+10,10
+10,15
 
-8,16
-8,23
-8,28
-8,35
-8,42
+8,12
+8,19
+8,24
+8,31
+8,36
 
-6,29
-6,40
-6,46
-6,58
-6,63
+6,26
+6,37
+6,42
+6,55
+6,60
 
-4,34
-4,38
-4,52
-4,56
-4,69
+4,32
+4,36
+4,41
+4,53
+4,66
 
 24
-
-2 enfants 3 enfants
-%
-%
