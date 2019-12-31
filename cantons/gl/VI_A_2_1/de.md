@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/2/1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/2/1/versions/2037/show_as_json"
+version: "2020-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/2/1/versions/2108/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7568"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden \*
 
 (Finanzausgleichsgesetz, FAG)
 
-Vom 02.05.2010 (Stand 01.01.2019)
+Vom 02.05.2010 (Stand 01.01.2020)
 
 Die Landsgemeinde,
 
@@ -141,6 +141,14 @@ erlässt:
 
 <sup>5</sup> Diese Regelung gilt bis und mit 2014.
 
+###### Art. 13a \* Übergangsbestimmung zur Änderung vom 5. Mai 2019
+
+<sup>1</sup> Der Kanton gewährt den ressourcenschwachen Gemeinden in Zusammenhang mit der kantonalen Umsetzung des Bundesgesetzes über die Steuerreform und die AHV-Finanzierung (STAF) in den Jahren 2020–2023 einen jährlichen Ausgleichsbeitrag von 1,2 Millionen Franken. Sind zwei Gemeinden ressourcenschwach, wird der Ausgleichsbeitrag im Verhältnis des Ressourcenausgleichs gemäss Artikel 6 auf die einzelnen Gemeinden verteilt.
+
+<sup>2</sup> In den Jahren 2020–2023 gilt die Begrenzung des Ressourcenausgleichs gemäss Artikel 3 Absatz 2 Satz 2 und Artikel 6 Absätze 1 und 3 nicht. Er reduziert die Differenz des Ressourcenpotenzials pro Einwohner einer Gemeinde zum kantonalen Durchschnitt in Abweichung zu Artikel 6 Absatz 1 um 40 Prozent.
+
+<sup>3</sup> Der Regierungsrat erstattet dem Landrat bis spätestens Dezember 2022 Bericht über die Auswirkungen der Umsetzung des Bundesgesetzes über die Steuerreform und die AHV-Finanzierung (STAF) im Kanton Glarus. Er beantragt allenfalls unbefristete Ausgleichsmassnahmen.
+
 ###### Art. 14 Anpassung des Verordnungsrechts
 
 <sup>1</sup> Der Landrat und der Regierungsrat nehmen die Anpassungen ihrer Erlasse an dieses Gesetz vor.
@@ -178,6 +186,7 @@ SBE XI/5 333
 | 06.05.2018 | 01.01.2019 | Art. 10a | eingefügt | SBE 2018 24 |
 | 06.05.2018 | 01.01.2019 | Art. 12 Abs. 1 | geändert | SBE 2018 24 |
 | 06.05.2018 | 01.01.2019 | Art. 12 Abs. 3 | eingefügt | SBE 2018 24 |
+| 05.05.2019 | 01.01.2020 | Art. 13a | eingefügt | SBE 2019 23 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -202,5 +211,6 @@ SBE XI/5 333
 | Art. 10a | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
 | Art. 12 Abs. 1 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Art. 12 Abs. 3 | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
+| Art. 13a | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 23 |
 
 [^1]: GS I A/1/1
