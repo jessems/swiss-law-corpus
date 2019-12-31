@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "711d"
 title: "Verordnung zum Schutz des Rotsees und seiner Ufer"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/711d/versions/2366/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/711d/versions/3531/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11518"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Schutz des Rotsees und seiner Ufer
 
-vom 30.04.2013 (Stand 01.01.2014)
+vom 30.04.2013 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>1</sup> Die Wasserzone umfasst die im Eigentum der Einwohnergemeinde Luzern stehenden Seegrundstücke Nr. 158 des Grundbuches Ebikon und Nr. 952 des Grundbuches Luzern-Stadt, rechtes Ufer.
 
-<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 30. Januar 1979[^2].
+<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 17. Juni 2019[^2]. \*
 
 <sup>3</sup> Es ist verboten,
 
@@ -202,12 +202,14 @@ G 2013 178
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 30.04.2013 | 01.06.2013 | Erstfassung | G 2013 178 |
+| § 4 Abs. 2 | 15.10.2019 | 01.01.2020 | geändert | G 2019-044 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 30.04.2013 | 01.06.2013 | Erlass | Erstfassung | G 2013 178 |
+| 15.10.2019 | 01.01.2020 | § 4 Abs. 2 | geändert | G 2019-044 |
 
 [^1]: SRL Nr. 709a
 [^2]: SRL Nr. 760
