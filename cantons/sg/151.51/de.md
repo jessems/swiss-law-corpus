@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.51"
 title: "Verordnung über die öffentliche Beurkundung und die Beglaubigung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/73477/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/238115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14537"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die öffentliche Beurkundung und die Beglaubigung
-vom 2. November 2005 (Stand 1. Januar 2006)
+vom 2. November 2005 (Stand 1. Januar 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -57,6 +57,9 @@ Beilagen, die Bestandteil einer Urkunde bilden, sind mit dieser zu verbinden ode
 deutlich als Beilage zu kennzeichnen.
 6
 
+Wenn das ausländische Recht es verlangt, sind die einzelnen Seiten einer Urkunde und die dazugehörigen Beilagen mit Band und Siegel zu verbinden.
+7
+
 1
 2
 
@@ -66,21 +69,18 @@ In Vollzug ab 1. Januar 2006.
 nGS 40–67
 
 151.51
-Wenn das ausländische Recht es verlangt, sind die einzelnen Seiten einer Urkunde und die dazugehörigen Beilagen mit Band und Siegel zu verbinden.
-7
-
 Art. 2
 
 Bezeichnung der Mitwirkenden
 
 Die neben der Urkundsperson an der Beurkundung mitwirkenden natürlichen
 Personen sind mit Namen, Vornamen, Geburtsdatum, Heimatort bzw. Staatsangehörigkeit, Wohnadresse und wenn nötig mit weiteren Angaben zu bezeichnen. Je
-nach dem Rechtsgeschäft müssen auch der Zivil- und der Güterstand genannt werden.
+nach dem Rechtsgeschäft müssen auch der Zivil- und der Güterstand genannt
+werden.
 1
 
-Bei Personengesellschaften und juristischen Personen sind die im Handelsregister
-eingetragene Firma, die Rechtsform, der Sitz sowie, mit den für Urkundsparteien
-vorgeschriebenen Angaben, die handelnden Personen und die Art ihrer Zeichnungsberechtigung aufzuführen.
+Bei Personengesellschaften und juristischen Personen sind die im Handelsregister eingetragene Firma, die Rechtsform, der Sitz sowie, mit den für Urkundsparteien vorgeschriebenen Angaben, die handelnden Personen und die Art ihrer
+Zeichnungsberechtigung aufzuführen.
 2
 
 Art. 3
@@ -102,8 +102,7 @@ In einer Urkunde darf nicht radiert werden. Gestrichene Stellen müssen lesbar
 bleiben.
 1
 
-Korrekturen sind in der Urkunde oder in einem beurkundeten Nachtrag vorzunehmen und deutlich zu kennzeichnen. Wenn möglich ist eine bereinigte Urkunde
-zu erstellen.
+Korrekturen sind in der Urkunde oder in einem beurkundeten Nachtrag vorzunehmen und deutlich zu kennzeichnen. Wenn möglich ist eine bereinigte Urkunde zu erstellen.
 2
 
 Inhaltsändernde Korrekturen dürfen nur während des Beurkundungsvorgangs
@@ -125,8 +124,9 @@ Stempel und Siegel
 
 Die Urkundsperson kann einen dem Staatssiegel nachgebildeten Stempel führen.
 Er besteht aus dem Staatswappen und einer Umschrift mit der Bezeichnung der
-Amtsstelle, der amtlichen Funktion oder bei der Rechtsanwältin oder beim Rechtsanwalt mit der Bezeichnung «Öffentlicher Notar». Stempel und Übersetzungen der
-Umschrift entsprechen den Vorgaben der Staatskanzlei. Prägestempel sind zulässig.
+Amtsstelle, der amtlichen Funktion oder bei der Rechtsanwältin oder beim
+Rechtsanwalt mit der Bezeichnung «Öffentlicher Notar». Stempel und Übersetzungen der Umschrift entsprechen den Vorgaben der Staatskanzlei. Prägestempel
+sind zulässig.
 1
 
 Wo eine Siegelung erforderlich ist, verwendet die Urkundsperson ein Klebe- oder
@@ -138,10 +138,8 @@ Art. 6
 Aufbewahrung durch die Rechtsanwältin oder den Rechtsanwalt
 
 Die Rechtsanwältin oder der Rechtsanwalt führt ein alphabetisches und ein chronologisches Register über die wesentlichen Daten der Beurkundung. Die Register
-sind in Papierform oder elektronisch zu führen. Von elektronischen Registern wird
-jährlich ein Ausdruck erstellt. Kanzleigemeinschaften können ein Gesamtregister
-führen. Bei diesen müssen die Urkunden der beurkundenden Rechtsanwältin oder
-dem beurkundenden Rechtsanwalt zugeordnet werden können.
+sind in Papierform oder elektronisch zu führen. Von elektronischen Registern
+wird jährlich ein Ausdruck erstellt. Kanzleigemeinschaften können ein Gesamtregister führen. Bei diesen müssen die Urkunden der beurkundenden Rechtsanwältin oder dem beurkundenden Rechtsanwalt zugeordnet werden können.
 1
 
 Die Rechtsanwältin oder der Rechtsanwalt trifft Vorkehren, dass die Urkunden
@@ -151,8 +149,8 @@ Urkunden und Register innert sechs Monaten dem Amtsnotariat, in dessen Kreis 3
 die Rechtsanwältin oder der Rechtsanwalt ihren bzw. seinen Wohn- oder Geschäftssitz hat, zur Aufbewahrung abzuliefern. Nötigenfalls verfügt die Anwaltskammer die Ablieferung.
 2
 
-Die Einsichtnahme in die beim Amtsnotariat aufbewahrten Urkunden und Register sowie das Erstellen von Kopien oder Auszügen davon bedürfen der Bewilligung
-des Amtsnotariates. Die Bewilligung wird erteilt, soweit ein schutzwürdiges Interesse nachgewiesen wird.
+Die Einsichtnahme in die beim Amtsnotariat aufbewahrten Urkunden und Register sowie das Erstellen von Kopien oder Auszügen davon bedürfen der Bewilligung des Amtsnotariates. Die Bewilligung wird erteilt, soweit ein schutzwürdiges
+Interesse nachgewiesen wird.
 3
 
 2. Besondere Verfahren
@@ -200,7 +198,8 @@ deren rechtliche Bedeutung von der Urkundsperson überblickt wird.
 1
 
 Ist das Beurkundungsinteresse oder die rechtliche Bedeutung der Beurkundung
-nicht offensichtlich, hat die Urkundsperson diese Belange zu prüfen und in der Urkunde anzugeben, ebenso die Personalien der Person, welche die Beurkundung
+nicht offensichtlich, hat die Urkundsperson diese Belange zu prüfen und in der
+Urkunde anzugeben, ebenso die Personalien der Person, welche die Beurkundung
 verlangt hat.
 2
 
@@ -271,7 +270,9 @@ Art. 12
 Generelle Ermächtigung
 
 Es kann eine generelle Beglaubigungsermächtigung ausgestellt werden, worin die
-unterzeichnenden Personen sich verpflichten, alle bei Vorweisung dieser Ermächtigung zur Beglaubigung gelangenden Unterschriften als echt anzuerkennen. Zudem übernehmen sie die Verantwortung für allfälligen Missbrauch, der durch Angestellte oder Dritte mit der Beglaubigungsermächtigung getrieben werden könnte.
+unterzeichnenden Personen sich verpflichten, alle bei Vorweisung dieser Ermächtigung zur Beglaubigung gelangenden Unterschriften als echt anzuerkennen. Zudem übernehmen sie die Verantwortung für allfälligen Missbrauch, der durch
+Angestellte oder Dritte mit der Beglaubigungsermächtigung getrieben werden
+könnte.
 1
 
 Die Ermächtigung ist auf einem bei der Staatskanzlei zu beziehenden Formular
@@ -295,8 +296,9 @@ Kopie
 Die Beglaubigung einer Kopie besteht in der Bescheinigung der Beglaubigungsperson, dass die Kopie ein ihr vorgelegtes Dokument vollständig und richtig wiedergibt.
 1
 
-Soweit aus der Kopie nicht ersichtlich, ist in der Bescheinigung anzugeben, ob das
-der Beglaubigungsperson vorgelegte Dokument ein Originaldokument, eine beglaubigte Kopie oder eine unbeglaubigte Kopie war.
+Soweit aus der Kopie nicht ersichtlich, ist in der Bescheinigung anzugeben, ob
+das der Beglaubigungsperson vorgelegte Dokument ein Originaldokument, eine
+beglaubigte Kopie oder eine unbeglaubigte Kopie war.
 2
 
 Art. 14
@@ -320,13 +322,13 @@ Teile des Dokuments, das der Beglaubigungsperson vorgelegt wurde, wörtlich und
 vollständig wiedergeben und darf zu keiner Irreführung Anlass geben. Die Auslassungen sind kenntlich zu machen.
 1
 
+6
+
+151.51
 Im Übrigen werden die Bestimmungen über die Beglaubigung einer Kopie und
 einer Abschrift sachgemäss angewendet.
 2
 
-6
-
-151.51
 Art. 16
 
 Übersetzung
@@ -357,9 +359,9 @@ ist. Es kann ein Stempel mit dem Beglaubigungsvermerk verwendet werden. Bei
 der Beglaubigung von Unterschriften und Handzeichen ist auch die genaue Bezeichnung der unterzeichnenden Person und ihrer Vertreterin oder ihres Vertreters festzuhalten.
 1
 
-Beglaubigungen sind auf dem Dokument vorzunehmen, auf das sie sich beziehen.
-Ist dies nicht möglich oder bezieht sich die Beglaubigung auf mehrere Seiten, ist
-die Beglaubigung wie eine Urkunde mit dem Dokument oder mit den anderen Seiten zu verbinden.
+Beglaubigungen sind auf dem Dokument vorzunehmen, auf das sie sich beziehen. Ist dies nicht möglich oder bezieht sich die Beglaubigung auf mehrere Seiten,
+ist die Beglaubigung wie eine Urkunde mit dem Dokument oder mit den anderen
+Seiten zu verbinden.
 2
 
 Die Urkundspersonen versehen die Beglaubigung mit ihrem Stempel, die übrigen
@@ -369,6 +371,28 @@ Staatskanzlei vorgegebenen Stempel mit der Umschrift «Öffentliche Beglaubigung
 
 Die Bestimmungen über die Siegelung von Urkunden werden sachgemäss angewendet.
 4
+
+7
+
+151.51
+Art. 18a*
+
+Elektronische Beglaubigung
+
+Für elektronische Beglaubigungen nach Art. 35ter Abs. 2 des Einführungsgesetzes
+zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911/22. Juni 19424 verwenden
+Urkundspersonen eine qualifizierte elektronische Signatur, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im
+Sinn des Bundesgesetzes über die elektronische Signatur vom 18. März 2016 5
+beruht.
+1
+
+Art. 18b*
+
+Eintrag von Urkundspersonen in das Schweizerische Register
+der Urkundspersonen
+
+Das Amt für Handelsregister und Notariate erteilt Urkundspersonen die für ihren Eintrag in das Schweizerische Register der Urkundspersonen erforderliche Ermächtigung.
+1
 
 III. Schlussbestimmungen
 Art. 19
@@ -381,23 +405,20 @@ Die Rechtsanwältin oder der Rechtsanwalt erstellt über die Urkunden, die bei i
 bzw. bei ihm im Zeitpunkt des Inkrafttretens dieses Erlasses vorhanden sind, innert zwei Jahren die Register nach Art. 6 Abs. 1 dieses Erlasses.
 1
 
-7
-
-151.51
 Art. 20
 
-4
+6
 
 Art. 21
 
-5
+7
 
 Art. 22
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung über die Beglaubigung privater Unterschriften vom 15. Januar
-19386 wird aufgehoben.
+19388 wird aufgehoben.
 1
 
 Art. 23
@@ -406,6 +427,8 @@ Art. 23
 4
 5
 6
+7
+8
 
 8
 
@@ -413,6 +436,8 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. Januar 2006 angewendet.
 
+sGS 911.1.
+SR 943.03.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 13–84
@@ -422,29 +447,53 @@ nGS 13–84
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 18a
+Art. 18b
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 40–67
+2019-097
+2019-097
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 02.11.2005
+03.12.2019
+03.12.2019
+
+Vollzugsbeginn
 01.01.2006
+01.01.2020
+01.01.2020
+
+Änderungstyp
+Grunderlass
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+40–67
+2019-097
+2019-097
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 02.11.2005
+03.12.2019
+03.12.2019
+
+Vollzugsbeginn
 01.01.2006
+01.01.2020
+01.01.2020
 
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-40–67
+Art. 18a
+Art. 18b
 
 9
