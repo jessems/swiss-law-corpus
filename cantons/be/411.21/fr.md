@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/118641/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/118642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Arrêté du Grand Conseil
 concernant la circonscription des paroisses réformées évangéliques du
 canton de Berne
-du 06.06.2012 (état au 01.01.2019)
+du 06.06.2012 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 108 de la Constitution cantonale 1) et l’article 8 de la loi du 6 mai
@@ -385,7 +385,7 @@ Eriswil
 
 Huttwil
 
-Court, Sorvilier
+Huttwil *
 
 Herzogenbuchsee
 
@@ -402,8 +402,8 @@ Lotzwil, Obersteckholz, Rütschelen
 
 Madiswil
 
-Madiswil (sans les secteurs de Leimiswil et de
-Kleindietwil)
+Madiswil (sans les localités de Leimiswil et de
+Kleindietwil) *
 
 Melchnau
 
@@ -412,11 +412,13 @@ Reisiswil
 
 Niederbipp
 
-Niederbipp, Walliswil bei Niederbipp
+Niederbipp (sans la localité de Wolfisberg),
+Walliswil bei Niederbipp *
 
 Oberbipp
 
-Attiswil, Farnern, Oberbipp, Rumisberg, Wiedlisbach, Wolfisberg
+Attiswil, Farnern, Oberbipp, Rumisberg, Wiedlisbach, localité de Wolfisberg de la commune
+municipale de Niederbipp *
 
 Roggwil
 
@@ -424,8 +426,8 @@ Roggwil (BE)
 
 Rohrbach
 
-Auswil, Secteurs de Kleindietwil et de Leimiswil
-de la commune municipale de Madiswil, Rohrbach, Rohrbachgraben
+Auswil, localités de Kleindietwil et de Leimiswil
+de la commune municipale de Madiswil, Rohrbach, Rohrbachgraben *
 
 Seeberg
 
@@ -448,10 +450,6 @@ Wangen an der Aare
 Walliswil bei Wangen, Wangen an der Aare,
 Wangenried
 
-Wynau
-
-Wynau
-
 7
 
 411.21
@@ -459,6 +457,10 @@ Wynau
 Paroisses
 
 Communes municipales / communes mixtes
+
+Wynau
+
+Wynau
 
 Wyssachen
 
@@ -532,10 +534,6 @@ Lützelflüh
 
 Lützelflüh (sans le territoire de Lauterbach)
 
-Oberburg
-
-Oberburg et l'enclave de Lauterbach de la commune municipale de Lützelflüh, sans Hinterbiembach, mais avec Brüschhüsli
-
 411.21
 
 8
@@ -543,6 +541,10 @@ Oberburg et l'enclave de Lauterbach de la commune municipale de Lützelflüh, sa
 Paroisses
 
 Communes municipales / communes mixtes
+
+Oberburg
+
+Oberburg et l'enclave de Lauterbach de la commune municipale de Lützelflüh, sans Hinterbiembach, mais avec Brüschhüsli
 
 Röthenbach im Emmental
 
@@ -599,11 +601,6 @@ Utzenstorf
 
 Utzenstorf Wiler bei Utzenstorf Zielebach
 
-Wasen i. E.
-
-Sumiswald (sans le territoire de la paroisse de
-Sumiswald défini ci-dessus)
-
 9
 
 411.21
@@ -611,6 +608,11 @@ Sumiswald défini ci-dessus)
 Paroisses
 
 Communes municipales / communes mixtes
+
+Wasen i. E.
+
+Sumiswald (sans le territoire de la paroisse de
+Sumiswald défini ci-dessus)
 
 Wynigen
 
@@ -629,7 +631,7 @@ dans les limites suivantes: partant du lac de Wohlen au sud de l'embouchure du B
 Bremgarten, la Eymattstrasse et la Neue Murtenstrasse jusqu'à l'angle
 nord-est des bains du Weyermannshaus, longe ces derniers vers le sud
 jusqu'à la ligne du chemin de fer Berne–Neuchâtel, la longe jusqu'à la lisière est de la forêt d'Unterholz, suit cette dernière en direction nord jusqu'à la cote 519 (carte nationale 1:25 000), puis le Gäbelbach en direction
-ouest jusqu'à la Grabenmatt au sud de la borne no 10 de la limite communale de Frauenkappelen; enfin, elle longe les limites des communes politiques de Frauenkappelen et de Wohlen jusqu'à l'embouchure du Burggrabenbach.
+ouest jusqu'à la Grabenmatt au sud de la borne no 10 de la limite commu nale de Frauenkappelen; enfin, elle longe les limites des communes politiques de Frauenkappelen et de Wohlen jusqu'à l'embouchure du Burggrabenbach.
 
 411.21
 b
@@ -828,13 +830,10 @@ Belp, Toffen
 
 Bernisch Messen
 
-Localités d'Etzelkofen et de Mülchi de la commune municipale de Fraubrunnen, Localité de
+Localités d'Etzelkofen et de Mülchi de la commune municipale de Fraubrunnen, localité de
 Ruppoldsried de la commune municipale de
-Rapperswil (BE), Localité de Scheunen de la
-commune municipale de Jegenstorf (sans
-Oberscheunen) (font aussi partie de la paroisse
-de Bernisch Messen la commune soleuroise de
-Messen et la localité de Gächliwil de la commune soleuroise de Lüterswil-Gächliwil) *
+Rapperswil (BE) (font aussi partie de la paroisse de Bernisch Messen la commune soleuroise de Messen et la localité de Gächliwil de la
+commune soleuroise de Lüterswil-Gächliwil) *
 
 Biglen
 
@@ -869,20 +868,11 @@ Guggisberg
 
 Jegenstorf-Urtenen
 
-Iffwil, Jegenstorf, Mattstetten, de la localité de
-Scheunen de la commune municipale de Jegenstorf, seulement le hameau de Oberscheunen, Urtenen-Schönbühl, Zuzwil (BE) *
+Iffwil, Jegenstorf, Mattstetten, UrtenenSchönbühl, Zuzwil (BE) *
 
 Ittigen
 
 Ittigen
-
-17
-
-411.21
-
-Paroisses
-
-Communes municipales / communes mixtes
 
 Kehrsatz
 
@@ -891,6 +881,14 @@ Kehrsatz
 Kirchdorf
 
 Jaberg, Kirchdorf (BE), Uttigen *
+
+17
+
+411.21
+
+Paroisses
+
+Communes municipales / communes mixtes
 
 Kirchlindach
 
@@ -906,7 +904,7 @@ Häutligen, Konolfingen, Niederhünigen
 
 Laupen
 
-Kriechenwil Laupen
+Kriechenwil, Laupen *
 
 Limpach
 
@@ -969,14 +967,6 @@ Rüschegg
 
 Rüschegg
 
-411.21
-
-18
-
-Paroisses
-
-Communes municipales / communes mixtes
-
 Schlosswil
 
 Oberhünigen, localité de Schlosswil de la commune municipale de Grosshöchstetten *
@@ -985,6 +975,14 @@ Schwarzenburg
 
 Schwarzenburg
 
+411.21
+
+18
+
+Paroisses
+
+Communes municipales / communes mixtes
+
 Stettlen
 
 Stettlen
@@ -992,8 +990,7 @@ Stettlen
 Thurnen
 
 Burgistein (arrondissement administratif de
-Thoune), Kaufdorf, Kirchenthurnen, Lohnstorf,
-Mühlethurnen, Rümligen
+Thoune), Kaufdorf, Rümligen, Thurnen *
 
 Vechigen
 
@@ -1032,9 +1029,8 @@ Communes municipales / communes mixtes
 
 Amsoldingen
 
-Amsoldingen, Localité de Höfen de la commune
-de Stocken-Höfen, Localité de Längenbühl de
-la commune de Forst-Längenbühl, Zwieselberg *
+Amsoldingen, localité de Höfen de la commune
+municipale de Stocken-Höfen, localité de Längenbühl de la commune municipale de ForstLängenbühl, Zwieselberg *
 
 Blumenstein
 
@@ -1045,20 +1041,12 @@ Buchen
 Homberg, Horrenbach-Buchen (sans Inner-Horrenbach, à l'est du Hutgraben, qui fait partie de
 la paroisse de Schwarzenegg); la paroisse de
 Buchen comprend en outre le hameau de
-Reust de la commune de Sigriswil., Teuffenthal
-(BE)
+Reust de la commune municipale de Sigriswil,
+Teuffenthal (BE) *
 
 Buchholterberg
 
 Buchholterberg, Wachseldorn
-
-19
-
-411.21
-
-Paroisses
-
-Communes municipales / communes mixtes
 
 Gurzelen-Seftigen
 
@@ -1067,6 +1055,14 @@ Gurzelen, Seftigen
 Heimberg
 
 Heimberg
+
+19
+
+411.21
+
+Paroisses
+
+Communes municipales / communes mixtes
 
 Hilterfingen
 
@@ -1081,7 +1077,7 @@ la commune de Stocken-Höfen, Reutigen *
 Schwarzenegg
 
 Eriz, Oberlangenegg, Unterlangenegg, InnerHorrenbach, à l'est du Hutgraben (qui fait partie
-de la commune de Horrenbach- Buchen)
+de la commune de Horrenbach-Buchen) *
 
 Sigriswil
 
@@ -1089,7 +1085,7 @@ Sigriswil (sans le hameau de Reust qui est rattaché à la paroisse de Buchen)
 
 Steffisburg
 
-Fahrni, Steffisburg
+Fahrni, Steffisburg (sans la localité de Schwendibach) *
 
 Thierachern
 
@@ -1097,8 +1093,8 @@ Thierachern, Uebeschi, Uetendorf
 
 1b
 
-Ville de Thoune et commune de Schwendibach: paroisse générale de
-Thoune, englobant les paroisses suivantes:
+Ville de Thoune et localité de Schwendibach de la commune municipale de
+Steffisburg: paroisse générale de Thoune, englobant les paroisses suivantes: *
 a
 
 b
@@ -1120,19 +1116,19 @@ Kirchgemeinde Lerchenfeld: Cette paroisse comprend le quartier de Lerchenfeld, s
 l'Aar, aux paroisses de Thun-Stadt et de Strättligen, ainsi qu'aux communes de Thierachern et d'Uetendorf.
 
 411.21
-d
+d*
+
+e
 
 20
 
 Kirchgemeinde Goldiwil-Schwendibach: Cette paroisse comprend Goldiwil
-ob dem Wald (Grüsisbergwald) et le territoire de la commune de Schwendibach, attenant à la paroisse de Thun-Stadt, ainsi qu'aux communes de
-Steffisburg, de Homberg et de Heiligenschwendi.
+ob dem Wald (Grüsisbergwald) et le territoire de la localité de Schwendibach de la commune municipale de Steffisburg, attenant à la paroisse de
+Thun-Stadt, ainsi qu'aux communes municipales de Steffisburg, de Homberg et de Heiligenschwendi.
 Paroisse française de Thoune: Cette paroisse englobe les arrondissements administratifs de Frutigen et du Bas-Simmental, d'Interlaken-Oberhasli, du Haut-Simmental et de Gessenay, de Thoune ainsi que les paroisses de l'arrondissement administratif de l'Emmental d'Affoltern i. E.,
 d'Eggiwil, de Langnau i. E., de Lauperswil, de Lützelflüh, de Röthenbach
 im Emmental, de Rüderswil, de Rüegsau, de Schangnau, de Signau, de
 Sumiswald, de Trachselwald, de Trub, de Trubschachen et de Wasen i. E.
-
-e
 
 1c
 
@@ -1196,10 +1192,6 @@ Aeschi-Krattigen
 
 Aeschi bei Spiez, Krattigen
 
-Därstetten
-
-Därstetten
-
 21
 
 411.21
@@ -1207,6 +1199,10 @@ Därstetten
 Paroisses
 
 Communes municipales / communes mixtes
+
+Därstetten
+
+Därstetten
 
 Diemtigen
 
@@ -1285,10 +1281,6 @@ Innertkirchen
 
 Innertkirchen (sans la localité de Gadmen) *
 
-Lauterbrunnen
-
-Lauterbrunnen
-
 411.21
 
 22
@@ -1296,6 +1288,10 @@ Lauterbrunnen
 Paroisses
 
 Communes municipales / communes mixtes
+
+Lauterbrunnen
+
+Lauterbrunnen
 
 Leissigen-Därligen
 
@@ -1913,6 +1909,18 @@ Entrée en vigueur
 
 01.01.2019
 
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
 Elément
 
 Modification
@@ -1930,6 +1938,12 @@ Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
 Art. A1-4 al. 2, Tableau, "Münchenwiler-Clavaleyres,
 Bernisch
 Murten" / "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Huttwil" /
+"Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau,
+"Madiswil" /
+"Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Niederbipp" / "Communes municipales / communes mixtes"
 
 abrogé
 
@@ -1951,9 +1965,161 @@ modifié
 
 18-100
 
+modifié
+
+19-067
+
+modifié
+
+19-067
+
+modifié
+
+19-067
+
 411.21
+Décision
 
 30
+
+06.11.2019
+
+Entrée en vigueur
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-3 al. 1, Tableau, "Oberbipp"
+/ "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Rohrbach"
+/ "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Laupen" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Thurnen" /
+"Communes municipales / communes mixtes"
+Art. A1-5 al. 1a,
+Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 1a,
+Tableau, "Buchen" / "Communes municipales / communes mixtes"
+
+modifié
+
+19-067
+
+modifié
+
+19-067
+
+modifié
+
+19-067
+
+modifié
+
+19-067
+
+modifié
+
+19-067
+
+modifié
+
+19-067
+
+modifié
+
+19-067
+
+modifié
+
+19-067
+
+31
+Décision
+
+411.21
+
+06.11.2019
+
+Entrée en vigueur
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-5 al. 1a,
+Tableau, "Schwarzenegg" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 1a,
+Tableau, "Steffisburg" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 1b
+Art. A1-5 al. 1b, d
+
+modifié
+
+19-067
+
+modifié
+
+19-067
+
+modifié
+modifié
+
+19-067
+19-067
+
+411.21
+
+32
 
 Tableau des modifications par disposition
 Elément
@@ -2051,7 +2217,7 @@ modifié
 
 14-110
 
-31
+33
 
 411.21
 
@@ -2147,7 +2313,7 @@ modifié
 
 411.21
 
-32
+34
 
 Elément
 
@@ -2170,10 +2336,10 @@ bei Büren" /
 Art. A1-2 al. 2, Tableau, "Rapperswil (BE)"
 Art. A1-2 al. 2, Tableau, "Rapperswil (BE)" / "Communes municipales / communes mixtes"
 Art. A1-2 al. 2, Tableau, "Rapperswil (BE)" / "Communes municipales / communes mixtes"
-Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
-Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
-Art. A1-3 al. 1, Tableau, "Seeberg" /
+Art. A1-3 al. 1, Tableau, "Huttwil" /
 "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
 
 modifié
 
@@ -2211,6 +2377,14 @@ modifié
 
 15-88
 
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
 28.10.2015
 
 01.01.2016
@@ -2227,15 +2401,7 @@ modifié
 
 16-081
 
-28.10.2015
-
-01.01.2016
-
-modifié
-
-15-88
-
-33
+35
 
 411.21
 
@@ -2247,11 +2413,21 @@ Modification
 
 Référence ROB
 
-16.11.2016
+06.11.2019
 
 Entrée en vigueur
-01.01.2017
+01.01.2020
 
+Art. A1-3 al. 1, Tableau,
+"Madiswil" /
+"Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Niederbipp" / "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Oberbipp"
+/ "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Rohrbach"
+/ "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Seeberg" /
+"Communes municipales / communes mixtes"
 Art. A1-3 al. 1, Tableau, "Seeberg" /
 "Communes municipales / communes mixtes"
 Art. A1-3 al. 2, Tableau, "Kirchberg"
@@ -2260,14 +2436,46 @@ Art. A1-4 al. 1
 Art. A1-4 al. 2, Tableau, "Bernisch
 und freiburgisch
 Kerzers" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Bernisch
-Messen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Bernisch
-Messen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Bernisch
-Messen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Bernisch
-Messen" / "Communes municipales / communes mixtes"
+
+modifié
+
+19-067
+
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+16.11.2016
+
+01.01.2017
 
 modifié
 
@@ -2293,9 +2501,36 @@ modifié
 13-100
 18-100
 
+411.21
+
+36
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 06.11.2013
 
+Entrée en vigueur
 01.01.2014
+
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Grafenried" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Grosshöchstetten" /
+"Communes municipales / communes mixtes"
 
 modifié
 
@@ -2325,41 +2560,17 @@ modifié
 
 17-062
 
-411.21
+06.11.2019
 
-34
+01.01.2020
 
-Elément
+modifié
 
-Décision
-
-Modification
-
-Référence ROB
+19-067
 
 11.03.2013
 
-Entrée en vigueur
 01.06.2013
-
-Art. A1-4 al. 2, Tableau, "Grafenried" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Grosshöchstetten" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau,
-"Kirchdorf" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau,
-"Kirchdorf" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau,
-"Kirchdorf" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Limpach" /
-"Communes municipales / communes mixtes"
 
 modifié
 
@@ -2373,9 +2584,42 @@ modifié
 
 17-062
 
+37
+
+411.21
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 13.11.2013
 
+Entrée en vigueur
 01.01.2014
+
+Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau,
+"Kirchdorf" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau,
+"Kirchdorf" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau,
+"Kirchdorf" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Laupen" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Limpach" /
+"Communes municipales / communes mixtes"
 
 modifié
 
@@ -2388,6 +2632,14 @@ modifié
 modifié
 
 18-100
+
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
 
 06.11.2013
 
@@ -2413,6 +2665,14 @@ modifié
 
 17-062
 
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
 06.11.2013
 
 01.01.2014
@@ -2421,9 +2681,9 @@ modifié
 
 13-97
 
-35
-
 411.21
+
+38
 
 Elément
 
@@ -2449,8 +2709,8 @@ Art. A1-4 al. 2, Tableau, "Schlosswil" / "Communes
 municipales /
 communes
 mixtes"
-Art. A1-5 al. 1a,
-Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Thurnen" /
+"Communes municipales / communes mixtes"
 Art. A1-5 al. 1a,
 Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
 
@@ -2490,6 +2750,14 @@ modifié
 
 17-062
 
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
 06.11.2013
 
 01.01.2014
@@ -2498,17 +2766,9 @@ modifié
 
 13-97
 
-16.11.2016
-
-01.01.2017
-
-modifié
-
-16-081
+39
 
 411.21
-
-36
 
 Elément
 
@@ -2518,33 +2778,87 @@ Modification
 
 Référence ROB
 
-06.11.2013
+16.11.2016
 
 Entrée en vigueur
-01.01.2014
+01.01.2017
 
 Art. A1-5 al. 1a,
+Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 1a,
+Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 1a,
+Tableau, "Buchen" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 1a,
 Tableau, "Reutigen" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 1a,
+Tableau, "Schwarzenegg" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 1a,
+Tableau, "Steffisburg" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 1b
+Art. A1-5 al. 1b, d
 Art. A1-5 al. 1c,
 Tableau, "Wattenwil-Forst" / "Communes municipales / communes mixtes"
 Art. A1-5 al. 2, Tableau, "..."
-Art. A1-5 al. 2, Tableau, "SaanenGsteig"
-Art. A1-5 al. 2, Tableau, "SaanenGsteig" / "Communes municipales / communes mixtes"
-Art. A1-5 al. 4, Tableau,
-"Gadmen" /
-"Communes municipales / communes mixtes"
-Art. A1-5 al. 4, Tableau, "Innertkirchen" / "Communes municipales / communes mixtes"
+
+modifié
+
+16-081
+
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
+06.11.2013
+
+01.01.2014
 
 modifié
 
 13-97
 
-16.11.2016
+06.11.2019
 
-01.01.2017
+01.01.2020
 
 modifié
 
+19-067
+
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
+06.11.2019
+06.11.2019
+16.11.2016
+
+01.01.2020
+01.01.2020
+01.01.2017
+
+modifié
+modifié
+modifié
+
+19-067
+19-067
 16-081
 
 22.11.2017
@@ -2555,9 +2869,29 @@ abrogé
 
 17-062
 
+411.21
+
+40
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 22.11.2017
 
+Entrée en vigueur
 01.01.2018
+
+Art. A1-5 al. 2, Tableau, "SaanenGsteig"
+Art. A1-5 al. 2, Tableau, "SaanenGsteig" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 4, Tableau,
+"Gadmen" /
+"Communes municipales / communes mixtes"
+Art. A1-5 al. 4, Tableau, "Innertkirchen" / "Communes municipales / communes mixtes"
 
 renommé
 
