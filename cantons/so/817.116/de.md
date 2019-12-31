@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "817.116"
 title: "Verordnung über die Spitalliste"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/81239/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/81240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16445"
 format: "pdf"
 ---
 
 817.116
 Verordnung über die Spitalliste (SpiVO)
-Vom 27. September 2011 (Stand 1. September 2019)
+Vom 27. September 2011 (Stand 1. Januar 2020)
 
 Der Regierungsrat von Solothurn
 gestützt auf Artikel 79 Absatz 2 der Kantonsverfassung (KV) vom 6. Juni
@@ -138,7 +138,7 @@ an die Stiftung OdA Gesundheit und Soziales im Kanton Solothurn (SOdAS)
 delegiert.
 2
 Das Reglement der SOdAS über die Ausbildungsverpflichtung für nichtuniversitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung
-vom 24. August 2017 für verbindlich erklärt.
+vom 5. September 2019 für verbindlich erklärt.*
 § 9ter*
 
 Mitwirkungspflicht und Datenbearbeitung bei der Aus- und Weiterbildung
@@ -233,20 +233,16 @@ e)
 die Beteiligung an der Aus- und Weiterbildung;
 f)
 die Standards für die Rechnungslegung und Rechnungskontrolle.
+RRB Nr. 2011/2087 vom 27. September 2011.
+Inkrafttreten am 1. Januar 2012.
+Die Einspruchsfrist ist am 2. Dezember 2011 unbenutzt abgelaufen.
+Publiziert im Amtsblatt vom 9. Dezember 2011.
 
 1)
 
 4
 
 BGS 126.3.
-
-817.116
-RRB Nr. 2011/2087 vom 27. September 2011.
-Inkrafttreten am 1. Januar 2012.
-Die Einspruchsfrist ist am 2. Dezember 2011 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 9. Dezember 2011.
-
-5
 
 817.116
 * Änderungstabelle - Nach Beschluss
@@ -314,6 +310,7 @@ Element
 30.04.2019
 30.04.2019
 30.04.2019
+30.04.2019
 
 01.08.2016
 01.08.2016
@@ -326,6 +323,7 @@ Element
 01.01.2018
 01.01.2018
 01.01.2018
+01.09.2019
 01.09.2019
 01.09.2019
 01.09.2019
@@ -402,8 +400,7 @@ Ingress
 § 12 Abs. 1, a)
 § 12 Abs. 1, b)
 § 12 Abs. 1, c)
-
-6
+§ 12 Abs. 2
 
 Änderung
 Sachüberschrift
@@ -451,6 +448,7 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -504,29 +502,34 @@ GS 2019, 8
 GS 2019, 8
 GS 2019, 8
 GS 2019, 8
+GS 2019, 8
+
+5
 
 817.116
 Beschluss
 30.04.2019
 30.04.2019
 30.04.2019
-30.04.2019
+24.09.2019
+
+6
 
 Inkrafttreten
 01.09.2019
 01.09.2019
 01.09.2019
-01.09.2019
+01.01.2020
 
 Element
-§ 12 Abs. 2
 § 12bis
 § 13 Abs. 1
 § 13 Abs. 2
+§ 9bis Abs. 2
 
 Änderung
-geändert
 eingefügt
+geändert
 geändert
 geändert
 
@@ -534,9 +537,7 @@ GS Fundstelle
 GS 2019, 8
 GS 2019, 8
 GS 2019, 8
-GS 2019, 8
-
-7
+GS 2019, 36
 
 817.116
 * Änderungstabelle - Nach Artikel
@@ -618,6 +619,7 @@ Inkrafttreten
 § 9 Abs. 2
 § 9 Abs. 4
 § 9bis
+§ 9bis Abs. 2
 § 9ter
 § 9ter Abs. 1
 § 9ter Abs. 3, a)
@@ -648,6 +650,7 @@ Inkrafttreten
 19.09.2017
 19.09.2017
 19.09.2017
+24.09.2019
 19.09.2017
 30.04.2019
 30.04.2019
@@ -678,6 +681,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2020
 01.01.2018
 01.09.2019
 01.09.2019
@@ -692,8 +696,6 @@ Inkrafttreten
 01.09.2019
 01.09.2019
 01.09.2019
-
-8
 
 Änderung
 geändert
@@ -731,6 +733,7 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -780,6 +783,7 @@ GS 2017, 43
 GS 2017, 43
 GS 2017, 43
 GS 2017, 43
+GS 2019, 36
 GS 2017, 43
 GS 2019, 8
 GS 2019, 8
@@ -795,12 +799,16 @@ GS 2019, 8
 GS 2019, 8
 GS 2019, 8
 
+7
+
 817.116
 Element
 § 12 Abs. 2
 § 12bis
 § 13 Abs. 1
 § 13 Abs. 2
+
+8
 
 Beschluss
 30.04.2019
@@ -825,5 +833,3 @@ GS 2019, 8
 GS 2019, 8
 GS 2019, 8
 GS 2019, 8
-
-9
