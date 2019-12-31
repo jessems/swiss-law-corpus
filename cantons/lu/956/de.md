@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "956"
 title: "Gewerbepolizeiverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/57214/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/57215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10827"
 format: "pdf"
 ---
@@ -12,10 +12,11 @@ format: "pdf"
 Nr. 956
 Gewerbepolizeiverordnung
 (GPV)
-vom 4. April 1995 (Stand 1. Januar 2014)
+vom 4. April 1995 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 9a, 10 Absatz 3, 15 Absatz 2, 17 Absatz 2, 20a Absatz 3 und 22 Absatz 2 des Gewerbepolizeigesetzes vom 23. Januar 1995 1,
+gestützt auf die §§ 9a, 10 Absatz 3, 15 Absatz 2, 17 Absatz 2, 20a Absatz 3, 22 Absatz 2
+und 29e Absatz 2 des Gewerbepolizeigesetzes vom 23. Januar 1995 1,
 auf Antrag des Polizei- und Umweltschutzdepartementes, *
 beschliesst:
 
@@ -347,59 +348,169 @@ Rückerstattung
 Erlischt eine Bewilligung während einer Steuerperiode, wird die Steuer für die restlichen vollen Monate gutgeschrieben oder auf Gesuch zurückerstattet.
 1
 
+7a Sexgewerbe *
+§ 18a *
+
+Bewilligungsbehörde
+Die Luzerner Polizei ist zuständig für die Erteilung von Bewilligungen für das Anbieten von Sexarbeit und das Zurverfügungstellen von Räumlichkeiten für Sexarbeit.
+1
+
 Nr. 956
 
 7
 
+§ 18b *
+
+Gesuchsbeilagen
+Die gesuchstellende Person hat dem Gesuch um Bewilligung für das Anbieten von
+Sexarbeit oder für das Zurverfügungstellen von Räumlichkeiten für Sexarbeit beizulegen:
+a.
+die Bescheinigung ihrer Handlungsfähigkeit,
+b.
+eine Kopie ihres Passes oder ihrer Identitätskarte,
+c
+den Beleg über ihre Aufenthaltsberechtigung mit Berechtigung zur Erwerbstätigkeit,
+d.
+einen Strafregisterauszug.
+2
+Auf Verlangen der Luzerner Polizei hat sie zudem allfällige Strafurteile sowie Dokumentationen über die räumlichen Verhältnisse des Betriebs vorzulegen.
+1
+
+§ 18c *
+
+Räumliche Vorschriften
+Der Zugang zu Sexbetrieben aus bewilligten Gastgewerbebetrieben im Sinn von § 5
+Absatz 1 des Gesetzes über das Gastgewerbe, den Handel mit alkoholischen Getränken
+und die Fasnacht vom 15. September 19979 ist gestattet.
+1
+
+2
+
+Sexbetriebe ab einer Grösse von 5 zur selben Zeit anwesenden Sexarbeiterinnen oder
+-arbeitern müssen über Rückzugsmöglichkeiten, namentlich Aufenthaltsräume oder Küchen mit Sitzgelegenheiten, sowie über Überwachungskameras bei den Eingängen verfügen.
+3
+
+Sexbetriebe ab einer Grösse von 10 zur selben Zeit anwesenden Sexarbeiterinnen oder
+-arbeitern müssen zusätzlich einen behindertengerechten Zugang haben und über ein
+rollstuhlgängiges Klosett sowie über Notrufknöpfe in den Zimmern verfügen.
+4
+
+Sexbetriebe ab einer Grösse von 20 zur selben Zeit anwesenden Personen müssen zusätzlich über Notausgänge verfügen.
+
+§ 18d *
+
+Vorbehalt für bestehende Betriebe
+Für bewilligungspflichtige bestehende Betriebe sind die räumlichen Vorschriften anwendbar, soweit deren Befolgung technisch möglich, finanziell zumutbar und zweckmässig ist.
+1
+
+§ 18e *
+
+Betriebliche Mindeststandards
+Die Sexarbeiterinnen und -arbeiter dürfen maximal zu einer Abgabe von 40 Prozent
+des Entgelts für die angebotenen sexuellen Dienstleistungen verpflichtet werden. Mit der
+Abgabe sind allfällige von den Sexarbeiterinnen und -arbeitern zu bezahlende Eintrittsgebühren und Gebühren für die Benützung der Räume sowie für weitere Dienstleistungen der Bewilligungsinhaberinnen und -inhaber, wie Administration, Werbung oder Wäsche, ebenfalls abgegolten.
+1
+
+9
+
+SRL Nr. 980
+
+8
+
+Nr. 956
+
+2
+
+Die Bewilligungsinhaberinnen und -inhaber haben zu gewährleisten, dass die Sexarbeiterinnen und -arbeiter ihre Kundinnen und Kunden sowie die Art der sexuellen Dienstleistungen frei wählen können.
+
+§ 18f *
+
+Durchführung der Kontrolle
+
+Zuständig für die Kontrollen nach § 29g des Gewerbepolizeigesetzes 10 ist die Luzerner
+Polizei. Sie kann das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums des Kantons Luzern beiziehen.
+1
+
+§ 18g *
+
+Gebühren
+Die Gebühren für die Erteilung, die Verweigerung und den Entzug der Bewilligung betragen:
+a.
+für Betriebe mit maximal 4 zur selben Zeit anwesenden Sexarbeiterinnen oder
+-arbeitern
+Fr. 200.– bis 999.–
+b.
+für Betriebe mit 5 bis 9 zur selben Zeit anwesenden Sexarbeiterinnen oder -arbeitern
+Fr. 1000.– bis 1999.–
+c.
+für Betriebe mit 10 und mehr zur selben Zeit anwesenden Sexarbeiterinnen oder
+-arbeitern
+Fr. 2000.– bis 4000.–
+2
+Im Übrigen richten sich die Gebühren nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 198211.
+1
+
 8 Schlussbestimmungen
 § 19
 
-Änderung von Erlassen9
+Änderung von Erlassen12
 
 § 20
 
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung über Automaten und Spiellokale vom 16. Oktober 197810,
+Verordnung über Automaten und Spiellokale vom 16. Oktober 197813,
 b.
-Verordnung über die Patenttaxen der Handelspolizei vom 18. Dezember 1978 11,
+Verordnung über die Patenttaxen der Handelspolizei vom 18. Dezember 1978 14,
 c.
 Vollziehungsverordnung über die Ausverkäufe und Sonderverkäufe vom 28. Juni
-197112,
-d.
-Vollziehungsverordnung zu den Gesetzen über die gewerbsmässige Vermittlung
-im Grundstückverkehr sowie über den gewerbsmässigen Handel mit Gülten und
-Schuldbriefen vom 6. August 195613.
+197115,
 1
-
-§ 21
-1
-
-9
 
 10
 11
 12
+
 13
+14
+15
 
-Inkrafttreten
-Die Verordnung tritt am 1. Mai 1995 in Kraft. Sie ist zu veröffentlichen.
-
+SRL Nr. 955
+SRL Nr. 681
 Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
 betreffend Fremdänderungen aus dem Erlass entfernt.
 G 1978 118 (SRL Nr. 990)
 G 1978 207 (SRL Nr. 959)
 V XVIII 158 (SRL Nr. 956)
+
+Nr. 956
+d.
+
+Vollziehungsverordnung zu den Gesetzen über die gewerbsmässige Vermittlung
+im Grundstückverkehr sowie über den gewerbsmässigen Handel mit Gülten und
+Schuldbriefen vom 6. August 195616.
+
+§ 21
+1
+
+16
+
+Inkrafttreten
+Die Verordnung tritt am 1. Mai 1995 in Kraft. Sie ist zu veröffentlichen.
+
 V XV 278 (SRL Nr. 967)
 
-8
+9
+
+10
 
 Nr. 956
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
 Ingress
 Titel 1
 §1
@@ -418,10 +529,19 @@ Titel 6
 § 11a
 § 12
 § 14
+Titel 7a
+§ 18a
+§ 18b
+§ 18c
+§ 18d
+§ 18e
+§ 18f
+§ 18g
 
 Beschlussdatum
 04.04.1995
 22.02.2005
+19.11.2019
 22.02.2005
 22.02.2005
 08.04.2003
@@ -439,10 +559,19 @@ Beschlussdatum
 22.02.2005
 22.02.2005
 22.02.2005
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
 
 Inkrafttreten
 01.05.1995
 01.04.2005
+01.01.2020
 01.04.2005
 01.04.2005
 01.01.2003
@@ -460,10 +589,19 @@ Inkrafttreten
 01.04.2005
 01.04.2005
 01.04.2005
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -481,10 +619,19 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 1995 94
 G 2005 38
+G 2019-054
 G 2005 38
 G 2005 38
 G 2003 78
@@ -502,10 +649,18 @@ G 2005 38
 G 2005 38
 G 2005 38
 G 2005 38
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
 
 Nr. 956
 
-9
+11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -528,6 +683,15 @@ Beschlussdatum
 27.11.2012
 30.04.2013
 30.04.2013
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
+19.11.2019
 
 Inkrafttreten
 01.05.1995
@@ -549,6 +713,15 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -570,6 +743,15 @@ Titel 6
 § 3b Abs. 1
 Titel 3
 § 2b
+Ingress
+Titel 7a
+§ 18a
+§ 18b
+§ 18c
+§ 18d
+§ 18e
+§ 18f
+§ 18g
 
 Änderung
 Erstfassung
@@ -589,6 +771,15 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -612,3 +803,12 @@ G 2012 328
 G 2012 328
 G 2013 185
 G 2013 185
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
+G 2019-054
