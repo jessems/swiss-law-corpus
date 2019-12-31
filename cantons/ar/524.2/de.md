@@ -3,157 +3,90 @@ jurisdiction: "AR"
 number: "524.2"
 title: "Verordnung über den Vollzug der Bundesgesetzgebung über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7607/de"
+version: "2020-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/524.2/versions/1290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2087"
-format: "pdf"
+format: "lexwork"
 ---
 
 524.2
 
-Verordnung
-über den Vollzug der Bundesgesetzgebung
-über Waffen, Waffenzubehör und Munition
-vom 5. Januar 1999 (Stand 1. Januar 2016)
+Verordnung<br>über den Vollzug der Bundesgesetzgebung über Waffen, Waffenzubehör und Munition
+
+vom 05.01.1999 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 38 des Bundesgesetzes vom 20. Juni 1997 über Waffen,
-Waffenzubehör und Munition1) und Art. 87 Abs. 3 der Verfassung des
-Kantons Appenzell A.Rh.2),
+
+gestützt auf Art. 38 des Bundesgesetzes vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition[^1] und Art. 87 Abs. 3 der Verfassung des Kantons Appenzell A.Rh.[^2],
+
 beschliesst:
-Art. 1
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Waffengesetzes, der Verordnung über Waffen, Waffenzubehör und Munition[^3], des Reglementes über die Prüfung für die Waffenhandelsbewilligung[^4], der Verordnung über die Mindestanforderungen für Geschäftsräume von Waffenhandlungen[^5] sowie des Reglementes über die Prüfung für die Waffentragbewilligung[^6].
 
-Diese Verordnung regelt den Vollzug des Waffengesetzes, der Verordnung
-über Waffen, Waffenzubehör und Munition3), des Reglementes über die Prüfung für die Waffenhandelsbewilligung4), der Verordnung über die Mindestanforderungen für Geschäftsräume von Waffenhandlungen5) sowie des Reglementes über die Prüfung für die Waffentragbewilligung6).
-Art. 2
+###### Art. 2 Zuständigkeit
 
-Zuständigkeit
+<sup>1</sup> Das Polizeikommando vollzieht die Bundesgesetzgebung über Waffen, Waffenzubehör und Munition, soweit in dieser Verordnung keine andere Stelle als zuständig bezeichnet wird.
 
-1
+<sup>2</sup> Bewilligungsgesuche können beim Polizeikommando und bei allen Polizeiposten eingereicht werden. Die Einreichungsstelle prüft das Gesuch auf seine Vollständigkeit.
 
-Das Polizeikommando vollzieht die Bundesgesetzgebung über Waffen,
-Waffenzubehör und Munition, soweit in dieser Verordnung keine andere
-Stelle als zuständig bezeichnet wird.
-2
+###### Art. 2a \* Meldungen
 
-Bewilligungsgesuche können beim Polizeikommando und bei allen Polizeiposten eingereicht werden. Die Einreichungsstelle prüft das Gesuch auf seine Vollständigkeit.
+<sup>1</sup> Inhaberinnen und Inhaber von Waffenhandelsbewilligungen übermitteln dem Polizeikommando die Meldungen nach Art. 21 Abs. 1<sup>bis</sup> und Abs. 1<sup>ter</sup> des Waffengesetzes sowie Kopien von Verträgen, Waffenerwerbsscheinen und Ausnahmebewilligungen in elektronischer Form.
 
-1)
+<sup>2</sup> Das Polizeikommando führt ein elektronisches Informationssystem über den Erwerb und den Besitz von Feuerwaffen gemäss Art. 32a Abs. 2 des Waffengesetzes. Es registriert die im Kanton erteilten Bewilligungen im Bereich des Waffenrechts.
 
-Waffengesetz (WG; SR 514.54)
-KV (bGS 111.1)
-3)
-Waffenverordnung (WV; SR 514.541)
-4)
-SR 514.544.1
-5)
-SR 514.544.2
-6)
-SR 514.546.1
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 2b \* Sammlertätigkeit
+
+<sup>1</sup> Als Sammlerin und Sammler im Sinne des Bundesrechts gilt, wer
+
+- a) seit mindestens fünf Jahren Feuerwaffen besitzt,
+- b) im Besitz von mindestens zehn Feuerwaffen ist und
+- c) sich für historische, kulturelle, wissenschaftliche, technische, bildungsbezogene oder das Kulturerbe betreffende Zwecke mit der Sammlung und Bewahrung von Feuerwaffen befasst.
+
+###### Art. 3 Verwaltungsrechtspflege
+
+<sup>1</sup> Gegen Verfügungen des Polizeikommandos kann innert 20 Tagen Rekurs beim Departement Inneres und Sicherheit erhoben werden. Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über das Verwaltungsverfahren[^7]. \*
+
+<sup>2</sup> Gegen Verfügungen des Departements Inneres und Sicherheit kann innert 30 Tagen Beschwerde beim Obergericht eingereicht werden[^8]. \*
+
+###### Art. 4 Aufhebung geltenden Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 24. April 1979[^9] zum Konkordat vom 27. März 1969 über den Handel mit Waffen und Munition aufgehoben.
+
+###### Art. 5 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+
 Lf. Nr. / Abl. 703
-2)
 
-1
+# Änderungstabelle - Nach Beschluss
 
-524.2
-Art. 3
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 05.01.1999 | 01.01.1999 | Erlass | Erstfassung | 703 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 10.12.2019 | 01.01.2020 | Art. 2a | eingefügt | 1389 / 2019, S. 1657 |
+| 10.12.2019 | 01.01.2020 | Art. 2b | eingefügt | 1389 / 2019, S. 1657 |
 
-Ausserrhodische Gesetzessammlung
+# Änderungstabelle - Nach Artikel
 
-Verwaltungsrechtspflege
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 05.01.1999 | 01.01.1999 | Erstfassung | 703 |
+| Art. 2a | 10.12.2019 | 01.01.2020 | eingefügt | 1389 / 2019, S. 1657 |
+| Art. 2b | 10.12.2019 | 01.01.2020 | eingefügt | 1389 / 2019, S. 1657 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
-1
-
-Gegen Verfügungen des Polizeikommandos kann innert 20 Tagen Rekurs
-beim Departement Inneres und Sicherheit erhoben werden. Das Verfahren
-richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem
-Gesetz über das Verwaltungsverfahren1). *
-2
-
-Gegen Verfügungen des Departements Inneres und Sicherheit kann innert
-30 Tagen Beschwerde beim Obergericht eingereicht werden2). *
-Art. 4
-
-Aufhebung geltenden Rechts
-
-1
-
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 24. April
-19793) zum Konkordat vom 27. März 1969 über den Handel mit Waffen und
-Munition aufgehoben.
-Art. 5
-1
-
-1)
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-
-bGS 143.5 (heute Gesetz über die Verwaltungsrechtspflege; VRPG; bGS 143.1)
-bGS 143.6 (heute Gesetz über die Verwaltungsrechtspflege; VRPG; bGS 143.1)
-3)
-bGS 524.11 (aGS V/770) mit Änderungen vom 12. Mai 1987 (lf. Nr. 253), 4. April
-1989 (lf. Nr. 304) und 25. Februar 1997 (lf. Nr. 632)
-2)
-
-2
-
-Ausserrhodische Gesetzessammlung
-
-524.2
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-11.05.2015
-11.05.2015
-
-Inkrafttreten
-01.01.2016
-01.01.2016
-
-Element
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-
-Änderung
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-
-3
-
-524.2
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-
-4
-
-Beschluss
-11.05.2015
-11.05.2015
-
-Inkrafttreten
-01.01.2016
-01.01.2016
-
-Änderung
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1287 / 2015, S. 588
-1287 / 2015, S. 588
+[^1]: Waffengesetz (WG; SR 514.54)
+[^2]: KV (bGS 111.1)
+[^3]: Waffenverordnung (WV; SR 514.541)
+[^4]: SR 514.544.1
+[^5]: SR 514.544.2
+[^6]: SR 514.546.1
+[^7]: bGS 143.5 (heute Gesetz über die Verwaltungsrechtspflege; VRPG; bGS 143.1)
+[^8]: bGS 143.6 (heute Gesetz über die Verwaltungsrechtspflege; VRPG; bGS 143.1)
+[^9]: bGS 524.11 (aGS V/770) mit Änderungen vom 12. Mai 1987 (lf. Nr. 253), 4. April 1989 (lf. Nr. 304) und 25. Februar 1997 (lf. Nr. 632)
