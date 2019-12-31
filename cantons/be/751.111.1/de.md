@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.111.1"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/106982/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/106986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20286"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 751.111.1
 
 Wasserbauverordnung * (WBV)
-vom 15.11.1989 (Stand 01.01.2015)
+vom 15.11.1989 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 58 des Gesetzes vom 14. Februar 1989 über Gewässerunterhalt und Wasserbau (Wasserbaugesetz, WBG1)), *
@@ -28,7 +28,7 @@ Art. 1 *
 Art. 2
 Anwendung
 1
-Bei Gewässern, die durch das Wasserbaugesetz2), den Gewässerrichtplan
+Bei Gewässern, die durch das Wasserbaugesetz 2), den Gewässerrichtplan
 oder durch Beschluss des Regierungsrates für den Unterhalt, den Wasserbau
 und die Aufsicht einer andern als der Bau-, Verkehrs- und Energiedirektion unterstellt sind, wenden diese Direktionen das Wasserbaugesetz und diese Verordnung sinngemäss an, soweit die andern Gesetze (Art. 4 Abs. 1 WBG 3))
 nichts anderes vorsehen. *
@@ -252,8 +252,8 @@ Erlass des Gewässerrichtplans
 1
 Bei der Erarbeitung der Grundlagen und Konzepte und des Entwurfs zum
 Gewässerrichtplan arbeitet das Tiefbauamt mit allen am Wasserbau interessierten Stellen, wie dem Amt für Gemeinden und Raumordnung, dem Amt für
-Landwirtschaft und Natur, dem Amt für Wald sowie dem Amt für Wasser und
-Abfall zusammen, falls diese betroffen sind. *
+Landwirtschaft und Natur, dem Amt für Wald und Naturgefahren sowie dem
+Amt für Wasser und Abfall zusammen, falls diese betroffen sind. *
 2
 
 Es zieht die betroffenen Gemeinden und Regionen und weitere interessierte
@@ -394,7 +394,7 @@ BSG 751.11
 3.3 Anforderungen an die Projekt- und Ausführungsgenauigkeit
 Art. 20
 1
-Im detaillierten Projekt (Art. 26 Abs. 1 WBG2)) ist die örtliche Lage einer
+Im detaillierten Projekt (Art. 26 Abs. 1 WBG 2)) ist die örtliche Lage einer
 Wasserbaumassnahme an einem Fliessgewässer so genau wie möglich anzugeben. Die ohne Änderung der Bewilligung oder des Wasserbauplans zulässigen Abweichungen bei der Ausführung betragen
 a
 
@@ -404,7 +404,7 @@ b
 innerhalb des Siedlungsbereiches: in der Längsrichtung ±5 Meter, quer
 zum Gewässer ±1 Meter.
 2
-Im generellen Projekt (Art. 26 Abs. 2 WBG3)) genügt die Angabe des Bereichs,
+Im generellen Projekt (Art. 26 Abs. 2 WBG 3)) genügt die Angabe des Bereichs,
 in welchem die Massnahme vorgesehen ist.
 3
 
@@ -518,7 +518,7 @@ Das Tiefbauamt legt das Projekt zusammen mit dem Mitwirkungsbericht in jeder Gem
 öffentlich auf und publiziert die Auflage mit dem Hinweis auf das Recht zur Einsprache.
 2
 
-Für das Recht zur Einsprache und für die Form der Einsprache gelten die Absätze 2 und 3 des Artikels 24 des Wasserbaugesetzes 1).
+Für das Recht zur Einsprache und für die Form der Einsprache gelten die Absätze 2 und 3 des Artikels 24 des Wasserbaugesetzes1).
 3
 
 Der Regierungsstatthalter führt die Einigungsverhandlung in Gegenwart einer
@@ -582,7 +582,7 @@ Eine Kostenübernahme für Gewässerunterhalt und Wasserbau am gegenüberliegend
 Strassenanlage dies erfordert.
 3
 
-Der Kanton übernimmt in der Regel die Hälfte der Kosten der zur Sohlensta bilisierung erforderlichen Querbauten. Ein höherer Anteil ist möglich, wenn das
+Der Kanton übernimmt in der Regel die Hälfte der Kosten der zur Sohlenstabilisierung erforderlichen Querbauten. Ein höherer Anteil ist möglich, wenn das
 Schutzinteresse der Kantonsstrasse dies erfordert. *
 4
 
@@ -645,7 +645,7 @@ sind;
 b
 Wasserbauwerke, die ohne Plangenehmigung, Wasserbaubewilligung
 oder besondere Bewilligung angefangen oder erstellt worden sind; Artikel
-20 Absatz 3 und Artikel 33 des Wasserbaugesetzes 1) bleiben vorbehalten;
+20 Absatz 3 und Artikel 33 des Wasserbaugesetzes1) bleiben vorbehalten;
 c
 Gewässerunterhaltsmassnahmen, die in wesentlicher Abweichung von
 der Unterhaltsanzeige oder ohne besondere Bewilligung ausgeführt worden sind.
@@ -751,7 +751,8 @@ Art. 34
 Nutzungsbeschränkung
 1
 Soweit bereits durch die Nutzungsbeschränkung gemäss Artikel 6 Absatz 2
-nachweislich eine Vermögenseinbusse entsteht, wird dafür eine einmalige angemessene Entschädigung ausgerichtet.
+nachweislich eine Vermögenseinbusse entsteht, wird dafür eine einmalige
+angemessene Entschädigung ausgerichtet.
 2
 
 1)
@@ -2161,6 +2162,7 @@ Beschluss
 29.10.2014
 29.10.2014
 29.10.2014
+23.10.2019
 
 28
 Inkrafttreten
@@ -2172,6 +2174,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2020
 
 Element
 Art. 38
@@ -2182,6 +2185,7 @@ Art. 40
 Art. 41
 Anhang 1
 Anhang 5
+Art. 9 Abs. 1
 
 Änderung
 Titel geändert
@@ -2192,6 +2196,7 @@ Titel geändert
 aufgehoben
 aufgehoben
 Inhalt geändert
+geändert
 
 BAG-Fundstelle
 14-105
@@ -2202,6 +2207,7 @@ BAG-Fundstelle
 14-105
 14-105
 14-105
+19-069
 
 29
 
@@ -2435,6 +2441,7 @@ Art. 9 Abs. 1
 Art. 9 Abs. 1
 Art. 9 Abs. 1
 Art. 9 Abs. 1
+Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 11 Abs. 1
 Art. 11 Abs. 1
@@ -2474,7 +2481,6 @@ Art. 27 Abs. 1
 Titel 3.6
 Art. 28 Abs. 1
 Art. 28 Abs. 1
-Art. 28 Abs. 1
 
 30
 Beschluss
@@ -2483,6 +2489,7 @@ Beschluss
 22.10.2003
 26.10.2005
 29.10.2008
+23.10.2019
 22.08.2001
 24.03.1993
 29.10.2008
@@ -2522,7 +2529,6 @@ Beschluss
 22.08.2001
 24.03.1993
 29.10.2008
-29.10.2014
 
 Inkrafttreten
 01.01.1993
@@ -2530,6 +2536,7 @@ Inkrafttreten
 01.01.2004
 01.01.2006
 01.01.2009
+01.01.2020
 01.01.2002
 01.01.1993
 01.01.2009
@@ -2569,9 +2576,9 @@ Inkrafttreten
 01.01.2002
 01.01.1993
 01.01.2009
-01.01.2015
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -2616,7 +2623,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
 1993 d 254 | f 268
@@ -2624,6 +2630,7 @@ BAG-Fundstelle
 03-97
 05-129
 08-125
+19-069
 01-60
 1993 d 254 | f 268
 08-122
@@ -2663,10 +2670,10 @@ BAG-Fundstelle
 01-60
 1993 d 254 | f 268
 08-122
-14-105
 
 31
 Element
+Art. 28 Abs. 1
 Art. 28 Abs. 2
 Art. 28 Abs. 2
 Art. 28 Abs. 2
@@ -2711,10 +2718,10 @@ Art. 33a Abs. 1
 Art. 33a Abs. 1, a
 Art. 33a Abs. 1, b
 Art. 33a Abs. 1, c
-Art. 33a Abs. 1, d
 
 751.111.1
 Beschluss
+29.10.2014
 24.03.1993
 18.10.1995
 26.10.2005
@@ -2759,9 +2766,9 @@ Beschluss
 29.10.2014
 29.10.2014
 29.10.2014
-29.10.2014
 
 Inkrafttreten
+01.01.2015
 01.01.1993
 01.01.1996
 01.01.2006
@@ -2806,7 +2813,6 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
 
 Änderung
 geändert
@@ -2816,6 +2822,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -2850,12 +2857,12 @@ geändert
 aufgehoben
 eingefügt
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+14-105
 1993 d 254 | f 268
 95-95 | 95-75
 05-129
@@ -2900,10 +2907,10 @@ BAG-Fundstelle
 14-105
 14-105
 14-105
-14-105
 
 751.111.1
 Element
+Art. 33a Abs. 1, d
 Art. 33a Abs. 1, e
 Art. 33a Abs. 2
 Art. 33a Abs. 3
@@ -2948,10 +2955,10 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
-Anhang 2
 
 32
 Beschluss
+29.10.2014
 29.10.2014
 29.10.2014
 29.10.2014
@@ -2996,9 +3003,9 @@ Beschluss
 24.06.2009
 29.10.2014
 18.10.1995
-22.08.2001
 
 Inkrafttreten
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -3043,10 +3050,10 @@ Inkrafttreten
 01.09.2009
 01.01.2015
 01.01.1996
-01.01.2002
 
 Änderung
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -3090,9 +3097,9 @@ Inhalt geändert
 Inhalt geändert
 aufgehoben
 Inhalt geändert
-aufgehoben
 
 BAG-Fundstelle
+14-105
 14-105
 14-105
 14-105
@@ -3137,10 +3144,10 @@ BAG-Fundstelle
 09-71
 14-105
 95-95 | 95-75
-01-60
 
 33
 Element
+Anhang 2
 Anhang 3
 Anhang 4
 Anhang 4
@@ -3153,6 +3160,7 @@ Anhang 5
 751.111.1
 Beschluss
 22.08.2001
+22.08.2001
 14.11.1990
 15.12.1993
 22.02.1995
@@ -3162,6 +3170,7 @@ Beschluss
 29.10.2014
 
 Inkrafttreten
+01.01.2002
 01.01.2002
 22.12.1990
 14.11.1990
@@ -3173,6 +3182,7 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+aufgehoben
 eingefügt
 Inhalt geändert
 aufgehoben
@@ -3182,6 +3192,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+01-60
 01-60
 1990 d 475 | f 491
 1993 d 809 | f 847
