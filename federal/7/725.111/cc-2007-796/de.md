@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Nationalstrassenverordnung vom 7. November 2007 (NSV)"
 short: "NSV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20180101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Nationalstrassenverordnung
 725.111
 
 (NSV)
-vom 7. November 2007 (Stand am 1. Januar 2018)
+vom 7. November 2007 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 7 Absatz 2, 7a Absatz 3, 21 Absatz 3, 41 Absatz 2, 49a
@@ -1750,7 +1750,7 @@ G
 
 Nationalstrassenverordnung
 
-Anhang 2
+Anhang 240
 (Art. 47)
 
 Gebietseinheiten
@@ -1764,85 +1764,91 @@ I
 
 BE
 
+N8: Kantonsgrenze BE/OW
+N1: Kantonsgrenze BE/SO
+N1: Kantonsgrenze BE/FR
+N12: Kantonsgrenze BE/FR
+N5: Anschluss Lengnau
+N6: Verladestation Lötschbergtunnel in Kandersteg
+N16: Anschluss Court
+
 II
 
 VD, FR, GE
 
+N5: Jonction Yverdon-Ouest
+N1: Kantonsgrenze BE/FR
+N12: Kantonsgrenze BE/FR
+N9: Jonction Bex
+N20: Kantonsgrenze BE/FR (Kreisel Ins)
+
 III
-IV
 
 VS
+
+N9: Jonction Bex
+N6: Verladestation Lötschbergtunnel in Goppenstein
+
+IV
+
 TI
+
+N2 (Strada del passo): Raccordo Airolo
+N2: Portale sud della galleria San Gottardo
+N13: Raccordo Roveredo
 
 V
 
 GR
 
+N13: Raccordo Roveredo
+N13: Kantonsgrenze GR/SG
+
 VI
 
 SG, TG, AI, AR, GL
+
+N1: Viadukt Lützelmurg
+N7: Anschluss Attikon
+N3: Verzweigung Reichenburg
+N13: Kantonsgrenze GR/SG
+N15: Kantonsgrenze ZH/SG (Anschluss Rapperswil)
 
 VII
 
 ZH, SH
 
+N1: Viadukt Lützelmurg
+N7: Anschluss Attikon
+N1: Anschluss Dietikon
+N3: Verzweigung Reichenburg
+N4: Kantonsgrenze ZH/ZG
+N14: Kantonsgrenze ZH/ZG
+N15: Kantonsgrenze ZH/SG (Anschluss Rapperswil)
+
 VIII
 
 AG, BS, BL, SO
+
+N1: Anschluss Dietikon
+N1: Kantonsgrenze BE/SO
+N2: Kantonsgrenze LU/AG
+N5: Anschluss Lengnau
+N18: Kantonsgrenze JU/BL
 
 IX
 
 JU, NE, BE
 
-X
+N5: Jonction Yverdon-Ouest
+N16: Anschluss Court
+N18: Kantonsgrenze JU/BL
+N20: Kantonsgrenze BE/FR (Kreisel Ins)
 
-LU, ZG, OW, NW
+40
 
-XI
-
-UR, SZ, TI
-
-N8: Kantonsgrenze BE/OW
-N1: Kantonsgrenze BE/SO
-N1: Kantonsgrenze BE/FR
-N12: Kantonsgrenze BE/FR
-N5: Jonction Yverdon Ouest
-N1: Kantonsgrenze BE/FR
-N12: Kantonsgrenze BE/FR
-N9: Jonction Bex Nord
-N9: Jonction Bex Nord
-N2 (Strada del passo): Raccordo Airolo
-N2: Portale sud della galleria San Gottardo
-N13: Raccordo Roveredo Nord
-N13: Raccordo Roveredo Nord
-N13: Kantonsgrenze GR/SG
-N1: Viadukt Lützelmurg
-N7: Anschluss Attikon
-N3: Verzweigung N3/N3b
-N3: Anschluss Schmerikon (Ende NS)
-N13: Kantonsgrenze GR/SG
-N1: Viadukt Lützelmurg
-N7: Anschluss Attikon
-N1: Anschluss Dietikon
-N3: Verzweigung N3/N3b
-N3: Anschluss Schmerikon (Ende NS)
-N4: Kantonsgrenze ZH/ZG
-N1: Anschluss Dietikon
-N1: Kantonsgrenze BE/SO
-N2: Kantonsgrenze LU/AG
-N5: Anschluss Lengnau
-N5: Jonction Yverdon Ouest
-N5: Anschluss Lengnau
-N16: Jonction N5
-N4: Kantonsgrenze ZH/ZG
-N4: Anschluss Küssnacht
-N8: Kantonsgrenze BE/OW
-N2: Kantonsgrenze LU/AG
-N2: Anschluss Beckenried
-N2 (Strada del passo): Raccordo Airolo
-N2: Portale sud della galleria San Gottardo
-N2: Anschluss Beckenried
-N4: Anschluss Küssnacht
+Fassung gemäss Ziff. I der V vom 30. Okt. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3459).
 
 23
 
@@ -1850,7 +1856,39 @@ N4: Anschluss Küssnacht
 
 Verkehrswege
 
-Anhang 340
+GE
+
+Kanton
+
+Grenzen (Anschlüsse)
+
+X
+
+LU, ZG, OW, NW
+
+N4: Kantonsgrenze ZH/ZG
+N4: Anschluss Küssnacht
+N8: Kantonsgrenze BE/OW
+N2: Kantonsgrenze LU/AG
+N2: Anschluss Beckenried
+N14: Kantonsgrenze ZH/ZG
+
+XI
+
+UR, SZ, TI
+
+N2 (Strada del passo): Raccordo Airolo
+N2: Portale sud della galleria San Gottardo
+N2: Anschluss Beckenried
+N4: Anschluss Küssnacht
+
+24
+
+725.111
+
+Nationalstrassenverordnung
+
+Anhang 341
 (Art. 52 Abs. 1)
 
 Strassen, für die die Kantone Verkehrsmanagementpläne
@@ -1866,9 +1904,6 @@ Region Aargau / Solothurn
 A1
 2 AG/ZH 1
 A3
-2 AG
-1
-A1
 2 AG
 1
 A1
@@ -1898,10 +1933,6 @@ A1
 8 AG
 120
 Region Basel
-1 BL
-A22
-1 BL
-A22
 2 BL
 2/12
 2 BL
@@ -1915,16 +1946,11 @@ AG
 3/7
 
 3
-4
 
-BL
 BL
 
 3/7
-A18
 
-A2
-A22
 A2
 A2
 A3
@@ -1934,7 +1960,6 @@ via
 46 Rothrist
 27 Urdorf-Nord
 51 Lenzburg
-50 Aarau-Ost
 49 Aarau-West
 48 Oftringen
 50 Aarau-Ost
@@ -1946,19 +1971,15 @@ Brugg
 Aarau
 Otelfingen
 
-8 Liestal
-Liestal Süd
-5 Basel City
+5 Basel-City
 7 Pratteln
 15 RheinfeldenOst
 A98 14a RheinfeldenWest
 A2 8 Liestal
-A18 Muttenz Süd
 
 Aarburg
 Wohlen
 Lenzburg
-Suhr
 Safenwil
 Oftringen
 Aarau, Olten
@@ -1969,8 +1990,6 @@ Othmarsingen
 Mellingen
 Unterentfelden
 
-Pratteln
-Lausen
 Muttenz
 
 bis
@@ -1989,7 +2008,6 @@ A1
 Olten
 51 Lenzburg
 50 Aarau-Ost
-49 Aarau-West
 48 Oftringen
 46 Rothrist
 14 Egerkingen
@@ -2001,29 +2019,20 @@ Olten
 49 Aarau-West
 56 Wettingen-Ost
 
-Rheinfelden
-
-A22
-A2
-A2
-A2
-A98
-
-Liestal Süd
-11 Sissach
-7 Pratteln
-8 Liestal
-14a RheinfeldenWest
-8 Liestal
-
 Kaiseraugst
 
-A2
+A2 7 Pratteln
+A2 8 Liestal
+A98 14a RheinfeldenWest
+A2 8 Liestal
 
 Birsfelden
 
-A2 4 Basel Breite
-A18 Reinach Nord
+A2
+
+Rheinfelden
+
+4 Basel Breite
 
 Region Bern
 1 BE
@@ -2071,12 +2080,10 @@ BE
 6/221.2
 6/221.2
 
-40
+41
 
-Fassung gemäss Ziff. II der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6791).
-
-24
+Fassung gemäss Ziff. I der V vom 30. Okt. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3459).
 
 35 Bern-Forsthaus Thunstrasse
 13 Muri
@@ -2086,12 +2093,12 @@ Wabern
 A1 35 Forsthaus
 Bremgartenstrasse
 A1 36 Bern-Neufeld Zollikofen
-37 Bern Wankdorf
+37 Bern-Wankdorf
 A22 38 Schönbühl
 Hindelbank
 A6 37 Bern-Wankdorf
-Muri
 A6 12 Bern-Ostring
+Muri
 A6 13 Muri
 Allmendingen
 A6 14 Rubigen
@@ -2114,11 +2121,13 @@ A6
 14 Rubigen
 15 Kiesen
 
+25
+
 725.111
 
-Nationalstrassenverordnung
-
 Nr. Kanton
+
+Verkehrswege
 
 Strasse
 
@@ -2178,8 +2187,8 @@ Region Genève
 
 A1
 
-42 Wangen an
-der Aare
+42 Wangen
+an der Aare
 43 Niederbipp
 
 A5
@@ -2223,13 +2232,10 @@ Murgenthal
 Wiedlisbach
 
 A1
-
-Wiedlisbach
-
 A1
 
-42 Wangen an
-der Aare
+42 Wangen
+an der Aare
 43 Niederbipp
 
 A1
@@ -2237,10 +2243,14 @@ A1
 46 Rothrist
 
 A1
+
+42 Wangen
+an der Aare
+
+Wiedlisbach
+
 A1
 
-42 Wangen an
-der Aare
 43 Niederbipp
 
 Niederbipp
@@ -2284,7 +2294,7 @@ A1
 Region Centre Lausanne
 1 VD
 1
-E23 2 Lausanne-Malley Saint-Sulpice
+E23 2 Lausanne-Malley Saint Sulpice
 
 A1
 
@@ -2387,6 +2397,8 @@ VD
 251/173/ A1
 77
 
+26
+
 12 Gland
 11 Nyon
 12 Gland
@@ -2412,13 +2424,11 @@ Crissier
 15 Morges-Ouest
 16 Morges Est
 
-25
-
 725.111
 
-Nr. Kanton
+Nationalstrassenverordnung
 
-Verkehrswege
+Nr. Kanton
 
 Strasse
 
@@ -2441,9 +2451,7 @@ Region Lugano
 2
 2 TI
 2
-3 TI
 
-A2
 A2
 A2
 A2
@@ -2459,8 +2467,6 @@ Grancia
 51 Melide/Bissone Melano
 52 Mendrisio
 Chiasso
-52 Mendrisio
-Stabio
 
 A2
 A2
@@ -2472,8 +2478,6 @@ Lugano
 51 Melide/Bissone
 52 Mendrisio
 53 Chiasso
-Confine nazionale,
-Gaggiolo
 
 Region Luzern
 1 LU
@@ -2501,9 +2505,9 @@ A2
 
 22 Rothenburg
 23 Emmen-Nord A2
-A2
 25 Emmen-Süd
-26 Luzern Zentrum
+A2
+26 Luzern- Zentrum
 A2
 27 Kriens
 Horw
@@ -2513,15 +2517,15 @@ A2
 25 Emmen-Süd
 Sedel
 A2
-26 Luzern Zentrum Ebikon
+26 Luzern- Zentrum Ebikon
 A14
 
 25 Emmen-Süd
-26 Luzern Zentrum
+26 Luzern- Zentrum
 27 Kriens
 28 Horw
 29 Hergiswil
-26 Luzern Zentrum
+26 Luzern- Zentrum
 4 Gisikon-Root
 
 Region St. Gallen
@@ -2558,25 +2562,16 @@ SG
 A1
 
 2
-3
-
-SG/AR
-SG/AR 8
-
-80 St. GallenWinkeln
-Herisau
-Herisau
-
 4
 5
 6
 
+SG/AR
 SG
-SG
-SG
-
 202
+SG
 204
+SG
 
 Region Zürich-Nord
 1 ZH
@@ -2588,42 +2583,31 @@ Region Zürich-Nord
 2 ZH
 348/584
 
-Unterer Graben A1
-St. LeonhardA1
-strasse
-Winkeln
-A1
-Gossau
-
-A1
-
-Gossau
-Winkeln
-
-A1
-A1
-
-A1 86 St. Margrethen Zollamt CH-A
-Zollamt CH-A
+80 St. GallenWinkeln
+Herisau
+A1 86 St. Margrethen
 A13 2 Au
 A13 3 Widnau
+A1
+A1
+A1
+A1
+
+Unterer Graben A1
+A1
+St. Leonhardstrasse
+Winkeln
+A1
+Gossau
+
+A1
+
+Gossau
+Zollamt CH-A
+Zollamt CH-A
 Zollamt CH-A
 
-79 Gossau
-80 St. GallenWinkeln
-Bregenz (A)
-Lustenau (A)
-Diepoldsau (A)
-
 A1
-A1
-A1
-A1
-
-Zürich
-Regensdorf
-Zürich
-Flughafen
 
 61 Zürich-Affoltern Affoltern
 61 Zürich-Affoltern
@@ -2633,7 +2617,7 @@ Flughafen
 Region Aargau / Zürich Limmattal
 1 ZH
 3
-A1H 3 Zürich Hardturm Schlieren
+A1H 3 Zürich- Hardturm Schlieren
 1 AG
 3
 A1 58 Dietikon
@@ -2656,50 +2640,9 @@ Horgen
 3 ZH
 384
 A3 34 Thalwil
-4 ZH/ZG 338
-Kreisel Sihlbrugg
 4 ZH
 338
 A3 36 Wädenswil
-
-26
-
-80 St. GallenWinkeln
-79 Gossau
-
-Wollishofen
-
-A1
-A1
-
-A3
-A3
-
-Hirzel
-
-A3
-
-58 Dietikon
-57 Spreitenbach
-Zürich–Wollishofen
-33 Wollishofen
-Thalwil
-Horgen
-35 Horgen
-Thalwil
-36 Wädenswil
-Wädenswil
-
-725.111
-
-Nationalstrassenverordnung
-
-Nr. Kanton
-
-Strasse
-
-von
-
 Region Winterthur
 1 ZH
 1
@@ -2711,36 +2654,77 @@ A1
 
 3
 
+A1
+
 ZH
 
 15
 
+Wollishofen
+
+68 Winterthur Töss Zürcherstrasse
+69 Winterthur
+Wülflingerstrasse
+Wülflingen
+Schaffhauser71 WinterthurOhringen
+strasse
+
+80 St. GallenWinkeln
+79 Gossau
+79 Gossau
+Bregenz (A)
+Lustenau (A)
+Diepoldsau (A)
+Zürich
+Regensdorf
+Zürich
+Flughafen
+
+A1
 A1
 
-4
+A3
+A3
 
-ZH
+58 Dietikon
+57 Spreitenbach
+Zürich-Wollishofen
+33 Wollishofen
+Thalwil
+Horgen
+35 Horgen
+Thalwil
+Wädenswil
+Winterthur
+Winterthur
+Winterthur
+
+27
+
+725.111
+
+Verkehrswege
+
+Nr. Kanton
+
+Strasse
+
+von
+
+4
 
 1
 
 A1
 
+ZH
+
 via
 
 bis
 
-68 Winterthur Töss Zürcherstrasse
-Wülflingerstrasse
-69 Winterthur
-Wülflingen
-Schaffhauser71 Winterthur
-Ohringen
-strasse
 72 Oberwinterthur Frauenfelderstrasse
 
-Winterthur
-Winterthur
-Winterthur
 Winterthur
 
 Region Glattal
@@ -2758,33 +2742,27 @@ A1
 A1
 
 2
-3
 
 Dübendorf
 
 A53 2 Wangen
-A1 66 Brütisellen
 
-ZH
+28
+
 ZH
 
 A1 65 Wallisellen
 A1 66 Brütisellen
 A1L 3 ZürichSchwamendingen
 340/756 A1 65 Wallisellen
-A53
-Uster
 
 66 Brütisellen
 67 Effretikon
 65 Wallisellen
 
-27
+Nationalstrassenverordnung
 
 725.111
-
-Verkehrswege
-
 Anhang 4
 (Art. 55)
 
@@ -2793,22 +2771,28 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 18. Dezember 199541 über die Nationalstrassen;
+Verordnung vom 18. Dezember 199542 über die Nationalstrassen;
 
 2.
 
-Bundesratsbeschluss vom 18. September 196142 über die Kosten von Anpassungen an militärischen Verteidigungsanlagen bei der Erstellung von Nationalstrassen.
+Bundesratsbeschluss vom 18. September 196143 über die Kosten von Anpassungen an militärischen Verteidigungsanlagen bei der Erstellung von Nationalstrassen.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…43
+…44
 
-41
 42
 43
-
-28
+44
 
 [AS 1996 250, 1997 557, 2000 345 703 Ziff. II 3, 2002 1177, 2004 5051]
 [AS 1961 796, 2000 762]
 Die Änderungen können unter AS 2007 5957 konsultiert werden.
+
+29
+
+725.111
+
+30
+
+Verkehrswege

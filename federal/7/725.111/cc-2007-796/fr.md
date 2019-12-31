@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Ordonnance du 7 novembre 2007 sur les routes nationales (ORN)"
 short: "ORN"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20180101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les routes nationales
 725.111
 
 (ORN)
-du 7 novembre 2007 (Etat le 1er janvier 2018)
+du 7 novembre 2007 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 7, al. 2, 7a, al. 3, 21, al. 3, 41, al. 2, 49a, al. 3, 60 et 62a, al. 3, 5 et 7,
@@ -83,12 +83,11 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1e
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
 les dépôts de matériel, les équipements de télécommunication, les dispositifs
 de contrôle des poids et autres éléments du trafic ainsi que les installations
-de surveillance du trafic et de relevé de l’état de la route et des données
-météorologiques, y compris les banques de données nécessaires;
+de surveillance du trafic et de relevé de l’état de la route et des données météorologiques, y compris les banques de données nécessaires;
 g.
 
 les ouvrages et installations pour l’évacuation des eaux, l’éclairage et la ventilation ainsi que les dispositifs de sécurité et les conduites;
@@ -169,13 +168,11 @@ c.
 
 des indications sur l’évolution du trafic et des goulets d’étranglement sur le
 réseau des routes nationales ainsi que sur l’avancement de la mise en œuvre
-des mesures d’aménagement décidées et des projets d’envergure sur le
-réseau des routes nationales;
+des mesures d’aménagement décidées et des projets d’envergure sur le réseau des routes nationales;
 
 d.
 
-une liste des mesures d’aménagement et des projets d’envergure sur le
-réseau des routes nationales avec indication de leurs coûts et de leur utilité.
+une liste des mesures d’aménagement et des projets d’envergure sur le réseau des routes nationales avec indication de leurs coûts et de leur utilité.
 
 Art. 4
 
@@ -219,7 +216,7 @@ RS 711
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
 4 Après
 
@@ -357,7 +354,7 @@ Introduit par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
 c.
 
@@ -382,11 +379,10 @@ Zones réservées
 1 Les zones réservées doivent être déterminées en fonction de l’état d’avancement
 
 des études. Il y a lieu de prévoir suffisamment de marge de manoeuvre pour poursuivre l’élaboration des projets, en particulier aux points de jonction.
-2 Si le tracé général d’une route nationale n’est pas encore fixé ou si plusieurs
+2 Si le tracé général d’une route nationale n’est pas encore fixé ou si plusieurs va-
 
-variantes du tracé sont à l’examen, les zones réservées doivent être élargies en
-conséquence ou déterminées pour chaque variante.
-3 A l’intérieur des zones réservées, on ne peut procéder à des travaux de construction
+riantes du tracé sont à l’examen, les zones réservées doivent être élargies en conséquence ou déterminées pour chaque variante.
+3 À l’intérieur des zones réservées, on ne peut procéder à des travaux de construction
 
 sans autorisation, ni exploiter de gravière ou de décharge de matériaux, ni même
 apporter d’autres modifications importantes au terrain.
@@ -406,6 +402,8 @@ Art. 11
 Mise au point et approbation du projet général
 
 1 Les documents du projet général doivent comprendre les éléments suivants:
+
+6
 
 a.
 
@@ -435,28 +433,15 @@ g.
 
 propositions du canton et préavis des communes;
 
-h.12 co-rapports des services suivants:
-12
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 2263).
-
 Routes nationales. O
-
-1.
-2.
-3.
-4.
 
 725.111
 
-service cantonal de la protection de l’environnement et de l’aménagement du territoire,
-service cantonal de la protection de la nature et du patrimoine,
-service cantonal de sauvegarde des intérêts archéologiques, et
-service cantonal de la mobilité douce.
-
+h.12 co-rapports des services suivants:
+1. service cantonal de la protection de l’environnement et de l’aménagement du territoire,
+2. service cantonal de la protection de la nature et du patrimoine,
+3. service cantonal de sauvegarde des intérêts archéologiques, et
+4. service cantonal de la mobilité douce.
 2 Dans un délai de neuf mois après la mise au point des documents avec le canton, le
 
 DETEC soumet le projet général au Conseil fédéral pour décision.
@@ -506,6 +491,10 @@ rapport technique, y compris les mesures d’accompagnement;
 
 gbis.13 rapport succinct relatif à la mobilité douce, pour autant que celle-ci soit
 concernée;
+
+12
+13
+
 h.
 
 concept d’évacuation des eaux;
@@ -526,11 +515,8 @@ l.
 
 tableau des droits expropriés;
 
-m. documents relatifs à d’autres autorisations relevant de la compétence de la
-Confédération;
-
-13
-
+Nouvelle teneur selon le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2263).
 Introduite par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 2263).
 
@@ -538,8 +524,10 @@ Introduite par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv.
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
+m. documents relatifs à d’autres autorisations relevant de la compétence de la
+Confédération;
 n.14 éventuel plan de protection et de fouille relatif aux sites de vestiges archéologiques et paléontologiques.
 2 Le DETEC vérifie dans un délai de dix jours si le dossier est complet, puis le
 
@@ -601,11 +589,7 @@ public à la propriété foncière
 L’inscription des alignements dans le cadastre des restrictions de droit public à la
 propriété foncière en vertu de l’art. 16 de la loi fédérale du 5 octobre 2007 sur la
 géoinformation18 constitue une publication au sens de l’art. 29 LRN.
-Art. 14
 
-Piquetage
-
-Les prescriptions suivantes s’appliquent au piquetage visé à l’art. 27a LRN:
 14
 15
 16
@@ -626,8 +610,13 @@ RS 510.62
 
 Routes nationales. O
 
+Art. 14
+
 725.111
 
+Piquetage
+
+Les prescriptions suivantes s’appliquent au piquetage visé à l’art. 27a LRN:
 a.
 
 le périmètre du terrain à acquérir doit être marqué ainsi que toutes les surfaces rattachées à ce terrain qui sont nécessaires aux mesures de compensation écologiques;
@@ -650,13 +639,13 @@ Si le projet initial subit des changements importants pendant la procédure d’
 avis et, le cas échéant, mis à l’enquête publique.
 Art. 16
 
-Etude de l’impact sur l’environnement et réception écologique
+Étude de l’impact sur l’environnement et réception écologique
 des ouvrages
 
 1 Au cours de la planification et de l’établissement des projets, l’impact sur l’environnement doit être examiné en plusieurs étapes selon le ch. 11.1 de l’annexe de
 l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur
 l’environnement19.
-2 A chaque étape du projet, il convient de vérifier les bases techniques et l’impact
+2 À chaque étape du projet, il convient de vérifier les bases techniques et l’impact
 
 sur l’environnement dans la mesure où ces éléments sont indispensables pour statuer
 sur le projet.
@@ -674,14 +663,13 @@ Coûts
 tif ainsi que de présenter séparément les coûts de construction, d’entretien et
 d’exploitation. Cela s’applique également aux mesures qui se fondent sur le droit
 matériel en dehors des normes de construction routière.
-3 A chaque étape du projet, les revendications de tiers exigeant des modifications du
+3 À chaque étape du projet, les revendications de tiers exigeant des modifications du
 projet doivent être répertoriées et évaluées du point de vue technique et écologique
 ainsi que du point de vue des coûts et des avantages.
 4 L’indication des coûts du projet définitif doit être adaptée aux modifications éven-
 
 tuelles de ce dernier en vertu des décisions prises à la suite d’oppositions ou de
 recours.
-
 19
 
 RS 814.011
@@ -691,7 +679,7 @@ RS 814.011
 725.111
 Art. 18
 
-Routes et autres voies de transport et communication
+Voies de transport
 
 Examen des projets de détail
 
@@ -788,7 +776,7 @@ l’extension touche les droits de tiers et si les intéressés ne peuvent pas s
 l’amiable.
 Art. 27
 
-Emoluments
+Émoluments
 
 1 Des émoluments calculés sur les taux des tarifs cantonaux du registre foncier
 
@@ -814,7 +802,7 @@ RS 210
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
 Section 3
 
@@ -913,13 +901,12 @@ Le DETEC règle les détails de l’acquisition de terrain lors de l’achèveme
 réseau des routes nationales tel qu’il a été décidé.
 Art. 34
 
-Etablissement des projets et construction en zone urbaine
+Établissement des projets et construction en zone urbaine
 
 Les cantons peuvent déléguer aux communes urbaines tout ou partie de
-l’établissement des projets et de la construction des routes nationales en zone
-urbaine. En pareil cas, ces communes exécutent les tâches assignées au canton en
-vertu de la LRN et de la présente ordonnance; elles sont tenues de collaborer étroitement avec le canton et, par son intermédiaire, avec l’OFROU et les autres services
-fédéraux concernés.
+l’établissement des projets et de la construction des routes nationales en zone urbaine. En pareil cas, ces communes exécutent les tâches assignées au canton en vertu
+de la LRN et de la présente ordonnance; elles sont tenues de collaborer étroitement
+avec le canton et, par son intermédiaire, avec l’OFROU et les autres services fédéraux concernés.
 
 Section 2
 
@@ -950,7 +937,7 @@ canton les parties du projet qui ne seront pas financées par la Confédération
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
 2 Si l’OFROU et le canton n’arrivent pas à se mettre d’accord, ce dernier transmet au
 
@@ -1102,7 +1089,7 @@ Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv.
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
 3 En cas de modification de plans ou d’excédent de coûts, il y a lieu d’informer
 
@@ -1221,7 +1208,7 @@ JO L167 du 30.4.2004, p. 39.
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
 Section 3
 
@@ -1235,7 +1222,7 @@ Compétence de l’OFROU
 
 Il gère un centre de données sur les transports et une centrale de gestion du trafic,
 tout en assurant l’information routière relative aux routes nationales.
-2 Si les circonstances l’exigent, il coordonne ses mesures avec les Etats voisins. Il les
+2 Si les circonstances l’exigent, il coordonne ses mesures avec les États voisins. Il les
 
 informe de toute situation particulière sur les routes nationales.
 3 Il peut confier ces tâches en tout ou en partie aux cantons, à des organismes consti-
@@ -1368,7 +1355,7 @@ Introduit par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
 5 Si
 
@@ -1533,7 +1520,7 @@ Nouvelle teneur selon le ch. IÎ de l’O du 22 nov. 2017, en vigueur depuis le 
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
 N
 
@@ -1856,15 +1843,15 @@ G
 
 725.111
 
-Routes et autres voies de transport et communication
+Voies de transport
 
-Annexe 2
+Annexe 240
 (art. 47)
 
 Unités territoriales
-UT
-
+Unité
 Canton
+territoriale
 
 Limites (jonctions)
 
@@ -1876,21 +1863,26 @@ N8: Kantonsgrenze BE/OW
 N1: Kantonsgrenze BE/SO
 N1: Kantonsgrenze BE/FR
 N12: Kantonsgrenze BE/FR
+N5: Anschluss Lengnau
+N6: Verladestation Lötschbergtunnel in Kandersteg
+N16: Anschluss Court
 
 II
 
 VD, FR, GE
 
-N5: Jonction Yverdon Ouest
+N5: Jonction Yverdon-Ouest
 N1: Kantonsgrenze BE/FR
 N12: Kantonsgrenze BE/FR
-N9: Jonction Bex Nord
+N9: Jonction Bex
+N20: Kantonsgrenze BE/FR (Kreisel Ins)
 
 III
 
 VS
 
-N9: Jonction Bex Nord
+N9: Jonction Bex
+N6: Verladestation Lötschbergtunnel in Goppenstein
 
 IV
 
@@ -1898,18 +1890,24 @@ TI
 
 N2 (Strada del passo): Raccordo Airolo
 N2: Portale sud della galleria San Gottardo
-N13: Raccordo Roveredo Nord
+N13: Raccordo Roveredo
 
 V
 
 GR
 
-N13: Raccordo Roveredo Nord
+N13: Raccordo Roveredo
 N13: Kantonsgrenze GR/SG
 
 VI
 
 SG, TG, AI, AR, GL
+
+N1: Viadukt Lützelmurg
+N7: Anschluss Attikon
+N3: Verzweigung Reichenburg
+N13: Kantonsgrenze GR/SG
+N15: Kantonsgrenze ZH/SG (Anschluss Rapperswil)
 
 VII
 
@@ -1917,15 +1915,11 @@ ZH, SH
 
 N1: Viadukt Lützelmurg
 N7: Anschluss Attikon
-N3: Verzweigung N3/N3b
-N3: Anschluss Schmerikon (Ende NS)
-N13: Kantonsgrenze GR/SG
-N1: Viadukt Lützelmurg
-N7: Anschluss Attikon
 N1: Anschluss Dietikon
-N3: Verzweigung N3/N3b
-N3: Anschluss Schmerikon (Ende NS)
+N3: Verzweigung Reichenburg
 N4: Kantonsgrenze ZH/ZG
+N14: Kantonsgrenze ZH/ZG
+N15: Kantonsgrenze ZH/SG (Anschluss Rapperswil)
 
 VIII
 
@@ -1935,15 +1929,34 @@ N1: Anschluss Dietikon
 N1: Kantonsgrenze BE/SO
 N2: Kantonsgrenze LU/AG
 N5: Anschluss Lengnau
+N18: Kantonsgrenze JU/BL
 
 IX
 
 JU, NE, BE
 
-N5: Jonction Yverdon Ouest
-N5: Anschluss Lengnau
-N16: Jonction N5
+N5: Jonction Yverdon-Ouest
+N16: Anschluss Court
+N18: Kantonsgrenze JU/BL
 
+40
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3459).
+
+725.111
+
+Routes nationales. O
+
+Unité
+Canton
+territoriale
+
+Limites (jonctions)
+
+N20: Kantonsgrenze BE/FR (Kreisel Ins)
 X
 
 LU, ZG, OW, NW
@@ -1953,28 +1966,29 @@ N4: Anschluss Küssnacht
 N8: Kantonsgrenze BE/OW
 N2: Kantonsgrenze LU/AG
 N2: Anschluss Beckenried
+N14: Kantonsgrenze ZH/ZG
 
 XI
 
 UR, SZ, TI
 
-N2 (Strada del passo): Raccordo Airolo
+N2: (Strada del passo): Raccordo Airolo
 N2: Portale sud della galleria San Gottardo
 N2: Anschluss Beckenried
 N4: Anschluss Küssnacht
 
-24
+25
 
 725.111
 
-Routes nationales. O
+Voies de transport
 
-Annexe 340
+Annexe 341
 (art. 52, al. 1)
 
 Routes pour lesquelles les cantons doivent établir des plans
 de gestion du trafic
-N°
+No
 
 Canton
 
@@ -1987,9 +2001,6 @@ Region Aargau / Solothurn
 A1
 2 AG/ZH 1
 A3
-2 AG
-1
-A1
 2 AG
 1
 A1
@@ -2019,10 +2030,6 @@ A1
 8 AG
 120
 Region Basel
-1 BL
-A22
-1 BL
-A22
 2 BL
 2/12
 2 BL
@@ -2036,26 +2043,16 @@ AG
 3/7
 
 3
-4
 
-BL
 BL
 
 3/7
-A18
-
-A2
-A22
-A2
-A2
-A3
 
 via
 
 46 Rothrist
 27 Urdorf-Nord
 51 Lenzburg
-50 Aarau-Ost
 49 Aarau-West
 48 Oftringen
 50 Aarau-Ost
@@ -2067,19 +2064,19 @@ Brugg
 Aarau
 Otelfingen
 
-8 Liestal
-Liestal Süd
-5 Basel City
+A2
+A2
+A3
+
+5 Basel-City
 7 Pratteln
 15 RheinfeldenOst
 A98 14a RheinfeldenWest
 A2 8 Liestal
-A18 Muttenz Süd
 
 Aarburg
 Wohlen
 Lenzburg
-Suhr
 Safenwil
 Oftringen
 Aarau, Olten
@@ -2090,8 +2087,6 @@ Othmarsingen
 Mellingen
 Unterentfelden
 
-Pratteln
-Lausen
 Muttenz
 
 à
@@ -2110,7 +2105,6 @@ A1
 Olten
 51 Lenzburg
 50 Aarau-Ost
-49 Aarau-West
 48 Oftringen
 46 Rothrist
 14 Egerkingen
@@ -2122,29 +2116,20 @@ Olten
 49 Aarau-West
 56 Wettingen-Ost
 
-Rheinfelden
-
-A22
-A2
-A2
-A2
-A98
-
-Liestal Süd
-11 Sissach
-7 Pratteln
-8 Liestal
-14a RheinfeldenWest
-8 Liestal
-
 Kaiseraugst
 
-A2
+A2 7 Pratteln
+A2 8 Liestal
+A98 14a RheinfeldenWest
+A2 8 Liestal
 
 Birsfelden
 
-A2 4 Basel Breite
-A18 Reinach Nord
+A2
+
+Rheinfelden
+
+4 Basel Breite
 
 Region Bern
 1 BE
@@ -2155,18 +2140,14 @@ A1
 A6
 3 BE
 221/221.2 A6
+4 BE
+1
+A1
 
 12 Bern-Ostring
 Worb
-A12 12 Bern-Bümpliz
-
-4
-
-BE
-
-1
-
-A1
+12 Bern-Bümpliz
+36 Bern-Neufeld
 
 4
 
@@ -2174,6 +2155,8 @@ BE
 
 12/6
 
+38 Schönbühl
+
 4
 5
 5
@@ -2192,65 +2175,42 @@ BE
 6/221.2
 6/221.2
 
-40
-
-Nouvelle teneur selon le ch. IÎ de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6791).
-
 35 Bern-Forsthaus Thunstrasse
+A6
 13 Muri
+Kehrsatz-Wabern A12
 14 Rubigen
-Kehrsatz–
-Wabern
-A1 35 Forsthaus
-Bremgartenstrasse
+35 Forsthaus
+BremgartenA1
+strasse
+A22
 A1 36 Bern-Neufeld Zollikofen
-37 Bern Wankdorf
+37 Bern-Wankdorf
 A22 38 Schönbühl
 Hindelbank
+A1
 A6 37 Bern-Wankdorf
-Muri
+A6
 A6 12 Bern-Ostring
+Muri
+A6
 A6 13 Muri
-Allmendingen
+Allmendingen A6
 A6 14 Rubigen
 Münsingen
-
 A6
-
-36 Bern Neufeld
-
-A22 38 Schönbühl
-A1
-A6
-A6
-A6
-A6
-
-39 Kirchberg
-12 Bern-Ostring
-13 Muri
-14 Rubigen
-15 Kiesen
-
-25
-
-725.111
-
-N°
-
-Canton
-
-Routes et autres voies de transport et communication
-
-Route
-
-de
 
 Region Bern / Solothurn
 1 BE
 1/22
 A1
+
+39 Kirchberg
+
+42 Wangen an
+der Aare
+43 Niederbipp
+
 1
 
 BE
@@ -2262,6 +2222,43 @@ BE
 BE
 
 1/244
+
+41
+
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3459).
+
+26
+
+A1
+
+42 Wangen an
+der Aare
+43 Niederbipp
+
+Herzogenbuch- A1
+see
+Herzogenbuch- A1
+see, Langenthal
+A1
+Langenthal,
+Murgenthal
+
+39 Kirchberg
+12 Bern-Ostring
+13 Muri
+14 Rubigen
+15 Kiesen
+
+46 Rothrist
+
+725.111
+
+Routes nationales. O
+
+No
+
+Canton
 
 2
 
@@ -2278,7 +2275,9 @@ BE, SO 12/244
 SO
 12
 
-Region Genève
+Route
+
+Région de Genève
 1 GE, VD 8
 1 GE
 8
@@ -2297,19 +2296,21 @@ Region Genève
 6 GE
 3
 
-39 Kirchberg
-
-A1
-
-42 Wangen an
-der Aare
-43 Niederbipp
+de
 
 A5
 
+A1
+A1
+
+via
+
+à
+
 33 Solothurn-Ost
 
-A1
+Wiedlisbach
+
 A1
 
 42 Wangen an
@@ -2317,49 +2318,8 @@ der Aare
 43 Niederbipp
 44 Oensingen
 
-A1 10 Coppet
-A1a 2 Genève-Lac
-A1 4 Vernier
-Meyrin
-A1 5 Meyrin
-Ferney
-A1 7 Gd Saconnex
-A1a 4 Etoile
-Carouge
-
-Region La Côte
-1 VD
-1/19/31 A1
-2 VD
-1/2/6/19 A1
-3 VD
-19/30/31 A1
-4 VD
-2/11/19 A1
-
-à
-
-Herzogenbuchsee
-Herzogenbuchsee, Langenthal
-Langenthal,
-Murgenthal
 Wiedlisbach
 
-A1
-
-Wiedlisbach
-
-A1
-
-42 Wangen an
-der Aare
-43 Niederbipp
-
-A1
-
-46 Rothrist
-
-A1
 A1
 
 42 Wangen an
@@ -2387,6 +2347,31 @@ Genève-centre
 Genève-centre
 A1a 2 Lancy-Sud
 
+A1 10 Coppet
+A1a 2 Genève-Lac
+A1 4 Vernier
+Meyrin
+A1 5 Meyrin
+Ferney
+A1 7 Gd Saconnex
+A1a 4 Etoile
+Carouge
+
+Région de La Côte
+1 VD
+1/19/31 A1
+2 VD
+1/2/6/19 A1
+3 VD
+19/30/31 A1
+4 VD
+2/11/19 A1
+
+12 Gland
+11 Nyon
+12 Gland
+11 Nyon
+
 Lancy
 
 Nyon
@@ -2404,46 +2389,12 @@ A1
 11 Nyon
 10 Coppet
 
-Region Centre Lausanne
+Région Centre Lausanne
 1 VD
 1
 E23 2 Lausanne-Malley Saint-Sulpice
 
 A1
-
-15 Morges-Ouest
-16 Morges-Est
-18 LausanneCrissier
-9 LausanneBlécherette
-10 LausanneVennes
-11 Belmont
-12 La Croix
-16 Morges-Est
-
-14 Aubonne
-
-A1
-
-15 Morges-Ouest
-16 Morges-Est
-13 Rolle
-
-Bussigny
-
-A1
-
-20 Cossonay
-
-Penthaz
-
-A1
-
-20 Cossonay
-
-Chesaux-surLausanne
-CossonayAclens
-
-A9
 
 1
 
@@ -2452,6 +2403,12 @@ VD
 1/47
 
 A1
+
+A1
+
+15 Morges-Ouest
+16 Morges-Est
+13 Rolle
 
 2
 
@@ -2510,14 +2467,33 @@ VD
 251/173/ A1
 77
 
-26
+15 Morges-Ouest
+16 Morges-Est
+18 LausanneCrissier
+9 LausanneBlécherette
+10 LausanneVennes
+11 Belmont
+12 La Croix
+16 Morges-Est
 
-12 Gland
-11 Nyon
-12 Gland
-11 Nyon
+14 Aubonne
 
-via
+Bussigny
+
+A1
+
+20 Cossonay
+
+Penthaz
+
+A1
+
+20 Cossonay
+
+Chesaux-surLausanne
+CossonayAclens
+
+A9
 
 20 Cossonay
 
@@ -2528,32 +2504,7 @@ Lausanne
 Lausanne
 Lausanne
 
-A1
-
-18 LausanneCrissier
-18 Lausanne
-Crissier
-9 LausanneBlécherette
-15 Morges-Ouest
-16 Morges Est
-
-725.111
-
-Routes nationales. O
-
-N°
-
-Canton
-
-Route
-
-de
-
-via
-
-à
-
-Region Lugano
+Regione Lugano
 1 TI
 2
 1 TI
@@ -2566,9 +2517,7 @@ Region Lugano
 2
 2 TI
 2
-3 TI
 
-A2
 A2
 A2
 A2
@@ -2579,75 +2528,92 @@ A2
 48 Rivera
 49 Lugano-Nord Massagno
 Lugano
-Lugano
 Grancia
+Lugano
 51 Melide/Bissone Melano
 52 Mendrisio
 Chiasso
-52 Mendrisio
-Stabio
+
+Region Luzern
+1 LU
+2
+
+A2
+
+22 Rothenburg
+
+A1
 
 A2
 A2
 A2
 
+23 Emmen-Nord A2
+
+18 LausanneCrissier
+18 Lausanne
+Crissier
+9 LausanneBlécherette
+15 Morges-Ouest
+16 Morges-Est
 49 Lugano-Nord
 Lugano
 50 Lugano-Sud
 51 Melide/Bissone
 52 Mendrisio
 53 Chiasso
-Confine nazionale,
-Gaggiolo
-
-Region Luzern
-1 LU
-2
-1 LU
-2
-1 LU
-2
-1 LU
-2/4
-1 LU
-4
-2 LU
-4
-3 LU
-4
-
-A2
-A2
-A2
-A2
-A2
-A2
-A2
-
-22 Rothenburg
-23 Emmen-Nord A2
-A2
 25 Emmen-Süd
-26 Luzern Zentrum
+
+27
+
+725.111
+
+Voies de transport
+
+No
+
+Canton
+
+Route
+
+de
+
+1
+1
+1
+1
+2
+3
+
+LU
+LU
+LU
+LU
+LU
+LU
+
+2
+2
+2/4
+4
+4
+4
+
 A2
+A2
+A2
+A2
+A2
+A2
+
+25 Emmen-Süd
+26 Luzern-Zentrum
 27 Kriens
 Horw
-A2
 28 Horw
-A2
 25 Emmen-Süd
 Sedel
-A2
-26 Luzern Zentrum Ebikon
-A14
-
-25 Emmen-Süd
-26 Luzern Zentrum
-27 Kriens
-28 Horw
-29 Hergiswil
-26 Luzern Zentrum
-4 Gisikon-Root
+26 Luzern-Zentrum Ebikon
 
 Region St. Gallen
 1 SG
@@ -2661,9 +2627,6 @@ A1
 83 Neudorf
 82 St. Fiden
 
-82 St. Fiden
-81 Kreuzbleiche
-
 1
 
 SG
@@ -2683,25 +2646,16 @@ SG
 A1
 
 2
-3
-
-SG/AR
-SG/AR 8
-
-80 St. GallenWinkeln
-Herisau
-Herisau
-
 4
 5
 6
 
+SG/AR
 SG
-SG
-SG
-
 202
+SG
 204
+SG
 
 Region Zürich-Nord
 1 ZH
@@ -2713,58 +2667,34 @@ Region Zürich-Nord
 2 ZH
 348/584
 
-Unterer Graben A1
-St. LeonhardA1
-strasse
-Winkeln
-A1
-Gossau
-
-A1
-
-Gossau
-Winkeln
-
-A1
-A1
+via
 
 80 St. GallenWinkeln
-79 Gossau
-
-A1 86 St. Margrethen Zollamt CH-A
-Zollamt CH-A
+Herisau
+A1 86 St. Margrethen
 A13 2 Au
 A13 3 Widnau
+A1
+A1
+A1
+A1
+
+Gossau
+
+A1
+
+Gossau
+Zollamt CH-A
+Zollamt CH-A
 Zollamt CH-A
 
-79 Gossau
-80 St. GallenWinkeln
-Bregenz (A)
-Lustenau (A)
-Diepoldsau (A)
-
 A1
-A1
-A1
-A1
-
-Zürich
-Regensdorf
-Zürich
-Flughafen
 
 61 Zürich-Affoltern Affoltern
 61 Zürich-Affoltern
 62 Zürich-Seebach Seebach
 62 Zürich-Seebach Glattbrugg
 
-Region Aargau / Zürich Limmattal
-1 ZH
-3
-A1H 3 Zürich Hardturm Schlieren
-1 AG
-3
-A1 58 Dietikon
 Region Linkes Zürichseeufer
 1 ZH
 383
@@ -2784,61 +2714,10 @@ Horgen
 3 ZH
 384
 A3 34 Thalwil
-4 ZH/ZG 338
-Kreisel Sihlbrugg
 4 ZH
 338
 A3 36 Wädenswil
-
-Wollishofen
-
 A1
-A1
-
-A3
-A3
-
-Hirzel
-
-A3
-
-58 Dietikon
-57 Spreitenbach
-Zürich–Wollishofen
-33 Wollishofen
-Thalwil
-Horgen
-35 Horgen
-Thalwil
-36 Wädenswil
-Wädenswil
-
-27
-
-725.111
-
-N°
-
-Canton
-
-Routes et autres voies de transport et communication
-
-Route
-
-de
-
-Region Winterthur
-1 ZH
-1
-
-A1
-
-2
-
-ZH
-
-7
-
 A1
 
 3
@@ -2857,29 +2736,81 @@ ZH
 
 A1
 
-via
+A2
+A2
+A2
+A2
+A2
+A14
 
-68 Winterthur
-Töss
-69 Winterthur
-Wülflingen
-71 Winterthur
-Ohringen
-72 Oberwinterthur
+Unterer Graben A1
+A1
+St. Leonhardstrasse
+Winkeln
+A1
+
+Region Aargau / Zürich Limmattal
+1 ZH
+3
+A1H 3 Zürich-Hardturm Schlieren
+1 AG
+3
+A1 58 Dietikon
+
+Region Winterthur
+1 ZH
+1
+2 ZH
+7
 
 à
 
-Zürcherstrasse
+Wollishofen
 
-Winterthur
+26 Luzern-Zentrum
+27 Kriens
+28 Horw
+29 Hergiswil
+26 Luzern-Zentrum
+4 Gisikon-Root
+82 St. Fiden
+81 Kreuzbleiche
+80 St. GallenWinkeln
+79 Gossau
+79 Gossau
+Bregenz (A)
+Lustenau (A)
+Diepoldsau (A)
+Zürich
+Regensdorf
+Zürich
+Flughafen
 
+A1
+A1
+
+A3
+A3
+
+68 Winterthur Töss Zürcherstrasse
+69 Winterthur
 Wülflingerstrasse
+Wülflingen
+Schaffhauser71 WinterthurOhringen
+strasse
+72 Oberwinterthur Frauenfelderstrasse
 
+58 Dietikon
+57 Spreitenbach
+Zürich-Wollishofen
+33 Wollishofen
+Thalwil
+Horgen
+35 Horgen
+Thalwil
+Wädenswil
 Winterthur
-
-Schaffhauserstrasse
-Frauenfelderstrasse
-
+Winterthur
 Winterthur
 Winterthur
 
@@ -2898,24 +2829,19 @@ A1
 A1
 
 2
-3
 
 Dübendorf
 
 A53 2 Wangen
-A1 66 Brütisellen
 
 28
 
-ZH
 ZH
 
 A1 65 Wallisellen
 A1 66 Brütisellen
 A1L 3 ZürichSchwamendingen
 340/756 A1 65 Wallisellen
-A53
-Uster
 
 66 Brütisellen
 67 Effretikon
@@ -2932,20 +2858,20 @@ I
 Sont abrogés:
 1.
 
-l’ordonnance du 18 décembre 1995 sur les routes nationales41;
+l’ordonnance du 18 décembre 1995 sur les routes nationales42;
 
 2.
 
 l’arrêté du Conseil fédéral du 18 septembre 1961 concernant les frais de
-l’adaptation d’ouvrages militaires à la construction des routes nationales42.
+l’adaptation d’ouvrages militaires à la construction des routes nationales43.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…43
+…44
 
-41
 42
 43
+44
 
 [RO 1996 250, 1997 557, 2000 345 703 ch. II 3, 2002 1177, 2004 5051]
 [RO 1961 810, 2000 762]
@@ -2957,4 +2883,4 @@ Les mod. peuvent être consultées au RO 2007 5957.
 
 30
 
-Routes et autres voies de transport et communication
+Voies de transport
