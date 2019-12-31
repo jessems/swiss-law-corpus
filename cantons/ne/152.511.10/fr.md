@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/56843/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 concernant les traitements de la fonction publique (RTFP)
 
 Etat au
-1er juin 2019
+1er janvier 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -1098,6 +1098,17 @@ fonction supérieure.
 
 L'indemnité est versée si le remplacement a été ordonné ou approuvé par
 l'autorité de nomination.
+Encadrement de la Art. 38a30) 1Une indemnité mensuelle de 80 francs, par personne en
+formation
+formation, est octroyée à la formatrice ou au formateur d’apprenti-e-s CFC et
+
+AFP et de stagiaire-s MPES en plus de son traitement de base.
+2
+
+Une indemnité mensuelle de 80 francs, par personne en formation au sens de
+la convention sur la formation pratique HES-S2, est octroyée à la praticienne
+formatrice ou au praticien formateur du service de la protection de l’adulte et
+de la jeunesse en plus de son traitement de base.
 Travaux spéciaux
 
 Art. 39 Les inconvénients consécutifs à l'accomplissement de travaux
@@ -1105,25 +1116,21 @@ spéciaux sont indemnisés, conformément à l'article 60, lettre a LSt.
 
 Rétribution
 spéciale
-
-Art. 4030) Le Conseil d’Etat peut accorder une rétribution spéciale individuelle
-ou collective, sous forme de prime d’équipe, aux fonctionnaires qui rendent à
-leur employeur des services remarquables.
-
-Service de piquet
-
-Art. 40a31) Le service de piquet est traité dans un arrêté séparé.
-
 30)
-31)
 
 12
 
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1er janvier 2010
+Introduit par A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1 er janvier 2020
 
 152.511.10
-CHAPITRE 5A32)
+Art. 4031) Le Conseil d’Etat peut accorder une rétribution spéciale individuelle
+ou collective, sous forme de prime d’équipe, aux fonctionnaires qui rendent à
+leur employeur des services remarquables.
+Service de piquet
+
+Art. 40a32) Le service de piquet est traité dans un arrêté séparé.
+
+CHAPITRE 5A33)
 Dispositions concernant les directions d’école et certaines
 fonctions particulières
 Classification des
@@ -1133,7 +1140,7 @@ direction
 l’enseignement
 postobligatoire
 
-Art. 40b33) La classification des fonctions de l’enseignement postobligatoire
+Art. 40b34) La classification des fonctions de l’enseignement postobligatoire
 est la suivante:
 Classes D2 – D1
 directrices et directeurs des lycées cantonaux
@@ -1160,14 +1167,32 @@ bâtiment, Colombier.
 2. de la scolarité
 obligatoire
 
-Art. 40c34) 1Les membres de direction de la scolarité obligatoire sont répartis
+Art. 40c35) 1Les membres de direction de la scolarité obligatoire sont répartis
 dans deux fonctions:
 a) directrice ou directeur de centre;
 b) directrice ou directeur adjoint-e de centre.
+31)
+
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1 er janvier 2010
+33) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et
+modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+34) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et
+modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+35) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et
+modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+32)
+
+13
+
+152.511.10
 2
 
 La collocation des membres de direction de la scolarité obligatoire est définie
 comme suit:
+
+Cas spéciaux
+
 - directrice ou directeur de centre
 
 Classe S
@@ -1177,21 +1202,7 @@ de centre
 
 Classe P
 
-32)
-
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et
-modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-33) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013 et
-modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-34) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et
-modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
-
-13
-
-152.511.10
-Cas spéciaux
-
-Art. 40d35) 1Le Conseil d'Etat détermine le traitement et les obligations
+Art. 40d36) 1Le Conseil d'Etat détermine le traitement et les obligations
 horaires des membres du personnel enseignant qui, en raison de la nature
 spéciale de leur fonction, ne figurent pas dans le présent règlement.
 2
@@ -1203,7 +1214,7 @@ que celles des maîtres de pratique.
 Cas particulier de
 collocation
 
-Art. 40e36) 1Lorsqu'un membre du personnel enseignant, titulaire des titres
+Art. 40e37) 1Lorsqu'un membre du personnel enseignant, titulaire des titres
 d'enseignement requis dans les différentes disciplines concernées, dispense
 des disciplines générales et qu'il est chargé, jusqu'à concurrence d'un
 cinquième de poste, de leçons de discipline/s spéciale/s, il est rétribué, pour la
@@ -1219,7 +1230,7 @@ Conservatoire de
 musique
 neuchâtelois
 
-Art. 40f37) Les classes de traitement des membres de direction, des déléguée-s et des chargé-e-s de mission du Conservatoire de musique neuchâtelois
+Art. 40f38) Les classes de traitement des membres de direction, des déléguée-s et des chargé-e-s de mission du Conservatoire de musique neuchâtelois
 sont les suivantes:
 -
 
@@ -1228,9 +1239,9 @@ directeur ou directrice adjoint-e: classe P;
 délégué-e: classe G;
 chargé-e de mission: classe G.
 
-CHAPITRE 638)
+CHAPITRE 639)
 Dispositions transitoires
-Art. 4139) 1Lors du passage dans la nouvelle échelle, les postes des
+Art. 4140) 1Lors du passage dans la nouvelle échelle, les postes des
 fonctionnaires demeurent dans la même classe de traitement.
 2
 
@@ -1242,24 +1253,22 @@ classes de traitement et les nouvelles.
 Les fonctionnaires et membres du personnel enseignant dont la décision
 d’engagement mentionne un traitement forfaitaire voient leur traitement
 inchangé.
-Art. 41a40) 1Le traitement de base à 100%, sans allocations, sans rétribution
-complémentaire et sans réduction pour absence de titre sera pris comme
-référence dans la nouvelle grille et ajusté à l’échelon correspondant à un
-traitement égal ou directement supérieur.
-
-35)
+36)
 
 Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et
 modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-36) Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
-37) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
-38) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-39) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+37) Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+38) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+39) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 40) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 
 14
 
 152.511.10
+Art. 41a41) 1Le traitement de base à 100%, sans allocations, sans rétribution
+complémentaire et sans réduction pour absence de titre sera pris comme
+référence dans la nouvelle grille et ajusté à l’échelon correspondant à un
+traitement égal ou directement supérieur.
 1bis
 
 Pour le personnel enseignant, les augmentations annuelles automatiques
@@ -1359,22 +1368,27 @@ Les fonctionnaires dont le traitement actuel excède le maximum de leur classe
 dans la nouvelle échelle de traitement bénéficieront, dès le 1er janvier 2018,
 d'une progression selon le principe d'un échelon forfaitaire de 0.5% durant 4
 ans, à concurrence du maximum de leur classe dans l’ancienne grille.
+
+41)
+
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+
+15
+
+152.511.10
 S’agissant de la nouvelle grille pour les membres du personnel enseignant,
 certains échelons entreront en vigueur ultérieurement. Il s’agit des échelons
 22, 23, 24 et 25 de la classe B, 23, 24 et 25 des classes C et D, 24 et 25 des
 classes E et F et de l’échelon 25 des classes G, H et I.
 6
 
-15
-
-152.511.10
 Titulaires d’un
 Master en
 éducation
 physique et
 sportive
 
-Art. 41b41) 1Dès la rentrée scolaire 2017-2018, pour l’enseignement de
+Art. 41b42) 1Dès la rentrée scolaire 2017-2018, pour l’enseignement de
 l’éducation physique et sportive, les enseignant-e-s titulaires d’un Master
 universitaire reconnu pour l’enseignement en éducation physique et sportive
 passent dans la classe de traitement K ou M conformément aux tableaux
@@ -1396,26 +1410,26 @@ requis, le nombre d’échelons est attribué conformément au barème de l’ar
 26a, alinéa 1.
 4
 
-CHAPITRE 6A42)
+CHAPITRE 6A43)
 Dispositions finales
 Abrogation
 
-Art. 4243) Sont abrogés:
+Art. 4244) Sont abrogés:
 a) le règlement d'application pour le personnel des établissements
 d'enseignement public, de la loi concernant le statut général du personnel
-relevant du budget de l'Etat, du 14 juillet 198244);
+relevant du budget de l'Etat, du 14 juillet 198245);
 b) l’arrêté fixant la classification de fonction des maîtres d’éducation physique
 et sportive (EPS) en possession d’un titre universitaire ou HES, du 23 juin
-200445).
+200446).
 
-41)
+42)
 
 Introduit par A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
-Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
-43) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-44) RLN VIII 373
-45) FO 2004 N° 49
-42)
+Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+44) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+45) RLN VIII 373
+46) FO 2004 N° 49
+43)
 
 16
 
@@ -1927,7 +1941,7 @@ Années de scolarité
 
 152.511.10
 
-446)
+447)
 
 Master
 universitaire ou
@@ -2014,7 +2028,7 @@ Classe B
 *en lien avec la/les discipline/s enseignée/s. **Sous réserve des titulaires d’un Master universitaire en éducation physique et sportive ou d’un titre jugé équivalent qui sont classifié-e-s en classe K, indice 30, selon
 les modalités définies à l’article 41b
 
-46)
+47)
 
 Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
 
@@ -2147,7 +2161,7 @@ Classe E
 
 152.511.10
 
-Lycées et fonctions couvrant l'ensemble du post-obligatoire47)
+Lycées et fonctions couvrant l'ensemble du post-obligatoire48)
 Bureautique – ICA : information-communication et administration / CEP : Certificat d'Education Physique / corres. : correspondance / ECTS : European Credit Transfer and Accumulation System / EFSM : Ecole
 Fédéral de Sport de Macolin / ens. : enseignement / HEP : Haute Ecole Pédagogique / HES : Haute Ecole Spécialisée / mat. : maturité / péd. : pédagogique / prof. : professionnel / uni. : universitaire
 
@@ -2371,7 +2385,7 @@ Classe H
 * en lien avec la/les branche/s enseignée/s / ** L’indice 23 s’applique aux enseignants-e-s nouvellement engagé-e-s dont la rémunération est fixée à l’échelon 00 et 01 en 2017 et 2018, à l’échelon 02 ou inférieur en
 2019, à l’échelon 03 ou inférieur en 2020, et ainsi de suite. ***Sous réserve des titulaires d’un Master universitaire en éducation physique et sportive ou d’un titre jugé équivalent qui sont classifié-e-s en classe M, indice
 30, selon les modalités définies à l’article 41b.
-47)
+48)
 
 Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
 
@@ -2706,7 +2720,7 @@ Non professionnel
 
 Enseignement
 
-Conservatoire de musique neuchâtelois48)
+Conservatoire de musique neuchâtelois49)
 
 8
 
@@ -2722,7 +2736,7 @@ Chargé-e de cours enseignant-e
 
 Stagiaire
 
-48)
+49)
 
 Master en pédagogie
 instrumentale
@@ -2733,6 +2747,6 @@ Minimum de la classe E
 (30)
 - 10% de réduction
 
-Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
 
 24
