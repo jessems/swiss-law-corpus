@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "152.221.121.2"
-title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits- und Fürsorgedirektion"
+title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "fr"
-version: "2018-11-01"
-source: "https://www.lexfind.ch/tolv/127384/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/202061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
 format: "pdf"
 ---
@@ -14,28 +14,28 @@ format: "pdf"
 152.221.121.2
 
 Ordonnance de Direction
-sur la délégation de compétences de la Direction de la santé publique et
-de la prévoyance sociale (ODél SAP)
-du 17.01.2001 (état au 01.11.2018)
+sur la délégation de compétences de la Direction de la santé, des affaires
+sociales et de l’intégration * (ODél DSSI)
+du 17.01.2001 (état au 01.01.2020)
 
-La Direction de la santé publique et de la prévoyance sociale du canton de
+La Direction de la santé, des affaires sociales et de l’intégration du canton de
 Berne,
 vu l’article 43 de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et
-de l’administration (loi d’organisation, LOCA 1)), l’article 5, alinéa 2 de l’ordonnance du 29 novembre 2000 sur l’organisation et les tâches de la Direction de
-la santé publique et de la prévoyance sociale (ordonnance d’organisation SAP,
-OO SAP)2) l’article 19, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
-(LPers3)), les articles 2, alinéa 3, 8, alinéa 2, 12, alinéa 1, 59, 99, alinéa 1, 113,
-alinéa 1, 118, 132, 156, 157, alinéa 1 et 175, alinéa 2, lettre b de l’ordonnance
-du 18 mai 2005 sur le personnel (OPers 4)) et l’article 153, alinéa 1 de l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des prestations
-(OFP5)), *
+de l’administration (loi d’organisation, LOCA) 1), l’article 5, alinéa 2 de l’ordonnance du 29 novembre 2000 sur l’organisation et les tâches de la Direction de
+la santé, des affaires sociales et de l’intégration (ordonnance d’organisation
+DSSI, OO DSSI)2), l’article 19, alinéa 2 de la loi du 16 septembre 2004 sur le
+personnel (LPers)3), les articles 2, alinéa 2, 8, alinéa 2, 12, alinéa 1, 84f, alinéa
+1, 99, alinéa 1, 113, alinéa 1, 132, 156, 157, alinéa 1 et 175, alinéa 2, lettre b
+de l’ordonnance du 18 mai 2005 sur le personnel (OPers) 4) et l’article 153, alinéa 1 de l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des
+prestations (OFP)5), *
 arrête:
 
 1 Champ d'application
 Art. 1
 1
 La présente ordonnance règle la délégation de compétences de la Direction
-de la santé publique et de la prévoyance sociale en matière de personnel et
-d'autorisation de dépenses aux unités de l'administration qui lui sont subordonnées et aux unités administratives assimilées.
+de la santé, des affaires sociales et de l’intégration en matière de personnel et
+d'autorisation de dépenses aux unités de l'administration qui lui sont subordonnées et aux unités administratives assimilées. *
 2
 
 Les règles de compétence selon le droit de rang supérieur ainsi que les droits
@@ -67,16 +67,15 @@ Art. 2
 Création et résiliation des rapports de service
 1. Conseil-exécutif *
 1
-Le Conseil-exécutif est compétent pour créer et résilier les rapports de service des titulaires des postes de cadre cités à l'article 20 OO SAP.
+Le Conseil-exécutif est compétent pour créer et résilier les rapports de service des titulaires des postes de cadre cités à l'article 20 OO DSSI. *
 Art. 3
 
-2. Directeur ou directrice de la santé publique et de la prévoyance
-sociale *
+2. Directeur ou la directrice de la santé, des affaires sociales et de
+l’intégration *
 1
-Le directeur ou la directrice de la santé publique et de la prévoyance sociale
-est compétente pour créer et résilier les rapports de service des titulaires des
-autres postes, pour autant que cette compétence ne soit pas déléguée par la
-présente ordonnance.
+Le directeur ou la directrice de la santé, des affaires sociales et de l’intégration est compétente pour créer et résilier les rapports de service des titulaires
+des autres postes, pour autant que cette compétence ne soit pas déléguée par
+la présente ordonnance. *
 Art. 4
 3. Administration centrale *
 1
@@ -144,22 +143,22 @@ pour ce qui est du personnel des offices, et à l’organe compétent des unité
 administratives assimilées selon leur règlement interne pour ce qui est de leur
 personnel:
 a
-b
+b*
 c
 d
-e
+e*
 f
 g
 h
 
 autorisation de travailler en dehors des locaux de service (art. 8, al. 2
 OPers);
-autorisation de congés payés pour une cure thermale ou une convalescence prescrites par un médecin (art. 59 OPers);
+…
 autorisation de conversion de la prime de fidélité en rémunération (art. 99,
 al. 1 OPers);
 autorisation d’utiliser des véhicules automobiles privés pour raisons de
 service (art. 113, al. 1 OPers);
-décision d’ordonner un service de garde (art. 118 OPers);
+décision d’ordonner un service de garde (art. 84f, al. 1 OPers);
 décision d’ordonner des heures supplémentaires (art. 132 OPers);
 autorisation de congés payés de courte durée (art. 156 OPers);
 autorisation de congés non payés n’excédant pas un mois (art. 157, al. 1
@@ -188,12 +187,13 @@ OPers).
 
 3 Compétences en matière d'autorisation de dépenses
 Art. 9 *
+
+Directeur ou la directrice de la santé, des affaires sociales et de
+l’intégration *
 1
-Le directeur ou la directrice de la santé publique et de la prévoyance sociale
-autorise toutes les dépenses dont l’autorisation relève de la compétence de la
-Direction en vertu de l’article 152, alinéa 1 OFP ou selon les dispositions de la
-législation spéciale, pour autant que cette compétence n’ait pas été déléguée à
-des unités administratives subordonnées ou à des unités administratives assimilées en vertu des articles 10 et 11 de la présente ordonnance. *
+Le directeur ou la directrice de la santé, des affaires sociales et de l’intégration autorise toutes les dépenses dont l’autorisation relève de la compétence
+de la Direction en vertu de l’article 152, alinéa 1 OFP ou selon les dispositions
+de la législation spéciale, pour autant que cette compétence n’ait pas été déléguée à des unités administratives subordonnées ou à des unités administratives assimilées en vertu des articles 10 et 11 de la présente ordonnance. *
 Art. 10 *
 Secrétariat général et offices
 1
@@ -219,12 +219,13 @@ qu’aux responsables des secteurs et services qui leur sont subordonnés. *
 
 Les chefs et cheffes d'office autorisent tous les crédits d’engagement relevant
 de leurs domaines de compétence pour des subventions d’exploitation versées
-à des organismes responsables proposant des prestations d’aide sociale institutionnelle, dans la mesure où il leur incombe de conclure les contrats ou mandats de prestations avec lesdits organismes responsables. L'alinéa 4 est réservé. *
+à des organismes responsables proposant des prestations d’aide sociale institutionnelle, dans la mesure où il leur incombe de conclure les contrats ou man dats de prestations avec lesdits organismes responsables. L'alinéa 4 est réservé. *
 4
 
-Ils soumettent périodiquement au directeur ou à la directrice de la santé publique et de la prévoyance sociale une liste des crédits d’engagement visés à
-l’alinéa 3 qui sont prévus. Le directeur ou la directrice de la santé publique et
-de la prévoyance sociale peut refuser certains crédits d’engagement dans le
+Ils soumettent périodiquement au directeur ou à la directrice de la santé, des
+affaires sociales et de l’intégration une liste des crédits d’engagement visés à
+l’alinéa 3 qui sont prévus. Le directeur ou la directrice de la santé, des affaires
+sociales et de l’intégration peut refuser certains crédits d’engagement dans le
 délai convenu avec le chef ou la cheffe d’office. *
 Art. 11 *
 Unités administratives assimilées
@@ -242,13 +243,9 @@ dépenses liées périodiques inférieures ou égales à 200 000 francs.
 Le règlement interne peut prévoir que tout ou partie de ces compétences
 soient déléguées aux suppléants ou suppléantes ou aux responsables des
 secteurs et services subordonnés.
-Art. 12 *
+Art. 12–13 *
 
 …*
-
-Art. 13 *
-
-…
 
 4 Compétences en matière de signature
 Art. 14
@@ -513,14 +510,17 @@ abrogé
 
 152.221.121.2
 Décision
-26.10.2016
-26.10.2016
-17.09.2018
-17.09.2018
-17.09.2018
-17.09.2018
 
 8
+
+26.10.2016
+26.10.2016
+17.09.2018
+17.09.2018
+17.09.2018
+17.09.2018
+26.11.2019
+
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -528,6 +528,29 @@ Entrée en vigueur
 01.11.2018
 01.11.2018
 01.11.2018
+01.01.2020
+
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -541,6 +564,17 @@ Art. 10 al. 1
 Art. 10 al. 2
 Art. 10 al. 3
 Art. 10 al. 4
+Titre de l'acte législatif
+Préambule
+Art. 1 al. 1
+Art. 2 al. 1
+Art. 3
+Art. 3 al. 1
+Art. 8 al. 1, b
+Art. 8 al. 1, e
+Art. 9
+Art. 9 al. 1
+Art. 10 al. 4
 
 modifié
 modifié
@@ -548,6 +582,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 
 16-072
 16-072
@@ -555,6 +590,29 @@ introduit
 18-069
 18-069
 18-069
+19-083
+
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
 
 9
 
@@ -565,11 +623,28 @@ Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+17.01.2001
+26.11.2019
+
+Entrée en vigueur
+01.02.2001
+01.01.2020
+
 Texte législatif
+Titre de l'acte législatif
 Préambule
+Préambule
+Art. 1 al. 1
 Titre 2.1
 Art. 2
+Art. 2 al. 1
 Art. 3
+Art. 3
+Art. 3 al. 1
 Art. 4
 Art. 4 al. 1
 Art. 4 al. 2
@@ -594,7 +669,182 @@ Art. 7 al. 1, c
 Art. 7 al. 1, c
 Art. 8
 Art. 8
+Art. 8 al. 1, b
+Art. 8 al. 1, e
 Art. 9
+Art. 9
+Art. 9 al. 1
+
+première version
+modifié
+
+01-14
+19-083
+
+03.05.2006
+26.11.2019
+26.11.2019
+03.05.2006
+03.05.2006
+26.11.2019
+03.05.2006
+26.11.2019
+26.11.2019
+03.05.2006
+18.09.2015
+03.05.2006
+18.09.2015
+18.09.2015
+03.05.2006
+26.10.2016
+18.09.2015
+26.10.2016
+26.10.2016
+14.02.2005
+14.02.2005
+03.05.2006
+23.06.2003
+03.05.2006
+03.05.2006
+26.10.2016
+18.09.2015
+26.10.2016
+23.06.2003
+18.09.2015
+26.10.2016
+23.06.2003
+03.05.2006
+26.11.2019
+26.11.2019
+03.05.2006
+26.11.2019
+14.02.2005
+
+01.05.2006
+01.01.2020
+01.01.2020
+01.05.2006
+01.05.2006
+01.01.2020
+01.05.2006
+01.01.2020
+01.01.2020
+01.05.2006
+01.12.2015
+01.05.2006
+01.12.2015
+01.12.2015
+01.05.2006
+01.01.2017
+01.12.2015
+01.01.2017
+01.01.2017
+01.01.2005
+01.02.2005
+01.05.2006
+01.09.2003
+01.05.2006
+01.05.2006
+01.01.2017
+01.12.2015
+01.01.2017
+01.09.2003
+01.12.2015
+01.01.2017
+01.09.2003
+01.05.2006
+01.01.2020
+01.01.2020
+01.05.2006
+01.01.2020
+01.01.2005
+
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+titre modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+titre modifié
+modifié
+
+06-60
+19-083
+19-083
+06-60
+06-60
+19-083
+06-60
+19-083
+19-083
+06-60
+15-80
+06-60
+15-80
+15-80
+06-60
+16-072
+15-80
+16-072
+16-072
+05-19
+05-19
+06-60
+03-67
+06-60
+06-60
+16-072
+15-80
+16-072
+03-67
+15-80
+16-072
+03-67
+06-60
+19-083
+19-083
+06-60
+19-083
+05-19
+
+152.221.121.2
+
+10
+
+Elément
+
+Décision
+
 Art. 9 al. 1
 Art. 10
 Art. 10 al. 1
@@ -605,189 +855,8 @@ Art. 10 al. 2
 Art. 10 al. 3
 Art. 10 al. 3
 Art. 10 al. 4
+Art. 10 al. 4
 Art. 11
-
-17.01.2001
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-18.09.2015
-03.05.2006
-18.09.2015
-18.09.2015
-03.05.2006
-26.10.2016
-18.09.2015
-26.10.2016
-26.10.2016
-14.02.2005
-14.02.2005
-03.05.2006
-23.06.2003
-03.05.2006
-03.05.2006
-26.10.2016
-18.09.2015
-26.10.2016
-23.06.2003
-18.09.2015
-26.10.2016
-23.06.2003
-03.05.2006
-03.05.2006
-14.02.2005
-03.05.2006
-08.02.2008
-18.09.2015
-17.09.2018
-18.09.2015
-17.09.2018
-08.02.2008
-17.09.2018
-17.09.2018
-03.05.2006
-
-Entrée en vigueur
-01.02.2001
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.12.2015
-01.05.2006
-01.12.2015
-01.12.2015
-01.05.2006
-01.01.2017
-01.12.2015
-01.01.2017
-01.01.2017
-01.02.2005
-01.01.2005
-01.05.2006
-01.09.2003
-01.05.2006
-01.05.2006
-01.01.2017
-01.12.2015
-01.01.2017
-01.09.2003
-01.12.2015
-01.01.2017
-01.09.2003
-01.05.2006
-01.05.2006
-01.01.2005
-01.05.2006
-01.03.2001
-01.01.2015
-01.11.2018
-01.01.2015
-01.11.2018
-01.03.2001
-01.11.2018
-01.11.2018
-01.05.2006
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-abrogé
-titre modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-
-01-14
-06-60
-06-60
-06-60
-06-60
-06-60
-15-80
-06-60
-15-80
-15-80
-06-60
-16-072
-15-80
-16-072
-16-072
-05-19
-05-19
-06-60
-03-67
-06-60
-06-60
-16-072
-15-80
-16-072
-03-67
-15-80
-16-072
-03-67
-06-60
-06-60
-05-19
-06-60
-08-21
-15-80
-18-069
-15-80
-18-069
-08-21
-18-069
-18-069
-06-60
-
-152.221.121.2
-
-10
-
-Elément
-
-Décision
-
 Art. 11 al. 1
 Art. 11 al. 1
 Art. 11 al. 1, a
@@ -795,6 +864,18 @@ Art. 12
 Art. 12
 Art. 13
 
+26.11.2019
+03.05.2006
+08.02.2008
+18.09.2015
+17.09.2018
+18.09.2015
+17.09.2018
+08.02.2008
+17.09.2018
+17.09.2018
+26.11.2019
+03.05.2006
 18.09.2015
 26.10.2016
 18.09.2015
@@ -803,6 +884,18 @@ Art. 13
 14.02.2005
 
 Entrée en vigueur
+01.01.2020
+01.05.2006
+01.03.2001
+01.01.2015
+01.11.2018
+01.01.2015
+01.11.2018
+01.03.2001
+01.11.2018
+01.11.2018
+01.01.2020
+01.05.2006
 01.01.2015
 01.01.2017
 01.01.2015
@@ -817,10 +910,34 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
 abrogé
 abrogé
 
+19-083
+06-60
+08-21
+15-80
+18-069
+15-80
+18-069
+08-21
+18-069
+18-069
+19-083
+06-60
 15-80
 16-072
 15-80
