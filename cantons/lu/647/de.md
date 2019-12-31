@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 lang: "de"
-version: "2014-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/647/versions/3009/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/647/versions/3500/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9764"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Grundstückgewinnsteuer
 
 (GGStG)
 
-vom 31.10.1961 (Stand 01.07.2014)
+vom 31.10.1961 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -425,7 +425,7 @@ beschliesst:
 
 ###### § 49 \* Aufteilung
 
-<sup>1</sup> Der Steuerertrag, einschliesslich der Bussen, geht zur einen Hälfte an die Einwohnergemeinde und zur andern an den Kanton. \*
+<sup>1</sup> Der Steuerertrag, einschliesslich der Bussen, fällt zu 70 Prozent an den Kanton und zu 30 Prozent an die Einwohnergemeinde, in welcher das Grundstück liegt. \*
 
 <sup>2</sup> Die Einwohnergemeinde, welche die Veranlagung und den Bezug vornimmt, erhält eine vom Regierungsrat festzulegende Veranlagungs- und Inkassoprovision.
 
@@ -566,6 +566,7 @@ G XVI 186
 | Titel 9 | 17.09.1974 | 01.01.1975 | geändert | G XVIII 639 |
 | § 49 | 22.11.1999 | 01.01.2001 | geändert | G 2000 1 |
 | § 49 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 49 Abs. 1 | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
 | § 50 | 17.09.1974 | 01.01.1975 | geändert | G XVIII 639 |
 | § 50 Abs. 1 | 23.01.1995 | 01.07.1995 | geändert | G 1995 67 |
 | § 50 Abs. 2 | 23.01.1995 | 01.07.1995 | geändert | G 1995 67 |
@@ -680,6 +681,7 @@ G XVI 186
 | 09.03.2009 | 01.01.2010 | § 5 Abs. 1, 3. | eingefügt | G 2009 321 |
 | 09.03.2009 | 01.01.2010 | § 13 Abs. 1, 4. | aufgehoben | G 2009 321 |
 | 17.06.2013 | 01.07.2014 | § 28 Abs. 2 | geändert | G 2014 41 |
+| 18.02.2019 | 01.01.2020 | § 49 Abs. 1 | geändert | G 2019-017 |
 
 [^1]: GR 1959 108
 [^2]: Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden alle Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
