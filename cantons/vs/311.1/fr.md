@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "311.1"
-title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
+title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/2494/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/2616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code pénal
 
 (LACP)
 
-du 12.05.2016 (état 01.01.2018)
+du 12.05.2016 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -282,9 +282,9 @@ sont tenus d'informer par écrit le médecin psychiatre membre de la commission 
 
 <sup>2</sup> Ils apprécient de cas en cas si l'état de fait dont ils ont connaissance constitue un fait pertinent au sens de l'ordonnance, sans pour autant transmettre un diagnostic ni se prononcer sur un risque de récidive.
 
-<sup>3</sup> Le médecin psychiatre ainsi avisé informe immédiatement le juge de l'application des peines et mesures (art. 9) et le service (art. 12 al. 1 let. b) sur le fait pertinent qui lui a été signalé, à charge pour l'autorité pénale compétente de prendre les mesures superprovisionnelles et provisionnelles nécessaires.
+<sup>3</sup> Le médecin psychiatre ainsi avisé informe immédiatement le service (art. 12 al. 1 let. b) sur le fait pertinent qui lui a été signalé. Au besoin, le service relaie l'information sans délai, à charge pour l’autorité compétente de prendre les mesures super-provisionnelles et provisionnelles nécessaires. \*
 
-<sup>4</sup> Le service convoque sans délai la commission de dangerosité et la renseigne sur le fait pertinent signalé, à charge pour celle-ci d'évaluer la situation du condamné dangereux et de faire rapport au juge de l'application des peines et mesures et au service.
+<sup>4</sup> Lorsque le service ne peut déterminer de manière catégorique si le détenu signalé représente un danger pour la sécurité publique, il convoque sans délai la commission de dangerosité et la renseigne sur le fait pertinent signalé, à charge pour celle-ci d’évaluer la situation du condamné dangereux et de faire rapport au service. \*
 
 <sup>5</sup> L'autorité administrative ou judiciaire compétente en matière d'exécution de la sanction informe le médecin psychiatre ou le psychologue sur le statut du condamné à l'égard duquel il a un devoir de signalement.
 
@@ -826,6 +826,12 @@ sont tenus d'informer par écrit le médecin psychiatre membre de la commission 
 
 <sup>1</sup> La présente loi s'applique aux affaires et procédures pendantes lors de son entrée en vigueur.
 
+# T2 Disposition transitoire de la modification du 13.09.2019 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Le présent acte législatif s'applique aux affaires et procédures pendantes lors de son entrée en vigueur.
+
 RCV BO/Abl. 24/2016, 40/2017
 
 # Tableau des modifications par date de décision
@@ -833,11 +839,19 @@ RCV BO/Abl. 24/2016, 40/2017
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 12.05.2016 | 01.01.2018 | Acte législatif | première version | BO/Abl. 24/2016, 40/2017 |
+| 13.09.2019 | 01.01.2020 | Art. 28 al. 3 | modifié | RO/AGS 2020-014, 2020-015 |
+| 13.09.2019 | 01.01.2020 | Art. 28 al. 4 | modifié | RO/AGS 2020-014, 2020-015 |
+| 13.09.2019 | 01.01.2020 | Titre T2 | introduit | RO/AGS 2020-014, 2020-015 |
+| 13.09.2019 | 01.01.2020 | Art. T2-1 | introduit | RO/AGS 2020-014, 2020-015 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 12.05.2016 | 01.01.2018 | première version | BO/Abl. 24/2016, 40/2017 |
+| Art. 28 al. 3 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-014, 2020-015 |
+| Art. 28 al. 4 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-014, 2020-015 |
+| Titre T2 | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-014, 2020-015 |
+| Art. T2-1 | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-014, 2020-015 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.

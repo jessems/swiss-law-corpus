@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "311.1"
-title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
+title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/2494/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/2616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strafgesetzbuch
 
 (EGStGB)
 
-vom 12.05.2016 (Stand 01.01.2018)
+vom 12.05.2016 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -282,9 +282,9 @@ sind dazu verpflichtet, den Psychiater, der Mitglied der Kommission zur Beurteil
 
 <sup>2</sup> Sie beurteilen von Fall zu Fall, ob die Fakten, von denen sie Kenntnis haben, einen rechtserheblichen Sachverhalt im Sinne der Verordnung darstellen, ohne dabei eine Diagnose zu übermitteln oder von einem Rückfallrisiko zu sprechen.
 
-<sup>3</sup> Der in Kenntnis gesetzte Psychiater informiert unverzüglich den Straf- und Massnahmenvollzugsrichter (Art. 9) und die Dienststelle (Art. 12 Abs. 1 Bst. b) über den ihm gemeldeten rechtserheblichen Sachverhalt, womit für die zuständige Strafbehörde die Pflicht entsteht, die nötigen superprovisorischen und vorsorglichen Massnahmen zu ergreifen.
+<sup>3</sup> Der in Kenntnis gesetzte Psychiater informiert unverzüglich die Dienststelle (Art. 12 Abs. 1 Bst. b) über den ihm gemeldeten rechtserheblichen Sachverhalt. Wenn nötig, leitet die Dienststelle die Information unverzüglich weiter, womit für die zuständige Behörde die Pflicht entsteht, die nötigen superprovisorischen und vorsorglichen Massnahmen zu ergreifen. \*
 
-<sup>4</sup> Die Dienststelle beruft unverzüglich die Kommission zur Beurteilung der Gemeingefährlichkeit ein und informiert sie über den gemeldeten rechtserheblichen Sachverhalt, womit für die Kommission die Pflicht entsteht, die Situation des gefährlichen Verurteilten neu einzuschätzen und dem Straf- und Massnahmenvollzugsrichter sowie der Dienststelle Bericht zu erstatten.
+<sup>4</sup> Kann die Dienststelle nicht eindeutig feststellen, ob der gemeldete Verurteilte eine Gefahr für die öffentliche Sicherheit darstellt, beruft sie unverzüglich die Kommission zur Beurteilung der Gemeingefährlichkeit ein und informiert sie über den gemeldeten rechtserheblichen Sachverhalt, womit für die Kommission die Pflicht entsteht, die Situation des gefährlichen Verurteilten neu einzuschätzen und der Dienststelle Bericht zu erstatten. \*
 
 <sup>5</sup> Die für den Straf- und Massnahmenvollzug zuständige Verwaltungs- oder Gerichtsbehörde informiert den Psychiater oder den Psychologen über den Status des Verurteilten, für den er eine Meldepflicht hat.
 
@@ -826,6 +826,12 @@ sind dazu verpflichtet, den Psychiater, der Mitglied der Kommission zur Beurteil
 
 <sup>1</sup> Das vorliegende Gesetz findet auf die bei seinem Inkrafttreten hängigen Strafsachen und Verfahren Anwendung.
 
+# T2 Übergangsbestimmung der Änderung von 13.09.2019 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Der vorliegende Rechtserlass findet auf die bei seinem Inkrafttreten hängigen Strafsachen und Verfahren Anwendung.
+
 CSW BO/Abl. 24/2016, 40/2017
 
 # Änderungstabelle - Nach Beschluss
@@ -833,11 +839,19 @@ CSW BO/Abl. 24/2016, 40/2017
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 12.05.2016 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 24/2016, 40/2017 |
+| 13.09.2019 | 01.01.2020 | Art. 28 Abs. 3 | geändert | RO/AGS 2020-014, 2020-015 |
+| 13.09.2019 | 01.01.2020 | Art. 28 Abs. 4 | geändert | RO/AGS 2020-014, 2020-015 |
+| 13.09.2019 | 01.01.2020 | Titel T2 | eingefügt | RO/AGS 2020-014, 2020-015 |
+| 13.09.2019 | 01.01.2020 | Art. T2-1 | eingefügt | RO/AGS 2020-014, 2020-015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.05.2016 | 01.01.2018 | Erstfassung | BO/Abl. 24/2016, 40/2017 |
+| Art. 28 Abs. 3 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-014, 2020-015 |
+| Art. 28 Abs. 4 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-014, 2020-015 |
+| Titel T2 | 13.09.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-014, 2020-015 |
+| Art. T2-1 | 13.09.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-014, 2020-015 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
