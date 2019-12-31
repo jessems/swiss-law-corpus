@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.10"
 title: "Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Haupt- und Nebensteuern"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.10/versions/3517/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.10/versions/4883/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15551"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Haupt- und Nebensteuern
 
-Vom 05.07.1994 (Stand 01.01.2010)
+Vom 05.07.1994 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -33,11 +33,15 @@ beschliesst:
 
 <sup>1</sup> Nicht fristgerecht bezahlte Steuern und Bussen werden gemahnt. Für jede Mahnung mit Zustellnachweis wird eine Mahngebühr von 50 Franken erhoben.
 
+###### § 2<sup>ter</sup>\* 4. Verrechnung
+
+<sup>1</sup> Rückzahlbare Steuerguthaben können mit sämtlichen Forderungen verrechnet werden, für deren Bezug das kantonale Steueramt zuständig ist. Auf Gesuch hin erlässt das Steueramt eine anfechtbare Verfügung.
+
 # 2. Fälligkeit
 
 ###### § 3 1. Direkte Staatssteuern a) Verfalltag und Fälligkeitstermine\*
 
-<sup>1</sup> Die direkten Staatssteuern der natürlichen Personen verfallen am 31. Juli der Steuerperiode, jene der juristischen Personen sieben Monate nach Beginn der Steuerperiode (Verfalltag).\*
+<sup>1</sup> Die direkten Staatssteuern der natürlichen Personen verfallen am 31. Juli der Steuerperiode, jene der juristischen Personen am 31. Juli des Kalenderjahres, in welchem die Steuerperiode endet (Verfalltag).\*
 
 <sup>2</sup> Vorbehalten sind die besonderen Fälligkeitstermine nach § 177 Absätze 3-5 des Gesetzes.
 
@@ -45,7 +49,7 @@ beschliesst:
 
 ###### § 4\* b) Vorbezug und Abrechnung
 
-<sup>1</sup> Als Vorbezug wird der Steuerbetrag gemäss der letzten Veranlagung oder der mutmasslich geschuldete Betrag in Rechnung gestellt. Natürliche Personen erhalten die Vorbezugsrechnung bis Ende April der Steuerperiode, bei Zuzug im Verlaufe der Steuerperiode innert vier Monaten seit Zuzug. Juristischen Personen wird die Vorbezugsrechnung zwei Monate vor dem Verfalltag zugestellt. Vorbezüge unter 300 Franken werden nicht in Rechnung gestellt.
+<sup>1</sup> Als Vorbezug wird der Steuerbetrag gemäss der letzten Veranlagung oder der mutmasslich geschuldete Betrag in Rechnung gestellt. Natürliche und juristische Personen erhalten die Vorbezugsrechnung bis Ende April der Steuerperiode, bei Zuzug im Verlaufe der Steuerperiode innert vier Monaten seit Zuzug. Vorbezüge unter 300 Franken werden nicht in Rechnung gestellt.\*
 
 <sup>2</sup> Die Steuerpflichtigen erhalten Gelegenheit, den Vorbezug auf einmal oder in drei Raten zu bezahlen.
 
@@ -187,6 +191,9 @@ GS 94, 203
 | 29.10.2007 | 01.01.2008 | § 19 | aufgehoben | - |
 | 24.08.2009 | 01.01.2010 | § 9 Abs. 1 | geändert | - |
 | 24.08.2009 | 01.01.2010 | § 13 Abs. 1 | geändert | - |
+| 29.10.2019 | 01.01.2020 | § 2<sup>ter</sup> | eingefügt | GS 2019, 40 |
+| 29.10.2019 | 01.01.2020 | § 3 Abs. 1 | geändert | GS 2019, 40 |
+| 29.10.2019 | 01.01.2020 | § 4 Abs. 1 | geändert | GS 2019, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -197,10 +204,13 @@ GS 94, 203
 | § 1 | 29.10.2007 | 01.01.2008 | aufgehoben | - |
 | § 2 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
 | § 2<sup>bis</sup> | 29.10.2007 | 01.01.2008 | eingefügt | - |
+| § 2<sup>ter</sup> | 29.10.2019 | 01.01.2020 | eingefügt | GS 2019, 40 |
 | § 3 | 04.07.2000 | 01.01.2001 | Sachüberschrift geändert | - |
 | § 3 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 3 Abs. 1 | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
 | § 3 Abs. 3 | 04.07.2000 | 01.01.2001 | geändert | - |
 | § 4 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 4 Abs. 1 | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
 | § 5 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
 | § 7 Abs. 1, a) | 04.07.2000 | 01.01.2001 | geändert | - |
 | § 7 Abs. 2 | 04.07.2000 | 01.01.2001 | aufgehoben | - |
