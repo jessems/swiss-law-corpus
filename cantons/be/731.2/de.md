@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.2"
 title: "Gesetz über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/107557/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/107561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20348"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über das öffentliche Beschaffungswesen (ÖBG)
-vom 11.06.2002 (Stand 01.10.2014)
+vom 11.06.2002 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -40,6 +40,7 @@ an denen er beteiligt ist,
 b
 die Gemeinden nach Artikel 2 des Gemeindegesetzes vom 16. März 1998
 (GG)2), ihre Anstalten und die öffentlich-rechtlichen Körperschaften, an denen sie beteiligt sind,
+b1 * die Landeskirchen und ihre regionalen Einheiten nach Artikel 1 bzw. Artikel 9 des Gesetzes vom 21. März 2018 über die bernischen Landeskirchen (Landeskirchengesetz, LKG)3),
 c
 die Organisationen und Unternehmen, gleich welcher Rechtsform, die in
 den Sektoren Wasser-, Energie- und Verkehrsversorgung, Abwasser- und
@@ -47,16 +48,13 @@ Abfallentsorgung sowie im Telekommunikationsbereich tätig sind und
 durch Körperschaften nach Buchstabe a oder b mehrheitlich beherrscht
 werden oder von diesen mit ausschliesslichen oder besonderen Rechten,
 insbesondere Konzessionen, ausgestattet sind,
-d
-private Vergabestellen für Objekte und Leistungen, die mit mehr als 50
-Prozent der Gesamtkosten von Bund, Kanton oder Gemeinden subventioniert werden.
-2
-Die Auftraggeberinnen und Auftraggeber nach Absatz 1 haben im Rahmen
-dieses Gesetzes Verfügungsbefugnis.
+
 1)
 
 Siehe BAG 02-92 S. 17 ff.
 BSG 170.11
+3)
+BSG 410.11
 * Änderungstabellen am Schluss des Erlasses
 02-92
 2)
@@ -65,6 +63,13 @@ BSG 170.11
 
 2
 
+d
+
+private Vergabestellen für Objekte und Leistungen, die mit mehr als 50
+Prozent der Gesamtkosten von Bund, Kanton oder Gemeinden subventioniert werden.
+2
+Die Auftraggeberinnen und Auftraggeber nach Absatz 1 haben im Rahmen
+dieses Gesetzes Verfügungsbefugnis.
 3
 
 Erhalten Behörden, Organisationen oder Unternehmen nach Absatz 1 im
@@ -100,13 +105,23 @@ Freihändiges Verfahren
 1
 Der Auftrag kann im freihändigen Verfahren vergeben werden,
 a
+b
+
+1)
 
 in Fällen von Artikel XV Ziffer 1 des Übereinkommens vom 15. April 1994
 über das öffentliche Beschaffungswesen (GATT)1),
-b
 wenn die Schwellenwerte des Einladungsverfahrens oder die tieferen
 kommunalen Schwellenwerte nicht erreicht werden.
+
+SR 0.632.231.422
+
+3
+
+731.2
+
 2
+
 Der Entscheid über die Durchführung des freihändigen Verfahrens nach Absatz 1 Buchstabe a ist vor dem Zuschlag auf der Website des Vereins für ein
 Informationssystem über das öffentliche Beschaffungswesen in der Schweiz
 (http://www.simap.ch) zu veröffentlichen, wenn die Schwellenwerte des offenen
@@ -114,20 +129,11 @@ und des selektiven Verfahrens erreicht werden. *
 3
 
 a
-
-1)
+b
 
 Auf eine Veröffentlichung kann verzichtet werden, wenn
 die Beschaffung auf Grund unvorhersehbarer Ereignisse so dringlich wird,
 dass kein offenes oder selektives Verfahren durchgeführt werden kann,
-SR 0.632.231.422
-
-3
-
-731.2
-
-b
-
 die Auftraggeberin oder der Auftraggeber Güter im Rahmen einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis beschaffen kann, der
 erheblich unter den üblichen Preisen liegt, insbesondere bei Liquidationsverkäufen.
 
@@ -145,23 +151,30 @@ b
 c
 d
 
+e
+f
+g
+h
+i
+
 die geforderten Eignungskriterien nicht mehr erfüllt,
 der Auftraggeberin oder dem Auftraggeber falsche Auskünfte erteilt hat,
 Steuern oder Sozialabgaben nicht bezahlt hat,
 ihrem oder seinem Personal nicht Arbeitsbedingungen bietet, welche namentlich hinsichtlich Entlöhnung, Lohngleichheit für Mann und Frau sowie
 Sozialleistungen der Gesetzgebung und dem Gesamtarbeitsvertrag der
 Branche entsprechen,
-e
 Abreden getroffen hat, die den wirksamen Wettbewerb beseitigen oder erheblich beeinträchtigen,
-f
 die Einhaltung der schweizerischen und bernischen Umweltschutzgesetzgebung im Rahmen der Produktion nicht gewährleisten kann,
-g
 im Konkurs ist,
-h
 das Selbstdeklarationsblatt nicht wahrheitsgetreu ausgefüllt hat,
-i
 für eine richtige Vertragserfüllung keine Gewähr mehr bieten kann.
+
+731.2
+
+4
+
 2
+
 In schwer wiegenden Fällen kann die Auftraggeberin oder der Auftraggeber
 die Zuschlagsempfängerin oder den Zuschlagsempfänger zusätzlich für eine
 Dauer von bis zu fünf Jahren von ihren oder seinen künftigen Vergabeverfahren ausschliessen.
@@ -170,11 +183,6 @@ Beizug von Subunternehmen
 1
 Die Zuschlagsempfängerin oder der Zuschlagsempfänger hat der Auftraggeberin oder dem Auftraggeber Art und Umfang der Arbeiten, die untervergeben
 werden sollen, sowie Namen und Sitz der an der Ausführung des Auftrags beteiligten Unternehmen bekannt zu geben.
-
-731.2
-
-4
-
 2
 
 Die Auftraggeberin oder der Auftraggeber hat vertraglich sicherzustellen, dass
@@ -214,22 +222,24 @@ Folgende Verfügungen sind nur anfechtbar, wenn die Schwellenwerte des
 Einladungsverfahrens oder die tieferen kommunalen Schwellenwerte erreicht
 werden:
 a
+
+die Ausschreibung des Auftrags,
+
+5
+
+731.2
+
 b
 c
 d
 e
 f
 
-die Ausschreibung des Auftrags,
 der Zuschlag,
 der Abbruch des Verfahrens,
 die Auswahl der Teilnehmerinnen und Teilnehmer im selektiven Verfahren,
 der Ausschluss vom Vergabeverfahren,
 der Widerruf des Zuschlags.
-
-5
-
-731.2
 
 Art. 12
 2. Rechtsmittel bei kantonalen Aufträgen
@@ -265,15 +275,20 @@ Art. 14
 Die Beschwerdefrist beträgt zehn Tage.
 2
 
-Mit Beschwerde können gerügt werden:
-
 a
+b
 
+Mit Beschwerde können gerügt werden:
 Rechtsverletzungen, einschliesslich Rechtsfehler bei der Ausübung des
 Ermessens,
-b
 unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes.
+
+731.2
+
+6
+
 3
+
 Die Beschwerde hat keine aufschiebende Wirkung. Im Übrigen gilt Artikel 17
 der interkantonalen Vereinbarung.
 4
@@ -281,14 +296,6 @@ der interkantonalen Vereinbarung.
 Schadenersatzansprüche auf Grund von Artikel 10 sind im Klageverfahren
 nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
 (VRPG)1) geltend zu machen.
-1)
-
-BSG 155.21
-
-731.2
-
-6
-
 Art. 15
 Ausführungsbestimmungen, Änderungen, Austritt
 1
@@ -322,8 +329,10 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 3938 vom 20. November 2002:
 Inkraftsetzung auf den 1. Januar 2003
 
+1)
 2)
 
+BSG 155.21
 BSG 641.1
 
 7
@@ -341,6 +350,7 @@ Beschluss
 21.01.2014
 21.01.2014
 21.01.2014
+21.03.2018
 
 Inkrafttreten
 01.01.2003
@@ -352,6 +362,7 @@ Inkrafttreten
 01.10.2014
 01.10.2014
 01.10.2014
+01.01.2020
 
 Element
 Erlass
@@ -363,6 +374,7 @@ Art. 4 Abs. 1
 Art. 4 Abs. 2
 Art. 5
 Art. 6 Abs. 2
+Art. 2 Abs. 1, b1
 
 Änderung
 Erstfassung
@@ -374,6 +386,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 
 BAG-Fundstelle
 02-92
@@ -385,6 +398,7 @@ BAG-Fundstelle
 14-62
 14-62
 14-62
+18-062
 
 731.2
 
@@ -393,6 +407,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1, b1
 Art. 3
 Art. 4
 Art. 4 Abs. 1
@@ -404,6 +419,7 @@ Art. 13 Abs. 1
 
 Beschluss
 11.06.2002
+21.03.2018
 21.01.2014
 21.01.2014
 21.01.2014
@@ -415,6 +431,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2003
+01.01.2020
 01.10.2014
 01.10.2014
 01.10.2014
@@ -426,6 +443,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -437,6 +455,7 @@ geändert
 
 BAG-Fundstelle
 02-92
+18-062
 14-62
 14-62
 14-62

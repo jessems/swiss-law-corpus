@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.2"
 title: "Gesetz über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/107557/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/107561/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20348"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les marchés publics (LCMP)
-du 11.06.2002 (état au 01.10.2014)
+du 11.06.2002 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -41,21 +41,20 @@ b
 les communes au sens de l'article 2 de la loi du 16 mars 1998 sur les
 communes (LCo)2), leurs établissements et les collectivités de droit public
 auxquelles elles participent;
+b1 * les Eglises nationales et leurs entités régionales au sens respectivement
+de l’article 1 et de l’article 9 de la loi du 21 mars 2018 sur les Eglises nationales bernoises (loi sur les Eglises nationales, LEgN) 3),
 c
 les organisations ou entreprises, de quelque forme juridique que ce soit,
 opérant dans les secteurs de l'eau, de l'énergie, des transports, des eaux
 usées, des déchets ou des télécommunications et contrôlées majoritairement par une collectivité mentionnée aux lettres a ou b, ou dans la mesure où elles bénéficient de droits exclusifs ou spéciaux, en particulier de
 concessions, attribués par une telle collectivité;
-d
-les entités privées mettant en soumission des objets et des services dont
-les coûts totaux sont subventionnés à plus de 50 pour cent par la Confédération, le canton ou les communes.
-2
-Les adjudicateurs ou les adjudicatrices au sens de l'alinéa 1 ont compétence
-de décision dans le cadre de la présente loi.
+
 1)
 
 cf. ROB 02–92, p 17ss
 RSB 170.11
+3)
+RSB 410.11
 * Tableaux des modifications à la fin du document
 02-92
 2)
@@ -64,6 +63,13 @@ RSB 170.11
 
 2
 
+d
+
+les entités privées mettant en soumission des objets et des services dont
+les coûts totaux sont subventionnés à plus de 50 pour cent par la Confédération, le canton ou les communes.
+2
+Les adjudicateurs ou les adjudicatrices au sens de l'alinéa 1 ont compétence
+de décision dans le cadre de la présente loi.
 3
 
 Si, dans le cadre d'un appel d'offres public, le marché est adjugé à des autorités, à des organisations ou à des entreprises figurant à l'alinéa 1, ces adjudicataires sont dispensés d'ouvrir une nouvelle procédure d'adjudication pour
@@ -116,24 +122,20 @@ en
 Suisse
 (http://www.simap.ch), si les seuils de la procédure ouverte et de la procédure
 sélective sont atteints. *
-3
-
-a
-
 1)
-
-Il peut être renoncé à une publication quand
-en raison d'événements imprévisibles, l'urgence du marché est telle qu'il
-est impossible de suivre une procédure ouverte ou sélective;
 
 RS 0.632.231.422
 
 3
+3
 
-731.2
-
+a
 b
 
+731.2
+Il peut être renoncé à une publication quand
+en raison d'événements imprévisibles, l'urgence du marché est telle qu'il
+est impossible de suivre une procédure ouverte ou sélective;
 l'adjudicateur ou l'adjudicatrice peut acquérir des biens à un prix nettement inférieur aux prix usuels à la faveur d'une offre avantageuse de durée limitée, en particulier en cas de liquidations.
 
 Art. 7
@@ -173,6 +175,11 @@ n'offre pas la garantie d'une exécution correcte du contrat.
 2
 Dans les cas graves, l'adjudicateur ou l'adjudicatrice peut en outre exclure
 l'adjudicataire de ses procédures d'adjudication futures pour une durée maximale de cinq ans.
+
+731.2
+
+4
+
 Art. 9
 Sous-traitance
 1
@@ -180,11 +187,6 @@ L'adjudicataire doit donner des précisions à l'adjudicateur ou l'adjudicatrice
 sur la nature et l'importance des travaux qui doivent être sous-traités, ainsi que
 lui communiquer le nom et le siège des entrepreneurs participant à l'exécution
 du mandat.
-
-731.2
-
-4
-
 2
 
 L'adjudicateur ou l'adjudicatrice doit s'assurer contractuellement que tous les
@@ -229,18 +231,18 @@ b
 c
 d
 e
-f
 
 l'appel d'offres,
 l'adjudication,
 l'interruption de la procédure,
 le choix des participants et des participantes à la procédure sélective,
 l'exclusion de la procédure d'adjudication,
-la révocation de l'adjudication.
 
 5
+f
 
 731.2
+la révocation de l'adjudication.
 
 Art. 12
 2. Voies de droit pour les marchés cantonaux
@@ -280,9 +282,9 @@ Art. 14
 Le délai de recours est de dix jours.
 2
 
-Les griefs suivants peuvent être invoqués dans le recours:
-
 a
+
+Les griefs suivants peuvent être invoqués dans le recours:
 
 les violations du droit, y compris celles qui sont commises dans l'exercice
 du pouvoir d'appréciation,
@@ -290,19 +292,16 @@ b
 la constatation inexacte ou incomplète des faits.
 3
 Le recours n'a pas d'effet suspensif. Pour le surplus, l'article 17 de l'accord intercantonal est applicable.
-4
-
-Il convient de faire valoir les prétentions en dommages-intérêts au sens de
-l'article 10 selon la procédure d'action prévue par la loi du 23 mai 1989 sur la
-procédure et la juridiction administratives (LPJA)1).
-1)
-
-RSB 155.21
 
 731.2
 
 6
 
+4
+
+Il convient de faire valoir les prétentions en dommages-intérêts au sens de
+l'article 10 selon la procédure d'action prévue par la loi du 23 mai 1989 sur la
+procédure et la juridiction administratives (LPJA)1).
 Art. 15
 Dispositions d'exécution, modifications, dénonciation
 1
@@ -316,7 +315,7 @@ alinéa 2 de l'accord intercantonal.
 Art. 16
 Modification d'un acte législatif
 1
-La loi du 16 septembre 1992 sur les subventions cantonales (LCSu) 1) est modifiée comme suit:
+La loi du 16 septembre 1992 sur les subventions cantonales (LCSu) 2) est modifiée comme suit:
 Art. 17
 Abrogation d'un acte législatif
 1
@@ -337,7 +336,9 @@ ACE n° 3938 du 20 novembre 2002:
 entrée en vigueur le 1er janvier 2003
 
 1)
+2)
 
+RSB 155.21
 RSB 641.1
 
 7
@@ -355,6 +356,7 @@ Décision
 21.01.2014
 21.01.2014
 21.01.2014
+21.03.2018
 
 Entrée en vigueur
 01.01.2003
@@ -366,6 +368,7 @@ Entrée en vigueur
 01.10.2014
 01.10.2014
 01.10.2014
+01.01.2020
 
 Elément
 
@@ -382,6 +385,7 @@ Art. 4 al. 1
 Art. 4 al. 2
 Art. 5
 Art. 6 al. 2
+Art. 2 al. 1, b1
 
 première version
 modifié
@@ -392,6 +396,7 @@ modifié
 modifié
 abrogé
 modifié
+introduit
 
 02-92
 04-56
@@ -402,6 +407,7 @@ modifié
 14-62
 14-62
 14-62
+18-062
 
 731.2
 
@@ -413,6 +419,7 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 1, b1
 Art. 3
 Art. 4
 Art. 4 al. 1
@@ -423,6 +430,7 @@ Art. 6 al. 2
 Art. 13 al. 1
 
 11.06.2002
+21.03.2018
 21.01.2014
 21.01.2014
 21.01.2014
@@ -434,6 +442,7 @@ Art. 13 al. 1
 
 Entrée en vigueur
 01.01.2003
+01.01.2020
 01.10.2014
 01.10.2014
 01.10.2014
@@ -448,6 +457,7 @@ Modification
 Référence ROB
 
 première version
+introduit
 modifié
 titre modifié
 modifié
@@ -458,6 +468,7 @@ modifié
 modifié
 
 02-92
+18-062
 14-62
 14-62
 14-62
