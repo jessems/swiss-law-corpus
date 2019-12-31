@@ -3,273 +3,237 @@ jurisdiction: "TG"
 number: "411.61"
 title: "Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/90499/de"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.61/versions/2467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18219"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.61
 
 Gesetz über Beitragsleistungen an die Schulgemeinden
+
 (Beitragsgesetz)
-vom 3. März 2010 (Stand 1. Januar 2015)
 
-1. Beitragssystem
-§ 1
-Zweck
-1 Das Gesetz bezweckt die Förderung leistungsfähiger Schulgemeinden und den Abbau der Steuerbelastungsunterschiede durch Beiträge des Kantons an den Besoldungsaufwand und den übrigen Aufwand sowie durch Ausgleichszahlungen finanzstarker Schulgemeinden.
-2 Im Weiteren regelt es die Finanzierung der sonderpädagogischen Massnahmen.
-§ 2
-Eckwerte
-1 Die Eckwerte für die Berechnung der Beiträge sind so festzusetzen, dass es einer
-Volksschulgemeinde möglich ist, den Aufwand mit einem Steuerfuss von 100 % zu
-decken.
-2 Für die Ermittlung der Steuerkraft gelten die Bestimmungen der Verordnung des
-Regierungsrates über das Rechnungswesen der Gemeinden 1).
-§ 3
-Ermittlung des Besoldungsaufwandes
-1 Der Besoldungsaufwand für die Berechnung der Beiträge des Kantons und der
-Ausgleichszahlungen finanzstarker Schulgemeinden wird auf Grund der Anzahl
-Schülerinnen und Schüler am Schulort gemäss § 36 des Gesetzes über die Volksschule2) sowie der Besoldungspauschale und des Zuschlags gemäss den §§ 5 und 6
-dieses Gesetzes ermittelt.
-§ 4
-Ermittlung des übrigen Aufwandes
-1 Der übrige Aufwand für die Berechnung der Beiträge des Kantons wird auf Grund
-der durchschnittlichen Anzahl Schülerinnen und Schüler am Schulort gemäss § 36
-des Gesetzes über die Volksschule und der Betriebspauschale gemäss § 7 dieses Gesetzes ermittelt.
-1)
-2)
+vom 03.03.2010 (Stand 01.01.2020)
 
-131.2
-411.11
+# 1. Beitragssystem
 
-* Änderungstabelle am Schluss des Erlasses
+###### § 1 Zweck
 
-1
+<sup>1</sup> Das Gesetz bezweckt die Förderung leistungsfähiger Schulgemeinden und den Abbau der Steuerbelastungsunterschiede durch kantonale Beiträge an den Besoldungsaufwand und den übrigen Aufwand sowie durch Abschöpfungsbeiträge finanzstarker Schulgemeinden. \*
 
-411.61
+<sup>2</sup> Im Weiteren regelt es die Finanzierung der sonderpädagogischen Massnahmen.
 
-Beitragsleistungen an die Schulgemeinden (Beitragsgesetz)
+###### § 2 Eckwerte
 
-Die durchschnittliche Anzahl Schülerinnen und Schüler ergibt sich aus dem Durchschnitt der drei Jahre, welche dem Beitragsjahr vorangehen.
-2
+<sup>1</sup> Die Eckwerte für die Berechnung der Beiträge sind so festzusetzen, dass es einer Volksschulgemeinde möglich ist, den Aufwand mit einem Steuerfuss von 93 % zu decken. \*
 
-2. Berechnungselemente
-§ 5
-Besoldungspauschale
-1 Die Besoldungspauschale ergibt sich auf Grund der durchschnittlichen Lehrerbesoldung der betreffenden Schulstufe, erhöht um einen Zuschlag für die Besoldungsnebenkosten und Stellvertretungen, sowie der anrechenbaren Besoldung der Schulleitung, erhöht um einen Zuschlag für Besoldungsnebenkosten.
-2 Sie wird vom Regierungsrat pro Schülerin oder Schüler einer Schulstufe festgelegt.
-Er berücksichtigt dabei insbesondere die Stundentafel und die Klassengrössen.
-3 Unabhängig von der Besoldungspauschale wird einer Primarschulgemeinde mit
-Mehrklassen sowie einer Sekundarschulgemeinde grössenabhängig ein zusätzlicher
-Beitrag angerechnet.
-§ 6
-Zuschlag für sonderpädagogische Massnahmen
-1 Zur Deckung der Kosten der sonderpädagogischen Massnahmen wird ein Zuschlag
-zur Besoldungspauschale gewährt. Dieser beträgt im Durchschnitt bei:
-1. * Volksschulgemeinden: 23 %;
-2. * Primarschulgemeinden: 28 %;
-3.
-Sekundarschulgemeinden: 15 %.
-2 Der Zuschlag wird jährlich je nach Anteil ausländischer Schülerinnen und Schüler
-einer Schulgemeinde aus fremdsprachigen Ländern um maximal einen Drittel nach
-oben oder unten angepasst. Der Regierungsrat legt den Prozentsatz fest.
-3 Entstehen einer Schulgemeinde auf Grund nicht beeinflussbarer Faktoren für sonderpädagogische Massnahmen Kosten, die über dem Zuschlag nach Absatz 1 liegen,
-kann das Departement auf Gesuch hin den Zuschlag befristet erhöhen.
-§ 7
-Betriebspauschale
-1 Die Betriebspauschale berechnet sich pro Schülerin oder Schüler einer Schulstufe
-nach dem gesamten übrigen Aufwand aller Schulgemeinden. Dieser enthält:
-1.
-den Sachaufwand für den Unterricht;
-2.
-den Gebäudeaufwand;
-3.
-den Verwaltungsaufwand.
+<sup>2</sup> Für die Ermittlung der Steuerkraft gelten die Bestimmungen der Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden[^1].
 
-2
+<sup>3</sup> Zu den Beitragsleistungen zählen die Beiträge gemäss § 8 und § 9 sowie Beiträge an die Schulgemeinden gemäss § 6 Abs. 3, § 11 und § 13 bis § 15. \*
 
-Beitragsleistungen an die Schulgemeinden (Beitragsgesetz)
+<sup>4</sup> Der Kanton trägt die Hälfte der Beitragsleistungen. Die andere Hälfte wird aus den Abschöpfungsbeiträgen der finanzstarken Gemeinden gemäss § 10 finanziert. \*
 
-411.61
+###### § 3 Ermittlung des Besoldungsaufwandes
 
-Der Gebäudeaufwand wird auf der Basis eines Soll-Raumprogrammes für eine
-durchschnittliche Schulgemeinde ermittelt. Zugrunde gelegt werden eine Abschreibungsdauer gemäss harmonisiertem Rechnungslegungsmodell für die Kantone und
-Gemeinden sowie ein marktüblicher Zinssatz für öffentlich-rechtliche Körperschaften.
-2
+<sup>1</sup> Der Besoldungsaufwand für die Berechnung der Beiträge wird aufgrund der Anzahl Schülerinnen und Schüler am Schulort gemäss § 36 des Gesetzes über die Volksschule[^2] sowie der Besoldungspauschale und des Zuschlags gemäss § 5 und § 6 dieses Gesetzes ermittelt. \*
 
-3. Beiträge
-§ 8
-Beitrag des Kantons an den Besoldungsaufwand
-1 Der Kanton übernimmt den Anteil am Besoldungsaufwand gemäss § 3, welcher
-den Ertrag mit folgenden Steuerprozenten der Schulgemeinde übersteigt:
-1.
-Volksschulgemeinden: 57 %;
-2.
-Primarschulgemeinden: 32 %;
-3.
-Sekundarschulgemeinden: 25 %.
-§ 9
-Beitrag des Kantons an den übrigen Aufwand
-1 Der Kanton übernimmt den Anteil am übrigen Aufwand gemäss § 4 , welcher den
-Ertrag mit folgenden Steuerprozenten der Schulgemeinde übersteigt:
-1.
-Volksschulgemeinden: 43 %;
-2.
-Primarschulgemeinden: 30 %;
-3.
-Sekundarschulgemeinden: 13 %.
-§ 10
-Ausgleichszahlungen
-1 Schulgemeinden, deren Ertrag gemäss § 8 den Besoldungsaufwand gemäss § 3
-übersteigt, leisten 75 % der Differenz als Beitrag an den Kanton zur Finanzierung
-der Beitragsleistungen an die übrigen Schulgemeinden.
-§ 11
-Besondere Belastungen
-1 Hat eine Schulgemeinde auf Grund von Faktoren, die sie nicht beeinflussen kann,
-anerkannte Kosten, die einen Steuerfuss von über 110 % erfordern würden, kann der
-Regierungsrat auf Gesuch hin befristet höhere Beiträge zusprechen.
+###### § 4 Ermittlung des übrigen Aufwandes
 
-3
+<sup>1</sup> Der übrige Aufwand für die Berechnung der Beiträge wird aufgrund der durchschnittlichen Anzahl Schülerinnen und Schüler am Schulort gemäss § 36 des Gesetzes über die Volksschule und der Betriebspauschale gemäss § 7 dieses Gesetzes ermittelt. \*
 
-411.61
+<sup>2</sup> Die durchschnittliche Anzahl Schülerinnen und Schüler ergibt sich aus dem Durchschnitt der drei Jahre, welche dem Beitragsjahr vorangehen.
 
-Beitragsleistungen an die Schulgemeinden (Beitragsgesetz)
+# 2. Berechnungselemente
 
-4. Weitere Leistungen
-§ 12
-Sonderschulung
-1 Der Kanton finanziert die Sonderschulung, unter Vorbehalt von Platzierungen aus
-sozialen Gründen oder Platzierungen durch nichtschulische Behörden. Er finanziert
-die heilpädagogische Früherziehung, spezielle Unterstützungsangebote und die
-Spitalschulung.
-2 Werden Sonderschulungsmassnahmen in der Regelschule durchgeführt, erhält die
-Schulgemeinde mindestens die dreifache Besoldungspauschale.
-§ 13
-Begabtenförderung
-1 Der Kanton richtet anerkannten Schulen mit Begabtenförderung in Sport oder Musik einen Koordinationsbeitrag aus.
-§ 14
-Kosten des Bildungssemesters
-1 Der Kanton übernimmt den Besoldungsaufwand für das Bildungssemester einer
-Lehrperson.
-§ 15
-Beiträge bei Zusammenschlüssen
-1 Der Regierungsrat kann den Zusammenschluss von Schulgemeinden und die Bildung von Volksschulgemeinden gemäss § 61 des Gesetzes über die Volksschule 1)
-durch Beiträge fördern.
-2 Mit den Beiträgen können die Steuerbelastungsunterschiede bis zu höchstens 20
-Steuerprozenten oder andere zusätzliche Belastungen der sich zusammenschliessenden Gemeinden für maximal drei Jahre ausgeglichen werden.
+###### § 5 Besoldungspauschale
 
-5. Verfahren
-§ 16
-Beitragsjahr
-1 Die Beiträge werden auf Grund der Daten des dem Beitragsjahr vorangehenden
-Jahres berechnet.
-§ 17
-Stichtage
-1 Der Regierungsrat legt die Stichtage für die Anrechnung der massgebenden Schülerzahlen fest.
+<sup>1</sup> Die Besoldungspauschale ergibt sich auf Grund der durchschnittlichen Lehrerbesoldung der betreffenden Schulstufe, erhöht um einen Zuschlag für die Besoldungsnebenkosten und Stellvertretungen, sowie der anrechenbaren Besoldung der Schulleitung, erhöht um einen Zuschlag für Besoldungsnebenkosten.
 
-1)
+<sup>2</sup> Sie wird vom Regierungsrat pro Schülerin oder Schüler einer Schulstufe festgelegt. Er berücksichtigt dabei insbesondere die Stundentafel und die Klassengrössen.
 
-4
+<sup>3</sup> Unabhängig von der Besoldungspauschale wird einer Primarschulgemeinde mit Mehrklassen sowie einer Sekundarschulgemeinde grössenabhängig ein zusätzlicher Beitrag angerechnet.
 
-411.11
+###### § 6 Zuschlag für sonderpädagogische Massnahmen
 
-Beitragsleistungen an die Schulgemeinden (Beitragsgesetz)
+<sup>1</sup> Zur Deckung der Kosten der sonderpädagogischen Massnahmen wird ein Zuschlag zur Besoldungspauschale gewährt. Dieser beträgt im Durchschnitt bei:
 
-411.61
+- 1. \* Volksschulgemeinden: 23 %;
+- 2. \* Primarschulgemeinden: 28 %;
+- 3. Sekundarschulgemeinden: 15 %.
 
-§ 18
-Anpassung der Pauschalen
-1 Die Besoldungspauschale wird jährlich der Lohnentwicklung, der Entwicklung der
-Besoldungsnebenkosten und allfälligen Änderungen von Stundentafel und Anstellungsbedingungen der Lehrpersonen angepasst.
-2 Die übrigen Berechnungselemente der Pauschalen werden alle drei Jahre überprüft
-und unter Mitwirkung der Schulgemeinden den veränderten Verhältnissen angepasst.
-§ 19
-Bekanntgabe der Daten
-1 Die Schulgemeinden sind verpflichtet, dem Kanton die Daten für die Festlegung
-der Berechnungselemente bekanntzugeben.
-§ 20
-Beitragskürzung
-1 Die Beiträge können gekürzt oder verweigert werden, wenn eine Schulgemeinde
-Leistungen ungenügend oder nicht erbringt.
-§ 21
-Beitragsgesuch
-1 Die Beiträge werden auf Grund eines Gesuchs der Schulgemeinde zugesprochen.
-2 Reicht eine Schulgemeinde innert der vom Amt festgesetzten Frist kein oder ein
-ungenügend dokumentiertes Gesuch ein, ist eine Nachfrist anzusetzen und auf die
-Säumnisfolgen aufmerksam zu machen. Nach unbenütztem Ablauf der Nachfrist hat
-die Schulgemeinde die Beitragsberechtigung für das entsprechende Beitragsjahr verwirkt.
+<sup>2</sup> Der Zuschlag wird jährlich je nach Anteil ausländischer Schülerinnen und Schüler einer Schulgemeinde aus fremdsprachigen Ländern um maximal einen Drittel nach oben oder unten angepasst. Der Regierungsrat legt den Prozentsatz fest.
 
-6. Übergangs- und Schlussbestimmungen
-§ 22
+<sup>3</sup> Entstehen einer Schulgemeinde auf Grund nicht beeinflussbarer Faktoren für sonderpädagogische Massnahmen Kosten, die über dem Zuschlag nach Abs. 1 liegen, kann das Departement auf Gesuch hin den Zuschlag befristet erhöhen.
 
-...1)
+###### § 7 Betriebspauschale
 
-§ 23
-Übergangsrecht
-1 Beiträge an den Besoldungs- und Verwaltungsaufwand werden auf Grund der Daten des Jahres, in dem das Gesetz in Kraft tritt, berechnet. Die Auszahlung nach neuem Recht erfolgt im Jahr, das dem Inkrafttreten folgt.
-2 Der Gebäudeaufwand gemäss § 7 Absatz 1 Ziffer 2 wird bis zum Beitragsjahr 2011
-ersetzt durch individuelle Ansätze je Schulgemeinde.
+<sup>1</sup> Die Betriebspauschale berechnet sich pro Schülerin oder Schüler einer Schulstufe nach dem gesamten übrigen Aufwand aller Schulgemeinden. Dieser enthält:
 
-1)
+- 1. den Sachaufwand für den Unterricht;
+- 2. den Gebäudeaufwand;
+- 3. den Verwaltungsaufwand.
 
-Änderung bisherigen Rechtes, ABl. 2010, Seiten 657 ff.
+<sup>2</sup> Der Gebäudeaufwand wird auf der Basis eines Soll-Raumprogrammes für eine durchschnittliche Schulgemeinde ermittelt. Zugrunde gelegt werden eine Abschreibungsdauer gemäss harmonisiertem Rechnungslegungsmodell für die Kantone und Gemeinden sowie ein marktüblicher Zinssatz für öffentlich-rechtliche Körperschaften.
 
-5
+# 3. Beiträge
 
-411.61
+###### § 8 Beitrag an den Besoldungsaufwand oder Abschöpfungspotenzial \*
 
-Beitragsleistungen an die Schulgemeinden (Beitragsgesetz)
+<sup>1</sup> Der Beitrag umfasst den Betrag, um den der Besoldungsaufwand gemäss § 3 den Ertrag mit nachfolgenden Steuerprozenten der Schulgemeinde übersteigt: \*
 
-Schuldzinsen, welche 50 % und höher sind als nach der Berechnung gemäss
-§ 7 Absatz 1 Ziffer 2, werden während drei Jahren nach Inkrafttreten des Gesetzes
-zu den anerkannten Kosten hinzugerechnet. Für die Berechnung der Schuldzinsen
-gilt § 7 Absatz 2.
-3
+- 1. \* Volksschulgemeinden: 58 %;
+- 2. \* Primarschulgemeinden: 40 %;
+- 3. \* Sekundarschulgemeinden: 18 %.
 
-§ 24
-Aufhebung bisherigen Rechtes
-1 Das Gesetz über Beitragsleistungen an die Kosten der Volksschule und des Kindergartens vom 8. November 2000 wird aufgehoben.
-§ 25
-Inkrafttreten
-1 Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt
-in Kraft1).
+<sup>2</sup> Das Abschöpfungspotenzial umfasst den Betrag, um den der Ertrag mit den Steuerprozenten gemäss Abs. 1 der Schulgemeinde den Besoldungsaufwand gemäss § 3 übersteigt. \*
 
-1)
+###### § 9 Beitrag an den übrigen Aufwand \*
 
-6
+<sup>1</sup> Der Beitrag umfasst den Betrag, um den der übrige Aufwand gemäss § 4 den Ertrag mit folgenden Steuerprozenten der Schulgemeinde übersteigt: \*
 
-In Kraft gesetzt auf den 1. Januar 2011.
+- 1. \* Volksschulgemeinden: 35 %;
+- 2. \* Primarschulgemeinden: 24 %;
+- 3. \* Sekundarschulgemeinden: 11 %.
 
-Beitragsleistungen an die Schulgemeinden (Beitragsgesetz)
+<sup>2</sup> Der Beitrag an den übrigen Aufwand wird um das Abschöpfungspotenzial gekürzt, sofern dieses unter dem Beitrag liegt. \*
 
-411.61
+###### § 10 Abschöpfungsbeitrag \*
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 6 Abs. 1, 1.
-§ 6 Abs. 1, 2.
+<sup>1</sup> Eine Schulgemeinde hat einen Abschöpfungsbeitrag zu leisten, wenn: \*
 
-Beschluss
-03.03.2010
-12.03.2014
-12.03.2014
+- 1. \* ein Abschöpfungspotenzial gemäss § 8 Abs. 2 vorliegt;
+- 2. \* das Abschöpfungspotenzial über einem allfälligen Beitrag an den übrigen Aufwand gemäss § 9 liegt und
+- 3. \* die durchschnittliche Steuerkraft pro Einwohner über dem kantonalen Durchschnitt der Steuerkraft pro Einwohner liegt.
 
-Inkrafttreten
-01.01.2011
-01.01.2015
-01.01.2015
+<sup>2</sup> Das Netto-Abschöpfungspotenzial wird durch Verrechnung des Abschöpfungspotenzials mit einem allfällig tiefer liegenden Beitrag an den übrigen Aufwand gemäss § 9 ermittelt. \*
 
-Änderung
-Erstfassung
-geändert
-geändert
+<sup>3</sup> Das Verhältnis der Summe aller Netto-Abschöpfungspotenziale der zur Leistung eines Abschöpfungsbeitrags verpflichteten Schulgemeinden zu den von den Schulgemeinden gesamthaft zu finanzierenden Beitragsleistungen gemäss § 2 Abs. 4 ergibt die Abschöpfungsquote. \*
 
-Amtsblatt
+<sup>4</sup> Der Abschöpfungsbeitrag entspricht dem Ergebnis der Multiplikation von Netto-Abschöpfungspotenzial und Abschöpfungsquote. \*
+
+###### § 11 Besondere Belastungen
+
+<sup>1</sup> Hat eine Schulgemeinde aufgrund von Faktoren, die sie nicht beeinflussen kann, anerkannte Kosten, die einen Steuerfuss von über 102 % erfordern würden, kann der Regierungsrat auf Gesuch hin befristet höhere Beiträge sprechen. \*
+
+# 4. Weitere Leistungen
+
+###### § 12 Sonderschulung
+
+<sup>1</sup> Der Kanton finanziert die Sonderschulung, unter Vorbehalt von Platzierungen aus sozialen Gründen oder Platzierungen durch nichtschulische Behörden. Er finanziert die heilpädagogische Früherziehung, spezielle Unterstützungsangebote, die Spitalschulung und die nicht durch Sozialversicherungen getragenen Restkosten für die Pflegeleistungen, die während der Dauer des Aufenthalts in einer Sonderschule anfallen. \*
+
+<sup>2</sup> Werden Sonderschulungsmassnahmen in der Regelschule durchgeführt, erhält die Schulgemeinde mindestens die dreifache Besoldungspauschale.
+
+###### § 13 Begabtenförderung
+
+<sup>1</sup> Der Kanton richtet anerkannten Schulen mit Begabtenförderung in Sport oder Musik einen Koordinationsbeitrag aus.
+
+###### § 14 Kosten des Bildungssemesters
+
+<sup>1</sup> Der Kanton übernimmt den Besoldungsaufwand für das Bildungssemester einer Lehrperson.
+
+###### § 14a \* Integration und Asylwesen
+
+<sup>1</sup> Der Kanton leistet an Schulgemeinden, die im Auftrag des Kantons Schülerinnen und Schüler im Rahmen der Integration oder des Asylwesens unterrichten, Beiträge zur Finanzierung der Mehrkosten. Der Regierungsrat regelt die Einzelheiten.
+
+###### § 15 Beiträge bei Zusammenschlüssen
+
+<sup>1</sup> Der Regierungsrat kann den Zusammenschluss von Schulgemeinden und die Bildung von Volksschulgemeinden gemäss § 61 des Gesetzes über die Volksschule[^3] durch Beiträge fördern.
+
+<sup>2</sup> Mit den Beiträgen können die Steuerbelastungsunterschiede bis zu höchstens 20 Steuerprozenten oder andere zusätzliche Belastungen der sich zusammenschliessenden Gemeinden für maximal drei Jahre ausgeglichen werden.
+
+# 5. Verfahren
+
+###### § 16 Beitragsjahr
+
+<sup>1</sup> Die Beiträge werden auf Grund der Daten des dem Beitragsjahr vorangehenden Jahres berechnet.
+
+###### § 17 Stichtage
+
+<sup>1</sup> Der Regierungsrat legt die Stichtage für die Anrechnung der massgebenden Schülerzahlen fest.
+
+###### § 18 Anpassung der Pauschalen
+
+<sup>1</sup> Die Besoldungspauschale wird jährlich der Lohnentwicklung, der Entwicklung der Besoldungsnebenkosten und allfälligen Änderungen von Stundentafel und Anstellungsbedingungen der Lehrpersonen angepasst.
+
+<sup>2</sup> Die übrigen Berechnungselemente der Pauschalen werden alle drei Jahre überprüft und unter Mitwirkung der Schulgemeinden den veränderten Verhältnissen angepasst.
+
+###### § 19 Bekanntgabe der Daten
+
+<sup>1</sup> Die Schulgemeinden sind verpflichtet, dem Kanton die Daten für die Festlegung der Berechnungselemente bekanntzugeben.
+
+###### § 20 Beitragskürzung
+
+<sup>1</sup> Die Beiträge können gekürzt oder verweigert werden, wenn eine Schulgemeinde Leistungen ungenügend oder nicht erbringt.
+
+###### § 21 Beitragsgesuch
+
+<sup>1</sup> Die Beiträge werden auf Grund eines Gesuchs der Schulgemeinde zugesprochen.
+
+<sup>2</sup> Reicht eine Schulgemeinde innert der vom Amt festgesetzten Frist kein oder ein ungenügend dokumentiertes Gesuch ein, ist eine Nachfrist anzusetzen und auf die Säumnisfolgen aufmerksam zu machen. Nach unbenütztem Ablauf der Nachfrist hat die Schulgemeinde die Beitragsberechtigung für das entsprechende Beitragsjahr verwirkt.
+
+# 6. Übergangs- und Schlussbestimmungen
+
+###### § 22 ...[^4]
+
+###### § 23 Übergangsrecht
+
+<sup>1</sup> Beiträge an den Besoldungs- und Verwaltungsaufwand werden auf Grund der Daten des Jahres, in dem das Gesetz in Kraft tritt, berechnet. Die Auszahlung nach neuem Recht erfolgt im Jahr, das dem Inkrafttreten folgt.
+
+<sup>2–3</sup> … \*
+
+###### § 24 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Das Gesetz über Beitragsleistungen an die Kosten der Volksschule und des Kindergartens vom 8. November 2000 wird aufgehoben.
+
+###### § 25 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^5].
+
 ABl. 10/2010
-12/2014
-12/2014
 
-7
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 03.03.2010 | 01.01.2011 | Erstfassung | ABl. 10/2010 |
+| § 1 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 2 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 2 Abs. 3 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 2 Abs. 4 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 3 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 4 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 6 Abs. 1, 1. | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 6 Abs. 1, 2. | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 8 | 19.06.2019 | 01.01.2020 | Titel geändert | 26/2019 |
+| § 8 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 8 Abs. 1, 1. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 8 Abs. 1, 2. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 8 Abs. 1, 3. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 8 Abs. 2 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 9 | 19.06.2019 | 01.01.2020 | Titel geändert | 26/2019 |
+| § 9 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 9 Abs. 1, 1. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 9 Abs. 1, 2. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 9 Abs. 1, 3. | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 9 Abs. 2 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 | 19.06.2019 | 01.01.2020 | Titel geändert | 26/2019 |
+| § 10 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 10 Abs. 1, 1. | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 Abs. 1, 2. | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 Abs. 1, 3. | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 Abs. 2 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 Abs. 3 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 10 Abs. 4 | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 11 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 12 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | 26/2019 |
+| § 14a | 19.06.2019 | 01.01.2020 | eingefügt | 26/2019 |
+| § 23 Abs. 2 | 19.06.2019 | 01.01.2020 | aufgehoben | 26/2019 |
+| § 23 Abs. 3 | 19.06.2019 | 01.01.2020 | aufgehoben | 26/2019 |
+
+[^1]: RB 131.21
+[^2]: RB 411.11
+[^3]: RB 411.11
+[^4]: Änderung bisherigen Rechtes, ABl. 2010, Seiten 657 ff.
+[^5]: In Kraft gesetzt auf den 1. Januar 2011.
