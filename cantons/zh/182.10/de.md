@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/133201/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/133203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 1 Die Römisch-katholische Körperschaft des Kantons Zürich Bestand,
 vereinigt die römisch-katholischen Kantonseinwohnerinnen und -ein- Autonomie
 wohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich5.
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 1
 
@@ -131,7 +131,7 @@ sitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewi
 sich unter Vorbehalt der Bestimmungen der Kirchenordnung nach
 dem Gesetz über die politischen Rechte (GPR)6.
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 3
 
@@ -221,7 +221,7 @@ Angebrochene Amtsdauern werden nicht mitgezählt.
 und den verbleibenden Restwert je ein Mitglied zu.
 4 Die Wahlen finden nach dem Majorzverfahren statt.
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 5
 
@@ -318,7 +318,7 @@ d. Festsetzung der Beitragssätze für die finanziellen Leistungen der
 Kirchgemeinden an die Zentralkasse,
 e. Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 7
 
@@ -414,7 +414,7 @@ tätigen Mitgliedern des Seelsorgekapitels steht ein Vorschlagsrecht
 zuhanden der Synode zu.
 Art. 38 1 Die Mitgliedschaft im Synodalrat ist unvereinbar mit Unvereinbarder Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vor- keit
 stand eines Zweckverbandes von Kirchgemeinden.
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 9
 
@@ -515,7 +515,7 @@ V. Die Rekurskommission
 Art. 4321 1 Die Rekurskommission ist die Judikative der Körper- Bestand
 schaft. Sie ist unabhängig und nur dem Recht verpflichtet.
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 11
 
@@ -600,7 +600,7 @@ aufgeführt.
 2 Sie umfassen die auf ihrem Gebiet wohnhaften Mitglieder der
 Körperschaft.
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 13
 
@@ -695,7 +695,7 @@ gemeinden
 namentlich für die Organisation von Seelsorgeräumen und für die
 Seelsorge Anderssprachiger.
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 15
 
@@ -784,7 +784,7 @@ c. die Konkretisierung der negativen Zweckbindung der Steuern der
 juristischen Personen,
 d. den Finanzausgleich zwischen den Kirchgemeinden.
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 17
 
@@ -858,7 +858,10 @@ nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
 2019 aus der Liste entfernt.
 27 Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss
 mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-1. 4. 19 - 104
+28 Die Kirchgemeinde Hirzel-Schönenberg-Hütten wurde nach dem Zusammenschluss der Politischen Gemeinden Horgen bzw. Wädenswil auf den 1. Januar
+2020 aufgelöst und der entsprechenden Kirchgemeinde zugeordnet (OS 74, 565;
+ABl 2019-10-11). In Kraft seit 1. Januar 2020.
+1. 1. 20 - 107
 
 19
 
@@ -954,8 +957,6 @@ Hinwil
 
 Hinwil
 
-Hirzel-Schönenberg-Hütten23, 27 Horgen (Gemeindeteil Hirzel),
-Wädenswil (Gemeindeteile Schönenberg und Hütten)
 20
 
 Römisch-katholische Körperschaft – Kirchenordnung
@@ -967,9 +968,9 @@ Hombrechtikon19
 Bubikon (Gemeindeteil Wolfhausen),
 Grüningen, Hombrechtikon
 
-Horgen23
+Horgen23, 28
 
-Horgen (ohne Gemeindeteil Hirzel)
+Horgen
 
 Illnau-Effretikon18
 
@@ -1074,7 +1075,7 @@ Turbenthal
 
 Turbenthal, Wila, Wildberg
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 21
 
@@ -1090,10 +1091,9 @@ Uster
 
 Greifensee, Uster, Volketswil
 
-Wädenswil27
+Wädenswil27, 28
 
-Wädenswil (ohne Gemeindeteile
-Schönenberg und Hütten)
+Wädenswil
 
 Wald
 
@@ -1112,9 +1112,7 @@ Winterthur
 
 Winterthur
 
-Zell
-
-18
+Zell18
 
 Illnau-Effretikon (Gemeindeteil
 Kyburg), Schlatt, Weisslingen, Zell
@@ -1234,6 +1232,6 @@ Zürich-St. Theresia
 
 Zürich (Friesenbergquartier)
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 23
