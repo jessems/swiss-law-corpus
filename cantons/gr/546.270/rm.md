@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/44469/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/44470/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha chantunala da
 sustegn * (DEtLS)
-dals 08-11-2005 (versiun dals 01-01-2018)
+dals 08-11-2005 (versiun dals 01-01-2020)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 18 da la lescha
 chantunala da sustegn2)
@@ -65,34 +65,34 @@ DG 546.250
 Art. 3 *
 Basegn fundamental
 1
-Il basegn fundamental per l'existenza importa en cas da:
+Il basegn fundamental per l'existenza importa en cas da: *
 Grondezza da la chasada
 
 pauschala per mais
 
 1 persuna
 
-fr. 986.–
+fr. 997.– *
 
 2 persunas
 
-fr. 1509.–
+fr. 1525.– *
 
 3 persunas
 
-fr. 1834.–
+fr. 1854.– *
 
 4 persunas
 
-fr. 2110.–
+fr. 2134.– *
 
 5 persunas *
 
-fr. 2386.– *
+fr. 2413.– *
 
 per mintga ulteriura persuna *
 
-fr. 200.–
+fr. 202.– *
 
 Art. 4
 Import d'entrada liber da taglia
@@ -147,12 +147,14 @@ fr. 2000.–
 d)
 maximalmain per famiglia
 fr. 10 000.–
-2
-Il mobigliar ed ils effects persunals na ston betg vegnir integrads en la calculaziun
-da la facultad.
+
 2
 
 546.270
+2
+
+Il mobigliar ed ils effects persunals na ston betg vegnir integrads en la calculaziun
+da la facultad.
 Art. 6
 Supplement d'integraziun
 1
@@ -292,7 +294,7 @@ Utilisaziun da las pauschalas globalas
 1
 Las pauschalas globalas che la confederaziun paja al chantun per fugitivas e
 fugitivs renconuschids ed admess provisoricamain tenor l'ordinaziun d'asil 2
-concernent dumondas da finanziaziun 3) vegnan utilisadas per:
+concernent dumondas da finanziaziun3) vegnan utilisadas per:
 a)
 ils custs da l'agid social da las vischnancas per fugitivas e fugitivs
 renconuschids ed admess provisoricamain;
@@ -466,6 +468,8 @@ Entrada en vigur
 24-01-2017
 06-02-2018
 06-02-2018
+25-06-2019
+25-06-2019
 
 01-01-2016
 01-01-2016
@@ -486,6 +490,24 @@ Entrada en vigur
 01-01-2017
 01-01-2018
 01-01-2018
+01-01-2020
+01-01-2020
+
+25-06-2019
+
+01-01-2020
+
+25-06-2019
+
+01-01-2020
+
+25-06-2019
+
+01-01-2020
+
+25-06-2019
+
+01-01-2020
 
 8
 
@@ -534,6 +556,22 @@ Art. 12c
 Art. 12d
 Art. 12c al. 1, c)
 Art. 12c al. 1, d)
+Art. 3 al. 1
+Art. 3 al. 1, tabella, "1
+persuna" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "2
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "3
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "4
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "5
+persunas" / "pauschala
+per mais"
 
 Modificaziun
 emprima versiun
@@ -587,6 +625,8 @@ integraziun
 integraziun
 midada
 integraziun
+midada
+midada
 
 2015-048
 2015-048
@@ -607,6 +647,44 @@ integraziun
 2017-001
 2018-001
 2018-001
+2019-008
+2019-008
+
+midada
+
+2019-008
+
+midada
+
+2019-008
+
+midada
+
+2019-008
+
+midada
+
+2019-008
+
+546.270
+Conclus
+25-06-2019
+
+Entrada en vigur
+01-01-2020
+
+Element
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna" / ""
+
+Modificaziun
+midada
+
+Publicaziun en la CUL
+2019-008
+
+9
 
 546.270
 
@@ -616,14 +694,33 @@ relasch
 titel dal relasch
 Titel 1.
 Art. 3
+Art. 3 al. 1
+Art. 3 al. 1, tabella, "1
+persuna" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "2
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "3
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "4
+persunas" / "pauschala
+per mais"
 Art. 3 al. 1, tabella, "5
 persunas"
+Art. 3 al. 1, tabella, "5
+persunas" / "pauschala
+per mais"
 Art. 3 al. 1, tabella, "5
 persunas" / "pauschala
 per mais"
 Art. 3 al. 1, tabella, "per
 mintga ulteriura
 persuna"
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna" / ""
 Art. 4 al. 1
 Art. 6 al. 1
 Art. 6 al. 1, a)
@@ -655,32 +752,69 @@ Art. 12c al. 1, c)
 Art. 12c al. 1, d)
 Art. 12d
 Art. 13
-Art. 13 al. 2
+
+10
 
 Conclus
 08-11-2005
 14-04-2015
 24-01-2017
 06-11-2012
-15-12-2015
+25-06-2019
+25-06-2019
 
 Entrada en vigur
 01-01-2006
 01-05-2015
 01-01-2017
 01-01-2013
-01-01-2016
+01-01-2020
+01-01-2020
 
 Modificaziun
 emprima versiun
 midada
 integraziun
 revisiun totala
-nova denominaziun
+midada
+midada
 
 Publicaziun en la CUL
 2015-016
 2017-001
+2019-008
+2019-008
+
+25-06-2019
+
+01-01-2020
+
+midada
+
+2019-008
+
+25-06-2019
+
+01-01-2020
+
+midada
+
+2019-008
+
+25-06-2019
+
+01-01-2020
+
+midada
+
+2019-008
+
+15-12-2015
+
+01-01-2016
+
+nova denominaziun
+
 2015-048
 
 15-12-2015
@@ -691,6 +825,14 @@ midada
 
 2015-048
 
+25-06-2019
+
+01-01-2020
+
+midada
+
+2019-008
+
 15-12-2015
 
 01-01-2016
@@ -698,6 +840,14 @@ midada
 integraziun
 
 2015-048
+
+25-06-2019
+
+01-01-2020
+
+midada
+
+2019-008
 
 12-12-2006
 15-12-2015
@@ -729,7 +879,6 @@ integraziun
 06-02-2018
 06-02-2018
 24-01-2017
-15-12-2015
 15-12-2015
 
 01-01-2007
@@ -763,7 +912,6 @@ integraziun
 01-01-2018
 01-01-2017
 01-01-2016
-01-01-2016
 
 midada
 midada
@@ -796,7 +944,6 @@ midada
 integraziun
 integraziun
 midada dal titel
-midada
 
 2015-048
 2015-048
@@ -816,6 +963,21 @@ midada
 2018-001
 2017-001
 2015-048
+
+546.270
+Element
+Art. 13 al. 2
+
+Conclus
+15-12-2015
+
+Entrada en vigur
+01-01-2016
+
+Modificaziun
+midada
+
+Publicaziun en la CUL
 2015-048
 
-9
+11
