@@ -2,2322 +2,1278 @@
 jurisdiction: "CH"
 sr: "313.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
-title: "Bundesgesetz vom 22. März 1974 über das Verwaltungsstrafrecht (VStrR)"
+title: "Lescha federala dals 22 da mars 1974 davart il dretg penal administrativ (DPA)"
+short: "DPA"
 lang: "rm"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20190101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20190101-rm-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20200101/rm/xml/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20200101-rm-xml-2.xml"
+format: "akn"
 ---
 
 313.0
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
-La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-Lescha federala
-davart il dretg penal administrativ
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+
+Lescha federala<br>davart il dretg penal administrativ
+
 (DPA)
+
 dals 22 da mars 1974 (versiun dal 1. da schaner 2019)
 
 LʼAssamblea federala da la Confederaziun svizra,
-sa basond sin ils artitgels 64bis, 106 e 114 da la Constituziun federala1,2
-suenter avair gì invista dʼina missiva dal Cussegl federal dals 21 dʼavrigl 19713,
+
+sa basond sin ils artitgels 64<sup>bis</sup>, 106 e 114 da la Constituziun federala[^1],[^2]<br>suenter avair gì invista dʼina missiva dal Cussegl federal dals 21 dʼavrigl 1971[^3],
+
 concluda:
 
-Emprim titel: Champ dʼapplicaziun da la lescha
-Art. 1
-Champ
-dʼapplicaziun
+# Emprim titel: Champ dʼapplicaziun da la lescha
 
-Sche la persecuziun ed il giudicament da cuntravenziuns èn delegads
-ad inʼautoritad administrativa da la Confederaziun, vegn applitgada
-questa lescha.
+## Champ dʼapplicaziun
 
-Segund titel: Dretg penal administrativ
-Emprim chapitel: Disposiziuns generalas
-Art. 2
-A. Applicaziun
-dal Cudesch
-penal svizzer
+###### Art. 1
 
-Las disposiziuns generalas dal Cudesch penal svizzer4 valan per
-malfatgs chʼèn smanatschads en la legislaziun administrativa federala
-cun chasti, nun che questa lescha u la singula lescha administrativa na
-disponia betg autramain.
+Sche la persecuziun ed il giudicament da cuntravenziuns èn delegads ad inʼautoritad administrativa da la Confederaziun, vegn applitgada questa lescha.
 
-AS 1974 1857
-1
-[BS 1 3]. A las disposiziuns numnadas correspundan ussa ils art. 123, 188 e 190
-(suenter lʼentrada en vigur dal COF dals 8 dʼoct. 1999 davart la refurma da la giustia;
-BBl 1999 8633 – ils art. 123, 188 e 189) da la Cst. dals 18 dʼavr. 1999 (SR 101).
-2
-Versiun tenor la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. dʼoct. 2000
-(AS 2000 2141; BBl 1998 1529).
-3
-BBl 1971 I 993
-4
-SR 311.0
+# Segund titel: Dretg penal administrativ
 
-313.0
+## Emprim chapitel: Disposiziuns generalas
 
-Dretg penal administrativ
+### A. Applicaziun dal Cudesch penal svizzer
 
-Art. 3
-B. Violaziun
-da lʼurden
+###### Art. 2
 
-Ina violaziun da lʼurden en il senn da questa lescha è il surpassament
-che la singula lescha administrativa designescha sco tal u il surpassament chʼè smanatschà cun ina multa disciplinara.
-Art. 45
+Las disposiziuns generalas dal Cudesch penal svizzer[^4] valan per malfatgs chʼèn smanatschads en la legislaziun administrativa federala cun chasti, nun che questa lescha u la singula lescha administrativa na disponia betg autramain.
 
-C. Divergenzas
-dal Cudesch
-penal
-I. Giuvenils
+### B. Violaziun da lʼurden
+
+###### Art. 3
+
+Ina violaziun da lʼurden en il senn da questa lescha è il surpassament che la singula lescha administrativa designescha sco tal u il surpassament chʼè smanatschà cun ina multa disciplinara.
+
+### C. Divergenzas dal Cudesch penal
+
+#### I. Giuvenils
+
+###### Art. 4[^5]
 
 Schʼin giuvenil commetta in malfatg chastiabel avant chʼel ha cumplenì 15avel onn da vegliadetgna, na vegn el betg persequità penalmain.
-Art. 5
 
-II. Participaziun
+#### II. Participaziun
 
-Lʼinstigaziun e la cumplicitad ad in surpassament èn chastiablas, nun
-chʼi sa tracti da violaziuns da lʼurden.
-Art. 6
+###### Art. 5
 
-III. Cuntravenziuns en
-interpresas, tras
-mandataris e.u.v.
-1. Regla
+Lʼinstigaziun e la cumplicitad ad in surpassament èn chastiablas, nun chʼi sa tracti da violaziuns da lʼurden.
 
-1 Schʼina cuntravenziun vegn commessa cun procurar las fatschentas
-dʼina persuna giuridica, dʼina societad collectiva u commanditara,
-dʼina firma singula u dʼina collectivitad senza persunalitad giuridica u
-uschiglio cun exequir fatschentas u servetschs per inʼautra persuna, èn
-las disposiziuns penalas applitgablas sin quellas persunas natiralas che
-han commess il malfatg.
-2 Il schef da lʼinterpresa, il patrun, il mandant u il represchentà che
+#### III. Cuntravenziuns en interpresas, tras mandataris e.u.v.
 
-tralascha intenziunadamain u per negligientscha, violond inʼobligaziun
-giuridica, dʼimpedir ina cuntravenziun dal subordinà, dal mandatari u
-dal represchentant u dʼeliminar ils effects da tala cuntravenziun, è
-suttamess a las disposiziuns penalas che valan per il delinquent che
-agescha correspundentamain.
-3 Schʼil schef da lʼinterpresa, il patrun, il mandant u il represchentà è
-ina persuna giuridica, ina societad collectiva u commanditara, ina
-firma singula u ina collectivitad senza persunalitad giuridica, vegn
-lʼalinea 2 applitgà per ils organs, lur commembers, ils associads gestiunaris, quels che mainan effectivamain lʼinterpresa u ils liquidaturs
-culpaivels.
+##### 1. Regla
 
-Art. 7
-2. Regulaziun
-speziala en cas
-da multas fin
-5000 francs
+###### Art. 6
 
-5
+<sup>1</sup> Schʼina cuntravenziun vegn commessa cun procurar las fatschentas dʼina persuna giuridica, dʼina societad collectiva u commanditara, dʼina firma singula u dʼina collectivitad senza persunalitad giuridica u uschiglio cun exequir fatschentas u servetschs per inʼautra persuna, èn las disposiziuns penalas applitgablas sin quellas persunas natiralas che han commess il malfatg.
 
-1 Schʼina multa da maximalmain 5000 francs vegn en consideraziun e
-sche lʼinvestigaziun da las persunas chastiablas tenor lʼartitgel 6 pretendess mesiras dʼinquisiziun che fissan sproporziunadas en vista al
-chasti scadì, poi vegnir desistì da persequitar questas persunas, ed
-empè dad ellas po la persuna giuridica, la societad collectiva u commanditara u la firma singula vegnir sentenziada da pajar la multa.
+<sup>2</sup> Il schef da lʼinterpresa, il patrun, il mandant u il represchentà che tralascha intenziunadamain u per negligientscha, violond inʼobligaziun giuridica, dʼimpedir ina cuntravenziun dal subordinà, dal mandatari u dal represchentant u dʼeliminar ils effects da tala cuntravenziun, è suttamess a las disposiziuns penalas che valan per il delinquent che agescha correspundentamain.
 
-Versiun tenor lʼart. 44 cifra 2 dal Dretg penal per giuvenils dals 20 da zer. 2003, en vigur
-dapi il 1. da schan. 2007 (AS 2006 3545; BBl 1999 1979).
+<sup>3</sup> Schʼil schef da lʼinterpresa, il patrun, il mandant u il represchentà è ina persuna giuridica, ina societad collectiva u commanditara, ina firma singula u ina collectivitad senza persunalitad giuridica, vegn lʼalinea 2 applitgà per ils organs, lur commembers, ils associads gestiunaris, quels che mainan effectivamain lʼinterpresa u ils liquidaturs culpaivels.
 
-2
+##### 2. Regulaziun speziala en cas da multas fin 5000 francs
 
-Dretg penal administrativ. LF
+###### Art. 7
 
-313.0
+<sup>1</sup> Schʼina multa da maximalmain 5000 francs vegn en consideraziun e sche lʼinvestigaziun da las persunas chastiablas tenor lʼartitgel 6 pretendess mesiras dʼinquisiziun che fissan sproporziunadas en vista al chasti scadì, poi vegnir desistì da persequitar questas persunas, ed empè dad ellas po la persuna giuridica, la societad collectiva u commanditara u la firma singula vegnir sentenziada da pajar la multa.
 
-2 Per collectivitads senza persunalitad giuridica vala lʼalinea 1 tenor il
+<sup>2</sup> Per collectivitads senza persunalitad giuridica vala lʼalinea 1 tenor il senn.
 
-senn.
-Art. 8
-IV. Fixaziun
-dal chasti
-1. Multas
+#### IV. Fixaziun dal chasti
 
-Multas fin 5000 francs ston vegnir calculadas tenor la grevezza da la
-cuntravenziun e da la culpabilitad; auters motivs per fixar il chasti na
-ston betg vegnir resguardads.
-Art. 9
+##### 1. Multas
 
-2. Coincidenza
-dʼacts chastiabels u da disposiziuns penalas
+###### Art. 8
 
-Las prescripziuns da lʼartitgel 68 dal Cudesch penal6 davart la coincidenza dʼacts chastiabels u da disposiziuns penalas na valan betg per
-multas e per chastis da transfurmaziun.
+Multas fin 5000 francs ston vegnir calculadas tenor la grevezza da la cuntravenziun e da la culpabilitad; auters motivs per fixar il chasti na ston betg vegnir resguardads.
 
-V. Transfurmaziun da la multa
+##### 2. Coincidenza dʼacts chastiabels u da disposiziuns penalas
 
-1 Uschenavant chʼina multa na po betg vegnir incassada, la transfurma
+###### Art. 9
 
-Art. 10
-il derschader en arrest, en cas da giuvenils en fermanza. La multa
-pervia dʼina violaziun da lʼurden na po betg vegnir transfurmada.
-2 Per il chasti da transfurmaziun po il derschader conceder lʼexecuziun
-cundiziunada dal chasti sut las premissas da lʼartitgel 41 dal Cudesch
-penal7 u excluder la transfurmaziun, schʼil sentenzià cumprova chʼel
-nʼè – senza esser sez la culpa – betg en cas da pajar la multa. Lʼexclusiun da la transfurmaziun u la concessiun da lʼexecuziun cundiziunada
-dal chasti nʼè dentant betg admissibla, schʼil sentenzià ha commess
-intenziunadamain la cuntravenziun e schʼi nʼèn – il mument chʼil malfatg è vegnì commess – betg anc passads 5 onns, dapi chʼel è vegnì
-sentenzià pervia dʼina cuntravenziun cunter la medema lescha administrativa e questa cuntravenziun nʼera betg mo ina violaziun da lʼurden.
-3 En cas dʼina transfurmaziun vegnan 30 francs quintads sco in di
-arrest u fermanza, ma il chasti da transfurmaziun na dastga betg durar
-pli ditg che 3 mais. Schʼi èn vegnidas pajadas ratas, reducescha il derschader il chasti da transfurmaziun en la proporziun tranter questas
-ratas e la summa da lʼentira multa.
-4 Sche la multa vegn pajada, suenter chʼella è vegnida transfurmada,
-scada il chasti da transfurmaziun, uschenavant che quel nʼè betg anc
-vegnì exequì.
+Las prescripziuns da lʼartitgel 68 dal Cudesch penal[^6] davart la coincidenza dʼacts chastiabels u da disposiziuns penalas na valan betg per multas e per chastis da transfurmaziun.
 
-6
-7
+#### V. Transfurmaziun da la multa
 
-SR 311.0. Ussa: da lʼart. 49.
-SR 311.0. Ussa: da lʼart. 42.
+###### Art. 10
 
-3
+<sup>1</sup> Uschenavant chʼina multa na po betg vegnir incassada, la transfurma il derschader en arrest, en cas da giuvenils en fermanza. La multa pervia dʼina violaziun da lʼurden na po betg vegnir transfurmada.
 
-313.0
+<sup>2</sup> Per il chasti da transfurmaziun po il derschader conceder lʼexecuziun cundiziunada dal chasti sut las premissas da lʼartitgel 41 dal Cudesch penal[^7] u excluder la transfurmaziun, schʼil sentenzià cumprova chʼel nʼè – senza esser sez la culpa – betg en cas da pajar la multa. Lʼexclusiun da la transfurmaziun u la concessiun da lʼexecuziun cundiziunada dal chasti nʼè dentant betg admissibla, schʼil sentenzià ha commess intenziunadamain la cuntravenziun e schʼi nʼèn – il mument chʼil malfatg è vegnì commess – betg anc passads 5 onns, dapi chʼel è vegnì sentenzià pervia dʼina cuntravenziun cunter la medema lescha administrativa e questa cuntravenziun nʼera betg mo ina violaziun da lʼurden.
 
-Dretg penal administrativ
+<sup>3</sup> En cas dʼina transfurmaziun vegnan 30 francs quintads sco in di arrest u fermanza, ma il chasti da transfurmaziun na dastga betg durar pli ditg che 3 mais. Schʼi èn vegnidas pajadas ratas, reducescha il derschader il chasti da transfurmaziun en la proporziun tranter questas ratas e la summa da lʼentira multa.
 
-Art. 11
-VI. Surannaziun
+<sup>4</sup> Sche la multa vegn pajada, suenter chʼella è vegnida transfurmada, scada il chasti da transfurmaziun, uschenavant che quel nʼè betg anc vegnì exequì.
 
-1 In surpassament surannescha suenter 2 onns.
-2 Schʼil surpassament è dentant inʼomissiun u ina periclitaziun da
-taxas ubain inʼobtenziun illegala dʼina restituziun, dʼina reducziun u
-dʼin relasch da taxas, importa il termin da surannaziun 5 onns; schʼil
-termin vegn interrut, na po el betg vegnir prolungà per dapli che la
-mesadad.
-3 La surannaziun vegn suspendida en cas da malfatgs e da surpassa-
+#### VI. Surannaziun
 
-ments durant ina procedura da protesta u da recurs u durant ina procedura giudiziala davart lʼobligaziun da prestaziun e da restituziun u
-davart inʼautra dumonda preliminara chʼè da giuditgar tenor la singula
-lescha administrativa ubain uschè ditg chʼil delinquent expiescha in
-chasti da detenziun a lʼexteriur.
-4 Il chasti dʼin surpassament surannescha suenter 5 onns.
+###### Art. 11
 
-Art. 12
-D. Omissiun;
-cuntanscher
-cun rampigns
-ina contribuziun
-e.u.v.
-I. Obligaziun
-da prestaziun
-e da restituziun
+<sup>1</sup> In surpassament surannescha suenter 2 onns.
 
-1 Sche:
+<sup>2</sup> Schʼil surpassament è dentant inʼomissiun u ina periclitaziun da taxas ubain inʼobtenziun illegala dʼina restituziun, dʼina reducziun u dʼin relasch da taxas, importa il termin da surannaziun 5 onns; schʼil termin vegn interrut, na po el betg vegnir prolungà per dapli che la mesadad.
 
-a.
+<sup>3</sup> La surannaziun vegn suspendida en cas da malfatgs e da surpassaments durant ina procedura da protesta u da recurs u durant ina procedura giudiziala davart lʼobligaziun da prestaziun e da restituziun u davart inʼautra dumonda preliminara chʼè da giuditgar tenor la singula lescha administrativa ubain uschè ditg chʼil delinquent expiescha in chasti da detenziun a lʼexteriur.
 
-ina taxa nʼè betg vegnida incassada, restituida, reducida u
-relaschada; u
+<sup>4</sup> Il chasti dʼin surpassament surannescha suenter 5 onns.
 
-b.
+### D. Omissiun; cuntanscher cun rampigns ina contribuziun e.u.v.
 
-ina indemnisaziun u ina contribuziun è vegnida concedida u
-ina pretensiun nʼè betg vegnida fatga valair da la Confederaziun, dʼin chantun, dʼina vischnanca, dʼin institut u dʼina
-corporaziun da dretg public u dʼina organisaziun incaricada
-cun incumbensas da dretg public;
+#### I. Obligaziun da prestaziun e da restituziun
 
-nungiustifitgadamain en consequenza dʼina cuntravenziun cunter la
-legislaziun administrativa federala, ston la taxa, lʼindemnisaziun, la
-contribuziun u la summa betg pretendida sco er ils tschains vegnir
-pajads suenter u restituids, senza resguardar la chastiabladad dʼina
-tscherta persuna.
-2 Suttamess a lʼobligaziun da prestaziun e da restituziun è, tgi che ha
-profità da lʼavantatg illegal, en spezial tgi chʼè stà obligà da pajar la
-taxa u tgi che ha retschavì lʼindemnisaziun u da la contribuziun.
-3 Tgi che ha commess intenziunadamain la cuntravenziun u è sa par-
+###### Art. 12
 
-ticipà a tala, stat bun – solidaricamain cun quel chʼè obligà da pajar
-tenor lʼalinea 2 – per la summa chʼè da pajar suenter u da restituir.
-4 Lʼobligaziun da prestaziun e da restituziun na surannescha betg,
-uschè ditg che la persecuziun penala e lʼexecuziun penala nʼèn betg
-surannadas.
+<sup>1</sup>
 
-Art. 13
-II. Denunzia
-da sasez
+Sche:
 
-Schʼil delinquent ha denunzià da sai anora la cuntravenziun che
-chaschuna inʼobligaziun da prestaziun e da restituziun,
-4
+- a. ina taxa nʼè betg vegnida incassada, restituida, reducida u relaschada; u
+- b. ina indemnisaziun u ina contribuziun è vegnida concedida u ina pretensiun nʼè betg vegnida fatga valair da la Confederaziun, dʼin chantun, dʼina vischnanca, dʼin institut u dʼina corporaziun da dretg public u dʼina organisaziun incaricada cun incumbensas da dretg public;
 
-Dretg penal administrativ. LF
+nungiustifitgadamain en consequenza dʼina cuntravenziun cunter la legislaziun administrativa federala, ston la taxa, lʼindemnisaziun, la contribuziun u la summa betg pretendida sco er ils tschains vegnir pajads suenter u restituids, senza resguardar la chastiabladad dʼina tscherta persuna.
 
-313.0
+<sup>2</sup> Suttamess a lʼobligaziun da prestaziun e da restituziun è, tgi che ha profità da lʼavantatg illegal, en spezial tgi chʼè stà obligà da pajar la taxa u tgi che ha retschavì lʼindemnisaziun u da la contribuziun.
 
-schʼel ha ultra da quai fatg – uschenavant chʼigl è stà supportabel per
-el – indicaziuns cumplettas ed exactas davart las basas da lʼobligaziun
-da prestaziun e da restituziun, ha gidà a sclerir ils fatgs ed ha ademplì
-lʼobligaziun chʼel aveva,
-e schʼel nʼha fin ussa anc mai denunzià sasez pervia dʼina cuntravenziun intenziunada dal medem gener,
-na vegn el betg chastià.
+<sup>3</sup> Tgi che ha commess intenziunadamain la cuntravenziun u è sa participà a tala, stat bun – solidaricamain cun quel chʼè obligà da pajar tenor lʼalinea 2 – per la summa chʼè da pajar suenter u da restituir.
 
-Segund chapitel: Disposiziuns spezialas
-Art. 14
-A. Acts
-chastiabels8
-I. Engion
-da prestaziuns
-e da taxas
+<sup>4</sup> Lʼobligaziun da prestaziun e da restituziun na surannescha betg, uschè ditg che la persecuziun penala e lʼexecuziun penala nʼèn betg surannadas.
 
-1 Tgi che cugliuna malignamain lʼadministraziun, inʼautra autoritad u
-ina terza persuna cun dar da crair u cun taschentar chaussas u tgi che
-affirmescha malignamain lur errur ed obtegna uschia per sai u per in
-auter senza dretg ina concessiun, ina permissiun u in contingent, ina
-contribuziun, la restituziun da taxas, inʼautra prestaziun da la communitad u tgi chʼeffectuescha chʼina concessiun, ina permissiun u in
-contingent na vegn betg retratg, vegn chastià cun praschun u cun ina
-multa.9
-2 Schʼil delinquent effectuescha tras ses cumportament malign che la
-communitad vegn privada senza dretg ed en ina dimensiun considerabla dʼina taxa, dʼina contribuziun u dʼina autra prestaziun u che la
-facultad da la communitad vegn donnegiada en autra moda, vegn il
-delinquent chastià cun praschun fin 1 onn u cun ina multa fin 30 000
-francs.
-3 Sche la singula lescha administrativa prevesa per la cuntravenziun
+#### II. Denunzia da sasez
 
-respectiva betg commessa malignamain in import maximal pli aut per
-la multa, vala quest import er en ils cas dals alineas 1 e 2.
-4 Tgi che commetta da professiun u en cooperaziun cun terzas per-
+###### Art. 13
 
-sunas cuntravenziuns tenor lʼalinea 1 u 2 en chaussas da taxas u da
-duana e procura uschia a sasez u ad in auter in avantatg illegal dʼina
-dimensiun spezialmain considerabla u donnegescha da maniera spezialmain considerabla la facultad u auters dretgs da la communitad,
-vegn chastià cun in chasti da detenziun fin 5 onns u cun in chasti
+Schʼil delinquent ha denunzià da sai anora la cuntravenziun che chaschuna inʼobligaziun da prestaziun e da restituziun, <br>schʼel ha ultra da quai fatg – uschenavant chʼigl è stà supportabel per el – indicaziuns cumplettas ed exactas davart las basas da lʼobligaziun da prestaziun e da restituziun, ha gidà a sclerir ils fatgs ed ha ademplì lʼobligaziun chʼel aveva, <br>e schʼel nʼha fin ussa anc mai denunzià sasez pervia dʼina cuntravenziun intenziunada dal medem gener, <br>na vegn el betg chastià.
 
-8
+## Segund chapitel: Disposiziuns spezialas
 
-9
+### A. Acts chastiabels<sup>[^8]</sup>
 
-Dapi il 1. da schan. 2007 ston ils chastis smanatschads ed ils termins da surannaziun
-vegnir interpretads resp. quintads applitgond lʼart. 333 al. 2–6 dal Cudesch penal
-(SR 311.0) en la versiun da la LF dals 13 da dec. 2002 (AS 2006 3459; BBl 1999 1797).
-Versiun tenor la cifra III da la LF dals 17 da zer. 1994, en vigur dapi il 1. da schan. 1995
-(AS 1994 2290; BBl 1991 II 969).
+#### I. Engion da prestaziuns e da taxas
 
-5
+###### Art. 14
 
-313.0
+<sup>1</sup> Tgi che cugliuna malignamain lʼadministraziun, inʼautra autoritad u ina terza persuna cun dar da crair u cun taschentar chaussas u tgi che affirmescha malignamain lur errur ed obtegna uschia per sai u per in auter senza dretg ina concessiun, ina permissiun u in contingent, ina contribuziun, la restituziun da taxas, inʼautra prestaziun da la communitad u tgi chʼeffectuescha chʼina concessiun, ina permissiun u in contingent na vegn betg retratg, vegn chastià cun praschun u cun ina multa.[^9]
 
-Dretg penal administrativ
+<sup>2</sup> Schʼil delinquent effectuescha tras ses cumportament malign che la communitad vegn privada senza dretg ed en ina dimensiun considerabla dʼina taxa, dʼina contribuziun u dʼina autra prestaziun u che la facultad da la communitad vegn donnegiada en autra moda, vegn il delinquent chastià cun praschun fin 1 onn u cun ina multa fin 30 000 francs.
 
-pecuniar. Cun il chasti da detenziun sto vegnir pronunzià er in chasti
-pecuniar.10
-Art. 15
-II. Sfalsificaziun
-da documents;
-cuntanscher cun
-rampigns ina
-documentaziun
-publica faussa
+<sup>3</sup> Sche la singula lescha administrativa prevesa per la cuntravenziun respectiva betg commessa malignamain in import maximal pli aut per la multa, vala quest import er en ils cas dals alineas 1 e 2.
 
-1. Tgi che producescha in document fauss u sfalsifitgescha in document, utilisescha la suttascripziun originala u il segn manual original
-dʼinsatgi auter per producir in document fauss u dovra in document da
-quest gener per engianar auters cun lʼintent da procurar per sai u per in
-auter in avantatg illegal tenor la legislaziun administrativa federala u
-cun lʼintent da donnegiar la facultad u auters dretgs da la communitad,
-tgi chʼeffectuescha tras engion che lʼadministraziun u inʼautra autoritad u in funcziunari public documentescha incorrectamain in fatg
-relevant per realisar la legislaziun administrativa federala e tgi che
-utilisescha in document obtegnì en tala moda per engianar lʼadministraziun u inʼautra autoritad,
+<sup>4</sup> Tgi che commetta da professiun u en cooperaziun cun terzas persunas cuntravenziuns tenor lʼalinea 1 u 2 en chaussas da taxas u da duana e procura uschia a sasez u ad in auter in avantatg illegal dʼina dimensiun spezialmain considerabla u donnegescha da maniera spezialmain considerabla la facultad u auters dretgs da la communitad, vegn chastià cun in chasti da detenziun fin 5 onns u cun in chasti pecuniar. Cun il chasti da detenziun sto vegnir pronunzià er in chasti pecuniar.<sup>[^10]</sup>
+
+#### II. Sfalsificaziun da documents; cuntanscher cun rampigns ina documentaziun publica faussa
+
+###### Art. 15
+
+<sup>1.</sup> Tgi che producescha in document fauss u sfalsifitgescha in document, utilisescha la suttascripziun originala u il segn manual original dʼinsatgi auter per producir in document fauss u dovra in document da quest gener per engianar auters cun lʼintent da procurar per sai u per in auter in avantatg illegal tenor la legislaziun administrativa federala u cun lʼintent da donnegiar la facultad u auters dretgs da la communitad,
+
+tgi chʼeffectuescha tras engion che lʼadministraziun u inʼautra autoritad u in funcziunari public documentescha incorrectamain in fatg relevant per realisar la legislaziun administrativa federala e tgi che utilisescha in document obtegnì en tala moda per engianar lʼadministraziun u inʼautra autoritad,
+
 vegn chastià cun praschun u cun ina multa fin 30 000 francs.
-2. La cifra 1 vala er per documents da lʼexteriur.
-Art. 16
-
-III. Suppressiun
-da documents
-
-1 Tgi che donnegescha, destruescha u lascha svanir documents chʼel
-fiss obligà da tegnair en salv tenor questa legislaziun, cun lʼintent da
-procurar per sai u per in auter in avantatg illegal tenor la legislaziun
-administrativa federala u cun lʼintent da donnegiar la facultad u auters
-dretgs da la communitad, vegn chastià cun praschun u cun ina multa
-fin 30 000 francs.
-2 Schʼil delinquent apporta da sai anora ils documents chʼel aveva
-laschà svanir ed avant che lʼadministraziun ha terminà lʼinquisiziun,
-poi vegnir desistì dʼin chasti.
-3 Ils alineas 1 e 2 valan er per documents da lʼexteriur.
-
-Art. 17
-IV. Favurisaziun
-
-10
-
-11
-
-1.11 Tgi che privescha en ina procedura penala administrativa insatgi
-da la persecuziun penala u da lʼexecuziun dal chasti, uschenavant che
-tala è chaussa da lʼadministraziun respectiva,
-
-Integrà tras la cifra I 2 da la LF dals 3 dʼoct. 2008 davart la realisaziun da las recumandaziuns revedidas dal «Groupe dʼaction financière» (AS 2009 361; BBl 2007 6269).
-Versiun tenor la cifra I 5 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe dʼaction financière», revedidas lʼonn 2012, en vigur dapi
-il 1. da schan. 2016 (AS 2015 1389; BBl 2014 605).
-Versiun tenor la cifra I 2 da la LF dals 3 dʼoct. 2008 davart la realisaziun da las recumandaziuns revedidas dal «Groupe dʼaction financière», en vigur dapi il 1. da favr. 2009
-(AS 2009 361; BBl 2007 6269).
-
-6
-
-Dretg penal administrativ. LF
-
-313.0
-
-tgi che gida a segirar ad in delinquent u ad in participant ils avantatgs
-dʼina cuntravenziun cunter la legislaziun administrativa federala,
-vegn chastià cun in chasti da detenziun fin 3 onns u cun in chasti
-pecuniar. Il chasti maximal applitgabel per il delinquent na dastga
-dentant betg vegnir surpassà.
-2. Tgi che gida ad impedir illegalmain lʼexecuziun dʼina mesira penala
-administrativa, vegn chastià cun praschun fin 1 onn u cun ina multa
-fin 30 000 francs.
-3. Schʼil favurisader ha ina relaziun uschè stretga cun il favurisà che
-ses cumportament è perstgisabel, poi vegnir desistì dʼin chasti.
-Art. 18
-B. Tractament
-egual dʼorganisaziuns incaricadas
-cun incumbensas
-da dretg public
-
-Uschenavant che organisaziuns incaricadas cun incumbensas da dretg
-public e lur organs u mandataris ston applitgar la legislaziun administrativa federala, han els, en ils artitgels 14–17, la medema posiziun
-sco la communitad e sia administraziun.
-
-Terz titel: Procedura penala administrativa
-Emprim chapitel:
-Autoritads; prescripziuns generalas da procedura
-Art. 19
-A. Autoritads
-I. Denunzia e
-mesiras urgentas
-
-1 Denunzias penalas pervia da cuntravenziuns cunter ina lescha admi-
-
-nistrativa federala ston vegnir inoltradas ad in funcziunari da lʼadministraziun federala respectiva u ad in post da polizia.
-2 Lʼadministraziun federala sco er la polizia chantunala e communala
-èn obligadas da denunziar a lʼadministraziun respectiva cuntravenziuns,
-las qualas lur organs constateschan u da las qualas els survegnan enconuschientscha en lur activitad uffiziala.
-3 Schʼils organs da lʼadministraziun federala e da la polizia èn perditgas da la cuntravenziun u èn vegnids natiers directamain suenter il
-malfatg, han els – schʼin privel resulta dal retard – il dretg da prender
-provisoricamain en fermanza il delinquent, da sequestrar provisoricamain ils objects che stattan en connex cun la cuntravenziun e da
-persequitar per quest intent il delinquent u il possessur da lʼobject en
-abitaziuns ed en auters locals sco er sin bains immobigliars chʼèn
-circumdads dʼina saiv e che tutgan directamain tar ina chasa.
-4 Ina persuna prendida provisoricamain en fermanza sto vegnir mana-
-
-da immediatamain davant il funcziunari che appartegna a lʼadministraziun respectiva e che fa lʼinquisiziun; ils objects sequestrads ston
-vegnir consegnads immediatamain.
-
-7
-
-313.0
-
-Dretg penal administrativ
-
-Art. 20
-II. Inquisiziun
-
-1 Per lʼinquisiziun è cumpetenta lʼadministraziun respectiva. Cun la
-realisaziun dʼinterrogaziuns, dʼinspecziuns al lieu e da mesiras da
-sforz ston vegnir incumbensads funcziunaris chʼèn scolads spezialmain per quest intent.
-2 La polizia chantunala e communala sustegna lʼadministraziun tar sia
-inquisiziun; en spezial dastga il funcziunari che fa lʼinquisiziun far
-diever da lʼagid polizial, schʼi vegn fatg resistenza cunter in act dʼinquisiziun che tutga tar sias cumpetenzas uffizialas.
-3 Sche tant la cumpetenza da lʼadministraziun respectiva sco er la giu-
-
-risdicziun federala u chantunala èn dadas en ina chaussa penala, po il
-departament, al qual lʼadministraziun respectiva appartegna, ordinar
-dʼunir la persecuziun penala tar lʼautoritad da persecuziun penala che
-sʼoccupa gia da la chaussa, premess chʼigl existia in stretg connex da
-la materia e premess che lʼautoritad da persecuziun penala haja dà
-ordavant ses consentiment dʼunir la persecuziun penala.12
-Art. 21
-III. Giudicament
-1. Cumpetenza
-materiala
-
-1 Per il giudicament è cumpetenta l’administraziun respectiva; sch’il
-
-departament surordinà è dentant da l’avis che las premissas per in
-chasti da detenziun, per ina mesira da detenziun u per in’expulsiun
-tenor l’artitgel 66a u 66abis dal Cudesch penal13 sajan ademplidas, è
-cumpetenta la dretgira.14
-2 Tgi chʼè pertutgà dʼina disposiziun penala da lʼadministraziun, po
-dumandar da vegnir giuditgà da la dretgira.
-3 En tut ils cas po il Cussegl federal surdar la chaussa penala al Tribu-
-
-nal penal federal.
-4 Lʼautoritad chʼè cumpetenta per pronunziar il chasti principal decida
-
-er davart ils chastis accessorics, davart las mesiras e davart ils custs.
-Art. 22
-2. Cumpetenza
-locala
-
-12
-13
-14
-
-15
-16
-
-1 Cumpetenta è la dretgira che vegn designada tenor ils artitgels 31–37
-
-dal Cudesch da procedura penala dals 5 dʼoctober 200715 (CPP) u la
-dretgira al lieu da domicil da lʼinculpà.16 Lʼadministraziun tscherna
-tranter ina da las duas dretgiras.
-
-Integrà tras la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. dʼoct. 2000
-(AS 2000 2141; BBl 1998 1529).
-SR 311.0
-Versiun tenor la cifra 6 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da
-l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
-il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
-SR 312.0
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-8
-
-Dretg penal administrativ. LF
-
-313.0
-
-2 Lʼartitgel 40 alinea 2 CPP vala tenor il senn.17 Il Tribunal penal
-federal18 prenda sia decisiun senza esser lià vi da la tscherna fatga da
-lʼadministraziun.
-
-Art. 23
-IV. Procedura
-cunter giuvenils
-
-1 Schʼin
-
-giuvenil commetta in malfatg chastiabel suenter chʼel ha
-cumplenì 15avel, ma avant chʼel ha cumplenì 18avel onn da vegliadetgna, èn las prescripziuns da questa lescha decisivas per lʼinquisiziun e per il giudicament. Sche retschertgas spezialas paran dentant
-necessarias per giuditgar il giuvenil u per ordinar mesiras previsas dal
-dretg da giuvenils u sche lʼautoritad chantunala cumpetenta per la
-giurisdicziun da giuvenils dumonda quai u schʼil giuvenil pertutgà da
-la disposiziun penala da lʼadministraziun ha pretendì in giudicament
-giudizial, sto lʼadministraziun surdar la procedura a lʼautoritad chantunala cumpetenta per la giurisdicziun da giuvenils, eventualmain cun
-separar la procedura da quella cunter auters inculpads; ils artitgels 73–
-83 da questa lescha valan tenor il senn.19
-2 En divergenza da lʼartitgel 22 vegn la dretgira cumpetenta fixada
-tenor lʼartitgel 10 da la Procedura penala per giuvenils dals 20 da mars
-200920.21
-3 Ultra dal titular da la tgira genituriala, da lʼavugà u dal procuratur po
-il minoren chʼè abel da giuditgar prender independentamain ils meds
-legals.22
-
-Art. 2423
-V. Procura
-publica da la
-Confederaziun
-
-17
-18
-19
-20
-21
-
-22
-
-23
-
-La Procura publica da la Confederaziun po intervegnir en mintga
-procedura giudiziala.
-
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-Expressiun tenor la cifra 10 da lʼagiunta da la LF dals 4 dʼoct. 2002 davart il Tribunal
-penal federal, en vigur dapi il 1. dʼavr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
-Versiun tenor lʼart. 44 cifra 2 dal Dretg penal per giuvenils dals 20 da zer. 2003,
-en vigur dapi il 1. da schan. 2007 (AS 2006 3545; BBl 1999 1979).
-SR 312.1
-Versiun tenor la cifra 2 da lʼagiunta da la Procedura penala per giuvenils dals
-20 da mars 2009, en vigur dapi il 1. da schan. 2011 (AS 2010 1573; BBl 2006 1085,
-2008 3121).
-Versiun tenor la cifra 15 da lʼagiunta da la LF dals 19 da dec. 2008 (protecziun da
-creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013
-(AS 2011 725; BBl 2006 7001).
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-9
-
-313.0
-
-Dretg penal administrativ
-
-Art. 25
-VI. Chombra
-da recurs24
-
-1 La Chombra da recurs dal Tribunal penal federal25 decida davart ils
-recurs e las contestaziuns che la vegnan attribuids tenor questa lescha.
-2 Sche quai è necessari per sia decisiun, ordinescha la Chombra da
-
-recurs ina registraziun da las cumprovas; per quest intent po ella far
-diever dals servetschs da lʼadministraziun respectiva e da lʼinquisitur
-federal dal territori linguistic correspundent.
-3 Sche quai è necessari per proteger interess publics u privats impur-
-
-tants, sto la Chombra da recurs prender enconuschientscha dʼin mussament cun exclusiun dal recurrent u dal petent.
-4 Lʼobligaziun da surpigliar ils custs en la procedura da recurs davant
-la Chombra da recurs sa drizza tenor lʼartitgel 73 da la Lescha dals 19
-da mars 201026 davart lʼorganisaziun da las autoritads penalas.27
-
-Art. 26
-B. Recurs
-cunter acts
-dʼinquisiziun
-I. En cas da
-mesiras da sforz
-
-1 Cunter mesiras da sforz (art. 45 ss.) sco er cunter acts uffizials e
-
-cunter negligientschas che stattan en quest connex poi vegnir fatg
-recurs tar la Chombra da recurs dal Tribunal penal federal.
-2 Il recurs sto vegnir inoltrà:
-
-a.
-
-a la Chombra da recurs, schʼel sa drizza cunter inʼautoritad
-giudiziala chantunala u cunter il directur u il schef da lʼadministraziun respectiva;
-
-b.
-
-al directur u al schef da lʼadministraziun respectiva en ils ulteriurs cas.
-
-3 Schʼil directur u il schef da lʼadministraziun respectiva curregia lʼact
-uffizial u la negligientscha en ils cas da lʼalinea 2 litera b en il senn da
-las propostas dal recurrent, scada il recurs; cas cuntrari sto el surdar il
-recurs cun sias remartgas il pli tard il terz di da lavur suenter sia entrada a la Chombra da recurs.
-
-Art. 27
-II. En cas
-dʼulteriurs acts
-dʼinquisiziun
-
-24
-
-25
-
-26
-27
-
-1 Uschenavant chʼil recurs tenor lʼartitgel 26 nʼè betg applitgabel, poi
-vegnir fatg recurs cunter acts uffizials e cunter negligientschas dal
-
-Expressiun tenor la cifra 10 da lʼagiunta da la LF dals 4 dʼoct. 2002 davart il Tribunal
-penal federal, en vigur dapi il 1. dʼavr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
-Questa midada è resguardada en lʼentir decret.
-Expressiun tenor la cifra 10 da lʼagiunta da la LF dals 4 dʼoct. 2002 davart il Tribunal
-penal federal, en vigur dapi il 1. dʼavr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
-Questa midada è resguardada en lʼentir decret.
-SR 173.71
-Versiun tenor la cifra II 9 da lʼagiunta da la LF dals 19 da mars 2010 davart lʼorganisaziun
-da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-
-10
-
-Dretg penal administrativ. LF
-
-313.0
-
-funcziunari che fa lʼinquisiziun tar il directur u tar il schef da lʼadministraziun respectiva.
-2 La decisiun da recurs sto vegnir communitgada en scrit al recurrent e
-
-sto cuntegnair ina indicaziun dals meds legals.
-3 Cunter la decisiun da recurs poi vegnir fatg recurs tar la Chombra da
-
-recurs dal Tribunal penal federal, dentant mo pervia da violaziun dal
-dretg federal, inclusiv il surpassament u lʼabus da lʼappreziar.
-4 Per recurs cunter acts dʼinquisiziun e cunter negligientschas dʼorgans
-da las organisaziuns incaricadas cun incumbensas federalas da dretg
-public valan ils alineas 1–3 tenor il senn; lʼemprima instanza da recurs
-è dentant il departament surordinà.
-
-Art. 28
-III. Disposiziuns
-cuminaivlas
-
-1 Il dretg da far recurs ha, tgi chʼè pertutgà da lʼact uffizial contestà, da
-
-la negligientscha reclamada u da la decisiun da recurs (art. 27 al. 2) ed
-ha in interess degn da protecziun che quai vegnia abolì u midà; il dretg
-da far recurs cunter la liberaziun dʼina persuna arrestada u prendida
-provisoricamain en fermanza tras lʼautoritad giudiziala chantunala
-(art. 51 al. 5, 59 al. 3) ha er il directur u il schef da lʼadministraziun
-respectiva.
-2 Cun il recurs po vegnir contestada la violaziun dal dretg federal, la
-
-constataziun incorrecta u incumpletta dals fatgs giuridicamain relevants u la inadequatezza; resalvà resta lʼartitgel 27 alinea 3.
-3 Il recurs cunter in act uffizial u cunter ina decisiun da recurs sto
-
-vegnir inoltrà en scrit cun ina proposta e cun ina curta motivaziun a
-lʼautoritad cumpetenta, e quai entaifer 3 dis, suenter chʼil recurrent ha
-survegnì enconuschientscha da lʼact uffizial u suenter che la decisiun
-da recurs è vegnida communitgada ad el; schʼil recurrent è en arrest,
-basti, schʼel surdat il recurs a la direcziun da la praschun, chʼè obligada da consegnar immediatamain il recurs a lʼautoritad cumpetenta.
-4 In recurs che vegn inoltrà ad inʼautoritad betg cumpetenta sto vegnir
-surdà immediatamain a lʼautoritad cumpetenta; schʼil recurs vegn
-inoltrà a temp a lʼautoritad betg cumpetenta, vala il termin da recurs
-sco observà.
-5 Uschenavant che la lescha na dispona betg autramain, nʼha il recurs
-nagin effect suspensiv, nun chʼil recurs survegnia in effect suspensiv
-tras ina disposiziun preventiva da lʼinstanza da recurs u da ses president.
-
-Art. 29
-C. Disposiziuns
-generalas da
-procedura
-I. Recusaziun
-
-1 Funcziunaris
-
-che han da far ina inquisiziun, da pronunziar u da
-preparar ina decisiun, sco er experts, translaturs ed interprets prendan
-recusaziun, schʼels:
-11
-
-313.0
-
-Dretg penal administrativ
-
-a.
-
-han in interess persunal da la chaussa;
-
-b.28 èn colliads cun lʼinculpà tras lètg u tras partenadi registrà u
-mainan facticamain ina communitad da vita cun el;
-bbis.29 èn parents u quinads da lʼinculpà en lingia directa u fin al
-terz grad en lingia laterala;
-c.
-
-pudessan esser implitgads per auters motivs en la chaussa.
-
-2 Sche la recusaziun è dispitaivla, vegn la chaussa decidida – cun
-
-resalva dal recurs tar la Chombra da recurs dal Tribunal penal federal
-(art. 27 al. 3) – tras il superiur dal funcziunari respectiv u da quel che
-ha consultà lʼexpert, il translatur u lʼinterpret.
-3 En la procedura giudiziala e per ils funcziunaris ed ils emploiads
-
-chantunals sa drizza la recusaziun tenor il dretg federal u chantunal
-respectiv.
-Art. 30
-II. Assistenza
-giudiziala
-
-1 Ademplind lur incumbensas ston las autoritads administrativas fe-
-
-deralas, chantunalas e communalas prestar assistenza giudiziala a las
-autoritads chʼèn incaricadas da persequitar e da giuditgar chaussas
-penalas administrativas; en spezial ston ellas dar las infurmaziuns necessarias e permetter da prender invista dʼactas uffizialas che pudessan
-avair ina impurtanza per la persecuziun penala.
-2 Lʼassistenza giudiziala dastga vegnir refusada mo, schʼi sʼopponan
-interess publics impurtants, en spezial la segirezza interna ed externa
-da la Confederaziun u dals chantuns, u sche lʼassistenza giudiziala
-pregiuditgass considerablamain lʼautoritad contactada da realisar sias
-incumbensas. Ils secrets professiunals en il senn dals artitgels 171–173
-CPP30 ston vegnir mantegnids.31
-3 Dal rest èn ils artitgels 43–48 CPP applitgabels per lʼassistenza giu-
-
-diziala.32
-4 En il rom da questas incumbensas èn las organisaziuns chʼèn incaricadas cun incumbensas da dretg public obligadas da prestar assistenza
-giudiziala da medema maniera sco las autoritads.
-5 Differenzas tranter las autoritads federalas vegnan decidas dal Cus-
-
-segl federal, differenzas tranter la Confederaziun ed ils chantuns u
-28
-29
-30
-31
-
-32
-
-Versiun tenor la cifra 21 da lʼagiunta da la Lescha da partenadi dals 18 da zer. 2004,
-en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-Integrà tras la cifra 21 da lʼagiunta da la Lescha da partenadi dals 18 da zer. 2004,
-en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-SR 312.0
-Versiun da la segunda frasa tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881;
-BBl 2006 1085).
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-12
-
-Dretg penal administrativ. LF
-
-313.0
-
-tranter singuls chantuns da la Chombra da recurs dal Tribunal penal
-federal. Las mesiras da segirezza ordinadas ston vegnir mantegnidas,
-fin che la decisiun è avant maun.
-Art. 31
-III. Termins
-
-1 Per la calculaziun e per la prolungaziun dals termins sco er per il
-
-restabiliment da termins pervia da lʼinobservanza da tals valan ils
-artitgels 20–24 da la Lescha federala dals 20 da december 196833
-davart la procedura administrativa tenor il senn.
-2 En la procedura giudiziala sa drizzan ils termins tenor il CPP34.35
-
-Segund chapitel:
-Inquisiziun e disposiziun penala da lʼadministraziun
-Emprim sutchapitel: Disposiziuns generalas
-Art. 32
-A. Defensur
-I. Nominaziun
-
-1 En mintga stadi da la procedura po lʼinculpà nominar in defensur.
-2 Sco defensurs professiunals en la procedura davant lʼadministraziun
-
-vegnan admess:
-a.
-
-ils advocats patentads che pratitgeschan lur professiun en in
-chantun;
-
-b.
-
-persunas che pratitgeschan ina professiun chʼil Cussegl federal
-ha autorisà, sut tschertas cundiziuns, da surpigliar la defensiun
-en chaussas penalas administrativas.
-
-3 Excepziunalmain e cun resalva dal dretg reciproc po lʼadministraziun respectiva admetter er in defensur da lʼexteriur.
-4 Lʼautoritad po pretender dal defensur da preschentar in plainpudair
-en scrit.
-
-Art. 33
-II. Defensur
-uffizial
-
-1 Sche lʼinculpà nʼè betg autramain sut curatella, nominescha lʼadministraziun respectiva per el, resguardond uschenavant sco pussaivel
-ses giavischs, dʼuffizi in defensur uffizial or dal circul da las persunas
-numnadas en lʼartitgel 32 alinea 2 litera a:
-
-a.
-
-33
-34
-35
-
-sche lʼinculpà nʼè evidentamain betg en cas da defender sasez;
-
-SR 172.021
-SR 312.0
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-13
-
-313.0
-
-Dretg penal administrativ
-
-b.
-
-per la durada da lʼarrest dʼinquisiziun, sche quel vegn mantegnì suenter la scadenza da 3 dis.
-
-2 Sche lʼinculpà na po betg engaschar in defensur pervia da basegnusadad, vegn medemamain nominà in defensur uffizial, schʼel dumonda
-quai. Exceptads èn cas, nua che mo ina multa sut 2000 francs vegn en
-consideraziun.
-3 Lʼindemnisaziun dal defensur uffizial vegn fixada da lʼadministraziun respectiva, cun resalva dal recurs tar la Chombra da recurs dal
-Tribunal penal federal (art. 25 al. 1), sin basa dʼina tariffa decretada
-dal Cussegl federal, e questa indemnisaziun tutga tar ils custs da procedura; lʼinculpà, al qual vegnan adossads custs, sto restituir a la Confederaziun questa indemnisaziun en ils cas da lʼalinea 1, schʼi fiss stà
-supportabel per el dʼengaschar in defensur sin fundament da sias
-entradas u da sia facultad.
-
-Art. 34
-B. Domicil
-da consegna
-
-1 Lʼinculpà che nʼabita betg en Svizra sto inditgar in domicil da consegna en Svizra.
-2 Schʼin inculpà chʼè absent da la Svizra ha in domicil enconuschent
-en in stadi, nua chʼel na po betg recurrer a lʼassistenza giudiziala, al
-sto, schʼi na sʼopponan nagins motivs spezials, lʼavertura da la procedura penala vegnir communitgada tras ina brev recumandada, ed a
-medem temp sto el vegnir infurmà chʼel stoppia annunziar in domicil
-da consegna en Svizra, schʼel vul exequir dretgs da partida en la procedura. Schʼel na dat betg suatientscha a quest invit entaifer 30 dis, sto
-la procedura vegnir realisada da medema maniera sco cunter in inculpà cun domicil nunenconuschent.
-3 Per la persuna pertutgada dʼina confiscaziun valan questas prescrip-
-
-ziuns tenor il senn.
-Art. 35
-C. Participaziun
-a registraziuns
-da cumprovas
-
-1 Il
-
-funcziunari che fa lʼinquisiziun permetta a lʼinculpà ed a ses
-defensur da sa participar a la registraziun da las cumprovas, premess
-che la lescha nʼexcludia betg ina participaziun e premess che nagins
-interess publics u privats impurtants na sʼopponian a quai.
-2 Il funcziunari che fa lʼinquisiziun dastga scumandar a lʼinculpà ed al
-
-defensur da sa participar a la registraziun da las cumprovas, sche lur
-preschientscha disturba la registraziun.
-
-14
-
-Dretg penal administrativ. LF
-
-313.0
-
-Art. 36
-D. Invista
-da las actas
-
-Ils artitgels 26–28 da la Lescha federala dals 20 da december 196836
-davart la procedura administrativa valan tenor il senn.
-
-Segund sutchapitel: Inquisiziun
-Art. 37
-A. Extensiun
-
-1 Il funcziunari da lʼadministraziun respectiva che fa lʼinquisiziun
-retschertga ils fatgs e segirescha las cumprovas.
-2 Lʼinculpà po pretender da tut temp chʼi vegnian fatgs tscherts acts
-dʼinquisiziun.
-3 Schʼi na dovra nagins acts dʼinquisiziun spezials, vegn fatg immediatamain il protocol final tenor lʼartitgel 61.
-4 Resalvadas restan las prescripziuns da lʼartitgel 65 davart il mandat
-penal en la procedura scursanida.
-
-Art. 38
-B. Protocollaziun
-
-1 Lʼavertura da lʼinquisiziun, ses andament e las constataziuns essenzialas fatgas en quest connex ston resortir da las actas uffizialas.
-2 Il protocol dʼina interrogaziun vegn scrit durant la tractativa e sia
-correctadad sto, uschespert che lʼinterrogaziun è finida, vegnir confermada tras la suttascripziun da lʼinterrogà, suenter chʼil protocol è
-vegnì rendì enconuschent ad el, sco er dal funcziunari che fa lʼinquisiziun; sche la suttascripziun da lʼinterrogà manca, sto vegnir inditgà il
-motiv.
-3 Auters acts dʼinquisiziun ston vegnir protocollads uschè spert sco
-
-pussaivel, il pli tard il lavurdi che suonda; la correctadad dal protocol
-sto vegnir confermada tras la suttascripziun dal funcziunari che fa
-lʼinquisiziun.
-4 Mintga protocol sto cuntegnair il lieu e las uras da lʼact dʼinquisiziun
-
-sco er ils nums dals participads. Plinavant sto il protocol inditgar, tge
-percepziuns chʼil funcziunari che fa lʼinquisiziun ha fatg sez e tge chʼè
-vegnì communitgà da terzas persunas.
-Art. 39
-C. Interrogaziuns,
-infurmaziuns
-I. Inculpà
-
-36
-
-1 Sco emprim vegn lʼinculpà dumandà dʼinditgar ses num, sia vegliadetgna, sia professiun, ses lieu dʼorigin e ses lieu da domicil.
-
-SR 172.021
-
-15
-
-313.0
-
-Dretg penal administrativ
-
-2 Il funcziunari che fa lʼinquisiziun communitgescha a lʼinculpà il
-malfatg, pervia dal qual el vegn inculpà. El lʼenvida a sʼexprimer
-davart lʼinculpaziun e dʼinditgar fatgs e mussaments per sia defensiun.
-3 Schʼi na sa tracta betg da sia emprima interrogaziun, po lʼinculpà
-
-pretender chʼil defensur saja preschent; quel ha il dretg da far dumondas cumplementaras tras il funcziunari che fa lʼinquisiziun.
-4 Sche lʼinculpà refusa da far sias deposiziuns, sto quai vegnir menziu-
-
-nà en las actas.
-5 Al funcziunari che fa lʼinquisiziun èsi scumandà da far diever da
-
-sforz, smanatschas, empermischuns, indicaziuns faussas, dumondas
-maliziusas u meds sumegliants.
-Art. 40
-II. Infurmaziuns
-
-Il funcziunari che fa lʼinquisiziun po dumandar infurmaziuns a bucca
-u en scrit u interrogar persunas che dattan infurmaziuns; a tgi che
-dastga refusar da far deposiziuns sin basa dal dretg da refusar da dar
-perditga, stoi vegnir rendì attent ordavant a quest dretg.
-
-III. Perditgas
-
-1 Schʼils fatgs na sa laschan betg eruir suffizientamain en inʼautra
-
-Art. 41
-moda e maniera, pon vegnir interrogadas perditgas.
-2 Per lʼinterrogaziun e per lʼindemnisaziun da las perditgas èn appli-
-
-tgabels tenor il senn ils artitgels 163–166 e 168–176 CPP37 e lʼartitgel
-48 da la Lescha federala dals 4 da december 194738 davart la procedura civila; schʼina perditga refusa senza basa legala da far deposiziuns,
-suenter chʼella è vegnida envidada da far quai renviond a lʼartitgel 292
-dal Cudesch penal39 e smanatschond il chasti previs, sto ella vegnir
-surdada al derschader penal pervia da malobedientscha cunter questa
-disposiziun.40
-3 Lʼinculpà e ses defensur han il dretg dʼassister a las interrogaziuns
-da perditgas e da far dumondas cumplementaras tras il funcziunari che
-fa lʼinquisiziun.
-
-Art. 42
-IV. Citaziun e
-manar natiers
 
-37
-38
-39
-40
+<sup>2.</sup> La cifra 1 vala er per documents da lʼexteriur.
 
-1 Ils inculpads e las perditgas vegnan per regla citads en scrit. Els ston
+#### III. Suppressiun da documents
 
-vegnir rendids attents a las consequenzas legalas dʼina absenza.
+###### Art. 16
 
-SR 312.0
-SR 273
-SR 311.0
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+<sup>1</sup> Tgi che donnegescha, destruescha u lascha svanir documents chʼel fiss obligà da tegnair en salv tenor questa legislaziun, cun lʼintent da procurar per sai u per in auter in avantatg illegal tenor la legislaziun administrativa federala u cun lʼintent da donnegiar la facultad u auters dretgs da la communitad, vegn chastià cun praschun u cun ina multa fin 30 000 francs.
 
-16
+<sup>2</sup> Schʼil delinquent apporta da sai anora ils documents chʼel aveva laschà svanir ed avant che lʼadministraziun ha terminà lʼinquisiziun, poi vegnir desistì dʼin chasti.
 
-Dretg penal administrativ. LF
+<sup>3</sup> Ils alineas 1 e 2 valan er per documents da lʼexteriur.
 
-313.0
+#### IV. Favurisaziun
 
-2 Tgi che vegn cità correctamain, ma na cumpara betg senza perstgisa
+###### Art. 17
 
-suffizienta, po vegnir manà natiers tras la polizia. Il cumond da manar
-natiers vegn pronunzià en scrit dal funcziunari che fa lʼinquisiziun.
-3 A tgi chʼè stà absent senza perstgisa pon vegnir adossads ils custs
-chʼèn resultads tras sia absenza.
-
-Art. 43
-D. Experts
-
-1 Schʼi dovra enconuschientschas spezialas per constatar u per giuditgar ils fatgs, pon vegnir consultads experts.
-2 Lʼinculpà sto survegnir la chaschun da pudair sʼexprimer davart
-lʼelecziun dals experts e davart las dumondas che vegnan tschentadas
-a quels.41 Per la nominaziun dals experts sco er per lur dretgs e per lur
-obligaziuns valan dal rest tenor il senn ils artitgels 183–185, 187, 189
-sco er 191 CPP42 e lʼartitgel 61 da la Lescha federala dals 4 da december 194743 davart la procedura civila.44
-
-Art. 44
-E. Inspecziun
-al lieu
-
-1 Il funcziunari che fa lʼinquisiziun ordinescha ina inspecziun al lieu,
-
-sche quella po gidar a sclerir ils fatgs. Lʼinculpà e ses defensur han il
-dretg dʼassister a lʼinspecziun al lieu.
-2 Sche indrizs commerzials ed industrials vegnan suttamess ad ina
+1.[^11] Tgi che privescha en ina procedura penala administrativa insatgi da la persecuziun penala u da lʼexecuziun dal chasti, uschenavant che tala è chaussa da lʼadministraziun respectiva,
 
-inspecziun al lieu, stoi vegnir tegnì quint dals interess legitims dal
-possessur.
-Art. 45
-F. Mesiras
-da sforz
-I. Disposiziuns
-generalas
-
-1 En cas dʼina sequestraziun, dʼina perquisiziun, dʼina fermanza pro-
+tgi che gida a segirar ad in delinquent u ad in participant ils avantatgs dʼina cuntravenziun cunter la legislaziun administrativa federala,
 
-visorica u dʼina arrestaziun èsi da proceder cun il schanetg duì a la
-persuna pertutgada ed a sia proprietad.
-2 En cas dʼina violaziun da lʼurden nʼèn mesiras da sforz betg
-admessas.
+vegn chastià cun in chasti da detenziun fin 3 onns u cun in chasti pecuniar. Il chasti maximal applitgabel per il delinquent na dastga dentant betg vegnir surpassà.
 
-Art. 46
-II. Sequestraziun
-1. Object
+<sup>2.</sup> Tgi che gida ad impedir illegalmain lʼexecuziun dʼina mesira penala administrativa, vegn chastià cun praschun fin 1 onn u cun ina multa fin 30 000 francs.
 
-41
-42
-43
-44
+<sup>3.</sup> Schʼil favurisader ha ina relaziun uschè stretga cun il favurisà che ses cumportament è perstgisabel, poi vegnir desistì dʼin chasti.
 
-1 Il funcziunari che fa lʼinquisiziun sequestrescha:
+### B. Tractament egual dʼorganisaziuns incaricadas cun incumbensas da dretg public
 
-a.
+###### Art. 18
 
-objects che pon avair ina impurtanza sco mussaments;
+Uschenavant che organisaziuns incaricadas cun incumbensas da dretg public e lur organs u mandataris ston applitgar la legislaziun administrativa federala, han els, en ils artitgels 14–17, la medema posiziun sco la communitad e sia administraziun.
 
-Versiun tenor la cifra 10 da lʼagiunta da la LF dals 4 dʼoct. 2002 davart il Tribunal penal
-federal, en vigur dapi il 1. dʼavr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
-SR 312.0
-SR 273
-Versiun da la segunda frasa tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881;
-BBl 2006 1085).
+# Terz titel: Procedura penala administrativa
 
-17
-
-313.0
-
-Dretg penal administrativ
-
-b.
+## Emprim chapitel: Autoritads; prescripziuns generalas da procedura
 
-objects ed autras valurs da facultad che vegnan probablamain
-confiscads;
-
-c.
-
-ils regals ed autras donaziuns che crodan al stadi.
-
-2 Auters objects ed autras valurs da facultad che han servì a commetter
-
-la cuntravenziun u chʼèn il product da tala pon vegnir sequestrads,
-sche quai para dad esser necessari per evitar novas cuntravenziuns u
-per segirar in dretg da pegn legal.
-3 Objects e documents dal contact dʼina persuna cun ses advocat na
-
-dastgan betg vegnir sequestrads, uschenavant che lʼadvocat è autorisà
-da represchentar partidas davant dretgiras svizras tenor la Lescha dals
-23 da zercladur 200045 davart las advocatas ed ils advocats ed uschenavant chʼel nʼè betg inculpà sez en connex cun la medema chaussa.46
-Art. 47
-2. Procedura
+### A. Autoritads
 
-1 Il possessur dʼin object sequestrà u dʼina valur da facultad sequestrada è obligà da surdar lʼobject u la valur da facultad al funcziunari che
-fa lʼinquisiziun cunter ina quittanza u cunter ina copia dal protocol da
-sequestraziun.
-2 Ils objects sequestrads e las valurs da facultad sequestradas vegnan
+#### I. Denunzia e mesiras urgentas
 
-nudads en il protocol da sequestraziun e vegnan tegnids en salv.
-3 Objects che perdan svelt valur u che dovran in mantegniment custus
+###### Art. 19
 
-po lʼadministraziun laschar ingiantar publicamain ed, en cas urgents,
-vender directamain.
-Art. 48
-III. Perquisiziun
-dʼabitaziuns
-e da persunas
-1. Motivs,
-cumpetenza
+<sup>1</sup> Denunzias penalas pervia da cuntravenziuns cunter ina lescha administrativa federala ston vegnir inoltradas ad in funcziunari da lʼadministraziun federala respectiva u ad in post da polizia.
 
-1 Abitaziuns ed auters locals sco er bains immobigliars chʼèn circum-
-
-dads dʼina saiv e che tutgan directamain tar ina chasa dastgan vegnir
-perquirids mo, schʼigl è probabel che lʼinculpà sa zuppia là u chʼi
-vegnian chattads là objects u valurs da facultad suttamess a la sequestraziun ubain fastizs da la cuntravenziun.
-2 En cas da basegn dastga lʼinculpà vegnir perquirì. La perquisiziun
-sto vegnir fatga dʼina persuna da la medema schlattaina u dʼin medi.
-3 La perquisiziun vegn fatga sin fundament d’in cumond en scrit dal
-
-directur u dal schef da l’administraziun respectiva.47
-4 Schʼin privel resulta dal retard e schʼi nʼè betg pussaivel da survegnir
-
-a temp in cumond da perquisiziun, dastga il funcziunari che fa lʼinqui45
-46
-
-47
-
-SR 935.61
-Integrà tras la cifra I 7 da la LF dals 28 da sett. 2012 davart lʼadattaziun da disposiziuns da
-procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da matg 2013
-(AS 2013 847; BBl 2011 8181).
-Versiun tenor la cifra I da l’O dals 21 da nov. 2018, en vigur dapi il 1. da schan. 2019
-(AS 2018 4587).
-
-18
-
-Dretg penal administrativ. LF
-
-313.0
-
-siziun ordinar u far da sai anora ina perquisiziun. La mesira sto vegnir
-motivada en las actas.
-Art. 49
-2. Realisaziun
-
-1 Avant il cumenzament da la perquisiziun sto il funcziunari che fa
-
-lʼinquisiziun sa legitimar.
-2 Il possessur dals locals sto vegnir infurmà davart il motiv da la per-
-
-quisiziun e, schʼel è preschent, vegnir envidà dʼassister a tala; schʼil
-possessur è absent, vegn in parent u in cunabitant envidà dʼassister a la
-perquisiziun. Plinavant sto vegnir clamada la persuna uffiziala designada da lʼautoritad chantunala cumpetenta u, schʼil funcziunari che
-fa lʼinquisiziun fa da sai anora ina perquisiziun, in commember da
-lʼautoritad communala u in funcziunari chantunal, districtual u communal che controllescha che la mesira na sʼallontaneschia betg da ses
-intent. Schʼin privel resulta dal retard u cun il consentiment dal possessur dals locals poi vegnir desistì dʼenvidar persunas uffizialas,
-cunabitants u parents.
-3 Las dumengias, durant ils firads generals e la notg dastga ina perqui-
-
-siziun vegnir fatga en general mo en cas impurtants e schʼigl ha in
-privel imminent.
-4 La perquisiziun vegn protocollada immediatamain en preschientscha
-
-da las persunas participadas; sin dumonda sto vegnir consegnada a las
-persunas participadas ina copia dal cumond da perquisiziun e dal
-protocol.
-Art. 50
-IV. Perquisiziun
-da documents
+<sup>2</sup> Lʼadministraziun federala sco er la polizia chantunala e communala èn obligadas da denunziar a lʼadministraziun respectiva cuntravenziuns, las qualas lur organs constateschan u da las qualas els survegnan enconuschientscha en lur activitad uffiziala.
 
-1 Documents ston vegnir perquirids cun schanegiar uschè bain sco
+<sup>3</sup> Schʼils organs da lʼadministraziun federala e da la polizia èn perditgas da la cuntravenziun u èn vegnids natiers directamain suenter il malfatg, han els – schʼin privel resulta dal retard – il dretg da prender provisoricamain en fermanza il delinquent, da sequestrar provisoricamain ils objects che stattan en connex cun la cuntravenziun e da persequitar per quest intent il delinquent u il possessur da lʼobject en abitaziuns ed en auters locals sco er sin bains immobigliars chʼèn circumdads dʼina saiv e che tutgan directamain tar ina chasa.
 
-pussaivel ils secrets privats; en spezial duain documents vegnir perquirids mo, schʼigl è da supponer che quels cuntegnian scrittiras chʼèn
-impurtantas per lʼinquisiziun.
-2 La perquisiziun sto vegnir realisada da maniera chʼil secret dʼuffizi
-sco er secrets confidads a spirituals, ad advocats, a notars, a medis, ad
-apotechers, a spendreras ed a lur persunas auxiliaras en il rom da lur
-uffizi u da lur professiun vegnan mantegnids.
-3 Avant
+<sup>4</sup> Ina persuna prendida provisoricamain en fermanza sto vegnir manada immediatamain davant il funcziunari che appartegna a lʼadministraziun respectiva e che fa lʼinquisiziun; ils objects sequestrads ston vegnir consegnads immediatamain.
 
-la perquisiziun sto il possessur dals documents survegnir,
-uschenavant sco pussaivel, la chaschun da sʼexprimer davart lur cuntegn. Schʼil possessur fa protesta cunter la perquisiziun, vegnan ils
-documents sigillads e mess en salv, e la Chombra da recurs dal Tribunal penal federal decida davart lʼadmissibladad da la perquisiziun
-(art. 25 al. 1).
+#### II. Inquisiziun
 
-19
+###### Art. 20
 
-313.0
+<sup>1</sup> Per lʼinquisiziun è cumpetenta lʼadministraziun respectiva. Cun la realisaziun dʼinterrogaziuns, dʼinspecziuns al lieu e da mesiras da sforz ston vegnir incumbensads funcziunaris chʼèn scolads spezialmain per quest intent.
 
-Dretg penal administrativ
-
-Art. 51
-V. Fermanza
-provisorica e
-manar davant
-il derschader
-
-1 Il
-
-funcziunari che fa lʼinquisiziun po metter provisoricamain en
-fermanza ina persuna suspectada urgentamain dʼavair commess ina
-cuntravenziun, schʼigl è da supponer in motiv dʼarrest tenor lʼartitgel
-52 e schʼin privel resulta dal retard.
-2 La
-
-persuna arrestada u prendida en fermanza tenor lʼartitgel 19
-alinea 4 sto vegnir interrogada immediatamain; ella sto survegnir la
-chaschun da refutar il suspect existent ed ils motivs da la fermanza.
-
-3 Schʼigl è da supponer anc vinavant in motiv dʼarrest, sto la persuna
-arrestada vegnir manada immediatamain davant lʼautoritad giudiziala
-chantunala chʼè cumpetenta per pronunziar cumonds dʼarrest. Sche la
-persuna è vegnida messa en fermanza en in lieu periferic u maltransibel u sche lʼautoritad giudiziala chantunala cumpetenta nʼè betg immediatamain cuntanschibla, sto la persuna vegnir manada davant
-lʼautoritad entaifer 48 uras.
-4 Lʼautoritad giudiziala examinescha, schʼigl è avant maun in motiv
-dʼarrest; il funcziunari che fa lʼinquisiziun e la persuna arrestada ston
-vegnir tadlads en chaussa.
-5 Lura dispona lʼautoritad giudiziala lʼarrestaziun u la liberaziun,
-eventualmain cunter cauziun. Cunter la decisiun poi vegnir fatg recurs
-(art. 26).
-6 Schʼil funcziunari che fa lʼinquisiziun annunzia immediatamain il
+<sup>2</sup> La polizia chantunala e communala sustegna lʼadministraziun tar sia inquisiziun; en spezial dastga il funcziunari che fa lʼinquisiziun far diever da lʼagid polizial, schʼi vegn fatg resistenza cunter in act dʼinquisiziun che tutga tar sias cumpetenzas uffizialas.
 
-recurs cunter ina liberaziun, vegn la fermanza mantegnida per entant.
-Il directur u il schef da lʼadministraziun respectiva sto communitgar a
-lʼautoritad giudiziala entaifer 24 uras, schʼel resta tar il recurs. Sche
-quai è il cas, resta la fermanza en vigur fin a la decisiun da la Chombra da recurs; resalvada resta inʼordinaziun cuntraria da la Chombra
-da recurs u da ses president.
-Art. 52
-VI. Arrestaziun
-1. Admissibladad
+<sup>3</sup> Sche tant la cumpetenza da lʼadministraziun respectiva sco er la giurisdicziun federala u chantunala èn dadas en ina chaussa penala, po il departament, al qual lʼadministraziun respectiva appartegna, ordinar dʼunir la persecuziun penala tar lʼautoritad da persecuziun penala che sʼoccupa gia da la chaussa, premess chʼigl existia in stretg connex da la materia e premess che lʼautoritad da persecuziun penala haja dà ordavant ses consentiment dʼunir la persecuziun penala.[^12]
 
-1 Sche lʼinculpà vegn suspectà urgentamain dʼavair commess ina
-cuntravenziun, dastga vegnir pronunzià in cumond dʼarrest cunter el,
-sche tschertas circumstanzas laschan presumar chʼel veglia:
+#### III. Giudicament
 
-a.
+##### 1. Cumpetenza materiala
 
-mitschar da la persecuziun penala u da lʼexecuziun dal chasti;
-u
+###### Art. 21
 
-b.
+<sup>1</sup> Per il giudicament è cumpetenta l’administraziun respectiva; sch’il departament surordinà è dentant da l’avis che las premissas per in chasti da detenziun, per ina mesira da detenziun u per in’expulsiun tenor l’artitgel 66*a* u 66*a*<sup>bis</sup> dal Cudesch penal<sup>[^13]</sup> sajan ademplidas, è cumpetenta la dretgira.<sup>[^14]</sup>
 
-disfar fastizs dal malfatg, dismetter objects da cumprova, surmanar perditgas u cuninculpads da far faussas deposiziuns u
-periclitar da maniera sumeglianta lʼintent da lʼinquisiziun.
+<sup>2</sup> Tgi chʼè pertutgà dʼina disposiziun penala da lʼadministraziun, po dumandar da vegnir giuditgà da la dretgira.
 
-2 In cumond dʼarrest na dastga betg vegnir pronunzià, sche quel stess
-
-en ina disproporziun cun lʼimpurtanza da la chaussa.
+<sup>3</sup> En tut ils cas po il Cussegl federal surdar la chaussa penala al Tribunal penal federal.
 
-20
-
-Dretg penal administrativ. LF
+<sup>4</sup> Lʼautoritad chʼè cumpetenta per pronunziar il chasti principal decida er davart ils chastis accessorics, davart las mesiras e davart ils custs.
 
-313.0
+##### 2. Cumpetenza locala
 
-Art. 53
-2. Cumond
-dʼarrest
-a. Cumpetenza;
-furma
-
-1 Il funcziunari che fa lʼinquisiziun po proponer chʼi vegnia pronunzià
-in cumond dʼarrest.
-2 La cumpetenza da pronunziar il cumond dʼarrest ha:
-
-a.
-
-sche lʼinculpà è vegnì prendì provisoricamain en fermanza:
-lʼautoritad giudiziala chantunala chʼè cumpetenta al lieu da la
-fermanza;
-
-b.
+###### Art. 22
 
-en tut ils auters cas: lʼautoritad giudiziala chantunala chʼè
-cumpetenta tenor lʼartitgel 22.
-
-3 Il cumond dʼarrest sto vegnir pronunzià en scrit e sto inditgar il suan-
+<sup>1</sup> Cumpetenta è la dretgira che vegn designada tenor ils artitgels 31–37 dal Cudesch da procedura penala dals 5 dʼoctober 2007[^15] (CPP) u la dretgira al lieu da domicil da lʼinculpà.[^16] Lʼadministraziun tscherna tranter ina da las duas dretgiras.
 
-dant: las persunalias da lʼinculpà ed il malfatg, pervia dal qual el vegn
-inculpà; las disposiziuns penalas; il motiv dʼarrest; la praschun dʼinquisiziun, en la quala lʼarrestà duai vegnir plazzà; ina infurmaziun
-davart ils meds legals, davart ils dretgs da partida, davart la liberaziun
-cunter cauziun e davart il dretg dʼinfurmar ils confamigliars.
-Art. 54
-b. Execuziun;
-retschertga
+<sup>2</sup> Lʼartitgel 40 alinea 2 CPP vala tenor il senn.[^17] Il Tribunal penal federal[^18] prenda sia decisiun senza esser lià vi da la tscherna fatga da lʼadministraziun.
 
-1 Cur che lʼinculpà vegn arrestà, al sto vegnir consegnada ina copia
-dal cumond dʼarrest.
-2 Lʼarrestà sto vegnir manà davant lʼautoritad chantunala cumpetenta,
-a la quala vegn consegnada a medem temp ina copia dal cumond
-dʼarrest.
-3 Schʼin cumond dʼarrest na po betg vegnir exequì, sto vegnir ordinada
-ina retschertga. Il cumond dʼarrest po vegnir publitgà.
+#### IV. Procedura cunter giuvenils
 
-Art. 55
-c. Interrogaziun
-da lʼarrestà
+###### Art. 23
 
-1 Sche lʼinculpà nʼè betg gia vegnì interrogà (art. 51 al. 4), sto lʼautori-
+<sup>1</sup> Schʼin giuvenil commetta in malfatg chastiabel suenter chʼel ha cumplenì 15avel, ma avant chʼel ha cumplenì 18avel onn da vegliadetgna, èn las prescripziuns da questa lescha decisivas per lʼinquisiziun e per il giudicament. Sche retschertgas spezialas paran dentant necessarias per giuditgar il giuvenil u per ordinar mesiras previsas dal dretg da giuvenils u sche lʼautoritad chantunala cumpetenta per la giurisdicziun da giuvenils dumonda quai u schʼil giuvenil pertutgà da la disposiziun penala da lʼadministraziun ha pretendì in giudicament giudizial, sto lʼadministraziun surdar la procedura a lʼautoritad chantunala cumpetenta per la giurisdicziun da giuvenils, eventualmain cun separar la procedura da quella cunter auters inculpads; ils artitgels 73–83 da questa lescha valan tenor il senn.[^19]
 
-tad che ha pronunzià il cumond dʼarrest interrogar lʼinculpà il pli tard
-lʼemprim lavurdi suenter lʼarrestaziun per sclerir, schʼi saja anc adina
-avant maun in motiv dʼarrest; il funcziunari che fa lʼinquisiziun sto
-vegnir tadlà en chaussa.
-2 Sche lʼarrest vegn mantegnì, ston ils motivs vegnir communitgads a
-lʼinculpà; sche lʼinculpà vegn laschà liber, vala lʼartitgel 51 alinea 6
-tenor il senn.
+<sup>2</sup> En divergenza da lʼartitgel 22 vegn la dretgira cumpetenta fixada tenor lʼartitgel 10 da la Procedura penala per giuvenils dals 20 da mars 2009[^20].[^21]
 
-Art. 56
-3. Communicaziun als
-confamigliars
+<sup>3</sup> Ultra dal titular da la tgira genituriala, da lʼavugà u dal procuratur po il minoren chʼè abel da giuditgar prender independentamain ils meds legals.[^22]
 
-Sche lʼintent da lʼinquisiziun admetta quai, ha lʼarrestà il dretg da
-laschar communitgar immediatamain il funcziunari che fa lʼinquisiziun a ses proxims confamigliars chʼel saja vegnì arrestà.
-
-21
+#### V. Procura publica da la Confederaziun
 
-313.0
-
-Dretg penal administrativ
-
-Art. 57
-4. Durada
-da lʼarrest
-
-1 Sche
-
-lʼarrest vegn mantegnì, sto lʼinquisiziun vegnir accelerada
-uschenavant sco pussaivel. Lʼarrest na dastga en mintga cas betg
-surpassar la durada probabla dʼin chasti da detenziun u da transfurmaziun.
-
-2 In arrest dʼinquisiziun disponì tenor lʼartitgel 52 alinea 1 litera b dastga vegnir mantegnì pli ditg che 14 dis mo cun la permissiun speziala
-da lʼautoritad che ha pronunzià il cumond dʼarrest.
+###### Art. 24[^23]
 
-Art. 58
-5. Realisaziun
-da lʼarrest
+La Procura publica da la Confederaziun po intervegnir en mintga procedura giudiziala.
 
-1 Lʼautoritad chantunala sto procurar che lʼarrest vegnia exequì correctamain. Lʼarrestà na dastga betg vegnir restrenschì en sia libertad
-dapli che quai chʼigl è necessari tenor lʼintent da lʼarrest e tenor
-lʼurden da la praschun dʼinquisiziun.
-2 Lʼarrestà dastga communitgar cun ses defensur a bucca u en scrit cun
-la permissiun dal funcziunari che fa lʼinquisiziun; quel dastga restrenscher u scumandar la communicaziun mo, sche quai è necessari tenor
-lʼintent da lʼarrest. Per restrenscher u per scumandar questa communicaziun per passa 3 dis dovri il consentiment da lʼautoritad che ha pronunzià il cumond dʼarrest; quest consentiment dastga mintgamai
-vegnir concedì per maximalmain 10 dis.
-3 Lʼexecuziun da lʼarrest sa drizza dal rest tenor ils artitgels 234–236
-CPP48.49
+#### VI. Chombra da recurs<sup>[^24]</sup>
 
-Art. 59
-6. Relaschada
-da lʼarrest
+###### Art. 25
 
-1 Il funcziunari che fa lʼinquisiziun sto laschar liber lʼarrestà, usche-
+<sup>1</sup> La Chombra da recurs dal Tribunal penal federal[^25] decida davart ils recurs e las contestaziuns che la vegnan attribuids tenor questa lescha.
 
-spert chʼi nʼexista pli nagin motiv dʼarrest.
-2 Lʼarrestà po inoltrar da tut temp ina dumonda da vegnir relaschà da
-lʼarrest.
-3 Uscheditg che las actas nʼèn betg surdadas per il giudicament giudizial, vegn la dumonda decidida da lʼautoritad che ha pronunzià il
-cumond dʼarrest. Davart la dumonda sto ella tadlar il funcziunari che
-fa lʼinquisiziun u lʼuffizi, tar il qual la chaussa è pendenta; las prescripziuns da lʼartitgel 51 alineas 5 e 6 valan tenor il senn.
-
-Art. 60
-7. Liberaziun
-cunter cauziun
-
-48
-49
-
-1 Schʼel dumonda quai, po lʼinculpà, che stuess vegnir arrestà u chʼè
-arrestà sin fundament da lʼartitgel 52 alinea 1 litera a, vegnir laschà
-liber cunter cauziun.
+<sup>2</sup> Sche quai è necessari per sia decisiun, ordinescha la Chombra da recurs ina registraziun da las cumprovas; per quest intent po ella far diever dals servetschs da lʼadministraziun respectiva e da lʼinquisitur federal dal territori linguistic correspundent.
 
-SR 312.0
-Integrà tras la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+<sup>3</sup> Sche quai è necessari per proteger interess publics u privats impurtants, sto la Chombra da recurs prender enconuschientscha dʼin mussament cun exclusiun dal recurrent u dal petent.
 
-22
+<sup>4</sup> Lʼobligaziun da surpigliar ils custs en la procedura da recurs davant la Chombra da recurs sa drizza tenor lʼartitgel 73 da la Lescha dals 19 da mars 2010[^26] davart lʼorganisaziun da las autoritads penalas.[^27]
 
-Dretg penal administrativ. LF
+### B. Recurs cunter acts dʼinquisiziun
 
-313.0
+#### I. En cas da mesiras da sforz
 
-2 Per la liberaziun cunter cauziun valan ils artitgels 238–240 CPP50
-tenor il senn.51 La cauziun sto dentant vegnir pajada al Departament
-federal da finanzas52; ella scroda er, sche lʼinculpà vul mitschar da
-lʼexecuziun da la multa pronunziada, ed in eventual surpli da la cauziun scrudada va a la Confederaziun.
+###### Art. 26
 
-Art. 61
-G. Protocol final
+<sup>1</sup> Cunter mesiras da sforz (art. 45 ss.) sco er cunter acts uffizials e cunter negligientschas che stattan en quest connex poi vegnir fatg recurs tar la Chombra da recurs dal Tribunal penal federal.
 
-1 Schʼil funcziunari che fa lʼinquisiziun è da lʼavis che lʼinquisiziun
+<sup>2</sup>
 
-saja cumpletta e schʼel è da lʼopiniun chʼina cuntravenziun saja vegnida commessa, fa el in protocol final; quel cuntegna las persunalias
-da lʼinculpà e circumscriva il causal da la cuntravenziun.
-2 Il funcziunari che fa lʼinquisiziun communitgescha il protocol final a
-lʼinculpà ed al dat immediatamain la chaschun da prender posiziun en
-chaussa, da prender invista da las actas e da proponer ina cumplettaziun da lʼinquisiziun.
-3 Sche lʼinculpà è absent, cur chʼil protocol final vegn redigì, u sche
+Il recurs sto vegnir inoltrà:
 
-lʼinculpà è preschent e fa ina dumonda correspundenta u sche quai è
-necessari pervia da las circumstanzas, en spezial pervia la grevezza dal
-cas, ston il protocol final e las communicaziuns necessarias tenor lʼalinea 2 vegnir communitgadas en scrit, inditgond il lieu, nua che las
-actas pon vegnir consultadas. Il termin per sʼexprimer e per far propostas finescha en quest cas 10 dis suenter la consegna dal protocol final;
-el po vegnir prolungà, schʼigl èn avant maun motivs suffizients e sche
-la prolungaziun vegn dumandada avant la scadenza dal termin.
-4 Cunter la communicaziun dal protocol final e da ses cuntegn na poi
+- a. a la Chombra da recurs, schʼel sa drizza cunter inʼautoritad giudiziala chantunala u cunter il directur u il schef da lʼadministraziun respectiva;
+- b. al directur u al schef da lʼadministraziun respectiva en ils ulteriurs cas.
 
-betg vegnir fatg recurs. Cunter la refusa dʼina dumonda da cumplettar
-lʼinquisiziun poi vegnir fatg recurs mo ensemen cun il mandat penal.
-5 Ad in inculpà che ha in domicil nunenconuschent u che ha ses domi-
+<sup>3</sup> Schʼil directur u il schef da lʼadministraziun respectiva curregia lʼact uffizial u la negligientscha en ils cas da lʼalinea 2 litera *b* en il senn da las propostas dal recurrent, scada il recurs; cas cuntrari sto el surdar il recurs cun sias remartgas il pli tard il terz di da lavur suenter sia entrada a la Chombra da recurs.
 
-cil u sia dimora a lʼexteriur, senza avair in represchentant u in domicil
-da consegna en Svizra, na ston il protocol final e las communicaziuns
-necessarias tenor lʼalinea 2 betg vegnir communitgadas.
+#### II. En cas dʼulteriurs acts dʼinquisiziun
 
-Terz sutchapitel: Decisiun da lʼadministraziun
-Art. 62
-A. Gener
-da la decisiun
-I. En la procedura penala
+###### Art. 27
 
-50
-51
-52
+<sup>1</sup> Uschenavant chʼil recurs tenor lʼartitgel 26 nʼè betg applitgabel, poi vegnir fatg recurs cunter acts uffizials e cunter negligientschas dal funcziunari che fa lʼinquisiziun tar il directur u tar il schef da lʼadministraziun respectiva.
 
-1 Lʼadministraziun pronunzia in mandat penal u metta ad acta la procedura; resalvada resta la surdada dal cas per il giudicament giudizial
-(art. 21 al. 1 e 3).
+<sup>2</sup> La decisiun da recurs sto vegnir communitgada en scrit al recurrent e sto cuntegnair ina indicaziun dals meds legals.
 
-SR 312.0
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-Designaziun tenor il COCF betg publitgà dals 19 da dec. 1997.
+<sup>3</sup> Cunter la decisiun da recurs poi vegnir fatg recurs tar la Chombra da recurs dal Tribunal penal federal, dentant mo pervia da violaziun dal dretg federal, inclusiv il surpassament u lʼabus da lʼappreziar.
 
-23
+<sup>4</sup> Per recurs cunter acts dʼinquisiziun e cunter negligientschas dʼorgans da las organisaziuns incaricadas cun incumbensas federalas da dretg public valan ils alineas 1–3 tenor il senn; lʼemprima instanza da recurs è dentant il departament surordinà.
 
-313.0
+#### III. Disposiziuns cuminaivlas
 
-Dretg penal administrativ
+###### Art. 28
 
-2 Sche la procedura vegn messa ad acta, sto quai vegnir communitgà a
+<sup>1</sup> Il dretg da far recurs ha, tgi chʼè pertutgà da lʼact uffizial contestà, da la negligientscha reclamada u da la decisiun da recurs (art. 27 al. 2) ed ha in interess degn da protecziun che quai vegnia abolì u midà; il dretg da far recurs cunter la liberaziun dʼina persuna arrestada u prendida provisoricamain en fermanza tras lʼautoritad giudiziala chantunala (art. 51 al. 5, 59 al. 3) ha er il directur u il schef da lʼadministraziun respectiva.
 
-tut tgi chʼè stà participà a la procedura sco inculpà. Sche questa communicaziun vegn fatga a bucca, sto ella vegnir confermada en scrit sin
-dumonda.
-Art. 63
-II. Davart
-lʼobligaziun
-da prestaziun
-e da restituziun
+<sup>2</sup> Cun il recurs po vegnir contestada la violaziun dal dretg federal, la constataziun incorrecta u incumpletta dals fatgs giuridicamain relevants u la inadequatezza; resalvà resta lʼartitgel 27 alinea 3.
 
-1 Las taxas, las indemnisaziuns, las contribuziuns, las summas da pre-
+<sup>3</sup> Il recurs cunter in act uffizial u cunter ina decisiun da recurs sto vegnir inoltrà en scrit cun ina proposta e cun ina curta motivaziun a lʼautoritad cumpetenta, e quai entaifer 3 dis, suenter chʼil recurrent ha survegnì enconuschientscha da lʼact uffizial u suenter che la decisiun da recurs è vegnida communitgada ad el; schʼil recurrent è en arrest, basti, schʼel surdat il recurs a la direcziun da la praschun, chʼè obligada da consegnar immediatamain il recurs a lʼautoritad cumpetenta.
 
-tensiun ed ils tschains chʼèn anc da pajar u da restituir vegnan fatgs
-valair tenor las prescripziuns da cumpetenza e da procedura da la
-lescha administrativa respectiva.
-2 Sche lʼadministraziun è autorisada da decider davart lʼobligaziun da
-prestaziun e da restituziun, po ella pronunziar in mandat penal ensemen cun sia decisiun; la decisiun è dentant en mintga cas suttamessa
-mo a lʼexaminaziun en quella procedura da contestaziun chʼè previsa
-en la lescha administrativa respectiva, ed ella sto cuntegnair ina indicaziun correspundenta dals meds legals.
-3 Schʼin mandat penal sa basa sin ina decisiun davart lʼobligaziun da
-prestaziun u da restituziun e sche mo quel vegn contestà tenor lʼalinea
-2 e lura midà u abolì, decida lʼadministraziun da nov tenor lʼartitgel 62.
+<sup>4</sup> In recurs che vegn inoltrà ad inʼautoritad betg cumpetenta sto vegnir surdà immediatamain a lʼautoritad cumpetenta; schʼil recurs vegn inoltrà a temp a lʼautoritad betg cumpetenta, vala il termin da recurs sco observà.
 
-Art. 64
-B. Mandat penal
-I. En la procedura ordinaria
+<sup>5</sup> Uschenavant che la lescha na dispona betg autramain, nʼha il recurs nagin effect suspensiv, nun chʼil recurs survegnia in effect suspensiv tras ina disposiziun preventiva da lʼinstanza da recurs u da ses president.
 
-1 Il mandat penal sto vegnir pronunzià en scrit e constatescha:
+### C. Disposiziuns generalas da procedura
 
-–
+#### I. Recusaziun
 
-lʼinculpà;
+###### Art. 29
 
-–
+<sup>1</sup>
 
-il malfatg;
+Funcziunaris che han da far ina inquisiziun, da pronunziar u da preparar ina decisiun, sco er experts, translaturs ed interprets prendan recusaziun, schʼels:
 
-–
+- a. han in interess persunal da la chaussa;
+- b.[^28] èn colliads cun lʼinculpà tras lètg u tras partenadi registrà u mainan facticamain ina communitad da vita cun el;
+- b<sup>bis</sup>.[^29] èn parents u quinads da lʼinculpà en lingia directa u fin al terz grad en lingia laterala;
+- c. pudessan esser implitgads per auters motivs en la chaussa.
 
-las disposiziuns legalas che vegnan applitgadas;
+<sup>2</sup> Sche la recusaziun è dispitaivla, vegn la chaussa decidida – cun resalva dal recurs tar la Chombra da recurs dal Tribunal penal federal (art. 27 al. 3) – tras il superiur dal funcziunari respectiv u da quel che ha consultà lʼexpert, il translatur u lʼinterpret.
 
-–
+<sup>3</sup> En la procedura giudiziala e per ils funcziunaris ed ils emploiads chantunals sa drizza la recusaziun tenor il dretg federal u chantunal respectiv.
 
-il chasti, la cunresponsabladad tenor lʼartitgel 12 alinea 3 e las
-mesiras spezialas;
+#### II. Assistenza giudiziala
 
-–
+###### Art. 30
 
-ils custs;
+<sup>1</sup> Ademplind lur incumbensas ston las autoritads administrativas federalas, chantunalas e communalas prestar assistenza giudiziala a las autoritads chʼèn incaricadas da persequitar e da giuditgar chaussas penalas administrativas; en spezial ston ellas dar las infurmaziuns necessarias e permetter da prender invista dʼactas uffizialas che pudessan avair ina impurtanza per la persecuziun penala.
 
-–
+<sup>2</sup> Lʼassistenza giudiziala dastga vegnir refusada mo, schʼi sʼopponan interess publics impurtants, en spezial la segirezza interna ed externa da la Confederaziun u dals chantuns, u sche lʼassistenza giudiziala pregiuditgass considerablamain lʼautoritad contactada da realisar sias incumbensas. Ils secrets professiunals en il senn dals artitgels 171–173 CPP[^30] ston vegnir mantegnids.[^31]
 
-la disposiziun davart objects sequestrads;
+<sup>3</sup> Dal rest èn ils artitgels 43–48 CPP applitgabels per lʼassistenza giudiziala.[^32]
 
-–
+<sup>4</sup> En il rom da questas incumbensas èn las organisaziuns chʼèn incaricadas cun incumbensas da dretg public obligadas da prestar assistenza giudiziala da medema maniera sco las autoritads.
 
-ils meds legals.
+<sup>5</sup> Differenzas tranter las autoritads federalas vegnan decidas dal Cussegl federal, differenzas tranter la Confederaziun ed ils chantuns u tranter singuls chantuns da la Chombra da recurs dal Tribunal penal federal. Las mesiras da segirezza ordinadas ston vegnir mantegnidas, fin che la decisiun è avant maun.
 
-2 Schʼil mandat penal divergescha considerablamain dal protocol final,
-e quai per il dischavantatg da lʼinculpà, ston questas divergenzas
-vegnir inditgadas e motivadas curtamain.
-3 Il mandat penal sto vegnir communitgà a lʼinculpà tras ina brev recu-
+#### III. Termins
 
-mandada u sto vegnir consegnà cunter ina quittanza; el po vegnir communitgà tras ina publicaziun en il Fegl uffizial federal, sche lʼinculpà
-ha in domicil nunenconuschent, senza avair in represchentant u in
-domicil da consegna en Svizra. Lʼartitgel 34 alinea 2 è applitgabel.
+###### Art. 31
 
-24
+<sup>1</sup> Per la calculaziun e per la prolungaziun dals termins sco er per il restabiliment da termins pervia da lʼinobservanza da tals valan ils artitgels 20–24 da la Lescha federala dals 20 da december 1968[^33] davart la procedura administrativa tenor il senn.
 
-Dretg penal administrativ. LF
+<sup>2</sup> En la procedura giudiziala sa drizzan ils termins tenor il CPP[^34].[^35]
 
-313.0
+## Segund chapitel: Inquisiziun e disposiziun penala da lʼadministraziun
 
-Art. 65
-II. En la procedura scursanida
+### Emprim sutchapitel: Disposiziuns generalas
 
-1 Sche la cuntravenziun è evidenta, sche la multa nʼimporta betg dapli
-che 2000 francs e sche lʼinculpà desista expressivamain da prender
-meds legals suenter la communicaziun da lʼautezza da la multa e da
-lʼobligaziun da prestaziun u da restituziun, po il mandat penal vegnir
-pronunzià senza stuair far lʼemprim in protocol final.53
-2 Il mandat penal, che vegn suttascrit da lʼinculpà e dal funcziunari
-che fa lʼinquisiziun en la procedura scursanida, ha il medem status sco
-ina sentenzia cun vigur legala; sche lʼinculpà refusa da suttascriver,
-scroda il mandat penal pronunzià tenor lʼalinea 1.
+#### A. Defensur
 
-Art. 66
-III. Confiscaziun
-independenta
+##### I. Nominaziun
 
-1 Sche la procedura penala na finescha betg en la pronunzia dʼin man-
+###### Art. 32
 
-dat penal u en la surdada da lʼinculpà a la dretgira penala, ma schʼigl è
-– tenor la lescha – da confiscar objects u valurs da facultad, dʼattribuir
-regals u autras donaziuns al stadi u dʼordinar ina pretensiun dʼindemnisaziun empè dʼina tala mesira, vegn pronunzià in mandat da confiscaziun independent.
-2 In tal mandat vegn er pronunzià, sche la mesira pertutga autras per-
+<sup>1</sup> En mintga stadi da la procedura po lʼinculpà nominar in defensur.
 
-sunas che lʼinculpà.
-3 Lʼartitgel 64 vala tenor il senn. Il mandat da confiscaziun sto vegnir
+<sup>2</sup>
 
-communitgà immediatamain a la persuna pertutgada.
-Art. 67
-C. Protesta
-I. Inoltraziun
+Sco defensurs professiunals en la procedura davant lʼadministraziun vegnan admess:
 
-1 Cunter il mandat penal u cunter il mandat da confiscaziun po la
+- a. ils advocats patentads che pratitgeschan lur professiun en in chantun;
+- b. persunas che pratitgeschan ina professiun chʼil Cussegl federal ha autorisà, sut tschertas cundiziuns, da surpigliar la defensiun en chaussas penalas administrativas.
 
-persuna pertutgada far protesta entaifer 30 dis dapi la communicaziun.
-2 Schʼi na vegn betg fatg protesta entaifer il termin legal, ha il mandat
+<sup>3</sup> Excepziunalmain e cun resalva dal dretg reciproc po lʼadministraziun respectiva admetter er in defensur da lʼexteriur.
 
-penal u il mandat da confiscaziun il medem status sco ina sentenzia
-cun vigur legala.
-Art. 68
-II. Post
-dʼinoltraziun
-e furma
+<sup>4</sup> Lʼautoritad po pretender dal defensur da preschentar in plainpudair en scrit.
 
-1 La protesta sto vegnir inoltrada en scrit a lʼadministraziun che ha
-pronunzià il mandat contestà.
-2 La protesta sto cuntegnair ina proposta precisa ed inditgar ils fatgs
+##### II. Defensur uffizial
 
-che vegnan duvrads sco motivaziun; ils mussaments duain vegnir designads e sche pussaivel agiuntads.
-3 Sche la protesta na satisfa betg a las pretensiuns da lʼalinea 2 u sche
+###### Art. 33
 
-las pretensiuns u las motivaziuns dal protestader nʼhan betg la clerezza
-necessaria e sche la protesta nʼè betg evidentamain inadmissibla, sur53
+<sup>1</sup>
 
-Versiun tenor la cifra 3 da lʼagiunta da la Lescha da duana dals 18 da mars 2005, en vigur
-dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
+Sche lʼinculpà nʼè betg autramain sut curatella, nominescha lʼadministraziun respectiva per el, resguardond uschenavant sco pussaivel ses giavischs, dʼuffizi in defensur uffizial or dal circul da las persunas numnadas en lʼartitgel 32 alinea 2 litera *a*:
 
-25
+- a. sche lʼinculpà nʼè evidentamain betg en cas da defender sasez;
+- b. per la durada da lʼarrest dʼinquisiziun, sche quel vegn mantegnì suenter la scadenza da 3 dis.
 
-313.0
+<sup>2</sup> Sche lʼinculpà na po betg engaschar in defensur pervia da basegnusadad, vegn medemamain nominà in defensur uffizial, schʼel dumonda quai. Exceptads èn cas, nua che mo ina multa sut 2000 francs vegn en consideraziun.
 
-Dretg penal administrativ
+<sup>3</sup> Lʼindemnisaziun dal defensur uffizial vegn fixada da lʼadministraziun respectiva, cun resalva dal recurs tar la Chombra da recurs dal Tribunal penal federal (art. 25 al. 1), sin basa dʼina tariffa decretada dal Cussegl federal, e questa indemnisaziun tutga tar ils custs da procedura; lʼinculpà, al qual vegnan adossads custs, sto restituir a la Confederaziun questa indemnisaziun en ils cas da lʼalinea 1, schʼi fiss stà supportabel per el dʼengaschar in defensur sin fundament da sias entradas u da sia facultad.
 
-vegn il protestader ina curta prolungaziun dal termin per curreger la
-protesta.
-4 Ensemen cun questa prolungaziun dal termin smanatscha lʼadministraziun chʼella decidia sin basa da las actas, sche la prolungaziun
-scada senza resultat, ubain chʼella nʼentria betg en la protesta, sche las
-pretensiuns, las motivaziuns u la suttascripziun mancan.
+#### B. Domicil da consegna
 
-Art. 69
-III. Procedura
+###### Art. 34
 
-1 Schʼi vegn fatg protesta, sto lʼadministraziun examinar il mandat
-contestà cun effect per tut las persunas chʼèn pertutgadas dal mandat;
-ella po ordinar ina tractativa a bucca e cumplettar lʼinquisiziun.
-2 Schʼil mandat contestà sa basa sin ina decisiun davart lʼobligaziun da
+<sup>1</sup> Lʼinculpà che nʼabita betg en Svizra sto inditgar in domicil da consegna en Svizra.
 
-prestaziun u da restituziun e sche quel è vegnì contestà, vegn sistida la
-procedura da protesta, fin che questa contestaziun è decidida cun vigur
-legala.
-Art. 70
-IV. Disposiziun
-penala
+<sup>2</sup> Schʼin inculpà chʼè absent da la Svizra ha in domicil enconuschent en in stadi, nua chʼel na po betg recurrer a lʼassistenza giudiziala, al sto, schʼi na sʼopponan nagins motivs spezials, lʼavertura da la procedura penala vegnir communitgada tras ina brev recumandada, ed a medem temp sto el vegnir infurmà chʼel stoppia annunziar in domicil da consegna en Svizra, schʼel vul exequir dretgs da partida en la procedura. Schʼel na dat betg suatientscha a quest invit entaifer 30 dis, sto la procedura vegnir realisada da medema maniera sco cunter in inculpà cun domicil nunenconuschent.
 
-1 Sin basa dals resultats da sia nova examinaziun pronunzia lʼadmini-
+<sup>3</sup> Per la persuna pertutgada dʼina confiscaziun valan questas prescripziuns tenor il senn.
 
-straziun ina disposiziun da sistida, ina disposiziun penala u ina disposiziun da confiscaziun. En quest connex nʼè ella betg liada vi da las
-propostas fatgas; en cumparegliaziun cun il mandat penal dastga ella
-dentant auzar il chasti mo, sche lʼobligaziun da prestaziun u da restituziun era vegnida auzada en la procedura tenor lʼartitgel 63 alinea 2.
-En quest cas nʼè ina retratga da la protesta betg relevanta.
-2 La disposiziun sto vegnir motivada; dal rest valan las prescripziuns
+#### C. Participaziun a registraziuns da cumprovas
 
-da lʼartitgel 64 davart il cuntegn e la communicaziun dal mandat penal
-tenor il senn.
-Art. 71
-V. Sursiglir
-la procedura
-da protesta
+###### Art. 35
 
-Sin proposta u cun il consentiment dal protestader po lʼadministraziun
-tractar ina protesta sco dumonda dʼin giudicament tras la dretgira
-penala.
+<sup>1</sup> Il funcziunari che fa lʼinquisiziun permetta a lʼinculpà ed a ses defensur da sa participar a la registraziun da las cumprovas, premess che la lescha nʼexcludia betg ina participaziun e premess che nagins interess publics u privats impurtants na sʼopponian a quai.
 
-D. Dumonda
-dʼin giudicament
-giudizial
+<sup>2</sup> Il funcziunari che fa lʼinquisiziun dastga scumandar a lʼinculpà ed al defensur da sa participar a la registraziun da las cumprovas, sche lur preschientscha disturba la registraziun.
 
-1 Tgi chʼè pertutgà dʼina disposiziun penala u dʼina disposiziun da
+#### D. Invista da las actas
 
-Art. 72
-confiscaziun, po pretender entaifer 10 dis dapi la communicaziun in
-giudicament tras la dretgira penala.
-2 La dumonda dʼin giudicament giudizial sto vegnir inoltrada en scrit a
-lʼadministraziun che ha pronunzià la disposiziun penala u la disposiziun da confiscaziun.
+###### Art. 36
 
-26
+Ils artitgels 26–28 da la Lescha federala dals 20 da december 1968[^36] davart la procedura administrativa valan tenor il senn.
 
-Dretg penal administrativ. LF
+### Segund sutchapitel: Inquisiziun
 
-313.0
+#### A. Extensiun
 
-3 Schʼin giudicament tras la dretgira penala na vegn betg pretendì
-entaifer il termin legal, ha la disposiziun penala u la disposiziun da
-confiscaziun il medem status sco ina sentenzia cun vigur legala.
+###### Art. 37
 
-Terz chapitel: Procedura giudiziala
-Art. 73
-A. Procedura
-davant las
-dretgiras
-chantunalas
-I. Introducziun
+<sup>1</sup> Il funcziunari da lʼadministraziun respectiva che fa lʼinquisiziun retschertga ils fatgs e segirescha las cumprovas.
 
-1 Sch’igl è vegnì pretendì in giudicament giudizial u sch’il departa-
+<sup>2</sup> Lʼinculpà po pretender da tut temp chʼi vegnian fatgs tscherts acts dʼinquisiziun.
 
-ment surordinà è da l’avis che las premissas per in chasti da detenziun,
-per ina mesira da detenziun u per in’expulsiun tenor l’artitgel 66a u
-66abis dal Cudesch penal54 sajan dadas, accepta l’administraziun respectiva las actas da la procura publica chantunala per mauns da la
-dretgira penala cumpetenta.55 Uscheditg che l’obligaziun da prestaziun u da restituziun, sin la quala sa basa la procedura penala, n’è betg
-vegnida decidida cun vigur legala u uscheditg ch’ella n’è betg renconuschida tras in pajament senza resalvas, na vegnan las actas betg
-surdadas.
-2 La surdada da las actas vala sco accusaziun. Ella sto cuntegnair ils
+<sup>3</sup> Schʼi na dovra nagins acts dʼinquisiziun spezials, vegn fatg immediatamain il protocol final tenor lʼartitgel 61.
 
-fatgs ed inditgar las disposiziuns penalas applitgablas u renviar a la
-disposiziun penala.
-3 Ina inquisiziun tenor il CPP56 nʼha betg lieu; resalvada resta la cumplettaziun da las actas tenor lʼartitgel 75 alinea 2.57
+<sup>4</sup> Resalvadas restan las prescripziuns da lʼartitgel 65 davart il mandat penal en la procedura scursanida.
 
-Art. 74
-II. Partidas
+#### B. Protocollaziun
 
-1 Partidas en la procedura giudiziala èn lʼinculpà, la procura publica
+###### Art. 38
 
-dal chantun respectiv u da la Confederaziun e lʼadministraziun respectiva.58
-2 La persuna pertutgada da la confiscaziun ha ils medems dretgs da
+<sup>1</sup> Lʼavertura da lʼinquisiziun, ses andament e las constataziuns essenzialas fatgas en quest connex ston resortir da las actas uffizialas.
 
-partida e po prender ils medems meds legals sco lʼinculpà.
-Art. 75
-III. Preparaziun
-da la tractativa
-principala
+<sup>2</sup> Il protocol dʼina interrogaziun vegn scrit durant la tractativa e sia correctadad sto, uschespert che lʼinterrogaziun è finida, vegnir confermada tras la suttascripziun da lʼinterrogà, suenter chʼil protocol è vegnì rendì enconuschent ad el, sco er dal funcziunari che fa lʼinquisiziun; sche la suttascripziun da lʼinterrogà manca, sto vegnir inditgà il motiv.
 
-54
-55
+<sup>3</sup> Auters acts dʼinquisiziun ston vegnir protocollads uschè spert sco pussaivel, il pli tard il lavurdi che suonda; la correctadad dal protocol sto vegnir confermada tras la suttascripziun dal funcziunari che fa lʼinquisiziun.
 
-56
-57
-58
+<sup>4</sup> Mintga protocol sto cuntegnair il lieu e las uras da lʼact dʼinquisiziun sco er ils nums dals participads. Plinavant sto il protocol inditgar, tge percepziuns chʼil funcziunari che fa lʼinquisiziun ha fatg sez e tge chʼè vegnì communitgà da terzas persunas.
 
-1 La dretgira infurmescha las partidas davart il deposit da las actas.
+#### C. Interrogaziuns, infurmaziuns
 
-Ella examinescha, schʼin giudicament giudizial è vegnì dumandà a
-temp.
+##### I. Inculpà
 
-SR 311.0
-Versiun tenor la cifra 6 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da
-l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
-il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
-SR 312.0
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+###### Art. 39
 
-27
+<sup>1</sup> Sco emprim vegn lʼinculpà dumandà dʼinditgar ses num, sia vegliadetgna, sia professiun, ses lieu dʼorigin e ses lieu da domicil.
 
-313.0
+<sup>2</sup> Il funcziunari che fa lʼinquisiziun communitgescha a lʼinculpà il malfatg, pervia dal qual el vegn inculpà. El lʼenvida a sʼexprimer davart lʼinculpaziun e dʼinditgar fatgs e mussaments per sia defensiun.
 
-Dretg penal administrativ
+<sup>3</sup> Schʼi na sa tracta betg da sia emprima interrogaziun, po lʼinculpà pretender chʼil defensur saja preschent; quel ha il dretg da far dumondas cumplementaras tras il funcziunari che fa lʼinquisiziun.
 
-2 La dretgira po, da sai anora u sin proposta dʼina partida, cumplettar u
-laschar cumplettar las actas avant la tractativa principala.
-3 Las partidas ston vegnir infurmadas a temp davart la tractativa prin-
+<sup>4</sup> Sche lʼinculpà refusa da far sias deposiziuns, sto quai vegnir menziunà en las actas.
 
-cipala.
-4 Ils represchentants da la Procura publica da la Confederaziun e da
+<sup>5</sup> Al funcziunari che fa lʼinquisiziun èsi scumandà da far diever da sforz, smanatschas, empermischuns, indicaziuns faussas, dumondas maliziusas u meds sumegliants.
 
-lʼadministraziun na ston betg cumparair persunalmain.59
-5 Sin sia dumonda po lʼinculpà vegnir dispensà da cumparair.
+##### II. Infurmaziuns
 
-Art. 76
-IV. Sentenzia
-contumaziala
+###### Art. 40
 
-1 La tractativa principala po er avair lieu, sche lʼinculpà nʼè betg
-cumparì malgrà ina citaziun regulara e schʼel nʼha betg preschentà ina
-perstgisa suffizienta. In defensur sto vegnir admess.
-2 Tgi che vegn sentenzià en absenza po, entaifer 10 dis dapi chʼel ha
+Il funcziunari che fa lʼinquisiziun po dumandar infurmaziuns a bucca u en scrit u interrogar persunas che dattan infurmaziuns; a tgi che dastga refusar da far deposiziuns sin basa dal dretg da refusar da dar perditga, stoi vegnir rendì attent ordavant a quest dretg.
 
-survegnì enconuschientscha da la sentenzia, dumandar in nov giudicament, schʼel è vegnì impedì senza culpa da cumparair a la tractativa
-principala. Sche la dumonda vegn acceptada, ha lieu ina nova tractativa principala.
-3 La dumonda dʼin nov giudicament suspenda lʼexecuziun da la sen-
+##### III. Perditgas
 
-tenzia mo, sche la dretgira u ses president dispona quai.
-4 Per la persuna pertutgada dʼina confiscaziun valan questas prescrip-
+###### Art. 41
 
-ziuns tenor il senn.
-Art. 77
-V. Tractativa
-principala
+<sup>1</sup> Schʼils fatgs na sa laschan betg eruir suffizientamain en inʼautra moda e maniera, pon vegnir interrogadas perditgas.
 
-1 Las actas da lʼadministraziun davart las cumprovas chʼella ha rimnà
+<sup>2</sup> Per lʼinterrogaziun e per lʼindemnisaziun da las perditgas èn applitgabels tenor il senn ils artitgels 163–166 e 168–176 CPP[^37] e lʼartitgel 48 da la Lescha federala dals 4 da december 1947[^38] davart la procedura civila; schʼina perditga refusa senza basa legala da far deposiziuns, suenter chʼella è vegnida envidada da far quai renviond a lʼartitgel 292 dal Cudesch penal[^39] e smanatschond il chasti previs, sto ella vegnir surdada al derschader penal pervia da malobedientscha cunter questa disposiziun.[^40]
 
-servan er a la dretgira sco mussaments; quella po, da sai anora u sin
-proposta dʼina partida, rimnar ulteriuras cumprovas che gidan a sclerir
-ils fatgs u a repeter la registraziun da cumprovas rimnadas da lʼadministraziun.
-2 Schʼigl è necessari dʼobservar interess publics u privats essenzials,
-en spezial secrets dʼuffizi, da professiun u da fatschenta dʼina partida
-u dʼina terza persuna, sto la dretgira excluder per part u dal tuttafatg la
-publicitad da las tractativas e da las cussegliaziuns.
-3 La dretgira valitescha libramain las cumprovas.
-4 La decisiun legalmain valaivla davart lʼobligaziun da prestaziun u da
-restituziun è impegnativa per la dretgira; schʼi sa tracta dʼina decisiun
-da lʼadministraziun e sche la dretgira considerescha che tala sa basia
-sin ina violaziun evidenta da la lescha u sin in abus dal liber appreziar,
-suspenda ella la tractativa principala e returna las actas a lʼadministra-
+<sup>3</sup> Lʼinculpà e ses defensur han il dretg dʼassister a las interrogaziuns da perditgas e da far dumondas cumplementaras tras il funcziunari che fa lʼinquisiziun.
 
-59
+##### IV. Citaziun e manar natiers
 
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+###### Art. 42
 
-28
+<sup>1</sup> Ils inculpads e las perditgas vegnan per regla citads en scrit. Els ston vegnir rendids attents a las consequenzas legalas dʼina absenza.
 
-Dretg penal administrativ. LF
+<sup>2</sup> Tgi che vegn cità correctamain, ma na cumpara betg senza perstgisa suffizienta, po vegnir manà natiers tras la polizia. Il cumond da manar natiers vegn pronunzià en scrit dal funcziunari che fa lʼinquisiziun.
 
-313.0
+<sup>3</sup> A tgi chʼè stà absent senza perstgisa pon vegnir adossads ils custs chʼèn resultads tras sia absenza.
 
-ziun respectiva per laschar prender ina nova decisiun. Lʼartitgel 63
-alinea 3 vala tenor il senn.
-Art. 78
-VI. Revocaziun
-da la disposiziun
-penala u da la
-dumonda dʼin
-giudicament
-giudizial
+#### D. Experts
 
-1 Cun il consentiment da la Procura publica da la Confederaziun po
+###### Art. 43
 
-lʼadministraziun revocar la disposiziun penala u la disposiziun da
-confiscaziun, nun che la sentenzia dʼemprima instanza saja vegnida
-communitgada.60
-2 Fin a quest termin po er lʼinculpà revocar la dumonda dʼin giudicament giudizial.
-3 En quests cas vegn suspendida la procedura giudiziala.
-4 Ils custs da la procedura giudiziala surpiglia quella partida che ha
+<sup>1</sup> Schʼi dovra enconuschientschas spezialas per constatar u per giuditgar ils fatgs, pon vegnir consultads experts.
 
-dumandà la revocaziun.
-Art. 79
-VII. Cuntegn
-da la sentenzia
+<sup>2</sup> Lʼinculpà sto survegnir la chaschun da pudair sʼexprimer davart lʼelecziun dals experts e davart las dumondas che vegnan tschentadas a quels.[^41] Per la nominaziun dals experts sco er per lur dretgs e per lur obligaziuns valan dal rest tenor il senn ils artitgels 183–185, 187, 189 sco er 191 CPP[^42] e lʼartitgel 61 da la Lescha federala dals 4 da december 1947[^43] davart la procedura civila.[^44]
 
-1 La sentenzia constatescha:
+#### E. Inspecziun al lieu
 
-–
+###### Art. 44
 
-lʼinculpà;
+<sup>1</sup> Il funcziunari che fa lʼinquisiziun ordinescha ina inspecziun al lieu, sche quella po gidar a sclerir ils fatgs. Lʼinculpà e ses defensur han il dretg dʼassister a lʼinspecziun al lieu.
 
-–
+<sup>2</sup> Sche indrizs commerzials ed industrials vegnan suttamess ad ina inspecziun al lieu, stoi vegnir tegnì quint dals interess legitims dal possessur.
 
-il malfatg;
+#### F. Mesiras da sforz
 
-–
+##### I. Disposiziuns generalas
 
-las disposiziuns legalas che vegnan applitgadas;
+###### Art. 45
 
-–
+<sup>1</sup> En cas dʼina sequestraziun, dʼina perquisiziun, dʼina fermanza provisorica u dʼina arrestaziun èsi da proceder cun il schanetg duì a la persuna pertutgada ed a sia proprietad.
 
-il chasti, la cunresponsabladad tenor lʼartitgel 12 alinea 3 e las
-mesiras spezialas;
+<sup>2</sup> En cas dʼina violaziun da lʼurden nʼèn mesiras da sforz betg admessas.
 
-–
+##### II. Sequestraziun
 
-ils custs da la procedura giudiziala e da la procedura administrativa;
+##### 1. Object
 
-–
+###### Art. 46
 
-il dretg dʼindemnisaziun (art. 99 e 101);
+<sup>1</sup>
 
-–
+Il funcziunari che fa lʼinquisiziun sequestrescha:
 
-la disposiziun davart objects sequestrads.
+- a. objects che pon avair ina impurtanza sco mussaments;
+- b. objects ed autras valurs da facultad che vegnan probablamain confiscads;
+- c. ils regals ed autras donaziuns che crodan al stadi.
 
-2 La sentenzia cun ils motivs da decisiun essenzials sto vegnir commu-
+<sup>2</sup> Auters objects ed autras valurs da facultad che han servì a commetter la cuntravenziun u chʼèn il product da tala pon vegnir sequestrads, sche quai para dad esser necessari per evitar novas cuntravenziuns u per segirar in dretg da pegn legal.
 
-nitgada en scrit a las partidas; ella inditgescha ils termins per ils meds
-legals e las autoritads da recurs.
-Art. 8061
-VIII. Meds
-legals
+<sup>3</sup> Objects e documents dal contact dʼina persuna cun ses advocat na dastgan betg vegnir sequestrads, uschenavant che lʼadvocat è autorisà da represchentar partidas davant dretgiras svizras tenor la Lescha dals 23 da zercladur 2000[^45] davart las advocatas ed ils advocats ed uschenavant chʼel nʼè betg inculpà sez en connex cun la medema chaussa.[^46]
 
-1 Cunter decisiuns da las dretgiras chantunalas pon ins prender ils
+##### 2. Procedura
 
-meds legals dal CPP62.
-2 Er la Procura publica da la Confederaziun e lʼadministraziun respec-
+###### Art. 47
 
-tiva pon prender mintgina independentamain quests meds legals.
+<sup>1</sup> Il possessur dʼin object sequestrà u dʼina valur da facultad sequestrada è obligà da surdar lʼobject u la valur da facultad al funcziunari che fa lʼinquisiziun cunter ina quittanza u cunter ina copia dal protocol da sequestraziun.
 
-60
-61
-62
+<sup>2</sup> Ils objects sequestrads e las valurs da facultad sequestradas vegnan nudads en il protocol da sequestraziun e vegnan tegnids en salv.
 
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 312.0
+<sup>3</sup> Objects che perdan svelt valur u che dovran in mantegniment custus po lʼadministraziun laschar ingiantar publicamain ed, en cas urgents, vender directamain.
 
-29
+##### III. Perquisiziun dʼabitaziuns e da persunas
 
-313.0
+##### 1. Motivs, cumpetenza
 
-Dretg penal administrativ
+###### Art. 48
 
-Art. 81
-B. Procedura
-davant il Tribunal penal federal
+<sup>1</sup> Abitaziuns ed auters locals sco er bains immobigliars chʼèn circumdads dʼina saiv e che tutgan directamain tar ina chasa dastgan vegnir perquirids mo, schʼigl è probabel che lʼinculpà sa zuppia là u chʼi vegnian chattads là objects u valurs da facultad suttamess a la sequestraziun ubain fastizs da la cuntravenziun.
 
-Las disposiziuns davart la procedura giudiziala valan tenor il senn er
-per la procedura davant il Tribunal penal federal.
-Art. 8263
+<sup>2</sup> En cas da basegn dastga lʼinculpà vegnir perquirì. La perquisiziun sto vegnir fatga dʼina persuna da la medema schlattaina u dʼin medi.
 
-C. Prescripziuns
-cumplementaras
+<sup>3</sup> La perquisiziun vegn fatga sin fundament d’in cumond en scrit dal directur u dal schef da l’administraziun respectiva.[^47]
 
-Uschenavant chʼils artitgels 73–81 na disponan betg autramain, valan
-per la procedura davant las dretgiras chantunalas e per la procedura
-davant il Tribunal penal federal las prescripziuns correspundentas dal
-CPP64.
-Art. 8365
+<sup>4</sup> Schʼin privel resulta dal retard e schʼi nʼè betg pussaivel da survegnir a temp in cumond da perquisiziun, dastga il funcziunari che fa lʼinquisiziun ordinar u far da sai anora ina perquisiziun. La mesira sto vegnir motivada en las actas.
 
-Quart chapitel: Revisiun
-Art. 84
-A. Decisiuns da
-lʼadministraziun
-I. Motivs
-da revisiun
+##### 2. Realisaziun
 
-1 Ina procedura penala terminada da lʼadministraziun cun vigur legala
-tras in mandat penal, tras ina disposiziun penala u tras ina disposiziun
-da sistida po, sin proposta u dʼuffizi, puspè vegnir reprendida:
+###### Art. 49
 
-a.
+<sup>1</sup> Avant il cumenzament da la perquisiziun sto il funcziunari che fa lʼinquisiziun sa legitimar.
 
-sche fatgs u mussaments considerabels nʼeran betg enconuschents a lʼadministraziun il mument da la procedura anteriura;
+<sup>2</sup> Il possessur dals locals sto vegnir infurmà davart il motiv da la perquisiziun e, schʼel è preschent, vegnir envidà dʼassister a tala; schʼil possessur è absent, vegn in parent u in cunabitant envidà dʼassister a la perquisiziun. Plinavant sto vegnir clamada la persuna uffiziala designada da lʼautoritad chantunala cumpetenta u, schʼil funcziunari che fa lʼinquisiziun fa da sai anora ina perquisiziun, in commember da lʼautoritad communala u in funcziunari chantunal, districtual u communal che controllescha che la mesira na sʼallontaneschia betg da ses intent. Schʼin privel resulta dal retard u cun il consentiment dal possessur dals locals poi vegnir desistì dʼenvidar persunas uffizialas, cunabitants u parents.
 
-b.
+<sup>3</sup> Las dumengias, durant ils firads generals e la notg dastga ina perquisiziun vegnir fatga en general mo en cas impurtants e schʼigl ha in privel imminent.
 
-schʼigl è vegnì pronunzià posteriuramain ina sentenzia penala
-cunter in participant e sche questa sentenzia penala stat en ina
-cuntradicziun incumpatibla cun il mandat penal u cun la disposiziun penala;
+<sup>4</sup> La perquisiziun vegn protocollada immediatamain en preschientscha da las persunas participadas; sin dumonda sto vegnir consegnada a las persunas participadas ina copia dal cumond da perquisiziun e dal protocol.
 
-c.
+##### IV. Perquisiziun da documents
 
-sche la decisiun da lʼadministraziun è vegnida influenzada tras
-in act chastiabel.
+###### Art. 50
 
-2 La revisiun a favur da lʼinculpà è admissibla da tut temp. La surannaziun da la persecuziun penala chʼè resultada suenter che la decisiun
-contestada è entrada en vigur na cuntrafa betg ad ina nova sentenzia.
-3 La revisiun a disfavur da lʼinculpà è mo admissibla sin basa da lʼali-
+<sup>1</sup> Documents ston vegnir perquirids cun schanegiar uschè bain sco pussaivel ils secrets privats; en spezial duain documents vegnir perquirids mo, schʼigl è da supponer che quels cuntegnian scrittiras chʼèn impurtantas per lʼinquisiziun.
 
-nea 1 literas a e c ed uscheditg che la persecuziun da la cuntravenziun
-nʼè betg surannada. La surannaziun cumenza a currer il mument da la
-cuntravenziun; la decisiun anteriura na la suspenda betg.
-4 Per il mandat da confiscaziun e per la disposiziun da confiscaziun
+<sup>2</sup> La perquisiziun sto vegnir realisada da maniera chʼil secret dʼuffizi sco er secrets confidads a spirituals, ad advocats, a notars, a medis, ad apotechers, a spendreras ed a lur persunas auxiliaras en il rom da lur uffizi u da lur professiun vegnan mantegnids.
 
-valan las prescripziuns dals artitgels 84–88 tenor il senn.
-63
-64
-65
+<sup>3</sup> Avant la perquisiziun sto il possessur dals documents survegnir, uschenavant sco pussaivel, la chaschun da sʼexprimer davart lur cuntegn. Schʼil possessur fa protesta cunter la perquisiziun, vegnan ils documents sigillads e mess en salv, e la Chombra da recurs dal Tribunal penal federal decida davart lʼadmissibladad da la perquisiziun (art. 25 al. 1).
 
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 312.0
-Abolì tras la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007,
-cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+##### V. Fermanza provisorica e manar davant il derschader
 
-30
+###### Art. 51
 
-Dretg penal administrativ. LF
+<sup>1</sup> Il funcziunari che fa lʼinquisiziun po metter provisoricamain en fermanza ina persuna suspectada urgentamain dʼavair commess ina cuntravenziun, schʼigl è da supponer in motiv dʼarrest tenor lʼartitgel 52 e schʼin privel resulta dal retard.
 
-313.0
+<sup>2</sup> La persuna arrestada u prendida en fermanza tenor lʼartitgel 19 alinea 4 sto vegnir interrogada immediatamain; ella sto survegnir la chaschun da refutar il suspect existent ed ils motivs da la fermanza.
 
-Art. 85
-II. Introducziun
-da la procedura
-1. Sin dumonda
+<sup>3</sup> Schʼigl è da supponer anc vinavant in motiv dʼarrest, sto la persuna arrestada vegnir manada immediatamain davant lʼautoritad giudiziala chantunala chʼè cumpetenta per pronunziar cumonds dʼarrest. Sche la persuna è vegnida messa en fermanza en in lieu periferic u maltransibel u sche lʼautoritad giudiziala chantunala cumpetenta nʼè betg immediatamain cuntanschibla, sto la persuna vegnir manada davant lʼautoritad entaifer 48 uras.
 
-1 La revisiun po vegnir dumandada da lʼinculpà e, schʼel è mort, da
+<sup>4</sup> Lʼautoritad giudiziala examinescha, schʼigl è avant maun in motiv dʼarrest; il funcziunari che fa lʼinquisiziun e la persuna arrestada ston vegnir tadlads en chaussa.
 
-ses conjugal, da ses partenari registrà, da ses parents en lingia directa e
-da ses fragliuns.66
-2 La dumonda da revisiun sto vegnir inoltrada en scrit ed inditgond ils
+<sup>5</sup> Lura dispona lʼautoritad giudiziala lʼarrestaziun u la liberaziun, eventualmain cunter cauziun. Cunter la decisiun poi vegnir fatg recurs (art. 26).
 
-motivs ed ils mussaments, a quella administraziun che ha prendì la
-decisiun contestada.
-3 La dumonda impedescha lʼexecuziun da la decisiun contestada mo,
-sche lʼadministraziun dispona quai; cunter cauziun po lʼadministraziun
-suspender lʼexecuziun u pronunziar autras disposiziuns preventivas.
-4 Lʼadministraziun po cumplettar lʼinquisiziun ed ordinar ina tractativa
-a bucca.
+<sup>6</sup> Schʼil funcziunari che fa lʼinquisiziun annunzia immediatamain il recurs cunter ina liberaziun, vegn la fermanza mantegnida per entant. Il directur u il schef da lʼadministraziun respectiva sto communitgar a lʼautoritad giudiziala entaifer 24 uras, schʼel resta tar il recurs. Sche quai è il cas, resta la fermanza en vigur fin a la decisiun da la Chombra da recurs; resalvada resta inʼordinaziun cuntraria da la Chombra da recurs u da ses president.
 
-Art. 86
-2. Dʼuffizi
+##### VI. Arrestaziun
 
-Sche lʼadministraziun introducescha dʼuffizi la revisiun, po ella puspè
-avrir lʼinquisiziun; ils pertutgads ston survegnir la chaschun da sʼexprimer davart il motiv da revisiun e davart la midada da la decisiun
-chʼè vegnida prendida en consideraziun.
-Art. 87
+##### 1. Admissibladad
 
-III. Decisiun
-1. Aboliziun
-da la decisiun
-anteriura
+###### Art. 52
 
-1 Schʼigl exista in motiv da revisiun, abolescha lʼadministraziun la
-decisiun anteriura e pronunzia ina disposiziun da sistida, ina disposiziun penala u ina disposiziun da confiscaziun; ella decida a medem
-temp davart la restituziun da multas, da custs e da valurs da facultad
-confiscadas. Resalvada resta la surdada per il giudicament giudizial
-(art. 21 al. 1 e 3).
-2 La disposiziun sto vegnir motivada; dal rest vala lʼartitgel 64 pertu-
+<sup>1</sup>
 
-tgant il cuntegn e la communicaziun dal mandat penal tenor il senn.
-3 Cunter la disposiziun penala u cunter la disposiziun da confiscaziun
+Sche lʼinculpà vegn suspectà urgentamain dʼavair commess ina cuntravenziun, dastga vegnir pronunzià in cumond dʼarrest cunter el, sche tschertas circumstanzas laschan presumar chʼel veglia:
 
-po vegnir pretendì il giudicament giudizial tenor lʼartitgel 72.
-4 Il derschader examinescha er, schʼigl exista in motiv da revisiun en il
+- a. mitschar da la persecuziun penala u da lʼexecuziun dal chasti; u
+- b. disfar fastizs dal malfatg, dismetter objects da cumprova, surmanar perditgas u cuninculpads da far faussas deposiziuns u periclitar da maniera sumeglianta lʼintent da lʼinquisiziun.
 
-senn da lʼartitgel 84.
-Art. 88
-2. Refusaziun
-dal motiv da
-revisiun
+<sup>2</sup> In cumond dʼarrest na dastga betg vegnir pronunzià, sche quel stess en ina disproporziun cun lʼimpurtanza da la chaussa.
 
-1 Schʼi nʼexista nagin motiv da revisiun, pronunzia lʼadministraziun
-ina decisiun correspundenta.
-2 Schʼina dumonda da revisiun vegn refusada, pon ils custs da procedura vegnir adossads al petent.
+##### 2. Cumond dʼarrest
 
-66
+##### a. Cumpetenza; furma
 
-Versiun tenor la cifra 21 da lʼagiunta da la Lescha da partenadi dals 18 da zer. 2004,
-en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+###### Art. 53
 
-31
+<sup>1</sup> Il funcziunari che fa lʼinquisiziun po proponer chʼi vegnia pronunzià in cumond dʼarrest.
 
-313.0
+<sup>2</sup>
 
-Dretg penal administrativ
+La cumpetenza da pronunziar il cumond dʼarrest ha:
 
-3 La decisiun sto vegnir motivada e communitgada cun ina brev recu-
+- a. sche lʼinculpà è vegnì prendì provisoricamain en fermanza: lʼautoritad giudiziala chantunala chʼè cumpetenta al lieu da la fermanza;
+- b. en tut ils auters cas: lʼautoritad giudiziala chantunala chʼè cumpetenta tenor lʼartitgel 22.
 
-mandada a las persunas chʼèn participadas a la procedura da revisiun.
-4 Il petent po far recurs cunter ina decisiun negativa entaifer 30 dis
+<sup>3</sup> Il cumond dʼarrest sto vegnir pronunzià en scrit e sto inditgar il suandant: las persunalias da lʼinculpà ed il malfatg, pervia dal qual el vegn inculpà; las disposiziuns penalas; il motiv dʼarrest; la praschun dʼinquisiziun, en la quala lʼarrestà duai vegnir plazzà; ina infurmaziun davart ils meds legals, davart ils dretgs da partida, davart la liberaziun cunter cauziun e davart il dretg dʼinfurmar ils confamigliars.
 
-dapi la communicaziun tar la Chombra da recurs dal Tribunal penal
-federal (art. 25 al. 1); las prescripziuns da procedura da lʼartitgel 28
-alineas 2–5 valan tenor il senn.
-Art. 8967
-B. Sentenzias
-da las dretgiras
-penalas
+##### b. Execuziun; retschertga
 
-Per la revisiun da sentenzias cun vigur legala da dretgiras chantunalas
-u dal Tribunal penal federal valan ils artitgels 379–392 sco er ils artitgels 410–415 CPP68.
+###### Art. 54
 
-Tschintgavel chapitel: Execuziun
-Art. 90
-A. Cumpetenza
+<sup>1</sup> Cur che lʼinculpà vegn arrestà, al sto vegnir consegnada ina copia dal cumond dʼarrest.
 
-1 Ils mandats e las disposiziuns da lʼadministraziun sco er las sentenzias da las dretgiras penalas che na cuntegnan betg chastis da detenziun u mesiras da detenziun, vegnan exequids da lʼadministraziun
-respectiva.
-2 Ils chantuns exequeschan ils chastis da detenziun e las mesiras da
+<sup>2</sup> Lʼarrestà sto vegnir manà davant lʼautoritad chantunala cumpetenta, a la quala vegn consegnada a medem temp ina copia dal cumond dʼarrest.
 
-detenziun. La Confederaziun ha la surveglianza suprema davart
-lʼexecuziun.
-Art. 91
-B. Execuziun
-da multas
+<sup>3</sup> Schʼin cumond dʼarrest na po betg vegnir exequì, sto vegnir ordinada ina retschertga. Il cumond dʼarrest po vegnir publitgà.
 
-1 Per quant che la multa na po betg vegnir incassada, vegn ella – sin
+##### c. Interrogaziun da lʼarrestà
 
-proposta da lʼadministraziun – transfurmada en arrest u en fermanza
-tenor lʼartitgel 10.
-2 Il derschader che ha giuditgà la cuntravenziun u che fiss stà cumpe-
+###### Art. 55
 
-tent da far il giudicament (art. 22 e 23 al. 2) è er cumpetent da far la
-transfurmaziun.
-Art. 92
-C. Restituziun
-dʼobjects
-sequestrads;
-utilisaziun
+<sup>1</sup> Sche lʼinculpà nʼè betg gia vegnì interrogà (art. 51 al. 4), sto lʼautoritad che ha pronunzià il cumond dʼarrest interrogar lʼinculpà il pli tard lʼemprim lavurdi suenter lʼarrestaziun per sclerir, schʼi saja anc adina avant maun in motiv dʼarrest; il funcziunari che fa lʼinquisiziun sto vegnir tadlà en chaussa.
 
-67
-68
+<sup>2</sup> Sche lʼarrest vegn mantegnì, ston ils motivs vegnir communitgads a lʼinculpà; sche lʼinculpà vegn laschà liber, vala lʼartitgel 51 alinea 6 tenor il senn.
 
-1 Ils objects e las valurs da facultad sequestrads, che nʼèn betg con-
+##### 3. Communicaziun als confamigliars
 
-fiscads, che na dastgan betg vegnir duvrads dal stadi e che nʼèn er betg
-engrevgiads cun in dretg da pegn legal, ston vegnir restituids a la persuna autorisada. Sche quella nʼè betg enconuschenta e sche la valur
-dals objects giustifitgescha quai, vegn fatga ina publicaziun uffiziala.
+###### Art. 56
 
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 312.0
+Sche lʼintent da lʼinquisiziun admetta quai, ha lʼarrestà il dretg da laschar communitgar immediatamain il funcziunari che fa lʼinquisiziun a ses proxims confamigliars chʼel saja vegnì arrestà.
 
-32
+##### 4. Durada da lʼarrest
 
-Dretg penal administrativ. LF
+###### Art. 57
 
-313.0
+<sup>1</sup> Sche lʼarrest vegn mantegnì, sto lʼinquisiziun vegnir accelerada uschenavant sco pussaivel. Lʼarrest na dastga en mintga cas betg surpassar la durada probabla dʼin chasti da detenziun u da transfurmaziun.
 
-2 Sche nagina persuna autorisada na sʼannunzia entaifer 30 dis, po
-lʼadministraziun laschar ingiantar publicamain ils objects. Sche la
-persuna autorisada sʼannunzia suenter che lʼutilisaziun è realisada,
-survegn ella il retgav da lʼutilisaziun cun deducziun dals custs da
-lʼutilisaziun.
-3 Il dretg dʼina restituziun dals objects u dʼin pajament dal retgav
-scroda 5 onns suenter la publicaziun uffiziala.
-4 Schʼigl è contestà a tgi da plirs petents che lʼobject sto vegnir restituì
-u chʼil retgav sto vegnir pajà, po lʼadministraziun sa liberar tras deposit tar la dretgira.
+<sup>2</sup> In arrest dʼinquisiziun disponì tenor lʼartitgel 52 alinea 1 litera *b* dastga vegnir mantegnì pli ditg che 14 dis mo cun la permissiun speziala da lʼautoritad che ha pronunzià il cumond dʼarrest.
 
-Art. 93
-D. Diever da las
-multas, da las
-valurs da facultad confiscadas
-e.u.v.
+##### 5. Realisaziun da lʼarrest
 
-1 Sche la legislaziun na dispona betg autramain, van las multas, ils
+###### Art. 58
 
-objects, las valurs da facultad, ils regals ed autras donaziuns confiscads, ils pajaments en daners adossads sco mesira sco er il retgav
-dals objects confiscads u utilisads tenor lʼartitgel 92 a favur da la
-Confederaziun.
-2 Sche
+<sup>1</sup> Lʼautoritad chantunala sto procurar che lʼarrest vegnia exequì correctamain. Lʼarrestà na dastga betg vegnir restrenschì en sia libertad dapli che quai chʼigl è necessari tenor lʼintent da lʼarrest e tenor lʼurden da la praschun dʼinquisiziun.
 
-lʼadministraziun respectiva refusa ina part pretendida tenor
-lʼartitgel 59 cifra 1 alinea 2 dal Cudesch penal69 vi dal retgav da lʼutilisaziun dʼin object confiscà u dʼina valur da facultad confiscada, decretescha ella ina disposiziun tenor la Lescha federala dals 20 da
-december 196870 davart la procedura administrativa.71
+<sup>2</sup> Lʼarrestà dastga communitgar cun ses defensur a bucca u en scrit cun la permissiun dal funcziunari che fa lʼinquisiziun; quel dastga restrenscher u scumandar la communicaziun mo, sche quai è necessari tenor lʼintent da lʼarrest. Per restrenscher u per scumandar questa communicaziun per passa 3 dis dovri il consentiment da lʼautoritad che ha pronunzià il cumond dʼarrest; quest consentiment dastga mintgamai vegnir concedì per maximalmain 10 dis.
 
-Sisavel chapitel: Custs, indemnisaziun e regress
-Art. 94
-A. Custs
-I. En la procedura davant
-lʼadministraziun
-1. Geners
+<sup>3</sup> Lʼexecuziun da lʼarrest sa drizza dal rest tenor ils artitgels 234–236 CPP[^48].[^49]
 
-1 Ils custs da la procedura davant lʼadministraziun consistan da las
-expensas en daner blut, inclusiv ils custs da lʼarrest dʼinquisiziun e da
-la defensiun uffiziala, dʼina taxa da sentenzia e da las taxas da scriver.
-2 Lʼautezza da la taxa da sentenzia e da la taxa da scriver vegn fixada
-tenor ina tariffa decretada dal Cussegl federal.
+##### 6. Relaschada da lʼarrest
 
-Art. 95
-2. Adossament
+###### Art. 59
 
-1 En la decisiun da lʼadministraziun vegnan ils custs per regla ados-
+<sup>1</sup> Il funcziunari che fa lʼinquisiziun sto laschar liber lʼarrestà, uschespert chʼi nʼexista pli nagin motiv dʼarrest.
 
-sads al sentenzià; per motivs da la duaivladad po el vegnir liberà per
-part u dal tuttafatg da tals.
+<sup>2</sup> Lʼarrestà po inoltrar da tut temp ina dumonda da vegnir relaschà da lʼarrest.
 
-69
-70
-71
+<sup>3</sup> Uscheditg che las actas nʼèn betg surdadas per il giudicament giudizial, vegn la dumonda decidida da lʼautoritad che ha pronunzià il cumond dʼarrest. Davart la dumonda sto ella tadlar il funcziunari che fa lʼinquisiziun u lʼuffizi, tar il qual la chaussa è pendenta; las prescripziuns da lʼartitgel 51 alineas 5 e 6 valan tenor il senn.
 
-SR 311.0. Ussa: tenor lʼart. 70 al. 1.
-SR 172.021
-Versiun tenor la cifra 10 da lʼagiunta da la LF dals 4 dʼoct. 2002 davart il Tribunal penal
-federal, en vigur dapi il 1. dʼavr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
+##### 7. Liberaziun cunter cauziun
 
-33
+###### Art. 60
 
-313.0
+<sup>1</sup> Schʼel dumonda quai, po lʼinculpà, che stuess vegnir arrestà u chʼè arrestà sin fundament da lʼartitgel 52 alinea 1 litera *a*, vegnir laschà liber cunter cauziun.
 
-Dretg penal administrativ
+<sup>2</sup> Per la liberaziun cunter cauziun valan ils artitgels 238–240 CPP[^50] tenor il senn.[^51] La cauziun sto dentant vegnir pajada al Departament federal da finanzas[^52]; ella scroda er, sche lʼinculpà vul mitschar da lʼexecuziun da la multa pronunziada, ed in eventual surpli da la cauziun scrudada va a la Confederaziun.
 
-2 Sche la procedura vegn sistida, pon ils custs vegnir adossads per part
+#### G. Protocol final
 
-u dal tuttafatg a lʼinculpà, schʼel ha chaschunà lʼinquisiziun per atgna
-culpa u schʼel ha difficultà u prolungà aposta ed essenzialmain la procedura.
-3 Plirs inculpads stattan buns solidaricamain per ils custs, schʼil mandat penal u la disposiziun penala na disponan betg autramain.
+###### Art. 61
 
-Art. 96
-3. Recurs cunter
-la decisiun
-davart ils custs
+<sup>1</sup> Schʼil funcziunari che fa lʼinquisiziun è da lʼavis che lʼinquisiziun saja cumpletta e schʼel è da lʼopiniun chʼina cuntravenziun saja vegnida commessa, fa el in protocol final; quel cuntegna las persunalias da lʼinculpà e circumscriva il causal da la cuntravenziun.
 
-1 Sche la procedura è vegnida sistida u schʼel na pretenda betg in
-giudicament giudizial, po lʼinculpà, al qual èn vegnids adossads ils
-custs far recurs cunter la decisiun davart ils custs entaifer 30 dis dapi
-la communicaziun da la decisiun tar la Chombra da recurs dal Tribunal penal federal (art. 25 al. 1); las prescripziuns da procedura da
-lʼartitgel 28 alineas 2–5 valan tenor il senn.
-2 Schʼi na vegn inoltrà nagin recurs entaifer il termin legal u schʼil
-recurs vegn refusà, ha la decisiun davart ils custs il medem status sco
-ina sentenzia giudiziala.
+<sup>2</sup> Il funcziunari che fa lʼinquisiziun communitgescha il protocol final a lʼinculpà ed al dat immediatamain la chaschun da prender posiziun en chaussa, da prender invista da las actas e da proponer ina cumplettaziun da lʼinquisiziun.
 
-Art. 97
-II. En la procedura giudiziala
+<sup>3</sup> Sche lʼinculpà è absent, cur chʼil protocol final vegn redigì, u sche lʼinculpà è preschent e fa ina dumonda correspundenta u sche quai è necessari pervia da las circumstanzas, en spezial pervia la grevezza dal cas, ston il protocol final e las communicaziuns necessarias tenor lʼalinea 2 vegnir communitgadas en scrit, inditgond il lieu, nua che las actas pon vegnir consultadas. Il termin per sʼexprimer e per far propostas finescha en quest cas 10 dis suenter la consegna dal protocol final; el po vegnir prolungà, schʼigl èn avant maun motivs suffizients e sche la prolungaziun vegn dumandada avant la scadenza dal termin.
 
-1 Ils custs da la procedura giudiziala e lur adossament vegnan fixads,
+<sup>4</sup> Cunter la communicaziun dal protocol final e da ses cuntegn na poi betg vegnir fatg recurs. Cunter la refusa dʼina dumonda da cumplettar lʼinquisiziun poi vegnir fatg recurs mo ensemen cun il mandat penal.
 
-cun resalva da lʼartitgel 78 alinea 4, tenor ils artitgels 417–428 CPP72.73
-2 Ils custs da la procedura davant lʼadministraziun pon vegnir adossads
-en la sentenzia da medema maniera sco ils custs da la procedura giudiziala.
+<sup>5</sup> Ad in inculpà che ha in domicil nunenconuschent u che ha ses domicil u sia dimora a lʼexteriur, senza avair in represchentant u in domicil da consegna en Svizra, na ston il protocol final e las communicaziuns necessarias tenor lʼalinea 2 betg vegnir communitgadas.
 
-Art. 98
-III. Rembursament dals custs
-al chantun
+### Terz sutchapitel: Decisiun da lʼadministraziun
 
-1 Il chantun po pretender da la Confederaziun la restituziun dals custs
+#### A. Gener da la decisiun
 
-da process e dʼexecuziun, per ils quals lʼinculpà nʼè betg vegnì sentenzià u chʼil sentenzià nʼè betg abel da pajar. Exceptads èn salarisaziuns e diarias da funcziunaris sco er taxas e buls.
-1bis Schʼi èn resultads custs extraordinaris pervia da la delegaziun da
-proceduras tenor lʼartitgel 20 alinea 3, po la Confederaziun, sin dumonda, als rembursar per part u dal tuttafatg als chantuns.74
-2 Differenzas
+##### I. En la procedura penala
 
-tranter la Confederaziun ed in chantun pertutgant il
-rembursament dals custs vegnan decididas da la Chombra da recurs
-dal Tribunal penal federal (art. 25 al. 1).
+###### Art. 62
 
-72
-73
-74
+<sup>1</sup> Lʼadministraziun pronunzia in mandat penal u metta ad acta la procedura; resalvada resta la surdada dal cas per il giudicament giudizial (art. 21 al. 1 e 3).
 
-SR 312.0
-Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals
-5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-Integrà tras la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. dʼoct. 2000
-(AS 2000 2141; BBl 1998 1529).
+<sup>2</sup> Sche la procedura vegn messa ad acta, sto quai vegnir communitgà a tut tgi chʼè stà participà a la procedura sco inculpà. Sche questa communicaziun vegn fatga a bucca, sto ella vegnir confermada en scrit sin dumonda.
 
-34
+##### II. Davart lʼobligaziun da prestaziun e da restituziun
 
-Dretg penal administrativ. LF
+###### Art. 63
 
-313.0
+<sup>1</sup> Las taxas, las indemnisaziuns, las contribuziuns, las summas da pretensiun ed ils tschains chʼèn anc da pajar u da restituir vegnan fatgs valair tenor las prescripziuns da cumpetenza e da procedura da la lescha administrativa respectiva.
 
-Art. 99
-B. Indemnisaziun
-I. En la procedura davant
-lʼadministraziun
-1. Dretg
+<sup>2</sup> Sche lʼadministraziun è autorisada da decider davart lʼobligaziun da prestaziun e da restituziun, po ella pronunziar in mandat penal ensemen cun sia decisiun; la decisiun è dentant en mintga cas suttamessa mo a lʼexaminaziun en quella procedura da contestaziun chʼè previsa en la lescha administrativa respectiva, ed ella sto cuntegnair ina indicaziun correspundenta dals meds legals.
 
-1 A lʼinculpà, dal qual la procedura è vegnida sistida u il qual vegn
-chastià mo pervia da violaziun da lʼurden, sto vegnir pajà sin dumonda
-ina indemnisaziun per lʼarrest dʼinquisiziun e per auters dischavantatgs chʼel ha subì; lʼindemnisaziun po però vegnir refusada per part u
-dal tuttafatg, schʼel ha chaschunà lʼinquisiziun per atgna culpa u schʼel
-ha difficultà u prolungà aposta la procedura.
-2 Il possessur dʼin object sequestrà u dʼina abitaziun perquirida che nʼè
-betg vegnì integrà sco inculpà en la procedura ha il dretg dʼina indemnisaziun, schʼel ha subì in dischavantatg senza sia atgna culpa.
-3 Lʼindemnisaziun va a donn e cust da la Confederaziun.
+<sup>3</sup> Schʼin mandat penal sa basa sin ina decisiun davart lʼobligaziun da prestaziun u da restituziun e sche mo quel vegn contestà tenor lʼalinea 2 e lura midà u abolì, decida lʼadministraziun da nov tenor lʼartitgel 62.
 
-Art. 100
-2. Far valair
-il dretg
+#### B. Mandat penal
 
-1 Il dretg dʼindemnisaziun da lʼinculpà scroda, schʼel na vegn betg fatg
-valair entaifer 1 onn suenter la communicaziun da la sistida u suenter
-lʼentrada en vigur da la decisiun.
-2 Il dretg dʼindemnisaziun tenor lʼartitgel 99 alinea 2 scroda, schʼel na
-vegn betg fatg valair entaifer in onn dapi la persecuziun u, en cas dʼina
-sequestraziun, dapi la restituziun da lʼobject sequestrà u dapi il pajament dal retgav da lʼutilisaziun.
-3 La dumonda dʼindemnisaziun sto vegnir inoltrada en scrit a lʼadministraziun respectiva e sto cuntegnair ina tscherta proposta sco er la
-motivaziun da quella.
-4 Davart la dumonda pronunzia lʼadministraziun ina decisiun il pli tard
+##### I. En la procedura ordinaria
 
-entaifer 3 mais. Cunter la decisiun poi vegnir fatg recurs entaifer 30
-dis dapi la communicaziun tar la Chombra da recurs dal Tribunal penal federal (art. 25 al. 1); las prescripziuns da procedura da lʼartitgel
-28 alineas 2–5 valan tenor il senn.
-Art. 101
-II. En la procedura giudiziala
+###### Art. 64
 
-1 En la procedura giudiziala vala lʼartitgel 99 tenor il senn. La dretgira
+<sup>1</sup>
 
-decida er davart lʼindemnisaziun per dischavantatgs subids en proceduras davant lʼadministraziun.
-2 Avant che la dretgira fixescha ina indemnisaziun, sto ella dar la cha-
+Il mandat penal sto vegnir pronunzià en scrit e constatescha:
 
-schun a lʼadministraziun respectiva da sʼexprimer davart il dretg e
-davart lʼautezza da quella sco er da far propostas.
-Art. 102
-III. Dretg da
-prender regress
+- – lʼinculpà;
+- – il malfatg;
+- – las disposiziuns legalas che vegnan applitgadas;
+- – il chasti, la cunresponsabladad tenor lʼartitgel 12 alinea 3 e las mesiras spezialas;
+- – ils custs;
+- – la disposiziun davart objects sequestrads;
+- – ils meds legals.
 
-1 Tgi che ha chaschunà la procedura malignamain, po vegnir obligà da
+<sup>2</sup> Schʼil mandat penal divergescha considerablamain dal protocol final, e quai per il dischavantatg da lʼinculpà, ston questas divergenzas vegnir inditgadas e motivadas curtamain.
 
-restituir per part u dal tuttafatg a la Confederaziun las indemnisaziuns
-che ston vegnir pajadas sin fundament dals artitgels 99 u 101.
-2 Lʼadministraziun respectiva decida davart il dretg da prender regress.
+<sup>3</sup> Il mandat penal sto vegnir communitgà a lʼinculpà tras ina brev recumandada u sto vegnir consegnà cunter ina quittanza; el po vegnir communitgà tras ina publicaziun en il Fegl uffizial federal, sche lʼinculpà ha in domicil nunenconuschent, senza avair in represchentant u in domicil da consegna en Svizra. Lʼartitgel 34 alinea 2 è applitgabel.
 
-35
+##### II. En la procedura scursanida
 
-313.0
+###### Art. 65
 
-Dretg penal administrativ
+<sup>1</sup> Sche la cuntravenziun è evidenta, sche la multa nʼimporta betg dapli che 2000 francs e sche lʼinculpà desista expressivamain da prender meds legals suenter la communicaziun da lʼautezza da la multa e da lʼobligaziun da prestaziun u da restituziun, po il mandat penal vegnir pronunzià senza stuair far lʼemprim in protocol final.[^53]
 
-3 Cunter la decisiun poi vegnir fatg recurs entaifer 30 dis dapi la com-
+<sup>2</sup> Il mandat penal, che vegn suttascrit da lʼinculpà e dal funcziunari che fa lʼinquisiziun en la procedura scursanida, ha il medem status sco ina sentenzia cun vigur legala; sche lʼinculpà refusa da suttascriver, scroda il mandat penal pronunzià tenor lʼalinea 1.
 
-municaziun tar la Chombra da recurs dal Tribunal penal federal (art.
-25 al. 1); las prescripziuns da procedura da lʼartitgel 28 alineas 2–5
-valan tenor il senn. Schʼi na vegn betg fatg recurs entaifer il termin
-legal, ha la decisiun il medem status sco ina sentenzia cun vigur
-legala.
-4 Il dretg da prender regress scroda, schʼel na vegn betg fatg valair
-entaifer 3 mais dapi lʼentrada en vigur da la decisiun u da la sentenzia
-davart il dretg dʼindemnisaziun.
+##### III. Confiscaziun independenta
 
-Settavel chapitel: Procedura contumaziala
-Art. 103
-1 Sche lʼinculpà ha in domicil nunenconuschent senza avair in domicil
-da consegna en Svizra, pon lʼadministraziun e las dretgiras realisar la
-procedura en sia absenza. Lʼartitgel 34 alinea 2 è applitgabel.
-2 Sche lʼinculpà sa preschenta u vegn tschiffà, po el entaifer 30 dis
-dapi chʼel ha survegnì enconuschientscha dal mandat penal, da la
-disposiziun penala u da la sentenzia pretender in nov giudicament da
-quella autoritad che ha pronunzià lʼultima sentenzia.
-3 Sche la dumonda vegn fatga a temp, sto vegnir realisada la proce-
+###### Art. 66
 
-dura ordinaria.
-4 Ils alineas 1–3 valan tenor il senn en cas da confiscaziun e da trans-
+<sup>1</sup> Sche la procedura penala na finescha betg en la pronunzia dʼin mandat penal u en la surdada da lʼinculpà a la dretgira penala, ma schʼigl è – tenor la lescha – da confiscar objects u valurs da facultad, dʼattribuir regals u autras donaziuns al stadi u dʼordinar ina pretensiun dʼindemnisaziun empè dʼina tala mesira, vegn pronunzià in mandat da confiscaziun independent.
 
-furmaziun da la multa en in chasti da detenziun.
+<sup>2</sup> In tal mandat vegn er pronunzià, sche la mesira pertutga autras persunas che lʼinculpà.
 
-Quart titel: Disposiziuns finalas
-Art. 104
-A. Midada da
-decrets federals
+<sup>3</sup> Lʼartitgel 64 vala tenor il senn. Il mandat da confiscaziun sto vegnir communitgà immediatamain a la persuna pertutgada.
 
-1 Las midadas dal dretg federal vertent sa chattan en lʼagiunta chʼè
+#### C. Protesta
 
-part da questa lescha.
-2 Il Cussegl federal vegn autorisà dʼadattar a questa lescha lʼOrdina-
+##### I. Inoltraziun
 
-ziun executiva dals 27 da november 193475 tar il conclus dal Cussegl
-federal dals 4 dʼavust 1934 concernent ina taglia federala sin las bavrondas.
-Art. 105
-B. Novas
-cumpetenzas
+###### Art. 67
 
-75
+<sup>1</sup> Cunter il mandat penal u cunter il mandat da confiscaziun po la persuna pertutgada far protesta entaifer 30 dis dapi la communicaziun.
 
-Là, nua chʼil dretg vertent attribuescha la cumpetenza da decretar
-disposiziuns penalas al Cussegl federal, vegn questa cumpetenza
+<sup>2</sup> Schʼi na vegn betg fatg protesta entaifer il termin legal, ha il mandat penal u il mandat da confiscaziun il medem status sco ina sentenzia cun vigur legala.
 
-[BS 6 283; AS 1974 1955, 2007 1469 agiunta 4 cifra 27. AS 2007 2909 art. 23 cifra 1].
-Guardar ussa: O dals 15 da zer. 2007 davart la taglia sin la biera (SR 641.411.1).
+##### II. Post dʼinoltraziun e furma
 
-36
+###### Art. 68
 
-Dretg penal administrativ. LF
+<sup>1</sup> La protesta sto vegnir inoltrada en scrit a lʼadministraziun che ha pronunzià il mandat contestà.
 
-313.0
+<sup>2</sup> La protesta sto cuntegnair ina proposta precisa ed inditgar ils fatgs che vegnan duvrads sco motivaziun; ils mussaments duain vegnir designads e sche pussaivel agiuntads.
 
-attribuida als departaments; il Cussegl federal la po delegar als servetschs chʼèn directamain suttamess als departaments.
-Art. 106
-C. Disposiziuns
-transitoricas
+<sup>3</sup> Sche la protesta na satisfa betg a las pretensiuns da lʼalinea 2 u sche las pretensiuns u las motivaziuns dal protestader nʼhan betg la clerezza necessaria e sche la protesta nʼè betg evidentamain inadmissibla, survegn il protestader ina curta prolungaziun dal termin per curreger la protesta.
 
-1 Las proceduras penalas, en las qualas la disposiziun penala da lʼadministraziun tenor lʼartitgel 293 u 324 da la Lescha federala dals 15 da
-zercladur 193476 davart lʼorganisaziun giudiziala è vegnida decretada
-avant lʼentrada en vigur da las novas prescripziuns, cuntinueschan
-tenor il dretg vertent.
-2 La chastiabladad e la cunresponsabladad da la persuna represchen-
+<sup>4</sup> Ensemen cun questa prolungaziun dal termin smanatscha lʼadministraziun chʼella decidia sin basa da las actas, sche la prolungaziun scada senza resultat, ubain chʼella nʼentria betg en la protesta, sche las pretensiuns, las motivaziuns u la suttascripziun mancan.
 
-tada, da lʼincumbensader u dal patrun dal manaschi pervia da cuntravenziuns chʼèn vegnidas commessas avant lʼentrada en vigur da
-questa lescha, sa drizzan exclusivamain tenor il dretg vegl.
-Art. 107
-D. Realisaziun.
-Entrada en vigur
+##### III. Procedura
 
-1 Il Cussegl federal decretescha las disposiziuns executivas necessa-
+###### Art. 69
 
-rias.
-2 El fixescha lʼentrada en vigur da questa lescha.
+<sup>1</sup> Schʼi vegn fatg protesta, sto lʼadministraziun examinar il mandat contestà cun effect per tut las persunas chʼèn pertutgadas dal mandat; ella po ordinar ina tractativa a bucca e cumplettar lʼinquisiziun.
 
-Data da lʼentrada en vigur: 1. da schaner 197577
+<sup>2</sup> Schʼil mandat contestà sa basa sin ina decisiun davart lʼobligaziun da prestaziun u da restituziun e sche quel è vegnì contestà, vegn sistida la procedura da protesta, fin che questa contestaziun è decidida cun vigur legala.
 
-76
+##### IV. Disposiziun penala
 
-77
+###### Art. 70
 
-[BS 3 303; AS 1971 777 cifra III 4, 1974 1857 agiunta cifra 2, 1978 688 art. 88 cifra 4,
-1979 1170, 1992 288 agiunta cifra 15 2465 agiunta cifra 2, 1993 1993, 1997 2465 agiunta
-cifra 7, 2000 505 cifra I 3 2719 cifra II 3 2725 cifra II, 2001 118 cifra I 3 3071 cifra II 1
-3096 agiunta cifra 2 3308, 2003 2133 agiunta cifra 9, 2004 1633 cifra I 4, 2005 5685
-agiunta cifra 19, 2006 1205 agiunta cifra 10, 2007 6087, 2008 1607 agiunta cifra 1
-4989 agiunta 1 cifra 6 5463 agiunta cifra 3, 2009 6605 agiunta cifra II 3. AS 2010 1881
-agiunta 1 cifra I 1]
-COCF dals 25 da nov. 1974.
+<sup>1</sup> Sin basa dals resultats da sia nova examinaziun pronunzia lʼadministraziun ina disposiziun da sistida, ina disposiziun penala u ina disposiziun da confiscaziun. En quest connex nʼè ella betg liada vi da las propostas fatgas; en cumparegliaziun cun il mandat penal dastga ella dentant auzar il chasti mo, sche lʼobligaziun da prestaziun u da restituziun era vegnida auzada en la procedura tenor lʼartitgel 63 alinea 2. En quest cas nʼè ina retratga da la protesta betg relevanta.
 
-37
+<sup>2</sup> La disposiziun sto vegnir motivada; dal rest valan las prescripziuns da lʼartitgel 64 davart il cuntegn e la communicaziun dal mandat penal tenor il senn.
 
-313.0
+##### V. Sursiglir la procedura da protesta
 
-Dretg penal administrativ
+###### Art. 71
+
+Sin proposta u cun il consentiment dal protestader po lʼadministraziun tractar ina protesta sco dumonda dʼin giudicament tras la dretgira penala.
+
+#### D. Dumonda dʼin giudicament giudizial
+
+###### Art. 72
+
+<sup>1</sup> Tgi chʼè pertutgà dʼina disposiziun penala u dʼina disposiziun da confiscaziun, po pretender entaifer 10 dis dapi la communicaziun in giudicament tras la dretgira penala.
+
+<sup>2</sup> La dumonda dʼin giudicament giudizial sto vegnir inoltrada en scrit a lʼadministraziun che ha pronunzià la disposiziun penala u la disposiziun da confiscaziun.
+
+<sup>3</sup> Schʼin giudicament tras la dretgira penala na vegn betg pretendì entaifer il termin legal, ha la disposiziun penala u la disposiziun da confiscaziun il medem status sco ina sentenzia cun vigur legala.
+
+## Terz chapitel: Procedura giudiziala
+
+### A. Procedura davant las dretgiras chantunalas
+
+#### I. Introducziun
+
+###### Art. 73
+
+<sup>1</sup> Sch’igl è vegnì pretendì in giudicament giudizial u sch’il departament surordinà è da l’avis che las premissas per in chasti da detenziun, per ina mesira da detenziun u per in’expulsiun tenor l’artitgel 66*a* u 66*a*<sup>bis</sup> dal Cudesch penal<sup>[^54]</sup> sajan dadas, accepta l’administraziun respectiva las actas da la procura publica chantunala per mauns da la dretgira penala cumpetenta.<sup>[^55]</sup> Uscheditg che l’obligaziun da prestaziun u da restituziun, sin la quala sa basa la procedura penala, n’è betg vegnida decidida cun vigur legala u uscheditg ch’ella n’è betg renconuschida tras in pajament senza resalvas, na vegnan las actas betg surdadas.
+
+<sup>2</sup> La surdada da las actas vala sco accusaziun. Ella sto cuntegnair ils fatgs ed inditgar las disposiziuns penalas applitgablas u renviar a la disposiziun penala.
+
+<sup>3</sup> Ina inquisiziun tenor il CPP[^56] nʼha betg lieu; resalvada resta la cumplettaziun da las actas tenor lʼartitgel 75 alinea 2.[^57]
+
+#### II. Partidas
+
+###### Art. 74
+
+<sup>1</sup> Partidas en la procedura giudiziala èn lʼinculpà, la procura publica dal chantun respectiv u da la Confederaziun e lʼadministraziun respectiva.[^58]
+
+<sup>2</sup> La persuna pertutgada da la confiscaziun ha ils medems dretgs da partida e po prender ils medems meds legals sco lʼinculpà.
+
+#### III. Preparaziun da la tractativa principala
+
+###### Art. 75
+
+<sup>1</sup> La dretgira infurmescha las partidas davart il deposit da las actas. Ella examinescha, schʼin giudicament giudizial è vegnì dumandà a temp.
+
+<sup>2</sup> La dretgira po, da sai anora u sin proposta dʼina partida, cumplettar u laschar cumplettar las actas avant la tractativa principala.
+
+<sup>3</sup> Las partidas ston vegnir infurmadas a temp davart la tractativa principala.
+
+<sup>4</sup> Ils represchentants da la Procura publica da la Confederaziun e da lʼadministraziun na ston betg cumparair persunalmain.[^59]
+
+<sup>5</sup> Sin sia dumonda po lʼinculpà vegnir dispensà da cumparair.
+
+#### IV. Sentenzia contumaziala
+
+###### Art. 76
+
+<sup>1</sup> La tractativa principala po er avair lieu, sche lʼinculpà nʼè betg cumparì malgrà ina citaziun regulara e schʼel nʼha betg preschentà ina perstgisa suffizienta. In defensur sto vegnir admess.
+
+<sup>2</sup> Tgi che vegn sentenzià en absenza po, entaifer 10 dis dapi chʼel ha survegnì enconuschientscha da la sentenzia, dumandar in nov giudicament, schʼel è vegnì impedì senza culpa da cumparair a la tractativa principala. Sche la dumonda vegn acceptada, ha lieu ina nova tractativa principala.
+
+<sup>3</sup> La dumonda dʼin nov giudicament suspenda lʼexecuziun da la sentenzia mo, sche la dretgira u ses president dispona quai.
+
+<sup>4</sup> Per la persuna pertutgada dʼina confiscaziun valan questas prescripziuns tenor il senn.
+
+#### V. Tractativa principala
+
+###### Art. 77
+
+<sup>1</sup> Las actas da lʼadministraziun davart las cumprovas chʼella ha rimnà servan er a la dretgira sco mussaments; quella po, da sai anora u sin proposta dʼina partida, rimnar ulteriuras cumprovas che gidan a sclerir ils fatgs u a repeter la registraziun da cumprovas rimnadas da lʼadministraziun.
+
+<sup>2</sup> Schʼigl è necessari dʼobservar interess publics u privats essenzials, en spezial secrets dʼuffizi, da professiun u da fatschenta dʼina partida u dʼina terza persuna, sto la dretgira excluder per part u dal tuttafatg la publicitad da las tractativas e da las cussegliaziuns.
+
+<sup>3</sup> La dretgira valitescha libramain las cumprovas.
+
+<sup>4</sup> La decisiun legalmain valaivla davart lʼobligaziun da prestaziun u da restituziun è impegnativa per la dretgira; schʼi sa tracta dʼina decisiun da lʼadministraziun e sche la dretgira considerescha che tala sa basia sin ina violaziun evidenta da la lescha u sin in abus dal liber appreziar, suspenda ella la tractativa principala e returna las actas a lʼadministraziun respectiva per laschar prender ina nova decisiun. Lʼartitgel 63 alinea 3 vala tenor il senn.
+
+#### VI. Revocaziun da la disposiziun penala u da la dumonda dʼin giudicament giudizial
+
+###### Art. 78
+
+<sup>1</sup> Cun il consentiment da la Procura publica da la Confederaziun po lʼadministraziun revocar la disposiziun penala u la disposiziun da confiscaziun, nun che la sentenzia dʼemprima instanza saja vegnida communitgada.[^60]
+
+<sup>2</sup> Fin a quest termin po er lʼinculpà revocar la dumonda dʼin giudicament giudizial.
+
+<sup>3</sup> En quests cas vegn suspendida la procedura giudiziala.
+
+<sup>4</sup> Ils custs da la procedura giudiziala surpiglia quella partida che ha dumandà la revocaziun.
+
+#### VII. Cuntegn da la sentenzia
+
+###### Art. 79
+
+<sup>1</sup>
+
+La sentenzia constatescha:
+
+- – lʼinculpà;
+- – il malfatg;
+- – las disposiziuns legalas che vegnan applitgadas;
+- – il chasti, la cunresponsabladad tenor lʼartitgel 12 alinea 3 e las mesiras spezialas;
+- – ils custs da la procedura giudiziala e da la procedura administrativa;
+- – il dretg dʼindemnisaziun (art. 99 e 101);
+- – la disposiziun davart objects sequestrads.
+
+<sup>2</sup> La sentenzia cun ils motivs da decisiun essenzials sto vegnir communitgada en scrit a las partidas; ella inditgescha ils termins per ils meds legals e las autoritads da recurs.
+
+#### VIII. Meds legals
+
+###### Art. 80[^61]
+
+<sup>1</sup> Cunter decisiuns da las dretgiras chantunalas pon ins prender ils meds legals dal CPP[^62].
+
+<sup>2</sup> Er la Procura publica da la Confederaziun e lʼadministraziun respectiva pon prender mintgina independentamain quests meds legals.
+
+### B. Procedura davant il Tribunal penal federal
+
+###### Art. 81
+
+Las disposiziuns davart la procedura giudiziala valan tenor il senn er per la procedura davant il Tribunal penal federal.
+
+### C. Prescripziuns cumplementaras
+
+###### Art. 82[^63]
+
+Uschenavant chʼils artitgels 73–81 na disponan betg autramain, valan per la procedura davant las dretgiras chantunalas e per la procedura davant il Tribunal penal federal las prescripziuns correspundentas dal CPP[^64].
+
+###### Art. 83[^65]
+
+## Quart chapitel: Revisiun
+
+### A. Decisiuns da lʼadministraziun
+
+#### I. Motivs da revisiun
+
+###### Art. 84
+
+<sup>1</sup>
+
+Ina procedura penala terminada da lʼadministraziun cun vigur legala tras in mandat penal, tras ina disposiziun penala u tras ina disposiziun da sistida po, sin proposta u dʼuffizi, puspè vegnir reprendida:
+
+- a. sche fatgs u mussaments considerabels nʼeran betg enconuschents a lʼadministraziun il mument da la procedura anteriura;
+- b. schʼigl è vegnì pronunzià posteriuramain ina sentenzia penala cunter in participant e sche questa sentenzia penala stat en ina cuntradicziun incumpatibla cun il mandat penal u cun la disposiziun penala;
+- c. sche la decisiun da lʼadministraziun è vegnida influenzada tras in act chastiabel.
+
+<sup>2</sup> La revisiun a favur da lʼinculpà è admissibla da tut temp. La surannaziun da la persecuziun penala chʼè resultada suenter che la decisiun contestada è entrada en vigur na cuntrafa betg ad ina nova sentenzia.
+
+<sup>3</sup> La revisiun a disfavur da lʼinculpà è mo admissibla sin basa da lʼalinea 1 literas *a* e *c* ed uscheditg che la persecuziun da la cuntravenziun nʼè betg surannada. La surannaziun cumenza a currer il mument da la cuntravenziun; la decisiun anteriura na la suspenda betg.
+
+<sup>4</sup> Per il mandat da confiscaziun e per la disposiziun da confiscaziun valan las prescripziuns dals artitgels 84–88 tenor il senn.
+
+#### II. Introducziun da la procedura
+
+##### 1. Sin dumonda
+
+###### Art. 85
+
+<sup>1</sup> La revisiun po vegnir dumandada da lʼinculpà e, schʼel è mort, da ses conjugal, da ses partenari registrà, da ses parents en lingia directa e da ses fragliuns.[^66]
+
+<sup>2</sup> La dumonda da revisiun sto vegnir inoltrada en scrit ed inditgond ils motivs ed ils mussaments, a quella administraziun che ha prendì la decisiun contestada.
+
+<sup>3</sup> La dumonda impedescha lʼexecuziun da la decisiun contestada mo, sche lʼadministraziun dispona quai; cunter cauziun po lʼadministraziun suspender lʼexecuziun u pronunziar autras disposiziuns preventivas.
+
+<sup>4</sup> Lʼadministraziun po cumplettar lʼinquisiziun ed ordinar ina tractativa a bucca.
+
+##### 2. Dʼuffizi
+
+###### Art. 86
+
+Sche lʼadministraziun introducescha dʼuffizi la revisiun, po ella puspè avrir lʼinquisiziun; ils pertutgads ston survegnir la chaschun da sʼexprimer davart il motiv da revisiun e davart la midada da la decisiun chʼè vegnida prendida en consideraziun.
+
+#### III. Decisiun
+
+##### 1. Aboliziun da la decisiun anteriura
+
+###### Art. 87
+
+<sup>1</sup> Schʼigl exista in motiv da revisiun, abolescha lʼadministraziun la decisiun anteriura e pronunzia ina disposiziun da sistida, ina disposiziun penala u ina disposiziun da confiscaziun; ella decida a medem temp davart la restituziun da multas, da custs e da valurs da facultad confiscadas. Resalvada resta la surdada per il giudicament giudizial (art. 21 al. 1 e 3).
+
+<sup>2</sup> La disposiziun sto vegnir motivada; dal rest vala lʼartitgel 64 pertutgant il cuntegn e la communicaziun dal mandat penal tenor il senn.
+
+<sup>3</sup> Cunter la disposiziun penala u cunter la disposiziun da confiscaziun po vegnir pretendì il giudicament giudizial tenor lʼartitgel 72.
+
+<sup>4</sup> Il derschader examinescha er, schʼigl exista in motiv da revisiun en il senn da lʼartitgel 84.
+
+##### 2. Refusaziun dal motiv da revisiun
+
+###### Art. 88
+
+<sup>1</sup> Schʼi nʼexista nagin motiv da revisiun, pronunzia lʼadministraziun ina decisiun correspundenta.
+
+<sup>2</sup> Schʼina dumonda da revisiun vegn refusada, pon ils custs da procedura vegnir adossads al petent.
+
+<sup>3</sup> La decisiun sto vegnir motivada e communitgada cun ina brev recumandada a las persunas chʼèn participadas a la procedura da revisiun.
+
+<sup>4</sup> Il petent po far recurs cunter ina decisiun negativa entaifer 30 dis dapi la communicaziun tar la Chombra da recurs dal Tribunal penal federal (art. 25 al. 1); las prescripziuns da procedura da lʼartitgel 28 alineas 2–5 valan tenor il senn.
+
+### B. Sentenzias da las dretgiras penalas
+
+###### Art. 89[^67]
+
+Per la revisiun da sentenzias cun vigur legala da dretgiras chantunalas u dal Tribunal penal federal valan ils artitgels 379–392 sco er ils artitgels 410–415 CPP[^68].
+
+## Tschintgavel chapitel: Execuziun
+
+### A. Cumpetenza
+
+###### Art. 90
+
+<sup>1</sup> Ils mandats e las disposiziuns da lʼadministraziun sco er las sentenzias da las dretgiras penalas che na cuntegnan betg chastis da detenziun u mesiras da detenziun, vegnan exequids da lʼadministraziun respectiva.
+
+<sup>2</sup> Ils chantuns exequeschan ils chastis da detenziun e las mesiras da detenziun. La Confederaziun ha la surveglianza suprema davart lʼexecuziun.
+
+### B. Execuziun da multas
+
+###### Art. 91
+
+<sup>1</sup> Per quant che la multa na po betg vegnir incassada, vegn ella – sin proposta da lʼadministraziun – transfurmada en arrest u en fermanza tenor lʼartitgel 10.
+
+<sup>2</sup> Il derschader che ha giuditgà la cuntravenziun u che fiss stà cumpetent da far il giudicament (art. 22 e 23 al. 2) è er cumpetent da far la transfurmaziun.
+
+### C. Restituziun dʼobjects sequestrads; utilisaziun
+
+###### Art. 92
+
+<sup>1</sup> Ils objects e las valurs da facultad sequestrads, che nʼèn betg confiscads, che na dastgan betg vegnir duvrads dal stadi e che nʼèn er betg engrevgiads cun in dretg da pegn legal, ston vegnir restituids a la persuna autorisada. Sche quella nʼè betg enconuschenta e sche la valur dals objects giustifitgescha quai, vegn fatga ina publicaziun uffiziala.
+
+<sup>2</sup> Sche nagina persuna autorisada na sʼannunzia entaifer 30 dis, po lʼadministraziun laschar ingiantar publicamain ils objects. Sche la persuna autorisada sʼannunzia suenter che lʼutilisaziun è realisada, survegn ella il retgav da lʼutilisaziun cun deducziun dals custs da lʼutilisaziun.
+
+<sup>3</sup> Il dretg dʼina restituziun dals objects u dʼin pajament dal retgav scroda 5 onns suenter la publicaziun uffiziala.
+
+<sup>4</sup> Schʼigl è contestà a tgi da plirs petents che lʼobject sto vegnir restituì u chʼil retgav sto vegnir pajà, po lʼadministraziun sa liberar tras deposit tar la dretgira.
+
+### D. Diever da las multas, da las valurs da facultad confiscadas e.u.v.
+
+###### Art. 93
+
+<sup>1</sup> Sche la legislaziun na dispona betg autramain, van las multas, ils objects, las valurs da facultad, ils regals ed autras donaziuns confiscads, ils pajaments en daners adossads sco mesira sco er il retgav dals objects confiscads u utilisads tenor lʼartitgel 92 a favur da la Confederaziun.
+
+<sup>2</sup> Sche lʼadministraziun respectiva refusa ina part pretendida tenor lʼartitgel 59 cifra 1 alinea 2 dal Cudesch penal[^69] vi dal retgav da lʼutilisaziun dʼin object confiscà u dʼina valur da facultad confiscada, decretescha ella ina disposiziun tenor la Lescha federala dals 20 da december 1968[^70] davart la procedura administrativa.[^71]
+
+## Sisavel chapitel: Custs, indemnisaziun e regress
+
+### A. Custs
+
+#### I. En la procedura davant lʼadministraziun
+
+##### 1. Geners
+
+###### Art. 94
+
+<sup>1</sup> Ils custs da la procedura davant lʼadministraziun consistan da las expensas en daner blut, inclusiv ils custs da lʼarrest dʼinquisiziun e da la defensiun uffiziala, dʼina taxa da sentenzia e da las taxas da scriver.
+
+<sup>2</sup> Lʼautezza da la taxa da sentenzia e da la taxa da scriver vegn fixada tenor ina tariffa decretada dal Cussegl federal.
+
+##### 2. Adossament
+
+###### Art. 95
+
+<sup>1</sup> En la decisiun da lʼadministraziun vegnan ils custs per regla adossads al sentenzià; per motivs da la duaivladad po el vegnir liberà per part u dal tuttafatg da tals.
+
+<sup>2</sup> Sche la procedura vegn sistida, pon ils custs vegnir adossads per part u dal tuttafatg a lʼinculpà, schʼel ha chaschunà lʼinquisiziun per atgna culpa u schʼel ha difficultà u prolungà aposta ed essenzialmain la procedura.
+
+<sup>3</sup> Plirs inculpads stattan buns solidaricamain per ils custs, schʼil mandat penal u la disposiziun penala na disponan betg autramain.
+
+##### 3. Recurs cunter la decisiun davart ils custs
+
+###### Art. 96
+
+<sup>1</sup> Sche la procedura è vegnida sistida u schʼel na pretenda betg in giudicament giudizial, po lʼinculpà, al qual èn vegnids adossads ils custs far recurs cunter la decisiun davart ils custs entaifer 30 dis dapi la communicaziun da la decisiun tar la Chombra da recurs dal Tribunal penal federal (art. 25 al. 1); las prescripziuns da procedura da lʼartitgel 28 alineas 2–5 valan tenor il senn.
+
+<sup>2</sup> Schʼi na vegn inoltrà nagin recurs entaifer il termin legal u schʼil recurs vegn refusà, ha la decisiun davart ils custs il medem status sco ina sentenzia giudiziala.
+
+#### II. En la procedura giudiziala
+
+###### Art. 97
+
+<sup>1</sup> Ils custs da la procedura giudiziala e lur adossament vegnan fixads, cun resalva da lʼartitgel 78 alinea 4, tenor ils artitgels 417–428 CPP[^72].[^73]
+
+<sup>2</sup> Ils custs da la procedura davant lʼadministraziun pon vegnir adossads en la sentenzia da medema maniera sco ils custs da la procedura giudiziala.
+
+#### III. Rembursament dals custs al chantun
+
+###### Art. 98
+
+<sup>1</sup> Il chantun po pretender da la Confederaziun la restituziun dals custs da process e dʼexecuziun, per ils quals lʼinculpà nʼè betg vegnì sentenzià u chʼil sentenzià nʼè betg abel da pajar. Exceptads èn salarisaziuns e diarias da funcziunaris sco er taxas e buls.
+
+<sup>1bis</sup> Schʼi èn resultads custs extraordinaris pervia da la delegaziun da proceduras tenor lʼartitgel 20 alinea 3, po la Confederaziun, sin dumonda, als rembursar per part u dal tuttafatg als chantuns.[^74]
+
+<sup>2</sup> Differenzas tranter la Confederaziun ed in chantun pertutgant il rembursament dals custs vegnan decididas da la Chombra da recurs dal Tribunal penal federal (art. 25 al. 1).
+
+### B. Indemnisaziun
+
+#### I. En la procedura davant lʼadministraziun
+
+##### 1. Dretg
+
+###### Art. 99
+
+<sup>1</sup> A lʼinculpà, dal qual la procedura è vegnida sistida u il qual vegn chastià mo pervia da violaziun da lʼurden, sto vegnir pajà sin dumonda ina indemnisaziun per lʼarrest dʼinquisiziun e per auters dischavantatgs chʼel ha subì; lʼindemnisaziun po però vegnir refusada per part u dal tuttafatg, schʼel ha chaschunà lʼinquisiziun per atgna culpa u schʼel ha difficultà u prolungà aposta la procedura.
+
+<sup>2</sup> Il possessur dʼin object sequestrà u dʼina abitaziun perquirida che nʼè betg vegnì integrà sco inculpà en la procedura ha il dretg dʼina indemnisaziun, schʼel ha subì in dischavantatg senza sia atgna culpa.
+
+<sup>3</sup> Lʼindemnisaziun va a donn e cust da la Confederaziun.
+
+##### 2. Far valair il dretg
+
+###### Art. 100
+
+<sup>1</sup> Il dretg dʼindemnisaziun da lʼinculpà scroda, schʼel na vegn betg fatg valair entaifer 1 onn suenter la communicaziun da la sistida u suenter lʼentrada en vigur da la decisiun.
+
+<sup>2</sup> Il dretg dʼindemnisaziun tenor lʼartitgel 99 alinea 2 scroda, schʼel na vegn betg fatg valair entaifer in onn dapi la persecuziun u, en cas dʼina sequestraziun, dapi la restituziun da lʼobject sequestrà u dapi il pajament dal retgav da lʼutilisaziun.
+
+<sup>3</sup> La dumonda dʼindemnisaziun sto vegnir inoltrada en scrit a lʼadministraziun respectiva e sto cuntegnair ina tscherta proposta sco er la motivaziun da quella.
+
+<sup>4</sup> Davart la dumonda pronunzia lʼadministraziun ina decisiun il pli tard entaifer 3 mais. Cunter la decisiun poi vegnir fatg recurs entaifer 30 dis dapi la communicaziun tar la Chombra da recurs dal Tribunal penal federal (art. 25 al. 1); las prescripziuns da procedura da lʼartitgel 28 alineas 2–5 valan tenor il senn.
+
+#### II. En la procedura giudiziala
+
+###### Art. 101
+
+<sup>1</sup> En la procedura giudiziala vala lʼartitgel 99 tenor il senn. La dretgira decida er davart lʼindemnisaziun per dischavantatgs subids en proceduras davant lʼadministraziun.
+
+<sup>2</sup> Avant che la dretgira fixescha ina indemnisaziun, sto ella dar la chaschun a lʼadministraziun respectiva da sʼexprimer davart il dretg e davart lʼautezza da quella sco er da far propostas.
+
+#### III. Dretg da prender regress
+
+###### Art. 102
+
+<sup>1</sup> Tgi che ha chaschunà la procedura malignamain, po vegnir obligà da restituir per part u dal tuttafatg a la Confederaziun las indemnisaziuns che ston vegnir pajadas sin fundament dals artitgels 99 u 101.
+
+<sup>2</sup> Lʼadministraziun respectiva decida davart il dretg da prender regress.
+
+<sup>3</sup> Cunter la decisiun poi vegnir fatg recurs entaifer 30 dis dapi la communicaziun tar la Chombra da recurs dal Tribunal penal federal (art. 25 al. 1); las prescripziuns da procedura da lʼartitgel 28 alineas 2–5 valan tenor il senn. Schʼi na vegn betg fatg recurs entaifer il termin legal, ha la decisiun il medem status sco ina sentenzia cun vigur legala.
+
+<sup>4</sup> Il dretg da prender regress scroda, schʼel na vegn betg fatg valair entaifer 3 mais dapi lʼentrada en vigur da la decisiun u da la sentenzia davart il dretg dʼindemnisaziun.
+
+## Settavel chapitel: Procedura contumaziala
+
+###### Art. 103
+
+<sup>1</sup> Sche lʼinculpà ha in domicil nunenconuschent senza avair in domicil da consegna en Svizra, pon lʼadministraziun e las dretgiras realisar la procedura en sia absenza. Lʼartitgel 34 alinea 2 è applitgabel.
+
+<sup>2</sup> Sche lʼinculpà sa preschenta u vegn tschiffà, po el entaifer 30 dis dapi chʼel ha survegnì enconuschientscha dal mandat penal, da la disposiziun penala u da la sentenzia pretender in nov giudicament da quella autoritad che ha pronunzià lʼultima sentenzia.
+
+<sup>3</sup> Sche la dumonda vegn fatga a temp, sto vegnir realisada la procedura ordinaria.
+
+<sup>4</sup> Ils alineas 1–3 valan tenor il senn en cas da confiscaziun e da transfurmaziun da la multa en in chasti da detenziun.
+
+# Quart titel: Disposiziuns finalas
+
+## A. Midada da decrets federals
+
+###### Art. 104
+
+<sup>1</sup> Las midadas dal dretg federal vertent sa chattan en lʼagiunta chʼè part da questa lescha.
+
+<sup>2</sup> Il Cussegl federal vegn autorisà dʼadattar a questa lescha lʼOrdinaziun executiva dals 27 da november 1934[^75] tar il conclus dal Cussegl federal dals 4 dʼavust 1934 concernent ina taglia federala sin las bavrondas.
+
+## B. Novas cumpetenzas
+
+###### Art. 105
+
+Là, nua chʼil dretg vertent attribuescha la cumpetenza da decretar disposiziuns penalas al Cussegl federal, vegn questa cumpetenza attribuida als departaments; il Cussegl federal la po delegar als servetschs chʼèn directamain suttamess als departaments.
+
+## C. Disposiziuns transitoricas
+
+###### Art. 106
+
+<sup>1</sup> Las proceduras penalas, en las qualas la disposiziun penala da lʼadministraziun tenor lʼartitgel 293 u 324 da la Lescha federala dals 15 da zercladur 1934[^76] davart lʼorganisaziun giudiziala è vegnida decretada avant lʼentrada en vigur da las novas prescripziuns, cuntinueschan tenor il dretg vertent.
+
+<sup>2</sup> La chastiabladad e la cunresponsabladad da la persuna represchentada, da lʼincumbensader u dal patrun dal manaschi pervia da cuntravenziuns chʼèn vegnidas commessas avant lʼentrada en vigur da questa lescha, sa drizzan exclusivamain tenor il dretg vegl.
+
+## D. Realisaziun. Entrada en vigur
+
+###### Art. 107
+
+<sup>1</sup> Il Cussegl federal decretescha las disposiziuns executivas necessarias.
+
+<sup>2</sup> El fixescha lʼentrada en vigur da questa lescha.
+
+Data da lʼentrada en vigur: 1. da schaner 1975[^77]
 
 Agiunta
 
-Midada da decrets federals
-...78
+# Midada da decrets federals
 
-78
+...[^78]
 
-38
-
-Las midadas pon vegnir consultadas en la AS 1974 1857.
+[^1]: [BS 1 3]. A las disposiziuns numnadas correspundan ussa ils art. 123, 188 e 190 (suenter lʼentrada en vigur dal COF dals 8 dʼoct. 1999 davart la refurma da la giustia; BBl 1999 8633 – ils art. 123, 188 e 189) da la Cst. dals 18 dʼavr. 1999 (SR 101).
+[^2]: Versiun tenor la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. dʼoct. 2000 (AS 2000 2141; BBl 1998 1529).
+[^3]: BBl 1971 I 993
+[^4]: SR 311.0
+[^5]: Versiun tenor lʼart. 44 cifra 2 dal Dretg penal per giuvenils dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2007 (AS 2006 3545; BBl 1999 1979).
+[^6]: SR 311.0. Ussa: da lʼart. 49.
+[^7]: SR 311.0. Ussa: da lʼart. 42.
+[^8]: Dapi il 1. da schan. 2007 ston ils chastis smanatschads ed ils termins da surannaziun vegnir interpretads resp. quintads applitgond lʼart. 333 al. 2–6 dal Cudesch penal (SR 311.0) en la versiun da la LF dals 13 da dec. 2002 (AS 2006 3459; BBl 1999 1797).
+[^9]: Versiun tenor la cifra III da la LF dals 17 da zer. 1994, en vigur dapi il 1. da schan. 1995 (AS 1994 2290; BBl 1991 II 969).
+[^10]: Integrà tras la cifra I 2 da la LF dals 3 dʼoct. 2008 davart la realisaziun da las recumandaziuns revedidas dal «Groupe dʼaction financière» (AS 2009 361; BBl 2007 6269). Versiun tenor la cifra I 5 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe dʼaction financière», revedidas lʼonn 2012, en vigur dapi il 1. da schan. 2016 (AS 2015 1389; BBl 2014 605).
+[^11]: Versiun tenor la cifra I 2 da la LF dals 3 dʼoct. 2008 davart la realisaziun da las recumandaziuns revedidas dal «Groupe dʼaction financière», en vigur dapi il 1. da favr. 2009 (AS 2009 361; BBl 2007 6269).
+[^12]: Integrà tras la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. dʼoct. 2000 (AS 2000 2141; BBl 1998 1529).
+[^13]: SR 311.0
+[^14]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^15]: SR 312.0
+[^16]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^17]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^18]: Expressiun tenor la cifra 10 da lʼagiunta da la LF dals 4 dʼoct. 2002 davart il Tribunal penal federal, en vigur dapi il 1. dʼavr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^19]: Versiun tenor lʼart. 44 cifra 2 dal Dretg penal per giuvenils dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2007 (AS 2006 3545; BBl 1999 1979).
+[^20]: SR 312.1
+[^21]: Versiun tenor la cifra 2 da lʼagiunta da la Procedura penala per giuvenils dals 20 da mars 2009, en vigur dapi il 1. da schan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^22]: Versiun tenor la cifra 15 da lʼagiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^23]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^24]: Expressiun tenor la cifra 10 da lʼagiunta da la LF dals 4 dʼoct. 2002 davart il Tribunal penal federal, en vigur dapi il 1. dʼavr. 2004 (AS 2003 2133 2131; BBl 2001 4202). Questa midada è resguardada en lʼentir decret.
+[^25]: Expressiun tenor la cifra 10 da lʼagiunta da la LF dals 4 dʼoct. 2002 davart il Tribunal penal federal, en vigur dapi il 1. dʼavr. 2004 (AS 2003 2133 2131; BBl 2001 4202). Questa midada è resguardada en lʼentir decret.
+[^26]: SR 173.71
+[^27]: Versiun tenor la cifra II 9 da lʼagiunta da la LF dals 19 da mars 2010 davart lʼorganisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^28]: Versiun tenor la cifra 21 da lʼagiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^29]: Integrà tras la cifra 21 da lʼagiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^30]: SR 312.0
+[^31]: Versiun da la segunda frasa tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^32]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^33]: SR 172.021
+[^34]: SR 312.0
+[^35]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^36]: SR 172.021
+[^37]: SR 312.0
+[^38]: SR 273
+[^39]: SR 311.0
+[^40]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^41]: Versiun tenor la cifra 10 da lʼagiunta da la LF dals 4 dʼoct. 2002 davart il Tribunal penal federal, en vigur dapi il 1. dʼavr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^42]: SR 312.0
+[^43]: SR 273
+[^44]: Versiun da la segunda frasa tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^45]: SR 935.61
+[^46]: Integrà tras la cifra I 7 da la LF dals 28 da sett. 2012 davart lʼadattaziun da disposiziuns da procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da matg 2013 (AS 2013 847; BBl 2011 8181).
+[^47]: Versiun tenor la cifra I da l’O dals 21 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4587).
+[^48]: SR 312.0
+[^49]: Integrà tras la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^50]: SR 312.0
+[^51]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^52]: Designaziun tenor il COCF betg publitgà dals 19 da dec. 1997.
+[^53]: Versiun tenor la cifra 3 da lʼagiunta da la Lescha da duana dals 18 da mars 2005, en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
+[^54]: SR 311.0
+[^55]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^56]: SR 312.0
+[^57]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^58]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^59]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^60]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^61]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^62]: SR 312.0
+[^63]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^64]: SR 312.0
+[^65]: Abolì tras la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^66]: Versiun tenor la cifra 21 da lʼagiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^67]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^68]: SR 312.0
+[^69]: SR 311.0. Ussa: tenor lʼart. 70 al. 1.
+[^70]: SR 172.021
+[^71]: Versiun tenor la cifra 10 da lʼagiunta da la LF dals 4 dʼoct. 2002 davart il Tribunal penal federal, en vigur dapi il 1. dʼavr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^72]: SR 312.0
+[^73]: Versiun tenor la cifra II 11 da lʼagiunta 1 dal Cudesch da procedura penala dals 5 dʼoct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^74]: Integrà tras la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. dʼoct. 2000 (AS 2000 2141; BBl 1998 1529).
+[^75]: [BS 6 283; AS 1974 1955, 2007 1469 agiunta 4 cifra 27. AS 2007 2909 art. 23 cifra 1]. Guardar ussa: O dals 15 da zer. 2007 davart la taglia sin la biera (SR 641.411.1).
+[^76]: [BS 3 303; AS 1971 777 cifra III 4, 1974 1857 agiunta cifra 2, 1978 688 art. 88 cifra 4, 1979 1170, 1992 288 agiunta cifra 15 2465 agiunta cifra 2, 1993 1993, 1997 2465 agiunta cifra 7, 2000 505 cifra I 3 2719 cifra II 3 2725 cifra II, 2001 118 cifra I 3 3071 cifra II 1 3096 agiunta cifra 2 3308, 2003 2133 agiunta cifra 9, 2004 1633 cifra I 4, 2005 5685 agiunta cifra 19, 2006 1205 agiunta cifra 10, 2007 6087, 2008 1607 agiunta cifra 1 4989 agiunta 1 cifra 6 5463 agiunta cifra 3, 2009 6605 agiunta cifra II 3. AS 2010 1881 agiunta 1 cifra I 1]
+[^77]: COCF dals 25 da nov. 1974.
+[^78]: Las midadas pon vegnir consultadas en la AS 1974 1857.
