@@ -4,8 +4,8 @@ sr: "220"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 lang: "en"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20191101/en/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20191101-en-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20200101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
