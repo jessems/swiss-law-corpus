@@ -5,127 +5,78 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/122"
 title: "Ordinanza del 2 febbraio 2000 sull'utilizzazione delle forze idriche (OUFI)"
 short: "OUFI"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-122-20061001-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2000-122-20200101-it-xml-5.xml"
+format: "akn"
 ---
 
-Ordinanza
-sull’utilizzazione delle forze idriche
-
 721.801
+
+Ordinanza <br>sull’utilizzazione delle forze idriche
 
 (OUFI)
-del 2 febbraio 2000 (Stato 12 settembre 2006)
+
+del 2 febbraio 2000 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 72 della legge federale del 22 dicembre 19161 sull’utilizzazione delle
-forze idriche (LUFI),
+
+visto l’articolo 72 della legge federale del 22 dicembre 1916[^1] sull’utilizzazione delle forze idriche (LUFI),
+
 ordina:
-Art. 1
 
-Competenze
+###### Art. 1[^2] Competenze
 
-1 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
+<sup>1</sup>
 
-cazioni (Dipartimento):
-a.
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC):
 
-nomina i membri della Commissione federale dell’economia delle acque e
-delle delegazioni svizzere nelle commissioni internazionali incaricate delle
-centrali idroelettriche di frontiera, nonché i commissari federali per le centrali idroelettriche di frontiera;
+- a. rilascia, modifica, rinnova e proroga concessioni nell’ambito di competenza della Confederazione e rilascia le relative concessioni complementari;
+- b. emana misure provvisionali per quanto sia competente nel merito;
+- c. nomina i membri della Commissione federale dell’economia delle acque e delle delegazioni svizzere nelle commissioni internazionali incaricate delle centrali idroelettriche di frontiera, nonché i commissari federali per le centrali idroelettriche di frontiera.
 
-b.
+<sup>2</sup>
 
-nei rapporti internazionali, provvede affinché ogni modifica dell’aliquota
-massima del canone annuo sia oggetto di un accordo internazionale (art. 49
-cpv. 1 LUFI).
+L’Ufficio federale dell’energia (UFE) è competente in particolare per i seguenti compiti:
 
-2 L’Ufficio federale dell’energia (Ufficio):2
+- a. esercitare l’alta vigilanza sull’utilizzazione delle forze idriche (art. 1 cpv. 1 LUFI);
+- b. coordinarsi con le autorità estere, in particolare per la conclusione di trattati internazionali nell’ambito di applicazione della legge sulle forze idriche, condurre negoziati con queste autorità e procedere ai lavori necessari a tal fine;
+- c. dirigere tutte le procedure in materia di diritti d’acqua, comprese le procedure di risanamento secondo l’articolo 7 capoverso 1 lettera e LUFI, emanare le necessarie decisioni incidentali e svolgere compiti che precedono e seguono le procedure;
+- d. porre in vigore le concessioni rilasciate dal DATEC;
+- e. autorizzare l’inizio anticipato dei lavori; sono fatte salve le disposizioni del diritto in materia di sussidi;
+- f. decidere in merito alle domande di proroga dei termini relative all’attuazione di prescrizioni contenute nella concessione e nelle autorizzazioni rilasciate con la concessione;
+- g. effettuare il collaudo degli impianti e delle misure ambientali;
+- h. sorvegliare l’attuazione delle concessioni e delle autorizzazioni nonché il rispetto degli atti normativi e dei trattati internazionali rilevanti; fare eseguire le prescrizioni contenute nella concessione e nelle autorizzazioni;
+- i. emanare le decisioni necessarie all’esecuzione della concessione e delle autorizzazioni rilasciate con la concessione;
+- j. riscuotere le tasse secondo l’articolo 49 capoverso 1 secondo periodo LUFI per il finanziamento dei contributi di compensazione e versarle;
+- k. autorizzare modifiche minori concernenti gli impianti esistenti e le misure edilizie e ambientali autorizzate dal DATEC;
+- l. autorizzare l’impiego a titolo sperimentale di apparecchi alternativi per l’utilizzazione delle forze idriche.
 
-a.
+###### Art. 2 Termine per la trattazione delle procedure di concessione della Confederazione
 
-esercita l’alta vigilanza sull’utilizzazione delle forze idriche (art. 1 cpv. 1
-LUFI);
+<sup>1</sup> L’UFE[^3] verifica entro un mese se i documenti allegati alla domanda sono completi e, se necessario, li fa completare.
 
-b.
+<sup>2</sup> Se i documenti allegati alla domanda sono completi, l’UFE li espone pubblicamente per consultazione entro un mese. Le opposizioni devono essere trattate, nell’ambito di negoziati, entro sei mesi dalla scadenza del termine di opposizione.
 
-...3
+<sup>3</sup> Il DATEC[^4] decide entro quattro mesi dalla conclusione della procedura d’istruzione sul progetto di utilizzazione delle forze idriche.
 
-c.
+<sup>4</sup> Questi termini possono essere prorogati dall’UFE per ragioni di coordinamento con la procedura di uno Stato vicino interessato o per altre ragioni importanti.
 
-dirige la procedura relativa alle concessioni federali (art. 62a–62k LUFI);
+###### Art. 3 Agevolazioni per centrali idroelettriche più piccole
 
-d.
+<sup>1</sup> I Cantoni possono stabilire che i piani di costruzione di centrali idroelettriche con una potenza inferiore a 300 kW non devono essere pubblicati (art. 21 cpv. 2 LUFI), se i piani esposti pubblicamente per consultazione nell’ambito della procedura di concessione sono eseguiti senza subire modifiche.
 
-fa eseguire le prescrizioni e gli oneri contenuti nelle concessioni federali e
-sorveglia l’esercizio dei diritti conferiti.
+<sup>2</sup> I Cantoni possono dichiarare applicabile il diritto cantonale sull’espropriazione in caso di costruzione di centrali idroelettriche di una potenza inferiore a 300 kW; sono fatti salvi gli articoli 10 e 18 della legge federale del 20 giugno 1930[^5] sull’espropriazione.[^6]
 
-Art. 2
+###### Art. 4 Disposizioni finali
 
-Termine per la trattazione delle procedure di concessione
-della Confederazione
+<sup>1</sup> Il regolamento del 26 dicembre 1917[^7] concernente l’applicazione limitata della legge federale sull’utilizzazione delle forze idriche ai piccoli impianti è abrogato.
 
-1 L’Ufficio verifica entro un mese se i documenti allegati alla domanda sono com-
+<sup>2</sup> La presente ordinanza entra in vigore il 1° marzo 2000.
 
-pleti e, se necessario, li fa completare.
-RU 2000 732
-1
-RS 721.80
-2
-Nuovo testo giusta il n. II dell’O del 23 ago. 2006 sulla modifica di ordinanze in
-relazione con lo scioglimento dell’Ufficio federale delle acque e della geologia,
-in vigore dal 1° ott. 2006 (RU 2006 3585).
-3
-Abrogata dal n. II dell’O del 23 ago. 2006 sulla modifica di ordinanze in
-relazione con lo scioglimento dell’Ufficio federale delle acque e della geologia,
-con effetto dal 1° ott. 2006 (RU 2006 3585).
-
-1
-
-721.801
-
-Lavori pubblici
-
-2 Se i documenti allegati alla domanda sono completi, l’Ufficio li espone pubblica-
-
-mente per consultazione entro un mese. Le opposizioni devono essere trattate,
-nell’ambito di negoziati, entro sei mesi dalla scadenza del termine di opposizione.
-3 Il
-
-Dipartimento decide entro quattro mesi dalla conclusione della procedura
-d’istruzione sul progetto di utilizzazione delle forze idriche.
-
-4 Questi termini possono essere prorogati dall’Ufficio per ragioni di coordinamento
-
-con la procedura di uno Stato vicino interessato o per altre ragioni importanti.
-Art. 3
-
-Agevolazioni per centrali idroelettriche più piccole
-
-1 I Cantoni possono stabilire che i piani di costruzione di centrali idroelettriche con
-
-una potenza inferiore a 300 kW non devono essere pubblicati (art. 21 cpv. 2 LUFI),
-se i piani esposti pubblicamente per consultazione nell’ambito della procedura di
-concessione sono eseguiti senza subire modifiche.
-2 I Cantoni possono dichiarare applicabile il diritto cantonale sull’espropriazione in
-
-caso di costruzione di centrali idroelettriche di una potenza inferiore a 300 kW; sono
-fatti salvi gli articoli 10, 18 e 46 della legge federale del 20 giugno 19304
-sull’espropriazione.
-Art. 4
-
-Disposizioni finali
-
-1 Il regolamento del 26 dicembre 19175 concernente l’applicazione limitata della
-
-legge federale sull’utilizzazione delle forze idriche ai piccoli impianti è abrogato.
-2 La presente ordinanza entra in vigore il 1° marzo 2000.
-
-4
-5
-
-2
-
-RS 711
-[CS 4 758; RU 1996 2243 n. I 62]
+[^1]: RS 721.80
+[^2]: Nuovo testo giusta il n. I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103).
+[^3]: Nuova espr. giusta il n. I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103). Di detta mod. é tenuto conto in tutto il presente testo.
+[^4]: Nuova espr. giusta il n. I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103). Di detta mod. é tenuto conto in tutto il presente testo.
+[^5]: RS 711
+[^6]: Nuovo testo giusta il n. I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103).
+[^7]: [CS 4 758; RU 1996 2243 n. I 62]
