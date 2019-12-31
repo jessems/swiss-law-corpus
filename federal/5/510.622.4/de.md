@@ -5,625 +5,330 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/553"
 title: "Verordnung vom 2. September 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV)"
 short: "ÖREBKV"
 lang: "de"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/553/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-553-20091001-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/553/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2009-553-20200101-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über den Kataster der öffentlich-rechtlichen
-Eigentumsbeschränkungen
-
 510.622.4
+
+Verordnung<br>über den Kataster der öffentlich-rechtlichen<br>Eigentumsbeschränkungen
 
 (ÖREBKV)
-vom 2. September 2009 (Stand am 1. Oktober 2009)
+
+vom 2. September 2009 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 949 Absatz 1 des Zivilgesetzbuchs1
-und die Artikel 5 Absatz 2, 6 Absatz 1, 12 Absatz 2, 13 Absatz 2, 16 Absätze 2 und
-5 und 46 Absatz 2 des Geoinformationsgesetzes vom 5. Oktober 20072 (GeoIG),
+
+gestützt auf Artikel 949 Absatz 1 des Zivilgesetzbuchs[^1]<br>und die Artikel 5 Absatz 2, 6 Absatz 1, 12 Absatz 2, 13 Absatz 2, 16 Absätze 2 und<br>5 und 46 Absatz 2 des Geoinformationsgesetzes vom 5. Oktober 2007[^2] (GeoIG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese
+<sup>1</sup> Diese Verordnung regelt den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (Kataster) nach Artikel 16 GeoIG.
 
-Verordnung regelt den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (Kataster) nach Artikel 16 GeoIG.
+<sup>2</sup> Soweit diese Verordnung keine besonderen Vorschriften enthält, gilt die Geoinformationsverordnung vom 21. Mai 2008[^3] (GeoIV).
 
-2 Soweit diese Verordnung keine besonderen Vorschriften enthält, gilt die Geo-
+###### Art. 2[^4] Hauptfunktion, Zusatzinformationen und Zusatzfunktionen
 
-informationsverordnung vom 21. Mai 20083 (GeoIV).
-Art. 2
+<sup>1</sup> Der Kataster enthält zuverlässige Informationen über die von Bund und Kantonen bezeichneten rechtskräftigen öffentlich-rechtlichen Eigentumsbeschränkungen und macht diese Informationen zugänglich (Art. 3).
 
-Zweck des Katasters
+<sup>2</sup> Er kann Zusatzinformationen enthalten (Art. 8*b*).
 
-Der Kataster soll zuverlässige Informationen über die von Bund und Kanton
-bezeichneten öffentlich-rechtlichen Eigentumsbeschränkungen enthalten und diese
-Informationen zugänglich machen.
+<sup>3</sup> Er kann von den Kantonen als amtliches Publikationsorgan im Bereich der öffentlich-rechtlichen Eigentumsbeschränkungen verwendet werden.
 
-2. Abschnitt: Inhalt und Informationstiefe des Katasters
-Art. 3
+# 2. Abschnitt: Inhalt, Massgeblichkeit und Informationstiefe[^5]
 
-Inhalt
+###### Art. 3 Inhalt
 
 Inhalt des Katasters sind:
-a.
 
-die in Anhang 1 GeoIV4 als Gegenstand des Katasters bezeichneten Geobasisdaten;
+- a. die in Anhang 1 GeoIV[^6] als Gegenstand des Katasters bezeichneten Geobasisdaten;
+- b. die vom Kanton in Anwendung von Artikel 16 Absatz 3 GeoIG bezeichneten eigentümerverbindlichen Geobasisdaten;
+- c. die Rechtsvorschriften, die zusammen mit den Geobasisdaten als Einheit die Eigentumsbeschränkung unmittelbar umschreiben und für die das gleiche Verfahren massgebend ist;
+- d. die Hinweise auf die gesetzlichen Grundlagen der Eigentumsbeschränkungen;
+- e.[^7] …
 
-b.
+###### Art. 3a[^8] Massgeblichkeit
 
-die vom Kanton in Anwendung von Artikel 16 Absatz 3 GeoIG bezeichneten eigentümerverbindlichen Geobasisdaten;
+Widersprechen sich der Inhalt des Katasters und die rechtskräftigen Beschlüsse über die öffentlich-rechtliche Eigentumsbeschränkung, so gehen die Letzteren vor.
 
-AS 2009 4723
-1
-SR 210
-2
-SR 510.62
-3
-SR 510.620
-4
-SR 510.620
+###### Art. 4 Informationstiefe
 
-1
+<sup>1</sup> Das Bundesamt für Landestopografie legt ein fachbereichsübergreifendes Rahmenmodell für die Katasterdaten fest, welches insbesondere die minimale Struktur für die Datenmodelle enthält.
 
-510.622.4
+<sup>2</sup> Die jeweils zuständige Fachstelle des Bundes legt im Datenmodell nach Artikel 9 GeoIV[^9] und im zugehörigen Darstellungsmodell nach Artikel 11 GeoIV fest, welche Geobasisdaten im Lagebezug der amtlichen Vermessung bereitgestellt und dargestellt werden.
 
-Organisation und Verwaltung
+<sup>3</sup> Sie erlässt Mindestvorschriften für die Abbildung der Rechtsvorschriften und der Hinweise auf die gesetzlichen Grundlagen.
 
-c.
+# 3. Abschnitt: Aufnahme in den Kataster
 
-die Rechtsvorschriften, die zusammen mit den Geobasisdaten als Einheit die
-Eigentumsbeschränkung unmittelbar umschreiben und für die das gleiche
-Verfahren massgebend ist;
+###### Art. 5 Bereitstellung der Daten
 
-d.
+<sup>1</sup> Die Stelle nach Artikel 8 Absatz 1 GeoIG stellt der für den Kataster verantwortlichen Stelle nach Artikel 17 Absatz 2 die erhobenen und nachgeführten Daten nach Artikel 3 in elektronischer Form zur Verfügung.
 
-die Hinweise auf die gesetzlichen Grundlagen der Eigentumsbeschränkungen;
+<sup>2</sup>
 
-e.
+Sie bestätigt der für den Kataster verantwortlichen Stelle, dass die Daten die folgenden Anforderungen erfüllen:
 
-weitere Informationen und Hinweise, die dem Verständnis der öffentlichrechtlichen Eigentumsbeschränkungen dienen, soweit sie im Datenmodell
-nach Artikel 9 GeoIV vorgesehen sind.
+- a. Sie bilden Eigentumsbeschränkungen ab, die vom zuständigen Organ in dem von der Fachgesetzgebung vorgeschriebenen Verfahren beschlossen und genehmigt worden sind.
+- b. Sie sind in Kraft.
+- c. Sie wurden unter der Verantwortung des zuständigen Organs auf die Übereinstimmung mit dem Beschluss überprüft.
 
-Art. 4
+<sup>3</sup> Die Geobasisdaten des Bundesrechts müssen den Vorgaben nach Artikel 4 Absatz 2 entsprechen, jene der zusätzlich vom Kanton bezeichneten Geobasisdaten den allgemeinen minimalen qualitativen und technischen Anforderungen für Geobasisdaten des Bundesrechts.
 
-Informationstiefe
+###### Art. 6 Prüfung durch die für den Kataster verantwortliche Stelle
 
-1 Das Bundesamt für Landestopografie legt ein fachbereichsübergreifendes Rah-
+Die für den Kataster verantwortliche Stelle überprüft, ob die Bestätigung nach Artikel 5 Absatz 2 vorliegt und ob die überlieferten Daten den Anforderungen nach Artikel 5 Absatz 3 entsprechen.
 
-menmodell für die Katasterdaten fest, welches insbesondere die minimale Struktur
-für die Datenmodelle enthält.
-2 Die jeweils zuständige Fachstelle des Bundes legt im Datenmodell nach Artikel 9
-GeoIV5 und im zugehörigen Darstellungsmodell nach Artikel 11 GeoIV fest, welche
-Geobasisdaten im Lagebezug der amtlichen Vermessung bereitgestellt und dargestellt werden.
-3 Sie erlässt Mindestvorschriften für die Abbildung der Rechtsvorschriften und der
+###### Art. 7 Aufnahme und Änderung der Daten
 
-Hinweise auf die gesetzlichen Grundlagen.
+<sup>1</sup> Die Daten werden nach Eintritt der Rechtskraft in den Kataster aufgenommen. Vorbehalten bleibt ihre Publikation nach Artikel 2 Absatz 3 vor Eintritt der Rechtskraft.[^10]
 
-3. Abschnitt: Aufnahme in den Kataster
-Art. 5
+<sup>2</sup> Der Zeitpunkt der Aufnahme oder der letzten Änderung der Daten muss jederzeit ersichtlich sein.
 
-Bereitstellung der Daten
-
-1 Die Stelle nach Artikel 8 Absatz 1 GeoIG stellt der für den Kataster verantwort-
-
-lichen Stelle nach Artikel 17 Absatz 2 die erhobenen und nachgeführten Daten nach
-Artikel 3 in elektronischer Form zur Verfügung.
-2 Sie bestätigt der für den Kataster verantwortlichen Stelle, dass die Daten die fol-
-
-genden Anforderungen erfüllen:
-a.
-
-Sie bilden Eigentumsbeschränkungen ab, die vom zuständigen Organ in dem
-von der Fachgesetzgebung vorgeschriebenen Verfahren beschlossen und
-genehmigt worden sind.
-
-b.
-
-Sie sind in Kraft.
-
-c.
-
-Sie wurden unter der Verantwortung des zuständigen Organs auf die Übereinstimmung mit dem Beschluss überprüft.
-
-3 Die
-
-Geobasisdaten des Bundesrechts müssen den Vorgaben nach Artikel 4
-Absatz 2 entsprechen, jene der zusätzlich vom Kanton bezeichneten Geobasisdaten
-den allgemeinen minimalen qualitativen und technischen Anforderungen für Geobasisdaten des Bundesrechts.
-
-5
-
-2
-
-SR 510.620
-
-Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
-
-Art. 6
-
-510.622.4
-
-Prüfung durch die für den Kataster verantwortliche Stelle
-
-Die für den Kataster verantwortliche Stelle überprüft, ob die Bestätigung nach
-Artikel 5 Absatz 2 vorliegt und ob die überlieferten Daten den Anforderungen nach
-Artikel 5 Absatz 3 entsprechen.
-Art. 7
-
-Aufnahme und Änderung der Daten
-
-1 Die Daten werden nach Eintritt der Rechtskraft in den Kataster aufgenommen.
-
-Vorbehalten bleibt die Publikation nach Artikel 16.
-2 Der Zeitpunkt der Aufnahme oder der letzten Änderung der Daten muss jederzeit
-
-ersichtlich sein.
-Art. 8
-
-Aufnahmeverfahren
+###### Art. 8 Aufnahmeverfahren
 
 Der Kanton regelt die Einzelheiten des Aufnahmeverfahrens.
 
-4. Abschnitt: Formen des Zugangs
-Art. 9
+# 3a. Abschnitt:[^11] Hinweis auf das Grundbuch, Zusatzinformationen
 
-Geodienste
+###### Art. 8a Hinweis auf das Grundbuch
 
-1 Die
+Der Kataster weist in genereller Weise auf Eigentumsbeschränkungen hin, die im Grundbuch angemerkt sind.
 
-Inhalte des Katasters werden durch einen Darstellungsdienst zugänglich
-gemacht. Vorbehalten bleibt Artikel 4 Absatz 2.
+###### Art. 8b Zusatzinformationen
 
-2 Die betreffenden Geobasisdaten werden zusätzlich als Download-Dienst angebo-
+<sup>1</sup>
 
-ten.
-Art. 10
+Zusätzlich zu den Inhalten des Katasters können im Kataster dargestellt werden:
 
-Auszug
+- a. Informationen über geplante oder laufende Änderungen öffentlich-rechtlicher Eigentumsbeschränkungen;
+- b. als unverbindliche Informationen weitere Geobasisdaten des Bundesrechts nach Anhang 1 GeoIV[^12] und Geobasisdaten des kantonalen Rechts;
+- c. Hinweise, die dem Verständnis der öffentlich-rechtlichen Eigentumsbeschränkungen dienen.
 
-1 Ein Auszug besteht aus einer analogen oder digitalen Darstellung der Inhalte des
+<sup>2</sup> Die für den Kataster verantwortliche Stelle stellt Zusatzinformationen über die rechtlichen Vorwirkungen von laufenden Änderungen öffentlich-rechtlicher Eigentumsbeschränkungen dar, die ihr von der zuständigen Fachstelle des Bundes zur Verfügung gestellt werden. Die Artikel 5–8 sind sinngemäss anwendbar.
 
-Katasters über mindestens eine Liegenschaft oder ein selbstständiges und dauerndes
-Recht.
-2 Die Daten über öffentlich-rechtliche Eigentumsbeschränkungen werden der Infor-
+<sup>3</sup> Das Bundesamt für Landestopografie kann Mindestvorschriften über die Zusatzinformationen erlassen.
 
-mationsebene Liegenschaften der amtlichen Vermessung überlagert.
-3 Der Auszug informiert darüber, welche Inhalte des Katasters dargestellt und wel-
+<sup>4</sup> Die Artikel 17 und 18 GeoIG sind auf die Zusatzinformationen nicht anwendbar.
 
-che Inhalte weggelassen werden.
-4 Das Bundesamt für Landestopografie erlässt Weisungen für die Erstellung und
+# 4. Abschnitt: Formen des Zugangs
 
-Darstellung von Auszügen.
-Art. 11
+###### Art. 9 Geodienste
 
-Auszug mit reduzierter Information
+<sup>1</sup> Die Inhalte des Katasters werden durch einen Darstellungsdienst zugänglich gemacht. Vorbehalten bleibt Artikel 4 Absatz 2.
 
-Wer einen Auszug bestellt, kann verlangen, dass folgende Inhalte weggelassen
-werden:
-a.
+<sup>2</sup> Die Stelle nach Artikel 8 Absatz 1 GeoIG stellt die betreffenden Geobasisdaten zusätzlich in einem Download-Dienst zur Verfügung.[^13]
 
-die vom Kanton bezeichneten zusätzlichen Geobasisdaten;
+###### Art. 10[^14] Auszug
 
-b.
+<sup>1</sup> Der Auszug besteht aus einer digitalen oder analogen Darstellung der Inhalte und Zusatzinformationen des Katasters über ein Grundstück, soweit es flächenmässig ausgeschieden werden kann, mit Ausnahme der Miteigentumsanteile.
 
-die Rechtsvorschriften;
+<sup>2</sup>
 
-c.
+Er enthält mindestens:
 
-die nicht im amtlichen Lagebezug dargestellten Daten.
-3
+- a. die Geobasisdaten nach Artikel 3 Buchstaben a und b;
+- b. die genaue Bezeichnung der Rechtsvorschriften im Sinne von Artikel 3 Buchstabe c;
+- c. die Hinweise auf die gesetzlichen Grundlagen nach Artikel 3 Buchstabe d;
+- d. Informationen über geplante oder laufende Änderungen öffentlich-rechtlicher Eigentumsbeschränkungen nach Artikel 8*b*Absatz 1 Buchstabe a.
 
-510.622.4
-Art. 12
+<sup>3</sup> Die Daten über öffentlich-rechtliche Eigentumsbeschränkungen werden der Informationsebene Liegenschaften der amtlichen Vermessung überlagert.
 
-Organisation und Verwaltung
+<sup>4</sup> Der Auszug informiert darüber, welche Inhalte des Katasters dargestellt und welche Inhalte weggelassen werden.
 
-Zusatzinformationen
+<sup>5</sup> Das Bundesamt für Landestopografie erlässt Weisungen über die Erstellung und Darstellung von Auszügen.
 
-1 Zusätzlich zu den Inhalten des Katasters dürfen als unverbindliche Informationen
+###### Art. 11 und 12[^15]
 
-Geobasisdaten nach Anhang 1 GeoIV6 dargestellt werden. Das Bundesamt für
-Landestopografie kann Mindestvorschriften erlassen.
-2 Der Kanton kann Informationen über laufende Änderungen von öffentlich-recht-
+###### Art. 13 Suchdienst
 
-lichen Eigentumsbeschränkungen mit dem Inhalt des Katasters verknüpfen.
-Art. 13
+Das Bundesamt für Landestopografie ermöglicht den Zugang zu den Katastern der Kantone durch einen Suchdienst nach Artikel 36 Buchstabe b GeoIV[^16].
 
-Suchdienst
+# 5. Abschnitt: Beglaubigung
 
-Das Bundesamt für Landestopografie ermöglicht den Zugang zu den Katastern der
-Kantone durch einen Suchdienst nach Artikel 36 Buchstabe b GeoIV7.
+###### Art. 14 Beglaubigter Auszug
 
-5. Abschnitt: Beglaubigung
-Art. 14
+<sup>1</sup> Der Kanton kann die Beglaubigung von Auszügen vorsehen. Er bezeichnet die für die Erstellung und Abgabe beglaubigter Auszüge zuständige Stelle.[^17]
 
-Beglaubigter Auszug
+<sup>2</sup> Beglaubigte Auszüge werden auf Antrag abgegeben.
 
-1 Der Kanton bezeichnet die für die Erstellung und Abgabe beglaubigter Auszüge
+<sup>3</sup>
 
-zuständigen Stellen.
-2 Beglaubigte Auszüge werden auf Antrag abgegeben.
-3 Mit der Beglaubigung wird amtlich bestätigt:
+Mit der Beglaubigung wird amtlich bestätigt:
 
-a.
+- a. dass die wiedergegebenen Daten dem mit Datum bezeichneten Stand des Katasters entsprechen;
+- b. dass die Informationsebene Liegenschaften dem mit Datum bezeichneten Stand entspricht.
 
-dass die wiedergegebenen Daten dem mit Datum bezeichneten Stand des
-Katasters entsprechen;
+<sup>4</sup> Der Kanton regelt die Einzelheiten des Beglaubigungsverfahrens.
 
-b.
+###### Art. 15[^18]
 
-dass die Informationsebene Liegenschaften dem mit Datum bezeichneten
-Stand entspricht.
+# 6. Abschnitt: …
 
-4 Der Kanton regelt die Einzelheiten des Beglaubigungsverfahrens.
+###### Art. 16[^19]
 
-Art. 15
+# 7. Abschnitt: Organisation
 
-Nachträgliche Beglaubigung
+###### Art. 17 Katasterführung
 
-Die Kantone können vorsehen, dass für Auswertungen von Geobasisdaten des
-Katasters nachträgliche Beglaubigungen ausgestellt werden.
+<sup>1</sup> Der Kanton regelt die Organisation des Katasters.
 
-6. Abschnitt: Funktion als amtliches Publikationsorgan
-Art. 16
-Die Kantone können vorschreiben, dass dem Kataster für bestimmte öffentlichrechtliche Eigentumsbeschränkungen die Funktion als amtliches Publikationsorgan
-zukommt.
+<sup>2</sup> Er bezeichnet eine für den Kataster verantwortliche Stelle.
 
-6
-7
+<sup>3</sup> Er gewährleistet den zentralen Zugang zum Kataster.
 
-4
+###### Art. 18 Oberaufsicht
 
-SR 510.620
-SR 510.620
+<sup>1</sup> Das Bundesamt für Landestopografie übt die Oberaufsicht über die Führung der Kataster aus.
 
-Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
+<sup>2</sup>
 
-510.622.4
+Es kann namentlich:
 
-7. Abschnitt: Organisation
-Art. 17
+- a. allgemeine Weisungen und Empfehlungen über die Einführung, Einrichtung und Führung des Katasters sowie über den Vollzug dieser Verordnung erlassen;
+- b. Überprüfungen der für den Kataster verantwortlichen Stellen durchführen;
+- c. Einsicht in alle die Katasterführung betreffenden amtlichen Akten nehmen;
+- d. dem Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) zuhanden des Bundesrates die Ersatzvornahme beantragen;
+- e. zu Zwecken der Statistik und Evaluation Daten erheben oder durch beauftragte Dritte erheben lassen.
 
-Katasterführung
+<sup>3</sup> Es stellt für alle vom Bund vorgegebenen Modelle allgemein zugängliche Prüfinstrumente zur Verfügung.
 
-1 Der Kanton regelt die Organisation des Katasters.
-2 Er bezeichnet eine für den Kataster verantwortliche Stelle.
-3 Er gewährleistet den zentralen Zugang zum Kataster.
+###### Art. 18a[^20] Verwaltungsvereinbarung mit Liechtenstein
 
-Art. 18
+Das VBS kann mit dem Fürstentum Liechtenstein einen kündbaren und befristeten völkerrechtlichen Vertrag über die vollständige oder teilweise Übertragung von Aufgaben betreffend den liechtensteinischen Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen an das Bundesamt für Landestopografie abschliessen, namentlich betreffend die Unterstützung und Kontrolle der Katasterführung und die Oberaufsicht über den Kataster im Sinne von Artikel 18.
 
-Oberaufsicht
-
-1 Das Bundesamt für Landestopografie übt die Oberaufsicht über die Führung der
-
-Kataster aus.
-2 Es kann namentlich:
-
-a.
-
-allgemeine Weisungen und Empfehlungen über die Einführung, Einrichtung
-und Führung des Katasters sowie über den Vollzug dieser Verordnung erlassen;
-
-b.
-
-Überprüfungen der für den Kataster verantwortlichen Stellen durchführen;
-
-c.
-
-Einsicht in alle die Katasterführung betreffenden amtlichen Akten nehmen;
-
-d.
-
-dem Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS)
-zuhanden des Bundesrates die Ersatzvornahme beantragen;
-
-e.
-
-zu Zwecken der Statistik und Evaluation Daten erheben oder durch beauftragte Dritte erheben lassen.
-
-3 Es stellt für alle vom Bund vorgegebenen Modelle allgemein zugängliche Prüf-
-
-instrumente zur Verfügung.
-Art. 19
-
-Strategie des Bundes
+###### Art. 19 Strategie des Bundes
 
 Das VBS legt die Strategie des Bundes für den Kataster fest.
 
-8. Abschnitt: Finanzierung
-Art. 20
+# 8. Abschnitt: Finanzierung
 
-Bundesbeitrag
+###### Art. 20 Bundesbeitrag
 
-1 Von den Bundesbeiträgen werden im Rahmen der bewilligten Kredite:
+<sup>1</sup>
 
-a.
+Von den Bundesbeiträgen werden im Rahmen der bewilligten Kredite:
 
-höchstens 10 Prozent als Globalbeiträge für Schwergewichtsprojekte verwendet;
+- a. höchstens 10 Prozent als Globalbeiträge für Schwergewichtsprojekte verwendet;
+- b.[^21] mindestens 90 Prozent als Globalbeiträge an die Betriebs- und Weiterentwicklungskosten der Kantone ausgerichtet.
 
-b.
+<sup>2</sup> Die Höhe des Globalbeitrags für Schwergewichtsprojekte wird zwischen dem VBS und dem jeweils betroffenen Kanton ausgehandelt.
 
-mindestens 90 Prozent als Globalbeiträge an die Betriebskosten der Kantone
-ausgerichtet.
+<sup>3</sup>
 
-2 Die Höhe des Globalbeitrags für Schwergewichtsprojekte wird zwischen dem VBS
+Die Mittel für die Globalbeiträge an die Betriebs- und Weiterentwicklungskosten der Kantone werden so bemessen, dass sie durchschnittlich rund die Hälfte der geschätzten Betriebs- und Weiterentwicklungskosten der Kantone decken. Sie werden wie folgt auf die einzelnen Kantone aufgeteilt:[^22]
 
-und dem jeweils betroffenen Kanton ausgehandelt.
+- a. ein Fünftel zu gleichen Teilen auf alle Kantone;
+- b. drei Fünftel nach der Einwohnerzahl der Kantone;
+- c. ein Fünftel nach der Fläche der Kantone.
 
-5
+###### Art. 21 Programmvereinbarungen
 
-510.622.4
+<sup>1</sup>
 
-Organisation und Verwaltung
+Gegenstand der Programmvereinbarungen zwischen dem VBS und den Kantonen sind insbesondere:
 
-3 Die Mittel für die Globalbeiträge an die Betriebskosten der Kantone werden so
+- a. die Leistungen des Kantons;
+- b. die Beitragsleistungen des Bundes;
+- c. das Controlling;
+- d. die Einzelheiten der Finanzaufsicht.
 
-bemessen, dass sie durchschnittlich rund die Hälfte der geschätzten Betriebskosten
-der Kantone decken. Sie werden wie folgt auf die einzelnen Kantone aufgeteilt:
-a.
+<sup>2</sup> Die Dauer der Programmvereinbarung beträgt vier Jahre. Es können Teilziele für eine kürzere Dauer vereinbart werden.
 
-ein Fünftel zu gleichen Teilen auf alle Kantone;
+###### Art. 22 Berichterstattung und Kontrolle
 
-b.
+<sup>1</sup> Der Kanton erstattet dem Bundesamt für Landestopografie jährlich Bericht über die Verwendung der Beiträge.
 
-drei Fünftel nach der Einwohnerzahl der Kantone;
+<sup>2</sup>
 
-c.
+Das Bundesamt kontrolliert stichprobenweise:
 
-ein Fünftel nach der Fläche der Kantone.
+- a. die Ausführung einzelner Massnahmen gemäss den Programmzielen;
+- b. die Verwendung der ausgerichteten Beiträge.
 
-Art. 21
+###### Art. 23 Mangelhafte Erfüllung
 
-Programmvereinbarungen
+<sup>1</sup>
 
-1 Gegenstand der Programmvereinbarungen zwischen dem VBS und den Kantonen
+Das Bundesamt für Landestopografie hält die Tranchenzahlungen während der Programmdauer ganz oder teilweise zurück, wenn der Kanton:
 
-sind insbesondere:
-a.
+- a. seiner Berichterstattungspflicht (Art. 22 Abs. 1) nicht nachkommt;
+- b. eine erhebliche Störung seiner Leistung schuldhaft verursacht.
 
-die Leistungen des Kantons;
+<sup>2</sup> Stellt sich nach der Programmdauer heraus, dass die Leistung mangelhaft ist, so verlangt das Bundesamt für Landestopografie vom Kanton Nachbesserung; es setzt ihm dafür eine angemessene Frist.
 
-b.
+<sup>3</sup> Werden die Mängel nicht behoben oder wird eine Zweckentfremdung nicht rückgängig gemacht, so richtet sich die Rückforderung nach den Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 1990[^23].
 
-die Beitragsleistungen des Bundes;
+# 9. Abschnitt: Mitwirkung
 
-c.
+###### Art. 24
 
-das Controlling;
+Bei der Vorbereitung von Vorgaben des Bundes im Geltungsbereich dieser Verordnung, die nicht ausschliesslich die Bundesverwaltung betreffen, stellt der Bund die Mitwirkung der Kantone und die Anhörung der Partnerorganisationen auf geeignete Weise sicher.
 
-d.
+# 10. Abschnitt: Schlussbestimmungen
 
-die Einzelheiten der Finanzaufsicht.
-
-2 Die Dauer der Programmvereinbarung beträgt vier Jahre. Es können Teilziele für
-
-eine kürzere Dauer vereinbart werden.
-Art. 22
-
-Berichterstattung und Kontrolle
-
-1 Der Kanton erstattet dem Bundesamt für Landestopografie jährlich Bericht über
-
-die Verwendung der Beiträge.
-2 Das Bundesamt kontrolliert stichprobenweise:
-
-a.
-
-die Ausführung einzelner Massnahmen gemäss den Programmzielen;
-
-b.
-
-die Verwendung der ausgerichteten Beiträge.
-
-Art. 23
-
-Mangelhafte Erfüllung
-
-1 Das Bundesamt für Landestopografie hält die Tranchenzahlungen während der
-
-Programmdauer ganz oder teilweise zurück, wenn der Kanton:
-a.
-
-seiner Berichterstattungspflicht (Art. 22 Abs. 1) nicht nachkommt;
-
-b.
-
-eine erhebliche Störung seiner Leistung schuldhaft verursacht.
-
-2 Stellt sich nach der Programmdauer heraus, dass die Leistung mangelhaft ist, so
-
-verlangt das Bundesamt für Landestopografie vom Kanton Nachbesserung; es setzt
-ihm dafür eine angemessene Frist.
-3 Werden die Mängel nicht behoben oder wird eine Zweckentfremdung nicht rück-
-
-gängig gemacht, so richtet sich die Rückforderung nach den Artikeln 28 und 29 des
-Subventionsgesetzes vom 5. Oktober 19908.
-
-8
-
-6
-
-SR 616.1
-
-Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
-
-510.622.4
-
-9. Abschnitt: Mitwirkung
-Art. 24
-Bei der Vorbereitung von Vorgaben des Bundes im Geltungsbereich dieser Verordnung, die nicht ausschliesslich die Bundesverwaltung betreffen, stellt der Bund die
-Mitwirkung der Kantone und die Anhörung der Partnerorganisationen auf geeignete
-Weise sicher.
-
-10. Abschnitt: Schlussbestimmungen
-Art. 25
-
-Änderung bisherigen Rechts
+###### Art. 25 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 26
 
-Einführung des Katasters
+###### Art. 26–30[^24]
 
-1 Der Kataster wird in zwei Etappen eingeführt:
+###### Art. 31[^25] Begleitgremium
 
-a.
+<sup>1</sup> Zur Koordination der Einführung und der Weiterentwicklung des Katasters sowie zur Überwachung und Begleitung der Evaluation nach Artikel 43 GeoIG setzt das Bundesamt für Landestopografie ein Begleitgremium ein.
 
-Etappe 1: Einführung im Rahmen eines Pilotprojekts in ausgewählten Kantonen mit Betriebsaufnahme am 1. Januar 2014 und Auswertung des ersten
-vollen Betriebsjahres in der zweiten Hälfte des Jahres 2015;
+<sup>2</sup> Dieses setzt sich zusammen aus Vertreterinnen und Vertretern der kantonalen Fachkonferenzen, der zuständigen Fachstellen des Bundes, der Gemeinden sowie des Koordinationsorgans nach Artikel 48 GeoIV[^26].
 
-b.
+<sup>3</sup> Es berät das Bundesamt für Landestopografie während der Einführung und der Weiterentwicklung bis vier Betriebsjahre nach Abschluss der Evaluation.
 
-Etappe 2: definitive Einführung in allen Kantonen mit Betriebsaufnahme
-spätestens am 1. Januar 2020.
+<sup>4</sup> Das Bundesamt für Landestopografie legt die Aufgaben und die Organisation des Begleitgremiums im Einzelnen fest.
 
-2 Das VBS bestimmt die Kantone, die den Kataster in der ersten Etappe einführen.
+###### Art. 32[^27] Frist für die Evaluation
 
-Art. 27
+Die Frist für die Evaluation nach Artikel 43 Absatz 1 GeoIG endet am 31. Dezember 2021.
 
-Fristen für die Vorgaben des Bundes
-
-1 Das Bundesamt für Landestopografie legt bis zum 30. Juni 2010 ein fachbereichs-
-
-übergreifendes Rahmenmodell für die Katasterdaten fest.
-2 Die zuständigen Fachstellen des Bundes legen bis zum 31. Dezember 2011, für die
-
-Identifikatoren 87, 88 und 116–119 nach Anhang 1 der GeoIV9 bis zum 31. Dezember 2012, die Vorgaben nach Artikel 4 Absätze 2 und 3 fest.
-Art. 28
-
-Fristen für die kantonalen Vorschriften
-
-1 Die
-
-Kantone erlassen die für die Einführung des Katasters notwendigen Vorschriften wie folgt:
-
-9
-
-a.
-
-Etappe 1: bis zum 31. Dezember 2012 die Vorschriften über die Durchführung des Pilotprojekts;
-
-b.
-
-Etappe 2: bis zum 31. Dezember 2019 die Vorschriften über die definitive
-Einführung des Katasters.
-
-SR 510.620
-
-7
-
-510.622.4
-
-Organisation und Verwaltung
-
-2 Sie können für die Prüfung bestehender Geobasisdaten bei der Aufnahme in den
-
-Kataster (Art. 5 und 6) während der Einführung ein von Artikel 5 abweichendes
-Vorgehen vorschreiben.
-Art. 29
-
-Bundesbeiträge während der Einführung
-
-1 Bis zum 31. Dezember 2019 gewährt der Bund die Globalbeiträge an die Betriebs-
-
-kosten der Kantone (Art. 20) in Abhängigkeit vom Stand der Einführung des Katasters.
-2 Zusätzlich leistet er in der ersten Etappe Beiträge in der Höhe von 50 Prozent der
-
-Gesamtkosten der am Pilotprojekt beteiligten Kantone:
-a.
-
-für Arbeiten, die für die landesweite Einführung des Katasters von Bedeutung sind;
-
-b.
-
-für Evaluationsarbeiten.
-
-Art. 30
-
-Programmvereinbarungen während der Einführung
-
-1 Das VBS schliesst mit den am Pilotprojekt beteiligten Kantonen für die Jahre
-
-2012–2015 besondere Programmvereinbarungen ab. Darin werden die Einführung
-und der vorläufige Betrieb des Katasters, die Globalbeiträge nach Artikel 29 Absatz
-1 und die zusätzlichen Arbeiten und Beiträge nach Artikel 29 Absatz 2 festgelegt.
-2 Es schliesst mit den übrigen Kantonen für die Jahre 2016–2019 besondere Pro-
-
-grammvereinbarungen ab. Darin werden die Einführung und der vorläufige Betrieb
-des Katasters und die Globalbeiträge nach Artikel 29 Absatz 1 festgelegt.
-Art. 31
-
-Koordination der Einführung
-
-1 Zur
-
-Koordination der Einführung des Katasters und zur Überwachung und
-Begleitung der Evaluation nach Artikel 43 GeoIG setzt das Bundesamt für Landestopografie ein Begleitgremium ein.
-
-2 Dieses
-
-setzt sich zusammen aus Vertreterinnen und Vertretern der kantonalen
-Fachkonferenzen, der zuständigen Fachstellen des Bundes, der Gemeinden sowie
-des Koordinationsorgans nach Artikel 48 GeoIV10.
-
-3 Das Bundesamt für Landestopografie legt die Aufgaben und die Organisation fest.
-
-Art. 32
-
-Frist für die Evaluation
-
-Die Frist für die Evaluation nach Artikel 43 Absatz 1 GeoIG beginnt mit der
-Betriebsaufnahme in der ersten Gemeinde im Rahmen der zweiten Etappe zu laufen.
-
-10
-
-8
-
-SR 510.620
-
-Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
-
-Art. 33
-
-510.622.4
-
-Inkrafttreten
+###### Art. 33 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2009 in Kraft.
 
-9
-
-510.622.4
-
-Organisation und Verwaltung
-
 Anhang
+
 (Art. 25)
 
-Aufhebung und Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
+# Aufhebung und Änderung bisherigen Rechts
 
-1. Verordnung vom 22. Februar 191011 betreffend das Grundbuch
-Art. 80a
-…
-Bisheriger Art. 80a wird zu Art. 80b.
+…[^28]
 
-2. Geoinformationsverordnung vom 21. Mai 200812
-Art. 53 Abs. 1bis
-…
-Anhang 1 wird wie folgt geändert:
-…
-
-11
-12
-
-10
-
-SR 211.432.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 510.620. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[^1]: SR 210
+[^2]: SR 510.62
+[^3]: SR 510.620
+[^4]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^5]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^6]: SR 510.620
+[^7]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
+[^8]: Eingefügt durch Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^9]: SR 510.620
+[^10]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^11]: Eingefügt durch Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^12]: SR 510.620
+[^13]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^14]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^15]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
+[^16]: SR 510.620
+[^17]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^18]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
+[^19]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
+[^20]: Eingefügt durch Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^21]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^22]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^23]: SR 616.1
+[^24]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
+[^25]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^26]: SR 510.620
+[^27]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^28]: Die Änderungen können unter AS 2009 4723 konsultiert werden.
