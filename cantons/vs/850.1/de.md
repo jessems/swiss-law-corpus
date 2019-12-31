@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "de"
-version: "2017-02-16"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.1/versions/1998/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.1/versions/2756/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Eingliederung und die Sozialhilfe
 
 (GES)
 
-vom 29.03.1996 (Stand 16.02.2017)
+vom 29.03.1996 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -528,6 +528,24 @@ verordnet:
 
 <sup>3</sup> Die Bedingungen und Modalitäten zur Gewährung dieser Leistungen werden durch den Staatsrat festgelegt. \*
 
+###### Art. 34a \* Kantonaler Fonds für die soziale und berufliche Integration
+
+<sup>1</sup> Der Kantonale Fonds für die soziale und berufliche Integration stellt einen Spezialfinanzierungsfonds im Sinne von Artikel 9 des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle dar.
+
+<sup>2</sup> Die Mittelausstattung des Fonds erfolgt aus:
+
+- a) einem Betrag gemäss den dem Kanton zur Verfügung stehenden Mitteln;
+- b) weiteren vom Staatsrat zu beschliessenden Zuweisungen;
+- c) Schenkungen oder Vermächtnissen.
+
+<sup>3</sup> Die Fondsmittel werden zur Finanzierung von Projekten oder Geschäften, die im ordentlichen Haushaltsplan nicht enthalten sind und im Zusammenhang mit der sozialen und beruflichen Integration von Sozialhilfebezügern und/oder Menschen mit Behinderung stehen, verwendet.
+
+<sup>4</sup> Der Staatsrat bestimmt das Verwaltungsorgan des Fonds und genehmigt dessen Reglement.
+
+<sup>5</sup> Dieses Organ erstellt zuhanden des Staatsrates einen Jahresbericht über die Verwaltung des Fonds.
+
+<sup>6</sup> Das Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle ist anwendbar. Das kantonale Finanzinspektorat amtet als Kontrollorgan des Fonds.
+
 ## 7.3 Kostenaufteilung
 
 ###### Art. 35 \* Kostenaufteilung
@@ -676,6 +694,7 @@ CSW RO/AGS 1996 f 164 | d 169
 | 16.02.2017 | 16.02.2017 | Art. 24 Abs. 2 | geändert | BO/Abl. 10/2017 |
 | 16.02.2017 | 16.02.2017 | Titel T2 | eingefügt | BO/Abl. 10/2017 |
 | 16.02.2017 | 16.02.2017 | Art. T2-1 | eingefügt | BO/Abl. 10/2017 |
+| 12.03.2020 | 01.01.2020 | Art. 34a | eingefügt | RO/AGS 2020-065, 2020-066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -780,6 +799,7 @@ CSW RO/AGS 1996 f 164 | d 169
 | Art. 34 Abs. 1 | 17.03.2011 | 01.01.2012 | geändert | BO/Abl. 15/2011, 50/2011 |
 | Art. 34 Abs. 2 | 17.03.2011 | 01.01.2012 | geändert | BO/Abl. 15/2011, 50/2011 |
 | Art. 34 Abs. 3 | 17.03.2011 | 01.01.2012 | geändert | BO/Abl. 15/2011, 50/2011 |
+| Art. 34a | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 35 | 16.06.2010 | 01.01.2011 | totalrevidiert | BO/Abl. 28/2010 |
 | Art. 35 | 17.03.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 15/2011, 50/2011 |
 | Art. 35a | 16.06.2010 | 01.01.2011 | eingefügt | BO/Abl. 28/2010 |
