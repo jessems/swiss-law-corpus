@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "848"
 title: "Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/848/versions/2382/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/848/versions/3469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11070"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über das Halten von Hunden
 
-vom 23.10.1973 (Stand 01.06.2013)
+vom 23.10.1973 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -120,7 +120,9 @@ beschliesst:
 
 ###### § 13 \* Strafbestimmungen
 
-<sup>1</sup> Widerhandlungen gegen § 12 dieses Gesetzes sowie gegen Vorschriften der gestützt auf dieses Gesetz erlassenen Verordnung werden mit Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen § 12 dieses Gesetzes sowie gegen Vorschriften der gestützt auf dieses Gesetz erlassenen Verordnung werden mit Busse bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren. \*
+
+<sup>2<sup>bis</sup></sup> Der Regierungsrat bezeichnet durch Verordnung die Aufsichtsorgane, die bei Widerhandlungen gegen Haltungsvorschriften wie die Luzerner Polizei Ordnungsbussen erheben. \*
 
 <sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
@@ -160,6 +162,8 @@ G XVIII 392
 | § 12 Abs. 3 | 15.09.2006 | 01.01.2007 | eingefügt | G 2006 337 |
 | § 12 Abs. 4 | 15.09.2006 | 01.01.2007 | eingefügt | G 2006 337 |
 | § 13 | 15.09.2006 | 01.01.2007 | geändert | G 2006 337 |
+| § 13 Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
+| § 13 Abs. 2<sup>bis</sup> | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -183,6 +187,8 @@ G XVIII 392
 | 15.09.2006 | 01.01.2007 | § 12 Abs. 3 | eingefügt | G 2006 337 |
 | 15.09.2006 | 01.01.2007 | § 12 Abs. 4 | eingefügt | G 2006 337 |
 | 15.09.2006 | 01.01.2007 | § 13 | geändert | G 2006 337 |
+| 09.09.2019 | 01.01.2020 | § 13 Abs. 1 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 13 Abs. 2<sup>bis</sup> | eingefügt | G 2019-059 |
 
 [^1]: SR 916.40
 [^2]: GR 1973 310
