@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20191201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20191201-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
