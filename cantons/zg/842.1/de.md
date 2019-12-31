@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/842.1/versions/1787/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/842.1/versions/2043/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20596"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
 (EG KVG)
 
-Vom 29. Februar 1996 (Stand 1. Januar 2012)
+Vom 29. Februar 1996 (Stand 1. Januar 2020)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf Art. 97 des Bundesgesetzes über die Krankenversicherung (KVG)[^1] und § 41 Bst. b der Kantonsverfassung,
+gestützt auf Art. 97 des Bundesgesetzes über die Krankenversicherung (KVG)[^1] und § 41 Abs. 1 Bst. b der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -60,7 +60,7 @@ beschliesst:
 
 ###### § 5 Gemeinden
 
-<sup>1</sup> Die Einwohnergemeinden sorgen für die Einhaltung der Versicherungspflicht und weisen versicherungspflichtige Personen ohne Versicherungsschutz einem Krankenversicherer zu (Art. 6 KVG). \*
+<sup>1</sup> Die Einwohnergemeinden sorgen für die Einhaltung der Versicherungspflicht und weisen versicherungspflichtige Personen ohne Versicherungsschutz einem Krankenversicherer zu (Art. 6 KVG). Die Einwohnergemeinde kann die Aufgabe an Dritte übertragen. \*
 
 <sup>2</sup> Bei der Umsetzung von Art. 64a KVG sind die Bürgergemeinden für die an ihrem Heimatort wohnenden Bürgerinnen und Bürger zuständig, die Einwohnergemeinden für die übrigen Einwohnerinnen und Einwohner. \*
 
@@ -199,17 +199,21 @@ GS 25, 257
 | 27.10.2011 | 01.01.2012 | § 5g | eingefügt | GS 31, 389 |
 | 27.10.2011 | 01.01.2012 | § 5h | eingefügt | GS 31, 389 |
 | 27.10.2011 | 01.01.2012 | Titel 3a. | eingefügt | GS 31, 389 |
+| 29.11.2018 | 01.01.2020 | Ingress | geändert | GS 2019/081 |
+| 29.11.2018 | 01.01.2020 | § 5 Abs. 1 | geändert | GS 2019/081 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.02.1996 | 01.01.1996 | Erstfassung | GS 25, 257 |
+| Ingress | 29.11.2018 | 01.01.2020 | geändert | GS 2019/081 |
 | § 2 Abs. 1, b) | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 4 | 22.12.1998 | 01.01.1999 | Titel geändert | GS 26, 191 |
 | § 4 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 5 Abs. 1 | 30.10.2008 | 01.03.2009 | geändert | GS 30, 1 |
 | § 5 Abs. 1 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 389 |
+| § 5 Abs. 1 | 29.11.2018 | 01.01.2020 | geändert | GS 2019/081 |
 | § 5 Abs. 2 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 389 |
 | Titel 2a | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
 | § 5a | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
