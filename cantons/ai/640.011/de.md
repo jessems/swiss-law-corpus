@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/640.011/versions/1596/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/640.011/versions/1789/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung
 
-vom 05.12.2000 (Stand 01.01.2018)
+vom 05.12.2000 (Stand 01.01.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -163,6 +163,8 @@ beschliesst:
 
 <sup>2</sup> Für Grundstücke, die dem bäuerlichen Bodenrecht unterstellt sind und alle übrigen Grundstücke gilt die amtliche Verkehrswertschätzung unverändert.
 
+<sup>3</sup> Der für die jeweilige Steuerperiode anwendbare Steuerwert wird den Liegenschaftseigentümern mittels Liegenschaftsblatt jährlich im Rahmen des Steuererklärungsversands mitgeteilt. \*
+
 ###### Art. 13 \* Wechsel vom Quellensteuerabzug zur ordentlichen Veranlagung (Art. 80 StG)
 
 <sup>1</sup> Bei Erhalt der Niederlassungsbewilligung, bei Heirat oder Eintragung einer Partnerschaft mit einer Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegt die bis dahin quellensteuerpflichtige Person der ordentlichen Veranlagung. Der Wechsel zwischen Quellensteuerabzug und ordentlicher Veranlagung erfolgt nach den für die direkte Bundessteuer geltenden Bestimmungen. Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
@@ -309,6 +311,19 @@ Die Inventarbehörde ergänzt im Bedarfsfall diese Zusammenstellungen.
 
 <sup>2</sup> Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung sowie Verzugszinsen werden nicht bezogen bzw. nicht vergütet, wenn sie pro betroffene Steuerperiode nicht mehr als Fr. 40.-- betragen.
 
+###### Art. 30a \* Gebühren
+
+<sup>1</sup> Die Gebühren der Steuerbehörden betragen:
+
+- a) elektronische oder Papierkopien, pro Stück
+- b) Mahnung (Art. 160 StG, Art. 53 Abs. 7 StVO)
+- c) Anhebung der Betreibung (Art. 163 StG)
+- d) Begehren um Rechtsöffnung, dem das Gericht entspricht
+- e) Stundungsentscheid, einschliesslich Erstellung eines allfälligen Abzahlungsplans (Art. 161 StG)
+- f) Steuererlassentscheid bei Ablehnung mangels erfüllter Erlassvoraussetzung oder bei Nichteintreten (Art. 167 StG)
+- g) Ausstellen eines Steuerausweises (Art. 122 StG)
+- h) Ausstellen individueller Bestätigungen der Steuerbehörden
+
 ###### Art. 31 Inkrafttreten
 
 <sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. Januar 2001 in Kraft. Gleichzeitig wird der Standeskommissionsbeschluss vom 23. Dezember 1968 aufgehoben.
@@ -377,6 +392,8 @@ cGS -
 | 20.12.2016 | 01.01.2016 | Art. 2 | geändert | - |
 | 21.11.2017 | 01.01.2017 | Art. 2 | geändert | - |
 | 21.11.2017 | 01.01.2018 | Art. 12<sup>ter</sup> | eingefügt | - |
+| 17.09.2019 | 01.01.2020 | Art. 30a | eingefügt | 2019-23 |
+| 17.03.2020 | 01.01.2020 | Art. 12<sup>ter</sup> Abs. 3 | eingefügt | 2020-8 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -396,6 +413,7 @@ cGS -
 | Art. 12 | 22.06.2010 | 01.01.2011 | geändert | - |
 | Art. 12<sup>bis</sup> | 22.06.2010 | 01.01.2011 | eingefügt | - |
 | Art. 12<sup>ter</sup> | 21.11.2017 | 01.01.2018 | eingefügt | - |
+| Art. 12<sup>ter</sup> Abs. 3 | 17.03.2020 | 01.01.2020 | eingefügt | 2020-8 |
 | Art. 13 | 12.09.2006 | 01.01.2007 | geändert | - |
 | Art. 15 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | - |
 | Art. 17<sup>bis</sup> | 05.02.2013 | 01.01.2013 | eingefügt | - |
@@ -405,6 +423,7 @@ cGS -
 | Art. 24 Abs. 2, a) | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 27 Abs. 4 | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 29 Abs. 2 | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 30a | 17.09.2019 | 01.01.2020 | eingefügt | 2019-23 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 [^2]: Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben werden.
