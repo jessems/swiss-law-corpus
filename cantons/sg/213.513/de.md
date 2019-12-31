@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2019"
+title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2020"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/75103/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/75104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Lohnansätze für die Volksschul-Lehrpersonen
-im Jahr 2019
-vom 4. Dezember 2018 (Stand 1. Januar 2019)
+im Jahr 2020
+vom 3. Dezember 2019 (Stand 1. Januar 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,17 +26,16 @@ Art. 1
 
 Lohnansätze
 
-Für den Lohn der Volksschul-Lehrpersonen im Jahr 2019 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
+Für den Lohn der Volksschul-Lehrpersonen im Jahr 2020 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
 1
 
 1
 2
 
 sGS 213.51.
-Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2019 (SchBl 2019, Nr. 1); im Amtsblatt
-veröffentlicht am 17. Dezember 2018, ABl 2018, 4474 ff.; in Vollzug ab 1. Januar 2019.
+In Vollzug ab 1. Januar 2020.
 
-nGS 2019-005
+nGS 2019-090
 
 213.513
 
@@ -48,16 +47,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2019-005
+2019-090
 
 Erlassdatum Vollzugsbeginn
-04.12.2018
-01.01.2019
+03.12.2019
+01.01.2020
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-04.12.2018
-01.01.2019
+03.12.2019
+01.01.2020
 Erlass
 
 2
@@ -66,12 +65,15 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2019-005
+2019-090
 
-213.513
+
+
+nGS 2019-090
+
 Anhang
 
-Lohnansätze der Volksschul-Lehrpersonen im Jahr 2019
+Lohnansätze der Volksschul-Lehrpersonen im Jahr 2020
 1. Jahreslohn (inkl. 13. Monatslohn)
 Oberstufe
 Integrierte
@@ -134,93 +136,95 @@ Kindergarten oder Regelklasse)
 (*mit Lehrdiplom für
 Kindergarten oder Regelklasse)
 
-1)71’923.60
+72’499.001
+76’007.601
+79’516.00
+79’516.00
+82’788.95
+86’063.25
+89’337.75
+92’612.10
+95’886.45
+95’886.45
+95’886.45
+95’886.45
+98’926.70
+101’967.05
+105’007.45
+108’047.70
+111’087.95
+111’087.95
+111’087.95
+111’087.95
+111’087.95
+112’257.00
+113’543.05
+114’712.00
+115’882.45
+117’168.55
+118’337.60
 
-80’044.65
-82’944.75
-85’844.85
-85’844.85
-90’485.15
-95’125.45
-99’765.90
-104’406.30
-109’046.65
-109’046.65
-109’046.65
-109’046.65
-111’946.70
-114’846.70
-117’746.75
-120’646.90
-123’546.95
-123’546.95
-123’546.95
-123’546.95
-123’546.95
-124’706.60
-125’866.35
-127’027.55
-128’187.25
+80’685.00
+83’608.30
+86’531.60
+86’531.60
+91’209.05
+95’886.45
+100’564.05
+105’241.55
+109’919.00
+109’919.00
+109’919.00
+109’919.00
+112’842.25
+115’765.45
+118’688.70
+121’612.10
+124’535.35
+124’535.35
+124’535.35
+124’535.35
+124’535.35
+125’704.25
+126’873.30
+128’043.75
+129’212.75
 
-91’297.95
-95’241.65
-99’185.35
-99’185.35
-103’245.05
-107’306.30
-111’366.05
-115’427.45
-115’427.45
-115’427.45
-115’427.45
-119’254.80
-123’082.30
-126’911.40
-130’738.95
-134’567.90
-134’567.90
-134’567.90
-134’567.90
-134’567.90
-134’567.90
-135’147.10
-135’727.70
-136’308.30
-136’887.45
+92’028.35
+96’003.60
+99’978.85
+99’978.85
+104’071.00
+108’164.75
+112’257.00
+116’350.85
+116’350.85
+116’350.85
+116’350.85
+120’208.85
+124’066.95
+127’926.70
+131’784.85
+135’644.45
+135’644.45
+135’644.45
+135’644.45
+135’644.45
+135’644.45
+136’228.30
+136’813.50
+137’398.75
+137’982.55
 
-1)75’404.35
-
-78’884.90
-78’884.90
-82’131.90
-85’380.20
-88’628.70
-91’877.10
-95’125.45
-95’125.45
-95’125.45
-95’125.45
-98’141.55
-101’157.80
-104’174.05
-107’190.20
-110’206.30
-110’206.30
-110’206.30
-110’206.30
-110’206.30
-111’366.05
-112’641.90
-113’801.60
-114’962.75
-116’238.65
-117’398.40
-
-1)	Seit 1. August 2016 wird der Lohn für Junglehrpersonen (Kindergarten und Primarschule)
+1	Seit 1. August 2016 wird der Lohn für Junglehrpersonen (Kindergarten und Primarschule)
 
 der LK 1 und 2 auf den Betrag der LK 3 erhöht.
 
-213.513
+sGS_213-513__nGS_2019-090.indd 3
+
+30.12.19 09:54
+
+nGS 2019-090
 2. Lohnzulagen
 Klassenlehrerzulage Kindergarten / Primarschule
 Klassenlehrerzulage Oberstufe / Kleinklassen
@@ -228,14 +232,18 @@ Klassenlehrerzulage Oberstufe / Kleinklassen
 
 Fr.
 
-1'946.55
-2'446.90
+1’962.10
+2’466.50
 Fr.
 
 Jährliche Kinder- und Ausbildungszulagen
 für in der Schweiz wohnhafte Kinder:
-– Kinderzulage2'400.—
-– Ausbildungszulage3'000.—
-Geburtszulage1'360.—
+– Kinderzulage2’760.00
+– Ausbildungszulage3’360.00
+Geburtszulage1’360.00
 4. Ausserordentliche Leistungsprämien
-Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2018.
+Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2019.
+
+sGS_213-513__nGS_2019-090.indd 4
+
+30.12.19 09:54
