@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.51"
 title: "Verordnung über die Errichtung eines Entschuldungsfonds für natürliche Personen"
 lang: "de"
-version: "2007-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.51/versions/5555/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.51/versions/6418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4640"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Errichtung eines Entschuldungsfonds für natürliche Personen
 
-vom 29.11.2005 (Fassung in Kraft getreten am 01.01.2007)
+vom 29.11.2005 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>2</sup> Die Kommission entscheidet über die Erteilung und die Höhe der Darlehen nach Artikel 2.
 
-<sup>3</sup> Sie erstattet dem Staatsrat alljährlich Bericht.
+<sup>3</sup> …
 
 ###### Art. 5 Zusammensetzung, Organisation und Arbeitsweise der Kommission
 
@@ -101,6 +101,7 @@ beschliesst:
 |---|---|---|---|---|
 | 29.11.2005 | Erlass | Grunderlass | 01.01.2006 | 2005_124 |
 | 05.12.2006 | Art. 3 | geändert | 01.01.2007 | 2006_158 |
+| 10.12.2019 | Art. 4 Abs. 3 | aufgehoben | 01.01.2020 | 2019_098 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -108,3 +109,4 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 29.11.2005 | 01.01.2006 | 2005_124 |
 | Art. 3 | geändert | 05.12.2006 | 01.01.2007 | 2006_158 |
+| Art. 4 Abs. 3 | aufgehoben | 10.12.2019 | 01.01.2020 | 2019_098 |
