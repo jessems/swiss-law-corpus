@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.101"
 title: "Standeskommissionsbeschluss über die Jagdprüfung"
 lang: "de"
-version: "2018-06-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/922.101/versions/1665/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/922.101/versions/1719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1227"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Jagdprüfung
 
-vom 09.09.1997 (Stand 01.06.2018)
+vom 09.09.1997 (Stand 01.01.2020)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -124,13 +124,7 @@ beschliesst:
 
 <sup>2</sup> Wer die Prüfung besteht, erhält einen Fähigkeitsausweis.
 
-###### Art. 11 Gebühren
-
-<sup>1</sup> Für die Prüfung ist eine Gebühr von Fr. 200.-- bis Fr. 1'000.--, für eine Teilprüfung Fr. 200.-- bis Fr. 500.-- zu entrichten. \*
-
-<sup>2</sup> Die Gebühr ist gleichzeitig mit der Anmeldung bei der Landesbuchhaltung einzuzahlen.
-
-<sup>3</sup> Wird ein Kandidat zur Prüfung nicht zugelassen oder kann er aus entschuldbaren Gründen zur Prüfung nicht antreten, so kann die Gebühr ganz oder teilweise zurückerstattet werden.
+###### Art. 11 \* …
 
 ###### Art. 12 \* …
 
@@ -329,6 +323,7 @@ cGS -
 | 22.05.2018 | 01.06.2018 | Art. A1-3 Abs. 1 | geändert | - |
 | 22.05.2018 | 01.06.2018 | Art. A1-3 Abs. 2 | geändert | - |
 | 22.05.2018 | 01.06.2018 | Art. A1-3 Abs. 3 | geändert | - |
+| 17.09.2019 | 01.01.2020 | Art. 11 | aufgehoben | 2019-24 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -345,6 +340,7 @@ cGS -
 | Art. 8 Abs. 3 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 8 Abs. 4 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 8 Abs. 5 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 11 | 17.09.2019 | 01.01.2020 | aufgehoben | 2019-24 |
 | Art. 11 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 12 | 16.08.2004 | 16.08.2004 | aufgehoben | - |
 | Art. 13 | 16.08.2004 | 16.08.2004 | geändert | - |
