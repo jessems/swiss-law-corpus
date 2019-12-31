@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.41"
 title: "Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2019-09-01"
-source: "https://zh.odat.ch/cc/182.41-106.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/182.41-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23961"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -79,6 +79,22 @@ Offene Stellen sind in der Regel öffentlich auszuschreiben.
 <sup>2</sup> Sie können in begründeten Fällen mit öffentlich-rechtlichem Vertrag begründet werden. Dieser kann insbesondere hinsichtlich des Lohnes, der Arbeitszeit, der Ferien sowie der Beendigung des Arbeitsverhältnisses von dieser Anstellungsordnung abweichen.
 
 <sup>3</sup> Arbeitsverhältnisse von privatrechtlichen Arbeitgebern werden durch Vertrag begründet.
+
+###### § 8a[^5] Privatauszug aus dem Strafregister und Sonderprivatauszug
+
+<sup>1</sup> Die Anstellung erfolgt unter der Voraussetzung, dass die Bewerberinnen und Bewerber der Anstellungsinstanz einen Privatauszug aus dem Strafregister einreichen.
+
+<sup>2</sup> Bei der Anstellung von Bewerberinnen und Bewerbern in seelsorgerlicher, erzieherischer oder betreuender Funktion ist zusätzlich zum Privatauszug aus dem Strafregister ein Sonderprivatauszug einzureichen.
+
+<sup>3</sup> Angestellte in seelsorgerlicher, erzieherischer oder betreuender Funktion müssen mindestens alle fünf Jahre einen aktuellen Privatauszug aus dem Strafregister und Sonderprivatauszug einreichen.
+
+###### § 8b[^5] Vorgehen bei Verurteilungen
+
+<sup>1</sup> Erhält die Anstellungsinstanz Kenntnis von einer Verurteilung wegen eines Verbrechens oder eines Vergehens, welche die Vertrauenswürdigkeit der Bewerberin oder des Bewerbers oder der angestellten Person schwer beeinträchtigt, kann die Anstellungsinstanz die Anstellung verweigern oder ein bestehendes Arbeitsverhältnis auflösen.
+
+<sup>2</sup> Bei einer Verurteilung zu einem Verbrechen oder Vergehen gegen die sexuelle Integrität von Kindern, Jugendlichen oder abhängigen Personen darf die Anstellung nicht erfolgen. Bestehende Arbeitsverhältnisse müssen beendet werden.
+
+<sup>3</sup> Für die Auflösung bestehender Arbeitsverhältnisse bei einer Verurteilung wegen eines Verbrechens oder Vergehens gelten §§ 14 ff. sinngemäss.
 
 ###### § 9 Mehrere Funktionen
 
@@ -234,7 +250,7 @@ Der Synodalrat umschreibt, soweit erforderlich, die Richtpositionen und die Vora
 
 <sup>3</sup> Die Arbeitgeberin kann aufgrund der allgemeinen Finanzlage Stufenanstiege und Beförderungen aussetzen.
 
-###### § 30 Lohnberechnung bei Teilzeitverhältnissen
+###### § 30 Lohn-berechnung bei Teilzeitverhältnissen
 
 <sup>1</sup> Die Höhe des Lohnes und sämtlicher Zulagen richtet sich nach dem Grad der Beschäftigung.
 
@@ -302,7 +318,7 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Anliegen der Menschen
 
 <sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
-###### § 40a[^5] Geschenkannahmeverbot
+###### § 40a[^6] Geschenkannahmeverbot
 
 <sup>1</sup> Angestellte dürfen keine Geschenke oder andere Vergünstigungen, die im Zusammenhang mit ihrer dienstlichen Stellung stehen oder stehen könnten, für sich oder andere annehmen oder sich versprechen lassen.
 
@@ -352,7 +368,7 @@ Der Synodalrat regelt die Modalitäten der vorgeschriebenen, erwünschten und fr
 
 ###### § 47 Ferien
 
-<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^6] bis und mit dem Kalenderjahr, in dem sie das 59. Altersjahr vollenden: 5 Wochen ab dem Kalenderjahr, in dem sie das 60. Altersjahr vollenden: 6 Wochen
+<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^7] bis und mit dem Kalenderjahr, in dem sie das 59. Altersjahr vollenden: 5 Wochen ab dem Kalenderjahr, in dem sie das 60. Altersjahr vollenden: 6 Wochen
 
 <sup>2</sup> Der Synodalrat regelt den Vollzug.
 
@@ -394,7 +410,7 @@ Die Angestellten werden im Rahmen der gesetzlichen Bestimmungen auf Kosten der A
 
 ###### § 53 Lohnfortzahlung bei Krankheit und Unfall
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfall im Sinne des Bundesgesetzes über die Unfallversicherung[^7] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfall im Sinne des Bundesgesetzes über die Unfallversicherung[^8] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
 <sup>2</sup> Den Angestellten wird im ersten und zweiten Dienstjahr der Lohn unabhängig des Grades der Arbeitsverhinderung wie folgt ausgerichtet:
 
@@ -407,7 +423,7 @@ Die Angestellten werden im Rahmen der gesetzlichen Bestimmungen auf Kosten der A
 
 <sup>4</sup> Der Lohn kann gekürzt werden, wenn der Unfall oder die Krankheit, welche die Arbeitsunfähigkeit verursachten, von der betroffenen Person absichtlich oder grobfahrlässig herbeigeführt worden oder die Folge einer ausserberuflich bewusst eingegangenen, besonderen Gefährdung ist.
 
-###### § 53a[^5] Verhältnis Lohnfortzahlung und Taggeld
+###### § 53a[^6] Verhältnis Lohnfortzahlung und Taggeld
 
 Übersteigt das ausbezahlte Taggeld den Betrag der Lohnfortzahlung gemäss § 53, so ist der oder dem Angestellten mindestens das volle Taggeld auszurichten.
 
@@ -475,7 +491,7 @@ Streitigkeiten aus privatrechtlichen Arbeitsverhältnissen entscheidet das Zivil
 
 ###### § 65[^3] Rechtsmittel
 
-Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich das Verfahren des Weiterzugs von personalrechtlichen Entscheiden durch das Personal nach dem Verwaltungsrechtspflegegesetz[^8].
+Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich das Verfahren des Weiterzugs von personalrechtlichen Entscheiden durch das Personal nach dem Verwaltungsrechtspflegegesetz[^9].
 
 # 8. Übergangs- und Schlussbestimmungen
 
@@ -539,7 +555,8 @@ Diese Anstellungsordnung ersetzt jene vom 23. Mai 1996. Sie tritt am 1. Januar 2
 [^2]: LS 182.22.
 [^3]: Fassung gemäss B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit 1. September 2019.
 [^4]: SR 220.
-[^5]: Eingefügt durch B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit 1. September 2019.
-[^6]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft seit 1. Januar 2019.
-[^7]: SR 832.20.
-[^8]: LS 175.2.
+[^5]: Eingefügt durch B vom 7. November 2019 (OS 75, 102; ABl 2019-11-22). In Kraft seit 1. Januar 2020.
+[^6]: Eingefügt durch B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit 1. September 2019.
+[^7]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft seit 1. Januar 2019.
+[^8]: SR 832.20.
+[^9]: LS 175.2.
