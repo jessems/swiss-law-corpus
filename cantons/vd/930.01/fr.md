@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "930.01"
 title: "LOI sur l'exercice des activités économiques"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/110342/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/184003/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20623"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2016 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 01.11.2019
+Entrée en vigueur dès le 01.01.2020 (Actuelle)
+Document généré le : 28.02.2020
 
 LOI
 sur l'exercice des activités économiques
@@ -93,14 +93,18 @@ Champ d'application 5, 6
 
 Art. 4
 
-Activités soumises à autorisation 5
+Activités soumises à autorisation 5, 7
 
 1 La loi soumet également à autorisation les activités suivantes :
 
+6
+5
+7
+
 a.
 
-activités à risques au sens de la législation fédérale sur les guides de montagne et les
-organisateurs d'autres activités à risque ;
+activités à risques au sens de la législation fédérale sur les guides de montagne et les organisateurs
+d'autres activités à risque ;
 
 b.
 
@@ -109,8 +113,8 @@ mineurs) ;
 
 c.
 
-exploitation d'une entreprise ou d'une école qui propose les activités prévues à la lettre b du
-présent article ;
+exploitation d'une entreprise ou d'une école qui propose les activités prévues à la lettre b du présent
+article ;
 
 d.
 
@@ -124,15 +128,16 @@ f.
 
 ...
 
-g.
-
-activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à
-l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant ;
-
-6 Modifié par la Loi du 08.12.2015 entrée en vigueur le 01.01.2016
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
 
 2
+
+g.
+
+activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement
+d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant ;
 
 h.
 
@@ -140,8 +145,8 @@ activité soumise à autorisation en vertu de la loi fédérale sur le commerce 
 
 i.
 
-octroi de crédit à la consommation et courtage en crédit au sens de l'article 39 de la loi fédérale
-sur le crédit à la consommation [F] , ainsi que prêt sur gages et achat professionnel a réméré ;
+octroi de crédit à la consommation et courtage en crédit au sens de l'article 39 de la loi fédérale sur
+le crédit à la consommation [F] , ainsi que prêt sur gages et achat professionnel a réméré ;
 
 j.
 
@@ -154,6 +159,10 @@ exploitation d'appareils automatiques mis à disposition du public contre financ
 l.
 
 vente en détail de tabac.
+
+m.
+
+transport de personnes à titre professionnel au sens du droit fédéral.
 [D] Loi fédérale du 23.03.2001 sur le commerce itinérant (RS 943.1)
 
 [F] Loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.1)
@@ -188,10 +197,9 @@ Définitions 6
 
 a.
 
-entreprise : une entité (personne morale, société de personnes et personne physique exerçant
-une activité indépendante) ayant reçu ou devant recevoir un numéro IDE au sens de l'article 3,
-alinéa 1, lettre c de la loi fédérale du 18 juin 2010 sur le numéro fédéral des entreprises
-(LIDE)[K] ;
+entreprise : une entité (personne morale, société de personnes et personne physique exerçant une
+activité indépendante) ayant reçu ou devant recevoir un numéro IDE au sens de l'article 3, alinéa 1,
+lettre c de la loi fédérale du 18 juin 2010 sur le numéro fédéral des entreprises (LIDE)[K] ;
 
 b.
 
@@ -200,15 +208,17 @@ alinéa 3 et 86, alinéa 3 de la loi du 4 juillet 2000 sur les impôts directs c
 
 c.
 
-registre cantonal des entreprises : le registre central répertoriant les entreprises et
-établissements.
+registre cantonal des entreprises : le registre central répertoriant les entreprises et établissements.
 
 2…
-3…
 
-6 Modifié par la Loi du 08.12.2015 entrée en vigueur le 01.01.2016
+6
+
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
 
 3
+
+3…
 
 [K] Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
 
@@ -234,8 +244,8 @@ les entreprises qui exploitent un établissement dans le canton ;
 
 d.
 
-les entreprises propriétaires d'un immeuble sis dans le canton, ou titulaires d'un droit réel
-restreint sur un tel immeuble.
+les entreprises propriétaires d'un immeuble sis dans le canton, ou titulaires d'un droit réel restreint
+sur un tel immeuble.
 
 e.
 
@@ -270,34 +280,37 @@ Données enregistrées 6
 1 Pour chaque entreprise ou établissement, le registre cantonal des entreprises contient les données
 
 suivantes :
+
+6
+
 a.
 
-si l'entreprise est inscrite au registre du commerce, les inscriptions publiques figurant au
-registre principal, selon l'article 10 de l'ordonnance fédérale du 17 octobre 2007 sur le registre
-du commerce (ORC)[N] ;
+si l'entreprise est inscrite au registre du commerce, les inscriptions publiques figurant au registre
+principal, selon l'article 10 de l'ordonnance fédérale du 17 octobre 2007 sur le registre du commerce
+(ORC)[N] ;
 
 b.
 
-les informations publiées dans la Feuille officielle suisse du commerce sur le registre du
-commerce, la faillite, le concordat, les poursuites pour dettes et les appels aux créanciers ;
+les informations publiées dans la Feuille officielle suisse du commerce sur le registre du commerce,
+la faillite, le concordat, les poursuites pour dettes et les appels aux créanciers ;
 
 c.
 
-si l'entreprise est inscrite au registre fédéral d'identification des entreprises (ci-après : registre
-IDE), les caractères clés au sens de l'article 6, alinéa 2, lettre a LIDE[K] et les caractères
-additionnels au sens de l'article 6, alinéa 2, lettre b LIDE et de l'article 9, alinéa 1 de l'ordonnance
-fédérale du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)[O] ;
+si l'entreprise est inscrite au registre fédéral d'identification des entreprises (ci-après : registre IDE),
+les caractères clés au sens de l'article 6, alinéa 2, lettre a LIDE[K] et les caractères additionnels au
+sens de l'article 6, alinéa 2, lettre b LIDE et de l'article 9, alinéa 1 de l'ordonnance fédérale
+du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)[O] ;
 
-6 Modifié par la Loi du 08.12.2015 entrée en vigueur le 01.01.2016
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
 
 4
 
 d.
 
-si l'entreprise ou l'établissement est inscrit au registre fédéral des entreprises et établissements
-de l'Office fédéral de la statistique (ci-après : REE et OFS), les données communiquées en vertu
-des articles 9, alinéa 4 et 10, alinéa 2 de l'ordonnance fédérale du 30 juin 1993 sur le Registre
-des entreprises et des établissements (OREE) [P] ;
+si l'entreprise ou l'établissement est inscrit au registre fédéral des entreprises et établissements de
+l'Office fédéral de la statistique (ci-après : REE et OFS), les données communiquées en vertu des
+articles 9, alinéa 4 et 10, alinéa 2 de l'ordonnance fédérale du 30 juin 1993 sur le Registre des
+entreprises et des établissements (OREE) [P] ;
 
 e.
 
@@ -321,8 +334,7 @@ pour un établissement, la référence au siège de l'entreprise ;
 
 j.
 
-l'identité des personnes exploitant une raison individuelle et des associés de sociétés de
-personnes.
+l'identité des personnes exploitant une raison individuelle et des associés de sociétés de personnes.
 
 2…
 3 La législation sur la protection des données est réservée.
@@ -369,10 +381,6 @@ les entreprises.
 
 [Q] Actuellement Administration cantonale des impôts
 
-6 Modifié par la Loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-5
-
 Art. 9a
 
 Obligation des entreprises 6
@@ -380,6 +388,12 @@ Obligation des entreprises 6
 1 Celui qui exploite de manière permanente une entreprise ou un établissement au sens de l'article 7 est
 
 tenu de s'inscrire au registre cantonal des entreprises et d'annoncer tout changement de situation.
+
+6
+
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+
+5
 
 2 Cette obligation est déjà réalisée lorsque l'entreprise et ses établissements sont inscrits au registre
 
@@ -392,13 +406,13 @@ d'avocat[R] ) ;
 
 b.
 
-de l'inscription au tableau des agents d'affaires brevetés (chapitre II de la loi du 20 mai 1957 sur
-la profession d'agent d'affaires breveté[S] ) ;
+de l'inscription au tableau des agents d'affaires brevetés (chapitre II de la loi du 20 mai 1957 sur la
+profession d'agent d'affaires breveté[S] ) ;
 
 c.
 
-de la délivrance de la patente pour l'exercice du notariat dans le canton (titre II de la loi sur le
-notariat du 29 juin 2004[T] ) ;
+de la délivrance de la patente pour l'exercice du notariat dans le canton (titre II de la loi sur le notariat
+du 29 juin 2004[T] ) ;
 
 d.
 
@@ -412,8 +426,8 @@ du 29 mai 1985 sur la santé publique) ;
 
 f.
 
-de l'inscription au registre des licences et autorisations pour les auberges et les débits de
-boissons (titre II de la loi du 26 mars 2002 sur les auberges et les débits de boissons[V] ) ;
+de l'inscription au registre des licences et autorisations pour les auberges et les débits de boissons
+(titre II de la loi du 26 mars 2002 sur les auberges et les débits de boissons[V] ) ;
 
 g.
 
@@ -427,8 +441,8 @@ du 7 septembre 2010 sur l'agriculture vaudoise[W] ) ;
 
 i.
 
-de l'autorisation pour les pépiniéristes-viticulteurs (chapitre III de la loi du 21 novembre 1973 sur
-la viticulture[X] ) ;
+de l'autorisation pour les pépiniéristes-viticulteurs (chapitre III de la loi du 21 novembre 1973 sur la
+viticulture[X] ) ;
 
 j.
 
@@ -456,14 +470,10 @@ n.
 de l'autorisation d'exploiter des installations d'élimination des déchets (titre II chapitre II de la loi
 du 5 septembre 2006 sur la gestion des déchets[AC] ) ;
 
-6 Modifié par la Loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-6
-
 o.
 
-du permis d'exploiter une carrière (chapitre III, section II de la loi du 24 mai 1988 sur les
-carrières[AD] ) ;
+du permis d'exploiter une carrière (chapitre III, section II de la loi du 24 mai 1988 sur les carrières[AD]
+);
 
 p.
 
@@ -475,6 +485,8 @@ q.
 
 de l'autorisation de former (titre II, chapitre II, section I de la loi du 9 juin 2009 sur la formation
 professionnelle[AF] )
+
+6
 
 3 Le Conseil d'Etat fixe les modalités d'inscription.
 
@@ -531,10 +543,6 @@ Priorité des sources 6
 
 1 Le Conseil d'Etat fixe l'ordre des priorités des sources et les modalités de mise en œuvre du registre.
 
-6 Modifié par la Loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-7
-
 Art. 9d
 
 Communication des données aux autorités 6
@@ -545,6 +553,13 @@ des entreprises[AG] les communique aux autorités cantonales et communales ainsi
 de droit public, dans l'exercice de leurs tâches légales, compte tenu des restrictions prévues par le droit
 fédéral.
 2 Il communique ses données à intervalle régulier au REE.
+
+6
+
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+
+7
+
 3 La communication des données prévues à l'article 9, alinéa 1 LIDE[K] a lieu par l'intermédiaire du
 
 registre cantonal des entreprises.
@@ -587,6 +602,28 @@ l'activité.
 
 dans les 7 jours à l'autorité compétente.
 
+Art. 12a
+
+Compétences en matière de transport de personnes à titre professionnel 7
+
+1 La demande d'autorisation est adressée à l'autorité cantonale pour :
+
+a.
+
+l'activité des chauffeurs pratiquant le transport de personnes à titre professionnel;
+
+b.
+
+l'exploitation d'une entreprise de transport de personnes à titre professionnel;
+
+c.
+
+l'activité exercée par les diffuseurs de courses ayant leur siège en Suisse.
+
+2 La demande d'autorisation d'utilisation accrue du domaine public par les taxis est adressée à la
+
+commune, ou à l'association de communes, en application des articles 18, alinéa 1 et 74a.
+
 Art. 13
 
 Préavis
@@ -596,7 +633,11 @@ Préavis
 d'une loi spéciale, notamment sur la police des étrangers [AH] , sur la protection de l'environnement [AI] ou
 sur les auberges et les débits de boissons [V] .
 
-6 Modifié par la Loi du 08.12.2015 entrée en vigueur le 01.01.2016
+6
+7
+
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
 
 8
 
@@ -740,7 +781,9 @@ Force exécutoire des décisions relatives aux émoluments 5
 exécutoire valent titre de mainlevée définitive au sens de l'article 80 de la loi fédérale sur la poursuite
 pour dettes et la faillite.
 
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
 
 10
 
@@ -767,8 +810,8 @@ l'activité de guide de montagne ;
 
 b.
 
-l'activité de professeur de sports de neige exercée hors du domaine de responsabilité des
-exploitants de remontées mécaniques ;
+l'activité de professeur de sports de neige exercée hors du domaine de responsabilité des exploitants
+de remontées mécaniques ;
 
 c.
 
@@ -817,7 +860,9 @@ Accès limité à certaine zones 5
 
 des activités à risque, notamment pour des raisons de protection de la nature et des eaux.
 
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
 
 11
 
@@ -865,8 +910,8 @@ Condition d'octroi 5
 
 a.
 
-les conditions d'octroi de l'autorisation délivrée à la personne, à l'école ou à l'entreprise
-proposant aux mineurs des prestations au sens de l'article 4, alinéa 1, lettre b de la loi ;
+les conditions d'octroi de l'autorisation délivrée à la personne, à l'école ou à l'entreprise proposant
+aux mineurs des prestations au sens de l'article 4, alinéa 1, lettre b de la loi ;
 
 b.
 
@@ -890,7 +935,9 @@ personnes qui proposent des prestations au sens de l'article 4, alinéa 1, lettr
 cours de perfectionnement et les examens y relatifs, dans leurs domaines respectifs.
 2 Les modalités de la collaboration sont fixées par voie de règlement.
 
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
 
 12
 
@@ -967,8 +1014,11 @@ Conditions de vente
 manière précise dans la publicité. Elles sont en outre affichées visiblement dans le local des ventes et
 lues au début de la vente.
 
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-4 Modifié par la Loi du 16.12.2009 entrée en vigueur le 01.01.2011
+5
+4
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
 
 13
 
@@ -1038,7 +1088,9 @@ soumettent les candidats à un examen professionnel, un examen professionnel sup
 formation équivalente dans le domaine des services financiers.
 2 Le département tient une liste complète de ces écoles.
 
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
 
 14
 
@@ -1090,9 +1142,9 @@ avec faculté ou droit de rachat du vendeur doit être autorisé par le départe
 
 a.
 
-établir, par la production d'un extrait de son casier judiciaire, qu'il n'a pas fait l'objet dans les
-deux ans précédant le dépôt de la demande, de condamnation en relation avec les activités
-définies à l'alinéa 1;
+établir, par la production d'un extrait de son casier judiciaire, qu'il n'a pas fait l'objet dans les deux
+ans précédant le dépôt de la demande, de condamnation en relation avec les activités définies à
+l'alinéa 1;
 
 b.
 
@@ -1130,8 +1182,8 @@ d'assurance;
 
 b.
 
-d'une assurance de garantie, pour autant que la fourniture des prestations d'assurance ne
-dépende pas du versement des primes;
+d'une assurance de garantie, pour autant que la fourniture des prestations d'assurance ne dépende
+pas du versement des primes;
 
 c.
 
@@ -1193,6 +1245,170 @@ l'identité complète de ses fournisseurs.
 
 alimentaires et les objets usuels (BLV 817.01)
 
+Section VIII
+Art. 62a
+
+TRANSPORT DE PERSONNES À TITRE PROFESSIONNEL 7
+
+Compétence 7
+
+1 Le département est l'autorité cantonale compétente pour l'octroi des autorisations définies à l'article
+
+12a, alinéa 1.
+
+Art. 62b
+
+Entreprise de transport de personnes à titre professionnel 7
+
+1 Exploite une entreprise de transport de personnes à titre professionnel toute personne physique ou
+
+morale ayant son siège en Suisse qui offre des courses professionnelles au sens du droit fédéral dans
+le but de réaliser un profit économique régulier au moyen de taxis ou de véhicules de transport avec
+chauffeur (VTC).
+
+Art. 62c
+
+Diffuseurs de courses 7
+
+1 Est un diffuseur de courses au sens de l'article 12a, alinéa 1, lettre c, toute personne physique ou
+
+morale qui sert d'intermédiaire entre un chauffeur et un client par le biais de moyens de transmission
+téléphoniques, informatiques ou autres.
+
+Art. 62d
+
+Conditions d'attribution des courses 7
+
+1 Seules les entreprises de transport de personnes à titre professionnel ainsi que les diffuseurs de
+
+courses qui ont leur siège en Suisse sont autorisés à effectuer ou à attribuer des courses sur le
+territoire cantonal.
+2 Ils ne sont pas autorisés à attribuer des courses sur le territoire cantonal à des chauffeurs :
+
+7
+
+a.
+
+qui ne sont pas au bénéfice des autorisations et permis nécessaires pour exercer leur activité ;
+
+b.
+
+qui ne respectent pas les exigences du droit fédéral applicables au transport de personnes à titre
+professionnel ;
+ou
+
+c.
+
+qui utilisent des véhicules ne répondant pas aux exigences du droit fédéral, de la présente loi ou de
+ses dispositions d'application.
+
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+17
+
+Art. 62e
+
+Autorisations 7
+
+1 Pour obtenir l'autorisation, le requérant doit notamment fournir à l'autorité compétente toute
+
+information attestant de son assujettissement à l'assurance vieillesse et survivants (AVS), de son
+respect aux dispositions du droit du travail, de la conclusion d'une assurance responsabilité civile pour
+le transport de personnes à titre professionnel ainsi que de l'absence de condamnations à raison
+d'infractions pénales graves et intentionnelles protégeant l'intégrité physique ou sexuelle, d'infractions
+à la LFStup, d'infraction à la législation sur la circulation routière. L'autorité compétente vérifie que
+l'immatriculation du véhicule corresponde à son lieu de stationnement (art. 11 LCR).
+2 Pour obtenir l'autorisation, le requérant doit fournir à l'autorité compétente les modèles de contrats. Il
+
+tient ensuite à disposition de l'autorité compétente les contrats en vigueur. Ceux-ci sont soumis à la
+forme écrite, au droit suisse et prévoient un for en Suisse. Le requérant devra suivre une formation
+portant sur le cadre légal cantonal dont le département fixe les modalités.
+3 Le requérant fournit à l'autorité compétente la preuve que les taxis et les VTC respectent les
+
+limitations d'émissions de CO2 établies dans le règlement d'exécution, au plus tard trois ans après
+l'entrée en vigueur de la présente loi. Il tient ensuite à disposition de l'autorité compétente les
+documents attestant du respect de ces limitations.
+4 Durant toute la durée de la validité de l'autorisation, le département est habilité à vérifier si les
+
+conditions d'octroi, notamment l'assujettissement à l'AVS, sont remplies. Il peut consulter les registres
+officiels correspondants à cet effet.
+5 Les autorisations accordées sont valables sur l'entier du territoire cantonal sous réserve des règles
+
+communales prévues conformément à l'article 74a.
+
+6 Le département reconnaît les autorisations délivrées par un autre canton aux conditions du droit
+
+fédéral. Si les exigences fixées par le canton d'origine pour l'octroi de l'autorisation sont inférieures à
+celles du droit vaudois, le département veille à ce que les conditions manquantes soient remplies avant
+de délivrer ou renouveler les autorisations.
+7 Les véhicules de transport avec chauffeur (VTC) arborent un identifiant.
+8 Le règlement d'exécution fixe les modalités.
+
+Art. 62f
+
+Durée de validité des autorisations 7
+
+1 Le règlement d'exécution fixe la durée de validité des autorisations.
+
+Art. 62g
+
+Registre des autorisations 7
+
+1 Le département tient un registre informatique concernant :
+
+7
+
+a.
+
+les chauffeurs pratiquant le transport de personnes à titre professionnel ;
+
+b.
+
+les entreprises de transport de personnes à titre professionnel ;
+
+c.
+
+les diffuseurs de courses.
+
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+18
+
+2 Les communes enregistrent les autorisations qu'elles délivrent en application de l'article 18, alinéa 1
+
+et sont responsables de la mise à jour des données correspondantes.
+
+3 L'autorité communale en charge des autorisations en matière de transport de personnes à titre
+
+professionnel bénéficie d'un accès au registre. Elle est responsable des données qu'elle traite en
+application de l'alinéa 2.
+4 Sur requête motivée, le département peut accorder un accès au registre à d'autres autorités.
+5 Le registre n'est pas public.
+6 Le règlement d'exécution fixe les modalités.
+
+Art. 62h
+
+Obligation de renseigner 7
+
+1 Les entreprises de transport à titre individuel, les diffuseurs de courses et les chauffeurs fourniront à
+
+l'autorité d'exécution tous les renseignements nécessaires à l'application de la présente loi et aux
+contrôles.
+
+2 Les entreprises de transport professionnel de personnes et les diffuseurs de courses adressent à
+
+l'autorité compétente la liste complète de leurs chauffeurs. Ils lui adressent chaque année la liste
+réactualisée de leurs chauffeurs.
+
+3 Ils conserveront pendant deux ans, au siège de l'entreprise en Suisse toutes les données utiles aux
+
+fins desdits contrôles.
+
+4 Sur demande, les documents seront présentés ou envoyés à l'autorité compétente.
+5 Les données sont traitées avec la confidentialité requise par les dispositions applicables en matière
+
+de protection des données.
+
 Chapitre III
 
 Autorisations délivrées par la préfecture 5
@@ -1222,6 +1438,13 @@ Installations
 1 Les installations qui ne sont pas soumises à la LCI [AP] doivent faire l'objet d'un contrôle régulier
 
 attesté par l'entreprise qui les a produites ou qui les met à disposition du public.
+7
+5
+
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+19
 
 2 Une attestation d'assurance responsabilité civile doit être produite lors de leur utilisation.
 
@@ -1248,10 +1471,6 @@ Emolument
 habilitations peut être rétrocédé aux communes lorsqu'elles apportent la preuve d'une surveillance
 effectuée.
 2 Le montant rétrocédé ne peut pas dépasser le 50 % de l'émolument perçu par la préfecture.
-
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-17
 
 Section II
 Art. 66a
@@ -1295,6 +1514,12 @@ auprès de la municipalité du lieu de situation du point de vente.
 
 2 La municipalité transmet la demande à la préfecture, accompagnée de son préavis.
 
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+20
+
 Art. 66d
 
 Début de la vente en détail 5
@@ -1323,14 +1548,10 @@ a.
 le requérant n'a pas fait l'objet, dans les deux ans précédant le dépôt de la demande, d'une
 condamnation pénale en relation avec la vente en détail de tabac ;
 
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-18
-
 b.
 
-le requérant n'a pas donné lieu, dans les deux ans précédant le dépôt de la demande, à une
-sanction administrative en rapport avec la vente en détail de tabac.
+le requérant n'a pas donné lieu, dans les deux ans précédant le dépôt de la demande, à une sanction
+administrative en rapport avec la vente en détail de tabac.
 
 Art. 66g
 
@@ -1371,14 +1592,20 @@ Interdiction de remise et de vente de tabac 5
 
 1 Sont interdites :
 
+5
+
 a.
 
 la remise ou la vente de tabac à une personne mineure ;
 
 b.
 
-la remise ou la vente de tabac à une personne majeure, s'il y a lieu de penser que celle-ci s'en
-procure pour une personne mineure.
+la remise ou la vente de tabac à une personne majeure, s'il y a lieu de penser que celle-ci s'en procure
+pour une personne mineure.
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+21
 
 2 Le personnel de vente contrôle l'âge des clients et clientes. Il peut à cette fin exiger la présentation
 
@@ -1412,10 +1639,6 @@ sur chaque page de son site internet dédiée à la vente de tabac.
 a.
 
 la vente de tabac aux personnes de moins de 18 ans révolus est interdite ;
-
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-19
 
 b.
 
@@ -1459,6 +1682,12 @@ Emolument de surveillance 5
 effectifs relatifs au travail des administrations communales et cantonale occasionné par la
 surveillance ordinaire des points de vente en détail de tabac.
 
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+22
+
 Art. 66n
 
 Interdiction temporaire de vente 5
@@ -1470,7 +1699,8 @@ et communales en rapport avec la vente en détail de tabac ou la lutte contre le
 
 Chapitre IV
 
-Autorisation délivrée par la commune
+Autorisation délivrée par la commune ou l'association de
+communes 7
 
 Section I
 
@@ -1485,10 +1715,6 @@ commune du lieu de situation du commerce.
 [AQ] Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du
 
 commerce (BLV 930.01.1)
-
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-20
 
 Art. 68
 
@@ -1515,10 +1741,13 @@ Conditions pour l'octroi de l'autorisation
 
 1 Pour obtenir l'autorisation, le requérant doit remplir les conditions suivantes :
 
+5
+7
+
 a.
 
-établir, par la production d'un extrait de son casier judiciaire, qu'il n'a pas fait l'objet dans les
-deux ans précédant le dépôt de la demande, de condamnation en relation avec le commerce;
+établir, par la production d'un extrait de son casier judiciaire, qu'il n'a pas fait l'objet dans les deux
+ans précédant le dépôt de la demande, de condamnation en relation avec le commerce;
 
 b.
 
@@ -1530,8 +1759,13 @@ c.
 
 d.
 
-s'il n'est pas suisse, fournir une autorisation d'établissement, à ce défaut, une autorisation du
-service de l'emploi lui permettant d'exercer l'activité motivant sa demande.
+s'il n'est pas suisse, fournir une autorisation d'établissement, à ce défaut, une autorisation du service
+de l'emploi lui permettant d'exercer l'activité motivant sa demande.
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+23
 
 2 S'il s'agit d'une société, le requérant, qu'il soit gérant, directeur ou administrateur doit produire, en sus
 
@@ -1560,8 +1794,6 @@ l'obtention préalable d'une autorisation délivrée par la commune du lieu de s
 objets usuels [AR] et la loi fédérale sur les jeux de hasard et les maisons de jeu [AS] sont réservées.
 3 Le règlement [AJ] fixe les modalités d'application.
 
-21
-
 [V] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
 
 [AJ] Règlement du 17.12.2014 d’application de la loi du 31.05.2005 sur l’exercice des activités
@@ -1586,7 +1818,60 @@ Vente de tabac 5
 
 Art. 74
 
+Section III
+Art. 74a
+
 …5
+
+TRANSPORT DE PERSONNES À TITRE PROFESSIONNEL 7
+Principe 7
+
+1 Les communes ou associations de communes définissent pour leur territoire les modalités de
+
+l'utilisation accrue du domaine public par les taxis.
+
+5
+7
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+24
+
+2 Est considérée comme taxi, l'activité de transport de personnes à titre professionnel ayant obtenu une
+
+autorisation cantonale qui bénéficie d'une autorisation communale permettant un usage accru du
+domaine public.
+
+3 Les communes ou associations de communes autorisent l'activité de taxi sur leur territoire aux seuls
+
+chauffeurs et entreprises de transport de personnes à titre professionnel disposant d'une autorisation
+cantonale qui satisfont aux conditions minimales suivantes :
+a.
+
+ils offrent une complémentarité en matière de service public ;
+
+b.
+
+ils prennent part à un service de piquet 24/24 et 7/7 ;
+
+c.
+
+ils sont affiliés à un seul diffuseur de courses, le cas échéant désigné par l'autorité communale, si le
+règlement communal le prévoit.
+
+4 Elles peuvent limiter le nombre total d'autorisations délivrées pour leur territoire au regard des
+
+exigences d'une bonne gestion du domaine public.
+
+5 Le règlement communal ou intercommunal détermine notamment le montant de la taxe qui peut être
+
+prélevée.
+
+6 Outre l'usage accru du domaine public, les taxis autorisés peuvent prétendre à l'utilisation de
+
+l'enseigne " taxi ". Seuls les taxis peuvent prétendre au droit de sillonner les rues à la recherche de
+clients et de prendre en charge ceux qui les hèlent si le règlement communal le prévoit.
 
 Titre IV
 
@@ -1630,16 +1915,13 @@ le montant total des espèces effectivement remises;
 
 3.
 
-les montants et les échéances de versements incombant à l'emprunteur au bénéficiaire du
-crédit;
+les montants et les échéances de versements incombant à l'emprunteur au bénéficiaire du crédit;
+
+25
 
 4.
 
 les éventuelles conditions de prélèvement du bénéficiaire de crédit.
-
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-22
 
 Art. 77
 
@@ -1713,7 +1995,7 @@ droit privé qui lui est applicable.
 
 contrevenant aux articles 79 et 81.
 
-23
+26
 
 Art. 83
 
@@ -1739,8 +2021,7 @@ assure la surveillance de la presse (journaux, radio, télévision) et d'interne
 
 b.
 
-est compétent pour dénoncer toute infraction à l'ordonnance fédérale sur l'indication des prix
-(ci-après : OIP) ;
+est compétent pour dénoncer toute infraction à l'ordonnance fédérale sur l'indication des prix (ciaprès : OIP) ;
 
 c.
 
@@ -1758,8 +2039,8 @@ veiller à l'observation des dispositions de l'OIP [I] sur leur territoire ;
 
 b.
 
-dénoncer les infractions à l'OIP constatées sur leur territoire et adresser copie de leurs rapports
-de dénonciation au département ;
+dénoncer les infractions à l'OIP constatées sur leur territoire et adresser copie de leurs rapports de
+dénonciation au département ;
 
 c.
 
@@ -1767,8 +2048,7 @@ adresser des avertissements aux contrevenants ;
 
 d.
 
-procurer au département tous les renseignements nécessaires à l'accomplissement de sa
-tâche.
+procurer au département tous les renseignements nécessaires à l'accomplissement de sa tâche.
 [I] Ordonnance du 11.12.1978 sur l’indication des prix (RS 942.211)
 
 Section III
@@ -1789,13 +2069,15 @@ Tâches communales
 
 1 Les communes sont chargées de :
 
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-24
-
 a.
 
+5
+
 veiller à l'observation des dispositions légales mentionnées à l'article 86;
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+27
 
 b.
 
@@ -1804,8 +2086,7 @@ transmission de leurs rapports;
 
 c.
 
-procurer au département tous les renseignements nécessaires à l'accomplissement de sa
-tâche.
+procurer au département tous les renseignements nécessaires à l'accomplissement de sa tâche.
 
 Section IV
 Art. 88
@@ -1860,14 +2141,11 @@ Tâches communales 5
 
 1 Les communes sont chargées de :
 
+5
+
 a.
 
-veiller à l'observation des dispositions légales mentionnées aux articles 88a à 88c de la
-présente loi ;
-
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-25
+veiller à l'observation des dispositions légales mentionnées aux articles 88a à 88c de la présente loi ;
 
 b.
 
@@ -1876,6 +2154,10 @@ adresser des avertissements aux contrevenants ;
 c.
 
 dénoncer toute infraction à l'interdiction de mettre des solariums à dispositions des mineurs.
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+28
 
 Titre V
 
@@ -1929,12 +2211,6 @@ de recours auprès du Tribunal cantonal, conformément à la loi sur la procédu
 2…
 3…
 
-1 Modifié par le Décret du 12.06.2007 entré en vigueur le 01.01.2008
-2 Modifié par la Loi du 28.10.2008 entrée en vigueur le 01.01.2009
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-26
-
 Section II
 Art. 93
 
@@ -1944,6 +2220,17 @@ Droit d'inspection
 1 L'autorité compétente a, en tout temps, le droit d'inspecter les locaux de vente, ainsi que d'accéder
 
 aux lieux où s'exercent les activités économiques soumises à la présente loi.
+
+1
+2
+5
+
+Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+29
+
 2 Le contrôle peut également avoir lieu sous forme de sondage.
 
 Art. 94
@@ -2001,11 +2288,6 @@ c.
 
 les films ou les jeux-vidéos.
 
-3 Modifié par la Loi du 19.05.2009 entrée en vigueur le 01.01.2011
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-27
-
 Art. 98b
 
 Utilisation des résultats 5
@@ -2013,10 +2295,14 @@ Utilisation des résultats 5
 1 Les résultats des achats tests ne peuvent être utilisés dans des procédures pénales et
 
 administratives que si :
+
+3
+5
+
 a.
 
-les adolescents enrôlés et les personnes qui détiennent l'autorité parentale sur ceux-ci ont
-donné leur accord écrit quant à leur participation aux achats tests ;
+les adolescents enrôlés et les personnes qui détiennent l'autorité parentale sur ceux-ci ont donné
+leur accord écrit quant à leur participation aux achats tests ;
 
 b.
 
@@ -2024,13 +2310,17 @@ les achats tests ont été organisés par les autorités ou une organisation sp�
 
 c.
 
-il a été examiné que les adolescents enrôlés conviennent pour l'engagement prévu et qu'ils y ont
-été suffisamment préparés ;
+il a été examiné que les adolescents enrôlés conviennent pour l'engagement prévu et qu'ils y ont été
+suffisamment préparés ;
+
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+30
 
 d.
 
-les adolescents ont rempli leur tâche de manière anonyme et ont été accompagnés par un
-adulte ;
+les adolescents ont rempli leur tâche de manière anonyme et ont été accompagnés par un adulte ;
 
 e.
 
@@ -2085,10 +2375,6 @@ compter du moment de l'infraction.
 
 3 La complicité et la négligence sont punissables.
 
-5 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-28
-
 Art. 100
 
 Droits éludés
@@ -2098,8 +2384,8 @@ Droits éludés
 payer ces droits :
 a.
 
-celui qui exerce une activité économique sans avoir l'autorisation exigée par la loi, quand bien
-même il ne remplit pas les conditions prévues pour obtenir cette autorisation;
+celui qui exerce une activité économique sans avoir l'autorisation exigée par la loi, quand bien même
+il ne remplit pas les conditions prévues pour obtenir cette autorisation;
 
 b.
 
@@ -2108,6 +2394,12 @@ celui qui exerce une activité économique autre que celle désignée sur l'auto
 2 Le préfet communique sa décision au département et à la commune qui peut, dans certains cas
 
 justifiés, réduire le chiffre des droits éludés dus.
+
+5
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+31
 
 Titre VII
 Art. 101
@@ -2140,12 +2432,38 @@ la loi du 26 septembre 1989 sur les maîtres de ski;
 
 -
 
-l'arrêté du 15 décembre 1947 sur les collectes, ventes et manifestations destinées à des
-oeuvres de bienfaisance ou d'utilité publique.
+l'arrêté du 15 décembre 1947 sur les collectes, ventes et manifestations destinées à des oeuvres de
+bienfaisance ou d'utilité publique.
 
 2 Un délai de deux ans dès l'entrée en vigueur de la présente loi est prévu pour la mise en oeuvre des
 
 dispositions relatives aux accompagnateurs en montagne.
+
+Art. 101a
+
+Dispositions transitoires de la loi du 12 mars 2019 7
+
+1 Le registre des autorisations prévu à l'article 62g est mis en oeuvre dans un délai de deux ans dès
+
+l'entrée en vigueur de la loi du 12 mars 2019.
+
+2 Les demandes d'autorisation déposées avant l'entrée en vigueur de la loi du 12 mars 2019, et pour
+
+lesquelles aucune décision d'autorisation n'a encore été rendue, sont soumises au nouveau droit. Les
+demandes d'autorisation de transport de personnes à titre professionnel au sens de l'article 12a, alinéa
+1 qui sont pendantes au moment de l'entrée en vigueur de la loi du 12 mars 2019 sont soumises au
+nouveau droit. Les autorités communales les transmettent sans délai au département.
+3 Les communes adaptent leur réglementation dans un délai d'un an dès l'entrée en vigueur de la loi du
+
+12 mars 2019.
+
+4 Les détenteurs d'une autorisation de transport de personnes à titre professionnel délivrée en
+
+application d'une réglementation communale doivent déposer les demandes d'autorisations
+cantonales requises en application du nouveau droit dans un délai de 6 mois dès l'entrée en vigueur de
+la loi du 12 mars 2019. Ils sont autorisés à poursuivre leur activité conformément à l'autorisation en
+vigueur au moment du dépôt de leur demande jusqu'à l'entrée en force de la décision cantonale rendue
+en application du nouveau droit.
 
 Art. 102
 
@@ -2155,7 +2473,13 @@ Abrogation
 
 -
 
+7
+
 la loi du 18 novembre 1935 sur la police du commerce;
+
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+32
 
 -
 
@@ -2174,7 +2498,6 @@ le décret du 25 septembre 1996 abrogeant la loi du 26 septembre 1989 sur les ma
 
 l'arrêté du 11 juillet 1979 d'application dans le Canton de Vaud de l'ordonnance fédérale du 11
 décembre 1978 sur l'indication des prix;
-29
 
 -
 
@@ -2186,8 +2509,8 @@ la loi du 26 septembre 1989 sur les maîtres de ski;
 
 -
 
-l'arrêté du 15 décembre 1947 sur les collectes, ventes et manifestations destinées à des
-oeuvres de bienfaisance ou d'utilité publique;
+l'arrêté du 15 décembre 1947 sur les collectes, ventes et manifestations destinées à des oeuvres de
+bienfaisance ou d'utilité publique;
 
 -
 
@@ -2195,13 +2518,13 @@ le règlement du 11 juillet 1979 concernant la surveillance des prix;
 
 -
 
-l'arrêté du 8 janvier 2003 d'exécution dans le Canton de Vaud de la loi fédérale du 23 mars 2001
-sur le commerce itinérant;
+l'arrêté du 8 janvier 2003 d'exécution dans le Canton de Vaud de la loi fédérale du 23 mars 2001 sur
+le commerce itinérant;
 
 -
 
-l'arrêté du 18 février 2004 d'exécution dans le Canton de Vaud de la loi fédérale du 23 mars 2001
-sur le crédit à la consommation.
+l'arrêté du 18 février 2004 d'exécution dans le Canton de Vaud de la loi fédérale du 23 mars 2001 sur
+le crédit à la consommation.
 
 Art. 103
 
@@ -2212,4 +2535,4 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-30
+33
