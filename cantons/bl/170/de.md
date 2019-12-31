@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170"
 title: "Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2019-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170/versions/2344/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170/versions/4525/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2998"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Gerichte \*
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 22.02.2001 (Stand 01.04.2019)
+Vom 22.02.2001 (Stand 01.01.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -66,9 +66,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die Stellvertretung der Präsidien erfolgt in erster Linie durch die Präsidien und Vizepräsidien desselben Gerichts. Vorbehalten bleiben § 4 Abs. 1<sup>bis</sup> und § 17 Abs. 3.
 
-<sup>2</sup> Ist bei längerfristiger Verhinderung eines erstinstanzlichen Präsidiums die Stellvertretung nach Absatz 1 nicht möglich, kann die Geschäftsleitung mit deren Einverständnis Präsidien oder Vizepräsidien anderer Gerichte für eine Dauer von bis zu 6 Monaten als befristete Stellvertretung einsetzen.
+<sup>2</sup> Ist bei längerfristiger Verhinderung eines erstinstanzlichen Präsidiums die Stellvertretung nach Abs. 1 nicht möglich, kann die Geschäftsleitung mit deren Einverständnis Präsidien oder Vizepräsidien anderer Gerichte für eine Dauer von bis zu 6 Monaten als befristete Stellvertretung einsetzen.
 
-<sup>3</sup> Sofern beim Landrat ein Antrag auf Wahl eines ausserordentlichen Präsidiums gemäss § 5 gestellt worden ist, kann ein Einsatz gemäss Absatz 2 durch die Geschäftsleitung maximal bis zum Amtsantritt des durch den Landrat gewählten ausserordentlichen Präsidiums verlängert werden.
+<sup>3</sup> Sofern beim Landrat ein Antrag auf Wahl eines ausserordentlichen Präsidiums gemäss § 5 gestellt worden ist, kann ein Einsatz gemäss Abs. 2 durch die Geschäftsleitung maximal bis zum Amtsantritt des durch den Landrat gewählten ausserordentlichen Präsidiums verlängert werden.
 
 ###### § 5 Ausserordentliche Mitglieder der Gerichte
 
@@ -101,7 +101,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> ... \*
 
-<sup>3</sup> Das Kantonsgericht untersteht der Oberaufsicht des Parlamentes. \*
+<sup>3</sup> Das Kantonsgericht untersteht der Oberaufsicht des Parlaments. \*
 
 ###### § 9 Organisation der Spruchkörper \*
 
@@ -133,14 +133,14 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Die Gerichtskonferenz nimmt folgende Aufgaben wahr:
 
-- a. sie erlässt die Verordnung über die Gebühren der Gerichte, die Verordnung über die Tarife im unentgeltlichen Mediationsverfahren und das Gerichtsverwaltungsreglement;
-- b. sie erlässt auf Antrag der Anwaltsaufsichtskommission die Tarifordnung für die Anwältinnen und Anwälte;
-- c. sie verabschiedet Vorlagen an den Landrat sowie Vernehmlassungen über Verfassungs-, Gesetzes- bzw. Dekretsänderungen, welche die Gerichtsorganisation betreffen;
-- d. sie behandelt weitere Geschäfte von übergeordneter Tragweite, welche ihr von der Geschäftsleitung vorgelegt werden.
+- a. Sie erlässt die Verordnung über die Gebühren der Gerichte, die Verordnung über die Tarife im unentgeltlichen Mediationsverfahren und das Gerichtsverwaltungsreglement.
+- b. Sie erlässt auf Antrag der Anwaltsaufsichtskommission die Tarifordnung für die Anwältinnen und Anwälte.
+- c. Sie verabschiedet Vorlagen an den Landrat sowie Vernehmlassungen über Verfassungs-, Gesetzes- bzw. Dekretsänderungen, welche die Gerichtsorganisation betreffen.
+- d. Sie behandelt weitere Geschäfte von übergeordneter Tragweite, welche ihr von der Geschäftsleitung vorgelegt werden.
 
 ###### § 12 \* Geschäftsleitung
 
-<sup>1</sup> Die Geschäftsleitung besteht aus einem Präsidium aus jeder Abteilung des Kantonsgerichts, sowie einem Mitglied und einem Ersatzmitglied aus dem Kreise der erstinstanzlichen Präsidien.
+<sup>1</sup> Die Geschäftsleitung besteht aus 1 Präsidium aus jeder Abteilung des Kantonsgerichts sowie 1 Mitglied und 1 Ersatzmitglied aus dem Kreise der erstinstanzlichen Präsidien.
 
 <sup>2</sup> Die Geschäftsleitung vertritt die Gerichte unter Einbezug der betroffenen Präsidien im Verkehr nach aussen. \*
 
@@ -148,16 +148,16 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>3</sup> Die Geschäftsleitung nimmt insbesondere folgende Aufgaben wahr: \*
 
-- a. sie nimmt die ihr in diesem Gesetz übertragenen Anstellungen vor;
-- b. sie reiht nach vorgängiger Anhörung die erstinstanzlichen Gerichtspräsidien gestützt auf den Einreihungsplan und die Modellumschreibungen in eine Lohnklasse ein und weist ihnen eine Anlauf- oder Erfahrungsstufe zu;
-- c. \* sie erstellt den Aufgaben- und Finanzplan der Gerichte zuhanden des Regierungsrates und des Landrates und erstellt die Stellenpläne;
-- d. sie erlässt bei Uneinigkeit Regeln über die Zuweisung der Geschäfte innerhalb der Gerichte;
-- e. sie bereitet die Geschäfte der Gerichtskonferenz vor;
-- f. sie schlägt dem Landrat die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes vom 20. Mai 1996[^2] über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts zur Wahl vor;
-- g. \* sie erlässt das Geschäfts- und Organisationsreglement sowie die Stellenpläne der Gerichte und richterlichen Behörden und kann an den erstinstanzlichen Gerichten ein vorsitzendes Präsidium bezeichnen, sofern sich ein erstinstanzliches Gericht auf kein solches einigt;
-- h. \* sie verabschiedet jährlich den Bericht der Gerichte zuhanden des Landrates;
-- i. \* sie wählt die Mitglieder der Anwaltsaufsichtskommission und erlässt auf deren Antrag das Prüfungsreglement sowie die Verordnung über die Gebühren zum Anwaltsgesetz;
-- j. \* sie sorgt im Rahmen ihrer Führungsverantwortung für ein zweckmässiges Controlling.
+- a. Sie nimmt die ihr in diesem Gesetz übertragenen Anstellungen vor.
+- b. \* Sie weist den erstinstanzlichen Gerichtspräsidien nach vorgängiger Anhörung und gestützt auf das Personalrecht den Anfangslohn zu.
+- c. \* Sie erstellt den Aufgaben- und Finanzplan der Gerichte zuhanden des Regierungsrats und des Landrats und erstellt die Stellenpläne.
+- d. Sie erlässt bei Uneinigkeit Regeln über die Zuweisung der Geschäfte innerhalb der Gerichte.
+- e. Sie bereitet die Geschäfte der Gerichtskonferenz vor.
+- f. Sie schlägt dem Landrat die Einzelrichterinnen und Einzelrichter gemäss § 3 Abs. 2 des kantonalen Gesetzes vom 20. Mai 1996[^2] über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts zur Wahl vor.
+- g. \* Sie erlässt das Geschäfts- und Organisationsreglement sowie die Stellenpläne der Gerichte und richterlichen Behörden und kann an den erstinstanzlichen Gerichten ein vorsitzendes Präsidium bezeichnen, sofern sich ein erstinstanzliches Gericht auf kein solches einigt.
+- h. \* Sie verabschiedet jährlich den Bericht der Gerichte zuhanden des Landrats.
+- i. \* Sie wählt die Mitglieder der Anwaltsaufsichtskommission und erlässt auf deren Antrag das Prüfungsreglement sowie die Verordnung über die Gebühren zum Anwaltsgesetz.
+- j. \* Sie sorgt im Rahmen ihrer Führungsverantwortung für ein zweckmässiges Controlling.
 
 <sup>4</sup> Sie hört vorgängig die betroffenen Gerichte an.
 
@@ -205,27 +205,27 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Der Kanton ist in folgende 15 Friedensrichterkreise eingeteilt:
 
-- 1 Aesch, umfassend die Gemeinden Aesch und Pfeffingen,
-- 2 Reinach, umfassend die Gemeinde Reinach,
-- 3 Allschwil, umfassend die Gemeinden Allschwil und Schönenbuch,
-- 4 Binningen, umfassend die Gemeinden Binningen und Bottmingen,
-- 5 Arlesheim, umfassend die Gemeinden Arlesheim und Münchenstein,
-- 6 Birsfelden, umfassend die Gemeinden Birsfelden und Muttenz,
-- 7 Oberwil, umfassend die Gemeinden Biel-Benken, Ettingen, Oberwil und Therwil,
-- 8 Laufen, umfassend die Gemeinden Blauen, Brislach, Burg im Leimental, Dittingen, Duggingen, Grellingen, Laufen, Liesberg, Nenzlingen, Roggenburg, Röschenz, Wahlen und Zwingen,
-- 9 Liestal, umfassend die Gemeinden Lausen und Liestal,
-- 10 Bubendorf, umfassend die Gemeinden Bubendorf, Lupsingen, Ramlinsburg, Seltisberg und Ziefen,
-- 11 Frenkendorf, umfassend die Gemeinden Arisdorf, Frenkendorf, Füllinsdorf, Giebenach und Hersberg,
-- 12 Pratteln, umfassend die Gemeinden Augst und Pratteln,
-- 13 Sissach, umfassend die Gemeinden Böckten, Buckten, Diepflingen, Häfelfingen, Itingen, Känerkinden, Läufelfingen, Nusshof, Rümlingen, Sissach, Tenniken, Thürnen, Wintersingen, Wittinsburg und Zunzgen,
-- 14 Gelterkinden, umfassend die Gemeinden Anwil, Buus, Gelterkinden, Hemmiken, Kilchberg, Maisprach, Oltingen, Ormalingen, Rickenbach, Rothenfluh, Rünenberg, Tecknau, Wenslingen und Zeglingen,
+- 1 Aesch, umfassend die Gemeinden Aesch und Pfeffingen;
+- 2 Reinach, umfassend die Gemeinde Reinach;
+- 3 Allschwil, umfassend die Gemeinden Allschwil und Schönenbuch;
+- 4 Binningen, umfassend die Gemeinden Binningen und Bottmingen;
+- 5 Arlesheim, umfassend die Gemeinden Arlesheim und Münchenstein;
+- 6 Birsfelden, umfassend die Gemeinden Birsfelden und Muttenz;
+- 7 Oberwil, umfassend die Gemeinden Biel-Benken, Ettingen, Oberwil und Therwil;
+- 8 Laufen, umfassend die Gemeinden Blauen, Brislach, Burg im Leimental, Dittingen, Duggingen, Grellingen, Laufen, Liesberg, Nenzlingen, Roggenburg, Röschenz, Wahlen und Zwingen;
+- 9 Liestal, umfassend die Gemeinden Lausen und Liestal;
+- 10 Bubendorf, umfassend die Gemeinden Bubendorf, Lupsingen, Ramlinsburg, Seltisberg und Ziefen;
+- 11 Frenkendorf, umfassend die Gemeinden Arisdorf, Frenkendorf, Füllinsdorf, Giebenach und Hersberg;
+- 12 Pratteln, umfassend die Gemeinden Augst und Pratteln;
+- 13 Sissach, umfassend die Gemeinden Böckten, Buckten, Diepflingen, Häfelfingen, Itingen, Känerkinden, Läufelfingen, Nusshof, Rümlingen, Sissach, Tenniken, Thürnen, Wintersingen, Wittinsburg und Zunzgen;
+- 14 Gelterkinden, umfassend die Gemeinden Anwil, Buus, Gelterkinden, Hemmiken, Kilchberg, Maisprach, Oltingen, Ormalingen, Rickenbach, Rothenfluh, Rünenberg, Tecknau, Wenslingen und Zeglingen;
 - 15 Waldenburg, umfassend die Gemeinden Arboldswil, Bennwil, Bretzwil, Diegten, Eptingen, Hölstein, Lampenberg, Langenbruck, Lauwil, Liedertswil, Niederdorf, Oberdorf, Reigoldswil, Titterten und Waldenburg.
 
 ###### § 19 Friedensrichterinnen und Friedensrichter
 
 <sup>1</sup> Für jeden Friedensrichterkreis werden 2 Friedensrichterinnen oder Friedensrichter gewählt. Die Geschäftsleitung des Kantonsgerichts kann die Wahl weiterer Friedensrichterinnen oder Friedensrichter anordnen.
 
-<sup>2</sup> Die Friedensrichterinnen und Friedensrichter haben ihren Sitz am Wohnsitz, sofern die Geschäftsleitung des Kantonsgerichts nicht etwas anderes bestimmt.
+<sup>2</sup> Die Friedensrichterinnen und Friedensrichter haben ihren Sitz am Wohnsitz, sofern die Geschäftsleitung des Kantonsgerichts nicht etwas Anderes bestimmt.
 
 <sup>3</sup> Die Geschäftsleitung des Kantonsgerichts bezeichnet für jeden Friedensrichterkreis eine geschäftsführende Friedensrichterin oder einen geschäftsführenden Friedensrichter. Sie oder er ist für den ordentlichen Gang der Geschäfte innerhalb des Friedensrichterkreises verantwortlich.
 
@@ -251,7 +251,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 21 \* Organisation und Zusammensetzung
 
-<sup>1</sup> Das Zwangsmassnahmengericht besteht aus einem Präsidium.
+<sup>1</sup> Das Zwangsmassnahmengericht besteht aus 1 Präsidium.
 
 <sup>2</sup> Die Präsidien des Strafgerichts üben die Funktion des Zwangsmassnahmengerichts gemäss Art. 18 der Schweizerischen Strafprozessordnung[^3] im jährlichen Turnus aus. Diese Funktion wird als zur Aufgabe gehörend bezeichnet.
 
@@ -287,7 +287,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - a. die Anstellung der Mitarbeiterinnen und Mitarbeiter des Gerichts;
 - b. die Geschäfts- und Personalführung innerhalb des Gerichts;
 - c. die Einteilung der Kammern und Abteilungen, deren Besetzung sowie die Zuweisung der Geschäfte;
-- d. \* die Erstellung des Aufgaben- und Finanzplanes und der Jahresrechnung des Gerichts;
+- d. \* die Erstellung des Aufgaben- und Finanzplans und der Jahresrechnung des Gerichts;
 - e. die Aufgaben der Gerichtskanzlei.
 
 <sup>2</sup> Die Gerichte nehmen die Justizverwaltung selbständig wahr, soweit nicht andere Organe zuständig sind.
@@ -343,7 +343,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - b. \* aus allen Abteilungspräsidien das Kantonsgerichtspräsidium und das Kantonsgerichtsvizepräsidium, welche nicht der gleichen Abteilung angehören;
 - c. \* die Präsidien, die Vizepräsidien und die Mitglieder des Strafgerichts, des Steuer- und Enteignungsgerichts und der Zivilkreisgerichte sowie die Mitglieder des Jugendgerichts;
 - d. die ausserordentlichen Präsidien, die ausserordentlichen Vizepräsidien und die ausserordentlichen Mitglieder der Gerichte;
-- e. \* auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts.
+- e. \* auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzelrichterinnen und Einzelrichter gemäss § 3 Abs. 2 des kantonalen Gesetzes über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts.
 
 <sup>3</sup> ... \*
 
@@ -377,7 +377,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - b. die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter des Kantonsgerichts;
 - c. die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter der erstinstanzlichen Gerichte auf Antrag des betroffenen Gerichts.
 
-<sup>2</sup> Die Geschäftsleitung des Kantonsgerichts kann die Zuständigkeit zur Anstellung der in Absatz 1 Buchstaben b-c genannten Personen auf das betreffende Gericht übertragen.
+<sup>2</sup> Die Geschäftsleitung des Kantonsgerichts kann die Zuständigkeit zur Anstellung der in Abs. 1 Bst. b–c genannten Personen auf das betreffende Gericht übertragen.
 
 ###### § 33 Wahl- und Anstellungsvoraussetzungen
 
@@ -430,7 +430,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 36 \* Ausschlussgründe
 
-<sup>1</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber sind, soweit es sich nicht um zivil- oder strafrechtliche Verfahren handelt, von der Ausübung ihres Amtes ausgeschlossen: \*
+<sup>1</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber sind, soweit es sich nicht um zivil- oder strafrechtliche Verfahren handelt, von der Ausübung ihres Amts ausgeschlossen: \*
 
 - a. bei eigener Beteiligung, das heisst in eigener Sache oder in einer Sache, von deren Behandlung oder Entscheid die betreffende Person einen Vorteil oder Nachteil zu erwarten hat;
 - b. in Sachen der Ehegattin oder des Ehegatten sowie der eingetragenen Partnerin oder des eingetragenen Partners, auch wenn die Ehe oder die eingetragene Partnerschaft durch Tod oder Scheidung bzw. gerichtlich aufgelöst ist, der oder des Verlobten und der Lebenspartnerin oder des Lebenspartners;
@@ -481,7 +481,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 40 Öffentlichkeit der Parteiverhandlungen, Ausnahmen
 
-<sup>1</sup> Die Parteiverhandlungen der Gerichte sind unter Vorbehalt der Absätze 2 und 3 öffentlich. \*
+<sup>1</sup> Die Parteiverhandlungen der Gerichte sind unter Vorbehalt der Abs. 2 und 3 öffentlich. \*
 
 <sup>2</sup> In folgenden Verfahren sind ausschliesslich die Parteien zu den Parteiverhandlungen zugelassen:
 
@@ -490,18 +490,18 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - c. \* ...
 - d. vor dem Steuergericht;
 - e. in Sozialversicherungssachen;
-- f. in anderen Verfahren, wenn es in privatem oder öffentlichem Interesse geboten erscheint. Bis zur Hauptverhandlung entscheidet darüber das Präsidium, während der Hauptverhandlung das Gericht. Das Präsidium beziehungsweise das Gericht kann die Medien unter Erteilung von Auflagen zulassen.
+- f. in anderen Verfahren, wenn es in privatem oder öffentlichem Interesse geboten erscheint. Bis zur Hauptverhandlung entscheidet darüber das Präsidium, während der Hauptverhandlung das Gericht. Das Präsidium bzw. das Gericht kann die Medien unter Erteilung von Auflagen zulassen.
 
 <sup>3</sup> Für Verfahren vor Jugendgericht sind die Bestimmungen der Schweizerischen Jugendstrafprozessordnung[^7] massgeblich. \*
 
 ###### § 41 Öffentlichkeit der Urteilsberatungen, Ausnahmen
 
-<sup>1</sup> Öffentliche Urteilsberatungen finden unter Vorbehalt von Absatz 2 in folgenden Verfahren statt:
+<sup>1</sup> Öffentliche Urteilsberatungen finden unter Vorbehalt von Abs. 2 in folgenden Verfahren statt:
 
 - a. in Zivilsachen;
 - b. in Verfassungs- und Verwaltungssachen.
 
-<sup>2</sup> In Verfahren gemäss § 40 Absatz 2 sind nur die Parteien zu den Urteilsberatungen zugelassen.
+<sup>2</sup> In Verfahren gemäss § 40 Abs. 2 sind nur die Parteien zu den Urteilsberatungen zugelassen.
 
 <sup>3</sup> Nicht öffentlich und unter Ausschluss der Parteien finden die Urteilsberatungen in folgenden Verfahren statt:
 
@@ -526,11 +526,11 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 <sup>2</sup> Sie ermahnen Personen, welche die Sitzungen stören oder sich auf andere Weise ungebührlich verhalten. In schweren Fällen und im Wiederholungsfall können sie den Verantwortlichen:
 
 - a. das Wort entziehen, oder
-- b. sie von der Sitzung ausschliessen und soweit nötig von der Polizei wegführen lassen.
+- b. sie von der Sitzung ausschliessen und, soweit nötig, von der Polizei wegführen lassen.
 
-<sup>3</sup> Die Vorsitzenden der Gerichte können Ordnungsbussen bis zu CHF 1'000 auferlegen.
+<sup>3</sup> Die Vorsitzenden der Gerichte können Ordnungsbussen bis zu CHF 1'000.– auferlegen.
 
-<sup>4</sup> Entscheide gemäss den Absätzen 2 und 3 sind endgültig.
+<sup>4</sup> Entscheide gemäss den Abs. 2 und 3 sind endgültig.
 
 <sup>5</sup> Für Angeklagte in Strafverfahren, die von der Sitzung ausgeschlossen werden, gelten die Bestimmungen der Schweizerischen Strafprozessordnung[^8] über das verschuldete Fernbleiben von der Hauptverhandlung. \*
 
@@ -554,9 +554,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein staatlich anerkannter Feiertag, so endet die Frist am nächstfolgenden Werktag. Als Feiertage im Sinne dieser Bestimmung gelten auch Tage, an denen die Büros der kantonalen Verwaltung ganztägig geschlossen sind.
 
-<sup>3</sup> Die Frist ist eingehalten, wenn die Handlung während ihres Laufes vorgenommen wird. Schriftliche Eingaben und Geldsendungen müssen spätestens am letzten Tag der Frist bei der Bestimmungsstelle eingetroffen oder für sie der schweizerischen Post übergeben sein.
+<sup>3</sup> Die Frist ist eingehalten, wenn die Handlung während ihres Laufs vorgenommen wird. Schriftliche Eingaben und Geldsendungen müssen spätestens am letzten Tag der Frist bei der Bestimmungsstelle eingetroffen oder für sie der schweizerischen Post übergeben sein.
 
-<sup>4</sup> Bei schriftlichen Eingaben und Geldsendungen, die innert Frist erfolgen, aber an eine nicht zuständige basellandschaftliche Gerichts- oder Verwaltungsbehörde gerichtet sind, gilt die Frist als eingehalten. Die Weiterleitung an die zuständige Behörde erfolgt unverzüglich und von Amtes wegen.
+<sup>4</sup> Bei schriftlichen Eingaben und Geldsendungen, die innert Frist erfolgen, aber an eine nicht zuständige basellandschaftliche Gerichts- oder Verwaltungsbehörde gerichtet sind, gilt die Frist als eingehalten. Die Weiterleitung an die zuständige Behörde erfolgt unverzüglich und von Amts wegen.
 
 ## 3.7 Gerichtsentscheid, Urteilsbegründung
 
@@ -594,15 +594,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 52 Gebühren und Entschädigungen
 
-<sup>1</sup> Die Gerichte können für ihre Verrichtungen Gebühren bis CHF 60'000 erheben. \*
+<sup>1</sup> Die Gerichte können für ihre Verrichtungen Gebühren bis CHF 60'000.– erheben. \*
 
 <sup>2</sup> Die Höhe der Gebühren richtet sich nach dem Wert und der Bedeutung der Sache sowie nach dem Arbeits- und dem Zeitaufwand.
 
-<sup>3</sup> Die Gebühren können ausnahmsweise bis auf CHF 500'000 erhöht werden, wenn: \*
+<sup>3</sup> Die Gebühren können ausnahmsweise bis auf CHF 500'000.– erhöht werden, wenn: \*
 
-- a. die Akten umfangreich sind,
-- b. komplizierte rechtliche oder tatsächliche Verhältnisse vorliegen,
-- c. der Streitwert besonders hoch ist,
+- a. die Akten umfangreich sind;
+- b. komplizierte rechtliche oder tatsächliche Verhältnisse vorliegen;
+- c. der Streitwert besonders hoch ist;
 - d. Strafsachen mit zivilen Adhäsionsklagen verbunden werden.
 
 <sup>4</sup> Das Kantonsgericht erlässt einen Gebührentarif.
@@ -611,7 +611,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 53 Kostenrechnungen abgeschlossener Verfahren
 
-<sup>1</sup> Kostenrechnungen abgeschlossener Verfahren sind Verfügungen im Sinne von Art. 80 Absatz 2 des Bundesgesetzes vom 11. April 1889 / 16. Dezember 1994[^10] über Schuldbetreibung und Konkurs und im Sinne von Art. 2 des Konkordats vom 28. Oktober 1971[^11] über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche gleichgestellt.
+<sup>1</sup> Kostenrechnungen abgeschlossener Verfahren sind Verfügungen im Sinne von Art. 80 Abs. 2 des Bundesgesetzes vom 11. April 1889[^10] über Schuldbetreibung und Konkurs und im Sinne von Art. 2 des Konkordats vom 28. Oktober 1971[^11] über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche gleichgestellt.
 
 ###### § 53a \* Nachzahlungspflicht
 
@@ -638,7 +638,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 <sup>1</sup> Es werden aufgehoben
 
 - 1. Gerichtsverfassungsgesetz: Das Gesetz vom 30. Oktober 1941[^12] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz).
-- 2. Landratsbeschluss betreffend die Besetzung der Staatsanwaltschaft und des Untersuchungsamtes Arlesheim: Der Landratsbeschluss vom 29. Dezember 1941[^13] betreffend die Besetzung der Staatsanwaltschaft und des Untersuchungsamtes Arlesheim.
+- 2. Landratsbeschluss betreffend die Besetzung der Staatsanwaltschaft und des Untersuchungsamts Arlesheim: Der Landratsbeschluss vom 29. Dezember 1941[^13] betreffend die Besetzung der Staatsanwaltschaft und des Untersuchungsamts Arlesheim.
 - 3. Landratsbeschluss betreffend die Zahl der Staatsanwälte: Der Landratsbeschluss vom 15. November 1971[^14] betreffend die Zahl der Staatsanwälte.
 - 4. Gesetz betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs: Das Gesetz vom 28. Juni 1897[^15] betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs.
 
@@ -695,13 +695,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 57 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^96].
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.[^96]
 
 GS 34.0161
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5037)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/28373)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -835,6 +835,8 @@ GS 34.0161
 | 17.05.2018 | 01.01.2019 | § 33 Abs. 4 | eingefügt | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 33 Abs. 5 | eingefügt | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
+| 16.01.2020 | 01.01.2020 | § 12 Abs. 3, Bst. b. | geändert | GS 2020.025 |
+| 16.01.2020 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2020.025 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -867,6 +869,7 @@ GS 34.0161
 | § 12 Abs. 2 | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
 | § 12 Abs. 2<sup>bis</sup> | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | § 12 Abs. 3 | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
+| § 12 Abs. 3, Bst. b. | 16.01.2020 | 01.01.2020 | geändert | GS 2020.025 |
 | § 12 Abs. 3, Bst. c. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
 | § 12 Abs. 3, Bst. g. | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
 | § 12 Abs. 3, Bst. h. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
@@ -968,9 +971,10 @@ GS 34.0161
 | Anhang 1 | 03.12.2015 | 01.04.2018 | Inhalt geändert | GS 2016.031 |
 | Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.063 |
 | Anhang 1 | 17.05.2018 | 01.01.2019 | Inhalt geändert | GS 2018.069 |
+| Anhang 1 | 16.01.2020 | 01.01.2020 | Inhalt geändert | GS 2020.025 |
 
 [^1]: In der Volksabstimmung vom 10. Juni 2001 angenommen.
-[^2]: GS 32.581, SGS 112
+[^2]: SGS 112
 [^3]: SR 312.0
 [^4]: SR 312.0
 [^5]: SR 272
@@ -980,8 +984,8 @@ GS 34.0161
 [^9]: SR 272
 [^10]: SR 281.1
 [^11]: SR 281.22
-[^12]: GS 18.672, SGS 170
-[^13]: GS 18.700, SGS 170.1
+[^12]: GS 18.672
+[^13]: GS 18.700
 [^14]: GS 24.610, SGS 170.2
 [^15]: GS 14.388, SGS 171
 [^16]: GS 33.0091, SGS 108
