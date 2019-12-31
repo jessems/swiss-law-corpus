@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/44307/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/44310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum Gesetz über die
 Familienzulagen (ABzKFZG)
-Vom 28. Oktober 2008 (Stand 1. Januar 2018)
+Vom 28. Oktober 2008 (Stand 1. Januar 2020)
 
 Von der Regierung erlassen am 28. Oktober 2008
 
@@ -90,7 +90,7 @@ Auszahlung durch die Arbeitgebenden
 Die Arbeitgebenden haben die Kinderzulagen in der Regel monatlich auszuzahlen.
 Kommen sie ihren Pflichten nicht nach, richtet die Familienausgleichskasse die Zulagen selbst aus.
 2
-Zahlen die Arbeitgebenden die Zulagen mit dem Lohn aus, haben sie diese ziffern mässig auszuscheiden und als solche zu bezeichnen.
+Zahlen die Arbeitgebenden die Zulagen mit dem Lohn aus, haben sie diese ziffernmässig auszuscheiden und als solche zu bezeichnen.
 Art. 7
 Rückvergütung für ausbezahlte Familienzulagen
 1
@@ -169,7 +169,7 @@ Art. 12
 Statistik
 1
 Die kantonale Kasse erhebt die statistischen Daten im Sinne von Artikel 20 der
-Verordnung über die Familienzulagen (FamZV) 1) bei den Familienausgleichskassen.
+Verordnung über die Familienzulagen (FamZV)1) bei den Familienausgleichskassen.
 
 3. Finanzierung und Lastenausgleich
 Art. 13
@@ -216,8 +216,7 @@ Verzugszinsen auf Beiträgen.
 2
 Die Bewertung der Aktiven und Passiven richtet sich nach den für die AHV-Ausgleichskassen geltenden Richtlinien.
 3
-Die Ausgleichsabgabe beträgt 0.07 Prozent der beitragspflichtigen Lohnsummen
-respektive der gemäss Artikel 16 Absatz 4 FamZG plafonierten AHV-beitragspflichtigen Einkommen. *
+Die Ausgleichsabgabe beträgt 0.1 Prozent der beitragspflichtigen Lohnsummen respektive der gemäss Artikel 16 Absatz 4 FamZG plafonierten AHV-beitragspflichtigen Einkommen. *
 
 4. Rechtspflege
 Art. 16
@@ -274,6 +273,7 @@ Beschluss
 22.04.2014
 22.04.2014
 24.10.2017
+12.11.2019
 
 Inkrafttreten
 01.01.2009
@@ -289,6 +289,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2018
+01.01.2020
 
 Element
 Erlass
@@ -303,6 +304,7 @@ Art. 15 Abs. 3
 Art. 18
 Art. 13 Abs. 1
 Art. 13 Abs. 2
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 
 Änderung
@@ -319,9 +321,11 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2017-036
+2019-023
 
 7
 
@@ -341,6 +345,7 @@ Art. 13 Abs. 2
 Art. 14
 Art. 15 Abs. 3
 Art. 15 Abs. 3
+Art. 15 Abs. 3
 Art. 18
 
 8
@@ -358,6 +363,7 @@ Beschluss
 18.12.2012
 18.12.2012
 24.10.2017
+12.11.2019
 18.12.2012
 
 Inkrafttreten
@@ -373,6 +379,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2018
+01.01.2020
 01.01.2013
 
 Änderung
@@ -388,8 +395,10 @@ geändert
 totalrevidiert
 geändert
 geändert
+geändert
 totalrevidiert
 
 AGS Fundstelle
 2017-036
+2019-023
 -
