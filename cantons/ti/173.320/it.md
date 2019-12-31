@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "173.320"
-title: "Decreto esecutivo sull’indennità di rincaro 2019"
+title: "Decreto esecutivo sull’indennità di rincaro 2020"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/105369/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/105371/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20134"
 format: "pdf"
 ---
@@ -12,28 +12,36 @@ format: "pdf"
 173.320
 
 Decreto esecutivo
-sull’indennità di rincaro 2019
-(del 19 dicembre 2018)
+sull’indennità di rincaro 2020
+(del 18 dicembre 2019)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 –
+–
 
 visto l’art. 44 della legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio
-2017 (LStip),
-–
-visto l’art. 1 della legge sugli onorari dei magistrati del 14 maggio 1973,
-considerato il
-indice nazionale dei prezzi al consumo del punti 99.0
+2017 (LStip);
+visto l’art. 1 della legge sugli onorari dei magistrati del 14 maggio 1973;
+
+– considerato il
 seguente dato:
-mese di novembre 2018 (tabella 2010)
+
+indice nazionale dei prezzi
+al consumo del mese di
+novembre 2019
+(tabella 2010)
+
+punti
+98.9
+
 decreta:
 Art. 1
 
-Per il 2019 non è riconosciuto alcun rincaro.
+Per il 2020 non è riconosciuto alcun rincaro.
 
 Art. 2
 
-Gli stipendi per il 2019 sono così definiti:
+Gli stipendi per il 2020 sono così definiti:
 
 Classe
 1
@@ -103,7 +111,7 @@ fr. 204’142.–
 fr. 212’902.–
 fr. 221’851.–
 
-Gli onorari dei magistrati per il 2019 sono così definiti:
+Gli onorari dei magistrati per il 2020 sono così definiti:
 
 Giudici del Tribunale di appello
 Procuratore generale
@@ -126,13 +134,12 @@ fr. 166'595.–
 fr. 144'938.–
 
 Art. 4
-Le pensioni base dei magistrati pensionati entrati in carica prima del 1° gennaio 1986 e
-dei loro superstiti, quelle dei Consiglieri di Stato pensionati e quelle dei loro superstiti, acquisite al
-31 dicembre 2018, rimangono invariate.
+Le pensioni base dei magistrati pensionati entrati in carica prima del 1° gennaio 1986 e dei
+loro superstiti, quelle dei Consiglieri di Stato pensionati e quelle dei loro superstiti, acquisite al 31
+dicembre 2019, rimangono invariate.
 Art. 5
 Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra in
-vigore il 1° gennaio 2019.
+vigore il 1° gennaio 2020.
 
-Pubblicato nel BU 2018, 469.
-
+Pubblicato nel BU 2019, 436.
 1
