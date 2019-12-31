@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SO"
 number: "618.112.23"
-title: "Anpassung der Gebäudeversicherungswerte an die Baukosten: Index für 2019"
+title: "Anpassung der Gebäudeversicherungswerte an die Baukosten: Index für 2020"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/78229/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/78231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15691"
 format: "pdf"
 ---
@@ -12,32 +12,27 @@ format: "pdf"
 618.112.23
 Anpassung der
 Gebäudeversicherungswerte an die
-Baukosten: Index für 2019
-Vom 25. Oktober 2018 (Stand 1. Januar 2019)
+Baukosten: Index für 2020
+Vom 28. Oktober 2019 (Stand 1. Januar 2020)
 
 Die Verwaltungskommission der Solothurnischen Gebäudeversicherung
 (SGV)
-gestützt auf § 26 des Gesetzes über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe (Gebäudeversicherungsgesetz) vom 24. September 1972 1) in Verbindung mit § 2 Buchstabe e der
-Vollzugsverordnung zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe (Verordnung zum Gebäudeversicherungsgesetz) vom 13. Januar 1987 2) sowie auf den Stand des
-Baupreisindexes Espace Mittelland von 141,9 Punkten am 1. April 2018 als
-Basiswert
+gestützt auf § 26 des Gesetzes über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe (Gebäudeversicherungsgesetz) vom 24. September 1972[1]) in Verbindung mit § 2 Buchstabe e der
+Vollzugsverordnung zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe (Verordnung zum Gebäudeversicherungsgesetz) vom 13. Januar 1987[2]) sowie auf den Stand des
+Zürcher Baukostenindexes von 138,3 Punkten am 1. April 2019 als Basiswert
 beschliesst:
 § 1
 1
-Die Gesamtversicherungssummen aller Gebäude für das Jahr 2019 werden
-wie bisher 140 % (Basis 1988 / 100) betragen.
+Die Gesamtversicherungssummen aller Gebäude für das Jahr 2020 werden
+weiterhin 140 % (Basis 1988 / 100 %) betragen.
 § 2
-1
 Die Direktion der SGV wird mit dem Vollzug dieses Beschlusses beauftragt.
-Inkrafttreten am 1. Januar 2019.
-Publiziert im Amtsblatt vom 16. November 2018.
 
-1)
-2)
+1
 
-BGS 618.111.
-BGS 618.112.
+Inkrafttreten am 1. Januar 2020.
+Publiziert im Amtsblatt vom 20. Dezember 2019.
 
-GS 2018, 24
+GS 2019, 49
 
 1
