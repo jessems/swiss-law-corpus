@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.3"
 title: "RÈGLEMENT sur l'imposition de la famille"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a8911b69-ce93-4a5c-af16-4364d3f17d36/html"
+version: "2020-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/86e5eca5-21fc-4e6e-b75e-2fe85aaf27ea/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18618"
 format: "portal-html"
 ---
@@ -61,15 +61,15 @@ ou
 
 lorsqu'ils sont frappés d'une incapacité de gain rendant nécessaire des frais de garde de l'enfant par des tiers.
 
-<sup>3</sup> La déduction est accordée pour des enfants qui n'ont pas encore atteint leur 14ème anniversaire. Elle correspond aux frais prouvés, engendrés par la garde des enfants par un tiers, mais ne peut excéder 7000 francs par enfant.
+<sup>3</sup> La déduction est accordée pour des enfants qui n'ont pas encore atteint leur 14ème anniversaire. Elle correspond aux frais prouvés, engendrés par la garde des enfants par un tiers, mais ne peut excéder 9100 francs par enfant.
 
 ###### Art. 4 Parent célibataire, veuf, divorcé ou parent marié imposé séparément[^5]
 
 <sup>1</sup> Les dispositions prévues pour les parents mariés s'appliquent par analogie au parent célibataire, veuf, divorcé ou imposé séparément (art. 10 LI[^1] ) qui vit en ménage commun avec un enfant mineur dont il assure l'entretien complet. Les alinéas 2 et 3 demeurent réservés.
 
-<sup>2</sup> Lorsque des parents divorcésou imposés séparément (art. 10 LI) exercent en commun l'autorité parentale sur leur enfant mineur, chacun d'eux peut faire valoir les frais de garde prouvés jusqu'à concurrence de 3500 francs au maximum, pour autant qu'ils assument la garde de l'enfant dans une mesure comparable. Le versement de contributions déductibles pour l'entretien de l'enfant est sans effet.
+<sup>2</sup> Lorsque des parents divorcés ou imposés séparément (art. 10 LI) exercent en commun l'autorité parentale sur leur enfant mineur, chacun d'eux peut faire valoir les frais de garde prouvés jusqu'à concurrence de 4550 francs au maximum, pour autant qu'ils assument la garde de l'enfant dans une mesure comparable. Le versement de contributions déductibles pour l'entretien de l'enfant est sans effet.
 
-<sup>3</sup> Les parents non mariés vivant en ménage communpeuvent chacun faire valoir les frais de garde prouvés jusqu'à concurrence de 3500 francs au maximum :
+<sup>3</sup> Les parents non mariés vivant en ménage commun peuvent chacun faire valoir les frais de garde prouvés jusqu'à concurrence de 4550 francs au maximum :
 
 - en cas d'exercice conjoint de l'autorité parentale sur leur enfant mineur dont ils assurent l'entretien complet
 - en l'absence d'autorité parentale conjointe, à condition qu'il existe des contributions déductibles versées pour l'entretien de l'enfant.
