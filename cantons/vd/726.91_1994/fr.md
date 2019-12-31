@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "726.91_1994"
 title: "ACCORD intercantonal sur les marchés publics"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/123105/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/199290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22161"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 (Actuelle)
-Document généré le : 18.12.2019
+Entrée en vigueur dès le 01.01.2020 (Actuelle)
+Document généré le : 15.02.2021
 
 ACCORD
 intercantonal sur les marchés publics [A]
@@ -21,14 +21,13 @@ intercantonal sur les marchés publics [A]
 du 25 novembre 1994
 Par décret du 24.06.1996 (R 1996, p. 185) le Grand Conseil a autorisé le Conseil d'Etat à
 adhérer au présent accord, lequel y a adhéré par arrêté du 05.11.1997 (R 1997, p. 622).
-
 décrète
 [A] RS 172.056.4 ; ROLF 1956, p.1488. L'article 8 du décret d'adhésion du canton
 
-du 24.06.1996 précise an outre : Le Conseil d'Etat décide de soumettre les communes vaudoises
-à l'accord intercantonal sur les marchés publics à partir des valeurs-seuil dudit accord pour les
-marchés auxquels l'Etat participe financièrement et pour autant que la réciprocité soit assurée
-par l'autre canton.
+du 24.06.1996 précise an outre : Le Conseil d'Etat décide de soumettre les communes vaudoises à
+l'accord intercantonal sur les marchés publics à partir des valeurs-seuil dudit accord pour les
+marchés auxquels l'Etat participe financièrement et pour autant que la réciprocité soit assurée par
+l'autre canton.
 
 Section I
 Art. 1
@@ -629,18 +628,11 @@ Entrée en vigueur 1
 1 L'accord, dès que deux cantons au moins y auront adhéré, entrera en vigueur lors de sa publication
 
 dans le Recueil officiel des lois fédérales et, pour les cantons qui y adhèrent ultérieurement, lors de la
-publication de leur adhésion dans ledit Recueil [B] .
+publication de leur adhésion dans ledit Recueil .
 2 Il en est de même des compléments et modifications apportés à l'accord.
 3 L'accord du 25 novembre 1994 reste en vigueur dans sa version initiale pour tous les cantons qui
 
 n'auront pas adhéré à ses modifications du 15 mars 2001.
-[B] ROLF 1996 p.1438
-
-1
-
-Modifié par le accord du 15.03.2001 entré en vigueur le 01.09.2004
-
-8
 
 Art. 22
 
@@ -650,141 +642,177 @@ Droit transitoire
 
 son entrée en vigueur.
 
+1
+
+Modifié par le accord du 15.03.2001 entré en vigueur le 01.09.2004
+
+8
+
 2 En cas de dénonciation, le présent accord continue à s'appliquer à la passation de marchés dont
 
 l'appel d'offres ou l'invitation à déposer une demande de participation sont publiés avant la fin de
 l'année civile pour laquelle la dénonciation est applicable.
 
-Annexes 1, 2, 3, 4, 5
-1. Valeurs seuils AIMP 2018-2019
+Annexes 1, 2, 3, 4, 5, 6
+1. Valeurs seuils AIMP 2020-2021
 
 1
 2
 3
 4
 5
+6
 
 Modifié par le accord du 15.03.2001 entré en vigueur le 01.09.2004
 Modifié par le accord du 21.11.2011 entré en vigueur le 01.01.2012
 Modifié par le accord du 20.12.2013 entré en vigueur le 01.01.2014
 Modifié par le accord du 05.12.2015 entré en vigueur le 01.01.2016
 Modifié par le accord du 11.12.2017 entré en vigueur le 01.01.2018
+Modifié par le accord du 11.12.2019 entré en vigueur le 01.01.2020
 
 9
 
 Valeurs seuils AIMP
-2018-2019
+2020-2021
 
-
+Berne, le 11 décembre 2019
 
-%HUQHOHGpFHPEUH
-
-
-
-&RPPXQLFDWLRQ9DOHXUVVHXLOV$,03SRXUOHVDQQpHV
-
-
-/HVYDOHXUVVHXLOVGHO¶$FFRUGLQWHUFDQWRQDOVXUOHVPDUFKpVSXEOLFVGXPDUV $,03 UHVWHQWOHV
-PrPHVDXVVLSRXUOHVDQQpHV/HVYDOHXUVVHXLOVYDODEOHVVRQWLQGLTXpHVFLDSUqV/DWD[H
-VXUODYDOHXUDMRXWpHQ¶HVWSDVSULVHHQFRQVLGpUDWLRQSRXUO¶HVWLPDWLRQGHODYDOHXUGXPDUFKp DUWDO
-WHU$,03 
-
-/HVYDOHXUVVHXLOVGHOD&RQIpGpUDWLRQUHVWHQWpJDOHPHQWOHVPrPHV
-
-0HLOOHXUHVVDOXWDWLRQV
-
-$XWRULWpLQWHUFDQWRQDOHSRXUOHV
-PDUFKpVSXEOLFV$L0S
-
-/DSUpVLGHQWH
-
-
-
--DFTXHOLQHGH4XDWWUR
-
-
-
+Communication: Valeurs-seuils AIMP pour les années 2020/2021
+Les valeurs-seuils de l’Accord intercantonal sur les marchés publics du 15 mars 2001 (AIMP 2001) restent
+les mêmes aussi pour les années 2020/2021. Les valeurs-seuils valables sont indiquées ci-après. Les
+valeurs-seuils de la Confédération restent également les mêmes.
+En ce qui concerne les valeurs-seuils de l’Accord intercantonal sur les marchés publics révisé du 15 novembre 2019 (AIMP 2019), il y a lieu de tenir compte de la note de bas de page 1.
+La taxe sur la valeur ajoutée n’est pas prise en considération pour l’estimation de la valeur du marché
+(art. 7 al. 1ter AIMP).
+Meilleures salutations
+Autorité intercantonale pour les
+marchés publics AIMP
+Le président désigné
 
-/DVHFUpWDLUHJpQpUDOH
-
-&KULVWD+RVWHWWOHU
+La secrétaire générale
 
-Valeurs-seuils et procédures applicables aux marchés non soumis aux traités internationaux
-(annexe 2)
-
-&RQVWUXFWLRQ
-6HUYLFHV
-&KDPSG¶DSSOLFD
-)RXUQLWXUHV
-YDOHXUVVHXLOVHQ&+) 
-YDOHXUVVHXLOV
-YDOHXUVVHXLOV
-WLRQ
-HQ&+) 
-HQ&+) 
-
-
-
+Stephan Attiger
+
+Mirjam Bütler
+
+Valeurs-seuils et procédures applicables aux marchés non soumis aux traités internationaux (annexe 2)
+Champ d’application
+
+1
+
+Fournitures
+(valeurs-seuils
+en CHF)
+
+Construction
+(valeurs-seuils en CHF)
+
+Services
+(valeurs-seuils
+en CHF)
+
 Second œuvre
+
 Gros œuvre
+
 Procédure de gré
-MXVTX¶j¶
-MXVTX¶j¶
-MXVTX¶j¶
-MXVTX¶j¶
 à gré
+
+en dessous de
+100’0001
+
+en dessous de
+150’000
+
+en dessous de
+150’000
+
+en dessous de
+300’000
+
 Procédure sur
-MXVTX¶j¶
-MXVTX¶j¶
-MXVTX¶j 
-MXVTX¶j¶
 invitation
 Procédure ouverte
-GqV¶
-GqV¶
-GqV¶
-GqV¶
 / sélective
-
-
 
-
+en dessous de
+250’000
 
-
-
+en dessous de
+250’000
+
+en dessous de
+250'000
+
+en dessous de
+500’000
+
+dès 250’000
+
+dès 250’000
+
+dès 250’000
+
+dès 500’000
+
+Pour les cantons ayant adhéré à l’AIMP révisé (AIMP 2019), c’est la mention "en dessous de 150'000"
+qui est valable dorénavant.
+
+Autorité intercantonale pour les
+
+Maison des cantons
+
+Tél 031 320 16 90
+
+marchés publics AIMP
+
+Speichergasse 6
+
+info@dtap.ch
+
+Case postale, 3001 Berne
+
+www.dtap.ch
 
 Valeurs-seuils selon les dispositions des traités internationaux (annexe 1)
 a. Accord relatif aux marchés publics (OMC)
-
-$GMXGLFDWHXU
-9DOHXUVVHXLOVHQ&+)
-9DOHXUVVHXLOVHQ'76 
-Marchés
-de construction
-Fournitures
-Prestations de service
-(valeur totale)
-  &+)
- &+)
- &+)
-Cantons 
-  '76 
- '76 
- '76 
+Adjudicateur
+
+Cantons
 Autorités et entreprises publiques dans
 les secteurs de l'eau,
-de l'énergie, des transports et des télécommunications 
+de l'énergie, des transports et des télécommunications
 b.
 
-  &+)
-  '76 
+Valeurs-seuils en CHF
+(Valeurs-seuils en DTS)
+Marchés
+de construction
+(valeur totale)
+8'700'000 CHF
+(5'000'000 DTS)
 
- &+)
- '76 
+Fournitures
 
-
+Prestations de service
+
+350'000 CHF
+(200'000 DTS)
+
+350'000 CHF
+(200'000 DTS)
+
+8'700'000 CHF
+(5'000'000 DTS)
+
+700'000 CHF
+(400'000 DTS)
+
+700'000 CHF
+(400'000 DTS)
+
 En vertu de l’accord entre la Communauté européenne et la Confédération, les adjudicateurs suivants sont également soumis aux dispositions des traités internationaux
-$GMXGLFDWHXU
+Adjudicateur
 
 Communes / districts
 Entreprises privées
@@ -792,72 +820,64 @@ disposant d'un droit
 spécial ou exclusif,
 dans les secteurs de
 l'eau, de l'énergie et
-du transport 
+du transport
 Entreprises publiques
 ou privées ayant des
 droits spéciaux ou exclusifs dans le secteur
 du transport ferroviaire
 et dans le secteur
 énergétique (approvisionnement en gaz et
-en chaleur) 
+en chaleur)
 Entreprises publiques ou privées
 ayant des droits spéciaux et exclusifs
 dans le secteur des
 télécommunications*
 
-
-
-
-
- &+)
- '76 
-
-9DOHXUVVHXLOVHQ&+)
-9DOHXUVVHXLOVHQ(XUR 
+Valeurs-seuils en CHF
+(Valeurs-seuils en Euro)
 Marchés
 de construction
 (valeur totale)
-  &+)
-  (XUR 
+8'700'000 CHF
+(6'000'000 Euro)
 
 Fournitures
 
-Prestations de service
+Prestations de service
 
- &+)
- (XUR 
+350'000 CHF
+(240'000 Euro)
 
- &+)
- (XUR 
+350'000 CHF
+(240'000 Euro)
 
-  &+)
- ¶(XUR 
+8'700'000 CHF
+(6'000’0000 Euro)
 
- &+)
- (XUR 
+700'000 CHF
+(480'000 Euro)
 
- &+)
- (XUR 
+700'000 CHF
+(480'000 Euro)
 
-  &+)
-  (XUR 
+8'000'000 CHF
+(5'000'000 Euro)
 
- &+)
- (XUR 
+640'000 CHF
+(400'000 Euro)
 
- &+)
- (XUR 
+640'000 CHF
+(400'000 Euro)
 
-¶ &+)
-  (XUR 
+8’000'000 CHF
+(5'000'000 Euro)
 
- &+)
- (XUR 
+960'000 CHF
+(600'000 Euro)
 
- &+)
- (XUR 
+960'000 CHF
+(600'000 Euro)
 
-&HVHFWHXUHVWH[HPSWp RUGRQQDQFHGX'(7(&VXUO¶H[HPSWLRQGXGURLWGHVPDUFKpVSXEOLFVVSpFLD
-OHPHQWDQQH[H±56 
+* Ce secteur est exempté (ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111)
 
-
+-2-
