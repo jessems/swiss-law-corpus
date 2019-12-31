@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/38192/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/38194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 II A/6/2
 Personalverordnung
 (PV)
-Vom 6. Juli 2017 (Stand 1. August 2017)
+Vom 6. Juli 2017 (Stand 1. Januar 2020)
 
 Der Regierungsrat,
 gestützt auf das Personalgesetz1) und die Lohnverordnung2),
@@ -2271,6 +2271,7 @@ Kilometerentschädigung für Dienstfahrten:
 mit dem Privatauto: 70 Rp./km;
 2.
 mit dem Motorrad: 35 Rp./km;
+3. * mit dem Elektro-Bike: 20 Rp./km;
 b.
 pauschale Entschädigung für Wildhüter: Festlegung Departement Bau
 und Umwelt;
@@ -2325,3 +2326,53 @@ angeordnete Arbeit an Samstagen, Sonn- und Feiertagen: 7 Fr./Stunde.
 1
 
 38
+
+II A/6/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+10.12.2019
+
+01.01.2020
+
+Art. A1-1 Abs. 1, a., 3.
+
+eingefügt
+
+SBE 2019 39
+
+39
+
+II A/6/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. A1-1 Abs. 1, a., 3.
+
+10.12.2019
+
+01.01.2020
+
+eingefügt
+
+SBE 2019 39
+
+40
