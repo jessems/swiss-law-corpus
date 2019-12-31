@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.1"
 title: "Gesetz über die Information der Bevölkerung"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/129846/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/129850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23090"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Information der Bevölkerung (Informationsgesetz; IG)
-vom 02.11.1993 (Stand 01.06.2014)
+vom 02.11.1993 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -32,17 +32,19 @@ Transparenz, das Recht auf Information und auf Einsicht in Akten.
 1.2 Geltungsbereich
 Art. 2
 1
-Dieses Gesetz gilt für alle Behörden des Kantons und der Gemeinden.
+Dieses Gesetz gilt für alle Behörden des Kantons, der Gemeinden und der
+Landeskirchen. *
 2
 
 Als Behörden gelten
 
 a
-b
+b*
 
 Organe des Staates, seiner Anstalten und seiner Körperschaften,
 Organe der Gemeinden, ihrer Anstalten und von Körperschaften, die dem
-Gemeindegesetz unterstellt sind, und
+Gemeindegesetz unterstellt sind,
+b1 * Organe der Landeskirchen und ihrer regionalen Einheiten und
 c
 Private, soweit sie in Erfüllung der ihnen übertragenen öffentlichen Aufgaben tätig sind.
 3
@@ -144,6 +146,11 @@ gleichen Grundsätzen zu gewährleisten wie für die Gemeinden.
 
 4
 
+2.6 Landeskirchen *
+Art. 13a *
+1
+Für die Organe der Landeskirchen und ihrer regionalen Einheiten ist die Öffentlichkeit nach den gleichen Grundsätzen zu gewährleisten wie für die Organe des Kantons.
+
 3 Information der Bevölkerung
 3.1 Grundsätze
 Art. 14
@@ -178,28 +185,23 @@ Interesse, soweit nicht überwiegende öffentliche oder private Interessen entge
 Die Information erfolgt den Umständen entsprechend rasch, umfassend,
 sachgerecht und klar.
 3
+4
 
 Gegenüber den Medien gilt grundsätzlich das Gebot der Gleichbehandlung.
 
-4
-
 Wenn es die Verhältnisse erfordern, kann die Bevölkerung direkt informiert
 werden.
+
+5
+
+107.1
+
 Art. 17
 Alarmmeldungen
 1
 Der Regierungsrat bezeichnet die Behörden und Dienststellen, die gemäss
 Artikel 6 des Bundesgesetzes über Radio und Fernsehen 1) befugt sind, behördliche Alarmmeldungen und dringliche polizeiliche Bekanntmachungen durch
 Radio und Fernsehen zu verbreiten.
-
-1)
-
-SR 784.40
-
-5
-
-107.1
-
 Art. 18
 Grosser Rat
 1
@@ -231,11 +233,20 @@ Die mediengerechte Information der Bevölkerung über die Tätigkeit der kantona
 2
 
 Die Gesetzgebung kann für Teilbereiche besondere amtliche Informationsstellen vorsehen.
+
+1)
+
+SR 784.40
+
+107.1
+
+6
+
 Art. 22 *
 Gerichtsbehörden und Staatsanwaltschaft
 1
 Die Gerichtsbehörden und die Staatsanwaltschaft informieren nach den besonderen Vorschriften dieses Gesetzes, der Prozessgesetze und des Gesetzes
-vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG)1), soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen. Artikel 29 gilt sinngemäss.
+vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG)2), soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen. Artikel 29 gilt sinngemäss.
 2
 
 Die obersten Gerichte informieren die Öffentlichkeit über ihre Rechtsprechung. Die Veröffentlichung der Entscheide hat grundsätzlich in anonymisierter
@@ -243,14 +254,6 @@ Form zu erfolgen.
 3
 
 Die akkreditierten Medienschaffenden werden rechtzeitig über die Sitzungsdaten und die zu beurteilenden Gegenstände informiert.
-1)
-
-BSG 161.1
-
-107.1
-
-6
-
 Art. 23
 Hängige Verfahren
 1
@@ -286,6 +289,14 @@ Das Polizeikommando informiert die Bevölkerung über Vorfälle, deren unverzüg
 2
 
 Die Befugnisse der Gerichtsbehörden in Ermittlungs- und Voruntersuchungsverfahren bleiben vorbehalten.
+2)
+
+BSG 161.1
+
+7
+
+107.1
+
 Art. 26
 Gemeindebehörden
 1
@@ -295,17 +306,21 @@ nicht überwiegende öffentliche oder private Interessen entgegenstehen.
 
 Die Gemeinden organisieren das Informationswesen entsprechend ihren
 Möglichkeiten.
+Art. 26a * Organe der Landeskirchen
+1
+Die Organe der Landeskirchen und ihrer regionalen Einheiten informieren
+über die kirchlichen Angelegenheiten, soweit nicht überwiegende öffentliche
+oder private Interessen entgegenstehen.
+2
+
+Sie organisieren das Informationswesen entsprechend ihren Bedürfnissen
+und Möglichkeiten.
 
 3.3 Information auf Anfrage
 Art. 27
 Grundsätze
 1
 Jede Person hat ein Recht auf Einsicht in amtliche Akten, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen. Der weitergehende Schutz von Personendaten in der besonderen Gesetzgebung bleibt vorbehalten.
-
-7
-
-107.1
-
 2
 
 Für Akten, die im Auftrag der schweizerischen Eidgenossenschaft angelegt
@@ -323,17 +338,23 @@ Art. 29
 1
 Überwiegende öffentliche Interessen liegen insbesondere vor, wenn
 a
+b
+c
 
 durch die vorzeitige Bekanntgabe von internen Arbeitspapieren, Anträgen,
 Entwürfen und dergleichen die Entscheidfindung wesentlich beeinträchtigt
 würde;
-b
 der Bevölkerung auf andere Weise Schaden zugefügt würde, namentlich
 durch die Gefährdung der öffentlichen Sicherheit;
-c
 bei der Behörde ein unverhältnismässiger Aufwand entstehen würde.
+
+107.1
 2
+
+8
+
 Als überwiegende private Interessen gelten insbesondere
+
 a
 b
 
@@ -357,16 +378,13 @@ Die Behörde kann für besonderen Aufwand eine Gebühr erheben.
 Art. 31
 Formlose Anfragen
 1
-Bei den Behörden des Kantons und der Gemeinden können Auskünfte aus
-den Tätigkeitsbereichen der Verwaltung verlangt werden.
+Bei den Behörden des Kantons, der Gemeinden, der Landeskirchen und ihrer
+regionalen Einheiten können Auskünfte aus den Tätigkeitsbereichen der Verwaltung verlangt werden. *
 2
 
 Die Anfragen sind so rasch als möglich zu beantworten.
 
-107.1
 3
-
-8
 
 Anfragen dieser Art sind gebührenfrei.
 
@@ -385,14 +403,19 @@ der journalistischen Berufsorganisationen die Akkreditierung von Medienschaffend
 
 Eine Verordnung des Regierungsrats regelt die Einzelheiten, namentlich die
 mit der Akkreditierung verbundenen Rechte und Formalitäten.
+
+9
+
+107.1
+
 Art. 33
 Justizbehörden
 1
 Die Justizbehörden regeln die Akkreditierung von Medienschaffenden selbständig.
 Art. 34
-Gemeinden
+Gemeinden und Landeskirchen *
 1
-Die Gemeinden können die Akkreditierung von Medienschaffenden regeln.
+Die Gemeinden und die Landeskirchen können die Akkreditierung von Medienschaffenden regeln. *
 
 5 Rechtspflege
 Art. 35
@@ -404,12 +427,8 @@ a
 b
 
 Es entscheiden im Rahmen dieses Gesetzes
-der Apellationshof des Obergerichts über Beschwerden gegen Verfügungen von Behörden der Zivilrechtspflege und
+der Appellationshof des Obergerichts über Beschwerden gegen Verfügungen von Behörden der Zivilrechtspflege und
 die Anklagekammer über Beschwerden gegen Verfügungen von Behörden der Strafrechtspflege.
-
-9
-
-107.1
 
 6 Vollzug
 Art. 36
@@ -424,12 +443,23 @@ des Obergerichts näher geregelt.
 
 Das Verwaltungsgericht erlässt ein Reglement über die Informationstätigkeit
 seiner drei Abteilungen.
+4
+
+Die Landeskirchen können ergänzende oder präzisierende Ausführungsvorschriften erlassen. *
 
 7 Schlussbestimmungen
 Art. 37
 Änderung eines Erlasses
 1
 Das Gesetz vom 8. November 1988 über den Grossen Rat 1) wird wie folgt geändert:
+1)
+
+Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
+
+107.1
+
+10
+
 Art. 38
 Inkrafttreten
 1
@@ -444,13 +474,9 @@ Der Staatsschreiber: Nuspliger
 RRB Nr. 1147 vom 13. April 1994:
 Inkraftsetzung auf den 1. Januar 1995
 
-1)
-
-Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
+11
 
 107.1
-
-10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -467,6 +493,16 @@ Beschluss
 04.06.2013
 04.06.2013
 04.06.2013
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
 Inkrafttreten
 01.01.1995
@@ -482,6 +518,16 @@ Inkrafttreten
 01.06.2014
 01.06.2014
 01.06.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -497,6 +543,16 @@ Art. 3
 Art. 4
 Art. 5
 Art. 6
+Art. 2 Abs. 1
+Art. 2 Abs. 2, b
+Art. 2 Abs. 2, b1
+Titel 2.6
+Art. 13a
+Art. 26a
+Art. 31 Abs. 1
+Art. 34
+Art. 34 Abs. 1
+Art. 36 Abs. 4
 
 Änderung
 Erstfassung
@@ -512,6 +568,16 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 94-36
@@ -527,14 +593,27 @@ BAG-Fundstelle
 13-86
 13-86
 13-86
-
-11
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
 
 107.1
+
+12
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 2 Abs. 2, b
+Art. 2 Abs. 2, b1
 Art. 3
 Art. 4
 Art. 5
@@ -542,14 +621,24 @@ Art. 6
 Art. 11 Abs. 1
 Art. 11 Abs. 3
 Art. 12
+Titel 2.6
+Art. 13a
 Art. 21 Abs. 1
 Art. 22
 Art. 24
+Art. 26a
+Art. 31 Abs. 1
 Art. 32 Abs. 1
 Art. 32 Abs. 2
+Art. 34
+Art. 34 Abs. 1
+Art. 36 Abs. 4
 
 Beschluss
 02.11.1993
+21.03.2018
+21.03.2018
+21.03.2018
 04.06.2013
 04.06.2013
 04.06.2013
@@ -557,14 +646,24 @@ Beschluss
 17.06.2007
 17.06.2007
 17.06.2007
+21.03.2018
+21.03.2018
 31.03.2009
 20.11.2012
 20.11.2012
+21.03.2018
+21.03.2018
 31.03.2009
 31.03.2009
+21.03.2018
+21.03.2018
+21.03.2018
 
 Inkrafttreten
 01.01.1995
+01.01.2020
+01.01.2020
+01.01.2020
 01.06.2014
 01.06.2014
 01.06.2014
@@ -572,14 +671,24 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2020
+01.01.2020
 01.01.2010
 01.06.2013
 01.06.2013
+01.01.2020
+01.01.2020
 01.01.2010
 01.01.2010
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -587,14 +696,24 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 94-36
+18-062
+18-062
+18-062
 13-86
 13-86
 13-86
@@ -602,8 +721,15 @@ BAG-Fundstelle
 07-103
 07-103
 07-103
+18-062
+18-062
 09-146
 13-23
 13-23
+18-062
+18-062
 09-146
 09-146
+18-062
+18-062
+18-062
