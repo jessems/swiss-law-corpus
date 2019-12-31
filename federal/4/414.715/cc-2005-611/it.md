@@ -4,8 +4,8 @@ sr: "414.715"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/611"
 title: "Ordinanza del DEFR del 2 settembre 2005 concernente l'ammissione agli studi delle scuole universitarie professionali"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20180501-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle scuole universitarie professionali
 
 414.715
 
-del 2 settembre 2005 (Stato 1° maggio 2018)
+del 2 settembre 2005 (Stato 1° gennaio 2020)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visto l’articolo 73 capoverso 4 della legge federale del 30 settembre 20112
@@ -49,7 +49,7 @@ almeno un anno.
 RU 2005 4665
 1
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4613), con effetto dal
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
 1° gen. 2013.
 2
 RS 414.20
@@ -94,9 +94,7 @@ Requisiti dell’esperienza lavorativa
 1 L’esperienza lavorativa deve fornire conoscenze teoriche e pratiche in una profes-
 
 sione affine all’indirizzo degli studi.
-2 Le scuole universitarie professionali provvedono, in collaborazione con le associa-
-
-zioni professionali, a determinare requisiti uniformi dell’esperienza lavorativa e li
+2 Le scuole universitarie professionali provvedono, in collaborazione con le associazioni professionali, a determinare requisiti uniformi dell’esperienza lavorativa e li
 inseriscono nei programmi d’insegnamento. Detti requisiti si basano sugli obiettivi
 d’insegnamento delle formazioni professionali di base dei singoli campi specifici. Gli
 obiettivi d’insegnamento sono stabiliti nei regolamenti e nei programmi d’insegnamento come pure nelle ordinanze in materia di formazione della Segreteria di Stato
@@ -106,72 +104,6 @@ per la formazione, la ricerca e l’innovazione (SEFRI)8 9.
 
 formazione adeguato.
 Art. 5a10
-
-Ammissione sperimentale senza esperienza lavorativa a cicli di studio
-bachelor MINT quadriennali con pratica integrata
-
-1 Per far fronte alla carenza di personale qualificato nei campi della matematica,
-
-dell’informatica, delle scienze naturali e della tecnica (settore MINT) i titolari di un
-attestato federale di maturità professionale conformemente all’articolo 2 o i titolari di
-una maturità federale o riconosciuta a livello federale conformemente all’articolo 3
-che non dispongono di un’esperienza lavorativa di un anno possono essere ammessi in
-via sperimentale senza esame ai cicli di studio con pratica integrata che iniziano negli
-anni accademici 2015–2019.11
-
-8
-
-9
-10
-11
-
-2
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4613), con effetto dal 1°
-gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-Non pubblicati nella RU. Possono essere richiesti alla SEFRI, Effingerstrasse 27, 3003
-Berna, oppure consultati all’indirizzo: www.sbfi.admin.ch.
-Introdotto dal n. I dell’O del DEFR del 12 nov. 2014, in vigore dal 1° gen. 2015 al 31
-dicembre 2019 (RU 2014 4157).
-Nuovo testo giusta il n. I dell’O del DEFR del 26 mar. 2018, in vigore dal 1° mag. 2018
-(RU 2018 1389).
-
-Ammissione agli studi delle scuole universitarie professionali.
-O del DEFR
-
-414.715
-
-2 L’ammissione di cui al capoverso 1 si applica ai cicli di studio nei campi specifici
-
-della tecnica e della tecnologia dell’informazione, nonché ai cicli di studio nei campi
-dell’ingegneria civile, della biotecnologia, della chimica, della tecnica del legno, delle
-tecnologie delle scienze della vita, delle scienze della vita e delle scienze molecolari
-della vita.
-3 L’ammissione è concessa alle condizioni seguenti:
-
-a.
-
-il ciclo bachelor dura quattro anni;
-
-b.
-
-la parte pratica svolta all’interno di un’impresa rappresenta il 40 per cento
-della durata totale degli studi;
-
-c.
-
-il contenuto della parte pratica è convalidato dalla scuola universitaria professionale;
-
-d.
-
-il candidato è in possesso di un contratto di formazione di quattro anni concluso con un’impresa e convalidato dalla scuola universitaria professionale.
-
-4 La sperimentazione di cui al capoverso 1 sarà valutata dalla SEFRI nel 2019. La
-
-SEFRI valuta in particolare gli effetti dell’ammissione sperimentale sul numero di
-studenti e sull’orientamento pratico degli studenti nei cicli di studio interessati. Essa
-redige per il DEFR un rapporto sui risultati della valutazione con il parere del Consiglio delle scuole universitarie all’attenzione del Consiglio federale.
 Art. 6
 
 Condizioni d’ammissione supplementari per il campo specifico del
@@ -184,15 +116,35 @@ Art. 7
 
 Abrogazione del diritto previgente
 
-L’ordinanza dell’11 settembre 1996 12 concernente l’ammissione agli studi delle
+L’ordinanza dell’11 settembre 1996 11 concernente l’ammissione agli studi delle
 scuole universitarie professionali e il riconoscimento dei diplomi esteri è abrogata.
+8
+
+9
+10
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
+gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+Non pubblicati nella RU. Possono essere richiesti alla SEFRI, Effingerstrasse 27, 3003
+Berna, oppure consultati all’indirizzo: www.sbfi.admin.ch.
+Introdotto dal n. I dell’O del DEFR del 12 nov. 2014, in vigore dal 1° gen. 2015 al
+31 dic. 2019 (RU 2014 4157).
+
+Ammissione agli studi delle scuole universitarie professionali.
+O del DEFR
+
 Art. 8
+
+414.715
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 5 ottobre 2005.
 
-12
+11
 
 [RU 1996 2609, 1998 1833 art. 2 lett. o]
 
