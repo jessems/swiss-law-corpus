@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/9537/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/189266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Verordnung
 über die Finanzierung von Pflegeleistungen
-Vom 22. Februar 2011 (Stand 1. April 2019)
+Vom 22. Februar 2011 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kanton Basel-Landschaft,
-gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
-19841) und §§ 15bbis und 15c des Einführungsgesetzes vom 25. März 19962)
-zum Bundesgesetz über die Krankenversicherung (EG KVG), *
+gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und §§ 15bbis und 15c des Einführungsgesetzes vom
+25. März 19962) zum Bundesgesetz über die Krankenversicherung (EG KVG), *
 beschliesst:
 § 1*
 Anrechenbare Normkosten für Alters- und Pflegeheime
@@ -45,9 +45,9 @@ Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und
 Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit
 CHF 77.85 pro Stunde abgegolten. Zusätzlich werden die Kosten für Produkte
 der Mittel- und Gegenständeliste3) übernommen, welche sich aus dem erhöhten Pflegebedarf ergeben. *
-1) GS 29.276, SGS 100
-2) GS 32.474, SGS 362
-3) Anhang 2 der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV; SR 832.112.31).
+1) SGS 100
+2) SGS 362
+3) Anhang 2 der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV; SR 832.112.31 ).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -69,43 +69,34 @@ Anrechenbare Normkosten für ambulante Pflegeleistungen
 1
 Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für ambulante Pflegeleistungen durch Spitex-Organisationen und Pflegefachpersonen in
 der 1. Stunde: *
-a. * für Massnahmen der Abklärung, Beratung und Koordination
-CHF 90.80,
+a. * für Massnahmen der Abklärung, Beratung und Koordination CHF 93.80,
 b. * für Massnahmen der Untersuchung und Behandlung
-CHF 85.40,
-*
-c.
-für Massnahmen der Grundpflege
-CHF 75.60.
+CHF 90.40,
+c. * für Massnahmen der Grundpflege
+CHF 79.60.
 2
 Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für ambulante Pflegeleistungen durch Spitex-Organisationen und Pflegefachpersonen
 ab der 2. Stunde: *
-a.
-für Massnahmen der Abklärung, Beratung und Koordination
-CHF 82.80,
-b.
-für Massnahmen der Untersuchung und Behandlung
-CHF 77.40,
-c.
-für Massnahmen der Grundpflege
-CHF 67.60.
+a. * für Massnahmen der Abklärung, Beratung und Koordination CHF 86.15,
+b. * für Massnahmen der Untersuchung und Behandlung
+CHF 82.75,
+c. * für Massnahmen der Grundpflege
+CHF 71.95.
 § 2*
 Kostenanteil der versicherten Person
 1
 Der Kostenanteil der versicherten Person bei ambulanten Pflegeleistungen
 beträgt pro Tag:
-a.
-bis 15 Minuten anrechenbare Pflegeleistungen
-CHF 2.00,
+a. * bis 15 Minuten anrechenbare Pflegeleistungen
+CHF 1.95,
+*
 b.
 bis 30 Minuten anrechenbare Pflegeleistungen
-CHF 4.00,
-c.
-bis 45 Minuten anrechenbare Pflegeleistungen
-CHF 6.00,
-d.
-über 45 Minuten anrechenbare Pflegeleistungen
-CHF 8.00.
+CHF 3.85,
+c. * bis 45 Minuten anrechenbare Pflegeleistungen
+CHF 5.75,
+d. * über 45 Minuten anrechenbare Pflegeleistungen
+CHF 7.65.
 § 3
 Inkrafttreten
 1
@@ -697,6 +688,126 @@ geändert
 
 GS 2019.013
 
+12.11.2019
+
+01.01.2020
+
+Ingress
+
+geändert
+
+2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 1bis Abs. 1
+
+geändert
+
+2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 1a Abs. 1, lit. a.
+
+geändert
+
+GS 2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 1a Abs. 1, lit. b.
+
+geändert
+
+GS 2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 1a Abs. 1, lit. c.
+
+geändert
+
+GS 2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 1a Abs. 2, lit. a.
+
+geändert
+
+GS 2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 1a Abs. 2, lit. b.
+
+geändert
+
+GS 2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 1a Abs. 2, lit. c.
+
+geändert
+
+GS 2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 2 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 2 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 2 Abs. 1, lit. c.
+
+geändert
+
+GS 2019.062
+
+12.11.2019
+
+01.01.2020
+
+§ 2 Abs. 1, lit. d.
+
+geändert
+
+GS 2019.062
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -745,6 +856,16 @@ Ingress
 geändert
 
 GS 2018.035
+
+Ingress
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+2019.062
 
 §1
 
@@ -1086,16 +1207,6 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. l.
-
-01.12.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.077
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -1112,6 +1223,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 1 Abs. 1, lit. l.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
 
 § 1 Abs. 1, lit. l.
 
@@ -1183,6 +1304,16 @@ geändert
 
 GS 2019.013
 
+§ 1bis Abs. 1
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+2019.062
+
 § 1bis Abs. 2
 
 20.03.2018
@@ -1243,6 +1374,16 @@ geändert
 
 GS 2015.078
 
+§ 1a Abs. 1, lit. a.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
+
 § 1a Abs. 1, lit. b.
 
 01.12.2015
@@ -1252,6 +1393,16 @@ GS 2015.078
 geändert
 
 GS 2015.078
+
+§ 1a Abs. 1, lit. b.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
 
 § 1a Abs. 1, lit. c.
 
@@ -1263,6 +1414,16 @@ geändert
 
 GS 2015.078
 
+§ 1a Abs. 1, lit. c.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
+
 § 1a Abs. 2
 
 01.12.2015
@@ -1273,6 +1434,36 @@ eingefügt
 
 GS 2015.078
 
+§ 1a Abs. 2, lit. a.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
+
+§ 1a Abs. 2, lit. b.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
+
+§ 1a Abs. 2, lit. c.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
+
 §2
 
 11.12.2012
@@ -1282,6 +1473,46 @@ GS 2015.078
 totalrevidiert
 
 GS 37.1211
+
+§ 2 Abs. 1, lit. a.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
+
+§ 2 Abs. 1, lit. b.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
+
+§ 2 Abs. 1, lit. c.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
+
+§ 2 Abs. 1, lit. d.
+
+12.11.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.062
 
 * Änderungstabellen am Schluss des Erlasses
 
