@@ -4,8 +4,8 @@ sr: "281.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG)"
 lang: "rm"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20190101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20190101-rm-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20200101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20200101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
