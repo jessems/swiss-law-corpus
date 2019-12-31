@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/181207/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/181214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Entschädigungspflicht
 
 Die Eltern sind für die mutwillige Beschädigung oder den Verlust von
 Lehrmitteln und Schulmaterial entschädigungspflichtig.
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 1
 
@@ -140,7 +140,7 @@ Rechtliches Gehör
 Bei Streitigkeiten zwischen Schülerinnen oder Schülern, Eltern oder Drittpersonen einerseits und Lehrpersonen andererseits hat die zuständige
 Instanz vor ihrem Entscheid die Parteien anzuhören.
 
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 3
 
@@ -249,7 +249,7 @@ Tägliche Unterrichtszeit
 1 Beginn und Schluss des Unterrichts am Vor- und Nachmittag werden
 für die einzelnen Schulen und Klassen von der Schulbehörde festgelegt.
 2 Am Vormittag sowie an Nachmittagen mit mehr als drei Lektionen Unterrichtszeit ist jeweils eine Pause von mindestens 15 Minuten vorzusehen.
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 5
 
@@ -352,7 +352,7 @@ Gespräch zwischen Eltern und Schulbehörde;
 2. bei Vorliegen medizinischer oder psychologischer Fachgutachten.
 2 Die Eltern sowie die Schulbehörden können einen Bericht des Schulpsychologischen Dienstes einholen.
 
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 7
 
@@ -553,7 +553,7 @@ Bezeichnung der Niveaus
 Im Niveau A werden erhöhte Leistungsanforderungen, im Niveau B
 Grundanforderungen gestellt.
 
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 9
 
@@ -741,7 +741,7 @@ Unterricht angerechnet werden.
 
 Je Tag können höchstens vier Lektionen angerechnet werden.
 
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 11
 
@@ -847,7 +847,7 @@ Klassen;
 
 1.
 
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 13
 
@@ -953,7 +953,7 @@ ausgeprägter Begabung.
 2 Inwieweit eine Schülerin oder ein Schüler mit einem besonderen pädagogischen Bedürfnis in der Regelklasse unterrichtet werden kann, ist
 nach den konkreten Umständen zu beurteilen.
 
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 15
 
@@ -1041,7 +1041,7 @@ und der Schulleitung, sowie mit den übrigen Beteiligten. Sie wird dabei
 von der Förderlehrperson unterstützt.
 3 Für die Zusammenarbeit werden den beteiligten Regel- und Förderlehrpersonen eine oder mehrere Lektionen zur Verfügung gestellt. Der
 
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 17
 
@@ -1132,7 +1132,7 @@ von der Gemeinde angestellt. Die Kosten trägt der Kanton.
 4 Lektionen für die persönliche Assistenz werden bei der Berechnung
 von verstärkten Massnahmen als halbe Lektionen gezählt.
 
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 19
 
@@ -1196,9 +1196,9 @@ Standortgespräch28
 
 Es findet in der Regel im Beisein der Schülerin oder des Schülers statt.
 
-§ 36
+§ 39
 
-§ 39 2. Durchführung31
+2. Durchführung31
 
 1 In der 1. bis 6. Klasse findet jeweils mindestens ein Standortgespräch
 im Verlauf des Schuljahres statt; bei Bedarf werden weitere Standortgespräche durchgeführt.
@@ -1207,11 +1207,39 @@ zwei Gespräche zur Standortbestimmung statt, eines davon im 8. Schuljahr.
 3 In der Werkschule findet jährlich mindestens ein Standortgespräch
 statt.
 
+§ 39a
+
+Leistungsbeurteilung33
+1. Beurteilungsanlässe
+
+1 Die Leistungsbeurteilung in den einzelnen Fächern erfolgt im Rahmen
+von Beurteilungsanlässen mit Noten.
+2 Die Anzahl der Beurteilungsanlässe muss genügend gross sein, um
+eine aussagekräftige und ausgewogene Beurteilung zu gewährleisten.
+3 Als Beurteilungsanlässe gelten schriftliche, mündliche und praktische
+Leistungserhebungen sowie Schülerprojekte.
+
+§ 39b
+
+2. Anforderungen
+
+1 Die Beurteilungen müssen rechtsgleich und nachvollziehbar sein sowie sich nach vorgegebenen Kriterien richten.
+
+Die Bildungsdirektion erlässt Richtlinien zur Leistungsbeurteilung
 § 40
 
 Beurteilung des Arbeits- und Sozialverhaltens28
 
 1 Im Arbeitsverhalten werden die Lernziele „selbständig arbeiten“, „sorgfältig arbeiten“, „sich aktiv am Unterricht beteiligen“ und „eigene Fähigkeiten realistisch einschätzen“ beurteilt.
+
+Stand: 15. Januar 2020
+
+21
+
+312.11
+
+Volksschulverordnung, VSV
+
 2 Im Sozialverhalten werden die Lernziele „mit anderen Zusammenarbeiten“, „konstruktiv mit Kritik umgehen“, „respektvoll mit anderen umgehen“ und „Regeln einhalten“ beurteilt.
 3 Die Lernziele im Arbeits- und Sozialverhalten werden mit den Prädikaten „vollumfänglich erfüllt“, „mehrheitlich erfüllt“, „teilweise erfüllt“ und
 „nicht erfüllt“ beurteilt.
@@ -1223,15 +1251,6 @@ Lehrpersonen, welche die Klasse unterrichten, in die Beurteilung ein.
 Zeugnisse
 
 1 Zeugnisse geben Auskunft über die erbrachten schulischen Leistungen, über die Schullaufbahn sowie über das Arbeits- und Sozialverhalten.28
-
-Stand: 1. März 2019
-
-21
-
-312.11
-
-Volksschulverordnung, VSV
-
 2 Für die Zeugnisse sind die von der Bildungsdirektion bestimmten
 Zeugnisformulare zu verwenden.
 
@@ -1263,6 +1282,12 @@ abgegeben.
 2 In der 3. bis 9. Klasse wird das Zeugnis jeweils am Ende des 1. und
 des 2. Semesters abgegeben.
 
+22
+
+312.11
+
+Volksschulverordnung, VSV
+
 § 43
 
 Einsichtnahme ins Zeugnis
@@ -1280,12 +1305,6 @@ Beurteilung in der 1. und 2. Klasse28
 
 Das Zeugnis für die 1. und 2. Klasse bestätigt lediglich den Schulbesuch
 sowie den Promotionsentscheid. Die eigentliche Beurteilung der Leistungen, des Arbeits- und Sozialverhaltens sowie der schulischen Entwicklung findet in der 1. und 2. Klasse anlässlich der Standortgespräche statt.
-22
-
-312.11
-
-Volksschulverordnung, VSV
-
 § 45
 
 …28
@@ -1317,7 +1336,14 @@ Fächer ohne Noten31
 3 Für diese Fächer wird im Zeugnis lediglich der Besuch des Unterrichts
 bestätigt.
 
+Stand: 15. Januar 2020
+
+23
+
+312.11
 § 48
+
+Volksschulverordnung, VSV
 
 Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen24
 
@@ -1329,15 +1355,6 @@ benotet, sondern mit einem Sternvermerk gekennzeichnet. In der Rubrik
 Bemerkungen erfolgt der Eintrag: „Persönliche Lernziele, spezielle Förderung“.28
 3 Fremdsprachige Kinder können während der ersten zwei Jahre nach
 ihrem Zuzug in einzelnen Fächern aufgrund individueller Massstäbe beurteilt werden. Im Zeugnis werden diese Fächer mit folgendem Vermerk
-
-Stand: 1. März 2019
-
-23
-
-312.11
-
-Volksschulverordnung, VSV
-
 gekennzeichnet „Fremdsprachigkeit. Die Beurteilung beruht auf persönlichen Lernzielen“.
 4 Schülerinnen und Schüler der Kleinklassen erhalten das Zeugnis der
 Primarschule mit dem Vermerk: "Kleinklasse".
@@ -1362,6 +1379,13 @@ Absenzen
 
 1 In der Primarschule werden entschuldigte und unentschuldigte Absenzen in Anzahl Halbtagen eingetragen. Längere Abwesenheiten werden in
 der Rubrik „Bemerkungen“ begründet.28
+
+24
+
+Volksschulverordnung, VSV
+
+312.11
+
 2 In der Orientierungsschule werden entschuldigte Absenzen in Anzahl
 Halbtagen eingetragen, unentschuldigte Absenzen in Anzahl Lektionen.
 
@@ -1382,12 +1406,6 @@ den Promotionsbereichen.
 Den Promotionsentscheid gemäss Art. 31 des Volksschulgesetzes2
 bereitet die Klassenlehrperson vor.
 2
-
-24
-
-Volksschulverordnung, VSV
-
-312.11
 
 3 Die Klassenlehrperson trägt den Promotionsentscheid am Ende des
 Schuljahres ins Zeugnis ein.
@@ -1416,7 +1434,14 @@ promovieren.
 2 Schülerinnen und Schüler, die durch heilpädagogische Schulungsformen mit persönlichen Lernzielen gefördert werden, steigen in der Regel
 in die nächste Klasse auf.
 
+Stand: 15. Januar 2020
+
+25
+
+312.11
 § 56a
+
+Volksschulverordnung, VSV
 
 4. Übertritt von der Kleinklasse24
 
@@ -1436,23 +1461,12 @@ In der Orientierungsschule gibt es die Promotionsbereiche Deutsch,
 Fremdsprachen, Mathematik sowie Natur, Mensch, Gesellschaft. Dabei
 umfasst:
 1. der Promotionsbereich Deutsch das Fach Deutsch;
-Stand: 1. März 2019
-
-25
-
-312.11
-2.
-3.
-4.
-
+2. der Promotionsbereich Fremdsprachen die Fächer Englisch und
+Französisch;
+3. der Promotionsbereich Mathematik das Fach Mathematik;
+4. der Promotionsbereich Natur, Mensch, Gesellschaft die Fächergruppe Geografie, Geschichte sowie Natur und Technik.
 § 58
 
-Volksschulverordnung, VSV
-
-der Promotionsbereich Fremdsprachen die Fächer Englisch und
-Französisch;
-der Promotionsbereich Mathematik das Fach Mathematik;
-der Promotionsbereich Natur, Mensch, Gesellschaft die Fächergruppe Geografie, Geschichte sowie Natur und Technik.
 2. Beförderung in die nächste Klasse
 
 1 Schülerinnen und Schüler der Orientierungsschule, die am Ende des
@@ -1471,8 +1485,14 @@ der Fächer Geografie, Geschichte sowie Natur und Technik eine genügende Note e
 
 3 Schülerinnen und Schüler der Stammklasse A beziehungsweise des
 Niveaus A mit ungenügenden Leistungen gemäss § 89 und § 92 steigen
-in die nächste Klasse auf, werden jedoch in die Stammklasse B beziehungsweise ins Niveau B versetzt.
 
+26
+
+Volksschulverordnung, VSV
+
+312.11
+
+in die nächste Klasse auf, werden jedoch in die Stammklasse B beziehungsweise ins Niveau B versetzt.
 § 59
 
 3. Ausnahme24
@@ -1490,14 +1510,7 @@ Gemeinsame Bestimmungen
 Ist die Promotion gefährdet, sind die Eltern durch die Schulleitung und die
 Klassenlehrperson spätestens drei Monate vor Ende des Schuljahres
 schriftlich darüber zu informieren.
-
-26
-
-Volksschulverordnung, VSV
-
 § 61
-
-312.11
 
 2. Rückversetzung
 
@@ -1527,6 +1540,15 @@ Begriff
 
 1 In diesem Abschnitt wird als Übertritt der Wechsel von der 6. Klasse
 der Primarschule oder der Kleinklasse in die 1. Klasse der Kooperativen
+
+Stand: 15. Januar 2020
+
+27
+
+312.11
+
+Volksschulverordnung, VSV
+
 beziehungsweise der Integrierten Orientierungsschule oder der Werkschule bezeichnet.
 2 Für den Übertritt von der Primarschule oder der Orientierungsschule
 in die Mittelschule gilt die Mittelschulgesetzgebung16.
@@ -1539,14 +1561,7 @@ Grundsatz
 2 Der Zuweisungsentscheid ist in enger Zusammenarbeit zwischen den
 Eltern, den Lehrpersonen sowie den Schülerinnen und Schülern zu treffen.
 
-Stand: 1. März 2019
-
-27
-
-312.11
 § 65
-
-Volksschulverordnung, VSV
 
 Kantonale Übertrittskommission
 
@@ -1580,6 +1595,12 @@ Versetzung
 der Orientierungsschule, dem sie zugewiesen wurden, während eines
 Jahres zu besuchen.
 2 Während des Schuljahres ist die Versetzung in einen anderen Schultyp nur ausnahmsweise und im Einverständnis mit den Eltern möglich.
+28
+
+Volksschulverordnung, VSV
+
+312.11
+
 § 68
 Neu zugezogene Schülerinnen und Schüler
 1 Ergebnisse von Zuweisungsverfahren anderer Kantone werden anerkannt.
@@ -1589,14 +1610,7 @@ Möglichkeit zu berücksichtigen.
 Privatschulen
 Für den Übertritt von Schülerinnen und Schülern, die eine Privatschule
 besucht haben, richtet sich das Verfahren sinngemäss nach § 63 - § 82.
-
-28
-
-Volksschulverordnung, VSV
-
 2.
-
-312.11
 
 Übertrittsverfahren
 
@@ -1627,6 +1641,15 @@ Objektivierung der Leistungsbeurteilung
 
 1 In der 6. Klasse bespricht die Lehrperson mit den Eltern und der Schülerin oder dem Schüler, welcher Schultyp der Orientierungsschule den
 Fähigkeiten der Schülerin oder des Schülers entspricht.
+
+Stand: 15. Januar 2020
+
+29
+
+312.11
+
+Volksschulverordnung, VSV
+
 2 Die Eltern können zu diesen Gesprächen eine Person ihres Vertrauens beiziehen, wenn sie die Interessen des Kindes nur ungenügend vertreten können.
 
 § 74
@@ -1642,14 +1665,7 @@ Ausnahme
 
 Schülerinnen und Schüler, die durch Deutschunterricht für Fremdsprachige gefördert werden und die Voraussetzungen für den Übertritt nicht
 erfüllen, können durch Entscheid der Klassenlehrperson und der Schulleitung dennoch an die Orientierungsschule übertreten.
-Stand: 1. März 2019
-
-29
-
-312.11
 § 76
-
-Volksschulverordnung, VSV
 
 Zuweisung zu den Stammklassen der Kooperativen
 Orientierungsschule31
@@ -1672,7 +1688,13 @@ können in der Orientierungsschule unterrichtet werden, sofern die notwendige so
 3 Bei der integrativen Förderung hat die Schülerin oder der Schüler mindestens zwei Drittel des wöchentlichen Unterrichts in der Regelklasse zu
 besuchen.
 
+30
+
+Volksschulverordnung, VSV
+
 § 78
+
+312.11
 
 Zuweisungsempfehlung der Lehrperson
 
@@ -1691,22 +1713,14 @@ Verfahren bei Uneinigkeit
 
 1 Die Anmeldung wird von der Schulleitung an das Amt für Volksschulen
 zuhanden der kantonalen Übertrittskommission weitergeleitet, wenn:
-
-30
-
-Volksschulverordnung, VSV
-
-312.11
-
-1.
-
-die Eltern ihr Kind für einen anderen Schultyp anmelden als für den
+1. die Eltern ihr Kind für einen anderen Schultyp anmelden als für den
 von der Lehrperson empfohlenen (Integrierte beziehungsweise kooperative Orientierungsschule an Stelle der Werkschule oder
 Stammklassenunterschied); oder
 2. die Schulleitung mit der Zuweisungsempfehlung der Lehrperson und
 der Anmeldung der Eltern nicht einverstanden ist.
 2 Der Übertrittskommission sind die Kopien der Zeugnisse der letzten
 drei Schuljahre sowie ein Bericht der Lehrperson beizulegen.
+
 § 81
 2. kantonale Übertrittskommission
 1 Die Übertrittskommission stellt der Schulbehörde nach Anhörung der
@@ -1721,17 +1735,8 @@ oder in die Werkschule den Schulpsychologischen Dienst beiziehen;
 Übertrittskommission über die Zuweisung zum Schultyp oder zur Stammklasse. Für den Entscheid berücksichtigt sie:
 1. die Zuweisungsempfehlung der Lehrperson;
 2. die Anmeldung der Eltern;
-3. einen allfälligen Zuweisungsantrag der kantonalen Übertrittskommission.
-2 Der Zuweisungsentscheid ist den Eltern schriftlich mitzuteilen.
-§ 83
-Zuweisung zu den Niveaus in einzelnen Fächern20
-1 Auf Beginn der Orientierungsschule erfolgt die Zuweisung zu den Niveaus in folgenden Fächern:
-1. Mathematik in der Kooperativen und Integrierten Orientierungsschule;
-2. Deutsch in der Integrierten Orientierungsschule;
-3. Französisch und Englisch in der Kooperativen und Integrierten Orientierungsschule.
-2 Für die Zuweisung zum Niveau A ist die Note 4.8 erforderlich. Massgebend sind die gemittelten Zeugnisnoten der beiden letzten vor dem
 
-Stand: 1. März 2019
+Stand: 15. Januar 2020
 
 31
 
@@ -1739,6 +1744,18 @@ Stand: 1. März 2019
 
 Volksschulverordnung, VSV
 
+3.
+
+einen allfälligen Zuweisungsantrag der kantonalen Übertrittskommission.
+2 Der Zuweisungsentscheid ist den Eltern schriftlich mitzuteilen.
+
+§ 83
+Zuweisung zu den Niveaus in einzelnen Fächern20
+1 Auf Beginn der Orientierungsschule erfolgt die Zuweisung zu den Niveaus in folgenden Fächern:
+1. Mathematik in der Kooperativen und Integrierten Orientierungsschule;
+2. Deutsch in der Integrierten Orientierungsschule;
+3. Französisch und Englisch in der Kooperativen und Integrierten Orientierungsschule.
+2 Für die Zuweisung zum Niveau A ist die Note 4.8 erforderlich. Massgebend sind die gemittelten Zeugnisnoten der beiden letzten vor dem
 Übertrittsentscheid ausgestellten Semesterzeugnisse. Wer diese Leistungen nicht erfüllt, wird dem Niveau B zugewiesen.27
 § 84
 Rückmeldegespräche
@@ -1747,11 +1764,10 @@ der Orientierungsschule mit den im vorangegangenen Schuljahr unterrichtenden Leh
 der Schülerinnen und Schüler.
 D.
 
-Wechsel der Stammklasse und des Niveaus in der
-Orientierungsschule
-
 § 85
 
+Wechsel der Stammklasse und des Niveaus in der
+Orientierungsschule
 Grundsatz
 
 1 In der Kooperativen Orientierungsschule erfolgt der Wechsel der
@@ -1766,14 +1782,18 @@ Wechsel in einem Fach vom Niveau B ins Niveau A
 
 Voraussetzung für ein Gesuch auf probeweisen Wechsel sind gute bis
 sehr gute Leistungen im betreffenden Fach im Niveau B während mindestens zehn Schulwochen sowie der Wille, Rückstände im Lernstoff aufzuarbeiten.
+32
+
+Volksschulverordnung, VSV
+
 § 87
+
+312.11
 
 2. Gesuch
 
-Das Gesuch kann durch die Eltern oder die zuständige Lehrperson jeweils in der zweiten Hälfte des Monats November, beim Zeugnistermin
+1 Das Gesuch kann durch die Eltern oder die zuständige Lehrperson jeweils in der zweiten Hälfte des Monats November, beim Zeugnistermin
 im Januar sowie am Ende des Schuljahres mündlich gestellt werden.
-1
-
 2 Über das Gesuch entscheidet die Klassenlehrperson nach Absprache
 mit den betroffenen Lehrpersonen.
 3 Wird der probeweise Wechsel abgelehnt, können die Eltern Einsprache bei der Schulbehörde erheben.30
@@ -1790,13 +1810,7 @@ Die Probezeit dauert acht bis zehn Schulwochen.
 
 Sie ist bestanden, wenn die Leistungen im Niveau A genügend sind.
 
-32
-
-Volksschulverordnung, VSV
-
 3
-
-312.11
 
 Die Schulleitung entscheidet über den Wechsel.30
 
@@ -1819,6 +1833,15 @@ nächsten Semesterzeugnis erneut keine genügende Note erreicht wurde.
 4 Die Schulleitung entscheidet über den Wechsel.
 5 Gegen den Entscheid kann bei der Schulbehörde Einsprache erhoben
 werden.30
+
+Stand: 15. Januar 2020
+
+33
+
+312.11
+
+Volksschulverordnung, VSV
+
 § 90
 
 Wechsel der Stammklasse in der Kooperativen
@@ -1834,15 +1857,6 @@ Technik berücksichtigt.31
 Fach Deutsch und in der Fächergruppe Geografie, Geschichte sowie Natur und Technik. Es wird der Wille vorausgesetzt, Rückstände im Lernstoff aufzuarbeiten.31
 2 Im Übrigen gelten für das Gesuch, die Probezeit und den Entscheid
 § 87 und § 88 sinngemäss.
-
-Stand: 1. März 2019
-
-33
-
-312.11
-
-Volksschulverordnung, VSV
-
 § 92
 3. Wechsel der Stammklasse A in die Stammklasse B
 1 Schülerinnen und Schüler, die im Fach Deutsch und der Fächergruppe
@@ -1873,7 +1887,15 @@ Allgemeine Bestimmungen
 Zweck
 
 Die Arbeit der schulärztlichen und schulzahnärztlichen Dienste bezweckt:
-1. die Vermittlung von Kenntnissen über medizinische und gesundheitsbezogene Themen sowie die Förderung eines verantwortungsvollen Gesundheitsverhaltens in allen Lebensbereichen;
+34
+
+Volksschulverordnung, VSV
+
+312.11
+
+1.
+
+die Vermittlung von Kenntnissen über medizinische und gesundheitsbezogene Themen sowie die Förderung eines verantwortungsvollen Gesundheitsverhaltens in allen Lebensbereichen;
 2.18 das rechtzeitige Erkennen von gesundheitlichen Problemen durch
 Untersuchungen des allgemeinen Gesundheitszustandes sowie der
 Zähne;
@@ -1887,14 +1909,7 @@ Mitarbeiter des schulärztlichen sowie des schulzahnärztlichen Dienstes
 sind verpflichtet, über Tatsachen, die ihnen im Zusammenhang mit dem
 schulärztlichen und schulzahnärztlichen Dienst zur Kenntnis gelangen,
 zu schweigen.
-
-34
-
-Volksschulverordnung, VSV
-
 § 116
-
-312.11
 
 Berichterstattung
 
@@ -1924,7 +1939,14 @@ Schulärzte.
 
 Der schulärztliche Dienst ist der Schulbehörde unterstellt.
 
+Stand: 15. Januar 2020
+
+35
+
+312.11
 § 119
+
+Volksschulverordnung, VSV
 
 Aufgaben
 
@@ -1940,14 +1962,6 @@ Dienst die Überweisung von Schülerinnen und Schülern in Spezialschulen oder i
 5. führen Reihenimpfungen gemäss § 125 durch;
 6. bilden sich weiter.
 2
-
-Stand: 1. März 2019
-
-35
-
-312.11
-
-Volksschulverordnung, VSV
 
 3 Therapeutische Massnahmen gehören nicht zum Arbeitsbereich des
 schulärztlichen Dienstes.
@@ -1970,32 +1984,43 @@ Mitwirkung der Lehrpersonen
 schulärztlichen Massnahmen mit.
 
 Sie haben insbesondere:18
-Beobachtungen an Schülerinnen und Schülern, die auf eine Krankheit oder eine körperliche Anomalie schliessen lassen, den Eltern
+1. Beobachtungen an Schülerinnen und Schülern, die auf eine Krankheit oder eine körperliche Anomalie schliessen lassen, den Eltern
 und, soweit nötig, dem schulärztlichen Dienst oder der Schulbehörde
 zu melden;
-2. Wahrnehmungen über abnormes psychisches Verhalten, Milieuschäden, Misshandlung oder Vernachlässigung der Schulleitung zu
-melden;
-3. in Absprache mit dem schulärztlichen Dienst die Schülerinnen und
-Schüler sowie die Eltern über bevorstehende Untersuchungen oder
-Impfungen zu informieren;
-4. das Schulzahnpflegeheft ihrer Schülerinnen und Schüler unter Verschluss zu halten und bei Klassenwechsel der neuen Klassenlehrperson zu übergeben;
-5. bei der Übernahme einer neuen Klasse diejenigen Schülerinnen und
-Schüler einer Nachuntersuchung zuzuweisen, die in der 1. Klasse
-nicht untersucht wurden;
-6. beim Wegzug einer Schülerin oder eines Schülers das Schulzahnpflegeheft der Schulleitung zur Weiterleitung an die Schulbehörde
-des neuen Schulortes zu übergeben;
-7. am Ende der Schulpflicht den austretenden Schülerinnen und Schülern das Schulzahnpflegeheft auszuhändigen.
 2
-
-1.
 
 36
 
 Volksschulverordnung, VSV
 
-§ 122
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
 
 312.11
+
+Wahrnehmungen über abnormes psychisches Verhalten, Milieuschäden, Misshandlung oder Vernachlässigung der Schulleitung zu
+melden;
+in Absprache mit dem schulärztlichen Dienst die Schülerinnen und
+Schüler sowie die Eltern über bevorstehende Untersuchungen oder
+Impfungen zu informieren;
+das Schulzahnpflegeheft ihrer Schülerinnen und Schüler unter Verschluss zu halten und bei Klassenwechsel der neuen Klassenlehrperson zu übergeben;
+bei der Übernahme einer neuen Klasse diejenigen Schülerinnen und
+Schüler einer Nachuntersuchung zuzuweisen, die in der 1. Klasse
+nicht untersucht wurden;
+beim Wegzug einer Schülerin oder eines Schülers das Schulzahnpflegeheft der Schulleitung zur Weiterleitung an die Schulbehörde
+des neuen Schulortes zu übergeben;
+am Ende der Schulpflicht den austretenden Schülerinnen und Schülern das Schulzahnpflegeheft auszuhändigen.
+
+§ 122
 
 Ärztliche Untersuchung im 1. Schuljahr18
 1. Verantwortung
@@ -2005,7 +2030,8 @@ Volksschulverordnung, VSV
 
 Sie bestimmen die Ärztin oder den Arzt.
 
-3 Die Untersuchung hat bis zum 30. April des ersten Schuljahres zu erfolgen.
+Die Untersuchung hat bis zum 30. April des ersten Schuljahres zu erfolgen.
+3
 
 § 122a
 
@@ -2022,6 +2048,15 @@ für eine ärztliche Untersuchung ihres Kindes.
 1 Die Untersuchung umfasst die auf der Untersuchungskarte aufgeführten Organe und Organsysteme und dauert rund eine halbe Stunde. Die
 Befunde sind in die Untersuchungskarte einzutragen. Die Karte bleibt bei
 der Ärztin oder beim Arzt.
+
+Stand: 15. Januar 2020
+
+37
+
+312.11
+
+Volksschulverordnung, VSV
+
 2 Der Inhalt der Untersuchungskarte wird nach Rücksprache mit der
 Kantonsärztin oder dem Kantonsarzt durch die Bildungsdirektion festgelegt.
 3 Eine allfällige Behandlung ist nicht Bestandteil der Untersuchung. Dafür sind die Eltern verantwortlich und kostenpflichtig.
@@ -2041,15 +2076,6 @@ Schulärztliche Gesundheitsberatung im 9. Schuljahr18
 
 1 Im Verlauf des ersten Semesters des 9. Schuljahres führt die Schulärztin oder der Schularzt in Zusammenarbeit mit der Klassenlehrperson
 während einer Doppellektion eine Gesundheitsberatung durch.
-
-Stand: 1. März 2019
-
-37
-
-312.11
-
-Volksschulverordnung, VSV
-
 2 Die Schülerinnen und Schüler haben nachfolgend die Möglichkeit eines Individualgesprächs mit der Schulärztin oder dem Schularzt beziehungsweise ihrer Ärztin oder ihrem Arzt zur Klärung gesundheitlicher
 Probleme oder persönlicher Fragen.
 3
@@ -2074,6 +2100,13 @@ Reihenimpfungen18
 1 Auf Weisung der Kantonsärztin beziehungsweise des Kantonsarztes
 führt der schulärztliche Dienst Reihenimpfungen gemäss dem Impfplan
 des Bundesamtes für Gesundheit durch.
+
+38
+
+Volksschulverordnung, VSV
+
+312.11
+
 2 Die Impfungen sind für die Schülerinnen und Schüler freiwillig und werden nur mit schriftlicher Zustimmung der Eltern durchgeführt.
 
 § 126
@@ -2094,18 +2127,8 @@ die wichtigsten Grundsätze sowie aktuelle Themen der Gesundheitsförderung und 
 1. Missbrauch von Sucht- und Betäubungsmitteln sowie von Medikamenten;
 2. Geschlechtskrankheiten und andere ansteckende Erkrankungen;
 3. gesundheitsschädigende Umwelteinflüsse;
-38
-
-Volksschulverordnung, VSV
-
-4.
-5.
-
-312.11
-
-persönliche Hygiene, Ernährung und Sexualität;
-Sportmedizin.
-
+4. persönliche Hygiene, Ernährung und Sexualität;
+5. Sportmedizin.
 C.
 
 Schulzahnärztlicher Dienst
@@ -2131,7 +2154,15 @@ Detailuntersuchung durch.
 Schulzahnpflegeheft
 
 Die Ergebnisse der Zahnuntersuchung werden in das Schulzahnpflegeheft eingetragen.
+
+Stand: 15. Januar 2020
+
+39
+
+312.11
 § 132
+
+Volksschulverordnung, VSV
 
 Verzicht auf die Untersuchung
 
@@ -2149,14 +2180,7 @@ behandelt worden sind.
 3 Eltern, welche ihr Kind innerhalb des vorgegebenen Zeitraums keiner
 Behandlung zugeführt haben, werden von der Schulleitung oder der Klassenlehrperson auf die Notwendigkeit einer Behandlung gemäss dem Befund im Zahnpflegeheft hingewiesen.
 
-Stand: 1. März 2019
-
-39
-
-312.11
 § 133
-
-Volksschulverordnung, VSV
 
 Zahnbehandlung
 
@@ -2182,7 +2206,13 @@ Ergänzende Bestimmungen
 
 Im Übrigen finden die Bestimmungen über den schulärztlichen Dienst
 sinngemäss Anwendung.
+40
+
+Volksschulverordnung, VSV
+
 D.
+
+312.11
 
 Finanzielle Bestimmungen
 
@@ -2196,7 +2226,8 @@ die Schülerinnen und Schüler unentgeltlich.
 
 Die Kosten für die Untersuchungen tragen die Schulgemeinden.
 
-3 Die Gesundheits- und Sozialdirektion vereinbart mit den Krankenkassen die Entschädigung für die Reihenimpfungen gemäss § 125.
+Die Gesundheits- und Sozialdirektion vereinbart mit den Krankenkassen die Entschädigung für die Reihenimpfungen gemäss § 125.
+3
 
 § 137
 
@@ -2211,13 +2242,7 @@ Zahnbehandlung
 
 …18
 
-40
-
-Volksschulverordnung, VSV
-
 § 138
-
-312.11
 
 Tarife18
 1. ärztliche und schulärztliche Aufgaben
@@ -2240,6 +2265,15 @@ je ¼ Std.: 20 TP;
 2. Reihenuntersuchung in der Praxis
 je ¼ Std.: 23 TP;
 3. Reihenuntersuchung in der Praxis je Schülerin bzw. Schüler: 6 TP.
+
+Stand: 15. Januar 2020
+
+41
+
+312.11
+
+Volksschulverordnung, VSV
+
 2 Bei mehr als 15 Schülerinnen oder Schülern je Stunde wird der Tarif
 nach Zeitaufwand verrechnet.18
 3
@@ -2251,18 +2285,10 @@ VII.
 STRAFBESTIMMUNG
 
 § 140
-Anzeige18
+Anzeige34
 Widerhandlungen gegen die Bestimmungen des Absenzenwesens, die
-Dispensation sowie die schulärztliche und die schulzahnärztliche Untersuchungspflicht zeigt die Schulbehörde beim Verhöramt an.
-
-Stand: 1. März 2019
-
-41
-
-312.11
+Dispensation sowie die schulärztliche und die schulzahnärztliche Untersuchungspflicht zeigt die Schulbehörde bei der Staatsanwaltschaft an.
 VIII.
-
-Volksschulverordnung, VSV
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 
@@ -2295,7 +2321,14 @@ Stundentafel20
 
 § 27 und § 83 in der Fassung vom 1. Juli 2003 gelten im Schuljahr
 2007/08 für die 6. Klasse.
+
+42
+
+Volksschulverordnung, VSV
+
 § 144b
+
+312.11
 
 Ärztliche Untersuchung im 1. Schuljahr18
 
@@ -2314,30 +2347,15 @@ Aufhebung bisherigen Rechts
 
 Alle mit dieser Verordnung in Widerspruch stehenden Bestimmungen
 sind aufgehoben, insbesondere:
-42
-
-Volksschulverordnung, VSV
-
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-
-312.11
-
-das Reglement vom 24. Juni 1997 betreffend den Übertritt in die Orientierungsstufe9;
-das Reglement vom 13. Mai 1997 über die schulärztlichen und
+1. das Reglement vom 24. Juni 1997 betreffend den Übertritt in die Orientierungsstufe9;
+2. das Reglement vom 13. Mai 1997 über die schulärztlichen und
 schulzahnärztlichen Dienste10;
-das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und –lehrer11;
-das Reglement vom 1. Dezember 2000 über die Unterrichtsorganisation der Volksschule12;
-das Reglement vom 23. April 2001 betreffend die Beratung von
+3. das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und –lehrer11;
+4. das Reglement vom 1. Dezember 2000 über die Unterrichtsorganisation der Volksschule12;
+5. das Reglement vom 23. April 2001 betreffend die Beratung von
 Lehrpersonen während der Berufseinführung und der Ausbildung13;
-die Weisungen vom 17. September 2002 zum Zeugnis der Primarschule und der Kleinklasse14;
-die Weisungen vom 17. September 2002 zum Zeugnis der Orientierungsschule15.
-
+6. die Weisungen vom 17. September 2002 zum Zeugnis der Primarschule und der Kleinklasse14;
+7. die Weisungen vom 17. September 2002 zum Zeugnis der Orientierungsschule15.
 § 146
 
 Inkrafttreten
@@ -2360,11 +2378,19 @@ NG 921.1
 SR 415.01
 8
 NG 165.117
+2
+
+Stand: 15. Januar 2020
+
+43
+
+312.11
 9
+
+Volksschulverordnung, VSV
+
 A 1997, 1115
-10
 A 1997, 891
-11
 A 1996, 817
 12
 NG 312.19
@@ -2391,19 +2417,10 @@ seit 1. August 2007
 21
 Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2008, A 2008, 1527; in Kraft
 seit: 1. August 2008
-2
-
-Stand: 1. März 2019
-
-43
-
-312.11
 22
-
-Volksschulverordnung, VSV
-
 Fassung gemäss Regierungsratsbeschluss vom 9. Dezember 2008, A 2008, 2484; in
 Kraft seit 17. Dezember 2008
+23
 Fassung gemäss Regierungsratsbeschluss vom 3. März 2009, A 2009, 359; in Kraft seit
 1. August 2009
 24
@@ -2430,8 +2447,15 @@ Kraft seit 1. Januar 2016
 Fassung gemäss Regierungsratsbeschluss vom 19. Januar 2016, A 2016, 151; in Kraft
 seit 1. August 2017
 32
-Fassung gemäss Regierungsratsbeschluss vom 13. November 2018, 1963; in Kraft seit
-1. Januar 2019
-23
+Fassung gemäss Regierungsratsbeschluss vom 13. November 2018, A 2018, 1963; in
+Kraft seit 1. Januar 2019
+33
+Fassung gemäss Regierungsratsbeschluss vom 24. September 2019, A 2019, 1766; in
+Kraft seit 1. Januar 2020
+34
+Fassung gemäss Regierungsratsbeschluss vom 10. Dezember 2019, A 2019, 2233; in
+Kraft seit 1. Januar 2020
+10
+11
 
 44
