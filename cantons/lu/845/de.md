@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "845"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2019-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/845/versions/3397/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/845/versions/3722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11077"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Tierseuchenverordnung
 
-vom 22.11.2011 (Stand 01.03.2019)
+vom 22.11.2011 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -177,9 +177,9 @@ beschliesst:
 <sup>1</sup> Für Tierhaltungen im Kanton Luzern sind folgende Beiträge an die Tierseuchenkasse zu leisten:
 
 - a. \* Beiträge des Kantons
-  -  Fr. 1.– je Einwohner und Einwohnerin
+  -  Fr. 2.– je Einwohner und Einwohnerin
   -  Fr. 0.– zusätzlicher Beitrag
-- b. \* Beitrag der Einwohnergemeinde: Fr. 1.– je Einwohner und Einwohnerin
+- b. \* Beitrag der Einwohnergemeinde: Fr. 2.– je Einwohner und Einwohnerin
 - c. \* Beitrag für Tiere der Rindergattung, inkl. Büffel, Yak, Bisons usw.: Fr. 4.– je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag bzw. für Bisons je Tier gemäss Bestand am Stichtag.
 - d. \* Beitrag für Schweine
   -  Zuchtsauen und Zuchteber: Fr. 2.– je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag
@@ -190,6 +190,7 @@ beschliesst:
 - h. \* Beitrag für Tiere der Equiden: Fr. 10.– je Tier gemäss Bestand am Stichtag
 - i. \* Beitrag für Geflügel: Fr. –.05 je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag
 - j. \* Beitrag für Lamas und Alpakas: Fr. 2.– je Tier gemäss Bestand am Stichtag
+- k. \* Beitrag für Bienen: Fr. 20.– Grundgebühr pro Imker und Imkerin sowie Fr. 4.– pro besetzten Bienenstand in den letzten 12 Monaten vor dem Stichtag
 
 <sup>2</sup> Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen Daten der Dienststelle Landwirtschaft und Wald festgesetzt. Beiträge unter 20 Franken werden nicht eingezogen.
 
@@ -289,7 +290,9 @@ G 2011 345
 | § 16 Abs. 3 | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
 | § 19 Abs. 1 | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
 | § 20 Abs. 1, a. | 21.08.2012 | 01.01.2012 | geändert | G 2012 218 |
+| § 20 Abs. 1, a., 1. | 29.10.2019 | 01.01.2020 | geändert | G 2019-048 |
 | § 20 Abs. 1, b. | 21.08.2012 | 01.01.2012 | geändert | G 2012 218 |
+| § 20 Abs. 1, b. | 29.10.2019 | 01.01.2020 | geändert | G 2019-048 |
 | § 20 Abs. 1, c. | 02.11.2012 | 01.01.2012 | geändert | G 2012 270 |
 | § 20 Abs. 1, d. | 02.11.2012 | 01.01.2012 | geändert | G 2012 270 |
 | § 20 Abs. 1, e. | 02.11.2012 | 01.01.2012 | geändert | G 2012 270 |
@@ -298,6 +301,8 @@ G 2011 345
 | § 20 Abs. 1, h. | 02.11.2012 | 01.01.2012 | geändert | G 2012 270 |
 | § 20 Abs. 1, i. | 02.11.2012 | 01.01.2012 | geändert | G 2012 270 |
 | § 20 Abs. 1, j. | 02.11.2012 | 01.01.2012 | geändert | G 2012 270 |
+| § 20 Abs. 1, k. | 29.10.2019 | 01.01.2020 | eingefügt | G 2019-048 |
+| § 20 Abs. 1, k. | 12.03.2021 | 01.01.2020 | geändert | G 2021-017 |
 | § 20 Abs. 3 | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
 | § 22 | 22.01.2019 | 01.03.2019 | Titel geändert | G 2019-002 |
 | § 22 Abs. 1 | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
@@ -358,6 +363,10 @@ G 2011 345
 | 22.01.2019 | 01.03.2019 | § 24 Abs. 2, b. | eingefügt | G 2019-002 |
 | 22.01.2019 | 01.03.2019 | § 24 Abs. 2, c. | eingefügt | G 2019-002 |
 | 22.01.2019 | 01.03.2019 | § 25 Abs. 1 | geändert | G 2019-002 |
+| 29.10.2019 | 01.01.2020 | § 20 Abs. 1, a., 1. | geändert | G 2019-048 |
+| 29.10.2019 | 01.01.2020 | § 20 Abs. 1, b. | geändert | G 2019-048 |
+| 29.10.2019 | 01.01.2020 | § 20 Abs. 1, k. | eingefügt | G 2019-048 |
+| 12.03.2021 | 01.01.2020 | § 20 Abs. 1, k. | geändert | G 2021-017 |
 
 [^1]: SR 916.40
 [^2]: SRL Nr. 847
