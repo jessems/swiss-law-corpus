@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/181978/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die Kantonspolizei
 (PolV)
-vom 20.12.2017 (Stand 01.01.2019)
+vom 20.12.2017 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz über die Kantonspolizei vom 11. November 2016
@@ -22,11 +22,13 @@ eingesehen das Gesetz über die Kantonspolizei vom 11. November 2016
 eingesehen Artikel 89 des Gesetzes über die Organisation der Räte und die
 Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 auf Antrag des Departements für Sicherheit, Institutionen und Sport,
-verordnet: 1)
+verordnet:1)
 
 1 Allgemeine Bestimmungen
 Art. 1
 1
+
+Gegenstand
 
 Die vorliegende Verordnung bestimmt:
 
@@ -37,8 +39,6 @@ d)
 e)
 f)
 
-Gegenstand
-
 die allgemeine Organisation der Einheiten der Kantonspolizei, ihre territoriale Einteilung, ihre Bezeichnung und ihre Aufträge;
 die Dienstgradordnung;
 den Bestand an Polizisten;
@@ -48,10 +48,10 @@ die Pauschalgebühren für präventive Einsätze der Kantonspolizei, für
 ihre Intervention bei Veranstaltungen oder für Leistungen zugunsten
 Dritter.
 
-1)
-
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der
+Funktion in gleicher Weise für Mann oder Frau.
 * Änderungstabellen am Schluss des Erlasses
+1)
 
 1
 
@@ -87,8 +87,7 @@ Art. 3
 
 Allgemeine Aufträge
 
-Die Aufträge der Kantonspolizei sind im Gesetz über die Kantonspolizei
-definiert.
+Die Aufträge der Kantonspolizei sind im Gesetz über die Kantonspolizei definiert.
 1
 
 Jeder Angehörige der Kantonspolizei kann sowohl für den einen als auch
@@ -134,7 +133,9 @@ c)
 eine mobile Einheit, die hauptsächlich die Polizeipräsenz und die 24
 Stunden-Interventionsbereitschaft in allen Sektoren des Kreises einschliesslich der Nationalstrassen übernimmt;
 die territorialen Basen A, die territorialen Basen B und die Posten, die
-hauptsächlich die Aufgaben der bürgernahen Polizei und der Verwaltungspolizei übernehmen und die Tatbestände aufnehmen und die Ermittlungen durchführen, die in ihre Zuständigkeit fallen. Die territorialen Basen A bieten einen regelmässigen Schalterdienst. Die territorialen Basen B und die Posten bieten einen eingeschränkten Schalterdienst;
+hauptsächlich die Aufgaben der bürgernahen Polizei und der Verwaltungspolizei übernehmen und die Tatbestände aufnehmen und die Ermittlungen durchführen, die in ihre Zuständigkeit fallen. Die territorialen
+Basen A bieten einen regelmässigen Schalterdienst. Die territorialen
+Basen B und die Posten bieten einen eingeschränkten Schalterdienst;
 ein Führungsbüro des Kreises, das die Planung, die operative Koordination sowie die Verwaltungsaufsicht des Kreises gewährleistet.
 
 Art. 6
@@ -175,10 +176,11 @@ eine Gruppe, die für das Kompetenzzentrum für Schwerverkehr zuständig ist;
 eine Gruppe für Verkehrsprävention;
 eine Gruppe, die für das Verkehrsbüro zuständig ist.
 
-Die Abteilung Verkehr unterstützt die Gendarmeriekreise bei speziellen
-und technischen Kontrollen im Strassenverkehr. Sie koordiniert ausserdem
-die Tätigkeiten rund um die Verkehrserziehung und -prävention und leitet
-die Verwaltungsaufgaben insbesondere in Zusammenhang mit der Aufnahme von Unfällen und Verkehrsübertretungen.
+Die Abteilung Verkehr unterstützt die Gendarmeriekreise bei speziellen und
+technischen Kontrollen im Strassenverkehr. Sie koordiniert ausserdem die
+Tätigkeiten rund um die Verkehrserziehung und -prävention und leitet die
+Verwaltungsaufgaben insbesondere in Zusammenhang mit der Aufnahme
+von Unfällen und Verkehrsübertretungen.
 2
 
 3
@@ -215,7 +217,7 @@ Art. 9
 
 b) Regionale Kreise
 
-Jeder regionale Kreis beugt Straftaten vor, ermittelt diese und führt Ermitt lungen durch. Er sammelt Indizien und Beweise, sucht die Täter, ermittelt
+Jeder regionale Kreis beugt Straftaten vor, ermittelt diese und führt Ermittlungen durch. Er sammelt Indizien und Beweise, sucht die Täter, ermittelt
 deren Identität und stellt diese Informationen der Justiz zur Verfügung.
 1
 
@@ -234,8 +236,8 @@ Art. 11
 
 d) Abteilung Wirtschaftsdelikte
 
-Die Abteilung Wirtschaftsdelikte führt wichtige umfassende Ermittlungen
-im Bereich Wirtschaftskriminalität durch.
+Die Abteilung Wirtschaftsdelikte führt wichtige umfassende Ermittlungen im
+Bereich Wirtschaftskriminalität durch.
 1
 
 Bei Geldwäsche und organisierter Kriminalität ergreift und koordiniert sie
@@ -269,9 +271,8 @@ b)
 eine Gruppe Observation;
 eine technische Gruppe.
 
-Sie unterstützt die Einheiten bei der Suche nach Informationen und bei
-der gezielten Suche nach Personen sowie beim Einsatz von technischen
-Mitteln.
+Sie unterstützt die Einheiten bei der Suche nach Informationen und bei der
+gezielten Suche nach Personen sowie beim Einsatz von technischen Mitteln.
 2
 
 Art. 14
@@ -285,7 +286,8 @@ Jugendstraftaten und stellt die Koordination der Prävention sicher.
 Sie übernimmt Sittlichkeitsdelikte und führt Einvernahmen unter Anwendung besonderer Massnahmen gemäss der schweizerischen Strafprozessordnung zum Schutz von Opfern und Kindern durch.
 2
 
-Sie koordiniert die Aufgaben der Kantonspolizei gemäss der Gesetzgebung über Prostitution und die Ermittlungen bei Menschenhandel.
+Sie koordiniert die Aufgaben der Kantonspolizei gemäss der Gesetzgebung
+über Prostitution und die Ermittlungen bei Menschenhandel.
 3
 
 Art. 15
@@ -316,13 +318,12 @@ der Einheiten im Hinblick auf die strategische und operative Verwaltung und
 bei der Planung der Einheit direkt unterstützt.
 1
 
-5
-
-550.100
 2
 
 Das Führungsbüro wird vom Vertreter des Chefs der Einheit geführt.
+5
 
+550.100
 Art. 17
 
 Zusätzliche operative Strukturen
@@ -365,9 +366,8 @@ Art. 21
 Planung
 
 Die Einheit Planung verwaltet die Einsatzzentrale der Kantonspolizei, die
-ausserdem als kantonale Warnungs- und Alarmzentrale fungiert, und die
-dazugehörigen Redundanzen. Sie ist zudem für die Grundausbildung und
-die Weiterbildung und die Planung einer Krisenverwaltung zuständig.
+ausserdem als kantonale Warnungs- und Alarmzentrale fungiert, und die dazugehörigen Redundanzen. Sie ist zudem für die Grundausbildung und die
+Weiterbildung und die Planung einer Krisenverwaltung zuständig.
 1
 
 Der Leiter der Einheit fungiert im Bedarfsfall als Krisenstabschef der
@@ -409,7 +409,8 @@ Art. 25
 
 Pikettdienst
 
-Die Unterstützungseinheiten können über Reserve- und Interventionspiketts verfügen, deren Zahl und Organisation vom Kommandanten festgelegt werden.
+Die Unterstützungseinheiten können über Reserve- und Interventionspiketts verfügen, deren Zahl und Organisation vom Kommandanten festgelegt
+werden.
 1
 
 2.3 Spiel der Kantonspolizei und Ehrendienst
@@ -437,10 +438,12 @@ Art. 27
 
 Ehrendienst
 
-Die Kantonspolizei verfügt über einen Ehrendienst in Paradeuniform, deren Mitglieder aus sämtlichen Einheiten stammen.
+Die Kantonspolizei verfügt über einen Ehrendienst in Paradeuniform, deren
+Mitglieder aus sämtlichen Einheiten stammen.
 1
 
-Der Ehrendienst wird insbesondere bei Beisetzungen von Persönlichkeiten des öffentlichen Lebens und kantonalen Veranstaltungen eigesetzt.
+Der Ehrendienst wird insbesondere bei Beisetzungen von Persönlichkeiten
+des öffentlichen Lebens und kantonalen Veranstaltungen eigesetzt.
 2
 
 Der Kommandant regelt die Organisation, die Einsatzmodalitäten und die
@@ -496,10 +499,11 @@ Der Bestand an Polizisten im Korps wird durch den Staatsrat bestimmt. Er
 beläuft sich maximal auf einen Polizisten für 650 Einwohner.
 1
 
-Die Personalanstellung erfolgt gemäss den im Budget verfügbaren Mitteln.
 2
 
 8
+
+Die Personalanstellung erfolgt gemäss den im Budget verfügbaren Mitteln.
 
 550.100
 3 Aufbewahrung von Polizeidaten
@@ -527,9 +531,8 @@ der gerichtlichen Polizei geregelt;
 der Verkehrspolizei oder der Verwaltungspolizei ist auf 7 Jahre festgesetzt;
 der öffentlichen Sicherheit ist auf 10 Jahre festgesetzt.
 
-Die Daten bezüglich des Verschwindens einer Person werden solange
-aufbewahrt, bis die verschwundene Person gefunden wurde. Diese Frist
-darf 50 Jahre jedoch nicht überschreiten.
+Die Daten bezüglich des Verschwindens einer Person werden solange aufbewahrt, bis die verschwundene Person gefunden wurde. Diese Frist darf 50
+Jahre jedoch nicht überschreiten.
 2
 
 Die durch das Bundesrecht festgesetzten Aufbewahrungsfristen bleiben
@@ -619,25 +622,27 @@ c)
 Kann in Anspruch genommen werden für den Dienstgrad:
 
 a)
+b)
 
 10
 
 der Dienstanforderungen;
 des Ergebnisses einer Eignungsprüfung;
 der Dienstjahre.
-des Gefreiten oder des Inspektors II, sofern der Agent mindestens
-drei vollendete Dienstjahre vorweisen kann;
-
-550.100
-b)
-c)
-
+des Gefreiten oder des Inspektors II, sofern der Agent mindestens drei
+vollendete Dienstjahre vorweisen kann;
 des Korporals oder des Inspektors I, sofern der Agent mindestens
 neun vollendete Dienstjahre vorweisen kann;
-des Wachtmeisters oder des stellvertretenden Hauptinspektors, sofern der Agent mindestens dreizehn vollendete Dienstjahre vorweisen
+
+550.100
+c)
+
+des Wachtmeisters oder des stellvertretenden Hauptinspektors, sofern
+der Agent mindestens dreizehn vollendete Dienstjahre vorweisen
 kann.
 
-Die Beförderung oder die Versetzung in den Grad eines Stabsoffiziers, eines Offiziers oder eines höheren Unteroffiziers muss den strukturellen Anforderungen entsprechen, erfolgt über eine interne oder externe Ausschreibung und geht aus den Bestimmungen der Gesetzgebung über das Staatspersonal hervor.
+Die Beförderung oder die Versetzung in den Grad eines Stabsoffiziers, eines Offiziers oder eines höheren Unteroffiziers muss den strukturellen Anforderungen entsprechen, erfolgt über eine interne oder externe Ausschreibung
+und geht aus den Bestimmungen der Gesetzgebung über das Staatspersonal hervor.
 3
 
 Art. 36
@@ -654,8 +659,7 @@ Art. 37
 
 Ausrüstung
 
-Je nach Aufgabe und Zuteilung können die Polizisten dazu verpflichtet
-werden, eine Uniform und Dienstabzeichen zu tragen.
+Je nach Aufgabe und Zuteilung können die Polizisten dazu verpflichtet werden, eine Uniform und Dienstabzeichen zu tragen.
 1
 
 2
@@ -675,7 +679,8 @@ Art. 38
 Interventionspflicht
 
 Bei Notfällen, Ertappen auf frischer Tat oder bei Gefahr im Verzug sind die
-Polizisten dazu verpflichtet, auch ausserhalb ihrer Arbeitszeiten einzugreifen oder aufgrund der Gefahr Straftaten zu melden.
+Polizisten dazu verpflichtet, auch ausserhalb ihrer Arbeitszeiten einzugreifen
+oder aufgrund der Gefahr Straftaten zu melden.
 1
 
 2
@@ -703,8 +708,9 @@ Art. 40
 
 Militärdienst
 
-Die Polizisten sind gemäss dem Bundesgesetz über die Armee und die
-Militärverwaltung von der Militärdienstpflicht befreit. Sie können daher keinen Anspruch auf eine Beförderungsausbildung (Unteroffizier Offizier) geltend machen.
+Die Polizisten sind gemäss dem Bundesgesetz über die Armee und die Militärverwaltung von der Militärdienstpflicht befreit. Sie können daher keinen
+Anspruch auf eine Beförderungsausbildung (Unteroffizier Offizier) geltend
+machen.
 1
 
 Zuteilungen in spezielle Militäreinheiten bleiben vorbehalten. Der Kommandant ist dafür zuständig, über Ausnahmen zu entscheiden.
@@ -747,9 +753,9 @@ Die Polizisten vermeiden - auch ausserhalb des Dienstes - jegliches Verhalten, d
 550.100
 Art. 44
 
-Disziplinarverfahren bei einem Verweis
+Administrative Massnahmen *
 
-Bei einem Disziplinarverfahren mit schriftlichem Verweis gelten die Bestimmungen des Gesetzes über das Personal des Staates Wallis.
+Für die administrativen Massnahmen gelten die Bestimmungen des Gesetzes über das Personal des Staates Wallis. *
 1
 
 4.2 Polizeihilfspersonal
@@ -791,12 +797,13 @@ Art. 47
 
 Zivile Mitarbeiter
 
-Bei vereidigten zivilen Mitarbeitern handelt es sich namentlich um Finanzanalytiker, strafrechtliche Ermittlungsspezialisten, technische Mitarbeiter
-des Kompetenzzentrums für Schwerverkehr und Mediensprecher.
+Bei vereidigten zivilen Mitarbeitern handelt es sich namentlich um Finanzanalytiker, strafrechtliche Ermittlungsspezialisten, technische Mitarbeiter des
+Kompetenzzentrums für Schwerverkehr und Mediensprecher.
 1
 
-Die zivilen Mitarbeiter, die das Polizeikorps unterstützen, insbesondere
-das Verwaltungspersonal, die Angestellten der Polizeigarage und der Intendanz sowie das Abwartspersonal sind nicht vereidigt.
+Die zivilen Mitarbeiter, die das Polizeikorps unterstützen, insbesondere das
+Verwaltungspersonal, die Angestellten der Polizeigarage und der Intendanz
+sowie das Abwartspersonal sind nicht vereidigt.
 2
 
 Art. 48
@@ -855,8 +862,7 @@ Art. 50
 c) Schiessen, persönliche Sicherheit und körperliche Verfassung
 
 Die öffentlichen Sicherheitsassistenten müssen jederzeit in der Lage sein,
-ihren Auftrag auszuführen. Daher müssen sie stets in guter körperlicher
-Verfassung sein.
+ihren Auftrag auszuführen. Daher müssen sie stets in guter körperlicher Verfassung sein.
 1
 
 Der Kommandant schreibt über Dienstanweisungen und -befehle Pflichttrainings vor, insbesondere in den Bereichen persönliche Sicherheit und
@@ -879,7 +885,9 @@ Art. 52
 
 Begriffsbestimmung
 
-Der Aspirant ist Mitglied der Kantonspolizei in Ausbildung an einer Polizeischule oder in der praktischen Ausbildung mit dem Ziel des Erhalts des eidgenössischen Fachausweises Polizist unter Berücksichtigung der Richtlinien des schweizerischen Polizeiinstituts und des Staatssekretariats für Bildung, Forschung und Innovation.
+Der Aspirant ist Mitglied der Kantonspolizei in Ausbildung an einer Polizeischule oder in der praktischen Ausbildung mit dem Ziel des Erhalts des eidgenössischen Fachausweises Polizist unter Berücksichtigung der Richtlinien
+des schweizerischen Polizeiinstituts und des Staatssekretariats für Bildung,
+Forschung und Innovation.
 1
 
 2
@@ -939,7 +947,8 @@ Art. 55
 
 Anwendbares Recht
 
-Die Aspiranten unterliegen denselben Vorschriften wie die Polizisten; diese gelten analog unter Vorbehalt der nachstehenden Bestimmungen.
+Die Aspiranten unterliegen denselben Vorschriften wie die Polizisten; diese
+gelten analog unter Vorbehalt der nachstehenden Bestimmungen.
 1
 
 2
@@ -973,9 +982,8 @@ von sieben Tagen beendet werden. Danach und bis zum Ende der Ausbildung gilt ein
 2
 
 Jeder Aspirant, der während seiner Ausbildung kündigt oder aus eigener
-Schuld entlassen wird, hat dem Staat als Entgelt eine Entschädigung in
-Höhe von maximal 50'000 Franken zu entrichten, die proportional anhand
-der Dauer der absolvierten Ausbildung ermittelt wird.
+Schuld entlassen wird, hat dem Staat als Entgelt eine Entschädigung in Höhe von maximal 50'000 Franken zu entrichten, die proportional anhand der
+Dauer der absolvierten Ausbildung ermittelt wird.
 3
 
 Der erfolgreiche Abschluss der Ausbildung begründet keinen Anspruch auf
@@ -987,7 +995,8 @@ Art. 58
 
 Ordnungsdienst bei Veranstaltungen
 
-In folgenden Fällen wird eine Pauschalgebühr von 250 Franken pro Stunde und Agent erhoben:
+In folgenden Fällen wird eine Pauschalgebühr von 250 Franken pro Stunde
+und Agent erhoben:
 1
 
 a)
@@ -1011,7 +1020,8 @@ Art. T1-1
 
 Übergangsrecht
 
-Die aktuelle Lohnsituation der Mitglieder der Kantonspolizei wird sich aufgrund der strukturellen Änderungen in Zusammenhang mit dem Inkrafttreten der vorliegenden Verordnung nicht verschlechtern.
+Die aktuelle Lohnsituation der Mitglieder der Kantonspolizei wird sich aufgrund der strukturellen Änderungen in Zusammenhang mit dem Inkrafttreten
+der vorliegenden Verordnung nicht verschlechtern.
 1
 
 17
@@ -1023,6 +1033,8 @@ Beschluss
 20.12.2017
 03.04.2019
 03.04.2019
+18.12.2019
+18.12.2019
 
 18
 
@@ -1030,47 +1042,65 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
 
 Element
 Erlass
 Art. 58 Abs. 1, b)
 Art. 58 Abs. 2
+Art. 44
+Art. 44 Abs. 1
 
 Änderung
 Erstfassung
 aufgehoben
 eingefügt
+Titel geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 52/2017
 RO/AGS 2019-040
 RO/AGS 2019-040
+RO/AGS 2020-011
+RO/AGS 2020-011
 
 550.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 44
+Art. 44 Abs. 1
 Art. 58 Abs. 1, b)
 Art. 58 Abs. 2
 
 Beschluss
 20.12.2017
+18.12.2019
+18.12.2019
 03.04.2019
 03.04.2019
 
 Inkrafttreten
 01.01.2018
+01.01.2020
+01.01.2020
 01.01.2019
 01.01.2019
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
 aufgehoben
 eingefügt
 
 Quelle Publikation
 BO/Abl. 52/2017
+RO/AGS 2020-011
+RO/AGS 2020-011
 RO/AGS 2019-040
 RO/AGS 2019-040
 
