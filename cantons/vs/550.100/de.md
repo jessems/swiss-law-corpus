@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2517/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2828/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Kantonspolizei
 
 (PolV)
 
-vom 20.12.2017 (Stand 01.01.2019)
+vom 20.12.2017 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -375,9 +375,9 @@ verordnet:[^1]
 
 <sup>1</sup> Die Polizisten vermeiden - auch ausserhalb des Dienstes - jegliches Verhalten, das ihrer Stellung schadet.
 
-###### Art. 44 Disziplinarverfahren bei einem Verweis
+###### Art. 44 Administrative Massnahmen \*
 
-<sup>1</sup> Bei einem Disziplinarverfahren mit schriftlichem Verweis gelten die Bestimmungen des Gesetzes über das Personal des Staates Wallis.
+<sup>1</sup> Für die administrativen Massnahmen gelten die Bestimmungen des Gesetzes über das Personal des Staates Wallis. \*
 
 ## 4.2 Polizeihilfspersonal
 
@@ -516,12 +516,16 @@ CSW BO/Abl. 52/2017
 | 20.12.2017 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 52/2017 |
 | 03.04.2019 | 01.01.2019 | Art. 58 Abs. 1, b) | aufgehoben | RO/AGS 2019-040 |
 | 03.04.2019 | 01.01.2019 | Art. 58 Abs. 2 | eingefügt | RO/AGS 2019-040 |
+| 18.12.2019 | 01.01.2020 | Art. 44 | Titel geändert | RO/AGS 2020-011 |
+| 18.12.2019 | 01.01.2020 | Art. 44 Abs. 1 | geändert | RO/AGS 2020-011 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 20.12.2017 | 01.01.2018 | Erstfassung | BO/Abl. 52/2017 |
+| Art. 44 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
+| Art. 44 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 58 Abs. 1, b) | 03.04.2019 | 01.01.2019 | aufgehoben | RO/AGS 2019-040 |
 | Art. 58 Abs. 2 | 03.04.2019 | 01.01.2019 | eingefügt | RO/AGS 2019-040 |
 
