@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "849"
 title: "Verordnung über das Halten von Hunden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/58515/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/58517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11061"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 849
 Verordnung
 über das Halten von Hunden
-vom 10. Dezember 1973 (Stand 1. Januar 2016)
+vom 10. Dezember 1973 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf das Gesetz über das Halten von Hunden vom 23. Oktober 1973 1,
@@ -216,33 +216,46 @@ f. * für die in § 8 Absatz 1f bis h des Gesetzes3 aufgezählten Hunde ein ents
 § 11 *
 
 Strafen
-Widerhandlungen gegen die §§ 1, 2, 3, 4, 6, 7 und 7a Absatz 3 dieser Verordnung werden mit Busse bestraft.
+Widerhandlungen gegen die §§ 1, 2, 3, 4, 6, 7 und 7a Absatz 3 dieser Verordnung werden mit Busse bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren. *
 1
 
+1bis
+
+Bei Widerhandlungen gegen die §§ 2 und 3 erhebt die Luzerner Polizei Ordnungsbussen. Bei Widerhandlungen gegen den § 3 in Naturschutzgebieten, welche die Wildhüterinnen und -hüter nach § 47 des Kantonalen Jagdgesetzes4 bei ihrer Tätigkeit feststellen,
+erheben diese wie die Luzerner Polizei Ordnungsbussen. *
 2
+
+3
+4
 
 Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
+SRL Nr. 848
+SRL Nr. 725
+
+Nr. 849
+
 § 12
 
+5
+
 Aufhebung bisherigen Rechts
-Mit dieser Verordnung wird die Verordnung über das Halten der Hunde und das Versehen derselben mit Zeichen vom 26. Juni 18284 aufgehoben.
+Mit dieser Verordnung wird die Verordnung über das Halten der Hunde und das Versehen derselben mit Zeichen vom 26. Juni 18285 aufgehoben.
 1
 
 § 13
 1
 
-3
-4
+5
 
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1974 in Kraft. Sie ist zu veröffentlichen.
-SRL Nr. 848
+
 Nullband 249 und Z III 185
 
-Nr. 849
+6
 
-5
+Nr. 849
 
 Änderungstabelle - nach Paragraf
 Element
@@ -269,6 +282,8 @@ Titel 2
 § 10 Abs. 1, e.
 § 10 Abs. 1, f.
 § 11
+§ 11 Abs. 1
+§ 11 Abs. 1bis
 
 Beschlussdatum
 10.12.1973
@@ -294,6 +309,8 @@ Beschlussdatum
 01.12.2006
 01.12.2006
 01.12.2006
+26.11.2019
+26.11.2019
 
 Inkrafttreten
 01.01.1974
@@ -319,6 +336,8 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
@@ -344,6 +363,8 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 Fundstelle G
 V XVIII 795
@@ -369,10 +390,12 @@ G 2006 373
 G 2006 373
 G 2006 373
 G 2006 373
-
-6
+G 2019-070
+G 2019-070
 
 Nr. 849
+
+7
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -399,6 +422,8 @@ Beschlussdatum
 01.12.2006
 10.11.2015
 10.11.2015
+26.11.2019
+26.11.2019
 
 Inkrafttreten
 01.01.1974
@@ -424,6 +449,8 @@ Inkrafttreten
 01.01.2007
 01.01.2016
 01.01.2016
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -449,6 +476,8 @@ Titel 2
 § 11
 § 7c Abs. 1
 § 7d Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 1bis
 
 Änderung
 Erstfassung
@@ -474,6 +503,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 Fundstelle G
 V XVIII 795
@@ -499,3 +530,5 @@ G 2006 373
 G 2006 373
 G 2015 319
 G 2015 319
+G 2019-070
+G 2019-070
