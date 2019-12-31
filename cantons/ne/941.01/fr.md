@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.01"
 title: "Loi sur la police du commerce"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/62457/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11801"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur la police du commerce (LPCom)
 
 Etat au
-er
-1 janvier 2019
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b, e, f et h, 26 et 33 de la Constitution de la
@@ -70,11 +69,8 @@ responsabilité opérationnelle d'une activité soumise à autorisation;
 c) "établissement public": terrain ou construction consacrés à l'hôtellerie, à la
 parahôtellerie, à la restauration, aux danses publiques, aux jeux publics ou
 à l'organisation de manifestations;
-o
-
-FO 2014 N 11
-1)
-RSN 101
+FO 2014 No 11
+1) RSN 101
 
 1
 
@@ -123,10 +119,10 @@ Art. 6
 
 Les communes collaborent à l'application de la présente loi.
 
-2
-
 Elles peuvent prélever des émoluments pour les autorisations qu’elles
 délivrent.
+2
+
 3
 
 Elles informent le service des infractions à la présente loi qu'elles constatent.
@@ -445,11 +441,8 @@ fédéral y compris les tombolas et lotos.
 
 6
 
-er
-
-Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
-er
-Teneur selon L du 26 juin 2018 (FO 2018 N° 28) avec effet au 1 janvier 2019
+Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
+Teneur selon L du 26 juin 2018 (FO 2018 N° 28) avec effet au 1 er janvier 2019
 
 941.01
 2. conventions
@@ -695,9 +688,7 @@ les scellés; le service notifie une décision écrite dans les cinq jours.
 5)
 6)
 
-er
-
-Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1 janvier 2017
+Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1er janvier 2017
 RS 312.0
 
 9
@@ -748,13 +739,13 @@ La tentative et la complicité sont punissables.
 Ordonnances
 pénales
 
-Art. 52 1Lorsque les conditions sont réunies au sens du Code de procédure
-pénale suisse, le service poursuit et sanctionne les contraventions à la
-présente loi par voie d'ordonnance pénale.
+Art. 528) 1Le service poursuit et sanctionne les contraventions aux législations
+cantonale et fédérale par voie d'ordonnance pénale, conformément au code de
+procédure pénale.
 2
 
-L'opposition à l'ordonnance pénale doit être adressée au service, qui la
-transmet au Ministère public avec le dossier de la cause.
+L'opposition à l'ordonnance pénale doit être adressée au service, qui la traite
+conformément au code de procédure pénale.
 3
 
 Dans les cas de peu de gravité, le service peut renoncer à la poursuite
@@ -768,10 +759,12 @@ b) au Conseil communal intéressé, lorsqu'elle concerne l'application du droit
 communal.
 
 7)
+8)
 
 10
 
 RSN 152.130
+Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 
 941.01
 CHAPITRE 13
@@ -807,12 +800,12 @@ l’entrée en vigueur de la présente loi.
 Abrogation
 
 Art. 56 Sont abrogées:
-a) la loi sur la police du commerce, du 30 septembre 19918);
-b) la loi sur les collectes, du 30 septembre 19919),
+a) la loi sur la police du commerce, du 30 septembre 19919);
+b) la loi sur les collectes, du 30 septembre 199110),
 c) la loi concernant l'exécution de la loi fédérale, du 8 juin 1923, sur les loteries
-et les paris professionnels (LE-LFLot), du 19 mai 192410),
-d) la loi concernant la profession de maître coiffeur, du 18 novembre 194211),
-e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199512).
+et les paris professionnels (LE-LFLot), du 19 mai 192411),
+d) la loi concernant la profession de maître coiffeur, du 18 novembre 194212),
+e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199513).
 
 Référendum,
 exécution,
@@ -832,16 +825,13 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 1er décembre 2014.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2015.
 
-8)
+9)
 
 RLN XVI 559
 RLN XVI 582
+11) RLN I 451
+12) RLN I 782
+13) FO 1995 N° 14
 10)
-RLN I 451
-11)
-RLN I 782
-12)
-FO 1995 N° 14
-9)
 
 11
