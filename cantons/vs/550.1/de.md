@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/96431/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/96433/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Kantonspolizei
 (PolG)
-vom 11.11.2016 (Stand 01.01.2018)
+vom 11.11.2016 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 57 der Bundesverfassung;
@@ -1524,7 +1524,7 @@ b)
 c)
 d)
 e)
-f)
+f) *
 
 26
 
@@ -1535,7 +1535,7 @@ die Besoldung;
 die Unterkunft;
 die Entschädigungen;
 den Urlaub;
-das Disziplinarfahren betreffend den Verweis.
+die administrativen Massnahmen.
 
 550.1
 7 Gemeindepolizei - Status, Aufträge und Zusammenarbeit
@@ -1922,6 +1922,12 @@ Vollzugsbestimmungen
 
 Der Staatsrat erlässt die Vollzugsbestimmungen zu diesem Gesetz.
 
+T1 Übergangsbestimmung der Änderung vom 09.05.2019 *
+Art. T1-1 * Hängige Verfahren
+Zum Zeitpunkt des Inkrafttretens der Änderung des vorliegenden Gesetzes hängige Verfahren werden nach den Bestimmungen des bisherigen
+Rechts zu Ende geführt.
+1
+
 33
 
 550.1
@@ -1929,8 +1935,6 @@ Der Staatsrat erlässt die Vollzugsbestimmungen zu diesem Gesetz.
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.11.2016
-
-34
 
 Inkrafttreten
 01.01.2018
@@ -1941,9 +1945,41 @@ Erlass
 Änderung
 Erstfassung
 
+09.05.2019
+
+01.01.2020
+
+Art. 71 Abs. 1, f)
+
+geändert
+
+09.05.2019
+
+01.01.2020
+
+Titel T1
+
+eingefügt
+
+09.05.2019
+
+01.01.2020
+
+Art. T1-1
+
+eingefügt
+
+34
+
 Quelle Publikation
 BO/Abl. 49/2016,
 49/2017
+RO/AGS 2020-007,
+2020-008
+RO/AGS 2020-007,
+2020-008
+RO/AGS 2020-007,
+2020-008
 
 550.1
 
@@ -1960,8 +1996,38 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+Art. 71 Abs. 1, f)
+
+09.05.2019
+
+01.01.2020
+
+geändert
+
+Titel T1
+
+09.05.2019
+
+01.01.2020
+
+eingefügt
+
+Art. T1-1
+
+09.05.2019
+
+01.01.2020
+
+eingefügt
+
 Quelle Publikation
 BO/Abl. 49/2016,
 49/2017
+RO/AGS 2020-007,
+2020-008
+RO/AGS 2020-007,
+2020-008
+RO/AGS 2020-007,
+2020-008
 
 35

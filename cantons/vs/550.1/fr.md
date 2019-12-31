@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/96431/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/96433/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur la police cantonale
 (LPol)
-du 11.11.2016 (état 01.01.2018)
+du 11.11.2016 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 vu l'article 57 de la Constitution fédérale;
@@ -1549,14 +1549,14 @@ b)
 c)
 d)
 e)
-f)
+f) *
 
 de l’affectation, de la mutation, de l’avancement et de la promotion;
 du traitement;
 du logement;
 des indemnités;
 des congés;
-de la procédure disciplinaire relative au blâme.
+des mesures administratives.
 
 25
 
@@ -1938,21 +1938,22 @@ Demeure réservé le concours avec des crimes ou délits.
 Art. 91
 1
 
-32
-
 Dispositions d'exécution
 
 Le Conseil d'Etat édicte les dispositions d'exécution de la présente loi.
+
+T1 Disposition transitoire de la modification du 09.05.2019 *
+Art. T1-1 * Procédures pendantes
+Les procédures pendantes lors de l’entrée en vigueur de la modification
+de la présente loi sont poursuivies conformément à l’ancien droit.
+1
+
+32
 
 550.1
 
 Tableau des modifications par date de décision
 Décision
-11.11.2016
-
-Entrée en
-vigueur
-01.01.2018
 
 Elément
 
@@ -1960,13 +1961,48 @@ Modification
 
 Source publication
 
+11.11.2016
+
+Entrée en
+vigueur
+01.01.2018
+
 Acte législatif
+
+09.05.2019
+
+01.01.2020
+
+Art. 71 al. 1, f)
 
 première
 version
+modifié
+
+09.05.2019
+
+01.01.2020
+
+Titre T1
+
+introduit
+
+09.05.2019
+
+01.01.2020
+
+Art. T1-1
+
+introduit
 
 BO/Abl. 49/2016,
 49/2017
+RO/AGS 2020-007,
+2020-008
+RO/AGS 2020-007,
+2020-008
+RO/AGS 2020-007,
+2020-008
 
 33
 
@@ -1981,18 +2017,47 @@ Acte législatif
 
 11.11.2016
 
-34
-
 Entrée en
 vigueur
 01.01.2018
+
+Art. 71 al. 1, f)
+
+09.05.2019
+
+Titre T1
+
+09.05.2019
+
+Art. T1-1
+
+09.05.2019
+
+34
 
 Modification
 
 Source publication
 
+01.01.2020
+
 première
 version
+modifié
+
+01.01.2020
+
+introduit
+
+01.01.2020
+
+introduit
 
 BO/Abl. 49/2016,
 49/2017
+RO/AGS 2020-007,
+2020-008
+RO/AGS 2020-007,
+2020-008
+RO/AGS 2020-007,
+2020-008
