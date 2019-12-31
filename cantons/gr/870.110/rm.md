@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/40972/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/40974/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar la lescha federala
 davart il traffic sin via (ORtLItLTV)
-dals 08-12-2008 (versiun dals 01-01-2018)
+dals 08-12-2008 (versiun dals 01-01-2020)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 8 da december 2008
@@ -50,7 +50,7 @@ Il departament da giustia, segirezza e sanadad è l'autoritad cumpetenta per: *
 a)
 la permissiun da tut las occurrenzas da sport a motor e da las occurrenzas da
 ciclissem d'impurtanza surregiunala en il senn da l'artitgel 52 da la lescha
-federala davart il traffic sin via 1);
+federala davart il traffic sin via1);
 b) * l'ordinaziun da tut las limitaziuns da sveltezza tenor l'artitgel 32 da la lescha
 federala davart il traffic sin via sin tut las vias dal territori chantunal, che na
 tutgan betg en la cumpetenza da la regenza.
@@ -317,18 +317,16 @@ e chantunalas davart il traffic sin via è chaussa da la polizia chantunala e da
 vischnancas ch'èn autorisadas da far quai.
 2
 Ellas communitgeschan quella a la procura publica cun resalva da las disposiziuns
-spezialas da l'artitgel 19 LItLTV 1).
+spezialas da l'artitgel 19 LItLTV1).
 3
 Denunzias pervia da surpassaments da las regulaziuns da traffic localas ston vegnir
 inoltradas a la vischnanca, uschenavant che quella è cumpetenta per la persecuziun e
 per il giudicament tenor la legislaziun introductiva chantunala tar il cudesch da
 procedura penala svizzer2) . *
 Art. 20 *
-Procedura da multas disciplinaras
 1
-Multas disciplinaras dastgan vegnir incassadas da la vischnanca autorisada mo,
-sch'ils fatgs èn giuridicamain e realmain clers e sche la persuna fallibla è d'accord
-che la multa vegnia incassada directamain.
+…*
+
 1)
 2)
 
@@ -336,6 +334,8 @@ che la multa vegnia incassada directamain.
 
 DG 870.100
 DG 350.100
+
+Procedura da multas disciplinaras tenor il dretg federal *
 
 870.110
 2
@@ -381,6 +381,8 @@ Conclus
 19-12-2017
 19-12-2017
 19-12-2017
+10-12-2019
+10-12-2019
 
 8
 
@@ -398,6 +400,8 @@ Entrada en vigur
 01-01-2018
 01-01-2018
 01-01-2018
+01-01-2020
+01-01-2020
 
 Element
 relasch
@@ -413,6 +417,8 @@ Art. 15 al. 1, b)
 Art. 1 al. 2
 Art. 2 al. 1
 Art. 2 al. 1, b)
+Art. 20
+Art. 20 al. 1
 
 Modificaziun
 emprima versiun
@@ -428,6 +434,8 @@ midada
 integraziun
 midada
 midada
+midada dal titel
+aboliziun
 
 Publicaziun en la CUL
 2010, 4817
@@ -438,6 +446,8 @@ Publicaziun en la CUL
 2017-048
 2017-048
 2017-048
+2019-030
+2019-030
 
 870.110
 
@@ -456,6 +466,8 @@ Art. 15 al. 1, b)
 Art. 16 al. 1, b)
 Art. 19 al. 3
 Art. 20
+Art. 20
+Art. 20 al. 1
 
 Conclus
 08-12-2008
@@ -471,6 +483,8 @@ Conclus
 09-09-2014
 21-12-2010
 21-12-2010
+10-12-2019
+10-12-2019
 
 Entrada en vigur
 01-01-2009
@@ -486,6 +500,8 @@ Entrada en vigur
 01-10-2014
 01-01-2011
 01-01-2011
+01-01-2020
+01-01-2020
 
 Modificaziun
 emprima versiun
@@ -501,6 +517,8 @@ midada
 midada
 midada
 revisiun totala
+midada dal titel
+aboliziun
 
 Publicaziun en la CUL
 2017-048
@@ -511,5 +529,7 @@ Publicaziun en la CUL
 2016-022
 2010, 4817
 2010, 4817
+2019-030
+2019-030
 
 9

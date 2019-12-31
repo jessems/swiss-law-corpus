@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/40972/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/40974/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione della legge federale
 sulla circolazione stradale (OLALCStr)
-del 8 dicembre 2008 (stato 1 gennaio 2018)
+del 8 dicembre 2008 (stato 1 gennaio 2020)
 
 emanata dal Governo l'8 dicembre 2008
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -73,7 +73,7 @@ Polizia cantonale
 1
 La Polizia cantonale è l'autorità cantonale per:
 a)
-la regolazione del traffico ai sensi dell'articolo 6 capoverso 1 LALCStr1), nonché per la segnaletica delle strade cantonali ai sensi dell'articolo 7 capoverso 3
+la regolazione del traffico ai sensi dell'articolo 6 capoverso 1 LALCStr2), nonché per la segnaletica delle strade cantonali ai sensi dell'articolo 7 capoverso 3
 LALCStr, se non è responsabile un'altra autorità;
 b)
 l'approvazione di altri segnali e demarcazioni ai sensi dell'articolo 7 capoverso 1 LALCStr;
@@ -81,14 +81,14 @@ c)
 l'autorizzazione di segnali e demarcazioni lungo strade comunali ai sensi
 dell'articolo 7 capoverso 2 LALCStr;
 d)
-l'autorizzazione di personale di cantiere e di servizi privati ai sensi dell'artico lo 9 LALCStr.
+l'autorizzazione di personale di cantiere e di servizi privati ai sensi dell'articolo 9 LALCStr.
 2
 È inoltre responsabile per:
 a)
 l'autorizzazione di manifestazioni ciclistiche di importanza regionale;
 b)
 la sorveglianza in materia di segnaletica stradale ai sensi dell'articolo 105
-dell'ordinanza sulla segnaletica stradale2), nonché in materia di demarcazioni;
+dell'ordinanza sulla segnaletica stradale3), nonché in materia di demarcazioni;
 c)
 la disposizione di demarcazioni speciali con carattere di prescrizione, segnatamente linee di sicurezza, strisce pedonali, parcheggi, barriere e sbarramenti su
 tutti i tratti all'interno e fuori delle località ai sensi dell'articolo 101 capoverso
@@ -106,8 +106,8 @@ al divieto di circolare la domenica e di notte;
 b)
 alla larghezza massima su determinati tratti stradali e al divieto di circolazione
 per rimorchi;
-1)
 2)
+3)
 
 2
 
@@ -175,7 +175,7 @@ Modalità di pagamento
 L'imposta di circolazione viene riscossa in anticipo. Essa diventa esigibile con la
 fatturazione e deve essere pagata entro 30 giorni.
 2
-I detentori di veicoli sono soggetti all'obbligo di pagare l'imposta fino alla restituzione delle targhe di controllo, all'annullamento della licenza di circolazione o alla
+I detentori di veicoli sono soggetti all'obbligo di pagare l'imposta fino alla restitu zione delle targhe di controllo, all'annullamento della licenza di circolazione o alla
 registrazione nel RIPOL quale persona esente da imposte.
 3
 Pagamenti e accrediti vengono computati con le fatture non saldate.
@@ -230,7 +230,7 @@ c)
 dell'80 percento per veicoli a motore pesanti della classe EURO con i limiti
 più severi ottenibile sul mercato svizzero.
 2
-Veicoli a motore leggeri conformemente al capoverso 1 con motori diesel non possono inoltre superare emissioni di polveri fini di 0,01 g/km.
+Veicoli a motore leggeri conformemente al capoverso 1 con motori diesel non pos sono inoltre superare emissioni di polveri fini di 0,01 g/km.
 3
 Il detentore deve comprovare quale criterio di riduzione soddisfa il suo veicolo. Lo
 stesso vale per i veicoli sottoposti all'approvazione del tipo con diversi tipi di cambio.
@@ -271,7 +271,7 @@ compito a terzi.
 870.110
 2
 
-I comuni sono i servizi emittenti per le targhe di controllo dei ciclomotori. L'Uffi cio della circolazione mette loro a disposizione le targhe di controllo.
+I comuni sono i servizi emittenti per le targhe di controllo dei ciclomotori. L'Ufficio della circolazione mette loro a disposizione le targhe di controllo.
 3
 I comuni devono fatturare entro il 15 novembre le tasse e i premi riscossi. Essi tengono degli elenchi delle targhe di controllo distribuite e dei cambiamenti e li tengo no a disposizione dell'Ufficio della circolazione.
 
@@ -282,16 +282,14 @@ Accertamento dei fatti e denuncia penale
 L'accertamento dei fatti in caso di infrazione alle prescrizioni federali e cantonali
 sulla circolazione stradale è compito della Polizia cantonale e dei comuni autorizzati.
 2
-Essi comunicano i casi di infrazione alla Procura pubblica, su riserva delle disposizioni particolari dell'articolo 19 LALCStr 1).
+Essi comunicano i casi di infrazione alla Procura pubblica, su riserva delle disposizioni particolari dell'articolo 19 LALCStr1).
 3
 Denunce per contravvenzioni a regolazioni locali del traffico vanno inoltrate al comune, nella misura in cui esso sia competente per il perseguimento e il giudizio,
 conformemente alla legislazione d'applicazione del Codice di diritto processuale penale svizzero2). *
 Art. 20 *
-Assegnazione dei casi
+Procedura di multa disciplinare secondo il diritto federale *
 1
-Le multe disciplinari possono essere riscosse dai comuni autorizzati unicamente se
-la fattispecie è chiara in fatto e in diritto e se il colpevole si dichiara d'accordo con la
-riscossione diretta.
+…*
 2
 Per la riscossione di multe sul posto la Polizia cantonale rilascia ai comuni autorizzati ricevute per multe disciplinari e moduli concernenti il termine di riflessione conformemente alle prescrizioni del diritto federale.
 3
@@ -306,6 +304,7 @@ Art. 21
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° gennaio 2009. Essa sostituisce l'ordinanza d'esecuzione del Governo del 24 ottobre 19773).
+
 1)
 2)
 3)
@@ -333,6 +332,8 @@ Decisione
 19.12.2017
 19.12.2017
 19.12.2017
+10.12.2019
+10.12.2019
 
 Entrata in vigore
 01.01.2009
@@ -348,6 +349,8 @@ Entrata in vigore
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2020
+01.01.2020
 
 Elemento
 atto normativo
@@ -363,6 +366,8 @@ Art. 15 cpv. 1, b)
 Art. 1 cpv. 2
 Art. 2 cpv. 1
 Art. 2 cpv. 1, b)
+Art. 20
+Art. 20 cpv. 1
 
 Cambiamento
 prima versione
@@ -378,6 +383,8 @@ modifica
 introduzione
 modifica
 modifica
+modifica titolo
+abrogazione
 
 Rimando AGS
 2010, 4817
@@ -388,6 +395,8 @@ Rimando AGS
 2017-048
 2017-048
 2017-048
+2019-030
+2019-030
 
 7
 
@@ -408,6 +417,8 @@ Art. 15 cpv. 1, b)
 Art. 16 cpv. 1, b)
 Art. 19 cpv. 3
 Art. 20
+Art. 20
+Art. 20 cpv. 1
 
 8
 
@@ -425,6 +436,8 @@ Decisione
 09.09.2014
 21.12.2010
 21.12.2010
+10.12.2019
+10.12.2019
 
 Entrata in vigore
 01.01.2009
@@ -440,6 +453,8 @@ Entrata in vigore
 01.10.2014
 01.01.2011
 01.01.2011
+01.01.2020
+01.01.2020
 
 Cambiamento
 prima versione
@@ -455,6 +470,8 @@ modifica
 modifica
 modifica
 revisione totale
+modifica titolo
+abrogazione
 
 Rimando AGS
 2017-048
@@ -465,3 +482,5 @@ Rimando AGS
 2016-022
 2010, 4817
 2010, 4817
+2019-030
+2019-030
