@@ -4,8 +4,8 @@ sr: "814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20170101-rm-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20200101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20200101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nag
 Lescha federala
 davart la protecziun da las auas
 (Lescha davart la protecziun da las auas, LPAuas)
-dals 24 da schaner 1991 (versiun dal 1. da schaner 2017)
+dals 24 da schaner 1991 (versiun dal 1. da schaner 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 76 alineas 2 e 3 da la Constituziun federala1,2
@@ -231,7 +231,7 @@ simplificaziun da proceduras da permissiun, en vigur dapi il 1. da zer. 2008
 (AS 2008 2265; BBl 2007 315).
 Integrà tras la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997
 (AS 1997 2243; BBl 1996 IV 1217).
-Abolì tras la cifra 2 da l’agiunta da la LF dals 21 da dec. 1995, en vigur dapi il
+Abolì tras la cifra 2 da l’agiunta da la LF dals 21 da dec. 1995, cun effect dapi il
 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 
 3
@@ -282,7 +282,7 @@ da gruppas d’edifizis existents ordaifer las zonas da construcziun, per las
 qualas las proceduras spezialas da l’allontanament da l’aua persa (art. 13) na
 porschan betg ina protecziun suffizienta da las auas u n’èn betg economicas.
 
-1bis Els procuran per in manaschi economic da quests stabiliments9
+1bis Els procuran per in manaschi economic da quests stabiliments.9
 2 En territoris periferics u pauc populads è l’aua persa smerdada da tractar tras auters
 
 sistems che tras sereneras centralas, sche la protecziun da las auas sur e sut terra è
@@ -290,7 +290,8 @@ garantida.
 3 Sch’ina chanalisaziun privata po er servir ad intents publics, ha ella il medem
 
 status sco la chanalisaziun publica.
-4 …10
+
+4 ...10
 
 Art. 11
 
@@ -310,7 +311,7 @@ a.
 las zonas da construcziun;
 Integrà tras la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997
 (AS 1997 2243; BBl 1996 IV 1217).
-Abolì tras la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997
+Abolì tras la cifra I da la LF dals 20 da zer. 1997, cun effect dapi il 1. da nov. 1997
 (AS 1997 2243; BBl 1996 IV 1217).
 
 Lescha davart la protecziun da las auas
@@ -404,6 +405,7 @@ duvrà ordaifer l’areal da cultivaziun usità al lieu, dastgan vegnir tegnids 
 animals da niz che almain la mesadad dal ladim natiral che resulta sin il manaschi po
 vegnir reutilisà sin l’atgna surfatscha utilisada u sin la surfatscha utilisada prendida a
 fittanza.11
+
 5 Manaschis che distribueschan ladim ston registrar mintga distribuziun en il sistem
 
 d’infurmaziun tenor l’artitgel 165f da la Lescha d’agricultura dals 29 d’avrigl
@@ -542,6 +544,7 @@ Secturs da protecziun da las auas
 
 clitaziun da las auas sur e sut terra. Il Cussegl federal decretescha las prescripziuns
 necessarias.
+
 2 En ils secturs spezialmain periclitads dovri ina permissiun chantunala per construir
 
 e per midar edifizis e stabiliments sco er per far lavurs da stgavament, da moviment
@@ -620,9 +623,11 @@ experientscha – ch’il stadi da la tecnica vegnia observà.
 4 Tgi che producescha parts da stabiliments sto controllar che quellas correspundian
 
 al stadi da la tecnica e documentar ils resultats da la controlla.
+
 5 Sche stabiliments da magasinaziun che cuntegnan liquids che pericliteschan las
 
 auas vegnan construids, midads u mess ord funcziun, ston ils possessurs dals stabiliments annunziar quai al chantun tenor las ordinaziuns chantunalas.
+
 6 Sch’il possessur d’in stabiliment che cuntegna liquids che pericliteschan las auas
 
 ubain sche las persunas che han l’incumbensa d’utilisar u da tgirar il stabiliment
@@ -649,9 +654,9 @@ Art. 2619
 18
 19
 
-Abolì tras la cifra I da la LF dals 24 da mars 2006, en vigur dapi il 1. da schan. 2007
+Abolì tras la cifra I da la LF dals 24 da mars 2006, cun effect dapi il 1. da schan. 2007
 (AS 2006 4287; BBl 2005 937).
-Abolì tras la cifra I da la LF dals 24 da mars 2006, en vigur dapi il 1. da schan. 2007
+Abolì tras la cifra I da la LF dals 24 da mars 2006, cun effect dapi il 1. da schan. 2007
 (AS 2006 4287; BBl 2005 937).
 
 9
@@ -672,6 +677,7 @@ Cultivaziun dal terren
 
 vegnan betg donnegiadas, en spezial betg tras il schlavament e l’erosiun da ladims e
 da meds per tractar plantas.
+
 2 Il Cussegl federal po decretar las prescripziuns necessarias.
 
 Art. 28
@@ -919,9 +925,11 @@ Decisiun da l’autoritad
 1 L’autoritad fixescha en il cas singul la quantitad d’aua da dotaziun e las autras
 
 mesiras ch’èn necessarias per proteger las auas sut il lieu da prelevaziun.
+
 2 Ella po fixar differentas quantitads d’aua da dotaziun per tscherts temps. La quanti-
 
 tad d’aua tenor ils artitgels 31 e 32 na dastga betg vegnir sutpassada.
+
 3 Avant sia decisiun consultescha l’autoritad ils posts spezialisads interessads; en cas
 
 da prelevaziuns destinadas ad ovras idraulicas d’ina prestaziun brutta da passa
@@ -973,7 +981,8 @@ dals 22 da zercladur 197924 davart la planisaziun dal territori.
 23
 24
 
-Oriundamain art. 37. Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il
+1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi
 il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 SR 700
@@ -1080,6 +1089,7 @@ Revitalisaziun da las auas
 
 els il niz per la natira e per la cuntrada sco er las consequenzas economicas che
 resultan da la revitalisaziun.
+
 2 Els planiseschan las revitalisaziuns e fixeschan in urari per realisar quellas. Els
 
 procuran che questa planisaziun vegnia resguardada en la planisaziun directiva ed en
@@ -1210,6 +1220,7 @@ Mantegniment da resursas d’aua sutterrana
 
 sursa d’aua sutterrana che quai ch’igl affluescha. A curta vista dastga vegnir prelevà
 dapli aua, sche la qualitad da l’aua sutterrana e la vegetaziun na vegnan betg donnegiadas.
+
 2 Sch’ina resursa d’aua sutterrana è donnegiada pervia d’ina prelevaziun excessiva u
 
 pervia d’ina alimentaziun reducida, procura il chantun ch’il stadi vegnia meglierà
@@ -1347,7 +1358,7 @@ Art. 47
 Prescripziuns executivas
 
 1 Il Cussegl federal decretescha las prescripziuns executivas.
-2 …34
+2 ...34
 
 Art. 4835
 
@@ -1366,7 +1377,7 @@ federala davart la protecziun da las auas. Avant che prender ina decisiun lascha
 Versiun tenor la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997
 (AS 1997 2243; BBl 1996 IV 1217).
 Abolì tras l’art. 12 cifra 3 da la LF dals 18 da mars 2005 davart la procedura da
-consultaziun, en vigur dapi il 1. da sett. 2005 (AS 2005 4099; BBl 2004 533).
+consultaziun, cun effect dapi il 1. da sett. 2005 (AS 2005 4099; BBl 2004 533).
 Versiun tenor la cifra I 15 da la LF dals 18 da zer. 1999 davart la coordinaziun e la
 simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000
 (AS 1999 3071; BBl 1998 2591).
@@ -1382,9 +1393,11 @@ da l’administraziun.
 2 Sche la procedura tenor l’alinea 1 n’è betg adattada per tschertas incumbensas,
 
 regla il Cussegl federal l’execuziun tras ils posts federals pertutgads.
+
 3 La Confederaziun exequescha las prescripziuns davart substanzas (art. 9 al. 2
 
 lit. c); ella po engaschar ils chantuns per tschertas incumbensas parzialas.
+
 4 Il Cussegl federal fixescha tge indicaziuns davart substanzas, che vegnan eruidas
 
 sin fundament d’autras leschas federalas, che ston vegnir messas a disposiziun a
@@ -1429,6 +1442,7 @@ auas privatas e publicas (art. 52) suenter avair consultà las persunas pertutga
 2 Resalvads restan interess privats e publics predominants da mantegnair il secret; il
 
 secret da fabricaziun e da fatschenta resta en mintga cas garantì.
+
 36
 37
 
@@ -1439,7 +1453,7 @@ La designaziun da l’unitad administrativa è vegnida adattada applitgond l’a
 l’Ordinaziun dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937).
 Noziun tenor la cifra 5 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica
 genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391). Questa
-midada è resguardada en l’entir decret
+midada è resguardada en l’entir decret.
 SR 172.010
 Versiun tenor l’art. 2 cifra 2 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), en
 vigur dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
@@ -1472,7 +1486,7 @@ proprietaris dals bains immobigliars ed ils possessurs dals stabiliments ston pe
 
 experts ed ils commembers da cumissiuns e da comités spezialisads suttastattan al
 secret d’uffizi.
-3 …40
+3 ...40
 
 Art. 53
 
@@ -1504,12 +1518,13 @@ Auas interchantunalas
 1 Sch’ina aua sur u sut terra concerna il territori da plirs chantuns, sto mintga chan-
 
 tun prender las mesiras ch’èn necessarias per proteger questa aua e ch’èn en l’interess dals auters chantuns.
+
 40
 41
 
 20
 
-Abolì tras l’art. 2 cifra 2 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), en vigur
+Abolì tras l’art. 2 cifra 2 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), cun effect
 dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
 SR 172.021
 
@@ -1555,10 +1570,11 @@ auas, en spezial cun mesiras a la funtauna.
 
 interessadas.
 4 Il Cussegl federal regla la realisaziun da las retschertgas e las evaluaziuns.
-5 Ils posts federals relaschan directivas tecnicas e cusseglian ils posts da retschertga.
+5 Ils
 
-Cunter quint pon els far lavurs idrologicas per auters posts u metter a disposiziun lur
-apparats per talas lavurs.
+posts federals decreteschan directivas tecnicas e cusseglian ils posts da
+retschertga. Cunter quint pon els far lavurs idrologicas per auters posts u metter a
+disposiziun lur apparats per talas lavurs.
 Art. 58
 
 Incumbensas dals chantuns
@@ -1633,6 +1649,7 @@ Taxa federala sin auas persas
 
 finanziar l’indemnisaziun da mesiras per eliminar microsubstanzas organicas tenor
 l’artitgel 61a, inclusiv ils custs d’execuziun da la Confederaziun.
+
 2 Possessurs da sereneras centralas che han prendì mesiras tenor l’artitgel 61a e che
 
 han inoltrà fin ils 30 da settember d’in onn chalendar il quint final correspundent
@@ -1641,10 +1658,12 @@ dal onn chalendar suandant.
 3 L’autezza da la taxa sa drizza tenor il dumber d’abitants ch’èn colliads cun la sere-
 
 nera. La tariffa da la taxa importa annualmain maximalmain 9 francs per abitant.
+
 4 Il Cussegl federal fixescha la tariffa da la taxa sin basa dals custs previsibels e
 
 regla la procedura per incassar la taxa. La taxa scroda il pli tard ils 31 da december
 2040.
+
 5 Ils possessurs da las sereneras adosseschan la taxa als chaschunaders.
 
 42
@@ -1723,7 +1742,7 @@ quests stabiliments ed indrizs èn d’interess naziunal.
 48
 49
 
-Oriundamain 3. chapitel
+Oriundamain 3. chapitel.
 Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun
 da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns
 (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
@@ -1732,8 +1751,8 @@ Versiun tenor la cifra I da la LF dals 21 da mars 2014, en vigur dapi il 1. da s
 Integrà tras la cifra I da la LF dals 21 da mars 2014, en vigur dapi il 1. da schan. 2016
 (AS 2014 3327; BBl 2013 5549).
 Versiun tenor la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997
-(AS 1997 2243; BBl 1996 IV 1217). Vesair er la disp. fin. da questa midada a la fin da
-questa lescha
+(AS 1997 2243; BBl 1996 IV 1217). Guardar er la disp. fin. da questa midada a la fin da
+questa lescha.
 
 23
 
@@ -1762,13 +1781,13 @@ vegnir adossads al chantun;
 c.
 
 la nova decisiun da l’emprima instanza è vegnida prendida avant il 1. da
-november 2005;
+november 2005; e
 
 d.
 
 las lavurs da construcziun han cumenzà avant il 1. da november 2006.50
 
-3 …51
+3 ...51
 4 Las indemnisaziuns importan:
 
 a.
@@ -1776,7 +1795,7 @@ a.
 25 pertschient dals custs imputabels per stabiliments ed indrizs tenor ils
 alineas 1 e 2;
 
-b.52 …
+b.52 ...
 Art. 62a53
 
 Mesiras da l’agricultura
@@ -1784,6 +1803,14 @@ Mesiras da l’agricultura
 1 En il rom dals credits deliberads indemnisescha la Confederaziun mesiras da l’agri-
 
 cultura per impedir il schlavament e l’erosiun da substanzas, sche:
+
+50
+51
+52
+53
+
+24
+
 a.
 
 las mesiras èn necessarias per ademplir las pretensiuns envers la qualitad da
@@ -1798,24 +1825,12 @@ c.
 
 las mesiras n’èn economicamain betg supportablas.
 
-2 L’import da las indemnisaziuns sa drizza tenor las caracteristicas e tenor la quan-
-
-titad da las substanzas, da las qualas vegn impedì il schlavament e l’erosiun, sco er
-tenor ils custs da las mesiras che na vegnan betg indemnisadas tras contribuziuns
-
-50
-51
-52
-53
-
-24
-
 Integrà tras la cifra I da la LF dals 8 d’oct. 2004, en vigur dapi il 1. d’oct. 2006
 (AS 2006 3859; BBl 2003 8025 8043).
 Abolì tras la cifra II 33 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
 Abolì tras la cifra II 33 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
 Integrà tras la cifra 6 da l’agiunta da la Lescha d’agricultura dals 29 d’avr. 1998, en vigur
 dapi il 1. da schan. 1999 (AS 1998 3033; BBl 1996 IV 1).
 
@@ -1823,14 +1838,19 @@ Lescha davart la protecziun da las auas
 
 814.20
 
+2 L’import da las indemnisaziuns sa drizza tenor las caracteristicas e tenor la quan-
+
+titad da las substanzas, da las qualas vegn impedì il schlavament e l’erosiun, sco er
+tenor ils custs da las mesiras che na vegnan betg indemnisadas tras contribuziuns
 tenor la Lescha d’agricultura dals 29 d’avrigl 199854 u tenor la Lescha federala dal
 1. da fanadur 196655 davart la protecziun da la natira e da la patria.56
-3 …57
+3 ...57
 4 L’Uffizi federal d’agricultura conceda las indemnisaziuns sco contribuziuns globa-
 
 las sin basa da cunvegnas da program che vegnan fatgas cun ils chantuns per mintga
 territori, nua ch’igl èn necessarias mesiras. Per giuditgar, sch’ils programs garanteschan ina protecziun adequata da las auas, consultescha el l’Uffizi federal d’ambient.
 Ils chantuns repartan las indemnisaziuns als singuls posts che han il dretg da survegnir talas.58
+
 Art. 62b59
 
 Revitalisaziun da las auas
@@ -1874,7 +1894,7 @@ da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed i
 (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 Abolì tras la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da
 finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns
-(NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+(NGF), cun effect dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun
 da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns
 (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
@@ -1916,6 +1936,7 @@ vista a las mesiras da sanaziun.63
 2 Ella po conceder agids finanzials per la scolaziun e per la furmaziun supplementara
 
 dal persunal spezialisà e per l’infurmaziun da la populaziun.64
+
 3 En
 
 il rom dals credits deliberads po ella sustegnair l’elavuraziun d’inventaris
@@ -1923,7 +1944,7 @@ chantunals davart ils stabiliments dal provediment d’aua e davart las resursas
 sutterrana tras indemnisaziuns sco er tras atgnas lavurs, sche:
 a.
 
-quests inventaris vegnan fatgs tenor las directivas federalas;
+quests inventaris vegnan fatgs tenor las directivas federalas; e
 
 b.
 
@@ -1951,7 +1972,8 @@ Versiun tenor la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da n
 Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun
 da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns
 (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-Versiun tenor la cifra 32 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
+Versiun tenor la cifra 32 da l’agiunta da la LF dals 20 da zer. 2014 davart il
+perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
 Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun
 da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns
 (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
@@ -1992,15 +2014,16 @@ da la Confederaziun ch’èn vegnidas retratgas nungiustifitgadamain
 ston vegnir restituidas. Quai vala er, sch’in stabiliment u in indriz vegn utilisà per in
 auter intent che quel previs.
 
-2 Ils dretgs da la Confederaziun scadan 5 onns suenter lur constituziun.
+2 Ils dretgs da la Confederaziun suranneschan entaifer 3 onns, suenter ch’ella ha sur-
 
-5. chapitel71 Procedura
-Art. 6772
+vegnì enconuschientscha dal dretg, en mintga cas dentant 10 onns suenter ch’il dretg
+è sa constituì.71
 
-Giurisdicziun
+3 Sch’il retschavider ha commess in malfatg tras ses cumportament, surannescha il
 
-La procedura da recurs sa drizza tenor las disposiziuns generalas da la giurisdicziun
-federala.
+dretg da restituziun il pli baud cun l’entrada da la surannaziun da la persecuziun
+penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud
+3 onns suenter la communicaziun da la sentenzia.72
 
 67
 68
@@ -2018,9 +2041,10 @@ Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da 
 da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns
 (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 SR 616.1
-Oriundamain 4. chapitel
-Versiun tenor la cifra 92 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+Versiun tenor la cifra 18 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg
+da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+Integrà tras la cifra 18 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg
+da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
 
 27
 
@@ -2028,7 +2052,14 @@ dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Protecziun da l’equiliber ecologic
 
-Art. 67a73
+5. chapitel73 Procedura
+Art. 6774
+
+Giurisdicziun
+
+La procedura da recurs sa drizza tenor las disposiziuns generalas da la giurisdicziun
+federala.
+Art. 67a75
 
 Dretg da recurs da las autoritads
 
@@ -2036,9 +2067,10 @@ Dretg da recurs da las autoritads
 
 cunter disposiziuns da las autoritads chantunalas applitgond questa lescha e sias
 disposiziuns executivas.
-2 …74
 
-Art. 6875
+2 ...76
+
+Art. 6877
 
 Regruppament dal terren, expropriaziun e possess
 
@@ -2047,12 +2079,13 @@ Regruppament dal terren, expropriaziun e possess
 pussaivel, pon ils chantuns ordinar il regruppament dal terren. La Confederaziun ed
 ils chantuns pon acquistar ils dretgs necessaris en la procedura d’expropriaziun. Els
 pon surdar questa cumpetenza a terzas persunas.
+
 2 La procedura d’expropriaziun vegn applitgada pir, cur che las stentas per in acquist
 
 direct u per in regruppament dal terren na cuntanschan betg las finamiras.
 3 En lur prescripziuns executivas pon ils chantuns declerar che la Lescha federala
 
-dals 20 da zercladur 193076 davart l’expropriaziun saja applitgabla e prevair che:
+dals 20 da zercladur 193078 davart l’expropriaziun saja applitgabla e prevair che:
 a.
 
 la regenza chantunala decidia davart protestas ch’èn restadas dispitaivlas;
@@ -2068,38 +2101,42 @@ federal d’expropriaziun. Il Departament federal per ambient, traffic, energia 
 communicaziun decida davart l’expropriaziun.
 5 Las surfatschas dal spazi d’auas che vegnan utilisadas restan sche pussaivel en
 
-possess dals purs. Ellas valan sco surfatschas per promover la biodiversitad.77
-
-4. titel
-
-…
-
-Art. 6978
+possess dals purs. Ellas valan sco surfatschas per promover la biodiversitad.79
 
 73
-
 74
 75
+
 76
 77
 78
+79
 
 28
 
+Oriundamain 4. chapitel
+Versiun tenor la cifra 92 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
+dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 Integrà tras la cifra I 15 da la LF dals 18 da zer. 1999 davart la coordinaziun e la
 simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000
 (AS 1999 3071; BBl 1998 2591).
-Abolì tras la cifra 92 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
+Abolì tras la cifra 92 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect
 dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il
 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 SR 711
 Versiun tenor la cifra 6 da l’agiunta da la LF dals 22 da mars 2013, en vigur dapi il
 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-Abolì tras la cifra 2 da l’agiunta da la LF dals 21 da dec. 1995, en vigur dapi il
-1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 
 Lescha davart la protecziun da las auas
+
+4. titel
+
+814.20
+
+…
+
+Art. 6980
 
 5. titel
 
@@ -2109,11 +2146,9 @@ Art. 70
 
 Delicts
 
-814.20
-
 1 Cun in chasti da detenziun da fin a 3 onns u cun in chasti pecuniar vegn chastià, tgi
 
-che fa intenziunadamain il suandant:79
+che fa intenziunadamain il suandant:81
 a.
 
 inducescha en moda illegala directamain u indirectamain substanzas che pon
@@ -2151,30 +2186,14 @@ per quest intent (art. 44).
 
 2 Sch’il delinquent agescha per negligientscha, vegn el chastià cun in chasti pecuniar
 
-fin a 180 taxas per di.80
-Art. 71
+fin a 180 taxas per di.82
 
-Surpassaments
-
-1 Cun ina multa fin a 20 000 francs vegn chastià, tgi che cuntrafa sapientivamain:81
-
-a.
-
-en in’autra moda e maniera a questa lescha;
-
-b.
-
-ad ina disposiziun singula ch’è vegnida drizzada ad el renviond a la smanatscha da chasti previsa en quest artitgel.
-
-2 Il delinquent vegn chastià cun ina multa, sch’el agescha per negligientscha.
-3 La cumplicitad è chastiabla.
-
-79
 80
 81
+82
 
-Versiun tenor la cifra II 2 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010
-(AS 2010 3233; BBl 2009 5435).
+Abolì tras la cifra 2 da l’agiunta da la LF dals 21 da dec. 1995, cun effect dapi il
+1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 Versiun tenor la cifra II 2 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010
 (AS 2010 3233; BBl 2009 5435).
 Versiun tenor la cifra II 2 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010
@@ -2186,21 +2205,37 @@ Versiun tenor la cifra II 2 da la LF dals 19 da mars 2010, en vigur dapi il 1. d
 
 Protecziun da l’equiliber ecologic
 
-4 …82
+Art. 71
+
+Surpassaments
+
+1 Cun ina multa fin a 20 000 francs vegn chastià, tgi che cuntrafa sapientivamain:83
+
+a.
+
+en in’autra moda e maniera a questa lescha;
+
+b.
+
+ad ina disposiziun singula ch’è vegnida drizzada ad el renviond a la smanatscha da chasti previsa en quest artitgel.
+
+2 Il delinquent vegn chastià cun ina multa, sch’el agescha per negligientscha.
+3 La cumplicitad è chastiabla.
+4 ...84
 
 Art. 72
 
 Applicaziun dal Cudesch penal
 
 Sch’ina cuntravenziun cunter questa lescha ademplescha a medem temp il causal da
-l’artitgel 234 dal Cudesch penal83, è applitgabla mo questa disposiziun. Dal rest
+l’artitgel 234 dal Cudesch penal85, è applitgabla mo questa disposiziun. Dal rest
 vegnan applitgadas ultra da las disposiziuns penalas dal Cudesch penal er quellas da
 questa lescha.
 Art. 73
 
 Applicaziun dal dretg penal administrativ
 
-Ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 197484 davart il dretg penal
+Ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 197486 davart il dretg penal
 administrativ valan confurm al senn per acts chastiabels tenor questa lescha.
 
 6. titel
@@ -2213,49 +2248,48 @@ Art. 74
 
 Aboliziun da la Lescha davart la protecziun da las auas
 
-La Lescha federala dals 8 d’october 197185 davart la protecziun da las auas cunter
+La Lescha federala dals 8 d’october 197187 davart la protecziun da las auas cunter
 contaminaziun (Lescha federala davart la protecziun da las auas) vegn abolida.
 Art. 75
 
 Midadas da leschas federalas
 
-…86
+…88
 
-2. chapitel Disposiziuns transitoricas
-1. secziun
-Allontanament d’aua persa nunsmerdada, installaziuns per magasinar
-ladim natiral e material d’alluviuns tar stabiliments d’accumulaziun
-Art. 7687
-
-Allontanament d’aua persa nunsmerdada
-
-Ils chantuns procuran che – il pli tard 15 onns suenter l’entrada en vigur da questa
-lescha – l’effect d’ina serenera na vegnia betg pli restrenschì tras aua persa nunsmerdada che resulta cuntinuadamain (art. 12 al. 3).
-
-82
 83
 84
 85
 86
 87
+88
 
 30
 
-Abolì tras la cifra II 2 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010
+Versiun tenor la cifra II 2 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010
+(AS 2010 3233; BBl 2009 5435).
+Abolì tras la cifra II 2 da la LF dals 19 da mars 2010, cun effect dapi il 1. d’avust 2010
 (AS 2010 3233; BBl 2009 5435).
 SR 311.0
 SR 313.0
 [AS 1972 950, 1979 1573 art. 38, 1980 1796, 1982 1961, 1984 1122 art. 66 cifra 3,
 1985 660 cifra I 51, 1991 362 cifra II 402 857 agiunta cifra 19, 1992 288 agiunta cifra 32]
-Las midadas pon vegnir consultadas sut AS 1992 1860
-La rectificaziun da la CdR da l’AF dals 8 da sett. 2015 concerna mo il text franzos
-(AS 2015 3021).
+Las midadas pon vegnir consultadas sut AS 1992 1860.
 
 Lescha davart la protecziun da las auas
 
-Art. 77
-
 814.20
+
+2. chapitel Disposiziuns transitoricas
+1. secziun
+Allontanament d’aua persa nunsmerdada, installaziuns per magasinar
+ladim natiral e material d’alluviuns tar stabiliments d’accumulaziun
+Art. 7689
+
+Allontanament d’aua persa nunsmerdada
+
+Ils chantuns procuran che – il pli tard 15 onns suenter l’entrada en vigur da questa
+lescha – l’effect d’ina serenera na vegnia betg pli restrenschì tras aua persa nunsmerdada che resulta cuntinuadamain (art. 12 al. 3).
+Art. 77
 
 Installaziuns per magasinar ladim natiral
 
@@ -2263,7 +2297,7 @@ Ils chantuns fixeschan il termin per adattar la capacitad d’installaziuns per 
 ladim natiral da cas en cas tenor urgenza. Els procuran che tut las installaziuns da
 magasinaziun sajan sanadas entaifer 15 onns suenter l’entrada en vigur da questa
 lescha.
-Art. 78 e 7988
+Art. 78 e 7990
 
 2. secziun
 
@@ -2281,13 +2315,32 @@ ch’ils dretgs existents d’utilisar las auas vegnian tangads en ina moda che 
 
 currentas en cuntradas u en biotops ch’èn registrads en inventaris naziunals u chantunals u sche auters interess publics predominants pretendan quai. La procedura per
 constatar l’obligaziun d’indemnisaziun e la fixaziun da l’indemnisaziun sa drizza
-tenor la Lescha federala dals 20 da zercladur 193089 davart l’expropriaziun.
+tenor la Lescha federala dals 20 da zercladur 193091 davart l’expropriaziun.
 3 Sche l’ordinaziun da mesiras da sanaziun supplementaras en territoris inventarisads
 
 tenor l’alinea 2 pertutga ovras idraulicas pitschnas u auters stabiliments ch’èn situads
 per lung d’auas currentas e che han ina valur per la tgira da monuments, cumpareglia
 l’autoritad ils interess da la protecziun da monuments cun quels da la protecziun da
-las zonas inventarisadas.90
+las zonas inventarisadas.92
+89
+90
+91
+92
+
+La rectificaziun da la CdR da l’AF dals 8 da sett. 2015 concerna mo il text franzos
+(AS 2015 3021).
+Abolì tras la cifra II 33 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
+dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+SR 711
+Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi
+il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+
+31
+
+814.20
+
+Protecziun da l’equiliber ecologic
+
 Art. 81
 
 Termins da sanaziun
@@ -2295,7 +2348,8 @@ Termins da sanaziun
 1 L’autoritad fixescha ils termins per las mesiras da sanaziun da cas en cas tenor
 
 urgenza.
-2 Ella procura che las lavurs da sanaziun èn terminadas fin il pli tard la fin 2012.91
+
+2 Ella procura che las lavurs da sanaziun èn terminadas fin il pli tard la fin 2012.93
 
 Art. 82
 
@@ -2304,26 +2358,6 @@ Basa per la sanaziun
 1 Ils chantuns fan in inventari da las prelevaziuns d’aua existentas tenor l’artitgel 29;
 
 quest inventari cuntegna indicaziuns davart:
-
-88
-89
-90
-91
-
-Abolì tras la cifra II 33 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-SR 711
-Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi
-il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-Versiun tenor la cifra I 11 da la LF dals 19 da dec. 2003 davart il program da
-distgargia 2003, en vigur dapi il 1. da schan. 2005 (AS 2004 1633; BBl 2003 5615).
-
-31
-
-814.20
-
-Protecziun da l’equiliber ecologic
-
 a.
 
 la quantitad d’aua prelevada;
@@ -2359,15 +2393,29 @@ quai è pussaivel senza ch’ils dretgs existents d’utilisar las auas vegnian 
 ina moda che giustifitgass ina indemnisaziun. Sche la concessiun è vegnida dada
 suenter il 1. da zercladur 1987, na giustifitgeschan las mesiras betg l’obligaziun
 d’indemnisaziun tenor l’artitgel 31 da la lescha.
+
 2 Sche interess publics predominants pretendan ina protecziun supplementara, ordi-
 
 nescha l’autoritad las mesiras necessarias tenor questa lescha. La procedura per constatar l’obligaziun d’indemnisaziun e la fixaziun da l’indemnisaziun sa drizza tenor
-la Lescha federala dals 20 da zercladur 193092 davart l’expropriaziun.
+la Lescha federala dals 20 da zercladur 193094 davart l’expropriaziun.
 3 L’autoritad ordinescha las mesiras il pli tard avant che las lavurs da construcziun
 
 per ils stabiliments da prelevaziun d’aua cumenzan.
 
-2bis. secziun93 Midadas da la deflussiun da l’aua e bilantscha da gera
+93
+94
+
+32
+
+Versiun tenor la cifra I 11 da la LF dals 19 da dec. 2003 davart il program da
+distgargia 2003, en vigur dapi il 1. da schan. 2005 (AS 2004 1633; BBl 2003 5615).
+SR 711
+
+Lescha davart la protecziun da las auas
+
+814.20
+
+2bis. secziun95 Midadas da la deflussiun da l’aua e bilantscha da gera
 Art. 83a
 
 Mesiras da sanaziun
@@ -2375,21 +2423,7 @@ Mesiras da sanaziun
 Ils possessurs d’ovras idraulicas existentas e d’auters stabiliments per lung da las
 auas èn obligads da prender las mesiras da sanaziun adequatas tenor las prescripziuns dals artitgels 39a e 43a, e quai entaifer 20 onns suenter l’entrada en vigur da
 questa disposiziun.
-
-92
-93
-
-32
-
-SR 711
-Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi
-il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-
-Lescha davart la protecziun da las auas
-
 Art. 83b
-
-814.20
 
 Planisaziun e rapport
 
@@ -2397,7 +2431,7 @@ Planisaziun e rapport
 
 la realisaziun. La planisaziun cumpiglia er las mesiras ch’ils possessurs d’ovras
 idraulicas ston prender tenor l’artitgel 10 da la Lescha federala dals 21 da zercladur
-199194 davart la pestga.
+199196 davart la pestga.
 2 Ils chantuns inoltreschan la planisaziun fin ils 31 da december 2014 a la Confede-
 
 raziun.
@@ -2405,9 +2439,9 @@ raziun.
 
 3. secziun
 
-…
+...
 
-Art. 8495
+Art. 8497
 
 3. chapitel
 
@@ -2417,16 +2451,19 @@ Art. 85
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da november 199296
+Data da l’entrada en vigur: 1. da november 199298
 
-94
 95
 96
+97
+98
 
+Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi
+il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 SR 923.0
-Abolì tras la cifra I da la LF dals 21 da mars 2014, en vigur dapi il 1. da schan. 2016
+Abolì tras la cifra I da la LF dals 21 da mars 2014, cun effect dapi il 1. da schan. 2016
 (AS 2014 3327; BBl 2013 5549).
-COCF dals 5 d’oct. 1992
+COCF dals 5 d’oct. 1992.
 
 33
 
@@ -2434,28 +2471,29 @@ COCF dals 5 d’oct. 1992
 
 Protecziun da l’equiliber ecologic
 
-Disposiziuns finalas da la midada dals 20 da zercladur 199797
+Disposiziuns finalas da la midada dals 20 da zercladur 199799
 1 Dumondas per indemnisaziuns tenor l’artitgel 61 alinea 2 literas a, b, c, e ed f da la
 
-Lescha davart la protecziun da las auas en la versiun dals 24 da schaner 199198
+Lescha davart la protecziun da las auas en la versiun dals 24 da schaner 1991100
 vegnan giuditgadas tenor quest dretg, sch’ellas èn vegnidas inoltradas avant il 1. da
 schaner 1995. La cundiziun ch’è cuntegnida là, numnadamain che la construcziun
 stoppia vegnir cumenzada entaifer 5 onns suenter l’entrada en vigur da la lescha,
 vegn remplazzada tras la cundiziun che la decisiun da l’emprima instanza davart la
 construcziun dal stabiliment stoppia esser vegnida prendida avant il 1. da november
 1997.
+
 2 Dumondas per indemnisaziuns tenor l’artitgel 61 alinea 1 litera c da la Lescha
 
-davart la protecziun da las auas en la versiun dals 18 da mars 199499 vegnan giuditgadas tenor quest dretg, sch’ellas èn vegnidas inoltradas avant il 1. da november
+davart la protecziun da las auas en la versiun dals 18 da mars 1994101 vegnan giuditgadas tenor quest dretg, sch’ellas èn vegnidas inoltradas avant il 1. da november
 2002 e sche las mesiras èn vegnidas prendidas e scuntradas avant questa data.
 3 Dumondas per indemnisaziuns tenor l’artitgel 61 alinea 2 da la Lescha davart la
 
 protecziun da las auas en la versiun dals 18 da mars 1994 ch’èn vegnidas inoltradas
 avant questa midada, vegnan giuditgadas tenor il dretg nov.
 
-97
-98
 99
+100
+101
 
 34
 
