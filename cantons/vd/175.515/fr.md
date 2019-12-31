@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "175.515"
 title: "DÉCRET fixant les modalités d'application de la loi sur les péréquations intercommunales"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/183293/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/185577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19133"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.01.2020 (Actuelle)
+Document généré le : 31.03.2020
 
 DÉCRET
 175.515
@@ -115,9 +115,13 @@ d'impôt.
 desdites dépenses, mais au maximum de 4.5 points d'impôts.
 
 Art. 5
-1 Aucune commune ne pourra voir son effort péréquatif net total dépasser l'équivalent de 50 points
 
-d'impôt communaux.
+4
+
+1 Aucune commune ne pourra voir son effort péréquatif net dépasser l'équivalent de 50 points d'impôt
+
+communaux. L'effort péréquatif net ne tient pas compte du montant prélevé sur les recettes
+conjoncturelles de la commune conformément à l'article 3 LPIC.
 
 2 Un dépassement de ce plafond sera intégralement compensé par le fonds de péréquation horizontale
 
@@ -140,8 +144,10 @@ de 85 points.
 3 Ce plafond est indexé selon les mêmes modalités que celles définies à l'article 5, alinéa 3.
 
 2
+4
 
 Modifié par le décret du 13.09.2016 entré en vigueur le 01.01.2019
+Modifié par le décret du 18.12.2019 entré en vigueur le 01.01.2020
 
 2
 
@@ -229,6 +235,14 @@ Dispositions transitoires du décret du 17.11.2017[E]
 
 [E] Correspond à l'article 13 du décret du 17.11.2017
 
+Art. 9c
+
+Dispositions transitoires du décret du 18.12.2019 4
+
+1 Pour les années 2020 et 2021, le plafond de l'effort prévu à l'article 5 du présent décret est abaissé à
+
+48 points d'impôt communaux.
+
 Art. 10
 
 2
@@ -242,8 +256,10 @@ Art. 11
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et le mettra en vigueur, par voie d'arrêté,
 conformément à l'article 10 ci-dessus.
 
+4
 2
 
+Modifié par le décret du 18.12.2019 entré en vigueur le 01.01.2020
 Modifié par le décret du 13.09.2016 entré en vigueur le 01.01.2019
 
 4
