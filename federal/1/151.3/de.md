@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG)"
 short: "BehiG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20170101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Menschen mit Behinderungen
 151.3
 
 (Behindertengleichstellungsgesetz, BehiG)
-vom 13. Dezember 2002 (Stand am 1. Januar 2017)
+vom 13. Dezember 2002 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 8 Absatz 4, 87, 92 Absatz 1 und 112 Absatz 6
@@ -124,23 +124,23 @@ neun Plätzen pro Transporteinheit,
 oder
 6. dem Luftfahrtgesetz vom 21. Dezember 194810;
 
+c.
+
+Wohngebäude mit mehr als acht Wohneinheiten, für welche nach Inkrafttreten dieses Gesetzes eine Bewilligung für den Bau oder für die Erneuerung
+erteilt wird;
 SR 742.101
 SR 742.31
-SR 744.10
+[AS 1993 3128, 1997 2452, 1998 2859, 2000 2877. AS 2009 5631 Art. 64]. Siehe heute:
+das BG vom 20. März 2009 (SR 745.1).
 SR 744.21
 SR 747.201
 SR 748.0
 
 Behindertengleichstellungsgesetz
 
-151.3
-
-c.
-
-Wohngebäude mit mehr als acht Wohneinheiten, für welche nach Inkrafttreten dieses Gesetzes eine Bewilligung für den Bau oder für die Erneuerung
-erteilt wird;
-
 d.
+
+151.3
 
 Gebäude mit mehr als 50 Arbeitsplätzen, für welche nach Inkrafttreten dieses Gesetzes eine Bewilligung für den Bau oder für die Erneuerung erteilt
 wird;
@@ -181,6 +181,16 @@ Dienstleistungen Privater
 Private, die Dienstleistungen öffentlich anbieten, dürfen Behinderte nicht auf Grund
 ihrer Behinderung diskriminieren.
 
+2. Abschnitt: Rechtsansprüche und Verfahren
+Art. 7
+
+Rechtsansprüche bei Bauten, Einrichtungen oder Fahrzeugen
+
+1 Wer im Sinne von Artikel 2 Absatz 3 benachteiligt wird, kann im Falle eines
+
+Neubaus oder einer Erneuerung einer Baute oder Anlage im Sinne von Artikel 3
+Buchstaben a, c und d:
+
 11
 12
 13
@@ -198,15 +208,6 @@ SR 172.220.1
 
 Grundrechte
 
-2. Abschnitt: Rechtsansprüche und Verfahren
-Art. 7
-
-Rechtsansprüche bei Bauten, Einrichtungen oder Fahrzeugen
-
-1 Wer im Sinne von Artikel 2 Absatz 3 benachteiligt wird, kann im Falle eines
-
-Neubaus oder einer Erneuerung einer Baute oder Anlage im Sinne von Artikel 3
-Buchstaben a, c und d:
 a.
 
 während des Baubewilligungsverfahrens von der zuständigen Behörde verlangen, dass die Benachteiligung unterlassen wird;
@@ -245,21 +246,14 @@ die sich auf eine grosse Zahl Behinderter auswirken, geltend machen.
 2 Der Bundesrat bezeichnet die zur Beschwerde berechtigten Organisationen.
 3 Diesen Organisationen steht ein Beschwerderecht zu:
 
-a.
-
 15
 16
 
 4
 
+a.
+
 bei Zivilverfahren zur Feststellung einer Diskriminierung im Sinne von Artikel 6;
-
-Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-Behindertengleichstellungsgesetz
-
-151.3
 
 b.
 
@@ -268,21 +262,31 @@ bei Verfahren zur Erteilung einer Bewilligung für den Bau oder die Erneuerung v
 c.
 
 bei Verfahren der Bundesbehörden zur Plangenehmigung sowie zur Zulassung oder Prüfung von Fahrzeugen nach:
-1. Artikel 13 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember
+
+Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+Behindertengleichstellungsgesetz
+
+151.3
+
+1.
+
+Artikel 13 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember
 195817,
 2. Artikel 18 und 18w des Eisenbahngesetzes vom 20. Dezember 195718,
 3. Artikel 11 und 13 des Bundesgesetzes vom 29. März 195019 über die
 Trolleybusunternehmungen,
-4. Artikel 8 des Bundesgesetzes vom 3. Oktober 197520 über die Binnenschifffahrt,
-5. Artikel 37 des Luftfahrtgesetzes vom 21. Dezember 194821,
-6.22 Artikel 9 des Seilbahngesetzes vom 23. Juni 200623;
+4.20 den Artikeln 8, 14 und 15b Absatz 2 des Bundesgesetzes vom 3. Oktober 197521 über die Binnenschifffahrt,
+5. Artikel 37 des Luftfahrtgesetzes vom 21. Dezember 194822,
+6.23 Artikel 9 des Seilbahngesetzes vom 23. Juni 200624;
 
 d.
 
 gegen Verfügungen der Bundesbehörden über die Erteilung von Konzessionen nach:
 1. Artikel 28 und 30 des Luftfahrtgesetzes vom 21. Dezember 1948,
-2. Artikel 14 des Fernmeldegesetzes vom 30. April 199724.
-3. Artikel 10 des Bundesgesetzes vom 21. Juni 199125 über Radio und
+2. Artikel 14 des Fernmeldegesetzes vom 30. April 199725.
+3. Artikel 10 des Bundesgesetzes vom 21. Juni 199126 über Radio und
 Fernsehen.
 
 4 Die Behörde eröffnet Verfügungen nach Absatz 3 Buchstaben c und d, die Gegen-
@@ -295,6 +299,14 @@ Verfügung so geändert wird, dass Behinderte dadurch benachteiligt werden.
 
 Gesuch nach Absatz 4 mitzuteilen. Eine Organisation ist nur beschwerdebefugt,
 wenn sie sich am Einspracheverfahren beteiligt hat.
+Art. 10
+
+Unentgeltlichkeit des Verfahrens
+
+1 Die Verfahren nach den Artikeln 7 und 8 sind unentgeltlich.
+2 Einer Partei, die sich mutwillig oder leichtsinnig verhält, können Verfahrenskosten
+
+auferlegt werden.
 
 17
 18
@@ -305,33 +317,32 @@ wenn sie sich am Einspracheverfahren beteiligt hat.
 23
 24
 25
+26
 
 SR 741.01
 SR 742.101
 SR 744.21
+Fassung gemäss Ziff. II 1 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2020
+(AS 2019 1749; BBl 2016 6435).
 SR 747.201
 SR 748.0
 Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 743.01
 SR 784.10
-SR 784.40
+[AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790
+Anhang Ziff. 2, 2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21
+Ziff. 3, 2006 1039 Art. 2. AS 2007 737 Anhang Ziff. I]. Siehe heute: das BG vom
+24. März 2006 (SR 784.40).
 
 5
 
 151.3
-Art. 10
 
 Grundrechte
 
-Unentgeltlichkeit des Verfahrens
-
-1 Die Verfahren nach den Artikeln 7 und 8 sind unentgeltlich.
-2 Einer Partei, die sich mutwillig oder leichtsinnig verhält, können Verfahrenskosten
-
-auferlegt werden.
 3 Für das Verfahren vor dem Bundesgericht richten sich die Gerichtskosten nach
 
-dem Bundesgerichtsgesetz vom 17. Juni 200526.27
+dem Bundesgerichtsgesetz vom 17. Juni 200527.28
 
 3. Abschnitt: Verhältnismässigkeit
 Art. 11
@@ -375,11 +386,11 @@ Investitionsplanung der Unternehmen des öffentlichen Verkehrs zu beachten.
 3 Das Gericht oder die Verwaltungsbehörde verpflichtet das konzessionierte Unter-
 
 nehmen oder das Gemeinwesen, eine angemessene Ersatzlösung anzubieten, wenn
-es oder sie nach Artikel 11 Absatz 1 darauf verzichtet, die Beseitigung einer Benachteiligung anzuordnen.28
+es oder sie nach Artikel 11 Absatz 1 darauf verzichtet, die Beseitigung einer Benachteiligung anzuordnen.29
 
-26
 27
 28
+29
 
 6
 
@@ -403,7 +414,7 @@ Behinderten anzubieten. Bei allen Arbeitsverhältnissen und auf allen Ebenen, na
 2 Absatz 1
 
 gilt für Arbeitgeber nach Artikel 3 des Bundespersonalgesetzes vom
-24. März 200029.
+24. März 200030.
 
 Art. 14
 
@@ -435,11 +446,7 @@ Vorschriften über technische Normen
 
 1 Um ein behindertengerechtes öffentliches Verkehrssystem sicherzustellen, erlässt
 
-der Bundesrat für die konzessionierten Unternehmen Vorschriften über die Gestaltung:30
-
-29
-30
-
+der Bundesrat für die konzessionierten Unternehmen Vorschriften über die Gestaltung:31
 a.
 
 der Bahnhöfe und Haltestellen sowie der Flugplätze;
@@ -452,6 +459,12 @@ c.
 
 der Fahrzeuge.
 
+2 Der Bundesrat erlässt für Bauten und Anlagen, die der Bund erstellt oder mitfinan-
+
+ziert, Vorschriften über Vorkehren zu Gunsten Behinderter.
+30
+31
+
 SR 172.220.1
 Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 
@@ -461,9 +474,6 @@ Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt de
 
 Grundrechte
 
-2 Der Bundesrat erlässt für Bauten und Anlagen, die der Bund erstellt oder mitfinan-
-
-ziert, Vorschriften über Vorkehren zu Gunsten Behinderter.
 3 Die Vorschriften nach den Absätzen 1 und 2 werden periodisch dem Stand der
 
 Technik angepasst. Der Bundesrat kann technische Normen oder andere Festlegungen privater Organisationen für verbindlich erklären.
@@ -615,10 +625,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:31 1. Jan. 2004
+Datum des Inkrafttretens:32 1. Jan. 2004
 Anhang Ziff. 2 und 3: 1. Jan. 2005
 
-31
+32
 
 10
 
@@ -632,9 +642,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-…32
+…33
 
-32
+33
 
 Die Änderungen können unter AS 2003 4487 konsultiert werden.
 

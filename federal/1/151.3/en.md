@@ -4,8 +4,8 @@ sr: "151.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20170101-en-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20200101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Federal Act
 on the Elimination of Discrimination
 against People with Disabilities
 (Disability Discrimination Act, DDA)
-of 13 December 2002 (Status as of 1 January 2017)
+of 13 December 2002 (Status as of 1 January 2020)
 
 The Federal Assembly of the Swiss Confederation,
 on the basis of Articles 8 paragraph 4, 87, 92 paragraph 1 and 112 paragraph 6
@@ -37,10 +37,12 @@ Purpose
 1 The Act has the purpose of preventing, reducing or eliminating discrimination
 
 against people with disabilities.
+
 2 It lays down general conditions that make it easier for people with disabilities to
 
 participate in society and in particular to cultivate social contacts independently, and
 to have access to basic and advanced education and training and to employment.3
+
 Art. 2
 
 Definitions
@@ -78,6 +80,7 @@ possible for structural reasons or is only possible with difficulty.
 4 Discrimination in obtaining a service occurs when it is impossible or only possible
 
 with difficulty for persons with disabilities to obtain a service.
+
 5 Discrimination in access to general and advanced education and training occurs
 
 in particular when:
@@ -121,27 +124,28 @@ to any of the following Acts:
 lifts, chairlifts and gondola lifts with fewer than nine places in each
 transport unit,
 4. the Federal Act of 29 March 19508 on Trolleybus Companies,
-5. the Federal Act of 3 October 19759 on Inland Navigation, and
+5. the Federal Act of 3 October 19759 on Inland Navigation, or
 6. the Civil Aviation Act of 21 December 194810;
 
 c.
 
 residential buildings with more than eight residential units where authorisation for their construction or renovation is granted following the commencement of this Act;
 
-d.
-
-buildings with more than 50 workplaces where authorisation for their construction or renovation is granted following the commencement of this Act;
-
 SR 742.101
 SR 742.31
-SR 744.10
+[AS 1993 3128, 1997 2452, 1998 2859, 2000 2877. AS 2009 5631 Art. 64]. See now the
+FA of 20 March 2009 (SR 745.1).
 SR 744.21
 SR 747.201
 SR 748.0
 
 Disability Discrimination Act
 
+d.
+
 151.3
+
+buildings with more than 50 workplaces where authorisation for their construction or renovation is granted following the commencement of this Act;
 
 e.11 services that are in principle made available to any person by undertakings
 that require an infrastructure licence under Article 5 of the Railways Act of
@@ -192,22 +196,15 @@ Legal rights relating to buildings, facilities or vehicles
 
 a building or structure as defined in Article 3 letters a, c and d is constructed or
 renovated:
+a.
 
 11
 12
 13
 14
 
-a.
-
 during the building authorisation procedure, request the competent authority
 that the discrimination cease;
-
-b.
-
-by way of exception, claim in civil proceedings a legal right to the elimination of discrimination on conclusion of the building authorisation procedure,
-where the failure to take the measures required by law was not recognisable
-during the building authorisation procedure.
 
 Amended by Annex No 1 of the FA of 26 Sept. 2014, in force since 1 July 2016
 (AS 2016 2131; BBl 2013 4975).
@@ -220,6 +217,12 @@ SR 172.220.1
 151.3
 
 Fundamental Rights
+
+b.
+
+by way of exception, claim in civil proceedings a legal right to the elimination of discrimination on conclusion of the building authorisation procedure,
+where the failure to take the measures required by law was not recognisable
+during the building authorisation procedure.
 
 2 Any person who suffers discrimination as defined in Article 2 paragraph 3 in
 
@@ -248,6 +251,7 @@ legal action
 1 Organisations for persons with disabilities operating throughout Switzerland that
 
 have been established for at least ten years may take legal action in cases of discrimination that affect a substantial number of persons with disabilities.
+
 2 The Federal Council shall designate the organisations entitled to appeal.
 3 These organisations have a right of appeal:
 
@@ -255,8 +259,6 @@ have been established for at least ten years may take legal action in cases of d
 16
 17
 18
-19
-20
 
 4
 
@@ -276,30 +278,32 @@ in proceedings by the federal authorities for planning approval and for the
 registration or testing of vehicles under:
 1. Article 13 paragraph 1 of the Road Traffic Act of 19 December 195817,
 2. Article 18 and 18w of the Railways Act of 20 December 195718,
-3. Article 11 and 13 of the Federal Act of 29 March 195019 on Trolleybus
-Companies,
-4. Article 8 of the Federal Act of 3 October 197520 on Inland Navigation,
 Amended by No I 1 of the FA of 16 March 2012 on the Second Stage of Railways
 Reform 2, in force since 1 July 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 Amended by No I 1 of the FA of 16 March 2012 on the Second Stage of Railways
 Reform 2, in force since 1 July 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 741.01
 SR 742.101
-SR 744.21
-SR 747.201
 
 Disability Discrimination Act
 
 151.3
 
-5. Article 37 of the Air Navigation Act of 21 December 194821,
-6.22 Article 9 of the Cableways Act of 23 June 200623;
+Article 11 and 13 of the Federal Act of 29 March 195019 on Trolleybus
+Companies,
+4.20 Articles 8 14 and 15b paragraph 2 of the Federal Act of 3 October
+197521 on Inland Navigation,
+5. Article 37 of the Air Navigation Act of 21 December 194822,
+6.23 Article 9 of the Cableways Act of 23 June 200624;
+
+3.
+
 d.
 
 against rulings by the federal authorities on the granting of licences under:
 1. Articles 28 and 30 of the Air Navigation Act of 21 December 1948,
-2. Article 14 of the Telecommunications Act of 30 April 199724.
-3. Article 10 of the Federal Act of 21 June 199125 on Radio and Television.
+2. Article 14 of the Telecommunications Act of 30 April 199725,
+3. Article 10 of the Federal Act of 21 June 199126 on Radio and Television.
 
 4 The authority shall give notice of rulings under paragraph 3 letters c and d that may
 
@@ -319,9 +323,45 @@ Costs of the proceedings
 2 A party that acts in bad faith or that fails to take the proceedings seriously may be
 
 required to pay procedural costs.
+
 3 In proceedings before the Federal Supreme Court, the court costs are governed by
 
-the Federal Supreme Court Act of 17 June 200526.27
+the Federal Supreme Court Act of 17 June 200527.28
+
+19
+20
+21
+22
+23
+24
+25
+26
+
+27
+28
+
+SR 744.21
+Amended by No II 1 of the FA of 17 March 2017, in force since 1 Jan. 2020
+(AS 2019 1749; BBl 2016 6435).
+SR 747.201
+SR 748.0
+Amended by No I 1 of the FA of 16 March 2012 on the Second Stage of Railways
+Reform 2, in force since 1 July 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+SR 743.01
+SR 784.10
+[AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790
+Annex No 2, 2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3,
+2006 1039 Art. 2. AS 2007 737 Annex No I]. See now the FA of 24 March 2006
+(SR 784.40).
+SR 173.110
+Amended by Annex No 5 of the Administrative Court Act of 17 June 2005, in force
+since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+5
+
+151.3
+
+Fundamental Rights
 
 Section 3
 
@@ -337,31 +377,7 @@ discrimination if the expected benefit for persons with disabilities is dispropo
 in particular to:
 a.
 
-21
-22
-23
-24
-25
-26
-27
-
 the financial cost;
-
-SR 748.0
-Amended by No I 1 of the FA of 16 March 2012 on the Second Stage of Railways
-Reform 2, in force since 1 July 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-SR 743.01
-SR 784.10
-SR 784.40
-SR 173.110
-Amended in accordance with Annex No 5 of the Administrative Court Act of
-17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-5
-
-151.3
-
-Fundamental Rights
 
 b.
 
@@ -387,14 +403,16 @@ trative authority is not required to order the elimination of discrimination rel
 access to buildings, structures and dwellings under Article 3 letters a, c and d if the
 cost of the modifications exceeds five per cent of the insurance value of the building
 or new value of the structure or 20 per cent of the renovation costs.
+
 2 When weighing-up interests under Article 11 paragraph 1, the court or the adminis-
 
 trative authority shall take account of the time required to make adaptations in public
 transport (Art. 22); account must also be taken of the federal implementation concept for the payment of financial assistance (Art. 23 para. 3) and the operations and
 investment plans of the public transport company based thereon.
+
 3 The court or the administrative authority shall require the licensed undertaking or
 
-state authority to offer an appropriate alternative solution if it decides under Article 11 paragraph 1 not to order the elimination of discrimination.28
+state authority to offer an appropriate alternative solution if it decides under Article 11 paragraph 1 not to order the elimination of discrimination.29
 
 Section 4
 
@@ -409,9 +427,20 @@ Measures relating to employees
 disabilities the same opportunities as those without disabilities. In all employment
 relationships and at all levels, but in particular in the case of employment vacancies,
 the Confederation shall take the measures required to implement the Act.
+
+29
+
+6
+
+Amended by No I 1 of the FA of 16 March 2012 on the Second Stage of Railways Reform 2, in force since 1 July 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+Disability Discrimination Act
+
+151.3
+
 2 Paragraph 1 applies to employers under Article 3 of the Federal Personnel Act of
 
-24 March 200029.
+24 March 200030.
 Art. 14
 
 Measures for persons with speech, hearing or visual disabilities
@@ -421,21 +450,7 @@ Measures for persons with speech, hearing or visual disabilities
 concerns of persons with speech, hearing or visual disabilities.
 2 Where they offer their services online, such services must be accessible to persons
 
-with visual disabilities without difficulty. The Federal Council shall issue the re-
-
-28
-29
-
-6
-
-Amended by No I 1 of the FA of 16 March 2012 on the Second Stage of Railways Reform 2, in force since 1 July 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-SR 172.220.1
-
-Disability Discrimination Act
-
-151.3
-
-quired technical regulations. It may declare technical standards to be binding for
+with visual disabilities without difficulty. The Federal Council shall issue the required technical regulations. It may declare technical standards to be binding for
 private organisations.
 3 In addition to the benefits under Invalidity Insurance, the Confederation may:
 
@@ -461,7 +476,7 @@ Regulations on technical standards
 1 To ensure the provision of a public transport system suitable for persons with
 
 disabilities, the Federal Council shall issue regulations for licensed undertakings that
-require a licence under federal law on the design:30
+require a licence under federal law on the design:31
 a.
 
 of railway stations, public transport stops and airports;
@@ -478,6 +493,7 @@ of vehicles.
 
 disabilities for buildings and structures that the Confederation constructs or partly
 finances.
+
 3 The regulations under paragraphs 1 and 2 shall be regularly adapted to the state of
 
 the art. The Federal Council may declare technical standards or other stipulations to
@@ -485,6 +501,20 @@ be binding on private organisations.
 4 The Federal Council shall consult interested groups before issuing the regulations
 
 under paragraphs 1 and 2.
+
+30
+31
+
+SR 172.220.1
+Amended by No I 1 of the FA of 16 March 2012 on the Second Stage of Railways
+Reform 2, in force since 1 July 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+7
+
+151.3
+
+Fundamental Rights
+
 5 Different regulations may be issued for existing and new buildings, structures,
 
 communications and ticket issuing systems, and vehicles.
@@ -497,8 +527,6 @@ Programmes for the integration of persons with disabilities
 with disabilities into society.
 2 The programmes may relate to the following matters in particular:
 
-30
-
 a.
 
 education;
@@ -506,15 +534,6 @@ education;
 b.
 
 employment;
-
-Amended by No I 1 of the FA of 16 March 2012 on the Second Stage of Railways
-Reform 2, in force since 1 July 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-7
-
-151.3
-
-Fundamental Rights
 
 c.
 
@@ -559,6 +578,9 @@ Art. 19
 Bureau for the Equality of Persons with Disabilities
 
 The Federal Council shall establish a Bureau for the Equality of Persons with Disabilities. This shall in particular promote:
+
+8
+
 a.
 
 information on the statutory principles and guidelines on preventing, reducing or eliminating discrimination against people with disabilities;
@@ -566,6 +588,10 @@ information on the statutory principles and guidelines on preventing, reducing o
 b.
 
 programmes and campaigns under Articles 16 and 18;
+
+Disability Discrimination Act
+
+151.3
 
 c.
 
@@ -584,13 +610,6 @@ Art. 20
 1 The cantons shall ensure that children and young people with disabilities receive a
 
 basic education adapted to their special needs.
-
-8
-
-Disability Discrimination Act
-
-151.3
-
 2 Wherever possible and beneficial to the child or young person with a disability, the
 
 cantons shall provide suitable forms of schooling to encourage the integration of
@@ -635,35 +654,46 @@ Article 22.
 3 The Federal Council shall in particular specify the priorities, conditions and appli-
 
 cable rates for financial assistance.
+
+9
+
+151.3
 Art. 24
+
+Fundamental Rights
 
 Referendum and commencement
 
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
 
-Commencement date:31 1 Jan. 2004
+Commencement date:32 1 Jan. 2004
 Annex Nos 2 and 3: 1 Jan. 2005
-
-31
-
-Federal Council Decree of 25 June 2003.
-
-9
-
-151.3
-
-Fundamental Rights
-
-Annex
-(Art. 21)
-
-Amendment of Current Legislation
-The following enactments are amended as follows:
-…32
 
 32
 
 10
 
+FCD of 25 June 2003.
+
+Disability Discrimination Act
+
+151.3
+Annex
+(Art. 21)
+
+Amendment of Current Legislation
+The following enactments are amended as follows:
+…33
+
+33
+
 The amendments may be consulted under AS 2003 4487.
+
+11
+
+151.3
+
+12
+
+Fundamental Rights
