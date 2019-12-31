@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.731"
 title: "Verordnung über den Finanz- und Lastenausgleich der Einwohnergemeinden"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.731/versions/4446/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.731/versions/4903/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16483"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Finanz- und Lastenausgleich der Einwohnergemeinden
 
 (Finanz- und Lastenausgleichsverordnung, FILAV EG)
 
-Vom 16.12.2014 (Stand 01.01.2016)
+Vom 16.12.2014 (Stand 01.01.2020)
 
 Der Regierungsrat
 
@@ -38,7 +38,7 @@ beschliesst:
 - c) Personalsteuern;
 - d) Quellensteuern;
 - e) Grundstückgewinnsteuern;
-- f) Nach- und Strafsteuern;
+- f)\* Nachsteuern und Steuerbussen;
 - g) weitere Betreffnisse wie Aufwand- und Besitzsteuern sowie gemeinwirtschaftliche Leistungen.
 
 <sup>2</sup> Als gemeinwirtschaftliche Leistungen gelten freiwillige respektive vertraglich vereinbarte Zahlungen Dritter an die Gemeinde. Darunter fallen unter anderem Zahlungen, welche aus besonderen wirtschaftlichen Vorteilen dieser Dritten aufgrund von öffentlichen Einrichtungen resultieren.
@@ -71,9 +71,11 @@ beschliesst:
 
 <sup>2</sup> Die massgebende Strassenlänge einer Gemeinde bestimmt sich nach der Länge der Strassen mit Erschliessungsfunktion gemäss der aktuellen Datenerhebung des Kantons.
 
-###### § 5 Minimale Abweichung vom Medianwert (§ 13 Absatz 3 FILAG EG)
+###### § 5 Minimale und maximale Abweichung vom Medianwert (§ 13 Absatz 3 FILAG EG)\*
 
 <sup>1</sup> Die minimale Abweichung vom Medianwert (mAM) wird auf zwei Dezimalen nach dem Komma angegeben.
+
+<sup>2</sup> Die maximale Abweichung vom Medianwert (maxAM) wird auf zwei Dezimalen nach dem Komma angegeben.\*
 
 ## 2.2. Soziodemografischer Lastenausgleich
 
@@ -81,11 +83,11 @@ beschliesst:
 
 <sup>1</sup> Der Anteil an Bezügerinnen und Bezügern von Ergänzungsleistungen einer Gemeinde bestimmt sich nach der aktuellen Datenerhebung des Kantons.
 
-<sup>2</sup> Der Anteil an Ausländerinnen und Ausländern einer Gemeinde bestimmt sich nach der aktuellen Datenerhebung des Kantons. Über die Zusammensetzung der Nationalitäten, welche bei der Berechnung der Ausländerquote berücksichtigt werden, wird im Rahmen der Festlegung der Indikatoren entschieden.
+<sup>2</sup> Der Anteil an Ausländerinnen und Ausländern einer Gemeinde bestimmt sich nach der aktuellen Datenerhebung des Bundes. Über die Zusammensetzung der Nationalitäten, welche bei der Berechnung der Ausländerquote berücksichtigt werden, wird im Rahmen der Festlegung der Indikatoren entschieden.\*
 
 ###### § 7 Jugendkoeffizient (§ 14 Absatz 3 FILAG EG)
 
-<sup>1</sup> Der Anteil an unter 20-jährigen einer Gemeinde bestimmt sich nach der aktuellen Datenerhebung des Kantons.
+<sup>1</sup> Der Anteil an unter 20-jährigen einer Gemeinde bestimmt sich nach der aktuellen Datenerhebung des Bundes.\*
 
 ###### § 8 Minimale Abweichung vom Medianwert (§ 14 Absatz 4 FILAG EG)
 
@@ -103,7 +105,7 @@ beschliesst:
 
 <sup>1</sup> Anspruchsberechtigt sind Einwohnergemeinden, welche sich zusammenschliessen oder sich mit einer Bürgergemeinde vereinigen.
 
-<sup>2</sup> Die neu zusammengeschlossene Gemeinde erhält während maximal drei Jahren mindestens jene Beiträge oder zahlt maximal jene Abgaben, welche die Einzelgemeinden vor dem Zusammenschluss gemeinsam erhalten oder geleistet haben.
+<sup>2</sup> Die neu zusammengeschlossene Gemeinde erhält während drei Jahren mindestens jene Beiträge oder zahlt maximal jene Abgaben, welche die Einzelgemeinden vor dem Zusammenschluss gemeinsam erhalten oder geleistet haben.\*
 
 ###### § 11 Strukturell schwache Gemeinden (§ 17 Absätze 3 und 4 FILAG EG)
 
@@ -116,6 +118,8 @@ beschliesst:
 - c) der geografisch-topografischen Lage (Gewichtung 25 Prozent).
 
 <sup>3</sup> Die Anspruchsberechtigung wird periodisch neu erhoben.
+
+<sup>4</sup> Der Beitrag für Projektkosten oder Vorbereitungsarbeiten nach § 17 Absatz 3 Buchstabe a FILAG EG[^3] beträgt 30‘000 Franken pro Fusionsprojekt.\*
 
 # 4. Verfahren und Rechtspflege
 
@@ -143,8 +147,8 @@ beschliesst:
 
 <sup>2</sup> Die Resultate der Berechnungen werden wie folgt ausgedrückt:
 
-- a) Der Steuerkraftindex (SKI) und die Steuerkraft des Kantons (SKK) werden in ganzen Zahlen angegeben;
-- b) Die EL-Quote, die Ausländerquote sowie der Jugendkoeffizient werden auf zwei Dezimalen nach dem Komma angegeben.
+- a)\* Die Steuerkraft des Kantons (SKK) wird in ganzen Zahlen angegeben;
+- b)\* Der Steuerkraftindex (SKI), die EL-Quote, die Ausländerquote sowie der Jugendkoeffizient werden auf zwei Dezimalen nach dem Komma angegeben.
 
 <sup>3</sup> Die Zahlungen im Finanzausgleich werden nach kaufmännischen Grundsätzen auf hundert Franken gerundet.
 
@@ -206,9 +210,33 @@ beschliesst:
 
 ###### § 23 Anspruch auf Investitionsbeiträge nach altem Recht (§ 36 FILAG EG)
 
-<sup>1</sup> Ein Verfahren um Investitonsbeiträge nach altem Recht gilt als hängig, wenn der zuständigen Stelle ein Gesuch mit den vollständigen Gesuchsunterlagen sowie sämtlichen Unterlagen nach § 20 Absatz 3 der Verordnung zum Gesetz über den direkten Finanzausgleich (Finanzausgleichsverordnung) vom 1. April 2003[^3] eingereicht wurde.
+<sup>1</sup> Ein Verfahren um Investitonsbeiträge nach altem Recht gilt als hängig, wenn der zuständigen Stelle ein Gesuch mit den vollständigen Gesuchsunterlagen sowie sämtlichen Unterlagen nach § 20 Absatz 3 der Verordnung zum Gesetz über den direkten Finanzausgleich (Finanzausgleichsverordnung) vom 1. April 2003[^4] eingereicht wurde.
 
 <sup>2</sup> Gesuche, welche bis 31. Dezember 2015 bei der zuständigen Stelle eingereicht werden, werden nach altem Recht behandelt, sofern eine vollständige Schlussabrechnung bis 31. Dezember 2019 vorliegt.
+
+## 5.3. Übergangsbestimmungen zur Teilrevision vom 21. Januar 2020\*
+
+### 5.3.1. Befristeter arbeitsmarktlicher Lastenausgleich\*
+
+###### § 24\* Indikatoren (§ 38 Absatz 2 FILAG EG)
+
+<sup>1</sup> Die massgebende Anzahl an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors einer Gemeinde bestimmt sich nach Vollzeitäquivalenten folgender Arbeitsplätze gemäss der aktuellen Datenerhebung des Bundes: Verarbeitendes Gewerbe/Herstellung von Waren, Bergbau und Gewinnung von Steinen und Erden, sonstige Industrie sowie Handel, Verkehr und Lagerei.
+
+<sup>2</sup> Die massgebende Anzahl an Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften einer Gemeinde bestimmt sich gemäss der aktuellen Datenerhebung des Kantons nach deren Steuerpflicht aufgrund persönlicher Zugehörigkeit.
+
+###### § 25\* Minimale und maximale Abweichung vom Medianwert (§ 38 Absatz 5 FILAG EG)
+
+<sup>1</sup> Die minimale Abweichung vom Medianwert (mAM) wird auf zwei Dezimalen nach dem Komma angegeben.
+
+<sup>2</sup> Die maximale Abweichung vom Medianwert (maxAM) wird auf zwei Dezimalen nach dem Komma angegeben.
+
+### 5.3.2. Befristeter Härtefallausgleich aufgrund der STAF 2020\*
+
+###### § 26\* Übermässige Entlastungs- oder Belastungswirkung (§ 39 Absatz 5 Buchstabe b FILAG EG)
+
+<sup>1</sup> Eine übermässige Entlastungs- oder Belastungswirkung liegt vor, wenn sich infolge bestimmter Steuerbetreffnisse eine Abweichung von mehr als 20 Prozent zum unbereinigten Durchschnitt der Basisjahre nach § 39 Absatz 5 Buchstabe d FILAG EG ergibt.
+
+<sup>2</sup> Als bestimmte Steuerbetreffnisse nach Absatz 1 gelten ausserordentliche oder einmalige Steueraufkommen einzelner juristischer Personen oder pauschale Auflösungen oder Bildungen von steuerlichen Reserven.
 
 RRB Nr. 2014/2207 vom 16. Dezember 2014.
 
@@ -225,13 +253,44 @@ GS 2014, 70
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2016 | Erlass | Erstfassung | GS 2014, 70 |
+| 02.07.2019 | 01.01.2020 | § 1 Abs. 1, f) | geändert | GS 2019, 24 |
+| 02.07.2019 | 01.01.2020 | § 5 | Sachüberschrift geändert | GS 2019, 24 |
+| 02.07.2019 | 01.01.2020 | § 5 Abs. 2 | eingefügt | GS 2019, 24 |
+| 02.07.2019 | 01.01.2020 | § 6 Abs. 2 | geändert | GS 2019, 24 |
+| 02.07.2019 | 01.01.2020 | § 7 Abs. 1 | geändert | GS 2019, 24 |
+| 02.07.2019 | 01.01.2020 | § 10 Abs. 2 | geändert | GS 2019, 24 |
+| 02.07.2019 | 01.01.2020 | § 11 Abs. 4 | eingefügt | GS 2019, 24 |
+| 02.07.2019 | 01.01.2020 | § 15 Abs. 2, a) | geändert | GS 2019, 24 |
+| 02.07.2019 | 01.01.2020 | § 15 Abs. 2, b) | geändert | GS 2019, 24 |
+| 21.01.2020 | 01.01.2020 | Titel 5.3. | eingefügt | GS 2020, 2 |
+| 21.01.2020 | 01.01.2020 | Titel 5.3.1. | eingefügt | GS 2020, 2 |
+| 21.01.2020 | 01.01.2020 | § 24 | eingefügt | GS 2020, 2 |
+| 21.01.2020 | 01.01.2020 | § 25 | eingefügt | GS 2020, 2 |
+| 21.01.2020 | 01.01.2020 | Titel 5.3.2. | eingefügt | GS 2020, 2 |
+| 21.01.2020 | 01.01.2020 | § 26 | eingefügt | GS 2020, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2016 | Erstfassung | GS 2014, 70 |
+| § 1 Abs. 1, f) | 02.07.2019 | 01.01.2020 | geändert | GS 2019, 24 |
+| § 5 | 02.07.2019 | 01.01.2020 | Sachüberschrift geändert | GS 2019, 24 |
+| § 5 Abs. 2 | 02.07.2019 | 01.01.2020 | eingefügt | GS 2019, 24 |
+| § 6 Abs. 2 | 02.07.2019 | 01.01.2020 | geändert | GS 2019, 24 |
+| § 7 Abs. 1 | 02.07.2019 | 01.01.2020 | geändert | GS 2019, 24 |
+| § 10 Abs. 2 | 02.07.2019 | 01.01.2020 | geändert | GS 2019, 24 |
+| § 11 Abs. 4 | 02.07.2019 | 01.01.2020 | eingefügt | GS 2019, 24 |
+| § 15 Abs. 2, a) | 02.07.2019 | 01.01.2020 | geändert | GS 2019, 24 |
+| § 15 Abs. 2, b) | 02.07.2019 | 01.01.2020 | geändert | GS 2019, 24 |
+| Titel 5.3. | 21.01.2020 | 01.01.2020 | eingefügt | GS 2020, 2 |
+| Titel 5.3.1. | 21.01.2020 | 01.01.2020 | eingefügt | GS 2020, 2 |
+| § 24 | 21.01.2020 | 01.01.2020 | eingefügt | GS 2020, 2 |
+| § 25 | 21.01.2020 | 01.01.2020 | eingefügt | GS 2020, 2 |
+| Titel 5.3.2. | 21.01.2020 | 01.01.2020 | eingefügt | GS 2020, 2 |
+| § 26 | 21.01.2020 | 01.01.2020 | eingefügt | GS 2020, 2 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 131.73.
-[^3]: BGS 131.721.
+[^3]: BGS 131.73.
+[^4]: BGS 131.721.
