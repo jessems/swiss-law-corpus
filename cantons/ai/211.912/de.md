@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.912"
 title: "Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/5827/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/243953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1531"
 format: "pdf"
 ---
@@ -15,15 +15,17 @@ Kanton Appenzell Innerrhoden
 
 Gebührentarif der Ostschweizer BVG- und
 Stiftungsaufsicht
-vom 8. Juli 2015 (Stand 1. Januar 2016)
+vom 22. Oktober 2019 (Stand 1. Januar 2020)
 Die Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht,
 in Anwendung von Art. 11 lit. h der Interkantonalen Vereinbarung über die
 Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 2005,
 erlässt als Tarif:
 Art. 1
+
 1
 
-Kostentragung der Vorsorgeeinrichtungen
+Kostentragung der Vorsorgeeinrichtungen und Einrichtungen,
+die nach ihrem Zweck der beruflichen Vorsorge dienen
 a) Gebührenansätze
 
 Für Vorsorgeeinrichtungen gelten folgende Gebührenansätze:
@@ -32,13 +34,22 @@ Nr.
 
 Bezeichnung
 
-Fr.
-
 10
 
 jährliche Berichterstattungen
 
-500.-- bis 62‘500.--
+Fr.
+
+- Vorsorgeeinrichtungen i.S.v.
+Art. 1 Abs. 2 FZG
+
+500.-- bis 30'000.--
+
+- alle übrigen Einrichtungen,
+die nach ihrem Zweck der
+beruflichen Vorsorge dienen
+
+500.-- bis 20'000.--
 
 11
 
@@ -61,19 +72,32 @@ Zusammenschluss (Fusion)
 oder Aufhebung
 
 1‰ des übertragenen Vermögens, wenigstens 300.-- und
-höchstens 5‘000.--
+höchstens 5'000.--
 
 15
 
-Vermögensübertragungen oder 1 ‰ des übertragenen Vermö-aufhebungen
-gens, wenigstens 300.– und
-höchstens 5‘000.–
+Vermögensübertragungen oder 1‰ des übertragenen Vermö-aufhebungen
+gens, wenigstens 300.-- und
+höchstens 5'000.--
 
 16
 
 Genehmigung von Reglementen über Teilliquidationen
 
 300.-- bis 5'000.--
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+211.912
+
+Kanton Appenzell Innerrhoden
+
+Nr.
+
+Bezeichnung
+
+Fr.
 
 17
 
@@ -88,13 +112,8 @@ aufsichtsrechtliche Massnahmen
 
 300.-- bis 5'000.--
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-211.912
 Art. 2
 
-Kanton Appenzell Innerrhoden
 b) Weiterbelastung von Kosten aus der Oberaufsicht
 
 Die Vorsorgeeinrichtungen tragen die tatsächlichen Kosten, die der Ostschweizer BVG- und Stiftungsaufsicht nach den bundesrechtlichen Bestimmungen über die Oberaufsicht als jährliche Aufsichtsabgabe sowie als Gebühren für Verfügungen und Dienstleistungen in Rechnung gestellt werden.
@@ -107,7 +126,7 @@ für die Bemessung der jährlichen Aufsichtsabgabe geltenden bundesrechtlichen B
 Art. 3
 1
 
-Kostentragung der klassischen Stiftungen
+Kostentragung der klassischen Stiftungsaufsicht
 
 Für klassische Stiftungen gelten folgende Gebührenansätze:
 
@@ -125,7 +144,7 @@ jährliche Berichterstattungen
 
 21
 
-Unterstellung unter die gesetz- 150.-- bis 2‘500.-liche Aufsicht
+Unterstellung unter die gesetz- 150.-- bis 2'500.-liche Aufsicht
 
 22
 
@@ -139,13 +158,13 @@ Zusammenschluss (Fusion)
 oder Aufhebung
 
 1‰ des übertragenen Vermögens, wenigstens 150.-- und
-höchstens 2‘500.--
+höchstens 2'500.--
 
 24
 
 Vermögensübertragungen oder 1‰ des übertragenen Vermö-aufteilungen
 gens, wenigstens 150.-- und
-höchstens 2‘500.--
+höchstens 2'500.--
 
 25
 
@@ -168,25 +187,25 @@ Die Gebühren nach Art. 1 und 3 dieses Erlasses können für aussergewöhnlich k
 Doppelte des Höchstansatzes festgesetzt werden.
 1
 
-Art. 5
-
-Aufhebung bisherigen Rechts
-
-Der Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht vom
-26. November 2010 wird per 31. Dezember 2015 aufgehoben.
-1
-
 2
 
 Kanton Appenzell Innerrhoden
-Art. 6
-1
+Art. 5
 
 211.912
 
+Aufhebung bisherigen Rechts
+
+Der Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht vom 8. Juli
+2015 wird per 31. Dezember 2019 aufgehoben.
+1
+
+Art. 6
+1
+
 Vollzugsbeginn
 
-Dieser Erlass wird ab 1. Januar 2016 angewendet.
+Dieser Erlass wird ab 1. Januar 2020 angewendet.
 
 Dieser Erlass wird nach Art. 7 der Interkantonalen Vereinbarung über die
 Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 2005 in den
@@ -210,15 +229,15 @@ Element
 
 cGS Publikation
 
-08.07.2015
+22.10.2019
 
-01.01.2016
+01.01.2020
 
 Erlass
 
 Erstfassung
 
--
+2019-33
 
 4
 
@@ -239,12 +258,12 @@ cGS Publikation
 
 Erlass
 
-08.07.2015
+22.10.2019
 
-01.01.2016
+01.01.2020
 
 Erstfassung
 
--
+2019-33
 
 5
