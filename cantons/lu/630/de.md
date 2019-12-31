@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/51605/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/51607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9774"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 630
 Gesetz
 betreffend die Erbschaftssteuern
 (EStG)
-vom 27. Mai 1908 (Stand 1. Januar 2018)
+vom 27. Mai 1908 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
-in teilweiser Abänderung des Finanzgesetzes vom 9. März 1859 1, des Armengesetzes
+in teilweiser Abänderung des Finanzgesetzes vom 9. März 18591, des Armengesetzes
 vom 21. November 18892 und der Erziehungsgesetze vom 26. September 1879 und
 29. November 18983,
 beschliesst:
@@ -212,8 +212,9 @@ während mindestens zwei Jahren in einer eheähnlichen Beziehung zusammengelebt 
 § 12
 1
 
-Die Erbschaftssteuern fallen zur einen Hälfte an die Einwohnergemeinde des letzten
-Wohnsitzes der Erblasserin oder des Erblassers und zur andern Hälfte an den Kanton. *
+Die Erbschaftssteuern, einschliesslich der Bussen, fallen zu 70 Prozent an den Kanton
+und zu 30 Prozent an die Einwohnergemeinde, welche die Erbschaftssteuern veranlagt
+(§ 15 Abs. 1). *
 2
 
 Es ist den Gemeinden freigestellt, von dem ihnen zufallenden Anteile einen Teil dem
@@ -239,19 +240,20 @@ b. * im Falle von § 2 Absatz 1b am Ort der gelegenen Sache,
 c. * im Falle von § 2 Absatz 1c am letzten luzernischen Wohnsitz des Erblassers oder,
 wenn dieser im Kanton Luzern keinen Wohnsitz hatte, an seinem luzernischen
 Heimatort.
-2
-Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
 
 Nr. 630
 
 5
 
+2
+
+Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
 3
 
 Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Erbschaftssteuern zuständige Stelle der Gemeinde der Gemeinderat.
 4
 
-Gegen die Veranlagung der Gemeinde ist die Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht 4 steht auch die Ermessenskontrolle zu.
+Gegen die Veranlagung der Gemeinde ist die Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht4 steht auch die Ermessenskontrolle zu.
 5
 
 Die Gemeinde hat die Veranlagungs- und die Einspracheentscheide auch der Dienststelle Steuern des Kantons zuzustellen. Diese ist zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt. *
@@ -338,6 +340,7 @@ Erlass
 § 11 Abs. 1, e.
 § 11 Abs. 2
 § 12 Abs. 1
+§ 12 Abs. 1
 § 13
 § 15
 § 15 Abs. 1, a.
@@ -360,6 +363,7 @@ Beschlussdatum
 12.12.2016
 09.03.2009
 10.09.2007
+18.02.2019
 15.05.1945
 19.03.2007
 12.12.2016
@@ -382,6 +386,7 @@ Inkrafttreten
 01.01.2018
 01.01.2011
 01.01.2008
+01.01.2020
 01.07.1945
 01.01.2008
 01.01.2018
@@ -403,6 +408,7 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
@@ -426,6 +432,7 @@ G 2007 9
 G 2017-035
 G 2009 321
 G 2007 342
+G 2019-017
 G XIII 154
 G 2007 108
 G 2017-035
@@ -462,6 +469,7 @@ Beschlussdatum
 12.12.2016
 12.12.2016
 12.12.2016
+18.02.2019
 
 Inkrafttreten
 01.10.1908
@@ -484,6 +492,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2020
 
 Element
 Erlass
@@ -506,6 +515,7 @@ Erlass
 § 15 Abs. 1, a.
 § 15 Abs. 1, b.
 § 15 Abs. 1, c.
+§ 12 Abs. 1
 
 Änderung
 Erstfassung
@@ -522,6 +532,7 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -550,3 +561,4 @@ G 2017-035
 G 2017-035
 G 2017-035
 G 2017-035
+G 2019-017
