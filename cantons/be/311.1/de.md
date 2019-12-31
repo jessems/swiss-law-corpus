@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119981/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/119983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über das kantonale Strafrecht (KStrG)
-vom 09.04.2009 (Stand 01.01.2011)
+vom 09.04.2009 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 335 Absatz 1 des Schweizerischen Strafgesetzbuches
@@ -153,8 +153,8 @@ Art. 15
 Verweigerung der Namensangabe
 1
 Wer einer Behörde oder einem ihrer Organe, die sich ordnungsgemäss ausweisen, auf berechtigte Aufforderung hin die Angaben zum Namen oder zur
-Wohnung verweigert oder unrichtige Angaben macht, wird mit Busse bis zu
-1000 Franken bestraft.
+Wohn- oder Meldeadresse verweigert oder unrichtige Angaben macht, wird mit
+Busse bis zu 1000 Franken bestraft. *
 
 311.1
 
@@ -226,18 +226,23 @@ Inkraftsetzung auf den 1. Januar 2011
 Änderungstabelle - nach Beschluss
 Beschluss
 09.04.2009
+10.02.2019
 
 Inkrafttreten
 01.01.2011
+01.01.2020
 
 Element
 Erlass
+Art. 15 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 10-57
+19-077
 
 7
 
@@ -246,15 +251,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 15 Abs. 1
 
 Beschluss
 09.04.2009
+10.02.2019
 
 Inkrafttreten
 01.01.2011
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 10-57
+19-077
