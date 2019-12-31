@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.21"
 title: "Verordnung über den Strassenverkehr und die Strassensignalisation"
 lang: "de"
-version: "2016-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.21/versions/1522/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.21/versions/2057/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20910"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Strassenverkehr und die Strassensignalisation
 
-Vom 22. Februar 1977 (Stand 1. Juli 2016)
+Vom 22. Februar 1977 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -74,7 +74,7 @@ beschliesst:
 
 <sup>1</sup> Vorübergehende Verkehrsanordnungen an Kantonsstrassen werden in Absprache mit der Baudirektion von der Sicherheitsdirektion, an Gemeindestrassen vom zuständigen Gemeinderat erlassen. \*
 
-<sup>2</sup> Bei Verkehrsunfällen und anderen unvorhersehbaren Ereignissen trifft die Zuger Polizei die zur Verkehrsregelung notwendigen Anordnungen. Vorbehalten bleiben Katastrophenfälle im Sinne des Notorganisationsgesetzes[^12]. \*
+<sup>2</sup> Bei Verkehrsunfällen und anderen unvorhersehbaren Ereignissen trifft die Zuger Polizei die zur Verkehrsregelung notwendigen Anordnungen. Vorbehalten bleiben die Zuständigkeiten gemäss dem Bevölkerungsschutzgesetz[^12]. \*
 
 <sup>3</sup> Bei Bauarbeiten an Kantonsstrassen trifft die Zuger Polizei die notwendigen Verkehrsanordnungen und Umleitungen, soweit diese nicht länger als acht Tage dauern (Art. 107 Abs. 4 SSV)[^13]. \*
 
@@ -341,6 +341,7 @@ GS 21, 13
 | 15.12.2015 | 01.01.2016 | § 4a Abs. 3a | eingefügt | GS 2015/072 |
 | 15.12.2015 | 01.07.2016 | § 4b | aufgehoben | GS 2015/074 |
 | 15.12.2015 | 01.01.2016 | § 4b Abs. 1 | geändert | GS 2015/072 |
+| 10.12.2019 | 01.01.2020 | § 6 Abs. 2 | geändert | GS 2019/089 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -389,6 +390,7 @@ GS 21, 13
 | § 6 Abs. 1 | 18.12.2001 | 01.01.2002 | geändert | GS 27, 297 |
 | § 6 Abs. 1 | 01.04.2014 | 01.01.2015 | geändert | GS 2014/007 |
 | § 6 Abs. 2 | 01.04.2014 | 01.01.2015 | geändert | GS 2014/007 |
+| § 6 Abs. 2 | 10.12.2019 | 01.01.2020 | geändert | GS 2019/089 |
 | § 6 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 6 Abs. 3 | 01.04.2014 | 01.01.2015 | geändert | GS 2014/007 |
 | § 6 Abs. 4 | 01.04.2014 | 01.01.2015 | eingefügt | GS 2014/007 |
