@@ -5,1027 +5,476 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Bundesgesetz vom 3. Oktober 2008 über Bucheffekten (Bucheffektengesetz, BEG)"
 short: "BEG"
 lang: "de"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20191101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20191101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2009-450-20200101-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über Bucheffekten
-
 957.1
+
+Bundesgesetz<br>über Bucheffekten
 
 (Bucheffektengesetz, BEG)
-vom 3. Oktober 2008 (Stand am 1. November 2019)
+
+vom 3. Oktober 2008 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 98 Absatz 1 und 122 Absatz 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 15. November 20062,
+
+gestützt auf die Artikel 98 Absatz 1 und 122 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 15. November 2006[^2],
+
 beschliesst:
 
-1. Kapitel: Zweck, Geltungsbereich und Begriffe
-Art. 1
+# 1. Kapitel: Zweck, Geltungsbereich und Begriffe
 
-Gegenstand und Zweck
+###### Art. 1 Gegenstand und Zweck
 
-1 Dieses Gesetz regelt die Verwahrung von Wertpapieren und Wertrechten durch
+<sup>1</sup> Dieses Gesetz regelt die Verwahrung von Wertpapieren und Wertrechten durch Verwahrungsstellen und deren Übertragung.
 
-Verwahrungsstellen und deren Übertragung.
-2 Es gewährleistet den Schutz der Eigentumsrechte der Anlegerinnen und Anleger.
+<sup>2</sup> Es gewährleistet den Schutz der Eigentumsrechte der Anlegerinnen und Anleger. Es trägt bei zur Rechtssicherheit im internationalen Verhältnis, zur effizienten Abwicklung von Effektengeschäften und zur Stabilität des Finanzsystems.
 
-Es trägt bei zur Rechtssicherheit im internationalen Verhältnis, zur effizienten Abwicklung von Effektengeschäften und zur Stabilität des Finanzsystems.
-Art. 2
+###### Art. 2 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz findet Anwendung auf Bucheffekten, die eine Verwahrungsstelle einem Effektenkonto gutgeschrieben hat.
 
-1 Dieses Gesetz findet Anwendung auf Bucheffekten, die eine Verwahrungsstelle
+<sup>2</sup> Es lässt Vorschriften über die Eintragung von Namenaktien in das Aktienbuch unberührt.
 
-einem Effektenkonto gutgeschrieben hat.
-2 Es lässt Vorschriften über die Eintragung von Namenaktien in das Aktienbuch
+###### Art. 3 Bucheffekten
 
-unberührt.
-Art. 3
+<sup>1</sup>
 
-Bucheffekten
+Bucheffekten im Sinne dieses Gesetzes sind vertretbare Forderungs- oder Mitgliedschaftsrechte gegenüber dem Emittenten[^3]:
 
-1 Bucheffekten im Sinne dieses Gesetzes sind vertretbare Forderungs- oder Mit-
+- a. die einem Effektenkonto gutgeschrieben sind; und
+- b. über welche die Kontoinhaberinnen und Kontoinhaber nach den Vorschriften dieses Gesetzes verfügen können.
 
-gliedschaftsrechte gegenüber dem Emittenten3:
-a.
+<sup>1bis</sup> Als Bucheffekte im Sinne dieses Gesetzes gilt auch jedes nach ausländischem Recht verwahrte Finanzinstrument und jedes Recht an einem solchen Finanzin-strument, dem nach diesem ausländischen Recht eine vergleichbare Funktion zukommt.[^4]
 
-die einem Effektenkonto gutgeschrieben sind; und
+<sup>2</sup> Die Bucheffekte ist der Verwahrungsstelle und jedem Dritten gegenüber wirksam; sie ist dem Zugriff der weiteren Gläubigerinnen und Gläubiger der Verwahrungsstelle entzogen.
 
-b.
+###### Art. 4 Verwahrungsstellen
 
-über welche die Kontoinhaberinnen und Kontoinhaber nach den Vorschriften dieses Gesetzes verfügen können.
+<sup>1</sup> Eine Verwahrungsstelle im Sinne dieses Gesetzes führt auf den Namen von Personen oder Personengesamtheiten Effektenkonten.
 
-1bis Als Bucheffekte im Sinne dieses Gesetzes gilt auch jedes nach ausländischem
-Recht verwahrte Finanzinstrument und jedes Recht an einem solchen Finanzin-
+<sup>2</sup>
 
-AS 2009 3577
-1
-SR 101
-2
-BBl 2006 9315
-3
-Weil es sich bei den Emittenten hauptsächlich um juristische Personen handelt, wird auf
-die sprachliche Gleichbehandlung verzichtet.
+Als Verwahrungsstellen gelten:
 
-1
+- a. Banken gemäss Bankengesetz vom 8. November 1934[^5];
+- b.[^6] Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018[^7];
+- c.[^8] Fondsleitungen nach Artikel 32 des Finanzinstitutsgesetzes, sofern sie Anteilskonten führen;
+- d.[^9] Zentralverwahrer im Sinne von Artikel 61 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^10];
+- e. die Schweizerische Nationalbank gemäss Nationalbankgesetz vom 3. Oktober 2003[^11]; und
+- f. die Schweizerische Post gemäss Postorganisationsgesetz vom 30. April 1997[^12].
 
-957.1
+<sup>3</sup> Als Verwahrungsstelle gelten, sofern sie im Rahmen ihrer Geschäftstätigkeit Effektenkonten führen, auch ausländische Banken, ausländische Wertpapierhäuser und andere ausländische Finanzinstitute sowie ausländische zentrale Verwahrungsstellen.[^13]
 
-Bucheffekten
-
-strument, dem nach diesem ausländischen Recht eine vergleichbare Funktion zukommt.4
-2 Die Bucheffekte ist der Verwahrungsstelle und jedem Dritten gegenüber wirksam;
-
-sie ist dem Zugriff der weiteren Gläubigerinnen und Gläubiger der Verwahrungsstelle entzogen.
-Art. 4
-
-Verwahrungsstellen
-
-1 Eine Verwahrungsstelle im Sinne dieses Gesetzes führt auf den Namen von Perso-
-
-nen oder Personengesamtheiten Effektenkonten.
-2 Als Verwahrungsstellen gelten:
-
-a.
-
-Banken gemäss Bankengesetz vom 8. November 19345;
-
-b.
-
-Effektenhändler6 gemäss Börsengesetz vom 24. März 19957;
-
-c.
-
-Fondsleitungen nach dem Kollektivanlagengesetz vom 23. Juni 20068, sofern sie Anteilskonten führen;
-
-d.9 Zentralverwahrer im Sinne von Artikel 61 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201510;
-e.
-
-die Schweizerische Nationalbank
-3. Oktober 200311; und
-
-gemäss
-
-Nationalbankgesetz
-
-vom
-
-f.
-
-die Schweizerische Post gemäss Postorganisationsgesetz vom 30. April
-199712.
-
-3 Als Verwahrungsstelle gelten auch ausländische Banken, Effektenhändler, zentrale
-
-Verwahrungsstellen und andere Finanzintermediäre13, sofern sie im Rahmen ihrer
-Geschäftstätigkeit Effektenkonten führen.
-Art. 5
-
-Begriffe
+###### Art. 5 Begriffe
 
 In diesem Gesetz gelten als:
-a.
 
-4
-5
-6
-7
-8
-9
-10
-11
-12
+- a. *Drittverwahrungsstelle**:* eine Verwahrungsstelle, die für andere Verwahrungsstellen Effektenkonten führt;
+- b. *Kontoinhaberin oder Kontoinhaber**:* eine Person oder Personengesamtheit, auf deren Namen eine Verwahrungsstelle ein Effektenkonto führt;
+- c. *Anlegerin oder Anleger**:* eine Kontoinhaberin oder ein Kontoinhaber, die oder der nicht Verwahrungsstelle ist, oder eine Verwahrungsstelle, die Bucheffekten für eigene Rechnung hält;
+- d. *qualifizierte Anlegerin oder qualifizierter Anleger**:* eine Verwahrungsstelle; eine beaufsichtigte Versicherungseinrichtung; eine öffentlich-rechtliche Körperschaft, eine Vorsorgeeinrichtung oder ein Unternehmen mit professioneller Tresorerie;
+- e. *sammelverwahrte Wertpapiere**:* Wertpapiere im Sinne von Artikel 973*a*des Obligationenrechts[^14];
+- f. *Globalurkunde**:* ein Wertpapier im Sinne von Artikel 973*b* des Obligationenrechts;
+- g. *Wertrechte**:* Rechte im Sinne von Artikel 973*c* des Obligationenrechts.
 
-13
+# 2. Kapitel: Entstehung, Umwandlung und Untergang von Bucheffekten
 
-2
+###### Art. 6 Entstehung
 
-Drittverwahrungsstelle: eine Verwahrungsstelle, die für andere Verwahrungsstellen Effektenkonten führt;
-Eingefügt durch Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
-2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-SR 952.0
-Weil es sich bei den Effektenhändlern hauptsächlich um juristische Personen handelt,
-wird auf die sprachliche Gleichbehandlung verzichtet.
-SR 954.1
-SR 951.31
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
-2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-SR 958.1
-SR 951.11
-[AS 1997 2465, 2000 2355 Anhang Ziff. 22, 2001 707Art. 31. Ziff. 3, 2003 3385,
-2007 4703. AS 2012 5043 Anhang Ziff. I]. Siehe heute: das Postorganisationsgesetz vom
-17. Dez. 2010 (SR 783.1).
-Weil es sich bei den Finanzintermediären hauptsächlich um juristische Personen handelt,
-wird auf die sprachliche Gleichbehandlung verzichtet.
+<sup>1</sup>
 
-Bucheffektengesetz
+Bucheffekten entstehen:
 
-957.1
+- a. mit der Hinterlegung von Wertpapieren zur Sammelverwahrung bei einer Verwahrungsstelle und deren Gutschrift in einem oder mehreren Effektenkonten;
+- b. mit der Hinterlegung von Globalurkunden bei einer Verwahrungsstelle und deren Gutschrift in einem oder mehreren Effektenkonten; oder
+- c. mit der Eintragung von Wertrechten im Hauptregister einer Verwahrungsstelle und deren Gutschrift in einem oder mehreren Effektenkonten.
 
-b.
+<sup>2</sup> Für jede Emission von Wertrechten führt eine einzige Verwahrungsstelle das Hauptregister. Es enthält Angaben über die Emission und die Anzahl sowie die Stückelung der ausgegebenen Wertrechte; es ist öffentlich.
 
-Kontoinhaberin oder Kontoinhaber: eine Person oder Personengesamtheit,
-auf deren Namen eine Verwahrungsstelle ein Effektenkonto führt;
+###### Art. 7 Umwandlung
 
-c.
+<sup>1</sup> Sofern die Ausgabebedingungen oder die Gesellschaftsstatuten nichts anderes bestimmen, kann der Emittent sammelverwahrte Wertpapiere, Globalurkunden oder Wertrechte, die als Grundlage von Bucheffekten hinterlegt oder eingetragen sind, jederzeit und ohne Zustimmung der Kontoinhaberinnen oder Kontoinhaber in eine der beiden anderen Formen umwandeln. Er trägt dafür die Kosten.
 
-Anlegerin oder Anleger: eine Kontoinhaberin oder ein Kontoinhaber, die
-oder der nicht Verwahrungsstelle ist, oder eine Verwahrungsstelle, die
-Bucheffekten für eigene Rechnung hält;
+<sup>2</sup> Die Kontoinhaberinnen und Kontoinhaber können vom Emittenten jederzeit verlangen, für die Bucheffekten, die durch Hinterlegung einer Globalurkunde oder durch Eintragung von Wertrechten in ein Hauptregister entstehen, Wertpapiere gleicher Zahl und Gattung auszustellen, sofern die Ausgabebedingungen oder Gesellschaftsstatuten es vorsehen. Sie tragen dafür die Kosten, es sei denn, die Ausgabebedingungen oder Gesellschaftsstatuten bestimmen etwas anderes.
 
-d.
+<sup>3</sup> Die Verwahrungsstelle stellt sicher, dass durch eine Umwandlung die Gesamtzahl der ausgegebenen Forderungs- oder Mitgliedschaftsrechte nicht verändert wird.
 
-qualifizierte Anlegerin oder qualifizierter Anleger: eine Verwahrungsstelle;
-eine beaufsichtigte Versicherungseinrichtung; eine öffentlich-rechtliche
-Körperschaft, eine Vorsorgeeinrichtung oder ein Unternehmen mit professioneller Tresorerie;
+###### Art. 8 Auslieferung und Untergang im Allgemeinen[^15]
 
-e.
+<sup>1</sup>
 
-sammelverwahrte Wertpapiere: Wertpapiere im Sinne von Artikel 973a des
-Obligationenrechts14;
+Die Kontoinhaberinnen und Kontoinhaber können von der Verwahrungsstelle jederzeit verlangen, ihnen Wertpapiere gleicher Zahl und Gattung auszuliefern oder ausliefern zu lassen, wie ihrem Effektenkonto Bucheffekten gutgeschrieben sind, sofern:
 
-f.
+- a. bei der Verwahrungsstelle oder bei einer Drittverwahrungsstelle Wertpapiere hinterlegt sind; oder
+- b. die Kontoinhaberin oder der Kontoinhaber nach Artikel 7 Absatz 2 einen Anspruch auf Ausstellung von Wertpapieren hat.
 
-Globalurkunde: ein Wertpapier im Sinne von Artikel 973b des Obligationenrechts;
+<sup>2</sup> Die Kontoinhaberin oder der Kontoinhaber hat Anspruch auf die Auslieferung von Wertpapieren, die den Usanzen des Marktes entsprechen, auf dem diese Wertpapiere gehandelt werden.
 
-g.
+<sup>3</sup> Die Verwahrungsstelle stellt sicher, dass die Wertpapiere nur ausgeliefert werden, wenn Bucheffekten gleicher Zahl und Gattung dem entsprechenden Effektenkonto belastet worden sind.
 
-Wertrechte: Rechte im Sinne von Artikel 973c des Obligationenrechts.
+###### Art. 8a[^16] Auslieferung von Inhaberaktien von Aktiengesellschaften ohne börsenkotierte Beteiligungspapiere
 
-2. Kapitel: Entstehung, Umwandlung und Untergang von Bucheffekten
-Art. 6
+Bei Aktiengesellschaften ohne börsenkotierte Beteiligungspapiere, deren Inhaberaktien als Bucheffekten ausgestaltet sind, stellt die nach Artikel 697*j* Absatz 5 des Obligationenrechts[^17] von der Gesellschaft bezeichnete Verwahrungsstelle sicher, dass die Wertpapiere nur ausgeliefert werden:
 
-Entstehung
+- a. bei Beendigung der Funktion der Verwahrungsstelle[^18]: an die Verwahrungsstelle in der Schweiz, die von der Gesellschaft als Ersatz bezeichnet worden ist;
+- b. bei Umwandlung der Inhaberaktien in Namenaktien: an die Gesellschaft;
+- c. bei Vernichtung der Inhaberaktien: an die Gesellschaft.
 
-1 Bucheffekten entstehen:
+# 3. Kapitel: Drittverwahrung und Verfügbarkeit von Bucheffekten
 
-a.
+###### Art. 9 Ermächtigung zur Drittverwahrung
 
-mit der Hinterlegung von Wertpapieren zur Sammelverwahrung bei einer
-Verwahrungsstelle und deren Gutschrift in einem oder mehreren Effektenkonten;
+<sup>1</sup> Eine Verwahrungsstelle kann Bucheffekten, Wertpapiere und Wertrechte durch eine Drittverwahrungsstelle in der Schweiz oder im Ausland verwahren lassen. Die Zustimmung der Kontoinhaberin oder des Kontoinhabers ist nicht erforderlich.
 
-b.
+<sup>2</sup> Die Drittverwahrung im Ausland bedarf jedoch der ausdrücklichen Zustimmung der Kontoinhaberin oder des Kontoinhabers, wenn die ausländische Verwahrungsstelle nicht einer Aufsicht untersteht, welche ihrer Tätigkeit angemessen ist.
 
-mit der Hinterlegung von Globalurkunden bei einer Verwahrungsstelle und
-deren Gutschrift in einem oder mehreren Effektenkonten; oder
+###### Art. 10 Wirkungen
 
-c.
+<sup>1</sup> Die Verwahrungsstelle schreibt dem Effektenkonto der Kontoinhaberin oder des Kontoinhabers die Bucheffekten gut, welche die Drittverwahrungsstelle ihrem Effektenkonto gutgeschrieben hat.
 
-mit der Eintragung von Wertrechten im Hauptregister einer Verwahrungsstelle und deren Gutschrift in einem oder mehreren Effektenkonten.
+<sup>2</sup> Untersteht die Drittverwahrung nicht diesem Gesetz, so erwirbt die Kontoinhaberin oder der Kontoinhaber mit der Gutschrift zumindest Rechte entsprechend den Rechten, welche die Verwahrungsstelle aus der Drittverwahrung erhält.
 
-2 Für
+###### Art. 11 Verfügbare Bucheffekten
 
-jede Emission von Wertrechten führt eine einzige Verwahrungsstelle das
-Hauptregister. Es enthält Angaben über die Emission und die Anzahl sowie die
-Stückelung der ausgegebenen Wertrechte; es ist öffentlich.
-Art. 7
+<sup>1</sup> Jede Verwahrungsstelle hält bei sich selber oder bei einer Drittverwahrungsstelle Bucheffekten verfügbar, deren Zahl und Gattung mindestens der Summe der in den Effektenkonten ihrer Kontoinhaberinnen und Kontoinhaber als Guthaben ausgewiesenen Bucheffekten (Effektenguthaben) entspricht.
 
-Umwandlung
+<sup>2</sup> Ist die Menge der verfügbaren Bucheffekten kleiner als die Summe der Effektenguthaben, so muss die Verwahrungsstelle ohne Verzug Bucheffekten im Umfang des Unterbestandes erwerben.
 
-1 Sofern
+<sup>3</sup>
 
-die Ausgabebedingungen oder die Gesellschaftsstatuten nichts anderes
-bestimmen, kann der Emittent sammelverwahrte Wertpapiere, Globalurkunden oder
-Wertrechte, die als Grundlage von Bucheffekten hinterlegt oder eingetragen sind,
-jederzeit und ohne Zustimmung der Kontoinhaberinnen oder Kontoinhaber in eine
-der beiden anderen Formen umwandeln. Er trägt dafür die Kosten.
+Als verfügbar gelten:
 
-2 Die Kontoinhaberinnen und Kontoinhaber können vom Emittenten jederzeit ver-
+- a. Bucheffekten, die einem Effektenkonto der Verwahrungsstelle bei einer Drittverwahrungsstelle gutgeschrieben sind;
+- b. bei der Verwahrungsstelle sammelverwahrte Wertpapiere, Globalurkunden oder Wertrechte, die in ihrem Hauptregister eingetragen sind; und
+- c. frei verfügbare Ansprüche auf Lieferung von Bucheffekten durch andere Verwahrungsstellen während der Frist, die auf dem betreffenden Markt für eine ordentliche Abwicklung vorgeschrieben oder üblich ist, längstens jedoch während acht Tagen.
 
-langen, für die Bucheffekten, die durch Hinterlegung einer Globalurkunde oder
-durch Eintragung von Wertrechten in ein Hauptregister entstehen, Wertpapiere
-14
+###### Art. 12 Eigen- und Drittbestände
 
-SR 220
+<sup>1</sup>
 
-3
+Hält die Verwahrungsstelle Eigen- und Drittbestände bei einer Drittverwahrungsstelle auf verschiedenen Effektenkonten, so werden die Bucheffekten der Kontoinhaberinnen und Kontoinhaber sowie deren Lieferansprüche nicht berührt durch:
 
-957.1
+- a. eine Aufrechnungsvereinbarung zwischen der Verwahrungsstelle und einer Drittverwahrungsstelle, welcher die Kontoinhaberin oder der Kontoinhaber nicht als Partei beigetreten ist;
+- b. Pfand-, Rückbehalts- und Verwertungsrechte der Drittverwahrungsstelle oder von Dritten, denen die Kontoinhaberin oder der Kontoinhaber nicht zugestimmt hat.
 
-Bucheffekten
+<sup>2</sup> Die Verwahrungsstelle kann über Bucheffekten einer Kontoinhaberin oder eines Kontoinhabers nur verfügen, nachdem sie diese in Ausübung ihres Nutzungsrechts in ihr eigenes Effektenkonto übertragen hat.
 
-gleicher Zahl und Gattung auszustellen, sofern die Ausgabebedingungen oder Gesellschaftsstatuten es vorsehen. Sie tragen dafür die Kosten, es sei denn, die Ausgabebedingungen oder Gesellschaftsstatuten bestimmen etwas anderes.
-3 Die Verwahrungsstelle stellt sicher, dass durch eine Umwandlung die Gesamtzahl
+<sup>3</sup> Abweichende Abreden sind nichtig.
 
-der ausgegebenen Forderungs- oder Mitgliedschaftsrechte nicht verändert wird.
-Art. 8
+# 4. Kapitel: Rechte aus der Verwahrung von Bucheffekten
 
-Auslieferung und Untergang im Allgemeinen15
+## 1. Abschnitt: Allgemeine Rechte der Kontoinhaberinnen und Kontoinhaber
 
-1 Die
+###### Art. 13 Grundsatz
 
-Kontoinhaberinnen und Kontoinhaber können von der Verwahrungsstelle
-jederzeit verlangen, ihnen Wertpapiere gleicher Zahl und Gattung auszuliefern oder
-ausliefern zu lassen, wie ihrem Effektenkonto Bucheffekten gutgeschrieben sind,
-sofern:
-a.
+<sup>1</sup> Die Entstehung von Bucheffekten lässt die Rechte der Anlegerinnen und Anleger gegenüber dem Emittenten unberührt.
 
-bei der Verwahrungsstelle oder bei einer Drittverwahrungsstelle Wertpapiere
-hinterlegt sind; oder
+<sup>2</sup> Die Kontoinhaberinnen und Kontoinhaber können ihre Rechte an Bucheffekten nur über ihre Verwahrungsstelle ausüben, sofern dieses Gesetz nichts anderes bestimmt.
 
-b.
+###### Art. 14 Pfändung und Arrest
 
-die Kontoinhaberin oder der Kontoinhaber nach Artikel 7 Absatz 2 einen
-Anspruch auf Ausstellung von Wertpapieren hat.
+<sup>1</sup> Wird gegen eine Kontoinhaberin oder einen Kontoinhaber eine Pfändung, ein Arrest oder eine andere vorsorgliche Massnahme verfügt, die Bucheffekten zum Gegenstand hat, so ist diese Massnahme ausschliesslich bei der Verwahrungsstelle zu vollziehen, die das Effektenkonto der Kontoinhaberin oder des Kontoinhabers führt, dem die Bucheffekten gutgeschrieben sind.
 
-2 Die Kontoinhaberin oder der Kontoinhaber hat Anspruch auf die Auslieferung von
+<sup>2</sup> Pfändungen, Arreste und andere vorsorgliche Massnahmen gegen eine Kontoinhaberin oder einen Kontoinhaber, die bei einer Drittverwahrungsstelle vollzogen werden, sind nichtig.
 
-Wertpapieren, die den Usanzen des Marktes entsprechen, auf dem diese Wertpapiere
-gehandelt werden.
-3 Die Verwahrungsstelle stellt sicher, dass die Wertpapiere nur ausgeliefert werden,
+###### Art. 15 Weisung
 
-wenn Bucheffekten gleicher Zahl und Gattung dem entsprechenden Effektenkonto
-belastet worden sind.
-Art. 8a16
+<sup>1</sup> Die Verwahrungsstelle ist nach Massgabe ihres Vertrags mit der Kontoinhaberin oder dem Kontoinhaber verpflichtet, deren oder dessen Weisungen zur Verfügung über Bucheffekten auszuführen.
 
-Auslieferung von Inhaberaktien von Aktiengesellschaften ohne
-börsenkotierte Beteiligungspapiere
+<sup>2</sup> Sie hat weder das Recht noch die Pflicht, den Rechtsgrund der Weisung zu überprüfen.
 
-Bei Aktiengesellschaften ohne börsenkotierte Beteiligungspapiere, deren Inhaberaktien als Bucheffekten ausgestaltet sind, stellt die nach Artikel 697j Absatz 5 des
-Obligationenrechts17 von der Gesellschaft bezeichnete Verwahrungsstelle sicher,
-dass die Wertpapiere nur ausgeliefert werden:
+<sup>3</sup> Die Kontoinhaberin oder der Kontoinhaber kann die Weisung widerrufen bis zum Zeitpunkt, der durch den Vertrag mit der Verwahrungsstelle oder die anwendbaren Regeln eines Effektenabrechnungs- und -abwicklungssystems festgelegt ist. Sobald die Verwahrungsstelle das Effektenkonto belastet hat, ist die Weisung in jedem Fall unwiderruflich.
 
-15
+###### Art. 16 Ausweis
 
-16
+Die Kontoinhaberin oder der Kontoinhaber kann von der Verwahrungsstelle jederzeit einen Ausweis über die dem betreffenden Effektenkonto gutgeschriebenen Bucheffekten verlangen. Diesem Ausweis kommt nicht die Eigenschaft eines Wertpapiers zu.
 
-17
-18
+## 2. Abschnitt: Rechte der Kontoinhaberinnen und Kontoinhaber in der Liquidation <br>einer Verwahrungsstelle
 
-4
+###### Art. 17 Absonderung
 
-a.
+<sup>1</sup>
 
-bei Beendigung der Funktion der Verwahrungsstelle18: an die Verwahrungsstelle in der Schweiz, die von der Gesellschaft als Ersatz bezeichnet worden
-ist;
+Wird über eine Verwahrungsstelle ein Zwangsliquidationsverfahren zum Zwecke der Generalexekution eröffnet, so sondert die Liquidatorin oder der Liquidator im Umfang der Effektenguthaben ihrer Kontoinhaberinnen und Kontoinhaber von Amtes wegen ab:
 
-b.
+- a. Bucheffekten, die einem Effektenkonto der Verwahrungsstelle bei einer Drittverwahrungsstelle gutgeschrieben sind;
+- b. bei der Verwahrungsstelle sammelverwahrte Wertpapiere, Globalurkunden oder Wertrechte, die in ihrem Hauptregister eingetragen sind; und
+- c. frei verfügbare Ansprüche der Verwahrungsstelle gegenüber Dritten auf Lieferung von Bucheffekten aus Kassageschäften, abgelaufenen Termingeschäften, Deckungsgeschäften oder Emissionen für Rechnung der Kontoinhaberinnen oder Kontoinhaber.
 
-bei Umwandlung der Inhaberaktien in Namenaktien: an die Gesellschaft;
+<sup>2</sup> Hält die Verwahrungsstelle Eigen- und Drittbestände bei einer Drittverwahrungsstelle zusammengefasst auf einem einzigen Effektenkonto, so gilt die Vermutung, dass es sich dabei um Bucheffekten ihrer Kontoinhaberinnen und Kontoinhaber handelt*.*
 
-c.
+<sup>3</sup> Wer eine Verwahrungsstelle liquidiert, muss deren Verpflichtungen gegenüber der Drittverwahrungsstelle erfüllen, die ihr entstanden sind aus der Drittverwahrung von Bucheffekten oder aus der Vorleistung der Drittverwahrungsstelle für den Erwerb von Bucheffekten.
 
-bei Vernichtung der Inhaberaktien: an die Gesellschaft.
+<sup>4</sup>
 
-Fassung gemäss Ziff. I 4 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen
-des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in
-Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
-Eingefügt durch Ziff. I 4 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen
-des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in
-Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
-SR 220
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+Die abgesonderten Bucheffekten und Ansprüche auf Lieferung von Bucheffekten werden:
 
-Bucheffektengesetz
+- a. auf die Verwahrungsstelle übertragen, die von der Kontoinhaberin oder vom Kontoinhaber bezeichnet wird; oder
+- b. in Form von Wertpapieren der Kontoinhaberin oder dem Kontoinhaber ausgeliefert.
 
-957.1
+<sup>5</sup> Die Ansprüche der Verwahrungsstelle nach Artikel 21 bleiben vorbehalten.
 
-3. Kapitel: Drittverwahrung und Verfügbarkeit von Bucheffekten
-Art. 9
+###### Art. 18 Absonderung bei Liquidation der Drittverwahrungsstelle
 
-Ermächtigung zur Drittverwahrung
+Wird über eine Drittverwahrungsstelle ein Zwangsliquidationsverfahren zum Zwecke einer Generalexekution eröffnet, so hat die Verwahrungsstelle die Absonderung der Bucheffekten ihrer Kontoinhaberinnen und Kontoinhaber bei der Drittverwahrungsstelle geltend zu machen.
 
-1 Eine Verwahrungsstelle kann Bucheffekten, Wertpapiere und Wertrechte durch
+###### Art. 19 Unterbestand
 
-eine Drittverwahrungsstelle in der Schweiz oder im Ausland verwahren lassen. Die
-Zustimmung der Kontoinhaberin oder des Kontoinhabers ist nicht erforderlich.
-2 Die Drittverwahrung im Ausland bedarf jedoch der ausdrücklichen Zustimmung
+<sup>1</sup> Genügen die abgesonderten Bucheffekten zur vollständigen Befriedigung der Ansprüche der Kontoinhaberinnen und Kontoinhaber nicht, so werden zu deren Gunsten im Umfang des Unterbestandes Bucheffekten derselben Gattung abgesondert, die die Verwahrungsstelle auf eigene Rechnung hält, auch wenn sie getrennt von den Bucheffekten ihrer Kontoinhaberinnen und Kontoinhaber verwahrt werden.
 
-der Kontoinhaberin oder des Kontoinhabers, wenn die ausländische Verwahrungsstelle nicht einer Aufsicht untersteht, welche ihrer Tätigkeit angemessen ist.
-Art. 10
+<sup>2</sup> Sind die Ansprüche der Kontoinhaberinnen und Kontoinhaber immer noch nicht vollständig befriedigt, so tragen die Kontoinhaberinnen und Kontoinhaber den Unterbestand im Verhältnis ihrer Effektenguthaben der betreffenden Gattung. In diesem Umfang steht jeder Kontoinhaberin und jedem Kontoinhaber eine Ersatzforderung gegen die Verwahrungsstelle zu.
 
-Wirkungen
+###### Art. 20 Endgültigkeit von Weisungen
 
-1 Die Verwahrungsstelle schreibt dem Effektenkonto der Kontoinhaberin oder des
+Die Weisung einer Verwahrungsstelle, die an einem Effektenabrechnungs- und ‑abwicklungssystem teilnimmt, ist auch im Falle eines Zwangsvollstreckungsverfahrens gegen diese Verwahrungsstelle rechtlich verbindlich und Dritten gegenüber wirksam, wenn sie:
 
-Kontoinhabers die Bucheffekten gut, welche die Drittverwahrungsstelle ihrem
-Effektenkonto gutgeschrieben hat.
-2 Untersteht die Drittverwahrung nicht diesem Gesetz, so erwirbt die Kontoinhaberin
-oder der Kontoinhaber mit der Gutschrift zumindest Rechte entsprechend den Rechten, welche die Verwahrungsstelle aus der Drittverwahrung erhält.
+- a. vor Eröffnung des Verfahrens in das System eingebracht wurde; oder
+- b. nach Eröffnung des Verfahrens in das System eingebracht und am Tag der Verfahrenseröffnung ausgeführt wurde, sofern der Systembetreiber nachweist, dass er von der Eröffnung des Verfahrens keine Kenntnis hatte oder haben musste.
 
-Art. 11
+## 3. Abschnitt: Rechte der Verwahrungsstelle an Bucheffekten
 
-Verfügbare Bucheffekten
+###### Art. 21 Rückbehalts- und Verwertungsrecht
 
-1 Jede Verwahrungsstelle hält bei sich selber oder bei einer Drittverwahrungsstelle
+<sup>1</sup> Die Verwahrungsstelle kann einem Effektenkonto gutgeschriebene Bucheffekten zurückbehalten und verwerten, sofern eine Forderung gegen die Inhaberin oder den Inhaber dieses Kontos fällig ist und sie aus der Verwahrung der Bucheffekten oder aus Vorleistungen der Verwahrungsstelle für den Erwerb von Bucheffekten herrührt.
 
-Bucheffekten verfügbar, deren Zahl und Gattung mindestens der Summe der in den
-Effektenkonten ihrer Kontoinhaberinnen und Kontoinhaber als Guthaben ausgewiesenen Bucheffekten (Effektenguthaben) entspricht.
-2 Ist die Menge der verfügbaren Bucheffekten kleiner als die Summe der Effekten-
+<sup>2</sup> Das Rückbehalts- und Verwertungsrecht der Verwahrungsstelle erlischt, sobald die Bucheffekten dem Effektenkonto einer anderen Kontoinhaberin oder eines anderen Kontoinhabers gutgeschrieben werden.
 
-guthaben, so muss die Verwahrungsstelle ohne Verzug Bucheffekten im Umfang des
-Unterbestandes erwerben.
-3 Als verfügbar gelten:
+###### Art. 22 Nutzungsrecht
 
-a.
+<sup>1</sup> Die Kontoinhaberinnen und Kontoinhaber können der Verwahrungsstelle das Recht einräumen, über ihre Bucheffekten im eigenen Namen und auf eigene Rechnung zu verfügen, namentlich die Bucheffekten als Sicherheit weiter zu verwenden.
 
-Bucheffekten, die einem Effektenkonto der Verwahrungsstelle bei einer
-Drittverwahrungsstelle gutgeschrieben sind;
+<sup>2</sup> Ist die Kontoinhaberin oder der Kontoinhaber keine qualifizierte Anlegerin oder kein qualifizierter Anleger, so ist die Ermächtigung schriftlich zu erteilen. Die Ermächtigung darf nicht in den allgemeinen Geschäftsbedingungen enthalten sein.
 
-b.
+###### Art. 23 Rückerstattung von Sicherheiten
 
-bei der Verwahrungsstelle sammelverwahrte Wertpapiere, Globalurkunden
-oder Wertrechte, die in ihrem Hauptregister eingetragen sind; und
+<sup>1</sup> Hat die Kontoinhaberin oder der Kontoinhaber der Verwahrungsstelle Bucheffekten als Sicherheit übertragen und nutzt die Verwahrungsstelle diese Bucheffekten ihrerseits als Sicherheit, so muss die Verwahrungsstelle der Kontoinhaberin oder dem Kontoinhaber spätestens bei Fälligkeit der gesicherten Forderung Bucheffekten derselben Zahl und Gattung rückerstatten.
 
-c.
+<sup>2</sup> Diese Bucheffekten unterliegen demselben Sicherungsrecht wie das ursprüngliche Sicherungsrecht und werden so behandelt, als wären sie zum selben Zeitpunkt wie das ursprüngliche Sicherungsrecht bestellt worden.
 
-frei verfügbare Ansprüche auf Lieferung von Bucheffekten durch andere
-Verwahrungsstellen während der Frist, die auf dem betreffenden Markt für
-eine ordentliche Abwicklung vorgeschrieben oder üblich ist, längstens jedoch während acht Tagen.
+<sup>3</sup> Soweit im Sicherungsvertrag mit der Kontoinhaberin oder dem Kontoinhaber vorgesehen, kann die Verwahrungsstelle die Bucheffekten, statt sie zurückzuerstatten, nach Artikel 31 verwerten.
 
-Art. 12
+###### Art. 23a[^19] Weiterleitung von Informationen
 
-Eigen- und Drittbestände
+Die von einer Aktiengesellschaft nach Artikel 697*i* Absatz 4 oder Artikel 697*j* Absatz 3 des Obligationenrechts[^20] bezeichnete Verwahrungsstelle muss sicherstellen, dass ihr die in der Kette nachgelagerten Verwahrungsstellen auf Anfrage die folgenden Informationen weiterleiten:
 
-1 Hält die Verwahrungsstelle Eigen- und Drittbestände bei einer Drittverwahrungs-
+- a. Vor- und Nachname oder Firma sowie Adresse der Aktionärin oder des Aktionärs; und
+- b. Vor- und Nachname sowie Adresse der wirtschaftlich berechtigten Person.
 
-stelle auf verschiedenen Effektenkonten, so werden die Bucheffekten der Kontoinhaberinnen und Kontoinhaber sowie deren Lieferansprüche nicht berührt durch:
+# 5. Kapitel: Verfügung über Bucheffekten und Wirkung gegenüber Dritten
 
-5
+## 1. Abschnitt: Verfügung über Bucheffekten
 
-957.1
+###### Art. 24 Gutschrift[^21]
 
-Bucheffekten
+<sup>1</sup>
 
-a.
+Über Bucheffekten wird verfügt durch:
 
-eine Aufrechnungsvereinbarung zwischen der Verwahrungsstelle und einer
-Drittverwahrungsstelle, welcher die Kontoinhaberin oder der Kontoinhaber
-nicht als Partei beigetreten ist;
+- a. Weisung der Kontoinhaberin oder des Kontoinhabers an die Verwahrungsstelle, die Bucheffekten zu übertragen; und
+- b. Gutschrift der Bucheffekten im Effektenkonto der Erwerberin oder des Erwerbers.
 
-b.
+<sup>2</sup> Die Verfügung ist mit Abschluss der erforderlichen Gutschrift vollzogen und Dritten gegenüber wirksam. Wird durch die Verfügung das Vollrecht übertragen, so verliert die verfügende Kontoinhaberin oder der verfügende Kontoinhaber ihre oder seine Rechte an den Bucheffekten.[^22]
 
-Pfand-, Rückbehalts- und Verwertungsrechte der Drittverwahrungsstelle oder von Dritten, denen die Kontoinhaberin oder der Kontoinhaber nicht zugestimmt hat.
+<sup>3</sup> Vorbehalten bleiben die Vorschriften über den Erwerb durch Universalsukzession oder Zwangsvollstreckung.
 
-2 Die Verwahrungsstelle kann über Bucheffekten einer Kontoinhaberin oder eines
+<sup>4</sup> Beschränkungen der Übertragbarkeit von Namenaktien bleiben vorbehalten. Andere Beschränkungen der Übertragbarkeit bleiben der Erwerberin oder dem Erwerber oder Dritten gegenüber ohne Wirkung.
 
-Kontoinhabers nur verfügen, nachdem sie diese in Ausübung ihres Nutzungsrechts
-in ihr eigenes Effektenkonto übertragen hat.
-3 Abweichende Abreden sind nichtig.
+###### Art. 25[^23] Kontrollvereinbarung
 
-4. Kapitel: Rechte aus der Verwahrung von Bucheffekten
-1. Abschnitt:
-Allgemeine Rechte der Kontoinhaberinnen und Kontoinhaber
-Art. 13
+<sup>1</sup> Über Bucheffekten kann mit Wirkung gegenüber Dritten auch verfügt werden, indem die Kontoinhaberin oder der Kontoinhaber mit der Verwahrungsstelle unwiderruflich vereinbart, dass diese die Weisungen der Erwerberin oder des Erwerbers ohne weitere Zustimmung oder Mitwirkung der Kontoinhaberin oder des Kontoinhabers auszuführen hat.
 
-Grundsatz
+<sup>2</sup>
 
-1 Die Entstehung von Bucheffekten lässt die Rechte der Anlegerinnen und Anleger
+Die Verfügung kann sich beziehen auf:
 
-gegenüber dem Emittenten unberührt.
-2 Die Kontoinhaberinnen und Kontoinhaber können ihre Rechte an Bucheffekten nur
+- a. bestimmte Bucheffekten;
+- b. alle Bucheffekten, die einem Effektenkonto gutgeschrieben sind; oder
+- c. einen wertmässig bestimmten Anteil der Bucheffekten, die einem Effektenkonto gutgeschrieben sind.
 
-über ihre Verwahrungsstelle ausüben, sofern dieses Gesetz nichts anderes bestimmt.
-Art. 14
+###### Art. 26[^24] Vereinbarung mit der Verwahrungsstelle
 
-Pfändung und Arrest
+<sup>1</sup> Die Kontoinhaberin oder der Kontoinhaber kann durch Abschluss einer Vereinbarung mit der Verwahrungsstelle zu deren Gunsten über Bucheffekten verfügen. Die Verfügung ist Dritten gegenüber mit dem Abschluss der Vereinbarung wirksam.
 
-1 Wird
+<sup>2</sup> Artikel 25 Absatz 2 ist anwendbar.
 
-gegen eine Kontoinhaberin oder einen Kontoinhaber eine Pfändung, ein
-Arrest oder eine andere vorsorgliche Massnahme verfügt, die Bucheffekten zum
-Gegenstand hat, so ist diese Massnahme ausschliesslich bei der Verwahrungsstelle
-zu vollziehen, die das Effektenkonto der Kontoinhaberin oder des Kontoinhabers
-führt, dem die Bucheffekten gutgeschrieben sind.
+## 2. Abschnitt: Stornierung
 
-2 Pfändungen, Arreste und andere vorsorgliche Massnahmen gegen eine Kontoinha-
+###### Art. 27 Stornierung einer Belastung
 
-berin oder einen Kontoinhaber, die bei einer Drittverwahrungsstelle vollzogen
-werden, sind nichtig.
-Art. 15
+<sup>1</sup>
 
-Weisung
+Die Belastung von Bucheffekten in einem Effektenkonto ist zu stornieren, wenn:
 
-1 Die Verwahrungsstelle ist nach Massgabe ihres Vertrags mit der Kontoinhaberin
+- a. sie ohne Weisung erfolgt;
+- b.
+  sie aufgrund einer Weisung erfolgt, die:
+  - 1. nichtig ist,
+  - 2. nicht von der Kontoinhaberin oder dem Kontoinhaber beziehungsweise deren oder dessen Vertreterin oder Vertreter stammt,
+  - 3. durch die Kontoinhaberin oder den Kontoinhaber rechtzeitig widerrufen wurde, oder
+  - 4. wegen eines Erklärungsirrtums oder eines Übermittlungsfehlers, wegen absichtlicher Täuschung oder begründeter Furcht angefochten wurde; Artikel 26 des Obligationenrechts[^25] bleibt vorbehalten;
+- c. die Gutschrift von Bucheffekten im Effektenkonto der Erwerberin oder des Erwerbers der Weisung nicht entspricht oder nicht innerhalb der für die Ausführung üblichen Frist erfolgt.
 
-oder dem Kontoinhaber verpflichtet, deren oder dessen Weisungen zur Verfügung
-über Bucheffekten auszuführen.
-2 Sie hat weder das Recht noch die Pflicht, den Rechtsgrund der Weisung zu über-
+<sup>2</sup> In den Fällen nach Absatz 1 Buchstaben a und b hat die Kontoinhaberin oder der Kontoinhaber nachzuweisen, dass die Weisung mangelhaft war. Der Anspruch auf Stornierung besteht nicht, wenn die Verwahrungsstelle nachweist, dass sie den Mangel der Weisung nicht kannte und trotz Anwendung von zumutbaren Massnahmen und Verfahren nicht kennen musste.
 
-prüfen.
-3 Die Kontoinhaberin oder der Kontoinhaber kann die Weisung widerrufen bis zum
+<sup>3</sup> Durch Stornierung wird die Kontoinhaberin oder der Kontoinhaber gestellt, wie wenn die Belastung nie stattgefunden hätte. Schadenersatzansprüche nach den Vorschriften des Obligationenrechts bleiben vorbehalten.
 
-Zeitpunkt, der durch den Vertrag mit der Verwahrungsstelle oder die anwendbaren
-Regeln eines Effektenabrechnungs- und -abwicklungssystems festgelegt ist. Sobald
+<sup>4</sup> Die Ansprüche nach diesem Artikel verjähren mit Ablauf von drei Jahren nach der Entdeckung des Mangels, in jedem Fall jedoch mit Ablauf von zehn Jahren seit dem Tag der Belastung.[^26]
 
-6
+<sup>5</sup> Kontoinhaberinnen oder Kontoinhaber, die qualifizierte Anlegerinnen oder Anleger sind, können mit ihrer Verwahrungsstelle abweichende Vereinbarungen treffen.
 
-Bucheffektengesetz
+###### Art. 28 Stornierung einer Gutschrift
 
-957.1
+<sup>1</sup>
 
-die Verwahrungsstelle das Effektenkonto belastet hat, ist die Weisung in jedem Fall
-unwiderruflich.
-Art. 16
+Die Verwahrungsstelle kann die Gutschrift von Bucheffekten in einem Effektenkonto stornieren, wenn:
 
-Ausweis
+- a. die entsprechende Belastung storniert worden ist; oder
+- b. die Gutschrift nicht der Weisung entspricht.
 
-Die Kontoinhaberin oder der Kontoinhaber kann von der Verwahrungsstelle jederzeit einen Ausweis über die dem betreffenden Effektenkonto gutgeschriebenen
-Bucheffekten verlangen. Diesem Ausweis kommt nicht die Eigenschaft eines Wertpapiers zu.
+<sup>2</sup> Die Stornierung ist der Kontoinhaberin oder dem Kontoinhaber mitzuteilen.
 
-2. Abschnitt:
-Rechte der Kontoinhaberinnen und Kontoinhaber in der Liquidation
-einer Verwahrungsstelle
-Art. 17
+<sup>3</sup> Die Stornierung ist ausgeschlossen, wenn das Effektenkonto keine Bucheffekten dieser Gattung mehr umfasst oder wenn Dritte daran gutgläubig Rechte erworben haben. In diesem Fall hat die Verwahrungsstelle Anspruch auf Ersatz, es sei denn, die Kontoinhaberin oder der Kontoinhaber war bei der Entäusserung der Bucheffekten in gutem Glauben oder musste mit der Rückerstattung nicht rechnen.
 
-Absonderung
+<sup>4</sup> Die Ansprüche nach diesem Artikel verjähren mit Ablauf von drei Jahren nach der Entdeckung des Mangels, in jedem Fall jedoch mit Ablauf von zehn Jahren seit dem Tag der Gutschrift.[^27]
 
-1 Wird über eine Verwahrungsstelle ein Zwangsliquidationsverfahren zum Zwecke
+<sup>5</sup> Kontoinhaberinnen oder Kontoinhaber, die qualifizierte Anlegerinnen oder Anleger sind, können mit ihrer Verwahrungsstelle abweichende Vereinbarungen treffen.
 
-der Generalexekution eröffnet, so sondert die Liquidatorin oder der Liquidator im
-Umfang der Effektenguthaben ihrer Kontoinhaberinnen und Kontoinhaber von
-Amtes wegen ab:
-a.
+## 3. Abschnitt: Wirkung gegenüber Dritten
 
-Bucheffekten, die einem Effektenkonto der Verwahrungsstelle bei einer
-Drittverwahrungsstelle gutgeschrieben sind;
+###### Art. 29 Schutz des gutgläubigen Erwerbs
 
-b.
+<sup>1</sup>
 
-bei der Verwahrungsstelle sammelverwahrte Wertpapiere, Globalurkunden
-oder Wertrechte, die in ihrem Hauptregister eingetragen sind; und
+Wer nach Artikel 24, 25 oder 26 Bucheffekten oder Rechte an Bucheffekten in gutem Glauben entgeltlich erwirbt, ist in seinem Erwerb geschützt, auch wenn:
 
-c.
+- a. die Veräussererin oder der Veräusserer zur Verfügung über die Bucheffekten nicht befugt war; oder
+- b. die Gutschrift von Bucheffekten im Effektenkonto der Veräussererin oder des Veräusserers storniert worden ist.
 
-frei verfügbare Ansprüche der Verwahrungsstelle gegenüber Dritten auf Lieferung von Bucheffekten aus Kassageschäften, abgelaufenen Termingeschäften, Deckungsgeschäften oder Emissionen für Rechnung der Kontoinhaberinnen oder Kontoinhaber.
+<sup>2</sup> Ist der Erwerb nicht geschützt, so ist die Erwerberin oder der Erwerber nach den Vorschriften des Obligationenrechts[^28] über die ungerechtfertigte Bereicherung zur Rückerstattung von Bucheffekten derselben Zahl und Gattung verpflichtet. Rechte Dritter werden dadurch nicht berührt. Weitere Ansprüche nach den Vorschriften des Obligationenrechts bleiben vorbehalten.
 
-2 Hält die Verwahrungsstelle Eigen- und Drittbestände bei einer Drittverwahrungs-
+<sup>3</sup> Wird über die rückerstattungspflichtige Erwerberin oder den rückerstattungspflichtigen Erwerber ein Zwangsvollstreckungsverfahren zum Zwecke der Generalexekution eröffnet, so kann die berechtigte Person Bucheffekten derselben Zahl und Gattung aussondern, sofern sich solche Bucheffekten in der Masse befinden.
 
-stelle zusammengefasst auf einem einzigen Effektenkonto, so gilt die Vermutung,
-dass es sich dabei um Bucheffekten ihrer Kontoinhaberinnen und Kontoinhaber
-handelt.
-3 Wer eine Verwahrungsstelle liquidiert, muss deren Verpflichtungen gegenüber der
+<sup>4</sup> Die Ansprüche nach Absatz 2 verjähren mit Ablauf von drei Jahren, nachdem die berechtige Person von ihrem Anspruch und von der Person ihrer Schuldnerin oder ihres Schuldners Kenntnis erhalten hat, in jedem Fall aber mit Ablauf von zehn Jahren seit dem Tag der Belastung. Artikel 60 Absatz 2 des Obligationenrechts bleibt vorbehalten.[^29]
 
-Drittverwahrungsstelle erfüllen, die ihr entstanden sind aus der Drittverwahrung von
-Bucheffekten oder aus der Vorleistung der Drittverwahrungsstelle für den Erwerb
-von Bucheffekten.
-4 Die abgesonderten Bucheffekten und Ansprüche auf Lieferung von Bucheffekten
+<sup>5</sup> Sind die Stornierungsvoraussetzungen nach Artikel 28 erfüllt, so steht der Erwerberin oder dem Erwerber aufgrund dieses Artikels keine Einwendung gegen die Stornierung einer Gutschrift zu.
 
-werden:
-a.
+###### Art. 30 Rangfolge
 
-auf die Verwahrungsstelle übertragen, die von der Kontoinhaberin oder vom
-Kontoinhaber bezeichnet wird; oder
+<sup>1</sup> Wird über Bucheffekten oder Rechte an Bucheffekten nach den Vorschriften dieses Gesetzes verfügt, so geht die frühere Verfügung der späteren im Range vor.
 
-b.
+<sup>2</sup> Schliesst die Verwahrungsstelle mit der Kontoinhaberin oder dem Kontoinhaber eine Vereinbarung gemäss Artikel 25 Absatz 1 ab, ohne die Erwerberin oder den Erwerber ausdrücklich auf die ihr zustehenden früheren Rechte hinzuweisen, so gilt ihr Recht als dem Recht der Erwerberin oder des Erwerbers untergeordnet.[^30]
 
-in Form von Wertpapieren der Kontoinhaberin oder dem Kontoinhaber ausgeliefert.
+<sup>3</sup> …[^31]
 
-5 Die Ansprüche der Verwahrungsstelle nach Artikel 21 bleiben vorbehalten.
+<sup>4</sup> Abweichende Abreden über die Rangfolge bleiben vorbehalten, entfalten jedoch nur unter den Parteien dieser Abrede Wirkung.
 
-7
+# 6. Kapitel: Verwertung von Sicherheiten
 
-957.1
+###### Art. 31 Verwertungsbefugnis
 
-Bucheffekten
+<sup>1</sup>
 
-Art. 18
+Die Sicherungsnehmerin oder der Sicherungsnehmer kann Bucheffekten, an denen eine Sicherheit bestellt worden ist, unter den im Sicherungsvertrag vereinbarten Voraussetzungen verwerten, indem sie oder er:
 
-Absonderung bei Liquidation der Drittverwahrungsstelle
+- a. die Bucheffekten verkauft und den Erlös mit der gesicherten Forderung verrechnet; oder
+- b. sich die Bucheffekten, deren Wert objektiv bestimmbar ist, aneignet und ihren Wert auf die gesicherte Forderung anrechnet.[^32]
 
-Wird über eine Drittverwahrungsstelle ein Zwangsliquidationsverfahren zum Zwecke einer Generalexekution eröffnet, so hat die Verwahrungsstelle die Absonderung
-der Bucheffekten ihrer Kontoinhaberinnen und Kontoinhaber bei der Drittverwahrungsstelle geltend zu machen.
-Art. 19
+<sup>2</sup> Diese Befugnis bleibt auch in einem Zwangsvollstreckungsverfahren gegen die Sicherungsgeberin oder den Sicherungsgeber sowie bei Anordnung von Sanierungs- oder Schutzmassnahmen jeglicher Art bestehen.
 
-Unterbestand
+<sup>3</sup> Die Verwahrungsstelle hat weder das Recht noch die Pflicht zu prüfen, ob die Voraussetzungen für die Verwertung der Bucheffekten erfüllt sind.
 
-1 Genügen
+<sup>4</sup> Schreitet die Sicherungsnehmerin oder der Sicherungsnehmer zur Verwertung von Bucheffekten, ohne dass die Voraussetzungen dafür gegeben sind, so haftet sie oder er der Sicherungsgeberin oder dem Sicherungsgeber für den entstandenen Schaden.
 
-die abgesonderten Bucheffekten zur vollständigen Befriedigung der
-Ansprüche der Kontoinhaberinnen und Kontoinhaber nicht, so werden zu deren
-Gunsten im Umfang des Unterbestandes Bucheffekten derselben Gattung abgesondert, die die Verwahrungsstelle auf eigene Rechnung hält, auch wenn sie getrennt
-von den Bucheffekten ihrer Kontoinhaberinnen und Kontoinhaber verwahrt werden.
+###### Art. 32 Ankündigung und Abrechnung
 
-2 Sind die Ansprüche der Kontoinhaberinnen und Kontoinhaber immer noch nicht
+<sup>1</sup> Die Verwertung ist der Sicherungsgeberin oder dem Sicherungsgeber anzukündigen. Die Sicherungsgeberin oder der Sicherungsgeber kann auf die Ankündigung verzichten, wenn sie oder er eine qualifizierte Anlegerin oder ein qualifizierter Anleger ist.
 
-vollständig befriedigt, so tragen die Kontoinhaberinnen und Kontoinhaber den
-Unterbestand im Verhältnis ihrer Effektenguthaben der betreffenden Gattung. In
-diesem Umfang steht jeder Kontoinhaberin und jedem Kontoinhaber eine Ersatzforderung gegen die Verwahrungsstelle zu.
-Art. 20
+<sup>2</sup> Die Sicherungsnehmerin oder der Sicherungsnehmer ist zur Abrechnung verpflichtet und hat der Sicherungsgeberin oder dem Sicherungsgeber einen Überschuss herauszugeben.
 
-Endgültigkeit von Weisungen
+# 7. Kapitel: Haftungsbestimmungen
 
-Die Weisung einer Verwahrungsstelle, die an einem Effektenabrechnungs- und
--abwicklungssystem teilnimmt, ist auch im Falle eines Zwangsvollstreckungsverfahrens gegen diese Verwahrungsstelle rechtlich verbindlich und Dritten gegenüber
-wirksam, wenn sie:
-a.
+###### Art. 33
 
-vor Eröffnung des Verfahrens in das System eingebracht wurde; oder
+<sup>1</sup> Für Schäden aus der Verwahrung oder der Übertragung von Bucheffekten haftet die Verwahrungsstelle der Kontoinhaberin oder dem Kontoinhaber nach den Vorschriften des Obligationenrechts[^33], soweit dieser Artikel nichts anderes bestimmt.
 
-b.
+<sup>2</sup> Lässt die Verwahrungsstelle Bucheffekten befugterweise bei einer Drittverwahrungsstelle verwahren, so haftet sie für gehörige Sorgfalt bei der Wahl und Instruktion der Drittverwahrungsstelle sowie bei der Überwachung der dauernden Einhaltung der Auswahlkriterien.
 
-nach Eröffnung des Verfahrens in das System eingebracht und am Tag der
-Verfahrenseröffnung ausgeführt wurde, sofern der Systembetreiber nachweist, dass er von der Eröffnung des Verfahrens keine Kenntnis hatte oder
-haben musste.
+<sup>3</sup> Die Verwahrungsstelle kann die Haftung nach Absatz 2 ausschliessen, sofern Bucheffekten auf ausdrückliche Weisung der Kontoinhaberin oder des Kontoinhabers bei einer Drittverwahrungsstelle verwahrt werden, die von der Verwahrungsstelle dafür nicht empfohlen wurde.
 
-3. Abschnitt: Rechte der Verwahrungsstelle an Bucheffekten
-Art. 21
+<sup>4</sup>
 
-Rückbehalts- und Verwertungsrecht
+Die Verwahrungsstelle haftet für das Verschulden der Drittverwahrungsstelle wie für eigenes Verschulden, wenn diese:
 
-1 Die Verwahrungsstelle kann einem Effektenkonto gutgeschriebene Bucheffekten
+- a. für die Verwahrungsstelle selbstständig und dauernd die gesamte Effektenverwaltung und die Abwicklung von Effektengeschäften erledigt; oder
+- b. mit der Verwahrungsstelle eine wirtschaftliche Einheit bildet.
 
-zurückbehalten und verwerten, sofern eine Forderung gegen die Inhaberin oder den
-Inhaber dieses Kontos fällig ist und sie aus der Verwahrung der Bucheffekten oder
-aus Vorleistungen der Verwahrungsstelle für den Erwerb von Bucheffekten herrührt.
-2 Das Rückbehalts- und Verwertungsrecht der Verwahrungsstelle erlischt, sobald die
+<sup>5</sup> Abweichende Abreden sind nur unter Verwahrungsstellen oder zugunsten der Anlegerin oder des Anlegers wirksam.
 
-Bucheffekten dem Effektenkonto einer anderen Kontoinhaberin oder eines anderen
-Kontoinhabers gutgeschrieben werden.
+# 8. Kapitel: Schlussbestimmungen
 
-8
-
-Bucheffektengesetz
-
-Art. 22
-
-957.1
-
-Nutzungsrecht
-
-1 Die
-
-Kontoinhaberinnen und Kontoinhaber können der Verwahrungsstelle das
-Recht einräumen, über ihre Bucheffekten im eigenen Namen und auf eigene Rechnung zu verfügen, namentlich die Bucheffekten als Sicherheit weiter zu verwenden.
-
-2 Ist die Kontoinhaberin oder der Kontoinhaber keine qualifizierte Anlegerin oder
-
-kein qualifizierter Anleger, so ist die Ermächtigung schriftlich zu erteilen. Die
-Ermächtigung darf nicht in den allgemeinen Geschäftsbedingungen enthalten sein.
-Art. 23
-
-Rückerstattung von Sicherheiten
-
-1 Hat die Kontoinhaberin oder der Kontoinhaber der Verwahrungsstelle Bucheffek-
-
-ten als Sicherheit übertragen und nutzt die Verwahrungsstelle diese Bucheffekten
-ihrerseits als Sicherheit, so muss die Verwahrungsstelle der Kontoinhaberin oder
-dem Kontoinhaber spätestens bei Fälligkeit der gesicherten Forderung Bucheffekten
-derselben Zahl und Gattung rückerstatten.
-2 Diese Bucheffekten unterliegen demselben Sicherungsrecht wie das ursprüngliche
-
-Sicherungsrecht und werden so behandelt, als wären sie zum selben Zeitpunkt wie
-das ursprüngliche Sicherungsrecht bestellt worden.
-3 Soweit
-
-im Sicherungsvertrag mit der Kontoinhaberin oder dem Kontoinhaber
-vorgesehen, kann die Verwahrungsstelle die Bucheffekten, statt sie zurückzuerstatten, nach Artikel 31 verwerten.
-Art. 23a19
-
-Weiterleitung von Informationen
-
-Die von einer Aktiengesellschaft nach Artikel 697i Absatz 4 oder Artikel 697j
-Absatz 3 des Obligationenrechts20 bezeichnete Verwahrungsstelle muss sicherstellen, dass ihr die in der Kette nachgelagerten Verwahrungsstellen auf Anfrage die
-folgenden Informationen weiterleiten:
-
-19
-
-20
-
-a.
-
-Vor- und Nachname oder Firma sowie Adresse der Aktionärin oder des Aktionärs; und
-
-b.
-
-Vor- und Nachname sowie Adresse der wirtschaftlich berechtigten Person.
-
-Eingefügt durch Ziff. I 8 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten
-Empfehlungen der Groupe d'action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389;
-BBl 2014 605).
-SR 220
-
-9
-
-957.1
-
-Bucheffekten
-
-5. Kapitel:
-Verfügung über Bucheffekten und Wirkung gegenüber Dritten
-1. Abschnitt: Verfügung über Bucheffekten
-Art. 24
-
-Gutschrift21
-
-1 Über Bucheffekten wird verfügt durch:
-
-a.
-
-Weisung der Kontoinhaberin oder des Kontoinhabers an die Verwahrungsstelle, die Bucheffekten zu übertragen; und
-
-b.
-
-Gutschrift der Bucheffekten im Effektenkonto der Erwerberin oder des Erwerbers.
-
-2 Die
-
-Verfügung ist mit Abschluss der erforderlichen Gutschrift vollzogen und
-Dritten gegenüber wirksam. Wird durch die Verfügung das Vollrecht übertragen, so
-verliert die verfügende Kontoinhaberin oder der verfügende Kontoinhaber ihre oder
-seine Rechte an den Bucheffekten.22
-
-3 Vorbehalten bleiben die Vorschriften über den Erwerb durch Universalsukzession
-
-oder Zwangsvollstreckung.
-4 Beschränkungen der Übertragbarkeit von Namenaktien bleiben vorbehalten. Ande-
-
-re Beschränkungen der Übertragbarkeit bleiben der Erwerberin oder dem Erwerber
-oder Dritten gegenüber ohne Wirkung.
-Art. 2523
-
-Kontrollvereinbarung
-
-1 Über Bucheffekten kann mit Wirkung gegenüber Dritten auch verfügt werden,
-
-indem die Kontoinhaberin oder der Kontoinhaber mit der Verwahrungsstelle unwiderruflich vereinbart, dass diese die Weisungen der Erwerberin oder des Erwerbers
-ohne weitere Zustimmung oder Mitwirkung der Kontoinhaberin oder des Kontoinhabers auszuführen hat.
-2 Die Verfügung kann sich beziehen auf:
-
-21
-22
-23
-
-10
-
-a.
-
-bestimmte Bucheffekten;
-
-b.
-
-alle Bucheffekten, die einem Effektenkonto gutgeschrieben sind; oder
-
-c.
-
-einen wertmässig bestimmten Anteil der Bucheffekten, die einem Effektenkonto gutgeschrieben sind.
-
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
-2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
-2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
-2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-
-Bucheffektengesetz
-
-Art. 2624
-
-957.1
-
-Vereinbarung mit der Verwahrungsstelle
-
-1 Die Kontoinhaberin oder der Kontoinhaber kann durch Abschluss einer Vereinba-
-
-rung mit der Verwahrungsstelle zu deren Gunsten über Bucheffekten verfügen. Die
-Verfügung ist Dritten gegenüber mit dem Abschluss der Vereinbarung wirksam.
-2 Artikel 25 Absatz 2 ist anwendbar.
-
-2. Abschnitt: Stornierung
-Art. 27
-
-Stornierung einer Belastung
-
-1 Die Belastung von Bucheffekten in einem Effektenkonto ist zu stornieren, wenn:
-
-a.
-
-sie ohne Weisung erfolgt;
-
-b.
-
-sie aufgrund einer Weisung erfolgt, die:
-1. nichtig ist,
-2. nicht von der Kontoinhaberin oder dem Kontoinhaber beziehungsweise
-deren oder dessen Vertreterin oder Vertreter stammt,
-3. durch die Kontoinhaberin oder den Kontoinhaber rechtzeitig widerrufen
-wurde, oder
-4. wegen eines Erklärungsirrtums oder eines Übermittlungsfehlers, wegen
-absichtlicher Täuschung oder begründeter Furcht angefochten wurde;
-Artikel 26 des Obligationenrechts25 bleibt vorbehalten;
-
-c.
-
-die Gutschrift von Bucheffekten im Effektenkonto der Erwerberin oder des
-Erwerbers der Weisung nicht entspricht oder nicht innerhalb der für die Ausführung üblichen Frist erfolgt.
-
-2 In den Fällen nach Absatz 1 Buchstaben a und b hat die Kontoinhaberin oder der
-
-Kontoinhaber nachzuweisen, dass die Weisung mangelhaft war. Der Anspruch auf
-Stornierung besteht nicht, wenn die Verwahrungsstelle nachweist, dass sie den
-Mangel der Weisung nicht kannte und trotz Anwendung von zumutbaren Massnahmen und Verfahren nicht kennen musste.
-3 Durch Stornierung wird die Kontoinhaberin oder der Kontoinhaber gestellt, wie
-wenn die Belastung nie stattgefunden hätte. Schadenersatzansprüche nach den
-Vorschriften des Obligationenrechts bleiben vorbehalten.
-4 Die Ansprüche nach diesem Artikel verjähren mit Ablauf eines Jahres nach der
-
-Entdeckung des Mangels, in jedem Fall jedoch mit Ablauf von fünf Jahren seit dem
-Tag der Belastung.
-5 Kontoinhaberinnen oder Kontoinhaber, die qualifizierte Anlegerinnen oder Anle-
-
-ger sind, können mit ihrer Verwahrungsstelle abweichende Vereinbarungen treffen.
-
-24
-25
-
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
-2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-SR 220
-
-11
-
-957.1
-
-Bucheffekten
-
-Art. 28
-
-Stornierung einer Gutschrift
-
-1 Die Verwahrungsstelle kann die Gutschrift von Bucheffekten in einem Effekten-
-
-konto stornieren, wenn:
-a.
-
-die entsprechende Belastung storniert worden ist; oder
-
-b.
-
-die Gutschrift nicht der Weisung entspricht.
-
-2 Die Stornierung ist der Kontoinhaberin oder dem Kontoinhaber mitzuteilen.
-3 Die Stornierung ist ausgeschlossen, wenn das Effektenkonto keine Bucheffekten
-
-dieser Gattung mehr umfasst oder wenn Dritte daran gutgläubig Rechte erworben
-haben. In diesem Fall hat die Verwahrungsstelle Anspruch auf Ersatz, es sei denn,
-die Kontoinhaberin oder der Kontoinhaber war bei der Entäusserung der Bucheffekten in gutem Glauben oder musste mit der Rückerstattung nicht rechnen.
-4 Die Ansprüche nach diesem Artikel verjähren mit Ablauf eines Jahres nach der
-
-Entdeckung des Mangels, in jedem Fall jedoch mit Ablauf von fünf Jahren seit dem
-Tag der Gutschrift.
-5 Kontoinhaberinnen oder Kontoinhaber, die qualifizierte Anlegerinnen oder Anle-
-
-ger sind, können mit ihrer Verwahrungsstelle abweichende Vereinbarungen treffen.
-
-3. Abschnitt: Wirkung gegenüber Dritten
-Art. 29
-
-Schutz des gutgläubigen Erwerbs
-
-1 Wer nach Artikel 24, 25 oder 26 Bucheffekten oder Rechte an Bucheffekten in
-
-gutem Glauben entgeltlich erwirbt, ist in seinem Erwerb geschützt, auch wenn:
-a.
-
-die Veräussererin oder der Veräusserer zur Verfügung über die Bucheffekten
-nicht befugt war; oder
-
-b.
-
-die Gutschrift von Bucheffekten im Effektenkonto der Veräussererin oder
-des Veräusserers storniert worden ist.
-
-2 Ist der Erwerb nicht geschützt, so ist die Erwerberin oder der Erwerber nach den
-
-Vorschriften des Obligationenrechts26 über die ungerechtfertigte Bereicherung zur
-Rückerstattung von Bucheffekten derselben Zahl und Gattung verpflichtet. Rechte
-Dritter werden dadurch nicht berührt. Weitere Ansprüche nach den Vorschriften des
-Obligationenrechts bleiben vorbehalten.
-3 Wird
-
-über die rückerstattungspflichtige Erwerberin oder den rückerstattungspflichtigen Erwerber ein Zwangsvollstreckungsverfahren zum Zwecke der Generalexekution eröffnet, so kann die berechtigte Person Bucheffekten derselben Zahl und
-Gattung aussondern, sofern sich solche Bucheffekten in der Masse befinden.
-
-4 Ansprüche nach Absatz 2 verjähren mit Ablauf eines Jahres, nachdem die berech-
-
-tigte Person von ihrem Anspruch und von der Person ihrer Schuldnerin oder ihres
-Schuldners Kenntnis erhalten hat, in jedem Fall aber mit Ablauf von zehn Jahren seit
-26
-
-12
-
-SR 220
-
-Bucheffektengesetz
-
-957.1
-
-dem Tag der Belastung. Artikel 60 Absatz 2 des Obligationenrechts bleibt vorbehalten.
-5 Sind die Stornierungsvoraussetzungen nach Artikel 28 erfüllt, so steht der Erwer-
-
-berin oder dem Erwerber aufgrund dieses Artikels keine Einwendung gegen die
-Stornierung einer Gutschrift zu.
-Art. 30
-
-Rangfolge
-
-1 Wird
-
-über Bucheffekten oder Rechte an Bucheffekten nach den Vorschriften
-dieses Gesetzes verfügt, so geht die frühere Verfügung der späteren im Range vor.
-
-2 Schliesst die Verwahrungsstelle mit der Kontoinhaberin oder dem Kontoinhaber
-
-eine Vereinbarung gemäss Artikel 25 Absatz 1 ab, ohne die Erwerberin oder den
-Erwerber ausdrücklich auf die ihr zustehenden früheren Rechte hinzuweisen, so gilt
-ihr Recht als dem Recht der Erwerberin oder des Erwerbers untergeordnet.27
-3 ... 28
-4 Abweichende Abreden über die Rangfolge bleiben vorbehalten, entfalten jedoch
-
-nur unter den Parteien dieser Abrede Wirkung.
-
-6. Kapitel: Verwertung von Sicherheiten
-Art. 31
-
-Verwertungsbefugnis
-
-1 Die Sicherungsnehmerin oder der Sicherungsnehmer kann Bucheffekten, an denen
-
-eine Sicherheit bestellt worden ist, unter den im Sicherungsvertrag vereinbarten
-Voraussetzungen verwerten, indem sie oder er:
-a.
-
-die Bucheffekten verkauft und den Erlös mit der gesicherten Forderung verrechnet; oder
-
-b.
-
-sich die Bucheffekten, deren Wert objektiv bestimmbar ist, aneignet und ihren Wert auf die gesicherte Forderung anrechnet.29
-
-2 Diese Befugnis bleibt auch in einem Zwangsvollstreckungsverfahren gegen die
-
-Sicherungsgeberin oder den Sicherungsgeber sowie bei Anordnung von Sanierungsoder Schutzmassnahmen jeglicher Art bestehen.
-3 Die Verwahrungsstelle hat weder das Recht noch die Pflicht zu prüfen, ob die
-
-Voraussetzungen für die Verwertung der Bucheffekten erfüllt sind.
-4 Schreitet die Sicherungsnehmerin oder der Sicherungsnehmer zur Verwertung von
-
-Bucheffekten, ohne dass die Voraussetzungen dafür gegeben sind, so haftet sie oder
-er der Sicherungsgeberin oder dem Sicherungsgeber für den entstandenen Schaden.
-27
-28
-29
-
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
-2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-Aufgehoben durch Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
-2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
-2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-
-13
-
-957.1
-
-Bucheffekten
-
-Art. 32
-
-Ankündigung und Abrechnung
-
-1 Die Verwertung ist der Sicherungsgeberin oder dem Sicherungsgeber anzukündi-
-
-gen. Die Sicherungsgeberin oder der Sicherungsgeber kann auf die Ankündigung
-verzichten, wenn sie oder er eine qualifizierte Anlegerin oder ein qualifizierter
-Anleger ist.
-2 Die
-
-Sicherungsnehmerin oder der Sicherungsnehmer ist zur Abrechnung verpflichtet und hat der Sicherungsgeberin oder dem Sicherungsgeber einen Überschuss
-herauszugeben.
-
-7. Kapitel: Haftungsbestimmungen
-Art. 33
-1 Für Schäden aus der Verwahrung oder der Übertragung von Bucheffekten haftet
-
-die Verwahrungsstelle der Kontoinhaberin oder dem Kontoinhaber nach den Vorschriften des Obligationenrechts30, soweit dieser Artikel nichts anderes bestimmt.
-2 Lässt die Verwahrungsstelle Bucheffekten befugterweise bei einer Drittverwah-
-
-rungsstelle verwahren, so haftet sie für gehörige Sorgfalt bei der Wahl und Instruktion der Drittverwahrungsstelle sowie bei der Überwachung der dauernden Einhaltung der Auswahlkriterien.
-3 Die
-
-Verwahrungsstelle kann die Haftung nach Absatz 2 ausschliessen, sofern
-Bucheffekten auf ausdrückliche Weisung der Kontoinhaberin oder des Kontoinhabers bei einer Drittverwahrungsstelle verwahrt werden, die von der Verwahrungsstelle dafür nicht empfohlen wurde.
-
-4 Die Verwahrungsstelle haftet für das Verschulden der Drittverwahrungsstelle wie
-
-für eigenes Verschulden, wenn diese:
-a.
-
-für die Verwahrungsstelle selbstständig und dauernd die gesamte Effektenverwaltung und die Abwicklung von Effektengeschäften erledigt; oder
-
-b.
-
-mit der Verwahrungsstelle eine wirtschaftliche Einheit bildet.
-
-5 Abweichende
-
-Abreden sind nur unter Verwahrungsstellen oder zugunsten der
-Anlegerin oder des Anlegers wirksam.
-
-8. Kapitel: Schlussbestimmungen
-Art. 34
-
-Änderung bisherigen Rechts
+###### Art. 34 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-30
+###### Art. 35 Übergangsbestimmungen
 
-14
+<sup>1</sup> Emittenten von Wertrechten, die einem durch eine Verwahrungsstelle geführten Effektenkonto gutgeschrieben sind, haben innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes bei einer Verwahrungsstelle das Hauptregister einrichten und die Wertrechte darin eintragen zu lassen.
 
-SR 220
+<sup>2</sup> Ist vor Inkrafttreten dieses Gesetzes über sammelverwahrte Wertpapiere, Globalurkunden oder Wertrechte verfügt worden und genügt diese Verfügung nicht den Vorschriften dieses Gesetzes, so geht das dadurch erworbene Recht jedem nach Inkrafttreten dieses Gesetzes begründeten Recht vor, sofern die Erwerberin oder der Erwerber innerhalb von zwölf Monaten nach Inkrafttreten die nach diesem Gesetz erforderlichen Einträge vornimmt oder vornehmen lässt.
 
-Bucheffektengesetz
+###### Art. 36 Referendum und Inkrafttreten
 
-Art. 35
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-957.1
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Übergangsbestimmungen
-
-1 Emittenten von Wertrechten, die einem durch eine Verwahrungsstelle geführten
-
-Effektenkonto gutgeschrieben sind, haben innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes bei einer Verwahrungsstelle das Hauptregister einrichten
-und die Wertrechte darin eintragen zu lassen.
-2 Ist vor Inkrafttreten dieses Gesetzes über sammelverwahrte Wertpapiere, Global-
-
-urkunden oder Wertrechte verfügt worden und genügt diese Verfügung nicht den
-Vorschriften dieses Gesetzes, so geht das dadurch erworbene Recht jedem nach
-Inkrafttreten dieses Gesetzes begründeten Recht vor, sofern die Erwerberin oder der
-Erwerber innerhalb von zwölf Monaten nach Inkrafttreten die nach diesem Gesetz
-erforderlichen Einträge vornimmt oder vornehmen lässt.
-Art. 36
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Inkrafttreten:31 1. Januar 2010
-Art. 470 Abs. 2bis des Obligationenrechts (Ziff. 3 des Anhang): 1. Oktober 2009
-
-31
-
-BRB vom 6. Mai 2009
-
-15
-
-957.1
-
-Bucheffekten
+Inkrafttreten:[^34] 1. Januar 2010 <br>Art. 470 Abs. 2<sup>bis</sup> des Obligationenrechts (Ziff. 3 des Anhang): 1. Oktober 2009
 
 Anhang
+
 (Art. 34)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…32
 
-32
+…[^35]
 
-16
-
-Die Änderungen können unter AS 2009 3577 konsultiert werden.
+[^1]: SR 101
+[^2]: BBl 2006 9315
+[^3]: Weil es sich bei den Emittenten hauptsächlich um juristische Personen handelt, wird auf die sprachliche Gleichbehandlung verzichtet.
+[^4]: Eingefügt durch Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^5]: SR 952.0
+[^6]: Fassung gemäss Anhang Ziff. II 17 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^7]: SR 954.1
+[^8]: Fassung gemäss Anhang Ziff. II 17 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^9]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^10]: SR 958.1
+[^11]: SR 951.11
+[^12]: [AS 1997 2465, 2000 2355 Anhang Ziff. 22, 2001 707Art. 31. Ziff. 3, 2003 3385, 2007 4703. AS 2012 5043 Anhang Ziff. I]. Siehe heute: das Postorganisationsgesetz vom 17. Dez. 2010 (SR 783.1).
+[^13]: Fassung gemäss Anhang Ziff. II 17 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^14]: SR 220
+[^15]: Fassung gemäss Ziff. I 4 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^16]: Eingefügt durch Ziff. I 4 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^17]: SR 220
+[^18]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^19]: Eingefügt durch Ziff. I 8 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d'action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+[^20]: SR 220
+[^21]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^22]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^23]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^24]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^25]: SR 220
+[^26]: Fassung gemäss Anhang Ziff. 29 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^27]: Fassung gemäss Anhang Ziff. 29 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^28]: SR 220
+[^29]: Fassung gemäss Anhang Ziff. 29 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^30]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^31]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^32]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^33]: SR 220
+[^34]: BRB vom 6. Mai 2009
+[^35]: Die Änderungen können unter AS 2009 3577 konsultiert werden.
