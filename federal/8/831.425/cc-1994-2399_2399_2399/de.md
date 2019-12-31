@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Verordnung vom 3. Oktober 1994 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsverordnung, FZV)"
 short: "FZV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20170101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenvorsorge
 831.425
 
 (Freizügigkeitsverordnung, FZV)
-vom 3. Oktober 1994 (Stand am 1. Januar 2017)
+vom 3. Oktober 1994 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 Absatz 1 des Freizügigkeitsgesetzes vom
@@ -470,10 +470,10 @@ Alters-, Hinterlassenen- und Invalidenversicherung
 der Beurteilung der Risikofähigkeit und der Diversifikation nach Anlagekategorien
 kann die Höhe des Vorsorgekapitals auf Freizügigkeitskonten in Form der reinen
 Sparlösung mitberücksichtigt werden.
-3 Die Wertschriften sind bei Banken oder Effektenhändlern zu deponieren, die der
+3 Die Wertschriften sind bei Banken oder Wertpapierhäusern zu deponieren, die der
 
-Aufsicht der FINMA unterstehen. Die Effektenhändler müssen von der FINMA für
-die Depotverwahrung zugelassen sein. Folgende Anlagemöglichkeiten sind zulässig:
+Aufsicht der FINMA unterstehen. Die Wertpapierhäuser müssen von der FINMA für
+die Depotverwahrung zugelassen sein. Folgende Anlagen sind zulässig:45
 a.
 
 Anleihensobligationen mit direkter oder indirekter Garantie von Bund oder
@@ -486,36 +486,37 @@ b.
 kollektive Kapitalanlagen, die der Aufsicht der FINMA unterstehen oder von
 ihr in der Schweiz zum Vertrieb zugelassen sind oder die von schweizerischen Anlagestiftungen aufgelegt wurden;
 
-c.
-
-Anlagen im Rahmen eines Vermögensverwaltungsvertrags, den die Freizügigkeitsstiftung mit der Aufsicht der FINMA unterstellten Banken, Effektenhändlern, Fondsleitungen oder Vermögensverwalterinnen oder
--verwaltern von schweizerischen kollektiven Kapitalanlagen abgeschlossen
+c.46 Anlagen im Rahmen eines Vermögensverwaltungsvertrags, den die Freizügigkeitsstiftung mit der Aufsicht der FINMA unterstellten Banken, Wertpapierhäusern, Fondsleitungen oder Verwaltern von Kollektivvermögen nach
+Artikel 24 des Finanzinstitutsgesetzes vom 15. Juni 201847 abgeschlossen
 hat; die Ermittlung, der Kauf und die Rücknahme der Anteile an solchen Anlagen, das Interesse der beteiligten Versicherten sowie die Deckung der Anteilsrechte müssen jederzeit in nachvollziehbarer Weise gewährleistet sein;
-im Vermögensverwaltungsvertrag ist die sinngemässe Einhaltung der Artikel
-49–58 BVV 2 ausdrücklich festzuhalten.
+im Vermögensverwaltungsvertrag ist die sinngemässe Einhaltung der Artikel 49–58 BVV 2 ausdrücklich festzuhalten.
 
-2a. Abschnitt:45 Zentralstelle 2. Säule46
-Art. 19abis 47
+2a. Abschnitt:48 Zentralstelle 2. Säule49
+Art. 19abis 50
 
-Register der gemeldeten Personen mit Vorsorgeguthaben48
+Register der gemeldeten Personen mit Vorsorgeguthaben51
 
 1 Die Zentralstelle 2. Säule führt ein zentrales Register (Register), in das die nach
 
-Artikel 24a FZG gemeldeten Personen mit Vorsorgeguthaben eingetragen werden.49
-2 Der Sicherheitsfonds ist für die Führung und die Verwaltung des Registers verant-
-
-wortlich. Er sorgt insbesondere für die Beachtung der Bestimmungen der Datenschutzgesetzgebung und für die Datensicherheit.
-3 In das Register werden folgende Daten aufgenommen:
+Artikel 24a FZG gemeldeten Personen mit Vorsorgeguthaben eingetragen werden.52
 44
 45
 46
 47
 48
 49
+50
+51
+52
 
 8
 
 SR 831.441.1
+Fassung gemäss Anhang 1 Ziff. II 6 der Finanzinstitutsverordnung vom 6. Nov. 2019, in
+Kraft seit 1. Jan. 2020 (AS 2019 4633).
+Fassung gemäss Anhang 1 Ziff. II 6 der Finanzinstitutsverordnung vom 6. Nov. 2019, in
+Kraft seit 1. Jan. 2020 (AS 2019 4633).
+SR 954.1
 Eingefügt durch Ziff. I der V vom 19. April 1999, in Kraft seit 1. Mai 1999
 (AS 1999 1773).
 Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
@@ -530,6 +531,11 @@ Freizügigkeitsverordnung
 
 831.425
 
+2 Der Sicherheitsfonds ist für die Führung und die Verwaltung des Registers verant-
+
+wortlich. Er sorgt insbesondere für die Beachtung der Bestimmungen der Datenschutzgesetzgebung und für die Datensicherheit.
+3 In das Register werden folgende Daten aufgenommen:
+
 a.
 
 Name und Vorname, Geburtsdatum und AHV-Versichertennummer der Versicherten; sowie
@@ -540,7 +546,7 @@ der Name der Vorsorgeeinrichtungen oder der Einrichtungen, die für die betroffe
 
 4 Im Register wird vermerkt, ob die Vorsorge- oder Freizügigkeitseinrichtung mit
 
-der gemeldeten Person noch einen Kontakt herstellen kann oder nicht.50
+der gemeldeten Person noch einen Kontakt herstellen kann oder nicht.53
 Art. 19b
 
 Einsicht in das Register
@@ -548,21 +554,21 @@ Einsicht in das Register
 Das Register kann eingesehen werden durch:
 a.
 
-das Bundesamt für Sozialversicherungen51 (BSV);
+das Bundesamt für Sozialversicherungen54 (BSV);
 
 b.
 
 die kantonalen Aufsichtsbehörden;
 
-c.52 die Oberaufsichtskommission.
-Art. 19c53
+c.55 die Oberaufsichtskommission.
+Art. 19c56
 
 Vergessene und kontaktlose Vorsorgeguthaben
 
 1 Als Vorsorgeguthaben, die nach Artikel 24d Absatz 2 FZG als vergessene Gut-
 
 haben zu melden sind, gelten Guthaben von Personen, die das Rentenalter nach
-Artikel 13 Absatz 1 BVG54 erreicht haben und ihren Anspruch auf Auszahlung der
+Artikel 13 Absatz 1 BVG57 erreicht haben und ihren Anspruch auf Auszahlung der
 Altersleistungen noch nicht geltend gemacht haben.
 2 Als kontaktlose Vorsorgeguthaben gelten Guthaben von Personen, mit denen die
 
@@ -571,7 +577,29 @@ Vorsorge- oder Freizügigkeitseinrichtung keinen Kontakt mehr herstellen kann.
 
 der Meldung nach Artikel 24a FZG mit, für welche der gemeldeten Personen sie ein
 kontaktloses Vorsorgeguthaben führen.
-Art. 19d55
+
+53
+54
+55
+56
+57
+
+Eingefügt durch Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+Eingefügt durch Anhang Ziff. 2 der V vom 10. und 22. Juni 2011, in Kraft seit
+1. Jan. 2012 (AS 2011 3435).
+Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+SR 831.40
+
+9
+
+831.425
+Art. 19d58
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Auskünfte an Versicherte und Begünstigte
 
@@ -583,31 +611,7 @@ Vorsorgeguthaben für sie führten.
 
 genüber dem Gericht und nach dem Tod der versicherten Person gegenüber den
 Begünstigten.
-50
-51
-52
-53
-54
-55
-
-Eingefügt durch Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 2347).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-Eingefügt durch Anhang Ziff. 2 der V vom 10. und 22. Juni 2011, in Kraft seit
-1. Jan. 2012 (AS 2011 3435).
-Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 2347).
-SR 831.40
-Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 2347).
-
-9
-
-831.425
 Art. 19e
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Berichterstattung
 
@@ -620,12 +624,12 @@ Finanzierung
 1 Der Sicherheitsfonds deckt die in seiner Rechnung separat auszuweisenden Kosten
 
 für die Zentralstelle 2. Säule aus den Mitteln nach Artikel 12a der Verordnung vom
-22. Juni 199856 über den Sicherheitsfonds BVG.57
+22. Juni 199859 über den Sicherheitsfonds BVG.60
 2 Der Sicherheitsfonds kann von Einrichtungen, die Freizügigkeitskonten oder -poli-
 
 cen führen, jeweils per Jahresende einen kostendeckenden Beitrag für die vermittelten Fälle erheben.
 
-2b. Abschnitt:58
+2b. Abschnitt:61
 Scheidung und gerichtliche Auflösung der eingetragenen Partnerschaft
 Art. 19g
 
@@ -641,20 +645,16 @@ entspricht höchstens der Summe, um die die Rentenzahlungen bis zur Rechtskraft
 des Scheidungsurteils tiefer ausgefallen wären, wenn ihrer Berechnung ein um den
 übertragenen Teil der Austrittsleistung vermindertes Guthaben zugrunde gelegt
 worden wäre. Die Kürzung wird je hälftig auf die beiden Ehegatten verteilt.
-2 Bezieht der verpflichtete Ehegatte eine Invalidenrente und erreicht er während des
 
-Scheidungsverfahrens das reglementarische Rentenalter, so kann die Vorsorgeeinrichtung die Austrittsleistung nach Artikel 124 Absatz 1 ZGB und die Rente kürzen.
-Die Kürzung entspricht höchstens der Summe, um die die Rentenzahlungen zwischen dem Erreichen des reglementarischen Rentenalters und der Rechtskraft des
-Scheidungsurteils tiefer ausgefallen wären, wenn ihrer Berechnung ein um den
-übertragenen Teil der Austrittsleistung vermindertes Guthaben zugrunde gelegt
-worden wäre. Die Kürzung wird je hälftig auf die beiden Ehegatten verteilt.
-
-56
-57
 58
+59
+60
+61
 
 10
 
+Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
 SR 831.432.1
 Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 2347).
@@ -663,9 +663,16 @@ Eingefügt durch Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2
 
 Freizügigkeitsverordnung
 
-Art. 19h
-
 831.425
+
+2 Bezieht der verpflichtete Ehegatte eine Invalidenrente und erreicht er während des
+
+Scheidungsverfahrens das reglementarische Rentenalter, so kann die Vorsorgeeinrichtung die Austrittsleistung nach Artikel 124 Absatz 1 ZGB und die Rente kürzen.
+Die Kürzung entspricht höchstens der Summe, um die die Rentenzahlungen zwischen dem Erreichen des reglementarischen Rentenalters und der Rechtskraft des
+Scheidungsurteils tiefer ausgefallen wären, wenn ihrer Berechnung ein um den
+übertragenen Teil der Austrittsleistung vermindertes Guthaben zugrunde gelegt
+worden wäre. Die Kürzung wird je hälftig auf die beiden Ehegatten verteilt.
+Art. 19h
 
 Umrechnung des Rentenanteils in eine lebenslange Rente
 (Art. 124a Abs. 3 Ziff. 1 ZGB)
@@ -673,7 +680,7 @@ Umrechnung des Rentenanteils in eine lebenslange Rente
 1 Die Vorsorgeeinrichtung des verpflichteten Ehegatten rechnet den dem berechtig-
 
 ten Ehegatten zugesprochenen Rentenanteil nach der Formel im Anhang in eine
-lebenslange Rente um. Das BSV macht kostenlos ein elektronisches Umrechnungsprogramm zugänglich.59
+lebenslange Rente um. Das BSV macht kostenlos ein elektronisches Umrechnungsprogramm zugänglich.62
 2 Für die Umrechnung massgebend ist der Zeitpunkt, in dem die Scheidung rechts-
 
 kräftig wird.
@@ -701,17 +708,9 @@ von Alter oder Invalidität (Art. 22e FZG) oder stirbt der berechtigte Ehegatte,
 umfasst die Übertragung die vom Beginn dieses Jahres bis zu diesem Zeitpunkt
 geschuldete Rente.
 3 Der berechtigte Ehegatte informiert seine Vorsorge- oder Freizügigkeitseinrichtung
-über seinen Anspruch auf eine lebenslange Rente und nennt ihr die Vorsorgeeinrichtung des verpflichteten Ehegatten. Wechselt er seine Vorsorge- oder Freizügigkeitseinrichtung, so informiert er die Vorsorgeeinrichtung des verpflichteten Ehegatten
-bis spätestens am 15. November des betreffenden Jahres darüber.
-4 Wird der Vorsorgeeinrichtung des verpflichteten Ehegatten die Vorsorge- oder
+über seinen Anspruch auf eine lebenslange Rente und nennt ihr die Vorsorgeeinrichtung des verpflichteten Ehegatten. Wechselt er seine Vorsorge- oder Freizügigkeits-
 
-Freizügigkeitseinrichtung des berechtigten Ehegatten nicht mitgeteilt, so überweist
-sie frühestens sechs Monate, spätestens aber zwei Jahre nach dem Termin für diese
-Übertragung den Betrag an die Auffangeinrichtung. Sie überweist die folgenden
-Übertragungen jährlich an die Auffangeinrichtung, bis sie eine Information nach
-Absatz 3 erhält.
-
-59
+62
 
 Das elektronische Umrechnungsprogramm ist ab dem 1. Januar 2017 unter
 www.bsv.admin.ch/fzv19h-umrechnung zugänglich.
@@ -722,6 +721,15 @@ www.bsv.admin.ch/fzv19h-umrechnung zugänglich.
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
+einrichtung, so informiert er die Vorsorgeeinrichtung des verpflichteten Ehegatten
+bis spätestens am 15. November des betreffenden Jahres darüber.
+4 Wird der Vorsorgeeinrichtung des verpflichteten Ehegatten die Vorsorge- oder
+
+Freizügigkeitseinrichtung des berechtigten Ehegatten nicht mitgeteilt, so überweist
+sie frühestens sechs Monate, spätestens aber zwei Jahre nach dem Termin für diese
+Übertragung den Betrag an die Auffangeinrichtung. Sie überweist die folgenden
+Übertragungen jährlich an die Auffangeinrichtung, bis sie eine Information nach
+Absatz 3 erhält.
 5 Die Vorsorgeeinrichtung des verpflichteten Ehegatten schuldet auf dem Betrag der
 
 jährlichen Übertragung einen Zins, welcher der Hälfte des für das betreffende Jahr
@@ -733,6 +741,11 @@ Informationen
 
 Im Falle der Scheidung hat die Vorsorge- oder Freizügigkeitseinrichtung der versicherten Person oder dem Gericht auf Verlangen zusätzlich zu den Angaben nach
 Artikel 24 Absatz 3 FZG folgende Auskünfte zu geben:
+
+63
+
+12
+
 a.
 
 ob und in welchem Umfang die Freizügigkeitsleistung im Rahmen der
@@ -772,69 +785,58 @@ Invalidenrente nach Aufhebung der Invalidenrente zukommen würde;
 
 i.
 
-die Kürzung der Invalidenrente nach Artikel 24 Absatz 5 BVG60;
+die Kürzung der Invalidenrente nach Artikel 24 Absatz 5 BVG63;
 
 j.
 
 weitere Auskünfte, die für die Durchführung des Vorsorgeausgleichs nötig
 sind.
 
+SR 831.40
+
+Freizügigkeitsverordnung
+
+831.425
+
 3. Abschnitt: Schlussbestimmungen
-Art. 2061
+Art. 2064
 Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. November 198662 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
-
-60
-61
-62
-
-12
-
-SR 831.40
-Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[AS 1986 2008]
-
-Freizügigkeitsverordnung
-
+Die Verordnung vom 12. November 198665 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
 Art. 22
-
-831.425
 
 Änderung bisherigen Rechts
 
-…63
-Art. 2364
-Art. 23a65
+…66
+Art. 2367
+Art. 23a68
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 19. September 200866
-Schlussbestimmung der Änderung vom 17. September 201067
+Schlussbestimmung der Änderung vom 19. September 200869
+Schlussbestimmung der Änderung vom 17. September 201070
 Die Anlage der Gelder der Freizügigkeitsstiftungen ist bis zum 1. Januar 2012 an die
-Bestimmungen der Änderungen vom 19. September 200868 und vom 17. September
+Bestimmungen der Änderungen vom 19. September 200871 und vom 17. September
 2010 anzupassen.
 
-Übergangsbestimmung zur Änderung vom 10. Juni 201669
-Im Jahr 2017 müssen die Vorsorgeeinrichtungen und die Einrichtungen, welche
-Freizügigkeitskonten oder -policen führen, ihre Meldepflicht nach Artikel 24a FZG
-bis am 31. März erfüllen.
-
-63
 64
 65
-
 66
 67
 68
-69
 
+69
+70
+71
+
+Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[AS 1986 2008]
 Die Änderungen können unter AS 1994 2399 konsultiert werden.
 Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
@@ -845,7 +847,6 @@ AS 2008 4651. Aufgehoben durch Ziff. I der V vom 17. Sept. 2010, mit Wirkung sei
 1. Jan. 2011 (AS 2010 4431).
 AS 2010 4431
 AS 2008 4651
-AS 2016 2347
 
 13
 
@@ -853,7 +854,22 @@ AS 2016 2347
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Anhang70
+Übergangsbestimmung zur Änderung vom 10. Juni 201672
+Im Jahr 2017 müssen die Vorsorgeeinrichtungen und die Einrichtungen, welche
+Freizügigkeitskonten oder -policen führen, ihre Meldepflicht nach Artikel 24a FZG
+bis am 31. März erfüllen.
+
+72
+
+14
+
+AS 2016 2347
+
+831.425
+
+Freizügigkeitsverordnung
+
+Anhang73
 (Art. 19h)
 
 Umrechnung des Rentenanteils in eine lebenslange Rente
@@ -887,20 +903,25 @@ verpflichteten Ehegatten (in Abhängigkeit seines Geschlechts und Alters);
 
 den Barwert einer lebenslang in monatlichen Raten zahlbaren Rente des
 berechtigten Ehegatten (in Abhängigkeit seines Geschlechts und Alters);
-die mit der kollektiven Methode berechnete Anwartschaft des verpflichteten Ehegatten (in Abhängigkeit seines Geschlechts und Alters) auf die
-lebenslang in monatlichen Raten zahlbare Ehegattenrente;
+die mit der kollektiven Methode berechnete Anwartschaft des verpflichteten Ehegatten (in Abhängigkeit seines Geschlechts und Alters) auf die lebenslang in monatlichen Raten zahlbare Ehegattenrente;
 das Verhältnis zwischen der Höhe der reglementarischen Ehegattenrente und
 der laufenden Rente des verpflichteten Ehegatten.
 
 3. Die Barwerte und Anwartschaften werden auf der Basis der technischen Grundlagen BVG 2015 berechnet. Dabei werden die im Kalenderjahr der Berechnung
 gültigen unverstärkten Generationentafeln und der dannzumal geltende technische
-Referenzzinssatz71 der Schweizerischen Kammer der Pensionskassenexperten verwendet.
+Referenzzinssatz74 der Schweizerischen Kammer der Pensionskassenexperten verwendet.
 
-70
-71
-
-14
+73
+74
 
 Eingefügt durch Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 2347).
 www.skpe.ch
+
+15
+
+831.425
+
+16
+
+Alters-, Hinterlassenen- und Invalidenversicherung
