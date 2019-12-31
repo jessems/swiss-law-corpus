@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)"
 short: "LAVS"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20190601-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
