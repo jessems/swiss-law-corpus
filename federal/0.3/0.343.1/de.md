@@ -4,24 +4,24 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Zusatzprotokoll vom 18. Dezember 1997 zum Übereinkommen über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20160721/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20160721-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.343.1
 
-Übersetzung1
+Übersetzung
 
 Zusatzprotokoll
 zum Übereinkommen über die Überstellung
-verurteilter Personen
+verurteilter Personen1
 Abgeschlossen in Strassburg am 18. Dezember 1997
 Von der Bundesversammlung genehmigt am 19. Dezember 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 18. Juni 2004
 In Kraft getreten für die Schweiz am 1. Oktober 2004
 
-(Stand am 21. Juli 2016)
+(Stand am 1. Januar 2020)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Staaten, die dieses Protokoll
@@ -43,15 +43,13 @@ Allgemeine Bestimmungen
 des Übereinkommens ausgelegt.
 2. Die Bestimmungen des Übereinkommens sind anwendbar, soweit sie mit den
 Bestimmungen dieses Protokolls vereinbar sind.
-Art. 2
 
-Personen, die aus dem Urteilsstaat geflohen sind
-
-1. Versucht ein Staatsangehöriger einer Vertragspartei, gegen den im Hoheitsgebiet
-einer anderen Vertragspartei als Bestandteil eines rechtskräftigen Urteils eine SankAS 2004 4307; BBl 2004 4340
+AS 2004 4307; BBl 2004 4340
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Die Änd. vom 22. Nov. 2017 (SR 0.343.11; AS 2019 5025) wurde in das vorliegende
+Zusatzprotokoll eingearbeitet, gilt aber nur im Verhältnis zu den Staaten, die sie ratifiziert
+und eine Erklärung über die vorläufige Anwendung abgegeben haben. Siehe daher den
+Geltungsbereich des genannten Textes.
 2
 Art. 1 Abs. 1 des BB vom 19. Dez. 2003 (AS 2004 4161)
 3
@@ -60,11 +58,26 @@ SR 0.343
 1
 
 0.343.1
+Art. 2
 
 Strafvollzug
 
-tion verhängt wurde, sich der Vollstreckung oder weiteren Vollstreckung der Sanktion im Urteilsstaat zu entziehen, indem er in das Hoheitsgebiet der ersteren Vertragspartei flieht, bevor er die Sanktion verbüsst hat, so kann der Urteilsstaat die
-andere Vertragspartei ersuchen, die Vollstreckung der Sanktion zu übernehmen.
+Personen, die den Urteilsstaat vor Abschluss der Vollstreckung
+der gegen sie verhängten Sanktion verlassen haben4
+
+1. Wurde gegen einen Staatsangehörigen einer Vertragspartei eine Sanktion rechtskräftig verhängt, so kann der Urteilsstaat den Staat, dessen Staatsangehörigkeit diese
+Person besitzt, unter folgenden Voraussetzungen ersuchen, die Vollstreckung der
+Sanktion zu übernehmen:
+a)
+
+wenn diese Person in den Staat, dessen Staatsangehörigkeit sie besitzt, geflohen oder auf andere Weise zurückgekehrt ist, wobei sie Kenntnis von dem
+im Urteilsstaat gegen sie anhängigen Strafverfahren hatte; oder
+
+b)
+
+wenn diese Person in den Staat, dessen Staatsangehörigkeit sie besitzt, geflohen oder auf andere Weise zurückgekehrt ist, wobei sie Kenntnis davon
+hatte, dass ein Urteil gegen sie ergangen ist.5
+
 2. Auf Ersuchen des Urteilsstaats kann der Vollstreckungsstaat vor Eingang der
 Unterlagen zum Ersuchen oder vor der Entscheidung über das Ersuchen die verurteilte Person festnehmen oder auf andere Weise sicherstellen, dass sie in seinem
 Hoheitsgebiet bleibt, bis eine Entscheidung über das Ersuchen ergangen ist. Ersuchen um vorläufige Massnahmen müssen die in Artikel 4 Absatz 3 des Übereinkommens genannten Angaben enthalten. Die strafrechtliche Lage der verurteilten
@@ -78,17 +91,38 @@ unterliegen
 1. Auf Ersuchen des Urteilsstaats kann der Vollstreckungsstaat vorbehaltlich der
 Bestimmungen dieses Artikels in die Überstellung einer verurteilten Person ohne
 deren Zustimmung einwilligen, wenn die gegen diese Person verhängte Sanktion
-oder eine infolge dieser Sanktion getroffene Verwaltungsentscheidung eine Ausweisungs- oder Abschiebungsanordnung oder eine andere Massnahme enthält, auf
-Grund deren es dieser Person nicht gestattet sein wird, nach der Entlassung aus der
-Haft im Hoheitsgebiet des Urteilsstaats zu bleiben.
+oder eine gegen diese Person ergangene Verwaltungsentscheidung eine Ausweisungs- oder Abschiebungsanordnung oder eine andere Massnahme enthält, aufgrund
+deren es dieser Person nicht gestattet sein wird, nach der Entlassung aus der Haft im
+Hoheitsgebiet des Urteilsstaats zu bleiben.6
 2. Der Vollstreckungsstaat erteilt seine Einwilligung im Sinne des Absatzes 1 nicht
 ohne die Meinung der verurteilten Person zu berücksichtigen.
+
+4
+
+5
+
+6
+
+2
+
+Fassung gemäss Art. 1 des Prot. 22. Nov. 2017, von der BVers genehmigt am
+21. Juni 2019 und provisorisch anwendbar ab 1. Jan. 2020 (AS 2019 5025 5023;
+BBl 2018 3739).
+Fassung gemäss Art. 1 des Prot. 22. Nov. 2017, von der BVers genehmigt am
+21. Juni 2019 und provisorisch anwendbar ab 1. Jan. 2020 (AS 2019 5025 5023;
+BBl 2018 3739).
+Fassung gemäss Art. 2 des Prot. 22. Nov. 2017, von der BVers genehmigt am
+21. Juni 2019 und provisorisch anwendbar ab 1. Jan. 2020 (AS 2019 5025 5023;
+BBl 2018 3739).
+
+Überstellung verurteilter Personen. Zusatzprotokoll
+
+0.343.1
+
 3. Zur Anwendung dieses Artikels stellt der Urteilsstaat dem Vollstreckungsstaat
 Folgendes zur Verfügung:
-a)
-
-eine Erklärung, aus der die Meinung der verurteilten Person zu ihrer vorgesehenen Überstellung hervorgeht, und
-
+a)7 eine Erklärung, aus der die Meinung der verurteilten Person zu ihrer vorgesehenen Überstellung hervorgeht, oder eine Erklärung, dass die verurteilte
+Person sich weigert, ihre Meinung dazu zu äussern; und
 b)
 
 eine Abschrift der Ausweisungs- oder Abschiebungsanordnung oder einer
@@ -98,35 +132,48 @@ darf.
 4. Eine nach diesem Artikel überstellte Person darf wegen einer anderen vor der
 Überstellung begangenen Handlung als derjenigen, die der zu vollstreckenden
 Sanktion zugrunde liegt, nur dann verfolgt, abgeurteilt, zur Vollstreckung einer
-Strafe oder sichernden Massnahme4 in Haft gehalten oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen werden,
+Strafe oder sichernden Massnahme8 in Haft gehalten oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen werden:
 a)
-4
-
-2
 
 wenn der Urteilsstaat dies genehmigt; zu diesem Zweck ist ein Ersuchen zu
 stellen, dem alle zweckdienlichen Unterlagen und ein gerichtliches Protokoll
+über alle Erklärungen der verurteilten Person beizufügen sind; die Genehmigung wird erteilt, wenn die strafbare Handlung, derentwegen darum ersucht
+wird, nach dem Recht des Urteilsstaats zur Auslieferung Anlass geben könnte oder die Auslieferung nur wegen des Strafmasses ausgeschlossen wäre.
+Die Entscheidung wird so bald wie möglich, spätestens jedoch 90 Tage nach
+Eingang des Ersuchens um Zustimmung getroffen. Ist es dem Urteilsstaat
+nicht möglich, die in diesem Absatz vorgesehene Frist einzuhalten, so teilt er
+dies dem Vollstreckungsstaat mit und gibt dabei die Gründe für die Verzögerung und die Zeit, die voraussichtlich für die Entscheidung benötigt wird, an;
 
-Deutschland: «Massregel der Besserung und Sicherung», Österreich: «vorbeugenden
-Massnahme».
-
-Überstellung verurteilter Personen. Zusatzprotokoll
-
-0.343.1
-
-über alle Erklärungen der verurteilten Person beizufügen sind. Die Genehmigung wird erteilt, wenn die strafbare Handlung, derentwegen darum ersucht wird, nach dem Recht des Urteilsstaats zur Auslieferung Anlass geben
-könnte oder die Auslieferung nur wegen des Strafmasses ausgeschlossen wäre;
 b)
 
-wenn die verurteilte Person, obwohl sie dazu die Möglichkeit hatte, das Hoheitsgebiet des Vollstreckungsstaats innerhalb von 45 Tagen nach ihrer endgültigen Freilassung nicht verlassen hat oder wenn sie nach Verlassen dieses
-Gebiets dorthin zurückgekehrt ist.
+wenn die verurteilte Person, obwohl sie dazu die Möglichkeit hatte, das Hoheitsgebiet des Vollstreckungsstaats innerhalb von 30 Tagen nach ihrer endgültigen Freilassung nicht verlassen hat oder wenn sie nach Verlassen dieses
+Gebiets dorthin zurückgekehrt ist.9
 
 5. Unbeschadet des Absatzes 4 kann der Vollstreckungsstaat die nach seinem Recht
 erforderlichen Massnahmen einschliesslich eines Abwesenheitsverfahrens treffen,
 um die Verjährung zu unterbrechen.
 6. Jeder Vertragsstaat kann durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er die Vollstreckung von Sanktionen unter den in
 diesem Artikel beschriebenen Voraussetzungen nicht übernehmen wird.
+
+7
+
+8
+9
+
+Fassung gemäss Art. 2 des Prot. 22. Nov. 2017, von der BVers genehmigt am
+21. Juni 2019 und provisorisch anwendbar ab 1. Jan. 2020 (AS 2019 5025 5023;
+BBl 2018 3739).
+Deutschland und Österreich: «Massregel der Besserung und Sicherung»
+Fassung gemäss Art. 2 des Prot. 22. Nov. 2017, von der BVers genehmigt am
+21. Juni 2019 und provisorisch anwendbar ab 1. Jan. 2020 (AS 2019 5025 5023;
+BBl 2018 3739).
+
+3
+
+0.343.1
 Art. 4
+
+Strafvollzug
 
 Unterzeichnung und Inkrafttreten
 
@@ -153,12 +200,6 @@ Räumlicher Geltungsbereich
 
 1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
 Hoheitsgebiete bezeichnen, auf die dieses Protokoll anwendbar ist.
-3
-
-0.343.1
-
-Strafvollzug
-
 2. Jeder Vertragsstaat kann jederzeit danach durch eine an den Generalsekretär des
 Europarats gerichtete Erklärung die Anwendung dieses Protokolls auf jedes weitere
 in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses
@@ -173,7 +214,14 @@ Zeitlicher Geltungsbereich
 
 Dieses Protokoll ist auf die Vollstreckung von Sanktionen anwendbar, die vor oder
 nach seinem Inkrafttreten verhängt wurden.
+
+4
+
+Überstellung verurteilter Personen. Zusatzprotokoll
+
 Art. 8
+
+0.343.1
 
 Kündigung
 
@@ -190,9 +238,6 @@ Notifikationen
 Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europarats,
 jedem Unterzeichner, jeder Vertragspartei und jedem anderen Staat, der eingeladen
 worden ist, dem Übereinkommen beizutreten,
-
-4
-
 a)
 
 jede Unterzeichnung;
@@ -209,10 +254,6 @@ d)
 
 jede andere Handlung, Erklärung, Notifikation oder Mitteilung im Zusammenhang mit diesem Protokoll.
 
-Überstellung verurteilter Personen. Zusatzprotokoll
-
-0.343.1
-
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 Geschehen zu Strassburg am 18. Dezember 1997 in englischer und französischer
 Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
@@ -226,7 +267,7 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Strafvollzug
 
-Geltungsbereich am 21. Juli 20165
+Geltungsbereich am 21. Juli 201610
 Vertragsstaaten
 
 Ratifikation
@@ -250,10 +291,10 @@ Liechtenstein
 Litauen
 Luxemburg
 Malta
-Mazedonien
 Moldau*
 Montenegro
 Niederlande*
+Nordmazedonien
 Norwegen
 Österreich
 Polen
@@ -286,10 +327,10 @@ Ungarn
 31. Januar
 15. Juli
 26. November
-28. Juli
 12. Mai
 6. Juni
 18. Juni
+28. Juli
 25. September
 7. Dezember
 1. Februar
@@ -305,7 +346,7 @@ Ungarn
 1. Juli
 4. Mai
 
-5
+10
 
 6
 
@@ -328,10 +369,10 @@ Inkrafttreten
 2001
 2003
 2003
-1999
 2004
 2006 N
 2002
+1999
 2000
 2000
 2000
@@ -364,10 +405,10 @@ Inkrafttreten
 1. Mai
 1. November
 1. März
-1. Juni
 1. September
 6. Juni
 1. Oktober
+1. Juni
 1. Januar
 1. April
 1. Juni
@@ -400,10 +441,10 @@ Inkrafttreten
 2001
 2003
 2004
-2000
 2004
 2006
 2002
+2000
 2001
 2001
 2000
@@ -453,8 +494,8 @@ Inkrafttreten
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite des Europarates:
-http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei
+der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 7
 
