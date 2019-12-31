@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.3"
 title: "Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/94891/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/94893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18796"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ sur le traitement du personnel de la scolarité
 obligatoire et de l'enseignement secondaire
 du deuxième degré général et professionnel
 (LTSO)
-du 14.09.2011 (état 01.01.2018)
+du 14.09.2011 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution canto nale;
@@ -26,6 +26,7 @@ ordonne:
 
 1 Dispositions générales
 1.1 Personnel
+1.1.1 Dispositions générales *
 Art. 1
 
 Champ d'application
@@ -35,6 +36,11 @@ du personnel de la scolarité obligatoire et du personnel de l’enseignement
 secondaire du deuxième degré général et professionnel.
 1
 
+* Tableaux des modifications à la fin du document
+
+1
+
+405.3
 Art. 2
 
 Traitement annuel
@@ -44,11 +50,6 @@ titres et/ou diplômes requis par la législation spéciale, correspond au plan
 de classement des fonctions qui fait partie intégrante de la présente loi (annexe 1).
 1
 
-* Tableaux des modifications à la fin du document
-
-1
-
-405.3
 Le traitement du personnel défini au chapitre 3 de la loi sur le personnel
 de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel (ci-après: loi sur le personnel) et celui des enseignants qui ne remplissent pas les conditions prévues à l’alinéa précédent sont réglés dans l’ordonnance.
 2
@@ -93,8 +94,11 @@ Des parts d'expérience sont acquises lors de cette première année d'enseignem
 
 3
 
+2
+
 Les remplaçants ne sont pas concernés par cette mesure.
 
+405.3
 Art. 4
 
 Cumul de traitements
@@ -102,9 +106,6 @@ Cumul de traitements
 Le cumul de traitements est interdit. Demeure réservé le versement d’indemnités fixées ou autorisées par le Conseil d’Etat pour des activités supplémentaires.
 1
 
-2
-
-405.3
 Art. 5
 
 Plan de classement - Marché du travail
@@ -152,13 +153,13 @@ Treizième salaire
 En sus de son traitement annuel, l'enseignant a droit à un treizième salaire.
 1
 
+3
+
+405.3
 Ce dernier est égal au douzième du traitement annuel de base, augmenté
 des parts d'expérience. Il est versé au mois de décembre.
 2
 
-3
-
-405.3
 Art. 9
 
 Dispositions de la loi fixant le traitement des employés de l'Etat
@@ -198,41 +199,137 @@ L’Etat assure le personnel contre les risques d’accident au sens de la
 LAA.
 2
 
+1.1.2 Prévoyance professionnelle *
 Art. 12
 
 Prévoyance professionnelle
 
-Le personnel régi par la présente loi est assuré auprès de CPVAL. Les
-cas particuliers sont réservés.
+Le personnel régi par la présente loi est assuré contre les conséquences
+économiques de la vieillesse, de l’invalidité et du décès auprès de CPVAL. *
 1
 
-Art. 13
-
-Limite d'âge AVS
-
-L'âge limite jusqu'auquel l'enseignant au bénéfice d'un engagement peut
-rester en activité est l’âge légal AVS. D’un commun accord entre l’enseignant et l’autorité compétente, le contrat de travail peut être prolongé audelà de l’âge légal AVS.
-1
-
-La cessation effective des rapports de service intervient en principe à la
-fin du mois au cours duquel l’enseignant atteint l'âge limite.
+Demeurent réservées les dispositions légales spéciales, ainsi que les dispositions transitoires prévues dans la loi régissant la Caisse de prévoyance
+du Canton du Valais CPVAL. *
 2
 
 4
 
 405.3
-L'autorité compétente et l'enseignant atteint par la limite d'âge en cours
-d'année scolaire peuvent convenir de poursuivre les rapports de service
-jusqu'au terme de celle-ci.
+Art. 12a * Traitement déterminant
+Le traitement annuel déterminant des enseignants rémunérés au mois est
+représenté par le traitement de base et les parts d’expérience. Le 13 e salaire n’est pas assuré.
+1
+
+Le traitement annuel déterminant des enseignants non rémunérés au
+mois est représenté par le traitement brut servi. Le 13 e salaire et les gratifications éventuelles ne sont pas assurés.
+2
+
+Art. 12b * Traitement assuré
+Le traitement assuré est égal au traitement déterminant réduit d’un montant de coordination.
+1
+
+Le montant de coordination est égal à 15 pour cent du traitement déterminant.
+2
+
+Le traitement assuré sert de base à la détermination des cotisations et
+des prestations. Pour les enseignants non rémunérés au mois, les cotisations sont calculées sur la base du traitement brut servi diminué d’un montant de coordination de 15 pour cent. Pour ces derniers, le traitement assuré annuel correspond au cumul des traitements bruts servis au cours des
+12 derniers mois, diminué du facteur de coordination. Cette disposition est
+applicable par analogie aux éléments variables du traitement.
 3
 
-Dans les cas prévus à l'alinéa précédent, le traitement de l'enseignant est
-réduit du montant de la rente versée par la caisse de prévoyance dès le
-premier versement de celle-ci. La caisse de prévoyance informe le service
-compétent du Département et celui de l’Administration cantonale des finances de ce versement et de son montant. La rente AVS est acquise à
-l'intéressé.
+Le traitement assuré est adapté à chaque modification du traitement déterminant.
 4
 
+5
+
+Le Conseil d’Etat fixe les modalités d’application par voie d’ordonnance.
+
+Art. 12c * Age de référence de la retraite
+L'âge de référence pour la retraite de tous les enseignants correspond à
+l’âge de retraite légal AVS.
+1
+
+Art. 12d * Age de la retraite flexible
+L’Etat du Valais donne la possibilité au personnel enseignant d’avoir un
+âge flexible de retraite entre 58 et 70 ans.
+1
+
+Le Conseil d’Etat peut fixer par voie d’ordonnance les mesures d’accompagnement liées à l’introduction de l’âge de la retraite flexible.
+2
+
+5
+
+405.3
+Art. 12e * Début de l’affiliation possible à l’institution de prévoyance
+Le Conseil d’Etat détermine, par voie d’ordonnance, à partir de quand au
+plus tôt le personnel enseignant peut être assuré auprès de son institution
+de prévoyance professionnelle.
+1
+
+Art. 12f *
+
+Financement de la prévoyance
+
+Les cotisations patronales pour la prévoyance vieillesse, l’assurance
+risque et la couverture des frais administratifs de CPVAL représentent globalement au moins 13 pour cent et au plus 15,5 pour cent de la masse salariale assurable. Leur montant est déterminé en fonction de la part de 57
+pour cent du financement des cotisations à charge de l’Etat du Valais, de la
+structure des risques et de la structure des âges des enseignants, des
+perspectives de rendement à long terme, de la modification du taux d’intérêt technique et des taux de conversion ainsi que de la situation économique de l’Etat du Valais.
+1
+
+Les assurés de la CPO peuvent choisir au minimum entre 3 modèles
+d'épargne différents. Ils peuvent améliorer leurs bonifications de vieillesse
+grâce à des cotisations d'épargne plus élevées. Les cotisations d'épargne
+supplémentaires sont exclusivement à la charge de l'employé.
+2
+
+Art. 12g * Rentes pont AVS et leur financement
+Une rente pont AVS est prévue pour les cas où la retraite est prise avant
+l’âge de référence de la retraite.
+1
+
+La limite maximale globale de la rente pont AVS, déterminante pour la part
+de financement par l’employeur au sens de l’alinéa 3, correspond, pour une
+durée d’affiliation d’au moins 20 ans auprès de CPVAL, à trois rentes annuelles maximales AVS pour tous les enseignants.
+2
+
+Dans cette limite, le financement de la rente pont AVS est assumé de manière paritaire à raison de 50 pour cent par l’employeur et de 50 pour cent
+par l’enseignant.
+3
+
+Art. 13 *
+
+6
+
+…
+
+405.3
+Art. 13a * Réduction d'activité
+Par voie d'ordonnance, le Conseil d'Etat prévoit la possibilité et les conditions, notamment la durée maximale, pour l'enseignant de réduire, à sa demande, de 20 pour cent le nombre de périodes d’enseignement hebdomadaire, soit au maximum de 6 périodes d'enseignement par semaine, dès le
+début de l’âge flexible de retraite.
+1
+
+2
+
+Cette réduction entraîne une diminution correspondante du traitement.
+
+L'Etat prend à sa charge le versement des cotisations de prévoyance professionnelle de l’employé et de l'employeur afférentes à la part d'activité réduite et permettant de maintenir le traitement assuré à son niveau antérieur.
+3
+
+Art. 13b * Réduction d’activité sans réduction de salaire
+Le Conseil d’Etat peut fixer dans l’ordonnance les conditions, notamment
+la durée maximale, permettant aux enseignants de bénéficier d’une réduction d’activité sans préjudice pour leur traitement.
+1
+
+Art. 13c * Indemnité en capital
+Par voie d'ordonnance, le Conseil d'Etat peut prévoir le versement d'une
+indemnité en capital aux enseignants qui prennent une retraite anticipée.
+1
+
+Le montant de cette indemnité ne peut dépasser celui du traitement annuel assuré.
+2
+
+1.1.3 Commission de classification *
 Art. 14
 
 Commission de classification - Composition et mandat
@@ -250,12 +347,16 @@ a)
 b)
 c)
 d)
-e)
 
 deux membres du Département;
 un membre du Service du personnel et de l'organisation;
 deux membres de la Fédération des magistrats, enseignants et personnel de l'Etat du Valais;
 un membre de la commission des finances du Grand Conseil;
+7
+
+405.3
+e)
+
 un membre de la commission de gestion du Grand Conseil.
 
 Un représentant de l'Administration cantonale des finances fonctionne
@@ -285,9 +386,8 @@ une modification du plan de classement; celui-ci les examine et les soumet
 au Grand Conseil.
 7
 
-5
-
-405.3
+1.1.4 Versement du traitement en cas de maladie, accident, maternité,
+adoption, service obligatoire ou décès *
 Art. 15
 
 Versement du traitement en cas de maladie, accident, maternité, adoption, service obligatoire
@@ -316,46 +416,22 @@ mois qui suit le décès, sous déduction des prestations de la caisse de prévo
 Dans les autres cas, le traitement est versé jusqu’au terme du mois courant.
 2
 
-Art. 17
-
-Réduction d'activité
-
-Par voie d'ordonnance, le Conseil d'Etat prévoit la possibilité et les conditions pour l'enseignant de réduire, à sa demande, de 20 pour cent le
-nombre de périodes d’enseignement hebdomadaire, soit au maximum de
-six périodes d'enseignement par semaine dans les cinq ans précédant l'âge
-ordinaire de la retraite statutaire, soit jusqu’à 62 ans.
-1
-
-2
-
-Cette réduction entraîne une diminution correspondante du traitement.
-
-L'Etat prend à sa charge le versement des cotisations de prévoyance professionnelle de l’employé et de l'employeur afférentes à la part d'activité réduite, et permettant de maintenir le traitement assuré à son niveau antérieur.
-3
-
-Art. 18
-
-Réduction d'activités sans réduction de salaire
-
-Le Conseil d’Etat peut fixer dans l’ordonnance les conditions permettant
-aux enseignants de bénéficier d’une réduction d’activité sans préjudice pour
-leur traitement.
-1
-
-6
+8
 
 405.3
-Art. 19
+Art. 17 *
 
-Indemnité en capital
+…
 
-Par voie d'ordonnance, le Conseil d'Etat peut prévoir le versement d'une
-indemnité en capital aux enseignants qui prennent une retraite anticipée.
-1
+Art. 18 *
 
-Le montant de cette indemnité ne peut dépasser celui du traitement annuel assuré.
-2
+…
 
+Art. 19 *
+
+…
+
+1.1.5 Charges publiques et événements particuliers *
 Art. 20
 
 Charge publique
@@ -403,17 +479,17 @@ enseignement - éducation:
 temps de classe - enseignement face aux élèves et éducation,
 2.
 temps de préparation et d'évaluation,
-3.
-temps de clôture, respectivement de planification de l'année
-scolaire;
 
-7
+9
 
 405.3
+3.
 b)
 
 c)
 
+temps de clôture, respectivement de planification de l'année
+scolaire;
 collaborations et tâches diverses:
 1.
 temps de collaboration avec les différents partenaires,
@@ -459,7 +535,7 @@ a)
 
 b)
 
-8
+10
 
 remplissent le mandat complet dans les trois champs d'activité prévus
 par la loi sur le personnel, soit:
@@ -520,7 +596,7 @@ En principe, le temps d’enseignement face aux élèves correspond à 33
 périodes/semaine. *
 1
 
-9
+11
 
 405.3
 Les enseignants, dont l’horaire hebdomadaire des élèves est inférieur au
@@ -566,7 +642,7 @@ Pour les professeurs d'éducation physique, le temps d'enseignement face
 aux élèves est porté à 26 périodes/semaine. *
 2
 
-10
+12
 
 405.3
 Art. 33
@@ -621,7 +697,7 @@ Les dispositions de la présente loi s’appliquent également lorsque le
 maître professionnel a une activité partielle.
 1
 
-11
+13
 
 405.3
 Les maîtres professionnels concernés sont rémunérés proportionnellement à leur horaire hebdomadaire d’enseignement.
@@ -675,7 +751,7 @@ En principe, les absences pour cause de maladie ou d'accident doivent
 cours, indépendamment du taux d'activité.
 1
 
-12
+14
 
 405.3
 Exceptionnellement, un certificat médical peut être réclamé dès le premier
@@ -733,7 +809,7 @@ Les communes ou associations de communes doivent mettre à disposition les infra
 les conditions définies dans l’ordonnance y relative.
 1
 
-13
+15
 
 405.3
 4 Direction des écoles de l'enseignement secondaire du
@@ -784,7 +860,7 @@ L’échelle de traitement du personnel du secondaire I doit être analysée au
 plus tard à la fin de l’année scolaire 2013-2014.
 4
 
-14
+16
 
 405.3
 A1 Annexe 1 à l'article 2
@@ -861,7 +937,7 @@ Fr. 80'158
 
 Fr. 116'229
 
-15
+17
 
 405.3
 Niveau
@@ -955,7 +1031,7 @@ académique
 avec une
 branche enseignable
 
-16
+18
 
 405.3
 Niveau
@@ -1042,7 +1118,7 @@ Secondaire 1 Diplôme
 d’enseignement spécialisé reconnu
 CDIP
 
-17
+19
 
 405.3
 Niveau
@@ -1107,7 +1183,7 @@ Fr. 73'780
 
 Fr. 106'981
 
-18
+20
 
 405.3
 Niveau
@@ -1180,7 +1256,7 @@ Fr. 104'792
 
 Fr. 151'949
 
-19
+21
 
 405.3
 Niveau
@@ -1266,7 +1342,7 @@ Fr. 82'081
 
 Fr. 119'018
 
-20
+22
 
 Diplômes
 
@@ -1357,7 +1433,7 @@ Fr. 139'283
 
 5
 
-21
+23
 
 405.3
 Niveau
@@ -1442,7 +1518,7 @@ Fr. 104'792
 
 Fr. 151'949
 
-22
+24
 
 Classe sala- Salaires anriale
 nuels minimal y.c. 13e
@@ -1503,7 +1579,7 @@ Fr. 155'294
 
 référence année 2010
 
-23
+25
 
 405.3
 
@@ -1636,7 +1712,95 @@ Art. 48 al. 2
 
 abrogé
 
-24
+14.12.2018
+
+01.01.2020
+
+Titre 1.1.1
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Titre 1.1.2
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 12 al. 1
+
+modifié
+
+14.12.2018
+
+01.01.2020
+
+Art. 12 al. 2
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 12a
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 12b
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 12c
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 12d
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 12e
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 12f
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 12g
+
+introduit
+
+26
 
 BO/Abl. 15/2014
 BO/Abl. 15/2014
@@ -1665,6 +1829,142 @@ BO/Abl. 49/2016,
 34/2017
 BO/Abl. 49/2016,
 34/2017
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+
+405.3
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+14.12.2018
+
+Entrée en
+vigueur
+01.01.2020
+
+Art. 13
+
+abrogé
+
+14.12.2018
+
+01.01.2020
+
+Art. 13a
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 13b
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 13c
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Titre 1.1.3
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Titre 1.1.4
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 17
+
+abrogé
+
+14.12.2018
+
+01.01.2020
+
+Art. 18
+
+abrogé
+
+14.12.2018
+
+01.01.2020
+
+Art. 19
+
+abrogé
+
+14.12.2018
+
+01.01.2020
+
+Titre 1.1.5
+
+introduit
+
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+
+27
 
 405.3
 
@@ -1686,19 +1986,187 @@ Modification
 Source publication
 BO/Abl. 38/2011
 
-01.09.2015
-01.01.2018
+01.01.2020
 
 première
 version
 introduit
+
+Titre 1.1.1
+
+14.12.2018
+
+Art. 3a
+Art. 3a
+
+12.03.2014
+10.11.2016
+
+01.09.2015
+01.01.2018
+
+introduit
 introduit
 
-Art. 3a
-Art. 3a
+Titre 1.1.2
 
-12.03.2014
-10.11.2016
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 12 al. 1
+
+14.12.2018
+
+01.01.2020
+
+modifié
+
+Art. 12 al. 2
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 12a
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 12b
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 12c
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 12d
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 12e
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 12f
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 12g
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 13
+
+14.12.2018
+
+01.01.2020
+
+abrogé
+
+Art. 13a
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 13b
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 13c
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Titre 1.1.3
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Titre 1.1.4
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 17
+
+14.12.2018
+
+01.01.2020
+
+abrogé
+
+Art. 18
+
+14.12.2018
+
+01.01.2020
+
+abrogé
+
+Art. 19
+
+14.12.2018
+
+01.01.2020
+
+abrogé
+
+Titre 1.1.5
+
+14.12.2018
+
+01.01.2020
+
+introduit
 
 Art. 26
 Art. 26
@@ -1713,19 +2181,85 @@ titre modifié
 titre modifié
 
 Art. 26 al. 1
-Art. 26 al. 1
 
 12.03.2014
-10.11.2016
 
 01.09.2015
+
+modifié
+
+28
+
+RO/AGS 2019-105,
+2019-106
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 15/2014
+
+405.3
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+10.11.2016
+
+Entrée en
+vigueur
 01.01.2018
 
-modifié
-modifié
+Art. 26 al. 1
+Art. 27
+Art. 27
 
-Art. 27
-Art. 27
+modifié
 
 12.03.2014
 10.11.2016
@@ -1796,13 +2330,6 @@ Art. 48 al. 2
 abrogé
 abrogé
 
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 15/2014
 BO/Abl. 49/2016,
 34/2017
 BO/Abl. 15/2014
@@ -1824,4 +2351,4 @@ BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
 
-25
+29
