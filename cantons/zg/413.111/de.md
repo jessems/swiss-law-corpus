@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/105957/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/105959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ Kanton Zug
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz
 Berufsbildung
-Vom 5. Juni 2012 (Stand 1. Januar 2017)
+Vom 5. Juni 2012 (Stand 1. Januar 2020)
 
 Das Amt für Berufsbildung des Kantons Zug,
-gestützt auf § 2 Abs. 2 Bst. a–c des Einführungsgesetzes zu den Bundesge­
-setzen über die Berufsbildung und die Fachhochschulen vom 30. August
+gestützt auf § 2 Abs. 2 Bst. a–c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August
 20011),
 verfügt:
 § 1
@@ -29,19 +28,13 @@ Der Kanton beteiligt sich an den Gemeinkosten für die Schaffung von
 Ausbildungsplätzen der nicht kommerziell ausgerichteten, im Kanton Zug
 ansässigen Lehrbetriebsverbunde.
 2
-Bezugsberechtigt sind Verbunde mit mindestens fünf selbstständigen Fir­
-men, welche nicht der gleichen übergeordneten Unternehmung angehören.
+Bezugsberechtigt sind Verbunde mit mindestens fünf selbstständigen Firmen, welche nicht der gleichen übergeordneten Unternehmung angehören.
 3
-Der Beitrag des Kantons wird für jeden bezugsberechtigten Verbund jähr­
-lich neu festgelegt. Er richtet sich nach einem durch das Amt für Berufsbil­
-dung (nachstehend Amt genannt) festgelegten Pauschalbeitrag pro Lernende
-bzw. Lernenden oder nach einem vom Amt genehmigten Budget des Ver­
-bunds, das die aktuelle Situation auf dem Lehrstellenmarkt für die vom Ver­
-bund geführten Lehrberufe berücksichtigt.
+Der Beitrag des Kantons wird für jeden bezugsberechtigten Verbund jährlich neu festgelegt. Er richtet sich nach einem durch das Amt für Berufsbildung (nachstehend Amt genannt) festgelegten Pauschalbeitrag pro Lernende
+bzw. Lernenden oder nach einem vom Amt genehmigten Budget des Verbunds, das die aktuelle Situation auf dem Lehrstellenmarkt für die vom Verbund geführten Lehrberufe berücksichtigt.
 4
 Die Volkswirtschaftsdirektion erlässt jährlich eine Verfügung mit den zu
-erfüllenden Auflagen, welche durch die Verantwortlichen der Lehrbetriebs­
-verbunde gegengezeichnet wird.
+erfüllenden Auflagen, welche durch die Verantwortlichen der Lehrbetriebsverbunde gegengezeichnet wird.
 § 2
 Überbetriebliche Kurse (ÜK)
 1
@@ -59,35 +52,28 @@ GS 31, 531
 413.111
 2
 
-Der Kanton subventioniert die überbetrieblichen Kurse gemäss dem Re­
-glement zur Subventionierung von überbetrieblichen Kursen der Schweize­
-rischen Berufsbildungsämter­Konferenz. Dabei wird in der Regel die offizi­
-elle Pauschale pro ÜK­Tag und lernender Person ausbezahlt (Bundesanteil
+Der Kanton subventioniert die überbetrieblichen Kurse gemäss dem Reglement zur Subventionierung von überbetrieblichen Kursen der Schweizerischen Berufsbildungsämter-Konferenz. Dabei wird in der Regel die offizielle Pauschale pro ÜK-Tag und lernender Person ausbezahlt (Bundesanteil
 plus Kantonsteil 1).
 3
 …*
 4
-Der Kanton kann in folgenden Fällen der ÜK­Kommission oder dem
+Der Kanton kann in folgenden Fällen der ÜK-Kommission oder dem
 kantonalen oder regionalen Berufsverband einen zusätzlichen Kantonsteil 2
 ausrichten oder diese/n mittels eines Globalbetrags unterstützen:
-a) Aufbau einer neuen ÜK­Kommission;
+a) Aufbau einer neuen ÜK-Kommission;
 b) ausserordentliche Investitionen;
 c) kantonale Auflage zur Durchführung von ÜKs mit unterbesetzten
 Klassen.
 5
-Bei interkantonalen überbetrieblichen Kursen entspricht der Subventions­
-satz in der Regel der offiziellen ÜK­Pauschale gemäss SBBK.
+Bei interkantonalen überbetrieblichen Kursen entspricht der Subventionssatz in der Regel der offiziellen ÜK-Pauschale gemäss SBBK.
 6
-Der Kanton kann die Subventionierung vom Abschluss einer Leistungs­
-vereinbarung durch die ÜK­Kommission abhängig machen.
+Der Kanton kann die Subventionierung vom Abschluss einer Leistungsvereinbarung durch die ÜK-Kommission abhängig machen.
 7
-Die ÜK­Pauschalen werden bei folgenden Formen der beruflichen Grund­
-bildung ausgerichtet:
+Die ÜK-Pauschalen werden bei folgenden Formen der beruflichen Grundbildung ausgerichtet:
 a) betrieblich organisierte Grundbildung (Lehrbetrieb mit Lehrvertrag);
 b) schulisch organisierte Grundbildung (Schulen mit Praktikum).
 8
-Die ÜK­Pauschalen werden auch an ÜK­befreite Lehrbetriebe ausgerich­
-tet.
+Die ÜK-Pauschalen werden auch an ÜK-befreite Lehrbetriebe ausgerichtet.
 9
 Die Abrechnung erfolgt am Ende des Kalenderjahrs. Der Kanton kann per
 Ende des 1. Quartals eine Vorauszahlung von maximal 70 % des erwarteten
@@ -95,12 +81,18 @@ Kantonsbeitrags leisten.
 § 3
 Bildungsbewilligung
 1
-Die Bildungsbewilligung ist vor dem Abschluss von Lehrverträgen einzu­
-holen.
+Die Bildungsbewilligung ist vor dem Abschluss von Lehrverträgen einzuholen.
 2
 Bildungsbewilligungen werden unbefristet erteilt, erlöschen jedoch nach
 5 Jahren, wenn während dieser Zeitspanne keine Lernenden ausgebildet
 worden sind.
+3
+Eine Bildungsbewilligung wird in der Regel an Betriebe erteilt, die seit
+mindestens zwei Jahren bestehen. *
+
+2
+
+413.111
 § 4
 Verantwortliche Berufsbildnerinnen und Berufsbildner
 1
@@ -108,53 +100,33 @@ Die verantwortlichen Berufsbildnerinnen und Berufsbildner können vom
 Amt zu Informationsveranstaltungen und Weiterbildungsmassnahmen im
 Zusammenhang mit der betrieblichen Ausbildung verpflichtet werden.
 2
-
-413.111
+Die Funktion als verantwortliche Berufsbildnerin, verantwortlicher
+Berufsbildner kann bis zum Erreichen des 70. Altersjahres wahrgenommen
+werden. *
 § 5
 Lehrvertragsformulare
 1
-Es darf nur das national einheitliche Lehrvertragsformular verwendet wer­
-den.
+Es darf nur das national einheitliche Lehrvertragsformular verwendet werden.
 § 6
 Kurse für Berufsbildnerinnen und Berufsbildner
 1
-Das Amt führt obligatorische Kurse für Berufsbildnerinnen und Berufs­
-bildner durch. Zum Kurs werden in der Regel nur gelernte Fachleute mit
+Das Amt führt obligatorische Kurse für Berufsbildnerinnen und Berufsbildner durch. Zum Kurs werden in der Regel nur gelernte Fachleute mit
 mindestens zwei Jahren Berufspraxis zugelassen.
 2
-Gesuche um Befreiung von Kursen für Berufsbildnerinnen und Berufsbild­
-ner sind dem Amt mit der Meldung der/des Berufsbildungsverantwortlichen
-einzureichen. Dem Gesuch sind die Unterlagen zum Nachweis einer gleich­
-wertigen Ausbildung beizulegen.
+Gesuche um Befreiung von Kursen für Berufsbildnerinnen und Berufsbildner sind dem Amt mit der Meldung der/des Berufsbildungsverantwortlichen
+einzureichen. Dem Gesuch sind die Unterlagen zum Nachweis einer gleichwertigen Ausbildung beizulegen.
 § 7
 Aufnahmeverfahren an die Berufsmaturitätsschulen
 1
-Schülerinnen und Schüler aus dem Kanton Zug, die den Zuweisungsent­
-scheid zur Berufsmaturitätsschule gemäss § 27f des Reglements über die
-Promotion an den öffentlichen Schulen vom 5. Juni 19821) vorweisen, kön­
-nen prüfungsfrei in die lehrbegleitenden Berufsmaturitätsschulen eintreten.
-Dabei gilt bei der Erfahrungsnote für den Eintritt in die Berufsmaturitäts­
-schulen ein Orientierungswert von 5.0. *
-2
-Schülerinnen und Schüler, die aus einem anderen Schultyp der Sekundar­
-stufe 2 in eine Berufslehre übertreten, werden prüfungsfrei in die lehrbeglei­
-tende Berufsmaturitätsschule aufgenommen, sofern das Aufnahmeverfahren
-dieses Schultyps mindestens den Limiten bzw. den Anforderungen des Auf­
-nahmeverfahrens für die lehrbegleitenden Berufsmaturitätsschulen ent­
-spricht.
-3
-Schülerinnen und Schüler, welche die Bedingungen für den prüfungsfreien
-Eintritt an lehrbegleitende Berufsmaturitätsschulen nicht erfüllen, können
-eine Aufnahmeprüfung absolvieren. Die Aufnahmeprüfungen für die lehr­
-begleitenden Berufsmaturitätsschulen erfolgen – je nach Ausrichtung der
-Berufsmaturität – am Gewerblich­industriellen Bildungszentrum Zug
-(GIBZ) oder am Kaufmännischen Bildungszentrum Zug (KBZ). Die
-Berufsmaturitätsschulen führen die Aufnahmeprüfungen durch und ent­
-scheiden über die Aufnahme. *
-4
-Die Aufnahmeprüfungen erstrecken sich über den Schulstoff der ersten 5
-Semester der Sekundarschule in den Fächern Mathematik, Deutsch, Franzö­
-sisch und Englisch.
+Schülerinnen und Schüler der 3. Klasse der Sekundarschule der gemeindlichen und privaten Schulen aus dem Kanton Zug sowie aus dem Schulischen
+Brückenangebot des Kantons Zug, die den Zuweisungsentscheid zur
+Berufsmaturitätsschule gemäss § 27f des Reglements über die Promotion an
+den öffentlichen Schulen vom 5. Juni 19821) vorweisen, können prüfungsfrei in die lehrbegleitenden Berufsmaturitätsschulen (BM 1) eintreten. Dabei gilt bei der Erfahrungsnote für den Eintritt in die Berufsmaturitätsschulen ein Orientierungswert von 5.0. *
+1a
+Schülerinnen und Schüler aus dem Kanton Zug, die aus der 3. Klasse (Sekundarstufe I) des Gymnasiums in eine Berufslehre übertreten, können prüfungsfrei in die lehrbegleitenden Berufsmaturitätsschulen (BM 1) eintreten,
+wenn sie mindestens die provisorische Promotion in das 2. Semester der 3.
+Klasse erreichen. *
+
 1)
 
 BGS 412.113
@@ -162,42 +134,59 @@ BGS 412.113
 3
 
 413.111
-5
+2
 
-Schülerinnen und Schüler mit ausserkantonalem Wohnsitz, aber mit Lehr­
-ort im Kanton Zug, haben den Nachweis über das bestandene Aufnahme­
-verfahren des Wohnortkantons beizubringen.
+Schülerinnen und Schüler aus dem Kanton Zug, die aus einem Schultyp
+der Sekundarstufe II in eine Berufslehre übertreten, werden prüfungsfrei in
+die lehrbegleitenden Berufsmaturitätsschulen (BM 1) aufgenommen, sofern
+das Aufnahmeverfahren dieses Schultyps mindestens den Limiten bzw. den
+Anforderungen des Aufnahmeverfahrens für die lehrbegleitenden Berufsmaturitätsschulen entspricht. *
+3
+Schülerinnen und Schüler, welche die Bedingungen für den prüfungsfreien
+Eintritt an lehrbegleitende Berufsmaturitätsschulen nicht erfüllen, können
+eine Aufnahmeprüfung absolvieren. Die Aufnahmeprüfungen für die lehrbegleitenden Berufsmaturitätsschulen erfolgen – je nach Ausrichtung der
+Berufsmaturität – am Gewerblich-industriellen Bildungszentrum Zug
+(GIBZ) oder am Kaufmännischen Bildungszentrum Zug (KBZ). Die
+Berufsmaturitätsschulen führen die Aufnahmeprüfungen durch und entscheiden über die Aufnahme. *
+4
+Die Aufnahmeprüfungen erstrecken sich über den Schulstoff der ersten 5
+Semester der Sekundarschule in den Fächern Mathematik, Deutsch, Französisch und Englisch.
+5
+Schülerinnen und Schüler mit ausserkantonalem Wohnsitz, aber mit Lehrort im Kanton Zug, haben den Nachweis über das bestandene Aufnahmeverfahren des Wohnortkantons beizubringen.
 6
 Die Anmeldung an die lehrbegleitende Berufsmaturitätsschule erfolgt
-durch die Schülerin oder durch den Schüler an das Amt, das entsprechende
-Anmeldeformulare zur Verfügung stellt.
+durch die Schülerin oder durch den Schüler an das Amt, welches das entsprechende Anmeldeformular zur Verfügung stellt. *
 7
-Für gelernte Berufsleute, die im Besitz eines eidgenössischen Fähigkeits­
-zeugnisses sind, kommt das Aufnahmeverfahren gemäss Abs. 3 und 4 in er­
-wachsenengerechter Form sinngemäss zur Anwendung. *
+Für gelernte Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind, kommt das Aufnahmeverfahren an eine Berufsmaturitätsschule (BM 2) gemäss Abs. 3 und 4 in erwachsenengerechter Form sinngemäss zur Anwendung und ist in den Reglementen der Berufsmaturitätsschulen des Kantons Zug geregelt. *
 8
-Die Anmeldung für die Vollzeit­ oder berufsbegleitende Berufsmaturitäts­
-schule erfolgt direkt an die entsprechende Berufsmaturitätsschule.
+Die Anmeldung an eine Berufsmaturitätsschule (BM 2) für gelernte
+Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind,
+erfolgt direkt an die entsprechende Berufsmaturitätsschule. *
 9
-Mit Bezug auf den Eintritt in die Vollzeit­ oder berufsbegleitende Berufs­
-maturitätsschule entscheidet das Amt über die Gleichwertigkeit von Berufs­
-abschlüssen, die ausserhalb der SBFI­Normen erworben wurden. *
+Mit Bezug auf den Eintritt in eine Berufsmaturitätsschule für gelernte
+Berufsleute entscheidet das Amt über die Gleichwertigkeit von Berufsabschlüssen, die ausserhalb der SBFI-Normen erworben worden sind. *
 10
-In Grenz­ und Spezialfällen entscheidet das Amt über die Aufnahme.
+In Grenz- und Spezialfällen entscheidet das Amt über die Aufnahme.
+
+4
+
+413.111
 § 8
-Kostenübernahme bei der Nachholbildung und der Validierung
+
+Kostenübernahme beim Berufsabschluss für Erwachsene und
+bei der höheren Berufsbildung *
 1
 Der aktuelle Wohnsitzkanton übernimmt die Kosten einer Nachholbildung
 oder Validierung von Bildungsleistungen gemäss Art. 31 und Art. 32 der
 Berufsbildungsverordnung1).
-
-1)
-
+2
+Für die Kostenübernahme besteht keine Alterslimite. *
+3
+Im Bereich der höheren Berufsbildung werden nur Kosten übernommen,
+für welche bis Studienbeginn eine Kostengutsprache vorliegt. *
 4
-
-SR 412.101
-
-413.111
+Allfällige durch den Schulortkanton auferlegte zusätzliche Kosten werden
+von der lernenden Person übernommen. *
 § 9
 
 Kostenübernahme beim Schulbesuch von Repetentinnen und
@@ -207,26 +196,32 @@ Die Kosten für den Schulbesuch von Repetentinnen und Repetenten ohne
 Lehrvertrag, welche die ursprüngliche Lehrzeit im Kanton Zug absolviert
 haben, werden vom Kanton Zug übernommen. Die Materialkosten für das
 Qualifikationsverfahren gehen zu Lasten der Lernenden. *
-§ 10
-Aufhebung bisherigen Rechts
+§ 9a *
+
+Kosten bei Schulortwechsel aufgrund einer
+Disziplinarmassnahme
 1
-Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Aus­
-führungsbestimmungen 1 zum Einführungsgesetz Berufsbildung vom
-30. Mai 20081) aufgehoben.
-§ 11
-Inkrafttreten
-1
-Diese Ausführungsbestimmungen treten am 1. Juli 2012 in Kraft.
+Wird eine Lernende bzw. ein Lernender aufgrund einer disziplinarischen
+Massnahme von der Berufsfachschule gewiesen, kann das Amt die neuen
+oder zusätzlichen durch den Schulortswechsel entstehenden Schulkosten
+dem Lernenden weiter verrechnen.
+§ 10 *
+
+…
+
+§ 11 *
+
+…
 
 1)
 
-GS 29, 763
+SR 412.101
 
 5
 
 413.111
 
-Änderungstabelle ­ Nach Beschluss
+Änderungstabelle - Nach Beschluss
 Beschluss
 05.06.2012
 06.09.2013
@@ -236,6 +231,22 @@ Beschluss
 22.11.2016
 22.11.2016
 22.11.2016
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
 
 6
 
@@ -248,6 +259,22 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -258,6 +285,22 @@ Erlass
 § 7 Abs. 1
 § 7 Abs. 3
 § 9 Abs. 1
+§ 3 Abs. 3
+§ 4 Abs. 2
+§ 7 Abs. 1
+§ 7 Abs. 1a
+§ 7 Abs. 2
+§ 7 Abs. 6
+§ 7 Abs. 7
+§ 7 Abs. 8
+§ 7 Abs. 9
+§8
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 9a
+§ 10
+§ 11
 
 Änderung
 Erstfassung
@@ -268,6 +311,22 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 31, 531
@@ -278,58 +337,154 @@ GS 2015/022
 GS 2016/050
 GS 2016/050
 GS 2016/050
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
 
 413.111
 
-Änderungstabelle ­ Nach Artikel
+Änderungstabelle - Nach Artikel
 Element
 Erlass
 § 2 Abs. 3
+§ 3 Abs. 3
+§ 4 Abs. 2
 § 7 Abs. 1
 § 7 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 1a
+§ 7 Abs. 2
 § 7 Abs. 3
+§ 7 Abs. 6
 § 7 Abs. 7
+§ 7 Abs. 7
+§ 7 Abs. 8
 § 7 Abs. 9
+§ 7 Abs. 9
+§8
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 8 Abs. 4
 § 9 Abs. 1
+§ 9a
+§ 10
+§ 11
 
 Beschluss
 05.06.2012
 28.05.2015
+28.11.2019
+28.11.2019
 06.09.2013
 22.11.2016
+28.11.2019
+28.11.2019
+28.11.2019
 22.11.2016
+28.11.2019
 06.09.2013
+28.11.2019
+28.11.2019
 06.09.2013
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
+28.11.2019
 22.11.2016
+28.11.2019
+28.11.2019
+28.11.2019
 
 Inkrafttreten
 01.07.2012
 01.08.2016
+01.01.2020
+01.01.2020
 01.08.2013
 01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2017
+01.01.2020
 01.08.2013
+01.01.2020
+01.01.2020
 01.08.2013
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
 aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 31, 531
 GS 2015/022
+GS 2019/064
+GS 2019/064
 GS 2013/055
 GS 2016/050
+GS 2019/064
+GS 2019/064
+GS 2019/064
 GS 2016/050
+GS 2019/064
 GS 2013/055
+GS 2019/064
+GS 2019/064
 GS 2013/055
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
+GS 2019/064
 GS 2016/050
+GS 2019/064
+GS 2019/064
+GS 2019/064
 
 7
