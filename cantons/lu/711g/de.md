@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "711g"
 title: "Verordnung zum Schutz des Tuetensees und seiner Umgebung"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/711g/versions/2368/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/711g/versions/3532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11514"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Schutz des Tuetensees und seiner Umgebung
 
-vom 07.07.2009 (Stand 01.01.2014)
+vom 07.07.2009 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -58,7 +58,7 @@ beschliesst:
 
 <sup>1</sup> Die Wasserzone umfasst die Wasserfläche des Tuetensees.
 
-<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 30. Januar 1979[^3].
+<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 17. Juni 2019[^3]. \*
 
 <sup>3</sup> In der Wasserzone sind sämtliche Erholungs- und Sportaktivitäten verboten.
 
@@ -187,12 +187,14 @@ G 2009 235
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 07.07.2009 | 01.08.2009 | Erstfassung | G 2009 235 |
+| § 4 Abs. 2 | 15.10.2019 | 01.01.2020 | geändert | G 2019-044 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 07.07.2009 | 01.08.2009 | Erlass | Erstfassung | G 2009 235 |
+| 15.10.2019 | 01.01.2020 | § 4 Abs. 2 | geändert | G 2019-044 |
 
 [^1]: SRL Nr. 709a
 [^2]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 6, 7, 10 und 13 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
