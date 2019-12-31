@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.216"
 title: "Reglement betreffend die Personen in der beruflichen Grundbildung der Kantonsverwaltung"
 lang: "fr"
-version: "2016-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.216/versions/1625/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.216/versions/2824/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32188"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>sur les personnes en formation professionnelle initiale de l'Administration cantonale
 
-du 22.06.2016 (état 01.08.2016)
+du 22.06.2016 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -234,13 +234,13 @@ arrête:
 
 # 4 Conséquences des violations des devoirs de service
 
-###### Art. 28 Cas disciplinaires
+###### Art. 28 Principe de la responsabilité administrative \*
 
 <sup>1</sup> En cas de violation intentionnelle ou par négligence des devoirs de service, la personne en FPI engage sa responsabilité.
 
-###### Art. 29 Mesures disciplinaires
+###### Art. 29 Mesures administratives \*
 
-<sup>1</sup> Pour les mesures disciplinaires, les dispositions en la matière fixées dans la loi et l'ordonnance sur le personnel de l'Etat du Valais sont applicables.
+<sup>1</sup> Pour les mesures administratives, les dispositions en la matière fixées dans la loi et l'ordonnance sur le personnel de l'Etat du Valais sont applicables. \*
 
 <sup>2</sup> Les procédures pénales et civiles demeurent réservées.
 
@@ -259,9 +259,15 @@ RCV BO/Abl. 27/2016
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 22.06.2016 | 01.08.2016 | Acte législatif | première version | BO/Abl. 27/2016 |
+| 18.12.2019 | 01.01.2020 | Art. 28 | titre modifié | RO/AGS 2020-011 |
+| 18.12.2019 | 01.01.2020 | Art. 29 | titre modifié | RO/AGS 2020-011 |
+| 18.12.2019 | 01.01.2020 | Art. 29 al. 1 | modifié | RO/AGS 2020-011 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 22.06.2016 | 01.08.2016 | première version | BO/Abl. 27/2016 |
+| Art. 28 | 18.12.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-011 |
+| Art. 29 | 18.12.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-011 |
+| Art. 29 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
