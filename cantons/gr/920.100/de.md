@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.100"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/40105/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/40106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7781"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.100
 
 Kantonales Waldgesetz (KWaG)
-Vom 11. Juni 2012 (Stand 1. Januar 2013)
+Vom 11. Juni 2012 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 50 des Bundesgesetzes über den Wald 2) und Art. 31 Abs. 1 der
@@ -654,8 +654,9 @@ Recht unter Strafe gestellt sind.
 Art. 61
 Strafbehörden
 1
-Übertretungen gemäss Artikel 34 werden von den Gemeinden beurteilt, sofern das
-Ordnungsbussenverfahren nach Bundesrecht Anwendung findet.
+Die Gemeinden sind zuständig für die Erhebung von Ordnungsbussen gemäss bundesrechtlicher Ordnungsbussengesetzgebung1). *
+1bis
+Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes 2). *
 2
 Die Verfolgung und Beurteilung der übrigen forstrechtlichen Verstösse obliegt den
 ordentlichen Strafbehörden.
@@ -676,16 +677,19 @@ Art. 64
 1
 Erfolgte der Erlass oder die Revision von Nutzungsplänen noch ohne Abgrenzung
 von Wald und Bauzonen gemäss Artikel 11, gilt weiterhin der dynamische Waldbegriff. In diesem Fall findet die Waldfeststellung vor der Realisierung konkreter Bauvorhaben statt.
-Art. 65
 1)
+2)
 
 14
 
-Änderung bisherigen Rechts1)
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
+SR 741.03; 741.031
+SR 741.03
 
 920.100
+Art. 65
+
+Änderung bisherigen Rechts1)
+
 Art. 66
 Inkrafttreten
 1
@@ -693,9 +697,11 @@ Dieses Gesetz untersteht dem fakultativen Referendum 2).
 2
 Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 3).
 
+1)
 2)
 3)
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Referendumsfrist ist am 19. September 2012 unbenutzt abgelaufen.
 Mit RB vom 6. November 2012 auf den 1. Januar 2013 in Kraft gesetzt.
 
@@ -706,37 +712,55 @@ Mit RB vom 6. November 2012 auf den 1. Januar 2013 in Kraft gesetzt.
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.06.2012
+31.08.2018
+31.08.2018
 
 16
 
 Inkrafttreten
 01.01.2013
+01.01.2020
+01.01.2020
 
 Element
 Erlass
+Art. 61 Abs. 1
+Art. 61 Abs. 1bis
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2019-029
+2019-029
 
 920.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 61 Abs. 1
+Art. 61 Abs. 1bis
 
 Beschluss
 11.06.2012
+31.08.2018
+31.08.2018
 
 Inkrafttreten
 01.01.2013
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2019-029
+2019-029
 
 17
