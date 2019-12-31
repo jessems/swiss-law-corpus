@@ -4,8 +4,8 @@ sr: "0.916.443.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/273"
 title: "Abkommen vom 11. November 2010 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen über veterinärhygienische Massnahmen im Handel mit lebenden Tieren, deren Sperma, Eizellen und Embryonen sowie mit tierischen Erzeugnissen (mit Anhängen)"
 lang: "de"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/273/20120501/de/xml/fedlex-data-admin-ch-eli-cc-2012-273-20120501-de-xml-1.xml"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/273/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2012-273-20200101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. März 2011[^1]
 
 In Kraft getreten durch Notenaustausch am 1. Mai 2012
 
-(Stand am 1. Mai 2012)
+(Stand am 1. Januar 2020)
 
 *Präambel*
 
@@ -85,7 +85,7 @@ Dieses Abkommen beschränkt in keiner Weise die Rechte und Pflichten der Parteie
 
 In diesem Abkommen gelten folgende Definitionen:
 
-- (a) *lebende Tiere, deren Sperma, Eizellen und Embryonen sowie tierische**E**r**zeugnisse**:* lebende Tiere, deren Sperma, Eizellen und Embryonen sowie tierische Erzeugnisse im Geltungsbereich der internationalen Abkommen nach Anhang 1;
+- (a) *lebende Tiere, deren Sperma, Eizellen und Embryonen sowie tierische E**r**zeugnisse:* lebende Tiere, deren Sperma, Eizellen und Embryonen sowie tierische Erzeugnisse im Geltungsbereich der internationalen Abkommen nach Anhang 1;
 - (b) *veterinärhygienische Massnahmen:* gesundheitspolizeiliche Massnahmen im Sinn von Anhang A Absatz 1 des SPS-Übereinkommens, die unter den Geltungsbereich dieses Abkommens fallen;
 - (c) *angemessenes Gesundheitsschutzniveau:* gesundheitspolizeiliches Schutzniveau im Sinn von Anhang A Absatz 5 des SPS-Übereinkommens;
 - (d) *Region:* «Zonen» und «Regionen» oder «Kompartimente» nach der Begriffsbestimmung des Animal Health Code des Internationalen Tierseuchenamtes (OIE);
@@ -229,7 +229,7 @@ Ist die Gesundheit von Mensch und Tier ernsthaft bedroht, so sind die Parteien b
 Der räumliche Geltungsbereich dieses Abkommens ist:
 
 - (a) Norwegen: Staatsgebiet von Norwegen ausser dem Territorium von Spitzbergen und der Insel Jan Mayen;
-- (b) Schweiz: Staatsgebiet der Schweiz einschliesslich der Zollanschlussgebiete Büsingen und Campione.
+- (b) Schweiz: Staatsgebiet der Schweiz einschliesslich der Zollanschlussgebiete Büsingen und Campione[^6].
 
 <sup>2.</sup> Dieses Abkommen findet auch für das Fürstentum Liechtenstein Anwendung. Es findet keine Anwendung mehr, wenn das Abkommen Schweiz–EG oder der Zollvertrag nicht mehr in Kraft sind.
 
@@ -267,9 +267,9 @@ Anhang 1
 
 ## Schweiz
 
-Anhang 11 des Abkommens vom 21. Juni 1999[^6] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen,
+Anhang 11 des Abkommens vom 21. Juni 1999[^7] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen,
 
-zuletzt geändert durch Beschluss Nr. 1/2008 des mit dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Handel mit landwirtschaftlichen Erzeugnissen eingesetzten gemischten Veterinärausschusses vom 23. Dezember 2008[^7] zur Änderung der Anlagen 2, 3, 4, 5, 6 und 10 des Anhangs 11 des Abkommens.
+zuletzt geändert durch Beschluss Nr. 1/2008 des mit dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Handel mit landwirtschaftlichen Erzeugnissen eingesetzten gemischten Veterinärausschusses vom 23. Dezember 2008[^8] zur Änderung der Anlagen 2, 3, 4, 5, 6 und 10 des Anhangs 11 des Abkommens.
 
 ## Norwegen
 
@@ -283,7 +283,7 @@ Anhang 2
 
 ## Schweiz
 
-Das Bundesamt für Veterinärwesen[^8] und das Bundesamt für Gesundheit[^9] sind zuständig für Kontrollen in den Bereichen Gesundheitsschutz und Veterinärwesen. Sie teilen diese Zuständigkeit wie folgt:
+Das Bundesamt für Veterinärwesen[^9] und das Bundesamt für Gesundheit[^10] sind zuständig für Kontrollen in den Bereichen Gesundheitsschutz und Veterinärwesen. Sie teilen diese Zuständigkeit wie folgt:
 
 - – Bei der Unterstützung, Koordination und Überwachung des Vollzugs der tiergesundheitlichen Normen und Anforderungen ist das Bundesamt für Veterinärwesen zuständig. Gesundheitsbescheinigungen werden durch die kantonalen Behörden im Auftrag des Bundesamtes für Veterinärwesen ausgestellt.
 - – Bei der Unterstützung, Koordination und Überwachung des Vollzugs der Gesundheitsnormen und -anforderungen ist das Bundesamt für Gesundheit zuständig. Gesundheitsbescheinigungen werden durch die kantonalen Behörden im Auftrag des Bundesamtes für Gesundheit ausgestellt.
@@ -305,7 +305,8 @@ Verbindungsstellen:
 [^3]: SR 0.631.112.514
 [^4]: SR 0.916.026.812
 [^5]: SR 0.632.20
-[^6]: SR 0.916.026.81
-[^7]: AS 2009 4875
-[^8]: Heute: Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) (siehe AS 2013 3041).
+[^6]: In einer Note vom 13. Juli 2021 teilte die Schweiz der Regierung des Königreichs Norwegen mit, dass die Gemeinde Campione d’Italia ab dem 1. Januar 2020 nicht mehr zum schweizerischen Zollgebiet gehört, auch wenn sie weiterhin eine italienische Enklave in der Schweiz ist, und dass dieses Abkommen daher ab dem 1. Januar 2020 nicht mehr für Campione d’Italia gilt. An diesem Tag trat ein bilaterales italienisch-schweizerisches Abkommen (SR 0.631.252.945.45) in Kraft, das die Integration dieser italienischen Enklave in das Zollgebiet der Europäischen Union anerkennt (AS 2021 463).
+[^7]: SR 0.916.026.81
+[^8]: AS 2009 4875
 [^9]: Heute: Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) (siehe AS 2013 3041).
+[^10]: Heute: Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) (siehe AS 2013 3041).
