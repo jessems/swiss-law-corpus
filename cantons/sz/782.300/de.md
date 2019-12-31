@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.300"
 title: "Gesetz über die Motorfahrzeugabgaben"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/86118/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17517"
 format: "pdf-layout"
 ---
@@ -51,9 +51,9 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 # II. Steuersubjekt
 
-###### § 5 Steuerpflicht
+###### § 5[^3] Steuerpflicht
 
-Steuerpflichtig ist der Motorfahrzeughalter bzw. die Motorfahrzeughalterin.
+Steuerpflichtig ist der Motorfahrzeughalter.
 
 ###### § 6 Steuererlass
 
@@ -62,11 +62,11 @@ Das zuständige Departement kann die Steuern ganz oder teilweise erlassen für M
 - a) für den fahrplanmässigen öffentlichen Linienverkehr eingesetzt werden;
 - b) ausschliesslich oder vorwiegend für den Transport von Behinderten verwendet werden.
 
-###### § 7 Steuerperiode
+###### § 7[^4] Steuerperiode
 
 <sup>1</sup> Die Motorfahrzeugsteuer wird für das laufende Kalenderjahr zum Voraus erhoben. Auf Verlangen der steuerpflichtigen Person kann sie unter Erhebung eines Zuschlages in zwei Raten entrichtet werden. Der Regierungsrat legt die Höhe des Zuschlages fest.
 
-<sup>2</sup> Die Steuerpflicht beginnt an dem Tag, an dem der Motorfahrzeughalter bzw. die Motorfahrzeughalterin gemäss Strassenverkehrsgesetzgebung zur Einholung des Kontrollschildes verpflichtet ist.
+<sup>2</sup> Die Steuerpflicht beginnt an dem Tag, an dem der Motorfahrzeughalter gemäss Strassenverkehrsgesetzgebung zur Einholung des Kontrollschildes verpflichtet ist.
 
 <sup>3</sup> Die Steuerpflicht endet am Tage der Hinterlegung des Kontrollschildes.
 
@@ -82,34 +82,39 @@ Das zuständige Departement kann die Steuern ganz oder teilweise erlassen für M
 
 <sup>3</sup> Für die übrigen Fahrzeugarten ist das Gesamtgewicht gemäss Fahrzeugausweis für die Besteuerung massgebend.
 
-###### § 9 Besteuerung nach Leistung über Gesamtgewicht
+###### § 9[^5] Besteuerung nach Leistung über Gesamtgewicht
 
 <sup>1</sup> Die jährlichen Steuern für Motorfahrzeuge, die nach Leistung (kW) über Gesamtgewicht (kg) besteuert werden, werden nach folgender Formel berechnet:
 
-| Leistung 0.9 |  |
+|  | Leistung 0.9 |
 |---|---|
-| a) Steuerbetrag = | ⋅ Steuerindex 0.05 |
-| Gesamtgewicht |  |
+| a) Steuerbetrag = | × Steuerindex Gesamtgewicht 0.05 |
 
-- b) Der Steuerindex beträgt 9.50 Punkte und ist durch den Kantonsrat nach § 15 anzupassen.
+- b) Der Steuerindex beträgt 7.125 Punkte und ist durch den Kantonsrat nach § 15 anzupassen.
 
 <sup>2</sup> Die jährliche Mindeststeuer beträgt Fr. 160.--.
 
-###### § 10 Besteuerung nach Leistung
+###### § 9a[^6] Besteuerung nach Leistung oder nach Gesamtgewicht
 
-Die jährlichen Steuern für Motorfahrzeuge, die nach Leistung (kW) besteuert werden, betragen:
+Die jährlichen Steuern für Motorfahrzeuge, die nach Leistung (kW) oder nach Gesamtgewicht (kg) besteuert werden, sind nachfolgender Formel zu berechnen:
 
-- a) für Motorräder, Klein- und dreirädrige Motorfahrzeuge:
+- a) Steuerbetrag = (Grundsteuer + Zuschläge) · Steuerindex
+- b) Der Steuerindex beträgt 0.75 Punkte und ist durch den Kantonsrat nach § 15 anzupassen.
 
-| - Grundsteuer bis 11 kW | Fr. 83.-- |
+###### § 10[^7] Grundsteuer und Zuschläge nach Leistung
+
+Die Grundsteuer und die Zuschläge für Motorräder, Klein- und dreirädrige Motorfahrzeuge, die nach Leistung besteuert werden, betragen:
+
+| a) Grundsteuer bis 11 kW | Fr. 83.-- |
 |---|---|
-| - Zuschlag je volles oder angebrochenes kW | Fr. 2.-- |
-| - Zuschlag für Seitenwagen | Fr. 40.-- |
-| b) für Kleinmotorräder und für Leichtmotorfahrzeuge | Fr. 33.-- |
+| b) Zuschlag je volles oder angebrochenes kW | Fr. 2.-- |
+| c) Zuschlag für Seitenwagen | Fr. 40.-- |
 
-###### § 11 Besteuerung nach Gesamtgewicht
+<sup>2</sup> Für Kleinmotorräder und für Leichtmotorfahrzeuge wird nur eine Grundsteuer von Fr. 33.-- erhoben.
 
-Die jährlichen Steuern für Motorfahrzeuge, die nach Gesamtgewicht besteuert werden, betragen:
+###### § 11[^8] Grundsteuer und Zuschläge nach Gesamtgewicht
+
+<sup>1</sup> Die Grundsteuer und die Zuschläge für Motorfahrzeuge, die nach Gesamtgewicht besteuert werden, betragen:
 
 | a) Grundsteuer bis 1 000 kg Gesamtgewicht | Fr. 160.-- |
 |---|---|
@@ -117,21 +122,23 @@ Die jährlichen Steuern für Motorfahrzeuge, die nach Gesamtgewicht besteuert we
 | c) Zuschlag je weitere 500 kg Gesamtgewicht |  |
 | – bis 8 000 kg Gesamtgewicht | Fr. 45.-- |
 | – bis 18 000 kg Gesamtgewicht | Fr. 50.-- |
-| – über 18 000 kg Gesamtgewicht | Fr. 40.-- |
+| – über 18 000 kg Gesamtgewicht | Fr. 30.-- |
 
-###### § 12 Besteuerung der Sonderkategorien
+<sup>2</sup> Die Grundsteuer und die Zuschläge gemäss Abs. 1 werden für die folgenden Sonderkategorien reduziert, wobei die Mindeststeuer Fr. 30.-- beträgt:
 
-<sup>1</sup> Die in § 11 erwähnten Steueransätze werden reduziert auf:
+| a) gewerbliche Traktoren | auf 60% |
+|---|---|
 
-- a) 60 % für Sattelschlepper und gewerbliche Traktoren;
-- b) 40 % für Sachen- und Personentransport-, Wohn- und Sportgeräte-, Motorrad- und Kleinmotorradanhänger sowie Anhänger, deren Aufbau als Nutzraum dient;
-- c) 25 % für gewerbliche Motoreinachser und Motorkarren sowie für Arbeitsmaschinen;
-- d) 20 % für landwirtschaftliche Traktoren;
-- e) 10 % für die übrigen landwirtschaftlichen Motorfahrzeuge, Arbeitskarren und Arbeitsanhänger.
+| b) Sachen- und Personentransport-, Wohn- und Sportgeräte-, Motorrad- und Kleinmotorradanhänger sowie Anhänger, deren Aufbau als Nutzraum dient | auf 45% |
+|---|---|
+| c) Sattelanhänger | auf 40% |
+| d) gewerbliche Motoreinachser und Motorkarren sowie Arbeitsmaschinen | auf 25% |
+| e) landwirtschaftliche Traktoren | auf 20% |
 
-<sup>2</sup> Die Mindeststeuer für Motorfahrzeuge mit reduziertem Ansatz beträgt Fr. 30.--.
+| f) übrige landwirtschaftliche Motorfahrzeuge, Arbeitskarren und Arbeitsanhänger | auf 10% |
+|---|---|
 
-<sup>3</sup> Sattelanhänger sind den Normalanhängern gleichgestellt.
+###### § 12[^9]
 
 ###### § 13 Kollektivschilder
 
@@ -156,11 +163,19 @@ Die jährlichen Steuern für Kollektivschilder betragen für:
 | b) gewerbliche und landwirtschaftliche Motorfahrzeuge, Arbeitsmotorfahrzeuge und Anhänger | Fr. 26.-- |
 | c) Motorräder und Kleinmotorräder sowie für Leicht-, Klein- und dreirädrige Motorfahrzeuge | Fr. 20.-- |
 
-###### § 15 Steueranpassung
+###### § 15[^10] Steueranpassung
 
 <sup>1</sup> Der Kantonsrat ist ermächtigt, die Steuern dieses Gesetzes dem Landesindex der Konsumentenpreise anzupassen, sofern sich dieser Index um mindestens fünf Prozent verändert.
 
-<sup>2</sup> Die Steueransätze entsprechen dem Stand des Landesindexes der Konsumentenpreise von 104.2 Punkten vom 31. Dezember 2010 (Basisindex Dezember 2005 = 100 Punkte).
+<sup>2</sup> Die Steueransätze entsprechen dem Stand des Landesindexes der Konsumentenpreise von 102.1 Punkten vom Mai 2018 (Basisindex ist Dezember 2015 = 100 Punkte).
+
+###### § 15a[^11] Verjährung
+
+<sup>1</sup> Das Recht, eine Steuer zu veranlagen, verjährt fünf Jahre nach Ablauf der Steuerperiode.
+
+<sup>2</sup> Steuerforderungen verjähren fünf Jahre nachdem die Veranlagung rechtskräftig geworden ist.
+
+<sup>3</sup> Für den Beginn, den Stillstand und die Unterbrechung der Verjährung sind die Bestimmungen des Steuergesetzes vom 9. Februar 2000[^12] sinngemäss anwendbar.
 
 # IV. Gebühren
 
@@ -192,20 +207,30 @@ Gegen Verfügungen nach diesem Gesetz kann gemäss den Bestimmungen der Verwaltu
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) Gesetz über die Ermächtigung zur Festsetzung der Motorfahrzeugabgaben vom 28. Oktober 1958[^3];
-- b) Verordnung über die Motorfahrzeugabgaben vom 30. November 1972[^4].
+- a) Gesetz über die Ermächtigung zur Festsetzung der Motorfahrzeugabgaben vom 28. Oktober 1958[^13];
+- b) Verordnung über die Motorfahrzeugabgaben vom 30. November 1972[^14].
 
-###### § 21[^5] Referendum, Publikation, Inkrafttreten
+###### § 21[^15] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^6] und wird mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^16] und wird mit dem Vollzug beauftragt.
 
-[^1]: GS 23-13 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 23-13 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 17. April 2019 (GS 25-50).
 [^2]: Angenommen in der Volksabstimmung vom 27. November 2011 mit 25 700 Ja gegen 17 009 Nein (Abl 2011 2503).
-[^3]: GS 14-165; SRSZ 172.100.
-[^4]: GS 18-227; SRSZ 782.310.
-[^5]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^6]: 1. Januar 2012 (Abl 2011 2738); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^3]: Fassung vom 17. April 2019.
+[^4]: Abs. 2 in der Fassung vom 17. April 2019.
+[^5]: Abs. 1 Bst. b in der Fassung vom 17. April 2019.
+[^6]: Neu eingefügt am 17. April 2019.
+[^7]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 17. April 2019.
+[^8]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 17. April 2019.
+[^9]: Aufgehoben am 17. April 2019.
+[^10]: Abs. 2 in der Fassung vom 17. April 2019.
+[^11]: Neu eingefügt am 17. April 2019.
+[^12]: SRSZ 172.200.
+[^13]: GS 14-165; SRSZ 172.100.
+[^14]: GS 18-227; SRSZ 782.310.
+[^15]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^16]: 1. Januar 2012 (Abl 2011 2738); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 17. April 2019 am 1. Januar 2020 (Abl 2019 2020) in Kraft getreten.
