@@ -1,213 +1,168 @@
 ---
 jurisdiction: "GR"
 number: "170.500"
-title: "Verordnung über den Einsatz der Informatik in der Verwaltung Graubünden"
+title: "Verordnung über die Informations- und Kommunikationstechnik in der kantonalen Verwaltung"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/49777/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/242127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9403"
 format: "pdf"
 ---
 
 170.500
 
-Verordnung über den Einsatz der Informatik in der
-Verwaltung Graubünden (Informatik-Verordnung, InfV)
-Vom 3. Mai 2011 (Stand 1. Juni 2011)
+Verordnung über die Informations- und
+Kommunikationstechnik in der kantonalen Verwaltung
+(IKTV)
+Vom 19. November 2019 (Stand 1. Januar 2020)
 
-Gestützt auf Art. 43 der Kantonsverfassung1) und Art. 1 und 2 des Regierungs- und
-Verwaltungsorganisationsgesetzes2)
-von der Regierung erlassen am 3. Mai 2011
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
+von der Regierung erlassen am 19. November 2019
 
 1. Allgemeine Bestimmungen
 Art. 1
 Gegenstand
 1
-Diese Verordnung regelt die Grundsätze der Organisation, der Führung, der Koordination und der Sicherheit sowie die Aufgaben und Zuständigkeiten bei der Planung
-und beim Einsatz der Informatik in der kantonalen Verwaltung.
-2
-Zur Informatik im Sinne dieser Verordnung zählen alle Informationstechnologien,
-insbesondere auch die Telekommunikation.
+Diese Verordnung regelt den Einsatz und die Beschaffung der Informations- und
+Kommunikationstechnik (IKT).
 Art. 2
 Geltungsbereich
 1
-Diese Verordnung gilt für alle Departemente, Dienststellen und Betriebe der kanto nalen Verwaltung.
+Diese Verordnung gilt für alle Departemente und Dienststellen der kantonalen Verwaltung.
 2
-Die Verordnung findet keine Anwendung für die kantonalen Gerichte und die
-selbständigen öffentlich-rechtlichen Anstalten des Kantons sowie in Bezug auf
-spezielle Informatiksysteme und technische Steuer- und Leitsysteme, insbesondere
-im Bereich des kantonalen Strassenwesens.
+Die Verordnung findet keine Anwendung für die Funkkommunikation und Anwendungen/Systeme in separaten Netzwerken der Cybercrime Dienste der Kantonspolizei sowie die spezifischen Systeme des Tiefbauamts für die Betriebs- und Sicherheitsausrüstungen (BSA) des kantonalen und nationalen Strassenwesens.
 3
-Ebenfalls ausgenommen sind Informatikmittel für den Unterricht an kantonalen
-Schulen. Die Regierung kann diesbezüglich Auflagen beschliessen.
-
+Die kantonalen Gerichte, die selbstständigen öffentlich-rechtlichen Anstalten des
+Kantons sowie andere Organisationen, welche die Informatik der kantonalen Verwaltung mitbenützen, werden durch eine Vereinbarung verpflichtet, die relevanten
+Vorgaben einzuhalten.
+4
+Weitere Ausnahmen vom Geltungsbereich beschliesst die Regierung.
+Art. 3
+Zweck der Informatik
+1
+Die Informatik der kantonalen Verwaltung ermöglicht eine kundenorientierte, effiziente, wirksame, wirtschaftliche, zeitgemässe und sichere Verwaltungstätigkeit.
 1)
-2)
 
 BR 110.100
-BR 170.300
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 170.500
-Art. 3
-Zweck der Informatik
-1
-Die Informatik ermöglicht eine kundenorientierte, rationelle, kostengünstige, zeitgemässe und sichere Verwaltungstätigkeit.
 2
-Es wird die Standardisierung und Zentralisierung der Informatik angestrebt, um
-eine wirtschaftliche und zeitgerechte Umsetzung übergreifender Vorhaben in den
-Bereichen Informatik und E-Government zu ermöglichen.
+
+Innerhalb der Verwaltung sowie im Verkehr mit Bevölkerung, Wirtschaft und weiteren Behörden wird die papierarme und digitale Abwicklung von Geschäften durch
+medienbruchfreie Prozesse ermöglicht und ausgebaut.
 Art. 4
-Strategie und Richtlinien
+Strategien und Weisungen
 1
-Die Regierung beschliesst die Informatik-Strategie sowie Informatik-Richtlinien
-mit strategischer Bedeutung.
+Die Regierung beschliesst die IKT-Strategie, die E-Governmentstrategie sowie Informatikvorgaben mit strategischer beziehungsweise grundsätzlicher Bedeutung.
 2
-Die übrigen Richtlinien werden vom Amt für Informatik erlassen.
-
-2. Organisation
-Art. 5
-
-Informatik-Kommission
-1. Zuständigkeit
-1
-Die Informatik-Kommission behandelt alle Informatik-Geschäfte, welche von strategischer oder dienststellenübergreifender Bedeutung sind und die Gesamtinteressen
-des Kantons betreffen. Sie koordiniert den kantonalen Informatik-Ressourceneinsatz, beurteilt Projektanträge und gibt Realisierungsempfehlungen ab.
-2
-Die Informatik-Kommission verfolgt die Entwicklung im Bereich der Informatik.
-Sie stellt frühzeitig Anträge an das Departement für Finanzen und Gemeinden.
-Art. 6
-2. Zusammensetzung
-1
-Die Informatik-Kommission steht unter dem Vorsitz der Departementssekretärin
-oder des Departementssekretärs des Departements für Finanzen und Gemeinden. Als
-weitere Mitglieder nehmen je eine Vertreterin oder ein Vertreter der übrigen Depar temente und der Standeskanzlei sowie die Leiterin oder der Leiter des Amts für Informatik Einsitz.
-2
-Die Departemente und die Standeskanzlei bestimmen ihr Mitglied selbst.
+Operative Informatikweisungen mit dienststellenübergreifender Bedeutung werden
+unter Einbezug der betroffenen Stellen vom Amt für Informatik erlassen.
 3
-Ohne Stimmrecht nehmen je eine Vertreterin oder ein Vertreter der Finanzkontrolle
-und der kantonalen Gerichte sowie die Leiterin oder der Leiter Informatik-Steuerung
-an den Sitzungen teil. Die Informatik-Kommission kann weitere Personen mit beratender Funktion beiziehen.
-Art. 7
-Informatik-Steuerungsstelle
-1
-Die Informatik-Steuerungsstelle ist eine Abteilung des Amts für Informatik. Sie
-a)
-bereitet die Geschäfte der Informatik-Kommission vor, übernimmt deren Sekretariat und führt zugewiesene Aufträge und Projekte durch;
+Dienststellenspezifische IKT-Strategien sind der kantonalen IKT-Strategie untergeordnet und können von der Informatikkommission mit Auflagen belegt werden.
 
+2. Organisation der Informatik
+Art. 5
+Informatikkommission
+1
+Die Informatikkommission ist ein Koordinations- und Entscheidungsgremium. Sie
+behandelt alle Informatikgeschäfte, welche von strategischer oder dienststellenübergreifender Bedeutung sind.
+2
+Die Informatikkommission steht unter dem Vorsitz der Vertreterin oder des Vertreters des Departements für Finanzen und Gemeinden. Als weitere Mitglieder nehmen
+je eine Vertreterin oder ein Vertreter der übrigen Departemente und der Standeskanzlei sowie die Leiterin oder der Leiter des Amts für Informatik Einsitz.
+3
+Die Departemente und die Standeskanzlei bestimmen ihr Mitglied selbst.
+4
+Ohne Stimmrecht können je eine Vertreterin oder ein Vertreter der Finanzkontrolle
+und der kantonalen Gerichte sowie die Leiterin oder der Leiter der Informatiksteuerungsstelle und die Leiterin oder der Leiter der Fachstelle E-Government an den Sit zungen teilnehmen. Die Informatikkommission kann weitere Personen mit beratender Funktion beiziehen.
+Art. 6
+Steuerung der Informatik
+1
+Die Informatiksteuerungsstelle ist eine Abteilung des Amts für Informatik. Sie:
+a)
+bereitet die Geschäfte der Informatikkommission vor, übernimmt die strategische Informatikplanung und die Steuerung übergreifender Informatikvorhaben;
+b)
+erarbeitet strategische, übergreifende Standards und Vorgaben;
+c)
+leitet dienststellenübergreifende Informatikprojekte und dienststellenspezifische Informatikprojekte von strategischer Bedeutung.
+Art. 7
+Fachstelle E-Government
+1
+Die Fachstelle E-Government ist bei der Standeskanzlei angesiedelt. Sie koordiniert die Umsetzung der E-Governmentstrategie.
 2
 
 170.500
-b)
-
-übernimmt die strategische Informatikplanung und die Steuerung übergreifender Informatik-Vorhaben;
-c)
-koordiniert die Modellierung und Standardisierung der Informatik-Anwendungen und der Basisinfrastruktur. Weiter bietet sie Unterstützung bei der Umsetzung;
-d)
-führt mit der oder dem E-Government-Beauftragten zu Handen der Informatik-Kommission ein gemeinsames Informatik-Anwendungs- und Projekt-Portfolio;
-e)
-überprüft die Informatik-Strategien der Dienststellen auf Übereinstimmung
-mit der kantonalen Informatik-Strategie und legt diese der Informatik-Kommission vor.
-2
-Die Rolle der oder des Informatik-Sicherheitsbeauftragten wird von der Informatik-Steuerungsstelle wahrgenommen.
 Art. 8
-E-Government-Beauftragte oder -Beauftragter
+Informatikdienstleister
 1
-Die oder der E-Government-Beauftragte ist der Standeskanzlei angegliedert.
+Das Amt für Informatik ist der zentrale Informatikdienstleister und Betreiber von
+Informatikbasisdiensten der kantonalen Verwaltung.
 2
-Sie oder er sorgt für die Weiterentwicklung und koordinierte Umsetzung der EGovernment-Strategie.
-Art. 9
-Informatik-Betreibende
-1
-Die kantonalen Informatik-Betreibenden erbringen die Dienstleistungen in den Bereichen Implementation, Betrieb und Support für die kantonalen Verwaltungseinheiten.
-2
-Das Amt für Informatik ist der zentrale Informatik-Betreiber des Kantons.
+Die kantonale Verwaltung verfügt zudem über eine beschränkte Anzahl spezifischer Informatikdienstleister, welche definierte Leistungen erbringen können. Dazu
+gehören:
+a)
+das GIS Kompetenzzentrum des Amts für Landwirtschaft und Geoinformation
+im Bereich des Geografischen Informationssystems Graubünden;
+b)
+die Kantonspolizei im Bereich «Behörden und Organisationen für Rettung
+und Sicherheit» (BORS);
+c)
+das Tiefbauamt im Bereich spezifischer Informatikdienstleistungen insbesondere im Auftrag des Bundesamts für Strassen ASTRA.
 3
-Das GIS-Kompetenzzentrum des Kantons betreibt die Infrastruktur des Geographischen Informationssystems Graubünden und ist für die Haltung und Visualisierung
-von räumlichen Informationen (Geodaten) zuständig. Das GIS-Kompetenzzentrum
-ist eine Abteilung des Amts für Landwirtschaft und Geoinformation.
-4
-Im Rahmen der Wahrung der Gesamtinteressen des Kantons können die Leistungen
-insbesondere auch den kantonalen Gerichten, Gemeinden und verwaltungsnahen
-Stellen sowie Dritten zu mindestens kostendeckenden Preisen angeboten werden.
-Art. 10
+Im Rahmen der Wahrung der Gesamtinteressen des Kantons können Leistungen
+durch die Informatikdienstleister auch Dritten, insbesondere den kantonalen Gerichten, Gemeinden und verwaltungsnahen Stellen angeboten werden.
+Art. 9
 Verwaltungseinheiten
 1
-Jede Verwaltungseinheit verfügt über eine minimale eigene Informatik-Kompetenz,
-insbesondere im Bereich der Fachanwendungen.
-2
-Die kantonale Verwaltung verfügt über eine beschränkte Anzahl Verwaltungseinheiten mit hoher Informatik-Kompetenz, welche definierte Leistungen für sich selbst
-oder für andere Dienststellen erbringen. Eine Ausweitung solcher Tätigkeiten ist nur
-mit Zustimmung der Regierung zulässig.
+Jede Verwaltungseinheit verfügt über eine minimale eigene Informatikkompetenz.
+Insbesondere im Bereich der Betreuung und des Unterhalts von Fachanwendungen
+können die Verwaltungseinheiten über zusätzliche Informatikkompetenzen verfügen.
 
-3
-
-170.500
-3
-
-Falls sich bei den Verwaltungseinheiten im Sinne von Absatz 2 massgebende Veränderungen bei den Rahmenbedingungen, bei den Aufgaben oder beim Informatik-Team abzeichnen, ist durch die Informatik-Kommission eine Integration des Informatik-Betriebs in das Amt für Informatik zu prüfen.
-4
-Wesentliche Neu- und Ergänzungsbeschaffungen von Infrastrukturkomponenten
-sowie Anwendungen sind von den Dienststellen zu begründen und der Informatik-Kommission vorzulegen, sofern diese vom Informatik-Team der Dienststelle
-betrieben werden sollen.
-
-3. Bezug von Informatik-Leistungen und zentrale Beschaffung
-Art. 11
-Bezug von Informatik-Leistungen
+3. Bezug von Informatikleistungen und zentrale Beschaffung
+Art. 10
+Bezug von Informatikleistungen
 1
-Grundsätzlich können Informatik-Leistungen verwaltungsintern oder -extern bezogen werden. Massgebend für die Auswahl sind vor allem die Gesamtwirtschaftlichkeit, die Sicherheit und der Datenschutz.
+Informatikbasisleistungen sind grundsätzlich beim Amt für Informatik zu beziehen.
+Ausnahmen sind, in Absprache mit dem Amt für Informatik, der Informatikkommission vorzulegen.
 2
-Die Regierung regelt, welche Leistungen die Informatik-Betreibenden anbieten
-müssen und welche bei diesen zu beziehen sind.
-Art. 12
+Übrige Informatikleistungen können verwaltungsintern oder -extern bezogen werden. Massgebend für die Auswahl sind vor allem die Gesamtwirtschaftlichkeit, die
+Standardisierung, die Datensicherheit und der Datenschutz.
+Art. 11
 Zentrale Beschaffung
 1
-Das Amt für Informatik ist die zentrale und alleinige Beschaffungsinstanz für In formatikmittel und -dienstleistungen. Ausnahmen werden durch das Amt für Informatik geregelt.
+Das Amt für Informatik definiert Produktestandards und ist die zentrale und alleinige Beschaffungsinstanz für Informatikmittel und -dienstleistungen. Ausnahmen werden zwischen dem Amt für Informatik und den betroffenen Dienststellen schriftlich
+vereinbart.
 
-4. Informatiksicherheit und Datenschutz
-Art. 13
-Schutz
-1
-Informatikmittel und Daten, für deren Vertraulichkeit, Verfügbarkeit, Integrität und
-Nachweisbarkeit der Kanton verantwortlich ist, müssen vor Verlust und Missbrauch
-geschützt werden.
-2
-Die Überprüfung der Schutzmassnahmen ist eine ständige Aufgabe der zuständigen
-Verwaltungseinheiten und der Informatik-Betreibenden.
 3
-Für die Überwachung der Einhaltung der Weisungen über die Informatik-Sicherheit
-in der kantonalen Verwaltung ist die oder der Informatik-Sicherheitsbeauftragte der
-Informatik-Steuerungsstelle zuständig.
-
-4
 
 170.500
-5. Schlussbestimmung
-Art. 14
-Aufhebung bisherigen Rechts, Inkrafttreten
+4. Datensicherheit
+Art. 12
+Datensicherheit
 1
-Diese Verordnung tritt am 1. Juni 2011 in Kraft und ersetzt die Verordnung vom
-1. Juli 20011).
+Für sämtliche Systeme und Anwendungen der Informatik müssen ein angemessener Schutz der Vertraulichkeit sowie die Verfügbarkeit, Integrität und Nachvollziehbarkeit gewährleistet sein.
+2
+Die Überprüfung der Schutzmassnahmen ist eine ständige Aufgabe der zuständigen
+Verwaltungseinheiten und der Informatikdienstleister.
+3
+Die kantonale Informatiksicherheitsbeauftragte oder der kantonale Informatiksicherheitsbeauftragte ist beim Amt für Informatik angesiedelt.
+4
+Das Amt für Informatik erstellt Rahmenvorgaben zur Informatiksicherheit und zur
+Sensibilisierung der Mitarbeitenden. Diese werden von der Regierung beschlossen.
 
-1)
-
-AGS 2001; 2227
-
-5
+4
 
 170.500
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-03.05.2011
-
-6
+19.11.2019
 
 Inkrafttreten
-01.06.2011
+01.01.2020
 
 Element
 Erlass
@@ -216,7 +171,9 @@ Erlass
 Erstfassung
 
 AGS Fundstelle
--
+2019-026
+
+5
 
 170.500
 
@@ -224,16 +181,16 @@ AGS Fundstelle
 Element
 Erlass
 
+6
+
 Beschluss
-03.05.2011
+19.11.2019
 
 Inkrafttreten
-01.06.2011
+01.01.2020
 
 Änderung
 Erstfassung
 
 AGS Fundstelle
--
-
-7
+2019-026
