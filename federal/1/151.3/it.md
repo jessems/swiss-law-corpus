@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Legge federale del 13 dicembre 2002 sull'eliminazione di svantaggi nei confronti dei disabili (Legge sui disabili, LDis)"
 short: "LDis"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20170101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’eliminazione di svantaggi nei confronti dei disabili
 151.3
 
 (Legge sui disabili, LDis)
-del 13 dicembre 2002 (Stato 1° gennaio 2017)
+del 13 dicembre 2002 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 8 capoverso 4, 87, 92 capoverso 1 e 112 capoverso 6
@@ -136,7 +136,7 @@ Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 sulla formazione
 vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 RS 742.101
 RS 742.31
-[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2,
+[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2.
 RU 2009 5631 art. 64]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori
 (RS 745.1).
 RS 744.21
@@ -287,9 +287,10 @@ L sui disabili
 
 degli articoli 11 e 13 della legge federale del 29 marzo 195021 sulle
 imprese filoviarie,
-4. dell’articolo 8 della legge federale del 3 ottobre 197522 sulla navigazione interna,
-5. dell’articolo 37 della legge federale del 21 dicembre 194823 sulla navigazione aerea;
-6.24 dell’articolo 9 della legge del 23 giugno 200625 sugli impianti a fune;
+4.22 degli articoli 8, 14 e 15b capoverso 2 della legge federale del 3 ottobre
+197523 sulla navigazione interna,
+5. dell’articolo 37 della legge federale del 21 dicembre 194824 sulla navigazione aerea,
+6.25 dell’articolo 9 della legge del 23 giugno 200626 sugli impianti a fune;
 
 d.
 
@@ -297,8 +298,8 @@ la facoltà di ricorrere contro le decisioni delle autorità federali sul rilasc
 concessioni in virtù:
 1. degli articoli 28 e 30 della legge federale del 21 dicembre 1948 sulla
 navigazione aerea,
-2. dell’articolo 14 della legge federale del 30 aprile 199726 sulle telecomunicazioni,
-3. dell’articolo 10 della legge federale del 21 giugno 199127 sulla radiotelevisione.
+2. dell’articolo 14 della legge federale del 30 aprile 199727 sulle telecomunicazioni,
+3. dell’articolo 10 della legge federale del 21 giugno 199128 sulla radiotelevisione.
 
 4 L’autorità comunica le decisioni ai sensi del capoverso 3 lettere c e d che possono
 
@@ -320,7 +321,7 @@ Gratuità della procedura
 modo temerario o con leggerezza.
 3 Le spese di procedura dinanzi al Tribunale federale sono disciplinate dalla legge
 
-federale del 17 giugno 200528 sul Tribunale federale.29
+federale del 17 giugno 200529 sul Tribunale federale.30
 
 21
 22
@@ -329,11 +330,13 @@ federale del 17 giugno 200528 sul Tribunale federale.29
 25
 26
 27
-
 28
+
 29
 
 RS 744.21
+Nuovo testo giusta il n. II 1 della LF del 17 mar. 2017, in vigore dal 1° gen. 2020
+(RU 2019 1749; FF 2016 5811).
 RS 747.201
 RS 748.0
 Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
@@ -342,11 +345,9 @@ RS 743.01
 RS 784.10
 [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
 2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2.
-RU 2007 737 art. 107. cpv. 1]. Vedi ora la LF del 24 mar. 2006 sulla radiotelevisione
+RU 2007 737 all. I]. Vedi ora la LF del 24 mar. 2006 sulla radiotelevisione
 (RS 784.40).
 RS 173.110
-Nuovo testo giusta il n. 5 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 5
 
@@ -395,7 +396,7 @@ trasporti pubblici (art. 22); tiene pure conto delle modalità d’esecuzione de
 dalla Confederazione per il versamento di aiuti finanziari (art. 23 cpv. 3) e dei conseguenti piani d’esercizio e d’investimento elaborati dalle imprese di trasporti pubblici.
 3 Se non ordina l’eliminazione dello svantaggio giusta l’articolo 11 capoverso 1, il
 
-giudice o l’autorità amministrativa obbliga l’impresa concessionaria o l’ente pubblico a offrire un’adeguata soluzione alternativa.30
+giudice o l’autorità amministrativa obbliga l’impresa concessionaria o l’ente pubblico a offrire un’adeguata soluzione alternativa.31
 
 Sezione 4: Disposizioni speciali concernenti la Confederazione
 Art. 13
@@ -407,9 +408,12 @@ Provvedimenti nel settore del personale
 disposizione per garantire ai disabili pari opportunità. Adotta i provvedimenti necessari all’attuazione della legge in tutti i rapporti di lavoro e a tutti i livelli, in particolare in occasione dell’assunzione di personale.
 
 30
+31
 
 6
 
+Nuovo testo giusta il n. 5 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
 delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 
@@ -418,7 +422,7 @@ delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 
 L sui disabili
 
 2 Il capoverso 1 si applica ai datori di lavoro ai sensi dell’articolo 3 della legge del
-24 marzo 200031 sul personale federale.
+24 marzo 200032 sul personale federale.
 
 Art. 14
 
@@ -458,7 +462,7 @@ Prescrizioni sulle norme tecniche
 1 Al fine di assicurare ai disabili una rete di trasporti pubblici adeguata alle loro
 
 esigenze, il Consiglio federale emana per le imprese concessionarie prescrizioni
-relative alla concezione:32
+relative alla concezione:33
 a.
 
 delle stazioni ferroviarie, delle fermate e degli aeroporti;
@@ -479,8 +483,8 @@ dei disabili nelle costruzioni e negli impianti costruiti o sussidiati dalla Con
 zione della tecnica. Il Consiglio federale può dichiarare vincolanti norme tecniche o
 altre regole stabilite da organizzazioni private.
 
-31
 32
+33
 
 RS 172.220.1
 Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
@@ -646,10 +650,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:33 1° gennaio 2004
+Data dell’entrata in vigore:34 1° gennaio 2004
 Le cifre 2 e 3 dell’allegato entrano in vigore il 1° gennaio 2005
 
-33
+34
 
 10
 
@@ -663,9 +667,9 @@ Allegato
 
 Modifica del diritto vigente
 Le seguenti leggi sono modificate come segue:
-…34
+…35
 
-34
+35
 
 Le mod. possono essere consultate alla RU 2003 4487.
 
