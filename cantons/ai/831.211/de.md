@@ -3,19 +3,19 @@ jurisdiction: "AI"
 number: "831.211"
 title: "Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2017-01-03"
-source: "https://ai.clex.ch/api/de/texts_of_law/831.211/versions/1474/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/831.211/versions/2150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1484"
 format: "lexwork"
 ---
 
 831.211
 
-Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung \*
 
-(GEL)
+(StKB GEL)
 
-vom 13.05.2008 (Stand 03.01.2017)
+vom 13.05.2008 (Stand 01.01.2020)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -27,21 +27,21 @@ beschliesst:
 
 ###### Art. 1 \* Begrenzung der Heim- und Spitaltaxen
 
-<sup>1</sup> Bei einem Aufenthalt in Institutionen der Gesundheitsversorgung werden an die nach Abzug der Leistungen der Krankenversicherer verbleibenden Heimtaxen höchstens folgende Prozentsätze des allgemeinen Lebensbedarfs für Alleinstehende vergütet: \*
+<sup>1</sup> Bei einem Aufenthalt in Institutionen der Gesundheitsversorgung werden an die nach Abzug der Leistungen der Krankenversicherer verbleibenden Heimtaxen höchstens folgende Beiträge vergütet: \*
 
-- a) bei einem Betreuungsaufwand der Stufe 0 des Bewohner\*-Einstufungs- und Abrechnungs-Systems (BESA): bis zu 239 Prozent;
-- b) bei einem Betreuungsaufwand gemäss BESA-Stufe 1: bis zu 256 Prozent;
-- c) bei einem Betreuungsaufwand gemäss BESA-Stufe 2: bis zu 290 Prozent;
-- d) bei einem Betreuungsaufwand gemäss BESA-Stufe 3: bis zu 314 Prozent;
-- e) bei einem Betreuungsaufwand gemäss BESA-Stufe 4: bis zu 327 Prozent;
-- f) bei einem Betreuungsaufwand gemäss BESA-Stufe 5: bis zu 338 Prozent;
-- g) bei einem Betreuungsaufwand gemäss BESA-Stufe 6: bis zu 348 Prozent;
-- h) bei einem Betreuungsaufwand gemäss BESA-Stufe 7: bis zu 352 Prozent;
-- i) bei einem Betreuungsaufwand gemäss BESA-Stufe 8: bis zu 352 Prozent;
-- j) bei einem Betreuungsaufwand gemäss BESA-Stufe 9: bis zu 352 Prozent;
-- k) bei einem Betreuungsaufwand gemäss BESA-Stufe 10: bis zu 348 Prozent;
-- l) bei einem Betreuungsaufwand gemäss BESA-Stufe 11: bis zu 327 Prozent;
-- m) bei einem Betreuungsaufwand gemäss BESA-Stufe 12: bis zu 314 Prozent.
+- a) \* bei einem Betreuungsaufwand der Stufe 0 des Bewohner-Einstufungs- und Abrechnungs-Systems (BESA): bis zu Fr. 143.-- pro Tag;
+- b) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 1: bis zu Fr. 147.-- pro Tag;
+- c) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 2: bis zu Fr. 167.-- pro Tag;
+- d) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 3: bis zu Fr. 176.-- pro Tag;
+- e) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 4: bis zu Fr. 181.-- pro Tag;
+- f) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 5: bis zu Fr. 184.-- pro Tag;
+- g) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 6: bis zu Fr. 190.-- pro Tag;
+- h) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 7: bis zu Fr. 192.-- pro Tag;
+- i) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 8: bis zu Fr. 192.-- pro Tag;
+- j) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 9: bis zu Fr. 192.-- pro Tag;
+- k) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 10: bis zu Fr. 190.-- pro Tag;
+- l) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 11: bis zu Fr. 184.-- pro Tag;
+- m) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 12: bis zu Fr. 176.-- pro Tag.
 
 <sup>2</sup> Bei einem Betreuungsaufwand gemäss BESA-Stufe 0 bis und mit 6 wird von einem Aufenthalt in einem Altersheim, ab BESA-Stufe 7 von einem Aufenthalt in einem Pflegeheim ausgegangen. Bei Institutionen, die das BESA-System nicht anwenden, bestimmt die AHV-Ausgleichskasse die Einstufung in sinngemässer Anwendung der BESA-Richtlinien.
 
@@ -237,14 +237,44 @@ cGS -
 | 15.12.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | - |
 | 03.01.2017 | 03.01.2017 | Art. 1 Abs. 3 | geändert | - |
 | 03.01.2017 | 03.01.2017 | Art. 1 Abs. 4 | geändert | - |
+| 05.11.2019 | 01.01.2020 | Erlasstitel | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1 | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, a) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, b) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, c) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, d) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, e) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, f) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, g) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, h) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, i) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, j) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, k) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, l) | geändert | 2019-41 |
+| 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, m) | geändert | 2019-41 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 13.05.2008 | 27.04.2008 | Erstfassung | - |
+| Erlasstitel | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
 | Ingress | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 1 | 15.11.2011 | 01.01.2012 | geändert | - |
 | Art. 1 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | - |
+| Art. 1 Abs. 1 | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, a) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, b) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, c) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, d) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, e) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, f) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, g) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, h) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, i) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, j) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, k) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, l) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, m) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
 | Art. 1 Abs. 3 | 03.01.2017 | 03.01.2017 | geändert | - |
 | Art. 1 Abs. 4 | 03.01.2017 | 03.01.2017 | geändert | - |
