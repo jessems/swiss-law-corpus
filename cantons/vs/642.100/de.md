@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.100"
 title: "Ausführungsreglement zum Steuergesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.100/versions/1912/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.100/versions/2742/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18815"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Steuergesetz
 
 (ARStG)
 
-vom 25.08.1976 (Stand 01.01.2011)
+vom 25.08.1976 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -130,15 +130,7 @@ verordnet:
 
 <sup>5</sup> Der Pauschalabzug ist für Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden, nicht zulässig. \*
 
-###### Art. 16a \* Energiesparmassnahmen (Art. 28 StG)
-
-<sup>1</sup> Als Investitionen, die dem Energiesparen und dem Umweltschutz dienen, gelten Aufwendungen für Massnahmen, welche zur rationellen Energiever-wendung oder zur Nutzung erneuerbarer Energien beitragen. Diese Massnahmen beziehen sich auf den Ersatz von Bauelementen oder veralteten Installationen und die Beifügung von Bauelementen oder Installationen in bestehenden Gebäuden.
-
-<sup>2</sup> Werden die vorgenannten Massnahmen durch öffentliche Gemeinwesen subventioniert, so kann der Abzug nur auf dem Teil geltend gemacht werden, der vom Steuerpflichtigen selbst zu tragen ist.
-
-<sup>3</sup> Der Staatsrat legt fest, was unter Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien zu verstehen ist.
-
-<sup>4</sup> Die Abzugsquote für Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien beträgt in den ersten fünf Jahren nach Anschaffung der Liegenschaft 50 Prozent, nachher 100 Prozent.
+###### Art. 16a \* …
 
 ###### Art. 17 Abzüge für Kinder (Art. 31 Abs. 1 Bst. b StG)
 
@@ -292,6 +284,7 @@ CSW RO/AGS 1976 f 263 | d 265
 | 23.12.2009 | 01.01.2011 | Art. 24 | aufgehoben | BO/Abl. 21/2010 |
 | 23.12.2009 | 01.01.2011 | Art. 25 | aufgehoben | BO/Abl. 21/2010 |
 | 23.12.2009 | 01.01.2011 | Art. 31 | aufgehoben | BO/Abl. 21/2010 |
+| 12.03.2020 | 01.01.2020 | Art. 16a | aufgehoben | RO/AGS 2020-065, 2020-066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -320,6 +313,7 @@ CSW RO/AGS 1976 f 263 | d 265
 | Art. 16 Abs. 4 | 23.12.2009 | 01.01.2011 | aufgehoben | BO/Abl. 21/2010 |
 | Art. 16 Abs. 5 | 14.12.1994 | 01.01.1995 | eingefügt | RO/AGS 1995 f 177 \| d 183 |
 | Art. 16a | 14.12.1994 | 01.01.1995 | eingefügt | RO/AGS 1995 f 177 \| d 183 |
+| Art. 16a | 12.03.2020 | 01.01.2020 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 17a | 07.11.2001 | 01.01.2001 | eingefügt | RO/AGS 2001 f 269 \| d 275 |
 | Art. 19 | 15.10.1986 | 01.01.1987 | aufgehoben | RO/AGS 1986 f 299, 221 \| d 312, 234 |
 | Art. 20 | 07.11.2001 | 01.01.2001 | aufgehoben | RO/AGS 2001 f 269 \| d 275 |

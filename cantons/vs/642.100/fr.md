@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.100"
 title: "Ausführungsreglement zum Steuergesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.100/versions/1912/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.100/versions/2742/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18815"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>d'application de la loi fiscale
 
 (RALF)
 
-du 25.08.1976 (état 01.01.2011)
+du 25.08.1976 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -130,15 +130,7 @@ ordonne:
 
 <sup>5</sup> La déduction forfaitaire n'est pas applicable pour les immeubles utilisés par des tiers principalement à des fins commerciales. \*
 
-###### Art. 16a \* Economies d'énergie (art. 28 LF)
-
-<sup>1</sup> Sont réputés investissements destinés à économiser l'énergie et à ménager l'environnement, les frais encourus en vue de rationaliser l'énergie ou de recourir aux agents renouvelables. Sont considérés comme de telles mesures le remplacement d'éléments de construction ou d'installations vétustes et l'adjonction d'éléments de construction ou d'installations dans des bâtiments existants.
-
-<sup>2</sup> Si les mesures précitées sont subventionnées par la collectivité publique, le contribuable ne peut faire valoir la déduction que sur la partie dont il doit supporter lui-même les frais.
-
-<sup>3</sup> Le Conseil d'Etat détermine les mesures en faveur de l'utilisation rationnelle de l'énergie et du recours aux agents renouvelables.
-
-<sup>4</sup> Les taux de la déduction pour les mesures en faveur de l'utilisation rationnelle de l'énergie et du recours aux agents renouvelables se montent à 50 pour cent au cours des cinq premières années après l'acquisition de l'immeuble et, passé ce délai, à 100 pour cent.
+###### Art. 16a \* …
 
 ###### Art. 17 Déductions pour enfants (art. 31 al. 1 let. b LF)
 
@@ -292,6 +284,7 @@ RCV RO/AGS 1976 f 263 | d 265
 | 23.12.2009 | 01.01.2011 | Art. 24 | abrogé | BO/Abl. 21/2010 |
 | 23.12.2009 | 01.01.2011 | Art. 25 | abrogé | BO/Abl. 21/2010 |
 | 23.12.2009 | 01.01.2011 | Art. 31 | abrogé | BO/Abl. 21/2010 |
+| 12.03.2020 | 01.01.2020 | Art. 16a | abrogé | RO/AGS 2020-065, 2020-066 |
 
 # Tableau des modifications par disposition
 
@@ -320,6 +313,7 @@ RCV RO/AGS 1976 f 263 | d 265
 | Art. 16 al. 4 | 23.12.2009 | 01.01.2011 | abrogé | BO/Abl. 21/2010 |
 | Art. 16 al. 5 | 14.12.1994 | 01.01.1995 | introduit | RO/AGS 1995 f 177 \| d 183 |
 | Art. 16a | 14.12.1994 | 01.01.1995 | introduit | RO/AGS 1995 f 177 \| d 183 |
+| Art. 16a | 12.03.2020 | 01.01.2020 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 17a | 07.11.2001 | 01.01.2001 | introduit | RO/AGS 2001 f 269 \| d 275 |
 | Art. 19 | 15.10.1986 | 01.01.1987 | abrogé | RO/AGS 1986 f 299, 221 \| d 312, 234 |
 | Art. 20 | 07.11.2001 | 01.01.2001 | abrogé | RO/AGS 2001 f 269 \| d 275 |
