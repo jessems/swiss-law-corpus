@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz zum Schutz der Gesundheit im Kanton Graubünden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45939/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz zum Schutz der Gesundheit im Kanton Graubünden
 (Gesundheitsgesetz)
-Vom 2. September 2016 (Stand 1. Januar 2018)
+Vom 2. September 2016 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 87 und Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -91,8 +91,9 @@ Gesundheitswesens in Anspruch nimmt;
 e)
 Hilfsperson: Person, die im Rahmen ihrer Tätigkeit bei einer Gesundheitsfachperson oder bei einem Betrieb des Gesundheitswesens Kenntnis von Personendaten erhalten kann;
 f)
-Angehörige: Ehegatten, Lebenspartner, Verwandte und Verschwägerte in gerader Linie, Verlobte, Geschwister und deren Ehegatten oder Lebenspartner, Geschwister der Ehegatten oder Lebenspartner, Adoptiveltern, Adoptivgeschwister, Adoptivkinder, Pflegeeltern und Pflegekinder sowie im gleichen Haushalt
-lebende Personen.
+Angehörige: Ehegatten, Lebenspartner, Verwandte und Verschwägerte in gerader Linie, Verlobte, Geschwister und deren Ehegatten oder Lebenspartner,
+Geschwister der Ehegatten oder Lebenspartner, Adoptiveltern, Adoptivgeschwister, Adoptivkinder, Pflegeeltern und Pflegekinder sowie im gleichen
+Haushalt lebende Personen.
 
 2. Zuständigkeiten
 Art. 5
@@ -108,15 +109,14 @@ c)
 die Beaufsichtigung der bewilligungspflichtigen Betriebe und der Gesundheitsfachpersonen;
 d)
 die Erteilung und den Entzug von gesundheitspolizeilichen Bewilligungen;
-
+e)
+die Durchführung von Disziplinar- und Strafverfahren;
 2
 
 500.000
-e)
 f)
 g)
 
-die Durchführung von Disziplinar- und Strafverfahren;
 die Anordnung von gesundheitspolizeilichen Massnahmen;
 die Mitteilung von zum Schutze der öffentlichen Gesundheit notwendigen Daten an Stellen, die mit der Führung von gesamtschweizerischen Registern über
 Personen, die eine bewilligungspflichtige Tätigkeit ausüben, oder Betrieben
@@ -170,14 +170,13 @@ die Koordination der Aktivitäten der Gemeinden.
 Er kann Beiträge gewähren:
 a)
 an Projekte zur Gesundheitsförderung und Prävention;
-
+b)
+zur Erhebung von Grundlagen betreffend den Gesundheitszustand der Bevölkerung;
 3
 
 500.000
-b)
 c)
 
-zur Erhebung von Grundlagen betreffend den Gesundheitszustand der Bevölkerung;
 an Organisationen, die einen wichtigen Beitrag an die Gesundheitsförderung
 oder Prävention der Bevölkerung leisten.
 
@@ -212,7 +211,7 @@ Die Gemeinden können das Rauchverbot gemäss Absatz 1 für Veranstaltungen und
 Anlässe, die sich überwiegend an Erwachsene richten, und bei Schulanlagen mit
 ausschliesslich nachobligatorischem Bildungsangebot an definierten Orten im Aussenbereich aufheben.
 3
-Raucherbetriebe gemäss Artikel 3 des Bundesgesetzes zum Schutz vor Passivrauchen1) sind nicht zugelassen.
+Raucherbetriebe gemäss Artikel 3 des Bundesgesetzes zum Schutz vor Passivrauchen4) sind nicht zugelassen.
 
 4. Gesundheitspolizeiliche Bewilligungen
 4.1. ALLGEMEINE BESTIMMUNGEN
@@ -220,20 +219,18 @@ Art. 10
 Erteilung der Bewilligung
 1
 Die Bewilligungen werden vom zuständigen Amt (Amt) erteilt.
-
-1)
+2
+Sie können mit Einschränkungen in fachlicher, zeitlicher oder räumlicher Art oder
+mit Auflagen verbunden werden, soweit dies zur Sicherstellung einer qualitativ
+hochstehenden und regional ausgewogenen medizinischen Versorgung des Kantons
+erforderlich ist.
+4)
 
 4
 
 SR 818.31
 
 500.000
-2
-
-Sie können mit Einschränkungen in fachlicher, zeitlicher oder räumlicher Art oder
-mit Auflagen verbunden werden, soweit dies zur Sicherstellung einer qualitativ
-hochstehenden und regional ausgewogenen medizinischen Versorgung des Kantons
-erforderlich ist.
 Art. 11
 Aufsicht
 1
@@ -245,10 +242,12 @@ Die ordentlichen Kontrollen erfolgen nach Terminabsprache. Dazu ist dem Amt
 oder den von ihm beauftragten Dritten der Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen Auskünfte zu erteilen.
 3
 Bei Verdacht auf nachträgliche Nichterfüllung der Bewilligungsvoraussetzungen
-wie auch bei Verletzung der Berufs- oder Betriebspflichten oder der Vorschriften der
-einschlägigen Gesetzgebung des Bundes oder des Kantons hat die in Verdacht stehende Person beziehungsweise der in Verdacht stehende Betrieb dem Amt oder den
-von ihm beauftragten Dritten jederzeit und unangemeldet den Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren. Es kann Akten oder
-Gegenstände beschlagnahmen.
+wie auch bei Verletzung der Berufs- oder Betriebspflichten oder der Vorschriften
+der einschlägigen Gesetzgebung des Bundes oder des Kantons hat die in Verdacht
+stehende Person beziehungsweise der in Verdacht stehende Betrieb dem Amt oder
+den von ihm beauftragten Dritten jederzeit und unangemeldet den Zugang zu den
+Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren. Es kann Akten
+oder Gegenstände beschlagnahmen.
 Art. 12
 Entzug der Bewilligung
 1
@@ -278,9 +277,6 @@ e)
 Dentalhygienikerin/Dentalhygieniker;
 f)
 Drogistin/Drogist;
-5
-
-500.000
 g)
 Hebamme/Entbindungspfleger;
 h)
@@ -293,6 +289,9 @@ k)
 medizinische Masseurin/medizinischer Masseur;
 l)
 Pflegefachfrau/Pflegefachmann;
+5
+
+500.000
 m) Physiotherapeutin/Physiotherapeut;
 n)
 Podologin/Podologe;
@@ -341,10 +340,6 @@ Gesundheitsfachpersonen sind verpflichtet, Personen, deren Zustand ärztliche Ab
 3
 Die Regierung kann einzelne Tätigkeiten vom Verbot gemäss Absatz 1 ausnehmen,
 sofern dies mit dem Schutz der Gesundheit vereinbar ist.
-
-6
-
-500.000
 Art. 15
 Bewilligungsvoraussetzungen
 1
@@ -353,7 +348,11 @@ gesuchstellenden Person erteilt, wenn sie:
 a)
 über ein eidgenössisches oder gesamtschweizerisch anerkanntes Diplom,
 einen eidgenössisch anerkannten ausländischen Bildungsabschluss, ein eidgenössisches Fähigkeitszeugnis, einen gesamtschweizerisch anerkannten Fähigkeitsausweis oder einen eidgenössischen Fachausweis verfügt;
+6
+
+500.000
 b)
+
 vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet;
 c)
 über die notwendigen Kenntnisse einer Amtssprache des Kantons verfügt.
@@ -399,10 +398,6 @@ Art. 18
 Dauer der Bewilligung
 1
 Die Bewilligung wird vom Amt für maximal zehn Jahre erteilt.
-
-7
-
-500.000
 Art. 19
 
 Bewilligungsvoraussetzungen
@@ -413,8 +408,13 @@ oder der Trägerschaft erteilt, wenn:
 a)
 die Bezeichnung einer den Betrieb leitenden Person vorliegt;
 b)
-der Betrieb den angebotenen Leistungen und den Vorgaben der Regierung entsprechend eingerichtet ist und betrieben wird;
+der Betrieb den angebotenen Leistungen und den Vorgaben der Regierung
+entsprechend eingerichtet ist und betrieben wird;
+7
+
+500.000
 c)
+
 der Betrieb die personellen Vorgaben der Regierung in qualitativer und quantitativer Hinsicht erfüllt (Strukturqualität);
 d)
 der Nachweis eines vom Amt anerkannten Qualitätssicherungssystems vorliegt;
@@ -454,13 +454,12 @@ oder der Trägerschaft eines Pflegeheims erteilt, wenn zudem:
 a)
 die Bezeichnung der pflegerisch verantwortlichen Person vorliegt; diese Person muss über die entsprechende Berufsausübungsbewilligung verfügen. Ein
 Wechsel der verantwortlichen Person ist dem Amt zu melden;
+b)
+die Pflege und Betreuung der Bewohnerinnen und Bewohner auch bei steigender Pflegebedürftigkeit gewährleistet ist.
+
 8
 
 500.000
-b)
-
-die Pflege und Betreuung der Bewohnerinnen und Bewohner auch bei steigender Pflegebedürftigkeit gewährleistet ist.
-
 Art. 23
 
 5. Zusätzliche Voraussetzung für Dienste der häuslichen Pflege und
@@ -474,7 +473,8 @@ Art. 24
 6. Zusätzliche Voraussetzungen für gewerbsmässigen Kranken- und
 Verunfalltentransport
 1
-Die Betriebsbewilligung für den gewerbsmässigen Transport von Kranken und Verunfallten wird der Eigentümerin beziehungsweise dem Eigentümer oder der Trägerschaft des Betriebs erteilt, wenn zudem:
+Die Betriebsbewilligung für den gewerbsmässigen Transport von Kranken und
+Verunfallten wird der Eigentümerin beziehungsweise dem Eigentümer oder der Trägerschaft des Betriebs erteilt, wenn zudem:
 a)
 die Bezeichnung einer medizinisch verantwortlichen Person mit einer Berufsausübungsbewilligung als Ärztin beziehungsweise Arzt vorliegt. Ein Wechsel
 der verantwortlichen Person ist dem Amt zu melden;
@@ -497,9 +497,6 @@ Aufnahmestopp
 Gegenüber stationären Angeboten kann das Amt bei Nichterfüllung der räumlichen, betrieblichen oder personellen Vorgaben der Regierung anstelle des Entzugs
 der Bewilligung einen Aufnahmestopp für Patientinnen und Patienten verfügen.
 
-9
-
-500.000
 5. Pflichten der Gesundheitsfachpersonen und der Betriebe des
 Gesundheitswesens
 5.1. ALLGEMEINE PFLICHTEN
@@ -508,7 +505,11 @@ Wahrung der Patientenrechte und -interessen
 1
 Gesundheitsfachpersonen und Betriebe des Gesundheitswesens sind verpflichtet,
 die Rechte und die Interessen der Patientinnen und Patienten zu wahren.
+9
+
+500.000
 2
+
 Bewilligungsinhaberinnen und -inhaber haben behandlungsbezogene Tätigkeiten
 unabhängig von finanziellen Vorteilen vorzunehmen.
 Art. 28
@@ -540,16 +541,10 @@ vorgenommen haben, müssen unmittelbar ersichtlich sein.
 2
 Die Patientendokumentation kann schriftlich oder elektronisch geführt werden.
 3
-Die Dokumentation ist während mindestens zehn Jahren nach Abschluss der letzten
-Behandlung aufzubewahren, sofern sie nicht vorzeitig der Patientin oder dem Patienten übergeben wird.
-
-10
-
-500.000
+Die Dokumentation ist während mindestens zehn Jahren nach Abschluss der letzten Behandlung aufzubewahren, sofern sie nicht vorzeitig der Patientin oder dem Patienten übergeben wird.
 4
-
-Die Bewilligungsinhaberin oder der Bewilligungsinhaber sorgt dafür, dass die Dokumentation auch nach ihrem oder seinem Tod beziehungsweise bei Berufs- oder bei
-Betriebsaufgabe für die Patientinnen und Patienten unter Wahrung des Berufsgeheimnisses zugänglich bleibt.
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber sorgt dafür, dass die Dokumentation auch nach ihrem oder seinem Tod beziehungsweise bei Berufs- oder
+bei Betriebsaufgabe für die Patientinnen und Patienten unter Wahrung des Berufsgeheimnisses zugänglich bleibt.
 5
 Stirbt eine Bewilligungsinhaberin oder ein Bewilligungsinhaber oder wird ein
 Betrieb geschlossen, kann die Dokumentation dem Amt gegen eine Gebühr zur Aufbewahrung übergeben werden. Die Gebühr ist vom Nachlass der verstorbenen Person beziehungsweise vom Betrieb zu tragen.
@@ -561,6 +556,10 @@ maximal 5 000 Franken;
 b)
 Betrieben
 maximal 50 000 Franken.
+
+10
+
+500.000
 Art. 30
 Informationen an Dritte
 1
@@ -570,14 +569,14 @@ Art. 31
 Behandlung urteilsunfähiger Personen
 1
 Der Umgang mit urteilsunfähigen Patientinnen und Patienten richtet sich nach den
-einschlägigen Bestimmungen des Schweizerischen Zivilgesetzbuches 1).
+einschlägigen Bestimmungen des Schweizerischen Zivilgesetzbuches5).
 Art. 32
 Obduktion
 1
-Eine Obduktion darf vorgenommen werden, sofern die Zustimmung der verstorbenen Person vorliegt oder an ihrer Stelle die gemäss Schweizerischem Zivilgesetzbuch2) vertretungsberechtigten Personen zustimmen.
+Eine Obduktion darf vorgenommen werden, sofern die Zustimmung der verstorbenen Person vorliegt oder an ihrer Stelle die gemäss Schweizerischem Zivilgesetzbuch6) vertretungsberechtigten Personen zustimmen.
 2
 Vorbehalten bleibt die behördliche Anordnung bei Verdacht auf eine übertragbare
-Krankheit des Menschen sowie die Obduktion nach den Vorschriften der Schweizerischen Strafprozessordnung3) und ihrer Nebenerlasse.
+Krankheit des Menschen sowie die Obduktion nach den Vorschriften der Schweizerischen Strafprozessordnung7) und ihrer Nebenerlasse.
 Art. 33
 Ankündigung und Werbung
 1
@@ -586,18 +585,6 @@ Betriebe und ihre Werbung müssen objektiv und dürfen weder irreführend noch a
 2
 Es dürfen nur die vom Bundesrecht anerkannten Berufsbezeichnungen und Titel
 verwendet werden.
-
-1)
-2)
-3)
-
-SR 210
-SR 210
-SR 312.0
-
-11
-
-500.000
 Art. 34
 Pflichten gegenüber der Aufsichtsbehörde
 1
@@ -606,10 +593,23 @@ der ordentlichen Kontrollen den Zugang zu den Räumlichkeiten, Einrichtungen und
 Aufzeichnungen zu gewähren sowie die notwendigen Auskünfte zu erteilen.
 2
 Bei Verdacht auf nachträgliche Nichterfüllung der Bewilligungsvoraussetzungen
-wie auch bei Verletzung der Berufs- oder Betriebspflichten oder der Vorschriften der
-einschlägigen Gesetzgebung des Bundes oder des Kantons haben sie dem Amt oder
-den von ihm beauftragten Dritten jederzeit und unangemeldet den Zugang zu den
-Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen Auskünfte zu erteilen.
+wie auch bei Verletzung der Berufs- oder Betriebspflichten oder der Vorschriften
+der einschlägigen Gesetzgebung des Bundes oder des Kantons haben sie dem Amt
+oder den von ihm beauftragten Dritten jederzeit und unangemeldet den Zugang zu
+den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren sowie die
+notwendigen Auskünfte zu erteilen.
+
+5)
+6)
+7)
+
+SR 210
+SR 210
+SR 312.0
+
+11
+
+500.000
 Art. 35
 Anstellung von Mitarbeitenden
 1
@@ -637,9 +637,6 @@ melden.
 Angestellte Gesundheitsfachpersonen können die Meldung gemäss Absatz 1 auch
 an den Betrieb erstatten.
 
-12
-
-500.000
 5.2. GESUNDHEITSFACHPERSONEN
 Art. 37
 Berufspflichten
@@ -654,22 +651,27 @@ Fortbildung zu vertiefen, zu erweitern und zu verbessern;
 c)
 dafür zu sorgen, dass die ihnen fachlich unterstellten Personen ihren Beruf
 sorgfältig und gewissenhaft ausüben, sich an die Grenzen ihrer Kompetenzen
-halten und die ihnen übertragenen Tätigkeiten beherrschen und die beruflichen
-Kenntnisse, Fähigkeiten und Fertigkeiten durch ihrem Tätigkeitsgebiet entsprechende Fortbildung vertiefen, erweitern und verbessern;
+halten und die ihnen übertragenen Tätigkeiten beherrschen und die beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten durch ihrem Tätigkeitsgebiet
+entsprechende Fortbildung vertiefen, erweitern und verbessern;
 d)
 eine Berufshaftpflichtversicherung nach Massgabe der Art und des Umfanges
 der Risiken abzuschliessen.
 2
 Gesundheitsfachpersonen, die ihren Beruf fachlich unterstellt ausüben, obliegen
 die Berufspflichten gemäss Absatz 1 Litera a und b.
+
+12
+
+500.000
 3
+
 Die Berufspflichten der in der Bundesgesetzgebung über die universitären Medizinalberufe, die Psychologieberufe und die Gesundheitsberufe geregelten Berufe richten sich nach den in diesen Erlassen enthaltenen Bestimmungen.
 4
 Die Regierung legt die Dauer und den Umfang der berufsspezifischen Fortbildung
 fest.
 5
-Sie kann die Kontrolle über die Absolvierung der vorgeschriebenen Fortbildung der
-jeweiligen Standesorganisation übertragen.
+Sie kann die Kontrolle über die Absolvierung der vorgeschriebenen Fortbildung
+der jeweiligen Standesorganisation übertragen.
 6
 Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte sind verpflichtet, unterstützungsbedürftige Patientinnen und Patienten zu behandeln. Ausser bei einem Notfall haben sie vor Beginn der Behandlung bei der für die Unterstützung zuständigen
 Gemeinde eine Kostengutsprache einzuholen. Ohne Kostengutsprache ist die für die
@@ -685,10 +687,6 @@ Spital angestellt sind und Notfalldienst in diesem Spital leisten.
 3
 Wer Notfalldienst leistet, hat den Aufenthaltsort während dieser Zeit so zu wählen,
 dass ein Notfalldiensteinsatz kurzfristig erbracht werden kann.
-
-13
-
-500.000
 Art. 39
 Berufsgeheimnis
 1
@@ -698,7 +696,9 @@ Sie sind von Gesetzes wegen vom Berufsgeheimnis befreit:
 a)
 soweit es um die Durchsetzung von Forderungen aus dem Behandlungsverhältnis geht;
 b)
-wenn sie den zuständigen Behörden Wahrnehmungen melden, die auf ein Verbrechen oder Vergehen gegen Strafnormen betreffend Leib und Leben, öffentliche Gesundheit, sexuelle Integrität oder gesundheitspolizeilich relevante Urkundenfälschung schliessen oder eine Kindes- oder Erwachsenenschutzmassnahme angezeigt erscheinen lassen;
+wenn sie den zuständigen Behörden Wahrnehmungen melden, die auf ein
+Verbrechen oder Vergehen gegen Strafnormen betreffend Leib und Leben, öffentliche Gesundheit, sexuelle Integrität oder gesundheitspolizeilich relevante
+Urkundenfälschung schliessen oder eine Kindes- oder Erwachsenenschutzmassnahme angezeigt erscheinen lassen;
 c)
 wenn sie der Aufsichtsbehörde Wahrnehmungen melden, die auf das Fehlen
 von Bewilligungsvoraussetzungen anderer Gesundheitsfachpersonen oder von
@@ -707,7 +707,12 @@ oder auf Nichteinhaltung der Patientenrechte durch andere Gesundheitsfachpersone
 d)
 wenn sie von den Strafverfolgungsbehörden als Auskunftsperson, als Zeuge
 oder als beschuldigte Person befragt werden.
+
+13
+
+500.000
 3
+
 Ärztinnen und Ärzte sind zudem von Gesetzes wegen vom Berufsgeheimnis befreit, wenn sie den Strafbehörden ein ärztliches Zeugnis, einen Bericht, ein Gutachten zur beschuldigten Person oder die Krankengeschichte der beschuldigten Person
 zur Abklärung der Frage abgeben, ob ein Straftatbestand vorliegt.
 4
@@ -728,9 +733,6 @@ Bei Patientinnen und Patienten, die die Behandlung nicht im Rahmen ihrer Möglic
 kann das Spital die Behandlung abbrechen.
 3
 Ein Behandlungsabbruch darf nicht zur Unzeit oder bei einer angeordneten fürsorgerischen Unterbringung erfolgen.
-14
-
-500.000
 Art. 42
 Rufnummer der zentralen Koordinationsstelle
 1
@@ -750,7 +752,11 @@ aus dem Notfalldienst ergebenden Rechte und Pflichten der Ärztinnen und Ärzte 
 Die Organisation des regionalen Notfalldienstes und die Rechte und Pflichten der
 Ärztinnen und Ärzte beziehungsweise der Zahnärztinnen und Zahnärzte im Rahmen
 des Notfalldienstes sind von den kantonalen Standesorganisationen im Einvernehmen mit dem Departement zu regeln.
+14
+
+500.000
 3
+
 Die Regierung kann mit den kantonalen Standesorganisationen Leistungsvereinbarungen über den Notfalldienst abschliessen.
 4
 Die öffentlichen Spitäler können in den regionalen ärztlichen Notfalldienst eingebunden werden.
@@ -764,34 +770,35 @@ diesfalls zu einer jährlichen Ersatzabgabe von 1,5 bis 3,0 Prozent des AHV-pfli
 Die Ersatzabgaben gehen in den Notfalldienstfonds der jeweiligen Standesorganisation und sind zur Finanzierung der Organisation und Durchführung des Notfalldienstes und der Entschädigung der Notfalldienst leistenden Medizinalpersonen zu
 verwenden.
 3
-Gegen Entscheide der Standesorganisationen über die Befreiung von der Teilnahme
-am regionalen ärztlichen beziehungsweise zahnärztlichen Notfalldienst kann gemäss
-dem Gesetz über die Verwaltungsrechtspflege beim Amt Beschwerde erhoben werden.
+Gegen Entscheide der Standesorganisationen über die Befreiung von der Teilnahme am regionalen ärztlichen beziehungsweise zahnärztlichen Notfalldienst kann gemäss dem Gesetz über die Verwaltungsrechtspflege beim Amt Beschwerde erhoben
+werden.
 Art. 45
 Notfallnummer
 1
 Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte dürfen für ihre Notfallnummern keine Mehrwertdienstnummern verwenden.
 
-15
-
-500.000
 7. Rechte und Pflichten der Patientinnen und Patienten
 7.1. RECHTE
 Art. 46
 Selbstbestimmung
 1
-Patientinnen und Patienten haben Anspruch auf Achtung ihrer persönlichen Freiheit
-und ihrer Würde. Sie haben das Recht auf Information und Selbstbestimmung bezüglich medizinischer, therapeutischer und pflegerischer Massnahmen.
+Patientinnen und Patienten haben Anspruch auf Achtung ihrer persönlichen
+Freiheit und ihrer Würde. Sie haben das Recht auf Information und Selbstbestimmung bezüglich medizinischer, therapeutischer und pflegerischer Massnahmen.
 Art. 47
 Aufklärung
 1
 Patientinnen und Patienten haben Anspruch auf Aufklärung gemäss Artikel 28.
+
+15
+
+500.000
 Art. 48
 Einsicht und Herausgabe
 1
 Patientinnen und Patienten haben das Recht, die sie betreffende Dokumentation
 kostenlos einzusehen, eine schriftliche oder elektronische Kopie zu verlangen oder
-im Original gegen eine schriftliche Verzichtserklärung der Aufbewahrungspflicht gemäss Artikel 29 Absatz 3 ausgehändigt zu erhalten.
+im Original gegen eine schriftliche Verzichtserklärung der Aufbewahrungspflicht
+gemäss Artikel 29 Absatz 3 ausgehändigt zu erhalten.
 2
 Das Einsichts- und Herausgaberecht kann aus überwiegenden schutzwürdigen Interessen Dritter von der Bewilligungsinhaberin oder dem Bewilligungsinhaber eingeschränkt werden.
 Art. 49
@@ -809,9 +816,6 @@ Palliative Behandlung
 Unheilbar kranke und sterbende Menschen haben Anspruch auf eine ganzheitliche
 Betreuung nach den Grundsätzen der palliativen Medizin, Pflege und Begleitung.
 
-16
-
-500.000
 7.2. PFLICHTEN
 Art. 51
 Mitwirkung
@@ -823,6 +827,9 @@ sich an deren Anordnungen zu halten.
 3
 Sie haben auf andere Patientinnen und Patienten sowie auf die Gesundheitsfachpersonen Rücksicht zu nehmen und die Hausordnung des Betriebs zu beachten.
 
+16
+
+500.000
 8. Verhütung und Bekämpfung übertragbarer Krankheiten des
 Menschen
 Art. 52
@@ -837,7 +844,7 @@ Er kann Beiträge an die Kosten von öffentlichen, auf freiwilliger Grundlage or
 Art. 53
 Impfobligatorium
 1
-Die Regierung kann Impfungen nach Artikel 22 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen1) für obligatorisch erklären.
+Die Regierung kann Impfungen nach Artikel 22 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen8) für obligatorisch erklären.
 Art. 54
 Mitwirkungspflicht
 1
@@ -848,13 +855,6 @@ Menschen verpflichten.
 Er kann die aus der Mitwirkungspflicht den Betrieben des Gesundheitswesens und
 den Gesundheitsfachpersonen entstandenen Kosten und Einnahmeausfälle übernehmen.
 
-1)
-
-SR 818.101
-
-17
-
-500.000
 9. Bestattungswesen
 Art. 55
 Wartefrist
@@ -870,7 +870,15 @@ Grabesruhe, Exhumation
 1
 Die Grabesruhe beträgt für Erdbestattete mindestens 20 Jahre. Wenn bei ungeeigneter Bodenbeschaffenheit der Verfall der Leichen länger dauert, beträgt die Frist
 mindestens 25 Jahre.
+8)
+
+SR 818.101
+
+17
+
+500.000
 2
+
 Auf begründetes Gesuch der Angehörigen kann die Gemeinde eine vorzeitige Exhumierung bewilligen.
 
 10. Rechtspflege
@@ -905,10 +913,6 @@ wurde oder das sie in dessen Ausübung wahrgenommen haben
 Die in der Bundesgesetzgebung über die universitären Medizinalberufe, die
 Psychologieberufe und die Gesundheitsberufe geregelten Berufe unterliegen den
 darin enthaltenen Disziplinarverfahren.
-
-18
-
-500.000
 Art. 58
 Disziplinarmassnahmen
 1
@@ -933,9 +937,15 @@ Besteht ein begründeter Verdacht auf eine Gefährdung der Gesundheit von Patien
 a)
 die Bewilligung zur Berufsausübung einschränken, mit Auflagen versehen
 oder entziehen;
+
+18
+
+500.000
 b)
+
 gegenüber Personen, die eine bewilligungspflichtige Tätigkeit unter fachlicher
 Verantwortung ausüben, ein Verbot zur Ausübung von Tätigkeiten im Gesundheitswesen aussprechen.
+
 Art. 60
 Verjährung
 1
@@ -954,21 +964,15 @@ kann das Amt zur Beurteilung der von dieser Person ausgehenden Gefährdung der
 Art. 61
 Berufsausübungsverbot
 1
-Gegenüber Gesundheitsfachpersonen, die eine bewilligungspflichtige Tätigkeit unter fachlicher Verantwortung ausüben, sowie gegenüber Personen, die eine ohne Bewilligung nicht zulässige Tätigkeit ausüben, wird vom Amt ein Verbot zur Ausübung
-von Tätigkeiten im Gesundheitswesen ausgesprochen, wenn:
+Gegenüber Gesundheitsfachpersonen, die eine bewilligungspflichtige Tätigkeit unter fachlicher Verantwortung ausüben, sowie gegenüber Personen, die eine ohne Bewilligung nicht zulässige Tätigkeit ausüben, wird vom Amt ein Verbot zur Ausübung von Tätigkeiten im Gesundheitswesen ausgesprochen, wenn:
 a)
 sie schwerwiegende fachliche Verfehlungen begehen;
 b)
 sie mit ihrer Tätigkeit die Gesundheit ihrer Patientinnen und Patienten gefährden;
-19
-
-500.000
 c)
-d)
-
 ihnen die Berufsausübungsbewilligung in einem Kanton oder in einem anderen Land entzogen wurde; oder
+d)
 gegen sie ein Berufsverbot in einem Kanton oder in einem anderen Land ausgesprochen wurde.
-
 Art. 62
 Schliessung einer Praxis oder eines Betriebs
 1
@@ -976,10 +980,14 @@ Wenn eine Praxis oder ein Betrieb die öffentliche Gesundheit gefährdet, kann d
 Amt deren oder dessen Schliessung verfügen.
 2
 Die Kosten der Schliessung gehen zu Lasten der Bewilligungsinhaberin beziehungsweise des Bewilligungsinhabers, subsidiär zu Lasten der Eigentümerin beziehungsweise des Eigentümers der Praxis oder des Betriebs.
+
+19
+
+500.000
 Art. 63
 Veröffentlichung
 1
-Die Erteilung, die Einschränkung, der Entzug und das Erlöschen einer Bewilli gung, die Schliessung von Praxen und Betrieben, Berufsausübungsverbote sowie
+Die Erteilung, die Einschränkung, der Entzug und das Erlöschen einer Bewilligung, die Schliessung von Praxen und Betrieben, Berufsausübungsverbote sowie
 Verbote zur Ausübung jeglicher Tätigkeit im Gesundheitswesen können veröffentlicht werden.
 Art. 64
 
@@ -1017,11 +1025,7 @@ das Verbot der Verwendung von Mehrwertdienstnummern für ihre Notfallnummern (Ar
 h)
 die Mitwirkungspflicht bei der Verhütung und der Bekämpfung übertragbarer
 Krankheiten des Menschen (Art. 54).
-20
-
-500.000
 4
-
 Es bestraft Betriebe des Gesundheitswesens mit Busse bis 50 000 Franken bei Widerhandlungen gegen:
 a)
 die Pflicht zur Einholung einer Betriebsbewilligung (Art. 17);
@@ -1042,7 +1046,11 @@ die Ankündigungs- und Werbevorschriften (Art. 33);
 i)
 die Mitwirkungspflicht bei der Wahrnehmung der Aufsicht durch das Amt
 (Art. 34);
+20
+
+500.000
 j)
+
 die Pflicht zur Einhaltung der Vorschriften betreffend die Anstellung von Mitarbeitenden (Art. 35);
 k)
 die ihnen obliegenden Meldepflichten (Art. 36);
@@ -1071,23 +1079,34 @@ c)
 Bestattungswesen (Art. 55 und 56).
 2
 Verstösse gegen Artikel 8 und 9 sowie die Bestimmungen über das Bestattungswesen (Art. 55 und 56) werden mit Busse bis 20 000 Franken geahndet.
+3
+Die Gemeinden sind zuständig für die Erhebung von Ordnungsbussen gemäss bundesrechtlicher Ordnungsbussengesetzgebung9). *
+4
+Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes10). *
 Art. 66
 Streitigkeiten aus dem Behandlungsverhältnis
 1
 Vermögensrechtliche Streitigkeiten aus dem Behandlungsverhältnis zwischen Patientinnen beziehungsweise Patienten und Betrieben des Gesundheitswesens beurteilt
 der Zivilrichter.
-
-21
-
-500.000
 Art. 67
 Entnahme von Gewebe und Zellen
 1
 Die Zulässigkeit der Entnahme regenerierbarer Gewebe und Zellen bei urteilsunfähigen oder minderjährigen Personen beurteilt als unabhängige Instanz die Regionalgerichtspräsidentin oder der Regionalgerichtspräsident an deren Wohnsitz.
 2
 Für das Verfahren gemäss Absatz 1 gelten die Bestimmungen der Schweizerischen
-Zivilprozessordnung1) über das summarische Verfahren.
+Zivilprozessordnung11) über das summarische Verfahren.
 
+9)
+
+SR 741.03; 741.031
+SR 741.03
+11)
+SR 272
+10)
+
+21
+
+500.000
 11. Schlussbestimmungen
 Art. 68
 Bestehende Bewilligungen
@@ -1104,29 +1123,35 @@ Hängige Verfahren
 Auf Disziplinar- und Strafverfahren, die bei Inkrafttreten dieses Gesetzes hängig
 sind, findet das bisherige Recht Anwendung.
 
-1)
-
 22
-
-SR 272
 
 500.000
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 02.09.2016
+31.08.2018
+31.08.2018
 
 Inkrafttreten
 01.01.2018
+01.01.2020
+01.01.2020
 
 Element
 Erlass
+Art. 65 Abs. 3
+Art. 65 Abs. 4
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2017-023
+2019-029
+2019-029
 
 23
 
@@ -1135,17 +1160,27 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 65 Abs. 3
+Art. 65 Abs. 4
 
 24
 
 Beschluss
 02.09.2016
+31.08.2018
+31.08.2018
 
 Inkrafttreten
 01.01.2018
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2017-023
+2019-029
+2019-029
