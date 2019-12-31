@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.10"
 title: "Loi sur les établissements publics"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/58115/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10995"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les établissements publics (LEP)
 
 Etat au
-er
-1 janvier 2017
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b, e, f et h, 26 et 33 de la Constitution de la
@@ -60,11 +59,8 @@ Exemption
 Art. 3 Ne sont pas soumis aux dispositions de la présente loi:
 a) les établissements qui en sont exemptés par la législation fédérale;
 
-o
-
-FO 2014 N 11
-1)
-RSN 101
+FO 2014 No 11
+1) RSN 101
 
 1
 
@@ -203,10 +199,10 @@ Limites
 
 Art. 14 1Le Conseil d'Etat peut fixer des types de permis en fonction des
 domaines d'activités de l'établissement public.
-2
-
 Pour des motifs d’ordre, de sécurité ou de santé publiques, le permis peut être
 limité:
+2
+
 a) à une partie de l'immeuble;
 b) à une durée déterminée;
 c) par des charges ou des conditions.
@@ -293,10 +289,10 @@ Les prolongations ne s'appliquent qu'aux locaux fermés.
 
 Le Conseil d'Etat peut prévoir que les prolongations sont délivrées par lots
 dont l'octroi est subordonné à une exploitation conforme à l'article 8.
-4
-
 La commune peut, au cas par cas, autoriser une prolongation de l’horaire
 jusqu'à 06h00, pour un ou plusieurs établissements publics.
+4
+
 Prolongation
 permanente
 1. principe
@@ -559,9 +555,7 @@ a) la mise en conformité de locaux ou d'installations;
 2)
 3)
 
-er
-
-Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1 janvier 2017
+Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1er janvier 2017
 RS 312.0
 
 7
@@ -624,13 +618,12 @@ de l'amende.
 Ordonnances
 pénales
 
-Art. 50 1Lorsque les conditions sont réunies au sens du Code de procédure
-pénale suisse, le service poursuit et sanctionne les contraventions à la
-présente loi par voie d'ordonnance pénale.
+Art. 505) 1Le service poursuit et sanctionne les contraventions à la présente
+loi par voie d'ordonnance pénale, conformément au code de procédure pénale.
 2
 
-L'opposition à l'ordonnance pénale doit être adressée au service, qui la
-transmet au Ministère public avec le dossier de la cause.
+L'opposition à l'ordonnance pénale doit être adressée au service, qui la traite
+conformément au code de procédure pénale.
 3
 
 Dans les cas de peu de gravité, le service peut renoncer à la poursuite
@@ -640,10 +633,12 @@ Communication
 Art. 51 Toute décision prise par une autorité pénale du canton en vertu de la
 présente loi ou de ses dispositions d'exécution doit être communiquée:
 4)
+5)
 
 8
 
 RSN 152.130
+Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 
 933.10
 a) au département, lorsqu'elle concerne l'application du droit cantonal;
@@ -689,26 +684,26 @@ Art. 55
 
 1
 
-La loi de santé, du 6 février 19955), est modifiée comme suit:
+La loi de santé, du 6 février 19956), est modifiée comme suit:
 
 Art. 50a, al. 1, let. f
 f) les établissements publics et les maisons de jeu au sens de la
 législation cantonale en la matière;
 2
 
-La loi sur la publication des actes officiels, du 20 mars 19726), est modifiée
+La loi sur la publication des actes officiels, du 20 mars 19727), est modifiée
 comme suit:
 Art. 6, al. 2, let. c
 c) les titulaires d'une autorisation de tenir un établissement public
 délivrée en application de la loi sur la police du commerce, du 18
-février 20147), sous réserve des exceptions prévues par le Conseil
+février 20148), sous réserve des exceptions prévues par le Conseil
 d'Etat.
 Abrogation
 
 Art. 56 Sont abrogés:
-a) la loi sur les établissements publics (LEP), du 1er février 19938);
+a) la loi sur les établissements publics (LEP), du 1er février 19939);
 b) l'article 6 de la loi d'introduction de la loi fédérale sur les jeux de hasard et
-les maisons de jeu (LILMJ), du 24 octobre 20009).
+les maisons de jeu (LILMJ), du 24 octobre 200010).
 
 Référendum,
 exécution,
@@ -724,17 +719,14 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
 fixe la date de son entrée en vigueur.
-5)
 6)
-7)
-8)
-9)
 
 RSN 800.1
 RSN 150.20
-RSN 941.01
-FO 1993 N° 12
-RSN 933.52
+8) RSN 941.01
+9) FO 1993 N° 12
+10) RSN 933.52
+7)
 
 9
 
