@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/128208/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/128211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 152.04
 
 Datenschutzgesetz * (KDSG)
-vom 19.02.1986 (Stand 01.06.2016)
+vom 19.02.1986 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -45,24 +45,30 @@ oder Vernichten.
 Bekanntgeben ist jedes Zugänglichmachen von Personendaten, wie das Einsichtgewähren, Auskunftgeben, Weitergeben oder Veröffentlichen.
 6
 
-Behörden im Sinne dieses Gesetzes sind
+Behörden im Sinne dieses Gesetzes sind *
 
-a
-b
+a*
+b*
 
-Amtsstellen des Staates und der Gemeinden mit ihren Mitarbeitern;
-Organe von Körperschaften und Anstalten sowie Private, soweit ihnen öffentliche Aufgaben übertragen sind.
+Amtsstellen des Kantons und der Gemeinden mit ihren Mitarbeitern,
+Organe von Körperschaften und Anstalten sowie Private, soweit ihnen öffentliche Aufgaben übertragen sind,
+c * Organe der Landeskirchen und ihrer regionalen Einheiten.
 7
-Aufsichtsstellen sind die kantonale Aufsichtsstelle gemäss Artikel 32 sowie die
-von Gemeinden und gemeinderechtlichen Körperschaften bezeichneten Stellen
-gemäss Artikel 33 Absatz 1. *
+Aufsichtsstellen im Sinne dieses Gesetzes sind *
+a*
+
+die kantonale Aufsichtsstelle gemäss Artikel 32,
 
 * Änderungstabellen am Schluss des Erlasses
 1986 d 108 | f 112
 
 152.04
+b*
 
 2
+
+die von Gemeinden, gemeinderechtlichen Körperschaften sowie von den
+Landeskirchen und ihrer regionalen Einheiten bezeichneten Stellen gemäss Artikel 33 Absatz 1.
 
 Art. 3
 Besonders schützenswerte Personendaten
@@ -111,22 +117,21 @@ Personendaten dürfen nur bearbeitet werden, wenn das Gesetz ausdrücklich
 dazu ermächtigt oder wenn das Bearbeiten der Erfüllung einer gesetzlichen
 Aufgabe dient.
 2
+3
 
 Der Zweck des Bearbeitens muss bestimmt sein.
 
-3
-
 Die Personendaten und die Art des Bearbeitens müssen für die Aufgabenerfüllung geeignet und notwendig sein.
-4
-
-Personendaten dürfen nicht für einen Zweck bearbeitet werden, der nach
-Treu und Glauben mit dem Zweck unvereinbar ist, für den sie ursprünglich beschafft oder der Behörde bekanntgegeben worden sind. Vorbehalten bleiben
-die Artikel 10, 12 und 15.
 
 3
 
 152.04
 
+4
+
+Personendaten dürfen nicht für einen Zweck bearbeitet werden, der nach
+Treu und Glauben mit dem Zweck unvereinbar ist, für den sie ursprünglich beschafft oder der Behörde bekanntgegeben worden sind. Vorbehalten bleiben
+die Artikel 10, 12 und 15.
 5
 
 Das Amtsgeheimnis oder besondere Geheimhaltungspflichten bleiben vorbehalten.
@@ -363,9 +368,9 @@ ab.
 Art. 18
 Register
 1
-Die Aufsichtsstelle veröffentlicht über Internet ein Register der im Kanton bzw.
-in der Gemeinde oder anderen gemeinderechtlichen Körperschaft angelegten
-Datensammlungen. *
+Die Aufsichtsstelle veröffentlicht im Internet ein Register der im Kanton, in der
+Gemeinde oder in einer anderen gemeinderechtlichen Körperschaft sowie in
+der Landeskirche oder in ihrer regionalen Einheit angelegten Datensammlungen. *
 2
 
 Das Register enthält für jede Datensammlung die Angaben über
@@ -396,22 +401,22 @@ Teil des Registers nach den Vorgaben der Aufsichtsstelle und führt diesen
 nach. *
 5
 
-Die Gemeinden und die anderen gemeinderechtlichen Körperschaften können *
+Die Gemeinden und die anderen gemeinderechtlichen Körperschaften sowie
+die Landeskirchen und ihre regionalen Einheiten können *
 a
-b
+b*
 
 die Zuständigkeit zur Erstellung und Nachführung des Registers abweichend von Absatz 4 regeln;
-von der Veröffentlichung des Registers über Internet absehen.
-
-Art. 19
-Vernichtung und Archivierung
-1
-Nicht mehr benötigte Daten sind zu vernichten.
+von der Veröffentlichung des Registers im Internet absehen.
 
 152.04
 
 8
 
+Art. 19
+Vernichtung und Archivierung
+1
+Nicht mehr benötigte Daten sind zu vernichten.
 2
 
 Die verantwortliche Behörde legt für jede Datensammlung fest, wann die Personendaten zu vernichten sind.
@@ -459,15 +464,15 @@ Die Auskunft kann soweit verweigert oder aufgeschoben werden, als ein Gesetz die
 Kann die Auskunft dem Gesuchsteller selber nicht erteilt werden, weil sie ihn
 zu stark belasten würde, so kann sie einer Person seines Vertrauens gegeben
 werden.
-Art. 23
-Berichtigung
-1
-Jede Person hat Anspruch darauf, dass unrichtige oder nicht notwendige Personendaten über sie berichtigt oder vernichtet werden.
 
 9
 
 152.04
 
+Art. 23
+Berichtigung
+1
+Jede Person hat Anspruch darauf, dass unrichtige oder nicht notwendige Personendaten über sie berichtigt oder vernichtet werden.
 2
 
 Bestreitet die verantwortliche Behörde die Unrichtigkeit, so hat sie die Richtigkeit der Personendaten zu beweisen. Die betroffene Person hat im Rahmen
@@ -488,16 +493,27 @@ Entscheid den von ihr bezeichneten Behörden und Dritten bekanntzugeben.
 Art. 25
 Haftung
 1
-Der Staat und die Gemeinden sowie Körperschaften, Anstalten und Private,
-soweit ihnen öffentliche Aufgaben übertragen sind, haften für den Schaden,
-den ihre Behörden, Organe, Angestellten und Beauftragten durch widerrechtliches Bearbeiten von Personendaten den betroffenen Personen zufügen.
-2
+Für den Schaden, den ihre Behörden, Organe, Angestellten und Beauftragten
+durch widerrechtliches Bearbeiten von Personendaten den betroffenen Personen zufügen, haften *
+a*
+b*
+c*
 
+der Kanton,
+die Gemeinden,
+Körperschaften, Anstalten und Private, soweit ihnen öffentliche Aufgaben
+übertragen sind,
+d * die Landeskirchen und ihre regionalen Einheiten.
+2
 Sofern es die Schwere der Verletzung rechtfertigt und diese nicht anders wieder gutgemacht werden kann, so besteht Anspruch auf Genugtuung.
 3
 
 Wurde der Schaden vorsätzlich oder grobfahrlässig verursacht, steht dem
 Ersatzpflichtigen der Rückgriff zu.
+
+152.04
+
+10
 
 5 Verfahren und Rechtsschutz
 Art. 26 *
@@ -514,11 +530,6 @@ Anfechtungsobjekte
 1
 Anfechtbar sind Verfügungen der verantwortlichen Behörde, insbesondere
 Bescheide über Gesuche nach Artikel 21–24 sowie deren Verweigern und Verzögern.
-
-152.04
-
-10
-
 Art. 29
 Behördenbeschwerde
 1
@@ -547,11 +558,22 @@ Die Amtsdauer der oder des Beauftragten beträgt vier Jahre.
 3
 
 Die kantonale Aufsichtsstelle ist administrativ der Justiz-, Gemeinde- und Kirchendirektion zugeordnet.
+
+1)
+
+Von der Redaktionskommission nach der Schlussabstimmung bereinigter Text
+
+11
+
+152.04
+
 Art. 33
-b Gemeinden und andere gemeinderechtliche Körperschaften
+
+b Gemeinden und andere gemeinderechtliche Körperschaften sowie Landeskirchen und ihre regionalen Einheiten *
 1
-Gemeinden und andere gemeinderechtliche Körperschaften bezeichnen für
-ihren Bereich eine eigene Aufsichtsstelle.
+Gemeinden und andere gemeinderechtliche Körperschaften sowie die
+Landeskirchen und ihre regionalen Einheiten bezeichnen für ihren Bereich eine
+eigene Aufsichtsstelle. *
 2
 
 Die kantonale Aufsichtsstelle übt die Oberaufsicht aus.
@@ -565,15 +587,6 @@ unabhängig. Sie ist nur der Verfassung und dem Gesetz verpflichtet.
 Für die Haushaltführung, die Ausgaben und Ausgabenbewilligungen sowie die
 Steuerung von Finanzen und Leistungen der kantonalen Aufsichtsstelle gilt die
 Gesetzgebung über die Steuerung von Finanzen und Leistungen, soweit dieses Gesetz keine besonderen Vorschriften enthält.
-
-1)
-
-Von der Redaktionskommission nach der Schlussabstimmung bereinigter Text
-
-11
-
-152.04
-
 3
 
 Die kantonale Aufsichtsstelle legt jährlich ihre Leistungsziele fest und leitet
@@ -585,8 +598,8 @@ Die kantonale Aufsichtsstelle entscheidet im Rahmen der mit dem Voranschlag bewi
 5
 
 Die Aufsichtsstellen der Gemeinden und der anderen gemeinderechtlichen
-Körperschaften müssen über hinreichende eigene Ausgabenbefugnisse verfügen, die nicht durch Anordnungen anderer Behörden eingeschränkt werden
-dürfen.
+Körperschaften sowie der Landeskirchen und ihrer regionalen Einheiten müssen über hinreichende eigene Ausgabenbefugnisse verfügen, die nicht durch
+Anordnungen anderer Behörden eingeschränkt werden dürfen. *
 Art. 33b * Besondere Rechnung der kantonalen Aufsichtsstelle
 1
 Die kantonale Aufsichtsstelle für Datenschutz führt eine Besondere Rechnung
@@ -596,6 +609,14 @@ Finanzen und Leistungen (FLG1)).
 
 In Abweichung von Artikel 36 Absatz 2 FLG regelt der Grosse Rat die Art und
 Weise der Rechnungsführung durch Dekret.
+1)
+
+BSG 620.0
+
+152.04
+
+12
+
 Art. 34 *
 Aufgaben
 1
@@ -604,32 +625,23 @@ a
 b
 c
 d
-e
-f
-g
-h
-i
-
-1)
 
 führt im Sinn von Artikel 18 das Register der Datensammlungen;
 überwacht die Anwendung der Vorschriften über den Datenschutz;
 nimmt die Vorabkontrollen nach Artikel 17a vor;
 behandelt Eingaben von Betroffenen betreffend die Missachtung von Vorschriften dieses Gesetzes als aufsichtsrechtliche Anzeigen;
+e
 berät die betroffenen Personen über ihre Rechte;
+f
 vermittelt zwischen betroffenen Personen und verantwortlichen Behörden;
+g
 berät die verantwortlichen Behörden in Fragen des Datenschutzes und
 macht Vorschläge zur Verbesserung;
+h
 überwacht die Datensicherung;
+i
 wahrt die Interessen von Personen, denen keine oder nur eine beschränkte Auskunft erteilt werden kann;
-BSG 620.0
-
-152.04
-
-12
-
 k
-
 nimmt Stellung zu Vorlagen über Erlasse und andere Massnahmen, soweit sie für den Datenschutz erheblich sind;
 l
 reicht auf Ersuchen von Verfügungs- und Rechtsmittelbehörden Vernehmlassungen zu Datenschutzfragen ein;
@@ -653,6 +665,11 @@ durchführen und sich Bearbeitungen vorführen lassen.
 
 Sie empfiehlt in Form eines mit einer Begründung versehenen Antrags die
 Beseitigung von Verstössen und Mängeln. *
+
+13
+
+152.04
+
 4
 
 Wenn die verantwortliche Behörde dem Antrag der Aufsichtsstelle gemäss Absatz 3 nicht oder nur zum Teil stattgeben will, erlässt sie innert 30 Tagen eine
@@ -671,11 +688,6 @@ Die Aufsichtsstelle ist hinsichtlich der Personendaten zur gleichen Verschwiegen
 2
 
 Im übrigen ist sie zur Verschwiegenheit verpflichtet, wenn die Natur der Angelegenheit oder besondere Vorschriften die Geheimhaltung erfordern.
-
-13
-
-152.04
-
 Art. 36a * Zusammenarbeit mit andern Körperschaften
 1
 Die kantonale Aufsichtsstelle kann zur Erfüllung ihrer Aufgaben gemäss Artikel 34 mit Datenschutzaufsichtsorganen anderer öffentlich-rechtlicher Körperschaften zusammenarbeiten.
@@ -699,10 +711,16 @@ insbesondere auch auf erkannte Mängel und wünschbare Änderungen hin. *
 In Fällen von allgemeinem Interesse informiert die kantonale Aufsichtsstelle
 die Öffentlichkeit, nach Orientierung des zuständigen Direktionsvorstehers bzw.
 des Staatsschreibers.
+
+152.04
+
+14
+
 3
 
-Die Gemeinden und andern gemeinderechtlichen Körperschaften regeln die
-Berichterstattung ihrer Aufsichtsstellen.
+Die Gemeinden und anderen gemeinderechtlichen Körperschaften sowie die
+Landeskirchen und ihre regionalen Einheiten regeln die Berichterstattung ihrer
+Aufsichtsstellen. *
 
 7 Schlussbestimmungen
 Art. 38 *
@@ -718,10 +736,6 @@ die Direktionen zum Erlass solcher Bestimmungen ermächtigen, soweit
 der Gegenstand der Regelung stark technischen Charakter hat oder rasch
 wechselnden Verhältnissen unterworfen oder von untergeordneter Bedeutung ist;
 die zuständige Stelle der Finanzdirektion zum Erlass von Verwaltungsverordnungen ermächtigen.
-
-152.04
-
-14
 
 Art. 39
 Inkrafttreten
@@ -774,6 +788,19 @@ Beschluss
 12.06.2009
 20.11.2012
 25.11.2015
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
 Inkrafttreten
 01.01.1988
@@ -805,6 +832,19 @@ Inkrafttreten
 01.08.2009
 01.06.2013
 01.06.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -836,6 +876,19 @@ Art. 33b
 Art. 2 Abs. 7
 Art. 26
 Art. 12 Abs. 2
+Art. 2 Abs. 6
+Art. 2 Abs. 6, a
+Art. 2 Abs. 6, b
+Art. 2 Abs. 6, c
+Art. 2 Abs. 7
+Art. 2 Abs. 7, a
+Art. 2 Abs. 7, b
+Art. 18 Abs. 1
+Art. 18 Abs. 5
+Art. 18 Abs. 5, b
+Art. 25 Abs. 1
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
 
 Änderung
 Erstfassung
@@ -867,6 +920,19 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 1986 d 108 | f 112
@@ -898,17 +964,79 @@ BAG-Fundstelle
 09-61
 13-23
 16-035
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
 
 152.04
+Beschluss
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
 16
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
+Art. 33
+Art. 33 Abs. 1
+Art. 33a Abs. 5
+Art. 37 Abs. 3
+
+Änderung
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+
+17
+
+152.04
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Erlasstitel
 Art. 2 Abs. 3
+Art. 2 Abs. 6
+Art. 2 Abs. 6, a
+Art. 2 Abs. 6, b
+Art. 2 Abs. 6, c
 Art. 2 Abs. 7
+Art. 2 Abs. 7
+Art. 2 Abs. 7, a
+Art. 2 Abs. 7, b
 Art. 4 Abs. 2, c
 Art. 12 Abs. 2
 Art. 14a
@@ -916,30 +1044,43 @@ Art. 15
 Art. 15 Abs. 1
 Art. 17a
 Art. 18 Abs. 1
+Art. 18 Abs. 1
 Art. 18 Abs. 3
 Art. 18 Abs. 4
 Art. 18 Abs. 5
+Art. 18 Abs. 5
+Art. 18 Abs. 5, b
+Art. 25 Abs. 1
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
 Art. 26
 Art. 27
 Art. 30
 Art. 31
 Art. 32
+Art. 33
+Art. 33 Abs. 1
 Art. 33a
+Art. 33a Abs. 5
 Art. 33b
 Art. 34
 Art. 35
 Art. 35 Abs. 3
-Art. 35 Abs. 4
-Art. 35 Abs. 5
-Art. 36a
-Art. 37 Abs. 1
-Art. 38
 
 Beschluss
 19.02.1986
 28.11.2006
 31.03.2008
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 12.06.2009
+21.03.2018
+21.03.2018
+21.03.2018
 31.03.2008
 25.11.2015
 31.03.2008
@@ -947,22 +1088,28 @@ Beschluss
 31.03.2009
 31.03.2008
 31.03.2008
+21.03.2018
 31.03.2008
 31.03.2008
 31.03.2008
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 20.11.2012
 31.03.2008
 15.03.1995
 31.03.2008
 31.03.2008
+21.03.2018
+21.03.2018
 31.03.2008
+21.03.2018
 11.06.2009
 31.03.2008
-31.03.2008
-31.03.2008
-31.03.2008
-31.03.2008
-05.06.2002
 31.03.2008
 31.03.2008
 
@@ -970,7 +1117,14 @@ Inkrafttreten
 01.01.1988
 01.07.2007
 01.12.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2009
+01.01.2020
+01.01.2020
+01.01.2020
 01.12.2008
 01.06.2016
 01.12.2008
@@ -978,22 +1132,28 @@ Inkrafttreten
 01.01.2010
 01.12.2008
 01.12.2008
+01.01.2020
 01.12.2008
 01.12.2008
 01.12.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.06.2013
 01.12.2008
 01.01.1997
 01.12.2008
 01.12.2008
+01.01.2020
+01.01.2020
 01.12.2008
+01.01.2020
 01.04.2011
 01.12.2008
-01.12.2008
-01.12.2008
-01.12.2008
-01.12.2008
-01.01.2003
 01.12.2008
 01.12.2008
 
@@ -1005,11 +1165,26 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 Titel geändert
 geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -1017,22 +1192,27 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+Titel geändert
+geändert
 eingefügt
+geändert
 eingefügt
 geändert
 Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 geändert
 
 BAG-Fundstelle
 1986 d 108 | f 112
 07-50
 08-102
+18-062
+18-062
+18-062
+18-062
 09-61
+18-062
+18-062
+18-062
 08-102
 16-035
 08-102
@@ -1040,21 +1220,69 @@ BAG-Fundstelle
 09-146
 08-102
 08-102
+18-062
 08-102
 08-102
 08-102
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
 13-23
 08-102
 95-65
 08-102
 08-102
+18-062
+18-062
 08-102
+18-062
 09-147
 08-102
 08-102
 08-102
+
+152.04
+Element
+Art. 35 Abs. 4
+Art. 35 Abs. 5
+Art. 36a
+Art. 37 Abs. 1
+Art. 37 Abs. 3
+Art. 38
+
+18
+Beschluss
+31.03.2008
+31.03.2008
+05.06.2002
+31.03.2008
+21.03.2018
+31.03.2008
+
+Inkrafttreten
+01.12.2008
+01.12.2008
+01.01.2003
+01.12.2008
+01.01.2020
+01.12.2008
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
 08-102
 08-102
 02-69
 08-102
+18-062
 08-102
