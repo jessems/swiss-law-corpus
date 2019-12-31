@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "131.1"
 title: "Gesetz über die Gesetzessammlung und das Amtsblatt"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/131.1/versions/82/show_as_json"
+version: "2020-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/131.1/versions/1654/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13163"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Gesetz<br>über die Gesetzessammlung und das Amtsblatt
 
-(Publikationsgesetz)
+(Publikationsgesetz, kPublG)
 
-vom 26.05.2000 (Stand 01.01.2011)
+vom 26.05.2000 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -126,7 +126,7 @@ beschliesst:
 - c. in einem anderen Format veröffentlicht werden müssen;
 - d. ein Gesetz dies anordnet.
 
-<sup>2</sup> Die Publikation einer interkantonalen Vereinbarung oder eines Erlasses einer interkantonalen Organisation kann ausserdem auf die Angabe von Titel und Fundstelle oder Bezugsquelle beschränkt werden, wenn sie:
+<sup>2</sup> Die Publikation einer interkantonalen Vereinbarung oder eines Erlasses einer interkantonalen Organisation kann ausserdem auf die Angabe von Titel und/oder Fundstelle bzw. Bezugsquelle beschränkt werden, wenn sie: \*
 
 - a. durch den Bund oder eine interkantonale Organisation in schriftlicher oder elektronischer Form veröffentlicht wird;
 - b. in einem in der Schweiz zugänglichen offiziellen Organ veröffentlicht ist;
@@ -232,7 +232,8 @@ geändert durch:
 - das Gesetz über das Entlastungsprogramm (GAP) für den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. Januar 2005, Art. 15 Abs. 2 seit 1. März 2005 (OGS 2004, 73),
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13 und 25),
 - die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
-- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 3. und OGS 2010, 41)
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 3. und OGS 2010, 41),
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 31), Botschaft und Vorlage des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.04), in Kraft seit 1. Januar 2020 (OGS 2019, 40)
 
 OGS 2000, 32
 
@@ -273,6 +274,7 @@ OGS 2000, 32
 | 25.11.2008 | 01.01.2009 | Art. 13 Abs. 1 | geändert | OGS 2008, 98 |
 | 21.05.2010 | 01.01.2010 | Art. 12 Abs. 3 | geändert | OGS 2010, 33 |
 | 21.05.2010 | 01.01.2011 | Art. 13 Abs. 1 | geändert | OGS 2010, 33 |
+| 28.06.2019 | 01.01.2020 | Art. 11 Abs. 2 | geändert | OGS 2019, 31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -294,6 +296,7 @@ OGS 2000, 32
 | Titel 2. | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 9 | 15.03.2007 | 01.08.2007 | totalrevidiert | OGS 2007, 13 |
 | Art. 11 | 15.03.2007 | 01.08.2007 | totalrevidiert | OGS 2007, 13 |
+| Art. 11 Abs. 2 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 31 |
 | Titel 3. | 15.03.2007 | 01.08.2007 | eingefügt | OGS 2007, 13 |
 | Art. 11a | 15.03.2007 | 01.08.2007 | eingefügt | OGS 2007, 13 |
 | Art. 11b | 15.03.2007 | 01.08.2007 | eingefügt | OGS 2007, 13 |
