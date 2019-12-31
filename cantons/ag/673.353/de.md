@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.353"
 title: "Reglement über die Einschätzung und Schadenerledigung bei Gebäuden"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.353/versions/2106/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.353/versions/2802/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32077"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Einschätzung und Schadenerledigung bei Gebäuden
 
 (Schätzungsreglement)
 
-Vom 07.12.2007 (Stand 01.01.2015)
+Vom 07.12.2007 (Stand 01.01.2020)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherungsanstalt,
 
@@ -78,11 +78,15 @@ beschliesst:
 
 <sup>1</sup> Sollen Bestandteile der Liegenschaft, auf der das Gebäude steht, gestützt auf § 33 Abs. 2 lit. a GebVG freiwillig mitversichert werden (Umgebungsversicherung), sind sie im Schätzungsprotokoll mit Wertangabe aufzuführen.
 
-<sup>2</sup> Zusätzliche Aufräumungskosten können, soweit sie in der Grunddeckung nicht enthalten sind, als feste Summe oder in Prozenten der Versicherungssumme vereinbart werden.
+<sup>2</sup> Zusätzliche Aufräumungskosten können, soweit sie in der Grunddeckung nicht enthalten sind, freiwillig versichert werden (Aufräumungskostenversicherung). \*
+
+<sup>3</sup> Die Entschädigung für die Aufräumungskostenversicherung ist auf maximal den für das versicherte Gebäude festgelegten Versicherungswert beschränkt. \*
+
+<sup>4</sup> Bei Abbruchobjekten ist die Entschädigung für die Aufräumungskostenversicherung auf maximal den für das versicherte Gebäude festgelegten Versicherungswert beschränkt, den es vor der Einschätzung als Abbruchobjekt hatte. \*
 
 ###### § 8
 
-<sup>1</sup> Der Neuwert des Gebäudes errechnet sich durch Multiplikation der ermittelten Summe der kostenverursachenden Einheiten (Kubikinhalt) mit den Kosten je Einheit (Kubikmeterpreis).
+<sup>1</sup> Der Neuwert des Gebäudes errechnet sich durch Multiplikation der ermittelten Summe der kostenverursachenden Einheit (Geschossfläche) mit den Kosten je Einheit (Quadratmeterpreis). \*
 
 <sup>2</sup> Der für das Gebäude beziehungsweise für die einzelnen Gebäudeteile massgebliche Einheitspreis richtet sich nach den Aufwendungen für Bauten mit gleicher Bauweise. Massgebend sind die mittleren Reproduktionskosten, welche am Standort des Gebäudes gelten. Zu berücksichtigen sind dabei auch Transportkosten, die durch Höhenlage, Entfernungen und Transporterschwernisse bedingt sind.
 
@@ -94,7 +98,7 @@ beschliesst:
 
 <sup>1</sup> Das Schätzungsergebnis ist mit vorhandenen Bauabrechnungen zu vergleichen. Im Einzelfall ausnahmsweise günstige Erstellungskosten (besondere Preisvergünstigungen, Abgebote, Eigenlieferungen und Eigenleistungen usw.) wie auch ungewöhnlich hohe Baukosten (zum Beispiel zufolge Umdispositionen bei der Planung und Überbauung), die auf ausserordentliche Umstände zurückgehen und die sich bei einem allfälligen Wiederaufbau nicht wiederholen, sind nicht zu berücksichtigen.
 
-<sup>2</sup> Die kostenverursachende Einheit ist der Kubikmeter umbauten Raumes.
+<sup>2</sup> Die kostenverursachende Einheit ist der Quadratmeter allseitig umschlossener und überdeckter Grundrissfläche der zugänglichen Geschosse einschliesslich der Konstruktionsflächen (Geschossfläche). \*
 
 <sup>3</sup> Wo einzelne Gebäudeteile hinsichtlich Bauart, Ausbau, Alter oder Zustand Unterschiede aufweisen, ist die Schätzung der einzelnen Gebäudeteile vorzunehmen.
 
@@ -164,13 +168,17 @@ beschliesst:
 
 <sup>3</sup> Vergütet werden auch Schäden an baulichen Umgebungsarbeiten, wobei nur der Zeitwert vergütet wird, wenn keine Neuwertversicherung bei der Aargauischen Gebäudeversicherung (AGV) besteht.
 
-# 5. Publikation, Inkrafttreten, Aufhebung bisherigen Rechts
+# 5. Schluss- und Übergangsbestimmungen \*
 
 ###### § 18
 
 <sup>1</sup> Dieses Reglement tritt rückwirkend auf den 1. Januar 2008 in Kraft und ersetzt das Reglement über die Einschätzung und Schadenerledigung bei Gebäuden (Schätzungsreglement) vom 25. Oktober 1996[^2].
 
 <sup>2</sup> Dieses Reglement ist in der Gesetzessammlung zu publizieren.
+
+###### § 19 \* Übergangsbestimmung zur Änderung vom 30. August 2019
+
+<sup>1</sup> Gebäude, die nach Kubikinhalt und Kubikmeterpreis geschätzt sind, werden nur bei einer neuen Schätzung nach Geschossfläche und Quadratmeterpreis geschätzt.
 
 Aarau, 7. Dezember 2007
 
@@ -200,6 +208,13 @@ Rickenbach
 | 20.03.2015 | 01.01.2015 | § 2 Abs. 2 | geändert | 2015/3-09 |
 | 20.03.2015 | 01.01.2015 | § 3 Abs. 3 | geändert | 2015/3-09 |
 | 20.03.2015 | 01.01.2015 | § 13 Abs. 3 | geändert | 2015/3-09 |
+| 18.03.2019 | 01.01.2020 | § 7 Abs. 2 | geändert | 2019/7-02 |
+| 18.03.2019 | 01.01.2020 | § 7 Abs. 3 | eingefügt | 2019/7-02 |
+| 18.03.2019 | 01.01.2020 | § 7 Abs. 4 | eingefügt | 2019/7-02 |
+| 30.08.2019 | 01.01.2020 | § 8 Abs. 1 | geändert | 2019/7-05 |
+| 30.08.2019 | 01.01.2020 | § 9 Abs. 2 | geändert | 2019/7-05 |
+| 30.08.2019 | 01.01.2020 | Titel 5. | geändert | 2019/7-05 |
+| 30.08.2019 | 01.01.2020 | § 19 | eingefügt | 2019/7-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -212,7 +227,14 @@ Rickenbach
 | § 2 Abs. 1 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
 | § 2 Abs. 2 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
 | § 3 Abs. 3 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| § 7 Abs. 2 | 18.03.2019 | 01.01.2020 | geändert | 2019/7-02 |
+| § 7 Abs. 3 | 18.03.2019 | 01.01.2020 | eingefügt | 2019/7-02 |
+| § 7 Abs. 4 | 18.03.2019 | 01.01.2020 | eingefügt | 2019/7-02 |
+| § 8 Abs. 1 | 30.08.2019 | 01.01.2020 | geändert | 2019/7-05 |
+| § 9 Abs. 2 | 30.08.2019 | 01.01.2020 | geändert | 2019/7-05 |
 | § 13 Abs. 3 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| Titel 5. | 30.08.2019 | 01.01.2020 | geändert | 2019/7-05 |
+| § 19 | 30.08.2019 | 01.01.2020 | eingefügt | 2019/7-05 |
 
 [^1]: SAR 673.100
 [^2]: AGS 1996 S. 430
