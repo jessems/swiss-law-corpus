@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/100972/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/100975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ format: "pdf"
 
 Verordnung
 über das Verfahren bei Boden- und Waldverbesserungen (VBWV)
-vom 05.11.1997 (Stand 01.01.2014)
+vom 05.11.1997 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 33 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni
 1997 (KLwG1)), Artikel 17 des Kantonalen Waldgesetzes vom 5. Mai 1997
 (KWaG2)) und Artikel 34 des Gesetzes vom 16. Juni 1997 über das Verfahren
-bei Boden- und Waldverbesserungen (VBWG3)),
+bei Boden- und Waldverbesserungen (VBWG 3)),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 
@@ -36,7 +36,8 @@ Zuständigkeit
 Die Abteilung Strukturverbesserungen und Produktion (ASP) ist die zuständige Stelle der Volkswirtschaftsdirektion für Bodenverbesserungen. *
 2
 
-Das Amt für Wald (KAWA) ist die zuständige Stelle der Volkswirtschaftsdirektion für Waldverbesserungen.
+Das Amt für Wald und Naturgefahren (AWN) ist die zuständige Stelle der
+Volkswirtschaftsdirektion für Waldverbesserungen. *
 3
 
 Bei gemischten Unternehmen bezeichnen die beiden Amtsstellen nach gegenseitiger Absprache die zuständige Stelle.
@@ -77,7 +78,7 @@ Initianten anderer Unternehmen zusichern.
 Art. 4
 Zusicherung
 1
-Für jedes Unternehmen, das nach dem VBWG2) durchgeführt werden soll, ist
+Für jedes Unternehmen, das nach dem VBWG 2) durchgeführt werden soll, ist
 der zuständigen Stelle eine Vorstudie einzureichen.
 2
 
@@ -564,7 +565,8 @@ und der damit zusammenhängenden Rechtsänderungen einzureichen.
 Art. 38
 Rückgabe von übriggebliebenem Land *
 1
-Bleibt nach Abschluss des Unternehmens Land übrig und ist es für den Unterhalt entbehrlich, soll es übernahmewilligen Mitgliedern der Trägerin gegen angemessenes Entgelt abgegeben werden. Ausnahmsweise kann die Trägerin
+Bleibt nach Abschluss des Unternehmens Land übrig und ist es für den Unterhalt entbehrlich, soll es übernahmewilligen Mitgliedern der Trägerin gegen
+angemessenes Entgelt abgegeben werden. Ausnahmsweise kann die Trägerin
 anders beschliessen. *
 
 4.2 Besondere Vorschriften für Zusammenlegungen
@@ -878,6 +880,7 @@ Beschluss
 30.04.2014
 30.04.2014
 30.04.2014
+23.10.2019
 
 Inkrafttreten
 01.01.1998
@@ -903,6 +906,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2020
 
 Element
 Erlass
@@ -928,6 +932,7 @@ Art. 35 Abs. 2
 Art. 35 Abs. 3
 Art. 38
 Art. 38 Abs. 1
+Art. 2 Abs. 2
 
 Änderung
 Erstfassung
@@ -952,6 +957,7 @@ eingefügt
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -978,6 +984,7 @@ BAG-Fundstelle
 14-47
 14-47
 14-47
+19-069
 
 19
 
@@ -988,6 +995,7 @@ Element
 Erlass
 Art. 2 Abs. 1
 Art. 2 Abs. 1
+Art. 2 Abs. 2
 Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 11
@@ -1013,6 +1021,7 @@ Beschluss
 05.11.1997
 27.01.1999
 30.04.2014
+23.10.2019
 27.01.1999
 30.04.2014
 25.10.2006
@@ -1038,6 +1047,7 @@ Inkrafttreten
 01.01.1998
 01.01.1999
 01.01.2014
+01.01.2020
 01.01.1999
 01.01.2014
 28.03.2006
@@ -1066,6 +1076,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1088,6 +1099,7 @@ BAG-Fundstelle
 97-114
 99-20
 14-47
+19-069
 99-20
 14-47
 06-122
