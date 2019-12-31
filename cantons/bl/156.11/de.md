@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "156.11"
 title: "Verordnung über Schulvergütungen an den Schulen des Kantons Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/11842/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/206521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3029"
 format: "pdf"
 ---
@@ -16,7 +16,8 @@ format: "pdf"
 Verordnung
 über Schulvergütungen an den Schulen des Kantons
 Basel-Landschaft
-Vom 15. März 2005 (Stand 1. Januar 2018)
+Vom 15. März 2005 (Stand 1. Januar 2020)
+
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeines
@@ -33,14 +34,17 @@ den Pool für Schulorganisation und Schulentwicklung, darin:
 die Vergütung Dritter für die Ausübung bestimmter Tätigkeiten an
 den Schulen (Zusatztätigkeiten);
 2.
-die Vergütung ausserhalb des Berufsauftrags übernommener Tätigkeiten der Lehrperson (Spezialfunktionen) mit Ausnahme der Stundenplanlegung Sekundarstufe I und II sowie der Informatikbetreuung
-Sekundarstufe I;
+die Vergütung ausserhalb des Berufsauftrags übernommener Tätigkeiten der Lehrperson (Spezialfunktionen) mit Ausnahme der Stundenplanlegung Sekundarstufe I und II sowie der Informatikbetreuung Sekundarstufe I;
 b.
 die Leistung von Mehrlektionen;
 c.
 die Stundenplanlegung der Sekundarstufen I und II;
+*
 d.
-die Informatikbetreuung der Sekundarstufe I.
+die Informatikbetreuung der Sekundarstufe I;
+e. * die Betreuung in ihrer schulischen bzw. beruflichen Laufbahn gefährdeter
+Schülerinnen und Schüler gemäss Schulprogramm der Sekundarschule
+bzw. der berufsbildenden Schule mit dualem Beschulungsauftrag.
 § 2
 Leistungsabgeltung
 1
@@ -63,8 +67,8 @@ GS 35.0478
 § 3
 Auslagenersatz
 1
-Der Auslagenersatz erfolgt gemäss der Verordnung vom 15. Juni 1999 1) über
-den Auslagenersatz.
+Der Auslagenersatz erfolgt gemäss der Verordnung über den Auslagenersatz
+vom 15. Juni 19991).
 § 4
 Zusatztätigkeiten
 1
@@ -79,7 +83,7 @@ Die Schulleitungen vereinbaren mit der Lehrperson die Art der Leistungsabgeltung
 3
 Die Vergütungen, wie auch die Entlastungen gelten in der Regel pro Schuljahr.
 4
-Die Schulleitungen führen so genannte Stundenbuchhaltungen.
+Die Schulleitungen führen sogenannte Stundenbuchhaltungen.
 5
 Der Schulträger trägt die Kosten. Die Aufteilung erfolgt gemäss Finanzausgleichsgesetz.
 § 5
@@ -106,7 +110,7 @@ Mehrlektionen sind in der Regel über eine zeitliche Kompensation im folgenden S
 6
 Bei Anstellungen an verschiedenen Schulen mit verschiedenen Pflichtlektionenzahlen erfolgt die Berechnung allfälliger Mehrlektionen aus dem Verhältnis
 der Lektionen an anderen Schulen zu den Pflichtlektionen am Hauptschulort.
-1) GS 33.0691, SGS 153.15
+1) SGS 153.15
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -116,6 +120,8 @@ GS 35.0478
 
 156.11
 
+7
+
 Können bezahlte Mehrlektionen wegen Arbeitsunfähigkeit infolge Krankheit
 oder Unfalls, sowie während der Dauer eines Einsatzes im Rahmen von öffentlichen Dienstleistungen, sowie während der Dauer vom Arbeitgeber nicht angeordneter Absenzen, nicht geleistet werden, besteht nach einer Abwesenheit
 von 1 Woche kein Anspruch mehr auf Vergütung. Bei Abwesenheit aus den
@@ -124,9 +130,7 @@ gleichen Gründen während der zeitlichen Kompensation darf die Stundenbuchhaltu
 Entlastungslektionen können innerhalb des Pensums bei Übernahme von
 anderen Aufgaben innerhalb des Schulbereiches gewährt werden.
 9
-Bei Entlastungen aller Art werden keine Mehrlektionen vergütet. Sie sind zeitlich zu kompensieren.
-7
-
+Bei Entlastungen aller Art werden keine Mehrlektionen vergütet. Sie sind zeit lich zu kompensieren.
 § 7
 Berechnungen
 1
@@ -147,30 +151,30 @@ Schulpool, Grösse
 1
 Die Schulträger leisten den Schulen für Tätigkeiten, die zusätzlich zur Unterrichtserteilung erbracht werden, die folgenden Beiträge.
 2
-Die Vergütung für die Kindergärten und Primarschulen beträgt CHF 690 für
+Die Vergütung für die Kindergärten und Primarschulen beträgt CHF 690.– für
 jede Klasse. *
 3
 Die Vergütung für die Sekundarstufe I und II beträgt:
 a.
 Sockel
-CHF 5'000;
+CHF 5'000.–;
 b. * pro Klasse für Sekundarstufe I
-CHF 1‘400;
+CHF 1‘400.–;
 c. * pro Klasse für Vollzeitschulen an der Sekundarstufe II
-CHF 1‘650;
+CHF 1‘650.–;
 *
 d.
-pro Klasse für duale Berufsfachschulen der Sekundarstufe II CHF 1‘150.
+pro Klasse für duale Berufsfachschulen der Sekundarstufe II CHF 1‘150.–.
 4
 Die Vergütungen können in Entlastungslektionen umgerechnet werden.
 5
 Die jährlichen Entlastungslektionen werden wie folgt angerechnet:
 a.
 für die Primarschule
-CHF 3'600;
+CHF 3'600.–;
 b.
 für die Sekundarstufe I
-CHF 4'500;
+CHF 4'500.–;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -181,15 +185,15 @@ GS 35.0478
 
 c.
 für die Sekundarstufe II
-CHF 5'900.
+CHF 5'900.–.
 6
 Für präventive und gesundheitsfördernde Massnahmen erhält jede Schule
 der Primarschulstufe, der Sekundarstufe I und II folgende Beträge:
 a.
-bis zu 9 Klassen einen Sockelbetrag von CHF 1'000, ab 10 Klassen einen
-Sockelbetrag von CHF 2'000;
+bis zu 9 Klassen einen Sockelbetrag von CHF 1'000.–, ab 10 Klassen
+einen Sockelbetrag von CHF 2'000.–;
 b.
-pro Klasse den Betrag von CHF 300.
+pro Klasse den Betrag von CHF 300.–.
 § 10
 Schulpool, Verteilung und Rechenschaft
 1
@@ -202,30 +206,30 @@ Informatikbetreuung
 1
 An den Schulen der Sekundarstufe I wird den Schulleitungen für die Informatikbetreuung folgende Vergütung ausgerichtet:
 a.
-CHF 4'500 pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2. - 4. Klassenzüge bis 9 Klassen und mindestens 13 Computern (exklusive Peripheriegeräte);
+CHF 4'500.– pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2.–4. Klassenzüge bis 9 Klassen und mindestens 13 Computern (exklusive Peripheriegeräte);
 b.
-CHF 9'000 pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2. - 4. Klassenzüge ab 10 Klassen und mehr als 20 Computern (exklusive Peripheriegeräte).
+CHF 9'000.– pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2.–4. Klassenzüge ab 10 Klassen und mehr als 20 Computern (exklusive Peripheriegeräte).
 § 12
 Gesamtstundenplan
 1
-Für die Aufstellung des Gesamtstundenplanes auf der Sekundarstufe I und
-auf der Sekundarstufe II wird eine Lektionenentlastungen gewährt.
+Für die Aufstellung des Gesamtstundenplans auf der Sekundarstufe I und auf
+der Sekundarstufe II wird eine Lektionenentlastung gewährt.
 2
 Die Entlastung beträgt:
 a.
-für 1-9 Klassen
+für 1–9 Klassen
 1 Lektion;
 b.
-für 10-29 Klassen
+für 10–29 Klassen
 2 Lektionen;
 c.
-für 30-49 Klassen
+für 30–49 Klassen
 3 Lektionen;
 d.
-für 50-69 Klassen
+für 50–69 Klassen
 4 Lektionen;
 e.
-für 70-89 Klassen
+für 70–89 Klassen
 5 Lektionen;
 f.
 für 90 und mehr Klassen
@@ -234,8 +238,8 @@ für 90 und mehr Klassen
 Für die Berechnung der Entlastung an den Gymnasien werden die Klassen
 der beiden Semester zusammengezählt.
 4
-Die der Schule zustehenden Mittel für die Aufstellung des Gesamtstundenplans können nach den Ansätzen in § 9 Absatz 4 und den Entlastungslektionen
-gemäss § 12 Absatz 2 dem Schulpool zugeführt werden.
+Die der Schule zustehenden Mittel für die Aufstellung des Gesamtstundenplans können nach den Ansätzen in § 9 Abs. 4 und den Entlastungslektionen
+gemäss § 12 Abs. 2 dem Schulpool zugeführt werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -245,18 +249,19 @@ GS 35.0478
 
 156.11
 
-Für die Aufstellung des Gesamtstundenplanes an den Primarschulen und den
-Kindergärten wird keine besondere Entlastung gewährt. Die Tätigkeit wird mit
-dem Schulpool gemäss § 9 Absatz 2 abgegolten.
 5
+
+Für die Aufstellung des Gesamtstundenplans an den Primarschulen und den
+Kindergärten wird keine besondere Entlastung gewährt. Die Tätigkeit wird mit
+dem Schulpool gemäss § 9 Abs. 2 abgegolten.
 
 3 Abgeltung anderer Leistungen
 § 13
 Betreuung technischer Einrichtungen
 1
-An Schulen der Sekundarstufe II können die Schulleitungen Lehrkräfte beauftragen, die Betreuung technischer Einrichtungen - sofern dies nicht durch schuleigenes oder externes Fachpersonal erfolgt - zu übernehmen. Vergütungen
-oder Entlastungen für diese Aufgaben sind schulindividuell festzulegen und
-dem Schulpool zu belasten oder dem Berufsauftrag anzurechnen.
+An Schulen der Sekundarstufe II können die Schulleitungen Lehrkräfte beauftragen, die Betreuung technischer Einrichtungen – sofern dies nicht durch
+schuleigenes oder externes Fachpersonal erfolgt – zu übernehmen. Vergütungen oder Entlastungen für diese Aufgaben sind schulindividuell festzulegen
+und dem Schulpool zu belasten oder dem Berufsauftrag anzurechnen.
 2
 An Schulen der Sekundarstufe I, der Primarstufe und des Kindergartens erfolgt die Vergütung oder Entlastung ausschliesslich aus dem Schulpool oder
 wird dem Berufsauftrag angerechnet.
@@ -266,13 +271,13 @@ Auslagenersatz für Arbeitswochen, Schullager, Klassenaustausch, Sprachaufenthal
 1
 Als Auslagenersatz für Arbeitswochen, Klassenaustausch und Sprachaufenthalt, die ausserhalb des eigenen Schulorts durchgeführt werden, wird den
 höchstens 2 Lehrpersonen pro Klasse Auslagenersatz gemäss der Verordnung
-vom 15. Juni 19991) über den Auslagenersatz gewährt.
+über den Auslagenersatz vom 15. Juni 19991) gewährt.
 2
 Für Schullager wird den Leitern und Leiterinnen (maximal 2 pro Klasse) pro
-Woche und Person CHF 200 für Unterkunft und Verpflegung vergütet.
+Woche und Person CHF 200.– für Unterkunft und Verpflegung vergütet.
 3
 Die Schulleitungskonferenzen der Sekundarstufe II legen Kostenobergrenzen
-fest. Für Bildungsreisen wird den höchstens 2 Lehrpersonen pro Klasse Auslagenersatz bis zu maximal CHF 700 entschädigt.
+fest. Für Bildungsreisen wird den höchstens 2 Lehrpersonen pro Klasse Auslagenersatz bis zu maximal CHF 700.– entschädigt.
 § 14a * Auslagenersatz für die Nutzung privater Informatikmittel
 1
 Für die Nutzung privater Informatikmittel als Arbeitsinstrumente erhalten die
@@ -280,40 +285,40 @@ Lehrpersonen der Sekundarstufen I und II pro Schuljahr einen Pauschalbeitrag.
 2
 Der Pauschalbeitrag beträgt pro Schuljahr:
 a.
-bei einem Pensum von 51 bis 100%
-CHF 200;
+bei einem Pensum von 51–100 %
+CHF 200.–;
 b.
-bei einem Pensum von 15 bis 50%
-CHF 100;
+bei einem Pensum von 15–50 %
+CHF 100.–;
 c.
-bei einem Pensum von weniger als 15%
-CHF 50.
+bei einem Pensum von weniger als 15 %
+CHF 50.–.
 
-1) GS 33.0691, SGS 153.15
+1) SGS 153.15
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
 
-156.11
-
 6
 
+156.11
+
+2bis
+
 Mitglieder der Schulleitungen der Sekundarstufen I und II erhalten für die
-Nutzung privater Mobilfunkgeräte einen Pauschalbeitrag von CHF 200 pro
+Nutzung privater Mobilfunkgeräte einen Pauschalbeitrag von CHF 200.– pro
 Schuljahr, erstmals für das Schuljahr 2016/17. Davon ausgenommen sind Mitarbeiter und Mitarbeiterinnen, denen der Kanton ein entsprechendes Gerät zur
 Verfügung stellt. *
 3
 Voraussetzungen für die Ausrichtung des Beitrags sind die Einhaltung der
 Mindestanforderungen für den Einsatz privater Geräte, welche durch das Steuergremium Schulinformatik (SGSI) erlassen werden, sowie die Unterzeichnung
 der entsprechenden Weisung.
-2bis
-
 § 15
 Mehrjahrgangsklassenunterricht
 1
-Für den Unterricht an einer Mehrjahrgangsklasse der Primarschule, ausgenommen Kleinklassen, werden bei 2-3 Schuljahrgängen 1 Mehrlektion und bei
-4-5 Schuljahrgängen 2 Mehrlektionen vergütet.
+Für den Unterricht an einer Mehrjahrgangsklasse der Primarschule, ausgenommen Kleinklassen, werden bei 2–3 Schuljahrgängen 1 Mehrlektion und bei
+4–5 Schuljahrgängen 2 Mehrlektionen vergütet.
 2
 Der Anspruch besteht nur dann, wenn die Klasse aus 14 oder mehr Schülerinnen und Schülern besteht.
 § 16
@@ -323,12 +328,47 @@ Betreuung
 2
 Im Bereich der Volksschule ist der Betrag durch das Amt für Volksschulen, im
 Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
+3
+Die Schulen der Sekundarstufe I erhalten für die Betreuung der in der schulischen Laufbahn gefährdeten Schülerinnen und Schüler jährlich 300 Stellenprozente. Davon entfallen auf die einzelnen Schulen: *
+a.
+ein Sockelbeitrag von 1 Lektion je Sekundarschulstandort bzw. Schulanlage;
+b.
+zusätzliche Lektionen in Abhängigkeit der Anzahl Klassen des Vorjahres.
+4
+Die berufsbildenden Schulen erhalten für die Betreuung der in der beruflichen
+Laufbahn gefährdeten Lernenden: *
+a.
+einen Sockelbeitrag von 1 Lektion, sofern die Schule im dualen Bereich
+tätig ist;
+b.
+zusätzliche Lektionen in Abhängigkeit der Zahl der dual ausgebildeten
+Lernenden:
+1.
+ab 500 Lernenden 1 Lektion;
+2.
+ab 1'000 Lernenden 2 Lektionen;
+3.
+ab 1'500 Lernenden 3 Lektionen;
+4.
+ab 2'000 Lernenden 4 Lektionen.
+5
+Die Budgetierung und das Controlling obliegen dem Amt für Volksschulen
+bzw. dem Amt für Berufsbildung und Berufsberatung. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0478
+
+156.11
+
+7
 § 17
 
 Expertinnen und Experten, Ressortleitende und Fachschaftsdelegierte *
 
+1
+
 ... *
-2
 ... *
 3
 ... *
@@ -340,41 +380,32 @@ in halben Stunden abzurechnen.
 6
 Die Tätigkeit der Fachexpertinnen und Fachexperten im Bereich der weiterführenden Schulen sowie der Fachschaftsdelegierten an den Gymnasien, die
 im Schuldienst tätig sind, wird entsprechend der Besoldungseinreihung vergütet. Diese Vergütung kann in Entlastung umgewandelt werden. Für die Umwandlung in Unterrichtslektionen ist § 8 massgebend. *
-1
+2
 
 § 18
+Referate
 1
-... *
+*
+...
 2
 ... *
 3
 ... *
-
-Referate
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0478
-
-7
-
-156.11
-
+4
 Mitarbeitende des Kantons erhalten keine Vergütung. Teilzeitbeschäftigten im
 kantonalen Dienst, sofern sie nicht im Rahmen ihres Amtsauftrages handeln,
 kann eine solche ausgerichtet werden.
 5
 Im Bereich der Volksschule ist der Betrag durch das Amt für Volksschulen, im
 Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
-4
 
 4 Weitere Bestimmungen
 § 19
 Ausgleich
 1
 Für die in dieser Verordnung aufgeführten und gestützt auf diese Verordnung
-zur Anwendung kommenden Beträge gilt die im Personaldekret vom 8. Juni
-20001), Anhang II, aufgeführte Lohntabelle 2005 als 100% Basis.
+zur Anwendung kommenden Beträge gilt die im Personaldekret vom
+8. Juni 20001), Anhang II, aufgeführte Lohntabelle 2005 als 100-%-Basis.
 2
 Wird die im Personaldekret, Anhang II, aufgeführte Lohntabelle auf den 1. Januar eines Jahres erhöht, erhöhen sich auf den gleichen Zeitpunkt hin auch die
 in dieser Verordnung aufgeführten Beträge um den gleichen Prozentsatz.
@@ -385,17 +416,28 @@ Aufgehoben werden:
 a.
 die Verordnung vom 14. Januar 19922) über Schulvergütungen an den
 Volksschulen;
+1) SGS 150.1
+2) GS 31.15
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0478
+
+8
+
+156.11
+
 b.
+
 die Verordnung vom 7. November 19953) über Schulvergütungen an den
 weiterführenden Schulen und den Berufsschulen.
+
 § 21
 Inkraftreten
 1
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-1) GS 33.1248, SGS 150.1
-2) GS 31.15, SGS 156.14
-3) GS 32.322, SGS 156.11
+3) GS 32.322
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -403,7 +445,7 @@ GS 35.0478
 
 156.11
 
-8
+9
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -606,13 +648,63 @@ geändert
 
 GS 2018.002
 
+18.06.2019
+
+01.01.2020
+
+§ 1 Abs. 2, lit. d.
+
+geändert
+
+GS 2019.033
+
+18.06.2019
+
+01.01.2020
+
+§ 1 Abs. 2, lit. e.
+
+eingefügt
+
+GS 2019.033
+
+18.06.2019
+
+01.01.2020
+
+§ 16 Abs. 3
+
+eingefügt
+
+GS 2019.033
+
+18.06.2019
+
+01.01.2020
+
+§ 16 Abs. 4
+
+eingefügt
+
+GS 2019.033
+
+18.06.2019
+
+01.01.2020
+
+§ 16 Abs. 5
+
+eingefügt
+
+GS 2019.033
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
 
 156.11
 
-9
+10
 
 Änderungstabelle - Nach Artikel
 Element
@@ -634,6 +726,26 @@ Erlass
 Erstfassung
 
 GS 35.0478
+
+§ 1 Abs. 2, lit. d.
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.033
+
+§ 1 Abs. 2, lit. e.
+
+18.06.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.033
 
 § 7 Abs. 1, lit. b.
 
@@ -724,6 +836,36 @@ GS 2017.038
 aufgehoben
 
 wg. GS 38.81
+
+§ 16 Abs. 3
+
+18.06.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.033
+
+§ 16 Abs. 4
+
+18.06.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.033
+
+§ 16 Abs. 5
+
+18.06.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.033
 
 § 17
 
