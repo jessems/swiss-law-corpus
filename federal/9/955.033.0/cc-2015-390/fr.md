@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/390"
 title: "Ordonnance du 3 juin 2015 de l'Autorité fédérale de surveillance des marchés financiers sur la lutte contre le blanchiment d'argent et le financement du terrorisme dans le secteur financier (Ordonnance de la FINMA sur le blanchiment d'argent, OBA-FINMA)"
 short: "OBA-FINMA"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-390-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-390-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Autorité fédérale de surveillance des marchés
 financiers sur la lutte contre le blanchiment d’argent et
 le financement du terrorisme dans le secteur financier
 (Ordonnance de la FINMA sur le blanchiment d’argent, OBA-FINMA)
-du 3 juin 2015 (Etat le 1er janvier 2019)
+du 3 juin 2015 (Etat le 1er janvier 2020)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 vu les art. 17 et 18, al. 1, let. e, de la loi du 10 octobre 1997 sur le blanchiment
@@ -223,10 +223,7 @@ c.
 l’identification du détenteur du contrôle ou de l’ayant droit économique des
 valeurs patrimoniales;
 
-d.
-
-le recours à une approche fondée sur les risques;
-
+d.6 le recours à une approche fondée sur les risques, notamment pour la classification des relations d’affaires et des transactions en fonction des risques;
 e.
 
 les devoirs de clarification spéciaux en cas de risques accrus.
@@ -249,23 +246,66 @@ Gestion globale des risques juridiques et des risques de réputation
 
 1 L’intermédiaire financier qui possède des succursales à l’étranger ou dirige un
 
-groupe financier comprenant des sociétés étrangères doit déterminer, limiter et
-contrôler de manière globale les risques juridiques et les risques de réputation liés au
-blanchiment d’argent et au financement du terrorisme auxquels il est exposé.
+groupe financier comprenant des sociétés étrangères détermine, limite et contrôle de
+manière globale les risques juridiques et les risques de réputation liés au blanchiment d’argent et au financement du terrorisme auxquels il est exposé. Il s’assure
+notamment:
+
+6
+
+4
+
+a.
+
+que le service spécialisé de lutte contre le blanchiment ou un autre service
+indépendant de l’intermédiaire financier établit périodiquement une analyse
+des risques sur une base consolidée;
+
+b.
+
+qu’il dispose d’un rapport standardisé, au moins une fois par année, avec des
+données tant quantitatives que qualitatives suffisantes des succursales et des
+sociétés du groupe, de manière à pouvoir effectuer une appréciation fiable de
+ses risques juridiques et de ses risques de réputation sur une base consolidée;
+
+c.
+
+que les succursales et les sociétés du groupe l’informent d’elles-mêmes et en
+temps utile de l’établissement et de la poursuite des relations d’affaires globalement les plus significatives du point de vue des risques, des transactions
+globalement les plus significatives du point de vue des risques ainsi que
+d’autres modifications importantes des risques juridiques et des risques de
+réputation, en particulier si d’importantes valeurs patrimoniales ou des personnes politiquement exposées sont concernées;
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+O de la FINMA sur le blanchiment d’argent
+
+d.
+
+955.033.0
+
+que la fonction de compliance du groupe mène régulièrement des contrôles
+internes basés sur les risques dans les succursales et les sociétés du groupe, y
+compris des contrôles sur place de relations d’affaires choisies de manière
+aléatoire.7
+
 2 Il doit s’assurer que:
 
 a.
 
-les organes de contrôle internes et les réviseurs externes du groupe disposent, en cas de besoin, d’un accès aux informations concernant les relations
-d’affaires de toutes les sociétés du groupe; ni la constitution d’une banque de
-données centralisée des cocontractants et des ayants droit économiques au
-niveau du groupe, ni l’accès centralisé des organes de contrôle internes du
+les organes de contrôle internes, notamment la fonction de compliance ainsi
+que la révision interne, et les réviseurs externes du groupe disposent, en cas
+de besoin, d’un accès aux informations concernant les relations d’affaires de
+toutes les succursales et sociétés du groupe; ni la constitution d’une banque
+de données centralisée des cocontractants et des ayants droit économiques au
+niveau du groupe, ni un accès centralisé des organes de contrôle internes du
 groupe aux banques de données locales n’est obligatoire;
 
 b.
 
-les sociétés du groupe mettent à la disposition des organes compétents du
-groupe les informations nécessaires à la gestion globale des risques juridiques et des risques de réputation.
+sur demande, les succursales et les sociétés du groupe mettent rapidement à
+la disposition des organes compétents du groupe les informations nécessaires
+à la gestion globale des risques juridiques et des risques de réputation.8
 
 3 Lorsqu’un intermédiaire financier constate que l’accès aux informations relatives
 
@@ -279,10 +319,6 @@ l’accès, en cas de besoin, aux informations concernant des relations d’affa
 déterminées, dans la mesure nécessaire à la gestion globale des risques juridiques et
 des risques de réputation.
 
-4
-
-O de la FINMA sur le blanchiment d’argent
-
 Chapitre 3
 
 Principes
@@ -290,8 +326,6 @@ Principes
 Art. 7
 
 Valeurs patrimoniales interdites
-
-955.033.0
 
 1 Il est interdit à l’intermédiaire financier d’accepter des valeurs patrimoniales dont
 
@@ -305,6 +339,21 @@ Art. 8
 Relations d’affaires interdites
 
 L’intermédiaire financier ne doit entretenir aucune relation d’affaires:
+
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+5
+
+955.033.0
+
+Blanchiment d’argent
+
 a.
 
 avec des entreprises ou des personnes dont il sait ou doit présumer qu’elles
@@ -314,7 +363,7 @@ organisation;
 
 b.
 
-avec des banques qui n’ont pas de présence physique dans l’Etat selon le
+avec des banques qui n’ont pas de présence physique dans l’État selon le
 droit duquel elles sont organisées (banques fictives), à moins qu’elles ne fassent partie d’un groupe financier faisant l’objet d’une surveillance consolidée adéquate.
 
 Art. 9
@@ -326,7 +375,7 @@ Violation des dispositions
 reconnue par la FINMA peut remettre en question la garantie d’une activité irréprochable exigée de l’intermédiaire financier.
 2 Des infractions graves peuvent entraîner, en vertu de l’art. 33 de la loi du 22 juin
 
-2007 sur la surveillance des marchés financiers (LFINMA)6, une interdiction
+2007 sur la surveillance des marchés financiers (LFINMA)9, une interdiction
 d’exercer et, en vertu de l’art. 35 LFINMA, la confiscation du gain acquis au moyen
 de ces infractions.
 
@@ -334,6 +383,11 @@ Chapitre 4
 
 Obligations de diligence générales
 
+Art. 9a10
+
+Clarifications en cas de sociétés de domicile
+
+L’intermédiaire financier clarifie les motifs du recours à des sociétés de domicile.
 Art. 10
 
 Indications lors de virements
@@ -344,21 +398,31 @@ le nom, le numéro de compte et l’adresse du donneur d’ordre ainsi que le no
 numéro de compte du bénéficiaire. En l’absence de numéro de compte, un numéro
 de référence lié à la transaction doit être indiqué. L’adresse du donneur d’ordre peut
 être remplacée par le lieu et la date de naissance, le numéro de client ou le numéro
-d’identité national du donneur d’ordre.
-6
-
-RS 956.1
-
-5
-
-955.033.0
-
-Blanchiment d’argent
-
+d’identité national du donneur d’ordre. L’intermédiaire financier s’assure que les
+indications relatives au donneur d’ordre sont exactes et complètes et que celles
+relatives au bénéficiaire sont complètes.11
 2 Pour les ordres de virement en Suisse, il peut se limiter à l’indication du numéro de
 
 compte ou d’un numéro de référence lié à la transaction, pour autant qu’il soit en
-mesure de fournir les autres indications concernant le donneur d’ordre à l’intermédiaire financier du bénéficiaire et aux autorités suisses compétentes, à leur demande,
+mesure de fournir les autres indications concernant le donneur d’ordre à l’intermé-
+
+9
+10
+11
+
+6
+
+RS 956.1
+Introduit par le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+O de la FINMA sur le blanchiment d’argent
+
+955.033.0
+
+diaire financier du bénéficiaire et aux autorités suisses compétentes, à leur demande,
 dans un délai de trois jours ouvrables.
 3 Pour les ordres de virement nationaux servant au paiement de biens et services, il
 
@@ -412,19 +476,17 @@ moyens de paiement pour le trafic des paiements sans numéraire qui ne servent p
 exclusivement au paiement sans numéraire de biens et services, l’intermédiaire
 financier peut renoncer à se plier aux obligations de diligence, si le montant pouvant
 être mis à disposition par moyen de paiement n’excède pas 200 francs par mois et
-que les paiements sont effectués exclusivement au débit et les remboursement éven-
-
-6
-
-O de la FINMA sur le blanchiment d’argent
-
-955.033.0
-
-tuels du moyen de paiement exclusivement au crédit d’un compte libellé au nom du
+que les paiements sont effectués exclusivement au débit et les remboursement éventuels du moyen de paiement exclusivement au crédit d’un compte libellé au nom du
 cocontractant auprès d’une banque autorisée en Suisse.
 3 Dans le cas des moyens de paiement non rechargeables, l’intermédiaire financier
 
 peut renoncer à se plier aux obligations de diligence:
+7
+
+955.033.0
+
+Blanchiment d’argent
+
 a.
 
 si l’avoir sert exclusivement à permettre au cocontractant de payer sous
@@ -486,17 +548,17 @@ remise éventuelle de documents.
 
 pondance, l’émetteur de moyens de paiement ne doit pas obtenir d’attestation
 d’authenticité pour les copies des documents d’identification:
-7
-
-955.033.0
-
-Blanchiment d’argent
-
 a.
+
+8
 
 s’il n’est pas possible d’effectuer des prélèvements en espèces ou des paiements excédant 10 000 francs par mois et par cocontractant par le biais de
 moyens de paiement servant au paiement sans numéraire de biens et services
 et au retrait d’espèces, pour lesquels un avoir enregistré sous forme électronique conditionne les transactions;
+
+O de la FINMA sur le blanchiment d’argent
+
+955.033.0
 
 b.
 
@@ -517,6 +579,10 @@ si les fonds reçus par des particuliers ou versés à des particuliers n’exc�
 pas 500 francs par mois et 3000 francs par année civile et par cocontractant
 pour les moyens de paiement autorisant le trafic des paiements sans numéraire entre particuliers sans restriction de domicile.
 
+2bis S’il renonce à demander une attestation d’authenticité, l’émetteur de moyens de
+paiement vérifie si les copies des documents d’identification contiennent des indices
+de l’utilisation d’une pièce d’identité fausse ou contrefaite. En présence d’indices,
+les allègements prévus aux al. 1 et 2 ne sont pas applicables.12
 3 Si l’émetteur de moyens de paiement visés aux al. 1 et 2 a obtenu, dans le cadre de
 
 la surveillance des transactions, des informations sur une transmission du moyen de
@@ -537,17 +603,20 @@ Relations d’affaires comportant des risques accrus
 
 financier, les critères suivants:
 
-8
+12
 
 a.
 
 le siège ou le domicile du cocontractant, du détenteur du contrôle ou de
-l’ayant droit économique des valeurs patrimoniales ainsi que la nationalité
-du cocontractant ou de l’ayant droit économique des valeurs patrimoniales;
+l’ayant droit économique des valeurs patrimoniales, notamment s’il est établi
+dans un pays que le Groupe d’Action Financière (GAFI) considère à haut
+risque ou non coopératif, ainsi que la nationalité du cocontractant ou de
+l’ayant droit économique des valeurs patrimoniales;
 
 b.
 
-la nature et le lieu de l’activité du cocontractant ou de l’ayant droit économique des valeurs patrimoniales;
+la nature et le lieu de l’activité du cocontractant ou de l’ayant droit économique des valeurs patrimoniales, notamment lorsqu’une activité est exercée
+dans un pays que le GAFI considère à haut risque ou non coopératif;
 
 c.
 
@@ -560,6 +629,14 @@ le type de prestations ou de produits sollicités;
 e.
 
 l’importance des valeurs patrimoniales remises;
+Introduit par le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+9
+
+955.033.0
+
+Blanchiment d’argent
 
 f.
 
@@ -567,17 +644,24 @@ l’importance des entrées et sorties de valeurs patrimoniales;
 
 g.
 
-le pays d’origine ou de destination de paiements fréquents;
-
-O de la FINMA sur le blanchiment d’argent
+le pays d’origine ou de destination de paiements fréquents, notamment pour
+les paiements effectués depuis ou vers un pays que le GAFI considère à haut
+risque ou non coopératif;
 
 h.
 
-955.033.0
+la complexité des structures, notamment en cas d’utilisation de plusieurs sociétés de domicile ou d’une société de domicile avec actionnaires fiduciaires
+dans une juridiction non transparente, sans raison manifestement compréhensible ou à des fins de placement de valeurs patrimoniales à court terme;
 
-la complexité des structures, notamment en cas d’utilisation de sociétés de
-domicile.
+i.
 
+des transactions fréquentes comportant des risques accrus.13
+
+2bis Sur la base de son analyse des risques, l’intermédiaire financier détermine pour
+
+chacun de ces critères s’il est pertinent pour son activité. Il définit concrètement les
+critères pertinents dans des directives internes et les prend en compte pour identifier
+ses relations d’affaires comportant des risques accrus.14
 3 Doivent être considérées dans tous les cas comme des relations d’affaires compor-
 
 tant des risques accrus:
@@ -592,11 +676,21 @@ let. a, conformément à l’art. 2a, al. 2, LBA;
 
 c.
 
-les relations d’affaires avec des banques étrangères pour lesquelles un intermédiaire financier suisse effectue des activités de banque correspondante.
+les relations d’affaires avec des banques étrangères pour lesquelles un intermédiaire financier suisse effectue des activités de banque correspondante;
 
+d.15 les relations d’affaires avec des personnes établies dans un pays que le GAFI
+considère à haut risque ou non coopératif et pour lequel il invite à faire
+preuve d’une diligence accrue.
 4 Doivent être considérées comme relations d’affaires comportant des risques accrus
 
 en relation avec un ou plusieurs critères de risque supplémentaires:
+
+13
+14
+15
+
+10
+
 a.
 
 les relations d’affaires avec des personnes politiquement exposées en Suisse;
@@ -620,11 +714,21 @@ e.
 
 les relations d’affaires avec des personnes proches des personnes selon la
 let. d, conformément à l’art. 2a, al. 2, LBA.
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+Introduit par le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+Introduite par le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
 
-5 Les relations d’affaires selon les al. 3, let. a et b, et 4 doivent être considérées
+O de la FINMA sur le blanchiment d’argent
 
-comme des relations d’affaires comportant des risques accrus, indépendamment de
-savoir si les personnes impliquées agissent en qualité:
+955.033.0
+
+5 Les relations d’affaires selon les al. 3, let. a, b et d, et 4 doivent être considérées
+
+comme des relations d’affaires comportant des risques accrus, que les personnes
+impliquées agissent ou non en qualité:16
 a.
 
 de cocontractant;
@@ -658,12 +762,6 @@ a.
 
 l’importance des entrées et sorties de valeurs patrimoniales;
 
-9
-
-955.033.0
-
-Blanchiment d’argent
-
 b.
 
 l’existence de divergences significatives par rapport à la nature, au volume
@@ -674,13 +772,41 @@ c.
 
 l’existence de divergences significatives par rapport à la nature, au volume
 ou à la fréquence des transactions pratiquées habituellement dans le cadre de
-relations d’affaires comparables.
+relations d’affaires comparables;
 
-3 Sont considérées dans tous les cas comme comportant des risques accrus les tran-
+d.17 le pays de provenance ou de destination de paiements, notamment pour les
+paiements effectués depuis ou vers un pays que le GAFI considère à haut
+risque ou non coopératif.
+3 Sont considérées dans tous les cas comme comportant des risques accrus:
 
-sactions dans le cadre desquelles, au début d’une relation d’affaires, des valeurs
-patrimoniales d’une contre-valeur supérieure à 100 000 francs sont apportées physiquement en une fois ou de manière échelonnée.
+16
+17
+18
+
+a.
+
+les transactions dans le cadre desquelles, au début d’une relation d’affaires,
+des valeurs patrimoniales d’une contre-valeur supérieure à 100 000 francs
+sont apportées physiquement en une fois ou de manière échelonnée;
+
+b.
+
+les paiements effectués depuis ou vers un pays que le GAFI considère à haut
+risque ou non coopératif et pour lequel il invite à faire preuve d’une diligence accrue.18
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+Introduite par le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+11
+
+955.033.0
 Art. 15
+
+Blanchiment d’argent
 
 Clarifications complémentaires en cas de risques accrus
 
@@ -728,8 +854,6 @@ Moyens de clarification
 
 1 Selon les circonstances, les clarifications comprennent notamment:
 
-10
-
 a.
 
 la prise de renseignements écrits ou oraux auprès des cocontractants, des détenteurs du contrôle ou des ayants droit économiques des valeurs patrimoniales;
@@ -749,20 +873,29 @@ d.
 
 le cas échéant, des renseignements auprès de personnes dignes de confiance.
 
-O de la FINMA sur le blanchiment d’argent
-
-955.033.0
-
 2 L’intermédiaire financier vérifie si les résultats des clarifications sont plausibles et
 
 les documente.
-Art. 17
+Art. 1719
 
 Moment des clarifications complémentaires
 
 L’intermédiaire financier qui constate des risques accrus dans une relation d’affaires
-procède aux clarifications complémentaires le plus rapidement possible.
+entreprend immédiatement les clarifications complémentaires et les mène à bien le
+plus rapidement possible.
+
+19
+
+12
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+O de la FINMA sur le blanchiment d’argent
+
 Art. 18
+
+955.033.0
 
 Admission de relations d’affaires comportant des risques accrus
 
@@ -806,31 +939,38 @@ selon l’art. 15 doivent être entreprises.
 4 Les banques et négociants en valeurs mobilières ayant peu de cocontractants et
 
 d’ayants droit économiques ou effectuant peu de transactions peuvent renoncer à
-l’usage d’un système de surveillance informatisé, dans la mesure où ils chargent leur
-société d’audit de procéder annuellement à un contrôle de leur surveillance des
-transactions d’étendue «audit».
+l’usage d’un système de surveillance informatisé.20
 5 La FINMA peut exiger d’une institution d’assurance, d’une direction de fonds,
 
 d’une société d’investissement au sens de la LPCC, d’un gestionnaire de fortune au
-
-11
-
-955.033.0
-
-Blanchiment d’argent
-
-sens de la LPCC, d’un IFDS ou d’une personne au sens de l’art. 1b LB7 qu’ils
+sens de la LPCC, d’un IFDS ou d’une personne au sens de l’art. 1b LB21 qu’ils
 introduisent un système de surveillance informatisé des transactions lorsque cela
-s’avère nécessaire pour l’efficacité de la surveillance.8
+s’avère nécessaire pour l’efficacité de la surveillance.22
 Art. 21
 
 Délit fiscal qualifié
 
 Pour fixer les critères permettant d’identifier des nouvelles relations d’affaires ainsi
 que des relations d’affaires existantes comportant des risques accrus en relation avec
+20
+21
+22
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+RS 952.0
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 5333).
+
+13
+
+955.033.0
+
+Blanchiment d’argent
+
 un délit fiscal qualifié ou pour déterminer de telles relations d’affaires, les intermédiaires financiers peuvent s’appuyer sur le taux d’imposition maximal du pays du
 domicile fiscal du client pour déterminer si les impôts soustraits ont atteint le seuil
-de 300 000 francs fixé par l’art. 305bis, ch. 1bis, du code pénal (CP)9. Ils ne sont pas
+de 300 000 francs fixé par l’art. 305bis, ch. 1bis, du code pénal (CP)23. Ils ne sont pas
 tenus de déterminer les éléments imposables individuels pour la relation d’affaires.
 
 Chapitre 6
@@ -849,7 +989,7 @@ la FINMA;
 
 b.
 
-un chargé d’audit désigné par elle conformément à l’art. 25 LFINMA10;
+un chargé d’audit désigné par elle conformément à l’art. 25 LFINMA24;
 
 c.
 
@@ -875,23 +1015,6 @@ Nouveaux produits, pratiques commerciales et technologies
 L’intermédiaire financier s’assure que les risques de blanchiment d’argent et de
 financement du terrorisme liés au développement de nouveaux produits et pratiques
 commerciales ou à l’utilisation de technologies nouvelles ou développées pour des
-7
-8
-9
-10
-
-12
-
-RS 952.0
-Nouvelle teneur selon le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 5333).
-RS 311.0
-RS 956.1
-
-O de la FINMA sur le blanchiment d’argent
-
-955.033.0
-
 produits nouveaux ou existants soient évalués par avance et, le cas échéant, identifiés, limités et contrôlés de manière adéquate dans le cadre de la gestion des risques.
 Art. 24
 
@@ -902,6 +1025,19 @@ Service spécialisé de lutte contre le blanchiment
 tuent le service spécialisé de lutte contre le blanchiment d’argent et le financement
 du terrorisme. Ce service fournit le soutien et les conseils nécessaires aux responsables des lignes hiérarchiques et à la direction pour la mise en œuvre de la présente
 ordonnance, sans toutefois les dégager de leur responsabilité en la matière.
+
+23
+24
+
+14
+
+RS 311.0
+RS 956.1
+
+O de la FINMA sur le blanchiment d’argent
+
+955.033.0
+
 2 Le service spécialisé de lutte contre le blanchiment prépare les directives internes
 
 en matière de lutte contre le blanchiment d’argent et le financement du terrorisme; il
@@ -952,13 +1088,6 @@ niveau; elle doit être mise à jour périodiquement.
 3 Une personne interne chargée de la surveillance au sens de l’al. 1 ne peut pas
 
 contrôler des relations d’affaires dont elle est elle-même directement responsable.
-
-13
-
-955.033.0
-
-Blanchiment d’argent
-
 4 L’intermédiaire financier peut également, sous sa responsabilité, confier à des
 
 spécialistes externes les tâches du service spécialisé de lutte contre le blanchiment:
@@ -971,6 +1100,19 @@ b.
 
 si la création d’un tel service serait disproportionnée.
 
+15
+
+955.033.0
+Art. 25a25
+
+Blanchiment d’argent
+
+Compétence décisionnelle en cas de communications
+
+La direction à son plus haut niveau décide d’effectuer des communications selon
+l’art. 9 LBA et l’art. 305ter, al. 2, CP26. Elle peut déléguer cette tâche à un ou plusieurs de ses membres n’ayant pas la responsabilité directe de la relation d’affaires,
+au service spécialisé de lutte contre le blanchiment ou à un service majoritairement
+indépendant.
 Art. 26
 
 Directives internes
@@ -980,6 +1122,11 @@ Directives internes
 blanchiment d’argent et le financement du terrorisme et les communique aux personnes concernées sous une forme appropriée. Les directives doivent être adoptées
 par le conseil d’administration ou par la direction à son plus haut niveau.
 2 Les directives internes doivent en particulier régler:
+
+25
+26
+
+16
 
 a.
 
@@ -1034,7 +1181,15 @@ la répartition des autres tâches et des compétences à l’interne de l’ent
 entre le service spécialisé de lutte contre le blanchiment et les autres unités
 d’affaires chargées d’appliquer les obligations de diligence.
 
+Introduit par le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+RS 311.0
+
+O de la FINMA sur le blanchiment d’argent
+
 Art. 27
+
+955.033.0
 
 Intégrité et formation
 
@@ -1044,13 +1199,6 @@ personnel intègre et formé de manière adéquate.
 2 L’intermédiaire financier veille à ce que le personnel soit sélectionné avec soin et à
 
 ce que tous les collaborateurs concernés reçoivent une formation régulière; cette
-
-14
-
-O de la FINMA sur le blanchiment d’argent
-
-955.033.0
-
 formation couvre les aspects essentiels pour eux de la lutte contre le blanchiment
 d’argent et le financement du terrorisme.
 
@@ -1113,15 +1261,15 @@ aux services de personnes et d’entreprises en vertu de l’art. 28.
 obligations en matière de lutte contre le blanchiment d’argent et le financement du
 terrorisme et fait confirmer par écrit que les copies reçues par lui sont conformes aux
 documents originaux.
-3 Il examine lui-même la plausibilité des résultats des clarifications complémen-
-
-taires.
-
-15
+17
 
 955.033.0
 
 Blanchiment d’argent
+
+3 Il examine lui-même la plausibilité des résultats des clarifications complémen-
+
+taires.
 
 Chapitre 9
 
@@ -1152,7 +1300,7 @@ ouvrables;
 
 c.
 
-si, après une communication selon l’art. 305ter, al. 2, CP11, il reçoit une
+si, après une communication selon l’art. 305ter, al. 2, CP27, il reçoit une
 communication du bureau de communication selon laquelle la communication ne sera pas transmise à une autorité de poursuite pénale, ou
 
 d.
@@ -1164,31 +1312,24 @@ l’art. 305ter, al. 2, CP, il est informé de sa levée, sous réserve d’autr
 2 L’intermédiaire financier qui ne veut pas poursuivre la relation d’affaires ne peut
 
 autoriser le retrait d’importantes valeurs patrimoniales que sous une forme permettant aux autorités de poursuite pénale d’en suivre la trace (paper trail).
-Art. 31
+Art. 3128
 
 Doutes portant sur la relation d’affaires et droit de communication
 
-1 Lorsqu’un intermédiaire financier n’a pas de soupçons fondés selon l’art. 9, al. 1,
+Si l’intermédiaire financier n’exerce pas le droit de communication qui lui est
+conféré à l’art. 305ter, al. 2, CP29 alors qu’il a des doutes concernant une relation
+d’affaires comportant d’importantes valeurs patrimoniales, il en documente les
+raisons.
 
-let. a, LBA ou de raisons selon l’art. 9, al. 1, let. c, LBA mais possède des indices
-fondant le soupçon que des valeurs patrimoniales proviennent d’un crime ou d’un
-délit fiscal qualifié ou servent au financement du terrorisme, il peut faire usage de
-son droit de communication au sens de l’art. 305ter, al. 2, CP12 et communiquer ces
-indices au bureau de communication.
-2 S’il n’exerce pas son droit de communication alors qu’il a des doutes portant sur la
+27
+28
+29
 
-relation d’affaires comportant d’importantes valeurs patrimoniales, il en documente
-les raisons.
-3 S’il décide de poursuivre une relation d’affaires douteuse, il est tenu de la mainte-
-
-nir sous surveillance stricte et de l’examiner à la lumière des indices de blanchiment
-ou de financement du terrorisme.
-11
-12
-
-16
+18
 
 RS 311.0
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
 RS 311.0
 
 O de la FINMA sur le blanchiment d’argent
@@ -1210,8 +1351,8 @@ autoriser le retrait de montants importants lorsqu’il existe des signes concre
 l’imminence de mesures de sûreté d’une autorité.
 3 Lorsque les conditions d’une communication au sens de l’art. 9 LBA au bureau de
 
-communication sont remplies ou si l’intermédiaire financier exerce son droit de
-communication selon l’art. 305ter, al. 2, CP13, la relation d’affaires avec le cocontractant ne peut pas être rompue.
+communication sont remplies ou que l’intermédiaire financier exerce son droit de
+communication selon l’art. 305ter, al. 2, CP30, celui-ci ne peut pas rompre de luimême la relation d’affaires avec le cocontractant.31
 Art. 33
 
 Exécution des ordres du client
@@ -1233,30 +1374,32 @@ de la place financière.
 
 consigne ce fait sous une forme appropriée.
 
-Titre 2
-Dispositions spéciales applicables aux banques et négociants en
-valeurs mobilières
-Art. 35
-
-Obligation de vérifier l’identité du cocontractant, d’identifier le
-détenteur du contrôle et l’ayant droit économique des valeurs
-patrimoniales
-
-Pour la vérification de l’identité du cocontractant ainsi que l’identification du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales, les
-banques et les négociants en valeurs mobilières sont soumis aux dispositions de la
-
-13
+30
+31
 
 RS 311.0
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
 
-17
+19
 
 955.033.0
 
 Blanchiment d’argent
 
-Convention du 1er juin 2015 relative à l’obligation de diligence des banques (CDB
-16)14.
+Titre 2
+Dispositions spéciales applicables aux banques et négociants en
+valeurs mobilières
+Art. 3532
+
+Obligation de vérifier l’identité du cocontractant, d’identifier
+le détenteur du contrôle et l’ayant droit économique des valeurs
+patrimoniales
+
+Pour la vérification de l’identité du cocontractant ainsi que l’identification du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales, les
+banques et les négociants en valeurs mobilières sont soumis aux dispositions de la
+Convention du 13 juin 2018 relative à l’obligation de diligence des banques
+(CDB 20)33.
 Art. 36
 
 Commerce professionnel de billets de banque
@@ -1293,13 +1436,27 @@ dernière d’entrer en relations d’affaires avec des banques fictives.
 clarifier les contrôles effectués par la partie cocontractante en matière de lutte contre
 le blanchiment d’argent et le financement du terrorisme. En ce qui concerne
 l’étendue des clarifications, il doit examiner si le cocontractant est soumis à une
+32
+33
+
+20
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+La convention peut être consultée gratuitement sur le site de l’Association suisse des
+banquiers: www.swissbanking.org.
+
+O de la FINMA sur le blanchiment d’argent
+
+955.033.0
+
 réglementation en matière de lutte contre le blanchiment d’argent et le financement
 du terrorisme et à une surveillance adéquates.
-4 Il garantit la transmission de toutes les indications reçues, nécessaires pour les
+4 Il garantit l’exhaustivité et la transmission de toutes les indications reçues qui sont
 
-ordres de virement. Il règle la procédure à suivre s’il reçoit de manière répétée des
-ordres de virement contenant manifestement des informations incomplètes. Il suit
-dans ce cadre une approche fondée sur les risques.
+nécessaires pour les ordres de virement. Il règle la procédure à suivre s’il reçoit de
+manière répétée des ordres de virement contenant manifestement des informations
+incomplètes. Il suit dans ce cadre une approche fondée sur les risques.34
 Art. 38
 
 Critères des transactions comportant des risques accrus
@@ -1307,19 +1464,7 @@ Critères des transactions comportant des risques accrus
 Sont considérées comme comportant des risques accrus, outre les transactions au
 sens de l’art. 14, celles qui font apparaître des indices de blanchiment d’argent
 (annexe).
-
-14
-
-18
-
-La convention peut être consultée gratuitement sur le site de l’Association suisse des
-banquiers: www.swissbanking.org
-
-O de la FINMA sur le blanchiment d’argent
-
 Art. 39
-
-955.033.0
 
 Obligation d’établir et de conserver des documents
 
@@ -1353,40 +1498,39 @@ Directions de fonds et sociétés d’investissement au sens de la LPCC
 
 sement au sens de la LPCC doivent vérifier l’identité du souscripteur lors de la
 souscription de placements collectifs de capitaux suisses non cotés en bourse et
-identifier le détenteur du contrôle ou l’ayant droit économique des valeurs patrimoniales, si la souscription excède le montant de 25 000 francs.
+identifier le détenteur du contrôle ou l’ayant droit économique des valeurs patrimoniales, si la souscription excède le montant de 15 000 francs.35
 2 Elles ne sont pas tenues d’exiger des explications relatives au détenteur du contrôle
 
 ou l’ayant droit économique des valeurs patrimoniales lors de la souscription, si le
 souscripteur est un intermédiaire financier selon l’art. 2, al. 2, let. a à d, LBA ou un
+34
+35
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+21
+
+955.033.0
+
+Blanchiment d’argent
+
 intermédiaire financier étranger soumis à une réglementation en matière de lutte
 contre le blanchiment d’argent et le financement du terrorisme et à une surveillance
 prudentielle adéquates.
 3 Lorsqu’une direction de fonds, une SICAV ou une SICAF confie l’exécution des
 
 obligations de diligence et de documentation du placement collectif de capitaux à la
-banque dépositaire ou lorsqu’une SCPC15 en confie l’exécution à une banque autorisée en Suisse, elles ne sont pas tenues de respecter les conditions selon l’art. 28, al. 3
+banque dépositaire ou lorsqu’une SCPC36 en confie l’exécution à une banque autorisée en Suisse, elles ne sont pas tenues de respecter les conditions selon l’art. 28, al. 3
 et les modalités selon l’art. 29, al. 2. La banque dépositaire ou la banque ne peut
 recourir à des sous-délégataires que si elle respecte les conditions selon l’art. 28,
 al. 1 ou 2 et les modalités selon l’art. 29, al. 2 et 3. La direction de fonds et les
 sociétés d’investissement au sens de la LPCC répondent du respect de ces obligations au regard du droit de la surveillance.
-4 La CDB 1616 s’applique aux méthodes utilisées pour l’identification du cocontrac-
+4 La CDB 2037 s’applique aux méthodes utilisées pour l’identification du cocontractant, du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales ainsi qu’aux autres activités éventuelles de la direction de fonds déterminantes
+au regard de la LBA.38
 
-tant et la constatation du détenteur du contrôle et de l’ayant droit économique des
-15
-16
-
-Depuis le 1er juil. 2016 «SCmPC».
-La convention peut être consultée gratuitement sur le site de l’Association suisse
-des banquiers: www.swissbanking.org
-
-19
-
-955.033.0
-
-Blanchiment d’argent
-
-valeurs patrimoniales ainsi qu’aux autres activités éventuelles de la direction de
-fonds déterminantes au regard de la LBA.
 Art. 41
 
 Gestionnaires de fortune au sens de la LPCC de placements
@@ -1410,16 +1554,34 @@ s’ils n’apportent pas la preuve de l’application d’une réglementation a
 terrorisme par un autre intermédiaire financier soumis à une surveillance
 prudentielle adéquate; et
 
-c.
-
-si le montant investi excède 25 000 francs.
-
+c.39 si le montant investi excède 15 000 francs.
 2 Ils ne sont pas tenus d’obtenir de déclarations concernant le détenteur du contrôle
 
 ou l’ayant droit économique des valeurs patrimoniales, si le souscripteur est un
 intermédiaire financier selon l’art. 2, al. 2, let. a à d, LBA ou un intermédiaire financier étranger soumis à une réglementation en matière de lutte contre le blanchiment
 d’argent et le financement du terrorisme et à une surveillance prudentielle adéquates.
-3 La CDB 1617 s’applique aux méthodes utilisées pour l’identification du cocontractant, du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales ainsi qu’aux autres activités éventuelles du gestionnaire de fortune déterminantes au regard de la LBA.
+36
+37
+38
+39
+
+22
+
+Depuis le 1er juil. 2016 «SCmPC».
+La convention peut être consultée gratuitement sur le site de l’Association suisse
+des banquiers: www.swissbanking.org.
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+O de la FINMA sur le blanchiment d’argent
+
+955.033.0
+
+3 La CDB 2040 s’applique aux méthodes utilisées pour l’identification du cocontrac-
+
+tant, du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales ainsi qu’aux autres activités éventuelles du gestionnaire de fortune déterminantes au regard de la LBA.41
 
 Titre 4
 Dispositions spéciales applicables aux institutions d’assurance
@@ -1430,24 +1592,10 @@ d’Assurances pour la lutte contre le blanchiment d’argent
 
 1 Les obligations de diligence des institutions d’assurance sont régies par les disposi-
 
-tions du Règlement du 12 juin 2015 de l’organisme d’autorégulation de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent18.
+tions du Règlement du 22 juin 2018 de l’organisme d’autorégulation de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent42.43
 2 Sont réservés les art. 6 et 20, al. 5.
-17
-18
-
-20
-
-La convention peut être consultée gratuitement sur le site de l’Association suisse des
-banquiers: www.swissbanking.org
-Le règlement peut être consulté gratuitement sur le site de l’organisme d’autorégulation
-de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent:
-www.sro-svv.ch
-
-O de la FINMA sur le blanchiment d’argent
 
 Art. 43
-
-955.033.0
 
 Exceptions
 
@@ -1456,15 +1604,45 @@ des piliers 2 et 3a ni les assurances de risque pur.
 
 Titre 5
 Dispositions spéciales applicables aux IFDS et aux personnes
-au sens de l’art. 1b LB19
+au sens de l’art. 1b LB44
 Chapitre 1 Vérification de l’identité du cocontractant (art. 3 LBA)
-Art. 43a20
+Art. 43a45
 
 Personnes au sens de l’art. 1b LB
 
 Les dispositions particulières pour les IFDS s’appliquent aussi aux personnes au
-sens de l’art. 1b LB21 en l’absence de règles particulières.
+sens de l’art. 1b LB46 en l’absence de règles particulières.
+
+40
+41
+42
+
+43
+44
+45
+46
+
+La convention peut être consultée gratuitement sur le site de l’Association suisse des
+banquiers: www.swissbanking.org
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+Le règlement peut être consulté gratuitement sur le site de l’organisme d’autorégulation
+de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent:
+www.sro-svv.ch
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 5333).
+Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 5333).
+RS 952.0
+
+23
+
+955.033.0
 Art. 44
+
+Blanchiment d’argent
 
 Informations requises
 
@@ -1481,7 +1659,7 @@ b.
 pour les personnes morales et les sociétés de personnes: la raison sociale et
 l’adresse du siège.
 
-2 Si un cocontractant est ressortissant d’un Etat dans lequel les dates de naissance ou
+2 Si un cocontractant est ressortissant d’un État dans lequel les dates de naissance ou
 
 les adresses de domicile ne sont pas utilisées, l’obligation de fournir ces informations ne s’applique pas. Cette dérogation doit être motivée dans une note au dossier.
 3 Si le cocontractant est une personne morale ou une société de personnes, l’IFDS
@@ -1501,22 +1679,6 @@ base d’un document d’identité du cocontractant.
 
 trées, l’IFDS vérifie en outre l’adresse de domicile par échange de correspondance
 ou par tout autre moyen équivalent et classe une copie certifiée conforme des documents d’identification dans son dossier.
-19
-20
-21
-
-Nouvelle teneur selon le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 5333).
-Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 5333).
-RS 952.0
-
-21
-
-955.033.0
-
-Blanchiment d’argent
-
 3 Tous les documents d’identité délivrés par une autorité suisse ou étrangère et
 
 munis d’une photographie sont admis.
@@ -1549,7 +1711,13 @@ société de personnes inscrite au registre suisse du commerce ou dans un regist
 documents suivants:
 a.
 
+24
+
 un extrait du registre délivré par le préposé au registre;
+
+O de la FINMA sur le blanchiment d’argent
+
+955.033.0
 
 b.
 
@@ -1588,13 +1756,6 @@ Forme et traitement des documents
 1 L’IFDS se fait remettre les originaux des documents d’identité ou une copie certi-
 
 fiée conforme.
-
-22
-
-O de la FINMA sur le blanchiment d’argent
-
-955.033.0
-
 2 Il classe la copie certifiée conforme dans le dossier ou fait une copie du document
 
 qui lui est présenté, sur laquelle il mentionne avoir examiné l’original ou la copie
@@ -1630,10 +1791,16 @@ ou 3, LBA, dont le domicile ou le siège est à l’étranger, s’il est assuje
 une surveillance et à une réglementation équivalentes en matière de lutte
 contre le blanchiment d’argent et le financement du terrorisme.
 
+25
+
+955.033.0
+
+Blanchiment d’argent
+
 2 Une copie de la pièce d’identité figurant dans la banque de données d’un fournis-
 
 seur de services de certification reconnu conformément à la loi du 19 décembre 2003
-sur la signature électronique22 combinée à une authentification électronique correspondante par le cocontractant constitue une attestation d’authenticité valable. Cette
+sur la signature électronique47 combinée à une authentification électronique correspondante par le cocontractant constitue une attestation d’authenticité valable. Cette
 copie de la pièce d’identité doit être demandée lors de l’établissement d’un certificat
 qualifié.
 Art. 50
@@ -1658,25 +1825,11 @@ Opérations de caisse
 
 ou plusieurs transactions paraissant liées entre elles atteignent ou
 excèdent les sommes suivantes, l’IFDS doit vérifier l’identité du cocontractant:
-
-22
-
 a.
 
 5000 francs lors d’une opération de change;
 
-b.
-
-25 000 francs lors de toute autre opération de caisse.
-
-RS 943.03
-
-23
-
-955.033.0
-
-Blanchiment d’argent
-
+b.48 15 000 francs lors de toute autre opération de caisse.
 2 Lorsque d’autres opérations au sens de l’al. 1 et de l’art. 52 sont effectuées avec un
 
 même cocontractant, l’IFDS peut renoncer à vérifier l’identité de ce dernier après
@@ -1697,7 +1850,21 @@ du cocontractant doit dans tous les cas être vérifiée.
 ciaire du paiement doit être identifié, si une ou plusieurs transactions qui semblent
 liées entre elles excèdent le montant de 1000 francs. S’il existe des indices de blanchiment d’argent ou de financement du terrorisme, l’identité du bénéficiaire de la
 transmission de fonds et de valeurs doit dans tous les cas être vérifiée.
+
+47
+48
+
+26
+
+RS 943.03
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+O de la FINMA sur le blanchiment d’argent
+
 Art. 53
+
+955.033.0
 
 Personnes morales, sociétés de personnes et autorités
 notoirement connues
@@ -1710,17 +1877,17 @@ au public ou est lié directement ou indirectement à une telle société.
 2 Si l’IFDS renonce à vérifier l’identité du cocontractant, il en indique le motif dans
 
 le dossier.
-Art. 5423
+Art. 5449
 
 Obligations de vérification d’identité incombant aux sociétés
 d’investissement cotées en bourse
 
 Les sociétés d’investissement cotées en bourse doivent vérifier l’identité des acquéreurs de participations si le seuil de 3 % donnant lieu à obligation de déclarer au sens
-de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)24 est
+de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)50 est
 atteint. L’IFDS peut renoncer à l’attestation d’authenticité.
 Art. 55
 
-Echec de la vérification de l’identité du cocontractant
+Échec de la vérification de l’identité du cocontractant
 
 1 Aucune transaction ne peut être exécutée avant l’obtention intégrale dans le cadre
 
@@ -1729,20 +1896,6 @@ de l’identité du cocontractant.
 2 Lorsque l’identité du cocontractant n’a pas pu être vérifiée, l’IFDS refuse d’établir
 
 une relation d’affaires ou la rompt conformément aux dispositions du titre 1, chap. 9.
-23
-
-24
-
-24
-
-Nouvelle teneur selon le ch. II 2 de l’annexe 2 à l’O de la FINMA du 3 déc. 2015 sur
-l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016
-(RO 2015 5509).
-RS 958.1
-
-O de la FINMA sur le blanchiment d’argent
-
-955.033.0
 
 Chapitre 2
 Identification de l’ayant droit économique d’une entreprise et des
@@ -1758,6 +1911,22 @@ Principe
 en bourse exerçant une activité opérationnelle ou une filiale majoritairement contrôlée par une telle société, l’IFDS doit demander au cocontractant une déclaration
 écrite indiquant les détenteurs du contrôle qui détiennent, directement ou indirectement, seuls ou d’entente avec des tiers, au moins 25 % des droits de vote ou du
 capital de la société.
+
+49
+
+50
+
+Nouvelle teneur selon l’annexe 2 ch. II 2 de l’O de la FINMA du 3 déc. 2015 sur
+l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016
+(RO 2015 5509).
+RS 958.1
+
+27
+
+955.033.0
+
+Blanchiment d’argent
+
 2 Si la société n’est pas contrôlée par les personnes selon l’al. 1, l’IFDS doit deman-
 
 der au cocontractant une déclaration écrite indiquant qui contrôle la société d’une
@@ -1768,11 +1937,11 @@ l’IFDS doit demander au cocontractant, faute de détenteur du contrôle, une d
 4 Les al. 1 à 3 s’appliquent à l’admission de relations d’affaires durables et dans tous
 
 les cas aux transmissions de fonds et de valeurs de Suisse vers l’étranger.
-5 Les al. 1 à 3 s’appliquent aux opérations de caisse, si une ou plusieurs transactions
+5 Les al. 1 à 3 s’appliquent aux opérations de caisse si une ou plusieurs transactions
 
-qui semblent liées entre elles excèdent le montant de 25 000 francs. L’IFDS
+qui semblent liées entre elles excèdent le montant de 15 000 francs. L’IFDS
 demande la déclaration écrite au plus tard immédiatement après l’exécution de la
-transaction.
+transaction.51
 Art. 57
 
 Informations requises
@@ -1790,6 +1959,11 @@ Exceptions à l’obligation d’identification
 
 L’IFDS ne doit pas demander de déclaration écrite sur le détenteur du contrôle, si les
 cocontractants sont:
+
+51
+
+28
+
 a.
 
 des sociétés cotées en bourse ou une filiale majoritairement contrôlée par
@@ -1802,16 +1976,9 @@ des autorités;
 c.
 
 des banques, des négociants en valeurs mobilières, des directions de fonds,
-les sociétés d’investissement au sens de la LPCC, des gestionnaires de for-
-
-25
-
-955.033.0
-
-Blanchiment d’argent
-
-tune au sens de la LPCC, des sociétés d’assurance vie ou des institutions de
+les sociétés d’investissement au sens de la LPCC, des gestionnaires de fortune au sens de la LPCC, des sociétés d’assurance vie ou des institutions de
 prévoyance professionnelle exonérées d’impôts qui ont leur siège en Suisse;
+
 d.
 
 des banques, des négociants en valeurs mobilières, des directions de fonds,
@@ -1825,7 +1992,14 @@ l’étranger, s’ils sont soumis à une réglementation en matière de lutte c
 le blanchiment d’argent et le financement du terrorisme et une surveillance
 prudentielle adéquates;
 
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+O de la FINMA sur le blanchiment d’argent
+
 f.
+
+955.033.0
 
 des sociétés simples.
 
@@ -1869,13 +2043,7 @@ l’identité de l’ayant droit économique des valeurs patrimoniales.
 4 Si l’IFDS n’a aucun doute quant au fait que le cocontractant est bien l’ayant droit
 
 économique des valeurs patrimoniales, il doit le documenter sous une forme appropriée.
-26
-
-O de la FINMA sur le blanchiment d’argent
-
 Art. 60
-
-955.033.0
 
 Informations requises
 
@@ -1887,9 +2055,16 @@ date de naissance, l’adresse de domicile et la nationalité.
 
 Dans le cas des personnes morales, la déclaration doit être signée par une personne
 autorisée selon la documentation de la société.
-3 Si l’ayant droit économique est ressortissant d’un Etat dans lequel les dates de
+3 Si l’ayant droit économique est ressortissant d’un État dans lequel les dates de
 
 naissance ou les adresses de domicile ne sont pas utilisées, l’obligation de fournir
+
+29
+
+955.033.0
+
+Blanchiment d’argent
+
 ces informations ne s’applique pas. Cette dérogation doit être motivée dans une note
 au dossier.
 Art. 61
@@ -1899,7 +2074,7 @@ Opérations de caisse
 1 Lorsqu’une
 
 ou plusieurs transactions paraissant liées entre elles atteignent ou
-excèdent le montant de 25 000 francs, l’IFDS requiert du cocontractant une déclaration écrite indiquant l’identité de l’ayant droit économique des valeurs patrimoniales.
+excèdent le montant de 15 000 francs, l’IFDS requiert du cocontractant une déclaration écrite indiquant l’identité de l’ayant droit économique des valeurs patrimoniales.52
 
 2 Il doit dans tous les cas réclamer une telle déclaration:
 
@@ -1944,16 +2119,21 @@ elle n’a pas de personnel propre.
 
 le cocontractant n’est pas une société de domicile, il verse au dossier une note écrite
 décrivant les motifs de sa décision.
-27
-
-955.033.0
-
-Blanchiment d’argent
-
 4 Les sociétés cotées en bourse et les filiales majoritairement contrôlées par de telles
 sociétés ne doivent pas fournir une déclaration relative à leurs ayants droit économiques.
 
+52
+
+30
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+O de la FINMA sur le blanchiment d’argent
+
 Art. 64
+
+955.033.0
 
 Groupes organisés de personnes, trusts et autres
 patrimoines organisés
@@ -2029,15 +2209,15 @@ l’art. 2, al. 4, let. b, LBA.
 2 Une déclaration relative à l’ayant droit économique doit toujours être demandée du
 
 cocontractant:
-28
-
-O de la FINMA sur le blanchiment d’argent
-
-955.033.0
-
 a.
 
 s’il existe des indices de blanchiment d’argent ou de financement du terrorisme;
+
+31
+
+955.033.0
+
+Blanchiment d’argent
 
 b.
 
@@ -2087,21 +2267,22 @@ collectivement et par leurs propres moyens, ou qui poursuivent des buts politiqu
 religieux, scientifiques, artistiques, de bienfaisance, de récréation ou des buts analogues, qu’elle soit constituée de plus de quatre associés et qu’elle n’entretient aucun
 lien avec des pays présentant des risques accrus.
 
-29
-
-955.033.0
-
 Section 3
 
-Blanchiment d’argent
-
-Echec de l’identification de l’ayant droit économique
+Échec de l’identification de l’ayant droit économique
 
 Art. 68
 1 Aucune transaction ne peut être exécutée avant l’obtention intégrale des documents
 
 et informations exigés pour l’identification du détenteur du contrôle ou de l’ayant
 droit économique des valeurs patrimoniales.
+
+32
+
+O de la FINMA sur le blanchiment d’argent
+
+955.033.0
+
 2 Lorsque des doutes persistent quant à l’exactitude de la déclaration du cocontrac-
 
 tant et qu’ils ne peuvent être levés par d’autres clarifications, l’IFDS refuse d’établir
@@ -2140,9 +2321,6 @@ Rupture de la relation d’affaires
 
 L’IFDS rompt la relation d’affaires le plus rapidement possible, et ce conformément
 aux dispositions du titre 1, chapitre 9, lorsque:
-
-30
-
 a.
 
 les doutes sur les indications fournies par le cocontractant ou le détenteur du
@@ -2154,11 +2332,7 @@ les soupçons se confirment que des indications erronées sur l’identité du
 cocontractant, du détenteur du contrôle ou de l’ayant droit économique des
 valeurs patrimoniales lui ont été sciemment fournies.
 
-O de la FINMA sur le blanchiment d’argent
-
 Art. 71
-
-955.033.0
 
 Vérification de l’identité du cocontractant et identification du
 détenteur du contrôle et de l’ayant droit économique des valeurs
@@ -2172,6 +2346,12 @@ titre 1, chapitre 8.
 2 Le même principe est applicable lorsqu’une déclaration relative au détenteur du
 contrôle ou à l’ayant droit économique a déjà été demandée au sein du groupe.
 
+33
+
+955.033.0
+
+Blanchiment d’argent
+
 Chapitre 4
 Relations d’affaires et transactions comportant des risques accrus
 Art. 72
@@ -2182,9 +2362,9 @@ Critères des relations d’affaires comportant des risques accrus
 
 critères conformément à l’art. 13 permettant de détecter les relations comportant un
 risque accru.
-2 Les personnes au sens de l’art. 1b LB25 fixent en tous les cas des critères confor-
+2 Les personnes au sens de l’art. 1b LB53 fixent en tous les cas des critères confor-
 
-mément à l’art. 13.26
+mément à l’art. 13.54
 Art. 73
 
 Transmission de fonds et de valeurs
@@ -2208,25 +2388,17 @@ autorisés ou affiliés à un organisme d’autorégulation selon l’art. 24 LB
 procéder à des opérations de transmission de fonds et de valeurs que pour un seul
 intermédiaire financier.
 
-25
-26
-
-RS 952.0
-Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 5333).
-
-31
-
-955.033.0
-
 Chapitre 5
-
-Blanchiment d’argent
 
 Obligation d’établir et de conserver des documents
 
 Art. 74
 1 L’IFDS doit en particulier conserver les documents suivants:
+
+53
+54
+
+34
 
 a.
 
@@ -2237,6 +2409,14 @@ b.
 dans les cas prévus au chapitre 2 du présent titre, la déclaration écrite du
 cocontractant concernant l’identité du détenteur du contrôle ou de l’ayant
 droit économique des valeurs patrimoniales;
+
+RS 952.0
+Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 5333).
+
+O de la FINMA sur le blanchiment d’argent
+
+955.033.0
 
 c.
 
@@ -2254,7 +2434,7 @@ les documents relatifs aux transactions effectuées;
 f.
 
 une copie des communications au sens des art. 9, al. 1, LBA et 305ter, al. 2,
-CP27;
+CP55;
 
 g.
 
@@ -2267,7 +2447,7 @@ sûr et accessible en tout temps.
 4 La conservation de documents sous forme électronique doit respecter les exigences
 
 prévues aux art. 9 et 10 de l’ordonnance du 24 avril 2002 concernant la tenue et la
-conservation des livres de comptes28. Si le serveur utilisé n’est pas situé en Suisse,
+conservation des livres de comptes56. Si le serveur utilisé n’est pas situé en Suisse,
 l’IFDS doit disposer en Suisse d’une copie physique ou électronique actuelle des
 documents pertinents.
 
@@ -2277,7 +2457,7 @@ Mesures organisationnelles
 
 Art. 75
 
-Service spécialisé de lutte contre le blanchiment pour IFDS29
+Service spécialisé de lutte contre le blanchiment pour IFDS57
 
 1 Le service spécialisé de lutte contre le blanchiment d’un IFDS qui emploie jusqu’à
 
@@ -2287,32 +2467,38 @@ exigences décrites à l’art. 24.
 
 activité assujettie à la LBA que le service spécialisé de lutte contre le blanchiment
 satisfasse également aux exigences décrites à l’art. 25 lorsque cela est nécessaire
+dans le cadre de la surveillance du respect des obligations en matière de lutte contre
+le blanchiment d’argent et le financement du terrorisme.
+Art. 75a58
 
-27
-28
-29
+Service spécialisé de lutte contre le blanchiment pour les personnes
+au sens de l’art. 1b LB
 
-32
+1 Pour les personnes au sens de l’art. 1b LB59 qui remplissent les conditions pour
+obtenir des allègements concernant la gestion des risques et la compliance selon
+l’art. 14e, al. 5, de l’ordonnance du 30 avril 2014 sur les banques60, le service spé55
+56
+57
+58
+59
+60
 
 RS 311.0
 RS 221.431
 Nouvelle teneur selon le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
 1er janv. 2019 (RO 2018 5333).
+Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 5333).
+RS 952.0
+RS 952.02
 
-O de la FINMA sur le blanchiment d’argent
+35
 
 955.033.0
 
-dans le cadre de la surveillance du respect des obligations en matière de lutte contre
-le blanchiment d’argent et le financement du terrorisme.
-Art. 75a30
+Blanchiment d’argent
 
-Service spécialisé de lutte contre le blanchiment pour les personnes
-au sens de l’art. 1b LB
-
-1 Pour les personnes au sens de l’art. 1b LB31 qui remplissent les conditions pour
-obtenir des allègements concernant la gestion des risques et la compliance selon
-l’art. 14e, al. 5, de l’ordonnance du 30 avril 2014 sur les banques32, le service spécialisé de lutte contre le blanchiment ne doit s’acquitter que des tâches mentionnées
+cialisé de lutte contre le blanchiment ne doit s’acquitter que des tâches mentionnées
 à l’art. 24. Ces tâches peuvent alors aussi être remplies par la direction ou un
 membre de la direction. Les activités à contrôler ne peuvent pas l’être par une personne qui est directement responsable de la relation d’affaires concernée.
 2 La FINMA peut dans tous les cas exiger que les tâches mentionnées à l’art. 25
@@ -2330,9 +2516,9 @@ LBA n’est pas tenu d’établir des directives internes au sens de l’art. 26
 
 activité assujettie à la LBA qu’il établisse des directives internes au sens de l’art. 26
 lorsque cela s’avère nécessaire pour le bon fonctionnement de l’entreprise.
-3 Les personnes au sens de l’art. 1b LB33 établissent des directives internes confor-
+3 Les personnes au sens de l’art. 1b LB61 établissent des directives internes confor-
 
-mément à l’art. 26, indépendamment du nombre de personnes qu’elles emploient.34
+mément à l’art. 26, indépendamment du nombre de personnes qu’elles emploient.62
 
 Titre 6
 
@@ -2342,7 +2528,7 @@ Art. 77
 
 Abrogation d’un autre acte
 
-L’ordonnance de la FINMA du 8 décembre 2010 sur le blanchiment d’argent35 est
+L’ordonnance de la FINMA du 8 décembre 2010 sur le blanchiment d’argent63 est
 abrogée.
 Art. 78
 
@@ -2351,28 +2537,6 @@ Dispositions transitoires
 1 L’intermédiaire financier doit mettre en œuvre les exigences selon les art. 26, al. 2,
 
 let. k, et 73, al. 1, au plus tard à compter du 1er janvier 2017.
-30
-31
-32
-33
-34
-35
-
-Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 5333).
-RS 952.0
-RS 952.02
-RS 952.0
-Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 5333).
-[RO 2010 6295]
-
-33
-
-955.033.0
-
-Blanchiment d’argent
-
 2 Les émetteurs de moyens de paiement doivent mettre en œuvre le monitoring des
 
 transactions en relation avec le cocontractant selon l’art. 12, al. 2 et 3, au plus tard à
@@ -2384,18 +2548,35 @@ Elles sont applicables aux relations d’affaires qui existaient le 1er janvier 
 une nouvelle vérification de l’identité du cocontractant ou identification de l’ayant
 droit économique des valeurs patrimoniales est nécessaire au cours de la relation
 d’affaires.
+
+61
+62
+63
+
+36
+
+RS 952.0
+Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 5333).
+[RO 2010 6295]
+
+O de la FINMA sur le blanchiment d’argent
+
 Art. 79
+
+955.033.0
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2016.
 
-34
-
-O de la FINMA sur le blanchiment d’argent
+37
 
 955.033.0
-Annexe
+
+Blanchiment d’argent
+
+Annexe64
 (art. 38)
 
 Indices de blanchiment de capitaux
@@ -2414,8 +2595,7 @@ peut en indiquer la présence.
 1.2
 
 La plausibilité des explications du client quant à l’arrière-plan économique
-de telles opérations doit être vérifiée. A cet égard, il est important que les
-explications du client ne soient pas acceptées sans examen.
+de telles opérations doit être vérifiée. Àcet égard, il est important que les explications du client ne soient pas acceptées sans examen.
 
 2
 
@@ -2462,15 +2642,20 @@ admis par les usages de l’activité concernée.
 2.3
 
 Peut constituer un motif de suspicion le fait qu’un client reçoive régulièrement des virements en provenance d’une banque établie dans un des pays
-considéré comme «high risk» ou non coopératif par le «Groupe d’Action
-Financière (GAFI)», ou qu’un client procède de manière répétée à des virements en direction d’un tel pays.
+que le Groupe d’Action Financière (GAFI) considère à haut risque ou non
 
-35
+64
+
+38
+
+Mise à jour selon le ch. II de l’O de la FINMA du 20 juin 2018, en vigueur depuis le
+1er janv. 2020 (RO 2018 2691).
+
+O de la FINMA sur le blanchiment d’argent
 
 955.033.0
 
-Blanchiment d’argent
-
+coopératif ou qu’un client procède de manière répétée à des virements en direction d’un tel pays.
 2.4
 
 Peut également constituer un motif de suspicion, le fait qu’un client procède
@@ -2484,7 +2669,7 @@ Opérations de caisse
 
 3.1.1
 
-Echange d’un montant important de billets de banque (suisses ou étrangers)
+Échange d’un montant important de billets de banque (suisses ou étrangers)
 en petites coupures contre des grosses coupures.
 
 3.1.2
@@ -2549,16 +2734,15 @@ la banque (grand nombre de comptes auprès du même établissement, transferts f
 Fourniture de garanties (gages, cautions, etc.) par des tiers inconnus de la
 banque qui ne paraissent pas être en relation étroite avec le client ni avoir de
 raison plausible de donner de telles garanties.
+39
+
+955.033.0
+
+Blanchiment d’argent
 
 3.2.6
 
 Virements vers une autre banque sans indication du bénéficiaire.
-
-36
-
-O de la FINMA sur le blanchiment d’argent
-
-955.033.0
 
 3.2.7
 
@@ -2630,11 +2814,11 @@ documentation de la banque (paper trail).
 Souhait du client d’obtenir quittance pour des retraits au comptant ou des
 livraisons de titres qui n’ont pas été réellement effectués ou qui ont été immédiatement redéposés dans le même établissement.
 
-37
+40
+
+O de la FINMA sur le blanchiment d’argent
 
 955.033.0
-
-Blanchiment d’argent
 
 4.3
 
@@ -2657,4 +2841,10 @@ fiduciaire sur la base d’une couverture fictive.
 Poursuites pénales dirigées contre un client de l’intermédiaire financier pour
 crime, corruption, détournement de fonds publics ou pour délit fiscal qualifié.
 
-38
+41
+
+955.033.0
+
+42
+
+Blanchiment d’argent

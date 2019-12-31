@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/390"
 title: "Ordinanza del 3 giugno 2015 dell'Autorità federale di vigilanza sui mercati finanziari sulla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo nel settore finanziario (Ordinanza FINMA sul riciclaggio di denaro, ORD-FINMA)"
 short: "ORD-FINMA"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-390-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-390-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’Autorità federale di vigilanza sui mercati finanziari
 sulla lotta contro il riciclaggio di denaro
 e il finanziamento del terrorismo nel settore finanziario
 (Ordinanza FINMA sul riciclaggio di denaro, ORD-FINMA)
-del 3 giugno 2015 (Stato 1° gennaio 2019)
+del 3 giugno 2015 (Stato 1° gennaio 2020)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 visti gli articoli 17 e 18 capoverso 1 lettera e della legge del 10 ottobre 19971
@@ -192,14 +192,6 @@ c.
 l’accertamento del detentore del controllo o dell’avente economicamente
 diritto dei valori patrimoniali;
 
-d.
-
-l’applicazione di un approccio basato sul rischio;
-
-e.
-
-gli obblighi di chiarimento particolari in caso di rischi superiori.
-
 RS 952.0
 Nuovo testo giusta il n. I dell’O della FINMA del 5 dic. 2018, in vigore dal 1° gen. 2019
 (RU 2018 5333).
@@ -209,6 +201,13 @@ Nuovo testo giusta il n. I dell’O della FINMA del 5 dic. 2018, in vigore dal 1
 955.033.0
 
 Riciclaggio di denaro
+
+d.6 l’applicazione di un approccio basato sul rischio, in particolare per quanto
+riguarda la classificazione delle relazioni d’affari e delle transazioni in base
+al rischio;
+e.
+
+gli obblighi di chiarimento particolari in caso di rischi superiori.
 
 2 L’intermediario finanziario vi provvede in particolare per le filiali e le succursali
 
@@ -228,23 +227,56 @@ Sorveglianza globale dei rischi giuridici e di reputazione
 finanziario che possiede succursali all’estero oppure dirige un
 gruppo finanziario che comprende società estere determina, limita e controlla in
 maniera globale i suoi rischi giuridici e di reputazione legati al riciclaggio di denaro
-e al finanziamento del terrorismo.
+e al finanziamento del terrorismo. In particolare, esso provvede affinché:
+a.
+
+il servizio di lotta contro il riciclaggio di denaro o un altro servizio indipendente dell’intermediario finanziario svolga periodicamente un’analisi dei rischi su base consolidata;
+
+b.
+
+disponga, almeno su base annuale, di un rendiconto standardizzato contenente sufficienti dati sia quantitativi che qualitativi sulle succursali e le società
+del gruppo, in modo tale da poter valutare in maniera affidabile e su base
+consolidata i suoi rischi giuridici e di reputazione;
+
+c.
+
+le succursali e le società del gruppo lo informino di propria iniziativa e tempestivamente in merito all’avvio e al proseguimento delle relazioni d’affari
+maggiormente significative a livello globale dal punto di vista dei rischi, in
+merito alle transazioni maggiormente significative a livello globale dal punto
+di vista dei rischi, nonché in merito ad altre variazioni sostanziali dei rischi
+giuridici e di reputazione, in particolare se esse riguardano valori patrimoniali importanti o persone politicamente esposte;
+
+d.
+
+la funzione di compliance del gruppo svolga regolarmente controlli interni
+basati sul rischio presso le succursali e le società del gruppo, compresi controlli a campione in loco di singole relazioni d’affari.7
 
 2 Esso assicura che:
 
 a.
 
-gli organi di sorveglianza interni e la società di audit del gruppo dispongano,
-in caso di bisogno, di un accesso alle informazioni concernenti le relazioni
-d’affari individuali di tutte le società del gruppo; non è obbligatoria né la
-costituzione di una banca dati centralizzata delle controparti e degli aventi
-economicamente diritto a livello del gruppo, né l’accesso centralizzato degli
-organi di sorveglianza interni del gruppo alle banche dati locali;
+6
+7
 
+4
+
+gli organi di sorveglianza interni, segnatamente la funzione di compliance e
+l’organo di revisione interno, e la società di audit del gruppo dispongano, in
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+
+O FINMA sul riciclaggio di denaro
+
+955.033.0
+
+caso di bisogno, di un accesso alle informazioni concernenti le relazioni
+d’affari individuali di tutte le succursali e le società del gruppo; non è obbligatoria né la costituzione di una banca dati centralizzata delle controparti e
+degli aventi economicamente diritto a livello del gruppo, né un accesso centralizzato degli organi di sorveglianza interni del gruppo alle banche dati locali;
 b.
 
-le società del gruppo mettano a disposizione degli organi competenti del
-gruppo le informazioni necessarie alla sorveglianza globale dei rischi giuridici e di reputazione.
+su richiesta, le succursali e le società del gruppo mettano rapidamente a disposizione degli organi competenti del gruppo le informazioni necessarie alla sorveglianza globale dei rischi giuridici e di reputazione.8
 
 3 Un intermediario finanziario che constata che l’accesso alle informazioni relative
 
@@ -266,13 +298,6 @@ Valori patrimoniali proibiti
 
 presumere che provengano da un crimine o da un delitto fiscale qualificato, anche se
 il crimine o il delitto è stato commesso all’estero.
-
-4
-
-O FINMA sul riciclaggio di denaro
-
-955.033.0
-
 2 L’accettazione per negligenza di valori patrimoniali provenienti da un crimine o da
 
 un delitto fiscale qualificato può mettere in questione la garanzia di un’attività
@@ -282,6 +307,9 @@ Art. 8
 Relazione d’affari proibita
 
 L’intermediario finanziario non può intrattenere relazioni d’affari:
+
+8
+
 a.
 
 con imprese o persone di cui sa o deve presumere che finanziano il terrorismo o costituiscono un’organizzazione criminale, appartengono a una tale
@@ -293,7 +321,15 @@ con banche che non hanno una presenza fisica nello Stato secondo il diritto
 del quale sono organizzate (banche fittizie), a meno che facciano parte di un
 gruppo finanziario oggetto di una sorveglianza consolidata adeguata.
 
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+
+5
+
+955.033.0
 Art. 9
+
+Riciclaggio di denaro
 
 Violazione delle disposizioni
 
@@ -304,11 +340,16 @@ un’attività irreprensibile richiesta all’intermediario finanziario.
 2 Gravi
 
 violazioni possono comportare un divieto di esercizio della professione
-secondo l’articolo 33 della legge del 22 giugno 20076 sulla vigilanza dei mercati
+secondo l’articolo 33 della legge del 22 giugno 20079 sulla vigilanza dei mercati
 finanziari (LFINMA) e la confisca dell’utile risultante da tali violazioni secondo
 l’articolo 35 LFINMA.
 
 Capitolo 4: Obblighi generali di diligenza
+Art. 9a10
+
+Chiarimenti in caso di società di sede
+
+L’intermediario finanziario chiarisce i motivi dell’utilizzo di società di sede.
 Art. 10
 
 Informazioni nell’ambito di ordini di bonifico
@@ -318,7 +359,9 @@ Informazioni nell’ambito di ordini di bonifico
 il numero di conto e l’indirizzo dell’ordinante nonché il nome e il numero di conto
 del beneficiario. In mancanza di un numero di conto, è indicato un numero di riferimento relativo alla transazione. L’indirizzo dell’ordinante può essere sostituito dalla
 data di nascita e dal luogo di nascita, dal numero d’identificazione come cliente o
-dal numero d’identità nazionale dell’ordinante.
+dal numero d’identità nazionale dell’ordinante. L’intermediario finanziario assicura
+che le indicazioni sull’ordinante siano esatte e complete e che le informazioni sul
+beneficiario siano complete.11
 2 Nel caso di ordini di bonifico in Svizzera, l’intermediario finanziario può limitarsi
 
 a indicare il numero di conto o il numero di riferimento relativo alla transazione,
@@ -327,23 +370,29 @@ sempre che sia in grado di fornire, su richiesta, le ulteriori informazioni sull
 
 l'intermediario finanziario può seguire la procedura di cui al capoverso 2 se, per
 ragioni tecniche, non è possibile procedere in conformità al capoverso 1.
-
-6
-
-RS 956.1
-
-5
-
-955.033.0
-
-Riciclaggio di denaro
-
 4 L’intermediario finanziario informa in modo adeguato l’ordinante circa la trasmissione delle sue informazioni nell’ambito del traffico dei pagamenti.
 5 L’intermediario finanziario del beneficiario stabilisce la procedura da rispettare in
 
 caso di ordini di bonifico contenenti informazioni incomplete sull’ordinante o sul
 beneficiario. In tal caso, esso procede secondo un approccio basato sul rischio.
+
+9
+10
+11
+
+6
+
+RS 956.1
+Introdotto dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020
+(RU 2018 2691).
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+
+O FINMA sul riciclaggio di denaro
+
 Art. 11
+
+955.033.0
 
 Rinuncia all’adempimento degli obblighi di diligenza
 
@@ -389,9 +438,6 @@ autorizzata in Svizzera.
 3 Nel caso di mezzi di pagamento non riscrivibili, l’intermediario finanziario può
 
 rinunciare all’adempimento degli obblighi di diligenza se:
-
-6
-
 a.
 
 il credito serve esclusivamente alla controparte per pagare in via elettronica i
@@ -406,19 +452,21 @@ c.
 
 l’importo disponibile per operazione e per controparte non supera 1500 franchi.
 
-O FINMA sul riciclaggio di denaro
-
-955.033.0
-
 4 L’intermediario
 
 finanziario può rinunciare all’adempimento degli obblighi di
 diligenza solo se dispone di un’infrastruttura tecnica adeguata che gli consenta di
 rilevare il superamento dei corrispondenti valori di soglia. Esso adotta inoltre le
 opportune misure per evitare un eventuale accumulo dei limiti d’importo e violazioni della presente disposizione. Sono fatti salvi gli articoli 14 e 20 in riferimento alla
+
+7
+
+955.033.0
+
+Riciclaggio di denaro
+
 sorveglianza delle transazioni. È inoltre fatto salvo l’articolo 10, sempre che sia
 applicabile.
-
 5 Su richiesta di organismi di autodisciplina o di intermediari finanziari secondo
 
 l’articolo 3 capoverso 1, la FINMA può autorizzare ulteriori deroghe all’adempimento degli obblighi di diligenza secondo la LRD per le relazioni d’affari continue
@@ -459,6 +507,8 @@ per l’eventuale consegna della documentazione.
 2 Per le relazioni d’affari concluse direttamente e per quelle concluse per corrispondenza, l’emittente del mezzo di pagamento non è tenuto a richiedere un’attestazione
 di autenticità delle copie dei documenti d’identificazione se:
 
+8
+
 a.
 
 con i mezzi di pagamento per il pagamento scritturale di beni e servizi e per
@@ -473,20 +523,24 @@ c.
 
 per i mezzi di pagamento che autorizzano il traffico scritturale dei pagamenti
 tra privati con domicilio in Svizzera l’importo ricevuto da privati o versato a
-7
-
-955.033.0
-
-Riciclaggio di denaro
-
 privati non supera 1000 franchi al mese e 5000 franchi per anno civile e per
 controparte; oppure
+
 d.
 
 per i mezzi di pagamento che autorizzano il traffico scritturale dei pagamenti
-tra privati senza limitazioni a livello di domicilio l’importo ricevuto da privati o versato a privati non supera 500 franchi al mese e 3000 franchi per
-anno civile e controparte.
+tra privati senza limitazioni a livello di domicilio l’importo ricevuto da pri-
 
+O FINMA sul riciclaggio di denaro
+
+955.033.0
+
+vati o versato a privati non supera 500 franchi al mese e 3000 franchi per
+anno civile e controparte.
+2bis In caso di rinuncia a richiedere un’attestazione di autenticità, l’emittente del
+mezzo di pagamento verifica se le copie dei documenti d’identificazione contengono
+indizi dell’utilizzo di un documento d’identità falso o contraffatto. In presenza di tali
+indizi, non si applicano le agevolazioni di cui ai capoversi 1 e 2.12
 3 Se nell’ambito della sorveglianza delle transazioni viene a conoscenza di indizi
 
 concernenti l’inoltro del mezzo di pagamento a una persona che non sembra in
@@ -507,14 +561,20 @@ d’affari che comportano rischi superiori.
 2 In funzione dell’attività dell’intermediario finanziario vengono considerati segna-
 
 tamente i criteri seguenti:
+
+12
+
 a.
 
-la sede o il domicilio della controparte, del detentore del controllo o dell’avente economicamente diritto dei valori patrimoniali, nonché la nazionalità della controparte o dell’avente economicamente diritto dei valori patrimoniali;
+la sede o il domicilio della controparte, del detentore del controllo o dell’avente economicamente diritto dei valori patrimoniali, segnatamente se ha
+la sede in uno dei Paesi che il Gruppo d’azione finanziaria (GAFI) considera
+a rischio elevato oppure non cooperativo, nonché la nazionalità della controparte o dell’avente economicamente diritto dei valori patrimoniali;
 
 b.
 
-il tipo e il luogo dell’attività commerciale della controparte o dell’avente
-economicamente diritto dei valori patrimoniali;
+il tipo e il luogo dell’attività della controparte o dell’avente economicamente
+diritto dei valori patrimoniali, segnatamente se l’attività è esercitata in uno
+dei Paesi che il GAFI considera a rischio elevato oppure non cooperativo;
 
 c.
 
@@ -534,16 +594,33 @@ l’ammontare dei valori patrimoniali in entrata e in uscita;
 
 g.
 
-il Paese di origine o di destinazione di pagamenti frequenti;
+il Paese di origine o di destinazione di pagamenti frequenti, segnatamente
+per i pagamenti che provengono da o sono diretti in un Paese che il GAFI
+considera a rischio elevato oppure non cooperativo;
 
 h.
 
-la complessità delle strutture, in particolare attraverso l’utilizzo di società di
-sede.
+la complessità delle strutture, in particolare attraverso l’utilizzo di più società di sede o di una società di sede con azionisti fiduciari all’interno di una
 
+Introdotto dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020
+(RU 2018 2691).
+
+9
+
+955.033.0
+
+Riciclaggio di denaro
+
+giurisdizione non trasparente, senza un motivo manifestamente comprensibile o a fini di collocamento a breve termine del patrimonio;
+i.
+
+transazioni frequenti che comportano rischi superiori.13
+
+2bis Sulla base della sua analisi dei rischi, l’intermediario finanziario stabilisce per
+ognuno di questi criteri se siano pertinenti per le sue attività. Esso concretizza i
+criteri pertinenti nelle direttive interne e li prende in considerazione per identificare
+le proprie relazioni d’affari a rischio superiore.14
 3 Sono considerate in ogni caso a rischio superiore le relazioni d’affari con:
-
-8
 
 a.
 
@@ -558,10 +635,8 @@ c.
 
 banche estere per le quali un intermediario finanziario svizzero svolge operazioni quale banca corrispondente;
 
-O FINMA sul riciclaggio di denaro
-
-955.033.0
-
+d.15 persone con sede in un Paese che il GAFI considera a rischio elevato oppure
+non cooperativo e nei confronti del quale il GAFI esorta ad adottare maggiore diligenza.
 4 Sono considerate relazioni d’affari a rischio superiore in relazione a uno o più altri
 
 criteri di rischio supplementari le relazioni d’affari con:
@@ -588,10 +663,18 @@ e.
 persone vicine alle persone di cui alla lettera d in conformità all’articolo 2a
 capoverso 2 LRD.
 
-5 Le relazioni d’affari ai sensi del capoverso 3 lettere a e b e del capoverso 4 sono
+5 Le relazioni d’affari ai sensi del capoverso 3 lettere a, b e d e del capoverso 4 sono
 
 considerate relazioni d’affari a rischio superiore indipendentemente dal fatto che le
-persone interessate intervengano a titolo di:
+persone interessate intervengano a titolo di:16
+
+13
+14
+15
+16
+
+10
+
 a.
 
 controparte;
@@ -603,8 +686,20 @@ detentore del controllo;
 c.
 
 persona avente economicamente diritto dei valori patrimoniali;
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+Introdotto dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020
+(RU 2018 2691).
+Introdotta dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020
+(RU 2018 2691).
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+
+O FINMA sul riciclaggio di denaro
 
 d.
+
+955.033.0
 
 persona con procura.
 
@@ -633,19 +728,25 @@ le divergenze considerevoli quanto a tipo, volume e frequenza delle transazioni 
 c.
 
 le divergenze considerevoli quanto a tipo, volume e frequenza delle transazioni rispetto a quelle normalmente effettuate nell’ambito di relazioni
-d’affari simili.
+d’affari simili;
 
-3 Sono considerate in ogni caso transazioni che comportano un rischio superiore le
-transazioni mediante le quali all’inizio di una relazione d’affari vengono fisicamente
-apportati valori patrimoniali per un controvalore superiore a 100 000 franchi in una
-volta o in modo scaglionato.
+d.17 il Paese di origine o di destinazione dei pagamenti, in particolare di pagamenti provenienti da o diretti in un Paese che il GAFI considera a rischio
+elevato oppure non cooperativo.
+3 Sono considerate in ogni caso transazioni che comportano un rischio superiore:
 
-9
+a.
 
-955.033.0
+le transazioni mediante le quali all’inizio di una relazione d’affari vengono
+fisicamente apportati valori patrimoniali per un controvalore superiore a
+100 000 franchi in una volta o in modo scaglionato;
+
+b.
+
+i pagamenti provenienti da o diretti in un Paese che il GAFI considera a
+rischio elevato oppure non cooperativo e nei confronti del quale il GAFI
+esorta ad adottare maggiore diligenza.18
+
 Art. 15
-
-Riciclaggio di denaro
 
 Chiarimenti complementari in caso di rischi superiori
 
@@ -654,6 +755,9 @@ Chiarimenti complementari in caso di rischi superiori
 chiarimenti complementari riguardanti le relazioni d’affari o le transazioni che
 presentano rischi superiori.
 2 A seconda delle circostanze, occorre chiarire segnatamente:
+
+17
+18
 
 a.
 
@@ -667,6 +771,16 @@ qual è l’origine dei valori patrimoniali consegnati;
 c.
 
 a quale scopo i valori patrimoniali prelevati vengono utilizzati;
+Introdotta dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020
+(RU 2018 2691).
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+
+11
+
+955.033.0
+
+Riciclaggio di denaro
 
 d.
 
@@ -711,12 +825,13 @@ in caso di necessità, informazioni presso persone degne di fiducia.
 2 L’intermediario finanziario verifica se i risultati dei chiarimenti sono plausibili e li
 
 documenta.
-Art. 17
+Art. 1719
 
-Momento in cui hanno luogo i chiarimenti complementari
+Momento in cui hanno luogo i chiarimenti
 
 Se in una relazione d’affari constata rischi superiori, l’intermediario finanziario
-procede senza indugio ai chiarimenti complementari.
+procede senza indugio ai chiarimenti complementari e li esegue il più rapidamente
+possibile.
 Art. 18
 
 Avvio di relazioni d’affari che presentano rischi superiori
@@ -729,11 +844,9 @@ Responsabilità della direzione generale in caso di rischi superiori
 
 1 La direzione generale o almeno uno dei suoi membri decide in merito:
 
-10
+19
 
-O FINMA sul riciclaggio di denaro
-
-955.033.0
+12
 
 a.
 
@@ -743,6 +856,13 @@ e b e 4 lettere a–c;
 b.
 
 la prescrizione di controlli regolari di tutte le relazioni d’affari che comportano rischi superiori, nonché la relativa sorveglianza e valutazione.
+
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+
+O FINMA sul riciclaggio di denaro
+
+955.033.0
 
 2 Gli intermediari finanziari con un’attività di gestione patrimoniale molto impor-
 
@@ -767,12 +887,11 @@ all’articolo 15.
 4 Le banche e i commercianti di valori mobiliari con un numero ristretto di contro-
 
 parti e di aventi economicamente diritto o con un numero limitato di transazioni
-possono rinunciare a un sistema informatico di sorveglianza delle transazioni se
-incaricano la loro società di audit di eseguire un controllo annuale sulla loro sorveglianza delle transazioni mediante un audit di ampiezza «audit».
+possono rinunciare a un sistema informatico di sorveglianza delle transazioni.20
 5 La FINMA può esigere da un istituto d’assicurazione, dalla direzione del fondo, da
 
 una società di investimento ai sensi della LICol, da un gestore patrimoniale ai sensi
-della LICol, da un IFDS o da una persona ai sensi dell’articolo 1b LBCR7 l’introduzione di un sistema informatico di sorveglianza delle transazioni, se questo è necessario ai fini di una sorveglianza efficace.8
+della LICol, da un IFDS o da una persona ai sensi dell’articolo 1b LBCR21 l’introduzione di un sistema informatico di sorveglianza delle transazioni, se questo è necessario ai fini di una sorveglianza efficace.22
 Art. 21
 
 Delitto fiscale qualificato
@@ -781,29 +900,32 @@ Per mettere a punto criteri al fine di rilevare le nuove relazioni d’affari e 
 d’affari esistenti con rischi superiori in relazione a delitti fiscali qualificati e per
 determinare tali relazioni d’affari, gli intermediari finanziari possono adottare l’aliquota fiscale massima del Paese del domicilio fiscale del cliente per stimare se
 l’imposta sottratta raggiunge la soglia di 300 000 franchi fissata nell’articolo 305bis
-numero 1bis del Codice penale (CP)9. Non sono tenuti a determinare gli elementi
+numero 1bis del Codice penale (CP)23. Non sono tenuti a determinare gli elementi
 imponibili individuali per la relazione d’affari.
-
-7
-8
-9
-
-RS 952.0
-Nuovo testo giusta il n. I dell’O della FINMA del 5 dic. 2018, in vigore dal 1° gen. 2019
-(RU 2018 5333).
-RS 311.0
-
-11
-
-955.033.0
-
-Riciclaggio di denaro
 
 Capitolo 6: Obbligo di allestire e conservare documenti
 Art. 22
 1 L’intermediario finanziario allestisce, organizza e conserva i suoi documenti in
 
 modo da consentire a una delle seguenti autorità o persone di formarsi, entro un
+20
+21
+22
+23
+
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+RS 952.0
+Nuovo testo giusta il n. I dell’O della FINMA del 5 dic. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5333).
+RS 311.0
+
+13
+
+955.033.0
+
+Riciclaggio di denaro
+
 congruo termine, un giudizio attendibile sull’ottemperanza degli obblighi in materia
 di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo:
 a.
@@ -812,7 +934,7 @@ la FINMA;
 
 b.
 
-un incaricato dell’audit ai sensi dell’articolo 25 LFINMA10 da essa designato;
+un incaricato dell’audit ai sensi dell’articolo 25 LFINMA24 da essa designato;
 
 c.
 
@@ -849,18 +971,7 @@ della presente ordinanza, senza tuttavia liberare questi ultimi dalla loro respo
 lotta contro il riciclaggio di denaro e il finanziamento del terrorismo e pianifica e
 sorveglia la formazione interna in materia di lotta contro il riciclaggio di denaro e il
 finanziamento del terrorismo.
-
-10
-
-12
-
-RS 956.1
-
-O FINMA sul riciclaggio di denaro
-
 Art. 25
-
-955.033.0
 
 Ulteriori compiti del servizio di lotta contro il riciclaggio di denaro
 
@@ -868,6 +979,16 @@ Ulteriori compiti del servizio di lotta contro il riciclaggio di denaro
 
 denaro o un altro servizio indipendente sorveglia il rispetto degli obblighi in materia
 di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo, in particolare:
+24
+
+14
+
+RS 956.1
+
+O FINMA sul riciclaggio di denaro
+
+955.033.0
+
 a.
 
 sorveglia, di concerto con l’organo di revisione interno, la società di audit e i
@@ -916,6 +1037,14 @@ b.
 
 l’istituzione di un tale servizio sarebbe sproporzionata.
 
+Art. 25a25
+
+Competenza decisionale in caso di comunicazioni
+
+La direzione generale decide in merito alle comunicazioni secondo l’articolo 9 LRD
+o secondo l’articolo 305ter capoverso 2 CP26. Può delegare questo compito a uno o
+più membri non direttamente responsabili della relazione d’affari, al servizio di lotta
+contro il riciclaggio di denaro o a un altro servizio a maggioranza indipendente.
 Art. 26
 
 Direttive interne
@@ -926,17 +1055,23 @@ di denaro e il finanziamento del terrorismo e le comunica alle persone interessa
 forma adeguata. Tali direttive sono approvate dal consiglio di amministrazione o
 dalla direzione generale.
 2 Nelle direttive interne sono disciplinati in particolare:
+25
+26
+
+Introdotto
+RS 311.0
+
+15
+
+955.033.0
+
+Riciclaggio di denaro
 
 a.
 
 i criteri applicati per la determinazione delle relazioni d’affari che comportano rischi superiori di secondo l’articolo 13;
 
-13
-
-955.033.0
 b.
-
-Riciclaggio di denaro
 
 i criteri applicati per la determinazione delle transazioni che comportano
 rischi superiori secondo l’articolo 14 capoversi 1 e 2;
@@ -1019,18 +1154,18 @@ può controllare se la persona incaricata adempie gli obblighi di diligenza.
 2 L’intermediario finanziario può affidare senza accordo scritto i compiti relativi agli
 
 obblighi di diligenza secondo il capoverso 1:
-a.
+16
 
-14
+O FINMA sul riciclaggio di denaro
+
+955.033.0
+
+a.
 
 a un servizio all’interno di un gruppo, se le norme di diligenza equivalente
 applicabili sono equivalenti; o
 
-O FINMA sul riciclaggio di denaro
-
 b.
-
-955.033.0
 
 a un altro intermediario finanziario, se quest’ultimo è sottoposto a una vigilanza e a una regolamentazione equivalenti in materia di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo e ha adottato provvedimenti volti ad adempiere gli obblighi di diligenza in modo equivalente.
 
@@ -1065,9 +1200,6 @@ Comportamento dopo la comunicazione
 1 L’intermediario finanziario può decidere a sua discrezione in merito al prosegui-
 
 mento della relazione d’affari, se:
-
-11
-
 a.
 
 entro il termine di 20 giorni lavorativi da una comunicazione ai sensi
@@ -1082,20 +1214,19 @@ b.
 dopo una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera c LRD
 non riceve alcuna decisione dell’autorità di perseguimento penale entro cinque giorni lavorativi;
 
-c.
-
-dopo una comunicazione ai sensi dell’articolo 305ter capoverso 2 CP11,
-l’Ufficio di comunicazione in materia di riciclaggio di denaro lo informa che
-RS 311.0
-
-15
+17
 
 955.033.0
 
 Riciclaggio di denaro
 
+c.
+
+dopo una comunicazione ai sensi dell’articolo 305ter capoverso 2 CP27,
+l’Ufficio di comunicazione in materia di riciclaggio di denaro lo informa che
 la sua comunicazione non sarà inoltrata all’autorità di perseguimento penale;
 oppure
+
 d.
 
 dopo il blocco disposto dall’autorità di perseguimento penale in base a una
@@ -1107,23 +1238,11 @@ autorità di perseguimento penale.
 
 permettere il prelievo di importanti valori patrimoniali soltanto in una forma tale da
 consentire alle autorità di perseguimento penale di seguire la traccia della transazione (paper trail).
-Art. 31
+Art. 3128
 
 Relazioni d’affari dubbiose e diritto di comunicazione
 
-1 Se non ha sospetti fondati ai sensi dell’articolo 9 capoverso 1 lettera a LRD oppure
-
-alcun motivo ai sensi dell’articolo 9 capoverso 1 lettera c LRD, ma le sue constatazioni gli permettono di concludere che determinati valori patrimoniali provengono
-da un crimine o da un delitto fiscale qualificato oppure vengono destinati al finanziamento del terrorismo, in virtù del diritto di comunicazione secondo l’articolo
-305ter capoverso 2 CP12 l’intermediario finanziario può comunicare le sue constatazioni all’Ufficio di comunicazione in materia di riciclaggio di denaro.
-2 Se, in caso di relazioni d’affari dubbiose che concernono importanti valori patri-
-
-moniali, non esercita il suo diritto di comunicazione, l’intermediario finanziario ne
-documenta i motivi.
-3 Se decide di mantenere una relazione d’affari dubbiosa, l’intermediario finanziario
-la sorveglia in modo particolare ed esamina se sussistono indizi di riciclaggio di
-denaro e di finanziamento del terrorismo.
-
+Se, in caso di relazioni d’affari dubbiose che concernono importanti valori patrimoniali, non esercita il suo diritto di comunicazione secondo l’articolo 305ter capoverso 2 CP29, l’intermediario finanziario ne documenta i motivi.
 Art. 32
 
 Interruzione della relazione d’affari
@@ -1139,27 +1258,35 @@ né permettere il prelievo di importanti valori patrimoniali se sussistono indiz
 3 Se le condizioni per la comunicazione secondo l’articolo 9 LRD all’Ufficio di
 
 comunicazione in materia di riciclaggio di denaro sono adempiute o l’intermediario
-finanziario si avvale del diritto di comunicazione secondo l’articolo 305ter capoverso 2 CP13, la relazione d’affari con la controparte non può essere interrotta.
-
-12
-13
-
-16
-
-RS 311.0
-RS 311.0
-
-O FINMA sul riciclaggio di denaro
-
+finanziario si avvale del diritto di comunicazione secondo l’articolo 305ter capoverso 2 CP30, questi non può interrompere di sua iniziativa la relazione d’affari con
+la controparte.31
 Art. 33
-
-955.033.0
 
 Esecuzione di ordini dei clienti
 
 L’intermediario finanziario esegue gli ordini dei clienti che riguardano importanti
 valori patrimoniali ai sensi dell’articolo 9a LRD soltanto in una forma tale da consentire di seguire la traccia della transazione (paper trail).
+27
+28
+29
+30
+31
+
+18
+
+RS 311.0
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+RS 311.0
+RS 311.0
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+
+O FINMA sul riciclaggio di denaro
+
 Art. 34
+
+955.033.0
 
 Informazione
 
@@ -1179,15 +1306,15 @@ documenta in forma adeguata.
 
 Titolo 2:
 Disposizioni particolari per banche e commercianti di valori mobiliari
-Art. 35
+Art. 3532
 
 Obbligo dell’identificazione della controparte, dell’accertamento
-del detentore del controllo e dell’avente economicamente diritto dei
-valori patrimoniali
+del detentore del controllo e dell’avente economicamente diritto
+dei valori patrimoniali
 
 Le disposizioni in materia di identificazione della controparte e di accertamento del
 detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali
-della Convenzione del 1° giugno 201514 relativa all’obbligo di diligenza delle banche (CDB 16) sono applicabili a banche e commercianti di valori mobiliari.
+della Convenzione del 13 giugno 201833 relativa all’obbligo di diligenza delle banche (CDB 20) sono applicabili a banche e commercianti di valori mobiliari.
 Art. 36
 
 Negozio professionale di biglietti di banca
@@ -1206,12 +1333,16 @@ negozio professionale di biglietti di banca nella sua totalità e per ogni singo
 modo continuo.
 4 Un intermediario finanziario che pratica il negozio professionale di biglietti di
 banca emana direttive a questo scopo, che sono adottate dalla direzione generale.
-14
 
+32
+33
+
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
 La convenzione può essere consultata gratuitamente nel sito dell’Associazione Svizzera
 dei Banchieri www.swissbanking.org
 
-17
+19
 
 955.033.0
 Art. 37
@@ -1234,11 +1365,11 @@ il riciclaggio di denaro e il finanziamento del terrorismo. Per determinare la p
 dei chiarimenti considera se la controparte è sottoposta a una vigilanza e a una
 regolamentazione adeguate in materia di lotta contro il riciclaggio di denaro e il
 finanziamento del terrorismo.
-4 L’intermediario finanziario assicura la trasmissione di tutte le informazioni ottenu-
+4 L’intermediario finanziario assicura la completezza e la trasmissione di tutte le
+informazioni ottenute necessarie all’esecuzione di ordini di pagamento. Esso regola
+la procedura da seguire nel caso in cui riceva ripetutamente ordini di bonifico contenenti informazioni manifestamente incomplete. In tal caso, procede secondo un
+approccio basato sul rischio.34
 
-te necessarie all’esecuzione di ordini di pagamento. Esso regola la procedura da
-seguire nel caso in cui riceva ripetutamente ordini di bonifico contenenti informazioni manifestamente incomplete. In tal caso, procede secondo un approccio basato
-sul rischio.
 Art. 38
 
 Criteri per transazioni che comportano un rischio superiore
@@ -1253,7 +1384,9 @@ In applicazione dell’articolo 22, l’intermediario finanziario organizza i pr
 le informazioni necessarie a stabilire chi è l’ordinante di un ordine di pagamento in
 uscita e se un’impresa o una persona:
 
-18
+34
+
+20
 
 a.
 
@@ -1269,6 +1402,9 @@ c.
 
 dispone di una procura permanente su un conto o un deposito, sempre che
 questa non risulti già da un registro pubblico.
+
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
 
 O FINMA sul riciclaggio di denaro
 
@@ -1286,7 +1422,7 @@ Direzioni dei fondi e società d’investimento ai sensi della LICol
 d’investimento ai sensi della LICol identificano il sottoscrivente al momento della
 sottoscrizione di investimenti collettivi di capitale svizzeri non quotati in borsa e
 procedono all’accertamento del detentore del controllo o dell’avente economicamente diritto dei valori patrimoniali quando il valore della sottoscrizione supera
-25 000 franchi.
+15 000 franchi.35
 2 Non sono tenute a richiedere dichiarazioni dal detentore del controllo o dall’avente
 
 economicamente diritto dei valori patrimoniali al momento della sottoscrizione se il
@@ -1297,7 +1433,7 @@ contro il riciclaggio di denaro e il finanziamento del terrorismo.
 3 Se una direzione del fondo, una SICAV o una SICAF affida i compiti relativi
 
 all’adempimento degli obblighi di diligenza e di allestire documenti alla banca
-depositaria o se la SACol15 li affida a una banca autorizzata in Svizzera, le condizioni di cui all’articolo 28 capoverso 3 e le modalità di cui all’articolo 29 capoverso 2
+depositaria o se la SACol36 li affida a una banca autorizzata in Svizzera, le condizioni di cui all’articolo 28 capoverso 3 e le modalità di cui all’articolo 29 capoverso 2
 non sono adempiute. La banca depositaria o la banca può avvalersi di sub-delegatari
 unicamente se questi ultimi soddisfano le condizioni di cui all’articolo 28 capoverso 1 o 2 e le modalità di cui all’articolo 29 capoversi 2 e 3. La direzione del
 fondo e le società d’investimento ai sensi della LICol restano responsabili
@@ -1306,7 +1442,7 @@ dell’adempimento di tali obblighi ai sensi del diritto in materia di vigilanza
 
 del controllo e dell’avente economicamente diritto dei valori patrimoniali, come
 pure per eventuali altre attività della direzione del fondo rilevanti ai fini della LRD
-fa stato la CDB 1616.
+fa stato la CDB 2037.38
 Art. 41
 
 Gestori patrimoniali ai sensi della LICol di investimenti collettivi
@@ -1317,33 +1453,38 @@ di capitali esteri
 non quotati in borsa identificano il sottoscrivente e procedono all’accertamento del
 detentore del controllo o dell’avente economicamente diritto dei valori patrimoniali
 dell’investimento collettivo di capitale estero, se:
-a.
 
-15
-16
+35
+36
+37
+38
 
-né l’investimento collettivo di capitale estero né la sua società di gestione
-patrimoniale sottostanno a una vigilanza prudenziale e a una regolamentazione adeguate in relazione alla lotta contro il riciclaggio di denaro e il
-finanziamento del terrorismo;
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
 Dal 1° lug. 2016: SAcCol.
 La convenzione può essere consultata gratuitamente nel sito dell’Associazione Svizzera
 dei Banchieri www.swissbanking.org
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
 
-19
+21
 
 955.033.0
 
 Riciclaggio di denaro
+
+a.
+
+né l’investimento collettivo di capitale estero né la sua società di gestione
+patrimoniale sottostanno a una vigilanza prudenziale e a una regolamentazione adeguate in relazione alla lotta contro il riciclaggio di denaro e il
+finanziamento del terrorismo;
 
 b.
 
 non possono dimostrare l’applicazione di una regolamentazione adeguata in
 relazione alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo da parte di un altro intermediario finanziario che sottostà a una sorveglianza prudenziale adeguata; e
 
-c.
-
-l’importo investito supera 25 000 franchi.
-
+c.39 l’importo investito supera 15 000 franchi.
 2 Non sono tenuti a richiedere dichiarazioni sul detentore del controllo o l’avente
 
 economicamente diritto dei valori patrimoniali, se il sottoscrivente è un intermediario finanziario secondo l’articolo 2 capoverso 2 lettere a–d LRD o un intermediario
@@ -1353,7 +1494,7 @@ terrorismo.
 3 Per i metodi di identificazione della controparte e di accertamento del detentore del
 
 controllo o dell’avente economicamente diritto dei valori patrimoniali, come pure
-per eventuali altre attività rilevanti ai fini della LRD fa stato la CDB 1617.
+per eventuali altre attività rilevanti ai fini della LRD fa stato la CDB 2040.41
 
 Titolo 4: Disposizioni particolari per gli istituti d’assicurazione
 Art. 42
@@ -1363,8 +1504,8 @@ lotta contro il riciclaggio di denaro
 
 1 Gli obblighi di diligenza degli istituti d’assicurazione sono disciplinati dal Rego-
 
-lamento del 12 giugno 201518 dell’Organismo di autodisciplina dell’Associazione
-Svizzera di Assicurazioni per la lotta contro il riciclaggio di denaro.
+lamento del 22 giugno 201842 dell’Organismo di autodisciplina dell’Associazione
+Svizzera di Assicurazioni per la lotta contro il riciclaggio di denaro.43
 2 Sono fatti salvi gli articoli 6 e 20 capoverso 5.
 
 Art. 43
@@ -1373,15 +1514,24 @@ Eccezioni
 
 Non sono assoggettati agli obblighi di diligenza secondo la LRD i contratti assicurativi dei pilastri 2 e 3a e le assicurazioni di rischio puro.
 
-17
-18
+39
+40
+41
+42
+43
 
-20
+22
 
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
 La convenzione può essere consultata gratuitamente nel sito dell’Associazione Svizzera
 dei Banchieri www.swissbanking.org
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
 Il Regolamento può essere consultato gratuitamente nel sito dell’Associazione Svizzera di
 Assicurazioni per la lotta contro il riciclaggio di denaro www.sro-svv.ch
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
 
 O FINMA sul riciclaggio di denaro
 
@@ -1389,14 +1539,14 @@ O FINMA sul riciclaggio di denaro
 
 Titolo 5:
 Disposizioni particolari per gli IFDS e le persone ai sensi
-dell’articolo 1b LBCR19
+dell’articolo 1b LBCR44
 Capitolo 1: Identificazione della controparte (art. 3 LRD)
-Art. 43a20
+Art. 43a45
 
 Persone ai sensi dell’articolo 1b LBCR
 
 Le disposizioni particolari per gli IFDS si applicano anche alle persone ai sensi
-dell’articolo 1b LBCR21, purché non viga una regolamentazione particolare.
+dell’articolo 1b LBCR46, purché non viga una regolamentazione particolare.
 Art. 44
 
 Informazioni necessarie
@@ -1440,9 +1590,9 @@ del documento di identificazione.
 
 e provvisti di fotografia.
 
-19
-20
-21
+44
+45
+46
 
 Nuovo testo giusta il n. I dell’O della FINMA del 5 dic. 2018, in vigore dal 1° gen. 2019
 (RU 2018 5333).
@@ -1450,7 +1600,7 @@ Introdotto dal n. I dell’O della FINMA del 5 dic. 2018, in vigore dal 1° gen.
 (RU 2018 5333).
 RS 952.0
 
-21
+23
 
 955.033.0
 Art. 46
@@ -1526,7 +1676,7 @@ autenticata.
 tatogli, sul quale riporta di avere esaminato l’originale o la copia autenticata e appone la data e la firma sulla copia.
 3 Sono fatte salve le agevolazioni di cui all’articolo 3 capoverso 2 e all’articolo 12.
 
-22
+24
 
 O FINMA sul riciclaggio di denaro
 
@@ -1561,7 +1711,7 @@ sia sottoposto a una vigilanza e a una regolamentazione equivalenti in materia d
 2È
 
 considerata attestazione di autenticità valida anche la copia del documento
-d’identità presente nella banca dati di un prestatore di servizi di certificazione riconosciuto secondo la legge federale del 19 dicembre 200322 sulla firma elettronica in
+d’identità presente nella banca dati di un prestatore di servizi di certificazione riconosciuto secondo la legge federale del 19 dicembre 200347 sulla firma elettronica in
 combinazione con un’autentificazione elettronica effettuata dalla controparte in
 questo ambito. Questa copia del documento d’identità è richiesta nel quadro dell’emissione di un certificato qualificato.
 Art. 50
@@ -1586,27 +1736,32 @@ a.
 
 5000 franchi per le operazioni di cambio;
 
-b.
+b.48
 
-25 000 franchi per tutte le altre operazioni di cassa.
+15 000 franchi per tutte le altre operazioni di cassa.
 
 2 Se effettua altre operazioni secondo il capoverso 1 e l’articolo 52 con una stessa
 
 controporte, l’IFDS può rinunciare a verificarne l’identità dopo essersi assicurato
 che la controparte sia la persona la cui identità è stata verificata nella prima operazione.
+
+47
+48
+
+RS 943.03
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+
+25
+
+955.033.0
+
+Riciclaggio di denaro
+
 3 Se sussistono indizi di riciclaggio di denaro o finanziamento del terrorismo, l’IFDS
 
 verifica in ogni caso l’identità della controparte.
-22
-
-RS 943.03
-
-23
-
-955.033.0
 Art. 52
-
-Riciclaggio di denaro
 
 Trasferimento di denaro e valori
 
@@ -1630,13 +1785,13 @@ quotate in borsa oppure se è direttamente o indirettamente legata a una societ�
 questo tipo.
 2 Se l’IFDS rinuncia a identificare la controparte, ne annota i motivi negli atti.
 
-Art. 5423
+Art. 5449
 
 Obblighi di verifica dell’identità incombenti alle società
 d’investimento quotate in borsa
 
 La società d’investimento quotata in borsa deve identificare gli acquirenti di partecipazioni se essi raggiungono così il valore soglia del tre per cento soggetto
-all’obbligo di comunicazione ai sensi della legge del 19 giugno 201524 sull’infrastruttura finanziaria. È possibile rinunciare alla richiesta di un’attestazione di autenticità.
+all’obbligo di comunicazione ai sensi della legge del 19 giugno 201550 sull’infrastruttura finanziaria. È possibile rinunciare alla richiesta di un’attestazione di autenticità.
 Art. 55
 
 Insuccesso dell’identificazione della controparte
@@ -1650,10 +1805,10 @@ una relazione d’affari.
 una relazione d’affari o interrompe la relazione d’affari in virtù delle disposizioni
 del capitolo 9 del titolo 1.
 
-23
-24
+49
+50
 
-24
+26
 
 Nuovo testo giusta il n. II 2 dell’all. 2 all’O FINMA del 3 dic. 2015 sull’infrastruttura
 finanziaria, in vigore del 1o gen. 2016 (RU 2015 5509).
@@ -1689,10 +1844,10 @@ direttivo.
 4 I capoversi 1–3 si applicano per l’avvio di relazioni d’affari continue e in tutti i
 
 casi ai trasferimenti di denaro e di valori dalla Svizzera all’estero.
-5 Alle operazioni di cassa in Svizzera si applicano i capoversi 1–3, se una o più
+5 Alle operazioni di cassa in Svizzera si applicano i capoversi 1–3 se una o più
 
-transazioni che sembrano legate tra di loro superano 25 000 franchi. L’IFDS richiede
-la dichiarazione al più tardi immediatamente dopo aver effettuato la transazione.
+transazioni che sembrano legate tra di loro superano 15 000 franchi. L’IFDS richiede
+la dichiarazione al più tardi immediatamente dopo aver effettuato la transazione.51
 Art. 57
 
 Informazioni richieste
@@ -1710,6 +1865,9 @@ Eccezioni all’obbligo di accertamento
 
 L’IFDS non richiede una dichiarazione scritta concernente il detentore del controllo
 se le controparti sono:
+
+51
+
 a.
 
 società quotate in borsa o una filiale controllata a maggioranza da siffatte
@@ -1719,18 +1877,22 @@ b.
 
 autorità;
 
-c.
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
 
-banche, commercianti di valori mobiliari, direzioni dei fondi, società di
-investimento ai sensi della LICol, gestori patrimoniali ai sensi della LICol,
-25
+27
 
 955.033.0
 
 Riciclaggio di denaro
 
+c.
+
+banche, commercianti di valori mobiliari, direzioni dei fondi, società di
+investimento ai sensi della LICol, gestori patrimoniali ai sensi della LICol,
 società di assicurazioni sulla vita nonché istituti di previdenza professionale
 esonerati dall’obbligo fiscale con sede in Svizzera;
+
 d.
 
 banche, commercianti di valori mobiliari, direzioni dei fondi, società di
@@ -1790,7 +1952,7 @@ dell’avente economicamente diritto dei valori patrimoniali.
 sia anche l’avente economicamente diritto dei valori patrimoniali, lo documenta in
 forma adeguata.
 
-26
+28
 
 O FINMA sul riciclaggio di denaro
 
@@ -1821,7 +1983,7 @@ Operazioni di cassa
 1 L’IFDS richiede alla controparte una dichiarazione scritta che indichi l’identità
 
 dell’avente economicamente diritto dei valori patrimoniali, se una o più transazioni
-che sembrano legate tra di loro raggiungono o superano 25 000 franchi.
+che sembrano legate tra di loro raggiungono o superano 15 000 franchi.52
 2 L’IFDS richiede in ogni caso una siffatta dichiarazione:
 
 a.
@@ -1861,15 +2023,21 @@ la società non dispone di personale proprio.
 
 considera la controparte come società di sede, ne motiva le ragioni in una nota da
 acquisire agli atti.
+52
+
+Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal
+1° gen. 2020 (RU 2018 2691).
+
+29
+
+955.033.0
+
+Riciclaggio di denaro
+
 4 Le società di sede quotate in borsa e le filiali controllate a maggioranza da siffatte
 
 società non sono tenute a presentare una dichiarazione concernente l’avente economicamente diritto.
-27
-
-955.033.0
 Art. 64
-
-Riciclaggio di denaro
 
 Unioni di persone, trust e altre unità patrimoniali
 
@@ -1940,7 +2108,7 @@ dell’articolo 2 capoverso 4 lettera b LRD.
 
 alla controparte se:
 
-28
+30
 
 a.
 
@@ -1950,16 +2118,16 @@ b.
 
 la FINMA ha messo in guardia contro abusi in generale o contro una determinata controparte;
 
+O FINMA sul riciclaggio di denaro
+
+955.033.0
+
 c.
 
 la FINMA ha messo in guardia in generale contro gli istituti finanziari del
 Paese in cui la controparte ha la sede o il domicilio.
 
-O FINMA sul riciclaggio di denaro
-
 Art. 66
-
-955.033.0
 
 Forma d’investimento collettivo o società di partecipazione
 come controparte
@@ -2010,14 +2178,14 @@ d’affari.
 2 Se in merito all’esattezza della dichiarazione della controparte sussistono dubbi
 
 che non possono essere dissolti con ulteriori chiarimenti, l’IFDS rifiuta di entrare in
-relazione d’affari o interrompe la relazione d’affari in virtù delle disposizioni del
-capitolo 9 del titolo 1.
-
-29
+31
 
 955.033.0
 
 Riciclaggio di denaro
+
+relazione d’affari o interrompe la relazione d’affari in virtù delle disposizioni del
+capitolo 9 del titolo 1.
 
 Capitolo 3:
 Rinnovo dell’identificazione della controparte o accertamento
@@ -2075,7 +2243,7 @@ verifica non è necessaria secondo le disposizioni del capitolo 8 del titolo 1.
 controllo o all’avente economicamente diritto dei valori patrimoniali è già stata
 ottenuta in seno al gruppo.
 
-30
+32
 
 O FINMA sul riciclaggio di denaro
 
@@ -2090,7 +2258,7 @@ Criteri per relazioni d’affari che comportano un rischio superiore
 1 L’IFDS che mantiene al massimo 20 relazioni d’affari continue non deve stabilire
 
 criteri ai sensi dell’articolo 13 per il riconoscimento di relazioni d’affari che comportano rischi superiori.
-2 Le persone ai sensi dell’articolo 1b LBCR stabiliscono in ogni caso criteri conformemente all’articolo 13.25
+2 Le persone ai sensi dell’articolo 1b LBCR stabiliscono in ogni caso criteri conformemente all’articolo 13.53
 
 Art. 73
 
@@ -2117,7 +2285,7 @@ Capitolo 5: Obbligo di allestire e conservare documenti
 Art. 74
 1 L’IFDS conserva in particolare:
 
-25
+53
 
 a.
 
@@ -2136,7 +2304,7 @@ l’articolo 13;
 Introdotto dal n. I dell’O della FINMA del 5 dic. 2018, in vigore dal 1° gen. 2019
 (RU 2018 5333).
 
-31
+33
 
 955.033.0
 d.
@@ -2153,7 +2321,7 @@ i documenti relativi alle transazioni effettuate;
 f.
 
 una copia delle comunicazioni secondo l’articolo 9 capoverso 1 LRD e
-l’articolo 305ter capoverso 2 CP26;
+l’articolo 305ter capoverso 2 CP54;
 
 g.
 
@@ -2165,13 +2333,13 @@ un elenco delle sue relazioni d’affari sottoposte alla LRD.
 sicuro e accessibile in ogni momento.
 4 La conservazione dei documenti in forma elettronica deve essere conforme agli
 
-articoli 9 e 10 dell’ordinanza del 24 aprile 200227 sui libri di commercio. Se il server
+articoli 9 e 10 dell’ordinanza del 24 aprile 200255 sui libri di commercio. Se il server
 utilizzato non è situato in Svizzera, l’IFDS dispone in Svizzera di una copia aggiornata, in forma cartacea o elettronica, dei documenti pertinenti.
 
 Capitolo 6: Provvedimenti organizzativi
 Art. 75
 
-Servizio di lotta contro il riciclaggio di denaro per gli IFDS28
+Servizio di lotta contro il riciclaggio di denaro per gli IFDS56
 
 1 Il servizio di lotta contro il riciclaggio di denaro di un IFDS che impiega al mas-
 
@@ -2181,24 +2349,24 @@ simo 20 persone esercitanti un’attività sottoposta alla LRD deve svolgere esc
 IFDS che impiega al massimo 20 persone che esercitano un’attività sottoposta alla
 LRD svolga anche i compiti di cui all’articolo 25, se questo è necessario per sorvegliare il rispetto degli obblighi in materia di lotta contro il riciclaggio di denaro e il
 finanziamento del terrorismo.
-Art. 75a29
+Art. 75a57
 
 Servizio di lotta contro il riciclaggio di denaro per le persone ai sensi
 dell’articolo 1b LBCR
 
-1 Nel caso di persone secondo l’articolo 1b LBCR30 che soddisfano i requisiti per le
+1 Nel caso di persone secondo l’articolo 1b LBCR58 che soddisfano i requisiti per le
 agevolazioni concernenti la gestione del rischio e la compliance conformemente
-all’articolo 14e capoverso 5 dell’ordinanza sulle banche del 30 aprile 201431, il servizio di lotta contro il riciclaggio di denaro deve adempiere esclusivamente i compiti
+all’articolo 14e capoverso 5 dell’ordinanza sulle banche del 30 aprile 201459, il servizio di lotta contro il riciclaggio di denaro deve adempiere esclusivamente i compiti
 di cui all’articolo 24. Tali compiti possono essere svolti anche dalla direzione o da
 
-26
-27
-28
-29
-30
-31
+54
+55
+56
+57
+58
+59
 
-32
+34
 
 RS 311.0
 RS 221.431
@@ -2230,14 +2398,14 @@ sta alla LRD non è tenuto a emanare le direttive interne secondo l’articolo 2
 
 esercitano un’attività sottoposta alla LRD emani le direttive interne secondo
 l’articolo 26, se questo è necessario per garantire un’organizzazione interna adeguata.
-3 Le persone ai sensi dell’articolo 1b LBCR32 emanano direttive interne conformemente all’articolo 26, indipendentemente dal numero di persone impiegate.33
+3 Le persone ai sensi dell’articolo 1b LBCR60 emanano direttive interne conformemente all’articolo 26, indipendentemente dal numero di persone impiegate.61
 
 Titolo 6: Disposizioni finali e transitorie
 Art. 77
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza della FINMA dell’8 dicembre 201034 sul riciclaggio di denaro è abrogata.
+L’ordinanza della FINMA dell’8 dicembre 201062 sul riciclaggio di denaro è abrogata.
 Art. 78
 
 Disposizioni transitorie
@@ -2262,16 +2430,16 @@ Art. 79
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
-32
-33
-34
+60
+61
+62
 
 RS 952.0
 Introdotto dal n. I dell’O della FINMA del 5 dic. 2018, in vigore dal 1° gen. 2019
 (RU 2018 5333).
 [RU 2010 6295]
 
-33
+35
 
 955.033.0
 
@@ -2341,7 +2509,7 @@ la relazione d’affari e per l’attività indicata.
 Può costituire un motivo di sospetto il fatto che un cliente riceva periodicamente bonifici da una banca con sede in uno dei Paesi considerati dal Gruppo d’azione finanziaria (GAFI) a rischio elevato (high risk) oppure non cooperativi, o che un cliente effettui ripetutamente bonifici in direzione di uno
 di questi Paesi.
 
-34
+36
 
 O FINMA sul riciclaggio di denaro
 
@@ -2434,7 +2602,7 @@ bonifici verso un’altra banca senza indicazione del beneficiario;
 accettazione di bonifici da parte di altre banche senza indicazione del nome
 o del numero di conto del beneficiario o della controparte ordinante;
 
-35
+37
 
 955.033.0
 
@@ -2506,7 +2674,7 @@ richiesta del cliente di ottenere ricevute per prelievi in contanti o per conseg
 richiesta del cliente di effettuare ordini di bonifico con indicazione inesatta
 dell’ordinante;
 
-36
+38
 
 O FINMA sul riciclaggio di denaro
 
@@ -2527,10 +2695,10 @@ non corrispondono alla realtà economica o di concedere crediti a titolo fiducia
 procedimenti penali contro il cliente dell’intermediario finanziario per
 crimini, corruzione, uso improprio di denaro pubblico o delitto fiscale qualificato.
 
-37
+39
 
 955.033.0
 
-38
+40
 
 Riciclaggio di denaro
