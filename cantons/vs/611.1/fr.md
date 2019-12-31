@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "fr"
-version: "2017-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/2488/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/2588/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la gestion et le contrôle administratifs et financiers du canton
 
 (LGCAF)
 
-du 24.06.1980 (état 01.09.2017)
+du 24.06.1980 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -400,6 +400,16 @@ arrête:
 <sup>3</sup> Les prélèvements sur le fonds sont autorisés au moment de l'établissement du compte à hauteur maximale du manque de recettes fiscales et de recettes fédérales non affectées par rapport au budget. Les prélèvements sont également autorisés au moment de l'élaboration du budget lorsque ces recettes sont en diminution marquée par rapport au budget et au compte précédents.
 
 <sup>4</sup> La fortune du fonds, en tant que fortune affectée, ne porte pas d'intérêts. Le fonds ne peut pas être négatif et son avoir est limité au maximum à 10 pour cent des recettes fiscales et des recettes fédérales non affectées.
+
+###### Art. 22c \* Fonds CPVAL
+
+<sup>1</sup> Un fonds spécial de financement au sens de l’article 9 de la présente loi, dénommé "fonds CPVAL", est institué.
+
+<sup>2</sup> Le fonds sert à l’alimentation de la provision nécessaire à la couverture du financement de la réforme structurelle en application de la loi CPVAL ainsi qu’à la couverture des engagements liés à la garantie accordée par l’Etat à CPVAL. La provision est constituée au bilan de l’Etat. Son utilisation est de la compétence du Conseil d’Etat qui fixe par règlement, à l’entrée en vigueur de la loi CPVAL, les modalités d’exécution.
+
+<sup>3</sup> Le fonds est alimenté par tout ou partie des excédents de revenus du compte de l’Etat du Valais.
+
+<sup>4</sup> Le postfinancement du fonds est autorisé.
 
 ## 1.4 Planification intégrée pluriannuelle - Budget - Compte - Rapport de gestion \*
 
@@ -955,6 +965,7 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | 11.11.2016 | 01.09.2017 | Art. 34 al. 4 | modifié | BO/Abl. 49/2016, 26/2017 |
 | 11.11.2016 | 01.09.2017 | Titre T2 | introduit | BO/Abl. 49/2016, 26/2017 |
 | 11.11.2016 | 01.09.2017 | Art. T2-1 | introduit | BO/Abl. 49/2016, 26/2017 |
+| 14.12.2018 | 01.01.2020 | Art. 22c | introduit | RO/AGS 2019-105, 2019-106 |
 
 # Tableau des modifications par disposition
 
@@ -1109,6 +1120,7 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. 22b | 16.12.2014 | 01.01.2015 | introduit | BO/Abl. 4/2015 |
 | Art. 22b | 11.11.2016 | 01.09.2017 | titre modifié | BO/Abl. 49/2016, 26/2017 |
 | Art. 22b al. 1 | 11.11.2016 | 01.09.2017 | modifié | BO/Abl. 49/2016, 26/2017 |
+| Art. 22c | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
 | Titre 1.4 | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
 | Titre 1.4 | 11.11.2016 | 01.09.2017 | modifié | BO/Abl. 49/2016, 26/2017 |
 | Art. 23 | 15.12.2004 | 01.05.2005 | révisé totalement | BO/Abl. 2/2005, 17/2005 |
