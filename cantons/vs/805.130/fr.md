@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101176/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/101178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ contributions résiduelles des pouvoirs
 publics pour les organisations de soins à
 domicile et les infirmières et infirmiers
 indépendants
-du 19.06.2019 (état 01.01.2019)
+du 18.12.2019 (état 01.01.2020)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 alinéa 3 de la Constitution cantonale;
@@ -56,7 +56,7 @@ de longue durée.
 805.130
 Art. 2
 
-Coûts facturables 2019
+Coûts facturables 2020
 
 Les coûts facturables pour les prestations de soins s’élèvent, par heure,
 à:
@@ -65,18 +65,17 @@ Les coûts facturables pour les prestations de soins s’élèvent, par heure,
 a)
 b)
 c)
-
-97 francs pour les prestations d’évaluation et de conseils;
-91 francs pour les prestations d’examens et de traitements;
-72 francs pour les prestations de soins de base.
-
-Ces coûts sont majorés de 10 pour cent pour les patients provenant
-d'autres cantons ou de l'étranger.
 2
+
+98 francs pour les prestations d’évaluation et de conseils;
+92 francs pour les prestations d’examens et de traitements;
+73 francs pour les prestations de soins de base.
+
+abrogé
 
 Art. 3
 
-Contributions résiduelles 2019
+Contributions résiduelles 2020
 
 Les contributions résiduelles des pouvoirs publics aux coûts de soins
 s’élèvent, par heure, à:
@@ -90,21 +89,21 @@ Part communes (CHF)
 
 Evaluation et conseil
 
-12,05
+14.75
 
-5,15
+6.35
 
-Examens et traitements 17,90
+Examens et traitements 20.30
 
-7,70
+8.70
 
 Soins de base
 
-5,20
+6.10
 
 Art. 4
 
-12,20
+14.30
 
 Forfait pour le service universel pour les organisations de droit
 public avec un mandat de prestations cantonal
@@ -126,11 +125,11 @@ Le département en charge de la santé est chargé de l’exécution du présent
 
 Tableau des modifications par date de décision
 Décision
-19.06.2019
+18.12.2019
 
 Entrée en
 vigueur
-01.01.2019
+01.01.2020
 
 Elément
 
@@ -143,7 +142,7 @@ Acte législatif
 première
 version
 
-RO/AGS 2019-062
+RO/AGS 2020-002
 
 3
 
@@ -156,13 +155,13 @@ Décision
 
 Acte législatif
 
-19.06.2019
+18.12.2019
 
 4
 
 Entrée en
 vigueur
-01.01.2019
+01.01.2020
 
 Modification
 
@@ -171,4 +170,4 @@ Source publication
 première
 version
 
-RO/AGS 2019-062
+RO/AGS 2020-002

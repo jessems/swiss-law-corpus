@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101176/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/101178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Kosten und der Restbeiträge der öffentlichen
 Hand für die Organisationen für
 Krankenpflege zu Hause und die
 selbstständigen Pflegefachpersonen
-vom 19.06.2019 (Stand 01.01.2019)
+vom 18.12.2019 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -57,26 +57,25 @@ der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 Art. 2
 1
 
-Fakturierbare Kosten 2019
-
 Die fakturierbaren Kosten für die Pflegeleistungen pro Stunde:
 
 a)
 b)
 c)
-
-97 Franken für die Leistungen der Abklärung und Beratung;
-91 Franken für die Leistungen der Untersuchung und Behandlung;
-72 Franken für die Leistungen der Grundpflege.
-
-Diese Kosten werden um 10 Prozent für Patienten aus anderen Kantonen
-oder dem Ausland erhöht.
 2
+
+98 Franken für die Leistungen der Abklärung und Beratung;
+92 Franken für die Leistungen der Untersuchung und Behandlung;
+73 Franken für die Leistungen der Grundpflege.
+
+abrogé
 
 Art. 3
 1
 
-Restbeitrag 2019
+Fakturierbare Kosten 2020
+
+Restbeitrag 2020
 
 Die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Stunde:
 
@@ -89,21 +88,21 @@ Anteil Gemeinde
 
 Abklärung und Beratung
 
-12,05
+14.75
 
-5,15
+6.35
 
 Untersuchung und Behandlung
 
-17,90
+20.30
 
-7,70
+8.70
 
 Grundpflege
 
-12,20
+14.30
 
-5,20
+6.10
 
 Art. 4
 
@@ -128,10 +127,10 @@ dieses Beschlusses beauftragt.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-19.06.2019
+18.12.2019
 
 Inkrafttreten
-01.01.2019
+01.01.2020
 
 Element
 Erlass
@@ -140,7 +139,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2019-062
+RO/AGS 2020-002
 
 3
 
@@ -153,13 +152,13 @@ Erlass
 4
 
 Beschluss
-19.06.2019
+18.12.2019
 
 Inkrafttreten
-01.01.2019
+01.01.2020
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2019-062
+RO/AGS 2020-002
