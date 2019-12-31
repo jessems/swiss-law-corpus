@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/101613/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/101615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 871.11
 
 Feuerschutz- und Feuerwehrgesetz * (FFG)
-vom 20.01.1994 (Stand 01.01.2014)
+vom 20.01.1994 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -222,6 +222,11 @@ Strassen, Bahnanlagen und in Tunneln dienen, gelten als Sondereinsätze. *
 
 Der Regierungsrat bezeichnet die erforderliche Zahl geeigneter Stützpunkte
 für diese Einsätze (Sonderstützpunkte) und legt deren Aufgaben und Ausrüstung fest.
+Art. 17a * Alarmierung und Einsatzdisposition
+1
+Die zuständige Stelle der Volkswirtschaftsdirektion schliesst mit den Trägerinnen und Trägern geeigneter Feuerwehren die Leistungsverträge ab, die für den
+Einsatz von fachlich qualifizierten Mitarbeiterinnen und Mitarbeitern in der
+kantonalen Alarm- und Einsatzzentrale gemäss Artikel 66 Absatz 1 des Polizeigesetzes vom 10. Februar 2019 (PolG)1) erforderlich sind.
 Art. 18
 Finanzierung
 1
@@ -234,6 +239,13 @@ Gemeinden zu berücksichtigen.
 3
 
 Die Bestimmungen des Gesetzes über die Nutzung des Wassers bleiben vorbehalten.
+4
+
+Die zuständige Stelle der Volkswirtschaftsdirektion erhebt von den für die
+Feuerwehren zuständigen Gemeinwesen einen nach der Wohnbevölkerung
+berechneten, angemessenen Beitrag für die Abgeltung der Kosten nach Artikel
+17a. Der Regierungsrat legt die Höhe des Beitrags durch Verordnung fest und
+berücksichtigt dabei insbesondere auch die Vorteile für den Kanton und Beiträge Dritter. *
 Art. 19
 Betriebsfeuerwehren *
 1
@@ -242,6 +254,15 @@ eigene Kosten Betriebsfeuerwehren zu bilden. *
 2
 
 Die Betriebsfeuerwehren unterstehen der Aufsicht der betreffenden Gemeindefeuerwehren. *
+
+1)
+
+BSG 551.1
+
+871.11
+
+6
+
 Art. 20
 Inanspruchnahme von privatem Eigentum
 1
@@ -261,16 +282,12 @@ Die Gemeinden sind die Trägerinnen der Feuerwehren. *
 Sie haben die Feuerwehren entsprechend ihrer Grösse, Struktur und den
 Schadenrisiken, insbesondere der Personengefährdung, zu organisieren, auszurüsten, auszubilden und zu betreiben. *
 3
-4
 
 Sie stellen eine ausreichende Löschwasserversorgung in ihrem Gebiet sicher.
 
+4
+
 Sie regeln die Zusammenarbeit der Feuerwehren mit andern örtlichen Einsatzdiensten. *
-
-871.11
-
-6
-
 Art. 22 *
 Gemeinsame Feuerwehr mehrerer Gemeinden
 1
@@ -294,6 +311,11 @@ Die Gemeinde bestimmt im Rahmen ihres Feuerwehrreglements, ob und
 nach welchen Grundsätzen sie die in der Gemeinde wohnhaften Frauen und
 Männer feuerwehrdienstpflichtig oder die Feuerwehrdienstleistung als freiwillig
 erklären will. *
+
+7
+
+871.11
+
 2
 
 Soweit die Gemeinde die Feuerwehrdienstleistung als freiwillig erklärt, kann
@@ -322,11 +344,6 @@ Ersatzabgabe
 Gemeinden mit Feuerwehrdienstpflicht können Personen zwischen dem 19.
 und dem 52. Altersjahr, die vom aktiven Feuerwehrdienst befreit sind, mit einer
 Ersatzabgabe belegen.
-
-7
-
-871.11
-
 2
 
 Sie bestimmen die Höhe der Ersatzabgabe, die 450 Franken je ersatzpflichtige Person und Jahr nicht übersteigen darf. Der Regierungsrat passt diesen
@@ -341,17 +358,23 @@ Befreiung vom aktiven Feuerwehrdienst
 1
 Vom aktiven Feuerwehrdienst sind befreit
 a
+b
+c
+d
 
 Personen, die amtliche Funktionen ausüben, die mit der aktiven Feuerwehrdienstleistung nicht vereinbar sind,
-b
 Personen, die eine ganze Invalidenrente beziehen,
-c
 auf Gesuch hin Personen, deren Behinderung sie bei der Leistung von aktivem Feuerwehrdienst wesentlich beeinträchtigt,
-d
 auf Gesuch hin Personen, die im eigenen Haushalt lebende Kinder bis zur
 Beendigung der Volksschulpflicht oder Pflegebedürftige allein oder hauptverantwortlich zu betreuen haben; sie können auch von der Bezahlung
 der Ersatzabgabe befreit werden.
+
+871.11
+
+8
+
 2
+
 Nach Absatz 1 Buchstaben b und c befreite Personen sind auch von der Bezahlung der Ersatzabgabe befreit, wenn und solange ihr steuerbares Einkommen weniger als 100'000 Franken und ihr steuerbares Vermögen weniger als
 eine Million Franken beträgt.
 3
@@ -372,15 +395,6 @@ die übrigen Einnahmen gedeckt sind, sind sie der ordentlichen Gemeinderechnung 
 
 Für die Deckung der Kosten des Hydrantenlöschschutzes bleiben die Finanzierungsvorschriften des Wasserversorgungsgesetzes vom 11. November 1996
 (WVG1)) vorbehalten. *
-
-1)
-
-BSG 752.32
-
-871.11
-
-8
-
 Art. 31 *
 Gebühren
 1
@@ -405,6 +419,15 @@ Verursacher einfordern, wenn das Ereignis schuldhaft herbeigeführt worden ist.
 Bei Sondereinsätzen (Art. 17) sowie insbesondere bei Einsätzen im Rahmen
 von Verkehrsunfällen aller Art können die Einsatzkosten auch ohne Nachweis
 eines Verschuldens eingefordert werden.
+
+1)
+
+BSG 752.32
+
+9
+
+871.11
+
 3
 
 Die Bestimmungen des Schweizerischen Haftpflichtrechts (Art. 41 ff. OR 2))
@@ -429,14 +452,6 @@ Die Trägerschaften der öffentlichen Wasserversorgungen, die gleichzeitig den
 Hydrantenlöschschutz gewährleisten, können von den Eigentümerinnen und
 Eigentümern der an der Wasserversorgung nicht angeschlossenen, aber durch
 Hydranten geschützten Liegenschaften einmalige und wiederkehrende Löschgebühren erheben.
-2)
-
-SR 220
-
-9
-
-871.11
-
 2
 
 Auf den Kosten für die Erstellung und Erweiterung der leitungsgebundenen
@@ -459,6 +474,14 @@ Regierungsrat damit nicht die Regierungsstatthalterinnen und Regierungsstatthalt
 3
 
 Die Gebäudeversicherung kann die Durchführung bestimmter Aufgaben einzelnen Gemeinden oder geeigneten privaten Fachorganisationen übertragen.
+2)
+
+SR 220
+
+871.11
+
+10
+
 Art. 36
 
 Rechtsmittel
@@ -483,13 +506,6 @@ Art. 38
 Gebühren
 1
 Die zuständigen Behörden können für den Vollzug des Feuerschutzes kostendeckende Gebühren erheben.
-1)
-
-BSG 155.21
-
-871.11
-
-10
 
 4.2 Anpassung bestehender Bauten
 Art. 39
@@ -509,6 +525,14 @@ Feuerschutztechnische Anpassungen bestehender Bauten, Anlagen und Einrichtungen 
 2
 
 Auf die Substanz inventarisierter schützens- oder erhaltenswerter Baudenkmäler ist angemessen Rücksicht zu nehmen. *
+1)
+
+BSG 155.21
+
+11
+
+871.11
+
 3
 
 Für feuerschutztechnische Anpassungen bestehender Bauten sind ausreichende Fristen zu gewähren.
@@ -532,11 +556,6 @@ Rechtspflege
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt auf Klage
 hin vermögensrechtliche Streitigkeiten zwischen Hauseigentümerin oder Hauseigentümer und Kaminfegerin oder Kaminfeger.
-
-11
-
-871.11
-
 2
 
 In den übrigen Streitigkeiten trifft die Regierungsstatthalterin oder der Regierungsstatthalter eine Verfügung. Diese unterliegt der Beschwerde an die Volkswirtschaftsdirektion. *
@@ -560,6 +579,10 @@ aus. *
 2
 
 Sie sorgt für die Ausbildung der Feuerwehren, insbesondere ihrer Kader. *
+
+871.11
+
+12
 
 3
 
@@ -585,10 +608,6 @@ unterliegen der Beschwerde an die sachlich zuständige Direktion. *
 
 Im übrigen richtet sich das Verfahren nach den Vorschriften des VRPG. *
 
-871.11
-
-12
-
 4.5 Ausführungsbestimmungen
 Art. 46
 1
@@ -604,16 +623,24 @@ Strafbestimmungen
 1
 Mit Busse von 20 bis 20'000 Franken wird bestraft, wer
 a
+b
+c
+d*
 
 unbefugt eine Handlung vornimmt, die nach diesem Gesetz bewilligungspflichtig ist,
-b
 eine Bewilligung überschreitet,
-c
 rechtskräftigen Verfügungen nicht nachkommt oder
-d * Pflichten, die ein ordnungsgemässer Feuerwehrbetrieb mit sich bringt,
+Pflichten, die ein ordnungsgemässer Feuerwehrbetrieb mit sich bringt,
 nicht erfüllt.
+
+13
+
+871.11
+
 2
+
 In schweren Fällen kann auf Busse bis zu 50'000 Franken erkannt werden. *
+
 3
 
 In besonders leichten Fällen kann von Strafe abgesehen werden.
@@ -643,11 +670,7 @@ Art. 50
 Strafverfolgung durch die Gemeinde
 1
 Widerhandlungen gegen Bestimmungen des Feuerwehrreglements oder dessen Ausführungsvorschriften werden nach den Vorschriften des Gemeindegesetzes durch die Gemeinde verfolgt. *
-
-13
 2
-
-871.11
 
 Ausgefällte Bussen sind für Feuerwehrzwecke zu verwenden. *
 
@@ -664,8 +687,18 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-Gesetz vom 6. Juni 1971 über die Gebäudeversicherung1):
+1)
+2)
+
+Gesetz vom 6. Juni 1971 über die Gebäudeversicherung 1):
 Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege 2):
+
+Aufgehoben durch G vom 9. 6. 2010 über die Gebäudeversicherung, BSG 873.11
+BSG 155.21
+
+871.11
+
+14
 
 Art. 53
 Aufhebung von Erlassen
@@ -694,15 +727,9 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 2172 vom 29. Juni 1994:
 Inkraftsetzung auf den 1. Januar 1995
 
-1)
-2)
-
-Aufgehoben durch G vom 9. 6. 2010 über die Gebäudeversicherung, BSG 873.11
-BSG 155.21
+15
 
 871.11
-
-14
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -925,7 +952,7 @@ BAG-Fundstelle
 02-67
 02-67
 
-15
+871.11
 Beschluss
 25.03.2002
 25.03.2002
@@ -949,8 +976,10 @@ Beschluss
 09.06.2010
 09.06.2010
 20.02.2013
+10.02.2019
+10.02.2019
 
-871.11
+16
 Inkrafttreten
 01.01.2003
 01.01.2003
@@ -974,6 +1003,8 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2014
+01.01.2020
+01.01.2020
 
 Element
 Art. 44 Abs. 4
@@ -998,6 +1029,8 @@ Art. 44 Abs. 3
 Art. 44 Abs. 4
 Art. 45 Abs. 3
 Art. 28 Abs. 2
+Art. 17a
+Art. 18 Abs. 4
 
 Änderung
 eingefügt
@@ -1022,6 +1055,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 02-67
@@ -1046,10 +1081,12 @@ BAG-Fundstelle
 10-114
 10-114
 13-17
+19-077
+19-077
+
+17
 
 871.11
-
-16
 
 Änderungstabelle - nach Artikel
 Element
@@ -1064,6 +1101,8 @@ Art. 14 Abs. 2
 Art. 15
 Art. 16
 Art. 17 Abs. 1
+Art. 17a
+Art. 18 Abs. 4
 Art. 19
 Art. 19 Abs. 1
 Art. 19 Abs. 2
@@ -1093,8 +1132,6 @@ Titel 3.5
 Art. 34
 Art. 37 Abs. 1
 Art. 37 Abs. 2
-Art. 39 Abs. 1
-Art. 40 Abs. 2
 
 Beschluss
 20.01.1994
@@ -1108,6 +1145,8 @@ Beschluss
 25.03.2002
 25.03.2002
 25.03.2002
+10.02.2019
+10.02.2019
 25.03.2002
 25.03.2002
 25.03.2002
@@ -1137,8 +1176,6 @@ Beschluss
 07.06.2001
 29.10.2008
 29.10.2008
-25.03.2002
-25.03.2002
 
 Inkrafttreten
 01.01.1995
@@ -1152,6 +1189,8 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2020
+01.01.2020
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1181,8 +1220,6 @@ Inkrafttreten
 01.01.2002
 01.01.2009
 01.01.2009
-01.01.2003
-01.01.2003
 
 Änderung
 Erstfassung
@@ -1196,6 +1233,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -1225,8 +1264,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 BAG-Fundstelle
 94-68
@@ -1240,6 +1277,8 @@ BAG-Fundstelle
 02-67
 02-67
 02-67
+19-077
+19-077
 02-67
 02-67
 02-67
@@ -1269,11 +1308,11 @@ BAG-Fundstelle
 01-91
 08-123
 08-123
-02-67
-02-67
 
-17
+871.11
 Element
+Art. 39 Abs. 1
+Art. 40 Abs. 2
 Art. 41 Abs. 1
 Art. 41 Abs. 3
 Art. 42 Abs. 2
@@ -1297,8 +1336,10 @@ Art. 47 Abs. 2
 Art. 50 Abs. 1
 Art. 50 Abs. 2
 
-871.11
+18
 Beschluss
+25.03.2002
+25.03.2002
 28.03.2006
 09.06.2010
 29.10.2008
@@ -1323,6 +1364,8 @@ Beschluss
 25.03.2002
 
 Inkrafttreten
+01.01.2003
+01.01.2003
 01.01.2010
 01.01.2011
 01.01.2009
@@ -1348,6 +1391,8 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1371,6 +1416,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+02-67
+02-67
 08-134
 10-114
 08-123

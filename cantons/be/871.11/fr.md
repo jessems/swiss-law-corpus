@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/101613/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/101615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la protection contre le feu et sur les sapeurs-pompiers * (LPFSP)
-du 20.01.1994 (état au 01.01.2014)
+du 20.01.1994 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -25,17 +25,14 @@ arrête:
 Art. 1
 1
 La présente loi a pour but de protéger les personnes, les animaux, les plantes
-et les choses ainsi que l'environnement contre des événements
-dommageables causés par le feu, par les éléments naturels ou par d'autres
-facteurs.
+et les choses ainsi que l'environnement contre des événements dommageables causés par le feu, par les éléments naturels ou par d'autres facteurs.
 
 2 Prévention des dommages causés par le feu
 2.1 Mesures de protection contre le feu
 Art. 2
 Devoir de diligence
 1
-La prudence est de rigueur dans l'utilisation du feu, de la chaleur, de la
-lumière et des autres formes d'énergie.
+La prudence est de rigueur dans l'utilisation du feu, de la chaleur, de la lumière et des autres formes d'énergie.
 Art. 3
 Principe
 1
@@ -46,29 +43,28 @@ des personnes et des animaux.
 Art. 4
 Mesures
 1
-La protection contre le feu englobe des mesures sur les plans de la
-construction, de la technique, de l'exploitation et de l'organisation.
-
-* Tableaux des modifications à la fin du document
-94-68
-
-871.11
-
-2
-
+La protection contre le feu englobe des mesures sur les plans de la construction, de la technique, de l'exploitation et de l'organisation.
 2
 
 Déterminent notamment la nature et l'ampleur des mesures de protection
 contre le feu
 a*
+
+l'affectation et le type de construction du bâtiment, son emplacement et
+les possibilités d'accès pour les sapeurs-pompiers ,
+
+* Tableaux des modifications à la fin du document
+94-68
+
+871.11
 b
 c
 d
 e
 f
 
-l'affectation et le type de construction du bâtiment, son emplacement et
-les possibilités d'accès pour les sapeurs-pompiers ,
+2
+
 la grandeur, la surface au sol, la hauteur et la subdivision du bâtiment,
 le taux d'occupation,
 la charge thermique, la combustibilité et toxicité des matériaux, la densité
@@ -90,8 +86,7 @@ e
 la fixation de charges en matière de protection contre le feu, dans le cadre
 de procédures d'octroi de permis de construire, d'approbation de plans,
 d'autorisation d'exploiter et d'autorisation d'industrie,
-le contrôle périodique de la protection contre le feu de bâtiments,
-d'installations et d'aménagements existants,
+le contrôle périodique de la protection contre le feu de bâtiments, d'installations et d'aménagements existants,
 le nettoyage et le contrôle d'installations de chauffage et d'évacuation de
 la fumée,
 la formation des organes chargés de l'exécution et
@@ -103,8 +98,7 @@ Charges en matière de protection contre le feu lors de procédures
 d'octroi d'autorisations
 1
 Les charges en matière de protection contre le feu sont fixées dans le cadre
-de la procédure d'octroi du permis de construire, d'approbation de plans,
-d'octroi d'autorisation d'exploiter et d'octroi d'autorisation d'installations.
+de la procédure d'octroi du permis de construire, d'approbation de plans, d'octroi d'autorisation d'exploiter et d'octroi d'autorisation d'installations.
 2
 
 Les charges font partie intégrante de l'autorisation correspondante.
@@ -118,15 +112,15 @@ cas d'incendie, dans les bâtiments et installations existants.
 
 La fréquence des contrôles tient équitablement compte des risques dus au
 feu et des coûts qu'implique un contrôle.
+3
+
+Des mesures visant à remédier aux défectuosités constatées sont ordonnées
+par voie de décision.
 
 3
 
 871.11
 
-3
-
-Des mesures visant à remédier aux défectuosités constatées sont ordonnées
-par voie de décision.
 Art. 8
 Contrôles de la construction et réception
 1
@@ -148,8 +142,7 @@ de la propriétaire ou de son représentant ou de sa représentante.
 3
 
 Pour remédier aux défectuosités, il faut impartir des délais raisonnables et
-prendre immédiatement les mesures d'urgence requises, si le danger
-d'incendie est particulièrement grand.
+prendre immédiatement les mesures d'urgence requises, si le danger d'incendie est particulièrement grand.
 
 2.3 Nettoyage des installations de chauffage
 Art. 10
@@ -165,26 +158,23 @@ Le nettoyage des installations de chauffage et d'évacuation de la fumée est
 en principe la tâche du ramoneur ou de la ramoneuse.
 3
 
-Le Conseil-exécutif fixe les exceptions par voie d'ordonnance. Il peut
-notamment autoriser le nettoyage de chauffages et d'installations d'évacuation
-de la fumée par le ou la propriétaire, si aucune connaissance technique
-particulière n'est nécessaire.
+Le Conseil-exécutif fixe les exceptions par voie d'ordonnance. Il peut notamment autoriser le nettoyage de chauffages et d'installations d'évacuation de la
+fumée par le ou la propriétaire, si aucune connaissance technique particulière
+n'est nécessaire.
 Art. 11
 Organisation
 1
 Le Conseil-exécutif subdivise le canton en arrondissements de ramonage
 dans lesquels le ou la titulaire de l'arrondissement respectif a en principe le
 droit exclusif de nettoyage.
+2
+
+En cas de contestations concernant les travaux de ramonage, le ou la pro priétaire d'un immeuble peut confier ces travaux au ou à la titulaire d'un arrondissement voisin.
 
 871.11
 
 4
 
-2
-
-En cas de contestations concernant les travaux de ramonage, le ou la
-propriétaire d'un immeuble peut confier ces travaux au ou à la titulaire d'un
-arrondissement voisin.
 3
 
 Le Conseil-exécutif fixe les conditions de nomination, ainsi que les tâches du
@@ -192,13 +182,10 @@ ou de la titulaire de l'arrondissement et édicte un tarif des ramoneurs.
 Art. 12
 Nettoyage et contrôle obligatoires
 1
-Lors du nettoyage, le ramoneur ou la ramoneuse s'assure que les
-installations de chauffage et d'évacuation de la fumée sont conformes aux
-prescriptions sur la protection contre le feu.
+Lors du nettoyage, le ramoneur ou la ramoneuse s'assure que les installations de chauffage et d'évacuation de la fumée sont conformes aux prescriptions sur la protection contre le feu.
 2
 
-Les défectuosités constatées sont communiquées par écrit au ou à la
-propriétaire de l'immeuble et à la commune.
+Les défectuosités constatées sont communiquées par écrit au ou à la propriétaire de l'immeuble et à la commune.
 
 3 Lutte contre les dommages
 3.1 Tâches des sapeurs-pompiers *
@@ -223,36 +210,30 @@ lutter contre les événements dommageables en cas de catastrophe et en
 situation d'urgence et
 e
 se charger des travaux nécessaires pour éliminer les dangers imminents,
-suite à des incendies ou à d'autres sinistres causés par les éléments
-naturels.
+suite à des incendies ou à d'autres sinistres causés par les éléments naturels.
 3
-Ils collaborent de manière adéquate avec les autres services d'intervention
-locaux.
+Ils collaborent de manière adéquate avec les autres services d'intervention locaux.
 Art. 14
 Tâches supplémentaires
 1
-Les sapeurs-pompiers portent également secours dans d'autres cas
-d'urgence, notamment lorsque des personnes sont en danger. *
+Les sapeurs-pompiers portent également secours dans d'autres cas d'urgence, notamment lorsque des personnes sont en danger. *
 2
 
-Les sapeurs-pompiers ne sont pas tenus d'accomplir des tâches plus
-étendues. *
-
-5
-
-871.11
-
+Les sapeurs-pompiers ne sont pas tenus d'accomplir des tâches plus étendues. *
 Art. 15 *
 Secours par des sapeurs-pompiers voisins
 1
 Sur demande, tous les sapeurs-pompiers soutiennent les sapeurs-pompiers
 voisins qui ne peuvent pas maîtriser seuls un événement dommageable.
+
+5
+
+871.11
+
 Art. 16 *
 Centres de renfort
 1
-Après consultation des communes concernées, le Conseil-exécutif peut
-désigner des centres de renfort de sapeurs-pompiers pour soutenir d'autres
-communes.
+Après consultation des communes concernées, le Conseil-exécutif peut désigner des centres de renfort de sapeurs-pompiers pour soutenir d'autres communes.
 Art. 17
 Interventions spéciales, centres d'intervention spéciaux
 1
@@ -265,11 +246,16 @@ dans des tunnels. *
 
 Le Conseil-exécutif désigne le nombre requis de centres de renfort (centres
 d'intervention spéciaux) et fixe leurs tâches et leur équipement.
+Art. 17a * Alarme et organisation d'intervention
+1
+Le service compétent de la Direction de l'économie publique conclut avec les
+organismes responsables des centres de renfort de sapeurs-pompiers les
+contrats de prestations nécessaires à l'intervention de collaborateurs et collaboratrices qualifiés au sein de la centrale cantonale d'alarme et d'engagement,
+au sens de l'article 66, alinéa 1 de la loi du 10 février 2019 sur la police (LPol)1).
 Art. 18
 Financement
 1
-Le canton prend en charge les frais d'investissement ainsi que les coûts
-d'instruction du personnel des centres d'intervention spéciaux.
+Le canton prend en charge les frais d'investissement ainsi que les coûts d'instruction du personnel des centres d'intervention spéciaux.
 2
 
 Le Conseil-exécutif détermine dans quelle mesure le canton prend en charge
@@ -280,6 +266,19 @@ concernées.
 3
 
 Les dispositions de la loi sur l'utilisation des eaux sont réservées.
+
+4
+
+Le service compétent de la Direction de l'économie publique perçoit auprès
+des collectivités publiques responsables des sapeurs-pompiers une contribution appropriée calculée en fonction de la population résidante en vue de l'indemnisation des frais visée à l'article 17a. Le Conseil-exécutif en fixe le montant par voie d'ordonnance, en tenant en particulier compte des avantages pour
+le canton et des contributions de tiers. *
+1)
+
+RSB 551.1
+
+871.11
+
+6
 
 Art. 19
 Sapeurs-pompiers d'entreprise *
@@ -292,14 +291,8 @@ Les sapeurs-pompiers d'entreprise sont soumis à la surveillance des sapeurspomp
 Art. 20
 Utilisation de propriétés privées
 1
-Les sapeurs-pompiers ont le droit d'user pour leurs interventions des
-bâtiments, immeubles et véhicules privés, sous réserve d'indemnisation par la
+Les sapeurs-pompiers ont le droit d'user pour leurs interventions des bâtiments, immeubles et véhicules privés, sous réserve d'indemnisation par la
 commune. *
-
-871.11
-
-6
-
 2
 
 Les propriétaires concernés doivent être informés des exercices qui vont
@@ -312,8 +305,7 @@ Communes
 Les communes sont les collectivités responsables des sapeurs-pompiers. *
 2
 
-Les communes organisent, équipent, forment les sapeurs-pompiers et les
-exploitent en fonction de leur importance, de leur structure et des risques de
+Les communes organisent, équipent, forment les sapeurs-pompiers et les exploitent en fonction de leur importance, de leur structure et des risques de
 dommages, notamment de la mise en danger des personnes. *
 3
 
@@ -321,51 +313,43 @@ Elles garantissent en outre une adduction d'eau d'extinction suffisante sur leur
 territoire.
 4
 
-Elles règlent la collaboration des sapeurs-pompiers avec d'autres services
-locaux d'intervention. *
+Elles règlent la collaboration des sapeurs-pompiers avec d'autres services locaux d'intervention. *
 Art. 22 *
 Corps de sapeurs-pompiers communs
 1
-Plusieurs communes peuvent constituer un corps de sapeurs-pompiers
-commun dans la mesure où la sécurité demeure garantie.
+Plusieurs communes peuvent constituer un corps de sapeurs-pompiers commun dans la mesure où la sécurité demeure garantie.
 Art. 23 *
 Règlement
 1
-Les communes définissent les tâches et l'organisation de leurs sapeurspompiers dans un règlement.
+Les communes définissent les tâches et l'organisation de leurs sapeurs-pompiers dans un règlement.
 Art. 24 *
 Assurance des sapeurs-pompiers
 1
 Les communes assurent de manière appropriée tous leurs sapeurs-pompiers
 contre la maladie et les accidents et en responsabilité civile.
 
-3.3 Accomplissement du service dans les corps de sapeurs-pompiers *
-Art. 25
-Principe
-1
-La commune détermine, dans le cadre de son règlement concernant les
-sapeurs-pompiers, si et en vertu de quels principes les hommes et les femmes
-habitant la commune sont astreints au service dans le corps des sapeurspompiers ou si l'accomplissement de ce dernier est facultatif. *
-2
-
-Dans la mesure où la commune déclare l'accomplissement du service dans le
-corps des sapeurs-pompiers facultatif, elle peut astreindre des personnes à
-accomplir du service de défense pendant cinq ans au plus, si elle ne peut pas
-recruter suffisamment de volontaires. *
-
 7
 
 871.11
 
+3.3 Accomplissement du service dans les corps de sapeurs-pompiers *
+Art. 25
+Principe
+1
+La commune détermine, dans le cadre de son règlement concernant les sapeurs-pompiers, si et en vertu de quels principes les hommes et les femmes
+habitant la commune sont astreints au service dans le corps des sapeurs-pompiers ou si l'accomplissement de ce dernier est facultatif. *
+2
+
+Dans la mesure où la commune déclare l'accomplissement du service dans le
+corps des sapeurs-pompiers facultatif, elle peut astreindre des personnes à accomplir du service de défense pendant cinq ans au plus, si elle ne peut pas recruter suffisamment de volontaires. *
 Art. 26
 Limites d'âge
 1
-La commune peut incorporer dans son corps de sapeurs-pompiers des
-personnes âgées de 19 à 60 ans. *
+La commune peut incorporer dans son corps de sapeurs-pompiers des personnes âgées de 19 à 60 ans. *
 Art. 27 *
 Accomplissement du service
 1
-Le service dans les corps de sapeurs-pompiers doit être accompli
-personnellement; une suppléance est exclue.
+Le service dans les corps de sapeurs-pompiers doit être accompli personnellement; une suppléance est exclue.
 2
 
 Nul ne peut prétendre à être incorporé dans les corps de sapeurs-pompiers.
@@ -377,48 +361,39 @@ complémentaire et d'assumer des fonctions de cadres.
 Art. 28 *
 Taxe d'exemption
 1
-Les communes qui connaissent le service obligatoire dans les corps de
-sapeurs-pompiers peuvent assujettir à une taxe les personnes exemptes du
-service actif dont l'âge est compris entre 19 et 52 ans.
+Les communes qui connaissent le service obligatoire dans les corps de sapeurs-pompiers peuvent assujettir à une taxe les personnes exemptes du service actif dont l'âge est compris entre 19 et 52 ans.
 2
 
 Elles déterminent le montant de la taxe d'exemption, qui n'excédera pas 450
-francs par personne assujettie et par année. Le Conseil-exécutif adapte
-périodiquement ce montant à l'indice national des prix à la consommation. *
+francs par personne assujettie et par année. Le Conseil-exécutif adapte périodiquement ce montant à l'indice national des prix à la consommation. *
 3
 
 La taxe d'exemption est échelonnée en fonction du revenu et de la fortune de
 la personne assujettie, affectée uniquement aux sapeurs-pompiers et fixée
 dans le cadre d'une procédure d'imposition simplifiée.
-Art. 29 *
-Exemption du service actif
-1
-Sont exemptés du service actif dans les corps de sapeurs-pompiers
-a
-b
-c
-d
-
-1)
-
-les personnes qui exercent des fonctions officielles incompatibles avec
-l'accomplissement du service actif dans les corps de sapeurs-pompiers,
-les personnes qui bénéficient d'une rente entière d'invalidité,
-sur demande, les personnes dont le handicap les empêche dans une
-mesure importante d'accomplir un service actif dans les corps de sapeurspompiers,
-sur demande, les personnes qui vivent en ménage commun avec leurs
-enfants jusqu'à la fin de la scolarité obligatoire de ces derniers ou qui
-assument seules la charge d'enfants nécessitant des soins ou qui en
-portent la responsabilité essentielle; ces personnes peuvent être
-également exemptées du paiement de la taxe.1)
-Ancienne lettre c
 
 871.11
 
 8
 
-2
+Art. 29 *
+Exemption du service actif
+1
+Sont exemptés du service actif dans les corps de sapeurs-pompiers
+a
 
+les personnes qui exercent des fonctions officielles incompatibles avec
+l'accomplissement du service actif dans les corps de sapeurs-pompiers,
+b
+les personnes qui bénéficient d'une rente entière d'invalidité,
+c
+sur demande, les personnes dont le handicap les empêche dans une mesure importante d'accomplir un service actif dans les corps de sapeurspompiers,
+d
+sur demande, les personnes qui vivent en ménage commun avec leurs
+enfants jusqu'à la fin de la scolarité obligatoire de ces derniers ou qui assument seules la charge d'enfants nécessitant des soins ou qui en portent
+la responsabilité essentielle; ces personnes peuvent être également
+exemptées du paiement de la taxe.1)
+2
 Les personnes exemptées au titre de l'alinéa 1, lettres b et c sont également
 exonérées de la taxe d'exemption, dans la mesure où et aussi longtemps que
 leur revenu imposable est inférieur à 100'000 francs et leur fortune imposable
@@ -436,30 +411,36 @@ Principe
 Les communes assument les frais des sapeurs-pompiers. *
 2
 
-Si les frais des sapeurs-pompiers ne sont couverts ni par les taxes
-d'exemption ni par d'autres recettes, ils sont mis à charge du compte ordinaire
-de la commune. *
+Si les frais des sapeurs-pompiers ne sont couverts ni par les taxes d'exemption ni par d'autres recettes, ils sont mis à charge du compte ordinaire de la
+commune. *
 3
 
-Les prescriptions de financement de la loi du 11 novembre 1996 sur
-l'alimentation en eau (LAEE)1) sont réservées pour les frais de protection contre
-le feu par des hydrants. *
+Les prescriptions de financement de la loi du 11 novembre 1996 sur l'alimen tation en eau (LAEE)2) sont réservées pour les frais de protection contre le feu
+par des hydrants. *
+
+1)
+2)
+
+Ancienne lettre c
+RSB 752.32
+
+9
+
+871.11
+
 Art. 31 *
 Emoluments
 1
-Les communes peuvent percevoir des émoluments pour la mise à
-contribution des sapeurs-pompiers, notamment
+Les communes peuvent percevoir des émoluments pour la mise à contribution des sapeurs-pompiers, notamment
 a
 b
 c
 
-auprès des personnes qui ont recours aux sapeurs-pompiers selon
-l'article 14, 2e alinéa,
+auprès des personnes qui ont recours aux sapeurs-pompiers selon l'article 14, 2e alinéa,
 auprès des propriétaires de constructions et d'installations à hauts
 risques, si leur assistance par les sapeurs-pompiers occasionne des frais
 particuliers et
-auprès des détenteurs et détentrices d'installations d'alarme ayant
-provoqué à plusieurs reprises de fausses alarmes.
+auprès des détenteurs et détentrices d'installations d'alarme ayant provoqué à plusieurs reprises de fausses alarmes.
 
 Art. 32
 Remboursement des frais d'intervention
@@ -472,24 +453,13 @@ Lors d'interventions spéciales (art. 17) et notamment lors d'interventions dans
 le cadre d'accidents de la circulation de tout genre, le ou la responsable peut
 être tenu(e) de rembourser les frais d'intervention, indépendamment de toute
 faute.
-1)
-
-RSB 752.32
-
-9
-
-871.11
-
 3
 
-Les dispositions régissant la responsabilité civile (art. 41 ss CO 2)) sont
-applicables par analogie.
+Les dispositions régissant la responsabilité civile (art. 41 ss CO 1)) sont applicables par analogie.
 Art. 33
 Dédommagements
 1
-Les communes dont les sapeurs-pompiers ont prêté assistance à des
-communes voisines peuvent réclamer à celles-ci des dédommagements
-appropriés. *
+Les communes dont les sapeurs-pompiers ont prêté assistance à des communes voisines peuvent réclamer à celles-ci des dédommagements appropriés. *
 2
 
 Le Conseil-exécutif fixe par voie d'ordonnance quels sont les coûts que la
@@ -497,8 +467,16 @@ commune ayant prêté assistance peut exiger de la commune voisine
 a
 b
 
+1)
+
 en cas de secours selon l'article 15 ou
 lors d'une intervention d'un centre de renfort selon les articles 16 et 17.
+
+RS 220
+
+871.11
+
+10
 
 3.5 Taxes d'extinction *
 Art. 34 *
@@ -506,8 +484,7 @@ Art. 34 *
 Les organismes responsables des services publics des eaux, qui assurent en
 même temps la protection contre le feu par les hydrantes, peuvent percevoir
 des taxes uniques et périodiques d'extinction auprès des propriétaires dont les
-biens-fonds ne sont pas raccordés à l'alimentation en eau, mais qui sont
-protégés par des installations d'hydrantes.
+biens-fonds ne sont pas raccordés à l'alimentation en eau, mais qui sont proté gés par des installations d'hydrantes.
 2
 
 Les coûts de construction et d'extension des installations d'extinction liées au
@@ -523,21 +500,12 @@ Ces dispositions s'appliquent par analogie à d'autres installations d'extinctio
 Art. 35
 Compétence
 1
-L'Assurance immobilière veille à ce que la protection contre le feu soit
-garantie sur tout le territoire du canton.
+L'Assurance immobilière veille à ce que la protection contre le feu soit garantie sur tout le territoire du canton.
 2
 
 L'exécution de la protection contre le feu incombe à l'Assurance immobilière
 dans la mesure où le Conseil-exécutif ne charge pas les préfets et préfètes ou
 les communes de cette tâche.
-2)
-
-RS 220
-
-871.11
-
-10
-
 3
 
 L'Assurance immobilière peut confier l'exécution de certaines tâches à des
@@ -548,8 +516,7 @@ Voies de droit
 1. contre des charges
 1
 Les charges en matière de protection contre le feu (art. 6) peuvent faire l'objet
-d'un recours dans le cadre de la procédure d'octroi d'autorisation
-correspondante.
+d'un recours dans le cadre de la procédure d'octroi d'autorisation correspondante.
 Art. 37
 2. contre des mesures
 1
@@ -559,9 +526,14 @@ a
 
 auprès de la Direction de l'économie publique, si la décision a été rendue
 par l'Assurance immobilière, et
+
+11
+
+871.11
+
 b
-auprès du préfet ou de la préfète, si la décision a été rendue par la
-commune.
+
+auprès du préfet ou de la préfète, si la décision a été rendue par la commune.
 2
 Au surplus, la procédure est régie par les dispositions de la loi du 23 mai
 1989 sur la procédure et la juridiction administratives (LPJA) 1). *
@@ -576,30 +548,17 @@ Art. 39
 Principe
 1
 Les constructions, installations et aménagements existants seront adaptés
-aux dispositions de protection contre le feu si le risque de dommage,
-notamment la mise en danger des personnes et des objets dignes de
-protection, inscrits à l'inventaire du patrimoine immobilier, est considérable. *
+aux dispositions de protection contre le feu si le risque de dommage, notamment la mise en danger des personnes et des objets dignes de protection, inscrits à l'inventaire du patrimoine immobilier, est considérable. *
 2
 
 Si les constructions, installations et aménagements existants sont agrandis,
-modifiés, considérablement rénovés ou affectés à un autre but, ils seront
-également adaptés aux exigences techniques de la protection contre le feu.
-
-1)
-
-RSB 155.21
-
-11
-
-871.11
-
+modifiés, considérablement rénovés ou affectés à un autre but, ils seront également adaptés aux exigences techniques de la protection contre le feu.
 Art. 40
 Etendue
 1
 Les adaptations de constructions, d'installations et d'aménagements existants
 aux exigences techniques de la protection contre le feu seront réalisées dans
-la mesure où elles sont nécessaires et supportables pour réduire
-convenablement les risques inhérents au feu.
+la mesure où elles sont nécessaires et supportables pour réduire convenablement les risques inhérents au feu.
 2
 
 Il convient de prendre dûment en considération les éléments architecturaux
@@ -607,8 +566,7 @@ des objets dignes de protection ou de conservation, inscrits à l'inventaire du
 patrimoine immobilier. *
 3
 
-Des délais suffisants seront impartis pour l'adaptation de constructions
-existantes aux exigences techniques de la protection contre le feu.
+Des délais suffisants seront impartis pour l'adaptation de constructions existantes aux exigences techniques de la protection contre le feu.
 
 4.3 Nettoyage des installations de chauffage
 Art. 41
@@ -616,19 +574,24 @@ Autorité de nomination et de surveillance des ramoneurs
 1
 L’assurance immobilière du canton de Berne est l’autorité de nomination et de
 surveillance des ramoneurs et ramoneuses. *
+
+1)
+
+RSB 155.21
+
+871.11
+
+12
+
 2
 
-L'autorité de surveillance peut donner un avertissement aux ramoneurs et
-ramoneuses, en cas de violations réitérées du devoir de fonction, ou
-reconduire leur nomination à titre provisoire. En cas de violations graves du
-devoir de fonction, elle peut décider leur licenciement avant la fin de la période
-de fonction.
+L'autorité de surveillance peut donner un avertissement aux ramoneurs et ramoneuses, en cas de violations réitérées du devoir de fonction, ou reconduire
+leur nomination à titre provisoire. En cas de violations graves du devoir de
+fonction, elle peut décider leur licenciement avant la fin de la période de fonction.
 3
 
-Le Conseil-exécutif règle les tâches selon l’alinéa 1 ainsi que leur
-indemnisation par voie d’ordonnance. La Direction de l’économie publique
-conclut avec l’AIB une convention de prestations avec des objectifs
-correspondants. *
+Le Conseil-exécutif règle les tâches selon l’alinéa 1 ainsi que leur indemnisation par voie d’ordonnance. La Direction de l’économie publique conclut avec
+l’AIB une convention de prestations avec des objectifs correspondants. *
 Art. 42
 Voies de droit
 1
@@ -640,28 +603,20 @@ Dans les autres cas de litiges, le préfet ou la préfète rend une décision qu
 peut faire l'objet d'un recours auprès de la Direction de l'économie publique. *
 3
 
-Au surplus, la procédure est régie par les dispositions de la loi sur la
-procédure et la juridiction administratives. *
-
-871.11
-
-12
+Au surplus, la procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives. *
 
 4.4 Lutte contre les dommages
 Art. 43
 Exécution, surveillance
 1
-L'exécution de la législation sur les sapeurs-pompiers incombe aux
-communes. *
+L'exécution de la législation sur les sapeurs-pompiers incombe aux communes. *
 2
 
-Les préfets et préfètes exercent la surveillance directe des corps des
-sapeurs-pompiers communaux. *
+Les préfets et préfètes exercent la surveillance directe des corps des sapeurs-pompiers communaux. *
 Art. 44
 Tâches de l'Assurance immobilière
 1
-L'Assurance immobilière exerce la surveillance indirecte des corps des
-sapeurs-pompiers. *
+L'Assurance immobilière exerce la surveillance indirecte des corps des sapeurs-pompiers. *
 2
 
 Elle pourvoit à l'instruction des sapeurs-pompiers, notamment de leurs
@@ -669,11 +624,14 @@ cadres. *
 3
 
 Le Conseil-exécutif confie à l’Assurance immobilière par voie d’ordonnance
-les tâches cantonales concernant la lutte contre les dégâts dus aux
-hydrocarbures, aux gaz, aux produits chimiques et aux radiations, la lutte
-contre les agents biologiques ainsi que les interventions en cas d’accidents de
-la route, sur des installations ferroviaires, sur des bateaux ou dans des
-tunnels. *
+les tâches cantonales concernant la lutte contre les dégâts dus aux hydrocarbures, aux gaz, aux produits chimiques et aux radiations, la lutte contre les
+agents biologiques ainsi que les interventions en cas d’accidents de la route,
+sur des installations ferroviaires, sur des bateaux ou dans des tunnels. *
+
+13
+
+871.11
+
 4
 
 Il peut lui conférer d'autres tâches par voie d'ordonnance dans les domaines
@@ -687,9 +645,8 @@ faire l’objet d’un recours devant le Conseil-exécutif. *
 2
 
 Les décisions de la commune concernant le service obligatoire dans le corps
-des sapeurs-pompiers, la taxe d'exemption, le remboursement des frais
-d'intervention et la contribution aux installations d'extinction peuvent faire l'objet
-d'un recours auprès du préfet ou de la préfète. *
+des sapeurs-pompiers, la taxe d'exemption, le remboursement des frais d'intervention et la contribution aux installations d'extinction peuvent faire l'objet d'un
+recours auprès du préfet ou de la préfète. *
 3
 
 Les décisions que l'Assurance immobilière rend dans le cadre des tâches qui
@@ -697,15 +654,7 @@ lui ont été conférées en vertu de l'article 44, alinéas 3 et 4, sont suscep
 recours auprès de la Direction compétente à raison de la matière. *
 4
 
-Au surplus, la procédure est régie par les dispositions de la loi sur la
-procédure et la juridiction administratives 1). *
-1)
-
-RSB 155.21
-
-13
-
-871.11
+Au surplus, la procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives1). *
 
 4.5 Dispositions d'exécution
 Art. 46
@@ -723,16 +672,23 @@ Dispositions pénales
 Sera puni d'une amende de 20 à 20'000 francs, quiconque
 a
 
-agit sans être en possession de l'autorisation requise en vertu de la
-présente loi;
+agit sans être en possession de l'autorisation requise en vertu de la présente loi;
 b
 transgresse une autorisation;
 c
 ne se conforme pas à des dispositions entrées en force ou
-d * n'accomplit pas les obligations qu'implique un bon fonctionnement des
-sapeurs-pompiers.
+d * n'accomplit pas les obligations qu'implique un bon fonctionnement des sapeurs-pompiers.
 2
 Dans les cas graves, l’amende peut aller jusqu’à 50'000 francs. *
+
+1)
+
+RSB 155.21
+
+871.11
+
+14
+
 3
 
 Dans les cas de très peu de gravité, l'auteur peut être exempté de toute
@@ -740,9 +696,7 @@ peine.
 Art. 48
 Infraction dans la gestion
 1
-Si l'infraction a été commise dans la gestion d'une personne morale, d'une
-société en nom collectif ou d'une société en commandite, celle-ci répond
-solidairement de l'amende, des émoluments et des frais.
+Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en nom collectif ou d'une société en commandite, celle-ci répond solidairement de l'amende, des émoluments et des frais.
 2
 
 Elle peut exercer les droits de partie dans la procédure pénale.
@@ -760,17 +714,10 @@ pénale.
 Tous les jugements pénaux prononcés sur la base de la présente législation
 seront portés à la connaissance de l'autorité cantonale compétente et de la
 commune.
-
-871.11
-
-14
-
 Art. 50
 Poursuite pénale par la commune
 1
-Les infractions aux dispositions du règlement communal concernant les
-sapeurs-pompiers ou à ses dispositions d'exécution sont poursuivies par la
-commune conformément aux dispositions de la loi sur les communes. *
+Les infractions aux dispositions du règlement communal concernant les sapeurs-pompiers ou à ses dispositions d'exécution sont poursuivies par la commune conformément aux dispositions de la loi sur les communes. *
 2
 
 Les amendes perçues sont affectées à l'usage des sapeurs-pompiers . *
@@ -779,9 +726,7 @@ Les amendes perçues sont affectées à l'usage des sapeurs-pompiers . *
 Art. 51
 Adaptation de règlements communaux
 1
-Les règlements concernant les services de défense seront adaptés à la
-présente loi au plus tard dans un délai de deux ans à partir de son entrée en
-vigueur.
+Les règlements concernant les services de défense seront adaptés à la présente loi au plus tard dans un délai de deux ans à partir de son entrée en vigueur.
 Art. 52
 Modification d'actes législatifs
 1
@@ -789,8 +734,18 @@ Les actes législatifs ci-après sont modifiés:
 1.
 2.
 
+1)
+2)
+
 Loi du 6 juin 1971 sur l'assurance immobilière 1):
 Loi du 23 mai 1989 sur la procédure et la juridiction administratives 2):
+
+Abrogée par L du 9. 6. 2010 sur l'assurance immobilière(LAlm); RSB 873.11
+RSB 155.21
+
+15
+
+871.11
 
 Art. 53
 Abrogation d'actes législatifs
@@ -812,21 +767,12 @@ Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
 Berne, le 20 janvier 1994
 
-1)
-2)
-
 Au nom du Grand Conseil,
 le président: Bieri
 le vice-chancelier: Krähenbühl
 
-Abrogée par L du 9. 6. 2010 sur l'assurance immobilière(LAlm); RSB 873.11
-RSB 155.21
-
-15
 ACE n° 2172 du 29 juin 1994:
 entrée en vigueur le 1er janvier 1995
-
-871.11
 
 871.11
 
@@ -839,8 +785,7 @@ Décision
 07.06.2001
 25.03.2002
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1995
 01.01.2002
 01.01.2002
@@ -929,8 +874,7 @@ Référence ROB
 Texte législatif
 Titre 3.5
 Art. 34
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 4 al. 2, a
 Titre 3.1
 Art. 13 al. 1
@@ -1078,10 +1022,11 @@ Décision
 09.06.2010
 09.06.2010
 20.02.2013
+10.02.2019
+10.02.2019
 
 871.11
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1106,6 +1051,8 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2014
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -1137,6 +1084,8 @@ Art. 44 al. 3
 Art. 44 al. 4
 Art. 45 al. 3
 Art. 28 al. 2
+Art. 17a
+Art. 18 al. 4
 
 modifié
 modifié
@@ -1162,6 +1111,8 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
 
 02-67
 02-67
@@ -1187,6 +1138,8 @@ modifié
 10-114
 10-114
 13-17
+19-077
+19-077
 
 871.11
 
@@ -1204,14 +1157,12 @@ Référence ROB
 20.01.1994
 25.03.2002
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1995
 01.01.2003
 
 Texte législatif
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 4 al. 2, a
 Titre 3.1
 Art. 13 al. 1
@@ -1221,6 +1172,8 @@ Art. 14 al. 2
 Art. 15
 Art. 16
 Art. 17 al. 1
+Art. 17a
+Art. 18 al. 4
 Art. 19
 Art. 19 al. 1
 Art. 19 al. 2
@@ -1248,8 +1201,6 @@ Art. 31
 Art. 33 al. 1
 Titre 3.5
 Art. 34
-Art. 37 al. 1
-Art. 37 al. 2
 
 première version
 modifié
@@ -1266,6 +1217,8 @@ modifié
 25.03.2002
 25.03.2002
 25.03.2002
+10.02.2019
+10.02.2019
 25.03.2002
 25.03.2002
 25.03.2002
@@ -1293,8 +1246,6 @@ modifié
 25.03.2002
 07.06.2001
 07.06.2001
-29.10.2008
-29.10.2008
 
 01.01.2003
 01.01.2003
@@ -1305,6 +1256,8 @@ modifié
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2020
+01.01.2020
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1332,8 +1285,6 @@ modifié
 01.01.2003
 01.01.2002
 01.01.2002
-01.01.2009
-01.01.2009
 
 modifié
 modifié
@@ -1344,6 +1295,8 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
 titre modifié
 modifié
 modifié
@@ -1371,8 +1324,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
 02-67
 02-67
@@ -1383,6 +1334,8 @@ modifié
 02-67
 02-67
 02-67
+19-077
+19-077
 02-67
 02-67
 02-67
@@ -1410,8 +1363,6 @@ modifié
 02-67
 01-91
 01-91
-08-123
-08-123
 
 19
 
@@ -1421,6 +1372,8 @@ Elément
 
 Décision
 
+Art. 37 al. 1
+Art. 37 al. 2
 Art. 39 al. 1
 Art. 40 al. 2
 Art. 41 al. 1
@@ -1446,6 +1399,8 @@ Art. 47 al. 2
 Art. 50 al. 1
 Art. 50 al. 2
 
+29.10.2008
+29.10.2008
 25.03.2002
 25.03.2002
 28.03.2006
@@ -1471,8 +1426,9 @@ Art. 50 al. 2
 25.03.2002
 25.03.2002
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2009
+01.01.2009
 01.01.2003
 01.01.2003
 01.01.2010
@@ -1505,6 +1461,8 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1527,6 +1485,8 @@ modifié
 modifié
 modifié
 
+08-123
+08-123
 02-67
 02-67
 08-134
