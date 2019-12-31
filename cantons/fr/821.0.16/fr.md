@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.16"
 title: "Verordnung über die Kommission für die Aufsicht über die Berufe des Gesundheitswesens und die Wahrung der Patientenrechte"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.16/versions/5495/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.16/versions/6429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6433"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la Commission de surveillance des professions de la santé et des droits des patients et patientes
 
-du 18.01.2011 (version entrée en vigueur le 01.01.2011)
+du 18.01.2011 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,6 +39,7 @@ Arrête:
 
 - a) deux personnes représentant les associations de patients et patientes;
 - b) une personne représentant les institutions de santé;
+- b1) une personne représentant les institutions spécialisées pour personnes adultes en situation de handicap;
 - c) deux médecins, dont un ou une spécialiste en psychiatrie;
 - d) quatre autres professionnel-le-s de la santé;
 - e) deux juristes qui assument la présidence et la vice-présidence.
@@ -109,10 +110,12 @@ Arrête:
 |---|---|---|---|---|
 | 18.01.2011 | Acte | acte de base | 01.01.2011 | 2011_003 |
 | 06.07.2012 | Art. 9 | modifié | 01.01.2011 | 2011_003a |
+| 16.12.2019 | Art. 2 al. 2, b1) | introduit | 01.01.2020 | 2019_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.01.2011 | 01.01.2011 | 2011_003 |
+| Art. 2 al. 2, b1) | introduit | 16.12.2019 | 01.01.2020 | 2019_105 |
 | Art. 9 | modifié | 06.07.2012 | 01.01.2011 | 2011_003a |
