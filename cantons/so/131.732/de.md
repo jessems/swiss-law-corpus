@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2019"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2020"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/81349/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/81351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 131.732
 Steuerungsgrössen im Finanz- und
 Lastenausgleich der
-Einwohnergemeinden für das Jahr 2019*
-Vom 1. September 2015 (Stand 1. Januar 2019)
+Einwohnergemeinden für das Jahr 2020*
+Vom 1. September 2015 (Stand 1. Januar 2020)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 32 und die §§ 10, 11, 13, 14, 15, 16 und 34 des Gesetzes über
@@ -27,18 +27,15 @@ beschliesst:
 1. Jährliche Steuerungsgrössen
 § 1
 Disparitätenausgleich
-Die Abschöpfungsquote im Disparitätenausgleich (DAQ) beträgt 40 Prozent.
-
 1
-
+Die Abschöpfungsquote im Disparitätenausgleich (DAQ) beträgt 37 Prozent.*
 § 2
 Mindestausstattung
-Die massgebende Mindesthöhe des Steuerkraftindexes (SKI) beziehungsweise die Mindestausstattungsgrenze (MAG) beträgt 92.*
-
 1
-
+Die massgebende Mindesthöhe des Steuerkraftindexes (SKI) beziehungsweise die Mindestausstattungsgrenze (MAG) beträgt 91.*
 § 3
 Geografisch-topografischer Lastenausgleich
+1
 Die minimale Abweichung vom Medianwert (mAM) für die Strassenlänge
 pro Einwohner beträgt 1.50.*
 2
@@ -49,8 +46,12 @@ Einwohner beträgt 1.50.*
 4
 Die maximale Abweichung vom Medianwert (maxAM) für die Fläche pro
 Einwohner beträgt 2.50.
+§ 4
+Soziodemografischer Lastenausgleich
 1
-
+Die minimale Abweichung vom Medianwert (mAM) für die EL-Quote beträgt 1.60.*
+2
+Die minimale Abweichung vom Medianwert (mAM) für die Ausländerquote beträgt 1.60.*
 1)
 2)
 
@@ -62,12 +63,8 @@ GS 2015, 44
 1
 
 131.732
-§ 4
-Soziodemografischer Lastenausgleich
-Die minimale Abweichung vom Medianwert (mAM) für die EL-Quote beträgt 1.60.*
-2
-Die minimale Abweichung vom Medianwert (mAM) für die Ausländerquote beträgt 1.60.*
 3
+
 Bei der Berechnung der Ausländerquote werden folgende Nationalitäten
 nicht berücksichtigt:
 a)
@@ -76,24 +73,22 @@ b)
 Österreichische Staatsangehörige;
 c)
 Liechtensteinische Staatsangehörige.
-1
-
 § 5
 Zentrumslastenabgeltung
+1
 Die Prozentanteile der einzelnen Städte betragen:
 a)*
-für Solothurn: 56.5 Prozent;
+für Solothurn: 56.50 Prozent;
 b)*
-für Grenchen: 5.5 Prozent;
+für Grenchen: 5.50 Prozent;
 c)*
-für Olten: 38 Prozent.
-1
-
+für Olten: 38.00 Prozent.
 § 6
 Dotation der Mittel
+1
 Die Grundbeiträge für die einzelnen Lastenausgleiche betragen:
 a)
-für die Strassenlänge pro Einwohner beim geografischtopografischen Lastenausgleich: 5'000'000 Franken;
+für die Strassenlänge pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'000'000 Franken;
 b)
 für die Fläche pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'000'000 Franken;
 c)
@@ -104,23 +99,13 @@ für die Ausländerquote beim soziodemografischen Lastenausgleich:
 4'500'000 Franken;
 e)
 für die Zentrumslastenabgeltung: 1'000'000 Franken.
-1
 
-2. Steuerungsgrössen zu den
-Übergangsbestimmungen
-§ 7
-Härtefallausgleich für die ersten vier Vollzugsjahre
-1
-Die Grenze der unmittelbar gewährten Besserstellung in Prozenten des
-Staatssteueraufkommens (maximale Entlastungsgrenze) beträgt 5.5.
-2
-Die Grenze der unmittelbar zu tragenden Schlechterstellung in Prozenten
-des Staatssteueraufkommens (maximale Belastungsgrenze) beträgt 17.0.
+2. …*
+§ 7*
 
-2
+…
 
-131.732
-3. Steuerungsgrössen für die Jahre 2016 - 2019
+3. Steuerungsgrössen für die Jahre 2020 - 2023*
 § 8
 Schülerpauschalen
 1
@@ -129,17 +114,14 @@ Der Beitragsprozentsatz des Kantons beträgt 38.00 Prozent.
 4. Vollzug
 § 9
 Zuständigkeit
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-
 1
-
+Der Regierungsrat wird mit dem Vollzug beauftragt.
 KRB Nr. RG 0097/2015 vom 1. September 2015.
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 18. Dezember 2015 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2016.
 Publiziert im Amtsblatt vom 8. Januar 2016.
-
-3
+2
 
 131.732
 * Änderungstabelle - Nach Beschluss
@@ -160,8 +142,15 @@ Beschluss
 04.09.2018
 04.09.2018
 04.09.2018
-
-4
+03.09.2019
+03.09.2019
+03.09.2019
+03.09.2019
+03.09.2019
+03.09.2019
+03.09.2019
+03.09.2019
+03.09.2019
 
 Inkrafttreten
 01.01.2017
@@ -180,6 +169,15 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlasstitel
@@ -198,6 +196,15 @@ Erlasstitel
 § 5 Abs. 1, a)
 § 5 Abs. 1, b)
 § 5 Abs. 1, c)
+Erlasstitel
+§ 1 Abs. 1
+§ 2 Abs. 1
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
+Titel 2.
+§7
+Titel 3.
 
 Änderung
 geändert
@@ -215,6 +222,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 
 GS Fundstelle
@@ -234,6 +250,17 @@ GS 2018, 19
 GS 2018, 19
 GS 2018, 19
 GS 2018, 19
+GS 2019, 29
+GS 2019, 29
+GS 2019, 29
+GS 2019, 29
+GS 2019, 29
+GS 2019, 29
+GS 2019, 29
+GS 2019, 29
+GS 2019, 29
+
+3
 
 131.732
 * Änderungstabelle - Nach Artikel
@@ -241,6 +268,9 @@ Element
 Erlasstitel
 Erlasstitel
 Erlasstitel
+Erlasstitel
+§ 1 Abs. 1
+§ 2 Abs. 1
 § 2 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 3
@@ -249,17 +279,28 @@ Erlasstitel
 § 5 Abs. 1, a)
 § 5 Abs. 1, a)
 § 5 Abs. 1, a)
+§ 5 Abs. 1, a)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
+§ 5 Abs. 1, b)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
+§ 5 Abs. 1, c)
+Titel 2.
+§7
+Titel 3.
+
+4
 
 Beschluss
 30.08.2016
 05.09.2017
 04.09.2018
+03.09.2019
+03.09.2019
 30.08.2016
+03.09.2019
 30.08.2016
 30.08.2016
 30.08.2016
@@ -267,17 +308,26 @@ Beschluss
 30.08.2016
 05.09.2017
 04.09.2018
+03.09.2019
 05.09.2017
 04.09.2018
+03.09.2019
 30.08.2016
 05.09.2017
 04.09.2018
+03.09.2019
+03.09.2019
+03.09.2019
+03.09.2019
 
 Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
+01.01.2020
 01.01.2017
+01.01.2020
 01.01.2017
 01.01.2017
 01.01.2017
@@ -285,11 +335,17 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 geändert
@@ -308,12 +364,24 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
 GS Fundstelle
 GS 2016, 28
 GS 2017, 42
 GS 2018, 19
+GS 2019, 29
+GS 2019, 29
 GS 2016, 28
+GS 2019, 29
 GS 2016, 28
 GS 2016, 28
 GS 2016, 28
@@ -321,10 +389,14 @@ GS 2016, 28
 GS 2016, 28
 GS 2017, 42
 GS 2018, 19
+GS 2019, 29
 GS 2017, 42
 GS 2018, 19
+GS 2019, 29
 GS 2016, 28
 GS 2017, 42
 GS 2018, 19
-
-5
+GS 2019, 29
+GS 2019, 29
+GS 2019, 29
+GS 2019, 29
