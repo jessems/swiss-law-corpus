@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "50.1135"
 title: "REGLEMENT über das Amt für Betrieb Nationalstrassen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/90441/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/247882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18211"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 50.1135
 REGLEMENT
 über das Amt für Betrieb Nationalstrassen
-(vom 30. Oktober 20071; Stand am 1. Januar 2014)
+(vom 24. September 20191; Stand am 1. Januar 2020)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 7b des Strassenbaugesetzes des Kantons Uri vom
@@ -221,9 +221,12 @@ RB 3.2111
 4
 
 50.1135
-Eigenkapital belastet oder bei deren Fehlen vorgetragen. Übersteigt das aus
-Gewinnen erarbeitete Eigenkapital des Amts die Quote von 15 Prozent des
-durchschnittlichen Umsatzes der letzten drei Jahre, entscheidet der Regierungsrat, ob und in welcher Höhe die überschüssigen Mittel der Kantonskasse einzugliedern sind. Vorbehalten bleibt eine allfällige Erfolgsbeteiligung des Bundesamts für Strassen.7
+Eigenkapital belastet oder bei deren Fehlen vorgetragen. Übersteigt das
+Gesamtkapital des Amts die Quote von 15 Prozent des durchschnittlichen
+Umsatzes der letzten drei Jahre, entscheidet der Regierungsrat, ob und in
+welcher Höhe die überschüssigen Mittel der Kantonskasse einzugliedern
+sind. Vorbehalten bleibt eine allfällige Erfolgsbeteiligung des Bundesamts
+für Strassen (ASTRA). Liegt das Gesamtkapital bei 50 Prozent des ASTRAUmsatzes, ist zwingend eine Eingliederung in die Kantonskasse vorzunehmen.7
 5 Über diese Spezialfinanzierung ist dem Landrat jährlich im Rahmen des
 
 Kantonsvoranschlags und der Rechnung Rechenschaft abzulegen.
@@ -252,15 +255,9 @@ Franken im Jahr.
 2 Im Rahmen dieser Ausgabenbefugnisse sind der Regierungsrat, die
 
 Baudirektion und das Amt zuständig, Arbeiten nach der Submissionsverordnung des Kantons Uri8 zu vergeben.
-Artikel 12
 
-Leistungen der übrigen Verwaltung
-
-Die Leistungen der übrigen Kantonsverwaltung zugunsten des Amts für
-Betrieb Nationalstrassen sollen der Spezialfinanzierung nach Artikel 10
-Absatz 3 belastet werden.
-Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
+Fassung gemäss RRB vom 24. September 2019, in Kraft gesetzt auf den 1. Januar 2020
+(AB vom 11. Oktober 2019).
 8
 RB 3.3112
 7
@@ -268,6 +265,13 @@ RB 3.3112
 5
 
 50.1135
+Artikel 12
+
+Leistungen der übrigen Verwaltung
+
+Die Leistungen der übrigen Kantonsverwaltung zugunsten des Amts für
+Betrieb Nationalstrassen sollen der Spezialfinanzierung nach Artikel 10
+Absatz 3 belastet werden.
 4. Kapitel:
 
 PERSONAL
@@ -291,6 +295,7 @@ Artikel 15
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2008 in Kraft.
+
 Im Namen des Regierungsrats
 Der Landammann: Dr. Markus Stadler
 Der Kanzleidirektor: Dr. Peter Huber
