@@ -4,8 +4,8 @@ sr: "520.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20170101-rm-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20200101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20200101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nag
 Lescha federala
 davart la protecziun da la populaziun e la protecziun civila
 (LPPCi)
-dals 4 d’october 2002 (versiun dal 1. da schaner 2017)
+dals 4 d’october 2002 (versiun dal 1. da schaner 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 61 da la Constituziun federala1,
@@ -158,8 +158,7 @@ la populaziun;
 
 c.
 
-ils aspects tecnics en connex cun ils sistems destinads ad avertir las
-autoritads ed ad alarmar la populaziun.4
+ils aspects tecnics en connex cun ils sistems destinads ad avertir las autoritads ed ad alarmar la populaziun.4
 
 6 El prenda las mesiras per rinforzar la protecziun da la populaziun areguard conflicts armads.
 
@@ -176,8 +175,7 @@ Art. 7
 
 Collavuraziun da la Confederaziun e dals chantuns
 
-En il rom da lur cumpetenzas collavuran la Confederaziun ed ils chantuns,
-particularmain en ils secturs da l’ulteriur svilup concepziunal da la protecziun da la
+En il rom da lur cumpetenzas collavuran la Confederaziun ed ils chantuns, particularmain en ils secturs da l’ulteriur svilup concepziunal da la protecziun da la
 populaziun, da l’infurmaziun e da la collavuraziun internaziunala.
 Art. 8
 
@@ -222,7 +220,7 @@ Art. 10
 Sustegn da la Confederaziun
 
 La Confederaziun:
-a.5 coordinescha la collavuraziun en la scolaziun tranter;
+a.5 coordinescha la collavuraziun en la scolaziun tranter:
 1. las organisaziuns partenarias per la protecziun da la populaziun,
 2. la protecziun da la populaziun e l’armada,
 3. la protecziun da la populaziun ed autras organisaziuns;
@@ -548,7 +546,8 @@ Art. 23
 
 Cumpensaziun da la perdita da gudogn
 
-Persunas ch’èn obligadas da far servetsch da protecziun han il dretg da cumpensaziun da la perdita da gudogn tenor la lescha davart l’urden da cumpensaziun dal gudogn dals 25 da settember 195218.
+Persunas ch’èn obligadas da far servetsch da protecziun han il dretg da cumpensaziun da la perdita da gudogn tenor la Lescha dals 25 da settember 195218 davart
+l’urden da cumpensaziun dal gudogn.
 Art. 24
 
 Taxa d’exemziun dal servetsch militar
@@ -610,6 +609,7 @@ armads tant sco per lavurs da reparaziun23
 1 Persunas ch’èn obligadas da far servetsch da protecziun pon vegnir clamadas en
 
 servetsch dal Cussegl federal:24
+
 a.25 en cas da catastrofas e situaziuns d’urgenza che pertutgan plirs chantuns u
 l’entir pajais;
 b.26 en cas da catastrofas e situaziuns d’urgenza en regiuns limitrofas d’in pajais
@@ -669,9 +669,8 @@ Protecziun da la populaziun e protecziun civila
 
 2bis L’acziun per lavurs da reparaziun sto esser terminada entaifer 3 onns dapi che
 l’eveniment è capità. Persunas obligadas da far servetsch da protecziun dastgan
-vegnir clamadas en servetsch per maximalmain 21 dis per onn per lavurs da
-reparaziun. La durada respectivamain la limita superiura da temp po vegnir
-prolungada en cas excepziunals. Il Cussegl federal fixescha ils criteris.31
+vegnir clamadas en servetsch per maximalmain 21 dis per onn per lavurs da reparaziun. La durada respectivamain la limita superiura da temp po vegnir prolungada en
+cas excepziunals. Il Cussegl federal fixescha ils criteris.31
 3 Ils chantuns reglan la procedura da clamada en servetsch.32
 
 Art. 27a33
@@ -769,11 +768,13 @@ infurmescha l’Uffizi central da cumpensaziun.
 5 Sche la durada tenor l’artitgel 27 alinea 2bis na vegn betg observada, ordinescha il
 
 UFPP al chantun respectiv da betg far las lavurs da reparaziun.
+
 6 Sche las lavurs da reparaziun u sch’il servetsch a favur dal bainstar cumin na
 
 correspundan betg a l’intent ed a las incumbensas da la protecziun civila, ordinescha
 il UFPP al chantun respectiv da betg far las lavurs da reparaziun respectivamain da
 betg realisar il servetsch u da far las adattaziuns necessarias.
+
 7 Il Cussegl federal regla la procedura da surveglianza. En spezial fixescha el fin
 
 cura ch’il UFPP sto vegnir infurmà il pli tard tenor l’alinea 3 sco er fin cura ch’il
@@ -841,17 +842,14 @@ protecziun ch’èn previsas per ina funcziun da spezialists, pon vegnir clamada
 da quai per ina instrucziun supplementara da maximalmain 5 dis.
 2 Persunas obligadas da far servetsch da protecziun che vegnan incorporadas tar il
 
-persunal da reserva, pon vegnir clamadas fin a la fin da l’onn, en il qual ellas
-cumpleneschan 30 onns, per ina instrucziun da basa.
+persunal da reserva, pon vegnir clamadas fin a la fin da l’onn, en il qual ellas cumpleneschan 30 onns, per ina instrucziun da basa.
 3 Persunas ch’èn pli veglias che 25 onns il mument ch’ellas vegnan natiralisadas,
 
 vegnan annunziadas dals chantuns a la recrutaziun. Ellas absolvan ina instrucziun da
 basa fin il pli tard a la fin da l’onn, en in qual ellas cumpleneschan 30 onns.
 4 Persunas che prestan voluntarmain servetsch da protecziun, absolvan l’instrucziun
 
-da basa entaifer 3 onn suenter la recrutaziun. Sch’ina persuna ha gia fatg ina
-instrucziun equivalenta, decida il chantun, sch’ella sto absolver l’instrucziun da
-basa.
+da basa entaifer 3 onn suenter la recrutaziun. Sch’ina persuna ha gia fatg ina instrucziun equivalenta, decida il chantun, sch’ella sto absolver l’instrucziun da basa.
 Art. 3441
 
 Instrucziun da cader
@@ -861,6 +859,10 @@ Instrucziun da cader
 da commando absolvan ina instrucziun da cader per cumandantas e cumandants da
 15–24 dis. Ellas vegnan clamadas en servetsch da la Confederaziun per 10–12 dis e
 dals chantuns per 5–12 dis. Ils chantuns portan ils custs che resultan per els.
+2 Persunas
+
+obligadas da far servetsch da protecziun ch’èn previsas per in’autra
+funcziun da cader absolvan ina instrucziun da cader da 5–12 dis.
 
 40
 41
@@ -874,13 +876,9 @@ Versiun tenor la cifra I da la LF dals 27 da sett. 2013, en vigur dapi il 1. da 
 
 Protecziun da la populaziun e la protecziun civila. LF
 
-520.1
-
-2 Persunas
-
-obligadas da far servetsch da protecziun ch’èn previsas per in’autra
-funcziun da cader absolvan ina instrucziun da cader da 5–12 dis.
 Art. 3542
+
+520.1
 
 Instrucziun supplementara
 
@@ -889,6 +887,7 @@ Instrucziun supplementara
 spezialists sco er persunas obligadas da far servetsch da protecziun ch’èn incorporadas a la funcziun da basa d’ina survegliadra u d’in survegliader da material ubain
 d’ina survegliadra u d’in survegliader da stabiliments pon vegnir clamadas entaifer
 4 onns ad instrucziuns supplementaras da maximalmain 12 dis.
+
 2 Persunas obligadas da far servetsch da protecziun tenor l’artitgel 39 alinea 2 pon
 
 vegnir clamadas en servetsch – entaifer lur instrucziun supplementara tenor l’alinea 1 –
@@ -907,10 +906,9 @@ l’instrucziun da basa mintg’onn per absolver curs da repetiziun da 2–7 dis
 en servetsch per maximalmain 19 ulteriurs dis per onn.44
 3 Persunas obligadas da far servetsch da protecziun en las autras funcziuns da cader
 
-ed en funcziuns da spezialists sco er persunas obligadas da far servetsch da
-protecziun ch’èn incorporadas a la funcziun da basa d’ina survegliadra u d’in
-survegliader da material ubain d’ina survegliadra u d’in survegliader da stabiliments
-pon vegnir clamads en servetsch per maximalmain 12 ulteriurs dis per onn.45
+ed en funcziuns da spezialists sco er persunas obligadas da far servetsch da protecziun ch’èn incorporadas a la funcziun da basa d’ina survegliadra u d’in survegliader
+da material ubain d’ina survegliadra u d’in survegliader da stabiliments pon vegnir
+clamads en servetsch per maximalmain 12 ulteriurs dis per onn.45
 4 Curs da repetiziun pon er vegnir absolvids en las regiuns limitrofas dals pajais
 
 cunfinants.
@@ -924,6 +922,11 @@ ziun vegnir clamadas al servetsch en l’administraziun da la protecziun civila.
 2 Il servetsch en l’administraziun da la protecziun civila vala sco curs da repetiziun
 
 tenor l’artitgel 36.
+Art. 38
+
+Clamada a l’instrucziun
+
+1 Ils chantuns reglan la clamada a prestaziuns da servetsch tenor ils artitgels 33–37.
 
 42
 43
@@ -942,13 +945,9 @@ Versiun tenor la cifra I da la LF dals 27 da sett. 2013, en vigur dapi il 1. da 
 13
 
 520.1
-Art. 38
 
 Protecziun da la populaziun e protecziun civila
 
-Clamada a l’instrucziun
-
-1 Ils chantuns reglan la clamada a prestaziuns da servetsch tenor ils artitgels 33–37.
 2 Il UFPP regla la clamada als servetschs d’instrucziun e d’instrucziun supplemen-
 
 tara tenor l’artitgel 39 alinea 2.46
@@ -994,11 +993,12 @@ Aboliziun da centers d’instrucziun da la protecziun civila
 
 1 Sche centers d’instrucziun da la protecziun civila vegnan ed utilisads per in auter
 
-intent che quel previs u sch’els vegnan vendids, lura ston vegnir restituids ils
-subsidis federals.
+intent che quel previs u sch’els vegnan vendids, lura ston vegnir restituids ils subsidis federals.
 2 Sche centers d’instrucziun da la protecziun civila vegnan abolids pervi da refurmas
 
-u novas structuras d’organisaziun, lura na ston vegnir restituids nagins subsidis
+u novas structuras d’organisaziun, lura na ston vegnir restituids nagins subsidis federals. Ils subsidis federals per l’acquist da terren, ston vegnir restituids sch’il terren
+vegn vendì cun gudogn.
+
 46
 47
 
@@ -1013,8 +1013,6 @@ Protecziun da la populaziun e la protecziun civila. LF
 
 520.1
 
-federals. Ils subsidis federals per l’acquist da terren, ston vegnir restituids sch’il
-terren vegn vendì cun gudogn.
 3 Ils chantuns annunzian al UFPP sche centers d’instrucziun per la protecziun civila
 
 vegnan abolids.48
@@ -1046,7 +1044,6 @@ d.
 il material standardisà da la protecziun civila.
 
 1bis Il Cussegl federal fixescha ils custs che la Confederaziun surpiglia per garantir
-
 ils sistems tenor l'alinea 1 litera a.50
 2 Il Cussegl federal definescha il gener e la quantitad dal material standardisà tenor
 
@@ -1068,8 +1065,9 @@ Sistem per alarms d’aua
 
 1 Ils possessurs d’ovras e d’implants da serra èn responsabels per la construcziun, il
 
-mantegniment e la renovaziun da tut las installaziuns e construcziuns
-ch’appartegnan al sistem per alarms d’aua.
+mantegniment e la renovaziun da tut las installaziuns e construcziuns ch’appartegnan al sistem per alarms d’aua.
+2 Il Cussegl federal definescha las pretensiuns tecnicas tant per ils sistems per alarms
+d’aua sco per las installaziuns e construcziuns necessarias.
 48
 49
 50
@@ -1098,9 +1096,6 @@ Integrà tras la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da s
 
 Protecziun da la populaziun e protecziun civila
 
-2 Il Cussegl federal definescha las pretensiuns tecnicas tant per ils sistems per alarms
-d’aua sco per las installaziuns e construcziuns necessarias.
-
 Art. 4454
 
 5. chapitel
@@ -1122,18 +1117,20 @@ Obligaziun da construir
 1 Sch’i dat en ina vischnanca memia paucas plazzas protegidas, ston las proprietarias
 
 ed ils proprietaris da chasas d’abitar construir ed equipar refugis cur ch’els fabritgan
-lur chasa. Sch’ella u el na sto betg construir in refugi, ha ella da pajar ina
-contribuziun da cumpensaziun.
+lur chasa. Sch’ella u el na sto betg construir in refugi, ha ella da pajar ina contribuziun da cumpensaziun.
+
 2 La proprietaria u il proprietari d’ina chasa da tgira u d’in ospital sto construir ed
 equipar refugis, sch’ella u el construescha ina chasa da tgira u in ospital. Sche quai
 n’è betg pussaivel per motivs tecnics, sto ella u el pajar ina contribuziun substitutiva.
 3 Las vischnancas procuran en territoris cun memia paucas plazzas protegidas ch’in
 
 dumber suffizient da plazzas protegidas publicas equipadas stat a disposiziun.
-4 Ils chantuns pon obligar la proprietaria u il proprietari sco er la possessura u il
 
-possessur da bains culturals immovibels e movibels d’impurtanza naziunala da
-prender u da permetter mesiras per als proteger.
+4 Ils chantuns pon obligar la proprietaria u il proprietari sco er la possessura u il pos-
+
+sessur da bains culturals immovibels e movibels d’impurtanza naziunala da prender
+u da permetter mesiras per als proteger.
+
 5 Il Cussegl federal fixescha las pretensiuns minimalas per mesiras architectonicas
 
 per proteger bains culturals sco er per locals per la protecziun dals bains culturals.56
@@ -1146,6 +1143,11 @@ Gestiun, contribuziuns da cumpensaziun
 garantir ina purschida equilibrada da plazzas protegidas gesteschan ils
 chantuns la construcziun da refugis.
 
+2 Las contribuziuns da cumpensaziun tenor ils alineas 1 e 2 da l’artitgel 46 servan en
+
+emprima lingia per finanziar refugis publics da las vischnancas e per renovar refugis
+privats. Las contribuziuns restantas pon vegnir duvradas per ulteriuras mesiras da
+protecziun civila.
 54
 55
 56
@@ -1168,23 +1170,18 @@ Protecziun da la populaziun e la protecziun civila. LF
 
 520.1
 
-2 Las contribuziuns da cumpensaziun tenor ils alineas 1 e 2 da l’artitgel 46 servan en
-
-emprima lingia per finanziar refugis publics da las vischnancas e per renovar refugis
-privats. Las contribuziuns restantas pon vegnir duvradas per ulteriuras mesiras da
-protecziun civila.
 3 Las contribuziuns da cumpensaziun van als chantuns.
-4 Il Cussegl federal fixescha las cundiziuns generalas per la gestiun da la
-construcziun da refugis tant sco per las contribuziuns da cumpensaziun e reglescha
-lur utilisaziun.
+4 Il Cussegl federal fixescha las cundiziuns generalas per la gestiun da la construc-
 
+ziun da refugis tant sco per las contribuziuns da cumpensaziun e reglescha lur
+utilisaziun.
 Art. 48
 
 Permissiuns da construcziun
 
-1 Permissiuns da construcziun dastgan vegnir concedidas pir cur che las instanzas re-
+1 Permissiuns da construcziun dastgan vegnir concedidas pir cur che las instanzas
 
-sponsablas han decidì davart l’obligaziun da construir in refugi.
+responsablas han decidì davart l’obligaziun da construir in refugi.
 2 Per garantir la construcziun dals refugis tenor las prescripziuns pon ils chantuns
 
 pretender prestaziuns da garanzia dals patruns da construcziun.
@@ -1211,10 +1208,6 @@ Art. 50
 Stabiliments da protecziun
 
 Stabiliments da protecziun èn:
-
-58
-59
-
 a.
 
 posts da commando;
@@ -1231,6 +1224,16 @@ d.
 
 ospitals protegids.
 
+Art. 51
+
+Confederaziun
+
+Per ina prontezza a l’acziun equilibrada regla la Confederaziun la construcziun,
+l’equipament, il mantegniment, la renovaziun e la midada da l’utilisaziun dals stabiliments da protecziun.
+
+58
+59
+
 Integrà tras la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
 (AS 2011 5891; BBl 2010 6055).
 Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
@@ -1239,15 +1242,9 @@ Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da s
 17
 
 520.1
-Art. 51
+Art. 5260
 
 Protecziun da la populaziun e protecziun civila
-
-Confederaziun
-
-Per ina prontezza a l’acziun equilibrada regla la Confederaziun la construcziun,
-l’equipament, il mantegniment, la renovaziun e la midada da l’utilisaziun dals stabiliments da protecziun.
-Art. 5260
 
 Chantuns
 
@@ -1283,14 +1280,11 @@ dal UFPP63.
 2 Sch’i vegnan abolids stabiliments da protecziun che correspundan a las pretensiuns
 
 minimalas (art. 56), lura ston vegnir restituids ils subsidis federals.
-3 Sch’i
-
-vegnan abolids stabiliments da protecziun pervi da refurmas u novas
-structuras d’organisaziun, lura na ston vegnir restituids nagins subsidis federals.
-
+3 Sch’i vegnan abolids stabiliments da protecziun pervi da refurmas u novas structuras d’organisaziun, lura na ston vegnir restituids nagins subsidis federals.
 4 Sch’i vegnan abolids posts da sanitad u ospitals protegids, lura sto vegnir garantì il
 
 dumber minimal prescrit da plazzas per pazients.64
+
 60
 61
 62
@@ -1352,6 +1346,8 @@ Art. 59
 cun il simbol internaziunal da la protecziun civila.
 2 Cun il simbol internaziunal pon er vegnir marcadas:
 
+65
+
 a.
 
 persunas singulas che dattan suatientscha ad ina clamada da las autoritads
@@ -1362,12 +1358,6 @@ b.
 persunas da posts da la Confederaziun, dals chantuns e da las vischnancas
 ch’èn incaricadas cun incumbensas per la protecziun civila durant lur activitads administrativas.
 
-3 La persunas ch’èn obligadas da far servetsch da protecziun survegnan la carta
-
-d’identitad per il persunal da protecziun civila.
-
-65
-
 Integrà tras la cifra 7 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il
 1. da schan. 2017 (AS 2016 4277; BBl 2014 6955).
 
@@ -1377,6 +1367,9 @@ Integrà tras la cifra 7 da l’agiunta da la LF dals 18 da mars 2016, en vigur 
 
 Protecziun da la populaziun e protecziun civila
 
+3 La persunas ch’èn obligadas da far servetsch da protecziun survegnan la carta
+
+d’identitad per il persunal da protecziun civila.
 4 La concepziun dal simbol internaziunal e da la carta d’identitad da la protecziun
 civila sa drizza tenor il protocol supplementar dals 8 da zercladur 197766 tar las
 Cunvegnas da Genevra dals 12 d’avust 1949 davart la protecziun da las victimas da
@@ -1421,11 +1414,6 @@ Regress ed indemnisaziuns67
 lura han els il dretg da prender regress sin il persunal d’instrucziun e sin las persunas
 obligadas da far servetsch da protecziun ch’han chaschunà il donn intenziunadamain
 u per greva negligientscha.
-2 Ina persuna che dumonda d’astgar far in servetsch da protecziun civila per il
-
-cuminesser sin plaun federal, sto surpigliar en cas da donns las indemnisaziuns da la
-Confederaziun, dals chantuns e da las vischnancas invers terzas persunas. Quella
-persuna n’ha nagin dretg da pretender indemnisaziuns dal maun public pertutgà per
 
 66
 67
@@ -1440,6 +1428,11 @@ Protecziun da la populaziun e la protecziun civila. LF
 
 520.1
 
+2 Ina persuna che dumonda d’astgar far in servetsch da protecziun civila per il
+
+cuminesser sin plaun federal, sto surpigliar en cas da donns las indemnisaziuns da la
+Confederaziun, dals chantuns e da las vischnancas invers terzas persunas. Quella
+persuna n’ha nagin dretg da pretender indemnisaziuns dal maun public pertutgà per
 donns envers ella. I restan resalvads ils dretgs en connex cun donns intenziunads u
 per greva negligientscha.68
 Art. 62
@@ -1485,11 +1478,6 @@ donn è vegnì chaschunà d’in accident en servetsch u directamain cun exequir
 2 En cas d’atgna culpa po l’indemnisaziun vegnir reducida commensuradamain. La-
 
 tiers vegn er resguardà sch’il diever da l’object privat era inditgà per il servetsch.
-Art. 65
-
-Surannaziun
-
-1 Dretgs d’indemnisaziun envers la Confederaziun, ils chantuns e las vischnancas tenor ils artitgels 60 e 64 suranneschan suenter la scadenza d’in onn dapi ch’il donne-
 
 68
 69
@@ -1504,27 +1492,42 @@ SR 220
 
 Protecziun da la populaziun e protecziun civila
 
-già è vegnì a savair dal donn, en tuts cas suenter 5 onns dapi il di, al qual il donn è
-capità.
+Art. 6570
+
+Surannaziun
+
+1 Dretgs d’indemnisaziun envers la Confederaziun, envers in chantun ed envers ina
+
+vischnanca tenor ils artitgels 60 e 64 suranneschan tenor las disposiziuns dal Dretg
+d’obligaziuns71 davart ils acts illegals. Sco plant en il senn da l’artitgel 135 cifra 2
+dal Dretg d’obligaziuns vala er in dretg d’indemnisaziun che vegn fatg valair en scrit
+envers la Confederaziun, envers in chantun ed envers ina vischnanca.
 2 Il dretg da regress da la Confederaziun, dals chantuns e da las vischnancas tenor
 
-l’artitgel 61 surannescha suenter la scadenza d’in onn dapi l’enconuschientscha dal
-donn e da la persuna obligada da restituir, en tuts cas suenter 5 onns dapi il di, al
-qual il donn è capità.
-3 Vegn la pretensiun d’indemnisaziun u da regress deducida d’in act chastiabel, per
+l’artitgel 61 surannescha entaifer 3 onns, suenter che la responsabladad da la Confederaziun, dals chantuns e da las vischnancas è vegnida renconuschida u constatada
+cun vigur legala, en mintga cas dentant suenter 10 onns u, en cas dal mazzament d’in
+uman u en cas da blessuras corporalas, suenter 20 onns quintà a partir dal di ch’il
+cumportament donnegiant ha gì lieu u è vegnì terminà.
 
-il qual il dretg penal prevesa ina surannaziun pli lunga, alura vala quella.
-4 Per l’interrupziun e la pretensiun da la surannaziun valan analogamain ils artitgels
+3 Il dretg d’indemnisaziun da la Confederaziun, dals chantuns e da las vischnancas
 
-135–142 dal Dretg d’obligaziuns70. Sco plant vala er la pretensiun en scrit da l’indemnisaziun tar la Confederaziun, ils chantuns e las vischnancas.
+tenor l’artitgel 62 surannescha entaifer 3 onns, suenter che la Confederaziun, il
+chantun u la vischnanca ha survegnì enconuschientscha dal donn e da la persuna
+responsabla, en mintga cas dentant suenter 10 onns quintà a partir dal di ch’il
+cumportament donnegiant ha gì lieu u è vegnì terminà.
+4 Sche la persuna responsabla ha commess in malfatg tras ses cumportament donne-
+
+giant, surannescha il dretg d’indemnisaziun il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra
+betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha
+il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.
 
 8. chapitel
 1. part
 
 Dretg da recurs e proceduras
-Pretensiuns betg dal dretg da facultad71
+Pretensiuns betg dal dretg da facultad72
 
-Art. 6672
+Art. 6673
 
 Giudicament da la capacitad da prestar servetsch da protecziun civila
 
@@ -1535,6 +1538,13 @@ servetsch da protecziun civila pon vegnir purtà plant tar in’autra cumissiun
 d’inquisiziun medicinica. Questa decida definitivamain.
 2 Il dretg da purtar plant han:
 
+70
+71
+72
+73
+
+22
+
 a.
 
 la persuna giuditgada u sia represchentanza giuridica;
@@ -1542,6 +1552,20 @@ la persuna giuditgada u sia represchentanza giuridica;
 b.
 
 l’assicuranza militara;
+
+Versiun tenor la cifra 7 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg
+da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+
+SR 220
+
+Agiuntà tras la cifra 4 da l’agiunta da la LF dals 19 da mars 2010, en vigur dapi il
+1. da schan. 2011 (AS 2010 6015; BBl 2009 5917).
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da mars 2010, en vigur dapi il
+1. da schan. 2011 (AS 2010 6015; BBl 2009 5917).
+
+Protecziun da la populaziun e la protecziun civila. LF
+
+520.1
 
 c.
 
@@ -1553,42 +1577,23 @@ d.
 
 las medias ed ils medis dal servetsch medicinal dal militar.
 
-3 La procedura dal plant vegn exequida tenor las disposiziuns da la lescha federala
+3 La procedura dal plant vegn exequida tenor las disposiziuns da la Lescha federala
 
-dals 20 da december 196873 davart la procedura administrativa.
-
-70
-71
-72
-73
-
-22
-
-SR 220
-Agiuntà tras la cifra 4 da l’agiunta tar la LF dals 19 da mars 2010, en vigur dapi il
-1. da schan. 2011 (AS 2010 6015; BBl 2009 5917).
-Versiun tenor la cifra 4 da l’agiunta tar la LF dals 19 da mars 2010, en vigur dapi il
-1. da schan. 2011 (AS 2010 6015; BBl 2009 5917).
-SR 172.021
-
-Protecziun da la populaziun e la protecziun civila. LF
-
-Art. 66a74
-
-520.1
+dals 20 da december 196874 davart la procedura administrativa.
+Art. 66a75
 
 Attribuziun d’ina funcziun
 
 Tgi che n’è betg d’accord cun ina attribuziun d’ina funcziun en la protecziun civila,
 po far recurs tar il Departament federal da defensiun, protecziun da la populaziun e
 sport (DDPS).
-Art. 66b75
+Art. 66b76
 
 Recurs cunter decisiuns d'ultima instanza da dretgiras chantunalas
 
 1 En dispitas da natira betg patrimoniala, cun excepziun dal sectur da las clamadas
 
-en servetsch, poi vegnir fatg recurs tar il Tribunal administrativ federal cunter decisiuns d'ultima instanza da dretgiras chantunalas.76
+en servetsch, poi vegnir fatg recurs tar il Tribunal administrativ federal cunter decisiuns d'ultima instanza da dretgiras chantunalas.77
 2 Il DDPS po far recurs tar il Tribunal administrativ federal cunter decisiuns d’ultima
 
 instanza da dretgiras chantunalas. Las autoritads chantunalas ch’emettan las decisiuns
@@ -1597,11 +1602,11 @@ dumonda dal DDPS.
 
 2. part
 
-Pretensiuns dal dretg da facultad77
+Pretensiuns dal dretg da facultad78
 
 Art. 67
 
-Cumpetenzas e recurs78
+Cumpetenzas e recurs79
 
 1 Ils chantuns designeschan las autoritads che decidan sin stgalim chantunal e com-
 
@@ -1610,27 +1615,20 @@ recurs tar il UFPP.
 2 Il UFPP decida davart il dretg d’indemnisaziuns e pretensiuns da regress per donns
 
 ch’èn capitads durant servetschs che la Confederaziun ha organisà u realisà.
-3 Davart
-
-pretensiuns da dretg patrimonial da la Confederaziun u cunter la
-Confederaziun che sa basan sin il dretg da protecziun civila, ma na pertutgan betg la
-responsabladad per il donn, decida il UFPP.
-
-4 …79
-
 74
-
 75
 
 76
+
 77
 78
 79
 
-Integrà tras la cifra 4 da l’agiunta tar la LF dals 19 da mars 2010, en vigur dapi il
+SR 172.021
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da mars 2010, en vigur dapi il
 1. da schan. 2011 (AS 2010 6015; BBl 2009 5917); versiun tenor la cifra I da la LF dals
 17 da zer. 2011, en vigur dapi il 1. da schan. 2012 (AS 2011 5891; BBl 2010 6055).
-Integrà tras la cifra 4 da l’agiunta tar la LF dals 19 da mars 2010 (AS 2010 6015;
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da mars 2010 (AS 2010 6015;
 BBl 2009 5917). Versiun tenor la cifra I da la LF dals 27 da sett. 2013, en vigur dapi il
 1. da favr. 2015 (AS 2015 187; BBl 2013 2105).
 Versiun tenor la cifra 7 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il
@@ -1639,8 +1637,6 @@ Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da mars 2010, en vigur 
 1. da schan. 2011 (AS 2010 6015; BBl 2009 5917).
 Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
 (AS 2011 5891; BBl 2010 6055).
-Abolì tras la cifra 47 da l’agiunta da la LF dals 17 da zer. 2005, cun effect dapi il 1. da
-schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 23
 
@@ -1648,7 +1644,15 @@ schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Protecziun da la populaziun e protecziun civila
 
-Art. 67a80
+3 Davart
+
+pretensiuns da dretg patrimonial da la Confederaziun u cunter la
+Confederaziun che sa basan sin il dretg da protecziun civila, ma na pertutgan betg la
+responsabladad per il donn, decida il UFPP.
+
+4 …80
+
+Art. 67a81
 
 Recurs
 
@@ -1665,7 +1669,7 @@ cumenzament da la perioda da recurs.
 
 Disposiziuns penalas
 
-Art. 6881
+Art. 6882
 
 Cuntravenziuns cunter la lescha
 
@@ -1694,16 +1698,32 @@ servetschs u mesiras ordinadas uffizialmain.
 l’alinea 1.
 3 Cun in arrest u cun ina multa vegn chastiada:
 
+80
+81
+82
+
+24
+
 a.
 
-mintga persuna obligada da far servetsch da protecziun che refusa
-intenziunadamain da surpigliar incumbensas e funcziuns ordinadas en il rom
-da la protecziun civila;
+mintga persuna obligada da far servetsch da protecziun che refusa intenziunadamain da surpigliar incumbensas e funcziuns ordinadas en il rom da la
+protecziun civila;
 
 b.
 
 mintga persuna obligada da far servetsch da protecziun che n’obedescha
 intenziunadamain betg ad ordinaziuns uffizialas;
+
+Abolì tras la cifra 47 da l’agiunta da la LF dals 17 da zer. 2005, cun effect dapi il 1. da
+schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+Protecziun da la populaziun e la protecziun civila. LF
+
+520.1
 
 c.
 
@@ -1719,28 +1739,12 @@ civila.
 4 Cun ina multa fin a 5000 francs vegn chastiada mintga persuna ch’agescha per
 
 negligientscha tenor l’alinea 3.
-80
-81
-
-24
-
-Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
-(AS 2011 5891; BBl 2010 6055).
-
-Protecziun da la populaziun e la protecziun civila. LF
-
-520.1
-
-5 Sche la culpa e las consequenzas dal malfatg èn pitschnas, pon las autoritads
-
-cumpetentas desister da denunziar la persuna u d’instradar ina procedura penala.
-Ella po admonir la persuna pertutgada.
+5 Sche la culpa e las consequenzas dal malfatg èn pitschnas, pon las autoritads cumpetentas desister da denunziar la persuna u d’instradar ina procedura penala. Ella po
+admonir la persuna pertutgada.
 6 La persecuziun penala e pretensiuns da dretg civil tenor autras leschas restan
 
 resalvadas.
-Art. 6982
+Art. 6983
 
 Cuntravenziuns cunter decrets executivs
 
@@ -1762,10 +1766,10 @@ Art. 70
 
 Persecuziun penala
 
-1 La persecuziun ed il giudicament dals acts che vegnan smanatschads en questa le-
+1 La persecuziun ed il giudicament dals acts che vegnan smanatschads en questa
 
-scha cun in chasti èn chaussa dals chantuns.
-2 …83
+lescha cun in chasti èn chaussa dals chantuns.
+2 …84
 
 4. titel
 1. chapitel
@@ -1776,8 +1780,19 @@ Finanziaziun
 Art. 71
 1 La Confederaziun porta ils custs per:
 
-82
 83
+84
+
+Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Abolì tras la cifra I da la LF dals 17 da zer. 2011, cun effect dapi il 1. da schan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+25
+
+520.1
+
+Protecziun da la populaziun e protecziun civila
 
 a.
 
@@ -1799,16 +1814,6 @@ las atgnas expensas per ils secturs tenor l’artitgel 7;
 e.
 
 las atgnas expensas per la perscrutaziun ed il svilup;
-Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Abolì tras la cifra I da la LF dals 17 da zer. 2011, cun effect dapi il 1. da schan. 2012
-(AS 2011 5891; BBl 2010 6055).
-
-25
-
-520.1
-
-Protecziun da la populaziun e protecziun civila
 
 f.
 
@@ -1827,11 +1832,11 @@ acziuns en cas da conflicts armads.
 la renovaziun, la midada d’utilisaziun e tar in’aboliziun er per la deconstrucziun
 necessaria dals sistems tecnics da refugis. Sche l’aboliziun d’in post da sanitad u
 d’in ospital protegì ha per consequenza ch’il dumber minimal da plazzas per
-pazients vegn surpassà, na surpiglia la Confederaziun betg quests custs.84
+pazients vegn surpassà, na surpiglia la Confederaziun betg quests custs.85
 2bis Ella porta ils custs supplementars per la construcziun e la renovaziun d’implants
 da protecziun per bains culturals dals archivs chantunals e da las collecziuns
 d’impurtanza naziunala ed ella porta er ils custs per l’equipament d’implants da
-protecziun per bains culturals dals archivs chantunals.85
+protecziun per bains culturals dals archivs chantunals.86
 3 Ella paja ina contribuziun pauschala annuala per garantir la prontezza per il diever
 
 dals refugis per il cas da conflicts armads.
@@ -1839,6 +1844,11 @@ dals refugis per il cas da conflicts armads.
 
 champ da protecziun civila.
 5 Ella na sa participescha betg:
+
+85
+86
+
+26
 
 a.
 
@@ -1853,89 +1863,63 @@ c.
 
 als custs per il mantegniment regular dals refugis.
 
+Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Integrà tras la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+Protecziun da la populaziun e la protecziun civila. LF
+
 2. chapitel
 
 Elavuraziun da datas da persunas
 
-Art. 7286
+Art. 7287
 
 Elavuraziun da datas
+
+520.1
 
 1 Per ademplir sias incumbensas en il rom da la recrutaziun (art. 16) e da las incum-
 
 bensas da controlla (art. 28) elavura il UFPP las datas da las persunas obligadas da
 far servetsch da protecziun civila en il Sistem d'infurmaziun dal persunal da l'armada
-e da la protecziun civila.87 En quest connex po el elavurar las suandantas datas da
+e da la protecziun civila.88 En quest connex po el elavurar las suandantas datas da
 persunas ch'èn spezialmain degnas da vegnir protegidas sco er ils suandants profils
 da la persunalitad:
 a. datas davart la sanadad;
-84
-85
-86
-
-87
-
-26
-
-Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Integrà tras la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Versiun tenor la cifra 3 da l’agiunta da la LF dals 3 d’oct. 2008 davart ils sistems
-d’infurmaziun da l’armada, en vigur dapi il 1. da schan. 2010 (AS 2009 6617;
-BBl 2008 3213).
-Versiun tenor la cifra 7 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il
-1. da schan. 2017 (AS 2016 4277; BBl 2014 6955).
-
-Protecziun da la populaziun e la protecziun civila. LF
-
-b.
-
-520.1
-
-profils da la persunalitad:
+b. profils da la persunalitad:
 1. per decider davart l’attribuziun da la funcziun da basa,
 2. per sclerir il potenzial da cader.
-
 1bis Per realisar sias scolaziuns elavurescha el las datas da persunas dals participants
 en in sistem per la gestiun d’occurrenzas. En quest connex po el elavurar las
 suandantas datas da persunas ch’èn spezialmain degnas da vegnir protegidas sco er
 ils suandants profils da la persunalitad:
 a. datas davart la sanadad;
 b. profils da la persunalitad per decider davart il potenzial per funcziuns da
-cader u da spezialists.88
-1ter …89
+cader u da spezialists.89
+1ter …90
 2 Ils chantuns dastgan elavurar las datas da las persunas obligadas da far servetsch da
 
 protecziun civila, uschenavant che quai è necessari per ademplir lur incumbensas tenor questa lescha. En spezial dastgan els elavurar las datas sanitaras da las persunas
 obligadas da far servetsch ch’èn necessarias per giuditgar lur abilitad da far servetsch da protecziun civila.
-3 Las datas tenor l'alinea 2 ston vegnir destruidas il pli tard 5 onns suenter che la persuna è vegnida relaschada or da l'obligaziun da far servetsch da protecziun civila.90
-4 …91
-5 Il UFPP ed ils chantuns han il dretg da duvrar sistematicamain il numer d’assicu-
+3 Las datas tenor l'alinea 2 ston vegnir destruidas il pli tard 5 onns suenter che la persuna è vegnida relaschada or da l'obligaziun da far servetsch da protecziun civila.91
+4 …92
 
-ranza da la AVS per ademplir lur incumbensas da controlla.92
-Art. 73
+87
 
-Communicaziun da datas
-
-1 Ils uffizis da controlla dals chantuns communitgeschan al UFPP las datas da las
-
-persunas ch’èn obligadas da far servetsch da protecziun, tant enavant ch’ellas èn
-necessarias per accumplir las incumbensas da questa lescha.
-2 Ultra da quai communitgeschan els las datas a l’Assicuranza militara93 che las do-
-
-vra per accumplir sias incumbensas tenor la LAM94.
 88
 89
-
 90
+
 91
 92
 
-93
-
-94
-
+Versiun tenor la cifra 3 da l’agiunta da la LF dals 3 d’oct. 2008 davart ils sistems
+d’infurmaziun da l’armada, en vigur dapi il 1. da schan. 2010 (AS 2009 6617;
+BBl 2008 3213).
+Versiun tenor la cifra 7 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il
+1. da schan. 2017 (AS 2016 4277; BBl 2014 6955).
 Integrà tras la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
 (AS 2011 5891; BBl 2010 6055).
 Integrà tras la cifra I da la LF dals 27 da sett. 2013 (AS 2015 187; BBl 2013 2105). Abolì
@@ -1945,13 +1929,6 @@ Versiun tenor la cifra 7 da l’agiunta da la LF dals 18 da mars 2016, en vigur 
 1. da schan. 2017 (AS 2016 4277; BBl 2014 6955).
 Abolì tras la cifra 7 da l’agiunta da la LF dals 18 da mars 2016, cun effect dapi il
 1. da schan. 2017 (AS 2016 4277; BBl 2014 6955).
-Integrà tras la cifra I da la LF dals 17 da zer. 2011 (AS 2011 5891; BBl 2010 6055).
-Versiun tenor la cifra I da la LF dals 27 da sett. 2013, en vigur dapi il 1. da favr. 2015
-(AS 2015 187; BBl 2013 2105).
-Expressiun tenor la cifra II al. 1 lit. c da la LF dals 18 da mars 2005 davart il
-transferiment da la gestiun da l’assicuranza militara a la Suva, en vigur dapi il
-1. da fan. 2005 (AS 2005 2881; BBl 2004 2851).
-SR 833.1
 
 27
 
@@ -1959,15 +1936,30 @@ SR 833.1
 
 Protecziun da la populaziun e protecziun civila
 
+5 Il UFPP ed ils chantuns han il dretg da duvrar sistematicamain il numer d’assicu-
+
+ranza da la AVS per ademplir lur incumbensas da controlla.93
+Art. 73
+
+Communicaziun da datas
+
+1 Ils uffizis da controlla dals chantuns communitgeschan al UFPP las datas da las
+
+persunas ch’èn obligadas da far servetsch da protecziun, tant enavant ch’ellas èn
+necessarias per accumplir las incumbensas da questa lescha.
+2 Ultra da quai communitgeschan els las datas a l’Assicuranza militara94 che las do-
+
+vra per accumplir sias incumbensas tenor la LAM95.
 2bis Il UFPP po metter a disposiziun als posts dals chantuns ch’èn responsabels per la
+
 scolaziun las evaluaziuns dal potenzial da cader e spezialists da las persunas ch’han
-participà a las scolaziuns da la Confederaziun.95
+participà a las scolaziuns da la Confederaziun.96
 3 El po communitgar u render accessiblas las datas dal Sistem d’infurmaziun central
 
 da la protecziun civila als posts federals e chantunals ch’èn responsabels per la
-protecziun civila.96
+protecziun civila.97
 
-3. chapitel97 Prestaziuns commerzialas
+3. chapitel98 Prestaziuns commerzialas
 Art. 73a
 1 Il UFPP dastga far prestaziun commerzialas per terzs, sche questas prestaziuns:
 
@@ -1989,7 +1981,36 @@ las prestaziun e per pretschs che cuvran almain da tut ils custs. Il Departament
 federal da defensiun, protecziun da la populaziun e sport po lubir excepziuns, sche
 quellas na concurrenzeschan betg l’economia privata.
 
-4. chapitel98 Disposiziuns finalas
+93
+
+94
+
+95
+96
+97
+98
+
+28
+
+Integrà tras la cifra I da la LF dals 17 da zer. 2011 (AS 2011 5891; BBl 2010 6055).
+Versiun tenor la cifra I da la LF dals 27 da sett. 2013, en vigur dapi il 1. da favr. 2015
+(AS 2015 187; BBl 2013 2105).
+Expressiun tenor la cifra II al. 1 lit. c da la LF dals 18 da mars 2005 davart il
+transferiment da la gestiun da l’assicuranza militara a la Suva, en vigur dapi il
+1. da fan. 2005 (AS 2005 2881; BBl 2004 2851).
+SR 833.1
+Integrà tras la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da mars 2010, en vigur dapi il
+1. da schan. 2011 (AS 2010 6015; BBl 2009 5917).
+
+Protecziun da la populaziun e la protecziun civila. LF
+
+520.1
+
+4. chapitel99 Disposiziuns finalas
 Art. 74
 
 Surveglianza
@@ -2005,26 +2026,7 @@ Disposiziuns executivas
 zas legislativas.
 3 L’execuziun è dal reminent chaussa dals chantuns.
 
-95
-96
-97
-98
-
-28
-
-Integrà tras la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Versiun tenor la cifra I da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da mars 2010, en vigur dapi il
-1. da schan. 2011 (AS 2010 6015; BBl 2009 5917).
-Oriundamain chapitel 3.
-
-Protecziun da la populaziun e la protecziun civila. LF
-
-Art. 75a99
-
-520.1
+Art. 75a100
 
 Delegaziun d'incumbensas executivas
 
@@ -2037,11 +2039,11 @@ Abrogaziun dal dretg vertent
 Las suandantas disposiziuns vegnan abrogadas:
 1.
 
-Lescha federala dals 17 da zercladur 1994100 davart la protecziun civila;
+Lescha federala dals 17 da zercladur 1994101 davart la protecziun civila;
 
 2.
 
-Lescha federala dals 4 d’october 1963101 davart mesiras architectonicas en la
+Lescha federala dals 4 d’october 1963102 davart mesiras architectonicas en la
 protecziun civila.
 
 Art. 77
@@ -2051,15 +2053,17 @@ Referendum ed entrada en vigur
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal decida davart l’entrada en vigur.
 
-Entrada in vigur: 1. da schaner 2004102
+Entrada in vigur: 1. da schaner 2004103
 
 99
+100
 
+Oriundamain chapitel 3.
 Integrà tras la cifra 7 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il
 1. da schan. 2017 (AS 2016 4277; BBl 2014 6955).
-100 [AS 1994 2626, 1995 1227 agiunta cifra 9, 1996 1445 agiunta cifra 14]
-101 [AS 1964 487, 1978 50 cifra II, 1980 1786, 1985 1649 cifra II, 1994 2667]
-102 Decisiun dal Cussegl federal dals 30 oct. 2003.
+101 [AS 1994 2626, 1995 1227 agiunta cifra 9, 1996 1445 agiunta cifra 14]
+102 [AS 1964 487, 1978 50 cifra II, 1980 1786, 1985 1649 cifra II, 1994 2667]
+103 Decisiun dal Cussegl federal dals 30 oct. 2003.
 
 29
 
