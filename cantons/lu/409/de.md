@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2017-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/3139/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/3542/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Sonderschulung
 
-vom 11.12.2007 (Stand 01.09.2017)
+vom 11.12.2007 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -259,7 +259,7 @@ beschliesst:
 
 ###### § 28 Anrechenbarer Betriebsaufwand
 
-<sup>1</sup> Die Eckwerte für den anrechenbaren Betriebsaufwand richten sich nach den Bestimmungen der Verordnung zum Gesetz über die sozialen Einrichtungen vom 11. Dezember 2007[^3].
+<sup>1</sup> Die Eckwerte für den anrechenbaren Betriebsaufwand richten sich nach den Bestimmungen der Verordnung zum Gesetz über die sozialen Einrichtungen vom 7. Januar 2020[^3]. \*
 
 # 8 Finanzierung
 
@@ -374,6 +374,7 @@ G 2007 506
 | § 24 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
 | § 25 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 25 Abs. 1 | 20.01.2015 | 01.08.2015 | geändert | G 2015 46 |
+| § 28 Abs. 1 | 07.01.2020 | 01.01.2020 | geändert | G 2020-002 |
 | § 29 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
 | § 30 | 24.05.2011 | 01.08.2011 | Titel geändert | G 2011 166 |
 | § 30 | 24.05.2016 | 01.08.2016 | Titel geändert | G 2016 83 |
@@ -453,10 +454,11 @@ G 2007 506
 | 22.08.2017 | 01.09.2017 | § 23 Abs. 2 | geändert | G 2017-091 |
 | 22.08.2017 | 01.09.2017 | § 23 Abs. 3<sup>bis</sup> | eingefügt | G 2017-091 |
 | 22.08.2017 | 01.09.2017 | § 23 Abs. 4<sup>bis</sup> | eingefügt | G 2017-091 |
+| 07.01.2020 | 01.01.2020 | § 28 Abs. 1 | geändert | G 2020-002 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 896
-[^3]: G 2007 544 (SRL Nr. 894b)
+[^3]: SRL Nr. 894b
 [^4]: SRL Nr. 400a
 [^5]: SRL Nr. 40
 [^6]: G 1999 398 (SRL Nr. 409)
