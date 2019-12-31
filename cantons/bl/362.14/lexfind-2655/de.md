@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2019-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/2384/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/2704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Finanzierung von Pflegeleistungen
 
-Vom 22.02.2011 (Stand 01.04.2019)
+Vom 22.02.2011 (Stand 01.01.2020)
 
 Der Regierungsrat des Kanton Basel-Landschaft,
 
@@ -58,18 +58,18 @@ beschliesst:
 
 <sup>2</sup> Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für ambulante Pflegeleistungen durch Spitex-Organisationen und Pflegefachpersonen ab der 2. Stunde: \*
 
-- a. für Massnahmen der Abklärung, Beratung und Koordination
-- b. für Massnahmen der Untersuchung und Behandlung
-- c. für Massnahmen der Grundpflege
+- a. \* für Massnahmen der Abklärung, Beratung und Koordination
+- b. \* für Massnahmen der Untersuchung und Behandlung
+- c. \* für Massnahmen der Grundpflege
 
 ###### § 2 \* Kostenanteil der versicherten Person
 
 <sup>1</sup> Der Kostenanteil der versicherten Person bei ambulanten Pflegeleistungen beträgt pro Tag:
 
-- a. bis 15 Minuten anrechenbare Pflegeleistungen
-- b. bis 30 Minuten anrechenbare Pflegeleistungen
-- c. bis 45 Minuten anrechenbare Pflegeleistungen
-- d. über 45 Minuten anrechenbare Pflegeleistungen
+- a. \* bis 15 Minuten anrechenbare Pflegeleistungen
+- b. \* bis 30 Minuten anrechenbare Pflegeleistungen
+- c. \* bis 45 Minuten anrechenbare Pflegeleistungen
+- d. \* über 45 Minuten anrechenbare Pflegeleistungen
 
 ###### § 3 Inkrafttreten
 
@@ -136,6 +136,18 @@ GS 37.0396
 | 13.11.2018 | 01.01.2019 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2018.072 |
 | 19.03.2019 | 01.04.2019 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2019.013 |
 | 19.03.2019 | 01.04.2019 | § 1<sup>bis</sup> Abs. 3 | geändert | GS 2019.013 |
+| 12.11.2019 | 01.01.2020 | Ingress | geändert | 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 1<sup>bis</sup> Abs. 1 | geändert | 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 1a Abs. 1, Bst. a. | geändert | GS 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 1a Abs. 1, Bst. b. | geändert | GS 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 1a Abs. 1, Bst. c. | geändert | GS 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 1a Abs. 2, Bst. a. | geändert | GS 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 1a Abs. 2, Bst. b. | geändert | GS 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 1a Abs. 2, Bst. c. | geändert | GS 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 2 Abs. 1, Bst. a. | geändert | GS 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 2 Abs. 1, Bst. b. | geändert | GS 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 2 Abs. 1, Bst. c. | geändert | GS 2019.062 |
+| 12.11.2019 | 01.01.2020 | § 2 Abs. 1, Bst. d. | geändert | GS 2019.062 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -144,6 +156,7 @@ GS 37.0396
 | Erlass | 22.02.2011 | 01.01.2011 | Erstfassung | GS 37.0396 |
 | Ingress | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
 | Ingress | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
+| Ingress | 12.11.2019 | 01.01.2020 | geändert | 2019.062 |
 | § 1 | 09.07.2013 | 01.01.2014 | totalrevidiert | GS 38.221 |
 | § 1 Abs. 1, Bst. a. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.077 |
 | § 1 Abs. 1, Bst. a. | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
@@ -186,17 +199,28 @@ GS 37.0396
 | § 1<sup>bis</sup> Abs. 1 | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1<sup>bis</sup> Abs. 1 | 13.11.2018 | 01.01.2019 | geändert | GS 2018.072 |
 | § 1<sup>bis</sup> Abs. 1 | 19.03.2019 | 01.04.2019 | geändert | GS 2019.013 |
+| § 1<sup>bis</sup> Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | 2019.062 |
 | § 1<sup>bis</sup> Abs. 2 | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
 | § 1<sup>bis</sup> Abs. 3 | 19.03.2019 | 01.04.2019 | geändert | GS 2019.013 |
 | § 1<sup>bis</sup> Abs. 4 | 20.03.2018 | 01.01.2018 | aufgehoben | GS 2018.020 |
 | § 1a | 11.12.2012 | 01.01.2013 | eingefügt | GS 37.1211 |
 | § 1a Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | GS 2015.078 |
 | § 1a Abs. 1, Bst. a. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.078 |
+| § 1a Abs. 1, Bst. a. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
 | § 1a Abs. 1, Bst. b. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.078 |
+| § 1a Abs. 1, Bst. b. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
 | § 1a Abs. 1, Bst. c. | 01.12.2015 | 01.01.2016 | geändert | GS 2015.078 |
+| § 1a Abs. 1, Bst. c. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
 | § 1a Abs. 2 | 01.12.2015 | 01.01.2016 | eingefügt | GS 2015.078 |
+| § 1a Abs. 2, Bst. a. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
+| § 1a Abs. 2, Bst. b. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
+| § 1a Abs. 2, Bst. c. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
 | § 2 | 11.12.2012 | 01.01.2013 | totalrevidiert | GS 37.1211 |
+| § 2 Abs. 1, Bst. a. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
+| § 2 Abs. 1, Bst. b. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
+| § 2 Abs. 1, Bst. c. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
+| § 2 Abs. 1, Bst. d. | 12.11.2019 | 01.01.2020 | geändert | GS 2019.062 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 32.474, SGS 362
+[^1]: SGS 100
+[^2]: SGS 362
 [^3]: Anhang 2 der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV; SR 832.112.31).
