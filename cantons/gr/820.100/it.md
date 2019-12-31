@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/41493/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/41496/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7917"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Legge d'introduzione alla legge federale sulla protezione
 dell'ambiente (Legge cantonale sulla protezione
 dell'ambiente, LCPAmb)
-del 2 dicembre 2001 (stato 1 gennaio 2016)
+del 2 dicembre 2001 (stato 1 gennaio 2020)
 
 accettata dal Popolo il 2 dicembre 20011)
 sulla base degli art. 36 e 65 cpv. 1 della legge federale sulla protezione dell'ambiente
@@ -636,20 +636,19 @@ autorità penali ordinarie.
 Per l'azione penale e il giudizio delle contravvenzioni citate nella legge federale 2)
 nonché per le violazioni ai sensi dell'articolo 54 della presente legge è competente il
 Dipartimento.
+3
+I comuni, il servizio specializzato e la Polizia cantonale sono competenti per la riscossione di multe disciplinari secondo quanto previsto dalla legislazione federale in
+materia di multe disciplinari3). *
+4
+La procedura si conforma alla legge federale sulle multe disciplinari 4). *
 
 9. Disposizioni finali
 Art. 57
 Disposizioni esecutive
 1
-Il Governo emana le necessarie disposizioni esecutive 3) della presente legge. Esso
+Il Governo emana le necessarie disposizioni esecutive 5) della presente legge. Esso
 disciplina in modo particolare la competenza e la procedura, nella misura in cui la
 presente legge non contenga alcuna regolamentazione.
-Art. 58
-Abrogazioni
-1
-Con l'entrata in vigore della presente legge viene abrogata la legge sulla gestione
-dei rifiuti del 24 settembre 19894).
-Art. 59
 
 1)
 2)
@@ -659,15 +658,22 @@ Art. 59
 
 14
 
-Modifica del diritto vigente5)
-
 RS 313.0
 RS 814.01
+RS 741.03; 741.031
+RS 741.03
 CSC 820.110
-AGS 1989, 2207; AGS 1995, 3411
-Le modifiche del diritto previgente non vengono indicate.
 
 820.100
+Art. 58
+Abrogazioni
+1
+Con l'entrata in vigore della presente legge viene abrogata la legge sulla gestione
+dei rifiuti del 24 settembre 19891).
+Art. 59
+
+Modifica del diritto vigente2)
+
 Art. 59a *
 Contratti in vigore
 1
@@ -684,14 +690,18 @@ cinque anni dall'entrata in vigore della presente legge.
 Art. 61
 Entrata in vigore
 1
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 1) dopo
-l'approvazione delle disposizioni giusta l'articolo 37 della legge federale2) da parte
+Il Governo stabilisce la data dell'entrata in vigore della presente legge 3) dopo
+l'approvazione delle disposizioni giusta l'articolo 37 della legge federale4) da parte
 della Confederazione.
 
 1)
-
 2)
+3)
 
+4)
+
+AGS 1989, 2207; AGS 1995, 3411
+Le modifiche del diritto previgente non vengono indicate.
 Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002. Approvata dal DATEC il 5 mar.
 2002.
 RS 814.01
@@ -727,6 +737,8 @@ Decisione
 18.11.2014
 18.11.2014
 18.11.2014
+31.08.2018
+31.08.2018
 
 16
 
@@ -756,6 +768,8 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2020
+01.01.2020
 
 Elemento
 atto normativo
@@ -783,6 +797,8 @@ Art. 49 cpv. 1
 Art. 49 cpv. 2
 Art. 49 cpv. 3
 Art. 49 cpv. 4
+Art. 56 cpv. 3
+Art. 56 cpv. 4
 
 Cambiamento
 prima versione
@@ -810,6 +826,8 @@ abrogazione
 modifica
 abrogazione
 abrogazione
+introduzione
+introduzione
 
 Rimando AGS
 2006, 3326
@@ -827,6 +845,8 @@ Rimando AGS
 2014-031
 2014-031
 2014-031
+2019-029
+2019-029
 
 820.100
 
@@ -856,6 +876,8 @@ Art. 53 cpv. 1
 Art. 53 cpv. 2
 Art. 53 cpv. 3
 Art. 54 cpv. 1
+Art. 56 cpv. 3
+Art. 56 cpv. 4
 Art. 59a
 
 Decisione
@@ -883,6 +905,8 @@ Decisione
 21.12.2006
 21.12.2006
 23.12.2010
+31.08.2018
+31.08.2018
 11.12.2008
 
 Entrata in vigore
@@ -910,6 +934,8 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2011
+01.01.2020
+01.01.2020
 01.10.2009
 
 Cambiamento
@@ -938,6 +964,8 @@ modifica
 abrogazione
 modifica
 introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2014-031
@@ -955,6 +983,8 @@ Rimando AGS
 2006, 3326
 2006, 3326
 2010, 2412
+2019-029
+2019-029
 -
 
 17

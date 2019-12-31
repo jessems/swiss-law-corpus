@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/41493/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/41496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7917"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über den
 Umweltschutz (Kantonales Umweltschutzgesetz, KUSG)
-Vom 2. Dezember 2001 (Stand 1. Januar 2016)
+Vom 2. Dezember 2001 (Stand 1. Januar 2020)
 
 Gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes über den Umweltschutz
 (Umweltschutzgesetz, USG) vom 7. Oktober 19831) sowie Art. 41bis der Verfassung
@@ -633,21 +633,25 @@ Die Verfolgung und Beurteilung der im Bundesgesetz genannten Vergehen obliegt
 den ordentlichen Strafbehörden.
 2
 Für die Verfolgung und Beurteilung der im Bundesgesetz 2) genannten Übertretungen sowie der Widerhandlungen gemäss Artikel 54 dieses Gesetzes ist das Departement zuständig.
+3
+Die Gemeinden, die Fachstelle und die Kantonspolizei sind zuständig für die Erhebung von Ordnungsbussen gemäss bundesrechtlicher Ordnungsbussengesetzgebung3). *
+4
+Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes 4). *
 
 9. Schlussbestimmungen
 Art. 57
 Ausführungsbestimmungen
 1
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 3) zu diesem
+Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 5) zu diesem
 Gesetz. Sie regelt insbesondere Zuständigkeit und Verfahren, soweit dieses Gesetz
 keine Regelungen enthält.
 Art. 58
 Aufhebung bisherigen Rechts
 1
-Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Abfallbewirtschaftung vom 24. September 19894) aufgehoben.
+Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Abfallbewirtschaftung vom 24. September 19896) aufgehoben.
 Art. 59
 
-Änderung bisherigen Rechts5)
+Änderung bisherigen Rechts7)
 
 Art. 59a *
 Geltende Verträge
@@ -655,7 +659,28 @@ Geltende Verträge
 Verträge von Gemeinden und Abfallbewirtschaftungsverbänden über die Ausfuhr
 von brennbaren Siedlungsabfällen in ausserkantonale Verbrennungsanlagen, welche
 vor dem 1. Juli 2007 abgeschlossen wurden, bleiben gültig.
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+14
+
+SR 313.0
+SR 814.01
+SR 741.03; 741.031
+SR 741.03
+BR 820.110
+AGS 1989, 2207; AGS 1995, 3411
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+820.100
 2
+
 Geltende Verträge dürfen nicht über die vereinbarte Dauer verlängert werden; auch
 eine stillschweigende Verlängerung ist nicht zulässig.
 Art. 60
@@ -663,21 +688,6 @@ Anpassung kommunaler Erlasse
 1
 Die Gemeindeerlasse sind innert fünf Jahren nach Inkrafttreten dieses Gesetzes den
 neuen Vorschriften anzupassen.
-1)
-2)
-3)
-4)
-5)
-
-14
-
-SR 313.0
-SR 814.01
-BR 820.110
-AGS 1989, 2207; AGS 1995, 3411
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-820.100
 Art. 61
 In-Kraft-Treten
 1
@@ -724,6 +734,8 @@ Beschluss
 18.11.2014
 18.11.2014
 18.11.2014
+31.08.2018
+31.08.2018
 
 16
 
@@ -753,6 +765,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -780,6 +794,8 @@ Art. 49 Abs. 1
 Art. 49 Abs. 2
 Art. 49 Abs. 3
 Art. 49 Abs. 4
+Art. 56 Abs. 3
+Art. 56 Abs. 4
 
 Änderung
 Erstfassung
@@ -807,6 +823,8 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 3326
@@ -824,6 +842,8 @@ AGS Fundstelle
 2014-031
 2014-031
 2014-031
+2019-029
+2019-029
 
 820.100
 
@@ -853,6 +873,8 @@ Art. 53 Abs. 1
 Art. 53 Abs. 2
 Art. 53 Abs. 3
 Art. 54 Abs. 1
+Art. 56 Abs. 3
+Art. 56 Abs. 4
 Art. 59a
 
 Beschluss
@@ -880,6 +902,8 @@ Beschluss
 21.12.2006
 21.12.2006
 23.12.2010
+31.08.2018
+31.08.2018
 11.12.2008
 
 Inkrafttreten
@@ -907,6 +931,8 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2011
+01.01.2020
+01.01.2020
 01.10.2009
 
 Änderung
@@ -935,6 +961,8 @@ geändert
 aufgehoben
 geändert
 eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2014-031
@@ -952,6 +980,8 @@ AGS Fundstelle
 2006, 3326
 2006, 3326
 2010, 2412
+2019-029
+2019-029
 -
 
 17
