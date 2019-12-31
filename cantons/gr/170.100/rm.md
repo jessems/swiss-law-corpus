@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/50262/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188307/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -96,14 +96,15 @@ Il secretariat dal cussegl grond suttametta in recurs inoltrà a la chanzlia cha
 immediatamain a la presidenta u al president dal biro electoral per la consultaziun,
 ordinescha, sche necessari, ulteriuras retschertgas e suttametta las actas a la
 cumissiun per giustia e segirezza.
-2
-Quella suttametta ina proposta da decisiun motivada al cussegl grond en sia
-emprima sesida.
+
 2
 
 170.100
-3
+2
 
+Quella suttametta ina proposta da decisiun motivada al cussegl grond en sia
+emprima sesida.
+3
 Ils deputads contestads dastgan far part da la sesida fin che las fatschentas da
 recurs èn liquidadas tras il cussegl grond. Tar il tractament ston ellas ed els prender
 recusaziun.
@@ -147,12 +148,7 @@ commembers dal cussegl grond sco er da las suppleantas e dals suppleants ch'èn
 preschents per l'emprima giada dapi lur elecziun u reelecziun e – suenter sia elecziun
 tras il cussegl grond – il sarament u l'empermischun d'uffizi da la nov elegida
 presidenta u dal nov elegì president dal cussegl grond. *
-2
-Da tgi che fa part dal cussegl grond per l'emprima giada pir pli tard prenda la
-presidenta u il president dal cussegl grond encunter posteriuramain il sarament u
-l'empermischun d'uffizi. *
-3
-…*
+
 1)
 
 DG 170.140
@@ -160,6 +156,13 @@ DG 170.140
 3
 
 170.100
+2
+
+Da tgi che fa part dal cussegl grond per l'emprima giada pir pli tard prenda la
+presidenta u il president dal cussegl grond encunter posteriuramain il sarament u
+l'empermischun d'uffizi. *
+3
+…*
 Art. 11
 
 Indicaziuns davart las activitads da las commembras e dals
@@ -203,15 +206,17 @@ regenza.
 La vicepresidenta u il vicepresident dal cussegl grond surpiglia l'incumbensa da la
 presidenta respectivamain dal president dal cussegl grond, sche quella u quel è
 impedì.
+
 4
+
+170.100
+4
+
 Sche la presidenta u il president dal cussegl grond e sche la vicepresidenta u il
 vicepresident dal cussegl grond èn impedids, vegn il presidi surpiglià da la
 commembra preschenta ch'è stada sco ultima la presidenta dal cussegl grond u dal
 commember preschent ch'è stà sco ultim il president dal cussegl grond.
 
-4
-
-170.100
 2.2. CONFERENZA DA LAS PRESIDENTAS E DALS
 PRESIDENTS
 Art. 14
@@ -254,7 +259,6 @@ curtamain da quai.
 3
 En lur champ da cumpetenza ston ellas vegnir participadas a la negoziaziun da
 contracts impurtants interchantunals ed internaziunals.
-
 5
 
 170.100
@@ -678,7 +682,7 @@ Cumpetenza
 1
 Il cussegl grond giuditgescha ils recurs ch'èn assegnads expressivamain ad el tras la
 lescha. Per la procedura vegnan applitgadas confurm al senn las disposiziuns da la
-lescha davart la giurisdicziun administrativa 1). *
+lescha davart la giurisdicziun administrativa1). *
 2
 L'instrucziun è chaussa da la cumissiun per giustia e segirezza.
 Art. 53
@@ -724,7 +728,7 @@ La cumissiun che instruescha fa tut ils scleriments utils e suttametta al cusseg
 grond in rapport ed ina proposta per la proxima sessiun.
 3
 Per la procedura vegnan applitgadas confurm al senn las disposiziuns da la lescha
-davart la giurisdicziun administrativa 1). *
+davart la giurisdicziun administrativa1). *
 
 5.4. ELECZIUNS
 Art. 57
@@ -894,25 +898,22 @@ zercladur 2006 il glindesdi suenter la segunda dumengia dal mais da zercladur.
 2
 L'avertura da la sessiun da zercladur 2006 è chaussa da la presidenta elegida u dal
 president elegì dal cussegl grond.
+
+1)
+
+DG 170.140
+
+17
+
+170.100
 Art. 72
 Aboliziun e midada dal dretg vertent *
 1
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la
 represchentanza dals circuls en il cussegl grond dal chantun Grischun dals 4 da
 zercladur 19722).
-1)
-2)
-
-DG 170.140
-CUL 1972, 141 e CUL 1995, 3426
-
-17
-
-170.100
 2 3)
-
 *
-
 Art. 73
 Referendum ed entrada en vigur
 1
@@ -923,10 +924,12 @@ sutvart.
 3
 L'artitgel 71 entra en vigur il 1. da zercladur 2006.
 
+2)
 3)
 
 18
 
+CUL 1972, 141 e CUL 1995, 3426
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 
 170.100
@@ -1286,7 +1289,7 @@ Publicaziun en la CUL
 170.100-A1
 
 Agiunta 1: Art. 1 al. 2
-(versiun dal 1. da schaner 2019)
+(versiun dal 1. da schaner 2020)
 
 Las vischnancas èn attribuidas als circuls electorals sco suonda1:
 Circul electoral
@@ -1380,7 +1383,7 @@ Breil
 Val Stussavgia
 Andeer, Casti-Vargistagn, Donat, Farera,
 Lon, Maton, Runtgaglia, Ziràn-Reschen
-Arosa, Maladers
+Arosa
 Grüsch, Schiers
 Seewis
 Scuol
