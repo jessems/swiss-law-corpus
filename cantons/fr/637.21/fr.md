@@ -1,87 +1,56 @@
 ---
 jurisdiction: "FR"
 number: "637.21"
-title: "Beschluss über den Vollzug der Bundesverordnung vom 22. August 1967 und 7. Dezember 1981 über die pauschale Steueranrechnung"
+title: "Ausführungsverordnung zur Bundesverordnung über die pauschale Steueranrechnung"
 lang: "fr"
-version: "1983-05-01"
-source: "https://www.lexfind.ch/tolv/22477/fr"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/637.21/versions/8692/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5124"
-format: "pdf"
+format: "lexwork"
 ---
 
 637.21
-Arrêté d'exécution de l'ordonnance fédérale du 22 août 1967
-et du 7 décembre 1981 relative à l'imputation forfaitaire
-d'impôt
-du 19.04.1983 (version entrée en vigueur le 01.05.1983)
+
+Ordonnance d'exécution de l'ordonnance fédérale relative à l'imputation forfaitaire d'impôts
+
+du 08.09.2020 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'ordonnance fédérale du 22 août 1967/7 décembre 1981 relative à l'im putation forfaitaire d'impôt, ci-après: OCF (dégrèvement des impôts suisses
-en compensation des impôts étrangers non récupérables);
+
+Vu l'ordonnance fédérale du 22 août 1967 relative à l'imputation d'impôts étrangers prélevés à la source (ci-après: OIIE) (dégrèvement des impôts suisses en compensation des impôts étrangers non récupérables);
+
 Sur la proposition de la Direction des finances,
 
 Arrête:
-Art. 1
-1
-La part à charge du canton et des communes au titre de l'imputation forfaitaire d'impôt se répartit proportionnellement au taux de l'impôt sur le revenu
-perçu par le canton et la commune de domicile du requérant (art. 21 OCF).
-Art. 2
-1
-Au surplus, les dispositions de l'arrêté du 19 avril 1983 d'exécution de la
-loi fédérale du 13 octobre 1965 sur l'impôt anticipé sont applicables par
-analogie.
-Art. 3
-1
-Le présent arrêté abroge l'arrêté du 27 octobre 1967 concernant l'imputation forfaitaire d'impôt.
-Art. 4
-1
-La Direction des finances est chargée de l'exécution du présent arrêté.
-2
-Il entre en vigueur le 1er mai 1983.
-3
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
 
-1
+###### Art. 1
 
-637.21
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> Pour les personnes physiques, la part du montant de l'imputation d'impôts étrangers à la charge du canton et des communes se répartit proportionnellement au taux de l'impôt sur le revenu perçu par le canton et la commune de domicile du requérant ou de la requérante (art. 20 al. 2 et 9 al. 1 OIIE)[^1].
 
-Elément touché
+<sup>2</sup> Pour les personnes morales, la part du montant de l'imputation d'impôts étrangers à la charge du canton, des communes et des paroisses se répartit proportionnellement au montant d'impôt sur le bénéfice perçu par le canton, la commune et les paroisses (catholique et réformée) du siège du requérant ou de la requérante (art. 20 al. 2 et 10 al. 1 OIIE)[^2].
 
-19.04.1983
+###### Art. 2
 
-Acte
+<sup>1</sup> La demande pour l'imputation d'impôts étrangers doit être présentée sur une formule spéciale (DA-1, DA-2 ou DA-3).
 
-Type de
-modification
-acte de base
+###### Art. 3
 
-Entrée en
-vigueur
-01.05.1983
+<sup>1</sup> Au surplus, les dispositions de l'arrêté d'exécution de la loi fédérale sur l'impôt anticipé[^3] sont applicables par analogie.
 
-Source (ROF depuis 2002)
+2020_112
 
-Entrée en
-vigueur
-01.05.1983
+# Tableau des modifications – Par date d'adoption
 
-Source (ROF depuis 2002)
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 08.09.2020 | Acte | acte de base | 01.01.2020 | 2020_112 |
 
-BL/AGS 1983 f 162 / d 164
+# Tableau des modifications – Par article
 
-Tableau des modifications – Par article
-Elément touché
-Acte
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 08.09.2020 | 01.01.2020 | 2020_112 |
 
-Type de
-modification
-acte de base
-
-Adoption
-19.04.1983
-
-2
-
-BL/AGS 1983 f 162 / d 164
+[^1]: RS 672.201
+[^2]: RS 672.201
+[^3]: RSF 634.2.11
