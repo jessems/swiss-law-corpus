@@ -1,469 +1,961 @@
 ---
 jurisdiction: "FR"
 number: "834.1.21"
-title: "Ausführungsreglement zum Gesetz vom 20.Mai 1986 für Hilfe an Sonderheime für Behinderte oder Schwererziehbare"
+title: "Reglement über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24407/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/214976/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5471"
 format: "pdf"
 ---
 
 834.1.21
-Règlement d'exécution de la loi du 20 mai 1986 d'aide aux
-institutions spécialisées pour personnes handicapées ou
-inadaptées
-du 01.12.1987 (version entrée en vigueur le 01.01.2003)
+Règlement sur les institutions spécialisées et les familles
+d'accueil professionnelles (RIFAP)
+du 16.12.2019 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi du 20 mai 1986 d'aide aux institutions spécialisées pour personnes
-handicapées ou inadaptées;
-Sur la proposition de la Direction de la santé publique et des affaires sociales et de la Direction de l'instruction publique et des affaires culturelles,
+Vu la Convention intercantonale du 13 décembre 2002 relative aux institutions sociales (CIIS);
+Vu la loi du 16 novembre 2017 sur les institutions spécialisées et les familles
+d'accueil professionnelles (LIFAP);
+Vu l'ordonnance fédérale du 19 octobre 1977 sur le placement d'enfants
+(OPE);
+Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
+1
+
+Compétences
+
 Art. 1
-Champ d'application (loi, art. 1)
+Directions
 1
-Les institutions spécialisées (ci-après: les institutions) sont notamment les
-écoles spéciales, les centres de formation professionnelle spécialisée, les
-ateliers protégés, les ateliers d'occupation, les homes pour personnes handicapées et les maisons accueillant des mineurs placés par mesure éducative.
+Sauf mention contraire du présent règlement, les compétences attribuées à
+une Direction sont exercées:
+a) par la Direction de l'instruction publique, de la culture et du sport dans
+le domaine de la pédagogie spécialisée (ci-après: la DICS);
+b) par la Direction de la santé et des affaires sociales (ci-après: la DSAS)
+dans les autres domaines.
 Art. 2
-Organisation et structures appropriées (loi, art. 2)
+Services
 1
-L'institution doit satisfaire aux exigences suivantes:
-a) son fonctionnement est déterminé par des statuts ou par un règlement
-qui doivent correspondre au but de la loi;
-b) elle exerce son activité et est située sur le territoire fribourgeois;
-c) elle dispose d'un personnel qualifié;
-d) elle est en mesure de donner les traitements appropriés à l'état de la
-personne accueillie;
-e) elle dispose de locaux assurant des conditions de sécurité et de salubrité;
-f)
-elle accueille, dans les limites de ses possibilités, toute personne handicapée, inadaptée ou placée par mesure éducative;
-g) son support juridique est une personne morale qui ne poursuit aucun
-but lucratif;
-
+Sauf mention contraire du présent règlement, les compétences attribuées à
+un service sont exercées:
+a) par le Service de la prévoyance sociale (ci-après: le SPS) pour les institutions spécialisées pour personnes adultes en situation de handicap ou
+souffrant d'addiction, sous réserve des compétences attribuées à la
+lettre c, pour les centres de formation professionnelle spécialisée, pour
+les institutions socio-éducatives pour mineur-e-s et jeunes adultes ainsi
+que pour les institutions médico-thérapeutiques;
 1
 
-Aide aux institutions spécialisées pour handicapés – R
+Institutions spécialisées et familles d'accueil professionnelles – R
 
-h)
-
-834.1.21
-
-elle désigne la personne habilitée à traiter avec la Direction de la santé
-et des affaires sociales (ci-après: la DSAS) toute question en relation
-avec sa gestion et son fonctionnement.
-
-Art. 3
-Effectif minimal (loi, art. 2)
-1
-L'institution doit accueillir en un seul endroit le nombre minimal de personnes suivant:
-a) école spéciale: cinq élèves au bénéfice de mesures de formation scolaire spéciale ou de mesures médicales, accordées par l'assurance-invalidité (AI). Sont réservées les règles sur les effectifs des classes;
-b) centre de formation professionnelle: dix élèves ou pensionnaires au
-bénéfice de mesures de formation professionnelle accordées par l'AI;
-c) home et atelier protégé ou d'occupation: six personnes. De plus les
-trois quarts de l'effectif total doivent bénéficier ou avoir bénéficié
-avant l'âge de la retraite de prestations de l'AI;
-d) maison accueillant des mineurs placés par mesure éducative: six personnes.
-2
-Les homes et ateliers protégés ou d'occupation reconnus peuvent gérer des
-appartements protégés qui doivent accueillir au moins quatre personnes.
-3
-La DSAS peut déroger à ces exigences en cas de besoin, de diminution
-momentanée du nombre de pensionnaires, ou lorsqu'une institution accueille
-des personnes handicapées de l'alcool ou de la drogue pour lesquelles elle
-reçoit, en vue de leur réinsertion professionnelle, des prestations collectives
-de l'AI.
-Art. 4
-Service compétent (loi, art. 5)
-1
-Le service compétent est celui qui, en vertu de la législation spéciale, peut
-ordonner un placement.
-Art. 5
-Excédent des charges d'exploitation (loi, art. 7) – En général
-1
-L'excédent des charges d'exploitation est la différence entre les charges et
-les produits d'exploitation pris en considération.
-
-2
-
-Aide aux institutions spécialisées pour handicapés – R
-
-Art. 6
-
-834.1.21
-
-Excédent des charges d'exploitation (loi, art. 7) – Charges prises
-en considération
-1
-Sont prises en considération les charges suivantes:
-a) les salaires, les charges sociales et les frais de formation du personnel,
-dans les limites arrêtées par la DSAS et par la Direction de l'instruction publique, de la culture et du sport (ci-après: la DICS), dans le do maine de leurs compétences respectives;
-b) les frais résultant des activités éducatives et pédagogiques;
-c) les frais d'alimentation;
-d) les frais d'acquisition du linge de maison et des vêtements professionnels;
-e) les frais de surveillance médicale;
-f)
-les charges générales d'exploitation telles que les achats divers pour le
-ménage, les produits de lessive et de nettoyage, les fournitures d'eau,
-de gaz et d'électricité, les frais de chauffage, les primes d'assurances
-RC, de ménage et de bâtiment, les impôts et les loyers;
-g) les frais de bureau et d'administration;
-h) les frais de transports, d'entretien des véhicules, de déplacements sauf
-les frais de déplacements à l'étranger;
-i)
-l'amortissement
-1.
-des véhicules à raison de 20 % par an pendant cinq ans, de leur
-valeur d'acquisition après déduction de toutes les autres participations;
-2.
-du mobilier et des machines à raison de 10 % par an pendant dix
-ans, de leur valeur d'acquisition après déduction de toutes les
-autres participations;
-3.
-des immeubles à raison de 3 % par an, au maximum de la valeur
-nette figurant au bilan après déduction de toutes les autres participations, jusqu'à complet amortissement. La DSAS peut autoriser, en fin de période d'amortissement, des amortissements supérieurs au taux prévu jusqu'à concurrence d'un montant annuel de
-20'000 francs;
-j)
-les intérêts débiteurs;
-k) les frais d'entretien des installations, du mobilier, des bâtiments et des
-alentours;
-l)
-les salaires des handicapés;
-m) les achats de matières premières et de fournitures pour la fabrication;
-
-3
-
-Aide aux institutions spécialisées pour handicapés – R
-
-834.1.21
-
-n)
-
-les créances impayées lorsque l'institution a utilisé tous les moyens nécessaires à leur recouvrement.
-2
-Ces charges doivent avoir été prévues au budget ou autorisées en cours
-d'année par la DSAS, être réelles et dûment comptabilisées, et résulter d'une
-gestion rationnelle et économique.
-Art. 7
-
-Excédent des charges d'exploitation (loi, art. 7) – Charges exclues
-1
-Les autres charges ne sont pas prises en considération, notamment:
-a) l'argent de poche, les vêtements personnels, les articles de toilette des
-pensionnaires;
-b) les soins médicaux et dentaires;
-c) les primes de caisses-maladie.
-Art. 8
-
-Excédent des charges d'exploitation (loi, art. 7) – Produits pris
-en considération
-1
-Tous les produits, sous réserve de l'article 9, sont pris en considération,
-qu'ils soient réalisés par l'institution elle-même ou par un fonds qui en dé pend.
-2
-Ces produits sont notamment:
-a) les contributions versées par les personnes prises en charge;
-b) les prestations individuelles et collectives fondées sur le droit fédéral;
-c) les contributions versées par d'autres cantons pour les personnes domiciliées sur leur territoire;
-d) le rendement de la fortune;
-e) le produit de la vente d'objets fabriqués;
-f)
-les remboursements par ou pour le personnel en contrepartie de prestations en nature ou sous la forme d'indemnités pour perte de salaire en
-cas d'accident, de maladie ou de service militaire;
-g) les loyers.
-3
-Tous les produits réalisés doivent figurer dans les comptes.
-Art. 9
-
-Excédent des charges d'exploitation (loi, art. 7) – Produits exclus
-1
-Ne sont pas pris en considération les produits suivants:
-a) les dons et legs;
-b) les collectes et autres recettes de même nature;
-4
-
-Aide aux institutions spécialisées pour handicapés – R
+b)
 
 c)
 
+2
+2.1
+
 834.1.21
 
-la part des subventions fédérales versée pour la constitution de fonds
-de réserves.
+par le Service de l'enseignement spécialisé et des mesures d'aide (ciaprès: le SESAM) pour les institutions relevant de la pédagogie spécialisée;
+par le Service du médecin cantonal (ci-après: le SMC) pour l'analyse
+des besoins, la planification et la coordination de l'offre de prestations
+des institutions pour personnes souffrant d'addiction.
+Dispositions communes aux institutions spécialisées
+Prestations institutionnelles
 
-Art. 10
+Art. 3
+Prestations résidentielles (art. 2 al. 1 LIFAP)
+1
+Sont considérés comme prestations résidentielles:
+a) pour personnes adultes en situation de handicap et pour personnes souffrant d'addiction:
+1.
+les homes avec ou sans occupation;
+2.
+les logements décentralisés;
+3.
+les ateliers de production, d'occupation ou en entreprise;
+4.
+les centres de jour;
+b) pour mineur-e-s et jeunes adultes en situation de handicap:
+1.
+les prestations définies par la loi sur la pédagogie spécialisée;
+c)
 
-Excédent des charges d'exploitation (loi, art. 7) – Montant définitif; acomptes
+d)
+
+2.
+les centres de formation professionnelle spécialisée;
+pour mineur-e-s et jeunes adultes nécessitant des mesures socio-éducatives:
+1.
+les foyers;
+2.
+les logements décentralisés;
+3.
+les structures de jour;
+pour mineur-e-s et jeunes adultes nécessitant des mesures médico-thérapeutiques:
+1.
+les centres thérapeutiques.
+
+Art. 4
+Prestations ambulatoires (art. 2 al. 2 LIFAP)
 1
-Le montant définitif de l'excédent des charges pris en compte est détermi né sur la base des comptes annuels.
+Les prestations ambulatoires sont les prestations socio-éducatives, socio-pédagogiques et socio-professionnelles fournies par une institution au domicile
+d'une personne ou sur son lieu de travail, de formation, d'occupation ou de résidence.
+
 2
-Des acomptes sont versés en cours d'année à concurrence du 80 % de l'excédent des charges budgétaires arrêté par la DSAS.
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+2.2
+
+834.1.21
+
+Analyse des besoins, planification et coordination de l'offre
+de prestations
+
+Art. 5
+Analyse des besoins (art. 3 al. 1 LIFAP)
+1
+L'analyse des besoins se fonde en particulier sur:
+a) le recensement auprès des institutions spécialisées;
+b) le taux d'institutionnalisation;
+c) les données issues du dispositif d'indication;
+d) l'évolution démographique;
+e) les données statistiques des partenaires du dispositif institutionnel.
+2
+Les services compétents procèdent à l'analyse des besoins pour les prestations institutionnelles et élaborent les documents nécessaires aux commissions de planification.
+Art. 6
+Planification de l'offre de prestations (art. 3 al. 1 LIFAP)
+1
+La planification de l'offre de prestations institutionnelles détermine les prestations résidentielles et ambulatoires à développer pour couvrir les besoins de
+la population domiciliée dans le canton.
+2
+Elle tient compte des différents districts et des régions linguistiques ainsi
+que de l'offre de prestations résidentielles extracantonales.
 3
-A la fin de chaque trimestre, la DSAS répartit entre les communes la moitié des contributions des pouvoirs publics. La part due par chaque commune
-est portée au débit de son compte auprès de l'Administration des finances.
-Art. 11
-Placement hors du canton (loi, art. 8)
+La planification est portée à la connaissance des milieux concernés au minimum six mois avant le début de la période considérée.
+Art. 7
+Coordination de l'offre de prestations (art. 4 al. 1, 2 et 3 LIFAP)
 1
-La demande d'autorisation d'un placement hors du canton doit être présentée par écrit à la DSAS. Le placement ne peut être effectué qu'une fois l'autorisation octroyée.
+Les services compétents collaborent entre eux et avec les fournisseurs de
+prestations pour mettre à la disposition des personnes les prestations répondant de manière adéquate à leurs besoins.
 2
-Sont réservés les placements urgents ordonnés par le juge.
+Ils veillent à faciliter aux personnes la transition entre les différentes prestations au sein du réseau institutionnel, de même qu'entre les institutions et le
+milieu familial, scolaire et professionnel.
 3
-La DSAS peut demander l'avis de personnes qualifiées lorsqu'elle est saisie d'une requête de placement hors du canton.
-Art. 12
-Budget; comptabilité (loi, art. 10)
-1
-L'institution doit présenter son budget dans le délai fixé par la DSAS.
-2
-L'institution tient une comptabilité selon un plan comptable arrêté par la
+Ils élaborent, à l'attention de la Commission de coordination du dispositif
+institutionnel (art. 8), des propositions en vue de combler d'éventuelles lacunes dans l'offre de prestations.
+Art. 8
+
+Commission de coordination du dispositif institutionnel
+(art. 4 al. 3 et 4 LIFAP)
+
+La Commission de coordination du dispositif institutionnel est rattachée à la
 DSAS.
-3
-Elle remet, à la DSAS, chaque année jusqu'au 30 avril, le bilan et le
-compte d'exploitation, le rapport de révision et le rapport d'activité.
-4
-Elle fournit les renseignements statistiques demandés par la DSAS.
-5
-La DSAS peut avoir accès, en tout temps, à la comptabilité de l'institution.
-Art. 13
-Procédure de reconnaissance et retrait (loi, art. 11)
 1
-La demande de reconnaissance est présentée au moyen d'une formule éta blie par la DSAS.
-2
-La demande de reconnaissance est déposée auprès de la DSAS jusqu'au 31
-mars. L'institution pourra être reconnue dès le 1er janvier de l'année suivante.
+
 3
-La DSAS demande le préavis de la DICS lorsque celle-ci est concernée.
 
-5
-
-Aide aux institutions spécialisées pour handicapés – R
+Institutions spécialisées et familles d'accueil professionnelles – R
 
 834.1.21
 
+Elle est composée de onze à treize membres représentant, en particulier, les
+Directions et services compétents, l'Administration des finances, les communes, l'association faîtière des institutions spécialisées (INFRI) ainsi que
+d'autres prestataires de services.
+3
+Elle est présidée par le conseiller ou la conseillère d'Etat en charge de la
+DSAS, et la vice-présidence est assurée par le conseiller ou la conseillère
+d'Etat en charge de la DICS.
+2
+
+2.3
+
+Autorisation d'exploiter
+
+Art. 9
+Capacité d'accueil (art. 5 al. 1 LIFAP)
+1
+La capacité d'accueil des prestations résidentielles définies à l'article 3 s'entend en termes de places occupées par une ou plusieurs personnes.
+2
+Ne sont pas soumises à une autorisation d'exploiter les structures offrant:
+a) un accueil temporaire de moins de trois mois par année;
+b) un accueil périodique qui n'excède pas huit heures par jour ou quarantehuit heures par séjour;
+c) un accueil soumis à la loi sur les établissements publics.
+3
+La Direction compétente peut admettre d'autres exceptions.
+Art. 10
+Locaux et équipement (art. 5 al. 2 let. a LIFAP)
+1
+Les Directions compétentes élaborent des directives communes relatives
+aux exigences d'hygiène et de sécurité des locaux et de l'équipement.
+Art. 11
+Concept d'accompagnement (art 5. al. 2 let. b LIFAP)
+1
+Le concept d'accompagnement décrit les activités développées par l'institution.
+2
+Il expose notamment:
+a) la mission de l'institution;
+b) son offre de prestations;
+c) l'approche socio-éducative, pédagogique, socio-pédagogique ou médico-thérapeutique qui fonde son activité.
+3
+Les documents suivants doivent être joints au concept d'accompagnement:
+a) les statuts du support juridique;
+b) le règlement de l'institution;
+c) l'organigramme de l'institution.
+
 4
 
-La décision de la DSAS précise l'étendue et la durée de la reconnaissance.
-Celle-ci se renouvelle tacitement pour une même période, sauf décision
-contraire de la DSAS. Cette décision est communiquée 6 mois au moins
-avant l'échéance de la reconnaissance.
-5
-Lorsque les conditions de la reconnaissance ne sont plus remplies, la
-DSAS adresse, à l'institution, un avertissement avant de prononcer son re trait.
-Art. 14
-Surveillance (loi, art. 12)
-1
-La DSAS est compétente en particulier dans les domaines suivants:
-a) les budgets et les comptes des institutions;
-b) le calcul des subventions cantonales;
-c) la gestion financière de services éducatifs itinérants rattachés à une
-institution;
-d) le préavis pour l'engagement du personnel thérapeutique et éducatif;
-e) les relations avec l'Office fédéral des assurances sociales.
-2
-La DICS est compétente dans les domaines suivants:
-a) la création et la suppression de classes;
-b) l'effectif des classes, sous réserve des prescriptions fédérales;
-c) le placement des élèves;
-d) les programmes et les moyens d'enseignement;
-e) le calendrier scolaire;
-f)
-la formation et le perfectionnement des maîtres;
-g) la délivrance des diplômes et la reconnaissance des équivalences;
-h) l'engagement des maîtres des classes spéciales relevant des communes
-et la classification de ces maîtres;
-i)
-la reconnaissance de la formation des maîtres, des psychologues et des
-orthophonistes;
-j)
-la dotation en personnel pédagogique;
-k) l'aspect pédagogique de services éducatifs itinérants rattachés à une
-institution.
-Art. 15
-Décision de l'institution (loi, art. 13 al. 1)
-1
-L'institution doit motiver sa décision de refuser une admission et la notifier par écrit à l'intéressé ou à son représentant légal, avec l'indication des
-voies de droit.
-6
+Institutions spécialisées et familles d'accueil professionnelles – R
 
-Aide aux institutions spécialisées pour handicapés – R
+834.1.21
+
+Art. 12
+Autres exigences (art. 5 al. 2 LIFAP)
+1
+Doivent être joints à la demande d'autorisation:
+a) un document exposant les critères de qualité à remplir par l'institution et
+les modalités de leur contrôle;
+b) le curriculum vitæ et les attestations de formation de la ou des personnes dirigeant l'institution;
+c) un document attestant qu'un extrait spécial du casier judiciaire, au sens
+de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent, est requis de l'ensemble
+du personnel afin de vérifier son aptitude à travailler avec les bénéficiaires de prestations de l'institution; est réservé l'article 56;
+d) les plans des locaux et le dossier de l'Etablissement cantonal d'assurance des bâtiments;
+e) pour les institutions socio-éducatives pour mineur-e-s et jeunes adultes,
+l'autorisation d'accueil au sens de l'OPE.
+Art. 13
+Procédure (art. 5 al. 2 et 3 LIFAP)
+1
+La demande d'autorisation d'exploiter est adressée par écrit au service compétent, accompagnée des documents requis aux articles 11 et 12.
+2
+Le service compétent requiert le préavis des autres services concernés en
+vue de l'élaboration d'un projet de décision à l'intention de la Direction compétente qui rend la décision.
+Art. 14
+Surveillance et contrôle (art. 5 et 28 LIFAP)
+1
+La Direction compétente veille à ce que les conditions d'octroi de l'autorisation d'exploiter soient respectées.
+2
+Le service compétent effectue les contrôles nécessaires à cet effet.
+2.4
+
+Reconnaissance
+
+Art. 15
+Critères de qualité (art. 6 al. 2 let. a LIFAP)
+1
+Les critères de qualité auxquels doit répondre l'institution en vue de la reconnaissance ont en particulier trait:
+a) à son organisation;
+b) à son offre de prestations;
+c) aux droits des bénéficiaires de prestations.
+2
+Les critères de qualité et les modalités de leur contrôle sont définis par le
+service compétent.
+5
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
 
 Art. 16
+Critères de formation (art. 6 al. 2 let. a LIFAP)
+1
+Les exigences de formation sont définies pour chaque institution dans la
+convention-cadre, en fonction de son offre de prestations.
+2
+Dans les institutions pour personnes adultes en situation de handicap ou
+souffrant d'addiction, la moitié du personnel d'accompagnement doit en principe être au bénéfice d'une formation achevée dans le domaine socio-éducatif.
+3
+Sont en particulier réservés les critères de formation exigés par la législation
+spéciale cantonale ou fédérale pour les institutions relevant de la pédagogie
+spécialisée et les institutions socio-éducatives ainsi que les normes relatives
+aux prestataires admis à pratiquer à la charge de l'assurance obligatoire des
+soins.
+4
+Les institutions établissent un concept de formation continue et de perfectionnement professionnel pour leur personnel.
+Art. 17
+Critères de gestion (art. 6 al. 2 let. a LIFAP)
+1
+L'institution doit être gérée selon les principes de l'utilisation économe et efficace des fonds.
+2
+Elle ne doit pas poursuivre de but lucratif.
+Art. 18
+Convention-cadre (art. 6 al. 2 let. d LIFAP)
+1
+La convention-cadre précise en particulier:
+a) les bases légales;
+b) le support juridique;
+c) le mandat attribué à l'institution;
+d) les exigences en matière de qualité et les modalités de surveillance y relatives;
+e) les exigences relatives aux niveaux de formation du personnel qualifié;
+f)
+les principes relatifs au calcul et au versement de la subvention;
+g) les modalités de résolution des litiges relatifs à l'interprétation ou à
+l'exécution de la convention-cadre.
+2
+La convention-cadre est conclue entre la Direction compétente et l'institution.
+Art. 19
+Procédure (art. 6 LIFAP)
+1
+La demande de reconnaissance est faite par écrit auprès du service compétent.
+
+6
+
+Institutions spécialisées et familles d'accueil professionnelles – R
 
 834.1.21
 
-… (droit transitoire devenu sans objet)
-
-Art. 17
-Dispositions transitoires et finales – Abrogations
-1
-Sont abrogés:
-a) l'arrêté du 10 décembre 1973 confiant à la Direction de la santé publique et des affaires sociales la surveillance des institutions spéciali sées pour enfants et adolescents et le contrôle de leur subventionne ment;
-b) l'arrêté du 22 décembre 1981 fixant les règles budgétaires générales
-relatives aux demandes de subventionnement pour l'exploitation des
-établissements et maisons d'éducation spécialisés;
-c) l'arrêté du 23 décembre 1986 fixant les subsides de l'Etat et des com munes pour la formation scolaire spéciale des enfants invalides.
-Art. 18
-Dispositions transitoires et finales – Entrée en vigueur
-1
-Ce règlement entre en vigueur le 1 er janvier 1988.
+La reconnaissance se renouvelle tacitement pour une durée de cinq ans, sauf
+décision contraire de la Direction compétente communiquée six mois au
+moins avant l'échéance de la reconnaissance.
+3
+Lorsque les conditions de la reconnaissance ne sont plus remplies, la Direction compétente adresse à l'institution un avertissement écrit et lui impartit un
+délai raisonnable pour remédier aux manquements. Si, à l'échéance du délai,
+l'institution n'a pas pris les mesures nécessaires, la Direction compétente prononce le retrait de la reconnaissance.
 2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+
+Art. 20
+Surveillance et contrôle (art. 6 et 28 LIFAP)
+1
+La Direction compétente veille à ce que les conditions d'octroi de la reconnaissance d'une institution soient respectées.
+2
+Le service compétent effectue les contrôles nécessaires à cet effet.
+2.5
+
+Financement
+
+Art. 21
+Déficit d'exploitation (art. 7 al. 1 LIFAP)
+1
+Le déficit d'exploitation admis par l'Etat résulte de la différence entre les
+charges et les produits d'exploitation pris en considération par la Direction
+compétente.
+2
+Les charges et les produits sont déterminés conformément au plan comptable convenu ensemble par les Directions compétentes.
+3
+Les charges doivent avoir été prévues au budget ou autorisées en cours d'année par le service compétent, être réelles et dûment comptabilisées et résulter
+d'une gestion rationnelle et économique.
+4
+Tous les produits réalisés doivent figurer dans les comptes.
+5
+Le montant définitif du déficit d'exploitation admis par l'Etat est déterminé
+sur la base des comptes annuels révisés par un organe agréé.
+Art. 22
+Charges (art. 7 al. 1 LIFAP)
+1
+Peuvent être considérées les charges suivantes:
+a) les salaires, les indemnités et les charges sociales du personnel ainsi que
+des bénéficiaires de prestations, sous déduction des allocations pour
+perte de gain;
+b) les autres charges du personnel, les frais et honoraires de tiers ainsi que
+les frais résultant des activités éducatives, pédagogiques et thérapeutiques;
+c) le matériel de soins;
 
 7
 
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+d)
+e)
+f)
+
 834.1.21
 
-Aide aux institutions spécialisées pour handicapés – R
+les frais d'alimentation;
+les frais de ménage;
+les frais d'entretien et de réparation, notamment les frais pour l'entretien
+des bâtiments et des alentours n'apportant pas de plus-value aux bâtiments;
+g) les charges financières et les loyers;
+h) les amortissements calculés de manière linéaire sur la valeur d'acquisition, après déduction de toutes les autres subventions et contributions, à
+raison de:
+1.
+3 % par an pour les immeubles, à l'exclusion des terrains,
+2.
+10 % par an pour le mobilier et les machines,
+3.
+20 % par an pour les véhicules,
+4.
+25 % par an pour les systèmes informatiques et de communication;
+i)
+les frais d'énergie et d'eau;
+j)
+les frais pour le matériel scolaire et le matériel de formation des bénéficiaires de prestations ainsi que les frais de loisirs;
+k) les frais de bureau et d'administration, notamment les créances impayées lorsque l'institution a utilisé tous les moyens nécessaires à leur
+recouvrement;
+l)
+l'outillage et le matériel pour les ateliers;
+m) les autres charges d'exploitation, notamment les primes d'assurances, les
+taxes et frais de transport, à l'exclusion des frais de transports à l'étranger.
+2
+Ne sont pas considérés dans les charges:
+a) les montants attribués à des provisions;
+b) l'argent de poche, les frais des vêtements personnels et les articles de
+toilette des bénéficiaires de prestations;
+c) les frais de soins médicaux et dentaires;
+d) les primes d'assurance-maladie;
+e) les frais relatifs aux cadeaux et autres avantages offerts au personnel.
+3
+Le calcul de la valeur d'acquisition des immeubles existants est déterminé
+sur la base d'une directive commune établie par les Directions compétentes.
+4
+Sont réservées les dispositions particulières de la législation sur la pédagogie spécialisée.
 
+8
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
+
+Art. 23
+Produits (art. 7 al. 1 LIFAP)
+1
+Peuvent être considérés les produits suivants:
+a) les contributions versées par les bénéficiaires de prestations ainsi que
+par les débiteurs et débitrices de leur obligation d'entretien;
+b) les revenus découlant des services fournis aux bénéficiaires de prestations;
+c) les revenus issus de la vente de produits ou de services fournis à des
+tiers;
+d) les frais et débours facturés aux bénéficiaires de prestations;
+e) les revenus des loyers et intérêts du capital;
+f)
+les revenus d'exploitation annexes;
+g) les revenus de prestations diverses fournies au personnel et à des tiers;
+h) les contributions versées par d'autres cantons pour les personnes domiciliées sur leur territoire;
+i)
+les contributions versées par la Confédération, les communes ou toute
+autre organisation.
+2
+Ne sont pas considérés dans les produits:
+a) les dons et les legs;
+b) les collectes et autres recettes de même nature réservées à des activités
+et/ou des infrastructures qui profitent aux bénéficiaires de prestations.
+3
+Sont réservées les dispositions particulières de la législation sur la pédagogie spécialisée.
+Art. 24
+Investissements mobiliers (art. 7 al. 2 LIFAP)
+1
+Les pouvoirs publics subventionnent les frais d'investissement pour le mobilier, les machines, les véhicules ainsi que pour les systèmes informatiques et
+de communication par la prise en compte des charges d'amortissement et de
+l'intérêt dans les comptes d'exploitation.
+2
+On entend par investissement tout achat d'un montant supérieur à
+3000 francs par objet ou groupe d'objets de même nature qui doit être activé
+au bilan.
+Art. 25
+Investissements immobiliers (art. 7 al. 3 LIFAP)
+1
+La contribution des pouvoirs publics aux coûts d'un investissement immobilier n'excède pas 80 % de son coût total.
+
+9
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
+
+La Direction compétente arrête le coût de l'investissement déterminant les
+charges d'intérêt et d'amortissement subventionnées par les pouvoirs publics,
+en tenant compte en particulier:
+a) des subventions accordées précédemment pour le parc immobilier;
+b) des apports pouvant résulter de la vente de biens immobiliers appartenant au support juridique de l'institution ou à la personne juridique
+ayant pour mission de financer l'institution;
+c) de la valeur du terrain calculée selon les règles arrêtées par ordonnance
+séparée;
+d) des subventions accordées par la Confédération.
+3
+Si le support juridique de l'institution ou une personne juridique ayant pour
+mission de financer l'institution ne dispose pas de fonds propres suffisants,
+l'Etat peut déroger à l'alinéa 1 en prenant en charge tout ou partie du solde du
+coût de l'investissement.
+2
+
+Art. 26
+Procédure budgétaire (art. 7 al. 4 LIFAP)
+1
+L'institution soumet annuellement son budget à la Direction compétente,
+conformément aux directives établies par le service compétent.
+2
+Le service compétent contrôle le caractère économique des prestations de
+l'institution en procédant à l'analyse détaillée de son budget.
+3
+Il définit avec la direction de l'institution le budget qui servira de référence
+pour déterminer la subvention des pouvoirs publics et établit, à l'attention de
+la Direction compétente, le projet de contrat de prestations conformément à
+l'article 28.
+Art. 27
+Versement de la subvention (art. 7 al. 4 LIFAP)
+1
+La subvention des pouvoirs publics est versée en cours d'année sous forme
+d'acomptes, jusqu'à concurrence de 80 % du déficit d'exploitation admis dans
+le contrat de prestations.
+2
+A la fin de chaque trimestre, le service compétent répartit entre les communes la part des contributions des pouvoirs publics qui est à leur charge.
+Art. 28
+Contrat de prestations (art. 7 al. 4 LIFAP)
+1
+Le contrat de prestations précise les modalités de calcul et de versement de
+la subvention cantonale annuelle, en particulier:
+a) les prestations et le nombre de places ou de classes subventionnées;
+b) le nombre d'équivalents plein-temps;
+c) le prix de revient par unité.
+10
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
+
+La Direction compétente peut exiger de l'institution la remise des statistiques et des indicateurs qu'elle juge nécessaires à son analyse.
+2
+
+Art. 29
+Décompte final de subvention (art. 7 al. 4 LIFAP)
+1
+L'institution soumet annuellement ses comptes révisés ainsi que son rapport
+d'activité à la Direction compétente, conformément aux directives établies par
+le service compétent.
+2
+Le service compétent procède à l'analyse des comptes et établit le décompte
+final de subvention.
+3
+La Direction compétente peut avoir accès, en tout temps, à la comptabilité
+de l'institution.
+Art. 30
+Prestations d'institutions situées hors canton (art. 7 al. 5 LIFAP)
+1
+Lorsqu'une personne bénéficie de prestations d'une institution située dans un
+autre canton, les pouvoirs publics prennent en charge leur coût total, après
+déduction de la contribution du ou de la bénéficiaire ou de la personne débitrice de son obligation d'entretien.
+2
+La prise en charge du coût d'une prestation par les pouvoirs publics doit
+faire l'objet d'une demande préalable de garantie financière auprès de l'office
+de liaison désigné conformément à la CIIS ou, dans les situations d'urgence,
+dans un délai de quatorze jours à compter du premier jour de placement.
+3
+Sont applicables au surplus les dispositions des directives d'application de la
+CIIS.
+Art. 31
+Contribution des bénéficiaires de prestations (art. 8 LIFAP)
+1
+La contribution au coût de l'accompagnement des bénéficiaires de prestations domiciliés dans le canton est fixée par arrêté séparé.
+3
+
+Institutions spécialisées reconnues pour personnes adultes
+en situation de handicap
+
+3.1 Bénéficiaires de prestations
+Art. 32
+Autorisation provisoire (art. 11 al. 3 LIFAP)
+1
+La personne qui, dans l'attente de l'octroi d'une rente d'invalidité, souhaite
+bénéficier provisoirement de prestations institutionnelles doit soumettre au
+SPS:
+a) un document résumant son contexte et son parcours de vie et justifiant
+la demande de prestations institutionnelles;
+11
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
+
+b)
+
+une copie du courrier attestant qu'une demande de prestations a été déposée auprès de l'Office cantonal de l'assurance-invalidité (ci-après:
+l'Office AI);
+c) une attestation d'un ou d'une médecin autorisé-e à pratiquer, faisant état
+d'une altération significative et présumée durable de sa santé et démontrant la nécessité d'un octroi anticipé de prestations institutionnelles en
+raison de l'état de santé actuel de la personne et de sa situation personnelle;
+d) les coordonnées de son ou de sa médecin traitant-e.
+2
+Le SPS peut demander au SMC un avis médical relatif à la demande d'autorisation provisoire; au besoin, le SPS peut solliciter une expertise externe.
+3
+Il peut requérir auprès de l'Office AI des informations relatives à l'évolution
+de la demande de prestations d'invalidité en cours, avec le consentement écrit
+et éclairé de la personne ou de son représentant ou de sa représentante légal-e.
+4
+La DSAS ne peut autoriser la personne à bénéficier provisoirement de prestations d'une institution pour personnes adultes en situation de handicap que
+si aucune autre prestation susceptible de répondre à ses besoins n'a pu être indiquée par un autre dispositif que celui qui est prévu pour les personnes
+adultes en situation de handicap.
+Art. 33
+
+Autorisation de solliciter des prestations institutionnelles
+(art. 12 LIFAP)
+1
+La personne qui requiert d'être mise au bénéfice d'une autorisation de solliciter des prestations institutionnelles doit soumettre au SPS:
+a) un document résumant son contexte et son parcours de vie et justifiant
+la demande de prestations institutionnelles;
+b) une copie de la décision exécutoire de l'Office AI attestant que l'octroi
+d'une rente d'invalidité a été refusé;
+c) une attestation d'un ou d'une médecin autorisé-e à pratiquer, faisant état
+d'une altération significative et présumée durable de sa santé et démontrant la nécessité d'un octroi de prestations institutionnelles en raison de
+l'état de santé actuel de la personne et de sa situation personnelle;
+d) les coordonnées de son ou de sa médecin traitant-e.
+2
+Si la demande d'autorisation concerne une prestation d'occupation institutionnelle, la personne requérante doit aussi fournir les documents attestant
+qu'elle a bénéficié de l'aide sociale matérielle durant le nombre d'années exigées à l'article 12 al. 2 LIFAP.
+
+12
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
+
+Le SPS peut transmettre l'attestation médicale au SMC pour avis; au besoin,
+le SPS peut solliciter une expertise externe.
+3
+
+Art. 34
+Réclamation (art. 11 al. 3 et art. 12 LIFAP)
+1
+Les décisions relatives au refus d'une autorisation provisoire ou d'une autorisation de solliciter des prestations institutionnelles sont sujettes à réclamation auprès de la DSAS dans les trente jours dès leur communication.
+2
+La réclamation est écrite. Elle est brièvement motivée et contient les conclusions du réclamant ou de la réclamante.
+3
+La décision sur réclamation est sujette à recours conformément au code de
+procédure et de juridiction administrative.
+3.2 Evaluation des besoins et indication
+Art. 35
+Consentement (art. 13 al. 2 LIFAP)
+1
+Avant l'évaluation de ses besoins et après avoir reçu toutes les informations
+y relatives, la personne en situation de handicap ou son représentant ou sa représentante légal-e sont invités à donner leur consentement écrit afin que les
+données de la personne en situation de handicap puissent être transmises:
+a) au SPS pour validation de la proposition de prestations ainsi qu'à des
+fins statistiques;
+b) aux institutions chargées de la mise en place des prestations indiquées.
+2
+Les personnes mentionnées à l'alinéa 1 sont informées du fait qu'elles
+peuvent à tout moment demander par écrit au SPS l'effacement et la destruction de tout ou partie de leurs données.
+Art. 36
+Dépôt de la demande d'évaluation des besoins (art. 13 LIFAP)
+1
+La personne qui requiert l'évaluation de ses besoins doit fournir les informations suivantes:
+a) coordonnées personnelles (nom, prénom(s), adresse, numéro de téléphone, domicile légal, date de naissance, genre, langue de référence);
+b) existence ou non d'une curatelle (type de curatelle);
+c) nature de l'altération des fonctions (fonctions cognitives, physiques,
+psychiques ou sensorielles) et spécificités;
+d) besoins de la personne (compétences et attentes);
+e) besoins en soins particuliers;
+f)
+éventuels moyens auxiliaires;
+g) existence d'une rente de l'assurance-invalidité.
+13
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
+
+La personne peut transmettre d'autres informations permettant de préciser
+l'évaluation de ses besoins.
+2
+
+Art. 37
+Proposition de prestations (art. 14 LIFAP)
+1
+Sur la base des résultats de l'évaluation, une proposition de prestations est
+faite à la personne.
+2
+En cas d'acceptation de la proposition, celle-ci est transmise au SPS pour
+validation.
+3
+En cas de désaccord sur la proposition de prestations, le dossier d'évaluation
+est transmis au SPS pour examen et nouvelle proposition de prestations.
+Art. 38
+Validation de la proposition de prestations (art. 14 LIFAP)
+1
+Le SPS valide la proposition de prestations choisie par la personne lorsque
+celle-ci correspond aux résultats de l'évaluation de ses besoins.
+Art. 39
+Refus de validation (art. 14 LIFAP)
+1
+Si la prestation choisie ne correspond pas aux résultats de l'évaluation des
+besoins de la personne, le SPS élabore un projet de décision à l'intention de la
+DSAS notifiant le refus de prendre en charge les coûts de la prestation.
+2
+Si le choix de la prestation porte sur une institution située hors du canton et
+que cette même prestation soit disponible dans le canton à un coût inférieur,
+la DSAS peut exceptionnellement, si les circonstances le justifient, limiter la
+participation financière des pouvoirs publics.
+3
+La décision de la DSAS peut faire l'objet d'un recours auprès du Tribunal
+cantonal, conformément aux règles du code de procédure et de juridiction administrative.
+Art. 40
+Protection des données (art. 14 al. 2 LIFAP)
+1
+L'accès par procédure d'appel aux données récoltées au moyen de l'outil
+d'évaluation est soumis à l'autorisation de la DSAS.
+2
+Seuls les organes mentionnés à l'article 13 al. 3 LIFAP ont accès aux données nécessaires à l'accomplissement de leurs tâches.
+3
+Les données relatives à la personne sont systématiquement détruites cinq
+ans après clôture de son dossier.
+
+14
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+3.3
+
+834.1.21
+
+Accompagnement de la personne en situation de handicap
+
+Art. 41
+Projet pédagogique (art. 15 LIFAP)
+1
+Les objectifs généraux et les modalités de l'accompagnement définis dans le
+contrat sont complétés par des objectifs spécifiques et par les modes d'intervention et d'évaluation mis en œuvre pour atteindre ces objectifs.
+2
+Les objectifs spécifiques et les modes d'intervention et d'évaluation sont élaborés en collaboration avec la personne en situation de handicap et font l'objet d'une communication au représentant ou à la représentante légal-e.
+3
+Les objectifs généraux et les modalités de l'accompagnement sont réexaminés au moins tous les cinq ans et adaptés aux compétences et aux besoins de
+la personne en situation de handicap.
+4
+Les objectifs spécifiques et les modes d'intervention et d'évaluation sont revus au moins tous les deux ans.
+5
+L'institution met en place les outils nécessaires permettant de documenter
+l'accompagnement réellement fourni à la personne et de vérifier son adéquation par rapport aux objectifs fixés.
+Art. 42
+Evaluation de l'accompagnement (art. 15 LIFAP)
+1
+L'accompagnement fourni à la personne en situation de handicap fait l'objet
+d'une évaluation périodique au moyen de l'outil déterminé par la DSAS.
+3.4
+
+Autres dispositions
+
+Art. 43
+Procédure de conciliation (art. 16 LIFAP)
+1
+L'institution et la personne en situation de handicap peuvent saisir la Commission de surveillance des professions de la santé et des droits des patients
+et patientes (ci-après: la Commission de surveillance) pour une procédure de
+conciliation:
+a) en cas d'échec de la procédure interne de conciliation;
+b) si le recours direct à l'instance externe se justifie.
+2
+Sont applicables au surplus les dispositions de la loi sur la santé et de l'ordonnance réglant la composition et l'organisation de la Commission de surveillance.
+Art. 44
+
+Commission de planification de l'offre de prestations institutionnelles pour adultes en situation de handicap (art. 17 LIFAP)
+
+La Commission de planification de l'offre de prestations institutionnelles
+pour adultes en situation de handicap est rattachée à la DSAS.
+1
+
+15
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
+
+2
+
+La Commission est présidée par le ou la chef-fe de service du SPS.
+
+4
+
+Autres institutions spécialisées reconnues et familles d'accueil
+professionnelles
+
+4.1 Législation spéciale
+Art. 45
+
+Institutions spécialisées reconnues pour mineur-e-s et jeunes
+adultes en situation de handicap (art. 18 et 19 LIFAP)
+1
+Outre les articles de la section 1 du présent règlement, sont applicables aux
+institutions pour personnes mineures et jeunes adultes en situation de handicap les dispositions de la législation spéciale sur la pédagogie spécialisée.
+Art. 46
+
+Institutions spécialisées reconnues pour personnes souffrant d'addiction (art. 20, 21 et 22 LIFAP)
+1
+Est applicable à l'évaluation des besoins des personnes souffrant d'addiction
+l'article 7 de l'ordonnance du 12 avril 2016 sur les stupéfiants.
+2
+Les tâches de planification de l'offre et de coordination des prestations prévues par l'article 22 LIFAP sont confiées à la Commission cantonale des addictions.
+4.2
+
+Institutions socio-éducatives reconnues pour mineur-e-s et jeunes
+adultes
+
+Art. 47
+Droit d'être entendu (art. 23 LIFAP)
+1
+La personne mineure est entendue et tenue informée avant et après toute décision la concernant, dans un cadre adapté, et son opinion est prise en considération compte tenu de son âge et de son degré de maturité.
+Art. 48
+
+Placements de mineur-e-s sans mandat officiel de la justice
+(art. 23 al. 2 LIFAP)
+1
+La personne mineure ne peut être placée sans mandat officiel de la justice
+qu'avec son consentement écrit et celui de son représentant ou de sa représente légal-e.
+2
+Le placement est organisé par le Service de l'enfance et de la jeunesse (ciaprès: le SEJ) pour une durée maximale de six mois.
+3
+Il peut être prolongé de trois mois au plus si:
+a) la personne mineure et son représentant ou sa représentante légal-e y
+ont consenti;
+16
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
+
+b) sa nécessité est établie par un rapport du SEJ.
+4
+La poursuite du placement d'une personne mineure au-delà de neuf mois
+n'est possible que moyennant une approbation de l'Autorité de protection de
+l'enfant et de l'adulte.
+Art. 49
+
+Admission de jeunes adultes sans décision de la justice
+(art. 23 al. 2 LIFAP)
+1
+L'admission du ou de la jeune adulte sans décision de la justice n'est possible que pour des motifs socio-éducatifs.
+2
+La demande d'admission fait l'objet d'une approbation par le SPS.
+3
+Les critères d'approbation sont adoptés par la DSAS.
+Art. 50
+
+Commission de planification de l'offre de prestations institutionnelles pour mineur-e-s et jeunes adultes (art. 24 LIFAP)
+1
+La Commission de planification de l'offre de prestations institutionnelles
+pour mineur-e-s et jeunes adultes est rattachée à la DSAS.
+2
+La Commission est présidée par le ou la chef-fe de service du SPS.
+4.3
+
+Familles d'accueil professionnelles
+
+Art. 51
+Exigences (art. 25 et 26 LIFAP)
+1
+Pour pouvoir bénéficier d'une reconnaissance en tant que famille d'accueil
+professionnelle, le couple éducatif doit être au bénéfice d'une expérience en
+tant que famille d'accueil non professionnelle d'au moins deux ans et avoir
+fait l'objet d'une évaluation par le SEJ.
+2
+L'un des membres du couple éducatif dispose au minimum:
+a) d'un certificat fédéral de capacité d'assistant socio-éducatif ou
+b) d'un autre certificat fédéral de capacité ainsi que d'une expérience professionnelle d'au moins cinq ans dans le domaine socio-éducatif.
+3
+La famille d'accueil professionnelle doit être rattachée à une association ou
+à une fondation.
+4
+Le remplacement du couple éducatif doit être assuré par une personne répondant aux exigences de formation de l'alinéa 2.
+Art. 52
+Procédure (art. 26 LIFAP)
+1
+La demande de reconnaissance est adressée par écrit au SPS, munie des documents démontrant que la famille d'accueil professionnelle remplit les exigences de l'article 51.
+17
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
+
+Doivent également être joints à la demande:
+a) les comptes et le budget de la famille d'accueil professionnelle;
+b) la liste des salaires;
+c) la liste des investissements.
+2
+
+Art. 53
+Subventionnement (art. 27 et 7 al. 1 LIFAP)
+1
+La prise en charge du déficit d'exploitation admis par l'Etat se fait sur la
+base d'un forfait journalier calculé pour chaque place d'accueil reconnue.
+5
+
+Dispositions transitoires
+
+Art. 54
+Autorisation d'exploiter et reconnaissance
+1
+Les Directions compétentes disposent d'un délai de deux ans dès l'entrée en
+vigueur du présent règlement pour élaborer des directives relatives aux exigences d'hygiène et de sécurité des locaux et de l'équipement conformément à
+l'article 10.
+2
+La Direction compétente dispose d'un délai de deux ans depuis l'entrée en
+vigueur du présent règlement pour:
+a) octroyer une autorisation d'exploiter aux institutions spécialisées reconnues conformément à l'ancienne législation concernant l'aide aux institutions spécialisées pour personnes handicapées ou inadaptées;
+b) conclure avec ces institutions les conventions-cadre et rendre les décisions de reconnaissance.
+3
+Les autorisations d'exploiter délivrées aux institutions spécialisées sur la
+base de la loi sur la santé et les reconnaissances octroyées conformément à
+l'ancienne législation concernant l'aide aux institutions spécialisées pour personnes handicapées ou inadaptées restent valables jusqu'à la fin de ce délai.
+Art. 55
+Amortissements
+1
+Jusqu'au 31 décembre 2020, les amortissements pris en compte dans les
+charges d'exploitation sont calculés en application de l'article 6 al. 1 let. i du
+règlement d'exécution du 1er décembre 1987 de la loi du 20 mai 1986 d'aide
+aux institutions spécialisées pour personnes handicapées ou inadaptées.
+Art. 56
+Extrait spécial du casier judiciaire
+1
+Durant une période transitoire expirant le 31 décembre 2041, un extrait ordinaire du casier judiciaire doit être requis en sus de l'extrait spécial.
+
+18
+
+Institutions spécialisées et familles d'accueil professionnelles – R
+
+834.1.21
+
+Art. 57
+Sanctions disciplinaires et mesures de contrainte
+1
+Les institutions socio-éducatives pour mineur-e-s et jeunes adultes disposent
+d'un délai de six mois dès l'entrée en vigueur du présent règlement pour élaborer un règlement sur les sanctions disciplinaires et les mesures de
+contrainte conforme aux exigences des articles 24a, 24b et 24c LIFAP et de
+l'Office fédéral de la justice, ou pour modifier dans ce sens un règlement
+existant.
+2
+Ces règlements sont soumis au SPS pour préavis.
+
+19
+
+834.1.21
+
+Institutions spécialisées et familles d'accueil professionnelles – R
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-01.12.1987
-03.12.1991
-11.05.1992
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
+16.12.2019
 
 Acte
-Art. 15
-Art. 10
-Art. 2
-Art. 3
-Art. 6
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 16
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Entrée en
 vigueur
-01.01.1988
-01.01.1992
-01.01.1992
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
+01.01.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.01.1988
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.1992
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.1992
-01.01.2003
+01.01.2020
 
 Source (ROF depuis 2002)
 
-BL/AGS 1987 f 337 / d 340
-BL/AGS 1991 f 753 / d 767
-BL/AGS 1992 f 193 / d 198
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
+2019_105
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 2
-Art. 3
-Art. 6
-Art. 10
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 16
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Adoption
-01.12.1987
-14.11.2002
-14.11.2002
-14.11.2002
-11.05.1992
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-03.12.1991
-14.11.2002
+16.12.2019
 
-8
+20
 
-BL/AGS 1987 f 337 / d 340
-2002_120
-2002_120
-2002_120
-BL/AGS 1992 f 193 / d 198
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-BL/AGS 1991 f 753 / d 767
-2002_120
+2019_105
