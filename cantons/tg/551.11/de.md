@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "551.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/93178/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18545"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 551.11
 
 Polizeiverordnung * (PolV)
-vom 19. Juni 2012 (Stand 1. Oktober 2019)
+vom 19. Juni 2012 (Stand 1. Januar 2020)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -53,16 +53,14 @@ ihrer Weisungen.
 1
 
 551.11
-§ 4
 
 PolV
 
+§ 4
 Vorrang der Hilfestellung
-
-Die Kantonspolizei gibt den Hilfestellungen und der Gefahrenabwehr grundsätzlich
+1 Die Kantonspolizei gibt den Hilfestellungen und der Gefahrenabwehr grundsätzlich
 Vorrang vor der Strafverfolgung, insbesondere wenn das Leben oder die Gesundheit
 von Menschen oder hochwertige Sachgüter bedroht sind.
-1
 
 2. Organisation
 § 5
@@ -106,7 +104,7 @@ kantonsärztlichen Dienst gemeinsam getragen.
 § 12
 Kantonales Funknetz
 1 Die Kantonspolizei betreibt das Sicherheitsfunknetz POLYCOM.
-2 Sie stellt die Nutzung durch die Partnerorganisationen gemäss Artikel 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz 1) sicher.
+2 Sie stellt die Nutzung durch die Partnerorganisationen gemäss Art. 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz1) sicher.
 3 Die Kosten werden von den Nutzern anteilsmässig getragen.
 § 13
 Seepolizei
@@ -133,16 +131,13 @@ SR 520.1
 3
 
 551.11
-§ 16
 
 PolV
 
+§ 16
 Nebenerwerb
-
-Die Ausübung eines Nebenerwerbes ist der vorgesetzten Stelle mitzuteilen und bedarf der schriftlichen Bewilligung der Polizeikommandantin oder des Polizeikommandanten.
+1 Die Ausübung eines Nebenerwerbes ist der vorgesetzten Stelle mitzuteilen und bedarf der schriftlichen Bewilligung der Polizeikommandantin oder des Polizeikommandanten.
 2 Die Bewilligung wird nicht erteilt, wenn der Nebenerwerb mit dem Anstellungsverhältnis bei der Kantonspolizei nicht vereinbar ist oder den Polizeidienst beeinträchtigt.
-1
-
 § 17
 Dienstweg
 1 Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei halten sich in dienstlichen
@@ -196,10 +191,10 @@ Ausbildung werden von der Polizeikommandantin oder vom Polizeikommandanten
 in Pflicht genommen. *
 § 22
 Altersbedingte Beendigung des Dienstverhältnisses
-1 Das Dienstverhältnis von Polizistinnen und Polizisten endet grundsätzlich auf Ende
-des Monats, in welchem das 60. Altersjahr vollendet wird.
-2 Auf Wunsch der Polizistinnen oder Polizisten und im Einvernehmen mit dem Polizeikommando endet das Dienstverhältnis spätestens am Ende des Monats, in welchem das 62. Altersjahr vollendet wird. Das Departement kann auf entsprechenden
-Antrag ausnahmsweise eine abweichende Regelung treffen.
+1 Das Dienstverhältnis von Polizistinnen und Polizisten endet auf Ende desjenigen
+Monats, in dem das 62. Altersjahr vollendet wird. *
+2 Auf Wunsch der Polizistinnen oder Polizisten und im Einvernehmen mit dem Polizeikommando endet das Dienstverhältnis spätestens auf Ende desjenigen Monats, in
+dem das 65. Altersjahr vollendet wird. Das Departement kann auf Antrag ausnahmsweise eine abweichende Regelung treffen. *
 3 Der Zeitpunkt für die Beendigung des Dienstverhältnisses ist dem Polizeikommando mindestens drei Monate im Voraus schriftlich mitzuteilen.
 
 5.2. Pflichten
@@ -211,7 +206,7 @@ Verbot zur Annahme von Geschenken und anderen Vorteilen
 Polizeikommando mitzuteilen.
 § 24
 Amtsgeheimnis und Ausstandspflicht
-1 Das Amtsgeheimnis und die Ausstandspflicht richten sich nach den §§ 76 und 77
+1 Das Amtsgeheimnis und die Ausstandspflicht richten sich nach § 76 und § 77
 RSV.
 2 Aussagen als Partei, Zeuge, Sachverständige oder Auskunftsperson sind nur mit
 Ermächtigung des Polizeikommandos erlaubt.
@@ -394,15 +389,15 @@ Patrouillieren im öffentlichen Raum;
 Personenkontrollen und Kontrollen mitgeführter Sachen;
 3.
 Überwachung des ruhenden Verkehrs und Bestrafung von Übertretungen im
-Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz 2) und der Ordnungsbussenverordnung3);
+Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz2) und der Ordnungsbussenverordnung3);
 
 1)
 2)
 3)
 
 RB 551.1
-SR 741.03
-SR 741.031
+SR 314.1
+SR 314.11
 
 9
 
@@ -423,7 +418,7 @@ PolV
 Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über das Halten von Hunden1);
 Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über die Abfallbewirtschaftung2);
 Rapportierung und Verzeigung von geringfügigen Widerhandlungen gegen
-das Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe 3);
+das Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe3);
 Ausstellen von Hausverboten und Wegweisungen bei Widerhandlungen gegen
 die Benutzungsanordnungen im Auftrag der Berechtigten;
 Intervention bei Ruhestörungen;
@@ -447,7 +442,7 @@ Aufgaben und Kompetenzen
 1 Die Gemeinden erhalten auf Ersuchen folgende Aufgaben und Kompetenzen übertragen:
 1.
 Überwachung des ruhenden Verkehrs und Bestrafung von Übertretungen im
-Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz 4) und der Ordnungsbussenverordnung5) (Ziffern 200 bis 259);
+Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz4) und der Ordnungsbussenverordnung5) (Ziff. 200 bis Ziff. 259);
 1)
 2)
 3)
@@ -459,8 +454,8 @@ Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz 4) und der Ordnungsbuss
 RB 641.2
 RB 814.04
 SR 812.121
-SR 741.03
-SR 741.031
+SR 314.1
+SR 314.11
 
 PolV
 
@@ -469,17 +464,18 @@ PolV
 2.
 
 Überwachung des fahrenden Verkehrs auf den definierten Gemeindestrassen,
--wegen und -plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss der Ordnungsbussenverordnung (Ziffern 301, 304, 605, 611,
-612, 613, 620, 621, 902 und 906);
+-wegen und -plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss der Ordnungsbussenverordnung (Ziff. 301, Ziff. 304,
+Ziff. 605, Ziff. 611, Ziff. 612, Ziff. 613, Ziff. 620, Ziff. 621, Ziff. 902 und
+Ziff. 906);
 3.
-Verkehrsdienst, sofern eine Bewilligung im Sinne von Artikel 67 Absatz 3 der
-Signalisationsverordnung1) vorliegt;
+Verkehrsdienst, sofern eine Bewilligung im Sinne von Art. 67 Abs. 3 der Signalisationsverordnung1) vorliegt;
 4.
 Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über das Halten von Hunden2);
 5.
 Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über die Abfallbewirtschaftung3);
 6.
-Überwachung der öffentlichen Ordnung und Sicherheit auf durch die Gemeinde definierten Wegen und Plätzen;
+Überwachung der öffentlichen Ordnung und Sicherheit auf durch die
+Gemeinde definierten Wegen und Plätzen;
 7.
 Wegweisung bei Missachtung von Benutzerordnungen.
 2 Die Aufgaben und Kompetenzen beschränken sich auf das jeweilige Gemeindegebiet.
@@ -519,17 +515,7 @@ PolV
 Sicherheitsorgane der Gemeinden
 1 Die Gemeinden passen die Vereinbarungen mit ihren Sicherheitsorganen innert
 zwei Jahren seit Inkrafttreten dieser Verordnung an die Bestimmungen des Polizeigesetzes1) und dieser Verordnung an.
-§ 47 *
-
-…
-
-§ 48 *
-
-…
-
-§ 49 *
-
-…
+§ 47–49 * …
 
 1)
 
@@ -547,6 +533,8 @@ Erlass
 Erlasstitel
 § 21
 § 21 Abs. 1
+§ 22 Abs. 1
+§ 22 Abs. 2
 § 34 Abs. 1
 § 34 Abs. 2
 § 34 Abs. 3
@@ -566,6 +554,8 @@ Beschluss
 24.09.2019
 24.09.2019
 24.09.2019
+27.08.2019
+27.08.2019
 24.09.2019
 24.09.2019
 24.09.2019
@@ -585,6 +575,8 @@ Inkrafttreten
 01.10.2019
 01.10.2019
 01.10.2019
+01.01.2020
+01.01.2020
 01.10.2019
 01.10.2019
 01.10.2019
@@ -606,6 +598,8 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -623,6 +617,8 @@ ABl. 25/2012
 39/2019
 39/2019
 39/2019
+35/2019
+35/2019
 39/2019
 39/2019
 39/2019
