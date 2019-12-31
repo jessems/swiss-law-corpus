@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/8"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2019-04-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/8/versions/2121/show_as_json"
+version: "2020-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/8/versions/2137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6888"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/51/8
 
 Reglement über die Berufsmaturität
 
-Vom 09.03.2015 (Stand 01.04.2019)
+Vom 09.03.2015 (Stand 01.01.2020)
 
 Die Berufsbildungskommission,
 
@@ -24,6 +24,8 @@ verordnet:
 ###### Art. 1 Zuständigkeit
 
 <sup>1</sup> Die Schulleitungen sind zuständig für die Durchführung der Aufnahme- und Abschlussprüfungen bei den lehrbegleitenden Bildungsgängen (BM1) und den Bildungsgängen nach Abschluss der beruflichen Grundbildung (BM2).
+
+<sup>2</sup> Sie fällen die entsprechenden Aufnahme-, Prüfungs- und Promotionsentscheide. \*
 
 ###### Art. 2 Zulassung zum Unterricht
 
@@ -46,6 +48,8 @@ verordnet:
 
 <sup>5</sup> Die Berufsbildungskommission erlässt eine Liste der einschlägigen beruflichen Grundbildungen. \*
 
+<sup>6</sup> Bei Übertritten aus anderen solchen Bildungsgängen kann die Schulleitung eine im Umfang und Fächerkatalog angepasste Einzelprüfung durchführen. \*
+
 ###### Art. 4 Gewichtung der Fächer der Aufnahmeprüfung
 
 <sup>1</sup> Die Prüfungsfächer werden je nach Ausrichtung der Berufsmaturität wie folgt gewichtet:
@@ -62,13 +66,13 @@ verordnet:
 
 <sup>1</sup> Die Prüfung ist bestanden, wenn der Durchschnitt aus den Prüfungsnoten mindestens 4,0 beträgt und nicht mehr als eine der Prüfungsnoten unter 4,0 liegt.
 
-<sup>2</sup> Die Schulleitung erwahrt die Prüfungsergebnisse und eröffnet den Entscheid.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in den Berufsmaturitätsunterricht des kommenden oder des darauf folgenden Schuljahres.
 
 ###### Art. 6 Anrechnung bereits erbrachter Lernleistungen
 
-<sup>1</sup> Die Fachstelle Berufsbildung entscheidet über Dispensationsgesuche gemäss Artikel 15 Absatz 2 der eidgenössischen Berufsmaturitätsverordnung.
+<sup>1</sup> Die Fachstelle Berufsbildung entscheidet auf Antrag der Schulleitung über Dispensationsgesuche gemäss Artikel 15 Absatz 2 der eidgenössischen Berufsmaturitätsverordnung. \*
 
 ###### Art. 7 Berufsmaturitätsprüfung
 
@@ -76,9 +80,7 @@ verordnet:
 
 <sup>2</sup> Sie überwachen die Prüfung und wirken bei der Beurteilung mit.
 
-###### Art. 8 Prüfungsentscheid
-
-<sup>1</sup> Die Schulleitung erwahrt die Prüfungsergebnisse und eröffnet den Entscheid.
+###### Art. 8 \* …
 
 ###### Art. 9 Absenz aus wichtigen Gründen
 
@@ -132,18 +134,25 @@ SBE 2015 05
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" | umbenannt | SBE 2017 05 |
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" / "Gesundheit und Soziales" | geändert | SBE 2017 05 |
 | 18.12.2018 | 01.04.2019 | Art. 3 Abs. 2 | geändert | SBE 2019 08 |
+| 11.11.2019 | 01.01.2020 | Art. 1 Abs. 2 | eingefügt | SBE 2019 41 |
+| 11.11.2019 | 01.01.2020 | Art. 3 Abs. 6 | eingefügt | SBE 2019 41 |
+| 11.11.2019 | 01.01.2020 | Art. 5 Abs. 2 | aufgehoben | SBE 2019 41 |
+| 11.11.2019 | 01.01.2020 | Art. 6 Abs. 1 | geändert | SBE 2019 41 |
+| 11.11.2019 | 01.01.2020 | Art. 8 | aufgehoben | SBE 2019 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.03.2015 | 01.09.2015 | Erstfassung | SBE 2015 05 |
+| Art. 1 Abs. 2 | 11.11.2019 | 01.01.2020 | eingefügt | SBE 2019 41 |
 | Art. 3 Abs. 2 | 18.12.2018 | 01.04.2019 | geändert | SBE 2019 08 |
 | Art. 3 Abs. 3 | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 3 Abs. 3, a. | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 3 Abs. 3, b. | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 3 Abs. 4 | 07.03.2017 | 01.09.2017 | eingefügt | SBE 2017 05 |
 | Art. 3 Abs. 5 | 07.03.2017 | 01.09.2017 | eingefügt | SBE 2017 05 |
+| Art. 3 Abs. 6 | 11.11.2019 | 01.01.2020 | eingefügt | SBE 2019 41 |
 | Art. 4 Abs. 1, Tabelle, "Natur, Landschaft und Lebensmittel" | 07.03.2017 | 01.09.2017 | umbenannt | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Mathematik" / "Gesundheit und Soziales" | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Gesundheit und Soziales" | 07.03.2017 | 01.09.2017 | umbenannt | SBE 2017 05 |
@@ -153,5 +162,8 @@ SBE 2015 05
 | Art. 4 Abs. 1, Tabelle, "Englisch" / "Gesundheit und Soziales" | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" | 07.03.2017 | 01.09.2017 | umbenannt | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" / "Gesundheit und Soziales" | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
+| Art. 5 Abs. 2 | 11.11.2019 | 01.01.2020 | aufgehoben | SBE 2019 41 |
+| Art. 6 Abs. 1 | 11.11.2019 | 01.01.2020 | geändert | SBE 2019 41 |
+| Art. 8 | 11.11.2019 | 01.01.2020 | aufgehoben | SBE 2019 41 |
 
 [^1]: GS IV B/51/3
