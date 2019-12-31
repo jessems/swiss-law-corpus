@@ -5,1319 +5,641 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/64"
 title: "Verordnung vom 7. Dezember 2007 über den Stilllegungsfonds und den Entsorgungsfonds für Kernanlagen (Stilllegungs- und Entsorgungsfondsverordnung, SEFV)"
 short: "SEFV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/64/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-64-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/64/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2008-64-20200101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über den Stilllegungsfonds und den
-Entsorgungsfonds für Kernanlagen
-
 732.17
+
+Verordnung<br>über den Stilllegungsfonds und den <br>Entsorgungsfonds für Kernanlagen
 
 (Stilllegungs- und Entsorgungsfondsverordnung, SEFV)
-vom 7. Dezember 2007 (Stand am 1. Januar 2016)
+
+vom 7. Dezember 2007 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 81 Absatz 5, 82 Absatz 2 und 101 des Kernenergiegesetzes
-vom 21. März 20031 (KEG),2
+
+gestützt auf die Artikel 81 Absatz 5, 82 Absatz 2 und 101 des Kernenergiegesetzes vom 21. März 2003[^1] (KEG),[^2]
+
 verordnet:
 
-1. Abschnitt: Sitz
-Art. 1
-Der Stilllegungsfonds und der Entsorgungsfonds für Kernanlagen (Fonds) haben
-ihren Sitz in Bern.
+# 1. Abschnitt: Sitz
 
-2. Abschnitt: Kosten
-Art. 2
+###### Art. 1
 
-Stilllegungskosten
+Der Stilllegungsfonds und der Entsorgungsfonds für Kernanlagen (Fonds) haben ihren Sitz in Bern.
 
-1 Als Stilllegungskosten gelten alle Kosten, die bei der Stilllegung von Kernanlagen
+# 2. Abschnitt: Kosten
 
-entstehen.
-2 Zu den Stilllegungskosten gehören namentlich die Kosten für:
+###### Art. 2 Stilllegungskosten
 
-a.
+<sup>1</sup> Als Stilllegungskosten gelten alle Kosten, die bei der Stilllegung von Kernanlagen entstehen.
 
-die anlagetechnische Vorbereitung für die Stilllegung;
+<sup>2</sup>
 
-b.
+Zu den Stilllegungskosten gehören namentlich die Kosten für:
 
-den Einschluss, den Unterhalt und die Bewachung der Anlage;
+- a. die anlagetechnische Vorbereitung für die Stilllegung;
+- b. den Einschluss, den Unterhalt und die Bewachung der Anlage;
+- c. die Dekontamination oder Demontage und Zerkleinerung der aktivierten und kontaminierten Teile;
+- d. den Transport und die Entsorgung der bei der Stilllegung anfallenden radioaktiven Abfälle;
+- e. den Abbruch aller technischen Einrichtungen und der Gebäude und die Deponie der inaktiven Abfälle;
+- f. die Dekontamination des Geländes;
+- g. Planung, Projektierung, Projektleitung und Überwachung;
+- h. Strahlen- und Arbeitsschutzmassnahmen;
+- i. behördliche Bewilligungen und Aufsicht;
+- j. Versicherungen;
+- k. Verwaltungskosten.
 
-c.
+###### Art. 3 Entsorgungskosten
 
-die Dekontamination oder Demontage und Zerkleinerung der aktivierten und
-kontaminierten Teile;
+<sup>1</sup> Als Entsorgungskosten gelten alle Kosten, die für die Entsorgung der radioaktiven Betriebsabfälle und der abgebrannten Brennelemente nach endgültiger Ausserbetriebnahme von Kernkraftwerken anfallen.[^3]
 
-d.
+<sup>2</sup>
 
-den Transport und die Entsorgung der bei der Stilllegung anfallenden radioaktiven Abfälle;
+Zu den Entsorgungskosten gehören namentlich die Kosten für:
 
-e.
+- a. den Transport und die Entsorgung der radioaktiven Betriebsabfälle;
+- b. den Transport, die Wiederaufarbeitung und die Entsorgung der abgebrannten Brennelemente;
+- c. eine Beobachtungsphase von 50 Jahren für ein geologisches Tiefenlager;
+- d. Planung, Projektierung, Projektleitung, Bau, Betrieb, Rückbau und Überwachung von Entsorgungsanlagen;
+- e. Strahlen- und Arbeitsschutzmassnahmen;
+- f. behördliche Bewilligungen und Aufsicht;
+- g. Versicherungen;
+- h. Verwaltungskosten.
 
-den Abbruch aller technischen Einrichtungen und der Gebäude und die Deponie der inaktiven Abfälle;
+###### Art. 4[^4] Festlegung der voraussichtlichen Höhe der Stilllegungs- und Entsorgungskosten
 
-f.
+<sup>1</sup> Die beitragspflichtigen Eigentümer einer Kernanlage erstellen alle fünf Jahre jeweils für ihre Anlage eine Studie zur voraussichtlichen Höhe der Stilllegungs- und Entsorgungskosten (Kostenstudie), erstmals bei der Inbetriebnahme.
 
-die Dekontamination des Geländes;
+<sup>2</sup> Die Kosten werden gestützt auf die Stilllegungsplanungen, das Entsorgungsprogramm und aktuelle technisch-wissenschaftliche Erkenntnisse sowie auf die im Zeitpunkt der Berechnung gültigen Preise ermittelt.
 
-g.
+<sup>2bis</sup> Für die Ermittlung der Kosten ist eine Methode zu wählen, die dem Stand von Wissenschaft und Technik entspricht und die Zuschläge für Prognoseungenauigkeiten, Chancen und Gefahren sowie einen generellen Sicherheitszuschlag berücksichtigt.[^5]
 
-Planung, Projektierung, Projektleitung und Überwachung;
+<sup>3</sup> Bei der Berechnung der Stilllegungs- und Entsorgungskosten von Kernkraftwerken ist eine Betriebsdauer von 50 Jahren anzunehmen. Gestützt auf die Angaben des Eigentümers kann die Verwaltungskommission des Stilllegungs- und des Entsorgungsfonds für Kernanlagen (Kommission) die Annahme einer davon abweichenden Betriebsdauer anordnen.
 
-AS 2008 241
-1
-SR 732.1
-2
-Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
+<sup>4</sup> Die Kostenstudie wird in Bezug auf die für die Sicherheit relevanten Aspekte vom Eidgenössischen Nuklearsicherheitsinspektorat (ENSI) und in Bezug auf die Kostenberechnung von unabhängigen Fachleuten überprüft. Diese prüfen insbesondere, ob die Kosten und die Zuschläge realistisch eingeschätzt werden.[^6]
 
-1
+<sup>5</sup> Die Kommission stellt gestützt auf die Kostenstudien und die Überprüfung nach Absatz 4 dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) Antrag auf Festlegung der voraussichtlichen Höhe der Stilllegungs- und Entsorgungskosten für jede Kernanlage.
 
-732.17
+###### Art. 4a[^7] Vorzeitige Neuberechnung der Stilllegungs- und Entsorgungskosten
 
-Kernenergie
+<sup>1</sup> Die Stilllegungs- und Entsorgungskosten sind schon vor Ablauf der Fünf-Jahresfrist nach Artikel 4 Absatz 1 neu zu berechnen, wenn infolge unvorhergesehener Umstände eine wesentliche Änderung der Kosten zu erwarten ist.
 
-h.
+<sup>2</sup> Die Kommission kann eine Verschiebung der Neuberechnung auf die nächste ordentliche Kostenstudie genehmigen, falls diese Studie in absehbarer Zeit ohnehin ansteht.
 
-Strahlen- und Arbeitsschutzmassnahmen;
+###### Art. 5 Verwaltungskosten der Fonds
 
-i.
+<sup>1</sup>
 
-behördliche Bewilligungen und Aufsicht;
+Als Verwaltungskosten gelten insbesondere:
 
-j.
+- a.[^8] die Taggelder und Entschädigungen für die Mitglieder der Kommission sowie der Ausschüsse und Fachgruppen;
+- b.[^9] die Kosten der Geschäfts- und der Revisionsstelle;
+- c. die Entschädigung beigezogener Fachleute;
+- d. die Aufwendungen des Bundes für Aufsichtstätigkeiten über den Stilllegungs- und den Entsorgungsfonds;
+- e. sonstige von der Kommission beschlossene, für die Erfüllung ihrer Aufgaben erforderliche Ausgaben;
+- f. Gerichtskosten und Parteientschädigungen zu Lasten der Fonds;
+- g. Versicherungskosten für Organe und Kommissionsmitglieder.
 
-Versicherungen;
+<sup>2</sup> Nicht als Verwaltungskosten gelten die Kosten für die Vermögensbewirtschaftung.
 
-k.
+# 3. Abschnitt: Beitragspflicht und Festlegung der Beiträge
 
-Verwaltungskosten.
+###### Art. 6 Beitragspflicht
 
-Art. 3
+<sup>1</sup>
 
-Entsorgungskosten
+Beiträge an den Stilllegungsfonds sind zu leisten durch den Eigentümer einer Kernanlage:
 
-1 Als Entsorgungskosten gelten alle Kosten, die für die Entsorgung der radioaktiven
+- a. in der Energie vorwiegend zur Nutzung erzeugt wird;
+- b. die der Zwischenlagerung von abgebrannten Kernbrennstoffen und radioaktiven Abfällen aus Kernkraftwerken dient.
 
-Betriebsabfälle und der abgebrannten Brennelemente nach endgültiger Ausserbetriebnahme von Kernkraftwerken anfallen.3
-2 Zu den Entsorgungskosten gehören namentlich die Kosten für:
+<sup>2</sup> Beiträge an den Entsorgungsfonds sind durch den Eigentümer eines Kernkraftwerkes zu leisten.
 
-a.
+<sup>3</sup>
 
-den Transport und die Entsorgung der radioaktiven Betriebsabfälle;
+Von der Beitragspflicht sind für ihre Kernanlagen befreit:
 
-b.
+- a. die Institutionen aus dem Bereich der Eidgenössischen Technischen Hochschulen;
+- b. die kantonalen Universitäten.
 
-den Transport, die Wiederaufarbeitung und die Entsorgung der abgebrannten
-Brennelemente;
+###### Art. 7[^10] Dauer der Beitragspflicht
 
-c.
+<sup>1</sup> Die Beitragspflicht für den Stilllegungs- und den Entsorgungsfonds beginnt mit der Inbetriebnahme der Kernanlage.
 
-eine Beobachtungsphase von 50 Jahren für ein geologisches Tiefenlager;
+<sup>2</sup> Sie endet mit dem Abschluss der Stilllegung der jeweiligen Kernanlage (Art. 29 Abs. 1 KEG).
 
-d.
+###### Art. 8[^11] Massgeblicher Zeitraum für die Beitragszahlung
 
-Planung, Projektierung, Projektleitung, Bau, Betrieb, Rückbau und Überwachung von Entsorgungsanlagen;
+<sup>1</sup> Die Beiträge sind während der Betriebsdauer bis zur endgültigen Ausserbetriebnahme eines Kernkraftwerks oder einer anderen Kernanlage einzubezahlen. Vorbehalten bleibt die Pflicht, nach endgültiger Ausserbetriebnahme Beiträge einzubezahlen.
 
-e.
+<sup>2</sup>
 
-Strahlen- und Arbeitsschutzmassnahmen;
+Unter endgültiger Ausserbetriebnahme ist zu verstehen:
 
-f.
+- a. bei einem Kernkraftwerk: die endgültige Einstellung des Leistungsbetriebs;
+- b. bei einer anderen Kernanlage: die endgültige Einstellung des Betriebs.
 
-behördliche Bewilligungen und Aufsicht;
+<sup>3</sup> Als Berechnungsgrundlage wird für die Kernkraftwerke eine Betriebsdauer von 50 Jahren angenommen. Kann ein Kernkraftwerk länger betrieben werden, so passt das UVEK die Berechnungsgrundlage an.
 
-g.
+<sup>4</sup> Die für die Entsorgungsanlagen anzunehmende Betriebsdauer ist im Entsorgungsprogramm festzulegen.
 
-Versicherungen;
+###### Art. 8a[^12] Berechnung und Bemessung der Beiträge
 
-h.
+<sup>1</sup> Die Beiträge sind so zu berechnen, dass bei endgültiger Ausserbetriebnahme das jeweilige Fondskapital unter Berücksichtigung der Anlagerendite und der Teuerungsrate die voraussichtlichen Stilllegungs- und Entsorgungskosten decken kann.
 
-Verwaltungskosten.
+<sup>2</sup>
 
-Art. 44
+Die Höhe der Beiträge bemisst sich nach:
 
-Festlegung der voraussichtlichen Höhe der Stilllegungs- und
-Entsorgungskosten
+- a. dem jeweiligen Fondsvermögen;
+- b. den festgelegten Stilllegungs- und Entsorgungskosten;
+- c. den Verwaltungskosten der Fonds;
+- d. der Anlagerendite des Fondskapitals sowie der Teuerungsrate.
 
-1 Die
+<sup>3</sup> Für die Berechnung ist ein finanzmathematisches Modell zu verwenden; die Berechnung ist für jede Anlage einzeln auszuführen.
 
-beitragspflichtigen Eigentümer einer Kernanlage erstellen alle fünf Jahre
-jeweils für ihre Anlage eine Studie zur voraussichtlichen Höhe der Stilllegungs- und
-Entsorgungskosten (Kostenstudie), erstmals bei der Inbetriebnahme.
+<sup>4</sup> Die Anlagerendite und die Teuerungsrate sind in Anhang 1 festgelegt. Bei wesentlichen Änderungen der Rahmenbedingungen passt das UVEK im Einvernehmen mit dem Eidgenössischen Finanzdepartement und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung den Anhang 1 an.
 
-2 Die Kosten werden gestützt auf die Stilllegungsplanungen, das Entsorgungspro-
+###### Art. 9 Veranlagung und Zwischenveranlagung bis zur endgültigen <br>Ausserbetriebnahme[^13]
 
-gramm und aktuelle technisch-wissenschaftliche Erkenntnisse sowie auf die im
-Zeitpunkt der Berechnung gültigen Preise ermittelt.
-3 Bei der Berechnung der Stilllegungs- und Entsorgungskosten von Kernkraftwerken
+<sup>1</sup> Die Kommission legt zu Beginn einer fünfjährigen Veranlagungsperiode gestützt auf die berechneten Stilllegungs- bzw. Entsorgungskosten die Jahresbeiträge fest.
 
-ist eine Betriebsdauer von 50 Jahren anzunehmen. Gestützt auf die Angaben des
-Eigentümers kann die Verwaltungskommission des Stilllegungs- und des Entsorgungsfonds für Kernanlagen (Kommission) die Annahme einer davon abweichenden
-Betriebsdauer anordnen.
+<sup>2</sup>
 
-3
-4
+Sie nimmt eine Zwischenveranlagung vor, wenn:
 
-2
+- a.[^14] eine Neuberechnung der Stilllegungs- oder Entsorgungskosten eine Abweichung von mehr als 10 Prozent von der letzten Kostenstudie ergibt;
+- b. der Ist-Wert des Fondskapitals aufgrund der Entwicklungen auf den Finanzmärkten den Soll-Wert des Fondskapitals an zwei aufeinanderfolgenden Bilanzstichtagen um mehr als 10 Prozent unterschreitet;
+- c. die Bemessungsgrundlagen nach Artikel 8*a* Absatz 2 angepasst werden.[^15]
 
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
+<sup>2bis</sup> Der Ist-Wert und der Soll-Wert des Fondskapitals werden gemäss Anhang 2 ermittelt.[^16]
 
-Stilllegungs- und Entsorgungsfondsverordnung
+<sup>3</sup> Bei einer Zwischenveranlagung kann die Kommission die Jahresbeiträge für den Rest der Veranlagungsperiode neu festlegen.[^17]
 
-732.17
+<sup>4</sup> Die Beiträge werden jährlich erhoben. Die Kommission setzt den Zahlungstermin fest.
 
-4 Die Kostenstudie wird in Bezug auf die für die Sicherheit relevanten Aspekte vom
+<sup>5</sup> Die Kommission kann Raten festlegen.
 
-Eidgenössischen Nuklearsicherheitsinspektorat (ENSI) und in Bezug auf die Kostenberechnung von unabhängigen Fachleuten überprüft.
-5 Die Kommission stellt gestützt auf die Kostenstudien und die Überprüfung nach
+<sup>6</sup> Die Beitragspflichtigen können Vorauszahlungen leisten.
 
-Absatz 4 dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und
-Kommunikation (UVEK) Antrag auf Festlegung der voraussichtlichen Höhe der
-Stilllegungs- und Entsorgungskosten für jede Kernanlage.
-Art. 4a5
+###### Art. 9a[^18] Veranlagung und Zwischenveranlagung nach der endgültigen<br>Ausserbetriebnahme
 
-Vorzeitige Neuberechnung der Stilllegungs- und Entsorgungskosten
+<sup>1</sup> Findet die endgültige Ausserbetriebnahme während einer Veranlagungsperiode statt, so nimmt die Kommission für den Rest der Veranlagungsperiode eine Zwischenveranlagung vor.
 
-1 Die Stilllegungs- und Entsorgungskosten sind schon vor Ablauf der Fünf-Jahres-
+<sup>2</sup> …[^19]
 
-frist nach Artikel 4 Absatz 1 neu zu berechnen, wenn infolge unvorhergesehener
-Umstände eine wesentliche Änderung der Kosten zu erwarten ist.
-2 Die
+<sup>3</sup> Müssen aufgrund einer Veranlagung oder Zwischenveranlagung nach der endgültigen Ausserbetriebnahme Beiträge erhoben werden, so kann die Kommission Zahlungsfristen von bis zu fünf Jahren gewähren.[^20]
 
-Kommission kann eine Verschiebung der Neuberechnung auf die nächste
-ordentliche Kostenstudie genehmigen, falls diese Studie in absehbarer Zeit ohnehin
-ansteht.
-Art. 5
+<sup>4</sup> Die Dauer der Veranlagungsperiode bleibt unverändert, auch wenn eine Anlage während dieser Periode endgültig ausser Betrieb genommen wird.
 
-Verwaltungskosten der Fonds
+<sup>5</sup> Im Übrigen ist Artikel 9 sinngemäss anwendbar.
 
-1 Als Verwaltungskosten gelten insbesondere:
+###### Art. 9b[^21] Abrechnung am Ende der Beitragspflicht
 
-a.6 die Taggelder und Entschädigungen für die Mitglieder der Kommission sowie der Ausschüsse und Fachgruppen;
-b.7 die Kosten der Geschäfts- und der Revisionsstelle;
-c.
+<sup>1</sup> Am Ende der Beitragspflicht wird zuhanden der Beitragspflichtigen eine Abrechnung erstellt.
 
-die Entschädigung beigezogener Fachleute;
+<sup>2</sup> Schulden die Beitragspflichtigen am Ende der Beitragspflicht noch Beiträge, so sind diese innert fünf Jahren zu entrichten.
 
-d.
+###### Art. 9c[^22] Vorzeitige endgültige Ausserbetriebnahme
 
-die Aufwendungen des Bundes für Aufsichtstätigkeiten über den Stilllegungs- und den Entsorgungsfonds;
+<sup>1</sup> Wird ein Kernkraftwerk endgültig ausser Betrieb genommen, bevor es eine Betriebsdauer von 50 Jahren erreicht hat, so gilt für die Artikel 8, 8*a*, 9 und 9*a* als Zeitpunkt der endgültigen Ausserbetriebnahme der Zeitpunkt, in dem eine Betriebsdauer von 50 Jahren erreicht worden wäre.[^23]
 
-e.
+<sup>2</sup> Ist das Kernkraftwerk Eigentum einer Aktiengesellschaft, deren Aktiven nicht ausreichen, um die ausstehenden Beiträge zu decken, so ist Absatz 1 nur dann anwendbar, wenn die Aktiengesellschaft eine entsprechende Sicherstellung ihrer Anteilseignerinnen und -eigner beibringt.
 
-sonstige von der Kommission beschlossene, für die Erfüllung ihrer Aufgaben erforderliche Ausgaben;
-
-f.
-
-Gerichtskosten und Parteientschädigungen zu Lasten der Fonds;
-
-g.
-
-Versicherungskosten für Organe und Kommissionsmitglieder.
-
-2 Nicht als Verwaltungskosten gelten die Kosten für die Vermögensbewirtschaftung.
-
-5
-6
-7
-
-Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-
-3
-
-732.17
-
-Kernenergie
-
-3. Abschnitt: Beitragspflicht und Festlegung der Beiträge
-Art. 6
-
-Beitragspflicht
-
-1 Beiträge an den Stilllegungsfonds sind zu leisten durch den Eigentümer einer
-
-Kernanlage:
-a.
-
-in der Energie vorwiegend zur Nutzung erzeugt wird;
-
-b.
-
-die der Zwischenlagerung von abgebrannten Kernbrennstoffen und radioaktiven Abfällen aus Kernkraftwerken dient.
-
-2 Beiträge an den Entsorgungsfonds sind durch den Eigentümer eines Kernkraftwer-
-
-kes zu leisten.
-3 Von der Beitragspflicht sind für ihre Kernanlagen befreit:
-
-a.
-
-die Institutionen aus dem Bereich der Eidgenössischen Technischen Hochschulen;
-
-b.
-
-die kantonalen Universitäten.
-
-Art. 78
-
-Dauer der Beitragspflicht
-
-1 Die Beitragspflicht für den Stilllegungs- und den Entsorgungsfonds beginnt mit der
-
-Inbetriebnahme der Kernanlage.
-2 Sie endet mit dem Abschluss der Stilllegung der jeweiligen Kernanlage (Art. 29
-
-Abs. 1 KEG).
-Art. 89
-
-Beitragserhebung und Berechnungsgrundlagen
-
-1 Die Beiträge sind so zu berechnen, dass bei endgültiger Ausserbetriebnahme eines
-
-Kernkraftwerks oder einer anderen Kernanlage das jeweilige Fondskapital unter
-Berücksichtigung der Anlagerendite und der Teuerungsrate die voraussichtlichen
-Stilllegungs- und Entsorgungskosten einschliesslich des Sicherheitszuschlags decken kann.
-2 Unter endgültiger Ausserbetriebnahme ist zu verstehen:
-
-a.
-
-bei einem Kernkraftwerk: die endgültige Einstellung des Leistungsbetriebs;
-
-b.
-
-bei einer anderen Kernanlage: die endgültige Einstellung des Betriebs.
-
-3 Die Beiträge werden aufgrund eines finanzmathematischen Modells für jede Anla-
-
-ge einzeln berechnet und sind so festzulegen, dass sie bis zur endgültigen Ausserbetriebnahme möglichst gleichmässig bleiben.
-4 Als Berechnungsgrundlage wird für die Kernkraftwerke eine Betriebsdauer von
-
-50 Jahren angenommen. Kann ein Kernkraftwerk länger betrieben werden, so passt
-das UVEK die Berechnungsgrundlage an.
-8
-9
-
-4
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-
-Stilllegungs- und Entsorgungsfondsverordnung
-
-732.17
-
-5 Die für die Entsorgungsanlagen anzunehmende Betriebsdauer ist im Entsorgungs-
-
-programm festzulegen.
-Art. 8a10
-
-Bemessung der Beiträge
-
-1 Die Höhe der Beiträge bemisst sich nach:
-
-a.
-
-den berechneten Stilllegungs- und Entsorgungskosten, unter Berücksichtigung der Entwicklung der Kosten und des jeweiligen Fondsvermögens bis
-zum Abschluss der Stilllegungs- oder der Entsorgungsarbeiten sowie eines
-Sicherheitszuschlags auf den berechneten Kosten;
-
-b.
-
-der Anlagerendite des Fondskapitals sowie der Teuerungsrate;
-
-c.
-
-den Verwaltungskosten der Fonds.
-
-2 Die Anlagerendite, die Teuerungsrate und der Sicherheitszuschlag sind in An-
-
-hang 1 festgelegt. Bei wesentlichen Änderungen der Rahmenbedingungen passt das
-UVEK im Einvernehmen mit dem Eidgenössischen Finanzdepartement und dem
-Eidgenössischen Departement für Wirtschaft, Bildung und Forschung den Anhang 1
-an.
-Art. 9
-
-Veranlagung und Zwischenveranlagung bis zur endgültigen
-Ausserbetriebnahme11
-
-1 Die Kommission legt zu Beginn einer fünfjährigen Veranlagungsperiode gestützt
-
-auf die berechneten Stilllegungs- bzw. Entsorgungskosten die Jahresbeiträge fest.
-2 Sie nimmt eine Zwischenveranlagung vor, wenn:
-
-a.
-
-eine Neuberechnung der Stilllegungs- oder Entsorgungskosten eine Abweichung von mehr als 10 Prozent von der letzten Kostenrechnung ergibt;
-
-b.
-
-der Ist-Wert des Fondskapitals aufgrund der Entwicklungen auf den Finanzmärkten den Soll-Wert des Fondskapitals an zwei aufeinanderfolgenden
-Bilanzstichtagen um mehr als 10 Prozent unterschreitet;
-
-c.
-
-die Bemessungsgrundlagen nach Artikel 8a Absatz 2 angepasst werden.12
-
-2bis Der Ist-Wert und der Soll-Wert des Fondskapitals werden gemäss Anhang 2
-
-ermittelt.13
-3 Bei einer Zwischenveranlagung kann die Kommission die Jahresbeiträge für den
-
-Rest der Veranlagungsperiode neu festlegen.14
-10
-11
-12
-13
-14
-
-Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231).Fassung gemäss Ziff. I
-der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I
-der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-
-5
-
-732.17
-
-Kernenergie
-
-4 Die Beiträge werden jährlich erhoben. Die Kommission setzt den Zahlungstermin
-
-fest.
-5 Die Kommission kann Raten festlegen.
-6 Die Beitragspflichtigen können Vorauszahlungen leisten.
-
-Art. 9a15
-
-Veranlagung und Zwischenveranlagung nach der endgültigen
-Ausserbetriebnahme
-
-1 Findet
-
-die endgültige Ausserbetriebnahme während einer Veranlagungsperiode
-statt, so nimmt die Kommission für den Rest der Veranlagungsperiode eine Zwischenveranlagung vor.
-
-2 Ergibt sich bei der Veranlagung nach der endgültigen Ausserbetriebnahme, dass
-
-der Ist-Wert des Fondskapitals nicht mehr als 10 Prozent unter dem jeweiligen SollWert liegt, so werden für die entsprechende Veranlagungsperiode keine Beiträge
-erhoben.
-3 Müssen nach der endgültigen Ausserbetriebnahme Beiträge erhoben werden, so
-
-kann die Kommission Zahlungsfristen von bis zu zehn Jahren gewähren.
-4 Die Dauer der Veranlagungsperiode bleibt unverändert, auch wenn eine Anlage
-
-während dieser Periode endgültig ausser Betrieb genommen wird.
-5 Im Übrigen ist Artikel 9 sinngemäss anwendbar.
-
-Art. 9b16
-
-Abrechnung am Ende der Beitragspflicht
-
-1 Am Ende der Beitragspflicht wird zuhanden der Beitragspflichtigen eine Abrech-
-
-nung erstellt.
-2 Schulden die Beitragspflichtigen am Ende der Beitragspflicht noch Beiträge, so
-
-sind diese innert fünf Jahren zu entrichten.
-Art. 9c17
-
-Vorzeitige endgültige Ausserbetriebnahme
-
-1 Wird ein Kernkraftwerk endgültig ausser Betrieb genommen, bevor es eine Be-
-
-triebsdauer von 50 Jahren erreicht hat, so gilt für die Artikel 4, 8, 9 und 9a als endgültige Ausserbetriebnahme der Zeitpunkt, in dem eine Betriebsdauer von 50 Jahren
-erreicht worden wäre.
-2 Ist
-
-das Kernkraftwerk Eigentum einer Aktiengesellschaft, deren Aktiven nicht
-ausreichen, um die ausstehenden Beiträge zu decken, so ist Absatz 1 nur dann anwendbar, wenn die Aktiengesellschaft eine entsprechende Sicherstellung ihrer
-Anteilseignerinnen und -eigner beibringt.
-
-15
-16
-17
-
-6
-
-Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-
-Stilllegungs- und Entsorgungsfondsverordnung
-
-Art. 10
-
-732.17
-
-Form der Beiträge
+###### Art. 10 Form der Beiträge
 
 Mit Zustimmung der Kommission können die Beiträge geleistet werden:
-a.
 
-in Form von Wertschriften;
+- a. in Form von Wertschriften;
+- b. bis zu einem Viertel in Form von Versicherungsansprüchen gegenüber einem zum Geschäftsbetrieb in der Schweiz zugelassenen Versicherungsunternehmen oder in Form von Garantien zu Gunsten der Fonds.
 
-b.
+###### Art. 11 Versicherungsansprüche und Garantien
 
-bis zu einem Viertel in Form von Versicherungsansprüchen gegenüber einem zum Geschäftsbetrieb in der Schweiz zugelassenen Versicherungsunternehmen oder in Form von Garantien zu Gunsten der Fonds.
+<sup>1</sup>
 
-Art. 11
+Versicherungsansprüche und Garantien können als Beiträge anerkannt werden, wenn:
 
-Versicherungsansprüche und Garantien
+- a. sie den Fonds einen unwiderruflichen und unbedingten Anspruch gewähren;
+- b. der Anspruch der Fonds gegen den Versicherer oder Garanten nicht untergeht, falls der Beitragspflichtige seinen Verpflichtungen gegen den Versicherer oder Garanten nicht nachkommt;
+- c. der Versicherer oder Garant Gewähr für seine längerfristige Zahlungsfähigkeit bietet;
+- d. der Versicherer auf sein Kündigungsrecht nach Artikel 6 des Bundesgesetzes vom 2. April 1908[^24] über den Versicherungsvertrag unwiderruflich verzichtet hat.
 
-1 Versicherungsansprüche
+<sup>2</sup>
 
-und Garantien können als Beiträge anerkannt werden,
+Nicht anerkannt werden namentlich:
 
-wenn:
-a.
+- a. Versicherungsansprüche, die nur bei unfallbedingter Stilllegung entstehen;
+- b. Versicherungsansprüche, die bei unfallbedingter Stilllegung nicht entstehen;
+- c. Garantien von beitragspflichtigen Eigentümern.
 
-sie den Fonds einen unwiderruflichen und unbedingten Anspruch gewähren;
+<sup>3</sup> Wird der Versicherer oder der Garant zahlungsunfähig, so hat der Beitragspflichtige innerhalb eines Jahres den bisher durch Versicherungsansprüche oder Garantien gedeckten Betrag als Einlage zu entrichten; er kann stattdessen innerhalb von sechs Monaten mit Zustimmung der Kommission eine neue Versicherung oder Garantie beibringen.
 
-b.
+<sup>4</sup> Bei Kündigung der Versicherung oder der Garantie hat der Beitragspflichtige den bisher durch Versicherungsansprüche oder Garantien gedeckten Betrag auf das Ende der Kündigungsfrist als Einlage zu entrichten; er kann stattdessen auf das Ende der Kündigungsfrist mit Zustimmung der Kommission eine neue Versicherung oder Garantie beibringen.
 
-der Anspruch der Fonds gegen den Versicherer oder Garanten nicht untergeht, falls der Beitragspflichtige seinen Verpflichtungen gegen den Versicherer oder Garanten nicht nachkommt;
+###### Art. 12 Anteil der Versicherungsansprüche und Garantien
 
-c.
+Der Anteil der Versicherungsansprüche und Garantien darf pro Beitragspflichtigen einen Viertel seines angesammelten Kapitals nicht überschreiten.
 
-der Versicherer oder Garant Gewähr für seine längerfristige Zahlungsfähigkeit bietet;
+# 4. Abschnitt: Ansprüche
 
-d.
+###### Art. 13 Angesammeltes Kapital
 
-der Versicherer auf sein Kündigungsrecht nach Artikel 6 des Bundesgesetzes
-vom 2. April 190818 über den Versicherungsvertrag unwiderruflich verzichtet hat.
+<sup>1</sup>
 
-2 Nicht anerkannt werden namentlich:
+Die Ansprüche des beitragspflichtigen Eigentümers am angesammelten Kapital setzen sich zusammen aus:
 
-a.
+- a. den für die entsprechende Anlage getätigten Einlagen;
+- b. dem Erfolgsanteil;
+- c. dem Nennwert der Versicherungsansprüche und Garantien.
 
-Versicherungsansprüche, die nur bei unfallbedingter Stilllegung entstehen;
+<sup>2</sup>
 
-b.
+Vom angesammelten Kapital werden abgezogen:
 
-Versicherungsansprüche, die bei unfallbedingter Stilllegung nicht entstehen;
+- a. die von den Fonds für die betreffende Anlage geleisteten Zahlungen;
+- b. der auf die betreffende Anlage fallende Anteil an den Verwaltungskosten.
 
-c.
+<sup>3</sup> Die Erfolgsanteile umfassen Zinsen, Dividenden und weitere Erträge sowie Gewinne und Verluste auf den Fondsvermögen. Sie werden für jeden Eigentümer per 31. Dezember des Rechnungsjahres berechnet und seinem Konto gutgeschrieben bzw. belastet.
 
-Garantien von beitragspflichtigen Eigentümern.
+<sup>4</sup> …[^25]
 
-3 Wird der Versicherer oder der Garant zahlungsunfähig, so hat der Beitragspflich-
+###### Art. 13a[^26] Rückerstattung
 
-tige innerhalb eines Jahres den bisher durch Versicherungsansprüche oder Garantien
-gedeckten Betrag als Einlage zu entrichten; er kann stattdessen innerhalb von sechs
-Monaten mit Zustimmung der Kommission eine neue Versicherung oder Garantie
-beibringen.
-4 Bei Kündigung der Versicherung oder der Garantie hat der Beitragspflichtige den
+Überschüssiges Fondskapital wird den Beitragspflichtigen nach der Schlussabrechnung nach Artikel 78 Absatz 2 KEG zurückerstattet.
 
-bisher durch Versicherungsansprüche oder Garantien gedeckten Betrag auf das Ende
-der Kündigungsfrist als Einlage zu entrichten; er kann stattdessen auf das Ende der
-Kündigungsfrist mit Zustimmung der Kommission eine neue Versicherung oder
-Garantie beibringen.
-Art. 12
+###### Art. 14[^27] Kreditrahmen
 
-Anteil der Versicherungsansprüche und Garantien
+<sup>1</sup>
 
-Der Anteil der Versicherungsansprüche und Garantien darf pro Beitragspflichtigen
-einen Viertel seines angesammelten Kapitals nicht überschreiten.
+Die Kommission legt jeweils den Kreditrahmen für die Auszahlung von Fondsmitteln für die nachfolgende fünfjährige Veranlagungsperiode nach Artikel 9 Absatz 1 fest. Dafür stützt sie sich auf:
 
-18
+- a. die vom UVEK festgelegte voraussichtliche Höhe der Stilllegungs- und Entsorgungskosten;
+- b. die Kostenstudie.
 
-SR 221.229.1
+<sup>2</sup> Sie kann den zuvor festgelegten Kreditrahmen in Ausnahmefällen anpassen.
 
-7
+###### Art. 14a[^28] Antrag auf Auszahlung von Fondsmitteln
 
-732.17
+<sup>1</sup> Die Eigentümer beantragen die Auszahlung von Fondsmitteln ab dem Zeitpunkt, ab dem für sie Stilllegungs- beziehungsweise Entsorgungskosten entstehen, jährlich mittels Eingabe eines Kostenplans bei der Kommission.
 
-Kernenergie
+<sup>2</sup> Die Kommission genehmigt den Kostenplan und leistet 80 Prozent der bewilligten Fondsmittel, exklusive Mehrwertsteuer, in Raten an die Eigentümer.
 
-4. Abschnitt: Ansprüche
-Art. 13
+###### Art. 14b[^29] Verfahren zur Auszahlung von Fondsmitteln
 
-Angesammeltes Kapital
+<sup>1</sup> Die Eigentümer erstellen jeweils zuhanden der Kommission eine Jahresendabrechnung der aufgelaufenen und von ihnen bezahlten Stilllegungs- und Entsorgungskosten.
 
-1 Die Ansprüche des beitragspflichtigen Eigentümers am angesammelten Kapital
+<sup>2</sup> Die Kommission genehmigt die Jahresendabrechnung und gleicht Differenzbeträge zwischen bereits geleisteten Auszahlungen und den tatsächlich aufgelaufenen Kosten aus.
 
-setzen sich zusammen aus:
-a.
+<sup>3</sup> Auszahlungen von Fondsmitteln erfolgen nur, wenn die betreffenden Eigentümer mit den Beitragszahlungen nicht in Verzug sind.
 
-den für die entsprechende Anlage getätigten Einlagen;
+<sup>4</sup> Der Eigentümer kann wählen, ob die Bezahlung seiner Einlage belastet oder mit seinen Versicherungsansprüchen und Garantien verrechnet wird.
 
-b.
+<sup>5</sup> Die Kommission legt die Einzelheiten des Auszahlungsprozesses sowie die Anforderungen an den Kostenplan und die Jahresendabrechnung in einer Richtlinie fest.
 
-dem Erfolgsanteil;
+# 5. Abschnitt: Anlagepolitik
 
-c.
+###### Art. 15 Vermögensanlage und Rechnungsführung
 
-dem Nennwert der Versicherungsansprüche und Garantien.
+<sup>1</sup> Die Mittel der Fonds sind so anzulegen, dass ihre Sicherheit sowie eine angemessene Anlagerendite und die Zahlungsbereitschaft je Kernanlage gewährleistet sind.
 
-2 Vom angesammelten Kapital werden abgezogen:
+<sup>1bis</sup> Die beiden Fonds können gemeinsam verwaltet werden.[^30]
 
-a.
+<sup>2</sup> Für jeden Fonds wird gesondert Rechnung geführt.
 
-die von den Fonds für die betreffende Anlage geleisteten Zahlungen;
+###### Art. 16 Anlagebeschränkung
 
-b.
+<sup>1</sup>
 
-der auf die betreffende Anlage fallende Anteil an den Verwaltungskosten.
+Die Mittel der Fonds dürfen nicht angelegt werden in:
 
-3 Die Erfolgsanteile umfassen Zinsen, Dividenden und weitere Erträge sowie Ge-
+- a. die beitragspflichtigen Unternehmen;
+- b. Unternehmen, deren Beteiligung an beitragspflichtigen Unternehmen 20 Prozent übersteigt;
+- c. schweizerische Unternehmen, die auf Grund von Strombezugsrechten Strom aus Kernkraftwerken liefern oder beziehen und weiterliefern.
 
-winne und Verluste auf den Fondsvermögen. Sie werden für jeden Eigentümer per
-31. Dezember des Rechnungsjahres berechnet und seinem Konto gutgeschrieben
-bzw. belastet.
-4 …19
+<sup>2</sup> Die Beschränkungen nach Absatz 1 gelten nicht für die Anlage von Fondsmitteln in Kollektivanlagen wie z.B. indexgebundene Vermögensanlagen und Anlagen in Fondsprodukte.
 
-Art. 13a20
+# 6. Abschnitt: Währung und Rechnungswesen
 
-Rückerstattung
+###### Art. 17 Währung
 
-1 Übersteigt der Ist-Wert des Fondskapitals vor der endgültigen Ausserbetriebnahme
+Grundlage für die Berechnung der Kosten, der Beiträge und der Ansprüche ist der Schweizer Franken.
 
-den mathematischen Wert nach Anhang 2 an mindestens zwei aufeinanderfolgenden
-Bilanzstichtagen, so erstattet die Kommission den Beitragspflichtigen auf Antrag
-und unter Berücksichtigung der Anlagestruktur den Betrag zurück, der den mathematischen Wert übersteigt.21
-2 Übersteigt der Ist-Wert des Fondskapitals nach der endgültigen Ausserbetrieb-
+###### Art. 18 Rechnungswesen
 
-nahme einer Kernanlage den Soll-Wert für diesen Zeitpunkt an mindestens zwei
-aufeinanderfolgenden Bilanzstichtagen um mehr als 10 Prozent, so erstattet die
-Kommission den Beitragspflichtigen auf Antrag und unter Berücksichtigung der
-Anlagestruktur den Betrag zurück, der diesen Soll-Wert übersteigt.
-3 Die Rückerstattung erfolgt innerhalb einer angemessenen Frist.
-4 Keine Rückerstattung an die Beitragspflichtigen erfolgt, falls gegenüber einem der
+<sup>1</sup> Das Rechnungsjahr entspricht dem Kalenderjahr.
 
-Beitragspflichtigen der Konkurs eröffnet oder die Nachlassstundung bewilligt wurde.
+<sup>2</sup> Die Fondsrechnungen werden nach den Vorschriften des Obligationenrechts[^31] (OR) über die kaufmännische Buchführung und Rechnungslegung (Art. 957–962*a* OR) geführt. Nicht anwendbar sind die Artikel 961–961*d* OR[^32]. Die Rechnungslegung muss die Vermögenslage und die jährlichen Fondsergebnisse so darstellen, dass sich Dritte ein zuverlässiges Urteil bilden können. Sie muss Aufschluss über die jährlichen Fondsergebnisse geben.[^33]
 
-19
-20
-21
+<sup>3</sup> Wertschriften werden zu Kursen bilanziert, wie sie von den Banken bei der Depotbewertung ermittelt werden.
 
-8
+<sup>4</sup> …[^34]
 
-Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015
-(AS 2014 2231).
-Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
+# 7. Abschnitt:[^35] Rückstellungen für Entsorgungskosten vor der endgültigen Ausserbetriebnahme der Kernkraftwerke
 
-Stilllegungs- und Entsorgungsfondsverordnung
+###### Art. 19
 
-Art. 14
+<sup>1</sup> Die Eigentümer unterbreiten der Kommission für die Entsorgungskosten, die vor der endgültigen Ausserbetriebnahme der Kernkraftwerke anfallen, den Rückstellungsplan zur Genehmigung.
 
-732.17
+<sup>2</sup> Sie legen der Kommission zudem den Prüfbericht der Revisionsstelle über die Einhaltung der Rückstellungspläne und die zweckgebundene Verwendung von Rückstellungen vor.
 
-Bezahlung von Stilllegungs- und Entsorgungskosten
+# 8. Abschnitt: Organisation
 
-1 Die Eigentümer reichen die auf ihren Namen ausgestellten Rechnungen und Rech-
+###### Art. 20[^36] Organe
 
-nungen für selbst erbrachte Leistungen für Aufwendungen im Zusammenhang mit
-der Stilllegung und der Entsorgung der Geschäftsstelle zur Prüfung ein.
-2 Die Geschäftsstelle prüft die Rechnungen auf die formelle Richtigkeit und veran-
+<sup>1</sup>
 
-lasst die termingerechte Zahlung durch die Fonds. Zahlungen der Fonds erfolgen
-nur, wenn die betreffenden Eigentümer mit den Beitragszahlungen nicht in Verzug
-sind. Die Zahlungen, exklusive Mehrwertsteuer, erfolgen an die Eigentümer.22
-3 Der Eigentümer kann wählen, ob die Bezahlung seiner Einlage belastet oder mit
+Die Organe der Fonds sind:
 
-seinen Versicherungsansprüchen und Garantien verrechnet wird.
+- a. die Kommission;
+- b. die Geschäftsstelle;
+- c. die Revisionsstelle.
 
-5. Abschnitt: Anlagepolitik
-Art. 15
+<sup>2</sup> Die Mitglieder der Kommission und die Revisionsstelle werden vom Bundesrat jeweils für eine Amtsdauer von vier Jahren gewählt. Die Amtsdauer richtet sich nach der Legislaturperiode des Nationalrats. Sie beginnt am 1. Januar und endet am 31. Dezember.
 
-Vermögensanlage und Rechnungsführung
+<sup>3</sup> Das Mandat von Kommissionsmitgliedern oder der Revisionsstelle, die während der Amtsdauer gewählt werden, endet mit deren Ablauf.
 
-1 Die Mittel der Fonds sind so anzulegen, dass ihre Sicherheit sowie eine angemes-
+<sup>4</sup> Für Kommissionsmitglieder gilt sinngemäss die Amtszeitbeschränkung nach Artikel 8*i* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^37] (RVOV).
 
-sene Anlagerendite und die Zahlungsbereitschaft je Kernanlage gewährleistet sind.
-2 Für jeden Fonds wird gesondert Rechnung geführt.
+###### Art. 21[^38] Kommission
 
-Art. 16
+<sup>1</sup> Der Kommission gehören höchstens elf Mitglieder an.
 
-Anlagebeschränkung
+<sup>2</sup> Die Eigentümer haben Anspruch auf eine angemessene Vertretung, höchstens aber auf einen Drittel der Kommissionssitze.
 
-1 Die Mittel der Fonds dürfen nicht angelegt werden in:
+<sup>3</sup> Mitarbeiterinnen und Mitarbeiter des UVEK, des ENSI und von Unternehmen, die im Auftrag des Stilllegungs- und des Entsorgungsfonds bei der Prüfung der Kostenstudien mitgewirkt haben, sind nicht als Mitglieder der Kommission oder der Ausschüsse wählbar.
 
-a.
+<sup>4</sup> Für die Vertretung der Geschlechter und der Sprachregionen gelten die Artikel 8*c* Absatz 1 und 8*c*<sup>bis</sup> Absatz 1 RVOV[^39] sinngemäss. Von diesen Vorgaben kann aus Gründen der Qualifikation ausnahmsweise abgewichen werden.
 
-die beitragspflichtigen Unternehmen;
+<sup>5</sup> Die Kommission kann Fachleute beiziehen.
 
-b.
+###### Art. 21a[^40] Unabhängigkeit
 
-Unternehmen, deren Beteiligung an beitragspflichtigen Unternehmen
-20 Prozent übersteigt;
+<sup>1</sup> Kommissionsmitglieder, die nicht die Eigentümer vertreten, dürfen zu den Eigentümern in keiner Beziehung stehen, die den Anschein der Voreingenommenheit erwecken kann.
 
-c.
+<sup>2</sup> Will ein solches Mitglied eine Tätigkeit aufnehmen, die mit seiner Unabhängigkeit unvereinbar sein könnte, so holt es vorgängig die Empfehlung der Kommission ein. In Zweifelsfällen ersucht die Kommission das UVEK um eine Beurteilung.
 
-schweizerische Unternehmen, die auf Grund von Strombezugsrechten Strom
-aus Kernkraftwerken liefern oder beziehen und weiterliefern.
+###### Art. 21b[^41] Verschwiegenheit
 
-2 Die Beschränkungen nach Absatz 1 gelten nicht für die Anlage von Fondsmitteln
+<sup>1</sup> Die Beratungen der Kommission sowie ihrer Ausschüsse und Fachgruppen sind nicht öffentlich. Die Beratungen und Unterlagen sind vertraulich, soweit die öffentlichen Interessen an deren Geheimhaltung überwiegen.
 
-in Kollektivanlagen wie z.B. indexgebundene Vermögensanlagen und Anlagen in
-Fondsprodukte.
+<sup>2</sup> Die Kommissionsmitglieder und die übrigen an Sitzungen teilnehmenden Personen unterstehen den für die Angestellten des Bundes geltenden Vorschriften über die Amtsverschwiegenheit und die Zeugnispflicht.
 
-6. Abschnitt: Währung und Rechnungswesen
-Art. 17
+<sup>3</sup> Zuständige Behörde nach Artikel 320 Ziffer 2 des Strafgesetzbuches[^42] ist das UVEK.
 
-Währung
+<sup>4</sup> Die Pflicht zur Verschwiegenheit bleibt auch für ausgeschiedene Kommissionsmitglieder bestehen.
 
-Grundlage für die Berechnung der Kosten, der Beiträge und der Ansprüche ist der
-Schweizer Franken.
+###### Art. 21c[^43] Entschädigung der Kommissionsmitglieder
 
-22
+<sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, richtet sich die Entschädigung sinngemäss nach den Artikeln 8*l*–8*t* RVOV[^44] für marktorientierte Kommissionen der Kategorie M2/A. Bei Teilzeitpensen legt das UVEK den Beschäftigungsgrad fest.
 
-Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
+<sup>2</sup> Für Vorsitzende von Ausschüssen gelten die Ansätze für eine Präsidentin oder einen Präsidenten.
 
-9
+<sup>3</sup> Für unabhängige Mitglieder kann das UVEK die Ansätze höchstens um 50 Prozent erhöhen.
 
-732.17
+###### Art. 22 Ausschüsse und Fachgruppen[^45]
 
-Kernenergie
+<sup>1</sup> Die Kommission kann aus Kommissionsmitgliedern und beigezogenen Fachleuten zusammengesetzte Ausschüsse und Fachgruppen bilden.[^46]
 
-Art. 18
+<sup>1bis</sup> Die Eigentümer haben Anspruch auf eine angemessene Vertretung, höchstens aber auf einen Drittel der Sitze im jeweiligen Ausschuss oder der jeweiligen Fachgruppe.[^47]
 
-Rechnungswesen
+<sup>2</sup> Den Vorsitz der Ausschüsse führt ein Kommissionsmitglied.
 
-1 Das Rechnungsjahr entspricht dem Kalenderjahr.
-2 Die
+<sup>3</sup> Die Ausschüsse und Fachgruppen erarbeiten Entscheidungsunterlagen für die Kommission.
 
-Fondsrechnungen werden nach den Vorschriften des Obligationenrechts23
-(OR) über die kaufmännische Buchführung und Rechnungslegung (Art. 957–962a
-OR) geführt. Nicht anwendbar sind die Artikel 961–961d OR24. Die Rechnungslegung muss die Vermögenslage und die jährlichen Fondsergebnisse so darstellen,
-dass sich Dritte ein zuverlässiges Urteil bilden können. Sie muss Aufschluss über die
-jährlichen Fondsergebnisse geben.25
-3 Wertschriften werden zu Kursen bilanziert, wie sie von den Banken bei der Depot-
-
-bewertung ermittelt werden.
-4 …26
-
-7. Abschnitt:27
-Rückstellungen für Entsorgungskosten vor der endgültigen
-Ausserbetriebnahme der Kernkraftwerke
-Art. 19
-1 Die Eigentümer unterbreiten der Kommission für die Entsorgungskosten, die vor
-
-der endgültigen Ausserbetriebnahme der Kernkraftwerke anfallen, den Rückstellungsplan zur Genehmigung.
-2 Sie legen der Kommission zudem den Prüfbericht der Revisionsstelle über die
-
-Einhaltung der Rückstellungspläne und die zweckgebundene Verwendung von
-Rückstellungen vor.
-
-8. Abschnitt: Organisation
-Art. 2028
-
-Organe
-
-1 Die Organe der Fonds sind:
-
-23
-24
-25
-26
-27
-28
-
-10
-
-a.
-
-die Kommission;
-
-b.
-
-die Geschäftsstelle;
-
-c.
-
-die Revisionsstelle.
-SR 220
-Berichtigung vom 12. Aug. 2014 (AS 2014 2487).
-Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015
-(AS 2014 2231).
-Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-
-Stilllegungs- und Entsorgungsfondsverordnung
-
-732.17
-
-2 Die Mitglieder der Kommission und die Revisionsstelle werden vom Bundesrat
-
-jeweils für eine Amtsdauer von vier Jahren gewählt. Die Amtsdauer richtet sich nach
-der Legislaturperiode des Nationalrats. Sie beginnt am 1. Januar und endet am
-31. Dezember.
-3 Das Mandat von Kommissionsmitgliedern oder der Revisionsstelle, die während
-
-der Amtsdauer gewählt werden, endet mit deren Ablauf.
-4 Für Kommissionsmitglieder gilt sinngemäss die Amtszeitbeschränkung nach Arti-
-
-kel 8i der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November
-199829 (RVOV).
-Art. 21
-
-Kommission
-
-1 Der Kommission gehören höchstens elf Mitglieder an.30
-2 Die Eigentümer haben Anspruch auf eine angemessene Vertretung, höchstens aber
-
-auf die Hälfte der Kommissionssitze.
-2bis Mitarbeiterinnen und Mitarbeiter des UVEK und des ENSI sind nicht als Mit-
-
-glieder der Kommission oder der Ausschüsse wählbar.31
-3 Die Kommission kann Fachleute beiziehen.
-
-Art. 21a32
-
-Unabhängigkeit
-
-1 Kommissionsmitglieder, die nicht die Eigentümer vertreten, dürfen zu den Eigen-
-
-tümern in keiner Beziehung stehen, die den Anschein der Voreingenommenheit
-erwecken kann.
-2 Will ein solches Mitglied eine Tätigkeit aufnehmen, die mit seiner Unabhängigkeit
-
-unvereinbar sein könnte, so holt es vorgängig die Empfehlung der Kommission ein.
-In Zweifelsfällen ersucht die Kommission das UVEK um eine Beurteilung.
-Art. 21b33
-
-Verschwiegenheit
-
-1 Die Beratungen der Kommission sowie ihrer Ausschüsse und Fachgruppen sind
-
-nicht öffentlich. Die Beratungen und Unterlagen sind vertraulich, soweit die öffentlichen Interessen an deren Geheimhaltung überwiegen.
-2 Die Kommissionsmitglieder und die übrigen an Sitzungen teilnehmenden Personen
-
-unterstehen den für die Angestellten des Bundes geltenden Vorschriften über die
-Amtsverschwiegenheit und die Zeugnispflicht.
-
-29
-30
-31
-32
-33
-
-SR 172.010.1
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-
-11
-
-732.17
-
-Kernenergie
-
-3 Zuständige Behörde nach Artikel 320 Ziffer 2 des Strafgesetzbuches34 ist das
-UVEK.
-4 Die Pflicht zur Verschwiegenheit bleibt auch für ausgeschiedene Kommissions-
-
-mitglieder bestehen.
-Art. 21c35
-
-Entschädigung der Kommissionsmitglieder
-
-1 Soweit diese Verordnung nichts anderes bestimmt, richtet sich die Entschädigung
-
-sinngemäss nach den Artikeln 8l–8t RVOV36 für marktorientierte Kommissionen
-der Kategorie M2/A. Bei Teilzeitpensen legt das UVEK den Beschäftigungsgrad
-fest.
-2 Für Vorsitzende von Ausschüssen gelten die Ansätze für eine Präsidentin oder
-
-einen Präsidenten.
-3 Für unabhängige Mitglieder kann das UVEK die Ansätze höchstens um 50 Prozent
-
-erhöhen.
-Art. 22
-
-Ausschüsse und Fachgruppen37
-
-1 Die Kommission kann aus Kommissionsmitgliedern und beigezogenen Fachleuten
-
-zusammengesetzte Ausschüsse und Fachgruppen bilden.38
-1bis Die Eigentümer haben Anspruch auf eine angemessene Vertretung, höchstens
-
-aber auf die Hälfte der Sitze im jeweiligen Ausschuss oder der jeweiligen Fachgruppe.39
-2 Den Vorsitz der Ausschüsse führt ein Kommissionsmitglied.
-3 Die
-
-Ausschüsse und Fachgruppen erarbeiten Entscheidungsunterlagen für die
-Kommission.
-Art. 23
-
-Aufgaben
+###### Art. 23 Aufgaben
 
 Die Kommission hat insbesondere folgende Aufgaben:
-a.40 Sie beantragt dem UVEK die Vorgaben für die Erstellung der Kostenstudie.
-abis.41 Sie leitet und koordiniert die Überprüfung der Kostenstudie.
-34
-35
-36
-37
-38
-39
-40
-41
 
-12
+- a.[^48] Sie beantragt dem UVEK die Vorgaben für die Erstellung der Kostenstudie.
+- a<sup>bis</sup>.[^49] Sie leitet und koordiniert die Überprüfung der Kostenstudie.
+- a<sup>ter</sup>.[^50] Sie beantragt dem UVEK die voraussichtliche Höhe der Stilllegungs- und Entsorgungskosten.
+- b. Sie legt das finanzmathematische Modell zur Berechnung der Beiträge, den Finanzplan und das Budget für die Stilllegungs- und Entsorgungskosten fest.
+- c. Sie legt die Beiträge der Eigentümer an die Fonds fest.
+- d. Sie beschliesst über die Annahme von Wertschriften, Versicherungsansprüchen und Garantien.
+- e. Sie beschliesst über Höhe und Zeitpunkt des Ausgleichs von Fehlbeträgen und Überschüssen.
+- f. Sie gewährt Vorschüsse der Fonds unter sich.
+- g. Sie beantragt dem UVEK[^51] zuhanden des Bundesrates Vorschüsse des Bundes.
+- h. Sie stellt fest, dass ein Eigentümer seinen Verpflichtungen vollständig nachgekommen ist.
+- i.[^52] Sie genehmigt den Rückstellungsplan für die vor der endgültigen Ausserbetriebnahme der Kernkraftwerke anfallenden Entsorgungskosten.
+- j. Sie prüft die angefallenen Stilllegungs-, Entsorgungs- und Verwaltungskosten und belastet sie den Fonds.
+- k. Sie bewilligt die Zahlung von Entsorgungskosten, die bisher nicht Teil der Kostenschätzung waren.
+- l. Sie beschliesst über Höhe und Zeitpunkt von Rückerstattungen gemäss Artikel 78 Absatz 2 des Kernenergiegesetzes vom 21. März 2003.
+- m. Sie legt das Fondsvermögen an.
+- n.[^53] Sie erlässt die Anlagerichtlinien.
+- o. Sie ernennt die Geschäftsstelle.
+- p. Sie bestimmt die Depotstellen und ernennt die Vermögensverwalter.
+- q. Sie wählt die Mitglieder der Ausschüsse.
+- r. Sie überwacht die Tätigkeiten der Geschäftsstelle und der von ihr eingesetzten Ausschüsse und Fachleute.
+- s.[^54] Sie erteilt dem Bundesamt für Energie (BFE) alle für den Vollzug der Aufsicht erforderlichen Auskünfte.
+- t.[^55] Sie erstellt die Jahresberichte und Jahresrechnungen und unterbreitet die Jahresberichte dem Bundesrat zur Genehmigung.
 
-SR 311.0
-Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-SR 172.010.1
-Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
+###### Art. 24 Zeichnungsberechtigung
 
-Stilllegungs- und Entsorgungsfondsverordnung
+<sup>1</sup> Für die Fonds zeichnet die Präsidentin bzw. der Präsident oder die Vizepräsidentin bzw. der Vizepräsident zusammen mit einem anderen Kommissionsmitglied.
 
-732.17
+<sup>2</sup> Die Kommission kann weitere Zeichnungsberechtigungen erteilen.
 
-ater.42 Sie beantragt dem UVEK die voraussichtliche Höhe der Stilllegungs- und
-Entsorgungskosten.
-b.
+###### Art. 25 Sitzungen, Beschlussfähigkeit, Abstimmungen
 
-Sie legt das finanzmathematische Modell zur Berechnung der Beiträge, den
-Finanzplan und das Budget für die Stilllegungs- und Entsorgungskosten fest.
+<sup>1</sup> Die Kommission wird durch die Präsidentin bzw. den Präsidenten oder bei Verhinderung durch die Vizepräsidentin bzw. den Vizepräsidenten einberufen. Die Sitzungen finden statt, so oft es die Geschäfte erfordern, mindestens aber einmal im Jahr, oder wenn dies von mindestens einem Drittel der Mitglieder verlangt wird.
 
-c.
+<sup>2</sup> Die Kommission ist beschlussfähig, wenn mindestens zwei Drittel der Mitglieder anwesend sind. Die Beschlüsse werden mit dem einfachen Mehr der Anwesenden gefasst. Die Präsidentin bzw. der Präsident stimmt mit und hat bei Stimmengleichheit den Stichentscheid.
 
-Sie legt die Beiträge der Eigentümer an die Fonds fest.
+<sup>3</sup> Beschlüsse können auf dem Zirkularweg mit dem einfachen Mehr gefasst werden, wenn mindestens zwei Drittel der Mitglieder innerhalb der angesetzten Frist ihre Stimme abgeben und wenn kein Mitglied die mündliche Verhandlung des Gegenstands verlangt. Solche Beschlüsse sind im Protokoll der nächsten Kommissionssitzung festzuhalten.
 
-d.
+<sup>4</sup> Jedes Mitglied kann sich an einer Sitzung durch ein anderes Mitglied mit Vollmacht zur Stimmabgabe vertreten lassen. Ein Mitglied darf höchstens ein anderes Mitglied vertreten.
 
-Sie beschliesst über die Annahme von Wertschriften, Versicherungsansprüchen und Garantien.
+###### Art. 26 Geschäftsstelle
 
-e.
+<sup>1</sup>
 
-Sie beschliesst über Höhe und Zeitpunkt des Ausgleichs von Fehlbeträgen
-und Überschüssen.
+Die Geschäftsstelle hat insbesondere folgende Aufgaben:
 
-f.
+- a. Sie führt die Rechnungen und erledigt den Zahlungsverkehr, sofern die Kommission die Zuständigkeit nicht anders bestimmt.
+- b. Sie bereitet die Sitzungen der Kommission vor und vollzieht deren Beschlüsse.
+- c. Sie verfasst die Protokolle.
 
-Sie gewährt Vorschüsse der Fonds unter sich.
+<sup>2</sup> Die Kommission kann der Geschäftsstelle weitere Aufgaben zuweisen.
 
-g.
+###### Art. 27[^56] Revisionsstelle
 
-Sie beantragt dem UVEK43 zuhanden des Bundesrates Vorschüsse des Bundes.
+<sup>1</sup> Auf die Revisionsstelle und die Revision sind die Vorschriften des Aktienrechts zur ordentlichen Revision sinngemäss anwendbar.
 
-h.
+<sup>2</sup> Die Revisionsstelle erstattet der Kommission und dem UVEK zuhanden des Bundesrats über das Ergebnis der Prüfung Bericht.
 
-Sie stellt fest, dass ein Eigentümer seinen Verpflichtungen vollständig nachgekommen ist.
+<sup>3</sup> Sie bestätigt nach Vorliegen neuer Kostenstudien und vor der Beitragsveranlagung die Plausibilität des finanzmathematischen Modells, prüft dessen korrekte Funktionsweise sowie die Übernahme der Daten aus den Kostenstudien.
 
-i.44 Sie genehmigt den Rückstellungsplan für die vor der endgültigen Ausserbetriebnahme der Kernkraftwerke anfallenden Entsorgungskosten.
-j.
+###### Art. 28 Kosten
 
-Sie prüft die angefallenen Stilllegungs-, Entsorgungs- und Verwaltungskosten und belastet sie den Fonds.
+Die Taggelder und Reiseentschädigungen für die Mitglieder der Kommission sowie die Kosten der Geschäftsstelle, der Revisionsstelle und der Fachleute sowie für die von der Kommission erteilten Aufträge gehen zu Lasten der Fonds.
 
-k.
+# 9. Abschnitt: Aufsicht und Rechtspflege
 
-Sie bewilligt die Zahlung von Entsorgungskosten, die bisher nicht Teil der
-Kostenschätzung waren.
-
-l.
-
-Sie beschliesst über Höhe und Zeitpunkt von Rückerstattungen gemäss Artikel 78 Absatz 2 des Kernenergiegesetzes vom 21. März 2003.
-
-m. Sie legt das Fondsvermögen an.
-n.45 Sie erlässt die Anlagerichtlinien.
-o.
-
-Sie ernennt die Geschäftsstelle.
-
-p.
-
-Sie bestimmt die Depotstellen und ernennt die Vermögensverwalter.
-
-q.
-
-Sie wählt die Mitglieder der Ausschüsse.
-
-r.
-
-Sie überwacht die Tätigkeiten der Geschäftsstelle und der von ihr eingesetzten Ausschüsse und Fachleute.
-
-s.46 Sie erteilt dem Bundesamt für Energie (BFE) alle für den Vollzug der Aufsicht erforderlichen Auskünfte.
-42
-43
-44
-45
-46
-
-Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Ausdruck gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231). Die Änd. wurde im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-
-13
-
-732.17
-
-Kernenergie
-
-t.47 Sie erstellt die Jahresberichte und Jahresrechnungen und unterbreitet die Jahresberichte dem Bundesrat zur Genehmigung.
-Art. 24
-
-Zeichnungsberechtigung
-
-1 Für die Fonds zeichnet die Präsidentin bzw. der Präsident oder die Vizepräsidentin
-
-bzw. der Vizepräsident zusammen mit einem anderen Kommissionsmitglied.
-2 Die Kommission kann weitere Zeichnungsberechtigungen erteilen.
-
-Art. 25
-
-Sitzungen, Beschlussfähigkeit, Abstimmungen
-
-1 Die Kommission wird durch die Präsidentin bzw. den Präsidenten oder bei Ver-
-
-hinderung durch die Vizepräsidentin bzw. den Vizepräsidenten einberufen. Die
-Sitzungen finden statt, so oft es die Geschäfte erfordern, mindestens aber einmal im
-Jahr, oder wenn dies von mindestens einem Drittel der Mitglieder verlangt wird.
-2 Die Kommission ist beschlussfähig, wenn mindestens zwei Drittel der Mitglieder
-
-anwesend sind. Die Beschlüsse werden mit dem einfachen Mehr der Anwesenden
-gefasst. Die Präsidentin bzw. der Präsident stimmt mit und hat bei Stimmengleichheit den Stichentscheid.
-3 Beschlüsse können auf dem Zirkularweg mit dem einfachen Mehr gefasst werden,
-
-wenn mindestens zwei Drittel der Mitglieder innerhalb der angesetzten Frist ihre
-Stimme abgeben und wenn kein Mitglied die mündliche Verhandlung des Gegenstands verlangt. Solche Beschlüsse sind im Protokoll der nächsten Kommissionssitzung festzuhalten.
-4 Jedes Mitglied kann sich an einer Sitzung durch ein anderes Mitglied mit Vollmacht zur Stimmabgabe vertreten lassen. Ein Mitglied darf höchstens ein anderes
-Mitglied vertreten.
-
-Art. 26
-
-Geschäftsstelle
-
-1 Die Geschäftsstelle hat insbesondere folgende Aufgaben:
-
-a.
-
-Sie führt die Rechnungen und erledigt den Zahlungsverkehr, sofern die
-Kommission die Zuständigkeit nicht anders bestimmt.
-
-b.
-
-Sie bereitet die Sitzungen der Kommission vor und vollzieht deren Beschlüsse.
-
-c.
-
-Sie verfasst die Protokolle.
-
-2 Die Kommission kann der Geschäftsstelle weitere Aufgaben zuweisen.
-
-47
-
-14
-
-Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-
-Stilllegungs- und Entsorgungsfondsverordnung
-
-Art. 27
-
-732.17
-
-Revisionsstelle
-
-1 Der Prüfauftrag der Revisionsstelle, ihre Stellung, Befähigung, Unabhängigkeit
-
-und Berichterstattung richtet sich sinngemäss nach den Bestimmungen des Aktienrechts.
-2 Die Revisionsstelle erstattet der Kommission und dem UVEK zuhanden des Bun-
-
-desrats über das Ergebnis der Prüfung Bericht.
-Art. 28
-
-Kosten
-
-Die Taggelder und Reiseentschädigungen für die Mitglieder der Kommission sowie
-die Kosten der Geschäftsstelle, der Revisionsstelle und der Fachleute sowie für die
-von der Kommission erteilten Aufträge gehen zu Lasten der Fonds.
-
-9. Abschnitt: Aufsicht und Rechtspflege
-Art. 2948
-
-Aufsicht
+###### Art. 29[^57] Aufsicht
 
 Die Fonds unterstehen der Aufsicht des Bundesrats.
-Art. 29a49
 
-Zuständigkeiten
+###### Art. 29a[^58] Zuständigkeiten
 
-1 Der Bundesrat hat folgende Zuständigkeiten:
+<sup>1</sup>
 
-a.
+Der Bundesrat hat folgende Zuständigkeiten:
 
-Er wählt die Mitglieder der Kommission und deren Präsidentin oder Präsidenten sowie deren Vizepräsidentin oder Vizepräsidenten.
+- a. Er wählt die Mitglieder der Kommission und deren Präsidentin oder Präsidenten sowie deren Vizepräsidentin oder Vizepräsidenten.
+- b. Er wählt die Revisionsstelle.
+- c. Er genehmigt die Jahresberichte.
+- d. Er erteilt der Kommission Entlastung.
+- e. Stellt er Fehlentwicklungen fest, so kann er namentlich Mitglieder der Kommission und die Revisionsstelle abberufen oder ersetzen.
 
-b.
+<sup>2</sup>
 
-Er wählt die Revisionsstelle.
+Das UVEK hat folgende Zuständigkeiten:
 
-c.
+- a. Es erlässt ein Reglement über die Organisation der Fonds, die Grundsätze und Ziele der Vermögensanlage sowie über den Anlagerahmen.
+- b. Es legt die Vorgaben für die Erstellung der Kostenstudie im Einzelfall fest.
+- c. Es legt die voraussichtliche Höhe der Stilllegungs- und Entsorgungskosten im Einzelfall fest.
+- d.[^59] Es legt auf Vorschlag der Kommission das Anforderungsprofil für die Mitglieder der Kommission, die Vorsitzenden des Anlage- und des Kostenausschusses sowie für deren Mitglieder fest.
 
-Er genehmigt die Jahresberichte.
+<sup>3</sup> Das BFE ist zuständig für Vorbereitung und Vollzug der Entscheidungen des Bundesrats und des UVEK.
 
-d.
-
-Er erteilt der Kommission Entlastung.
-
-e.
-
-Stellt er Fehlentwicklungen fest, so kann er namentlich Mitglieder der
-Kommission und die Revisionsstelle abberufen oder ersetzen.
-
-2 Das UVEK hat folgende Zuständigkeiten:
-
-a.
-
-Es erlässt ein Reglement über die Organisation der Fonds, die Grundsätze
-und Ziele der Vermögensanlage sowie über den Anlagerahmen.
-
-b.
-
-Es legt die Vorgaben für die Erstellung der Kostenstudie im Einzelfall fest.
-
-c.
-
-Es legt die voraussichtliche Höhe der Stilllegungs- und Entsorgungskosten
-im Einzelfall fest.
-
-3 Das BFE ist zuständig für Vorbereitung und Vollzug der Entscheidungen des
-
-Bundesrats und des UVEK.
-48
-49
-
-Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-
-15
-
-732.17
-
-Kernenergie
-
-Art. 30
-
-Berichterstattung
+###### Art. 30 Berichterstattung
 
 Die Kommission stellt dem UVEK zuhanden des Bundesrats und den beitragspflichtigen Eigentümern die Jahresberichte für jeden Fonds zu. Diese enthalten die Jahresrechnungen und die Berichte der Revisionsstelle und informieren über die Grundsätze und Ziele der Vermögensanlage.
-Art. 31
 
-Rechtsmittel
+###### Art. 31 Rechtsmittel
 
-Das Verfahren für den Erlass und die Anfechtung von Verfügungen der Fonds
-richtet sich nach der Gesetzgebung über das Bundesverwaltungsverfahren und die
-Bundesrechtspflege.
+Das Verfahren für den Erlass und die Anfechtung von Verfügungen der Fonds richtet sich nach der Gesetzgebung über das Bundesverwaltungsverfahren und die Bundesrechtspflege.
 
-10. Abschnitt: Schlussbestimmungen
-Art. 3250
-Art. 33
+# 10. Abschnitt: Schlussbestimmungen
 
-Aufhebung bisherigen Rechts
+###### Art. 32[^60]
+
+###### Art. 33 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
-1.
 
-Stilllegungsfondsverordnung vom 5. Dezember 198351;
+- 1. Stilllegungsfondsverordnung vom 5. Dezember 1983[^61];
+- 2. Entsorgungsfondsverordnung vom 6. März 2000[^62];
+- 3. Reglement des UVEK vom 21. Februar 1985[^63] für den Stilllegungsfonds für Kernanlagen;
+- 4. Reglement des UVEK vom 15. Oktober 2001[^64] für den Entsorgungsfonds für Kernkraftwerke.
 
-2.
-
-Entsorgungsfondsverordnung vom 6. März 200052;
-
-3.
-
-Reglement des UVEK vom 21. Februar 198553 für den Stilllegungsfonds für
-Kernanlagen;
-
-4.
-
-Reglement des UVEK vom 15. Oktober 200154 für den Entsorgungsfonds
-für Kernkraftwerke.
-
-Art. 33a55
-
-Übergangsbestimmung zur Änderung vom 25. Juni 2014
+###### Art. 33a[^65] Übergangsbestimmung zur Änderung vom 25. Juni 2014
 
 Die fünfjährige Veranlagungsperiode nach Artikel 9 Absatz 1 wird nach dem Inkrafttreten der Änderung vom 25. Juni 2014 dieser Verordnung weitergeführt.
 
-50
-51
-52
-53
-54
-55
+###### Art. 33b[^66] Änderung anderer Erlasse
 
-16
+…[^67]
 
-Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015
-(AS 2014 2231).
-[AS 1983 1871, 1996 2782, 2001 78, 2006 4705 Ziff. II 59]
-[AS 2000 1027, 2006 4705 Ziff. II 60]
-[AS 1985 327, 1994 1757, 1996 3433, 2004 643]
-[AS 2002 66, 2004 645]
-Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2231).
-
-Stilllegungs- und Entsorgungsfondsverordnung
-
-Art. 33b56
-
-732.17
-
-Änderung anderer Erlasse
-
-…57
-Art. 34
-
-Inkrafttreten
+###### Art. 34 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2008 in Kraft.
 
-56
-57
+Anhang 1
 
-Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-Die Änderung kann unter AS 2015 4043 konsultiert werden.
+(Art. 8*a* Abs. 3)
 
-17
+# Anlagerendite und Teuerungsrate
 
-732.17
+Der Beitragsberechnung nach Artikel 8*a* Absätze 1 und 2 werden zugrunde gelegt:
 
-Kernenergie
+- 1. eine Anlagerendite von 2,1 Prozent (nach Abzug der Kosten für die Vermögensbewirtschaftung inkl. Bankgebühren und Umsatzabgaben);
+- 2. eine Teuerungsrate von 0,5 Prozent.
+- [tab]
 
-Anhang 158
-(Art. 8a Abs. 2)
+Anhang 2
 
-Anlagerendite, Teuerungsrate und Sicherheitszuschlag
-Der Beitragsberechnung nach Artikel 8a Absatz 1 werden zugrunde gelegt:
-1.
+(Art. 8*a* Abs. 2, 9 Abs. 2 und 2<sup>bis</sup>)
 
-58
+# Begriffe sowie Regeln zur Ermittlung der Fondswerte
 
-18
-
-eine Anlagerendite von 3,5 Prozent (nach Abzug der Kosten für die Vermögensbewirtschaftung inkl. Bankgebühren und Umsatzabgaben);
-
-2.
-
-eine Teuerungsrate von 1,5 Prozent;
-
-3.
-
-ein Sicherheitszuschlag von 30 Prozent.
-
-Eingefügt durch Ziff. II der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
-
-732.17
-
-Stilllegungs- und Entsorgungsfondsverordnung
-
-Anhang 259
-(Art. 9 Abs. 2bis und 13a Abs. 1)
-
-Begriffe sowie Regeln zur Ermittlung der Fondswerte
 In dieser Verordnung bedeuten:
-1
 
-Barwert: der heutige Wert eines in der Zukunft erwarteten Geldbetrags.
+- 1 *Barwert:* der heutige Wert eines in der Zukunft erwarteten Geldbetrags.
+- 1.1 Der Barwert wird durch Abzinsung des künftigen Geldbetrags mit einem Kapitalzinssatz nach der folgenden Formel ermittelt:
 
-1.1 Der Barwert wird durch Abzinsung des künftigen Geldbetrags mit einem
-Kapitalzinssatz nach der folgenden Formel ermittelt:
+[Bild]
 
-PV: Barwert
-Ct: Geldbetrag im Zeitpunkt
-r: Kapitalzinssatz (entspricht der Anlagerendite nach Art. 8a Abs. 2)
-∆t: Zeitspanne (in Jahren) zwischen dem Zeitpunkt, an dem der Geldbetrag
-Ct anfällt, und dem Referenzjahr der Barwertberechnung
-1.2 Der Barwert der zukünftigen Kosten wird ermittelt, indem man für jedes zukünftige Kostenelement (= Geldbetrag Ct) den Barwert gemäss der Formel
-nach Ziffer 1.1 ermittelt und diese einzelnen Barwerte anschliessend zu einem (Gesamt-)Barwert aufsummiert.
-2
+- PV: Barwert
+- C<sub>t</sub>: Geldbetrag im Zeitpunkt
+- r: Kapitalzinssatz (entspricht der Anlagerendite nach Art. 8*a* Abs. 2)
+- Δt: Zeitspanne (in Jahren) zwischen dem Zeitpunkt, an dem der Geldbetrag C<sub>t</sub> anfällt, und dem Referenzjahr der Barwertberechnung
 
-Ist-Wert: der Wert eines Fondsanteils, der pro Kernanlage und Fonds per Bilanzstichtag ausgewiesen wird.
+- 1.2 Der Barwert der zukünftigen Kosten wird ermittelt, indem man für jedes zukünftige Kostenelement (= Geldbetrag C<sub>t</sub>) den Barwert gemäss der Formel nach Ziffer 1.1 ermittelt und diese einzelnen Barwerte anschliessend zu einem (Gesamt-)Barwert aufsummiert.
+- 2 *Ist-Wert:* der Wert eines Fondsanteils, der pro Kernanlage und Fonds per Bilanzstichtag ausgewiesen wird.
+- 3 …
+- 4 *Soll-Wert:*
+- 4.1 vor der endgültigen Ausserbetriebnahme: der Wert per Bilanzstichtag, der basierend auf dem Soll-Wert am Ende der vorangehenden Veranlagungsperiode über die angenommene Restbetriebsdauer einer Kernanlage mittels konstanter jährlicher Beiträge (unter Berücksichtigung der Anlagerendite) bis zur Ausserbetriebnahme zum Zielwert führt;
+- 4.2 nach der endgültigen Ausserbetriebnahme: der Barwert der zukünftigen Kosten nach aktueller Kostenstudie am Ende des jeweiligen Kalenderjahres bis zum Abschluss der Stilllegung- oder der Entsorgungsarbeiten, unter Einbezug von Anlagerendite und Teuerungsrate nach Anhang 1.
+- 5 *Zielwert:* der Wert, der im Zeitpunkt der endgültigen Ausserbetriebnahme einer Kernanlage erreicht sein muss.
 
-3
-
-mathematischer Wert: der Wert eines Fondsanteils pro Kernanlage und
-Fonds per Bilanzstichtag vor der endgültigen Ausserbetriebnahme, bei dem
-sich der Zielwert bei Ausserbetriebnahme allein mit der Anlagerendite nach
-Artikel 8a Absatz 2 des Fondskapitals erreichen lässt.
-
-4
-
-Soll-Wert:
-
-4.1 vor der endgültigen Ausserbetriebnahme: der Wert per Bilanzstichtag, der
-basierend auf dem Soll-Wert am Ende der vorangehenden Veranlagungsperiode über die angenommene Restbetriebsdauer einer Kernanlage
-mittels konstanter jährlicher Beiträge (unter Berücksichtigung der Anlagerendite) bis zur Ausserbetriebnahme zum Zielwert führt.
-4.2 nach der endgültigen Ausserbetriebnahme: der Barwert der zukünftigen
-Kosten nach aktueller Kostenstudie am Ende des jeweiligen Kalenderjahres
-bis zum Abschluss der Stilllegung- oder der Entsorgungsarbeiten, unter Einbezug von Sicherheitszuschlag, Anlagerendite und Teuerungsrate nach Artikel 8a.
-
-59
-
-Ursprünglich Anhang. Eingefügt durch Ziff. II der V vom 25. Juni 2014, in Kraft seit
-1. Jan. 2015 (AS 2014 2231).
-
-19
-
-732.17
-5
-
-20
-
-Kernenergie
-
-Zielwert: der Wert, der im Zeitpunkt der endgültigen Ausserbetriebnahme
-einer Kernanlage erreicht sein muss.
+[^1]: SR 732.1
+[^2]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^3]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^4]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^5]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^6]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^7]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^8]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^9]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^10]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^11]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^12]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^13]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^14]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^15]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^16]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^17]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^18]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^19]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4213).
+[^20]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^21]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^22]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^23]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^24]: SR 221.229.1
+[^25]: Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2231).
+[^26]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^27]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^28]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^29]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^30]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^31]: SR 220
+[^32]: Berichtigung vom 12. Aug. 2014 (AS 2014 2487).
+[^33]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^34]: Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2231).
+[^35]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^36]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^37]: SR 172.010.1
+[^38]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^39]: SR 172.010.1
+[^40]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^41]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^42]: SR 311.0
+[^43]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^44]: SR 172.010.1
+[^45]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^46]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^47]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^48]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^49]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^50]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^51]: Ausdruck gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^52]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^53]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^54]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^55]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^56]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^57]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^58]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^59]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^60]: Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2231).
+[^61]: [AS 1983 1871, 1996 2782, 2001 78, 2006 4705 Ziff. II 59]
+[^62]: [AS 2000 1027, 2006 4705 Ziff. II 60]
+[^63]: [AS 1985 327, 1994 1757, 1996 3433, 2004 643]
+[^64]: [AS 2002 66, 2004 645]
+[^65]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^66]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^67]: Die Änderung kann unter AS 2015 4043 konsultiert werden.
