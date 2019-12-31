@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/59141/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/59142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 800
 Gesundheitsgesetz
 (GesG)
-vom 13. September 2005 (Stand 1. Februar 2018)
+vom 13. September 2005 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004 1,
@@ -335,7 +335,7 @@ Nr. 800
 
 Befreiung vom Berufsgeheimnis
 Über die Befreiung vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des
-Schweizerischen Strafgesetzbuches 5 entscheidet die zuständige Behörde. *
+Schweizerischen Strafgesetzbuches5 entscheidet die zuständige Behörde. *
 1
 
 2
@@ -492,8 +492,7 @@ Massnahmen verfügen.
 3
 
 Die Berufsverbände sind ermächtigt, bei Ärztinnen und Ärzten, Zahnärztinnen und
-Zahnärzten, Tierärztinnen und Tierärzten sowie Apothekerinnen und Apothekern, welche
-keinen Notfalldienst leisten, eine zweckgebundene Ersatzabgabe zu erheben.
+Zahnärzten, Tierärztinnen und Tierärzten sowie Apothekerinnen und Apothekern, welche keinen Notfalldienst leisten, eine zweckgebundene Ersatzabgabe zu erheben.
 4
 
 Die Kosten der Notfallbehandlung sind in erster Linie von der Patientin oder vom Patienten und in zweiter Linie vom unterstützungspflichtigen Gemeinwesen zu tragen. Vorbehalten bleiben die Unterhalts- und Unterstützungspflichten der Angehörigen und der
@@ -682,9 +681,13 @@ ergreifen.
 § 47
 
 Rauchverbot
-Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgebäuden und Spitälern. Die Betreiber können Ausnahmebewilligungen für speziell bestimmte Zonen oder
-Räume erteilen.
+Das Rauchen in Innenräumen öffentlicher Einrichtungen ist gemäss den Bestimmungen
+des Bundesgesetzes zum Schutz vor Passivrauchen vom 3. Oktober 2008 9 verboten. *
 1
+
+2
+
+Die Luzerner Polizei erhebt bei Widerhandlungen gegen die bundesrechtlichen Vorschriften, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen. *
 
 § 48
 1
@@ -710,21 +713,22 @@ Schwangerschaftsberatung
 Der Kanton sorgt für eine umfassende Schwangerschaftsberatung. Er kann diese Aufgabe privaten Institutionen übertragen.
 1
 
-2
-
-Personen, die in der Schwangerschaftsberatung gemäss Absatz 1 tätig sind, unterstehen
-in Bezug auf Tatsachen, die sie bei der Erfüllung ihrer Aufgabe wahrnehmen, dem Amtsgeheimnis nach Artikel 320 des Schweizerischen Strafgesetzbuches.
-
 7
 8
+9
 
 SRL Nr. 804a
 G 2015 253 (SRL Nr. 892)
+SR 818.31
 
 14
 
 Nr. 800
 
+2
+
+Personen, die in der Schwangerschaftsberatung gemäss Absatz 1 tätig sind, unterstehen
+in Bezug auf Tatsachen, die sie bei der Erfüllung ihrer Aufgabe wahrnehmen, dem Amtsgeheimnis nach Artikel 320 des Schweizerischen Strafgesetzbuches.
 3
 
 Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches über
@@ -804,7 +808,7 @@ Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqu
 
 Betreiber
 Der Regierungsrat bezeichnet den Betreiber des kantonalen Krebsregisters. Er kann
-diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 20059 sind zu beachten.
+diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 200510 sind zu beachten.
 1
 
 2
@@ -825,7 +829,7 @@ hat der Betreiber des kantonalen Krebsregisters bei der Bearbeitung von Personen
 die allgemeinen Datenschutzbestimmungen des Kantons sowie jene der generellen Bewilligung gemäss Artikel 321bis des Schweizerischen Strafgesetzbuches einzuhalten.
 1
 
-9
+10
 
 SRL Nr. 26
 
@@ -862,11 +866,10 @@ k.
 Stadium der Ausdehnung der Krankheit bei Diagnose,
 l.
 Erst-Therapien,
-m.
-Vitalstatus.
+m. Vitalstatus.
 2
 Zur Sicherung der Qualität der im kantonalen Krebsregister gesammelten Personendaten kann der Betreiber diese mit folgenden nicht anonymisierten Daten der kantonalen
-Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009 10 abgleichen:
+Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009 11 abgleichen:
 a.
 Name und Vorname,
 b.
@@ -895,7 +898,7 @@ kantonale Krebsregister zu untersagen, aufzuklären. Untersagen diese die Weiter
 nicht, dürfen jene die Daten nach § 53d Absatz 1 dem kantonalen Krebsregister weitergeben.
 1
 
-10
+11
 
 SRL Nr. 25
 
@@ -917,7 +920,7 @@ Er hat sicherzustellen, dass in den auf den gesammelten Personendaten basierende
 3
 
 Die Weitergabe von anonymisierten Personendaten an öffentliche Statistikstellen und
-Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 200611.
+Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 200612.
 
 § 53g *
 
@@ -947,7 +950,7 @@ Der Regierungsrat regelt das Nähere der einzelnen Modellversuche jeweils durch 
 a.
 legt er den Rahmen, den Zweck und die zeitliche Befristung des Modellversuchs
 fest,
-11
+12
 
 SRL Nr. 28a
 
@@ -968,7 +971,7 @@ regelt er die Zugriffsrechte auf Personendaten,
 f.
 stellt er die Evaluation des Modellversuchs sicher.
 4
-Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990 12 sind einzuhalten.
+Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990 13 sind einzuhalten.
 
 7 Massnahmen gegen übertragbare Krankheiten
 § 54
@@ -995,7 +998,7 @@ Medizinprodukte.
 § 56
 1
 
-12
+13
 
 Verkehr mit Heilmitteln
 Der Verkehr mit Heilmitteln untersteht der staatlichen Kontrolle.
@@ -1011,7 +1014,7 @@ Nr. 800
 Für die Herstellung, das Inverkehrbringen und das Zulassungsverfahren, die Ein- und
 Ausfuhr und den Handel im Ausland, den Vertrieb, die Verschreibung und Abgabe, die
 Werbung und die Preisvergleiche, die klinischen Versuche mit Heilmitteln an Menschen
-sowie die Marktüberwachung und die Durchführung von Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 200013 sowie der Pharmakopöe.
+sowie die Marktüberwachung und die Durchführung von Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 200014 sowie der Pharmakopöe.
 3
 
 Im Zusammenhang mit der Ein- und Ausfuhr von Betäubungsmitteln durch kranke
@@ -1050,7 +1053,7 @@ oder nach eigener Formel gemäss Artikel 9 Absatz 2a, b und c des Heilmittelgese
 Voraussetzungen und Umfang der Bewilligungen gemäss Absatz 2 richten sich nach
 der Heilmittelgesetzgebung des Bundes.
 
-13
+14
 
 SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -1100,9 +1103,9 @@ Heilmittelgesetzgebung des Bundes und der Strafbehörden.
 
 Strafbestimmungen
 Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31 Absätze 1 und 4, 32 Absätze
-1 und 2, 37, 42, 43, 47, 48 oder 58 Absatz 2 dieses Gesetzes oder die entsprechenden
+1 und 2, 37, 42, 43, 48 oder 58 Absatz 2 dieses Gesetzes oder die entsprechenden
 Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit
-nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. *
 1
 
 Nr. 800
@@ -1114,17 +1117,17 @@ Nr. 800
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 198114 mit
+Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 198115 mit
 Ausnahme der §§ 62–66 sowie § 74,
 b.
-Gesetz über die Schulzahnpflege vom 15. Mai 194615.
+Gesetz über die Schulzahnpflege vom 15. Mai 194616.
 2
 Bis zum Erlass neuer Verordnungen bleiben die bisherigen in Kraft, soweit sie mit diesem Gesetz und mit der Bundesgesetzgebung nicht im Widerspruch stehen.
 1
 
 § 63
 
-Änderung von Erlassen16
+Änderung von Erlassen17
 
 § 64
 
@@ -1142,19 +1145,19 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 17
+Der Regierungsrat bestimmt das Inkrafttreten. 18
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 18
+Das Gesetz unterliegt dem fakultativen Referendum. 19
 
-14
 15
 16
-
 17
 
 18
+
+19
 
 G 1982 165 (SRL Nr. 800)
 G XIII 233 (SRL Nr. 546)
@@ -1188,6 +1191,8 @@ Titel 4.3
 § 46
 § 46 Abs. 1
 § 46 Abs. 3
+§ 47 Abs. 1
+§ 47 Abs. 2
 Titel 6
 Titel 6.1
 § 53a
@@ -1201,6 +1206,7 @@ Titel 6.2
 § 53h
 § 56 Abs. 3
 § 58 Abs. 2
+§ 61 Abs. 1
 
 Beschlussdatum
 13.09.2005
@@ -1218,6 +1224,8 @@ Beschlussdatum
 10.09.2007
 09.12.2013
 16.03.2015
+09.09.2019
+09.09.2019
 15.03.2010
 15.03.2010
 15.03.2010
@@ -1231,6 +1239,7 @@ Beschlussdatum
 15.03.2010
 18.06.2007
 16.06.2008
+09.09.2019
 
 Inkrafttreten
 01.01.2006
@@ -1248,6 +1257,8 @@ Inkrafttreten
 01.01.2008
 01.07.2014
 01.01.2016
+01.01.2020
+01.01.2020
 01.06.2010
 01.06.2010
 01.06.2010
@@ -1261,6 +1272,7 @@ Inkrafttreten
 01.06.2010
 01.01.2008
 01.01.2009
+01.01.2020
 
 Änderung
 Erstfassung
@@ -1278,6 +1290,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1290,6 +1303,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -1308,6 +1323,8 @@ G 2010 276
 G 2007 342
 G 2014 25
 G 2015 253
+G 2019-059
+G 2019-059
 G 2010 72
 G 2010 72
 G 2010 72
@@ -1321,6 +1338,7 @@ G 2010 72
 G 2010 72
 G 2007 309
 G 2008 333
+G 2019-059
 
 Nr. 800
 
@@ -1356,6 +1374,9 @@ Beschlussdatum
 07.11.2016
 07.11.2016
 30.10.2017
+09.09.2019
+09.09.2019
+09.09.2019
 
 Inkrafttreten
 01.01.2006
@@ -1386,6 +1407,9 @@ Inkrafttreten
 01.02.2017
 01.02.2017
 01.02.2018
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -1416,6 +1440,9 @@ Titel 6.2
 Titel 4.3
 § 44
 § 27 Abs. 2
+§ 47 Abs. 1
+§ 47 Abs. 2
+§ 61 Abs. 1
 
 Änderung
 Erstfassung
@@ -1445,6 +1472,9 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+eingefügt
 geändert
 
 Fundstelle G
@@ -1476,3 +1506,6 @@ G 2015 253
 G 2017-008
 G 2017-008
 G 2018-003
+G 2019-059
+G 2019-059
+G 2019-059
