@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli acquisti pubblici
 172.056.1
 
 (LAPub)
-del 16 dicembre 1994 (Stato 1° gennaio 2019)
+del 16 dicembre 1994 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1;
@@ -130,19 +130,19 @@ alle commesse riguardanti oggetti di comune responsabilità ed attuazione in
 virtù di un trattato internazionale tra gli Stati parte al GPA o tra la Svizzera
 ed altri Stati;
 
-Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
-30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
+Nuovo testo giusta l’all. n. 3 della L sull’organizzazione delle poste del 30 apr. 1997,
+in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 Nuova espr. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
 (RU 2015 773; FF 2013 4673 4689). Di detta mod. è tenuto conto in tutto il presente
 testo.
-Introdotta dal n. 1 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato federale della
+Introdotta dall’art. 25 n. 1 della LF del 22 giu. 2007 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2007 5635; FF 2006 8115).
 Introdotta dall’art. 27 della LF del 12 giu. 2009 sui musei e le collezioni, in vigore dal
 1° gen. 2010 (RU 2009 5113 6427; FF 2007 6181).
-Introdotta dal n. 1 dell’art 26 della LF sull’Istituto federale di metrologia, in vigore dal
+Introdotta dall’art 26 n. 1 della LF sull’Istituto federale di metrologia, in vigore dal
 1° gen. 2013 (RU 2011 6515; FF 2010 7073).
-Introdotta dal n. II 1 dell’all. alla LF del 16 giu. 2017 sui fondi di compensazione, in
-vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
+Introdotta dall’all. n. II 1 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore
+dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
 RS 830.2
 
 Acquisti pubblici. LF
@@ -302,9 +302,9 @@ a.
 il committente assicura in tutte le fasi della procedura la parità di trattamento
 tra gli offerenti svizzeri ed esteri;
 
-Aggiornato dall’art. 1 dell’O del DEFR del 22 nov. 2017 sull’adeguamento dei valori
-soglia degli acquisti pubblici per gli anni 2018 e 2019, in vigore il 1° gen. 2018 al 31 dic.
-2019 (RU 2017 7267).
+Aggiornato dall’art. 1 dell’O del DEFR del 19 nov. 2019 sull’adeguamento dei valori
+soglia degli acquisti pubblici per gli anni 2020 e 2021, in vigore il 1° gen. 2020 al 31 dic.
+2021 (RU 2019 4101).
 Nuova espr. giusta il n. I 2 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
 vigore dal 1° gen. 2013 (RU 2012 3655).
 
@@ -515,11 +515,11 @@ di lotti. Deve indicarlo nel bando.17
 16
 17
 
-Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
+Nuovo testo giusta l’all. n. 3 della L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
 (RU 2015 773; FF 2013 4673 4689).
-Introdotto dal n. 1 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+Introdotto dall’all. n. 1 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
 misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 
 7
@@ -602,7 +602,7 @@ due lingue ufficiali.
 
 8
 
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+Nuovo testo giusta l’all. n. 11 della L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Acquisti pubblici. LF
@@ -676,9 +676,9 @@ d.
 l’esclusione a tenore dell’articolo 11;
 
 RS 172.021
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+Nuovo testo giusta l’all. n. 11 della L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+Nuovo testo giusta l’all. n. 11 della L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 9
@@ -745,9 +745,9 @@ Il Consiglio federale designa il servizio cui spetta la decisione.
 
 10
 
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+Nuovo testo giusta l’all. n. 11 della L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+Nuovo testo giusta l’all. n. 11 della L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 170.32
 
@@ -784,7 +784,7 @@ Data dell’entrata in vigore: 1° gennaio 199627
 26
 27
 
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+Nuovo testo giusta l’all. n. 11 della L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 La mod. può essere consultata alla RU 1996 508.
 DCF dell’11 dic. 1995.
