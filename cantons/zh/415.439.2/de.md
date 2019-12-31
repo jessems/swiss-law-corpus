@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.439.2"
 title: "Gebührenverordnung der Institute für Medizinische Mikrobiologie und für Medizinische Virologie der Universität Zürich"
 lang: "de"
-version: "2014-05-01"
-source: "https://zh.odat.ch/cc/415.439.2-085.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/415.439.2-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22274"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,9 +28,10 @@ Der Universitätsrat beschliesst:
 
 <sup>1</sup> Die zusätzlichen Untersuchungen des Instituts für Medizinische Mikrobiologie und deren Taxpunkte sind:
 
-| Pos.Nr. | Taxpunkte | Bezeichnung der Analyse |
-|---|---|---|
+# Pos.-Nr. Taxpunkte Bezeichnung der Analyse
+
 | 9027.00 | 98 TP | Identifizierung einer externen Kultur (ohne Sequenzierung) |
+|---|---|---|
 | 9045.00 | 78 TP | Nachweis von ESBL, negativ |
 | 9046.00 | 170 TP | Nachweis von ESBL, positiv |
 | 9090.00 | 42 TP | Nachweis von MRSA, negativ |
@@ -46,21 +47,27 @@ Der Universitätsrat beschliesst:
 | 9009.00 | 180 TP | vanA PCR |
 | 9002.00 | 180 TP | PCR-Nachweis eines humanpathogenen Keims |
 
-<sup>2</sup> Die zusätzlichen Untersuchungen des Instituts für Medizinische Virologie und deren Taxpunkte sind:
+<sup>2</sup> Die zusätzlichen Untersuchungen des Instituts für Medizinische Virologie und deren Taxpunkte sind:[^3]
 
-| Pos.Nr. | Taxpunkte | Bezeichnung der Analyse |
-|---|---|---|
+# Pos.-Nr. Taxpunkte Bezeichnung der Analyse
+
 | 9601.00 | 24 TP | Enteroviren, Isolierung mittels Kurzkulturen |
+|---|---|---|
 | 9602.00 | 24 TP | Masernvirus, Isolierung mittels Kurzkulturen |
 | 9603.00 | 24 TP | Mumpsvirus, Isolierung mittels Kurzkulturen |
 | 9604.00 | 24 TP | Rubellavirus, Isolierung mittels Kurzkulturen |
-| 9605.00 | 24 TP | Respiratorische Viren, Isolierung mittels Kurzkultur |
+| 9605.00 | 24 TP | Respiratorische Viren, Isolierung mittels Kurzkulturen |
 | 9611.00 | 14,8 TP | Respiratorische Viren, Antigen-Nachweis |
+| 9621.00 | 29 TP | Serologienachweis hochspezifischer Virus – Antikörper, Ig oder IgG, ql |
+| 9622.00 | 33 TP | Serologienachweis hochspezifischer Virus – Antikörper, IgM oder IgA, ql |
+| 9623.00 | 80 TP | SARS-CoV-2 Antikörpernachweis Differenzierung, IgG / IgM / IgA |
 | 9631.00 | 70 TP | Rubellavirus, IgG, Avidität |
+| 9641.00 | 70 TP | Immunität gegen ein humanpathogenes Virus mittels Neutrali- sationstest |
+| 9650.00 | 180 TP | PCR-Nachweis eines humanpathogenen Virus |
 | 9651.00 | 180 TP | Norovirus RNA-Nachweis mittels PCR, qualitativ |
 | 9652.00 | 180 TP | Rhinovirus RNA-Nachweis mittels PCR, qualitativ |
 | 9653.00 | 180 TP | Typisierung HTLV mittels PCR |
-| 9655.00 | 180 TP | Retrovirus-Nachweis/Quantifizierung mittels Reverser Transcriptase-Aktivität (PERT Assay) |
+| 9655.00 | 180 TP | Retrovirus-Nachweis/-Quantifizierung mittels Reverser Transcripase-Aktivität (PERT Assay) |
 | 9661.00 | 360 TP | Virus-Nachweis mittels high-input PCR (Mega-PCR) |
 | 9671.00 | 540 TP | Virale Blockanalyse mittels PCR qualitativ, Gastrointestinaler Block |
 | 9672.00 | 540 TP | Virale Blockanalyse mittels PCR qualitativ, Respiratorischer Block |
@@ -86,3 +93,4 @@ Die Verrechnung der Analysen stationärer Patientinnen und Patienten erfolgt an 
 
 [^1]: OS 69, 174; Begründung siehe ABl 2014-02-21.
 [^2]: Inkrafttreten: 1. Mai 2014.
+[^3]: Fassung gemäss URB vom 9. Juli 2020 (OS 75, 367; ABl 2020-07-17). In Kraft seit 1. Januar 2020.
