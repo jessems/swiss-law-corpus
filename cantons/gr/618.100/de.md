@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.100"
 title: "Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/43922/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/43924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Ausländer- und Asylgesetzgebung
 des Bundes (EGzAAG)
-Vom 10. Dezember 2008 (Stand 1. Januar 2011)
+Vom 10. Dezember 2008 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2) und Art. 124 Abs. 2 des Bundesgesetzes
@@ -73,6 +73,14 @@ Art. 5
 1
 Die Gemeinden führen eine Kontrolle über die Ausländerinnen und Ausländer. Sie
 bezeichnen die dafür zuständige Behörde. Unterbleibt dies, ist der Gemeindevorstand zuständig.
+Art. 5a *
+Ordnungsbussenverfahren nach Bundesrecht
+1
+Die Gemeinden erheben Ordnungsbussen bei Verletzung der An- und Abmeldepflichten (Art. 120 Abs. 1 lit. a AuG1)).
+2
+Die Kantonspolizei erhebt Ordnungsbussen bei Verstössen gegen Artikel 120 Absatz 1 Literae a bis e AuG.
+3
+Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes 2).
 
 2. Pflichten und Verfahren
 Art. 6
@@ -83,6 +91,16 @@ Behörde ihres Wohnortes vorzunehmen.
 2
 Ein Adresswechsel innerhalb des Wohnortes ist der zuständigen Behörde innert 14
 Tagen zu melden. *
+
+1)
+2)
+
+2
+
+SR 142.20
+SR 741.03
+
+618.100
 Art. 7
 Rückforderung
 1
@@ -95,12 +113,7 @@ Vertrauensärztliche Untersuchung
 Die zuständigen Behörden können ausländische Personen verpflichten, sich einer
 vertrauensärztlichen Untersuchung zu unterziehen, sofern der Gesundheitszustand
 bei der Anwendung der Ausländer- und Asylgesetzgebung von Bedeutung ist.
-
 2
-
-618.100
-2
-
 Bei Verweigerung der vertrauensärztlichen Untersuchung hat die Ausländerin oder
 der Ausländer die Folgen der Beweislosigkeit zu tragen.
 Art. 9
@@ -130,7 +143,12 @@ Pflichten
 1
 Ausländerinnen und Ausländer sind verpflichtet, sich mit den hiesigen Lebensbedingungen und gesellschaftlichen Verhältnissen vertraut zu machen, die rechtsstaatliche Ordnung und demokratischen Prinzipien zu respektieren, die schweizerische
 Rechtsordnung zu beachten, eine Kantonssprache zu erlernen sowie im Rahmen ihrer Fähigkeiten am Wirtschaftsleben teilzunehmen.
+
+3
+
+618.100
 2
+
 Sie haben dafür zu sorgen, dass ihre Ehepartnerinnen und -partner, ihre eingetragenen Partnerinnen und Partner sowie ihre Kinder die erforderliche Bildung für die In tegration und Chancengleichheit erhalten. Zudem haben sie ihnen die Teilnahme am
 wirtschaftlichen, sozialen und kulturellen Leben zu ermöglichen.
 Art. 12
@@ -142,12 +160,7 @@ Bundesgesetz über Ausländerinnen und Ausländer abschliessen.
 Kantonale und kommunale Behörden können in ihrem Zuständigkeitsbereich über
 gesetzliche Verpflichtungen mit den Ausländerinnen und Ausländern weiterführende
 Vereinbarungen zur Integration abschliessen.
-
 3
-
-618.100
-3
-
 Wird diesen Verpflichtungen ohne entschuldbaren Grund nicht nachgekommen, ergreifen die Behörden Massnahmen im Rahmen der gesetzlichen Grundlagen ihres
 Kompetenzbereichs.
 Art. 13
@@ -177,7 +190,12 @@ Steuerung und Koordination
 1
 Die Regierung bestimmt die Förderungsbereiche und die strategische Ausrichtung
 der kantonalen Integrationsförderung.
+
+4
+
+618.100
 2
+
 Die zuständige Dienststelle koordiniert die Integrationsprojekte und -massnahmen.
 Sie ist von den kantonalen Behörden und Gemeinden bei der Planung von integrationsrelevanten Massnahmen beizuziehen.
 3
@@ -190,9 +208,6 @@ Die zuständige Dienststelle stellt die Umsetzung der bundesrechtlichen Informat
 Sie ist verantwortlich für den Informations- und Erfahrungsaustausch mit den von
 Migrationsfragen betroffenen kantonalen Behörden sowie mit den Gemeinden.
 
-4
-
-618.100
 4. Zwangsmassnahmen im Ausländerrecht
 Art. 17
 Veränderte Verhältnisse
@@ -224,6 +239,9 @@ Art. 20
 Für die inhaftierte Person besteht die Pflicht zur Teilnahme an der Haftüberprüfungsverhandlung.
 2
 Im Haftüberprüfungsverfahren gilt die Offizialmaxime.
+5
+
+618.100
 Art. 21
 4. Entscheid und Eröffnung
 1
@@ -239,12 +257,7 @@ Art. 21a *
 1
 Entscheide der richterlichen Behörde können mit Beschwerde beim Kantonsgericht
 angefochten werden.
-
-5
-
-618.100
 2
-
 Für das Verfahren gelten die Bestimmungen über die strafrechtliche Beschwerde
 sinngemäss.
 Art. 22
@@ -276,7 +289,12 @@ Schriftlicher oder mündlicher Verweis;
 Einschränkung oder Entzug der Verfügung über Geldmittel;
 3.
 Versetzung in eine andere Zelle oder Abteilung;
+
+6
+
+618.100
 4.
+
 Beschränkung oder Entzug des Bücher- oder Zeitungsbezugs sowie des Radio- und TV-Konsums;
 5.
 Beschränkung oder Entzug des Besuchsrechts und des Telefonverkehrs;
@@ -291,12 +309,7 @@ Ausreise- und Vollzugskosten, Rückkehrförderung
 1
 Die Ausländerin oder der Ausländer hat in der Regel sämtliche Ausreise- und
 Vollzugskosten selbst zu tragen.
-
-6
-
-618.100
 2
-
 Die zuständige Dienststelle kann zur Förderung der Rückkehr einem ausreisepflichtigen Ausländer oder einer ausreisepflichtigen Ausländerin eine einmalige
 Rückkehrhilfe in der Höhe von höchstens 3000 Franken ausrichten. Ausgeschlossen
 von der Gewährung dieser Rückkehrhilfe sind Personen, welche Rückkehrhilfeleistungen gemäss Asylgesetz1) erhalten.
@@ -320,6 +333,15 @@ Beschwerde führen.
 2
 Die richterliche Behörde ist nicht an die Beschwerdebegehren gebunden.
 
+1)
+2)
+
+SR 142.31
+BR 370.100
+
+7
+
+618.100
 5.2. STRAFRECHTSPFLEGE
 Art. 29
 Verzeigungspflicht
@@ -329,18 +351,8 @@ sind zur Strafanzeige verpflichtet, wenn sie beim Vollzug der Ausländer- und As
 Art. 30
 Strafbestimmungen
 1
-Widerhandlungen gegen dieses Gesetz und dessen Ausführungsbestimmungen3) werden mit Busse bis zu 2000 Franken bestraft.
-1)
-2)
-3)
+Widerhandlungen gegen dieses Gesetz und dessen Ausführungsbestimmungen1) werden mit Busse bis zu 2000 Franken bestraft.
 
-SR 142.31
-BR 370.100
-BR 618.120
-
-7
-
-618.100
 6. Schlussbestimmungen
 Art. 31
 
@@ -359,12 +371,14 @@ Dieses Gesetz untersteht dem fakultativen Referendum 3).
 2
 Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 4) dieses Gesetzes.
 
+1)
 2)
 3)
 4)
 
 8
 
+BR 618.120
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Referendumsfrist ist am 18. März 2009 unbenutzt abgelaufen.
 Mit RB vom 30. Juni 2009 auf den 1. August 2009 in Kraft gesetzt.
@@ -379,6 +393,7 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
+31.08.2018
 
 Inkrafttreten
 01.08.2009
@@ -387,6 +402,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2020
 
 Element
 Erlass
@@ -395,6 +411,7 @@ Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 21a
 Art. 24 Abs. 2
+Art. 5a
 
 Änderung
 Erstfassung
@@ -403,9 +420,10 @@ geändert
 aufgehoben
 eingefügt
 geändert
+eingefügt
 
 AGS Fundstelle
--
+2019-029
 
 9
 
@@ -416,6 +434,7 @@ Element
 Erlass
 Art. 2 Abs. 1
 Art. 2 Abs. 2
+Art. 5a
 Art. 6 Abs. 2
 Art. 21a
 Art. 24 Abs. 2
@@ -426,6 +445,7 @@ Beschluss
 10.12.2008
 16.06.2010
 16.06.2010
+31.08.2018
 15.06.2010
 16.06.2010
 16.06.2010
@@ -434,6 +454,7 @@ Inkrafttreten
 01.08.2009
 01.01.2011
 01.01.2011
+01.01.2020
 01.12.2010
 01.01.2011
 01.01.2011
@@ -442,9 +463,11 @@ Inkrafttreten
 Erstfassung
 geändert
 aufgehoben
+eingefügt
 geändert
 eingefügt
 geändert
 
 AGS Fundstelle
+2019-029
 -
