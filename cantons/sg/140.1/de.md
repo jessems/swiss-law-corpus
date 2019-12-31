@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/2446/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/2830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Staatsverwaltungsgesetz
 
 (StVG)
 
-vom 16.06.1994 (Stand 01.01.2019)
+vom 16.06.1994 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -204,7 +204,7 @@ als Gesetz:[^4]
 - d) bestimmt die Organisation der Staatsverwaltung, soweit sie nicht durch Gesetz festgelegt wird;
 - e) teilt Departementen und zentralen Diensten das Personal zu;
 - f) nimmt die ihr durch Gesetz zugewiesenen Wahlen vor;
-- g) bezeichnet die Vertretung des Staates in zwischenstaatlichen und nichtstaatlichen Einrichtungen,
+- g)\* bezeichnet die Vertretung des Staates in zwischenstaatlichen und nichtstaatlichen Einrichtungen. Art. 94i bis Art. 94l dieses Erlasses bleiben vorbehalten;
 - h) erfüllt weitere ihr durch Gesetz übertragene Aufgaben.
 
 ###### Art. 16a\* Planung und Steuerung der Staatstätigkeit
@@ -903,6 +903,10 @@ als Gesetz:[^4]
 
 <sup>1</sup> Art. 7 Abs. 1 Bst. b des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^23] findet keine Anwendung, wenn die Einsitznahme von Mitgliedern der Regierung in ein oberstes strategisches Leitungsorgan nach Art. 94i Abs. 1 dieses Erlasses erfolgt.
 
+###### Art. 94l\* Genehmigung der Wahl der Mitglieder des Kantons St.Gallen im Hochschulrat der Ost – Ostschweizer Fachhochschule
+
+<sup>1</sup> Die Wahl der Mitglieder des Kantons St.Gallen im Hochschulrat der Ost – Ostschweizer Fachhochschule sowie die Bestimmung der Präsidentin oder des Präsidenten nach Art. 18 Abs. 2 Bst. a und Abs. 3 der Vereinbarung über die Ost – Ostschweizer Fachhochschule vom 15. Februar 2019[^24] bedarf der Genehmigung des Kantonsrates.
+
 # (5.) V. Schlussbestimmungen
 
 ###### Art. 95\* Verordnungen
@@ -917,33 +921,33 @@ als Gesetz:[^4]
 - f) Finanzhaushalt, Rechnungsführung und Finanzkontrolle;
 - g) …
 
-###### Art. 96 [^24]
+###### Art. 96 [^25]
 
-###### Art. 97 [^25]
+###### Art. 97 [^26]
 
-###### Art. 98 [^26]
+###### Art. 98 [^27]
 
-###### Art. 99 [^27]
+###### Art. 99 [^28]
 
-###### Art. 100 [^28]
+###### Art. 100 [^29]
 
-###### Art. 101 [^29]
+###### Art. 101 [^30]
 
-###### Art. 102 [^30]
+###### Art. 102 [^31]
 
-###### Art. 103 [^31]
+###### Art. 103 [^32]
 
-###### Art. 104 [^32]
+###### Art. 104 [^33]
 
-###### Art. 105 [^33]
+###### Art. 105 [^34]
 
 ###### Art. 106\* Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947[^34];
-- b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 1929[^35];
-- c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975[^36].
+- a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947[^35];
+- b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 1929[^36];
+- c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975[^37].
 
 ###### Art. 107 Vollzugsbeginn
 
@@ -993,6 +997,7 @@ nGS 29–68
 | Art. 13 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 14 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 16 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
+| Art. 16, Abs. 1, g) | geändert | 2019-068 | 17.11.2019 | 01.01.2020 |
 | Art. 16a | eingefügt | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 16b | geändert | 46–1 | 16.11.2010 | *keine Angabe* |
 | Art. 16b, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
@@ -1143,6 +1148,7 @@ nGS 29–68
 | Art. 94i | eingefügt | 2016-038 | 02.02.2016 | 01.06.2016 |
 | Art. 94j | eingefügt | 2016-038 | 02.02.2016 | 01.06.2016 |
 | Art. 94k | eingefügt | 2016-038 | 02.02.2016 | 01.06.2016 |
+| Art. 94l | eingefügt | 2019-068 | 17.11.2019 | 01.01.2020 |
 | Art. 95 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 106 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 108 | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
@@ -1338,6 +1344,8 @@ nGS 29–68
 | 14.08.2018 | 01.01.2019 | Art. 16j | eingefügt | 2018-059 |
 | 14.08.2018 | 01.01.2019 | Art. 40, Abs. 2, b<sup>bis</sup>) | eingefügt | 2018-059 |
 | 14.08.2018 | 01.01.2019 | Art. 40, Abs. 2, d), 3. | eingefügt | 2018-058 |
+| 17.11.2019 | 01.01.2020 | Art. 16, Abs. 1, g) | geändert | 2019-068 |
+| 17.11.2019 | 01.01.2020 | Art. 94l | eingefügt | 2019-068 |
 
 [^1]: ABl 1993, 758.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
@@ -1362,7 +1370,7 @@ nGS 29–68
 [^21]: Art. 7 Abs. 1 RIG, sGS 125.1.
 [^22]: Personalgesetz, sGS 143.1.
 [^23]: sGS 951.1.
-[^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^24]: sGS 218.21.
 [^25]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^26]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^27]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1372,6 +1380,7 @@ nGS 29–68
 [^31]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^32]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^34]: nGS 16–52 (sGS 151.1).
-[^35]: nGS 11–105 (sGS 831.1).
-[^36]: nGS 22–50 (sGS 831.5).
+[^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^35]: nGS 16–52 (sGS 151.1).
+[^36]: nGS 11–105 (sGS 831.1).
+[^37]: nGS 22–50 (sGS 831.5).
