@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "776"
 title: "Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/59393/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/59394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11237"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 776
 Gesetz
 über die Verkehrsabgaben und den Vollzug des
 eidgenössischen Strassenverkehrsrechtes
-vom 15. März 1994 (Stand 1. März 2017)
+vom 15. März 1994 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 6. Juli 1993 1, *
@@ -127,10 +127,9 @@ Nr. 776
 § 9*
 
 Verwendung des Steuerertrags
-Die Einnahmen aus den Verkehrssteuern sind, nach Abzug eines Prozentes für die Aufwendungen des Steuereinzugs durch das Strassenverkehrsamt, zu 75 Prozent für die
-Strassenaufwendungen des Kantons und der Gemeinden gemäss den §§ 83 und 83a des
-Strassengesetzes2 und zu 25 Prozent für die kantonalen Aufwendungen für den öffentlichen Personenverkehr und den Schienengüterverkehr gemäss § 26 des Gesetzes über
-den öffentlichen Verkehr3 zu verwenden. *
+Die Einnahmen aus den Verkehrssteuern sind, nach Abzug eines Prozentes für die Aufwendungen des Steuereinzugs durch das Strassenverkehrsamt, zu 65 Prozent für die
+Strassenaufwendungen des Kantons gemäss § 83 des Strassengesetzes2 und zu 35 Prozent für die kantonalen Aufwendungen für den öffentlichen Personenverkehr und den
+Schienengüterverkehr gemäss § 26 des Gesetzes über den öffentlichen Verkehr 3 zu verwenden. *
 1
 
 § 10
@@ -145,7 +144,7 @@ meldet sie es dem Strassenverkehrsamt.
 Einsprache
 Gegen Verfügungen, die zur Zahlung von Verkehrssteuern oder Gebühren verpflichten,
 kann innert 20 Tagen nach deren Zustellung beim Strassenverkehrsamt Einsprache nach
-§ 117 des Gesetzes über die Verwaltungsrechtspflege 4 erhoben werden.
+§ 117 des Gesetzes über die Verwaltungsrechtspflege4 erhoben werden.
 1
 
 2 Steuerberechnung
@@ -532,6 +531,7 @@ Ingress
 § 7a
 §9
 § 9 Abs. 1
+§ 9 Abs. 1
 § 12 Abs. 1, c.
 § 13 Abs. 1, a., 1.
 § 13 Abs. 1, a., 2.
@@ -584,7 +584,6 @@ Ingress
 § 13 Abs. 1, d., 12.
 § 13 Abs. 1, d., 13.
 § 13 Abs. 1, d., 14.
-§ 13 Abs. 1, d., 15.
 
 Beschlussdatum
 15.03.1994
@@ -594,6 +593,7 @@ Beschlussdatum
 28.01.2002
 22.06.2009
 12.12.2016
+18.02.2019
 28.01.2002
 12.12.2016
 12.12.2016
@@ -632,7 +632,6 @@ Beschlussdatum
 12.12.2016
 12.12.2016
 28.01.2002
-12.12.2016
 12.12.2016
 12.12.2016
 12.12.2016
@@ -656,6 +655,7 @@ Inkrafttreten
 01.05.2002
 01.01.2010
 01.03.2017
+01.01.2020
 01.05.2002
 01.03.2017
 01.03.2017
@@ -694,7 +694,6 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.05.2002
-01.03.2017
 01.03.2017
 01.03.2017
 01.03.2017
@@ -780,6 +779,7 @@ G 2017-022
 G 2002 96
 G 2009 295
 G 2017-027
+G 2019-017
 G 2002 96
 G 2017-022
 G 2017-022
@@ -818,7 +818,6 @@ G 2017-022
 G 2017-022
 G 2017-022
 G 2002 96
-G 2017-022
 G 2017-022
 G 2017-022
 G 2017-022
@@ -836,6 +835,7 @@ G 2017-022
 
 Nr. 776
 Element
+§ 13 Abs. 1, d., 15.
 § 13 Abs. 1, d., 16.
 § 13 Abs. 1, d., 17.
 § 13 Abs. 1, d., 18.
@@ -903,6 +903,7 @@ Beschlussdatum
 12.12.2016
 12.12.2016
 12.12.2016
+12.12.2016
 28.01.2002
 28.01.2002
 28.01.2002
@@ -945,6 +946,7 @@ Beschlussdatum
 12.12.2016
 
 Inkrafttreten
+01.03.2017
 01.03.2017
 01.03.2017
 01.03.2017
@@ -1011,6 +1013,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1053,6 +1056,7 @@ geändert
 geändert
 
 Fundstelle G
+G 2017-022
 G 2017-022
 G 2017-022
 G 2017-022
@@ -1475,6 +1479,7 @@ Beschlussdatum
 12.12.2016
 12.12.2016
 12.12.2016
+18.02.2019
 
 11
 Inkrafttreten
@@ -1530,6 +1535,7 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.03.2017
+01.01.2020
 
 Element
 § 13 Abs. 1, d., 13.
@@ -1584,8 +1590,10 @@ Element
 § 16 Abs. 1, d.
 § 17 Abs. 2
 § 18 Abs. 1
+§ 9 Abs. 1
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1692,3 +1700,4 @@ G 2017-022
 G 2017-022
 G 2017-022
 G 2017-022
+G 2019-017
