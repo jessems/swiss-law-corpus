@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/111339/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/202053/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Steuerung von Finanzen und Leistungen (FLG)
-vom 26.03.2002 (Stand 01.01.2017)
+vom 26.03.2002 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -219,26 +219,28 @@ Jahresrechnung *
 1
 Die Jahresrechnung umfasst die Rechnungen des Grossen Rates, des Regierungsrates und der kantonalen Verwaltung sowie der Gerichtsbehörden und
 der Staatsanwaltschaft, mit Ausnahme der unselbstständigen Anstalten mit
-eigener Rechnung. *
+eigener Rechnung, der Arbeitslosenkasse (ALK) und der Regionalen Arbeitsvermittlungszentren (RAV). *
 2
 
 a
 b
 c
 d
-e
 
 Sie beinhaltet *
 die Bilanz,
 die Erfolgsrechnung,
 die Investitionsrechnung,
 die Geldflussrechnung,
-den Eigenkapitalnachweis,
 
 5
-f
 
 620.0
+
+e
+f
+
+den Eigenkapitalnachweis,
 den Anhang.
 
 Art. 10
@@ -276,15 +278,7 @@ Das Finanzvermögen besteht aus den Vermögenswerten, die ohne Beeinträchtigung
 4
 
 Das Verwaltungsvermögen besteht aus den Vermögenswerten, die unmittelbar der Erfüllung der öffentlichen Aufgaben dienen. *
-5
-
-…*
-
-6
-
-…*
-
-7
+5–7
 
 …*
 
@@ -350,8 +344,14 @@ SR 220
 
 2
 
-Positionen des Verwaltungsvermögens werden zum Anschaffungswert abzüglich der Abschreibungen bilanziert oder zum Verkehrswert, wenn dieser tiefer
-liegt. *
+Positionen des Verwaltungsvermögens werden zum Anschaffungs- bzw. Herstellungswert abzüglich der Abschreibungen bilanziert, wobei die beiden folgenden Sonderfälle zu beachten sind: *
+a*
+b*
+
+Entstehen keine Kosten bzw. fand keine monetäre Abgeltung statt, wird
+der Verkehrswert als Anschaffungskosten bilanziert.
+Ist kein Verkehrswert vorhanden, kann eine alternative Bewertungsmethode zur Ermittlung der Anschaffungskosten verwendet werden.
+
 Art. 17
 Abschreibungen
 1
@@ -359,11 +359,10 @@ Die Entwertung des Verwaltungsvermögens durch Nutzung wird durch planmässige A
 2
 
 Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt. *
-3
+2a
 
-…*
-
-4
+Aus Spezialfinanzierungen sowie Fonds und Vorfinanzierungen vergütete Investitionen werden mit Ausnahme von Darlehen nach der Erfassung sofort abgeschrieben. *
+3–4
 
 …*
 
@@ -371,9 +370,8 @@ Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung abs
 Art. 18
 Funktion und Elemente der Betriebsbuchhaltung
 1
-Die Betriebsbuchhaltung erfasst chronologisch und systematisch die Geschäftsvorfälle ohne den nicht betriebsnotwendigen Aufwand und Ertrag. Sie
-zeigt auf, welche Kosten und Erlöse beim Erstellen einer bestimmten Leistung
-entstehen. *
+Die Betriebsbuchhaltung zeigt unter Berücksichtigung der sachlichen Abgrenzung auf der Basis der Finanzbuchhaltung auf, welche Kosten und Erlöse beim
+Erstellen einer bestimmten Leistung entstehen. *
 2
 
 Sie besteht aus der betrieblichen Erfolgsrechnung (Art. 19), der Kosten- und
@@ -383,36 +381,13 @@ Betriebliche Erfolgsrechnung
 1
 Die betriebliche Erfolgsrechnung stellt bezogen auf eine Organisationseinheit
 periodisch die Kosten den Erlösen gegenüber.
-Art. 20
-Betriebliche Bilanz
-1
-Die betriebliche Bilanz gliedert sich nach der Bilanzstruktur der Finanzbuchhaltung. *
-2
+Art. 20 *
 
-…*
-
-3
-
-…*
-
-4
-
-…*
-
-5
-
-…*
-
-6
-
-…*
+…
 
 620.0
-7
 
 8
-
-…*
 
 Art. 21
 Kosten- und Erlösrechnung
@@ -470,6 +445,9 @@ bilanziert werden. *
 
 Ausgehend von den Werten der Anlagegüter werden Abschreibungen berechnet, welche als Aufwand in die Finanzbuchhaltung und als Kosten in die
 Betriebsbuchhaltung einfliessen.
+3
+
+Strassen und Verkehrswege können in der Anlagenbuchhaltung als Sammelobjekte geführt werden, sofern der Detailnachweis pro Sammelobjekt anderweitig erbracht werden kann. *
 Art. 27
 Zeiterfassung und -zurechnung
 1
@@ -501,22 +479,22 @@ Art. 31
 Einnahmenverzicht
 1
 Der Einnahmenverzicht gilt als Ausgabe im Sinne von Artikel 42 ff.
-2
-
-a
-b
-
-Auf Einnahmen kann ganz oder teilweise verzichtet werden, wenn
-die zuständige Stelle die Uneinbringlichkeit feststellt oder annehmen
-muss,
-die Bezahlung für die Pflichtigen eine unzumutbare Härte darstellt,
 
 620.0
-c
-d*
+2
 
 10
 
+Auf Einnahmen kann ganz oder teilweise verzichtet werden, wenn
+
+a
+b
+c
+d*
+
+die zuständige Stelle die Uneinbringlichkeit feststellt oder annehmen
+muss,
+die Bezahlung für die Pflichtigen eine unzumutbare Härte darstellt,
 die besondere Gesetzgebung dies vorsieht,
 der Kanton ein wesentliches Interesse am Verzicht hat.
 
@@ -557,10 +535,6 @@ Verwendungszweck übertragen.
 2
 
 Die Gesetzgebung kann die Zuweisung öffentlicher Mittel an Legate und unselbstständige Stiftungen vorsehen.
-3
-
-Mittel aus Legaten und unselbstständigen Stiftungen können im Rahmen der
-Zweckbestimmung zur Erfüllung gesetzlicher Aufgaben des Kantons ergänzend verwendet werden.
 
 1)
 
@@ -570,6 +544,10 @@ SR 220
 
 620.0
 
+3
+
+Mittel aus Legaten und unselbstständigen Stiftungen können im Rahmen der
+Zweckbestimmung zur Erfüllung gesetzlicher Aufgaben des Kantons ergänzend verwendet werden.
 4
 
 Legate und unselbstständige Stiftungen, deren Zweckbestimmung entfällt
@@ -611,13 +589,14 @@ Art. 36a * Gerichtsbehörden und Staatsanwaltschaft
 1
 Die Gerichtsbehörden und die Staatsanwaltschaft führen eine Besondere
 Rechnung gemäss Artikel 36.
-2
-
-In Abweichung von Artikel 36 Absatz 2 regelt die Justizleitung die Art und Weise der Rechnungsführung durch Reglement. Die fachliche und technische Integration in das Finanz- und Rechnungswesen des Kantons und in die gesamtstaatlichen Prozesse ist zu gewährleisten.
 
 620.0
 
 12
+
+2
+
+In Abweichung von Artikel 36 Absatz 2 regelt die Justizleitung die Art und Weise der Rechnungsführung durch Reglement. Die fachliche und technische Integration in das Finanz- und Rechnungswesen des Kantons und in die gesamtstaatlichen Prozesse ist zu gewährleisten.
 
 2.2 Leistungsrechnung
 Art. 37
@@ -678,6 +657,11 @@ Leistungserfassung- und -zurechnung
 1
 Betriebsdaten werden erfasst und den Produkten zugeordnet; Arbeits- und
 Sachleistungen werden erfasst und den Produkten zugerechnet.
+
+13
+
+620.0
+
 2
 
 Für die Zeiterfassung und -zurechnung wird eine Hilfsrechnung geführt (Art.
@@ -686,11 +670,6 @@ Für die Zeiterfassung und -zurechnung wird eine Hilfsrechnung geführt (Art.
 
 Der Regierungsrat und die Verwaltung stellen geeignete Instrumente für die
 Erfassung und Zurechnung von Betriebsdaten und Sachleistungen zur Verfügung.
-
-13
-
-620.0
-
 Art. 41
 Leistungsverrechnung
 1
@@ -730,18 +709,19 @@ der Einnahmenverzicht (Art. 31).
 4
 Nicht als Ausgabe gilt die Anlage, d.h. ein Finanzvorfall, dem ein frei realisierbarer Wert gegenübersteht und der bloss zur Umschichtung innerhalb des Finanzvermögens führt, ohne dessen Höhe zu verändern, namentlich *
 a
-b*
 
 der vorsorgliche Grundstückerwerb durch den Kanton für die Sicherung
 zukünftigen Raumbedarfs,
+
+620.0
+b*
+
+14
+
 die Gewährung von Darlehen und der Erwerb von Beteiligungen, wenn sie
 den allgemein anerkannten kaufmännischen Grundsätzen in Bezug auf
 Sicherheit und Ertrag entsprechen und wenn das öffentliche Interesse an
 der mit dem Darlehen oder der Beteiligung unterstützten Aufgabenerfüllung nicht überwiegt.
-
-620.0
-
-14
 
 Art. 43
 Voraussetzungen für Ausgabenbewilligungen
@@ -784,17 +764,17 @@ Bei einmaligen Ausgaben bestimmt sich die Ausgabenbefugnis nach der Gesamtausgab
 
 Ausgaben, die sich gegenseitig bedingen, müssen zusammengerechnet werden. In die Ausgabenbewilligung sind diejenigen Aufwendungen aufzunehmen,
 die in einem sachlichen und zeitlichen Zusammenhang stehen.
+
+15
+
+620.0
+
 3
 
 Zeitlich gestaffelte Ausgaben, die einem Zweck dienen, der in einem bestimmten, absehbaren Zeitraum definitiv erreicht sein wird, sind zusammenzurechnen.
 4
 
 Ausgaben, die in keinem sachlichen oder zeitlichen Zusammenhang zueinander stehen, dürfen für die Bestimmung der Ausgabenbefugnis nicht zusammengerechnet werden.
-
-15
-
-620.0
-
 Art. 47
 Wiederkehrende Ausgaben
 1
@@ -839,6 +819,10 @@ Die ordentliche Form der Ausgabenbewilligung ist der Verpflichtungskredit.
 
 Ein Verpflichtungskredit ist grundsätzlich vor der Realisierung zu bewilligen.
 
+620.0
+
+16
+
 Art. 50
 
 Verpflichtungskredit
@@ -846,21 +830,12 @@ Verpflichtungskredit
 1
 Der Verpflichtungskredit ist die Ermächtigung, für ein bestimmtes Vorhaben
 und bis zu einer bestimmten Summe finanzielle Verpflichtungen einzugehen. *
-2
-
-…*
-
-3
-
-…*
-
+2–3
 4
 
+…*
+
 Verpflichtungskredite werden als Objekt- oder Rahmenkredit bewilligt.
-
-620.0
-
-16
 
 Art. 51
 2 Verwendung und Abrechnung
@@ -908,6 +883,11 @@ Zusatzkredit
 Ein Zusatzkredit muss eingeholt werden, wenn sich vor oder während der
 Ausführung eines Vorhabens zeigt, dass der bewilligte Verpflichtungskredit
 nicht ausreicht.
+
+17
+
+620.0
+
 2
 
 Unter Vorbehalt von Absatz 4 dürfen neue Verpflichtungen erst eingegangen
@@ -917,11 +897,6 @@ nach der Höhe des Zusatzes. *
 
 Für teuerungs- oder währungsbedingte Mehrkosten muss kein Zusatzkredit
 eingeholt werden, falls die Ausgabenbewilligung eine Preisstands- oder Wechselkursklausel enthält.
-
-17
-
-620.0
-
 4
 
 Ist das Einholen eines Zusatzkredits beim zuständigen Organ vor dem Eingehen der Verpflichtung nur mit bedeutenden nachteiligen Folgen möglich, dürfen
@@ -959,6 +934,10 @@ vorliegt und höchstens ein Drittel der gesamten Projektkosten übertragen werde
 
 Übertragen wird der Saldo des nicht beanspruchten Voranschlagskredits.
 
+620.0
+
+18
+
 3
 
 Der Regierungsrat passt gleichzeitig mit der Kreditübertragung in der
@@ -967,11 +946,6 @@ Investitionsrechnung und bei den Staatsbeiträgen an. *
 4
 
 Die Kreditübertragungen werden dem Grossen Rat im Rahmen des Geschäftsberichts zur Kenntnis gebracht. *
-
-620.0
-
-18
-
 Art. 57
 
 Nachkredit
@@ -1018,13 +992,14 @@ Art. 59
 1
 Der Regierungsrat kann nachkreditpflichtige Abweichungen der im Voranschlag beschlossenen Saldi bewilligen, wenn diese eine Million Franken pro
 Produktgruppe nicht übersteigen.
-2
-
-Der Grosse Rat genehmigt die vom Regierungsrat bewilligten Kreditüberschreitungen im Rahmen der Genehmigung des Geschäftsberichts.
 
 19
 
 620.0
+
+2
+
+Der Grosse Rat genehmigt die vom Regierungsrat bewilligten Kreditüberschreitungen im Rahmen der Genehmigung des Geschäftsberichts.
 
 4 Steuerungsinstrumente und Steuerung
 Art. 60
@@ -1067,6 +1042,15 @@ Er umfasst das nächste Voranschlagsjahr und die drei darauf folgenden Kalenderj
 
 Der Aufgaben- und Finanzplan ist formell ein Bericht. Er wird dem Grossen
 Rat zusammen mit dem Voranschlag zur Genehmigung unterbreitet. *
+
+1)
+
+BSG 152.01
+
+620.0
+
+20
+
 Art. 62
 Voranschlag
 1
@@ -1075,18 +1059,8 @@ Der Voranschlag dient der kurzfristigen Steuerung von Finanzen und Leistungen.
 
 Er enthält auf Stufe Gesamtstaat
 
-a*
-1)
-
+a–b *
 …
-
-BSG 152.01
-
-620.0
-
-20
-
-b* …
 c
 finanz- und wirtschaftspolitische Eckdaten,
 d
@@ -1126,25 +1100,15 @@ Art. 63
 Geschäftsbericht
 1
 Der Geschäftsbericht enthält den Bericht des Regierungsrates über die Verwaltungstätigkeit sowie die Jahresrechnung. *
-2
-
-…*
-
-3
-
-…*
-
-4
-
-…*
-
-5
-
-Der Geschäftsbericht wird dem Grossen Rat zur Genehmigung unterbreitet.
 
 21
+2–4
+5
 
 620.0
+…*
+
+Der Geschäftsbericht wird dem Grossen Rat zur Genehmigung unterbreitet.
 
 Art. 64 *
 Parlamentarische Steuerung
@@ -1179,22 +1143,24 @@ Keine Gebühren werden erhoben
 a
 b*
 
+c
+
 in Verwaltungsverfahren betreffend Staatsbeiträge,
 für Leistungen in personalrechtlichen Angelegenheiten des Regierungsrates und der kantonalen Verwaltung sowie Leistungen in personalrechtlichen Angelegenheiten der Gerichtsbehörden und der Staatsanwaltschaft
 auf dem Gebiet der Justizverwaltung,
-c
 gegenüber Behörden und Organisationseinheiten des Kantons und seinen
 Anstalten,
-d
-für Leistungen von geringem Aufwand ausserhalb von Verwaltungs- und
-Verwaltungsjustizverfahren.
-2
-Die Gesetzgebung kann weitere Ausnahmen von der Gebührenpflicht vorsehen.
 
 620.0
 
 22
 
+d
+
+für Leistungen von geringem Aufwand ausserhalb von Verwaltungs- und
+Verwaltungsjustizverfahren.
+2
+Die Gesetzgebung kann weitere Ausnahmen von der Gebührenpflicht vorsehen.
 Art. 68
 Gebührentarife
 1
@@ -1234,27 +1200,29 @@ dem objektiven Wert der Leistung festgesetzt.
 Von Kosten deckenden Gebühren kann im Tarif in folgenden Fällen zudem
 abgesehen werden:
 a
+b
+c
+d
 
 wenn eine Kosten deckende Gebühr im Widerspruch zur Zielsetzung der
 entsprechenden Leistung des Kantons steht,
-b
 wenn die Höhe der Gebühr Anreize zur Umgehung der Leistung des
 Kantons setzt,
-c
 mit Rücksicht auf die wirtschaftliche Leistungsfähigkeit von Leistungsempfängerinnen und Leistungsempfängern,
-d
 bei Gerichts- und Verwaltungsjustizverfahren.
+
+23
+
+620.0
+
 4
+
 Die Tarife enthalten Pauschalgebühren. Die Kosten für besondere zusätzliche
 Leistungen wie Untersuchungen, Gutachten und dergleichen können zusätzlich
 verrechnet werden.
 5
 
 …*
-
-23
-
-620.0
 
 Art. 70
 2 für Justizverfahren
@@ -1484,7 +1452,7 @@ d
 e
 f
 g
-h
+h*
 i*
 k
 l
@@ -1501,7 +1469,7 @@ die Abgabe eines Mitberichts zu Entwürfen für Erlasse, Beschlüsse und
 Verträge,
 die Abgabe eines Mitberichts zu allen Geschäften des Regierungsrates,
 die den Finanzhaushalt betreffen,
-die Führung der Konzernbuchhaltung und der Tresorerie,
+die Führung der Konzernrechnung und der Tresorerie,
 die Aufnahme der Finanzierungsmittel und das Festsetzen der Konditionen,
 die Verwaltung sowie die sichere und wirtschaftliche Anlage des Vermögens inklusive der Fondsmittel,
 das Erstellen der Finanzstatistik, die Koordination weiterer statistischer
@@ -1616,11 +1584,7 @@ b
 für die dezentrale Justizverwaltung eine Besondere Rechnung gemäss Artikel 36 mit einer abweichenden Kosten-, Leistungs- und Erlösrechnung
 beschliessen.
 
-Art. 85 *
-
-…
-
-Art. 85a *
+Art. 85–85a *
 
 …
 
@@ -1657,16 +1621,16 @@ Anpassung der Gesetzgebung
 1
 Der Regierungsrat bringt innert zweier Jahre seit dem Inkrafttreten des Gesetzes durch Verordnung die finanztechnischen Bestimmungen und die Verweisungen auf das Finanzhaushaltsrecht in Gesetzen, Dekreten, Verordnungen
 und anderen Erlassen mit diesem Gesetz und seinen Ausführungsbestimmungen in Übereinstimmung.
-
-620.0
-
-30
-
 Art. 90
 Berichterstattung und Evaluation
 1
 Der Regierungsrat erstattet dem Grossen Rat längstens bis und mit dem Jahr
 2013 jährlich Bericht über den Stand der Einführung von NEF 2000. *
+
+620.0
+
+30
+
 2
 
 Der letzte Bericht enthält eine kritische Gesamtwürdigung der Verwaltungsreform, des neuen Steuerungsmodells sowie der gesetzlichen Grundlagen aus
@@ -1694,13 +1658,6 @@ Folgende Erlasse werden geändert:
 4.
 5.
 
-1)
-2)
-3)
-4)
-
-5)
-
 Gesetz vom 8. November 1988 über den Grossen Rat 1) (Grossratsgesetz;
 GRG):
 Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
@@ -1709,6 +1666,22 @@ Gesetz vom 5. November 1992 über das öffentliche Dienstrecht (Personalgesetz, 
 Gesetz vom 21. Januar 1998 über die Berufsbildung und Berufsberatung 4)
 (BerG):
 Wirtschaftsförderungsgesetz vom 12. März 19975) (WFG):
+
+Art. 92
+Aufhebung von Erlassen
+1
+Folgende Erlasse werden aufgehoben:
+1.
+
+1)
+2)
+3)
+4)
+
+5)
+
+Gesetz vom 7. Februar 1990 über die Stellenschaffung, -plafonierung und
+-bewirtschaftung (BSG 153.02),
 
 Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
 BSG 152.01
@@ -1720,15 +1693,8 @@ BSG 901.1
 
 620.0
 
-Art. 92
-Aufhebung von Erlassen
-1
-Folgende Erlasse werden aufgehoben:
-1.
 2.
 
-Gesetz vom 7. Februar 1990 über die Stellenschaffung, -plafonierung und
--bewirtschaftung (BSG 153.02),
 Gesetz vom 10. November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG) (BSG 620.0).
 
 Art. 93
@@ -1744,8 +1710,8 @@ Art. T1-1 *
 1
 Auf den Zeitpunkt des Inkrafttretens der Änderung vom 28. November 2013
 dieses Gesetzes wird eine Aufwertungsreserve im Umfang der Aufwertung der
-fondsfinanzierten Vermögenswerte gebildet. Sie wird innerhalb von 15 Jahren
-in jährlichen Tranchen von 1/15 aufgelöst.
+fondsfinanzierten Vermögenswerte gebildet. Sie wird auf den 1. Januar 2020
+erfolgsneutral aufgelöst. *
 
 Bern, 26. März 2002
 
@@ -2290,6 +2256,7 @@ Beschluss
 28.11.2013
 28.11.2013
 28.11.2013
+02.12.2019
 
 620.0
 Inkrafttreten
@@ -2337,6 +2304,7 @@ Inkrafttreten
 01.01.2015
 01.01.2017
 01.01.2017
+01.01.2020
 
 Element
 Art. 42 Abs. 2
@@ -2383,6 +2351,7 @@ Art. 79 Abs. 1
 Art. 79 Abs. 1, i
 Titel T1
 Art. T1-1
+Art. 9 Abs. 1
 
 Änderung
 geändert
@@ -2429,6 +2398,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 14-88
@@ -2475,10 +2445,68 @@ BAG-Fundstelle
 14-88
 14-88
 14-88
+20-044
 
 620.0
+Beschluss
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
+02.12.2019
 
 36
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Art. 16 Abs. 2
+Art. 16 Abs. 2, a
+Art. 16 Abs. 2, b
+Art. 17 Abs. 2a
+Art. 18 Abs. 1
+Art. 20
+Art. 26 Abs. 3
+Art. 79 Abs. 1, h
+Art. T1-1 Abs. 1
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+
+BAG-Fundstelle
+20-044
+20-044
+20-044
+20-044
+20-044
+20-044
+20-044
+20-044
+20-044
+
+37
+
+620.0
 
 Änderungstabelle - nach Artikel
 Element
@@ -2495,6 +2523,7 @@ Art. 5 Abs. 3
 Art. 5 Abs. 4
 Art. 6
 Art. 9
+Art. 9 Abs. 1
 Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 10
@@ -2520,10 +2549,9 @@ Art. 14 Abs. 7
 Art. 15
 Art. 16 Abs. 1
 Art. 16 Abs. 2
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 17 Abs. 4
+Art. 16 Abs. 2
+Art. 16 Abs. 2, a
+Art. 16 Abs. 2, b
 
 Beschluss
 26.03.2002
@@ -2540,6 +2568,7 @@ Beschluss
 28.11.2013
 28.11.2013
 28.11.2013
+02.12.2019
 28.11.2013
 28.11.2013
 28.11.2013
@@ -2564,10 +2593,9 @@ Beschluss
 28.11.2013
 28.11.2013
 28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
+02.12.2019
+02.12.2019
+02.12.2019
 
 Inkrafttreten
 01.01.2004
@@ -2584,6 +2612,7 @@ Inkrafttreten
 01.01.2015
 01.01.2017
 01.01.2017
+01.01.2020
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2608,10 +2637,9 @@ Inkrafttreten
 01.01.2015
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
@@ -2628,6 +2656,7 @@ aufgehoben
 geändert
 Titel geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -2653,9 +2682,8 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-aufgehoben
-aufgehoben
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 03-115
@@ -2672,6 +2700,7 @@ BAG-Fundstelle
 14-88
 14-88
 14-88
+20-044
 14-88
 14-88
 14-88
@@ -2696,15 +2725,21 @@ BAG-Fundstelle
 14-88
 14-88
 14-88
-14-88
-14-88
-14-88
-14-88
+20-044
+20-044
+20-044
 
-37
+620.0
 Element
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 2a
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 18 Abs. 1
 Art. 18 Abs. 1
 Art. 18 Abs. 2
+Art. 20
 Art. 20 Abs. 1
 Art. 20 Abs. 2
 Art. 20 Abs. 3
@@ -2713,6 +2748,7 @@ Art. 20 Abs. 5
 Art. 20 Abs. 6
 Art. 20 Abs. 7
 Art. 26 Abs. 1
+Art. 26 Abs. 3
 Art. 29
 Art. 31 Abs. 2, d
 Art. 32 Abs. 3
@@ -2740,19 +2776,18 @@ Art. 54 Abs. 5
 Art. 54 Abs. 5
 Art. 55 Abs. 1
 Art. 55 Abs. 1, a
-Art. 55 Abs. 1, b
-Art. 56 Abs. 3
-Art. 56 Abs. 4
-Art. 57 Abs. 4, a
-Art. 57 Abs. 5
-Art. 61 Abs. 2, a
-Art. 61 Abs. 2, b
-Art. 61 Abs. 2, b
 
-620.0
+38
 Beschluss
 28.11.2013
 28.11.2013
+02.12.2019
+28.11.2013
+28.11.2013
+28.11.2013
+02.12.2019
+28.11.2013
+02.12.2019
 28.11.2013
 28.11.2013
 28.11.2013
@@ -2761,6 +2796,7 @@ Beschluss
 28.11.2013
 28.11.2013
 28.11.2013
+02.12.2019
 28.11.2013
 28.11.2013
 28.11.2013
@@ -2788,18 +2824,17 @@ Beschluss
 19.01.2009
 28.11.2013
 28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-04.06.2013
-28.11.2013
 
 Inkrafttreten
 01.01.2017
 01.01.2017
+01.01.2020
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2020
+01.01.2017
+01.01.2020
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2808,6 +2843,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2015
+01.01.2020
 01.01.2015
 01.01.2015
 01.01.2015
@@ -2835,18 +2871,17 @@ Inkrafttreten
 01.06.2010
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2015
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.06.2014
-01.01.2017
 
 Änderung
 geändert
 geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -2855,6 +2890,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2882,18 +2918,17 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
 14-88
 14-88
+20-044
+14-88
+14-88
+14-88
+20-044
+14-88
+20-044
 14-88
 14-88
 14-88
@@ -2902,6 +2937,7 @@ BAG-Fundstelle
 14-88
 14-88
 14-88
+20-044
 14-88
 14-88
 14-88
@@ -2929,17 +2965,17 @@ BAG-Fundstelle
 09-86
 14-88
 14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-13-86
-14-88
 
-620.0
+39
 Element
+Art. 55 Abs. 1, b
+Art. 56 Abs. 3
+Art. 56 Abs. 4
+Art. 57 Abs. 4, a
+Art. 57 Abs. 5
+Art. 61 Abs. 2, a
+Art. 61 Abs. 2, b
+Art. 61 Abs. 2, b
 Art. 61 Abs. 2, e
 Art. 61 Abs. 2, e1
 Art. 61 Abs. 2, i
@@ -2974,8 +3010,201 @@ Art. 76 Abs. 2
 Art. 77 Abs. 1, s
 Art. 78 Abs. 1
 Art. 79 Abs. 1
+Art. 79 Abs. 1, h
 Art. 79 Abs. 1, i
 Art. 84 Abs. 1
+
+620.0
+Beschluss
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+04.06.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+04.06.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+20.11.2012
+28.11.2013
+28.11.2013
+04.06.2013
+28.11.2013
+28.11.2013
+20.11.2012
+11.06.2009
+20.11.2012
+04.06.2013
+04.06.2013
+04.06.2013
+28.11.2013
+28.11.2013
+11.06.2009
+11.06.2009
+28.11.2013
+02.12.2019
+28.11.2013
+28.03.2006
+
+Inkrafttreten
+01.01.2017
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.06.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.06.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2016
+01.01.2016
+01.06.2013
+01.01.2016
+01.01.2016
+01.06.2014
+01.01.2017
+01.01.2017
+01.06.2013
+01.01.2011
+01.06.2013
+01.06.2014
+01.06.2014
+01.06.2014
+01.01.2015
+01.01.2015
+01.01.2011
+01.01.2011
+01.01.2015
+01.01.2020
+01.01.2015
+01.01.2010
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+13-86
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+13-86
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+13-23
+14-88
+14-88
+13-86
+14-88
+14-88
+13-23
+09-147 | 10-44
+13-23
+13-86
+13-86
+13-86
+14-88
+14-88
+09-147 | 10-44
+09-147 | 10-44
+14-88
+20-044
+14-88
+08-134 | 09-90
+
+620.0
+Element
 Art. 85
 Art. 85a
 Art. 86
@@ -2984,45 +3213,10 @@ Art. 90 Abs. 3
 Art. 90 Abs. 3
 Titel T1
 Art. T1-1
+Art. T1-1 Abs. 1
 
-38
+40
 Beschluss
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-04.06.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-20.11.2012
-28.11.2013
-28.11.2013
-04.06.2013
-28.11.2013
-28.11.2013
-20.11.2012
-11.06.2009
-20.11.2012
-04.06.2013
-04.06.2013
-04.06.2013
-28.11.2013
-28.11.2013
-11.06.2009
-11.06.2009
-28.11.2013
-28.11.2013
-28.03.2006
 27.10.2010
 11.06.2009
 31.03.2008
@@ -3031,44 +3225,9 @@ Beschluss
 04.09.2006
 28.11.2013
 28.11.2013
+02.12.2019
 
 Inkrafttreten
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.06.2014
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2016
-01.01.2016
-01.06.2013
-01.01.2016
-01.01.2016
-01.06.2014
-01.01.2017
-01.01.2017
-01.06.2013
-01.01.2011
-01.06.2013
-01.06.2014
-01.06.2014
-01.06.2014
-01.01.2015
-01.01.2015
-01.01.2011
-01.01.2011
-01.01.2015
-01.01.2015
-01.01.2010
 01.01.2011
 01.01.2011
 01.12.2008
@@ -3077,44 +3236,9 @@ Inkrafttreten
 01.04.2007
 01.01.2017
 01.01.2017
+01.01.2020
 
 Änderung
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 aufgehoben
 aufgehoben
 Titel geändert
@@ -3123,44 +3247,9 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
-14-88
-14-88
-14-88
-14-88
-14-88
-13-86
-14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-13-23
-14-88
-14-88
-13-86
-14-88
-14-88
-13-23
-09-147 | 10-44
-13-23
-13-86
-13-86
-13-86
-14-88
-14-88
-09-147 | 10-44
-09-147 | 10-44
-14-88
-14-88
-08-134 | 09-90
 10-109
 09-147 | 10-44
 08-102
@@ -3169,3 +3258,4 @@ BAG-Fundstelle
 07-36
 14-88
 14-88
+20-044
