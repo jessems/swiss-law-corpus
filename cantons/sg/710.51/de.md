@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "710.51"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/85111/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/85113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den öffentlichen Verkehr
-vom 8. Dezember 2015 (Stand 1. Januar 2019)
+vom 8. Dezember 2015 (Stand 1. Januar 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -352,7 +352,8 @@ neuem Recht erledigt.
 
 6
 
-Anhang 1 Ziff. 99 der eidgV über die Durchführung von statistischen Erhebungen des Bundes vom 30. Juni 1993, SR 431.012.1.
+Anhang 1 Ziff. 99 der eidgV über die Durchführung von statistischen Erhebungen des
+Bundes vom 30. Juni 1993, SR 431.012.1.
 
 710.51
 
@@ -367,6 +368,7 @@ Art. 14, Abs. 3
 Art. 16, Abs. 4
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 3
 
@@ -382,6 +384,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2016-016
@@ -393,6 +396,7 @@ nGS-Fundstelle
 2018-071
 2017-009
 2018-071
+2019-085
 2018-071
 2017-009
 
@@ -406,6 +410,7 @@ Erlassdatum
 21.08.2018
 15.11.2016
 21.08.2018
+19.11.2019
 21.08.2018
 15.11.2016
 
@@ -419,6 +424,7 @@ Vollzugsbeginn
 01.01.2019
 01.01.2017
 01.01.2019
+01.01.2020
 01.01.2019
 01.01.2017
 
@@ -434,6 +440,7 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2016-016
@@ -447,6 +454,7 @@ nGS-Fundstelle
 2018-071
 2018-071
 2018-071
+2019-085
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -461,6 +469,7 @@ Erlassdatum
 21.08.2018
 21.08.2018
 21.08.2018
+19.11.2019
 
 Vollzugsbeginn
 01.01.2016
@@ -474,6 +483,7 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 
 Bestimmung
 Erlass
@@ -487,10 +497,11 @@ Art. 14, Abs. 3
 Art. 16, Abs. 4
 Anhang 1
 Anhang 2
+Anhang 1
 
 7
 
-710.51
+710.51
 Anhang 1
 
 Abgeltungsberechtigte Linien
@@ -541,7 +552,7 @@ St.Gallen–Rorschach–Buchs–Sargans–Chur
 St.Margrethen–Bregenz
 900
 Zürich–Ziegelbrücke–Sargans–Chur
-B Buslinien
+B. Buslinien
 Linie Nr.
 
 Linie/Strecke
@@ -549,75 +560,38 @@ Linie/Strecke
 70.885
 72.521
 72.524
+80.0911
+80.0922
 80.120
 80.121
-80.132
-80.151
-80.152
-80.154
-80.155
 
 Rapperswil–Rüti ZH–Wald ZH–Goldingen–Atzmännig
 Uznach–Sieben–Wangen–Reichenburg
 Ziegelbrücke–Buttikon–Galgenen–Pfäffikon SZ
+St.Gallen–Obersteinach (Nachtangebot)
+St.Gallen–Abtwil/St.Josefen (Nachtangebot)
 Engelburg–St.Gallen–Eggersriet–Heiden
 Engelburg–St.Gallen–Rehetobel–Heiden
-Waldkirch–Hohfirst–Engelburg–Abtwil
-Gossau–St.Gallen Arena–Bahnhof–Spisertor
-Gossau–Herisau
-Engelburg–Bernhardzell–Waldkirch–Arnegg
-Gossau Bahnhof–Walter Zoo
 
-710.51
+1
+2
+
+Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+
+710.51
 Linie Nr.
 
 Linie/Strecke
 
-80.158
-80.159
-80.180
-80.182
-80.183
-80.184
-80.185
-80.186
-80.200
-80.201
-80.202
-80.205
-80.210
-80.211
-80.222
-80.223
-80.224
-80.225
-80.226
-80.227
-80.240
-80.241
-80.242
-80.300
-80.301
-80.302
-80.303
-80.304
-80.305
-80.331
-80.332
-80.333
-80.351
-80.400
-80.401
-80.410
-80.411
-80.412
-80.420
-80.429/430
-80.431
-80.432
-80.433
+80.1323
 
-Herisau–St.Gallen Arena–Abtwil
+Waldkirch–Hohfirst–Engelburg
+Gossau–St.Gallen Arena–Bahnhof–Spisertor
+Gossau–Herisau
+Engelburg–Bernhardzell–Waldkirch–Arnegg
+Gossau Bahnhof–Walter Zoo
+Herisau–St.Gallen Arena–Abtwil–Engelburg
 Gossau–Arnegg–Andwil–Mettendorf
 Herisau–Hundwil–Stein AR–St.Gallen
 Herisau–Waldstatt–Schönengrund–Brunnadern
@@ -652,31 +626,76 @@ Altstätten–Landmark–St.Anton
 Heerbrugg–Widnau–Lustenau–Dornbirn
 Buchs–Sevelen–Sargans
 Grabs–Buchs–Räfis
-Buchs–Grabs–Gams
-Sennwald–Gams–Bendern
-Grabs–Grabserberg–Voralp
-Trübbach–Oberschan–Gonzen Palfris–Weite
-Sargans–Wangs–Vilters–Sargans
-Sargans–Mels
-Mels–Weisstannen
-Sargans–Mels–Plons–Ragnatsch
 
-710.51
+80.151
+80.152
+80.154
+80.155
+80.1584
+80.159
+80.180
+80.182
+80.183
+80.184
+80.185
+80.186
+80.200
+80.201
+80.202
+80.205
+80.210
+80.211
+80.222
+80.223
+80.224
+80.225
+80.226
+80.227
+80.240
+80.241
+80.242
+80.300
+80.301
+80.302
+80.303
+80.304
+80.305
+80.331
+80.332
+80.333
+80.351
+80.400
+80.401
+3
+4
+
+Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+
+710.51
 Linie Nr.
 
 Linie/Strecke
 
+80.410
+80.411
+80.412
+80.420
+80.429/430
+80.431
+80.432
+80.433
 80.440
 80.441
 80.442
 80.443
 80.444
+80.4455
 80.451
 80.452
 80.453
 80.454
 80.456
-80.460
 80.621
 80.622
 80.623
@@ -687,7 +706,7 @@ Linie/Strecke
 80.633
 80.635
 80.650
-80.722
+80.7226
 80.724
 80.725
 80.726
@@ -698,6 +717,59 @@ Linie/Strecke
 80.732
 80.733
 80.734
+
+Buchs–Grabs–Gams
+Sennwald–Gams–Bendern
+Grabs–Grabserberg–Voralp
+Trübbach–Oberschan–Gonzen Palfris–Weite
+Sargans–Wangs–Vilters–Sargans
+Sargans–Mels
+Mels–Weisstannen
+Sargans–Mels–Plons–Ragnatsch
+Flums–Flumserberg Portels–Flums
+Sargans–Flums–Flumserberg Tannenbodenalp
+Walenstadt–Flums
+Walenstadt–Walenstadtberg
+Walenstadt–Unterterzen–Murg
+Unterterzen–Quarten–Oberterzen
+Bad Ragaz–Vättis–Gigerwald
+Bad Ragaz–Valens
+Bad Ragaz–Altes Bad Pfäfers
+Pfäfers–St.Margrethenberg
+Bad Ragaz Bidems–Bahnhof–Pizolbahn
+Rapperswil–Buech Industrie
+Rapperswil–Eschenbach–Wattwil
+Rapperswil–Uznach–Ricken–Rapperswil (Nachtangebot)
+Gommiswald–Gebertingen–Ricken
+Benken–Uznach–Eschenbach–Goldingen–Atzmännig
+Kaltbrunn–Uznach–Neuhaus–Eschenbach–Rüti ZH
+Uznach–Gommiswald–Ricken
+Uznach–Ernetschwil–Gommiswald–Rieden
+Benken–Kaltbrunn–Schänis–Ziegelbrücke
+Ziegelbrücke–Weesen–Amden
+Wil–Hosenruck–Weinfelden
+Wil–Züberwangen–Zuzwil–Niederbüren
+Wil–Zuzwil–Niederhelfenschwil
+Wil–Zuzwil–Henau–Uzwil Bahnhof–Waldhof
+Zuzwil–Oberbüren–Gossau
+Uzwil–Oberbüren–Zuckenriet
+Wil–Schwarzenbach–Henau–Uzwil
+Wil–Jonschwil–Uzwil
+Wil–Kirchberg–Gähwil
+Wil–Littenheid
+Wil–Sirnach–Dussnang–Fischingen
+
+5
+6
+
+Eingefügt durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+
+710.51
+Linie Nr.
+
+Linie/Strecke
+
 80.735
 80.737
 80.738
@@ -709,39 +781,17 @@ Linie/Strecke
 80.765
 80.766
 80.767
+80.768
+80.770
+80.771
+80.772
+80.780
+80.790
+80.792
+80.942
+90.022
+90.0307
 
-Flums–Flumserberg Portels–Flums
-Sargans–Flums–Flumserberg Tannenbodenalp
-Walenstadt–Flums
-Walenstadt–Walenstadtberg
-Walenstadt–Unterterzen–Murg
-Bad Ragaz–Vättis–Gigerwald
-Bad Ragaz–Valens
-Bad Ragaz–Altes Bad Pfäfers
-Pfäfers–St.Margrethenberg
-Bad Ragaz Bidems–Bahnhof–Pizolbahn
-Chur–Bad Ragaz–Sargans–Buchs–Gams (Nachtangebot)
-Rapperswil–Buech Industrie
-Rapperswil–Eschenbach–Wattwil
-Rapperswil–Uznach–Ricken–Rapperswil (Nachtangebot)
-Gommiswald–Gebertingen–Ricken
-Benken–Uznach–Eschenbach–Goldingen–Atzmännig
-Kaltbrunn–Uznach–Neuhaus–Eschenbach–Rüti ZH
-Uznach–Gommiswald–Ricken
-Uznach–Ernetschwil–Gommiswald–Rieden
-Benken–Kaltbrunn–Schänis–Ziegelbrücke
-Ziegelbrücke–Weesen–Amden
-Wil–Rossrüti–Wuppenau–Hosenruck
-Wil–Züberwangen–Zuzwil–Niederbüren
-Wil–Zuzwil–Niederhelfenschwil
-Wil–Zuzwil–Henau–Uzwil Bahnhof–Waldhof
-Zuzwil–Oberbüren–Gossau
-Uzwil–Oberbüren–Zuckenriet
-Wil–Schwarzenbach–Henau–Uzwil
-Wil–Jonschwil–Uzwil
-Wil–Kirchberg–Gähwil
-Wil–Littenheid
-Wil–Sirnach–Dussnang–Fischingen
 Wil–Sirnach–Eschlikon–Balterswil–Bichelsee
 Wil–Oberbüren–Uzwil (Nachtangebot)
 Wil–Jonschwil–Uzwil (Nachtangebot)
@@ -753,24 +803,6 @@ Bazenheid–Kirchberg–Dietschwil
 Bütschwil–Mosnang–Libingen
 Bütschwil–Mosnang–Mühlrüti(–Hulftegg)
 Ganterschwil–Lütisburg–Rindal–Flawil
-
-710.51
-Linie Nr.
-
-Linie/Strecke
-
-80.768
-80.770
-80.771
-80.772
-80.780
-80.790
-80.792
-80.942
-80.N1
-80.N2
-90.022
-
 Bütschwil–Ganterschwil–Lütisburg
 Lichtensteig–Wattwil–Ebnat-Kappel
 Dietfurt–Oberhelfenschwil–Brunnadern–Neckertal
@@ -779,9 +811,8 @@ Wattwil–Hemberg
 Wattwil–Nesslau–Alt St.Johann–Wildhaus–Buchs
 Schwägalp–Ennetbühl–Nesslau
 Amriswil–Muolen
-St.Gallen–Obersteinach (Nachtangebot)
-St.Gallen–Abtwil/St.Josefen (Nachtangebot)
 Bad Ragaz–Fläsch–Maienfeld–Jenins–Landquart
+Chur–Bad Ragaz–Sargans–Buchs–Gams (Nachtangebot)
 
 C. Schiffsverkehr
 Linie Nr.
@@ -801,6 +832,11 @@ Linie/Strecke
 
 Unterterzen–Oberterzen–Tannenbodenalp (Flumserberg)
 
+7
+
+Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+
+710.51
 E. Gesamtsysteme Stadt-/Ortsbus
 St.Gallen
 Linie Nr.
@@ -831,8 +867,6 @@ St.Gallen Oberhofstetten–Bahnhof–Rosenberg–Bahnhof
 St.Gallen Bahnhof–Abacus-Platz
 80.012
 Abtwil Zentrumspark–St.Gallen Spisegg–Bahnhof
-
-710.51
 Wil
 Linie Nr.
 
@@ -869,6 +903,7 @@ Rapperswil Bahnhof–Hanfländer–Vogelau–Tägernau Rank
 Rapperswil Bahnhof–Kempraten–Jona Wohnheim Balm–Bahnhof
 Rapperswil Bahnhof–Jona Kreuz–Hummelberg
 
+710.51
 Rorschach / Goldach / Rorschacherberg
 Linie Nr.
 
