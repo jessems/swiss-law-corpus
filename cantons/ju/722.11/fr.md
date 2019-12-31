@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "722.11"
 title: "Loi sur la construction et l'entretien des routes"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/49723/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/49725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9394"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 722.11
 
 Loi
-sur la construction et l'entretien des routes
+sur la construction et l'entretien des routes (LCER)25)
 du 26 octobre 1978
 
 L'Assemblée constituante de la République et Canton du Jura,
@@ -998,7 +998,7 @@ voisines et
 subventions
 
 Art. 40 1 Les communes voisines sont tenues de procéder de concert à
-la construction et à l'aménagement des routes et chemins vicinaux.3)
+la construction et à l'aménagement des routes et chemins vicinaux. 3)
 2 Lorsqu'une route communale sert de façon particulière aux besoins du
 
 trafic d'autres communes, le Gouvernement peut obliger ces autres
@@ -1195,6 +1195,17 @@ applicable à l'entretien des croisements et des jonctions de routes.
 
 722.11
 
+Entretien courant
+des routes
+nationales
+
+Art. 49a26) 1 Le Gouvernement est compétent pour conclure avec la
+Confédération des accords sur les prestations relatifs à l'exécution de
+l'entretien courant des routes nationales et des travaux d'entretien ne
+faisant pas l'objet d'un projet.
+2 Il peut créer, au moyen d'un contrat passé avec d'autres cantons, un
+
+organisme pour exécuter cette tâche en commun.
 CHAPITRE IV : Dispositions concernant la route et son utilisation
 I. L'usage
 général
@@ -1237,17 +1248,16 @@ que toute détérioration de la chaussée est exclue.
 
 celui à qui incombe l'entretien pourra faire procéder au nettoyage aux
 frais de la personne responsable.
+23
+
+722.11
+
 3 Le déversement d'eau, d'eaux usées, de purin et le déblaiement de la
 
 neige de places, toits et autres installations privées sur les routes
 publiques sont interdits. Les toits à la limite de la route ou surplombant
 celle-ci seront munis de chéneaux prolongés jusqu'à terre par des tuyaux
 de descente et des pare-neige nécessaires.24)
-
-23
-
-722.11
-
 4 Après les marchés tenus sur une route ou sur une place, le nettoyage
 
 des voies publiques utilisées incombe aux organisateurs.
@@ -1257,7 +1267,7 @@ l'usage général
 Art. 52 1 Le Département est autorisé, après avoir requis le corapport du
 Département de la Police12), à interdire et à restreindre la circulation de
 manière durable dans tous les cas prévus à l'article 3, alinéas 2 à 5, de la
-loi fédérale du 19 décembre 1958 sur la circulation routière 13), ainsi qu'à
+loi fédérale du 19 décembre 1958 sur la circulation routière13), ainsi qu'à
 interdire ou à limiter l'accès à certaines routes. Il peut autoriser des
 dérogations sur demande écrite et motivée.
 2
@@ -1291,17 +1301,17 @@ l'égard de l'autre.22)
 
 utile pour prévenir les accidents et de signaliser les installations selon les
 prescriptions édictées par la Confédération.3)
+
+24
+
+722.11
+
 5 Le bénéficiaire de l'autorisation doit payer tous les frais supplémentaires
 
 occasionnés au propriétaire de la route. Il est responsable à l'égard du
 propriétaire et des tiers de tout dommage résultant de l'utilisation de la
 route. Le propriétaire de la route peut exiger des avances convenables ou
 des garanties.
-
-24
-
-722.11
-
 6 L'autorisation peut être retirée en tout temps sans indemnité.
 7 Par décision du Parlement, les communes et les propriétaires de routes
 
@@ -1339,17 +1349,17 @@ convenue, elle est fixée par le juge compétent en matière d'expropriation.
 que les installations sont endommagées ou leur utilisation entravée par la
 faute de tierces personnes, le bénéficiaire de l'autorisation ne peut exiger
 aucune indemnité du propriétaire de la route.
+
+25
+
+722.11
+
 5 Le bénéficiaire d'une autorisation est tenu d'établir et d'entretenir ses
 
 installations selon les dispositions légales en vigueur et les règles de la
 technique généralement admises. Il répond de tout dommage occasionné
 par la construction et l'exploitation des installations conformément aux
 dispositions légales.
-
-25
-
-722.11
-
 6 Sauf disposition contraire du présent article, l'article 53 est applicable
 
 par analogie à l'autorisation spéciale d'utiliser une route.
@@ -1388,6 +1398,11 @@ raisons d'urbanisme l'exigent, le stationnement des véhicules à moteur
 est interdit sur des routes publiques, des chemins et des places qui ne
 sont pas expressément réservés à cet usage. Au besoin, des signaux
 d'interdiction seront posés.
+
+26
+
+722.11
+
 4. Emplacements
 d'arrêt
 
@@ -1400,11 +1415,6 @@ déposer des colis postaux et des marchandises.
 
 Les emplacements d'arrêt se trouveront si possible en dehors de la
 chaussée.
-
-26
-
-722.11
-
 3 En vue d'assurer la fluidité du trafic, l'autorité de surveillance de la route
 
 peut exiger la suppression ou le déplacement de certains arrêts.
@@ -1443,6 +1453,11 @@ causer un danger pour la circulation. Demeure réservé l'article 59.
 
 suivants) les plantations, les clôtures et les dépôts, comme toute autre
 installation diminuant la visibilité.
+
+27
+
+722.11
+
 3 Les arbres, les poteaux, les constructions de tout genre menaçant ruine,
 
 qui n'offrent pas une résistance suffisante aux vents et aux agents
@@ -1454,11 +1469,6 @@ La personne qui met en danger la sécurité de la route ainsi que le
 propriétaire foncier responsable doivent prendre sur-le-champ les
 mesures propres à garantir la sécurité de la route. Ils répondent
 solidairement de tout dommage. Le juge civil tranche en cas de litige.
-
-27
-
-722.11
-
 b) Autorisation
 
 Art. 59 1 Les travaux suivants ne peuvent entre autres être entrepris
@@ -1474,7 +1484,9 @@ proximité de la route; l'autorisation ne peut être accordée que si la
 sécurité du trafic n'est pas mise en danger;
 3.
 la construction et la modification importante d'accès (art. 72);
-4.24) les constructions et installations dans la zone d'interdiction de bâtir,
+24)
+4.
+les constructions et installations dans la zone d'interdiction de bâtir,
 notamment les murs de soutènement et de revêtement, ainsi que
 les constructions et installations souterraines de n'importe quel
 genre;
@@ -1486,7 +1498,7 @@ ou devant être aménagées.
 autorisations au sens de l'alinéa 1. Des modifications de la configuration
 du terrain ne peuvent être autorisées qu'avec l'assentiment du
 propriétaire de la route. Pour une construction tombant sous le coup de la
-loi sur les constructions et l'aménagement du territoire 3), l'autorité de
+loi sur les constructions et l'aménagement du territoire3), l'autorité de
 surveillance de la route accorde l'autorisation en accord avec l'autorité
 compétente pour l'octroi du permis de construire.
 3. Amélioration
@@ -1497,16 +1509,17 @@ Art. 60 1 Le propriétaire de la route peut exiger que les installations
 existantes et conformes à la loi qui font obstacle à une amélioration des
 conditions du trafic soient supprimées contre versement d'une indemnité
 appropriée.
+
+28
+
+722.11
+
 2 Lorsque l'indemnité ne peut être convenue, elle sera fixée par le juge
 
 compétent en matière d'expropriation. Demeure réservée la procédure en
 matière d'établissement de plans de routes selon les articles 32 et
 suivants.
 3 Demeurent réservés en outre les articles 58, 59 et 72.
-
-28
-
-722.11
 
 II. Ecoulement
 des eaux
@@ -1550,6 +1563,10 @@ doivent être établies de façon à résister à la poussée du terrain ainsi
 qu'aux effets de l'utilisation et de l'entretien de la chaussée, en particulier
 à ceux du déblaiement de la neige.
 
+29
+
+722.11
+
 IV. Distance des
 constructions
 aux routes
@@ -1561,11 +1578,6 @@ autres constructions semblables par rapport aux routes publiques
 comportent, sous réserve des dispositions du présent article :
 a) 5 m au moins le long des routes cantonales;
 b) 3 m 60 au moins le long des autres routes publiques.
-
-29
-
-722.11
-
 2 A part l'entretien usuel, toute modification de construction aux bâtiments
 
 ou parties de bâtiments empiétant sur ces distances est interdite.
@@ -1601,6 +1613,10 @@ route peut procéder à l'expropriation du terrain nécessaire pour le nouvel
 emplacement.
 3 Demeurent réservés les articles 60 et 68.
 
+30
+
+722.11
+
 3. Utilisation de
 la zone
 d'interdiction
@@ -1610,11 +1626,6 @@ bâtiment)
 Art. 65 1 Lorsque les distances de construction (art. 63) ne dépassent
 pas 5 m, ou 3 m 60, aucun bâtiment ou installation ne devra empiéter sur
 la zone d'interdiction.24)
-
-30
-
-722.11
-
 2 Sont autorisés exceptionnellement, sous réserve des dispositions des
 
 articles 58 et 59 :
@@ -1885,7 +1896,7 @@ projetées
 
 Art. 77 1 Les dispositions relatives aux restrictions de la propriété
 foncière contenues dans le présent chapitre sont en principe valables dès
-la mise à l'enquête publique des plans de route ou des plans spéciaux.3)
+la mise à l'enquête publique des plans de route ou des plans spéciaux. 3)
 2
 
 Pour l'établissement de clôtures fixes et de talus, ainsi que pour la
@@ -1979,7 +1990,7 @@ prend les mesures nécessaires.
 
 dans le cadre d'une procédure d'octroi du permis de construire sont
 susceptibles d'opposition et de recours conformément aux articles 22 et
-23 de la loi sur les constructions et l'aménagement du territoire. 14)
+23 de la loi sur les constructions et l'aménagement du territoire.14)
 3. Police
 a) Construction
 des routes
@@ -2154,7 +2165,7 @@ carburants pour véhicules à moteur;
 3. Entrée en
 vigueur
 
-Art. 89 Le Gouvernement fixe la date de l'entrée en vigueur16) de la
+Art. 89 Le Gouvernement fixe la date de l'entrée en vigueur 16) de la
 présente loi.
 Delémont, le 26 octobre 1978
 
@@ -2199,7 +2210,7 @@ l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1
 18) Nouvelle teneur selon l'article 43, alinéa 4, de la loi du 20 octobre 2004 concernant la
 péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
 19) Nouvelle teneur selon le ch. XVll de la loi du 22 novembre 2006 modifiant les actes
-législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier 2007
 20) Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
 1er janvier 2008
 21) Nouvelle teneur selon le ch. VIl de la modification du 27 mai 2009 du Code de
@@ -2212,6 +2223,9 @@ législatifs liés à la révision de la législation sur les émoluments, en vi
 24) Nouvelle teneur selon le ch. III de la loi du 17 avril 2019 portant adaptation de la
 législation cantonale à l'accord intercantonal harmonisant la terminologie dans le
 domaine des constructions, en vigueur depuis le 1er juillet 2019
+25) Nouvelle teneur du titre selon le ch. I de la loi du 2 octobre 2019, en vigueur depuis le
+1er janvier 2020
+26) Introduit par le ch. I de la loi du 2 octobre 2019, en vigueur depuis le 1 er janvier 2020
 2)
 
 42
