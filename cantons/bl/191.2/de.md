@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "191.2"
 title: "Dekret über die Stiftung Kirchengut"
 lang: "de"
-version: "2011-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/191.2/versions/91/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/191.2/versions/2471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3723"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über die Stiftung Kirchengut
 
-Vom 08.06.2006 (Stand 01.07.2011)
+Vom 08.06.2006 (Stand 01.01.2020)
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 9 Absatz 4 des Kirchengesetzes vom 3. April 1950[^1], beschliesst:
 
@@ -21,9 +21,9 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 9 Absatz 4 des Kirche
 
 ###### § 1 Stiftungszweck
 
-<sup>1</sup> Die Stiftung Kirchengut (kurz: Stiftung) hat den Zweck, ihre Kirchen, Pfarrhäuser und Nebengebäude mit den zugehörigen Arealen (kurz: Gebäude und Areale) dauernd und in gutem Zustand zu erhalten und sie den unter § 5 aufgeführten Evangelisch-reformierten Kirchgemeinden (kurz: Kirchgemeinden) gegen Entgelt zur Verfügung zu stellen.
+<sup>1</sup> Die Stiftung Kirchengut (kurz: Stiftung) hat den Zweck, ihre Kirchen und Pfarrhäuser mit den jeweils zugehörigen Nebengebäuden und Arealen («Gebäude und Areale») dauernd und in gutem Zustand zu erhalten sowie sie gemäss diesem Dekret den Evangelisch-reformierten Kirchgemeinden («Kirchgemeinden») am Ort dieser Liegenschaften gegen Entgelt zur Verfügung zu stellen. \*
 
-<sup>2</sup> Sie bewirtschaftet ihre übrigen Vermögensbestandteile nach kaufmännischen Grundsätzen und kann sie veräussern, im Baurecht abgeben, verpachten oder vermieten. Sie kann Grundeigentum erwerben.
+<sup>2</sup> Sie bewirtschaftet ihre übrigen Vermögensbestandteile sowie die von den Kirchgemeinden zurückgegebenen Gebäude und Areale nach kaufmännischen und den denkmalpflegerischen Grundsätzen. Sie kann sie vermieten, verpachten und mit Ausnahme der Kirchen veräussern oder im Baurecht abgeben. Sie kann Grundeigentum erwerben. \*
 
 <sup>3</sup> Alle vereinnahmten Entgelte, Vermögenserträge und Verkaufserlöse sind für den Stiftungszweck und die Stiftungsverwaltung zu verwenden.
 
@@ -35,47 +35,17 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 9 Absatz 4 des Kirche
 
 <sup>3</sup> Der Vorschlag des Kirchenrates berücksichtigt in angemessener Weise die Interessenvertretung der Kirchgemeinden und der Pfarrschaft.
 
-###### § 3 Geschäftsführung
+###### § 3 Geschäftsführung, Reglement \*
 
 <sup>1</sup> Der Stiftungsrat bestellt eine Geschäftsführung und regelt deren Aufgaben.
+
+<sup>2</sup> Er erlässt ein Reglement über die Gebäude und Areale sowie über die Grundlagen der Kostenerstattung gemäss § 24c. \*
 
 ###### § 4 Aufsicht
 
 <sup>1</sup> Der Regierungsrat übt die Aufsicht über die Stiftung und ihre Organe aus.
 
-###### § 5 Kirchgemeinden
-
-<sup>1</sup> Die Kirchgemeinden gemäss § 1 Absatz 1 sind:
-
-- 1. Arisdorf - Giebenach - Hersberg,
-- 2. Bennwil - Hölstein - Lampenberg,
-- 3. Biel - Benken,
-- 4. Binningen - Bottmingen,
-- 5. Birsfelden,
-- 6. Bretzwil - Lauwil,
-- 7. Bubendorf - Ramlinsburg,
-- 8. Buus - Maisprach,
-- 9. Diegten - Eptingen,
-- 10. Frenkendorf - Füllinsdorf,
-- 11. Gelterkinden - Rickenbach - Tecknau,
-- 12.. Kilchberg - Rünenberg - Zeglingen,
-- 13. Langenbruck,
-- 14. Läufelfingen,
-- 15. Lausen,
-- 16. Liestal - Seltisberg,
-- 17. Münchenstein,
-- 18. Muttenz,
-- 19. Oltingen - Wenslingen - Anwil,
-- 20. Ormalingen - Hemmiken,
-- 21. Pratteln - Augst,
-- 22. Reigoldswil - Titterten,
-- 23. Rothenfluh,
-- 24. Rümlingen - Buckten - Häfelfingen - Känerkinden - Wittinsburg,
-- 25. Sissach - Böckten - Diepflingen - Itingen - Thürnen,
-- 26. Tenniken - Zunzgen,
-- 27. Waldenburg - Oberdorf - Niederdorf - Liedertswil,
-- 28. Wintersingen - Nusshof,
-- 29. Ziefen - Lupsingen - Arboldswil.
+###### § 5 \* …
 
 ###### § 6 Pfarrperson
 
@@ -87,7 +57,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 9 Absatz 4 des Kirche
 
 ###### § 7 Beschrieb
 
-<sup>1</sup> Der Stiftungsrat beschreibt für jede Kirchgemeinde die zur Verfügung gestellten Gebäude und Areale nach Art, Umfang und Benützung.
+<sup>1</sup> Der Stiftungsrat beschreibt mittels Verfügung für jede Kirchgemeinde die zur Verfügung gestellten Gebäude und Areale nach Art, Umfang und Benützung. \*
 
 <sup>2</sup> Er hört vorgängig die Kirchenpflege an.
 
@@ -171,19 +141,11 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 9 Absatz 4 des Kirche
 
 <sup>3</sup> Als kleine Ausbesserungen gelten diejenigen Massnahmen, die ohne besonderes Fachwissen ausgeführt werden können.
 
-## 2.5 Rücknahme des Pfarrhauses
+## 2.5 … \*
 
-###### § 18 Anspruch
+###### § 18 \* …
 
-<sup>1</sup> Kirchgemeinden, in denen aufgrund eines Zusammenarbeitsvertrages gemäss Artikel 4 Absatz 5 der Verfassung vom 8. Juli 1952[^3] der Evangelisch-reformierten Kirche des Kantons Basel-Landschaft keine Pfarrstelle mehr besteht, können von der Stiftung die Rücknahme des Pfarrhauses mit den zugehörigen Nebengebäuden und Arealen verlangen.
-
-<sup>2</sup> Sie sind vom Entgelt gemäss § 13 Absatz 1 befreit.
-
-###### § 19 Verwendung
-
-<sup>1</sup> Die Stiftung vermietet zurückgenommene Pfarrhäuser Dritten.
-
-<sup>2</sup> Sie darf sie nicht veräussern oder im Baurecht abgeben.
+###### § 19 \* …
 
 # 3 Kauf des Pfarrhauses
 
@@ -209,17 +171,75 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 9 Absatz 4 des Kirche
 
 <sup>2</sup> Sie nehmen selbständig und auf eigene Kosten die Unterhalts- und Renovationsmassnahmen des gekauften Pfarrhauses mit den zugehörigen Nebengebäuden und Arealen vor.
 
-###### § 23 Veräusserungs- und Baurechtsverbot
+###### § 23 \* …
 
-<sup>1</sup> Die Kirchgemeinden dürfen die gekauften Pfarrhäuser mit den zugehörigen Nebengebäuden und Arealen nicht veräussern oder im Baurecht abgeben. Dies ist grundbuchlich zu sichern.
+###### § 24 \* …
 
-###### § 24 Rückkauf des Pfarrhauses
+# 3a Rückgabe von Kirchen und Pfarrhäusern \*
 
-<sup>1</sup> Die Kirchgemeinden können von der Stiftung den Rückkauf des Pfarrhauses mit den zugehörigen Nebengebäuden und Arealen verlangen.
+###### § 24a \* Rückgabe
 
-<sup>2</sup> Können sich der Stiftungsrat und die Kirchgemeinde nicht über den Preis einigen, kann die Kirchgemeinde die Kommission anrufen.
+<sup>1</sup> Kirchgemeinden, denen die Stiftung mehrere Kirchen zur Verfügung stellt, können beschliessen, diese – bis auf eine – mit den zugehörigen Nebengebäuden und Arealen der Stiftung zurückzugeben.
 
-<sup>3</sup> Die Kommission legt den Rückkaufspreis fest. Ihr Entscheid ist endgültig.
+<sup>2</sup> Kirchgemeinden, denen die Stiftung Pfarrhäuser zur Verfügung stellt, können beschliessen, diese zusammen mit den zugehörigen Nebengebäuden und Arealen der Stiftung zurückzugeben. Dies gilt auch für das Sigristenhaus in Ziefen.
+
+<sup>3</sup> Eine teilweise Rückgabe ist unzulässig.
+
+<sup>4</sup> Zuständig für den Beschluss einer Rückgabe sind die Kirchgemeindeversammlungen.
+
+###### § 24b \* Verfahren
+
+<sup>1</sup> Für die Einleitung des Verfahrens, eine Kirche oder ein Pfarrhaus zurückzugeben, bedarf es eines Antrags der Kirchenpflege an den Stiftungsrat.
+
+<sup>2</sup> Gestützt auf den Antrag:
+
+- a. passt der Stiftungsrat den Beschrieb gemäss § 7 entsprechend an;
+- b. bestimmt er die Objekte in der Kirche bzw. im Pfarrhaus, die nicht der Stiftung gehören;
+- c. führt er zusammen mit der Kirchenpflege das Verfahren für die allfällige Kostenerstattung durch.
+
+<sup>3</sup> Der Stiftungsrat nimmt die Tätigkeiten gemäss Abs. 2 Bst. a und b mittels Verfügung vor. Er hört vorgängig die Kirchenpflege und die betroffenen Einwohnergemeinden an.
+
+###### § 24c \* Kostenerstattung
+
+<sup>1</sup> Kirchgemeinden, die Kirchen oder Pfarrhäuser zurückgeben, erstatten der Stiftung die Hälfte der aufgelaufenen, kalkulatorischen Kosten für die nicht durchgeführten Unterhalts- und Renovationsmassnahmen an diesen.
+
+<sup>2</sup> Die kalkulatorischen Kosten entsprechen der Differenz zwischen dem Gebäudeversicherungswert und dem Substanzwert zum Zeitpunkt des Vollzugs der Rückgabe.
+
+<sup>3</sup> Die von den Kirchgemeinden gemäss § 16 vorgenommenen und selber finanzierten Innenausbauten werden vom Gebäudeversicherungswert im Umfang ihres Neuwerts sowie vom Substanzwert im Umfang ihres Zeitwerts abgezogen.
+
+###### § 24d \* Kalkulatorische Kosten
+
+<sup>1</sup> Der Stiftungsrat und die Kirchenpflege bestimmen gemeinsam eine externe Expertenperson zur Errechnung der Höhe der kalkulatorischen Kosten. Bei Uneinigkeit erlässt der Stiftungsrat eine Verfügung.
+
+<sup>2</sup> Die Expertenperson muss Mitglied der Schätzungsexperten-Kammer des Schweizerischen Verbands der Immobilienwirtschaft sein.
+
+<sup>3</sup> Die von der Expertenperson errechnete Höhe der kalkulatorischen Kosten ist für die Stiftung und für die Kirchgemeinde verbindlich.
+
+<sup>4</sup> Die Kosten für die Expertenperson werden wie folgt getragen:
+
+- a. von der Stiftung, wenn die Kirchgemeindeversammlung die Rückgabe innerhalb 2 Jahre beschliesst, nachdem der Bericht der Expertenperson vorliegt;
+- b. von der Kirchgemeinde, wenn die Kirchgemeindeversammlung die Rückgabe später beschliesst oder wenn sie die Rückgabe ablehnt.
+
+###### § 24e \* Vollzug
+
+<sup>1</sup> Nach dem Rückgabebeschluss:
+
+- a. ist die Rückgabe zu vollziehen;
+- b. ist die Kirchgemeinde im Falle der Rückgabe des Pfarrhauses vom Entgelt gemäss § 13 Abs. 1 befreit;
+- c. wird die Kostenerstattung fällig.
+
+<sup>2</sup> Der Stiftungsrat kann für die Kostenerstattung Teilzahlungen vorsehen.
+
+###### § 24f \* Endgültigkeit
+
+<sup>1</sup> Beschlüsse der Kirchgemeindeversammlungen, Kirchen oder Pfarrhäuser zurückzugeben, sind endgültig. Deren spätere Zurverfügungstellung gemäss diesem Dekret ist ausgeschlossen.
+
+<sup>2</sup> Die Kirchgemeinden und die Stiftung können jedoch jederzeit:
+
+- a. einen Mietvertrag über ehemals zurückgegebene Kirchen oder Pfarrhäuser abschliessen;
+- b. einen Kauf- oder Baurechtsvertrag über ehemals zurückgegebene Pfarrhäuser abschliessen.
+
+<sup>3</sup> Im Falle von Abs. 2 Bst. b finden die §§ 20–22 keine Anwendung.
 
 # 4 Friedhof
 
@@ -257,19 +277,19 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 9 Absatz 4 des Kirche
 
 ###### § 28 Änderung und Aufhebung bisheriger Bestimmungen und Erlasse
 
-<sup>1</sup> Das Kirchendekret vom 9. März 1989[^4] wird wie folgt geändert: ...[^5]
+<sup>1</sup> Das Kirchendekret vom 9. März 1989[^3] wird wie folgt geändert: ...[^4]
 
-<sup>2</sup> Der Regierungsratsbeschluss vom 2. Februar 1951[^6] betreffend das Kirchen- und Schulgut nach der Neuordnung des Kirchenwesens wird aufgehoben.
+<sup>2</sup> Der Regierungsratsbeschluss vom 2. Februar 1951[^5] betreffend das Kirchen- und Schulgut nach der Neuordnung des Kirchenwesens wird aufgehoben.
 
 ###### § 29 In-Kraft-Treten
 
-<sup>1</sup> Der Regierungsrat beschliesst das In-Kraft-Treten dieses Dekrets[^7].
+<sup>1</sup> Der Regierungsrat beschliesst das In-Kraft-Treten dieses Dekrets[^6].
 
 GS 35.0989
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/57)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5624)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -280,21 +300,58 @@ GS 35.0989
 | 14.04.2011 | 01.07.2011 | § 26 Abs. 1 | geändert | GS 37.484 |
 | 14.04.2011 | 01.07.2011 | § 26 Abs. 2 | geändert | GS 37.484 |
 | 14.04.2011 | 01.07.2011 | § 26a | eingefügt | GS 37.484 |
+| 29.08.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 1 Abs. 2 | geändert | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 3 | Titel geändert | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 3 Abs. 2 | eingefügt | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 5 | aufgehoben | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 7 Abs. 1 | geändert | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | Titel 2.5 | aufgehoben | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 18 | aufgehoben | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 19 | aufgehoben | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 23 | aufgehoben | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 24 | aufgehoben | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | Titel 3a | eingefügt | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 24a | eingefügt | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 24b | eingefügt | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 24c | eingefügt | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 24d | eingefügt | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 24e | eingefügt | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | § 24f | eingefügt | GS 2019.045 |
+| 29.08.2019 | 01.01.2020 | Anhang 1 | Name und Inhalt geändert | GS 2019.045 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 08.06.2006 | 01.01.2007 | Erstfassung | GS 35.0989 |
+| § 1 Abs. 1 | 29.08.2019 | 01.01.2020 | geändert | GS 2019.045 |
+| § 1 Abs. 2 | 29.08.2019 | 01.01.2020 | geändert | GS 2019.045 |
+| § 3 | 29.08.2019 | 01.01.2020 | Titel geändert | GS 2019.045 |
+| § 3 Abs. 2 | 29.08.2019 | 01.01.2020 | eingefügt | GS 2019.045 |
+| § 5 | 29.08.2019 | 01.01.2020 | aufgehoben | GS 2019.045 |
+| § 7 Abs. 1 | 29.08.2019 | 01.01.2020 | geändert | GS 2019.045 |
+| Titel 2.5 | 29.08.2019 | 01.01.2020 | aufgehoben | GS 2019.045 |
+| § 18 | 29.08.2019 | 01.01.2020 | aufgehoben | GS 2019.045 |
+| § 19 | 29.08.2019 | 01.01.2020 | aufgehoben | GS 2019.045 |
+| § 23 | 29.08.2019 | 01.01.2020 | aufgehoben | GS 2019.045 |
+| § 24 | 29.08.2019 | 01.01.2020 | aufgehoben | GS 2019.045 |
+| Titel 3a | 29.08.2019 | 01.01.2020 | eingefügt | GS 2019.045 |
+| § 24a | 29.08.2019 | 01.01.2020 | eingefügt | GS 2019.045 |
+| § 24b | 29.08.2019 | 01.01.2020 | eingefügt | GS 2019.045 |
+| § 24c | 29.08.2019 | 01.01.2020 | eingefügt | GS 2019.045 |
+| § 24d | 29.08.2019 | 01.01.2020 | eingefügt | GS 2019.045 |
+| § 24e | 29.08.2019 | 01.01.2020 | eingefügt | GS 2019.045 |
+| § 24f | 29.08.2019 | 01.01.2020 | eingefügt | GS 2019.045 |
 | § 26 | 14.04.2011 | 01.07.2011 | Titel geändert | GS 37.484 |
 | § 26 Abs. 1 | 14.04.2011 | 01.07.2011 | geändert | GS 37.484 |
 | § 26 Abs. 2 | 14.04.2011 | 01.07.2011 | geändert | GS 37.484 |
 | § 26a | 14.04.2011 | 01.07.2011 | eingefügt | GS 37.484 |
+| Anhang 1 | 29.08.2019 | 01.01.2020 | Name und Inhalt geändert | GS 2019.045 |
 
 [^1]: GS 20.131, SGS 191
 [^2]: GS 20.131, SGS 191
-[^3]: GS –, SGS 194
-[^4]: GS 30.82, SGS 191.1
-[^5]: GS 35.995
-[^6]: GS 20.305, SGS 192.12
-[^7]: Vom Regierungsrat am 19. September 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+[^3]: GS 30.82, SGS 191.1
+[^4]: GS 35.995
+[^5]: GS 20.305, SGS 192.12
+[^6]: Vom Regierungsrat am 19. September 2006 auf den 1. Januar 2007 in Kraft gesetzt.
