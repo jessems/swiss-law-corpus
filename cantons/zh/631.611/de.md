@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.611"
 title: "Beschluss des Regierungsrates über die Festsetzung und Berechnung der Zinsen für die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/631.611-091.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/631.611-107.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23490"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -27,16 +27,16 @@ beschliesst:
 
 # Anhang[^4]
 
-# Verzinsungszeitraum
-
-|  | 1.1.2008– 31.12. 2011 | 1.1.2012– 31.12. 2015 | ab 1.1. 2016 |
-|---|---|---|---|
-| Vergütungszins (Zins zugunsten der Steuerpflichtigen) | 2,0% | 1,5% | 0,5% |
-| Ausgleichszins (Zins zulasten der Steuerpflichtigen) | 2,0% | 1,5% | 0,5% |
-| Zins auf Nachsteuern | 2,0% | 1,5% | 0,5% |
-| Verzugszins für periodische und nicht periodische Steuern | 4,5% | 4,5% | 4,5% |
+|  | Verzinsungszeitraum |  |  |  |
+|---|---|---|---|---|
+|  | 1.1.2008– 31.12. 2011 | 1.1. 2012– 31.12. 2015 | 1.1. 2016– 31.12. 2019 | ab 1.1. 2020 |
+| Vergütungszins (Zins zugunsten der Steuerpflichtigen) | 2,0% | 1,5% | 0,5% | 0,25% |
+| Ausgleichszins (Zins zulasten der Steuerpflichtigen) | 2,0% | 1,5% | 0,5% | 0,25% |
+| Zins auf Nachsteuern | 2,0% | 1,5% | 0,5% | 0,25% |
+| Verzugszins für periodische und nicht periodische Steuern | 4,5% | 4,5% | 4,5% | 4,5% |
 
 [^1]: Fassung gemäss RRB vom 24. Juni 2015 (OS 70, 316; ABl 2015-07-03). In Kraft seit 1. Januar 2016.
 [^2]: OS 62, 404.
 [^3]: LS 631.1.
-[^4]: Eingefügt durch RRB vom 24. Juni 2015 (OS 70, 316; ABl 2015-07-03). In Kraft seit 1. Januar 2016.
+[^4]: Fassung gemäss RRB vom 3. Juli 2019 (OS 74, 546; ABl 2019-07-12). In Kraft seit 1. Januar 2020.
+[^5]: Eingefügt durch RRB vom 24. Juni 2015 (OS 70, 316; ABl 2015-07-03). In Kraft seit 1. Januar 2016.
