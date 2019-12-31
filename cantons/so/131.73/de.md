@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.73"
 title: "Gesetz über den Finanz- und Lastenausgleich der Einwohnergemeinden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/81332/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/246015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16482"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz über den Finanz- und
 Lastenausgleich der
 Einwohnergemeinden (Finanz- und
 Lastenausgleichsgesetz, FILAG EG)
-Vom 30. November 2014 (Stand 1. Januar 2016)
+Vom 30. November 2014 (Stand 1. Januar 2020)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 71 Absatz 1 und Artikel 136 der Verfassung des
@@ -181,7 +181,7 @@ Besonders belasteten Gemeinden wird der hohe, strukturell bedingte finanzielle A
 Hierzu werden folgende Instrumente eingesetzt:
 a)
 Entlastung der Gemeinden mit überdurchschnittlichen Kosten der
-Weite durch Berücksichtigung bei der Berechnung des geografisch-topografischen Lastenausgleichs (§ 13);
+Weite durch Berücksichtigung bei der Berechnung des geografischtopografischen Lastenausgleichs (§ 13);
 b)
 Entlastung der Gemeinden mit überdurchschnittlichen Kosten der
 Nähe durch Berücksichtigung bei der Berechnung des soziodemografischen Lastenausgleichs (§ 14);
@@ -228,13 +228,10 @@ Der Kantonsrat legt jährlich den jeweiligen Grundbeitrag für den geografisch-t
 für die Zentrumslastenabgeltung fest. Er berücksichtigt dabei die Ergebnisse des letzten Wirksamkeitsberichts nach § 4.
 2
 Die entsprechenden Mittel werden ohne Zweckbindung ausgerichtet.
-
 4
 
-4. Ausgleich bei Zusammenschlüssen
-
 131.73
-
+4. Ausgleich bei Zusammenschlüssen
 § 17
 Besitzstand und Projektpauschalen bei Fusionen
 1
@@ -247,8 +244,7 @@ Sofern sich an einem Zusammenschluss strukturell schwache Gemeinden
 beteiligen:
 a)
 können zusätzliche besondere Beiträge ausgerichtet werden für
-Projektkosten oder Vorbereitungsarbeiten, welche zu einem Zusammenschluss mit einer anderen Gemeinde oder Bürgergemeinde
-führen;
+Projektkosten oder Vorbereitungsarbeiten, welche zu einem Zusammenschluss mit einer anderen Gemeinde oder Bürgergemeinde führen;
 b)
 kann der Ausgleich nach Absatz 1 während sechs Jahren gewährt
 werden.
@@ -282,9 +278,9 @@ Die Finanz- und Lastenausgleichskommission besteht aus acht Mitgliedern, die vom
 5
 
 131.73
+Der Verband der Solothurner Einwohnergemeinden schlägt vier Mitglieder vor.
 2
 
-Der Verband der Solothurner Einwohnergemeinden schlägt vier Mitglieder vor.
 § 20
 Aufgaben und Kompetenzen
 1
@@ -295,7 +291,7 @@ Die Finanz- und Lastenausgleichskommission nimmt zu Handen des Regierungsrates S
 Grundsatz
 1
 Der Finanz- und Lastenausgleichsfonds dient insbesondere zur Finanzierung der Beiträge im Ressourcenausgleich nach § 5, im Lastenausgleich
-nach § 12, bei Zusammenschlüssen nach § 17 und zur Deckung der Verwal tungskosten nach § 26.
+nach § 12, bei Zusammenschlüssen nach § 17 und zur Deckung der Verwaltungskosten nach § 26.
 2
 Der Finanz- und Lastenausgleichsfonds wird gespiesen durch Abgaben
 der Gemeinden nach § 10 und Abgaben des Kantons nach § 11.
@@ -424,8 +420,7 @@ Die Gemeinden finanzieren den Härtefallausgleich ausschliesslich unter
 sich selbst. Unter- oder Überdeckungen werden über den Finanz- und Lastenausgleichsfonds ausgeglichen.
 4
 Der Regierungsrat legt die Ausführungsbestimmungen, insbesondere die
-maximale Entlastungs- und Belastungsgrenze sowie die Abstufung
-während der vier Jahre fest.
+maximale Entlastungs- und Belastungsgrenze sowie die Abstufung während der vier Jahre fest.
 5
 Die Berechnung des Härtefallausgleichs erfolgt nach der Formel E des Anhanges.
 1)
@@ -437,12 +432,12 @@ BGS 124.11.
 BGS 131.71.
 
 131.73
-6
-
 Die Mittel werden den berechtigten Gemeinden ohne Zweckbindung ausgerichtet.
 7
 Bei der Überprüfung der Erreichung des Mindestausstattungsziels nach
 § 11 werden die Leistungen aus dem Härtefallausgleich mitberücksichtigt.
+6
+
 § 35
 Besitzstandsregelung für altrechtliche besondere Beiträge
 1
@@ -464,13 +459,25 @@ Jahre nach Inkrafttreten des vorliegenden Gesetzes.
 Berechnungen und Anwendung der altrechtlichen Regelungen
 1
 Das Departement nimmt sämtliche sich aus den vorliegenden Übergangsbestimmungen ergebenden Berechnungen vor.
-KRB Nr. RG 003a/2014 vom 7. Mai 2014.
-Dieser Beschluss unterliegt dem fakultativen Referendum.
-Referendum wurde ergriffen.
-Angenommen in der Volksabstimmung vom 30. November 2014.
-Inkrafttreten § 32 FILAG EG und § 104 VSG am 1. März 2015.
-Inkrafttreten übrige Bestimmungen am 1. Januar 2016.
-Publiziert im Amtsblatt vom 6. März 2015.
+
+6.3. Übergangsbestimmungen zur Teilrevision vom
+9. Februar 2020*
+6.3.1. Befristeter arbeitsmarktlicher Lastenausgleich*
+§ 38* Arbeitsmarktlicher Lastenausgleich
+1
+Gemeinden, die aufgrund von Steuerausfällen infolge der Umsetzung der
+Steuerreform und der AHV-Finanzierung 2020 (STAF 2020) übermässig belastet sind, erhalten vom Kanton einen jährlichen Ausgleich.
+2
+Indikatoren sind:
+a)
+eine überdurchschnittliche Anzahl an durch Verordnung näher zu
+bestimmenden Arbeitsplätzen aus bestimmten Wirtschaftszweigen
+des zweiten und dritten Sektors pro Einwohner;
+b)
+eine überdurchschnittliche Anzahl an Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit Sitz in
+der betreffenden Gemeinde pro Einwohner.
+3
+Der Kantonsrat legt jährlich den jeweiligen Grundbeitrag für den arbeitsmarktlichen Lastenausgleich fest.
 
 1)
 2)
@@ -481,99 +488,333 @@ BGS 131.71.
 9
 
 131.73
-* Änderungstabelle - Nach Beschluss
-Beschluss
-30.11.2014
+Der arbeitsmarktliche Lastenausgleich wird während den ersten acht
+Vollzugsjahren ab der Inkraftsetzung der vorliegenden Teilrevision
+gewährt.
+5
+Dieser Ausgleich wird nach der Formel F des Anhanges berechnet. Vorbehalten bleiben nicht auszurichtende Entlastungen nach § 39 Absatz 7.
+6
+Die Mittel werden den berechtigten Gemeinden ohne Zweckbindung ausgerichtet.
+4
+
+6.3.2. Befristeter Härtefallausgleich aufgrund der STAF 2020*
+§ 39* Härtefallausgleich
+1
+Der Härtefallausgleich sorgt für einen zusätzlichen Ausgleich bei den
+Gemeinden, um Belastungen, welche sich aufgrund der STAF 2020 ergeben, nach Massgabe der gemeindespezifischen Steuerausfälle abfedern zu
+können.
+2
+Der Härtefallausgleich wird während den ersten acht Vollzugsjahren ab
+der Inkraftsetzung der vorliegenden Teilrevision gewährt.
+3
+Die Ermittlung des Anspruchs auf einen Härtefallausgleich erfolgt einmalig auf der Grundlage der Härtefallbilanz.
+4
+In der Härtefallbilanz werden pro Gemeinde die bereinigten Steuerausfälle für die ersten acht Vollzugsjahre ab der Inkraftsetzung der vorliegenden Teilrevision ausgewiesen und von diesen pro Vollzugsjahr je der Beitrag aus dem arbeitsmarktlichen Lastenausgleich für das erste Vollzugsjahr
+ab der Inkraftsetzung der vorliegenden Teilrevision abgezogen, was die
+Restbelastung oder die Entlastung in Franken pro Gemeinde und pro
+betroffenem Vollzugsjahr ergibt. Die Restbelastung oder die Entlastung in
+Franken wird auf hundert Franken gerundet. Weiter wird pro Gemeinde
+und pro betroffenem Vollzugsjahr je die gerundete Restbelastung oder die
+Entlastung in Franken in Prozent des massgebenden Staatssteueraufkommens gemäss dem Finanz- und Lastenausgleich der Einwohnergemeinden
+für das erste Vollzugsjahr ab der Inkraftsetzung der vorliegenden Teilrevision ausgewiesen.
+5
+Die bereinigten Steuerausfälle pro Gemeinde und pro betroffenem
+Vollzugsjahr werden je wie folgt berechnet:
+a)
+Von den Staatssteuern der juristischen Personen gemäss dem jeweils
+beschlossenen Gemeindesteuerfuss jeder Gemeinde wird pro betroffenem Vollzugsjahr ein Pauschalabschlag für prognostizierte Steuerausfälle abgezogen:
+1.
+für das erste Vollzugsjahr ab der Inkraftsetzung der vorliegenden
+Teilrevision von 33.89 Prozent;
+2.
+für das zweite Vollzugsjahr ab der Inkraftsetzung der vorliegenden
+Teilrevision von 30.86 Prozent;
+3.
+für das dritte bis achte Vollzugsjahr ab der Inkraftsetzung der vorliegenden Teilrevision von 34.71 Prozent.
 
 10
 
+131.73
+b)
+
+In Fällen übermässiger Entlastungs- oder Belastungswirkungen aufgrund der nachgewiesenen Auswirkungen der STAF 2020 kann das
+Departement den Pauschalabschlag einzelner Gemeinden pro Basisjahr und pro betroffenem Vollzugsjahr um maximal 60 Prozentpunkte erhöhen oder kürzen. Gestützt auf solche Erhöhungen oder Kürzungen kann das Departement die Härtefallbilanz für das zweite bis
+achte Vollzugsjahr jeweils nachträglich korrigieren. Solche Korrekturen sind den Gemeinden zusammen mit dem Finanz- und Lastenausgleich des von der Korrektur betroffenen Jahres zu eröffnen.
+c)
+Das Departement berechnet nach den Vorgaben der Buchstaben a
+und b je die prognostizierten Steuerausfälle der einzelnen Gemeinden pro Basisjahr und pro betroffenem Vollzugsjahr.
+d)
+Grundlage für die Berechnung der prognostizierten Steuerausfälle
+bildet der Durchschnitt dreier Basisjahre gemäss den beschlossenen
+Jahresrechnungen der Gemeinden. Die Basisjahre liegen für alle
+betroffenen Vollzugsjahre drei, vier und fünf Jahre hinter dem ersten Vollzugsjahr ab der Inkraftsetzung der vorliegenden Teilrevision.
+6
+Durch den Härtefallausgleich werden die Belastungen der Gemeinden,
+welche sich aufgrund der STAF 2020 ergeben, pro betroffenem Vollzugsjahr je bis zu einem Zielwert der Restbelastung in Prozent nach Absatz 4
+reduziert:
+a)
+für das erste bis dritte Vollzugsjahr ab der Inkraftsetzung der vorliegenden Teilrevision von drei Prozent;
+b)
+für das vierte und fünfte Vollzugsjahr ab der Inkraftsetzung der vorliegenden Teilrevision von vier Prozent;
+c)
+für das sechste bis achte Vollzugsjahr ab der Inkraftsetzung der vorliegenden Teilrevision von fünf Prozent.
+7
+Gemeinden, welche in einem betroffenen Vollzugsjahr in der Härtefallbilanz eine Entlastung ausweisen, wird diese Entlastung nicht ausgerichtet.
+8
+Die Mittel werden den berechtigten Gemeinden ohne Zweckbindung ausgerichtet.
+6.3.3. Finanzierung der Ausgleichsmassnahmen aufgrund der STAF
+2020*
+§ 40* Finanzierung der Ausgleichsmassnahmen
+1
+Die Finanzierung des Ausgleichs an die Gemeinden aufgrund der Steuerausfälle infolge der STAF 2020 erfolgt während den ersten acht Vollzugsjahren ab der Inkraftsetzung der vorliegenden Teilrevision über einen besonderen Staatsbeitrag von
+a)
+20.7 Millionen Franken für das erste Vollzugsjahr ab der Inkraftsetzung der vorliegenden Teilrevision;
+b)
+18.85 Millionen Franken für das zweite Vollzugsjahr ab der Inkraftsetzung der vorliegenden Teilrevision;
+c)
+je 21.2 Millionen Franken für das dritte bis achte Vollzugsjahr ab der
+Inkraftsetzung der vorliegenden Teilrevision.
+
+11
+
+131.73
+Dieser besondere Staatsbeitrag nach Absatz 1 kann für den arbeitsmarktlichen Lastenausgleich sowie für sämtliche übrige Finanz- und Lastenausgleichsinstrumente des vorliegenden Gesetzes eingesetzt werden. Der
+Kantonsrat kann jeweils im Rahmen der Festlegung der Steuerungsgrössen
+für das zweite bis achte Vollzugsjahr ab der Inkraftsetzung der vorliegenden Teilrevision den besonderen Staatsbeitrag nach Absatz 1 um maximal
+100 Prozent erhöhen.
+3
+Die Finanzierung des Härtefallausgleichs erfolgt über nicht auszurichtende Entlastungen nach § 39 Absatz 7 sowie im Übrigen über einen zusätzlichen entsprechenden Staatsbeitrag.
+2
+
+6.3.4. Werte für das erste Vollzugsjahr und Berechnungen*
+§ 41* Werte für das erste Vollzugsjahr und Berechnungen
+1
+Die Steuerungsgrössen für den arbeitsmarktlichen Lastenausgleich im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2020
+werden wie folgt festgelegt:
+a)
+Die minimale Abweichung vom Medianwert (mAM) für die Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen
+des zweiten und dritten Sektors pro Einwohner pro Gemeinde beträgt 1.25;
+b)
+Die maximale Abweichung vom Medianwert (maxAM) für die Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors pro Einwohner pro Gemeinde
+beträgt 3.00;
+c)
+Die minimale Abweichung vom Medianwert (mAM) für die steuerpflichtigen Aktiengesellschaften, Gesellschaften mit beschränkter
+Haftung und Genossenschaften mit Sitz in der betreffenden
+Gemeinde pro Einwohner pro Gemeinde beträgt 1.25;
+d)
+Die maximale Abweichung vom Medianwert (maxAM) für die steuerpflichtigen Aktiengesellschaften, Gesellschaften mit beschränkter
+Haftung und Genossenschaften mit Sitz in der betreffenden
+Gemeinde pro Einwohner pro Gemeinde beträgt 2.00;
+e)
+Der Grundbeitrag für eine überdurchschnittliche Anzahl an
+Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und
+dritten Sektors pro Einwohner beträgt 18'630'000 Franken;
+f)
+Der Grundbeitrag für eine überdurchschnittliche Anzahl an Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit Sitz in der betreffenden Gemeinde pro Einwohner
+beträgt 2'070'000 Franken.
+2
+Das Departement nimmt sämtliche sich aus den vorliegenden Übergangsbestimmungen ergebenden Berechnungen vor.
+KRB Nr. RG 003a/2014 vom 7. Mai 2014.
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+Referendum wurde ergriffen.
+Angenommen in der Volksabstimmung vom 30. November 2014.
+Inkrafttreten § 32 FILAG EG und § 104 VSG am 1. März 2015.
+Inkrafttreten übrige Bestimmungen am 1. Januar 2016.
+Publiziert im Amtsblatt vom 6. März 2015.
+12
+
+131.73
+* Änderungstabelle - Nach Beschluss
+Beschluss
+30.11.2014
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+
 Inkrafttreten
 01.03.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 32
+Titel 6.3.
+Titel 6.3.1.
+§ 38
+Titel 6.3.2.
+§ 39
+Titel 6.3.3.
+§ 40
+Titel 6.3.4.
+§ 41
+Anhang 1
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 
 GS Fundstelle
 GS 2014, 67
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+
+13
 
 131.73
 * Änderungstabelle - Nach Artikel
 Element
 § 32
+Titel 6.3.
+Titel 6.3.1.
+§ 38
+Titel 6.3.2.
+§ 39
+Titel 6.3.3.
+§ 40
+Titel 6.3.4.
+§ 41
+Anhang 1
+
+14
 
 Beschluss
 30.11.2014
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
+09.02.2020
 
 Inkrafttreten
 01.03.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 
 GS Fundstelle
 GS 2014, 67
-
-11
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
 
 131.73
-Anhang
+Anhang1)
 Formel A
 Berechnung des Disparitätenausgleichs nach § 10 Absatz 5
 Berechnung SKI
 
- =
+௜௕ =
 
-
+௜௕
 ∗ 100
-
+௕
 
 Dabei gilt:
 
- =
+௜௕ =
 
-  =
+ ௕ =
 
-
+௜௕
 
-
-
+௜௕
 
-∑ 
+∑௡௜ୀଵ ௜௕
 
-∑
-
-
-
+∑௡௜ୀଵ ௜௕
 
 Es bedeuten:
 
-
+௜௕
 
 Steuerkraftindex der Gemeinde i, berechnet nach den Daten
 der Basisjahre b
 
-
+௜௕
 
-Steuerkraft der Gemeinde i, berechnet nach den Daten der
-Basisjahre b
+Steuerkraft der Gemeinde i, berechnet nach den Daten der Basisjahre b
 
- 
+ ௕
 
 Steuerkraft des Kantons, berechnet nach den Daten der
 Basisjahre b
 
-
+௜௕
 
 Staatssteueraufkommen der Gemeinde i in den Basisjahren b,
 gemäss § 7
 
-
-
+௜௕
 
 Einwohnerzahl der Gemeinde i in den Basisjahren b
+
+1)
+
+Anhang Fassung vom 9. Februar 2020.
 
 1
 
@@ -585,45 +826,50 @@ Es bedeuten:
 
 AiFi
 
+Abgabe in Franken für die Gemeinde i
+
 WpI
+
+Wert pro Indexpunkt Steuerkraft und Einwohner in Franken
+
 EZi
+
+Einwohnerzahl der Gemeinde i
 
 DAQ
 
-2
-
-Abgabe in Franken für die Gemeinde i
-Wert pro Indexpunkt Steuerkraft und Einwohner in Franken
-Einwohnerzahl der Gemeinde i
 Abschöpfungsquote im Disparitätenausgleich (vom Kantonsrat
 festgelegter Prozentsatz)
+
+2
 
 131.73
 Formel B
 Berechnung der Mindestausstattung nach § 11 Absatz 5
 
-  =  − ,!"# $ ∗ %& ∗
-'())  − ,!"# $ > 0
+ ௜ =   − ௜,஽௜௦௣ ∗
+   − ௜,஽௜௦௣ > 0
 
-
+ ∗ ௜
 
-+,)+- 0
+ 0
 Es bedeuten:
 
- 
+ ௜
 
 Mindestausstattung an Einwohnergemeinde i in Franken
 
-
+ 
 
 Mindestausstattungsgrenze (vom Kantonsrat festgelegter garantierter Steuerkraftindex)
 
-,!"#
+௜,஽௜௦௣
 
 Steuerkraftindex der Einwohnergemeinde i nach Disparitätenausgleich (horizontalem Ausgleich)
 
-%&
-
+௜
+
+
 
 Wert pro Indexpunkt Steuerkraft und Einwohner in Franken
 Einwohner der Einwohnergemeinde i
@@ -648,137 +894,113 @@ Strassenlänge pro Einwohner
 Beitragsregel
 Eine Gemeinde i bekommt einen Beitrag, wenn:
 
-. /
+௜ /௜ > (/) ∗ (1 +  )
 
 4
-
- > (012)(./
-
-) ∗ (1 + 6)
 
 131.73
 Berechnung des Beitrags
 
-'())
+ ௜ = 0
 
-7(1-829 . =
+௜
+
+<    ∗ (1 +  )
+௜
+
 
-.
+
 
-
+ ௜ =
 
-7(1-829 . = 0
-< (012) ;
+௜
+
+− 
+∗ !1 +  "# ∗ ௜
+ ௜
+
 
-.
+∑ௌ௅௡
+௜ୀଵ $
+
 
-< ∗ (1 + 6)
+௜
+
+− 
+∗ !1 +  "# ∗ ௜ %
+ ௜
+
 
-.
-.
-=  − (012) > ? ∗ (1 + 6)@ ∗
-
+∗ &'
 
-.
-.
-∑CD
-− (012) > ? ∗ (1 + 6)@ ∗
- A=
-'())
-
-.
-
-
-
-
-
-> G(012) ;
-
-.
-
-
-B
-
-∗ E1F
-
-< ∗ (1 + 6)H
+௜
+
+> (   ∗ !1 +  ")
+ ௜
+
 
 Fläche pro Einwohner
 Beitragsregel
 Eine Gemeinde i bekommt einen Beitrag, wenn:
 
-F. /
-
- > (012)(F./
-
-) ∗ (1 + 6)
-
+'௜ /௜ > ('/) ∗ (1 +  )
 Berechnung des Beitrags
 
-'())
+ '௜ = 0
 
-F.
+
 
-
-
-7(1-829 F. = 0
-< (012) ;
-
-F.
-
-< ∗ (1 + 6)
+'௜
+'
+<    ∗ (1 +  )
+௜
+
 
 5
 
 131.73
-7(1-829 F. =
+ '௜ =
 
-F.
-F.
-=  − (012) > ? ∗ (1 + 6)@ ∗
-
+'௜
+'
+− 
+∗ !1 +  "# ∗ ௜
+ ௜
+
 
-F.
-∑ID
- A=
+'௜
+∑ி௅௡
+௜ୀଵ $ 
 
-'())
+
 
-F.
+'
+− 
+∗ !1 +  "# ∗ ௜ %
+
+௜
 
-
+∗ &'
 
-
-
-− (012) >
-
-> G(012) ;
-
-F.
-
-F.
-
-? ∗ (1 + 6)@ ∗
-
-
-B
-
-∗ E1F
-
-< ∗ (1 + 6)H
+'௜
+'
+> (   ∗ !1 +  ")
+ ௜
+
 
 Es bedeuten:
 
-.
+௜
 
-F.
-
+'௜
 
-.)
-F.)
+௜
 
-6
-E1F
+
+'
+
+ 
+&'
 
 6
 
@@ -808,108 +1030,127 @@ Ergänzungsleistungsquote
 Beitragsregel
 Eine Gemeinde i bekommt einen Beitrag, wenn:
 
-.J > (012)( .J) ∗ (1 + 6)
+*௜ > (*) ∗ (1 +  )
 Berechnung des Beitrags
 Zur Berechnung der Beitragshöhe wird zusätzlich ein Jugendkoeffizient
 herbeigezogen:
 
-K =
++௜ =
 
-L20
-
+,20௜
+௜
 
 7
 
 131.73
 Beitragswirkung des Jugendkoeffizienten (JK):
 
-%()) K > 1--(N'(8-(K) − -2)02802OO'(1PℎL)9(K)
-K9(' = K ∗ 4
+ +௜ > -!+" − ../ℎ,!+"
++௜ = +௜ ∗ 4
 
-%()) K < 1--(N'(8-(K) − -2)02802OO'(1PℎL)9(K)
-K9(' = K
+ +௜ < -!+" − ../ℎ,!+"
++௜ = +௜
 
 Berechnung:
 
-7(1-829 .J = 0
+ *௜ = 0
 
-'()) .J < (012)( .J) ∗ (1 + 6)
-7(1-829 .J =
+ *௜ < (*) ∗ (1 +  )
 
- .J − (012)( .J) ∗ (1 + 6)$ ∗
+ 
 
-∑SDT
- >
+௜ =
 
-.J − (012)( .J) ∗ (1 + 6)$ ∗
+
 
- ∗ K9('
+௜ −
 
-'()) .J > (012)( .J) ∗ (1 + 6)
+∑ா௅ொ௡
+௜ୀଵ  
+
+ 
+௜−
+
+ ∗ 1 +   ∗ ௜ ∗ ௜
+
+ 
+
+ ∗ 1 +   ∗ ௜ ∗ ௜ 
+
+ *௜ > (*) ∗ (1 +  )
 
 Ausländerquote
 Beitragsregel
 Eine Gemeinde i bekommt einen Beitrag, wenn:
 
-.J > (012)(.J) ∗ (1 + 6)
+*௜ > ( *) ∗ (1 +  )
 
 8
 
- ∗ K9(' ?
-
-∗ E1F
+∗ 
 
 131.73
 Berechnung des Beitrags
 Zur Berechnung der Beitragshöhe wird zusätzlich ein Jugendkoeffizient
 herbeigezogen.
 
-K =
++௜ =
 
-L20
-
+,20௜
+௜
 
 Beitragswirkung des Jugendkoeffizienten (JK):
 
-%()) K > U1--(N'(8-(K) − -2)02802OO'(1PℎL)9(K)V
-K9(' = K ∗ 4
+ +௜ > 0-!+" − ../ℎ,!+"1
++௜ = +௜ ∗ 4
 
-%()) K < U1--(N'(8-(K) − -2)02802OO'(1PℎL)9(K)V
-K9(' = K
+ +௜ < 0-!+" − ../ℎ,!+"1
++௜ = +௜
 
 9
 
 131.73
 Berechnung:
 
-7(1-829 .J = 0
+ *௜ = 0
 
-'()) .J < (012)(.J) ∗ (1 + 6)
-7(1-829 .J =
+ *௜ < ( *) ∗ (1 +  )
 
-.J − (012)(.J) ∗ (1 + 6)$ ∗
+ 
 
-(1 + 6)$ ∗
-∑WDT
- >.J − (012)(.J) ∗
+௜ =
 
- ∗ K9('
+
 
-'()) .J > (012)(.J) ∗ (1 + 6)
+௜ −
 
- ∗ K9(' ?
+∑஺௅ொ௡
+௜ୀଵ  
 
+ 
+௜−
+
+ ∗ 1 +   ∗ ௜ ∗ ௜
+
+ 
+
+ ∗ 1 +   ∗ ௜ ∗ ௜ 
+
+ *௜ > ( *) ∗ (1 +  )
 Es bedeuten:
 
-.J
+*௜
 
-.J
-L20
-
+*௜
+
+,20௜
 
 EL-Quote der Gemeinde i
 Ausländerquote der Gemeinde i
 Anzahl der unter 20-jährigen einer Gemeinde
+
+௜
+
 Gesamtbevölkerung einer Gemeinde
 
 mAM
@@ -917,19 +1158,19 @@ mAM
 minimale Abweichung vom Medianwert (vom Kantonsrat
 festgelegt)
 
-.J)
+*
 
 Gemeinden, die auf Grund der Ergänzungsleistungsquote
 beitragsberechtigt sind
 
-.J)
+*
 
 Gemeinden, die auf Grund der Ausländerquote beitragsberechtigt sind
 
-K
++௜
 
-K9('
-E1F
++௜
+&'
 
 10
 
@@ -937,7 +1178,7 @@ Jugendkoeffizient der Gemeinde i
 Gewichteter Jugendkoeffizient der Gemeinde i
 Dotierung Indikator in Franken
 
-∗ E1F
+∗ 
 
 131.73
 Formel E
@@ -945,41 +1186,194 @@ Berechnung des Härtefallausgleichs nach § 34 Absatz 5
 Im neuen System besser gestellte Gemeinden wird die Besserstellung bis zu
 einem vom Kantonsrat bestimmten Prozentsatz an Staatssteueraufkommen unmittelbar gewährt. Die Besserstellung über einem gewissen Prozentsatz wird über 4 Jahre wie folgt gewährt:
 
-%()) (Z − Z̅ ) > 0
+ !2௜ − 2̅ " > 0
 
-02)) 1) K2ℎ8 -: (Z − Z̅ ) ∗
+  +ℎ : !2௜ − 2̅ " ∗
 
-∗  + Z̅ ∗ 
+
+∗ ௜ + 2̅ ∗ ௜
 4
 
 Im neuen System schlechter gestellte Gemeinden müssen die Schlechterstellung bis zu einem vom Kantonsrat bestimmten Prozentsatz an Staatssteueraufkommen unmittelbar tragen. Die Schlechterstellung über einem
 gewissen Prozentsatz wird über 4 Jahre wie folgt verteilt:
 
-%()) (] − ]^ ) > 0,
+ !4௜ − 45 " > 0,
 
-02)) 1) K2ℎ8 -: (] − ]^ ) ∗
+  +ℎ : !4௜ − 45 " ∗
 
-∗  + ]^ ∗ 
+
+∗ ௜ + 45 ∗ ௜
 4
 
 Es bedeuten:
 
-Z
-Z̅
-
-]
-]^
--
-
-
+
 
 Prozentsatz der Besserstellung in % Staatssteueraufkommen
 der Gemeinde i
+
+̅
+
 Grenze der unmittelbar gewährten Besserstellung in % Staatssteueraufkommen (vom Kantonsrat festgelegt)
+
+
+
 Prozentsatz der Schlechterstellung in % Staatssteueraufkommen der Gemeinde i
+
+
+
 Grenze der unmittelbar zu tragenden Schlechterstellung in %
 Staatssteueraufkommen (vom Kantonsrat festgelegt)
+
+
+
 Jahr t nach Einführung des FILAG EG
+
+
+
 Staatssteueraufkommen der Gemeinde i
 
 11
+
+131.73
+Formel F1)
+Berechnung des arbeitsmarktlichen Lastenausgleichs nach § 38 Absatz 5
+Es gelten folgende Indikatoren:
+- Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors (VE) pro Einwohner pro Gemeinde
+(EZ)
+- Steuerpflichtige Aktiengesellschaften, Gesellschaften mit beschränkter
+Haftung und Genossenschaften mit Sitz in der betreffenden Gemeinde
+(JP) pro Einwohner pro Gemeinde (EZ)
+Bestimmung des Medians pro Indikator.
+Multiplikation des Medians mit einem bestimmten Faktor ergibt einen
+Wert, ab welchem eine Anspruchsberechtigung besteht. Der Kantonsrat
+bestimmt den Faktor und legt damit die minimale Abweichung vom Medianwert (mAM) fest. Überschreitet der Indikatorwert eine bestimmte maximale Abweichung vom Medianwert (maxAM) gegen oben, wird die vom
+Kantonsrat bestimmte maximale Abweichung gewährleistet.
+Beide Indikatoren sind mit einem Beitrag dotiert.
+
+Vollzeitäquivalente an Arbeitsplätzen aus bestimmten
+Wirtschaftszweigen des zweiten und dritten Sektors pro
+Einwohner
+Beitragsregel
+Eine Gemeinde i bekommt einen Beitrag, wenn:
+
+6௜ /௜ > (6/) ∗ (1 +  )
+
+1)
+
+12
+
+Formel F angefügt am 9. Februar 2020.
+
+131.73
+Berechnung des Beitrags
+
+ 6௜ = 0
+
+
+
+ 6௜ =
+
+6௜
+6
+<    ∗ (1 +  )
+௜
+
+
+6௜
+6
+− 
+∗ !1 +  "# ∗ ௜
+ ௜
+
+
+∑௏ா௡
+௜ୀଵ $
+
+
+6௜
+6
+− 
+∗ !1 +  "# ∗ ௜ %
+ ௜
+
+
+∗ &'
+
+6௜
+6
+> (
+ ∗ !1 +  ")
+ ௜
+
+
+Steuerpflichtige Aktiengesellschaften, Gesellschaften mit
+beschränkter Haftung und Genossenschaften mit Sitz in der
+betreffenden Gemeinde pro Einwohner
+Beitragsregel
+Eine Gemeinde i bekommt einen Beitrag, wenn:
+
++7௜ /௜ > (+7/) ∗ (1 +  )
+Berechnung des Beitrags
+
+ +7௜ = 0
+
+
+
++7௜
++7
+<    ∗ (1 +  )
+௜
+
+
+13
+
+131.73
+ +7௜ =
+
++7௜
++7
+− 
+∗ !1 +  "# ∗ ௜
+௜
+
+
++7௜
++7
+∑௃௉௡
+௜ୀଵ $ ௜ −  
+
+
+∗ !1 +  "# ∗ ௜ %
+
+∗ &'
+
++7௜
++7
+> (   ∗ !1 +  ")
+௜
+
+
+Es bedeuten:
+
+6௜
++7௜
+௜
+
+6
++7
+
+ 
+&'
+
+14
+
+Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors pro Einwohner
+in Gemeinde i
+Steuerpflichtige Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit Sitz in der betreffenden Gemeinde in Gemeinde i
+Einwohner der Gemeinde i
+Gemeinden, die auf Grund der Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und
+dritten Sektors beitragsberechtigt sind
+Gemeinden, die auf Grund der steuerpflichtigen Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit Sitz in der betreffenden Gemeinde beitragsberechtigt sind
+minimale Abweichung vom Medianwert (vom Kantonsrat festgelegt)
+Dotierung Indikator in Franken
