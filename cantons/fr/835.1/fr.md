@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.1"
 title: "Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen"
 lang: "fr"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.1/versions/5678/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.1/versions/6109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5655"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les structures d'accueil extrafamilial de jour
 
 (LStE)
 
-du 09.06.2011 (version entrée en vigueur le 01.07.2018)
+du 09.06.2011 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -93,7 +93,7 @@ Décrète:
 
 <sup>2</sup> Les barèmes des tarifs facturés aux parents sont établis par les structures d'accueil, en accord avec les communes qui sont appelées à subventionner.
 
-###### Art. 9 Soutien financier – de l'Etat
+###### Art. 9 Soutien financier de l'Etat
 
 <sup>1</sup> L'Etat soutient financièrement les structures d'accueil préscolaire dûment autorisées qui permettent la conciliation de la vie professionnelle et de la vie familiale.
 
@@ -105,7 +105,7 @@ Décrète:
 
 <sup>5</sup> Avec son soutien, l'Etat prend en charge 10 % du coût moyen des structures subventionnées.
 
-###### Art. 10 Soutien financier – des employeurs et des personnes exerçant une activité lucrative indépendante
+###### Art. 10 Soutien financier des employeurs et des personnes exerçant une activité lucrative indépendante
 
 <sup>1</sup> Les structures soutenues par l'Etat bénéficient également d'une contribution des employeurs et des personnes exerçant une activité lucrative indépendante.
 
@@ -115,7 +115,19 @@ Décrète:
 
 <sup>4</sup> Le Conseil d'Etat désigne une commission consultative réunissant des personnes représentant les employeurs et l'Etat comme plate-forme d'information.
 
-###### Art. 11 Soutien financier – des communes
+<sup>5</sup> Sont applicables par analogie les dispositions de la législation sur l'AVS concernant la responsabilité de l'employeur (art. 52 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants – LAVS), la compensation (art. 20 LAVS), le taux des intérêts moratoires et des intérêts rémunératoires, la réduction et la remise des cotisations (art. 11 LAVS) et la perception des cotisations (art. 14 à 16 LAVS).
+
+###### Art. 10a Soutien financier du fonds «réforme fiscale»
+
+<sup>1</sup> Il est institué un fonds visant à favoriser la conciliation entre la vie familiale et la vie professionnelle. Dans les limites des montants disponibles, ce fonds peut en particulier financer des mesures permettant:
+
+- a) d'inciter la création de nouvelles places d'accueil extrafamilial;
+- b) de baisser les tarifs des places d'accueil extrafamilial;
+- c) de développer des modèles de prise en charge innovants.
+
+<sup>2</sup> Le financement du fonds est réglé dans la loi sur la mise en œuvre de la réforme fiscale.
+
+###### Art. 11 Soutien financier des communes
 
 <sup>1</sup> Pour les structures d'accueil préscolaire, les communes apportent un soutien financier permettant l'introduction de barèmes de tarifs dégressifs. Ce soutien couvre les coûts qui ne sont pas pris en charge par les parents, l'Etat, les employeurs et les personnes exerçant une activité lucrative indépendante.
 
@@ -220,6 +232,8 @@ Décrète:
 | 12.06.2012 | Art. 11 | modifié | 01.01.2013 | 2012_050 |
 | 12.06.2012 | Art. 12 | modifié | 01.01.2013 | 2012_050 |
 | 17.11.2017 | Art. 7a | introduit | 01.07.2018 | 2017_102 |
+| 13.12.2018 | Art. 10 al. 5 | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 10a | introduit | 01.01.2020 | 2018_124 |
 
 # Tableau des modifications – Par article
 
@@ -230,6 +244,8 @@ Décrète:
 | Art. 9 | introduit | 09.06.2011 | 01.01.2012 | 2011_054 |
 | Art. 10 | introduit | 09.06.2011 | 01.01.2012 | 2011_054 |
 | Art. 10 | modifié | 12.06.2012 | 01.01.2013 | 2012_050 |
+| Art. 10 al. 5 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 10a | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 11 | modifié | 12.06.2012 | 01.01.2013 | 2012_050 |
 | Art. 12 | introduit | 09.06.2011 | 01.01.2012 | 2011_054 |
 | Art. 12 | modifié | 12.06.2012 | 01.01.2013 | 2012_050 |

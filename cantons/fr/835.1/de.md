@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.1"
 title: "Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen"
 lang: "de"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.1/versions/5678/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.1/versions/6109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5655"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen
 
 (FBG)
 
-vom 09.06.2011 (Fassung in Kraft getreten am 01.07.2018)
+vom 09.06.2011 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>2</sup> Im Einvernehmen mit den Gemeinden, die Beiträge leisten müssen, erstellen die Betreuungseinrichtungen die Skalen für die Elterntarife.
 
-###### Art. 9 Finanzieller Beitrag – des Staates
+###### Art. 9 Finanzieller Beitrag des Staates
 
 <sup>1</sup> Rechtmässig anerkannte vorschulische Einrichtungen, dank denen Familien- und Berufsleben besser miteinander vereinbart werden können, werden vom Staat finanziell unterstützt.
 
@@ -105,7 +105,7 @@ beschliesst:
 
 <sup>5</sup> Mit seinem Beitrag übernimmt der Staat 10 % der durchschnittlichen Kosten der subventionierten Einrichtungen.
 
-###### Art. 10 Finanzieller Beitrag – der Arbeitgeber und der Selbstständigerwerbenden
+###### Art. 10 Finanzieller Beitrag der Arbeitgeber und der Selbstständigerwerbenden
 
 <sup>1</sup> Die vom Staat unterstützten Einrichtungen erhalten zusätzlich einen Beitrag der Arbeitgeber und der Selbstständigerwerbenden.
 
@@ -115,7 +115,19 @@ beschliesst:
 
 <sup>4</sup> Der Staat bezeichnet als Informationsplattform eine beratende Kommission, der Vertreterinnen und Vertreter der Arbeitgeber und des Staats angehören.
 
-###### Art. 11 Finanzieller Beitrag – der Gemeinden
+<sup>5</sup> Die Bestimmungen der AHV-Gesetzgebung über die Haftung des Arbeitgebers (Art. 52 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung – AHVG), die Verrechnung (Art. 20 AHVG), die Verzugszinsen und die Vergütungszinsen, die Herabsetzung und den Erlass von Beiträgen (Art. 11 AHVG) und den Bezug der Beiträge (Art. 14–16 AHVG) gelten sinngemäss.
+
+###### Art. 10a Finanzieller Beitrag des Steuerreform-Fonds
+
+<sup>1</sup> Es wird ein Fonds zur Förderung der Vereinbarkeit von Berufs- und Familienleben eingerichtet. Im Rahmen der verfügbaren Mittel können insbesondere Massnahmen finanziert werden, die:
+
+- a) einen Anreiz zur Schaffung von neuen familienergänzenden Betreuungsplätzen geben;
+- b) die Senkung der Tarife der familienergänzenden Betreuungsplätze ermöglichen;
+- c) die Entwicklung innovativer Betreuungsmodelle ermöglichen.
+
+<sup>2</sup> Die Finanzierung des Fonds wird im Gesetz über die Umsetzung der Steuerreform geregelt.
+
+###### Art. 11 Finanzieller Beitrag der Gemeinden
 
 <sup>1</sup> Für die vorschulischen Betreuungseinrichtungen leisten die Gemeinden einen finanziellen Beitrag, der die Einführung von degressiven Beitragsskalen ermöglicht. Dieser Beitrag deckt die Kosten, die weder von den Eltern noch vom Staat, den Arbeitgebern oder den Selbstständigerwerbenden gedeckt werden.
 
@@ -220,6 +232,8 @@ beschliesst:
 | 12.06.2012 | Art. 11 | geändert | 01.01.2013 | 2012_050 |
 | 12.06.2012 | Art. 12 | geändert | 01.01.2013 | 2012_050 |
 | 17.11.2017 | Art. 7a | eingefügt | 01.07.2018 | 2017_102 |
+| 13.12.2018 | Art. 10 Abs. 5 | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 10a | eingefügt | 01.01.2020 | 2018_124 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -230,6 +244,8 @@ beschliesst:
 | Art. 9 | eingefügt | 09.06.2011 | 01.01.2012 | 2011_054 |
 | Art. 10 | eingefügt | 09.06.2011 | 01.01.2012 | 2011_054 |
 | Art. 10 | geändert | 12.06.2012 | 01.01.2013 | 2012_050 |
+| Art. 10 Abs. 5 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 10a | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 11 | geändert | 12.06.2012 | 01.01.2013 | 2012_050 |
 | Art. 12 | eingefügt | 09.06.2011 | 01.01.2012 | 2011_054 |
 | Art. 12 | geändert | 12.06.2012 | 01.01.2013 | 2012_050 |
