@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/53943/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/53945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "pdf"
 ---
@@ -13,12 +13,11 @@ Nr. 405
 Verordnung
 zum Gesetz über die Volksschulbildung
 (Volksschulbildungsverordnung, VBV)
-vom 16. Dezember 2008 (Stand 1. August 2019)
+vom 16. Dezember 2008 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom
-22. März 19991,
-auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 37, 61a Absatz 4 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 19991,
+auf Antrag des Bildungs- und Kulturdepartementes, *
 beschliesst:
 
 1 Schulorganisatorische Bestimmungen
@@ -620,15 +619,16 @@ Nr. 405
 1
 
 Finanzierung
-Die Gemeinden finanzieren die schulinterne Weiterbildung ihrer Schulen.
+Der Kanton und die Gemeinden finanzieren die Weiterbildung je zur Hälfte. *
 
 2
 
-Der Kanton beteiligt sich an den Kosten der schulinternen Weiterbildung. Für die Berechnung und die Auszahlung der Kantonsbeiträge ist die Dienststelle Volksschulbildung
-zuständig.
+…*
+
 3
 
-Der Kanton übernimmt vorbehältlich von Absatz 4 die Kosten von Weiterbildungsangeboten an der Pädagogischen Hochschule Luzern.
+…*
+
 4
 
 Die Pädagogische Hochschule Luzern erhebt bei den Kursteilnehmerinnen und Kursteilnehmern einen Kursgeldbeitrag. Sie legt dessen Höhe je nach Art, Dauer und Umfang des Kurses im Rahmen von 7 bis 20 Franken pro Kursstunde und Teilnehmer oder
@@ -638,7 +638,8 @@ Teilnehmerin fest.
 
 Stellvertretungskosten, Besoldung und Rückerstattung
 Die Dienststelle Volksschulbildung bezeichnet die Weiterbildungsangebote, bei deren
-Besuch die Stellvertretungskosten durch den Kanton übernommen werden.
+Besuch die Stellvertretungskosten je zur Hälfte durch den Kanton und die Gemeinden
+übernommen werden. *
 1
 
 2
@@ -672,14 +673,15 @@ Interne Evaluation
 Die zuständige Schulleitung führt die interne Evaluation im Rahmen der von der Bildungskommission genehmigten mehrjährigen Planung durch. *
 1
 
-12
-
-Nr. 405
-
 2
 
 Sie berücksichtigt dabei die verschiedenen Bereiche der Schule und bezieht sowohl die
 an der Schule beteiligten als auch aussenstehende Personen mit ein.
+
+12
+
+Nr. 405
+
 3
 
 Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Bildungskommission festgehalten. *
@@ -723,16 +725,14 @@ nichtschulische Zwecke vorzunehmen, sofern die Gemeinde keine direkte Umlage
 auf andere Aufgabenbereiche ausweist.
 e.
 Von den Kosten der allgemeinen Verwaltung, die Leistungen für die Schule erbringt, dürfen fünf Prozent eingerechnet werden, sofern die Gemeinde keine entsprechende Zeit- und Leistungserfassung führt.
+2
+Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des
+Vorjahres massgebend.
 a.
 
 Nr. 405
 
 13
-
-2
-
-Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des
-Vorjahres massgebend.
 
 § 27
 
@@ -753,11 +753,9 @@ Die Beiträge werden monatlich ausgezahlt.
 § 28
 
 Beiträge an schul- und familienergänzende Tagesstrukturen
-Der Kanton leistet Beiträge an schul- und familienergänzende Tagesstrukturen in Form
-von Beiträgen an die zur Verfügung stehenden und durchschnittlich belegten Plätze
-(Stichtag 1. September), sofern die Vorgaben des Gesetzes über die Volksschulbildung
-und dieser Verordnung sowie die gemeinsam von der Dienststelle Volksschulbildung
-und dem Verband Luzerner Gemeinden erlassenen Richtlinien eingehalten werden.
+Der Kanton leistet gestützt auf die Anzahl belegter Plätze (Stichtage 1. September und
+1. März) Beiträge an schul- und familienergänzende Tagesstrukturen, sofern die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung und die von der
+Dienststelle Volksschulbildung erlassenen Richtlinien eingehalten werden. *
 1
 
 2
@@ -776,7 +774,11 @@ Betreuungselement III:
 d.
 Betreuungselement IV:
 6 Anteile
+2bis
+Für Lernende, die auf das zweite Semester des Schuljahres in die schul- und familienergänzenden Tagesstrukturen eintreten, wird der Wohnortsgemeinde die Hälfte des
+jährlichen Kantonsbeitrages ausgerichtet. *
 3
+
 Sofern Gemeinden schul- und familienergänzende Tagesstrukturen zusammen mit
 anderen Gemeinden anbieten, haben die Wohnortsgemeinden die Schulgeldkosten zu
 übernehmen.
@@ -792,28 +794,72 @@ ein Angebot der frühen Sprachförderung besuchen.
 
 2
 
-Die Beiträge werden in Form von Pauschalen pro Halbtag geleistet, an welchem ein
-Kind ein Angebot der frühen Sprachförderung gemäss Absatz 1 besucht.
+Die Beiträge werden in Form von Pauschalen pro Halbtag geleistet, an dem ein Kind
+ein Angebot der frühen Sprachförderung gemäss Absatz 1 besucht. Stichtag ist der
+1. September. *
 3
 
 Die Pauschalen orientieren sich an den Durchschnittskosten entsprechender Angebote
 und sollen durchschnittlich einen Viertel der Kosten decken.
 
-§ 29 *
-
-…
-
 14
 
 Nr. 405
 
+§ 28b *
+
+Beiträge an Schulen mit einem hohen Anteil fremdsprachiger Lernender
+Der Kanton leistet Schulen mit einem Anteil von mehr als 35 Prozent fremdsprachigen
+Lernenden pro Schuljahr (Stichtag 1. September) folgende Zusatzbeiträge:
+a.
+Schulen mit weniger als 100 Lernenden: 40 000 Franken,
+b.
+Schulen mit 100 bis 250 Lernenden: 70 000 Franken,
+c.
+Schulen mit mehr als 250 Lernenden: 100 000 Franken.
+1
+
+§ 29 *
+
+…
+
+§ 29a *
+
+Gemeindebeiträge
+Die Gemeinden entrichten an die dem Kanton entstehenden Kosten gemäss § 61a Absatz 2 des Gesetzes über die Volksschulbildung Beiträge im Umfang von 50 Prozent.
+1
+
+2
+
+Die Dienststelle Volksschulbildung berechnet jährlich die voraussichtlichen Kosten gemäss Voranschlag des Kantons. Sie stellt jeder Gemeinde ihren Beitrag nach Massgabe
+ihrer Einwohnerzahl in Rechnung. Berechnungsgrundlage ist die mittlere Wohnbevölkerung nach der kantonalen Bevölkerungsstatistik.
+3
+
+Die Dienststelle Volksschulbildung erstellt jährlich die definitive Kostenabrechnung.
+Ein allfälliger Überschuss oder ein Fehlbetrag wird bei der nächsten Rechnungstellung
+berücksichtigt.
+
+§ 29b *
+
+Ausgleichzahlungen der Gemeinden
+Die Gemeinden leisten dem Kanton pro Klasse, welche die Vorgaben der Klassengrössen gemäss § 7 unterschreitet, folgende Ausgleichszahlung:
+a.
+Kindergarten und Basisstufe: 3750 Franken pro Semester,
+b.
+Primarschule: 10 000 Franken pro Schuljahr,
+c.
+Sekundarschule: 12 500 Franken pro Schuljahr.
+2
+Für die Berechnung der Zahlung ist die Anzahl Lernender am 1. September des Schuljahres massgebend. Werden die Mindestvorgaben im Kindergarten und in der Basisstufe
+im zweiten Semester erfüllt, ist für dieses Semester keine Zahlung zu leisten.
+1
+
 § 30
 1
+2
 
 Beiträge an private Anbieterinnen
 Der Kanton kann Privatschulen auf Gesuch hin Beiträge ausrichten.
-
-2
 
 Die jährlichen Kantonsbeiträge an Privatschulen betragen pro Lernende und Lernenden *
 a.
@@ -828,7 +874,12 @@ a.
 einem öffentlichen Bedürfnis entspricht und die Volksschule entlastet,
 b.
 die in der Betriebsbewilligung aufgeführten Auflagen erfüllt,
+
+Nr. 405
 c.
+
+15
+
 während mindestens vier Jahren nach Erteilung der Betriebsbewilligung erfolgreich tätig war.
 
 § 31 *
@@ -859,12 +910,6 @@ Die Vorgaben gemäss den §§ 3c, 3d und 3e gelten ab Sekundarschuljahrgang
 Der halbjährliche Eintritt nach § 3a Absatz 3 ist möglich, sobald die Gemeinde den
 zweijährigen Kindergarten eingeführt hat. *
 
-4
-
-SRL Nr. 40
-
-Nr. 405
-
 § 34
 
 Aufhebung eines Erlasses
@@ -874,14 +919,14 @@ Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordn
 § 35
 1
 
+4
 5
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
 
+SRL Nr. 40
 G 1999 369 (SRL Nr. 405)
-
-15
 
 16
 
@@ -890,6 +935,7 @@ Nr. 405
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
 § 1 Abs. 2
 § 1 Abs. 2
 §2
@@ -937,21 +983,21 @@ Erlass
 § 21 Abs. 1
 § 22a
 § 22b
+§ 22b Abs. 1
+§ 22b Abs. 2
+§ 22b Abs. 3
 § 22c
+§ 22c Abs. 1
 § 23
 § 23a
 § 23a Abs. 1
 § 24 Abs. 1
 § 24 Abs. 3
 § 25 Abs. 1
-§ 25 Abs. 1
-§ 25 Abs. 3
-§ 25 Abs. 3
-§ 25 Abs. 4
-§ 25 Abs. 4
 
 Beschlussdatum
 16.12.2008
+17.09.2019
 29.09.2009
 24.05.2016
 29.09.2009
@@ -999,21 +1045,21 @@ Beschlussdatum
 24.05.2016
 14.02.2017
 14.02.2017
+17.09.2019
+17.09.2019
+17.09.2019
 14.02.2017
+17.09.2019
 24.05.2016
 29.09.2009
 11.06.2019
 24.05.2016
 24.05.2016
 05.03.2013
-11.06.2019
-05.03.2013
-24.05.2016
-24.05.2016
-11.06.2019
 
 Inkrafttreten
 01.01.2009
+01.01.2020
 01.01.2010
 01.08.2016
 01.01.2010
@@ -1061,21 +1107,21 @@ Inkrafttreten
 01.08.2016
 01.08.2017
 01.08.2017
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2017
+01.01.2020
 01.08.2016
 01.01.2010
 01.08.2019
 01.08.2016
 01.08.2016
 01.04.2013
-01.08.2019
-01.04.2013
-01.08.2016
-01.08.2016
-01.08.2019
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1123,14 +1169,13 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
+geändert
+aufgehoben
 aufgehoben
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -1138,6 +1183,7 @@ geändert
 
 Fundstelle G
 G 2008 478
+G 2019-041
 G 2009 283
 G 2016 83
 G 2009 283
@@ -1185,28 +1231,38 @@ G 2011 162
 G 2016 83
 G 2017-037
 G 2017-037
+G 2019-041
+G 2019-041
+G 2019-041
 G 2017-037
+G 2019-041
 G 2016 83
 G 2009 283
 G 2019-021
 G 2016 83
 G 2016 83
 G 2013 59
-G 2019-021
-G 2013 59
-G 2016 83
-G 2016 83
-G 2019-021
 
 Nr. 405
 Element
+§ 25 Abs. 1
+§ 25 Abs. 3
+§ 25 Abs. 3
+§ 25 Abs. 4
+§ 25 Abs. 4
 § 26
 § 26 Abs. 1
 § 26 Abs. 1bis
 § 27 Abs. 2
+§ 28 Abs. 1
+§ 28 Abs. 2bis
 § 28a
+§ 28a Abs. 2
+§ 28b
 § 29
 § 29
+§ 29a
+§ 29b
 § 30 Abs. 2
 § 31
 § 33
@@ -1215,13 +1271,24 @@ Element
 
 17
 Beschlussdatum
+11.06.2019
+05.03.2013
+24.05.2016
+24.05.2016
+11.06.2019
 05.03.2013
 12.12.2017
 12.12.2017
 24.05.2011
+17.09.2019
+17.09.2019
 24.05.2016
+17.09.2019
+17.09.2019
 12.04.2011
 24.05.2016
+17.09.2019
+17.09.2019
 05.03.2013
 06.01.2015
 24.05.2011
@@ -1229,13 +1296,24 @@ Beschlussdatum
 24.05.2011
 
 Inkrafttreten
+01.08.2019
+01.04.2013
+01.08.2016
+01.08.2016
+01.08.2019
 01.04.2013
 01.01.2018
 01.01.2018
 01.08.2011
+01.01.2020
+01.01.2020
 01.08.2016
+01.01.2020
+01.01.2020
 01.08.2011
 01.08.2016
+01.01.2020
+01.01.2020
 01.04.2013
 01.01.2015
 01.08.2011
@@ -1245,11 +1323,22 @@ Inkrafttreten
 Änderung
 geändert
 geändert
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 aufgehoben
+eingefügt
+eingefügt
 geändert
 geändert
 Titel geändert
@@ -1257,13 +1346,24 @@ eingefügt
 eingefügt
 
 Fundstelle G
+G 2019-021
+G 2013 59
+G 2016 83
+G 2016 83
+G 2019-021
 G 2013 59
 G 2017-112
 G 2017-112
 G 2011 162
+G 2019-041
+G 2019-041
 G 2016 83
+G 2019-041
+G 2019-041
 G 2011 135
 G 2016 83
+G 2019-041
+G 2019-041
 G 2013 59
 G 2015 20
 G 2011 162
@@ -1599,6 +1699,17 @@ Beschlussdatum
 11.06.2019
 11.06.2019
 11.06.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
+17.09.2019
 
 19
 Inkrafttreten
@@ -1614,6 +1725,17 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 7 Abs. 3, a.
@@ -1628,6 +1750,17 @@ Element
 § 23a Abs. 1
 § 25 Abs. 1
 § 25 Abs. 4
+Ingress
+§ 22b Abs. 1
+§ 22b Abs. 2
+§ 22b Abs. 3
+§ 22c Abs. 1
+§ 28 Abs. 1
+§ 28 Abs. 2bis
+§ 28a Abs. 2
+§ 28b
+§ 29a
+§ 29b
 
 Änderung
 eingefügt
@@ -1642,6 +1775,17 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2018-029
@@ -1656,3 +1800,14 @@ G 2019-021
 G 2019-021
 G 2019-021
 G 2019-021
+G 2019-041
+G 2019-041
+G 2019-041
+G 2019-041
+G 2019-041
+G 2019-041
+G 2019-041
+G 2019-041
+G 2019-041
+G 2019-041
+G 2019-041
