@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.12"
 title: "Verordnung über das Anstellungsverhältnis der Lehrpersonen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/69812/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/69814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13704"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das Anstellungsverhältnis der Lehrpersonen
 (Lehrpersonenverordnung)
-vom 25. April 2008 (Stand 1. August 2019)
+vom 25. April 2008 (Stand 1. Januar 2020)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 36 und 120 des Bildungsgesetzes vom 16. März
 20061),
@@ -692,32 +692,29 @@ thematisch verpflichtenden Weiterbildungen.
 
 Die thematisch frei wählbaren Weiterbildungskurse, die Berufseinführungen und die Intensivweiterbildungen werden in der Regel von den anerkannten Aus- und Weiterbildungsinstitutionen, allenfalls auf Bestellung
 des zuständigen Amts, angeboten.
-
-13
-
-410.12
 Art. 37
 
 Kostentragung, Teilnehmendenbeiträge, Weiterbildungsvertrag
 
 1
 
-Grundsätzlich werden im Volksschulbereich die Kurskosten, die Spesen
-(nach der Regelung für die kantonale Verwaltung) und allfällige Stellvertretungskosten nach Abzug der Teilnehmendenbeiträge zwischen Kanton
-und Einwohnergemeinde hälftig aufgeteilt. Bei Intensivweiterbildungen
-wird der Gemeindeanteil jener Gemeinde verrechnet, in welcher die
-betreffende Lehrperson unterrichtet. Im Gymnasial- und Berufsbildungsbereich werden die Weiterbildungskosten nach Abzug der Teilnehmendenbeiträge vom Kanton getragen.
+Die Kurskosten werden, nach Abzug der Teilnehmendenbeiträge im
+Volksschulbereich von der Einwohnergemeinde, in welcher die betreffende Lehrperson unterrichtet, im Gymnasial- und Berufsbildungsbereich
+vom Kanton getragen. *
 2
 
-Schulinterne Weiterbildungen gehen in Abweichung von Absatz 1 zu
-Lasten der Einwohnergemeinde, kantonale Bildungstage zu Lasten des
-Kantons.
+…*
+
+13
+
+410.12
 3
 
 Für die thematisch frei wählbaren Weiterbildungskurse werden Teilnehmendenbeiträge erhoben, die vom Bildungs- und Kulturdepartement festgelegt werden.
 4
 
-Zusatzausbildungen werden vom Kanton und von der Einwohnergemeinde mitfinanziert, sofern die Teilnehmenden für die entsprechende Kader- bzw. Spezialfunktion vorgängig bestimmt worden sind.
+…*
+
 5
 
 Bei Zusatzausbildungen und Intensivweiterbildungen ist ein Weiterbildungsvertrag abzuschliessen.
@@ -740,14 +737,6 @@ Stellenausschreibung
 Offene Stellen werden grundsätzlich durch das Personalamt (für die
 kantonalen Schulen) oder die Schulleitung (für die Schulen der
 Einwohnergemeinden) gemäss Art. 8 der Personalverordnung 6) ausgeschrieben.
-
-6)
-
-14
-
-GDB 141.11
-
-410.12
 Art. 40
 
 Anstellungsinstanz
@@ -768,6 +757,14 @@ Die Lehrpersonen der kantonalen Schulen werden in Zusammenarbeit
 mit dem Personalamt von der Rektorin oder vom Rektor, jene der Schulen
 der Einwohnergemeinden vom Einwohnergemeinderat angestellt, sofern
 diese Befugnis nach erfolgter Änderung von Art. 94 Ziff. 9 der Kantonsverfassung nicht einer andern Instanz übertragen ist.
+
+6)
+
+14
+
+GDB 141.11
+
+410.12
 8. Übergangs- und Schlussbestimmungen
 Art. 41
 
@@ -801,27 +798,38 @@ a.
 die Verordnung über den Kindergarten und die Volksschule (Schulverordnung) vom 30. Juni 19787);
 b.
 ...8)
+c.
+die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer
+an der Kantonsschule vom 14. Mai 19859);
+d.
+die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer
+an der kantonalen Berufsschule vom 10. Januar 198910);
+e.
+der Erziehungsratsbeschluss betreffend die Lehrerpflichtstunden
+und Lektionsdauer vom 30. November 198811).
+
 7)
 
 8)
 
+9)
+
+10)
+
+11)
+
 OGS 1978, 38, OGS 1986, 102, OGS 1993, 57, OGS 1995, 47, OGS 1997, 114,
 OGS 1999, 117, OGS 2004, 73, OGS 2006, 95, S. 87
 Die Änderungen sind im entsprechenden Erlass nachgeführt und können unter
+OGS 2008, 39 konsultiert werden
+OGS 1986, 67, OGS 1989, 24, OGS 1991, 1, OGS 1991, 60, OGS 1993, 15, OGS
+1993, 68, OGS 1999, 35, OGS 2003, 12, OGS 2003, 45
+OGS 1989, 106, OGS 1991, 32, OGS 1993, 69, OGS 1999, 36, OGS 2003, 13,
+OGS 2005, 81
+Nicht veröffentlicht
 15
 
 410.12
-c.
-d.
-e.
-
-die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer
-an der Kantonsschule vom 14. Mai 19859);
-die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer
-an der kantonalen Berufsschule vom 10. Januar 1989 10);
-der Erziehungsratsbeschluss betreffend die Lehrerpflichtstunden
-und Lektionsdauer vom 30. November 198811).
-
 Art. 44
 1
 
@@ -829,24 +837,6 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 12).
 
-9)
-
-10)
-
-11)
-12)
-
-16
-
-OGS 2008, 39 konsultiert werden
-OGS 1986, 67, OGS 1989, 24, OGS 1991, 1, OGS 1991, 60, OGS 1993, 15, OGS
-1993, 68, OGS 1999, 35, OGS 2003, 12, OGS 2003, 45
-OGS 1989, 106, OGS 1991, 32, OGS 1993, 69, OGS 1999, 36, OGS 2003, 13,
-OGS 2005, 81
-Nicht veröffentlicht
-Vom Regierungsrat auf 1. August 2008 in Kraft gesetzt
-
-410.12
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2008, 39
 Ursprüngliches Inkrafttreten: 1. August 2008
@@ -870,9 +860,15 @@ Lehrpersonen vom 21. September 2010, in Kraft seit 1. Januar 2011
 2013, 51),
 - Nachtrag vom 29. Juni 2018 (OGS 2014, 24), Botschaft und Vorlage des
 Regierungsrats vom 27. März 2018, Kantonsratsprotokoll vom 25. Mai
-und 29. Juni 2018 (23.18.04), in Kraft seit 1. August 2019 (OGS 2018, 29)
+und 29. Juni 2018 (23.18.04), in Kraft seit 1. August 2019 (OGS 2018,
+29),
+- Nachtrag zum Bildungsgesetz vom 29. Juni 2018 (OGS 2018, 26), Botschaft und Vorlage des Regierungsrats vom 27. März 2018, Kantonsratssitzungen vom 25. Mai und 29. Juni 2018 (22.18.04), in Kraft seit 1. Januar 2020 (OGS 2018, 28)
 
-17
+12)
+
+16
+
+Vom Regierungsrat auf 1. August 2008 in Kraft gesetzt
 
 410.12
 
@@ -904,18 +900,27 @@ OGS 2013, 51
 29.06.2018
 29.06.2018
 29.06.2018
+29.06.2018
+29.06.2018
+29.06.2018
 
 01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Titel 2.
 Art. 3a
 Art. 4 Abs. 3
 Art. 4 Abs. 8
 Art. 10 Abs. 2
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 37 Abs. 4
 
 Erstfassung
 Name und Inhalt geändert
@@ -924,14 +929,20 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
 
-18
+OGS 2018, 24
+OGS 2018, 24
+OGS 2018, 24
+OGS 2018, 24
+OGS 2018, 24
+OGS 2018, 26
+OGS 2018, 26
+OGS 2018, 26
 
-OGS 2018, 24
-OGS 2018, 24
-OGS 2018, 24
-OGS 2018, 24
-OGS 2018, 24
+17
 
 410.12
 
@@ -952,9 +963,15 @@ Art. 3a
 Art. 4 Abs. 3
 Art. 4 Abs. 8
 Art. 10 Abs. 2
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 37 Abs. 4
 Anhang 1
 
 25.04.2008
+29.06.2018
+29.06.2018
+29.06.2018
 29.06.2018
 29.06.2018
 29.06.2018
@@ -968,6 +985,9 @@ Anhang 1
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2014
 
 Erstfassung
@@ -976,6 +996,9 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
 Name und Inhalt geändert
 
 OGS 2008, 39
@@ -984,9 +1007,12 @@ OGS 2018, 24
 OGS 2018, 24
 OGS 2018, 24
 OGS 2018, 24
+OGS 2018, 26
+OGS 2018, 26
+OGS 2018, 26
 OGS 2013, 51
 
-19
+18
 
 410.21
 Anhang 1
