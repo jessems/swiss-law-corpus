@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "841.11_Anhang_1"
 title: "Vollzugsverordnung zum kantonalen Jagdgesetz (Anhang 1: Ordnungsbussen und Wertersatz)"
 lang: "de"
-version: "2008-06-15"
-source: "https://www.lexfind.ch/tolv/181348/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/181349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32143"
 format: "pdf"
 ---
@@ -19,16 +19,16 @@ Nr.
 
 Übertretung
 
-1
+12
+2
 
-Nichtmitführen eines oder mehrerer
-Ausweise (Art. 23 kJSG2)
+…
 Fehlender ordnungsgemässer Eintrag
 des Datums auf der Gästekarte
 (§ 17 Abs. 2)
 Fehlender Nachweis des Einschiessens
 der Jagdwaffe oder unvollständig ausgefüllter Schiessnachweis
-(Art. 9 Abs. 1 Ziff. 4 kJSG2)
+(Art. 9 Abs. 1 Ziff. 4 kJSG1)
 Fehlende Kennzeichnung einer Kastenfalle (§ 28 Abs. 3)
 Abtransport von erlegtem Schalenwild
 mit Helikopter ohne Bewilligung (§ 34)
@@ -36,8 +36,7 @@ Abschuss eines markierten Rothirsches
 (§ 6 Abs. 3)
 Abschuss eines markierten Rehes oder
 einer Gämse (§ 6 Abs. 3)
-Benützung eines Funkgerätes oder
-Mobiltelefons für die Jagdausübung
+Benützung eines Funkgerätes oder Mobiltelefons für die Jagdausübung
 (§ 30 Ziff. 3)
 Abschuss eines Hirsches oder Hirschspiessers der falschen Kategorie
 Abschuss einer Hirschkuh, eines
@@ -48,8 +47,6 @@ Rehs der falschen Kategorie
 Abschuss eines Gämskitzes oder Rehkitzes der falschen Kategorie
 Abschuss eines Dachses
 Abschuss eines Feld- oder Schneehasen
-
-2
 
 3
 
@@ -67,12 +64,11 @@ Abschuss eines Feld- oder Schneehasen
 13
 14
 
-Stand: 1. September 2013
+Stand: 15. Januar 2020
 
 Ordnungs- Wertersatz
 busse
 je kg
-Fr. 50.–
 Fr. 100.–
 
 Fr. 200.–
@@ -116,29 +112,30 @@ Fr. 2.–
 841.11 Anhang 1
 15
 
-16
-
-17
-
-18
-
-28
+Kantonale Jagdverordnung, kJSV
 
 Nichteinhalten der Sperrzeiten für Motorfahrzeuge durch die Fahrzeuglenkerin oder den Fahrzeuglenker
 (§ 35 Abs. 1)
-Sich Führenlassen während der Sperrzeiten mit einem Motorfahrzeug zur
+16 Sich Führenlassen während der Sperrzeiten mit einem Motorfahrzeug zur
 Jagdausübung (§ 35 Abs. 1)
-Wiederaufnahme der Jagd nach
-Gebrauch eines Motorfahrzeuges während der Sperrzeit (§ 35 Abs. 4)
-Verspätetes Vorweisen eines Schalenwildes auf einer Kontrollstelle
-(Art. 24 Abs. 3 kJSG2)
+17 Wiederaufnahme der Jagd nach Gebrauch eines Motorfahrzeuges während
+der Sperrzeit (§ 35 Abs. 4)
+18 Verspätetes Vorweisen eines Schalenwildes auf einer Kontrollstelle
+(Art. 24 Abs. 3 kJSG)
+________________________
+1
+2
 
-Kantonale Jagdverordnung, kJSV
+Fr. 100.–
+
+Fr. 100.–
 
 Fr. 100.–
 
 Fr. 100.–
 
-Fr. 100.–
+NG 814.11
+Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2019, A 2020, 12; in
+Kraft seit 1. Januar 2020
 
-Fr. 100.–
+28
