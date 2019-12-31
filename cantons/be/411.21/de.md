@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/118641/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/118642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der evangelisch-reformierten
 Kirchgemeinden des Kantons Bern
-vom 06.06.2012 (Stand 01.01.2019)
+vom 06.06.2012 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 108 der Kantonsverfassung1) und Artikel 8 des Gesetzes
+gestützt auf Artikel 108 der Kantonsverfassung 1) und Artikel 8 des Gesetzes
 vom 6. Mai 1945 über die bernischen Landeskirchen (Kirchengesetz, KG) 2) und
 in Berücksichtigung der Übereinkunft vom 23. Dezember 1958/24. September
 1979 zwischen den Ständen Bern und Solothurn betreffend die kirchlichen Verhältnisse in den evangelisch-reformierten Kirchgemeinden des Bucheggberges
@@ -390,7 +390,7 @@ Eriswil
 
 Huttwil
 
-Huttwil
+Huttwil *
 
 Herzogenbuchsee
 
@@ -406,7 +406,7 @@ Lotzwil, Obersteckholz, Rütschelen
 
 Madiswil
 
-Madiswil ohne die Ortsteile Leimiswil und Kleindietwil
+Madiswil ohne die Ortsteile Leimiswil und Kleindietwil *
 
 Melchnau
 
@@ -415,11 +415,12 @@ Reisiswil
 
 Niederbipp
 
-Niederbipp, Walliswil bei Niederbipp
+Niederbipp (ohne die Ortschaft Wolfisberg),
+Walliswil bei Niederbipp *
 
 Oberbipp
 
-Attiswil, Farnern, Oberbipp, Rumisberg, Wiedlisbach, Wolfisberg
+Attiswil, Farnern, Oberbipp, Rumisberg, Wiedlisbach, Ortschaft Wolfisberg der Einwohnergemeinde Niederbipp *
 
 Roggwil
 
@@ -428,7 +429,7 @@ Roggwil (BE)
 Rohrbach
 
 Auswil, Ortsteile Kleindietwil und Leimiswil der
-Einwohnergemeinde Madiswil, Rohrbach, Rohrbachgraben
+Einwohnergemeinde Madiswil, Rohrbach, Rohrbachgraben *
 
 Seeberg
 
@@ -446,11 +447,6 @@ Walterswil
 
 Walterswil (BE)
 
-Wangen an der Aare
-
-Walliswil bei Wangen, Wangen an der Aare,
-Wangenried
-
 7
 
 411.21
@@ -458,6 +454,11 @@ Wangenried
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
+
+Wangen an der Aare
+
+Walliswil bei Wangen, Wangen an der Aare,
+Wangenried
 
 Wynau
 
@@ -531,10 +532,6 @@ Lauperswil
 
 Lauperswil
 
-Lützelflüh
-
-Lützelflüh ohne das Gebiet Lauterbach
-
 411.21
 
 8
@@ -542,6 +539,10 @@ Lützelflüh ohne das Gebiet Lauterbach
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
+
+Lützelflüh
+
+Lützelflüh ohne das Gebiet Lauterbach
 
 Oberburg
 
@@ -813,8 +814,8 @@ Bernisch Messen
 Ortschaften Etzelkofen und Mülchi der
 Einwohnergemeinde Fraubrunnen, Ortschaft
 Ruppoldsried der Einwohnergemeinde
-Rapperswil BE, Ortschaft Scheunen der
-Einwohnergemeinde Jegenstorf (ohne Oberscheunen) (zur bernisch-solothurnischen Kirchgemeinde Messen gehören ferner die solothurnische Gemeinde Messen und der Ortsteil
+Rapperswil (BE) (zur bernisch-solothurnischen
+Kirchgemeinde Messen gehören ferner die solothurnische Gemeinde Messen und der Ortsteil
 Gächliwil der solothurnischen Gemeinde Lüterswil-Gächliwil) *
 
 Biglen
@@ -849,9 +850,11 @@ Guggisberg
 
 Jegenstorf-Urtenen
 
-Iffwil, Jegenstorf, Mattstetten, von der Ortschaft
-Scheunen der Einwohnergemeinde Jegenstorf
-nur der Weiler Oberscheunen, Urtenen-Schönbühl, Zuzwil BE *
+Iffwil, Jegenstorf, Mattstetten, Urtenen-Schönbühl, Zuzwil BE *
+
+Ittigen
+
+Ittigen
 
 17
 
@@ -860,10 +863,6 @@ nur der Weiler Oberscheunen, Urtenen-Schönbühl, Zuzwil BE *
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
-
-Ittigen
-
-Ittigen
 
 Kehrsatz
 
@@ -887,7 +886,7 @@ Häutligen, Konolfingen, Niederhünigen
 
 Laupen
 
-Kriechenwil, Laupen
+Kriechenwil, Laupen *
 
 Limpach
 
@@ -943,6 +942,10 @@ Riggisberg
 
 Riggisberg
 
+Rüeggisberg
+
+Rüeggisberg
+
 411.21
 
 18
@@ -950,10 +953,6 @@ Riggisberg
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
-
-Rüeggisberg
-
-Rüeggisberg
 
 Rüschegg
 
@@ -975,7 +974,7 @@ Stettlen
 Thurnen
 
 Burgistein (Verwaltungskreis Thun), Kaufdorf,
-Kirchenthurnen, Lohnstorf, Mühlethurnen, Rümligen
+Rümligen, Thurnen *
 
 Vechigen
 
@@ -1033,7 +1032,7 @@ Buchen
 Homberg, Horrenbach-Buchen (ohne den Bezirk Inner-Horrenbach, östlich des Hutgrabens,
 der zur Kirchgemeinde Schwarzenegg gehört)
 Dagegen gehört ferner zur Kirchgemeinde Buchen von der Einwohnergemeinde Sigriswil die
-Ortschaft Reust, Teuffenthal (BE)
+Ortschaft Reust, Teuffenthal (BE) *
 
 Buchholterberg
 
@@ -1060,7 +1059,7 @@ der Einwohnergemeinde Stocken-Höfen, Reutigen *
 Schwarzenegg
 
 Eriz, Oberlangenegg, Unterlangenegg, InnerHorrenbach östlich des Hutgrabens (zur
-Einwohnergemeinde Horrenbach-Buchen gehörend)
+Einwohnergemeinde Horrenbach-Buchen gehörend) *
 
 Sigriswil
 
@@ -1069,7 +1068,7 @@ Kirchgemeinde Buchen zugeteilt ist)
 
 Steffisburg
 
-Fahrni, Steffisburg
+Fahrni, Steffisburg (ohne die Ortschaft Schwendibach) *
 
 Thierachern
 
@@ -1077,8 +1076,7 @@ Thierachern, Uebeschi, Uetendorf
 
 1b
 
-Stadt Thun und Einwohnergemeinde Schwendibach; Gesamtkirchgemeinde
-Thun, umfassend die Kirchgemeinden:
+Stadt Thun und Ortschaft Schwendibach der Einwohnergemeinde Steffisburg; Gesamtkirchgemeinde Thun, umfassend die Kirchgemeinden: *
 a
 
 Kirchgemeinde Thun-Stadt: Diese umfasst den Stadtkern mit den Aussenquartieren Seefeld, Hohmad, Schönau, Westquartier, Hübeli, Lauenen,
@@ -1089,6 +1087,12 @@ an die Einwohnergemeinden Steffisburg und Hilterfingen.
 411.21
 b
 
+c
+
+d*
+
+e
+
 20
 
 Kirchgemeinde Thun-Strättligen: Diese umfasst das Gebiet der ehemaligen Einwohnergemeinde Strättligen südlich der Linie KanderkiesarealSchadaustrasse-Thalackerstrasse-Burgerweg-Tiefgraben-Leubank-Burger- und Thunerallmend, ferner die Quartiere Scherzligen, Dürrenast,
@@ -1097,17 +1101,11 @@ Kirchgemeinde Lerchenfeld: Diese umfasst das Quartier Lerchenfeld, abgetrennt du
 Aarelauf, an die Kirchgemeinden Thun-Stadt und Thun-Strättligen sowie
 an die Einwohnergemeinden Thierachern und Uetendorf.
 Kirchgemeinde Goldiwil-Schwendibach: Diese umfasst Goldiwil ob dem
-Wald (Grüsisbergwald) und das Gebiet der Einwohnergemeinde Schwendibach, angrenzend an die Kirchgemeinde Thun-Stadt sowie an die
-Einwohnergemeinden Steffisburg, Homberg und Heiligenschwendi.
+Wald (Grüsisbergwald) und das Gebiet der Ortschaft Schwendibach der
+Einwohnergemeinde Steffisburg, angrenzend an die Kirchgemeinde ThunStadt sowie an die Einwohnergemeinden Steffisburg, Homberg und Heiligenschwendi.
 Paroisse française de Thoune: Diese umfasst die Gebiete der Verwaltungskreise Frutigen-Niedersimmental, Interlaken-Oberhasli, Obersimmental-Saanen und Thun sowie vom Verwaltungskreis Emmental die
 Kirchgemeinden Affoltern i.E., Eggiwil, Langnau i.E., Lauperswil, Lützelflüh, Röthenbach im Emmental, Rüderswil, Rüegsau, Schangnau, Signau,
 Sumiswald, Trachselwald, Trub, Trubschachen und Wasen i.E.
-
-c
-
-d
-
-e
 
 1c
 
@@ -1941,17 +1939,53 @@ geändert
 18-100
 
 411.21
+
+30
+
 Beschluss
 28.11.2018
 
-30
 Inkrafttreten
 01.01.2019
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
 
 Element
 Art. A1-4 Abs. 2,
 Tabelle, "Münchenwiler-Clavaleyres, Bernisch
 Murten" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Huttwil" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Madiswil" / "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Niederbipp" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Oberbipp" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Rohrbach" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 
 Änderung
@@ -1960,7 +1994,152 @@ geändert
 BAG-Fundstelle
 18-100
 
+geändert
+
+19-067
+
+geändert
+
+19-067
+
+geändert
+
+19-067
+
+geändert
+
+19-067
+
+geändert
+
+19-067
+
 31
+
+411.21
+
+Beschluss
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+Element
+Art. A1-4 Abs. 2,
+Tabelle, "Bernisch
+Messen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Jegenstorf-Urtenen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle,
+"Laupen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Thurnen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Amsoldingen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Buchen"
+/ "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Schwarzenegg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+19-067
+
+geändert
+
+19-067
+
+geändert
+
+19-067
+
+geändert
+
+19-067
+
+geändert
+
+19-067
+
+geändert
+
+19-067
+
+geändert
+
+19-067
+
+411.21
+
+32
+
+Beschluss
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+
+Element
+Art. A1-5 Abs. 1a,
+Tabelle, "Steffisburg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1b
+Art. A1-5 Abs. 1b,
+d
+
+Änderung
+geändert
+
+BAG-Fundstelle
+19-067
+
+geändert
+geändert
+
+19-067
+19-067
+
+33
 
 411.21
 
@@ -2074,7 +2253,7 @@ Art. A1-2 Abs. 2,
 Tabelle, "Kallnach-Niederried" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 
-32
+34
 Beschluss
 12.11.2014
 
@@ -2143,7 +2322,7 @@ geändert
 
 13-97
 
-33
+35
 Element
 Art. A1-2 Abs. 2,
 Tabelle, "Kallnach-Niederried" /
@@ -2167,7 +2346,7 @@ Tabelle,
 "Rapperswil BE" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-3 Abs. 1,
-Tabelle, "Herzogenbuchsee" /
+Tabelle, "Huttwil" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 
 411.21
@@ -2223,6 +2402,90 @@ geändert
 
 15-88
 
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
+411.21
+Element
+Art. A1-3 Abs. 1,
+Tabelle, "Herzogenbuchsee" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Herzogenbuchsee" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Madiswil" / "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Niederbipp" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Oberbipp" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Rohrbach" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Seeberg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+36
+Beschluss
+28.10.2015
+
+Inkrafttreten
+01.01.2016
+
+Änderung
+geändert
+
+BAG-Fundstelle
+15-88
+
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
 28.10.2015
 
 01.01.2016
@@ -2231,14 +2494,8 @@ geändert
 
 15-88
 
-411.21
+37
 Element
-Art. A1-3 Abs. 1,
-Tabelle, "Herzogenbuchsee" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-3 Abs. 1,
-Tabelle, "Seeberg" /
-"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-3 Abs. 1,
 Tabelle, "Seeberg" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -2255,8 +2512,16 @@ Art. A1-4 Abs. 2,
 Tabelle, "Bernisch
 Messen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Bernisch
+Messen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Bernisch
+Messen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 
-34
+411.21
 Beschluss
 16.11.2016
 
@@ -2267,22 +2532,6 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
-16-081
-
-28.10.2015
-
-01.01.2016
-
-geändert
-
-15-88
-
-16.11.2016
-
-01.01.2017
-
-geändert
-
 16-081
 
 28.10.2015
@@ -2313,12 +2562,24 @@ geändert
 
 13-97
 
-35
+13.11.2013
+
+01.01.2014
+
+geändert
+
+13-100
+
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
+
+411.21
 Element
-Art. A1-4 Abs. 2,
-Tabelle, "Bernisch
-Messen" /
-"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-4 Abs. 2,
 Tabelle, "Bernisch
 Messen" /
@@ -2336,35 +2597,30 @@ Tabelle, "Grosshöchstetten" /
 Art. A1-4 Abs. 2,
 Tabelle, "Jegenstorf-Urtenen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Jegenstorf-Urtenen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 
-411.21
+38
 Beschluss
-13.11.2013
+22.11.2017
 
 Inkrafttreten
-01.01.2014
+01.01.2018
 
 Änderung
 geändert
 
 BAG-Fundstelle
-13-100
-
-16.11.2016
-
-01.01.2017
-
-geändert
-
-16-081
-
-22.11.2017
-
-01.01.2018
-
-geändert
-
 17-062
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
 
 11.03.2013
 
@@ -2390,7 +2646,15 @@ geändert
 
 13-100
 
-411.21
+28.11.2018
+
+01.01.2019
+
+geändert
+
+18-100
+
+39
 Element
 Art. A1-4 Abs. 2,
 Tabelle, "Jegenstorf-Urtenen" /
@@ -2405,25 +2669,25 @@ Art. A1-4 Abs. 2,
 Tabelle, "Kirchdorf" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-4 Abs. 2,
-Tabelle, "Limpach" /
+Tabelle,
+"Laupen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-4 Abs. 2,
-Tabelle, "Münchenwiler-Clavaleyres, Bernisch
-Murten" /
+Tabelle, "Limpach" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 
-36
+411.21
 Beschluss
-28.11.2018
+06.11.2019
 
 Inkrafttreten
-01.01.2019
+01.01.2020
 
 Änderung
 geändert
 
 BAG-Fundstelle
-18-100
+19-067
 
 06.11.2013
 
@@ -2449,6 +2713,14 @@ geändert
 
 17-062
 
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
 06.11.2013
 
 01.01.2014
@@ -2457,16 +2729,12 @@ geändert
 
 13-97
 
-28.11.2018
-
-01.01.2019
-
-geändert
-
-18-100
-
-37
+411.21
 Element
+Art. A1-4 Abs. 2,
+Tabelle, "Münchenwiler-Clavaleyres, Bernisch
+Murten" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-4 Abs. 2,
 Tabelle, "Münsingen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -2478,27 +2746,29 @@ Tabelle, "Oberdiessbach" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-4 Abs. 2,
 Tabelle, "Schlosswil" / "Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-5 Abs. 1a,
-Tabelle, "Amsoldingen" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-5 Abs. 1a,
-Tabelle, "Amsoldingen" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-5 Abs. 1a,
-Tabelle, "Reutigen" /
+Art. A1-4 Abs. 2,
+Tabelle, "Thurnen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 
-411.21
+40
 Beschluss
-06.11.2013
+28.11.2018
 
 Inkrafttreten
-01.01.2014
+01.01.2019
 
 Änderung
 geändert
 
 BAG-Fundstelle
+18-100
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
 13-97
 
 16.11.2016
@@ -2525,12 +2795,49 @@ geändert
 
 17-062
 
-06.11.2013
+06.11.2019
 
-01.01.2014
+01.01.2020
 
 geändert
 
+19-067
+
+41
+Element
+Art. A1-5 Abs. 1a,
+Tabelle, "Amsoldingen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Amsoldingen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Amsoldingen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Buchen"
+/ "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Reutigen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Schwarzenegg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Steffisburg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+411.21
+Beschluss
+06.11.2013
+
+Inkrafttreten
+01.01.2014
+
+Änderung
+geändert
+
+BAG-Fundstelle
 13-97
 
 16.11.2016
@@ -2541,6 +2848,22 @@ geändert
 
 16-081
 
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
 06.11.2013
 
 01.01.2014
@@ -2549,8 +2872,27 @@ geändert
 
 13-97
 
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
 411.21
 Element
+Art. A1-5 Abs. 1b
+Art. A1-5 Abs. 1b,
+d
 Art. A1-5 Abs. 1c,
 Tabelle, "Wattenwil-Forst" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -2566,17 +2908,29 @@ Tabelle, "Gadmen" / ""
 Art. A1-5 Abs. 4,
 Tabelle, "Innertkirchen" / ""
 
-38
+42
 Beschluss
-16.11.2016
+06.11.2019
+06.11.2019
 
 Inkrafttreten
-01.01.2017
+01.01.2020
+01.01.2020
 
 Änderung
 geändert
+geändert
 
 BAG-Fundstelle
+19-067
+19-067
+
+16.11.2016
+
+01.01.2017
+
+geändert
+
 16-081
 
 22.11.2017
