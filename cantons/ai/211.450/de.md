@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.450"
 title: "Verordnung über die Schätzung von Grundstücken"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/2354/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/2355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/805"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über die Schätzung von
 Grundstücken
-vom 26. Februar 2007 (Stand 1. Dezember 2014)
+vom 26. Februar 2007 (Stand 1. Januar 2020)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 843 und 848 des Schweizerischen Zivilgesetzbuches vom
 10. Dezember 1907 (ZGB), Art. 90 Abs. 1 lit. e des Bundesgesetzes über
@@ -254,13 +254,9 @@ Rechtsmittellegitimation der Steuerverwaltung
 Die Steuerverwaltung hat das Recht, gegen das Ergebnis von Schätzungen Rechtsmittel zu ergreifen.
 1
 
-Art. 12
+Art. 12 *
 
-Kostentragung
-
-Bezüglich der Kosten der Grundstückschätzungen gelten die Bestimmungen der Verordnung betreffend die Gebühren der kantonalen Verwaltung
-und der Rechtspflege.
-1
+…
 
 Art. 13
 
@@ -342,6 +338,16 @@ geändert
 
 -
 
+24.06.2019
+
+01.01.2020
+
+Art. 12
+
+aufgehoben
+
+2019-18
+
 6
 
 211.450
@@ -398,5 +404,15 @@ Art. 5
 geändert
 
 -
+
+Art. 12
+
+24.06.2019
+
+01.01.2020
+
+aufgehoben
+
+2019-18
 
 7
