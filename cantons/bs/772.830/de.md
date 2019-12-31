@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.830"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Wasser"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/15950/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/223006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3722"
 format: "pdf"
 ---
@@ -13,28 +13,26 @@ format: "pdf"
 
 Wasser: Gebührentarif
 
-Gebührentarif der IWB Industrielle Werke Basel betreffend
-Wasser
-Vom 9. Februar 2018 (Stand 1. März 2018)
+Gebührentarif der IWB Industrielle Werke Basel betreffend Wasser
+Vom 9. Februar 2018 (Stand 1. Januar 2020)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
-gestützt auf § 10 Abs. 2 lit. h, § 23 Abs. 1 lit. b und § 23 Abs. 1 lit. c
-des Gesetzes über die Industriellen Werke Basel (IWB-Gesetz) vom
-11. Februar 2009 1),
+gestützt auf § 10 Abs. 2 lit. h, § 23 Abs. 1 lit. b und § 23 Abs. 1 lit. c des Gesetzes über die Indus triellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009 1),
 beschliesst:
-
 § 1
 
 Allgemeiner Wassertarif
 
 Anwendung
-Dieser Tarif gilt für alle Benützerinnen und Benützer der Wasserversorgung; vorbehalten bleibt die Verrechnung nach §§ 2, 3 und 4.
+Dieser Tarif gilt für alle Benützerinnen und Benützer der Wasserversorgung; vorbehalten bleibt die
+Verrechnung nach §§ 2, 3 und 4.
 2
 Wasserpreis
-Der Wasserpreis besteht aus einem Einheitspreis pro bezogenen Kubikmeter Wasser und einem Grundpreis, der anhand des Spitzendurchflusses auf der Anschlussleitung zum einzelnen Wasserzähler
+Der Wasserpreis besteht aus einem Einheitspreis pro bezogenen Kubikmeter Wasser und einem
+Grundpreis, der anhand des Spitzendurchflusses auf der Anschlussleitung zum einzelnen Wasserzähler
 bestimmt wird.
 3
 Einheitspreis
-Der Einheitspreis beträgt Fr. 1.36/m³.
+Der Einheitspreis beträgt Fr. 1.43/m³. 2)
 4
 Grundpreis
 1
@@ -105,109 +103,144 @@ Leistungsbereich 10
 
 Fr. 21'000
 
-Für Einfamilienhäuser mit bis zu fünf Räumen mit Wasseranschluss
-wird ein jährlicher Grundpreis von Fr. 180 verrechnet.
+Für Einfamilienhäuser mit bis zu fünf Räumen mit Wasseranschluss wird ein jährlicher Grundpreis
+von Fr. 180 verrechnet.
+5
+Besondere Bestimmungen
+a)
+Die Ablesung erfolgt in der Regel jährlich, mit viermonatlichen Akontozahlungen, die je
+ungefähr einem Drittel der Jahresrechnung entsprechen.
+b)
+Die Abrechnung gewerblicher und industrieller Bezüger kann monatlich erfolgen.
 
 1)
+2)
 
 SG 772.300.
+Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
 
 1
 
 772.830
-5
 
-Energie- und Wasserversorgung
-
-Besondere Bestimmungen
-a)
-Die Ablesung erfolgt in der Regel jährlich, mit viermonatlichen Akontozahlungen, die je ungefähr einem Drittel der
-Jahresrechnung entsprechen.
-b)
-Die Abrechnung gewerblicher und industrieller Bezüger
-kann monatlich erfolgen.
+Wasser: Gebührentarif
 
 § 2
 
 Sondertarife
 
 Anwendung
-Diese Tarife gelten für die Benützerinnen und Benützer der Wasserversorgung, die Wasser für besondere Zwecke einsetzen.
+Diese Tarife gelten für die Benützerinnen und Benützer der Wasserversorgung, die Wasser für beson dere Zwecke einsetzen.
 2
 Temporäre Wasserabgabe
-a)
+a) 3)
 Einheitspreis
-Fr. 1.36/m³
+Fr. 1.43/m³
 b)
 Grundpreis: Zählerpreis
 Fr 1.25/Zähler/Tag
 c)
 Fixkostenanteil (pro Ausleihung oder Jahr)
-Fr. 150.3
+Fr. 150.1
+
 Wasserabgabe für Kleingärten
-a)
+a) 4)
 Einheitspreis
-Fr. 1.36/m³
 b)
 Grundpreis
+
+3
+
+Fr. 1.43/m³
 Fr. 150.-/Jahr
-(Die Entleerung der Leitung zum Schutz des Zählers vor dem Einfrieren hat die Benützerin oder der Benützer vorzunehmen.)
+
+(Die Entleerung der Leitung zum Schutz des Zählers vor dem Einfrieren hat die Benützerin oder der
+Benützer vorzunehmen.)
 4
 Sprinkleranlagen
 a)
-Einheitspreis (Zur Brandverhütung und bekämpfung verwendetes Wasser wird nicht
-verrechnet.)
+Einheitspreis (Zur Brandverhütung und -bekämpfung verwendetes Wasser
+wird nicht verrechnet.)
 Fr. -.b)
 Grundpreis (Nach Anschlussleistung der Anlage)
 Fr. 65.-/(m³/h)/Jahr
-5
 Klima- und Kühlanlagen
-a)
+a) 5)
 Einheitspreis
-Fr. 1.36/m³
 b)
 Grundpreis
+
+5
+
+Fr. 1.43/m³
 Fr. 60.-/(m³/h)/Jahr
-Grundpreis nach Anschlussleistung der Anlage, Minimalpreis Fr.
-600.- pro Anlage
+
+Grundpreis nach Anschlussleistung der Anlage, Minimalpreis Fr. 600.- pro Anlage
 6
 Rohwasserabgabe
-a)
+a) 6)
 Einheitspreis
-Fr. -.60/m³
+Fr. 0.59/m³
 b)
 Grundpreis
 gemäss § 1 Abs. 4
-1
-
 § 3
-1
 
 Sondertarif Brauchwasser
 
 Tarif
+
+1
+
 Sockeltarif für den Mindestbezug von 50'000 m³
 
-2
-
-Einheitspreis: ab
-50'000 bis 100'000 m³
+Einheitspreis: ab 50'000 bis 100'000 m³
 
 Grundpreis
 
-Fr. 50'000.-/Jahr
-Fr. 1.00/m³
+Fr. 50'000 / Jahr 7)
+
+Fr. 1.03/m³ 8)
+
 gemäss § 1 Abs. 4
+
+2
+
 Bedingungen für die Brauchwasser-Lieferung:
 a)
 Mindestbezug von 50'000 m³/Jahr;
 b)
-Separates Brauchwassernetz mit Brauchwasserzählern in den
-Gebäuden der Kundin und des Kunden;
+Separates Brauchwassernetz mit Brauchwasserzählern in den Gebäuden der Kundin und
+des Kunden;
 c)
 Abschaltbar bei Engpässen in der Trinkwasserversorgung;
 d)
 Es wird keine Trinkwasserqualität garantiert.
+
+Das unverschmutzte Brauchwasser muss über eine Sauberwasserableitung oder in einen Vorfluter abgeführt werden. Verschmutztes Brauchwasser ist über die ARA abzuleiten. Entsprechende Bewilligungen der zuständigen kantonalen Verwaltung sind vorgängig einzuholen.
+3
+
+§ 4
+
+Spezialverträge
+
+Bei einem Trinkwasserbezug von mehr als 120'000 m³ pro Jahr kann der Wasserpreis durch einen
+Spezialvertrag festgelegt werden.
+1
+
+3)
+4)
+5)
+6)
+7)
+8)
+
+Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
+Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
+Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
+Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
+Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
+Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
 
 2
 
@@ -215,46 +248,32 @@ Wasser: Gebührentarif
 
 772.830
 
-Das unverschmutzte Brauchwasser muss über eine Sauberwasserableitung oder in einen Vorfluter abgeführt werden. Verschmutztes
-Brauchwasser ist über die ARA abzuleiten. Entsprechende Bewilligungen der zuständigen kantonalen Verwaltung sind vorgängig einzuholen.
-3
-
-§ 4
-
-Spezialverträge
-
-Bei einem Trinkwasserbezug von mehr als 120'000 m³ pro Jahr kann
-der Wasserpreis durch einen Spezialvertrag festgelegt werden.
+Bei einem reinen Brauchwasserbezug von mehr als 100'000 m³ pro Jahr kann der Wasserpreis durch
+einen Spezialvertrag festgelegt werden.
 2
-Bei einem reinen Brauchwasserbezug von mehr als 100'000 m³ pro
-Jahr kann der Wasserpreis durch einen Spezialvertrag festgelegt werden.
-1
 
 § 5
 
 Spezielle Bestimmungen
 
+1
+
 Wasserverbrauch für öffentliche Zwecke
 a)
-Die Gebühren für das Wasser der öffentlichen Brunnen, das
-Schwemmen der Strassen und das Begiessen oder Spülen
-anderer öffentlicher Anlagen werden dem jeweiligen
+Die Gebühren für das Wasser der öffentlichen Brunnen, das Schwemmen der Strassen
+und das Begiessen oder Spülen anderer öffentlicher Anlagen werden dem jeweiligen
 Gemeinwesen in Rechnung gestellt.
 b)
 Dieser Wasserverbrauch ist den IWB mit 75% des Einheitspreises nach § 1 Abs. 3 zu vergüten.
+
 2
+
 Brunnbriefe
 a)
-Die Industriellen Werke Basel sind ermächtigt, aufgrund von
-Brunnbriefen käuflich erworbene Berechtigungen zum Bezug
-von Quellwasser im laufenden Erguss durch Abschluss eines
-Vertrages zum Bezug zu beliebiger Zeit zu konvertieren, sofern der Abonnent sich bereit erklärt, auf seine Kosten einen
-Wasserzähler einzubauen und unterhalten zu lassen.
+Die Industriellen Werke Basel sind ermächtigt, aufgrund von Brunnbriefen käuflich erworbene Berechtigungen zum Bezug von Quellwasser im laufenden Erguss durch Abschluss eines Vertrages zum Bezug zu beliebiger Zeit zu konvertieren, sofern der Abonnent sich bereit erklärt, auf seine Kosten einen Wasserzähler einzubauen und unterhalten
+zu lassen.
 b)
-Neben dem Grundpreis nach § 1 Abs. 4 ist in diesem Fall für
-jeden über 800 m³ (½ Helbling) pro Jahr hinaus bezogenen
-m³ der Einheitspreis nach § 1 Abs. 3 zu bezahlen.
-1
+Neben dem Grundpreis nach § 1 Abs. 4 ist in diesem Fall für jeden über 800 m³ (½ Helbling) pro Jahr hinaus bezogenen m³ der Einheitspreis nach § 1 Abs. 3 zu bezahlen.
 
 § 6
 1
@@ -263,36 +282,45 @@ Allgemeine Bestimmungen
 
 Ablesung und Verrechnung
 a)
-Der Wasserbezug wird in Kubikmetern (m³) gemessen und
-verrechnet.
+Der Wasserbezug wird in Kubikmetern (m³) gemessen und verrechnet.
 b)
-Der Grundpreis ist auch für die Zeit zu bezahlen, in der kein
-Wasser bezogen wird.
+Der Grundpreis ist auch für die Zeit zu bezahlen, in der kein Wasser bezogen wird.
 c)
 Auf allen Wasserpreisen wird die Mehrwertsteuer erhoben.
 d)
-Es wird zusätzlich eine Konzessionsgebühr gemäss § 30 Abs.
-3 IWB-Gesetz erhoben.
+Es wird zusätzlich eine Konzessionsgebühr gemäss § 30 Abs. 3 IWB-Gesetz erhoben.
+e) 9)
+Es wird zusätzlich ein Zuschlag für die Aufwendungen der öffentlichen Brunnen gemäss
+§ 60 Abs. 4 Ausführungsbestimmungen von IWB Industrielle Werke Basel betreffend die
+Abgabe von Trinkwasser vom 28. November 2011 in Höhe von Fr. 0.08/m³ erhoben.
 
-3
-
-772.830
 § 7
-
-Energie- und Wasserversorgung
 
 Übergangsbestimmung
 
-Die Verrechnung von Bezügen, die vor und nach Inkrafttreten 2) dieses Gebührentarifs getätigt wurden, beruht auf der Annahme eines
-gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
-Die Aufteilung erfolgt in einen Anteil vor dem 1. März 2018, der zu
-den damals gültigen Tarifen in Rechnung gestellt wird, und in einen
-Anteil nach dem 1. März 2018, welcher nach diesem Gebührentarif in
-Rechnung gestellt wird.
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten 10) dieses Gebührentarifs getätigt wurden, beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
+Die Aufteilung erfolgt in einen Anteil vor dem 1. März 2018, der zu den damals gültigen Tarifen in
+Rechnung gestellt wird, und in einen Anteil nach dem 1. März 2018, welcher nach diesem Gebührentarif in Rechnung gestellt wird.
 1
 
-2)
+9)
+10)
 
-4
-
+Eingefügt am 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
 Redaktionell berichtigt.
+
+3
+
+Wasser: Gebührentarif
+
+Anhang 772.830
+
+Anhang
+Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 25. 10. 2019 (in Kraft seit 1. 1. 2020)
+betreffend § 1 Abs. 3, § 2 Abs. 2, 3, 5 und 6, § 3 Abs.1, § 6 Abs. 1 lit. e:
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieses Gebührentarifs getätigt wurden,
+beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
+Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2020, der zu den damals gültigen Tarifen in
+Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2020, welcher nach diesem Gebührentarif in Rechnung gestellt wird.
+
+1
