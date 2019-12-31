@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.0"
 title: "Loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/184011/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/194347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10901"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 cantonale sur l'aménagement du territoire (LCAT)
 
 Etat au
-1er mai 2019
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991,
@@ -36,8 +36,8 @@ territoire et leur application.
 
 Buts
 
-Art. 22) 1L'aménagement du territoire vise à assurer une utilisation mesurée
-du sol ainsi qu'un développement harmonieux et équilibré du canton et de ses
+Art. 22) 1L'aménagement du territoire vise à assurer une utilisation mesurée du
+sol ainsi qu'un développement harmonieux et équilibré du canton et de ses
 régions.
 Les mesures d'aménagement du territoire ont pour objectifs et principes de
 mise en œuvre ceux qui sont définis dans la loi fédérale.
@@ -48,20 +48,20 @@ d'application
 a) Conseil d'Etat
 
 Art. 33) 1Le Conseil d'Etat exerce la haute surveillance en matière
-d'aménagement du territoire en plus des attributions particulières que lui
-confère la présente loi.
+d'aménagement du territoire en plus des attributions particulières que lui confère
+la présente loi.
 2
 
 Il arrête les dispositions d'application.
 
 3
 
-Tous les quatre ans, il adresse au Grand Conseil un rapport sur
-l'aménagement du territoire.
+Tous les quatre ans, il adresse au Grand Conseil un rapport sur l'aménagement
+du territoire.
 4
 
-Il veille, en collaboration avec les communes, au respect des priorités
-résultant de la conception directrice.
+Il veille, en collaboration avec les communes, au respect des priorités résultant
+de la conception directrice.
 Il assure le maintien des surfaces d’assolement, en règle les modalités
 d’exécution et délimite les compétences entre le canton et les communes.
 5
@@ -111,15 +111,14 @@ Art. 66) 1Les communes, groupements de communes et organisations
 d'importance cantonale concernés par l'aménagement du territoire sont
 consultés avant tout projet législatif et toute adaptation du plan directeur
 cantonal.
-L’information et la participation de la population sont assurées par les
-autorités compétentes lors de l'élaboration des instruments d'aménagement du
-territoire.
+L’information et la participation de la population sont assurées par les autorités
+compétentes lors de l'élaboration des instruments d'aménagement du territoire.
 2
 
 Coordination
 
-Art. 7 1Le canton et les communes sont tenus de coordonner leurs activités
-qui ont des effets sur l'organisation du territoire.
+Art. 7 1Le canton et les communes sont tenus de coordonner leurs activités qui
+ont des effets sur l'organisation du territoire.
 2
 
 Le Conseil d'Etat crée une Communauté de travail pour l'aménagement du
@@ -145,8 +144,8 @@ régionaux
 régionaux qui peuvent être sectoriels.
 2
 
-Ces plans doivent être établis par une personne autorisée au sens de la loi
-sur le registre.
+Ces plans doivent être établis par une personne autorisée au sens de la loi sur
+le registre.
 3
 
 En l'absence de tels plans ou faute d'accord de l'ensemble des communes de
@@ -158,6 +157,7 @@ Après avoir été mis en circulation auprès des services ou départements
 intéressés, les plans directeurs régionaux font l’objet d’un préavis de synthèse
 du service puis sont présentés par le département au Conseil d'Etat pour
 approbation avec, si besoin, les réserves et conditions nécessaires.
+
 5)
 6)
 7)
@@ -201,12 +201,12 @@ mesures
 d’utilisation du
 sol
 
-Art. 119) 1Le report de mesures d'utilisation du sol consiste à tenir compte,
-pour le calcul de la surface de terrain déterminante, d'un terrain contigu ou
-situé à proximité, affecté à la même zone ou à une zone ayant les mêmes
-mesures d'utilisation du sol, à condition que ce dernier n'ait pas déjà servi au
-calcul de la surface de terrain déterminante pour un autre bâtiment et qu'il ne
-puisse servir ultérieurement à un tel calcul.
+Art. 119) 1Le report de mesures d'utilisation du sol consiste à tenir compte, pour
+le calcul de la surface de terrain déterminante, d'un terrain contigu ou situé à
+proximité, affecté à la même zone ou à une zone ayant les mêmes mesures
+d'utilisation du sol, à condition que ce dernier n'ait pas déjà servi au calcul de la
+surface de terrain déterminante pour un autre bâtiment et qu'il ne puisse servir
+ultérieurement à un tel calcul.
 2
 
 Le report fait l'objet d'une mention au registre foncier.
@@ -226,8 +226,8 @@ entre
 propriétaires
 
 Art. 11a10) 1Les propriétaires voisins peuvent convenir d'une distance à
-observer par rapport à la limite de leur bien-fonds différente de celle prévue
-par le plan d'aménagement ou les dispositions d'exécution de la présente loi
+observer par rapport à la limite de leur bien-fonds différente de celle prévue par
+le plan d'aménagement ou les dispositions d'exécution de la présente loi
 moyennant la constitution d'une servitude foncière, doublée d'une mention au
 registre foncier.
 2
@@ -238,18 +238,18 @@ constructions, constructions souterraines ou constructions partiellement
 souterraines.
 3
 
-Les propriétaires voisins peuvent cependant convenir d'implanter les
-bâtiments à la limite de leurs biens-fonds pour autant que le type d'habitation
-et la longueur maximum des bâtiments prévus par le plan communal
-d’affectation des zones soient respectés.
+Les propriétaires voisins peuvent cependant convenir d'implanter les bâtiments
+à la limite de leurs biens-fonds pour autant que le type d'habitation et la longueur
+maximum des bâtiments prévus par le plan communal d’affectation des zones
+soient respectés.
 
 8)
 
 Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-Teneur selon L du 25 mars 1996 (FO 1996 N° 26), L du 6 novembre 2012 (FO 2012 N° 46)
-et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-10) Introduit par L du 25 mars 1996 (FO 1996 N° 26), modifié par L du 6 novembre 2012 (FO
-2012 N° 46) et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+Teneur selon L du 25 mars 1996 (FO 1996 N° 26), L du 6 novembre 2012 (FO 2012 N° 46) et
+L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+10) Introduit par L du 25 mars 1996 (FO 1996 N° 26), modifié par L du 6 novembre 2012 (FO 2012
+N° 46) et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 9)
 
 3
@@ -272,8 +272,8 @@ le bâtiment est implanté, respectivement de l’ensemble des biens-fonds sur
 lesquels il est implanté.
 3
 
-Si le bâtiment chevauchant plusieurs zones est implanté sur plusieurs biensfonds, l'exigence de procéder à un remaniement parcellaire ou à une
-rectification de limite est réservée.
+Si le bâtiment chevauchant plusieurs zones est implanté sur plusieurs biensfonds, l'exigence de procéder à un remaniement parcellaire ou à une rectification
+de limite est réservée.
 e) Garantie de la
 situation
 acquise à
@@ -283,8 +283,8 @@ zone à bâtir
 Art. 12a12) 1Les constructions et installations autorisées légalement et qui ne
 sont plus conformes à l'affectation de la zone et aux prescriptions de
 construction prévues par le plan communal d’affectation des zones ou les
-dispositions d'exécution de la présente loi peuvent être maintenues,
-entretenues et rénovées.
+dispositions d'exécution de la présente loi peuvent être maintenues, entretenues
+et rénovées.
 2
 
 Un changement d'affectation ou un agrandissement des constructions et
@@ -320,9 +320,7 @@ Le canton établit:
 
 a) une conception directrice et le projet de territoire, qui lient le Conseil d’Etat
 après avoir été approuvés par le Grand Conseil;
-b) un plan directeur cantonal, qui lie les autorités cantonales et communales
-dès leur adoption par le Conseil d'Etat et qui est soumis à l'approbation du
-Conseil fédéral.
+
 11)
 
 Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
@@ -337,6 +335,9 @@ par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 4
 
 701.0
+b) un plan directeur cantonal, qui lie les autorités cantonales et communales dès
+leur adoption par le Conseil d'Etat et qui est soumis à l'approbation du Conseil
+fédéral.
 2
 
 Le canton peut aussi établir:
@@ -347,8 +348,8 @@ b) des plans d'affectation cantonaux qui lient les particuliers ainsi que les
 autorités cantonales et communales dès leur sanction par le Conseil d'Etat,
 sous réserve des articles 22 et suivants de la présente loi;
 c) des directives techniques qui lient les particuliers ainsi que les autorités
-cantonales et communales dès leur adoption par le département ou le
-service compétent.
+cantonales et communales dès leur adoption par le département ou le service
+compétent.
 3
 
 Les modifications importantes du plan directeur cantonal font l'objet d'arrêtés
@@ -379,14 +380,13 @@ Il met en place un système de gestion des zones d’activités économiques.
 2
 
 Elle indique notamment les options relatives au développement économique
-des régions, au maintien des terres agricoles, à l'urbanisation, à
-l'établissement des voies de communication, à la protection des sites naturels
-et au tourisme.
+des régions, au maintien des terres agricoles, à l'urbanisation, à l'établissement
+des voies de communication, à la protection des sites naturels et au tourisme.
 2. Plan directeur
 
 Art. 1516) 1Le plan directeur cantonal définit la façon de coordonner et de
-planifier les activités ayant des effets sur l'organisation du territoire, compte
-tenu des principes et options de la conception directrice.
+planifier les activités ayant des effets sur l'organisation du territoire, compte tenu
+des principes et options de la conception directrice.
 Il est composé d’un projet de territoire, qui constitue la partie stratégique et au
 travers duquel le canton présente le développement souhaité pour les 25
 prochaines années, et d’un volet opérationnel composé de fiches et de cartes.
@@ -409,22 +409,19 @@ thématique particulière.
 d'affectation
 cantonaux
 
-Art. 1618) Des plans d'affectation cantonaux peuvent être établis:
-a) pour des activités à incidences spatiales d'importance régionale, cantonale
-ou nationale;
-
 15)
 
 Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 17) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-18) Introduit par L du 12 novembre 1996 (FO 1996 N° 87) et modifié par L du 26 mars 2019 (FO
-2019 N° 15) avec effet au 1er mai 2019
 16)
 
 5
 
 701.0
+Art. 1618) Des plans d'affectation cantonaux peuvent être établis:
+a) pour des activités à incidences spatiales d'importance régionale, cantonale
+ou nationale;
 b) pour des zones à protéger, au sens de l'article 17 de la loi fédérale sur
 l'aménagement du territoire, d'intérêt régional, cantonal ou national;
 c) pour les voies de communication d'intérêt cantonal existantes ou à créer
@@ -438,8 +435,8 @@ dans ce cas, la commune assume les frais.
 
 Les règlements font partie intégrante des plans; ils sont adoptés, modifiés ou
 abrogés selon la procédure prévue par les articles 25 et suivants.
-Le plan d’affectation cantonal et les géodonnées sont établis conformément
-aux directives cantonales.
+Le plan d’affectation cantonal et les géodonnées sont établis conformément aux
+directives cantonales.
 3
 
 4. Distances
@@ -450,13 +447,13 @@ Art. 1719)
 
 La distance des constructions est définie:
 
-a) par rapport à une forêt, par l'article 29a de la loi forestière, du 31 mai
-191720), et par l'article 6 du décret concernant la protection des sites
-naturels du canton, du 14 février 196621);
+a) par rapport à une forêt, par l'article 29a de la loi forestière, du 31 mai 191720),
+et par l'article 6 du décret concernant la protection des sites naturels du
+canton, du 14 février 196621);
 b) par rapport à une vigne, par les articles 8 et 9a de la loi sur la viticulture, du
 30 juin 197622);
-c) par rapport aux routes, par les articles 56 et 56a de la loi sur les routes et
-voies publiques, du 21 août 184923);
+c) par rapport aux routes, par la loi sur les routes et voies publiques (LRVP), du
+21 janvier 202023);
 d) par rapport aux lacs et cours d’eau, par l’espace réservé aux eaux au sens
 du droit fédéral défini par le département et fixé dans les plans d’affectation
 des zones.
@@ -470,45 +467,44 @@ dispositions susmentionnées, fixer des distances différentes par des
 alignements et des périmètres d'évolution.
 3
 
-Section 2
-Contenu du plan directeur
-Art. 18 à 2124)
+18)
 
-19)
-
-Teneur selon L du 2 octobre 2012 (RSN 805.10; FO 2012 N° 41) avec effet au 1 er juin 2015,
-L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et L du 26 mars 2019
-(FO 2019 N° 15) avec effet au 1er mai 2019
+Introduit par L du 12 novembre 1996 (FO 1996 N° 87) et modifié par L du 26 mars 2019 (FO
+2019 N° 15) avec effet au 1er mai 2019
+19) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017, L du 26
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019 et L du 21 janvier 2020 (RSN 735.10 ;
+FO 2020 N° 6) avec effet rétroactif au 1er janvier 2020
 20) RLN I 333; actuellement L du 6 février 1996 (RSN 921.1) avec effet au 1er janvier 1997
 21) RSN 461.303
 22) RSN 916.120
 23) RSN 735.10
-24) Abrogés par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 
 6
 
 701.0
+Section 2
+Contenu du plan directeur
+Art. 18 à 2124)
+
 Section 3: Plans d'affectation cantonaux25)
 Plans d'alignement Art. 2226) 1Les dispositions régissant les plans d'alignement communaux (art.
 cantonaux
-71 ss), y compris celles relatives aux dérogations, sont applicables par
+71 ss), y compris celles relatives aux dérogations, sont applicables par analogie.
+2
 
-analogie.
-2Si
-
-les travaux de construction ou de correction d'une route s'exécutent à
-l'intérieur d'alignements cantonaux existants, la procédure de permis de
-construire ne s'applique pas et l'adoption des plans routiers cantonaux selon la
-procédure définie aux articles 29 et suivants de la loi sur les routes et voies
-publiques (LRVP), du 21 août 184927), est suffisante.
+Si les travaux de construction ou de correction d'une route s'exécutent à
+l'intérieur d'alignements existants, la procédure de permis de construire ne
+s'applique pas et la procédure d'adoption des plans routiers cantonaux selon la
+procédure de la loi sur les routes et voies publiques (LRVP), du 21 janvier
+202027), suffit.
 3
 
-Les dérogations aux alignements peuvent être accordées uniquement pour
-les petites constructions, telles que garages, annexes et places de
-stationnement, abris ou places pour les vélos, pour les transformations et pour
-les agrandissements de constructions existantes et à la condition qu'elles
-soient accordées à titre précaire et qu’elles fassent l'objet d'une mention au
-registre foncier.
+Les dérogations aux alignements peuvent être accordées uniquement pour les
+petites constructions, telles que garages, annexes et places de stationnement,
+abris ou places pour les vélos, pour les transformations et pour les
+agrandissements de constructions existantes et à la condition qu'elles soient
+accordées à titre précaire et qu’elles fassent l'objet d'une mention au registre
+foncier.
 4
 
 L'autorité compétente pour se prononcer sur les demandes de dérogation est
@@ -530,8 +526,8 @@ L’abrogation des zones réservées avant l’échéance de leur durée de vali
 doit suivre la procédure prévue pour leur adoption.
 4
 
-A l’échéance de leur durée, le Conseil d'Etat constate que les zones
-réservées sont caduques, sans autre procédure (art. 98).
+A l’échéance de leur durée, le Conseil d'Etat constate que les zones réservées
+sont caduques, sans autre procédure (art. 98).
 5
 
 Mesures de
@@ -547,32 +543,30 @@ a) Elaboration et
 mise à
 l'enquête
 
+24)
+
+Abrogés par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+26) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014, L du 26
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019 et L du 21 janvier 2020 (RSN 735.10 ;
+FO 2020 N° 6) avec effet rétroactif au 1er janvier 2020
+27) RSN 735.10
+28) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+25)
+
+7
+
+701.0
 Art. 2529) 1Les plans d'affectation cantonaux sont établis par le service chargé
 de l'aménagement du territoire et les plans d'alignement par le service désigné
 par le Conseil d'Etat; ils sont signés par le département désigné par le Conseil
 d'Etat après avoir été mis en circulation auprès des communes concernées et
 des départements et services intéressés.
 Les plans d’affectation cantonaux et les demandes de décisions spéciales
-relatives à ces plans sont mis à l'enquête publique simultanément pendant
+relatives à ces plans sont mis à l'enquête publique simultanément pendant trente
+jours au département compétent et dans les communes touchées par les plans.
 2
 
-25)
-
-Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-Teneur selon L du 25 mars 1996 (FO 1996 N° 26), L du 27 mars 2012 (FO 2012 N° 15) avec
-effet au 1er décembre 2014 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-27) RSN 735.10
-28) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-29) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 6
-novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et L du 26 mars 2019 (FO
-2019 N° 15) avec effet au 1er mai 2019
-26)
-
-7
-
-701.0
-trente jours au département compétent et dans les communes touchées par
-les plans.
 L’avis de mise à l’enquête est publié une fois dans la Feuille officielle et dans
 les journaux locaux; il mentionne les demandes de décisions spéciales.
 3
@@ -583,10 +577,10 @@ le 25 juillet, le délai d’opposition échoit le 25 août.
 
 5
 
-Le délai n'est pas suspendu pendant les vacances judiciaires prévues à
-l'article 145 du code de procédure civile (CPC), du 19 décembre 200830); au
-surplus, la loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 197931), et ses dispositions d'exécution sont applicables par analogie.
+Le délai n'est pas suspendu pendant les vacances judiciaires prévues à l'article
+145 du code de procédure civile (CPC), du 19 décembre 200830); au surplus, la
+loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197931), et
+ses dispositions d'exécution sont applicables par analogie.
 L’information et la participation de la population sont assurées par le
 département.
 6
@@ -598,8 +592,7 @@ une opposition écrite et motivée au Conseil d’Etat.
 2
 
 Les opposants et au besoin les autorités chargées de délivrer les décisions
-spéciales sont convoqués pour tenter une conciliation: si elle aboutit, un
-procès-verbal est dressé et signé par tous les intéressés.
+spéciales sont convoqués pour tenter une conciliation: si elle aboutit, un procèsverbal est dressé et signé par tous les intéressés.
 Le Conseil d’Etat et les autorités chargées de délivrer les décisions spéciales
 statuent sur les oppositions dans un délai de six mois. Si ce délai ne peut pas
 être respecté, l’autorité susmentionnée communique aux intéressés le délai
@@ -608,27 +601,42 @@ prévisionnel de réponse.
 
 c) Coordination
 
-Art. 26a33) Les décisions du Conseil d’Etat et celles des autorités chargées
-de délivrer des décisions spéciales doivent être coordonnées et notifiées
+Art. 26a33) Les décisions du Conseil d’Etat et celles des autorités chargées de
+délivrer des décisions spéciales doivent être coordonnées et notifiées
 simultanément.
 
 d) Modifications
 du projet
 
-Art. 2734) 1Si des modifications sont apportées au projet en cours de
-procédure ou à la suite des oppositions, respectivement des recours, les
-modifications du plan et du règlement font l’objet d’une nouvelle procédure
-d’adoption.
+Art. 2734) 1Si des modifications sont apportées au projet en cours de procédure
+ou à la suite des oppositions, respectivement des recours, les modifications du
+plan et du règlement font l’objet d’une nouvelle procédure d’adoption.
 2
 
 Les oppositions ne sont recevables que dans la mesure où elles visent les
 modifications du plan ou du règlement mises à l’enquête publique.
+
+29)
+
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 6
+novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019
+N° 15) avec effet au 1er mai 2019
+30) RS 272
+31) RSN 152.130
+32) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+33) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
+34) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+
+8
+
+701.0
 3
 
-Dans les cas de modification de minime importance ne portant aucun
-préjudice aux propriétaires voisins, les documents, géodonnées et fichiers
-informatiques du plan et du règlement sont modifiés sans nouvelle mise à
-l'enquête.
+Dans les cas de modification de minime importance ne portant aucun préjudice
+aux propriétaires voisins, les documents, géodonnées et fichiers informatiques
+du plan et du règlement sont modifiés sans nouvelle mise à l'enquête.
 e) Sanction et
 caractère
 obligatoire
@@ -636,34 +644,16 @@ obligatoire
 Art. 2835) 1Le Conseil d’Etat approuve le plan en même temps que les
 oppositions sont levées par le Conseil d’Etat et par les autorités chargées de
 délivrer les décisions spéciales.
-30)
-
-RS 272
-RSN 152.130
-32) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006 et L du 26
-mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-33) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
-34) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
-mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-35) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
-mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-31)
-
-8
-
-701.0
-A la fin de la procédure, le Conseil d’Etat constate que toutes les décisions
-sont devenues exécutoires puis, une fois que les géodonnées ont été
-contrôlées et transmises au cadastre des restrictions de droit public à la
-propriété foncière (cadastre RDPPF), il sanctionne le plan, sur demande du
-département.
+A la fin de la procédure, le Conseil d’Etat constate que toutes les décisions sont
+devenues exécutoires puis, une fois que les géodonnées ont été contrôlées et
+transmises au cadastre des restrictions de droit public à la propriété foncière
+(cadastre RDPPF), il sanctionne le plan, sur demande du département.
 2
 
 3
 
-Le plan et les géodonnées du cadastre RDPPF entrent en vigueur et
-deviennent obligatoires dès la publication de la sanction dans la Feuille
-officielle.
+Le plan et les géodonnées du cadastre RDPPF entrent en vigueur et deviennent
+obligatoires dès la publication de la sanction dans la Feuille officielle.
 Les zones réservées entrent en vigueur dès la publication de l’avis de mise à
 l’enquête.
 4
@@ -691,8 +681,8 @@ de permis de construire doit être présentée pour chaque projet de constructio
 
 Pendant l’enquête publique, les limites extérieures des constructions et
 installations projetées doivent être marquées sur le terrain par la pose de
-perches-gabarits ou par tout autre moyen adéquat conformément à la
-législation sur les constructions.
+perches-gabarits ou par tout autre moyen adéquat conformément à la législation
+sur les constructions.
 4
 
 g) Révision
@@ -715,12 +705,13 @@ d’affectation cantonal à un secteur stratégique reconnu par le plan directeu
 cantonal, les droits d’emption et de préemption prévus aux articles 47b à 47d
 appartiennent au canton et subsidiairement à la commune.
 
-36)
+35)
 
-Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+36) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+37) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
 38) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-37)
 
 9
 
@@ -736,8 +727,8 @@ la procédure
 Art. 3140) Si l’utilisation judicieuse du sol à des fins d’aménagement est
 compromise par une répartition parcellaire défavorable, une procédure de
 remaniement parcellaire peut être introduite par décision de la majorité des
-propriétaires fonciers concernés possédant plus de la moitié des terrains, ou
-par décision du Conseil communal, ou par décision du département.
+propriétaires fonciers concernés possédant plus de la moitié des terrains, ou par
+décision du Conseil communal, ou par décision du département.
 
 b) Renvoi
 
@@ -746,10 +737,10 @@ dans l'agriculture (LASA), du 10 novembre 199942), pour les remaniements
 parcellaires ordonnés d'office est applicable par analogie.
 2
 
-Toutefois, si tous les intéressés, y compris les titulaires de droits réels
-restreints ou de droits personnels annotés, ont donné leur accord au
-remaniement prévu, ils peuvent procéder à un remaniement parcellaire
-contractuel au sens de la loi précitée.
+Toutefois, si tous les intéressés, y compris les titulaires de droits réels restreints
+ou de droits personnels annotés, ont donné leur accord au remaniement prévu,
+ils peuvent procéder à un remaniement parcellaire contractuel au sens de la loi
+précitée.
 c) Obligation de
 planifier
 
@@ -757,13 +748,13 @@ Art. 31b43) 1Les mesures d'aménagement du territoire et les mesures de
 remaniement parcellaire sont coordonnées.
 2
 
-Parallèlement au remaniement parcellaire, un plan communal d'affectation
-des zones, un plan spécial ou un plan de quartier est adopté ou modifié pour le
+Parallèlement au remaniement parcellaire, un plan communal d'affectation des
+zones, un plan spécial ou un plan de quartier est adopté ou modifié pour le
 secteur remanié.
 3
 
-L'approbation d'un plan communal d'affectation des zones, d'un plan spécial
-ou d'un plan de quartier peut être subordonnée à un remaniement parcellaire.
+L'approbation d'un plan communal d'affectation des zones, d'un plan spécial ou
+d'un plan de quartier peut être subordonnée à un remaniement parcellaire.
 Rectification de
 limites
 a) Définition et
@@ -771,9 +762,9 @@ introduction de
 la procédure
 
 Art. 31c44) Si l'implantation rationnelle de bâtiments sur un bien-fonds ou un
-groupe de biens-fonds est rendue difficile ou impossible par un tracé
-défavorable des limites, une rectification de limites est ordonnée par le Conseil
-communal, d'office ou à la requête d'un des propriétaires intéressés.
+groupe de biens-fonds est rendue difficile ou impossible par un tracé défavorable
+des limites, une rectification de limites est ordonnée par le Conseil communal,
+d'office ou à la requête d'un des propriétaires intéressés.
 
 b) Conditions
 
@@ -793,11 +784,11 @@ Art. 31e46)
 
 En principe, la compensation s'effectue en nature.
 
-Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15)
+Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15) avec
+effet au 1er mai 2019
+41) Teneur selon L du 10 novembre 1999 (FO 1999 N° 89) et L du 26 mars 2019 (FO 2019 N° 15)
 avec effet au 1er mai 2019
-41) Teneur selon L du 10 novembre 1999 (FO 1999 N° 89) et L du 26 mars 2019 (FO 2019 N°
-15) avec effet au 1er mai 2019
 42) RSN 913.1
 43) Introduit par L du 25 mars 1996 (FO 1996 N° 26) et modifié par L du 26 mars 2019 (FO 2019
 N° 15) avec effet au 1er mai 2019
@@ -818,8 +809,8 @@ conforme à l'affectation de la zone, une pleine indemnité est payée.
 d) Procédure
 
 Art. 31f47) 1Le plan de mutation fait l'objet d'une mise à l'enquête publique par
-un avis publié une fois dans la Feuille officielle et dans les journaux locaux,
-selon l'usage.
+un avis publié une fois dans la Feuille officielle et dans les journaux locaux, selon
+l'usage.
 2
 
 L'avis de la mise à l'enquête publique indique:
@@ -833,16 +824,16 @@ Le projet de plan de mutation est mis à disposition des intéressés auprès de
 l'administration communale jusqu'à l'expiration du délai d'opposition.
 4
 
-L'opposition, dûment motivée, doit être envoyée au Conseil communal dans
-les 30 jours dès la publication dans la Feuille officielle.
+L'opposition, dûment motivée, doit être envoyée au Conseil communal dans les
+30 jours dès la publication dans la Feuille officielle.
 Pour toute mise à l’enquête entre le 7 juillet et le 25 juillet, le délai d’opposition
 échoit le 25 août.
 5
 
-Le délai n’est pas suspendu pendant les vacances judiciaires prévues à
-l’article 145 du code de procédure civile (CPC), du 19 décembre 200848); au
-surplus, la loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 197949), et ses dispositions d’exécution sont applicables par analogie.
+Le délai n’est pas suspendu pendant les vacances judiciaires prévues à l’article
+145 du code de procédure civile (CPC), du 19 décembre 200848); au surplus, la
+loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197949), et
+ses dispositions d’exécution sont applicables par analogie.
 6
 
 7
@@ -853,47 +844,47 @@ opposants.
 8
 
 Une fois la décision entrée en force de chose décidée, les nouvelles limites et
-les nouvelles surfaces sont inscrites au registre foncier sur la base d'un plan
-du géomètre cantonal, à la requête du Conseil communal.
+les nouvelles surfaces sont inscrites au registre foncier sur la base d'un plan du
+géomètre cantonal, à la requête du Conseil communal.
 e) Frais
 
 Art. 31g 1Les plans de mutation sont établis aux frais des intéressés selon le
 tarif en vigueur pour les mensurations cadastrales.
 2
 
-Lorsque la rectification de limites est ordonnée d'office, l'émolument est
-partagé par moitié entre les propriétaires concernés.
+Lorsque la rectification de limites est ordonnée d'office, l'émolument est partagé
+par moitié entre les propriétaires concernés.
 Expropriation
 
 Art. 32 1Les articles 84 et 85, relatifs à l'expropriation matérielle, s'appliquent
 par analogie aux plans cantonaux.
 2
 
-La mention au registre foncier prévue par l'article 85 est inscrite à la requête
-du département et au profit de l'Etat.
+La mention au registre foncier prévue par l'article 85 est inscrite à la requête du
+département et au profit de l'Etat.
 Libération de
 servitudes
 
 Art. 32a50) 1La suppression ainsi que le transfert des servitudes ci-après sont
 considérés comme étant d’utilité publique au sens de l’article 4 de la loi sur
 l’expropriation pour cause d’utilité publique (LEXUP)51):
-a) les servitudes contraires à des prescriptions du droit des constructions ou
-de l'aménagement du territoire;
+a) les servitudes contraires à des prescriptions du droit des constructions ou de
+l'aménagement du territoire;
 47)
 
 Introduit par L du 25 mars 1996 (FO 1996 N° 26) et modifié par L du 26 mars 2019 (FO 2019
 N° 15) avec effet au 1er mai 2019
 48) RS 272
 49) RSN 152.130
-50) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+50) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 51) RSN 710
 
 11
 
 701.0
 b) les servitudes qui font obstacle à une utilisation rationnelle du sol dans
-l’intérêt public, sans qu’un intérêt suffisant du propriétaire du fonds
-dominant le justifie.
+l’intérêt public, sans qu’un intérêt suffisant du propriétaire du fonds dominant
+le justifie.
 Les procédures et l’indemnisation sont régies par la LEXUP.
 
 2
@@ -910,9 +901,9 @@ Avantage
 Art. 3452) 1Est considérée comme un avantage majeur constituant une plusvalue, l'augmentation de valeur d'un bien-fonds consécutive à:
 a) son affectation durable à la zone à bâtir ou à une zone spécifique au sens
 des articles 15 et 18 de la loi fédérale sur l'aménagement du territoire;
-b) son passage de la zone d'utilisation différée à une zone à bâtir ou à une
-zone spécifique au sens des articles 15 et 18 de la loi fédérale sur
-l'aménagement du territoire (nouvelle affectation);
+b) son passage de la zone d'utilisation différée à une zone à bâtir ou à une zone
+spécifique au sens des articles 15 et 18 de la loi fédérale sur l'aménagement
+du territoire (nouvelle affectation);
 c) son changement d’affectation d'une zone à bâtir à un autre type de zone à
 bâtir de plus grande valeur;
 d) l’augmentation conséquente des droits à bâtir d’un bien-fonds sans aucun
@@ -920,12 +911,11 @@ changement d’affectation pour la part dépassant les 50% (densification).
 2
 
 L'augmentation de valeur d'un bien-fonds est la différence présumée entre la
-valeur d'un bien-fonds avec et sans la mesure d’aménagement générant la
-plus-value.
+valeur d'un bien-fonds avec et sans la mesure d’aménagement générant la plusvalue.
 3
 
-Le classement d'un bien-fonds de la zone agricole à la zone d'utilisation
-différée ne constitue pas un avantage majeur.
+Le classement d'un bien-fonds de la zone agricole à la zone d'utilisation différée
+ne constitue pas un avantage majeur.
 Contribution de
 plus-value
 a) Montant
@@ -970,22 +960,21 @@ Lorsque plusieurs personnes sont propriétaires d’un bien-fonds, elles sont
 solidairement obligées.
 3
 
+Le droit de procéder à la taxation se prescrit par cinq ans à compter de l’entrée
+en vigueur de la mesure d’aménagement. Pour la suspension et l’interruption de
+la prescription, la législation fiscale cantonale s’applique par analogie.
 4
 
-Le droit de procéder à la taxation se prescrit par cinq ans à compter de
-l’entrée en vigueur de la mesure d’aménagement. Pour la suspension et
-l’interruption de la prescription, la législation fiscale cantonale s’applique par
-analogie.
 5
 
-La prescription du droit de procéder à la taxation est acquise, dans tous les
-cas, 15 ans après l’entrée en vigueur de la mesure d’aménagement.
+La prescription du droit de procéder à la taxation est acquise, dans tous les cas,
+15 ans après l’entrée en vigueur de la mesure d’aménagement.
 c) Contrat
 
-Art. 36a55) Le canton et les communes peuvent convenir avec les
-propriétaires concernés de régler la compensation complète ou partielle entre
-la contribution de plus-value et l'indemnisation de l'expropriation matérielle
-dues pour leurs biens-fonds concernés par contrat de droit administratif.
+Art. 36a55) Le canton et les communes peuvent convenir avec les propriétaires
+concernés de régler la compensation complète ou partielle entre la contribution
+de plus-value et l'indemnisation de l'expropriation matérielle dues pour leurs
+biens-fonds concernés par contrat de droit administratif.
 
 d) Exigibilité et
 perception
@@ -1008,22 +997,20 @@ a) lors de l'aliénation du bien-fonds; est réputée aliénation tout acte juri
 pouvant donner lieu à la perception d’un impôt sur les gains immobiliers au
 sens des articles 57 et 58 de la loi sur les contributions directes (LCdir), du
 21 mars 200057), même si ce dernier est différé;
-b) lors de la construction du bien-fonds, soit dans les 12 mois qui suivent
-l’entrée en force du permis de construire octroyé pour la première
-construction autorisée sur le bien-fonds considéré.
+b) lors de la construction du bien-fonds, soit dans les 12 mois qui suivent l’entrée
+en force du permis de construire octroyé pour la première construction
+autorisée sur le bien-fonds considéré.
 4
 
-En cas d'aliénation partielle ou d'un échelonnement de la construction du
-bien-fonds, la contribution est due au prorata des surfaces aliénées ou
-construites.
+En cas d'aliénation partielle ou d'un échelonnement de la construction du bienfonds, la contribution est due au prorata des surfaces aliénées ou construites.
 5
 
 Le département peut différer la perception de la contribution ou accorder un
 plan de paiement avec ou sans intérêts de retard par contrat de droit
 administratif aux conditions alternatives suivantes:
 a) la contribution met en péril l'activité économique du débiteur;
-b) la construction est retardée pour des raisons indépendantes de la volonté
-du débiteur.
+b) la construction est retardée pour des raisons indépendantes de la volonté du
+débiteur.
 6
 
 En cas de retard dans le paiement, la créance porte intérêt au taux de 5% l'an
@@ -1032,10 +1019,12 @@ e) Dispense
 
 Art. 37a58) 1Le département peut dispenser une collectivité publique de la
 contribution de plus-value si le bien-fonds dont elle est propriétaire est affecté
+en zone d’utilité publique ou en zone à bâtir à constructibilité restreinte.
+
 55)
 
 Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 57) RSN 631.0
 58) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 56)
@@ -1043,7 +1032,6 @@ Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 13
 
 701.0
-en zone d’utilité publique ou en zone à bâtir à constructibilité restreinte.
 Si le montant de la plus-value n’atteint pas au moins 10'000 francs, le
 département peut renoncer à prélever la contribution de plus-value pour les
 propriétaires concernés.
@@ -1077,16 +1065,16 @@ d'aménagement est réputée inconvénient majeur lorsqu'elle équivaut à une
 expropriation matérielle.
 2
 
-Le déclassement à la zone agricole ou à toute autre zone non constructible
-d'un bien-fonds affecté à la zone d'utilisation différée ne constitue pas un
+Le déclassement à la zone agricole ou à toute autre zone non constructible d'un
+bien-fonds affecté à la zone d'utilisation différée ne constitue pas un
 inconvénient majeur équivalant à une expropriation matérielle s’il n’était pas
 affecté à la zone à bâtir dans les 15 années qui précèdent son déclassement.
 3
 
 Le déclassement d'un bien-fonds de la zone à bâtir à la zone d'utilisation
 différée ne peut constituer un inconvénient majeur équivalant à une
-expropriation matérielle que s'il dure plus de 15 ans ou s'il est déclassé en
-zone agricole ou en zone non constructible dans le même délai.
+expropriation matérielle que s'il dure plus de 15 ans ou s'il est déclassé en zone
+agricole ou en zone non constructible dans le même délai.
 4
 
 Les cas de non classement ne sont pas des inconvénients majeurs pouvant
@@ -1115,10 +1103,12 @@ financiers
 Art. 4062) Il est créé un fonds cantonal d'aménagement du territoire, alimenté
 par le produit de la contribution de plus-value.
 
+b) Affectation
+
 59)
 
 Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 61) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 62) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 60)
@@ -1126,8 +1116,6 @@ Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 14
 
 701.0
-b) Affectation
-
 Art. 4163)
 
 1
@@ -1136,18 +1124,17 @@ Le fonds participe:
 
 a) aux dépenses imposées à l'Etat et aux communes dans le cadre des
 procédures d'expropriation matérielle au sens de la présente loi;
-abis) aux dépenses convenues par l'Etat et les communes avec les
-propriétaires dans le cadre d'un contrat de droit administratif réglant la
-compensation entre la contribution de plus-value et l'indemnisation de
-l'expropriation matérielle;
+abis) aux dépenses convenues par l'Etat et les communes avec les propriétaires
+dans le cadre d'un contrat de droit administratif réglant la compensation entre
+la contribution de plus-value et l'indemnisation de l'expropriation matérielle;
 b) à la prise en charge d'intérêts de fonds empruntés par des exploitants pour
 l'achat de terres agricoles à des prix non spéculatifs;
 c) à d'autres mesures d'aménagement prises par le canton ou les communes
 qui visent à assurer le respect des principes de l'article 3 LAT64).
 2
 
-Sauf convention contraire ou cas particulier, le taux de la participation du
-fonds pour les cas de l’alinéa 1, lettre a, est de:
+Sauf convention contraire ou cas particulier, le taux de la participation du fonds
+pour les cas de l’alinéa 1, lettre a, est de:
 a) 100% lors d’une révision générale du plan d’affectation des zones adoptée
 par le Conseil général dans les 5 ans dès l’approbation du plan directeur
 cantonal par le Conseil fédéral ainsi que dans les cas prévus à l’article 38,
@@ -1179,34 +1166,39 @@ Plans d’affectation
 communaux
 
 Art. 4366) 1Les communes élaborent leurs plans d'affectation dans le cadre du
-plan directeur cantonal et du projet de territoire, en concordance avec les
-autres plans et mesures communales, régionales et cantonales.
+plan directeur cantonal et du projet de territoire, en concordance avec les autres
+plans et mesures communales, régionales et cantonales.
 Sont des plans d’affectation communaux:
 
 2
 
 a) le plan d’aménagement local;
 b) les plans spéciaux;
+c) les plans d'alignement;
 63)
 
-Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 RS 700
 65) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-66) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N°
-15) avec effet au 1er mai 2019
+66) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
+avec effet au 1er mai 2019
 64)
 
 15
 
 701.0
-c) les plans d'alignement;
 d) les plans de quartier et de lotissement;
 e) les plans d’équipement.
+3
+
+Les règlements font partie intégrante des plans; ils sont adoptés, modifiés ou
+abrogés selon la procédure prévue par les articles 89 et suivants ainsi que 102
+et suivants.
 Politique foncière
 des communes
 
-Art. 43a67) 1Les communes œuvrent en faveur de la réalisation effective de
-leur planification par une politique foncière adaptée aux circonstances.
+Art. 43a67) 1Les communes œuvrent en faveur de la réalisation effective de leur
+planification par une politique foncière adaptée aux circonstances.
 2
 
 Les communes adoptent des mesures afin de garantir la disponibilité du sol,
@@ -1230,8 +1222,8 @@ d'équipement (art. 112).
 4
 
 L'autorité communale peut prévoir l'établissement d'un plan directeur de
-quartier préalablement à tout plan de quartier au sens des articles 79 et
-suivants lorsque la surface concernée dépasse 10.000 m2.
+quartier préalablement à tout plan de quartier au sens des articles 79 et suivants
+lorsque la surface concernée dépasse 10.000 m2.
 5
 
 Lorsque l'autorité communale prévoit l'établissement d'un tel plan, son
@@ -1241,14 +1233,14 @@ Section 2
 Plan d'aménagement local69)
 Définition
 
-Art. 4570) 1Le plan d'aménagement local (PAL) règle le mode d'utilisation du
-sol de l’ensemble du territoire communal.
+Art. 4570) 1Le plan d'aménagement local (PAL) règle le mode d'utilisation du sol
+de l’ensemble du territoire communal.
 2
 
 Il divise en différentes zones l'ensemble du territoire de la commune et
 détermine des périmètres, des alignements et des objets pour assurer son
-développement rationnel et harmonieux, ainsi que pour préserver la
-biodiversité, le caractère des anciens quartiers et l'aspect de certains sites.
+développement rationnel et harmonieux, ainsi que pour préserver la biodiversité,
+le caractère des anciens quartiers et l'aspect de certains sites.
 Contenu
 
 Art. 4671)
@@ -1261,19 +1253,12 @@ a) le plan communal d’affectation des zones et ses géodonnées;
 b) le règlement communal d’affectation des zones;
 c) le programme d'équipement;
 d) le rapport sur l’aménagement.
-La commune délimite sur son plan communal d’affectation des zones le
-contenu contraignant et reporte les contenus informatifs et indicatifs.
-2
-
-Le plan communal d’affectation des zones et ses géodonnées sont établis sur
-la base des directives cantonales.
-3
 
 67)
 
-Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N°
-15) avec effet au 1er mai 2019
+Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
+avec effet au 1er mai 2019
 69) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 70) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 71) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
@@ -1282,6 +1267,14 @@ Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 201
 16
 
 701.0
+La commune délimite sur son plan communal d’affectation des zones le
+contenu contraignant et reporte les contenus informatifs et indicatifs.
+2
+
+Le plan communal d’affectation des zones et ses géodonnées sont établis sur
+la base des directives cantonales.
+3
+
 Dans le cadre de l’élaboration de leur PAL, le canton peut exiger des
 communes qu’elles établissent préalablement ou parallèlement d’autres
 documents, en particulier un projet de territoire et des plans directeurs
@@ -1314,8 +1307,8 @@ assurée.
 2
 
 La disponibilité des terrains à bâtir est juridiquement assurée lorsque la
-commune a l'assurance légale ou contractuelle qu'elles seront construites
-dans les 10 ans.
+commune a l'assurance légale ou contractuelle qu'elles seront construites dans
+les 10 ans.
 3
 
 Pour assurer la disponibilité des terrains à bâtir, les communes peuvent
@@ -1334,26 +1327,24 @@ Art. 47b74) 1La commune dispose d’un droit d’emption légal qui est considé
 comme étant d’utilité publique au sens de l’article 4 de la loi sur l’expropriation
 pour cause d’utilité publique (LEXUP) sur tous les biens-fonds ou parties de
 ceux-ci qui sont affectés à un secteur stratégique reconnu par le plan directeur
-cantonal et qui ne sont pas construits ou utilisés conformément à leur
-affectation ou à un secteur communal au sens de l’article 59, alinéa 2, lettres q
-et r, de la présente loi et qui ne sont pas utilisés conformément à leur
-affectation:
+cantonal et qui ne sont pas construits ou utilisés conformément à leur affectation
+ou à un secteur communal au sens de l’article 59, alinéa 2, lettres q et r, de la
+présente loi et qui ne sont pas utilisés conformément à leur affectation:
 a) dans les 10 ans suivant la date d’entrée en vigueur d’une zone ou d’un
 périmètre délimitant un secteur stratégique ou un secteur communal hors
 d’un pôle de développement économique;
-b) dans les 5 ans suivant la date d’entrée en vigueur d’une zone ou d’un
-périmètre délimitant un pôle de développement économique.
-
 72)
 
 Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 74) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 73)
 
 17
 
 701.0
+b) dans les 5 ans suivant la date d’entrée en vigueur d’une zone ou d’un
+périmètre délimitant un pôle de développement économique.
 2
 
 Ce droit est mentionné au registre foncier à la demande du service avant la
@@ -1367,24 +1358,24 @@ responsable de ce retard.
 
 Après avoir mis en demeure la commune d'exercer le droit d'emption légal, le
 canton peut l’exercer à sa place.
-Lorsque l’autorité souhaite faire usage de son droit d’emption, elle
-communique au propriétaire son offre d’acquérir tout ou partie du bien-fonds
-au prix et conditions fixés par elle; à défaut d’acceptation de l’offre, l’autorité
-peut acquérir le bien-fonds par voie d’expropriation selon la procédure régie
-par les dispositions du droit cantonal sur l’expropriation.
+Lorsque l’autorité souhaite faire usage de son droit d’emption, elle communique
+au propriétaire son offre d’acquérir tout ou partie du bien-fonds au prix et
+conditions fixés par elle; à défaut d’acceptation de l’offre, l’autorité peut acquérir
+le bien-fonds par voie d’expropriation selon la procédure régie par les
+dispositions du droit cantonal sur l’expropriation.
 5
 
 Le bien-fonds acquis par l’autorité est voué à la construction dans un délai
-raisonnable; il est en principe transféré à un tiers avec un droit de réméré ou
-par un droit de superficie avec l'obligation contractuelle de construire dans un
-bref délai.
+raisonnable; il est en principe transféré à un tiers avec un droit de réméré ou par
+un droit de superficie avec l'obligation contractuelle de construire dans un bref
+délai.
 6
 
 Droits de
 préemption légaux
 
-Art. 47c75) 1Dès l’entrée en vigueur d’une zone ou d’un périmètre délimitant
-un secteur stratégique reconnu par le plan directeur cantonal ou un secteur
+Art. 47c75) 1Dès l’entrée en vigueur d’une zone ou d’un périmètre délimitant un
+secteur stratégique reconnu par le plan directeur cantonal ou un secteur
 communal au sens de l’article 59, alinéa 2, lettres q et r, de la présente loi, la
 commune dispose d'un droit de préemption légal en cas de transfert d'un bienfonds ou d'un droit immobilier situé dans la zone ou le périmètre.
 Le canton dispose du même droit si la commune ne l’exerce pas.
@@ -1411,30 +1402,30 @@ contractuels
 Art. 47d76) 1La commune peut conclure avec les propriétaires fonciers des
 contrats de droit administratif prévoyant une obligation de construire dans un
 délai maximum de 10 ans, ainsi que d’autres conditions, notamment:
-a) la fixation des modalités et des garanties de financement de l’équipement
-des biens-fonds mis en zone à bâtir (contrat d’équipement);
-b) l’inscription au registre foncier d'un droit d’emption en faveur de la
-commune ou du canton si les biens-fonds ne sont pas construits à
-l’échéance du délai;
+a) la fixation des modalités et des garanties de financement de l’équipement des
+biens-fonds mis en zone à bâtir (contrat d’équipement);
+b) l’inscription au registre foncier d'un droit d’emption en faveur de la commune
+ou du canton si les biens-fonds ne sont pas construits à l’échéance du délai;
 c) la fixation des modalités et des conséquences financières d'un retour à la
 zone agricole en cas de non construction.
 2
 
-Le canton peut également conclure de tels contrats pour les planifications
-dont il a la charge.
-Le canton peut refuser la sanction d’une zone à bâtir dont la disponibilité ne
-serait pas juridiquement garantie par une obligation de construire contractuelle.
-3
+Le canton peut également conclure de tels contrats pour les planifications dont
+il a la charge.
 
 75)
 76)
 
 18
 
-Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 
 701.0
+Le canton peut refuser la sanction d’une zone à bâtir dont la disponibilité ne
+serait pas juridiquement garantie par une obligation de construire contractuelle.
+3
+
 Mise en zone pour
 un projet
 particulier
@@ -1466,17 +1457,16 @@ Le Conseil d’Etat fixe les exigences auxquelles doivent répondre les quartier
 durables.
 2
 
-Les quartiers durables bénéficient d’un bonus de 20% par rapport aux
-mesures d’utilisation du sol maximales définies par le plan communal
-d’affectation des zones lorsqu’ils réservent:
+Les quartiers durables bénéficient d’un bonus de 20% par rapport aux mesures
+d’utilisation du sol maximales définies par le plan communal d’affectation des
+zones lorsqu’ils réservent:
 3
 
 a) entre 25% et 50% de la surface utile principale pour des logements à loyer
 modéré, des appartements avec encadrement pour personnes âgées ou
-d’autres offres permettant de renforcer la mixité sociale et
-intergénérationelle;
-b) ou au minimum 25% de la surface utile principale pour des logements à
-loyer abordable reconnus d’utilité publique.
+d’autres offres permettant de renforcer la mixité sociale et intergénérationelle;
+b) ou au minimum 25% de la surface utile principale pour des logements à loyer
+abordable reconnus d’utilité publique.
 Le bonus pour les quartiers durables n’est pas cumulable avec celui octroyé
 par la loi cantonale sur l'énergie.
 4
@@ -1487,8 +1477,8 @@ Le département se prononce sur la demande de bonus et sur le calcul des
 critères d'implantation et de dimensionnement selon la procédure prévue en
 matière de dérogations par la loi sur les constructions.
 Les mesures d'incitation mentionnées à l’alinéa 3 peuvent être fixées dans le
-règlement d'aménagement communal, ainsi que dans un plan spécial ou un
-plan de quartier.
+règlement d'aménagement communal, ainsi que dans un plan spécial ou un plan
+de quartier.
 6
 
 Zone d'utilité
@@ -1504,31 +1494,32 @@ d'expropriation
 Art. 5079) La sanction du plan communal d’affectation des zones confère à la
 commune le droit d'exproprier pour cause d'utilité publique tous les droits
 immobiliers que des tiers ont sur les biens-fonds situés dans cette zone ainsi
-que sur les biens-fonds nécessaires à la réalisation des équipements et de
-l’infrastructure de la zone.
+
 77)
 
 Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 79) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 78)
 
 19
 
 701.0
+que sur les biens-fonds nécessaires à la réalisation des équipements et de
+l’infrastructure de la zone.
 c) Droit de
 préemption
 
 Art. 5180) 1Dans les zones d'utilité publique, la commune dispose d'un droit de
 préemption légal en cas de transfert d'un immeuble ou d'un droit immobilier.
-Le canton dispose du même droit pour des projets d’importance cantonale si
-la commune ne l’exerce pas.
+Le canton dispose du même droit pour des projets d’importance cantonale si la
+commune ne l’exerce pas.
 2
 
 3
 
-La commune doit faire mentionner au registre foncier l'inclusion d'un
-immeuble dans une zone d'utilité publique.
+La commune doit faire mentionner au registre foncier l'inclusion d'un immeuble
+dans une zone d'utilité publique.
 4
 
 Le conservateur du registre foncier doit mettre la commune et le canton en
@@ -1566,8 +1557,8 @@ traditionnellement dispersé et les zones de maintien de l'habitat rural ainsi q
 l'extraction de matériaux et les décharges.
 3
 
-Les frais d'équipement sont à la seule charge du propriétaire en dérogation
-aux articles 109 et suivants.
+Les frais d'équipement sont à la seule charge du propriétaire en dérogation aux
+articles 109 et suivants.
 Zones agricole et
 viticole
 a) Définition
@@ -1577,36 +1568,37 @@ ce type d'exploitation et aux bâtiments qui y sont liés.
 2
 
 La production maraîchère et horticole ainsi que les productions animales
-intensives liées à une entreprise agricole sont assimilées à l'exploitation
-agricole dans la mesure où elles sont essentiellement tributaires du sol.
+intensives liées à une entreprise agricole sont assimilées à l'exploitation agricole
+dans la mesure où elles sont essentiellement tributaires du sol.
 3
 
 Les productions animales intensives sont considérées comme essentiellement
 tributaires du sol si l’exploitation ou la communauté d'exploitation partielle ou
 complète couvre au moins 70% de ses besoins en matières sèches par sa
 propre production selon les normes en vigueur.
-b) Constructions
-autorisées
 
 80)
 
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N°
-15) avec effet au 1er mai 2019
-81) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
+avec effet au 1er mai 2019
+81) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 82) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 83) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-84) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+84) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 
 20
 
 701.0
+b) Constructions
+autorisées
+
 Art. 55 1Dans la zone agricole sont seuls admis les bâtiments qui servent à
 l'exploitation agricole ou qui répondent au besoin de l'exploitant et de sa famille
 en matière de logement.
 2
 
-Les constructions conformes à la zone viticole sont définies à l'article 7 de la
-loi sur la viticulture.
+Les constructions conformes à la zone viticole sont définies à l'article 7 de la loi
+sur la viticulture.
 3
 
 L'architecture des bâtiments s'harmonisera, dans toute la mesure du possible,
@@ -1640,8 +1632,8 @@ L’abrogation des zones réservées avant l’échéance de leur durée de vali
 doit suivre la procédure prévue pour leur adoption.
 4
 
-A l’échéance de leur durée, le Conseil d'Etat constate que la zone réservée
-est caduque, sans autre procédure (art. 98).
+A l’échéance de leur durée, le Conseil d'Etat constate que la zone réservée est
+caduque, sans autre procédure (art. 98).
 5
 
 Protection des
@@ -1667,7 +1659,7 @@ Art. 5889)
 85)
 
 Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 87) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 88) Introduit par L du 25 mars 1996 (FO 1996 N° 26) et modifié par L du 26 mars 2019 (FO 2019
 N° 15) avec effet au 1er mai 2019
@@ -1703,8 +1695,8 @@ Art. 58b91) 1Les communes définissent, puis prennent les mesures qui
 s’imposent conformément aux directives cantonales.
 2
 
-Elles complètent, en association avec le canton, les cartes de dangers pour
-les projets importants et extensions de la zone à bâtir.
+Elles complètent, en association avec le canton, les cartes de dangers pour les
+projets importants et extensions de la zone à bâtir.
 c) plan
 d’affectation
 
@@ -1713,15 +1705,15 @@ délimités dans les cartes de dangers, sont reportés sur le plan communal
 d’affectation des zones.
 2
 
-Sur la base des cartes de dangers, les secteurs exposés aux dangers
-naturels sont classés en cinq catégories:
+Sur la base des cartes de dangers, les secteurs exposés aux dangers naturels
+sont classés en cinq catégories:
 a) secteur de danger élevé;
 b) secteur de danger moyen;
 c) secteur de danger faible;
 d) secteur de danger résiduel;
 e) secteur indicatif de danger.
-Ils constituent des mesures particulières superposées à l’affectation de base
-et soumis à une réglementation particulière.
+Ils constituent des mesures particulières superposées à l’affectation de base et
+soumis à une réglementation particulière.
 3
 
 d) financement
@@ -1738,20 +1730,20 @@ a) l’ouvrage augmente la sécurité de zones habitées et d’objets sensibles
 présentant un risque trop élevé;
 b) il existe une utilisation du sol digne de protection, et présentant un intérêt
 public prépondérant;
-c) les priorités d’intervention ont été fixées en fonction de l’ampleur des
-risques.
+c) les priorités d’intervention ont été fixées en fonction de l’ampleur des risques.
 Dispositions du
 plan
 
-Art. 5994) 1Le plan communal d’affectation des zones et son règlement
-doivent contenir les dispositions suivantes:
-
+Art. 5994) 1Le plan communal d’affectation des zones et son règlement doivent
+contenir les dispositions suivantes:
 90)
 
-Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 92) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 93) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+94) Teneur selon L du 25 mars 1996 (FO 1996 N° 26), L du 6 novembre 2012 (FO 2012 N° 46) et
+L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 91)
 
 22
@@ -1775,11 +1767,10 @@ c) les dimensions des constructions telles que hauteur et nombre d'étages,
 longueur et largeur;
 d) le degré de mixité des fonctions dans les différentes zones;
 e) la répartition déterminée entre les locaux commerciaux ou administratifs et
-les locaux d'habitation devant être respectée lors de la construction ou
-d'une transformation importante d'immeubles situés au centre de la localité;
+les locaux d'habitation devant être respectée lors de la construction ou d'une
+transformation importante d'immeubles situés au centre de la localité;
 f) l'importance des résidences secondaires;
-g) la part de logements à loyer modéré ou abordable reconnus d’utilité
-publique;
+g) la part de logements à loyer modéré ou abordable reconnus d’utilité publique;
 h) le trafic individuel motorisé et les places de stationnement;
 i) les prestations des services publics dues en dehors de la zone à bâtir;
 j) la sauvegarde de l'aspect des localités et des sites;
@@ -1787,8 +1778,8 @@ k) des périmètres regroupant des terrains affectés à des zones différentes 
 dans lesquels des dispositions particulières communes sont applicables;
 l) les alignements et périmètres d'évolution;
 m) la part des surfaces utiles secondaires par bâtiment;
-n) l'obligation, en zones soumises à des règles de protection des sites bâtis,
-de rendre les constructions conformes aux règles spécifiques d'esthétique
+n) l'obligation, en zones soumises à des règles de protection des sites bâtis, de
+rendre les constructions conformes aux règles spécifiques d'esthétique
 lorsque des travaux sont entrepris sur lesdites constructions;
 o) les types d’habitation;
 p) la part d’appartements avec encadrement pour personnes âgées;
@@ -1798,16 +1789,15 @@ r) les secteurs dans lesquels la part de logements à loyer modéré ou
 abordables reconnus d’utilité publique est prévue.
 3
 
-A défaut de dispositions dans le plan d'aménagement, l'ordre des
-constructions est non contigu, la hauteur est une hauteur de façade de
-20 mètres au maximum (mesurée en cas de toit incliné sur la plus haute
-façade à la gouttière et en cas de toit plat sur la plus haute façade) et la
-longueur maximum est de 55 mètres (100 mètres dans les zones industrielles).
-94)
+A défaut de dispositions dans le plan d'aménagement, l'ordre des constructions
+est non contigu, la hauteur est une hauteur de façade de 20 mètres au maximum
+(mesurée en cas de toit incliné sur la plus haute façade à la gouttière et en cas
+de toit plat sur la plus haute façade) et la longueur maximum est de 55 mètres
+(100 mètres dans les zones industrielles).
 
-Teneur selon L du 25 mars 1996 (FO 1996 N° 26), L du 6 novembre 2012 (FO 2012 N° 46)
-et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-95) RS 814.01
+95)
+
+RS 814.01
 
 23
 
@@ -1821,8 +1811,8 @@ Art. 6096) 1Les communes réexaminent périodiquement, en général tous les
 quinze ans, leur PAL et l'adaptent si nécessaire aux besoins nouveaux.
 2
 
-A défaut, le Conseil d'Etat invite la commune à procéder à cette adaptation
-dans un délai convenable.
+A défaut, le Conseil d'Etat invite la commune à procéder à cette adaptation dans
+un délai convenable.
 Art. 6197)
 
 Constructions ou
@@ -1834,8 +1824,8 @@ Art. 6298) 1Pour tout projet de construction ou d'installation hors de la zone �
 bâtir, le département rend une décision spéciale.
 2
 
-Le département se prononce sur la conformité du projet à l'affection de la
-zone.
+Le département se prononce sur la conformité du projet à l'affection de la zone.
+
 L’autorité communale ne peut délivrer des autorisations de construire qu’avec
 une décision spéciale favorable du département.
 3
@@ -1857,9 +1847,9 @@ c) Constructions
 ou installations
 illicites
 
-Art. 64 Le département peut contraindre le propriétaire à démolir ou à
-modifier à ses frais toute construction ou installation réalisée sans son
-approbation ou en violation de sa décision.
+Art. 64 Le département peut contraindre le propriétaire à démolir ou à modifier
+à ses frais toute construction ou installation réalisée sans son approbation ou en
+violation de sa décision.
 
 d) Emoluments
 
@@ -1874,31 +1864,29 @@ réglementent une partie du territoire communal en fixant des conditions
 détaillées d'urbanisme, d'implantation et de construction.
 2
 
-Ils permettent de régler des problèmes particuliers de planification,
-notamment l'aménagement et la construction de quartiers, de friches, de
-projets immobiliers d'envergure, de projets de développement économique,
-des centres d'achat, d'exploitation des gisements de matériaux, des décharges
-et des manèges équestres.
+Ils permettent de régler des problèmes particuliers de planification, notamment
+l'aménagement et la construction de quartiers, de friches, de projets immobiliers
+d'envergure, de projets de développement économique, des centres d'achat,
+d'exploitation des gisements de matériaux, des décharges et des manèges
+équestres.
+Elaboration
 
 96)
 
 Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 Abrogé par L du 25 mars 1996 (FO 1996 N° 26)
-98) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et L du
-26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+98) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et L du 26
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 99) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 6 novembre 2012 (FO 2012 N° 46)
-avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai
-2019
+avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 100) Introduit par L du 25 mars 1996 (FO 1996 N° 26)
-101) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15)
-avec effet au 1er mai 2019
+101) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15) avec
+effet au 1er mai 2019
 97)
 
 24
 
 701.0
-Elaboration
-
 Art. 66102) 1Le plan communal d’affectation des zones peut délimiter des
 périmètres où des plans spéciaux seront établis avant toute construction.
 2
@@ -1923,12 +1911,12 @@ distances à la limite et entre bâtiments, ainsi que les questions d'équipemen
 des terrains.
 3
 
-Ils peuvent incorporer des dispositions du même type que celles figurant à
-titre facultatif dans le règlement d'aménagement (art. 59, al. 2).
+Ils peuvent incorporer des dispositions du même type que celles figurant à titre
+facultatif dans le règlement d'aménagement (art. 59, al. 2).
 4
 
-Les dérogations doivent respecter les objectifs et principes d'aménagement
-de ce plan et les principes applicables à l'extension des zones à bâtir.
+Les dérogations doivent respecter les objectifs et principes d'aménagement de
+ce plan et les principes applicables à l'extension des zones à bâtir.
 5
 
 Le plan spécial est composé des éléments contraignant suivants:
@@ -1938,9 +1926,9 @@ b) le règlement du plan spécial.
 Regroupement
 des constructions
 
-Art. 68104) 1Le regroupement des constructions est autorisé pour autant que
-les mesures d'utilisation du sol soient respectées en considérant l'ensemble
-des terrains compris dans le périmètre du plan spécial.
+Art. 68104) 1Le regroupement des constructions est autorisé pour autant que les
+mesures d'utilisation du sol soient respectées en considérant l'ensemble des
+terrains compris dans le périmètre du plan spécial.
 2
 
 Dans ce cas, l'interdiction de construire frappant tout ou partie d'un bien-fonds
@@ -1968,24 +1956,24 @@ locaux de vente accessibles au public.
 
 Ils font l'objet d'un plan spécial.
 
-L'élaboration d’un plan spécial incluant une notice d'impact sur
-l'environnement est également obligatoire pour les constructions destinées à la
+L'élaboration d’un plan spécial incluant une notice d'impact sur l'environnement
+est également obligatoire pour les constructions destinées à la vente au détail
 4
 
 102) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 103) Teneur selon L du 25 mars 1996 (FO 1996 N° 26), L du 6 novembre 2012 (FO 2012 N° 46)
 
-avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai
-2019
+avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 104) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) et L du 26 mars 2019 (FO 2019 N° 15)
+
 avec effet au 1er mai 2019
 105) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 
 25
 
 701.0
-vente au détail ou transformées à cet effet générant plus de 2'000
-déplacements par jour ou 400 camions.
+ou transformées à cet effet générant plus de 2'000 déplacements par jour ou
+400 camions.
 b) Frais
 d'infrastructure
 
@@ -1994,8 +1982,8 @@ circulations, aux accès, aux places de parc, aux véhicules et à l'intégratio
 site doivent être respectées.
 2
 
-Les frais d'équipement sont à la seule charge du propriétaire en dérogation
-aux articles 109 et suivants.
+Les frais d'équipement sont à la seule charge du propriétaire en dérogation aux
+articles 109 et suivants.
 Le 90% des places de stationnement doivent être prévues en ouvrages, c’està-dire soit en sous-sol soit dans le corps des bâtiments du centre d’achat.
 3
 
@@ -2006,8 +1994,8 @@ construire
 
 Art. 70a107) 1Le plan spécial ou une partie de celui-ci a valeur de permis de
 construire, en sanction préalable ou définitive, lorsqu’il est complété par les
-documents prescrits par la loi sur les constructions pour une demande de
-permis de construire.
+documents prescrits par la loi sur les constructions pour une demande de permis
+de construire.
 2
 
 Le Conseil communal est l'autorité compétente pour délivrer le permis de
@@ -2019,8 +2007,8 @@ construire doit être présentée pour chaque projet de construction.
 
 Pendant l’enquête publique, les limites extérieures des constructions et
 installations projetées doivent être marquées sur le terrain par la pose de
-perches-gabarits ou par tout autre moyen adéquat conformément à la
-législation sur les constructions.
+perches-gabarits ou par tout autre moyen adéquat conformément à la législation
+sur les constructions.
 4
 
 Section 4
@@ -2051,10 +2039,10 @@ Principes
 
 Art. 73109) 1En établissant les plans d'alignement, les autorités compétentes
 tiennent compte en particulier:
-106) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+106) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 107) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 108) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre
-109) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+109) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 
 26
 
@@ -2076,17 +2064,16 @@ doivent observer les constructions par rapport aux voies de communications.
 
 Les plans d'alignement peuvent contenir:
 
-a) l'obligation d'élever les façades sur les limites ou dans la bande
-d'implantation fixée par le plan (alignement obligatoire);
+a) l'obligation d'élever les façades sur les limites ou dans la bande d'implantation
+fixée par le plan (alignement obligatoire);
 b) une limite secondaire réservée aux petites constructions telles que garages,
 annexes et places de stationnement (alignement secondaire);
-c) les principes d'aménagement des espaces compris entre les constructions
-et les voies de communication;
+c) les principes d'aménagement des espaces compris entre les constructions et
+les voies de communication;
 d) le tracé, la largeur et le niveau des chaussées, des trottoirs, des passages
-pour piétons, des passages souterrains, des ouvrages antibruit, des
-éléments de modération du trafic, ainsi que tout élément lié aux routes (plan
-routier); dans un tel cas, la procédure du permis de construire ne s'applique
-pas.
+pour piétons, des passages souterrains, des ouvrages antibruit, des éléments
+de modération du trafic, ainsi que tout élément lié aux routes (plan routier);
+dans un tel cas, la procédure du permis de construire ne s'applique pas.
 3
 
 Les plans d'alignement déterminent, le cas échéant, dans quelle mesure les
@@ -2119,22 +2106,20 @@ existantes
 Art. 76 1Le cas des immeubles protégés par arrêté du Conseil d'Etat est réglé
 par les articles 19 et suivants de la loi sur la protection des monuments et des
 sites.
-
-110) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014, L du 6
-
-novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO
-2019 N° 15) avec effet au 1er mai 2019
-111) Teneur selon L du 25 mars 1996 (FO 1996 N° 26), L du 6 novembre 2012 (FO 2012 N° 46)
-avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai
-2019
-
-27
-
-701.0
 2
 
 Les constructions existantes frappées par un alignement peuvent être
 entretenues ou réparées.
+110) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014, L du 6
+
+novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019
+N° 15) avec effet au 1er mai 2019
+111) Teneur selon L du 25 mars 1996 (FO 1996 N° 26), L du 6 novembre 2012 (FO 2012 N° 46)
+avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+
+27
+
+701.0
 c) Transformations et
 agrandissements
 
@@ -2160,8 +2145,8 @@ dérogation.
 Utilité publique
 
 Art. 78 1La sanction du plan d'alignement confère à l'Etat ou à la commune le
-droit d'exproprier pour cause d'utilité publique tous les droits immobiliers que
-les tiers ont sur les terrains frappés par ce plan.
+droit d'exproprier pour cause d'utilité publique tous les droits immobiliers que les
+tiers ont sur les terrains frappés par ce plan.
 2
 
 Les plans d'alignement sont déclarés d'utilité publique.
@@ -2177,12 +2162,12 @@ environnement bâti et non bâti.
 
 Ils ne peuvent pas déroger aux prescriptions prévues par le plan communal
 d’affectation des zones, sous réserve de la réglementation communale relative
-à la longueur maximale des constructions et aux types d’habitation dans les
-cas prévus à l’alinéa 3.
+à la longueur maximale des constructions et aux types d’habitation dans les cas
+prévus à l’alinéa 3.
 3
 
-Dans des cas particuliers, ils peuvent déroger aux types d'habitation prévus
-par le plan communal d’affectation des zones pour autant que ceux-ci soient
+Dans des cas particuliers, ils peuvent déroger aux types d'habitation prévus par
+le plan communal d’affectation des zones pour autant que ceux-ci soient
 respectés de manière prépondérante et que le plan de quartier prévoie une
 densification maximale du quartier.
 4
@@ -2194,16 +2179,18 @@ correspondante seront appliquées vis-à-vis des parcelles limitrophes.
 Regroupement
 des constructions
 
-Art. 80 Le regroupement des constructions est autorisé aux mêmes
-conditions que pour les plans spéciaux (art. 68).
+Art. 80 Le regroupement des constructions est autorisé aux mêmes conditions
+que pour les plans spéciaux (art. 68).
 
 Contenu
 
 Art. 81 Le plan de quartier contient obligatoirement les dispositions suivantes:
-112) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et L du
+a) le périmètre dans lequel il s'applique;
 
-26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-113) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+112) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et L du 26
+
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+113) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 114) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) et L du 26 mars 2019 (FO 2019 N° 15)
 
 avec effet au 1er mai 2019
@@ -2211,7 +2198,6 @@ avec effet au 1er mai 2019
 28
 
 701.0
-a) le périmètre dans lequel il s'applique;
 b) l'implantation des bâtiments et le périmètre d'évolution des constructions;
 c) l'emplacement et les dimensions des espaces verts communautaires;
 d) l'équipement;
@@ -2219,10 +2205,10 @@ e) le volume des constructions qui devra former une unité architecturale.
 Elaboration
 
 Art. 82115) 1Les plans de quartier peuvent être élaborés par une commune ou
-par un ou plusieurs propriétaires, pour des terrains d'une surface de 3000 m2
-au moins.
-Le plan communal d’affectation des zones peut délimiter des périmètres où
-des plans de quartier seront établis avant toute construction.
+par un ou plusieurs propriétaires, pour des terrains d'une surface de 3000 m2 au
+moins.
+Le plan communal d’affectation des zones peut délimiter des périmètres où des
+plans de quartier seront établis avant toute construction.
 2
 
 3
@@ -2252,8 +2238,7 @@ lotissement
 permis de
 construire
 
-Art. 83a116) 1Le plan de quartier et le plan de lotissement ou une partie de
-ceux-ci ont valeur de permis de construire en sanction préalable ou définitive,
+Art. 83a116) 1Le plan de quartier et le plan de lotissement ou une partie de ceuxci ont valeur de permis de construire en sanction préalable ou définitive,
 lorsqu’ils sont complétés par les documents prescrits par la loi sur les
 constructions pour une demande de permis de construire.
 2
@@ -2262,34 +2247,34 @@ Le Conseil communal est l'autorité compétente pour délivrer le permis de
 construire en sanction définitive lorsque le plan de quartier ou de lotissement
 vaut sanction préalable.
 Si l’exécution du projet n’a pas commencé dans les 4 ans dès la sanction du
-plan de quartier ou du plan de lotissement équivalant à un permis de
-construire, une demande de permis de construire doit être présentée pour
-chaque projet de construction.
+plan de quartier ou du plan de lotissement équivalant à un permis de construire,
+une demande de permis de construire doit être présentée pour chaque projet de
+construction.
 3
 
 Pendant l’enquête publique, les limites extérieures des constructions et
 installations projetées doivent être marquées sur le terrain par la pose de
-perches-gabarits ou par tout autre moyen adéquat conformément à la
-législation sur les constructions.
+perches-gabarits ou par tout autre moyen adéquat conformément à la législation
+sur les constructions.
 4
 
-115) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et L du
-
-26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-116) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-
-29
-
-701.0
 Section 6
 Expropriation
 Expropriation
 matérielle
 a) Principe
 
+115) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et L du 26
+
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+116) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+
+29
+
+701.0
 Art. 84117) 1Les restrictions de la propriété privée résultant des plans
-communaux d'affectation des zones donnent lieu à indemnité si, par leurs
-effets, elles équivalent à une expropriation.
+communaux d'affectation des zones donnent lieu à indemnité si, par leurs effets,
+elles équivalent à une expropriation.
 2
 
 Les autorités prévues par la loi sur l'expropriation pour cause d'utilité publique
@@ -2312,10 +2297,10 @@ b) du Conseil communal, si la restriction ou la mesure est de droit communal;
 c) du service, si le fonds d'aménagement du territoire a versé une subvention.
 2
 
-La demande d'inscription peut être faite à partir de l'adoption d'un nouveau
-plan communal d'affectation des zones ou dès l'entrée en vigueur de la
-présente loi si la mesure lui est antérieure pour les lettres a et b de l’alinéa 1,
-et dès le versement de l’indemnité pour la lettre c.
+La demande d'inscription peut être faite à partir de l'adoption d'un nouveau plan
+communal d'affectation des zones ou dès l'entrée en vigueur de la présente loi
+si la mesure lui est antérieure pour les lettres a et b de l’alinéa 1, et dès le
+versement de l’indemnité pour la lettre c.
 Expropriation
 formelle
 a) Principe
@@ -2335,8 +2320,8 @@ expropriation.
 Les cas prévus à l’article 47b de la présente loi sont considérés comme étant
 d’utilité publique au sens de l’article 4 de la loi sur l’expropriation pour cause
 d’utilité publique (LEXUP) et sont des cas particuliers d’expropriation formelle
-auxquels les conditions générales des articles 86, alinéa 1, et 87, alinéas 1 et
-2, ne s’appliquent pas.
+auxquels les conditions générales des articles 86, alinéa 1, et 87, alinéas 1 et 2,
+ne s’appliquent pas.
 4
 
 b) Conditions
@@ -2344,22 +2329,23 @@ b) Conditions
 Art. 87120) 1L'expropriation peut intervenir lorsque le propriétaire ne construit
 pas sur son terrain à l'expiration d'un délai raisonnable qui lui aura été imparti
 par la commune ou par le canton.
-117) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et L du
+2
 
-26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-118) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15)
+L'expropriation n'est applicable que si les terrains des propriétaires intéressés
+forment un ensemble d'une surface d'au moins 2000 m2.
 
-avec effet au 1er mai 2019
+117) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26
+
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+118) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15) avec
+
+effet au 1er mai 2019
 119) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 120) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 
 30
 
 701.0
-2
-
-L'expropriation n'est applicable que si les terrains des propriétaires intéressés
-forment un ensemble d'une surface d'au moins 2000 m2.
 3
 
 L'expropriation est cependant exclue si le propriétaire invoque de justes motifs
@@ -2374,8 +2360,8 @@ Art. 88121) 1Les biens-fonds expropriés seront voués sans retard à la
 construction.
 2
 
-Ils sont en principe transférés à un tiers avec droit de réméré ou par un droit
-de superficie avec l'obligation contractuelle de construire dans un bref délai.
+Ils sont en principe transférés à un tiers avec droit de réméré ou par un droit de
+superficie avec l'obligation contractuelle de construire dans un bref délai.
 3
 
 Les terrains revendus le seront au prix d'achat, plus les frais d'acquisition, les
@@ -2417,7 +2403,8 @@ d'autres documents tels que des maquettes ou des photomontages.
 2
 
 c) Circulation des Art. 91124) 1Après avoir été mis en circulation auprès des services ou
-plans et préavis départements intéressés, les plans font l’objet d’un préavis de synthèse du
+plans et préavis
+départements intéressés, les plans font l’objet d’un préavis de synthèse du
 du département
 
 service, transmis au Conseil communal.
@@ -2425,17 +2412,21 @@ service, transmis au Conseil communal.
 
 Après avoir été adaptés, les plans sont préavisés par le département puis
 restitués à la commune.
-d) Vote du Conseil Art. 92125) 1Lorsque le plan a été préavisé favorablement par le département,
+d) Vote du Conseil Art. 92125) 1Lorsque le plan a été préavisé favorablement par le département, il
 général
-il est soumis au vote du Conseil général.
-121) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-122) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15)
+est soumis au vote du Conseil général.
 
-avec effet au 1er mai 2019
-123) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006 et L du 26
+121) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+122) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15) avec
+
+effet au 1er mai 2019
+123) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
 
 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-124) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
+124) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006 et L du 26
+
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+125) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
 
 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 
@@ -2448,16 +2439,15 @@ L'arrêté d'adoption a pour effet d'interdire toute modification des lieux touc
 jusqu'à ce que le plan ait fait l'objet d'une décision définitive.
 3
 
-Toutefois, et pour autant que la procédure de sanction suive son cours
-normal, le Conseil communal peut autoriser des constructions conformes au
-nouveau plan.
+Toutefois, et pour autant que la procédure de sanction suive son cours normal,
+le Conseil communal peut autoriser des constructions conformes au nouveau
+plan.
 e) Mise à
 l'enquête
 
-Art. 93126) 1Lorsque le plan n'a pas fait l'objet d'un référendum, ou a été
-accepté en votation communale, il est mis à l'enquête publique pendant trente
-jours au bureau communal simultanément avec les demandes de décisions
-spéciales.
+Art. 93126) 1Lorsque le plan n'a pas fait l'objet d'un référendum, ou a été accepté
+en votation communale, il est mis à l'enquête publique pendant trente jours au
+bureau communal simultanément avec les demandes de décisions spéciales.
 L’avis de mise à l’enquête est publié une fois dans la Feuille officielle et dans
 les journaux locaux; il mentionne les demandes de décisions spéciales.
 2
@@ -2472,10 +2462,10 @@ le 25 juillet, le délai d’opposition échoit le 25 août.
 
 5
 
-Le délai n'est pas suspendu pendant les vacances judiciaires prévues à
-l'article 145 du code de procédure civile (CPC), du 19 décembre 2008; au
-surplus, la loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 1979, et ses dispositions d'exécution sont applicables par analogie.
+Le délai n'est pas suspendu pendant les vacances judiciaires prévues à l'article
+145 du code de procédure civile (CPC), du 19 décembre 2008; au surplus, la loi
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979, et ses
+dispositions d'exécution sont applicables par analogie.
 6
 
 Le Conseil communal informe la population et veille à la faire participer à
@@ -2484,8 +2474,8 @@ f) Opposition
 
 Art. 94127) 1Pendant le délai de mise à l'enquête, les intéressés et les
 communes touchées peuvent adresser une opposition écrite et motivée au
-Conseil communal qui a l’obligation de la transmettre aux autorités chargées
-de délivrer les autorisations spéciales.
+Conseil communal qui a l’obligation de la transmettre aux autorités chargées de
+délivrer les autorisations spéciales.
 2
 
 Le Conseil communal convoque les opposants et au besoin les autorités
@@ -2494,8 +2484,8 @@ elle aboutit, il signe le procès-verbal avec tous les intéressés.
 3
 
 A défaut, le Conseil communal et les autorités chargées de délivrer les
-décisions spéciales statuent sur les oppositions dans un délai de six mois. Si
-ce délai ne peut pas être respecté, l’autorité susmentionnée communique aux
+décisions spéciales statuent sur les oppositions dans un délai de six mois. Si ce
+délai ne peut pas être respecté, l’autorité susmentionnée communique aux
 intéressés le délai prévisionnel de réponse.
 g) Coordination
 
@@ -2510,23 +2500,20 @@ spéciale qu’elle a rendue.
 
 Le Conseil communal procède à la notification des décisions.
 
-125) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
+h) Modification du
+projet
 
-mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 126) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 6
 
-novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO
-2019 N° 15) avec effet au 1er mai 2019
-127) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
+novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019
+N° 15) avec effet au 1er mai 2019
+127) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006 et L du 26
 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 128) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
 
 32
 
 701.0
-h) Modification du
-projet
-
 Art. 95129) 1Si des modifications sont apportées au projet en cours de
 procédure ou à la suite des oppositions, respectivement des recours, les
 modifications du plan et du règlement font l’objet d’une nouvelle procédure
@@ -2537,11 +2524,10 @@ Les oppositions ne sont recevables que dans la mesure où elles visent les
 modifications du plan ou du règlement mises à l’enquête publique.
 3
 
-Dans les cas de modification de minime importance ne portant aucun
-préjudice aux propriétaires voisins et après avoir consulté le service, le Conseil
-communal modifie les documents, géodonnées et fichiers informatiques du
-plan et du règlement sans nouvelle mise à l'enquête; il en informe le Conseil
-général.
+Dans les cas de modification de minime importance ne portant aucun préjudice
+aux propriétaires voisins et après avoir consulté le service, le Conseil communal
+modifie les documents, géodonnées et fichiers informatiques du plan et du
+règlement sans nouvelle mise à l'enquête; il en informe le Conseil général.
 i) Recours et
 approbation
 
@@ -2557,21 +2543,20 @@ obligatoire et
 sanction
 
 Art. 96a131) 1A la fin de la procédure, le Conseil d’Etat constate que toutes les
-décisions sont devenues exécutoires puis, une fois que les géodonnées ont
-été contrôlées et transmises au cadastre des restrictions de droit public à la
+décisions sont devenues exécutoires puis, une fois que les géodonnées ont été
+contrôlées et transmises au cadastre des restrictions de droit public à la
 propriété foncière (cadastre RDPPF), il sanctionne le plan, sur demande du
 Conseil communal.
 2
 
-Le plan et les géodonnées du cadastre RDPPF entrent en vigueur et
-deviennent obligatoires dès la publication de la sanction dans la Feuille
-officielle.
+Le plan et les géodonnées du cadastre RDPPF entrent en vigueur et deviennent
+obligatoires dès la publication de la sanction dans la Feuille officielle.
 3
 
-Le Conseil communal peut différer cette entrée en vigueur qui sera publiée
-dans la Feuille officielle.
-Le Conseil d’Etat peut, si les circonstances le justifient, sanctionner
-uniquement les parties du plan et du règlement qui ne sont pas contestées.
+Le Conseil communal peut différer cette entrée en vigueur qui sera publiée dans
+la Feuille officielle.
+Le Conseil d’Etat peut, si les circonstances le justifient, sanctionner uniquement
+les parties du plan et du règlement qui ne sont pas contestées.
 4
 
 jbis) Non-entrée en
@@ -2589,13 +2574,13 @@ synthèse et le plan est mis l'enquête publique.
 k) Autres plans
 
 Art. 97133) 1Dans la règle, les plans d'équipement et d'alignement devront être
-établis ou adaptés aussitôt après l'adoption du plan communal d’affectation
-des zones.
+établis ou adaptés aussitôt après l'adoption du plan communal d’affectation des
+zones.
 
 129) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
 
 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-130) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+130) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
 131) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et modifié par
 
 L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
@@ -2623,8 +2608,8 @@ mesure d’aménagement est caduque et le Conseil d'Etat constate que le bienfon
 m) Révision
 
 Art. 99135) Sous réserve de l’article précédent, un plan en vigueur ne peut être
-révisé, complété, modifié ou abrogé qu'en suivant la procédure prévue pour
-son adoption à moins que la modification soit mineure.
+révisé, complété, modifié ou abrogé qu'en suivant la procédure prévue pour son
+adoption à moins que la modification soit mineure.
 
 mbis) Modification
 mineure
@@ -2659,10 +2644,10 @@ Les cas d'expropriation matérielle sont réservés.
 Formalités et
 durée
 
-Art. 101138) 1Cette interdiction doit faire l’objet d’une publication dans la
-Feuille officielle et dans les journaux locaux ou être signifiée par avis personnel
-aux propriétaires intéressés s’ils sont peu nombreux et pour autant que leur
-adresse soit connue.
+Art. 101138) 1Cette interdiction doit faire l’objet d’une publication dans la Feuille
+officielle et dans les journaux locaux ou être signifiée par avis personnel aux
+propriétaires intéressés s’ils sont peu nombreux et pour autant que leur adresse
+soit connue.
 2
 
 Elle entre en vigueur dès la publication dans la Feuille officielle ou dès la
@@ -2679,10 +2664,10 @@ L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 135) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
 
 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-136) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et modifié
+136) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et modifié
 
 par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-137) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
+137) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
 138) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 
 34
@@ -2713,8 +2698,8 @@ envoie ensuite au service accompagnés d'un rapport sur l’aménagement.
 Les plans précités doivent être établis et transmis dans un format de fichier
 conforme aux directives cantonales.
 
-Le nombre d’exemplaires est fixé par le service qui peut exiger d'autres tels
-que des maquettes ou des photomontages.
+Le nombre d’exemplaires est fixé par le service qui peut exiger d'autres tels que
+des maquettes ou des photomontages.
 3
 
 c) Circulation des Art. 104141) 1Après avoir été mis en circulation auprès des services ou
@@ -2743,10 +2728,10 @@ le 25 juillet, le délai d’opposition échoit le 25 août.
 
 4
 
-Le délai n'est pas suspendu pendant les vacances judiciaires prévues à
-l'article 145 du code de procédure civile (CPC), du 19 décembre 2008; au
-surplus, la loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 1979, et ses dispositions d'exécution sont applicables par analogie.
+Le délai n'est pas suspendu pendant les vacances judiciaires prévues à l'article
+145 du code de procédure civile (CPC), du 19 décembre 2008; au surplus, la loi
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979, et ses
+dispositions d'exécution sont applicables par analogie.
 5
 
 La population est informée par le Conseil communal qui veille à la faire
@@ -2755,26 +2740,27 @@ e) Opposition
 
 Art. 106143) 1Pendant le délai de mise à l'enquête, les intéressés et les
 communes touchées peuvent adresser une opposition écrite et motivée au
-Conseil communal qui a l’obligation de la transmettre aux autorités chargées
-de délivrer les autorisations spéciales.
+Conseil communal qui a l’obligation de la transmettre aux autorités chargées de
+délivrer les autorisations spéciales.
 2
 
 Le Conseil communal peut convoquer les opposants et au besoin les autorités
 chargées de délivrer les décisions spéciales pour tenter une conciliation et, si
 elle aboutit, il signe le procès-verbal avec tous les intéressés.
-139) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15)
 
-avec effet au 1er mai 2019
-140) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15)
+139) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15) avec
 
-avec effet au 1er mai 2019
+effet au 1er mai 2019
+140) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15) avec
+
+effet au 1er mai 2019
 141) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87), L du 30 août 2005 (FO 2005 N° 70)
 
-avec effet au 1er janvier 2006 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai
-2019
+avec effet au 1er janvier 2006 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 142) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 6
-novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO
-2019 N° 15) avec effet au 1er mai 2019
+
+novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019
+N° 15) avec effet au 1er mai 2019
 143) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 
@@ -2784,8 +2770,8 @@ mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 3
 
 À défaut, le Conseil communal et les autorités chargées de délivrer les
-décisions spéciales statuent sur les oppositions dans un délai de six mois. Si
-ce délai ne peut pas être respecté, l’autorité susmentionnée communique aux
+décisions spéciales statuent sur les oppositions dans un délai de six mois. Si ce
+délai ne peut pas être respecté, l’autorité susmentionnée communique aux
 intéressés le délai prévisionnel de réponse.
 f) Modifications
 du projet
@@ -2800,10 +2786,10 @@ Les oppositions ne sont recevables que dans la mesure où elles visent les
 modifications du plan ou du règlement mises à l’enquête publique.
 3
 
-Dans les cas de modification de minime importance ne portant aucun
-préjudice aux propriétaires voisins et après avoir consulté le service, le Conseil
-communal modifie les documents, géodonnées et fichiers informatiques du
-plan et du règlement sans nouvelle mise à l'enquête.
+Dans les cas de modification de minime importance ne portant aucun préjudice
+aux propriétaires voisins et après avoir consulté le service, le Conseil communal
+modifie les documents, géodonnées et fichiers informatiques du plan et du
+règlement sans nouvelle mise à l'enquête.
 g) Coordination
 
 Art. 107a145) 1Les décisions du Conseil communal et celles des autorités
@@ -2830,18 +2816,18 @@ i) Caractère
 obligatoire et
 sanction
 
-Art. 107c147) 1A la fin de la procédure, le Conseil d’Etat constate que toutes
-les décisions sont devenues exécutoires puis, une fois que les fichiers ont été
-contrôlés et transmis au cadastre RDPPF, il sanctionne le plan, sur demande
-du Conseil communal.
+Art. 107c147) 1A la fin de la procédure, le Conseil d’Etat constate que toutes les
+décisions sont devenues exécutoires puis, une fois que les fichiers ont été
+contrôlés et transmis au cadastre RDPPF, il sanctionne le plan, sur demande du
+Conseil communal.
 2
 
 Le plan et les fichiers du cadastre RDPPF entrent en vigueur et deviennent
 obligatoires dès la publication de la sanction dans la Feuille officielle.
 3
 
-Le Conseil communal peut différer cette entrée en vigueur qui sera publiée
-dans la Feuille officielle.
+Le Conseil communal peut différer cette entrée en vigueur qui sera publiée dans
+la Feuille officielle.
 j) Non-entrée en
 matière du
 Conseil
@@ -2850,24 +2836,23 @@ communal
 Art. 107d148) 1Si le Conseil communal n'entre pas en matière sur le plan de
 quartier, il doit rendre une décision pouvant faire l'objet d'un recours au Conseil
 d'Etat.
+2
 
+Avant de rendre sa décision, il requiert le préavis du département et met le plan
+à l'enquête.
 144) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87), L du 30 août 2005 (FO 2005 N° 70)
 
-avec effet au 1er janvier 2006 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai
-2019
-145) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+avec effet au 1er janvier 2006 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+145) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
 146) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
-147) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et modifié par
+147) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006 et modifié par
+
 L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 148) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
 
 36
 
 701.0
-2
-
-Avant de rendre sa décision, il requiert le préavis du département et met le
-plan à l'enquête.
 k) Effets)
 
 Art. 108149) Si, à l'échéance d'un délai de cinq ans, les constructions et les
@@ -2902,8 +2887,8 @@ zone à bâtir
 a) Principe
 
 Art. 109152) 1La commune équipe la zone à bâtir en voies d'accès, en
-approvisionnement en énergie, en alimentation et en évacuation des eaux,
-dans les délais prévus par le programme d'équipement.
+approvisionnement en énergie, en alimentation et en évacuation des eaux, dans
+les délais prévus par le programme d'équipement.
 2
 
 Elle établit:
@@ -2914,9 +2899,9 @@ l'ordonnance sur l'aménagement du territoire153);
 – les plans d'équipement.
 3
 
-La construction d'un bâtiment est subordonnée à la réalisation des
-équipements de base et de détail prévus à l'alinéa premier et définis à l'article
-110 de la présente loi.
+La construction d'un bâtiment est subordonnée à la réalisation des équipements
+de base et de détail prévus à l'alinéa premier et définis à l'article 110 de la
+présente loi.
 4
 
 Une zone à bâtir ne peut être prévue que si les équipements sont réalisables
@@ -2933,23 +2918,24 @@ L'équipement de base est constitué par :
 
 a) les routes principales, collectrices et leur raccordement au réseau routier
 principal ;
-149) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 30 août 2005 (FO 2005 N° 70)
+b) les chemins pour piétons et les aménagements piétonniers ou cyclables ;
 
-avec effet au 1er janvier 2006
-150) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017
+149) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 30 août 2005 (FO 2005 N° 70) avec
+
+effet au 1er janvier 2006
+150) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
 151) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
-152) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N°
+152) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
 
-15) avec effet au 1er mai 2019
+avec effet au 1er mai 2019
 153) RS 700.1
-154) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N°
+154) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
 
-15) avec effet au 1er mai 2019
+avec effet au 1er mai 2019
 
 37
 
 701.0
-b) les chemins pour piétons et les aménagements piétonniers ou cyclables ;
 c) les installations et conduites principales d’approvisionnement en énergie,
 d'alimentation en eau potable ;
 d) les collecteurs principaux nécessaires à l’évacuation des eaux ;
@@ -3013,12 +2999,13 @@ Art. 112b158) 1La commune peut charger par contrat écrit les propriétaires de
 faire construire les équipements nécessaires à la desserte de leurs immeubles.
 2
 
-Les engagements résultant du contrat peuvent être garantis par une
-convention constitutive d'une charge foncière.
-155) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-156) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N°
+Les engagements résultant du contrat peuvent être garantis par une convention
+constitutive d'une charge foncière.
 
-15) avec effet au 1er mai 2019
+155) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+156) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
+
+avec effet au 1er mai 2019
 157) Introduit par L du 12 novembre 1996 (FO 1996 N° 87) et modifié par L du 26 mars 2019 (FO
 
 2019 N° 15) avec effet au 1er mai 2019
@@ -3031,8 +3018,8 @@ convention constitutive d'une charge foncière.
 701.0
 3
 
-Après la construction, les installations deviennent propriété de la commune
-aux conditions de reprise fixées par le contrat.
+Après la construction, les installations deviennent propriété de la commune aux
+conditions de reprise fixées par le contrat.
 Frais
 d'équipement
 a) Principe
@@ -3041,9 +3028,9 @@ Art. 113159) 1Les communes et les propriétaires participent aux frais
 d'équipement de la zone à bâtir.
 2
 
-Après consultation des propriétaires concernés par les futures extensions de
-la zone à bâtir prévues par une planification directrice, la commune peut fixer
-la participation aux frais d’équipement desdites extensions.
+Après consultation des propriétaires concernés par les futures extensions de la
+zone à bâtir prévues par une planification directrice, la commune peut fixer la
+participation aux frais d’équipement desdites extensions.
 3
 
 Les articles 111 et 112 sont réservés.
@@ -3052,13 +3039,8 @@ b) Participation
 des
 propriétaires
 
-Art. 114160) 1La participation des propriétaires consiste soit
-contribution aux frais d'équipement, soit en une taxe d'équipement.
-
-en
-
-une
-
+Art. 114160) 1La participation des propriétaires consiste soit en une contribution
+aux frais d'équipement, soit en une taxe d'équipement.
 2
 
 Dans les secteurs partiellement équipés, la commune peut combiner les deux
@@ -3087,8 +3069,8 @@ Art. 115161) 1Les contributions doivent être prélevées dans les secteurs non
 
 L'ensemble des contributions des propriétaires est fixé ainsi:
 
-a) pour l'équipement de base, il ne peut dépasser 50% du coût total des
-travaux, non compris les équipements privés;
+a) pour l'équipement de base, il ne peut dépasser 50% du coût total des travaux,
+non compris les équipements privés;
 b) pour l'équipement de détail, il varie entre 50 et 80% de ce coût.
 3
 
@@ -3103,8 +3085,8 @@ b) Périmètre et
 répartition des
 frais
 
-Art. 116162) 1Les propriétaires soumis à la contribution le sont selon le
-système du périmètre intéressé.
+Art. 116162) 1Les propriétaires soumis à la contribution le sont selon le système
+du périmètre intéressé.
 2
 
 Les frais à partager entre les propriétaires des biens-fonds le sont en fonction
@@ -3115,7 +3097,7 @@ extensions de la zone à bâtir.
 
 159) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 160) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-161) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+161) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 162) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 
 39
@@ -3124,8 +3106,8 @@ extensions de la zone à bâtir.
 3
 
 Si des propriétaires sont soumis au paiement de taxes avant l'exécution de
-leurs travaux, les versements faits par anticipation sont déduits des
-contributions dues.
+leurs travaux, les versements faits par anticipation sont déduits des contributions
+dues.
 c) Dispense de
 participation
 aux frais
@@ -3137,8 +3119,8 @@ Prélèvement et
 montant de la taxe
 d'équipement
 
-Art. 118 1Dans les secteurs déjà équipés, la commune remplace la
-contribution aux frais d'équipement par le paiement d'une taxe d'équipement.
+Art. 118 1Dans les secteurs déjà équipés, la commune remplace la contribution
+aux frais d'équipement par le paiement d'une taxe d'équipement.
 2
 
 Le montant de cette taxe ne peut être supérieur à la contribution déterminée à
@@ -3155,8 +3137,8 @@ Art. 119163) 1Si l'équipement n'est pas réalisé dans les délais prévus par 
 programme d'équipement, les propriétaires fonciers mettent la commune en
 demeure de le réaliser. Si la commune ne donne pas suite, ils peuvent
 demander à l'autorité cantonale qu'elle les autorise à avancer les frais
-d'équipement ou qu'elle élabore les plans nécessaires à l'équipement du
-secteur concerné (art. 24).
+d'équipement ou qu'elle élabore les plans nécessaires à l'équipement du secteur
+concerné (art. 24).
 2
 
 Conformément à l'article 3 de la loi sur l'expropriation pour cause d'utilité
@@ -3174,8 +3156,8 @@ concernés. La part de la commune est exigible dès le moment où les
 installations d'équipement sont réalisées.
 Contrôle
 
-Art. 120 La commune tient un contrôle des contributions et taxes
-d'équipement perçues.
+Art. 120 La commune tient un contrôle des contributions et taxes d'équipement
+perçues.
 
 Cas particuliers
 
@@ -3190,27 +3172,26 @@ Entretien
 
 Art. 122 L'entretien des équipements est réglé par les communes.
 
+CHAPITRE 4
+Hypothèques légales
+Conditions
+
 163) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
 
 40
 
 701.0
-CHAPITRE 4
-Hypothèques légales
-Conditions
-
 Art. 123164) Les contributions d'équipement et les taxes d'équipement dues à
 la commune et les contributions de plus-value dues à l'Etat peuvent être
 garanties par une hypothèque légale inscrite au registre foncier conformément
 aux articles 836 du code civil suisse165) et 99 de la loi concernant l'introduction
 du code civil suisse (LI-CC), du 22 mars 1910166).
-
 Information
 
 Art. 124 A la demande du propriétaire, la commune délivre une attestation
-relative aux contributions d'équipement échues, dues en vertu de la présente
-loi; pour les contributions de plus-value échues, le département est compétent
-pour délivrer cette attestation.
+relative aux contributions d'équipement échues, dues en vertu de la présente loi;
+pour les contributions de plus-value échues, le département est compétent pour
+délivrer cette attestation.
 
 CHAPITRE 5
 Recours
@@ -3227,9 +3208,8 @@ administratives (LPJA), du 27 juin 1979.
 2
 
 Les décisions du Conseil d'État et des autorités chargées de délivrer les
-décisions spéciales en matière de plans d’affectation et d’alignement
-cantonaux sont susceptibles d’un recours au Tribunal cantonal, conformément
-à la LPJA.
+décisions spéciales en matière de plans d’affectation et d’alignement cantonaux
+sont susceptibles d’un recours au Tribunal cantonal, conformément à la LPJA.
 3
 
 Les décisions du département en matière de contributions de plus-value sont
@@ -3245,8 +3225,8 @@ d'une libération de servitude et de l'exercice d'un droit d'emption sont soumis
 à la LEXUP.
 6
 
-Les décisions des communes dans le cadre d'une procédure de rectification
-de limite sont susceptibles de recours au Tribunal cantonal, conformément à la
+Les décisions des communes dans le cadre d'une procédure de rectification de
+limite sont susceptibles de recours au Tribunal cantonal, conformément à la
 LPJA.
 Coordination des
 voies de recours
@@ -3254,24 +3234,24 @@ voies de recours
 Art. 125a168) 1Lors de l’adoption ou de modifications simultanées d'un plan
 communal d’affectation des zones et d'un plan d'affectation cantonal, les
 décisions des communes et des autorités chargées de délivrer les décisions
+spéciales en matière de plans communaux d’affectation des zones sont rendues
+et notifiées aux parties simultanément avec les décisions du Conseil d'État et
+des autorités chargées de délivrer les décisions spéciales en matière de plans
+d’affectation cantonaux.
 164) Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 er février 2013
 165) RS 2010
 166) RSN 211.1
 167) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 2
 
-novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011 et L du 26 mars 2019 (FO
-2019 N° 15) avec effet au 1er mai 2019
+novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du 26 mars 2019 (FO 2019
+N° 15) avec effet au 1er mai 2019
 168) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 2
-novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011 et L du 26 mars 2019 (FO
-2019 N° 15) avec effet au 1er mai 2019
+novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du 26 mars 2019 (FO 2019
+N° 15) avec effet au 1er mai 2019
 
 41
 
 701.0
-spéciales en matière de plans communaux d’affectation des zones sont
-rendues et notifiées aux parties simultanément avec les décisions du Conseil
-d'État et des autorités chargées de délivrer les décisions spéciales en matière
-de plans d’affectation cantonaux.
 Toutes les décisions précitées sont susceptibles d’un recours commun au
 Tribunal cantonal, conformément à la LPJA.
 2
@@ -3286,13 +3266,12 @@ présente loi.
 Ont qualité pour recourir:
 
 a) les personnes indiquées à l'article 32 de la loi précitée;
-b) les communes voisines de celle qui a pris une décision pour autant que
-cette dernière concerne des terrains limitrophes.
+b) les communes voisines de celle qui a pris une décision pour autant que cette
+dernière concerne des terrains limitrophes.
 3
 
-Lorsque la décision a été rendue après une mise à l'enquête publique, les
-tiers ne sont admis à recourir que s'ils ont fait opposition pendant le délai
-d'enquête.
+Lorsque la décision a été rendue après une mise à l'enquête publique, les tiers
+ne sont admis à recourir que s'ils ont fait opposition pendant le délai d'enquête.
 
 CHAPITRE 6
 Dispositions pénales
@@ -3300,8 +3279,8 @@ Contraventions
 
 Art. 127170) Les infractions à la présente loi et à ses dispositions d'exécution
 sont passibles d'une amende de 40.000 francs au plus, sans préjudice des
-peines plus sévères que leurs auteurs peuvent encourir en vertu de
-dispositions pénales d'autres lois.
+peines plus sévères que leurs auteurs peuvent encourir en vertu de dispositions
+pénales d'autres lois.
 
 CHAPITRE 7
 Dispositions transitoires et finales
@@ -3312,8 +3291,8 @@ Art. 128 Les plans d'affectation doivent être adaptés à la présente loi.
 
 Droit transitoire
 
-Art. 129171) 1Les plans d'affectation restent en principe applicables jusqu'à
-leur adaptation, sous réserve de dispositions contraires de la présente loi.
+Art. 129171) 1Les plans d'affectation restent en principe applicables jusqu'à leur
+adaptation, sous réserve de dispositions contraires de la présente loi.
 2
 
 Abrogé.
@@ -3335,6 +3314,17 @@ Les subventions fédérales sont réservées.
 
 b) Par les
 communes
+
+Art. 131 Les communes prennent à leur charge les frais inhérents aux études
+d'aménagement du territoire qu'elles entreprennent.
+
+Indemnités à
+charge des
+communes
+
+Art. 132 L'Etat peut, seul ou avec l'aide de la Confédération, et conformément
+à la loi sur les finances, contribuer au versement d'indemnités incombant aux
+
 169) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 170) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
 171) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
@@ -3343,18 +3333,9 @@ communes
 42
 
 701.0
-Art. 131 Les communes prennent à leur charge les frais inhérents aux études
-d'aménagement du territoire qu'elles entreprennent.
-Indemnités à
-charge des
-communes
-
-Art. 132 L'Etat peut, seul ou avec l'aide de la Confédération, et
-conformément à la loi sur les finances, contribuer au versement d'indemnités
-incombant aux communes, par suite de mesures importantes d'aménagement
-du territoire qu'elles ont prises.
+communes, par suite de mesures importantes d'aménagement du territoire
+qu'elles ont prises.
 Art. 133 à 141173)
-
 Abrogation
 
 Art. 142 La loi cantonale sur l'aménagement du territoire, du 24 juin 1986174),
@@ -3386,13 +3367,12 @@ Disposition transitoire à la modification du 6 novembre 2012176)
 1
 
 Les plans d'affectation communaux sont adaptés au nouveau droit dans un
-délai de cinq ans dès l'entrée en vigueur de la modification du 6 novembre
-2012.
+délai de cinq ans dès l'entrée en vigueur de la modification du 6 novembre 2012.
 2
 
 Le Conseil d'Etat peut octroyer un délai supplémentaire aux communes qui le
-demandent par écrit et justifient de circonstances particulières; la durée du
-délai sera fixée par le Conseil d'Etat.
+demandent par écrit et justifient de circonstances particulières; la durée du délai
+sera fixée par le Conseil d'Etat.
 3
 
 Les règles relatives au regroupement des constructions prévues par des plans
@@ -3407,6 +3387,12 @@ ans dès l'entrée en vigueur de la modification du 6 novembre 2012.
 
 Les articles 11, alinéas 1 et 3, 11a, 59, alinéa 1, lettres b et c, alinéa 2, lettres
 a, b, c ainsi que l'alinéa 3, 68, alinéa 1, 79, alinéa 3, de la loi cantonale sur
+l'aménagement du territoire, du 2 octobre 1991 reproduits ci-dessous dans leur
+teneur du (jour précédant la date d'entrée en vigueur de la loi adaptant la
+législation cantonale à l'accord intercantonal harmonisant la terminologie dans
+le domaine des constructions (AIHC)) restent applicables jusqu'à l'entrée en
+vigueur de l'adaptation des plans d'affectation cantonaux et communaux.
+
 173) Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 174) RLN XII 51
 175) FO 2005 N° 70
@@ -3415,33 +3401,26 @@ a, b, c ainsi que l'alinéa 3, 68, alinéa 1, 79, alinéa 3, de la loi cantonale
 43
 
 701.0
-l'aménagement du territoire, du 2 octobre 1991 reproduits ci-dessous dans leur
-teneur du (jour précédant la date d'entrée en vigueur de la loi adaptant la
-législation cantonale à l'accord intercantonal harmonisant la terminologie dans
-le domaine des constructions (AIHC)) restent applicables jusqu'à l'entrée en
-vigueur de l'adaptation des plans d'affectation cantonaux et communaux.
 Art. 11
 1
 
 Le report de densité, d'indice d'utilisation ou de taux d'occupation du sol
-consiste à tenir compte, pour le calcul de la surface constructible d'un
-bien-fonds, d'un terrain contigu, situé dans la même zone et non bâti, à
-condition que ce dernier terrain n'ait pas déjà servi au calcul de la
-surface constructible pour un autre bâtiment et qu'il ne puisse servir
-ultérieurement à un tel calcul.
+consiste à tenir compte, pour le calcul de la surface constructible d'un bienfonds, d'un terrain contigu, situé dans la même zone et non bâti, à
+condition que ce dernier terrain n'ait pas déjà servi au calcul de la surface
+constructible pour un autre bâtiment et qu'il ne puisse servir ultérieurement
+à un tel calcul.
 3
 
 Dans la zone d'habitation à forte densité, la surface mise à contribution
-pour le calcul de la surface constructible doit être réservée à l'agrément
-et au délassement des personnes habitant l'immeuble bénéficiant du
-report. Cette restriction fait également l'objet d'une mention au registre
-foncier.
+pour le calcul de la surface constructible doit être réservée à l'agrément et
+au délassement des personnes habitant l'immeuble bénéficiant du report.
+Cette restriction fait également l'objet d'une mention au registre foncier.
 Art. 11a
 1
 
-La limite fictive de gabarits est assimilée à une limite de propriété. Elle
-fait l'objet d'une servitude de droit privé, doublée d'une mention au
-registre foncier.
+La limite fictive de gabarits est assimilée à une limite de propriété. Elle fait
+l'objet d'une servitude de droit privé, doublée d'une mention au registre
+foncier.
 2
 
 L'emprise objet de la limite fictive de gabarits est frappée d'une
@@ -3464,26 +3443,25 @@ c) le nombre de niveaux;
 
 A défaut de dispositions dans le plan d'aménagement, l'ordre des
 constructions est non contigu, la hauteur maximum de corniche est de 20
-mètres et la longueur maximum de 55 mètres (100 mètres dans les
-zones industrielles).
+mètres et la longueur maximum de 55 mètres (100 mètres dans les zones
+industrielles).
 Art. 68
 1
 
 Le regroupement des constructions est autorisé pour autant que la
-densité, l'indice d'utilisation et le taux d'occupation du sol soient
-respectés en considérant l'ensemble des terrains compris dans le
-périmètre du plan spécial.
+densité, l'indice d'utilisation et le taux d'occupation du sol soient respectés
+en considérant l'ensemble des terrains compris dans le périmètre du plan
+spécial.
 Art. 79
-
-44
-
-701.0
 3
 
 Les gabarits peuvent être supprimés entre les bâtiments situés dans le
 plan de quartier. Toutefois, les gabarits prévus dans la zone
 correspondante seront appliqués vis-à-vis des parcelles limitrophes.
 
+44
+
+701.0
 Disposition transitoire à la modification du 26 mars 2019177)
 1
 
@@ -3503,10 +3481,10 @@ s’appliquent qu’aux plans entrés en vigueur après la présente modificatio
 
 4
 
-Les procédures de planification déjà préavisées par le département au
-moment de l’entrée en vigueur de la présente modification peuvent bénéficier
-des nouvelles dispositions de la loi qui traitent:
-a) de la procédure de modification du projet des articles 27, 93 et 107;
+Les procédures de planification déjà préavisées par le département au moment
+de l’entrée en vigueur de la présente modification peuvent bénéficier des
+nouvelles dispositions de la loi qui traitent:
+a) de la procédure de modification du projet des articles 27, 95 et 107;
 b) de la mise à l’enquête publique des articles 25, 93 et 105.
 Les plans d’affectation valant sanction préalable ou définitive restent valables
 et n’ont pas à être adaptés à l’AIHC tant qu’ils sont au bénéfice d’une sanction
@@ -3515,12 +3493,12 @@ préalable ou définitive valide.
 
 6
 
-Jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation cantonaux
-et communaux, découlant de la loi adaptant la législation cantonale à l'accord
+Jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation cantonaux et
+communaux, découlant de la loi adaptant la législation cantonale à l'accord
 intercantonal harmonisant la terminologie dans le domaine des constructions
 (AIHC), du 6 novembre 2012, l’article 11, alinéa 1, de la loi cantonale sur
-l'aménagement du territoire, du 2 octobre 1991 reste applicable dans sa
-version modifiée et reproduite ci-dessous.
+l'aménagement du territoire, du 2 octobre 1991 reste applicable dans sa version
+modifiée et reproduite ci-dessous.
 L’article 79, alinéas 2 et 3, de la loi cantonale sur l'aménagement du territoire,
 du 2 octobre 1991, reproduit ci-dessous dans sa teneur du 31 décembre 2016
 reste applicable jusqu'à l'entrée en vigueur de l'adaptation des plans
@@ -3536,23 +3514,22 @@ Art. 11
 1
 
 Le report de densité, d'indice d'utilisation ou de taux d'occupation du sol
-consiste à tenir compte, pour le calcul de la surface constructible d'un
-bien-fonds, d'un terrain contigu ou situé à proximité, situé dans la même
-zone et non bâti, à condition que ce dernier terrain n'ait pas déjà servi au
-calcul de la surface constructible pour un autre bâtiment et qu'il ne
-puisse servir ultérieurement à un tel calcul.
+consiste à tenir compte, pour le calcul de la surface constructible d'un bienfonds, d'un terrain contigu ou situé à proximité, situé dans la même zone
+et non bâti, à condition que ce dernier terrain n'ait pas déjà servi au calcul
+de la surface constructible pour un autre bâtiment et qu'il ne puisse servir
+ultérieurement à un tel calcul.
 Art. 79
+2
+
+Ils ne peuvent pas déroger aux prescriptions prévues par le plan
+d'aménagement, sous réserve de la réglementation communale relative à
+la longueur maximale des constructions.
 
 177) FO 2019 N° 15
 
 45
 
 701.0
-2
-
-Ils ne peuvent pas déroger aux prescriptions prévues par le plan
-d'aménagement, sous réserve de la réglementation communale relative
-à la longueur maximale des constructions.
 3
 
 Les gabarits peuvent être supprimés entre les bâtiments situés dans le
@@ -3570,23 +3547,49 @@ CHAPITRE PREMIER
 Articl
 e
 Dispositions générales
-Champ d'application ............................................................................
-Buts ....................................................................................................
-Autorités d'application .........................................................................
-a) Conseil d'Etat .................................................................................
-b) Organes cantonaux d'application ....................................................
-c) Autorités communales ....................................................................
-Information et participation ..................................................................
-Coordination .......................................................................................
-Collaboration intercommunale et régionale .........................................
-a) Principe ..........................................................................................
-b) Plans directeurs régionaux .............................................................
-Règles générales ................................................................................
-a) Division de biens-fonds ..................................................................
-b) Report de mesures d’utilisation du sol ............................................
-c) Distance à la limite – Convention entre propriétaires ......................
-d) Bâtiment chevauchant plusieurs zones ...........................................
-e) Garantie de la situation acquise à l’intérieur de la zone à bâtir .......
+Champ d'application
+...........................................................................................................
+Buts
+...........................................................................................................
+Autorités d'application
+...........................................................................................................
+a) Conseil d'Etat
+.......................................................................................................
+b) Organes cantonaux d'application
+.......................................................................................................
+c) Autorités communales
+.......................................................................................................
+Information et participation
+...........................................................................................................
+Coordination
+...........................................................................................................
+Collaboration intercommunale et régionale
+...........................................................................................................
+a) Principe
+.......................................................................................................
+b) Plans directeurs régionaux
+.......................................................................................................
+Règles générales
+...........................................................................................................
+a) Division de biens-fonds
+.......................................................................................................
+b) Report de mesures d’utilisation du sol
+.......................................................................................................
+c) Distance à la limite – Convention entre propriétaires
+.......................................................................................................
+d) Bâtiment chevauchant plusieurs zones
+.......................................................................................................
+e) Garantie de la situation acquise à l’intérieur de la zone à bâtir
+.......................................................................................................
+CHAPITRE 2
+Dispositions d'aménagement cantonal
+Section 1
+Généralités
+Instruments cantonaux d’aménagement du territoire
+...........................................................................................................
+Politique foncière cantonale et gestion des zones d’activités
+économiques
+...........................................................................................................
 
 1
 2
@@ -3606,92 +3609,149 @@ e) Garantie de la situation acquise à l’intérieur de la zone à bâtir .....
 12
 12a
 
-CHAPITRE 2
-Dispositions d'aménagement cantonal
-Section 1
-Généralités
-Instruments cantonaux d’aménagement du territoire ...........................
-Politique foncière cantonale et gestion des zones d’activités
-économiques ......................................................................................
-1. Conception directrice ......................................................................
-2. Plan directeur .................................................................................
-2bisPlans directeurs sectoriels ...............................................................
-3. Plans d'affectation cantonaux .........................................................
-4. Distances .......................................................................................
+13
 
 13a
+
+47
+
+701.0
+1. Conception directrice
+.......................................................................................................
+2. Plan directeur
+.......................................................................................................
+2bisPlans directeurs
+sectoriels
+.......................................................................................................
+3. Plans d'affectation cantonaux
+.......................................................................................................
+4. Distances
+.......................................................................................................
+Section 2
+Contenu du plan directeur
+Abrogé
+...........................................................................................................
+Abrogé
+...........................................................................................................
+Abrogé
+...........................................................................................................
+Abrogé
+...........................................................................................................
+Section 3: Plans d'affectation cantonaux
+Plans d'alignement cantonaux, zones réservées cantonales et
+mesures de substitution cantonales
+Plans d'alignement cantonaux
+...........................................................................................................
+Zones réservées cantonales
+...........................................................................................................
+Mesures de substitution cantonales
+...........................................................................................................
+Procédure
+...........................................................................................................
+a) Elaboration et mise à l'enquête
+.......................................................................................................
+b) Opposition
+.......................................................................................................
+c) Coordination
+.......................................................................................................
+d) Modifications du projet
+.......................................................................................................
+e) Sanction et caractère obligatoire
+.......................................................................................................
+f) Plan d’affectation cantonal équivalant à un permis de
+construire
+.......................................................................................................
+g) Révision
+.......................................................................................................
+Disponibilité de la zone à bâtir
+.......................................................................................................
+Section 4
+Remaniement parcellaire, rectification de limites et
+expropriation et libération de servitudes
+
+48
+
 14
 15
 15a
+
 16
 17
-
-Section 2
-Contenu du plan directeur
-Abrogé ................................................................................................
-Abrogé ................................................................................................
-Abrogé ................................................................................................
-Abrogé ................................................................................................
 
 18
 19
 20
 21
 
-Section 3: Plans d'affectation cantonaux
-Plans d'alignement cantonaux, zones réservées cantonales et
-mesures de substitution cantonales
-Plans d'alignement cantonaux .............................................................
-Zones réservées cantonales ...............................................................
-Mesures de substitution cantonales ....................................................
-Procédure ...........................................................................................
-
 22
 23
 24
 25
-
-13
-
-47
-
-701.0
-
-48
-
-a) Elaboration et mise à l'enquête .......................................................
-b) Opposition ......................................................................................
-c) Coordination ...................................................................................
-d) Modifications du projet ....................................................................
-e) Sanction et caractère obligatoire ....................................................
-f) Plan d’affectation cantonal équivalant à un permis de construire .....
-g) Révision .........................................................................................
-Disponibilité de la zone à bâtir ............................................................
-
 25
 26
 26a
 27
 28
 29
+
 30
 30a
 
-Section 4
-Remaniement parcellaire, rectification de limites et expropriation
-et libération de servitudes
-Remaniement parcellaire ....................................................................
-a) Introduction de la procédure ...........................................................
-b) Renvoi ............................................................................................
-c) Obligation de planifier .....................................................................
-Rectification de limites ........................................................................
-a) Définition et introduction de la procédure ........................................
-b) Conditions ......................................................................................
-c) Principes de compensation .............................................................
-d) Procédure .......................................................................................
-e) Frais ...............................................................................................
-Expropriation .......................................................................................
-Libération de servitudes ......................................................................
+701.0
+Remaniement parcellaire
+...........................................................................................................
+a) Introduction de la procédure
+.......................................................................................................
+b) Renvoi
+.......................................................................................................
+c) Obligation de planifier
+.......................................................................................................
+Rectification de limites
+...........................................................................................................
+a) Définition et introduction de la procédure
+.......................................................................................................
+b) Conditions
+.......................................................................................................
+c) Principes de compensation
+.......................................................................................................
+d) Procédure
+.......................................................................................................
+e) Frais
+.......................................................................................................
+Expropriation
+...........................................................................................................
+Libération de servitudes
+...........................................................................................................
+Section 5
+Compensation, contribution et indemnisation
+Principe
+...........................................................................................................
+Avantage
+...........................................................................................................
+Contribution de plus-value
+...........................................................................................................
+a) Montant
+.......................................................................................................
+b) Décision
+.......................................................................................................
+c) Contrat
+.......................................................................................................
+d) Exigibilité et perception
+.......................................................................................................
+e) Dispense
+.......................................................................................................
+Mentions et inscriptions au registre foncier
+...........................................................................................................
+Inconvénient
+...........................................................................................................
+Indemnisation
+...........................................................................................................
+Fonds cantonal
+...........................................................................................................
+a) Création et moyens financiers
+.......................................................................................................
+b) Affectation
+.......................................................................................................
 
 31
 31a
@@ -3704,26 +3764,6 @@ Libération de servitudes ......................................................
 31g
 32
 32a
-
-Section 5
-Compensation, contribution et indemnisation
-Principe ...............................................................................................
-Avantage .............................................................................................
-Contribution de plus-value ...................................................................
-a) Montant ..........................................................................................
-b) Décision .........................................................................................
-c) Contrat ...........................................................................................
-d) Exigibilité et perception ...................................................................
-e) Dispense ........................................................................................
-Mentions et inscriptions au registre foncier .........................................
-Inconvénient .......................................................................................
-Indemnisation ......................................................................................
-Fonds cantonal ...................................................................................
-a) Création et moyens financiers ........................................................
-b) Affectation ......................................................................................
-c) Comptes .........................................................................................
-Plans d’affectation communaux ..........................................................
-Politique foncière des communes ........................................................
 
 33
 34
@@ -3739,63 +3779,73 @@ Politique foncière des communes ...............................................
 40
 40
 41
-42
-43
-43a
 
+49
+
+701.0
+c) Comptes
+.......................................................................................................
+Plans d’affectation communaux
+...........................................................................................................
+Politique foncière des communes
+...........................................................................................................
 CHAPITRE 3
 Dispositions d'aménagement communal
 Section 1
 Généralités
-Plans directeurs communaux et projet de territoire .............................
+Plans directeurs communaux et projet de territoire
+...........................................................................................................
+Section 2
+Plan d'aménagement
+Définition
+...........................................................................................................
+Contenu
+...........................................................................................................
+Zone à bâtir
+...........................................................................................................
+a) Définition et délimitation
+.......................................................................................................
+b) Disponibilité
+.......................................................................................................
+Obligation de construire et droits d’emption légaux
+...........................................................................................................
+Droits de préemption légaux
+...........................................................................................................
+Obligation de construire et droits d’emption contractuels
+...........................................................................................................
+Mise en zone pour un projet particulier
+...........................................................................................................
+Quartiers durables
+...........................................................................................................
+Zone d'utilité publique
+...........................................................................................................
+a) Destination
+.......................................................................................................
+b) Droit d'expropriation
+.......................................................................................................
+c) Droit de préemption
+.......................................................................................................
+d) Plan d’affectation cantonal
+.......................................................................................................
+Zone d'utilisation différée
+...........................................................................................................
+Zone spécifique
+...........................................................................................................
+Zones agricole et viticole
+...........................................................................................................
+a) Définition
+.......................................................................................................
+
+50
+
+42
+43
+43a
 
 44
 
-Section 2
-Plan d'aménagement
-Définition .............................................................................................
-Contenu ..............................................................................................
-
 45
 46
-
-701.0
-Zone à bâtir .........................................................................................
-a) Définition et délimitation .................................................................
-b) Disponibilité ....................................................................................
-Obligation de construire et droits d’emption légaux .............................
-Droits de préemption légaux ...............................................................
-Obligation de construire et droits d’emption contractuels ....................
-Mise en zone pour un projet particulier ...............................................
-Quartiers durables ..............................................................................
-Zone d'utilité publique .........................................................................
-a) Destination .....................................................................................
-b) Droit d'expropriation .......................................................................
-c) Droit de préemption ........................................................................
-d) Plan d’affectation cantonal ..............................................................
-Zone d'utilisation différée ....................................................................
-Zone spécifique ...................................................................................
-Zones agricole et viticole .....................................................................
-a) Définition ........................................................................................
-b) Constructions autorisées ................................................................
-Zone à protéger ..................................................................................
-Espace réservé aux eaux ....................................................................
-Zones réservées .................................................................................
-Protection des sites bâtis ....................................................................
-Abrogé ................................................................................................
-Dangers naturels .................................................................................
-a) Tâches du canton ...........................................................................
-b) Tâches des communes ..................................................................
-c) Plan d’affectation ............................................................................
-d) Financement ...................................................................................
-Dispositions du plan ............................................................................
-Réexamen périodique du plan d’aménagement du plan local ..............
-Abrogé ................................................................................................
-Constructions ou installations hors de la zone à bâtir ..........................
-a) Principe ..........................................................................................
-b) Dérogations ....................................................................................
-c) Constructions ou installations illicites ..............................................
-d) Emoluments ...................................................................................
 
 47
 47a
@@ -3813,34 +3863,82 @@ d) Emoluments ..................................................................
 53
 54
 54
+
+701.0
+b) Constructions autorisées
+.......................................................................................................
+Zone à protéger
+...........................................................................................................
+Espace réservé aux eaux
+...........................................................................................................
+Zones réservées
+...........................................................................................................
+Protection des sites bâtis
+...........................................................................................................
+Abrogé
+...........................................................................................................
+Dangers naturels
+...........................................................................................................
+a) Tâches du canton
+.......................................................................................................
+b) Tâches des communes
+.......................................................................................................
+c) Plan d’affectation
+.......................................................................................................
+d) Financement
+.......................................................................................................
+Dispositions du plan
+...........................................................................................................
+Réexamen périodique du plan d’aménagement du plan
+local
+...........................................................................................................
+Abrogé
+...........................................................................................................
+Constructions ou installations hors de la zone à bâtir
+...........................................................................................................
+a) Principe
+.......................................................................................................
+b) Dérogations
+.......................................................................................................
+c) Constructions ou installations illicites
+.......................................................................................................
+d) Emoluments
+.......................................................................................................
+Section 3
+Plans spéciaux
+Définition
+...........................................................................................................
+Elaboration
+...........................................................................................................
+Contenu
+...........................................................................................................
+Regroupement des constructions
+...........................................................................................................
+Centres d'achat
+...........................................................................................................
+a) Définition
+.......................................................................................................
+
 55
 56
 56a
 57
 57a
 58
+
 58a
 58b
 58c
 58d
 59
 60
+
 61
+
 62
 63
 64
 64a
-
-Section 3
-Plans spéciaux
-Définition .............................................................................................
-Elaboration ..........................................................................................
-Contenu ..............................................................................................
-Regroupement des constructions ........................................................
-Centres d'achat ...................................................................................
-a) Définition ........................................................................................
-b) Frais d'infrastructure .......................................................................
-Plan spécial équivalant à un permis de construire ...............................
 
 65
 66
@@ -3848,30 +3946,43 @@ Plan spécial équivalant à un permis de construire ...........................
 68
 69
 69
-70
-70a
 
+51
+
+701.0
+b) Frais d'infrastructure
+.......................................................................................................
+Plan spécial équivalant à un permis de construire
+.......................................................................................................
 Section 4
 Plans d'alignement communaux
-Définition .............................................................................................
-Obligation d'adopter un plan d'alignement ...........................................
-Principes .............................................................................................
-Contenu ..............................................................................................
-Effets ..................................................................................................
+Définition
+...........................................................................................................
+Obligation d'adopter un plan d'alignement
+...........................................................................................................
+Principes
+...........................................................................................................
+Contenu
+...........................................................................................................
+Effets
+...........................................................................................................
+a) Constructions nouvelles
+.......................................................................................................
+b) Constructions existantes
+.......................................................................................................
+c) Transformations et agrandissements
+.......................................................................................................
+Utilité publique
+...........................................................................................................
+
+70
+70a
 
 71
 72
 73
 74
 75
-49
-
-701.0
-a) Constructions nouvelles .................................................................
-b) Constructions existantes .................................................................
-c) Transformations et agrandissements ..............................................
-Utilité publique ....................................................................................
-
 75
 76
 77
@@ -3879,71 +3990,105 @@ Utilité publique ..............................................................
 
 Section 5
 Plans de quartier et de lotissement
-Définition .............................................................................................
-Regroupement des constructions ........................................................
-Contenu ..............................................................................................
-Elaboration ..........................................................................................
-Plan de lotissement .............................................................................
+Définition
+...........................................................................................................
+Regroupement des constructions
+...........................................................................................................
+Contenu
+...........................................................................................................
+Elaboration
+...........................................................................................................
+Plan de lotissement
+...........................................................................................................
 Plan de quartier et plan de lotissement équivalant à un permis de
-construire ............................................................................................
-
-83a
-
+construire
+...........................................................................................................
 Section 6
 Expropriation
-Expropriation matérielle ......................................................................
-a) Principe ..........................................................................................
-b) Mention au registre foncier .............................................................
-Expropriation formelle .........................................................................
-a) Principe ..........................................................................................
-b) Conditions ......................................................................................
-c) Mesures d'exécution .......................................................................
+Expropriation matérielle
+...........................................................................................................
+a) Principe
+.......................................................................................................
+b) Mention au registre foncier
+.......................................................................................................
+Expropriation formelle
+...........................................................................................................
+a) Principe
+.......................................................................................................
 
-84
-84
-85
-86
-86
-87
-88
-
-Section 7
-Procédure d'adoption et de sanction des plans d'affectation
-Plans communaux d’affectation des zones, plans spéciaux et plans
-d'alignement
-a) Personnes autorisées à établir des plans et format des
-géodonnées ....................................................................................
-b) Envoi et contenu des plans .............................................................
-c) Circulation des plans et préavis du département ............................
-d) Vote du Conseil général .................................................................
-e) Mise à l'enquête .............................................................................
-f) Opposition ......................................................................................
-g) Coordination ...................................................................................
-h) Modifications du projet ....................................................................
-i) Recours et approbation ..................................................................
-j) Caractère obligatoire et sanction ....................................................
-jbis)Non-entrée en matière du département ..........................................
-k) Autres plans ...................................................................................
-l) Abrogé ............................................................................................
-m) Révision .........................................................................................
-mbis)Modification mineure ....................................................................
-n) Interdiction temporaire de bâtir .......................................................
-Principe ...............................................................................................
-Formalités et durée .............................................................................
-Plans de quartier
-a) Personnes autorisées à établir des plans et format des fichiers
-informatiques ...................................................................................
-b) Frais d'élaboration, envoi et contenu des plans ..............................
-c) Circulation des plans et préavis du département ............................
-d) Mise à l'enquête .............................................................................
-e) Opposition ......................................................................................
-50
+52
 
 79
 80
 81
 82
 83
+
+83a
+
+84
+84
+85
+86
+86
+
+701.0
+b) Conditions
+.......................................................................................................
+c) Mesures d'exécution
+.......................................................................................................
+Section 7
+Procédure d'adoption et de sanction des plans d'affectation
+Plans communaux d’affectation des zones, plans spéciaux et plans
+d'alignement
+a) Personnes autorisées à établir des plans et format des
+géodonnées
+.......................................................................................................
+b) Envoi et contenu des plans
+.......................................................................................................
+c) Circulation des plans et préavis du département
+.......................................................................................................
+d) Vote du Conseil général
+.......................................................................................................
+e) Mise à l'enquête
+.......................................................................................................
+f) Opposition
+.......................................................................................................
+g) Coordination
+.......................................................................................................
+h) Modifications du projet
+.......................................................................................................
+i) Recours et approbation
+.......................................................................................................
+j) Caractère obligatoire et sanction
+.......................................................................................................
+jbis)Non-entrée en matière du département
+.......................................................................................................
+k) Autres plans
+.......................................................................................................
+l) Abrogé
+.......................................................................................................
+m) Révision
+.......................................................................................................
+mbis)Modification mineure
+.......................................................................................................
+n) Interdiction temporaire de bâtir
+.......................................................................................................
+Principe
+...........................................................................................................
+Formalités et durée
+...........................................................................................................
+Plans de quartier
+a) Personnes autorisées à établir des plans et format des fichiers
+informatiques
+.......................................................................................................
+b) Frais d'élaboration, envoi et contenu des plans
+.......................................................................................................
+c) Circulation des plans et préavis du département
+.......................................................................................................
+
+87
+88
 
 89
 90
@@ -3960,25 +4105,75 @@ e) Opposition ..................................................................
 98
 99
 99a
+
 100
 101
 
 102
 103
 104
-105
-106
+
+53
 
 701.0
-f) Modifications du projet ....................................................................
-g) Coordination ...................................................................................
-h) Recours et approbation ..................................................................
-i) Caractère obligatoire et sanction ....................................................
-j) Non-entrée en matière du Conseil communal .................................
-k) Effets ..............................................................................................
-l) Révision .........................................................................................
-m) Modification mineure ......................................................................
+d) Mise à l'enquête
+.......................................................................................................
+e) Opposition
+.......................................................................................................
+f) Modifications du projet
+.......................................................................................................
+g) Coordination
+.......................................................................................................
+h) Recours et approbation
+.......................................................................................................
+i) Caractère obligatoire et sanction
+.......................................................................................................
+j) Non-entrée en matière du Conseil communal
+.......................................................................................................
+k) Effets
+.......................................................................................................
+l) Révision
+.......................................................................................................
+m) Modification mineure
+.......................................................................................................
+Section 8
+Equipement, contributions et taxes
+Equipement de la zone à bâtir
+...........................................................................................................
+a) Principe
+.......................................................................................................
+b) Equipement de base et de détail
+.......................................................................................................
+c) Equipements privés
+.......................................................................................................
+Programme d'équipement
+...........................................................................................................
+Plan d'équipement
+...........................................................................................................
+Construction par les propriétaires
+...........................................................................................................
+Frais d'équipement
+...........................................................................................................
+a) Principe
+.......................................................................................................
+b) Participation des propriétaires
+.......................................................................................................
+Prélèvement et niveau des contributions
+...........................................................................................................
+a) Principe
+.......................................................................................................
+b) Périmètre et répartition des frais
+.......................................................................................................
+c) Dispense de participation aux frais
+.......................................................................................................
+Prélèvement et montant de la taxe d'équipement
+...........................................................................................................
+Droit des propriétaires
+...........................................................................................................
+54
 
+105
+106
 107
 107a
 107b
@@ -3987,28 +4182,6 @@ m) Modification mineure ........................................................
 108
 108a
 108b
-
-Section 8
-Equipement, contributions et taxes
-Equipement de la zone à bâtir .............................................................
-a) Principe ..........................................................................................
-b) Equipement de base et de détail ....................................................
-c) Equipements privés ........................................................................
-Programme d'équipement ...................................................................
-Plan d'équipement ..............................................................................
-Construction par les propriétaires ........................................................
-Frais d'équipement ..............................................................................
-a) Principe ..........................................................................................
-b) Participation des propriétaires ........................................................
-Prélèvement et niveau des contributions .............................................
-a) Principe ..........................................................................................
-b) Périmètre et répartition des frais .....................................................
-c) Dispense de participation aux frais .................................................
-Prélèvement et montant de la taxe d'équipement ................................
-Droit des propriétaires .........................................................................
-Contrôle ..............................................................................................
-Cas particuliers ...................................................................................
-Entretien .............................................................................................
 
 109
 109
@@ -4026,43 +4199,65 @@ Entretien ......................................................................
 117
 118
 119
+
+701.0
+Contrôle
+...........................................................................................................
+Cas particuliers
+...........................................................................................................
+Entretien
+...........................................................................................................
+CHAPITRE 4
+Hypothèques légales
+Conditions
+...........................................................................................................
+Information
+...........................................................................................................
+CHAPITRE 5
+Recours
+Autorités de recours
+...........................................................................................................
+Coordination des voies de recours
+...........................................................................................................
+Procédure
+...........................................................................................................
+CHAPITRE 6
+Dispositions pénales
+Contraventions
+...........................................................................................................
+CHAPITRE 7
+Dispositions transitoires et finales
+Adaptation des plans
+...........................................................................................................
+Droit transitoire
+...........................................................................................................
+Frais d'étude assumés
+...........................................................................................................
+a) Par l'Etat
+.......................................................................................................
+b) Par les communes
+.......................................................................................................
+Indemnités à charge des communes
+...........................................................................................................
+Abrogés
+.......................................................................................................
+Abrogation
+...........................................................................................................
+Référendum
+...........................................................................................................
+
 120
 121
 122
 
-CHAPITRE 4
-Hypothèques légales
-Conditions ...........................................................................................
-Information ..........................................................................................
-
 123
 124
-
-CHAPITRE 5
-Recours
-Autorités de recours ............................................................................
-Coordination des voies de recours ......................................................
-Procédure ...........................................................................................
 
 125
 125a
 126
 
-CHAPITRE 6
-Dispositions pénales
-Contraventions ....................................................................................
-
 127
-
-CHAPITRE 7
-Dispositions transitoires et finales
-Adaptation des plans ...........................................................................
-Droit transitoire ....................................................................................
-Frais d'étude assumés ........................................................................
-a) Par l'Etat .........................................................................................
-b) Par les communes ..........................................................................
-Indemnités à charge des communes ...................................................
-Abrogés ...............................................................................................
 
 128
 129
@@ -4072,14 +4267,8 @@ Abrogés .......................................................................
 132
 133
 à
-51
-
-701.0
-Abrogation ..........................................................................................
-Référendum ........................................................................................
-
-52
-
 141
 142
 143
+
+55
