@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/130898/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/130901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Regionalkonferenzen (RKV)
-vom 24.10.2007 (Stand 01.01.2019)
+vom 24.10.2007 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absatz 1 des Gemeindegesetzes vom 16. März 1998
@@ -137,8 +137,7 @@ Geschäftsreglement
 1
 Das Geschäftsreglement gemäss RKGV regelt im Rahmen der gesetzlichen
 Bestimmungen die Aufgaben, die Organisation und das Verfahren, die Bildung
-und Organisation von Teilkonferenzen, den Finanzhaushalt sowie die Auflösung
-der Regionalkonferenzen.
+und Organisation von Teilkonferenzen, den Finanzhaushalt sowie die Auflösung der Regionalkonferenzen.
 2
 
 Die Regionalkonferenzen können unter dem Vorbehalt der fakultativen Volksabstimmung ein eigenes Geschäftsreglement erlassen. Sie können darin vom
@@ -232,7 +231,7 @@ Herzogenbuchsee, Huttwil, Inkwil, Langenthal, Lotzwil, Madiswil, Melchnau,
 Niederbipp, Niederönz, Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach,
 Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen,
 Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei
-Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wolfisberg, Wynau, Wyssachen. *
+Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wynau, Wyssachen. *
 Art. A1-3 Regionalkonferenz Emmental
 1
 Perimeter: Die Regionalkonferenz Emmental umfasst das Gebiet des Verwaltungskreises Emmental (als Teil der Verwaltungsregion Emmental- Oberaargau) mit den nachfolgend aufgeführten Gemeinden.
@@ -256,12 +255,12 @@ den nachfolgend aufgeführten Gemeinden.
 2
 
 Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgarten bei Bern, Brenzikofen, Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen, Gerzensee,
-Grosshöchstetten, Guggisberg, Gurbrü, Häutligen, Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen,
-Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden,
-Lohnstorf, Mattstetten, Meikirch, Mirchel, Moosseedorf, Mühleberg, Mühlethurnen, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg,
-Niederhünigen, Niedermuhlern, Oberbalm, Oberdiessbach, Oberhünigen,
-Oberthal, Oppligen, Ostermundigen, Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schwarzenburg, Stettlen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen, Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei
-Bern, Worb, Zäziwil, Zollikofen, Zuzwil (BE). *
+Grosshöchstetten, Guggisberg, Gurbrü, Häutligen, Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden, Mattstetten, Meikirch,
+Mirchel, Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Oberbalm,
+Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen, Riggisberg,
+Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen, Wichtrach,
+Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil, Zollikofen, Zuzwil
+(BE). *
 Art. A1-5 Regionalkonferenz Thun Oberland-West
 1
 Perimeter: Die Regionalkonferenz Thun Oberland-West umfasst das Gebiet
@@ -275,7 +274,9 @@ der Verwaltungskreise Thun, Frutigen-Niedersimmental sowie ObersimmentalSaanen (
 
 Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen, Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im Simmental, Fahrni, Forst-Längenbühl, Frutigen, Gsteig, Gurzelen, Heiligenschwendi, Heimberg,
 Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Oberhofen am Thunersee, Oberlangenegg, Oberwil im
-Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Schwendibach, Seftigen, Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg. *
+Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Seftigen,
+Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE),
+Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg. *
 Art. A1-6 Regionalkonferenz Oberland-Ost
 1
 Perimeter: Die Regionalkonferenz Oberland-Ost umfasst das Gebiet des Verwaltungskreises Interlaken-Oberhasli (als Teil der Verwaltungsregion Oberland)
@@ -324,12 +325,15 @@ Beschluss
 16.11.2016
 22.11.2017
 28.11.2018
+06.11.2019
+06.11.2019
+06.11.2019
 
 Inkrafttreten
 01.01.2008
 01.01.2009
-01.01.2009
 01.01.2010
+01.01.2009
 01.01.2010
 01.01.2010
 01.01.2010
@@ -352,6 +356,9 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -380,9 +387,15 @@ Art. A1-3 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
+Art. A1-2 Abs. 2
+Art. A1-4 Abs. 2
+Art. A1-5 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -436,6 +449,9 @@ BAG-Fundstelle
 16-082
 17-063
 18-101
+19-068
+19-068
+19-068
 
 9
 
@@ -455,6 +471,7 @@ Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
+Art. A1-2 Abs. 2
 Art. A1-3 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
@@ -467,6 +484,8 @@ Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
+Art. A1-4 Abs. 2
+Art. A1-5 Abs. 2
 Art. A1-5 Abs. 2
 Art. A1-6 Abs. 2
 
@@ -483,6 +502,7 @@ Beschluss
 11.11.2009
 01.12.2010
 28.10.2015
+06.11.2019
 28.10.2015
 15.10.2008
 15.10.2008
@@ -495,7 +515,9 @@ Beschluss
 16.11.2016
 22.11.2017
 28.11.2018
+06.11.2019
 06.11.2013
+06.11.2019
 06.11.2013
 
 Inkrafttreten
@@ -511,9 +533,10 @@ Inkrafttreten
 01.01.2010
 01.01.2011
 01.01.2016
+01.01.2020
 01.01.2016
-01.01.2010
 01.01.2009
+01.01.2010
 01.01.2010
 01.01.2011
 01.01.2012
@@ -523,11 +546,16 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -567,6 +595,7 @@ BAG-Fundstelle
 09-142
 10-105
 15-89
+19-068
 15-89
 08-115
 08-115
@@ -579,5 +608,7 @@ BAG-Fundstelle
 16-082
 17-063
 18-101
+19-068
 13-98
+19-068
 13-98
