@@ -3,627 +3,420 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/180891/de"
+version: "2020-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/821.11/versions/975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
-format: "pdf"
+format: "lexwork"
 ---
 
 821.11
-Vollzugsverordnung
-zum Landwirtschaftsgesetz
+
+Vollzugsverordnung<br>zum Landwirtschaftsgesetz
+
 (Kantonale Landwirtschaftsverordnung, kLwV)
-vom 22. September 20151
 
-De r Reg ieru ngsr a t von N idw alden ,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 3, 3a,
-5, 11, 13, 17, 18 und 30 des Einführungsgesetzes vom 24. Oktober 2001
-zum Bundesgesetz über die Landwirtschaft (Kantonales Landwirtschaftsgesetz, kLwG)2,
-beschliess t:
-I.
+vom 22.09.2015 (Stand 01.01.2020)
 
-PRODUKTION, QUALITÄT UND ABSATZ
+Der Regierungsrat von Nidwalden,
 
-A.
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 3, 3a, 5, 11, 13, 17, 18 und 30 des Einführungsgesetzes vom 24. Oktober 2001 zum Bundesgesetz über die Landwirtschaft (Kantonales Landwirtschaftsgesetz, kLwG)[^1],
 
-Bewirtschaftungsmethoden
+beschliesst:
 
-1.
+# 1 Produktion, Qualität und Absatz
 
-Hochstammbäume
+## 1.1 Bewirtschaftungsmethoden
 
-§1
+### 1.1.1 Hochstammbäume
 
-Grundsatz
+###### § 1 Grundsatz
 
-1 Der Kanton entrichtet für die Ersatzpflanzung eines Hochstammbaumes einen Beitrag von Fr. 200.–, sofern mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden.15
-2 Je Beitragsjahr und Gesuchstellerin oder Gesuchsteller werden Ersatzpflanzungen von höchstens 15 Hochstammbäumen unterstützt.
-3 Beiträge werden nur ausgerichtet, wenn die gesuchstellende Person
-nach Bundesrecht direktzahlungsberechtigt ist.
+<sup>1</sup> Der Kanton entrichtet für die Ersatzpflanzung eines Hochstammbaumes einen Beitrag von Fr. 200.–, sofern mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden. \*
 
-§2
+<sup>2</sup> Je Beitragsjahr und Gesuchstellerin oder Gesuchsteller werden Ersatzpflanzungen von höchstens 15 Hochstammbäumen unterstützt.
 
-Beitragsberechtigte Bäume
+<sup>3</sup> Beiträge werden nur ausgerichtet, wenn die gesuchstellende Person nach Bundesrecht direktzahlungsberechtigt ist.
 
-1 Beitragsberechtigt ist die Pflanzung von Steinobst-, Kastanien- und
-Nussbäumen. Die Pflanzung von Kernobstbäumen ist beitragsberechtigt,
-wenn diese durch die Forschungsanstalt Agroscope in Bezug auf Feuerbrand als robuste Sorten eingestuft sind. Massgebend ist die im jeweiligen Gesuchsjahr gültige Sortenliste.
+###### § 2 Beitragsberechtigte Bäume
 
-Stand: 1. August 2018
+<sup>1</sup> Beitragsberechtigt ist die Pflanzung von Steinobst-, Kastanien- und Nussbäumen. Die Pflanzung von Kernobstbäumen ist beitragsberechtigt, wenn diese durch die Forschungsanstalt Agroscope in Bezug auf Feuerbrand als robuste Sorten eingestuft sind. Massgebend ist die im jeweiligen Gesuchsjahr gültige Sortenliste.
 
-1
+<sup>2</sup> Die Stammhöhe muss bei Steinobstbäumen mindestens 1.2 m und bei den übrigen Bäumen mindestens 1.6 m betragen.
 
-821.11
+<sup>3</sup> Die einzelnen Bäume müssen in einer Distanz angepflanzt sein, die eine normale Entwicklung und Ertragsfähigkeit der Bäume gewährleistet.
 
-Kantonale Landwirtschaftsverordnung, kLwV
+<sup>4</sup> Beiträge werden nur ausgerichtet, wenn je Hektare höchstens folgende Anzahl Bäume stehen:
 
-2 Die Stammhöhe muss bei Steinobstbäumen mindestens 1.2 m und bei
-den übrigen Bäumen mindestens 1.6 m betragen.
-3 Die einzelnen Bäume müssen in einer Distanz angepflanzt sein, die
-eine normale Entwicklung und Ertragsfähigkeit der Bäume gewährleistet.
-4 Beiträge werden nur ausgerichtet, wenn je Hektare höchstens folgende Anzahl Bäume stehen:
-1. 120 Kernobst- und Steinobstbäume, ohne Kirschbäume;
-2. 100 Kirsch-, Nuss- und Kastanienbäume.
+- 1. 120 Kernobst- und Steinobstbäume, ohne Kirschbäume;
+- 2. 100 Kirsch-, Nuss- und Kastanienbäume.
 
-Von der Beitragsberechtigung ausgenommen sind:
-Pflanzungen in Obstanlagen gemäss der Landwirtschaftlichen Begriffsverordnung (LBV)3;
-2. Spindelhochstamm-Feldobstbäume.
-5
+<sup>5</sup> Von der Beitragsberechtigung ausgenommen sind:
 
-1.
+- 1. Pflanzungen in Obstanlagen gemäss der Landwirtschaftlichen Begriffsverordnung (LBV)[^2];
+- 2. Spindelhochstamm-Feldobstbäume.
 
-§3
+###### § 3 Auflagen
 
-Auflagen
+<sup>1</sup> Es dürfen keine Herbizide eingesetzt werden, um den Stamm frei zu halten, ausgenommen in den ersten fünf Jahren nach der Pflanzung.
 
-Es dürfen keine Herbizide eingesetzt werden, um den Stamm frei zu
-halten, ausgenommen in den ersten fünf Jahren nach der Pflanzung.
-1
+<sup>2</sup> Die Bäume sind fachgerecht zu schneiden. Absterbende Bäume sind zu ersetzen.
 
-2 Die Bäume sind fachgerecht zu schneiden. Absterbende Bäume sind
-zu ersetzen.
-3 Die Bäume müssen während mindestens sechs Jahren bestehen bleiben.
+<sup>3</sup> Die Bäume müssen während mindestens sechs Jahren bestehen bleiben.
 
-§4
+###### § 4 Verfahren
 
-Verfahren
+<sup>1</sup> Die Gesuche sind jeweils vor Ende des Beitragsjahres einzureichen. Dieses dauert von Juli bis Juni.
 
-1 Die Gesuche sind jeweils vor Ende des Beitragsjahres einzureichen.
-Dieses dauert von Juli bis Juni.
+<sup>2</sup> Den Gesuchen sind insbesondere beizulegen:
 
-1.
-2.
+- 1. die Kaufbelege für das Pflanzgut mit dem Nachweis der Sorte;
+- 2. ein Situationsplan, auf dem die Pflanzstandorte eingetragen sind.
 
-Den Gesuchen sind insbesondere beizulegen:
-die Kaufbelege für das Pflanzgut mit dem Nachweis der Sorte;
-ein Situationsplan, auf dem die Pflanzstandorte eingetragen sind.
+<sup>3</sup> Das Amt kontrolliert die Einhaltung der Bedingungen und Auflagen.
 
-3
+### 1.1.2 Verminderung von Ammoniakverlusten
 
-Das Amt kontrolliert die Einhaltung der Bedingungen und Auflagen.
+###### § 5 \* Grundsatz
 
-2
+<sup>1</sup> Der Kanton fördert das Ausbringen von flüssigem Hof- und Recyclingdünger mittels emissionsmindernder Ausbringverfahren wie dem Schleppschlauchverfahren mit einzelbetrieblichen Beiträgen.
 
-2.
-§5
+<sup>2</sup> Die Gewährung der Beiträge richtet sich nach der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)[^3].
 
-Verminderung von Ammoniakverlusten
-Grundsatz
+###### § 6 \* Beitrag
 
-1 Der Kanton fördert das Ausbringen von flüssigem Hof- und Recyclingdünger mittels emissionsmindernder Ausbringverfahren wie dem
-Schleppschlauchverfahren mit einzelbetrieblichen Beiträgen.
+<sup>1</sup> Der Beitrag beträgt Fr. 10.– je Hektare und Güllegabe.
 
-2
+###### § 7 \* Nachweispflicht
 
-Kantonale Landwirtschaftsverordnung, kLwV
+<sup>1</sup> Die gesuchstellende Person hat die gemäss Art. 78 Abs. 4 DZV[^4] erforderlichen Aufzeichnungen beim Amt einzureichen.
 
-821.11
+<sup>2</sup> Das Amt bestimmt, in welcher Form die Eingabe zu erfolgen hat.
 
-2 Die Gewährung der Beiträge richtet sich nach der Verordnung über die
-Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung,
-DZV)4.
+### 1.1.3 Produktionssysteme
 
-§6
+###### § 8 Grundsatz
 
-Beitrag
+<sup>1</sup> Der Kanton fördert die graslandbasierte Milch- und Fleischproduktion mit Beiträgen.
 
-Der Beitrag beträgt Fr. 10.– je Hektare und Güllegabe.
-§7
+<sup>2</sup> Die Gewährung der Beiträge richtet sich nach der DZV[^5].
 
-Nachweispflicht
+###### § 9 \* Beitrag
 
-Die gesuchstellende Person hat die gemäss Art. 78 Abs. 4 DZV4 erforderlichen Aufzeichnungen beim Amt einzureichen.
-1
+<sup>1</sup> Der Beitrag beträgt Fr. 30.– je Hektare Grünfläche des Betriebs und Jahr.
 
-2
+### 1.1.4 Biodiversität
 
-Das Amt bestimmt, in welcher Form die Eingabe zu erfolgen hat.
+###### § 10 Grundsatz
 
-3.
+<sup>1</sup> Die Gewährung der Biodiversitätsbeiträge richtet sich nach der DZV[^6].
 
-Produktionssysteme
+<sup>2</sup> Für die Beurteilung der biologischen und landschaftsästhetischen Aspekte ist im Rahmen des Vollzugs der DZV die Fachstelle für Natur- und Landschaftsschutz zuständig.
 
-§8
+###### § 11 Bewertungsgrundlagen für den Qualitätsbeitrag
 
-Grundsatz
+<sup>1</sup> Die für den Natur- und Landschaftsschutz zuständige Direktion kann unter Vorbehalt von Art. 59 Abs. 3 DZV[^7] andere Grundlagen für die Bewertung der botanischen Qualitätsstufe II und der für die Biodiversität förderlichen Strukturen festlegen.
 
-1 Der Kanton fördert die graslandbasierte Milch- und Fleischproduktion
-mit Beiträgen.
-2
+###### § 12 Vernetzungsbeitrag
 
-Die Gewährung der Beiträge richtet sich nach der DZV4.
+<sup>1</sup> Der Kanton gewährt Vernetzungsbeiträge.
 
-§9
+<sup>2</sup> Es gelten die Mindestanforderungen des Bundes gemäss Art. 62 sowie Anhang 4 lit. B DZV[^8] an die Vernetzung.
 
-Beitrag15
+<sup>3</sup> Beiträge werden nur gewährt, wenn die Flächen nach einem von der für den Natur- und Landschaftsschutz zuständigen Direktion genehmigten Vernetzungsprojekt angelegt und bewirtschaftet werden. Diese Direktion erlässt auch die kantonalen Mindestanforderungen für die Vernetzungsprojekte.
 
-Der Beitrag beträgt Fr. 30.– je Hektare Grünfläche des Betriebs und Jahr.
-4.
+<sup>4</sup> Die Höhe der Beiträge richtet sich nach den entsprechenden Höchstansätzen gemäss Art. 61 Abs. 4 sowie Anhang 7 Ziffer 3.2.1 DZV.
 
-Biodiversität
+###### § 13 Nachweis der Biodiversität
 
-§ 10
-1
+<sup>1</sup> Das Amt bezeichnet die für die Beurteilung und die Kontrolle der botanischen Qualitätsstufe II und der Vernetzung zuständigen Expertinnen und Experten.
 
-Grundsatz
+<sup>2</sup> Für Flächen in rechtskräftig ausgeschiedenen nationalen oder kantonalen Naturschutzgebieten und für Flächen, für die kantonale Naturschutzverträge bestehen, ist die Fachstelle für Natur- und Landschaftsschutz für die Beurteilung und die Kontrolle zuständig.
 
-Die Gewährung der Biodiversitätsbeiträge richtet sich nach der DZV4.
+### 1.1.5 Landschaftsqualität
 
-2 Für die Beurteilung der biologischen und landschaftsästhetischen Aspekte ist im Rahmen des Vollzugs der DZV die Fachstelle für Natur- und
-Landschaftsschutz zuständig.
+###### § 14 Grundsatz
 
-§ 11
+<sup>1</sup> Der Kanton fördert im Rahmen von Landschaftsqualitätsprojekten Massnahmen zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften.
 
-Bewertungsgrundlagen für den Qualitätsbeitrag
+<sup>2</sup> Die Gewährung von Landschaftsqualitätsbeiträgen richtet sich nach der DZV[^9] sowie der Richtlinie für Landschaftsqualitätsbeiträge des Bundesamtes für Landwirtschaft[^10].
 
-Die für den Natur- und Landschaftsschutz zuständige Direktion kann unter Vorbehalt von Art. 59 Abs. 3 DZV4 andere Grundlagen für die Bewertung der botanischen Qualitätsstufe II und der für die Biodiversität förderlichen Strukturen festlegen.
+###### § 15 Landschaftsqualitätsprojekte
 
-Stand: 1. August 2018
+<sup>1</sup> Die Fachstelle für Natur- und Landschaftsschutz unterstützt das Amt bei der Entwicklung und Umsetzung von kantonalen Landschaftsqualitätsprojekten.
 
-3
+<sup>2</sup> Die Direktion reicht die kantonalen Landschaftsqualitätsprojekte nach Konsultation der für die Natur- und Landschaftsschutz zuständigen Direktion beim Bundesamt für Landwirtschaft ein.
 
-821.11
+###### § 16 Beitragshöhe
 
-Kantonale Landwirtschaftsverordnung, kLwV
+<sup>1</sup> Die Höhe der Beiträge pro Massnahme richtet sich nach den vom Bundesamt für Landwirtschaft genehmigten Ansätzen in den kantonalen Landschaftsqualitätsprojekten. Diese betragen höchstens 10 Prozent als Gegenleistung zu den vom Bund übernommenen 90 Prozent.
 
-§ 12
-Vernetzungsbeitrag
-1 Der Kanton gewährt Vernetzungsbeiträge.
-2 Es gelten die Mindestanforderungen des Bundes gemäss Art. 62 sowie Anhang 4 lit. B DZV4 an die Vernetzung.
-3 Beiträge werden nur gewährt, wenn die Flächen nach einem von der
-für den Natur- und Landschaftsschutz zuständigen Direktion genehmigten Vernetzungsprojekt angelegt und bewirtschaftet werden. Diese Direktion erlässt auch die kantonalen Mindestanforderungen für die Vernetzungsprojekte.
-4 Die Höhe der Beiträge richtet sich nach den entsprechenden Höchstansätzen gemäss Art. 61 Abs. 4 sowie Anhang 7 Ziffer 3.2.1 DZV.
-§ 13
-Nachweis der Biodiversität
-1 Das Amt bezeichnet die für die Beurteilung und die Kontrolle der botanischen Qualitätsstufe II und der Vernetzung zuständigen Expertinnen
-und Experten.
-2 Für Flächen in rechtskräftig ausgeschiedenen nationalen oder kantonalen Naturschutzgebieten und für Flächen, für die kantonale Naturschutzverträge bestehen, ist die Fachstelle für Natur- und Landschaftsschutz für die Beurteilung und die Kontrolle zuständig.
-5.
+<sup>2</sup> Der Kanton entrichtet einen Neuntel des Beitrages des Bundes.
 
-Landschaftsqualität
+### 1.1.6 Projekte
 
-§ 14
-Grundsatz
-1 Der Kanton fördert im Rahmen von Landschaftsqualitätsprojekten
-Massnahmen zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften.
-2 Die Gewährung von Landschaftsqualitätsbeiträgen richtet sich nach
-der DZV4 sowie der Richtlinie für Landschaftsqualitätsbeiträge des Bundesamtes für Landwirtschaft5.
-§ 15
-Landschaftsqualitätsprojekte
-1 Die Fachstelle für Natur- und Landschaftsschutz unterstützt das Amt
-bei der Entwicklung und Umsetzung von kantonalen Landschaftsqualitätsprojekten.
-2 Die Direktion reicht die kantonalen Landschaftsqualitätsprojekte nach
-Konsultation der für die Natur- und Landschaftsschutz zuständigen Direktion beim Bundesamt für Landwirtschaft ein.
-4
+###### § 17 Unterstützung von Projekten
 
-Kantonale Landwirtschaftsverordnung, kLwV
+<sup>1</sup> Projekte, welche die Förderung einer umweltgerechten, landschaftsverträglichen oder ressourceneffizienten Bewirtschaftung zum Ziel haben, kann die Direktion mit Beiträgen unterstützen.
 
-§ 16
+## 1.2 Absatzförderung
 
-821.11
+###### § 18 Grundsatz
 
-Beitragshöhe
+<sup>1</sup> Die Direktion gewährt im Rahmen von Art. 11 Abs. 2 und 3 kLwG[^11] Beiträge für die Ausarbeitung und Durchführung von Massnahmen und Projekten zur Förderung des Absatzes von Landwirtschaftsprodukten.
 
-1 Die Höhe der Beiträge pro Massnahme richtet sich nach den vom Bundesamt für Landwirtschaft genehmigten Ansätzen in den kantonalen
-Landschaftsqualitätsprojekten. Diese betragen höchstens 10 Prozent als
-Gegenleistung zu den vom Bund übernommenen 90 Prozent.
-2
+<sup>2</sup> Für die gleiche einzelbetriebliche Massnahme und das gleiche einzelbetriebliche Projekt wird pro Betrieb nur einmal ein Beitrag gewährt. Für gleiche gemeinschaftliche Massnahmen und Projekte ist eine wiederkehrende Unterstützung befristet möglich.
 
-Der Kanton entrichtet einen Neuntel des Beitrages des Bundes.
+<sup>3</sup> Die Beiträge können zusätzlich zu Investitionshilfen an Strukturverbesserungen gewährt werden.
 
-6.
+###### § 19 Landwirtschaftsprodukte
 
-Projekte
+<sup>1</sup> Als Landwirtschaftsprodukte im Sinne dieser Verordnung gelten verwertbare Erzeugnisse aus Pflanzenbau und Nutztierhaltung.
 
-§ 17
+###### § 20 Voraussetzungen
 
-Unterstützung von Projekten
+<sup>1</sup> Beiträge werden ausgerichtet, wenn die Massnahme oder das Projekt:
 
-Projekte, welche die Förderung einer umweltgerechten, landschaftsverträglichen oder ressourceneffizienten Bewirtschaftung zum Ziel haben,
-kann die Direktion mit Beiträgen unterstützen.
-B.
+- 1. die Wettbewerbsfähigkeit der Landwirtschaft erhält oder fördert;
+- 2. regionalwirtschaftlichen Interessen nicht zuwiderläuft;
+- 3. die Erhaltung der Marktanteile oder eine positive Wirkung auf die regionale Wertschöpfung bezweckt; und
+- 4. den Anforderungen zur Erreichung der Massnahmen- und Projektziele genügt.
 
-Absatzförderung
+<sup>2</sup> Die Trägerschaft hat mindestens 40 Prozent der anrechenbaren Kosten zu finanzieren; bei Vorabklärungen werden Beiträge Dritter angerechnet.
 
-§ 18
+<sup>3</sup> Die Trägerschaft hat dem Amt auf Verlangen Rechenschaft über die Zielerreichung und die Realisierung der Massnahmen sowie die Verwendung der Mittel abzulegen.
 
-Grundsatz
+###### § 21 Beiträge 1. anrechenbare Kosten
 
-Die Direktion gewährt im Rahmen von Art. 11 Abs. 2 und 3 kLwG2 Beiträge für die Ausarbeitung und Durchführung von Massnahmen und Projekten zur Förderung des Absatzes von Landwirtschaftsprodukten.
-1
+<sup>1</sup> Als anrechenbare Kosten gelten Aufwendungen, die für die Ausarbeitung und zweckmässige Durchführung der Massnahme oder des Projektes erforderlich sind, insbesondere:
 
-2 Für die gleiche einzelbetriebliche Massnahme und das gleiche einzelbetriebliche Projekt wird pro Betrieb nur einmal ein Beitrag gewährt. Für
-gleiche gemeinschaftliche Massnahmen und Projekte ist eine wiederkehrende Unterstützung befristet möglich.
-3 Die Beiträge können zusätzlich zu Investitionshilfen an Strukturverbesserungen gewährt werden.
+- 1. für Vorabklärungen, die Planung, den Aufbau und die Koordination; sowie
+- 2. im Bereich Marketing und Kommunikation.
 
-§ 19
+###### § 22 2. Beitragshöhe
 
-Landwirtschaftsprodukte
+<sup>1</sup> Der Kantonsbeitrag beträgt höchstens 60 Prozent der anrechenbaren Kosten.
 
-Als Landwirtschaftsprodukte im Sinne dieser Verordnung gelten verwertbare Erzeugnisse aus Pflanzenbau und Nutztierhaltung.
-§ 20
-1
+<sup>2</sup> Soll mit der Massnahme oder dem Projekt der Absatz von Landwirtschaftsprodukten gefördert werden, die nicht ausschliesslich im Kanton hergestellt werden, ist der Kantonsbeitrag herabzusetzen.
 
-1.
-2.
-3.
+###### § 23 Gesuche
 
-Voraussetzungen
+<sup>1</sup> Beitragsgesuche können jederzeit eingereicht werden.
 
-Beiträge werden ausgerichtet, wenn die Massnahme oder das Projekt:
-die Wettbewerbsfähigkeit der Landwirtschaft erhält oder fördert;
-regionalwirtschaftlichen Interessen nicht zuwiderläuft;
-die Erhaltung der Marktanteile oder eine positive Wirkung auf die regionale Wertschöpfung bezweckt; und
+<sup>2</sup> Sie haben mindestens folgende Unterlagen zu umfassen:
 
-Stand: 1. August 2018
+- 1. eine Stellungnahme zur Erfüllung der Voraussetzungen gemäss § 20;
+- 2. den Massnahmen- oder Projektbeschrieb mit Antrag; und
+- 3. das Budget sowie den Finanzierungsplan.
 
-5
+## 1.3 Qualität
 
-821.11
-4.
+###### § 24 Sicherung der Milchqualität
 
-Kantonale Landwirtschaftsverordnung, kLwV
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss Art. 14 der Milchprüfungsverordnung (MiPV)[^12] und verfügt die Milchliefersperre gemäss Art. 15 MiPV.
 
-den Anforderungen zur Erreichung der Massnahmen- und Projektziele genügt.
+###### § 25 Primärproduktion
 
-2 Die Trägerschaft hat mindestens 40 Prozent der anrechenbaren Kosten zu finanzieren; bei Vorabklärungen werden Beiträge Dritter angerechnet.
-3 Die Trägerschaft hat dem Amt auf Verlangen Rechenschaft über die
-Zielerreichung und die Realisierung der Massnahmen sowie die Verwendung der Mittel abzulegen.
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7 und 8 der Verordnung über die Primärproduktion (VPrP)[^13].
 
-§ 21
+# 2 Soziale Begleitmassnahmen
 
-Beiträge
-1. anrechenbare Kosten
+###### § 26 Betriebshilfe
 
-Als anrechenbare Kosten gelten Aufwendungen, die für die Ausarbeitung
-und zweckmässige Durchführung der Massnahme oder des Projektes erforderlich sind, insbesondere:
-1. für Vorabklärungen, die Planung, den Aufbau und die Koordination;
-sowie
-2. im Bereich Marketing und Kommunikation.
-§ 22
+<sup>1</sup> Für die Beurteilung der wirtschaftlichen Tragbarkeit gemäss Art. 7 der Verordnung über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV)[^14] sowie für die Auflagen sind die §§ 33–36 anwendbar.
 
-2. Beitragshöhe
+###### § 27 Betriebsumstellungen, Betriebsaufgaben 1. Grundsatz
 
-1 Der Kantonsbeitrag beträgt höchstens 60 Prozent der anrechenbaren
-Kosten.
-2 Soll mit der Massnahme oder dem Projekt der Absatz von Landwirtschaftsprodukten gefördert werden, die nicht ausschliesslich im Kanton
-hergestellt werden, ist der Kantonsbeitrag herabzusetzen.
+<sup>1</sup> Der Kanton leistet im Rahmen von Art. 13 kLwG[^15] Beiträge an die Erarbeitung von Entscheidungsgrundlagen für Betriebsumstellungen oder Betriebsaufgaben.
 
-§ 23
-1
+###### § 28 2. Voraussetzungen, Rechenschaftspflicht
 
-Gesuche
+<sup>1</sup> Die Betriebsleitung hat im schriftlichen Gesuch insbesondere ihre Erwartungen an die Entwicklungspfade und ihre Bereitschaft, sich aktiv an der Erarbeitung der Entscheidungsgrundlage zu beteiligen, darzulegen.
 
-Beitragsgesuche können jederzeit eingereicht werden.
+<sup>2</sup> Über den Umsetzungsplan des erarbeiteten Entwicklungspfades beziehungsweise Betriebskonzeptes haben die Beteiligten schriftlich Rechenschaft abzulegen.
 
-Sie haben mindestens folgende Unterlagen zu umfassen:
-eine Stellungnahme zur Erfüllung der Voraussetzungen gemäss
-§ 20;
-2. den Massnahmen- oder Projektbeschrieb mit Antrag; und
-3. das Budget sowie den Finanzierungsplan.
-2
+###### § 29 3. anrechenbare Kosten, Beiträge
 
-1.
+<sup>1</sup> Anrechenbar sind nur jene Kosten, die einen unmittelbaren Zusammenhang mit der Massnahme haben.
 
-6
+<sup>2</sup> Die Betriebsleitung hat mindestens 50 Prozent der Kosten zu tragen.
 
-Kantonale Landwirtschaftsverordnung, kLwV
+<sup>3</sup> Je Betrieb werden innerhalb von fünf Jahren Beiträge von insgesamt höchstens Fr. 5'000.– ausbezahlt.
 
-C.
+###### § 30 4. Gesuche
 
-821.11
+<sup>1</sup> Beitragsgesuche können jederzeit eingereicht werden.
 
-Qualität
+# 3 Strukturverbesserungen
 
-§ 24
-Sicherung der Milchqualität
-Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss Art. 14 der Milchprüfungsverordnung (MiPV)6 und verfügt die Milchliefersperre gemäss Art. 15
-MiPV.
-§ 25
-Primärproduktion
-Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7 und 8 der Verordnung über
-die Primärproduktion (VPrP)7.
-II.
+###### § 31 Allgemeine Bestimmungen 1. Grundsatz
 
-SOZIALE BEGLEITMASSNAHMEN
+<sup>1</sup> Investitionshilfen wie Beiträge und Investitionskredite werden nur gewährt, wenn die Finanzierung und die Tragbarkeit der Massnahmen auch unter Berücksichtigung der zukünftigen agrarpolitischen und wirtschaftlichen Rahmenbedingungen ausgewiesen sind.
 
-§ 26
-Betriebshilfe
-Für die Beurteilung der wirtschaftlichen Tragbarkeit gemäss Art. 7 der
-Verordnung über die sozialen Begleitmassnahmen in der Landwirtschaft
-(SBMV)8 sowie für die Auflagen sind die §§ 33–36 anwendbar.
-§ 27
+<sup>2</sup> Es werden nur kostenoptimierte und zweckmässige Strukturverbesserungsmassnahmen mit Investitionshilfen unterstützt.
 
-Betriebsumstellungen, Betriebsaufgaben
-1. Grundsatz
-Der Kanton leistet im Rahmen von Art. 13 kLwG2 Beiträge an die Erarbeitung von Entscheidungsgrundlagen für Betriebsumstellungen oder
-Betriebsaufgaben.
-§ 28
+<sup>3</sup> Unter Vorbehalt abweichender Bestimmungen findet die Bundesgesetzgebung Anwendung.
 
-2. Voraussetzungen, Rechenschaftspflicht
+###### § 32 \* 2. Mindestbeiträge
 
-Die Betriebsleitung hat im schriftlichen Gesuch insbesondere ihre Erwartungen an die Entwicklungspfade und ihre Bereitschaft, sich aktiv an
-der Erarbeitung der Entscheidungsgrundlage zu beteiligen, darzulegen.
-1
+<sup>1</sup> Für landwirtschaftliche Strukturverbesserungen werden keine kantonalen Beiträge unter Fr. 10'000.– gewährt.
 
-2 Über den Umsetzungsplan des erarbeiteten Entwicklungspfades beziehungsweise Betriebskonzeptes haben die Beteiligten schriftlich Rechenschaft abzulegen.
+<sup>2</sup> Die Untergrenze gilt nicht für Beiträge an Grundlagenbeschaffungen, Untersuchungen, periodische Wiederinstandstellungen sowie bauliche Massnahmen und Einrichtungen für ökologische Ziele. \*
 
-§ 29
+###### § 33 Einzelbetriebliche Massnahmen 1. Betriebsführung
 
-3. anrechenbare Kosten, Beiträge
+<sup>1</sup> Um die erfolgreiche Betriebsführung nachzuweisen, sind mit dem Gesuch für einzelbetriebliche Massnahmen die Buchhaltungsabschlüsse der vergangenen drei Jahre vorzulegen.
 
-1 Anrechenbar sind nur jene Kosten, die einen unmittelbaren Zusammenhang mit der Massnahme haben.
+<sup>2</sup> Bei grossen Investitionen ist die Zweckmässigkeit mit einem Betriebskonzept gemäss Art. 6 Abs. 2 der Verordnung über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV)[^16] zu belegen.
 
-Stand: 1. August 2018
+###### § 34 2. tragbare Belastung
 
-7
+<sup>1</sup> Die Beurteilung der wirtschaftlichen Tragbarkeit ist mit einem geeigneten Planungsinstrument über mindestens fünf Jahre aufzuzeigen. Als Basis für die Planungsinstrumente dienen in erster Linie die Buchhaltungszahlen des Betriebes.
 
-821.11
-2
+<sup>2</sup> Die Entwicklungen der betrieblichen, marktwirtschaftlichen und agrarpolitischen Rahmenbedingungen sind zu berücksichtigen.
 
-Kantonale Landwirtschaftsverordnung, kLwV
+<sup>3</sup> Sind für den Nachweis der Finanzier- und Tragbarkeit eines Projektes ausserlandwirtschaftliche Einkünfte nötig, müssen diese angemessen belegt werden können.
 
-Die Betriebsleitung hat mindestens 50 Prozent der Kosten zu tragen.
+<sup>4</sup> Ist für Investitionshilfen der Ertragswert der Liegenschaft massgebend, ist eine aktuelle Ertragswertschätzung gemäss Art. 2 der Verordnung über das bäuerliche Bodenrecht (VBB)[^17] vorzulegen. Das Amt kann für die Prüfung von Eintrittskriterien die Berechnung der Finanzier- und Tragbarkeit oder für das Festlegen der Höhe von Investitionshilfen eine Projektschätzung verlangen.
 
-3 Je Betrieb werden innerhalb von fünf Jahren Beiträge von insgesamt
-höchstens Fr. 5‘000.– ausbezahlt.
+<sup>5</sup> Investitionshilfegesuche für eindeutig unwirtschaftliche oder sehr teure Vorhaben können abgelehnt werden, selbst wenn sowohl deren Finanzier- als auch Tragbarkeit gegeben wären.
 
-§ 30
+###### § 35 3. Anrechenbarkeit Pachtland
 
-4. Gesuche
+<sup>1</sup> Für die Ausrichtung von Investitionshilfen ist Pachtland anrechenbar, wenn es mit Pachtverträgen sichergestellt ist.
 
-Beitragsgesuche können jederzeit eingereicht werden.
-III.
-§ 31
+<sup>2</sup> Je höher der Anteil Pachtland eines Betriebes und je kleiner die Anzahl Verpächter, desto längerfristig muss das Pachtland gesichert sein, um angerechnet werden zu können. Die Direktion kann Richtlinien erlassen.
 
-STRUKTURVERBESSERUNGEN
-Allgemeine Bestimmungen
-1. Grundsatz
+<sup>3</sup> Gepachtete Flächen, die in einer Fahrdistanz von mehr als 15 km vom Betriebszentrum entfernt liegen, werden bei der Beurteilung von Investitionshilfegesuchen nicht berücksichtigt.
 
-1 Investitionshilfen wie Beiträge und Investitionskredite werden nur gewährt, wenn die Finanzierung und die Tragbarkeit der Massnahmen auch
-unter Berücksichtigung der zukünftigen agrarpolitischen und wirtschaftlichen Rahmenbedingungen ausgewiesen sind.
-2 Es werden nur kostenoptimierte und zweckmässige Strukturverbesserungsmassnahmen mit Investitionshilfen unterstützt.
-3 Unter Vorbehalt abweichender Bestimmungen findet die Bundesgesetzgebung Anwendung.
+###### § 36 4. Auflagen
 
-§ 32
+<sup>1</sup> Bei der Gewährung von Investitionshilfen für einzelbetriebliche Massnahmen ist spätestens ab dem der Gewährung folgenden Kalenderjahr eine Buchhaltung nach betriebswirtschaftlichen Grundsätzen zu führen.
 
-2. Mindestbeiträge14
+<sup>2</sup> Die Verschuldung der mit Investitionshilfen unterstützten Betriebe ist langfristig zu senken. Spätestens bei einer erneuten Unterstützung von Projekten mit Investitionshilfen hat die gesuchstellende Person den Beweis zu erbringen.
 
-1 Für landwirtschaftliche Strukturverbesserungen werden keine kantonalen Beiträge unter Fr. 10‘000.– gewährt.
-2 Die Untergrenze gilt nicht für periodische Wiederinstandstellungen sowie Grundlagenbeschaffungen und Untersuchungen.
+<sup>3</sup> Zur Überprüfung der wirtschaftlichen Lage eines Betriebes, der Investitionshilfen beansprucht hat, kann das Amt jederzeit die betriebswirtschaftliche Buchhaltung mit einem Kurzbericht einfordern.
 
-§ 33
+<sup>4</sup> Diese Auflagen gelten auch für Rechtsnachfolgerinnen oder Rechtsnachfolger und sind bei der Gewährung von Beiträgen während 20 Jahren oder bei der Gewährung von Investitionskrediten für die Dauer der Rückzahlung einzuhalten.
 
-Einzelbetriebliche Massnahmen
-1. Betriebsführung
+###### § 37 5. Betrieb der Milchwirtschaft
 
-1 Um die erfolgreiche Betriebsführung nachzuweisen, sind mit dem Gesuch für einzelbetriebliche Massnahmen die Buchhaltungsabschlüsse
-der vergangenen drei Jahre vorzulegen.
-2 Bei grossen Investitionen ist die Zweckmässigkeit mit einem Betriebskonzept gemäss Art. 6 Abs. 2 der Verordnung über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV)9
-zu belegen.
+<sup>1</sup> Betriebe mit mehr als 15'000 kg vermarkteter Kuhmilch gelten als Betriebe der Milchwirtschaft im Sinne von Art. 15 Abs. 2 kLwG[^18].
 
-8
+###### § 38 Veröffentlichung der Projekte
 
-Kantonale Landwirtschaftsverordnung, kLwV
+<sup>1</sup> Das Amt stellt die Publikation gemäss Art. 97 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG)[^19] sicher. Diese erfolgt in der Regel im Rahmen des Baubewilligungsverfahrens.
 
-§ 34
+###### § 39 Vertragliche Landumlegungen
 
-821.11
+<sup>1</sup> Vertragliche Landumlegungen gemäss Art. 101 LwG[^20] werden durch vertraglich zusammengeschlossene Grundeigentümerinnen und Grundeigentümer eines bestimmten Gebietes durchgeführt.
 
-2. tragbare Belastung
+<sup>2</sup> Die beteiligten Parteien haben sich im Vertrag über folgende Punkte zu einigen:
 
-1 Die Beurteilung der wirtschaftlichen Tragbarkeit ist mit einem geeigneten Planungsinstrument über mindestens fünf Jahre aufzuzeigen. Als Basis für die Planungsinstrumente dienen in erster Linie die Buchhaltungszahlen des Betriebes.
-2 Die Entwicklungen der betrieblichen, marktwirtschaftlichen und agrarpolitischen Rahmenbedingungen sind zu berücksichtigen.
-3 Sind für den Nachweis der Finanzier- und Tragbarkeit eines Projektes
-ausserlandwirtschaftliche Einkünfte nötig, müssen diese angemessen
-belegt werden können.
-4 Ist für Investitionshilfen der Ertragswert der Liegenschaft massgebend,
-ist eine aktuelle Ertragswertschätzung gemäss Art. 2 der Verordnung
-über das bäuerliche Bodenrecht (VBB)10 vorzulegen. Das Amt kann für
-die Prüfung von Eintrittskriterien die Berechnung der Finanzier- und Tragbarkeit oder für das Festlegen der Höhe von Investitionshilfen eine Projektschätzung verlangen.
-5 Investitionshilfegesuche für eindeutig unwirtschaftliche oder sehr teure
-Vorhaben können abgelehnt werden, selbst wenn sowohl deren Finanzier- als auch Tragbarkeit gegeben wären.
+- 1. Grundstücke, die der Umlegung unterworfen werden sollen;
+- 2. Mutationsplan der Nachführungsgeometerin oder des Nachführungsgeometers mit den alten und den neuen Eigentumsgrenzen;
+- 3. Bereinigung der dinglichen sowie der vorgemerkten und der angemerkten Rechte;
+- 4. Abgeltung allfälliger Mehr- und Minderwertzuteilungen;
+- 5. Verteilung der Kosten;
+- 6. Anmeldung der bereinigten dinglichen sowie vorgemerkten und angemerkten Rechte im Grundbuch.
 
-§ 35
+<sup>3</sup> Der Vertrag bedarf der Genehmigung der Direktion.
 
-3. Anrechenbarkeit Pachtland
+<sup>4</sup> Der neue Bestand tritt mit der Eintragung ins Grundbuch aufgrund des genehmigten Vertrages in Kraft.
 
-1 Für die Ausrichtung von Investitionshilfen ist Pachtland anrechenbar,
-wenn es mit Pachtverträgen sichergestellt ist.
-2 Je höher der Anteil Pachtland eines Betriebes und je kleiner die Anzahl
-Verpächter, desto längerfristig muss das Pachtland gesichert sein, um
-angerechnet werden zu können. Die Direktion kann Richtlinien erlassen.
-3 Gepachtete Flächen, die in einer Fahrdistanz von mehr als 15 km vom
-Betriebszentrum entfernt liegen, werden bei der Beurteilung von Investitionshilfegesuchen nicht berücksichtigt.
+# 4 Organisation und Verfahren
 
-§ 36
+###### § 40 Gemeinden
 
-4. Auflagen
+<sup>1</sup> Die Gemeinden ernennen im Einvernehmen mit dem Amt Beauftragte für die Landwirtschaft.
 
-Bei der Gewährung von Investitionshilfen für einzelbetriebliche Massnahmen ist spätestens ab dem der Gewährung folgenden Kalenderjahr
-eine Buchhaltung nach betriebswirtschaftlichen Grundsätzen zu führen.
-1
+<sup>2</sup> Diese unterstützen das Amt nach dessen Anordnungen, insbesondere bei der Erhebung von landwirtschaftlichen Betriebsdaten.
 
-2 Die Verschuldung der mit Investitionshilfen unterstützten Betriebe ist
-langfristig zu senken. Spätestens bei einer erneuten Unterstützung von
+<sup>3</sup> Das Amt sorgt für die Aus- und Weiterbildung der Beauftragten für die Landwirtschaft und erstellt ein Pflichtenheft.
 
-Stand: 1. August 2018
+###### § 41 Gesuche
 
-9
+<sup>1</sup> Beitragsgesuche sind zusammen mit den erforderlichen Unterlagen beim Amt einzureichen.
 
-821.11
+<sup>2</sup> Das Amt bestimmt, in welcher Form die Eingabe zu erfolgen hat.
 
-Kantonale Landwirtschaftsverordnung, kLwV
+<sup>3</sup> Die Gesuchsfristen richten sich unter Vorbehalt abweichender Bestimmungen nach Art. 99 Abs. 1 und 2 DZV[^21].
 
-Projekten mit Investitionshilfen hat die gesuchstellende Person den Beweis zu erbringen.
-3 Zur Überprüfung der wirtschaftlichen Lage eines Betriebes, der Investitionshilfen beansprucht hat, kann das Amt jederzeit die betriebswirtschaftliche Buchhaltung mit einem Kurzbericht einfordern.
-4 Diese Auflagen gelten auch für Rechtsnachfolgerinnen oder Rechtsnachfolger und sind bei der Gewährung von Beiträgen währen 20 Jahren
-oder bei der Gewährung von Investitionskrediten für die Dauer der Rückzahlung einzuhalten.
+###### § 42 Auszahlung der Beiträge
 
-§ 37
+<sup>1</sup> Die Auszahlung der Beiträge erfolgt unter Vorbehalt abweichender Bestimmungen jährlich.
 
-5. Betrieb der Milchwirtschaft
+<sup>2</sup> Sie erfolgt nach Erbringen der erforderlichen Nachweise bis spätestens 31. Dezember des Gesuchsjahres.
 
-Betriebe mit mehr als 15‘000 kg vermarkteter Kuhmilch gelten als Betriebe der Milchwirtschaft im Sinne von Art. 15 Abs. 2 kLwG2.
-§ 38
+###### § 43 Kontrollen und Verwaltungssanktionen
 
-Veröffentlichung der Projekte
+<sup>1</sup> Die Kontrolle zur Einhaltung der Bestimmungen dieser Verordnung und allfällige Kürzungen oder Verweigerungen von Beiträgen richtet sich nach Art. 101 bis 107 DZV[^22].
 
-Das Amt stellt die Publikation gemäss Art. 97 des Bundesgesetzes über
-die Landwirtschaft (Landwirtschaftsgesetz, LwG)11 sicher. Diese erfolgt in
-der Regel im Rahmen des Baubewilligungsverfahrens.
-§ 39
+<sup>2</sup> Die Kontrollen werden, soweit möglich, mit den öffentlich-rechtlichen Kontrollen zum Bezug der Direktzahlungen gemäss DZV und der Kontrollkoordinationsverordnung (VKKL)[^23] durchgeführt.
 
-Vertragliche Landumlegungen
+###### § 44 Rückerstattung und Verrechnung von Beiträgen
 
-Vertragliche Landumlegungen gemäss Art. 101 LwG11 werden durch
-vertraglich zusammengeschlossene Grundeigentümerinnen und Grundeigentümer eines bestimmten Gebietes durchgeführt.
-1
+<sup>1</sup> Sind Beiträge gestützt auf Art. 23 kLwG[^24] zurückzuerstatten, können diese mit allfälligen Guthaben von Direktzahlungen verrechnet werden.
 
-2 Die beteiligten Parteien haben sich im Vertrag über folgende Punkte
-zu einigen:
-1. Grundstücke, die der Umlegung unterworfen werden sollen;
-2. Mutationsplan der Nachführungsgeometerin oder des Nachführungsgeometers mit den alten und den neuen Eigentumsgrenzen;
-3. Bereinigung der dinglichen sowie der vorgemerkten und der angemerkten Rechte;
-4. Abgeltung allfälliger Mehr- und Minderwertzuteilungen;
-5. Verteilung der Kosten;
-6. Anmeldung der bereinigten dinglichen sowie vorgemerkten und angemerkten Rechte im Grundbuch.
-3
+# 5 Schlussbestimmung
 
-Der Vertrag bedarf der Genehmigung der Direktion.
+###### § 45 Änderung der Regierungsratsverordnung
 
-4 Der neue Bestand tritt mit der Eintragung ins Grundbuch aufgrund des
-genehmigten Vertrages in Kraft.
+<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^25] wird wie folgt geändert: …
 
-10
+###### § 46 Inkrafttreten
 
-Kantonale Landwirtschaftsverordnung, kLwV
-
-IV.
-§ 40
-
-821.11
-
-ORGANISATION UND VERFAHREN
-Gemeinden
-
-1 Die Gemeinden ernennen im Einvernehmen mit dem Amt Beauftragte
-für die Landwirtschaft.
-2 Diese unterstützen das Amt nach dessen Anordnungen, insbesondere
-bei der Erhebung von landwirtschaftlichen Betriebsdaten.
-3 Das Amt sorgt für die Aus- und Weiterbildung der Beauftragten für die
-Landwirtschaft und erstellt ein Pflichtenheft.
-
-§ 41
-
-Gesuche
-
-1 Beitragsgesuche sind zusammen mit den erforderlichen Unterlagen
-beim Amt einzureichen.
-2
-
-Das Amt bestimmt, in welcher Form die Eingabe zu erfolgen hat.
-
-3 Die Gesuchsfristen richten sich unter Vorbehalt abweichender Bestimmungen nach Art. 99 Abs. 1 und 2 DZV4.
-
-§ 42
-
-Auszahlung der Beiträge
-
-1 Die Auszahlung der Beiträge erfolgt unter Vorbehalt abweichender
-Bestimmungen jährlich.
-2 Sie erfolgt nach Erbringen der erforderlichen Nachweise bis spätestens 31. Dezember des Gesuchsjahres.
-
-§ 43
-
-Kontrollen und Verwaltungssanktionen
-
-1 Die Kontrolle zur Einhaltung der Bestimmungen dieser Verordnung
-und allfällige Kürzungen oder Verweigerungen von Beiträgen richtet sich
-nach Art. 101 bis 107 DZV4.
-2 Die Kontrollen werden, soweit möglich, mit den öffentlich-rechtlichen
-Kontrollen zum Bezug der Direktzahlungen gemäss DZV und der Kontrollkoordinationsverordnung (VKKL)12 durchgeführt.
-
-§ 44
-
-Rückerstattung und Verrechnung von Beiträgen
-
-Sind Beiträge gestützt auf Art. 23 kLwG2 zurückzuerstatten, können diese
-mit allfälligen Guthaben von Direktzahlungen verrechnet werden.
-
-Stand: 1. August 2018
-
-11
-
-821.11
-V.
-§ 45
-
-Kantonale Landwirtschaftsverordnung, kLwV
-
-SCHLUSSBESTIMMUNG
-Änderung der Regierungsratsverordnung
-
-Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über
-die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)13 wird wie folgt geändert: …
-§ 46
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2016 in Kraft.
-
-1
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
 A 2015, 1518
-NG 821.1
-3
-SR 910.91
-4
-SR 910.13
-5
-http://www.blw.admin.ch/themen/00006/01714/01760/index.html?lang=de
-6
-SR 916.351.0
-7
-SR 916.020
-8
-SR 914.11
-9
-SR 913.1
-10
-SR 211.412.110
-11
-SR 910.1
-12
-SR 910.15
-13
-NG 152.11
-14
-Fassung gemäss Regierungsratsbeschluss vom 12. Dezember 2017, A 2018, 14; in
-Kraft seit 1. Januar 2018
-15
-Fassung gemäss Regierungsratsbeschluss vom 26. Juni 2018, A 2018, 1216; in Kraft
-seit 1. August 2018
-2
 
-12
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.09.2015 | 01.01.2016 | Erlass | Erstfassung | A 2015, 1518 |
+| 12.12.2017 | 01.01.2018 | § 32 | totalrevidiert | A 2018, 14 |
+| 26.06.2018 | 01.08.2018 | § 1 Abs. 1 | geändert | A 2018, 1216 |
+| 26.06.2018 | 01.08.2018 | § 9 | totalrevidiert | A 2018, 1216 |
+| 26.11.2019 | 01.01.2020 | § 32 Abs. 2 | geändert | A 2019, 2075 |
+| 19.05.2020 | 01.01.2020 | § 5 | totalrevidiert | A 2020, 1070 |
+| 19.05.2020 | 01.01.2020 | § 6 | totalrevidiert | A 2020, 1070 |
+| 19.05.2020 | 01.01.2020 | § 7 | totalrevidiert | A 2020, 1070 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.09.2015 | 01.01.2016 | Erstfassung | A 2015, 1518 |
+| § 1 Abs. 1 | 26.06.2018 | 01.08.2018 | geändert | A 2018, 1216 |
+| § 5 | 19.05.2020 | 01.01.2020 | totalrevidiert | A 2020, 1070 |
+| § 6 | 19.05.2020 | 01.01.2020 | totalrevidiert | A 2020, 1070 |
+| § 7 | 19.05.2020 | 01.01.2020 | totalrevidiert | A 2020, 1070 |
+| § 9 | 26.06.2018 | 01.08.2018 | totalrevidiert | A 2018, 1216 |
+| § 32 | 12.12.2017 | 01.01.2018 | totalrevidiert | A 2018, 14 |
+| § 32 Abs. 2 | 26.11.2019 | 01.01.2020 | geändert | A 2019, 2075 |
+
+[^1]: NG 821.1
+[^2]: SR 910.91
+[^3]: SR 910.13
+[^4]: SR 910.13
+[^5]: SR 910.13
+[^6]: SR 910.13
+[^7]: SR 910.13
+[^8]: SR 910.13
+[^9]: SR 910.13
+[^10]: https://www.blw.admin.ch/blw/de/home/instrumente/direktzahlungen/landschaftsqualitaetsbeitrag.html
+[^11]: NG 821.1
+[^12]: SR 916.351.0
+[^13]: SR 916.020
+[^14]: SR 914.11
+[^15]: NG 821.1
+[^16]: SR 913.1
+[^17]: SR 211.412.110
+[^18]: NG 821.1
+[^19]: SR 910.1
+[^20]: SR 910.1
+[^21]: SR 910.13
+[^22]: SR 910.13
+[^23]: SR 910.15
+[^24]: NG 821.1
+[^25]: NG 152.11
