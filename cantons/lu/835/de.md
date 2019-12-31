@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835"
 title: "Kantonale Epidemienverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/58731/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/58733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11102"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 835
 Kantonale Epidemienverordnung
 (KEpV)
-vom 22. November 2016 (Stand 1. Januar 2017)
+vom 22. November 2016 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 75 des Epidemiengesetzes vom 28. September 2012 1, Artikel 102
@@ -62,7 +62,7 @@ a.
 b.
 
 genehmigt den Notfallplan zum Schutz vor besonderen Gefährdungen der öffentlichen Gesundheit (Art. 2 Abs. 1 Verordnung über die Bekämpfung übertragbarer
-Krankheiten des Menschen [Epidemienverordnung, EpV] vom 29. April 2015 5),
+Krankheiten des Menschen [Epidemienverordnung, EpV] vom 29. April 20155),
 kann Impfungen von gefährdeten Bevölkerungsgruppen, von besonders exponierten Personen und von Personen, die bestimmte Tätigkeiten ausüben, für obligatorisch erklären, sofern eine erhebliche Gefahr besteht (Art. 22 EpG, § 54 Abs. 2
 Gesundheitsgesetz vom 13. September 20056).
 
@@ -165,12 +165,19 @@ SRL Nr. 840
 
 Nr. 835
 
+§ 7a *
+
+Luzerner Polizei
+Die Luzerner Polizei kontrolliert die gemäss § 29b des Gewerbepolizeigesetzes (GPG)
+vom 23. Januar 19958 bewilligungspflichtigen Betriebe im Sexgewerbe auf die Einhaltung der Präventionsmassnahmen nach Artikel 27 EpV.
+1
+
 3 Impfungen
 § 8
 
 Überprüfung des Impfstatus
 Die Überprüfung des Impfstatus von Kindern und Jugendlichen im Sinn von Artikel 36
-EpV erfolgt im Rahmen des schulärztlichen Dienstes nach § 51 des Gesundheitsgesetzes8.
+EpV erfolgt im Rahmen des schulärztlichen Dienstes nach § 51 des Gesundheitsgesetzes9.
 1
 
 4 Datenbearbeitung
@@ -195,10 +202,12 @@ Krankheit eine längere Aufbewahrung erfordern.
 1
 
 8
+9
 
 Strafbarkeit
 Die Strafbarkeit richtet sich nach den Artikeln 82-84 des Epidemiengesetzes.
 
+SRL Nr. 955
 SRL Nr. 800
 
 Nr. 835
@@ -208,18 +217,23 @@ Nr. 835
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 7a
 
 Beschlussdatum
 22.11.2016
+19.11.2019
 
 Inkrafttreten
 01.01.2017
+01.01.2020
 
 Änderung
 Erstfassung
+eingefügt
 
 Fundstelle G
 G 2016-55
+G 2019-054
 
 6
 
@@ -228,15 +242,20 @@ Nr. 835
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 22.11.2016
+19.11.2019
 
 Inkrafttreten
 01.01.2017
+01.01.2020
 
 Element
 Erlass
+§ 7a
 
 Änderung
 Erstfassung
+eingefügt
 
 Fundstelle G
 G 2016-55
+G 2019-054
