@@ -4,8 +4,8 @@ sr: "832.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/836"
 title: "Ordonnance du DFI du 25 novembre 2015 sur les régions de primes"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/836/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-836-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/836/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-836-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les régions de primes
 
 832.106
 
-du 25 novembre 2015 (Etat le 1er janvier 2019)
+du 25 novembre 2015 (Etat le 1er janvier 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 61, al. 2bis, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
@@ -49,8 +49,6 @@ RS 832.10
 Nouvelle teneur selon le ch. I de l’O du DFI du 20 sept. 2017, en vigueur depuis le
 1er janv. 2018 (RO 2017 5529).
 
-1
-
 832.106
 
 Assurance en cas de maladie et d’accidents
@@ -64,8 +62,24 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 Genève, Glaris, Jura, Neuchâtel, Nidwald, Obwald, Soleure, Schwyz, Thurgovie,
 Uri et Zoug
 
+3
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 2839).
+
+832.106
+
+Régions de primes. O du DFI
+
 B. Cantons à deux régions de primes
 Bâle-Campagne
+Communes
+
+Région de
+primes
+
 Communes
 
 Région de
@@ -92,45 +106,6 @@ Buckten
 Burg im Leimental
 Buus
 Diegten
-
-1
-1
-2
-2
-2
-1
-2
-2
-1
-1
-1
-2
-2
-1
-2
-2
-1
-2
-2
-2
-2
-
-3
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 14 sept. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 3749).
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Diepflingen
 Dittingen
 Duggingen
@@ -145,6 +120,43 @@ Häfelfingen
 Hemmiken
 Hersberg
 Hölstein
+
+1
+1
+2
+2
+2
+1
+2
+2
+1
+1
+1
+2
+2
+1
+2
+2
+1
+2
+2
+2
+2
+2
+2
+2
+2
+1
+1
+1
+2
+2
+2
+2
+2
+2
+2
+
 Itingen
 Känerkinden
 Kilchberg (BL)
@@ -169,56 +181,6 @@ Oberwil (BL)
 Oltingen
 Ormalingen
 Pfeffingen
-
-2
-2
-2
-2
-1
-1
-1
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-1
-2
-2
-2
-1
-2
-2
-1
-1
-2
-2
-2
-2
-1
-2
-2
-1
-3
-
-832.106
-
-Assurance en cas de maladie et d’accidents
-
-Communes
-
-Région de
-primes
-
 Pratteln
 Ramlinsburg
 Reigoldswil
@@ -230,6 +192,59 @@ Rothenfluh
 Rümlingen
 Rünenberg
 Schönenbuch
+
+2
+2
+2
+2
+2
+2
+2
+1
+2
+2
+2
+1
+2
+2
+1
+1
+2
+2
+2
+2
+1
+2
+2
+1
+1
+2
+2
+1
+2
+2
+2
+2
+2
+2
+1
+
+3
+
+832.106
+
+Assurance en cas de maladie et d’accidents
+
+Communes
+
+Région de
+primes
+
+Communes
+
+Région de
+primes
+
 Seltisberg
 Sissach
 Tecknau
@@ -238,6 +253,16 @@ Therwil
 Thürnen
 Titterten
 Wahlen
+
+2
+2
+2
+2
+1
+2
+2
+2
+
 Waldenburg
 Wenslingen
 Wintersingen
@@ -247,25 +272,6 @@ Ziefen
 Zunzgen
 Zwingen
 
-1
-2
-2
-1
-2
-2
-2
-2
-2
-2
-1
-2
-2
-2
-2
-1
-2
-2
-2
 2
 2
 2
@@ -275,7 +281,11 @@ Zwingen
 2
 2
 
-Fribourg
+Communes
+
+Région de
+primes
+
 Communes
 
 Région de
@@ -285,23 +295,6 @@ Alterswil
 Arconciel
 Attalens
 Auboranges
-
-2
-1
-2
-2
-
-4
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Autigny
 Avry
 Bas-Intyamon
@@ -322,6 +315,32 @@ Châtonnaye
 Cheiry
 Chénens
 Cheyres-Châbles
+
+2
+1
+2
+2
+1
+1
+2
+1
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+1
+2
+
 Corbières
 Corminboeuf
 Corserey
@@ -333,69 +352,63 @@ Crésuz
 Cugy (FR)
 Delley-Portalban
 Düdingen
-Echarlens
-Ecublens (FR)
-Ependes (FR)
+Écharlens
+Écublens (FR)
+Épendes (FR)
 Estavayer
 Ferpicloz
 Fétigny
 Fräschels
-
-1
-1
-2
-1
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-1
-2
-2
-1
-1
-1
-2
-2
-2
-2
-2
-2
-2
-2
-2
-1
-2
-1
-2
-2
-5
-
-832.106
-
-Assurance en cas de maladie et d’accidents
-
-Communes
-
-Région de
-primes
-
 Fribourg
 Galmiz
 Gempenach
 Gibloux
 Giffers
 Givisiez
+
+2
+1
+1
+1
+2
+2
+2
+2
+2
+2
+2
+2
+2
+1
+2
+1
+2
+2
+1
+2
+2
+1
+2
+1
+
+Fribourg
+
+4
+
+832.106
+
+Régions de primes. O du DFI
+
+Communes
+
+Région de
+primes
+
+Communes
+
+Région de
+primes
+
 Gletterens
 Grandvillard
 Granges (Veveyse)
@@ -426,55 +439,6 @@ Lully (FR)
 Marly
 Marsens
 Massonnens
-
-1
-2
-2
-1
-2
-1
-2
-2
-2
-1
-2
-2
-1
-2
-2
-1
-2
-2
-2
-2
-2
-2
-1
-2
-2
-1
-2
-2
-2
-1
-2
-2
-2
-1
-2
-2
-
-6
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Matran
 Ménières
 Meyriez
@@ -483,6 +447,46 @@ Misery-Courtion
 Montagny (FR)
 Montet (Glâne)
 Mont-Vully
+
+2
+2
+2
+1
+2
+2
+1
+2
+2
+1
+2
+2
+2
+2
+2
+2
+1
+2
+2
+1
+2
+2
+2
+1
+2
+2
+2
+1
+2
+2
+1
+2
+2
+2
+2
+2
+2
+2
+
 Morlon
 Muntelier
 Murten
@@ -513,15 +517,15 @@ Sévaz
 Siviriez
 Sorens
 St. Antoni
+St. Silvester
+St. Ursen
+Surpierre
+Tafers
+Tentlingen
+Torny
+Treyvaux
+Ueberstorf
 
-1
-2
-2
-2
-2
-2
-2
-2
 2
 2
 2
@@ -552,7 +556,16 @@ St. Antoni
 2
 2
 2
-7
+2
+2
+2
+2
+2
+2
+1
+2
+
+5
 
 832.106
 
@@ -563,20 +576,25 @@ Communes
 Région de
 primes
 
-St. Silvester
-St. Ursen
-Surpierre
-Tafers
-Tentlingen
-Torny
-Treyvaux
-Ueberstorf
+Communes
+
+Région de
+primes
+
 Ulmiz
 Ursy
 Val-de-Charmey
 Vallon
 Vaulruz
 Villarsel-sur-Marly
+
+2
+2
+2
+2
+2
+1
+
 Villars-sur-Glâne
 Villaz-Saint-Pierre
 Villorsonnens
@@ -584,20 +602,6 @@ Vuadens
 Vuisternens-devant-Romont
 Wünnewil-Flamatt
 
-2
-2
-2
-2
-2
-2
-1
-2
-2
-2
-2
-2
-2
-1
 1
 2
 2
@@ -605,7 +609,11 @@ Wünnewil-Flamatt
 2
 2
 
-Schaffhouse
+Communes
+
+Région de
+primes
+
 Communes
 
 Région de
@@ -622,32 +630,23 @@ Gächlingen
 Hallau
 Hemishofen
 Lohn (SH)
-
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-
-8
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Löhningen
 Merishausen
+
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+
 Neuhausen am Rheinfall
 Neunkirch
 Oberhallau
@@ -662,8 +661,6 @@ Thayngen
 Trasadingen
 Wilchingen
 
-2
-2
 1
 2
 2
@@ -678,7 +675,11 @@ Wilchingen
 2
 2
 
-Tessin
+Communes
+
+Région de
+primes
+
 Communes
 
 Région de
@@ -692,6 +693,16 @@ Aranno
 Arbedo-Castione
 Arogno
 Ascona
+
+2
+1
+2
+1
+1
+1
+1
+1
+
 Astano
 Avegno Gordevio
 Balerna
@@ -700,17 +711,7 @@ Bedigliora
 Bedretto
 Bellinzona
 Biasca
-Bioggio
-Bissone
 
-2
-1
-2
-1
-1
-1
-1
-1
 1
 2
 1
@@ -719,19 +720,29 @@ Bissone
 2
 1
 2
-1
-1
-9
+
+Schaffhouse
+
+Tessin
+
+6
 
 832.106
 
-Assurance en cas de maladie et d’accidents
+Régions de primes. O du DFI
 
 Communes
 
 Région de
 primes
 
+Communes
+
+Région de
+primes
+
+Bioggio
+Bissone
 Blenio
 Bodio
 Bosco/Gurin
@@ -769,32 +780,6 @@ Gordola
 Grancia
 Gravesano
 
-2
-2
-2
-1
-2
-2
-1
-1
-1
-1
-1
-2
-1
-1
-1
-1
-2
-2
-2
-1
-1
-1
-1
-2
-1
-2
 1
 1
 2
@@ -805,17 +790,34 @@ Gravesano
 2
 1
 1
-
-10
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
+1
+1
+1
+2
+1
+1
+1
+1
+2
+2
+2
+1
+1
+1
+1
+2
+1
+2
+1
+1
+2
+2
+2
+1
+2
+2
+1
+1
 
 Isone
 Lamone
@@ -894,11 +896,17 @@ Ponte Tresa
 2
 1
 1
-11
+
+7
 
 832.106
 
 Assurance en cas de maladie et d’accidents
+
+Communes
+
+Région de
+primes
 
 Communes
 
@@ -917,6 +925,20 @@ Sant’Antonino
 Savosa
 Serravalle
 Sessa
+
+1
+2
+1
+2
+1
+2
+1
+1
+1
+1
+2
+1
+
 Sonogno
 Sorengo
 Stabio
@@ -929,18 +951,6 @@ Vezia
 Vico Morcote
 Vogorno
 
-1
-2
-1
-2
-1
-2
-1
-1
-1
-1
-2
-1
 2
 1
 1
@@ -953,7 +963,11 @@ Vogorno
 1
 2
 
-Vaud
+Communes
+
+Région de
+primes
+
 Communes
 
 Région de
@@ -967,27 +981,6 @@ Apples
 Arnex-sur-Nyon
 Arnex-sur-Orbe
 Arzier-Le Muids
-
-1
-2
-2
-1
-1
-1
-2
-1
-
-12
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Assens
 Aubonne
 Avenches
@@ -1000,6 +993,28 @@ Begnins
 Belmont-sur-Lausanne
 Belmont-sur-Yverdon
 Bercher
+
+1
+2
+2
+1
+1
+1
+2
+1
+2
+1
+2
+2
+1
+1
+2
+2
+1
+1
+2
+2
+
 Berolle
 Bettens
 Bex
@@ -1020,25 +1035,7 @@ Boussens
 Bremblens
 Bretigny-sur-Morrens
 Bretonnières
-Buchillon
-Bullet
-Bursinel
-Bursins
-Burtigny
-Bussigny
 
-2
-1
-2
-2
-1
-1
-2
-2
-1
-1
-2
-2
 1
 2
 2
@@ -1059,23 +1056,31 @@ Bussigny
 1
 2
 2
-1
-2
-1
-1
-1
-1
-13
+
+Vaud
+
+8
 
 832.106
 
-Assurance en cas de maladie et d’accidents
+Régions de primes. O du DFI
 
 Communes
 
 Région de
 primes
 
+Communes
+
+Région de
+primes
+
+Buchillon
+Bullet
+Bursinel
+Bursins
+Burtigny
+Bussigny
 Bussy-Chardonney
 Bussy-sur-Moudon
 Chamblon
@@ -1108,59 +1113,50 @@ Coppet
 Corbeyrier
 Corcelles-le-Jorat
 Corcelles-près-Concise
+
+1
+2
+1
+1
+1
+1
+1
+2
+2
+2
+2
+2
+1
+2
+1
+1
+2
+2
+1
+2
+2
+2
+2
+1
+1
+2
+2
+2
+1
+1
+1
+1
+1
+2
+1
+2
+2
+2
+
 Corcelles-près-Payerne
 Corseaux
 Corsier-sur-Vevey
 Cossonay
-
-1
-2
-2
-2
-2
-2
-1
-2
-1
-1
-2
-2
-1
-2
-2
-2
-2
-1
-1
-2
-2
-2
-1
-1
-1
-1
-1
-2
-1
-2
-2
-2
-2
-1
-1
-2
-
-14
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Cottens (VD)
 Crans-près-Céligny
 Crassier
@@ -1181,28 +1177,28 @@ Dompierre (VD)
 Donneloye
 Duillier
 Dully
-Echallens
-Echandens
-Echichens
-Eclépens
-Ecublens (VD)
-Epalinges
-Ependes (VD)
+Échallens
+Échandens
+Échichens
+Éclépens
+Écublens (VD)
+Épalinges
+Épendes (VD)
 Essertes
 Essertines-sur-Rolle
 Essertines-sur-Yverdon
-Etagnières
-Etoy
+Étagnières
+Étoy
 Eysins
 Faoug
-Féchy
-Ferreyres
-Fey
-Fiez
 
 2
 1
 1
+2
+2
+1
+1
 1
 2
 2
@@ -1234,11 +1230,8 @@ Fiez
 1
 1
 2
-1
-2
-2
-2
-15
+
+9
 
 832.106
 
@@ -1249,6 +1242,15 @@ Communes
 Région de
 primes
 
+Communes
+
+Région de
+primes
+
+Féchy
+Ferreyres
+Fey
+Fiez
 Fontaines-sur-Grandson
 Forel (Lavaux)
 Founex
@@ -1283,57 +1285,48 @@ La Tour-de-Peilz
 L’Abbaye
 L’Abergement
 Lausanne
+
+1
+2
+2
+2
+2
+1
+1
+2
+1
+2
+1
+1
+1
+1
+1
+2
+2
+2
+2
+2
+2
+1
+2
+2
+2
+1
+2
+2
+1
+2
+2
+2
+1
+2
+1
+2
+2
+1
+
 Lavey-Morcles
 Lavigny
-
-2
-1
-1
-2
-1
-2
-1
-1
-1
-1
-1
-2
-2
-2
-2
-2
-2
-1
-2
-2
-2
-1
-2
-2
-1
-2
-2
-2
-1
-2
-1
-2
-2
-1
-2
-1
-
-16
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Le Chenit
 Le Lieu
 Le Mont-sur-Lausanne
@@ -1370,34 +1363,26 @@ Montilliez
 Mont-la-Ville
 Montpreveyres
 Montreux
-Montricher
-Mont-sur-Rolle
 
 2
-2
-1
-1
-2
-2
-2
-2
-1
 1
 2
 2
 1
 1
 2
-1
-1
-2
-1
-2
 2
 2
 2
 1
+1
 2
+2
+1
+1
+2
+1
+1
 2
 1
 2
@@ -1407,21 +1392,35 @@ Mont-sur-Rolle
 1
 2
 2
+1
+2
+2
+2
 2
 1
 2
+2
+2
 1
-17
+
+10
 
 832.106
 
-Assurance en cas de maladie et d’accidents
+Régions de primes. O du DFI
 
 Communes
 
 Région de
 primes
 
+Communes
+
+Région de
+primes
+
+Montricher
+Mont-sur-Rolle
 Morges
 Morrens (VD)
 Moudon
@@ -1459,6 +1458,8 @@ Prévonloup
 Prilly
 Provence
 
+2
+1
 1
 2
 2
@@ -1495,17 +1496,6 @@ Provence
 2
 1
 2
-
-18
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
 
 Puidoux
 Pully
@@ -1584,11 +1574,17 @@ Suscévaz
 2
 2
 2
-19
+
+11
 
 832.106
 
 Assurance en cas de maladie et d’accidents
+
+Communes
+
+Région de
+primes
 
 Communes
 
@@ -1616,6 +1612,29 @@ Vevey
 Veytaux
 Vich
 Villars-Epeney
+
+2
+1
+1
+2
+1
+1
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+1
+1
+1
+1
+2
+
 Villars-le-Comte
 Villars-le-Terroir
 Villars-Sainte-Croix
@@ -1631,55 +1650,6 @@ Vugelles-La Mothe
 Vuiteboeuf
 Vulliens
 Vullierens
-
-2
-1
-1
-2
-1
-1
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-1
-1
-1
-1
-2
-2
-2
-1
-1
-2
-2
-1
-2
-2
-2
-1
-2
-2
-2
-1
-
-20
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Vully-les-Lacs
 Yens
 Yverdon-les-Bains
@@ -1687,12 +1657,31 @@ Yvonand
 Yvorne
 
 2
+2
+1
+1
+2
+2
+1
+2
+2
+2
+1
+2
+2
+2
+1
+2
 1
 2
 2
 2
 
-Valais
+Communes
+
+Région de
+primes
+
 Communes
 
 Région de
@@ -1709,6 +1698,19 @@ Bagnes
 Baltschieder
 Bellwald
 Bettmeralp
+
+2
+2
+2
+1
+1
+2
+1
+1
+2
+2
+2
+
 Binn
 Bister
 Bitsch
@@ -1720,27 +1722,10 @@ Bürchen
 Chalais
 Chamoson
 Champéry
-Charrat
-Chippis
-Collombey-Muraz
-Collonges
-Conthey
-Crans-Montana
 
 2
 2
 2
-1
-1
-2
-1
-1
-2
-2
-2
-2
-2
-2
 2
 1
 1
@@ -1749,23 +1734,31 @@ Crans-Montana
 1
 1
 1
-1
-1
-1
-1
-1
-1
-21
+
+Valais
+
+12
 
 832.106
 
-Assurance en cas de maladie et d’accidents
+Régions de primes. O du DFI
 
 Communes
 
 Région de
 primes
 
+Communes
+
+Région de
+primes
+
+Charrat
+Chippis
+Collombey-Muraz
+Collonges
+Conthey
+Crans-Montana
 Dorénaz
 Eggerberg
 Eischoll
@@ -1773,8 +1766,8 @@ Eisten
 Embd
 Ergisch
 Ernen
-Evionnaz
-Evolène
+Évionnaz
+Évolène
 Ferden
 Fiesch
 Fieschertal
@@ -1798,59 +1791,50 @@ Lens
 Leuk
 Leukerbad
 Leytron
+
+1
+1
+1
+1
+1
+1
+1
+2
+2
+2
+2
+2
+2
+1
+2
+2
+2
+2
+1
+1
+2
+2
+2
+2
+1
+1
+2
+2
+1
+2
+1
+2
+2
+2
+1
+2
+2
+1
+
 Liddes
 Martigny
 Martigny-Combe
 Massongex
-
-1
-2
-2
-2
-2
-2
-2
-1
-2
-2
-2
-2
-1
-1
-2
-2
-2
-2
-1
-1
-2
-2
-1
-2
-1
-2
-2
-2
-1
-2
-2
-1
-1
-1
-1
-1
-
-22
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Miège
 Monthey
 Mont-Noble
@@ -1885,13 +1869,13 @@ Sierre
 Simplon
 Sion
 St. Niklaus
-Stalden (VS)
-Staldenried
-Steg-Hohtenn
-Täsch
 
 1
 1
+1
+1
+1
+1
 2
 2
 2
@@ -1924,11 +1908,8 @@ Täsch
 2
 1
 2
-2
-2
-2
-2
-23
+
+13
 
 832.106
 
@@ -1939,6 +1920,15 @@ Communes
 Région de
 primes
 
+Communes
+
+Région de
+primes
+
+Stalden (VS)
+Staldenried
+Steg-Hohtenn
+Täsch
 Termen
 Törbel
 Trient
@@ -1949,6 +1939,22 @@ Val-d’Illiez
 Varen
 Venthône
 Vernayaz
+
+2
+2
+2
+2
+2
+2
+1
+1
+2
+2
+1
+2
+2
+1
+
 Vérossaz
 Vétroz
 Vex
@@ -1964,16 +1970,6 @@ Zeneggen
 Zermatt
 Zwischbergen
 
-2
-2
-1
-1
-2
-2
-1
-2
-2
-1
 1
 1
 2
@@ -1988,15 +1984,14 @@ Zwischbergen
 2
 2
 2
-
-24
-
-832.106
-
-Régions de primes. O du DFI
 
 C. Cantons à trois régions de primes
 Berne
+Communes
+
+Région de
+primes
+
 Communes
 
 Région de
@@ -2019,6 +2014,25 @@ Auswil
 Bannwil
 Bargen (BE)
 Bäriswil
+
+2
+3
+3
+2
+2
+3
+3
+2
+2
+2
+2
+2
+3
+3
+3
+2
+2
+
 Bätterkinden
 Beatenberg
 Bellmund
@@ -2036,27 +2050,9 @@ Boltigen
 Bönigen
 Bowil
 Bremgarten bei Bern
-Brenzikofen
 
 2
 3
-3
-2
-2
-3
-3
-2
-2
-2
-2
-2
-3
-3
-3
-2
-2
-2
-3
 2
 2
 2
@@ -2072,18 +2068,20 @@ Brenzikofen
 3
 2
 1
-2
-25
+
+14
 
 832.106
 
-Communes
+Régions de primes. O du DFI
 
-Assurance en cas de maladie et d’accidents
+Communes
 
 Région de
 primes
 
+Brenzikofen
+2
 Brienz (BE)
 3
 Brienzwiler
@@ -2155,18 +2153,15 @@ Ersigen
 2
 Eschert
 2
-26
-
-832.106
-
-Régions de primes. O du DFI
+Évilard
+1
+15
 
 Communes
 
 Région de
 primes
 
-Evilard
 Fahrni
 Farnern
 Ferenbalm
@@ -2179,7 +2174,6 @@ Frutigen
 Gals
 Gampelen
 Gerzensee
-Golaten
 Gondiswil
 Graben
 Grandval
@@ -2204,8 +2198,9 @@ Heimenhausen
 Heimiswil
 Hellsau
 Herbligen
+Hermrigen
+Herzogenbuchsee
 
-1
 2
 3
 2
@@ -2215,7 +2210,6 @@ Herbligen
 2
 2
 3
-2
 2
 2
 2
@@ -2243,7 +2237,8 @@ Herbligen
 2
 2
 2
-27
+2
+3
 
 832.106
 
@@ -2254,8 +2249,11 @@ Communes
 Région de
 primes
 
-Hermrigen
-Herzogenbuchsee
+Communes
+
+Région de
+primes
+
 Hilterfingen
 Hindelbank
 Höchstetten
@@ -2290,59 +2288,50 @@ Köniz
 Konolfingen
 Koppigen
 Krattigen
-
-2
-3
-2
-2
-2
-3
-2
-2
-3
-2
-3
-3
-2
-3
-2
-3
-1
-2
-2
-2
-2
-3
-3
-2
-2
-2
-2
-2
-2
-2
-2
-1
-1
-2
-2
-3
-
-28
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Krauchthal
 Kriechenwil
 La Ferrière
 La Neuveville
+
+2
+2
+2
+3
+2
+2
+3
+2
+3
+3
+2
+3
+2
+3
+1
+2
+2
+2
+2
+3
+3
+2
+2
+2
+2
+2
+2
+2
+2
+1
+1
+2
+2
+3
+2
+2
+2
+2
+
 Landiswil
 Langenthal
 Langnau im Emmental
@@ -2377,12 +2366,12 @@ Mirchel
 Mont-Tramelan
 Moosseedorf
 Mörigen
+Mötschwil
+Moutier
+Mühleberg
+Mühlethurnen
 
 2
-2
-2
-2
-2
 3
 3
 3
@@ -2416,22 +2405,28 @@ Mörigen
 2
 2
 2
-29
+2
+2
+2
+2
+
+16
 
 832.106
 
-Assurance en cas de maladie et d’accidents
+Régions de primes. O du DFI
 
 Communes
 
 Région de
 primes
 
-Mötschwil
-Moutier
-Mühleberg
-Mühlethurnen
-Münchenbuchse
+Communes
+
+Région de
+primes
+
+Münchenbuchsee
 Münchenwiler
 Münsingen
 Müntschemier
@@ -2463,61 +2458,52 @@ Orpund
 Orvin
 Ostermundigen
 Perrefitte
-
-2
-2
-2
-2
-2
-2
-2
-2
-1
-2
-2
-3
-2
-2
-3
-3
-2
-1
-3
-2
-2
-2
-2
-2
-3
-3
-2
-2
-3
-3
-3
-2
-2
-2
-1
-2
-
-30
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Péry-La Heutte
 Petit-Val
 Pieterlen
 Plateau de Diesse
 Pohlern
 Port
+
+2
+2
+2
+2
+1
+2
+2
+3
+2
+2
+3
+3
+2
+1
+3
+2
+2
+2
+2
+2
+3
+3
+2
+2
+3
+3
+3
+2
+2
+2
+1
+2
+2
+2
+2
+2
+2
+2
+
 Radelfingen
 Rapperswil (BE)
 Rebévelier
@@ -2550,17 +2536,17 @@ Saanen
 Safnern
 Saicourt
 Saint-Imier
+Sauge
+Saules (BE)
+Saxeten
+Schangnau
+Schattenhalb
+Schelten
 
 2
 2
 2
 2
-2
-2
-2
-2
-2
-2
 3
 3
 2
@@ -2589,7 +2575,14 @@ Saint-Imier
 2
 2
 2
-31
+2
+2
+3
+3
+3
+2
+
+17
 
 832.106
 
@@ -2600,12 +2593,11 @@ Communes
 Région de
 primes
 
-Sauge
-Saules (BE)
-Saxeten
-Schangnau
-Schattenhalb
-Schelten
+Communes
+
+Région de
+primes
+
 Scheuren
 Schüpfen
 Schwadernau
@@ -2636,13 +2628,15 @@ Tavannes
 Teuffenthal (BE)
 Thierachern
 Thörigen
+Thun
+Thunstetten
+Toffen
+Trachselwald
+Tramelan
+Treiten
+Trub
+Trubschachen
 
-2
-2
-3
-3
-3
-2
 2
 2
 2
@@ -2673,26 +2667,15 @@ Thörigen
 2
 2
 3
+2
+3
+2
+3
+2
+2
+3
+3
 
-32
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
-Thun
-Thunstetten
-Toffen
-Trachselwald
-Tramelan
-Treiten
-Trub
-Trubschachen
 Tschugg
 Twann-Tüscherz
 Uebeschi
@@ -2723,56 +2706,6 @@ Wiedlisbach
 Wiggiswil
 Wilderswil
 Wiler bei Utzenstorf
-
-2
-3
-2
-3
-2
-2
-3
-3
-2
-2
-2
-2
-2
-3
-3
-2
-2
-2
-2
-1
-2
-2
-2
-2
-2
-3
-3
-2
-3
-3
-3
-2
-2
-2
-3
-2
-3
-2
-33
-
-832.106
-
-Assurance en cas de maladie et d’accidents
-
-Communes
-
-Région de
-primes
-
 Wileroltigen
 Willadingen
 Wimmis
@@ -2781,33 +2714,87 @@ Wolfisberg
 Worb
 Worben
 Wynau
+
+2
+2
+2
+2
+2
+3
+3
+2
+2
+2
+2
+1
+2
+2
+2
+2
+2
+3
+3
+2
+3
+3
+3
+2
+2
+2
+3
+2
+3
+2
+2
+2
+3
+1
+3
+2
+2
+3
+
+18
+
+832.106
+
+Régions de primes. O du DFI
+
+Communes
+
+Région de
+primes
+
+Communes
+
+Région de
+primes
+
 Wynigen
 Wyssachen
 Zäziwil
 Zielebach
+
+2
+3
+2
+2
+
 Zollikofen
 Zuzwil (BE)
 Zweisimmen
 Zwieselberg
 
-2
-2
-3
-1
-3
-2
-2
-3
-2
-3
-2
-2
 1
 2
 3
 2
 
-Grisons
+Communes
+
+Région de
+primes
+
 Communes
 
 Région de
@@ -2828,34 +2815,6 @@ Calanca
 Cama
 Castaneda
 Casti-Wergenstein
-
-3
-3
-1
-3
-3
-2
-2
-2
-3
-2
-1
-1
-1
-1
-3
-
-34
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Cazis
 Celerina/Schlarigna
 Chur
@@ -2869,6 +2828,36 @@ Donat
 Falera
 Felsberg
 Ferrera
+
+3
+3
+1
+3
+3
+2
+2
+2
+3
+2
+1
+1
+1
+1
+3
+3
+2
+1
+1
+2
+2
+3
+2
+3
+3
+3
+2
+3
+
 Fideris
 Fläsch
 Flerden
@@ -2893,21 +2882,11 @@ Lumnezia
 Luzein
 Madulain
 Maienfeld
-Maladers
+Malans
+Masein
+Mathon
+Medel (Lucmagn)
 
-3
-2
-1
-1
-2
-2
-3
-2
-3
-3
-3
-2
-3
 2
 2
 3
@@ -2932,8 +2911,14 @@ Maladers
 2
 2
 2
-1
-35
+2
+3
+3
+3
+
+Grisons
+
+19
 
 832.106
 
@@ -2944,10 +2929,11 @@ Communes
 Région de
 primes
 
-Malans
-Masein
-Mathon
-Medel (Lucmagn)
+Communes
+
+Région de
+primes
+
 Mesocco
 Obersaxen Mundaun
 Pontresina
@@ -2973,6 +2959,33 @@ Scuol
 Seewis im Prättigau
 Sils im Domleschg
 Sils im Engadin/Segl
+
+1
+3
+2
+2
+2
+3
+3
+1
+3
+1
+3
+3
+2
+2
+1
+1
+2
+3
+2
+3
+3
+2
+2
+3
+2
+
 Silvaplana
 Soazza
 St. Moritz
@@ -2980,55 +2993,6 @@ Sufers
 Sumvitg
 Surses
 Tamins
-
-2
-3
-3
-3
-1
-3
-2
-2
-2
-3
-3
-1
-3
-1
-3
-3
-2
-2
-1
-1
-2
-3
-2
-3
-3
-2
-2
-3
-2
-2
-1
-2
-3
-3
-3
-2
-
-36
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Thusis
 Trimmis
 Trin
@@ -3047,6 +3011,13 @@ Zillis-Reischen
 Zizers
 Zuoz
 
+2
+1
+2
+3
+3
+3
+2
 3
 2
 2
@@ -3065,7 +3036,11 @@ Zuoz
 2
 2
 
-Lucerne
+Communes
+
+Région de
+primes
+
 Communes
 
 Région de
@@ -3078,6 +3053,15 @@ Altbüron
 Altishofen
 Altwis
 Ballwil
+
+2
+3
+3
+3
+3
+3
+3
+
 Beromünster
 Buchrain
 Büron
@@ -3085,16 +3069,7 @@ Buttisholz
 Dagmersellen
 Dierikon
 Doppleschwand
-Ebersecken
-Ebikon
 
-2
-3
-3
-3
-3
-3
-3
 3
 2
 3
@@ -3102,19 +3077,27 @@ Ebikon
 3
 2
 3
-3
-1
-37
+
+Lucerne
+
+20
 
 832.106
 
-Assurance en cas de maladie et d’accidents
+Régions de primes. O du DFI
 
 Communes
 
 Région de
 primes
 
+Communes
+
+Région de
+primes
+
+Ebersecken
+Ebikon
 Egolzwil
 Eich
 Emmen
@@ -3148,58 +3131,46 @@ Malters
 Mauensee
 Meggen
 Meierskappel
+
+3
+1
+3
+2
+1
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+1
+3
+3
+1
+3
+1
+2
+3
+2
+2
+
 Menznau
 Nebikon
 Neuenkirch
-
-3
-2
-1
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-1
-3
-3
-1
-3
-1
-2
-3
-2
-2
-3
-3
-2
-
-38
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Nottwil
 Oberkirch
 Pfaffnau
@@ -3232,19 +3203,13 @@ Willisau
 Wolhusen
 Zell (LU)
 
-2
-2
-3
-3
-3
-3
-3
 3
 3
 2
 2
 2
-2
+3
+3
 3
 3
 3
@@ -3252,6 +3217,15 @@ Zell (LU)
 3
 2
 2
+2
+2
+3
+3
+3
+3
+3
+2
+2
 3
 2
 3
@@ -3263,6 +3237,12 @@ Zell (LU)
 3
 2
 3
+
+21
+
+832.106
+
+Assurance en cas de maladie et d’accidents
 
 Saint-Gall
 Communes
@@ -3270,22 +3250,13 @@ Communes
 Région de
 primes
 
-Altstätten
-Amden
-
-3
-2
-39
-
-832.106
-
-Assurance en cas de maladie et d’accidents
-
 Communes
 
 Région de
 primes
 
+Altstätten
+Amden
 Andwil (SG)
 Au (SG)
 Bad Ragaz
@@ -3320,57 +3291,46 @@ Marbach (SG)
 Mels
 Mörschwil
 Mosnang
+
+3
+2
+2
+2
+2
+3
+2
+2
+3
+2
+3
+3
+3
+3
+2
+3
+2
+2
+2
+1
+3
+2
+2
+1
+3
+2
+3
+2
+2
+2
+3
+3
+3
+2
+2
+3
+
 Muolen
 Neckertal
-
-2
-2
-2
-3
-2
-2
-3
-2
-3
-3
-3
-3
-2
-3
-2
-2
-2
-1
-3
-2
-2
-1
-3
-2
-3
-2
-2
-2
-3
-3
-3
-2
-2
-3
-2
-3
-
-40
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Nesslau
 Niederbüren
 Niederhelfenschwil
@@ -3405,11 +3365,9 @@ Walenstadt
 Wartau
 Wattwil
 Weesen
-Widnau
-Wil (SG)
-Wildhaus-Alt St. Johann
-Wittenbach
 
+2
+3
 3
 1
 1
@@ -3444,26 +3402,42 @@ Wittenbach
 2
 3
 2
-3
-1
-3
-2
-41
+
+22
 
 832.106
 
-Assurance en cas de maladie et d’accidents
+Régions de primes. O du DFI
 
 Communes
 
 Région de
 primes
 
+Communes
+
+Région de
+primes
+
+Widnau
+Wil (SG)
+Wildhaus-Alt St. Johann
+
+3
+1
+3
+
+Wittenbach
 Zuzwil (SG)
 
+2
 1
 
-Zurich
+Communes
+
+Région de
+primes
+
 Communes
 
 Région de
@@ -3498,50 +3472,38 @@ Dänikon
 Dättlikon
 Dielsdorf
 Dietikon
+
+3
+2
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+2
+
 Dietlikon
-
-3
-2
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-2
-2
-
-42
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Dinhard
 Dorf
 Dübendorf
@@ -3570,17 +3532,8 @@ Hausen am Albis
 Hedingen
 Henggart
 Herrliberg
-Hettlingen
-Hinwil
-Hittnau
-Hochfelden
-Hombrechtikon
-Horgen
-Höri
-Humlikon
-Hüntwangen
-Hütten
 
+2
 3
 3
 2
@@ -3609,17 +3562,10 @@ Hütten
 3
 3
 2
-3
-3
-3
-3
-2
-2
-3
-3
-3
-3
-43
+
+Zurich
+
+23
 
 832.106
 
@@ -3630,6 +3576,20 @@ Communes
 Région de
 primes
 
+Communes
+
+Région de
+primes
+
+Hettlingen
+Hinwil
+Hittnau
+Hochfelden
+Hombrechtikon
+Horgen
+Höri
+Humlikon
+Hüntwangen
 Hüttikon
 Illnau-Effretikon
 Kappel am Albis
@@ -3659,6 +3619,46 @@ Oberembrach
 Oberengstringen
 Oberglatt
 Oberrieden
+
+3
+3
+3
+3
+2
+2
+3
+3
+3
+3
+3
+3
+2
+3
+2
+3
+2
+3
+3
+3
+3
+2
+3
+3
+2
+2
+3
+2
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+
 Oberweningen
 Obfelden
 Oetwil am See
@@ -3666,55 +3666,6 @@ Oetwil an der Limmat
 Opfikon
 Ossingen
 Otelfingen
-
-3
-3
-3
-2
-3
-2
-3
-2
-3
-3
-3
-3
-2
-3
-3
-2
-2
-3
-2
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-2
-3
-2
-3
-3
-
-44
-
-832.106
-
-Régions de primes. O du DFI
-
-Communes
-
-Région de
-primes
-
 Ottenbach
 Pfäffikon
 Pfungen
@@ -3734,7 +3685,6 @@ Schlatt (ZH)
 Schleinikon
 Schlieren
 Schöfflisdorf
-Schönenberg (ZH)
 Schwerzenbach
 Seegräben
 Seuzach
@@ -3747,15 +3697,16 @@ Thalheim an der Thur
 Thalwil
 Trüllikon
 Truttikon
-Turbenthal
-Uetikon am See
-Uitikon
-Unterengstringen
-Urdorf
-Uster
 
 3
 3
+2
+3
+2
+3
+3
+3
+3
 3
 3
 3
@@ -3773,7 +3724,6 @@ Uster
 3
 2
 3
-3
 2
 3
 3
@@ -3786,23 +3736,29 @@ Uster
 2
 3
 3
-3
-2
-3
-3
-2
-2
-45
+
+24
 
 832.106
 
-Assurance en cas de maladie et d’accidents
+Régions de primes. O du DFI
 
 Communes
 
 Région de
 primes
 
+Communes
+
+Région de
+primes
+
+Turbenthal
+Uetikon am See
+Uitikon
+Unterengstringen
+Urdorf
+Uster
 Volken
 Volketswil
 Wädenswil
@@ -3811,6 +3767,22 @@ Wallisellen
 Wangen-Brüttisellen
 Wasterkingen
 Weiach
+
+3
+2
+3
+3
+2
+2
+3
+2
+2
+3
+2
+2
+3
+3
+
 Weiningen (ZH)
 Weisslingen
 Wettswil am Albis
@@ -3827,14 +3799,6 @@ Zumikon
 Zürich
 
 3
-2
-2
-3
-2
-2
-3
-3
-3
 3
 3
 3
@@ -3849,4 +3813,10 @@ Zürich
 2
 1
 
-46
+25
+
+832.106
+
+26
+
+Assurance en cas de maladie et d’accidents
