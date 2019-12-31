@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.22"
 title: "Gesetz über das Zentrum für Labormedizin"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.22/versions/2080/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.22/versions/2854/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16950"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Zentrum für Labormedizin
 
 (GZL)
 
-vom 26.01.2010 (Stand 01.06.2016)
+vom 26.01.2010 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -77,11 +77,13 @@ als Gesetz:[^2]
 - d) wählt die Geschäftsleitung und deren Vorsitzende oder Vorsitzenden;
 - e) beaufsichtigt die Geschäftsleitung;
 - f) stellt Qualitätssicherung und Controlling sicher;
-- g) sorgt für die Finanzplanung;
+- g)\* sorgt für Investitions- und Finanzplanung;
 - h) beschliesst über Voranschlag und Jahresrechnung;
+- h<sup>bis</sup>)\* stellt der Regierung Antrag über die Verteilung von Gewinn oder Verlust;
 - i) beschliesst über die Verwendung des dem Zentrum verbleibenden Gewinns. Die Verwendung des Gewinns ist auf Zwecke beschränkt, die der Erfüllung des Leistungsauftrags dienen;
 - j) erlässt Leistungsbericht und Geschäftsbericht;
-- k) schliesst Vereinbarungen mit Dritten ab, soweit nicht nach dem Statut die Geschäftsleitung zuständig ist.
+- k)\* schliesst Vereinbarungen mit Dritten ab, soweit nicht nach dem Statut die Geschäftsleitung zuständig ist;
+- l)\* ist verantwortlich für die Umsetzung der Eigentümerstrategie und berichtet der Regierung wenigstens einmal je Amtsdauer über die Erreichung der Vorgaben der Eigentümerstrategie.
 
 ###### Art. 6 Geschäftsleitung
 
@@ -112,7 +114,8 @@ als Gesetz:[^2]
 - h) genehmigt die Jahresrechnung und beschliesst über Gewinn- und Verlustverteilung;
 - i) genehmigt den Geschäftsbericht;
 - j) legt Vorgaben über die Erstattung des Leistungsberichts fest;
-- k) genehmigt den Leistungsbericht.
+- k)\* genehmigt den Leistungsbericht;
+- l)\* genehmigt den Erwerb oder die Veräusserung von Beteiligungsrechten, wenn der Preis die Betragsgrenze des allgemeinen fakultativen Finanzreferendums[^4] übersteigt.
 
 <sup>2</sup> Regierung und zuständiges Departement können im Rahmen ihrer Zuständigkeiten die das Geschäft betreffenden Akten einsehen.\*
 
@@ -122,10 +125,10 @@ als Gesetz:[^2]
 
 - a) übt die Oberaufsicht aus;
 - b) genehmigt den Leistungsauftrag;
-- c) legt im Rahmen des Staatsvoranschlags Vorgaben für die Erwirtschaftung von Überschüssen fest;
+- c)\* …
 - d) nimmt Kenntnis vom Leistungsbericht und vom Geschäftsbericht.
 
-<sup>2</sup> Der Kantonsrat kann anstelle der Festlegung von Vorgaben für die Erwirtschaftung von Überschüssen im Rahmen des Staatsvoranschlags einen Globalkredit beschliessen. Die Bestimmungen des Gesetzes über die Spitalverbunde vom 22. September 2002[^4] über den Globalkredit werden sachgemäss angewendet.
+<sup>2</sup> …\*
 
 # (3.) III. Betrieb
 
@@ -136,7 +139,13 @@ als Gesetz:[^2]
 - a) Einnahmen nach Massgabe der Tarife;
 - b) Nutzung des Dotationskapitals;
 - c) Verwendung der vom Finanzdepartement gewährten Betriebskredite;
-- d) Globalkredit nach Art. 9 Abs. 2 dieses Erlasses.
+- d)\* …
+- e)\* Einnahmen aus gemeinwirtschaftlichen Leistungen.
+
+<sup>2</sup> Wo kostendeckende Vergütungssysteme fehlen, kann der Kanton dem Zentrum Beiträge an die ungedeckten Kosten für versorgungspolitisch sinnvolle und notwendige Pflichtleistungen der obligatorischen Krankenpflegeversicherung gewähren. Die Gewährung von Beiträgen kann mit Bedingungen und Auflagen verbunden werden. Beiträge können gewährt werden, wenn:\*
+
+- a) die Leistung wirtschaftlich erbracht wird;
+- b) die ungedeckten Kosten nicht durch Gewinne aus Leistungen gedeckt werden können, die nicht der obligatorischen Krankenpflegeversicherung unterliegen.
 
 ###### Art. 11 b) Pflichtreserve
 
@@ -144,19 +153,27 @@ als Gesetz:[^2]
 
 <sup>2</sup> Die Pflichtreserve dient der Deckung von Verlusten sowie der Finanzierung von Massnahmen, die geeignet sind, die Folgen eines schlechten Geschäftsgangs zu mildern.
 
-###### Art. 12 Immobilien a) Nutzung
+###### Art. 12\* …
 
-<sup>1</sup> Der Kanton stellt dem Zentrum die notwendigen Immobilien zur Verfügung.
+###### Art. 12a\* Immobilien a) Bewirtschaftung
 
-<sup>2</sup> Das Zentrum entrichtet eine Abgeltung für die Nutzung auf der Grundlage einer betriebswirtschaftlichen Kostenrechnung.
+<sup>1</sup> Die für das Zentrum betrieblich notwendigen Immobilien werden durch das Zentrum erstellt und bewirtschaftet.
 
-<sup>3</sup> Verwaltungsrat und zuständiges Departement vereinbaren die Höhe der Abgeltung. Die Regierung entscheidet bei Uneinigkeit.
+###### Art. 12b\* b) Vorkaufsrecht
 
-###### Art. 13 b) Unterhalt
+<sup>1</sup> Dem Kanton steht bei der Veräusserung von Grundstücken, die er an das Zentrum übertragen hat, ein Vorkaufsrecht zu in der Höhe des Übertragungswerts zuzüglich des Restwerts der seit der Übertragung getätigten Investitionen.
 
-<sup>1</sup> Das Zentrum sorgt für den Unterhalt der Immobilien.
+###### Art. 12c\* c) Grundbuchanmerkung
 
-<sup>2</sup> Die Unterhaltskosten werden bei der Bemessung des Globalkredits angemessen berücksichtigt.
+<sup>1</sup> Als öffentlich-rechtliche Eigentumsbeschränkung wird das Vorkaufsrecht nach Art. 12b dieses Erlasses im Grundbuch angemerkt.
+
+###### Art. 12d\* d) Darlehen
+
+<sup>1</sup> Der Kanton kann dem Zentrum für Labormedizin für die Finanzierung von Neubauvorhaben rückzahlbare Darlehen im Umfang der Baukosten gewähren.
+
+<sup>2</sup> Darlehen werden basierend auf einem zum Zeitpunkt der Darlehensgewährung geltenden und der Refinanzierung des Kantons angepassten Zinssatz verzinst. Der Zinssatz wird nach Ablauf der Laufzeit den aktuellen Konditionen angepasst.
+
+###### Art. 13\* …
 
 # (4.) IV. Schlussbestimmungen
 
@@ -189,6 +206,14 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Regierung legt den Vollzugsbeginn dieses Erlasses fest.
 
+###### Art. 19\* Übergangsbestimmung des II. Nachtrags vom 13. August 2019[^6]
+
+<sup>1</sup> Grundstücke, die für das Zentrum betrieblich notwendig sind, sowie damit verbundene beschränkte dingliche Rechte und vor- und angemerkte Rechtsverhältnisse gehen auf das Zentrum über.
+
+<sup>2</sup> Der Kantonsrat regelt den Vollzug der Eigentumsübertragung durch Beschluss. Dabei legt er die ins Eigentum des Zentrums übergehenden Grundstücke und deren Übertragungswert fest.
+
+<sup>3</sup> Für die Übertragung von Grundstücken, beschränkten dinglichen Rechten sowie vor- und angemerkten Rechtsverhältnissen nach Abs. 1 dieser Bestimmung werden keine Abgaben, insbesondere keine Beurkundungs- und Grundbuchgebühren, sowie keine Handänderungssteuern erhoben.
+
 nGS 45–88
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -200,9 +225,27 @@ nGS 45–88
 | Art. 4, Abs. 1, a) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
 | Art. 4, Abs. 1, b) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
 | Art. 4, Abs. 2 | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 5, Abs. 1, g) | geändert | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 5, Abs. 1, h<sup>bis</sup>) | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 5, Abs. 1, k) | geändert | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 5, Abs. 1, l) | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
 | Art. 8, Abs. 1, d) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
 | Art. 8, Abs. 1, e) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 8, Abs. 1, k) | geändert | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 8, Abs. 1, l) | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
 | Art. 8, Abs. 2 | eingefügt | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 9, Abs. 1, c) | aufgehoben | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 9, Abs. 2 | aufgehoben | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 10, Abs. 1, d) | aufgehoben | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 10, Abs. 1, e) | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 10, Abs. 2 | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 12 | aufgehoben | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 12a | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 12b | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 12c | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 12d | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 13 | aufgehoben | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 19 | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -216,9 +259,28 @@ nGS 45–88
 | 04.08.2015 | 01.06.2016 | Art. 8, Abs. 1, d) | geändert | 2016-048 |
 | 04.08.2015 | 01.06.2016 | Art. 8, Abs. 1, e) | geändert | 2016-048 |
 | 04.08.2015 | 01.06.2016 | Art. 8, Abs. 2 | eingefügt | 2016-048 |
+| 13.08.2019 | 01.01.2020 | Art. 5, Abs. 1, g) | geändert | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 5, Abs. 1, h<sup>bis</sup>) | eingefügt | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 5, Abs. 1, k) | geändert | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 5, Abs. 1, l) | eingefügt | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 8, Abs. 1, k) | geändert | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 8, Abs. 1, l) | eingefügt | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 9, Abs. 1, c) | aufgehoben | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 9, Abs. 2 | aufgehoben | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 10, Abs. 1, d) | aufgehoben | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 10, Abs. 1, e) | eingefügt | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 10, Abs. 2 | eingefügt | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 12 | aufgehoben | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 12a | eingefügt | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 12b | eingefügt | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 12c | eingefügt | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 12d | eingefügt | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 13 | aufgehoben | 2019-094 |
+| 13.08.2019 | 01.01.2020 | Art. 19 | eingefügt | 2019-094 |
 
 [^1]: ABl 2009, 1649 ff.
 [^2]: Abgekürzt GZL. Vom Kantonsrat erlassen am 1. Dezember 2009; nach unbenützter Referendumsfrist rechtsgültig geworden am 26. Januar 2010; in Vollzug ab 1. Januar 2011.
 [^3]: sGS 143.1.
-[^4]: sGS 320.2.
+[^4]: Art. 7 Abs. 1 RIG, sGS 125.1.
 [^5]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^6]: nGS 2019-094.
