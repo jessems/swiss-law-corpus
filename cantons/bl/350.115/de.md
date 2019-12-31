@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien und die Präventions- und Interventionsbeiträge"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/9679/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/9681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Reglement über die Versicherungsprämien und die
 Präventions- und Interventionsbeiträge *
-Vom 18. Februar 2015 (Stand 1. Januar 2019)
+Vom 18. Februar 2015 (Stand 1. Januar 2020)
 
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 gestützt auf § 6 Absatz 3 des Sachversicherungsgesetzes vom 12. Januar
@@ -32,6 +32,8 @@ Der Index der Versicherungswerte für das Jahr 2017 beträgt 137 Punkte. *
 Der lndex der Versicherungswerte für das Jahr 2018 beträgt 137 Punkte. *
 5
 Der lndex der Versicherungswerte für das Jahr 2019 beträgt 137 Punkte. *
+6
+Der lndex der Versicherungswerte für das Jahr 2020 beträgt 137 Punkte. *
 
 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung,
 Tarifsätze (Versicherungsprämie, Präventions- und Interventionsbeitrag)
@@ -65,21 +67,22 @@ CHF --.12
 c.
 Gebäudeklasse 3:
 CHF --.17
-d.
-Minimalbetrag pro Objekt:
-CHF 3.35
 1) GS 27.690, SGS 350
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.020
 
+2
+
 350.115
 
-2
+d.
+Minimalbetrag pro Objekt:
 3
-
 Während der Bauzeit gilt Gebäudeklasse 1.
+
+CHF 3.35
 
 § 3
 Betriebszuschläge (aufgrund Nutzungszweck des Gebäudes)
@@ -148,8 +151,7 @@ höher als in Gebäudeklasse 2 eingestuft.
 § 6
 Grundstückversicherung
 1bis
-Der Index der Prämien für das Jahr 2019 beträgt 137 Punkte. *
-
+Der Index der Prämien für das Jahr 2020 beträgt 137 Punkte. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.020
@@ -444,6 +446,26 @@ geändert
 
 GS 2018.086
 
+23.09.2019
+
+01.01.2020
+
+§ 1 Abs. 6
+
+eingefügt
+
+GS 2019.064
+
+23.09.2019
+
+01.01.2020
+
+§ 6 Abs. 1bis
+
+geändert
+
+GS 2019.064
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.020
@@ -533,6 +555,16 @@ geändert
 
 GS 2018.086
 
+§ 1 Abs. 6
+
+23.09.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.064
+
 Titel 1
 
 20.09.2017
@@ -592,6 +624,16 @@ GS 2017.090
 geändert
 
 GS 2018.086
+
+§ 6 Abs. 1bis
+
+23.09.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.064
 
 § 6 Abs. 1, lit. a.
 
