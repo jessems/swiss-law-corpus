@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/331/versions/2544/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/331/versions/2549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2762"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Staats- und Gemeindesteuern \*
 
 (Steuergesetz)
 
-Vom 07.02.1974 (Stand 01.01.2019)
+Vom 07.02.1974 (Stand 01.01.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^1]
 
@@ -263,7 +263,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^1]
 
 <sup>3</sup> Für Kapitalgesellschaften und Genossenschaften, Vereine, Stiftungen und die übrigen juristischen Personen im Sinne von § 66 gelten die §§ 58 und 62. \*
 
-<sup>4</sup> Von den Holding- und Domizilgesellschaften (§§ 63 und 64) erheben die Gemeinden die gleiche Steuer wie der Staat.
+<sup>4</sup> … \*
 
 ###### § 19<sup>bis</sup> \* IXa. Kantonaler Einkommenssteuerfuss
 
@@ -311,9 +311,10 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^1]
 
 - a. \* alle Einkünfte aus unselbständiger Erwerbstätigkeit, namentlich aus privatrechtlichem oder öffentlich-rechtlichem Anstellungs- oder Arbeitsverhältnis oder aus der Erfüllung einer Dienstpflicht, mit Einschluss der Natural- und Nebeneinkünfte, etwa Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Tantiemen, Sitzungsentschädigungen, geldwerten Vorteile aus Mitarbeiterbeteiligungen, Trinkgelder und ähnlichen Zuwendungen. Die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, stellen unabhängig von ihrer Höhe keine steuerbaren Einkünfte dar;
 - b. \* alle Einkünfte aus selbständiger Erwerbstätigkeit, namentlich aus Handel, Gewerbe, Industrie, Land- oder Forstwirtschaft sowie aus freien Berufen, Kapitalgewinne aus Veräusserung, Verwertung oder buchmässiger Aufwertung von Geschäftsvermögen mit Einschluss der Liquidationsgewinne sowie aus Überführung von Geschäftsvermögen in das Privatvermögen oder in ausländische Betriebe oder Betriebsstätten. Als Geschäftsvermögen gelten alle Vermögenswerte, die ganz oder vorwiegend der selbständigen Erwerbstätigkeit dienen. Gleiches gilt für Beteiligungen von mindestens 20% am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft, sofern der Eigentümer sie im Zeitpunkt des Erwerbs als Geschäftsvermögen erklärt;
+- b<sup>bis</sup>. \* der Reingewinn aus Patenten und vergleichbaren Rechten bei selbständiger Erwerbstätigkeit in sinngemässer Anwendung von §§ 53a und 54b;
 - c. \* alle Ersatzeinkünfte, wie Bezüge aus Einrichtungen der beruflichen Vorsorge und anderen Vorsorgeformen, Einkünfte aus Sozialversicherungs- und Ausgleichskassen, aus Arbeitslosen-, Unfall- und Krankenversicherungen. Leistungen aus privater Versicherung, Entschädigungen für die Nichtausübung einer Tätigkeit oder eines Rechtes sowie Renten und Kapitalabfindungen aller Art;
 - d. alle Einkünfte aus unbeweglichem Vermögen, insbesondere aus Vermietung und Verpachtung, Eigengebrauch sowie wiederkehrende Einkünfte aus Baurechts- oder anderen Nutzungsverträgen;
-- e. \* alle Einkünfte aus beweglichem Vermögen, namentlich Zinsen aus Guthaben, Dividenden und geldwerte Leistungen aus Beteiligungen aller Art (inkl. Gratisaktien und Gratisnennwerterhöhungen) unter Einschluss des über den Nennwert hinaus ausgeschütteten Liquidationserlöses, ferner Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung beweglicher Sachen oder nutzbarer Rechte aus Immaterialgüterrechten (Patenten, Lizenzen usw.), aus Renten, aus geldwerten Vorteilen bei Nutzniessung sowie aus vertraglicher oder öffentlich-rechtlicher Nutzung. Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen, die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital;
+- e. \* alle Einkünfte aus beweglichem Vermögen, namentlich Zinsen aus Guthaben, Dividenden und geldwerte Leistungen aus Beteiligungen aller Art (inkl. Gratisaktien und Gratisnennwerterhöhungen) unter Einschluss des über den Nennwert hinaus ausgeschütteten Liquidationserlöses, ferner Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung beweglicher Sachen oder nutzbarer Rechte aus Immaterialgüterrechten (Patenten, Lizenzen usw.), aus Renten, aus geldwerten Vorteilen bei Nutzniessung sowie aus vertraglicher oder öffentlich-rechtlicher Nutzung;
 - e.<sup>bis</sup> \* Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung (globalverzinsliche Obligationen, Diskontobligationen), die dem Inhaber zufliessen;
 - e.<sup>ter</sup> \* Einkünfte aus Anteilen an kollektiven Kapitalanlagen sind steuerbar, soweit die Gesamterträge die Erträge aus direktem Grundbesitz übersteigen;
 - e.<sup>quater</sup> \* Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie, die nach dem 31.12.1998 abgeschlossen wurden, im Erlebensfall oder beim Rückkauf, ausser wenn diese Versicherungen der Vorsorge dienen. Als der Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60. Altersjahr des Versicherten auf Grund eines mindestens fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres begründet wurde. In diesem Fall ist die Leistung steuerfrei;
@@ -363,10 +364,10 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^1]
 
 ###### § 25<sup>bis</sup> \* 4. Indirekte Teilliquidation und Transponierung
 
-<sup>1</sup> Als Einkünfte aus beweglichem Vermögen im Sinne von § 24 Buchstabe e gelten auch:
+<sup>1</sup> Als Einkünfte aus beweglichem Vermögen im Sinne von § 24 Bst. e gelten auch: \*
 
 - a. der Erlös aus dem Verkauf einer Beteiligung von mindestens 20% am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer anderen natürlichen oder einer juristischen Person, soweit innert 5 Jahren nach dem Verkauf, unter Mitwirkung des Verkäufers, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich ausschüttungsfähig war; dies gilt sinngemäss auch, wenn innert 5 Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens 20% verkauft werden; ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls im Nachsteuerverfahren gemäss § 146 besteuert;
-- b. der Erlös aus der Übertragung einer Beteiligung von mindestens 5% am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50% am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung den Nennwert der übertragenen Beteiligung übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
+- b. \* der Erlös aus der Übertragung einer Beteiligung am Grund- oder Stammkapital einer Kapitalgesellschaft oder einer Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50 % am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung den Nennwert der übertragenen Beteiligung übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
 
 <sup>2</sup> Mitwirkung im Sinne von Absatz 1 Buchstabe a liegt vor, wenn der Verkäufer weiss oder wissen muss, dass der Gesellschaft zwecks Finanzierung des Kaufpreises Mittel entnommen und nicht wieder zugeführt werden.
 
@@ -440,6 +441,28 @@ Bei einem steuerlichen Brandlagerwert von über CHF 435'000 beträgt der Eigenmi
 
 <sup>10</sup> Die kantonale Steuerverwaltung stellt den betroffenen Steuerpflichtigen jedes Jahr ein Informationsschreiben mit den jeweils aktuellen Angaben zu den individuellen Liegenschaftswerten zu. Aus diesem müssen der steuerliche Brandlagerwert und diejenigen weiteren Zahlen betreffend die Liegenschaft hervorgehen, welche die betroffenen Steuerpflichtigen für die Einreichung ihrer Steuererklärungen benötigen. Der Versand dieser Dokumente hat auch dann jährlich zu erfolgen, wenn sich keine Änderungen gegenüber dem Vorjahr ergeben haben. \*
 
+###### § 27<sup>quater</sup> \* 9. Einkünfte aus qualifizierten Beteiligungen
+
+<sup>1</sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen sind im Umfang von 60 % steuerbar, wenn diese Beteiligungsrechte mindestens 10 % des Grund- oder Stammkapitals einer Kapitalgesellschaft oder einer Genossenschaft darstellen.
+
+<sup>2</sup> Die Teilbesteuerung gemäss Abs. 1 gilt auch auf Gewinnen aus der Veräusserung von Beteiligungsrechten des Geschäftsvermögens, sofern die veräusserten Beteiligungsrechte mindestens 1 Jahr im Eigentum der steuerpflichtigen Person oder des Personenunternehmens waren.
+
+###### § 27<sup>quinquies</sup> \* 10. Kapitaleinlageprinzip
+
+<sup>1</sup> Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen (Reserven aus Kapitaleinlagen), die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital. Abs. 2 bleibt vorbehalten.
+
+<sup>2</sup> Schüttet eine Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, bei der Rückzahlung von Reserven aus Kapitaleinlagen nach Abs. 1 nicht mindestens im gleichen Umfang übrige Reserven aus, so ist die Rückzahlung im Umfang der halben Differenz zwischen der Rückzahlung und der Ausschüttung der übrigen Reserven steuerbar, höchstens aber im Umfang der in der Gesellschaft vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven.
+
+<sup>3</sup> Abs. 2 ist nicht anwendbar auf Reserven aus Kapitaleinlagen:
+
+- a. die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach § 56 Abs. 1 Bst. c oder durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft nach § 56 Abs. 1 Bst. d nach dem 24. Februar 2008 entstanden sind;
+- b. die im Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung nach § 56 Abs. 1 Bst. b und Abs. 3 oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung nach dem 24. Februar 2008 bereits in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden waren;
+- c. im Falle der Liquidation der Kapitalgesellschaft oder Genossenschaft.
+
+<sup>4</sup> Die Abs. 2 und 3 gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet werden.
+
+<sup>5</sup> Entspricht bei der Rückgabe von Beteiligungsrechten an einer Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, die Rückzahlung der Reserven aus Kapitaleinlagen nicht mindestens der Hälfte des erhaltenen Liquidationsüberschusses, so vermindert sich der steuerbare Anteil dieses Liquidationsüberschusses um die halbe Differenz zwischen diesem Anteil und der Rückzahlung, höchstens aber im Umfang der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen.
+
 ###### § 28 II. Steuerfreie Einkünfte
 
 <sup>1</sup> Der Einkommenssteuer nicht unterworfen sind: \*
@@ -464,7 +487,8 @@ Bei einem steuerlichen Brandlagerwert von über CHF 435'000 beträgt der Eigenmi
 
 - a. \* bei unselbständiger Erwerbstätigkeit die Erwerbsunkosten wie Kosten für Fahrten zwischen Wohn- und Arbeitsstätte bis zu einem jährlichen Maximalbetrag von CHF 6'000, Mehrkosten der Verpflegung und für Schichtarbeit, die Kosten für Berufskleider, Schwerarbeit, besonderen Kleiderverschleiss, Berufswerkzeuge, Fachliteratur, die statutarischen Mitgliederbeiträge des Berufsverbandes und übrige Berufsauslagen (vorbehältlich § 29 Abs. 1 Bst. k<sup>ter</sup>) sowie eine zusätzliche Pauschale von CHF 500; der Umfang dieser Erwerbsunkosten wird durch den Regierungsrat näher geregelt; zu den Erwerbsunkosten gehören insbesondere die Kosten für das private Arbeitszimmer; der Regierungsrat regelt in einer Verordnung die Voraussetzungen und die Berechnung dieses Arbeitszimmerabzugs für Mieter und für das Wohneigentum selbstnutzende Eigentümer;
 - b. \* bei selbständiger Erwerbstätigkeit die für die Erzielung des Erwerbseinkommens geschäfts- oder berufsmässig begründeten Aufwendungen unter Ausschluss der Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger, die Prämien des Unternehmers für Betriebsunfallversicherung, die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals, die geschäftsmässig begründeten Abschreibungen und Rückstellungen sowie die eingetretenen und verbuchten Verluste auf Geschäftsvermögen, Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach § 24 Buchstabe b entfallen;
-- c. \* die nachgewiesenen und selbst getragenen Kosten, jedoch höchstens CHF 5'500 pro Jahr, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
+- b<sup>bis</sup>. \* Forschungs- und Entwicklungsaufwand bei selbständiger Erwerbstätigkeit in sinngemässer Anwendung von §§ 54a und 54b;
+- c. \* die nachgewiesenen und selbst getragenen Kosten, jedoch höchstens CHF 10'000.– pro Jahr, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
 - d. \* die Beiträge des Arbeitgebers an Einrichtungen der beruflichen Vorsorge zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 - d<sup>bis</sup>. \* die von Arbeitnehmern und Selbständigerwerbenden nach Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und anderen Beiträge zum Erwerb von Ansprüchen aus Einrichtungen der beruflichen Vorsorge;
 - d<sup>ter</sup>. \* Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge im Sinne und im Umfang von Art. 82 BVG[^6];
@@ -487,7 +511,7 @@ Bei einem steuerlichen Brandlagerwert von über CHF 435'000 beträgt der Eigenmi
 
 <sup>2</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Der Steuerpflichtige kann für solche Liegenschaften für jede Steuerperiode anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Der Pauschalabzug beträgt bei über 10-jährigen Gebäuden 25 % und bei bis zu 10-jährigen Gebäuden 20 % des Eigenmietwertes für selbst genutzte Liegenschaften oder des Bruttomietertrages. Das Nähere regelt der Regierungsrat. \*
 
-<sup>2<sup>bis</sup></sup> Bei Liegenschaften des Privatvermögens werden Investitionen, die dem Energiesparen und dem Umweltschutz dienen, den Unterhaltskosten gemäss Absatz 2 gleichgestellt und können zusätzlich abgezogen werden, soweit sie auch bei der direkten Bundessteuer als abzugsfähig erklärt werden. Abziehbar sind ausserdem nicht durch Subventionen gedeckte Kosten denkmalpflegerischer Arbeiten, welche der Steuerpflichtige aufgrund gesetzlicher Vorschriften im Einvernehmen mit den Behörden oder auf deren Anordnung hin vorgenommen hat. \*
+<sup>2<sup>bis</sup></sup> Bei Liegenschaften des Privatvermögens werden Investitionen, die dem Energiesparen und dem Umweltschutz dienen, den Unterhaltskosten gemäss Abs. 2 gleichgestellt und können zusätzlich abgezogen werden, soweit sie auch bei der direkten Bundessteuer als abzugsfähig erklärt werden. Den Unterhaltskosten gleichgestellt sind auch die Rückbaukosten im Hinblick auf den Ersatzneubau. Derartige Investitionskosten und Rückbaukosten im Hinblick auf einen Ersatzneubau sind in den 2 nachfolgenden Steuerperioden abziehbar, soweit sie in der laufenden Steuerperiode, in welcher die Aufwendungen angefallen sind, steuerlich nicht vollständig berücksichtigt werden können. Abziehbar sind ausserdem nicht durch Subventionen gedeckte Kosten denkmalpflegerischer Arbeiten, welche der Steuerpflichtige aufgrund gesetzlicher Vorschriften im Einvernehmen mit den Behörden oder auf deren Anordnung hin vorgenommen hat. \*
 
 <sup>2<sup>ter</sup></sup> ... \*
 
@@ -556,9 +580,9 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 <sup>4</sup> Der gemäss den Absätzen 1, 2 und 5 ermittelte Einkommenssteuerbetrag ermässigt sich um CHF 750 pro Steuerjahr für jedes minderjährige, erwerbsunfähige oder in beruflicher Ausbildung stehende Kind, das mit dem Steuerpflichtigen in häuslicher Gemeinschaft lebt und für das er die elterliche Sorge hat beziehungsweise hatte. Bei Zuteilung des gemeinsamen Sorgerechts (gemäss Art. 133 Absatz 3 oder Art. 298a Absatz 1 ZGB) steht der Abzug demjenigen Elternteil zu, der den Unterhalt des Kindes zur Hauptsache bestreitet. Der Abzug kann pro Kind nur einmal geltend gemacht werden. Sofern das Einkommen des Kindes die Steuerfreigrenze übersteigt, entfällt der Abzug. Für die Gewährung des Abzugs sind die Verhältnisse am Ende der Steuerperiode beziehungsweise der Steuerpflicht massgebend. \*
 
-<sup>5</sup> Die Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerten Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen werden zum halben Satz des gesamten Einkommens besteuert, wenn diese Beteiligungsrechte mindestens 10% des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen. \*
+<sup>5</sup> … \*
 
-<sup>6</sup> Die Satzreduktion gemäss Absatz 5 gilt auch auf Gewinnen aus der Veräusserung von Beteiligungsrechten des Geschäftsvermögens, sofern die veräusserten Beteiligungsrechte mindestens ein Jahr im Eigentum der steuerpflichtigen Person oder des Personenunternehmens waren. \*
+<sup>6</sup> … \*
 
 ###### § 35 2. Kapitalabfindungen für wiederkehrende Leistungen
 
@@ -616,6 +640,8 @@ insgesamt aber nicht mehr als 4,5%.
 <sup>1</sup> Das Vermögen wird, soweit die nachstehenden Bestimmungen nichts Abweichendes vorschreiben, zum Verkehrswert bewertet.
 
 <sup>2</sup> Immaterielle Güter und bewegliches Vermögen, die zum Geschäftsvermögen der steuerpflichtigen Person gehören, werden zu dem für die Einkommenssteuer massgeblichen Wert bewertet.
+
+<sup>3</sup> Patente und vergleichbare Rechte nach § 24 Abs. 1 Bst. b<sup>bis</sup>, die zum Geschäftsvermögen der steuerpflichtigen Person gehören, werden nur zu 20 % berücksichtigt. \*
 
 ###### § 43 2. Grundstücke
 
@@ -712,7 +738,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 - a. dem Saldo der Erfolgsrechnung unter Berücksichtigung des Saldovortrages des Vorjahres;
 - b. allen vor Berechnung des Saldos der Erfolgsrechnung ausgeschiedenen Teilen des Geschäftsergebnisses, die nicht zur Deckung geschäftsmässig begründeter Aufwendungen verwendet werden, wie insbesondere Aufwendungen für die Herstellung, Anschaffung oder Wertvermehrung von Gegenständen des Anlagevermögens, geschäftsmässig nicht begründete Abschreibungen und Rückstellungen, Einlagen in die Reserven, Einzahlungen auf das Eigenkapital aus Mitteln der juristischen Person, offene und verdeckte Gewinnausschüttungen und geschäftsmässig nicht begründete Zuwendungen an Dritte;
-- c. den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Liquidations- und Aufwertungsgewinne, vorbehältlich § 32. Der Liquidation ist die Verlegung des Sitzes, der Verwaltung oder einer Betriebsstätte in das Ausland gleichgestellt;
+- c. \* den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Liquidations- und Aufwertungsgewinne, vorbehältlich § 32;
 - d. \* den Zinsen auf dem verdeckten Eigenkapital.
 
 <sup>2</sup> Nicht zum steuerbaren Reinertrag gehören die der Grundstückgewinnsteuer unterliegenden Gewinne, die Sanierungsgewinne, die Kapitaleinlagen von Anteilsinhabern und Mitgliedern einschliesslich Aufgelder.
@@ -720,6 +746,49 @@ insgesamt aber nicht mehr als 4,5%.
 <sup>3</sup> Kein steuerbarer Ertrag entsteht durch die Verlegung des Sitzes, der Verwaltung oder einer Betriebsstätte in einen anderen Kanton, soweit keine Veräusserungen oder buchmässigen Höherbewertungen vorgenommen worden sind.
 
 <sup>4</sup> Kein steuerbarer Ertrag entsteht durch Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung. \*
+
+###### § 53a \* 1a. Erfolg aus Patenten und vergleichbaren Rechten
+
+<sup>1</sup> Als Patente gelten:
+
+- a. Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000[^11] mit Benennung Schweiz;
+- b. Patente nach dem Patentgesetz vom 25. Juni 1954[^12];
+- c. ausländische Patente, die den Patenten nach den Bst. a und b entsprechen.
+
+<sup>2</sup> Als vergleichbare Rechte gelten:
+
+- a. ergänzende Schutzzertifikate nach dem Patentgesetz vom 25 Juni 1954[^13] und deren Verlängerung;
+- b. Topographien, die nach dem Topographiengesetz vom 9. Oktober 1992[^14] geschützt sind;
+- c. Pflanzensorten, die nach dem Sortenschutzgesetz vom 20. März 1975[^15] geschützt sind;
+- d. Unterlagen, die nach dem Heilmittelgesetz vom 15. Dezember 2000[^16] geschützt sind;
+- e. Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz vom 29. April 1998[^17] ein Berichtschutz besteht;
+- f. ausländische Rechte, die den Rechten nach den Bst. a–e entsprechen.
+
+<sup>3</sup> Der Reinertrag aus Patenten und vergleichbaren Rechten wird auf Antrag der steuerpflichtigen Person im Verhältnis des qualifizierenden Forschungs- und Entwicklungsaufwands zum gesamten Forschungs- und Entwicklungsaufwand pro Patent oder vergleichbares Recht (Nexusquotient) mit einer Ermässigung von 90 % in die Berechnung des steuerbaren Reinertrags einbezogen.
+
+<sup>4</sup> Der Reinertrag aus Patenten und vergleichbaren Rechten, die in Produkten enthalten sind, ermittelt sich, indem der Reinertrag aus diesen Produkten jeweils um 6 % der diesen Produkten zugewiesenen Kosten sowie um das Markenentgelt vermindert wird.
+
+<sup>5</sup> Wird der Reinertrag aus Patenten und vergleichbaren Rechten erstmals ermässigt besteuert, so werden der in vergangenen Steuerperioden bereits berücksichtigte Forschungs- und Entwicklungsaufwand sowie ein allfälliger Abzug nach § 54a zum steuerbaren Reinertrag hinzugerechnet. Im Umfang des hinzugerechneten Betrags ist eine versteuerte stille Reserve zu bilden.
+
+<sup>6</sup> In begründeten Fällen kann auf Antrag die Hinzurechnung gemäss Abs. 5 auf die ersten 5 Jahre seit der erstmaligen ermässigten Besteuerung verteilt werden.
+
+<sup>7</sup> Für die Anwendung der Abs. 3–5 gelten, gestützt auf Art. 24b Abs. 4 des Bundesgesetzes vom 14. Dezember 1990[^18] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden, die vom Bundesrat erlassenen Ausführungsbestimmungen.
+
+###### § 53b \* 1b. Aufdeckung stiller Reserven bei Beginn der Steuerpflicht
+
+<sup>1</sup> Deckt die steuerpflichtige Person bei Beginn der Steuerpflicht stille Reserven einschliesslich des selbst geschaffenen Mehrwerts auf, so unterliegen diese nicht der Ertragssteuer. Nicht aufgedeckt werden dürfen stille Reserven einer Kapitalgesellschaft oder einer Genossenschaft aus Beteiligungen von mindestens 10 % am Grund- oder Stammkapital oder am Ertrag und an den Reserven einer anderen Gesellschaft.
+
+<sup>2</sup> Als Beginn der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrieben, Teilbetrieben oder Funktionen aus dem Ausland in einen inländischen Geschäftsbetrieb oder in eine inländische Betriebsstätte, das Ende einer Steuerbefreiung nach § 16 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung in die Schweiz.
+
+<sup>3</sup> Die aufgedeckten stillen Reserven sind jährlich zum Satz abzuschreiben, der für Abschreibungen auf den betreffenden Vermögenswerten steuerlich angewendet wird.
+
+<sup>4</sup> Der aufgedeckte selbst geschaffene Mehrwert ist innert 10 Jahren abzuschreiben.
+
+###### § 53c \* 1c. Besteuerung stiller Reserven am Ende der Steuerpflicht
+
+<sup>1</sup> Endet die Steuerpflicht, so werden die in diesem Zeitpunkt vorhandenen, nicht versteuerten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts besteuert.
+
+<sup>2</sup> Als Ende der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrieben, Teilbetrieben oder Funktionen aus dem Inland in einen ausländischen Geschäftsbetrieb oder in eine ausländische Betriebsstätte, der Übergang zu einer Steuerbefreiung nach § 16 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung ins Ausland.
 
 ###### § 54 2. Geschäftsmässig begründete Aufwendungen
 
@@ -732,6 +801,25 @@ insgesamt aber nicht mehr als 4,5%.
 - e. \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
 
 <sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger. \*
+
+###### § 54a \* 2a. Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
+
+<sup>1</sup> Forschungs- und Entwicklungsaufwand, welcher der steuerpflichtigen Person direkt oder durch Dritte im Inland indirekt entstanden ist, kann auf Antrag über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand hinaus zu 20 % abgezogen werden.
+
+<sup>2</sup> Als Forschung und Entwicklung gelten die wissenschaftliche Forschung und die wissenschaftsbasierte Innovation nach Art. 2 des Bundesgesetzes vom 14. Dezember 2012[^19] über die Förderung der Forschung und der Innovation.
+
+<sup>3</sup> Ein erhöhter Abzug ist zulässig auf:
+
+- a. dem direkt zurechenbaren Personalaufwand für Forschung und Entwicklung, zuzüglich eines Zuschlags von 35 % dieses Personalaufwands, höchstens aber bis zum gesamten Aufwand der steuerpflichtigen Person;
+- b. 80 % des Aufwands für durch Dritte in Rechnung gestellte Forschung und Entwicklung.
+
+<sup>4</sup> Ist der Auftraggeber der Forschung und Entwicklung abzugsberechtigt, so steht dem Auftragnehmer dafür kein Abzug zu.
+
+###### § 54b \* 2b. Entlastungsbegrenzung
+
+<sup>1</sup> Die gesamte steuerliche Ermässigung nach den §§ 53a Abs. 3 und 4 und 54a darf nicht höher sein als 50 % des steuerbaren Ertrags vor Verlustverrechnung, wobei der Nettobeteiligungsertrag gemäss § 59 ausgeklammert wird, und vor Abzug der vorgenommenen Ermässigungen.
+
+<sup>2</sup> Es dürfen weder aus den einzelnen Ermässigungen noch aus der gesamten steuerlichen Ermässigung Verlustvorträge resultieren.
 
 ###### § 55 \* 3. Abschreibungen, Rückstellungen, Rücklagen, Ersatzbeschaffungen
 
@@ -752,10 +840,10 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>2</sup> Bei einer Übertragung auf eine Tochtergesellschaft nach Absatz 1 Buchstabe d werden die übertragenen stillen Reserven im Verfahren nach § 146 nachträglich besteuert, soweit während den der Umstrukturierung nachfolgenden 5 Jahren die übertragenen Vermögenswerte oder Beteiligungs- oder Mitgliedschaftsrechte an der Tochtergesellschaft veräussert werden; die Tochtergesellschaft kann in diesem Fall entsprechende, als Ertrag versteuerte stille Reserven geltend machen.
 
-<sup>3</sup> Zwischen inländischen Kapitalgesellschaften und Genossenschaften, welche nach dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit oder auf andere Weise unter einheitlicher Leitung einer Kapitalgesellschaft oder Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene Beteiligungen von mindestens 20% am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Ertragssteuer massgeblichen Werten übertragen werden. Vorbehalten bleiben:
+<sup>3</sup> Zwischen inländischen Kapitalgesellschaften und Genossenschaften, welche nach dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit oder auf andere Weise unter einheitlicher Leitung einer Kapitalgesellschaft oder Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene Beteiligungen von mindestens 20 % am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Ertragssteuer massgeblichen Werten übertragen werden. Vorbehalten bleiben: \*
 
 - a. die Übertragung auf eine Tochtergesellschaft nach Absatz 1 Buchstabe d;
-- b. die Übertragung von Gegenständen des betrieblichen Anlagevermögens auf eine Gesellschaft, die nach § 63 oder § 64 besteuert wird.
+- b. \* …
 
 <sup>4</sup> Werden im Fall einer Übertragung nach Absatz 3 während den nachfolgenden 5 Jahren die übertragenen Vermögenswerte veräussert oder wird während dieser Zeit die einheitliche Leitung aufgegeben, so werden die übertragenen stillen Reserven im Verfahren nach § 146 nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Ertrag versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
 
@@ -769,15 +857,26 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 58 \* 6. Ertragssteuersatz
 
-<sup>1</sup> Die Ertragssteuer beträgt bei der Staatssteuer auf den ersten CHF 100'000 des Reinertrages 6% und auf dem verbleibenden Reinertrag 12%.
+<sup>1</sup> Die Ertragssteuer beträgt für die Staatssteuer: \*
 
-<sup>2</sup> Die Ertragssteuer beträgt bei der Gemeindesteuer 2 bis 5% des Reinertrages. Die Gemeinden setzen den Steuersatz innerhalb dieser Grenzen jährlich fest.
+- a. \* ab dem 1. Januar 2020 bis 31. Dezember 2022:
+  -  auf den ersten CHF 100'000.– des Reinertrages 6 %;
+  -  auf dem verbleibenden Reinertrag 8 %;
+- b. \* ab dem 1. Januar 2023 bis 31. Dezember 2024 auf dem Reinertrag 6,5 %;
+- c. \* ab dem 1. Januar 2025 auf dem Reinertrag 4,4 %.
+
+<sup>2</sup> Die Ertragssteuer beträgt für die Gemeindesteuer: \*
+
+- a. \* bis zum 31. Dezember 2022 2–5 % des Reinertrages; die Gemeinden setzen den Steuersatz innerhalb dieser Grenzen jährlich fest;
+- b. \* ab dem 1. Januar 2023 höchstens 55 % der Staatssteuer; die Gemeinden setzen den Steuerfuss jährlich fest.
+
+<sup>3</sup> Gewinne von juristischen Personen mit ideellen Zwecken werden nicht besteuert, sofern sie höchstens CHF 20'000.– betragen und ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind. \*
 
 ###### § 59 7. Beteiligungsabzug
 
 <sup>1</sup> Ist eine Kapitalgesellschaft oder Genossenschaft zu mindestens 10% am Grund- oder Stammkapital oder am Gewinn und an den Reserven einer anderen Gesellschaft beteiligt oder haben ihre Beteiligungsrechte einen Verkehrswert von mindestens CHF 1 Million, so ermässigt sich die Ertragssteuer im Verhältnis des Nettoertrages aus den Beteiligungsrechten zum gesamten Reingewinn. \*
 
-<sup>2</sup> Der Nettoertrag aus Beteiligungen entspricht dem Beteiligungsertrag abzüglich der darauf entfallenden Finanzierungskosten und eines Beitrags von 5% zur Deckung der Verwaltungsspesen. Der Nachweis des effektiven Verwaltungsaufwands bleibt vorbehalten. Als Finanzierungsaufwand gelten Schuldzinsen sowie weiterer Aufwand, der wirtschaftlich den Schuldzinsen gleichzustellen ist. Zum Ertrag aus Beteiligungen gehören auch Kapitalgewinne auf diesen Beteiligungen sowie die Erlöse aus dazugehörigen Bezugsrechten. Vorbehalten bleibt § 59<sup>bis</sup>. \*
+<sup>2</sup> Der Nettoertrag aus Beteiligungen entspricht dem Beteiligungsertrag abzüglich der darauf entfallenden Finanzierungskosten und eines Beitrags von 5 % zur Deckung der Verwaltungsspesen. Der Nachweis des effektiven Verwaltungsaufwands bleibt vorbehalten. Als Finanzierungsaufwand gelten Schuldzinsen sowie weiterer Aufwand, der wirtschaftlich den Schuldzinsen gleichzustellen ist. Zum Ertrag aus Beteiligungen gehören auch Kapitalgewinne auf diesen Beteiligungen sowie die Erlöse aus dazugehörigen Bezugsrechten. \*
 
 <sup>3</sup> Keine Beteiligungserträge sind: \*
 
@@ -793,21 +892,17 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>6</sup> Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Ertrags oder zu einer Kürzung der Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen im Sinne der §§ 55 und 59 in kausalem Zusammenhang stehen. \*
 
-###### § 59<sup>bis</sup> \* 8. Altrechtliche Beteiligungen
-
-<sup>1</sup> Kapitalgewinne auf Beteiligungen sowie der Erlös aus dem Verkauf von zugehörigen Bezugsrechten werden bei der Berechnung des Nettoertrags nach § 59 nicht berücksichtigt, wenn die betreffenden Beteiligungen schon vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren und die erwähnten Gewinne vor dem 1. Januar 2007 erzielt werden.
-
-<sup>2</sup> Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren, gelten die Ertragssteuerwerte zu Beginn des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten.
-
-<sup>3</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft, die weder unter das Holding- noch Domizilprivileg gemäss § 63 beziehungsweise § 64 fällt, eine Beteiligung von mindestens 20% am Grund- oder Stammkapital anderer Gesellschaften, die vor dem 1. Januar 1997 in ihrem Besitze war, auf eine ausländische Konzerngesellschaft, so wird die Differenz zwischen dem Ertragssteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reinertrag gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligungen. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligung übertragen wurde, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinne dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
+###### § 59<sup>bis</sup> \* …
 
 ###### § 60 III. Kapitalsteuer der Kapitalgesellschaften und Genossenschaften – 1. Steuerbares Kapital
 
 <sup>1</sup> Gegenstand der Kapitalsteuer der Kapitalgesellschaften und Genossenschaften ist das Eigenkapital. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Einlagen, Aufgeldern und Zuschüssen von Anteilsinhabern sowie den offenen und den als Ertrag versteuerten stillen Reserven. \*
 
-<sup>2</sup> Bei Holding- und Domizilgesellschaften gemäss § 63 und 64 kommt jener Teil der stillen Reserven hinzu, der im Fall der Ertragsbesteuerung aus versteuertem Gewinn gebildet worden wäre. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Steuerbar ist mindestens das einbezahlte Grund- oder Stammkapital. \*
+
+<sup>4</sup> Das Eigenkapital, welches auf Beteiligungsrechte nach § 59, auf Patente und vergleichbare Rechte nach § 53a sowie auf Darlehen an Konzerngesellschaften entfällt, wird im Verhältnis dieser Werte zu den gesamten Aktiven der Bilanz im Umfang von 80 % ermässigt. Berechnungsgrundlage bilden die steuerlich massgeblichen Buchwerte (Ertragssteuerwerte). \*
 
 ###### § 61 \* 2. Verdecktes Eigenkapital
 
@@ -815,48 +910,38 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 62 \* 3. Kapitalsteuersatz
 
-<sup>1</sup> Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt für den Staat 1,0‰ des steuerbaren Kapitals. Die Ertragssteuer wird an die Kapitalsteuer angerechnet.
+<sup>1</sup> Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt für den Staat 1,0 ‰ des steuerbaren Kapitals, mindestens aber CHF 300.–. \*
 
-<sup>2</sup> Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt für die Gemeinde 1,75 bis 2,75‰ des steuerbaren Kapitals. Die Gemeinden setzen den Steuersatz innerhalb dieser Grenzen jährlich fest. Sie können durch Reglement festlegen, dass sie die Ertragssteuer ebenfalls an die Kapitalsteuer anrechnen. \*
+<sup>2</sup> Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt für die Gemeinde: \*
 
-###### § 63 \* 4. Holdinggesellschaften
+- a. \* bis zum 31. Dezember 2022 0,55 ‰ des steuerbaren Kapitals, mindestens aber CHF 165.–;
+- b. \* ab dem 1. Januar 2023 höchstens 55 % der Staatssteuer; die Gemeinden setzen den Steuerfuss jährlich fest.
 
-<sup>1</sup> Kapitalgesellschaften und Genossenschaften, deren statutarischer Zweck zur Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und die in der Schweiz keine Geschäftstätigkeit ausüben, entrichten anstelle der ordentlichen Ertrags- und Kapitalsteuer eine Kapitalsteuer für den Staat und die Gemeinde von je 0,1‰.
+###### § 63 \* …
 
-<sup>2</sup> Die Beteiligungen oder die Erträge aus den Beteiligungen müssen längerfristig mindestens 2/3 der gesamten Aktiven oder Erträge ausmachen.
+###### § 64 \* … \*
 
-<sup>3</sup> Staat und Gemeinde erheben eine Mindeststeuer im Betrag von je CHF 100.
-
-<sup>4</sup> Erträge aus schweizerischem Grundeigentum solcher Gesellschaften und Genossenschaften werden zum ordentlichen Tarif besteuert. Dabei werden die einer üblichen hypothekarischen Belastung entsprechenden Abzüge gewährt.
-
-###### § 64 \* 5. Domizilgesellschaften \*
-
-<sup>1</sup> Kapitalgesellschaften, Genossenschaften und Stiftungen, die in der Schweiz eine Verwaltungstätigkeit, aber keine Geschäftstätigkeit ausüben, entrichten die Ertragssteuer wie folgt:
-
-- a. Erträge aus Beteiligungen im Sinne von § 59 sowie Kapital- und Aufwertungsgewinne auf solchen Beteiligungen sind steuerfrei;
-- b. die übrigen Einkünfte aus der Schweiz werden ordentlich besteuert;
-- c. die übrigen Einkünfte aus dem Ausland werden nach der Bedeutung der Verwaltungstätigkeit in der Schweiz ordentlich besteuert;
-- d. der geschäftsmässig begründete Aufwand, der mit bestimmten Erträgen in wirtschaftlichem Zusammenhang steht, wird vorher abgezogen. Verluste auf Beteiligungen im Sinne von Buchstabe a können nur mit Erträgen gemäss Buchstabe a verrechnet werden.
-
-<sup>2</sup> Kapitalgesellschaften und Genossenschaften, deren Geschäftstätigkeit überwiegend auslandsbezogen ist und die in der Schweiz nur eine untergeordnete Geschäftstätigkeit ausüben, entrichten die Ertragssteuer gemäss Absatz 1. Die übrigen Einkünfte aus dem Ausland gemäss Absatz 1 Buchstabe c werden nach Massgabe des Umfangs der Geschäftstätigkeit in der Schweiz besteuert.
-
-<sup>3</sup> Domizilgesellschaften gemäss den Absätzen 1 und 2 entrichten eine Kapitalsteuer für den Staat und die Gemeinde von je 0,5‰, mindestens aber je CHF 100. \*
-
-###### § 65 6. Sonderfälle \*
-
-<sup>1</sup> Juristische Personen, die nach den §§ 59, 63 oder 64 besteuert werden und quellenbesteuerte Einkünfte aus Staaten erhalten, mit denen die Schweiz Staatsverträge abgeschlossen hat, entrichten, sofern sie die Vergünstigungen der Doppelbesteuerungsabkommen beanspruchen wollen und diese von einer Besteuerung beim Empfänger abhängig gemacht werden, auf dem Reinertrag dieser Einkünfte die Ertragssteuer gemäss § 53.
+###### § 65 \* … \*
 
 ###### § 66 \* IV. Vereine, Stiftungen und übrige juristische Personen – 1. Ertrags- und Kapitalsteuer
 
-<sup>1</sup> Vereine, Stiftungen und die übrigen juristischen Personen entrichten eine Ertragssteuer von 6%.
+<sup>1</sup> Vereine, Stiftungen und die übrigen juristischen Personen entrichten eine Ertragssteuer für die Staatssteuer von: \*
 
-<sup>2</sup> Gewinne, die auf ein Jahr berechnet CHF 15'000 nicht erreichen, werden nicht besteuert.
+- a. \* bis zum 31. Dezember 2024 6 %;
+- b. \* ab dem 1. Januar 2025 4,4 %.
 
-<sup>3</sup> Das steuerbare Eigenkapital besteht aus dem Reinvermögen, wie es nach den Bestimmungen für die natürlichen Personen berechnet wird.
+<sup>2</sup> Die Ertragssteuer beträgt für die Gemeindesteuer: \*
 
-<sup>4</sup> Der Steuersatz für das Eigenkapital richtet sich für Staat und Gemeinde nach den Bestimmungen für Kapitalgesellschaften gemäss § 62 Absätze 1 und 2.
+- a. \* bis zum 31. Dezember 2022 2–5 % des Reinertrages; die Gemeinden setzen den Steuersatz innerhalb dieser Grenzen jährlich fest;
+- b. \* ab dem 1. Januar 2023 höchstens 55 % der Staatssteuer; die Gemeinden setzen den Steuerfuss jährlich fest.
 
-<sup>5</sup> Eigenkapital unter CHF 75'000 wird nicht besteuert.
+<sup>3</sup> Gewinne, die auf 1 Jahr berechnet CHF 20'000.– nicht erreichen, werden nicht besteuert. \*
+
+<sup>4</sup> Das steuerbare Eigenkapital besteht aus dem Reinvermögen, wie es nach den Bestimmungen für die natürlichen Personen berechnet wird. \*
+
+<sup>5</sup> Der Steuersatz für das Eigenkapital richtet sich für Staat und Gemeinde nach den Bestimmungen für Kapitalgesellschaften gemäss § 62, wobei keine Minimalsteuer erhoben wird. \*
+
+<sup>6</sup> Eigenkapital unter CHF 150'000.– wird nicht besteuert. \*
 
 ###### § 67 2. Besondere Bestimmungen
 
@@ -1104,7 +1189,8 @@ insgesamt aber nicht mehr als 4,5%.
 
 - a. Kosten für Bauten, Umbauten, Bodenmeliorationen und andere dauernde Verbesserungen, die eine Werterhöhung des Grundstückes bewirkt haben;
 - b. Grundeigentümerbeiträge für den Anschluss des Grundstückes an Strassen und öffentliche Werke;
-- c. Kosten, die mit dem Erwerb und der Veräusserung des Grundstückes verbunden sind, mit Einschluss der üblichen Mäklerprovision.
+- c. \* Kosten, die mit dem Erwerb und der Veräusserung des Grundstücks verbunden sind, mit Einschluss der üblichen Maklerprovision;
+- d. \* die Mehrwertabgabe gemäss § 3 Abs. 6 des Gesetzes vom 27. September 2018[^20] über die Abgeltung von Planungsmehrwerten.
 
 <sup>2</sup> Aufwendungen, die bei der Einkommenssteuer bzw. Ertragssteuer als Abzüge berücksichtigt worden sind, können nicht mehr geltend gemacht werden.
 
@@ -1414,7 +1500,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 112 VI. Ausstandspflicht
 
-<sup>1</sup> Für den Ausstand von Beamten und Behördenmitgliedern gelten die Entsprechenden Vorschriften des Verwaltungsverfahrengesetz vom 13. Juni 1988[^11]. \*
+<sup>1</sup> Für den Ausstand von Beamten und Behördenmitgliedern gelten die Entsprechenden Vorschriften des Verwaltungsverfahrengesetz vom 13. Juni 1988[^21]. \*
 
 <sup>2</sup> ... \*
 
@@ -1575,7 +1661,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 130 \* V. Gesetz über die Verfassungs- und Verwaltungsprozessordnung
 
-<sup>1</sup> Im Übrigen gelten für das Rekursverfahren die Vorschriften des Gesetzes vom 16. Dezember 1993[^12] über die Verfassungs- und Verwaltungsprozessordnung.
+<sup>1</sup> Im Übrigen gelten für das Rekursverfahren die Vorschriften des Gesetzes vom 16. Dezember 1993[^22] über die Verfassungs- und Verwaltungsprozessordnung.
 
 ### 2.2.3 Verwaltungsgerichtliche Beschwerde
 
@@ -1766,7 +1852,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 
-<sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes vom 11. April 1889[^13] über Schuldbetreibung und Konkurs ist nicht zulässig.
+<sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes vom 11. April 1889[^23] über Schuldbetreibung und Konkurs ist nicht zulässig.
 
 ###### § 145 \* XV. Löschung im Handelsregister
 
@@ -1833,7 +1919,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 149 II. Allgemeine Bestimmungen
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^14] (Art. 1-110) sind unter Vorbehalt nachstehender Vorschriften anwendbar. \*
+<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^24] (Art. 1-110) sind unter Vorbehalt nachstehender Vorschriften anwendbar. \*
 
 <sup>2</sup> In besonders leichten Fällen kann der Richter die Strafe nach freiem Ermessen mildern oder von einer Bestrafung Umgang nehmen.
 
@@ -1847,7 +1933,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 150 III. Verfahren
 
-<sup>1</sup> Die Steuervergehen nach § 148 werden nach der Schweizerischen Strafprozessordnung (StPO[^15]) verfolgt und beurteilt. \*
+<sup>1</sup> Die Steuervergehen nach § 148 werden nach der Schweizerischen Strafprozessordnung (StPO[^25]) verfolgt und beurteilt. \*
 
 <sup>2</sup> Für die Verfolgung dieser Delikte sind die basellandschaftlichen Strafverfolgungsbehörden auch dann ausschliesslich zuständig, wenn der Täter wegen einer anderen strafbaren Handlung gleichzeitig ausserhalb des Kantons verfolgt wird.
 
@@ -1904,7 +1990,7 @@ insgesamt aber nicht mehr als 4,5%.
 <sup>4</sup> Die straflose Selbstanzeige kann auch eingereicht werden: \*
 
 - a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
-- b. nach einer Umwandlung nach den Art. 53-68 des Fusionsgesetzes vom 3. Oktober 2003[^16] (FusG) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
+- b. nach einer Umwandlung nach den Art. 53-68 des Fusionsgesetzes vom 3. Oktober 2003[^26] (FusG) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
 - c. nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung (Art. 29 Bst. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>5</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt. \*
@@ -1954,7 +2040,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>1</sup> Der Angeschuldigte ist verpflichtet, Vorladungen Folge zu leisten, sämtliche von ihm verlangten Auskünfte zu geben, auf Verlangen die in seinem Besitz befindlichen Urkunden, Aufzeichnungen und sonstigen Belege vorzuweisen, Bescheinigungen zu beschaffen und Verzeichnisse anzufertigen.
 
-<sup>2</sup> Dritte sind unter Vorbehalt abweichender Vorschriften des Bundesrechts zu jeder Auskunft verpflichtet und haben auf Verlangen die in ihrem Besitz befindlichen Urkunden und sonstigen Beweismittel vorzulegen. Die Auskunft kann von denjenigen Personen verweigert werden, denen nach Schweizerischer Strafprozessordnung[^17] ein Zeugnisverweigerungsrecht zusteht sowie von Personen, die zum Steuerpflichtigen in einem Arbeitsverhältnis stehen. \*
+<sup>2</sup> Dritte sind unter Vorbehalt abweichender Vorschriften des Bundesrechts zu jeder Auskunft verpflichtet und haben auf Verlangen die in ihrem Besitz befindlichen Urkunden und sonstigen Beweismittel vorzulegen. Die Auskunft kann von denjenigen Personen verweigert werden, denen nach Schweizerischer Strafprozessordnung[^27] ein Zeugnisverweigerungsrecht zusteht sowie von Personen, die zum Steuerpflichtigen in einem Arbeitsverhältnis stehen. \*
 
 <sup>3</sup> Leistet der Angeschuldigte einer Aufforderung keine Folge, so wird aufgrund der vorhandenen Akten entschieden.
 
@@ -2076,28 +2162,28 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>2</sup> Insbesondere sind als im Widerspruch stehend aufgehoben:
 
-- 1. das Gesetz vom 7. Juli 1952[^18] über die kantonalen Steuern;
-- 2. die Vollziehungsverordnung vom 22. Januar 1953[^19] zum Gesetz über die kantonalen Steuern;
-- 3. die Verordnung vom 30. November 1964[^20] für die Katasterschätzung;
+- 1. das Gesetz vom 7. Juli 1952[^28] über die kantonalen Steuern;
+- 2. die Vollziehungsverordnung vom 22. Januar 1953[^29] zum Gesetz über die kantonalen Steuern;
+- 3. die Verordnung vom 30. November 1964[^30] für die Katasterschätzung;
 - 4. die Steuerreglemente der Gemeinden über die Einkommens- und Vermögenssteuern der natürlichen sowie die Ertrags- und Kapitalsteuern der juristischen Personen;
-- 5. der Landratsbeschluss vom 27. September 1956[^21] über die Berechnung der finanziellen Leistungsfähigkeit der Gemeinden;
-- 6. § 3 des Gesetzes vom 12. Mai 1952[^22] Über die Beteiligung des Kantons und der Gemeinden an der finanziellen Erleichterung privatwirtschaftlicher Reservebildung für die Arbeitsbeschaffung.
+- 5. der Landratsbeschluss vom 27. September 1956[^31] über die Berechnung der finanziellen Leistungsfähigkeit der Gemeinden;
+- 6. § 3 des Gesetzes vom 12. Mai 1952[^32] Über die Beteiligung des Kantons und der Gemeinden an der finanziellen Erleichterung privatwirtschaftlicher Reservebildung für die Arbeitsbeschaffung.
 
 <sup>3</sup> Ferner werden aufgehoben:
 
-- 1. das Gesetz vom 22. Februar 1932[^23] betreffend ausserordentliche Staatsbeiträge an die Gemeinden;
-- 2. § 4 Absatz 2 des Gesetzes vom 14. Mai 1923[^24] betreffend das Kinematographenwesen;
+- 1. das Gesetz vom 22. Februar 1932[^33] betreffend ausserordentliche Staatsbeiträge an die Gemeinden;
+- 2. § 4 Absatz 2 des Gesetzes vom 14. Mai 1923[^34] betreffend das Kinematographenwesen;
 
 <sup>4</sup> Nachstehende Erlasse werden wie folgt geändert:
 
-- 1. das Besoldungsgesetz vom 14. November 1944[^25] ...[^26]
-- 2. das Gesetz vom 29. November 1951[^27] betreffend Abänderung von § 8 des Gesetzes über das Strassenwesen vom 30. November 1916 ...[^28]
-- 3. das Gesetz vom 24. Januar 1946[^29] über die Ergänzung des Gesetzes betreffend Felderregulierungen und Anregung von Feldwegen vom 2. September 1895/30. November 1931 ...[^30]
-- 4. das Schulgesetz vom 13. Juni 1946[^31] für den Kanton Basel-Landschaft ...[^32]
-- 5. das Gesetz vom 5. Oktober 1953[^33] über die finanzielle Beteiligung des Staates an der Errichtung, am Umbau und der Erweiterung der Schiessanlagen in den Gemeinden ...[^34]
-- 6. das Gesetz vom 18. April 1963[^35] betreffend die finanzielle Beteiligung des Staates an der Errichtung von Turn- und Sportanlagen ...[^36]
-- 7. das Gesetz vom 27. September 1948[^37] betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ...[^38]
-- 8. das Gesetz vom 21. Mai 1953[^39] über die Beitragsleistung an einfache Wohnbauten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen ...[^40]
+- 1. das Besoldungsgesetz vom 14. November 1944[^35] ...[^36]
+- 2. das Gesetz vom 29. November 1951[^37] betreffend Abänderung von § 8 des Gesetzes über das Strassenwesen vom 30. November 1916 ...[^38]
+- 3. das Gesetz vom 24. Januar 1946[^39] über die Ergänzung des Gesetzes betreffend Felderregulierungen und Anregung von Feldwegen vom 2. September 1895/30. November 1931 ...[^40]
+- 4. das Schulgesetz vom 13. Juni 1946[^41] für den Kanton Basel-Landschaft ...[^42]
+- 5. das Gesetz vom 5. Oktober 1953[^43] über die finanzielle Beteiligung des Staates an der Errichtung, am Umbau und der Erweiterung der Schiessanlagen in den Gemeinden ...[^44]
+- 6. das Gesetz vom 18. April 1963[^45] betreffend die finanzielle Beteiligung des Staates an der Errichtung von Turn- und Sportanlagen ...[^46]
+- 7. das Gesetz vom 27. September 1948[^47] betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ...[^48]
+- 8. das Gesetz vom 21. Mai 1953[^49] über die Beitragsleistung an einfache Wohnbauten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen ...[^50]
 
 ###### § 194 VI. Verhältnis zu anderen Erlassen
 
@@ -2105,7 +2191,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 195 VII. Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach seiner Annahme durch das Volk[^41] am 1. Januar 1975 in Kraft. Es wird erstmals auf die Steuern des Jahres 1975 angewendet.
+<sup>1</sup> Dieses Gesetz tritt nach seiner Annahme durch das Volk[^51] am 1. Januar 1975 in Kraft. Es wird erstmals auf die Steuern des Jahres 1975 angewendet.
 
 <sup>2</sup> Nachsteuern und Bussen werden nach dem bisherigen Recht erhoben, sofern das Nachsteuerverfahren im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits eröffnet ist. Widerhandlungen, die während der Gültigkeit der durch dieses Gesetz aufgehobenen Bestimmungen begangen worden sind, dürfen nicht schärfer bestraft werden, als nach dem bisherigen Recht möglich wäre.
 
@@ -2166,14 +2252,14 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 201 \* XIII. Aufhebung anderer Gesetzesbestimmungen
 
-<sup>1</sup> Mit dem Inkrafttreten des neuen Rechts wird ersatzlos aufgehoben: § 12 des Dekrets vom 13. März 1967[^42] zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965.
+<sup>1</sup> Mit dem Inkrafttreten des neuen Rechts wird ersatzlos aufgehoben: § 12 des Dekrets vom 13. März 1967[^52] zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965.
 
 ###### § 202 \* Änderung bisherigen Rechts
 
 <sup>1</sup>
 
-- 1. Das Gesetz vom 12. Januar 1981[^43] über den Feuerschutz wird wie folgt geändert: ...[^44]
-- 2. Das Kirchengesetz vom 3. April 1950[^45] wird wie folgt geändert: ...[^46]
+- 1. Das Gesetz vom 12. Januar 1981[^53] über den Feuerschutz wird wie folgt geändert: ...[^54]
+- 2. Das Kirchengesetz vom 3. April 1950[^55] wird wie folgt geändert: ...[^56]
 
 ###### § 203 \* XIV. Nachbesteuerung von Bausparkapital
 
@@ -2209,11 +2295,37 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>5</sup> Der Reinertrag von juristischen Personen, welche nach §§ 63–65 besteuert wurden, wird auf Antrag mit maximal 4,4 % (Staatssteuer) bzw. 2,42 % (Gemeindesteuer) besteuert. Ausgenommen davon sind Nettobeteiligungserträge nach § 59 sowie Erträge aus schweizerischem Grundeigentum.
 
+###### § 207 \* XVIII. Vorgezogener Statuswechsel
+
+<sup>1</sup> Abschreibungen auf stillen Reserven einschliesslich selbst geschaffenem Mehrwert, die bei Ende der Besteuerung gemäss §§ 63–65 bisherigen Rechts aufgedeckt wurden, werden in die Berechnung der Entlastungsbegrenzung gemäss § 54b einbezogen.
+
+###### § 208 \* XIX. Anteil der Einwohnergemeinden an der direkten Bundessteuer
+
+<sup>1</sup> Vom Kantonsanteil an der direkten Bundessteuer gemäss Art. 196 Abs. 1 des Bundesgesetzes vom 14. Dezember 1990[^57] über die direkte Bundessteuer (Bundessteueranteil) erhalten die Einwohnergemeinden 6,8 %.
+
+<sup>2</sup> Der Anteil der einzelnen Einwohnergemeinden richtet sich nach dem Verhältnis ihrer Einwohnerzahl zur gesamten Einwohnerzahl aller Gemeinden sowie nach dem Verhältnis ihrer Steuerkraft juristischer Personen zur gesamten Steuerkraft juristischer Personen aller Gemeinden.
+
+<sup>3</sup> Einwohnerzahl und Steuerkraft werden wie folgt gewichtet:
+
+| Jahr | Steuerkraft | Einwohnerzahl |
+|---|---|---|
+| 2020 | 80 % | 20% |
+| 2021 | 60 % | 40 % |
+| 2022 | 40 % | 60 % |
+| 2023 | 20 % | 80 % |
+| ab 2024 | 0 % | 100 % |
+
+<sup>4</sup> Massgebend für die Einwohnerzahl ist die mittlere Wohnbevölkerung gemäss der kantonalen Bevölkerungsstatistik des der Auszahlung vorangehenden Jahres.
+
+<sup>5</sup> Massgebend für die Steuerkraft ist die durchschnittliche Steuerkraft juristischer Personen der Jahre 2009–2018. Die Definition der Steuerkraft richtet sich nach dem Finanzausgleichsgesetz.
+
+<sup>6</sup> Die Auszahlung an die Einwohnergemeinden erfolgt jeweils quartalsweise durch die kantonale Steuerverwaltung. Die 1. Auszahlung findet im 2. Quartal 2020, gestützt auf die Abrechnung für den Bundessteueranteil (Generalausweis) des 1. Quartals 2020, statt.
+
 GS 25.427
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6378)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6422)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -2739,10 +2851,67 @@ GS 25.427
 | 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 10 | eingefügt | GS 2018.087 |
 | 28.06.2018 | 01.01.2019 | § 29 Abs. 1, Bst. a. | geändert | GS 2018.087 |
 | 28.06.2018 | 01.01.2018 | § 29 Abs. 2 | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2020 | § 29 Abs. 2<sup>bis</sup> | geändert | GS 2018.087 |
 | 28.06.2018 | 01.01.2018 | § 75 Abs. 4 | aufgehoben | GS 2018.087 |
 | 28.06.2018 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2018.087 |
+| 27.09.2018 | 01.05.2019 | § 78 Abs. 1, Bst. c. | geändert | GS 2019.019 |
+| 27.09.2018 | 01.05.2019 | § 78 Abs. 1, Bst. d. | eingefügt | GS 2019.019 |
+| 27.09.2018 | 01.05.2019 | Anhang 1 | Inhalt geändert | GS 2019.019 |
+| 06.06.2019 | 01.01.2020 | § 19 Abs. 4 | aufgehoben | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 24 Abs. 1, Bst. b<sup>bis</sup>. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 24 Abs. 1, Bst. e. | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 25<sup>bis</sup> Abs. 1 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 25<sup>bis</sup> Abs. 1, Bst. b. | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 27<sup>quater</sup> | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 27<sup>quinquies</sup> | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 29 Abs. 1, Bst. b<sup>bis</sup>. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 29 Abs. 1, Bst. c. | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 34 Abs. 5 | aufgehoben | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 34 Abs. 6 | aufgehoben | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 42 Abs. 3 | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 53 Abs. 1, Bst. c. | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 53a | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 53b | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 53c | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 54a | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 54b | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 56 Abs. 3 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 56 Abs. 3, Bst. b. | aufgehoben | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 58 Abs. 1 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 58 Abs. 1, Bst. a. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 58 Abs. 1, Bst. b. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 58 Abs. 1, Bst. c. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 58 Abs. 2 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 58 Abs. 2, Bst. a. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 58 Abs. 2, Bst. b. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 58 Abs. 3 | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 59 Abs. 2 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 59<sup>bis</sup> | aufgehoben | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 60 Abs. 2 | aufgehoben | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 60 Abs. 4 | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 62 Abs. 1 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 62 Abs. 2 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 62 Abs. 2, Bst. a. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 62 Abs. 2, Bst. b. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 63 | aufgehoben | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 64 | aufgehoben | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 65 | aufgehoben | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 66 Abs. 1 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 66 Abs. 1, Bst. a. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 66 Abs. 1, Bst. b. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 66 Abs. 2 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 66 Abs. 2, Bst. a. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 66 Abs. 2, Bst. b. | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 66 Abs. 3 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 66 Abs. 4 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 66 Abs. 5 | geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 66 Abs. 6 | eingefügt | GS 2019.075 |
 | 06.06.2019 | 01.01.2019 | § 206 | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 207 | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | § 208 | eingefügt | GS 2019.075 |
 | 06.06.2019 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.075 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -2795,6 +2964,7 @@ GS 25.427
 | § 19 Abs. 1 | 19.04.2007 | 01.07.2008 | aufgehoben | GS 36.553 |
 | § 19 Abs. 2 | 21.06.2001 | 01.01.2002 | geändert | GS 34.143 |
 | § 19 Abs. 3 | 25.06.2009 | 01.01.2010 | geändert | GS 36.1193 |
+| § 19 Abs. 4 | 06.06.2019 | 01.01.2020 | aufgehoben | GS 2019.075 |
 | § 19<sup>bis</sup> | 19.04.2007 | 01.07.2008 | eingefügt | GS 36.552 |
 | § 19<sup>bis</sup> Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
 | § 19<sup>bis</sup> Abs. 2 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
@@ -2808,9 +2978,11 @@ GS 25.427
 | § 24 Abs. 1, Bst. a. | 25.04.2013 | 01.01.2013 | geändert | GS 38.209 |
 | § 24 Abs. 1, Bst. a. | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
 | § 24 Abs. 1, Bst. b. | 25.06.2009 | 01.01.2011 | geändert | GS 36.1193 |
+| § 24 Abs. 1, Bst. b<sup>bis</sup>. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 24 Abs. 1, Bst. c. | 25.06.1986 | 01.01.1987 | geändert | GS 29.316 |
 | § 24 Abs. 1, Bst. e. | 25.06.2009 | 01.01.2011 | geändert | GS 36.1193 |
 | § 24 Abs. 1, Bst. e. | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
+| § 24 Abs. 1, Bst. e. | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
 | § 24 Abs. 1, Bst. e.<sup>bis</sup> | 28.05.1990 | 01.01.1991 | eingefügt | GS 30.427 |
 | § 24 Abs. 1, Bst. e.<sup>bis</sup> | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
 | § 24 Abs. 1, Bst. e.<sup>ter</sup> | 25.06.2009 | 01.01.2010 | geändert | GS 36.1193 |
@@ -2825,6 +2997,8 @@ GS 25.427
 | § 24d | 25.04.2013 | 01.01.2013 | eingefügt | GS 38.209 |
 | § 25 | 25.06.2009 | 01.01.2011 | totalrevidiert | GS 36.1193 |
 | § 25<sup>bis</sup> | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.416 |
+| § 25<sup>bis</sup> Abs. 1 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
+| § 25<sup>bis</sup> Abs. 1, Bst. b. | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
 | § 26 | 12.05.2005 | 01.01.2006 | totalrevidiert | GS 35.618 |
 | § 26 | 21.06.2007 | 01.01.2008 | Titel geändert | GS 36.416 |
 | § 27 | 18.05.2000 | 01.01.2001 | totalrevidiert | GS 33.1335 |
@@ -2916,6 +3090,8 @@ GS 25.427
 | § 27<sup>ter</sup> Abs. 7 | 28.06.2018 | 01.01.2018 | geändert | GS 2018.087 |
 | § 27<sup>ter</sup> Abs. 8 | 28.06.2018 | 01.01.2018 | geändert | GS 2018.087 |
 | § 27<sup>ter</sup> Abs. 10 | 28.06.2018 | 01.01.2018 | eingefügt | GS 2018.087 |
+| § 27<sup>quater</sup> | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 27<sup>quinquies</sup> | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 28 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 28 Abs. 1, Bst. b. | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
 | § 28 Abs. 1, Bst. d. | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
@@ -2937,7 +3113,9 @@ GS 25.427
 | § 29 Abs. 1, Bst. a. | 28.06.2018 | 01.01.2019 | geändert | GS 2018.087 |
 | § 29 Abs. 1, Bst. b. | 13.12.2000 | 01.01.2001 | geändert | GS 34.44 |
 | § 29 Abs. 1, Bst. b. | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
+| § 29 Abs. 1, Bst. b<sup>bis</sup>. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 29 Abs. 1, Bst. c. | 25.04.2013 | 01.01.2013 | geändert | GS 38.209 |
+| § 29 Abs. 1, Bst. c. | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
 | § 29 Abs. 1, Bst. d. | 25.06.1986 | 01.01.1987 | geändert | GS 29.316 |
 | § 29 Abs. 1, Bst. d<sup>bis</sup>. | 25.06.1986 | 01.01.1987 | eingefügt | GS 29.316 |
 | § 29 Abs. 1, Bst. d<sup>ter</sup>. | 25.06.1986 | 01.01.1987 | eingefügt | GS 29.316 |
@@ -2958,6 +3136,7 @@ GS 25.427
 | § 29 Abs. 2 | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
 | § 29 Abs. 2 | 28.06.2018 | 01.01.2018 | geändert | GS 2018.087 |
 | § 29 Abs. 2<sup>bis</sup> | 18.05.2000 | 01.01.2000 | geändert | GS 33.1335 |
+| § 29 Abs. 2<sup>bis</sup> | 28.06.2018 | 01.01.2020 | geändert | GS 2018.087 |
 | § 29 Abs. 2<sup>ter</sup> | 18.05.2000 | 01.01.2001 | aufgehoben | GS 33.1335 |
 | § 29 Abs. 3 | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
 | § 29 Abs. 3 | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
@@ -2970,7 +3149,9 @@ GS 25.427
 | § 34 | 21.09.2006 | 01.01.2007 | totalrevidiert | GS 35.1050 |
 | § 34 Abs. 4 | 21.06.2007 | 01.01.2008 | geändert | GS 36.416 |
 | § 34 Abs. 5 | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.416 |
+| § 34 Abs. 5 | 06.06.2019 | 01.01.2020 | aufgehoben | GS 2019.075 |
 | § 34 Abs. 6 | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.416 |
+| § 34 Abs. 6 | 06.06.2019 | 01.01.2020 | aufgehoben | GS 2019.075 |
 | § 36 | 25.04.2013 | 01.01.2014 | totalrevidiert | GS 38.209 |
 | § 36<sup>bis</sup> | 25.06.2009 | 01.01.2011 | totalrevidiert | GS 36.1193 |
 | § 36<sup>ter</sup> | 24.01.2008 | 01.01.2008 | eingefügt | GS 36.565 |
@@ -2979,6 +3160,7 @@ GS 25.427
 | § 39 | 25.06.1986 | 01.01.1987 | aufgehoben | GS 29.316 |
 | § 40 | 25.06.1986 | 01.01.1987 | aufgehoben | GS 29.316 |
 | § 42 | 25.06.2009 | 01.01.2010 | totalrevidiert | GS 36.1193 |
+| § 42 Abs. 3 | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 43 Abs. 4 | 18.05.2000 | 01.01.2001 | aufgehoben | GS 33.1335 |
 | § 46 Abs. 6 | 25.06.2009 | 01.01.2010 | geändert | GS 36.1193 |
 | § 46 Abs. 7 | 25.04.2013 | 01.01.2013 | eingefügt | GS 38.209 |
@@ -2990,37 +3172,74 @@ GS 25.427
 | § 50 Abs. 1, Bst. a. | 21.09.2006 | 01.01.2007 | geändert | GS 35.1050 |
 | § 52 Abs. 2<sup>bis</sup> | 25.06.2009 | 01.01.2010 | geändert | GS 36.1193 |
 | § 52 Abs. 3 | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
+| § 53 Abs. 1, Bst. c. | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
 | § 53 Abs. 1, Bst. d. | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.416 |
 | § 53 Abs. 4 | 18.05.2000 | 01.01.2001 | eingefügt | GS 33.1335 |
+| § 53a | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 53b | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 53c | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 54 Abs. 1, Bst. c. | 21.06.2007 | 01.01.2008 | geändert | GS 36.416 |
 | § 54 Abs. 1, Bst. d. | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
 | § 54 Abs. 1, Bst. e. | 26.03.2015 | 01.01.2016 | eingefügt | GS 2015.036 |
 | § 54 Abs. 2 | 13.12.2000 | 01.01.2001 | eingefügt | GS 34.44 |
+| § 54a | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 54b | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 55 | 12.05.2005 | 01.01.2006 | totalrevidiert | GS 35.618 |
 | § 55 Abs. 2 | 25.06.2009 | 01.01.2011 | geändert | GS 36.1193 |
 | § 55 Abs. 3 | 25.06.2009 | 01.01.2011 | geändert | GS 36.1193 |
 | § 56 | 12.05.2005 | 01.01.2006 | totalrevidiert | GS 35.618 |
+| § 56 Abs. 3 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
+| § 56 Abs. 3, Bst. b. | 06.06.2019 | 01.01.2020 | aufgehoben | GS 2019.075 |
 | § 57 | 18.05.2000 | 01.01.2001 | totalrevidiert | GS 33.1335 |
 | § 58 | 21.06.2007 | 01.01.2008 | totalrevidiert | GS 36.416 |
+| § 58 Abs. 1 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
+| § 58 Abs. 1, Bst. a. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 58 Abs. 1, Bst. b. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 58 Abs. 1, Bst. c. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 58 Abs. 2 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
+| § 58 Abs. 2, Bst. a. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 58 Abs. 2, Bst. b. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 58 Abs. 3 | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 59 Abs. 1 | 25.06.2009 | 01.01.2011 | geändert | GS 36.1193 |
 | § 59 Abs. 2 | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
+| § 59 Abs. 2 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
 | § 59 Abs. 3 | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
 | § 59 Abs. 5 | 18.05.2000 | 01.01.2001 | eingefügt | GS 33.1335 |
 | § 59 Abs. 5, Bst. b. | 25.06.2009 | 01.01.2011 | geändert | GS 36.1193 |
 | § 59 Abs. 6 | 18.05.2000 | 01.01.2001 | eingefügt | GS 33.1335 |
 | § 59<sup>bis</sup> | 18.05.2000 | 01.01.2001 | eingefügt | GS 33.1335 |
+| § 59<sup>bis</sup> | 06.06.2019 | 01.01.2020 | aufgehoben | GS 2019.075 |
 | § 60 Abs. 1 | 25.06.2009 | 01.01.2011 | geändert | GS 36.1193 |
 | § 60 Abs. 2 | 21.06.2007 | 01.01.2008 | geändert | GS 36.416 |
+| § 60 Abs. 2 | 06.06.2019 | 01.01.2020 | aufgehoben | GS 2019.075 |
 | § 60 Abs. 3 | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.416 |
+| § 60 Abs. 4 | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 61 | 18.05.2000 | 01.01.2001 | totalrevidiert | GS 33.1335 |
 | § 62 | 25.06.2009 | 01.01.2010 | totalrevidiert | GS 36.1193 |
+| § 62 Abs. 1 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
 | § 62 Abs. 2 | 22.09.2011 | 01.01.2011 | geändert | GS 37.759 |
+| § 62 Abs. 2 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
+| § 62 Abs. 2, Bst. a. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 62 Abs. 2, Bst. b. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 63 | 21.06.2007 | 01.01.2008 | totalrevidiert | GS 36.416 |
+| § 63 | 06.06.2019 | 01.01.2020 | aufgehoben | GS 2019.075 |
 | § 64 | 18.05.2000 | 01.01.2001 | totalrevidiert | GS 33.1335 |
 | § 64 | 21.06.2007 | 01.01.2008 | Titel geändert | GS 36.416 |
+| § 64 | 06.06.2019 | 01.01.2020 | aufgehoben | GS 2019.075 |
 | § 64 Abs. 3 | 21.06.2007 | 01.01.2008 | geändert | GS 36.416 |
 | § 65 | 21.06.2007 | 01.01.2008 | Titel geändert | GS 36.416 |
+| § 65 | 06.06.2019 | 01.01.2020 | aufgehoben | GS 2019.075 |
 | § 66 | 21.06.2007 | 01.01.2008 | totalrevidiert | GS 36.416 |
+| § 66 Abs. 1 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
+| § 66 Abs. 1, Bst. a. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 66 Abs. 1, Bst. b. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 66 Abs. 2 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
+| § 66 Abs. 2, Bst. a. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 66 Abs. 2, Bst. b. | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 66 Abs. 3 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
+| § 66 Abs. 4 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
+| § 66 Abs. 5 | 06.06.2019 | 01.01.2020 | geändert | GS 2019.075 |
+| § 66 Abs. 6 | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | § 67 Abs. 1 | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
 | § 67 Abs. 2 | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
 | § 67 Abs. 4 | 25.06.2009 | 01.01.2010 | geändert | GS 36.1193 |
@@ -3070,6 +3289,8 @@ GS 25.427
 | § 75 Abs. 4 | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
 | § 75 Abs. 4 | 28.06.2018 | 01.01.2018 | aufgehoben | GS 2018.087 |
 | § 75 Abs. 5 | 28.05.1990 | 01.01.1991 | geändert | GS 30.427 |
+| § 78 Abs. 1, Bst. c. | 27.09.2018 | 01.05.2019 | geändert | GS 2019.019 |
+| § 78 Abs. 1, Bst. d. | 27.09.2018 | 01.05.2019 | eingefügt | GS 2019.019 |
 | § 78<sup>bis</sup> | 28.05.1990 | 01.01.1991 | totalrevidiert | GS 30.427 |
 | § 79 Abs. 3 | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.416 |
 | § 79 Abs. 4 | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.416 |
@@ -3263,6 +3484,8 @@ GS 25.427
 | § 204 | 26.03.2015 | 01.01.2016 | eingefügt | GS 2015.036 |
 | § 205 | 29.09.2016 | 01.01.2017 | eingefügt | GS 2016.066 |
 | § 206 | 06.06.2019 | 01.01.2019 | eingefügt | GS 2019.075 |
+| § 207 | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
+| § 208 | 06.06.2019 | 01.01.2020 | eingefügt | GS 2019.075 |
 | Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
 | Anhang 1 | 13.02.2014 | 01.01.2015 | Inhalt geändert | GS 2014.067 |
 | Anhang 1 | 26.03.2015 | 01.01.2016 | Inhalt geändert | GS 2015.036 |
@@ -3271,7 +3494,10 @@ GS 25.427
 | Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.063 |
 | Anhang 1 | 17.05.2018 | 01.01.2019 | Inhalt geändert | GS 2018.069 |
 | Anhang 1 | 28.06.2018 | 01.01.2018 | Inhalt geändert | GS 2018.087 |
+| Anhang 1 | 28.06.2018 | 01.01.2020 | Inhalt geändert | GS 2018.087 |
+| Anhang 1 | 27.09.2018 | 01.05.2019 | Inhalt geändert | GS 2019.019 |
 | Anhang 1 | 06.06.2019 | 01.01.2019 | Inhalt geändert | GS 2019.075 |
+| Anhang 1 | 06.06.2019 | 01.01.2020 | Inhalt geändert | GS 2019.075 |
 
 [^1]: In der Volksabstimmung vom 9. Juni 1974 angenommen.
 [^2]: SR 951.31
@@ -3283,39 +3509,50 @@ GS 25.427
 [^8]: SR 151.3
 [^9]: SR 822.41
 [^10]: SR 951.31
-[^11]: GS 29.677, SGS 175
-[^12]: GS 31.847, SGS 271
-[^13]: SR 281.1
-[^14]: SR 311.0
-[^15]: SR 312.0
-[^16]: SR 221.301
-[^17]: SR 312.0
-[^18]: GS 20.445
-[^19]: GS 20.552
-[^20]: GS 22.729
-[^21]: GS 21.131
-[^22]: GS 20.428
-[^23]: GS 17.541
-[^24]: GS 17.17
-[^25]: GS 19.141
-[^26]: GS 25.485
-[^27]: GS 20.378
-[^28]: GS 25.485
-[^29]: GS 19.363
-[^30]: GS 25.486
-[^31]: GS 19.427
-[^32]: GS 25.486
-[^33]: GS 20.700
-[^34]: GS 25.486
-[^35]: GS 22.460
-[^36]: GS 25.486
-[^37]: GS 19.722
-[^38]: GS 25.486
-[^39]: GS 20.609
-[^40]: GS 25.487
-[^41]: In der Volksabstimmung vom 9. Juni 1974 angenommen.
-[^42]: GS 23.391, SGS 336.3
-[^43]: GS 27.704, SGS 761
-[^44]: GS 34.46
-[^45]: GS 20.131, SGS 191
-[^46]: GS 34.46
+[^11]: SR 0.232.142.2
+[^12]: SR 232.14
+[^13]: SR 232.14
+[^14]: SR 231.2
+[^15]: SR 232.16
+[^16]: SR 812.21
+[^17]: SR 910.1
+[^18]: SR 642.14
+[^19]: SR 420.1
+[^20]: GS 2019.019, SGS 404
+[^21]: GS 29.677, SGS 175
+[^22]: GS 31.847, SGS 271
+[^23]: SR 281.1
+[^24]: SR 311.0
+[^25]: SR 312.0
+[^26]: SR 221.301
+[^27]: SR 312.0
+[^28]: GS 20.445
+[^29]: GS 20.552
+[^30]: GS 22.729
+[^31]: GS 21.131
+[^32]: GS 20.428
+[^33]: GS 17.541
+[^34]: GS 17.17
+[^35]: GS 19.141
+[^36]: GS 25.485
+[^37]: GS 20.378
+[^38]: GS 25.485
+[^39]: GS 19.363
+[^40]: GS 25.486
+[^41]: GS 19.427
+[^42]: GS 25.486
+[^43]: GS 20.700
+[^44]: GS 25.486
+[^45]: GS 22.460
+[^46]: GS 25.486
+[^47]: GS 19.722
+[^48]: GS 25.486
+[^49]: GS 20.609
+[^50]: GS 25.487
+[^51]: In der Volksabstimmung vom 9. Juni 1974 angenommen.
+[^52]: GS 23.391, SGS 336.3
+[^53]: GS 27.704, SGS 761
+[^54]: GS 34.46
+[^55]: GS 20.131, SGS 191
+[^56]: GS 34.46
+[^57]: SR 642.11
