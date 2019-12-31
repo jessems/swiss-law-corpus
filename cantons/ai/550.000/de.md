@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "550.000"
 title: "Polizeigesetz"
 lang: "de"
-version: "2017-09-05"
-source: "https://ai.clex.ch/api/de/texts_of_law/550.000/versions/1043/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/550.000/versions/1731/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/669"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz
 
 (PolG)
 
-vom 29.04.2001 (Stand 05.09.2017)
+vom 29.04.2001 (Stand 01.01.2020)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -59,7 +59,7 @@ beschliesst:
 
 ###### Art. 6 \* Auskunft und Einsicht
 
-<sup>1</sup> Auskunft über und Einsicht in Datensammlungen der Kantonspolizei richten sich nach dem Datenschutzgesetz vom 30. April 2000 (DSchG).
+<sup>1</sup> Auskunft über und Einsicht in Datensammlungen der Kantonspolizei richten sich nach dem Datenschutz-, Informations- und Archivgesetz (DIAG) vom 28. April 2019. \*
 
 <sup>2</sup> Das Recht auf Auskunft und Einsicht darf nur verweigert, eingeschränkt oder aufgeschoben werden, soweit wichtige öffentliche oder schutzwürdige private Interessen entgegenstehen.
 
@@ -318,6 +318,7 @@ cGS -
 | 26.04.2015 | 26.04.2015 | Art. 10c | eingefügt | - |
 | 26.04.2015 | 26.04.2015 | Art. 26a | eingefügt | - |
 | 05.09.2017 | 05.09.2017 | Art. 26a | aufgehoben | - |
+| 28.04.2019 | 01.01.2020 | Art. 6 Abs. 1 | geändert | 2019-30 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -327,6 +328,7 @@ cGS -
 | Ingress | 30.04.2006 | 30.04.2006 | geändert | - |
 | Art. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
 | Art. 6 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6 Abs. 1 | 28.04.2019 | 01.01.2020 | geändert | 2019-30 |
 | Art. 8a | 28.04.2013 | 28.04.2013 | eingefügt | - |
 | Art. 9 Abs. 1 | 26.04.2009 | 01.01.2011 | geändert | - |
 | Art. 10a | 26.04.2015 | 26.04.2015 | eingefügt | - |
