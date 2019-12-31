@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.162"
 title: "Versuchsverordnung zum elektronischen Umzug"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/134555/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/134557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24134"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 122.162
 
 Versuchsverordnung zum elektronischen Umzug (eUmzug VV)
-vom 21.11.2018 (Stand 01.02.2019)
+vom 21.11.2018 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 44 des Gesetzes vom 20. Juni 1995 über die Organisation
@@ -34,7 +34,7 @@ in der Schweiz niedergelassenen Schweizerinnen und Schweizern,
 ausländischen Personen mit Wohnsitz in der Schweiz und mit bestimmtem Aufenthaltsstatus.
 2
 Mit dem Versuch sollen insbesondere getestet werden:
-a
+a*
 
 die Erfüllung der Anforderungen an die Technik sowie an die Informationssicherheit und den Datenschutz,
 b
@@ -195,7 +195,7 @@ in erster Linie zur Evaluation der administrativen Abläufe und der Akzeptanz de
 SR 831.10
 
 122.162
-b
+b*
 
 4
 
@@ -205,7 +205,7 @@ Art. 9
 Zwischenbericht sowie Massnahmen
 1
 Das Amt für Informatik und Organisation (KAIO) hält zwei Monate vor Ablauf
-der ersten Versuchsphase schriftlich fest, ob Probleme bezüglich der Anforderungen an die Technik, die Informationssicherheit sowie den Datenschutz festgestellt wurden.
+der ersten Versuchsphase schriftlich fest, ob Probleme bezüglich der Anforderungen an die Technik, die Informationssicherheit sowie den Datenschutz festgestellt wurden. *
 2
 
 a
@@ -402,18 +402,33 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 21.11.2018
+20.11.2019
+20.11.2019
+20.11.2019
 
 Inkrafttreten
 01.02.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
+Art. 1 Abs. 2, a
+Art. 8 Abs. 3, b
+Art. 9 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-099
+19-080
+19-080
+19-080
 
 7
 
@@ -422,15 +437,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 2, a
+Art. 8 Abs. 3, b
+Art. 9 Abs. 1
 
 Beschluss
 21.11.2018
+20.11.2019
+20.11.2019
+20.11.2019
 
 Inkrafttreten
 01.02.2019
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-099
+19-080
+19-080
+19-080
