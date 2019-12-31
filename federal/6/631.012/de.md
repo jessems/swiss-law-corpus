@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20191201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20191201-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Dezember 2019)
+vom 4. April 2007 (Stand am 1. Januar 2020)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -769,8 +769,9 @@ Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093). Bereini
 gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 2016
 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016
 (AS 2016 4035), des EFD vom 11. Aug. 2017 (AS 2017 4889), vom 1. Nov. 2017
-(AS 2017 6665), der OZD vom 4. Dez. 2018 (AS 2018 4947) und vom 19. Nov. 2019, in
-Kraft seit 1. Dez. 2019 (AS 2019 3745).
+(AS 2017 6665), der OZD vom 4. Dez. 2018 (AS 2018 4947), vom 19. Nov. 2019
+(AS 2019 3745), Ziff. I der V des EFD vom 9. Aug. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 2569).
 
 631.012
 
@@ -1041,8 +1042,8 @@ Stärke
 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Weizen mindestens
-55 % Fabrikmehl gewonnen und zu
-Stärke verarbeitet wird.
+55 % Mehl gewonnen und zu Stärke
+verarbeitet wird.
 Weichweizen
 zur Herstellung von
 Kaffeesurrogaten
@@ -1128,7 +1129,7 @@ brutto
 
 frei
 
-—.10
+––.10
 
 2.—
 2.—
