@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "152.221.121.2"
-title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits- und Fürsorgedirektion"
+title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "de"
-version: "2018-11-01"
-source: "https://www.lexfind.ch/tolv/127384/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/202061/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
 format: "pdf"
 ---
@@ -14,25 +14,22 @@ format: "pdf"
 152.221.121.2
 
 Direktionsverordnung
-über die Delegation von Befugnissen der Gesundheits- und
-Fürsorgedirektion (DelDV GEF)
-vom 17.01.2001 (Stand 01.11.2018)
+über die Delegation von Befugnissen der Gesundheits-, Sozial- und
+Integrationsdirektion * (DelDV GSI)
+vom 17.01.2001 (Stand 01.01.2020)
 
-Die Gesundheits- und Fürsorgedirektion des Kantons Bern,
+Die Gesundheits-, Sozial- und Integrationsdirektion des Kantons Bern,
 gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation
 des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG 1)), Artikel
 5 Absatz 2 der Verordnung vom 29. November 2000 über die Organisation und
-die Aufgaben der Gesundheits- und Fürsorgedirektion (Organisationsverordnung GEF, OrV GEF2)), Artikel 19 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG3)), Artikel 2 Absatz 3, 8 Absatz 2, 12 Absatz 1, 59, 99 Absatz
-1, 113 Absatz 1, 118, 132, 156, 157 Absatz 1, 175 Absatz 2 Buchstabe b der
-Personalverordnung vom 18. Mai 2005 (PV 4)), sowie Artikel 153 Absatz 1 der
-Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und
-Leistungen (FLV5)), *
+die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion (Organisationsverordnung GSI, OrV GSI2)), Artikel 19 Absatz 2 des Personalgesetzes vom
+16. September 2004 (PG3)), Artikel 2 Absatz 2, 8 Absatz 2, 12 Absatz 1, 84f Absatz 1, 99 Absatz 1, 113 Absatz 1, 132, 156, 157 Absatz 1, 175 Absatz 2 Buch stabe b der Personalverordnung vom 18. Mai 2005 (PV 4)), sowie Artikel 153 Absatz 1 der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistungen (FLV5)), *
 beschliesst:
 
 1 Geltungsbereich
 Art. 1
 1
-Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Gesundheits- und Fürsorgedirektion an die ihr unterstellten Verwaltungs- und diesen gleichgestellten Organisationseinheiten.
+Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Gesundheits-, Sozial- und Integrationsdirektion an die ihr unterstellten Verwaltungs- und diesen gleichgestellten Organisationseinheiten. *
 2
 
 Vorbehalten bleiben Kompetenzregelungen aufgrund übergeordneten Rechts
@@ -42,11 +39,11 @@ anderer Direktionen.
 1)
 
 BSG 152.01
-BSG 152.221.121.1
+BSG 152.221.121
 3)
-BSG 153.011.1
-4)
 BSG 153.01
+4)
+BSG 153.011.1
 5)
 BSG 621.1
 * Änderungstabellen am Schluss des Erlasses
@@ -65,14 +62,15 @@ Begründung und Beendigung von Anstellungsverhältnissen
 1. Regierungsrat *
 1
 Der Regierungsrat ist zuständig für die Begründung und Beendigung des Anstellungsverhältnisses der Inhaberinnen und Inhaber der Direktionskaderstellen
-gemäss Artikel 20 OrV GEF6).
+gemäss Artikel 20 OrV GSI6). *
 Art. 3
 
-2. Gesundheits- und Fürsorgedirektorin, Gesundheits- und Fürsorgedirektor *
+2. Gesundheits-, Sozial- und Integrationsdirektorin, Gesundheits-,
+Sozial- und Integrationsdirektor *
 1
-Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor ist zuständig für die Begründung und die Beendigung der übrigen
-Anstellungsverhältnisse der Mitarbeiterinnen und Mitarbeiter, soweit diese
-Kompetenzen nicht in dieser Direktionsverordnung delegiert sind.
+Die Gesundheits-, Sozial- und Integrationsdirektorin oder der Gesundheits-,
+Sozial- und Integrationsdirektor ist zuständig für die Begründung und die Beendigung der übrigen Anstellungsverhältnisse der Mitarbeiterinnen und Mitarbeiter, soweit diese Kompetenzen nicht in dieser Direktionsverordnung delegiert
+sind. *
 Art. 4
 3. Zentralverwaltung *
 1
@@ -144,12 +142,11 @@ den Generalsekretär, für das Personal der Ämter an die Amtsvorsteherinnen
 oder Amtsvorsteher und für das Personal der gleichgestellten Organisationseinheiten an das in ihrem Organisations- oder Geschäftsreglement bezeichnete
 Organ delegiert:
 a
-b
+b*
 
 die Bewilligung der Arbeitsleistung ausserhalb des Arbeitsortes (Art. 8
 Abs. 2 PV),
-die Bewilligung von bezahltem Urlaub für Bade- und Erholungskuren (Art.
-59 PV),
+…
 
 152.221.121.2
 
@@ -162,8 +159,7 @@ die Bewilligung der Umwandlung der Treueprämie in Entgelt (Art. 99 Abs.
 d
 die Bewilligung der dienstlichen Benützung von Motorfahrzeugen (Art. 113
 Abs. 1 PV),
-e
-die Anordnung von Pikettdienst (Art. 118 PV),
+e * die Anordnung von Pikettdienst (Art. 84f Abs. 1 PV),
 f
 die Anordnung von Überzeit (Art. 132 PV),
 g
@@ -189,11 +185,13 @@ c
 3 Ausgabenbefugnisse
 Art. 9 *
 
-Gesundheits- und Fürsorgedirektorin, Gesundheits- und Fürsorgedirektor
+Gesundheits-, Sozial- und Integrationsdirektorin, Gesundheits-,
+Sozial- und Integrationsdirektor *
 1
-Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor bewilligt alle Ausgaben, für deren Bewilligung die Direktion gemäss
-Artikel 152 Absatz 1 FLV1) oder gemäss spezialgesetzlicher Regelung zuständig ist, soweit die Ausgabenbefugnis nicht gemäss Artikel 10 und 11 an unterstellte Verwaltungseinheiten oder diesen gleichgestellte Organisationseinheiten
-delegiert worden ist. *
+Die Gesundheits-, Sozial- und Integrationsdirektorin oder der Gesundheits-,
+Sozial- und Integrationsdirektor bewilligt alle Ausgaben, für deren Bewilligung
+die Direktion gemäss Artikel 152 Absatz 1 FLV 1) oder gemäss spezialgesetzlicher Regelung zuständig ist, soweit die Ausgabenbefugnis nicht gemäss Artikel
+10 und 11 an unterstellte Verwaltungseinheiten oder diesen gleichgestellte Organisationseinheiten delegiert worden ist. *
 Art. 10 *
 Generalsekretariat, Ämter
 1
@@ -228,8 +226,10 @@ von Leistungsangeboten der institutionellen Sozialhilfe, soweit ihnen die Kompet
 diesen Trägerschaften übertragen worden ist. Die Bewilligung erfolgt unter Vorbehalt von Absatz 4. *
 4
 
-Sie unterbreiten der Gesundheits- und Fürsorgedirektorin oder dem Gesundheits- und Fürsorgedirektor periodisch eine Liste mit den vorgesehenen Verpflichtungskrediten gemäss Absatz 3. Die Gesundheits- und Fürsorgedirektorin
-oder der Gesundheits- und Fürsorgedirektor kann einzelne Verpflichtungskredite innerhalb der mit der Vorsteherin oder dem Vorsteher vereinbarten Frist ablehnen. *
+Sie unterbreiten der Gesundheits-, Sozial- und Integrationsdirektorin
+oder dem Gesundheits-, Sozial- und Integrationsdirektor periodisch eine Liste
+mit den vorgesehenen Verpflichtungskrediten gemäss Absatz 3. Die Gesundheits-, Sozial- und Integrationsdirektorin oder der Gesundheits-, Sozial- und Integrationsdirektor kann einzelne Verpflichtungskredite innerhalb der mit der
+Vorsteherin oder dem Vorsteher vereinbarten Frist ablehnen. *
 Art. 11 *
 Gleichgestellte Organisationseinheiten
 1
@@ -248,13 +248,9 @@ gebundene wiederkehrende Ausgaben bis 200 000 Franken.
 Die Ausgabenbefugnisse können im Organisations- oder Geschäftsreglement
 ganz oder teilweise an die Stellvertreterinnen oder Stellvertreter sowie an die
 Leiterinnen oder Leiter der unterstellten Abteilungen und Dienste delegiert werden.
-Art. 12 *
+Art. 12–13 *
 
 …*
-
-Art. 13 *
-
-…
 
 152.221.121.2
 
@@ -524,6 +520,17 @@ Beschluss
 17.09.2018
 17.09.2018
 17.09.2018
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
 
 8
 Inkrafttreten
@@ -532,12 +539,34 @@ Inkrafttreten
 01.11.2018
 01.11.2018
 01.11.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. 11 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 10 Abs. 3
+Art. 10 Abs. 4
+Erlasstitel
+Ingress
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 3
+Art. 3 Abs. 1
+Art. 8 Abs. 1, b
+Art. 8 Abs. 1, e
+Art. 9
+Art. 9 Abs. 1
 Art. 10 Abs. 4
 
 Änderung
@@ -546,6 +575,17 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-072
@@ -553,6 +593,17 @@ BAG-Fundstelle
 18-069
 18-069
 18-069
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
+19-083
 
 9
 
@@ -561,10 +612,16 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
 Ingress
+Ingress
+Art. 1 Abs. 1
 Titel 2.1
 Art. 2
+Art. 2 Abs. 1
 Art. 3
+Art. 3
+Art. 3 Abs. 1
 Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 2
@@ -589,9 +646,192 @@ Art. 7 Abs. 1, c
 Art. 7 Abs. 1, c
 Art. 8
 Art. 8
+Art. 8 Abs. 1, b
+Art. 8 Abs. 1, e
+Art. 9
 Art. 9
 Art. 9 Abs. 1
+Art. 9 Abs. 1
 Art. 10
+
+Beschluss
+17.01.2001
+26.11.2019
+03.05.2006
+26.11.2019
+26.11.2019
+03.05.2006
+03.05.2006
+26.11.2019
+03.05.2006
+26.11.2019
+26.11.2019
+03.05.2006
+18.09.2015
+03.05.2006
+18.09.2015
+18.09.2015
+03.05.2006
+26.10.2016
+18.09.2015
+26.10.2016
+26.10.2016
+14.02.2005
+14.02.2005
+03.05.2006
+23.06.2003
+03.05.2006
+03.05.2006
+26.10.2016
+18.09.2015
+26.10.2016
+23.06.2003
+18.09.2015
+26.10.2016
+23.06.2003
+03.05.2006
+26.11.2019
+26.11.2019
+03.05.2006
+26.11.2019
+14.02.2005
+26.11.2019
+03.05.2006
+
+Inkrafttreten
+01.02.2001
+01.01.2020
+01.05.2006
+01.01.2020
+01.01.2020
+01.05.2006
+01.05.2006
+01.01.2020
+01.05.2006
+01.01.2020
+01.01.2020
+01.05.2006
+01.12.2015
+01.05.2006
+01.12.2015
+01.12.2015
+01.05.2006
+01.01.2017
+01.12.2015
+01.01.2017
+01.01.2017
+01.01.2005
+01.02.2005
+01.05.2006
+01.09.2003
+01.05.2006
+01.05.2006
+01.01.2017
+01.12.2015
+01.01.2017
+01.09.2003
+01.12.2015
+01.01.2017
+01.09.2003
+01.05.2006
+01.01.2020
+01.01.2020
+01.05.2006
+01.01.2020
+01.01.2005
+01.01.2020
+01.05.2006
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+01-14
+19-083
+06-60
+19-083
+19-083
+06-60
+06-60
+19-083
+06-60
+19-083
+19-083
+06-60
+15-80
+06-60
+15-80
+15-80
+06-60
+16-072
+15-80
+16-072
+16-072
+05-19
+05-19
+06-60
+03-67
+06-60
+06-60
+16-072
+15-80
+16-072
+03-67
+15-80
+16-072
+03-67
+06-60
+19-083
+19-083
+06-60
+19-083
+05-19
+19-083
+06-60
+
+152.221.121.2
+Element
 Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
@@ -600,187 +840,9 @@ Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 10 Abs. 3
 Art. 10 Abs. 4
+Art. 10 Abs. 4
 Art. 11
 Art. 11 Abs. 1
-
-Beschluss
-17.01.2001
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-18.09.2015
-03.05.2006
-18.09.2015
-18.09.2015
-03.05.2006
-26.10.2016
-18.09.2015
-26.10.2016
-26.10.2016
-14.02.2005
-14.02.2005
-03.05.2006
-23.06.2003
-03.05.2006
-03.05.2006
-26.10.2016
-18.09.2015
-26.10.2016
-23.06.2003
-18.09.2015
-26.10.2016
-23.06.2003
-03.05.2006
-03.05.2006
-14.02.2005
-03.05.2006
-08.02.2008
-18.09.2015
-17.09.2018
-18.09.2015
-17.09.2018
-08.02.2008
-17.09.2018
-17.09.2018
-03.05.2006
-18.09.2015
-
-Inkrafttreten
-01.02.2001
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.12.2015
-01.05.2006
-01.12.2015
-01.12.2015
-01.05.2006
-01.01.2017
-01.12.2015
-01.01.2017
-01.01.2017
-01.02.2005
-01.01.2005
-01.05.2006
-01.09.2003
-01.05.2006
-01.05.2006
-01.01.2017
-01.12.2015
-01.01.2017
-01.09.2003
-01.12.2015
-01.01.2017
-01.09.2003
-01.05.2006
-01.05.2006
-01.01.2005
-01.05.2006
-01.03.2001
-01.01.2015
-01.11.2018
-01.01.2015
-01.11.2018
-01.03.2001
-01.11.2018
-01.11.2018
-01.05.2006
-01.01.2015
-
-Änderung
-Erstfassung
-geändert
-aufgehoben
-Titel geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-
-BAG-Fundstelle
-01-14
-06-60
-06-60
-06-60
-06-60
-06-60
-15-80
-06-60
-15-80
-15-80
-06-60
-16-072
-15-80
-16-072
-16-072
-05-19
-05-19
-06-60
-03-67
-06-60
-06-60
-16-072
-15-80
-16-072
-03-67
-15-80
-16-072
-03-67
-06-60
-06-60
-05-19
-06-60
-08-21
-15-80
-18-069
-15-80
-18-069
-08-21
-18-069
-18-069
-06-60
-15-80
-
-152.221.121.2
-Element
 Art. 11 Abs. 1
 Art. 11 Abs. 1, a
 Art. 12
@@ -789,6 +851,17 @@ Art. 13
 
 10
 Beschluss
+08.02.2008
+18.09.2015
+17.09.2018
+18.09.2015
+17.09.2018
+08.02.2008
+17.09.2018
+17.09.2018
+26.11.2019
+03.05.2006
+18.09.2015
 26.10.2016
 18.09.2015
 14.02.2005
@@ -796,6 +869,17 @@ Beschluss
 14.02.2005
 
 Inkrafttreten
+01.03.2001
+01.01.2015
+01.11.2018
+01.01.2015
+01.11.2018
+01.03.2001
+01.11.2018
+01.11.2018
+01.01.2020
+01.05.2006
+01.01.2015
 01.01.2017
 01.01.2015
 01.01.2005
@@ -805,11 +889,33 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+08-21
+15-80
+18-069
+15-80
+18-069
+08-21
+18-069
+18-069
+19-083
+06-60
+15-80
 16-072
 15-80
 05-19
