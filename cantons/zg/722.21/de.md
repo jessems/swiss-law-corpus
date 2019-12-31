@@ -3,1669 +3,688 @@ jurisdiction: "ZG"
 number: "722.21"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/109717/de"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/722.21/versions/2053/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20578"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 722.21
 
-Gesetz
-über den Feuerschutz
-Vom 15. Dezember 1994 (Stand 1. Januar 2018)
+Gesetz<br>über den Feuerschutz
+
+Vom 15. Dezember 1994 (Stand 1. Januar 2020)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung1), *
+
+gestützt auf § 41 Bst. b der Kantonsverfassung[^1], \*
+
 beschliesst:
 
-1. Allgemeines
-1.1. Begriff, Zuständigkeit, Organe
-§ 1
-Begriff
-1
-Der Feuerschutz umfasst alle baulichen, technischen und organisatorischen
-Massnahmen des vorbeugenden Brandschutzes sowie das Feuerwehrwesen.
-§ 2
-Zuständigkeit
-1
-Der Feuerschutz ist Sache der Einwohnergemeinden. Vorbehalten bleiben
-die in diesem Gesetz dem Kanton zugeordneten Zuständigkeitsbereiche.
-§ 3
-Organe
-1
-Feuerschutzorgane der Gemeinde sind:
-a) der Gemeinderat,
-b) die Feuerschutzkommission,
-c) die Feuerschau,
-d) die Feuerwehr.
-2
-Der kantonale Feuerschutz umfasst: *
-a) die technischen Dienste (Feuerpolizei, Löschwasserversorgung, Blitz­
-schutz);
-1)
+# 1. Allgemeines
 
-BGS 111.1
+## 1.1. Begriff, Zuständigkeit, Organe
+
+###### § 1 Begriff
+
+<sup>1</sup> Der Feuerschutz umfasst alle baulichen, technischen und organisatorischen Massnahmen des vorbeugenden Brandschutzes sowie das Feuerwehrwesen.
+
+###### § 2 Zuständigkeit
+
+<sup>1</sup> Der Feuerschutz ist Sache der Einwohnergemeinden. Vorbehalten bleiben die in diesem Gesetz dem Kanton zugeordneten Zuständigkeitsbereiche.
+
+###### § 3 Organe
+
+<sup>1</sup> Feuerschutzorgane der Gemeinde sind:
+
+- a) der Gemeinderat,
+- b) die Feuerschutzkommission,
+- c) die Feuerschau,
+- d) die Feuerwehr.
+
+<sup>2</sup> Der kantonale Feuerschutz umfasst: \*
+
+- a) die technischen Dienste (Feuerpolizei, Löschwasserversorgung, Blitzschutz);
+- b) das Feuerwehrinspektorat.
+
+<sup>3</sup> Die kantonalen Feuerschutzaufgaben werden von der Gebäudeversicherung Zug wahrgenommen. \*
+
+###### § 4 Aufsicht
+
+<sup>1</sup> Die Sicherheitsdirektion übt die Aufsicht über den Vollzug der Feuerschutzgesetzgebung aus. \*
+
+## 1.2. Organisation und Aufgaben der Feuerschutzorgane
+
+###### § 5 Gemeinderat
+
+<sup>1</sup> Der Gemeinderat überwacht und vollzieht den Feuerschutz der Gemeinde.
+
+<sup>2</sup> Er wählt:
+
+- a) die Feuerschutzkommission,
+- b) die Feuerschau,
+- c) das Feuerwehrkommando.
+
+<sup>3</sup> Der Regierungsrat legt die Wählbarkeitsvoraussetzungen für die Feuerschauer oder Feuerschauerinnen sowie für das Feuerwehrkommando fest.
+
+###### § 6 Feuerschutzkommission
+
+<sup>1</sup> Der Feuerschutzkommission gehören der Kommandant oder die Kommandantin der Gemeindefeuerwehr sowie ein Mitglied des Gemeinderates von Amtes wegen an; dieses führt den Vorsitz.
+
+<sup>2</sup> Sie überwacht die Tätigkeit der Feuerschau sowie der Feuerwehr und beantragt dem Gemeinderat die erforderlichen Massnahmen für eine ausreichende Löschwasserversorgung.
+
+###### § 7 Feuerschau
+
+<sup>1</sup> Mindestens eine Person ist für die gemeindliche Feuerschau verantwortlich.
+
+<sup>2</sup> Die Feuerschau
+
+- a) bearbeitet zuhanden des Gemeinderates Gesuche, deren Beurteilung im gemeindlichen Zuständigkeitsbereich liegt;
+- b) führt die entsprechenden Bau- und Schlusskontrollen durch;
+- c) \* überprüft periodisch oder auf Weisung der Gebäudeversicherung Zug im Einzelfall die Einhaltung der Vorschriften über den vorbeugenden Brandschutz und meldet ihre Feststellungen der zuständigen Behörde;
+- d) \* überprüft den Vollzug der turnusgemäss durchgeführten Kaminfegearbeiten und, soweit notwendig, die Reinigung von Feuerungsanlagen. Die Überprüfung kann mit der ordentlichen Brandschutzkontrolle durchgeführt werden. Bei Wohnbauten bis zur Hochhausgrenze erfolgt eine Überprüfung nur stichprobeweise;
+- e) ordnet die Behebung der von den Kaminfegern oder Kaminfegerinnen gemeldeten Mängel an.
+
+###### § 8 Feuerwehr
+
+<sup>1</sup> Die Feuerwehr ist allgemeine Schadenwehr bei Ereignissen, die rasche und grössere Hilfe erfordern.
+
+<sup>2</sup> Sie leistet unverzüglich Hilfe, insbesondere bei:
+
+- a) Gefährdung von Personen oder Tieren,
+- b) Bränden oder Explosionen,
+- c) Elementarereignissen,
+- d) Ereignissen, welche die Umwelt gefährden oder schädigen.
+
+<sup>3</sup> Die Feuerwehren der Gemeinden, der Betriebe und der Stützpunkt sind Partnerorganisationen im Sinne von Art. 3 BZG. \*
+
+###### § 9 Gebäudeversicherung Zug \*
+
+<sup>1</sup> Die im Bereich des Feuerschutzes zu erfüllenden Aufgaben des Kantons werden von der Gebäudeversicherung Zug ausgeführt. \*
+
+<sup>2</sup> Die Gebäudeversicherung Zug \*
+
+- a) erlässt Weisungen und überwacht den Vollzug der Vorschriften im Bereich des vorbeugenden Brandschutzes und des Feuerwehrwesens und übt die Aufsicht über die Löschwasserversorgung aus;
+- b) \* entscheidet bei erhöhter Brandgefahr infolge Trockenheit oder Wasserknappheit über vorsorgliche Feuerschutzmassnahmen, insbesondere über ein Feuerverbot im Freien und ein Verbot zum Abbrennen von Feuerwerk;
+- c) entscheidet, welche Betriebe eine eigene Feuerwehr aufzustellen, auszurüsten und zu unterhalten haben;
+- d) koordiniert und überwacht die Ausbildung der Gemeinde- und Betriebsfeuerwehren sowie der Stützpunktfeuerwehr, legt deren Grundausrüstung fest und berät sie bei Materialanschaffungen;
+- e) \* führt Bau- und Schlusskontrollen in jenen Fällen durch, die es selbst beurteilt oder zuhanden der Gemeinden bearbeitet hat. Diese Bau- und Schlusskontrollen können gemeinsam mit der gemeindlichen Feuerschau erfolgen;
+- f) entscheidet über Gesuche, deren Beurteilung in die kantonale Zuständigkeit fällt;
+- g) \* führt Weiterbildungskurse für die gemeindliche Feuerschau durch;
+- h) erteilt die Bewilligung zur selbstständigen Ausübung des Kaminfegeberufes, sofern die Voraussetzungen erfüllt sind;
+- i) kann Öffentlichkeitsarbeit leisten.
+
+<sup>3</sup> Die Gebäudeversicherung Zug ernennt die Feuerwehrinstruktoren oder die Feuerwehrinstruktorinnen sowie die Mitglieder des Chemiestabs. Sie unterstehen dem Feuerwehrinspektorat. \*
+
+# 2. Vorbeugender Brandschutz
+
+## 2.1. Sorgfalts- und Duldungspflichten
+
+###### § 10 Umfang der Sorgfaltspflichten
+
+<sup>1</sup> Wer mit Feuer, offenen Flammen, Wärme, feuer- oder explosionsgefährlichen Stoffen sowie mit entsprechenden Geräten umgeht, hat die zur Vermeidung eines Brandes oder einer Explosion notwendige Vorsicht walten zu lassen.
+
+<sup>2</sup> Die Sorgfaltspflicht umfasst insbesondere:
+
+- a) die Information und Instruktion von Personen, für die jemand aufgrund seiner persönlichen oder beruflichen Stellung verantwortlich ist;
+- b) den Unterhalt von Anlagen und Geräten, die der Brandentdeckung und -bekämpfung dienen.
+
+###### § 11 Persönliche Verantwortung
+
+<sup>1</sup> Für die Einhaltung baulicher Brandschutzauflagen in Gebäuden, Lagern oder Anlagen sind die Eigentümer, für die Einhaltung betrieblicher Auflagen die Betriebsinhaber verantwortlich.
+
+<sup>2</sup> Die Auflagen gelten auch für die Rechtsnachfolger.
+
+###### § 12 Duldungspflicht
+
+<sup>1</sup> Die Grundeigentümer haben die Erstellung, den Unterhalt und die Benützung der erforderlichen Wasserbezugsorte für die Feuerwehr, wie etwa Hydranten, zu dulden. Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen.
+
+## 2.2. Brandschutzvorschriften
+
+###### § 13 \* …
+
+###### § 14 Nachweis der brandschutztechnischen Beschaffenheit
+
+<sup>1</sup> Die Gebäudeversicherung Zug kann verlangen, dass die brandschutztechnische Beschaffenheit von Bauteilen, Stoffen, Waren, technischen Einrichtungen, Apparaten oder Geräten durch eine Prüfung oder ein Gutachten einer anerkannten Prüfstelle nachgewiesen wird. \*
+
+## 2.3. Brandschutzbewilligung
+
+###### § 15 Bewilligungspflicht
+
+<sup>1</sup> Bewilligungspflichtig sind:
+
+- a) Neu-, An-, Um- und Ausbauten sowie die Umnutzung von Gebäuden oder Gebäudeteilen;
+- b) \* Betriebe, Anlagen und Einrichtungen, die der Herstellung, Verarbeitung oder Lagerung feuer- oder explosionsgefährlicher Stoffe und Waren dienen.
+- c) \* …
+
+<sup>2</sup> Zudem sind Neu-, Um- und Ausbauten von Feuerungsanlagen bewilligungspflichtig, ausser es handle sich: \*
+
+- a) bei einer Feuerungsanlage um eine Zentralheizung, welche sich in einem Heizungsraum befindet. In solchen Fällen untersteht nur der Heizungsraum der Bewilligungspflicht;
+- b) um einzeln installierte und nicht zentral versorgte Holz-, Öl- oder Gasöfen.
+
+###### § 16 \* Zuständigkeit
+
+<sup>1</sup> In die gemeindliche Zuständigkeit fällt die Erteilung von Brandschutzbewilligungen für:
+
+- a) Wohnbauten bis zur Hochhausgrenze;
+- b) Mischbauten, wenn der Gewerbeanteil nicht mehr als einen Drittel der benutzten Fläche ausmacht und nicht eine spezielle Brandgefahr besteht;
+- c) land- und forstwirtschaftliche Bauten;
+- d) Fahrnisbauten;
+- e) Parkhäuser und Einstellräume für Motorfahrzeuge, wenn die Fläche insgesamt weniger als 4000 m² beträgt oder die Fläche pro Geschoss weniger als 2000 m² ausmacht;
+- f) Feuerungsanlagen, die der Bewilligungspflicht unterstehen;
+- g) Lagerung brennbarer Feststoffe, Flüssigkeiten und Gase.
+
+<sup>2</sup> Die Gebäudeversicherung Zug ist für die übrigen Brandschutzbewilligungen zuständig. In diesen Fällen entscheidet sie auch über Bewilligungen gemäss Abs. 1 Bst. e) bis g). \*
+
+###### § 17 Verfahren
+
+<sup>1</sup> Die Gemeinde prüft, ob die Vorhaben einer Brandschutzbewilligung bedürfen. Ist dies der Fall, entscheidet sie spätestens mit der Hauptsache selbst; in den Fällen gemäss § 16 Abs. 2 überweist sie die Vorhaben unverzüglich der Gebäudeversicherung Zug. \*
+
+###### § 18 Missachtung von Brandschutzauflagen
+
+<sup>1</sup> Bei Missachtung von Brandschutzauflagen ordnet die zuständige Behörde auf Kosten der pflichtigen Person entsprechende Massnahmen an.
+
+## 2.4. Gemeindliche Feuerschau
+
+###### § 19 Kontrollintervalle
+
+<sup>1</sup> Der Regierungsrat legt die Kontrollintervalle fest.
+
+###### § 20 Durchführung
+
+<sup>1</sup> Die Feuerschau-Kontrolle ist den Personen, in deren Eigentum oder Besitz sich das Objekt befindet, rechtzeitig anzuzeigen.
+
+<sup>2</sup> Diese sind
+
+- a) berechtigt, bei der Kontrolle anwesend zu sein oder sich vertreten zu lassen;
+- b) verpflichtet, selbst oder durch eine Stellvertretung Zutritt zu den Grundstücken, Gebäuden und Räumen zu gewähren und auf Verlangen Auskunft zu geben.
+
+###### § 21 Mängel
+
+<sup>1</sup> Die Feuerschau teilt den Eigentümern festgestellte Mängel schriftlich mit und setzt eine Frist zur Behebung.
+
+<sup>2</sup> Besteht eine unmittelbare Gefahr, ordnet die Feuerschau die notwendigen Sofortmassnahmen an.
+
+<sup>3</sup> Die Feuerschau kontrolliert die Mängelbehebung. Nach unbenützt abgelaufener Frist lässt der Gemeinderat die Mängel beheben.
+
+###### § 22 Berichterstattung
+
+<sup>1</sup> Der Gemeinderat erstattet der Gebäudeversicherung Zug jährlich Bericht über die Feuerschau. \*
+
+###### § 23 Verhältnis zur Gebäudeversicherung Zug \*
+
+<sup>1</sup> Die Gebäudeversicherung Zug kann der gemeindlichen Feuerschau bestimmte Kontrollaufgaben übertragen, wenn organisatorische Vorteile dies rechtfertigen. \*
+
+<sup>2</sup> Die Gebäudeversicherung Zug kann selbst oder durch beauftragtes Fachpersonal Aufgaben der gemeindlichen Feuerschau übernehmen, insbesondere Kontrollen durchführen. Bei Kontrollen der Gebäudeversicherung Zug in der Gemeinde kann ein Mitglied der gemeindlichen Feuerschau beigezogen werden. \*
+
+## 2.5. Kaminfegedienst \*
+
+###### § 24 Kontroll-, Reinigungspflicht
+
+<sup>1</sup> Die Eigentümer und Eigentümerinnen sind verpflichtet, Feuerungsanlagen periodisch durch einen Kaminfeger oder eine Kaminfegerin kontrollieren und, soweit notwendig, reinigen zu lassen. \*
+
+<sup>2</sup> Im Unterlassungsfall ordnet der Gemeinderat die Ersatzvornahme an.
+
+<sup>3</sup> Der Regierungsrat setzt die Kontroll- und Reinigungsintervalle fest.
+
+###### § 25 Bewilligung zur Berufsausübung
+
+<sup>1</sup> Kaminfeger oder Kaminfegerinnen bedürfen zur selbstständigen Berufsausübung einer Bewilligung der Gebäudeversicherung Zug. \*
+
+<sup>2</sup> Die Bewilligung ist vom Nachweis des eidg. Fähigkeitszeugnisses als gelernte Kaminfegerin oder gelernter Kaminfeger abhängig. \*
+
+<sup>3</sup> Die Gebäudeversicherung Zug veröffentlicht regelmässig im Amtsblatt die erteilten Bewilligungen. \*
+
+###### § 26 \* …
+
+###### § 27 Kaminfegearbeiten \*
+
+<sup>1</sup> Die Kaminfegearbeiten umfassen die \*
+
+- a) Kontrolle und, soweit vorgeschrieben, die Reinigung von Feuerungsanlagen;
+- b) Meldung von im Rahmen der Kaminfegearbeiten festgestellten Mängeln an die Gemeinde;
+- c) \* Nachführung der Kaminfegehefte.
+
+# 3. Feuerwehrwesen
+
+## 3.1. Organisation
+
+###### § 28 Gemeindefeuerwehr
+
+<sup>1</sup> Jede Einwohnergemeinde hat auf ihre Kosten eine den örtlichen Verhältnissen angepasste Feuerwehr zu stellen, auszurüsten und zu unterhalten.
+
+<sup>2</sup> Gemeinden können mit Zustimmung der Gebäudeversicherung Zug spezielle Fahrzeuge oder Geräte ausserhalb der Grundausrüstung, die den Feuerwehreinsatz in der Region wesentlich verbessern, gemeinsam beschaffen und unterhalten. Die Sicherheitsdirektion kann dies unter den gleichen Voraussetzungen anordnen. \*
+
+###### § 29 Betriebsfeuerwehr
+
+<sup>1</sup> Betriebe mit besonderen Risiken können von der Gebäudeversicherung Zug verpflichtet werden, auf ihre Kosten eine Betriebsfeuerwehr aufzustellen, auszurüsten und zu unterhalten. \*
+
+###### § 30 Reglement
+
+<sup>1</sup> Gemeinden und Betriebe mit eigener Feuerwehr erlassen ein Feuerwehr-Reglement. Dieses regelt namentlich die Organisation der Feuerwehr, die Aufgaben des Feuerwehrkommandos, die Verantwortlichkeiten sowie die Rechte und Pflichten der Feuerwehrleute. Das Reglement bedarf der Genehmigung des Regierungsrates.[^2]
+
+###### § 31 Stützpunktfeuerwehr
+
+<sup>1</sup> Die Freiwillige Feuerwehr der Stadt Zug ist gleichzeitig kantonale Stützpunktfeuerwehr und -ölwehr. In diesen Belangen unterstützt sie die Feuerwehren im Kanton Zug. \*
+
+<sup>2</sup> Die Freiwillige Feuerwehr der Stadt Zug ist ausserdem kantonale Chemie- und Strahlenwehr. \*
+
+<sup>3</sup> Zur fachtechnischen Beratung steht der Stützpunktfeuerwehr der Chemiestab der Gebäudeversicherung Zug zur Verfügung. \*
+
+###### § 32 Alarmierung
+
+<sup>1</sup> Die Alarmierung der Feuerwehr erfolgt über die zentrale Anlage.
+
+## 3.2. Aufgaben und Dienstleistungen der Feuerwehr
+
+###### § 33 Hilfeleistung
+
+<sup>1</sup> Die Feuerwehr erfüllt die ihr in diesem Gesetz übertragenen Aufgaben.
+
+<sup>2</sup> Oberstes Ziel der Schadensbekämpfung ist der Schutz von Leib und Leben.
+
+<sup>3</sup> Die Feuerwehr ist zur Hilfeleistung ausserhalb der Gemeinde oder des Betriebs verpflichtet.
+
+###### § 34 Brandwachen
+
+<sup>1</sup> Nach einem Brand stellt die Feuerwehr nach Ermessen der Einsatzleitung eine Brandwache.
+
+###### § 35 Dienstleistungen
+
+<sup>1</sup> Der Gemeinderat kann die Feuerwehr zur Hilfe im Verkehrsdienst, bei Veranstaltungen, für technische Einsätze und andere Dienstleistungen einsetzen.
+
+###### § 36 Veränderung des Schadenplatzes
+
+<sup>1</sup> Nach einem Ereignis ist jede Veränderung des Schadenplatzes ohne die ausdrücklichen Bewilligungen der Ermittlungsorgane und der Versicherer untersagt.
+
+###### § 37 Kosten der Hilfe- und Dienstleistungen
+
+<sup>1</sup> Die Hilfeleistung der Feuerwehr ist unter Vorbehalt nachfolgender Bestimmungen unentgeltlich.
+
+<sup>2</sup> Die Kosten für Einsätze der Öl-, Chemie- und Strahlenwehr stellt die Gebäudeversicherung Zug der verursachenden Person entsprechend den massgeblichen Bestimmungen in Rechnung. Kann sie nicht ermittelt werden, trägt der Kanton die Kosten für den Feuerwehreinsatz. \*
+
+<sup>3</sup> Weigert sich die verursachende Person oder deren Versicherung, die Kosten für Einsätze der Öl-, Chemie- und Strahlenwehr zu übernehmen, verfügt und eröffnet die Baudirektion die Kostentragung. \*
+
+<sup>4</sup> Werden Feuerwehren für Dienstleistungen gemäss § 35 eingesetzt, kann der Gemeinderat die daraus entstandenen Kosten denjenigen in Rechnung stellen, welche die Dienste der Feuerwehr in Anspruch genommen haben.
+
+###### § 38 Fehl- oder Falschalarme
+
+<sup>1</sup> Beruht der Feuerwehreinsatz auf einem Fehl- oder Falschalarm, kann der Gemeinderat unabhängig von einem Verschulden die Kosten des Feuerwehreinsatzes in Rechnung stellen. \*
+
+<sup>2</sup> … \*
+
+###### § 39 Beanspruchung von Sachen Dritter
+
+<sup>1</sup> Die Feuerwehr kann im Ernstfall und bei Übungen vorübergehend Liegenschaften, Gebäude oder andere Sachen Dritter beanspruchen.
+
+<sup>2</sup> Die Betroffenen sind von der Einsatzleitung zu benachrichtigen. Bei Übungen hat sie die Einsatzleitung vorgängig zu informieren.
+
+<sup>3</sup> Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen.
+
+<sup>4</sup> Die Entschädigung für die Beanspruchung von Sachen Dritter regelt der Gemeinderat.
+
+## 3.3. Feuerwehrpflicht
+
+###### § 40 Feuerwehrpflicht
+
+<sup>1</sup> Männer und Frauen mit Wohnsitz im Kanton Zug sind feuerwehrpflichtig.
+
+<sup>2</sup> Die Feuerwehrpflicht beginnt am 1. Januar nach dem erfüllten 20. Altersjahr und endet am 31. Dezember nach dem erfüllten 48. Altersjahr.
+
+<sup>3</sup> Der Regierungsrat kann das Ende der Feuerwehrpflicht auf das erfüllte 46. Altersjahr festsetzen.
+
+###### § 41 Befreiung von der Feuerwehrpflicht
+
+<sup>1</sup> Von der Feuerwehrpflicht befreit
+
+- a) sind werdende Mütter;
+- b) ist je Haushalt eine Person, die mindestens ein Kind bis zum vollendeten 16. Altersjahr oder pflegebedürftige Angehörige betreut, soweit die Betreuung nicht in Ausübung einer beruflichen Pflicht erfolgt;
+- c) sind die wegen körperlicher oder geistiger Gebrechen nicht befähigten Personen.
+
+<sup>2</sup> Der Gemeinderat kann Feuerwehrleute nach mindestens fünfzehn Jahren geleisteten Feuerwehrdienstes von der Feuerwehrpflicht befreien.
+
+###### § 42 Feuerwehrdienst
+
+<sup>1</sup> Der Gemeinderat bestimmt
+
+- a) die zur Leistung von Feuerwehrdienst notwendige Zahl von Feuerwehrleuten;
+- b) wer Feuerwehrdienst leistet, wobei die beruflichen, persönlichen und charakterlichen Verhältnisse zu berücksichtigen sind. Er achtet bei entsprechenden Bewerbungen und Eignung auf eine angemessene Vertretung der Frauen, insbesondere in Kaderpositionen.
+
+<sup>2</sup> Er kann diese Kompetenzen ganz oder teilweise an die Feuerschutzkommission delegieren.
+
+<sup>3</sup> Er kann die Kompetenz gemäss Abs. 1 Bst.b, soweit sie nicht die Verpflichtung zum Feuerwehrdienst betrifft, auch an eine anerkannte Organisation delegieren.
+
+###### § 43 Ersatzabgabe
+
+<sup>1</sup> Wer als feuerwehrpflichtige Person nicht Feuerwehrdienst leistet, bezahlt in der Wohnsitzgemeinde eine jährliche Ersatzabgabe von hundert Franken.
+
+<sup>2</sup> Leistet eine Person aus einem Haushalt Feuerwehrdienst, entfällt die Ersatzabgabe für die übrigen im Haushalt lebenden feuerwehrpflichtigen Personen.
+
+<sup>3</sup> Der Regierungsrat kann die Ersatzabgabe periodisch der Teuerung anpassen.
+
+###### § 44 Bezug der Ersatzabgabe
+
+<sup>1</sup> Die Gemeinden führen ein Register mit den feuerwehrpflichtigen Personen und beziehen jährlich die Ersatzabgabe.
+
+<sup>2</sup> Massgebend für die Berechnung und den Bezug der Ersatzabgabe sind die Verhältnisse am 31. Dezember des vorausgehenden Jahres. \*
+
+<sup>3</sup> Wer aktiven Feuerwehrdienst leistet, meldet der Gemeinde auf Aufforderung hin innert Frist die im gleichen Haushalt lebenden feuerwehrpflichtigen Personen.
+
+## 3.4. Ausbildung
+
+###### § 45 Grundsatz
+
+<sup>1</sup> Gemeinde- und Betriebsfeuerwehren sowie die Stützpunktfeuerwehr sind so auszubilden, dass sie rasch und wirkungsvoll eingesetzt werden können.
+
+<sup>2</sup> Die Ernennung von Chargierten setzt das erfolgreiche Bestehen der von der Gebäudeversicherung Zug vorgeschriebenen Ausbildung voraus. \*
+
+###### § 46 Ausbildung
+
+<sup>1</sup> Die Gemeinden und Betriebe haben ihre Feuerwehren gemäss den Weisungen der Gebäudeversicherung Zug aus- und weiterzubilden. \*
+
+<sup>2</sup> Die Gebäudeversicherung Zug führt insbesondere für Chargierte, Spezialisten oder Spezialistinnen Instruktions- und Weiterbildungskurse durch. Diese sind zum Besuch der vorgeschriebenen Kurse verpflichtet. \*
+
+###### § 47 Stützpunktausbildung
+
+<sup>1</sup> Die Zusatzausbildung für die Belange der Stützpunktfeuerwehr ist Sache der Gebäudeversicherung Zug. \*
+
+# 4. Finanzielles
+
+###### § 48 Kosten \*
+
+<sup>1</sup> Die Gebäudeversicherung Zug trägt die Kosten des kantonalen Feuerschutzes, insbesondere die Personal- und Arbeitsplatzkosten. \*
+
+###### § 49 Gebührentarif
+
+<sup>1</sup> Für Verrichtungen der Gebäudeversicherung Zug im Bereich des kantonalen Feuerschutzes erlässt der Regierungsrat den Gebührentarif. Die Gebühren fallen in die Kasse der Gebäudeversicherung Zug. \*
+
+###### § 50 Haftung
+
+<sup>1</sup> Die Gemeinden und Betriebe mit einer Betriebsfeuerwehr haben die Feuerwehrleute gegen Unfall und Krankheit als Folge des Feuerwehreinsatzes sowie gegen Ansprüche Dritter genügend zu versichern.
+
+<sup>2</sup> Sie sind verpflichtet, für die von der Gebäudeversicherung Zug subventionierten neuen Motorfahrzeuge der Feuerwehr während der ersten sieben Jahre seit der Anschaffung eine Vollkasko- oder eine andere gleichwertige Versicherung abzuschliessen. \*
+
+###### § 51 Feuerschutzbeiträge
+
+<sup>1</sup> Der Regierungsrat legt die Voraussetzungen und die Beiträge fest:
+
+- a) von 10 bis 60 Prozent an die normalen Kosten von Feuerschutzmassnahmen;
+- b) \* bis 50 Prozent an den jährlich ausgewiesenen Aufwand, der den Gemeinden aus der Feuerschau entsteht, sofern diese Arbeiten durch Feuerschauer oder Feuerschauerinnen ausgeführt werden, die jährlich mindestens 30 Prozent im Bereich der Feuerschau tätig sind.
+
+<sup>2</sup> Soweit die Freiwillige Feuerwehr der Stadt Zug Stützpunktaufgaben wahrnimmt, bezieht die Stadtgemeinde Zug an die daraus entstehenden Mehrkosten vom Regierungsrat festzulegende Beiträge.
+
+<sup>3</sup> Die Beiträge übernimmt die Gebäudeversicherung Zug. \*
+
+###### § 52 Verfahren
+
+<sup>1</sup> Die Gebäudeversicherung Zug prüft die Beitragsgesuche und stellt der Sicherheitsdirektion Antrag. \*
+
+<sup>2</sup> Sind die Voraussetzungen für eine Beitragsleistung erfüllt, sichert die Sicherheitsdirektion den Beitrag zu. \*
+
+<sup>3</sup> Gesuche um Ausrichtung von Feuerschutzbeiträgen sind der Gebäudeversicherung Zug vor Aufnahme der Arbeit am Vorhaben oder vor der Anschaffung von Sachen einzureichen. Ausgenommen sind Anschaffungen von Verbrauchs- oder technischem Kleinmaterial. \*
+
+###### § 53 Kürzung von Feuerschutzbeiträgen
+
+<sup>1</sup> Die Sicherheitsdirektion kürzt die Feuerschutzbeiträge um den Betrag, der von Dritten an die beitragsberechtigten Vorhaben oder Anschaffungen geleistet oder in Aussicht gestellt wird. \*
+
+<sup>2</sup> Die Sicherheitsdirektion kürzt die Beiträge ebenfalls, wenn vor der Beitragszusicherung die Arbeiten am Vorhaben aufgenommen oder Sachen angeschafft wurden. \*
+
+###### § 54 Übrige Gebühren
+
+<sup>1</sup> Die Kosten der Ausrüstung der Öl-, Chemie- und Strahlenwehr und der für sie von der Gebäudeversicherung Zug durchgeführten Kurse trägt der Kanton. \*
+
+<sup>2</sup> Die Gebäudeversicherung trägt die Kosten für die Beschaffung und den Unterhalt der Alarmierungsanlage. \*
+
+<sup>3</sup> Der Regierungsrat setzt die Abonnementsgebühren fest und überwälzt diese jenen, die auf der Alarmanlage aufgeschaltet sind. \*
+
+###### § 55 Beiträge des Bundes
+
+<sup>1</sup> Beiträge des Bundes für Feuerwehreinsätze auf dem Nationalstrassenabschnitt des Kantons Zug werden der Gebäudeversicherung Zug überwiesen. \*
+
+###### § 56 Kurskosten, Kursbesoldung
+
+<sup>1</sup> Soweit die Gemeinden und Betriebe für die Aus- und Weiterbildung ihrer Feuerwehren verantwortlich sind, haben sie die entsprechenden Kosten zu tragen und die Kursteilnehmer oder Kursteilnehmerinnen zu entschädigen.
+
+<sup>2</sup> Führt die Gebäudeversicherung Zug Kurse durch oder ordnet sie den Kursbesuch an, trägt sie die allgemeinen Kurskosten wie die Kosten für die Lokalmiete, Honorare, Kursunterlagen, Verpflegung. \*
+
+<sup>3</sup> Die Besoldung der Kursteilnehmer oder Kursteilnehmerinnen ist Sache der Gemeinden und Betriebe. Die Gebäudeversicherung Zug legt die Mindestbesoldung fest, an welche sie einen Beitrag von 50 Prozent leistet. \*
+
+###### § 57 Entschädigungen
+
+<sup>1</sup> Die Gebäudeversicherung Zug entschädigt die \*
+
+- a) Instruktoren oder Instruktorinnen,
+- b) Mitglieder des Chemiestabs,
+- c) von ihr beauftragten Personen.
+
+###### § 57a \* Löschbeiträge privater Versicherungsgesellschaften
+
+<sup>1</sup> Die privaten Versicherungsgesellschaften, die im Kanton Zug Mobiliar gegen Feuerschaden versichern, leisten Löschbeiträge nach Massgabe der vom Regierungsrat, gestützt auf die Empfehlung der Vereinigung Kantonaler Feuerversicherungen, festgelegten Ansätze.
+
+<sup>2</sup> Die Löschbeiträge sind für die Schadenverhütung und Schadenbekämpfung zu verwenden.
+
+# 5. Rechtspflege
+
+###### § 58 Grundsatz
+
+<sup>1</sup> Die Rechtspflege richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz[^3]), soweit dieses Gesetz nicht ausdrücklich eine Ausnahme vorsieht.
+
+###### § 59 \* Einsprache
+
+<sup>1</sup> Gegen die Erhebung der Ersatzabgabe kann Einsprache gemäss Verwaltungsrechtspflegegesetz[^4] erhoben werden.
+
+###### § 60 \* …
+
+# 6. Straf-, Übergangs- und Schlussbestimmungen
+
+###### § 61 Strafandrohung
+
+<sup>1</sup> Widerhandlungen gegen Vorschriften dieses Gesetzes und die dazugehörenden Ausführungsvorschriften werden gemäss Übertretungsstrafgesetz[^5] bestraft, soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden. \*
+
+<sup>2</sup> Fahrlässigkeit ist strafbar. \*
+
+###### § 62 Generalklausel
+
+<sup>1</sup> Wo in der geltenden Gesetzgebung die Feuerpolizei oder das Amt für Feuerschutz als kantonale Behörde genannt wird, ist dieser Begriff durch «Gebäudeversicherung Zug» zu ersetzen. \*
+
+###### § 63 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich das Gesetz über die Feuerpolizei und das Feuerlöschwesen vom 16. Oktober 1947[^6] mit der Änderung vom 1. April 1954.
+
+###### § 64 Änderung bisherigen Rechts[^7]
+
+###### § 65 Übergangsbestimmungen
+
+<sup>1</sup> Jede Behörde beendet die Verfahren, die beim Inkrafttreten dieses Gesetzes bei ihr anhängig sind, nach den bisher geltenden Bestimmungen. Für den Weiterzug solcher Entscheide gelten die Bestimmungen dieses Gesetzes.
+
+<sup>2</sup> Beiträge gemäss § 51 Abs. 1 Bst. b werden ein Jahr nach Inkrafttreten der Gesetzesänderung vom 29. Januar 2009 im bisherigen Rahmen für die Feuerschau ausbezahlt, auch wenn die Feuerschauer und Feuerschauerinnen die gesetzlichen Anforderungen noch nicht erfüllen. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+###### § 66 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung und unter Vorbehalt von § 65 Abs. 4 am 1. Januar 1995 in Kraft.
 
 GS 25, 39
 
-1
-
-722.21
-b) das Feuerwehrinspektorat.
-3
-Die kantonalen Feuerschutzaufgaben werden von der Gebäudeversiche­
-rung Zug wahrgenommen. *
-§ 4
-Aufsicht
-1
-Die Sicherheitsdirektion übt die Aufsicht über den Vollzug der Feuer­
-schutzgesetzgebung aus. *
-
-1.2. Organisation und Aufgaben der Feuerschutzorgane
-§ 5
-Gemeinderat
-1
-Der Gemeinderat überwacht und vollzieht den Feuerschutz der Gemeinde.
-2
-Er wählt:
-a) die Feuerschutzkommission,
-b) die Feuerschau,
-c) das Feuerwehrkommando.
-3
-Der Regierungsrat legt die Wählbarkeitsvoraussetzungen für die Feuer­
-schauer oder Feuerschauerinnen sowie für das Feuerwehrkommando fest.
-§ 6
-Feuerschutzkommission
-1
-Der Feuerschutzkommission gehören der Kommandant oder die Komman­
-dantin der Gemeindefeuerwehr sowie ein Mitglied des Gemeinderates von
-Amtes wegen an; dieses führt den Vorsitz.
-2
-Sie überwacht die Tätigkeit der Feuerschau sowie der Feuerwehr und be­
-antragt dem Gemeinderat die erforderlichen Massnahmen für eine ausrei­
-chende Löschwasserversorgung.
-§ 7
-Feuerschau
-1
-Mindestens eine Person ist für die gemeindliche Feuerschau verantwort­
-lich.
-2
-Die Feuerschau
-a) bearbeitet zuhanden des Gemeinderates Gesuche, deren Beurteilung
-im gemeindlichen Zuständigkeitsbereich liegt;
-b) führt die entsprechenden Bau­ und Schlusskontrollen durch;
-c) * überprüft periodisch oder auf Weisung der Gebäudeversicherung Zug
-im Einzelfall die Einhaltung der Vorschriften über den vorbeugenden
-Brandschutz und meldet ihre Feststellungen der zuständigen Behörde;
-2
-
-722.21
-d) * überprüft den Vollzug der turnusgemäss durchgeführten Kaminfegear­
-beiten und, soweit notwendig, die Reinigung von Feuerungsanlagen.
-Die Überprüfung kann mit der ordentlichen Brandschutzkontrolle
-durchgeführt werden. Bei Wohnbauten bis zur Hochhausgrenze er­
-folgt eine Überprüfung nur stichprobeweise;
-e) ordnet die Behebung der von den Kaminfegern oder Kaminfegerinnen
-gemeldeten Mängel an.
-§ 8
-Feuerwehr
-1
-Die Feuerwehr ist allgemeine Schadenwehr bei Ereignissen, die rasche
-und grössere Hilfe erfordern.
-2
-Sie leistet unverzüglich Hilfe, insbesondere bei:
-a) Gefährdung von Personen oder Tieren,
-b) Bränden oder Explosionen,
-c) Elementarereignissen,
-d) Ereignissen, welche die Umwelt gefährden oder schädigen.
-§ 9
-Gebäudeversicherung Zug *
-1
-Die im Bereich des Feuerschutzes zu erfüllenden Aufgaben des Kantons
-werden von der Gebäudeversicherung Zug ausgeführt. *
-2
-Die Gebäudeversicherung Zug *
-a) erlässt Weisungen und überwacht den Vollzug der Vorschriften im
-Bereich des vorbeugenden Brandschutzes und des Feuerwehrwesens
-und übt die Aufsicht über die Löschwasserversorgung aus;
-b) * entscheidet bei erhöhter Brandgefahr infolge Trockenheit oder
-Wasserknappheit über vorsorgliche Feuerschutzmassnahmen, insbe­
-sondere über ein Feuerverbot im Freien und ein Verbot zum Abbren­
-nen von Feuerwerk;
-c) entscheidet, welche Betriebe eine eigene Feuerwehr aufzustellen, aus­
-zurüsten und zu unterhalten haben;
-d) koordiniert und überwacht die Ausbildung der Gemeinde­ und
-Betriebsfeuerwehren sowie der Stützpunktfeuerwehr, legt deren
-Grundausrüstung fest und berät sie bei Materialanschaffungen;
-e) * führt Bau­ und Schlusskontrollen in jenen Fällen durch, die es selbst
-beurteilt oder zuhanden der Gemeinden bearbeitet hat. Diese Bau­ und
-Schlusskontrollen können gemeinsam mit der gemeindlichen Feuer­
-schau erfolgen;
-f)
-entscheidet über Gesuche, deren Beurteilung in die kantonale Zustän­
-digkeit fällt;
-3
-
-722.21
-g) * führt Weiterbildungskurse für die gemeindliche Feuerschau durch;
-h) erteilt die Bewilligung zur selbstständigen Ausübung des Kaminfege­
-berufes, sofern die Voraussetzungen erfüllt sind;
-i)
-kann Öffentlichkeitsarbeit leisten.
-3
-Die Gebäudeversicherung Zug ernennt die Feuerwehrinstruktoren oder die
-Feuerwehrinstruktorinnen sowie die Mitglieder des Chemiestabs. Sie unter­
-stehen dem Feuerwehrinspektorat. *
-
-2. Vorbeugender Brandschutz
-2.1. Sorgfalts­ und Duldungspflichten
-§ 10
-Umfang der Sorgfaltspflichten
-1
-Wer mit Feuer, offenen Flammen, Wärme, feuer­ oder explosionsgefährli­
-chen Stoffen sowie mit entsprechenden Geräten umgeht, hat die zur Ver­
-meidung eines Brandes oder einer Explosion notwendige Vorsicht walten
-zu lassen.
-2
-Die Sorgfaltspflicht umfasst insbesondere:
-a) die Information und Instruktion von Personen, für die jemand auf­
-grund seiner persönlichen oder beruflichen Stellung verantwortlich ist;
-b) den Unterhalt von Anlagen und Geräten, die der Brandentdeckung und
-­bekämpfung dienen.
-§ 11
-Persönliche Verantwortung
-1
-Für die Einhaltung baulicher Brandschutzauflagen in Gebäuden, Lagern
-oder Anlagen sind die Eigentümer, für die Einhaltung betrieblicher Aufla­
-gen die Betriebsinhaber verantwortlich.
-2
-Die Auflagen gelten auch für die Rechtsnachfolger.
-§ 12
-Duldungspflicht
-1
-Die Grundeigentümer haben die Erstellung, den Unterhalt und die Benüt­
-zung der erforderlichen Wasserbezugsorte für die Feuerwehr, wie etwa Hy­
-dranten, zu dulden. Auf schutzwürdige Interessen der Betroffenen ist Rück­
-sicht zu nehmen.
-
-4
-
-722.21
-2.2. Brandschutzvorschriften
-§ 13 *
-
-…
-
-§ 14
-Nachweis der brandschutztechnischen Beschaffenheit
-1
-Die Gebäudeversicherung Zug kann verlangen, dass die brandschutztech­
-nische Beschaffenheit von Bauteilen, Stoffen, Waren, technischen Einrich­
-tungen, Apparaten oder Geräten durch eine Prüfung oder ein Gutachten ei­
-ner anerkannten Prüfstelle nachgewiesen wird. *
-
-2.3. Brandschutzbewilligung
-§ 15
-Bewilligungspflicht
-1
-Bewilligungspflichtig sind:
-a) Neu­, An­, Um­ und Ausbauten sowie die Umnutzung von Gebäuden
-oder Gebäudeteilen;
-b) * Betriebe, Anlagen und Einrichtungen, die der Herstellung, Verarbei­
-tung oder Lagerung feuer­ oder explosionsgefährlicher Stoffe und Wa­
-ren dienen.
-c) * …
-2
-Zudem sind Neu­, Um­ und Ausbauten von Feuerungsanlagen bewilli­
-gungspflichtig, ausser es handle sich: *
-a) bei einer Feuerungsanlage um eine Zentralheizung, welche sich in ei­
-nem Heizungsraum befindet. In solchen Fällen untersteht nur der Hei­
-zungsraum der Bewilligungspflicht;
-b) um einzeln installierte und nicht zentral versorgte Holz­, Öl­ oder
-Gasöfen.
-§ 16 *
-Zuständigkeit
-1
-In die gemeindliche Zuständigkeit fällt die Erteilung von Brandschutzbe­
-willigungen für:
-a) Wohnbauten bis zur Hochhausgrenze;
-b) Mischbauten, wenn der Gewerbeanteil nicht mehr als einen Drittel der
-benutzten Fläche ausmacht und nicht eine spezielle Brandgefahr be­
-steht;
-c) land­ und forstwirtschaftliche Bauten;
-d) Fahrnisbauten;
-5
-
-722.21
-e)
-
-Parkhäuser und Einstellräume für Motorfahrzeuge, wenn die Fläche
-insgesamt weniger als 4000 m² beträgt oder die Fläche pro Geschoss
-weniger als 2000 m² ausmacht;
-f)
-Feuerungsanlagen, die der Bewilligungspflicht unterstehen;
-g) Lagerung brennbarer Feststoffe, Flüssigkeiten und Gase.
-2
-Die Gebäudeversicherung Zug ist für die übrigen Brandschutzbewilligun­
-gen zuständig. In diesen Fällen entscheidet sie auch über Bewilligungen ge­
-mäss Abs. 1 Bst. e) bis g). *
-§ 17
-Verfahren
-1
-Die Gemeinde prüft, ob die Vorhaben einer Brandschutzbewilligung be­
-dürfen. Ist dies der Fall, entscheidet sie spätestens mit der Hauptsache
-selbst; in den Fällen gemäss § 16 Abs. 2 überweist sie die Vorhaben unver­
-züglich der Gebäudeversicherung Zug. *
-§ 18
-Missachtung von Brandschutzauflagen
-1
-Bei Missachtung von Brandschutzauflagen ordnet die zuständige Behörde
-auf Kosten der pflichtigen Person entsprechende Massnahmen an.
-
-2.4. Gemeindliche Feuerschau
-§ 19
-Kontrollintervalle
-1
-Der Regierungsrat legt die Kontrollintervalle fest.
-§ 20
-Durchführung
-1
-Die Feuerschau­Kontrolle ist den Personen, in deren Eigentum oder Besitz
-sich das Objekt befindet, rechtzeitig anzuzeigen.
-2
-Diese sind
-a) berechtigt, bei der Kontrolle anwesend zu sein oder sich vertreten zu
-lassen;
-b) verpflichtet, selbst oder durch eine Stellvertretung Zutritt zu den
-Grundstücken, Gebäuden und Räumen zu gewähren und auf Verlan­
-gen Auskunft zu geben.
-§ 21
-Mängel
-1
-Die Feuerschau teilt den Eigentümern festgestellte Mängel schriftlich mit
-und setzt eine Frist zur Behebung.
-6
-
-722.21
-2
-
-Besteht eine unmittelbare Gefahr, ordnet die Feuerschau die notwendigen
-Sofortmassnahmen an.
-3
-Die Feuerschau kontrolliert die Mängelbehebung. Nach unbenützt abge­
-laufener Frist lässt der Gemeinderat die Mängel beheben.
-§ 22
-Berichterstattung
-1
-Der Gemeinderat erstattet der Gebäudeversicherung Zug jährlich Bericht
-über die Feuerschau. *
-§ 23
-Verhältnis zur Gebäudeversicherung Zug *
-1
-Die Gebäudeversicherung Zug kann der gemeindlichen Feuerschau be­
-stimmte Kontrollaufgaben übertragen, wenn organisatorische Vorteile dies
-rechtfertigen. *
-2
-Die Gebäudeversicherung Zug kann selbst oder durch beauftragtes Fach­
-personal Aufgaben der gemeindlichen Feuerschau übernehmen, insbesonde­
-re Kontrollen durchführen. Bei Kontrollen der Gebäudeversicherung Zug in
-der Gemeinde kann ein Mitglied der gemeindlichen Feuerschau beigezogen
-werden. *
-
-2.5. Kaminfegedienst *
-§ 24
-Kontroll­, Reinigungspflicht
-1
-Die Eigentümer und Eigentümerinnen sind verpflichtet, Feuerungsanlagen
-periodisch durch einen Kaminfeger oder eine Kaminfegerin kontrollieren
-und, soweit notwendig, reinigen zu lassen. *
-2
-Im Unterlassungsfall ordnet der Gemeinderat die Ersatzvornahme an.
-3
-Der Regierungsrat setzt die Kontroll­ und Reinigungsintervalle fest.
-§ 25
-Bewilligung zur Berufsausübung
-1
-Kaminfeger oder Kaminfegerinnen bedürfen zur selbstständigen Berufs­
-ausübung einer Bewilligung der Gebäudeversicherung Zug. *
-2
-Die Bewilligung ist vom Nachweis des eidg. Fähigkeitszeugnisses als ge­
-lernte Kaminfegerin oder gelernter Kaminfeger abhängig. *
-3
-Die Gebäudeversicherung Zug veröffentlicht regelmässig im Amtsblatt die
-erteilten Bewilligungen. *
-§ 26 *
-
-…
-7
-
-722.21
-§ 27
-Kaminfegearbeiten *
-1
-Die Kaminfegearbeiten umfassen die *
-a) Kontrolle und, soweit vorgeschrieben, die Reinigung von Feuerungs­
-anlagen;
-b) Meldung von im Rahmen der Kaminfegearbeiten festgestellten Män­
-geln an die Gemeinde;
-c) * Nachführung der Kaminfegehefte.
-
-3. Feuerwehrwesen
-3.1. Organisation
-§ 28
-Gemeindefeuerwehr
-1
-Jede Einwohnergemeinde hat auf ihre Kosten eine den örtlichen Verhält­
-nissen angepasste Feuerwehr zu stellen, auszurüsten und zu unterhalten.
-2
-Gemeinden können mit Zustimmung der Gebäudeversicherung Zug spezi­
-elle Fahrzeuge oder Geräte ausserhalb der Grundausrüstung, die den Feuer­
-wehreinsatz in der Region wesentlich verbessern, gemeinsam beschaffen
-und unterhalten. Die Sicherheitsdirektion kann dies unter den gleichen Vor­
-aussetzungen anordnen. *
-§ 29
-Betriebsfeuerwehr
-1
-Betriebe mit besonderen Risiken können von der Gebäudeversicherung
-Zug verpflichtet werden, auf ihre Kosten eine Betriebsfeuerwehr aufzustel­
-len, auszurüsten und zu unterhalten. *
-§ 30
-Reglement
-1
-Gemeinden und Betriebe mit eigener Feuerwehr erlassen ein Feuerwehr­
-Reglement. Dieses regelt namentlich die Organisation der Feuerwehr, die
-Aufgaben des Feuerwehrkommandos, die Verantwortlichkeiten sowie die
-Rechte und Pflichten der Feuerwehrleute. Das Reglement bedarf der Geneh­
-migung des Regierungsrates.1)
-
-1)
-
-8
-
-Gemäss § 3 DelV (BGS 153.3) genehmigt die Sicherheitsdirektion das Reglement. Vorbe­
-halten bleibt die teilweise Genehmigung resp. Nichtgenehmigung durch den Regierungsrat.
-
-722.21
-§ 31
-Stützpunktfeuerwehr
-1
-Die Freiwillige Feuerwehr der Stadt Zug ist gleichzeitig kantonale Stütz­
-punktfeuerwehr und ­ölwehr. In diesen Belangen unterstützt sie die Feuer­
-wehren im Kanton Zug. *
-2
-Die Freiwillige Feuerwehr der Stadt Zug ist ausserdem kantonale Chemie­
-und Strahlenwehr. *
-3
-Zur fachtechnischen Beratung steht der Stützpunktfeuerwehr der Chemie­
-stab der Gebäudeversicherung Zug zur Verfügung. *
-§ 32
-Alarmierung
-1
-Die Alarmierung der Feuerwehr erfolgt über die zentrale Anlage.
-
-3.2. Aufgaben und Dienstleistungen der Feuerwehr
-§ 33
-Hilfeleistung
-1
-Die Feuerwehr erfüllt die ihr in diesem Gesetz übertragenen Aufgaben.
-2
-Oberstes Ziel der Schadensbekämpfung ist der Schutz von Leib und
-Leben.
-3
-Die Feuerwehr ist zur Hilfeleistung ausserhalb der Gemeinde oder des
-Betriebs verpflichtet.
-§ 34
-Brandwachen
-1
-Nach einem Brand stellt die Feuerwehr nach Ermessen der Einsatzleitung
-eine Brandwache.
-§ 35
-Dienstleistungen
-1
-Der Gemeinderat kann die Feuerwehr zur Hilfe im Verkehrsdienst, bei
-Veranstaltungen, für technische Einsätze und andere Dienstleistungen ein­
-setzen.
-§ 36
-Veränderung des Schadenplatzes
-1
-Nach einem Ereignis ist jede Veränderung des Schadenplatzes ohne die
-ausdrücklichen Bewilligungen der Ermittlungsorgane und der Versicherer
-untersagt.
-
-9
-
-722.21
-§ 37
-Kosten der Hilfe­ und Dienstleistungen
-1
-Die Hilfeleistung der Feuerwehr ist unter Vorbehalt nachfolgender Be­
-stimmungen unentgeltlich.
-2
-Die Kosten für Einsätze der Öl­, Chemie­ und Strahlenwehr stellt die Ge­
-bäudeversicherung Zug der verursachenden Person entsprechend den mass­
-geblichen Bestimmungen in Rechnung. Kann sie nicht ermittelt werden,
-trägt der Kanton die Kosten für den Feuerwehreinsatz. *
-3
-Weigert sich die verursachende Person oder deren Versicherung, die
-Kosten für Einsätze der Öl­, Chemie­ und Strahlenwehr zu übernehmen,
-verfügt und eröffnet die Baudirektion die Kostentragung. *
-4
-Werden Feuerwehren für Dienstleistungen gemäss § 35 eingesetzt, kann
-der Gemeinderat die daraus entstandenen Kosten denjenigen in Rechnung
-stellen, welche die Dienste der Feuerwehr in Anspruch genommen haben.
-§ 38
-Fehl­ oder Falschalarme
-1
-Beruht der Feuerwehreinsatz auf einem Fehl­ oder Falschalarm, kann der
-Gemeinderat unabhängig von einem Verschulden die Kosten des Feuer­
-wehreinsatzes in Rechnung stellen. *
-2
-…*
-§ 39
-Beanspruchung von Sachen Dritter
-1
-Die Feuerwehr kann im Ernstfall und bei Übungen vorübergehend Liegen­
-schaften, Gebäude oder andere Sachen Dritter beanspruchen.
-2
-Die Betroffenen sind von der Einsatzleitung zu benachrichtigen. Bei
-Übungen hat sie die Einsatzleitung vorgängig zu informieren.
-3
-Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen.
-4
-Die Entschädigung für die Beanspruchung von Sachen Dritter regelt der
-Gemeinderat.
-
-3.3. Feuerwehrpflicht
-§ 40
-Feuerwehrpflicht
-1
-Männer und Frauen mit Wohnsitz im Kanton Zug sind feuerwehrpflichtig.
-2
-Die Feuerwehrpflicht beginnt am 1. Januar nach dem erfüllten 20. Alters­
-jahr und endet am 31. Dezember nach dem erfüllten 48. Altersjahr.
-3
-Der Regierungsrat kann das Ende der Feuerwehrpflicht auf das erfüllte 46.
-Altersjahr festsetzen.
-10
-
-722.21
-§ 41
-Befreiung von der Feuerwehrpflicht
-1
-Von der Feuerwehrpflicht befreit
-a) sind werdende Mütter;
-b) ist je Haushalt eine Person, die mindestens ein Kind bis zum vollende­
-ten 16. Altersjahr oder pflegebedürftige Angehörige betreut, soweit
-die Betreuung nicht in Ausübung einer beruflichen Pflicht erfolgt;
-c) sind die wegen körperlicher oder geistiger Gebrechen nicht befähigten
-Personen.
-2
-Der Gemeinderat kann Feuerwehrleute nach mindestens fünfzehn Jahren
-geleisteten Feuerwehrdienstes von der Feuerwehrpflicht befreien.
-§ 42
-Feuerwehrdienst
-1
-Der Gemeinderat bestimmt
-a) die zur Leistung von Feuerwehrdienst notwendige Zahl von Feuer­
-wehrleuten;
-b) wer Feuerwehrdienst leistet, wobei die beruflichen, persönlichen und
-charakterlichen Verhältnisse zu berücksichtigen sind. Er achtet bei
-entsprechenden Bewerbungen und Eignung auf eine angemessene
-Vertretung der Frauen, insbesondere in Kaderpositionen.
-2
-Er kann diese Kompetenzen ganz oder teilweise an die Feuerschutzkom­
-mission delegieren.
-3
-Er kann die Kompetenz gemäss Abs. 1 Bst.b, soweit sie nicht die Ver­
-pflichtung zum Feuerwehrdienst betrifft, auch an eine anerkannte Organisa­
-tion delegieren.
-§ 43
-Ersatzabgabe
-1
-Wer als feuerwehrpflichtige Person nicht Feuerwehrdienst leistet, bezahlt
-in der Wohnsitzgemeinde eine jährliche Ersatzabgabe von hundert Franken.
-2
-Leistet eine Person aus einem Haushalt Feuerwehrdienst, entfällt die
-Ersatzabgabe für die übrigen im Haushalt lebenden feuerwehrpflichtigen
-Personen.
-3
-Der Regierungsrat kann die Ersatzabgabe periodisch der Teuerung anpas­
-sen.
-§ 44
-Bezug der Ersatzabgabe
-1
-Die Gemeinden führen ein Register mit den feuerwehrpflichtigen Personen
-und beziehen jährlich die Ersatzabgabe.
-
-11
-
-722.21
-2
-
-Massgebend für die Berechnung und den Bezug der Ersatzabgabe sind die
-Verhältnisse am 31. Dezember des vorausgehenden Jahres. *
-3
-Wer aktiven Feuerwehrdienst leistet, meldet der Gemeinde auf Aufforde­
-rung hin innert Frist die im gleichen Haushalt lebenden feuerwehrpflichti­
-gen Personen.
-
-3.4. Ausbildung
-§ 45
-Grundsatz
-1
-Gemeinde­ und Betriebsfeuerwehren sowie die Stützpunktfeuerwehr sind
-so auszubilden, dass sie rasch und wirkungsvoll eingesetzt werden können.
-2
-Die Ernennung von Chargierten setzt das erfolgreiche Bestehen der von
-der Gebäudeversicherung Zug vorgeschriebenen Ausbildung voraus. *
-§ 46
-Ausbildung
-1
-Die Gemeinden und Betriebe haben ihre Feuerwehren gemäss den Wei­
-sungen der Gebäudeversicherung Zug aus­ und weiterzubilden. *
-2
-Die Gebäudeversicherung Zug führt insbesondere für Chargierte, Spezia­
-listen oder Spezialistinnen Instruktions­ und Weiterbildungskurse durch.
-Diese sind zum Besuch der vorgeschriebenen Kurse verpflichtet. *
-§ 47
-Stützpunktausbildung
-1
-Die Zusatzausbildung für die Belange der Stützpunktfeuerwehr ist Sache
-der Gebäudeversicherung Zug. *
-
-4. Finanzielles
-§ 48
-Kosten *
-1
-Die Gebäudeversicherung Zug trägt die Kosten des kantonalen Feuer­
-schutzes, insbesondere die Personal­ und Arbeitsplatzkosten. *
-§ 49
-Gebührentarif
-1
-Für Verrichtungen der Gebäudeversicherung Zug im Bereich des kantona­
-len Feuerschutzes erlässt der Regierungsrat den Gebührentarif. Die Gebüh­
-ren fallen in die Kasse der Gebäudeversicherung Zug. *
-
-12
-
-722.21
-§ 50
-Haftung
-1
-Die Gemeinden und Betriebe mit einer Betriebsfeuerwehr haben die Feu­
-erwehrleute gegen Unfall und Krankheit als Folge des Feuerwehreinsatzes
-sowie gegen Ansprüche Dritter genügend zu versichern.
-2
-Sie sind verpflichtet, für die von der Gebäudeversicherung Zug subventio­
-nierten neuen Motorfahrzeuge der Feuerwehr während der ersten sieben
-Jahre seit der Anschaffung eine Vollkasko­ oder eine andere gleichwertige
-Versicherung abzuschliessen. *
-§ 51
-Feuerschutzbeiträge
-1
-Der Regierungsrat legt die Voraussetzungen und die Beiträge fest:
-a) von 10 bis 60 Prozent an die normalen Kosten von Feuerschutzmass­
-nahmen;
-b) * bis 50 Prozent an den jährlich ausgewiesenen Aufwand, der den
-Gemeinden aus der Feuerschau entsteht, sofern diese Arbeiten durch
-Feuerschauer oder Feuerschauerinnen ausgeführt werden, die jährlich
-mindestens 30 Prozent im Bereich der Feuerschau tätig sind.
-2
-Soweit die Freiwillige Feuerwehr der Stadt Zug Stützpunktaufgaben wahr­
-nimmt, bezieht die Stadtgemeinde Zug an die daraus entstehenden Mehr­
-kosten vom Regierungsrat festzulegende Beiträge.
-3
-Die Beiträge übernimmt die Gebäudeversicherung Zug. *
-§ 52
-Verfahren
-1
-Die Gebäudeversicherung Zug prüft die Beitragsgesuche und stellt der Si­
-cherheitsdirektion Antrag. *
-2
-Sind die Voraussetzungen für eine Beitragsleistung erfüllt, sichert die Si­
-cherheitsdirektion den Beitrag zu. *
-3
-Gesuche um Ausrichtung von Feuerschutzbeiträgen sind der Gebäudever­
-sicherung Zug vor Aufnahme der Arbeit am Vorhaben oder vor der An­
-schaffung von Sachen einzureichen. Ausgenommen sind Anschaffungen
-von Verbrauchs­ oder technischem Kleinmaterial. *
-§ 53
-Kürzung von Feuerschutzbeiträgen
-1
-Die Sicherheitsdirektion kürzt die Feuerschutzbeiträge um den Betrag, der
-von Dritten an die beitragsberechtigten Vorhaben oder Anschaffungen ge­
-leistet oder in Aussicht gestellt wird. *
-
-13
-
-722.21
-2
-
-Die Sicherheitsdirektion kürzt die Beiträge ebenfalls, wenn vor der Bei­
-tragszusicherung die Arbeiten am Vorhaben aufgenommen oder Sachen
-angeschafft wurden. *
-§ 54
-Übrige Gebühren
-1
-Die Kosten der Ausrüstung der Öl­, Chemie­ und Strahlenwehr und der für
-sie von der Gebäudeversicherung Zug durchgeführten Kurse trägt der
-Kanton. *
-2
-Die Gebäudeversicherung trägt die Kosten für die Beschaffung und den
-Unterhalt der Alarmierungsanlage. *
-3
-Der Regierungsrat setzt die Abonnementsgebühren fest und überwälzt die­
-se jenen, die auf der Alarmanlage aufgeschaltet sind. *
-§ 55
-Beiträge des Bundes
-1
-Beiträge des Bundes für Feuerwehreinsätze auf dem Nationalstrassenab­
-schnitt des Kantons Zug werden der Gebäudeversicherung Zug überwie­
-sen. *
-§ 56
-Kurskosten, Kursbesoldung
-1
-Soweit die Gemeinden und Betriebe für die Aus­ und Weiterbildung ihrer
-Feuerwehren verantwortlich sind, haben sie die entsprechenden Kosten zu
-tragen und die Kursteilnehmer oder Kursteilnehmerinnen zu entschädigen.
-2
-Führt die Gebäudeversicherung Zug Kurse durch oder ordnet sie den Kurs­
-besuch an, trägt sie die allgemeinen Kurskosten wie die Kosten für die Lo­
-kalmiete, Honorare, Kursunterlagen, Verpflegung. *
-3
-Die Besoldung der Kursteilnehmer oder Kursteilnehmerinnen ist Sache der
-Gemeinden und Betriebe. Die Gebäudeversicherung Zug legt die Mindest­
-besoldung fest, an welche sie einen Beitrag von 50 Prozent leistet. *
-§ 57
-Entschädigungen
-1
-Die Gebäudeversicherung Zug entschädigt die *
-a) Instruktoren oder Instruktorinnen,
-b) Mitglieder des Chemiestabs,
-c) von ihr beauftragten Personen.
-
-14
-
-722.21
-§ 57a *
-Löschbeiträge privater Versicherungsgesellschaften
-1
-Die privaten Versicherungsgesellschaften, die im Kanton Zug Mobiliar ge­
-gen Feuerschaden versichern, leisten Löschbeiträge nach Massgabe der vom
-Regierungsrat, gestützt auf die Empfehlung der Vereinigung Kantonaler
-Feuerversicherungen, festgelegten Ansätze.
-2
-Die Löschbeiträge sind für die Schadenverhütung und Schadenbekämp­
-fung zu verwenden.
-
-5. Rechtspflege
-§ 58
-Grundsatz
-1
-Die Rechtspflege richtet sich nach den Bestimmungen des Gesetzes über
-den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz 1)),
-soweit dieses Gesetz nicht ausdrücklich eine Ausnahme vorsieht.
-§ 59 *
-Einsprache
-1
-Gegen die Erhebung der Ersatzabgabe kann Einsprache gemäss Verwal­
-tungsrechtspflegegesetz2) erhoben werden.
-§ 60 *
-
-…
-
-6. Straf­, Übergangs­ und Schlussbestimmungen
-§ 61
-Strafandrohung
-1
-Widerhandlungen gegen Vorschriften dieses Gesetzes und die dazugehö­
-renden Ausführungsvorschriften werden gemäss Übertretungsstrafgesetz3)
-bestraft, soweit nicht Strafbestimmungen des Bundesrechts Anwendung fin­
-den. *
-2
-Fahrlässigkeit ist strafbar. *
-
-1)
-2)
-3)
-
-BGS 162.1
-BGS 162.1
-BGS 312.1
-
-15
-
-722.21
-§ 62
-Generalklausel
-1
-Wo in der geltenden Gesetzgebung die Feuerpolizei oder das Amt für
-Feuerschutz als kantonale Behörde genannt wird, ist dieser Begriff durch
-«Gebäudeversicherung Zug» zu ersetzen. *
-§ 63
-Aufhebung bisherigen Rechts
-1
-Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Be­
-stimmungen aufgehoben, namentlich das Gesetz über die Feuerpolizei und
-das Feuerlöschwesen vom 16. Oktober 19471) mit der Änderung vom
-1. April 1954.
-§ 64
-
-Änderung bisherigen Rechts2)
-
-§ 65
-Übergangsbestimmungen
-1
-Jede Behörde beendet die Verfahren, die beim Inkrafttreten dieses Geset­
-zes bei ihr anhängig sind, nach den bisher geltenden Bestimmungen. Für
-den Weiterzug solcher Entscheide gelten die Bestimmungen dieses Geset­
-zes.
-2
-Beiträge gemäss § 51 Abs. 1 Bst. b werden ein Jahr nach Inkrafttreten der
-Gesetzesänderung vom 29. Januar 2009 im bisherigen Rahmen für die
-Feuerschau ausbezahlt, auch wenn die Feuerschauer und Feuerschauerinnen
-die gesetzlichen Anforderungen noch nicht erfüllen. *
-3
-…*
-4
-…*
-§ 66
-Inkrafttreten
-1
-Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der
-Kantonsverfassung und unter Vorbehalt von § 65 Abs. 4 am 1. Januar 1995
-in Kraft.
-
-1)
-2)
-
-16
-
-GS 15, 615; GS 17, 119
-Die Änderungen sind in den entsprechenden Erlassen aufgenommen und werden hier nicht
-publiziert.
-
-722.21
-
-Änderungstabelle ­ Nach Beschluss
-Beschluss
-15.12.1994
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-
-Inkrafttreten
-01.01.1995
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-
-Element
-Erlass
-§ 4 Abs. 1
-§ 28 Abs. 2
-§ 52 Abs. 1
-§ 52 Abs. 2
-§ 53 Abs. 1
-§ 53 Abs. 2
-§ 7 Abs. 2, d)
-§ 9 Abs. 2, b)
-§ 9 Abs. 2, e)
-§ 9 Abs. 2, g)
-§ 13
-§ 15 Abs. 1, b)
-§ 15 Abs. 1, c)
-§ 15 Abs. 2
-§ 16
-Titel 2.5.
-§ 24 Abs. 1
-§ 25 Abs. 2
-§ 26
-§ 27
-§ 27 Abs. 1
-§ 27 Abs. 1, c)
-§ 31 Abs. 1
-§ 31 Abs. 2
-§ 37 Abs. 3
-§ 38 Abs. 1
-§ 38 Abs. 2
-§ 44 Abs. 2
-§ 51 Abs. 1, b)
-§ 54 Abs. 2
-§ 54 Abs. 3
-§ 59
-§ 60
-§ 65 Abs. 2
-§ 65 Abs. 3
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-aufgehoben
-geändert
-aufgehoben
-
-GS Fundstelle
-GS 25, 39
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-
-17
-
-722.21
-Beschluss
-29.01.2009
-23.05.2013
-23.05.2013
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-
-18
-
-Inkrafttreten
-01.12.2009
-01.10.2013
-01.10.2013
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-
-Element
-§ 65 Abs. 4
-§ 61 Abs. 1
-§ 61 Abs. 2
-Ingress
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 7 Abs. 2, c)
-§9
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 14 Abs. 1
-§ 16 Abs. 2
-§ 17 Abs. 1
-§ 22 Abs. 1
-§ 23
-§ 23 Abs. 1
-§ 23 Abs. 2
-§ 25 Abs. 1
-§ 25 Abs. 3
-§ 28 Abs. 2
-§ 29 Abs. 1
-§ 31 Abs. 3
-§ 37 Abs. 2
-§ 45 Abs. 2
-§ 46 Abs. 1
-§ 46 Abs. 2
-§ 47 Abs. 1
-§ 48
-§ 48 Abs. 1
-§ 49 Abs. 1
-§ 50 Abs. 2
-§ 51 Abs. 3
-§ 52 Abs. 1
-§ 52 Abs. 3
-§ 54 Abs. 1
-§ 55 Abs. 1
-§ 56 Abs. 2
-§ 56 Abs. 3
-
-Änderung
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 30, 91
-GS 2013/052
-GS 2013/052
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-
-722.21
-Beschluss
-25.08.2016
-25.08.2016
-25.08.2016
-31.08.2017
-31.08.2017
-
-Inkrafttreten
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2015
-01.01.2015
-
-Element
-§ 57 Abs. 1
-§ 57a
-§ 62 Abs. 1
-Ingress
-§ 54 Abs. 2
-
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/059
-GS 2017/059
-
-19
-
-722.21
-
-Änderungstabelle ­ Nach Artikel
-Element
-Erlass
-Ingress
-Ingress
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 4 Abs. 1
-§ 7 Abs. 2, c)
-§ 7 Abs. 2, d)
-§9
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 2, b)
-§ 9 Abs. 2, e)
-§ 9 Abs. 2, g)
-§ 9 Abs. 3
-§ 13
-§ 14 Abs. 1
-§ 15 Abs. 1, b)
-§ 15 Abs. 1, c)
-§ 15 Abs. 2
-§ 16
-§ 16 Abs. 2
-§ 17 Abs. 1
-§ 22 Abs. 1
-§ 23
-§ 23 Abs. 1
-§ 23 Abs. 2
-Titel 2.5.
-§ 24 Abs. 1
-§ 25 Abs. 1
-§ 25 Abs. 2
-§ 25 Abs. 3
-§ 26
-§ 27
-§ 27 Abs. 1
-§ 27 Abs. 1, c)
-
-20
-
-Beschluss
-15.12.1994
-25.08.2016
-31.08.2017
-25.08.2016
-25.08.2016
-22.12.1998
-25.08.2016
-29.01.2009
-25.08.2016
-25.08.2016
-25.08.2016
-29.01.2009
-29.01.2009
-29.01.2009
-25.08.2016
-29.01.2009
-25.08.2016
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-29.01.2009
-29.01.2009
-25.08.2016
-29.01.2009
-25.08.2016
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-
-Inkrafttreten
-01.01.1995
-01.01.2018
-01.01.2015
-01.01.2018
-01.01.2018
-01.01.1999
-01.01.2018
-01.12.2009
-01.01.2018
-01.01.2018
-01.01.2018
-01.12.2009
-01.12.2009
-01.12.2009
-01.01.2018
-01.12.2009
-01.01.2018
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.12.2009
-01.12.2009
-01.01.2018
-01.12.2009
-01.01.2018
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 25, 39
-GS 2017/070
-GS 2017/059
-GS 2017/070
-GS 2017/070
-GS 26, 191
-GS 2017/070
-GS 30, 91
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 2017/070
-GS 30, 91
-GS 2017/070
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 30, 91
-GS 30, 91
-GS 2017/070
-GS 30, 91
-GS 2017/070
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-
-722.21
-Element
-§ 28 Abs. 2
-§ 28 Abs. 2
-§ 29 Abs. 1
-§ 31 Abs. 1
-§ 31 Abs. 2
-§ 31 Abs. 3
-§ 37 Abs. 2
-§ 37 Abs. 3
-§ 38 Abs. 1
-§ 38 Abs. 2
-§ 44 Abs. 2
-§ 45 Abs. 2
-§ 46 Abs. 1
-§ 46 Abs. 2
-§ 47 Abs. 1
-§ 48
-§ 48 Abs. 1
-§ 49 Abs. 1
-§ 50 Abs. 2
-§ 51 Abs. 1, b)
-§ 51 Abs. 3
-§ 52 Abs. 1
-§ 52 Abs. 1
-§ 52 Abs. 2
-§ 52 Abs. 3
-§ 53 Abs. 1
-§ 53 Abs. 2
-§ 54 Abs. 1
-§ 54 Abs. 2
-§ 54 Abs. 2
-§ 54 Abs. 3
-§ 55 Abs. 1
-§ 56 Abs. 2
-§ 56 Abs. 3
-§ 57 Abs. 1
-§ 57a
-§ 59
-§ 60
-§ 61 Abs. 1
-
-Beschluss
-22.12.1998
-25.08.2016
-25.08.2016
-29.01.2009
-29.01.2009
-25.08.2016
-25.08.2016
-29.01.2009
-29.01.2009
-29.01.2009
-29.01.2009
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-29.01.2009
-25.08.2016
-22.12.1998
-25.08.2016
-22.12.1998
-25.08.2016
-22.12.1998
-22.12.1998
-25.08.2016
-29.01.2009
-31.08.2017
-29.01.2009
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-25.08.2016
-29.01.2009
-29.01.2009
-23.05.2013
-
-Inkrafttreten
-01.01.1999
-01.01.2018
-01.01.2018
-01.12.2009
-01.12.2009
-01.01.2018
-01.01.2018
-01.12.2009
-01.12.2009
-01.12.2009
-01.12.2009
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.12.2009
-01.01.2018
-01.01.1999
-01.01.2018
-01.01.1999
-01.01.2018
-01.01.1999
-01.01.1999
-01.01.2018
-01.12.2009
-01.01.2015
-01.12.2009
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.12.2009
-01.12.2009
-01.10.2013
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-geändert
-
-GS Fundstelle
-GS 26, 191
-GS 2017/070
-GS 2017/070
-GS 30, 91
-GS 30, 91
-GS 2017/070
-GS 2017/070
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 30, 91
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 30, 91
-GS 2017/070
-GS 26, 191
-GS 2017/070
-GS 26, 191
-GS 2017/070
-GS 26, 191
-GS 26, 191
-GS 2017/070
-GS 30, 91
-GS 2017/059
-GS 30, 91
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 2017/070
-GS 30, 91
-GS 30, 91
-GS 2013/052
-
-21
-
-722.21
-Element
-§ 61 Abs. 2
-§ 62 Abs. 1
-§ 65 Abs. 2
-§ 65 Abs. 3
-§ 65 Abs. 4
-
-22
-
-Beschluss
-23.05.2013
-25.08.2016
-29.01.2009
-29.01.2009
-29.01.2009
-
-Inkrafttreten
-01.10.2013
-01.01.2018
-01.12.2009
-01.12.2009
-01.12.2009
-
-Änderung
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-
-GS Fundstelle
-GS 2013/052
-GS 2017/070
-GS 30, 91
-GS 30, 91
-GS 30, 91
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 15.12.1994 | 01.01.1995 | Erlass | Erstfassung | GS 25, 39 |
+| 22.12.1998 | 01.01.1999 | § 4 Abs. 1 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 28 Abs. 2 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 52 Abs. 1 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 52 Abs. 2 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 53 Abs. 1 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 53 Abs. 2 | geändert | GS 26, 191 |
+| 29.01.2009 | 01.12.2009 | § 7 Abs. 2, d) | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 9 Abs. 2, b) | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 9 Abs. 2, e) | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 9 Abs. 2, g) | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 13 | aufgehoben | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 15 Abs. 1, b) | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 15 Abs. 1, c) | aufgehoben | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 15 Abs. 2 | eingefügt | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 16 | totalrevidiert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | Titel 2.5. | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 24 Abs. 1 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 25 Abs. 2 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 26 | aufgehoben | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 27 | Titel geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 27 Abs. 1 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 27 Abs. 1, c) | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 31 Abs. 1 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 31 Abs. 2 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 37 Abs. 3 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 38 Abs. 1 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 38 Abs. 2 | aufgehoben | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 44 Abs. 2 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 51 Abs. 1, b) | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 54 Abs. 2 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 54 Abs. 3 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 59 | totalrevidiert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 60 | aufgehoben | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 65 Abs. 2 | geändert | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 65 Abs. 3 | aufgehoben | GS 30, 91 |
+| 29.01.2009 | 01.12.2009 | § 65 Abs. 4 | aufgehoben | GS 30, 91 |
+| 23.05.2013 | 01.10.2013 | § 61 Abs. 1 | geändert | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 61 Abs. 2 | eingefügt | GS 2013/052 |
+| 25.08.2016 | 01.01.2018 | Ingress | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 3 Abs. 2 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 3 Abs. 3 | eingefügt | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 7 Abs. 2, c) | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 9 | Titel geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 9 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 9 Abs. 2 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 9 Abs. 3 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 14 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 16 Abs. 2 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 17 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 22 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 23 | Titel geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 23 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 23 Abs. 2 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 25 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 25 Abs. 3 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 28 Abs. 2 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 29 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 31 Abs. 3 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 37 Abs. 2 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 45 Abs. 2 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 46 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 46 Abs. 2 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 47 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 48 | Titel geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 48 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 49 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 50 Abs. 2 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 51 Abs. 3 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 52 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 52 Abs. 3 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 54 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 55 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 56 Abs. 2 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 56 Abs. 3 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 57 Abs. 1 | geändert | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 57a | eingefügt | GS 2017/070 |
+| 25.08.2016 | 01.01.2018 | § 62 Abs. 1 | geändert | GS 2017/070 |
+| 31.08.2017 | 01.01.2015 | Ingress | geändert | GS 2017/059 |
+| 31.08.2017 | 01.01.2015 | § 54 Abs. 2 | geändert | GS 2017/059 |
+| 26.09.2019 | 01.01.2020 | § 8 Abs. 3 | eingefügt | GS 2019/088 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.12.1994 | 01.01.1995 | Erstfassung | GS 25, 39 |
+| Ingress | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| Ingress | 31.08.2017 | 01.01.2015 | geändert | GS 2017/059 |
+| § 3 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 3 Abs. 3 | 25.08.2016 | 01.01.2018 | eingefügt | GS 2017/070 |
+| § 4 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 7 Abs. 2, c) | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 7 Abs. 2, d) | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 8 Abs. 3 | 26.09.2019 | 01.01.2020 | eingefügt | GS 2019/088 |
+| § 9 | 25.08.2016 | 01.01.2018 | Titel geändert | GS 2017/070 |
+| § 9 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 9 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 9 Abs. 2, b) | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 9 Abs. 2, e) | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 9 Abs. 2, g) | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 9 Abs. 3 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 13 | 29.01.2009 | 01.12.2009 | aufgehoben | GS 30, 91 |
+| § 14 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 15 Abs. 1, b) | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 15 Abs. 1, c) | 29.01.2009 | 01.12.2009 | aufgehoben | GS 30, 91 |
+| § 15 Abs. 2 | 29.01.2009 | 01.12.2009 | eingefügt | GS 30, 91 |
+| § 16 | 29.01.2009 | 01.12.2009 | totalrevidiert | GS 30, 91 |
+| § 16 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 17 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 22 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 23 | 25.08.2016 | 01.01.2018 | Titel geändert | GS 2017/070 |
+| § 23 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 23 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| Titel 2.5. | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 24 Abs. 1 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 25 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 25 Abs. 2 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 25 Abs. 3 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 26 | 29.01.2009 | 01.12.2009 | aufgehoben | GS 30, 91 |
+| § 27 | 29.01.2009 | 01.12.2009 | Titel geändert | GS 30, 91 |
+| § 27 Abs. 1 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 27 Abs. 1, c) | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 28 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 28 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 29 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 31 Abs. 1 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 31 Abs. 2 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 31 Abs. 3 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 37 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 37 Abs. 3 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 38 Abs. 1 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 38 Abs. 2 | 29.01.2009 | 01.12.2009 | aufgehoben | GS 30, 91 |
+| § 44 Abs. 2 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 45 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 46 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 46 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 47 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 48 | 25.08.2016 | 01.01.2018 | Titel geändert | GS 2017/070 |
+| § 48 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 49 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 50 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 51 Abs. 1, b) | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 51 Abs. 3 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 52 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 52 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 52 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 52 Abs. 3 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 53 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 53 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 54 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 54 Abs. 2 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 54 Abs. 2 | 31.08.2017 | 01.01.2015 | geändert | GS 2017/059 |
+| § 54 Abs. 3 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 55 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 56 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 56 Abs. 3 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 57 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 57a | 25.08.2016 | 01.01.2018 | eingefügt | GS 2017/070 |
+| § 59 | 29.01.2009 | 01.12.2009 | totalrevidiert | GS 30, 91 |
+| § 60 | 29.01.2009 | 01.12.2009 | aufgehoben | GS 30, 91 |
+| § 61 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
+| § 61 Abs. 2 | 23.05.2013 | 01.10.2013 | eingefügt | GS 2013/052 |
+| § 62 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
+| § 65 Abs. 2 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 65 Abs. 3 | 29.01.2009 | 01.12.2009 | aufgehoben | GS 30, 91 |
+| § 65 Abs. 4 | 29.01.2009 | 01.12.2009 | aufgehoben | GS 30, 91 |
+
+[^1]: BGS 111.1
+[^2]: Gemäss § 3 DelV (BGS 153.3) genehmigt die Sicherheitsdirektion das Reglement. Vorbehalten bleibt die teilweise Genehmigung resp. Nichtgenehmigung durch den Regierungsrat.
+[^3]: BGS 162.1
+[^4]: BGS 162.1
+[^5]: BGS 312.1
+[^6]: GS 15, 615; GS 17, 119
+[^7]: Die Änderungen sind in den entsprechenden Erlassen aufgenommen und werden hier nicht publiziert.
