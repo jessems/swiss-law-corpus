@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/21263/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "pdf"
 ---
 
 923.1
 Gesetz über die Fischerei (FischG)
-vom 15.05.1979 (Fassung in Kraft getreten am 01.04.2019)
+vom 15.05.1979 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 14. Februar 1973 über die Fischerei;
@@ -554,7 +554,8 @@ d) zur Förderung des Absatzes inländischer Fische;
 e) zur Wiederherstellung und Verbesserung der öffentlichen Fischgewässer;
 f)
 zur Förderung einer der Kenntnis der Pflanzen- und Tierwelt des
-Wassers dienenden Aufklärung.
+Wassers dienenden Aufklärung;
+g) zur Unterstützung der Berufsfischerei.
 6
 
 Fischereiaufsicht
@@ -581,7 +582,6 @@ Widerhandlungen gegen die Fischerei- und die Gewässergesetzgebung, von
 denen sie Kenntnis erhalten, der zuständigen Behörde zu melden; sie haben
 alle nötigen Massnahmen zu ergreifen, um den Tatbestand festzustellen, die
 Schuldigen ausfindig zu machen und weitere Übertretungen zu verhindern.
-
 12
 
 923.1
@@ -790,6 +790,7 @@ Beschluss
 17.05.2017
 17.05.2017
 02.04.2019
+25.06.2020
 
 Berührtes Element
 Erlass
@@ -831,6 +832,7 @@ Art. 45e
 Art. 45
 Art. 45a
 Art. 7 Abs. 1
+Art. 41 Abs. 1, g)
 
 Änderungstyp
 Grunderlass
@@ -872,6 +874,7 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 
 Inkrafttreten
 01.11.1979
@@ -913,6 +916,7 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.04.2019
+01.01.2020
 
 Quelle (ASF seit 2002)
 BL/AGS 1979 f 76 / d 78
@@ -954,29 +958,26 @@ BL/AGS 1997 f 376 / d 383
 2017_043
 2017_043
 2019_023
+2020_087
 
 Inkrafttreten
 01.11.1979
 01.01.2010
 01.01.1992
-01.01.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1979 f 76 / d 78
 2009_099
 BL/AGS 1991 f 448 / d 455
-2002_120
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
 Art. 6
-Art. 6
 
 Änderungstyp
 Grunderlass
-geändert
 geändert
 geändert
 
@@ -984,7 +985,6 @@ Beschluss
 15.05.1979
 11.09.2009
 25.09.1991
-14.11.2002
 
 17
 
@@ -992,6 +992,7 @@ Beschluss
 
 Fischerei – G
 Berührtes Element
+Art. 6
 Art. 6
 Art. 7
 Art. 7 Abs. 1
@@ -1008,6 +1009,7 @@ Art. 35a
 Art. 36
 Art. 36
 Art. 37
+Art. 41 Abs. 1, g)
 Art. 42
 Art. 42
 Art. 43
@@ -1041,10 +1043,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1066,6 +1070,7 @@ geändert
 geändert
 
 Beschluss
+14.11.2002
 12.09.2012
 14.11.2002
 02.04.2019
@@ -1082,6 +1087,7 @@ Beschluss
 31.05.2010
 28.03.2014
 18.12.2009
+25.06.2020
 14.11.2002
 16.12.2003
 28.03.2014
@@ -1105,6 +1111,7 @@ Beschluss
 18
 
 Inkrafttreten
+01.01.2003
 01.01.2014
 01.01.2003
 01.04.2019
@@ -1121,6 +1128,7 @@ Inkrafttreten
 01.01.2011
 01.07.2014
 01.01.2011
+01.01.2020
 01.01.2003
 01.01.2004
 01.07.2014
@@ -1142,6 +1150,7 @@ Inkrafttreten
 01.07.2014
 
 Quelle (ASF seit 2002)
+2002_120
 2012_084
 2002_120
 2019_023
@@ -1158,6 +1167,7 @@ BL/AGS 1983 f 67 / d 69
 2010_066
 2014_034
 2010_004
+2020_087
 2002_120
 2003_188
 2014_034

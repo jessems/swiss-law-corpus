@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/21263/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190068/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "pdf"
 ---
 
 923.1
 Loi sur la pêche (LPêche)
-du 15.05.1979 (version entrée en vigueur le 01.04.2019)
+du 15.05.1979 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 14 décembre 1973 sur la pêche;
@@ -568,7 +568,8 @@ de la surveillance de la pêche, ainsi que des pêcheurs professionnels;
 d) d'encourager l'écoulement du poisson indigène;
 e) de remettre en état et d'améliorer les eaux piscicoles publiques;
 f)
-d'encourager l'information du public dans le domaine de la connaissance de la faune et de la flore aquatiques.
+d'encourager l'information du public dans le domaine de la connaissance de la faune et de la flore aquatiques;
+g) de soutenir la pêche professionnelle.
 6 Surveillance de la pêche
 Art. 42
 Agents
@@ -592,19 +593,17 @@ l'autorité compétente toutes les infractions aux législations sur la pêche e
 les eaux qui parviennent à leur connaissance et de prendre toutes les mesures
 utiles pour établir les faits, identifier les délinquants et prévenir de nouvelles
 infractions.
-2
-Ils ont notamment le droit, en tout temps,
-a) d'inviter les pêcheurs trouvés sans permis à les suivre au poste de police
-le plus proche pour établir leur identité;
+
 12
 
 923.1
 
 Pêche – L
 
-b)
-
-d'exiger des pêcheurs la présentation de leurs engins et du produit de
+Ils ont notamment le droit, en tout temps,
+a) d'inviter les pêcheurs trouvés sans permis à les suivre au poste de police
+le plus proche pour établir leur identité;
+b) d'exiger des pêcheurs la présentation de leurs engins et du produit de
 leur pêche;
 c) d'examiner le contenu des paniers, poches et autres récipients destinés à
 recevoir les poissons capturés;
@@ -623,6 +622,8 @@ prohibés, ainsi que les poissons capturés d'une manière illégale.
 Ils ne peuvent faire usage de la force que si la personne appréhendée leur résiste.
 4
 La garantie de l'inviolabilité du domicile demeure réservée.
+2
+
 Art. 44
 Droits et obligations des agents – Collaboration intercantonale
 1
@@ -814,6 +815,7 @@ Elément touché
 17.05.2017
 17.05.2017
 02.04.2019
+25.06.2020
 
 Acte
 Art. 8
@@ -854,6 +856,7 @@ Art. 45e
 Art. 45
 Art. 45a
 Art. 7 al. 1
+Art. 41 al. 1, g)
 
 Type de
 modification
@@ -896,6 +899,7 @@ introduit
 modifié
 modifié
 modifié
+introduit
 
 Entrée en
 vigueur
@@ -938,13 +942,13 @@ vigueur
 01.08.2017
 01.08.2017
 01.04.2019
+01.01.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.11.1979
-01.01.2010
 
 Source (ROF depuis 2002)
 
@@ -987,30 +991,28 @@ BL/AGS 1997 f 376 / d 383
 2017_043
 2017_043
 2019_023
+2020_087
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 1
 
 Type de
 modification
 acte de base
-modifié
 
 Adoption
 15.05.1979
-11.09.2009
 
 17
 
 BL/AGS 1979 f 76 / d 78
-2009_099
 
 923.1
 
 Pêche – L
 Elément touché
+Art. 1
 Art. 6
 Art. 6
 Art. 6
@@ -1029,6 +1031,7 @@ Art. 35a
 Art. 36
 Art. 36
 Art. 37
+Art. 41 al. 1, g)
 Art. 42
 Art. 42
 Art. 43
@@ -1065,10 +1068,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -1090,6 +1095,7 @@ modifié
 modifié
 
 Adoption
+11.09.2009
 25.09.1991
 14.11.2002
 12.09.2012
@@ -1108,6 +1114,7 @@ Adoption
 31.05.2010
 28.03.2014
 18.12.2009
+25.06.2020
 14.11.2002
 16.12.2003
 28.03.2014
@@ -1132,6 +1139,7 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2010
 01.01.1992
 01.01.2003
 01.01.2014
@@ -1150,6 +1158,7 @@ vigueur
 01.01.2011
 01.07.2014
 01.01.2011
+01.01.2020
 01.01.2003
 01.01.2004
 01.07.2014
@@ -1171,6 +1180,7 @@ vigueur
 01.07.2014
 
 Source (ROF depuis 2002)
+2009_099
 BL/AGS 1991 f 448 / d 455
 2002_120
 2012_084
@@ -1189,6 +1199,7 @@ BL/AGS 1983 f 67 / d 69
 2010_066
 2014_034
 2010_004
+2020_087
 2002_120
 2003_188
 2014_034
