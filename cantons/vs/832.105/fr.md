@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2472/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2572/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant l'assurance-maladie obligatoire et les réductions indi
 
 (OcRIP)
 
-du 16.11.2011 (état 01.01.2019)
+du 16.11.2011 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -80,13 +80,13 @@ ordonne:
 
 <sup>1</sup> Les taux de réduction individuelle des primes sont calculés sur les primes de référence, selon une échelle dégressive établie par le Conseil d'Etat en fonction des revenus. \*
 
-<sup>2</sup> Pour les familles au bénéfice d'une réduction des primes, le subside attribué aux enfants et aux jeunes adultes jusqu'à 20 ans ne peut pas être inférieur à 60 pour cent de la prime moyenne de référence. \*
+<sup>2</sup> Pour les familles au bénéfice d'une réduction des primes, le subside attribué aux enfants et aux jeunes adultes jusqu'à 20 ans ne peut pas être inférieur à 80 pour cent de la prime moyenne de référence. \*
 
-<sup>3</sup> Les jeunes adultes encore en formation, âgés de 21 à 25 ans, au bénéfice d’une réduction des primes inférieure à 60 pour cent, peuvent demander un subside complémentaire à la Caisse de compensation du canton du Valais (ci-après: la Caisse de compensation), jusqu’à concurrence de 60 pour cent de la prime moyenne de référence. \*
+<sup>3</sup> Les jeunes adultes encore en formation, âgés de 21 à 25 ans, au bénéfice d’une réduction des primes inférieure à 50 pour cent, peuvent demander un subside complémentaire à la Caisse de compensation du canton du Valais (ci-après: la Caisse de compensation), jusqu’à concurrence de 50 pour cent de la prime moyenne de référence. \*
 
 <sup>4</sup> Les primes moyennes sont également prises en considération pour les assurés ayant conclu une assurance avec franchise.
 
-<sup>5</sup> Les bénéficiaires des prestations complémentaires à l'AVS/AI et les bénéficiaires de l'aide sociale obtiennent une réduction correspondant aux 100 pour cent de la prime de référence. Le droit à la réduction de prime débute le 1<sup>er</sup> du mois lors duquel la reconnaissance du droit à la prestation complémentaire ou à l'aide sociale a été reconnue. Lorsque la fin du droit à la prestation complémentaire ou à l'aide sociale est communiquée, le droit à la réduction de prime est valable jusqu'à la fin de l'année en cours. \*
+<sup>5</sup> Les bénéficiaires des prestations complémentaires à l'AVS/AI et les bénéficiaires de l'aide sociale obtiennent une réduction correspondant aux 100 pour cent de la prime de référence. Le droit à la réduction de prime débute le 1<sup>er</sup> du mois lors duquel la reconnaissance du droit à la prestation complémentaire ou à l'aide sociale a été reconnue. Lorsque la fin du droit à la prestation complémentaire ou à l'aide sociale est communiquée, le droit à la réduction de prime à 100 pour cent se termine trois mois après la fin du droit à la prestation complémentaire ou à l’aide sociale, mais au plus tard à la fin de l’année en cours. \*
 
 <sup>6</sup> La réduction individuelle de primes ne peut excéder le montant de la prime effective de l'assurance-maladie obligatoire des soins.
 
@@ -102,7 +102,7 @@ ordonne:
 
 <sup>1</sup> Le revenu déterminant le droit au subside est basé sur le revenu net avant les déductions personnelles (chiffre 2400) tel qu'il ressort du bordereau d'impôt de la période fiscale qui précède de deux ans l'année pour laquelle une réduction individuelle de primes est envisagée (année x - 2 ans), auquel: \*
 
-- a) \* s'ajoutent les cinq pour cent de la fortune revalorisée nette, les cotisations à des formes reconnues de prévoyance individuelle liée (pilier 3a) jusqu'à concurrence du montant maximal admis pour les salariés, les éléments de revenus et de fortune acquis à l'étranger ainsi que les revenus de la fortune immobilière négatifs;
+- a) \* s'ajoutent les cinq pour cent de la fortune revalorisée nette, les cotisations à des formes reconnues de prévoyance individuelle liée (pilier 3a) jusqu'à concurrence du montant maximal admis pour les salariés, les éléments de revenus et de fortune acquis à l'étranger, les revenus de la fortune immobilière négatifs ainsi que les pertes commerciales non absorbées d’une activité indépendante;
 - b) \* se déduisent les pensions alimentaires versées en vertu du droit de la famille ou d'une convention ainsi que les prestations en capital reçues.
 
 <sup>1<sup>bis</sup></sup> … \*
@@ -145,7 +145,9 @@ ordonne:
 
 <sup>2</sup> La situation familiale déterminante est celle qui prévaut au 31 décembre précédant l'année pour laquelle une réduction individuelle de primes est envisagée.
 
-<sup>3</sup> Les changements dans la situation familiale ou personnelle intervenant en cours d'année sont pris en compte l'année suivante.
+<sup>2<sup>bis</sup></sup> En dérogation à l’alinéa 2, la nouvelle situation familiale est prise en compte dès le début du mois de la naissance ou de l’adoption d’un enfant. \*
+
+<sup>3</sup> Les changements dans la situation familiale ou personnelle intervenant en cours d'année sont pris en compte l'année suivante. Demeure réservé l’alinéa 2<sup>bis</sup>. \*
 
 <sup>4</sup> Si, lors de la notification du droit à une réduction individuelle des primes, le revenu pris en compte a augmenté de façon essentielle et durable l'année précédente, par exemple pour les personnes entamant une activité lucrative à l'issue d'une formation, le droit à la réduction de primes est examiné d'après la période fiscale qui précède l'année du subside (année x - 1 an). \*
 
@@ -349,6 +351,12 @@ RCV BO/Abl. 48/2011
 | 07.11.2018 | 01.01.2019 | Art. 19 al. 3 | modifié | RO/AGS 2018-065 |
 | 07.11.2018 | 01.01.2019 | Art. 19 al. 4 | modifié | RO/AGS 2018-065 |
 | 07.11.2018 | 01.01.2019 | Art. 19 al. 5 | introduit | RO/AGS 2018-065 |
+| 13.11.2019 | 01.01.2020 | Art. 6 al. 2 | modifié | RO/AGS 2019-093 |
+| 13.11.2019 | 01.01.2020 | Art. 6 al. 3 | modifié | RO/AGS 2019-093 |
+| 13.11.2019 | 01.01.2020 | Art. 6 al. 5 | modifié | RO/AGS 2019-093 |
+| 13.11.2019 | 01.01.2020 | Art. 8 al. 1, a) | modifié | RO/AGS 2019-093 |
+| 13.11.2019 | 01.01.2020 | Art. 10 al. 2<sup>bis</sup> | introduit | RO/AGS 2019-093 |
+| 13.11.2019 | 01.01.2020 | Art. 10 al. 3 | modifié | RO/AGS 2019-093 |
 
 # Tableau des modifications par disposition
 
@@ -364,11 +372,15 @@ RCV BO/Abl. 48/2011
 | Art. 6 al. 1 | 19.02.2014 | 01.01.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 6 al. 2 | 19.02.2014 | 01.01.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 6 al. 2 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
+| Art. 6 al. 2 | 13.11.2019 | 01.01.2020 | modifié | RO/AGS 2019-093 |
 | Art. 6 al. 3 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
+| Art. 6 al. 3 | 13.11.2019 | 01.01.2020 | modifié | RO/AGS 2019-093 |
 | Art. 6 al. 5 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
+| Art. 6 al. 5 | 13.11.2019 | 01.01.2020 | modifié | RO/AGS 2019-093 |
 | Art. 8 al. 1 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 8 al. 1 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 8 al. 1, a) | 18.09.2013 | 01.01.2014 | introduit | BO/Abl. 39/2013 |
+| Art. 8 al. 1, a) | 13.11.2019 | 01.01.2020 | modifié | RO/AGS 2019-093 |
 | Art. 8 al. 1, b) | 18.09.2013 | 01.01.2014 | introduit | BO/Abl. 39/2013 |
 | Art. 8 al. 1<sup>bis</sup> | 22.10.2014 | 01.01.2015 | introduit | BO/Abl. 44/2014 |
 | Art. 8 al. 1<sup>bis</sup> | 02.11.2016 | 01.01.2017 | abrogé | BO/Abl. 46/2016 |
@@ -383,6 +395,8 @@ RCV BO/Abl. 48/2011
 | Art. 9 al. 5, a) | 02.11.2016 | 01.01.2017 | introduit | BO/Abl. 46/2016 |
 | Art. 9 al. 5, b) | 02.11.2016 | 01.01.2017 | introduit | BO/Abl. 46/2016 |
 | Art. 9 al. 6 | 02.11.2016 | 01.01.2017 | modifié | BO/Abl. 46/2016 |
+| Art. 10 al. 2<sup>bis</sup> | 13.11.2019 | 01.01.2020 | introduit | RO/AGS 2019-093 |
+| Art. 10 al. 3 | 13.11.2019 | 01.01.2020 | modifié | RO/AGS 2019-093 |
 | Art. 10 al. 4 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 10 al. 5 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 10 al. 5 | 22.10.2014 | 01.01.2015 | modifié | BO/Abl. 44/2014 |

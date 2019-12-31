@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "de"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2472/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2572/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die obligatorische Krankenversicherung und die individuellen
 
 (VüIPV)
 
-vom 16.11.2011 (Stand 01.01.2019)
+vom 16.11.2011 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -80,13 +80,13 @@ verordnet:
 
 <sup>1</sup> Die Prozentsätze der individuellen Prämienverbilligung werden auf Grundlage der Referenzprämie gemäss einer vom Staatsrat festgelegten degressiven Einkommensskala berechnet. \*
 
-<sup>2</sup> Für Familien, denen eine Prämienverbilligung gewährt wird, liegt die finanzielle Unterstützung an Kinder und junge Erwachsene bis 20 Jahren nicht unter 60 Prozent der durchschnittlichen Referenzprämie. \*
+<sup>2</sup> Für Familien, denen eine Prämienverbilligung gewährt wird, liegt die finanzielle Unterstützung an Kinder und junge Erwachsene bis 20 Jahren nicht unter 80 Prozent der durchschnittlichen Referenzprämie. \*
 
-<sup>3</sup> Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung befinden und denen eine Prämienverbilligung von weniger als 60 Prozent gewährt wird, können bei der Ausgleichskasse des Kantons Wallis (nachfolgend: Ausgleichskasse) zusätzliche finanzielle Unterstützung bis zu 60 Prozent der durchschnittlichen Referenzprämie beantragen. \*
+<sup>3</sup> Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung befinden und denen eine Prämienverbilligung von weniger als 50 Prozent gewährt wird, können bei der Ausgleichskasse des Kantons Wallis (nachfolgend: Ausgleichskasse) zusätzliche finanzielle Unterstützung bis zu 50 Prozent der durchschnittlichen Referenzprämie beantragen. \*
 
 <sup>4</sup> Die Durchschnittsprämien gelten auch für Versicherte, die eine Versicherung mit Franchise abgeschlossen haben.
 
-<sup>5</sup> Empfängern von AHV/IV-Ergänzungsleistungen und Sozialhilfeempfängern wird eine Prämienverbilligung gewährt, die 100 Prozent der Referenzprämie entspricht. Das Anrecht auf Prämienverbilligung beginnt ab dem ersten Tag des Monats, nachdem die Ergänzungsleistungen oder Sozialhilfe anerkannt wurden. Falls das Anrecht auf Ergänzungsleistungen oder Sozialhilfe beendet wird, bleibt das Anrecht auf Prämienverbilligung bis zum Ende des laufenden Jahres gültig. \*
+<sup>5</sup> Empfängern von AHV/IV-Ergänzungsleistungen und Sozialhilfeempfängern wird eine Prämienverbilligung gewährt, die 100 Prozent der Referenzprämie entspricht. Das Anrecht auf Prämienverbilligung beginnt ab dem ersten Tag des Monats, nachdem die Ergänzungsleistungen oder Sozialhilfe anerkannt wurden. Bei Bekanntgabe des Endes des Anrechts auf Ergänzungsleistungen oder Sozialhilfe, erlischt das Anrecht auf eine 100-prozentige Prämienverbilligung drei Monate nach Beendigung des Anrechts auf Ergänzungsleistungen oder Sozialhilfe, spätestens jedoch am Ende des laufenden Jahres. \*
 
 <sup>6</sup> Die individuelle Prämienverbilligung darf die tatsächliche obligatorische Krankenversicherungsprämie nicht überschreiten.
 
@@ -102,7 +102,7 @@ verordnet:
 
 <sup>1</sup> Das massgebende Einkommen für eine Gewährung der finanziellen Unterstützung entspricht dem Nettoeinkommen vor den persönlichen Abzügen (Ziffer 2400) der Steuerrechnung. Dabei wird die Steuerperiode berücksichtigt, die zwei Jahre vor dem Jahr liegt, für welches eine individuelle Prämienverbilligung angestrebt wird (Jahr x - 2 Jahre). Zum Einkommen werden: \*
 
-- a) \* fünf Prozent des eingeschätzten Nettovermögens sowie die Beiträge für die verschiedenen, anerkannten individuellen Altersvorsorgen (3. Säule) bis zum Maximalbetrag des Angestelltenlohns, den im Ausland erworbenen Einkommens- und Vermögenselementen sowie der negativen Einkommen aus Liegenschaften dazugerechnet;
+- a) \* fünf Prozent des eingeschätzten Nettovermögens sowie die Beiträge für die verschiedenen, anerkannten individuellen Altersvorsorgen (3. Säule) bis zum Maximalbetrag des Angestelltenlohns, den im Ausland erworbenen Einkommens- und Vermögenselementen, der negativen Einkommen aus Liegenschaften sowie der nicht verrechneten Verluste einer selbstständigen Erwerbstätigkeit dazugerechnet;
 - b) \* die aufgrund des Familienrechts oder einer Vereinbarung bezahlten Unterhaltsbeiträge sowie die erhaltenen Kapitalleistungen abgezogen.
 
 <sup>1<sup>bis</sup></sup> … \*
@@ -145,7 +145,9 @@ verordnet:
 
 <sup>2</sup> Massgebend ist das familiäre Verhältnis am 31. Dezember des Vorjahres, für welche eine individuelle Prämienverbilligung angestrebt wird.
 
-<sup>3</sup> Während des Jahres eingetretene Änderungen der familiären oder persönlichen Verhältnisse werden im folgenden Jahr berücksichtigt.
+<sup>2<sup>bis</sup></sup> Abweichend zu Absatz 2 wird die neue familiäre Situation ab Beginn des Monats, in dem ein Kind geboren oder adoptiert wird, berücksichtigt. \*
+
+<sup>3</sup> Während des Jahres eingetretene Änderungen der familiären oder persönlichen Verhältnisse werden im folgenden Jahr berücksichtigt. Vorbehalten bleibt Absatz 2<sup>bis</sup>. \*
 
 <sup>4</sup> Wenn sich seit der Mitteilung der Gewährung der individuellen Prämienverbilligung das massgebende Einkommen gegenüber dem vorangegangenen Jahr wesentlich und dauernd erhöht hat, beispielsweise bei Personen, die nach einer Ausbildung erwerbstätig werden, wird die Gewährung einer Prämienverbilligung aufgrund der Steuerperiode berechnet, die dem Jahr der finanziellen Unterstützung vorangeht (Jahr X - 1 Jahr). \*
 
@@ -349,6 +351,12 @@ CSW BO/Abl. 48/2011
 | 07.11.2018 | 01.01.2019 | Art. 19 Abs. 3 | geändert | RO/AGS 2018-065 |
 | 07.11.2018 | 01.01.2019 | Art. 19 Abs. 4 | geändert | RO/AGS 2018-065 |
 | 07.11.2018 | 01.01.2019 | Art. 19 Abs. 5 | eingefügt | RO/AGS 2018-065 |
+| 13.11.2019 | 01.01.2020 | Art. 6 Abs. 2 | geändert | RO/AGS 2019-093 |
+| 13.11.2019 | 01.01.2020 | Art. 6 Abs. 3 | geändert | RO/AGS 2019-093 |
+| 13.11.2019 | 01.01.2020 | Art. 6 Abs. 5 | geändert | RO/AGS 2019-093 |
+| 13.11.2019 | 01.01.2020 | Art. 8 Abs. 1, a) | geändert | RO/AGS 2019-093 |
+| 13.11.2019 | 01.01.2020 | Art. 10 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2019-093 |
+| 13.11.2019 | 01.01.2020 | Art. 10 Abs. 3 | geändert | RO/AGS 2019-093 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -364,11 +372,15 @@ CSW BO/Abl. 48/2011
 | Art. 6 Abs. 1 | 19.02.2014 | 01.01.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 6 Abs. 2 | 19.02.2014 | 01.01.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 6 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
+| Art. 6 Abs. 2 | 13.11.2019 | 01.01.2020 | geändert | RO/AGS 2019-093 |
 | Art. 6 Abs. 3 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
+| Art. 6 Abs. 3 | 13.11.2019 | 01.01.2020 | geändert | RO/AGS 2019-093 |
 | Art. 6 Abs. 5 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
+| Art. 6 Abs. 5 | 13.11.2019 | 01.01.2020 | geändert | RO/AGS 2019-093 |
 | Art. 8 Abs. 1 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 8 Abs. 1 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 8 Abs. 1, a) | 18.09.2013 | 01.01.2014 | eingefügt | BO/Abl. 39/2013 |
+| Art. 8 Abs. 1, a) | 13.11.2019 | 01.01.2020 | geändert | RO/AGS 2019-093 |
 | Art. 8 Abs. 1, b) | 18.09.2013 | 01.01.2014 | eingefügt | BO/Abl. 39/2013 |
 | Art. 8 Abs. 1<sup>bis</sup> | 22.10.2014 | 01.01.2015 | eingefügt | BO/Abl. 44/2014 |
 | Art. 8 Abs. 1<sup>bis</sup> | 02.11.2016 | 01.01.2017 | aufgehoben | BO/Abl. 46/2016 |
@@ -383,6 +395,8 @@ CSW BO/Abl. 48/2011
 | Art. 9 Abs. 5, a) | 02.11.2016 | 01.01.2017 | eingefügt | BO/Abl. 46/2016 |
 | Art. 9 Abs. 5, b) | 02.11.2016 | 01.01.2017 | eingefügt | BO/Abl. 46/2016 |
 | Art. 9 Abs. 6 | 02.11.2016 | 01.01.2017 | geändert | BO/Abl. 46/2016 |
+| Art. 10 Abs. 2<sup>bis</sup> | 13.11.2019 | 01.01.2020 | eingefügt | RO/AGS 2019-093 |
+| Art. 10 Abs. 3 | 13.11.2019 | 01.01.2020 | geändert | RO/AGS 2019-093 |
 | Art. 10 Abs. 4 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 10 Abs. 5 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 10 Abs. 5 | 22.10.2014 | 01.01.2015 | geändert | BO/Abl. 44/2014 |
