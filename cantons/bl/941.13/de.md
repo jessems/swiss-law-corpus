@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.13"
 title: "Verordnung über die Pflegeheimliste"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/17894/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/17895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4170"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Pflegeheimliste
-Vom 5. Dezember 1995 (Stand 1. Januar 2018)
+Vom 5. Dezember 1995 (Stand 1. Januar 2020)
 
 Der Regierungsrat,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
@@ -25,10 +25,10 @@ beschliesst:
 § 1
 Pflegeheimliste *
 1
-Die stationären Pflegeeinrichtungen, welche gestützt auf Art. 39 Absatz 3 des
+Die stationären Pflegeeinrichtungen, welche gestützt auf Art. 39 Abs. 3 des
 Bundesgesetzes vom 18. März 19943) über die Krankenversicherung sowie auf
-§ 34 des Altersbetreuungs- und Pflegegesetzes vom 16. November 2017 4) zur
-Abrechnung von Pflegeleistungen zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind, werden in den Anhängen I und II aufgeführt. *
+§ 34 des Altersbetreuungs- und Pflegegesetzes vom 16. November 20174) zur
+Abrechnung von Pflegeleistungen zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind, werden in den Anhängen 1, 2 und 3 aufgeführt. *
 § 2*
 
 …
@@ -194,6 +194,46 @@ aufgehoben
 
 GS 2018.020
 
+17.12.2019
+
+01.01.2020
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2019.080
+
+17.12.2019
+
+01.01.2020
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2019.080
+
+17.12.2019
+
+01.01.2020
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2019.080
+
+17.12.2019
+
+01.01.2020
+
+Anhang 3
+
+eingefügt
+
+GS 2019.080
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.345
@@ -252,6 +292,16 @@ GS 2018.020
 geändert
 
 GS 2018.020
+
+§ 1 Abs. 1
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.080
 
 §2
 
@@ -313,6 +363,16 @@ Inhalt geändert
 
 GS 2017.082
 
+Anhang 1
+
+17.12.2019
+
+01.01.2020
+
+Name und Inhalt geändert
+
+GS 2019.080
+
 Anhang 2
 
 15.03.2016
@@ -333,15 +393,35 @@ Inhalt geändert
 
 GS 2017.082
 
+Anhang 2
+
+17.12.2019
+
+01.01.2020
+
+Name und Inhalt geändert
+
+GS 2019.080
+
+Anhang 3
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.080
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.345
 
+Anhang zu SGS 941.13, Stand 01.01.2020
+
 1
 
-Anhang zu SGS 854.13, Stand 01.01.2018
-
-Anhang I1
+Anhang 1 1: Bewilligte Betten in Alters- und Pflegeheimen
 
 Institution
 
@@ -360,15 +440,19 @@ Aesch
 
 24
 
+Alterszentrum Am Bachgraben
+
 Allschwil
 
-290
+214
 
-197
+140
+
+Adullam Spital und Pflegezentren 2
 
 Basel
 
-15
+30
 
 Stiftung Landruhe
 
@@ -376,29 +460,15 @@ Arlesheim
 
 30
 
-Stiftung Obesunne
-
 Arlesheim
 
 122
 
 29
 
-Stiftung Alters- und Pflegeheime Binningen /
-Zentrum Langmatten
-
 Binningen
 
-103
-
-23
-
-Stiftung Alters- und Pflegeheime Binningen /
-Zentrum Schlossacker4
-
-Binningen
-
-72
+175
 
 24
 
@@ -411,20 +481,17 @@ Binningen
 29
 
 Alterszentrum Birsfelden
+Wohn- und Pflegeheim Am Weiher
 
 Birsfelden
+Bubendorf
 
 170
+21
 
 26
 
-Wohn- und Pflegeheim Am Weiher
-
-Bubendorf
-
-21
-
-Stiftung Eben-Ezer, begleitet wohnen im Alter
+Dahay AG, gepflegt wohnen im Alter
 
 Frenkendorf
 
@@ -440,11 +507,12 @@ Füllinsdorf
 
 26
 
-Altersheimstiftung Bürgergemeinde Gelterkinden «zum eibach»
-
-Gelterkinden
+Altersheimstiftung Bürgergemeinde Gelterkinden Gelterkinden
+«zum eibach»
 
 84
+
+4
 
 Rosengarten Seniorenzentrum Laufental
 
@@ -474,7 +542,7 @@ Pflegezentrum Brunnmatt
 
 Liestal
 
-70
+74
 
 15
 
@@ -487,9 +555,8 @@ Liestal
 
 24
 
-Wohn- und Pflegezentrum Rebgarten/Tertianum
-Liestal
-AG5
+Wohn- und Pflegezentrum Rebgarten/Tertianum Liestal
+AG
 
 40
 
@@ -501,19 +568,19 @@ Münchenstein
 
 74
 
+Alters- und Pflegeheim Zum Park
+
 Muttenz
 
 138
 
 19
 
-Alters- und Pflegeheim Käppeli
+Alters- und Pflegeheim Käppeli 5
 
 Muttenz
 
 67
-
-Gritt Seniorenzentrum Waldenburgertal
 
 Niederdorf
 
@@ -521,19 +588,21 @@ Niederdorf
 
 26
 
-DREILINDEN, leben und wohnen im Alter7
-
 Oberwil
 
 176
 
 28
 
+Zentrum Ergolz 7
+
 Ormalingen
 
 107
 
-35
+55
+
+Alters- und Pflegeheim Madle
 
 Pratteln
 
@@ -541,33 +610,28 @@ Pratteln
 
 14
 
+Alters- und Pflegeheim Nägelin-Stiftung 8
+
 Pratteln
 
 59
 
 9
 
+Senevita Sonnenpark AG
+
 Pratteln
 
-48
+50
 
-24
+25
 
-Alterszentrum Am Bachgraben2
-Adullam Spital und Pflegezentren
+Stiftung Obesunne
+Stiftung Alters- und Pflegeheime Binningen
 
-3
+Gritt Seniorenzentrum Waldenburgertal
+DREILINDEN, leben und wohnen im Alter
 
-Alters- und Pflegeheim Zum Park
-6
-
-8
-
-Zentrum Ergolz
-
-Alters- und Pflegeheim Madle
-Alters- und Pflegeheim Nägelin-Stiftung
-Senevita Sonnenpark AG
 1
 2
 3
@@ -576,23 +640,23 @@ Senevita Sonnenpark AG
 6
 7
 8
-9
 
-9
+6
 
-Fassung vom 19. Dezember 2017 (GS 2017.082), in Kraft seit 1. Januar 2018.
-216 Betten in Betrieb.
+3
+
+Fassung vom 17. Dezember 2019 (GS 2019.080), in Kraft seit 1. Januar 2020.
 Gemäss Leistungsvereinbarung mit Gemeinde Allschwil.
-24 Betten Psychogeriatrie (ehemals Psychiatrie Baselland).
-Nimmt Betrieb 2019 auf.
+Davon werden 32 Betten als Gerontopsychiatriebetten betrieben (ehemals 24 Betten Psychiatrie Baselland).
+Integratives Pflegekonzept, Menschen mit einer demenziellen Erkrankung werden aufgenommen.
 Durchmischte Abteilungen, Demenz nicht mehr separat.
 Theoretisch weitere 40 Betten als Demenzbetten nutzbar.
-105 Betten davon 45 Demenzbetten in Betrieb.
+103 Betten in Betrieb für Daueraufenthalt, zusätzlich 4 Betten für Ferienzimmer (Entlastungsangebote).
 Inkl. 2 Ferienbetten.
 
-2
+Anhang zu SGS 941.13, Stand 01.01.2020
 
-Anhang zu SGS 854.13, Stand 01.01.2018
+2
 
 Alters- und Pflegeheim Moosmatt
 
@@ -600,7 +664,9 @@ Reigoldswil
 
 67
 
-10
+Reinach/Aesch
+
+88
 
 Seniorenzentrum Aumatt
 
@@ -610,7 +676,7 @@ Reinach
 
 29
 
-Mülimatt Sissach, Zentrum für Pflege und Betreuung1
+Mülimatt Sissach, Zentrum für Pflege und Betreuung 10
 
 Sissach
 
@@ -618,11 +684,11 @@ Sissach
 
 24
 
-Stiftung Blumenrain2
+Stiftung Blumenrain 11
 
 Therwil
 
-133
+138
 
 21
 
@@ -634,23 +700,31 @@ Thürnen
 
 13
 
-3278
+3'316
 
-809
+750
+
+Senevita, Projekt auf dem Stöcklin-Areal
 
 Total
 
+9
+
+Geplante Eröffnung Anfang 2023.
+
+10 140 Betten in Betrieb.
+
+11 14 Plätze in Pflegewohnung Ettingen.
+
+9
+
+10
+
+Anhang zu SGS 941.13, Stand 01.01.2020
+
 1
-2
 
-142 Betten in Betrieb.
-42 Demenzbetten ab 1. September 2018
-
-1
-
-Anhang zu SGS 854.13, Stand 01.01.2018
-
-Anhang II1
+Anhang 2 1: Bewilligte Betten in Spitälern (Langzeitpflege)
 Kliniken und Spitäler
 
 Ort
@@ -661,7 +735,7 @@ Psychiatrie Baselland
 
 Liestal
 
-24
+12
 
 Kantonsspital Baselland
 
@@ -669,20 +743,40 @@ Bruderholz, Laufen, Liestal
 
 10
 
+Hospiz im Park 2
+
 Arlesheim
 
 3
-
-Hospiz im Park
-
-2
 
 Total
 
 1
 2
 
-Fassung vom 19. Dezember 2017 (GS 2017.082), in Kraft seit 1. Januar 2018.
-2 Betten in Betrieb.
+Fassung vom 17. Dezember 2019 (GS 2019.080), in Kraft seit 1. Januar 2020.
+2 Betten in Betrieb
 
-37
+25
+
+Anhang zu SGS 941.13, Stand 01.01.2020
+
+1
+
+Anhang 3 1: Bewilligte Betten in Behinderteneinrichtungen (Langzeitpflege, Heime mit
+Anerkennung nach dem Behindertenhilfegesetz (SGS 853) gemäss Altersbetreuungs- und
+Pflegegesetz (SGS 941 § 34 Abs.3))
+
+Behinderteneinrichtungen
+
+Ort
+
+Total
+
+1
+
+Fassung vom 17. Dezember 2019 (GS 2019.080), in Kraft seit 1. Januar 2020.
+
+bewilligte Betten
+
+0
