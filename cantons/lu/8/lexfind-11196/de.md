@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "8"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/59165/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/59166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11196"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 8
 Verordnung
 zum Einführungsgesetz zum Bundesgesetz über die
 Ausländerinnen und Ausländer und zum Asylgesetz
-vom 27. November 2009 (Stand 1. Januar 2015)
+vom 27. November 2009 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 1 Absatz 2 des Organisationsgesetzes vom 13. Mai 1995 1, § 27 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer vom
@@ -62,6 +62,11 @@ Das Amt für Migration ist die zuständige kantonale Behörde gemäss AuG und As
 sowie gemäss deren Ausführungserlassen, soweit nicht ausdrücklich eine andere Behörde als zuständig bezeichnet ist.
 1
 
+2
+
+Die von der Dienststellenleitung bezeichneten Fachbearbeiterinnen und Fachbearbeiter
+der zuständigen Abteilung erheben bei Widerhandlungen gegen eidgenössisches Ausländer- und Asylrecht, die sie bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, wie die Luzerner Polizei Ordnungsbussen. *
+
 § 2a *
 
 Ansprechstelle für Integrationsfragen
@@ -74,9 +79,6 @@ und Gesellschaft.
 § 3
 
 Gemeinde
-
-1
-
 Die Gemeinde
 a.
 führt eine Kontrolle über die Ausländerinnen und Ausländer, die sich in der
@@ -86,6 +88,7 @@ sorgt dafür, dass sich die Ausländerinnen und Ausländer rechtzeitig anmelden 
 ihre Ausweisschriften erneuern, soweit keine besonderen Regelungen bestehen,
 c.
 unterstützt das Amt für Migration mit Abklärungen und zeigt ihm Widerhandlungen gegen die Vorschriften des Ausländerrechts und des Asylrechts an.
+1
 
 2 Verfahren
 § 4
@@ -98,8 +101,16 @@ anzumelden.
 § 5
 1
 
+6
+
 Einreichung der Gesuche
 Gesuche für eine Anwesenheitsbewilligung sind dem Amt für Migration einzureichen.
+
+SRL Nr. 7
+
+Nr. 8
+
+3
 
 § 6
 
@@ -108,14 +119,6 @@ Bei der Behandlung von Gesuchen ist dem gesamten volkswirtschaftlichen Interesse
 sowie den wirtschaftlichen Besonderheiten und Bedürfnissen innerhalb der einzelnen
 Erwerbszweige und Regionen Rechnung zu tragen.
 1
-
-6
-
-SRL Nr. 7
-
-Nr. 8
-
-3
 
 § 7
 1
@@ -155,11 +158,6 @@ Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG) 
 24. Oktober 20077 und dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 19828.
 1
 
-2
-
-Die Gebühren für ein kantonales Verfahren dürfen die Höchstansätze von Artikel 8 der
-Gebührenverordnung AuG nicht übersteigen.
-
 7
 8
 
@@ -169,6 +167,11 @@ SRL Nr. 681
 4
 
 Nr. 8
+
+2
+
+Die Gebühren für ein kantonales Verfahren dürfen die Höchstansätze von Artikel 8 der
+Gebührenverordnung AuG nicht übersteigen.
 
 § 10
 
@@ -235,6 +238,7 @@ Nr. 8
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 2 Abs. 2
 § 2a
 § 10 Abs. 2, b.
 § 10 Abs. 2, d.
@@ -243,6 +247,7 @@ Erlass
 
 Beschlussdatum
 27.11.2009
+26.11.2019
 06.07.2010
 09.12.2014
 01.05.2012
@@ -251,6 +256,7 @@ Beschlussdatum
 
 Inkrafttreten
 01.01.2010
+01.01.2020
 01.08.2010
 01.01.2015
 01.06.2012
@@ -260,6 +266,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -267,6 +274,7 @@ geändert
 
 Fundstelle G
 G 2009 419
+G 2019-062
 G 2010 125
 G 2014 414
 G 2012 108
@@ -285,6 +293,7 @@ Beschlussdatum
 01.05.2012
 09.12.2014
 09.12.2014
+26.11.2019
 
 Inkrafttreten
 01.01.2010
@@ -293,6 +302,7 @@ Inkrafttreten
 01.06.2012
 01.01.2015
 01.01.2015
+01.01.2020
 
 Element
 Erlass
@@ -301,6 +311,7 @@ Erlass
 § 10 Abs. 2, f.
 § 10 Abs. 2, b.
 § 10 Abs. 2, h.
+§ 2 Abs. 2
 
 Änderung
 Erstfassung
@@ -309,6 +320,7 @@ geändert
 aufgehoben
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 G 2009 419
@@ -317,3 +329,4 @@ G 2012 108
 G 2012 108
 G 2014 414
 G 2014 414
+G 2019-062
