@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/28119/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/28122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,13 +12,14 @@ format: "pdf"
 710.11
 Ausführungsreglement zum Raumplanungs- und Baugesetz
 (RPBR)
-vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2019)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008
 (RPBG);
-gestützt auf das Gesetz vom 2. September 2008 über den Beitritt des
-Kantons Freiburg zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe;
+gestützt auf das Gesetz vom 2. September 2008 über den Beitritt des Kantons
+Freiburg zur Interkantonalen Vereinbarung über die Harmonisierung der
+Baubegriffe;
 auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
@@ -36,76 +37,71 @@ so sorgt die für den Hauptentscheid zuständige Behörde für die Verfahrenskoo
 2
 Die für die Koordination zuständige Behörde:
 a) trifft die notwendigen verfahrensleitenden Anordnungen;
-b) sorgt dafür, dass sämtliche Informationen, die erforderlich sind, um
-die Gesetzesmässigkeit des Projekts zu überprüfen, eingeholt werden;
+b) sorgt dafür, dass sämtliche Informationen, die erforderlich sind, um die
+Gesetzesmässigkeit des Projekts zu überprüfen, eingeholt werden;
 c) achtet auf eine inhaltliche Abstimmung der verschiedenen Verfügungen, so dass sich diese nicht widersprechen.
 3
-Bevor über Einsprachen, Beschwerden, Pläne und Reglemente oder Baubewilligungsgesuche entschieden wird, nehmen die Raumplanungs-, Bauund Umweltdirektion (die Direktion), die Oberamtsperson und die Gemeinde eine Abwägung der betroffenen Interessen vor. In der Begründung zum
-Hauptentscheid ist allfälligen abweichenden Standpunkten der angehörten
-Amtsstellen und Organe Rechnung zu tragen.
+Bevor über Einsprachen, Beschwerden, Pläne und Reglemente oder Baubewilligungsgesuche entschieden wird, nehmen die Raumplanungs-, Bau- und
+Umweltdirektion (die Direktion), die Oberamtsperson und die Gemeinde eine
+Abwägung der betroffenen Interessen vor. In der Begründung zum Hauptentscheid ist allfälligen abweichenden Standpunkten der angehörten Amtsstellen
+und Organe Rechnung zu tragen.
 1
 
 710.11
 
 Raumplanungs- und Baugesetz – R
-4
 
 Die anderen im Laufe des Verfahrens getroffenen Verfügungen werden
 gleichzeitig mit dem Hauptentscheid eröffnet.
+4
+
 Art. 2
 Koordinationsaufgaben der Amtsstellen
 1
-Das Bau- und Raumplanungsamt (BRPA) stellt die Koordination in den
-Bereichen Raumplanung und Bauwesen sicher. Es achtet auf die Einhaltung
-der Ordnungsfristen, die den angehörten Amtsstellen und Organen gestützt
-auf dieses Reglement gesetzt werden.
+Das Bau- und Raumplanungsamt (BRPA) stellt die Koordination in den Bereichen Raumplanung und Bauwesen sicher. Es achtet auf die Einhaltung der
+Ordnungsfristen, die den angehörten Amtsstellen und Organen gestützt auf
+dieses Reglement gesetzt werden.
 2
-Im Rahmen der Verfahren der kantonalen Nutzungspläne, der Ortspläne,
-der Detailbebauungspläne sowie im ordentlichen Baubewilligungsverfahren
-verfasst das BRPA eine begründete Stellungnahme zuhanden der Entscheidbehörde. Es fasst die von den angehörten Amtsstellen und Organen verfassten Gutachten zu einem Gesamtgutachten zusammen und äussert sich zur
-Zulässigkeit des Projekts; dabei berücksichtigt es den gesetzlichen Rahmen,
-die betroffenen Interessen und die gesamten konkreten Sachumstände.
+Im Rahmen der Verfahren der kantonalen Nutzungspläne, der Ortspläne, der
+Detailbebauungspläne sowie im ordentlichen Baubewilligungsverfahren verfasst das BRPA eine begründete Stellungnahme zuhanden der Entscheidbehörde. Es fasst die von den angehörten Amtsstellen und Organen verfassten
+Gutachten zu einem Gesamtgutachten zusammen und äussert sich zur Zulässigkeit des Projekts; dabei berücksichtigt es den gesetzlichen Rahmen, die
+betroffenen Interessen und die gesamten konkreten Sachumstände.
 3
 Die Amtsstellen stellen in Anwendung der gesetzlichen Bestimmungen ihres Zuständigkeitsbereichs die Koordination sicher. Insbesondere:
-a) sorgen sie dafür, dass die Bundesbehörden rechtzeitig angehört werden, soweit das nach Bundesrecht erforderlich ist;
+a) sorgen sie dafür, dass die Bundesbehörden rechtzeitig angehört werden,
+soweit das nach Bundesrecht erforderlich ist;
 b) äussern sie sich über die Zulässigkeit des Projekts, namentlich indem
 sie überprüfen, ob es mit den Gesetzesbestimmungen ihres Zuständigkeitsbereichs übereinstimmt, gegebenenfalls indem sie in ihrer Stellungnahme klare Bedingungen stellen, die es der Entscheidbehörde erlauben, die Interessenabwägung vorzunehmen.
 Art. 3
 Öffentliche Auflage und Vernehmlassung
 1
-Die Planungsbehörden geben alle Unterlagen des Dossiers, die sich auf
-dasselbe Projekt beziehen, in eine gemeinsame öffentliche Auflage und/oder
+Die Planungsbehörden geben alle Unterlagen des Dossiers, die sich auf dasselbe Projekt beziehen, in eine gemeinsame öffentliche Auflage und/oder
 Vernehmlassung.
 2
 Die Dauer der öffentlichen Auflage für ein Baubewilligungsgesuch beträgt
 30 Tage, soweit gleichzeitig mit dem Gesuch ein Plan, ein Reglement, ein
-Rodungsgesuch oder eine Ausnahmebewilligung von einer Natur- und
-Landschaftsschutzbestimmung öffentlich aufgelegt oder ein Umweltverträglichkeitsbericht in Vernehmlassung gegeben werden muss.
+Rodungsgesuch oder eine Ausnahmebewilligung von einer Natur- und Landschaftsschutzbestimmung öffentlich aufgelegt oder ein Umweltverträglichkeitsbericht in Vernehmlassung gegeben werden muss.
 Art. 4
 Interkommunale Koordination (Art. 35 Abs. 3 RPBG)
 1
-Erstreckt sich ein Planungsprojekt über das Gebiet mehrerer Gemeinden,
-so sorgen diese für eine inhaltliche Abstimmung und für eine gleichzeitige
-Eröffnung der Verfügungen.
+Erstreckt sich ein Planungsprojekt über das Gebiet mehrerer Gemeinden, so
+sorgen diese für eine inhaltliche Abstimmung und für eine gleichzeitige Eröffnung der Verfügungen.
 
 2
 
 710.11
 
 Raumplanungs- und Baugesetz – R
-2
 
 Die Gemeinden fordern die Mitwirkung der Oberamtsperson an, wenn sie
 eine inhaltliche Abstimmung ihrer Verfügungen nicht gewährleisten können.
 3
-Die Oberamtsperson versucht eine Einigung zwischen den Gemeinden herbeizuführen. Gelingt ihr dies nicht, so setzt sie den Gemeinden eine Frist,
-innert der diese ihre Verfügungen erlassen müssen. Nach Ablauf der Frist
-stellt sie die Akten mit ihrem Gutachten und den kommunalen Verfügungen
-der Direktion zu.
-1.2
+Die Oberamtsperson versucht eine Einigung zwischen den Gemeinden herbeizuführen. Gelingt ihr dies nicht, so setzt sie den Gemeinden eine Frist, innert der diese ihre Verfügungen erlassen müssen. Nach Ablauf der Frist stellt
+sie die Akten mit ihrem Gutachten und den kommunalen Verfügungen der
+Direktion zu.
+2
 
-Befähigung (Art. 8 RPBG)
-
+1.2 Befähigung (Art. 8 RPBG)
 Art. 5
 Raumplanung
 1
@@ -129,33 +125,29 @@ Art. 7
 Bauten – Ausnahmen
 1
 Für Werke mit besonderem Charakter, die weder vorwiegend als Hochbauten noch als Tiefbauwerke betrachtet werden können, wie Landwirtschafts-,
-Industrie-, Sport- und Energieanlagen, kann die Befähigung gemäss Artikel
-6 auch Fachleuten oder Unternehmen, die auf diesem Gebiet spezialisiert
-sind, zuerkannt werden.
+Industrie-, Sport- und Energieanlagen, kann die Befähigung gemäss Artikel 6
+auch Fachleuten oder Unternehmen, die auf diesem Gebiet spezialisiert sind,
+zuerkannt werden.
 2
-Bauprojekte, die dem vereinfachten Verfahren unterliegen, können von
-Personen, die nicht nach Artikel 6 befähigt sind, ausgearbeitet werden, sofern das Dossier fachgerecht ist und den geltenden Vorschriften entspricht.
+Bauprojekte, die dem vereinfachten Verfahren unterliegen, können von Personen, die nicht nach Artikel 6 befähigt sind, ausgearbeitet werden, sofern
+das Dossier fachgerecht ist und den geltenden Vorschriften entspricht.
 
 3
 
 710.11
 
 Raumplanungs- und Baugesetz – R
+
+Die im Sinne von Absatz 1 und 2 befugten Personen teilen dem Amt die erforderlichen Angaben über ihre Tätigkeit, wie Produktionsprogramm, Werkbeschriebe, Prospekte, Planarten usw., mit.
 3
 
-Die im Sinne von Absatz 1 und 2 befugten Personen teilen dem Amt die
-erforderlichen Angaben über ihre Tätigkeit, wie Produktionsprogramm,
-Werkbeschriebe, Prospekte, Planarten usw., mit.
 2
+2.1
 
 Raumplanung
-
-2.1
-2.1.1
-
 Kantonalplanung (Art. 12 ff. RPBG)
-Kantonaler Richtplan (Art. 13 ff. RPBG)
 
+2.1.1 Kantonaler Richtplan (Art. 13 ff. RPBG)
 Art. 8
 Grundlagen (Art. 16 RPBG)
 1
@@ -194,9 +186,8 @@ genommen hat, beschliesst er die öffentliche Vernehmlassung.
 710.11
 
 Raumplanungs- und Baugesetz – R
-2
 
-Der Entwurf des kantonalen Richtplans wird zur öffentlichen Vernehmlas sung während zwei Monaten beim Amt, bei den Oberämtern und in den
+Der Entwurf des kantonalen Richtplans wird zur öffentlichen Vernehmlassung während zwei Monaten beim Amt, bei den Oberämtern und in den
 Gemeinden aufgelegt. Die Mitteilung wird im Amtsblatt veröffentlicht.
 3
 Die Direktion übermittelt den Entwurf gleichzeitig dem Bund und den
@@ -204,16 +195,18 @@ Nachbarkantonen zur Vorprüfung.
 4
 Die Direktion organisiert bei bedeutsamen Änderungen des kantonalen
 Richtplans öffentliche Informationsveranstaltungen.
+2
+
 Art. 11
 Bemerkungen und Vorschläge
 1
-Während der Vernehmlassungsfrist kann jede interessierte Person schriftlich bei der Direktion, beim Oberamt oder bei der Gemeinde Bemerkungen
-oder begründete Vorschläge einreichen.
+Während der Vernehmlassungsfrist kann jede interessierte Person schriftlich
+bei der Direktion, beim Oberamt oder bei der Gemeinde Bemerkungen oder
+begründete Vorschläge einreichen.
 2
 Die Oberämter und Gemeinden sammeln die bei ihnen eingereichten Bemerkungen und Vorschläge und übermitteln diese der Direktion.
 3
-Die Oberämter und Gemeinden übermitteln der Direktion innert einem
-Monat nach Ende der Vernehmlassung ihre Stellungnahmen.
+Die Oberämter und Gemeinden übermitteln der Direktion innert einem Monat nach Ende der Vernehmlassung ihre Stellungnahmen.
 Art. 12
 Erhebliche Meinungsverschiedenheit
 1
@@ -225,9 +218,8 @@ Art. 13
 Abschluss des Vernehmlassungsverfahrens
 1
 Nach Abschluss des Vernehmlassungsverfahrens erstellt die Direktion den
-Vernehmlassungsbericht, in welchem sie auch zu den Bemerkungen und
-Vorschlägen Stellung nimmt. Dieser Bericht wird dem Dossier zuhanden
-des Staatsrats beigelegt.
+Vernehmlassungsbericht, in welchem sie auch zu den Bemerkungen und Vorschlägen Stellung nimmt. Dieser Bericht wird dem Dossier zuhanden des
+Staatsrats beigelegt.
 2
 Die Direktion erstellt den endgültigen Entwurf des kantonalen Richtplans.
 Im Fall von wichtigen Änderungen des Planes unterbreitet die Direktion ihn
@@ -238,68 +230,66 @@ Art. 14
 Der kantonale Richtplan wird im erforderlichen Umfang angepasst, soweit
 neue Umstände dies erfordern.
 2
-Bei einer umfassenden Änderung des Plans ist das zur Erstellung des
-kantonalen Richtplans vorgesehene Verfahren anwendbar.
+Bei einer umfassenden Änderung des Plans ist das zur Erstellung des kantonalen Richtplans vorgesehene Verfahren anwendbar.
 
 5
 
 710.11
 
 Raumplanungs- und Baugesetz – R
+
+Geringfügige Änderungen, insbesondere Aktualisierungen und formelle Anpassungen an eine neue Gesetzgebung, werden vom Staatsrat ohne öffentliche Vernehmlassung angenommen. Sie werden dem Bundesrat nicht zur Genehmigung unterbreitet, ihm jedoch nach deren Annahme übermittelt.
 3
 
-Geringfügige Änderungen, insbesondere Aktualisierungen und formelle
-Anpassungen an eine neue Gesetzgebung, werden vom Staatsrat ohne öffentliche Vernehmlassung angenommen. Sie werden dem Bundesrat nicht
-zur Genehmigung unterbreitet, ihm jedoch nach deren Annahme übermittelt.
 Art. 14a Besonderes Verfahren für Projektblätter
 1
 Die Änderung des Richtplans, welche die Erstellung oder Änderung eines
 Projektblatts über ein Vorhaben mit gewichtigen Auswirkungen auf Raum
 und Umwelt (Art. 8 Abs. 2 des Bundesgesetzes vom 22. Juni 1979 über die
-Raumplanung) bezweckt, ist während eines Monats Gegenstand einer öffentlichen Vernehmlassung. Die Mitteilung wird im Amtsblatt veröffent licht. Der Änderungsentwurf wird beim BRPA sowie bei den betroffenen
-Oberämtern und Gemeinden eingereicht.
+Raumplanung) bezweckt, ist während eines Monats Gegenstand einer öffentlichen Vernehmlassung. Die Mitteilung wird im Amtsblatt veröffentlicht. Der
+Änderungsentwurf wird beim BRPA sowie bei den betroffenen Oberämtern
+und Gemeinden eingereicht.
 2
 Während der Vernehmlassungsfrist können die vom Vorhaben betroffenen
 Gemeinden und die betroffenen regionalen Instanzen, die angrenzenden
-Gemeinden und die interessierten Kreise bei der Direktion schriftlich Bemerkungen und begründete Vorschläge einreichen. Die Artikel 12 und 13
-gelten sinngemäss.
+Gemeinden und die interessierten Kreise bei der Direktion schriftlich Bemerkungen und begründete Vorschläge einreichen. Die Artikel 12 und 13 gelten
+sinngemäss.
 3
 Die neuen Projektblätter gemäss Absatz 1 sind Gegenstand eines Berichts,
 der dem Grossen Rat zur Information vorgelegt wird.
 4
-Wenn die Ausarbeitung eines neuen Projektblatts über ein Vorhaben gemäss Absatz 1 eine Änderung der Ziele oder Grundsätze laut dem kantona len Richtplan erfordert, folgt diese dem ordentlichen Verfahren nach den
-Artikeln 10–14.
-2.1.2
-
-Kantonale Nutzungspläne (Art. 20 ff. RPBG)
-
+Wenn die Ausarbeitung eines neuen Projektblatts über ein Vorhaben gemäss
+Absatz 1 eine Änderung der Ziele oder Grundsätze laut dem kantonalen
+Richtplan erfordert, folgt diese dem ordentlichen Verfahren nach den Artikeln 10–14.
+2.1.2 Kantonale Nutzungspläne (Art. 20 ff. RPBG)
 Art. 15
 Verfahren (Art. 21 RPBG)
 1
 Der kantonale Nutzungsplan wird vom BRPA zuhanden der Direktion erstellt. Das BRPA stellt die Zusammenarbeit mit den betroffenen Amtsstellen
 sicher.
 2
-Während der öffentlichen Auflage wird das Dossier bei der Direktion sowie bei den betroffenen Gemeinden und Oberämtern aufgelegt.
+Während der öffentlichen Auflage wird das Dossier bei der Direktion sowie
+bei den betroffenen Gemeinden und Oberämtern aufgelegt.
 3
 Nach der Publikation der Genehmigungsverfügung wird das Dossier beim
 BRPA hinterlegt und kann dort eingesehen werden.
 4
 Im Übrigen gelten die Artikel 30–33 und 36 Abs. 1 und 2 sinngemäss.
-
+Art. 16
+Wirkungen
+1
+Die betroffenen Gemeinden müssen ihre Ortspläne dem kantonalen Nutzungsplan anpassen.
 6
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
-Art. 16
-Wirkungen
-1
-Die betroffenen Gemeinden müssen ihre Ortspläne dem kantonalen Nutzungsplan anpassen.
-2
 Die Direktion überprüft den kantonalen Nutzungsplan mindestens alle 15
 Jahre. Sie erstellt in diesem Zusammenhang einen Bericht zu Handen des
 Staatsrats.
+2
+
 2.2
 
 Regionalplanung (Art. 23 ff. RPBG)
@@ -311,25 +301,23 @@ Die Regionen können zu spezifischen Bereichen, die sich auf die Raumplanung aus
 Art. 18
 Arbeitsprogramm
 1
-Das Arbeitsprogramm dient dazu, den Gegenstand der Arbeiten des regionalen Richtplans zu bestimmen. Es analysiert den aktuellen Zustand des regionalen Raums, legt die zu untersuchenden Aspekte fest und umschreibt
-die Ausführungsart der Grundlagen (Etappen, Kosten, Information und Mitwirkung der Bevölkerung).
+Das Arbeitsprogramm dient dazu, den Gegenstand der Arbeiten des regionalen Richtplans zu bestimmen. Es analysiert den aktuellen Zustand des regionalen Raums, legt die zu untersuchenden Aspekte fest und umschreibt die
+Ausführungsart der Grundlagen (Etappen, Kosten, Information und Mitwirkung der Bevölkerung).
 2
 Das Arbeitsprogramm wird spätestens vor Beginn der Erstellung des regionalen Richtplans ausgearbeitet.
 3
-Das Programm wird dem BRPA übermittelt, das dazu die betroffenen
-Amtsstellen konsultiert. Das BRPA übermittelt dem regionalen Organ, das
-nach den Statuten zur Ausarbeitung des regionalen Richtplans zuständig ist,
-die erhaltenen Stellungnahmen mit dem Hinweis auf allfällige Ergänzungen, die angebracht werden müssen.
+Das Programm wird dem BRPA übermittelt, das dazu die betroffenen Amtsstellen konsultiert. Das BRPA übermittelt dem regionalen Organ, das nach
+den Statuten zur Ausarbeitung des regionalen Richtplans zuständig ist, die erhaltenen Stellungnahmen mit dem Hinweis auf allfällige Ergänzungen, die
+angebracht werden müssen.
 Art. 19
 Verfahren
 1
 Die Artikel 9 ff. gelten sinngemäss. Mit Ausnahme der Übermittlung des
-Dossiers an die Nachbarkantone werden die Aufgaben, die gemäss diesen
-Artikeln von der Direktion ausgeübt werden, vom regionalen Organ, das gemäss den Statuten zur Ausarbeitung des regionalen Richtplans zuständig ist,
-wahrgenommen. Das regionale Organ führt auch das Vernehmlassungsverfahren durch.
+Dossiers an die Nachbarkantone werden die Aufgaben, die gemäss diesen Artikeln von der Direktion ausgeübt werden, vom regionalen Organ, das gemäss
+den Statuten zur Ausarbeitung des regionalen Richtplans zuständig ist, wahrgenommen. Das regionale Organ führt auch das Vernehmlassungsverfahren
+durch.
 2
-Die Direktion publiziert den Genehmigungsbeschluss des Staatsrats zum
-regionalen Richtplan im Amtsblatt.
+Die Direktion publiziert den Genehmigungsbeschluss des Staatsrats zum regionalen Richtplan im Amtsblatt.
 
 7
 
@@ -353,8 +341,12 @@ Detailbebauungsplänen werden von patentierten Geometerinnen und Geometern erste
 Art. 21
 Erläuternder Bericht (Art. 39 Abs. 2 RPBG)
 1
-Der erläuternde Bericht zeigt die Rechtmässigkeit der Planungsmassnahmen und deren Übereinstimmung mit den Zielen und Grundsätzen der
-Raumplanung auf und stellt ihre Auswirkungen im Bereich der Erschliessung fest. Er muss die Überprüfung zulassen, ob die übergeordneten Planungsinstrumente und die Anforderungen der Spezialgesetzgebung des Bundes und des Kantons sowie die Bemerkungen der Bevölkerung in angemes sener Weise berücksichtigt wurden.
+Der erläuternde Bericht zeigt die Rechtmässigkeit der Planungsmassnahmen
+und deren Übereinstimmung mit den Zielen und Grundsätzen der Raumplanung auf und stellt ihre Auswirkungen im Bereich der Erschliessung fest. Er
+muss die Überprüfung zulassen, ob die übergeordneten Planungsinstrumente
+und die Anforderungen der Spezialgesetzgebung des Bundes und des
+Kantons sowie die Bemerkungen der Bevölkerung in angemessener Weise
+berücksichtigt wurden.
 Art. 22
 Übersicht über den Stand der Erschliessung
 1
@@ -369,15 +361,17 @@ Die Übersicht muss mindestens alle fünf Jahre nachgeführt werden.
 Art. 23
 Verkehrsnetz (Art. 41 Abs. 2 RPBG)
 1
-Das Verkehrsnetz umfasst den motorisierten Privatverkehr, den öffentlichen Verkehr, den Langsamverkehr (mindestens den Fahrrad- und Fussgängerverkehr) sowie die Fahrzeug- und Fahrradabstellplätze.
+Das Verkehrsnetz umfasst den motorisierten Privatverkehr, den öffentlichen
+Verkehr, den Langsamverkehr (mindestens den Fahrrad- und Fussgängerverkehr) sowie die Fahrzeug- und Fahrradabstellplätze.
 Art. 24
 Parkplatzkonzept
 1
-Das Parkplatzkonzept bestimmt die Massnahmen zur qualitativen und
-quantitativen Bewirtschaftung der Parkplätze. Das Parkplatzkonzept wird
-ausgearbeitet unter Berücksichtigung:
-a) der Planungsziele;
-b) der zulässigen Auswirkungen auf die Umwelt;
+Das Parkplatzkonzept bestimmt die Massnahmen zur qualitativen und quantitativen Bewirtschaftung der Parkplätze. Das Parkplatzkonzept wird ausgearbeitet unter Berücksichtigung:
+a)
+b)
+
+der Planungsziele;
+der zulässigen Auswirkungen auf die Umwelt;
 
 8
 
@@ -406,34 +400,33 @@ Art. 25
 Widerruf einer Auszonung (Art. 47 Abs. 2 RPBG)
 1
 Wenn eine Gemeinde einen Widerrufsentscheid gemäss Artikel 47 Abs. 2
-RPBG fällt, veröffentlicht sie diesen im Amtsblatt und räumt den betroffe nen Personen eine Frist von 30 Tagen ein, damit sie eine Stellungnahme
-einreichen können. Nach dieser Frist übermittelt sie der Direktion die angepassten Pläne, einen zusätzlichen erläuternden Bericht und die allfälligen
-Stellungnahmen.
+RPBG fällt, veröffentlicht sie diesen im Amtsblatt und räumt den betroffenen
+Personen eine Frist von 30 Tagen ein, damit sie eine Stellungnahme einreichen können. Nach dieser Frist übermittelt sie der Direktion die angepassten
+Pläne, einen zusätzlichen erläuternden Bericht und die allfälligen Stellungnahmen.
 2
-Die Direktion genehmigt die Wiederherstellung der ursprünglichen Nutzung der Grundstücke, wenn diese den rechtlichen Anforderungen und den
-übergeordneten Planungen entspricht und angemessen ist. Sie veröffentlicht
-ihren Entscheid innert zehn Tagen ab dem Datum der Genehmigung im
-Amtsblatt.
+Die Direktion genehmigt die Wiederherstellung der ursprünglichen Nutzung
+der Grundstücke, wenn diese den rechtlichen Anforderungen und den übergeordneten Planungen entspricht und angemessen ist. Sie veröffentlicht ihren
+Entscheid innert zehn Tagen ab dem Datum der Genehmigung im Amtsblatt.
 Art. 26
 Gemeindereglement (Art. 60 RPBG) – Allgemein
 1
 Die Vorschriften des Gemeindereglements bestimmen namentlich:
 a) für jede Zone den Charakter sowie den Zonenzweck;
-b) die Ziele, die mit den im Rahmen des Zonennutzungsplans obligato risch erklärten Detailbebauungsplänen erreicht werden sollen;
-c) die Möglichkeiten, die Einschränkungen und Bauerverbote wie auch
-die anderen Einschränkungen des Eigentumsrechts;
+b) die Ziele, die mit den im Rahmen des Zonennutzungsplans obligatorisch erklärten Detailbebauungsplänen erreicht werden sollen;
+c) die Möglichkeiten, die Einschränkungen und Bauerverbote wie auch die
+anderen Einschränkungen des Eigentumsrechts;
 d) die Bodennutzungsdichte;
 e) die Bauweise und die Ausmasse der Bauten;
 f)
 die Abstände;
 g) andere Bestimmungen über Standort und Volumen der Gebäude;
+h) Vorschriften zum architektonischen Charakter;
 9
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
-h) Vorschriften zum architektonischen Charakter;
 i)
 die Dimensionierung und Bewirtschaftung der Parkplätze.
 2
@@ -442,25 +435,22 @@ Die Anforderungen der Spezialgesetzgebung bleiben vorbehalten.
 Im Reglement können keine Mindestflächen für Parzellen festgelegt werden.
 Art. 27
 
-Gemeindereglement (Art. 60 RPBG) – Dimensionierung und
-Bewirtschaftung der Parkierung
+Gemeindereglement (Art. 60 RPBG) – Dimensionierung und Bewirtschaftung der Parkierung
 1
-Das Gemeindereglement legt gestützt auf die Normen des Schweizeri schen Verbands der Strassen- und Verkehrsfachleute (VSS) fest, wie viele
-Parkplätze erstellt werden müssen; dabei werden die Art und die Nutzung
-der Bauten berücksichtigt. Weicht die Gemeinde von diesen Normen ab, so
-muss sie ihre Wahl im erläuternden Bericht nach Artikel 21 begründen.
+Das Gemeindereglement legt gestützt auf die Normen des Schweizerischen
+Verbands der Strassen- und Verkehrsfachleute (VSS) fest, wie viele Parkplätze erstellt werden müssen; dabei werden die Art und die Nutzung der Bauten
+berücksichtigt. Weicht die Gemeinde von diesen Normen ab, so muss sie ihre
+Wahl im erläuternden Bericht nach Artikel 21 begründen.
 2
 Die nach Artikel 24 betroffenen Gemeinden bestimmen auf der Grundlage
-des Parkplatzkonzepts die Mindest- und Höchstzahl der Parkplätze sowie
-deren Nutzung und Bewirtschaftung.
+des Parkplatzkonzepts die Mindest- und Höchstzahl der Parkplätze sowie deren Nutzung und Bewirtschaftung.
 Art. 27a
 
 Gemeindereglement (Art. 60 RPBG) – Rahmendetailbebauungsplan (Art. 63a RPBG)
 1
 Abweichungen gemäss Artikel 65 Abs. 2 RPBG gelten ebenfalls innerhalb
-des Perimeters des Rahmendetailbebauungsplans, auch in den Unterperimetern, die nicht Gegenstand eines Detailbebauungsplans sind. Der Rahmen detailbebauungsplan legt in diesen Sektoren die zulässigen Abweichungen
-fest, um die Einheitlichkeit der geplanten Bauten mit dem städtebaulichen
-Gesamtkonzept sicherzustellen.
+des Perimeters des Rahmendetailbebauungsplans, auch in den Unterperimetern, die nicht Gegenstand eines Detailbebauungsplans sind. Der Rahmendetailbebauungsplan legt in diesen Sektoren die zulässigen Abweichungen fest,
+um die Einheitlichkeit der geplanten Bauten mit dem städtebaulichen Gesamtkonzept sicherzustellen.
 Art. 28
 Obligatorischer Detailbebauungsplan (Art. 63 Abs. 2 RPBG)
 1
@@ -478,19 +468,21 @@ mehr.
 710.11
 
 Raumplanungs- und Baugesetz – R
+
+Ausserdem kann die Direktion oder die Gemeinde die Erstellung eines Detailbebauungsplans verlangen, wenn im Rahmen des Bauverfahrens die Konflikte, die sich in Anbetracht der örtlichen Verhältnisse aus der Anwendung
+der Spezialgesetzgebung ergeben, nicht durch das Gemeindebaureglement
+gelöst werden können. Die betroffenen Amtsstellen werden vorgängig angehört. Artikel 66 Abs. 2 und 3 RPBG bleibt vorbehalten.
 2
 
-Ausserdem kann die Direktion oder die Gemeinde die Erstellung eines Detailbebauungsplans verlangen, wenn im Rahmen des Bauverfahrens die
-Konflikte, die sich in Anbetracht der örtlichen Verhältnisse aus der Anwendung der Spezialgesetzgebung ergeben, nicht durch das Gemeindebaureglement gelöst werden können. Die betroffenen Amtsstellen werden vorgängig
-angehört. Artikel 66 Abs. 2 und 3 RPBG bleibt vorbehalten.
 Art. 29
 Inhalt und Prüfung der Dossiers
 1
-Die Direktion erstellt Richtlinien, in denen für Ortspläne, für Detailbebau ungspläne sowie für deren Änderungen festgelegt wird, was mindestens im
+Die Direktion erstellt Richtlinien, in denen für Ortspläne, für Detailbebauungspläne sowie für deren Änderungen festgelegt wird, was mindestens im
 Dossier enthalten sein muss.
 2
 Soweit ein Ortsplanungs- oder Detailbebauungsplansdossier den Anforderungen, die in den Richtlinien festgelegt werden, nicht genügt, schickt das
-BRPA dieses der Gemeinde zurück, damit sie die erforderlichen Korrekturen und Ergänzungen vornimmt.
+BRPA dieses der Gemeinde zurück, damit sie die erforderlichen Korrekturen
+und Ergänzungen vornimmt.
 2.3.2
 
 Verfahren für Pläne und Vorschriften (Art. 77 ff. RPBG)
@@ -531,13 +523,14 @@ Sind die Voraussetzungen nach Artikel 83 Abs. 3 des Gesetzes erfüllt,
 räumt der Gemeinderat den Einsprechenden eine Frist von 15 Tagen ein, um
 eine oder mehrere vertretende Personen zu bestimmen.
 2
-Nach Abschluss der öffentlichen Auflage werden die Einsprechenden zu
-einer Einigungsverhandlung vor eine Abordnung des Gemeinderates geladen. Das Verhandlungsergebnis wird in einem Protokoll festgehalten, das allen Einsprechenden zugestellt wird. Die Einsprechenden können innert zehn
-Tagen zu seinem Inhalt Stellung nehmen.
+Nach Abschluss der öffentlichen Auflage werden die Einsprechenden zu einer Einigungsverhandlung vor eine Abordnung des Gemeinderates geladen.
+Das Verhandlungsergebnis wird in einem Protokoll festgehalten, das allen
+Einsprechenden zugestellt wird. Die Einsprechenden können innert zehn Tagen zu seinem Inhalt Stellung nehmen.
 3
 Der Gemeinderat ist nicht gehalten, eine Einigungsverhandlung durchzuführen, wenn:
 a) Einsprachen, die mit Gemeininteressen begründet werden, in grosser
-Zahl erhoben werden und mithin einer Popularbeschwerde gleichgesetzt werden können; oder
+Zahl erhoben werden und mithin einer Popularbeschwerde gleichgesetzt
+werden können; oder
 b) die Einsprache offensichtlich unzulässig ist (Verspätung, mangelnde
 Legitimation usw.), oder
 c) die Einsprecherin oder der Einsprecher rechtsmissbräuchlich handelt.
@@ -559,7 +552,8 @@ Der Staatsrat legt mit einem Beschluss die Liste dieser Vereine fest.
 Art. 34
 Rechtliches Gehör (Art. 86 Abs. 2 RPBG)
 1
-Im Falle von Artikel 86 Abs. 2 RPBG veröffentlicht die Direktion die Elemente, die sie nicht zu genehmigen oder neu in ihren Entscheid aufzuneh men beabsichtigt, im Amtsblatt und macht eine Mitteilung an die betroffene
+Im Falle von Artikel 86 Abs. 2 RPBG veröffentlicht die Direktion die Elemente, die sie nicht zu genehmigen oder neu in ihren Entscheid aufzunehmen
+beabsichtigt, im Amtsblatt und macht eine Mitteilung an die betroffene
 Gemeinde. Sie räumt der Gemeinde und den betroffenen Personen eine Frist
 von 30 Tagen ein, ihre allfällige Stellungnahme einzureichen.
 12
@@ -567,41 +561,42 @@ von 30 Tagen ein, ihre allfällige Stellungnahme einzureichen.
 710.11
 
 Raumplanungs- und Baugesetz – R
+
+Während diesem Zeitraum wird das Dossier mit den Gutachten der angehörten Amtsstellen und Organen und mit dem Gesamtgutachten beim BRPA hinterlegt und kann dort eingesehen werden.
 2
 
-Während diesem Zeitraum wird das Dossier mit den Gutachten der angehörten Amtsstellen und Organen und mit dem Gesamtgutachten beim BRPA
-hinterlegt und kann dort eingesehen werden.
 Art. 35
 
-Frist zur Annahme und Genehmigung der Pläne und Reglemente (Art. 85 und 86 RPBG)
+Frist zur Annahme und Genehmigung der Pläne und Reglemente
+(Art. 85 und 86 RPBG)
 1
 Der Gemeinderat nimmt die Pläne und ihre Vorschriften innert einer Frist
 von höchstens sechs Monaten seit Abschluss der öffentlichen Auflage an.
 2
-Sofern die Dossiers keine Besonderheiten aufweisen (negative Stellungnahme, Beschwerde, Ausübung des rechtlichen Gehörs gemäss Artikel 34),
-genehmigt die Direktion die Pläne und ihre Vorschriften innert zwei Monaten ab dem Zeitpunkt, in welchem das BRPA über sämtliche Stellungnahmen der angehörten Amtsstellen und Organe sowie über gegebenenfalls zusätzlich verlangte Studien verfügt.
+Sofern die Dossiers keine Besonderheiten aufweisen (negative Stellungnahme, Beschwerde, Ausübung des rechtlichen Gehörs gemäss Artikel 34), genehmigt die Direktion die Pläne und ihre Vorschriften innert zwei Monaten
+ab dem Zeitpunkt, in welchem das BRPA über sämtliche Stellungnahmen der
+angehörten Amtsstellen und Organe sowie über gegebenenfalls zusätzlich
+verlangte Studien verfügt.
 Art. 36
 Veröffentlichung (Art. 86 Abs. 4 RPBG)
 1
-Der Genehmigungsentscheid zum Gemeinderichtplan, zum Erschliessungsprogramm, zum Zonennutzungsplan und zu dessen Vorschriften sowie
-zum Rahmendetailbebauungsplan wird von der Direktion innert 30 Tagen
-ab Genehmigungsdatum im Amtsblatt veröffentlicht.
+Der Genehmigungsentscheid zum Gemeinderichtplan, zum Erschliessungsprogramm, zum Zonennutzungsplan und zu dessen Vorschriften sowie zum
+Rahmendetailbebauungsplan wird von der Direktion innert 30 Tagen ab Genehmigungsdatum im Amtsblatt veröffentlicht.
 2
 Das Planungsdossier sowie die dazugehörigen Vorschriften werden bei der
-Gemeindeverwaltung und beim BRPA hinterlegt und können dort eingesehen werden.
+Gemeindeverwaltung und beim BRPA hinterlegt und können dort eingesehen
+werden.
 3
-In der Veröffentlichung wird darauf hingewiesen, dass gegen die Punkte
-des Genehmigungsentscheids der Direktion, die unmittelbar beim Kantonsgericht anfechtbar sind, bei dieser Behörde Beschwerde geführt werden
-kann.
-2.4
-
-Baulandumlegung und Grenzbereinigung (Art. 105 ff. RPBG)
-
+In der Veröffentlichung wird darauf hingewiesen, dass gegen die Punkte des
+Genehmigungsentscheids der Direktion, die unmittelbar beim Kantonsgericht
+anfechtbar sind, bei dieser Behörde Beschwerde geführt werden kann.
+2.4 Baulandumlegung und Grenzbereinigung (Art. 105 ff. RPBG)
 Art. 37
 Vorbereitungsarbeiten (Art. 106 und 107 RPBG)
 1
-Eigentümerinnen und Eigentümer, die vereinbaren eine Parzellenumle gung vorzunehmen, unterbreiten das Vorprojekt dem BRPA, das die Stellungnahmen der zuständigen Amtsstellen und der Gemeinde einholt. Das
-Projekt wird der Direktion zur Genehmigung unterbreitet.
+Eigentümerinnen und Eigentümer, die vereinbaren eine Parzellenumlegung
+vorzunehmen, unterbreiten das Vorprojekt dem BRPA, das die Stellungnahmen der zuständigen Amtsstellen und der Gemeinde einholt. Das Projekt
+wird der Direktion zur Genehmigung unterbreitet.
 2
 Der Gemeinderat übergibt das Vorprojekt zur Umlegung der Oberamtsperson. Diese leitet es an das BRPA weiter, das nach Anhören der zuständigen
 Amtsstellen seine Stellungnahme abgibt.
@@ -618,10 +613,10 @@ Information der Eigentümerschaft
 Der Gemeinderat beruft die interessierte Eigentümerschaft zu einer Informationssitzung ein und gibt ihr Auskunft über den Perimeter der Umlegung sowie das Ziel, die Art, die veranschlagten Kosten, die Dauer und die
 Grundsätze der Kostenverteilung.
 2
-Das Dossier des Vorprojekts wird mit dem provisorischen Perimeter bei
-der Gemeindeverwaltung und auf dem Oberamt während 30 Tagen zur Einsichtnahme aufgelegt.
+Das Dossier des Vorprojekts wird mit dem provisorischen Perimeter bei der
+Gemeindeverwaltung und auf dem Oberamt während 30 Tagen zur Einsichtnahme aufgelegt.
 3
-Nach dem Informations- und Vernehmlassungsverfahren wird die Eigentü merschaft der Grundstücke, die im provisorischen Perimeter liegen, vom
+Nach dem Informations- und Vernehmlassungsverfahren wird die Eigentümerschaft der Grundstücke, die im provisorischen Perimeter liegen, vom
 Gemeinderat mit eingeschriebenem Brief und durch Bekanntmachung im
 Amtsblatt zu einer Versammlung einberufen.
 Art. 39
@@ -632,7 +627,7 @@ Umlegung mehrere Gemeinden betrifft, die Oberamtsperson den Vorsitz.
 2
 Die Stimmabgabe auf dem Korrespondenzweg ist zulässig.
 3
-Die Bestimmung von Artikel 107 Abs. 3 Satz 3 RPBG ist auf die Eigentü merinnen und Eigentümer, die durch die Einladung nicht erreicht werden
+Die Bestimmung von Artikel 107 Abs. 3 Satz 3 RPBG ist auf die Eigentümerinnen und Eigentümer, die durch die Einladung nicht erreicht werden
 konnten, nicht anwendbar.
 4
 Mit- und Gesamteigentum werden als Einzeleigentum betrachtet.
@@ -647,8 +642,7 @@ Abs. 4 RPBG)
 Die Verwaltungsorgane der Genossenschaft sind die Generalversammlung,
 der Vorstand und die Rechnungsrevisoren und -revisorinnen.
 2
-Die Generalversammlung setzt sich aus allen Eigentümerinnen und Eigentümern der umzulegenden Grundstücke oder den Personen, von denen sie
-vertreten werden, zusammen.
+Die Generalversammlung setzt sich aus allen Eigentümerinnen und Eigentümern der umzulegenden Grundstücke oder den Personen, von denen sie vertreten werden, zusammen.
 3
 Sie fasst die Beschlüsse mit der Mehrheit der anwesenden Mitglieder.
 4
@@ -660,12 +654,13 @@ der Ausarbeitung der Projekte befasst und beaufsichtigen deren Ausführung.
 710.11
 
 Raumplanungs- und Baugesetz – R
-5
 
 Die Statuten regeln die Tätigkeitsbereiche der verschiedenen Genossenschaftsorgane, namentlich die Aufgaben, die Organisation und die Vertretungsart, die Befugnisse der Generalversammlung und des Vorstandes sowie
 die Finanzierungsart der Verwaltungs- und Ausführungskosten.
 6
 Der Gemeinderat ist im Vorstand durch eine Delegierte oder einen Delegierten mit beratender Stimme vertreten.
+5
+
 Art. 41
 Organisation der Genossenschaft – Schätzungskommission
 1
@@ -682,23 +677,22 @@ Parzellen im Einvernehmen mit dem Vorstand und den Fachpersonen zuzuteilen. Sie 
 Umlegung.
 4
 Die Schätzungskommission kann die Dienstbarkeiten und die Grundlasten
-aufheben oder ändern, soweit dies für die Umlegung oder Erschliessung er forderlich ist. Sie kann ebenfalls neue Dienstbarkeiten oder Grundlasten errichten. Die beibehaltenen Dienstbarkeiten und Grundlasten werden angepasst und dem neuen Besitzstand übertragen.
+aufheben oder ändern, soweit dies für die Umlegung oder Erschliessung erforderlich ist. Sie kann ebenfalls neue Dienstbarkeiten oder Grundlasten errichten. Die beibehaltenen Dienstbarkeiten und Grundlasten werden angepasst und dem neuen Besitzstand übertragen.
 5
-Die Kommission prüft die Einsprachen, die sich aus den öffentlichen Auflagen nach Artikel 109 RPBG ergeben haben, und hört vor dem Entscheid
-die Einsprechenden an.
+Die Kommission prüft die Einsprachen, die sich aus den öffentlichen Auflagen nach Artikel 109 RPBG ergeben haben, und hört vor dem Entscheid die
+Einsprechenden an.
 6
 Verwirklicht die Genossenschaft die Erschliessungen, so können die Statuten die Kommission mit der Verteilung dieser Kosten auf die Beteiligten betrauen.
 Art. 42
 Organisation der Genossenschaft – Fachpersonen
 1
-Die Generalversammlung bezeichnet eine patentierte Geometerin oder
-einen patentierten Geometer und so weit nötig eine Ingenieurin oder einen
-Ingenieur und eine Planerin oder einen Planer als Fachpersonen.
+Die Generalversammlung bezeichnet eine patentierte Geometerin oder einen
+patentierten Geometer und so weit nötig eine Ingenieurin oder einen Ingenieur und eine Planerin oder einen Planer als Fachpersonen.
 2
-Den Fachpersonen kommt in der Schätzungskommission nur eine beratende Stimme zu.
+Den Fachpersonen kommt in der Schätzungskommission nur eine beratende
+Stimme zu.
 3
-Die Eigentümerschaft und Personen mit Interessenverbindungen zur
-Eigentümerschaft können nicht als Fachpersonen bezeichnet werden.
+Die Eigentümerschaft und Personen mit Interessenverbindungen zur Eigentümerschaft können nicht als Fachpersonen bezeichnet werden.
 
 15
 
@@ -708,8 +702,7 @@ Raumplanungs- und Baugesetz – R
 
 Art. 43
 
-Organisation der Genossenschaft – Leitung und Aufsicht des
-Unternehmens
+Organisation der Genossenschaft – Leitung und Aufsicht des Unternehmens
 1
 Der Vorstand leitet das Unternehmen unter Mitwirkung der Fachpersonen
 und der Schätzungskommission; die Befugnisse der Generalversammlung
@@ -719,7 +712,8 @@ Die Direktion übt die Oberaufsicht über das Unternehmen aus.
 Art. 44
 Genehmigung der Statuten (Art. 107 Abs. 4 RPBG)
 1
-Die Genehmigung der Statuten durch den Staatsrat verleiht der Genossenschaft die Rechtspersönlichkeit und dem Unternehmen verbindlichen Charakter für alle Eigentümerinnen und Eigentümer und alle anderen Inhaberinnen und Inhaber dinglicher Rechte von Grundstücken des Perimeters.
+Die Genehmigung der Statuten durch den Staatsrat verleiht der Genossenschaft die Rechtspersönlichkeit und dem Unternehmen verbindlichen Charakter für alle Eigentümerinnen und Eigentümer und alle anderen Inhaberinnen
+und Inhaber dinglicher Rechte von Grundstücken des Perimeters.
 2
 Der Genossenschaft kommt für die Verwirklichung von gemeinnützigen
 Arbeiten das Enteignungsrecht zu.
@@ -728,13 +722,10 @@ Die Gemeinde verlangt von Amtes wegen die Anmerkung des Unternehmens im Grundbuc
 Art. 45
 Landabtretung für die Erschliessung (Art. 108 Abs. 1 RPBG)
 1
-Die Landabtretung für öffentliche Anlagen und Bauwerke, die nicht überwiegend den Interessen der Eigentümerinnen und Eigentümer des umgelegten Landes dienen, gibt nach den Bestimmungen der Enteignung Anrecht
-auf eine Entschädigung. Vorbehalten bleibt der Fall, wo das öffentliche
-Gemeinwesen Eigentümer des Landes innerhalb des Umlegungsperimeters
-ist.
+Die Landabtretung für öffentliche Anlagen und Bauwerke, die nicht überwiegend den Interessen der Eigentümerinnen und Eigentümer des umgelegten Landes dienen, gibt nach den Bestimmungen der Enteignung Anrecht auf
+eine Entschädigung. Vorbehalten bleibt der Fall, wo das öffentliche Gemeinwesen Eigentümer des Landes innerhalb des Umlegungsperimeters ist.
 2
-Das für die Erschliessungsanlagen vorbehaltene Land wird der Eigentümerschaft zugeteilt, wenn es nicht sofort vom öffentlichen Gemeinwesen
-übernommen wird.
+Das für die Erschliessungsanlagen vorbehaltene Land wird der Eigentümerschaft zugeteilt, wenn es nicht sofort vom öffentlichen Gemeinwesen übernommen wird.
 Art. 46
 Zuteilungsgrundsätze (Art. 108 Abs. 2 RPBG)
 1
@@ -743,28 +734,28 @@ Die mehreren Eigentümerinnen und Eigentümern zugeteilten Flächen werden ihnen
 Sind gewisse Parzellen für eine plangerechte Nutzung zu klein, so werden
 deren Eigentümerinnen und Eigentümer nach den Bestimmungen über die
 Enteignung entschädigt, und das Land wird den anderen Eigentümerinnen
-und Eigentümern zugeteilt, sofern nicht eine Zuteilung als Gesamt- oder
-Miteigentum, mit oder ohne Stockwerkeigentum, erwünscht oder möglich
-ist.
+und Eigentümern zugeteilt, sofern nicht eine Zuteilung als Gesamt- oder Miteigentum, mit oder ohne Stockwerkeigentum, erwünscht oder möglich ist.
 3
 Den Betroffenen wird rechtzeitig die Möglichkeit geboten, bezüglich der
 Neuzuteilung ihre Wünsche anzubringen, ohne dass sie eine Zuteilung an
 derselben Stelle verlangen könnten.
+
 16
 
 710.11
 
 Raumplanungs- und Baugesetz – R
+
+Besteht zwischen dem eingebrachten und dem zugeteilten Land ein erheblicher Wertunterschied, so wird eine Schätzung und anschliessend eine Zuteilung aufgrund dieser Schätzung vorgenommen.
 4
 
-Besteht zwischen dem eingebrachten und dem zugeteilten Land ein erheb licher Wertunterschied, so wird eine Schätzung und anschliessend eine Zu teilung aufgrund dieser Schätzung vorgenommen.
 Art. 47
 Barausgleich, Entschädigung
 1
 Erlaubt die Umlegung keinen Realersatz, so werden die Mehr- oder Minderzuteilungen in bar ausgeglichen.
 2
 Erhält das öffentliche Gemeinwesen für seine öffentlichen Bauten und Anlagen mehr Land, als ihm nach seiner Einlage zugeteilt werden könnte, so
-muss es diesen Zuschlag nach den Bestimmungen über die Enteignung ent schädigen.
+muss es diesen Zuschlag nach den Bestimmungen über die Enteignung entschädigen.
 Art. 48
 Kosten
 1
@@ -772,7 +763,7 @@ Die Statuten oder das Reglement der Umlegung können die Überweisung
 von Anzahlungen vorschreiben, deren Betrag von der Generalversammlung
 oder bei einer angeordneten Umlegung vom Gemeinderat festgelegt wird.
 2
-Artikel 108 Abs. 3 RPBG ist ebenfalls auf Eigentümerinnen und Eigentü mer des ausserhalb des Perimeters gelegenen Landes anwendbar, die aus der
+Artikel 108 Abs. 3 RPBG ist ebenfalls auf Eigentümerinnen und Eigentümer des ausserhalb des Perimeters gelegenen Landes anwendbar, die aus der
 von der Genossenschaft verwirklichten Umlegung oder Erschliessung einen
 Vorteil ziehen.
 3
@@ -795,9 +786,8 @@ Die Genehmigung wird den Betroffenen vom Vorstand bekanntgegeben.
 2
 Das genehmigte Übergangskataster wird mit dem Antrag, den neuen Zustand einzutragen, beim Grundbuchamt hinterlegt.
 3
-Der Grundbuchverwalter oder die Grundbuchverwalterin überträgt nach
-Artikel 802 ZGB die Pfandrechte, welche die alten Grundstücke belasten,
-auf die neuen Parzellen.
+Der Grundbuchverwalter oder die Grundbuchverwalterin überträgt nach Artikel 802 ZGB die Pfandrechte, welche die alten Grundstücke belasten, auf
+die neuen Parzellen.
 
 17
 
@@ -808,9 +798,11 @@ Raumplanungs- und Baugesetz – R
 Art. 51
 Angeordnete Umlegung (Art. 110 RPBG)
 1
-Die Organisation der angeordneten Umlegung wird durch das vom Staats rat genehmigte Reglement bestimmt.
+Die Organisation der angeordneten Umlegung wird durch das vom Staatsrat
+genehmigte Reglement bestimmt.
 2
-Der Gemeinderat ernennt die Schätzungskommission und die Fachpersonen gemäss den Artikeln 41 und 42.
+Der Gemeinderat ernennt die Schätzungskommission und die Fachpersonen
+gemäss den Artikeln 41 und 42.
 3
 Diese Ernennungen werden der Direktion zur Genehmigung unterbreitet.
 2.5
@@ -819,23 +811,19 @@ Kantonaler Mehrwertfonds
 
 Art. 51a Prioritätenordnung
 1
-Der kantonale Mehrwertfonds (der Fonds) dient in erster Linie dazu, die
-Finanzierung aller geschuldeten Entschädigungen wegen materieller Enteignung gemäss Artikel 113c Abs. 2 Bst. a RPBG höchstens bis zu den verfügbaren Beträgen zu decken.
+Der kantonale Mehrwertfonds (der Fonds) dient in erster Linie dazu, die Finanzierung aller geschuldeten Entschädigungen wegen materieller Enteignung gemäss Artikel 113c Abs. 2 Bst. a RPBG höchstens bis zu den verfüg baren Beträgen zu decken.
 2
-Objekte nach Artikel 113c Abs. 2 Bst. b–d RPBG können erst finanziell
-unterstützt werden, wenn die im Fonds kumulierten Beträge 20 Millionen
-Franken überstiegen haben.
+Objekte nach Artikel 113c Abs. 2 Bst. b–d RPBG können erst finanziell unterstützt werden, wenn die im Fonds kumulierten Beträge 20 Millionen Franken überstiegen haben.
 3
-Ab diesem Zeitpunkt werden die neu dem Fonds zugewiesenen Beträge
-wie folgt verteilt:
+Ab diesem Zeitpunkt werden die neu dem Fonds zugewiesenen Beträge wie
+folgt verteilt:
 a) 60 % für die Finanzierung der geschuldeten Entschädigungen wegen
 materieller Enteignung;
 b) 20 % für die Finanzierung der regionalen Richtpläne oder deren Revision, der Agglomerationsprogramme und der Studien gemäss Artikel
 113c Abs. 2 Bst. b RPBG;
-c) 10 % für die Finanzierung der Infrastrukturen gemäss Artikel 113c
-Abs. 2 Bst. c RPBG;
-d) 10 % für die Finanzierung der weiteren Raumplanungsmassnahmen
-gemäss Artikel 113c Abs. 2 Bst. d RPBG.
+c) 10 % für die Finanzierung der Infrastrukturen gemäss Artikel 113c Abs.
+2 Bst. c RPBG;
+d) 10 % für die Finanzierung der weiteren Raumplanungsmassnahmen gemäss Artikel 113c Abs. 2 Bst. d RPBG.
 Art. 51b Einnahmen
 1
 Der Fonds wird gespiesen durch:
@@ -855,22 +843,22 @@ Art. 51c Administrative Verwaltung und Kontrolle des Fonds
 Die Direktion trifft alle Entscheide gemäss den Bestimmungen dieses
 Abschnitts.
 2
-Die administrative Verwaltung des Fonds obliegt dem BRPA. Insbesonde re:
+Die administrative Verwaltung des Fonds obliegt dem BRPA. Insbesondere:
 a) stellt es die Überwachung des Fonds sicher, so dass dieser regelmässig
-gespiesen wird, namentlich indem es die Einzahlung der Beiträge
-überprüft;
+gespiesen wird, namentlich indem es die Einzahlung der Beiträge überprüft;
 b) führt es eine eigene Buchführung des Fonds;
 c) tätigt es keine Ausgabe, die nicht durch die Mittel des Fonds gedeckt
 ist;
-d) schätzt es jedes Jahr die Ausgaben, die künftig für die Finanzierung
-der Entschädigungen gemäss Artikel 113c Abs. 2 Bst. a RPBG eingesetzt werden können;
-e) untersucht es die gemäss Artikel 51f Abs. 1 eingereichten Finanzie rungsgesuche und unterbreitet der Direktion Vorschläge für die Nutzung der verfügbaren Beträge, wobei es die festgelegte Prioritätenordnung und die bereits vorgenommenen Ausgaben berücksichtigt;
+d) schätzt es jedes Jahr die Ausgaben, die künftig für die Finanzierung der
+Entschädigungen gemäss Artikel 113c Abs. 2 Bst. a RPBG eingesetzt
+werden können;
+e) untersucht es die gemäss Artikel 51f Abs. 1 eingereichten Finanzierungsgesuche und unterbreitet der Direktion Vorschläge für die Nutzung der verfügbaren Beträge, wobei es die festgelegte Prioritätenordnung und die bereits vorgenommenen Ausgaben berücksichtigt;
 f)
 kontrolliert es, ob die vom Fonds ausbezahlten Beträge entsprechend
 der vorgesehenen Zuweisung verwendet werden;
-g) kontrolliert es laufend die getroffenen finanziellen Verpflichtungen
-und übermittelt der Direktion und der Finanzverwaltung jedes Jahr
-einen Lagebericht über diese finanziellen Verpflichtungen.
+g) kontrolliert es laufend die getroffenen finanziellen Verpflichtungen und
+übermittelt der Direktion und der Finanzverwaltung jedes Jahr einen
+Lagebericht über diese finanziellen Verpflichtungen.
 3
 Die kantonale Steuerverwaltung sorgt für die Einzahlung der geschuldeten
 Beträge in den Bodenverbesserungsfonds und in den Mehrwertfonds gemäss
@@ -897,31 +885,28 @@ liegt.
 710.11
 
 Raumplanungs- und Baugesetz – R
-2
 
-Die Gemeinde richtet das Finanzierungsgesuch schriftlich an das BRPA,
-sobald sie Kenntnis vom Gesuch um Entschädigung wegen materieller Enteignung hat.
+Die Gemeinde richtet das Finanzierungsgesuch schriftlich an das BRPA, sobald sie Kenntnis vom Gesuch um Entschädigung wegen materieller Enteignung hat.
 3
 Wenn die Bedingung nach Absatz 1 erfüllt ist und sofern die Mittel des
 Fonds es ermöglichen, genehmigt die Direktion das Gesuch und zahlt den
 Betrag an die Gemeinde aus. Die Gesuche werden in der Reihenfolge des
 Zeitpunkts der Rechtskraft der Entscheide nach Absatz 1 finanziert.
 4
-Beträge für Gesuche, die aufgrund einer ungenügenden Speisung des
-Fonds nicht finanziert werden können, werden bezahlt, sobald die verfügbaren Beträge es ermöglichen. Es wird kein Zins gezahlt.
+Beträge für Gesuche, die aufgrund einer ungenügenden Speisung des Fonds
+nicht finanziert werden können, werden bezahlt, sobald die verfügbaren Beträge es ermöglichen. Es wird kein Zins gezahlt.
 5
-Das Recht auf Bezahlung des Betrags, der vom Fonds an die Gemeinde
-geleistet werden muss, verjährt, zehn Jahre nachdem der Entscheid nach
-Absatz 1 rechtskräftig geworden ist.
+Das Recht auf Bezahlung des Betrags, der vom Fonds an die Gemeinde geleistet werden muss, verjährt, zehn Jahre nachdem der Entscheid nach Absatz
+1 rechtskräftig geworden ist.
+2
+
 Art. 51e
 
 Raumplanungsmassnahmen (Art. 113c Abs. 2 Bst. b–d RPBG) –
 Grundsätze
 1
 Durch den Fonds können finanziert werden:
-a) Objekte nach Artikel 113c Abs. 2 Bst. b RPBG, bis zu 30 % der eingesetzten Kosten, aber höchstens 300'000 Franken für die Agglomerationsprogramme, 150'000 Franken für die regionalen Richtpläne oder
-deren Revision und 50'000 Franken für die anderen regionalen und
-kommunalen Studien;
+a) Objekte nach Artikel 113c Abs. 2 Bst. b RPBG, bis zu 30 % der eingesetzten Kosten, aber höchstens 300'000 Franken für die Agglomerationsprogramme, 150'000 Franken für die regionalen Richtpläne oder deren Revision und 50'000 Franken für die anderen regionalen und kommunalen Studien;
 b) Infrastrukturen nach Artikel 113c Abs. 2 Bst. c RPBG, bis zu 10 % der
 eingesetzten Kosten, aber höchstens 100'000 Franken;
 c) weitere Massnahmen nach Artikel 113c Abs. 2 Bst. d RPBG, bis zu
@@ -929,7 +914,9 @@ c) weitere Massnahmen nach Artikel 113c Abs. 2 Bst. d RPBG, bis zu
 2
 Rahmendetailbebauungspläne gemäss Artikel 63a RPBG gelten als kommunale Studien, die vom Fonds finanziert werden können.
 3
-Wenn ein Objekt nach Absatz 1 gemäss der Spezialgesetzgebung subventioniert wird, darf der Gesamtbetrag der von der öffentlichen Hand gewährten Finanzhilfen und Abgeltungen für dieses Objekt 80 % der subventionierbaren Ausgaben gemäss den Normen des Staates nicht übersteigen.
+Wenn ein Objekt nach Absatz 1 gemäss der Spezialgesetzgebung subventioniert wird, darf der Gesamtbetrag der von der öffentlichen Hand gewährten
+Finanzhilfen und Abgeltungen für dieses Objekt 80 % der subventionierbaren
+Ausgaben gemäss den Normen des Staates nicht übersteigen.
 Art. 51f
 
 Raumplanungsmassnahmen (Art. 113c Abs. 2 Bst. b–d RPBG) –
@@ -937,24 +924,25 @@ Verfahren
 1
 Die Gesuche um Finanzierung der Objekte nach Artikel 51e müssen jedes
 Jahr vor Ende des ersten Quartals von der Gemeinde oder vom regionalen
-Organ zusammen mit einer Offerte und allen zusätzlichen erforderlichen
-Dokumenten dem BRPA übermittelt werden. Nach dieser Frist gestellte Gesuche werden im folgenden Jahr behandelt.
+Organ zusammen mit einer Offerte und allen zusätzlichen erforderlichen Dokumenten dem BRPA übermittelt werden. Nach dieser Frist gestellte Gesuche werden im folgenden Jahr behandelt.
 20
 
 710.11
 
 Raumplanungs- und Baugesetz – R
-2
 
 Das BRPA informiert das betroffene regionale Organ oder die betroffene
 Gemeinde, wenn ein Objekt im Verlauf des Jahres, in dem das Gesuch gestellt worden ist, aufgrund der gesetzlichen Prioritätenordnung und der bereits getätigten Ausgaben nicht vom Fonds finanziert werden kann. Das regionale Organ oder die Gemeinde teilt dem BRPA mit, ob das Gesuch zurückgezogen wird oder im folgenden Jahr behandelt werden soll.
 3
 Wenn das Finanzierungsgesuch die Anforderung nach Absatz 1 erfüllt,
-übermittelt das BRPA dieses der Direktion, damit sie über den Betrag, der
-im Rahmen des verfügbaren Anteils gemäss Artikel 51a Abs. 2 und 3 ausbezahlt werden kann, entscheidet.
+übermittelt das BRPA dieses der Direktion, damit sie über den Betrag, der im
+Rahmen des verfügbaren Anteils gemäss Artikel 51a Abs. 2 und 3 ausbezahlt
+werden kann, entscheidet.
 4
-Die Direktion entscheidet über das Gesuch und teilt ihren Entscheid dem
-regionalen Organ oder der Gemeinde mit. Der Entscheid legt die Modalitä ten der Überwachung der Arbeiten und die allenfalls einzuhaltenden Bedin gungen fest.
+Die Direktion entscheidet über das Gesuch und teilt ihren Entscheid dem regionalen Organ oder der Gemeinde mit. Der Entscheid legt die Modalitäten
+der Überwachung der Arbeiten und die allenfalls einzuhaltenden Bedingungen fest.
+2
+
 Art. 51g
 
 Raumplanungsmassnahmen (Art. 113c Abs. 2 Bst. b–d RPBG) –
@@ -964,19 +952,13 @@ Die von der Direktion festgelegten Beträge werden ausbezahlt, sobald die
 Schlussabrechnung vorgelegt wird.
 Art. 51h Rückerstattung der Beträge und Strafbestimmungen
 1
-Wenn der Betrag für die Entschädigung oder Finanzierung von Raumpla nungsmassnahmen gemäss Artikel 51e nicht bestimmungsgemäss genutzt
-wird oder falls die damit verbundenen Bedingungen nicht eingehalten werden, kann die Direktion aufgrund einer sinngemässen Anwendung der Artikel 37 und 38 des Subventionsgesetzes vom 17. November 1999 die Rück erstattung des Betrags fordern.
+Wenn der Betrag für die Entschädigung oder Finanzierung von Raumplanungsmassnahmen gemäss Artikel 51e nicht bestimmungsgemäss genutzt
+wird oder falls die damit verbundenen Bedingungen nicht eingehalten werden, kann die Direktion aufgrund einer sinngemässen Anwendung der Artikel
+37 und 38 des Subventionsgesetzes vom 17. November 1999 die Rückerstattung des Betrags fordern.
 2
-Artikel 41 des Subventionsgesetzes vom 17. November 1999 gilt für Gesuche um Finanzierung von Raumplanungsmassnahmen nach Artikel 51e
-sinngemäss.
-3
-
-Bauten
-
-3.1
-
-Bauvorschriften (Art. 119 ff. RPBG)
-
+Artikel 41 des Subventionsgesetzes vom 17. November 1999 gilt für Gesuche um Finanzierung von Raumplanungsmassnahmen nach Artikel 51e sinngemäss.
+3 Bauten
+3.1 Bauvorschriften (Art. 119 ff. RPBG)
 3.1.1
 
 Allgemeines (Art. 119 und 120 RPBG)
@@ -991,7 +973,6 @@ durch das vorliegende Reglement geregelt.
 710.11
 
 Raumplanungs- und Baugesetz – R
-2
 
 Im Übrigen wird auf die technischen Normen der folgenden Fachorganisationen verwiesen:
 a) Schweizerischer Ingenieur- und Architektenverein (SIA);
@@ -1002,22 +983,24 @@ d) Vereinigung Schweizerischer Strassenfachleute (VSS).
 Für geschützte Objekte gelten die Bauvorschriften; die Wirkungen der Unterschutzstellung bleiben vorbehalten.
 4
 Vorbehalten bleibt die Anwendung der Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch.
+2
+
 Art. 53
 Änderung der Grenzen und Teilung einer Parzelle
 1
 Bei der Erstellung eines Änderungs- oder Teilungsverbals für eine Parzelle
-in der Bauzone vergewissert sich der patentierte Geometer oder die paten tierte Geometerin, dass die Zonen- und Bauvorschriften eingehalten werden.
+in der Bauzone vergewissert sich der patentierte Geometer oder die patentierte Geometerin, dass die Zonen- und Bauvorschriften eingehalten werden.
 Dazu hört sie oder er vorgängig die Gemeinde an.
 2
 Wenn eine Übertragung der Ausnützung gleichzeitig mit einer Änderung
 oder Teilung der Parzelle geplant wird, erstellen die betroffenen Eigentümer
 dazu eine Vereinbarung. Die patentierte Geometerin oder der patentierte
-Geometer unterbreitet diese Vereinbarung mit dem Verbalplan der Gemein de zur Begutachtung. Bei einem günstigen Gutachten der Gemeinde erstellt
-die Geometerin oder der Geometer das Verbal und stellt den Antrag für eine
-Eintragung der Vereinbarung in das Grundbuch. Sie oder er legt dem Verbal
-die Vereinbarung, den Verbalplan und das Gemeindegutachten in drei Ex emplaren bei. Sobald das Grundbuchamt die Eintragung vorgenommen hat,
-übermittelt die Geometerin oder der Geometer ein Exemplar der Vereinbarung mit dem Verbalplan und dem Gemeindegutachten an das Oberamt und
-ein weiteres Exemplar an das BRPA.
+Geometer unterbreitet diese Vereinbarung mit dem Verbalplan der Gemeinde
+zur Begutachtung. Bei einem günstigen Gutachten der Gemeinde erstellt die
+Geometerin oder der Geometer das Verbal und stellt den Antrag für eine Eintragung der Vereinbarung in das Grundbuch. Sie oder er legt dem Verbal die
+Vereinbarung, den Verbalplan und das Gemeindegutachten in drei Exemplaren bei. Sobald das Grundbuchamt die Eintragung vorgenommen hat, übermittelt die Geometerin oder der Geometer ein Exemplar der Vereinbarung
+mit dem Verbalplan und dem Gemeindegutachten an das Oberamt und ein
+weiteres Exemplar an das BRPA.
 3.1.2
 
 Bauweise und Wohnhausarten (Art.124 RPBG)
@@ -1025,9 +1008,8 @@ Bauweise und Wohnhausarten (Art.124 RPBG)
 Art. 54
 Geschlossene Bauweise (Art. 124 Abs. 2 RPBG)
 1
-Die geschlossene Bauweise wird auf Schemas des Anhangs 1 illustriert.
-Auf diesen sind verschiedene Vorschriften angegeben, die im Reglement
-zum Zonennutzungsplan oder in einem Detailbebauungsplan festgelegt werden können.
+Die geschlossene Bauweise wird auf Schemas des Anhangs 1 illustriert. Auf
+diesen sind verschiedene Vorschriften angegeben, die im Reglement zum Zonennutzungsplan oder in einem Detailbebauungsplan festgelegt werden können.
 
 22
 
@@ -1054,13 +1036,13 @@ b) ein Esszimmer;
 c) eine Küche;
 d) ein Zimmer.
 3
-Für jede Hauptwohnung kann eine zusätzliche Wohnung auf einem anderen Geschoss vorgesehen werden; die Nutzfläche der zusätzlichen Wohnung
-darf die Hälfte der Nutzfläche der Hauptwohnung nicht übersteigen.
+Für jede Hauptwohnung kann eine zusätzliche Wohnung auf einem anderen
+Geschoss vorgesehen werden; die Nutzfläche der zusätzlichen Wohnung darf
+die Hälfte der Nutzfläche der Hauptwohnung nicht übersteigen.
 Art. 57
 Wohnhausarten – Mehrfamilienhäuser
 1
-Als Mehrfamilienhäuser gelten Bauten, die vier oder mehr Wohnungen
-aufweisen und nicht unter die Typologie der Bauten nach Artikel 56 fallen.
+Als Mehrfamilienhäuser gelten Bauten, die vier oder mehr Wohnungen aufweisen und nicht unter die Typologie der Bauten nach Artikel 56 fallen.
 3.1.3
 
 Grundstück- und Umgebungsarbeiten, Architekturvorschriften (Art.
@@ -1069,8 +1051,8 @@ Grundstück- und Umgebungsarbeiten, Architekturvorschriften (Art.
 Art. 58
 Geländeänderung
 1
-Allgemein sind nur geringfügige Änderungen an der Topographie des natürlichen Geländes zugelassen. Das Projekt muss der Topographie des Geländes angepasst sein. Das fertig gestaltete Gelände muss mit jenem der
-Nachbarparzellen harmonieren.
+Allgemein sind nur geringfügige Änderungen an der Topographie des natürlichen Geländes zugelassen. Das Projekt muss der Topographie des Geländes
+angepasst sein. Das fertig gestaltete Gelände muss mit jenem der Nachbarparzellen harmonieren.
 2
 Das Gemeindereglement kann besondere Vorschriften vorsehen.
 
@@ -1085,52 +1067,54 @@ Böschungen
 1
 Böschungen dürfen eine Linie, die im Verhältnis 2:3 (2=Höhe, 3=Länge)
 steht, nicht überschreiten (Anhang 2, Abbildung 1). Diese wird gezogen ab
-Grundstücksrand, und zwar vom natürlichen Gelände oder von der Krone
-der Stützmauer für steigende Böschungen bzw. ab Mauersockel für abfallende Böschungen (Anhang 2, Abbildungen 2 und 3). Die Bestimmungen
-der Strassengesetzgebung über die Nachbargrundstücke bleiben vorbehalten.
+Grundstücksrand, und zwar vom natürlichen Gelände oder von der Krone der
+Stützmauer für steigende Böschungen bzw. ab Mauersockel für abfallende
+Böschungen (Anhang 2, Abbildungen 2 und 3). Die Bestimmungen der
+Strassengesetzgebung über die Nachbargrundstücke bleiben vorbehalten.
 2
-Wenn Privatpersonen Massnahmen zur Stabilisierung der Böschung treffen, können sie schriftlich Abweichungen von dieser Bestimmung vereinbaren.
+Wenn Privatpersonen Massnahmen zur Stabilisierung der Böschung treffen,
+können sie schriftlich Abweichungen von dieser Bestimmung vereinbaren.
 Art. 60
 Mauern
 1
-Die Einfriedigungs- oder Stützmauern dürfen auf der Grenzlinie nicht höher als 1,20 m sein (Anhang 2, Abbildungen 2 und 3). Übersteigt eine Mauer diese Höhe, so muss sie um ebenso viel zurückgesetzt werden. Die Höhe
-der Mauer wird ab gewachsenem Boden bei der Grundstücksgrenze gemessen.
+Die Einfriedigungs- oder Stützmauern dürfen auf der Grenzlinie nicht höher
+als 1,20 m sein (Anhang 2, Abbildungen 2 und 3). Übersteigt eine Mauer diese Höhe, so muss sie um ebenso viel zurückgesetzt werden. Die Höhe der
+Mauer wird ab gewachsenem Boden bei der Grundstücksgrenze gemessen.
 2
-Die Bestimmungen der Strassengesetzgebung über die Nachbargrundstücke bleiben vorbehalten.
+Die Bestimmungen der Strassengesetzgebung über die Nachbargrundstücke
+bleiben vorbehalten.
 Art. 61
 Zufahrten
 1
-Die Zufahrt zur öffentlichen oder privaten Strasse darf für den Verkehr
-keine Behinderung oder Gefahr darstellen. Die Zufahrtsrampen müssen den
+Die Zufahrt zur öffentlichen oder privaten Strasse darf für den Verkehr keine Behinderung oder Gefahr darstellen. Die Zufahrtsrampen müssen den
 SNV- und VSS-Normen entsprechen.
 2
-Die Zufahrt zu Gebäuden für Hilfeleistungen, namentlich für die Feuerwehr, muss gewährleistet sein.
+Die Zufahrt zu Gebäuden für Hilfeleistungen, namentlich für die Feuerwehr,
+muss gewährleistet sein.
 3
 Die Zufahrt und der Wendeplatz zur Garage gelten nicht als Parkplatz.
 4
-Die Garagen müssen in einem genügenden Abstand zur öffentlichen
-Strasse erstellt werden, damit beim Öffnen und Schliessen der Garagentore
-das Fahrzeug ausserhalb der Strasse parkiert werden kann.
+Die Garagen müssen in einem genügenden Abstand zur öffentlichen Strasse
+erstellt werden, damit beim Öffnen und Schliessen der Garagentore das Fahrzeug ausserhalb der Strasse parkiert werden kann.
 Art. 62
 Parkplätze
 1
-Jedes Gebäude muss über Parkplätze verfügen, deren Anzahl und Zuteilung an die verschiedenen Benützenden im Gemeindereglement nach Artikel 27 festgelegt werden.
+Jedes Gebäude muss über Parkplätze verfügen, deren Anzahl und Zuteilung
+an die verschiedenen Benützenden im Gemeindereglement nach Artikel 27
+festgelegt werden.
 2
-Parkplätze für Projekte nach Artikel 63 Abs. 2 RPBG müssen derart angeordnet werden, dass diese mit einer zweckmässigen und haushälterischen
-Bodennutzung im Einklang stehen.
+Parkplätze für Projekte nach Artikel 63 Abs. 2 RPBG müssen derart angeordnet werden, dass diese mit einer zweckmässigen und haushälterischen Bodennutzung im Einklang stehen.
 
 24
 
 710.11
 
 Raumplanungs- und Baugesetz – R
+
+Parkplätze für Einkaufszentren müssen grundsätzlich im Untergeschoss eingerichtet oder in den Hauptgebäuden integriert werden. Ausnahmen sind nur
+möglich, soweit die vorgesehene, hinreichend begründete Lösung einer hochwertigen Planung genügt und es erlaubt, die Parkplätze ebenfalls der Öffentlichkeit zugänglich zu machen.
 3
 
-Parkplätze für Einkaufszentren müssen grundsätzlich im Untergeschoss
-eingerichtet oder in den Hauptgebäuden integriert werden. Ausnahmen sind
-nur möglich, soweit die vorgesehene, hinreichend begründete Lösung einer
-hochwertigen Planung genügt und es erlaubt, die Parkplätze ebenfalls der
-Öffentlichkeit zugänglich zu machen.
 Art. 63
 Spiel- und Erholungsplätze
 1
@@ -1145,7 +1129,7 @@ Art. 64
 Baumaterialien und Farben
 1
 Die Baumaterialien und Farben von Fassaden und Bedachungen müssen so
-ausgewählt werden, dass für jeden Bau Einheit und Harmonie in architekto nischer Sicht und die gute Einordnung in die Umgebung gewährleistet sind.
+ausgewählt werden, dass für jeden Bau Einheit und Harmonie in architektonischer Sicht und die gute Einordnung in die Umgebung gewährleistet sind.
 Art. 65
 Dachlukarnen
 1
@@ -1165,31 +1149,33 @@ Energetische Konzeption
 Die energetische Konzeption eines Gebäudes muss den Bestimmungen des
 Energiereglements entsprechen.
 Art. 67
+
 Treppen, Geländer
-1
+
 Die Treppen müssen nach den geltenden technischen Vorschriften beschaffen sein.
+1
 
 25
 
 710.11
 
 Raumplanungs- und Baugesetz – R
-2
 
 Öffnungen, die ins Leere führen, wie Fenstertüren, Balkone, Treppen, Terrassen, müssen mit einem Geländer gemäss den geltenden technischen Vorschriften versehen sein.
+2
+
 Art. 68
 Bewohnbare Räume
 1
-Als bewohnbar gilt jeder Raum, der für das Wohnen oder Arbeiten dauer haft benützt werden kann.
+Als bewohnbar gilt jeder Raum, der für das Wohnen oder Arbeiten dauerhaft benützt werden kann.
 2
 Jeder bewohnbare Raum muss ausreichende hygienische Bedingungen aufweisen.
 3
-Räume können nur unter folgenden Bedingungen zum Wohnen genutzt
-werden:
+Räume können nur unter folgenden Bedingungen zum Wohnen genutzt werden:
 a) die Räume müssen natürlich belichtet und ihrem Zweck entsprechend
 ausgerichtet sein; die Fensterbrüstung darf nicht höher als 1,20 m sein
-und die Sicht muss horizontal in einem Abstand von mindestens 4,00
-m frei sein;
+und die Sicht muss horizontal in einem Abstand von mindestens 4,00 m
+frei sein;
 b) die Anforderungen nach Artikel 69 ff. sind anwendbar.
 3bis
 Ausnahmen von Absatz 3 Bst. a bei der Höhe der Brüstungen können im
@@ -1203,16 +1189,15 @@ Mindestfläche der Zimmer
 1
 Die Fläche eines Wohnzimmers muss im Verhältnis zur Grösse der Wohnung bemessen sein. Sie darf nicht kleiner als 16 m² sein.
 2
-Die Wohnfläche eines Zimmers für eine Person darf nicht weniger als
-10 m² betragen. Kleinere Zimmer sind nur zugelassen, wenn sie mit anderen
-Zimmern verbunden werden können.
+Die Wohnfläche eines Zimmers für eine Person darf nicht weniger als 10 m²
+betragen. Kleinere Zimmer sind nur zugelassen, wenn sie mit anderen Zimmern verbunden werden können.
 3
 Die Wohnfläche eines Zimmers für zwei Personen darf nicht weniger als
 14 m² betragen.
 4
 Für Mansardenzimmer wird die Fläche 1,50 m ab Fussboden berechnet.
 5
-In den folgenden Fällen kann von den Vorschriften der Absätze 2 - 4 abge wichen werden:
+In den folgenden Fällen kann von den Vorschriften der Absätze 2 - 4 abgewichen werden:
 a) bei Einzelwohnhäusern;
 b) bei Umbauten an Gebäuden, bei denen der Zustand es rechtfertigt;
 c) bei gewissen zeitlich beschränkten Wohnungsarten.
@@ -1226,13 +1211,15 @@ Raumplanungs- und Baugesetz – R
 Art. 70
 Stockwerkhöhe
 1
-Die Stockwerkhöhe im Sinne von Ziff. 5.4 des Anhangs der interkantona len Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) darf
-nicht kleiner als 2,40 m sein.
+Die Stockwerkhöhe im Sinne von Ziff. 5.4 des Anhangs der interkantonalen
+Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) darf nicht
+kleiner als 2,40 m sein.
 2
 Folgt die Decke der Dachneigung, muss die minimale Stockwerkhöhe wenigstens auf der Hälfte der Fläche jedes Raumes eingehalten werden.
 3
-Für Einzelwohnhäuser nach Artikel 55 können Ausnahmen zu den Bestimmungen in den Absätzen 1 und 2 gestattet werden, sofern die Belichtung
-und Belüftung genügen. Das Gleiche gilt für Umbauten, wenn dies der Zustand rechtfertigt, und für gewisse zeitlich beschränkte Wohnungsarten.
+Für Einzelwohnhäuser nach Artikel 55 können Ausnahmen zu den Bestimmungen in den Absätzen 1 und 2 gestattet werden, sofern die Belichtung und
+Belüftung genügen. Das Gleiche gilt für Umbauten, wenn dies der Zustand
+rechtfertigt, und für gewisse zeitlich beschränkte Wohnungsarten.
 Art. 71
 Sonneneinstrahlung, Belichtung und Belüftung
 1
@@ -1241,7 +1228,7 @@ In den Wohnhäusern müssen die Wohnzimmer und Zimmer genügend besonnt sein.
 In Wohnräumen darf die Belichtungsfläche der Fenster nicht kleiner als
 1/10 der Zimmerfläche sein und muss mindestens 1,00 m² betragen.
 3
-Ist es aufgrund der architektonischen Eigenart oder des Zustands erforder lich, so können Ausnahmen von Absatz 1 und 2 gestattet werden.
+Ist es aufgrund der architektonischen Eigenart oder des Zustands erforderlich, so können Ausnahmen von Absatz 1 und 2 gestattet werden.
 4
 Jeder Wohnraum muss entweder durch eine oder mehrere Türen oder Fenster natürlich oder durch ein mechanisches Ventilationssystem belüftet werden.
 Art. 72
@@ -1252,16 +1239,13 @@ Grösse im Verhältnis zur Wohnungsfläche angemessen sein muss.
 Art. 73
 Gemeinschaftsräume
 1
-Mehrfamilienhäuser nach Artikel 57 müssen über Gemeinschaftsräume,
-wie Waschküchen, Trockenräume, Keller, Ablageräume (für Fahrräder, Kinderwagen…), verfügen, die im Verhältnis zur Grösse dieser Mehrfamilienhäuser stehen.
-3.1.5
-
-Zugang für Menschen mit Behinderungen (Art. 129 RPBG)
-
+Mehrfamilienhäuser nach Artikel 57 müssen über Gemeinschaftsräume, wie
+Waschküchen, Trockenräume, Keller, Ablageräume (für Fahrräder, Kinderwagen…), verfügen, die im Verhältnis zur Grösse dieser Mehrfamilienhäuser
+stehen.
+3.1.5 Zugang für Menschen mit Behinderungen (Art. 129 RPBG)
 Art. 74
 1
-Werke, für die Artikel 129 RPBG gilt, müssen entsprechend den anwendbaren technischen Normen für ein behindertengerechtes Bauen konzipiert
-werden.
+Werke, für die Artikel 129 RPBG gilt, müssen entsprechend den anwendbaren technischen Normen für ein behindertengerechtes Bauen konzipiert werden.
 
 27
 
@@ -1283,25 +1267,28 @@ Art. 76
 Vorspringende Gebäudeteile (Ziff. 3.4 Anhang IVHB)
 1
 Als vorspringende Gebäudeteile gelten Gebäudeteile:
-a) deren Tiefe 3 m oder 1,50 m für Dachvorsprünge bis zur Projektion
-der Fassadenlinie nicht überschreitet und
-b) deren Länge, mit Ausnahme derjenigen der Dachvorsprünge, ein Drittel der entsprechenden Fassade nicht überschreitet.
+a) deren Tiefe 3 m oder 1,50 m für Dachvorsprünge bis zur Projektion der
+Fassadenlinie nicht überschreitet und
+b) deren Länge, mit Ausnahme derjenigen der Dachvorsprünge, ein Drittel
+der entsprechenden Fassade nicht überschreitet.
 2
 Ein vorspringender Gebäudeteil darf den Abstand zur Grenze nicht um
 mehr als 1 m überschreiten.
 Art. 77
 Untergeschosse (Ziff. 6.2 Anhang IVHB)
 1
-Als Untergeschosse gelten Geschosse, bei denen die Oberkante des fertigen Bodens im Mittel höchstens 1 m über die Fassadenlinie hinausragt.
+Als Untergeschosse gelten Geschosse, bei denen die Oberkante des fertigen
+Bodens im Mittel höchstens 1 m über die Fassadenlinie hinausragt.
 Art. 78
 Dachgeschosse (Ziff. 6.3 Anhang IVHB)
 1
 Als Dachgeschosse gelten Geschosse, deren Kniestockhöhen 1,5 m nicht
 überschreiten.
-2
 Wo das Gemeindereglement asymmetrische Giebeldächer oder Pultdächer
 erlaubt, können differenzierte Kniestockhöhen zur Ausgestaltung der Dachgeschosse festgelegt werden. Die kleine Kniestockhöhe darf den Wert gemäss Absatz 1 nicht überschreiten, während die grosse Kniestockhöhe frei
 bestimmt werden kann.
+2
+
 Art. 79
 Attikageschosse (Ziff. 6.4 Anhang IVHB)
 1
@@ -1322,16 +1309,17 @@ Raumplanungs- und Baugesetz – R
 Art. 80
 Ziffern – Geschossflächenziffer (Ziff. 8.2 Anhang IVHB)
 1
-In Wohnzonen mit offener Bauweise darf die Geschossflächenziffer gemäss Gemeindereglement nicht unter 0,6 sein.
+In Wohnzonen mit offener Bauweise darf die Geschossflächenziffer gemäss
+Gemeindereglement nicht unter 0,6 sein.
 2
 In Arbeitszonen, für die keine Baumassenziffer gilt (Ziff. 8.3 Anhang
 IVHB), darf die Geschossflächenziffer nicht unter 0,75 sein.
 3
-In Zonen mit offener Bauweise kann das Gemeindereglement auf die Festlegung der Geschossflächenziffer verzichten, sofern die anderen Vorschriften genügen.
+In Zonen mit offener Bauweise kann das Gemeindereglement auf die Festlegung der Geschossflächenziffer verzichten, sofern die anderen Vorschriften
+genügen.
 4
-Für den Umbau eines bestehenden Gebäudes in der Bauzone müssen die
-für die betreffende Zone festgelegten Werte nicht eingehalten werden,
-wenn:
+Für den Umbau eines bestehenden Gebäudes in der Bauzone müssen die für
+die betreffende Zone festgelegten Werte nicht eingehalten werden, wenn:
 a) das Gebäude im Zonennutzungsplan aufgeführt ist;
 b) der Umbau innerhalb des ursprünglichen Volumens erfolgt;
 c) aufgrund der Parzellenfläche bei einem Umbau innerhalb des ursprünglichen Gebäudevolumens die Geschossflächenziffer für die entsprechende Zone nicht eingehalten werden kann;
@@ -1345,19 +1333,19 @@ die weiteren Bauvorschriften eingehalten werden.
 Flächen mit einer Stockwerkhöhe unter 1,50 m werden bei der Berechnung
 der Geschossflächenziffer nicht berücksichtigt.
 6
-Den sanierten Gebäuden, die mindestens der Klassierung B des Gebäude energieausweises der Kantone (GEAK) genügen, und den Neubauten, die
-der Klassierung A des GEAK entsprechen, wird ein Bonus von 10 % auf der
-im Gemeindereglement festgelegten Geschossflächenziffer gewährt.
+Den sanierten Gebäuden, die mindestens der Klassierung B des Gebäudeenergieausweises der Kantone (GEAK) genügen, und den Neubauten, die der
+Klassierung A des GEAK entsprechen, wird ein Bonus von 10 % auf der im
+Gemeindereglement festgelegten Geschossflächenziffer gewährt.
 7
 In Zonen mit geschlossener Bauweise ist die Geschossflächenziffer nicht
 anwendbar.
 Art. 81
 Ziffern – Überbauungsziffer (Ziff. 8.4 Anhang IVHB)
 1
-In Zonen mit offener Bauweise kann das Gemeindereglement auf die Festlegung der Überbauungsziffer verzichten, sofern die anderen Vorschriften
-genügen.
+In Zonen mit offener Bauweise kann das Gemeindereglement auf die Festlegung der Überbauungsziffer verzichten, sofern die anderen Vorschriften genügen.
 2
 In Zonen mit geschlossener Bauweise ist die Überbauungsziffer nicht anwendbar.
+
 29
 
 710.11
@@ -1368,8 +1356,8 @@ Art. 82
 Abstände – Verringerte Abstände (Art. 132 Abs. 3 RPBG)
 1
 Für ein Gebäude, das nur Nebennutzflächen aufweist, beträgt der Abstand
-zur Grundstücksgrenze wenigstens die Hälfte der Höhe des Gebäudeteils,
-der ausserhalb des Baubereichs (Ziff. 7.4 Anhang IVHB) liegt, sofern (siehe
+zur Grundstücksgrenze wenigstens die Hälfte der Höhe des Gebäudeteils, der
+ausserhalb des Baubereichs (Ziff. 7.4 Anhang IVHB) liegt, sofern (siehe
 Schemas des Anhangs 3):
 a) der Bau die Einheit der Gebäude nicht beeinträchtigt und er so erstellt
 wird, dass er die Feuerbekämpfung nicht behindert;
@@ -1384,14 +1372,14 @@ erstellt werden. Die Vorschriften der Spezialgesetzgebung bleiben vorbehalten.
 Art. 83
 Abstände – Erhöhte Abstände (Art. 132 Abs. 4 RPBG)
 1
-Wenn die Gesamthöhe eines Gebäudes 10 m und eine Fassadenlänge dieses Gebäudes 30 m übersteigt, muss der Abstand der betroffenen Fassade
-zur Grundstücksgrenze wenigstens ein Fünftel dieser Fassadenlänge betragen.
+Wenn die Gesamthöhe eines Gebäudes 10 m und eine Fassadenlänge dieses
+Gebäudes 30 m übersteigt, muss der Abstand der betroffenen Fassade zur
+Grundstücksgrenze wenigstens ein Fünftel dieser Fassadenlänge betragen.
 2
 Absatz 1 ist auf Industrie-, Gewerbe- und Handelsgebäude, die ihren
 Standort in der dafür geschaffenen Zone haben, nicht anwendbar; ausgenommen auf diejenige, die an der Grenze der übrigen Bauzonen liegen.
 3
-Die Gemeinde kann den Grundsatz nach Absatz 1 nur auf der Grundlage
-besonderer Planungsstudien im Rahmen der Ortsplanung lockern. Artikel 71
+Die Gemeinde kann den Grundsatz nach Absatz 1 nur auf der Grundlage besonderer Planungsstudien im Rahmen der Ortsplanung lockern. Artikel 71
 bleibt vorbehalten.
 4
 Die Bestimmungen zur Erhöhung des Abstands sind auf Gebäude, deren
@@ -1409,14 +1397,11 @@ gewährt.
 
 Raumplanungs- und Baugesetz – R
 
-3.2
-
-Baubewilligung
-
+3.2 Baubewilligung
 3.2.1
 
-Bewilligungspflicht und Befreiung von der Bewilligung,
-anwendbares Verfahren (Art. 135 und 139 RPBG)
+Bewilligungspflicht und Befreiung von der Bewilligung, anwendbares
+Verfahren (Art. 135 und 139 RPBG)
 
 Art. 84
 Bewilligungspflicht – Nach dem ordentlichen Verfahren
@@ -1424,31 +1409,28 @@ Bewilligungspflicht – Nach dem ordentlichen Verfahren
 Nach dem ordentlichen Verfahren sind baubewilligungspflichtig:
 a) der Bau neuer Gebäude, der Abbruch (unter Vorbehalt von Artikel 150
 Abs. 1 RPBG), der Wiederaufbau, die Vergrösserung und Aufstockung;
-b) Ausbesserungen und Umbauten, welche die Gebäudestruktur, die
-schützenswerten Elemente oder die Zweckbestimmung der Räume
-verändern;
+b) Ausbesserungen und Umbauten, welche die Gebäudestruktur, die schützenswerten Elemente oder die Zweckbestimmung der Räume verändern;
 c) Nutzungsänderungen von Räumen und die Änderungen von Anlagen,
-die die Umwelt beeinträchtigen könnten, insbesondere neue Anlagen
-im Sinne von Artikel 2 Abs. 4 Bst. a der Luftreinhalte-Verordnung
-(LRV), wesentlich geänderte Anlagen im Sinne von Artikel 8 Abs. 2
-und 3 der Lärmschutz-Verordnung (LSV), geänderte Anlagen im Sinne
-von Artikel 9 der Verordnung über den Schutz vor nichtionisierender
-Strahlung (NISV), Anlagen, die der Umweltverträglichkeitsprüfung im
-Sinne von Artikel 10a des Umweltschutzgesetzes vom 7. Oktober
-1983 (USG) unterstehen, und wassergefährdende Anlagen;
-d) Heizungsanlagen und damit verbundene technische Anlagen unter Vorbehalt von Artikel 85 Abs. 1 Bst. d;
+die die Umwelt beeinträchtigen könnten, insbesondere neue Anlagen im
+Sinne von Artikel 2 Abs. 4 Bst. a der Luftreinhalte-Verordnung (LRV),
+wesentlich geänderte Anlagen im Sinne von Artikel 8 Abs. 2 und 3 der
+Lärmschutz-Verordnung (LSV), geänderte Anlagen im Sinne von Artikel 9 der Verordnung über den Schutz vor nichtionisierender Strahlung
+(NISV), Anlagen, die der Umweltverträglichkeitsprüfung im Sinne von
+Artikel 10a des Umweltschutzgesetzes vom 7. Oktober 1983 (USG) unterstehen, und wassergefährdende Anlagen;
+d) Heiz- und/oder Warmwasseranlagen und damit verbundene technische
+Anlagen unter Vorbehalt von Artikel 85 Abs. 1 Bst. d;
 e) …
 f)
 Tiefbauwerke, wie Aufschüttungen, Abgrabungen, Stützmauern, die
-höher sind als 1,20 m ab gewachsenem Boden, Lärmschutzmauern
-und –wände, Leitungen, Kanalisationen, Wasserfassungen, der Ausbau
-von Wasserläufen sowie die Zugänge zu einer öffentlichen Strasse, der
-summarische Ausbau von Gemeindestrassen, die Strassen und
-Brücken, die nicht unter die Strassengesetzgebung fallen;
+höher sind als 1,20 m ab gewachsenem Boden, Lärmschutzmauern und
+–wände, Leitungen, Kanalisationen, Wasserfassungen, der Ausbau von
+Wasserläufen sowie die Zugänge zu einer öffentlichen Strasse, der summarische Ausbau von Gemeindestrassen, die Strassen und Brücken, die
+nicht unter die Strassengesetzgebung fallen;
 g) der Kiesabbau, die Deponien und die Steinbrüche sowie alle Anlagen,
 die mit diesen Installationen zusammenhängen;
 bis
-g ) Materialentnahmen aus öffentlichen Gewässern, für die ein Kurzbericht zur Umweltverträglichkeit verfasst werden muss (Art. 58 GewR);
+g ) Materialentnahmen aus öffentlichen Gewässern, für die ein Kurzbericht
+zur Umweltverträglichkeit verfasst werden muss (Art. 58 GewR);
 h) Sport- und Freizeiteinrichtungen, wie Sportplätze, Eisbahnen, Häfen,
 öffentliche Schwimmbäder und Badestrände, Schiessstände und -anlagen, Motocrosspisten, Kartbahnen, Modellbahnen, Kunstschneeanlagen, Camping- und Wohnwagenplätze;
 
@@ -1470,23 +1452,21 @@ Landschaft, eines Ortes oder eines Quartiers merklich verändern. Vorbehalten bl
 Sanierungsarbeiten, die mit einer Bodenveränderung verbunden sind;
 Tankstellen, Silos und Behälter jeder Art;
 Sendeanlagen, die der NISV unterstehen;
-Treibhäuser und Tunnels für die Landwirtschaft, den Gemüse- und
-Gartenbau, die für den ganzjährigen Betrieb bestimmt sind.
+Treibhäuser und Tunnels für die Landwirtschaft, den Gemüse- und Gartenbau, die für den ganzjährigen Betrieb bestimmt sind.
 
 Art. 85
 Bewilligungspflicht – Nach dem vereinfachten Verfahren
 1
 Nach dem vereinfachten Verfahren sind baubewilligungspflichtig:
-a) Stützmauern bis zu einer Höhe von 1,20 m ab gewachsenem Boden
-und die Einfriedungsmauern;
+a) Stützmauern bis zu einer Höhe von 1,20 m ab gewachsenem Boden und
+die Einfriedungsmauern;
 b) Unterhalts-, Ausbesserungs- und Renovationsarbeiten an Dach und
 Fassade, die das Aussehen des Bauwerkes wesentlich verändern;
 c) Nutzungsänderungen und Anlageänderungen, die weder Arbeiten erfordern noch die Umwelt oder Gewässer beeinträchtigen;
 bis
 c ) Umnutzungen zu Zweitwohnzwecken von bisher zu Erstwohnzwecken
 genutzten Wohnungen sowie Änderungen nach der Bundesgesetzgebung über Zweitwohnungen (Art. 13 ZWG), soweit diese weder Arbeiten erfordern noch die Umwelt oder die Gewässer beeinträchtigen;
-d) Wechsel von Heizsystemen einschliesslich der erforderlichen Arbeiten
-zur Einrichtung der neuen Anlage;
+d) der Ersatz von Heiz- und Warmwassersystemen, einschliesslich der damit verbundenen Arbeiten;
 e) Sanitäranlagen;
 f)
 Solaranlagen, sofern sie nicht gemäss dem Bundesrecht bewilligungsfrei sind; insbesondere sind Solaranlagen auf Bauten, die sich in der
@@ -1495,11 +1475,11 @@ gemäss Artikel 72 Abs. 1 RPBG befinden, der Baubewilligungspflicht
 unterstellt;
 g) Abgrabungen und Aufschüttungen bis zu einer maximalen Höhe von
 1,20 m ab gewachsenem Boden und deren Fläche 500 m² nicht überschreitet;
-h) Tafeln und andere Reklameträger unter Vorbehalt von Artikel 84 Bst.
-i;
+h) Tafeln und andere Reklameträger unter Vorbehalt von Artikel 84 Bst. i;
 i)
 Automaten;
-ibis) die Standorte für das Aufstellen mobiler Küchen;
+bis
+i ) die Standorte für das Aufstellen mobiler Küchen;
 
 32
 
@@ -1509,8 +1489,9 @@ Raumplanungs- und Baugesetz – R
 
 j)
 
-die übrigen geringfügigen Bauten und Anlagen, die nicht zu Wohnund Arbeitszwecken genutzt werden und auch nicht als solche nutzbar
-sind, wie Radioantennen, Hütten für Kleintiere (Hühnerställe, Kaninchenställe…), Garagen, Autounterstände oder Parkplätze, Gartenhäuser, unbeheizte Wintergärten, Biotope, private Schwimmbäder.
+die übrigen geringfügigen Bauten und Anlagen, die nicht zu Wohn- und
+Arbeitszwecken genutzt werden und auch nicht als solche nutzbar sind,
+wie Radioantennen, Hütten für Kleintiere (Hühnerställe, Kaninchenställe…), Garagen, Autounterstände oder Parkplätze, Gartenhäuser, unbeheizte Wintergärten, Biotope, private Schwimmbäder.
 2
 Im Zweifelsfalle holt der Gemeinderat vorher das Gutachten der Oberamtsperson ein.
 Art. 86
@@ -1519,16 +1500,12 @@ Bewilligungspflicht – Spezialgesetzgebung
 Vorbehalten sind die besonderen Bestimmungen der Bundesgesetzgebung
 sowie namentlich die Bestimmungen über:
 a) die Reklamen (Gesetz vom 6. November 1986 über die Reklamen);
-b) die freistehenden Klimatisierungs- und Heizungsanlagen sowie die
-Heizungen von Schwimmbädern (Energiegesetz vom 9. Juni 2000);
+b) die freistehenden Klimatisierungs- und Heizungsanlagen sowie die Heizungen von Schwimmbädern (Energiegesetz vom 9. Juni 2000);
 c) die Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger
-Brenn- oder Treibstoffe, die der eidgenössischen Bewilligung nicht
-unterstellt sind (Beschluss vom 5. Juni 1979);
+Brenn- oder Treibstoffe, die der eidgenössischen Bewilligung nicht unterstellt sind (Beschluss vom 5. Juni 1979);
 d) die Luftseilbahnen zur Personenbeförderung ohne Bundeskonzession
 (Beschluss vom 9. Dezember 1980);
-e) die Aufzüge, Warenaufzüge und Fahrtreppen (Verordnung vom
-28. Dezember 1965 betreffend die Feuerpolizei und den Schutz gegen
-Elementarschäden);
+e) die Aufzüge, Warenaufzüge und Fahrtreppen (Verordnung vom 28. Dezember 1965 betreffend die Feuerpolizei und den Schutz gegen Elementarschäden);
 f)
 die Bodenverbesserungen (Gesetz vom 2. März 1999 über den Wald
 und den Schutz vor Naturereignissen und dessen Ausführungsreglement; Gesetz vom 30. Mai 1990 über die Bodenverbesserungen).
@@ -1539,10 +1516,9 @@ Keine Baubewilligung ist nötig für:
 a) Unterhalts- und Ausbesserungsarbeiten, die weder das Aussehen und
 die Struktur des Bauwerkes noch die Zweckbestimmung der Räume
 wesentlich verändern;
-b) kleinere Nebenanlagen wie Parabolantennen, nicht überdachte Gartenterrassen, private Gartenkamine, private Kinderspielplätze, Schwimmbäder (zerlegbar oder aufblasbar) ohne Wasseraufbereitungssystem,
-die nicht überdeckt und nicht beheizt sind;
-c) Garten- und Aussenraumgestaltungen oder Anlagen wie Treppen,
-Brunnen, Skulpturen;
+b) kleinere Nebenanlagen wie Parabolantennen, nicht überdachte Gartenterrassen, private Gartenkamine, private Kinderspielplätze, Schwimmbäder (zerlegbar oder aufblasbar) ohne Wasseraufbereitungssystem, die
+nicht überdeckt und nicht beheizt sind;
+c) Garten- und Aussenraumgestaltungen oder Anlagen wie Treppen, Brunnen, Skulpturen;
 d) Einfriedungen;
 
 33
@@ -1558,16 +1534,14 @@ f)
 Wohnwagen und Mobilheime in den von der Ortsplanung dafür vorgesehenen Zonen.
 2
 Das vereinfachte Verfahren ist indessen anwendbar, wenn sich die in den
-Buchstaben a bis d aufgezählten Bauten und Anlagen in einer Schutzzone
-befinden oder in Verbindung stehen zu einem geschützten Gebäude.
+Buchstaben a bis d aufgezählten Bauten und Anlagen in einer Schutzzone befinden oder in Verbindung stehen zu einem geschützten Gebäude.
 3
 Bewilligungsfreie Solaranlagen nach dem Bundesrecht müssen dreissig
 Tage vor Baubeginn der Gemeinde gemeldet werden. Welche Pläne und Unterlagen der Meldung beigelegt werden müssen, wird in den Richtlinien der
 Direktion (Art. 89 Abs. 2) festgelegt.
 4
-Umnutzungen nach der Bundesgesetzgebung über Zweitwohnungen (Art.
-7 ZWV) müssen innerhalb von 30 Tagen ab Wohnungsbezug der Oberamtsperson schriftlich gemeldet werden. Die Oberamtsperson informiert das
-Grundbuchamt von Amtes wegen über die Umnutzung, damit dieses die Anmerkung ändern kann.
+Umnutzungen nach der Bundesgesetzgebung über Zweitwohnungen (Art. 7
+ZWV) müssen innerhalb von 30 Tagen ab Wohnungsbezug der Oberamtsperson schriftlich gemeldet werden. Die Oberamtsperson informiert das Grundbuchamt von Amtes wegen über die Umnutzung, damit dieses die Anmerkung ändern kann.
 3.2.2
 
 Baubewilligungsverfahren (Art. 137, 140, 144, 147–149 RPBG)
@@ -1582,13 +1556,12 @@ nimmt Stellung zum Gesuch und übergibt das Dossier dem BRPA.
 Sämtliche Bestandteile des Gesuchs müssen elektronisch erfasst und mit
 Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
 3
-Das Gesuch muss ebenfalls in Papierform eingereicht werden. Die Direkti on legt in einer Richtlinie die Anzahl der in Papierform einzureichenden
-Dossiers fest.
+Das Gesuch muss ebenfalls in Papierform eingereicht werden. Die Direktion legt in einer Richtlinie die Anzahl der in Papierform einzureichenden Dossiers fest.
 4
 Das BRPA holt die Stellungnahmen der interessierten Amtsstellen und Organe ein. Es gibt diese sowie die eigene Stellungnahme dem Gesuchsteller
 oder der Gesuchstellerin, der Gemeinde und der Oberamtsperson bekannt.
 5
-Für die Fälle nach Artikel 155 RPBG ist ein Vorprüfungsgesuch obligato risch.
+Für die Fälle nach Artikel 155 RPBG ist ein Vorprüfungsgesuch obligatorisch.
 Art. 89
 Hinterlegung des Baugesuchs
 1
@@ -1600,7 +1573,6 @@ sie oder er ein Baugesuch mit der Anwendung für das Baubewilligungsverfahren be
 710.11
 
 Raumplanungs- und Baugesetz – R
-2
 
 Sämtliche Bestandteile des Gesuchs müssen elektronisch erfasst und mit
 Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
@@ -1608,14 +1580,15 @@ Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
 Das Gesuch muss ebenfalls in Papierform eingereicht werden.
 4
 Im Gesuch müssen sämtliche zur Prüfung erforderlichen Angaben und Dokumente gemäss den Richtlinien der Direktion enthalten sein. In diesen
-Richtlinien wird die Anzahl der in Papierform einzureichenden Dossiers
-festgelegt.
+Richtlinien wird die Anzahl der in Papierform einzureichenden Dossiers festgelegt.
+2
+
 Art. 89a Erfassung der Dokumente
 1
 Grundsätzlich wird das Gesuch mit den Plänen und Anhängen von der Gesuchstellerin oder vom Gesuchsteller oder von der Person, die sie oder ihn
 vertritt, elektronisch erfasst.
 2
-Die Gemeinde oder subsidiär das BRPA nimmt die vollständige oder teil weise elektronische Erfassung des Gesuchs, der Pläne und der Anhänge vor,
+Die Gemeinde oder subsidiär das BRPA nimmt die vollständige oder teilweise elektronische Erfassung des Gesuchs, der Pläne und der Anhänge vor,
 wenn die Gesuchstellerin oder der Gesuchsteller beziehungsweise ihre oder
 seine Vertretung nicht über die notwendigen technischen Mittel oder Kenntnisse verfügt.
 Art. 90
@@ -1629,13 +1602,15 @@ Formmängeln behaftetes Gesuch tritt sie nicht ein.
 3
 Widerspricht ein Projekt offensichtlich dem öffentlichen Baurecht oder
 könnte es nur mit einer Abweichung bewilligt werden, die nicht beantragt
-wurde, benachrichtigt die Gemeinde die Gesuchstellerin oder den Gesuchsteller oder die Person, die sie oder ihn vertritt, schriftlich darüber. Das Ver fahren wird fortgesetzt, sofern die Gesuchstellerin oder der Gesuchsteller
-oder die Person, die sie oder ihn vertritt, die Gemeindebehörde innert dreissig Tagen ab Eröffnung des Mangels darüber informiert, am Gesuch festhalten zu wollen. Ansonsten gilt das Gesuch als zurückgezogen.
+wurde, benachrichtigt die Gemeinde die Gesuchstellerin oder den Gesuchsteller oder die Person, die sie oder ihn vertritt, schriftlich darüber. Das Verfahren wird fortgesetzt, sofern die Gesuchstellerin oder der Gesuchsteller
+oder die Person, die sie oder ihn vertritt, die Gemeindebehörde innert dreissig
+Tagen ab Eröffnung des Mangels darüber informiert, am Gesuch festhalten
+zu wollen. Ansonsten gilt das Gesuch als zurückgezogen.
 Art. 91
 Aufstellen von Baugespannen
 1
 Die Aufstellung der Baugespanne, die die Profile der Baute aufzeigen, ist
-obligatorisch. Sie hat spätestens am Tag der Publikation im Amtsblatt zu er folgen.
+obligatorisch. Sie hat spätestens am Tag der Publikation im Amtsblatt zu erfolgen.
 2
 Bevor die Baubewilligung erteilt ist, dürfen die Baugespanne nicht ohne
 Einwilligung der zuständigen Behörde entfernt werden.
@@ -1645,11 +1620,13 @@ Einwilligung der zuständigen Behörde entfernt werden.
 710.11
 
 Raumplanungs- und Baugesetz – R
-3
 
 Je nach Art und Bedeutung des Baus kann die Gemeinde die Gesuchstellerin oder den Gesuchsteller von der Pflicht, Baugespanne aufzustellen, befreien.
 4
-Die Gemeinde kann das Aufstellen von Baugespannen für die Auflage eines Detailbebauungsplans verlangen.
+Die Gemeinde kann das Aufstellen von Baugespannen für die Auflage eines
+Detailbebauungsplans verlangen.
+3
+
 Art. 92
 Veröffentlichung
 1
@@ -1658,61 +1635,65 @@ rasch als möglich die Veröffentlichung im Amtsblatt. Sie kann überdies die
 Anzeige mit anderen zur Verfügung stehenden Kommunikationsmitteln veröffentlichen.
 2
 Die Anzeige der öffentlichen Auflage oder im Falle des vereinfachten Verfahrens der eingeschriebene Brief enthält den Namen der Gesuchstellerin
-oder des Gesuchstellers, der Grundeigentümerschaft (gegebenenfalls den
-Namen der Nutzniesserin oder des Nutzniessers eines Verkaufsversprechens), der Architektin oder des Architekten, der Ingenieurin oder des Ingenieurs oder einer anderen projektverantwortlichen Person, die kartographischen Koordinaten sowie Gegenstand und Art der Arbeiten.
+oder des Gesuchstellers, der Grundeigentümerschaft (gegebenenfalls den Namen der Nutzniesserin oder des Nutzniessers eines Verkaufsversprechens),
+der Architektin oder des Architekten, der Ingenieurin oder des Ingenieurs
+oder einer anderen projektverantwortlichen Person, die kartographischen Koordinaten sowie Gegenstand und Art der Arbeiten.
 3
-Ein allfälliges Abweichungsgesuch und ein allfälliger Umweltverträglich keitsbericht müssen ebenfalls in der Anzeige oder im Falle des vereinfachten Verfahrens im eingeschriebenen Brief enthalten sein.
+Ein allfälliges Abweichungsgesuch und ein allfälliger Umweltverträglichkeitsbericht müssen ebenfalls in der Anzeige oder im Falle des vereinfachten
+Verfahrens im eingeschriebenen Brief enthalten sein.
 Art. 93
 Einsprache (Art. 140 Abs. 3 RPBG)
 1
 Wird eine Einsprache eingereicht, so informiert die Gemeinde die Gesuchstellerin oder den Gesuchsteller darüber und leitet ihr oder ihm eine Kopie
 der Einsprache zu.
 2
-Im Falle einer Einsprache kann die Gemeinde oder die Oberamtsperson
-die Parteien zu einer Einigungsverhandlung einladen.
+Im Falle einer Einsprache kann die Gemeinde oder die Oberamtsperson die
+Parteien zu einer Einigungsverhandlung einladen.
 Art. 94
 Stellungnahmen und Vorentscheide – Im ordentlichen Verfahren
 1
-Die Gemeinde begutachtet die Baubewilligungsgesuche und nimmt Stellung zu den allfälligen Einsprachen. Sie übergibt das Dossier dem BRPA innert einer Frist von 20 Tagen nach Ablauf der öffentlichen Auflage; besondere Umstände bleiben vorbehalten.
+Die Gemeinde begutachtet die Baubewilligungsgesuche und nimmt Stellung
+zu den allfälligen Einsprachen. Sie übergibt das Dossier dem BRPA innert einer Frist von 20 Tagen nach Ablauf der öffentlichen Auflage; besondere Umstände bleiben vorbehalten.
 2
-Das BRPA konsultiert die betroffenen Amtsstellen und Organe; diese erstellen ihre Stellungnahmen in einer Frist von dreissig Tagen nach Empfang
-des Dossiers. Wenn es aufgrund des besonderen Schwierigkeitsgrads oder
-weil das Projekt nicht den Vorschriften entspricht, gerechtfertigt ist, kann
-auf Antrag eine Verlängerung von fünfzehn Tagen gewährt werden.
+Das BRPA konsultiert die betroffenen Amtsstellen und Organe; diese erstellen ihre Stellungnahmen in einer Frist von dreissig Tagen nach Empfang des
+Dossiers. Wenn es aufgrund des besonderen Schwierigkeitsgrads oder weil
+das Projekt nicht den Vorschriften entspricht, gerechtfertigt ist, kann auf Antrag eine Verlängerung von fünfzehn Tagen gewährt werden.
 
 36
 
 710.11
 
 Raumplanungs- und Baugesetz – R
-3
 
 Es wird angenommen, dass die Amtsstelle oder das Organ, die oder das die
 anfängliche oder verlängerte Frist nicht einhält, auf eine Stellungnahme verzichtet.
 4
-Das BRPA vergewissert sich gegebenenfalls, dass es die Vorentscheide erhalten hat. Es leitet das Dossier mit seinem Gesamtgutachten der Oberamts person zum Entscheid weiter.
+Das BRPA vergewissert sich gegebenenfalls, dass es die Vorentscheide erhalten hat. Es leitet das Dossier mit seinem Gesamtgutachten der Oberamtsperson zum Entscheid weiter.
 5
 Im Übrigen gilt Artikel 90 Abs. 1 und 2 sinngemäss.
+3
+
 Art. 95
 
 Stellungnahmen und Vorentscheide – Im vereinfachten Verfahren
 1
 Bei Objekten, die im vereinfachten Verfahren behandelt werden, holt der
 Gemeinderat so rasch als möglich die erforderlichen Stellungnahmen der
-Amtsstellen und Organe ein, namentlich, wenn es sich um geschützte oder
-in ein Verzeichnis aufgenommene Objekte oder Gebiete handelt, wenn das
-Objekt in einem archäologischen Perimeter liegt, wenn sich das Objekt in
-einem Naturgefahrengebiet befindet, ein Fliessgewässer und dessen Ufer berührt oder Gegenstand einer Schutzmassnahme bildet. Sie vergewissert sich,
-dass allfällige Vorentscheide erteilt wurden.
+Amtsstellen und Organe ein, namentlich, wenn es sich um geschützte oder in
+ein Verzeichnis aufgenommene Objekte oder Gebiete handelt, wenn das Objekt in einem archäologischen Perimeter liegt, wenn sich das Objekt in einem
+Naturgefahrengebiet befindet, ein Fliessgewässer und dessen Ufer berührt
+oder Gegenstand einer Schutzmassnahme bildet. Sie vergewissert sich, dass
+allfällige Vorentscheide erteilt wurden.
 2
 Die speziellen Bestimmungen für die Gehölze ausserhalb des Waldareals
-(Art. 18 Abs. 1 Bst. b des Reglements vom 27. Mai 2014 über den Naturund Landschaftsschutz) bleiben vorbehalten.
+(Art. 18 Abs. 1 Bst. b des Reglements vom 27. Mai 2014 über den Natur- und
+Landschaftsschutz) bleiben vorbehalten.
 Art. 96
 Entscheide
 1
 Die zuständige Baubewilligungsbehörde entscheidet unverzüglich über das
-Gesuch und behält die Entschädigung Dritter und die zivilrechtlichen Streitigkeiten dem Gericht vor. Sie befindet in einem gesonderten Entscheid
-über die unerledigten Einsprachen.
+Gesuch und behält die Entschädigung Dritter und die zivilrechtlichen Streitigkeiten dem Gericht vor. Sie befindet in einem gesonderten Entscheid über
+die unerledigten Einsprachen.
 2
 Im ordentlichen Verfahren muss über das Baugesuch in der Regel innert 60
 Tagen seit dem Eingang beim BRPA entschieden werden, sofern:
@@ -1732,19 +1713,19 @@ Wird ein Projekt während des Verfahrens oder nach dem Entscheid der zuständige
 710.11
 
 Raumplanungs- und Baugesetz – R
-2
 
 Handelt es sich um belanglose Änderungen während des Verfahrens, so
 kann dieses ohne neue Auflage weiterlaufen, sofern diese Änderungen nicht
 die Rechte Dritter berühren.
+2
+
 Art. 98
 Mitteilung
 1
 Die Bewilligung wird mit dem Dossier der Gesuchstellerin oder dem Gesuchsteller, der Verfasserin oder dem Verfasser der Pläne und im ordentlichen Verfahren der Gemeinde übermittelt.
 2
-Im vereinfachten Verfahren übermittelt der Gemeinderat eine Kopie der
-Bewilligung der Oberamtsperson, den konsultierten Amtsstellen und, für
-Bauten ausserhalb der Bauzone, dem BRPA.
+Im vereinfachten Verfahren übermittelt der Gemeinderat eine Kopie der Bewilligung der Oberamtsperson, den konsultierten Amtsstellen und, für Bauten
+ausserhalb der Bauzone, dem BRPA.
 3
 In der Regel verwenden die Behörden für Mitteilungen die elektronische
 Übermittlung. Die Vorschriften über die Zustellung von Entscheiden bleiben
@@ -1755,9 +1736,7 @@ Vorzeitiger Baubeginn (Art. 144 RPBG)
 Ausnahmsweise kann die nach Artikel 139 RPBG zuständige Behörde auf
 begründetes Gesuch der Gesuchstellerin oder des Gesuchstellers hin unter
 folgenden Voraussetzungen den vorzeitigen Baubeginn bewilligen:
-a) Die gesuchstellende Person weist nach, dass ihr ein übermässiger
-Schaden entsteht, wenn die Arbeiten nicht vorzeitig begonnen werden
-können.
+a) Die gesuchstellende Person weist nach, dass ihr ein übermässiger Schaden entsteht, wenn die Arbeiten nicht vorzeitig begonnen werden können.
 b) Die öffentliche oder beschränkte Auflage ist beendet.
 c) Gegen die Arbeiten, für die der vorzeitige Baubeginn beantragt wird,
 wurde keine Einsprache eingereicht.
@@ -1767,8 +1746,7 @@ d) Im Rahmen des ordentlichen Verfahrens wurde das Dossier dem BRPA
 Falls nötig konsultiert die zuständige Behörde direkt die betroffenen Amtsstellen.
 3
 Sofern für das Vorhaben Vorentscheide anderer Behörden erforderlich sind,
-hat die nach Artikel 139 RPBG zuständige Behörde deren Einverständnis
-einzuholen.
+hat die nach Artikel 139 RPBG zuständige Behörde deren Einverständnis einzuholen.
 4
 Die Bewilligung zum vorzeitigen Baubeginn wird auf Kosten und Gefahr
 der Gesuchstellerin oder des Gesuchstellers erteilt, ohne den Ausgang des
@@ -1782,20 +1760,18 @@ Raumplanungs- und Baugesetz – R
 
 Art. 100 Begriff des Baubeginns (Art. 145 RPBG)
 1
-Die Arbeiten gelten als begonnen, soweit diese konkret und ernsthaft aufgenommen wurden und eine Tragweite aufweisen, die aufzeigt, dass die
-Eigentümerin oder der Eigentümer erhebliche Kosten für deren Beginn und
-deren Weiterführung aufgewendet hat, wie namentlich bedeutende Erdarbei ten, Erstellung der Fundamente, Abbruch eines Gebäudes für einen Neubau,
-Erstellung der Kanalisation.
+Die Arbeiten gelten als begonnen, soweit diese konkret und ernsthaft aufgenommen wurden und eine Tragweite aufweisen, die aufzeigt, dass die Eigentümerin oder der Eigentümer erhebliche Kosten für deren Beginn und deren
+Weiterführung aufgewendet hat, wie namentlich bedeutende Erdarbeiten, Erstellung der Fundamente, Abbruch eines Gebäudes für einen Neubau, Erstellung der Kanalisation.
 2
-Schreiten die Arbeiten nicht ausreichend rasch voran, so kann die Bewilli gungsinhaberin oder der Bewilligungsinhaber auf andere Weise dartun, dass
+Schreiten die Arbeiten nicht ausreichend rasch voran, so kann die Bewilligungsinhaberin oder der Bewilligungsinhaber auf andere Weise dartun, dass
 er oder sie den ernsthaften Willen hat, mit den Arbeiten ohne Verzug fortzufahren.
 Art. 101
 
 Abweichungen (Art. 147 ff. RPBG) – Stellungnahme der Anstösserinnen und Anstösser und der Gemeinde
 1
-Die Gemeinde benachrichtigt die betroffenen Anstösserinnen und Anstösser und setzt ihnen eine Frist von 14 Tagen, um zum Abweichungsbegehren
-Stellung zu nehmen und einen allfälligen Entschädigungsanspruch geltend
-zu machen. Die Frist beträgt 30 Tage in den Fällen von Artikel 3 Abs. 2.
+Die Gemeinde benachrichtigt die betroffenen Anstösserinnen und Anstösser
+und setzt ihnen eine Frist von 14 Tagen, um zum Abweichungsbegehren Stellung zu nehmen und einen allfälligen Entschädigungsanspruch geltend zu
+machen. Die Frist beträgt 30 Tage in den Fällen von Artikel 3 Abs. 2.
 2
 Ist für die Abweichung die Oberamtsperson zuständig, so nimmt die
 Gemeinde zur Abweichung im Rahmen ihres Gutachtens zum Baugesuch
@@ -1812,8 +1788,7 @@ gegebenenfalls der Gemeinde unter Angabe des Rechtsweges und der Beschwerdefrist
 2
 Ist der Entscheid über die Verweigerung der Abweichung rechtskräftig
 geworden, so hat die Gesuchstellerin oder der Gesuchsteller die bereits aufgelegten Pläne entsprechend zu ändern. Eine neue öffentliche Auflage ist
-nicht erforderlich, wenn die Änderung nur in der Beseitigung des Punktes
-besteht, der Gegenstand des Abweichungsgesuches war.
+nicht erforderlich, wenn die Änderung nur in der Beseitigung des Punktes besteht, der Gegenstand des Abweichungsgesuches war.
 Art. 103 Abweichungen (Art. 147 ff. RPBG) – Entschädigung
 1
 Der Entschädigungsanspruch ist schriftlich geltend zu machen und muss
@@ -1826,25 +1801,26 @@ Der Entschädigungsanspruch wird in der Folge dem Dossier des Baubewilligungsges
 710.11
 
 Raumplanungs- und Baugesetz – R
-3
 
 Soweit die zuständige Behörde eine Bewilligung mit einer Abweichung erteilt, setzt sie gleichzeitig den Anstösserinnen und Anstössern, die eine Entschädigung geltend machen, eine 30-tägige Frist, um vor dem Enteignungsrichter oder der Enteignungsrichterin Schadenersatzklage zu erheben.
 4
 Der Entschädigungsanspruch erlischt, wenn das Entschädigungsgesuch
 nicht innert der Frist nach Artikel 101 Abs. 1 eingereicht wurde oder wenn
 die Entschädigungsklage nicht innert der Frist nach Absatz 3 erhoben wurde.
+3
+
 Art. 104 Abweichungen (Art. 147 ff. RPBG) – Verzicht
 1
-Die Gesuchstellerin oder der Gesuchsteller kann jederzeit auf die bewilligte Abweichung verzichten.
+Die Gesuchstellerin oder der Gesuchsteller kann jederzeit auf die bewilligte
+Abweichung verzichten.
 2
-Wurde die Schadenersatzklage bereits eingereicht, so wird sie hinfällig
-und die Kosten fallen zu Lasten der oder des Verzichtenden.
+Wurde die Schadenersatzklage bereits eingereicht, so wird sie hinfällig und
+die Kosten fallen zu Lasten der oder des Verzichtenden.
 3
 Wurde über die Schadenersatzklage bereits ein Urteil gefällt, so wird die
-Entschädigung nur geschuldet, wenn der Bau, der sie begründet, erstellt
-worden ist. Andernfalls kann die Person, der die Kosten auferlegt wurden,
-von der Richterin oder vom Richter verlangen, dass erneut und summarisch
-über die Kosten entschieden wird.
+Entschädigung nur geschuldet, wenn der Bau, der sie begründet, erstellt worden ist. Andernfalls kann die Person, der die Kosten auferlegt wurden, von
+der Richterin oder vom Richter verlangen, dass erneut und summarisch über
+die Kosten entschieden wird.
 4
 Wird eine Beschwerde gegen den Baubewilligungsentscheid gutgeheissen,
 so gelten die Absätze 2 und 3 sinngemäss.
@@ -1857,7 +1833,8 @@ Art. 105 Einreichung des Bewilligungsgesuchs
 Das Abbaubewilligungsgesuch muss von der Betreiberin oder vom Betreiber eingereicht werden.
 Art. 106 Abbaubewilligung und Verlängerung (Art. 155 RPBG)
 1
-Gestützt auf das Bewilligungsdossier und das Betriebsreglement für Aufschüttungen erteilt die Direktion die Abbaubewilligung für eine oder mehrere Etappen für eine Dauer von fünf Jahren.
+Gestützt auf das Bewilligungsdossier und das Betriebsreglement für Aufschüttungen erteilt die Direktion die Abbaubewilligung für eine oder mehrere
+Etappen für eine Dauer von fünf Jahren.
 2
 Der Dossierinhalt für eine Verlängerung der Abbaubewilligung wird in den
 Richtlinien der Direktion festgelegt.
@@ -1875,19 +1852,17 @@ Art. 107
 
 Voraussetzungen zur Übertragung der Bau- und der Abbaubewilligung (Art. 157 RPBG)
 1
-Mit seinem Gesuch um Übertragung der Bewilligungen reicht die neue
-Betreiberin oder der neue Betreiber dieselben Dokumente ein, die bei einem
-Gesuch um Verlängerung der Abbaubewilligung verlangt werden.
+Mit seinem Gesuch um Übertragung der Bewilligungen reicht die neue Betreiberin oder der neue Betreiber dieselben Dokumente ein, die bei einem Gesuch um Verlängerung der Abbaubewilligung verlangt werden.
 2
-Die nach Artikel 158 Abs. 1 und 2 RPBG zuständigen Direktionen verlangen von der neuen Betreiberin oder vom neuen Betreiber genügende finan zielle Sicherheiten.
+Die nach Artikel 158 Abs. 1 und 2 RPBG zuständigen Direktionen verlangen von der neuen Betreiberin oder vom neuen Betreiber genügende finanzielle Sicherheiten.
 3
-In Koordination mit der Oberamtsperson hört die Direktion die interessier ten Amtsstellen und die Gemeinde an.
+In Koordination mit der Oberamtsperson hört die Direktion die interessierten Amtsstellen und die Gemeinde an.
 Art. 108
 
 Form und Freigabe der finanziellen Sicherheiten (Art. 158 und
 159 RPBG)
 1
-Die finanziellen Sicherheiten müssen in der Form unwiderruflicher Garan tien, die auf erstes Verlangen hin ausbezahlt werden, ausgestaltet sein.
+Die finanziellen Sicherheiten müssen in der Form unwiderruflicher Garantien, die auf erstes Verlangen hin ausbezahlt werden, ausgestaltet sein.
 2
 Zu gegebener Zeit führen die betroffenen Amtsstellen die zur Freigabe der
 geforderten Sicherheiten nötigen Kontrollen durch.
@@ -1905,23 +1880,17 @@ die eingesetzten Mittel zur Kontrolle der Materialien und deren Herkunft.
 2
 Das Reglement wird dem Bewilligungsgesuch beigelegt.
 3
-Im Falle einer Änderung des Reglements ist dieses der Direktion zur Vali dierung zuzustellen.
-
+Im Falle einer Änderung des Reglements ist dieses der Direktion zur Validierung zuzustellen.
+3.4 Baupolizei (Art. 165 und 166 RPBG)
+Art. 110 Arbeitsausführung
+1
+Die Arbeiten können nicht begonnen werden, bevor die Baubewilligung erteilt worden ist. Die Artikel 144 und 150 Abs. 3 RPBG bleiben vorbehalten.
 41
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
-3.4
-
-Baupolizei (Art. 165 und 166 RPBG)
-
-Art. 110 Arbeitsausführung
-1
-Die Arbeiten können nicht begonnen werden, bevor die Baubewilligung
-erteilt worden ist. Die Artikel 144 und 150 Abs. 3 RPBG bleiben vorbehal ten.
-2
 Die Bauherrschaft oder die für die Bauführung verantwortliche Person hat
 den Gemeinderat oder dessen zuständiges Bauamt schriftlich über den Fortschritt der Arbeiten zu benachrichtigen, damit diese folgende Kontrollen
 durchführen können:
@@ -1938,24 +1907,29 @@ Die Gemeindebehörde und die Organe nach Artikel 165 RPBG können die
 Mitarbeit eines qualifizierten Dritten in Anspruch nehmen.
 5
 Für Bauten an der Grundstücksgrenze oder Bauten, bei denen der gesetzliche oder reglementarische Abstand genau eingehalten oder unterschritten
-wird, muss das Schnürgerüst von einer offiziellen Geometerin oder einem
-offiziellen Geometer kontrolliert werden.
+wird, muss das Schnürgerüst von einer offiziellen Geometerin oder einem offiziellen Geometer kontrolliert werden.
 6
 Die Vertreterinnen und Vertreter der Gemeinde- oder Kantonsbehörde sind
-jederzeit zum Betreten der Baustelle berechtigt; auf Verlangen muss die
-Bauherrschaft den Kontrollen beiwohnen oder sich vertreten lassen.
+jederzeit zum Betreten der Baustelle berechtigt; auf Verlangen muss die Bauherrschaft den Kontrollen beiwohnen oder sich vertreten lassen.
 7
 Nach Abschluss der Bauarbeiten hat die Bauherrschaft das Gelände innert
 nützlicher Frist instand zu stellen.
+2
+
 Art. 111 Wiederherstellung der Marksteine und Fixpunkte
 1
 Besteht aufgrund der Wiederherstellung der Marksteine und Fixpunkte die
 Gefahr, dass die Aushändigung des Übereinstimmungsnachweises verzögert
 wird, so muss die Gemeinde von der Eigentümerin oder vom Eigentümer
-eine Erklärung verlangen, wonach die oder der mit der Kontrolle des
-Schnürgerüstes beauftragte Geometerin oder Geometer diese Arbeiten ausführen wird.
+eine Erklärung verlangen, wonach die oder der mit der Kontrolle des Schnürgerüstes beauftragte Geometerin oder Geometer diese Arbeiten ausführen
+wird.
 2
 Die Gemeinde wird von der Geometerin oder vom Geometer über die Beendigung der Arbeiten benachrichtigt.
+Art. 112 Mitteilung des Übereinstimmungsnachweises (Art. 166 RPBG)
+1
+Der Übereinstimmungsnachweis muss der Gemeinde, dem BRPA, der
+Oberamtsperson und, sofern es sich um ein geschütztes Gebäude handelt,
+dem Amt für Kulturgüterschutz übergeben werden.
 
 42
 
@@ -1963,18 +1937,11 @@ Die Gemeinde wird von der Geometerin oder vom Geometer über die Beendigung der 
 
 Raumplanungs- und Baugesetz – R
 
-Art. 112 Mitteilung des Übereinstimmungsnachweises (Art. 166 RPBG)
-1
-Der Übereinstimmungsnachweis muss der Gemeinde, dem BRPA, der
-Oberamtsperson und, sofern es sich um ein geschütztes Gebäude handelt,
-dem Amt für Kulturgüterschutz übergeben werden.
-2
 Für Bauten nach Artikel 168 RPBG muss der Nachweis vor Erteilung der
 Bezugsbewilligung übergeben werden.
-4
+2
 
-Schlussbestimmungen
-
+4 Schlussbestimmungen
 Art. 113 Eintragung im REG
 1
 Personen, die noch nicht in den Registern A oder B des REG eingetragen
@@ -1999,16 +1966,19 @@ der Alpen (SGF 482.43);
 Verordnung vom 28. Dezember 1965 betreffend die Feuerpolizei und
 den Schutz gegen Elementarschäden (SGF 731.0.11);
 5.
-Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über
-die Nutzbarmachung der Wasserkräfte (SGF 773.11);
+Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über die
+Nutzbarmachung der Wasserkräfte (SGF 773.11);
 6.
 Ausführungsbeschluss vom 23. Juni 1992 zur Störfallverordnung des
 Bundes (SGF 810.14);
 7.
 Verordnung vom 2. Juli 2002 über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren (UVPVV) (SGF 810.15);
 8.
-Reglement vom 20. Januar 1998 über die Abfallbewirtschaftung
-(ABR) (SGF 810.21);
+Reglement vom 20. Januar 1998 über die Abfallbewirtschaftung (ABR)
+(SGF 810.21);
+9.
+Reglement vom 11. Dezember 2001 über den Wald und den Schutz vor
+Naturereignissen (WSR) (SGF 921.11).
 
 1)
 
@@ -2019,11 +1989,6 @@ Anhang mit den Änderungen in der SGF nicht wiedergegeben.
 710.11
 
 Raumplanungs- und Baugesetz – R
-
-9.
-
-Reglement vom 11. Dezember 2001 über den Wald und den Schutz
-vor Naturereignissen (WSR) (SGF 921.11).
 
 Art. 115 Aufhebung bisherigen Recht
 1
@@ -2038,12 +2003,12 @@ Anhang 2:
 Anhang 3:
 
 Schemas über die geschlossene Bauweise (Art. 54)
-Schemas über die Böschungen und die Mauern (art. 59 und
-60)
+Schemas über die Böschungen und die Mauern (art. 59 und 60)
 Schemas über die verringerten Abstände (Art. 82 Abs. 1)
 
 Genehmigung
-Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justizund Polizeidepartement am 03.02.2010 genehmigt worden.
+Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 03.02.2010 genehmigt worden.
 
 44
 
@@ -2316,6 +2281,24 @@ Quelle (ASF seit 2002)
 710.11
 
 Raumplanungs- und Baugesetz – R
+Beschluss
+05.11.2019
+05.11.2019
+
+Berührtes Element
+Art. 84 Abs. 1, d)
+Art. 85 Abs. 1, d)
+
+Änderungstyp
+geändert
+geändert
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2020
+2019_095
+01.01.2020
+2019_095
+
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -2356,18 +2339,11 @@ Art. 83
 Art. 83a
 Art. 84
 Art. 84
+Art. 84 Abs. 1, d)
 Art. 85
 Art. 85
 Art. 85
 Art. 85
-Art. 87
-Art. 87
-Art. 88
-Art. 89
-Art. 89a
-Art. 94
-Art. 95
-Art. 98
 
 Änderungstyp
 Grunderlass
@@ -2413,13 +2389,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 
 Beschluss
 01.12.2009
@@ -2460,18 +2429,11 @@ Beschluss
 11.12.2017
 21.06.2011
 10.12.2014
+05.11.2019
 21.06.2011
 10.12.2014
 27.06.2017
 11.12.2017
-10.12.2014
-27.06.2017
-19.06.2017
-19.06.2017
-19.06.2017
-10.12.2014
-27.05.2014
-19.06.2017
 
 46
 
@@ -2514,18 +2476,11 @@ Inkrafttreten
 01.01.2018
 01.07.2011
 01.01.2015
+01.01.2020
 01.07.2011
 01.01.2015
 01.09.2017
 01.01.2018
-01.01.2015
-01.09.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.01.2015
-01.07.2014
-01.07.2017
 
 Quelle (ASF seit 2002)
 2009_133
@@ -2566,10 +2521,63 @@ Quelle (ASF seit 2002)
 2017_114
 2011_061
 2014_100
+2019_095
 2011_061
 2014_100
 2017_060
 2017_114
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+Berührtes Element
+Art. 85 Abs. 1, d)
+Art. 87
+Art. 87
+Art. 88
+Art. 89
+Art. 89a
+Art. 94
+Art. 95
+Art. 98
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+Beschluss
+05.11.2019
+10.12.2014
+27.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+10.12.2014
+27.05.2014
+19.06.2017
+
+47
+
+Inkrafttreten
+01.01.2020
+01.01.2015
+01.09.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.01.2015
+01.07.2014
+01.07.2017
+
+Quelle (ASF seit 2002)
+2019_095
 2014_100
 2017_060
 2017_054
@@ -2578,12 +2586,6 @@ Quelle (ASF seit 2002)
 2014_100
 2014_052
 2017_054
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
-47
 
 710.11
 
