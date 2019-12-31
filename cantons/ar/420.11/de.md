@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "420.11"
 title: "Kulturförderungsverordnung"
 lang: "de"
-version: "2019-07-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/420.11/versions/1257/show_as_json"
+version: "2020-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/420.11/versions/1289/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2132"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kulturförderungsverordnung
 
-vom 04.07.2006 (Stand 01.07.2019)
+vom 04.07.2006 (Stand 01.01.2020)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -35,20 +35,28 @@ beschliesst:
 
 <sup>3</sup> Der Kulturrat berät den Regierungsrat sowie das Departement Bildung und Kultur in kulturellen Fragen. Er hat insbesondere folgende Aufgaben: \*
 
-- a) Er gibt Empfehlungen ab zu Gesuchen für Leistungsvereinbarungen und Fördergesuchen, welche Fr. 5 000.– übersteigen;
-- b) er gibt Empfehlungen ab für den kantonalen Kulturpreis;
-- c) er formuliert Empfehlungen für Strategien und Schwerpunkte der Kulturförderpraxis;
+- a) \* er gibt Empfehlungen ab zu Gesuchen für Leistungsvereinbarungen und Fördergesuchen, über welche der Regierungsrat entscheidet;
+- b) \* er gibt Empfehlungen ab für die Vergabe des kantonalen Kulturpreises und des Anerkennungspreises;
+- c) \* er formuliert zuhanden des Regierungsrates Empfehlungen für den Erlass des Kulturkonzepts;
 - d) er überprüft die Umsetzung der Ziele und Vorgaben.
 
 ###### Art. 2 Fachstelle für Kulturförderung (Art. 3 Abs. 1 lit. d und Art. 9 KFG)
 
 <sup>1</sup> Das Departement Bildung und Kultur führt eine Fachstelle für Kulturförderung. Diese ist Anlaufstelle für kulturelle Fragen. Sie bereitet insbesondere die Beitragsgesuche und Leistungsvereinbarungen vor, nimmt Koordinationsaufgaben wahr und vertritt den Kanton in regionalen, schweizerischen und grenzüberschreitenden Kulturgremien. Sie fördert die Information über die Kulturtätigkeit des Kantons. \*
 
+<sup>2</sup> Die Fachstelle für Kulturförderung führt eine Museumskoordinationsstelle. Diese berät die Museen und unterstützt sie in ihren Kooperationsbestrebungen. \*
+
+###### Art. 2a \* Kulturkonzept
+
+<sup>1</sup> Der Regierungsrat erlässt alle vier Jahre ein Kulturkonzept.
+
+<sup>2</sup> Das Konzept legt die Richtlinien, Grundsätze und Schwerpunkte der Kulturförderung fest und konkretisiert die Fördervoraussetzungen.
+
 ###### Art. 3 Kulturelle Institutionen (Art. 4 Abs. 1 KFG) a) Museen von mindestens regionaler Bedeutung
 
 <sup>1</sup> Der Kanton kann Museen mit mindestens regionaler Bedeutung mit jährlich wiederkehrenden finanziellen Beiträgen unterstützen.
 
-<sup>2</sup> Die Ausrichtung von wiederkehrenden Beiträgen ist einerseits an den Abschluss von Leistungsvereinbarungen gebunden und setzt andererseits eine finanzielle Unterstützung mindestens durch die Standortgemeinde voraus.
+<sup>2</sup> Die Ausrichtung von wiederkehrenden Beiträgen ist einerseits an den Abschluss von Leistungsvereinbarungen gebunden und setzt andererseits eine angemessene finanzielle Unterstützung mindestens durch die Standortgemeinde voraus. \*
 
 <sup>3</sup> Die regionale Bedeutung wird insbesondere anhand der folgenden Kriterien bzw. Unterlagen beurteilt:
 
@@ -66,7 +74,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton kann die Bibliotheken von regionaler Bedeutung mit jährlich wiederkehrenden finanziellen Beiträgen unterstützen.
 
-<sup>2</sup> Die Ausrichtung von wiederkehrenden Beiträgen ist einerseits an den Abschluss von Leistungsvereinbarungen gebunden und setzt andererseits eine finanzielle Unterstützung mindestens durch die Standortgemeinde voraus.
+<sup>2</sup> Die Ausrichtung von wiederkehrenden Beiträgen ist einerseits an den Abschluss von Leistungsvereinbarungen gebunden und setzt andererseits eine angemessene finanzielle Unterstützung mindestens durch die Standortgemeinde voraus. \*
 
 <sup>3</sup> Die regionale Bedeutung wird insbesondere anhand der folgenden Kriterien bzw. Unterlagen beurteilt:
 
@@ -122,9 +130,17 @@ beschliesst:
 
 <sup>4</sup> Der Kulturpreis ist mit Fr. 20 000.– bis Fr. 30 000.– dotiert und wird mit einer vom Regierungsrat ausgestellten Urkunde an einer öffentlichen Feier übergeben.
 
+###### Art. 7b \* Anerkennungspreis
+
+<sup>1</sup> Zur Verdankung besonderer Verdienste bei der Vermittlung, Pflege und Förderung der Kultur in und von Appenzell Ausserrhoden kann der Regierungsrat auf Antrag des Departements Bildung und Kultur einen Anerkennungspreis zusprechen.
+
+<sup>2</sup> Der Anerkennungspreis beträgt maximal Fr. 10 000.– und wird höchstens alle zwei Jahre vergeben.
+
 ###### Art. 8 Neu- und Umbauten (Art. 4 Abs. 3 KFG)
 
 <sup>1</sup> Bei Neu- und Umbauten von kantonalen Gebäuden kann der Kanton im Rahmen des Baukredites Aufträge zur künstlerischen Ausgestaltung erteilen.
+
+<sup>2</sup> Die Fachstelle für Kulturförderung ist bei der Planung und Umsetzung der künstlerischen Ausgestaltung einzubeziehen. \*
 
 ###### Art. 9 Gesuch
 
@@ -172,7 +188,7 @@ beschliesst:
 
 ###### Art. 13 Entscheidbefugnisse
 
-<sup>1</sup> Über einmalige Beiträge bis Fr. 5 000.– und wiederkehrende Beiträge bis Fr. 2 000.– entscheidet das zuständige Departement und über höhere Beiträge der Regierungsrat.
+<sup>1</sup> Über einmalige Beiträge bis Fr. 10 000.– und wiederkehrende Beiträge bis Fr. 2 000.– entscheidet das zuständige Departement und über höhere Beiträge der Regierungsrat. \*
 
 ###### Art. 14 Kulturverzeichnis
 
@@ -207,6 +223,16 @@ Lf. Nr. / Abl. 941
 | 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 7a Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 30.04.2019 | 01.07.2019 | Art. 15 | aufgehoben | 1379 / 2019, S. 564 |
+| 12.11.2019 | 01.01.2020 | Art. 1a Abs. 3, a) | geändert | 1387 / 2019, S. 1492 |
+| 12.11.2019 | 01.01.2020 | Art. 1a Abs. 3, b) | geändert | 1387 / 2019, S. 1492 |
+| 12.11.2019 | 01.01.2020 | Art. 1a Abs. 3, c) | geändert | 1387 / 2019, S. 1492 |
+| 12.11.2019 | 01.01.2020 | Art. 2 Abs. 2 | eingefügt | 1387 / 2019, S. 1492 |
+| 12.11.2019 | 01.01.2020 | Art. 2a | eingefügt | 1387 / 2019, S. 1492 |
+| 12.11.2019 | 01.01.2020 | Art. 3 Abs. 2 | geändert | 1387 / 2019, S. 1492 |
+| 12.11.2019 | 01.01.2020 | Art. 4 Abs. 2 | geändert | 1387 / 2019, S. 1492 |
+| 12.11.2019 | 01.01.2020 | Art. 7b | eingefügt | 1387 / 2019, S. 1492 |
+| 12.11.2019 | 01.01.2020 | Art. 8 Abs. 2 | eingefügt | 1387 / 2019, S. 1492 |
+| 12.11.2019 | 01.01.2020 | Art. 13 Abs. 1 | geändert | 1387 / 2019, S. 1492 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -216,9 +242,19 @@ Lf. Nr. / Abl. 941
 | Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 1a | 27.11.2007 | 27.11.2007 | eingefügt | 1042 / 2007, S. 1288 |
 | Art. 1a Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 1a Abs. 3, a) | 12.11.2019 | 01.01.2020 | geändert | 1387 / 2019, S. 1492 |
+| Art. 1a Abs. 3, b) | 12.11.2019 | 01.01.2020 | geändert | 1387 / 2019, S. 1492 |
+| Art. 1a Abs. 3, c) | 12.11.2019 | 01.01.2020 | geändert | 1387 / 2019, S. 1492 |
 | Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 2 Abs. 2 | 12.11.2019 | 01.01.2020 | eingefügt | 1387 / 2019, S. 1492 |
+| Art. 2a | 12.11.2019 | 01.01.2020 | eingefügt | 1387 / 2019, S. 1492 |
+| Art. 3 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | 1387 / 2019, S. 1492 |
+| Art. 4 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | 1387 / 2019, S. 1492 |
 | Art. 7a | 27.11.2007 | 27.11.2007 | eingefügt | 1042 / 2007, S. 1288 |
 | Art. 7a Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7b | 12.11.2019 | 01.01.2020 | eingefügt | 1387 / 2019, S. 1492 |
+| Art. 8 Abs. 2 | 12.11.2019 | 01.01.2020 | eingefügt | 1387 / 2019, S. 1492 |
+| Art. 13 Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | 1387 / 2019, S. 1492 |
 | Art. 15 | 30.04.2019 | 01.07.2019 | aufgehoben | 1379 / 2019, S. 564 |
 | Art. 15a | 27.11.2007 | 27.11.2007 | eingefügt | 1042 / 2007, S. 1288 |
 
