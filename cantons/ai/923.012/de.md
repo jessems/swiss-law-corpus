@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "923.012"
 title: "Standeskommissionsbeschluss über den Fähigkeitsausweis zur Ausübung der Fischerei"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4557/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/4559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1280"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über den
 Fähigkeitsausweis zur Ausübung der
 Fischerei
-vom 21. November 2006 (Stand 1. Januar 2007)
+vom 21. November 2006 (Stand 1. Januar 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 2 Abs. 1 lit. e der Fischereiverordnung vom 28. Oktober
 1996 (FischV),
@@ -43,6 +43,13 @@ Vorschriften enthalten, findet das Verwaltungsverfahrensgesetz des Kantons
 Appenzell I.Rh. (VerwVG) vom 30. April 2000 sinngemäss Anwendung.
 1
 
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+923.012
+
+Kanton Appenzell Innerrhoden
+
 II. Fischereiprüfungskommission
 Art. 3
 
@@ -51,17 +58,8 @@ Mitglieder
 Die Fischereiprüfungskommission besteht aus drei Mitgliedern. Der Fischereiverwalter1) gehört ihr von Amtes wegen an. Er führt den Vorsitz.
 1
 
-1)
-
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Ge-
-
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-923.012
 Art. 4
 
-Kanton Appenzell Innerrhoden
 Zuständigkeit
 
 Die Fischereiprüfungskommission ist für die kantonale Ausbildung zuständig. Ihr obliegt insbesondere:
@@ -104,6 +102,16 @@ der Anmeldung das 11. Lebensjahr vollendet haben.
 
 Die Anmeldefrist wird im amtlichen Publikationsorgan veröffentlicht.
 
+1)
+
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+2
+
+Kanton Appenzell Innerrhoden
+
+923.012
+
 IV. Prüfung
 Art. 7
 
@@ -112,14 +120,6 @@ Zulassung und Termin
 Die Ausbildung wird mit einer mündlichen Prüfung abgeschlossen. Zur Prüfung wird zugelassen, wer das Ausbildungsprogramm erfolgreich absolviert
 hat.
 1
-
-schlechter.
-
-2
-
-Kanton Appenzell Innerrhoden
-
-923.012
 
 Neben dem ordentlichen Prüfungstermin setzt die Fischereiprüfungskommission einen Termin für eine Nachprüfung. Die Nachprüfung soll nach Möglichkeit innert vier Wochen nach der ordentlichen Prüfung stattfinden.
 2
@@ -144,21 +144,10 @@ die Ausstellung des Fähigkeitsausweises verweigern oder nachträglich den
 Fähigkeitsausweis aberkennen.
 3
 
-V. Gebühren
-Art. 9
+V. … *
+Art. 9 *
 
-Gebühren
-
-Für die Teilnahme an der Prüfung ist eine Gebühr von Fr. 20.-- bis
-Fr. 100.-- zu entrichten, welche vom Bau- und Umweltdepartement festgelegt wird.
-1
-
-Die Gebühr ist gleichzeitig mit der Anmeldung der Landesbuchhaltung einzuzahlen.
-2
-
-Wird ein Kandidat nicht zur Prüfung zugelassen oder kann er aus entschuldbaren Gründen zur Prüfung nicht antreten, kann die Gebühr ganz
-oder teilweise zurückerstattet werden.
-3
+…
 
 Art. 10
 
@@ -195,6 +184,26 @@ Erstfassung
 
 -
 
+17.09.2019
+
+01.01.2020
+
+Titel V.
+
+aufgehoben
+
+2019-25
+
+17.09.2019
+
+01.01.2020
+
+Art. 9
+
+aufgehoben
+
+2019-25
+
 4
 
 923.012
@@ -221,5 +230,25 @@ Erlass
 Erstfassung
 
 -
+
+Titel V.
+
+17.09.2019
+
+01.01.2020
+
+aufgehoben
+
+2019-25
+
+Art. 9
+
+17.09.2019
+
+01.01.2020
+
+aufgehoben
+
+2019-25
 
 5
