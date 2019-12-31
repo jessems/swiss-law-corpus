@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/104776/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/104779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Umweltverträglichkeitsprüfung (KUVPV)
-vom 14.10.2009 (Stand 01.01.2017)
+vom 14.10.2009 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)1) sowie die Verordnung des Bundesrates vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV) 2),
@@ -105,28 +105,28 @@ AUE die Stellungnahme zu Voruntersuchung und Pflichtenheft sowie die Gesamtbeurt
 2
 
 Ist das BAFU gestützt auf Artikel 6 Absatz 2 des Bundesgesetzes vom 4. Oktober 1991 über den Wald (Waldgesetz, WaG) 1) anzuhören, führt das Amt für
-Wald (KAWA) die Anhörung durch und leitet das Ergebnis an das AUE weiter.
+Wald und Naturgefahren (AWN) die Anhörung durch und leitet das Ergebnis an
+das AUE weiter. *
 Art. 7
 Koordination mit Subventionsentscheiden
 1
 Die Leitbehörde holt die Stellungnahme der Subventionsbehörde des Bundes
 nach Artikel 22 Absatz 1 UVPV über die kantonale Subventionsbehörde ein.
-2
-
 1)
 
-Das AUE gibt dem BAFU direkt Kenntnis von seiner Gesamtbeurteilung.
 SR 921.0
 
 3
+2
 
 820.111
+Das AUE gibt dem BAFU direkt Kenntnis von seiner Gesamtbeurteilung.
 
 Art. 8
 Behandlungsfristen
 1
 Für die Behandlungsfristen gilt Artikel 2 des Koordinationsgesetzes vom 21.
-März 1994 (KoG)2).
+März 1994 (KoG)1).
 Art. 9
 Aufhebung eines Erlasses
 1
@@ -145,7 +145,7 @@ Der Staatsschreiber: Nuspliger
 
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 14. Dezember 2009 (BAG 10-14).
 
-2)
+1)
 
 BSG 724.1
 
@@ -158,19 +158,27 @@ Beschluss
 14.10.2009
 25.08.2010
 31.08.2016
+23.10.2019
+23.10.2019
 
 Inkrafttreten
 01.01.2010
 01.11.2010
 01.01.2017
+01.01.2020
+01.01.2020
 
 Element
 Erlass
 Art. 5 Abs. 1
 Anhang 1
+Art. 6 Abs. 2
+Anhang 1
 
 Änderung
 Erstfassung
+geändert
+Inhalt geändert
 geändert
 Inhalt geändert
 
@@ -178,6 +186,8 @@ BAG-Fundstelle
 09-117
 10-68
 16-086
+19-069
+19-069
 
 5
 
@@ -187,51 +197,83 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 5 Abs. 1
+Art. 6 Abs. 2
+Anhang 1
 Anhang 1
 
 Beschluss
 14.10.2009
 25.08.2010
+23.10.2019
 31.08.2016
+23.10.2019
 
 Inkrafttreten
 01.01.2010
 01.11.2010
+01.01.2020
 01.01.2017
+01.01.2020
 
 Änderung
 Erstfassung
 geändert
+geändert
+Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
 09-117
 10-68
+19-069
 16-086
+19-069
 
 1
 
 820.111-A1
 
 Anhang 1 zu Artikel 4 Absatz 1
-(Stand 01.01.2017)
+(Stand 01.01.2020)
 
 UVP-Anlagen und massgebliche Verfahren im Kanton Bern
-Unter Vorbehalt von Artikel 4 Absatz 2 wird die Umweltverträglichkeit in den
-folgenden massgeblichen Verfahren (Art. 5 UVPV) geprüft.
-Betrifft das Vorhaben einen mit * gekennzeichneten Anlagetyp, so muss im
-massgeblichen Verfahren auch das BAFU angehört werden (Art. 12 Abs. 3
-UVPV).
+Unter Vorbehalt von Artikel 4 Absatz 2 wird die Umweltverträglichkeit in den folgenden massgeblichen Verfahren (Art. 5 UVPV) geprüft.
+Betrifft das Vorhaben einen mit * gekennzeichneten Anlagetyp, so muss im massgeblichen Verfahren auch das BAFU angehört werden (Art. 12 Abs. 3 UVPV).
 Nr.
+
+Anlagetyp
+
 1
 11
 
+Verkehr
+Strassenverkehr
+
 11.2
+
+* Hauptstrassen, die mit Bundeshilfe ausgebaut werden
+(Art. 12 des Bundesgesetzes vom 22. März 1985 über die
+Verwendung der zweckgebundenen Mineralölsteuer und
+der Nationalstrassenabgabe, [MinVG]1)
 
 11.3
 
+Andere Hochleistungs- und Hauptverkehrsstrassen (HLS
+und HVS)
+
 11.4
+
+Parkhäuser und -plätze für mehr als 500 Motorwagen
+
 13
+
+Schiffahrt
+Industriehafen mit ortsfesten Lade- und Entlade-Einrichtungen
+Bootshafen mit mehr als 100 Bootsplätzen in Seen oder
+mehr als 50 Bootsplätzen in Fliessgewässern
+Energie
+Erzeugung von Energie
+
 13.2
 13.3
 2
@@ -239,27 +281,6 @@ Nr.
 1
 2
 3
-
-Anlagetyp
-Verkehr
-Strassenverkehr
-* Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12 des Bundesgesetzes
-vom 22. März 1985 über die Verwendung der
-zweckgebundenen Mineralölsteuer und der
-Nationalstrassenabgabe, [MinVG] 1)
-
-Andere Hochleistungs- und Hauptverkehrsstrassen (HLS und HVS)
-
-Parkhäuser und -plätze für mehr als 500
-Motorwagen
-Schiffahrt
-Industriehafen mit ortsfesten Lade- und
-Entlade-Einrichtungen
-Bootshafen mit mehr als 100 Bootsplätzen in
-Seen oder mehr als 50 Bootsplätzen in
-Fliessgewässern
-Energie
-Erzeugung von Energie
 
 SR 725.116.2
 BSG 732.11
@@ -270,36 +291,31 @@ Massgebliches Verfahren
 Leitbehörde
 
 Kantonsstrassen A
-Erlass des Strassenplans (Art. Bau-, Verkehrs- und
-29 des Strassengesetzes vom Energiedirektion
-4. Juni 2008 [SG] 2)
-Gemeindestrassen Erlass der
-kommunalen ÜberbauungsAmt für Gemeinden und
-ordnung (Art. 43 SG und Art.
-Raumordnung
-88 ff. des Baugesetzes vom 9.
-Juni 1985 [BauG] 3)
-Kantonsstrassen Kategorien B
-Bau-, Verkehrs- und
-und C
-Energiedirektion
-Erlass des Strassenplans (SG)
+Erlass des Strassenplans Bau-, Verkehrs(Art. 29 des Strassengeund Energiedisetzes vom 4. Juni 2008
+rektion
+[SG]2)
+Gemeindestrassen Erlass
+der kommunalen ÜberbauAmt für Gemeinungsordnung (Art. 43 SG
+den und Raumund Art. 88 ff. des Baugeordnung
+setzes vom 9. Juni 1985
+[BauG]3)
+Kantonsstrassen KategoBau-, Verkehrsrien B und C
+und EnergiediErlass des Strassenplans
+rektion
+(SG)
 Gemeindestrassen
 Erlass der kommunalen
-Amt für Gemeinden und
-Überbauungsordnung (Art. 43 Raumordnung
-SG und Art. 88 ff. BauG)
+Amt für GemeinÜberbauungsordnung (Art. den und Raum43 SG und Art. 88 ff.
+ordnung
+BauG)
+Baubewilligungsverfahren Baubewilli(BauG)
+gungsbehörde
 Baubewilligungsverfahren
+(BauG)
+Baubewilligungsverfahren
+(BauG)
+
 Baubewilligungsbehörde
-(BauG)
-Baubewilligungsverfahren
-(BauG)
-
-Baubewilligungsbehörde
-
-Baubewilligungsverfahren
-(BauG)
-
 Baubewilligungsbehörde
 
 2
@@ -308,113 +324,105 @@ Baubewilligungsbehörde
 
 Nr.
 
-Anlagetyp
 Massgebliches Verfahren
-* Anlagen zur thermischen Energieerzeugung
-mit einer Feuerungswärmeleistung oder einer
-pyrolytischen Leistung von
-– mehr als 50 MWth bei fossilen EnergieträBaubewilligungsverfahren
-gern
-21.2
+
+Leitbehörde
+
+Baubewilligungsverfahren
 (BauG)
-– mehr als 20 MWth bei erneuerbaren
-Energieträgern
-– mehr als 20 MWth bei kombinierten
-Energieträgern (fossil und erneuerbar)
-Vergärungsanlagen mit einer BehandlungsBaubewilligungsverfahren
-21.2a kapazität von mehr als 5000 t Substrat
+
+Baubewilligungsbehörde
+
+Baubewilligungsverfahren
 (BauG)
-(Frischsubstanz) pro Jahr
 1. Stufe
-* Speicher- und Laufkraftwerke sowie Pump1
-Konzessionsverfahren (Was21.3
-speicherwerke mit einer installierten Leistung
-sernutzungsgesetz vom 23.
-von mehr als 3 MW
-November 1997 [WNG] 2)
+Konzessionsverfahren1
+* Speicher- und Laufkraftwerke sowie Pumpspeicherwerke
+(Wassernutzungsgesetz
+mit einer installierten Leistung von mehr als 3 MW
+vom 23. November 1997
+[WNG]2)
 2. Stufe
 Baubewilligungsverfahren
 (BauG)
-Anlagen zur Nutzung der Erdwärme (einKonzessionsverfahren (WNG
-21.4
-schliesslich der Wärme von Grundwasser) mit oder Bergregalgesetz vom 18.
-3
-mehr als 5 MWth
-Juni 2003 [BRG] )
-sofern kein Konzessionsverfahren durchgeführt wird:
+Konzessionsverfahren
+Anlagen zur Nutzung der Erdwärme (einschliesslich der
+(WNG oder BergregalgeWärme von Grundwasser) mit mehr als 5 MWth
+setz vom 18. Juni 2003
+[BRG]3)
+sofern kein Konzessionsverfahren durchgeführt
+wird: Baubewilligungsverfahren (BauG)
 Baubewilligungsverfahren
-(BauG)
-Baubewilligungsverfahren
-21.6
 * Erdöl- und Gasraffinerien
 (BauG)
+
+Baubewilligungsbehörde
+
+Anlagetyp
+
+* Anlagen zur thermischen Energieerzeugung mit einer
+Feuerungswärmeleistung oder einer pyrolytischen Leistung von
+21.2
+– mehr als 50 MWth bei fossilen Energieträgern
+– mehr als 20 MWth bei erneuerbaren Energieträgern
+– mehr als 20 MWth bei kombinierten Energieträgern
+(fossil und erneuerbar)
+Vergärungsanlagen mit einer Behandlungskapazität von
+21.2a
+mehr als 5000 t Substrat (Frischsubstanz) pro Jahr
+
+21.3
+
+21.4
+
+21.6
+
 21.7
 
 21.8
-
 21.9
 22
 22.3
-3
 
 1
 
 2
 3
 
-Anlagen zur Gewinnung von Erdöl, Erdgas
-oder Kohle
-
-Anlagen zur Nutzung der Windenergie mit
-einer installierten Leistung von mehr als 5
-MW
-Fotovoltaikanlagen mit einer installierten
-Leistung von mehr als 5 MW, die nicht an
-Gebäuden angebracht sind
-Übertragung und Lagerung von Energie
-Lager für Gas, Brennstoff und Teibstoff, die
-bei Normalbedingungen mehr als 50 000 m3
-Gas bzw. 5000 m3 Flüssigkeit enthalten
-Wasserbau
-
-Leitbehörde
-
-Baubewilligungsbehörde
-
-Baubewilligungsbehörde
-
-Konzessionsbehörde
-
-Amt für Wasser und Abfall
-
-Konzessionsbehörde
-
-Baubewilligungsbehörde
-
-Baubewilligungsbehörde
+Anlagen zur Gewinnung von Erdöl, Erdgas oder Kohle
 
 Ausbeutungskonzession
 (BRG)
-
-Regierungsrat, handelnd
-durch die Bau-, Verkehrsund Energiedirektion
-
-sofern kein Konzessionsverfahren nötig ist: Baubewilligungsverfahren (BauG)
-
-Baubewilligungsbehörde
-
+sofern kein Konzessionsverfahren nötig ist: Baubewilligungsverfahren
+(BauG)
+Baubewilligungsverfahren
+(BauG)
 Baubewilligungsverfahren
 (BauG)
 
+Anlagen zur Nutzung der Windenergie mit einer installierten Leistung von mehr als 5 MW
+Fotovoltaikanlagen mit einer installierten Leistung von
+mehr als 5 MW, die nicht an Gebäuden angebracht sind
+Übertragung und Lagerung von Energie
+Lager für Gas, Brennstoff und Teibstoff, die bei NormalbeBaubewilligungsverfahren
+dingungen mehr als 50 000 m3 Gas bzw. 5000 m3 Flüssig(BauG)
+keit enthalten
+
+Konzessionsbehörde
+
+Amt für Wasser
+und Abfall
+Konzessionsbehörde
+
 Baubewilligungsbehörde
-
-Baubewilligungsverfahren
-(BauG)
-
 Baubewilligungsbehörde
-
-Baubewilligungsverfahren
-(BauG)
+Regierungsrat,
+handelnd durch
+die Bau-, Verkehrs- und
+Energiedirektion
+Baubewilligungsbehörde
+Baubewilligungsbehörde
+Baubewilligungsbehörde
 
 Baubewilligungsbehörde
 
@@ -428,6 +436,12 @@ BSG 931.1
 
 Nr.
 
+Anlagetyp
+
+3
+
+Wasserbau
+
 30.1
 
 30.2
@@ -435,150 +449,127 @@ Nr.
 30.3
 
 30.4
+
 4
 40.4
 40.5
 
-Anlagetyp
-
-Massgebliches Verfahren
-Genehmigung des WasserWerke zur Regulierung des Wasserstandes bauplans der Gemeinde oder
-oder des Abflusses von natürlichen Seen von Schwellenkorporation (Gesetz
-2
-vom 14. Februar 1989 über
-mehr als 3 km mittlerer Seeoberfläche
-Gewässerunterhalt und Waseinschliesslich Betriebsvorschriften
-1
-serbau [WBG] ) oder
-Erlass des kantonalen Wasserbauplans (WBG)
-sofern kein Wasserbauplan
-erlassen wird: Wasserbaubewilligung (WBG) oder
-Baubewilligungsverfahren
-(BauG)
-Wasserbauliche Massnahmen wie: VerbauGenehmigung des Wasserungen, Eindämmungen, Korrektionen, Gebauplans der Gemeinde oder
-schiebe- und Hochwasserrückhalteanlagen
-Schwellenkorporation (WBG)
-im Kostenvoranschlag von mehr als 10
-oder
-Millionen Franken
-Erlass des kantonalen Wasserbauplans (WBG)
-sofern kein Wasserbauplan
-erlassen wird: Wasserbaubewilligung (WBG)
-3 Baubewilligungsverfahren
-Schüttungen in Seen von mehr als 10 000 m
-(BauG)
-Ausbeutung von Kies, Sand und anderem
-Wasserbaupolizeiliches
-Material aus Gewässern von mehr als
-Konzessions- oder Bewilli50 000 m3 pro Jahr (ohne einmalige Entnahgungsverfahren (WBG)
-me aus Gründen der Hochwassersicherheit)
-Entsorgung
-Deponien der Typen A und B mit einem
-Baubewilligungsverfahren
-Deponievolumen von mehr als 500 000 m3
-(BauG
-Baubewilligungsverfahren
-Deponien der Typen C, D und E
-(BauG)
-
 Leitbehörde
 
+Genehmigung des Wasserbauplans der GeWerke zur Regulierung des Wasserstandes oder des Ab- meinde oder Schwellen2
+flusses von natürlichen Seen von mehr als 3 km mittlerer korporation (Gesetz vom
 Tiefbauamt
-
-Bau-, Verkehrs- und
-Energiedirektion
-Tiefbauamt
-Baubewilligungsbehörde
-
-Tiefbauamt
-
-Bau-, Verkehrs- und
-Energiedirektion
-Tiefbauamt
-Baubewilligungsbehörde
-Tiefbauamt, bei Gewässern der I. und II. Juragewässerkorrektion: Amt für
+Seeoberfläche einschliesslich Betriebsvorschriften
+14. Februar 1989 über Gewässerunterhalt und Wasserbau [WBG]1) oder
+Bau-, VerkehrsErlass des kantonalen
+und EnergiediWasserbauplans (WBG)
+rektion
+sofern kein Wasserbauplan erlassen wird: WasTiefbauamt
+serbaubewilligung (WBG)
+oder
+Baubewilligungsverfahren Baubewilli(BauG)
+gungsbehörde
+Wasserbauliche Massnahmen wie: Verbauungen, Eindäm- Genehmigung des Wasmungen, Korrektionen, Geschiebe- und Hochwasserrück- serbauplans der GeTiefbauamt
+halteanlagen im Kostenvoranschlag von mehr als 10 Millio- meinde oder Schwellennen Franken
+korporation (WBG) oder
+Bau-, VerkehrsErlass des kantonalen
+und EnergiediWasserbauplans (WBG)
+rektion
+sofern kein Wasserbauplan erlassen wird: Was- Tiefbauamt
+serbaubewilligung (WBG)
+Baubewilligungsverfahren Baubewilli3
+Schüttungen in Seen von mehr als 10 000 m
+(BauG)
+gungsbehörde
+Tiefbauamt, bei
+Gewässern der
+Ausbeutung von Kies, Sand und anderem Material aus
+Wasserbaupolizeiliches
+I. und II. JurageGewässern von mehr als 50 000 m3 pro Jahr (ohne einma- Konzessions- oder Bewilli- wässerkorreklige Entnahme aus Gründen der Hochwassersicherheit)
+gungsverfahren (WBG)
+tion: Amt für
 Wasser und Abfall
-
-Baubewilligungsbehörde
-Baubewilligungsbehörde
+Entsorgung
+Deponien der Typen A und B mit einem Deponievolumen Baubewilligungsverfahren Baubewillivon mehr als 500 000 m3
+(BauG
+gungsbehörde
+Baubewilligungsverfahren BaubewilliDeponien der Typen C, D und E
+(BauG)
+gungsbehörde
 
 40.6
 
-40.7
-
-40.8
-
 1
 
-Abfallanlagen:
-a Anlagen für die Trennung oder mechanische Behandlung von mehr als 10 000 t
-Abfällen pro Jahr
-b Anlagen für die biologische Behandlung
-von mehr als 5000 t Abfällen pro Jahr
-c Anlagen für die thermische oder chemische Behandlung von mehr als 1000 t Abfällen pro Jahr
-Zwischenlager für mehr als 5000 t Sonderabfälle
+Massgebliches Verfahren
 
 BSG 751.11
 
-Baubewilligungsverfahren
-(BauG)
-
-Baubewilligungsbehörde
-
-Baubewilligungsverfahren
-(BauG)
-
-Baubewilligungsbehörde
-
 4
+
+820.111-A1
+
 Nr.
 
 Anlagetyp
+
 Massgebliches Verfahren
-Abwasserreinigungsanlagen für eine KapaziBaubewilligungsverfahren
-tät von mehr als 20 000 Einwohnergleichwer40.9
-(BauG)
-ten
-6
-Sport, Tourismus und Freizeit
-Skilifte zur Erschliessung von GeländekamBaubewilligungsverfahren
-mern oder für den Zusammenschluss von
-60.2
-(BauG)
-Schneesportgebieten
-2
-Terrainveränderungen von mehr als 5000 m Baubewilligungsverfahren
-60.3
-für Schneesportanlagen
-(BauG)
-Beschneiungsanlagen, sofern die beschneib- Baubewilligungsverfahren
-60.4
-2
-are Fläche über 50 000 m beträgt
-(BauG)
-Sportstadien mit ortsfesten Tribünenanlagen Baubewilligungsverfahren
-60.5
-für mehr als 20 000 Zuschauer
-(BauG)
-Vergnügungsparks mit einer Fläche von mehr
+
+Leitbehörde
+
+40.7
+
+Abfallanlagen:
+a Anlagen für die Trennung oder mechanische Behandlung von mehr als 10 000 t Abfällen pro Jahr
+b Anlagen für die biologische Behandlung von mehr als
+5000 t Abfällen pro Jahr
+c Anlagen für die thermische oder chemische Behandlung von mehr als 1000 t Abfällen pro Jahr
+
 Baubewilligungsverfahren
-60.6
-als 75 000 m2 oder für eine Kapazität von
 (BauG)
-mehr als 4000 Besuchern pro Tag
+
+Baubewilligungsbehörde
+
+40.8
+
+Zwischenlager für mehr als 5000 t Sonderabfälle
+
 Baubewilligungsverfahren
-60.7
-Golfplätze mit 9 und mehr Löchern
 (BauG)
-Pistenanlagen für motorsportliche Veranstal- Baubewilligungsverfahren
-60.8
-tungen
-(BauG)
-7
-Industrielle Betriebe
 Baubewilligungsverfahren
-70.1
-* Aluminiumhütten
+(BauG)
+
+Baubewilligungsbehörde
+Baubewilligungsbehörde
+
+Baubewilligungsverfahren
+(BauG)
+Baubewilligungsverfahren
+(BauG)
+Baubewilligungsverfahren
+(BauG)
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+Baubewilligungsbehörde
+Baubewilligungsbehörde
+Baubewilligungsbehörde
+
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+
+Baubewilligungsverfahren
+(BauG)
+Baubewilligungsverfahren
+(BauG)
+
+Baubewilligungsbehörde
+Baubewilligungsbehörde
+
+Baubewilligungsverfahren
 (BauG)
 Baubewilligungsverfahren
 70.2
@@ -588,78 +579,90 @@ Baubewilligungsverfahren
 70.3
 Buntmetallwerke
 (BauG)
-Anlagen zur Aufbereitung und Verhüttung von Baubewilligungsverfahren
+Anlagen zur Aufbereitung und Verhüttung von Schrott und Baubewilligungsverfahren
 70.4
-Schrott und Altmetallen
+Altmetallen
 (BauG)
-Anlagen mit mehr als 5000 m2 Betriebsfläche
-oder einer Produktionskapazität von mehr als Baubewilligungsverfahren
+Anlagen mit mehr als 5000 m2 Betriebsfläche oder einer
+Baubewilligungsverfahren
 70.5
-1000 t pro Jahr zur Synthese von chemischen (BauG)
-Produkten
-Anlagen mit einer Produktionskapazität von
-mehr als 100 t pro Jahr zur Synthese von
-Baubewilligungsverfahren
-70.5a
-Pflanzenschutzmittel-, Biozid- und Arzneimit- (BauG)
-telwirkstoffen
-Anlagen mit mehr als 5000 m² Betriebsfläche
-oder einer Produktionskapazität von mehr als
-Baubewilligungsverfahren
-10 000 t pro Jahr für die Verarbeitung von
-70.6
+Produktionskapazität von mehr als 1000 t pro Jahr zur
 (BauG)
-chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a
-Chemikalienlager mit einer Lagerkapazität
+Synthese von chemischen Produkten
+Anlagen mit einer Produktionskapazität von mehr als 100 t
+Baubewilligungsverfahren
+70.5a pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid(BauG)
+und Arzneimittelwirkstoffen
+Anlagen mit mehr als 5000 m² Betriebsfläche oder einer
+Produktionskapazität von mehr als 10 000 t pro Jahr für
+Baubewilligungsverfahren
+70.6
+die Verarbeitung von chemischen Produkten nach den An- (BauG)
+lagetypen Nrn. 70.5 und 70.5a
+Chemikalienlager mit einer Lagerkapazität von mehr als
 Baubewilligungsverfahren
 70.7
-von mehr als 1000 t
-(BauG)
-Baubewilligungsverfahren
-70.8
-Sprengstoff- und Munitionsfabriken
-(BauG)
-70.9
-Baubewilligungsverfahren
-70.10 Zementfabriken
+1000 t
 (BauG)
 
-820.111-A1
-Leitbehörde
-Baubewilligungsbehörde
-
-Baubewilligungsbehörde
-Baubewilligungsbehörde
-Baubewilligungsbehörde
 Baubewilligungsbehörde
 Baubewilligungsbehörde
 Baubewilligungsbehörde
 Baubewilligungsbehörde
 
-Baubewilligungsbehörde
-Baubewilligungsbehörde
-Baubewilligungsbehörde
-Baubewilligungsbehörde
+40.9
+6
+60.2
+60.3
+60.4
+60.5
+60.6
+
+Abwasserreinigungsanlagen für eine Kapazität von mehr
+als 20 000 Einwohnergleichwerten
+Sport, Tourismus und Freizeit
+Skilifte zur Erschliessung von Geländekammern oder für
+den Zusammenschluss von Schneesportgebieten
+Terrainveränderungen von mehr als 5000 m2 für Schneesportanlagen
+Beschneiungsanlagen, sofern die beschneibare Fläche
+über 50 000 m2 beträgt
+Sportstadien mit ortsfesten Tribünenanlagen für mehr als
+20 000 Zuschauer
+Vergnügungsparks mit einer Fläche von mehr als
+75 000 m2 oder für eine Kapazität von mehr als 4000 Besuchern pro Tag
+
+60.7
+
+Golfplätze mit 9 und mehr Löchern
+
+60.8
+
+Pistenanlagen für motorsportliche Veranstaltungen
+
+7
+
+Industrielle Betriebe
+
+70.1
+
+* Aluminiumhütten
 
 Baubewilligungsbehörde
-
-Baubewilligungsbehörde
-
-Baubewilligungsbehörde
-
 Baubewilligungsbehörde
 Baubewilligungsbehörde
-
 Baubewilligungsbehörde
 
 5
-Nr.
-70.10a
 
 820.111-A1
+
+Nr.
+
 Anlagetyp
-Belagswerke mit einer Produktionskapazität
-von mehr als 20 000 t pro Jahr
+
+70.8
+
+Sprengstoff- und Munitionsfabriken
 
 Massgebliches Verfahren
 Baubewilligungsverfahren
@@ -668,118 +671,126 @@ Baubewilligungsverfahren
 Leitbehörde
 Baubewilligungsbehörde
 
-Anlagen zur Herstellung von Glas einschliesslich Anlagen zur Herstellung von Baubewilligungsverfahren
-70.11 Glasfasern mit einer Schmelzkapazität von
+70.9
+Baubewilligungsverfahren
 (BauG)
-über 20 t pro Tag
-
-Baubewilligungsbehörde
-
-Zellstoff-(Zellulose)- Fabriken mit einer
-70.12 Produktionskapazität von mehr als 50 000 t
-im Jahr
-
 Baubewilligungsverfahren
 (BauG)
 
 Baubewilligungsbehörde
+Baubewilligungsbehörde
 
-Industrieanlagen zur Herstellung von Papier Baubewilligungsverfahren
-70.13 und Pappe mit einer Produktionskapazität
+Anlagen zur Herstellung von Glas einschliesslich Anlagen
+Baubewilligungsverfahren
+70.11 zur Herstellung von Glasfasern mit einer Schmelzkapazität
 (BauG)
 von über 20 t pro Tag
 
 Baubewilligungsbehörde
 
+Zellstoff-(Zellulose)- Fabriken mit einer Produktionskapazi- Baubewilligungsverfahren
+tät von mehr als 50 000 t im Jahr
+(BauG)
+
+Baubewilligungsbehörde
+
+Baubewilligungsverfahren
+70.13 Industrieanlagen zur Herstellung von Papier und Pappe mit
+(BauG)
+einer Produktionskapazität von über 20 t pro Tag
+
+Baubewilligungsbehörde
+
 Baubewilligungsverfahren
 (BauG)
 
 Baubewilligungsbehörde
 
-Anlagen zur Oberflächenbehandlung von
+Anlagen zur Oberflächenbehandlung von Metallen und
 Baubewilligungsverfahren
-70.15 Metallen und Kunststoffen durch ein elektrolytisches oder chemisches Verfahren, wenn (BauG)
-das Volumen der Wirkbäder 30 m3 übersteigt
+70.15 Kunststoffen durch ein elektrolytisches oder chemisches
+Verfahren, wenn das Volumen der Wirkbäder 30 m3 über- (BauG)
+steigt
 
 Baubewilligungsbehörde
 
-Anlagen zur Herstellung von Kalk in Dreh- Baubewilligungsverfahren
-70.16 rohröfen oder anderen Öfen mit einer Produk(BauG)
-tionskapazität von über 50 t pro Tag
+Anlagen zur Herstellung von Kalk in Drehrohröfen oder an- Baubewilligungsverfahren
+70.16 deren Öfen mit einer Produktionskapazität von über 50 t pro
+(BauG)
+Tag
 
 Baubewilligungsbehörde
 
-Anlagen zum Schmelzen mineralischer Stoffe
-Baubewilligungsverfahren
-70.17 einschliesslich Anlagen zur Herstellung von
-Mineralfasern mit einer Schmelzkapazität von (BauG)
-über 20 t pro Tag
+Anlagen zum Schmelzen mineralischer Stoffe einschliess- Baubewilligungsverfahren
+70.17 lich Anlagen zur Herstellung von Mineralfasern mit einer
+(BauG)
+Schmelzkapazität von über 20 t pro Tag
 
 Baubewilligungsbehörde
 
-Anlagen zur Herstellung von keramischen
-Erzeugnissen durch Brennen mit einer ProBaubewilligungsverfahren
-70.18 duktionskapazität von über 75 t pro Tag3 oder
-einer Ofenkapazität von mehr als 4 m und (BauG)
-einer Besatzdichte pro Ofen von über 300 kg
-pro m3
+Anlagen zur Herstellung von keramischen Erzeugnissen
+75 t Baubewilligungsverfahren
+70.18 durch Brennen mit einer Produktionskapazität von über
+pro Tag oder einer Ofenkapazität von mehr als 4 m 3 und (BauG)
+3
+einer Besatzdichte pro Ofen von über 300 kg pro m
 
 Baubewilligungsbehörde
 
-Anlagen zur Vorbehandlung oder zum Färben Baubewilligungsverfahren
-70.19 von Fasern oder Textilien mit einer Verarbei(BauG)
-tungskapazität von über 10 t pro Tag
+Anlagen zur Vorbehandlung oder zum Färben von Fasern Baubewilligungsverfahren
+70.19 oder Textilien mit einer Verarbeitungskapazität von über 10
+(BauG)
+t pro Tag
 
 Baubewilligungsbehörde
 
-Anlagen zur Oberflächenbehandlung von
-Stoffen, Gegenständen oder Erzeugnissen
-Baubewilligungsverfahren
-70.20 unter Verwendung organischer Lösungsmittel
-mit einer Verbrauchskapazität von über 150 (BauG)
-kg Lösungsmitteln pro Stunde oder von über
-200 t pro Jahr
+Anlagen zur Oberflächenbehandlung von Stoffen, GegenBaubewilligungsverfahren
+70.20 ständen oder Erzeugnissen unter Verwendung organischer
+Lösungsmittel mit einer Verbrauchskapazität von über 150 (BauG)
+kg Lösungsmitteln pro Stunde oder von über 200 t pro Jahr
 
 Baubewilligungsbehörde
+
+70.10 Zementfabriken
+70.10a
+
+70.12
+
+Belagswerke mit einer Produktionskapazität von mehr als
+20 000 t pro Jahr
 
 70.14 Spanplattenwerke
 
 6
 
 820.111-A1
-
-Nr.
-
-Anlagetyp
-
 Massgebliches Verfahren
 
 Leitbehörde
 
-Schlächtereien, fleischverarbeitende Betriebe
-und weitere Betriebe zur Herstellung von
+Schlächtereien, fleischverarbeitende Betriebe und weitere
+Betriebe zur Herstellung von Nahrungsmittelerzeugnissen Baubewilligungsverfahren
+70.21 aus tierischen Rohstoffen (mit Ausnahme von Milch) mit ei(BauG)
+ner Produktionskapazität von über 30 t Fertigerzeugnissen
+pro Tag
+
+Baubewilligungsbehörde
+
+Anlagen zur Herstellung von Nahrungsmittelerzeugnissen
 Baubewilligungsverfahren
-70.21 Nahrungsmittelerzeugnissen aus tierischen
-Rohstoffen (mit Ausnahme von Milch) mit (BauG)
-einer Produktionskapazität von über 30 t
-Fertigerzeugnissen pro Tag
+70.22 aus pflanzlichen Rohstoffen mit einer Produktionskapazität
+von über 300 t Fertigerzeugnissen pro Tag (Vierteljahres- (BauG)
+durchschnittswert)
 
 Baubewilligungsbehörde
 
-Anlagen zur Herstellung von Nahrungsmittelerzeugnissen aus pflanzlichen Rohstoffen Baubewilligungsverfahren
-70.22 mit einer Produktionskapazität von über 300 t
-(BauG)
-Fertigerzeugnissen pro Tag (Vierteljahresdurchschnittswert)
+Anlagen zur Behandlung und Verarbeitung von Milch, wenn Baubewilligungsverfahren
+70.23 die eingehende Milchmenge 200 t pro Tag übersteigt (Jah(BauG)
+resdurchschnittswert)
 
 Baubewilligungsbehörde
 
-Anlagen zur Behandlung und Verarbeitung
-Baubewilligungsverfahren
-70.23 von Milch, wenn die eingehende Milchmenge
-200 t pro Tag übersteigt (Jahresdurch- (BauG)
-schnittswert)
-
-Baubewilligungsbehörde
+Nr.
 
 8
 
@@ -792,102 +803,76 @@ Baubewilligungsbehörde
 80.4
 
 80.5
+80.6
+80.7
 
 1
 2
+3
+
+Anlagetyp
 
 Andere Anlagen
 Gesamtmeliorationen:
 a Gesamtmeliorationen von mehr als 400 ha
-Verfahren nach dem Gesetz
-b Gesamtmeliorationen mit Bewässerung
-vom 16. Juni 1997 über das
-oder Entwässerungen von Kulturland von
-Verfahren bei Boden- und
-mehr als 20 ha oder TerrainveränderunWaldverbesserungen
-gen von mehr als 5 ha
-(VBWG) 1
-c Landwirtschaftliche Gesamterschliessungsprojekte von mehr als 400 ha
-Forstliche Erschliessungsprojekte von mehr
-Verfahren nach dem VBWG
-als 400 ha (gemäss Perimeter der Vorstudie)
-Kies- und Sandgruben, Steinbrüche und
-andere nicht der Energiegewinnung dienende
-Baubewilligungsverfahren
-Materialentnahmen aus dem Boden mit
-(BauG)
-einem abbaubaren Gesamtvolumen von mehr
+Verfahren nach dem Geb Gesamtmeliorationen mit Bewässerung oder Entwässe- setz vom 16. Juni 1997
+Amt für Landrungen von Kulturland von mehr als 20 ha oder Terrain- über das Verfahren bei Bo- wirtschaft und
+veränderungen von mehr als 5 ha
+den- und WaldverbesseNatur
+c Landwirtschaftliche Gesamterschliessungsprojekte von rungen (VBWG)1
+mehr als 400 ha
+Amt für Wald
+Forstliche Erschliessungsprojekte von mehr als 400 ha
+Verfahren nach dem
+und Naturgefah(gemäss Perimeter der Vorstudie)
+VBWG
+ren
+Kies- und Sandgruben, Steinbrüche und andere nicht der
+Energiegewinnung dienende Materialentnahmen aus dem Baubewilligungsverfahren BaubewilliBoden mit einem abbaubaren Gesamtvolumen von mehr (BauG)
+gungsbehörde
 als 300 000 m3
-Anlagen für die Haltung landwirtschaftlicher
-Nutztiere, wenn die Gesamtkapazität des
-Betriebs 125 Grossvieheinheiten (GVE)
-übersteigt. Ausgenommen sind Alpställe.
-Raufutter verzehrende Tiere zählen nur mit
-Baubewilligungsverfahren
-dem halben GVE-Faktor gemäss der Verord- (BauG)
-nung des Bundesrates vom 7. Dezember
-1998 über landwirtschaftliche Begriffe und die
-Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV) 2
-Einkaufszentren und Fachmärkte mit einer
-Baubewilligungsverfahren
-Verkaufsfläche von mehr als 7500 m2
+Anlagen für die Haltung landwirtschaftlicher Nutztiere,
+wenn die Gesamtkapazität des Betriebs 125 Grossvieheinheiten (GVE) übersteigt. Ausgenommen sind Alpställe.
+Raufutter verzehrende Tiere zählen nur mit dem halben
+Baubewilligungsverfahren BaubewilliGVE-Faktor gemäss der Verordnung des Bundesrates
 (BauG)
+gungsbehörde
+vom 7. Dezember 1998 über landwirtschaftliche Begriffe
+und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)2
+Einkaufszentren und Fachmärkte mit einer Verkaufsfläche Baubewilligungsverfahren Baubewillivon mehr als 7500 m2
+(BauG)
+gungsbehörde
+Güterumschlagplätze und Verteilzentren mit einer LagerBaubewilligungsverfahren Baubewillifläche von mehr als 20 000 m2 oder einem Lagervolumen
+(BauG)
+gungsbehörde
+von mehr als 120 000 m3
+Ortsfeste Funkanlagen3 (nur Sendeeinrichtungen) mit 500 Baubewilligungsverfahren BaubewillikW oder mehr Senderleistung
+(BauG)
+gungsbehörde
 
 BSG 913.1
 SR 910.91
-
-Amt für Landwirtschaft und
-Natur
-
-Amt für Wald
-
-Baubewilligungsbehörde
-
-Baubewilligungsbehörde
-
-Baubewilligungsbehörde
+Artikel 2 der Verordnung des Bundesrates vom 25. November 2015 über Fernmeldeanlagen
 
 7
 
 820.111-A1
 
 Nr.
-80.6
-
-80.7
 
 Anlagetyp
-Güterumschlagplätze und Verteilzentren mit
-einer Lagerfläche von mehr als 20 000 m2
-oder einem Lagervolumen von mehr als
-120 000 m3
-1
-Ortsfeste Funkanlagen (nur Sendeeinrichtungen) mit 500 kW oder mehr Senderleistung
 
 Massgebliches Verfahren
 
 Leitbehörde
 
-Baubewilligungsverfahren
-(BauG)
-
-Baubewilligungsbehörde
-
-Baubewilligungsverfahren
-(BauG)
-
-Baubewilligungsbehörde
-
 80.8
-
 80.9
 
-1
+Anlagen zur Grundwasserfassung oder Grundwasseranrei- Konzessionsverfahren
+cherung mit einem jährlichen Entnahme- oder Anreiche- (WNG)
+rungsvolumen von mindestens 10 Millionen m3
 
-Anlagen zur Grundwasserfassung oder
-Grundwasseranreicherung mit einem jährli- Konzessionsverfahren (WNG) Konzessionsbehörde
-chen Entnahme- oder Anreicherungsvolumen
-von mindestens 10 Millionen m3
-
-Artikel 2 der Verordnung des Bundesrates vom 25. November 2015 über Fernmeldeanlagen
 (SR 784.101.2)
+
+Konzessionsbehörde
