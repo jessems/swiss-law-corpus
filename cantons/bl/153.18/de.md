@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2019-12-01"
-source: "https://www.lexfind.ch/tolv/182807/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Vergütung von Mandaten an unselbständig
 Erwerbende
-Vom 12. März 2013 (Stand 1. Dezember 2019)
+Vom 12. März 2013 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -46,8 +46,8 @@ Das Mandatsverhältnis wird vertraglich vereinbart.
 2
 Aus dem Vertrag entsteht nur ein Vergütungsanspruch für geleistete Einsätze.
 
-1) GS 29.276, SGS 100
-2) GS 32.1008, SGS 150
+1) SGS 100
+2) SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -76,7 +76,7 @@ Andernfalls wird die Vergütung als Pauschale vereinbart.
 Inkonvenienzen
 1
 Dort, wo keine abweichenden Regelungen vorgesehen sind und keine
-Pauschalen vereinbart wurden, wird der ordentliche Vergütungsansatz für Einsätze an Sonn- und Feiertagen und zwischen 20.00 Uhr und 6.00 Uhr um
+Pauschalen vereinbart wurden, wird der ordentliche Vergütungsansatz für Einsätze an Sonn- und Feiertagen und zwischen 20.00 Uhr und 06.00 Uhr um
 CHF 10.– je Stunde erhöht.
 2
 Pikettentschädigungen werden nur gewährt, wenn solche Entschädigungen
@@ -102,7 +102,7 @@ gesetzlichen Grenze gegen Nichtberufsunfall versichert.
 Bei ununterbrochenem Mandatsverhältnis kommen die Bestimmungen der
 Vorsorgeeinrichtung für die Mitarbeitenden des Kantons zur Anwendung.
 
-1) GS 33.0691, SGS 153.15
+1) SGS 153.15
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -131,7 +131,7 @@ Aus dem Mandatsverhältnis entsteht kein Anspruch auf einen 13. Monatslohn.
 § 11
 Abrechnung
 1
-Die Abrechnung der Vergütung erfolgt in der Regel monatlich, aber mindestens einmal jährlich.
+Die Abrechnung der Vergütung erfolgt in der Regel monatlich, aber mindestens 1-mal jährlich.
 § 12
 Vergütungsfortzahlung
 1
@@ -152,7 +152,7 @@ Mandate an Mitarbeitende des Kantons Basel-Landschaft
 Eine besondere Abgeltung von Mandaten an Mitarbeitende des Kantons Basel-Landschaft kann nur erfolgen, wenn das Mandat nicht zum Stelleninhalt
 des Mitarbeitenden gehört und das Mandat ausserhalb der Arbeitszeit ausgeführt wird.
 
-2) GS 36.1200, SGS 838
+2) SGS 838
 2) SR 834.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -370,44 +370,39 @@ Betreuung und Begleitung durch Sportamt-Mitarbeitende: stundenweise
 CHF 40.–; ganztägig max. CHF 200.–;
 h.
 Ausbildungskurse:
-1.
-verantwortliche Kursleitung, ganztägig, mind. 6 Std.: CHF 300.–;
+1. * verantwortliche Kursleitung, ganztägig, mind. 6 Std.: CHF 360.–;
 2.
 Vor- und Nachbereitung: GK, pauschal: CHF 250.–, MF, pauschal:
 CHF 130.–;
+*
 3.
-Klassenleitung: ganztägig, mind. 6 Std.: CHF 300.–; stundenweise
-für kürzere Einsätze: CHF 50.–;
+Klassenleitung: ganztägig, mind. 6 Std.: CHF 360.–; stundenweise
+für kürzere Einsätze: CHF 60.–;
+*
 i.
-Kursleitung in der Lehrerfortbildung: stundenweise: CHF 100.–; ganztägig: max. CHF 600.–;
+Kursleitung in der Lehrerfortbildung: stundenweise: CHF 100.–;
 j.
 Lagerleitung:
-1.
-Lagerleitung in Sportwochen: ganztägig, 6–12 Std., mit Übernachtung: CHF 200.–; ganztägig, 6–12 Std., ohne Übernachtung:
-CHF 170.–;
-2.
-Lagerleitung ohne anerkannte Ausbildung für Sportwochen: ganztägig, mit Übernachtung: CHF 120.–; ganztägig, ohne Übernachtung:
-CHF 80.–;
+1. * Lagerleitung in Sportwochen: ganztägig, 6–12 Std., mit Übernachtung: CHF 300.–; ganztägig, 6–12 Std., ohne Übernachtung:
+CHF 220.–;
+2. * Lagerleitung ohne anerkannte Ausbildung für Sportwochen: ganztägig, mit Übernachtung: CHF 150.–; ganztägig, ohne Übernachtung:
+CHF 100.–;
+3.
+Rekognoszierung: ganztägig, mit Übernachtung: CHF 200.–; ganztägig, ohne Übernachtung: CHF 150.–;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
 
+8
+
 153.18
 
-8
-3.
 k.
 
-l.
-
-m.
-
-Rekognoszierung: ganztägig, mit Übernachtung: CHF 200.–; ganztägig, ohne Übernachtung: CHF 150.–;
 Klassenleitung:
-1.
-Klassenleitung für J+S/ESA Leitende und Spezialisten mit Ausbildung (z.B. Sozialpädagogen, Physiotherapeuten): ganztägig, mit
-Übernachtung: CHF 150.–; ganztägig, ohne Übernachtung:
-CHF 120.–;
+1. * Klassenleitung für J+S/ESA Leitende und Spezialisten mit Ausbildung (z.B. Sozialpädagogen, Physiotherapeuten): ganztägig, mit
+Übernachtung: CHF 200.–; ganztägig, ohne Übernachtung:
+CHF 170.–;
 2.
 Schlusstag nach Aufwand: stundenweise: CHF 25–50.–;
 3.
@@ -437,11 +432,16 @@ Leitung eines 75-minütigen Trainings: pauschal CHF 100.–;
 2.
 Aufnahme-, Zwischen-, Endtest pro Test: pauschal CHF 100.–.
 
+l.
+
+m.
+
 § 31
 Wachbeauftragte in Bezirksgefängnissen
 1
-Ein Wachauftrag von 17.15 Uhr bis 7.30 Uhr in den Bezirksgefängnissen wird
-pauschal mit CHF 225.– entschädigt. Die Pauschale beinhaltet auch die Inkonvenienzzulagen, die Pikettentschädigung, die Nacht- und Schichtzulagen.
+Ein Wachauftrag von 17.15 Uhr bis 07.30 Uhr in den Bezirksgefängnissen
+wird pauschal mit CHF 225.– entschädigt. Die Pauschale beinhaltet auch die
+Inkonvenienzzulagen, die Pikettentschädigung, die Nacht- und Schichtzulagen.
 2
 Beauftragte zur Besuchsüberwachung in den Gefängnissen werden pauschal
 mit CHF 50.– pro Stunde entschädigt.
@@ -455,6 +455,9 @@ Die Vorbereitung der Kurse, Intervisionen und Supervisionen werden mit
 CHF 60.– pro Stunde vergütet.
 3
 Einzel- und Paargespräche werden mit CHF 90.– pro Stunde vergütet.
+§ 32a *
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -463,11 +466,8 @@ GS 38.0081
 153.18
 
 9
-§ 32a *
-
-…
-
 3 Schlussbestimmungen
+
 § 33
 Übergangsbestimmungen
 1
@@ -592,6 +592,66 @@ aufgehoben
 
 GS 2019.068
 
+10.03.2020
+
+01.01.2020
+
+§ 30 Abs. 1, lit. h., 1.
+
+geändert
+
+GS 2020.021
+
+10.03.2020
+
+01.01.2020
+
+§ 30 Abs. 1, lit. h., 3.
+
+geändert
+
+GS 2020.021
+
+10.03.2020
+
+01.01.2020
+
+§ 30 Abs. 1, lit. i.
+
+geändert
+
+GS 2020.021
+
+10.03.2020
+
+01.01.2020
+
+§ 30 Abs. 1, lit. j., 1.
+
+geändert
+
+GS 2020.021
+
+10.03.2020
+
+01.01.2020
+
+§ 30 Abs. 1, lit. j., 2.
+
+geändert
+
+GS 2020.021
+
+10.03.2020
+
+01.01.2020
+
+§ 30 Abs. 1, lit. k., 1.
+
+geändert
+
+GS 2020.021
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
@@ -660,6 +720,66 @@ GS 2019.023
 aufgehoben
 
 GS 38.133
+
+§ 30 Abs. 1, lit. h., 1.
+
+10.03.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.021
+
+§ 30 Abs. 1, lit. h., 3.
+
+10.03.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.021
+
+§ 30 Abs. 1, lit. i.
+
+10.03.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.021
+
+§ 30 Abs. 1, lit. j., 1.
+
+10.03.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.021
+
+§ 30 Abs. 1, lit. j., 2.
+
+10.03.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.021
+
+§ 30 Abs. 1, lit. k., 1.
+
+10.03.2020
+
+01.01.2020
+
+geändert
+
+GS 2020.021
 
 § 32a
 
