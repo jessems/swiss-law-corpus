@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.0"
 title: "Loi sur les constructions"
 lang: "fr"
-version: "2019-05-18"
-source: "https://www.lexfind.ch/tolv/53205/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188090/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10003"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les constructions (LConstr.)
 
 Etat au
-1er mai 2019
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission
@@ -73,8 +73,9 @@ ne sont pas soumises à la souveraineté du canton en matière de
 constructions;
 FO 1996 No 26
 1) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
-2) Teneur selon L du 10 novembre 1999 (FO 1999 N° 89) et L du 27 mars 2012 (FO 2012 N°
-15) avec effet au 1er décembre 2014
+2) Teneur selon L du 10 novembre 1999 (FO 1999 N° 89), L du 27 mars 2012 (FO 2012 N° 15)
+avec effet au 1er décembre 2014 et L du 21 janvier 2020 (RSN 735.10 ; FO 2020 N° 6) avec
+effet rétroactif au 1er janvier 2020
 
 1
 
@@ -89,9 +90,10 @@ publiques et autres installations publiques d’équipement qui sont prévus par
 un plan d'alignement cantonal intégrant tous les éléments d'un plan routier
 au sens de l'article 22, alinéa 2, de la loi cantonale sur l'aménagement du
 territoire (LCAT), du 2 octobre 1991.
-2Les plans routiers cantonaux sont régis par les articles 29 et suivants de la loi
+2
 
-sur les routes et voies publiques (LRVP), du 21 août 18494);
+La procédure des plans routiers cantonaux est régie par loi sur les routes et
+voies publiques (LRVP), du 21 janvier 20204);
 3Les
 
 constructions et installations érigées dans le cadre d'une procédure
@@ -150,7 +152,7 @@ RSN 701.0
 RSN 735.10
 RSN 913.1
 Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
-Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014 et modifié
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1er décembre 2014 et modifié
 par L du 6 novembre 2012 (FO 2012 N° 46)
 
 720.0
@@ -529,7 +531,7 @@ des sites et du patrimoine, de la sécurité du trafic ou de l’aménagement lo
 16)
 17)
 
-Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1er décembre 2014
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
 Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014 et selon
 L du 6 novembre 2012 (FO 2012 N° 46)
 
@@ -610,7 +612,7 @@ un délai de 30 jours, le département est autorisé à décider à sa place.
 
 Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
 Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
-20) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
+20) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1er décembre 2014
 21) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
 19)
 
@@ -781,7 +783,7 @@ ou de recours.
 
 25)
 
-Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1er décembre 2014
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
 Teneur selon L du 6 décembre 2006 (FO 2006 N° 95, L du 27 mars 2012 (FO 2012 N° 15)
 avec effet au 1er décembre 2014 et L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec
 effet au 1er mai 2019
@@ -789,7 +791,7 @@ effet au 1er mai 2019
 28) RSN 152.130
 29) RS 220
 30) Introduit par L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1 er mai 2019
-31) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
+31) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1er décembre 2014
 26)
 
 10
@@ -862,9 +864,9 @@ l'aspect historique, esthétique ou pittoresque d'une localité, d'un quartier,
 
 32)
 
-Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1er décembre 2014 et L du
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014 et L du
 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1 er mai 2019
-33) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014 et L du
+33) Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1er décembre 2014 et L du
 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1 er mai 2019
 34) Abrogé par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
 35) Abrogé par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
@@ -945,7 +947,7 @@ prescriptions de la présente loi ou aux autorisations délivrées, la commune
 peut ordonner notamment les mesures suivantes:
 37)
 
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
 39) Abrogé par L du 30 août 2005 avec effet au 1 er janvier 2006
 38)
@@ -1017,12 +1019,12 @@ Abrogé.
 
 40)
 
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006 et L du 27
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 27
 mars 2012 (FO 2012 N° 15) avec effet au 1er décembre 2014
-41) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et modifié par
+41) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006 et modifié par
 L du 27 mars 2012 N° 15) avec effet au 1er décembre 2014
 42) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
-43) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 27
+43) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006 et L du 27
 mars 2012 (FO 2012 N° 15) avec effet au 1er décembre 2014
 
 13
@@ -1097,7 +1099,7 @@ d'enquête.
 
 44)
 
-Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1er décembre 2014
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
 Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er décembre 2014
 46) Teneur selon L du 2 octobre 2012 (FO 2012 N°42) avec effet au 1 er février 2013
 47) RS 210
@@ -1187,7 +1189,7 @@ dossier doit leur être soumis.
 
 52)
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 RSN 710
 54) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85), L du 2 novembre 2010 (FO 2010 N°
 45) avec effet au 1er janvier 2011 et L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 er
@@ -1256,7 +1258,7 @@ RLN II 638
 57) RSN 152.130
 58) RSN 701.0
 59) Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-60) Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+60) Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 61) Texte inséré dans ladite L
 62) FO 2012 N° 46
 56)
