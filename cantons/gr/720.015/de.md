@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/43143/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/192458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,15 +13,14 @@ format: "pdf"
 
 Ausführungsbestimmungen zur Steuergesetzgebung
 (ABzStG)
-Vom 27. November 2007 (Stand 1. Januar 2019)
+Vom 27. November 2007 (Stand 1. Januar 2020)
 
 Gestützt auf Art. 182 Abs. 4 des Bundesgesetzes über die direkte Bundessteuer vom
 14. Dezember 1990 (DBG)1) sowie Art. 72 Abs. 3 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember
 1990 (StHG)2) sowie Art. 73 Abs. 1 des Bundesgesetzes über die Verrechnungssteuer
 vom 13. Oktober 1965 (VStG)3) sowie Art. 15 der bundesrätlichen Verordnung über
-die pauschale Steueranrechnung vom 22. August 1967 4) sowie die bundesrätliche
-Verordnung zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen
-vom 2. Oktober 19965) sowie Art. 45 Abs. 1 der Verfassung des Kantons Graubünden vom 18. Mai 2003 / 14. September 20036)
+die Anrechnung ausländischer Quellensteuern vom 22. August 1967 4) sowie die bundesrätliche Verordnung zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 19965) sowie Art. 45 Abs. 1 der Verfassung des Kantons
+Graubünden vom 18. Mai 2003 / 14. September 20036) *
 von der Regierung erlassen am 27. November 2007
 
 1)
@@ -241,7 +240,7 @@ SR 935.51
 1
 
 Rücklagen für Forschung und Entwicklung im Sinne von Artikel 32 Absatz 1 Litera c beziehungsweise Artikel 81 Absatz 1 Litera d StG1) können nur bezogen auf
-konkrete Projekte oder Produkte gebildet werden. Die Unternehmung hat zu belegen, dass die entsprechenden Ausgaben in einem Zeitraum von rund fünf Jahren anfallen werden.
+konkrete Projekte oder Produkte gebildet werden. Die Unternehmung hat zu belegen, dass die entsprechenden Ausgaben in einem Zeitraum von rund fünf Jahren an fallen werden.
 Art. 13
 b) Umfang
 1
@@ -298,7 +297,7 @@ Art. 19
 12. Verheiratetentarif *
 1
 Lebt das Kind abwechslungsweise im Haushalt der Mutter beziehungsweise des
-Vaters und kann kein Elternteil Kinderalimente in Abzug bringen, wird die Entlastung im Sinne von Artikel 39 Absatz 3 StG1) in der Regel dem Elternteil mit dem höheren Reineinkommen gewährt. *
+Vaters und kann kein Elternteil Kinderalimente in Abzug bringen, wird die Entlas tung im Sinne von Artikel 39 Absatz 3 StG1) in der Regel dem Elternteil mit dem höheren Reineinkommen gewährt. *
 Art. 20 *
 
 …
@@ -346,8 +345,8 @@ Gründen verschoben werden.
 Art. 23a *
 1. Maklerprovisionen (Art. 75 Abs. 1 lit. e StG)
 1
-Die Vermittlung von im Kanton gelegenen Grundstücken führt zu einer beschränkten Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit, wenn sich der Sitz und
-die tatsächliche Verwaltung der vermittelnden juristischen Person im Ausland befinden.
+Die Vermittlung von im Kanton gelegenen Grundstücken führt zu einer beschränkten Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit, wenn sich der Sitz und die
+tatsächliche Verwaltung der vermittelnden juristischen Person im Ausland befinden.
 Art. 24
 2. Gesellschaften mit Passiveinkünften *
 1
@@ -422,13 +421,12 @@ die Voraussetzungen für den Tarifcode H erfüllen.
 Die Kantonale Steuerverwaltung berechnet die Monatstarife gemäss Absatz 1 Litera a - d und f - l mit und ohne Berücksichtigung der Kirchensteuer entsprechend den
 bei ordentlicher Veranlagung geltenden Abzügen und Tarifen. *
 3
-Für die Satzbestimmung werden die ordentlichen Einkünfte auf ein Jahr umgerech net. Für die Ermittlung des Steuersatzes bei Tarif C wird vom gleich hohen Er werbseinkommen des Quellensteuerpflichtigen und seines Ehegatten ausgegangen,
+Für die Satzbestimmung werden die ordentlichen Einkünfte auf ein Jahr umgerechnet. Für die Ermittlung des Steuersatzes bei Tarif C wird vom gleich hohen Er werbseinkommen des Quellensteuerpflichtigen und seines Ehegatten ausgegangen,
 wobei die Kantonale Steuerverwaltung das Ehegatteneinkommen plafoniert. *
 4
 Auf Gesuch von Steuerpflichtigen mit dem Tarifcode A, B, C, F oder H, die Unter haltsbeiträge leisten, kann die Kantonale Steuerverwaltung zur Milderung von Härtefällen bei der Anwendung der Tarife dem Schuldner der steuerbaren Leistung gestatten, Kinderabzüge bis maximal zur Höhe der Unterhaltsbeiträge zu gewähren. Im
 Folgejahr wird die effektive Steuerschuld im Rahmen einer Tarifkorrektur von
 Amtes wegen ermittelt. *
-
 1)
 2)
 
@@ -581,7 +579,7 @@ d)
 Art. 38
 1. Fälligkeit der Steuer
 1
-Die an der Quelle erhobene Steuer wird im Zeitpunkt der Auszahlung, Überwei sung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig. Die Steuer ist ungeachtet allfälliger Einwände (Artikel 42) zu erheben.
+Die an der Quelle erhobene Steuer wird im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig. Die Steuer ist ungeachtet allfälliger Einwände (Artikel 42) zu erheben.
 Art. 39
 2. Leistungen an Dritte
 1
@@ -936,9 +934,9 @@ StG)
 Die kantonale Steuerverwaltung erhebt für Veranlagung, Bezug und Abrechnung
 der Gewinn- und Kapitalsteuer für die Gemeinden sowie der Kultussteuer eine Gebühr von 2 Prozent der bezogenen Steuern.
 
-5. Verrechnungssteuer, pauschale Steueranrechnung,
-Rückerstattung und Verrechnung des zusätzlichen
-Steuerrückbehalts USA2)
+5. Verrechnungssteuer, Anrechnung ausländischer
+Quellensteuern, Rückerstattung und Verrechnung des
+zusätzlichen Steuerrückbehalts USA2) *
 Art. 62
 
 1. Rückerstattung
@@ -957,7 +955,7 @@ Die kantonale Steuerverwaltung prüft die bei ihr eingegangenen Rückerstattungs
 20
 
 BR 720.000
-Vgl. Art. 73 Abs. 1 VStG (SR 642.21), Art. 15 ff. der Verordnung über die pauschale Steueranrechnung (SR 672.201) sowie Art. 11 ff. der Verordnung zum schweizerisch amerikanischen Doppelbesteuerungsabkommen (SR 672.933.61)
+Vgl. Art. 73 Abs. 1 VStG (SR 642.21), Art. 15 ff. der Verordnung über die Anrechnung ausländischer Quellensteuern (SR 672.201) sowie Art. 11 ff. der Verordnung zum schweizerisch amerikanischen Doppelbesteuerungsabkommen (SR 672.933.61)
 
 720.015
 2
@@ -966,14 +964,15 @@ Die kantonale Steuerverwaltung kann bei der Verrechnungssteuer eine provisorisch
 Art. 64
 2. Rückerstattung oder Verrechnung (Art. 72 StG)
 1
-Die Rückerstattung der anrechenbaren Beträge (pauschale Steueranrechnung) sowie des zusätzlichen Steuerrückbehalts USA erfolgt nach Massgabe des kantonalen
-Steuergesetzes.
+Die Rückerstattung der anrechenbaren ausländischen Quellensteuern sowie des zusätzlichen Steuerrückbehalts USA erfolgt nach den Regeln für die Verrechnungssteuer (Art. 72 StG). *
 Art. 65
 3. Belastung von Kanton und Gemeinden
 1
-Der dem Bund gemäss Artikel 20 der bundesrätlichen Verordnung über die
-pauschale Steueranrechnung1) nicht zu belastende Teilbetrag der pauschalen Steueranrechnung wird zwischen Kanton und Wohnsitzgemeinde des Antragstellers zu
-gleichen Teilen aufgeteilt.
+Der Betrag der anrechenbaren ausländischen Quellensteuern wird gemäss der bundesrätlichen Verordnung über die Anrechnung ausländischer Quellensteuern 1) auf die
+einzelnen Steuerhoheiten beziehungsweise Steuerempfänger aufgeteilt. *
+2
+Der dem Bund zu belastende Betrag wird um den kantonalen Anteil an der direkten
+Bundessteuer gekürzt. Diese Kürzung geht zulasten des Kantons. *
 
 6. … *
 Art. 66 *
@@ -1000,7 +999,6 @@ Art. 69a *
 b) Kommunale Grundstückgewinnsteuer (Art. 6 Abs. 4 GKStG)
 1
 Veranlagung und Bezug der kommunalen Grundstückgewinnsteuer, deren steuerbegründender Tatbestand vor dem 1. Januar 2009 eingetreten ist, erfolgen durch die zuständige Gemeinde. Gleiches gilt für Einsprache-, Rechtsmittel- und weitere Entscheide.
-
 1)
 
 SR 672.201
@@ -1334,6 +1332,11 @@ Beschluss
 11.12.2018
 11.12.2018
 11.12.2018
+17.03.2020
+17.03.2020
+17.03.2020
+17.03.2020
+17.03.2020
 
 24
 
@@ -1383,6 +1386,11 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. 61a
@@ -1430,6 +1438,11 @@ Art. 18
 Art. 19
 Art. 23a
 Art. 24
+Ingress
+Titel 5.
+Art. 64 Abs. 1
+Art. 65 Abs. 1
+Art. 65 Abs. 2
 
 Änderung
 eingefügt
@@ -1477,6 +1490,11 @@ Titel geändert
 Titel geändert
 eingefügt
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2014-019
@@ -1523,12 +1541,18 @@ AGS Fundstelle
 2018-019
 2018-019
 2018-019
+2020-010
+2020-010
+2020-010
+2020-010
+2020-010
 
 720.015
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 Art. 1a
 Art. 2
 Art. 2a
@@ -1588,10 +1612,10 @@ Art. 45 Abs. 1
 Art. 45 Abs. 2
 Art. 45 Abs. 3
 Art. 45 Abs. 4
-Art. 45 Abs. 5
 
 Beschluss
 27.11.2007
+17.03.2020
 11.12.2018
 11.12.2018
 23.09.2014
@@ -1651,10 +1675,10 @@ Beschluss
 15.10.2013
 15.10.2013
 15.10.2013
-15.10.2013
 
 Inkrafttreten
 01.01.2008
+01.01.2020
 01.01.2019
 01.01.2019
 01.01.2016
@@ -1714,10 +1738,10 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
 
 Änderung
 Erstfassung
+geändert
 eingefügt
 Titel geändert
 eingefügt
@@ -1775,11 +1799,11 @@ geändert
 Titel geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2020-010
 2018-019
 2018-019
 2014-019
@@ -1811,6 +1835,7 @@ AGS Fundstelle
 
 720.015
 Element
+Art. 45 Abs. 5
 Art. 45 Abs. 5
 Art. 45a
 Art. 45a
@@ -1847,6 +1872,10 @@ Art. 59a
 Art. 60 Abs. 3
 Art. 61a
 Art. 61b
+Titel 5.
+Art. 64 Abs. 1
+Art. 65 Abs. 1
+Art. 65 Abs. 2
 Titel 6.
 Art. 66
 Art. 67
@@ -1860,6 +1889,7 @@ Anhang 2
 26
 
 Beschluss
+15.10.2013
 15.02.2016
 15.10.2013
 15.02.2016
@@ -1896,6 +1926,10 @@ Beschluss
 15.02.2016
 15.10.2013
 15.02.2016
+17.03.2020
+17.03.2020
+17.03.2020
+17.03.2020
 22.12.2009
 22.12.2009
 22.12.2009
@@ -1907,6 +1941,7 @@ Beschluss
 15.02.2016
 
 Inkrafttreten
+01.01.2014
 01.01.2016
 01.01.2014
 01.01.2016
@@ -1943,6 +1978,10 @@ Inkrafttreten
 01.01.2016
 01.01.2014
 01.01.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2010
 01.01.2010
 01.01.2010
@@ -1954,6 +1993,7 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+eingefügt
 aufgehoben
 eingefügt
 Titel geändert
@@ -1989,6 +2029,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -2018,6 +2062,10 @@ AGS Fundstelle
 2016-002
 2016-002
 2016-002
+2020-010
+2020-010
+2020-010
+2020-010
 2016-002
 2016-002
 

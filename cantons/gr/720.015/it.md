@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/43143/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/192458/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legislazione sulle imposte
 (DELIG)
-del 27 novembre 2007 (stato 1 gennaio 2019)
+del 27 novembre 2007 (stato 1 gennaio 2020)
 
 emanate dal Governo il 27 novembre 2007
 
@@ -26,9 +26,8 @@ visti l'art. 182 cpv. 4 della legge federale del 14 dicembre 1990 sull'imposta f
 diretta (LIFD)1), nonché l'art. 72 cpv. 3 della legge federale del 14 dicembre 1990
 sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID) 2), nonché l'art. 73 cpv. 1 della legge federale del 13 ottobre 1965 sull'imposta preventiva
 (LIP)3), nonché l'art. 15 dell'ordinanza del Consiglio federale del 22 agosto 1967 sul
-computo globale d'imposta 4), nonché l'ordinanza del Consiglio federale del 2 ottobre
-1996 concernente la convenzione svizzero-americana di doppia imposizione 5), nonché l'art. 45 cpv. 1 della Costituzione del Cantone dei Grigioni del 18 maggio 2003 /
-14 settembre 20036)
+computo di imposte alla fonte estere4), nonché l'ordinanza del Consiglio federale del
+2 ottobre 1996 concernente la convenzione svizzero-americana di doppia imposizione5), nonché l'art. 45 cpv. 1 della Costituzione del Cantone dei Grigioni del 18 maggio 2003 / 14 settembre 20036) *
 
 1. Le imposte delle persone fisiche
 1.1. ASSOGGETTAMENTO
@@ -141,7 +140,7 @@ utilizzati.
 La deduzione per sottoutilizzazione va calcolata sulla base del valore locativo dei
 locali d'abitazione senza il garage.
 3
-La deduzione per sottoutilizzazione può essere concessa soltanto se il valore locativo proprio è effettivamente tassato. Qualora il valore locativo proprio sia neutralizzato tramite la deduzione di interessi passivi e di spese di manutenzione, non può essere fatta valere la pretesa di una deduzione per sottoutilizzazione.
+La deduzione per sottoutilizzazione può essere concessa soltanto se il valore locativo proprio è effettivamente tassato. Qualora il valore locativo proprio sia neutraliz zato tramite la deduzione di interessi passivi e di spese di manutenzione, non può essere fatta valere la pretesa di una deduzione per sottoutilizzazione.
 4
 Di regola la deduzione per sottoutilizzazione deve essere calcolata secondo la se guente formula: Deduzione = (valore locativo senza garage x numero dei locali inutilizzati) / (numero dei locali + 2 o 3 [locali accessori]). In linea di massima per appartamenti si applica il fattore 2, per case monofamiliari il fattore 3.
 Art. 9
@@ -219,7 +218,6 @@ Per attività accessorie nell'interesse della collettività, a decorrere dal per
 a)
 i gettoni di presenza e le entrate analoghe di complessivamente 1000 franchi
 per anno civile sono esenti da imposte;
-
 1)
 
 RS 935.51
@@ -271,7 +269,6 @@ in merito entro 60 giorni. Il risultato deve essere comunicato con una decisione
 Le domande a cui non si può dare seguito non sospendono il decorso del periodo di
 due anni secondo l'articolo 33 capoverso 3, rispettivamente l'articolo 84 capoverso 3
 LIG.
-
 1)
 2)
 
@@ -343,12 +340,12 @@ Attività lucrativa indipendente (art. 66 LIG)
 1. Determinazione dell'aliquota
 1
 In caso di assoggettamento annuale, per la determinazione dell'aliquota deve essere
-computato il risultato della chiusura dei conti, senza conversione. Se l'assoggettamento e l'esercizio commerciale sono inferiori a un anno, gli utili ordinari sono calcolati su dodici mesi per la determinazione dell'aliquota; la conversione si basa sulla
+computato il risultato della chiusura dei conti, senza conversione. Se l'assoggettamento e l'esercizio commerciale sono inferiori a un anno, gli utili ordinari sono cal colati su dodici mesi per la determinazione dell'aliquota; la conversione si basa sulla
 durata dell'assoggettamento. Se tuttavia, nel caso summenzionato, la durata dell'esercizio commerciale supera quella dell'assoggettamento, gli utili ordinari per la determinazione dell'aliquota possono essere riportati a dodici mesi solo in base alla durata
 dell'esercizio commerciale.
 2
 Gli utili ordinari di un esercizio commerciale che comprende dodici mesi o più non
-sono convertiti per la determinazione dell'aliquota, nemmeno in caso di assoggetta mento inferiore a un anno.
+sono convertiti per la determinazione dell'aliquota, nemmeno in caso di assoggettamento inferiore a un anno.
 Art. 23
 2. Spostamento della chiusura dei conti
 1
@@ -446,12 +443,12 @@ l'Amministrazione cantonale delle imposte limita il reddito dei coniugi. *
 4
 Su richiesta dei contribuenti che rientrano nel tariffario A, B, C, F o H e che versa no alimenti, nell'applicazione della tariffa l'Amministrazione cantonale delle imposte
 può concedere al debitore della prestazione imponibile deduzioni per i figli fino
-all'ammontare degli alimenti, al fine di attenuare i casi di rigore. Nell'anno successi vo il debito fiscale effettivo viene determinato d'ufficio nel quadro di una correzione
+all'ammontare degli alimenti, al fine di attenuare i casi di rigore. Nell'anno successivo il debito fiscale effettivo viene determinato d'ufficio nel quadro di una correzione
 della tariffa. *
 Art. 26
 2. Accertamento della deduzione fiscale
 1
-Per la deduzione fiscale sono determinanti le condizioni al momento del pagamen to, del versamento, dell'accreditamento o della compensazione della prestazione imponibile.
+Per la deduzione fiscale sono determinanti le condizioni al momento del pagamento, del versamento, dell'accreditamento o della compensazione della prestazione imponibile.
 2
 Per l'accertamento della deduzione fiscale in caso di attività a titolo principale vengono tenuti in considerazione il salario lordo effettivo per l'intero periodo di salario
 pari a un mese (30 giorni) più altre prestazioni imponibili pagate, versate, accreditate
@@ -459,7 +456,7 @@ o compensate durante il relativo periodo di salario. Periodi di salario incomple
 (mesi di entrata o di uscita) vengono convertiti su base mensile per la determinazione dell'aliquota.
 3
 In caso di stipendio a ore, per il calcolo dell'aliquota d'imposta sono in linea di
-massima determinanti le ore effettivamente prestate in un mese. Se non viene raggiunto un numero mensile di ore pari a 180 per i singoli periodi di salario, segnatamente per i mesi di entrata o di uscita, la paga oraria per i rispettivi periodi di salario
+massima determinanti le ore effettivamente prestate in un mese. Se non viene rag giunto un numero mensile di ore pari a 180 per i singoli periodi di salario, segnatamente per i mesi di entrata o di uscita, la paga oraria per i rispettivi periodi di salario
 va di regola moltiplicata per 180.
 4
 In caso di salario a cottimo, l'aliquota d'imposta viene di regola determinata sulla
@@ -510,7 +507,7 @@ del mese successivo.
 Art. 30
 3. Tassazione ordinaria in caso di prestazioni dall'estero *
 1
-Se il contribuente riceve prestazioni da un debitore all'estero e queste non sono pre se a carico da uno stabilimento d'impresa o da un istituto con sede fissa in Svizzera,
+Se il contribuente riceve prestazioni da un debitore all'estero e queste non sono prese a carico da uno stabilimento d'impresa o da un istituto con sede fissa in Svizzera,
 è tassato secondo la procedura ordinaria.
 
 11
@@ -618,7 +615,7 @@ gli articoli 127 – 132 LIG1).
 Art. 41
 b) Obblighi procedurali particolari del debitore
 1
-Il debitore della prestazione imponibile è responsabile per l'applicazione della giu sta tariffa. Se il contribuente non fornisce informazioni affidabili circa la sua situa zione personale, il debitore applica le seguenti tariffe:
+Il debitore della prestazione imponibile è responsabile per l'applicazione della giusta tariffa. Se il contribuente non fornisce informazioni affidabili circa la sua situazione personale, il debitore applica le seguenti tariffe:
 a)
 la tariffa A0 per lavoratrici nubili, rispettivamente lavoratori celibi, nonché
 con stato civile indeterminato;
@@ -630,7 +627,7 @@ con o senza imposta di culto. Se da questo punto di vista il contribuente non fo
 informazioni affidabili circa la sua situazione personale, la tariffa viene applicata
 con l'imposta di culto.
 3
-Il conteggio dell'imposta alla fonte dev'essere effettuato trimestralmente dal debitore della prestazione imponibile. Su richiesta del debitore della prestazione imponibile, in casi eccezionali l'Amministrazione cantonale delle imposte può concedere periodi di conteggio semestrali. I conteggi devono pervenire entro un mese dalla conclusione del periodo di conteggio. La trasmissione elettronica dei conteggi avviene
+Il conteggio dell'imposta alla fonte dev'essere effettuato trimestralmente dal debitore della prestazione imponibile. Su richiesta del debitore della prestazione imponibile, in casi eccezionali l'Amministrazione cantonale delle imposte può concedere periodi di conteggio semestrali. I conteggi devono pervenire entro un mese dalla con clusione del periodo di conteggio. La trasmissione elettronica dei conteggi avviene
 mensilmente. *
 4
 Il debitore della prestazione imponibile è tenuto a inoltrare all'Amministrazione
@@ -661,7 +658,7 @@ Se il debitore della prestazione imponibile non ha operato, oppure ha operato in
 misura insufficiente la deduzione dell'imposta, è tenuto al pagamento degli arretrati
 più interessi. È fatto salvo il regresso del debitore nei confronti del contribuente.
 2
-Il diritto di far valere il pagamento degli arretrati si estingue dieci anni dopo il de corso dell'anno civile, nel quale la deduzione dell'imposta avrebbe dovuto essere attuata. *
+Il diritto di far valere il pagamento degli arretrati si estingue dieci anni dopo il decorso dell'anno civile, nel quale la deduzione dell'imposta avrebbe dovuto essere attuata. *
 3
 Se il debitore della prestazione imponibile ha operato una deduzione dell'imposta
 troppo elevata, deve restituire la differenza al contribuente. Qualora egli l'abbia già
@@ -755,13 +752,12 @@ La prima rata dell'imposta sul reddito e sulla sostanza per il rispettivo anno f
 deve essere pagata a fine febbraio dell'anno successivo all'anno fiscale.
 2
 La seconda rata dell'imposta sul reddito e sulla sostanza per il rispettivo anno fisca le deve essere pagata a fine aprile dell'anno successivo all'anno fiscale.
-
 16
 
 720.015
 3
 
-La scadenza media dell'imposta sul reddito e sulla sostanza del rispettivo anno fi scale è il 31 marzo dell'anno successivo all'anno fiscale.
+La scadenza media dell'imposta sul reddito e sulla sostanza del rispettivo anno fiscale è il 31 marzo dell'anno successivo all'anno fiscale.
 4
 In caso di importi esigui l'Amministrazione delle imposte può rinunciare a emettere
 una fattura fiscale provvisoria.
@@ -815,7 +811,7 @@ CSC 546.250
 1
 
 All'Amministrazione cantonale delle imposte compete:
-a) * la riscossione delle imposte alla fonte secondo LIFD 1)
+a) * la riscossione delle imposte alla fonte secondo LIFD1)
 b) * …
 c)
 il perseguimento in caso di sottrazioni d'imposta e di violazioni degli obblighi
@@ -872,7 +868,7 @@ Secondo le istruzioni dell'Amministrazione delle imposte, i comuni che collabora
 a) * accertare tutti i fatti rilevanti e archiviare tutta la documentazione per la tassazione, nonché verificare formalmente le indicazioni personali sui moduli principali e secondari in arrivo, per quanto le dichiarazioni d'imposta pervengano
 ancora al comune;
 b) * tassare le persone esercitanti un'attività lucrativa dipendente, i contribuenti
-imponibili in misura limitata, nonché le persone che non esercitano attività lucrativa;
+imponibili in misura limitata, nonché le persone che non esercitano attività lu crativa;
 c)
 mettere a disposizione del commissario fiscale e dei suoi collaboratori locali
 di lavoro adatti dotati dell'infrastruttura informatica necessaria, nonché il personale qualificato necessario per il disbrigo dei lavori di segretariato.
@@ -895,7 +891,7 @@ sono allacciati al sistema di tassazione elettronico (EVA). *
 Per il rilevamento preliminare manuale il comune riceve 7 franchi per ogni caso.
 L'indennità non viene versata in aggiunta all'indennità per la tassazione.
 3
-Il rilevamento preliminare effettuato tramite codici a barre o scanner non viene indennizzato.
+Il rilevamento preliminare effettuato tramite codici a barre o scanner non viene in dennizzato.
 Art. 59
 c) Tassazione da parte del comune (art. 171 cpv. 1 LIG)
 1
@@ -919,7 +915,7 @@ coloro che esercitano un'attività lucrativa indipendente.
 720.015
 3
 
-Qualora le indennità da versare secondo il capoverso 1 superino l'importo a disposizione secondo l'articolo 171 capoverso 1 LIG1) le aliquote ai sensi del capoverso 1
+Qualora le indennità da versare secondo il capoverso 1 superino l'importo a dispo sizione secondo l'articolo 171 capoverso 1 LIG1) le aliquote ai sensi del capoverso 1
 devono essere ridotte proporzionalmente.
 4
 L'Amministrazione cantonale delle imposte può procedere a una riduzione
@@ -976,7 +972,7 @@ Art. 61a *
 L'Amministrazione cantonale delle imposte riceve dai comuni un'indennità pari al
 2,5 per cento della quota comunale riscossa.
 2
-Le Chiese riconosciute dallo Stato e i comuni parrocchiali indennizzano l'Ammini strazione cantonale delle imposte con il 4 per cento delle quote delle chiese riscosse.
+Le Chiese riconosciute dallo Stato e i comuni parrocchiali indennizzano l'Amministrazione cantonale delle imposte con il 4 per cento delle quote delle chiese riscosse.
 Art. 61b *
 
 4. Imposta sugli utili, sul capitale e di culto (art. 165a cpv. 1 lett. d
@@ -985,8 +981,9 @@ ed e LIG)
 Per la tassazione, la riscossione e il conteggio dell'imposta sugli utili e sul capitale
 per i comuni nonché dell'imposta di culto, l'Amministrazione cantonale delle imposte riscuote una tassa pari al 2 per cento delle imposte riscosse.
 
-5. Imposta preventiva, computo globale d'imposta, rimborso e
-computo della trattenuta supplementare d'imposta USA1)
+5. Imposta preventiva, computo di imposte alla fonte estere,
+rimborso e computo della trattenuta supplementare d'imposta
+USA1) *
 Art. 62
 
 1. Rimborso
@@ -1006,14 +1003,13 @@ non è impugnabile.
 Art. 64
 2. Rimborso o computo (art. 72 LIG)
 1
-Il rimborso degli importi computabili (computo globale d'imposta), nonché della
-trattenuta supplementare d'imposta USA avviene in base alla legge cantonale sulle
-imposte.
+Il rimborso delle imposte alla fonte estere computabili nonché della trattenuta supplementare d'imposta USA avviene secondo le regole per l'imposta preventiva
+(art. 72 LIG). *
 
 1)
 
-Cfr. art. 73 cpv. 1 LIP (RS 642.21), art. 15 e segg. dell'ordinanza sul computo globale
-d'imposta (RS 672.201), nonché art. 11 e segg. dell'ordinanza concernente la convenzione
+Cfr. art. 73 cpv. 1 LIP (RS 642.21), art. 15 segg. dell'ordinanza sul computo di imposte alla
+fonte estere (RS 672.201) nonché art. 11 segg. dell'ordinanza concernente la convenzione
 svizzero-americana di doppia imposizione (RS 672.933.61)
 
 21
@@ -1022,10 +1018,11 @@ svizzero-americana di doppia imposizione (RS 672.933.61)
 Art. 65
 3. Addebito al Cantone e ai comuni
 1
-La quota del computo globale d'imposta che non è a carico della Confederazione
-secondo l'articolo 20 dell'ordinanza del Consiglio federale sul computo globale
-d'imposta1) viene addebitata in parti uguali al Cantone e al comune di domicilio del
-richiedente.
+L'importo delle imposte alla fonte estere computabili secondo l'ordinanza del Consiglio federale sul computo di imposte alla fonte estere 1) viene ripartito tra le singole
+sovranità fiscali o i singoli beneficiari delle imposte. *
+2
+L'importo da addebitare alla Confederazione viene ridotto della quota cantonale
+all'imposta federale diretta. Questa riduzione è a carico del Cantone. *
 
 6. … *
 Art. 66 *
@@ -1061,19 +1058,20 @@ c) Imposta sugli immobili (art. 19 cpv. 1 LImpCC)
 1
 La tassazione dell'imposta sugli immobili del periodo fiscale 2008 e dei periodi fiscali precedenti avviene per le persone giuridiche da parte del comune, per le persone fisiche da parte dell'autorità che secondo la legge fiscale è competente per le imposte dirette.
 Art. 70
-2. Entrata in vigore
-1
-Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2008.
 1)
 
 22
 
 RS 672.201
 
-720.015
-2
+2. Entrata in vigore
 
-Con l'entrata in vigore delle presenti disposizioni esecutive vengono abrogate le di sposizioni esecutive del 13 febbraio 20011) fatto salvo l'articolo 69.
+720.015
+1
+
+Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2008.
+Con l'entrata in vigore delle presenti disposizioni esecutive vengono abrogate le disposizioni esecutive del 13 febbraio 20011) fatto salvo l'articolo 69.
+2
 
 1)
 
@@ -1388,6 +1386,11 @@ Decisione
 11.12.2018
 11.12.2018
 11.12.2018
+17.03.2020
+17.03.2020
+17.03.2020
+17.03.2020
+17.03.2020
 
 Entrata in vigore
 01.01.2014
@@ -1435,6 +1438,11 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elemento
 Art. 61a
@@ -1482,6 +1490,11 @@ Art. 18
 Art. 19
 Art. 23a
 Art. 24
+ingresso
+Titolo 5.
+Art. 64 cpv. 1
+Art. 65 cpv. 1
+Art. 65 cpv. 2
 
 Cambiamento
 introduzione
@@ -1529,6 +1542,11 @@ modifica titolo
 modifica titolo
 introduzione
 modifica titolo
+modifica
+modifica
+modifica
+modifica
+introduzione
 
 Rimando AGS
 2014-019
@@ -1575,6 +1593,11 @@ Rimando AGS
 2018-019
 2018-019
 2018-019
+2020-010
+2020-010
+2020-010
+2020-010
+2020-010
 
 25
 
@@ -1583,6 +1606,7 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+ingresso
 Art. 1a
 Art. 2
 Art. 2a
@@ -1642,12 +1666,12 @@ Art. 45 cpv. 1
 Art. 45 cpv. 2
 Art. 45 cpv. 3
 Art. 45 cpv. 4
-Art. 45 cpv. 5
 
 26
 
 Decisione
 27.11.2007
+17.03.2020
 11.12.2018
 11.12.2018
 23.09.2014
@@ -1707,10 +1731,10 @@ Decisione
 15.10.2013
 15.10.2013
 15.10.2013
-15.10.2013
 
 Entrata in vigore
 01.01.2008
+01.01.2020
 01.01.2019
 01.01.2019
 01.01.2016
@@ -1770,10 +1794,10 @@ Entrata in vigore
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
 
 Cambiamento
 prima versione
+modifica
 introduzione
 modifica titolo
 introduzione
@@ -1831,11 +1855,11 @@ modifica
 modifica titolo
 modifica
 modifica
-introduzione
 introduzione
 introduzione
 
 Rimando AGS
+2020-010
 2018-019
 2018-019
 2014-019
@@ -1865,6 +1889,7 @@ Rimando AGS
 
 720.015
 Elemento
+Art. 45 cpv. 5
 Art. 45 cpv. 5
 Art. 45a
 Art. 45a
@@ -1901,6 +1926,10 @@ Art. 59a
 Art. 60 cpv. 3
 Art. 61a
 Art. 61b
+Titolo 5.
+Art. 64 cpv. 1
+Art. 65 cpv. 1
+Art. 65 cpv. 2
 Titolo 6.
 Art. 66
 Art. 67
@@ -1912,6 +1941,7 @@ Allegato 1
 Allegato 2
 
 Decisione
+15.10.2013
 15.02.2016
 15.10.2013
 15.02.2016
@@ -1948,6 +1978,10 @@ Decisione
 15.02.2016
 15.10.2013
 15.02.2016
+17.03.2020
+17.03.2020
+17.03.2020
+17.03.2020
 22.12.2009
 22.12.2009
 22.12.2009
@@ -1959,6 +1993,7 @@ Decisione
 15.02.2016
 
 Entrata in vigore
+01.01.2014
 01.01.2016
 01.01.2014
 01.01.2016
@@ -1995,6 +2030,10 @@ Entrata in vigore
 01.01.2016
 01.01.2014
 01.01.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2010
 01.01.2010
 01.01.2010
@@ -2006,6 +2045,7 @@ Entrata in vigore
 01.01.2016
 
 Cambiamento
+introduzione
 abrogazione
 introduzione
 modifica titolo
@@ -2041,6 +2081,10 @@ introduzione
 introduzione
 introduzione
 introduzione
+introduzione
+modifica
+modifica
+modifica
 introduzione
 abrogazione
 abrogazione
@@ -2070,6 +2114,10 @@ Rimando AGS
 2016-002
 2016-002
 2016-002
+2020-010
+2020-010
+2020-010
+2020-010
 2016-002
 2016-002
 
