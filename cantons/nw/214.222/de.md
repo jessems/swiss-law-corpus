@@ -3,73 +3,71 @@ jurisdiction: "NW"
 number: "214.222"
 title: "Reglement über das Meldewesen der amtlichen Vermessung"
 lang: "de"
-version: "1996-11-25"
-source: "https://www.lexfind.ch/tolv/181274/de"
+version: "2020-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/214.222/versions/620/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32136"
-format: "pdf"
+format: "lexwork"
 ---
 
 214.222
-Reglement
-über das Meldewesen der amtlichen Vermessung
-vom 25. November 19961
 
-Der Regierungsrat,
-gestützt auf § 23 der Verordnung vom 22. Mai 1996 über die amtliche
-Vermessung und das Landinformationssystem (Vermessungsverordnung)2,
-b e s c h l i e s s t:
-§1
+Reglement<br>über das Meldewesen der amtlichen Vermessung
 
-Grundsatz
+vom 25.11.1996 (Stand 01.01.2020)
 
-1 Änderungen der Informationsebenen der amtlichen Vermessung (§ 1
-Vermessungsverordnung und Art. 6 eidgenössische Verordnung über
-die amtliche Vermessung, VAV3) sind dem Nachführungsgeometer für
-die laufende Nachführung (§ 22 Vermessungsverordnung) zu melden.
-2 Für das Meldewesen und die Nachführung der weiteren Informationsebenen des LIS NW gemäss § 9 Abs. 2 Ziff. 3 der Vermessungsverordnung sind die Dateneigentümer verantwortlich.
+Der Regierungsrat von Nidwalden,
 
-§2
+gestützt auf § 23 der Verordnung vom 22. Mai 1996 über die amtliche Vermessung und das Landinformationssystem (Vermessungsverordnung)[^1],
 
-Gegenstand und Frist der Meldung
+beschliesst:
 
-Die Meldung hat die Art der Änderung mit Ortsangabe zu enthalten und
-ist binnen 20 Tagen zu erstatten. Sie kann mit Kopie des entsprechenden Entscheides und des Situationsplanes erfolgen.
-§3
+###### § 1 Grundsatz
 
-Meldepflicht
+<sup>1</sup> Änderungen der Informationsebenen der amtlichen Vermessung (§ 1 Vermessungsverordnung[^2] und Art. 6 eidgenössische Verordnung über die amtliche Vermessung, VAV[^3]) sind dem Nachführungsgeometer für die laufende Nachführung (§ 22 Vermessungsverordnung) zu melden.
 
-Meldungen haben insbesondere zu erstatten:
-1. das Grundbuchamt: Änderungen der Informationsebene Liegenschaften inklusive Dienstbarkeiten, sofern dieselben lagemässig
-eindeutig definiert sind;
+<sup>2</sup> Für das Meldewesen und die Nachführung der weiteren Informationsebenen des LIS NW gemäss § 9 Abs. 2 Ziff. 3 der Vermessungsverordnung sind die Dateneigentümer verantwortlich.
 
-1
+###### § 2 Gegenstand und Frist der Meldung
+
+<sup>1</sup> Die Meldung hat die Art der Änderung mit Ortsangabe zu enthalten und ist binnen 20 Tagen zu erstatten. Sie kann mit Kopie des entsprechenden Entscheides und des Situationsplanes erfolgen.
+
+###### § 3 Meldepflicht
+
+<sup>1</sup> Meldungen haben insbesondere zu erstatten:
+
+- 1. das Grundbuchamt: Änderungen der Informationsebene Liegenschaften inklusive Dienstbarkeiten, sofern dieselben lagemässig eindeutig definiert sind;
+- 2. der Gemeinderat im Rahmen seiner Zuständigkeit: Bewilligungen betreffend Hoch , Tief- und Wasserbau, Abbrucharbeiten sowie Abbau- und Deponiebewilligungen;
+- 3. die Baudirektion im Rahmen ihrer Zuständigkeit: Bewilligungen betreffend Hoch , Tief- und Wasserbau sowie Abbrucharbeiten;
+- 4. \* die Landwirtschafts- und Umweltdirektion: Verleihungen und Bewilligungen betreffend Wassernutzung, sofern dafür keine Baubewilligungspflicht besteht;
+- 5. \* die Landwirtschafts- und Umweltdirektion: Meliorationen sowie obstbauliche Erwerbsanlagen und Rebbaubewilligungen;
+- 6. \* die Landwirtschafts- und Umweltdirektion: Rodungsbewilligungen und Ersatzaufforstungen, Bau von Waldstrassen, Forsthütten und Forstwerkhöfen, permanente Holztransportseilanlagen sowie Waldfeststellungen und Waldrandfestlegungen;
+- 7. die Nidwaldner Sachversicherung: Versicherungsnummern der Gebäudeversicherung;
+- 8. die Nomenklaturkommission: Entscheide betreffend Schreibweise der Lokalnamen.
+
+###### § 4 Rechtskraft
+
+<sup>1</sup> Dieses Reglement tritt sofort in Kraft. Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
 A 1996, 2260
-NG 214.2
-3
-SR 211.432.2
-2
 
-1
+# Änderungstabelle - Nach Beschluss
 
-214.222
-2. der Gemeinderat im Rahmen seiner Zuständigkeit: Bewilligungen
-betreffend Hoch-, Tief- und Wasserbau, Abbrucharbeiten sowie Abbau- und Deponiebewilligungen;
-3. die Baudirektion im Rahmen ihrer Zuständigkeit: Bewilligungen
-betreffend Hoch-, Tief- und Wasserbau sowie Abbrucharbeiten;
-4. die Direktion des Innern: Verleihungen und Bewilligungen betreffend
-Wassernutzung, sofern dafür keine Baubewilligungspflicht besteht;
-5. die Landwirtschaftsdirektion: Meliorationen sowie obstbauliche Erwerbsanlagen und Rebbaubewilligungen;
-6. die Forstwirtschaftsdirektion: Rodungsbewilligungen und Ersatzaufforstungen, Bau von Waldstrassen, Forsthütten und Forstwerkhöfen,
-permanente Holztransportseilanlagen sowie Waldfeststellungen und
-Waldrandfestlegungen;
-7. die Nidwaldner Sachversicherung: Versicherungsnummern der Gebäudeversicherung;
-8. die Nomenklaturkommission: Entscheide betreffend Schreibweise
-der Lokalnamen.
-§4
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.11.1996 | 25.11.1996 | Erlass | Erstfassung | A 1996, 2260 |
+| 10.12.2019 | 01.01.2020 | § 3 Abs. 1, 4. | geändert | A 2019, 2233 |
+| 10.12.2019 | 01.01.2020 | § 3 Abs. 1, 5. | geändert | A 2019, 2233 |
+| 10.12.2019 | 01.01.2020 | § 3 Abs. 1, 6. | geändert | A 2019, 2233 |
 
-Rechtskraft
+# Änderungstabelle - Nach Artikel
 
-Dieses Reglement tritt sofort in Kraft. Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.11.1996 | 25.11.1996 | Erstfassung | A 1996, 2260 |
+| § 3 Abs. 1, 4. | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2233 |
+| § 3 Abs. 1, 5. | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2233 |
+| § 3 Abs. 1, 6. | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2233 |
 
-2
+[^1]: NG 214.2
+[^2]: NG 214.2
+[^3]: SR 211.432.2
