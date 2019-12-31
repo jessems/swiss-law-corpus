@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "651"
 title: "Loi concernant la péréquation financière"
 lang: "fr"
-version: "2011-12-06"
-source: "https://www.lexfind.ch/tolv/48965/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/48967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9241"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 651
 
 Loi
-concernant la péréquation financière
+concernant la péréquation financière (LPF)33)
 du 20 octobre 2004
 
 Le Parlement de la République et Canton du Jura,
@@ -276,8 +276,9 @@ Art. 24 1 Une commission du fonds de péréquation financière est créée.
 
 651
 
-2 Elle donne son préavis sur les propositions du Service des communes à
+2 Elle donne son préavis sur les propositions du
 
+Service des communes à
 l'intention du Gouvernement relatives aux paramètres et aux montants de la
 péréquation financière directe et indirecte.
 3 Elle se détermine sur les propositions émises par le Service des communes
@@ -471,7 +472,7 @@ Constitution
 
 Art. 36 1 Dès l'année d'entrée en vigueur de la présente loi, et pour les trois
 premières années, un montant de 1 million de francs est affecté annuellement
-au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes3))
+au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes 3))
 par le fonds de péréquation financière. Dès la quatrième année, l'alimentation
 passe à 0,5 million de francs jusqu'à ce que l'alimentation totale du fonds
 d'aide aux fusions atteigne 10 millions de francs.
@@ -517,9 +518,10 @@ Art. 39 1 Après trois ans d'exercice du nouveau système de péréquation
 financière, le Gouvernement procède à une évaluation en se basant sur les
 travaux d’un comité de suivi composé de représentants de l’Etat et des
 communes.
+2 Il fait
+
 part, dans l’année qui suit, de ses conclusions au Parlement et lui
 propose, le cas échéant, les adaptations nécessaires.
-2 Il fait
 
 9
 
@@ -741,6 +743,26 @@ demandeurs d'emploi
 
 6.
 
+Compensation
+appropriée aux
+communes (art.
+196, al. 1bis,
+LIFD)
+
+Art. 42d30) 1 Dès l'entrée en vigueur de la loi fédérale du 28 septembre 2018
+relative à la réforme fiscale et au financement de l'AVS (RFFA) 31), l'Etat alloue
+aux communes une compensation appropriée au sens de l'article 196, alinéa
+1bis, de la loi fédérale sur l'impôt fédéral direct 32) durant une période de cinq
+ans.
+2 La compensation correspond aux 40 % du montant résultant de la diminution
+
+de 83 % à 78,8 % du taux fixé à l'article 196, alinéa 1, de la loi fédérale sur
+l'impôt fédéral direct32).
+3 Sur proposition du délégué aux affaires communales, le Gouvernement fixe
+
+annuellement, par voie d'arrêté, la répartition du montant de la compensation
+entre les communes proportionnellement aux pertes fiscales subies par
+celles-ci dans le cadre de l'imposition des personnes morales.
 Modification du
 droit en vigueur
 
@@ -755,6 +777,10 @@ Article 154, alinéas 1 et 3
 entre les communes est modifié comme il suit :
 Article 2
 … 8)
+
+12
+
+651
 Articles 3, 4, 8 et 9
 Abrogés.
 3 Le décret du 6 décembre 1978 concernant le service dentaire scolaire 9) est
@@ -767,10 +793,6 @@ Article 19, alinéa 4
 modifiée comme il suit :
 Article 39, alinéa 4
 …6)
-
-12
-
-651
 5 La loi sanitaire du 14 décembre 1990 11) est modifiée comme il suit :
 
 Article 13, lettre a
@@ -791,20 +813,20 @@ Article 68
 Abrogé
 Article 99
 …6)
+
+13
+
+651
 7 L'arrêté du 31 mars 1988 portant création de l'Ecole de soins infirmiers de la
 
 République et Canton du Jura13) est modifié comme il suit :
 Article 6
 …14)
-8 Le décret du 24 mars 1999 sur le financement de la gestion des déchets 15)
+8 Le décret du 24 mars 1999 sur le financement de la gestion des déchets15)
 
 est modifié comme il suit :
 Article 9, alinéa 3
 …8)
-
-13
-
-651
 9
 
 La loi du 26 octobre 1978 portant introduction de la loi fédérale du
@@ -828,6 +850,11 @@ prestations complémentaires à l'assurance vieillesse, survivants et invalidit�
 est modifiée comme il suit :
 Article 11, alinéa 1
 …6)
+
+14
+
+651
+
 12 La
 
 loi du 6 décembre 2000 portant introduction de la loi fédérale sur le
@@ -843,10 +870,6 @@ Article 69, alinéa 2
 …6)
 Article 70, alinéa 2
 …6)
-
-14
-
-651
 14 Le décret du 21 novembre 2001 sur la répartition des dépenses de l'action
 
 sociale21) est modifié comme il suit :
@@ -871,6 +894,10 @@ Référendum
 
 Art. 45 La présente loi est soumise au référendum facultatif.
 
+15
+
+651
+
 Entrée en
 vigueur
 
@@ -881,11 +908,6 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Pierre-André Comte
 Le vice-chancelier : Jean-Claude Montavon
-
-15
-
-651
-
 1)
 
 RSJU 101
@@ -913,7 +935,7 @@ RSJU 410.11
 23) 1er janvier 2005
 24) Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
 1er février 2007
-25) Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1er mars
+25) Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1 er mars
 2007
 26) Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1 er janvier 2008
 27) Nouvelle teneur selon le ch. l de la loi du 20 octobre 2010, en vigueur depuis le 1 er janvier
@@ -922,6 +944,11 @@ RSJU 410.11
 6 décembre 2011
 29) Introduit(e) par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre
 2011
+30) Introduit par le ch. l de la loi du 4 septembre 2019, en vigueur depuis le 1er janvier 2020
+31) RO 2019 2395. Cette loi est entrée en vigueur le 1er janvier 2020 (RO 2019 2413)
+32) RS 642.11
+33) Nouvelle teneur du titre selon le ch. l de la loi du 4 septembre 2019, en vigueur depuis le
+1er janvier 2020
 2)
 
 16
