@@ -5,1534 +5,758 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Verordnung vom 18. November 2015 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsverordnung, KVAV)"
 short: "KVAV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-840-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2015-840-20200101-de-xml-1.xml"
+format: "akn"
 ---
 
 832.121
-Verordnung
-betreffend die Aufsicht über die soziale Krankenversicherung
+
+Verordnung <br>betreffend die Aufsicht über die soziale Krankenversicherung
+
 (Krankenversicherungsaufsichtsverordnung, KVAV)
-vom 18. November 2015 (Stand am 1. Januar 2016)
+
+vom 18. November 2015 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 2 Absatz 2, 14 Absatz 2, 17 Absatz 4, 20 Absätze 2 und 4,
-22 Absatz 2, 24 Absatz 4, 32 und 57 des Krankenversicherungsaufsichtsgesetzes
-vom 26. September 20141 (KVAG),
+
+gestützt auf die Artikel 2 Absatz 2, 14 Absatz 2, 17 Absatz 4, 20 Absätze 2 und 4, <br>22 Absatz 2, 24 Absatz 4, 32 und 57 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^1] (KVAG),
+
 verordnet:
 
-1. Kapitel: Begriffe
-Art. 1
+# 1. Kapitel: Begriffe
 
-Weitere Versicherungsarten
+###### Art. 1 Weitere Versicherungsarten
 
 Als weitere Versicherungsarten im Sinne von Artikel 2 Absatz 2 KVAG gelten:
-a.
 
-ein Sterbegeld bei Tod infolge Krankheit oder Unfall von höchstens 6000
-Franken;
+- a. ein Sterbegeld bei Tod infolge Krankheit oder Unfall von höchstens 6000 Franken;
+- b. die Weiterführung der Krankenpflegeversicherung nach Artikel 7*a* der Verordnung vom 27. Juni 1995[^2] über die Krankenversicherung (KVV).
 
-b.
+###### Art. 2 Versicherungsgruppe
 
-die Weiterführung der Krankenpflegeversicherung nach Artikel 7a der Verordnung vom 27. Juni 19952 über die Krankenversicherung (KVV).
+Als Versicherungsgruppe gilt eine Gruppe von zwei oder mehreren Unternehmen, die:
 
-Art. 2
+- a. in ihrer Gesamtheit hauptsächlich im Versicherungsbereich tätig sind; und
+- b. eine wirtschaftliche Einheit bilden oder auf andere Weise durch Einfluss oder Kontrolle miteinander verbunden sind.
 
-Versicherungsgruppe
+# 2. Kapitel: Bewilligung zur Durchführung der sozialen Krankenversicherung
 
-Als Versicherungsgruppe gilt eine Gruppe von zwei oder mehreren Unternehmen,
-die:
-a.
+###### Art. 3 Bewilligungsgesuch
 
-in ihrer Gesamtheit hauptsächlich im Versicherungsbereich tätig sind; und
+<sup>1</sup> Das Gesuch um Bewilligung zur Durchführung der sozialen Krankenversicherung nach Artikel 7 KVAG muss bis zum 30. Juni des Vorjahres des Jahres, in dem der Versicherer zum ersten Mal die soziale Krankenversicherung durchführen möchte, bei der Aufsichtsbehörde eingereicht werden.
 
-b.
+<sup>2</sup> Private Versicherungsunternehmen müssen im Gesuch belegen, dass sie über eine Bewilligung zur Aufnahme der Versicherungstätigkeit nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^3] verfügen.
 
-eine wirtschaftliche Einheit bilden oder auf andere Weise durch Einfluss oder Kontrolle miteinander verbunden sind.
+###### Art. 4 Befreiung von der Pflicht nach Artikel 5 Buchstabe g KVAG
 
-2. Kapitel:
-Bewilligung zur Durchführung der sozialen Krankenversicherung
-Art. 3
+<sup>1</sup>
 
-Bewilligungsgesuch
+Ein Versicherer kann ausnahmsweise von der Pflicht, die soziale Krankenversicherung auch versicherungspflichtigen Personen anzubieten, die in einem Mitgliedstaat der Europäischen Union, in Island oder in Norwegen wohnen, ganz oder teilweise befreit werden, wenn er:
 
-1 Das Gesuch um Bewilligung zur Durchführung der sozialen Krankenversicherung
+- a. weniger als 500 000 Personen versichert;
+- b. in keinem oder nur in einem Teil dieser Staaten die soziale Krankenversicherung durchführen will; und
+- c. in den betreffenden Staaten nur sehr kleine Bestände versichert hat.
 
-nach Artikel 7 KVAG muss bis zum 30. Juni des Vorjahres des Jahres, in dem der
+<sup>2</sup> Er muss das Gesuch um Befreiung von der Pflicht bis zum 30. Juni bei der Aufsichtsbehörde einreichen. Die Befreiung wird auf den 1. Januar des folgenden Jahres wirksam.
 
-AS 2015 5165
-1
-SR 832.12
-2
-SR 832.102
+###### Art. 5 Beginn der Wirksamkeit der Bewilligung
 
-1
+Die Bewilligung zur Durchführung der sozialen Krankenversicherung wird auf den Beginn eines Kalenderjahres wirksam.
 
-832.121
+###### Art. 6 Entzug der Bewilligung bei Beendigung der Versicherungstätigkeit
 
-Kranken- und Unfallversicherung
+Ist bei einem Versicherer während zwei Jahren niemand versichert, so gilt die Versicherungstätigkeit als beendet. Die Aufsichtsbehörde entzieht dem Versicherer die Bewilligung zur Durchführung der sozialen Krankenversicherung und verfügt seine Entlassung aus der Aufsicht.
 
-Versicherer zum ersten Mal die soziale Krankenversicherung durchführen möchte,
-bei der Aufsichtsbehörde eingereicht werden.
-2 Private Versicherungsunternehmen müssen im Gesuch belegen, dass sie über eine
+###### Art. 7 Fristen bei Änderungen des Geschäftsplans
 
-Bewilligung zur Aufnahme der Versicherungstätigkeit nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 20043 verfügen.
-Art. 4
+<sup>1</sup> Gesuche um Änderung des örtlichen Tätigkeitsbereichs, neue Bestimmungen über die besonderen Versicherungsformen in der obligatorischen Krankenpflegeversicherung und über die freiwillige Taggeldversicherung sowie die allgemeinen Versicherungsbedingungen müssen fünf Monate vor Beginn ihrer Gültigkeit bei der Aufsichtsbehörde eingereicht werden. Die Aufsichtsbehörde kann diese Frist verkürzen.
 
-Befreiung von der Pflicht nach Artikel 5 Buchstabe g KVAG
+<sup>2</sup> Verträge oder sonstige Absprachen zur Übertragung von wesentlichen Aufgaben, namentlich der Leistungsprüfung, dem Inkasso, dem Rechnungswesen und der Policenverwaltung, müssen zwei Monate vor Beginn ihrer Gültigkeit bei der Aufsichtsbehörde eingereicht werden.
 
-1 Ein Versicherer kann ausnahmsweise von der Pflicht, die soziale Krankenversiche-
+###### Art. 8 Änderungen der rechtlichen Struktur, Vermögensübertragung und Übertragung des Versichertenbestandes
 
-rung auch versicherungspflichtigen Personen anzubieten, die in einem Mitgliedstaat
-der Europäischen Union, in Island oder in Norwegen wohnen, ganz oder teilweise
-befreit werden, wenn er:
-a.
+<sup>1</sup> Beabsichtigt ein Versicherer eine Änderung nach Artikel 9 Absatz 1 KVAG, so hat er dies der Aufsichtsbehörde bis zum 30. Juni mitzuteilen. Die Mitteilung und die dazu gehörigen Unterlagen sind spätestens bis zum 30. August bei der Aufsichtsbehörde einzureichen. Die Änderungen werden jeweils am 1. Januar wirksam.
 
-weniger als 500 000 Personen versichert;
+<sup>2</sup> Beabsichtigt ein Versicherer eine Änderung nach Artikel 9 Absatz 3 KVAG, so hat er dies der Aufsichtsbehörde mindestens vier Monate vor dem vorgesehenen Übertragungsdatum mitzuteilen.
 
-b.
+<sup>3</sup>
 
-in keinem oder nur in einem Teil dieser Staaten die soziale Krankenversicherung durchführen will; und
+In begründeten Fällen kann die Aufsichtsbehörde:
 
-c.
+- a. die Frist nach Artikel 9 Absatz 2 KVAG und die Mitteilungsfristen nach den Absätzen 1 und 2 verkürzen, sofern dies im Interesse der Versicherten ist und deren Rechte gewahrt bleiben;
+- b. genehmigen, dass die Änderungen nach Absatz 1 an einem anderen Datum als am 1. Januar wirksam werden.
 
-in den betreffenden Staaten nur sehr kleine Bestände versichert hat.
+# 3. Kapitel: Finanzierung der Versicherungstätigkeit
 
-2 Er muss das Gesuch um Befreiung von der Pflicht bis zum 30. Juni bei der Auf-
+## 1. Abschnitt: Reserven
 
-sichtsbehörde einreichen. Die Befreiung wird auf den 1. Januar des folgenden Jahres
-wirksam.
-Art. 5
+###### Art. 9 Anfangsreserven
 
-Beginn der Wirksamkeit der Bewilligung
+Die Reserven eines um Bewilligung ersuchenden Versicherers müssen mindestens acht Millionen Franken betragen.
 
-Die Bewilligung zur Durchführung der sozialen Krankenversicherung wird auf den
-Beginn eines Kalenderjahres wirksam.
-Art. 6
+###### Art. 10 Ermittlung der Reserven
 
-Entzug der Bewilligung bei Beendigung der Versicherungstätigkeit
+<sup>1</sup> Der Versicherer ermittelt die Reserven aus der Differenz zwischen dem Wert der Aktiven und dem Wert der Verpflichtungen.
 
-Ist bei einem Versicherer während zwei Jahren niemand versichert, so gilt die Versicherungstätigkeit als beendet. Die Aufsichtsbehörde entzieht dem Versicherer die
-Bewilligung zur Durchführung der sozialen Krankenversicherung und verfügt seine
-Entlassung aus der Aufsicht.
-Art. 7
+<sup>2</sup> Die Aktiven sind marktnah zu bewerten. Der marktnahe Wert der Aktiven ist der Marktwert oder, wo ein solcher nicht verfügbar ist, der Marktwert vergleichbarer Aktiven oder ein nach einer anerkannten finanzmathematischen Methode ermittelter Wert.
 
-Fristen bei Änderungen des Geschäftsplans
+<sup>3</sup> Der Wert der Verpflichtungen ist nach anerkannten versicherungsmathematischen Methoden möglichst genau zu schätzen.
 
-1 Gesuche um Änderung des örtlichen Tätigkeitsbereichs, neue Bestimmungen über
+<sup>4</sup> Bei der Ermittlung des Werts der Aktiven und des Werts der Verpflichtungen werden die Bilanzpositionen des Versicherungsgeschäfts nach dem Versicherungsvertragsgesetz vom 2. April 1908[^4] (VVG) nicht berücksichtigt.
 
-die besonderen Versicherungsformen in der obligatorischen Krankenpflegeversicherung und über die freiwillige Taggeldversicherung sowie die allgemeinen Versicherungsbedingungen müssen fünf Monate vor Beginn ihrer Gültigkeit bei der Aufsichtsbehörde eingereicht werden. Die Aufsichtsbehörde kann diese Frist verkürzen.
-2 Verträge oder sonstige Absprachen zur Übertragung von wesentlichen Aufgaben,
+<sup>5</sup> Das Eidgenössische Departement des Innern (EDI) kann festlegen, wie die Aktiven und die Verpflichtungen zu bewerten sind.
 
-namentlich der Leistungsprüfung, dem Inkasso, dem Rechnungswesen und der
-Policenverwaltung, müssen zwei Monate vor Beginn ihrer Gültigkeit bei der Aufsichtsbehörde eingereicht werden.
+###### Art. 11 Mindesthöhe der Reserven
 
-3
+<sup>1</sup> Die Reserven müssen mindestens so hoch sein, dass der Durchschnitt der am Jahresende möglichen Reservebestände, die unter dem Schwellenwert liegen, null ist. Der Schwellenwert ist derjenige Wert, den die Reserven im Laufe eines Jahres mit einer Wahrscheinlichkeit von 99 Prozent überschreiten.
 
-2
+<sup>2</sup>
 
-SR 961.01
+Das EDI legt ein Modell zur Ermittlung der Mindesthöhe der Reserven fest. Dieses umfasst:
 
-Krankenversicherungsaufsichtsverordnung
+- a. die Quantifizierung der versicherungstechnischen Risiken, der Marktrisiken und der Kreditrisiken;
+- b. die Auswertung von Szenarien im Bereich der versicherungstechnischen Risiken, der Marktrisiken und der Kreditrisiken;
+- c. ein Aggregationsverfahren, das die Resultate der Quantifizierung der Risiken und die Auswertung der Szenarien unter Berücksichtigung des Diversifikationseffekts vereinigt.
 
-Art. 8
+<sup>3</sup> Das EDI kann festlegen, wie die Rückversicherungsverträge im Modell zu berücksichtigen sind.
 
-832.121
+###### Art. 12 Häufigkeit und Zeitpunkt der Ermittlung
 
-Änderungen der rechtlichen Struktur, Vermögensübertragung und
-Übertragung des Versichertenbestandes
+<sup>1</sup> Der Versicherer ermittelt zu Beginn jedes Kalenderjahres die vorhandenen Reserven und die Mindesthöhe der Reserven.
 
-1 Beabsichtigt ein Versicherer eine Änderung nach Artikel 9 Absatz 1 KVAG, so hat
+<sup>2</sup> Ändert sich im Laufe des Jahres die Risikosituation eines Versicherers erheblich, so sind die vorhandenen Reserven und die Mindesthöhe der Reserven auch unterjährig näherungsweise zu ermitteln und der Aufsichtsbehörde mitzuteilen.
 
-er dies der Aufsichtsbehörde bis zum 30. Juni mitzuteilen. Die Mitteilung und die
-dazu gehörigen Unterlagen sind spätestens bis zum 30. August bei der Aufsichtsbehörde einzureichen. Die Änderungen werden jeweils am 1. Januar wirksam.
-2 Beabsichtigt ein Versicherer eine Änderung nach Artikel 9 Absatz 3 KVAG, so hat
+<sup>3</sup> Der Versicherer legt seinem Gesuch um Prämiengenehmigung eine Schätzung der Reserven am Ende des laufenden Jahres und der Mindesthöhe der Reserven für das folgende Kalenderjahr bei. Die Schätzung umfasst mehrere Varianten. Für jede Variante ist die Eintrittswahrscheinlichkeit anzugeben, wobei das individuelle Risiko von Bestandesänderungen zu berücksichtigen ist.
 
-er dies der Aufsichtsbehörde mindestens vier Monate vor dem vorgesehenen Übertragungsdatum mitzuteilen.
-3 In begründeten Fällen kann die Aufsichtsbehörde:
+###### Art. 13 Berichterstattung
 
-a.
+<sup>1</sup> Die Versicherer verfassen jährlich einen Bericht über die Ermittlung der vorhandenen Reserven und der Mindesthöhe der Reserven.
 
-die Frist nach Artikel 9 Absatz 2 KVAG und die Mitteilungsfristen nach den
-Absätzen 1 und 2 verkürzen, sofern dies im Interesse der Versicherten ist
-und deren Rechte gewahrt bleiben;
+<sup>2</sup> Der Bericht muss alle Informationen enthalten, die zum Verständnis der Ermittlung der vorhandenen Reserven und der Mindesthöhe der Reserven sowie der Risikosituation des Versicherers notwendig sind.
 
-b.
+<sup>3</sup> Er ist von der Geschäftsleitung zu unterzeichnen und der Aufsichtsbehörde einzureichen. Das EDI legt den Zeitpunkt der Einreichung fest.
 
-genehmigen, dass die Änderungen nach Absatz 1 an einem anderen Datum
-als am 1. Januar wirksam werden.
+## 2. Abschnitt: Versicherungstechnische Rückstellungen
 
-3. Kapitel: Finanzierung der Versicherungstätigkeit
-1. Abschnitt: Reserven
-Art. 9
+###### Art. 14
 
-Anfangsreserven
+<sup>1</sup> Der Versicherer bildet seine versicherungstechnischen Rückstellungen nach anerkannten versicherungsmathematischen Methoden. Er bildet sie, ohne Ansprüche aus Rückversicherungsverträgen zu berücksichtigen.
 
-Die Reserven eines um Bewilligung ersuchenden Versicherers müssen mindestens
-acht Millionen Franken betragen.
-Art. 10
+<sup>2</sup> Er löst nicht mehr benötigte versicherungstechnische Rückstellungen auf.
 
-Ermittlung der Reserven
+<sup>3</sup> Er nennt im Geschäftsplan die Bedingungen der Bildung und der Auflösung der versicherungstechnischen Rückstellungen. Er dokumentiert die Annahmen, von denen er ausgeht, insbesondere die Rechnungsgrundlagen und die Rückstellungsmethoden.
 
-1 Der Versicherer ermittelt die Reserven aus der Differenz zwischen dem Wert der
+<sup>4</sup> Das EDI kann Grundsätze festlegen, wie die Rückstellungen zu bilden und aufzulösen sind.
 
-Aktiven und dem Wert der Verpflichtungen.
-2 Die Aktiven sind marktnah zu bewerten. Der marktnahe Wert der Aktiven ist der
+## 3. Abschnitt: Gebundenes Vermögen
 
-Marktwert oder, wo ein solcher nicht verfügbar ist, der Marktwert vergleichbarer
-Aktiven oder ein nach einer anerkannten finanzmathematischen Methode ermittelter
-Wert.
-3 Der Wert der Verpflichtungen ist nach anerkannten versicherungsmathematischen
+###### Art. 15 Zeitpunkt der Ermittlung des Sollbetrags
 
-Methoden möglichst genau zu schätzen.
-4 Bei der Ermittlung des Werts der Aktiven und des Werts der Verpflichtungen
+<sup>1</sup> Der Versicherer berechnet den Sollbetrag auf den Zeitpunkt des Rechnungsabschlusses.
 
-werden die Bilanzpositionen des Versicherungsgeschäfts nach dem Versicherungsvertragsgesetz vom 2. April 19084 (VVG) nicht berücksichtigt.
-5 Das Eidgenössische Departement des Innern (EDI) kann festlegen, wie die Aktiven
+<sup>2</sup> Auf begründetes Begehren des Versicherers kann die Aufsichtsbehörde zulassen, dass der Sollbetrag auf einen anderen Zeitpunkt berechnet wird.
 
-und die Verpflichtungen zu bewerten sind.
+<sup>3</sup> Sie kann in begründeten Fällen eine Neuberechnung oder eine Schätzung des Sollbetrags verlangen.
 
-4
+###### Art. 16 Mitteilungspflicht
 
-SR 221.229.1
+Der Versicherer teilt der Aufsichtsbehörde bis zum 31. März den auf das Ende des Geschäftsjahres berechneten Sollbetrag zusammen mit dem Verzeichnis der Deckungswerte mit.
 
-3
+###### Art. 17 Deckung
 
-832.121
-Art. 11
+<sup>1</sup> Der Sollbetrag muss jederzeit durch Aktiven gedeckt sein.
 
-Kranken- und Unfallversicherung
+<sup>2</sup> Stellt der Versicherer eine Unterdeckung fest, so meldet er diese der Aufsichtsbehörde und ergänzt das gebundene Vermögen unverzüglich. Die Aufsichtsbehörde kann in besonderen Fällen eine Frist zur Ergänzung einräumen.
 
-Mindesthöhe der Reserven
+<sup>3</sup> Die Werte des gebundenen Vermögens müssen frei und unbelastet sein. Verbindlichkeiten des Versicherers dürfen nicht mit Forderungen, die zum gebundenen Vermögen gehören, verrechnet werden. Artikel 19 Buchstabe f bleibt vorbehalten.
 
-1 Die Reserven müssen mindestens so hoch sein, dass der Durchschnitt der am
+###### Art. 18 Bestellung
 
-Jahresende möglichen Reservebestände, die unter dem Schwellenwert liegen, null
-ist. Der Schwellenwert ist derjenige Wert, den die Reserven im Laufe eines Jahres
-mit einer Wahrscheinlichkeit von 99 Prozent überschreiten.
-2 Das EDI legt ein Modell zur Ermittlung der Mindesthöhe der Reserven fest. Dieses
+<sup>1</sup> Der Versicherer bestellt das gebundene Vermögen durch Zuweisung von Vermögenswerten. Er erfasst und kennzeichnet diese Werte so, dass er jederzeit ohne Verzug nachweisen kann, welche Werte zum gebundenen Vermögen gehören, und dass der Sollbetrag des gebundenen Vermögens gedeckt ist.
 
-umfasst:
-a.
+<sup>2</sup> Er wählt die Werte des gebundenen Vermögens in erster Linie unter dem Gesichtspunkt der Sicherheit und der tatsächlichen finanziellen Lage aus.
 
-die Quantifizierung der versicherungstechnischen Risiken, der Marktrisiken
-und der Kreditrisiken;
+<sup>3</sup> Er strebt einen marktgerechten Ertrag bei zweckmässiger Diversifikation an und stellt den voraussehbaren Bedarf an flüssigen Mitteln jederzeit sicher.
 
-b.
+<sup>4</sup> Die Aufsichtsbehörde kann Forderungen aus Rückversicherungsverträgen auf Antrag ganz oder teilweise zur Bestellung des gebundenen Vermögens zulassen, sofern der Rückversicherer diese Forderungen mit seinem gebundenen Vermögen sicherstellt.
 
-die Auswertung von Szenarien im Bereich der versicherungstechnischen
-Risiken, der Marktrisiken und der Kreditrisiken;
+<sup>5</sup> Versicherer, welche sowohl die soziale Krankenversicherung als auch Versicherungen nach dem VVG[^5] anbieten, haben das gebundene Vermögen der sozialen Krankenversicherung als solches zu kennzeichnen.
 
-c.
+###### Art. 19 Geeignete Anlagen
 
-ein Aggregationsverfahren, das die Resultate der Quantifizierung der Risiken und die Auswertung der Szenarien unter Berücksichtigung des Diversifikationseffekts vereinigt.
+<sup>1</sup>
 
-3 Das EDI kann festlegen, wie die Rückversicherungsverträge im Modell zu berück-
+Folgende Anlagen gelten als geeignet:
 
-sichtigen sind.
-Art. 12
+- a. Bareinlagen, Bankguthaben, Festgelder und sonstige Geldmarktanlagen mit einer Laufzeit von bis zu zwölf Monaten;
+- b. andere Forderungen, die auf einen festen Geldbetrag lauten, als diejenigen nach Buchstabe a, namentlich Anleihensobligationen, Optionsanleihen, Wandelanleihen und Pfandbriefe;
+- c. sofern an einer Börse oder an einem anderen geregelten, dem Publikum offenstehenden Markt gehandelt und kurzfristig veräusserbar, Aktien, Partizipations- und Genussscheine, Anteilscheine von Genossenschaften und andere Kapitalbeteiligungen;
+- d. Wohn- und Geschäftsliegenschaften im Allein- oder Miteigentum, einschliesslich des selbstgenutzten Verwaltungsraums;
+- e.
+  kollektive Kapitalanlagen im Sinne der Artikel 8, 9 und 119 Absatz 1 des Bundesgesetzes vom 23. Juni 2006[^6] über die kollektiven Kapitalanlagen, die:
+  - 1.[^7] von der Eidgenössischen Finanzmarktaufsicht (FINMA) genehmigt und zum Angebot in der Schweiz zugelassen sind,
+  - 2. nur Anlagen nach den Buchstaben a–d enthalten, und
+  - 3. ihre Organisationsform bezüglich Anlagerichtlinien, Kompetenzregelung, Anteilsermittlung sowie Kauf und Rücknahme der Anteile so regeln, dass die Interessen der daran beteiligten Versicherer in nachvollziehbarer Weise gewahrt sind;
+- f.
+  derivative Finanzinstrumente:
+  - 1. die ausschliesslich der Absicherung des Vermögens dienen,
+  - 2. die nicht als Hebel auf das Vermögen wirken,
+  - 3. deren Basiswerte nach den Buchstaben a–d geeignet und im Vermögen vorhanden sind und die abgesicherten Schwankungen des Marktes nachvollziehen, und
+  - 4. bei denen sämtliche Verpflichtungen gedeckt sind, die sich für den Versicherer aus dem derivativen Finanzinstrument ergeben oder sich im Zeitpunkt der Ausübung des Rechts bei Wandlung in die Basisanlage im extremsten Fall ergeben können.
 
-Häufigkeit und Zeitpunkt der Ermittlung
+<sup>2</sup> Die übrigen Anlagen, namentlich Anlagen in Institutionen, die der Durchführung der sozialen Krankenversicherung dienen (Art. 46 Abs. 1 Bst. b), gelten als ungeeignet.
 
-1 Der Versicherer ermittelt zu Beginn jedes Kalenderjahres die vorhandenen Reser-
+<sup>3</sup> Kann der Versicherer nicht nachweisen, dass die Anlagen des gebundenen Vermögens alle Forderungen aus den Versicherungsverhältnissen und den Rückversicherungsverträgen, die er abgeschlossen hat, decken, namentlich weil gewisse Anlagen ungeeignet sind, so kann die Aufsichtsbehörde ihm eine Frist setzen, um die Anlagen zu ergänzen oder zu ersetzen.
 
-ven und die Mindesthöhe der Reserven.
-2 Ändert sich im Laufe des Jahres die Risikosituation eines Versicherers erheblich,
+###### Art. 20 Begrenzungen
 
-so sind die vorhandenen Reserven und die Mindesthöhe der Reserven auch unterjährig näherungsweise zu ermitteln und der Aufsichtsbehörde mitzuteilen.
-3 Der Versicherer legt seinem Gesuch um Prämiengenehmigung eine Schätzung der
+<sup>1</sup>
 
-Reserven am Ende des laufenden Jahres und der Mindesthöhe der Reserven für das
-folgende Kalenderjahr bei. Die Schätzung umfasst mehrere Varianten. Für jede
-Variante ist die Eintrittswahrscheinlichkeit anzugeben, wobei das individuelle Risiko von Bestandesänderungen zu berücksichtigen ist.
-Art. 13
+Anlagen des gebundenen Vermögens, die eine der folgenden Begrenzungen überschreiten, gelten als ungeeignet, es sei denn, sie sind mit derivativen Finanzinstrumenten nach Artikel 19 Absatz 1 Buchstabe f effektiv abgesichert:
 
-Berichterstattung
+- a. alle Anlagen: 5 Prozent des gebundenen Vermögens je Schuldnerin; bei Anlagen nach Artikel 19 Absatz 1 Buchstabe a 20 Prozent des gebundenen Vermögens je Schuldnerin, sofern eine Bank nach dem Bankengesetz vom 8. November 1934[^8] Schuldnerin ist;
+- b. in Anlagen nach Artikel 19 Absatz 1 Buchstabe c: 25 Prozent des gebundenen Vermögens;
+- c.
+  in Anlagen nach Artikel 19 Absatz 1 Buchstabe d: 25 Prozent des gebundenen Vermögens, wobei der Versicherer:
+  - 1. höchstens 5 Prozent des gebundenen Vermögens im Ausland anlegen darf,
+  - 2. je Objekt höchstens 5 Prozent des gebundenen Vermögens anlegen darf, soweit er das Objekt nicht selber nutzt;
+- d. in Anlagen in Fremdwährungen: 20 Prozent des gebundenen Vermögens.
 
-1 Die Versicherer verfassen jährlich einen Bericht über die Ermittlung der vorhande-
+<sup>2</sup> Für Forderungen gegenüber der Eidgenossenschaft, den Kantonen und schweizerischen Pfandbriefinstituten gilt die Begrenzung nach Absatz 1 Buchstabe a nicht.
 
-nen Reserven und der Mindesthöhe der Reserven.
-2 Der Bericht muss alle Informationen enthalten, die zum Verständnis der Ermittlung
+<sup>3</sup> Das EDI kann Weisungen zur Berechnung der Begrenzungen erlassen.
 
-der vorhandenen Reserven und der Mindesthöhe der Reserven sowie der Risikosituation des Versicherers notwendig sind.
-3 Er ist von der Geschäftsleitung zu unterzeichnen und der Aufsichtsbehörde einzu-
+###### Art. 21 Begrenzungen bei kollektiven Anlagen
 
-reichen. Das EDI legt den Zeitpunkt der Einreichung fest.
+<sup>1</sup> Für die Einhaltung der Begrenzungen sind die in den kollektiven Kapitalanlagen enthaltenen Anlagen und Fremdwährungen mit einzurechnen. Enthält eine kollektive Kapitalanlage verschiedene Kategorien von Anlagen nach Artikel 19 Absatz 1 Buchstaben a–d oder verschiedene Währungen, so werden diese anteilsmässig auf die Anlagekategorien oder die Währungen aufgeteilt, wenn die Anteile nachweisbar sind. Sind die Anteile nicht nachweisbar, so wird die kollektive Kapitalanlage gesamthaft derjenigen Anlage mit der stärksten Begrenzung zugeordnet.
 
-4
+<sup>2</sup>
 
-Krankenversicherungsaufsichtsverordnung
+Kollektive Kapitalanlagen, die 5 Prozent des gebundenen Vermögens je Anlage überschreiten, gelten als ungeeignet, es sei denn, es handelt sich um kollektive Kapitalanlagen:
 
-832.121
+- a. deren Anlagen nachweisbar angemessen diversifiziert sind; und
+- b. deren Vermögenswerte im Konkursfall der kollektiven Anlage oder der Depotbank zugunsten der Anlegerinnen und Anleger ausgesondert werden können.
 
-2. Abschnitt: Versicherungstechnische Rückstellungen
-Art. 14
-1 Der Versicherer bildet seine versicherungstechnischen Rückstellungen nach aner-
+###### Art. 22 Verwahrung der Werte
 
-kannten versicherungsmathematischen Methoden. Er bildet sie, ohne Ansprüche aus
-Rückversicherungsverträgen zu berücksichtigen.
-2 Er löst nicht mehr benötigte versicherungstechnische Rückstellungen auf.
-3 Er nennt im Geschäftsplan die Bedingungen der Bildung und der Auflösung der
+<sup>1</sup> Der Versicherer hat dem gebundenen Vermögen zugewiesene bewegliche Vermögenswerte in Fremdverwahrung zu geben.
 
-versicherungstechnischen Rückstellungen. Er dokumentiert die Annahmen, von
-denen er ausgeht, insbesondere die Rechnungsgrundlagen und die Rückstellungsmethoden.
-4 Das EDI kann Grundsätze festlegen, wie die Rückstellungen zu bilden und aufzu-
+<sup>2</sup> Er meldet der Aufsichtsbehörde Verwahrerin und Verwahrungsort sowie deren Änderungen.
 
-lösen sind.
+<sup>3</sup> Die Verwahrerin führt ein Verzeichnis der Werte und kennzeichnet sie als zum gebundenen Vermögen gehörend.
 
-3. Abschnitt: Gebundenes Vermögen
-Art. 15
+<sup>4</sup> Der Verwahrungsvertrag muss vorsehen, dass die Verwahrerin dem Versicherer gegenüber für die Erfüllung der Verwahrerpflichten haftet.
 
-Zeitpunkt der Ermittlung des Sollbetrags
+<sup>5</sup> Die Aufsichtsbehörde kann aus wichtigen Gründen jederzeit einen Wechsel der Verwahrerin oder des Verwahrungsortes verfügen.
 
-1 Der Versicherer berechnet den Sollbetrag auf den Zeitpunkt des Rechnungsab-
+###### Art. 23 Prüfung durch die Aufsichtsbehörde
 
-schlusses.
-2 Auf begründetes Begehren des Versicherers kann die Aufsichtsbehörde zulassen,
+<sup>1</sup>
 
-dass der Sollbetrag auf einen anderen Zeitpunkt berechnet wird.
-3 Sie kann in begründeten Fällen eine Neuberechnung oder eine Schätzung des
+Die Aufsichtsbehörde prüft jährlich mindestens einmal, ob:
 
-Sollbetrags verlangen.
-Art. 16
+- a. der Sollbetrag richtig berechnet ist;
+- b.
+  die dem gebundenen Vermögen zugewiesenen Werte:
+  - 1. vorhanden sind,
+  - 2. vorschriftsgemäss zugewiesen und verwahrt werden,
+  - 3. mindestens dem Sollbetrag entsprechen,
+  - 4. den aufsichtsrechtlichen Anlagevorschriften genügen.
 
-Mitteilungspflicht
+<sup>2</sup> Sie kann die Prüfung auf Stichproben beschränken.
 
-Der Versicherer teilt der Aufsichtsbehörde bis zum 31. März den auf das Ende des
-Geschäftsjahres berechneten Sollbetrag zusammen mit dem Verzeichnis der Deckungswerte mit.
-Art. 17
+<sup>3</sup> Sie kann bei der Prüfung auch die Ergebnisse einer Prüfung durch interne Organe des Versicherers oder die externe Revisionsstelle sowie das Verzeichnis der Verwahrerin berücksichtigen.
 
-Deckung
+###### Art. 24 Verwendung des Erlöses des gebundenen Vermögens
 
-1 Der Sollbetrag muss jederzeit durch Aktiven gedeckt sein.
-2 Stellt der Versicherer eine Unterdeckung fest, so meldet er diese der Aufsichts-
+Aus dem Erlös des gebundenen Vermögens werden vorweg die Ansprüche aus den Versicherungsverhältnissen und Rückversicherungsverträgen, die nach Artikel 15 KVAG sichergestellt werden, gedeckt. Mit einem Überschuss werden die mit der Gewährung dieser Ansprüche verbundenen Verwaltungskosten gedeckt.
 
-behörde und ergänzt das gebundene Vermögen unverzüglich. Die Aufsichtsbehörde
-kann in besonderen Fällen eine Frist zur Ergänzung einräumen.
-3 Die Werte des gebundenen Vermögens müssen frei und unbelastet sein. Verbind-
+## 4. Abschnitt: Prämien der obligatorischen Krankenpflegeversicherung
 
-lichkeiten des Versicherers dürfen nicht mit Forderungen, die zum gebundenen
-Vermögen gehören, verrechnet werden. Artikel 19 Buchstabe f bleibt vorbehalten.
+###### Art. 25 Höhe der Prämien
 
-5
+<sup>1</sup> Die Aufsichtsbehörde kontrolliert bei der Prüfung der Prämientarife, ob die für das Geschäftsjahr geschätzten Einnahmen die geschätzten Ausgaben decken.
 
-832.121
-Art. 18
+<sup>2</sup> Die Kosten im Sinne von Artikel 16 Absatz 3 KVAG umfassen sämtliche Kosten, die dem Versicherer im entsprechenden Kanton entstehen, abzüglich eines Anteils an den Kapitalerträgen.
 
-Kranken- und Unfallversicherung
+<sup>3</sup> Die Prämien der Versicherten mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island oder in Norwegen decken die Kosten, die dem Versicherer für die Versicherten dieser Staaten insgesamt entstehen, abzüglich eines Anteils an den Kapitalerträgen. Bei der Festlegung der Prämien für die einzelnen Staaten beachtet der Versicherer die Kostenunterschiede zwischen den verschiedenen Staaten.
 
-Bestellung
+<sup>4</sup> Um den Anteil aus den Kapitalerträgen nach den Absätzen 2 und 3 zu bestimmen, darf der Versicherer nur die Erträge aus seinem Kapital verwenden, die den Prozentsatz, den er in den zehn letzten Jahren durchschnittlich erwirtschaftet hat, nicht überschreiten. Der Anteil wird entsprechend den geschätzten Prämieneinnahmen im jeweiligen Kanton oder im jeweiligen Staat festgelegt.
 
-1 Der Versicherer bestellt das gebundene Vermögen durch Zuweisung von Vermö-
+<sup>5</sup> Reserven sind übermässig im Sinne von Artikel 16 Absatz 4 Buchstabe d KVAG, wenn die Deckung der Mindesthöhe der Reserven des Versicherers auch bei tieferen Reserven langfristig gewährleistet ist. Für die Beurteilung stützt sich die Aufsichtsbehörde auf den Geschäftsplan und die Angaben nach Artikel 12 Absatz 3.
 
-genswerten. Er erfasst und kennzeichnet diese Werte so, dass er jederzeit ohne
-Verzug nachweisen kann, welche Werte zum gebundenen Vermögen gehören, und
-dass der Sollbetrag des gebundenen Vermögens gedeckt ist.
-2 Er wählt die Werte des gebundenen Vermögens in erster Linie unter dem Ge-
+###### Art. 26 Freiwilliger Abbau von übermässigen Reserven
 
-sichtspunkt der Sicherheit und der tatsächlichen finanziellen Lage aus.
-3 Er strebt einen marktgerechten Ertrag bei zweckmässiger Diversifikation an und
+<sup>1</sup> Der Versicherer kann seine Reserven abbauen, wenn diese übermässig zu werden drohen.
 
-stellt den voraussehbaren Bedarf an flüssigen Mitteln jederzeit sicher.
-4 Die
+<sup>2</sup> Der Abbau erfolgt während einem oder mehreren Jahren. Der Versicherer erstellt einen entsprechenden Abbauplan. Die Aufsichtsbehörde prüft jährlich, ob die Voraussetzungen für den Abbau noch gegeben sind.
 
-Aufsichtsbehörde kann Forderungen aus Rückversicherungsverträgen auf
-Antrag ganz oder teilweise zur Bestellung des gebundenen Vermögens zulassen,
-sofern der Rückversicherer diese Forderungen mit seinem gebundenen Vermögen
-sicherstellt.
+<sup>3</sup> Der Abbau der Reserven wird in Form eines Ausgleichsbetrags, der den Versicherten ausgerichtet wird, durchgeführt. Der für den Abbau der Reserven festgelegte Betrag wird nach einem angemessenen, vom Versicherer bestimmten Schlüssel auf die Versicherten im örtlichen Tätigkeitsbereich des Versicherers verteilt.
 
-5 Versicherer, welche sowohl die soziale Krankenversicherung als auch Versiche-
+<sup>4</sup> Der Versicherer zieht den Ausgleichsbetrag von der von der Aufsichtsbehörde genehmigten Prämie ab und weist ihn auf der Prämienrechnung gesondert aus.
 
-rungen nach dem VVG5 anbieten, haben das gebundene Vermögen der sozialen
-Krankenversicherung als solches zu kennzeichnen.
-Art. 19
+###### Art. 27 Genehmigung der Prämientarife
 
-Geeignete Anlagen
+<sup>1</sup> Der Versicherer reicht die Prämientarife der obligatorischen Krankenpflegeversicherung und deren Änderungen der Aufsichtsbehörde spätestens fünf Monate, bevor sie zur Anwendung gelangen, zur Genehmigung ein.
 
-1 Folgende Anlagen gelten als geeignet:
+<sup>2</sup> Die Aufsichtsbehörde legt in einer Weisung fest, welche Unterlagen und Informationen den Prämientarifen beigelegt und nach welchen Standards sie übermittelt werden müssen.
 
-5
-6
+<sup>3</sup> Die Aufsichtsbehörde räumt den Kantonen eine Frist für ihre Stellungnahme nach Artikel 16 Absatz 6 KVAG ein; sie berücksichtigt dabei die Fristen nach Artikel 7 Absatz 2 des Bundesgesetzes vom 18. März 1994[^9] über die Krankenversicherung (KVG).
 
-6
+<sup>4</sup> Sie genehmigt die Prämientarife für ein Kalenderjahr. Bestehen aufgrund der eingereichten Unterlagen Zweifel, dass die Prämien die Anforderungen nach Artikel 16 KVAG erfüllen, so kann sie einen Prämientarif für eine unterjährige Dauer genehmigen. Der Versicherer teilt den Versicherten diese Genehmigungsdauer zusammen mit der neuen Prämie mit.
 
-a.
-
-Bareinlagen, Bankguthaben, Festgelder und sonstige Geldmarktanlagen mit
-einer Laufzeit von bis zu zwölf Monaten;
-
-b.
-
-andere Forderungen, die auf einen festen Geldbetrag lauten, als diejenigen
-nach Buchstabe a, namentlich Anleihensobligationen, Optionsanleihen,
-Wandelanleihen und Pfandbriefe;
-
-c.
-
-sofern an einer Börse oder an einem anderen geregelten, dem Publikum
-offenstehenden Markt gehandelt und kurzfristig veräusserbar, Aktien, Partizipations- und Genussscheine, Anteilscheine von Genossenschaften und
-andere Kapitalbeteiligungen;
-
-d.
-
-Wohn- und Geschäftsliegenschaften im Allein- oder Miteigentum, einschliesslich des selbstgenutzten Verwaltungsraums;
-
-e.
-
-kollektive Kapitalanlagen im Sinne der Artikel 8, 9 und 119 Absatz 1 des
-Bundesgesetzes vom 23. Juni 20066 über die kollektiven Kapitalanlagen,
-die:
-1. von der Eidgenössischen Finanzmarktaufsicht (FINMA) genehmigt und
-zum Vertrieb in der Schweiz zugelassen sind,
-2. nur Anlagen nach den Buchstaben a–d enthalten, und
-
-SR 221.229.1
-SR 951.31
-
-Krankenversicherungsaufsichtsverordnung
-
-3.
-
-f.
-
-832.121
-
-ihre Organisationsform bezüglich Anlagerichtlinien, Kompetenzregelung, Anteilsermittlung sowie Kauf und Rücknahme der Anteile so
-regeln, dass die Interessen der daran beteiligten Versicherer in nachvollziehbarer Weise gewahrt sind;
-
-derivative Finanzinstrumente:
-1. die ausschliesslich der Absicherung des Vermögens dienen,
-2. die nicht als Hebel auf das Vermögen wirken,
-3. deren Basiswerte nach den Buchstaben a–d geeignet und im Vermögen
-vorhanden sind und die abgesicherten Schwankungen des Marktes
-nachvollziehen, und
-4. bei denen sämtliche Verpflichtungen gedeckt sind, die sich für den Versicherer aus dem derivativen Finanzinstrument ergeben oder sich im
-Zeitpunkt der Ausübung des Rechts bei Wandlung in die Basisanlage
-im extremsten Fall ergeben können.
-
-2 Die übrigen Anlagen, namentlich Anlagen in Institutionen, die der Durchführung
-
-der sozialen Krankenversicherung dienen (Art. 46 Abs. 1 Bst. b), gelten als ungeeignet.
-3 Kann der Versicherer nicht nachweisen, dass die Anlagen des gebundenen Vermö-
-
-gens alle Forderungen aus den Versicherungsverhältnissen und den Rückversicherungsverträgen, die er abgeschlossen hat, decken, namentlich weil gewisse Anlagen
-ungeeignet sind, so kann die Aufsichtsbehörde ihm eine Frist setzen, um die Anlagen zu ergänzen oder zu ersetzen.
-Art. 20
-
-Begrenzungen
-
-1 Anlagen des gebundenen Vermögens, die eine der folgenden Begrenzungen über-
-
-schreiten, gelten als ungeeignet, es sei denn, sie sind mit derivativen Finanzinstrumenten nach Artikel 19 Absatz 1 Buchstabe f effektiv abgesichert:
-
-7
-
-a.
-
-alle Anlagen: 5 Prozent des gebundenen Vermögens je Schuldnerin; bei
-Anlagen nach Artikel 19 Absatz 1 Buchstabe a 20 Prozent des gebundenen
-Vermögens je Schuldnerin, sofern eine Bank nach dem Bankengesetz vom
-8. November 19347 Schuldnerin ist;
-
-b.
-
-in Anlagen nach Artikel 19 Absatz 1 Buchstabe c: 25 Prozent des gebundenen Vermögens;
-
-c.
-
-in Anlagen nach Artikel 19 Absatz 1 Buchstabe d: 25 Prozent des gebundenen Vermögens, wobei der Versicherer:
-1. höchstens 5 Prozent des gebundenen Vermögens im Ausland anlegen
-darf,
-2. je Objekt höchstens 5 Prozent des gebundenen Vermögens anlegen
-darf, soweit er das Objekt nicht selber nutzt;
-
-d.
-
-in Anlagen in Fremdwährungen: 20 Prozent des gebundenen Vermögens.
-
-SR 952.0
-
-7
-
-832.121
-
-Kranken- und Unfallversicherung
-
-2 Für Forderungen gegenüber der Eidgenossenschaft, den Kantonen und schweize-
-
-rischen Pfandbriefinstituten gilt die Begrenzung nach Absatz 1 Buchstabe a nicht.
-3 Das EDI kann Weisungen zur Berechnung der Begrenzungen erlassen.
-
-Art. 21
-
-Begrenzungen bei kollektiven Anlagen
-
-1 Für die Einhaltung der Begrenzungen sind die in den kollektiven Kapitalanlagen
-
-enthaltenen Anlagen und Fremdwährungen mit einzurechnen. Enthält eine kollektive
-Kapitalanlage verschiedene Kategorien von Anlagen nach Artikel 19 Absatz 1
-Buchstaben a–d oder verschiedene Währungen, so werden diese anteilsmässig auf
-die Anlagekategorien oder die Währungen aufgeteilt, wenn die Anteile nachweisbar
-sind. Sind die Anteile nicht nachweisbar, so wird die kollektive Kapitalanlage gesamthaft derjenigen Anlage mit der stärksten Begrenzung zugeordnet.
-2 Kollektive Kapitalanlagen, die 5 Prozent des gebundenen Vermögens je Anlage
-
-überschreiten, gelten als ungeeignet, es sei denn, es handelt sich um kollektive
-Kapitalanlagen:
-a.
-
-deren Anlagen nachweisbar angemessen diversifiziert sind; und
-
-b.
-
-deren Vermögenswerte im Konkursfall der kollektiven Anlage oder der Depotbank zugunsten der Anlegerinnen und Anleger ausgesondert werden
-können.
-
-Art. 22
-
-Verwahrung der Werte
-
-1 Der Versicherer hat dem gebundenen Vermögen zugewiesene bewegliche Vermö-
-
-genswerte in Fremdverwahrung zu geben.
-2 Er meldet der Aufsichtsbehörde Verwahrerin und Verwahrungsort sowie deren
-
-Änderungen.
-3 Die Verwahrerin führt ein Verzeichnis der Werte und kennzeichnet sie als zum
-
-gebundenen Vermögen gehörend.
-4 Der Verwahrungsvertrag muss vorsehen, dass die Verwahrerin dem Versicherer
-
-gegenüber für die Erfüllung der Verwahrerpflichten haftet.
-5 Die Aufsichtsbehörde kann aus wichtigen Gründen jederzeit einen Wechsel der
-
-Verwahrerin oder des Verwahrungsortes verfügen.
-Art. 23
-
-Prüfung durch die Aufsichtsbehörde
-
-1 Die Aufsichtsbehörde prüft jährlich mindestens einmal, ob:
-
-8
-
-a.
-
-der Sollbetrag richtig berechnet ist;
-
-b.
-
-die dem gebundenen Vermögen zugewiesenen Werte:
-1. vorhanden sind,
-2. vorschriftsgemäss zugewiesen und verwahrt werden,
-3. mindestens dem Sollbetrag entsprechen,
-4. den aufsichtsrechtlichen Anlagevorschriften genügen.
-
-Krankenversicherungsaufsichtsverordnung
-
-832.121
-
-2 Sie kann die Prüfung auf Stichproben beschränken.
-3 Sie kann bei der Prüfung auch die Ergebnisse einer Prüfung durch interne Organe
-
-des Versicherers oder die externe Revisionsstelle sowie das Verzeichnis der Verwahrerin berücksichtigen.
-Art. 24
-
-Verwendung des Erlöses des gebundenen Vermögens
-
-Aus dem Erlös des gebundenen Vermögens werden vorweg die Ansprüche aus den
-Versicherungsverhältnissen und Rückversicherungsverträgen, die nach Artikel 15
-KVAG sichergestellt werden, gedeckt. Mit einem Überschuss werden die mit der
-Gewährung dieser Ansprüche verbundenen Verwaltungskosten gedeckt.
-
-4. Abschnitt: Prämien der obligatorischen Krankenpflegeversicherung
-Art. 25
-
-Höhe der Prämien
-
-1 Die Aufsichtsbehörde kontrolliert bei der Prüfung der Prämientarife, ob die für das
-
-Geschäftsjahr geschätzten Einnahmen die geschätzten Ausgaben decken.
-2 Die Kosten im Sinne von Artikel 16 Absatz 3 KVAG umfassen sämtliche Kosten,
-
-die dem Versicherer im entsprechenden Kanton entstehen, abzüglich eines Anteils
-an den Kapitalerträgen.
-3 Die Prämien der Versicherten mit Wohnort in einem Mitgliedstaat der Europäi-
-
-schen Union, in Island oder in Norwegen decken die Kosten, die dem Versicherer
-für die Versicherten dieser Staaten insgesamt entstehen, abzüglich eines Anteils an
-den Kapitalerträgen. Bei der Festlegung der Prämien für die einzelnen Staaten
-beachtet der Versicherer die Kostenunterschiede zwischen den verschiedenen Staaten.
-4 Um den Anteil aus den Kapitalerträgen nach den Absätzen 2 und 3 zu bestimmen,
-
-darf der Versicherer nur die Erträge aus seinem Kapital verwenden, die den Prozentsatz, den er in den zehn letzten Jahren durchschnittlich erwirtschaftet hat, nicht
-überschreiten. Der Anteil wird entsprechend den geschätzten Prämieneinnahmen im
-jeweiligen Kanton oder im jeweiligen Staat festgelegt.
-5 Reserven sind übermässig im Sinne von Artikel 16 Absatz 4 Buchstabe d KVAG,
-
-wenn die Deckung der Mindesthöhe der Reserven des Versicherers auch bei tieferen
-Reserven langfristig gewährleistet ist. Für die Beurteilung stützt sich die Aufsichtsbehörde auf den Geschäftsplan und die Angaben nach Artikel 12 Absatz 3.
-Art. 26
-
-Freiwilliger Abbau von übermässigen Reserven
-
-1 Der Versicherer kann seine Reserven abbauen, wenn diese übermässig zu werden
-
-drohen.
-2 Der Abbau erfolgt während einem oder mehreren Jahren. Der Versicherer erstellt
-
-einen entsprechenden Abbauplan. Die Aufsichtsbehörde prüft jährlich, ob die Voraussetzungen für den Abbau noch gegeben sind.
-9
-
-832.121
-
-Kranken- und Unfallversicherung
-
-3 Der Abbau der Reserven wird in Form eines Ausgleichsbetrags, der den Versicher-
-
-ten ausgerichtet wird, durchgeführt. Der für den Abbau der Reserven festgelegte
-Betrag wird nach einem angemessenen, vom Versicherer bestimmten Schlüssel auf
-die Versicherten im örtlichen Tätigkeitsbereich des Versicherers verteilt.
-4 Der Versicherer zieht den Ausgleichsbetrag von der von der Aufsichtsbehörde
-
-genehmigten Prämie ab und weist ihn auf der Prämienrechnung gesondert aus.
-Art. 27
-
-Genehmigung der Prämientarife
-
-1 Der Versicherer reicht die Prämientarife der obligatorischen Krankenpflegever-
-
-sicherung und deren Änderungen der Aufsichtsbehörde spätestens fünf Monate,
-bevor sie zur Anwendung gelangen, zur Genehmigung ein.
-2 Die Aufsichtsbehörde legt in einer Weisung fest, welche Unterlagen und Informa-
-
-tionen den Prämientarifen beigelegt und nach welchen Standards sie übermittelt
-werden müssen.
-3 Die Aufsichtsbehörde räumt den Kantonen eine Frist für ihre Stellungnahme nach
-
-Artikel 16 Absatz 6 KVAG ein; sie berücksichtigt dabei die Fristen nach Artikel 7
-Absatz 2 des Bundesgesetzes vom 18. März 19948 über die Krankenversicherung
-(KVG).
-4 Sie
-
-genehmigt die Prämientarife für ein Kalenderjahr. Bestehen aufgrund der
-eingereichten Unterlagen Zweifel, dass die Prämien die Anforderungen nach Artikel 16 KVAG erfüllen, so kann sie einen Prämientarif für eine unterjährige Dauer
-genehmigen. Der Versicherer teilt den Versicherten diese Genehmigungsdauer
-zusammen mit der neuen Prämie mit.
-Art. 28
-
-Veröffentlichung der Prämien
+###### Art. 28 Veröffentlichung der Prämien
 
 Veröffentlicht der Versicherer den genehmigten Prämientarif, so muss er die Prämien für alle von ihm durchgeführten Versicherungsformen veröffentlichen.
 
-5. Abschnitt: Prämien der freiwilligen Einzeltaggeldversicherung
-Art. 29
-Die Artikel 25, 26, 27 Absätze 1, 2 und 4 sowie 28 sind sinngemäss auf die Prämien
-der freiwilligen Einzeltaggeldversicherung anwendbar.
+## 5. Abschnitt: Prämien der freiwilligen Einzeltaggeldversicherung
 
-8
+###### Art. 29
 
-10
+Die Artikel 25, 26, 27 Absätze 1, 2 und 4 sowie 28 sind sinngemäss auf die Prämien der freiwilligen Einzeltaggeldversicherung anwendbar.
 
-SR 832.10
+## 6. Abschnitt: Ausgleich von zu hohen Prämieneinnahmen
 
-Krankenversicherungsaufsichtsverordnung
+###### Art. 30 Kumulierte Kosten
 
-832.121
+Die kumulierten Kosten eines Versicherers entsprechen seinen gesamten Kosten in einem Jahr.
 
-6. Abschnitt: Ausgleich von zu hohen Prämieneinnahmen
-Art. 30
+###### Art. 31 Beurteilung der wirtschaftlichen Situation des Versicherers
 
-Kumulierte Kosten
+Der Versicherer ist in einer wirtschaftlichen Situation, die den Ausgleich von zu hohen Prämieneinnahmen ermöglicht, wenn er nach dem Ausgleich über Reserven von mehr als 150 Prozent der Mindesthöhe nach Artikel 11 Absatz 1 verfügt.
 
-Die kumulierten Kosten eines Versicherers entsprechen seinen gesamten Kosten in
-einem Jahr.
-Art. 31
+###### Art. 32 Verfahren
 
-Beurteilung der wirtschaftlichen Situation des Versicherers
+<sup>1</sup> Die Aufsichtsbehörde legt in einer Weisung fest, welche Unterlagen und Informationen dem Genehmigungsantrag nach Artikel 17 Absatz 1 KVAG beigelegt werden müssen.
 
-Der Versicherer ist in einer wirtschaftlichen Situation, die den Ausgleich von zu
-hohen Prämieneinnahmen ermöglicht, wenn er nach dem Ausgleich über Reserven
-von mehr als 150 Prozent der Mindesthöhe nach Artikel 11 Absatz 1 verfügt.
-Art. 32
+<sup>2</sup> Sie teilt den betreffenden Kantonen ihren Entscheid mit.
 
-Verfahren
+###### Art. 33 Modalitäten der Rückerstattung
 
-1 Die Aufsichtsbehörde legt in einer Weisung fest, welche Unterlagen und Informa-
+<sup>1</sup> Der von der Aufsichtsbehörde genehmigte Ausgleichsbetrag wird nach einem angemessenen, vom Versicherer bestimmten Schlüssel auf die Versicherten verteilt.
 
-tionen dem Genehmigungsantrag nach Artikel 17 Absatz 1 KVAG beigelegt werden
-müssen.
-2 Sie teilt den betreffenden Kantonen ihren Entscheid mit.
+<sup>2</sup> Der Versicherer teilt den Versicherten den Betrag der Rückvergütung nach Artikel 18 KVAG mit.
 
-Art. 33
+<sup>3</sup> Er zieht den Rückvergütungsbetrag von den geschuldeten Prämien ab und weist ihn auf der entsprechenden Prämienrechnung gesondert aus. Er kann dem Versicherten den Betrag auch separat ausrichten.
 
-Modalitäten der Rückerstattung
+<sup>4</sup> Der Versicherer kann den Rückvergütungsbetrag mit ihm geschuldeten Prämien oder Kostenbeteiligungen verrechnen.
 
-1 Der
+## 7. Abschnitt: Verwaltungskosten
 
-von der Aufsichtsbehörde genehmigte Ausgleichsbetrag wird nach einem
-angemessenen, vom Versicherer bestimmten Schlüssel auf die Versicherten verteilt.
-
-2 Der Versicherer teilt den Versicherten den Betrag der Rückvergütung nach Arti-
-
-kel 18 KVAG mit.
-3 Er zieht den Rückvergütungsbetrag von den geschuldeten Prämien ab und weist
-
-ihn auf der entsprechenden Prämienrechnung gesondert aus. Er kann dem Versicherten den Betrag auch separat ausrichten.
-4 Der Versicherer kann den Rückvergütungsbetrag mit ihm geschuldeten Prämien
-
-oder Kostenbeteiligungen verrechnen.
-
-7. Abschnitt: Verwaltungskosten
-Art. 34
-
-Zuordnung der Verwaltungskosten
+###### Art. 34 Zuordnung der Verwaltungskosten
 
 Die Verwaltungskosten der Krankenversicherung werden entsprechend dem tatsächlichen Aufwand folgenden Bereichen zugeordnet:
-a.
 
-obligatorische Krankenpflegeversicherung;
+- a. obligatorische Krankenpflegeversicherung;
+- b. Taggeldversicherung;
+- c. Zusatzversicherungen und weitere Versicherungsarten.
 
-b.
+###### Art. 35 Vermittlertätigkeit und Werbekosten
 
-Taggeldversicherung;
+<sup>1</sup> Eine Vermittlertätigkeit im Sinne von Artikel 19 KVAG ist jede Tätigkeit, bei der dem Versicherer Kompetenzen oder Dienste gegen Entgelt zur Verfügung gestellt werden, mit dem Ziel, den Beitritt von Versicherten zu erleichtern oder zu ermöglichen.
 
-c.
+<sup>2</sup> Als Werbekosten gelten namentlich alle Aufwendungen für die Akquisition von Versicherten, unabhängig vom gewählten Werbekanal und Werbemittel.
 
-Zusatzversicherungen und weitere Versicherungsarten.
+<sup>3</sup> Schliessen die Versicherer eine Vereinbarung nach Artikel 19 Absatz 3 KVAG ab, so stellen sie diese der Aufsichtsbehörde zu.
 
-11
+# 4. Kapitel: Unternehmensführung und Revision
 
-832.121
-Art. 35
+## 1. Abschnitt: Risikomanagement und internes Kontrollsystem
 
-Kranken- und Unfallversicherung
+###### Art. 36 Zusammensetzung des Verwaltungsorgans
 
-Vermittlertätigkeit und Werbekosten
+<sup>1</sup> Das Verwaltungsorgan muss so zusammengesetzt sein, dass es die Beaufsichtigung und Oberleitung des Versicherers einwandfrei wahrnehmen kann. Im Verwaltungsorgan muss insbesondere ausreichendes Versicherungswissen vorhanden sein.
 
-1 Eine Vermittlertätigkeit im Sinne von Artikel 19 KVAG ist jede Tätigkeit, bei der
+<sup>2</sup> Jedes Mitglied des Verwaltungsorgans muss über das notwendige Fachwissen für die Erfüllung seiner Aufgabe verfügen.
 
-dem Versicherer Kompetenzen oder Dienste gegen Entgelt zur Verfügung gestellt
-werden, mit dem Ziel, den Beitritt von Versicherten zu erleichtern oder zu ermöglichen.
-2 Als Werbekosten gelten namentlich alle Aufwendungen für die Akquisition von
+###### Art. 37 Zusammensetzung des Leitungsorgans
 
-Versicherten, unabhängig vom gewählten Werbekanal und Werbemittel.
-3 Schliessen die Versicherer eine Vereinbarung nach Artikel 19 Absatz 3 KVAG ab,
+<sup>1</sup> Das Leitungsorgan muss so zusammengesetzt sein, dass es seinen Aufgaben nachkommen kann.
 
-so stellen sie diese der Aufsichtsbehörde zu.
+<sup>2</sup> Die Mitglieder des Leitungsorgans müssen über die für die Leitung der ihnen unterstellten Bereiche erforderlichen Kenntnisse verfügen.
 
-4. Kapitel: Unternehmensführung und Revision
-1. Abschnitt: Risikomanagement und internes Kontrollsystem
-Art. 36
-
-Zusammensetzung des Verwaltungsorgans
-
-1 Das Verwaltungsorgan muss so zusammengesetzt sein, dass es die Beaufsichtigung
-
-und Oberleitung des Versicherers einwandfrei wahrnehmen kann. Im Verwaltungsorgan muss insbesondere ausreichendes Versicherungswissen vorhanden sein.
-2 Jedes Mitglied des Verwaltungsorgans muss über das notwendige Fachwissen für
-
-die Erfüllung seiner Aufgabe verfügen.
-Art. 37
-
-Zusammensetzung des Leitungsorgans
-
-1 Das Leitungsorgan muss so zusammengesetzt sein, dass es seinen Aufgaben nach-
-
-kommen kann.
-2 Die Mitglieder des Leitungsorgans müssen über die für die Leitung der ihnen
-
-unterstellten Bereiche erforderlichen Kenntnisse verfügen.
-Art. 38
-
-Offenlegung der Interessenbindungen
+###### Art. 38 Offenlegung der Interessenbindungen
 
 Wer eine Funktion im Verwaltungs- oder im Leitungsorgan antritt, muss die Aufsichtsbehörde schriftlich unterrichten über:
-a.
 
-Tätigkeiten in Führungs- und Aufsichtsgremien sowie Beiräten und ähnlichen Gremien von schweizerischen oder ausländischen Gesellschaften,
-Anstalten oder Stiftungen des privaten oder des öffentlichen Rechts;
+- a. Tätigkeiten in Führungs- und Aufsichtsgremien sowie Beiräten und ähnlichen Gremien von schweizerischen oder ausländischen Gesellschaften, Anstalten oder Stiftungen des privaten oder des öffentlichen Rechts;
+- b. Tätigkeiten für die öffentliche Hand;
+- c. dauernde Leitungs- oder Beratungstätigkeiten für schweizerische oder ausländische Interessengruppen.
 
-b.
-
-Tätigkeiten für die öffentliche Hand;
-
-c.
-
-dauernde Leitungs- oder Beratungstätigkeiten für schweizerische oder ausländische Interessengruppen.
-
-Art. 39
-
-Vermeidung von Interessenkonflikten
+###### Art. 39 Vermeidung von Interessenkonflikten
 
 Der Versicherer erlässt interne Richtlinien zur Vermeidung von Interessenkonflikten. Er stellt der Aufsichtsbehörde ein Exemplar dieser Richtlinien zu.
-12
 
-Krankenversicherungsaufsichtsverordnung
+###### Art. 40 Ziel und Inhalt des Risikomanagements und des internen Kontrollsystems
 
-Art. 40
+<sup>1</sup>
 
-832.121
+Der Versicherer stellt durch ein seinen Geschäftsverhältnissen angemessenes Risikomanagement und durch interne Kontrollmechanismen sicher, dass frühzeitig:
 
-Ziel und Inhalt des Risikomanagements und des internen
-Kontrollsystems
+- a. Risikopotenziale erkannt und beurteilt werden; und
+- b. Massnahmen zur Verhinderung oder Absicherung erheblicher Risiken und Risikokumulationen eingeleitet werden.
 
-1 Der Versicherer stellt durch ein seinen Geschäftsverhältnissen angemessenes
-Risikomanagement und durch interne Kontrollmechanismen sicher, dass frühzeitig:
+<sup>2</sup>
 
-a.
+Das Risikomanagement umfasst insbesondere:
 
-Risikopotenziale erkannt und beurteilt werden; und
+- a. die Festlegung und die regelmässige Überprüfung der Strategien und Massnahmen hinsichtlich aller eingegangenen Risiken durch die Organe des Versicherers;
+- b. eine Absicherungspolitik, die den Auswirkungen der Strategie des Versicherers Rechnung trägt und angemessene Reserven beinhaltet;
+- c. geeignete Verfahren, die sicherstellen, dass die Überwachung aller Risiken in die Organisation des Versicherers integriert ist;
+- d. die Identifikation, die Überwachung, die Quantifizierung und die Steuerung aller wesentlichen Risiken;
+- e. eine Analyse der Auswirkungen verschiedener relevanter Risikoszenarien und die Ausarbeitung von entsprechenden Notfallkonzepten;
+- f. ein internes Berichtssystem zur Ermittlung, Beurteilung und Kontrolle der Risiken und Risikokonzentrationen sowie der damit verbundenen Geschäftsprozesse.
 
-b.
+<sup>3</sup> Die internen Kontrollmechanismen umfassen Funktionen und Prozesse, die in ihrer Gesamtheit geeignet sind sicherzustellen, dass die Rechtsvorschriften und die internen Vorschriften eingehalten werden.
 
-Massnahmen zur Verhinderung oder Absicherung erheblicher Risiken und
-Risikokumulationen eingeleitet werden.
+<sup>4</sup> Das Risikomanagement und die internen Kontrollmechanismen sind nach Massgabe der Grösse, der Geschäfts- und Organisationskomplexität und der Risiken des Versicherers auszustatten.
 
-2 Das Risikomanagement umfasst insbesondere:
+###### Art. 41 Dokumentation des Risikomanagements und des internen Kontrollsystems
 
-a.
+<sup>1</sup> Der Versicherer hält sein Risikomanagement und sein internes Kontrollsystem in einer Dokumentation fest. Er aktualisiert diese regelmässig.
 
-die Festlegung und die regelmässige Überprüfung der Strategien und Massnahmen hinsichtlich aller eingegangenen Risiken durch die Organe des Versicherers;
+<sup>2</sup>
 
-b.
+Die Dokumentation umfasst insbesondere die folgenden Punkte:
 
-eine Absicherungspolitik, die den Auswirkungen der Strategie des Versicherers Rechnung trägt und angemessene Reserven beinhaltet;
+- a. Beschreibung der Organisation des Risikomanagements und des internen Kontrollsystems auf der Ebene des ganzen Versicherers und der diesbezüglichen Kompetenzen und Verantwortlichkeiten;
+- b. Anforderungen an das Risikomanagement und das interne Kontrollsystem;
+- c. Risikopolitik einschliesslich Risikotoleranz;
+- d. Verfahren zur Identifikation der wesentlichen Risiken und Darstellung der Methoden, Instrumente und Prozesse zu deren Messung, Überwachung und Steuerung;
+- e. Darstellung des internen Kontrollsystems sowie der geltenden Limiten-Systeme für Risikoexpositionen;
+- f. interne Richtlinien zum Risikomanagement, zum internen Kontrollsystem und zu den damit verbundenen Prozessen.
 
-c.
+###### Art. 42 Interne Revisionsstelle
 
-geeignete Verfahren, die sicherstellen, dass die Überwachung aller Risiken
-in die Organisation des Versicherers integriert ist;
+<sup>1</sup> Die interne Revisionsstelle ist direkt dem Verwaltungsorgan unterstellt. Das Verwaltungsorgan bezeichnet den Leiter oder die Leiterin der internen Revisionsstelle. Die interne Revisionsstelle unterliegt keinen Weisungen des Leitungsorgans. Innerhalb des Unternehmens hat sie freien Zugang zu den Informationen und Dokumenten, die sie zur Erfüllung ihrer Aufgabe benötigt.
 
-d.
+<sup>2</sup> Absatz 1 gilt sinngemäss für die Einheit, an die die Aufgaben der internen Revisionsstelle übertragen sind. Die interne Revision darf nicht an die externe Revisionsstelle des Versicherers übertragen werden.
 
-die Identifikation, die Überwachung, die Quantifizierung und die Steuerung
-aller wesentlichen Risiken;
+## 2. Abschnitt: Risikomanagement für das Vermögen
 
-e.
+###### Art. 43 Anlagegrundsätze
 
-eine Analyse der Auswirkungen verschiedener relevanter Risikoszenarien
-und die Ausarbeitung von entsprechenden Notfallkonzepten;
+<sup>1</sup> Der Versicherer muss sein Vermögen sorgfältig anlegen, verwalten und überwachen.
 
-f.
+<sup>2</sup> Als Vermögen gelten alle Werte, ausgenommen die Werte des Versicherungsgeschäfts nach dem VVG[^10].
 
-ein internes Berichtssystem zur Ermittlung, Beurteilung und Kontrolle der
-Risiken und Risikokonzentrationen sowie der damit verbundenen Geschäftsprozesse.
+<sup>3</sup> Der Versicherer achtet auf die Sicherheit und die Nachhaltigkeit der Anlagen, gewährleistet die erforderliche Liquidität und verteilt das Risiko bezüglich Anlagekategorien, Regionen, Wirtschaftszweigen und Schuldnerinnen angemessen.
 
-3 Die internen Kontrollmechanismen umfassen Funktionen und Prozesse, die in ihrer
+<sup>4</sup> Er definiert eine auf seine Risikofähigkeit zugeschnittene Anlagestrategie, überprüft diese periodisch und passt sie bei Bedarf an.
 
-Gesamtheit geeignet sind sicherzustellen, dass die Rechtsvorschriften und die internen Vorschriften eingehalten werden.
-4 Das Risikomanagement und die internen Kontrollmechanismen sind nach Mass-
+<sup>5</sup> Er strebt einen dem Geld-, Kapital- und Immobilienmarkt angemessenen Ertrag an.
 
-gabe der Grösse, der Geschäfts- und Organisationskomplexität und der Risiken des
-Versicherers auszustatten.
-Art. 41
+<sup>6</sup> Er verfügt über das seiner Anlagestrategie entsprechende Fachwissen und wendet die erforderlichen Abläufe an, um die Risiken seiner Anlagen jederzeit einschätzen zu können.
 
-Dokumentation des Risikomanagements und des internen
-Kontrollsystems
+<sup>7</sup> Er stellt sicher, dass die Anlagen einfach zu bewerten sind und dass die Schuldnerbonität gut und überprüfbar ist.
 
-1 Der Versicherer hält sein Risikomanagement und sein internes Kontrollsystem in
+###### Art. 44 Anforderungen an die Vermögensverwaltung
 
-einer Dokumentation fest. Er aktualisiert diese regelmässig.
-2 Die Dokumentation umfasst insbesondere die folgenden Punkte:
+<sup>1</sup> Der Versicherer darf nur Personen und Einrichtungen mit der Anlage und der Verwaltung seines Vermögens betrauen, die dazu befähigt und so organisiert sind, dass sie für die Einhaltung der Vorschriften des KVAG und dieser Verordnung Gewähr bieten.
 
-a.
+<sup>2</sup> Er stellt sicher, dass sein Vermögen durch unterschiedliche Personen verwaltet und überwacht wird.
 
-Beschreibung der Organisation des Risikomanagements und des internen
-Kontrollsystems auf der Ebene des ganzen Versicherers und der diesbezüglichen Kompetenzen und Verantwortlichkeiten;
+<sup>3</sup> Er regelt einen allfälligen Auftrag an Dritte, Vermögen anzulegen oder zu verwalten, in einem schriftlichen Vertrag.
 
-b.
+<sup>4</sup> Er verwahrt das Vermögen in der Schweiz.
 
-Anforderungen an das Risikomanagement und das interne Kontrollsystem;
+###### Art. 45 Anlagereglement
 
-c.
+<sup>1</sup> Der Versicherer erlässt ein Anlagereglement.
 
-Risikopolitik einschliesslich Risikotoleranz;
+<sup>2</sup>
 
-13
+Das Anlagereglement:
 
-832.121
+- a. legt die Strategie, die Ziele und Grundsätze, die Organisation und die Prozesse der Vermögensverwaltung fest;
+- b. regelt die Überwachung der Vermögensverwaltung;
+- c. enthält Vorschriften, mit denen Interessenkonflikte vermieden werden können, namentlich über die Zulässigkeit der Weitergabe von Bankkommissionen und die Zulässigkeit von Eigengeschäften;
+- d. regelt die Pflichten zur Offenlegung der Interessenbindungen der mit der Anlage des Vermögens betrauten Personen;
+- e. legt eine minimale Schuldnerbonität fest.
 
-Kranken- und Unfallversicherung
+<sup>3</sup> Das Anlagereglement und dessen Änderungen sind der Aufsichtsbehörde zur Kenntnis zu bringen.
 
-d.
+###### Art. 46 Gewichtung des Anlagerisikos
 
-Verfahren zur Identifikation der wesentlichen Risiken und Darstellung der
-Methoden, Instrumente und Prozesse zu deren Messung, Überwachung und
-Steuerung;
+<sup>1</sup>
 
-e.
+Folgende Anlagen gelten nicht als riskant:
 
-Darstellung des internen Kontrollsystems sowie der geltenden LimitenSysteme für Risikoexpositionen;
+- a. Anlagen nach Artikel 19;
+- b. Anlagen in Institutionen, die der Durchführung der sozialen Krankenversicherung dienen.
 
-f.
+<sup>2</sup> Die übrigen Anlagen und die Vergabe von Hypothekarkrediten gelten als riskant.
 
-interne Richtlinien zum Risikomanagement, zum internen Kontrollsystem
-und zu den damit verbundenen Prozessen.
+<sup>3</sup> Anlagen nach Absatz 1 Buchstabe b, die mehr als zwei Prozent des Vermögens ausmachen, gelten als riskant und sind der Aufsichtsbehörde mitzuteilen. Das EDI kann festlegen, welche Anlagen als Anlagen im Sinne von Absatz 1 Buchstabe b gelten.
 
-Art. 42
+###### Art. 47 Risikomanagement bei derivativen Finanzinstrumenten
 
-Interne Revisionsstelle
+<sup>1</sup> Der Versicherer beachtet beim Einsatz von derivativen Finanzinstrumenten nach Artikel 19 Absatz 1 Buchstabe f deren Handelbarkeit und die Bonität der Gegenpartei.
 
-1 Die interne Revisionsstelle ist direkt dem Verwaltungsorgan unterstellt. Das Ver-
+<sup>2</sup> Er stellt der Aufsichtsbehörde jährlich einen Bericht über die Geschäfte mit derivativen Finanzinstrumenten zu.
 
-waltungsorgan bezeichnet den Leiter oder die Leiterin der internen Revisionsstelle.
-Die interne Revisionsstelle unterliegt keinen Weisungen des Leitungsorgans. Innerhalb des Unternehmens hat sie freien Zugang zu den Informationen und Dokumenten, die sie zur Erfüllung ihrer Aufgabe benötigt.
-2 Absatz 1 gilt sinngemäss für die Einheit, an die die Aufgaben der internen Revisi-
+###### Art. 48 Ausschluss der Effektenleihe und des Pensionsgeschäfts
 
-onsstelle übertragen sind. Die interne Revision darf nicht an die externe Revisionsstelle des Versicherers übertragen werden.
+<sup>1</sup> Die Effektenleihe und das Pensionsgeschäft sind unzulässig.
 
-2. Abschnitt: Risikomanagement für das Vermögen
-Art. 43
+<sup>2</sup> Zulässig ist die Effektenleihe innerhalb einer kollektiven Kapitalanlage nach Artikel 19 Absatz 1 Buchstabe e, wenn deren Anspruch auf Rückforderung der entliehenen Vermögenswerte effektiv sichergestellt ist.
 
-Anlagegrundsätze
+<sup>3</sup> Das EDI kann nähere Vorschriften erlassen.
 
-1 Der Versicherer muss sein Vermögen sorgfältig anlegen, verwalten und überwa-
+## 3. Abschnitt: Rechnungslegung und externe Revision
 
-chen.
-2 Als Vermögen gelten alle Werte, ausgenommen die Werte des Versicherungsge-
+###### Art. 49 Grundsätze
 
-schäfts nach dem VVG9.
-3 Der Versicherer achtet auf die Sicherheit und die Nachhaltigkeit der Anlagen,
+<sup>1</sup> Der Versicherer führt für die soziale Krankenversicherung eine gesonderte Rechnung.
 
-gewährleistet die erforderliche Liquidität und verteilt das Risiko bezüglich Anlagekategorien, Regionen, Wirtschaftszweigen und Schuldnerinnen angemessen.
-4 Er definiert eine auf seine Risikofähigkeit zugeschnittene Anlagestrategie, über-
+<sup>2</sup> Das Bundesamt für Gesundheit (BAG) kann Anforderungen an die Rechnungslegung festlegen.
 
-prüft diese periodisch und passt sie bei Bedarf an.
-5 Er strebt einen dem Geld-, Kapital- und Immobilienmarkt angemessenen Ertrag an.
-6 Er verfügt über das seiner Anlagestrategie entsprechende Fachwissen und wendet
+###### Art. 50 Geschäftsbericht
 
-die erforderlichen Abläufe an, um die Risiken seiner Anlagen jederzeit einschätzen
-zu können.
-7 Er stellt sicher, dass die Anlagen einfach zu bewerten sind und dass die Schuldner-
+<sup>1</sup> Der Geschäftsbericht richtet sich nach den Bestimmungen der Stiftung für Fachempfehlungen zur Rechnungslegung «Swiss GAAP FER», in der Fassung vom 10. Dezember 2014[^11] (Swiss GAAP FER). Er setzt sich aus dem Jahresbericht und der Jahresrechnung (Bilanz, Erfolgsrechnung, Geldflussrechnung, Eigenkapitalnachweis und Anhang) zusammen.
 
-bonität gut und überprüfbar ist.
+<sup>2</sup> Das BAG kann zusätzliche besondere Anforderungen festlegen. Wenn es dies tut, kann der Versicherer entscheiden, ob er die Swiss GAAP FER oder die durch die besonderen Anforderungen ergänzten Swiss GAAP FER anwendet.
 
-9
+<sup>3</sup> Im Geschäftsbericht werden die Eckdaten nach Versicherungsart im Sinne von Artikel 1*a* Absatz 1 KVG[^12] und die Kennzahlen nach Artikel 28*b* KVV[^13] aufgeführt.
 
-14
+<sup>4</sup> Der Versicherer veröffentlicht den Geschäftsbericht spätestens am 30. Juni des auf das Geschäftsjahr folgenden Jahres.
 
-SR 221.229.1
+###### Art. 51 Aufsichtsrechtlicher Jahresabschluss
 
-Krankenversicherungsaufsichtsverordnung
+<sup>1</sup> Das BAG legt besondere Anforderungen an den aufsichtsrechtlichen Jahresabschluss fest.
 
-Art. 44
+<sup>2</sup> Der aufsichtsrechtliche Jahresabschluss richtet sich nach den nach Absatz 1 durch besondere Anforderungen ergänzten Swiss GAAP FER[^14].
 
-832.121
+<sup>3</sup> Der Versicherer stellt den aufsichtsrechtlichen Jahresabschluss der Aufsichtsbehörde bis zum 31. März des auf das Geschäftsjahr folgenden Jahres zu.
 
-Anforderungen an die Vermögensverwaltung
+###### Art. 52 Externe Revisionsstelle
 
-1 Der Versicherer darf nur Personen und Einrichtungen mit der Anlage und der
+<sup>1</sup> Soweit das KVAG, diese Verordnung oder die Weisungen der Aufsichtsbehörde keine besonderen Vorschriften für die Versicherer enthalten, sind die Bestimmungen des Obligationenrechts[^15] (OR) über die Revisionsstelle bei Aktiengesellschaften anwendbar.
 
-Verwaltung seines Vermögens betrauen, die dazu befähigt und so organisiert sind,
-dass sie für die Einhaltung der Vorschriften des KVAG und dieser Verordnung
-Gewähr bieten.
-2 Er stellt sicher, dass sein Vermögen durch unterschiedliche Personen verwaltet und
+<sup>2</sup> Die Verantwortlichkeit der externen Revisionsstelle richtet sich nach den Vorschriften des Aktienrechts.
 
-überwacht wird.
-3 Er regelt einen allfälligen Auftrag an Dritte, Vermögen anzulegen oder zu verwal-
+<sup>3</sup> Hat ein Versicherer trotz Mahnung keine externe Revisionsstelle bezeichnet, so weist ihm die Aufsichtsbehörde eine solche zu.
 
-ten, in einem schriftlichen Vertrag.
-4 Er verwahrt das Vermögen in der Schweiz.
+<sup>4</sup> Bezeichnet der Versicherer eine neue externe Revisionsstelle, so muss er die Aufsichtsbehörde darüber informieren.
 
-Art. 45
+###### Art. 53 Aufgaben und Kompetenzen der externen Revisionsstelle
 
-Anlagereglement
+<sup>1</sup> Die externe Revisionsstelle prüft den aufsichtsrechtlichen und den statutarischen Jahresabschluss sowie das gebundene Vermögen nach den Grundsätzen der ordentlichen Revision.
 
-1 Der Versicherer erlässt ein Anlagereglement.
-2 Das Anlagereglement:
+<sup>2</sup> Die Aufsichtsbehörde beauftragt die externe Revisionsstelle, jährlich zu kontrollieren, ob das interne Kontrollsystem wirksam und der Grösse und der Komplexität des Unternehmens angepasst ist.
 
-a.
+<sup>3</sup> Die externe Revisionsstelle kann vor Ort Zwischenrevisionen durchführen, namentlich wenn Zweifel an der ordnungsgemässen Rechnungsführung und Verwaltung bestehen.
 
-legt die Strategie, die Ziele und Grundsätze, die Organisation und die Prozesse der Vermögensverwaltung fest;
+###### Art. 54 Berichte der externen Revisionsstelle
 
-b.
+<sup>1</sup>
 
-regelt die Überwachung der Vermögensverwaltung;
+Die externe Revisionsstelle erstellt jährlich:
 
-c.
+- a. einen Bericht über den Jahresabschluss nach den Bestimmungen von Swiss GAAP FER[^16];
+- b. einen umfassenden Bericht zuhanden des Verwaltungsorgans nach den Bestimmungen des OR[^17] und den Weisungen der Aufsichtsbehörde;
+- c. einen Bericht über den aufsichtsrechtlichen Jahresabschluss nach den Weisungen der Aufsichtsbehörde.
 
-enthält Vorschriften, mit denen Interessenkonflikte vermieden werden können, namentlich über die Zulässigkeit der Weitergabe von Bankkommissionen und die Zulässigkeit von Eigengeschäften;
+<sup>2</sup> Sie stellt ihre Berichte der Aufsichtsbehörde und der internen Revisionsstelle zu.
 
-d.
+# 5. Kapitel: Rückversicherung
 
-regelt die Pflichten zur Offenlegung der Interessenbindungen der mit der
-Anlage des Vermögens betrauten Personen;
+###### Art. 55 Mindestbestand an Versicherten
 
-e.
+Nur Krankenkassen, bei denen mindestens 300 000 Personen versichert sind, können eine Bewilligung zur Durchführung der Rückversicherung nach Artikel 28 KVAG erhalten.
 
-legt eine minimale Schuldnerbonität fest.
+###### Art. 56 Bewilligungsgesuch
 
-3 Das
+Das Gesuch um Bewilligung zur Durchführung der Rückversicherung muss bis zum 30. Juni des Vorjahres des Jahres, in dem der Versicherer zum ersten Mal die Rückversicherung durchführen möchte, bei der Aufsichtsbehörde eingereicht werden.
 
-Anlagereglement und dessen Änderungen sind der Aufsichtsbehörde zur
-Kenntnis zu bringen.
-Art. 46
+###### Art. 57 Beginn der Wirksamkeit der Bewilligung
 
-Gewichtung des Anlagerisikos
+Die Bewilligung zur Durchführung der Rückversicherung wird auf den Beginn eines Kalenderjahres wirksam.
 
-1 Folgende Anlagen gelten nicht als riskant:
+###### Art. 58 Entzug der Bewilligung
 
-a.
+<sup>1</sup> Die Aufsichtsbehörde kann einer Krankenkasse die Bewilligung zur Durchführung der Rückversicherung entziehen, wenn sie während mehr als eines Jahres weniger als 300 000 Personen versichert.
 
-Anlagen nach Artikel 19;
+<sup>2</sup> Kann der Rückversicherer nicht nachweisen, dass er während der vergangenen zwei Jahre Versicherer nach dem KVAG rückversichert hat, so gilt die Rückversicherungstätigkeit als beendet. Die Aufsichtsbehörde entzieht die Bewilligung zur Rückversicherung.
 
-b.
+###### Art. 59 Rückversicherungsverträge
 
-Anlagen in Institutionen, die der Durchführung der sozialen Krankenversicherung dienen.
+<sup>1</sup> Der Versicherer darf Rückversicherungsverträge nur unter Bedingungen abschliessen, wie er sie auch mit unabhängigen Dritten vereinbaren würde.
 
-2 Die übrigen Anlagen und die Vergabe von Hypothekarkrediten gelten als riskant.
-3 Anlagen nach Absatz 1 Buchstabe b, die mehr als zwei Prozent des Vermögens
+<sup>2</sup> Er darf sich zur Bezahlung von Rückversicherungsprämien in der Höhe von höchstens 50 Prozent der gesamten von seinen Versicherten geschuldeten Prämien verpflichten.
 
-ausmachen, gelten als riskant und sind der Aufsichtsbehörde mitzuteilen. Das EDI
-kann festlegen, welche Anlagen als Anlagen im Sinne von Absatz 1 Buchstabe b
-gelten.
+<sup>3</sup> Er hat den Rückversicherungsvertrag und dessen Änderungen spätestens einen Monat vor ihrer Gültigkeit der Aufsichtsbehörde zur Genehmigung vorzulegen. Er hat Planerfolgsrechnungen für die gesamte Vertragsdauer beizulegen.
 
-15
+<sup>4</sup> Er hat in den Rückversicherungsverträgen die Kündigung zu regeln. Die Rückversicherungsverträge müssen auf das Ende jedes Kalenderjahres kündbar sein. Die Kündigungsfrist muss mindestens sechs Monate betragen.
 
-832.121
-Art. 47
+<sup>5</sup> Die Aufsichtsbehörde darf vom Versicherer und vom Rückversicherer Daten verlangen, um zu beurteilen, ob die Anforderungen nach Absatz 1 eingehalten werden.
 
-Kranken- und Unfallversicherung
+###### Art. 60 Pflichten des Rückversicherers
 
-Risikomanagement bei derivativen Finanzinstrumenten
+<sup>1</sup> Der Rückversicherer bildet versicherungstechnische Rückstellungen nach anerkannten versicherungsmathematischen Methoden.
 
-1 Der Versicherer beachtet beim Einsatz von derivativen Finanzinstrumenten nach
+<sup>2</sup> Er übermittelt der Aufsichtsbehörde auf deren Verlangen die wesentlichen versicherungstechnischen Informationen zu bestehenden und abgelaufenen Rückversicherungsverträgen.
 
-Artikel 19 Absatz 1 Buchstabe f deren Handelbarkeit und die Bonität der Gegenpartei.
-2 Er stellt der Aufsichtsbehörde jährlich einen Bericht über die Geschäfte mit deri-
+# 6. Kapitel: Aufsicht
 
-vativen Finanzinstrumenten zu.
-Art. 48
+###### Art. 61 Gleichbehandlung der Versicherten und Schutz vorMissbrauch
 
-Ausschluss der Effektenleihe und des Pensionsgeschäfts
+<sup>1</sup> Der Versicherer hat alle Versicherten gleich zu behandeln, ohne Unterscheidung des Gesundheitszustandes oder eines Indikators dafür, insbesondere in Bezug auf die Aufnahme in die Versicherung, die Wahl der Versicherungsform, die Mitteilungen an die Versicherten sowie die Frist, innerhalb deren die Leistungen vergütet werden.
 
-1 Die Effektenleihe und das Pensionsgeschäft sind unzulässig.
-2 Zulässig
+<sup>2</sup>
 
-ist die Effektenleihe innerhalb einer kollektiven Kapitalanlage nach
-Artikel 19 Absatz 1 Buchstabe e, wenn deren Anspruch auf Rückforderung der
-entliehenen Vermögenswerte effektiv sichergestellt ist.
+Als Missbrauch im Sinne von Artikel 34 Absatz 1 Buchstabe e KVAG gelten:
 
-3 Das EDI kann nähere Vorschriften erlassen.
+- a. die wiederholte Benachteiligung einer versicherten Person;
+- b. die Benachteiligung einer versicherten Person durch eine juristisch oder versicherungstechnisch nicht begründbare, erhebliche Ungleichbehandlung;
+- c. die systematische Benachteiligung einer Gruppe von Versicherten.
 
-3. Abschnitt: Rechnungslegung und externe Revision
-Art. 49
+###### Art. 62 Koordination zwischen den Aufsichtsbehörden
 
-Grundsätze
+<sup>1</sup>
 
-1 Der Versicherer führt für die soziale Krankenversicherung eine gesonderte Rech-
+Die Aufsichtsbehörde und die FINMA koordinieren ihre Aufsichtstätigkeiten, wenn die Durchführung der sozialen Krankenversicherung einen Einfluss auf eine Versicherung nach Artikel 2 Absatz 2 KVAG hat oder haben kann. Einen solchen Einfluss haben namentlich:
 
-nung.
-2 Das Bundesamt für Gesundheit (BAG) kann Anforderungen an die Rechnungs-
+- a. Reserven, die unter der Mindesthöhe nach Artikel 11 liegen;
+- b. Rückstellungen, die unter dem Bedarf nach Artikel 14 liegen;
+- c. eine Verletzung der Bestimmungen zum gebundenen Vermögen;
+- d. die Übertragung eines Versichertenbestandes nach den Artikeln 9 Absatz 3 und 40 KVAG;
+- e. eine Änderung der rechtlichen Struktur, eine Vermögensübertragung oder eine Beteiligung nach den Artikeln 9 und 10 KVAG;
+- f. jede strafbare Handlung, die einen Einfluss auf die Durchführung einer Versicherung nach Artikel 2 Absatz 2 KVAG haben kann;
+- g. eine Verletzung der Bestimmungen über die Gewähr für eine einwandfreie Geschäftstätigkeit, über das Risikomanagement und über die Revision;
+- h. eine gefährdete finanzielle Situation;
+- i. sichernde Massnahmen nach Artikel 38 KVAG;
+- j. eine Verletzung von aufsichtsrechtlichen Bestimmungen.
 
-legung festlegen.
-Art. 50
+<sup>2</sup> Die Aufsichtsbehörde und die FINMA können ihre Aufsichtstätigkeiten auch im Rahmen eines regelmässigen Informationsaustauschs über die ihrer Aufsicht unterstellten Rechtsträger koordinieren.
 
-Geschäftsbericht
-
-1 Der Geschäftsbericht richtet sich nach den Bestimmungen der Stiftung für Fach-
-
-empfehlungen zur Rechnungslegung «Swiss GAAP FER», in der Fassung vom
-10. Dezember 201410 (Swiss GAAP FER). Er setzt sich aus dem Jahresbericht und
-der Jahresrechnung (Bilanz, Erfolgsrechnung, Geldflussrechnung, Eigenkapitalnachweis und Anhang) zusammen.
-2 Das BAG kann zusätzliche besondere Anforderungen festlegen. Wenn es dies tut,
-
-kann der Versicherer entscheiden, ob er die Swiss GAAP FER oder die durch die
-besonderen Anforderungen ergänzten Swiss GAAP FER anwendet.
-3 Im Geschäftsbericht werden die Eckdaten nach Versicherungsart im Sinne von
-
-Artikel 1a Absatz 1 KVG11 und die Kennzahlen nach Artikel 28b KVV12 aufgeführt.
-4 Der Versicherer veröffentlicht den Geschäftsbericht spätestens am 30. Juni des auf
-
-das Geschäftsjahr folgenden Jahres.
-
-10
-11
-12
-
-16
-
-Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV,
-Hans-Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
-SR 832.10
-SR 832.102
-
-Krankenversicherungsaufsichtsverordnung
-
-Art. 51
-
-832.121
-
-Aufsichtsrechtlicher Jahresabschluss
-
-1 Das BAG legt besondere Anforderungen an den aufsichtsrechtlichen Jahresab-
-
-schluss fest.
-2 Der aufsichtsrechtliche Jahresabschluss richtet sich nach den nach Absatz 1 durch
-
-besondere Anforderungen ergänzten Swiss GAAP FER13.
-3 Der Versicherer stellt den aufsichtsrechtlichen Jahresabschluss der Aufsichtsbe-
-
-hörde bis zum 31. März des auf das Geschäftsjahr folgenden Jahres zu.
-Art. 52
-
-Externe Revisionsstelle
-
-1 Soweit das KVAG, diese Verordnung oder die Weisungen der Aufsichtsbehörde
-
-keine besonderen Vorschriften für die Versicherer enthalten, sind die Bestimmungen
-des Obligationenrechts14 (OR) über die Revisionsstelle bei Aktiengesellschaften
-anwendbar.
-2 Die Verantwortlichkeit der externen Revisionsstelle richtet sich nach den Vor-
-
-schriften des Aktienrechts.
-3 Hat ein Versicherer trotz Mahnung keine externe Revisionsstelle bezeichnet, so
-
-weist ihm die Aufsichtsbehörde eine solche zu.
-4 Bezeichnet
-
-der Versicherer eine neue externe Revisionsstelle, so muss er die
-Aufsichtsbehörde darüber informieren.
-Art. 53
-
-Aufgaben und Kompetenzen der externen Revisionsstelle
-
-1 Die externe Revisionsstelle prüft den aufsichtsrechtlichen und den statutarischen
-
-Jahresabschluss sowie das gebundene Vermögen nach den Grundsätzen der ordentlichen Revision.
-2 Die Aufsichtsbehörde beauftragt die externe Revisionsstelle, jährlich zu kontrollie-
-
-ren, ob das interne Kontrollsystem wirksam und der Grösse und der Komplexität des
-Unternehmens angepasst ist.
-3 Die externe Revisionsstelle kann vor Ort Zwischenrevisionen durchführen, na-
-
-mentlich wenn Zweifel an der ordnungsgemässen Rechnungsführung und Verwaltung bestehen.
-Art. 54
-
-Berichte der externen Revisionsstelle
-
-1 Die externe Revisionsstelle erstellt jährlich:
-
-a.
-
-13
-14
-15
-
-einen Bericht über den Jahresabschluss nach den Bestimmungen von Swiss
-GAAP FER15;
-
-Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV,
-Hans-Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
-SR 220
-Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV,
-Hans-Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
-
-17
-
-832.121
-
-Kranken- und Unfallversicherung
-
-b.
-
-einen umfassenden Bericht zuhanden des Verwaltungsorgans nach den Bestimmungen des OR16 und den Weisungen der Aufsichtsbehörde;
-
-c.
-
-einen Bericht über den aufsichtsrechtlichen Jahresabschluss nach den Weisungen der Aufsichtsbehörde.
-
-2 Sie stellt ihre Berichte der Aufsichtsbehörde und der internen Revisionsstelle zu.
-
-5. Kapitel: Rückversicherung
-Art. 55
-
-Mindestbestand an Versicherten
-
-Nur Krankenkassen, bei denen mindestens 300 000 Personen versichert sind, können
-eine Bewilligung zur Durchführung der Rückversicherung nach Artikel 28 KVAG
-erhalten.
-Art. 56
-
-Bewilligungsgesuch
-
-Das Gesuch um Bewilligung zur Durchführung der Rückversicherung muss bis zum
-30. Juni des Vorjahres des Jahres, in dem der Versicherer zum ersten Mal die Rückversicherung durchführen möchte, bei der Aufsichtsbehörde eingereicht werden.
-Art. 57
-
-Beginn der Wirksamkeit der Bewilligung
-
-Die Bewilligung zur Durchführung der Rückversicherung wird auf den Beginn eines
-Kalenderjahres wirksam.
-Art. 58
-
-Entzug der Bewilligung
-
-1 Die Aufsichtsbehörde kann einer Krankenkasse die Bewilligung zur Durchführung
-
-der Rückversicherung entziehen, wenn sie während mehr als eines Jahres weniger
-als 300 000 Personen versichert.
-2 Kann der Rückversicherer nicht nachweisen, dass er während der vergangenen
-
-zwei Jahre Versicherer nach dem KVAG rückversichert hat, so gilt die Rückversicherungstätigkeit als beendet. Die Aufsichtsbehörde entzieht die Bewilligung zur
-Rückversicherung.
-Art. 59
-
-Rückversicherungsverträge
-
-1 Der Versicherer darf Rückversicherungsverträge nur unter Bedingungen abschlies-
-
-sen, wie er sie auch mit unabhängigen Dritten vereinbaren würde.
-2 Er darf sich zur Bezahlung von Rückversicherungsprämien in der Höhe von höchs-
-
-tens 50 Prozent der gesamten von seinen Versicherten geschuldeten Prämien verpflichten.
-
-16
-
-18
-
-SR 220
-
-Krankenversicherungsaufsichtsverordnung
-
-832.121
-
-3 Er hat den Rückversicherungsvertrag und dessen Änderungen spätestens einen
-
-Monat vor ihrer Gültigkeit der Aufsichtsbehörde zur Genehmigung vorzulegen. Er
-hat Planerfolgsrechnungen für die gesamte Vertragsdauer beizulegen.
-4 Er hat in den Rückversicherungsverträgen die Kündigung zu regeln. Die Rückver-
-
-sicherungsverträge müssen auf das Ende jedes Kalenderjahres kündbar sein. Die
-Kündigungsfrist muss mindestens sechs Monate betragen.
-5 Die
-
-Aufsichtsbehörde darf vom Versicherer und vom Rückversicherer Daten
-verlangen, um zu beurteilen, ob die Anforderungen nach Absatz 1 eingehalten
-werden.
-Art. 60
-
-Pflichten des Rückversicherers
-
-1 Der
-
-Rückversicherer bildet versicherungstechnische Rückstellungen nach anerkannten versicherungsmathematischen Methoden.
-
-2 Er übermittelt der Aufsichtsbehörde auf deren Verlangen die wesentlichen versi-
-
-cherungstechnischen Informationen zu bestehenden und abgelaufenen Rückversicherungsverträgen.
-
-6. Kapitel: Aufsicht
-Art. 61
-
-Gleichbehandlung der Versicherten und Schutz vor Missbrauch
-
-1 Der Versicherer hat alle Versicherten gleich zu behandeln, ohne Unterscheidung
-
-des Gesundheitszustandes oder eines Indikators dafür, insbesondere in Bezug auf die
-Aufnahme in die Versicherung, die Wahl der Versicherungsform, die Mitteilungen
-an die Versicherten sowie die Frist, innerhalb deren die Leistungen vergütet werden.
-2 Als Missbrauch im Sinne von Artikel 34 Absatz 1 Buchstabe e KVAG gelten:
-
-a.
-
-die wiederholte Benachteiligung einer versicherten Person;
-
-b.
-
-die Benachteiligung einer versicherten Person durch eine juristisch oder versicherungstechnisch nicht begründbare, erhebliche Ungleichbehandlung;
-
-c.
-
-die systematische Benachteiligung einer Gruppe von Versicherten.
-
-Art. 62
-
-Koordination zwischen den Aufsichtsbehörden
-
-1 Die
-
-Aufsichtsbehörde und die FINMA koordinieren ihre Aufsichtstätigkeiten,
-wenn die Durchführung der sozialen Krankenversicherung einen Einfluss auf eine
-Versicherung nach Artikel 2 Absatz 2 KVAG hat oder haben kann. Einen solchen
-Einfluss haben namentlich:
-a.
-
-Reserven, die unter der Mindesthöhe nach Artikel 11 liegen;
-
-b.
-
-Rückstellungen, die unter dem Bedarf nach Artikel 14 liegen;
-
-c.
-
-eine Verletzung der Bestimmungen zum gebundenen Vermögen;
-
-19
-
-832.121
-
-Kranken- und Unfallversicherung
-
-d.
-
-die Übertragung eines Versichertenbestandes nach den Artikeln 9 Absatz 3
-und 40 KVAG;
-
-e.
-
-eine Änderung der rechtlichen Struktur, eine Vermögensübertragung oder
-eine Beteiligung nach den Artikeln 9 und 10 KVAG;
-
-f.
-
-jede strafbare Handlung, die einen Einfluss auf die Durchführung einer Versicherung nach Artikel 2 Absatz 2 KVAG haben kann;
-
-g.
-
-eine Verletzung der Bestimmungen über die Gewähr für eine einwandfreie
-Geschäftstätigkeit, über das Risikomanagement und über die Revision;
-
-h.
-
-eine gefährdete finanzielle Situation;
-
-i.
-
-sichernde Massnahmen nach Artikel 38 KVAG;
-
-j.
-
-eine Verletzung von aufsichtsrechtlichen Bestimmungen.
-
-2 Die Aufsichtsbehörde und die FINMA können ihre Aufsichtstätigkeiten auch im
-
-Rahmen eines regelmässigen Informationsaustauschs über die ihrer Aufsicht unterstellten Rechtsträger koordinieren.
-Art. 63
-
-Meldung von Vorkommnissen von wesentlicher Bedeutung
+###### Art. 63 Meldung von Vorkommnissen von wesentlicher Bedeutung
 
 Von wesentlicher Bedeutung im Sinne von Artikel 35 Absatz 3 KVAG sind insbesondere folgende Vorkommnisse:
-a.
 
-Die Voraussetzungen nach Artikel 5 KVAG sind nicht mehr erfüllt.
+- a. Die Voraussetzungen nach Artikel 5 KVAG sind nicht mehr erfüllt.
+- b. Die Reserven liegen unter der Mindesthöhe nach Artikel 11 oder die Rückstellungen liegen unter dem Bedarf nach Artikel 14.
+- c. Es liegt eine strafbare Handlung vor, die einen erheblichen Einfluss auf den Versicherer haben kann.
 
-b.
+###### Art. 64 Gefährdete finanzielle Situation
 
-Die Reserven liegen unter der Mindesthöhe nach Artikel 11 oder die Rückstellungen liegen unter dem Bedarf nach Artikel 14.
+<sup>1</sup> Die finanzielle Situation eines Versicherers ist nach Artikel 38 Absatz 3 KVAG gefährdet, wenn davon auszugehen ist, dass der Versicherer ohne Durchführung von Massnahmen nach Artikel 38 Absatz 2 Buchstaben g und h KVAG die gesetzlichen Anforderungen nicht länger als zwei Jahre einhalten kann.
 
-c.
+<sup>2</sup>
 
-Es liegt eine strafbare Handlung vor, die einen erheblichen Einfluss auf den
-Versicherer haben kann.
+Bei der Beurteilung, ob die finanzielle Situation eines Versicherers gefährdet ist, prüft die Aufsichtsbehörde insbesondere, ob Folgendes zutrifft:
 
-Art. 64
+- a. Der Versicherer verzeichnet einen erheblichen finanziellen Verlust.
+- b. Die Fristen zur Verwertung der Anlagen ermöglichen keine ausreichende Zufuhr von flüssigen Mitteln.
+- c. Der Versicherer verzeichnet einen massiven Zuwachs an neuen Versicherten.
+- d. Die Struktur des Versichertenbestandes hat sich verschlechtert.
 
-Gefährdete finanzielle Situation
+###### Art. 65 Übertragung des Versichertenbestandes
 
-1 Die finanzielle Situation eines Versicherers ist nach Artikel 38 Absatz 3 KVAG
+<sup>1</sup> Die Aufsichtsbehörde kann alle notwendigen Massnahmen treffen, um die Übertragung des Versichertenbestandes eines Versicherers auf einen anderen zu gewährleisten.
 
-gefährdet, wenn davon auszugehen ist, dass der Versicherer ohne Durchführung von
-Massnahmen nach Artikel 38 Absatz 2 Buchstaben g und h KVAG die gesetzlichen
-Anforderungen nicht länger als zwei Jahre einhalten kann.
-2 Bei der Beurteilung, ob die finanzielle Situation eines Versicherers gefährdet ist,
+<sup>2</sup> Bei der Auswahl des Versicherers, der den Versichertenbestand eines anderen ganz oder teilweise übernehmen soll, achtet die Aufsichtsbehörde darauf, dass die Übernahme für den neuen Versicherer finanziell und institutionell tragbar ist. Sie ist nicht verpflichtet, der Wettbewerbssituation der Versicherer Rechnung zu tragen.
 
-prüft die Aufsichtsbehörde insbesondere, ob Folgendes zutrifft:
+###### Art. 66 Überprüfung von Transaktionen zwischen dem Versicherer und anderen Unternehmen
 
-20
+Überprüft die Aufsichtsbehörde eine Transaktion im Sinne von Artikel 44 Absatz 1 KVAG, so kontrolliert sie, ob diese unter marktüblichen Bedingungen erfolgt ist. Als marktüblich gelten Bedingungen, wenn Transaktionen mit einem unabhängigen Dritten gleich abgeschlossen würden.
 
-a.
+# 7. Kapitel: Gemeinsame Einrichtung
 
-Der Versicherer verzeichnet einen erheblichen finanziellen Verlust.
+###### Art. 67 Unternehmensführung und externe Revisionsstelle
 
-b.
+Die Artikel 36–39 und 52–54 sind sinngemäss auf die gemeinsame Einrichtung anwendbar.
 
-Die Fristen zur Verwertung der Anlagen ermöglichen keine ausreichende
-Zufuhr von flüssigen Mitteln.
+###### Art. 68 Höhe des Insolvenzfonds
 
-c.
+Der Stiftungsrat der gemeinsamen Einrichtung setzt die Höhe des Insolvenzfonds nach den Risiken, die damit vollständig abgedeckt werden müssen, fest. Vor der Beschlussfassung wird die Aufsichtsbehörde zur Stellungnahme eingeladen.
 
-Der Versicherer verzeichnet einen massiven Zuwachs an neuen Versicherten.
+###### Art. 69 Anlage der Mittel des Insolvenzfonds
 
-d.
+<sup>1</sup> Die Anlage der Mittel richtet sich nach dem vom Stiftungsrat der gemeinsamen Einrichtung erlassenen Anlagereglement.
 
-Die Struktur des Versichertenbestandes hat sich verschlechtert.
+<sup>2</sup> Der Kapitalertrag kommt dem Insolvenzfonds zugute.
 
-Krankenversicherungsaufsichtsverordnung
+<sup>3</sup> Änderungen des Anlagereglements sind der Aufsichtsbehörde vorgängig zu unterbreiten.
 
-Art. 65
+# 8. Kapitel: Aufsichtsbehörde
 
-832.121
+###### Art. 70 Aufsicht über die gemeinsame Einrichtung
 
-Übertragung des Versichertenbestandes
+<sup>1</sup> Die Aufsichtsbehörde prüft die finanzielle Situation der gemeinsamen Einrichtung und wacht darüber, dass diese die ihr übertragenen Aufgaben gesetzeskonform durchführt.
 
-1 Die Aufsichtsbehörde kann alle notwendigen Massnahmen treffen, um die Über-
+<sup>2</sup> Die Artikel 34 und 35 Absatz 3 KVAG gelten sinngemäss für die gemeinsame Einrichtung.
 
-tragung des Versichertenbestandes eines Versicherers auf einen anderen zu gewährleisten.
-2 Bei der Auswahl des Versicherers, der den Versichertenbestand eines anderen ganz
-
-oder teilweise übernehmen soll, achtet die Aufsichtsbehörde darauf, dass die Übernahme für den neuen Versicherer finanziell und institutionell tragbar ist. Sie ist nicht
-verpflichtet, der Wettbewerbssituation der Versicherer Rechnung zu tragen.
-Art. 66
-
-Überprüfung von Transaktionen zwischen dem Versicherer und
-anderen Unternehmen
-
-Überprüft die Aufsichtsbehörde eine Transaktion im Sinne von Artikel 44 Absatz 1
-KVAG, so kontrolliert sie, ob diese unter marktüblichen Bedingungen erfolgt ist.
-Als marktüblich gelten Bedingungen, wenn Transaktionen mit einem unabhängigen
-Dritten gleich abgeschlossen würden.
-
-7. Kapitel: Gemeinsame Einrichtung
-Art. 67
-
-Unternehmensführung und externe Revisionsstelle
-
-Die Artikel 36–39 und 52–54 sind sinngemäss auf die gemeinsame Einrichtung
-anwendbar.
-Art. 68
-
-Höhe des Insolvenzfonds
-
-Der Stiftungsrat der gemeinsamen Einrichtung setzt die Höhe des Insolvenzfonds
-nach den Risiken, die damit vollständig abgedeckt werden müssen, fest. Vor der
-Beschlussfassung wird die Aufsichtsbehörde zur Stellungnahme eingeladen.
-Art. 69
-
-Anlage der Mittel des Insolvenzfonds
-
-1 Die Anlage der Mittel richtet sich nach dem vom Stiftungsrat der gemeinsamen
-
-Einrichtung erlassenen Anlagereglement.
-2 Der Kapitalertrag kommt dem Insolvenzfonds zugute.
-3 Änderungen des Anlagereglements sind der Aufsichtsbehörde vorgängig zu unter-
-
-breiten.
-
-21
-
-832.121
-
-Kranken- und Unfallversicherung
-
-8. Kapitel: Aufsichtsbehörde
-Art. 70
-
-Aufsicht über die gemeinsame Einrichtung
-
-1 Die Aufsichtsbehörde prüft die finanzielle Situation der gemeinsamen Einrichtung
-
-und wacht darüber, dass diese die ihr übertragenen Aufgaben gesetzeskonform
-durchführt.
-2 Die Artikel 34 und 35 Absatz 3 KVAG gelten sinngemäss für die gemeinsame
-
-Einrichtung.
-Art. 71
-
-Information der Öffentlichkeit
+###### Art. 71 Information der Öffentlichkeit
 
 Die Aufsichtsbehörde stellt folgende Informationen für die Öffentlichkeit bereit:
-a.
 
-eine Liste der zur Durchführung der sozialen Krankenversicherung zugelassenen Versicherer, unter Angabe von deren Rechtsform, Sitz, örtlichem
-Tätigkeitsgebiet und Versichertenbestand sowie der Versicherungsgruppe,
-der sie angehören;
+- a. eine Liste der zur Durchführung der sozialen Krankenversicherung zugelassenen Versicherer, unter Angabe von deren Rechtsform, Sitz, örtlichem Tätigkeitsgebiet und Versichertenbestand sowie der Versicherungsgruppe, der sie angehören;
+- b. eine Liste der zur Durchführung der Rückversicherung in der sozialen Krankenversicherung zugelassenen Rückversicherer, unter Angabe von deren Rechtsform und Sitz sowie der Versicherungsgruppe, der sie angehören;
+- c. die Prämientarife, die sie genehmigt hat, und die Dauer, für welche die Prämien genehmigt wurden;
+- d. im Fall zu hoher Prämieneinnahmen den Betrag des genehmigten Ausgleichs nach Artikel 17 KVAG.
 
-b.
+# 9. Kapitel: Schlussbestimmungen
 
-eine Liste der zur Durchführung der Rückversicherung in der sozialen Krankenversicherung zugelassenen Rückversicherer, unter Angabe von deren
-Rechtsform und Sitz sowie der Versicherungsgruppe, der sie angehören;
-
-c.
-
-die Prämientarife, die sie genehmigt hat, und die Dauer, für welche die Prämien genehmigt wurden;
-
-d.
-
-im Fall zu hoher Prämieneinnahmen den Betrag des genehmigten Ausgleichs
-nach Artikel 17 KVAG.
-
-9. Kapitel: Schlussbestimmungen
-Art. 72
-
-Änderung anderer Erlasse
+###### Art. 72 Änderung anderer Erlasse
 
 Die Änderung anderer Erlasse wird im Anhang geregelt.
-Art. 73
 
-Übergangsbestimmungen
+###### Art. 73 Übergangsbestimmungen
 
-1 Versicherern, bei denen während zwei Jahren ab dem Inkrafttreten dieser Verord-
+<sup>1</sup> Versicherern, bei denen während zwei Jahren ab dem Inkrafttreten dieser Verordnung niemand versichert ist, wird die Bewilligung zur Durchführung der sozialen Krankenversicherung entzogen. Die Aufsichtsbehörde verfügt die Entlassung aus der Aufsicht.
 
-nung niemand versichert ist, wird die Bewilligung zur Durchführung der sozialen
-Krankenversicherung entzogen. Die Aufsichtsbehörde verfügt die Entlassung aus
-der Aufsicht.
-2 Die Dokumentation nach Artikel 41 ist der Aufsichtsbehörde zum ersten Mal zwei
+<sup>2</sup> Die Dokumentation nach Artikel 41 ist der Aufsichtsbehörde zum ersten Mal zwei Monate vor der Frist nach Artikel 59 Absatz 1 KVAG einzureichen.
 
-Monate vor der Frist nach Artikel 59 Absatz 1 KVAG einzureichen.
-3 Die Angaben nach Artikel 38 sind der Aufsichtsbehörde zum ersten Mal zwei
+<sup>3</sup> Die Angaben nach Artikel 38 sind der Aufsichtsbehörde zum ersten Mal zwei Monate vor der Frist nach Artikel 59 Absatz 2 KVAG einzureichen.
 
-Monate vor der Frist nach Artikel 59 Absatz 2 KVAG einzureichen.
-4 Der
+<sup>4</sup> Der Versicherer sorgt dafür, dass seine Reserven innerhalb eines Jahres nach Inkrafttreten dieser Verordnung die Mindesthöhe nach Artikel 11 erreichen.
 
-Versicherer sorgt dafür, dass seine Reserven innerhalb eines Jahres nach
-Inkrafttreten dieser Verordnung die Mindesthöhe nach Artikel 11 erreichen.
+<sup>5</sup>
 
-22
+Vor dem Zeitpunkt nach Absatz 4 müssen Versicherer, deren Reserven die Mindesthöhe nicht erreichen:
 
-Krankenversicherungsaufsichtsverordnung
+- a. über Sicherheitsreserven nach Artikel 78 Absatz 4 KVV[^18] in deren Fassung vom 26. April 2006[^19] verfügen; und
+- b. sofern bei ihnen weniger als 50 000 Personen in der obligatorischen Krankenpflegeversicherung versichert sind, über eine Rückversicherung verfügen.
 
-832.121
+<sup>6</sup> Der Versicherer bringt der Aufsichtsbehörde das Anlagereglement innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung zur Kenntnis.
 
-5 Vor dem Zeitpunkt nach Absatz 4 müssen Versicherer, deren Reserven die Min-
+<sup>7</sup> Er legt sein Vermögen bis zum Jahresabschluss des zweiten Jahres nach Inkrafttreten dieser Verordnung nach den Artikeln 43–48 an.
 
-desthöhe nicht erreichen:
-a.
+<sup>8</sup> Er meldet der Aufsichtsbehörde Anlagen nach Artikel 46 Absatz 1 Buchstabe b, die bei Inkrafttreten dieser Verordnung bestehen, innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung.
 
-über Sicherheitsreserven nach Artikel 78 Absatz 4 KVV17 in deren Fassung
-vom 26. April 200618 verfügen; und
-
-b.
-
-sofern bei ihnen weniger als 50 000 Personen in der obligatorischen Krankenpflegeversicherung versichert sind, über eine Rückversicherung verfügen.
-
-6 Der Versicherer bringt der Aufsichtsbehörde das Anlagereglement innerhalb von
-
-zwei Jahren nach Inkrafttreten dieser Verordnung zur Kenntnis.
-7 Er legt sein Vermögen bis zum Jahresabschluss des zweiten Jahres nach Inkraft-
-
-treten dieser Verordnung nach den Artikeln 43–48 an.
-8 Er meldet der Aufsichtsbehörde Anlagen nach Artikel 46 Absatz 1 Buchstabe b,
-
-die bei Inkrafttreten dieser Verordnung bestehen, innerhalb von zwei Jahren nach
-Inkrafttreten dieser Verordnung.
-Art. 74
-
-Inkrafttreten
+###### Art. 74 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-17
-18
-
-SR 832.102
-AS 2006 1717
-
-23
-
-832.121
-
-Kranken- und Unfallversicherung
-
 Anhang
+
 (Art. 72)
 
-Änderung anderer Erlasse
+# Änderung anderer Erlasse
+
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…19
 
-19
+…[^20]
 
-24
-
-Die Änderungen können unter AS 2015 5165 konsultiert werden.
+[^1]: SR 832.12
+[^2]: SR 832.102
+[^3]: SR 961.01
+[^4]: SR 221.229.1
+[^5]: SR 221.229.1
+[^6]: SR 951.31
+[^7]: Fassung gemäss Anhang 1 Ziff. II 8 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^8]: SR 952.0
+[^9]: SR 832.10
+[^10]: SR 221.229.1
+[^11]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
+[^12]: SR 832.10
+[^13]: SR 832.102
+[^14]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
+[^15]: SR 220
+[^16]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
+[^17]: SR 220
+[^18]: SR 832.102
+[^19]: AS 2006 1717
+[^20]: Die Änderungen können unter AS 2015 5165 konsultiert werden.
