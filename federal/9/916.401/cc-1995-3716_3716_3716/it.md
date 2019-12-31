@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716"
 title: "Ordinanza del 27 giugno 1995 sulle epizoozie (OFE)"
 short: "OFE"
 lang: "it"
-version: "2019-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20190212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20190212-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
