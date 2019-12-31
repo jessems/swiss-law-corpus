@@ -3,123 +3,78 @@ jurisdiction: "NE"
 number: "861.103"
 title: "Arrêté sur le standard de sécurité cantonal en matière de défense contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/64616/fr"
+version: "2020-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/861.103.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12413"
-format: "pdf"
+format: "portal-html"
 ---
 
-861.103
-16
-février
-2015
+16 février 2015
 
-Arrêté
-sur le standard de sécurité cantonal en matière de
-défense contre l'incendie et les éléments naturels
+Arrêté sur le standard de sécurité cantonal en matière de défense contre l'incendie et les éléments naturels
 
-Etat au
-er
-1 janvier 2015
+[^1]
+
+Etat au 1<sup>er</sup> janvier 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la prévention et la défense contre les incendies et les éléments
-naturels, ainsi que les secours (LPDIENS), du 27 juin 20121) et son règlement
-d'application (RALPDIENS), du 24 mars 20142);
-sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et de la culture,
+
+vu la loi sur la prévention et la défense contre les incendies et les éléments naturels, ainsi que les secours (LPDIENS), du 27 juin 2012[^2] et son règlement d'application (RALPDIENS), du 24 mars 2014[^3];
+
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la sécurité et de la culture,
+
 arrête:
 
-Unités
-d'intervention
+###### Article premier[^4] Détachements de premiers secours
 
-Article premier Sont soumis au présent arrêté toutes les unités d'intervention
-de sapeurs-pompiers des régions de défense et de secours (ci-après: les
-unités).
+Sont soumis au présent arrêté tous les détachements de premiers secours (ci-après: DPS).
 
-Moyens
-d'intervention
+###### Art. 2[^5] Moyens d'intervention
 
-Art. 2 En cas de sinistre, chaque unité doit pouvoir engager les moyens de
-première intervention suivants:
-a) moyens de sauvetage: échelle ou échelle automobile et/ou moyens
-auxiliaires;
-b) moyens d'extinction: tonnes-pompes, véhicule d'extinction de première
-intervention.
+En cas de sinistre, chaque DPS doit pouvoir engager les moyens de première intervention suivants:
 
-Composition de
-l'effectif
-d'intervention
+- a) moyens de sauvetage: échelle ou échelle automobile et/ou moyens auxiliaires;
+- b) moyens d'extinction: tonnes-pompes, véhicule d'extinction de première intervention.
 
-Art. 3 1Chaque unité doit être à même d'intervenir en tout temps avec un
-effectif d'au minimum 6 sapeurs-pompiers, composé d'un officier ou sousofficier, de 4 sapeurs-pompiers équipés d'appareils de protection respiratoire et
-d'un machiniste ou servant, capables d'engager les moyens décrits ci-dessus.
-2
+###### Art. 3[^6] Composition de l'effectif d'intervention
 
-Compte tenu de leur niveau de formation et des autres missions qui leur sont
-confiées, les sapeurs-pompiers professionnels peuvent déroger aux exigences
-d'effectif sans impact sur le taux de respect fixé à l'article 6 du présent arrêté.
-En cas de feu déclaré et selon l'ampleur du sinistre, ils sont tenus de compléter
-leur effectif disponible par des sapeurs-pompiers volontaires pour atteindre les
-exigences de l'alinéa 1 et répondre aux prescriptions de sécurité.
-Formation des
-intervenants
+<sup>1</sup> Chaque DPS doit être à même d'intervenir en tout temps avec un effectif d'au minimum 6 sapeurs-pompiers, composé d'un officier ou sous-officier, de 4 sapeurs-pompiers équipés d'appareils de protection respiratoire et d'un machiniste ou servant, capables d'engager les moyens décrits ci-dessus.
 
-Art. 4 Les intervenants doivent disposer d'une formation correspondant à leur
-engagement. L'officier doit, de plus, être au bénéfice d'une formation complète
-de chef d'intervention. Ces formations doivent être reconnues par
-l'établissement cantonal d'assurance et de prévention (ECAP).
+<sup>2</sup> Compte tenu de leur niveau de formation et des autres missions qui leur sont confiées, les sapeurs-pompiers professionnels peuvent déroger aux exigences d'effectif sans impact sur le taux de respect fixé à l'article 6 du présent arrêté. En cas de feu déclaré et selon l'ampleur du sinistre, ils sont tenus de compléter leur effectif disponible par des sapeurs-pompiers volontaires pour atteindre les exigences de l'alinéa 1 et répondre aux prescriptions de sécurité.
 
-o
+###### Art. 4 Formation des intervenants
 
-FO 2015 N 7
-1)
-RSN 861.10
-2)
-RSN 861.100
+Les intervenants doivent disposer d'une formation correspondant à leur engagement. L'officier doit, de plus, être au bénéfice d'une formation complète de chef d'intervention. Ces formations doivent être reconnues par l'établissement cantonal d'assurance et de prévention (ECAP).
 
-1
+###### Art. 5[^7] Délais d'intervention
 
-861.103
-Délais
-d'intervention
+Dans leur secteur d’intervention, les intervenants doivent être en mesure d’arriver sur le lieu du sinistre avec les moyens définis ci-dessus dans un délai maximum de:
 
-Art. 5 Dans leur secteur d’intervention, les intervenants doivent être en
-mesure d’arriver sur le lieu du sinistre avec les moyens définis ci-dessus dans
-un délai maximum de:
-a) 10 minutes dans une zone urbanisée à forte densité;
-b) 15 minutes dans une zone urbanisée;
-c) 23 minutes dans une zone de campagne, pour autant qu'un accès
-carrossable existe.
-Ces délais s'entendent dès la réception de l'alarme par les intervenants
-sapeurs-pompiers.
+- a) 18 minutes dans les zones principalement à forte densité de construction;
+- b) 23 minutes dans les zones principalement à faible densité de construction;
+- c) abrogée*.
 
-Taux de respect
+Ces délais s'entendent dès la réception de l'alarme par les intervenants sapeurs-pompiers.
 
-Art. 6 Compte tenu de circonstances exceptionnelles, tels que problèmes de
-circulation sur le trajet menant au lieu de l’intervention, influences
-météorologiques sur l’état des routes ou interventions simultanées, les
-objectifs de protection définis par le standard de sécurité doivent être
-respectés dans 80% des interventions.
+###### Art. 6[^8] Taux de respect
 
-Dispositions
-transitoires
+Compte tenu de circonstances exceptionnelles telles qu’une situation géographique particulière, des problèmes de circulation sur le trajet menant au lieu de l’intervention, des influences météorologiques sur l’état des routes ou des interventions simultanées, les objectifs de protection définis par le standard de sécurité doivent être respectés dans 80% des interventions.
 
-Art. 7 Les régions de défense incendie et secours sont tenues de prendre les
-dispositions nécessaires au respect du présent arrêté d'ici au 31 décembre
-2017.
+###### Art. 7 Dispositions transitoires
 
-Entrée en vigueur
-et publication
+Les régions de défense incendie et secours sont tenues de prendre les dispositions nécessaires au respect du présent arrêté d'ici au 31 décembre 2017.
 
-Art. 8
-2
+###### Art. 8 Entrée en vigueur et publication
 
-1
+<sup>1</sup> Le présent arrêté entre en vigueur avec rétroactif au 1er janvier 2015.
 
-Le présent arrêté entre en vigueur avec rétroactif au 1er janvier 2015.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-2
+[^1]: FO 2015 No 7
+[^2]: RSN 861.10
+[^3]: RSN 861.100
+[^4]: Teneur selon A du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1<sup>er</sup> janvier 2020
+[^5]: Teneur selon A du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1<sup>er</sup> janvier 2020
+[^6]: Teneur selon A du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1<sup>er</sup> janvier 2020
+[^7]: Teneur selon A du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1<sup>er</sup> janvier 2020
+[^8]: Teneur selon A du 2 décembre 2019 (FO 2019 N° 49) avec effet au 1<sup>er</sup> janvier 2020
