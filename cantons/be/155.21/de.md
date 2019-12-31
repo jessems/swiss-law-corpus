@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/124265/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/124269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Verwaltungsrechtspflege (VRPG)
-vom 23.05.1989 (Stand 01.08.2014)
+vom 23.05.1989 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 100 der Kantonsverfassung 1),
@@ -30,7 +30,8 @@ Dieses Gesetz regelt das Verfahren vor den Verwaltungsbehörden und vor
 den Verwaltungsjustizbehörden im Kanton und in den Gemeinden. *
 2
 
-Abweichendes Bundesrecht, insbesondere solches aus dem Gebiete der Sozialversicherung, und staatliche Abkommen bleiben vorbehalten.
+Abweichendes Bundesrecht, insbesondere solches aus dem Gebiete der
+Sozialversicherung, und staatliche Abkommen bleiben vorbehalten.
 
 1.2 Behörden
 1.2.1 Begriff
@@ -38,13 +39,14 @@ Art. 2
 1
 Als Behörden gelten
 a*
-b
+b*
 
 Organe des Kantons, seiner Anstalten und seiner Körperschaften,
 Organe der Gemeinden, ihrer Anstalten und von Körperschaften, soweit
-diese dem Gemeindegesetz unterstellt sind, und
+diese dem Gemeindegesetz unterstellt sind,
 c * Private, soweit sie in Erfüllung ihnen übertragener öffentlich-rechtlicher
-Aufgaben verfügen.
+Aufgaben verfügen,
+d * Organe der Landeskirchen und ihrer regionalen Einheiten.
 2
 Wer verfügt, handelt als Verwaltungsbehörde im Sinne dieses Gesetzes.
 3
@@ -536,10 +538,11 @@ verlangen, wenn diese in der Hauptsache unterliegt.
 2
 
 Ist ein Schaden zu befürchten, so kann die gesuchstellende Partei vor Erlass
-der vorsorglichen Massnahme zu einer angemessenen Sicherheitsleistung angehalten werden; diese darf erst zurückgegeben werden, wenn feststeht, dass
-eine Schadenersatzklage nicht angehoben wird. Die Behörde ist befugt, zur
-Klageanhebung eine Frist anzusetzen; nach deren unbenütztem Ablauf wird
-die Sicherheitsleistung zurückgegeben.
+der vorsorglichen Massnahme zu einer angemessenen Sicherheitsleistung
+angehalten werden; diese darf erst zurückgegeben werden, wenn feststeht,
+dass eine Schadenersatzklage nicht angehoben wird. Die Behörde ist befugt,
+zur Klageanhebung eine Frist anzusetzen; nach deren unbenütztem Ablauf
+wird die Sicherheitsleistung zurückgegeben.
 3
 
 Die Schadenersatzklage wird vom Verwaltungsgericht beurteilt; sie muss innert Jahresfrist seit dem Wegfall der Massnahme eingereicht werden.
@@ -583,8 +586,7 @@ Art. 33
 Rückweisung zur Verbesserung
 1
 Die Behörde weist unklare, unvollständige, Sitte und Anstand verletzende
-oder nicht in einer der beiden Landessprachen bzw. nicht in der richtigen
-Amtssprache verfasste Eingaben zur Verbesserung bzw. Übersetzung zurück.
+oder nicht in einer der beiden Landessprachen bzw. nicht in der richtigen Amtssprache verfasste Eingaben zur Verbesserung bzw. Übersetzung zurück.
 2
 
 Sie setzt dazu eine kurze Nachfrist mit dem Hinweis darauf, dass die Eingabe
@@ -995,7 +997,8 @@ g
 vorsorgliche Massnahmen und Anordnungen betreffend die aufschiebende Wirkung.
 2
 Zwischenverfügungen über die Zuständigkeit sowie über den Ausstand und
-die Ablehnung sind selbstständig anfechtbar. Sie können später nicht mehr angefochten werden.
+die Ablehnung sind selbstständig anfechtbar. Sie können später nicht mehr
+angefochten werden.
 3
 
 Andere Zwischenverfügungen sind selbstständig anfechtbar, wenn
@@ -1297,6 +1300,7 @@ a*
 
 kantonale Wahl- und Abstimmungssachen nach den Vorschriften des
 PRG,
+a1 * Wahl- und Abstimmungssachen der Landeskirchen,
 b
 kommunale Erlasse,
 c
@@ -1331,7 +1335,6 @@ Art. 76 *
 Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen Verfügungen und
 Entscheide
 a
-
 1)
 
 des Grossen Rates und seiner Organe, soweit das Gesetz nichts anderes
@@ -1348,6 +1351,7 @@ des Obergerichts, ausgenommen gegen Verfügungen in Angelegenheiten
 der Justizverwaltung,
 c * der Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen
 und Fahrzeugführern, ausgenommen gegen Verfügungen in Angelegenheiten der Justizverwaltung,
+c1 * der Rekurskommission der evangelisch-reformierten Landeskirche, ausgenommen gegen Verfügungen in Angelegenheiten der Justizverwaltung,
 d* …
 e* …
 2
@@ -1382,7 +1386,6 @@ des Schweizerischen Zivilgesetzbuches (EG ZGB) 2),
 den Vollzug von Strafen und Massnahmen.
 
 Art. 78 *
-
 1)
 2)
 
@@ -1539,11 +1542,13 @@ Verwaltungsgericht
 Das Verwaltungsgericht beurteilt auf Klage hin als einzige Instanz
 a*
 b*
+
 c
 
 …
-Streitigkeiten aus öffentlich-rechtlichen Verträgen, an denen der Kanton
-beteiligt ist, soweit die zuständige Behörde die Streitigkeit nach dem Gesetz nicht durch Verfügung zu regeln hat,
+Streitigkeiten aus öffentlich-rechtlichen Verträgen, an denen der Kanton,
+eine Landeskirche oder eine ihrer regionalen Einheiten beteiligt ist, soweit
+die zuständige Behörde die Streitigkeit nach dem Gesetz nicht durch Verfügung zu regeln hat,
 Ansprüche aus dem Gebiet des Sozialversicherungsrechts, soweit es die
 Gesetzgebung vorsieht,
 
@@ -3064,6 +3069,12 @@ Beschluss
 20.11.2012
 22.11.2012
 20.06.2014
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
 50
 Inkrafttreten
@@ -3096,6 +3107,12 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.08.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. 67a Abs. 2
@@ -3127,6 +3144,12 @@ Art. 113
 Art. 119 Abs. 1
 Titel 8.5
 Art. 15 Abs. 7
+Art. 2 Abs. 1, b
+Art. 2 Abs. 1, c
+Art. 2 Abs. 1, d
+Art. 74 Abs. 2, a1
+Art. 76 Abs. 1, c1
+Art. 87 Abs. 1, b
 
 Änderung
 geändert
@@ -3157,6 +3180,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -3189,6 +3218,12 @@ BAG-Fundstelle
 13-23
 13-23
 14-61
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
 
 51
 
@@ -3200,7 +3235,10 @@ Erlass
 Ingress
 Art. 1 Abs. 1
 Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
 Art. 2 Abs. 1, c
+Art. 2 Abs. 1, c
+Art. 2 Abs. 1, d
 Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 4 Abs. 3
@@ -3235,16 +3273,16 @@ Art. 34 Abs. 2
 Titel 2.8
 Art. 36
 Art. 37
-Art. 37 Abs. 1, c
-Art. 37 Abs. 1, d
-Art. 37a
 
 Beschluss
 23.05.1989
 10.04.2008
 20.11.2012
 28.03.2006
+21.03.2018
 20.11.2012
+21.03.2018
+21.03.2018
 10.04.2008
 10.04.2008
 20.11.2012
@@ -3279,16 +3317,16 @@ Beschluss
 10.04.2008
 10.04.2008
 10.04.2008
-20.11.2012
-20.11.2012
-10.04.2008
 
 Inkrafttreten
 01.01.1990
 01.01.2009
 01.06.2013
 01.01.2007
+01.01.2020
 01.06.2013
+01.01.2020
+01.01.2020
 01.01.2009
 01.01.2009
 01.06.2013
@@ -3323,9 +3361,6 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.06.2013
-01.06.2013
-01.01.2009
 
 Änderung
 Erstfassung
@@ -3338,6 +3373,9 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3367,16 +3405,16 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
 1989 d 277 | f 285
 08-109
 13-23
 06-94
+18-062
 13-23
+18-062
+18-062
 08-109
 08-109
 13-23
@@ -3411,12 +3449,12 @@ BAG-Fundstelle
 08-109
 08-109
 08-109
-13-23
-13-23
-08-109
 
 155.21
 Element
+Art. 37 Abs. 1, c
+Art. 37 Abs. 1, d
+Art. 37a
 Art. 41 Abs. 1
 Art. 41 Abs. 2
 Art. 42 Abs. 4
@@ -3459,12 +3497,12 @@ Art. 70 Abs. 1, b
 Art. 70 Abs. 3
 Art. 72 Abs. 3
 Art. 74 Abs. 2
-Art. 74 Abs. 2, a
-Art. 76
-Art. 76 Abs. 1, c
 
 52
 Beschluss
+20.11.2012
+20.11.2012
+10.04.2008
 10.04.2008
 10.04.2008
 10.04.2008
@@ -3507,11 +3545,11 @@ Beschluss
 10.11.1993
 10.04.2008
 10.04.2008
-05.06.2012
-10.04.2008
-20.11.2012
 
 Inkrafttreten
+01.06.2013
+01.06.2013
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -3554,15 +3592,15 @@ Inkrafttreten
 01.01.1994
 01.01.2009
 01.01.2009
-01.01.2014
-01.01.2009
-01.06.2013
 
 Änderung
 geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -3600,12 +3638,12 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
+13-23
+13-23
+08-109
 08-109
 08-109
 08-109
@@ -3648,12 +3686,14 @@ BAG-Fundstelle
 1993 d 696 | f 714
 08-109
 08-109
-13-68
-08-109
-13-23
 
 53
 Element
+Art. 74 Abs. 2, a
+Art. 74 Abs. 2, a1
+Art. 76
+Art. 76 Abs. 1, c
+Art. 76 Abs. 1, c1
 Art. 76 Abs. 1, d
 Art. 76 Abs. 1, e
 Art. 77
@@ -3668,6 +3708,7 @@ Art. 81 Abs. 2
 Art. 84a
 Art. 86
 Art. 87 Abs. 1, a
+Art. 87 Abs. 1, b
 Art. 87 Abs. 1, b
 Art. 87 Abs. 1, e
 Art. 88
@@ -3693,15 +3734,14 @@ Art. 111 Abs. 3
 Art. 111 Abs. 3
 Art. 111 Abs. 4
 Art. 111 Abs. 4
-Art. 112 Abs. 1
-Art. 112 Abs. 1
-Art. 112 Abs. 1
-Art. 112 Abs. 2
-Art. 112 Abs. 3
-Art. 112 Abs. 4
 
 155.21
 Beschluss
+05.06.2012
+21.03.2018
+10.04.2008
+20.11.2012
+21.03.2018
 01.02.2012
 11.06.2009
 10.04.2008
@@ -3713,6 +3753,11 @@ Beschluss
 10.04.2008
 
 Inkrafttreten
+01.01.2014
+01.01.2020
+01.01.2009
+01.06.2013
+01.01.2020
 01.01.2013
 01.01.2011
 01.01.2009
@@ -3724,6 +3769,11 @@ Inkrafttreten
 01.01.2009
 
 Änderung
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -3735,6 +3785,11 @@ eingefügt
 aufgehoben
 
 BAG-Fundstelle
+13-68
+18-062
+08-109
+13-23
+18-062
 12-47
 09-147
 08-109
@@ -3750,6 +3805,7 @@ BAG-Fundstelle
 20.11.2012
 10.04.2008
 16.09.2004
+21.03.2018
 16.09.2004
 10.04.2008
 10.04.2008
@@ -3774,18 +3830,13 @@ BAG-Fundstelle
 20.11.2012
 11.06.2009
 20.11.2012
-28.03.2006
-09.06.2010
-20.11.2012
-11.06.2009
-20.11.2012
-09.06.2010
 
 01.01.2009
 01.01.2009
 01.06.2013
 01.01.2009
 01.07.2005
+01.01.2020
 01.07.2005
 01.01.2009
 01.01.2009
@@ -3810,18 +3861,13 @@ BAG-Fundstelle
 01.06.2013
 01.01.2011
 01.06.2013
-01.01.2007
-01.01.2011
-01.06.2013
-01.01.2011
-01.06.2013
-01.01.2011
 
 geändert
 eingefügt
 geändert
 aufgehoben
 geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -3840,12 +3886,6 @@ aufgehoben
 eingefügt
 Titel geändert
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3858,6 +3898,7 @@ geändert
 13-23
 08-109
 05-45
+18-062
 05-45
 08-109
 08-109
@@ -3882,15 +3923,15 @@ geändert
 13-23
 09-147
 13-23
-06-94
-10-115
-13-23
-09-147
-13-23
-10-115
 
 155.21
 Element
+Art. 112 Abs. 1
+Art. 112 Abs. 1
+Art. 112 Abs. 1
+Art. 112 Abs. 2
+Art. 112 Abs. 3
+Art. 112 Abs. 4
 Art. 113
 Art. 117 Abs. 3
 Titel 10.1
@@ -3923,6 +3964,12 @@ Art. T1-2
 
 54
 Beschluss
+28.03.2006
+09.06.2010
+20.11.2012
+11.06.2009
+20.11.2012
+09.06.2010
 20.11.2012
 10.04.2008
 11.06.2009
@@ -3954,6 +4001,12 @@ Beschluss
 10.04.2008
 
 Inkrafttreten
+01.01.2007
+01.01.2011
+01.06.2013
+01.01.2011
+01.06.2013
+01.01.2011
 01.06.2013
 01.01.2009
 01.01.2011
@@ -3986,6 +4039,12 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -4016,6 +4075,12 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+06-94
+10-115
+13-23
+09-147
+13-23
+10-115
 13-23
 08-109
 09-147
