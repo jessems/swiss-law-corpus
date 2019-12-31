@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "645.61"
 title: "Verordnung über die Lehrmittel, Schulmaterialien und Unterrichtshilfen für die Volksschulen"
 lang: "de"
-version: "1996-08-12"
-source: "https://www.lexfind.ch/tolv/7146/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/7147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1979"
 format: "pdf"
 ---
@@ -14,155 +14,263 @@ format: "pdf"
 645.61
 
 Verordnung
-über Lehrmittel, Schulmaterialien und Unterrichtshilfen
-für die Volksschulen und den Kindergarten *
-Vom 28. Februar 1984 (Stand 12. August 1996)
+über die Lehrmittel, Schulmaterialien und
+Unterrichtshilfen für die Volksschulen
+(Lehrmittelverordnung)
+Vom 3. Dezember 2019 (Stand 1. Januar 2020)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 23 Absatz 1
-des Schulgesetzes vom 26. April 19791), beschliesst:
-§ 1*
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und §§ 9, 85 und 93 des Bildungsgesetzes vom 6. Juni 20022),
+beschliesst:
+
+1 Allgemeines
+§ 1
+Geltungsbereich
 1
-Der Erziehungsrat bestimmt die einzelnen Lehrmittel, Schulmaterialien und
-Unterrichtshilfen. Er kann diese Kompetenz delegieren (§ 23 Absatz 2 des
-Schulgesetzes). Er wählt die beratenden Kommissionen. Es sind dies:
-a.
-die Kommission für die Primarschule,
-b.
-die Kommission für die Realschule,
-c.
-die Kommission für die Sekundarschule,
-d.
-die Kommission für die Sonderschule,
-e.
-die Kommission für Handarbeit/Werken textil,
-f.
-die Kommission für Hauswirtschaft,
-g.
-die Kommission für den Kindergarten,
-h.
-die Budgetkommission für die Sekundarschule.
-2
-Den Vorsitz in den Kommissionen gemäss Absatz 1 Buchstaben a–g führt ein
-Inspektor, in der Kommission gemäss Buchstabe h die Dienststellenleitung der
-Schul- und Büromaterialverwaltung.
+Die Lehrmittelverordnung gilt für die öffentlichen Volksschulen des Kantons
+Basel-Landschaft.
+
+2 Lehrmittel
 § 2
+Definition
 1
-Die Kommission für die Primarschule besteht aus einem Inspektor und 10 Primarlehrern. Sie teilt sich in 2 Subkommissionen zu je 5 Mitgliedern auf, und
-zwar für die Unterstufe und für die Mittelstufe.
+Lehrmittel sind Lehr- und Lernmittel in analoger und digitaler Form.
 2
-Die Kommission für die Realschule besteht aus einem Inspektor und 5 Reallehrern.
+Sie konkretisieren Lerninhalte bzw. Kompetenzen und bereiten Lerninhalte
+bzw. Kompetenzen didaktisch entlang des Lehrplans auf.
 3
-Die Kommission für die Sekundarschule besteht aus einem Schulinspektor
-und 8 Sekundarlehrern. Zu den Sitzungen werden 1–2 Vertreter der Gymnasi en als Berater eingeladen. Die Kommission teilt sich in 2 Subkommissionen zu
-je 4 Mitgliedern auf, und zwar für die sprachlich-historische Richtung und für
-die mathematisch-naturwissenschaftliche Richtung.
-
-1) GS 27.169, SGS 640
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.517
-
-2
-
-645.61
-
-4
-
-Die Kommission für die Sonderschule besteht aus einem Inspektor und 9 Mitgliedern (Kleinklassen A–D, IV-Sonderklassen, Legasthenietherapeuten,
-Schulpsychologischer Dienst).
-5
-Die Kommission für Handarbeit/Werken textil besteht aus der Inspektorin und
-5 Handarbeitslehrerinnen.
-6
-Die Kommission für Hauswirtschaft besteht aus der Inspektorin und 5 Hauswirtschaftslehrerinnen.
-7
-Die Kommission für den Kindergarten besteht aus der Inspektorin und 5 Mitgliedern.
-8
-Die Budgetkommission besteht aus 6 Sekundarlehrkräften (2 Lehrkräfte phil. I
-und 4 Lehrkräfte phil. II) und der Dienststellenleitung der Schul- und Büromaterialverwaltung. *
+Sie dienen sowohl Schülerinnen und Schülern als auch Lehrerinnen und Leh rern.
 § 3
+Lehrmittelstatus
 1
-Die Kommissionen stellen Antrag an den Erziehungsrat über:
+Lehrmittelstatus sind:
 a.
-die provisorische oder definitive Einführung von Lehrmitteln,
+obligatorisch erklärte Lehrmittel;
 b.
-die Normen für die Abgabe von Schulmaterialien in den verschiedenen
-Schularten und Klassen,
+empfohlene fakultative Lehrmittel;
 c.
-die Festsetzung der Minimalgebrauchsdauer der einzelnen Lehrmittel.
+sich in Prüfung befindende Lehrmittel.
+1) GS 29.276, SGS 100
+2) GS 34.0637, SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.074
+
 2
-Die Kommissionen erfüllen gleichzeitig die Funktion von Lehrplankommissionen gemäss § 43 Buchstabe a der Verordnung vom 3. Dezember 19791) zum
-Schulgesetz.
+
+645.61
+
+2
+
+Obligatorische Lehrmittel stellen spezifische Anforderungen für ein Unterrichtsfach sicher bzw. garantieren bei einem Wechsel innerhalb bzw. über die
+Stufe oder die Schule hinaus die Anschlussfähigkeit.
 3
-Die Budgetkommission prüft alle Eingaben der Sekundarschulen über die Anschaffung von Apparaten und anderen Hilfsmitteln im ganzen Fachbereich. *
-§ 4
-1
-Der Schul- und Büromaterialverwaltung fallen folgende Aufgaben zu:
+Empfohlene fakultative Lehrmittel:
 a.
-Protokollführung und Aktuariatsgeschäfte für alle in den in § 1 aufgeführten Kommissionen, Lehrplanfragen ausgenommen,
+sind kompatibel zum Lehrplan Volksschule Basel-Landschaft und zu den
+Einzelfächern in diesem;
 b.
-Ausführung der die Lehrmittel und Schulmaterialien betreffenden Beschlüsse des Erziehungsrates und der Kommissionen,
+bieten Lernunterstützung, insbesondere zum Förderaspekt bzw. zur Binnendifferenzierung;
 c.
-Beschaffung der vom Erziehungsrat obligatorisch erklärten Lehrmittel und
-Schulmaterialien und Abgabe derselben,
+erlauben variable Lehr- und Lernmethoden von der Instruktion bis hin
+zum selbstorganisierten Lernen;
 d.
-Verkauf von Materialien an die Kindergärten,
-e.
-Verkauf der im Verlag des Kantons erscheinenden Lehrmittel an ausserkantonale Schulen und Interessenten,
-f.
-Rechnungsstellung an die Primarschulgemeinden für die gelieferten
-Schulmaterialien,
-g.
-Beschaffung der Ausrüstung für die Werkräume in den Sekundarschulen
-sowie Einrichtung und Überwachung dieser Räume,
-1) GS 27.245
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.517
-
-3
-
-645.61
-
-h.
-
-Führung eines Inventars für die an die Sekundarschulen gelieferten allgemeinen Materialien (z.B. Apparate für Physik, Chemie und Biologie,
-Kartenmaterial für Geographie und Geschichte, Handarbeit usw.),
-Überwachung des bewilligten Kredites und der Bestände der Lehrerbibliotheken in den Sekundarschulen.
-
-i.
-
-§ 5
+sind evaluiert entsprechend den Kriterien der Interkantonalen Lehrmittelzentrale (ilz).
+4
+In der kantonalen Lehrmittelliste ist jedes Lehrmittel einem der 3 Lehrmittelstatus zugeordnet.
+§ 4
+Einsatz von Lehrmitteln
 1
-In jeder Sekundar-, Primar- und eventuell Realschule wird durch die Schulpflege ein Lehrmittelverwalter bestimmt. Er ist für die Bestellung der Lehrmittel
-und Schulmaterialien bei der Schul- und Büromaterialverwaltung allein zuständig und verantwortlich. Er ist verpflichtet, die vom Erziehungsrat festgelegten
-Normen für die Abgabe der Materialien und die Minimalgebrauchsdauer für die
-Lehrmittel einzuhalten. Er besorgt die Verteilung an die einzelnen Klassen.
+Die Schulen setzen obligatorische bzw. empfohlene fakultative Lehrmittel im
+Unterricht ein.
 2
-Für die Lagerung der Lehrmittel und Schulmaterialien ist dem Lehrmittelverwalter von der Gemeinde ein zweckdienlicher, abschliessbarer Raum zur Verfügung zu stellen.
+Als unterrichtsleitende Lehrmittel (Leitlehrmittel) sind obligatorische Lehrmittel
+einzusetzen.
 3
-Die Lehrmittelverwalter sind verpflichtet, alle Lehrmittel und Schulmaterialien,
-die auf den Bestellisten der Schul- und Büromaterialverwaltung aufgeführt sind,
-bei dieser zu beziehen.
-§ 6
+Die Lehrerinnen und Lehrer bestimmen unter Einhaltung der finanziellen Vorgaben individuell, welche unterrichtsleitenden bzw. empfohlenen fakultativen
+Lehrmittel aus der kantonalen Lehrmittelliste sie im Unterricht einsetzen.
+§ 5
+Beschaffung von Lehrmitteln
 1
-Das Reglement vom 16. Juli 19631) über die Beschaffung und Abgabe von
-Lehrmitteln und Schulmaterialien für die Schulen des Kantons Basel-Landschaft wird aufgehoben.
-§ 7
-1
-Diese Verordnung tritt am 1. April 1984 in Kraft.
-
-1) GS 22.473
+Die Beschaffung der Lehrmittel erfolgt gestützt auf das Lehrmittelkonzept.
+2
+Das Lehrmittelkonzept beinhaltet:
+a.
+die Bedarfserhebung;
+b.
+die qualitativen und quantitativen Rahmenvorgaben;
+c.
+die Auswahlexpertise;
+d.
+die Beschaffung;
+e.
+die Distribution bzw. Lizenzierung;
+f.
+die erforderlichen Anpassungen bei Qualität und Bestand der Lehrmittel;
+g.
+allfällig erforderliche Anpassungen bei der Grundausbildung der Lehrpersonen;
+h.
+allfällig erforderliche Weiterbildung für Lehrpersonen bzw. Schulung für
+Schulleitungen.
+3
+Es wird regelmässig überprüft.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 28.517
+GS 2019.074
+
+3
 
 645.61
+
+§ 6
+Finanzierung
+1
+Der Kanton trägt die Kosten der obligatorischen Lehrmittel für die gesamte
+Volksschule sowie die Kosten für die empfohlenen fakultativen Lehrmittel auf
+der Sekundarstufe I.
+2
+Die Gemeinden tragen die Kosten für empfohlene fakultative Lehrmittel auf
+der Primarstufe.
+§ 7
+Zuständigkeiten
+1
+Der Bildungsrat:
+a.
+beschliesst auf Antrag der Lehrmittelkommission obligatorische Lehrmittel;
+b.
+erklärt in einem Fach, wann immer möglich, mehrere Lehrmittel für obligatorisch (alternativ-obligatorische Lehrmittel);
+c.
+nimmt empfohlene fakultative sowie sich in Prüfung befindende Lehrmittel
+zur Kenntnis;
+d.
+nimmt das Lehrmittelkonzept zur Kenntnis;
+e.
+kann den zuständigen Stellen Aufträge in Bezug auf die Lehrmittelbeurteilung und das Lehrmittelkonzept erteilen.
+2
+Die Lehrmittelkommission:
+a.
+beschliesst die Anforderungen an die praxisgestützte Lehrmittelbeurteilung;
+b.
+beschliesst die empfohlenen fakultativen und sich in Prüfung befindlichen
+Lehrmittel;
+c.
+kann zu allen die Lehrmittel betreffenden Fragen Stellung nehmen;
+d.
+kann Anträge die Lehrmittel betreffend an den Bildungsrat stellen;
+e.
+berät und unterstützt das Amt für Volksschulen bei der Erarbeitung bzw.
+Umsetzung des Lehrmittelkonzepts.
+3
+Das Amt für Volksschulen:
+a.
+erarbeitet, überprüft regelmässig und aktualisiert das Lehrmittelkonzept;
+b.
+setzt die Lehrmittelkommission ein;
+c.
+führt die kantonale Lehrmittelliste;
+d.
+informiert die Schulen regelmässig über die Arbeit und die Entscheide der
+Lehrmittelkommission und des Bildungsrats die Lehrmittel betreffend über
+die Webseite www.bl.ch.
+4
+Die Schul- und Büromaterialverwaltung:
+a.
+führt den Webshop zur online-Bestellung der Lehrmittel und des Schulmaterials für die Volksschule;
+b.
+stellt an die Primarschulgemeinden Rechnung für Lehrmittel, die nicht
+vom Bildungsrat beschlossen worden sind.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.074
 
 4
+
+645.61
+
+5
+
+Die Schulen bestimmen in jeder Primar- und Sekundarschule eine Lehrmittelverantwortliche bzw. einen Lehrmittelverantwortlichen. Diese bzw. dieser ist für
+die Bestellung der Lehrmittel, Schulmaterialien und Unterrichtshilfen bei der
+Schul- und Büromaterialverwaltung zuständig und verantwortlich.
+§ 8
+Lehrmittelkommission
+1
+Sie setzt sich zusammen aus:
+a.
+4 Lehrpersonen der Primarstufe (1. und 2. Zyklus),
+b.
+3 Lehrpersonen der Sekundarstufe I (3. Zyklus),
+c.
+2 Lehrpersonen der Sonderpädagogik,
+d.
+je 1 Schulleitungsmitglied der Primar- und Sekundarstufe I,
+e.
+3 Vertretungen des Amts für Volksschulen,
+f.
+2 Vertretungen des Stabs Informatik BKSD,
+g.
+1–2 Fachpersonen,
+h.
+1 Vertretung der Schul- und Büromaterialverwaltung.
+2
+Vorgeschlagen werden die Vertretungen:
+a.
+der Lehrpersonen durch die Stufenkonferenzen der Amtlichen Kantonalkonferenz (AKK),
+b.
+der Schulleitungen durch die Schulleitungskonferenzen der Stufen,
+c.
+der Dienststellen bzw. Stäbe durch die jeweilige Leitung der Dienststelle
+bzw. des Stabes.
+3
+Die Lehrmittelkommission wird von einer Vertretung des Amts für Volksschulen geleitet. Deren Stellvertretung nimmt eine Vertretung des Stabs Informatik
+BKSD wahr.
+4
+Die Lehrmittelkommission kann in Stufenkommissionen tagen.
+5
+Zu den Sitzungen der Lehrmittelkommission beigezogen werden können Vertretungen
+a.
+des Schulpsychologischen Dienstes;
+b.
+der Dienststelle Berufs-, Mittel- und Hochschulen.
+6
+Die Mitglieder der Lehrmittelkommission erhalten für ihre Tätigkeit eine Entschädigung nach kantonalem Vergütungsreglement, sofern sie diese nicht im
+Rahmen ihrer Anstellung wahrnehmen.
+
+3 Schulmaterialien und Unterrichtshilfen
+§ 9
+Definition
+1
+Schulmaterialien und Unterrichtshilfen sind die für die Umsetzung des Lehrplans Volksschule Basel-Landschaft erforderlichen Materialien und Hilfsmittel.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.074
+
+5
+
+645.61
+
+§ 10
+Finanzierung
+1
+Der Schulträger trägt die Kosten für Schulmaterialien und Unterrichtshilfen.
+§ 11
+Zuständigkeiten
+1
+Die Schulleitungen sind für die Beschaffung von Schulmaterialien und Unterrichtshilfen im Rahmen der Vorgaben der Trägerschaft zuständig.
+2
+Die Lehrmittelkommission kann zu Fragen die Schulmaterialien oder Unterrichtshilfen betreffend Stellung nehmen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.074
+
+645.61
+
+6
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -175,63 +283,23 @@ Wirkung
 
 Publiziert mit
 
-28.02.1984
+03.12.2019
 
-01.04.1984
+01.01.2020
 
 Erlass
 
 Erstfassung
 
-GS 28.517
-
-14.05.1996
-
-12.08.1996
-
-Erlasstitel
-
-geändert
-
-GS 32.455
-
-14.05.1996
-
-12.08.1996
-
-§1
-
-totalrevidiert
-
-GS 32.455
-
-14.05.1996
-
-12.08.1996
-
-§ 2 Abs. 8
-
-geändert
-
-GS 32.455
-
-14.05.1996
-
-12.08.1996
-
-§ 3 Abs. 3
-
-geändert
-
-GS 32.455
+GS 2019.074
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 28.517
+GS 2019.074
 
 645.61
 
-5
+7
 
 Änderungstabelle - Nach Artikel
 Element
@@ -246,54 +314,14 @@ Publiziert mit
 
 Erlass
 
-28.02.1984
+03.12.2019
 
-01.04.1984
+01.01.2020
 
 Erstfassung
 
-GS 28.517
-
-Erlasstitel
-
-14.05.1996
-
-12.08.1996
-
-geändert
-
-GS 32.455
-
-§1
-
-14.05.1996
-
-12.08.1996
-
-totalrevidiert
-
-GS 32.455
-
-§ 2 Abs. 8
-
-14.05.1996
-
-12.08.1996
-
-geändert
-
-GS 32.455
-
-§ 3 Abs. 3
-
-14.05.1996
-
-12.08.1996
-
-geändert
-
-GS 32.455
+GS 2019.074
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 28.517
+GS 2019.074
