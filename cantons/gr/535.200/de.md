@@ -3,336 +3,203 @@ jurisdiction: "GR"
 number: "535.200"
 title: "Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45054/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/263159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8390"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-535.200
+Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis
 
-Normalarbeitsvertrag für das hauswirtschaftliche
-Arbeitsverhältnis
-Vom 7. September 1987 (Stand 1. Januar 2011)
+Vom 26. November 2019 (Stand 1. Januar 2020)
 
-Gestützt auf Art. 359, 359a und 360 des Schweizerischen Obligationenrechts (OR) 1)
-und Art. 14 der grossrätlichen Verordnung dazu2)
-von der Regierung erlassen am 7. September 1987
+Gestützt auf Art. 359, Art. 359a und Art. 360 des Schweizerischen Obligationenrechts[^1] und Art. 10 des Einführungsgesetzes zum Schweizerischen Obligationenrecht[^2]
 
-1. Geltungsbereich
-Art. 1
-Räumlicher und sachlicher Geltungsbereich
-1
-Im Kanton Graubünden gilt für das Arbeitsverhältnis zwischen den privaten
-Hausangestellten und ihren Arbeitgebern soweit die Parteien nicht schriftlich Abweichungen vereinbaren, dieser Normalarbeitsvertrag.
-2
-Ausgenommen sind Arbeitsverhältnisse, die in anderen Normalarbeitsverträgen, in
-Gesamtarbeitsverträgen oder durch öffentlich-rechtliche Vorschriften geregelt sind.
-Art. 2
-Persönlicher Geltungsbereich
-1
-Hausangestellte im Sinne dieses Normalarbeitsvertrages sind ausschliesslich in Privathaushalten und Privatpensionen ganztägig oder in Teilzeitarbeit regelmässig beschäftigte Personen, wie Hausgehilfinnen, Haushälterinnen, Köchinnen, Küchenmädchen, Kindermädchen, Zimmermädchen oder andere Hausangestellte auch wenn
-sie nicht im Haushalt des Arbeitgebers wohnen.
+von der Regierung erlassen am 26. November 2019
 
-1)
-2)
+# 1. Allgemeine Bestimmungen
 
-SR 220
-BR 210.200
+###### Art. 1 Geltungsbereich
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Im Kanton Graubünden gilt für das Arbeitsverhältnis zwischen Arbeitnehmenden, die hauswirtschaftliche Tätigkeiten in einem Privathaushalt verrichten (Hausangestellte), und ihren Arbeitgebenden dieser Normalarbeitsvertrag.
 
-1
+<sup>2</sup> Dieser Normalarbeitsvertrag ist insbesondere auch anwendbar auf Hausangestellte, die im Rahmen einer 24-Stunden-Betreuung oder einer Betreuung in ähnlichem Umfang hauswirtschaftliche Tätigkeiten für hilfsbedürftige Personen verrichten und deshalb in der Regel in deren Haushalt wohnen.
 
-535.200
-2. Pflichten des Arbeitnehmers
-Art. 3
-Normale Arbeitszeit
-1
-Die Arbeitszeit pro Woche beträgt 44 Stunden. Eine Zimmerstunde und die erforderliche Zeit für die Einnahme der Mahlzeiten, die Besorgung der eigenen Wäsche
-und des eigenen Zimmers werden nicht als Arbeitszeit angerechnet.
-2
-Die Arbeitszeit soll in der Regel um 19.30 Uhr beendet sein.
-Art. 4
-Überstundenarbeit
-1
-Wird gegenüber der normalen Arbeitszeit die Leistung von Überzeit nötig, so sind
-die Hausangestellten dazu soweit verpflichtet, als sie sie zu leisten vermögen und sie
-ihnen nach Treu und Glauben zugemutet werden kann.
-2
-Hausangestellte unter neunzehn Jahren dürfen nur in unvorhergesehenen Notfällen
-Überstundenarbeit leisten.
-3
-Im Einverständnis mit dem Arbeitnehmer kann der Arbeitgeber die Überzeit innert
-höchstens drei Monaten durch Freizeit von mindestens gleicher Dauer ausgleichen.
-Findet ein solcher Ausgleich nicht statt, so ist für die Überzeit der Normallohn samt
-einem Zuschlag von mindestens einem Viertel zu entrichten.
+<sup>3</sup> Ärztliche oder medizinische Pflegeleistungen im Rahmen der obligatorischen Krankenpflegeversicherung[^3] sind keine solchen hauswirtschaftlichen Leistungen.
 
-3. Pflichten des Arbeitgebers
-Art. 5
-Kost und Zimmer
-1
-Die Kost muss ausreichend sein und der Führung des Haushaltes entsprechen. Das
-Zimmer der Hausangestellten hat den gesundheitlichen Anforderungen zu entsprechen, muss verschliessbar und heizbar sein und das notwendige Mobiliar enthalten.
-Art. 6
-Lohn
-1
-Der Arbeitgeber hat dem Arbeitnehmer den schriftlich Vereinbarten berufsüblichen
-Lohn zu entrichten. Lebt der Arbeitnehmer in Hausgemeinschaft mit dem Arbeitgeber, so bilden der Unterhalt im Hause, Unterkunft und Verpflegung einen Teil des
-Lohnes.
-Art. 7
-Auszahlung und Abrechnung
-1
-Auf Ende jedes Monats ist der Lohn in der gesetzlichen Währung mit einer schriftlichen Abrechnung auszurichten.
+<sup>4</sup> Ausgenommen sind Arbeitsverhältnisse und Sachverhalte, auf die ein allgemein verbindlich erklärter Gesamtarbeitsvertrag oder ein anderer Normalarbeitsvertrag anwendbar ist.
 
-2
+###### Art. 2 Abweichende Abreden und subsidiäres Recht
 
-535.200
-Art. 8
-Lohnrückbehalt
-1
-Von dem am einzelnen Zahltag fälligen Lohn darf nicht mehr als ein Zehntel und
-im gesamten nicht mehr als der Lohn für eine Arbeitswoche zurückbehalten werden.
-Der zurückbehaltene Lohn darf nur als Sicherheit für die Forderungen des Arbeitgebers aus dem Arbeitsverhältnis bestimmt sein.
-Art. 9
-Lohn bei Arbeitsverhinderung
-1
-Wird der Arbeitnehmer aus Gründen, die beim Arbeitgeber liegen, an der Arbeits leistung verhindert, so hat ihm der Arbeitgeber für diese Zeit den Lohn zu entrichten,
-ohne dass der Arbeitnehmer zur Nachleistung verpflichtet ist. Der Arbeitnehmer
-muss sich anrechnen lassen, was er während der Arbeitsverhinderung erspart, durch
-andere Arbeit erworben oder zu erwerben absichtlich unterlassen hat.
-2
-Wird der Arbeitnehmer aus Gründen, die in seiner Person liegen, wie Krankheit,
-Unfall, Erfüllung gesetzlicher Pflichten, Ausübung eines öffentlichen Amtes oder
-anderen ähnlichen Gründen ohne sein Verschulden an der Arbeitsleistung verhindert,
-so hat er nach Ablauf der Probezeit Anspruch auf den vereinbarten Lohn samt einer
-Entschädigung für ausfallenden Naturallohn. Der Anspruch beträgt:
-a)
-im ersten und zweiten Dienstjahr: 1 Monat
-b)
-im dritten bis fünften Dienstjahr: 2 Monate
-c)
-vom sechsten bis zehnten Dienstjahr: 3 Monate
-d)
-ab elftem Dienstjahr: 4 Monate
-Art. 10
-Freizeit
-1
-Der Arbeitgeber hat dem Arbeitnehmer jede Woche einen freien Tag zu gewähren,
-normalerweise den Sonntag, mindestens zwei Sonntage je Monat. Dazu kommt je
-Woche ein freier Halbtag. Mit der Zustimmung des Arbeitnehmers können mehrere,
-jedoch nicht mehr als vier Freitage zusammenhängend gewährt oder ausnahmsweise
-statt eines freien Tages zwei freie Halbtage eingeräumt werden.
-2
-Ein freier Tag umfasst 24 Stunden, ein freier Halbtag dauert von 14.30 Uhr bis zur
-Nachtruhe.
-3
-Während der Freizeit haben die Hausangestellten Anspruch auf Verpflegung oder
-eine Entschädigung mindestens nach AHV-Ansätzen1).
-4
-Den Hausangestellten ist an jedem Sonntag und Feiertag Gelegenheit zum Besuche
-des Gottesdienstes zu geben. Die Mitgliedschaft bei Vereinen, der Besuch von freiwilligen Kursen und Vorträgen soll wo möglich gestattet werden, bei Minderjährigen
-nur mit Zustimmung der Eltern oder des Vormundes.
+<sup>1</sup> Von diesem Normalarbeitsvertrag abweichende Abreden bedürfen zu ihrer Gültigkeit der schriftlichen Form.
 
-1)
+<sup>2</sup> Soweit dieser Normalarbeitsvertrag oder davon abweichende schriftliche Abreden keine Vorschriften enthalten, gelten ergänzend die Bestimmungen des Obligationenrechts[^4].
 
-Siehe dazu die Naturallohnbewertungstabellen der Ausgleichskasse Graubünden (im BR
-nicht enthalten)
+# 2. Pflichten der Hausangestellten
 
-3
+###### Art. 3 Wöchentliche Arbeitszeit
 
-535.200
-Art. 11
-Ferien
-1
-Der Arbeitnehmer hat Anspruch auf folgende bezahlte Ferien:
-a)
-Jugendliche bis zum vollendeten 20. Altersjahr: 5 Wochen
-b)
-über 50jährige Arbeitnehmer nach 5 Dienstjahren: 5 Wochen
-c)
-alle übrigen Arbeitnehmer: 4 Wochen
-2
-Für ein unvollendetes Dienstjahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im betreffenden Dienstjahr zu gewähren.
-Art. 12
-Zeitpunkt und Aufteilung der Ferien
-1
-Der Arbeitgeber bestimmt den Zeitpunkt der Ferien und nimmt dabei auf die Wünsche des Arbeitnehmers soweit Rücksicht als dies mit den Interessen des Haushaltes
-vereinbar ist.
-2
-Die Ferien sind in der Regel zusammenhängend und im betreffenden Dienstjahr,
-spätestens aber im folgenden Dienstjahr zu gewähren. Mindestens zwei Wochen Ferien dürfen nicht unterbrochen werden.
-Art. 13
-Ferienlohn
-1
-Während der Ferien ist der Barlohn und eine Entschädigung für allfällig ausfallenden Naturallohn, mindestens den AHV-Ansätzen entsprechend1), zu entrichten.
-2
-Die Ferien dürfen während der Dauer des Arbeitsverhältnisses nicht durch Geldleistungen oder andere Vergünstigungen abgegolten werden.
+<sup>1</sup> Die Arbeitszeit beträgt 44 Stunden pro Woche. Präsenzzeiten und Pausen gelten grundsätzlich nicht als Arbeitszeit.
 
-4. Kranken- und Unfallversicherung
-Art. 14
-Krankenversicherung
-1
-Der Arbeitgeber ist verpflichtet, sich über den Abschluss eines Krankenversicherungsvertrages des Arbeitnehmers zu vergewissern. Nötigenfalls hat er für den
-Arbeitnehmer mit dessen Einverständnis eine solche abzuschliessen.
-2
-Die Versicherung umfasst die Kosten für die Krankenpflege (Arzt, Arznei und
-Spitalkosten) sowie ein Krankentaggeld, das mindestens 80 Prozent des Lohnes entspricht.
-3
-Die Prämien für die Grundversicherung trägt der Arbeitnehmer, jene für die Taggeldversicherung gehen je zur Hälfte zu Lasten des Arbeitgebers und des Arbeitnehmers.
-4
-Im Krankheitsfall des Arbeitnehmers ist der Arbeitgeber berechtigt, das von der
-Versicherung bezahlte Krankengeld vom geschuldeten Lohn abzuziehen.
+<sup>2</sup> Als Präsenzzeit gilt die Zeit, in welcher die Hausangestellten Rufbereitschaft haben.
 
-1)
+###### Art. 4 Anrechnung von Präsenzzeit als Arbeitszeit
 
-4
+<sup>1</sup> Beträgt am selben Tag die Arbeitszeit weniger als sieben Stunden und die Präsenzzeit zuzüglich der Arbeitszeit mehr als sieben Stunden, so werden mindestens sieben Stunden als Arbeitszeit angerechnet.
 
-Siehe dazu die Naturallohnbewertungstabellen der Ausgleichskasse Graubünden (im BR
-nicht enthalten)
+<sup>2</sup> Der Teil der Präsenzzeit, der als Arbeitszeit angerechnet wird, wird bei der Entlöhnung der Präsenzzeit nicht berücksichtigt.
 
-535.200
-Art. 15
-Unfallversicherung
-1
-Der Arbeitgeber ist verpflichtet, den Arbeitnehmer nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) 1) bei einer anerkannten Krankenkasse oder Unfallversicherungsgesellschaft gegen Berufs- und Nichtberufsunfälle zu
-versichern. Gegen Nichtberufsunfälle sind nur Arbeitnehmer zu versichern, die
-durchschnittlich mindestens zwölf Stunden pro Woche arbeiten.
-2
-Die Prämien für die Versicherung der Berufsunfälle und -krankheiten trägt der
-Arbeitgeber, jene für die Nichtberufsunfallversicherung der Arbeitnehmer.
-3
-Ist der Arbeitnehmer durch einen Unfall oder eine Berufskrankheit an der Arbeitsleistung verhindert, fällt die Lohnausfallentschädigung für die Dauer der Lohnfortzahlung (Art. 9 Abs. 2) dem Arbeitgeber zu.
+<sup>3</sup> Für die Berechnung der wöchentlichen Arbeitszeit gilt nur die geleistete Arbeitszeit.
 
-5. Beendigung des Arbeitsverhältnisses
-Art. 16
-Probezeit
-1
-Die ersten zwei Wochen nach Antritt der Arbeit gelten als Probezeit.
-Art. 17
-Kündigung
-1
-Das Arbeitsverhältnis kann vom Arbeitgeber und Arbeitnehmer wie folgt gekündigt
-werden:
-a)
-während der Probezeit auf das Ende des der Kündigung folgenden dritten Tages;
-b)
-nach Ablauf der Probezeit bis und mit 5. Dienstjahr mit einer Kündigungsfrist
-von zwei Monaten auf das Ende eines Monats;
-c)
-ab 6. Dienstjahr mit einer Kündigungsfrist von drei Monaten auf das Ende eines Monats.
-2
-Wird dem Arbeitnehmer vom Arbeitgeber eine Wohnung überlassen, so erlischt mit
-der Auflösung des Arbeitsverhältnisses auch das Recht auf die Benützung der Woh nung.
-Art. 18
-Berufliche Vorsorge und Abgangsentschädigung
-1
-Für nicht der obligatorischen beruflichen Vorsorge unterstehende Arbeitnehmer hat
-der Arbeitgeber bei Auflösung des Dienstverhältnisses eines mindestens 50jährigen
-Angestellten mit 20 oder mehr Dienstjahren folgende Abgangsentschädigung zu entrichten:
-a)
-20–25 Dienstjahre: 2 Monatslöhne
-b)
-26–30 Dienstjahre: 3 Monatslöhne
-c)
-31–35 Dienstjahre: 4 Monatslöhne
-d)
-36–40 Dienstjahre: 5 Monatslöhne
-e)
-über 40 Dienstjahre: 6 Monatslöhne
-1)
+###### Art. 5 Überstunden
 
-SR 832.20
+<sup>1</sup> Wird die Leistung von Überstunden nötig, so sind die Hausangestellten dazu soweit verpflichtet, als sie dazu in der Lage sind und es ihnen nach Treu und Glauben zugemutet werden kann.
 
-5
+<sup>2</sup> Hausangestellte unter 18 Jahren dürfen nur in Notfällen Überstunden leisten.
 
-535.200
-6. Streitigkeiten
-Art. 19 *
-Anwendbares Recht
-1
-Das Verfahren bei Streitigkeiten aus hauswirtschaftlichen Arbeitsverhältnissen
-richtet sich nach den Bestimmungen der Zivilprozessordnung 1) und der kantonalen
-Einführungsgesetzgebung2).
+<sup>3</sup> Überstunden können mit dem Einverständnis der Hausangestellten innert höchstens drei Monaten durch Freizeit von mindestens gleicher Dauer ausgeglichen werden. Findet ein solcher Ausgleich nicht statt, so ist für die Überstunden der Lohn mit einem Zuschlag von mindestens 25 Prozent zu entrichten.
 
-7. Schlussbestimmungen
-Art. 20
-Ergänzendes Recht
-1
-Für alle Fragen des Arbeitsverhältnisses, die nicht durch diesen Normalarbeitsvertrag oder durch hievon abweichende schriftliche Vereinbarungen geregelt sind, gelten die Vorschriften des Schweizerischen Obligationenrechtes (OR) 3), für Ausländer
-zudem die besonderen für sie gültigen Bestimmungen.
-Art. 21
-Abgabe des Normalarbeitsvertrages
-1
-Der Arbeitgeber hat dem Arbeitnehmer bei Beginn des Arbeitsverhältnisses ein Exemplar des Normalarbeitsvertrages auszuhändigen.
-Art. 22
-Aufhebung bisherigen Rechts
-1
-Der Normalarbeitsvertrag für den Hausdienst, erlassen am 28. August 1972 4), wird
-aufgehoben.
-Art. 23
-Inkrafttreten
-1
-Dieser Normalarbeitsvertrag tritt mit der Aufnahme in die amtliche Gesetzessammlung in Kraft5).
+# 3. Pflichten der Arbeitgebenden
 
-1)
-2)
-3)
-4)
-5)
+###### Art. 6 Unterkunft und Verpflegung
 
-6
+<sup>1</sup> Wohnen die Hausangestellten im Haushalt, in dem sie arbeiten, so haben sie Anspruch auf quantitativ und qualitativ hinreichende Unterkunft und Verpflegung, insbesondere auf:
 
-SR 272
-BR 320.100
-SR 220
-AGS 1972, 159
-Publiziert in der AGS 1987, 1844
+- a) ein abschliessbares sowie hinreichend möbliertes und grosses Einzelzimmer mit unbeschränktem, den Datenschutz sicherstellendem Internetzugang;
+- b) unbeschränkte Mitbenutzung der sanitären Einrichtungen;
+- c) eigene Zubereitung der Mahlzeiten und Mitbenutzung der Küche mitsamt Einrichtung;
+- d) Mitbenutzung der Waschküche.
 
-535.200
+<sup>2</sup> Arbeitgebende und die für den Haushalt verantwortlichen Personen haften solidarisch für den Anspruch der Hausangestellten auf hinreichende Unterkunft und Verpflegung.
+
+###### Art. 7 Lohn bei Arbeitszeit
+
+<sup>1</sup> Die Arbeitgebenden haben den Hausangestellten für die geleistete und angerechnete Arbeitszeit den vereinbarten Lohn, im Minimum den zwingenden Mindestlohn gemäss Bundesrecht[^5], zu entrichten.
+
+<sup>2</sup> Für in der Nacht geleistete Arbeitszeit ist ein Lohnzuschlag von 25 Prozent auszurichten.
+
+###### Art. 8 Lohn bei Präsenzzeit
+
+<sup>1</sup> Die Arbeitgebenden haben den Hausangestellten für die Präsenzzeit den vereinbarten Lohn, im Minimum den folgenden Anteil des zwingenden Mindestlohns gemäss Bundesrecht[^6], zu entrichten:
+
+- a) 25 Prozent bei seltenen Arbeitseinsätzen in der Nacht;
+- b) 35 Prozent bei regelmässigen Arbeitseinsätzen in der Nacht;
+- c) 50 Prozent bei häufigen Arbeitseinsätzen in der Nacht.
+
+<sup>2</sup> Im monatlichen Durchschnitt gelten als selten bis zu drei Arbeitseinsätze wöchentlich in der Nacht, als regelmässig bis zu einem Arbeitseinsatz pro Nacht und als häufig mehrere Arbeitseinsätze pro Nacht.
+
+###### Art. 9 Lohn bei Arbeitsverhinderung
+
+<sup>1</sup> Die Lohnfortzahlungspflicht bei Arbeitsverhinderung der Hausangestellten gilt ab dem ersten Tag des Arbeitsvertrags unabhängig von der vereinbarten Dauer des Arbeitsverhältnisses.
+
+###### Art. 10 Auszahlung und Abrechnung
+
+<sup>1</sup> Der Lohn ist am Ende eines jeden Monats, bei kürzeren oder innerhalb eines Monats endenden Arbeitsperioden an deren Ende, mit einer detaillierten Lohnabrechnung auszurichten.
+
+<sup>2</sup> Die Kosten für die Unterkunft und Verpflegung der Hausangestellten gemäss Artikel 6 bilden einen Teil des Lohns (Naturallohn). Der Wert des Naturallohns richtet sich nach den Ansätzen gemäss dem Bundesrecht über die Alters- und Hinterlassenenversicherung[^7]. In der Lohnabrechnung kann ein entsprechender Betrag abgezogen werden. Werden Unterkunft und Verpflegung nicht in Anspruch genommen, so namentlich während der Ferien oder der Freizeit, darf kein Abzug erfolgen beziehungsweise ist der ausfallende Naturallohn zu entschädigen.
+
+###### Art. 11 Reisespesen
+
+<sup>1</sup> Wohnen die Hausangestellten im Haushalt, in dem sie arbeiten, so haben die Arbeitgebenden die Fahrtkosten gemäss vereinbartem Verkehrsmittel für die erstmalige Anreise vom ursprünglichen Wohn- zum Arbeitsort zu vergüten.
+
+###### Art. 12 Pausen
+
+<sup>1</sup> Die Arbeit ist durch Pausen von folgender Mindestdauer zu unterbrechen:
+
+- a) eine Viertelstunde bei einer täglichen Arbeitszeit von mehr als fünfeinhalb Stunden;
+- b) eine halbe Stunde bei einer täglichen Arbeitszeit von mehr als sieben Stunden;
+- c) eine Stunde bei einer täglichen Arbeitszeit von mehr als neun Stunden.
+
+###### Art. 13 Nachtarbeit
+
+<sup>1</sup> Während der Nacht darf keine Arbeitszeit eingeplant werden. Als Nacht gilt die Zeit zwischen 23 und 6 Uhr.
+
+<sup>2</sup> Hausangestellte unter 18 Jahren dürfen während der Nacht nicht beschäftigt werden, auch nicht für Präsenzzeit.
+
+###### Art. 14 Freizeit
+
+<sup>1</sup> Den Hausangestellten stehen jede Woche ein ganzer sowie ein halber Tag als Freizeit zu, unabhängig von zu leistenden Überstunden. Die Freizeit ist auf jeden Fall innerhalb von 14 Tagen zu beziehen.
+
+<sup>2</sup> Ein freier ganzer Tag umfasst 24 Stunden, ein halber Tag acht Stunden ausserhalb der Nacht.
+
+<sup>3</sup> Während der Freizeit darf keine Präsenzzeit geleistet werden.
+
+###### Art. 15 Ferien
+
+<sup>1</sup> Die Hausangestellten haben Anspruch auf folgende bezahlte Ferien:
+
+- a) bis zum vollendeten 20. Altersjahr: 5 Wochen
+- b) ab dem 50. Altersjahr nach 5 Dienstjahren: 5 Wochen
+- c) ansonsten: 4 Wochen
+
+<sup>2</sup> Für ein unvollendetes Dienstjahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im betreffenden Dienstjahr zu gewähren.
+
+###### Art. 16 Zeitpunkt und Aufteilung der Ferien
+
+<sup>1</sup> Die Arbeitgebenden bestimmen den Zeitpunkt der Ferien und nehmen dabei auf die Wünsche der Hausangestellten soweit Rücksicht, als es mit den Interessen des Haushalts vereinbar ist.
+
+<sup>2</sup> Die Ferien sind in der Regel zusammenhängend und im betreffenden Dienstjahr, spätestens aber im folgenden Dienstjahr zu gewähren. Mindestens zwei Wochen Ferien dürfen nicht unterbrochen werden.
+
+###### Art. 17 Dokumentation
+
+<sup>1</sup> Die geleistete Arbeits- und Präsenzzeit, die während der Präsenzzeit geleistete Arbeitszeit, die Arbeitszeit in der Nacht, die Überstunden sowie die Pausen, die Freizeit und die Ferien sind von den Arbeitgebenden zu dokumentieren. Die Dokumentation ist wöchentlich durch die Arbeitgebenden und Hausangestellten zu visieren. Eine Kopie davon ist den Hausangestellten auszuhändigen. Die Arbeitgebenden haben die Dokumentation während fünf Jahren aufzubewahren.
+
+<sup>2</sup> Zu Beginn des Arbeitsverhältnisses haben die Arbeitgebenden den Hausangestellten ein Exemplar dieses Normalarbeitsvertrags und des allfälligen Arbeitsvertrags auszuhändigen.
+
+# 4. Kranken- und Unfallversicherung
+
+###### Art. 18 Krankenversicherung
+
+<sup>1</sup> Die Arbeitgebenden haben sich zu vergewissern, dass die Hausangestellten über eine obligatorische Krankenpflegeversicherung verfügen. Nötigenfalls haben sie für die Hausangestellten eine solche abzuschliessen.
+
+<sup>2</sup> Die Prämien für die obligatorische Krankenpflegeversicherung tragen die Hausangestellten, jene für eine allfällige freiwillige Taggeldversicherung gehen je zur Hälfte zulasten der Arbeitgebenden und der Hausangestellten.
+
+###### Art. 19 Unfallversicherung
+
+<sup>1</sup> Die Arbeitgebenden haben die Hausangestellten gemäss dem Bundesrecht über die Unfallversicherung[^8] gegen Berufsunfälle zu versichern. Gegen Nichtberufsunfälle sind nur Hausangestellte zu versichern, die durchschnittlich mindestens acht Stunden Arbeitszeit pro Woche leisten.
+
+<sup>2</sup> Die Prämien für die Versicherung der Berufsunfälle tragen die Arbeitgebenden, jene für die Nichtberufsunfallversicherung die Hausangestellten.
+
+# 5. Beendigung des Arbeitsverhältnisses
+
+###### Art. 20 Probezeit
+
+<sup>1</sup> Die ersten zwei Wochen nach Antritt der Arbeit gelten als Probezeit.
+
+###### Art. 21 Kündigung
+
+<sup>1</sup> Das Arbeitsverhältnis kann wie folgt gekündigt werden:
+
+- a) während der Probezeit mit einer Kündigungsfrist von drei Tagen auf das Tagesende;
+- b) nach Ablauf der Probezeit im ersten Dienstjahr mit einer Kündigungsfrist von einem Monat, im zweiten bis zum neunten Dienstjahr mit einer Frist von zwei Monaten und ab dem zehnten Dienstjahr mit einer Frist von drei Monaten auf das Ende eines Monats.
+
+###### Art. 22 Abgangsentschädigung
+
+<sup>1</sup> Bei Auflösung des Dienstverhältnisses haben Hausangestellte, die über 50 Jahre alt sind, mindestens 20 Dienstjahre bei denselben Arbeitgebenden aufweisen und nicht der obligatorischen beruflichen Vorsorge unterstehen, Anspruch auf folgende Abgangsentschädigung:
+
+- a) 20 bis 25 Dienstjahre: 2 Monatslöhne
+- b) 26 bis 30 Dienstjahre: 3 Monatslöhne
+- c) 31 bis 35 Dienstjahre: 4 Monatslöhne
+- d) 36 bis 40 Dienstjahre: 5 Monatslöhne
+- e) über 40 Dienstjahre: 6 Monatslöhne
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-07.09.1987
-21.12.2010
 
-Inkrafttreten
-01.12.1987
-01.01.2011
-
-Element
-Erlass
-Art. 19
-
-Änderung
-Erstfassung
-totalrevidiert
-
-AGS Fundstelle
--
-
-7
-
-535.200
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 26.11.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-028 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 19
 
-8
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.11.2019 | 01.01.2020 | Erstfassung | 2019-028 |
 
-Beschluss
-07.09.1987
-21.12.2010
-
-Inkrafttreten
-01.12.1987
-01.01.2011
-
-Änderung
-Erstfassung
-totalrevidiert
-
-AGS Fundstelle
--
+[^1]: SR 220
+[^2]: BR 210.200
+[^3]: SR 832.10
+[^4]: SR 220
+[^5]: SR 221.215.329.4
+[^6]: SR 221.215.329.4
+[^7]: SR 831.101
+[^8]: SR 832.20
