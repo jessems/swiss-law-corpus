@@ -1,29 +1,29 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2019 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l’année 2020 par les communes du canton de Genève"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/171313/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190366/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
 Arrêté approuvant le nombre des centimes
-additionnels à percevoir pour l’année 2019 par les
+additionnels à percevoir pour l’année 2020 par les
 communes du canton de Genève
-(ArCA-2019)
+(ArCA-2020)
 
 D 3 05.30
 
 Tableau historique
-du 27 février 2019
-(Entrée en vigueur : 1 er janvier 2019)
+du 19 février 2020
+(Entrée en vigueur : 1er janvier 2020)
 
 Le CONSEIL D’ÉTAT,
 vu l’article 113 de la loi sur l’administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2019, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2020, sont
 approuvées :
 Communes
 
@@ -39,7 +39,7 @@ Aire-la-Ville
 
 Anières
 
-32
+31
 
 Avully
 
@@ -63,7 +63,7 @@ Bernex
 
 Carouge
 
-40(1)
+40
 
 Cartigny
 
@@ -87,7 +87,7 @@ Chêne-Bourg
 
 Choulex
 
-44
+42
 
 Collex-Bossy
 
@@ -167,7 +167,7 @@ Pregny-Chambésy
 
 Presinge
 
-41
+40
 
 Puplinge
 
@@ -195,7 +195,7 @@ Troinex
 
 Vandœuvres
 
-31
+29
 
 Vernier
 
@@ -217,16 +217,11 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre des centimes additionnels à percevoir pour l’année 2019 par les
+ACE approuvant le nombre des centimes additionnels à percevoir pour l’année 2020 par les
 communes du canton de Genève
 
-27.02.2019
+19.02.2020
 
-01.01.2019
+Modification : néant
 
-02.10.2019
-
-01.01.2019
-
-Modification et arrêté ultérieur :
-1. Carouge
+01.01.2020
