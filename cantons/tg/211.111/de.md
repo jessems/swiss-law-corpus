@@ -3,225 +3,135 @@ jurisdiction: "TG"
 number: "211.111"
 title: "Verordnung des Regierungsrates über das Zivilstandswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/92284/de"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.111/versions/2074/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18461"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.111
 
 Verordnung des Regierungsrates über das Zivilstandswesen
-vom 14. Juni 2005 (Stand 1. Januar 2013)
 
-1. Allgemeine Bestimmungen
-§ 1
-Zweck
-1 Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das Zivilstandswesen und ist in diesem Bereich Ausführungsvorschrift zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 1).
-§ 2*
-Amtssitz
-1 Die Zivilstandsämter der Bezirke haben ihren jeweiligen Amtssitz in Amriswil,
-Frauenfeld, Kreuzlingen, Sirnach und Weinfelden. 2)
-§ 3*
-Veröffentlichung von Zivilstandsfällen
-1 Unter Vorbehalt von Artikel 57 der Zivilstandsverordnung (ZStV) 3) können die
-Gemeinden Geburten, Todesfälle, Trauungen und eingetragene Partnerschaften periodisch veröffentlichen.4)
-§ 4
-Mitteilung von Gerichtsurteilen
-1 Urteile der kantonalen Gerichte, die eine Änderung des Personenstandes zur Folge
-haben, sind dem Zivilstandsamt mitzuteilen, welches seinen Amtssitz im Bezirk des
-erstinstanzlichen Gerichts hat.
-§ 5
-Strafbestimmung
-1 Für die Verfolgung und Beurteilung der in der Zivilstandsverordnung erwähnten
-Widerhandlungen gegen die Meldepflichten sind die ordentlichen Strafbehörden zuständig.
+vom 14.06.2005 (Stand 01.01.2020)
 
-1)
-2)
-3)
-4)
+# 1. Allgemeine Bestimmungen
 
-210.1
-vom Bund genehmigt am 29. Juni 2010.
-SR 211.112.2; Artikel 57 aufgehoben mit Wirkung seit 1. Juli 2017.
-vom Bund genehmigt am 3. Januar 2007.
+###### § 1 Zweck
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das Zivilstandswesen und ist in diesem Bereich Ausführungsvorschrift zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch[^1].
 
-1
+###### § 2 \* Amtskreis \*
 
-211.111
+<sup>1</sup> Der Amtskreis des Zivilstandsamtes Thurgau Ost umfasst die Bezirke Arbon, Kreuzlingen und Weinfelden. \*
 
-RRV Zivilstandswesen
+<sup>2</sup> Der Amtskreis des Zivilstandsamtes Thurgau West umfasst die Bezirke Frauenfeld und Münchwilen. \*
 
-2. Registerführung
-§ 6
-Sonderzivilstandsamt
-1 Der Kanton führt ein Sonderzivilstandsamt. Dieses ist dem Amt für Handelsregister
-und Zivilstandswesen angegliedert.
-2 Das Sonderzivilstandsamt hat folgende Aufgaben:
-1.
-Erfassen ausländischer Entscheidungen oder Urkunden aus dem Ausland;
-2.
-Erfassen von Entscheiden der Verwaltungsbehörden;
-3.
-Erfassen von Verwaltungsverfügungen des Bundes oder von Bundesgerichtsurteilen;
-4.
-Beurkundung der testamentarischen Anerkennung eines Kindes (Artikel 260 Absatz 3 des Schweizerischen Zivilgesetzbuches 1)).
-§ 7
-Zivilstandsereignisse mit Auslandbezug
-1 Das Zivilstandsamt hat dem Amt für Handelsregister und Zivilstandswesen ausländische zivilstandsamtliche Dokumente in folgenden Fällen zur Prüfung einzureichen:
-1.
-Beurkundung einer Geburt;
-2.
-Beurkundung einer Kindesanerkennung;
-3.
-Entgegennahme einer Namenserklärung;
-4.
-Entgegennahme eines Gesuches um Durchführung des Ehevorbereitungsverfahrens;
-5. * Entgegennahme eines Gesuches um Eintragung einer Partnerschaft. 2)
-2 Das Amt für Handelsregister und Zivilstandswesen kann ausländische Dokumente
-von einzelnen Staaten von der Prüfungspflicht ausnehmen.
-3 Bei der Beurkundung eines Todesfalles können die ausländischen zivilstandsamtlichen Dokumente dem Amt für Handelsregister und Zivilstandswesen zur Prüfung
-eingereicht werden.
-§ 8
-Anzeige eines Todesfalles bei der Wohngemeinde
-1 Ist eine Person an ihrem Wohnort verstorben, kann der Todesfall bei der von der
-Gemeinde bezeichneten Amtsstelle angezeigt werden.
-2 Die von der Gemeinde bezeichnete Amtsstelle hat den Todesfall unverzüglich dem
-zuständigen Zivilstandsamt schriftlich zu melden.
-3 Todesfälle in Spitälern, Alters- und Pflegeheimen sowie Anstalten sind direkt dem
-zuständigen Zivilstandsamt zu melden.
+###### § 2a \* Amtssitz
 
-1)
-2)
+<sup>1</sup> Das Zivilstandsamt Thurgau Ost hat seinen Amtssitz in Amriswil.
 
-2
+<sup>2</sup> Das Zivilstandsamt Thurgau West hat seinen Amtssitz in Frauenfeld.
 
-SR 210
-vom Bund genehmigt am 3. Januar 2007.
+###### § 3 \* Bekanntgabe von Daten aus dem Einwohnerregister \*
 
-RRV Zivilstandswesen
+<sup>1</sup> Unter Vorbehalt spezialgesetzlicher Bestimmungen können die Gemeinden Geburten, Todesfälle, Trauungen und eingetragene Partnerschaften periodisch veröffentlichen. \*
 
-211.111
+###### § 4 Mitteilung von Gerichtsurteilen
 
-§ 9*
-Leichenpass, ausserordentliche Bestattungsbewilligung
-1 Das Amt für Handelsregister und Zivilstandswesen ist für die Ausstellung des Leichenpasses zuständig.
-2 Das Amt für Handelsregister und Zivilstandswesen ist für die ausnahmsweise Bewilligung der Bestattung gemäss Artikel 36 Absatz 2 ZStV1) zuständig.2)
-§ 10 *
-Findelkind
-1 Wer ein Kind unbekannter Abstammung findet, hat umgehend die Kantonspolizei
-zu benachrichtigen.
-2 Die Kantonspolizei tätigt die erforderlichen Ermittlungen und erstattet dem zuständigen Zivilstandsamt Meldung.3)
-§ 11 *
+<sup>1</sup> Die Gerichte teilen ihre rechtskräftigen Entscheide, die eine Änderung des Personenstandes zur Folge haben, dem gemäss § 2 zuständigen Zivilstandsamt mit. \*
 
-…
+###### § 5 Strafbestimmung
 
-§ 12
-Register
-1 Die vor 1876 von den Pfarrämtern geführten Zivilstandsregister bis zum Jahre
-1800 zurück und die Zivilstandsregister, die älter als 120 Jahre sind, sind dem
-Staatsarchiv zur dauernden Aufbewahrung abzuliefern.
+<sup>1</sup> Für die Verfolgung und Beurteilung der in der Zivilstandsverordnung erwähnten Widerhandlungen gegen die Meldepflichten sind die ordentlichen Strafbehörden zuständig.
 
-4. Übergangs- und Schlussbestimmungen
-§ 13 *
+# 2. Registerführung
 
-…
+###### § 6 Sonderzivilstandsamt
 
-§ 14 *
+<sup>1</sup> Der Kanton führt ein Sonderzivilstandsamt. Dieses ist dem Amt für Handelsregister und Zivilstandswesen angegliedert.
 
-…
+<sup>2</sup> Das Sonderzivilstandsamt hat folgende Aufgaben:
 
-§ 15 *
+- 1. Erfassen ausländischer Entscheidungen oder Urkunden aus dem Ausland;
+- 2. Erfassen von Entscheiden der Verwaltungsbehörden;
+- 3. Erfassen von Verwaltungsverfügungen des Bundes oder von Bundesgerichtsurteilen;
+- 4. Beurkundung der testamentarischen Anerkennung eines Kindes (Art. 260 Abs. 3 des Schweizerischen Zivilgesetzbuches[^2]).
 
-…
+###### § 7 Zivilstandsereignisse mit Auslandbezug
 
-§ 16
-Inkrafttreten
-1 Diese Verordnung tritt nach Genehmigung des Bundes auf den 1. Juli 2005 in
-Kraft.4)
+<sup>1</sup> Das Zivilstandsamt hat dem Amt für Handelsregister und Zivilstandswesen ausländische zivilstandsamtliche Dokumente in folgenden Fällen zur Prüfung einzureichen:
 
-1)
-2)
-3)
-4)
+- 1. Beurkundung einer Geburt;
+- 2. Beurkundung einer Kindesanerkennung;
+- 3. Entgegennahme einer Namenserklärung;
+- 4. Entgegennahme eines Gesuches um Durchführung des Ehevorbereitungsverfahrens;
+- 5. \* Entgegennahme eines Gesuches um Eintragung einer Partnerschaft.[^3]
 
-SR 211.112.2
-vom Bund genehmigt am 29. Juni 2010.
-vom Bund genehmigt am 29. Juni 2010.
-vom Bund genehmigt im August 2005.
+<sup>2</sup> Das Amt für Handelsregister und Zivilstandswesen kann ausländische Dokumente von einzelnen Staaten von der Prüfungspflicht ausnehmen.
 
-3
+<sup>3</sup> Bei der Beurkundung eines Todesfalles können die ausländischen zivilstandsamtlichen Dokumente dem Amt für Handelsregister und Zivilstandswesen zur Prüfung eingereicht werden.
 
-211.111
+###### § 8 Anzeige eines Todesfalles bei der Wohngemeinde
 
-RRV Zivilstandswesen
+<sup>1</sup> Ist eine Person an ihrem Wohnort verstorben, kann der Todesfall bei der von der Gemeinde bezeichneten Amtsstelle angezeigt werden.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§2
-§3
-§ 7 Abs. 1, 5.
-§9
-§ 10
-§ 11
-§ 11
-§ 13
-§ 14
-§ 15
+<sup>2</sup> Die von der Gemeinde bezeichnete Amtsstelle hat den Todesfall unverzüglich dem zuständigen Zivilstandsamt schriftlich zu melden.
 
-4
+<sup>3</sup> Todesfälle in Spitälern, Alters- und Pflegeheimen sowie Anstalten sind direkt dem zuständigen Zivilstandsamt zu melden.
 
-Beschluss
-14.06.2005
-04.05.2010
-28.11.2006
-28.11.2006
-04.05.2010
-04.05.2010
-28.11.2006
-04.05.2010
-04.05.2010
-04.05.2010
-04.05.2010
+###### § 9 \* Leichenpass, ausserordentliche Bestattungsbewilligung
 
-Inkrafttreten
-01.07.2005
-01.01.2011
-01.01.2007
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2007
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
+<sup>1</sup> Das Amt für Handelsregister und Zivilstandswesen ist für die Ausstellung des Leichenpasses zuständig.
 
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+<sup>2</sup> Das Amt für Handelsregister und Zivilstandswesen ist für die ausnahmsweise Bewilligung der Bestattung gemäss Art. 36 Abs. 2 ZStV[^4] zuständig.[^5]
 
-Amtsblatt
+###### § 10 \* Findelkind
+
+<sup>1</sup> Wer ein Kind unbekannter Abstammung findet, hat umgehend die Kantonspolizei zu benachrichtigen.
+
+<sup>2</sup> Die Kantonspolizei tätigt die erforderlichen Ermittlungen und erstattet dem zuständigen Zivilstandsamt Meldung.[^6]
+
+###### § 11 \* …
+
+###### § 12 Register
+
+<sup>1</sup> Die vor 1876 von den Pfarrämtern geführten Zivilstandsregister bis zum Jahre 1800 zurück und die Zivilstandsregister, die älter als 120 Jahre sind, sind dem Staatsarchiv zur dauernden Aufbewahrung abzuliefern.
+
+# 4. … \*
+
+###### § 13–16 \* …
+
 ABl. 24/2005
-18/2010
-48/2006
-48/2006
-18/2010
-18/2010
-48/2006
-51/2012
-18/2010
-18/2010
-18/2010
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 14.06.2005 | 01.07.2005 | Erstfassung | ABl. 24/2005 |
+| § 2 | 04.05.2010 | 01.01.2011 | geändert | 18/2010 |
+| § 2 | 22.10.2019 | 01.01.2020 | Titel geändert | 43/2019 |
+| § 2 Abs. 1 | 22.10.2019 | 01.01.2020 | geändert | 43/2019 |
+| § 2 Abs. 2 | 22.10.2019 | 01.01.2020 | eingefügt | 43/2019 |
+| § 2a | 22.10.2019 | 01.01.2020 | eingefügt | 43/2019 |
+| § 3 | 28.11.2006 | 01.01.2007 | geändert | 48/2006 |
+| § 3 | 10.12.2019 | 01.01.2020 | Titel geändert | 50/2019 |
+| § 3 Abs. 1 | 22.10.2019 | 01.01.2020 | geändert | 43/2019 |
+| § 4 Abs. 1 | 22.10.2019 | 01.01.2020 | geändert | 43/2019 |
+| § 7 Abs. 1, 5. | 28.11.2006 | 01.01.2007 | eingefügt | 48/2006 |
+| § 9 | 04.05.2010 | 01.01.2011 | geändert | 18/2010 |
+| § 10 | 04.05.2010 | 01.01.2011 | geändert | 18/2010 |
+| § 11 | 28.11.2006 | 01.01.2007 | geändert | 48/2006 |
+| § 11 | 04.05.2010 | 01.01.2013 | aufgehoben | 51/2012 |
+| Titel 4. | 22.10.2019 | 01.01.2020 | aufgehoben | 43/2019 |
+| § 13 | 04.05.2010 | 01.01.2011 | aufgehoben | 18/2010 |
+| § 14 | 04.05.2010 | 01.01.2011 | aufgehoben | 18/2010 |
+| § 15 | 04.05.2010 | 01.01.2011 | aufgehoben | 18/2010 |
+| § 16 | 22.10.2019 | 01.01.2020 | aufgehoben | 43/2019 |
+
+[^1]: RB 210.1
+[^2]: SR 210
+[^3]: vom Bund genehmigt am 3. Januar 2007.
+[^4]: SR 211.112.2
+[^5]: vom Bund genehmigt am 29. Juni 2010.
+[^6]: vom Bund genehmigt am 29. Juni 2010.
