@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.52"
 title: "Verordnung über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/81931/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/81933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16621"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die nach Ergänzungsleistungsgesetz anrechenbare
 Tagespauschale
-vom 4. Dezember 2007 (Stand 1. Januar 2013)
+vom 4. Dezember 2007 (Stand 1. Januar 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -46,8 +46,7 @@ Art. 1a*
 
 b) für Kinder im Kinder- oder Jugendheim
 
-Bei Aufenthalt von Waisen im Kinder- oder Jugendheim beträgt die anrechenbare
-Tagespauschale höchstens Fr. 270.–.
+Bei Aufenthalt von Waisen im Kinder- oder Jugendheim beträgt die anrechenbare Tagespauschale höchstens Fr. 270.–.
 1
 
 1
@@ -65,8 +64,8 @@ nGS 43–13
 
 351.52
 Bei Aufenthalt im Kinder- oder Jugendheim von Kindern, die einen Anspruch
-auf eine Kinderrente der Alters- oder Invalidenversicherung begründen, entspricht
-die anrechenbare Tagespauschale höchstens dem Ansatz für Verpflegung und Unterkunft nach Art. 11 Abs. 1 der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947.5
+auf eine Kinderrente der Alters- oder Invalidenversicherung begründen, entspricht die anrechenbare Tagespauschale höchstens dem Ansatz für Verpflegung
+und Unterkunft nach Art. 11 Abs. 1 der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947.5
 2
 
 Art. 1b*
@@ -74,7 +73,7 @@ Art. 1b*
 c) für Kinder in Pflegefamilien
 
 Bei Aufenthalt von Waisen in bewilligten Pflegefamilien beträgt die anrechenbare
-Tagespauschale höchstens Fr.145.–.
+Tagespauschale höchstens Fr. 230.–.*
 1
 
 Bei Aufenthalt in bewilligten Pflegefamilien von Kindern, die einen Anspruch auf
@@ -114,35 +113,41 @@ Erlass
 Art. 1
 Art. 1a
 Art. 1b
+Art. 1b, Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 eingefügt
 eingefügt
+geändert
 
 nGS-Fundstelle
 43–13
 48–38
 47–14
 48–46
+2019-103
 
 Erlassdatum
 04.12.2007
 11.12.2012
 20.12.2011
 04.12.2012
+17.12.2019
 
 Vollzugsbeginn
 01.01.2008
 01.01.2013
 keine Angabe
 keine Angabe
+01.01.2020
 
 Änderungstyp
 Grunderlass
 eingefügt
 eingefügt
+geändert
 geändert
 
 nGS-Fundstelle
@@ -150,6 +155,7 @@ nGS-Fundstelle
 47–14
 48–46
 48–38
+2019-103
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -157,17 +163,20 @@ Erlassdatum
 20.12.2011
 04.12.2012
 11.12.2012
+17.12.2019
 
 Vollzugsbeginn
 01.01.2008
 keine Angabe
 keine Angabe
 01.01.2013
+01.01.2020
 
 Bestimmung
 Erlass
 Art. 1a
 Art. 1b
 Art. 1
+Art. 1b, Abs. 1
 
 3
