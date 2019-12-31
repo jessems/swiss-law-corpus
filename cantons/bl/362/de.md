@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362/versions/2122/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362/versions/2533/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2684"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
 (EG KVG)
 
-Vom 25.03.1996 (Stand 01.01.2018)
+Vom 25.03.1996 (Stand 01.01.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -93,7 +93,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2<sup>bis</sup></sup> Der ausbezahlte Betrag darf die tatsächlich bezahlte Prämie nicht übersteigen. \*
 
-<sup>3</sup> Für anspruchsberechtigte Kinder sowie anspruchsberechtigten jungen Erwachsenen bis 25 Jahre wird mindestens 50% der entsprechenden kantonalen Jahresrichtprämie ausgerichtet.
+<sup>3</sup> Für anspruchsberechtigte Kinder werden mindestens 80 % und für anspruchsberechtigte junge Erwachsene bis 25 Jahre mindestens 50 % der entsprechenden kantonalen Jahresrichtprämie ausgerichtet. \*
 
 ###### § 8a \* Einkommensobergrenzen, Prozentanteil, Jahresrichtprämie und günstige wirtschaftliche Verhältnisse \*
 
@@ -292,7 +292,7 @@ GS 32.474
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3726)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6096)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -357,6 +357,8 @@ GS 32.474
 | 16.11.2017 | 01.01.2018 | § 15b Abs. 3 | eingefügt | GS 2018.005 |
 | 16.11.2017 | 01.01.2018 | § 15b<sup>bis</sup> | eingefügt | GS 2018.005 |
 | 16.11.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2018.005 |
+| 31.10.2019 | 01.01.2020 | § 8 Abs. 3 | geändert | GS 2020.001 |
+| 31.10.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2020.001 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -377,6 +379,7 @@ GS 32.474
 | § 8 | 21.09.2006 | 01.01.2007 | totalrevidiert | GS 35.1057 |
 | § 8 Abs. 1<sup>bis</sup> | 08.05.2014 | 01.01.2015 | eingefügt | GS 2014.078 |
 | § 8 Abs. 2<sup>bis</sup> | 01.12.2011 | 01.07.2011 | eingefügt | GS 37.823 |
+| § 8 Abs. 3 | 31.10.2019 | 01.01.2020 | geändert | GS 2020.001 |
 | § 8a | 06.06.2002 | 01.01.2003 | eingefügt | GS 34.598 |
 | § 8a | 21.09.2006 | 01.01.2007 | Titel geändert | GS 35.1057 |
 | § 8a | 08.05.2014 | 01.01.2015 | Titel geändert | GS 2014.078 |
@@ -421,6 +424,7 @@ GS 32.474
 | Anhang 1 | 08.05.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.078 |
 | Anhang 1 | 23.10.2014 | 16.03.2015 | Inhalt geändert | GS 2015.016 |
 | Anhang 1 | 16.11.2017 | 01.01.2018 | Inhalt geändert | GS 2018.005 |
+| Anhang 1 | 31.10.2019 | 01.01.2020 | Inhalt geändert | GS 2020.001 |
 
 [^1]: In der Volksabstimmung vom 9. Juni 1996 angenommen.
 [^2]: SR 832.10
