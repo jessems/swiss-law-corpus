@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/118996/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/253569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -14,3131 +14,760 @@ format: "pdf"
 410.11
 
 Gesetz
-über die bernischen Landeskirchen * (Kirchengesetz, KG)
-vom 06.05.1945 (Stand 01.01.2014)
+über die bernischen Landeskirchen (Landeskirchengesetz, LKG)
+vom 21.03.2018 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
-auf Antrag des Regierungsrates, *
+gestützt auf Artikel 121 bis 125 der Kantonsverfassung1),
+auf Antrag des Regierungsrates2),
 beschliesst:
 
-1 Erster Abschnitt
-1.1 Allgemeine Bestimmungen
-Art. 1
-Die Landeskirchen
+1. Allgemeines
+Art. 1 Geltungsbereich
 1
-Die evangelisch-reformierte, die römisch-katholische und die christkatholische
-Kirche sind die vom Kanton anerkannten Landeskirchen. *
+Dieses Gesetz regelt die Stellung sowie die Grundzüge der Organisation und
+der Finanzierung der vom Kanton anerkannten evangelisch-reformierten, römisch-katholischen und christkatholischen Landeskirchen.
 2
 
-Jede Landeskirche besteht aus der Gesamtheit der ihr angehörenden Kirchgemeinden.
-Art. 2
-Rechtspersönlichkeit und Stellung
-1
-Die Landeskirchen und ihre vom Kanton anerkannten Kirchgemeinden sowie
-die Gesamtkirchgemeinden (Art. 12) sind juristische Personen des öffentlichen
-Rechts. *
-2
-
-Sie unterstehen in ihren Rechten und Pflichten den in der Kantonsverfassung1), , in diesem Gesetz und in den dazugehörenden Ausführungsvorschriften niedergelegten Bestimmungen. *
+Es regelt im weiteren die Stellung der Geistlichen, die von den Landeskirchen, ihren regionalen Einheiten oder den Kirchgemeinden angestellt werden.
 3
 
-Rechtspersönlichkeit können zudem die kirchlichen Bezirke erlangen (Art.
-62). *
-Art. 3
-Aufgaben
+Für die Kirchgemeinden und Gesamtkirchgemeinden ergänzt es die Bestimmungen des Gemeindegesetzes vom 16. März 1998 (GG)3).
+Art. 2 Rechtsstellung
 1
-Die Landeskirchen ordnen im Rahmen dieser Bestimmungen ihre innern Angelegenheiten und ihre Vermögensverwaltung selbständig.
+Die Landeskirchen sind öffentlich-rechtliche Körperschaften des kantonalen
+Rechts mit eigener Rechtspersönlichkeit.
+2
 
+Sie sind im Rahmen des kantonalen Rechts selbstständig.
+
+3
+
+Sie beachten die Grundsätze rechtsstaatlichen Handelns.
+
+Art. 3 Gesamtgesellschaftliche Bedeutung
+1
+Die Landeskirchen tragen im gesamtgesellschaftlichen Interesse zur solidarischen Gemeinschaft, zur Vermittlung grundlegender Werte, zum Frieden unter
+den Religionen, zur religiösen Bildung und zur Kulturpflege bei.
 1)
 
 BSG 101.1
+Vortrag vom 29. März 2017, Geschäft des Grossen Rates Nr. 2016.RRGR.835, Septembersession 2017
+3)
+BSG 170.11
 * Änderungstabellen am Schluss des Erlasses
-1945 d 81 | f 93
+18-062
+2)
 
 410.11
 
 2
 
-2
-
-Alles, was sich auf die Wortverkündigung, die Lehre, die Seelsorge, den Kultus sowie die religiöse Aufgabe der Landeskirchen, des Pfarramtes und der
-Kirchgemeinden, die Diakonie und die Mission bezieht, gehört zu den innern
-kirchlichen Angelegenheiten. *
-3
-
-…*
-
-Art. 3a *
-Antragsrecht der Landeskirchen
+Art. 4 Partnerschaft
 1
-In allen äusseren Kirchenangelegenheiten kommt den nach dem Gesetz dafür eingesetzten Organen der Landeskirchen das Vorberatungs- und Antragsrecht zu.
+Kanton und Landeskirchen arbeiten partnerschaftlich zusammen.
 2
 
-Vor der Anordnung eines Zusammenschlusses von Kirchgemeinden gemäss
-Artikel 108 Absatz 3 der Kantonsverfassung ist das zuständige Organ der
-betreffenden Landeskirche anzuhören.
-Art. 4 *
-
-…
-
-Art. 5 *
-
-…
-
-Art. 6
-Zugehörigkeit zu den Landeskirchen
+Der Kanton kann den Bischof von Basel und den Bischof der christkatholischen Kirche der Schweiz in den sie betreffenden Angelegenheiten einbeziehen.
+Art. 5 Vorberatungs- und Antragsrecht
 1
-Die Zugehörigkeit zu einer Landeskirche richtet sich nach deren kirchlichen
-Ordnung, soweit diese nicht mit Bestimmungen staatlicher Gesetze unvereinbar ist.
+Die Landeskirchen haben ein Vorberatungs- und Antragsrecht in den sie
+betreffenden kantonalen und interkantonalen Angelegenheiten.
 2
 
-Niemand darf gleichzeitig mehreren Landeskirchen angehören.
+Bei seinen Vernehmlassungsverfahren hört der Kanton die Landeskirchen an.
 
 3
 
-Über die Fälle, in denen die Zugehörigkeit zu einer Landeskirche streitig ist,
-entscheidet die Justiz-, Gemeinde- und Kirchendirektion nachdem sie die Organe der beteiligten Landeskirchen angehört hat. *
-4
+Kanton und Landeskirchen verkehren in der Regel über deren Exekutiven.
 
-Die Einwohnergemeinden und gemischten Gemeinden melden den Kirchgemeinden in der Regel monatlich die Personendaten, welche diese zur Führung
-und Bereinigung ihrer Mitgliederverzeichnisse benötigen. Der Regierungsrat
-setzt die Entschädigung fest. *
+Art. 6 Mitgliedschaft
+1
+Die Zugehörigkeit zu einer Landeskirche richtet sich nach deren Recht.
+2
+
+Dieses regelt insbesondere das Stimmrecht der Mitglieder der Landeskirchen,
+der Kirchgemeinden und der Gesamtkirchgemeinden.
+3
+
+Der Austritt aus einer Landeskirche ist jederzeit durch schriftliche Erklärung
+möglich.
+
+2. Organisation
+2.1 Grundsätze
 Art. 7
-Austritt aus einer Landeskirche
 1
-Wer einer Landeskirche angehört, kann jederzeit durch schriftliche Erklärung
-an den Kirchgemeinderat austreten. *
+Die Landeskirchen legen ihre Organisation nach demokratischen und rechtsstaatlichen Grundsätzen fest.
 2
 
-Der Austritt bezieht sich auf die betreffende Landeskirche als solche und ist
-für deren ganzen Bereich gültig. Ein Austritt aus einer einzelnen Kirchgemeinde
-ist nicht möglich. *
-
-3
+Sie regeln die Grundzüge der Organisation sowie die Zuständigkeiten und die
+Mitwirkung der Stimmberechtigten in einem Erlass, der ihren Stimmberechtigten zu unterbreiten ist.
 3
 
-410.11
-…*
+Der Kanton wirkt auf Antrag einer Landeskirche bei der Organisation von
+Wahlen in deren Legislative mit.
 
-1.2 Die Kirchgemeinden
+2.2 Kirchengebiet
 Art. 8
-Umschreibung und Bildung der Kirchgemeinden
 1
-Die gegenwärtige Einteilung des Kantonsgebietes in Kirchgemeinden der drei
-Landeskirchen wird beibehalten. *
-2
+Das Gebiet der Landeskirchen entspricht dem Kantonsgebiet.
 
-Die Bildung neuer, die Veränderung in der Umschreibung bestehender Kirchgemeinden sowie der Zusammenschluss von Kirchgemeinden richten sich
-nach den Bestimmungen der Gemeindegesetzgebung. *
 3
 
-Änderungen in der Umschreibung von Kirchgemeinden im Gebiet von Gesamtkirchgemeinden unterliegen der Genehmigung durch das Amt für Gemeinden und Raumordnung. *
+410.11
+
+2
+
+Vorbehalten bleiben abweichende Vereinbarungen des Kantons oder der
+Landeskirchen mit zuständigen Stellen in anderen Kantonen.
+3
+
+Die Landeskirchen können mit anerkannten Kirchen anderer Kantone einen
+Verband des öffentlichen Rechts mit eigener Rechtspersönlichkeit bilden.
+4
+
+Vereinbarungen der Landeskirchen nach Absatz 2 und 3 bedürfen der Genehmigung durch den Regierungsrat.
+
+2.3 Regionale Gliederung
 Art. 9
-Zugehörigkeit zu einer Kirchgemeinde
 1
-Die Kirchgemeinde besteht aus allen Einwohnern, welche nach Massgabe
-dieses Gesetzes der betreffenden Landeskirche angehören.
-Art. 10
-Organisation
-1
-Die Kirchgemeinden haben sich auf Grund der gesetzlichen Bestimmungen
-zu organisieren.
+Die Landeskirchen oder die Verbände nach Artikel 8 Absatz 3 können ihr Gebiet regional gliedern und regionalen Einheiten die Rechtspersönlichkeit verleihen.
 2
 
-Ihre Organisations- und Verwaltungsreglemente unterliegen der Genehmigung des Amtes für Gemeinden und Raumordnung. *
-Art. 11 *
-
-Vorbehalt der Gesetzgebung über die Gemeinden, die Verwaltungsrechtspflege und die politischen Rechte *
-1
-Soweit dieses Gesetz keine Regelung enthält, finden für die Kirchgemeinden
-und Gesamtkirchgemeinden die Gemeindegesetzgebung und das Verwaltungsrechtspflegegesetz Anwendung.
-2
-
-Über die in kirchlichen Angelegenheiten Stimmberechtigten wird in jeder
-Kirchgemeinde ein Register geführt. Die Vorschriften der Gesetzgebung über
-die politischen Rechte zum Stimmregister gelten sinngemäss. Die Angehörigen
-der entsprechenden Landeskirche haben Einsicht in das Stimmregister.
-
-410.11
-
-4
-
-Art. 12 *
-Gesamtkirchgemeinden
-1
-Mehrere Kirchgemeinden der nämlichen Landeskirche können sich mit Genehmigung des Amtes für Gemeinden und Raumordnung zur Verwaltung ihrer
-gemeinsamen Angelegenheiten, wie insbesondere zur Vermögensverwaltung
-und zur Erhebung der Kirchensteuern, zu einer Gesamtkirchgemeinde zusammenschliessen.
-2
-
-Die Organe der Gesamtkirchgemeinde und ihre Befugnisse werden durch ein
-Reglement bestimmt, das der Genehmigung durch das Amt für Gemeinden und
-Raumordnung unterliegt.
-Art. 13 *
-Unterabteilungen
-1
-Grössere Kirchgemeinden können mit Genehmigung des Amtes für Gemeinden und Raumordnung insbesondere da, wo Filialkirchen bestehen, zum
-Zwecke der Verwaltung ihrer besondern kirchlichen Bedürfnisse Unterabteilungen bilden.
-2
-
-Für diese Unterabteilungen können besondere Verwaltungsorgane (Kommissionen) gebildet werden. Ihre Kompetenzen werden durch ein Reglement bestimmt, das der Genehmigung durch das Amt für Gemeinden und Raumordnung unterliegt.
-Art. 14
-Organe der Kirchgemeinden
-1
-Die ordentlichen Organe der Kirchgemeinden sind die Kirchgemeindeversammlung und der Kirchgemeinderat.
-Art. 15 *
-Stimmrecht
-1
-Die Landeskirchen ordnen in ihren Verfassungen das Stimmrecht ihrer Mitglieder in ihren eigenen sowie in den Angelegenheiten ihrer Kirchgemeinden.
-Art. 16 *
-Wählbarkeit
-1
-Die Landeskirchen regeln die Wählbarkeit der Mitglieder von Behörden und
-Kommissionen ihrer Kirchgemeinden. *
-
-5
-
-410.11
-
-Art. 17
-Kirchliche Obliegenheiten und Befugnisse der Kirchgemeinden
-1
-Neben den ihnen durch das Kirchengesetz, das Gemeindegesetz und das
-Kirchgemeindereglement zugewiesenen Aufgaben kommen der Kirchgemeindeversammlung und dem Kirchgemeinderat als innere kirchliche Angelegenheiten diejenigen Obliegenheiten und Befugnisse zu, welche ihnen insbesondere
-zur Wahrung und Förderung des kirchlichen und sittlichen Lebens durch die
-kirchlichen Ordnungen der betreffenden Landeskirche und durch die gestützt
-hierauf erlassenen Verfügungen ihrer Organe übertragen werden.
-2
-
-Sie haben diese Aufgaben mit der gleichen Sorgfalt zu erfüllen wie ihre gesetzlichen Obliegenheiten und unterstehen hiefür auch der gleichen Verantwortlichkeit.
-Art. 18
-Verfügung über Kirchengebäude
-1
-Über die Verwendung der Kirchengebäude zu andern als zu Zwecken der
-Landeskirche entscheidet der Kirchgemeinderat. Er hat dafür Sorge zu tragen,
-dass die Würde gewahrt wird, die beim Gebrauch kirchlicher Räume auch ausserhalb des Gottesdienstes zu beobachten ist, und holt gegebenenfalls die
-Weisungen der kirchlichen Oberbehörde ein.
-2
-
-Die Bestimmungen von Ausscheidungsverträgen und andern rechtsgültigen
-Vereinbarungen bleiben vorbehalten.
-Art. 19
-Errichtung von Pfarrstellen
-1
-Der Grosse Rat legt die Zahl der vom Kanton besoldeten Pfarrstellen pro
-Landeskirche für Kirchgemeinden und Spezialpfarrämter durch Beschluss fest.
-Die bewilligten Pfarrstellen ergeben die Summe der bewirtschaftbaren Stellenprozente. *
-2
-
-Die Kirchgemeinden sind befugt, zu ihren Lasten weitere Pfarrstellen zu errichten. Die zuständigen kirchlichen Organe können nähere Bestimmungen erlassen. *
+Sie berücksichtigen bei ihrer regionalen Gliederung nach Möglichkeit die
+Grenzen der Verwaltungskreise oder der Verwaltungsregionen.
 3
 
-Der Regierungsrat kann einer Kirchgemeinde die Errichtung von Hilfsgeistlichenstellen bewilligen.
+Das landeskirchliche Recht bestimmt die Einzelheiten, namentlich die Organisation und die Aufgaben der regionalen Einheiten.
+
+2.4 Kirchgemeinden
+2.4.1 Bestand
+Art. 10
+1
+Die Landeskirchen gliedern sich in Kirchgemeinden. Sie bestehen aus der
+Gesamtheit der ihnen angehörenden Kirchgemeinden.
+2
+
+Jeder Kirchgemeinde gehören die in ihrem Gebiet wohnhaften Mitglieder der
+betreffenden Landeskirche an.
+3
+
+Der Regierungsrat legt durch Verordnung das Gebiet und den Namen jeder
+Kirchgemeinde fest.
 4
 
-Nach Anhörung der beteiligten Kirchgemeinden können durch Beschluss des
-Regierungsrates in kleinen Kirchgemeinden die Obliegenheiten des Geistlichen
-dem Pfarrer einer Nachbargemeinde oder einem Pfarrverweser übertragen
-werden.
+Er hört das zuständige Organ der betreffenden Landeskirche bei der Bildung,
+Aufhebung, Veränderung des Gebiets oder beim Zusammenschluss von Kirchgemeinden nach Artikel 4h GG vorgängig an.
 5
 
-Die Beschlussfassung in den in Absatz 2–4 genannten Fällen erfolgt nach Anhörung der kirchlichen Oberbehörde.
+Der Grosse Rat ist für die Anordnung von Kirchgemeindezusammenschlüssen nach Artikel 4i GG zuständig.
+
+410.11
+
+4
+
+2.4.2 Sprache
+Art. 11
+1
+Die Sprache der Kirchgemeinden richtet sich nach Artikel 6 der Kantonsverfassung.
+2
+
+Im deutsch- und im französischsprachigen Gebiet des Kantons können Kirchgemeinden der andern Sprache bestehen. Die Mitglieder der Landeskirche
+können in diesem Fall wählen, welcher Kirchgemeinde sie angehören wollen.
+3
+
+Zweisprachige Kirchgemeinden sind möglich. Sie können für ihre deutschsprachigen und französischsprachigen Mitglieder ein unterschiedliches
+Gemeindegebiet aufweisen.
+
+2.4.3 Organisation
+Art. 12
+1
+Die Organisation der Kirchgemeinden richtet sich nach dem GG, soweit das
+kantonale Recht nichts anderes vorsieht.
+2
+
+Das landeskirchliche Recht kann ergänzende Bestimmungen über das Zusammenwirken der Organe und der Mitarbeiterinnen und Mitarbeiter der Kirchgemeinden sowie über Unvereinbarkeiten vorsehen.
+3
+
+Die Kirchgemeinden können in ihrem Organisationsreglement besondere Regelungen zur Förderung des kirchlichen Lebens vorsehen, insbesondere
+betreffend die dezentrale Organisation der Gemeinde oder zum Schutz kirchlicher Minderheiten.
+4
+
+Die Landeskirchen fördern die Zusammenarbeit unter ihren Kirchgemeinden.
+
+2.5 Gesamtkirchgemeinden
+Art. 13
+1
+Kirchgemeinden einer Landeskirche können sich zur gemeinsamen Erfüllung
+von Aufgaben zu einer Gesamtkirchgemeinde zusammenschliessen.
+2
+
+Die Gründung einer Gesamtkirchgemeinde oder der Beitritt zu einer solchen
+erfordert einen Beschluss der Stimmberechtigten.
+
+5
+
+410.11
+
+3. Geistliche
+Art. 14 Ausbildung
+1
+Der Kanton sorgt für die universitäre Ausbildung der Geistlichen der evangelisch-reformierten und der christkatholischen Landeskirche.
+2
+
+Die Universität Bern legt die Anforderungen an die universitäre Ausbildung
+der Geistlichen nach Anhören dieser beiden Landeskirchen fest.
+3
+
+Der Kanton, die Universität Bern und diese beiden Landeskirchen können in
+Vereinbarungen ihr Zusammenwirken bei der praktischen Ausbildung der
+Geistlichen regeln.
+4
+
+Der Kanton setzt für die drei Landeskirchen je eine Prüfungskommission ein.
+
+Art. 15 Anstellungsverhältnis
+1
+Das landeskirchliche Recht regelt das Anstellungsverhältnis der Geistlichen.
+Dieses ist öffentlich-rechtlicher Natur.
+2
+
+Das landeskirchliche Recht kann die Geistlichen verpflichten, eine Dienstwohnung während der Dauer ihrer Anstellung zu bewohnen.
+3
+
+Soweit die Landeskirchen keine eigenen Bestimmungen erlassen, gilt sinngemäss die kantonale Personalgesetzgebung.
+Art. 16 Anstellungsbehörde
+1
+Die Kirchgemeinden stellen ihre Geistlichen an.
+2
+
+Die Landeskirchen oder ihre regionalen Einheiten stellen die übrigen Geistlichen an, unter Vorbehalt von Absatz 3.
+3
+
+Spitäler und Institutionen des Justizvollzugs, die Geistliche anstellen, hören
+vorgängig das zuständige Organ der jeweiligen Landeskirche an.
+Art. 17 Anstellungsvoraussetzungen
+1
+Die Anstellung einer oder eines Geistlichen setzt voraus, dass die folgenden
+Voraussetzungen erfüllt sind:
+a
+b
+
+für deutschsprachige Geistliche der evangelisch-reformierten oder christkatholischen Landeskirche: das kantonale Staatsexamen oder ein gleichwertiger Abschluss,
+für alle übrigen Geistlichen: ein universitärer Mastertitel in Theologie oder
+ein gleichwertiger Abschluss und
 
 410.11
 
 6
 
-Art. 19a * Bewirtschaftung von Pfarrstellen
-1
-Die Justiz-, Gemeinde- und Kirchendirektion bewirtschaftet die Pfarrstellen im
-Einvernehmen mit den kirchlichen Oberbehörden. Für die Zuerkennung von
-Pfarrstellen können mehrere Kirchgemeinden zusammengefasst werden. Der
-Regierungsrat regelt das Nähere durch Verordnung, insbesondere die Grundsätze, die bei einem allfälligen Stellenabbau zu beachten sind. Dabei berücksichtigt er in angemessener Weise die Situation der beiden Kantonssprachen. *
-2
+c
 
-Grundsätzlich besteht für jede Kirchgemeinde mindestens eine volle Pfarrstelle. Abweichungen sind zulässig, wenn dies durch die Bevölkerungszahl, die
-räumlichen Verhältnisse oder durch die betreuungsmässige Struktur gerechtfertigt ist.
+für alle Geistlichen: die kirchliche Ordination oder eine gültige Missio Canonica sowie der Abschluss der praktischen Ausbildung gemäss den Bestimmungen der jeweiligen Landeskirche.
+2
+Die Voraussetzungen nach Absatz 1 müssen während der gesamten Dauer
+des Anstellungsverhältnisses erfüllt sein.
 3
 
-Die Justiz-, Gemeinde- und Kirchendirektion kann die Bewirtschaftung durch
-Veränderung des Beschäftigungsgrades der Geistlichen oder durch Zuweisung
-zusätzlicher Aufgaben sicherstellen. *
-4
+Das landeskirchliche Recht kann weitere Anstellungsvoraussetzungen festlegen.
 
-Sie hört insbesondere die beteiligten Kirchgemeinden an. *
-
-1.3 Die Geistlichen
-Art. 20
-Ausbildung der Geistlichen
+4. Datenzugang und Datenaustausch
+Art. 18 Datenzugang für Geistliche
 1
-Der Kanton sorgt für die universitäre Ausbildung der Geistlichen der evangelisch-reformierten und der christkatholischen Landeskirche. *
+Die Geistlichen der Landeskirchen erhalten für ihre seelsorgerische Tätigkeit
+in Institutionen des Justizvollzugs sowie in Institutionen, die dem Gesundheitsgesetz vom 2. Dezember 1984 (GesG)4), dem Spitalversorgungsgesetz vom
+13. Juni 2013 (SpVG)5) oder dem Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)6) unterstellt sind, im Einzelfall auf Anfrage Namen und Adressen ihrer Konfessionsangehörigen.
 2
 
-…*
+Eine betroffene Person kann die Bekanntgabe ohne Angabe von Gründen untersagen.
+Art. 19 Datenzugang für Kirchgemeinden und Gesamtkirchgemeinden
+1
+Die Kirchgemeinden und Gesamtkirchgemeinden erhalten aus den
+Einwohnerregistern der Wohnsitzgemeinden im Abruf- oder Meldeverfahren die
+Angaben, die sie zur Erfassung ihrer Mitglieder, zur Führung ihrer Stimmregister oder zur Erfüllung ihrer kirchlichen Aufgaben, wie sie im landeskirchlichen
+Recht umschrieben sind, benötigen.
+2
 
+Sie erhalten von den Schulleitungen die Klassenlisten sowie weitere für die
+Organisation des kirchlichen Unterrichts nötige Angaben unentgeltlich.
 3
 
-Die Geistlichen der römisch-katholischen Landeskirche können an den Bildungsanstalten des Bistums Basel ausgebildet werden. *
-4
-
-Zusätzlich zur universitären Ausbildung haben die angehenden Geistlichen
-praktische Ausbildungsteile zu bestehen, die mit einer Prüfung abgeschlossen
-werden. *
-Art. 21 *
-Prüfungskommissionen *
+Der Datenzugang nach Absatz 1 und 2 umfasst soweit erforderlich auch besonders schützenswerte Personendaten.
+Art. 20 Datenzugang für Landeskirchen
 1
-Der Regierungsrat setzt für jede der drei Landeskirchen eine Prüfungskommission ein, welche
-a
-b
+Die Landeskirchen erhalten vom Kanton unentgeltlich die Angaben, die sie für
+den Finanzausgleich unter ihren Kirchgemeinden und Gesamtkirchgemeinden
+und für die Zuordnung der Pfarrstellen benötigen.
+4)
+5)
+6)
 
-die Abschlussprüfungen durchführt und begutachtet,
-über die Gleichwertigkeit von nicht an der Universität Bern erworbenen
-Ausweisen entscheidet,
+BSG 811.01
+BSG 812.11
+BSG 860.1
 
 7
 
 410.11
 
-c
-
-die Ausbildungsteile und Prüfungen festlegt, die zusätzlich absolviert bzw.
-bestanden werden müssen, um die Gleichwertigkeit bestandener Ausbildungsteile und Abschlüsse mit dem praktischen Ausbildungsteil und der
-Abschlussprüfung gemäss Buchstabe a zu erreichen.
-
-Art. 22 *
-Verordnung *
+Art. 21 Ergänzende Bestimmungen zum Datenschutz
 1
-Der Regierungsrat regelt durch Verordnung
+Die Landeskirchen können für ihre Bedürfnisse eigene Bestimmungen zum
+Datenschutz erlassen, welche die kantonale Datenschutzgesetzgebung ergänzen oder präzisieren.
+2
+
+Sie können für die Zusammenarbeit innerhalb ihrer eigenen Organisationen
+oder mit anderen Landeskirchen besonders schützenswerte Daten ihrer Mitglieder austauschen, soweit diese zur Erfüllung ihrer kirchlichen Aufgaben benötigt werden.
+
+5. Rechtspflege und Haftung
+5.1 Rechtspflege
+Art. 22 Zuständigkeiten und Verfahren
+1
+Soweit das landeskirchliche Recht keine eigenen kirchlichen Beschwerdeinstanzen nach Artikel 23 oder 24 vorsieht, richten sich die Zuständigkeiten nach
+den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)7).
+2
+
+Soweit dieses Gesetz nichts anderes vorsieht, gelten für das Verfahren vor
+den Behörden der Landeskirchen, ihrer regionalen Einheiten sowie ihrer Kirchgemeinden und Gesamtkirchgemeinden die Bestimmungen des VRPG.
+Art. 23 Kirchliche Beschwerdeinstanzen
+1
+Die Landeskirchen können für die Beurteilung von Beschwerden gegen Verfügungen und Beschlüsse ihrer Behörden, ihrer regionalen Einheiten sowie ihrer
+Kirchgemeinden und Gesamtkirchgemeinden, die sich auf landeskirchliches
+Recht stützen, kirchliche Beschwerdeinstanzen vorsehen.
+2
+
 a
 b
 c
-d
-e
 
-die Zusammensetzung der Prüfungskommissionen und die Ernennung ihrer Mitglieder,
-die Abschlussprüfungen,
-die Anrechnung von Ausbildungen und Abschlüssen an andern Bildungsanstalten,
-die Festlegung zusätzlicher Ausbildungsteile und Prüfungen zum Erreichen der Gleichwertigkeit mit der Abschlussprüfung gemäss Artikel 21
-Buchstabe a,
-die Gebühren.
+Ausgenommen von dieser Befugnis sind
+Wahl- und Abstimmungssachen,
+personalrechtliche Angelegenheiten,
+alle weiteren Angelegenheiten, die ganz oder teilweise staatlichem Recht
+unterliegen.
 
-Art. 23
-Aufnahme in den Kirchendienst
+Art. 24 Rekurskommission der evangelisch-reformierten Landeskirche
 1
-Die Aufnahme in den bernischen Kirchendienst geschieht auf das empfehlende Gutachten der Prüfungskommission und der kirchlichen Oberbehörde durch
-die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion. *
-2
+In ausschliesslich landeskirchlichen Angelegenheiten der evangelisch-reformierten Landeskirche entscheidet eine Rekurskommission kantonal letztinstanzlich.
+7)
 
-Vorbehalten bleiben die mit andern Kantonen oder Kirchen getroffenen Vereinbarungen. *
-Art. 24 *
-Erfordernisse
-1
-Zur Aufnahme in den bernischen Kirchendienst hat sich der Bewerber auszuweisen
-1.
-2.
-3. *
-4.
-
-über Handlungsfähigkeit und guten Leumund,
-über eine bestandene, anerkannte Abschlussprüfung,
-…
-über die Ordination oder unbefristete missio canonica durch die jeweilige
-kirchliche Oberbehörde.
-
-Art. 25 *
-
-…
-
-Art. 26 *
-Voraussetzung zur Anstellung *
-1
-Die Aufnahme in den bernischen Kirchendienst ist die Voraussetzung zur Anstellung an eine vom Kanton entlöhnte Pfarrstelle. *
+BSG 155.21
 
 410.11
 
 8
 
-Art. 27 *
-
-…
-
-Art. 28 *
-
-…
-
-Art. 29 *
-Streichung aus dem Kirchendienst
-1
-Die Justiz-, Gemeinde- und Kirchendirektion kann auf begründeten Antrag der
-kirchlichen Oberbehörde die Streichung aus dem bernischen Kirchendienst
-verfügen, wenn einer Inhaberin oder einem Inhaber einer Pfarrstelle gestützt
-auf Artikel 25 oder 26 des Personalgesetzes vom 16. September 2004 (PG) 1)
-gekündigt worden ist oder die Voraussetzungen gemäss Artikel 24 Ziffer 4 nicht
-mehr erfüllt sind.
-Art. 30
-Rechtliche Grundlagen für das Arbeitsverhältnis der Geistlichen *
-1
-Für das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarrstellen und
-Hilfspfarrstellen finden die Bestimmungen der Personalgesetzgebung vorbehältlich der kirchlichen Ordnung und der Bestimmungen dieses Gesetzes Anwendung. *
 2
 
-Der Regierungsrat regelt durch Verordnung die Gewährung von Studienurlauben für Geistliche und Hilfsgeistliche sowie deren Beteiligung an den daraus
-entstehenden Stellvertretungskosten in ihren Kirchgemeinden. *
+Die Rekurskommission muss den Anforderungen an ein Gericht nach Artikel
+30 Absatz 1 der Bundesverfassung der Schweizerischen Eigenossenschaft
+vom 18. April 1999 (BV)8) genügen.
 3
 
-Die zuständigen kirchlichen Organe erlassen Richtlinien über die Arbeitszeit
-und die Freizeit nach Massgabe der Personalgesetzgebung. *
+Für das Verfahren vor der Rekurskommission finden die Artikel 79 sowie 80
+bis 84 VRPG sinngemäss Anwendung.
 4
 
-Der Regierungsrat kann die Entschädigungen für Leitungsaufgaben durch
-Verordnung regeln. *
-Art. 30a *
+Beschwerden an die Rekurskommission gegen Verfügungen, Entscheide und
+Beschlüsse mit vorwiegend politischem Charakter sind ausgeschlossen.
+Art. 25 Streitigkeiten um die Zuständigkeit
 1
-Für die Evangelisch-reformierte Landeskirche finden alle Bestimmungen dieses Gesetzes sowie anderer gesetzlicher Erlasse, die Bezeichnungen wie
-Geistlicher, Pfarrer, Vikar, Hilfsgeistlicher, Verweser, Inhaber, Bewerber, Regionalpfarrer enthalten, auf Pfarrerinnen sinngemäss Anwendung. *
+Wird die Zuständigkeit sowohl von einer kirchlichen als auch von einer staatlichen Beschwerdeinstanz beansprucht oder verneint und kann in einem Meinungsaustausch keine Einigung erzielt werden, entscheidet das Verwaltungsgericht.
 
-1)
+5.2 Haftung
+Art. 26
+1
+Für die Haftung der Landeskirchen und ihrer regionalen Einheiten gelten sinngemäss die Bestimmungen des Personalgesetzes vom 16. September 2004
+(PG)9). Artikel 104b PG findet keine Anwendung.
+2
 
+Das landeskirchliche Recht bezeichnet das für die Verfügung über streitige
+Ansprüche gegen die Landeskirche zuständige Organ.
+
+6. Finanzen
+6.1 Kirchensteuern und Finanzausgleich
+Art. 27
+1
+Kirchgemeinden und Gesamtkirchgemeinden erheben die Kirchensteuer von
+den Angehörigen ihrer Konfession und den juristischen Personen gemäss
+dem Kirchensteuergesetz vom 16. März 1994 (KStG)10).
+2
+
+Das landeskirchliche Recht kann einen Finanzausgleich vorsehen, der für eine ausgewogene Steuerbelastung unter den Kirchgemeinden bzw. den Gesamtkirchgemeinden sorgt.
+
+8)
+
+SR 101
 BSG 153.01
+10)
+BSG 415.0
+9)
 
 9
 
 410.11
 
-1.4 Begründung und Beendigung des Arbeitsverhältnisses von
-Inhaberinnen und Inhabern von Pfarr- und Hilfspfarrstellen *
-Art. 31 *
-Anstellung der Geistlichen der Kirchgemeinden *
+6.2 Beiträge der Kirchgemeinden und Gesamtkirchgemeinden an die
+Landeskirchen und regionalen Einheiten
+Art. 28
 1
-Der Kirchgemeinderat stellt die vom Kanton entlöhnten Inhaberinnen und Inhaber von Pfarrstellen sowie Hilfspfarrstellen der Kirchgemeinde mit unbefristetem Vertrag nach Massgabe der Personalgesetzgebung an. Absatz 2 bleibt
-vorbehalten.
+Die Kirchgemeinden und Gesamtkirchgemeinden leisten Beiträge an ihre
+Landeskirche und regionalen Einheiten.
 2
 
-Bei Inhaberinnen und Inhabern von Pfarrstellen hat die Kirchgemeindeversammlung einer Anstellung vor Abschluss des Arbeitsvertrages zuzustimmen.
-Die Kirchgemeinden können in ihren Organisationsreglementen festlegen, dass
-Anstellungen ohne Zustimmung der Kirchgemeindeversammlung erfolgen.
-3
+Die Festsetzung und der Bezug dieser Beiträge sind Sache der Landeskirchen.
 
-Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion kann eine
-Anstellung ablehnen, wenn die gesetzlichen Voraussetzungen dazu nicht erfüllt
-sind oder begründete Einwände vorliegen.
-4
-
-Die kirchliche Oberbehörde kann für Inhaberinnen und Inhaber von Pfarrstellen Mindestpensen festlegen.
-Art. 32
-
-Anstellung an Regional- und Spezialpfarrämter und Verweserstellen *
+6.3 Beiträge des Kantons an die Landeskirchen
+6.3.1 Sockelbeiträge
+Art. 29 Grundsatz
 1
-Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion stellt Inhaberinnen und Inhaber von regionalen Stellen, Spezialpfarrstellen und Verweserstellen auf Antrag des zuständigen Organs an. *
+Der Kanton wahrt historische Rechtstitel der evangelisch-reformierten Landeskirche und berücksichtigt die historischen Voraussetzungen der römisch-katholischen und der christkatholischen Landeskirche.
 2
 
-Zuständiges Organ für den Antrag auf Anstellung von Inhaberinnen und Inhabern von regionalen Stellen oder Spezialpfarrstellen ist die kirchliche Oberbehörde. Das zuständige Organ für den Antrag auf Anstellung von Verweserinnen
-und Verwesern wird durch Verordnung des Regierungsrates bestimmt. *
+Zu diesem Zweck richtet er ihnen je einen Sockelbeitrag aus.
+
 3
 
-…*
-
-4
-
-…*
-
-5
-
-…*
-
-Art. 33 *
-Probezeit *
+Die Sockelbeiträge müssen für die Entlöhnung der Geistlichen verwendet
+werden.
+Art. 30 Betrag
 1
-Der Regierungsrat regelt durch Verordnung, unter welchen Voraussetzungen
-auf eine Probezeit verzichtet werden kann.
+Die Sockelbeiträge betragen
+a
+b
+c
+
+für die evangelisch-reformierte Landeskirche: 34,8 Millionen Franken,
+für die römisch-katholische Landeskirche: 8 Millionen Franken,
+für die christkatholische Landeskirche: 440‘000 Franken.
+2
+Sie werden jährlich an das Lohnsummenwachstum des Kantons angepasst.
+
+6.3.2 Beiträge für Leistungen im gesamtgesellschaftlichen Interesse
+Art. 31 Grundsatz
+1
+Mit einem Beitrag unterstützt der Kanton die Landeskirchen für die von ihnen
+im gesamtgesellschaftlichen Interesse nach Artikel 3 erbrachten Leistungen.
+2
+
+a
+b
+c
+d
+
+Als Leistungen im gesamtgesellschaftlichen Interesse gelten insbesondere
+Kinder- und Jugendarbeit,
+Angebote zu Ehe, Familie und Partnerschaft,
+Angebote für Seniorinnen, Senioren und Betagte,
+Angebote für Menschen mit Beeinträchtigung,
 
 410.11
 
 10
 
-Art. 33a * Rücktritt bei Erreichen der Altersgrenze *
-1
-Die vom Staat besoldeten Geistlichen gemäss Artikel 31–33 treten auf Ende
-des Monats, in dem sie das 65. Altersjahr vollenden, zurück.
-2
-
-Erfordern es die Verhältnisse, können zurückgetretene Geistliche als Verweser gewählt werden, längstens jedoch bis zum Ende des Monats, in dem sie
-das 70. Altersjahr vollenden. In besonderen Fällen kann die zuständige Stelle
-der Justiz-, Gemeinde- und Kirchendirektion das Überschreiten dieser Altersgrenze ausnahmsweise gestatten. *
+e
+Angebote für sozial Schwache und Armutsbetroffene,
+f
+Angebote für Migrantinnen und Migranten sowie Asylsuchende,
+g
+Erwachsenenbildung,
+h
+kirchlicher Unterricht,
+i
+ökumenische Arbeit und Entwicklungszusammenarbeit,
+k
+Kultur,
+l
+Öffentlichkeitsarbeit betreffend soziale und gesellschaftliche Themen und
+m Seelsorge.
 3
-
-…*
-
-Art. 34 *
-Kündigung des Arbeitsverhältnisses *
+Jeweils drei Jahre vor Beginn der nächsten Beitragsperiode (Art. 32 Abs. 1)
+handeln die Landeskirchen mit der zuständigen kantonalen Direktion den Beitrag nach Absatz 1 aus.
+Art. 32 Festsetzung
 1
-Kündigungsbehörde ist der Kirchgemeinderat.
+Der Grosse Rat setzt den Beitrag an die Landeskirchen jeweils für einen Zeitraum von sechs Jahren (Beitragsperiode) abschliessend fest.
+Art. 33 Aufteilung
+1
+Der Regierungsrat teilt den Beitrag auf die drei Landeskirchen nach ihrem jeweiligen Anteil an den insgesamt erbrachten Leistungen im gesamtgesellschaftlichen Interesse auf.
 2
 
-Bevor der Kirchgemeinderat einer Inhaberin oder einem Inhaber einer Pfarrstelle oder Hilfspfarrstelle kündigt, hat er die kirchliche Oberbehörde zur Mitwirkung beizuziehen.
-Art. 34a *
+Sein Beschluss ist kantonal letztinstanzlich.
 
-Genehmigung der Kündigung durch die Kirchgemeindeversammlung
+Art. 34 Berichterstattung
 1
-Erfolgt die Kündigung eines durch Genehmigung der Kirchgemeindeversammlung begründeten Anstellungsverhältnisses, hat der Kirchgemeinderat
-auf Antrag der von der Kündigung betroffenen Person vor der Eröffnung der
-Verfügung die Zustimmung der Kirchgemeindeversammlung einzuholen. Das
-Mitwirkungsrecht der Kirchgemeindeversammlung entfällt bei Stellenaufhebung
-durch den Kanton.
+Die Landeskirchen legen dem Regierungsrat für jede Beitragsperiode nach
+vier Jahren einen Bericht über die Verwendung der Beiträge vor.
 2
 
-Frühestens vier Jahre nach Dienstantritt einer durch Genehmigung der Kirchgemeindeversammlung angestellten Person kann beim Kirchgemeinderat das
-Begehren gestellt werden, an der Kirchgemeindeversammlung über deren Entlassung zu befinden. Das Begehren muss von mindestens fünf Prozent der
-stimmberechtigten Mitglieder der Kirchgemeinde, jedoch von mindestens zehn
-Stimmberechtigten, unterzeichnet sein.
-3
+Der Grosse Rat nimmt die Berichte zur Kenntnis.
 
-Der Kirchgemeinderat hat ein Begehren gemäss Absatz 2 innerhalb von
-sechs Monaten nach dessen Erhalt der Kirchgemeindeversammlung zu unterbreiten.
+Art. 35 Ergänzendes Recht
+1
+Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt für die
+Beiträge für Leistungen im gesamtgesellschaftlichen Interesse das Staatsbeitragsgesetz vom 16. September 1992 (StBG)11).
+
+11)
+
+BSG 641.1
 
 11
 
 410.11
 
-Art. 35 *
-Unverschuldete Entlassung *
+6.3.3 Weitere Beiträge
+Art. 36
 1
-Bei Entlassungen obliegt die Verschuldensfeststellung gemäss Artikel 34 und
-35 PG der Justiz-, Gemeinde- und Kirchendirektion nach Anhörung der kirchlichen Oberbehörde, im Einvernehmen mit der Finanzdirektion.
+Gestützt auf die besondere Gesetzgebung können den Landeskirchen, den
+Kirchgemeinden und den Gesamtkirchgemeinden weitere Beiträge gemäss StBG gewährt werden.
+
+7. Ausführungsbestimmungen
+Art. 37
+1
+Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 2
 
-Erwachsen Ansprüche infolge unverschuldeter Entlassung, erstattet die Kirchgemeinde dem Kanton die gemäss Artikel 32 PG ausgerichtete Abgangsentschädigung oder den von ihm gemäss Artikel 36 PG geleisteten Ersatz der
-Mehrleistungen der Bernischen Pensionskasse ganz oder teilweise zurück. Der
-Regierungsrat verfügt den durch die Kirchgemeinde dem Kanton zu erstattenden Anteil.
-3
+a
+b
+c
+d
+e
+f
 
-Eine Rückzahlung durch die Kirchgemeinde gemäss Absatz 2 entfällt, wenn
-die unverschuldete Entlassung auf einen Stellenabbau durch den Kanton zurückzuführen ist.
-Art. 36 *
+g
+h
+i
+k
 
-…
-
-Art. 37 *
-
-…
-
-Art. 38 *
-
-…
-
-Art. 39 *
-
-…
-
-Art. 40 *
-
-…
-
-Art. 41 *
-
-…
-
-Art. 42 *
-
-…
-
-Art. 43 *
-
-…
-
-Art. 44 *
-
-…
-
-Art. 45 *
-
-…
-
-Art. 46 *
-
-…
-
-Art. 47 *
-
-…
-
-Art. 48 *
-
-…
-
-Art. 49 *
-
-…
-
-Art. 50 *
-
-…
+Er regelt durch Verordnung insbesondere
+die Feststellung der Zugehörigkeit zu einer Landeskirche durch die
+Einwohnerkontrolle,
+die Mitwirkung der zuständigen kantonalen Stellen bei Wahlen auf entsprechenden Antrag einer Landeskirche,
+das Gebiet und den Namen jeder Kirchgemeinde,
+die Zugehörigkeit zu Kirchgemeinden, insbesondere zu deutsch- oder
+französischsprachigen Kirchgemeinden im anderssprachigen Kantonsgebiet,
+das Profil der Kirchgemeinden und Gesamtkirchgemeinden für den Zugang zu Personendaten im elektronischen Register der Einwohnerkontrollen,
+die Dienst- und Beratungsleistungen des Kantons zugunsten der Landeskirchen und ihrer Kirchgemeinden oder Gesamtkirchgemeinden, insbesondere in den Bereichen des Gemeinderechts, des Personalwesens, der
+Archivierung, des öffentlichen Beschaffungswesens und der Immobilien,
+die Vorgaben für die Erfassung der Leistungen der Landeskirchen im gesamtgesellschaftlichen Interesse sowie die Bemessungsgrundlagen dazu,
+die Auszahlungsmodalitäten der Kantonsbeiträge an die Landeskirchen,
+die Aufgaben und Kompetenzen der oder des Beauftragten für kirchliche
+und religiöse Angelegenheiten,
+die Prüfungskommissionen, ihre Aufgaben und das kantonale Staatsexamen.
 
 410.11
 
 12
 
-Art. 51 *
-
-…
-
-Art. 52 *
-
-…
-
-Art. 53 *
-Rechtspflege *
+8. Übergangs- und Schlussbestimmungen
+Art. 38 Übergang von Arbeitsverhältnissen
 1
-Die Rechtspflege richtet sich nach dem Gesetz vom 23. Mai 1989 über die
-Verwaltungsrechtspflege (VRPG1)).
-
-1.5 Finanzordnung *
-Art. 54 *
-Besoldung der Geistlichen *
-1
-Die Geistlichen an den vom Kanton errichteten Pfarrstellen werden nach gleichen Grundsätzen vom Kanton besoldet.
+Mit Ausnahme der 2,8644 Pfarrstellen bei den kantonsüberschreitenden
+Kirchgemeinden gehen sämtliche Arbeitsverhältnisse, auf die sich der Grossratsbeschluss vom 4. September 2014 über die Zahl der vom Kanton besoldeten Pfarrstellen12) bezieht, mit Inkrafttreten dieses Gesetzes auf die jeweilige
+Landeskirche über.
 2
 
-Der Kanton wahrt dabei insbesondere wohlerworbene Rechte aufgrund historischer Rechtstitel.
+Für bestehende Arbeitsverhältnisse auf Pfarrstellen bei den kantonsüberschreitenden Kirchgemeinden zum Zeitpunkt des Inkrafttretens dieses Gesetzes gilt das bisherige kantonale Anstellungsverhältnis bis zu dessen Auflösung
+weiter. Bei Neuanstellungen nach Inkrafttreten dieses Gesetzes erfolgt die Anstellung nach dem Anstellungsrecht der jeweiligen Kirchgemeinde.
 3
 
-Jegliche Zuschläge mit Gehaltscharakter seitens anderer Körperschaften sind
-ausgeschlossen.
-Art. 54a * Dienstwohnung der Geistlichen
+Sämtliche Arbeitsverhältnisse für Vikarinnen und Vikare gehen mit Inkrafttreten dieses Gesetzes ebenfalls auf die jeweilige Landeskirche über.
+4
+
+Die Landeskirchen ersetzen die ihnen vom Kanton übergebenen kantonalen
+Arbeitsverträge der Geistlichen sowie Vikarinnen und Vikare bis spätestens am
+31. Dezember 2020 durch neue Arbeitsverträge.
+5
+
+In der ersten Beitragsperiode dürfen die Gehälter der Geistlichen von den
+Landeskirchen nominal nicht gekürzt werden.
+Art. 39 Pensionskasse
 1
-Jede Kirchgemeinde stellt innerhalb des Gemeindegebietes für mindestens
-eine Inhaberin oder einen Inhaber einer Pfarrstelle eine Dienstwohnung
-(Wohn- und Amtsräume im gleichen Gebäude) gegen eine entsprechende Entschädigung zur Verfügung. Wo mehrere Kirchgemeinden die pfarramtliche Versorgung gemeinsam und koordiniert organisieren, kann die zuständige Stelle
-der Justiz-, Gemeinde- und Kirchendirektion auf Antrag der kirchlichen Oberbehörde die Verpflichtung, eine Dienstwohnung zur Verfügung zu stellen, auf eine
-Pfarrstelle der Region beschränken.
+Die von den Landeskirchen nach Artikel 38 übernommenen Arbeitsverhältnisse werden gemäss den Bestimmungen des Bundesgesetzes vom 25. Juni
+1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+(BVG)13) in die Vorsorgeeinrichtung der jeweiligen Landeskirche aufgenommen.
 2
 
-Ist der Kanton Eigentümer des Pfarrhauses, übernimmt er die Verpflichtungen
-der Kirchgemeinde gemäss Absatz 1.
-3
+Falls die Landeskirchen über einen Anschlussvertrag mit der Bernischen Pensionskasse (BPK) verfügen oder einen solchen auf den Tag der Übernahme
+der Arbeitsverhältnisse neu abschliessen, bleiben die übernommenen Geistlichen sowie die Vikarinnen und Vikare mindestens zu den Bedingungen des
+Standardvorsorgeplans versichert.
 
-Die Inhaberinnen und Inhaber von Pfarrstellen sind verpflichtet, die ihnen von
-der Kirchgemeinde oder dem Kanton zur Verfügung gestellte Dienstwohnung
-während der Dauer ihrer Anstellung zu bewohnen. Ausnahmen können von der
-zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion nach Anhörung
-der Kirchgemeinde aus wichtigen Gründen bewilligt werden. Wo der Kanton
-eine Dienstwohnung zur Verfügung stellt, erlischt nach erteilter Ausnahmebewilligung dessen Verpflichtung gemäss Absatz 2.
+12)
+13)
 
-1)
-
-BSG 155.21
+BSG 412.11
+SR 831.40
 
 13
 
 410.11
 
+3
+
+Der Kanton überweist den bei der BPK versicherten Landeskirchen jährlich
+seine für die Arbeitgeberfinanzierungsbeiträge an die BPK und die Übergangseinlage getätigten Rückstellungen bis zur Ausfinanzierung der BPK. Diese Beträge bleiben zweckgebunden und sind in den Rechnungen der Landeskirchen
+als Rückstellungen zu verbuchen.
 4
 
-Die Entschädigung für die Dienstwohnung wird nach den Bestimmungen der
-Personalgesetzgebung festgesetzt, der Inhaberin oder dem Inhaber der Pfarrstelle direkt vom Gehalt in Abzug gebracht und der Kirchgemeinde oder dem
-Kanton vergütet. Wo der Kanton die Dienstwohnung zur Verfügung stellt, stellt
-er der Kirchgemeinde für die Benutzung der Amtsräume Rechnung.
+Der Regierungsrat bewilligt abschliessend die nach Absatz 3 jährlich zu tätigenden Ausgaben.
 5
 
-Für Inhaberinnen und Inhaber von Pfarrstellen ohne Dienstwohnungspflicht
-stellt die Kirchgemeinde die erforderlichen Amtsräume innerhalb des Gemeindegebietes zur Verfügung.
-6
+Die BPK finanziert die Rentenuntergrenze gemäss ihrem Vorsorgereglement.
 
-Werden die Bestimmungen von Absatz 1 bis 5 nicht erfüllt, kann die Justiz-,
-Gemeinde- und Kirchendirektion den Anspruch der betroffenen Kirchgemeinde
-auf Pfarrstellenprozente reduzieren.
-Art. 55 *
-Leistungen von Korporationen
+Art. 40 Pfarrstellenzuordnung
 1
-Naturalleistungen oder entsprechende Barentschädigungen von Kirchgemeinden und andern Korporationen, welche auf einem besonderen Rechtstitel (Stiftung, Dienstbarkeit, Ausscheidungsvertrag, Pfrundabtretungsvertrag und dergleichen) beruhen, bleiben vorbehalten. Über Anstände hinsichtlich der Erfüllung der auf solchen Rechtstiteln beruhenden Verpflichtungen entscheidet,
-nach Anhörung der kirchlichen Oberbehörde, die nach dem Gesetz über die
-Verwaltungsrechtspflege1) zuständige Behörde.
-Art. 56 *
-
-…
-
-Art. 57 *
-Kirchensteuern
-1
-Die Kirchgemeinden sind berechtigt, nach Massgabe eines besonderen Gesetzes Kirchensteuern zu erheben.
+Die Zuordnung der Pfarrstellen richtet sich bis zum Erlass von eigenen Regelungen im landeskirchlichen Recht nach den Bestimmungen der Verordnung
+vom 28. Januar 2015 über die Zuordnung der vom Kanton besoldeten evangelisch-reformierten Pfarrstellen (EPZV)14) bzw. der Verordnung vom 28. Januar
+2015 über die Zuordnung der vom Kanton besoldeten römisch-katholischen
+Pfarrstellen (RPZV)15).
 2
 
-Die Kirchensteuer ist im Rahmen des kirchlichen Auftrages für die gesetzlichen Aufgaben der Kirchgemeinden und der betreffenden Landeskirchen sowie
-für Aufgaben zu verwenden, die nicht ausschliesslich dem Bund, dem Kanton
-oder den Gemeinden vorbehalten sind.
+Die Landeskirchen legen das für die Zuordnung zuständige Organ fest.
 
-1)
+Art. 41 Erste Beitragsperiode
+1
+In der ersten Beitragsperiode entsprechen die jährlichen Beiträge des
+Kantons an die jeweilige Landeskirche der Lohnsumme für die nach Artikel 38
+Absatz 1 und 3 übertragenen Arbeitsverhältnisse beim Inkrafttreten dieses Gesetzes und den durchschnittlichen Stellvertretungskosten.
+Art. 42 Änderungen von Erlassen
+1
+Folgende Erlasse werden geändert:
+a
+b
+c
+d
+e
+f
+g
+14)
+15)
 
-BSG 155.21
+Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG) (BSG 107.1),
+Datenschutzgesetz vom 19. Februar 1986 (KDSG) (BSG 152.04),
+Personalgesetz vom 16. September 2004 (PG) (BSG 153.01),
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)
+(BSG 155.21),
+Gemeindegesetz vom 16. März 1998 (GG) (BSG 170.11),
+Gesetz vom 28. Januar 1997 über die jüdischen Gemeinden (BSG
+410.51),
+Kirchensteuergesetz vom 16. März 1994 (KStG) (BSG 415.0),
+BSG 412.111
+BSG 412.112
 
 410.11
+h
+i
 
 14
 
-Art. 58 *
-Abgeltungen
+Staatsbeitragsgesetz vom 16. September 1992 (StBG) (BSG 641.1),
+Gesetz vom 11. Juni 2002 über das öffentliche Beschaffungswesen
+(ÖBG) (BSG 731.2).
+
+Art. 43 Aufhebung von Erlassen
 1
-Abgeltungen der Gemeinden für die Benützung von Eigentum der Kirchgemeinde wie kirchliche Gebäude, Orgeln, Glocken, Kirchenuhren, Kirchgemeindehäuser und dergleichen sind im Rahmen besonderer Vereinbarungen zu regeln. Kommt keine Verständigung über solche Abgeltungen zustande, verfügt
-der Regierungsstatthalter des Verwaltungskreises, dem die Kirchgemeinde angehört. *
-Art. 59
-Gemeindebeiträge an die Landeskirchen *
+Folgende Erlasse werden aufgehoben:
+a
+b
+c
+d
+
+Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen (Kirchengesetz, KG) (BSG 410.11),
+Dekret vom 11. Dezember 1985 über die Wahl der Abgeordneten in die
+evangelisch-reformierte Kirchensynode (BSG 410.211),
+Dekret vom 13. April 1877 betreffend das katholische Nationalbistum
+(BSG 410.41),
+Dekret vom 9. Februar 1982 über den Finanzausgleich unter den evangelisch-reformierten Kirchgemeinden des Kantons Bern (BSG 415.2).
+
+Art. 44 Inkrafttreten
 1
-Die Beiträge der Kirchgemeinden an die Landeskirchen sind nach der finanziellen Leistungsfähigkeit der Kirchgemeinden zu bemessen. Die Festsetzung
-und der Bezug dieser Beiträge sind Sache der Landeskirchen. *
+Dieses Gesetz tritt am 1. Januar 2020 in Kraft.
 2
 
-Streitigkeiten zwischen den Organen der Landeskirche und einer Kirchgemeinde über die Höhe der Leistungspflicht entscheidet das Verwaltungsgericht. *
+Der Regierungsrat setzt nach Anhören der betroffenen Landeskirchen den
+Zeitpunkt der Aufhebung der folgenden Dekrete fest:
+a
+
+Dekret vom 11. Dezember 1985 über die Wahl der Abgeordneten in die
+evangelisch-reformierte Kirchensynode (BSG 410.211),
+b
+Dekret vom 13. April 1877 betreffend das katholische Nationalbistum
+(BSG 410.41),
+c
+Dekret vom 9. Februar 1982 über den Finanzausgleich unter den evangelisch-reformierten Kirchgemeinden des Kantons Bern (BSG 415.2).
 3
+Der Regierungsrat kann einzelne Änderungen von Erlassen nach Artikel 42
+zu einem früheren Zeitpunkt als in Absatz 1 vorgesehen in Kraft setzen.
 
-Der Grosse Rat kann auf Begehren einer Landeskirche durch Dekret den Finanzausgleich unter deren Kirchgemeinden einführen. *
-Art. 59a * Staatsbeiträge
-1
-Der Kanton kann die Erfüllung für ihn besonders wichtiger Aufgaben der
-Landeskirchen mit Beiträgen unterstützen.
+Bern, 21. März 2018
 
-2 Zweiter Abschnitt
-2.1 Besondere Bestimmungen
-2.1.1 Die evangelisch-reformierte Landeskirche
-Art. 60
-Zugehörigkeit
-1
-Die evangelisch-reformierte Landeskirche bekennt sich nach ihrer kirchlichen
-Ordnung zum Evangelium Jesu Christi gemäss den Grundsätzen der Reformation. Sie ist ein Glied der allgemeinen christlichen Kirche und gehört mit den
-übrigen evangelischen Kirchen zum Schweizerischen evangelischen Kirchenbund.
-2
-
-Angehörige der evangelisch-reformierten Landeskirche sind alle Einwohner
-des Kantons Bern evangelischer Konfession, welche die in der kirchlichen Ordnung aufgestellten kirchlichen Erfordernisse erfüllen. Dabei ist die Freiheit der
-Lehrmeinung auf reformierter Grundlage zu wahren.
+Im Namen des Grossen Rates
+Die Präsidentin: Zybach
+Der Generalsekretär: Trees
 
 15
-3
 
 410.11
 
-Vorbehalten bleiben die Bestimmungen von Artikel 6.
-
-Art. 61
-Kirchengebiet
-1
-Das Kirchengebiet der evangelisch-reformierten Landeskirche umfasst die zu
-ihr gehörenden Kirchgemeinden des Kantons Bern sowie die solothurnischen
-reformierten Pfarrgemeinden nach den Bestimmungen der Übereinkunft vom
-23. Dezember 1958 zwischen den Ständen Bern und Solothurn 1) und seitherigen Ergänzungen. *
-2
-
-Für die kirchlichen Verhältnisse der gemischten Kirchgemeinden Ferenbalm,
-Kerzers und Murten wird die Übereinkunft vom 22. Januar/6. Februar 1889 mit
-dem Stande Freiburg2) vorbehalten.
-3
-
-Die evangelisch-reformierte Landeskirche kann mit Kirchen anderer Kantone
-einen Synodalverband bilden. Der Synodalverband ist eine Körperschaft des
-öffentlichen Rechts, sofern nicht eine abweichende Regelung getroffen wird. *
-Art. 62
-Kirchliche Bezirke
-1
-Das Kirchengebiet wird in kirchliche Bezirke gegliedert. Für jeden solchen Bezirk besteht eine Bezirkssynode.
-2
-
-Das Gebiet eines Synodalverbandes gemäss Artikel 61 Absatz 3 wird ohne
-Rücksicht auf das Gebiet der Landeskirche in Bezirke eingeteilt. Diese können
-mit jenen der Landeskirche zusammenfallen. *
-3
-
-Rechtspersönlichkeit erlangt der Bezirk durch Beschluss einer Mehrheit der
-Kirchgemeinden, wenn diese gleichzeitig die Mehrheit der Kirchenmitglieder
-des Bezirks umfassen (Art. 2 Abs. 3). *
-4
-
-Die kantonale Kirchensynode erlässt die nähern Bestimmungen über die Umschreibung der kirchlichen Bezirke sowie über die Zusammensetzung und den
-Tätigkeitsbereich der Bezirkssynoden.
-5
-
-Der kirchliche Bezirk mit Rechtspersönlichkeit legt die von ihm zu erfüllenden
-Aufgaben im Organisationsreglement fest. Aufgaben, die über die von der Kirchensynode festgelegten hinausgehen (Abs. 4), bedürfen der Zustimmung der
-Mehrheit aller Kirchgemeinden. *
-
-1)
-2)
-
-BSG 411.232.12
-BSG 411.231.91
+Auszug aus dem Protokoll des Regierungsrates vom 29. August 2018
+Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Gesetz über
+die bernischen Landeskirchen (Landeskirchengesetz, LKG) innerhalb der festgesetzten Frist kein Gebrauch gemacht worden ist.
+Das Gesetz ist in die Bernische Amtliche Gesetzessammlung aufzunehmen.
+Für getreuen Protokollauszug
+Der Staatsschreiber: Auer
+RRB Nr. 910 vom 29. August 2018:
+Die vom Grossen Rat am 21. März 2018 beschlossenen nachfolgend aufgeführten indirekten Änderungen und Aufhebungen treten wie folgt in Kraft:
+a am 1. Oktober 2018:
+Ziffer II (Änderung des Gemeindegesetzes vom 16. März 1998 [GG; BSG
+170.11], wobei die Änderung der Art. 126 Abs. 1 und 2 sowie 129 Abs. 1 erst
+ab dem 1. Januar 2020 anwendbar sind),
+Ziffer II (Änderung des Gesetzes vom 28. Januar 1997 über die jüdischen
+Gemeinden [BSG 410.51]).
+b am 1. Januar 2020:
+Ziffer III (Aufhebung des Dekrets vom 13. April 1877 betreffend das katholische
+Nationalbistum [BSG 410.41] und des Dekrets vom 9. Februar 1982 über den
+Finanzausgleich unter den evangelisch-reformierten Kirchgemeinden des
+Kantons Bern [BSG 415.2]).
+c Über die Aufhebung des Dekrets vom 11. Dezember 1985 über die Wahl der
+Abgeordneten in die evangelisch-reformierte Kirchensynode (BSG 410.211)
+wird der Regierungsrat gestützt auf Artikel 44 Absatz 2 des Landeskirchengesetzes nach Anhören der evangelisch-reformierten Landeskirche zu einem
+späteren Zeitpunkt separat entscheiden.
 
 410.11
 
 16
 
-Art. 63 *
-Kirchensynode
-1
-Oberste Vertretung der evangelisch-reformierten Landeskirche ist die kantonale Kirchensynode. Sie wird jeweils auf eine Amtsdauer von vier Jahren durch
-die in kirchlichen Angelegenheiten Stimmberechtigten gewählt.
-2
+Änderungstabelle - nach Beschluss
+Beschluss
+21.03.2018
 
-Wählbar in die Kirchensynode sind alle in kirchlichen Angelegenheiten Stimmberechtigten. *
-3
+Inkrafttreten
+01.01.2020
 
-Können bei einer Erneuerungswahl nicht alle Sitze besetzt werden oder
-scheiden Mitglieder der Kirchensynode während der Amtsdauer aus, kann das
-zuständige Organ der Landeskirche eine Nach- oder Ersatzwahl vornehmen.
-Die Kirchensynode bezeichnet das zuständige Organ und regelt das Verfahren. *
-Art. 64 *
-Wahlkreise, Wahlverfahren
-1
-Die kirchlichen Bezirke gemäss Artikel 62 Absatz 1 gelten als Wahlkreise für
-die Wahl der Abgeordneten in die Kirchensynode; vorbehalten bleiben die Bestimmungen der Übereinkunft vom 23. Dezember 1958 zwischen den Ständen
-Bern und Solothurn1) mit den seitherigen Ergänzungen.
-2
+Element
+Erlass
 
-Das Wahlverfahren wird durch Dekret des Grossen Rates geordnet. Die
-Synode entscheidet kantonal letztinstanzlich über Beschwerden gegen die
-Wahl von Abgeordneten. *
-Art. 65 *
-Synodalrat
-1
-Oberste Vollzugs-, Aufsichts- und Verwaltungsbehörde der evangelisch-reformierten Landeskirche ist der Synodalrat. *
-2
+Änderung
+Erstfassung
 
-Seine Mitglieder sind von der kantonalen Kirchensynode frei aus der Zahl der
-in kirchlichen Angelegenheiten Stimmberechtigten zu wählen. Sie können nicht
-zugleich Mitglieder der Kirchensynode sein, haben darin aber beratende Stimme. *
-3
-
-Wo in gesetzlichen Erlassen von der kirchlichen Oberbehörde die Rede ist, ist
-dies für die evangelisch-reformierte Kirche der Synodalrat.
-Art. 66
-Zuständigkeit
-1
-Die Zuständigkeit der kantonalen Kirchensynode und des Synodalrates erstreckt sich auf folgende Gebiete:
-1.
-1)
-
-Ordnung aller innern Angelegenheiten der evangelisch-reformierten
-Landeskirche.
-BSG 411.232.12
+BAG-Fundstelle
+18-062
 
 17
 
 410.11
 
-2.
-
-Antragstellung und Vorberatung in äussern Kirchenangelegenheiten. Dieses Recht wird ausgeübt:
-a
-von der Kirchensynode, wenn es sich um den Erlass oder die Abänderung allgemein verbindlicher staatlicher Erlasse auf kirchlichem
-Gebiet handelt;
-b
-vom Synodalrat in allen andern, namentlich in allen Verwaltungsangelegenheiten.
-
-Art. 67
-Kirchenverfassung und Volksrechte
-1
-Die kantonale Kirchensynode erlässt auf Grund der kantonalen Gesetzgebung und zur Ordnung der innern kirchlichen Angelegenheiten eine Kirchenverfassung sowie die dazu gehörenden Ausführungsverordnungen. Den Kirchgemeinden ist die Möglichkeit zu geben, auf begründetes Gesuch hin von der
-Einhaltung von Erlassen der kantonalen Kirchensynode oder des Synodalrates
-entbunden zu werden. Die Kirchenverfassung und ihre Abänderungen sind der
-Abstimmung der kirchlich Stimmberechtigten der evangelisch-reformierten
-Landeskirche zu unterbreiten.
-2
-
-Erlasse und Beschlüsse der Kirchensynode, welche die innern Angelegenheiten der Landeskirche betreffen und die nicht nach den Bestimmungen der Kirchenverfassung selber in die endgültige Zuständigkeit der Kirchensynode fallen, sind auf Begehren einer in der Kirchenverfassung festzusetzenden Zahl
-von kirchlich Stimmberechtigten oder Kirchgemeinden der Abstimmung der
-kirchlich Stimmberechtigten zu unterstellen (Referendum).
-3
-
-Einer in der Kirchenverfassung festzusetzenden Anzahl von kirchlich Stimmberechtigten oder Kirchgemeinden steht das Recht zu, bei der Kirchensynode
-den Erlass, die Aufhebung oder Abänderung eines der innern Angelegenheiten
-der Kirche betreffenden Erlasses oder Beschlusses zu beantragen (Vorschlagsrecht). Solche Begehren können in der Form der einfachen Anregung
-oder des ausgearbeiteten Entwurfes gestellt werden.
-4
-
-Das Verfahren über die Anwendung des Referendums, die Anordnung von
-Abstimmungen und die Ausübung des Vorschlagsrechtes wird durch die Kirchensynode geordnet.
-
-2.1.2 Die römisch-katholische Landeskirche
-Art. 68
-Zugehörigkeit
-1
-Angehörige der römisch-katholischen Landeskirche sind alle Einwohner des
-Kantons Bern, welche die für diese Kirche geltenden kirchlichen Erfordernisse
-erfüllen. Vorbehalten bleiben die Bestimmungen von Artikel 6.
-
-410.11
-
-18
-
-Art. 69
-Stellung zum Bistum Basel
-1
-Der römisch-katholische Teil der Bevölkerung des Kantons Bern ist dem Bistum Basel zugeteilt.
-2
-
-Die daherigen Verhältnisse werden geordnet durch die Übereinkunft vom 26.
-März 1828 wegen der Herstellung und neuen Umschreibung des Bistums Basel1) diejenige der hohen Stände Luzern, Bern, Solothurn und Zug vom 28.
-März/24. April/2. Mai 1828 für die Organisation des Bistums Basel 2) die Übereinkunft vom 11./12. Juni 1864/28. Juli 1865 betreffend die Einverleibung des
-alten Kantonsteils Bern in das Bistum Basel 3) sowie alle seither ergangenen, in
-Kraft stehenden Beschlüsse der Diözesankonferenz des Bistums Basel, soweit
-ihnen der Kanton Bern zugestimmt hat.
-3
-
-Die Vertretung des Staates in der Diözesankonferenz des Bistums Basel wird
-durch den Regierungsrat geordnet.
-Art. 70 *
-Kirchensynode
-1
-Oberste Vertretung der römisch-katholischen Landeskirche ist die kantonale
-Synode. Sie wird jeweils auf eine Amtsdauer von vier Jahren von den gemäss
-Artikel 15 Stimmberechtigten gewählt.
-2
-
-Wählbar in die Synode sind alle in kirchlichen Angelegenheiten Stimmberechtigten, die im Kirchengebiet der römisch-katholischen Landeskirche wohnhaft
-sind.
-Art. 71 *
-Kirchengebiet, Wahlverfahren
-1
-Das Wahlverfahren für die Abgeordneten in die Synode wird in der Kirchenverfassung umschrieben.
-2
-
-Es richtet sich nach demokratischen Grundsätzen.
-
-Art. 71a * Synodalrat; kirchliche Oberbehörde
-1
-Oberste Vollzugs-, Aufsichts- und Verwaltungsbehörde der römisch-katholischen Landeskirche ist der Synodalrat.
-2
-
-Wo in gesetzlichen Erlassen eine Mitwirkung der kirchlichen Oberbehörde
-vorgesehen ist, ist dies für die römisch-katholische Landeskirche der Bischof
-von Basel.
-
-1)
-2)
-3)
-
-BSG 410.331
-BSG 410.332
-BSG 410.334
-
-19
-
-410.11
-
-Art. 72 *
-Kirchenverfassung und Volksrechte
-1
-Die kantonale Synode erlässt aufgrund der kantonalen Gesetzgebung und zur
-Ordnung der kirchlichen Angelegenheiten eine Kirchenverfassung sowie die
-dazugehörenden Ausführungsverordnungen (Art. 78 a bleibt vorbehalten). Die
-Kirchenverfassung sowie ihre Abänderungen sind der Abstimmung der kirchlich
-Stimmberechtigten zu unterbreiten.
-2
-
-Erlasse und Beschlüsse der kantonalen Synode, welche die Angelegenheiten
-der römisch-katholischen Landeskirche betreffen, und die nicht nach den Bestimmungen der Kirchenverfassung selber in die endgültige Zuständigkeit der
-kantonalen Synode fallen, sind auf Begehren einer in der Kirchenverfassung
-festzusetzenden Zahl von kirchlich Stimmberechtigten oder Kirchgemeinden
-der Abstimmung der kirchlich Stimmberechtigten zu unterstellen (Referendum).
-3
-
-Einer in der Kirchenverfassung festzusetzenden Zahl von kirchlich Stimmberechtigten oder Kirchgemeinden steht das Recht zu, bei der kantonalen Synode den Erlass, die Aufhebung oder Abänderung eines die Angelegenheiten der
-römisch-katholischen Landeskirche betreffenden Erlasses oder Beschlusses zu
-beantragen (Vorschlagsrecht). Solche Begehren können in der Form der einfachen Anregung oder des ausgearbeiteten Entwurfs gestellt werden.
-4
-
-Das Verfahren über die Anwendung des Referendums, die Anordnung von
-Abstimmungen und die Ausübung des Vorschlagsrechtes werden durch die
-kantonale Synode geordnet.
-Art. 72a * Antrags- und Vorberatungsrecht
-1
-Die Kirchenverfassung bestimmt, wem das Antrags- und Vorberatungsrecht in
-römisch-katholischen Kirchensachen, soweit diese in den Bereich der Staatsbehörden fallen, zusteht. Dieses Recht kann von der kantonalen Synode oder
-vom Synodalrat ausgeübt werden.
-
-2.1.3 Die christkatholische Landeskirche
-Art. 73 *
-Zugehörigkeit
-1
-Angehörige der christkatholischen Landeskirche sind alle Einwohner des
-Kantons Bern, welche die von dieser Landeskirche aufgestellten kirchlichen Erfordernisse erfüllen. Vorbehalten bleiben die Bestimmungen von Artikel 6.
-Art. 74
-Organisation
-1
-Die inneren Angelegenheiten der christkatholischen Kirche werden nach
-Massgabe ihrer Verfassung verwaltet.
-
-410.11
-
-20
-
-Art. 75
-Christkatholische Kommission
-1
-Das Antrags- und Vorberatungsrecht in christkatholischen Kirchensachen, soweit diese in den Bereich der Staatsbehörden fallen, steht der christkatholischen Kommission zu.
-2
-
-…*
-
-3
-
-Die Organisation der Kommission wird durch die Kirchenverfassung geordnet. *
-Art. 76
-Kirchliche Oberbehörde
-1
-Wo in gesetzlichen Erlassen eine Mitwirkung der kirchlichen Oberbehörde
-vorgesehen ist, ist dies für die christkatholische Landeskirche der Bischof der
-christkatholischen Kirche der Schweiz.
-
-2.2 Schluss- und Übergangsbestimmungen
-Art. 77
-Kirchendienst in Diasporagemeinden
-1
-Den in den bernischen Kirchendienst aufgenommenen Geistlichen wird der
-Dienst in ausserkantonalen Diasporagemeinden für die Festsetzung ihrer Besoldung in vollem Umfang angerechnet.
-2
-
-…*
-
-Art. 78 *
-Leibgeding an römisch-katholische Geistliche
-1
-Für römisch-katholische Geistliche, die das 60. Altersjahr überschritten und
-auf den Beitritt in die Versicherungskasse der bernischen Staatsverwaltung
-verzichtet haben, finden die Bestimmungen des Gesetzes vom 11. Juni 1922
-betreffend die Pensionierung der Geistlichen1) weiterhin Anwendung.
-Art. 78a * Erste Verfassung der römisch-katholischen Landeskirche
-1
-Die erstmalige Ausarbeitung der Verfassung der römisch-katholischen
-Landeskirche sowie die Regelung der Abstimmung über deren Annahme ist
-Sache der bisherigen römisch-katholischen Kommission.
-Art. 79
-Reglemente der Kirchgemeinden
-1
-Die Kirchgemeinden haben ihre Reglemente innert einer Frist von drei Jahren
-diesem Gesetz anzupassen und zur Genehmigung durch den Regierungsrat
-vorzulegen.
-1)
-
-Überholt
-
-21
-
-410.11
-
-Art. 79a * Beendigung der Amtsdauer
-1
-Die im Zeitpunkt des Inkrafttretens von Artikel 33 a laufenden Amtsdauern
-können zu Ende geführt werden. Dabei treten jedoch die gemäss Artikel 32 Absatz 1 gewählten Geistlichen und die Hilfsgeistlichen spätestens am Ende des
-Jahres, in dem sie das 70. Altersjahr vollenden, zurück.
-Art. 80
-Inkrafttreten des Gesetzes. Aufhebung von Erlassen
-1
-Dieses Gesetz tritt nach Annahme durch das Volk auf den 1. Januar 1946 in
-Kraft. Auf diesen Zeitpunkt werden aufgehoben:
-1.
-
-das Gesetz vom 18. Januar 1874 über die Organisation des Kirchenwesens im Kanton Bern;
-2. das Gesetz vom 3. November 1929 über die Pfarrwahlen und die Erweiterung des kirchlichen Frauenstimmrechtes;
-3. alle mit dem neuen Gesetz im Widerspruch stehenden Erlasse und Vorschriften.
-2
-Die evangelisch-reformierte Kirchensynode ist auf den Ablauf der gegenwärtigen Amtsdauer neu zu wählen.
-3
-
-Der Regierungsrat erlässt die notwendigen Vollziehungsverordnungen.
-
-T1 Übergangsbestimmungen der Änderung vom 12.09.1995 *
-Art. T1-1 *
-1
-Bis zum Inkrafttreten einer Regelung des Stimmrechts (Art. 15) durch die
-Landeskirchen sind in kirchlichen Angelegenheiten stimmberechtigt die seit drei
-Monaten in der Kirchgemeinde wohnhaften, in kantonalen Angelegenheiten
-stimmberechtigten Männer und Frauen, die der betreffenden Landeskirche angehören.
-2
-
-Die bei Inkrafttreten dieser Änderung bestehenden Pfarrstellen gemäss Artikel
-19 Absatz 1 werden durch Beschluss des Grossen Rates festgelegt.
-3
-
-a
-b
-
-Die erste einheitliche Amtsperiode für alle Geistlichen, gemäss Artikel 32,
-beginnt am 1. Januar 2002.
-Wiederwahlen, die vor dem 1. Januar 2002 fällig werden, sind bis zum
-Beginn der ersten einheitlichen Amtsperiode zu befristen.
-
-410.11
-
-22
-
-4
-
-Gemeindezulagen an Geistliche dürfen höchstens noch in dem Umfange
-gewährt werden, als das mit dem Inkrafttreten dieser Änderung bestehende
-Gehaltsmaximum der zustehenden Lohnklasse nicht überschritten wird, längstens jedoch bis zum 31. Dezember 2001.
-5
-
-Kirchgemeinden, denen der Kanton innerhalb der letzten 20 Jahre Loskaufzahlungen für die Naturalienleistungspflicht geleistet hat, haben diese im Verhältnis der noch nicht abgelaufenen 20 Jahre zurückzuerstatten.
-6
-
-Die Wahl der Abgeordneten in die römisch-katholische Kirchensynode richtet
-sich bis zum Erlass einer Regelung in der Kirchenverfassung (Art. 71), längstens aber bis zum 31. Dezember 2001, nach den Bestimmungen des Dekrets
-vom 31. August 1981 über die Wahl der Abgeordneten in die römisch-katholische Kirchensynode.
-
-T2 Übergangsbestimmung der Änderung vom 05.04.2011 *
-Art. T2-1 *
-1
-Für Inhaberinnen und Inhaber von Pfarrstellen, welche bis zum 31. Dezember
-2013 gewählt sind, entscheidet der Kirchgemeinderat bis zum 30. Juni 2013
-über die Weiterführung der Anstellung ab 1. Januar 2014 gemäss den Bestimmungen dieses Gesetzes. Bei Weiterführung der Anstellung ist die Genehmigung durch die Kirchgemeindeversammlung nicht erforderlich. Sollte der Kirchgemeinderat das Arbeitsverhältnis nicht weiterführen wollen, hat er gemäss
-den Bestimmungen von Artikel 34 und 34a KG vorzugehen.
-
-Bern, 24. Januar 1945
-
-Im Namen des Grossen Rates
-Der Präsident: Meyer
-Der Staatsschreiber: Schneider
-
-23
-
-410.11
-
-Änderungstabelle - nach Beschluss
-Beschluss
-06.05.1945
-28.02.1965
-28.02.1965
-28.02.1965
-29.09.1968
-29.09.1968
-07.06.1970
-07.06.1970
-04.05.1976
-04.05.1976
-04.05.1976
-04.05.1976
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-04.12.1983
-09.12.1985
-09.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-11.12.1985
-
-Inkrafttreten
-01.01.1946
-01.04.1965
-01.04.1965
-01.04.1965
-01.01.1969
-01.01.1969
-01.01.1971
-01.01.1971
-01.10.1976
-01.10.1976
-01.10.1976
-01.10.1976
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-01.09.1984
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-01.07.1986
-
-Element
-Erlass
-Art. 22
-Art. 26
-Art. 30a
-Art. 56
-Art. 58
-Art. 23 Abs. 1
-Art. 52
-Art. 36
-Art. 56
-Art. 58
-Art. 65
-Art. 4
-Art. 7 Abs. 2
-Art. 15
-Art. 16
-Art. 20 Abs. 3
-Art. 23 Abs. 2
-Art. 61 Abs. 3
-Art. 62 Abs. 2
-Art. 65 Abs. 1
-Art. 65 Abs. 2
-Art. 70
-Art. 71
-Art. 71a
-Art. 72
-Art. 72a
-Art. 78a
-Art. 15
-Art. 33a
-Art. 79a
-Art. 10 Abs. 2
-Art. 27
-Art. 29
-Art. 30 Abs. 1
-Art. 30a Abs. 1
-Art. 54
-Art. 61 Abs. 1
-Art. 63
-Art. 64
-Art. 77 Abs. 2
-Art. 78
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-
-BAG-Fundstelle
-1945 d 81 | f 93
-1965 d 45 | f 41
-1965 d 45 | f 41
-1965 d 45 | f 41
-1968 d 204 | f 195
-1968 d 204 | f 195
-1970 d 207 | f 218
-1970 d 207 | f 218
-1976 d 95 | f 90
-1976 d 95 | f 90
-1976 d 95 | f 90
-1976 d 95 | f 90
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1983 d 323 | f 335
-1986 d 38 | f 42
-1986 d 38 | f 42
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-1986 d 40 | f 44
-
-410.11
-Beschluss
-26.11.1989
-17.09.1992
-17.09.1992
-17.09.1992
-17.09.1992
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-23.06.1993
-10.11.1993
-10.11.1993
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-
-24
-Inkrafttreten
-01.01.1990
-15.12.1992
-15.12.1992
-15.12.1992
-15.12.1992
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.1997
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-
-Element
-Art. 15
-Art. 11
-Art. 23 Abs. 1
-Art. 52
-Art. 55
-Art. 8 Abs. 3
-Art. 10 Abs. 2
-Art. 12
-Art. 13
-Art. 33
-Art. 34
-Art. 42
-Art. 50
-Art. 52
-Art. 53
-Art. 6 Abs. 3
-Art. 23 Abs. 1
-Erlasstitel
-Ingress
-Art. 1 Abs. 1
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 3 Abs. 2
-Art. 3 Abs. 3
-Art. 4
-Art. 5
-Art. 6 Abs. 4
-Art. 7 Abs. 1
-Art. 7 Abs. 3
-Art. 8 Abs. 1
-Art. 15
-Art. 19 Abs. 1
-Art. 19 Abs. 2
-Art. 19a
-Art. 24
-Art. 24 Abs. 1, 3.
-Art. 25
-Art. 27
-Art. 28
-Art. 29
-Art. 30 Abs. 1
-Art. 30 Abs. 2
-Art. 30 Abs. 3
-Art. 31
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-
-BAG-Fundstelle
-1989 d 449 | f 463
-1992 d 332 | f 316
-1992 d 332 | f 316
-1992 d 332 | f 316
-1992 d 332 | f 316
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 425 | f 445
-1993 d 696 | f 714
-1993 d 696 | f 714
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-
-25
-Beschluss
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1996
-
-410.11
-Inkrafttreten
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.1997
-01.01.1997
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-
-Element
-Art. 32 Abs. 2
-Art. 32 Abs. 3
-Art. 32 Abs. 4
-Art. 32 Abs. 5
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 50
-Art. 51
-Art. 52
-Art. 53
-Titel 1.5
-Art. 54
-Art. 54
-Art. 54a
-Art. 56
-Art. 57
-Art. 58
-Art. 59
-Art. 59 Abs. 1
-Art. 59 Abs. 2
-Art. 59 Abs. 3
-Art. 59a
-Art. 62 Abs. 3
-Art. 62 Abs. 5
-Art. 63 Abs. 2
-Art. 63 Abs. 3
-Art. 71
-Art. 73
-Art. 75 Abs. 2
-Art. 75 Abs. 3
-Titel T1
-Art. T1-1
-Art. 8 Abs. 2
-
-Änderung
-geändert
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-
-BAG-Fundstelle
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-
-410.11
-Beschluss
-19.04.2004
-16.09.2004
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-23.02.2005
-28.03.2006
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-29.10.2008
-24.03.2010
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-
-26
-Inkrafttreten
-01.01.2005
-01.07.2005
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2010
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.11.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Element
-Art. 54a
-Art. 29
-Art. 11
-Art. 11
-Art. 19a Abs. 1
-Art. 19a Abs. 3
-Art. 19a Abs. 4
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 20 Abs. 4
-Art. 21
-Art. 21
-Art. 22
-Art. 22
-Art. 26 Abs. 1
-Art. 30 Abs. 2
-Art. 32
-Art. 32 Abs. 2
-Art. 56
-Art. 58 Abs. 1
-Art. 33
-Art. 53
-Art. 53
-Art. 64 Abs. 2
-Art. 33
-Art. 8 Abs. 2
-Erlasstitel
-Art. 16 Abs. 1
-Art. 26
-Art. 26 Abs. 1
-Art. 29
-Art. 30
-Art. 30 Abs. 1
-Art. 30 Abs. 4
-Titel 1.4
-Art. 31
-Art. 31
-Art. 32
-Art. 32 Abs. 1
-Art. 32 Abs. 2
-Art. 32 Abs. 4
-Art. 32 Abs. 5
-Art. 33
-Art. 33
-Art. 33a
-
-Änderung
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-Titel geändert
-
-BAG-Fundstelle
-04-72
-05-45
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-05-107
-08-134 | 09-90
-08-109
-08-109
-08-109
-08-109
-08-123
-10-75
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-
-27
-Beschluss
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-04.09.2012
-04.09.2012
-23.09.2012
-23.09.2012
-
-410.11
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2013
-
-Element
-Art. 33a Abs. 2
-Art. 33a Abs. 3
-Art. 34
-Art. 34
-Art. 34a
-Art. 35
-Art. 35
-Art. 51
-Art. 54a
-Titel T2
-Art. T2-1
-Art. 63
-Art. 63 Abs. 3
-Art. 3a
-Art. 8 Abs. 2
-
-Änderung
-geändert
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-
-BAG-Fundstelle
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-11-95
-13-12
-13-12
-12-83
-12-83
-
-410.11
-
-28
-
 Änderungstabelle - nach Artikel
 Element
 Erlass
-Erlasstitel
-Erlasstitel
-Ingress
-Art. 1 Abs. 1
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 3 Abs. 2
-Art. 3 Abs. 3
-Art. 3a
-Art. 4
-Art. 4
-Art. 5
-Art. 6 Abs. 3
-Art. 6 Abs. 4
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 8 Abs. 2
-Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 10 Abs. 2
-Art. 10 Abs. 2
-Art. 11
-Art. 11
-Art. 11
-Art. 12
-Art. 13
-Art. 15
-Art. 15
-Art. 15
-Art. 15
-Art. 16
-Art. 16 Abs. 1
-Art. 19 Abs. 1
-Art. 19 Abs. 2
-Art. 19a
-Art. 19a Abs. 1
-Art. 19a Abs. 3
 
 Beschluss
-06.05.1945
-12.09.1995
-05.04.2011
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-23.09.2012
-05.11.1980
-12.09.1995
-12.09.1995
-10.11.1993
-12.09.1995
-12.09.1995
-05.11.1980
-12.09.1995
-12.09.1995
-12.09.1996
-24.03.2010
-23.09.2012
-23.06.1993
-11.12.1985
-23.06.1993
-17.09.1992
-23.02.2005
-23.02.2005
-23.06.1993
-23.06.1993
-05.11.1980
-04.12.1983
-26.11.1989
-12.09.1995
-05.11.1980
-05.04.2011
-12.09.1995
-12.09.1995
-12.09.1995
-23.02.2005
-23.02.2005
+21.03.2018
 
 Inkrafttreten
-01.01.1946
-01.07.1996
-01.01.2012
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.2013
-01.05.1981
-01.07.1996
-01.07.1996
-01.01.1994
-01.07.1996
-01.07.1996
-01.05.1981
-01.07.1996
-01.07.1996
-01.07.1996
-01.11.2010
-01.01.2013
-01.01.1994
-01.07.1986
-01.01.1994
-15.12.1992
-01.01.2006
-01.01.2006
-01.01.1994
-01.01.1994
-01.05.1981
-01.09.1984
-01.01.1990
-01.07.1996
-01.05.1981
-01.01.2012
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.2006
-01.01.2006
+01.01.2020
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
-1945 d 81 | f 93
-96-26
-11-95
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-12-83
-1980 d 243 | f 245
-96-26
-96-26
-1993 d 696 | f 714
-96-26
-96-26
-1980 d 243 | f 245
-96-26
-96-26
-96-26
-10-75
-12-83
-1993 d 425 | f 445
-1986 d 40 | f 44
-1993 d 425 | f 445
-1992 d 332 | f 316
-05-107
-05-107
-1993 d 425 | f 445
-1993 d 425 | f 445
-1980 d 243 | f 245
-1983 d 323 | f 335
-1989 d 449 | f 463
-96-26
-1980 d 243 | f 245
-11-95
-96-26
-96-26
-96-26
-05-107
-05-107
-
-29
-Element
-Art. 19a Abs. 4
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 20 Abs. 3
-Art. 20 Abs. 4
-Art. 21
-Art. 21
-Art. 22
-Art. 22
-Art. 22
-Art. 23 Abs. 1
-Art. 23 Abs. 1
-Art. 23 Abs. 1
-Art. 23 Abs. 2
-Art. 24
-Art. 24 Abs. 1, 3.
-Art. 25
-Art. 26
-Art. 26
-Art. 26 Abs. 1
-Art. 26 Abs. 1
-Art. 27
-Art. 27
-Art. 28
-Art. 29
-Art. 29
-Art. 29
-Art. 29
-Art. 30
-Art. 30 Abs. 1
-Art. 30 Abs. 1
-Art. 30 Abs. 1
-Art. 30 Abs. 2
-Art. 30 Abs. 2
-Art. 30 Abs. 3
-Art. 30 Abs. 4
-Art. 30a
-Art. 30a Abs. 1
-Titel 1.4
-Art. 31
-Art. 31
-Art. 31
-Art. 32
-Art. 32
-Art. 32 Abs. 1
-
-410.11
-Beschluss
-23.02.2005
-23.02.2005
-23.02.2005
-05.11.1980
-23.02.2005
-23.02.2005
-23.02.2005
-28.02.1965
-23.02.2005
-23.02.2005
-07.06.1970
-17.09.1992
-10.11.1993
-05.11.1980
-12.09.1995
-12.09.1995
-12.09.1995
-28.02.1965
-05.04.2011
-23.02.2005
-05.04.2011
-11.12.1985
-12.09.1995
-12.09.1995
-11.12.1985
-12.09.1995
-16.09.2004
-05.04.2011
-05.04.2011
-11.12.1985
-12.09.1995
-05.04.2011
-12.09.1995
-23.02.2005
-12.09.1995
-05.04.2011
-28.02.1965
-11.12.1985
-05.04.2011
-12.09.1995
-05.04.2011
-05.04.2011
-23.02.2005
-05.04.2011
-05.04.2011
-
-Inkrafttreten
-01.01.2006
-01.01.2006
-01.01.2006
-01.05.1981
-01.01.2006
-01.01.2006
-01.01.2006
-01.04.1965
-01.01.2006
-01.01.2006
-01.01.1971
-15.12.1992
-01.01.1994
-01.05.1981
-01.07.1996
-01.07.1996
-01.07.1996
-01.04.1965
-01.01.2012
-01.01.2006
-01.01.2012
-01.07.1986
-01.07.1996
-01.07.1996
-01.07.1986
-01.01.1997
-01.07.2005
-01.01.2012
-01.01.2012
-01.07.1986
-01.07.1996
-01.01.2012
-01.07.1996
-01.01.2006
-01.07.1996
-01.01.2012
-01.04.1965
-01.07.1986
-01.01.2012
-01.07.1996
-01.01.2012
-01.01.2012
-01.01.2006
-01.01.2012
-01.01.2012
-
-Änderung
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-Titel geändert
-geändert
-
-BAG-Fundstelle
-05-107
-05-107
-05-107
-1980 d 243 | f 245
-05-107
-05-107
-05-107
-1965 d 45 | f 41
-05-107
-05-107
-1970 d 207 | f 218
-1992 d 332 | f 316
-1993 d 696 | f 714
-1980 d 243 | f 245
-96-26
-96-26
-96-26
-1965 d 45 | f 41
-11-95
-05-107
-11-95
-1986 d 40 | f 44
-96-26
-96-26
-1986 d 40 | f 44
-96-26
-05-45
-11-95
-11-95
-1986 d 40 | f 44
-96-26
-11-95
-96-26
-05-107
-96-26
-11-95
-1965 d 45 | f 41
-1986 d 40 | f 44
-11-95
-96-26
-11-95
-11-95
-05-107
-11-95
-11-95
-
-410.11
-Element
-Art. 32 Abs. 2
-Art. 32 Abs. 2
-Art. 32 Abs. 2
-Art. 32 Abs. 3
-Art. 32 Abs. 4
-Art. 32 Abs. 4
-Art. 32 Abs. 5
-Art. 32 Abs. 5
-Art. 33
-Art. 33
-Art. 33
-Art. 33
-Art. 33
-Art. 33a
-Art. 33a
-Art. 33a Abs. 2
-Art. 33a Abs. 3
-Art. 34
-Art. 34
-Art. 34
-Art. 34a
-Art. 35
-Art. 35
-Art. 36
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 50
-Art. 50
-Art. 51
-Art. 51
-Art. 52
-Art. 52
-
-30
-Beschluss
-12.09.1995
-23.02.2005
-05.04.2011
-12.09.1995
-12.09.1995
-05.04.2011
-12.09.1995
-05.04.2011
-23.06.1993
-10.04.2008
-29.10.2008
-05.04.2011
-05.04.2011
-09.12.1985
-05.04.2011
-05.04.2011
-05.04.2011
-23.06.1993
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-05.04.2011
-04.05.1976
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-23.06.1993
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-23.06.1993
-12.09.1995
-12.09.1995
-05.04.2011
-07.06.1970
-17.09.1992
-
-Inkrafttreten
-01.07.1996
-01.01.2006
-01.01.2012
-01.07.1996
-01.07.1996
-01.01.2012
-01.07.1996
-01.01.2012
-01.01.1994
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2012
-01.07.1986
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.1994
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.10.1976
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.1994
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.01.1994
-01.07.1996
-01.07.1996
-01.01.2012
-01.01.1971
-15.12.1992
-
-Änderung
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-
-BAG-Fundstelle
-96-26
-05-107
-11-95
-96-26
-96-26
-11-95
-96-26
-11-95
-1993 d 425 | f 445
-08-109
-08-123
-11-95
-11-95
-1986 d 38 | f 42
-11-95
-11-95
-11-95
-1993 d 425 | f 445
-11-95
-11-95
-11-95
-11-95
-11-95
-1976 d 95 | f 90
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-1993 d 425 | f 445
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-96-26
-1993 d 425 | f 445
-96-26
-96-26
-11-95
-1970 d 207 | f 218
-1992 d 332 | f 316
-
-31
-Element
-Art. 52
-Art. 52
-Art. 53
-Art. 53
-Art. 53
-Art. 53
-Titel 1.5
-Art. 54
-Art. 54
-Art. 54
-Art. 54a
-Art. 54a
-Art. 54a
-Art. 55
-Art. 56
-Art. 56
-Art. 56
-Art. 56
-Art. 57
-Art. 58
-Art. 58
-Art. 58
-Art. 58 Abs. 1
-Art. 59
-Art. 59 Abs. 1
-Art. 59 Abs. 2
-Art. 59 Abs. 3
-Art. 59a
-Art. 61 Abs. 1
-Art. 61 Abs. 3
-Art. 62 Abs. 2
-Art. 62 Abs. 3
-Art. 62 Abs. 5
-Art. 63
-Art. 63
-Art. 63 Abs. 2
-Art. 63 Abs. 3
-Art. 63 Abs. 3
-Art. 64
-Art. 64 Abs. 2
-Art. 65
-Art. 65 Abs. 1
-Art. 65 Abs. 2
-Art. 70
-Art. 71
-
-410.11
-Beschluss
-23.06.1993
-12.09.1995
-23.06.1993
-12.09.1995
-10.04.2008
-10.04.2008
-12.09.1995
-11.12.1985
-12.09.1995
-12.09.1995
-12.09.1995
-19.04.2004
-05.04.2011
-17.09.1992
-29.09.1968
-04.05.1976
-12.09.1995
-23.02.2005
-12.09.1995
-29.09.1968
-04.05.1976
-12.09.1995
-28.03.2006
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-12.09.1995
-11.12.1985
-05.11.1980
-05.11.1980
-12.09.1995
-12.09.1995
-11.12.1985
-04.09.2012
-12.09.1995
-12.09.1995
-04.09.2012
-11.12.1985
-10.04.2008
-04.05.1976
-05.11.1980
-05.11.1980
-05.11.1980
-05.11.1980
-
-Inkrafttreten
-01.01.1994
-01.07.1996
-01.01.1994
-01.07.1996
-01.01.2009
-01.01.2009
-01.07.1996
-01.07.1986
-01.01.1997
-01.01.1997
-01.07.1996
-01.01.2005
-01.01.2012
-15.12.1992
-01.01.1969
-01.10.1976
-01.07.1996
-01.01.2006
-01.07.1996
-01.01.1969
-01.10.1976
-01.07.1996
-01.01.2010
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1986
-01.05.1981
-01.05.1981
-01.07.1996
-01.07.1996
-01.07.1986
-01.01.2014
-01.07.1996
-01.07.1996
-01.01.2014
-01.07.1986
-01.01.2009
-01.10.1976
-01.05.1981
-01.05.1981
-01.05.1981
-01.05.1981
-
-Änderung
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-1993 d 425 | f 445
-96-26
-1993 d 425 | f 445
-96-26
-08-109
-08-109
-96-26
-1986 d 40 | f 44
-96-26
-96-26
-96-26
-04-72
-11-95
-1992 d 332 | f 316
-1968 d 204 | f 195
-1976 d 95 | f 90
-96-26
-05-107
-96-26
-1968 d 204 | f 195
-1976 d 95 | f 90
-96-26
-08-134 | 09-90
-96-26
-96-26
-96-26
-96-26
-96-26
-1986 d 40 | f 44
-1980 d 243 | f 245
-1980 d 243 | f 245
-96-26
-96-26
-1986 d 40 | f 44
-13-12
-96-26
-96-26
-13-12
-1986 d 40 | f 44
-08-109
-1976 d 95 | f 90
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-
-410.11
-Element
-Art. 71
-Art. 71a
-Art. 72
-Art. 72a
-Art. 73
-Art. 75 Abs. 2
-Art. 75 Abs. 3
-Art. 77 Abs. 2
-Art. 78
-Art. 78a
-Art. 79a
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-
-32
-Beschluss
-12.09.1995
-05.11.1980
-05.11.1980
-05.11.1980
-12.09.1995
-12.09.1995
-12.09.1995
-11.12.1985
-11.12.1985
-05.11.1980
-09.12.1985
-12.09.1995
-12.09.1995
-05.04.2011
-05.04.2011
-
-Inkrafttreten
-01.07.1996
-01.05.1981
-01.05.1981
-01.05.1981
-01.07.1996
-01.07.1996
-01.07.1996
-01.07.1986
-01.07.1986
-01.05.1981
-01.07.1986
-01.07.1996
-01.07.1996
-01.01.2012
-01.01.2012
-
-Änderung
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-96-26
-1980 d 243 | f 245
-1980 d 243 | f 245
-1980 d 243 | f 245
-96-26
-96-26
-96-26
-1986 d 40 | f 44
-1986 d 40 | f 44
-1980 d 243 | f 245
-1986 d 38 | f 42
-96-26
-96-26
-11-95
-11-95
+18-062
