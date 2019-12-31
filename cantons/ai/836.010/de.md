@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "836.010"
 title: "Verordnung über die Familienzulagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/836.010/versions/1343/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/836.010/versions/2146/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/764"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Familienzulagen
 
 (FZV)
 
-vom 20.10.2008 (Stand 01.01.2009)
+vom 20.10.2008 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -54,6 +54,10 @@ beschliesst:
 - a) den Durchführungsstellen über die massgebenden Verhältnisse wahrheitsgetreu und vollständig Auskunft erteilen;
 - b) den Durchführungsstellen Tatsachen, die den Anspruch auf Zulagen oder deren Berechtigung verändern, melden.
 
+###### Art. 4a \* Höhe der Familienzulagen
+
+<sup>1</sup> Die Kinder- und die Ausbildungszulage liegen je Fr. 30.-- pro Monat und Kind über den Mindestansätzen gemäss der Bundesgesetzgebung.
+
 # II. Kantonale Familienausgleichskasse
 
 ###### Art. 5 Kassenvorsteher
@@ -91,9 +95,11 @@ cGS -
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 20.10.2008 | 01.01.2009 | Erlass | Erstfassung | - |
+| 21.10.2019 | 01.01.2020 | Art. 4a | eingefügt | 2019-35 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 20.10.2008 | 01.01.2009 | Erstfassung | - |
+| Art. 4a | 21.10.2019 | 01.01.2020 | eingefügt | 2019-35 |
