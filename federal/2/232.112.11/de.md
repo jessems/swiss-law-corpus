@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Verordnung des WBF vom 15. November 2016 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV-WBF)"
 short: "HasLV-WBF"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Herkunftsangaben für Lebensmittel
 232.112.11
 
 (HasLV-WBF)
-vom 15. November 2016 (Stand am 1. Januar 2019)
+vom 15. November 2016 (Stand am 1. Januar 2020)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 gestützt auf die Artikel 8 und 9 Absatz 1 der Verordnung vom 2. September 20151
@@ -78,6 +78,18 @@ Für die Verwendung in Schmelzkäse für Käsezubereitungen.
 
 31.12.2020
 
+Dinkelmehl
+für Getreidebeikost
+
+Gehalt an Mykotoxinen gemäss der Kontaminantenverordnung vom 16. Dezember 20164 (VHK) für Getreidebeikost
+und andere Beikost für Säuglinge und Kleinkinder.
+Für die Verwendung in Getreidebeikost für Säuglinge und
+Kleinkinder gemäss 2. Kapitel 3. Abschnitt der Verordnung
+des EDI vom 16. Dezember 20165 über Lebensmittel
+für Personen mit besonderem Ernährungsbedarf (VLBE).
+
+31.12.2020
+
 Fruchtkonzentrate aus Aprikosen, Brombeeren, Erdbeeren,
 Kirschen,
 Sauerkirschen,
@@ -101,11 +113,11 @@ Lebensmitteln
 Speisegelatine aus Rohmaterial vom Rind und Schwein
 31.12.2020
 gemäss Art. 11 und 12 der Verordnung des EDI vom
-4
+6
 16. Dezember 2016 über Lebensmittel tierischer Herkunft
 (VLtH);
 Gelfestigkeit (Bloom): 100–270 g nach den Official Methods
-of Analysis of AOAC International von 20165;
+of Analysis of AOAC International von 20167;
 Für die Verwendung in Gummibären und weiteren Gummiprodukten mit einem Gelatineanteil von 4–12 %.
 
 Glacierpulver
@@ -115,26 +127,24 @@ Glacierpulver bestehend aus Zucker, Glukosesirup, Butter,
 Honig, Vollmilchpulver, Emulgatoren. Für die Verwendung
 in Feingebäck.
 
-Glacierpulver
-Pflanzenfett
-
-Glacierpulver bestehend aus Zucker, Glukosesirup, Pflanzen- 31.12.2021
-fett, Malzextrakt, Rahmpulver, Magermilchpulver, Emulgatoren. Für die Verwendung in Feingebäck.
-
 2
 
 3
 4
 5
+6
+7
 
 2
 
 31.12.2021
 
 Fassung gemäss Ziff. I der V des WBF vom 1. Juni 2018 (AS 2018 2335). Bereinigt
-gemäss Ziff. I der V des WBF vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4321).
+gemäss Ziff. I der V des WBF vom 7. Nov. 2018 (AS 2018 4321) und vom
+19. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4299).
 SR 910.18
+SR 817.022.15
+SR 817.022.104
 SR 817.022.108
 Die Analysemethode kann im Internet bei AOAC International gegen Bezahlung abgerufen werden unter www.aoac.org > Programs and Services > Publications > Official Methods of Analysis of AOAC INTERNATIONAL (OMA), 20th Edition (2016).
 
@@ -150,11 +160,17 @@ Spezifikation
 Befristung
 der Ausnahme
 
+Glacierpulver
+Pflanzenfett
+
+Glacierpulver bestehend aus Zucker, Glukosesirup, Pflanzen- 31.12.2021
+fett, Malzextrakt, Rahmpulver, Magermilchpulver, Emulgatoren. Für die Verwendung in Feingebäck.
+
 Himbeerpüree
 
 31.12.2020
 Himbeerpüree mit und ohne Kerne;
-Für die Verwendung in Speiseeis gemäss 4. Kap. der Verordnung des EDI vom 16. Dezember 20166 über Lebensmittel
+Für die Verwendung in Speiseeis gemäss 4. Kap. der Verordnung des EDI vom 16. Dezember 20168 über Lebensmittel
 pflanzlicher Herkunft, Pilze und Speisesalz (VLpH).
 
 Himbeerpüreekonzentrat
@@ -211,8 +227,10 @@ Für die Verwendung in hellen Milchschokolademassen.
 
 Kartoffelstärke
 
-Kartoffelstärke, Lebensmittelqualität. Für die Verwendung in 31.12.2019
-Feingebäck.
+Kartoffelstärke, Lebensmittelqualität.
+Für die Verwendung in Feingebäck.
+
+31.12.2021
 
 Knusprige Gebäckflocken
 
@@ -238,7 +256,7 @@ Trockensubstanz: mind. 99 %;
 Für die Verwendung in Schmelzkäse, Schmelzkäsezubereitungen, Milchbackmitteln, Schlag- und Koch-Crèmen,
 Süsswaren sowie Füllmassen in Backwaren.
 
-6
+8
 
 SR 817.022.17
 
@@ -260,19 +278,19 @@ Speziallebensmittel
 
 Wasserfreie Laktose in der Trockenmasse: mind. 99 % m/m; 31.12.2020
 Gehalt an Pestizidrückständen gemäss den Anhänge 2, 3 und
-4 der Verordnung des EDI vom 16. Dezember 20167 über die
+4 der Verordnung des EDI vom 16. Dezember 20169 über die
 Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH) und gemäss
-Art. 22 der Verordnung des EDI vom 16. Dezember 20168
+Art. 22 der Verordnung des EDI vom 16. Dezember 201610
 über Lebensmittel für Personen mit besonderem Ernährungsbedarf (VLBE);
 Melamin-Höchstgehalt: 1 mg/kg;
 Blei-Höchstgehalt: 0,05 mg/kg Pulver;
 Mikrobiologische Parameter: gemäss Anhang 1 und Art. 69
 Abs. 3 der Hygieneverordnung EDI vom 16. Dezember
-20169 (HyV);
+201611 (HyV);
 Für die Verwendung in Lebensmitteln für Personen mit
 besonderem Ernährungsbedarf gemäss VLBE bzw. gemäss
 ausländischem Recht sowie in Speziallebensmitteln mit
-gesetzlich festgelegten Nährwertprofilen nach der Verordnung des EDI vom 23. November 200510 über Speziallebensmittel.
+gesetzlich festgelegten Nährwertprofilen nach der Verordnung des EDI vom 23. November 200512 über Speziallebensmittel.
 
 Mandelkaramell- Hauchdünne Mandelkaramellplättchen auf Basis von Zucker
 plättchen, hauch- und Mandeln. Leichtes Röstaroma, schmeckt nach Mandel
@@ -316,10 +334,10 @@ Käsezubereitungen.
 
 31.12.2020
 
-7
-8
 9
 10
+11
+12
 
 4
 
@@ -367,6 +385,16 @@ Für die Verwendung in Pulverprodukten aus Milchfett/Magermilch-Emulsionen und S
 
 31.12.2020
 
+Roggenmehl
+für Getreidebeikost
+
+Gehalt an Mykotoxinen gemäss VHK für Getreidebeikost
+und andere Beikost für Säuglinge und Kleinkinder.
+Für die Verwendung in Getreidebeikost für Säuglinge und
+Kleinkinder gemäss 2. Kapitel 3. Abschnitt VLBE.
+
+31.12.2020
+
 Schwarze
 Johannisbeeren,
 Fruchtzubereitung mit Stückchen
@@ -396,6 +424,16 @@ Für die Verwendung in Speiseeis gemäss 4. Kap. VLpH.
 
 31.12.2021
 
+Weichweizenmehl für
+Getreidebeikost
+
+Gehalt an Mykotoxinen gemäss VHK für Getreidebeikost
+und andere Beikost für Säuglinge und Kleinkinder.
+Für die Verwendung in Getreidebeikost für Säuglinge und
+Kleinkinder gemäss 2. Kapitel 3. Abschnitt VLBE.
+
+31.12.2020
+
 Weichweizen
 mit hohem
 Proteingehalt
@@ -413,6 +451,19 @@ Für die Verwendung in Backwaren.
 
 31.12.2020
 
+5
+
+232.112.11
+
+Gewerblicher Rechtsschutz
+
+Naturprodukte
+
+Spezifikation
+
+Befristung
+der Ausnahme
+
 Weizenstärke
 
 Native Weizenstärke;
@@ -420,13 +471,14 @@ Für die Verwendung in Füllungen und Teig.
 
 31.12.2020
 
-5
+6
+
+Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
+V des WBF
 
 232.112.11
 
-Gewerblicher Rechtsschutz
-
-Anhang 211
+Anhang 213
 (Art. 2)
 
 Für bestimmte Verwendungszwecke in der Schweiz nicht
@@ -497,7 +549,7 @@ Lebensmitteln für besondere medizinische
 Zwecke gemäss 2. und 3.
 Kap. der Verordnung des
 EDI vom 16. Dezember
-201612 über Lebensmittel für Personen mit
+201614 über Lebensmittel für Personen mit
 besonderem Ernährungsbedarf (VLBE) bzw.
 gemäss entsprechendem
 ausländischem Recht
@@ -508,20 +560,17 @@ Galactooligosaccharide: >
 Gehalt an Rückständen: gemäss
 den Anhänge 2, 3 und 4 der
 Verordnung des EDI vom 16.
-Dezember 201613 über die
+Dezember 201615 über die
 Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen
 pflanzlicher und tierischer Herkunft (VPRH) und gemäss Art. 22
 VLBE;
 Mikrobiologische Parameter:
 gemäss Anhang 1 der Hygieneverordnung EDI vom 16. Dezember
-201614 (HyV).
+201616 (HyV).
 
-11
-12
 13
 14
-
-6
+15
 
 31.12.2022
 
@@ -529,24 +578,21 @@ Fassung gemäss Ziff. I der V des WBF vom 1. Juni 2018, in Kraft seit 1. Jan. 20
 (AS 2018 2335).
 SR 817.022.104
 SR 817.021.23
-SR 817.024.1
 
-Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
-V des WBF
+7
 
 232.112.11
+
+Gewerblicher Rechtsschutz
 
 Naturprodukt
 
 Verwendungszweck
 
-Befristung
-der Ausnahme
-
 Honig
 
 Zur industriellen Verar- Honig gemäss Art. 96 der Verordbeitung in Lebensmitteln nung des EDI vom 16. Dezember
-201615 über Lebensmittel tierischer Herkunft (VLtH);
+201617 über Lebensmittel tierischer Herkunft (VLtH);
 Homogen in der Konsistenz und
 im Geschmack;
 Industrielle Verarbeitbarkeit,
@@ -636,17 +682,23 @@ GVO-frei.
 
 31.12.2022
 
-15
+16
+17
+
+8
+
+SR 817.024.1
+SR 817.022.108
 
 Technische Anforderungen
 
-SR 817.022.108
+Befristung
+der Ausnahme
 
-7
+Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
+V des WBF
 
 232.112.11
-
-Gewerblicher Rechtsschutz
 
 Naturprodukt
 
@@ -673,4 +725,10 @@ Lebensmitteln.
 
 31.12.2022
 
-8
+9
+
+232.112.11
+
+10
+
+Gewerblicher Rechtsschutz
