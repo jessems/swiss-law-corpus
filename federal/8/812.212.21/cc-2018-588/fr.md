@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordonnance du 21 septembre 2018 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2019-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20190915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20190915-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments
 812.212.21
 
 (OMéd)
-du 21 septembre 2018 (Etat le 15 septembre 2019)
+du 21 septembre 2018 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)1,
@@ -63,8 +63,7 @@ l’information du public;
 
 h.
 
-la liste des recommandations de dosage pour l’usage de médicaments en
-pédiatrie;
+la liste des recommandations de dosage pour l’usage de médicaments en pédiatrie;
 
 i.
 
@@ -221,8 +220,7 @@ chez l’adulte;
 
 c.
 
-si le médicament ne présente vraisemblablement pas de bénéfices thérapeutiques significatifs par rapport aux traitements existants pour les patients
-pédiatriques.
+si le médicament ne présente vraisemblablement pas de bénéfices thérapeutiques significatifs par rapport aux traitements existants pour les patients pédiatriques.
 
 5 Sur demande ou d’office, il peut autoriser que des études ou d’autres mesures du
 
@@ -288,8 +286,7 @@ ou si les seules possibilités de traitement existantes sont insatisfaisantes;
 
 c.
 
-l’utilisation du nouveau médicament promet un bénéfice thérapeutique
-élevé.
+l’utilisation du nouveau médicament promet un bénéfice thérapeutique élevé.
 
 Art. 8
 
@@ -477,19 +474,16 @@ l’étranger;
 b.
 
 la demande est accompagnée des expertises effectuées à l’étranger dans le
-cadre de procédures d’autorisation de mise sur le marché, y compris les
-résultats des examens afférents;
+cadre de procédures d’autorisation de mise sur le marché, y compris les résultats des examens afférents;
 
 c.
 
-les documents contiennent toutes les données requises pour la Suisse,
-notamment concernant l’information sur le médicament et l’étiquetage;
+les documents contiennent toutes les données requises pour la Suisse, notamment concernant l’information sur le médicament et l’étiquetage;
 
 d.
 
 les documents sont disponibles dans une langue officielle, en anglais, ou ont
-été traduits dans l’une de ces langues; si une traduction est nécessaire, le
-requérant confirme l’exactitude de la traduction.
+été traduits dans l’une de ces langues; si une traduction est nécessaire, le requérant confirme l’exactitude de la traduction.
 
 2 Les documents mentionnés à l’al. 1, let. a, peuvent légèrement différer des docu-
 
@@ -657,8 +651,7 @@ Classification des modifications et procédures
 
 1 Swissmedic établit une classification des modifications par catégories et précise les
 
-modalités des procédures prévues aux art. 21 à 24 ainsi que la documentation
-requise. Ce faisant, il tient compte des normes et directives reconnues sur le plan
+modalités des procédures prévues aux art. 21 à 24 ainsi que la documentation requise. Ce faisant, il tient compte des normes et directives reconnues sur le plan
 international, notamment le règlement (CE) no 1234/200813 et les lignes directrices
 de la Commission européenne fondées sur ce règlement.
 2 Il définit comment une demande peut porter sur plusieurs modifications.
@@ -939,8 +932,36 @@ f.
 
 ils sont utilisés comme antidote ou antivenin.
 
-2 et 3 …14
+2 Dans des cas exceptionnels justifiés, des principes actifs ne répondant pas aux
 
+conditions mentionnées à l’al. 1 peuvent aussi être utilisés pour la fabrication des
+médicaments visés à l’art. 9, al. 2, let. a, LPTh dans le respect des règles reconnues
+des sciences médicales et pharmaceutiques:
+a.
+
+s’ils ne sont pas utilisés comme produits radiopharmaceutiques;
+
+b.
+
+si le médicament est destiné au diagnostic, à la prévention ou au traitement
+d’une maladie grave, entraînant une invalidité ou mettant en danger la vie du
+patient;
+
+c.
+
+si aucun médicament de substitution et équivalent n’est disponible;
+
+d.
+
+si l’utilisation envisagée permet d’escompter un grand bénéfice thérapeutique, et
+
+e.
+
+si une analyse des risques documentée justifie l’utilisation envisagée.
+
+3 Les cantons tiennent et publient une liste des médicaments visés à l’al. 2 mention-
+
+nant les principes actifs utilisés et les indications concernées.
 Art. 38
 
 Produits radiopharmaceutiques
@@ -948,6 +969,13 @@ Produits radiopharmaceutiques
 Pour la fabrication de produits radiopharmaceutiques selon l’art. 9, al. 2, let. a à cbis,
 et 2bis, LPTh, les services de radiopharmacie des hôpitaux sont considérés comme
 des pharmacies d’hôpital au sens de l’art. 4, al. 1, let. j, LPTh.
+
+14
+
+812.212.21
+
+Médicaments. O
+
 Art. 39
 
 Textes et données sur les récipients et le matériel d’emballage
@@ -974,16 +1002,6 @@ médicaments visés à l’art. 9, al. 2, let. cbis, LPTh: «formule hospitaliè
 
 2 Les autres textes et données ainsi que leurs aspects formels sont régis par la Pharmacopée.
 
-14
-
-14
-
-Entrent en vigueur le 1er janv. 2020.
-
-812.212.21
-
-Médicaments. O
-
 Chapitre 3
 Section 1
 
@@ -1007,8 +1025,7 @@ la toxicité aiguë et chronique;
 
 c.
 
-les expériences cliniques, en particulier en relation avec la sécurité et les
-effets indésirables;
+les expériences cliniques, en particulier en relation avec la sécurité et les effets indésirables;
 
 d.
 
@@ -1033,7 +1050,17 @@ caments qu’il a autorisés. Cette liste répertorie également la catégorie d
 médicaments.
 5 Les stupéfiants et les substances psychotropes sont soumis aux dispositions parti-
 
-culières de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants15.
+culières de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants14.
+
+14
+
+RS 812.121.1
+
+15
+
+812.212.21
+
+Substances thérapeutiques
 
 Section 2
 
@@ -1045,9 +1072,6 @@ Remise sur ordonnance médicale ou vétérinaire non renouvelable
 
 Un médicament est classé dans la catégorie des médicaments soumis à ordonnance
 non renouvelable sans l’autorisation expresse du médecin (catégorie de remise A):
-
-15
-
 a.
 
 si la durée du traitement est limitée et que, pour des raisons de sécurité, elle
@@ -1062,14 +1086,8 @@ c.
 
 si, du fait d’un usage erroné, le traitement ultérieur d’affections graves
 risque d’être compromis de manière décisive.
-RS 812.121.1
 
-15
-
-812.212.21
 Art. 42
-
-Substances thérapeutiques
 
 Remise sur ordonnance médicale ou vétérinaire
 
@@ -1077,8 +1095,7 @@ Un médicament est classé dans la catégorie des médicaments soumis à ordonna
 (catégorie de remise B):
 a.
 
-s’il est recommandé pour lutter contre des maladies dont le traitement
-requiert un diagnostic ou une surveillance médicale ou vétérinaire;
+s’il est recommandé pour lutter contre des maladies dont le traitement requiert un diagnostic ou une surveillance médicale ou vétérinaire;
 
 b.
 
@@ -1089,8 +1106,7 @@ ou vétérinaire ni surveillance;
 c.
 
 s’il est fréquemment utilisé de manière non conforme à l’usage auquel il est
-destiné et que cela risque de porter une atteinte directe ou indirecte à la
-santé;
+destiné et que cela risque de porter une atteinte directe ou indirecte à la santé;
 
 d.
 
@@ -1103,8 +1119,7 @@ s’il est destiné à l’administration par voie parentérale;
 
 f.
 
-si sa remise requiert le conseil d’une personne exerçant une profession
-médicale.
+si sa remise requiert le conseil d’une personne exerçant une profession médicale.
 
 Section 3
 
@@ -1117,6 +1132,9 @@ Remise sur conseil spécialisé
 1 Un médicament est classé dans la catégorie des médicaments remis sur conseil
 
 spécialisé (catégorie de remise D):
+
+16
+
 a.
 
 s’il ne tombe pas dans les catégories A ou B, et
@@ -1124,6 +1142,10 @@ s’il ne tombe pas dans les catégories A ou B, et
 b.
 
 si sa remise ou son utilisation requiert un conseil spécialisé.
+
+812.212.21
+
+Médicaments. O
 
 2 Les médicaments classés dans cette catégorie peuvent être remis sans ordonnance
 
@@ -1147,12 +1169,6 @@ si sa remise ou son utilisation ne requiert pas de conseil spécialisé.
 2 Les médicaments classés dans cette catégorie peuvent être remis par quiconque
 
 sans ordonnance médicale ou vétérinaire.
-
-16
-
-812.212.21
-
-Médicaments. O
 
 Section 4
 
@@ -1195,13 +1211,18 @@ conditions concernant la remise visés à l’al. 1, let. a, sont énumérés à
 medic.
 4 Les antibiotiques à action systémique ne peuvent pas être remis selon l’al. 1.
 
+17
+
+812.212.21
 Art. 46
+
+Substances thérapeutiques
 
 Médicaments prescrits par des chiropraticiens
 (art. 24, al. 1, let. a, ch. 1, LPTh)
 
 Les pharmaciens peuvent remettre les médicaments visés à l’art. 4, let. b, de
-l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins16 qui
+l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins15 qui
 ont été prescrits par un chiropraticien.
 Art. 47
 
@@ -1213,17 +1234,7 @@ que par le pharmacien en personne.
 2 Le patient auquel le médicament est destiné doit être présent en personne pour
 
 l’évaluation et la remise du médicament.
-
-16
-
-RS 832.112.31
-
-17
-
-812.212.21
 Art. 48
-
-Substances thérapeutiques
 
 Obligation de consigner
 
@@ -1254,10 +1265,10 @@ informations justifiant la décision de remise.
 
 3 Si les informations sont enregistrées dans le dossier électronique du patient selon la
 
-loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)17, les
+loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)16, les
 formats d’échange prévus par le Département fédéral de l’intérieur (DFI) en vertu de
 l’art. 10, al. 3, let. b, de l’ordonnance du 22 mars 2017 sur le dossier électronique du
-patient (ODEP)18 doivent être respectés.
+patient (ODEP)17 doivent être respectés.
 Art. 49
 
 Remise par les professionnels de la médecine complémentaire
@@ -1273,28 +1284,86 @@ Services de planification familiale
 Le canton peut autoriser les conseillers des services de planification familiale à
 remettre la «pilule du lendemain» dans le cadre de leur activité, pour autant qu’ils
 soient au bénéfice d’une formation ad hoc reconnue par le canton. Celui-ci veille à
+15
+16
+17
+
+18
+
+RS 832.112.31
+RS 816.1
+RS 816.11
+
+Médicaments. O
+
+812.212.21
+
 ce que la procédure de remise soit fiable et uniforme et qu’elle soit placée sous la
 surveillance directe d’une personne exerçant une profession médicale.
 
 Chapitre 4
+Exigences minimales applicables à la prescription d’un médicament
+à usage humain
+Art. 51
+1 L’ordonnance d’un médecin ou d’un chiropraticien prescrivant un médicament à
 
-…
+usage humain doit contenir au moins les données suivantes:
+a.
 
-Art. 5119
+nom, prénom et adresse du cabinet médical de la personne qui rédige l’ordonnance ainsi que son numéro d’identification inscrit dans le registre des
+professions médicales (GLN)18;
 
-17
+b.
+
+signature légalement valable de la personne qui rédige l’ordonnance;
+
+c.
+
+nom, prénom, date de naissance et sexe du patient;
+
+d.
+
+date de rédaction de l’ordonnance;
+
+e.
+
+nom de la préparation ou du principe actif, forme pharmaceutique, le cas
+échéant, quantité de principe actif par unité;
+
+f.
+
+dosage et durée d’utilisation;
+
+g.
+
+prescriptions d’utilisation.
+
+2 Si l’ordonnance est établie sur papier, elle doit porter la signature manuscrite de la
+
+personne qui la rédige. Les ordonnances électroniques peuvent être munies d’une
+signature électronique qualifiée ou être transmises de manière à ce qu’elles remplissent des exigences de sécurité comparables en termes d’authenticité, d’intégrité des
+données et de confidentialité.
+3 Les al. 1 et 2 s’appliquent par analogie aux ordonnances d’autres professionnels de
+
+la santé prescrivant des médicaments à usage humain.
+4 Si l’ordonnance électronique est enregistrée dans le dossier électronique du patient
+
+au sens de la LDEP19, les formats d’échange prévus par le DFI en vertu de l’art. 10,
+al. 3, let. b, ODEP20 doivent être respectés.
+
 18
 19
+20
 
-18
-
+GLN = Global Location Number
 RS 816.1
 RS 816.11
-Entre en vigueur le 1er janv. 2020.
+
+19
 
 812.212.21
 
-Médicaments. O
+Substances thérapeutiques
 
 Chapitre 5
 
@@ -1348,21 +1417,21 @@ Chapitre 6
 
 Restrictions à la distribution
 
-Art. 5420
+Art. 5421
 Le titulaire de l’autorisation ne peut distribuer les médicaments immunologiques à
 usage vétérinaire, à l’exception des allergènes, qu’aux vétérinaires ou aux autorités
 compétentes.
 
+21
+
 20
 
-Nouvelle teneur selon le ch. II 3 de l’annexe 8 à l’O du 14 nov. 2018 sur les autorisations
-dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
-
-19
+Nouvelle teneur selon l’annexe 8 ch. II 3 de l’O du 14 nov. 2018 sur les autorisations dans
+le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
 
 812.212.21
 
-Substances thérapeutiques
+Médicaments. O
 
 Chapitre 7
 Autorisation de vente par correspondance de médicaments
@@ -1413,22 +1482,22 @@ santé.
 3 Les exigences concernant la prescription, la remise et l’utilisation de médicaments
 
 vétérinaires doivent être respectées conformément à l’ordonnance du 18 août 2004
-sur les médicaments vétérinaires21.
+sur les médicaments vétérinaires22.
 Art. 56
 
 Liste des pharmacies disposant d’une autorisation
 
 Les cantons gèrent une liste commune des pharmacies qui disposent d’une autorisation de vente par correspondance.
 
-21
-
-20
+22
 
 RS 812.212.27
 
+21
+
 812.212.21
 
-Médicaments. O
+Substances thérapeutiques
 
 Chapitre 8
 Section 1
@@ -1512,12 +1581,13 @@ le matériel d’emballage.
 
 ordonnance ont été enfreintes, il ordonne les mesures qui s’imposent.
 
-21
+22
 
 812.212.21
-Art. 59
 
-Substances thérapeutiques
+Médicaments. O
+
+Art. 59
 
 Inspections
 
@@ -1526,7 +1596,7 @@ Inspections
 juge nécessaire.
 2 Les inspections à l’étranger et les attributions des inspecteurs sont régies par les
 
-art. 60, al. 2 et 3, et 63 OAMéd22.
+art. 60, al. 2 et 3, et 62 OAMéd23.
 
 Section 2
 Rapport périodique sur la sécurité et le rapport bénéfice-risque
@@ -1565,15 +1635,12 @@ en particulier si l’effet indésirable du médicament est connu.
 indésirables, constatés en Suisse ou à l’étranger, dont il est présumé qu’ils sont en
 relation avec l’usage de son médicament:
 
-22
-
-22
+23
 
 a.
 
 lorsqu’il s’agit d’un risque jusque-là inconnu ou d’un nouvel aspect d’un
-risque connu requérant l’étude ou la mise en œuvre de mesures visant à
-réduire le risque ou ayant conduit à prendre des mesures visant à réduire le
+risque connu requérant l’étude ou la mise en œuvre de mesures visant à réduire le risque ou ayant conduit à prendre des mesures visant à réduire le
 risque à l’étranger, ou
 
 b.
@@ -1583,9 +1650,11 @@ lorsque de tels effets indésirables deviennent fréquents.
 RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
 
+23
+
 812.212.21
 
-Médicaments. O
+Substances thérapeutiques
 
 5 Les informations relatives aux risques visés à l’al. 4 (signaux de sécurité) doivent
 
@@ -1603,7 +1672,7 @@ sur le marché en Suisse.
 
 7 Pour les produits sanguins labiles, la déclaration des défauts de qualité est régie par
 
-l’art. 37 OAMéd23.
+l’art. 37 OAMéd24.
 Art. 62
 
 Délais de déclaration
@@ -1637,7 +1706,7 @@ risque potentiellement grave.
 
 doivent être déclarés à Swissmedic immédiatement et au plus tard dans les 15 jours
 suivant la constatation.
-Art. 62a24
+Art. 62a25
 
 Obligation de déclarer tout soupçon de trafic illégal
 
@@ -1646,20 +1715,21 @@ Swissmedic sans tarder, mais au plus tard dans un délai de cinq jours, tout sou
 de trafic illégal, commis par des tiers, ayant un rapport avec son activité, l’un de ses
 produits ou un composant de ceux-ci.
 
-23
+24
+25
+
 24
 
 RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-Introduit par le ch. II 3 de l’annexe 8 à l’O du 14 nov. 2018 sur les autorisations dans le
+Introduit par l’annexe 8 ch. II 3 de l’O du 14 nov. 2018 sur les autorisations dans le
 domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
 
-23
-
 812.212.21
-Art. 63
 
-Substances thérapeutiques
+Médicaments. O
+
+Art. 63
 
 Obligation de déclarer des personnes habilitées à remettre ou
 à utiliser des médicaments à titre professionnel
@@ -1715,21 +1785,21 @@ l’emploi des médicaments concernés.
 3 Le titulaire de l’autorisation ou le fabricant désigne un responsable technique
 
 qualifié chargé d’assumer l’obligation de déclarer les effets indésirables de médicaments. Il peut déléguer cette tâche à une tierce personne qualifiée. Les exigences
-auxquelles doit satisfaire celle-ci sont définies à l’art. 12, al. 1, let. d et 2, OAMéd25.
+auxquelles doit satisfaire celle-ci sont définies à l’art. 12, al. 1, let. d et 2, OAMéd26.
 4 Les établissements qui utilisent des produits sanguins labiles mettent en place à cet
 
 effet un système d’assurance-qualité conformément à l’état des connaissances scien-
 
-25
-
-24
+26
 
 RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
 
+25
+
 812.212.21
 
-Médicaments. O
+Substances thérapeutiques
 
 tifiques et techniques. Ils désignent un responsable chargé d’assumer l’obligation de
 déclarer.
@@ -1753,7 +1823,7 @@ rents essais, les méthodes appliquées et l’évaluation des résultats corres
 l’état des connaissances scientifiques et techniques.
 2 Les essais non cliniques visant à établir les propriétés ou la sécurité de l’objet testé
 
-doivent être réalisés selon les principes de bonnes pratiques de laboratoire conformément à l’ordonnance du 18 mai 2005 sur les bonnes pratiques de laboratoire26.
+doivent être réalisés selon les principes de bonnes pratiques de laboratoire conformément à l’ordonnance du 18 mai 2005 sur les bonnes pratiques de laboratoire27.
 3 Les dispositions de l’al. 2 ne sont pas applicables aux essais d’efficacité.
 4 Si le requérant ne peut respecter tout ou partie des exigences visées à l’al. 2 pour
 
@@ -1768,6 +1838,8 @@ Art. 68
 
 a.
 
+27
+
 26
 
 dans les 60 jours suivant la réception d’une demande complète d’autorisation de mise sur le marché, d’extension de l’indication ou d’extension de
@@ -1779,11 +1851,9 @@ l’autorisation de mise sur le marché d’un médicament:
 5. les espèces animales visées;
 RS 813.112.1
 
-25
-
 812.212.21
 
-Substances thérapeutiques
+Médicaments. O
 
 b.
 
@@ -1842,11 +1912,11 @@ Collecte et harmonisation
 
 pédiatriques en Suisse transmettent à l’Office fédéral de la santé publique (OFSP)
 les données énoncées dans l’annexe concernant le dosage Off Label des médicaments utilisés en pédiatrie.
-26
+27
 
 812.212.21
 
-Médicaments. O
+Substances thérapeutiques
 
 2 Les données doivent correspondre à l’état des connaissances scientifiques et tech-
 
@@ -1876,9 +1946,9 @@ Art. 71
 
 Obligation de publier les résultats des essais cliniques
 
-1 Le titulaire de l’autorisation de mise sur le marché d’un médicament à usage
+1 Le titulaire de l’autorisation de mise sur le marché d’un médicament à usage hu-
 
-humain contenant un nouveau principe actif est tenu de publier sous la forme d’un
+main contenant un nouveau principe actif est tenu de publier sous la forme d’un
 rapport, dans les trois mois suivant l’octroi de l’autorisation, les résultats des essais
 cliniques réalisés pour le développement du médicament.
 2 Si l’autorité qui octroie les autorisations de mise sur le marché dans un pays disposant d’un contrôle des médicaments équivalent a déjà publié un rapport sur les
@@ -1902,11 +1972,11 @@ Protection des données, secret industriel et secret commercial
 
 secret industriel ou commercial.
 
-27
+28
 
 812.212.21
 
-Substances thérapeutiques
+Médicaments. O
 
 Chapitre 11 Traitement des données
 Art. 74
@@ -1970,8 +2040,6 @@ Conservation et destruction des données
 
 1 Les données concernant une personne sont conservées:
 
-28
-
 a.
 
 pendant dix ans à compter de la dernière saisie;
@@ -1981,10 +2049,11 @@ b.
 pendant 20 ans à compter de la dernière saisie si celle-ci était fondée sur un
 jugement pénal ou une décision entrée en force de Swissmedic portant sur
 l’exercice d’une activité sans avoir obtenu l’autorisation requise de Swissmedic.
+29
 
 812.212.21
 
-Médicaments. O
+Substances thérapeutiques
 
 2 Les données personnelles contenues dans les systèmes d’information de Swiss-
 
@@ -2014,7 +2083,7 @@ recherche.
 3 L’annexe 1 est mise à jour après consultation de la Commission des produits radio-
 
 pharmaceutiques, conformément à l’art. 32 de l’ordonnance du 22 juin 1994 sur la
-radioprotection27.
+radioprotection28.
 4 Le DFI peut faire appel à des experts pour adapter l’annexe 2.
 
 Art. 80
@@ -2041,23 +2110,23 @@ l’exécution des autres dispositions, l’OFEV est consulté en cas d’incide
 2 Avant la première utilisation d’un principe actif pour un médicament à usage
 
 humain, il y a lieu d’évaluer les risques pour l’environnement. L’évaluation s’effectue selon le guide du 1er juin 2006 pour l’évaluation du risque environnemental des
-27
+28
+
+30
 
 RS 814.501
 
-29
-
 812.212.21
 
-Substances thérapeutiques
+Médicaments. O
 
-médicaments à usage humain de l’EMA28. L’OFEV est consulté en cas d’incidence
+médicaments à usage humain de l’EMA29. L’OFEV est consulté en cas d’incidence
 particulière sur l’environnement ou s’il en fait la demande.
 3 Pour
 
 l’exécution des dispositions concernant des médicaments contenant des
 OGM, la collaboration est régie par l’ordonnance du 10 septembre 2008 sur la
-dissémination dans l’environnement29.
+dissémination dans l’environnement30.
 Art. 82
 
 Communication de données
@@ -2102,18 +2171,18 @@ Procédés de fabrication des médicaments non standardisés
 1 Les procédés de fabrication des médicaments non standardisés qui ne requéraient
 
 pas d’autorisation jusqu’au 1er janvier 2019 et qui en requièrent désormais une en
-28
 29
-
 30
 
 EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de
 l’EMA à l’adresse: www.ema.europa.eu.
 RS 814.911
 
+31
+
 812.212.21
 
-Médicaments. O
+Substances thérapeutiques
 
 vertu de l’art. 33, al. 1, doivent faire l’objet d’une demande d’autorisation dans un
 délai d’un an à compter de la publication de la liste visée à l’art. 33, al. 2.
@@ -2141,7 +2210,7 @@ Droguistes sans diplôme fédéral
 
 Les droguistes non titulaires d’un diplôme fédéral qui, au 1er janvier 2019, étaient
 habilités à remettre des médicaments de la catégorie de remise D en vertu de
-l’art. 44c de l’ordonnance du 17 octobre 2001 sur les médicaments30 peuvent remettre ces médicaments jusqu’au 1er janvier 2024.
+l’art. 44c de l’ordonnance du 17 octobre 2001 sur les médicaments31 peuvent remettre ces médicaments jusqu’au 1er janvier 2024.
 
 Section 3
 
@@ -2151,15 +2220,15 @@ Art. 90
 1 La présente ordonnance entre en vigueur le 1er janvier 2019, sous réserve de l’al. 2.
 2 Les art. 37, al. 2 et 3, et 51 entrent en vigueur le 1er janvier 2020.
 
-30
+31
+
+32
 
 Dans la teneur du RO 2004 4037.
 
-31
-
 812.212.21
 
-Substances thérapeutiques
+Médicaments. O
 
 Annexe 1
 (art. 37, al. 1, let. e)
@@ -2175,8 +2244,7 @@ Principe
 
 Les principes actifs énumérés sous le ch. 3 peuvent servir à fabriquer des
 produits radiopharmaceutiques ou être utilisés en tant que tels en vertu de
-l’art. 37, al. 1, let. e. Les restrictions d’utilisation et les critères de qualité
-indiqués au ch. 3 doivent être respectés.
+l’art. 37, al. 1, let. e. Les restrictions d’utilisation et les critères de qualité indiqués au ch. 3 doivent être respectés.
 
 1.2
 
@@ -2188,8 +2256,7 @@ lors des contrôles du respect des bonnes pratiques de fabrication.
 1.3
 
 Chaque préparation fabriquée selon les critères de la présente annexe doit
-faire l’objet d’une prescription d’utilisation approuvée par le médecin
-nucléaire responsable au sein de l’hôpital.
+faire l’objet d’une prescription d’utilisation approuvée par le médecin nucléaire responsable au sein de l’hôpital.
 
 1.4
 
@@ -2204,12 +2271,6 @@ L’inscription de principes actifs dans la présente annexe tient compte de l�
 connaissances scientifiques et s’appuie en particulier sur les données disponibles
 concernant la qualité, la sécurité et l’efficacité des principes actifs.
 
-32
-
-812.212.21
-
-Médicaments. O
-
 3
 
 Liste des principes actifs, restrictions d’utilisation
@@ -2221,36 +2282,47 @@ Restrictions d’utilisation
 
 Exigences de qualité
 
-[68Ga]GalliumPSMA-HBED-CC
+[68Ga]Gallium-
 
 Imagerie de foyers tumoraux
-chez les patients atteints d’un
-adénocarcinome de la prostate
+chez les patients atteints d’un adénocarcinome de la prostate
 
 [68Ga]-PSMA-11 ≥
 95 % de la radioactivité
 totale à libération
 
+PSMA-HBED-CC
 Synonymes:
-
-marquage au 68Ga
-correspond à la Ph. Eur.
-
 [68Ga]-PSMA-11,
 68Ga-Labelled GLUUrea-LYS(AHX)HBED-CC
 
+marquage au 68Ga
+correspond à la Ph. Eur.
 PSMA-11 et ses complexes métalliques:
 ≤ 30 μg par dose
+
+33
+
+812.212.21
+
+Substances thérapeutiques
+
+Principe actif
+
+Restrictions d’utilisation
+
+Exigences de qualité
 
 [68Ga]GalliumOxodotreotidum
 
 Imagerie de tumeurs neuroendocrines
 
-Synonymes:
-
 [68Ga]-DOTATATE ≥
 95 % de la radioactivité
 totale à libération
+
+Synonymes:
+
 marquage au 68Ga
 correspond à la Ph. Eur.
 
@@ -2285,15 +2357,9 @@ complexes métalliques:
 
 …
 
-…
-
-33
-
-812.212.21
-
 4
 
-Substances thérapeutiques
+…
 
 Documentation exigée
 
@@ -2346,23 +2412,13 @@ k.
 
 spécifications et prescriptions d’analyse du produit fini, en particulier identification, pureté, teneur, analyses générales et analyses galéniques;
 
-l.
+Médicaments. O
 
-justification des spécifications du produit fini.
+l.
 
 812.212.21
 
-Médicaments. O
-
-Annexe 2
-(art. 45, al. 2)
-
-Indications et médicaments visés à l’art. 45, al. 1, let. a31
-
-31
-
-Ce texte n’est pas publié au RO (art. 5 LPubl; RS 170.512). ll peut être consulté sur le site
-Internet de l’OFSP sous: www.bag.admin.ch. La version du 15 septembre 2019 est applicable (RO 2019 2683).
+justification des spécifications du produit fini.
 
 35
 
@@ -2370,13 +2426,26 @@ Internet de l’OFSP sous: www.bag.admin.ch. La version du 15 septembre 2019 est
 
 Substances thérapeutiques
 
+Annexe 2
+(art. 45, al. 2)
+
+Indications et médicaments visés à l’art. 45, al. 1, let. a32
+
+32
+
+36
+
+Ce texte n’est pas publié au RO (art. 5 LPubl; RS 170.512). ll peut être consulté sur le site
+Internet de l’OFSP sous: www.bag.admin.ch. La version du 15 septembre 2019 est applicable (RO 2019 2683).
+
+Médicaments. O
+
+812.212.21
 Annexe 3
 (art. 60 et 66)
 
 Règles de bonnes pratiques de vigilance
 1.
-
-32
 
 33
 
@@ -2390,24 +2459,24 @@ Règles de bonnes pratiques de vigilance
 
 38
 
-36
+39
 
 Les directives suivantes s’appliquent en tant que règles de bonnes pratiques
 de vigilance dans le domaine des médicaments à usage humain:
 a. pour le plan de gestion des risques : ligne directrice E2E de la Conférence internationale sur l’harmonisation (ICH) dans sa version du
-18 novembre 200432, directive de l’EMA du 31 mars 2017 (Guideline
+18 novembre 200433, directive de l’EMA du 31 mars 2017 (Guideline
 on good pharmacovigilance practices [GVP] – Module V.A und V.B,
-EMA/838713/2011 Rev 2)33;
+EMA/838713/2011 Rev 2)34;
 b. pour le rapport périodique sur la sécurité du médicament et le rapport
 bénéfice-risque: ligne directrice E2C (R2) de l’ICH dans sa version du
-17 décembre 201234;
+17 décembre 201235;
 c. pour les déclarations d’effets indésirables présumés d’un médicament:
-ligne directrice E2B (R2) de l’ICH dans sa version du 5 février 200135,
+ligne directrice E2B (R2) de l’ICH dans sa version du 5 février 200136,
 ligne directrice E2B (R3) de l’ICH dans sa version du 10 novembre
-201636, ligne directrice E2D de l’ICH dans sa version du 1er novembre
-200337;
+201637, ligne directrice E2D de l’ICH dans sa version du 1er novembre
+200338;
 d. pour le système de déclaration: la directive de l’EMA du 2 juillet
-201238 (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
+201239 (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
 
 Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse
 des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
@@ -2425,28 +2494,31 @@ Le texte de la directive peut être consulté gratuitement auprès de l’Instit
 produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document
 sont proposées à l’adresse: www.swissmedic.ch.
 
-Médicaments. O
+37
 
+812.212.21
 e.
 
 2.
-
-39
 
 40
 
 41
 
-812.212.21
+42
 
-pour la pharmacovigilance: directive de la Food and Drug Administration (FDA) de mars 2005 (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment)39.
+38
+
+Substances thérapeutiques
+
+pour la pharmacovigilance: directive de la Food and Drug Administration (FDA) de mars 2005 (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment)40.
 
 Les directives suivantes s’appliquent en tant que règles de bonnes pratiques
 de vigilance dans le domaine des médicaments vétérinaires:
 a. pour le rapport périodique sur la sécurité du médicament: ligne directrice VICH GL29 (Pharmacovigilance) de la Conférence internationale
 sur l’harmonisation dans le domaine des médicaments vétérinaires
-(VICH) dans sa version de juin 200640;
-b. pour la pharmacovigilance: ligne directrice VICH GL 24 (Pharmocovigilance) de la VICH dans sa version d’octobre 200741.
+(VICH) dans sa version de juin 200641;
+b. pour la pharmacovigilance: ligne directrice VICH GL 24 (Pharmocovigilance) de la VICH dans sa version d’octobre 200742.
 
 Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des
 produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document
@@ -2456,12 +2528,9 @@ des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention
 Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse
 des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 
-37
+Médicaments. O
 
 812.212.21
-
-Substances thérapeutiques
-
 Annexe 4
 (art. 69, al. 1)
 
@@ -2487,11 +2556,12 @@ i. degré d’évidence;
 En outre, elles communiquent à l’OFSP toute remarque utile à l’élaboration
 des recommandations visées à l’art. 69, al. 3.
 
-38
-
-Médicaments. O
+39
 
 812.212.21
+
+Substances thérapeutiques
+
 Annexe 5
 (art. 72, al. 1)
 
@@ -2520,8 +2590,7 @@ numéro de l’essai / numéro du protocole / numéro EudraCT;
 
 f.
 
-intitulé de l’essai selon la dernière version du protocole, avec toutes les
-modifications et une brève description;
+intitulé de l’essai selon la dernière version du protocole, avec toutes les modifications et une brève description;
 
 g.
 
@@ -2548,6 +2617,9 @@ l.
 phase et type d’essai;
 
 m. objectifs de l’essai;
+
+40
+
 n.
 
 méthode d’essai;
@@ -2583,19 +2655,15 @@ méthode statistique;
 
 v.
 
-résumé et conclusion, en particulier résultats en termes d’efficacité et de
-sécurité;
+résumé et conclusion, en particulier résultats en termes d’efficacité et de sécurité;
 
 w.
 
 date du rapport sur l’essai.
 
-39
+Médicaments. O
 
 812.212.21
-
-Substances thérapeutiques
-
 Annexe 6
 (art. 83)
 
@@ -2604,31 +2672,37 @@ I
 Sont abrogées:
 1.
 
-l’ordonnance du 17 octobre 2001 sur les médicaments42;
+l’ordonnance du 17 octobre 2001 sur les médicaments43;
 
 2.
 
 l’ordonnance du 28 septembre 2001 sur le personnel de l’Institut suisse des
-produits thérapeutiques43;
+produits thérapeutiques44;
 
 3.
 
 l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
-produits thérapeutiques44.
+produits thérapeutiques45.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-...45
+...46
 
-42
 43
 44
 45
-
-40
+46
 
 [RO 2001 3420, 2004 4037 I 3 4057, 2005 2695 II 6, 2007 1961, 2008 4377, 2009 2643,
 2010 1295 I 3439 3863 4039 I, 2016 277 1171 I 4, 2017 2787 I II]
 [RO 2001 3010, 2006 4705 II 79, 2007 2235, 2008 1919 I, 2015 5019 I 3]
 [RO 2001 3025]
 Les mod. peuvent être consultées au RO 2018 3577.
+
+41
+
+812.212.21
+
+42
+
+Substances thérapeutiques
