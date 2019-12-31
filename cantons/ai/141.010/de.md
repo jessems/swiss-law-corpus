@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "141.010"
 title: "Verordnung über das Landrecht und das Gemeindebürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/141.010/versions/1512/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/141.010/versions/1708/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1097"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Landrecht und das Gemeindebürgerrecht
 
 (VLG)
 
-vom 24.11.1997 (Stand 01.01.2018)
+vom 24.11.1997 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -104,6 +104,11 @@ beschliesst:
 
 <sup>4</sup> Wird das Gesuch bis zur Anhörung durch die grossrätliche Kommission oder die Delegation des Bezirksrats Oberegg zurückgezogen, werden 80% der Gebühr zurückerstattet, bei einem Rückzug nach der Anhörung 30%. Bei einer Ablehnung des Gesuchs durch den Bezirksrat Oberegg werden 30% der entrichteten Gebühr zurückerstattet. \*
 
+<sup>5</sup> Die Gebühren für die Entlassung betragen: \*
+
+- a) aus dem schweizerischen Bürgerrecht und dem Landrecht (Art. 37 BüG)
+- b) aus dem Landrecht
+
 ###### Art. 12 Mehrfache Bürgerrechte
 
 <sup>1</sup> Bewerber, welche nach Erwerb des neuen Bürgerrechtes mehr als zwei Bürgerrechte besitzen würden, haben vor der Einbürgerung schriftlich zu erklären, auf welche sie verzichten.
@@ -182,6 +187,7 @@ cGS -
 | 23.10.2017 | 01.01.2018 | Art. 11 Abs. 1, d) | geändert | - |
 | 23.10.2017 | 23.10.2017 | Art. 11 Abs. 4 | geändert | - |
 | 23.10.2017 | 01.01.2018 | Art. 15 | Titel geändert | - |
+| 24.06.2019 | 01.01.2020 | Art. 11 Abs. 5 | eingefügt | 2019-17 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -215,6 +221,7 @@ cGS -
 | Art. 11 Abs. 1, c) | 23.10.2017 | 01.01.2018 | geändert | - |
 | Art. 11 Abs. 1, d) | 23.10.2017 | 01.01.2018 | geändert | - |
 | Art. 11 Abs. 4 | 23.10.2017 | 23.10.2017 | geändert | - |
+| Art. 11 Abs. 5 | 24.06.2019 | 01.01.2020 | eingefügt | 2019-17 |
 | Art. 14 | 20.11.2006 | 01.01.2007 | geändert | - |
 | Art. 15 | 23.10.2017 | 01.01.2018 | Titel geändert | - |
 | Art. 15 Abs. 1 | 31.10.2005 | 01.01.2006 | geändert | - |
