@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "865.1"
 title: "Gesetz über die Förderung des Tourismus"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180830/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/180831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32102"
 format: "pdf"
 ---
@@ -15,9 +15,10 @@ Gesetz
 (Tourismusförderungsgesetz, TFG)
 vom 16. Dezember 20151
 
-D e r La ndrat v o n N i dwa ld en ,
+Der L a n dr a t v o n Ni d w a ld e n,
 gestützt auf Art. 30 und 60 der Kantonsverfassung,
-beschliess t:
+bes c h l ies s t:
+
 I.
 Art. 1
 
@@ -34,12 +35,11 @@ Art. 2
 
 Föderale Tourismusförderung
 
-1 Die Tourismusförderung im Kanton Nidwalden erfolgt im Grundsatz
-föderal durch die Gemeinden.
+1 Die Tourismusförderung im Kanton Nidwalden erfolgt im Grundsatz föderal durch die Gemeinden.
 2 Der Kanton übernimmt diejenigen Aufgaben der Tourismusförderung,
 die zweckmässigerweise kantonal erbracht werden.
 
-Stand: 1. Januar 2017
+Stand: 15. Januar 2020
 
 1
 
@@ -71,7 +71,8 @@ die Vertretung der kantonalen touristischen Interessen;
 die Koordination der überbetrieblichen Tourismusförderung;
 das Basismarketing für den gesamten Kanton;
 die Erteilung von Auskünften zum touristischen Angebot im Kanton;
-die Veranlagung und die Erhebung der kommunalen und kantonalen Tourismusabgaben.
+die Veranlagung und die Erhebung der kommunalen und kantonalen
+Tourismusabgaben.
 
 2 Er kann den Tourismus durch Beitragsleistungen an kantonale, interkantonale oder schweizerische Tourismusorganisationen fördern.
 3 Der Kanton kann durch öffentlich-rechtlichen Vertrag Vollzugsaufgaben gemäss diesem Gesetz juristischen Personen des öffentlichen oder
@@ -109,6 +110,7 @@ Eine Tourismusabgabe an den Kanton haben zu entrichten:
 3. die Schifffahrtsgesellschaft des Vierwaldstättersees (SGV) AG;
 4. die Taxiunternehmen;
 5. das Bürgenstock Resort gemäss Art. 33.
+
 2
 
 Tourismusförderungsgesetz, TFG
@@ -127,11 +129,12 @@ Art. 7
 
 3. Abgabe bei Transportunternehmen
 
-1 Transportunternehmen gemäss Art. 5 Ziff. 1-3 haben auf dem Umsatz aus den touristischen Transportleistungen des vorangehenden Kalenderjahres im Kanton Nidwalden (abgabepflichtiger Umsatz) eine Abgabe zu leisten.
+1 Transportunternehmen gemäss Art. 5 Ziff. 1 - 3 haben auf dem Umsatz aus den touristischen Transportleistungen des letzten abgeschlossenen Geschäftsjahres im Kanton Nidwalden (abgabepflichtiger Umsatz)
+eine Abgabe zu leisten.11
 2 Die Veranlagungsinstanz legt den Anteil der touristischen Transportleistungen an den gesamten Verkehrsleistungen fest.
 3 Die einfache Abgabe richtet sich nach Art. 25 ff. Satzbestimmend ist
-der gesamte Umsatz des Unternehmens aus den touristischen Transportleistungen in den Kantonen Luzern, Obwalden, Nidwalden und Uri
-sowie in der Region Innerschwyz (satzbestimmender Umsatz).
+der gesamte Umsatz des Unternehmens aus den touristischen Transportleistungen in den Kantonen Luzern, Obwalden, Nidwalden und Uri sowie
+in der Region Innerschwyz (satzbestimmender Umsatz).
 
 Art. 8
 
@@ -155,7 +158,7 @@ Tourismusförderung eingesetzt werden; Beiträge an touristische Angebote und In
 
 Der Kantonsbeitrag beträgt höchstens Fr. 300‘000.-.
 
-Stand: 1. Januar 2017
+Stand: 15. Januar 2020
 
 3
 
@@ -167,8 +170,8 @@ Tourismusförderungsgesetz, TFG
 Verwendung der Mittel des Tourismusfonds
 1. Grundsatz
 
-1 Die Mittel des Tourismusfonds sind für die Aufgaben gemäss Art. 3
-zu verwenden.
+1 Die Mittel des Tourismusfonds sind für die Aufgaben gemäss Art. 3 zu
+verwenden.
 2
 
 Der Regierungsrat entscheidet über die Verwendung.
@@ -182,16 +185,16 @@ Art. 11
 
 Auf die Gewährung von Beiträgen besteht kein Rechtsanspruch.
 
-3 Der Regierungsrat gewährt die Beiträge nach Umfang und Bedeutung der Leistungen sowie im Rahmen der im Tourismusfonds vorhandenen Mittel; er kann dazu Leistungsvereinbarungen abschliessen.
+3 Der Regierungsrat gewährt die Beiträge nach Umfang und Bedeutung
+der Leistungen sowie im Rahmen der im Tourismusfonds vorhandenen
+Mittel; er kann dazu Leistungsvereinbarungen abschliessen.
 
 Art. 12
 
 3. Rückforderung
 
-Der Regierungsrat hat die Beiträge zurückzufordern, wenn die Voraussetzungen für die Gewährung nicht mehr erfüllt sind oder die Pflichten gemäss Leistungsvereinbarung beziehungsweise Auflagen nicht
-eingehalten werden.
-1
-
+1 Der Regierungsrat hat die Beiträge zurückzufordern, wenn die Voraussetzungen für die Gewährung nicht mehr erfüllt sind oder die Pflichten
+gemäss Leistungsvereinbarung beziehungsweise Auflagen nicht eingehalten werden.
 2 Die zurückerstatteten Beiträge werden dem Tourismusfonds zugewiesen.
 
 III.
@@ -209,8 +212,9 @@ Aufgaben der Gemeinden
 
 Die Gemeinden fördern den kommunalen und regionalen Tourismus.
 
-2 Sie können insbesondere die Vermarktung von Destinationen und
-der Region unterstützen sowie Leistungsvereinbarungen mit kommunalen, kantonalen oder regionalen Tourismusorganisationen abschliessen.
+2 Sie können insbesondere die Vermarktung von Destinationen und der
+Region unterstützen sowie Leistungsvereinbarungen mit kommunalen,
+kantonalen oder regionalen Tourismusorganisationen abschliessen.
 
 4
 
@@ -238,7 +242,8 @@ Eigentümerinnen und Eigentümern beziehungsweise Nutzniessungsberechtigten von 
 2.
 
 Von der Abgabepflicht ausgenommen sind Personen, die:
-eine kantonale Tourismusabgabe gemäss Art. 5 entrichten müssen; oder
+eine kantonale Tourismusabgabe gemäss Art. 5 entrichten müssen;
+oder
 2. gestützt auf Art. 74 Abs. 1 Ziff. 1-3 und 5-9 sowie Abs. 2 des Gesetzes über die Steuern des Kantons und der Gemeinden (Steuergesetz, StG)2 steuerbefreit sind.
 2
 
@@ -254,8 +259,7 @@ Betriebe führen oder Übernachtungsmöglichkeiten anbieten:
 Berghäuser und dergleichen);
 2. Campingplätze;
 3. Parahotelleriebetriebe (Ferienhäuser, Ferienwohnungen und entgeltliche Gästezimmer);
-4. alle anderen entgeltlichen Übernachtungsmöglichkeiten (Massenlager, Barackenlager, Klubhäuser, Bauernhöfe, Berghütten und
-dergleichen).
+4. alle anderen entgeltlichen Übernachtungsmöglichkeiten (Massenlager, Barackenlager, Klubhäuser, Bauernhöfe, Berghütten und dergleichen).
 2 Von der Abgabepflicht ausgenommen sind Personen, welche die Beherbergung nicht als Haupterwerbszweck anbieten und eine gemeinnützige Aufgabe wahrnehmen, insbesondere Schulen, Internate, Spitäler,
 Pflegeheime, Heilstätten oder Altersheime.
 
@@ -263,28 +267,34 @@ Art. 16
 
 3. Zweitwohnungen
 
-1 Als Zweitwohnungen gelten Wohngebäude und Wohnungen, die
-nicht durch mindestens eine Person mit steuerrechtlichem Wohnsitz in
-der entsprechenden Gemeinde dauerhaft bewohnt werden.
+1 Als Zweitwohnungen gelten Wohngebäude und Wohnungen, die nicht
+durch mindestens eine Person mit steuerrechtlichem Wohnsitz in der entsprechenden Gemeinde dauerhaft bewohnt werden.
+2
 
-Stand: 1. Januar 2017
+Nicht als Zweitwohnungen gelten Wohngebäude und Wohnungen, die:
+
+Stand: 15. Januar 2020
 
 5
 
 865.1
+1.
+2.
+3.
+4.
+5.
 
 Tourismusförderungsgesetz, TFG
 
-2 Nicht als Zweitwohnungen gelten Wohngebäude und Wohnungen,
-die:
-1. ausschliesslich durch Personen mit steuerrechtlichem Wohnsitz in
+ausschliesslich durch Personen mit steuerrechtlichem Wohnsitz in
 der entsprechenden Gemeinde genutzt werden;
-2. ausschliesslich als Geschäfts-, Gewerbe- und Dienstleistungsbetriebe genutzt werden;
-3. ausschliesslich an gemeldete Wochen- oder Kurzaufenthalterinnen
+ausschliesslich als Geschäfts-, Gewerbe- und Dienstleistungsbetriebe genutzt werden;
+ausschliesslich an gemeldete Wochen- oder Kurzaufenthalterinnen
 und Kurzaufenthalter vermietet werden;
-4. nicht bewohnt sind und entweder zur Vermietung oder zum Verkauf
+nicht bewohnt sind und entweder zur Vermietung oder zum Verkauf
 als Erstwohnung ausgeschrieben sind; oder
-5. nicht bewohnbar sind.
+nicht bewohnbar sind.
+
 3 Die Eigentümerinnen und Eigentümer beziehungsweise Nutzniessungsberechtigten haben die Ausnahmen gemäss Abs. 2 glaubhaft zu
 machen.
 
@@ -292,24 +302,27 @@ Art. 17
 
 4. öffentliche Transportunternehmen
 
-1 Transportunternehmen gelten als öffentlich im Sinne von Art. 14
+Transportunternehmen gelten als öffentlich im Sinne von Art. 14
 Abs. 1 Ziff. 3, wenn:
 1. sie Transportdienstleistungen in der Regel gegenüber allen Personen anbieten; und
 2. diese Personenbeförderung allgemein zugänglich ist.
+1
+
 2 Der Abgabepflicht unterstehen insbesondere Seilbahnen und Bergbahnen.
 
 Art. 18
 
-5. Gastwirtschaftsbetriebe
+5. Gastwirtschaftsbetrieb11
 
-1 Abgabepflichtig sind natürliche und juristische Personen, die Gastwirtschaftsbetriebe führen, die gemäss Art. 12 des Gesetzes über das
-Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz)3 eine Bewilligung benötigen.
+1 Abgabepflichtig sind natürliche und juristische Personen, die bewilligungspflichtige Gastwirtschaftsbetriebe gemäss Art. 7 des Gesetzes
+über das Gastgewerbe und den Handel mit alkoholischen Getränken
+(Gastgewerbegesetz, GGG3) führen.
 
 Von der Abgabepflicht befreit sind Gastwirtschaftsbetriebe, die:
-gemäss Art. 11 Ziff. 1, 2 oder 4 des Gastgewerbegesetzes von der
-Bewilligungspflicht befreit wurden; oder
-2. gemäss Art. 16 Ziff. 1, 2, 4, oder 6 des Gastgewerbegesetzes vom
-Erbringen des Nachweises der Fachkenntnisse befreit sind.
+gemäss Art. 6 Abs. 1 Ziff. 1 und 3 oder Abs. 2 Ziff. 1 und 2 GGG von
+der Bewilligungspflicht befreit wurden; oder
+2. gemäss Art. 11 Abs. 3 Ziff. 1, 2, 4 oder 7 GGG vom Erbringen des
+Nachweises der Fachkenntnisse befreit sind.
 2
 
 1.
@@ -320,30 +333,29 @@ Abgabefuss
 
 1 Die kommunale Tourismusabgabe ergibt sich aus der Vervielfachung
 der einfachen Abgabe mit dem Abgabefuss der jeweiligen Gemeinde.
+2 Jede Gemeinde legt einen Abgabefuss für die kommunale Tourismusabgabe zwischen 0.4 und 1 Einheit des einfachen Abgabesatzes fest.
 
 6
 
 Tourismusförderungsgesetz, TFG
 
-865.1
-
-2 Jede Gemeinde legt einen Abgabefuss für die kommunale Tourismusabgabe zwischen 0.4 und 1 Einheit des einfachen Abgabesatzes fest.
-
 Art. 20
+
+865.1
 
 Abgabe bei Beherbergungsbetrieben mit
 mehrwertsteuerpflichtigen Beherbergungsleistungen
 1. Grundsatz
 
-1 Beherbergungsbetriebe haben auf den mehrwertsteuerpflichtigen
-Beherbergungsleistungen des vorangehenden Kalenderjahres eine Abgabe zu leisten.
+1 Beherbergungsbetriebe haben auf den mehrwertsteuerpflichtigen Beherbergungsleistungen des vorangehenden Kalenderjahres eine Abgabe
+zu leisten.
 2 Die Berechnung der mehrwertsteuerpflichtigen Leistungen stützt sich
 grundsätzlich auf die Mehrwertsteuerabrechnungen gemäss Art. 78 des
 Bundesgesetzes über die Mehrwertsteuer (Mehrwertsteuergesetz,
-MWSTG)4 sowie die Finalisierungen der Beherbergungsbetriebe
-(Selbstveranlagung).
+MWSTG)4 sowie die Finalisierungen der Beherbergungsbetriebe (Selbstveranlagung).
 3 Ergeben sich aufgrund von Einschätzungsmitteilungen gemäss
-MWSTG Änderungen, verfügt die Veranlagungsinstanz die Tourismusabgabe neu; die Beherbergungsbetriebe sind zur Nachzahlung verpflichtet oder erhalten den zu viel bezahlten Betrag zurück.
+MWSTG Änderungen, verfügt die Veranlagungsinstanz die Tourismusabgabe neu; die Beherbergungsbetriebe sind zur Nachzahlung verpflichtet
+oder erhalten den zu viel bezahlten Betrag zurück.
 4
 
 Die einfache Abgabe richtet sich nach Art. 26 Abs. 2.
@@ -353,8 +365,8 @@ Art. 21
 2. Ausnahme
 
 1 Bei mehrwertsteuerpflichtigen Beherbergungsbetrieben, die binnen
-der Nachfrist gemäss Art. 40 Abs. 2 die Mehrwertsteuerabrechnung
-oder die Finalisierung nicht einreichen, wird die Abgabe pauschal festgelegt.
+der Nachfrist gemäss Art. 40 Abs. 2 die Mehrwertsteuerabrechnung oder
+die Finalisierung nicht einreichen, wird die Abgabe pauschal festgelegt.
 2 Die einfache Abgabe entspricht der doppelten Pauschale gemäss
 Art. 22.
 
@@ -363,8 +375,7 @@ Art. 22
 Abgabe bei Beherbergungsbetrieben ohne
 mehrwertsteuerpflichtige Beherbergungsleistungen
 
-Bei Beherbergungsbetrieben, die gemäss MWSTG4 keine mehrwertsteuerpflichtigen Beherbergungsleistungen erbringen, beträgt die
-einfache Abgabe je Kalenderjahr:
+Bei Beherbergungsbetrieben, die gemäss MWSTG4 keine mehrwertsteuerpflichtigen Beherbergungsleistungen erbringen, beträgt die einfache Abgabe je Kalenderjahr:
 1. für Hotelbetriebe, je Zimmer
 Fr.
 250.2. für entgeltliche Gästezimmer, je Zimmer
@@ -375,7 +386,10 @@ Fr.
 Fr.
 15.1
 
-Stand: 1. Januar 2017
+2 Die Veranlagungsinstanz kann bei Beherbergungsbetrieben, die keine
+mehrwertsteuerpflichtigen Beherbergungsleistungen erbringen, die einfa-
+
+Stand: 15. Januar 2020
 
 7
 
@@ -383,10 +397,8 @@ Stand: 1. Januar 2017
 
 Tourismusförderungsgesetz, TFG
 
-2 Die Veranlagungsinstanz kann bei Beherbergungsbetrieben, die keine mehrwertsteuerpflichtigen Beherbergungsleistungen erbringen, die
-einfache Abgabe bei Vorliegen eines Härtefalls, namentlich bei einem
-Missverhältnis zu den erbrachten Beherbergungsleistungen, herabsetzen. Die Beherbergungsbetriebe haben den Härtefall glaubhaft zu machen.
-
+che Abgabe bei Vorliegen eines Härtefalls, namentlich bei einem Missverhältnis zu den erbrachten Beherbergungsleistungen, herabsetzen. Die
+Beherbergungsbetriebe haben den Härtefall glaubhaft zu machen.
 Art. 23
 
 Abgabe bei Zweitwohnungen, Ferienwohnungen,
@@ -404,12 +416,11 @@ Abgabe bei öffentlichen Transportunternehmen
 1. Gegenstand der Abgabe
 
 1 Öffentliche Transportunternehmen haben auf dem Umsatz aus den
-touristischen Transportleistungen des vorangehenden Kalenderjahres
-im Kanton Nidwalden (abgabepflichtiger Umsatz) eine Abgabe zu leisten.
+touristischen Transportleistungen des vorangehenden Kalenderjahres im
+Kanton Nidwalden (abgabepflichtiger Umsatz) eine Abgabe zu leisten.
 2 Die Veranlagungsinstanz legt den Anteil der touristischen Transportleistungen an den gesamten Verkehrsleistungen fest.
-3 Bei interkantonalen oder interkommunalen Leistungserbringern ist
-zur Ermittlung der im Kanton Nidwalden erbrachten touristischen Transportleistungen die Steuerausscheidung gemäss Steuergesetzgebung
-beizuziehen.
+3 Bei interkantonalen oder interkommunalen Leistungserbringern ist zur
+Ermittlung der im Kanton Nidwalden erbrachten touristischen Transportleistungen die Steuerausscheidung gemäss Steuergesetzgebung beizuziehen.
 
 Art. 25
 
@@ -420,25 +431,22 @@ a) Berechnung
 1. Berechnung der einfachen Abgabe gestützt auf den satzbestimmenden Umsatz (Art. 26);
 2. Berechnung des tatsächlichen Abgabesatzes (Art. 27 Abs. 1);
 3. Berechnung der einfachen Abgabe gestützt auf den abgabepflichtigen Umsatz (Art. 27 Abs. 2).
+2 Stimmt der abgabepflichtige Umsatz mit dem satzbestimmenden Umsatz überein, erfolgt die Berechnung der einfachen Abgabe direkt gemäss
+Art. 26 Abs. 2.
 
 8
 
 Tourismusförderungsgesetz, TFG
 
-865.1
-
-2 Stimmt der abgabepflichtige Umsatz mit dem satzbestimmenden
-Umsatz überein, erfolgt die Berechnung der einfachen Abgabe direkt
-gemäss Art. 26 Abs. 2.
-
 Art. 26
+
+865.1
 
 b) satzbestimmender Umsatz
 
 1 Der gesamte Umsatz des öffentlichen Transportunternehmens aus
 den touristischen Transportleistungen ist satzbestimmend.
-2 Die einfache Abgabe beträgt gestützt auf den satzbestimmenden
-Umsatz:
+2 Die einfache Abgabe beträgt gestützt auf den satzbestimmenden Umsatz:
 1. 2.0 % des satzbestimmenden Umsatzes bis Fr. 125‘000.–;
 2. plus 1.33 % des satzbestimmenden Umsatzes über Fr. 125‘000.–
 bis Fr. 375‘000.–;
@@ -452,32 +460,21 @@ bis Fr. 3‘875‘000.–;
 bis Fr. 7‘875‘000.–;
 7. plus 0.22 % des satzbestimmenden Umsatzes über Fr. 7‘875‘000.–
 bis Fr. 15‘875‘000.–;
-8. plus
-0.16 %
-des
-satzbestimmenden
-Umsatzes
-über
-Fr. 15‘875‘000.– bis Fr. 31‘875‘000.–;
-9. plus
-0.11 %
-des
-satzbestimmenden
-Umsatzes
-über
-Fr. 31‘875‘000.–.
+8. plus 0.16 % des satzbestimmenden Umsatzes über Fr. 15‘875‘000.–
+bis Fr. 31‘875‘000.–;
+9. plus 0.11 % des satzbestimmenden Umsatzes über Fr. 31‘875‘000.–
+.
 
 Art. 27
 
 c) Abgabesatz, einfache Abgabe
 
-1 Der tatsächliche Abgabesatz ergibt sich aus der einfachen Abgabe
-gemäss Art. 26 dividiert durch den satzbestimmenden Umsatz; es wird
-auf zwei Kommastellen gerundet.
+1 Der tatsächliche Abgabesatz ergibt sich aus der einfachen Abgabe gemäss Art. 26 dividiert durch den satzbestimmenden Umsatz; es wird auf
+zwei Kommastellen gerundet.
 2 Die einfache Abgabe ergibt sich aus dem abgabepflichtigen Umsatz
 multipliziert mit dem Abgabesatz gemäss Abs. 1.
 
-Stand: 1. Januar 2017
+Stand: 15. Januar 2020
 
 9
 
@@ -488,33 +485,26 @@ Tourismusförderungsgesetz, TFG
 
 Abgabe bei Gastwirtschaftsbetrieben
 
-Die einfache Abgabe beträgt bei Gastwirtschaftsbetrieben:
-Berghütten
-Fr. 600.Gastwirtschaftsbetriebe gemäss Art. 16 Ziff. 3
-und 5 des Gastgewerbegesetzes3
-Fr. 600.3. andere Gastwirtschaftsbetriebe
+1 Die einfache Abgabe beträgt bei Gastwirtschaftsbetrieben:
+1. Berghütten
+Fr. 600.2.11 Gastwirtschaftsbetriebe gemäss Art. 11 Abs. 3
+Ziff. 3 GGG3
+Fr. 600.2a11 Gastwirtschaftsbetriebe gemäss Art. 11Abs. 3
+Ziff. 6 GGG
+Fr. 240.3. andere Gastwirtschaftsbetriebe
 mit höchstens 50 Sitzplätzen
 Fr. 600.4. andere Gastwirtschaftsbetriebe
 mit Sitzplätzen zwischen 51 und 100
 Fr. 900.5. andere Gastwirtschaftsbetriebe
 mit Sitzplätzen zwischen 101 und 200
-Fr. 1'200.6. andere Gastwirtschaftsbetriebe
+Fr. 1'200.6. Andere Gastwirtschaftsbetriebe
 mit mehr als 200 Sitzplätzen
-Fr. 1'500.1
+Fr. 1'500.2 Bei nicht dauernd genutzten Sälen sind 20 Prozent der Sitzplätze anrechenbar.
+3
 
-1.
-2.
+Die Direktion erlässt Richtlinien zur Berechnung der Anzahl Sitzplätze.
 
-2 Bei nicht dauernd genutzten Sälen sind 20 Prozent der Sitzplätze anrechenbar.
-3 Die Direktion erlässt Richtlinien zur Berechnung der Anzahl Sitzplätze.
-4
-
-1.
-2.
-
-Die einfache Abgabe wird um 40 Prozent herabgesetzt:
-bei Einsaisonbetrieben;
-bei Gastwirtschaftsbetrieben gemäss Art. 16 Ziff. 5 des Gastgewerbegesetzes3.
+4 Bei Einsaisonbetrieben wird die einfache Abgabe um 40 Prozent herabgesetzt.11
 
 Art. 29
 
@@ -531,8 +521,7 @@ Art. 30
 Verwendung
 
 1 Die Mittel aus der kommunalen Tourismusabgabe und Tourismusförderungsbeiträge sind für die Aufgaben gemäss Art. 13 zu verwenden.
-2 Die Gemeinden können Beiträge an kommunale, kantonale oder regionale Tourismusorganisationen gewähren; auf die Gewährung von
-Beiträgen besteht kein Rechtsanspruch.
+2 Die Gemeinden können Beiträge an kommunale, kantonale oder regionale Tourismusorganisationen gewähren; auf die Gewährung von Beiträgen besteht kein Rechtsanspruch.
 3 Die Gemeinden gewähren die Beiträge nach Umfang und Bedeutung
 der Leistungen sowie im Rahmen der vorhandenen Mittel; sie können
 dazu Leistungsvereinbarungen abschliessen.
@@ -547,8 +536,7 @@ Art. 31
 
 Rückforderung
 
-1 Beiträge sind zurückzufordern, wenn die Voraussetzungen für die
-Gewährung nicht mehr erfüllt sind oder die Pflichten gemäss Leistungsvereinbarung beziehungsweise Auflagen nicht eingehalten werden.
+1 Beiträge sind zurückzufordern, wenn die Voraussetzungen für die Gewährung nicht mehr erfüllt sind oder die Pflichten gemäss Leistungsvereinbarung beziehungsweise Auflagen nicht eingehalten werden.
 2 Die zurückerstatteten Beiträge sind zweckgebunden für die Tourismusförderung einzusetzen.
 
 IV.
@@ -559,19 +547,16 @@ Art. 32
 
 Grundsatz
 
-Zum Bürgenstock Resort zählen diejenigen Beherbergungsbetriebe,
-öffentlichen Transportunternehmen, Zweitwohnungen und Gastwirtschaftsbetriebe, die:
+Zum Bürgenstock Resort zählen diejenigen Beherbergungsbetriebe, öffentlichen Transportunternehmen, Zweitwohnungen und Gastwirtschaftsbetriebe, die:
 1. sich auf dem Bürgenstock in den Gemeinden Stansstad und Ennetbürgen befinden; und
 2. wirtschaftlich dem Resort zugerechnet werden können.
 Art. 33
 
 Kantonale Tourismusabgabe
 
-1 Abgabepflichtige Personen gemäss Art. 14, die dem Bürgenstock
-Resort zuzurechnen sind, haben dem Kanton eine Tourismusabgabe zu
-bezahlen; es ist keine kommunale Tourismusabgabe zu entrichten.
-2 Die kantonale Tourismusabgabe richtet sich nach Art. 14 ff. Es gilt
-der kantonale Abgabefuss.
+1 Abgabepflichtige Personen gemäss Art. 14, die dem Bürgenstock Resort zuzurechnen sind, haben dem Kanton eine Tourismusabgabe zu bezahlen; es ist keine kommunale Tourismusabgabe zu entrichten.
+2 Die kantonale Tourismusabgabe richtet sich nach Art. 14 ff. Es gilt der
+kantonale Abgabefuss.
 3 Für die mehrwertsteuerpflichtigen Beherbergungsbetriebe und die öffentlichen Transportunternehmen ist jeweils eine Abgabe auf dem gesamten abgabepflichtigen Umsatz im Bürgenstock Resort zu entrichten.
 
 Art. 34
@@ -580,13 +565,12 @@ Kurtaxe
 1. Abgabepflicht, Höhe
 
 1 Eine Kurtaxe je Übernachtung haben natürliche Personen zu entrichten, die:
-1. entgeltlich in Hotelbetrieben übernachten, die dem Bürgenstock
-Resort zuzurechnen sind;
+1. entgeltlich in Hotelbetrieben übernachten, die dem Bürgenstock Resort zuzurechnen sind;
 2. keinen steuerrechtlichen Wohnsitz in den Gemeinden Ennetbürgen
 oder Stansstad aufweisen; und
 3. nicht als Wochen- oder Kurzaufenthalter gemeldet sind.
 
-Stand: 1. Januar 2017
+Stand: 15. Januar 2020
 
 11
 
@@ -606,8 +590,9 @@ Art. 35
 
 Die Kurtaxe wird über die Hotelbetriebe bezogen.
 
-3 Die Hotelbetriebe haben quartalsweise die erforderlichen Angaben
-auf einem amtlichen Formular bei der Veranlagungsinstanz einzureichen.
+Die Hotelbetriebe haben quartalsweise die erforderlichen Angaben auf
+einem amtlichen Formular bei der Veranlagungsinstanz einzureichen.
+3
 
 Art. 36
 1
@@ -631,29 +616,29 @@ Art. 37
 
 Zuständigkeit
 
-Das Amt ist zuständig für die Veranlagung und den Bezug der kantonalen und kommunalen Tourismusabgabe.
+Das Amt ist zuständig für die Veranlagung und den Bezug der kantonalen
+und kommunalen Tourismusabgabe.
 Art. 38
 
 Meldepflichten
 
-1 Die Gemeinden haben der Veranlagungsinstanz insbesondere die
-abgabepflichtigen Beherbergungsbetriebe, öffentlichen Transportunternehmen sowie Eigentümerinnen und Eigentümer beziehungsweise
-Nutzniessungsberechtigte von Zweitwohnungen zu melden.
+1 Die Gemeinden haben der Veranlagungsinstanz insbesondere die abgabepflichtigen Beherbergungsbetriebe, öffentlichen Transportunternehmen sowie Eigentümerinnen und Eigentümer beziehungsweise Nutzniessungsberechtigte von Zweitwohnungen zu melden.
 
-Die Bewilligungsinstanz gemäss Gastgewerbegesetz3 hat der Veranlagungsinstanz die für die Veranlagung erforderlichen Daten zu den
-Gastwirtschaftsbetrieben zu melden.
+Die Bewilligungsinstanz gemäss Gastgewerbegesetz3 hat der Veranlagungsinstanz die für die Veranlagung erforderlichen Daten zu den Gastwirtschaftsbetrieben zu melden.
 2
+
+3 Die Veranlagungsinstanz stellt die Liste der Abgabepflichtigen elektronisch zur Verfügung:
 
 12
 
 Tourismusförderungsgesetz, TFG
 
-865.1
+1.
+2.
 
-3 Die Veranlagungsinstanz stellt die Liste der Abgabepflichtigen elektronisch zur Verfügung:
-1. den Gemeinden; und
-2. dem Kanton zur Erfassung in der kantonalen Datenplattform gemäss dem Gesetz über die Harmonisierung amtlicher Register
-(Kantonales Registerharmonisierungsgesetz, kRHG)5.
+den Gemeinden; und
+dem Kanton zur Erfassung in der kantonalen Datenplattform gemäss
+dem Gesetz über die Harmonisierung amtlicher Register (Kantonales Registerharmonisierungsgesetz, kRHG)5.
 
 Art. 39
 1
@@ -662,6 +647,8 @@ Art. 39
 2.
 3.
 2
+
+865.1
 
 Mitwirkungspflichten der Abgabepflichtigen
 1. allgemein
@@ -678,30 +665,27 @@ Art. 40
 2. Beherbergungsbetriebe mit mehrwertsteuerpflichtigen Beherbergungsleistungen
 
 Die Beherbergungsbetriebe gemäss Art. 20 sind verpflichtet:
-ihre Mehrwertsteuerabrechnungen in Kopie binnen der Frist gemäss Art. 71 MWSTG4 bei der Veranlagungsinstanz einzureichen;
+ihre Mehrwertsteuerabrechnungen in Kopie binnen der Frist gemäss
+Art. 71 MWSTG4 bei der Veranlagungsinstanz einzureichen;
 2. die Finalisierung in Kopie binnen der Frist gemäss Art. 72 Abs. 1
 MWSTG bei der Veranlagungsinstanz einzureichen;
-3. Einschätzungsmitteilungen gemäss Art. 78 MWSTG binnen drei
-Monaten nach Rechtskraft bei der Veranlagungsinstanz einzureichen.
+3. Einschätzungsmitteilungen gemäss Art. 78 MWSTG binnen drei Monaten nach Rechtskraft bei der Veranlagungsinstanz einzureichen.
 1
 
 1.
 
-2 Reichen die abgabepflichtigen Beherbergungsbetriebe die Mehrwertsteuerabrechnungen und die Finalisierungen nicht rechtzeitig bei
-der Veranlagungsinstanz ein, setzt diese den säumigen Beherbergungsbetrieben unter Androhung von Art. 21 eine Nachfrist an.
+2 Reichen die abgabepflichtigen Beherbergungsbetriebe die Mehrwertsteuerabrechnungen und die Finalisierungen nicht rechtzeitig bei der Veranlagungsinstanz ein, setzt diese den säumigen Beherbergungsbetrieben unter Androhung von Art. 21 eine Nachfrist an.
 
 Art. 41
 
 Veranlagung
 
-Die Veranlagungsinstanz prüft die eingereichten Unterlagen und
+1 Die Veranlagungsinstanz prüft die eingereichten Unterlagen und
 nimmt die erforderlichen Untersuchungshandlungen vor.
-1
+2 Kommen Abgabepflichtige ihrer Mitwirkungspflicht nicht nach, wird die
+Veranlagung nach pflichtgemässem Ermessen vorgenommen; vorbehalten bleibt Art. 21.
 
-2 Kommen Abgabepflichtige ihrer Mitwirkungspflicht nicht nach, wird
-die Veranlagung nach pflichtgemässem Ermessen vorgenommen; vorbehalten bleibt Art. 21.
-
-Stand: 1. Januar 2017
+Stand: 15. Januar 2020
 
 13
 
@@ -712,12 +696,12 @@ Tourismusförderungsgesetz, TFG
 
 Gebühren, Kosten
 
-1 Im Veranlagungsverfahren werden keine Gebühren erhoben; den
-Abgabepflichtigen können jene Kosten auferlegt werden, die sie durch
+1 Im Veranlagungsverfahren werden keine Gebühren erhoben; den Abgabepflichtigen können jene Kosten auferlegt werden, die sie durch
 schuldhafte Verletzung der Mitwirkungspflichten verursacht haben.
 2 Die Kosten für die Erhebung der Abgabepflichtigen sowie für die Veranlagung und den Bezug der Tourismusabgabe werden anteilsmässig
-durch die kommunalen und kantonalen Tourismusabgaben finanziert;
-der Anteil ergibt sich aus dem Verhältnis der kommunalen beziehungsweise kantonalen Tourismusabgaben.
+durch die kommunalen und kantonalen Tourismusabgaben finanziert; der
+Anteil ergibt sich aus dem Verhältnis der kommunalen beziehungsweise
+kantonalen Tourismusabgaben.
 
 B.
 
@@ -728,26 +712,23 @@ Art. 43
 Veranlagungsverjährung
 
 Das Recht, eine Abgabe zu veranlagen, verjährt:
-bei abgabepflichtigen und mehrwertsteuerpflichtigen Beherbergungsbetrieben zwei Jahre nach Ablauf der Festsetzungsverjährung gemäss Art. 42 MWSTG4;
-2. bei allen anderen Abgabepflichtigen fünf Jahre nach Ablauf des
-Kalenderjahres, für das die Tourismusabgabe geschuldet ist.
+bei abgabepflichtigen und mehrwertsteuerpflichtigen Beherbergungsbetrieben zwei Jahre nach Ablauf der Festsetzungsverjährung
+gemäss Art. 42 MWSTG4;
+2. bei allen anderen Abgabepflichtigen fünf Jahre nach Ablauf des Kalenderjahres, für das die Tourismusabgabe geschuldet ist.
 1
 
 1.
 
-2 Für die Unterbrechung und den Stillstand der Verjährung gilt das
-Steuergesetz2.
+2 Für die Unterbrechung und den Stillstand der Verjährung gilt das Steuergesetz2.
 3 Das Recht, eine Abgabe zu veranlagen, verjährt in jedem Fall zehn
-Jahre nach Ablauf des Kalenderjahres, für das die Tourismusabgabe
-geschuldet ist.
+Jahre nach Ablauf des Kalenderjahres, für das die Tourismusabgabe geschuldet ist.
 
 Art. 44
 
 Bezugsverjährung
 
 1 Das Recht, die veranlagte Tourismusabgabe geltend zu machen, verjährt fünf Jahre nachdem der Anspruch rechtskräftig geworden ist.
-2 Für die Unterbrechung und den Stillstand der Verjährung gilt das
-Steuergesetz2.
+2 Für die Unterbrechung und den Stillstand der Verjährung gilt das Steuergesetz2.
 3 Das Recht, die veranlagte Tourismusabgabe geltend zu machen, verjährt in jedem Fall zehn Jahre nachdem der Anspruch rechtskräftig geworden ist.
 
 14
@@ -764,14 +745,15 @@ Art. 45
 
 Aufsicht
 
-Die Direktion ist zuständig für die Aufsicht über die Veranlagung und
-den Bezug der Tourismusabgaben sowie die Verwendung der Mittel aus
-dem Tourismusfonds.
+Die Direktion ist zuständig für die Aufsicht über die Veranlagung und den
+Bezug der Tourismusabgaben sowie die Verwendung der Mittel aus dem
+Tourismusfonds.
 Art. 46
 
 Vollzug
 
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
+
 VII.
 
 STRAF-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -780,14 +762,13 @@ Art. 47
 
 Strafbestimmungen
 
-1 Vorsätzliche oder grobfahrlässige Widerhandlungen gegen Bestimmungen dieses Gesetzes und gestützt darauf erlassene Ausführungsbestimmungen oder Verfügungen werden mit Busse bis Fr. 20‘000.bestraft.
+1 Vorsätzliche oder grobfahrlässige Widerhandlungen gegen Bestimmungen dieses Gesetzes und gestützt darauf erlassene Ausführungsbestimmungen oder Verfügungen werden mit Busse bis Fr. 20‘000.- bestraft.
 2
 
 Versuch und Gehilfenschaft sind strafbar.
 
 Strafbar macht sich insbesondere, wer:
-als abgabepflichtige Person bewirkt, dass eine Veranlagung zu
-Unrecht unterbleibt;
+als abgabepflichtige Person bewirkt, dass eine Veranlagung zu Unrecht unterbleibt;
 2. als abgabepflichtige Person bewirkt, dass eine rechtskräftige Veranlagung unvollständig ist;
 3. seiner Mitwirkungspflicht nicht nachkommt;
 4. durch falsche Angaben einen Beitrag zur Förderung des Tourismus
@@ -805,7 +786,7 @@ Busse verurteilt.
 der Tat, spätestens aber nach zehn Jahren seit der letzten strafbaren
 Handlung.
 
-Stand: 1. Januar 2017
+Stand: 15. Januar 2020
 
 15
 
@@ -817,18 +798,17 @@ Tourismusförderungsgesetz, TFG
 Übergangsbestimmungen
 1. Kurtaxenreglemente, Abgabefuss
 
-1 Die Gemeinden haben ihre Kurtaxenreglemente auf den Zeitpunkt
-des Inkrafttretens dieses Gesetzes aufzuheben und den Abgabefuss für
-die kommunale Tourismusabgabe festzulegen.
-2 Legt eine Gemeinde den Abgabefuss nicht rechtzeitig fest, gilt der
-kantonale Abgabefuss in der jeweiligen Gemeinde.
+1 Die Gemeinden haben ihre Kurtaxenreglemente auf den Zeitpunkt des
+Inkrafttretens dieses Gesetzes aufzuheben und den Abgabefuss für die
+kommunale Tourismusabgabe festzulegen.
+2 Legt eine Gemeinde den Abgabefuss nicht rechtzeitig fest, gilt der kantonale Abgabefuss in der jeweiligen Gemeinde.
 
 Art. 49
 
 2. Kantonsbeitrag
 
 Der Landrat legt den Kantonsbeitrag im Sinne von Art. 9 für das erste
-Jahr nach Inkrafttreten dieses Gesetzes von höchstens Fr. 300‘000.fest.
+Jahr nach Inkrafttreten dieses Gesetzes von höchstens Fr. 300‘000.- fest.
 Art. 50
 
 Änderung bisherigen Rechts
@@ -840,8 +820,7 @@ Art. 51
 
 2. Gastgewerbeverordnung
 
-Die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über das
-Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbeverordnung, GGV)6 wird wie folgt geändert: …
+Die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbeverordnung, GGV)6 wird wie folgt geändert: …
 Art. 52
 
 3. Fischereiverordnung
@@ -893,9 +872,12 @@ A 1971, 754
 A 1972, 440, 923
 10
 NG 132.2
+11
+Fassung gemäss Landratsbeschluss vom 21. November 2018, A 2018, 2015, A 2019,
+2215; in Kraft seit 1. Januar 2020
 2
 3
 
-Stand: 1. Januar 2017
+Stand: 15. Januar 2020
 
 17
