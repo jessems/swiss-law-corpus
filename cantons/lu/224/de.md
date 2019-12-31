@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "224"
 title: "Kantonsratsbeschluss über die Grundbuchkreise"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/224/versions/2175/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/224/versions/3510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11880"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Grundbuchkreise
 
-vom 03.11.2014 (Stand 01.06.2015)
+vom 03.11.2014 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Grundbuchkreis Luzern West
 
-<sup>1</sup> Der Grundbuchkreis Luzern West umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell.
+<sup>1</sup> Der Grundbuchkreis Luzern West umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell. \*
 
 <sup>2</sup> Die Grundbuchverwaltung des Grundbuchkreises hat ihren Sitz in Schüpfheim.
 
@@ -46,12 +46,14 @@ K 2014 3131 | G 2015 12
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 03.11.2014 | 01.06.2015 | Erstfassung | K 2014 3131 \| G 2015 12 |
+| § 1 Abs. 1 | 18.06.2019 | 01.01.2020 | geändert | G 2019-026 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 03.11.2014 | 01.06.2015 | Erlass | Erstfassung | K 2014 3131 \| G 2015 12 |
+| 18.06.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | G 2019-026 |
 
 [^1]: SRL Nr. 200 (G 2015 1)
 [^2]: KR 2015 1301
