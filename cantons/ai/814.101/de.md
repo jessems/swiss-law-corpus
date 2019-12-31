@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "814.101"
 title: "Standeskommissionsbeschluss über Abfallbewirtschaftung und Gebührenbezug"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/2176/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über
 Abfallbewirtschaftung und Gebührenbezug *
 (StKB Abfall)
-vom 7. Januar 1997 (Stand 1. Januar 2015)
+vom 7. Januar 1997 (Stand 1. Januar 2020)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 11 Abs. 2 des Einführungsgesetzes zum Bundesgesetz
 über den Umweltschutz (EG USG) vom 25. April 1993,
@@ -70,6 +70,10 @@ Kanton Appenzell Innerrhoden
 Kompostierbare Abfälle: Organische Abfälle, die kompostiert und verwertet
 werden können.
 2
+
+Küchenabfälle: Kompostierbare Abfälle, die bei der Bereitstellung oder
+Verarbeitung von Lebensmitteln anfallen. *
+2a
 
 Separat zu sammelnde Abfälle: Abfälle aus Haushalt, Gewerbe, Industrie
 und Dienstleistungsbetrieben, welche ganz oder teilweise der Verwertung
@@ -130,10 +134,9 @@ Landesteil gemäss den Vorschriften des Zweckverbands Kehrichtverwertung
 Rheintal (KVR) bereitzustellen und zu entsorgen. Betriebe mit ausserordentlichem Kehrichtanfall können von dieser Regelung ausgenommen werden. *
 1
 
-Kompostierbare Abfälle sind nach Möglichkeit selbst zu kompostieren. Bei
-Mehrfamilienhäusern sind Kompostierplätze in angemessener Grösse zur
-Verfügung zu stellen.
 2
+
+Kompostierbare Abfälle sind nach Möglichkeit selbst zu kompostieren. *
 
 Die separat zu sammelnden Abfälle und Sonderabfälle müssen den entsprechenden Spezialabfuhren mitgegeben oder zu den dafür vorgesehenen
 Sammelstellen gebracht werden. Sie dürfen weder mit anderen Abfällen vermischt noch mit diesen zusammen entsorgt werden. Betriebe führen grössere Mengen dieser Abfälle selbst und auf eigene Kosten der Verwertung zu.
@@ -152,9 +155,9 @@ In den Abfallführern werden die zulässigen bzw. zu verwendenden Abfallbehältn
 und nicht zugelassene Abfallbehältnisse werden nicht entsorgt.
 1
 
-Die Abfälle sind frühestens am Vorabend des Abfuhrtages bei der bewohnten oder genutzten Liegenschaft an einer für die Durchfahrt der Kehrichtfahrzeuge geeigneten Stelle bereitzustellen. Der Fussgänger- und Fahrverkehr
-darf nicht behindert werden. In den Wintermonaten ist besonders auf die
-Schneeräumung Rücksicht zu nehmen.
+Der Fussgänger- und Fahrverkehr darf durch die Bereitstellung der Abfälle
+nicht behindert werden. In den Wintermonaten ist besonders auf die
+Schneeräumung Rücksicht zu nehmen. *
 2
 
 Für einzelne Überbauungen oder Gebiete können Standplätze für die Abfallbehältnisse bezeichnet werden.
@@ -164,6 +167,14 @@ Für die vorschriftsgemässe Bereitstellung der Abfälle sind bei Wohnungen
 die Bewohner, bei Betrieben und Anlagen deren Betreiber1) verantwortlich.
 4
 
+Art. 9
+
+Einschränkungen bei der Kehrichtabfuhr
+
+Abfälle, die nicht unter den Begriff Siedlungsabfälle fallen, werden von der
+Kehrichtabfuhr nicht entsorgt.
+1
+
 1)
 
 Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
@@ -171,16 +182,9 @@ Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschle
 3
 
 814.101
-Art. 9
+2
 
 Kanton Appenzell Innerrhoden
-Einschränkungen bei der Kehrichtabfuhr
-
-Abfälle, die nicht unter den Begriff Siedlungsabfälle fallen, werden von der
-Kehrichtabfuhr nicht entsorgt.
-1
-
-2
 
 Insbesondere dürfen der Kehrichtabfuhr nicht mitgegeben werden:
 
@@ -230,16 +234,15 @@ Gebühren, Grundsätze
 Es werden pro Landesteil Grundgebühren und mengenabhängige Gebühren erhoben.
 1
 
+Grundgebühren werden erhoben, sofern eine Liegenschaft überbaut ist.
+Die Grundgebühr erhöht sich durch Zuschläge je nach Gebäudenutzung. *
+2
+
 4
 
 Kanton Appenzell Innerrhoden
 
 814.101
-
-Die Grundgebühr beträgt Fr. 20.-- bis Fr. 100.-- je überbaute Liegenschaft
-zuzüglich Fr. 20.-- bis Fr. 100.-- je weitere Miet- oder Eigentumswohnung
-bzw. weiteren Gewerbe- oder Industriebetrieb. *
-2
 
 Von der Grundgebühr befreit sind Liegenschaften, die einzig überbaut sind
 mit Bauten und Anlagen, die nicht für Wohn- und Gewerbezwecke errichtet
@@ -252,7 +255,7 @@ Streueschopfen) oder mit landwirtschaftlich genutzten Alphütten im Alpgebiet ge
 
 4
 
-Campingplätze sind den Miet- oder Eigentumswohnungen gleichgestellt. *
+Standplätze auf Campingplätzen sind Wohnungen gleichgestellt. *
 
 Für die Bezahlung der Grundgebühr haftet der Grundeigentümer im Zeitpunkt der Rechnungsstellung, die in der Regel in der ersten Jahreshälfte erfolgt. Bei in Stockwerkeigentumsanteile aufgeteilten Liegenschaften haftet
 die Stockwerkeigentümergemeinschaft für die Bezahlung der gesamten
@@ -265,12 +268,33 @@ abweichend regeln und insbesondere mit ausserkantonalen Entsorgern Verträge abs
 von diesem Standeskommissionsbeschluss geregelt werden.
 1
 
+Art. 12b * Pauschalgebühren
+Wer Küchenabfälle in der zentralen Wertstoffsammelstelle entsorgt, entrichtet eine Pauschalgebühr für jedes Kalenderjahr. Es wird unterschieden
+zwischen Pauschalgebühren für private Haushalte, für Gastgewerbebetriebe
+und Jugendunterkünfte und für alle anderen Betriebe. Der Vollzug erfolgt
+durch eine Zugangskontrolle.
+1
+
+Die Pauschalgebühr für Gastgewerbebetriebe und Jugendunterkünfte richtet sich nach der Anzahl gewichteter Sitzplätze. Die Gewichtung erfolgt im
+Verhältnis der Monate, während denen der Betrieb geöffnet ist, zu einem
+ganzen Jahr. Fünf Aussensitzplätze entsprechen einem Innensitzplatz.
+2
+
+Die Pauschalgebühr für andere Betriebe richtet sich nach der Anzahl der
+Standorte, an denen der Betrieb Nahrungsmittel herstellt oder verkauft.
+3
+
 Art. 13
 1
 
 Gebühren, Festlegung
 
 Die Gebühren richten sich nach dem Anhang. *
+5
+
+814.101
+
+Kanton Appenzell Innerrhoden
 
 Defizite sind auf das folgende Rechnungsjahr zu übertragen und Überschüsse zweckgebunden zu fondieren.
 2
@@ -287,12 +311,8 @@ Zahlungsfrist gilt auch dann, wenn ein Rechtsmittel eingereicht worden ist. *
 
 …*
 
-5
-
-814.101
 Art. 15
 
-Kanton Appenzell Innerrhoden
 Kontrolle
 
 Bereitgestellte Abfälle, die nicht den Vorschriften entsprechen oder dies
@@ -309,12 +329,18 @@ Inkrafttreten
 Dieser Beschluss tritt nach Annahme durch die Standeskommission rückwirkend auf den 1. Januar 1997 in Kraft.
 1
 
-A1. Anhang 1: Gebührentarif (inkl. 8% MWSt.)
+A1. Anhang 1: Gebührentarif (inkl. 7.7% MWSt.) *
 A1.1. Grundgebühren
-Art. A1-1 *
+Art. A1-1 * Grundgebühr und Zuschläge *
 Die Grundgebühr pro überbaute Liegenschaft beträgt Fr. 51.--. Pro weitere
-Miet- oder Eigentumswohnung und pro weiterem Gewerbe- oder Industriebetrieb wird ein Gebührenzuschlag von Fr. 33.-- erhoben.
+Wohnung und pro weiterem Gewerbe- oder Industriebetrieb wird ein Gebührenzuschlag von Fr. 33.-- erhoben. *
 1
+
+6
+
+Kanton Appenzell Innerrhoden
+
+814.101
 
 A1.2. Mengenabhängige Gebühren
 Art. A1-2 * Sonderabfälle und andere kontrollpflichtige Abfälle aus Haushalten
@@ -326,12 +352,6 @@ und andere kontrollpflichtige Abfälle pro Jahr und Haushalt an, ist pro zusätz
 
 Bauschutt bis 0.5 m³ pro Jahr und Haushalt kann gratis abgegeben werden. Darüber hinaus ist pro zusätzlichem Kubikmeter eine Entsorgungsgebühr von Fr. 100.-- zu entrichten. *
 2
-
-6
-
-Kanton Appenzell Innerrhoden
-
-814.101
 
 Art. A1-3 * Sonderabfälle und andere kontrollpflichtige Abfälle aus
 Gewerbe-, Industrie- und Dienstleistungsbetrieben
@@ -350,34 +370,15 @@ Bei der Abgabe von Benzin, Diesel oder Heizölen ist pro Kilogramm eine
 Entsorgungsgebühr von Fr. 2.-- zu entrichten.
 4
 
-Art. A1-4 * Hauskehricht und kompostierbare Abfälle
+Art. A1-3a *
+
+Hauskehricht
+
 Die Gebühren für die Entsorgung von Hauskehricht (gemischte brennbare
 Abfälle wie Kehricht und Sperrgut) richten sich im inneren Landesteil nach
 dem Gebührentarif des Vereins A-Region (Abfallregion St.Gallen-Rorschach-Appenzell), im äusseren Landesteil nach dem Gebührentarif des
 Zweckverbands Kehrichtverwertung Rheintal (KVR).
 1
-
-Kompostierbare Abfälle können im inneren Landesteil in Säcken oder zu
-Bündeln gebunden an den Grüngutsammeltagen zur Abholung bereitgestellt
-oder während den Öffnungszeiten in der zentralen Wertstoffsammelstelle
-abgeben werden. Es gilt:
-2
-
-a)
-b)
-c)
-d)
-
-Säcke oder Gebinde mit einem Volumen von 35 Litern sind mit einer
-Gebührenmarke im Wert von Fr. 1.60 zu versehen;
-Säcke oder Gebinde mit einem Volumen von 60 Litern oder Bündel
-mit einer Grösse von weniger als 100 cm x 50 cm x 50 cm sind mit
-zwei Gebührenmarken im Wert von Fr. 3.20 zu versehen;
-Säcke oder Gebinde mit einem Volumen von 110 Litern sind mit drei
-Gebührenmarken im Wert von Fr. 4.80 zu versehen;
-Bündel mit Massen von mehr als 100 cm x 50 cm x 50 cm sind mit
-vier Gebührenmarken im Wert von Fr. 6.40 zu versehen; sie dürfen
-maximal ein Gewicht von 25 Kilogramm aufweisen.
 
 7
 
@@ -385,12 +386,67 @@ maximal ein Gewicht von 25 Kilogramm aufweisen.
 
 Kanton Appenzell Innerrhoden
 
+Art. A1-4 * Kompostierbare Abfälle *
+1
+
+…*
+
+Kompostierbare Abfälle können im inneren Landesteil in Säcken oder zu
+Bündeln gebunden an den Grüngutsammeltagen zur Abholung bereitgestellt
+oder während den Öffnungszeiten in der zentralen Wertstoffsammelstelle
+abgeben werden. Es gilt:
+2
+
+a) *
+b) *
+c) *
+d) *
+e) *
+f) *
+
+Säcke oder Gebinde mit einem Volumen von 35 Litern sind mit einer
+Gebührenmarke zu versehen;
+Säcke oder Gebinde mit einem Volumen von 60 Litern oder Bündel
+mit einer Grösse von weniger als 100 cm x 50 cm x 50 cm sind mit
+zwei Gebührenmarken zu versehen;
+Säcke oder Gebinde mit einem Volumen von 110 Litern sind mit drei
+Gebührenmarken zu versehen;
+Bündel mit Massen von mehr als 100 cm x 50 cm x 50 cm sind mit
+vier Gebührenmarken zu versehen; sie dürfen maximal ein Gewicht
+von 25 Kilogramm aufweisen.
+Bei der Abgabe in der zentralen Wertstoffsammelstelle sind pro Kubikmeter Abfall Fr. 25.60 zu bezahlen oder 16 Gebührenmarken abzugeben.
+Der Preis einer Gebührenmarke beträgt Fr. 1.60.
+
 Im äusseren Landesteil sind kompostierbare Abfälle direkt beim Kompostplatz Rosenbergsau in Au abzugeben. Die Entsorgungsgebühren richten
 sich nach dem Gebührentarif des Zweckverbands Kehrichtverwertung
 Rheintal (KVR).
 3
 
+Art. A1-5 * Küchenabfälle
+1
+
+Die Pauschalgebühr für private Haushalte beträgt Fr. 50.--.
+
+Die Pauschalgebühr für Gastgewerbebetriebe und Jugendunterkünfte beträgt:
+2
+
+a)
+b)
+c)
+3
+
+Die Pauschalgebühr für andere Betriebe beträgt:
+
+a)
+b)
+
 8
+
+Fr. 300.-- bei 50 und weniger gewichteten Sitzplätzen;
+Fr. 400.-- bei 51 bis 100 gewichteten Sitzplätzen;
+Fr. 500.-- bei 101 und mehr gewichteten Sitzplätzen.
+Fr. 250.-- bei einem Standort;
+Fr. 500.-- bei zwei oder mehr Standorten.
 
 814.101
 
@@ -743,6 +799,186 @@ geändert
 
 -
 
+03.03.2020
+
+01.01.2020
+
+Art. 4 Abs. 2a
+
+eingefügt
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. 7 Abs. 2
+
+geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. 8 Abs. 2
+
+geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. 12 Abs. 2
+
+geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. 12 Abs. 4
+
+geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. 12b
+
+eingefügt
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Titel A1.
+
+geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-1
+
+Titel geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-1 Abs. 1
+
+geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-3a
+
+eingefügt
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-4
+
+Titel geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-4 Abs. 1
+
+aufgehoben
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-4 Abs. 2, a) geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-4 Abs. 2, b) geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-4 Abs. 2, c) geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-4 Abs. 2, d) geändert
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-4 Abs. 2, e) eingefügt
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-4 Abs. 2, f)
+
+eingefügt
+
+2020-6
+
+03.03.2020
+
+01.01.2020
+
+Art. A1-5
+
+eingefügt
+
+2020-6
+
 10
 
 814.101
@@ -809,6 +1045,16 @@ Art. 4 Abs. 1
 geändert
 
 -
+
+Art. 4 Abs. 2a
+
+03.03.2020
+
+01.01.2020
+
+eingefügt
+
+2020-6
 
 Art. 4 Abs. 4
 
@@ -880,6 +1126,26 @@ geändert
 
 -
 
+Art. 7 Abs. 2
+
+03.03.2020
+
+01.01.2020
+
+geändert
+
+2020-6
+
+Art. 8 Abs. 2
+
+03.03.2020
+
+01.01.2020
+
+geändert
+
+2020-6
+
 Art. 10
 
 18.12.2001
@@ -930,6 +1196,16 @@ geändert
 
 -
 
+Art. 12 Abs. 2
+
+03.03.2020
+
+01.01.2020
+
+geändert
+
+2020-6
+
 Art. 12 Abs. 3
 
 14.05.2013
@@ -949,6 +1225,16 @@ Art. 12 Abs. 4
 geändert
 
 -
+
+Art. 12 Abs. 4
+
+03.03.2020
+
+01.01.2020
+
+geändert
+
+2020-6
 
 Art. 12 Abs. 5
 
@@ -980,6 +1266,16 @@ eingefügt
 
 -
 
+Art. 12b
+
+03.03.2020
+
+01.01.2020
+
+eingefügt
+
+2020-6
+
 Art. 13 Abs. 1
 
 22.04.2014
@@ -1010,6 +1306,22 @@ geändert
 
 -
 
+11
+
+814.101
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 14 Abs. 2
 
 16.08.2004
@@ -1030,6 +1342,16 @@ geändert
 
 -
 
+Titel A1.
+
+03.03.2020
+
+01.01.2020
+
+geändert
+
+2020-6
+
 Art. A1-1
 
 14.05.2013
@@ -1039,6 +1361,26 @@ Art. A1-1
 geändert
 
 -
+
+Art. A1-1
+
+03.03.2020
+
+01.01.2020
+
+Titel geändert
+
+2020-6
+
+Art. A1-1 Abs. 1
+
+03.03.2020
+
+01.01.2020
+
+geändert
+
+2020-6
 
 Art. A1-2
 
@@ -1070,21 +1412,15 @@ geändert
 
 -
 
-11
+Art. A1-3a
 
-814.101
+03.03.2020
 
-Kanton Appenzell Innerrhoden
+01.01.2020
 
-Element
+eingefügt
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
+2020-6
 
 Art. A1-4
 
@@ -1095,5 +1431,85 @@ Art. A1-4
 geändert
 
 -
+
+Art. A1-4
+
+03.03.2020
+
+01.01.2020
+
+Titel geändert
+
+2020-6
+
+Art. A1-4 Abs. 1
+
+03.03.2020
+
+01.01.2020
+
+aufgehoben
+
+2020-6
+
+Art. A1-4 Abs. 2, a) 03.03.2020
+
+01.01.2020
+
+geändert
+
+2020-6
+
+Art. A1-4 Abs. 2, b) 03.03.2020
+
+01.01.2020
+
+geändert
+
+2020-6
+
+Art. A1-4 Abs. 2, c) 03.03.2020
+
+01.01.2020
+
+geändert
+
+2020-6
+
+Art. A1-4 Abs. 2, d) 03.03.2020
+
+01.01.2020
+
+geändert
+
+2020-6
+
+Art. A1-4 Abs. 2, e) 03.03.2020
+
+01.01.2020
+
+eingefügt
+
+2020-6
+
+Art. A1-4 Abs. 2, f)
+
+03.03.2020
+
+01.01.2020
+
+eingefügt
+
+2020-6
+
+Art. A1-5
+
+03.03.2020
+
+01.01.2020
+
+eingefügt
+
+2020-6
 
 12
