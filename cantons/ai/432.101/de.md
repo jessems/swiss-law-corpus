@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AI"
 number: "432.101"
-title: "Standeskommissionsbeschluss über den Umgang mit Schriftgut"
+title: "Standeskommissionsbeschluss über die Aufbewahrung und Archivierung von Daten"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/4640/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/244052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1290"
 format: "pdf"
 ---
@@ -13,49 +13,36 @@ Kanton Appenzell Innerrhoden
 
 432.101
 
-Standeskommissionsbeschluss über den
-Umgang mit Schriftgut
-vom 17. Dezember 2013 (Stand 1. Januar 2014)
-Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
-1872,
+Standeskommissionsbeschluss über die
+Aufbewahrung und Archivierung von Daten
+(StKB Archivierung)
+vom 19. November 2019 (Stand 1. Januar 2020)
+Die Standeskommission des Kantons Appenzell I.Rh.,
+gestützt auf Art. 36 Abs. 1 des Daten-, Informations- und Archivgesetzes
+vom 28. April 2019
 beschliesst:
 
 I. Allgemeines
 Art. 1
-1
 
 Zweck
 
-Dieser Beschluss regelt den Umgang mit Schriftgut und die Archivierung.
+Dieser Beschluss regelt die Aufbewahrung und Archivierung von Daten sowie die diesbezüglichen Zuständigkeiten.
+1
 
-Die Regelung bezweckt, die Nachvollziehbarkeit staatlichen Handelns zu
-gewährleisten, eine stetige Verwaltungsführung zu erleichtern und die Überlieferung des kulturellen Erbes, insbesondere des historischen Erbes des
-Kantons, nachhaltig zu sichern.
+Mit der Regelung wird der Zweck verfolgt, die Nachvollziehbarkeit staatlichen Handelns zu gewährleisten, eine stetige Verwaltungsführung zu erleichtern und die Überlieferung des historischen und kulturellen Erbes im
+Kanton nachhaltig zu sichern.
 2
 
 Art. 2
 
-Begriffe
+Geltung
 
-Als Schriftgut gelten Unterlagen, die im Rahmen der Staatstätigkeit erstellt
-oder in Erfüllung dieser Aufgabe verwendet werden, einschliesslich Fotos,
-Pläne, Tonaufnahmen und Filme.
+Der Beschluss gilt für den Kanton, die Bezirke, die Gemeinden, die öffentlich-rechtlichen Korporationen und - soweit sie öffentliche Aufgaben wahrnehmen - die öffentlich-rechtlichen Anstalten des Kantons und weitere Träger öffentlicher Aufgaben im Kanton. Er gilt nicht für die Appenzeller Kantonalbank.
 1
 
+Abweichende Vorgaben zur Aufbewahrung und Archivierung gemäss übergeordnetem Recht und anderen Erlassen bleiben vorbehalten.
 2
-
-Archivgut ist Schriftgut, das im Landesarchiv dauernd aufzubewahren ist.
-
-Als Staatstätigkeit gilt die Arbeit der Zentralverwaltung einschliesslich des
-Gymnasiums und der Altersheime, der unselbständigen Anstalten des
-Kantons sowie der Organe, die im Auftrag des Kantons staatliche Aufgaben
-wahrnehmen.
-3
-
-4
-
-Für das Schriftgut der Gerichte gilt die Weisung der Gerichtspräsidenten.
 
 1
 * vgl. Änderungstabelle am Schluss des Erlasses
@@ -64,21 +51,36 @@ Für das Schriftgut der Gerichte gilt die Weisung der Gerichtspräsidenten.
 Art. 3
 
 Kanton Appenzell Innerrhoden
-Umgang mit Schriftgut
+Begriffe
 
-Das Schriftgut ist mit der gebotenen Sorgfalt zu behandeln und sachgerecht abzulegen. Die Akten sind so zu führen, dass sie vollständig und verlässlich sind. Die Nachvollziehbarkeit soll stets gewährleistet sein.
+Daten sind Aufzeichnungen, die im Regelfall der Erfüllung öffentlicher Aufgaben dienen, insbesondere Schriftstücke, Fotos, Pläne, Tonaufnahmen
+und Filme.
 1
 
-Sind verschiedene Stellen mit dem gleichen Geschäft befasst, ist die federführende Stelle für die Sammlung des Schriftgutes verantwortlich. Im Zweifelsfall verständigen sie sich darüber, wer die Federführung hat.
+Als Organe gelten Personen, Personenvereinigungen, Verwaltungsstellen
+und Behörden, die für Körperschaften, Korporationen, Anstalten und Träger
+öffentlicher Aufgaben handeln oder in ihrem Auftrag tätig sind.
 2
+
+Als Archivgut gelten Daten, die im Landesarchiv dauernd aufbewahrt werden, sowie Daten, die dem Landesarchiv zur Archivierung übergeben wurden. Werden Daten vom Landesarchiv zurückgegeben, gelten sie nicht mehr
+als Archivgut.
+3
+
+Aufbewahrung bezeichnet die befristete Ablage und Erhaltung von geschäftsrelevanten Daten durch das für den Geschäftsvorgang verantwortliche Organ.
+4
+
+Archivierung bezeichnet die dauerhafte, zeitlich unbefristete Aufbewahrung
+und die sachgerechte Erhaltung und Zugänglichmachung von rechtlich oder
+historisch überlieferungswürdigen Daten durch Archive.
+5
 
 II. Landesarchiv
 Art. 4
 
 Organisation
 
-Das Landesarchiv ist eine Dienststelle der Ratskanzlei. Es steht unter der
-Leitung des Landesarchivars.
+Das Landesarchiv ist eine Amtsstelle der Ratskanzlei. Es steht unter der
+Leitung der Landesarchivarin oder des Landesarchivars.
 1
 
 Art. 5
@@ -86,60 +88,67 @@ Art. 5
 Aufgaben
 
 Das Landesarchiv stellt die dauerhafte Überlieferung von Archivgut für die
-Bedürfnisse des Kantons und der Öffentlichkeit sicher.
+Öffentlichkeit sicher. Es sorgt für die fachgerechte Aufbewahrung und
+Erschliessung des Archivguts.
 1
 
-Im Rahmen dieses Auftrags obliegen ihm insbesondere folgende Aufgaben:
+Im Rahmen seines Auftrags obliegen ihm insbesondere folgende Aufgaben:
 2
 
 a)
 b)
 c)
 d)
-e)
-f)
-
-Beratung der Verwaltungsstellen beim Umgang mit dem Schriftgut
-und Unterstützung bei der Ablieferung;
-Bewertung des Schriftguts und Entscheid über die Übernahme;
-Gewährleistung der Nutzbarkeit des Archivgutes;
-Förderung der Kenntnisse über das historische Archivgut;
-Unterstützung und Mitwirkung bei der wissenschaftlichen Auswertung
-von Archivgut;
-fachtechnische Zusammenarbeit mit anderen Archiven und Institutionen.
-
-Das Landesarchiv sorgt für die fachgerechte Aufbewahrung und Erschliessung des Archivgutes. Bei Archivgut, das nicht aus der Staatstätigkeit
-stammt, erfolgt in der Regel eine Erschliessung auf Bestandsebene.
-3
-
 2
 
+Beratung der verantwortlichen Stellen beim Umgang mit Daten und
+Unterstützung bei der Ablieferung;
+Bewertung der Daten;
+Entscheid über die Übernahme, Aussonderung oder Archivierung;
+Gewährleistung der Zugänglichkeit des Archivguts;
+
 Kanton Appenzell Innerrhoden
-Art. 6
+e)
+f)
+g)
+h)
 
 432.101
 
-Aufnahme von Schriftgut
+Förderung des Wissens über das Archivgut;
+Unterstützung und fallweise Mitwirkung bei der Auswertung von Archivgut;
+Zusammenarbeit mit anderen Archiven und mit Fachorganisationen;
+Erlass einer Benutzerordnung für das Landesarchiv.
 
-Das Landesarchiv dient in erster Linie der Archivierung von Schriftgut aus
-der Staatstätigkeit.
+Bei Daten ohne direkten Bezug zu einer öffentlichen Aufgabe wird in der
+Regel lediglich eine Erschliessung auf der Bestandesebene vorgenommen;
+ansonsten gelten für diese Daten die Regelungen für das übrige Archivgut
+ebenfalls.
+3
+
+Art. 6
+
+Übernahme von Daten
+
+Das Landesarchiv dient in erster Linie der Archivierung von Daten, die in
+Erfüllung öffentlicher Aufgaben entstanden oder entgegengenommen wurden.
 1
 
-Die Körperschaften des kantonalen Rechts sind berechtigt, dem Landesarchiv Archivgut zu übergeben. Der Landesarchivar entscheidet über die Archivwürdigkeit der Ablieferungen.
+Es kann Daten zur Archivierung übernehmen, die ohne Bezug zu einer öffentlichen Aufgabe entstanden oder entgegengenommen wurden.
 2
 
-Über die Übernahme von Archivgut Privater entscheidet der Landesarchivar. Sie wird in der Regel vertraglich geregelt.
+Die Übernahme von Archivgut Privater wird in der Regel vertraglich geregelt.
 3
 
 Art. 7
 
 Benutzung des Archivs
 
-Das Landesarchiv steht der Öffentlichkeit im Rahmen der verfügbaren Leseplätze offen. Die Benutzung kann aus konservatorischen oder urheberrechtlichen Gründen mit besonderen Auflagen und Bedingungen verbunden
-werden.
+Das Landesarchiv steht der Öffentlichkeit im Rahmen der verfügbaren Leseplätze offen. Die Benutzung kann aus rechtlichen oder konservatorischen
+Gründen mit Auflagen und Bedingungen verbunden werden.
 1
 
-Wer wiederholt gegen die Benutzerordnung oder Weisungen des Landesarchivars verstösst, kann von der weiteren Archivbenutzung ausgeschlossen
+Wer wiederholt gegen die Benutzerordnung oder Weisungen des Landesarchivs verstösst, kann von der weiteren Archivbenutzung ausgeschlossen
 werden.
 2
 
@@ -151,64 +160,84 @@ Art. 8
 
 Belegexemplar
 
-Wird Archivgut für eine Publikation verwendet, ist dem Landesarchiv unaufgefordert ein Belegexemplar abzuliefern.
+Wird Archivgut für eine Publikation verwendet, ist dem Landesarchiv unaufgefordert ein Belegexemplar und bei nicht gedruckten Erzeugnissen eine
+elektronische Kopie abzugeben.
 1
-
-Art. 9
-1
-
-Ausleihe von Archivgut
-
-Archivgut kann nicht ausgeliehen werden.
-
-Über begründete Ausnahmen zu konservatorischen, wissenschaftlichen
-oder Ausstellungszwecken entscheidet der Landesarchivar.
-2
 
 3
 
 432.101
+Art. 9
+1
 
 Kanton Appenzell Innerrhoden
+Ausleihe von Archivgut
 
-III. Archivierung
+Archivgut kann nicht ausgeliehen werden.
+
+Über begründete Ausnahmen zu konservatorischen oder wissenschaftlichen Zwecken oder für Ausstellungen entscheidet das Landesarchiv.
+2
+
 Art. 10
 
-Anbietungspflicht
+Bestreitungsvermerk
 
-Schriftgut, das für die Staatstätigkeit nur noch selten gebraucht wird, ist
-dem Landesarchiv zur Archivierung anzubieten, in der Regel spätestens
-nach 10 Jahren.
+Bestreitet eine betroffene Person die Richtigkeit von Personendaten in einem bestimmten Archivgut, kann sie verlangen, dass ein Bestreitungsvermerk vorgenommen wird. Das Archivgut darf nicht verändert werden.
 1
 
-Die Anmeldung der Ablieferung geschieht mittels Angebotsliste; sie kann
-elektronisch vorgenommen werden.
-2
-
-Das Landesarchiv prüft die Liste und bereinigt sie. Die bereinigte Liste geht
-an die Verwaltungsstelle zurück. Die effektive Abgabe erfolgt gemäss dieser
-Liste.
-3
-
+III. Aufbewahrung und Archivierung
 Art. 11
 
-Vorbereitung der Ablieferung
+Massgeblichkeit der Papierakten
 
-Die Vorbereitung der Ablieferung obliegt der Verwaltungsstelle und umfasst
-namentlich das Ausscheiden von nicht abzuliefernden Unterlagen und die
-korrekte Beschriftung der Behältnisse. Büro-, Bostitchklammern und Mäppchen müssen nicht entfernt werden.
+Massgeblich für die Aufbewahrung und die Archivierung sind die Papierakten.
 1
 
-Massgeblich für die Archivierung sind die Papierakten. Elektronische Dokumente, die für die Nachvollziehbarkeit oder Vollständigkeit eines Geschäfts
-wichtig sind, sind dem Schriftgut ausgedruckt beizulegen, sofern der Ausdruck mit vernünftigem Aufwand machbar ist.
+Elektronische Daten, die für die Nachvollziehbarkeit oder Vollständigkeit eines Geschäfts wichtig sind, sind für die Archivierung auszudrucken, sofern
+der Ausdruck mit verhältnismässigem Aufwand erstellbar ist.
 2
+
+Das Landesarchiv kann in begründeten Fällen elektronische Daten zur Archivierung übernehmen. Es sorgt für eine sachgerechte Archivierung. Für
+die Einsichtnahme gelten die entsprechenden Bestimmungen sinngemäss.
+3
 
 Art. 12
 
-Ablieferung
+Aufbewahrung
 
-Dem Landesarchiv abzuliefern ist alles Schriftgut, das für die langfristige
-Beurteilung der Verwaltungsarbeit wichtig ist. Archivwürdig ist Schriftgut insbesondere dann, wenn es
+Geschäftsrelevante Daten sind für die Dauer der Aufbewahrungsfrist sorgfältig zu behandeln und sachgerecht abzulegen.
+1
+
+Die Daten sind so zu führen, dass sie vollständig sind und die Verlässlichkeit und Nachvollziehbarkeit gewährleistet sind.
+2
+
+Sind verschiedene Organe mit dem gleichen Geschäft befasst, ist das
+sachlich federführende Organ für die Datenführung und die Aufbewahrung verantwortlich. Im Zweifelsfall verständigen sie sich über die Federführung.
+3
+
+4
+
+Kanton Appenzell Innerrhoden
+Art. 13
+
+432.101
+
+Anbietepflicht
+
+Die Körperschaften, Korporationen, Anstalten und Träger öffentlicher Aufgaben sind verpflichtet, dem Landesarchiv Daten anzubieten, wenn die Aufbewahrungsfrist abgelaufen ist oder die Daten im praktischen Umgang nur
+noch selten gebraucht werden, in der Regel nach 10 Jahren.
+1
+
+2
+
+Das Landesarchiv entscheidet über die Archivwürdigkeit der Daten.
+
+Art. 14
+
+Anzubietende Daten
+
+Anzubieten sind alle Daten, die für die langfristige Beurteilung einer öffentlichen Aufgabe wichtig sind. Dies ist insbesondere dann anzunehmen, wenn
+die Daten
 1
 
 a)
@@ -217,22 +246,16 @@ c)
 d)
 e)
 f)
-
-4
-
-die Grundlagen der Verwaltungsarbeit und die politische Willensbildung betrifft (z.B. Protokolle, Beschlüsse, Projektbeschriebe);
-die kantonale Gesetz- und Normgebung dokumentiert (z.B. Verordnungen samt Entwürfen und Berichten);
-die Struktur der Organisation wiedergibt (z.B. Stellenplan, Pflichtenhefte);
-die eigene Tätigkeit verdichtet wiedergibt (z.B. Jahresberichte);
-besondere Vorkommnisse dokumentiert;
-gesellschaftliche oder wissenschaftliche Bedeutung hat.
-
-Kanton Appenzell Innerrhoden
 2
 
-432.101
+die Grundlagen der Verwaltungsarbeit und die politische Willensbildung betreffen (z.B. Protokolle, Beschlüsse, Projektbeschriebe);
+kantonale Erlasse dokumentieren (z.B. Verordnungen samt Entwürfen und Berichten);
+die Struktur der Organisation wiedergeben (z.B. Stellenplan, Pflichtenhefte);
+die eigene Tätigkeit verdichtet wiedergeben (z.B. Jahresberichte);
+besondere Vorkommnisse dokumentieren;
+gesellschaftliche oder wissenschaftliche Bedeutung haben.
 
-Dem Landesarchiv in der Regel nicht abzuliefern sind:
+Dem Landesarchiv in der Regel nicht anzubieten sind insbesondere:
 
 a)
 b)
@@ -248,48 +271,16 @@ Unverbindliche Offerten, Lieferscheine, Informations- und Werbeschreiben;
 Einladungen zu fremd organisierten Konferenzen;
 Rechnungsbelege.
 
-Das Landesarchiv kann direkt mit Verwaltungsstellen abmachen oder bestimmen, welche Aktengruppen oder Aktentypen dem Landesarchiv nicht
-abzuliefern sind.
+Das Landesarchiv kann bestimmen oder mit den verantwortlichen Organen vereinbaren, welche Aktengruppen oder Aktentypen dem Landesarchiv
+nicht anzubieten sind.
 3
-
-4
-
-Im Zweifelsfall entscheidet der Landesarchivar über die Archivwürdigkeit.
-
-Art. 13
-
-Nicht archivwürdiges Schriftgut
-
-Schriftgut, das nicht archivwürdig ist, kann von der abgebenden Stelle vernichtet werden, soweit es nicht aufgrund anderweitiger gesetzlicher Vorgaben für eine bestimmte Zeit aufbewahrt werden muss.
-1
-
-Die Lagerung von nicht abzulieferndem Schriftgut wird nicht im Landesarchiv vorgenommen. Der Landesarchivar kann Ausnahmen bewilligen.
-2
-
-Art. 14
-1
-
-Schutzfristen
-
-Für das Archivgut gilt eine Schutzfrist von 30 Jahren.
-
-Enthält es besonders schützenswerte Personendaten, gilt eine Schutzfrist
-von 90 Jahren.
-2
 
 Art. 15
 1
 
-Einsicht
+Anmeldung der Ablieferung
 
-In nicht geschütztes Archivgut kann Einsicht genommen werden.
-
-Die Stelle, die Archivgut abgeliefert hat, kann dieses jederzeit einsehen. Es
-darf aber nicht verändert werden.
-2
-
-Über die Einsicht Dritter in geschütztes Archivgut entscheidet der Landesarchivar, im Falle von besonders schützenswerten Personendaten die Standeskommission.
-3
+Die Ablieferung von Daten ist anzumelden.
 
 5
 
@@ -297,64 +288,134 @@ darf aber nicht verändert werden.
 
 Kanton Appenzell Innerrhoden
 
-Bei geschütztem Archivgut, das nicht aus Staatstätigkeit stammt, entscheidet das für das Schriftgut verantwortliche Exekutivorgan unter Abwägung
-der öffentlichen und privaten Interessen über die Einsichtnahme Dritter.
+Die Anmeldung geschieht mittels Angebotsliste. Sie kann elektronisch vorgenommen werden.
+2
+
+Das Landesarchiv prüft die Liste, bereinigt sie und gibt sie dem anbietenden Organ zurück.
+3
+
 4
 
-Über die Einsicht in noch nicht archiviertes Schriftgut entscheidet die Amtsleitung, im Falle von besonders schützenswerten Personendaten die Standeskommission. Vorbehalten bleibt die Einsicht aufgrund einer gesetzlichen
-Ermächtigung oder des Nachweises, dass die Daten für die Verwaltungstätigkeit gebraucht werden.
-5
+Die Ablieferung wird gemäss dieser Liste vorgenommen.
 
 Art. 16
 
-Datenvermerk
+Vorbereitung der Ablieferung
 
-Bestreitet eine betroffene Person die Richtigkeit von Personendaten, kann
-sie verlangen, dass ein Bestreitungsvermerk angebracht wird. Das Archivgut
-darf nicht verändert werden.
+Die Vorbereitung der Ablieferung obliegt dem abgebenden Organ und umfasst namentlich das Ausscheiden von nicht abzuliefernden Unterlagen und
+die korrekte Beschriftung der Behältnisse. Büro- und Bostitchklammern sowie Aktenhüllen müssen nicht entfernt werden.
 1
 
-IV. Schlussbestimmungen
-Art. 17
-
-Übergang
-
-Für Archive und Ablagen von Schriftgut aus der Staatstätigkeit, die bisher
-ausserhalb des Landesarchivs geführt wurden, kann der Landesarchivar das
-Notwendige für eine Überführung anordnen.
-1
-
-Bleiben sie in ihrer jetzigen Form bestehen, gilt der Standeskommissionsbeschluss sinngemäss. Der örtlich Verantwortliche für das Archiv oder die
-Ablage versieht die Rolle des Landesarchivars.
+Für die Vorbereitung und Ablieferung elektronischer Daten legt das Landesarchiv das Erforderliche im Einzelfall fest. Es kann generelle Weisungen
+erlassen.
 2
 
-Für solche Archive und Ablagen kann der Landesarchivar Weisungen erteilen und insbesondere bestimmen, wie die Erschliessung des bestehenden
-oder künftigen Schriftgutes vorzunehmen ist.
-3
+Art. 17
 
-Handelt es sich beim externen Archiv um ein Staatsarchiv, gelten die dortigen Archivierungs-, Benutzungs- und Zugangsregeln.
-4
+Nicht abzuliefernde Daten
+
+Daten, welche dem Landesarchiv nicht abzuliefern sind, können entsorgt
+werden, soweit sie nicht aufgrund anderweitiger gesetzlicher Vorgaben oder
+administrativer Weisungen noch für eine bestimmte Zeit aufbewahrt werden
+müssen.
+1
+
+Die Aufbewahrung von Daten bis zur Ablieferung oder von nicht archivwürdigen Daten wird nicht im Landesarchiv vorgenommen. Das Landesarchiv
+kann Ausnahmen bewilligen.
+2
 
 Art. 18
-
-Aufhebung bestehenden Rechts
-
-Der Standeskommissionsbeschluss über das Landesarchiv vom 27. Oktober 1992 wird aufgehoben.
 1
+
+Einsicht in Archivgut
+
+Nicht mehr der Schutzfrist unterliegendes Archivgut ist öffentlich.
+
+Das Organ, das Archivgut abgeliefert hat, kann dieses jederzeit einsehen.
+Das Archivgut darf aber nicht verändert werden.
+2
+
+Über Einsichtsgesuche Dritter in geschütztes Archivgut entscheidet das
+Landesarchiv, im Falle von besonders schützenswerten Personendaten die
+Standeskommission.
+3
 
 6
 
 Kanton Appenzell Innerrhoden
 Art. 19
-1
 
 432.101
 
-Inkrafttreten
+Einsicht in nicht archivierte Daten
 
-Dieser Beschluss tritt am 1. Januar 2014 in Kraft.
+Das Einsichtsrecht in nicht archivierte Daten richtet sich nach dem Datenschutz-, Informations- und Archivgesetz.
+1
+
+In der kantonalen Verwaltung werden Anfragen auf Einsicht von Daten, die
+besonders schützenswerte Personendaten beinhalten, durch die Standeskommission behandelt. In den anderen Fällen werden sie durch die Leitung
+des Amts oder der Dienststelle entschieden; in Zweifelsfällen legt sie das
+Gesuch der Standeskommission zum Entscheid vor.
+2
+
+Im Gymnasium, im Gesundheitszentrum und in kantonalen Anstalten legt
+die Leitung die Zuständigkeit für die Gewährung der Einsicht fest.
+3
+
+Bei den übrigen Körperschaften, Korporationen, Anstalten und Trägern öffentlicher Aufgaben legt das oberste Exekutivorgan die Zuständigkeit für die
+Einsicht fest.
+4
+
+Art. 20
+
+Gesuche um Einsichtnahme
+
+Gesuche um Einsichtnahme sind an das für die Einsichtsgabe zuständige
+Organ oder das oberste Exekutivorgan der Körperschaft, Korporation, Anstalt oder weiteren Träger öffentlicher Aufgaben zu richten.
+1
+
+Art. 21
+
+Archivierung ausserhalb Landesarchiv
+
+Das Landesarchiv kann Körperschaften, Korporationen, Anstalten und weiteren Trägern öffentlicher Aufgaben die selbständige Archivierung bewilligen. Die Pflichten und Rechte sind in einer Leistungsvereinbarung festzuhalten.
+1
+
+Das Landesarchiv kann für solche Archive Weisungen erteilen und insbesondere bestimmen, was zur Erschliessung und Erhaltung der bestehenden
+oder künftigen Daten vorzunehmen ist.
+2
+
+Für dieses Archivgut gilt eine Schutzfrist von 30 Jahren, bei besonders
+schützenswerten Personendaten von 90 Jahren. Über Einsichtsgesuche
+Dritter entscheidet das oberste Exekutivorgan dieser Körperschaft.
+3
+
+Handelt es sich beim Archiv um ein Staatsarchiv, gelten die dortigen Archivierungs-, Benutzungs- und Zugangsregeln.
+4
 
 7
+
+432.101
+
+Kanton Appenzell Innerrhoden
+
+IV. Schlussbestimmungen
+Art. 22
+
+Aufhebung bestehenden Rechts
+
+Der Standeskommissionsbeschluss über den Umgang mit Schriftgut vom
+17. Dezember 2013 wird aufgehoben.
+1
+
+Art. 23
+1
+
+8
+
+Inkrafttreten
+
+Dieser Beschluss tritt am 1. Januar 2020 in Kraft.
 
 432.101
 
@@ -371,17 +432,17 @@ Element
 
 cGS Publikation
 
-17.12.2013
+19.11.2019
 
-01.01.2014
+01.01.2020
 
 Erlass
 
 Erstfassung
 
--
+2019-43
 
-8
+9
 
 432.101
 
@@ -400,12 +461,12 @@ cGS Publikation
 
 Erlass
 
-17.12.2013
+19.11.2019
 
-01.01.2014
+01.01.2020
 
 Erstfassung
 
--
+2019-43
 
-9
+10
