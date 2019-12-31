@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)"
 short: "BZG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20170101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 520.1
 
 (Bevölkerungs- und Zivilschutzgesetz, BZG)
-vom 4. Oktober 2002 (Stand am 1. Januar 2017)
+vom 4. Oktober 2002 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 61 der Bundesverfassung1,
@@ -1254,8 +1254,8 @@ Rechtsetzungsdelegation
 
 Der Bundesrat kann dem BABS im Bereich der Schutzbauten Rechtsetzungskompetenzen zur Regelung technischer Aspekte übertragen.
 
-6. Kapitel: Internationales Schutzzeichen und Ausweis des
-Zivilschutzes
+6. Kapitel:
+Internationales Schutzzeichen und Ausweis des Zivilschutzes
 Art. 59
 1 Das Personal und das Material des Zivilschutzes sowie die Schutzbauten werden
 
@@ -1374,10 +1374,9 @@ SR 220
 19
 
 520.1
+Art. 64
 
 Bevölkerungs- und Zivilschutz
-
-Art. 64
 
 Beschädigung oder Verlust von persönlichem Eigentum
 
@@ -1391,33 +1390,45 @@ wurde.
 
 Dabei wird auch berücksichtigt, ob die Verwendung des privaten Gegenstandes
 dienstlich geboten war.
-Art. 65
+Art. 6570
 
 Verjährung
 
-1 Schadenersatzansprüche
+1 Schadenersatzansprüche gegenüber dem Bund, Kantonen und Gemeinden nach den
 
-gegenüber Bund, Kantonen und Gemeinden nach den
-Artikeln 60 und 64 verjähren nach Ablauf eines Jahres, nachdem der Geschädigte
-vom Schaden Kenntnis erhalten hat, auf alle Fälle nach fünf Jahren seit dem Tag, an
-dem das Schadenereignis eingetreten ist.
-
+Artikeln 60 und 64 verjähren nach den Bestimmungen des Obligationenrechts71 über
+die unerlaubten Handlungen. Als Klage im Sinne von Artikel 135 Ziffer 2 des Obligationenrechts gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs bei Bund, Kantonen und Gemeinden.
 2 Der Anspruch des Bundes, der Kantone und der Gemeinden auf Rückgriff nach
 
-Artikel 61 verjährt nach Ablauf eines Jahres seit der Kenntnis des Schadens und der
-ersatzpflichtigen Person, auf alle Fälle nach fünf Jahren seit dem Tag, an dem das
-Schadenereignis eingetreten ist.
-3 Wird der Anspruch auf Schadenersatz oder auf Rückgriff aus einer strafbaren
+Artikel 61 verjährt innert drei Jahren seit der Anerkennung oder der rechtskräftigen
+Feststellung der Schadenersatzpflicht des Bundes, der Kantone oder der Gemeinden,
+jedenfalls aber mit Ablauf von zehn Jahren, bei Tötung eines Menschen oder bei
+Körperverletzung mit Ablauf von zwanzig Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
+3 Der Schadenersatzanspruch des Bundes, der Kantone und der Gemeinden nach
 
-Handlung hergeleitet, für die das Strafrecht eine längere Verjährung vorsieht, so gilt
-diese.
-4 Für
+Artikel 62 verjährt innert drei Jahren, nachdem der Bund, der Kanton oder die Gemeinde Kenntnis vom Schaden und der ersatzpflichten Person erlangt hat, jedenfalls
+aber mit Ablauf von zehn Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
+4 Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare
 
-die Unterbrechung und Geltendmachung der Verjährung gelten die Artikel 135–142 des OR70 sinngemäss. Als Klage gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs bei Bund, Kantonen und Gemeinden.
+Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit
+Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit
+Ablauf von drei Jahren seit Eröffnung des Urteils.
+
+70
+71
+
+20
+
+Fassung gemäss Anhang Ziff. 7 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+SR 220
+
+Bevölkerungs- und Zivilschutzgesetz
+
+520.1
 
 8. Kapitel: Beschwerderecht und Verfahren
-1. Abschnitt: Nicht vermögensrechtliche Ansprüche71
-Art. 6672
+1. Abschnitt: Nicht vermögensrechtliche Ansprüche72
+Art. 6673
 
 Beurteilung der Schutzdiensttauglichkeit
 
@@ -1430,22 +1441,8 @@ der Schutzdiensttauglichkeit kann bei einer anderen medizinischen Untersuchungsk
 2 Beschwerdeberechtigt sind:
 
 a.
-70
-71
-72
-
-20
 
 die beurteilte Person oder deren gesetzliche Vertretung;
-SR 220
-Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6015; BBl 2009 5917).
-Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6015; BBl 2009 5917).
-
-Bevölkerungs- und Zivilschutzgesetz
-
-520.1
 
 b.
 
@@ -1462,46 +1459,36 @@ die Ärztinnen und Ärzte des militärärztlichen Dienstes.
 
 3 Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Bundesgeset-
 
-zes vom 20. Dezember 196873 über das Verwaltungsverfahren.
-Art. 66a74
+zes vom 20. Dezember 196874 über das Verwaltungsverfahren.
+Art. 66a75
 
 Zuteilung einer Funktion
 
 Wer mit der Zuteilung einer Funktion im Zivilschutz nicht einverstanden ist, kann
 beim Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und
 Sport (VBS) Beschwerde führen.
-Art. 66b75
+Art. 66b76
 
 Beschwerden gegen letztinstanzliche kantonale Verfügungen
 
 1 In Streitigkeiten nicht vermögensrechtlicher Natur kann, ausser im Bereich des
 
-Aufgebotswesens, gegen letztinstanzliche kantonale Verfügungen beim Bundesverwaltungsgericht Beschwerde geführt werden.76
-2 Das
+Aufgebotswesens, gegen letztinstanzliche kantonale Verfügungen beim Bundesverwaltungsgericht Beschwerde geführt werden.77
+2 Das VBS kann gegen letztinstanzliche kantonale Verfügungen beim Bundesverwaltungsgericht Beschwerde führen. Die letztinstanzlich verfügenden kantonalen Behörden stellen dem VBS auf Verlangen ihre Verfügungen sofort und unentgeltlich zu.
 
-VBS kann gegen letztinstanzliche kantonale Verfügungen beim Bundesverwaltungsgericht Beschwerde führen. Die letztinstanzlich verfügenden kantonalen
-Behörden stellen dem VBS auf Verlangen ihre Verfügungen sofort und unentgeltlich
-zu.
-
-2. Abschnitt: Vermögensrechtliche Ansprüche77
-Art. 67
-
-Zuständigkeiten und Beschwerde78
-
-1 Die Kantone bezeichnen die Behörden, die auf Stufe Kanton und Gemeinde über
-Schadenersatzansprüche und Rückgriffsforderungen für Schäden entscheiden, die
-während kantonalen oder kommunalen Schutzdienstleistungen entstanden sind.
-Deren Entscheide können an des BABS weitergezogen werden.
-
+72
 73
 74
-
 75
 
 76
-77
-78
 
+77
+
+Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6015; BBl 2009 5917).
+Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6015; BBl 2009 5917).
 SR 172.021
 Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010 (AS 2010 6015;
 BBl 2009 5917). Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit
@@ -1511,10 +1498,6 @@ BBl 2009 5917). Fassung gemäss Ziff. I des BG vom 27. Sept. 2013, in Kraft seit
 1. Febr. 2015 (AS 2015 187; BBl 2013 2105).
 Fassung gemäss Anhang Ziff. 7 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4277; BBl 2014 6955).
-Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6015; BBl 2009 5917).
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
 
 21
 
@@ -1522,6 +1505,15 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 
 Bevölkerungs- und Zivilschutz
 
+2. Abschnitt: Vermögensrechtliche Ansprüche78
+Art. 67
+
+Zuständigkeiten und Beschwerde79
+
+1 Die Kantone bezeichnen die Behörden, die auf Stufe Kanton und Gemeinde über
+Schadenersatzansprüche und Rückgriffsforderungen für Schäden entscheiden, die
+während kantonalen oder kommunalen Schutzdienstleistungen entstanden sind.
+Deren Entscheide können an des BABS weitergezogen werden.
 2 Das BABS entscheidet über Schadenersatzansprüche und Rückgriffsforderungen
 
 für Schäden, die während Schutzdienstleistungen entstanden sind, welche der Bund
@@ -1530,9 +1522,9 @@ organisiert oder durchgeführt hat.
 
 sich auf das Zivilschutzrecht stützen, jedoch nicht die Schadenhaftung betreffen,
 entscheidet das BABS.
-4 …79
+4 …80
 
-Art. 67a80
+Art. 67a81
 
 Einsprache
 
@@ -1545,11 +1537,19 @@ Artikel 71 Absatz 3 ab, so begründet es dies.
 erhoben werden.
 
 9. Kapitel: Strafbestimmungen
-Art. 6881
+Art. 6882
 
 Widerhandlungen gegen das Gesetz
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
+
+78
+79
+80
+81
+82
+
+22
 
 a.
 
@@ -1562,19 +1562,28 @@ b.
 
 Ausbildungsdienste oder Einsätze des Zivilschutzes stört oder Schutzdienstleistende behindert oder gefährdet;
 
+Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6015; BBl 2009 5917).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Aufgehoben durch Anhang Ziff. 47 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+Bevölkerungs- und Zivilschutzgesetz
+
 c.
+
+520.1
 
 öffentlich dazu auffordert, Schutzdienstleistungen oder amtlich angeordnete
 Massnahmen zu verweigern.
 
 2 Mit Busse wird bestraft, wer in den Fällen nach Absatz 1 fahrlässig handelt.
 3 Mit Busse wird bestraft, wer vorsätzlich:
-
-79
-80
-81
-
-22
 
 a.
 
@@ -1588,18 +1597,8 @@ c.
 
 mit der Alarmierung verbundene Anordnungen und Verhaltensanweisungen
 nicht beachtet;
-Aufgehoben durch Anhang Ziff. 47 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-
-Bevölkerungs- und Zivilschutzgesetz
 
 d.
-
-520.1
 
 das internationale Schutzzeichen des Zivilschutzes oder den Ausweis für das
 Personal des Zivilschutzes missbräuchlich verwendet.
@@ -1614,7 +1613,7 @@ sie kann die betreffende Person verwarnen.
 6 Die Strafverfolgung und zivilrechtliche Forderungen nach anderen Gesetzen blei-
 
 ben vorbehalten.
-Art. 6982
+Art. 6983
 
 Widerhandlungen gegen Ausführungserlasse
 
@@ -1635,15 +1634,26 @@ Strafverfolgung
 1 Verfolgung und Beurteilung der in diesem Gesetz mit Strafe bedrohten Handlun-
 
 gen obliegen den Kantonen.
-2 …83
+2 …84
+
+83
+84
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+23
+
+520.1
+
+Bevölkerungs- und Zivilschutz
 
 4. Titel: Gemeinsame Bestimmungen
 1. Kapitel: Finanzierung
 Art. 71
 1 Der Bund trägt die Kosten für:
-
-82
-83
 
 a.
 
@@ -1660,17 +1670,6 @@ Einsätze der Schutzdienstpflichtigen beim Aufgebot durch den Bundesrat;
 d.
 
 die eigenen Aufwendungen für die Bereiche gemäss Artikel 7;
-
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-
-23
-
-520.1
-
-Bevölkerungs- und Zivilschutz
 
 e.
 
@@ -1693,15 +1692,20 @@ Einsätze im Falle bewaffneter Konflikte.
 erung, die Umnutzung sowie, bei einer Aufhebung, den notwendigen Rückbau der
 technischen Schutzbausysteme von Schutzanlagen. Fällt aufgrund der Aufhebung
 einer geschützten Sanitätsstelle oder eines geschützten Spitals die Anzahl Patientenplätze unter die vorgegebene Mindestzahl, so übernimmt der Bund diese Kosten
-nicht.84
+nicht.85
 2bis Er trägt die anerkannten Mehrkosten für die Erstellung und die Erneuerung von
 Kulturgüterschutzräumen für die kantonalen Archive und die Sammlungen von
-nationaler Bedeutung sowie die Kosten für die Ausrüstung der Kulturgüterschutzräume der kantonalen Archive.85
+nationaler Bedeutung sowie die Kosten für die Ausrüstung der Kulturgüterschutzräume der kantonalen Archive.86
 3 Er leistet einen jährlichen Pauschalbeitrag zur Sicherstellung der Betriebsbereitschaft der Schutzanlagen für den Fall bewaffneter Konflikte.
 4 Er kann Tätigkeiten öffentlicher oder privater Organisationen im Bereich des Zivil-
 
 schutzes finanziell unterstützen.
 5 Er beteiligt sich nicht an:
+
+85
+86
+
+24
 
 a.
 
@@ -1716,42 +1720,28 @@ c.
 
 Kosten für den ordentlichen Unterhalt der Schutzanlagen.
 
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+Bevölkerungs- und Zivilschutzgesetz
+
+520.1
+
 2. Kapitel: Bearbeitung von Personendaten
-Art. 7286
+Art. 7287
 
 Bearbeitung von Daten
 
 1 Das BABS bearbeitet zur Erfüllung seiner Aufgaben im Rahmen der Rekrutierung
 
-(Art. 16) und der Kontrollaufgaben (Art. 28) Personendaten von Schutzdienstpflichtigen im Personalinformationssystem der Armee und des Zivilschutzes.87 Es
+(Art. 16) und der Kontrollaufgaben (Art. 28) Personendaten von Schutzdienstpflichtigen im Personalinformationssystem der Armee und des Zivilschutzes.88 Es
 kann dabei folgende besonders schützenswerten Personendaten und Persönlichkeitsprofile bearbeiten:
 a. Daten über die Gesundheit;
-84
-85
-86
-87
-
-24
-
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2008 über die militärischen
-Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
-Fassung gemäss Anhang Ziff. 7 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4277; BBl 2014 6955).
-
-Bevölkerungs- und Zivilschutzgesetz
-
-b.
-
-520.1
-
-Persönlichkeitsprofile:
+b. Persönlichkeitsprofile:
 1. für Entscheide über die Zuteilung der Grundfunktion,
 2. zur Abklärung des Kaderpotenzials.
-
 1bis Es bearbeitet die Personendaten von Kursteilnehmenden zur Durchführung der
 Ausbildungen im Veranstaltungsadministratorsystem. Es kann dabei folgende besonders schützenswerten Personendaten und Persönlichkeitsprofile bearbeiten:
 
@@ -1761,45 +1751,33 @@ Daten über die Gesundheit;
 
 b.
 
-Persönlichkeitsprofile zur Beurteilung des Kader- oder Spezialistenpotenzials.88
+Persönlichkeitsprofile zur Beurteilung des Kader- oder Spezialistenpotenzials.89
 
-1ter …89
+1ter …90
 2 Die Kantone dürfen die Daten von Schutzdienstpflichtigen bearbeiten, soweit dies
 
 zur Erfüllung ihrer Aufgaben nach diesem Gesetz notwendig ist. Insbesondere
 dürfen sie die für die Beurteilung der Dienstfähigkeit notwendigen sanitätsdienstlichen Daten der Schutzdienstpflichtigen bearbeiten.
 3 Die Daten nach Absatz 2 sind spätestens fünf Jahre nach der Entlassung aus der
 
-Schutzdienstpflicht zu vernichten.90
-4 …91
+Schutzdienstpflicht zu vernichten.91
+4 …92
 5 Das BABS und die Kantone sind berechtigt, die AHV-Versichertennummer zur
 
-Wahrnehmung ihrer Kontrollaufgaben systematisch zu verwenden.92
-Art. 73
-
-Bekanntgabe von Daten
-
-1 Die
-
-kontrollführenden Stellen der Kantone geben dem BABS die Daten über
-Schutzdienstpflichtige weiter, soweit sie zur Erfüllung von Aufgaben nach diesem
-Gesetz benötigt werden.
-
-2 Sie geben zudem die Daten der Militärversicherung93 weiter, welche diese für die
-
-Erledigung ihrer Aufgaben nach dem MVG94 benötigt.
-
+Wahrnehmung ihrer Kontrollaufgaben systematisch zu verwenden.93
+87
 88
 89
-
 90
+
 91
 92
-
 93
 
-94
-
+Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2008 über die militärischen
+Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
+Fassung gemäss Anhang Ziff. 7 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4277; BBl 2014 6955).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5891; BBl 2010 6055).
 Eingefügt durch Ziff. I des BG vom 27. Sept. 2013 (AS 2015 187; BBl 2013 2105).
@@ -1812,10 +1790,6 @@ Aufgehoben durch Anhang Ziff. 7 des BG vom 18. März 2016, mit Wirkung seit
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (AS 2011 5891; BBl 2010 6055).
 Fassung gemäss Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015
 (AS 2015 187; BBl 2013 2105).
-Ausdruck gemäss Ziff. II Abs. 1 Bst. c des BG vom 18. März 2005 über die Übertragung
-der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
-(AS 2005 2881; BBl 2004 2851).
-SR 833.1
 
 25
 
@@ -1823,15 +1797,29 @@ SR 833.1
 
 Bevölkerungs- und Zivilschutz
 
+Art. 73
+
+Bekanntgabe von Daten
+
+1 Die
+
+kontrollführenden Stellen der Kantone geben dem BABS die Daten über
+Schutzdienstpflichtige weiter, soweit sie zur Erfüllung von Aufgaben nach diesem
+Gesetz benötigt werden.
+
+2 Sie geben zudem die Daten der Militärversicherung94 weiter, welche diese für die
+
+Erledigung ihrer Aufgaben nach dem MVG95 benötigt.
 2bis Das BABS kann den für die Ausbildung zuständigen Stellen der Kantone die
+
 Beurteilungen des Kader- oder Spezialistenpotenzials der an Ausbildungen des
-Bundes teilnehmenden Personen zur Verfügung stellen.95
+Bundes teilnehmenden Personen zur Verfügung stellen.96
 3 Es kann den zuständigen Stellen des Bundes und den für den Zivilschutz zuständi-
 
 gen Stellen der Kantone die Daten des Zentralen Zivilschutz-Informationssystems
-bekannt geben oder durch ein Abrufverfahren zugänglich machen.96
+bekannt geben oder durch ein Abrufverfahren zugänglich machen.97
 
-3. Kapitel:97 Gewerbliche Leistungen
+3. Kapitel:98 Gewerbliche Leistungen
 Art. 73a
 1 Das BABS kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistun-
 
@@ -1855,7 +1843,31 @@ Departement für Verteidigung, Bevölkerungsschutz und Sport kann für bestimmte
 Leistungen Ausnahmen vorsehen, wenn dadurch die Privatwirtschaft in keiner
 Weise konkurrenziert wird.
 
-4. Kapitel:98 Schlussbestimmungen
+94
+
+95
+96
+97
+98
+
+26
+
+Ausdruck gemäss Ziff. II Abs. 1 Bst. c des BG vom 18. März 2005 über die Übertragung
+der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
+(AS 2005 2881; BBl 2004 2851).
+SR 833.1
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit
+1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+
+Bevölkerungs- und Zivilschutzgesetz
+
+520.1
+
+4. Kapitel:99 Schlussbestimmungen
 Art. 74
 
 Aufsicht
@@ -1869,26 +1881,7 @@ Ausführungsbestimmungen
 2 Er kann dem BABS Rechtsetzungskompetenzen übertragen.
 3 Der Vollzug ist im Übrigen Aufgabe der Kantone.
 
-95
-96
-97
-98
-
-26
-
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5891; BBl 2010 6055).
-Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit
-1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-Ursprünglich 3. Kap.
-
-Bevölkerungs- und Zivilschutzgesetz
-
-Art. 75a99
-
-520.1
+Art. 75a100
 
 Übertragung von Vollzugsaufgaben
 
@@ -1901,11 +1894,11 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 17. Juni 1994100 über den Zivilschutz;
+Bundesgesetz vom 17. Juni 1994101 über den Zivilschutz;
 
 2.
 
-Bundesgesetz vom 4. Oktober 1963101 über bauliche Massnahmen im Zivilschutz.
+Bundesgesetz vom 4. Oktober 1963102 über bauliche Massnahmen im Zivilschutz.
 
 Art. 77
 
@@ -1914,15 +1907,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2004102
+Datum des Inkrafttretens: 1. Januar 2004103
 
 99
+100
 
+Ursprünglich 3. Kap.
 Eingefügt durch Anhang Ziff. 7 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4277; BBl 2014 6955).
-100 [AS 1994 2626, 1995 1227 Anhang Ziff. 9, 1996 1445 Anhang Ziff. 14]
-101 [AS 1964 487, 1978 50 Ziff. II, 1980 1786, 1985 1649 Ziff. II, 1994 2667]
-102 BRB vom 30. Okt. 2003
+101 [AS 1994 2626, 1995 1227 Anhang Ziff. 9, 1996 1445 Anhang Ziff. 14]
+102 [AS 1964 487, 1978 50 Ziff. II, 1980 1786, 1985 1649 Ziff. II, 1994 2667]
+103 BRB vom 30. Okt. 2003
 
 27
 

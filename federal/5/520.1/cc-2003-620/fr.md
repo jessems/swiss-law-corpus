@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi)"
 short: "LPPCi"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20170101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur la protection de la population et sur la protection civile
 (LPPCi)
-du 4 octobre 2002 (Etat le 1er janvier 2017)
+du 4 octobre 2002 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 61 de la Constitution1,
@@ -216,7 +216,7 @@ perspective de conflits armés.
 4
 5
 
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 7 de la LF du 18 mars 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4277; FF 2014 6693).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
@@ -428,7 +428,7 @@ droit d’être admis dans la protection civile.
 personnes qui s’engagent volontairement dans la protection civile ont les
 mêmes droits et obligations que les personnes astreintes.
 
-4 A leur demande, elles sont libérées de l’obligation de servir dans la protection
+4 À leur demande, elles sont libérées de l’obligation de servir dans la protection
 
 civile. En règle générale elles doivent effectuer au moins trois ans de service dans la
 protection civile.
@@ -475,9 +475,9 @@ Introduit par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er fév.
 RS 510.10
 Introduit par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
 (RO 2015 187; FF 2013 1875).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 
 Protection de la population et protection civile. LF
@@ -544,9 +544,9 @@ b.
 
 à un hébergement gratuit, si elles ne peuvent pas loger à leur domicile.
 
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 Abrogé par le ch. I de la LF du 17 juin 2011, avec effet au 1er janv. 2012 (RO 2011 5891;
 FF 2010 5489).
@@ -763,9 +763,9 @@ Introduit par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er fév.
 Anciennement al. 4.
 Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le
 1er fév. 2015 (RO 2015 187; FF 2013 1875).
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 7 de la LF du 18 mars 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4277; FF 2014 6693).
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 7 de la LF du 18 mars 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4277; FF 2014 6693).
 
 Protection de la population et protection civile. LF
@@ -1100,11 +1100,11 @@ son lieu d’habitation et atteignable dans un délai raisonnable.
 51
 52
 
-Introduit par le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4277; FF 2014 6693).
+Introduit par l’annexe ch. 7 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4277; FF 2014 6693).
 Introduit par le ch. I de la LF du 17 juin 2011 (RO 2011 5891; FF 2010 5489). Nouvelle
-teneur selon le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4277; FF 2014 6693).
+teneur selon l’annexe ch. 7 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4277; FF 2014 6693).
 Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5891; FF 2010 5489).
 Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
@@ -1301,7 +1301,7 @@ Le Conseil fédéral détermine les exigences minimales auxquelles doivent répo
 les ouvrages de protection.
 Art. 57
 
-Etat de préparation
+État de préparation
 
 Les propriétaires et les possesseurs d’ouvrages de protection doivent veiller à ce que,
 sur ordre de la Confédération, ces ouvrages puissent être mis en état de fonctionner.
@@ -1332,8 +1332,8 @@ Nouvelle expression selon le ch. I de la LF du 17 juin 2011, en vigueur depuis l
 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
 Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5891; FF 2010 5489).
-Introduit par le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4277; FF 2014 6693).
+Introduit par l’annexe ch. 7 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4277; FF 2014 6693).
 
 Protection de la population et protection civile. LF
 
@@ -1477,36 +1477,42 @@ Protection de la population et protection civile. LF
 
 façon appropriée. Il est notamment tenu compte du fait que l’utilisation des objets
 personnels était ou non requise pour les besoins du service.
-Art. 65
+Art. 6568
 
 Prescription
 
-1 Le droit d’ouvrir une action en dommages-intérêts contre la Confédération, les
+1 L’action en réparation d’un dommage dirigée contre la Confédération, un canton
 
-cantons et les communes en vertu des art. 60 et 64 se prescrit par un an à compter du
-jour où la personne lésée a eu connaissance du dommage et, dans tous les cas, par
-cinq ans à compter du jour où le fait dommageable s’est produit.
-2 L’action récursoire de la Confédération, des cantons et des communes visée à
+ou une commune en vertu des art. 60 et 64 se prescrit conformément aux dispositions du code des obligations69 sur les actes illicites. Le dépôt d’une demande écrite
+de réparation auprès de la Confédération, du canton ou de la commune est une action
+au sens de l’art. 135, ch. 2, du code des obligations.
+2 L’action récursoire de la Confédération, d’un canton ou d’une commune visée à
 
-l’art. 61 se prescrit par un an à compter de la connaissance du dommage et de
-l’identité du responsable et, dans tous les cas, par cinq ans à compter du jour où le
-fait dommageable s’est produit.
-3 Lorsque le droit à réparation ou l’action récursoire résultent d’un acte punissable
+l’art. 61 se prescrit par trois ans à compter de la reconnaissance ou de la constatation
+exécutoire de la responsabilité de la Confédération, du canton ou de la commune;
+dans tous les cas, elle se prescrit par dix ans ou, en cas de mort d’homme ou de
+lésions corporelles, par vingt ans, à compter du jour où le fait dommageable s’est
+produit ou a cessé.
+3 Le droit de la Confédération, d’un canton ou d’une commune d’exiger réparation
 
-auquel s’applique, en vertu du droit pénal, un délai de prescription plus long, celui-ci
-est applicable.
-4 Les art. 135 à 142 du code des obligations68 s’appliquent par analogie lorsqu’il
+d’un dommage en vertu de l’art. 62 se prescrit par trois ans à compter du jour où la
+Confédération, le canton ou la commune a eu connaissance du dommage ainsi que
+de la personne tenue de le réparer et, dans tous les cas, par dix ans à compter du jour
+où le fait dommageable s’est produit ou a cessé.
+4 Si le fait dommageable résulte d’un acte punissable de la personne tenue à répara-
 
-s’agit d’interrompre ou d’invoquer la prescription. Une demande écrite en réparation
-d’un dommage adressée à la Confédération, aux cantons et aux communes est assimilée à une action.
+tion, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action
+pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de
+première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à
+compter de la notification du jugement.
 
 Chapitre 8
 Section 1
 
 Voies de recours et procédure
-Prétentions de nature non patrimoniale69
+Prétentions de nature non patrimoniale70
 
-Art. 6670
+Art. 6671
 
 Appréciation de l’aptitude au service de protection civile
 
@@ -1516,10 +1522,24 @@ commissions de visite sanitaire concernant l’appréciation de l’aptitude au 
 protection civile peuvent faire l’objet d’un recours auprès d’une autre commission
 de visite sanitaire. Cette dernière rend une décision définitive.
 2 Ont qualité pour recourir:
-
 68
 69
 70
+71
+
+Nouvelle teneur selon l’annexe ch. 7 de la LF du 15 juin 2018 (Révision du droit de la
+prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+RS 220
+Introduit par l’annexe ch. 4 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+
+21
+
+520.1
+
+Protection de la population et protection civile
 
 a.
 
@@ -1537,29 +1557,17 @@ d.
 
 les médecins du Service médico-militaire.
 
-RS 220
-Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-
-21
-
-520.1
-
-Protection de la population et protection civile
-
 3 La procédure de recours est régie par la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative71.
-Art. 66a72
+procédure administrative72.
+Art. 66a73
 
 Affectation à une fonction
 
 L’affectation à une fonction dans la protection civile peut faire l’objet d’un recours
 auprès du Département fédéral de la défense, de la protection de la population et des
 sports (DDPS).
-Art. 66b73
+Art. 66b74
 
 Recours contre les décisions rendues par les autorités cantonales de
 dernière instance
@@ -1567,23 +1575,52 @@ dernière instance
 1 Dans les litiges de nature non patrimoniale, les décisions rendues par les autorités
 
 cantonales de dernière instance peuvent faire l’objet d’un recours devant le Tribunal
-administratif fédéral, sauf si elles concernent la mise sur pied.74
+administratif fédéral, sauf si elles concernent la mise sur pied.75
 2 Le DDPS peut recourir devant le Tribunal administratif fédéral contre les décisions
 rendues par les autorités cantonales de dernière instance. Celles-ci adressent leurs
 décisions sur demande au DDPS, sans retard et sans frais.
 
 Section 2
 
-Prétentions de nature patrimoniale75
+Prétentions de nature patrimoniale76
 
 Art. 67
 
-Compétences et recours76
+Compétences et recours77
 
 1 Les cantons désignent les autorités compétentes pour statuer, aux échelons canto-
 
 nal et communal, sur les demandes en dommages-intérêts et les actions récursoires
 liées à des prestations de service de protection civile cantonales ou communales.
+
+72
+73
+
+74
+
+75
+76
+77
+
+22
+
+RS 172.021
+Introduit par l’annexe ch. 4 de la LF du 19 mars 2010 (RO 2010 6015;
+FF 2009 5331). Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis
+le 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Introduit par l’annexe ch. 4 de la LF du 19 mars 2010 (RO 2010 6015;
+FF 2009 5331). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
+Nouvelle teneur selon l’annexe ch. 7 de la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4277; FF 2014 6693).
+Introduit par l’annexe ch. 4 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+
+Protection de la population et protection civile. LF
+
+520.1
+
 Leurs décisions peuvent faire l’objet d’un recours devant l’organe fédéral dont
 relève la protection civile.
 2 L’OFPP statue sur les demandes en dommages-intérêts et les actions récursoires
@@ -1593,39 +1630,10 @@ Confédération.
 3 L’OFPP statue sur les prétentions de nature patrimoniale de la Confédération ou
 
 sur celles qui sont dirigées contre cette dernière lorsqu’elles sont fondées sur la
+législation en matière de protection civile et qu’elles ne concernent pas la responsabilité en cas de dommages.78
+4 …79
 
-71
-72
-
-73
-
-74
-75
-76
-
-22
-
-RS 172.021
-Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010 (RO 2010 6015;
-FF 2009 5331). Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis
-le 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010 (RO 2010 6015;
-FF 2009 5331). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4277; FF 2014 6693).
-Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-
-Protection de la population et protection civile. LF
-
-520.1
-
-législation en matière de protection civile et qu’elles ne concernent pas la responsabilité en cas de dommages.77
-4 …78
-
-Art. 67a79
+Art. 67a80
 
 Opposition
 
@@ -1641,7 +1649,7 @@ Chapitre 9
 
 Dispositions pénales
 
-Art. 6880
+Art. 6881
 
 Infractions à la loi
 
@@ -1667,12 +1675,27 @@ incite publiquement à refuser de servir dans la protection civile ou d’exécu
 2 Si l’auteur d’une infraction prévue à l’al. 1 agit par négligence, il est puni d’une
 
 amende.
-3 Est puni d’une amende quiconque, intentionnellement:
-
-77
 78
 79
 80
+81
+
+Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Abrogé par l’annexe ch. 47 de la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+
+23
+
+520.1
+
+Protection de la population et protection civile
+
+3 Est puni d’une amende quiconque, intentionnellement:
 
 a.
 
@@ -1687,20 +1710,6 @@ de protection civile;
 c.
 
 ne se conforme pas aux mesures et consignes prescrites en cas d’alarme;
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Abrogé par le ch. 47 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
-1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-
-23
-
-520.1
-
-Protection de la population et protection civile
 
 d.
 
@@ -1717,7 +1726,7 @@ procédure pénale; elle peut adresser un avertissement à la personne concerné
 6 La poursuite pénale et les prétentions de droit civil fondées sur d’autres lois sont
 
 réservées.
-Art. 6981
+Art. 6982
 
 Infractions aux dispositions d’exécution
 
@@ -1740,21 +1749,30 @@ Poursuite pénale
 1 La poursuite et le jugement des actes réprimés par la présente loi incombent aux
 
 cantons.
-2 …82
+2 …83
+
+82
+83
+
+24
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Abrogé par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+
+Protection de la population et protection civile. LF
 
 Titre 4
 Chapitre 1
+
+520.1
 
 Dispositions communes
 Financement
 
 Art. 71
 1 La Confédération supporte les frais liés:
-
-81
-82
-
-24
 
 a.
 
@@ -1771,15 +1789,6 @@ aux interventions des personnes astreintes convoquées par le Conseil fédéral;
 d.
 
 aux activités visées à l’art. 7 qui relèvent de sa compétence;
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Abrogé par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-
-Protection de la population et protection civile. LF
-
-520.1
 
 e.
 
@@ -1801,11 +1810,11 @@ aux interventions en cas de conflit armé.
 
 l’équipement, à la modernisation, au changement d’affectation et, en cas de désaffectation, au démontage des équipements techniques des constructions protégées.
 Elle ne supporte pas ces frais si le nombre minimal de lits n’est plus atteint du fait de
-la désaffectation d’un centre sanitaire ou d’une unité d’hôpital protégée.83
+la désaffectation d’un centre sanitaire ou d’une unité d’hôpital protégée.84
 2bis Elle supporte les frais supplémentaires reconnus comme étant liés à la réalisation
 
 et à la modernisation d’abris pour les biens culturels destinés aux archives cantonales et aux collections d’importance nationale et les frais d’équipement des abris
-pour les biens culturels destinés aux archives cantonales.84
+pour les biens culturels destinés aux archives cantonales.85
 3 Elle verse une contribution forfaitaire annuelle aux frais d’entretien des construc-
 
 tions protégées afin d’assurer leur fonctionnement en cas de conflit armé.
@@ -1813,6 +1822,9 @@ tions protégées afin d’assurer leur fonctionnement en cas de conflit armé.
 
 œuvrant dans le domaine de la protection civile.
 5 Elle ne prend pas en charge:
+
+84
+85
 
 a.
 
@@ -1827,43 +1839,10 @@ c.
 
 les frais liés à l’entretien ordinaire des constructions protégées.
 
-Chapitre 2
-
-Traitement de données personnelles
-
-Art. 7285
-
-Traitement des données
-
-1 Pour accomplir les tâches qui lui incombent dans le cadre du recrutement (art. 16)
-
-et dans celui du contrôle (art. 28), l’OFPP traite les données des personnes astreintes
-dans le Système d’information sur le personnel de l’armée et de la protection
-civile.86 Il peut traiter les données sensibles et les profils de la personnalité suivants:
-
-83
-84
-85
-
-86
-
-a.
-
-les données sur la santé;
-
-b.
-
-les profils de la personnalité:
-
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
 Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5891; FF 2010 5489).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les systèmes
-d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617;
-FF 2008 2841).
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4277; FF 2014 6693).
 
 25
 
@@ -1871,11 +1850,28 @@ Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueu
 
 Protection de la population et protection civile
 
-1.
-2.
+Chapitre 2
 
-pour décider de l’affectation à une fonction de base,
-pour déterminer le potentiel de cadre.
+Traitement de données personnelles
+
+Art. 7286
+
+Traitement des données
+
+1 Pour accomplir les tâches qui lui incombent dans le cadre du recrutement (art. 16)
+
+et dans celui du contrôle (art. 28), l’OFPP traite les données des personnes astreintes
+dans le Système d’information sur le personnel de l’armée et de la protection
+civile.87 Il peut traiter les données sensibles et les profils de la personnalité suivants:
+a.
+
+les données sur la santé;
+
+b.
+
+les profils de la personnalité:
+1. pour décider de l’affectation à une fonction de base,
+2. pour déterminer le potentiel de cadre.
 
 1bis Pour organiser les services d’instruction, l’OFPP traite les données personnelles
 des participants aux cours dans un système de gestion des cours. Il peut traiter à
@@ -1888,23 +1884,56 @@ les données sur la santé;
 b.
 
 les profils de la personnalité destinés à déterminer le potentiel de cadre ou de
-spécialiste.87
+spécialiste.88
 
-1ter …88
+1ter …89
 2 Les cantons peuvent traiter les données des personnes astreintes pour accomplir les
 
 tâches qui leur incombent aux termes de la présente loi. Ils peuvent notamment
 traiter les données sanitaires nécessaires pour apprécier l’aptitude à faire du service.
 3 Les données visées à l’al. 2 doivent être détruites au plus tard cinq ans après la
 
-libération de l’obligation de servir.89
-4 …90
+libération de l’obligation de servir.90
+4 …91
 5 L’OFPP
 
 et les cantons sont autorisés à utiliser systématiquement le numéro
-d’assuré AVS pour exécuter les contrôles.91
+d’assuré AVS pour exécuter les contrôles.92
+
+86
+
+87
+88
+89
+
+90
+91
+92
+
+26
+
+Nouvelle teneur selon l’annexe ch. 3 de la LF du 3 oct. 2008 sur les systèmes
+d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617;
+FF 2008 2841).
+Nouvelle teneur selon l’annexe ch. 7 de la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4277; FF 2014 6693).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Introduit par le ch. I de la LF du 27 sept. 2013 (RO 2015 187; FF 2013 1875). Abrogé par
+l’annexe ch. 7 de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4277;
+FF 2014 6693).
+Nouvelle teneur selon l’annexe ch. 7 de la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4277; FF 2014 6693).
+Abrogé par l’annexe ch. 7 de la LF du 18 mars 2016, avec effet au 1er janv. 2017
+(RO 2016 4277; FF 2014 6693).
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+
+Protection de la population et protection civile. LF
 
 Art. 73
+
+520.1
 
 Communication de données
 
@@ -1913,56 +1942,19 @@ Communication de données
 dont relève la protection civile les données concernant les personnes astreintes dans
 la mesure où elles lui sont nécessaires pour exécuter les tâches qui lui incombent en
 vertu de la présente loi.
-2 Ils communiquent à l’assurance militaire92 les données qui lui sont nécessaires
+2 Ils communiquent à l’assurance militaire93 les données qui lui sont nécessaires
 
-pour exécuter les tâches qui lui incombent en vertu de la LAM93.
-2bis L’OFPP
-
-peut mettre à la disposition des organes cantonaux compétents en
+pour exécuter les tâches qui lui incombent en vertu de la LAM94.
+2bis L’OFPP peut mettre à la disposition des organes cantonaux compétents en
 matière d’instruction les évaluations du potentiel de cadre ou de spécialiste des
-participants aux services d’instruction de la Confédération.94
-87
-88
-
-89
-90
-91
-92
-
-93
-94
-
-26
-
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-Introduit par le ch. I de la LF du 27 sept. 2013 (RO 2015 187; FF 2013 1875). Abrogé par
-le ch. 7 de l’annexe à la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4277;
-FF 2014 6693).
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4277; FF 2014 6693).
-Abrogé par le ch. 7 de l’annexe à la LF du 18 mars 2016, avec effet au 1er janv. 2017
-(RO 2016 4277; FF 2014 6693).
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-Nouvelle expression selon le ch. II al. 1 let. c de la LF du 18 mars 2005 sur le transfert à
-la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juil. 2005
-(RO 2005 2881; FF 2004 2659).
-RS 833.1
-Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5891; FF 2010 5489).
-
-Protection de la population et protection civile. LF
-
-520.1
-
+participants aux services d’instruction de la Confédération.95
 3 Il peut communiquer les données du Système centralisé de gestion de l’information
 
 pour la protection civile aux services fédéraux compétents, ainsi qu’aux services
 cantonaux chargés des tâches de protection civile, ou leur donner un accès en ligne à
-ces données.95
+ces données.96
 
-Chapitre 396 Prestations commerciales
+Chapitre 397 Prestations commerciales
 Art. 73a
 1 Le service fédéral compétent en matière de protection civile ne peut fournir des
 
@@ -1985,7 +1977,31 @@ couvrir les coûts calculés sur la base d’une comptabilité analytique. Le D�
 fédéral de la défense, de la protection de la population et des sports peut autoriser
 des dérogations pour certaines prestations tant que ceci n’entraîne pas de concurrence avec le secteur privé.
 
-Chapitre 497 Dispositions finales
+93
+
+94
+95
+96
+97
+
+Nouvelle expression selon le ch. II al. 1 let. c de la LF du 18 mars 2005 sur le transfert à
+la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juil. 2005
+(RO 2005 2881; FF 2004 2659).
+RS 833.1
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+Introduit par l’annexe ch. 4 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6015; FF 2009 5331).
+
+27
+
+520.1
+
+Protection de la population et protection civile
+
+Chapitre 498 Dispositions finales
 Art. 74
 
 Surveillance
@@ -2001,23 +2017,7 @@ Dispositions d’exécution
 tection civile.
 3 L’exécution incombe pour le surplus aux cantons.
 
-95
-96
-97
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-Introduit par le ch. 4 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-Anciennement chap. 3.
-
-27
-
-520.1
-
-Protection de la population et protection civile
-
-Art. 75a98
+Art. 75a99
 
 Délégation de tâches d’exécution
 
@@ -2030,11 +2030,11 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-la loi fédérale du 17 juin 1994 sur la protection civile99;
+la loi fédérale du 17 juin 1994 sur la protection civile100;
 
 2.
 
-la loi fédérale du 4 octobre 1963 sur les constructions de protection civile100.
+la loi fédérale du 4 octobre 1963 sur les constructions de protection civile101.
 
 Art. 77
 
@@ -2043,15 +2043,16 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 2004101
+Date de l’entrée en vigueur: 1er janvier 2004102
 
 98
-
-Introduit par le ch. 7 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4277; FF 2014 6693).
 99
-[RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14]
-100 [RO 1964 483, 1978 50 ch. II, 1980 1786, 1985 1649 ch. II, 1994 2667]
-101 ACF du 30 oct. 2003
+
+Anciennement chap. 3.
+Introduit par l’annexe ch. 7 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4277; FF 2014 6693).
+100 [RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14]
+101 [RO 1964 483, 1978 50 ch. II, 1980 1786, 1985 1649 ch. II, 1994 2667]
+102 ACF du 30 oct. 2003
 
 28
