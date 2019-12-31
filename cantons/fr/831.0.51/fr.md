@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.51"
 title: "Verordnung über die Errichtung eines Entschuldungsfonds für natürliche Personen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.51/versions/5555/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.51/versions/6418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4640"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la création d'un Fonds de désendettement en faveur des personnes physiques
 
-du 29.11.2005 (version entrée en vigueur le 01.01.2007)
+du 29.11.2005 (version entrée en vigueur le 01.01.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -53,7 +53,7 @@ Arrête:
 
 <sup>2</sup> La Commission décide de l'octroi et du montant des prêts conformément à l'article 2.
 
-<sup>3</sup> Elle rend rapport annuellement au Conseil d'Etat.
+<sup>3</sup> …
 
 ###### Art. 5 Composition, organisation et fonctionnement de la Commission
 
@@ -101,6 +101,7 @@ Arrête:
 |---|---|---|---|---|
 | 29.11.2005 | Acte | acte de base | 01.01.2006 | 2005_124 |
 | 05.12.2006 | Art. 3 | modifié | 01.01.2007 | 2006_158 |
+| 10.12.2019 | Art. 4 al. 3 | abrogé | 01.01.2020 | 2019_098 |
 
 # Tableau des modifications – Par article
 
@@ -108,3 +109,4 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 29.11.2005 | 01.01.2006 | 2005_124 |
 | Art. 3 | modifié | 05.12.2006 | 01.01.2007 | 2006_158 |
+| Art. 4 al. 3 | abrogé | 10.12.2019 | 01.01.2020 | 2019_098 |
