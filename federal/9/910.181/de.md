@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20190701-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des WBF
 
 910.181
 
-vom 22. September 1997 (Stand am 1. Juli 2019)
+vom 22. September 1997 (Stand am 1. Januar 2020)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 11 Absatz 2, 12 Absatz 2, 13 Absatz 3bis, 15 Absatz 2,
@@ -91,12 +91,15 @@ d.
 Trinkwasser und Salze (hauptsächlich aus Natrium- oder Kaliumchlorid), die
 im Allgemeinen bei der Lebensmittelverarbeitung verwendet werden;
 
-e.
-
-Mineralstoffe, einschliesslich Spurenelemente, Vitamine, Aminosäuren und
-Mikronährstoffe, soweit ihre Verwendung in den Lebensmitteln, denen sie
-zugefügt werden, gesetzlich vorgeschrieben ist.
-
+e.12 Mineralstoffe (einschliesslich Spurenelemente), Vitamine, Aminosäuren und
+sonstige Mikronährstoffe:
+1. in Lebensmitteln, soweit ihre Verwendung für das Inverkehrbringen
+nach der Lebensmittelgesetzgebung vorgeschrieben ist, ausgenommen
+in Nahrungsergänzungsmitteln nach der Verordnung des EDI vom
+16. Dezember 201613 über Nahrungsergänzungsmittel,
+2. in Lebensmitteln für Personen mit besonderem Ernährungsbedarf nach
+Artikel 2 Buchstaben a–c der Verordnung des EDI vom 16. Dezember
+201614 über Lebensmittel für Personen mit besonderem Ernährungsbedarf (VLBE), soweit ihre Verwendung nach der VLBE zugelassen ist.
 2 Zur Berechnung für die Zwecke von Artikel 18 Absatz 1 Buchstabe b der Bio-Ver-
 
 ordnung werden:
@@ -115,17 +118,6 @@ Ursprungs gerechnet.
 
 3 Die Bestimmungen der Lebensmittelgesetzgebung sind vorbehalten.
 
-Art. 3a12
-
-Verwendung von Erzeugnissen und Stoffen nach Artikel 16j
-Absatz 2 Buchstaben b und c der Bio-Verordnung
-bei der Verarbeitung von Hefe
-
-1 Für die Herstellung, Zubereitung und Formulierung von biologischer Hefe dürfen
-
-verwendet werden:13
-a.14 Stoffe nach Anhang 3a;
-b.
 9
 10
 11
@@ -135,30 +127,40 @@ b.
 
 2
 
-Erzeugnisse und Stoffe nach Artikel 3 Absatz 1 Buchstaben b und d.
-
 Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6357).
 Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6349).
 SR 817.022.41
-Eingefügt durch Ziff. I der V des WBF vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6337).
-Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6357).
-Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6357).
+Fassung gemäss Ziff. I der V des WBF vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3591).
+SR 817.022.14
+SR 817.022.104
 
 Biologische Landwirtschaft. V des WBF
 
+Art. 3a15
+
 910.181
+
+Verwendung von Erzeugnissen und Stoffen nach Artikel 16j
+Absatz 2 Buchstaben b und c der Bio-Verordnung
+bei der Verarbeitung von Hefe
+
+1 Für die Herstellung, Zubereitung und Formulierung von biologischer Hefe dürfen
+
+verwendet werden:16
+a.17 Stoffe nach Anhang 3a;
+b.
+
+Erzeugnisse und Stoffe nach Artikel 3 Absatz 1 Buchstaben b und d.
 
 2 Das
 
 Hinzufügen von bis zu 5 Prozent nicht biologischem Hefeextrakt oder
 -autolysat, berechnet in Trockenmasse für die Herstellung von biologischer Hefe ist
 erlaubt, wenn nachweislich kein Hefeextrakt oder -autolysat aus biologischer Erzeugung erhältlich ist.
-Art. 3b15
+Art. 3b18
 
 Verwendung von Erzeugnissen und Stoffen nach
 Artikel 16j Absatz 2 Buchstaben b und c der Bio-Verordnung
@@ -166,13 +168,13 @@ bei der Herstellung von Wein
 
 Für die Herstellung von Wein dürfen nur Erzeugnisse und Stoffe nach Anhang 3b
 verwendet werden.
-Art. 3c16
+Art. 3c19
 
 Önologische Verfahren und Behandlungen
 
 1 Önologische Verfahren und Behandlungen dürfen angewendet werden, wenn sie in
 
-Anhang 9 der Verordnung des EDI vom 16. Dezember 201617 über Getränke aufgeführt und wenn die verwendeten Stoffe in Anhang 3b aufgeführt sind.
+Anhang 9 der Verordnung des EDI vom 16. Dezember 201620 über Getränke aufgeführt und wenn die verwendeten Stoffe in Anhang 3b aufgeführt sind.
 2 Die folgenden önologischen Verfahren und Behandlungen dürfen nur unter folgen-
 
 den Bedingungen angewendet werden:
@@ -189,12 +191,34 @@ die Porengrösse nicht unter 0,2 Mikrometer liegen.
 3 Die folgenden önologischen Verfahren und Behandlungen nach der Verordnung
 
 des EDI über Getränke dürfen nicht angewendet werden:
-
 15
-
 16
-
 17
+18
+
+19
+
+20
+
+Eingefügt durch Ziff. I der V des WBF vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6337).
+Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6357).
+Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6357).
+Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Fassung
+gemäss Ziff. I der V des WBF vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4367).
+Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Fassung
+gemäss Ziff. I der V des WBF vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4367).
+SR 817.022.12
+
+3
+
+910.181
+
+Förderung der Landwirtschaft im Allgemeinen
 
 a.
 
@@ -216,33 +240,20 @@ e.
 
 Behandlung mit Kationenaustauschern zur Weinsteinstabilisierung nach Anhang 9 Nummer 40.
 
-Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Fassung
-gemäss Ziff. I der V des WBF vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4367).
-Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Fassung
-gemäss Ziff. I der V des WBF vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4367).
-SR 817.022.12
-
-3
-
-910.181
 Art. 4
-
-Förderung der Landwirtschaft im Allgemeinen
 
 Länderliste
 
 Biologische Erzeugnisse aus Ländern, die mit den entsprechenden Spezifikationen
 in Anhang 4 aufgeführt sind, dürfen als biologisch gekennzeichnet vermarktet werden.
-Art. 4a18
+Art. 4a21
 
 Liste anerkannter Zertifizierungsstellen und Kontrollbehörden
 ausserhalb der Länderliste
 
 Die nach Artikel 23a der Bio-Verordnung anerkannten Zertifizierungsstellen und
 Kontrollbehörden sind in Anhang 4a aufgeführt.
-Art. 4abis 19
+Art. 4abis 22
 
 Gattungsspezifische Anforderungen an die biologische
 Nutztierhaltung
@@ -253,12 +264,18 @@ haltung gelten die Bestimmungen nach Anhang 5.
 2 Die Anforderungen an den Laufhof und den Aussenklimabereich sowie weitere
 
 Vorschriften für die Unterbringung bei den verschiedenen Tierarten sind in Anhang 6 festgelegt.
-Art. 4ater 20
+Art. 4ater 23
 
 Verbotene Futtermittelzusatzstoffe, -verarbeitungshilfstoffe
 und Verarbeitungsmethoden
 
 1 Verboten sind folgende Futtermittelzusatzstoffe und -verarbeitungshilfsstoffe:
+
+21
+22
+23
+
+4
 
 a.
 
@@ -275,6 +292,17 @@ Zusatzstoffe zur Verhütung der Kokzidiose und der Histomoniasis;
 d.
 
 Aminosäuren und ihre Salze sowie analoge Produkte;
+
+Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6349).
+Ursprünglich Art. 4a. Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000, in Kraft
+seit 1. Jan. 2001 (AS 2000 2508).
+Ursprünglich Art. 4abis. Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012, in
+Kraft seit 1. Jan. 2013 (AS 2012 6357).
+
+Biologische Landwirtschaft. V des WBF
+
+910.181
 
 e.
 
@@ -293,25 +321,7 @@ zulässig.
 3 Die Extraktion mit organischen Lösemitteln mit Ausnahme von Ethanol, die Fett-
 
 härtung und die Raffination durch eine chemische Behandlung sind verboten.
-
-18
-19
-20
-
-4
-
-Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6349).
-Ursprünglich Art. 4a. Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000, in Kraft
-seit 1. Jan. 2001 (AS 2000 2508).
-Ursprünglich Art. 4abis. Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012, in
-Kraft seit 1. Jan. 2013 (AS 2012 6357).
-
-Biologische Landwirtschaft. V des WBF
-
-Art. 4b21
-
-910.181
+Art. 4b24
 
 Verwendung von Futtermittel-Ausgangsprodukten und
 Futtermittelzusatzstoffen
@@ -360,38 +370,31 @@ Salz in Form von Meersalz oder rohem Steinsalz.
 
 2 Die
 
-Bestimmungen der Futtermittel-Verordnung vom 26. Oktober 201122 sind
+Bestimmungen der Futtermittel-Verordnung vom 26. Oktober 201125 sind
 vorbehalten.
-Art. 4c23
 
-Reinigungs- und Desinfektionsmittel
-
-Die Reinigungs- und Desinfektionsmittel nach Anhang 8 sind in der biologischen
-Nutztierhaltung zugelassen.
-Art. 4d24
-
-21
-
-22
-23
 24
+
+25
 
 Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung
 gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6357).
 SR 916.307
-Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2508).
-Eingefügt durch Ziff. I der V des WBF vom 18. Nov. 2009 (AS 2009 6337). Aufgehoben
-durch Ziff. I der V des WBF vom 27. Okt. 2010, mit Wirkung seit 1. Jan. 2011
-(AS 2010 5863).
 
 5
 
 910.181
-Art. 4e25
+Art. 4c26
 
 Förderung der Landwirtschaft im Allgemeinen
+
+Reinigungs- und Desinfektionsmittel
+
+Die Reinigungs- und Desinfektionsmittel nach Anhang 8 sind in der biologischen
+Nutztierhaltung zugelassen.
+Art. 4d27
+Art. 4e28
 
 Übermittlung der Daten durch die Zertifizierungsstellen
 
@@ -403,7 +406,7 @@ Förderung der Landwirtschaft im Allgemeinen
 der Bio-Verordnung müssen die Zertifizierungsstellen die Vorlagen nach Anhang 12
 dieser Verordnung verwenden. Das zuständige Organ der kantonalen Lebensmittelkontrolle kann bei den Zertifizierungsstellen den jährlichen Bericht zu den Unternehmen aus ihrem Kanton anfordern.
 
-2. Abschnitt:26
+2. Abschnitt:29
 Bestimmungen an die Bienenhaltung und Imkereierzeugnisse
 Art. 5
 
@@ -430,6 +433,28 @@ Umstellung
 1 Imkereibetriebe, die auf die biologische Produktion umgestellt haben, dürfen ihre
 
 Erzeugnisse frühestens ein Jahr nach der Umstellung als biologische Erzeugnisse
+26
+27
+
+28
+29
+
+6
+
+Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2508).
+Eingefügt durch Ziff. I der V des WBF vom 18. Nov. 2009 (AS 2009 6337). Aufgehoben
+durch Ziff. I der V des WBF vom 27. Okt. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5863).
+Eingefügt durch Ziff. I der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3979).
+Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
+(AS 2002 228).
+
+Biologische Landwirtschaft. V des WBF
+
+910.181
+
 kennzeichnen. Die Vermarktung mit dem Hinweis auf die biologische Landwirtschaft in Umstellung ist unzulässig.
 2 Während der Umstellungszeit ist das Wachs entsprechend den Anforderungen nach
 
@@ -443,34 +468,20 @@ Herkunft der Bienen
 bedingungen, ihrer Vitalität und ihrer Widerstandsfähigkeit gegen Krankheiten
 Rechnung zu tragen. Europäischen Rassen der Apis mellifera und ihren lokalen
 Ökotypen ist der Vorzug zu geben.
-25
-26
-
-6
-
-Eingefügt durch Ziff. I der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3979).
-Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
-(AS 2002 228).
-
-Biologische Landwirtschaft. V des WBF
-
-910.181
-
 2 Zur Erneuerung des Bestands können jährlich 10 Prozent der Königinnen und
 
 Schwärme, die dieser Verordnung nicht entsprechen, der biologischen Einheit zugesetzt werden, sofern die Königinnen und Schwärme in den Bienenstöcken auf Waben oder Wachsböden aus biologischen Einheiten gesetzt werden. In diesem Fall gilt
 der Umstellungszeitraum nicht.
 2bis Für Leistungsprüfungen nach Artikel 4 der Tierzuchtverordnung vom
-14. November 200727 können Bienen, die nicht aus Biobetrieben stammen, auf dem
+14. November 200730 können Bienen, die nicht aus Biobetrieben stammen, auf dem
 biologischen Betrieb gehalten werden, sofern sie in den Bienenstöcken auf Waben
 oder Wachsböden aus biologischen Einheiten gesetzt werden. In diesem Fall gilt der
-Umstellungszeitraum nicht.28
+Umstellungszeitraum nicht.31
 3 Im Fall einer hohen Sterberate aus gesundheitlichen Gründen oder in Katastro-
 
 phensituationen kann ein Bestand, nach vorgängiger schriftlicher Zustimmung durch
 die Zertifizierungsstelle, durch den Zukauf konventioneller Bienenvölker wiederaufgebaut werden, wenn Bienenvölker, die den Vorschriften dieser Verordnung entsprechen, nicht verfügbar sind; in diesem Fall gilt der Umstellungszeitraum von
-einem Jahr.29
+einem Jahr.32
 Art. 9
 
 Standort der Bienenstöcke
@@ -478,25 +489,14 @@ Standort der Bienenstöcke
 Für den Standort der Bienenstöcke gilt:
 a.
 
+30
+
+31
+32
+
 In einem Umkreis von 3 km um den Bienenstock muss die Bienenweide im
 wesentlichen aus Pflanzen der biologischen Landwirtschaft und/oder Wildpflanzen nach Kapitel 2 der Bio-Verordnung sowie aus Kulturpflanzen bestehen, die den Vorschriften dieser Verordnung zwar nicht entsprechen, deren landwirtschaftliche Pflege jedoch den ökologischen Leistungsnachweis
 des Bundes erfüllen und welche die biologische Qualität der Imkereierzeugnisse nicht nennenswert beeinträchtigen.
-
-b.30 Der Bienenstock muss sich in ausreichender Entfernung von Verschmutzungsquellen befinden, die die Imkereierzeugnisse kontaminieren oder die
-Gesundheit der Bienen beeinträchtigen können. Die Zertifizierungsstelle legt
-Massnahmen fest, welche die Einhaltung dieser Anforderung gewährleisten.
-Die Bestimmungen dieses Buchstabens gelten nicht für Gebiete, in denen
-keine Pflanzenblüte stattfindet, und nicht während der Ruhezeit der Bienenvölker.
-c.
-
-27
-
-28
-29
-30
-
-Der Standort muss genug natürliche Quellen an Nektar, Honigtau und Pollen
-für die Bienen und Zugang zu Wasser bieten.
 
 [AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297
 Anhang 2 Ziff. 7. AS 2012 6407 Art. 38 Abs. 1]. Siehe heute: die Tierzuchtverordnung
@@ -505,15 +505,24 @@ Eingefügt durch Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 
 (AS 2010 5863).
 Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4895).
-Fassung gemäss Ziff. I der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3979).
 
 7
 
 910.181
-Art. 10
 
 Förderung der Landwirtschaft im Allgemeinen
+
+b.33 Der Bienenstock muss sich in ausreichender Entfernung von Verschmutzungsquellen befinden, die die Imkereierzeugnisse kontaminieren oder die
+Gesundheit der Bienen beeinträchtigen können. Die Zertifizierungsstelle legt
+Massnahmen fest, welche die Einhaltung dieser Anforderung gewährleisten.
+Die Bestimmungen dieses Buchstabens gelten nicht für Gebiete, in denen
+keine Pflanzenblüte stattfindet, und nicht während der Ruhezeit der Bienenvölker.
+c.
+
+Der Standort muss genug natürliche Quellen an Nektar, Honigtau und Pollen
+für die Bienen und Zugang zu Wasser bieten.
+
+Art. 10
 
 Standortverzeichnis
 
@@ -525,7 +534,7 @@ gegebenenfalls der Orte, an denen bestimmte Verarbeitungs- und/oder Verpackungsv
 muss der Betreiber der Zertifizierungsstelle geeignete Unterlagen und Nachweise,
 gegebenenfalls mit geeigneten Analysen, vorlegen, aus denen hervorgeht, dass die
 seinen Bienenvölkern zugänglichen Gebiete die Bedingungen dieser Verordnung
-erfüllen.31
+erfüllen.34
 2 Die Zertifizierungsstelle muss binnen einer mit ihr vereinbarten Frist über die Ver-
 
 setzung der Bienenstöcke unterrichtet werden (z. B. Wanderverzeichnis).
@@ -541,7 +550,7 @@ der Standort des Bienenstocks;
 
 b.
 
-Angaben zur Identifizierung der Bienenvölker (gemäss Tierseuchenverordnung vom 27. Juni 199532 – Bestandeskontrolle der Bienenvölker);
+Angaben zur Identifizierung der Bienenvölker (gemäss Tierseuchenverordnung vom 27. Juni 199535 – Bestandeskontrolle der Bienenvölker);
 
 c.
 
@@ -558,6 +567,23 @@ Futter
 1 Am Ende der produktiven Periode müssen in den Bienenstöcken umfangreiche
 
 Honig- und Pollenvorräte für die Überwinterung in den Brutwaben belassen werden.
+
+33
+34
+35
+
+8
+
+Fassung gemäss Ziff. I der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3979).
+Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4895).
+SR 916.401
+
+Biologische Landwirtschaft. V des WBF
+
+910.181
+
 2 Künstliche Fütterung des Bienenvolks ist zulässig, wenn die vom Volk eingela-
 
 gerten Vorräte nicht ausreichen. Für die künstliche Fütterung ist biologisch erzeugter
@@ -566,26 +592,10 @@ Honig, vorzugsweise aus derselben biologischen Bienenhaltungseinheit, zu verwend
 
 anstelle von biologisch erzeugtem Honig biologisch erzeugter Zuckersirup oder
 biologisch erzeugter Futterteig verwendet werden, insbesondere wenn eine Kristallisierung des Honigs auf Grund der klimatischen Verhältnisse (z. B. infolge Bildung
-von Melizitosehonig) dies erfordert.33
+von Melizitosehonig) dies erfordert.36
 4 Künstliche Fütterung ist nur zwischen der letzten Honigernte und 15 Tage vor dem
 
 Beginn der nächsten Nektar- oder Honigtautrachtzeit zulässig.
-31
-32
-33
-
-8
-
-Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4895).
-SR 916.401
-Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4895).
-
-Biologische Landwirtschaft. V des WBF
-
-910.181
-
 5 Die künstliche Fütterung ist im Bienenstockverzeichnis mit folgenden Angaben
 
 einzutragen: Art des Erzeugnisses, Daten, Mengen und Völker, in denen sie angewandt wird.
@@ -617,7 +627,7 @@ Tierärztliche Behandlung
 
 1 Erkrankte und infizierte Bienenvölker sind unverzüglich nach der Tierseuchenver-
 
-ordnung vom 27. Juni 199534 zu behandeln; erforderlichenfalls sind sie in ein Isolierhaus zu überführen.
+ordnung vom 27. Juni 199537 zu behandeln; erforderlichenfalls sind sie in ein Isolierhaus zu überführen.
 2 Es dürfen nur Tierarzneimittel verwendet werden, die vom Schweizerischen Heil-
 
 mittelinstitut zugelassen sind. Ausgenommen davon sind Ameisensäure, Milchsäure,
@@ -627,18 +637,12 @@ Kampfer zur Bekämpfung der Varroatose.
 
 Krankheits- und Seuchenbekämpfung dürfen nur phytotherapeutische und
 homöopathische Erzeugnisse verwendet werden, ausser mit diesen Mitteln könne
-eine Krankheit oder Seuche, welche die Bienenvölker existenziell bedroht, tatsächlich oder voraussichtlich nicht wirksam getilgt werden. Behandlungen mit chemischsynthetischen allopathischen Tierarzneimitteln dürfen nur angewendet werden, wenn
-sie unabdingbar sind und durch einen Tierarzt verschrieben werden.
 
-4 Wird eine Behandlung mit chemisch-synthetischen allopathischen Tierarzneimit-
+36
+37
 
-teln durchgeführt, so sind die betreffenden Bienenvölker während des Behandlungszeitraums in Isolierbienenstöcke zu überführen, und das gesamte Wachs ist durch
-Wachs zu ersetzen, das den Bedingungen dieser Verordnung entspricht. Anschliessend gilt für diese Bienenvölker der Umstellungszeitraum von einem Jahr. Diese
-Bestimmung gilt nicht bei einer Behandlung mit Ameisensäure, Milchsäure, Essigsäure und Oxalsäure sowie den Substanzen Menthol, Thymol, Eukalyptol und
-Kampfer zur Bekämpfung der Varroatose.
-
-34
-
+Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4895).
 SR 916.401
 
 9
@@ -647,6 +651,14 @@ SR 916.401
 
 Förderung der Landwirtschaft im Allgemeinen
 
+eine Krankheit oder Seuche, welche die Bienenvölker existenziell bedroht, tatsächlich oder voraussichtlich nicht wirksam getilgt werden. Behandlungen mit chemischsynthetischen allopathischen Tierarzneimitteln dürfen nur angewendet werden, wenn
+sie unabdingbar sind und durch einen Tierarzt verschrieben werden.
+4 Wird eine Behandlung mit chemisch-synthetischen allopathischen Tierarzneimit-
+
+teln durchgeführt, so sind die betreffenden Bienenvölker während des Behandlungszeitraums in Isolierbienenstöcke zu überführen, und das gesamte Wachs ist durch
+Wachs zu ersetzen, das den Bedingungen dieser Verordnung entspricht. Anschliessend gilt für diese Bienenvölker der Umstellungszeitraum von einem Jahr. Diese
+Bestimmung gilt nicht bei einer Behandlung mit Ameisensäure, Milchsäure, Essigsäure und Oxalsäure sowie den Substanzen Menthol, Thymol, Eukalyptol und
+Kampfer zur Bekämpfung der Varroatose.
 5 Müssen
 
 Tierarzneimittel verwendet werden, so sind die Art des Mittels (einschliesslich des pharmakologischen Wirkstoffs) sowie die Einzelheiten der Diagnose, die Posologie (Dosierung), die Art der Verabreichung, die Dauer der Behandlung und die gesetzliche Wartezeit in einem Verzeichnis genau anzugeben und der
@@ -669,14 +681,34 @@ erzeugnisse ist verboten.
 2 Verstümmelungen wie das Beschneiden der Flügel der Königin sind verboten.
 
 Ausgenommen ist das Beschneiden der Flügel der Königin für Leistungsprüfungen
-nach Artikel 4 der Tierzuchtverordnung vom 14. November 200735.36
+nach Artikel 4 der Tierzuchtverordnung vom 14. November 200738.39
 3 Das Ersetzen der Königin durch Beseitigung der alten Königin ist zulässig. Natür-
 
 liche Zucht- und Vermehrungsverfahren sind zu bevorzugen. Hierbei ist der
-Schwarmtrieb zu berücksichtigen. Die Verwendung gentechnisch veränderter Bienen ist nicht erlaubt.37
+Schwarmtrieb zu berücksichtigen. Die Verwendung gentechnisch veränderter Bienen ist nicht erlaubt.40
 4 Die Vernichtung der Drohnenbrut ist nur als Mittel zur Eindämmung der Varroa-
 
 tose zulässig.
+
+38
+
+39
+40
+
+10
+
+[AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297
+Anhang 2 Ziff. 7. AS 2012 6407 Art. 38 Abs. 1]. Siehe heute: die Tierzuchtverordnung
+vom 31. Okt. 2012 (SR 916.310).
+Fassung gemäss Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5863).
+Fassung gemäss Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5863).
+
+Biologische Landwirtschaft. V des WBF
+
+910.181
+
 5 Während der Honiggewinnung ist die Verwendung chemisch-synthetischer Repel-
 
 lentien untersagt.
@@ -697,25 +729,6 @@ verwendeten Materials
 Bienenstöcke müssen hauptsächlich aus natürlichen Materialien bestehen,
 welche die Umwelt oder die Imkereierzeugnisse nicht kontaminieren können.
 
-35
-
-36
-37
-
-10
-
-[AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297
-Anhang 2 Ziff. 7. AS 2012 6407 Art. 38 Abs. 1]. Siehe heute: die Tierzuchtverordnung
-vom 31. Okt. 2012 (SR 916.310).
-Fassung gemäss Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5863).
-Fassung gemäss Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5863).
-
-Biologische Landwirtschaft. V des WBF
-
-910.181
-
 2 In den Bienenstöcken dürfen, ausser zur Krankheits- und Seuchenbekämpfung, nur
 
 natürliche Substanzen wie Propolis, Wachs und Pflanzenöle verwendet werden.
@@ -733,8 +746,8 @@ Säuberung und Desinfizierung von Materialien, Gebäuden, Einrichtungen,
 Werkzeug und Erzeugnissen, die in der Bienenzucht verwendet werden, sind nur die
 in Anhang 8 genannten geeigneten Stoffe zulässig.
 
-2a. Abschnitt:38 Kontrollbescheinigung für Einfuhren
-Art. 16a39
+2a. Abschnitt:41 Kontrollbescheinigung für Einfuhren
+Art. 16a42
 
 Verwaltung der Zugangsrechte zu Traces
 
@@ -743,7 +756,20 @@ Verwaltung der Zugangsrechte zu Traces
 die Zugangsrechte zu Traces erteilt hat und koordiniert mit dieser Stelle die Zusammenarbeit und die Kontakte in Bezug auf Traces.
 2 Es aktualisiert die Zugangsrechte bei Änderungen.
 
-Art. 16b40
+41
+42
+
+Eingefügt durch Ziff. I der V des WBF vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4292).
+Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6349).
+
+11
+
+910.181
+Art. 16b43
+
+Förderung der Landwirtschaft im Allgemeinen
 
 Ausstellung der Kontrollbescheinigung
 
@@ -762,26 +788,10 @@ oder der Zertifizierungsstelle dieses Unternehmens.
 
 a.
 
-38
-39
-40
-
 für Einfuhren nach Artikel 23 der Bio-Verordnung: die Behörde oder Zertifizierungsstelle des Landes nach Anhang 4, in dem die Erzeugnisse ihren
 Ursprung haben oder in dem der letzte Arbeitsgang zur Aufbereitung ausgeführt wurde;
 
-Eingefügt durch Ziff. I der V des WBF vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4292).
-Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6349).
-Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6349).
-
-11
-
-910.181
 b.
-
-Förderung der Landwirtschaft im Allgemeinen
 
 für Einfuhren nach Artikel 23a der Bio-Verordnung: die Behörde oder die
 Zertifizierungsstelle des Exporteurs im Ursprungsland oder im Land, in dem
@@ -790,6 +800,11 @@ der letzte Arbeitsgang zur Aufbereitung ausgeführt wurde.
 3 Die Behörde oder Zertifizierungsstelle muss vor der Ausstellung der Kontrollbe-
 
 scheinigung:
+
+43
+
+12
+
 a.
 
 alle Kontrollunterlagen und Beförderungs- und Handelspapiere des betreffenden Produktes prüfen;
@@ -820,32 +835,25 @@ dem Erzeugnis seine wesentlichen Eigenschaften verleiht, von unterschiedlichen U
 3. gegebenenfalls aufgrund ihrer Risikobewertung eine Warenkontrolle
 durchführen.
 
-4 Die Behörde oder Zertifizierungsstelle bestätigt mit der Erklärung in Feld 18 der
-
-Kontrollbescheinigung, dass das betreffende Produkt gemäss den Bestimmungen der
-Bio-Verordnung oder der Verordnung (EG) Nr. 834/200741 produziert worden ist.
-
-41
-
-12
-
-Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen
-und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom 20.7.2007,
-S. 1; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013,
-S. 1.
+Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6349).
 
 Biologische Landwirtschaft. V des WBF
 
-Art. 16c
-
 910.181
+
+4 Die Behörde oder Zertifizierungsstelle bestätigt mit der Erklärung in Feld 18 der
+
+Kontrollbescheinigung, dass das betreffende Produkt gemäss den Bestimmungen der
+Bio-Verordnung oder der Verordnung (EG) Nr. 834/200744 produziert worden ist.
+Art. 16c
 
 Anforderungen an die Kontrollbescheinigung
 
 1 Die Kontrollbescheinigung muss den Vorgaben nach Anhang 9 Teil A oder dem
 
-Muster in Anhang V der Verordnung (EG) Nr. 1235/200842 entsprechen. Sie muss
-in Deutsch, Französisch, Italienisch oder Englisch erstellt sein.43
+Muster in Anhang V der Verordnung (EG) Nr. 1235/200845 entsprechen. Sie muss
+in Deutsch, Französisch, Italienisch oder Englisch erstellt sein.46
 2 Nachträgliche Änderungen müssen durch die ausstellende Behörde oder Zertifizie-
 
 rungsstelle beglaubigt werden.
@@ -860,51 +868,55 @@ a.
 
 die ausgedruckte und von Hand unterzeichnete Kopie der in Traces ausgefüllten Bescheinigung; oder
 
-b.
-
-eine Kontrollbescheinigung, die mit einer fortgeschrittenen elektronischen
-Signatur nach Artikel 2 Buchstabe b des Bundesgesetzes vom 18. März
-201644 über die elektronische Signatur oder nach Artikel 3 Nummer 11 der
-Verordnung (EU) Nr. 910/201445 oder einer elektronischen Signatur versehen wurde, die gleichwertige Garantien in Bezug auf die einer Signatur zugewiesenen Funktionen bietet.46
-
+b.47 eine Kontrollbescheinigung, die versehen wurde mit:
+1. einer fortgeschrittenen elektronischen Signatur nach Artikel 2 Buchstabe b des Bundesgesetzes vom 18. März 201648 über die elektronische Signatur, oder
+2. einem qualifizierten elektronischen Siegel nach Artikel 3 Nummer 27
+der Verordnung (EU) Nr. 910/201449.50
 5 Handelt es sich beim Original der Kontrollbescheinigung um eine ausgedruckte
 
 und von Hand unterzeichnete Kopie der in Traces ausgefüllten Bescheinigung, so
 prüfen die Behörde oder Zertifizierungsstelle im Drittland, die Zertifizierungsstelle
-im Rahmen der Prüfung nach Artikel 16d und der erste Empfänger in jeder Phase
-der Ausstellung und des Versehens der Kontrollbescheinigung mit einem Sichtvermerk und ihres Vorlegens, ob die unterzeichnete Kopie mit den Angaben in Traces
-übereinstimmt.47
-
-42
-
-43
 44
+
 45
 
 46
 47
+48
+49
 
+50
+
+Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen
+und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom 20.7.2007,
+S. 1; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013,
+S. 1.
 Verordnung (EG) Nr. 1235/2008 der Kommission vom 8. Dezember 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung
 der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern, ABl. L 334
 vom 12.12.2008, S. 25; zuletzt geändert durch Durchführungsverordnung (EU)
 2017/1473, ABl. L 210 vom 15.8.2017, S. 4.
 Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6349).
+Fassung gemäss Ziff. I der V des WBF vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3591).
 SR 943.03
-Verordnung (EU) Nr. 910/2014 des Europäischen Parlamentes und des Rates vom 23. Juli
-2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG,
-ABl. L 257 vom 28.8.2014, S. 73.
-Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6349).
+Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom
+23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische
+Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, Fassung
+gemäss ABl. L 257 vom 28.8.2014, S. 73.
 Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6349).
 
 13
 
 910.181
-Art. 16d48
 
 Förderung der Landwirtschaft im Allgemeinen
+
+im Rahmen der Prüfung nach Artikel 16d und der erste Empfänger in jeder Phase
+der Ausstellung und des Versehens der Kontrollbescheinigung mit einem Sichtvermerk und ihres Vorlegens, ob die unterzeichnete Kopie mit den Angaben in Traces
+übereinstimmt.51
+Art. 16d52
 
 Prüfung der Kontrollbescheinigung und der Sendung
 
@@ -925,7 +937,7 @@ Feld 21 der Kontrollbescheinigung, dass er die Annahme der Sendung gemäss
 Anhang 1 Ziffer 8.5 der Bio-Verordnung vorgenommen hat. Anschliessend sendet er
 das Original an den in Feld 11 der Kontrollbescheinigung genannten Importeur. Der
 Importeur muss die Kontrollbescheinigung mindestens zwei Jahre lang aufbewahren.
-Art. 16e49
+Art. 16e53
 
 Aufbereitung einer Sendung vor der Verzollung
 
@@ -944,19 +956,16 @@ muss vor der Aufteilung das Verfahren nach Artikel 16d Absatz 1 abgeschlossen
 sein.
 2 Für jede der Partien, die sich aus der Aufteilung ergeben, übermittelt der Importeur
 
-der Zertifizierungsstelle über Traces zusätzlich eine Teilkontrollbescheinigung.50
-3 Die Teilkontrollbescheinigung muss den Vorgaben nach Anhang 9 Teil B entspre-
+der Zertifizierungsstelle über Traces zusätzlich eine Teilkontrollbescheinigung.54
 
-chen.51
-
-48
-49
-50
 51
+52
+53
+54
 
 14
 
-Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6349).
 Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6349).
@@ -969,20 +978,23 @@ Biologische Landwirtschaft. V des WBF
 
 910.181
 
+3 Die Teilkontrollbescheinigung muss den Vorgaben nach Anhang 9 Teil B entspre-
+
+chen.55
 4 Die zuständige Zertifizierungsstelle des Importeurs bestätigt mit der Erklärung in
 
-Feld 13, dass sich die Teilkontrollbescheinigung auf die in Feld 3 genannte Kontrollbescheinigung bezieht.52
+Feld 13, dass sich die Teilkontrollbescheinigung auf die in Feld 3 genannte Kontrollbescheinigung bezieht.56
 5 Eine Kopie jeder Teilkontrollbescheinigung wird zusammen mit dem Original der
 
 Kontrollbescheinigung vom Importeur aufbewahrt. Sie muss mit dem Aufdruck
 «KOPIE» oder «DUPLIKAT» versehen sein.
-6 …53
+6 …57
 7 Nach Annahme einer Partie bestätigt der Empfänger dieser Partie mit der Erklä-
 
 rung in Feld 14 der Teilkontrollbescheinigung, dass die Annahme der Lieferung
-gemäss Anhang 1 Ziffer 8.5 der Bio-Verordnung erfolgt ist. Er muss die Teilkontrollbescheinigung mindestens zwei Jahre lang aufbewahren.54
+gemäss Anhang 1 Ziffer 8.5 der Bio-Verordnung erfolgt ist. Er muss die Teilkontrollbescheinigung mindestens zwei Jahre lang aufbewahren.58
 
-2b. Abschnitt:55
+2b. Abschnitt:59
 Informationssystem für biologisches Saatgut und vegetatives
 Vermehrungsmaterial
 Art. 16g
@@ -996,10 +1008,11 @@ erhältlich ist, werden auf Antrag des Anbieters in das Informationssystem für 
 
 2 Voraussetzungen für die Aufnahme ist, dass der Anbieter:
 
-52
-53
-54
 55
+56
+57
+58
+59
 
 a.
 
@@ -1015,11 +1028,8 @@ Verkehr gebracht wird, die allgemeinen Anforderungen an Saatgut und vegetatives 
 c.
 
 sich verpflichtet, alle in Artikel 16h verlangten Angaben zugänglich zu machen und diese Angaben auf Aufforderung des Betreibers des Informationssystems oder wann immer erforderlich zu aktualisieren;
-
-d.
-
-sich verpflichtet, den Betreiber des Informationssystems unverzüglich zu unterrichten, wenn eine der eingetragenen Sorten nicht mehr verfügbar ist.
-
+Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6349).
 Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6349).
 Aufgehoben durch Ziff. I der V des WBF vom 18. Okt. 2017, mit Wirkung seit
@@ -1032,8 +1042,11 @@ Eingefügt durch Ziff. I der V des WBF vom 26. Nov. 2003, in Kraft seit 1. Jan. 
 15
 
 910.181
+d.
 
 Förderung der Landwirtschaft im Allgemeinen
+
+sich verpflichtet, den Betreiber des Informationssystems unverzüglich zu unterrichten, wenn eine der eingetragenen Sorten nicht mehr verfügbar ist.
 
 3 Der Betreiber des Informationssystems kann eine Eintragung löschen, wenn der
 
@@ -1094,20 +1107,19 @@ Angaben in einem jährlichen Bericht an das BLW weiterleiten.
 
 jeder Art, die von einem Nachweisdokument gemäss Artikel 16k Absatz 1
 betroffen ist, muss der Bericht folgende Angaben enthalten:
+a.
 
 16
 
-a.
-
 den wissenschaftlichen Name der Art, die Untergruppe der Art und die Sortenbezeichnung;
-
-b.
-
-die Gesamtzahl der eingegangenen Meldungen;
 
 Biologische Landwirtschaft. V des WBF
 
 910.181
+
+b.
+
+die Gesamtzahl der eingegangenen Meldungen;
 
 c.
 
@@ -1118,21 +1130,21 @@ d.
 
 die chemische Behandlung aus Gründen der Pflanzengesundheit nach Artikel 13a Absatz 6 der Bio-Verordnung.
 
-3. Abschnitt:56 Schlussbestimmungen
-Art. 1757
-Art. 1858
+3. Abschnitt:60 Schlussbestimmungen
+Art. 1761
+Art. 1862
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-Übergangsbestimmungen der Änderung vom 2. November 200659
+Übergangsbestimmungen der Änderung vom 2. November 200663
 Biologische Produkte dürfen noch bis zum 31. Dezember 2007 gemäss den bisherigen Bestimmungen von Anhang 3 Teil A und B hergestellt und abgegeben werden.
 Am 31. Dezember 2007 vorhandene Bestände dürfen noch bis zu ihrer Erschöpfung
 abgegeben werden.
 
-Übergangsbestimmungen zur Änderung vom 1. Dezember 201160
-Übergangsbestimmungen zur Änderung vom 31. Oktober 201261
+Übergangsbestimmungen zur Änderung vom 1. Dezember 201164
+Übergangsbestimmungen zur Änderung vom 31. Oktober 201265
 1 Müssen für Nicht-Wiederkäuer zur Ergänzung der betriebseigenen Futtergrundlage
 
 Futtermittel zugekauft werden und sind biologische Futtermittel nicht in ausreichender Menge verfügbar, so dürfen in Absprache mit der Zertifizierungsstelle bis zum
@@ -1141,13 +1153,12 @@ Anteil der Eiweissfuttermittel aus nicht biologischem Anbau darf, bezogen auf di
 Trockensubstanz, pro Jahr höchstens 5 Prozent des gesamten Futterverzehrs für
 Schweine und Geflügel betragen. Futtermittel-Ausgangsprodukte nach Anhang 7
 Teil A Ziffer 2 gelten als Eiweissfuttermittel.
-
-56
-57
-58
-59
 60
 61
+62
+63
+64
+65
 
 Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2002 228).
@@ -1170,10 +1181,11 @@ werden.
 
 gem Recht hergestellt sind, können noch bis zur Erschöpfung der Bestände verkauft
 beziehungsweise bis zum Ablauf des Haltbarkeitsdatums verfüttert werden.
-4 Die Frist nach Absatz 1 wird bis zum 31. Dezember 2018 verlängert.62
-5 Die Frist nach Absatz 4 wird bis zum 31. Dezember 2020 verlängert.63
+4 Die Frist nach Absatz 1 wird bis zum 31. Dezember 2018 verlängert.66
+5 Die Frist nach Absatz 4 wird bis zum 31. Dezember 2020 verlängert.67
+6 Die Frist nach Absatz 5 wird bis zum 31. Dezember 2022 verlängert.68
 
-Übergangsbestimmungen zur Änderung vom 1. September 201664
+Übergangsbestimmungen zur Änderung vom 1. September 201669
 1 Bis zum 31. Dezember 2018 dürfen für die Herstellung von verarbeiteten Lebens-
 
 mitteln verwendet werden:
@@ -1198,12 +1210,13 @@ Carnaubawachs für die Aufbereitung von Lebensmitteln pflanzlichen Ursprungs nac
 ten Pflanzenöle nach Anhang 3a aus nicht biologischer Produktion verwendet werden.
 3 Die Frist nach Absatz 1 wird für die Lebensmittelzusatzstoffe und Verarbeitungs-
 
-hilfsstoffe nach Absatz 1 Buchstaben b, c und d bis zum 31. Dezember 2019 verlängert.65
+hilfsstoffe nach Absatz 1 Buchstaben b, c und d bis zum 31. Dezember 2019 verlängert.70
 
-62
-63
-64
-65
+66
+67
+68
+69
+70
 
 18
 
@@ -1211,6 +1224,8 @@ Eingefügt durch Ziff. I der V des WBF vom 28. Okt. 2015, in Kraft seit 1. Jan. 
 (AS 2015 4519).
 Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 4367).
+Eingefügt durch Ziff. I der V des WBF vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3591).
 AS 2016 3183
 Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 4367).
@@ -1219,12 +1234,12 @@ Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2018, in Kraft seit 1. Jan. 
 
 Biologische Landwirtschaft. V des WBF
 
-Anhang 166
+Anhang 171
 (Art. 1 und 16 Abs. 5)
 
 Zugelassene Pflanzenschutzmittel und Verwendungsvorschriften
 Sämtliche gelisteten Pflanzenschutzmittel unterliegen den Anwendungsvorschriften
-nach der Pflanzenschutzmittelverordnung vom 12. Mai 201067 (PSMV). Strengere
+nach der Pflanzenschutzmittelverordnung vom 12. Mai 201072 (PSMV). Strengere
 Verwendungsvorschriften für die biologische Produktion sind in der zweiten Spalte
 jeder Tabelle angegeben.
 
@@ -1234,13 +1249,14 @@ Bezeichnung
 Beschreibung, Anforderung an die Zusammensetzung,
 Verwendungsvorschriften
 
+Allium Sativum (Knoblauchextrakt)
 Azadirachtin aus Azadirachta indica (Neembaum)
 Bienenwachs
 Nur als Wundverschlussmittel
 Substanzen, die nicht zur Verwendung als
 Grundstoffe, die in Anhang 1 Teil D PSMV
 aufgelistet sind und die nach dem Lebensmit- Herbizide, sondern nur zur Bekämpfung von
-68
+73
 Schädlingen und Krankheiten bestimmt sind.
 telgesetz vom 20. Juni 2014 (LMG) als
 Lebensmittel gelten und tierischen oder pflanzlichen Ursprungs sind
@@ -1262,24 +1278,23 @@ Markierungspheromone
 Alle Anwendungen erlaubt ausser als Herbizid
 
 Pflanzliche Öle wie Minzöl, Pinienöl, Kümmelöl, Rapsöl, Fenchelöl
-Nur als Wundverschlussmittel
 Pflanzliche Wachse
+Nur als Wundverschlussmittel
 Pyrethrine aus Chrysanthemum cinerariaefolium
 Pyrethroide (nur Deltamethrin oder LambNur in Fallen mit spezifischen Lockmitteln und
 da-Cyhalothrin)
 nur gegen Befall mit Bactrocera oleae und
 Ceratitis capitata (Wied)
-Nur als Insektizid und Repellent
-Quassia-Extrakt aus Quassia amara
 
-66
+71
 
-67
-68
+72
+73
 
 Fassung gemäss Ziff. III Abs. 1 der V des WBF vom 1. Sept. 2016 (AS 2016 3183).
-Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 18. Okt. 2017 (AS 2017 6349) und
-vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4367).
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 18. Okt. 2017 (AS 2017 6349), vom
+31. Okt. 2018 (AS 2018 4367) und Ziff. II der V des WBF vom 23. Okt. 2019, in Kraft
+seit 1. Jan. 2020 (AS 2019 3591).
 SR 916.161
 SR 817.0
 
@@ -1294,13 +1309,17 @@ Bezeichnung
 Beschreibung, Anforderung an die Zusammensetzung,
 Verwendungsvorschriften
 
+Quassia-Extrakt aus Quassia amara
 Repellents pflanzlicher oder tierischer Herkunft
 
+Nur als Insektizid und Repellent
 Nur auf nicht essbare Teile der Pflanze anzuwenden; im Falle der Verwendung von Schafsfett nur wenn Pflanzenmaterial nicht an Schafe
 oder Ziegen verfüttert wird
-Nur als Fungizid
 
+Salix spp. Cortex (Weidenrindenextrakt)
 Senfmehl
+
+Nur als Fungizid
 
 2. Mikroorganismen oder durch Mikroorganismen
 produzierte Substanzen
@@ -1325,8 +1344,8 @@ Aluminiumsilikat (Kaolin)
 Calciumhydroxid
 COS-OGA
 Eisen-III-Phosphat (Eisen-III-Orthophosphat)
-Ethylen
 Nur erlaubt zur:
+Ethylen
 – Nachreifung von Bananen, Kiwis und
 Kakis,
 – Nachreifung von Zitrusfrüchten als Teil
@@ -1338,9 +1357,8 @@ Alle Anwendungen erlaubt ausser als Herbizid
 Fettsäuren (Seifenpräparate)
 Hilfsmittel zur Effizienzsteigerung wie Kie- Keine chemisch-synthetischen Stoffe
 fernharzöle und Paraffinöle
-Kaliumhydrogencarbonat (Kaliumbicarbonat)
+Kalium- und Natriumhydrogencarbonat (Kalium-/Natriumbicarbonat)
 Kalkpräparate
-Nur als Wundverschlussmittel
 Kieselgur (Diatomeenerde)
 Kohlendioxid
 Kupferverbindungen in Form von: KupferJahreshöchstmenge von 4 kg Kupfer-Metall
@@ -1349,8 +1367,6 @@ Kupfersulfat, Kupferoxid, Kupferkalkbrühe
 Rebbau: Jahreshöchstmenge von 6 kg Kupfer(Bordeaux-Brühe)
 Metall je ha; innert 5 aufeinander folgender
 Jahre maximal 20 kg Kupfer-Metall je ha
-Maltodextrin
-Nur als Insektizid und Akarizid
 
 20
 
@@ -1363,6 +1379,8 @@ Bezeichnung
 Beschreibung, Anforderung an die Zusammensetzung,
 Verwendungsvorschriften
 
+Maltodextrin
+Nur als Insektizid und Akarizid
 Mechanische Abwehrmittel wie Kulturschutznetze, Schneckenzäune, beleimte Kunststoff-Fallen, Leimringe
 Natürliche Feinde wie Schlupfwespen, Raubmilben, Raubwanzen, Erzwespen, Gallmücken,
 Marienkäfer, Nematoden
@@ -1382,14 +1400,14 @@ Tonerdepräparate
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 269
+Anhang 274
 (Art. 2)
 
 Zugelassene Dünger, Präparate und Substrate
 Dünger und Präparate können als biologisch-dynamisch bezeichnet werden, wenn
 sie nach den Richtlinien der biologisch-dynamischen Landwirtschaft hergestellt
 werden.
-Die Bestimmungen der Dünger-Verordnung vom 10. Januar 200170 und der Düngerbuch-Verordnung WBF vom 16. November 200771 bleiben vorbehalten.
+Die Bestimmungen der Dünger-Verordnung vom 10. Januar 200175 und der Düngerbuch-Verordnung WBF vom 16. November 200776 bleiben vorbehalten.
 Bezeichnung
 
 Beschreibung; Anforderungen an die Zusammensetzung;
@@ -1413,11 +1431,10 @@ Kaliumsulfat*
 Aus Kalirohsalz gewonnen. Nur bei aufgrund
 von Bodenproben nachgewiesenem Kalimangel.
 Calciumcarbonat natürlichen Ursprungs (z. B. Kreide, Mergel, Kalksteinmehl, Algenkalk, Phosphatkreide
-usw.)
-69
+74
 
-70
-71
+75
+76
 
 22
 
@@ -1426,8 +1443,9 @@ der V des WBF vom 14. Dez. 2000 (AS 2001 252), Art. 9 der Düngerbuch-Verordnung
 WBF vom 28. Febr. 2001 (AS 2001 722), Ziff. I der V des WBF vom 13. März 2001
 (AS 2001 1322), Anhang 3 der Düngerbuch-Verordnung WBF vom 16. Nov. 2007
 (AS 2007 6311), Ziff. II Abs. 1 der V des WBF vom 27. Okt. 2010 (AS 2010 5863),
-Ziff. II Abs. 2 der V vom 29. Okt. 2014 (AS 2014 3979) und Ziff. II Abs. 1 der V des
-WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
+Ziff. II Abs. 2 der V vom 29. Okt. 2014 (AS 2014 3979), Ziff. II Abs. 1 der V des WBF
+vom 18. Okt. 2017 (AS 2017 6349) und Ziff. II der V des WBF vom 23. Okt. 2019, in
+Kraft seit 1. Jan. 2020 (AS 2019 3591).
 SR 916.171
 SR 916.171.1
 
@@ -1440,9 +1458,10 @@ Bezeichnung
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
 
+usw.)
 Calcium- und Magnesiumcarbonat
 (z. B. Magnesiumkalk, Magnesiumkalksteinmehl, Dolomit usw.)
-Industriekalk aus der Zuckerproduktion (Ricokalk)*
+Kalk aus der Zuckerproduktion*
 Magnesiumsulfat (z. B. Kieserit)*
 Ausschliesslich natürlichen Ursprungs.
 Calciumchloridlösung*
@@ -1557,6 +1576,8 @@ Verwendungsvorschriften
 
 Leonardit (organisches Sediment mit Ausschliesslich als Nebenprodukt aus Berghohem Gehalt an Huminsäuren)
 bautätigkeiten gewonnen
+Schieferkohle (Xylit, Lignit)
+Ausschliesslich als Nebenprodukt aus Bergbautätigkeiten gewonnen
 Organisches Sediment aus Binnenge- Ausschliesslich organisches Sediment gewonwässern, entstanden unter Ausschluss nen als Nebenprodukt der Binnenwasserwirtvon Sauerstoff (z.B. Faulschlamm) schaft oder aus einstigen Binnengewässern
 Die Gewinnung sollte gegebenenfalls auf eine
 Art und Weise erfolgen, die minimale Auswirkungen auf das aquatische System hat
@@ -1600,7 +1621,6 @@ Biologisch-dynamische Präparate
 Substrate
 
 Torfanteil max. 70 Vol. %.
-
 25
 
 910.181
@@ -1691,7 +1711,7 @@ Berechnet ohne Deckmaterial, vor der Kompostierung und dem Zusatz von Wasser
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 372
+Anhang 377
 (Art. 3)
 
 Erzeugnisse und Stoffe zur Herstellung
@@ -1699,7 +1719,7 @@ von verarbeiteten Lebensmitteln
 Teil A:
 Zulässige Lebensmittelzusatzstoffe, einschliesslich Träger
 Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der
-Zusatzstoffverordnung vom 25. November 201373.
+Zusatzstoffverordnung vom 25. November 201378.
 Code
 
 Bezeichnung
@@ -1725,9 +1745,9 @@ E 224
 
 Kaliummetabisulfit
 
-72
+77
 
-73
+78
 
 28
 
@@ -1768,8 +1788,8 @@ Gesamtmenge, ausgedrückt in mg/l SO2
 
 Fassung gemäss Ziff. III Abs. 2 der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Bereinigt gemäss Ziff. II der V des WBF vom 28. Okt. 2015 (AS 2015 4519), Ziff. III
 Abs. 2 der V des WBF vom 1. Sept. 2016 (AS 2016 3183) und Ziff. II Abs. 1 der V des
-WBF vom 18. Okt. 2017 (AS 2017 6349) und vom 31. Okt. 2018, in Kraft seit
-1. Jan. 2019 (AS 2018 4367).
+WBF vom 18. Okt. 2017 (AS 2017 6349), vom 31. Okt. 2018 (AS 2018 4367) und Ziff. II
+der V des WBF vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3591).
 SR 817.022.31
 
 910.181
@@ -2008,10 +2028,10 @@ nur für die Oberflächen- nicht zulässig
 behandlung von Laugengebäck und zur Regulierung des pH-Wertes
 biologischer Aromastoffe
 zulässig
-nur für Aromastoffe zulässig
-nur für getrocknete
-Kräuter und Gewürze in
-Pulverform sowie Aromastoffe zulässig
+nur für getrocknete Kräu- nur für Aromastoffe zulässig
+ter und Gewürze
+in Pulverform sowie
+Aromastoffe zulässig
 zulässig
 nur als Überzugmittel für
 Fleischerzeugnisse zulässig
@@ -2048,8 +2068,6 @@ Natriumhydroxid
 E 551
 
 Siliciumdioxid
-Gel oder kolloidale
-Lösung
 
 E 553b
 
@@ -2135,13 +2153,13 @@ Calciumhydroxid
 Calciumsulfat
 Magnesiumchlorid (Nigari)
 
-74
+79
 
 tierischen Ursprungs
 
 Trinkwasser im Sinne der Trinkwasser im Sinne der
 Verordnung des EDI vom Verordnung des EDI vom
-16. Dezember 201674 über 16. Dezember 2016 über
+16. Dezember 201679 über 16. Dezember 2016 über
 Trinkwasser sowie Wasser Trinkwasser sowie Wasser in
 in öffentlich zugänglichen öffentlich zugänglichen
 Bädern und Duschanlagen Bädern und Duschanlagen
@@ -2181,6 +2199,7 @@ Stickstoff
 Ethanol
 Gerbsäure
 Eiweissalbumin
+Erbsenprotein
 Kasein
 Gelatine
 Hausenblase
@@ -2245,6 +2264,10 @@ nur als Filtrierhilfe
 zulässig
 zulässig
 nicht zulässig
+nicht zulässig
+nur für die Klärung von
+Fruchtsäften, Obstweinen
+und Obstessig zulässig
 zulässig
 nicht zulässig
 nicht zulässig
@@ -2290,7 +2313,7 @@ Thiaminhydrochlorid
 
 Diammoniumphosphat
 
-Holzfaser
+Heublumenpulver
 
 tierischen Ursprungs
 
@@ -2298,8 +2321,7 @@ nicht zulässig
 nur in Einklang mit den
 spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 553b zulässig
 zulässig
-nur als Verdickungsmittel für
-Met zulässig
+nur als Fermentationsregulierer für Met zulässig
 zulässig
 nur für die Gelatineherstellung
 zulässig
@@ -2337,6 +2359,26 @@ nur für die Herstellung
 von Obstweinen (einschl. Met zulässig
 Apfel und Birnenwein)
 zulässig
+nicht zulässig
+nur zur Lochbildung bei der
+Käseherstellung zulässig
+nur aus biologischer Produktion
+
+33
+
+910.181
+
+Bezeichnung
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Anwendungsbedingungen für die Aufbereitung von Lebensmitteln
+pflanzlichen Ursprungs
+
+Holzfaser
+
+tierischen Ursprungs
+
 zulässig
 zulässig
 beschränkt auf
@@ -2354,12 +2396,6 @@ de und mikrobielle Toxine)
 Einschlag, natürlich vorkommende und mikrobielle
 Toxine)
 
-33
-
-910.181
-
-Förderung der Landwirtschaft im Allgemeinen
-
 2. Nicht direkt eingesetzte Hilfsstoffe und sonstige Erzeugnisse,
 die bei der Verarbeitung biologisch produzierter Zutaten
 landwirtschaftlichen Ursprungs verwendet werden dürfen
@@ -2374,7 +2410,7 @@ Anbringen von Etiketten auf Käselaiben
 
 Natürliche Farbstoffe nach Artikel 95 Färben von Eierschalen
 der Verordnung des EDI vom
-16. Dezember 201675 über Lebensmittel tierischer Herkunft
+16. Dezember 201680 über Lebensmittel tierischer Herkunft
 Schellack
 
 Überzugsmittel für Eier
@@ -2406,6 +2442,16 @@ Nicht biologische Zutaten landwirtschaftlichen Ursprungs
 Verarbeitungserzeugnisse:
 1.1. Essbare Früchte, Nüsse und Samen
 Eicheln (Quercus spp.)
+80
+
+34
+
+SR 817.022.108
+
+Biologische Landwirtschaft. V des WBF
+
+910.181
+
 Kolanuss (Cola acuminata)
 Stachelbeeren (Ribes crispa L.)
 Maracuja (Passionsfrucht, Passiflora edulis)
@@ -2418,16 +2464,6 @@ Meerrettichsamen (Armoracia rusticana)
 Galgant (Alpinia officinarum)
 Saflorblüten (Cartamus tinctoris)
 Brunnenkresse (Nasturtium officinale)
-
-75
-
-34
-
-SR 817.022.108
-
-Biologische Landwirtschaft. V des WBF
-
-910.181
 
 1.3. Verschiedenes
 Algen, einschliesslich Seegras, die für die Herstellung herkömmlicher nicht biologischer Lebensmittel verwendet werden dürfen.
@@ -2460,17 +2496,22 @@ Absatz 1 Buchstabe c
 3. Tierische Erzeugnisse
 Wassertiere, nicht aus Aquakultur, die für die Herstellung herkömmlicher nicht
 biologischer Lebensmittel verwendet werden dürfen
+35
+
+910.181
 Gelatine
 Molkenpulver
 Naturdärme
 
-35
-
-910.181
+36
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 3a76
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+Anhang 3a81
 (Art. 3a)
 
 Stoffe, die zur Herstellung von Hefe und Hefeprodukten
@@ -2490,9 +2531,7 @@ Kartoffelstärke
 Natriumcarbonate
 Pflanzenöle
 
-76
-
-36
+81
 
 Hefezubereitungen/
 -formulierungen
@@ -2523,16 +2562,18 @@ Eingefügt durch Ziff. III Abs. 3 der V des WBF vom 31. Okt. 2012 (AS 2012 6357)
 Bereinigt gemäss Ziff. III Abs. 2 der V des WBF vom 1. Sept. 2016, in Kraft seit
 1. Okt. 2016 (AS 2016 3183).
 
+37
+
 910.181
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 3b77
+Anhang 3b82
 (Art. 3b)
 
 Für die Herstellung von Wein zulässige Erzeugnisse und Stoffe
 Verfahren und Behandlung nach Anhang 9 der Verordnung
-des EDI vom 16. Dezember 201678 über Getränke
+des EDI vom 16. Dezember 201683 über Getränke
 
 Bezeichnung der Erzeugnisse oder Stoffe
 
@@ -2556,10 +2597,10 @@ Nr. 4:
 Nrn. 5, 13 und 19:
 Nr. 6:
 
-77
-78
+82
+83
 
-37
+38
 
 Luft
 Gasförmiger Sauerstoff
@@ -2584,7 +2625,7 @@ SR 817.022.12
 
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Verfahren und Behandlung nach Anhang 9 der Verordnung
 des EDI vom 16. Dezember 2016 über Getränke
@@ -2636,11 +2677,11 @@ Nr. 15:
 Nr. 17:
 Nr. 20:
 
-38
+39
 
 910.181
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Verfahren und Behandlung nach Anhang 9 der Verordnung
 des EDI vom 16. Dezember 2016 über Getränke
@@ -2694,13 +2735,15 @@ L(+)-Weinsäure
 (1) Für die individuellen Hefestämme: falls verfügbar, aus biologischen Ausgangsstoffen gewonnen.
 (2) Falls verfügbar, aus biologischen Ausgangsstoffen gewonnen.
 
-39
+40
 
 Anwendungsbedingungen
 
-Förderung der Landwirtschaft im Allgemeinen
+910.181
 
-Anhang 479
+Biologische Landwirtschaft. V des WBF
+
+Anhang 484
 (Art. 4 und 16b Abs. 2 Bst. a)
 
 Länderliste
@@ -2711,7 +2754,7 @@ Einleitung
 Erzeugniskategorien
 
 Die Erzeugniskategorien werden gemäss Anhang IV der Verordnung (EG) Nr.
-1235/200880 mit folgenden Codes bezeichnet:
+1235/200885 mit folgenden Codes bezeichnet:
 Erzeugniskategorie
 
 Code
@@ -2763,25 +2806,23 @@ Unverarbeitete pflanzliche Erzeugnisse
 
 A
 
-79
+84
 
-80
-
-40
+85
 
 Einschränkungen
 
 Fassung gemäss Ziff. II Abs. 2 der V des WBF vom 18. Okt. 2017 (AS 2017 6349).
-Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 31. Okt. 2018, in Kraft seit
-1. Jan. 2019 (AS 2018 4367).
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 31. Okt. 2018 (AS 2018 4367) und
+Ziff. II der V des WBF vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3591).
 Verordnung (EG) Nr. 1235/2008 der Kommission vom 8. Dezember 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung
 der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern, ABl. L 334
 vom 12.12.2008, S. 25; zuletzt geändert durch Durchführungsverordnung (EU) 2017/872,
 ABl. L 134 vom 23.5.2017, S. 6.
 
-910.181
+41
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Erzeugniskategorie
 
@@ -2840,7 +2881,7 @@ www.letis.org
 www.oia.com.ar
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
 Australien
 1. Erzeugniskategorien:
@@ -2855,14 +2896,16 @@ A
 Verarbeitete landwirtschaftliche Erzeug- D
 nisse, die zur Verwendung als Lebensmittel bestimmt sind1
 
+42
+
 Einschränkungen
 
 Im Wesentlichen aus einer oder mehreren
 Zutaten pflanzlichen Ursprungs bestehend.
 
-41
+910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Erzeugniskategorie
 
@@ -2885,7 +2928,7 @@ erzeugt wurden, verarbeitet wurden.
 3. Produktionsvorschrift:
 National standard for organic and bio-dynamic produce
 4. Zuständige Behörde:
-Department of Agriculture,
+Department of Agriculture and Water Resources,
 www.agriculture.gov.au/export/controlled-goods/organic-bio-dynamic
 5. Zertifizierungsstellen:
 Codenummer
@@ -2913,7 +2956,107 @@ www.organicfoodchain.com.au
 www.ausqual.com.au
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
+
+Chile
+1. Erzeugniskategorien:
+Erzeugniskategorie
+
+Code
+
+Einschränkungen
+
+Unverarbeitete pflanzliche Erzeugnisse
+
+A
+
+Nur in dem zwischen der Schweiz und
+Chile vereinbarten «Mutual Recognition
+Arrangement on Organic Products» vom
+5. August 201986 aufgeführte Erzeugnisse
+
+Lebende Tiere oder unverarbeitete tierische Erzeugnisse
+
+B
+
+Nur Erzeugnisse der Imkerei
+
+86
+
+Das Dokument ist auf Englisch abrufbar unter: www.blw.admin.ch > Instrumente >
+Biolandbau.
+
+43
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Erzeugniskategorie
+
+Code
+
+Einschränkungen
+
+Verarbeitete landwirtschaftliche Erzeugnisse, die zur Verwendung
+als Lebensmittel bestimmt sind1
+
+D
+
+Ausgenommen tierische Erzeugnisse oder
+deren Verarbeitungsprodukte.
+
+Vegetatives Vermehrungsmaterial und
+Saatgut für den Anbau
+
+F
+
+Nur in dem zwischen der Schweiz und
+Chile vereinbarten «Mutual Recognition
+Arrangement on Organic Products» aufgeführte Erzeugnisse
+
+1
+
+Wein und Hefe nicht eingeschlossen
+
+2. Herkunft:
+Erzeugnisse der Kategorien A und D, die in Chile erzeugt oder nach Chile eingeführt wurden:
+a.
+
+aus der Schweiz; oder
+
+b.
+
+aus einem nach diesem Anhang anerkannten Land.
+
+3. Produktionsvorschrift:
+Gesetz Nr. 20.089 vom 17 Januar 2006 zur Schaffung eines nationalen Bescheinigungssystems für ökologische Agrarerzeugnisse.
+4. Zuständige Behörde:
+Servicio Agricola y Ganadero (SAG), Ministerium für Landwirtschaft,
+www.sag.cl/ambitos-de-accion/productos-organicos
+5. Zertifizierungsstellen:
+Codenummer
+
+Name
+
+Internetadresse
+
+CL-BIO-001
+CL-BIO-005
+
+Ecocert Chile S.A.
+CERES – Certification of Environmental
+Standards GmbH
+BIO CERTIFICADORA SERVICIOS
+LIMITIDA
+
+www.ecocert.cl
+www.ceres-cert.com
+
+CL-BIO-010
+
+www.bioaudita.cl
+
+6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
 Costa Rica
 1. Erzeugniskategorien:
@@ -2927,15 +3070,8 @@ A
 
 Verarbeitete landwirtschaftliche Erzeug- D
 nisse, die zur Verwendung als Lebensmittel bestimmt sind1
-Vegetatives Vermehrungsmaterial und
-Saatgut für den Anbau
-1
 
-42
-
-Wein und Hefe nicht eingeschlossen
-
-F
+44
 
 Einschränkungen
 
@@ -2944,6 +3080,21 @@ Nur verarbeitete pflanzliche Erzeugnisse.
 910.181
 
 Biologische Landwirtschaft. V des WBF
+
+Erzeugniskategorie
+
+Code
+
+Vegetatives Vermehrungsmaterial und
+Saatgut für den Anbau
+
+F
+
+1
+
+Einschränkungen
+
+Wein und Hefe nicht eingeschlossen
 
 2. Herkunft:
 Erzeugnisse der Kategorien A und F, die in Costa Rica erzeugt wurden, und Erzeugnisse der Kategorie D, die in Costa Rica mit biologischen Zutaten, die in Costa Rica
@@ -2979,7 +3130,7 @@ www.primusauditingops.com
 www.primusauditingops.com
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
 EU-Mitgliedstaaten
 1. Erzeugniskategorien:
@@ -2987,11 +3138,11 @@ Erzeugniskategorie
 
 Code
 
+Einschränkungen
+
 Unverarbeitete pflanzliche Erzeugnisse
 
 A
-
-Einschränkungen
 
 Lebende Tiere oder unverarbeitete tierische Erzeugnisse
 
@@ -3011,14 +3162,20 @@ Verarbeitete landwirtschaftliche Erzeugnisse, die zur Verwendung als Futtermitte
 
 E
 
+45
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Erzeugniskategorie
+
+Code
+
 Vegetatives Vermehrungsmaterial und
 Saatgut für den Anbau
 
 F
 
-43
-
-Förderung der Landwirtschaft im Allgemeinen
+Einschränkungen
 
 2. Herkunft:
 Erzeugnisse der Kategorien A und F, die in der EU erzeugt wurden, und Erzeugnisse
@@ -3030,8 +3187,8 @@ aus der Schweiz;
 
 b.
 
-aus einem nach den Artikeln 33 Absatz 2, 38 Buchstabe d und 40 der Verordnung (EG) Nr. 834/200781 in Verbindung mit Anhang III der Verordnung
-(EG) Nr. 1235/200882 anerkannten Drittland, sofern diese Anerkennung für
+aus einem nach den Artikeln 33 Absatz 2, 38 Buchstabe d und 40 der Verordnung (EG) Nr. 834/200787 in Verbindung mit Anhang III der Verordnung
+(EG) Nr. 1235/200888 anerkannten Drittland, sofern diese Anerkennung für
 das betreffende Erzeugnis gilt; oder
 
 c.
@@ -3049,25 +3206,13 @@ European Commission, Agriculture Directorate-General, Unit H3
 Nach Artikel 27 der Verordnung (EG) Nr. 834/2007 vorgesehene Kontrollstellen
 und -behörden
 6. Kontrollbescheinigung: nicht notwendig.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
-Indien
-1. Erzeugniskategorien:
-Erzeugniskategorie
+87
 
-Code
+88
 
-Unverarbeitete pflanzliche Erzeugnisse
-
-A
-
-81
-
-82
-
-44
-
-Einschränkungen
+46
 
 Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen
 Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom
@@ -3082,9 +3227,15 @@ ABl. L 134 vom 23.5.2017, S. 6.
 
 Biologische Landwirtschaft. V des WBF
 
+Indien
+1. Erzeugniskategorien:
 Erzeugniskategorie
 
 Code
+
+Unverarbeitete pflanzliche Erzeugnisse
+
+A
 
 Vegetatives Vermehrungsmaterial und
 Saatgut für den Anbau
@@ -3098,8 +3249,8 @@ Erzeugnisse der Kategorien A und F, die in Indien erzeugt wurden.
 3. Produktionsvorschrift:
 National Programme for Organic Production
 4. Zuständige Behörde:
-Agricultural and Processed Food Export Development Authority (APEDA),
-www.apeda.gov.in/apedawebsite/index.asp
+Agricultural and Processed Food Products Export Development Authority
+(APEDA), www.apeda.gov.in/apedawebsite/index.asp
 5. Zertifizierungsstellen:
 Codenummer
 
@@ -3155,12 +3306,6 @@ www.tnocd.net
 Tamil Nadu Organic Certification Department (TNOCD)
 Intertek India Pvt. Ltd.
 www.intertek.com
-Madhya Pradesh State Organic Certification www.mpkrishi.org
-Agency (MPSOCA)
-Faircert Certification Services Pvt. Ltd.
-www.faircert.com
-Odisha State Organic Certification Agency
-www.ossopca.nic.in
 
 IN-ORG-009
 IN-ORG-010
@@ -3173,13 +3318,10 @@ IN-ORG-016
 IN-ORG-017
 IN-ORG-018
 IN-ORG-020
-IN-ORG-021
-IN-ORG-023
-IN-ORG-024
 
 Internetadresse
 
-45
+47
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -3189,21 +3331,31 @@ Name
 
 Internetadresse
 
-IN-ORG-025
+IN-ORG-021
 
+Madhya Pradesh State Organic Certification
+Agency (MPSOCA)
+Faircert Certification Services Pvt. Ltd.
+Odisha State Organic Certification Agency
 Gujarat Organic Products Certification
 Agency
 Uttar Pradesh State Organic Certification
 Agency
 
-www.gopca.in
+www.mpkrishi.org
 
+IN-ORG-023
+IN-ORG-024
+IN-ORG-025
 IN-ORG-026
 
+www.faircert.com
+www.ossopca.nic.in
+www.gopca.in
 www.upsoca.org
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
 Israel
 1. Erzeugniskategorien:
@@ -3262,6 +3414,18 @@ Agrior Ltd.-Organic Inspection & Certification
 
 www.agrior.co.il
 
+48
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+Codenummer
+
+Name
+
+Internetadresse
+
 IL-ORG-003
 
 IQC Institute of Quality & Control
@@ -3275,14 +3439,8 @@ Plant Protection and Inspection Services
 
 www.ppis.moag.gov.il
 
-46
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
-
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
 Japan
 1. Erzeugniskategorien:
@@ -3341,27 +3499,10 @@ JP-BIO-001
 
 Hyogo prefectural Organic Agriculture
 Society, HOAS
-AFAS Certification Center Co., Ltd.
-NPO Kagoshima Organic Agriculture Association
-Center of Japan Organic Farmers Group
-Japan Organic & Natural Foods Association
-Ecocert Japan Ltd.
 
 www.hyoyuken.org
 
-JP-BIO-002
-JP-BIO-003
-JP-BIO-004
-JP-BIO-005
-JP-BIO-006
-
-www.afasseq.com
-www.koaa.or.jp
-www.yu-ki.or.jp
-http://jona-japan.org/english/
-http://ecocert.co.jp
-
-47
+49
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -3371,8 +3512,22 @@ Name
 
 Internetadresse
 
+JP-BIO-002
+JP-BIO-003
+
+www.afasseq.com
+www.koaa.or.jp
+
+JP-BIO-004
+JP-BIO-005
+JP-BIO-006
 JP-BIO-007
 
+AFAS Certification Center Co., Ltd.
+NPO Kagoshima Organic Agriculture Association
+Center of Japan Organic Farmers Group
+Japan Organic & Natural Foods Association
+Ecocert Japan Ltd.
 Bureau Veritas Japan Co., Ltd..
 
 JP-BIO-008
@@ -3394,15 +3549,6 @@ Environmentally Friendly Rice Network
 Ooita Prefecture Organic Agricultural Research Center
 AINOU
 
-http://certification.
-bureauveritas.jp/cer-business/
-jas/ nintei_list.html
-www.ocia-jp.com
-www.omicnet.com/
-omicnet/services-en/organiccertification-en.html
-http://yusuikyo.web.fc2.com/
-www.axis-asac.net
-
 JP-BIO-015
 
 SGS Japan Incorporation
@@ -3413,12 +3559,10 @@ Ehime Organic Agricultural Association
 
 JP-BIO-017
 JP-BIO-018
-JP-BIO-019
 JP-BIO-020
 
 Center for Eco-design Certification Co. Ltd.
 Organic Certification Association
-Japan Eco-system Farming Association
 Hiroshima Environment and Health Association
 Assistant Center of Certification and Inspection for Sustainability
 Organic Certification Organization Co. Ltd.
@@ -3439,13 +3583,28 @@ JP-BIO-028
 JP-BIO-029
 JP-BIO-030
 JP-BIO-031
-JP-BIO-032
-JP-BIO-033
-JP-BIO-034
-JP-BIO-035
 
-48
+50
 
+Tokushima Organic Certified Association
+Association of Certified Organic Hokkaido
+NPO Kumamoto Organic Agriculture Association
+Hokkaido Organic Promoters Association
+Association of organic agriculture certification Kochi corporation NPO
+LIFE Co., Ltd.
+Wakayama Organic Certified Association
+
+www.yu-ki.or.jp
+http://jona-japan.org/english/
+http://ecocert.co.jp
+http://certification.
+bureauveritas.jp/cer-business/
+jas/ nintei_list.html
+www.ocia-jp.com
+www.omicnet.com/
+omicnet/services-en/organiccertification-en.html
+http://yusuikyo.web.fc2.com/
+www.axis-asac.net
 www.epfnetwork.org/okome
 www.d-b.ne.jp/oitayuki
 www.ainou.or.jp/ainohtm/
@@ -3455,40 +3614,23 @@ www12.ocn.ne.jp/~aiyuken/
 ninntei20110201.html
 www.eco-de.co.jp/ list.html
 http://yuukinin.org/index.html
-www.npo-jefa.com
 www.kanhokyo.or.jp/jigyo/
 jigyo_05A.html
 www.accis.jp
-
 www.oco45.net
 http://inasaku.or.tv
 www.town.aya. miyazaki.jp/
 ayatown/ organicfarming/
 index.html
 www.tokukaigi.or.jp/ yuuki/
-Tokushima Organic Certified Association
-Association of Certified Organic Hokkaido
 www.acohorg.org/
-NPO Kumamoto Organic Agriculture Asso- www.kumayuken.org/jas/
-ciation
+www.kumayuken.org/jas/
 certification/index.html
 www.hosk.jp/CCP.html
-Hokkaido Organic Promoters Association
-Association of organic agriculture certificati- www8.ocn.ne.jp/~koaa/jisseki.
+www8.ocn.ne.jp/~koaa/jisseki.
 html
-on Kochi corporation NPO
-LIFE Co., Ltd.
 www.life-silver.com/jas/"
-Wakayama Organic Certified Association
 www.vaw.ne.jp/aso/woca
-Shimane Organic Agriculture Association
-www.shimane-yuki.or.jp/
-index.html
-The Mushroom Research Institute of Japan
-www.kinoko.or.jp
-International Nature Farming Research Center www.infrc.or.jp
-Organic Certification Center
-www.organic-cert.or.jp
 
 910.181
 
@@ -3498,19 +3640,29 @@ Codenummer
 
 Name
 
-Internetadresse
+JP-BIO-032
 
+Shimane Organic Agriculture Association
+
+JP-BIO-034
+JP-BIO-035
 JP-BIO-036
 JP-BIO-037
 
-Japan Food Research Laboratories
-Leafearth Company
+Internetadresse
 
+www.shimane-yuki.or.jp/
+index.html
+International Nature Farming Research Center www.infrc.or.jp
+Organic Certification Center
+www.organic-cert.or.jp
+Japan Food Research Laboratories
 www.jfrl.or.jp/jas.html
+Leafearth Company
 www.leafearth.jp/
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
 Kanada
 1. Erzeugniskategorien:
@@ -3554,19 +3706,12 @@ Codenummer
 Name
 
 CA-ORG-002 British Columbia Association for Regenerative Agriculture (BCARA)
-CA-ORG-003 CCOF Certification Services
-CA-ORG-004 Centre for Systems Integration (CSI)
-CA-ORG-005 Consorzio per il Controllo dei Prodotti Biologici Società a responsabilità limitata (CCPB
-SRL)
 
 Internetadresse
 
 www.certifiedorganic.bc.ca
-www.ccof.org
-www.csi-ics.com
-www.ccpb.it
 
-49
+51
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -3576,6 +3721,10 @@ Name
 
 Internetadresse
 
+CA-ORG-003 CCOF Certification Services
+CA-ORG-004 Centre for Systems Integration (CSI)
+CA-ORG-005 Consorzio per il Controllo dei Prodotti Biologici Società a responsabilità limitata (CCPB
+SRL)
 CA-ORG-006 Ecocert Canada
 CA-ORG-007 Fraser Valley Organic Producers Association
 (FVOPA)
@@ -3583,7 +3732,6 @@ CA-ORG-008 Global Organic Alliance
 CA-ORG-009 International Certification Services Incorporated (ICS)
 CA-ORG-010 LETIS SA
 CA-ORG-011 Oregon Tilth Incorporated (OTCO)
-CA-ORG-012 Organic Certifiers
 CA-ORG-013 Organic Crop Improvement Association
 (OCIA)
 CA-ORG-014 Organic Producers Association of Manitoba
@@ -3599,13 +3747,15 @@ CA-ORG-019 Organisme de Certification Québec Vrai
 CA-ORG-021 TransCanada Organic Certification Services
 (TCO Cert)
 
+www.ccof.org
+www.csi-ics.com
+www.ccpb.it
 www.ecocertcanada.com
 www.fvopa.ca
 www.goa-online.org
 www.ics-intl.com
 www.letis.org
 http://tilth.org
-www.organiccertifiers.com
 www.ocia.org
 www.opam-mb.com
 www.pacscertifiedorganic.ca
@@ -3613,10 +3763,10 @@ www.ocpro.ca
 www.qai-inc.com
 www.qcsinfo.org
 www.quebecvrai.org
-www.tcocert.ca
+www.tcocert.ca/contacts/
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
 Neuseeland
 1. Erzeugniskategorien:
@@ -3639,7 +3789,7 @@ Vegetatives Vermehrungsmaterial und
 Saatgut für den Anbau
 1
 
-50
+52
 
 Hefe nicht eingeschlossen
 
@@ -3684,21 +3834,21 @@ Internetadresse
 
 NZ-BIO-001
 
-New Zealand Ministry for Primary Industries
-(MPI)
-AsureQuality Ltd.
-BioGro New Zealand
-
-www.foodsafety.govt.nz/
-industry/ sectors/organics
-www.asurequality.com
-www.biogro.co.nz
+Ministry for Primary Industries (MPI)
 
 NZ-BIO-002
 NZ-BIO-003
 
+AsureQuality Limited
+BioGro New Zealand Limited
+
+http://www.mpi.govt.nz/exporti
+ng/food/organics/
+www.asurequality.com
+www.biogro.co.nz
+
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 4.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
 Tunesien
 1. Erzeugniskategorien:
@@ -3712,7 +3862,7 @@ A
 
 Einschränkungen
 
-51
+53
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -3760,7 +3910,7 @@ TN-BIO-007
 
 Ecocert S.A.
 Institut National de la Normalisation et
-de la Propriété Intellectuelle (INNORPI)
+de la Propriété Industrielle (INNORPI)
 CCPB Srl
 CERES GmbH
 Kiwa BCS Öko-Garantie GmbH
@@ -3774,10 +3924,10 @@ TN-BIO-010
 
 www.ccpb.it
 www.ceres-cert.com
-www.bcs-oeko.com
+www.kiwabsc.com
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
 Vereinigte Staaten von Amerika
 1. Erzeugniskategorien:
@@ -3793,7 +3943,7 @@ Lebende Tiere oder unverarbeitete tierische Erzeugnisse
 
 B
 
-52
+54
 
 Einschränkungen
 
@@ -3891,7 +4041,7 @@ www.goa-online.org
 www.globalorganicservices.
 com
 
-53
+55
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -3943,7 +4093,7 @@ US-ORG-047
 US-ORG-048
 US-ORG-049
 
-54
+56
 
 NOFA—New York Certified Organic, LLC
 Ohio Ecological Food and Farm Association
@@ -4050,13 +4200,13 @@ https://basinandrangeorganics.
 org/
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
-7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2022.
 
-55
+57
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 4a83
+Anhang 4a89
 (Art. 4a)
 
 Liste anerkannter Zertifizierungsstellen und Kontrollbehörden
@@ -4065,7 +4215,7 @@ ausserhalb der Länderliste
 Einleitung
 Erzeugniskategorien
 Die Erzeugniskategorien werden gemäss Anhang IV der Verordnung (EG) Nr.
-1235/200884 mit folgenden Codes bezeichnet:
+1235/200890 mit folgenden Codes bezeichnet:
 Erzeugniskategorie
 
 Code
@@ -4111,11 +4261,11 @@ Land
 Codenummer
 
 Albanien
-83
+89
 
-84
+90
 
-56
+58
 
 AL-BIO-171
 
@@ -4145,8 +4295,8 @@ X
 –
 
 Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 18. Okt. 2017 (AS 2017 6349).
-Fassung gemäss Ziff. II Abs. 2 der V des WBF vom 31. Okt. 2018 (AS 2018 4367). Bereinigt gemäss Ziff. I der V des WBF vom 5. Juni 2019, in Kraft seit 1. Juli 2019
-(AS 2019 1817).
+Fassung gemäss Ziff. II Abs. 2 der V des WBF vom 31. Okt. 2018 (AS 2018 4367). Bereinigt gemäss Ziff. I der V des WBF vom 5. Juni 2019 (AS 2019 1817) und Ziff. II der V
+des WBF vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3591).
 Verordnung (EG) Nr. 1235/2008 der Kommission vom 8. Dezember 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung
 der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern, ABl. L 334
 vom 12.12.2008, S. 25; zuletzt geändert durch Durchführungsverordnung (EU) 2017/872,
@@ -4478,7 +4628,7 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse und Erzeugnisse gemäss Anhang 4.
 
-57
+59
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -4522,7 +4672,7 @@ Mali
 Mexiko
 Nigeria
 
-58
+60
 
 Codenummer
 
@@ -5021,7 +5171,7 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
 
-59
+61
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -5077,12 +5227,20 @@ Albinspekt
 Land
 
 Albanien
+Armenien
+Bosnien und Herzegowina
+Iran
+Kasachstan
 Kosovo
+Moldau
+Montenegro
+ehemalige jugoslawische Republik
+Mazedonien
+Serbien
+Türkei
+Ukraine
 
 Codenummer
-
-AL-BIO-139
-XK-BIO-139
 
 Erzeugniskategorie
 A
@@ -5097,14 +5255,11 @@ E
 
 F
 
-X
-X
+AL-BIO-139
+AM-BIO-139
 
 X
 X
-
-–
-–
 
 X
 X
@@ -5112,6 +5267,110 @@ X
 –
 –
 
+X
+X
+
+–
+–
+
+–
+–
+
+BA-BIO-139
+
+X
+
+X
+
+–
+
+X
+
+–
+
+–
+
+IR-BIO-139
+KZ-BIO-139
+XK-BIO-139
+MD-BIO-139
+ME-BIO-139
+
+–
+–
+X
+–
+X
+
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+
+–
+–
+X
+–
+X
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+MK-BIO-139
+
+X
+
+X
+
+–
+
+X
+
+–
+
+–
+
+RS-BIO-139
+TR-BIO-139
+UA-BIO-139
+
+X
+–
+–
+
+X
+X
+X
+
+–
+–
+–
+
+X
+–
+–
+
+–
+–
+–
+
+–
 –
 –
 
@@ -5119,6 +5378,13 @@ X
 
 Argencert SA
 1. Adresse: Bouchard 644, 6ºA, C1106ABJ, Buenos Aires, Argentinien
+
+62
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
 2. Internetadresse: www.argencert.com.ar
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
@@ -5179,12 +5445,6 @@ X
 –
 
 4. Ausnahmen: Umstellungserzeugnisse und Erzeugnisse gemäss Anhang 4.
-
-60
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
 
 Australian Certified Organic
 1. Adresse: PO Box 810, 18 Eton Street, Nundah QLD 4012, Australien
@@ -5353,6 +5613,10 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse, Erzeugnisse gemäss Anhang 4.
 
+63
+
+Förderung der Landwirtschaft im Allgemeinen
+
 Balkan Biocert Skopje
 1. Adresse: Frederik Sopen Str. 2/9, 1000 Skopje, Republic of Macedonia
 2. Internetadresse: www.balkanbiocert.mk
@@ -5392,64 +5656,230 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
 
-61
-
-Förderung der Landwirtschaft im Allgemeinen
-
 Bioagricert Srl
 1. Adresse: Via dei Macabraccia, 8/3-4-5, 40033 Casalecchio di Reno (BO), Italien
 2. Internetadresse: www.bioagricert.org
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
+Albanien
+Bangladesch
+Brasilien
+China
+Ecuador
+Indonesien
+Indien
+Iran
+Kambodscha
+Republik Korea
+Laos
+Marokko
+Myanmar
+Mexiko
+Malaysia
+Nepal
+FranzösischPolynesien
+Serbien
+Singapur
+San Marino
+Senegal
+
+64
+
 Codenummer
 
-Albanien
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 AL-BIO-132
-Bangladesch
 BD-BIO-132
-Brasilien
 BR-BIO-132
-China
 CN-BIO-132
-Ecuador
 EC-BIO-132
-Indonesien
 ID-BIO-132
-Indien
 IN-BIO-132
-Iran
 IR-BIO-132
-Kambodscha
 KH-BIO-132
-Republik Korea
 KR-BIO-132
-Laos
 LA-BIO-132
-Marokko
 MA-BIO-132
-Myanmar
 MM-BIO-132
-Mexiko
 MX-BIO-132
-Nepal
+MY-BIO-132
 NP-BIO-132
-Französisch-Polynesien PF-BIO-132
-Serbien
+PF-BIO-132
+
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+–
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+–
+–X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
 RS-BIO-132
-San Marino
+SG-BIO-132
 SM-BIO-132
-Senegal
 SN-BIO-132
+
+X
+X
+–
+X
+
+X
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+X
+X
+–
+
+–
+X
+–
+–
+
+–
+–
+–
+–
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+Land
+
 Togo
-TG-BIO-132
-TH-BIO-132
 Thailand
 Türkei
-TR-BIO-132
 Ukraine
-UA-BIO-132
 Vietnam
+
+Codenummer
+
+TG-BIO-132
+TH-BIO-132
+TR-BIO-132
+UA-BIO-132
 VN-BIO-132
 
 Erzeugniskategorie
@@ -5470,45 +5900,7 @@ X
 X
 X
 X
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-X
-–
-–
 –
 X
 –
@@ -5520,95 +5912,19 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
 X
 X
 X
 X
 X
-–
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-–
-X
-–
-X
-X
-X
-X
-X
 
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 X
 –
 –
 –
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -5618,11 +5934,105 @@ X
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
 Spezifikation: Erzeugniskategorie B: Nur Erzeugnisse der Bienenhaltung sind anerkannt.
 
-62
+BIOCert Indonesia
+1. Adresse: Jl.Perdana Raya Budi Agnug Ruko Al Cimanggu Residence, 16165
+Bogor, Indonesien
+2. Internetadresse: http:/www.biocert.co.id
+3. Länder, Codenummern und Erzeugniskategorien:
+Land
 
-910.181
+Codenummer
 
-Biologische Landwirtschaft. V des WBF
+Indonesien
+
+IB-BIO-176
+
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+4. Ausnahmen: Umstellungserzeugnisse, Wein.
+
+Biocert International Pvt Ltd
+1. Adresse: 701 Pukhraj Corporate, Opposite Navlakha Bus Stop, Indore, 452001,
+Indien
+2. Internetadresse: http:/www.biocertinternational.com
+3. Länder, Codenummern und Erzeugniskategorien:
+Land
+
+Codenummer
+
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+Indien
+
+IN-BIO-177
+
+–
+
+–
+
+–
+
+X
+
+X
+
+–
+
+Sri Lanka
+
+LK-BIO-177
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+4. Ausnahmen: Umstellungserzeugnisse.
+
+65
+
+Förderung der Landwirtschaft im Allgemeinen
 
 BIO CERTIFICADORA SERVICIOS LIMITADA
 1. Adresse: Vegas de Saldías 57, Chillán, Chile
@@ -5672,7 +6082,6 @@ Land
 
 Codenummer
 
-Erzeugniskategorie
 A
 
 B
@@ -5685,7 +6094,7 @@ E
 
 F
 
-Vereinigte Arab.
+Vereinigte Arabische
 Emirate
 Albanien
 Armenien
@@ -5696,6 +6105,7 @@ Benin
 Brasilien
 Elfenbeinküste
 Kuba
+Algerien
 Dominikanische Republik
 Äthiopien
 Georgien
@@ -5704,7 +6114,6 @@ Indonesien
 Iran
 Kenia
 Kirgistan
-Südkorea
 
 AE-BIO-161
 
@@ -5729,6 +6138,7 @@ BJ-BIO-161
 BR-BIO-161
 CI-BIO-161
 CU-BIO-161
+DZ-BIO-161
 DO-BIO-161
 
 X
@@ -5741,38 +6151,6 @@ X
 X
 X
 X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-–
-–
-X
-X
-X
 X
 
 –
@@ -5785,7 +6163,45 @@ X
 –
 –
 –
+–
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+–
+–
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
 –
 –
 –
@@ -5804,9 +6220,7 @@ ID-BIO-161
 IR-BIO-161
 KE-BIO-161
 KG-BIO-161
-KR-BIO-161
 
-X
 X
 X
 X
@@ -5822,9 +6236,7 @@ X
 –
 –
 –
-–
 
-–
 –
 –
 –
@@ -5840,6 +6252,13 @@ X
 X
 X
 X
+
+–
+–
+–
+–
+–
+–
 –
 
 –
@@ -5849,23 +6268,19 @@ X
 –
 –
 –
-–
 
-–
-–
-–
-–
-–
-–
-–
-–
+66
 
-63
+Erzeugniskategorie
 
-Förderung der Landwirtschaft im Allgemeinen
+910.181
+
+Biologische Landwirtschaft. V des WBF
 
 Land
 
+Kambodscha
+Südkorea
 Kasachstan
 Libanon
 Marokko
@@ -5873,6 +6288,8 @@ Moldau
 Philippinen
 Russland
 Senegal
+Tschad
+Tunesien
 Tadschikistan
 Türkei
 Tansania
@@ -5884,6 +6301,8 @@ Südafrika
 
 Codenummer
 
+KH-BIO-161
+KR-BIO-161
 KZ-BIO-161
 LB-BIO-161
 MA-BIO-161
@@ -5891,6 +6310,8 @@ MD-BIO-161
 PH-BIO-161
 RU-BIO-161
 SN-BIO-161
+TD-BIO-161
+TN-BIO-161
 TJ-BIO-161
 TR-BIO-161
 TZ-BIO-161
@@ -5928,50 +6349,6 @@ X
 X
 X
 X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -5992,7 +6369,75 @@ X
 –
 –
 –
+–
+–
+–
+–
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
 –
 –
 –
@@ -6028,7 +6473,6 @@ Nicaragua
 Panama
 Peru
 El Slavador
-Venezuela
 
 BO-BIO-118
 CO-BIO-118
@@ -6039,7 +6483,6 @@ NI-BIO-118
 PA-BIO-118
 PE-BIO-118
 SV-BIO-118
-VE-BIO-118
 
 Erzeugniskategorie
 A
@@ -6063,7 +6506,6 @@ X
 X
 X
 X
-X
 
 X
 –
@@ -6074,9 +6516,7 @@ X
 –
 X
 –
-–
 
-–
 –
 –
 –
@@ -6096,37 +6536,66 @@ X
 X
 X
 X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+67
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Land
+
+Venezuela
+
+Codenummer
+
+VE-BIO-118
+
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 X
 
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
 –
+
+X
+
 –
-–
-–
-–
-–
-–
-–
-–
+
 –
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
 Spezifikation: Erzeugniskategorie B: Nur Erzeugnisse der Bienenhaltung sind anerkannt.
-64
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
 
 Caucascert Ltd.
 1. Adresse: 2, Marshal Gelovani Street, 5th floor, Suite 410, Tbilisi 0159, Georgien
@@ -6210,6 +6679,13 @@ CCPB Srl
 1. Adresse: Viale Masini 36, 40126 Bologna, Italien
 2. Internetadresse: www.ccpb.it
 3. Länder, Codenummern und Erzeugniskategorien:
+
+68
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
 Land
 
 Vereinigte Arabische
@@ -6220,6 +6696,38 @@ Armenien
 Aserbaidschan
 Belarus
 China
+Algerien
+Ägypten
+Äthiopien
+Georgien
+Ghana
+Irak
+Iran
+Jordanien
+Kirgistan
+Kasachstan
+Libanon
+Marokko
+Republik Moldau
+Mali
+Nigeria
+Philippinen
+Katar
+Serbien
+Russland
+Saudi-Arabien
+San Marino
+Senegal
+Syrien
+Thailand
+Tadschikistan
+Turkmenistan
+Tunesien
+Türkei
+Ukraine
+Uganda
+Usbekistan
+Südafrika
 
 Codenummer
 
@@ -6256,90 +6764,6 @@ AM-BIO-102
 AZ-BIO-102
 BY-BIO-102
 CN-BIO-102
-
-X
-X
-X
-X
-X
-X
-
-–
-X
-–
-X
-–
-X
-
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-
-–
-X
-–
-X
-X
-X
-
-–
-X
-–
-–
-–
-X
-
-65
-
-Förderung der Landwirtschaft im Allgemeinen
-
-Land
-
-Algerien
-Ägypten
-Äthiopien
-Georgien
-Ghana
-Irak
-Iran
-Jordanien
-Kirgistan
-Kasachstan
-Libanon
-Marokko
-Republik Moldau
-Mali
-Nigeria
-Philippinen
-Katar
-Serbien
-Russland
-Saudi-Arabien
-San Marino
-Senegal
-Syrien
-Thailand
-Tadschikistan
-Turkmenistan
-Tunesien
-Türkei
-Ukraine
-Uganda
-Usbekistan
-Südafrika
-
-Codenummer
-
 DZ-BIO-102
 EG-BIO-102
 ET-BIO-102
@@ -6373,19 +6797,12 @@ UG-BIO-102
 UZ-BIO-102
 ZA-BIO-102
 
-Erzeugniskategorie
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
+X
+X
+X
+X
+X
+X
 X
 X
 X
@@ -6419,6 +6836,12 @@ X
 X
 X
 
+–
+X
+–
+X
+–
+X
 X
 X
 –
@@ -6445,6 +6868,123 @@ X
 –
 –
 –
+X
+X
+X
+–
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+
+–
+X
+–
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+–
+X
+X
+X
+X
 X
 X
 X
@@ -6453,82 +6993,10 @@ X
 X
 
 –
-–
-–
-–
-–
+X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-
-X
-X
-–
-X
-–
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -6538,63 +7006,39 @@ X
 X
 X
 X
-X
+–
 –
 X
 X
+–
+X
+–
+X
+–
+–
+–
 X
 X
+–
 X
+–
+–
+–
+–
 X
-X
+–
 –
 –
 X
 
-X
-X
-–
-X
-–
-X
-X
-X
-–
-–
-X
-X
-–
-X
-–
-X
-–
-–
-–
-X
-X
-–
-X
-–
-–
-–
-–
-X
-–
-–
-–
-X
+69
+
+Förderung der Landwirtschaft im Allgemeinen
 
 4. Ausnahmen: Umstellungserzeugnisse und Erzeugnisse gemäss Anhang 4.
 
 CERES Certification of Environmental Standards GmbH
 1. Adresse: Vorderhaslach 1, 91230 Happurg, Deutschland
-
-66
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
-
 2. Internetadresse: www.ceres-cert.com
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
@@ -6633,12 +7077,12 @@ Kolumbien
 CO-BIO-140
 Dominikanische Re- DO-BIO-140
 publik
-EC-BIO-140
 Ecuador
-Ägypten
+EC-BIO-140
 EG-BIO-140
-ET-BIO-140
+Ägypten
 Äthiopien
+ET-BIO-140
 Grenada
 GD-BIO-140
 Ghana
@@ -6655,24 +7099,14 @@ Jamaika
 JM-BIO-140
 Kenia
 KE-BIO-140
-KG-BIO-140
 Kirgisistan
+KG-BIO-140
 Kambodscha
 KH-BIO-140
 Kasachstan
 KZ-BIO-140
-Laos
-LA-BIO-140
-St. Lucia
-LC-BIO-140
-Marokko
-MA-BIO-140
-MD-BIO-140
-Moldau
-Montenegro
-ME-BIO-140
-Madagaskar
-MG-BIO-140
+
+70
 
 Erzeugniskategorie
 A
@@ -6815,12 +7249,6 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
 
 X
 X
@@ -6836,19 +7264,7 @@ X
 –
 –
 –
-–
-X
-X
-X
-–
-–
 
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -6878,12 +7294,6 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
 
 –
 –
@@ -6899,12 +7309,6 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
 
 –
 –
@@ -6920,21 +7324,27 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
 
-67
+910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Land
 
 Codenummer
 
+Laos
+LA-BIO-140
+St. Lucia
+LC-BIO-140
+Marokko
+MA-BIO-140
+Moldau
+MD-BIO-140
+ME-BIO-140
+Montenegro
+Madagaskar
+MG-BIO-140
 Ehemalige jugoslawi- MK-BIO-140
 sche Republik Mazedonien
 Mali
@@ -6999,20 +7409,6 @@ Timor–Leste
 TL-BIO-140
 Türkei
 TR-BIO-140
-Taiwan
-TW-BIO-140
-Tansania
-TZ-BIO-140
-Ukraine
-UA-BIO-140
-Uganda
-UG-BIO-140
-Uruguay
-UY-BIO-140
-Usbekistan
-UZ-BIO-140
-
-68
 
 Erzeugniskategorie
 A
@@ -7028,27 +7424,6 @@ E
 F
 
 X
-
-X
-
-–
-
-X
-
-–
-
-X
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -7058,18 +7433,33 @@ X
 
 –
 X
-–
-X
-–
-–
-–
 X
 X
 –
 –
 X
+
+–
+–
+–
+–
+–
+–
+–
+
 X
 X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
 –
 –
 
@@ -7079,16 +7469,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+X
 
 X
 X
@@ -7108,19 +7489,19 @@ X
 X
 
 –
+X
+–
+X
 –
 –
 –
+X
+X
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
+X
+X
+X
 –
 –
 
@@ -7157,39 +7538,24 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-–
-–
-–
-X
-–
-X
-–
-–
-X
-X
-X
-X
-X
-X
-X
 
 –
 –
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
 –
 –
 –
@@ -7222,6 +7588,48 @@ X
 X
 X
 X
+
+X
+X
+X
+X
+X
+X
+–
+–
+–
+X
+–
+X
+–
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 X
 X
@@ -7244,12 +7652,6 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
 
 –
 X
@@ -7266,19 +7668,19 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
 
-910.181
+71
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Land
 
+Taiwan
+Tansania
+Ukraine
+Uganda
+Uruguay
+Usbekistan
 Venezuela
 Vietnam
 Samoa
@@ -7287,6 +7689,12 @@ Simbabwe
 
 Codenummer
 
+TW-BIO-140
+TZ-BIO-140
+UA-BIO-140
+UG-BIO-140
+UY-BIO-140
+UZ-BIO-140
 VE-BIO-140
 VN-BIO-140
 WS-BIO-140
@@ -7311,31 +7719,67 @@ X
 X
 X
 X
-
-–
 X
-–
-X
-–
-
-–
-–
-–
-–
-–
-
 X
 X
 X
 X
 X
 
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+–
+
+–
+–
+–
+–
+–
+–
 –
 –
 –
 –
 –
 
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -7352,12 +7796,6 @@ Certificadora Mexicana de Productos y Procesos Ecológicos S.C.
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
-Kolumbien
-Dominikanische Republik
-Guatemala
-Mexiko
-El Salvador
-
 Codenummer
 
 Erzeugniskategorie
@@ -7372,6 +7810,12 @@ D
 E
 
 F
+
+Kolumbien
+Dominikanische Republik
+Guatemala
+Mexiko
+El Salvador
 
 CO-BIO-104
 DO-BIO-104
@@ -7428,63 +7872,23 @@ Certisys
 1. Adresse: Rue de l’Escrime/Schermlaan 85, B-1150 Brüssel, Belgien
 2. Internetadresse: www.certisys.eu
 3. Länder, Codenummern und Erzeugniskategorien:
+
+72
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
 Land
+
+Codenummer
 
 Burkina Faso
-Burundi
-Benin
-
-Codenummer
-
 BF-BIO-128
+Burundi
 BI-BIO-128
+Benin
 BJ-BIO-128
-
-Erzeugniskategorie
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-X
-X
-
-–
-–
-–
-
-–
-–
-–
-
-X
-X
-X
-
-–
-–
-–
-
-–
-–
-–
-
-69
-
-Förderung der Landwirtschaft im Allgemeinen
-
-Land
-
-Codenummer
-
 Demokratische Repub- CD-BIO-128
 lik Kongo
 Elfenbeinküste
@@ -7520,15 +7924,33 @@ E
 F
 
 X
-
-–
-
-–
-
+X
+X
 X
 
 –
+–
+–
+–
 
+–
+–
+–
+–
+
+X
+X
+X
+X
+
+–
+–
+–
+–
+
+–
+–
+–
 –
 
 X
@@ -7599,9 +8021,9 @@ Company of Organic Agriculture in Palestine
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
-Besetzte Palästinensische Gebiete
-
 Codenummer
+
+Besetzte Palästinensische Gebiete
 
 PS-BIO-163
 
@@ -7636,65 +8058,21 @@ Control Union Certifications
 1. Adresse: Meeuwenlaan 4–6, 8011 BZ, Zwolle, Niederlande
 2. Internetadresse: http://certification.controlunion.com/
 3. Länder, Codenummern und Erzeugniskategorien:
+
+73
+
+Förderung der Landwirtschaft im Allgemeinen
+
 Land
+
+Codenummer
 
 Afghanistan
-Albanien
-Armenien
-
-70
-
-Codenummer
-
 AF-BIO-149
+Albanien
 AL-BIO-149
+Armenien
 AM--BIO-149
-
-Erzeugniskategorie
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-X
-X
-
-X
-X
-X
-
-–
-–
-–
-
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
-
-Land
-
-Codenummer
-
 Angola
 AO-BIO-149
 Aserbaidschan
@@ -7769,12 +8147,8 @@ Hongkong
 HK-BIO-149
 Honduras
 HN-BIO-149
-Haiti
-HT-BIO-149
-Indonesien
-ID-BIO-149
-Israel
-IL-BIO-149
+
+74
 
 Erzeugniskategorie
 A
@@ -7791,7 +8165,62 @@ F
 
 X
 X
+X
+X
+X
 –
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
 X
 X
 X
@@ -7812,46 +8241,6 @@ X
 X
 X
 X
-X
-X
-–
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-
-X
-X
-X
-X
-X
 –
 X
 –
@@ -7868,16 +8257,6 @@ X
 X
 X
 X
-–
-X
-X
-X
-X
-–
-X
-
-X
-X
 X
 X
 X
@@ -7886,75 +8265,8 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-
-X
-X
-X
-X
-X
-–
-–
 –
 X
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
 X
 X
@@ -7979,9 +8291,77 @@ X
 X
 X
 X
+
+X
+X
+X
 X
 X
 –
+–
+–
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 
 X
 –
@@ -8006,9 +8386,6 @@ X
 –
 X
 X
-–
-X
-X
 
 X
 –
@@ -8033,16 +8410,16 @@ X
 –
 X
 X
-X
-X
-–
 
-71
+910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Land
 
+Haiti
+Indonesien
+Israel
 Indien
 Irak
 Iran
@@ -8080,11 +8457,6 @@ Besetzte Palästinensische Gebiete
 Paraguay
 Serbien
 Ruanda
-Sudan
-Singapur
-Sierra Leone
-
-72
 
 Codenummer
 
@@ -8101,6 +8473,9 @@ E
 
 F
 
+HT-BIO-149
+ID-BIO-149
+IL-BIO-149
 IN-BIO-149
 IQ-BIO-149
 IR-BIO-149
@@ -8136,6 +8511,9 @@ PH-BIO-149
 PK-BIO-149
 PS-BIO-149
 
+X
+X
+–
 –
 X
 X
@@ -8171,6 +8549,9 @@ X
 X
 X
 
+–
+X
+X
 X
 X
 X
@@ -8240,44 +8621,18 @@ X
 –
 –
 –
+–
+–
+–
 
 X
 X
-X
 –
 X
 X
 X
 –
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-X
-–
 X
 X
 –
@@ -8292,14 +8647,15 @@ X
 X
 X
 X
-–
-–
 X
 X
 X
 X
 X
-–
+X
+X
+X
+X
 X
 X
 X
@@ -8307,6 +8663,43 @@ X
 X
 X
 
+–
+X
+X
+X
+–
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+–
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+
+X
+X
+–
 –
 X
 X
@@ -8345,13 +8738,7 @@ X
 PY-BIO-149
 RS-BIO-149
 RW-BIO-149
-SD-BIO-149
-SG-BIO-149
-SL-BIO-149
 
-X
-X
-X
 X
 X
 X
@@ -8359,13 +8746,7 @@ X
 X
 X
 X
-X
-X
-X
 
-–
-–
-–
 –
 –
 –
@@ -8373,6 +8754,7 @@ X
 X
 X
 X
+
 X
 X
 X
@@ -8380,23 +8762,16 @@ X
 X
 X
 X
-–
-X
-X
 
-X
-X
-X
-–
-X
-X
+75
 
-910.181
-
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Land
 
+Sudan
+Singapur
+Sierra Leone
 Senegal
 Somalia
 Suriname
@@ -8437,6 +8812,9 @@ E
 
 F
 
+SD-BIO-149
+SG-BIO-149
+SL-BIO-149
 SN-BIO-149
 SO-BIO-149
 SR-BIO-149
@@ -8469,64 +8847,19 @@ X
 X
 X
 X
-–
-
-–
-X
-–
-X
-X
-X
-–
-X
-–
-X
-X
-–
 X
 X
 X
 –
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
 –
-
-–
 X
 –
 X
-–
+X
 X
 –
 X
@@ -8539,6 +8872,69 @@ X
 X
 –
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+
+–
+X
+X
+–
+X
+–
+X
+–
+X
+–
+X
+–
+X
+X
+–
+X
+X
+X
+–
+
+–
+X
+X
 X
 X
 X
@@ -8615,12 +9011,18 @@ X
 4. Ausnahmen: Umstellungserzeugnisse und Erzeugnisse gemäss Anhang 4.
 
 Ecocert SA
-1. Adresse: Lieu dit Lamothe, BP 47, 32600 L’Isle Jourdain, Frankreich
+1. Adresse: Lieu dit Lamothe, BP 47, 32600 L’Isle-Jourdain, Frankreich
 2. Internetadresse: www.ecocert.com
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
+Andorra
+
+76
+
 Codenummer
+
+AD-BIO-154
 
 Erzeugniskategorie
 A
@@ -8635,71 +9037,41 @@ E
 
 F
 
-Andorra
-Vereinigte Arabische
-Emirate
-Afghanistan
-Albanien
-
-AD-BIO-154
-AE-BIO-154
-
-X
 X
 
 –
-–
 
-–
 –
 
 X
-X
 
-–
-X
-
-–
-–
-
-AF-BIO-154
-AL-BIO-154
-
-X
-X
-
-X
 –
 
 –
-–
 
-X
-X
+910.181
 
-–
-–
-
-–
-–
-
-73
-
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Land
 
 Codenummer
 
+Vereinigte Arabische AE-BIO-154
+Emirate
+Afghanistan
+AF-BIO-154
+Albanien
+AL-BIO-154
 Armenien
 AM-BIO-154
 Argentinien
-AR-BIO-145
+AR-BIO-154
 Aserbaidschan
 AZ-BIO-154
 Bosnien-Herzegowina BA-BIO-154
-BD-BIO-154
 Bangladesch
+BD-BIO-154
 Burkina Faso
 BF-BIO-154
 Bahrain
@@ -8723,8 +9095,8 @@ lik Kongo
 CF-BIO-154
 Zentralafrikanische
 Republik
-Kongo, Republik
 CG-BIO-154
+Kongo, Republik
 Elfenbeinküste
 CI-BIO-154
 Chile
@@ -8737,38 +9109,30 @@ Kolumbien
 CO-BIO-154
 Kuba
 CU-BIO-154
-CV-BIO-154
 Kap Verde
+CV-BIO-154
 Dominikanische Re- DO-BIO-154
 publik
 DZ-BIO-154
 Algerien
 Ecuador
 EC-BIO-154
-Ägypten
 EG-BIO-154
-ET-BIO-154
+Ägypten
 Äthiopien
+ET-BIO-154
 Fidschi
 FJ-BIO-154
-Georgien
 GE-BIO-154
+Georgien
 Ghana
 GH-BIO-154
 Gambia
 GM-BIO-154
 Guinea
 GN-BIO-154
+Äquatorial Guinea
 GQ-BIO-154
-Equatorial Guinea
-Guatemala
-GT-BIO-154
-Guinea Bissau
-GW-BIO-154
-GY-BIO-154
-Guyana
-
-74
 
 Erzeugniskategorie
 A
@@ -8784,6 +9148,20 @@ E
 F
 
 X
+
+–
+
+–
+
+X
+
+X
+
+–
+
+X
+X
+X
 –
 X
 X
@@ -8799,6 +9177,8 @@ X
 X
 X
 
+X
+–
 –
 –
 –
@@ -8808,54 +9188,6 @@ X
 –
 –
 X
-X
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-X
-–
-X
-X
-X
-–
-–
-–
 X
 –
 –
@@ -8866,119 +9198,7 @@ X
 –
 –
 –
-X
 –
-X
-–
-–
-–
-X
-–
-–
-–
-–
-–
-
-X
-
-–
-
-–
-
-X
-
-–
-
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-X
-X
-X
-X
-X
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-–
-–
-–
-X
-X
-X
-–
-–
-
-–
-–
-X
-–
-X
-X
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-X
-X
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 –
 –
 –
@@ -9006,7 +9226,35 @@ X
 X
 X
 X
+X
+X
+X
+X
 
+–
+–
+–
+X
+–
+X
+X
+X
+–
+–
+–
+X
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+X
 –
 X
 –
@@ -9018,6 +9266,98 @@ X
 –
 –
 –
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+X
+X
+X
+X
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+X
+X
+X
+–
+–
+
+–
+–
+X
+–
+X
+X
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+X
+X
+–
+–
+–
+–
 –
 –
 
@@ -9031,16 +9371,49 @@ X
 –
 –
 –
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+–
+–
+–
+X
+–
 –
 –
 –
 
-910.181
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-Biologische Landwirtschaft. V des WBF
+77
+
+Förderung der Landwirtschaft im Allgemeinen
 
 Land
 
+Guatemala
+Guinea Bissau
+Guyana
 Hongkong
 Honduras
 Haiti
@@ -9057,6 +9430,7 @@ Südkorea
 Kuwait
 Kasachstan
 Laos
+Libanon
 Liechtenstein
 Sri Lanka
 Liberia
@@ -9068,7 +9442,7 @@ Montenegro
 Madagaskar
 Mazedonien
 Mali
-Myanmar /Burma
+Myanmar/Burma
 Mongolei
 Mauretanien
 Mauritius
@@ -9078,13 +9452,14 @@ Malaysia
 Mosambik
 Namibia
 Niger
-Nigeria
-Nicaragua
-Nepal
-Oman
+
+78
 
 Codenummer
 
+GT-BIO-154
+GW-BIO-154
+GY-BIO-154
 HK-BIO-154
 HN-BIO-154
 HT-BIO-154
@@ -9101,6 +9476,7 @@ KR-BIO-154
 KW-BIO-154
 KZ-BIO-154
 LA-BIO-154
+LB-BIO-154
 LI-BIO-154
 LK-BIO-154
 LR-BIO-154
@@ -9122,10 +9498,6 @@ MY-BIO-154
 MZ-BIO-154
 NA-BIO-154
 NE-BIO-154
-NG-BIO-154
-NI-BIO-154
-NP-BIO-154
-OM-BIO-154
 
 Erzeugniskategorie
 A
@@ -9144,13 +9516,13 @@ X
 X
 X
 X
+X
+X
+X
 –
 X
 X
 –
-X
-X
-X
 X
 X
 X
@@ -9185,28 +9557,20 @@ X
 –
 –
 –
-X
-–
-–
-–
-X
-X
-–
-X
-–
-–
-–
-–
-–
-–
-–
 –
 –
 X
 X
 –
 –
+–
 X
+X
+–
+X
+–
+–
+–
 –
 –
 –
@@ -9217,11 +9581,19 @@ X
 X
 X
 X
+–
 X
 –
 –
 –
 –
+–
+–
+–
+X
+X
+X
+X
 –
 
 –
@@ -9278,7 +9650,6 @@ X
 X
 X
 X
-–
 X
 X
 X
@@ -9287,6 +9658,7 @@ X
 X
 X
 X
+–
 X
 X
 X
@@ -9312,13 +9684,6 @@ X
 –
 –
 –
-X
-–
-–
-–
-X
-–
-X
 –
 –
 –
@@ -9326,6 +9691,17 @@ X
 –
 –
 –
+X
+–
+X
+–
+–
+–
+X
+–
+–
+–
+X
 –
 –
 X
@@ -9344,10 +9720,6 @@ X
 –
 X
 X
-–
-–
-–
-–
 –
 
 –
@@ -9361,6 +9733,10 @@ X
 –
 –
 –
+X
+–
+–
+–
 –
 –
 –
@@ -9383,51 +9759,55 @@ X
 –
 –
 X
-–
-–
-–
-–
 –
 –
 –
 –
 
-75
+910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Land
 
 Codenummer
 
+Nigeria
+NG-BIO-154
+Nicaragua
+NI-BIO-154
+Nepal
+NP-BIO-154
+Oman
+OM-BIO-154
 Panama
 PA-BIO-154
 Peru
 PE-BIO-154
-FranzösischPF-BIO-154
-Polynesien
+PF-BIO-154
+FranzösischPolynesien
 PH-BIO-154
 Philippinen
 Pakistan
 PK-BIO-154
 Besetzte PalästinenPS-BIO-154
 sische Gebiete
-PY-BIO-154
 Paraguay
+PY-BIO-154
 Serbien
 RS-BIO-154
-RU-BIO-154
 Russland
+RU-BIO-154
 Ruanda
 RW-BIO-154
 Saudi Arabien
 SA-BIO-154
-SC-BIO-154
 Seychellen
+SC-BIO-154
 Sudan
 SD-BIO-154
-Singapur
 SG-BIO-154
+Singapur
 Sierra Leone
 SL-BIO-154
 Senegal
@@ -9437,22 +9817,22 @@ SO-BIO-154
 Suriname
 SR-BIO-154
 São Tomé und Príncipe ST-BIO-154
-El Salvador
 SV-BIO-154
-SY-BIO-154
+El Salvador
 Syrien
+SY-BIO-154
 Swasiland
 SZ-BIO-154
-Tschad
 TD-BIO-154
-TG-BIO-154
+Tschad
 Togo
+TG-BIO-154
 Thailand
 TH-BIO-154
 Tadschikistan
 TJ-BIO-154
-TL-BIO-154
 Timor (Leste)
+TL-BIO-154
 Turkmenistan
 TM-BIO-154
 Tunesien
@@ -9467,18 +9847,8 @@ Ukraine
 UA-BIO-154
 Uganda
 UG-BIO-154
-Uruguay
 UY-BIO-154
-Usbekistan
-UZ-BIO-154
-Venezuela
-VE-BIO-154
-Vietnam
-VN-BIO-154
-VU-BIO-154
-Vanuatu
-
-76
+Uruguay
 
 Erzeugniskategorie
 A
@@ -9496,114 +9866,14 @@ F
 X
 X
 X
-
-–
-X
-–
-
-–
-–
-–
-
-X
-X
-X
-
-–
-X
-–
-
-–
-X
-–
-
-X
-X
-X
-
-X
-–
-–
-
-–
-–
-–
-
-X
-X
-X
-
-X
-–
-–
-
-X
-X
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
 X
 X
 X
 X
 
-X
-X
 –
 –
 –
-–
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-X
-X
-–
-–
-X
-X
-X
 –
 –
 X
@@ -9616,31 +9886,53 @@ X
 –
 –
 –
+
+X
+X
+X
+X
+X
+X
+X
+
 –
 –
 –
 –
 –
+X
+–
+
 –
 –
 –
 –
 –
+X
+–
+
+X
+X
+X
+
+X
+–
+–
+
 –
 –
 –
+
+X
+X
+X
+
+X
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+
+X
+X
 –
 
 X
@@ -9665,6 +9957,92 @@ X
 X
 X
 X
+–
+X
+X
+X
+X
+X
+X
+
+X
+X
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+X
+X
+–
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 X
 X
@@ -9706,10 +10084,6 @@ X
 X
 X
 X
-X
-–
-–
-–
 
 X
 X
@@ -9739,17 +10113,17 @@ X
 –
 –
 –
-–
-–
-–
-X
 
-910.181
+79
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Land
 
+Usbekistan
+Venezuela
+Vietnam
+Vanuatu
 Samoa
 Südafrika
 Sambia
@@ -9757,6 +10131,10 @@ Simbabwe
 
 Codenummer
 
+UZ-BIO-154
+VE-BIO-154
+VN-BIO-154
+VU-BIO-154
 WS-BIO-154
 ZA-BIO-154
 ZM-BIO-154
@@ -9779,27 +10157,51 @@ X
 X
 X
 X
-
-–
-X
-X
-X
-
-–
-–
-–
-–
-
 X
 X
 X
 X
 
 –
+–
+X
+–
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+–
+–
+–
 X
 X
 –
 
+–
+–
+–
+X
 –
 X
 –
@@ -9860,10 +10262,8 @@ Iran
 Kirgistan
 Kasachstan
 Pakistan
-Russland
-Tadschikistan
-Turkmenistan
-Ukraine
+
+80
 
 Codenummer
 
@@ -9874,6 +10274,81 @@ IR-BIO-112
 KG-BIO-112
 KZ-BIO-112
 PK-BIO-112
+
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+Land
+
+Russland
+Tadschikistan
+Turkmenistan
+Ukraine
+
+Codenummer
+
 RU-BIO-112
 TJ-BIO-112
 TM-BIO-112
@@ -9896,21 +10371,7 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
 
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -9920,33 +10381,12 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
 
 X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
 
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -9955,50 +10395,6 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-
-77
-
-Förderung der Landwirtschaft im Allgemeinen
-
-Land
-
-Usbekistan
-
-Codenummer
-
-UZ-BIO-112
-
-Erzeugniskategorie
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-
-X
-
-–
-
-X
-
-–
-
 –
 
 4. Ausnahmen: Umstellungserzeugnisse und Erzeugnisse gemäss Anhang 4.
@@ -10013,7 +10409,6 @@ Belarus
 Kasachstan
 Russland
 Tadschikistan
-Ukraine
 
 Codenummer
 
@@ -10021,7 +10416,6 @@ BY-BIO-170
 KZ-BIO-170
 RU-BIO-170
 TJ-BIO-170
-UA-BIO-170
 
 Erzeugniskategorie
 A
@@ -10040,15 +10434,12 @@ X
 X
 X
 X
-X
 
 X
 –
 –
 –
-X
 
-–
 –
 –
 –
@@ -10058,9 +10449,7 @@ X
 –
 –
 X
-–
 
-–
 –
 –
 –
@@ -10070,9 +10459,8 @@ X
 X
 –
 –
-–
 
-4. Ausnahmen: Umstellungserzeugnisse, Wein
+4. Ausnahmen: Umstellungserzeugnisse, Wein.
 
 Florida Certified Organic Growers and Consumers, Inc. (FOG), DBA
 as Quality Certification Services (QCS)
@@ -10081,6 +10469,12 @@ as Quality Certification Services (QCS)
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
+Dominikanische Republik
+Ecuador
+Guatemala
+Honduras
+Mexiko
+
 Codenummer
 
 Erzeugniskategorie
@@ -10095,12 +10489,6 @@ D
 E
 
 F
-
-Dominikanische Republik
-Ecuador
-Guatemala
-Honduras
-Mexiko
 
 DO-BIO-144
 
@@ -10152,12 +10540,9 @@ X
 –
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
+81
 
-78
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 IBD Certificações Ltda.
 1. Adresse: Rua Amando de Barros, 2275, Centro, CEP: 18602-150, Botucatu/SP,
@@ -10166,11 +10551,11 @@ Brasilien
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
-Codenummer
-
 Brasilien
 China
 Mexiko
+
+Codenummer
 
 BR-BIO-122
 CN-BIO-122
@@ -10238,6 +10623,8 @@ Honduras
 Haiti
 Mexiko
 Nicaragua
+
+82
 
 Codenummer
 
@@ -10380,9 +10767,9 @@ X
 –
 –
 
-79
+910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Land
 
@@ -10634,11 +11021,9 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4
 
-80
+83
 
-910.181
-
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Indocert
 1. Adresse: Thottumugham P.O., Aluva – 683 105, Kerala, Indien
@@ -10703,7 +11088,6 @@ Land
 
 Codenummer
 
-Erzeugniskategorie
 A
 
 B
@@ -10883,9 +11267,13 @@ X
 –
 –
 
-81
+84
 
-Förderung der Landwirtschaft im Allgemeinen
+Erzeugniskategorie
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
 
 Land
 
@@ -11032,8 +11420,6 @@ Aserbaidschan
 Bangladesch
 Benin
 
-82
-
 Codenummer
 
 Erzeugniskategorie
@@ -11112,9 +11498,9 @@ X
 X
 –
 
-910.181
+85
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Land
 
@@ -11158,6 +11544,8 @@ Liberia
 Lesotho
 Marokko
 Moldau
+
+86
 
 Codenummer
 
@@ -11467,9 +11855,9 @@ X
 –
 –
 
-83
+910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Land
 
@@ -11513,8 +11901,6 @@ Uruguay
 Usbekistan
 Venezuela
 Vietnam
-
-84
 
 Codenummer
 
@@ -11825,9 +12211,9 @@ X
 –
 –
 
-910.181
+87
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Land
 
@@ -11888,7 +12274,6 @@ Land
 
 Codenummer
 
-Erzeugniskategorie
 A
 
 B
@@ -12116,9 +12501,13 @@ X
 –
 –
 
-85
+88
 
-Förderung der Landwirtschaft im Allgemeinen
+Erzeugniskategorie
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
 
 Land
 
@@ -12253,30 +12642,26 @@ X
 Spezifikation: Erzeugniskategorie B: Nur Erzeugnisse der Bienenhaltung sind anerkannt.
 
 Letis S.A.
-1. Adresse: San Lorenzo 2261, S2000KPA, Rosario, Santa Fe, Argentinien
+1. Adresse: Urquiza 1285 planta alta, , Rosario, Santa Fe, Argentinien
 2. Internetadresse: www.letis.org
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
 Argentinien
+Aserbaidschan
+Brasilien
 Bolivien
+Belarus
+Belize
+Côte d’Ivoire
+Kolumbien
+Costa Rica
+Dominikanische Republik
 Ecuador
-Kaimaninseln
-Mexiko
-Peru
-Paraguay
-Uruguay
+Ägypten
+Guatemala
 
 Codenummer
-
-AR-BIO-135
-BO-BIO-135
-EC-BIO-135
-KY-BIO-135
-MX-BIO-135
-PE-BIO-135
-PY-BIO-135
-UY-BIO-135
 
 Erzeugniskategorie
 A
@@ -12291,6 +12676,17 @@ E
 
 F
 
+AR-BIO-135
+AZ-BIO-135
+BR-BIO-135
+BO-BIO-135
+BY-BIO-135
+BZ-BIO-135
+CI-BIO-135
+CO-BIO-135
+CR-BIO-135
+DO-BIO-135
+
 –
 X
 X
@@ -12298,6 +12694,41 @@ X
 X
 X
 X
+X
+–
+X
+
+–
+–
+X
+–
+–
+X
+–
+X
+X
+X
+
+–
+–
+X
+–
+–
+X
+–
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+–
 X
 
 –
@@ -12308,31 +12739,6 @@ X
 –
 –
 –
-
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-–
-–
-X
-–
-
-–
-–
-–
-–
-–
-–
 –
 –
 
@@ -12343,15 +12749,180 @@ X
 –
 –
 –
+–
+–
+–
+
+EC-BIO-135
+EG-BIO-135
+GT-BIO-135
+
+X
+X
+X
+
+–
+–
+X
+
+–
+–
+X
+
+X
+X
+X
+
+–
+–
+–
+
+–
+–
+–
+
+89
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Land
+
+Honduras
+Kirgisistan
+Kaimaninseln
+Marokko
+Mexiko
+Panama
+Peru
+Paraguay
+El Salvador
+Turkmenistan
+Uruguay
+Vereinigte Arabische
+Emirate
+Usbekistan
+
+Codenummer
+
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+HN-BIO-135
+KG-BIO-135
+KY-BIO-135
+MA-BIO-135
+MX-BIO-135
+PA-BIO-135
+PE-BIO-135
+PY-BIO-135
+SV-BIO-135
+TM-BIO-135
+UY-BIO-135
+AE-BIO-135
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+–
+–
+–
+X
+–
+–
+X
+–
+–
+–
+
+X
+–
+–
+–
+–
+X
+–
+–
+X
+–
+–
+–
+
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+VN-BIO-135
+
+X
+
+–
+
+–
+
+–
+
+–
+
 –
 
 4. Ausnahmen: Umstellungserzeugnisse und Erzeugnisse gemäss Anhang 4.
-
-86
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
 
 Mayacert
 1. Adresse: 18 Calle 7-25, Colonia Mariscal zona 11, 01011 Guatemala City, Guatemala
@@ -12470,26 +13041,17 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
 
+90
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
 NASAA Certified Organic Pty Ltd.
 1. Adresse: Unit 7/3 Mount Barker Road, Stirling SA 5152, Australien
 2. Internetadresse: www.nasaa.com.au
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
-
-Codenummer
-
-Erzeugniskategorie
-A
-
-B
-
-C
-
-D
-
-E
-
-F
 
 Australien
 China
@@ -12504,6 +13066,8 @@ Osttimor
 Tonga
 Samoa
 
+Codenummer
+
 AU-BIO-119
 CN-BIO.119
 ID-BIO-119
@@ -12517,6 +13081,19 @@ TL-BIO-119
 TO-BIO-119
 WS-BIO-119
 
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 –
 X
 X
@@ -12594,10 +13171,6 @@ X
 –
 –
 –
-
-87
-
-Förderung der Landwirtschaft im Allgemeinen
 
 4. Ausnahmen: Umstellungserzeugnisse und Erzeugnisse gemäss Anhang 4.
 
@@ -12606,6 +13179,17 @@ OneCert International Private Limited
 2. Internetadresse: www.onecert.com
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
+
+Vereinigte Arabische
+Emirate
+Bangladesch
+Benin
+China
+Äthiopien
+Ghana
+Indonesien
+Indien
+Kambodscha
 
 Codenummer
 
@@ -12621,29 +13205,6 @@ D
 E
 
 F
-
-Vereinigte Arab.
-Emirate
-Bangladesch
-China
-Äthiopien
-Ghana
-Indien
-Kambodscha
-Laos
-Sri Lanka
-Myanmar/Birma
-Mosambik
-Nepal
-Oman
-Russland
-Saudi-Arabien
-Singapur
-Thailand
-Tansania
-Uganda
-Vietnam
-Samoa
 
 AE-BIO-152
 
@@ -12660,88 +13221,124 @@ X
 –
 
 BD-BIO-152
+BJ-BIO-152
 CN-BIO-152
 ET-BIO-152
 GH-BIO-152
+ID-BIO-152
 IN-BIO-152
 KH-BIO-152
+
+X
+X
+X
+X
+X
+X
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+91
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Land
+
+Laos
+Sri Lanka
+Myanmar/Birma
+Mosambik
+Niger
+Nepal
+Oman
+Philippinen
+Russland
+Saudi-Arabien
+Singapur
+Togo
+Thailand
+Tansania
+Uganda
+Vietnam
+Samoa
+
+Codenummer
+
 LA-BIO-152
 LK-BIO-152
 MM-BIO-152
 MZ-BIO-152
+NG-BIO-152
 NP-BIO-152
 OM-BIO-152
+PH-BIO-152
 RU-Bio-152
 SA-BIO-152
 SG-BIO-152
+TG-BIO-152
 TH-BIO-152
 TZ-BIO-152
 UG-BIO-152
 VN-BIO-152
 WS-BIO-152
 
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
+Erzeugniskategorie
+A
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+B
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+C
+
+D
+
+E
+
+F
 
 X
 X
@@ -12753,10 +13350,7 @@ X
 X
 X
 X
-X
-X
-X
-X
+–
 X
 X
 X
@@ -12781,13 +13375,61 @@ X
 –
 –
 –
-–
-–
-–
 
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
 –
 –
 –
@@ -12807,12 +13449,6 @@ X
 –
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
-
-88
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
 
 Oregon Tilth
 1. Adresse: Oregon Tilth Main Office, 2525 SE 3rd Street, Corvallis, OR 97333,
@@ -12838,14 +13474,12 @@ F
 
 Bolivien
 Chile
-China
 Honduras
 Mexiko
 Panama
 
 BO-BIO-116
 CL-BIO-116
-CN-BIO-116
 HN-BIO-116
 MX-BO-116
 PN-BIO-116
@@ -12853,7 +13487,6 @@ PN-BIO-116
 X
 X
 –
-–
 X
 X
 
@@ -12862,9 +13495,7 @@ X
 –
 –
 –
-–
 
-–
 –
 –
 –
@@ -12876,16 +13507,13 @@ X
 X
 X
 X
-X
 
-–
 –
 –
 –
 X
 –
 
-–
 –
 –
 –
@@ -12893,6 +13521,13 @@ X
 –
 
 4. Ausnahmen: Umstellungserzeugnisse und Erzeugnisse gemäss Anhang 4.
+Der Eintrag «Organic Control System» erhält die folgende neue Fassung:
+
+92
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
 
 Organic Agriculture Certification Thailand (ACT)
 1. Adresse: 801/21 Soi Ngamwongwan 27, Ngamwongwan Rd. Tambon Bangkhen,
@@ -12901,6 +13536,8 @@ Muang, District, Nonthaburi 11000, Thailand
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
+Codenummer
+
 Indonesien
 Laos
 Myanmar/Birma
@@ -12908,8 +13545,6 @@ Malaysia
 Nepal
 Thailand
 Vietnam
-
-Codenummer
 
 ID-BIO-121
 LA-BIO-121
@@ -12982,24 +13617,19 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
 
-89
-
-Förderung der Landwirtschaft im Allgemeinen
-
 Organic Control System
 1. Adresse: Trg cara Jovana Nenada 15, 24000 Subotica, Serbien
 2. Internetadresse: www.organica.rs
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
-Codenummer
-
-Bosnien und Herzego- BA-BIO-162
-wina
+Bosnien und Herzegowina
 Montenegro
-ME-BIO-162
+Ehemalige jugoslawische Republik
+Mazedonien
 Serbien
-RS-BIO-162
+
+Codenummer
 
 Erzeugniskategorie
 A
@@ -13014,6 +13644,43 @@ E
 
 F
 
+BA-BIO-162
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+ME-BIO-162
+MK-BIO-162
+
+X
+X
+
+–
+–
+
+–
+–
+
+X
+X
+
+–
+X
+
+–
+–
+
+RS-BIO-162
+
 X
 
 –
@@ -13024,27 +13691,13 @@ X
 
 –
 
-–
-
-X
-X
-
-–
-–
-
-–
-–
-
-X
-X
-
-–
-–
-
-–
 –
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
+
+93
+
+Förderung der Landwirtschaft im Allgemeinen
 
 Organic crop improvement association international
 1. Adresse: 1340 North Cotner Boulevard, Lincoln, NE 68505-1838, USA
@@ -13052,14 +13705,14 @@ Organic crop improvement association international
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
-Codenummer
-
 Guatemala
 Japan
 Mexiko
 Nicaragua
 Peru
 El Salvador
+
+Codenummer
 
 GT-BIO-120
 JP-BIO-120
@@ -13124,12 +13777,6 @@ X
 –
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
-
-90
-
-910.181
-
-Biologische Landwirtschaft. V des WBF
 
 Organic Standard
 1. Adresse: 38-B Velyka Vasylkivska St, office 20, Kyiv city, 01004 Ukraine
@@ -13242,6 +13889,12 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
 
+94
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
 Organización Internacional Agropecuaria
 1. Adresse: Av. Santa Fe 830, B1641ABN Acassuso, Buenos Aires, Argentinien
 2. Internetadresse: www.oia.com.ar
@@ -13353,12 +14006,8 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse und Erzeugnisse gemäss Anhang 4.
 
-91
-
-Förderung der Landwirtschaft im Allgemeinen
-
 Organska Kontrola (OK)
-1. Adresse: Dzemala Bijedića br. 2, 71000 Sarajevo, Bosnia und Herzegowina
+1. Adresse: Kranjćevićeva 15, 71 000 Sarajewo, Bosnien und Herzegowina
 2. Internetadresse: www.organskakontrola.ba
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
@@ -13394,6 +14043,7 @@ X
 
 –
 –
+–
 
 X
 X
@@ -13411,16 +14061,24 @@ X
 
 ORSER KONTROL VE SERTIFIKASYON LTD STI
 1. Adresse: Prof. Dr. Ahmet Taner Kislasi Mah. 2842. sok. No:4, 06810, Cayyolu
-Cankaya, ANKARA, Türkei
+Cankaya, Ankara, Türkei
 2. Internetadresse: www.orser.com.tr
 3. Länder, Codenummern und Erzeugniskategorien:
+95
+
+Förderung der Landwirtschaft im Allgemeinen
+
 Land
 
+Aserbaidschan
+Bosnien und Herzegowina
+Georgien
+Iran
+Kirgisistan
+Kasachstan
 Türkei
 
 Codenummer
-
-TR-BIO-166
 
 Erzeugniskategorie
 A
@@ -13435,17 +14093,69 @@ E
 
 F
 
+BA-BIO-166
+
+X
 X
 
 –
+–
 
+–
 –
 
 X
+X
 
+–
 –
 
 –
+–
+
+GE-BIO-166
+IR-BIO-166
+KG-BIO-166
+KZ-BIO-166
+TR-BIO-166
+
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+AZ-BIO-166
 
 4. Ausnahmen: Umstellungserzeugnisse und Erzeugnisse gemäss Anhang 4.
 
@@ -13488,21 +14198,171 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
 
-92
+Q-Check
+1. Adresse: 9-17 Erithrou Stavrou str. Larissa, Griechenland
+2. Internetadresse: http://www.q-check-cert.gr
+3. Länder, Codenummern und Erzeugniskategorien:
+Land
+
+Albanien
+Vereinigte Arabische
+Emirate
+Ägypten
+Jordanien
+Kosovo
+Libanon
+Peru
+
+96
+
+Codenummer
+
+Erzeugniskategorie
+A
+
+B
+
+C
+
+–
+–
+
+AL-BIO-179
+
+X
+
+–
+
+AE-BIO-179
+
+X
+
+–
+
+EG-BIO-179
+JO-BIO-179
+RKS-BIO-179
+LB-BIO-179
+PE-BIO-179
+
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+D
+
+E
+
+F
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
 
 910.181
 
 Biologische Landwirtschaft. V des WBF
 
+Land
+
+Türkei
+Saudi-Arabien
+Serbien
+
+Codenummer
+
+TR-BIO-179
+SA-BIO-179
+RS-BIO-179
+
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+
+–
+–
+–
+
+–
+–
+–
+
+X
+X
+X
+
+–
+–
+–
+
+–
+–
+–
+
+4. Ausnahmen: Umstellungserzeugnisse.
+
 Quality Assurance International (QAI)
-1. Adresse: 9191 Town Centre Drive, Suite 200, San Diego, CA 92122, USA
+1. Adresse: 4370 Towne Centre Drive, Suite 300, San Diego, CA 92122, USA
 2. Internetadresse: www.qai-inc.com
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
-Mexiko
-
 Codenummer
+
+Mexiko
 
 MX-BIO-113
 
@@ -13534,10 +14394,13 @@ X
 4. Ausnahmen: Umstellungserzeugnisse, Wein, Erzeugnisse gemäss Anhang 4
 
 Soil Association Certification Ltd.
-1. Adresse: South Plaza, Marlborough Street, Bristol, BS1 3NX, Vereinigtes Königreich
+1. Adresse: Spear House 51 Victoria Street, Street, Bristol, BS1 6AD, Vereinigtes
+Königreich
 2. Internetadresse: www.soilassociation.org
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
+
+Codenummer
 
 Bahamas
 Belize
@@ -13551,14 +14414,6 @@ Iran
 Kenia
 Malawi
 Singapur
-Thailand
-Uganda
-Venezuela
-Vietnam
-Samoa
-Südafrika
-
-Codenummer
 
 BS-BIO-142
 BZ-BIO-142
@@ -13572,12 +14427,6 @@ IR-BIO-142
 KE-BIO-142
 MW-BIO-142
 SG-BIO-142
-TH-BIO-142
-UG-BIO-142
-VE-BIO-142
-VN-BIO-142
-WS-BIO-142
-ZA-BIO-142
 
 Erzeugniskategorie
 A
@@ -13604,12 +14453,6 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
 
 –
 –
@@ -13623,19 +14466,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-X
 
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -13661,12 +14492,6 @@ X
 X
 X
 X
-X
-X
-–
-X
-X
-X
 
 –
 –
@@ -13680,12 +14505,6 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
 
 –
 –
@@ -13699,6 +14518,77 @@ X
 –
 –
 –
+
+97
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Land
+
+Thailand
+Uganda
+Venezuela
+Vietnam
+Samoa
+Südafrika
+
+Codenummer
+
+TH-BIO-142
+UG-BIO-142
+VE-BIO-142
+VN-BIO-142
+WS-BIO-142
+ZA-BIO-142
+
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+X
+
+–
+–
+–
+–
+–
+–
+
+X
+X
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+
 –
 –
 –
@@ -13708,9 +14598,6 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein.
 Spezifikation: Erzeugniskategorie B: Nur Erzeugnisse der Bienenhaltung sind anerkannt.
-93
-
-Förderung der Landwirtschaft im Allgemeinen
 
 Suolo e Salute Srl
 1. Adresse: Via Paolo Borsellino 23/B, 61032 Fano (PU), Italien
@@ -13779,10 +14666,8 @@ Kamerun
 Curaçao
 Äqypten
 Jordanien
-Marokko
-Madagaskar
-Mali
-Senegal
+
+98
 
 Codenummer
 
@@ -13792,6 +14677,75 @@ CM-BIO-160
 CW-BIO-160
 EG-BIO-160
 JO-BIO-160
+
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+Land
+
+Marokko
+Madagaskar
+Mali
+Senegal
+
+Codenummer
+
 MA-BIO-160
 MG-BIO-160
 ML-BIO-160
@@ -13814,19 +14768,7 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
 
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -13836,19 +14778,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -13858,19 +14788,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
 
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -13878,11 +14796,45 @@ X
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
 
-94
+Tse-Xin Organic Certification Corporation
+1. Adresse: 7F., No.75, Sec, Nanjing E.R., Songshan Dist., Taipei City 105, Taiwan
+(R.O.C.)
+2. Internetadresse: http://www.tw-toc.com/en
+3. Länder, Codenummern und Erzeugniskategorien:
+Land
 
-910.181
+Taiwan
 
-Biologische Landwirtschaft. V des WBF
+Codenummer
+
+TW-BIO-174
+
+Erzeugniskategorie
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+4. Ausnahmen: Umstellungserzeugnisse, Wein.
 
 Valsts SIA ‚Sertifikācijas un testēšanas centrs‘
 1. Adresse: Dārza iela 12, Priekuļi, Priekuļu pagasts, Priekuļu novads, LV–4126,
@@ -13891,13 +14843,17 @@ Lettland
 3. Länder, Codenummern und Erzeugniskategorien:
 Land
 
-Codenummer
-
+Belarus
 Russland
 Ukraine
+Usbekistan
 
+Codenummer
+
+BY-BIO-173
 RU-BIO-173
 UA-BIO-173
+UZ-BIO-173
 
 Erzeugniskategorie
 A
@@ -13914,34 +14870,46 @@ F
 
 X
 X
+X
+X
 
+–
+X
 X
 X
 
 –
 –
+–
+–
 
+–
 X
 X
+–
 
+–
 X
 X
+–
 
+–
 X
 X
+–
 
 4. Ausnahmen: Umstellungserzeugnisse, Wein und Erzeugnisse gemäss Anhang 4.
 
-95
+99
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 585
+Anhang 591
 (Art. 4a Abs. 1)
 
 Gattungsspezifische Anforderungen an die Nutztierhaltung
 Die Anforderungen für das RAUS-Programm der Direktzahlungsverordnung vom
-23. Oktober 201386 (DZV) sind einzuhalten. Für Tiere der Ziegen- und der Schafgattung, die nicht unter Artikel 73 Buchstaben c und d DZV fallen, gelten die Anforderungen sinngemäss.
+23. Oktober 201392 (DZV) sind einzuhalten. Für Tiere der Ziegen- und der Schafgattung, die nicht unter Artikel 73 Buchstaben c und d DZV fallen, gelten die Anforderungen sinngemäss.
 
 1
 11
@@ -13986,7 +14954,7 @@ der Säugeperiode. Ferkel dürfen nicht in Flatdecks- oder Ferkelkäfigen gehalt
 vorhanden sein. Zum Wühlen können verschiedene Materialien verwendet
 werden.
 
-85
+91
 
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Bereinigt
 gemäss Ziff. II Abs. 1 der V des WBF vom 9. Nov. 2005 (AS 2005 5531), Ziff. I der V
@@ -13996,9 +14964,9 @@ und Ziff. III Abs. 2 der V des WBF vom 1. Sept. 2016, in Kraft seit 1. Okt. 2016
 (AS 2016 3183).
 SR 910.13
 
-86
+92
 
-96
+100
 
 Biologische Landwirtschaft. V des WBF
 
@@ -14069,7 +15037,7 @@ Teich oder einem See, wenn die klimatischen Bedingungen dies gestatten.
 Geflügel muss während mindestens einem Drittel seines Lebens Zugang zu
 den Auslaufflächen haben, soweit die Witterungsbedingungen dies erlauben.
 
-97
+101
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -14113,19 +15081,19 @@ für die in Bezug auf die vorgenannten Kategorien genannten Zwecke verwendet wer
 Futtermittel, Futtermittel-Ausgangserzeugnisse, Mischfuttermittel, Futtermittelzusatzstoffe, Verarbeitungshilfsstoffe für die Futtermittelherstellung
 und bestimmte Erzeugnisse für die Tierernährung dürfen nicht unter Verwendung von gentechnisch veränderte Organismen oder von deren Derivaten hergestellt worden sein oder solche enthalten.
 
-98
+102
 
 910.181
 
 Biologische Landwirtschaft. V des WBF
 
-Anhang 687
+Anhang 693
 (Art. 4a Abs. 2)
 
 Anforderungen an den Laufhof und den Aussenklimabereich
 1. Laufhof für Tiere der Rindergattung und Wasserbüffel, Schafe und
 Ziegen (Milch- und Fleischproduktion)
-Die Anforderungen nach Anhang 6 Buchstabe E Ziffern 3, 4 und 5 DZV88 sind
+Die Anforderungen nach Anhang 6 Buchstabe E Ziffern 3, 4 und 5 DZV94 sind
 einzuhalten. Für Tiere der Ziegen- und der Schafgattung, die nicht unter Artikel 73
 Buchstaben c und d DZV fallen, gelten die Anforderungen sinngemäss.
 
@@ -14161,20 +15129,20 @@ Abgesetzte Ferkel
 3. Aussenklimabereich für Nutzgeflügel
 Die Anforderungen nach Anhang 6 Buchstabe B DZV sind einzuhalten.
 
-87
+93
 
-88
+94
 
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung
 gemäss Ziff. III Abs. 2 der V des WBF vom 1. Sept. 2016, in Kraft seit 1. Okt. 2016
 (AS 2016 3183).
 SR 910.13
 
-99
+103
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 789
+Anhang 795
 (Art. 4b Abs. 1 Bst. b und c)
 
 Futtermittel-Ausgangsprodukte und Futtermittelzusatzstoffe
@@ -14261,9 +15229,9 @@ Natriumsulphat
 
 Kaliumchlorid
 
-89
+95
 
-100
+104
 
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung gemäss Ziff. III Abs. 2 der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 29. Okt. 2014 (AS 2014 3979) und Ziff. III
 Abs. 2 der V des WBF vom 1. Sept. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 3183).
@@ -14286,8 +15254,8 @@ Saccharomyces carlsbergiensis
 Teil B
 Futtermittelzusatzstoffe
 Sämtliche Zusatzstoffe unterliegen den Anforderungen der Futtermittel-Verordnung
-vom 26. Oktober 201190. Die Kategorien und Funktionsgruppen sind den Anhängen
-2 und 6.1 der Futtermittelbuch-Verordnung vom 26. Oktober 201191 entnommen.
+vom 26. Oktober 201196. Die Kategorien und Funktionsgruppen sind den Anhängen
+2 und 6.1 der Futtermittelbuch-Verordnung vom 26. Oktober 201197 entnommen.
 
 1. Kategorie: Technologische Zusatzstoffe
 Funktionsgruppe: a) Konservierungsmittel:
@@ -14334,8 +15302,8 @@ Funktionsgruppe
 1b306(i) 1b
 1b306(ii) 1b
 
-90
-91
+96
+97
 
 Stoff
 
@@ -14351,7 +15319,7 @@ Delta-Tocopherol-Anteil)
 SR 916.307
 SR 916.307.1
 
-101
+105
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -14437,7 +15405,7 @@ aufgrund der Witterungsbedingungen nicht möglich ist
 Funktionsgruppe: b) Aromastoffe
 Code
 
-102
+106
 
 Kategorie/
 Funktionsgruppe
@@ -14564,7 +15532,7 @@ Mangan(II)-carbonat
 Manganoxid
 Mangan(II)-sulfat, Monohydrat
 
-103
+107
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -14608,7 +15576,7 @@ Saccharomyces cerevisiae (inaktivierte Selenhefe)
 4. Kategorie: Zootechnische Zusatzstoffe
 Code
 
-104
+108
 
 Funktionsgruppe
 
@@ -14626,7 +15594,7 @@ Beschreibung, Verwendungsbedingungen
 Biologische Landwirtschaft. V des WBF
 
 910.181
-Anhang 892
+Anhang 898
 (Art. 4c)
 
 Reine Stoffe zur Reinigung und Desinfektion von Stallungen
@@ -14707,11 +15675,11 @@ Produkte auf Jodbasis als Zitzendesinfektionsmittel
 
 Produkte für die Reinigung und Entkeimung von Melkgerätschaften, die in
 der Liste der Biozidprodukte zur Reinigung und Entkeimung von Melkma
-schinen zugelassen sind93.
+schinen zugelassen sind99.
 
-92
+98
 
-93
+99
 
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Bereinigt
 gemäss Ziff. II Abs. 1 der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
@@ -14720,11 +15688,11 @@ Die Liste der notifizierten Wirkstoffe kann bei der Anmeldestelle für Chemikali
 3003 Bern, gegen Verrechnung bezogen oder kostenlos unter der Internetadresse
 www.cheminfo.ch abgerufen werden.
 
-105
+109
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 994
+Anhang 9100
 (Art. 16c und 16f)
 
 Teil A:
@@ -14770,9 +15738,9 @@ EORI-Nummer
 Zolltarifnummer Verkehrsbezeichnung Anzahl Packstücke Losnummer Nettogewicht
 14. Containernummer
 
-94
+100
 
-106
+110
 
 15. Nummer des
 Zollverschlusses
@@ -14794,7 +15762,7 @@ Internationale Beförderungspapiere
 18. Erklärung der in Feld 1 angegebenen Stelle oder Behörde
 Hiermit wird bestätigt, dass diese Bescheinigung auf der Grundlage der Kontrollen gemäss
 Artikel 16d Absatz 1 ausgestellt worden ist, und die Produkte gemäss den Bestimmungen der
-Bio-Verordnung oder der Verordnung (EG) Nr. 834/200795 hergestellt wurden.
+Bio-Verordnung oder der Verordnung (EG) Nr. 834/2007101 hergestellt wurden.
 Datum:
 Name und Unterschrift der bevollmächtigten Person
 Stempel der ausstellenden Stelle oder Behörde
@@ -14810,7 +15778,7 @@ Einfuhrregistrierung (Nummer der Zollquittung, Datum der Einfuhr und Zollstelle 
 Datum:
 Name und Unterschrift der bevollmächtigten Person
 
-95
+101
 
 Stempel
 
@@ -14819,7 +15787,7 @@ und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom 20.7.2007,
 S. 1; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013,
 S. 1.
 
-107
+111
 
 Förderung der Landwirtschaft im Allgemeinen
 
@@ -14874,7 +15842,7 @@ der ursprünglichen Sendung
 12. Beschreibung der Erzeugnisse
 Zolltarifnummer
 
-108
+112
 
 Anzahl Packstücke
 
@@ -14905,19 +15873,19 @@ Datum:
 
 Name und Unterschrift der bevollmächtigten Person
 
-109
+113
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 1096
+Anhang 10102
 (Art. 16i)
 
 Liste des ausreichend verfügbaren Saatguts
 zur Zeit noch kein Eintrag
 
-96
+102
 
-110
+114
 
 Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 26. Okt. 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 5357).
@@ -14925,28 +15893,28 @@ Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 26. Okt. 2003, in Kraft seit
 Biologische Landwirtschaft. V des WBF
 
 910.181
-Anhang 1197
+Anhang 11103
 
-97
+103
 
 Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 18. Nov. 2009 (AS 2009 6337).
 Aufgehoben durch Ziff. II Abs. 2 der V des WBF vom 27. Nov. 2010, mit Wirkung seit
 1. Jan. 2011 (AS 2010 5863).
 
-111
+115
 
 910.181
 
 Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 1298
+Anhang 12104
 (Art. 4e)
 
 Vorlage für den jährlichen Bericht der Zertifizierungsstellen über die Kontrollen im Sektor
 der biologischen Produktion
 1. Informationen über Unternehmenskontrollen
 
-112
+116
 
 Importeur Exporteur Andere
 Unternehmen
@@ -15028,7 +15996,7 @@ Andere Unternehmen
 
 Anzahl analysierter Proben
 
-98
+104
 
 Anzahl regulärer Kontrollen
 
@@ -15113,10 +16081,10 @@ auch Importeure sind, sowie andere, nicht näher bestimmte gemischte Unternehmen
 ** «Verarbeiter» umfassen Verarbeiter, die ausschliesslich Verarbeiter sind, Verarbeiter, die auch Importeure sind, sowie andere, nicht näher bestimmte gemischte Verarbeitungsunternehmen.
 *** «Andere Unternehmen» umfassen Händler (Grosshändler, Einzelhändler), sowie andere, nicht näher bestimmte Unternehmen
 
-113
+117
 
 Förderung der Landwirtschaft im Allgemeinen
 
-114
+118
 
 910.181
