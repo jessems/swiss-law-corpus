@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/7458/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/191406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Steuergesetz
 (Steuerverordnung)
-vom 8. August 2000 (Stand 1. Januar 2019)
+vom 8. August 2000 (Stand 1. Januar 2020)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 286 Abs. 1 des Steuergesetzes vom 21. Mai 20001),
@@ -23,27 +23,26 @@ verordnet:
 Erster Teil: Staatssteuern
 1. Besteuerung natürlicher Personen2)
 A. Steuerpflicht
-Art. 1 *
-
-…
-
-Art. 2 *
-
-…
-
-Art. 3 *
-
-…
-
-Art. 4 *
-
-…
 
 (1.)
 
 (1.1.)
 
 (1.1.1.)
+
+Art. 1–4 * …
+Art. 5
+
+Rechtliche und tatsächliche Trennung der Ehe
+(Art. 10 Abs. 1 StG)
+
+1
+
+Eine rechtliche Trennung der Ehe liegt vor, wenn die Ehe zivilrechtlich getrennt oder geschieden ist.
+2
+
+Als tatsächlich getrennt gilt die Ehe, wenn der gemeinsame Haushalt aufgehoben ist, zwischen den Ehegatten keinerlei Gemeinschaftlichkeit der Mittel für Wohnung und Unterhalt mehr besteht und eine allfällige Unterstützung
+des einen Ehegatten durch den andern nur noch in ziffernmässig bestimmten Beträgen geleistet wird.
 
 1)
 
@@ -56,20 +55,9 @@ Lf. Nr. / Abl. 1125
 1
 
 621.111
-Art. 5
 
 Ausserrhodische Gesetzessammlung
 
-Rechtliche und tatsächliche Trennung der Ehe
-(Art. 10 Abs. 1 StG)
-
-1
-
-Eine rechtliche Trennung der Ehe liegt vor, wenn die Ehe zivilrechtlich getrennt oder geschieden ist.
-2
-
-Als tatsächlich getrennt gilt die Ehe, wenn der gemeinsame Haushalt aufgehoben ist, zwischen den Ehegatten keinerlei Gemeinschaftlichkeit der Mittel für Wohnung und Unterhalt mehr besteht und eine allfällige Unterstützung
-des einen Ehegatten durch den andern nur noch in ziffernmässig bestimmten Beträgen geleistet wird.
 Art. 6 *
 
 …
@@ -109,16 +97,6 @@ Veräusserung infolge Überführung (Art. 21 Abs. 2 StG)
 
 Bei der Überführung von Geschäftsvermögen in das Privatvermögen gilt
 die Differenz zwischen Verkehrswert und Einkommenssteuerwert als steuerbarer Kapitalgewinn.
-1)
-
-2
-
-Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG, SR 831.10)
-
-Ausserrhodische Gesetzessammlung
-
-621.111
-
 2
 
 Kann der Verkehrswert nicht bestimmt werden, gilt als Überführungswert
@@ -131,62 +109,42 @@ Gewillkürtes Geschäftsvermögen (Art. 21 Abs. 2 StG)
 
 Als Erklärung im Zeitpunkt des Erwerbs gilt eine unwiderrufliche schriftliche
 Erklärung an die Kantonale Steuerverwaltung innert 30 Tagen seit dem Erwerb der Beteiligung.
+
+1)
+
+2
+
+Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG, SR 831.10)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 11
+
+621.111
 
 Mietwert von Grundstücken (Art. 24 Abs. 2 StG)
 
 1
 
-Als erzielbar gilt diejenige Miete, die für ein gleichwertiges Grundstück an
-gleicher Lage einer Drittperson bezahlt werden müsste.
+Massgebend für die Berechnung des Eigenmietwertes ist in der Regel der
+Mietwert der letzten amtlichen Schätzung. Darin nicht erfasste Um- und Anbauten oder andere wertvermehrende Investitionen werden mit einem Zuschlag von 2.8 Prozent der Aufwendungen berücksichtigt. *
 2
 
-Der Mietwert von Liegenschaften, welche die steuerpflichtigen Personen
-an ihrem Wohnsitz dauernd selbst bewohnen, wird um 10 Prozent herabgesetzt. *
+Der Eigenmietwert von Liegenschaften, welche steuerpflichtige Personen
+an ihrem Wohnsitz dauernd selbst bewohnen, entspricht dem massgeblichen Wert nach Abs. 1 abzüglich 20 Prozent. Bei landwirtschaftlichen Liegenschaften sowie Zweit- und Ferienwohnungen entfällt der Abzug. *
 3
 
-Der Mietwert von landwirtschaftlichen Liegenschaften und von Zweit- und
-Ferienwohnungen wird nicht herabgesetzt. *
+Die Kantonale Steuerverwaltung erlässt ein Merkblatt, wie der massgebliche Mietwert erhoben wird, wenn keine amtliche Schätzung vorliegt. Der
+Mietwert von Betriebsleiterwohnungen landwirtschaftlicher Betriebe bestimmt sich nach der eidgenössischen Pachtzinsverordnung. *
 Art. 11a * Einkünfte aus beruflicher Vorsorge (Art. 25 Abs. 2 StG)
 1
 
 Sind die für die direkte Bundessteuer verlangten Voraussetzungen erfüllt,
 gelten gleichartige Kapitalabfindungen des Arbeitgebers bei definitiver Aufgabe der Erwerbstätigkeit als Einkünfte aus beruflicher Vorsorge.
-Art. 12 *
-
-…
-
-Art. 13
-
-Kapitalzahlungen bei Stellenwechsel (Art. 27 lit. c StG)
-
-1
-
-Als steuerfreie Kapitalzahlungen des Arbeitgebers gelten Zahlungen unter
-den Voraussetzungen von Art. 339b Abs. 1 OR1).
-Art. 14
-1
-
-Steuerfreie Einkünfte (Art. 27 lit. g StG) *
-
-…*
-
-2
-
-Steuerfrei sind die Integritätsentschädigungen nach dem Bundesgesetz
-über die Invalidenversicherung2).
-1)
-2)
-
-SR 220
-IVG (SR 831.20)
-
-3
-
-621.111
+Art. 12–14 *
 Art. 15
 
-Ausserrhodische Gesetzessammlung
+…*
 
 Fahrtkosten (Art. 29 Abs. 1 lit. a StG)
 
@@ -194,10 +152,14 @@ Fahrtkosten (Art. 29 Abs. 1 lit. a StG)
 
 Für Fahrten zwischen Wohn- und Arbeitsstätte können bis zum Betrag
 nach Art. 29 Abs. 1 lit. a StG abgezogen werden: *
-a) * die notwendigen Auslagen für die Benützung öffentlicher Verkehrsmittel oder
-b) * die notwendigen Kosten je gefahrene Kilometer für die Benützung eines privaten Fahrzeugs, sofern kein öffentliches Verkehrsmittel zur
-Verfügung steht oder dessen Benützung nicht zumutbar ist.
+a) *
+b) *
+
 2
+
+die notwendigen Auslagen für die Benützung öffentlicher Verkehrsmittel oder
+die notwendigen Kosten je gefahrene Kilometer für die Benützung eines privaten Fahrzeugs, sofern kein öffentliches Verkehrsmittel zur
+Verfügung steht oder dessen Benützung nicht zumutbar ist.
 
 …*
 
@@ -209,6 +171,12 @@ Die Kosten nach Abs. 1 lit. b können gemäss den für die direkte Bundessteuer 
 Für die Hin- und Rückfahrt zur Wohnstätte über Mittag können höchstens
 die Fahrtkosten bis zur Höhe des Abzugs, wie er nach
 Art. 29 Abs. 1 lit. b StG geltend gemacht werden könnte, abgezogen werden.
+3
+
+621.111
+
+Ausserrhodische Gesetzessammlung
+
 Art. 16
 
 Mehrkosten für Verpflegung (Art. 29 Abs. 1 lit. b StG)
@@ -232,14 +200,7 @@ Hause eingenommen werden können.
 4
 
 Der Abzug für Schichtarbeit kann nicht zusätzlich zum Abzug für Mehrkosten der Verpflegung geltend gemacht werden.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
 Art. 17
-
-621.111
 
 Auswärtiger Wochenaufenthalt (Art. 29 Abs. 1 lit. b StG)
 
@@ -265,6 +226,13 @@ Für die übrigen notwendigen Berufskosten können Fr. 700.– zuzüglich
 2
 
 Der Nachweis höherer notwendiger Kosten bleibt vorbehalten. Nachzuweisen ist, dass die Vermeidung dieser Kosten nicht zumutbar ist.
+
+4
+
+Ausserrhodische Gesetzessammlung
+
+621.111
+
 3
 
 Die Kosten eines Arbeitszimmers in der Privatwohnung werden als notwendige Berufskosten anerkannt, wenn eine steuerpflichtige Person auf einen
@@ -284,29 +252,22 @@ Berufskosten nach den für die direkte Bundessteuer massgebenden
 Pauschalansätzen abgezogen.
 2
 
-Die Staatssteuerkommission kann für ausserberufliche öffentliche Tätigkeiten und andere unselbständige Nebenerwerbstätigkeiten Gewinnungskostenpauschalen festlegen.
+Für die Berufskosten von nebenamtlichen Behördenmitgliedern werden zusätzlich pauschal bis Fr. 2‘600.– abgezogen. *
 3
 
 Der Nachweis höherer notwendiger Kosten bleibt vorbehalten.
 
-Art. 20 *
+Art. 20–22 *
 
 …*
 
-5
+Art. 22a * Sofortabschreibungen (Art. 31 Abs.1 lit. a StG)
+1
 
-621.111
-
-Ausserrhodische Gesetzessammlung
-
-Art. 21 *
-
-…
-
-Art. 22 *
-
-…
-
+Über die eingetretene Wertverminderung hinausgehende Abschreibungen
+werden unter der Voraussetzung zugelassen, dass die Steuervorteile, die
+der steuerpflichtigen Person aus der zeitlichen Vorverschiebung der
+Abschreibungen erwachsen, durch einen gleichwertigen Zuschlag zum steuerbaren Einkommen ausgeglichen werden.
 Art. 23 *
 
 Ersatzbeschaffung (Art. 32 StG)
@@ -320,6 +281,13 @@ lassen.
 
 Die stillen Reserven können auch auf einen Vermögensgegenstand übertragen werden, dessen Erwerb bereits im vorangegangenen Geschäftsjahr
 erfolgte.
+
+5
+
+621.111
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Die stillen Reserven eines veräusserten Anlageobjekts können höchstens
@@ -333,10 +301,11 @@ Verluste (Art. 33 StG)
 Der Verlustvortrag bestimmt sich aufgrund des Reineinkommens zuzüglich
 der Abzüge gemäss Art. 35 StG, soweit diese nicht unmittelbar mit der Einkommenserzielung zusammenhängen.
 Art. 25
-1
 
 Unterhaltskosten bei Liegenschaften des Privatvermögens
 (Art. 34 Abs. 5 StG)
+
+1
 
 Für Liegenschaften des Privatvermögens, die nicht überwiegend von Dritten geschäftlich genutzt werden, kann anstelle der tatsächlichen Unterhaltsund Verwaltungskosten ein Pauschalabzug geltend gemacht werden, sofern
 der jährliche Bruttomietertrag des gesamten Liegenschaftsbesitzes
@@ -346,23 +315,12 @@ Bruttomietertrages bei Gebäuden mit einem Alter bis zu 10 Jahren und
 eines Eigenmietwertes ist dieser massgebend. Das Alter der Liegenschaft
 bestimmt sich nach dem für die Steuerperiode massgebenden Stichtag für
 die Vermögenssteuer.
-
-6
-
-Ausserrhodische Gesetzessammlung
-
-621.111
-
 2
 
 Die steuerpflichtige Person kann in jeder Veranlagungsperiode zwischen
 dem Pauschalabzug und dem Abzug der tatsächlichen Kosten wählen. Das
 Wahlrecht ist für jedes einzelne Gebäude gegeben.
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -376,14 +334,20 @@ a) Schuldzinsen
 Abzugsfähig sind Schuldzinsen, einschliesslich der Baukreditzinsen, sofern
 deren Bezahlung wahrscheinlich ist. *
 Art. 27
+1
 
 b) Renten und Unterhaltsleistungen (Art. 35 lit. b und c StG)
 
-1
-
 Massgebend ist der Zeitpunkt der effektiven Bezahlung durch die Person,
 welche die Rente oder die Unterhaltsbeiträge schuldet.
+
+6
+
+Ausserrhodische Gesetzessammlung
+
 Art. 28
+
+621.111
 
 c) Mitarbeit des Ehegatten (Art. 35 lit. h StG)
 
@@ -414,29 +378,7 @@ b)
 Präventivmassnahmen;
 die Kosten der Haushaltsführung durch Dritte.
 
-Art. 30 *
-
-…
-7
-
-621.111
-
-Ausserrhodische Gesetzessammlung
-
-Art. 30a * f) Ausbildungskosten (Art. 38 Abs. 1 StG)
-1
-
-Übersteigen die Ausbildungskosten der Kinder im Jahr der Beendigung der
-Ausbildung Fr. 2000.–, können die Mehrkosten unabhängig von der Gewährung des Kinderabzuges geltend gemacht werden, sofern die steuerpflichtige Person diese Kosten selber trägt.
-Art. 30b * Teilsatzverfahren (Art. 39 Abs. 4 StG) *
-1
-
-…*
-
-2
-
-…*
-
+Art. 30–30b * … *
 Art. 30c * Vereinfachtes Abrechnungsverfahren (Art. 39b StG) *
 1
 
@@ -449,6 +391,17 @@ Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHV-Ausgleichskasse ge
 
 Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung über die
 Alters- und Hinterlassenenversicherung1) über das vereinfachte Abrechnungsverfahren sinngemäss.
+
+1)
+
+AHVV (SR 831.101)
+
+7
+
+621.111
+
+Ausserrhodische Gesetzessammlung
+
 4
 
 Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht bezahlt,
@@ -467,17 +420,6 @@ Art. 100 Abs. 3 und Art. 104 StG werden nicht angewendet.
 7
 
 Die Aufteilung der Steuererträge erfolgt analog der allgemeinen Quellensteuer.
-
-1)
-
-8
-
-AHVV (SR 831.101)
-
-Ausserrhodische Gesetzessammlung
-
-621.111
-
 Art. 30d * Liquidationsgewinn mit Vorsorgecharakter (Art. 41a StG)
 1
 
@@ -505,6 +447,13 @@ Art. 31a * Bewertung von Mitarbeiterbeteiligungen (Art. 46a StG) *
 1
 
 Bei gesperrten Mitarbeiteraktien ist die Sperrfrist analog der Einkommenssteuer zu berücksichtigen. *
+
+8
+
+Ausserrhodische Gesetzessammlung
+
+621.111
+
 2
 
 Mitarbeiteraktien mit Rückgabepflicht sind bis zur Rückgabe bzw. zum
@@ -522,13 +471,7 @@ Landwirtschaftliche Grundstücke (Art. 48 StG)
 
 Bei Grundstücken, die gemäss rechtskräftigem Zonenplan in der Bauzone
 liegen sowie bei Grundstücken, die der Kapitalanlage dienen, wird der Verkehrswert angemessen berücksichtigt.
-
-9
-
-621.111
 Art. 33
-
-Ausserrhodische Gesetzessammlung
 
 Steuerfreies Vermögen (Art. 50 StG)
 
@@ -561,6 +504,12 @@ gilt auch bei Aufnahme oder Aufgabe der Erwerbstätigkeit oder bei einer Änderu
 2
 
 Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen Umfang für die Bemessung des für die Steuerperiode massgeblichen Einkommens herangezogen.
+9
+
+621.111
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des
@@ -577,13 +526,7 @@ Die ordentlichen Gewinne eines Geschäftsjahres, das zwölf oder mehr Monate umf
 
 Bei Verlusten erfolgt keine Umrechnung.
 
-10
-
-Ausserrhodische Gesetzessammlung
-
 Art. 35
-
-621.111
 
 Vermögensanfall von Todes wegen (Art. 55 StG)
 
@@ -620,9 +563,15 @@ Die Vorschriften zur Steuerpflicht natürlicher Personen werden sinngemäss
 angewendet.
 Art. 39 *
 
+10
+
 …
 
+Ausserrhodische Gesetzessammlung
+
 Art. 40
+
+621.111
 
 Ausnahmen von der Steuerpflicht (Art. 66 StG)
 
@@ -642,17 +591,63 @@ Art. 41
 Antrag der Gemeinde (Art. 67 StG)
 
 Die Vorschriften zur Einkommenssteuer werden sinngemäss angewendet.
+
+B. Gewinnsteuer
+
+(1.2.2.)
+
+Art. 41a * Eintritt Patentbox mit Verrechnung (Art. 69a Abs. 4 StG)
+1
+
+Bei Eintritt in die Patentbox mit Verrechnung erfolgt die ermässigte Besteuerung, soweit der Reingewinn aus Patenten und vergleichbaren Rechten den gesamten Hinzurechnungsbetrag nach Art. 69a Abs. 3 StG übersteigt.
+2
+
+Ein nicht verrechneter Betrag wird zum steuerbaren Reingewinn hinzugerechnet:
+a)
+
+b)
+c)
+
+per Wegzugsdatum, wenn die steuerpflichtige Person die Patentbox
+innert fünf Jahren seit Eintritt in einen Kanton mit abweichender Eintrittsbesteuerung oder in das Ausland verlegt;
+am Ende des fünften Jahres nach Eintritt in die Patentbox;
+jederzeit auf Verlangen der steuerpflichtigen Person.
+
+3
+
+Im Umfang des nach Abs. 2 hinzugerechneten Betrags ist eine versteuerte
+stille Reserve zu bilden.
+
 11
 
 621.111
 
 Ausserrhodische Gesetzessammlung
 
-B. Gewinnsteuer
-Art. 42
+Art. 41b * Entlastungsbegrenzung (Art. 70b StG)
 1
 
-(1.2.2.)
+Übersteigen die steuerlichen Ermässigungen die gesetzliche Entlastungsbegrenzung, sind sie in folgender Reihenfolge zu kürzen:
+1.
+2.
+3.
+
+Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
+(Art. 70a StG);
+Abschreibungen auf aufgedeckten stillen Reserven
+(Art. 285e Abs. 4 StG);
+Ermässigung des Reingewinns aus Patenten und vergleichbaren
+Rechten (Art. 69a StG).
+
+Art. 41c * Sofortabschreibungen (Art. 73 Abs. 1 lit. a StG)
+1
+
+Über die eingetretene Wertverminderung hinausgehende Abschreibungen
+werden unter der Voraussetzung zugelassen, dass die Steuervorteile, die
+der steuerpflichtigen Person aus der zeitlichen Vorverschiebung der
+Abschreibungen erwachsen, durch einen gleichwertigen Zuschlag zum steuerbaren Reingewinn ausgeglichen werden.
+Art. 42
+1
 
 Ersatzbeschaffung (Art. 74 StG)
 
@@ -666,8 +661,13 @@ Interkommunale Steuerausscheidung (Art. 85 und 91, 96 StG)
 
 Besteht die Steuerpflicht einer juristischen Person in mehreren Gemeinden
 des Kantons, wird zwischen den beteiligten Gemeinden eine Steuerausscheidung vorgenommen, sofern *
-a) * der auf die Gemeinde entfallende Anteil am steuerbaren Gewinn grösser als Fr. 1 500.– ist oder
-b) * der auf die Gemeinde entfallende Anteil am steuerbaren Kapital grösser als Fr. 100 000.– ist.
+a) *
+b) *
+
+der auf die Gemeinde entfallende Anteil am steuerbaren Gewinn
+grösser als Fr. 1 500.– ist oder
+der auf die Gemeinde entfallende Anteil am steuerbaren Kapital grösser als Fr. 100 000.– ist.
+
 2
 
 Die Steuerausscheidung durch die Kantonale Steuerverwaltung erfolgt
@@ -680,10 +680,16 @@ Verbot der interkantonalen Doppelbesteuerung.
 4
 
 Die Mindeststeuer auf dem Kapital nach Art. 90 StG wird dem Hauptsteuerdomizil zugewiesen. *
+
+12
+
+Ausserrhodische Gesetzessammlung
+
 3. Quellensteuer
 A. Arbeitnehmerinnen und Arbeitnehmer *
 Art. 44 *
 
+621.111
 (1.3.)
 
 (1.3.1.)
@@ -694,14 +700,9 @@ Tarifarten (Art. 99 Abs. 1, 101, 107 StG) *
 
 Für den Steuerabzug an der Quelle werden die folgenden Tarifcodes den
 nachstehend aufgeführten Arbeitnehmerinnen und Arbeitnehmern zugewiesen: *
-a) * Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die nicht mit Kindern oder
-unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
-b) * Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebenden
-Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist;
-12
+a) *
 
-Ausserrhodische Gesetzessammlung
-
+b) *
 c) *
 d) *
 
@@ -710,6 +711,27 @@ f) *
 
 g) *
 
+Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die nicht mit Kindern
+oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebenden
+Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist;
+Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebenden
+Ehegatten, bei welchen beide Ehegatten erwerbstätig sind;
+Tarifcode D: 1. Personen, die eine Nebenerwerbstätigkeit ausüben,
+für die Nebenerwerbseinkünfte; 2. Personen, für die vom Versicherer
+bezahlten Ersatzeinkünfte, die neben dem ordentlichen Erwerbseinkommen oder nicht nach Massgabe des versicherten Verdienstes
+ausgerichtet werden;
+Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren
+nach Art. 39b StG besteuert werden;
+Tarifcode F: Grenzgängerinnen und Grenzgängern nach der Vereinbarung vom 3. Oktober 1974 zwischen der Schweiz und Italien über
+die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen
+Grenzgemeinde leben und deren Ehemann oder Ehefrau ausserhalb
+der Schweiz erwerbstätig ist;
+Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+
+13
+
+621.111
 h) *
 
 i) *
@@ -718,28 +740,15 @@ k) *
 l) *
 2
 
-621.111
+Ausserrhodische Gesetzessammlung
 
-Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebenden
-Ehegatten, bei welchen beide Ehegatten erwerbstätig sind;
-Tarifcode D: 1. Personen, die eine Nebenerwerbstätigkeit ausüben, für
-die Nebenerwerbseinkünfte; 2. Personen, für die vom Versicherer bezahlten Ersatzeinkünfte, die neben dem ordentlichen Erwerbseinkommen oder nicht nach Massgabe des versicherten Verdienstes ausgerichtet werden;
-Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren
-nach Art. 39b StG besteuert werden;
-Tarifcode F: Grenzgängerinnen und Grenzgängern nach der Vereinbarung vom 3. Oktober 1974 zwischen der Schweiz und Italien über die
-Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen Grenzgemeinde leben und deren Ehemann oder Ehefrau ausserhalb der
-Schweiz erwerbstätig ist;
-Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben
-und deren Unterhalt zur Hauptsache bestreiten;
 Tarifcode L: Grenzgängerinnen und Grenzgängern nach dem Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der
 Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen
-und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
-Tarifcode M: Grenzgängerinnen und Grenzgängern nach dem DBA-D,
-welche die Voraussetzungen für den Tarifcode B erfüllen;
-Tarifcode N: Grenzgängerinnen und Grenzgängern nach dem DBA-D,
-welche die Voraussetzungen für den Tarifcode C erfüllen;
-Tarifcode O: Grenzgängerinnen und Grenzgängern nach dem DBA-D,
-welche die Voraussetzungen für den Tarifcode D erfüllen;
+und vom Vermögen (DBA-D), welche die Voraussetzungen für den
+Tarifcode A erfüllen;
+Tarifcode M: Grenzgängerinnen und Grenzgängern nach dem DBAD, welche die Voraussetzungen für den Tarifcode B erfüllen;
+Tarifcode N: Grenzgängerinnen und Grenzgängern nach dem DBAD, welche die Voraussetzungen für den Tarifcode C erfüllen;
+Tarifcode O: Grenzgängerinnen und Grenzgängern nach dem DBAD, welche die Voraussetzungen für den Tarifcode D erfüllen;
 Tarifcode P: Grenzgängerinnen und Grenzgängern nach dem DBA-D,
 welche die Voraussetzungen für den Tarifcode H erfüllen.
 
@@ -749,13 +758,7 @@ In den Fällen nach Abs. 1 lit. d beträgt der Steuersatz 9 Prozent. *
 
 Als Nebenerwerb gemäss Abs. 1 lit. d gelten sämtliche Erwerbstätigkeiten,
 welche eine quellensteuerpflichtige Person neben einer Haupterwerbstätigkeit ausübt. Als Haupterwerb gilt die Tätigkeit, bei welcher das grösste Bruttoeinkommen erzielt wird. *
-
-13
-
-621.111
 Art. 45
-
-Ausserrhodische Gesetzessammlung
 
 Feuerwehrersatzabgabe (Art. 99 Abs. 2 StG)
 
@@ -776,6 +779,13 @@ die nicht in den Tarifen berücksichtigt sind, einreichen. In diesen Fällen erf
 Auf Gesuch von steuerpflichtigen Personen nach Art. 44 Abs. 1 mit dem
 Tarifcode A, B, C oder H, die Unterhaltsbeiträge leisten, kann die Kantonale
 Steuerverwaltung zur Milderung von Härtefällen bei der Anwendung der Tarife Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen. *
+
+14
+
+Ausserrhodische Gesetzessammlung
+
+621.111
+
 3
 
 Wurden Unterhaltsbeiträge bei der Anwendung der Tarife nach Absatz 2
@@ -802,14 +812,7 @@ nach Art. 104 StG veranlagt. *
 Das Begehren um nachträgliche Gewährung von Abzügen kann bis Ende
 März des auf die Fälligkeit der Leistung folgenden Kalenderjahres schriftlich
 bei der Kantonalen Steuerverwaltung eingereicht werden. *
-
-14
-
-Ausserrhodische Gesetzessammlung
-
 Art. 48
-
-621.111
 
 Nachträgliche ordentliche Veranlagung (Art. 104 Abs. 1 StG)
 
@@ -824,6 +827,8 @@ C. Gemeinsame Bestimmungen *
 Art. 49
 1
 
+(1.3.2.)
+
 Abrechnungsperiode (Art. 115, 178 StG)
 
 Die Abrechnungsperiode beträgt:
@@ -831,14 +836,17 @@ Die Abrechnungsperiode beträgt:
 a)
 b)
 c)
-2
-
-(1.3.2.)
 
 drei Kalendermonate für Arbeitgeber mit weniger als zehn quellensteuerpflichtigen Arbeitnehmerinnen oder Arbeitnehmern;
 sechs Kalendermonate für Hypothekarschuldner;
-ein Kalenderjahr für juristische Personen bezüglich der Leistungen, die
-deren Organen ausgerichtet werden.
+ein Kalenderjahr für juristische Personen bezüglich der Leistungen,
+die deren Organen ausgerichtet werden.
+15
+
+621.111
+2
+
+Ausserrhodische Gesetzessammlung
 
 In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
 
@@ -858,13 +866,6 @@ von 1 Prozent des abgelieferten Steuerbetrages. *
 Für Kapitalleistungen, Leistungen an Organe juristischer Personen und
 geldwerten Vorteilen aus Mitarbeiterbeteiligungen beträgt die Bezugsprovision 1 Prozent des abgelieferten Steuerbetrages, jedoch höchstens Fr. 50.–
 pro steuerbare Leistung. *
-
-15
-
-621.111
-
-Ausserrhodische Gesetzessammlung
-
 4. Grundstückgewinnsteuer
 Art. 51
 
@@ -904,27 +905,28 @@ lassen. *
 
 …*
 
-Art. 52a * Erwerbspreis (Art. 128 Abs. 1 StG)
-1
-
-Bei einer vorgängigen Überführung der Liegenschaft vom Geschäftsvermögen in das Privatvermögen gilt als Kaufpreis der Überführungswert.
-5. Erbschafts- und Schenkungssteuer
-Art. 53
-1
-
-(1.5.)
-
-Gemischte Schenkung (Art. 136 StG)
-
-Eine gemischte Schenkung liegt vor, wenn die Gegenleistung die Leistung
-wertmässig um mehr als 20 Prozent übersteigt. Bei Grundstücken wird auf
-den amtlichen Verkehrswert abgestellt.
 16
 
 Ausserrhodische Gesetzessammlung
 
 621.111
 
+Art. 52a * Erwerbspreis (Art. 128 Abs. 1 StG)
+1
+
+Bei einer vorgängigen Überführung der Liegenschaft vom Geschäftsvermögen in das Privatvermögen gilt als Kaufpreis der Überführungswert.
+5. Erbschafts- und Schenkungssteuer
+Art. 53
+
+(1.5.)
+
+Gemischte Schenkung (Art. 136 StG)
+
+1
+
+Eine gemischte Schenkung liegt vor, wenn die Gegenleistung die Leistung
+wertmässig um mehr als 20 Prozent übersteigt. Bei Grundstücken wird auf
+den amtlichen Verkehrswert abgestellt.
 2
 
 Die steuerpflichtige Person oder die Kantonale Steuerverwaltung können
@@ -948,7 +950,7 @@ Kostentragung der Datenübernahme (Art. 150 Abs. 2 StG)
 
 1
 
-Die Kosten der Datenübernahmen von den Gemeinden werden diesen belastet, sofern die Weisungen der Kantonalen Steuerverwaltung nicht eingehalten werden. Die Staatssteuerkommission legt kostendeckende Fallpauschalen fest.
+Die Kosten der Datenübernahmen von den Gemeinden werden diesen belastet, sofern die Weisungen der Kantonalen Steuerverwaltung nicht eingehalten werden. *
 Art. 56
 1
 
@@ -960,6 +962,13 @@ Zuständigkeit (Art. 150 Abs. 2 und 3 StG)
 
 Die Kantonale Steuerverwaltung vertritt den Kanton bei Inkassoaufgaben in
 Sachen Verlustscheine vor Gericht. *
+
+17
+
+621.111
+
+Ausserrhodische Gesetzessammlung
+
 B. Allgemeine Verfahrensgrundsätze
 Art. 57 *
 
@@ -972,13 +981,7 @@ Art. 57a * Auskünfte aus Steuerakten (Art. 153 Abs. 3 StG)
 
 Das Departement kann für bestimmte Auskünfte generelle Ermächtigungen
 erteilen.
-
-17
-
-621.111
 Art. 58
-
-Ausserrhodische Gesetzessammlung
 
 Meldepflichten (Art. 154 StG)
 
@@ -990,16 +993,19 @@ Die zuständigen Verwaltungsbehörden melden der Kantonalen Steuerverwaltung une
 Insbesondere melden unverzüglich:
 
 a)
+b)
+c)
+d) *
+
+e)
 
 die Einwohnerämter alle Veränderungen insbesondere im Einwohnerbestand, jeden Zu- und Wegzug sowie jede Adressänderung;
-b)
 die Grundbuchämter jede Handänderung und Schätzung von Grundstücken;
-c)
 das Handelsregisteramt jede Eintragung und Löschung im Handelsregister;
-d) * das Amt für Inneres und das Amt für Wirtschaft und Arbeit alle Bewilligungen, die sie für die Ausübung einer Erwerbstätigkeit, deren Abgeltung dem Steuerbezug an der Quelle unterliegt, erteilen;
-e)
+das Amt für Inneres und das Amt für Wirtschaft und Arbeit alle Bewilligungen, die sie für die Ausübung einer Erwerbstätigkeit, deren Abgeltung dem Steuerbezug an der Quelle unterliegt, erteilen;
 alle Amtsstellen von Staat und Gemeinden alle Tatsachen, die Anlass
 für die Einleitung eines Nachsteuerverfahrens bilden können.
+
 Art. 59
 1
 
@@ -1274,11 +1280,13 @@ d)
 prozentualen Abnahmen der Warenlagerreserven im Verhältnis zum
 Inventarwert; bei absoluten Abnahmen der Warenlagerreserven nur
 dann, wenn sie nicht betrieblich bedingt sind;
-prozentualen Abnahmen des Delkredere im Verhältnis zu den Forderungen; bei absoluten Abnahmen des Delkrederes nur dann, wenn sie
-durch eine Teilliquidation hervorgerufen werden;
+prozentualen Abnahmen des Delkredere im Verhältnis zu den Forderungen; bei absoluten Abnahmen des Delkrederes nur dann, wenn
+sie durch eine Teilliquidation hervorgerufen werden;
 Veränderungen der bisherigen Abschreibungs- und Rückstellungspraxis,in jedem Fall aber bei Unterlassung der betriebsnotwendigen
 Abschreibungen oder Rückstellungen;
-Zuwendungen an die Einrichtungen der beruflichen Vorsorge zu Gunsten des eigenen Personals, welche weniger als die ordentlichen Arbeitgeberinnen- oder Arbeitgeberbeiträge betragen.
+Zuwendungen an die Einrichtungen der beruflichen Vorsorge zu
+Gunsten des eigenen Personals, welche weniger als die ordentlichen
+Arbeitgeberinnen- oder Arbeitgeberbeiträge betragen.
 
 Art. 75
 
@@ -1924,6 +1932,18 @@ Beschluss
 19.02.2019
 19.02.2019
 19.02.2019
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
+11.02.2020
 
 Inkrafttreten
 01.01.2019
@@ -1935,6 +1955,18 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. 37
@@ -1946,6 +1978,18 @@ Art. 67 Abs. 1
 Art. 67a
 Art. 68
 Art. 70a
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 13
+Art. 19 Abs. 2
+Art. 22a
+Art. 30a
+Art. 30b
+Art. 41a
+Art. 41b
+Art. 41c
+Art. 55 Abs. 1
 
 Änderung
 aufgehoben
@@ -1957,6 +2001,18 @@ aufgehoben
 Titel geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 621.111
 Lf. Nr. / Abl.
@@ -1969,6 +2025,18 @@ Lf. Nr. / Abl.
 1375 / 2019, S. 228
 1375 / 2019, S. 228
 1375 / 2019, S. 228
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
 
 27
 
@@ -1986,10 +2054,14 @@ Art. 4
 Art. 6
 Art. 9
 Art. 9a
+Art. 11 Abs. 1
 Art. 11 Abs. 2
+Art. 11 Abs. 2
+Art. 11 Abs. 3
 Art. 11 Abs. 3
 Art. 11a
 Art. 12
+Art. 13
 Art. 14
 Art. 14 Abs. 1
 Art. 15 Abs. 1
@@ -1998,11 +2070,13 @@ Art. 15 Abs. 1, b)
 Art. 15 Abs. 2
 Art. 15 Abs. 3
 Art. 17 Abs. 2
+Art. 19 Abs. 2
 Art. 20
 Art. 20
 Art. 20 Abs. 1
 Art. 21
 Art. 22
+Art. 22a
 Art. 23
 Art. 25 Abs. 3
 Art. 25 Abs. 4
@@ -2013,20 +2087,14 @@ Art. 29
 Art. 30
 Art. 30
 Art. 30a
+Art. 30a
+Art. 30b
 Art. 30b
 Art. 30b
 Art. 30b Abs. 1
 Art. 30b Abs. 2
 Art. 30c
 Art. 30c
-Art. 30d
-Art. 31 Abs. 1
-Art. 31 Abs. 2
-Art. 31 Abs. 2
-Art. 31 Abs. 3
-Art. 31a
-Art. 31a
-Art. 31a Abs. 1
 
 28
 
@@ -2039,10 +2107,14 @@ Beschluss
 19.02.2019
 04.12.2012
 08.12.2009
+11.02.2020
 04.12.2007
+11.02.2020
 04.12.2007
+11.02.2020
 08.12.2009
 15.12.2015
+11.02.2020
 04.12.2012
 04.12.2012
 19.02.2019
@@ -2051,11 +2123,13 @@ Beschluss
 19.02.2019
 19.02.2019
 19.02.2019
+11.02.2020
 15.12.2015
 20.12.2016
 15.12.2015
 04.12.2012
 15.12.2015
+11.02.2020
 21.12.2004
 03.02.2009
 03.02.2009
@@ -2066,20 +2140,14 @@ Beschluss
 21.12.2004
 04.12.2012
 04.12.2007
+11.02.2020
 04.12.2007
 04.12.2012
+11.02.2020
 10.03.2015
 04.12.2012
 04.12.2007
 17.12.2013
-04.12.2012
-10.03.2015
-26.05.2009
-10.03.2015
-10.03.2015
-04.12.2007
-04.12.2012
-04.12.2012
 
 Inkrafttreten
 01.01.2019
@@ -2090,10 +2158,14 @@ Inkrafttreten
 01.01.2019
 01.01.2013
 01.01.2010
+01.01.2020
 01.01.2008
+01.01.2020
 01.01.2008
+01.01.2020
 01.01.2010
 01.01.2016
+01.01.2020
 01.01.2013
 01.01.2013
 01.01.2019
@@ -2102,11 +2174,13 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 01.01.2016
 01.01.2017
 01.01.2016
 01.01.2013
 01.01.2016
+01.01.2020
 01.01.2005
 01.01.2009
 01.01.2009
@@ -2117,20 +2191,14 @@ Inkrafttreten
 01.01.2005
 01.01.2013
 01.01.2008
+01.01.2020
 01.01.2008
 01.01.2013
+01.01.2020
 13.03.2015
 01.01.2013
 01.01.2008
 01.01.2014
-01.01.2013
-13.03.2015
-26.05.2009
-13.03.2015
-13.03.2015
-01.01.2008
-01.01.2013
-01.01.2013
 
 Änderung
 aufgehoben
@@ -2141,9 +2209,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+aufgehoben
 aufgehoben
 Titel geändert
 aufgehoben
@@ -2153,11 +2225,13 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
 Titel geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 totalrevidiert
 aufgehoben
 eingefügt
@@ -2168,20 +2242,14 @@ totalrevidiert
 totalrevidiert
 aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 Titel geändert
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
 Titel geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
 
 Lf. Nr. / Abl.
 1375 / 2019, S. 228
@@ -2192,10 +2260,14 @@ Lf. Nr. / Abl.
 1375 / 2019, S. 228
 1244 / 2012, S. 1468
 1124 / 2009, S. 1638
+1392 / 2020, S. 180
 1047 / 2007, S. 1305
+1392 / 2020, S. 180
 1047 / 2007, S. 1305
+1392 / 2020, S. 180
 1124 / 2009, S. 1638
 1298 / 2015, S. 1475
+1392 / 2020, S. 180
 1244 / 2012, S. 1468
 1244 / 2012, S. 1468
 1375 / 2019, S. 228
@@ -2204,11 +2276,13 @@ Lf. Nr. / Abl.
 1375 / 2019, S. 228
 1375 / 2019, S. 228
 1375 / 2019, S. 228
+1392 / 2020, S. 180
 1298 / 2015, S. 1475
 1331 / 2016, S. 1719
 1298 / 2015, S. 1475
 1244 / 2012, S. 1468
 1298 / 2015, S. 1475
+1392 / 2020, S. 180
 895 / 2004, S. 1144
 1101 / 2009, S. 157
 1101 / 2009, S. 157
@@ -2219,28 +2293,33 @@ Lf. Nr. / Abl.
 895 / 2004, S. 1144
 1244 / 2012, S. 1468
 1047 / 2007, S. 1305
+1392 / 2020, S. 180
 1047 / 2007, S. 1305
 1244 / 2012, S. 1468
+1392 / 2020, S. 180
 1284 / 2015, S. 297
 1244 / 2012, S. 1468
 1047 / 2007, S. 1305
 1264 / 2013, S. 1436
-1244 / 2012, S. 1468
-1284 / 2015, S. 297
-1113 / 2009, S. 716
-1284 / 2015, S. 297
-1284 / 2015, S. 297
-1047 / 2007, S. 1305
-1244 / 2012, S. 1468
-1244 / 2012, S. 1468
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 30d
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 31a
+Art. 31a
+Art. 31a Abs. 1
 Art. 31a Abs. 2
 Art. 31b
 Art. 37
 Art. 39
+Art. 41a
+Art. 41b
+Art. 41c
 Art. 43 Abs. 1
 Art. 43 Abs. 1, a)
 Art. 43 Abs. 1, b)
@@ -2280,23 +2359,23 @@ Art. 50 Abs. 1
 Art. 50 Abs. 2
 Art. 52 Abs. 1
 Art. 52 Abs. 2
-Art. 52 Abs. 3
-Art. 52a
-Art. 56 Abs. 1
-Art. 56 Abs. 2
-Art. 57
-Art. 57a
-Art. 58 Abs. 2, d)
-Art. 59a
-Art. 60
-Art. 60a
-Art. 62
 
 Beschluss
 04.12.2012
+10.03.2015
+26.05.2009
+10.03.2015
+10.03.2015
+04.12.2007
+04.12.2012
+04.12.2012
+04.12.2012
 04.12.2012
 19.02.2019
 19.02.2019
+11.02.2020
+11.02.2020
+11.02.2020
 20.12.2016
 20.12.2016
 20.12.2016
@@ -2336,23 +2415,23 @@ Beschluss
 15.12.2015
 21.12.2004
 08.12.2009
-21.12.2004
-08.12.2009
-19.02.2019
-08.12.2009
-08.12.2009
-04.12.2012
-27.09.2016
-20.12.2016
-19.02.2019
-15.12.2015
-19.12.2000
 
 Inkrafttreten
 01.01.2013
+13.03.2015
+26.05.2009
+13.03.2015
+13.03.2015
+01.01.2008
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2392,23 +2471,23 @@ Inkrafttreten
 01.01.2016
 01.01.2005
 01.01.2010
-01.01.2005
-01.01.2010
-01.01.2019
-01.01.2010
-01.01.2010
-01.01.2013
-30.09.2016
-01.01.2017
-01.01.2019
-01.01.2016
-01.01.2001
 
 Änderung
 eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -2448,24 +2527,24 @@ geändert
 eingefügt
 geändert
 geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
-totalrevidiert
 
 621.111
 Lf. Nr. / Abl.
 1244 / 2012, S. 1468
+1284 / 2015, S. 297
+1113 / 2009, S. 716
+1284 / 2015, S. 297
+1284 / 2015, S. 297
+1047 / 2007, S. 1305
+1244 / 2012, S. 1468
+1244 / 2012, S. 1468
+1244 / 2012, S. 1468
 1244 / 2012, S. 1468
 1375 / 2019, S. 228
 1375 / 2019, S. 228
+1392 / 2020, S. 180
+1392 / 2020, S. 180
+1392 / 2020, S. 180
 1331 / 2016, S. 1719
 1331 / 2016, S. 1719
 1331 / 2016, S. 1719
@@ -2505,22 +2584,23 @@ Lf. Nr. / Abl.
 1298 / 2015, S. 1475
 895 / 2004, S. 1144
 1124 / 2009, S. 1638
-895 / 2004, S. 1144
-1124 / 2009, S. 1638
-1375 / 2019, S. 228
-1124 / 2009, S. 1638
-1124 / 2009, S. 1638
-1244 / 2012, S. 1468
-1321 / 2016, S. 1332
-1331 / 2016, S. 1719
-1375 / 2019, S. 228
-1298 / 2015, S. 1475
-744 / 2000, S. 952
 
 29
 
 621.111
 Element
+Art. 52 Abs. 3
+Art. 52a
+Art. 55 Abs. 1
+Art. 56 Abs. 1
+Art. 56 Abs. 2
+Art. 57
+Art. 57a
+Art. 58 Abs. 2, d)
+Art. 59a
+Art. 60
+Art. 60a
+Art. 62
 Art. 63
 Art. 67 Abs. 1
 Art. 67 Abs. 3
@@ -2537,6 +2617,18 @@ Ausserrhodische Gesetzessammlung
 
 Beschluss
 21.12.2004
+08.12.2009
+11.02.2020
+19.02.2019
+08.12.2009
+08.12.2009
+04.12.2012
+27.09.2016
+20.12.2016
+19.02.2019
+15.12.2015
+19.12.2000
+21.12.2004
 19.02.2019
 15.12.2015
 04.12.2007
@@ -2548,6 +2640,18 @@ Beschluss
 
 Inkrafttreten
 01.01.2005
+01.01.2010
+01.01.2020
+01.01.2019
+01.01.2010
+01.01.2010
+01.01.2013
+30.09.2016
+01.01.2017
+01.01.2019
+01.01.2016
+01.01.2001
+01.01.2005
 01.01.2019
 01.01.2016
 01.01.2008
@@ -2558,6 +2662,18 @@ Inkrafttreten
 01.01.2019
 
 Änderung
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+totalrevidiert
 totalrevidiert
 aufgehoben
 eingefügt
@@ -2569,6 +2685,18 @@ eingefügt
 eingefügt
 
 Lf. Nr. / Abl.
+895 / 2004, S. 1144
+1124 / 2009, S. 1638
+1392 / 2020, S. 180
+1375 / 2019, S. 228
+1124 / 2009, S. 1638
+1124 / 2009, S. 1638
+1244 / 2012, S. 1468
+1321 / 2016, S. 1332
+1331 / 2016, S. 1719
+1375 / 2019, S. 228
+1298 / 2015, S. 1475
+744 / 2000, S. 952
 895 / 2004, S. 1144
 1375 / 2019, S. 228
 1298 / 2015, S. 1475
