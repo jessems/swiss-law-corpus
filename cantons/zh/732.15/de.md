@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.15"
 title: "Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für Endverbraucher mit Grundversorgung und Produzenten"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/131448/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/131452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23379"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ gemäss StromVG (Stromversorgungsgesetz)7 Art. 13 beanspruchen, gelten die allge
 Ausstellungen, Festanlässe usw.), bei Elektrizitätslieferungen an
 Kunden mit Eigenerzeugungsanlagen usw. können fallweise besondere Lieferbedingungen vereinbart werden. In diesen abweichenden Fällen gelten die vorliegenden allgemeinen Bedingungen und
 Preis-/Tarifstrukturen nur insoweit, als nichts Abweichendes festgesetzt oder vereinbart worden ist.
-1. 1. 19 - 103
+1. 1. 20 - 107
 
 1
 
@@ -120,7 +120,7 @@ einer Wohnung oder eines Geschäftsraums mit Angabe der
 Anschrift des Käufers inklusive der Identifikationsnummer
 gemäss Gebäude- und Wohnungsregister (GWR).
 
-1. 1. 19 - 103
+1. 1. 20 - 107
 
 3
 
@@ -170,21 +170,17 @@ Bestimmungen. Jede weitergehende Haftung ist ausgeschlossen.
 Insbesondere übernehmen die EKZ keine Haftung für mittelbaren oder unmittelbaren Schaden, der aus Spannungs- und Frequenzschwankungen, störenden Oberschwingungen im Netz sowie
 aus Unterbrechungen oder Einschränkungen der Stromabgabe
 erwächst.
-Art. 5a Datenschutz10
-5a.120 Die EKZ beschaffen und bearbeiten (nachfolgend bearbeiten
-genannt) die Personendaten des Kunden wie z. B. Kundenstammdaten, Vertragsdaten, Verbrauchsdaten, Bonität, Objektart, Gewerbeart, IBAN-Nr. und Haushaltsgrösse (nachfolgend
-Personendaten genannt) gemäss den anwendbaren datenschutzrechtlichen Bestimmungen.
-5a.217 Die EKZ bearbeiten die Personendaten für die Erfüllung ihrer
-gesetzlich umschriebenen Aufgaben, insbesondere für die Zwecke der Geschäftsanbahnung und -abwicklung in den Bereichen
-Netznutzung und Energielieferung usw. sowie für die Zwecke
-des Marketings von Produkten und Dienstleistungen der EKZ
-(wie z. B. die Bewerbung von Naturstrom und anderen Stromprodukten, Energieberatungen usw.). In diesem Zusammenhang
-können die EKZ insbesondere Bonitäts- sowie Kaufwahrscheinlichkeitswerte von Kunden für bestimmte Produkte und Dienstleistungen der EKZ bearbeiten.
-5a.3 Die EKZ können die Personendaten zu den in Art. 5a.2 genannten Zwecken insbesondere auch bei Dritten beschaffen (z. B.
-Bonitäts- und/oder Kaufwahrscheinlichkeitswerte), bzw. Dritte
-mit deren Bearbeitung beauftragen und diesen Dritten in diesem
-Zusammenhang Personendaten zur ausschliesslichen Nutzung
-für Zwecke der EKZ bekanntgeben.
+Art. 5a Datenschutz29
+5a.1 Die EKZ beschaffen und bearbeiten (nachfolgend bearbeiten genannt) die Personendaten des Kunden wie z.B. Kundenstammdaten, Vertragsdaten, Verbrauchsdaten, Objektart, Gewerbeart
+und IBAN-Nr. (nachfolgend Personendaten genannt) gemäss den
+anwendbaren datenschutzrechtlichen Bestimmungen.
+5a.2 Die EKZ bearbeiten die Personendaten für die Erfüllung ihrer
+gesetzlich umschriebenen Aufgaben, insbesondere für die Zwecke
+der Geschäftsanbahnung und -abwicklung in den Bereichen Netznutzung und Energielieferung sowie für die Zwecke des Marketings von Produkten der EKZ (wie z.B. die Bewerbung von Naturstrom und anderen Stromprodukten der Grundversorgung). In
+diesem Zusammenhang können die EKZ insbesondere Kaufwahrscheinlichkeitswerte von Kunden für bestimmte Produkte der
+EKZ bearbeiten.
+5a.3 Die EKZ können die Personendaten zu den in Art. 5a.2 genannten Zwecken insbesondere auch bei Dritten beschaffen (z.B. Kaufwahrscheinlichkeitswerte) bzw. Dritte mit deren Bearbeitung
+beauftragen und diesen Dritten in diesem Zusammenhang Personendaten zur ausschliesslichen Nutzung für Zwecke der EKZ bekanntgeben.
 
 Teil 2: Netzanschluss und Netznutzung
 Art. 6 Bewilligungen und Zulassungsanforderungen
@@ -192,7 +188,7 @@ Art. 6 Bewilligungen und Zulassungsanforderungen
 a. Der Neuanschluss einer Liegenschaft, die Änderung oder die
 Erweiterung eines bestehenden Anschlusses.
 
-1. 1. 19 - 103
+1. 1. 20 - 107
 
 5
 
@@ -275,7 +271,7 @@ Personen durch die Zuleitungen gefährdet werden könnten, so
 installieren die EKZ einen provisorischen Kabelanschluss gegen
 einen angemessenen Kostenbeitrag.
 
-1. 1. 19 - 103
+1. 1. 20 - 107
 
 7
 
@@ -359,7 +355,7 @@ bzw. der Anschlussbedingungen gemäss 6.9 verstösst und diesen auch nach mehrma
 f. Einrichtungen verwendet, die den Netzbetrieb beeinträchtigen
 (zu grosse Lasten, Netzrückwirkungen, ungleiche Phasenlasten usw.).
 
-1. 1. 19 - 103
+1. 1. 20 - 107
 
 9
 
@@ -433,7 +429,7 @@ auf die Uhrzeit.
 12.4 Die Kunden sind verpflichtet, festgestellte Unregelmässigkeiten
 der Mess- und Schaltapparate den EKZ unverzüglich zu melden.
 
-1. 1. 19 - 103
+1. 1. 20 - 107
 
 11
 
@@ -506,7 +502,7 @@ Vorjahres auf der EKZ-Homepage (www.ekz.ch). Zusätzlich
 werden die Veränderungen der Tarife und die Ursachen dafür im
 kantonalen Amtsblatt der Kantone Zürich und Zug bekannt gegeben.
 
-1. 1. 19 - 103
+1. 1. 20 - 107
 
 13
 
@@ -580,7 +576,7 @@ Produzenten erzeugte erneuerbare und nicht erneuerbare Energie nach Tarifen und/
 und der Energieverordnung5. Grundsätzlich gelten für den Anschluss und den Betrieb von Rücklieferanlagen die anerkannten
 Regeln der Technik und die Regionalen Werkvorschriften Zürich (siehe www.ekz.ch).
 
-1. 1. 19 - 103
+1. 1. 20 - 107
 
 15
 
@@ -647,7 +643,7 @@ Umverdrahtungen, fallen in die Verantwortung des Produzenten
 bzw. des Grundeigentümers, welche auch die Kosten dafür zu tragen
 haben. Gleiches gilt für sonstige Umverdrahtungen in Zusammenhang mit der Eigenverbrauchsregelung, insbesondere wenn ein Teilnehmer austreten sollte.
 
-1. 1. 19 - 103
+1. 1. 20 - 107
 
 17
 
@@ -733,6 +729,8 @@ seit 1. Januar 2019.
 seit 1. Januar 2019.
 28 Aufgehoben durch B vom 11. Juni 2018 (OS 73, 318; ABl 2018-07-06). In Kraft
 seit 1. Januar 2019.
-1. 1. 19 - 103
+29 Fassung gemäss B vom 17. September 2019 (OS 74, 573; ABl 2019-09-27). In
+Kraft seit 1. Januar 2020.
+1. 1. 20 - 107
 
 19
