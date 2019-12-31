@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/2485/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/2886/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Prämienverbilligung in der Krankenpflegeversicherung
 
 (Prämienverbilligungsverordnung, PVV)
 
-Vom 12.11.2002 (Stand 01.01.2019)
+Vom 12.11.2002 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf die §§ 2 Abs. 1, 8 Abs. 4, 8a Abs. 2, 9 Abs. 5 Bst. b, 11 Abs. 3, 13 Abs. 2 sowie 15 Abs. 1 des Einführungsgesetzes vom 25. März 1996[^1] zum Bundesgesetz über die Krankenversicherung (EG KVG),
+gestützt auf die §§ 2 Abs. 1, 8a Abs. 2, 9 Abs. 5 Bst. b, 11 Abs. 3, 13 Abs. 2 sowie 15 Abs. 1 des Einführungsgesetzes vom 25. März 1996[^1] zum Bundesgesetz über die Krankenversicherung (EG KVG), \*
 
 beschliesst:
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>2</sup> Der Kanton ersetzt der Ausgleichskasse die Aufwendungen, die ihr mit dem Vollzug der Prämienverbilligung entstehen.
 
-###### § 3 Verfahren (§ 8 Abs. 4 Satz 1 EG KVG)
+###### § 3 Verfahren \*
 
 <sup>1</sup> Die Prämienverbilligung wird anhand der Steuerveranlagung festgelegt. In Spezialfällen wird sie im Gesuchsverfahren festgelegt. \*
 
@@ -57,11 +57,23 @@ beschliesst:
 
 ###### § 5 Richtprämie (§ 8a Abs. 2 EG KVG)
 
-<sup>1</sup> Die Richtprämie beträgt: \*
+<sup>1</sup> Die Richtprämie beträgt für das Jahr 2020: \*
 
 - a. \* CHF 250.– im Monat für Erwachsene,
-- b. \* CHF 225.– im Monat für jugendliche Erwachsene,
+- b. \* CHF 225.– im Monat für junge Erwachsene,
 - c. \* CHF 115.– im Monat für Kinder.
+
+<sup>1<sup>bis</sup></sup> Sie beträgt für das Jahr 2021: \*
+
+- a. CHF 260.– im Monat für Erwachsene,
+- b. CHF 235.– im Monat für junge Erwachsene,
+- c. CHF 125.– im Monat für Kinder.
+
+<sup>1<sup>ter</sup></sup> Sie beträgt ab dem Jahr 2022: \*
+
+- a. CHF 275.– im Monat für Erwachsene,
+- b. CHF 250.– im Monat für junge Erwachsene,
+- c. CHF 135.– für Kinder.
 
 <sup>2</sup> Bei Änderungen der Richtprämien informiert der Regierungsrat die zuständige Kommission des Landrates.
 
@@ -69,7 +81,7 @@ beschliesst:
 
 <sup>1</sup> Die Auszahlung der Prämienverbilligung an den Krankenversicherer erfolgt periodisch. \*
 
-<sup>2</sup> Der Mindestbetrag für die Auszahlung der Prämienverbilligung sowie für deren Rückforderung beträgt CHF 240.– pro Berechnungseinheit und Kalenderjahr. \*
+<sup>2</sup> Für die Auszahlung der Prämienverbilligung sowie für deren Rückforderung besteht kein Mindestbetrag. \*
 
 ###### § 7 Meldepflichten
 
@@ -363,12 +375,21 @@ GS 34.0694
 | 18.12.2018 | 01.01.2019 | § 18c Abs. 1<sup>bis</sup> | eingefügt | GS 2018.083 |
 | 18.12.2018 | 01.01.2019 | § 18c Abs. 6 | eingefügt | GS 2018.083 |
 | 18.12.2018 | 01.01.2019 | § 18c Abs. 7 | eingefügt | GS 2018.083 |
+| 09.04.2019 | 01.01.2020 | § 5 Abs. 1 | geändert | GS 2021.004 |
+| 09.04.2019 | 01.01.2020 | § 5 Abs. 1, Bst. b. | geändert | GS 2021.004 |
+| 09.04.2019 | 01.01.2020 | § 5 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.004 |
+| 09.04.2019 | 01.01.2020 | § 5 Abs. 1<sup>ter</sup> | eingefügt | GS 2021.004 |
+| 12.11.2019 | 01.01.2020 | Ingress | geändert | GS 2019.061 |
+| 12.11.2019 | 01.01.2020 | § 3 | Titel geändert | GS 2019.061 |
+| 12.11.2019 | 01.01.2020 | § 6 Abs. 2 | geändert | GS 2019.061 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 12.11.2002 | 01.01.2003 | Erstfassung | GS 34.0694 |
+| Ingress | 12.11.2019 | 01.01.2020 | geändert | GS 2019.061 |
+| § 3 | 12.11.2019 | 01.01.2020 | Titel geändert | GS 2019.061 |
 | § 3 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | GS 2018.083 |
 | § 3a | 28.11.2006 | 01.01.2007 | eingefügt | GS 35.1040 |
 | § 3a Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | GS 2018.083 |
@@ -378,15 +399,20 @@ GS 34.0694
 | § 4 Abs. 3 | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.024 |
 | § 4 Abs. 4 | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.024 |
 | § 5 Abs. 1 | 20.10.2009 | 01.01.2010 | geändert | GS 36.1213 |
+| § 5 Abs. 1 | 09.04.2019 | 01.01.2020 | geändert | GS 2021.004 |
 | § 5 Abs. 1, Bst. a. | 30.09.2014 | 01.01.2015 | geändert | GS 2014.101 |
 | § 5 Abs. 1, Bst. a. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
 | § 5 Abs. 1, Bst. a. | 28.08.2018 | 01.01.2019 | geändert | GS 2018.058 |
 | § 5 Abs. 1, Bst. b. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
 | § 5 Abs. 1, Bst. b. | 28.08.2018 | 01.01.2019 | geändert | GS 2018.058 |
+| § 5 Abs. 1, Bst. b. | 09.04.2019 | 01.01.2020 | geändert | GS 2021.004 |
 | § 5 Abs. 1, Bst. c. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
 | § 5 Abs. 1, Bst. c. | 28.08.2018 | 01.01.2019 | geändert | GS 2018.058 |
+| § 5 Abs. 1<sup>bis</sup> | 09.04.2019 | 01.01.2020 | eingefügt | GS 2021.004 |
+| § 5 Abs. 1<sup>ter</sup> | 09.04.2019 | 01.01.2020 | eingefügt | GS 2021.004 |
 | § 6 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | GS 2018.083 |
 | § 6 Abs. 2 | 25.10.2005 | 01.01.2006 | geändert | GS 35.710 |
+| § 6 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | GS 2019.061 |
 | § 7 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | GS 2018.083 |
 | § 7 Abs. 1, Bst. a. | 18.12.2018 | 01.01.2019 | eingefügt | GS 2018.083 |
 | § 7 Abs. 1, Bst. b. | 18.12.2018 | 01.01.2019 | eingefügt | GS 2018.083 |
