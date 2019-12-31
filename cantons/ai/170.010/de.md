@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "170.010"
 title: "Behördenverordnung"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/2103/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/2105/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/751"
 format: "pdf"
 ---
@@ -13,8 +13,9 @@ Kanton Appenzell Innerrhoden
 
 170.010
 
-Behördenverordnung
-vom 15. Juni 1998 (Stand 1. Dezember 2014)
+Behördenverordnung *
+(BehV)
+vom 15. Juni 1998 (Stand 1. Januar 2020)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 29 der Kantonsverfassung vom 24. Wintermonat 1872, *
 beschliesst:
@@ -97,59 +98,64 @@ Entschädigungen:
 
 2. *
 
-Der Standeskommission:
-a)
-Mitglieder der Standeskommission:
-b)
-Zulage regierender Landammann1):
-Übrige Behördenmitglieder:
-a)
-Kantonsgerichtspräsident:
-b)
-Grossratspräsident:
-c)
-Präsident Erbschaftsbehörde innerer Landesteil:
-d)
-Präsident Erbschaftsbehörde äusserer Landesteil:
-e)
-Präsident Fachkommission Heimatschutz:
-f)
-Mitglieder Fachkommission Heimatschutz:
-
-Fr. 90'000.-Fr. 22'500.-Fr. 18'000.-Fr. 3'100.-Fr. 1'600.-Fr. 550.-Fr. 5'300.-Fr. 1'200.--
-
 2
+
+Der Standeskommission:
+a) *
+Mitglieder der Standeskommission
+Fr. 145'000.-b) *
+Zulage regierender Landammann1)
+Fr. 25'000.-c) *
+Zulage stillstehender Landammann
+Fr. 10'000.-Übrige Behördenmitglieder:
+a) *
+Kantonsgerichtspräsident
+Fr. 60'000.-b) *
+Grossratspräsident
+Fr. 3'100.-c) *
+Präsident Erbschaftsbehörde innerer Landesteil
+Fr. 1'600.-d) *
+Präsident Erbschaftsbehörde äusserer Landesteil
+Fr. 550.-e) *
+Präsident Fachkommission Heimatschutz
+Fr. 5'300.-f) *
+Mitglieder Fachkommission Heimatschutz
+Fr. 1'200.--
 
 …*
 
-1)
+Beginnt oder endet das Amt ausserhalb der üblichen Amtsperiode, wird die
+Entschädigung pro rata ausbezahlt. *
+3
 
-Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
+1)
 
 2
 
+Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
 Kanton Appenzell Innerrhoden
 Art. 6a *
+1
 
 170.010
 
-Sitzungsgelder und Spesen Standeskommission
+Weitere Leistungen für Standeskommission *
 
-Die Mitglieder der Standeskommission erhalten für ihre amtlichen Tätigkeiten anstelle von Sitzungsgeldern eine pauschale Entschädigung von Fr.
-7'000.-- pro Jahr. Der regierende Landammann erhält zusätzlich Fr. 2'000.-pro Jahr.
-1
+Die Mitglieder der Standeskommission erhalten keine Sitzungsgelder. *
 
 Die Mitglieder der Standeskommission erhalten für Spesen im Zusammenhang mit amtlichen Tätigkeiten innerhalb der Kantone Appenzell I.Rh.,
 Appenzell A.Rh. und St.Gallen eine pauschale Entschädigung pro Jahr
 von Fr. 5'000.--. Mitglieder aus Oberegg erhalten zusätzlich Fr. 5'000.--. Der
-regierende Landammann erhält überdies Fr. 1'000.--.
+regierende Landammann erhält überdies Fr. 1'000.--. Für amtliche Tätigkeiten ausserhalb des genannten Gebiets werden Spesen separat abgerechnet. *
 2
 
-Spesen im Zusammenhang mit amtlichen Tätigkeiten ausserhalb des genannten Gebiets werden separat abgerechnet.
+Entschädigungen und Sitzungsgelder aus funktionsbezogenen Mandaten
+gehen an die Staatskasse. *
 3
 
-Die Entschädigung für besondere Beanspruchungen richtet sich nach Art.
-8 Abs. 4.
+Stirbt ein Standeskommissionsmitglied im Amt, besteht ein Anspruch auf
+Lohnfortzahlung gemäss Personalrecht des Staatspersonals. Als Monatslohn gilt ein Zwölftel der Jahresentschädigung, im Falle eines Landammanns unter Einschluss seiner Zulage. *
 4
 
 Art. 7 *
@@ -161,9 +167,7 @@ längstens aber bis zur Erreichung des AHV-Alters, begrenzt. *
 1
 
 Sofern das gesamte jährliche Brutto-Erwerbseinkommen nach dem Austritt
-aus der Standeskommission inkl. Einkünften aus Wertschriften, Liegenschaften, Sozialversicherungen, sonstigen Leistungen und obiger Austrittsentschädigung das Eineinhalbfache der Entschädigung eines Mitgliedes der
-Standeskommission übersteigt, wird die Austrittsentschädigung um den
-übersteigenden Betrag gekürzt.
+aus der Standeskommission inklusive Einkünften aus Wertschriften, Liegenschaften, Sozialversicherungen, sonstigen Leistungen und obiger Austrittsentschädigung den Betrag von Fr. 145'000.-- übersteigt, wird die Austrittsentschädigung um den übersteigenden Betrag gekürzt. *
 2
 
 3
@@ -171,16 +175,16 @@ Standeskommission übersteigt, wird die Austrittsentschädigung um den
 Die Ausrichtung ist an folgende Bedingungen geknüpft:
 
 1.
-2.
+2. *
 
 4
 
 Der Anspruch entsteht frühestens nach acht vollen Amtsjahren als
 Mitglied der Standeskommission bis zum Rücktritt und sofern im
 Rücktrittsjahr mindestens das 50. Altersjahr erreicht wird.
-Das zurücktretende Mitglied der Standeskommission hat mündlich
-Antrag zu stellen. Die Einstufung erfolgt durch den Säckelmeister
-bzw. für den Säckelmeister durch den regierenden Landammann.
+Das zurücktretende Mitglied der Standeskommission hat Antrag zu
+stellen. Die Einstufung erfolgt durch den Säckelmeister bzw. für den
+Säckelmeister durch den regierenden Landammann.
 
 Die Auszahlung erfolgt in zwölf gleichen Monatsbeträgen.
 
@@ -190,33 +194,63 @@ Die Auszahlung erfolgt in zwölf gleichen Monatsbeträgen.
 Art. 8 *
 
 Kanton Appenzell Innerrhoden
-Sitzungsgeld
+Grosser Rat und kantonale Kommissionen *
 
-Mitglieder des Grossen Rates, der Gerichte und der kantonalen Kommissionen erhalten für amtliche Tätigkeiten wie Sitzungen, Besprechungen, Delegationen und Bereisungen ein Sitzungsgeld von Fr. 100.-- für den halben
-und Fr. 200.-- für den ganzen Tag. Das Präsidium erhält einen Zuschlag
-von Fr. 20.-- pro Halbtag. Die Standeskommission regelt das Nähere. *
+Mitglieder des Grossen Rates und der kantonalen Kommissionen erhalten
+für amtliche Tätigkeiten wie Sitzungen, Besprechungen, Delegationen und
+Bereisungen ein Sitzungsgeld von Fr. 100.-- für den halben und Fr. 200.-- für
+den ganzen Tag. *
 1
 
-Die Mitglieder der Gerichte beziehen für den halben Tag nebst den oben
-aufgeführten Sitzungsgeldern eine Entschädigung für Aktenstudium
-von Fr. 60.-- pro Halbtagssitzung.
+Das Präsidium erhält einen Zuschlag von Fr. 20.-- für jeden Halbtag, die
+Präsidien der vorberatenden Kommissionen und der Staatswirtschaftlichen
+Kommission des Grossen Rates erhalten einen solchen von Fr. 100.--. *
 2
 
-Das Gericht legt für den Referenten eine zusätzliche Entschädigung fest
-und kann in besonders aufwendigen Gerichtsfällen die Entschädigung für
-das Aktenstudium nach Abs. 2 angemessen erhöhen. *
+Für das Verfassen eines Amtsberichts erhält das verantwortliche Mitglied
+der Staatswirtschaftlichen Kommission eine Entschädigung von Fr. 100.--. *
 3
 
 Besondere Beanspruchung von Behördemitgliedern (wie Gutachtertätigkeit, Erstellung von gesetzgeberischen Entwürfen usw.) wird nach Massgabe der aufgewendeten Zeit angemessen entschädigt. Diesbezügliche Rechnungen sind vom Säckelmeister zu visieren. Ist der Rechnungssteller der
 Säckelmeister selbst, obliegt das Visumsrecht dem regierenden Landammann.
 4
 
+Art. 8a *
+
+Gerichte
+
+Mitglieder der Gerichte haben Anspruch auf Sitzungsgelder von Fr. 100.-für jeden Halbtag und von Fr. 200.-- für den ganzen Tag, einen Präsidialzuschlag von Fr. 20.-- pro Halbtag sowie auf besondere Entschädigungen
+nach Art. 8 Abs. 4.
+1
+
+Die Mitglieder der Gerichte beziehen für das Aktenstudium Fr. 100.-- pro
+Fall.
+2
+
+Die Gerichte legen für den Referenten eine zusätzliche Entschädigung fest
+und können in besonders aufwendigen Gerichtsfällen die Entschädigung für
+das Aktenstudium angemessen erhöhen.
+3
+
+Der Kantonsgerichtspräsident erhält keine Sitzungsgelder, keine Präsidialzuschläge und keine Entschädigung für das Aktenstudium.
+4
+
+Stirbt der Kantonsgerichtspräsident im Amt, besteht ein Anspruch auf
+Lohnfortzahlung gemäss Personalrecht des Staatspersonals. Als Monatslohn gilt ein Zwölftel der Jahresentschädigung.
+5
+
 Art. 9 *
 1
+
+4
 
 Ergänzende Regelungen
 
 Weitere Entschädigungen werden durch die Standeskommission geregelt.
+
+Kanton Appenzell Innerrhoden
+
+170.010
 
 Sie kann für Kommission, für die sie Wahlorgan ist, die Entschädigungen
 näher regeln. *
@@ -225,11 +259,11 @@ näher regeln. *
 Art. 10 *
 1
 
-4
-
 Inkrafttreten
 
 Dieser Beschluss tritt nach Annahme durch den Grossen Rat in Kraft.
+
+5
 
 170.010
 
@@ -486,7 +520,240 @@ geändert
 
 -
 
-5
+02.12.2019
+
+01.01.2020
+
+Erlasstitel
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6 Abs. 1, 1., a) geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6 Abs. 1, 1., b) geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6 Abs. 1, 1., c)
+
+eingefügt
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6 Abs. 1, 2., a) geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6 Abs. 1, 2., b) geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6 Abs. 1, 2., c)
+
+2019-45
+
+6
+
+geändert
+
+170.010
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+02.12.2019
+
+01.01.2020
+
+Art. 6 Abs. 1, 2., d) geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6 Abs. 1, 2., e) geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6 Abs. 1, 2., f)
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6 Abs. 3
+
+eingefügt
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6a
+
+Titel geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6a Abs. 1
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6a Abs. 2
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6a Abs. 3
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 6a Abs. 4
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 7 Abs. 2
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 7 Abs. 3, 2.
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 8
+
+Titel geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 8 Abs. 1
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 8 Abs. 2
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 8 Abs. 3
+
+geändert
+
+2019-45
+
+02.12.2019
+
+01.01.2020
+
+Art. 8a
+
+eingefügt
+
+2019-45
+
+7
 
 170.010
 
@@ -512,6 +779,16 @@ Erlass
 Erstfassung
 
 -
+
+Erlasstitel
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
 
 Ingress
 
@@ -593,6 +870,32 @@ geändert
 
 -
 
+Art. 6 Abs. 1, 1., a) 02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 6 Abs. 1, 1., b) 02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 6 Abs. 1, 1., c)
+
+02.12.2019
+
+01.01.2020
+
+eingefügt
+
+2019-45
+
 Art. 6 Abs. 1, 2.
 
 22.10.2012
@@ -613,6 +916,58 @@ geändert
 
 -
 
+Art. 6 Abs. 1, 2., a) 02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 6 Abs. 1, 2., b) 02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 6 Abs. 1, 2., c)
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 6 Abs. 1, 2., d) 02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 6 Abs. 1, 2., e) 02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 6 Abs. 1, 2., f)
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
 Art. 6 Abs. 2
 
 24.06.2013
@@ -623,6 +978,16 @@ aufgehoben
 
 -
 
+Art. 6 Abs. 3
+
+02.12.2019
+
+01.01.2020
+
+eingefügt
+
+2019-45
+
 Art. 6a
 
 03.12.2012
@@ -632,6 +997,56 @@ Art. 6a
 eingefügt
 
 -
+
+Art. 6a
+
+02.12.2019
+
+01.01.2020
+
+Titel geändert
+
+2019-45
+
+Art. 6a Abs. 1
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 6a Abs. 2
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 6a Abs. 3
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 6a Abs. 4
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
 
 Art. 7
 
@@ -653,6 +1068,21 @@ geändert
 
 -
 
+8
+
+170.010
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 7 Abs. 1
 
 03.12.2012
@@ -662,6 +1092,26 @@ Art. 7 Abs. 1
 geändert
 
 -
+
+Art. 7 Abs. 2
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 7 Abs. 3, 2.
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
 
 Art. 8
 
@@ -683,6 +1133,16 @@ geändert
 
 -
 
+Art. 8
+
+02.12.2019
+
+01.01.2020
+
+Titel geändert
+
+2019-45
+
 Art. 8 Abs. 1
 
 03.12.2012
@@ -703,6 +1163,26 @@ geändert
 
 -
 
+Art. 8 Abs. 1
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 8 Abs. 2
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
 Art. 8 Abs. 3
 
 05.12.2011
@@ -712,6 +1192,26 @@ Art. 8 Abs. 3
 geändert
 
 -
+
+Art. 8 Abs. 3
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
+
+Art. 8a
+
+02.12.2019
+
+01.01.2020
+
+eingefügt
+
+2019-45
 
 Art. 9
 
@@ -743,4 +1243,4 @@ geändert
 
 -
 
-6
+9
