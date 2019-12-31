@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "755"
 title: "Strassengesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/59749/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11304"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 Nr. 755
 Strassengesetz
 (StrG)
-vom 21. März 1995 (Stand 1. Januar 2019)
+vom 21. März 1995 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 12. April 1994 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 12. April 19941,
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -224,7 +224,9 @@ Verkehrsbedeutung geändert haben.
 
 2
 
-Für den Wegfall der Unterhaltspflicht wird keine Ablösesumme erhoben, sofern der gesetzliche Strassenunterhalt geleistet wurde. Andernfalls ist eine Ablösesumme zu bezahlen, deren Höhe im Streitfall im Verfahren gemäss Enteignungsgesetz 3 festzulegen ist.
+Für den Wegfall der Unterhaltspflicht wird keine Ablösesumme erhoben, sofern der
+gesetzliche Strassenunterhalt geleistet wurde. Andernfalls ist eine Ablösesumme zu bezahlen, deren Höhe im Streitfall im Verfahren gemäss Enteignungsgesetz3 festzulegen
+ist.
 3
 
 Hat eine Strasse jede Bedeutung verloren, so ist sie als solche aufzuheben.
@@ -404,9 +406,9 @@ ohne besondere Bewilligung benützt werden.
 
 2
 
-Der Gemeingebrauch kann im öffentlichen Interesse beschränkt oder aufgehoben werden. Im öffentlichen Interesse liegen insbesondere die Verkehrssicherheit, die Bedürfnisse des öffentlichen Verkehrs, Bau- und Unterhaltsarbeiten, die Durchführung von Veranstaltungen, der Schutz von Wohngebieten, der Natur- und Umweltschutz, der Schutz der
-Strassenanlage und die Bedürfnisse der Land- und Waldwirtschaft. Vorbehalten bleiben
-die Vorschriften des Strassenverkehrsrechts und des Zivilrechts.
+Der Gemeingebrauch kann im öffentlichen Interesse beschränkt oder aufgehoben werden. Im öffentlichen Interesse liegen insbesondere die Verkehrssicherheit, die Bedürfnisse des öffentlichen Verkehrs, Bau- und Unterhaltsarbeiten, die Durchführung von
+Veranstaltungen, der Schutz von Wohngebieten, der Natur- und Umweltschutz, der
+Schutz der Strassenanlage und die Bedürfnisse der Land- und Waldwirtschaft. Vorbehalten bleiben die Vorschriften des Strassenverkehrsrechts und des Zivilrechts.
 3
 
 Auf die Aufrechterhaltung des Gemeingebrauchs besteht kein Rechtsanspruch.
@@ -414,7 +416,7 @@ Auf die Aufrechterhaltung des Gemeingebrauchs besteht kein Rechtsanspruch.
 § 22
 
 Gesteigerter Gemeingebrauch
-Der gesteigerte Gemeingebrauch der Strasse bedarf der Bewilligung. Bewilligungsbedürftig sind insbesondere Veranstaltungen, das vorübergehende Aufstellen von Verkaufsund Informationsständen, vorübergehende Lagerplätze und Bauinstallationen.
+Der gesteigerte Gemeingebrauch der Strasse bedarf der Bewilligung. Bewilligungsbedürftig sind insbesondere Veranstaltungen, das vorübergehende Aufstellen von Verkaufs- und Informationsständen, vorübergehende Lagerplätze und Bauinstallationen.
 1
 
 2
@@ -516,8 +518,9 @@ Strassen werden von den Gemeinden in einem Reglement geregelt.
 § 26
 
 Befreiung von Gebühren und Verzicht auf Gebührenerhebung
-Für Bauten und Anlagen des öffentlichen Verkehrs sowie für Leitungen, die der Versorgung mit oder der Entsorgung von Wasser dienen, werden keine Gebühren erhoben. Für
-Leitungen thermischer Netze werden keine Gebühren erhoben, wenn die über das thermische Netz gelieferte Energie zu mindestens 50 Prozent aus erneuerbaren Energien
+Für Bauten und Anlagen des öffentlichen Verkehrs sowie für Leitungen, die der Versorgung mit oder der Entsorgung von Wasser dienen, werden keine Gebühren erhoben.
+Für Leitungen thermischer Netze werden keine Gebühren erhoben, wenn die über das
+thermische Netz gelieferte Energie zu mindestens 50 Prozent aus erneuerbaren Energien
 oder Abwärme besteht. *
 1
 
@@ -596,7 +599,8 @@ Beschädigungen und Verunreinigungen der Strassen sind zu vermeiden.
 
 2
 
-Werden Strassen über das übliche Mass hinaus verschmutzt, hat sie der Verursacher sofort zu reinigen. Kommt er dieser Verpflichtung nicht nach, kann die Strassenverwaltungsbehörde die Verunreinigung auf seine Kosten beseitigen lassen.
+Werden Strassen über das übliche Mass hinaus verschmutzt, hat sie der Verursacher
+sofort zu reinigen. Kommt er dieser Verpflichtung nicht nach, kann die Strassenverwaltungsbehörde die Verunreinigung auf seine Kosten beseitigen lassen.
 3
 
 Werden Strassen beschädigt oder durch aussergewöhnlich starken Gebrauch übermässig abgenutzt, hat der Verursacher die Kosten der Instandstellung zu übernehmen. Der
@@ -612,8 +616,9 @@ die Umleitung zu dulden.
 
 2
 
-Wird die durch die Umleitung beanspruchte Strasse beschädigt, hat derjenige den Schaden zu ersetzen, in dessen Interesse die Umleitung erfolgte. Er hat auch die durch die
-Umleitung entstehenden Mehrkosten zu tragen.
+Wird die durch die Umleitung beanspruchte Strasse beschädigt, hat derjenige den
+Schaden zu ersetzen, in dessen Interesse die Umleitung erfolgte. Er hat auch die durch
+die Umleitung entstehenden Mehrkosten zu tragen.
 
 Nr. 755
 
@@ -679,8 +684,7 @@ Nr. 755
 § 35
 
 Schutz von Wohngebieten
-Die Auswirkungen des Verkehrs sind insbesondere in Wohnquartieren gering zu halten.
-Durch planerische, bauliche und gestalterische Massnahmen ist auf eine angepasste
+Die Auswirkungen des Verkehrs sind insbesondere in Wohnquartieren gering zu halten. Durch planerische, bauliche und gestalterische Massnahmen ist auf eine angepasste
 Fahrweise hinzuwirken.
 1
 
@@ -693,8 +697,7 @@ durch ihre Ausmasse oder ihre Gestaltung das Orts- und Landschaftsbild möglichs
 
 2
 
-Die Landschaft und die Lebensräume der Tiere und Pflanzen sind im Sinn des Gesetzes
-über den Natur- und Landschaftsschutz4 zu schonen und grundsätzlich zu erhalten.
+Die Landschaft und die Lebensräume der Tiere und Pflanzen sind im Sinn des Gesetzes über den Natur- und Landschaftsschutz4 zu schonen und grundsätzlich zu erhalten.
 
 § 37
 
@@ -749,7 +752,9 @@ Zugunsten des öffentlichen Personenverkehrs sind flankierende Massnahmen zu tre
 § 40
 
 Vorübergehende Beanspruchung von privatem Grundeigentum
-Privates Grundeigentum darf für folgende vorübergehende Vorkehren beansprucht werden, sofern diese sonst nicht oder nur mit unverhältnismässigem Aufwand getroffen werden können:
+Privates Grundeigentum darf für folgende vorübergehende Vorkehren beansprucht
+werden, sofern diese sonst nicht oder nur mit unverhältnismässigem Aufwand getroffen
+werden können:
 a.
 Massnahmen zur Vorbereitung von Planung und Projektierung wie Begehungen,
 Planaufnahmen, Vermessungen, Bodenuntersuchungen und Aussteckungen,
@@ -794,8 +799,8 @@ tragen die Eigentümer der an die Strasse grenzenden Grundstücke die Kosten.
 
 2
 
-Verändert der Anstösser die Abflussverhältnisse auf seinem Grundstück, hat er dafür zu
-sorgen, dass die Strasse nicht beeinträchtigt wird.
+Verändert der Anstösser die Abflussverhältnisse auf seinem Grundstück, hat er dafür
+zu sorgen, dass die Strasse nicht beeinträchtigt wird.
 3
 
 Die Aufnahme des Wassers aus Strassenentwässerungsanlagen hat der Eigentümer des
@@ -882,8 +887,9 @@ Wird auf Verlangen von Gemeinden oder Privaten eine Ausführung beschlossen, die
 über den erforderlichen Standard hinausgeht, haben sie die Mehrkosten selber zu bezahlen.
 3
 
-Sind wegen Bauten und Anlagen, die ein grosses Verkehrsaufkommen mit sich bringen,
-wie Einkaufszentren, Parkhäuser, Industrie- und Gewerbebetriebe, Lagerhäuser, Kiesgruben, Deponien, Geschäfts- und Bürobauten, Hotels, Vergnügungszentren oder Grossüberbauungen, Kantonsstrassen zu erstellen oder zu ändern, sind die dadurch entstehenden Kosten ganz oder teilweise den Verursachern zu überbinden.
+Sind wegen Bauten und Anlagen, die ein grosses Verkehrsaufkommen mit sich bringen, wie Einkaufszentren, Parkhäuser, Industrie- und Gewerbebetriebe, Lagerhäuser,
+Kiesgruben, Deponien, Geschäfts- und Bürobauten, Hotels, Vergnügungszentren oder
+Grossüberbauungen, Kantonsstrassen zu erstellen oder zu ändern, sind die dadurch entstehenden Kosten ganz oder teilweise den Verursachern zu überbinden.
 
 3.3 Gemeindestrassen
 § 48
@@ -925,8 +931,7 @@ Nr. 755
 § 51
 
 Kosten und Beiträge
-Die Kosten für den Bau von Gemeindestrassen trägt unter Vorbehalt der nachfolgenden
-Bestimmungen die Gemeinde.
+Die Kosten für den Bau von Gemeindestrassen trägt unter Vorbehalt der nachfolgenden Bestimmungen die Gemeinde.
 1
 
 2
@@ -934,8 +939,10 @@ Bestimmungen die Gemeinde.
 Die Gemeinde kann die Kosten für den Bau von Gemeindestrassen nach dem Perimeterverfahren ganz oder teilweise den Interessierten überbinden.
 3
 
-Sind wegen Bauten und Anlagen, die ein grosses Verkehrsaufkommen mit sich bringen,
-wie Einkaufszentren, Parkhäuser, Industrie- und Gewerbebetriebe, Lagerhäuser, Kiesgruben, Deponien, Geschäfts- und Bürobauten, Hotels, Vergnügungszentren oder Grossüberbauungen, Gemeindestrassen zu erstellen oder zu ändern, sind die dadurch entstehenden Kosten ganz oder teilweise den Verursachern zu überbinden.
+Sind wegen Bauten und Anlagen, die ein grosses Verkehrsaufkommen mit sich bringen, wie Einkaufszentren, Parkhäuser, Industrie- und Gewerbebetriebe, Lagerhäuser,
+Kiesgruben, Deponien, Geschäfts- und Bürobauten, Hotels, Vergnügungszentren oder
+Grossüberbauungen, Gemeindestrassen zu erstellen oder zu ändern, sind die dadurch
+entstehenden Kosten ganz oder teilweise den Verursachern zu überbinden.
 
 § 52
 
@@ -1144,8 +1151,8 @@ innerhalb der Bauzonen Baulinien vorzusehen. Sie ist ferner befugt, ausserhalb d
 
 2
 
-Der Baulinienplan kann für Bauten und Anlagen über und unter dem Erdboden, für einzelne Stockwerke sowie für bestehende und neue Bauten und Anlagen unterschiedliche
-Baulinien festlegen. Er kann weiter vorsehen, dass an die Baulinie zu bauen ist.
+Der Baulinienplan kann für Bauten und Anlagen über und unter dem Erdboden, für
+einzelne Stockwerke sowie für bestehende und neue Bauten und Anlagen unterschiedliche Baulinien festlegen. Er kann weiter vorsehen, dass an die Baulinie zu bauen ist.
 
 § 65 *
 
@@ -1220,9 +1227,8 @@ Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3
 
 7
 
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde in den §§ 66, 98 und 111 die Bezeichnung «Verwaltungsgericht» durch
-«Kantonsgericht» ersetzt.
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 66, 98 und 111 die Bezeichnung «Verwaltungsgericht»
+durch «Kantonsgericht» ersetzt.
 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 755
@@ -1275,7 +1281,8 @@ Der Regierungsrat regelt das Nähere.
 Projektauflage, Aussteckung, Markierung
 Das Kantonsstrassenprojekt ist durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz öffentlich bekannt zu machen und zusammen mit den Beilagen öffentlich aufzulegen. Ist das Projektbewilligungsverfahren (Leitverfahren gemäss
 § 192a des Planungs- und Baugesetzes) mit weiteren Verfahren zu koordinieren, sorgt
-die Instruktionsinstanz für eine gemeinsame öffentliche Auflage aller massgebenden Unterlagen.
+die Instruktionsinstanz für eine gemeinsame öffentliche Auflage aller massgebenden
+Unterlagen.
 1
 
 22
@@ -1350,14 +1357,12 @@ Wasserbaugesetz oder nach diesem Gesetz für Kantonsstrassen durchzuführen ist.
 
 Die Gemeinde leitet allfällige Einspracheverhandlungen. *
 
-§ 71b *
+§ 71b * Projektbewilligung
+1
 
-Projektbewilligung
 Die Gemeinde entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das
 Strassenprojekt und die dagegen gerichteten öffentlich-rechtlichen Einsprachen, sobald
 die Stellungnahmen der interessierten kantonalen Stellen vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist. *
-1
-
 2
 
 Ist die Projektbewilligung mit weiteren Bewilligungen oder Verfügungen zu koordinieren, gelten die Bestimmungen der §§ 192a und 196 des Planungs- und Baugesetzes.
@@ -1415,11 +1420,11 @@ e.* …
 § 73 *
 
 Änderung und Aufhebung
-Haben sich die Verhältnisse erheblich geändert, werden die Strassen- und Baulinienpläne oder die Strassenprojekte überprüft und nötigenfalls angepasst oder aufgehoben. Die
-Strassenverwaltungsbehörde hat sie alle zehn Jahre zu überprüfen und nötigenfalls die
-Anpassung oder Aufhebung vorzubereiten. Die betroffenen Grundeigentümer und die
-Gemeinden können Antrag stellen. Das Verfahren richtet sich nach den §§ 65–66a und
-69–72.
+Haben sich die Verhältnisse erheblich geändert, werden die Strassen- und Baulinienpläne oder die Strassenprojekte überprüft und nötigenfalls angepasst oder aufgehoben.
+Die Strassenverwaltungsbehörde hat sie alle zehn Jahre zu überprüfen und nötigenfalls
+die Anpassung oder Aufhebung vorzubereiten. Die betroffenen Grundeigentümer und
+die Gemeinden können Antrag stellen. Das Verfahren richtet sich nach den §§ 65–66a
+und 69–72.
 1
 
 § 74 *
@@ -1451,8 +1456,9 @@ Nr. 755
 § 76
 
 Pflicht zur Übernahme von Grundstücken
-Wird ein Grundstück durch Baulinien so zerschnitten, dass die Überbauung der verbleibenden Grundstücksfläche verunmöglicht oder unverhältnismässig erschwert wird, kann
-der Eigentümer verlangen, dass das gesamte Grundstück gegen Entschädigung übernommen wird. Übernahmepflichtig ist der Staat bei den Kantonsstrassen und die
+Wird ein Grundstück durch Baulinien so zerschnitten, dass die Überbauung der verbleibenden Grundstücksfläche verunmöglicht oder unverhältnismässig erschwert wird,
+kann der Eigentümer verlangen, dass das gesamte Grundstück gegen Entschädigung
+übernommen wird. Übernahmepflichtig ist der Staat bei den Kantonsstrassen und die
 Gemeinde oder die zuständige Genossenschaft bei den übrigen Strassen.
 1
 
@@ -1532,8 +1538,7 @@ b.
 bei den Gemeindestrassen die Gemeinde,
 c.
 bei den Güterstrassen die Strassengenossenschaft,
-d.
-bei Privatstrassen die Grundeigentümer.
+d. * bei Privatstrassen die interessierten Grundeigentümer.
 2
 Der Unterhalt der Kantonsstrassen kann durch öffentlich-rechtlichen Vertrag an die
 Gemeinde übertragen werden. Sie wird für ihre Aufwendungen vom Staat entschädigt,
@@ -1605,7 +1610,7 @@ die Beiträge des Bundes an die Kosten der Hauptstrassen, seine weiteren werkgeb
 Beiträge nach dem Bundesgesetz über die Verwendung der zweckgebundenen Mineralölsteuer,
 b. * 65 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen
 Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige
-Schwerverkehrsabgabe 8,
+Schwerverkehrsabgabe8,
 c.
 die Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für
 Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und
@@ -1647,33 +1652,27 @@ Gemeinden
 Die Gemeinden verwenden für den Bau der Gemeindestrassen und Wege, einschliesslich der strassenbedingten Schutzmassnahmen, unter anderem folgende Mittel:
 a.
 die werkgebundenen Beiträge des Bundes nach dem Bundesgesetz über die Verwendung der zweckgebundenen Mineralölsteuer,
-b.
-10 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen
-Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige
-Schwerverkehrsabgabe,
+b. * …
 c.
 die Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für
 Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und
 Randregionen; der Regierungsrat oder, ab 3 Millionen Franken, der Kantonsrat
 legt den jeweiligen Beitrag fest, der dem Investitionskredit gemäss § 83 Absatz 2
 zur Finanzierung der im Agglomerationsprogramm enthaltenen Gemeindestrassenbauvorhaben entnommen wird,
-d.
-10 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes,
+d. * …
 e.
 die Leistungen des Kantons, von Nachbargemeinden und Privaten gemäss diesem
 Gesetz.
 2
-Die Aufteilung der Mittel gemäss den Unterabsätzen 1b und d auf die Gemeinden richtet sich nach deren Einwohnerzahl und deren Fläche. Der Regierungsrat regelt das Nähere.
+…*
 1
 
 3
 
 Die Gemeinden verwenden für den Unterhalt der Gemeindestrassen und Wege unter
-anderem die in Absatz 1b, d und e genannten Mittel.
+anderem die in Absatz 1e genannten Mittel. *
 
-§ 83b *
-
-…
+§ 83b * …
 
 Nr. 755
 
@@ -1730,8 +1729,8 @@ grössere Abstände verfügen. *
 
 Abstände von bestehenden Bauten
 An Bauten und Anlagen, die über die gesetzlichen Strassenabstände oder Baulinien
-hinausragen, dürfen unter Vorbehalt von § 88 keine baulichen Veränderungen (An-, Umund Aufbauten) vorgenommen werden. Für Isolationen gegen Wärmeverlust dürfen die
-Strassen- und Baulinienabstände unterschritten werden, sofern die für die Wärmeisolation vorgeschriebenen Mindestanforderungen erfüllt werden.
+hinausragen, dürfen unter Vorbehalt von § 88 keine baulichen Veränderungen (An-,
+Um- und Aufbauten) vorgenommen werden. Für Isolationen gegen Wärmeverlust dürfen die Strassen- und Baulinienabstände unterschritten werden, sofern die für die Wärmeisolation vorgeschriebenen Mindestanforderungen erfüllt werden.
 1
 
 § 86 *
@@ -1916,7 +1915,8 @@ d.
 
 33
 
-bereits eine genügende Erschliessung durch den öffentlichen Verkehr besteht, oder
+bereits eine genügende Erschliessung durch den öffentlichen Verkehr besteht,
+oder
 die Leistungsfähigkeit des angrenzenden Strassennetzes es erfordert, oder
 für das Ortsbild wichtige Grün- und Freiflächen zweckentfremdet würden.
 
@@ -1978,7 +1978,7 @@ Nr. 755
 Rechtsmittel
 Gegen Entscheide der Gemeinde über Grundeigentümerbeiträge (§§ 51 Abs. 2 und 3,
 57 Abs. 3 und 4 und 97) und über die Kostenverteilung bei Privatstrassen (§§ 61 und 82
-Abs. 2, 3 und 6) ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes 10 und
+Abs. 2, 3 und 6) ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes10 und
 gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. *
 1
 
@@ -2001,10 +2001,8 @@ c.
 die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes
 beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
 d.
-andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes sowie
-des Verkehrs, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder
-Heimatschutz oder Verkehrsfragen im Kanton Luzern widmen, im Rahmen ihres
-statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder des Verkehrs berührt werden,
+andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes sowie des Verkehrs, die sich statutengemäss seit fünf Jahren dem Umwelt-, Naturoder Heimatschutz oder Verkehrsfragen im Kanton Luzern widmen, im Rahmen
+ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder des Verkehrs berührt werden,
 e.
 die Beratungsstelle für behindertengerechtes Bauen im Rahmen der §§ 37 und 93
 Absatz 2,
@@ -2558,11 +2556,16 @@ Titel 4.2.4
 § 74 Abs. 1
 § 75
 § 77 Abs. 2
+§ 80 Abs. 1, d.
 § 82 Abs. 3
 § 83
 § 83 Abs. 1, b.
 § 83 Abs. 1, d.
 § 83a
+§ 83a Abs. 1, b.
+§ 83a Abs. 1, d.
+§ 83a Abs. 2
+§ 83a Abs. 3
 § 83b
 § 84 Abs. 3
 § 84 Abs. 6
@@ -2619,11 +2622,16 @@ Beschlussdatum
 19.03.2007
 19.01.2004
 10.09.2007
+18.02.2019
 19.03.2007
 10.09.2007
 12.12.2016
 12.12.2016
 10.09.2007
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
 10.09.2007
 17.06.2013
 19.03.2007
@@ -2679,11 +2687,16 @@ Inkrafttreten
 01.01.2008
 01.04.2004
 01.01.2008
+01.01.2020
 01.01.2008
 01.01.2008
 01.03.2017
 01.03.2017
 01.01.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2008
 01.01.2014
 01.01.2008
@@ -2744,6 +2757,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 aufgehoben
 geändert
 geändert
@@ -2799,11 +2817,16 @@ G 2004 107
 G 2007 108
 G 2004 107
 G 2007 342
+G 2019-017
 G 2007 108
 G 2007 342
 G 2017-027
 G 2017-027
 G 2007 342
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
 G 2007 342
 G 2013 490
 G 2007 108
@@ -3206,6 +3229,11 @@ Beschlussdatum
 30.10.2017
 30.10.2017
 04.12.2017
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
+18.02.2019
 
 41
 Inkrafttreten
@@ -3267,6 +3295,11 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 § 55 Abs. 4
@@ -3327,6 +3360,11 @@ Element
 § 96 Abs. 2
 § 96 Abs. 3
 § 26 Abs. 1
+§ 80 Abs. 1, d.
+§ 83a Abs. 1, b.
+§ 83a Abs. 1, d.
+§ 83a Abs. 2
+§ 83a Abs. 3
 
 Änderung
 geändert
@@ -3385,6 +3423,11 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 
@@ -3447,3 +3490,8 @@ G 2018-005
 G 2018-005
 G 2018-005
 G 2018-055
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
+G 2019-017
