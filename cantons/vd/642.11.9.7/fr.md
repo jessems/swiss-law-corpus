@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.9.7"
 title: "RÈGLEMENT sur le dépôt de la déclaration d'impôt des personnes physiques et des personnes morales, en particulier par voie électronique"
 lang: "fr"
-version: "2019-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/72e6f130-fb31-4f13-95d3-1f096d518408/html"
+version: "2020-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e16331b2-779a-496c-ab82-f24f96350975/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24276"
 format: "portal-html"
 ---
@@ -33,7 +33,7 @@ arrête
 
 <sup>1</sup> Le contribuable peut déposer sa déclaration d'impôt signée par courrier ou la faire parvenir par voie électronique en utilisant l'application informatique mise en place par l'Administration cantonale des impôts (ci-après : l'ACI) disponible sur le site internet de l'Etat de Vaud.
 
-<sup>2</sup> Le dépôt de la déclaration par voie électronique n'est pas possible pour les associations, fondations et autres personnes morales (art. 84 al. 1 let. b et 84 al. 2 LI), ainsi que pour les sociétés ayant leur siège hors canton.
+<sup>2</sup> ...
 
 ###### Art. 3 Quittance et envoi du résumé de la déclaration d'impôt[^3]
 
