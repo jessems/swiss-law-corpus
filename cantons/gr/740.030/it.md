@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.030"
 title: "Verordnung über die Erhebung von Ordnungsbussen bei Jagdrechtsübertretungen"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42776/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/42778/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8036"
 format: "pdf"
 ---
@@ -13,11 +13,13 @@ format: "pdf"
 
 Ordinanza sulla riscossione di multe disciplinari per
 contravvenzioni alla legislazione sulla caccia (OMDC)
-del 10 agosto 2004 (stato 1 gennaio 2011)
+del 10 agosto 2004 (stato 1 gennaio 2020)
 
 emanata dal Governo il 10 agosto 2004
 visto l'art. 47 della legge d'applicazione del Codice di diritto processuale penale
 svizzero1) e l'art. 47a della legge cantonale sulla caccia del 4 giugno 1989 2) *
+
+1. Procedura di multa disciplinare secondo il diritto cantonale *
 Art. 1 *
 Principio
 1
@@ -38,9 +40,6 @@ Rifiuto di pagare e denuncia
 1
 Gli organi di vigilanza sulla caccia sono tenuti a comunicare all'autore che egli può
 opporsi alla procedura di multa disciplinare.
-2
-Se l'autore si oppone alla procedura di multa disciplinare, si applica la procedura
-penale ordinaria.
 1)
 2)
 3)
@@ -58,8 +57,11 @@ CSC 740.000
 1
 
 740.030
-3
+2
 
+Se l'autore si oppone alla procedura di multa disciplinare, si applica la procedura
+penale ordinaria.
+3
 Se l'autore si oppone alla procedura di multa disciplinare per una delle infrazioni
 imputategli, la procedura penale ordinaria si applica a tutte le infrazioni.
 Art. 5
@@ -98,16 +100,35 @@ Registro
 L'Ufficio per la caccia e la pesca tiene un registro delle multe disciplinari conformemente all'articolo 47d capoverso 1 della legge cantonale sulla caccia1).
 2
 I dati devono essere cancellati cinque anni dopo la loro iscrizione.
-Art. 8
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 1° settembre 2004.
 
 1)
 
 2
 
 CSC 740.000
+
+740.030
+2. Procedura di multa disciplinare secondo il diritto federale *
+Art. 7a *
+Autorità competenti
+1
+Gli organi di vigilanza della caccia conformemente all'articolo 44 capoverso 1 lettera a – lettera d della legge cantonale sulla caccia 1) sono competenti per la riscossione di multe disciplinari secondo quanto previso dalla legislazione federale in materia di multe disciplinari 2).
+2
+La procedura si conforma alla legge federale sulle multe disciplinari 3).
+Art. 8
+Entrata in vigore
+1
+La presente ordinanza entra in vigore il 1° settembre 2004.
+
+1)
+2)
+3)
+
+CSC 740.000
+RS 741.03; RS 741.031
+RS 741.03
+
+3
 
 740.030
 
@@ -117,30 +138,45 @@ Decisione
 07.11.2006
 21.12.2010
 21.12.2010
+10.12.2019
+10.12.2019
+10.12.2019
+
+4
 
 Entrata in vigore
 01.09.2004
 01.01.2007
 01.01.2011
 01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elemento
 atto normativo
 Art. 3
 ingresso
 Art. 1
+Titolo 1.
+Titolo 2.
+Art. 7a
 
 Cambiamento
 prima versione
 revisione totale
 modifica
 revisione totale
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2010, 4816
 2010, 4816
-
-3
+2019-030
+2019-030
+2019-030
 
 740.030
 
@@ -148,30 +184,44 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 ingresso
+Titolo 1.
 Art. 1
 Art. 3
-
-4
+Titolo 2.
+Art. 7a
 
 Decisione
 10.08.2004
 21.12.2010
+10.12.2019
 21.12.2010
 07.11.2006
+10.12.2019
+10.12.2019
 
 Entrata in vigore
 01.09.2004
 01.01.2011
+01.01.2020
 01.01.2011
 01.01.2007
+01.01.2020
+01.01.2020
 
 Cambiamento
 prima versione
 modifica
+introduzione
 revisione totale
 revisione totale
+introduzione
+introduzione
 
 Rimando AGS
 2010, 4816
+2019-030
 2010, 4816
--
+2019-030
+2019-030
+
+5
