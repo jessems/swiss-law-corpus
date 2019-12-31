@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20190601-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 14 gennaio 2020)
+del 21 maggio 2008 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2,
@@ -146,8 +146,8 @@ b.
 sistema di riferimento planimetrico CH1903+ con quadro di riferimento planimetrico MN95.
 
 2 L’Ufficio federale di topografia stabilisce le definizioni geodetiche e disciplina i
-dettagli tecnici.
 
+dettagli tecnici.
 2
 
 Geoinformazione. O
@@ -165,7 +165,6 @@ fissi altimetrici della misurazione nazionale.
 2 Il punto di origine della misura dell’altezza è la «Pierre du Niton» a Ginevra.
 
 L’altezza di quest’ultimo è fissata a 373,60 metri.
-
 3 L’Ufficio federale di topografia disciplina i dettagli tecnici.
 
 Art. 6
@@ -179,10 +178,9 @@ namento e gestione di geodati di base sono stabiliti o autorizzati altri sistemi
 riferimento geodetici e quadri di riferimento geodetici, segnatamente di carattere
 globale o cinematico, deve essere garantita la trasformazione verso i sistemi di
 riferimento e i quadri di riferimento di cui agli articoli 4 e 5.
-
 2 L’Ufficio federale di topografia stabilisce le definizioni geodetiche e disciplina i
-dettagli tecnici.
 
+dettagli tecnici.
 Art. 7
 
 Trasformazione di altri sistemi di riferimento
@@ -222,7 +220,6 @@ Linguaggio di descrizione
 1 Il linguaggio di descrizione dei modelli di geodati deve corrispondere a una norma
 
 riconosciuta.
-
 3
 
 510.620
@@ -233,7 +230,6 @@ Organizzazione e amministrazione militare
 
 i geodati di base. A tal proposito, considera lo stato della tecnica e le normative a
 livello internazionale.
-
 3 Può essere utilizzato in maniera esclusiva un altro linguaggio di descrizione uni-
 
 camente se lo prevede un’ordinanza del Consiglio federale.
@@ -305,7 +301,6 @@ Disponibilità duratura
 1 Il servizio di cui all’articolo 8 capoverso 1 LGI conserva i geodati di base in modo
 
 da preservarli e da garantirne inalterata la qualità.
-
 2 Esso garantisce la salvaguardia dei geodati di base secondo norme riconosciute e lo
 
 stato della tecnica. In particolare, provvede a trasferire periodicamente i dati in
@@ -321,7 +316,6 @@ Archiviazione
 
 Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 19983
 sull’archiviazione e sulle relative prescrizioni di esecuzione.
-
 2 Se la competenza spetta ai Cantoni, questi ultimi designano mediante atto legisla-
 
 tivo il servizio competente per l’archiviazione.
@@ -335,7 +329,6 @@ Concezione in materia di archiviazione
 
 Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 19984
 sull’archiviazione e sulle relative prescrizioni di esecuzione.
-
 2 Se la competenza spetta ai Cantoni, il servizio competente per l’archiviazione
 
 elabora una concezione in materia di archiviazione per tutti i geodati di base interessati. Quest’ultimo stabilisce in maniera vincolante almeno quanto segue:
@@ -404,15 +397,14 @@ Accesso
 1 I pertinenti geometadati sono resi pubblicamente accessibili unitamente ai geodati
 
 di base che descrivono.
-
 2 L’accesso può essere limitato unicamente se lo prevede un’ordinanza del Consiglio
 
 federale.
-
 3 Il
 
 servizio specializzato competente nel caso specifico garantisce l’accesso ai
 geometadati.
+
 4 L’Ufficio federale di topografia garantisce l’interconnessione dei geometadati.
 
 Art. 19
@@ -455,9 +447,7 @@ Geoinformazione. O
 
 510.620
 
-2 I livelli di autorizzazione all’accesso ai geodati di base sono stabiliti nell’alle-
-
-gato 1.
+2 I livelli di autorizzazione all’accesso ai geodati di base sono stabiliti nell’allegato 1.
 
 Art. 22
 
@@ -466,7 +456,6 @@ Accesso ai geodati di base di livello A
 1 È concesso l’accesso ai geodati di base che presentano il livello di autorizzazione
 
 all’accesso A.
-
 2 In singoli casi oppure in generale l’accesso a parti di una raccolta di dati è limitato,
 
 differito o negato se può:
@@ -507,7 +496,6 @@ Accesso ai geodati di base di livello B
 1 Non è concesso l’accesso ai geodati di base che presentano il livello di autorizza-
 
 zione all’accesso B.
-
 2 In singoli casi oppure in generale è concesso l’accesso a un’intera raccolta di dati o
 
 a parti di una raccolta di dati se:
@@ -578,11 +566,9 @@ resi accessibili anche ai terzi ai quali è prevista la comunicazione di dati.
 3 L’autorizzazione di utilizzare i dati può essere limitata nel tempo se il venir meno
 
 della loro attualità può risultare pregiudizievole.
-
 4 L’autorizzazione può essere limitata per quanto concerne lo scopo, l’intensità o la
 
 durata dell’utilizzazione se l’entità dell’emolumento dipende da tali fattori.
-
 5 Per
 
 determinati geodati di base, il servizio specializzato competente nel caso
@@ -615,7 +601,6 @@ Protezione dei dati
 1 Gli utenti sono responsabili dell’osservanza delle prescrizioni in materia di prote-
 
 zione dei dati.
-
 2 Sono tenuti a informare in ogni momento il servizio di cui all’articolo 8 capo-
 
 verso 1 LGI e l’incaricato federale della protezione dei dati e della trasparenza sulle
@@ -668,7 +653,9 @@ l’autorizzazione a posteriori non possa essere concessa in ragione di
 un’utilizzazione illecita di geodati di base, il servizio di cui all’articolo 8 capoverso 1 LGI ordina la distruzione dei dati o la confisca dei supporti di dati presso
 l’utente.
 
-2 Esso ordina la distruzione o la confisca indipendentemente da un eventuale perseguimento penale.
+2 Esso ordina la distruzione o la confisca indipendentemente da un eventuale perse-
+
+guimento penale.
 
 Sezione 9: Geoservizi
 Art. 34
@@ -840,7 +827,6 @@ Organizzazioni internazionali
 1 Lo scambio di dati con organizzazioni internazionali sulla base di obblighi di
 
 diritto internazionale è considerato scambio di dati tra autorità.
-
 2 Esso è gratuito, sempre che il diritto internazionale non preveda un’indennità.
 
 7
@@ -991,6 +977,7 @@ Sconti in caso di utilizzazione commerciale
 base è ridotta a causa dell’intensità della loro utilizzazione commerciale o in seguito
 a una loro trasformazione, è concesso uno sconto.
 2 Per i seguenti generi particolari di utilizzazione commerciale sono applicabili i
+
 fattori di sconto indicati qui di seguito. L’utente:
 
 13
@@ -1050,7 +1037,6 @@ al numero di transazioni.
 2 Per la rivendita di prodotti editoriali è concesso uno sconto sulla cifra d’affari in
 
 base alla cifra d’affari per anno civile.
-
 3 Gli sconti giusta il capoverso 1 lettere a e c non possono essere cumulati.
 
 Art. 45d17
@@ -1092,8 +1078,8 @@ imballaggio e spedizione: 5–25 franchi per unità di spedizione.
 mento in rete (online), un emolumento conformemente alle tariffe degli emolumenti
 del Dipartimento.
 3 Con gli abbonati e con gli utenti commerciali può essere convenuto per contratto
-un emolumento forfettario per un numero determinato o illimitato di unità di informazione o di utilizzazioni di un geoservizio.
 
+un emolumento forfettario per un numero determinato o illimitato di unità di informazione o di utilizzazioni di un geoservizio.
 Art. 45f19
 
 Costi di trasporto
@@ -1220,8 +1206,8 @@ le organizzazioni di utilità pubblica esentate dall’obbligo fiscale: per tutt
 utilizzazioni, ad eccezione della trasmissione a terzi.
 
 1bis L’utilizzazione di dati della misurazione nazionale cartografica è esentata dagli
-
 emolumenti se i dati:
+
 a.
 
 subiscono una profonda trasformazione e la loro esportazione è dimostrata; o
@@ -1278,10 +1264,9 @@ consulenza a servizi cantonali.
 
 timento, della Cancelleria federale, del settore dei Politecnici federali e dell’Ufficio
 federale di topografia. Ogni autorità designa autonomamente i propri rappresentanti.
-
 5 L’organo di coordinamento è assegnato amministrativamente all’Ufficio federale
-di topografia e dispone di un proprio segretariato.
 
+di topografia e dispone di un proprio segretariato.
 Art. 49
 
 Identificatore
@@ -1349,9 +1334,7 @@ Disposizioni transitorie
 di cinque anni dall’entrata in vigore della presente ordinanza. Se la presente ordinanza rimanda a norme e ad altri criteri tecnici non ancora esistenti al momento
 della sua entrata in vigore, il termine transitorio è valevole a partire dal momento in
 cui dette norme e direttive sono comunicate ai Cantoni.
-1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della pro-
-
-prietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 200924 sul
+1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 200924 sul
 Catasto delle restrizioni di diritto pubblico della proprietà.25
 2 Per
 
@@ -1389,7 +1372,6 @@ Disposizioni transitorie della modifica del 18 novembre 2009
 1 Alle procedure di autorizzazione pendenti sono applicabili i disciplinamenti sugli
 
 emolumenti vigenti prima dell’entrata in vigore della presente modifica.
-
 2 I rimanenti contratti esistenti al momento dell’entrata in vigore della presente
 
 modifica e concernenti l’utilizzazione di geodati di base, l’utilizzazione di geoservizi
@@ -1523,9 +1505,8 @@ catastrofi e situazioni d’emergenza (RU 2014 3555), dal n. III dell’O del 28
 n. II 1 dell’O del 17 ago. 2016 (RU 2016 3215), dall’all. 2 n. II 2 dell’O del 9 giu. 2017
 sul Registro federale degli edifici e delle abitazioni (RU 2017 3459), dal n. II dell’O del
 15 nov. 2017 (RU 2017 6653), dall’all. 8 n. 2 dell’O del 31 ott. 2018 sulla sulla salute dei
-vegetali (RU 2018 4209), dal n. I dell’O del 3 apr. 2019 (RU 2019 1343), del 16 ott. 2019
-(RU 2019 3231) e dal n. III dell’O del 17 ott. 2018, in vigore dal 14 gen. 2020 (RU 2018
-3849, 2020 145).
+vegetali (RU 2018 4209), dal n. I dell’O del 3 apr. 2019 (RU 2019 1343) e del 16 ott.
+2019, in vigore dal 1° gen. 2020 (RU 2019 3231).
 
 19
 
@@ -3322,7 +3303,24 @@ art. 62
 
 UFAC
 
+A
+
+106
+
+Catasto delle superfici
+soggette a misurazione
+
+RS 748.131.1
+art. 62a29
+
+UFAC
+
+A
+
+107
+
 28
+29
 
 Geodati di riferimento
 
@@ -3333,11 +3331,8 @@ diritto pubblico della proprietà
 
 Geoinformazione. O
 
-A
-
-106
-
 [RU 1999 689, 2009 5981 art. 26 lett. c].
+Questo art. è abrogato dal 1° gen. 2019.
 
 29
 
@@ -3590,8 +3585,8 @@ d’osservazione degli
 inquinanti atmosferici
 (NABEL)
 
-UFAM
 RS 814.01
+UFAM
 art. 44
 RS 814.318.142.1
 art. 39
@@ -3816,6 +3811,27 @@ X
 
 133
 
+Aree di protezione delle
+acque sotterranee
+
+Qualità delle acque
+(rilevamenti di interesse
+nazionale)
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all'accesso
+
+Organizzazione e amministrazione militare
+
 Qualità delle acque
 (ulteriori rilevamenti)
 
@@ -3840,28 +3856,7 @@ UFAM
 
 A
 
-Aree di protezione delle
-acque sotterranee
-
-Qualità delle acque
-(rilevamenti di interesse
-nazionale)
-
 32
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Organizzazione e amministrazione militare
 
 134
 X
@@ -4037,15 +4032,52 @@ X
 
 510.620
 
-Organizzazione e amministrazione militare
+RS 814.41
+art. 43
 
 Cantoni
 [UFAM]
 
-Elenco di tutte le emissioni sperimentali autorizzate
+Identificatore
 
-RS 814.911
-art. 56 cpv. 1
+Gradi di sensibilità al
+rumore (in zone
+d’utilizzazione)
+
+Servizio di telecaricamento
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all'accesso
+
+Base giuridica
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Denominazione
+
+Geodati di riferimento
+
+Organizzazione e amministrazione militare
+
+X
+
+A
+
+X
+
+145
+
+Elenco di tutte le emissio- RS 814.911
+ni sperimentali autorizzate art. 56 cpv. 1
 
 UFAM
 
@@ -4156,52 +4188,13 @@ all’obbligo di notifica
 RS 916.401
 art. 65
 
-USAV29
+USAV30
 
 A
 
-29
+30
 
 34
-
-Identificatore
-
-RS 814.41
-art. 43
-
-Servizio di telecaricamento
-
-Gradi di sensibilità al
-rumore (in zone
-d’utilizzazione)
-
-Livello di autorizzazione
-all'accesso
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-X
-
-A
-
-X
-
-145
 
 147
 
@@ -4630,7 +4623,7 @@ A
 Banca dati sul radon
 
 RS 814.501
-art. 16230
+art. 16231
 
 Cantoni
 [UFSP]
@@ -4692,7 +4685,7 @@ UFAM
 
 A
 
-30
+31
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -4825,7 +4818,7 @@ art. 2, 3 al. 2, 22,
 federale
 24
 RS 721.101.1
-art. 2931
+art. 2932
 
 UFE
 
@@ -4837,7 +4830,7 @@ X
 
 Impianti di accumulazione RS 721.101
 sottoposti a vigilanza
-art. 2, 23, 2432
+art. 2, 23, 2433
 cantonale
 
 Cantoni
@@ -4849,8 +4842,8 @@ X
 
 194
 
-31
 32
+33
 
 38
 
@@ -4895,10 +4888,6 @@ sulle pubblicazioni ufficiali (RS 170.512).
 
 510.620
 
-Zone di tranquillità per la
-selvaggina (compresa la
-rete di percorsi)
-
 RS 922.01
 art. 4ter
 
@@ -4915,14 +4904,29 @@ art. 26c
 swisstopo
 swisstopo
 
-Piano settoriale Asilo
+Elenco ufficiale degli
+indirizzi degli edifici
 
-RS 142.31
-art. 95a segg.
-RS 700.1
-art. 14 segg.
+Identificatore
 
-Restrizioni di utilizzazione in caso di suoli contaminati
+Zone di tranquillità per la
+selvaggina (compresa la
+rete di percorsi)
+
+Servizio di telecaricamento
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all'accesso
+
+Base giuridica
 
 A
 
@@ -4946,6 +4950,22 @@ X
 
 197
 
+Geodati di riferimento
+
+Denominazione
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Geoinformazione. O
+
+Piano settoriale Asilo
+
+RS 142.31
+art. 95a segg.
+RS 700.1
+art. 14 segg.
+
 SEM
 [ARE]
 
@@ -4954,6 +4974,8 @@ A
 X
 
 198
+
+Restrizioni di utilizzazione in caso di suoli contaminati
 
 RS 814.01
 art. 34 cpv. 2
@@ -5051,35 +5073,6 @@ UFT
 B
 
 205
-
-Elenco ufficiale degli
-indirizzi degli edifici
-
-Geodati di riferimento
-
-Identificatore
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Base giuridica
-
-Livello di autorizzazione
-all'accesso
-
-Denominazione
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Geoinformazione. O
 
 201
 
@@ -5440,9 +5433,9 @@ Allegato 2
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…33
+…34
 
-33
+34
 
 Le mod. possono essere consultate alla RU 2008 2809.
 
