@@ -5,363 +5,193 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Ordonnance du 3 juillet 2001 concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni (ORPMUE)"
 short: "ORPMUE"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-164-20120101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-164-20200101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-
 832.112.5
 
-concernant la réduction des primes dans l’assurance-maladie
-en faveur des rentiers qui résident dans un Etat membre
-de la Communauté européenne, en Islande ou en Norvège1
-(ORPMCE)
-du 3 juillet 2001 (Etat le 1er janvier 2012)
+Ordonnance<br>concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège**[^1]**
+
+(ORPMUE)
+
+du 3 juillet 2001 (Etat le 1<sup>er</sup> janvier 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 66a, al. 3, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie2 (loi,
-LAMal),
-arrête:
-Art. 1
 
-But et champ d’application
+vu l’art. 66*a*, al. 3, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^2] (loi, LAMal),
+
+arrête:
+
+###### Art. 1 But et champ d’application
 
 La présente ordonnance règle:
-a.3 la réduction des primes dans l’assurance obligatoire des soins en faveur des
-assurés de condition économique modeste qui résident dans un Etat membre
-de la Communauté européenne, en Islande ou en Norvège, et qui perçoivent
-une rente suisse ainsi qu’en faveur des membres assurés de leur famille;
-b.
 
-Art. 2
+- a.[^3] la réduction des primes dans l’assurance obligatoire des soins en faveur des assurés de condition économique modeste qui résident dans un État membre de l’Union européenne[^4], en Islande ou en Norvège, et qui perçoivent une rente suisse ainsi qu’en faveur des membres assurés de leur famille;
+- b. le versement des subsides fédéraux pour le financement de la réduction des primes selon la let. a.
 
-le versement des subsides fédéraux pour le financement de la réduction des
-primes selon la let. a.
-Organe d’exécution
+###### Art. 2 Organe d’exécution
 
 L’institution commune exécute la réduction des primes selon l’art. 1, let. a.
-Art. 3
-
-Droit et montant des réductions de primes
-
-1 Les rentiers assurés ainsi que les membres assurés de leur famille ont droit aux
-
-réductions de primes lorsque les primes moyennes selon l’art. 7 dépassent 6 % du
-revenu déterminant défini à l’art. 6.
-2 Est versé au titre de la réduction des primes le montant qui correspond à la diffé-
-
-rence entre les primes moyennes et la somme représentant 6 % du revenu déterminant, mais au plus le montant de la prime effectivement applicable au rentier
-concerné.4
 
-RO 2002 929
-1
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1641).
-2
-RS 832.10
-3
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1641).
-4
-Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 6645).
+###### Art. 3 Droit et montant des réductions de primes
 
-1
+<sup>1</sup> Les rentiers assurés ainsi que les membres assurés de leur famille ont droit aux réductions de primes lorsque les primes moyennes selon l’art. 7 dépassent 6 % du revenu déterminant défini à l’art. 6.
 
-832.112.5
-
-Assurance-maladie
+<sup>2</sup> Est versé au titre de la réduction des primes le montant qui correspond à la différence entre les primes moyennes et la somme représentant 6 % du revenu déterminant, mais au plus le montant de la prime effectivement applicable au rentier concerné.[^5]
 
-3 N’ont pas droit aux réductions de primes les rentiers dont la fortune nette dépasse
+<sup>3</sup> N’ont pas droit aux réductions de primes les rentiers dont la fortune nette dépasse 100 000 francs, ou 150 000 francs pour les ménages avec enfants. Les prestations en capital de la caisse de pensions et d’autres institutions de prévoyance doivent être déduites de la fortune prise en considération et comptées au titre des revenus selon l’art. 4, al. 2. Pour les familles, la fortune nette de chaque membre de la famille qui tombe dans le champ d’application de la présente ordonnance est prise en considération.[^6]
 
-100 000 francs, ou 150 000 francs pour les ménages avec enfants. Les prestations en
-capital de la caisse de pensions et d’autres institutions de prévoyance doivent être
-déduites de la fortune prise en considération et comptées au titre des revenus selon
-l’art. 4, al. 2. Pour les familles, la fortune nette de chaque membre de la famille qui
-tombe dans le champ d’application de la présente ordonnance est prise en considération.5
-4 La fortune nette, la situation familiale et le pays de résidence au 1er janvier de
-l’année pour laquelle des réductions de primes sont demandées sont déterminants. Si
-la demande est faite au cours d’une année, la fortune nette, la situation familiale et le
-pays de résidence lors de la naissance du droit aux réductions de primes sont déterminants.
-5 Les revenus qui seront vraisemblablement perçus durant l’année pour laquelle des
+<sup>4</sup> La fortune nette, la situation familiale et le pays de résidence au 1<sup>er</sup> janvier de l’année pour laquelle des réductions de primes sont demandées sont déterminants. Si la demande est faite au cours d’une année, la fortune nette, la situation familiale et le pays de résidence lors de la naissance du droit aux réductions de primes sont déterminants.
 
-réductions de primes sont demandées sont déterminants pour le calcul du revenu pris
-en compte d’après l’art. 4.
-Art. 4
+<sup>5</sup> Les revenus qui seront vraisemblablement perçus durant l’année pour laquelle des réductions de primes sont demandées sont déterminants pour le calcul du revenu pris en compte d’après l’art. 4.
 
-Revenu pris en compte
+###### Art. 4 Revenu pris en compte
 
-1 Le revenu pris en compte comprend:
+<sup>1</sup>
 
-a.6 l’ensemble des revenus sous forme de rentes;
-b.
+Le revenu pris en compte comprend:
 
-les contributions d’entretien;
+- a.[^7] l’ensemble des revenus sous forme de rentes;
+- b. les contributions d’entretien;
+- c. les rendements de la fortune des rentiers;
+- d.[^8]
+  le revenu d’activités lucratives, après déduction:
+  - 1. des intérêts des dettes, à l’exception des intérêts hypothécaires,
+  - 2. des contributions d’entretien dues.
 
-c.
+<sup>2</sup> Si une prestation en capital de la prévoyance professionnelle est versée en lieu et place d’une rente, le montant de la rente qui correspondrait à cette prestation en capital est pris en compte dans le revenu sous forme de rente. Cette rente est calculée en pour-cent de la prestation en capital, le montant du capital brut étant déterminant. Les pourcentages sont calculés en fonction de l’âge de l’assuré au moment de la perception du capital et du taux de conversion applicable conformément à l’art. 14, al. 2, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle, survivants et invalidité[^9] selon la formule fixée dans l’annexe. Les rendements de la prestation en capital ne sont pas pris en compte dans les rendements de la fortune visés à l’al. 1, let. c. La prestation en capital n’est prise en compte que dans la mesure où elle est encore présente sous forme de fortune.[^10]
 
-les rendements de la fortune des rentiers;
+<sup>3</sup> Pour les familles, le revenu de chaque membre de la famille qui tombe sous le champ d’application de la présente ordonnance est pris en considération pour la détermination du revenu pris en compte.
 
-d.7 le revenu d’activités lucratives.
-2 Si une prestation en capital de la prévoyance professionnelle est versée en lieu et
+###### Art. 5[^11] Cours de conversion
 
-place d’une rente, le montant de la rente qui correspondrait à cette prestation en
-capital est pris en compte dans le revenu sous forme de rente. Cette rente est calculée en pour-cent de la prestation en capital, le montant du capital brut étant déterminant. L’Office fédéral de la santé publique (OFSP) définit les pourcentages en fonction de l’âge de l’assuré au moment de la perception du capital. L’OFSP tient
-compte du taux de conversion applicable conformément à l’art. 14 de la loi fédérale
-du 25 juin 1982 sur la prévoyance professionnelle, survivants et invalidité8 et à
-l’art. 17 de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle, survivants et invalidité9. Les rendements de la prestation en capital ne sont pas pris en
-compte dans les rendements de la fortune visés à l’al. 1, let. c. La prestation en
-capital n’est prise en compte que dans la mesure où elle est encore présente sous
-forme de fortune.10
-5
-6
-7
-8
-9
-10
+La fortune nette selon l’art. 3, al. 3, et le revenu pris en compte selon l’art. 4 sont convertis en francs suisses selon le cours de conversion de l’Administration fédérale des douanes valable au moment du dépôt de la demande.
 
-2
+###### Art. 6 Revenu déterminant
 
-Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 6645).
-Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 6645).
-Introduite par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 6645).
-RS 831.40
-RS 831.441.1
-Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 6645).
+<sup>1</sup> Pour la fixation du revenu déterminant, le revenu pris en compte visé à l’art. 4 est corrigé en fonction de la différence du pouvoir d’achat entre la Suisse et le pays de résidence du rentier sur la base du pouvoir d’achat dans le pays de résidence.
 
-Réduction des primes en faveur des rentiers qui résident
-dans un Etat membre de la CE, en Islande ou en Norvège
+<sup>2</sup> Le Département fédéral de l’intérieur (département) définit chaque année le facteur de correction pour chaque État membre de l’Union européenne ainsi que pour l’Islande et la Norvège, en se fondant sur les statistiques des organisations internationales.[^12]
 
-832.112.5
+###### Art. 7[^13] Primes moyennes
 
-3 Pour les familles, le revenu de chaque membre de la famille qui tombe sous le
+Sont déterminantes pour le calcul du droit aux réductions de primes les primes moyennes de l’assurance obligatoire des soins fixées chaque année par le département qui s’appliquent aux rentiers et aux membres assurés de leur famille, par État membre de l’Union européenne ainsi que pour l’Islande et la Norvège.
 
-champ d’application de la présente ordonnance est pris en considération pour la
-détermination du revenu pris en compte.
-Art. 5
+###### Art. 8 Dépôt de la demande
 
-Cours de conversion
+<sup>1</sup> Les réductions de primes doivent être sollicitées auprès de l’institution commune sur une formule élaborée par celle-ci.
 
-La fortune nette selon l’art. 3, al. 3, et le revenu pris en compte selon l’art. 4 sont
-convertis en francs suisses selon le cours valable au moment du dépôt de la
-demande. L’art. 18 de l’ordonnance du 26 mai 1961 concernant l’assurancevieillesse, survivants et invalidité facultative11 s’applique par analogie pour la conversion.
-Art. 6
+<sup>2</sup> La formule pour la demande doit être commandée auprès de l’institution commune ou des représentations compétentes à l’étranger.
 
-Revenu déterminant
+###### Art. 9[^14] Début et renouvellement du droit
 
-1 Pour la fixation du revenu déterminant, le revenu pris en compte visé à l’art. 4 est
+<sup>1</sup> Les rentiers qui sollicitent des réductions de primes ne peuvent prétendre rétroactivement à ce droit que pour l’année en cours, et au plus pour trois mois. La date déterminante du dépôt de la demande est la date du timbre postal de la formule.
 
-corrigé en fonction de la différence du pouvoir d’achat entre la Suisse et le pays de
-résidence du rentier sur la base du pouvoir d’achat dans le pays de résidence.
-2 Le Département fédéral de l’intérieur (département) définit chaque année le facteur
-de correction pour chaque Etat membre de la Communauté européenne ainsi que
-pour l’Islande et la Norvège, en se fondant sur les statistiques des organisations
-internationales.12
-Art. 713
+<sup>2</sup> L’institution commune informe chaque année assez tôt les bénéficiaires des réductions de primes que les demandes doivent être renouvelées d’ici au 31 mars. Pour le renouvellement de la demande, la date du timbre postal est déterminante. En cas de demande tardive, le droit prend naissance à la date du timbre postal de la demande de renouvellement.
 
-Primes moyennes
+<sup>3</sup> L’institution commune calcule le montant de la réduction de primes et le communique à l’assureur et à la personne assurée.
 
-Sont déterminantes pour le calcul du droit aux réductions de primes les primes
-moyennes de l’assurance obligatoire des soins fixées chaque année par le département qui s’appliquent aux rentiers et aux membres assurés de leur famille, par Etat
-membre de la Communauté européenne ainsi que pour l’Islande et la Norvège.
-Art. 8
+###### Art. 10 Devoirs de collaboration et d’information
 
-Dépôt de la demande
+<sup>1</sup> Les rentiers qui sollicitent des réductions de primes doivent donner à l’institution commune les renseignements nécessaires en toute sincérité et lui présenter les documents requis.
 
-1 Les réductions de primes doivent être sollicitées auprès de l’institution commune
+<sup>2</sup> Ils informent sans délai l’institution commune de toute modification concernant leur situation familiale, de tout changement de pays de résidence et de toute modification durable de leur situation financière.
 
-sur une formule élaborée par celle-ci.
-2 La formule pour la demande doit être commandée auprès de l’institution commune
+<sup>3</sup> Ils autorisent, si besoin est, les autorités et institutions compétentes à communiquer des renseignements à l’institution commune.
 
-ou des représentations compétentes à l’étranger.
+###### Art. 11 Appréciation des demandes
 
-11
-12
-13
+<sup>1</sup> L’institution commune examine les demandes déposées et statue sur le droit aux réductions de primes.
 
-RS 831.111
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1641).
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1641).
+<sup>2</sup> Elle peut, si besoin est, prendre des renseignements complémentaires et demander des éclaircissements auprès des rentiers ou des autorités et institutions compétentes.
 
-3
+###### Art. 12 Nouvelle appréciation des demandes
 
-832.112.5
-Art. 9
+L’institution commune examine à nouveau durant l’année le droit aux réductions de primes si la situation familiale ou le pays de résidence du rentier a changé ou si la situation financière s’est modifiée de manière durable.
 
-Assurance-maladie
+###### Art. 13[^15] Extinction du droit aux réductions de primes
 
-Début et renouvellement du droit
+Le droit aux réductions de primes prend fin le jour où les conditions régissant le droit aux réductions de primes ne sont plus remplies. L’institution commune calcule le montant de la réduction de primes jusqu’à ce jour et le communique à l’assureur et à la personne assurée.
 
-1 Les rentiers qui sollicitent des réductions de primes ne peuvent prétendre rétroacti-
+###### Art. 14 Versement des réductions de primes
 
-vement à ce droit que pour l’année en cours, et au plus pour trois mois. La date
-déterminante du dépôt de la demande est le premier jour du mois de l’envoi postal
-de la formule.14
-2 L’institution commune informe chaque année assez tôt les bénéficiaires des réduc-
+<sup>1</sup> L’institution commune verse aux assureurs le montant annuel des réductions de primes pour chaque rentier.
 
-tions de primes que les demandes doivent être renouvelées d’ici au 31 mars. Pour le
-renouvellement de la demande, la date du timbre postal est déterminante. En cas de
-demande tardive, le droit prend naissance le premier jour du mois de l’envoi postal
-de la demande de renouvellement.
-Art. 10
+<sup>2</sup> Les art. 106*b* à 106*e* de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^16] s’appliquent par analogie au paiement des réductions des primes.[^17]
 
-Devoirs de collaboration et d’information
+<sup>3</sup> Les montants inférieurs à 50 francs par famille et par année civile ne sont pas versés.
 
-1 Les rentiers qui sollicitent des réductions de primes doivent donner à l’institution
+<sup>4</sup> …[^18]
 
-commune les renseignements nécessaires en toute sincérité et lui présenter les
-documents requis.
-2 Ils informent sans délai l’institution commune de toute modification concernant
+###### Art. 15[^19] Restitution
 
-leur situation familiale, de tout changement de pays de résidence et de toute modification durable de leur situation financière.
-3 Ils autorisent, si besoin est, les autorités et institutions compétentes à communiquer
+En cas d’extinction du droit aux réductions de primes, l’assureur demande à la personne assurée la différence de prime. Il rembourse à l’institution commune la réduction de primes que la personne assurée a reçue indûment.
 
-des renseignements à l’institution commune.
-Art. 11
+###### Art. 16 Versement des subsides fédéraux
 
-Appréciation des demandes
+<sup>1</sup> Sur requête de l’institution commune, les subsides fédéraux nécessaires pour la réduction des primes sont versés par l’OFSP[^20] dans le cadre des crédits alloués.
 
-1 L’institution commune examine les demandes déposées et statue sur le droit aux
+<sup>2</sup> Les subsides fédéraux non utilisés durant l’année en cours doivent faire l’objet d’un décompte avec les subsides fédéraux de l’année suivante.
 
-réductions de primes.
-2 Elle peut, si besoin est, prendre des renseignements complémentaires et demander
-
-des éclaircissements auprès des rentiers ou des autorités et institutions compétentes.
-Art. 12
-
-Nouvelle appréciation des demandes
-
-L’institution commune examine à nouveau durant l’année le droit aux réductions de
-primes si la situation familiale ou le pays de résidence du rentier a changé ou si la
-situation financière s’est modifiée de manière durable.
-Art. 13
-
-Extinction du droit aux réductions de primes
-
-Le droit aux réductions de primes prend fin le dernier jour du mois où les conditions
-régissant le droit aux réductions de primes ne sont plus remplies.
-Art. 14
-
-Versement des réductions de primes
-
-1 L’institution commune verse aux assureurs le montant annuel des réductions de
-
-primes pour chaque rentier.
-14
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 6645).
-
-Réduction des primes en faveur des rentiers qui résident
-dans un Etat membre de la CE, en Islande ou en Norvège
-
-832.112.5
-
-2 Les art. 106b à 106e de l’ordonnance du 27 juin 1995 sur l’assurance-maladie15
-
-s’appliquent par analogie au paiement des réductions des primes.16
-3 Les montants inférieurs à 50 francs par famille et par année civile ne sont pas ver-
-
-sés.
-4 ...17
-
-Art. 15
-
-Restitution
-
-Les réductions de primes indûment perçues doivent être restituées par les bénéficiaires ou par leurs héritiers.
-Art. 16
-
-Versement des subsides fédéraux
-
-1 Sur requête de l’institution commune, les subsides fédéraux nécessaires pour la
-
-réduction des primes sont versés par l’OFSP18 dans le cadre des crédits alloués.
-2 Les subsides fédéraux non utilisés durant l’année en cours doivent faire l’objet
-
-d’un décompte avec les subsides fédéraux de l’année suivante.
-Art. 17
-
-Décompte et contrôle de l’utilisation des subsides fédéraux
-
-1 L’art. 5, al. 1 et 2, et l’art. 6 de l’ordonnance du 7 novembre 2007 sur les subsides
-
-fédéraux destinés à la réduction de primes dans l’assurance-maladie19 sont applicables par analogie en ce qui concerne le décompte et le contrôle de l’utilisation de ces
-subsides.20
-2 Les données contenues dans la formule nécessaire pour le décompte doivent être
-différenciées selon les Etats membres de la Communauté européenne, l’Islande et la
-Norvège, et selon les assureurs.21
-Art. 18
-
-Exécution
-
-Le département peut édicter des prescriptions plus détaillées pour l’exécution de la
-présente ordonnance.
-
-15
-16
-17
-18
-19
-20
-
-21
-
-RS 832.102
-Nouvelle teneur selon le ch. II 2 de l’O du 22 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 3527).
-Abrogé par le ch. II 2 de l’O du 22 juin 2011, avec effet au 1er janv. 2012
-(RO 2011 3527).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-RS 832.112.4
-Nouvelle teneur selon l’art. 9 al. 2 de l’O du 7 nov. 2007 sur les subsides fédéraux
-destinés à la réduction des primes dans l’assurance-maladie, en vigueur depuis le
-1er janv. 2008 (RO 2007 6071).
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1641).
-
-5
-
-832.112.5
-
-Assurance-maladie
-
-Art. 1922
-Art. 20
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juin 2002.
-
-Disposition finale de la modification du 9 novembre 200523
-Durant les trois premières années civiles à compter de l’entrée en vigueur du Protocole du 26 octobre 2004 à l’accord entre la Confédération suisse, d’une part, et la
-Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation
-des personnes, concernant la participation, en tant que parties contractantes, de la
-République tchèque, de la République d’Estonie, de la République de Chypre, de la
-République de Lettonie, de la République de Lituanie, de la République de Hongrie,
-de la République de Malte, de la République de Pologne, de la République de Slovénie et de la République slovaque, à la suite de leur adhésion à l’Union européenne24 sont déterminantes pour le calcul de la réduction des primes des rentiers et
-des membres assurés de leur famille résidant dans un des nouveaux Etats membres
-de la Communauté européenne, au lieu des primes moyennes visées à l’art. 7, les
-primes les plus basses de l’assurance obligatoire des soins, majorées de 15 %, applicables par nouvel Etat membre de la Communauté européenne.
-
-22
-23
-24
-
-6
-
-Abrogé par le ch. IV 53 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-RO 2005 6645. Entrée en vigueur le 1er avril 2006.
-FF 2004 5573
+###### Art. 17 Décompte et contrôle de l’utilisation des subsides fédéraux
+
+<sup>1</sup> L’art. 5, al. 1 et 2, et l’art. 6 de l’ordonnance du 7 novembre 2007 sur les subsides fédéraux destinés à la réduction de primes dans l’assurance-maladie[^21] sont applicables par analogie en ce qui concerne le décompte et le contrôle de l’utilisation de ces subsides.[^22]
+
+<sup>2</sup> Les données contenues dans la formule nécessaire pour le décompte doivent être différenciées selon les États membres de l’Union européenne, l’Islande et la Norvège, et selon les assureurs.[^23]
+
+###### Art. 18 Exécution
+
+Le département peut édicter des prescriptions plus détaillées pour l’exécution de la présente ordonnance.
+
+###### Art. 19[^24]
+
+###### Art. 20 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2002.
+
+# Disposition finale de la modification du 9 novembre 2005[^25]
+
+Annexe
+
+(art. 4, al. 2)
+
+# Formule de calcul du pourcentage de la prestation en capital
+
+v = u * r(a) / r(p)
+
+- v = pourcentage de la prestation en capital
+- a = âge de l’assuré au moment de la perception de la prestation en capital
+- p = âge ordinaire du droit à la rente vieillesse selon l’art. 21 de la loi du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^26]
+- u = taux de conversion minimal selon l’art. 14, al. 2, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^27]
+- r = rente annuelle selon l’âge de la retraite d’après le «Tableau pour convertir en rentes viagères les prestations en capital» de février 2006 de l’Administration fédérale des contributions[^28]
+
+[^1]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
+[^2]: RS 832.10
+[^3]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
+[^4]: Nouvelle expression selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 6645).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 6645).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 6645).
+[^8]: Introduite par le ch. I de l’O du 9 nov. 2005 (RO 2005 6645). Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
+[^9]: RS 831.40
+[^10]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
+[^16]: RS 832.102
+[^17]: Nouvelle teneur selon le ch. II 2 de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3527).
+[^18]: Abrogé par le ch. II 2 de l’O du 22 juin 2011, avec effet au 1er janv. 2012 (RO 2011 3527).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
+[^20]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^21]: RS 832.112.4
+[^22]: Nouvelle teneur selon l’art. 9 al. 2 de l’O du 7 nov. 2007 sur les subsides fédéraux destinés à la réduction des primes dans l’assurance-maladie, en vigueur depuis le 1er janv. 2008 (RO 2007 6071).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
+[^24]: Abrogé par le ch. IV 53 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^25]: RO 2005 6645. Abrogée par le ch. I de l’O du 20 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3901).
+[^26]: RS 831.10
+[^27]: RS 831.40
+[^28]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
