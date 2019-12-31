@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.30"
 title: "Verordnung über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/182063/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32194"
 format: "pdf"
 ---
@@ -16,26 +16,30 @@ Verordnung
 obligatorischen Schulzeit und der allgemeinen
 Mittelschule und Berufsfachschule
 (VBOS)
-vom 20.06.2012 (Stand 01.08.2015)
+vom 20.06.2012 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
 eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli
-1962;
-eingesehen das Gemeindegesetz vom 5. Februar 2004;
-eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008;
+1962 (GUW);
+eingesehen das Gemeindegesetz vom 5. Februar 2004 (GemG);
+eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
 eingesehen das Gesetz über die Orientierungsschule vom 10. September
-2009;
+2009 (GOS);
 eingesehen das Gesetz über das Personal der obligatorischen Schulzeit
 und der allgemeinen Mittelschule und Berufsfachschule vom 14. September
-2011;
+2011 (GPOS);
 eingesehen das Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule
-vom 14. September 2011;
+vom 14. September 2011 (GBOS);
 eingesehen das Gesetz über die zweite Phase der Durchführung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund,
 Kantonen und Gemeinden vom 15. September 2011;
-auf Antrag des Departements für Erziehung, Kultur und Sport und des Departements für Finanzen, Institutionen und Gesundheit,
-verordnet:
+auf Antrag der für die Bildung und die Finanzen zuständigen Departemente, *
+verordnet: 1)
 
+1)
+
+In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der
+Funktion in gleicher Weise für Mann und Frau.
 * Änderungstabellen am Schluss des Erlasses
 
 1
@@ -71,7 +75,9 @@ Art. 4
 Meldung persönlicher Veränderungen
 
 Das Personal ist verpflichtet, der Schuldirektion und der zuständigen
-Dienststelle des Departements für Erziehung, Kultur und Sport (nachfolgend: das Departement) umgehend jede Änderung des persönlichen Standes (namentlich Adresse, Zivilstand, familiäre Situation, Weiter- und Zusatzausbildungen) zu melden.
+Dienststelle des für die Bildung zuständigen Departements (nachfolgend:
+das Departement) umgehend jede Änderung des persönlichen Standes
+(namentlich Adresse, Zivilstand, familiäre Situation, Weiter- und Zusatzausbildungen) zu melden. *
 1
 
 Art. 5
@@ -166,7 +172,7 @@ Art. 8
 Mitglieder von ständigen kantonalen Kommissionen
 
 Das der vorliegenden Verordnung unterstellte Personal, das in einer ständigen kantonalen Kommission (namentlich PKWAL) Mitglied ist, hat Anrecht
-auf vom DEKS bewilligten Sonderurlaub.
+auf Sonderurlauib, der vom Departement bewilligt wird. *
 1
 
 Die von der durchführenden Instanz ausgerichtete Entschädigung (Sitzungsgelder) fällt dem Staat zu.
@@ -252,8 +258,8 @@ Art. 14
 
 Verhältnis zu IV-Renten
 
-Bezieht die Lehrperson eine Rente der Invalidenversicherung des Bundes
-(IV), wird die Besoldung folglich gekürzt oder aufgehoben.
+Bezieht das Personal eine Rente der Invalidenversicherung des Bundes
+(IV), wird die Besoldung folglich gekürzt oder aufgehoben. *
 1
 
 Bei Ausrichtung von IV-Renten mit rückwirkendem Charakter kann der
@@ -287,13 +293,14 @@ Falls aus medizinischen Gründen, welche durch ein ärztliches Zeugnis belegt we
 Die Besoldung bei Mutterschaft wird nicht ausgerichtet, wenn das Dienstverhältnis zum Zeitpunkt der Niederkunft nicht mehr besteht oder suspendiert wurde.
 5
 
-Falls eine Lehrperson für eine befristete Dauer angestellt ist und die Geburt vor dem Ende des Arbeitsverhältnisses stattfindet, wird die Besoldung
-bei Mutterschaft bis Ende des Arbeitsverhältnisses ausgerichtet.
+Falls das Personal für eine bestimmte Zeit angestellt ist und die Geburt
+vor dem Ende des Arbeitsverhältnisses stattfindet, wird die Besoldung bei
+Mutterschaft bis Ende des Arbeitsverhältnisses ausgerichtet. *
 6
 
-Die Lehrperson, die einen Besoldungsanspruch bei Mutterschaft von 16
+Das Personal, das einen Besoldungsanspruch bei Mutterschaft von 16
 Wochen hat, kann eine Vorleistung der Besoldung bei Mutterschaft von bis
-zu höchstens zwei Wochen verlangen.
+zu höchstens zwei Wochen verlangen. *
 7
 
 Art. 16
@@ -304,7 +311,7 @@ Die im Bundesrecht (Art. 16b ff. des Erwerbsersatzgesetzes) vorgesehene Muttersc
 1
 
 Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo
-der Mutterschaftsentschädigung direkt durch die Lehrperson einzufordern.
+der Mutterschaftsentschädigung direkt durch das Personal einzufordern. *
 2
 
 Art. 17
@@ -322,13 +329,12 @@ Art. 18
 
 Familienzulagen und Sozialzulage
 
-Die Verwaltung der Familienzulagen ist auf individuelles Vorgehen der
-Lehrperson durch die Kantonale Familienzulagenkasse CIVAF sichergestellt.
+Die Verwaltung der Familienzulagen ist durch die Kantonale Familienzulagenkasse CIVAF sichergestellt. *
 1
 
-Die Verwaltung der Sozialzulage, die Artikel 21 des Gesetzes betreffend
+Die Verwaltung der Sozialzulage, die in Artikel 21 des Gesetzes betreffend
 die Besoldung der Angestellten des Staates Wallis vorgesehen ist, wird
-durch die Kantonale Finanzverwaltung sichergestellt.
+durch die für die Zahlung der Gehälter verantwortliche Stelle sichergestellt. *
 2
 
 Art. 19
@@ -376,21 +382,19 @@ Art. 21
 
 Unbezahlte Urlaube
 
-Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, ist das Personal auf Vormeinung der Schuldirektion dazu berechtigt, namentlich nach
-einem Mutterschaftsurlaub, einer Adoption oder einer Vaterschaft unbezahlten Urlaub (prorata temporis) zu beziehen. Der Arbeitgeber übernimmt für
-die Dauer eines solchen unbezahlten Urlaubs die Bezahlung sämtlicher
-Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge), aber im Maximum während drei Monaten. Bei einem Antrag auf unbezahlten Urlaub nach einem Schwangerschaftsurlaub oder einer Adoption
-wird das Personal darauf aufmerksam gemacht, dass sein Recht auf den
-Lohnanspruch während dem obenerwähnten Urlaub vermindert wird, sofern
-es seine Tätigkeit nicht innerhalb von sechs Monaten nach der Geburt oder
-Adoption wieder aufnimmt.
+Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, ist das Personal dazu berechtigt, namentlich nach einem Mutterschaftsurlaub, einer
+Adoption oder einer Vaterschaft unbezahlten Urlaub (pro rata temporis) zu
+beziehen. Der Arbeitgeber übernimmt für die Dauer eines solchen unbezahlten Urlaubs die Bezahlung der ordentlichen Beiträge an die berufliche
+Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge), aber im Maximum während drei Monaten. Bei einem Antrag auf unbezahlten Urlaub nach einem
+Schwangerschaftsurlaub oder einer Adoption wird das Personal darauf aufmerksam gemacht, dass sein Recht auf den Lohnanspruch während dem
+obenerwähnten Urlaub vermindert wird, sofern es seine Tätigkeit nicht innerhalb von sechs Monaten nach der Geburt oder Adoption wieder aufnimmt. *
 1
 
 Für den Antragsteller ist Artikel 2 und folgende des Gesetzes über Besoldung des Personals während des unbezahlten Urlaubs nicht anwendbar.
 Nicht anwendbar sind ausserdem während diesem Zeitraum die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger vom 10. Mai 1978.
 2
 
-Während ihres unbezahlten Urlaubs muss die Lehrperson alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen (Unfallversicherung, evt. berufliche Vorsorge usw.).
+Während seines unbezahlten Urlaubs muss das Personal alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen (Unfallversicherung, evt. berufliche Vorsorge usw.). *
 3
 
 Art. 22
@@ -428,6 +432,15 @@ Einer Lehrperson, die ihre Tätigkeit neu aufnimmt, wird eine Akontozahlung übe
 abgezogen.
 4
 
+Art. 23a * Mitgliedschaft bei der Vorsorgeeinrichtung
+Die Versicherung für die Leistungen der Altersvorsorge beginnt am 1. Januar des auf den 21. Geburtstag folgenden Jahres.
+1
+
+Die Beitrittspflicht besteht, wenn der Jahreslohn den Mindestlohn gemäss
+Artikel 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (BVG) übersteigt. Es gelten die Bestimmungen des
+Grundreglements der PKWAL.
+2
+
 Art. 24
 
 Lehrpersonen mit einem gültigen Diplom für eine andere Unterrichtsstufe
@@ -443,50 +456,64 @@ festgelegt. Bei der Besoldung vorbehalten bleibt die Situation des Personals des
 2
 
 Nachdem eine von der Anstellungsbehörde verlangte Zusatzausbildung
-absolviert wurde, kann die Lehrperson für die gewünschte Stufe eine Unterrichtsermächtigung erhalten, die vom Departement ausgestellt wird. Mit dieser Bewilligung erhält er die gleichen Ansprüche auf Besoldung wie das diplomierte Lehrpersonal.
+absolviert wurde, kann die Lehrperson für die gewünschte Stufe eine Unterrichtsermächtigung erhalten, die vom Departement ausgestellt wird. Mit dieser Bewilligung kann sie die gleichen Ansprüche auf Besoldung wie das diplomierte Lehrpersonal erhalten. *
 3
 
-Art. 25
+Art. 25 *
 
-Neuanstellung
-
-Bei einer Neuanstellung nach Pensionierung vor der AHV-Altersgrenze,
-wird die Besoldung um die durch die Vorsorgekasse ausbezahlte Rente im
-Verhältnis zum Beschäftigungsgrad reduziert, mit Ausnahme der AHV-Überbrückungsrente. Auf Anfrage der Kantonalen Finanzverwaltung erteilt die
-Vorsorgekasse die nötigen Informationen.
-1
+…
 
 9
 
 405.30
 Art. 26
 
-Stellvertretungen durch pensionierte Lehrpersonen
+Stellvertretungen oder Kursleitertätigkeiten von pensionierten
+Lehrpersonen *
 
-Unterrichten pensionierte Lehrpersonen, die als Stellvertreter eingesetzt
-werden, während eines Schuljahres mehr als vier Wochen, wird ihre Besoldung ab der fünften Woche um die durch die Vorsorgekasse ausbezahlte
-Rente im Verhältnis zum Beschäftigungsgrad reduziert; davon ausgenommen ist allenfalls die AHV-Überbrückungsrente.
+Pensionierten Lehrpersonen kann das Departement gestatten, Stellvertretungen zu übernehmen oder als Kursleiter tätig zu sein, falls die Umstände
+dies rechtfertigen. *
 1
 
+Die Höchstzahl der zulässigen entlohnten Lektionen während eines Schuljahres entspricht der Stundenzahl von 8 effektiven Wochen (Vollzeit). *
 2
-
-In diesen Fällen gibt es keine Jahresbesoldung.
 
 Art. 27
 
-Personalmangel
+Verlängerung des Dienstverhältnisses über das gesetzliche
+AHV-Alter hinaus *
 
-Anstellungen, wie sie in Artikel 13 des Gesetzes über die Besoldung des
-Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule
-und Berufsfachschule vom 14. September 2011 vorgesehen sind, können
-nur im Fall von erwiesenem Personalmangel oder aussergewöhnlichen Umständen entschieden werden.
+Die zuständige Behörde und das Personal, welches während dem Schuljahr die Altersgrenze der AHV erreicht, können vereinbaren, das Dienstverhältnis bis zum Ende des Schuljahres fortzusetzen. Der Antrag muss
+grundsätzlich zu Beginn des Schuljahres, spätestens jedoch 3 Monate vor
+Erreichen des gesetzlichen AHV-Alters, eingereicht werden. *
 1
 
-Im Falle eines speziellen Bedarfs (namentlich angespannter Arbeitsmarkt,
-gesuchtes Profil) und falls die Lehrperson volle Zufriedenheit in Bezug auf
-ihr Verhalten und die erbrachten Leistungen gibt, kann die Anstellungsbehörde das Arbeitsverhältnis über die AHV-Altersgrenze hinaus verlängern.
+Sofern die Erfordernisse der Dienststelle nicht dagegen sprechen, kann
+die Anstellungsbehörde das Dienstverhältnis einer Lehrperson, welche das
+gesetzliche AHV-Alter erreicht hat, ganz oder teilweise verlängern, wenn sie
+darum ersucht und folgende Bedingungen kumulativ erfüllt: *
 2
 
+a) * die Lehrperson erfüllt ihr Pflichtenheft in allen Bereichen zur Zufriedenheit, und
+b) * die in Artikel 12 Absatz 1 des Gesetzes über das Lehrpersonal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule (GPOS) festgelegten Bedingungen sind erfüllt, und
+c) * gegen die Lehrperson darf während der letzten 5 Jahre keine
+administrative Massnahme verhängt worden sind, und
+d) * die Lehrperson muss die allgemeinen, ihrer Funktion entsprechenden
+Pflichten gemäss Artikel 34 des Gesetzes über das Lehrpersonal der
+obligatorischen Schulzeit und der allgemeinen Mittelschule und der
+Berufsfachschule (GPOS) erfüllen.
+Das Personal muss spätestens bis zum 1. Mai des Jahres in dem es das
+gesetzliche AHV-Alter erreicht, um die Verlängerung ersuchen. *
+3
+
+Die Verlängerung beträgt ein Verwaltungsjahr. Auf begründetes Gesuch
+des Personals können weitere Verlängerungen des Dienstverhältnisses von
+der Dauer eines Verwaltungsjahres vorgesehen werden. *
+4
+
+10
+
+405.30
 Art. 28
 
 Erfahrungsanteile
@@ -507,17 +534,13 @@ a)
 
 b)
 
-10
+c)
 
 gleiche oder ähnliche frühere Berufs- oder Lehrtätigkeit im Unterrichtswesen oder im unterrichteten Beruf: bis zwei Prozent pro Jahr
 (max. 145%);
 teilweise vergleichbare frühere Berufs- oder Lehrtätigkeit oder frühere
 Tätigkeit im sozialpädagogischen Bereich: bis ein Prozent pro Jahr
 (max. 145%);
-
-405.30
-c)
-
 frühere Tätigkeit ohne Zusammenhang mit der Berufs- oder Lehrtätigkeit oder Tätigkeit im Bereich der Kindererziehung resp. Pflege abhängiger Personen: 0.5 Prozent pro Jahr (max. 145%).
 
 Die in einem anderen Kanton, in einem anderen Land oder an einer Privatschule geleisteten Arbeitsjahre werden bei der Zuteilung von Erfahrungsanteilen gemäss Absatz 3 des vorliegenden Artikels mitberücksichtigt.
@@ -528,25 +551,108 @@ Das Departement erlässt interne Weisungen zur Anwendung der Bestimmungen in den
 
 Art. 29
 
-Herabsetzung des Beschäftigungsgrades
+Herabsetzung des Beschäftigungsgrades ab dem Beginn des
+flexiblen Rentenalters *
 
-Die vollzeit- oder zu mindestens 50 Prozent teilzeitbeschäftigte Lehrperson kann auf ihr Gesuch hin ermächtigt werden, ihren Beschäftigungsgrad
-in den letzten fünf Jahren vor Erreichen des ordentlichen Rücktrittalters,
-welches in den Bestimmungen der staatlichen Vorsorgeeinrichtungen festgelegt ist, um höchstens 20 Prozent herabzusetzen. Diese Reduktion gilt
-für die Zeitspanne eines Schuljahres.
+Das Personal kann auf Gesuch ermächtigt werden, seinen Beschäftigungsgrad um höchstens 20 Prozent pro Woche ab dem Beginn des flexiblen Rentenalters, spätestens aber bis zum ordentlichen AHV-Rentenalter, herabzusetzen, sofern die folgenden Voraussetzungen kumulativ erfüllt
+sind: *
 1
 
-Für die teilzeitbeschäftigte Lehrperson wird dieser Höchstwert im Verhältnis zum Beschäftigungsgrad herabgesetzt.
+a) * Einen Beschäftigungsgrad von mindestens 50 Prozent zum Zeitpunkt
+der Gesuchstellung haben, und
+b) * während den letzten fünf vorausgehenden Verwaltungsjahre vor der
+Inkraftsetzung der Herabsetzung einen durchschnittlichen Beschäftigungsgrad von 50 Prozent haben.
+Diese Herabsetzung gilt für das gesamte Schuljahr.
+11
+
+405.30
+Für die Berechnung der Herabsetzung des Beschäftigungsgrades ist der
+Beschäftigungsgrad des Jahres vor Gewährung der Herabsetzung massgebend. *
+1bis
+
+Für das teilzeitbeschäftigte Personal wird der Höchstwert von 20 Prozent im Verhältnis zum Beschäftigungsgrad herabgesetzt. *
 2
 
-Entscheidend ist der Beschäftigungsgrad der letzten fünf Schuljahre
-(Durchschnitt der 5 Jahre).
 3
 
-Die Herabsetzung der Beschäftigung hat eine entsprechende Verminderung der Besoldung zur Folge.
+…*
+
+Die Herabsetzung des Beschäftigungsgrades hat eine entsprechende Verminderung der Besoldung zur Folge. *
 4
 
-Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrades die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge), um das versicherte Gehalt auf dem früheren Stand beizubehalten.
+Der Staat übernimmt, während maximal fünf aufeinanderfolgenden
+Jahren, für den Teil des herabgesetzten Beschäftigungsgrades die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge (Arbeitgeber- und
+Arbeitnehmerbeiträge) um das versicherte Gehalt auf dem früheren Stand
+beizubehalten. *
+5
+
+Diese Massnahme ist für eine ununterbrochene Dauer von maximal 5
+Jahren, aber bis spätestens bis zum Ende des Schuljahres, in welchem das
+Personal das ordentliche AHV-Rentenalter erreicht hat, gültig. *
+6
+
+Diese Massnahme kann mit den in den Artikeln 29a und 29b dieser Verordnung vorgesehenen Massnahmen kombiniert werden. *
+7
+
+Art. 29a * Herabsetzung der Wochenarbeitszeit ohne Lohnkürzung
+Ab Beginn des flexiblen Rentenalters wird das Personal, welches zum
+Zeitpunkt der Gesuchstellung einen Beschäftigungsgrad von mindestens
+50 Prozent hat, von dem für die Bildung zuständigen Departement um eine
+Unterrichtsstunde pro Woche entlastet.
+1
+
+2
+
+Diese Herabsetzung gilt das gesamte Schuljahr.
+
+Der Beschäftigungsgrad der Lehrperson muss während der letzten fünf
+Jahre vor dem Inkrafttreten der Herabsetzung durchschnittlich mindestens
+75 Prozent betragen.
+3
+
+Der Anspruch auf diese Entlastung wird bis zum Ende des Schuljahres, in
+welchem die Lehrperson das ordentliche AHV-Rentenalter erreicht,
+gewährt.
+4
+
+Das für die Bildung zuständige Departement ist für die Anwendungsbestimmungen dieser Massnahme zuständig.
+5
+
+Diese Massnahme kann mit den in den Artikeln 29 und 29b vorgesehenen
+Massahmen kombiniert werden.
+6
+
+12
+
+405.30
+Art. 29b * Verzicht auf eine Funktion mit Wiederaufnahme einer untergeordneten Stelle
+Im Rahmen der beruflichen Mobilität hat das Personal, welches eine
+Funktion im Sinne des nachfolgenden Absatzes inne hat, die Möglichkeit,
+diese Funktion aufzugeben, um eine tiefer eingestufte Funktion im Lehrbereich oder eine Verwaltungsfunktion in der entsprechenden Lohnklasse zu
+übernehmen, sofern eine Stelle frei ist und die Anforderungen an die Stelle
+erfüllt werden. Von dieser Möglichkeit kann frühestens zu Beginn des Verwaltungsjahres, das auf dasjenige folgt, in dem die Lehrperson das flexible
+Rentenalter erreicht hat, Gebaruch geamcht werden.
+1
+
+Diese Massnahme betrifft die Funktionen des Direktors der Sekundarstufe
+II, des Sektionschefs einer Berufsfachschule, des pädagogischen Beraters
+des Sonderschulwesens, des Inspektors der Sekundarstufe II und des Inspektors der obligatorischen Schulzeit.
+2
+
+Der Staat übernimmt die Bezahlung sämtlicher Beiträge an die berufliche
+Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge), die sich aus der Änderung der Lohnklasse ergeben und es ermöglichen, das versicherte Gehalt
+auf dem früheren Stand beizubehalten.
+3
+
+Die Übernahme gemäss Absatz 3 gilt für eine Dauer von höchstens drei
+aufeinander folgenden Verwaltungsjahren, spätestens jedoch bis zum Ende
+des Verwaltungsjahres, in dem das Personal das gesetzliche AHV-Alter erreicht hat. Falls das Personal nach diesen drei Verwaltungsjahren oder
+über das Ende des Verwaltungsjahres hinaus, in dem es das gesetzliche
+AHV-Alter erreicht hat, weiterhin erwerbstätig bleibt, findet die Massnahme
+keine Anwendung mehr und es treten sämtliche mit der neuen Stelle verbundenen Bedingungen in Kraft.
+4
+
+Diese Massnahme kann mit den in den Artikeln 29 und 29a der vorliegenden Verordnung vorgesehenen Massnahmen kombiniert werden.
 5
 
 Art. 30
@@ -558,12 +664,13 @@ kompensieren, kann dem Personal, welches sich vorzeitig pensionieren
 lässt, bei seinem Austritt eine Kapitalabfindung entrichtet werden.
 1
 
-Diese beträgt zwischen 20'000 und 35'000 Franken bei einer Vorpensionierung von mindestens einem Jahr vor der statutarischen Pensionierung.
-Dieser Betrag wird vom Staatsrat alljährlich festgelegt, insbesondere aufgrund der Arbeitsmarktsituation und der Ausrichtung der Personalpolitik.
-Bruchstücke eines Jahres werden prorata temporis berücksichtigt.
+Diese beträgt zwischen 20'000 und 35'000 Franken bei einer Vorpensionierung von mindestens einem Jahr vor dem Referenzrücktrittsalter. Dieser
+Betrag wird vom Staatsrat alljährlich festgelegt, insbesondere aufgrund der
+Arbeitsmarktsituation und der Ausrichtung der Personalpolitik. Bruchstücke
+eines Jahres werden prorata temporis berücksichtigt. *
 2
 
-11
+13
 
 405.30
 Betrug der Beschäftigungsgrad in den letzten fünf Jahren nicht dauernd
@@ -579,8 +686,8 @@ Art. 31
 
 Anerkennung der Diensttreue und Pensionierung
 
-Die Anerkennung der Diensttreue des aktiven Personals oder derjenigen
-Lehrpersonen, welche in den Ruhestand treten, wird in einer Sonderverordnung des Staatsrates behandelt.
+Die Anerkennung der Diensttreue des aktiven Personals, welches in den
+Ruhestand tritt, wird in einer Sonderverordnung des Staatsrates behandelt. *
 1
 
 Art. 32
@@ -589,7 +696,7 @@ Jugend und Sport
 
 Auf Vormeinung der Schuldirektion und des Sportamts ist der zuständige
 Dienstchef für die Gewährung von bezahlten Sonderurlauben bis maximal
-zwölf Tage pro Jahr (prorata temporis) an Unterrichtstagen zuständig:
+zwölf Tage pro Jahr (pro rata des Beschäftigungsgrades) an Unterrichtstagen zuständig: *
 1
 
 a)
@@ -614,11 +721,12 @@ der Schuldirektion mindestens 3 Monate im Voraus unterbreitet werden und
 den Ort, die Art, das Datum und die Dauer des Kurses enthalten.
 2
 
-12
+14
 
 405.30
 Bei Meinungsverschiedenheiten kann das Urlaubsgesuch für Jugend und
-Sport für einen definitiven Entscheid an den Departementsvorsteher weitergeleitet werden.
+Sport für einen Entscheid an den Departementsvorsteher weitergeleitet
+werden. *
 3
 
 Art. 33
@@ -626,7 +734,7 @@ Art. 33
 
 Engagement bei der Feuerwehr
 
-Kein Lohnabzug erfolgt, wenn eine Lehrperson aufgeboten wird:
+Kein Lohnabzug erfolgt, wenn das Personal aufgeboten wird: *
 
 a)
 
@@ -643,8 +751,8 @@ Die im Rahmen von Absatz 1 von der durchführenden Instanz ausgerichtete Kursent
 2
 
 Für andere Aktivitäten (namentlich KWRO-Kurse) und die Beteiligung an
-einer örtlichen Feuerwehrkommission muss bei der Schuldirektion unbezahlter Urlaub beantragt werden. In diesem Fall erhält die Lehrperson die
-Entschädigung.
+einer örtlichen Feuerwehrkommission muss bei der Schuldirektion unbezahlter Urlaub beantragt werden. In diesem Fall erhält das Personal die
+Entschädigung. *
 3
 
 In allen Fällen ist eine Fotokopie des Aufgebots an die Schuldirektion sowie an die zuständige Dienststelle des Departements zu richten.
@@ -654,8 +762,8 @@ Art. 34
 
 Unbezahlter Langzeiturlaub
 
-Die Anstellungsbehörde kann mit Vormeinung der Schuldirektion einer
-Lehrperson unbezahlten Urlaub von maximal zwei Jahren gewähren.
+Die Anstellungsbehörde kann auf Vormeinung der Schuldirektion einer
+Lehrperson unbezahlten Urlaub von maximal zwei Jahren gewähren. *
 1
 
 Ein gewährter, unbezahlter Urlaub kann je nach Bedarf an Unterrichtspersonal zeitlich verschoben werden.
@@ -673,7 +781,7 @@ Unbezahlter Langzeiturlaub kann nicht mit anderen, in dieser Verordnung
 festgelegten Urlauben kumuliert werden.
 4
 
-13
+15
 
 405.30
 Für den Antragsteller gelten für die Dauer des unbezahlten Urlaubs Artikel
@@ -682,8 +790,18 @@ nicht. Nicht anwendbar sind ausserdem während diesem Zeitraum die Bestimmungen 
 Gemeinwesen und ihrer Amtsträger vom 10. Mai 1978.
 5
 
-Während ihres unbezahlten Urlaubs muss die Lehrperson alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen (Unfallversicherung, evt. berufliche Vorsorge usw.).
+Während seines unbezahlten Urlaubs muss das Personal alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen (Unfallversicherung, evt. berufliche Vorsorge usw.). *
 6
+
+Art. 34a * Elternurlaub
+Das Personal, Eltern von Kindern zwischen 0 und 12 Jahren, hat einen
+Anspruch auf einen unbezahlten Elternurlaub von maximal dem Doppelten
+der Wochenarbeitszeit pro Schuljahr (pro rata temporis).
+1
+
+Während dieser Zeitspanne übernimmt der Arbeitgeber die Bezahlung der
+ordentlichen Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs.
+2
 
 Art. 35
 
@@ -694,24 +812,21 @@ Unter Einhaltung sämtlicher nachfolgender Bedingungen kann bei der Anstellungsb
 
 a)
 
-b)
-
-c)
-
-d)
-
 der Bildungsurlaub wird grundsätzlich für sechs aufeinanderfolgende
 Monate gewährt. Er kann in Zeitspannen von mindestens drei Monaten aufgeteilt werden;
-die Lehrperson muss eine unbefristete Anstellung innehaben, während zehn Jahren eine pädagogische Tätigkeit an einer öffentlichen
-Walliser Schule ausgeübt haben und darf nicht weniger als fünf Jahre
-vor dem ordentlichen Rücktrittsalter stehen;
-die Lehrperson verpflichtet sich, nach ihrer Rückkehr für drei Jahre an
-der Walliser Schule tätig zu sein (bei einem Verstoss gegen diese Bestimmung wird eine Geldstrafe prorata temporis ausgesprochen);
+b) * die Lehrperson muss eine Anstellung auf unbestimmte Zeit innehaben, während zehn Jahren eine pädagogische Tätigkeit an einer öffentlichen Walliser Schule ausgeübt haben und darf nicht den Beginn
+des flexiblen Rentenalters erreicht haben;
+c) * die Lehrperson verpflichtet sich, nach ihrer Rückkehr für drei Jahre an
+der Walliser Schule tätig zu sein (bei einem Verstoss gegen diese Bestimmung wird eine Geldstrafe pro rata temporis ausgesprochen),
+und
+d)
 die Lehrperson verpflichtet sich, dem Departement nach ihrem Bildungsurlaub einen Bericht über ihre Tätigkeiten einzureichen.
-
 Der Antragsteller reicht sein Gesuch mindestens ein Jahr vor dem geplanten Urlaubsantritt beim Departement ein.
 2
 
+16
+
+405.30
 3
 
 Dem Gesuch sind folgende Dokumente beizulegen:
@@ -729,9 +844,6 @@ Das Departement kann beim Institut oder der Ausbildungseinrichtung und
 der Schuldirektion, die vom Urlaub des Antragstellers direkt betroffen ist, jederzeit eine Vormeinung über die Qualität des eingereichten Entwurfs einholen. Es kann weitere Meinungen einholen.
 4
 
-14
-
-405.30
 Das Departement gewährt jenen Gesuchen Priorität, die den Bedürfnissen
 der Schule am besten entsprechen.
 5
@@ -756,8 +868,6 @@ b)
 
 c)
 
-d)
-
 bei Todesfällen:
 1.
 fünf Tage: Ehepartner, Konkubinatspartner, Kind,
@@ -780,6 +890,11 @@ oder Schwester, Schwager oder Schwägerin), unter der Bedingung, dass die Feier 
 3.
 bei Sonderfällen (namentlich Feier im Ausland) entscheidet der
 Departementsvorsteher;
+17
+
+405.30
+d)
+
 Umzug der Hauptwohnung: ein Arbeitstag.
 
 Bei Krankheit oder Unfall eines nahen Verwandten ist der Dienstchef ermächtigt, Sonderurlaub von höchstens einem Wochenpensum für eine und
@@ -792,9 +907,6 @@ Dem teilzeitbeschäftigten Personal werden Sonderurlaube gewährt, wenn
 das Ereignis auf einen Schultag fällt.
 3
 
-15
-
-405.30
 Konkubinatspartner erhalten dieselben vorerwähnten Sonderurlaube wie
 verheiratete Personen und eingetragene Partnerschaften gleichgeschlechtlicher Paare. Als Konkubinatspartner gelten Paare, die im gleichen Haushalt
 leben.
@@ -839,6 +951,9 @@ Stellvertretungen handelt, erhält im Folgejahr einen Erfahrungsanteil. Sie ist
 dafür verantwortlich, einen Antrag auf Anerkennung einzureichen.
 4
 
+18
+
+405.30
 Art. 40
 
 Besoldung der Stellvertreter bei Krankheit, Unfall oder obligatorischem Militärdienst
@@ -849,9 +964,6 @@ selbst verschuldeten Absenzen wie Krankheit, Unfall oder obligatorischer
 Militärdienst Anrecht auf folgende Leistungen:
 1
 
-16
-
-405.30
 Beschäftigungsdauer
 
 Dauer des Besoldungsanspruchs
@@ -898,6 +1010,9 @@ Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo
 der Mutterschaftsentschädigung direkt durch die Lehrperson einzufordern.
 2
 
+19
+
+405.30
 Art. 43
 
 Reduktion der Unterrichtszeit für Spezialaufgaben
@@ -910,18 +1025,13 @@ die Folgendes erfordern:
 a)
 b)
 c)
+d)
+e)
 
 eine persönliche Zusatzausbildung, die vom Departement verlangt
 wird;
 eine differenzierte pädagogische Tätigkeit zugunsten der Schüler;
 eine Ausbildung, von der die Kollegen profitieren;
-
-17
-
-405.30
-d)
-e)
-
 eine Unterstützung für Projekte, die vom Departement validiert wurden;
 ein Engagement für ein vom Departement erteiltes Mandat.
 
@@ -958,19 +1068,19 @@ Die Entschädigungen werden gemäss der Tabelle im Spesenreglement
 berechnet.
 3
 
+20
+
+405.30
 5 Arbeitszeit
 Art. 45
 
 Arbeitszeit
 
-Die wöchentliche Arbeitszeit für Lehrpersonen, die Vollzeit beschäftigt sind
-und deren Beschäftigungsgrad in Prozent ausgedrückt wird (namentlich Anstellung für Spezialaufgaben oder besondere pädagogische Funktionen prorata temporis für das Personal, das Teilzeit angestellt ist) beträgt im
-Durchschnitt 42 Stunden.
+Die wöchentliche Arbeitszeit für das Personal, das Vollzeit beschäftigt ist
+und deren Beschäftigungsgrad in Prozent ausgedrückt wird (namentlich Anstellung für Spezialaufgaben oder besondere pädagogische Funktionen pro rata temporis für das Personal, das Teilzeit angestellt ist) beträgt im
+Durchschnitt 42 Stunden. *
 1
 
-18
-
-405.30
 Die Aufgaben im Zusammenhang mit den Bereichen "Zusammenarbeit
 und diverse Ausgaben" sowie "Weiterbildung" liegen in der Verantwortung
 der Lehrperson. Als Vorgesetzter überwacht der Schuldirektor die Erfüllung
@@ -995,13 +1105,13 @@ Bereichen den Bestimmungen zum Statut des Personals des Kantons Wallis sowie dem
 
 a)
 b)
-c)
-d)
+c) *
+d) *
 
 Jahresarbeitszeit;
 Tägliche Arbeitszeit;
-Ferienanspruch;
-Ferienanspruch.
+Ferienanspruch, und
+die administrativen Massnahmen.
 
 Art. 47
 
@@ -1015,6 +1125,9 @@ Vollamt haben keinen Anspruch auf eine Entschädigung für geleistete Stellvertr
 
 In Sonderfällen entscheidet das Departement.
 
+21
+
+405.30
 Art. 48
 
 Besoldung nach Lektionen
@@ -1026,9 +1139,6 @@ Weiter gelten die Bestimmungen von Artikel 40 bis 42 der vorliegenden
 Verordnung.
 2
 
-19
-
-405.30
 6 Primarschulunterricht
 Art. 49
 
@@ -1057,27 +1167,11 @@ am Ende der Stellvertretung.
 Klasse, wird der Lektionentarif angewendet, der für ihren Beschäftigungsgrad gilt, für die sie angestellt wurde.
 4
 
-Art. 50
+Art. 50 *
 
-Herabsetzung der Beschäftigung ohne Einfluss auf die Besoldung
+22
 
-Die Lehrperson, die vor Beginn des Schuljahres das 58. Altersjahr vollendet hat, kann vom Departement um bis zu drei Unterrichtslektionen pro
-Woche für die Primarschule (1. bis 8. Schuljahr) entlastet werden, ohne
-Einfluss auf die Besoldung, sofern sie ihren Beruf während mindestens 20
-Jahren in den öffentlichen Schulen des Kantons oder in den durch den
-Staat anerkannten und subventionierten Privatschulen ausgeübt und in den
-vergangenen fünf Jahren im Durchschnitt 75 Prozent gearbeitet hat. *
-1
-
-Der Anspruch auf Entlastung kann über das Ende des Schuljahres hinaus
-gewährt werden, in dem die Lehrperson ihr 62. Altersjahr abschliesst, darf
-aber kumulativ das Äquivalent von zwölf Lektionen nicht übersteigen.
-2
-
-Die Anwendungsbestimmungen dieser Massnahme fallen in den Kompetenzbereich des Departements.
-3
-
-20
+…
 
 405.30
 7 Sekundarstufe I
@@ -1113,27 +1207,13 @@ September 2011 festgelegte Besoldung. Die definitive Abrechnung erfolgt
 am Ende der Stellvertretung.
 5
 
-21
+Art. 52 *
+
+…
+
+23
 
 405.30
-Art. 52
-
-Reduktion der Tätigkeit ohne Herabsetzung der Besoldung
-
-Die Lehrperson, die vor Beginn des Schuljahres das 58. Altersjahr vollendet hat, kann vom Departement um bis zu drei Unterrichtslektionen pro
-Woche für die Orientierungsschule entlastet werden; dies ohne Einfluss auf
-die Besoldung, sofern sie ihren Beruf während mindestens 20 Jahren in
-den öffentlichen Schulen des Kantons oder in den durch den Staat anerkannten und subventionierten Privatschulen ausgeübt und in den vergangenen fünf Jahren im Durchschnitt 75 Prozent gearbeitet hat.
-1
-
-Der Anspruch auf Entlastung kann über das Ende des Schuljahres hinaus
-gewährt werden, in dem die Lehrperson ihr 62. Altersjahr abschliesst, darf
-aber kumulativ das Äquivalent von zwölf Lektionen nicht übersteigen.
-2
-
-Die Anwendungsbestimmungen dieser Massnahme fallen in den Kompetenzbereich des Departements.
-3
-
 8 Mittelschul- und Berufsschulunterricht
 Art. 53
 
@@ -1162,9 +1242,6 @@ Die Lektionentarife der Stellvertreter werden im Anhang der vorliegenden
 Verordnung präzisiert.
 1
 
-22
-
-405.30
 Stellvertreter, die im Besitz der erforderlichen Titel und Diplome sind, erhalten 90 Prozent der Besoldung jener Besoldungsklasse (einschliesslich
 Anteil 13. Monatslohn, Erfahrungsanteil und Ferienanspruch), die einer
 Lehrperson mit einer Jahresanstellung zugeteilt wird. Ist dies nicht der Fall,
@@ -1179,6 +1256,9 @@ auf Gesuch der Direktion entscheiden, ob diese Unterrichtslektionen zur
 Entlastung teilweise oder vollständig entschädigt werden.
 3
 
+24
+
+405.30
 Die Lehrpersonen der Sekundarstufe II, die für ein regelmässiges Teilpensum während des ganzen Schuljahres angestellt sind, werden für jene Unterrichtslektionen, die sie als Stellvertretung an ihrer Schule erteilen, gemäss ihrer Besoldung entlöhnt. Beträgt ihr Wochenprogramm aber 20 oder
 mehr Unterrichtslektionen, erhalten sie für die ersten sechs Unterrichtslektionen eines Semesters keine Entschädigung. Beträgt ihr Wochenprogramm zwölf oder mehr, jedoch weniger als 20 Unterrichtslektionen, erhalten sie für die ersten drei Unterrichtslektionen eines Semesters keine Entschädigung.
 4
@@ -1195,60 +1275,20 @@ Die Schuldirektion hat bei Abwesenheit von Lehrpersonen, die in einer getrennten
 Stellvertretung oder die Möglichkeit einer Zusammenlegung ohne Stellvertretung zu entscheiden.
 6
 
-23
+Art. 55 *
 
-405.30
-Art. 55
+…
 
-Herabsetzung der Beschäftigung ohne Einfluss auf die Besoldung
+Art. 56 *
 
-Die Lehrperson, die vor Beginn des Schuljahres das 58. Altersjahr vollendet hat, kann vom Departement um bis zu drei Unterrichtslektionen pro
-Woche für die allgemeine Mittelschule entlastet werden; dies, sofern sie einer Vorsorgeeinrichtung des Staates Wallis angegliedert ist und ihr ordentliches Rücktrittsalter gemäss den Bestimmungen in Artikel 15 des Gesetzes
-über die staatlichen Vorsorgeeinrichtungen vom 12. Oktober 2006 nicht ändern liess, ohne Einfluss auf ihre Besoldung, falls sie ihren Beruf während
-mindestens 20 Jahren an den öffentlichen Schulen des Kantons oder an
-den durch den Staat anerkannten und subventionierten Privatschulen ausgeübt und in den vergangenen fünf Jahren im Durchschnitt 75 Prozent gearbeitet hat.
-1
+…
 
-Der Anspruch auf Entlastung kann über das Ende des Schuljahres hinaus
-gewährt werden, in dem die Lehrperson ihr 62. Altersjahr abschliesst, darf
-aber kumulativ das Äquivalent von zwölf Lektionen nicht übersteigen.
-2
-
-Die Anwendungsbestimmungen dieser Massnahme fallen in den Kompetenzbereich des Departements für Erziehung, Kultur und Sport.
-3
-
-Art. 56
-
-Reduktion der Tätigkeit ohne Herabsetzung der Besoldung
-
-Die Lehrperson, die vor Beginn des Schuljahres das 60. Altersjahr vollendet hat und ihr ordentliches Rücktrittsalter nicht gemäss den Bestimmungen in Artikel 15 des Gesetzes über die staatlichen Vorsorgeeinrichtungen
-vom 12. Oktober 2006 ändern liess, kann vom Departement um bis zu zwei
-Unterrichtslektionen pro Woche für die allgemeine Mittelschule entlastet
-werden; dies, sofern sie bei der Vorsorgeeinrichtung des Staates Wallis
-angegliedert ist, ohne Einfluss auf ihre Besoldung und falls sie ihren Beruf
-während mindestens 20 Jahren an den öffentlichen Schulen des Kantons
-oder an den durch den Staat anerkannten und subventionierten Privatschulen ausgeübt und in den vergangenen fünf Jahren im Durchschnitt 75 Prozent gearbeitet hat.
-1
-
-Der Anspruch auf Entlastung kann über das Ende des Schuljahres hinaus
-gewährt werden, in dem die Lehrperson ihr 62. Altersjahr abschliesst, darf
-aber kumulativ das Äquivalent von zwölf Lektionen nicht übersteigen.
-2
-
-Die Anwendungsbestimmungen dieser Massnahme fallen in den Kompetenzbereich des Departements für Erziehung, Kultur und Sport.
-3
-
-24
-
-405.30
 9 Schluss- und Übergangsbestimmungen
 Art. 57
 
 Anwendung
 
-Das Departement für Erziehung, Kultur und Sport und das Departement
-für Finanzen, Institutionen und Gesundheit werden mit der Anwendung der
-vorliegenden Verordnung beauftragt.
+Das Departement, nach Anhören des für die Finanzen zuständigen Departements, wird mit der Anwendung der vorliegenden Verordnung beauftragt. *
 1
 
 Art. 58
@@ -1261,6 +1301,9 @@ der Beamten und Angestellten des Staates Wallis vom 12. November 1982
 sowie die entsprechende Verordnung sinngemäss anwendbar.
 1
 
+25
+
+405.30
 Art. 59
 
 Streitigkeiten
@@ -1283,7 +1326,7 @@ Die vorliegende Verordnung tritt auf den 1. September 2012 in Kraft.
 Sie hebt die Verordnung über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen vom 30. September 1983 auf.
 2
 
-25
+26
 
 405.30
 
@@ -1292,8 +1335,6 @@ Beschluss
 20.06.2012
 16.03.2016
 
-26
-
 Inkrafttreten
 01.09.2012
 01.08.2015
@@ -1306,33 +1347,649 @@ Art. 50 Abs. 1
 Erstfassung
 geändert
 
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Ingress
+Art. 4 Abs. 1
+Art. 8 Abs. 1
+Art. 14 Abs. 1
+Art. 15 Abs. 6
+Art. 15 Abs. 7
+Art. 16 Abs. 2
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 3
+Art. 23a
+Art. 24 Abs. 3
+Art. 25
+Art. 26
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 27 Abs. 2, a)
+Art. 27 Abs. 2, b)
+Art. 27 Abs. 2, c)
+Art. 27 Abs. 2, d)
+Art. 27 Abs. 3
+Art. 27 Abs. 4
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 1, b)
+Art. 29 Abs. 1bis
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 29 Abs. 5
+Art. 29 Abs. 6
+Art. 29 Abs. 7
+Art. 29a
+Art. 29b
+Art. 30 Abs. 2
+Art. 31 Abs. 1
+Art. 32 Abs. 1
+Art. 32 Abs. 3
+Art. 33 Abs. 1
+Art. 33 Abs. 3
+Art. 34 Abs. 1
+Art. 34 Abs. 6
+Art. 34a
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
 Quelle Publikation
 BO/Abl. 27/2012
 BO/Abl. 13/2016,
 8/2015
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+
+27
+
+405.30
+Beschluss
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+
+28
+
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Art. 35 Abs. 1, b)
+Art. 35 Abs. 1, c)
+Art. 45 Abs. 1
+Art. 46 Abs. 1, c)
+Art. 46 Abs. 1, d)
+Art. 50
+Art. 52
+Art. 55
+Art. 56
+Art. 57 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+Quelle Publikation
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
 
 405.30
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Art. 50 Abs. 1
+Ingress
+Art. 4 Abs. 1
+Art. 8 Abs. 1
+Art. 14 Abs. 1
+Art. 15 Abs. 6
+Art. 15 Abs. 7
+Art. 16 Abs. 2
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 3
+Art. 23a
+Art. 24 Abs. 3
+Art. 25
+Art. 26
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 27 Abs. 2, a)
+Art. 27 Abs. 2, b)
+Art. 27 Abs. 2, c)
+Art. 27 Abs. 2, d)
+Art. 27 Abs. 3
+Art. 27 Abs. 4
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 1, b)
+Art. 29 Abs. 1bis
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 29 Abs. 5
+Art. 29 Abs. 6
+Art. 29 Abs. 7
+Art. 29a
+Art. 29b
+Art. 30 Abs. 2
+Art. 31 Abs. 1
+Art. 32 Abs. 1
+Art. 32 Abs. 3
+Art. 33 Abs. 1
+Art. 33 Abs. 3
+Art. 34 Abs. 1
+Art. 34 Abs. 6
+Art. 34a
+Art. 35 Abs. 1, b)
+Art. 35 Abs. 1, c)
 
 Beschluss
 20.06.2012
-16.03.2016
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
 
 Inkrafttreten
 01.09.2012
-01.08.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 27/2012
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+
+29
+
+405.30
+Element
+Art. 45 Abs. 1
+Art. 46 Abs. 1, c)
+Art. 46 Abs. 1, d)
+Art. 50
+Art. 50 Abs. 1
+
+Beschluss
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+16.03.2016
+
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.08.2015
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+Art. 52
+Art. 55
+Art. 56
+Art. 57 Abs. 1
+
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+30
+
+Quelle Publikation
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
 BO/Abl. 13/2016,
 8/2015
-
-27
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
