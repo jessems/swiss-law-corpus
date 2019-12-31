@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/38702/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/194263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII E/1/3/1
 Verordnung über den Vollzug der Verordnung über den
 Energiefonds
 (Energiefondsvollzugsverordnung, VV Enf)
-Vom 6. März 2018 (Stand 1. Januar 2019)
+Vom 6. März 2018 (Stand 1. Januar 2020)
 
 Der Regierungsrat,
 gestützt auf die Artikel 7–9 der Verordnung über den Energiefonds 1),
@@ -190,7 +190,8 @@ Abwärmenutzung;
 b.
 Wärmekraftkopplungsanlagen;
 c.
-wegweisende Projekte für den Kanton zur Energienutzung (Leuchtturmprojekte);
+wegweisende Projekte für den Kanton zur Energienutzung
+(Leuchtturmprojekte);
 d.
 Nutzungsgradverbesserungen (gewerbliche/industrielle Prozesse);
 e.
@@ -218,7 +219,11 @@ Die Begleitung einer Sanierung durch einen Energie-Coach wird mit Förderbeiträ
 Im Rahmen der Beratung ist der Gebäudeenergieausweis der Kantone
 (GEAK plus) zu erstellen.
 4
-Für die Impulsberatung Heizungsersatz wird ein Förderbeitrag gewährt. *
+Ein Förderbeitrag wird gewährt für: *
+a. *
+die Impulsberatung Heizungsersatz;
+b. *
+die Beratung «makeheatsimple».
 1
 
 Art. 18
@@ -295,6 +300,56 @@ Inhalt geändert
 
 SBE 2018 48
 
+17.12.2019
+
+01.01.2020
+
+Art. 17 Abs. 4
+
+geändert
+
+SBE 2019 40
+
+17.12.2019
+
+01.01.2020
+
+Art. 17 Abs. 4, a.
+
+eingefügt
+
+SBE 2019 40
+
+17.12.2019
+
+01.01.2020
+
+Art. 17 Abs. 4, b.
+
+eingefügt
+
+SBE 2019 40
+
+17.12.2019
+
+01.01.2020
+
+Anhang A2
+
+Inhalt geändert
+
+SBE 2019 40
+
+17.12.2019
+
+01.01.2020
+
+Anhang A3
+
+Inhalt geändert
+
+SBE 2019 40
+
 5
 
 VII E/1/3/1
@@ -330,7 +385,57 @@ eingefügt
 
 SBE 2018 48
 
+Art. 17 Abs. 4
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 40
+
+Art. 17 Abs. 4, a.
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+SBE 2019 40
+
+Art. 17 Abs. 4, b.
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+SBE 2019 40
+
 Anhang A1
+
+11.12.2018
+
+01.01.2019
+
+Inhalt geändert
+
+SBE 2018 48
+
+Anhang A2
+
+17.12.2019
+
+01.01.2020
+
+Inhalt geändert
+
+SBE 2019 40
+
+Anhang A3
 
 11.12.2018
 
@@ -342,13 +447,13 @@ SBE 2018 48
 
 Anhang A3
 
-11.12.2018
+17.12.2019
 
-01.01.2019
+01.01.2020
 
 Inhalt geändert
 
-SBE 2018 48
+SBE 2019 40
 
 6
 
@@ -529,7 +634,7 @@ Erdgas- oder
 Elektroheizungen
 
 Anforderungen
-Für den Ersatz von Heizöl, Erdgas- oder Elektroheizungen durch
+Für den Ersatz von Heizöl-, Erdgas- oder Elektroheizungen durch
 eine Holzfeuerung oder eine Wärmepumpe werden folgende
 Ansätze gewährt.
 Beitragsbemessung
@@ -544,24 +649,32 @@ Autom. Holzheizung
 Luft/Wasser WP
 Wasser/Wasser WP
 Sole/Wasser WP
-* Wärmeverteilsystem
 
 4000 Fr.
 6000 Fr. + 200 Fr./kW th
 4000 Fr.
 6000 Fr. + 250 Fr./kW th
 6000 Fr. + 250 Fr./kW th
+
+50 000 Fr.
+50 000 Fr.
+50 000 Fr.
+
+Kombinationsförderung
+Wärmeverteilsystem *
 2000 Fr. + 100 Fr./kW th
-
-50 000 Fr.
-50 000 Fr.
-50 000 Fr.
-
-* Zusatz (Einbau hydraulisches Wärmeverteilsystem)
+Fenster **
+4000 Fr.
+* Einbau hydraulisches Wärmeverteilsystem
 An die Erstinstallation des hydraulischen Wärmeverteilsystems
-beim Ersatz von Elektro- Einzelspeicher durch Wärmepumpen oder
+beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen oder
 Holzzentralheizungen sowie beim Anschluss an ein bestehendes
 oder neues Wärmenetz, wird ein Zusatzbeitrag bezahlt.
+** Ersatz Fenster
+Die Kombination ist nur möglich mit den Fördermassnahmen M-02,
+M-03, M-04, M-05, M-06 und M-07. Die Fenster müssen
+gleichzeitig ersetzt werden wie die Heizung. Die Fenster müssen
+einen Ug-Wert von ≤ 0.7 W/m2K erreichen.
 Zusatzbestimmungen
 - Die Bedingungen des Wärmepumpen-System-Moduls (WPSM)
 sind bis 15 Kilowatt thermisch einzuhalten. Bei Leistungen über
@@ -642,22 +755,31 @@ Max. Beitrag pro Objekt
 4000 Fr. + 500 Fr./kW
 15 000 Fr.
 
+Kombinationsförderung
+* Mit Photovoltaik
+
+2000 Fr.
+
+* Photovoltaik
+Die Kombination ist nur bei gleichzeitiger Realisierung wie die
+Massnahme M-08 möglich. Mindestleistung für eine
+Kombinationsförderung sind 2 kWp.
 Zusatzbestimmungen
 - Förderberechtigt sind Kollektoren mit Prüfung EN 12975-1/-2
 (Solar Keymark).
+
 - Mindestens 2 Kilowatt thermische Kollektor-Nennleistung
 (Neuanlagen resp. Anlagenerweiterung).
 - Der Einbau einer Wärmemengenzählung zur
 Effizienzüberwachung von Solaranlagen wird einmalig pauschal
 mit 500 Franken gefördert.
-
 Anschluss an
 Wärmenetze
 
 Anforderungen
-Für den Ersatz von Heizöl, Erdgas- oder Elektroheizungen durch
-den Anschluss an ein neues oder bestehendes Wärmenetz
-werden folgende Ansätze gewährt.
+Für den Ersatz von Heizöl-, Erdgas- oder Elektroheizungen durch
+den Anschluss an ein neues oder bestehendes Wärmenetz werden
+folgende Ansätze gewährt.
 Beitragsbemessung
 Kategorie
 kleiner 500 kW th
@@ -673,14 +795,14 @@ Beitragssatz
 
 * Zusatz (Einbau hydraulisches Wärmeverteilsystem)
 An die Erstinstallation des hydraulischen Wärmeverteilsystems
-beim Ersatz von Elektro- Einzelspeicherheizungen, wird ein
+beim Ersatz von Elektro-Einzelspeicherheizungen, wird ein
 Zusatzbeitrag bezahlt.
 Zusatzbestimmungen
 - Diese Beiträge werden auch bei Neubauten ausbezahlt.
-- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent
-mit Wärme aus erneuerbaren Energien betrieben werden
-(Abwärme aus KVA mindestens zu 50 Prozent mit erneuerbarer
-Energie).
+- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent mit
+Wärme aus erneuerbaren Energien betrieben werden (Abwärme
+aus KVA mindestens zu 50 Prozent mit erneuerbarer Energie).
+
 Mehrfachanschluss
 an ein Wärmenetz mit
 einem
@@ -699,21 +821,20 @@ Maximalbeitrag
 30 000 Fr.
 
 * Zusatz (Einbau hydraulisches Wärmeverteilsystem)
-An die Erstinstallation des hydraulischen Wärmeverteilsystems beim
-Ersatz von Elektro- Einzelspeicherheizungen, wird ein Zusatzbeitrag
-bezahlt.
+An die Erstinstallation des hydraulischen Wärmeverteilsystems
+beim Ersatz von Elektro- Einzelspeicherheizungen, wird ein
+Zusatzbeitrag bezahlt.
 Zusatzbestimmungen
 - Diese Beiträge werden auch bei Neubauten ausbezahlt.
+
 - Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent mit
 Wärme aus erneuerbaren Energien betrieben werden (Abwärme
 aus KVA mindestens zu 50 Prozent mit erneuerbarer Energie).
 - Die Kapazität und die Abgänge der Übergabestation sind beim
 erstmaligen Anschluss für die gesamte Siedlung auszulegen.
 Nachträgliche Anschlüsse werden nicht gefördert.
-
 - Für die Gesuchsabwicklung ist eine Partei zu bestimmen. Die
 Aufteilung der Fördersumme ist Sache der Hauseigentümer.
-
 Neubau / Erweiterung
 Wärmenetz
 Neubau / Erweiterung
@@ -722,8 +843,8 @@ Wärmeerzeugungsanlage
 Anforderungen
 Durch den Netzneubau resp. durch die Erweiterung eines
 bestehenden Netzes oder des Neubaus resp. der Erweiterung von
-Wärmeerzeugungsanlagen wird zusätzliche Wärme zur
-Erzeugung von Raumwärme verteilt.
+Wärmeerzeugungsanlagen wird zusätzliche Wärme zur Erzeugung
+von Raumwärme verteilt.
 Beitragsbemessung
 Wärmenetz
 Wärmeerzeugungsanlage
@@ -738,10 +859,9 @@ Zusatzbestimmungen
 Holzheizwerke ist nachzuweisen.
 - Die Wärmelieferung erfolgt an bestehende Bauten und an
 Neubauten.
-- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent
-mit Wärme aus erneuerbaren Energien betrieben werden
-(Abwärme aus KVA mindestens zu 50 Prozent mit erneuerbarer
-Energie).
+- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent mit
+Wärme aus erneuerbaren Energien betrieben werden (Abwärme
+aus KVA mindestens zu 50 Prozent mit erneuerbarer Energie).
 - Der Wärmenetzbetreiber stellt dem Kanton die notwendigen
 Angaben zur Vermeidung von Doppelzählungen zur Verfügung.
 - Die einzureichenden Unterlagen sind im Fördergesuch
@@ -749,16 +869,16 @@ aufgeführt.
 Einzelfall Förderung
 
 Anforderungen
-Abwärmenutzungen, Wärmekraftkopplungsanlagen,
-wegweisende Projekte für den Kanton zur Energienutzung
-(Leuchtturmprojekte), Nutzungsgradverbesserungen
-(gewerbliche/industrielle Prozesse), energetische
-Bestandsaufnahmen (Energie-Check-Up) sowie
+Abwärmenutzungen, Wärmekraftkopplungsanlagen, wegweisende
+Projekte für den Kanton zur Energienutzung (Leuchtturmprojekte),
+Nutzungsgradverbesserungen (gewerbliche/industrielle Prozesse),
+energetische Bestandsaufnahmen (Energie-Check-Up) sowie
 Weiterbildungskurse und Informationsveranstaltungen werden im
 Einzelfall beurteilt und gefördert.
 Beitragsbemessung
 Die Beiträge richten sich nach der Gesamtenergieeffizienz der
-Massnahme resp. dem Ausmass der Nutzungsgradverbesserung. Der Beitrag wird objektbezogen berechnet.
+Massnahme resp. dem Ausmass der Nutzungsgrad-verbesserung.
+Der Beitrag wird objektbezogen berechnet.
 
 A3. Anhang: Förderbereich Energiecoaching / Energieeffizienz
 Energiecoaching und
@@ -787,7 +907,7 @@ Heizsystemwechsel:
 Beitragsbemessung
 Heizimpulsberatung
 
-250 Fr.
+300 Fr.
 
 Zusatzbestimmungen
 - Die einzureichenden Unterlagen sind im Fördergesuch
@@ -839,8 +959,22 @@ Sanierung
 6 Fr./m2 EBF
 3 Fr./m2 EBF
 5 Fr./m2 EBF
-
 20 000 Fr.
+
+Zusatzbestimmungen
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
+Fernsteuerung von
+Heizungen
+
+Anforderungen
+Für den Einbau einer Fernsteuerung für die Heizung in einem
+bestehenden, nicht dauerhaft bewohnten Gebäude werden
+folgende Beiträge gewährt.
+Beitragsbemessung
+Fernsteuerung
+
+200 Fr.
 
 Zusatzbestimmungen
 - Die einzureichenden Unterlagen sind im Fördergesuch
