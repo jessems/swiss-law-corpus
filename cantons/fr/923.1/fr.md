@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.1/versions/6331/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.1/versions/6566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la pêche
 
 (LPêche)
 
-du 15.05.1979 (version entrée en vigueur le 01.04.2019)
+du 15.05.1979 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -373,7 +373,8 @@ Décrète:
 - c) d'assurer la formation des agents chargés de l'aménagement piscicole et de la surveillance de la pêche, ainsi que des pêcheurs professionnels;
 - d) d'encourager l'écoulement du poisson indigène;
 - e) de remettre en état et d'améliorer les eaux piscicoles publiques;
-- f) d'encourager l'information du public dans le domaine de la connaissance de la faune et de la flore aquatiques.
+- f) d'encourager l'information du public dans le domaine de la connaissance de la faune et de la flore aquatiques;
+- g) de soutenir la pêche professionnelle.
 
 # 6 Surveillance de la pêche
 
@@ -552,6 +553,7 @@ BL/AGS 1979 f 76 / d 78
 | 17.05.2017 | Art. 45 | modifié | 01.08.2017 | 2017_043 |
 | 17.05.2017 | Art. 45a | modifié | 01.08.2017 | 2017_043 |
 | 02.04.2019 | Art. 7 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 25.06.2020 | Art. 41 al. 1, g) | introduit | 01.01.2020 | 2020_087 |
 
 # Tableau des modifications – Par article
 
@@ -577,6 +579,7 @@ BL/AGS 1979 f 76 / d 78
 | Art. 36 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 36 | modifié | 28.03.2014 | 01.07.2014 | 2014_034 |
 | Art. 37 | modifié | 18.12.2009 | 01.01.2011 | 2010_004 |
+| Art. 41 al. 1, g) | introduit | 25.06.2020 | 01.01.2020 | 2020_087 |
 | Art. 42 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 42 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 43 | modifié | 28.03.2014 | 01.07.2014 | 2014_034 |

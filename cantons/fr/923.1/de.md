@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.1/versions/6331/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.1/versions/6566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Fischerei
 
 (FischG)
 
-vom 15.05.1979 (Fassung in Kraft getreten am 01.04.2019)
+vom 15.05.1979 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -373,7 +373,8 @@ beschliesst:
 - c) für die Ausbildung der mit der Bewirtschaftung und der Fischereiaufsicht betrauten Beamten sowie der Berufsfischer;
 - d) zur Förderung des Absatzes inländischer Fische;
 - e) zur Wiederherstellung und Verbesserung der öffentlichen Fischgewässer;
-- f) zur Förderung einer der Kenntnis der Pflanzen- und Tierwelt des Wassers dienenden Aufklärung.
+- f) zur Förderung einer der Kenntnis der Pflanzen- und Tierwelt des Wassers dienenden Aufklärung;
+- g) zur Unterstützung der Berufsfischerei.
 
 # 6 Fischereiaufsicht
 
@@ -552,6 +553,7 @@ BL/AGS 1979 f 76 / d 78
 | 17.05.2017 | Art. 45 | geändert | 01.08.2017 | 2017_043 |
 | 17.05.2017 | Art. 45a | geändert | 01.08.2017 | 2017_043 |
 | 02.04.2019 | Art. 7 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 25.06.2020 | Art. 41 Abs. 1, g) | eingefügt | 01.01.2020 | 2020_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -577,6 +579,7 @@ BL/AGS 1979 f 76 / d 78
 | Art. 36 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 36 | geändert | 28.03.2014 | 01.07.2014 | 2014_034 |
 | Art. 37 | geändert | 18.12.2009 | 01.01.2011 | 2010_004 |
+| Art. 41 Abs. 1, g) | eingefügt | 25.06.2020 | 01.01.2020 | 2020_087 |
 | Art. 42 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 42 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 43 | geändert | 28.03.2014 | 01.07.2014 | 2014_034 |
