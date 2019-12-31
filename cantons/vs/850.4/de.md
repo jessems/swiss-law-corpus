@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "de"
-version: "2014-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.4/versions/2165/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.4/versions/2755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jugendgesetz
 
 (JG)
 
-vom 11.05.2000 (Stand 01.10.2014)
+vom 11.05.2000 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis,
 
@@ -321,7 +321,7 @@ verordnet:
 
 ###### Art. 33 Beteiligung des Kantons
 
-<sup>1</sup> Der Kanton beteiligt sich an den Kosten der bewilligten Tagesbetreuungseinrichtungen mit erweiterten Öffnungszeiten auf der Grundlage eines Leistungsvertrags, welcher 30 Prozent der anerkannten Löhne und Kosten der Erziehungsmaterialien ausmacht. \*
+<sup>1</sup> Der Kanton beteiligt sich an den Kosten der bewilligten Tagesbetreuungseinrichtungen mit erweiterten Öffnungszeiten auf der Grundlage eines Leistungsvertrags, welcher zwischen 30 und 35 Prozent der anerkannten Löhne und Kosten der Erziehungsmaterialien ausmacht. \*
 
 <sup>2</sup> Der Kanton beteiligt sich am anerkannten Erziehungsmaterial auf der Grundlage eines Pauschalbetrags pro Kind. \*
 
@@ -677,6 +677,7 @@ CSW BO/Abl. 25/2000, 20/2001
 | 13.06.2014 | 01.10.2014 | Art. 58 Abs. 2 | geändert | BO/Abl. 27/2014, 44/2014 |
 | 13.06.2014 | 01.10.2014 | Art. 58 Abs. 3 | geändert | BO/Abl. 27/2014, 44/2014 |
 | 13.06.2014 | 01.10.2014 | Art. 58 Abs. 4 | geändert | BO/Abl. 27/2014, 44/2014 |
+| 12.03.2020 | 01.01.2020 | Art. 33 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -706,6 +707,7 @@ CSW BO/Abl. 25/2000, 20/2001
 | Art. 24 Abs. 1 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
 | Art. 25 Abs. 1 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
 | Art. 33 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011 |
+| Art. 33 Abs. 1 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 33 Abs. 2 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011 |
 | Art. 33 Abs. 3 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011 |
 | Art. 33 Abs. 4 | 15.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011 |
