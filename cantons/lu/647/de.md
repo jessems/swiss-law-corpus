@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/51512/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9764"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 647
 Gesetz
 über die Grundstückgewinnsteuer
 (GGStG)
-vom 31. Oktober 1961 (Stand 1. Juli 2014)
+vom 31. Oktober 1961 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Luzern,
-auf den Antrag des Regierungsrates 1 und den Bericht einer Kommission,
+auf den Antrag des Regierungsrates1 und den Bericht einer Kommission,
 beschliesst:
 
 1 Steuerpflicht
@@ -119,11 +119,11 @@ die dem Geltungsbereich dieses Gesetzes (§ 1) unterliegen;
 vor oder nach der Veräusserung zum Erwerb eines selbstbewirtschafteten Ersatzgrundstücks in der Schweiz oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücke verwendet wird;
 7. * bei Veräusserung einer dauernd und ausschliesslich selbstgenutzten Wohnliegenschaft (Einfamilienhaus oder Eigentumswohnung mit Ausnahme von Ferien- und
 Zweitwohnungen), soweit der Veräusserungserlös zwei Jahre vor oder nach der
-Veräusserung zum Erwerb oder zum Bau einer gleich genutzten Ersatzliegenschaft
-in der Schweiz verwendet wird.
+Veräusserung zum Erwerb oder zum Bau einer gleich genutzten Ersatzliegenschaft in der Schweiz verwendet wird.
 2
 Bei Veräusserung eines Grundstücks, bei dessen Erwerb oder für dessen Verbesserung
-ein Steueraufschub gemäss Absatz 1 Ziffer 4, 6 oder 7 gewährt wurde, ist der wieder angelegte Gewinn von den Anlagekosten abzurechnen.
+ein Steueraufschub gemäss Absatz 1 Ziffer 4, 6 oder 7 gewährt wurde, ist der wieder
+angelegte Gewinn von den Anlagekosten abzurechnen.
 3
 
 Wird ein Aufschub gemäss Absatz 1 Ziffer 6 oder 7 gewährt, kann die Frist von zwei
@@ -152,7 +152,7 @@ Nr. 647
 2
 
 die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren
-Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007 3 für die Liegenschaften, die Eigentum der institutionellen Begünstigten sind und die von deren Dienststellen benützt werden
+Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 20073 für die Liegenschaften, die Eigentum der institutionellen Begünstigten sind und die von deren Dienststellen benützt werden
 
 …*
 
@@ -191,12 +191,11 @@ Der Anlagewert ergibt sich aus dem Erwerbspreis und den gesetzlichen Anrechnunge
 Erwerbspreis
 a. Grundsatz
 1
-Als Erwerbspreis gilt der Wert der Leistungen, die für den Erwerb des Grundstücks erbracht worden sind. Sofern keine Nachsteuer mehr erhoben werden kann und die erwerbende Person die ungenügende Versteuerung mitverursacht hat, sind bei der Veranlagung
-der letzten steuerbegründenden Veräusserung nicht berücksichtigte Leistungen nicht anrechenbar. *
+Als Erwerbspreis gilt der Wert der Leistungen, die für den Erwerb des Grundstücks erbracht worden sind. Sofern keine Nachsteuer mehr erhoben werden kann und die erwerbende Person die ungenügende Versteuerung mitverursacht hat, sind bei der Veranlagung der letzten steuerbegründenden Veräusserung nicht berücksichtigte Leistungen
+nicht anrechenbar. *
 2
 
-Ist der Erwerbspreis nicht feststellbar, so gilt als solcher der Verkehrswert im Zeitpunkt
-des Erwerbs durch den Veräusserer oder den Rechtsvorgänger. *
+Ist der Erwerbspreis nicht feststellbar, so gilt als solcher der Verkehrswert im Zeitpunkt des Erwerbs durch den Veräusserer oder den Rechtsvorgänger. *
 
 3
 
@@ -334,7 +333,8 @@ Nr. 647
 2
 
 Beim Tausch gilt der Verkehrswert des eingetauschten Grundstücks im Zeitpunkt des
-Tausches als Veräusserungspreis, zuzüglich eine empfangene und abzüglich eine geleistete Aufzahlung. Als Verkehrswert gilt der Preis, der bei einer Veräusserung im gewöhnlichen Geschäftsverkehr mutmasslich erzielt werden könnte.
+Tausches als Veräusserungspreis, zuzüglich eine empfangene und abzüglich eine geleistete Aufzahlung. Als Verkehrswert gilt der Preis, der bei einer Veräusserung im
+gewöhnlichen Geschäftsverkehr mutmasslich erzielt werden könnte.
 3
 
 Die Bestimmungen von § 9 Absatz 2–4 finden sinngemäss Anwendung.
@@ -455,15 +455,17 @@ Gemeinderat.
 § 26
 
 Selbsteinschätzung
-Die Gemeinde fordert, sobald sie von der Veräusserung Kenntnis erhalten hat, den Veräusserer auf, binnen 30 Tagen die zur Berechnung der Grundstückgewinnsteuer notwendigen Angaben zu machen und die entsprechenden Beweismittel aufzulegen. Die Frist
-kann erstreckt werden. *
+Die Gemeinde fordert, sobald sie von der Veräusserung Kenntnis erhalten hat, den
+Veräusserer auf, binnen 30 Tagen die zur Berechnung der Grundstückgewinnsteuer notwendigen Angaben zu machen und die entsprechenden Beweismittel aufzulegen. Die
+Frist kann erstreckt werden. *
 1
 
 2
 
 In den Fällen, in denen kein Grundbucheintrag erfolgt, hat der Veräusserer innert 30
-Tagen seit der Veräusserung der Gemeinde den Abgabetatbestand zu melden und die entsprechenden Beweismittel vorzulegen. Die Frist für die Vorlage von Beweismitteln kann
-erstreckt werden. *
+Tagen seit der Veräusserung der Gemeinde den Abgabetatbestand zu melden und die
+entsprechenden Beweismittel vorzulegen. Die Frist für die Vorlage von Beweismitteln
+kann erstreckt werden. *
 3
 
 …*
@@ -541,7 +543,8 @@ mittels Einsprache angefochten werden.
 § 30 *
 
 Aufsicht über den Vollzug
-Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Grundstückgewinnsteuerwesen aus.
+Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die
+unmittelbare Aufsicht über das Grundstückgewinnsteuerwesen aus.
 1
 
 2
@@ -720,10 +723,7 @@ fünf Jahren nach der Eröffnung auf Antrag oder von Amtes wegen von der Behörd
 
 Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden.
 
-§ 38bis *
-
-…
-
+§ 38bis * …
 § 38a *
 
 3. Nachsteuer
@@ -737,8 +737,8 @@ Für das Verfahren gelten sinngemäss die §§ 26–30, für Fälligkeit und Ver
 
 3
 
-Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach der steuerbegründenden Veräusserung, für welche eine Veranlagung zu Unrecht unterblieben ist oder
-keine vollständige rechtskräftige Veranlagung vorgenommen wurde.
+Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach der steuerbegründenden Veräusserung, für welche eine Veranlagung zu Unrecht unterblieben ist
+oder keine vollständige rechtskräftige Veranlagung vorgenommen wurde.
 4
 
 Das Recht, die Nachsteuer festzusetzen, erlischt fünfzehn Jahre nach der steuerbegründenden Veräusserung.
@@ -838,13 +838,13 @@ Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die H
 § 49 *
 
 Aufteilung
-Der Steuerertrag, einschliesslich der Bussen, geht zur einen Hälfte an die Einwohnergemeinde und zur andern an den Kanton. *
+Der Steuerertrag, einschliesslich der Bussen, fällt zu 70 Prozent an den Kanton und zu
+30 Prozent an die Einwohnergemeinde, in welcher das Grundstück liegt. *
 1
 
 2
 
-Die Einwohnergemeinde, welche die Veranlagung und den Bezug vornimmt, erhält
-eine vom Regierungsrat festzulegende Veranlagungs- und Inkassoprovision.
+Die Einwohnergemeinde, welche die Veranlagung und den Bezug vornimmt, erhält eine vom Regierungsrat festzulegende Veranlagungs- und Inkassoprovision.
 3
 
 Erwirbt eine Einwohnergemeinde Grundstücke für öffentliche Zwecke, fällt dieser
@@ -861,8 +861,7 @@ Gemeindeorgane. *
 
 6
 
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde in den §§ 47 und 48 die Bezeichnung «Verwaltungsgericht» durch
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 47 und 48 die Bezeichnung «Verwaltungsgericht» durch
 «Kantonsgericht» ersetzt.
 SR 642.14
 
@@ -902,9 +901,9 @@ ist der Tag der Anmeldung beim Grundbuch oder der Tag des jeweiligen Vertragsabs
 
 2
 
-Bei Veräusserung von Grundstücken, die als Realersatz gemäss § 4 Absatz 1 Ziffer 4 in
-der vom 1. Januar 1975 bis 31. Dezember 2000 gültigen Fassung erworben wurden, ist
-der wieder angelegte Gewinn vom Anlagewert abzurechnen.
+Bei Veräusserung von Grundstücken, die als Realersatz gemäss § 4 Absatz 1 Ziffer 4
+in der vom 1. Januar 1975 bis 31. Dezember 2000 gültigen Fassung erworben wurden,
+ist der wieder angelegte Gewinn vom Anlagewert abzurechnen.
 3
 
 Nachsteuern werden für Veräusserungen, welche vor dem 1. Januar 2001 erfolgen,
@@ -933,7 +932,7 @@ Das Gesetz tritt am 1. Januar 1962 in Kraft.
 
 3
 
-Es ist vom Regierungsrat zu veröffentlichen 8 und zu vollziehen.
+Es ist vom Regierungsrat zu veröffentlichen8 und zu vollziehen.
 
 7
 8
@@ -1291,6 +1290,7 @@ Titel 7
 Titel 9
 § 49
 § 49 Abs. 1
+§ 49 Abs. 1
 § 50
 § 50 Abs. 1
 § 50 Abs. 2
@@ -1335,6 +1335,7 @@ Beschlussdatum
 17.09.1974
 22.11.1999
 10.09.2007
+18.02.2019
 17.09.1974
 23.01.1995
 23.01.1995
@@ -1378,6 +1379,7 @@ Inkrafttreten
 01.01.1975
 01.01.2001
 01.01.2008
+01.01.2020
 01.01.1975
 01.07.1995
 01.07.1995
@@ -1424,6 +1426,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1464,6 +1467,7 @@ G 2007 9
 G XVIII 639
 G 2000 1
 G 2007 342
+G 2019-017
 G XVIII 639
 G 1995 67
 G 1995 67
@@ -1831,6 +1835,7 @@ Beschlussdatum
 09.03.2009
 09.03.2009
 17.06.2013
+18.02.2019
 
 21
 Inkrafttreten
@@ -1875,6 +1880,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.07.2014
+01.01.2020
 
 Element
 § 34a
@@ -1918,6 +1924,7 @@ Titel 7
 § 5 Abs. 1, 3.
 § 13 Abs. 1, 4.
 § 28 Abs. 2
+§ 49 Abs. 1
 
 Änderung
 eingefügt
@@ -1960,6 +1967,7 @@ aufgehoben
 geändert
 eingefügt
 aufgehoben
+geändert
 geändert
 
 Fundstelle G
@@ -2004,3 +2012,4 @@ G 2009 321
 G 2009 321
 G 2009 321
 G 2014 41
+G 2019-017
