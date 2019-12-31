@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.421"
 title: "Règlement d'exécution de la loi cantonale sur la mensuration officielle"
 lang: "fr"
-version: "2019-07-08"
-source: "https://www.lexfind.ch/tolv/54302/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10208"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi cantonale sur la mensuration officielle (RLCMO)
 
 Etat au
-8 juillet 2019
+1er janvier 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la mensuration officielle (LCMO), du 5 septembre
@@ -176,9 +176,10 @@ cela est nécessaire pour l’exécution des travaux de mensuration.
 c) Remaniement
 parcellaire
 
-Art. 11 1Le service reconnaît la démarcation des immeubles sur la base des
+Art. 115) 1Le service reconnaît la démarcation des immeubles sur la base des
 plans ou des croquis cotés établis par l'ingénieur-géomètre adjudicataire du
-syndicat d'améliorations foncières ou par l'office des améliorations foncières.
+syndicat d'améliorations foncières ou par l'office des améliorations
+structurelles.
 2
 
 Les plans techniques du remaniement parcellaire doivent être remplacés le
@@ -217,14 +218,16 @@ parcelle.
 
 Les bâtiments sont, en raison de leur configuration plus ou moins compliquée,
 assimilés à un certain nombre de points limites, mais au minimum à 3 points.
-Remise des copies Art. 14 Le service remet gratuitement une copie des nouveaux plans à l’office
-de plans
+Le service remet gratuitement une copie des nouveaux plans à l’office
 du registre foncier concerné et à la commune.
+
+Remise des copies Art. 14
+de plans
 
 Section 3: Mise à jour
 Principe
 
-Art. 155) 1Tous les objets de la mensuration officielle sont mis à jour de
+Art. 156) 1Tous les objets de la mensuration officielle sont mis à jour de
 manière permanente ou de manière périodique.
 2
 
@@ -238,18 +241,21 @@ manière permanente:
 a) les points fixes planimétriques et altimétriques de niveau 1, 2 et 3;
 b) les modifications des limites des immeubles;
 c) les constructions nouvelles ou modifiées.
-2
 
-La mise à jour permanente inclut, en principe, tous les objets qui lui sont liés
-ou qui se situent sur le même bien-fonds.
 5)
+6)
 
+Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020.
 Teneur selon A du 8 juillet 2019 (RSN 751.01; FO 2019 N° 28) avec effet rétroactif au 1er
 juillet 2019
 
 3
 
 215.421
+2
+
+La mise à jour permanente inclut, en principe, tous les objets qui lui sont liés
+ou qui se situent sur le même bien-fonds.
 Elle est effectuée à la demande des intéressés ou d’office.
 
 3
@@ -340,13 +346,13 @@ des données de la mensuration officielle.
 Le contrat entre l’utilisateur permanent et le service mentionne cette soustraitance et en fixe les conditions.
 2
 
+4
+
+215.421
 3
 
 Les dispositions sur la rediffusion des données de la mensuration officielle
 sont applicables au bureau technique sous-traitant.
-4
-
-215.421
 Utilisation
 commerciale
 
@@ -354,7 +360,7 @@ Art. 23 1Le service délivre l’autorisation d’utilisation commerciale pour l
 extraits et les restitutions de la mensuration officielle.
 Un émolument complémentaire est perçu selon l’ordonnance fédérale sur
 l’utilisation commerciale des données de la mensuration officielle, du 6
-décembre 19936).
+décembre 19937).
 2
 
 3
@@ -395,7 +401,7 @@ CHAPITRE 4
 Dispositions finales
 Abrogation
 
-Art. 27 Le règlement sur la mensuration cadastrale, du 19 février 19747), est
+Art. 27 Le règlement sur la mensuration cadastrale, du 19 février 19748), est
 abrogé.
 
 Entrée en vigueur
@@ -411,8 +417,8 @@ Le présent règlement entre en vigueur le 1er janvier 1996.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-6)
 7)
+8)
 
 RS 510.622
 RLN V 574
