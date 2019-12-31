@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.300"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.300/versions/2497/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.300/versions/2795/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1806"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EG ZGB)
 
-Vom 27.06.2017 (Stand 01.01.2018)
+Vom 27.06.2017 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -566,6 +566,10 @@ beschliesst:
 
 # 5. Erbrecht
 
+###### § 65a \* Anfall der Erbschaft an das Gemeinwesen
+
+<sup>1</sup> Hinterlässt die Erblasserin oder der Erblasser keine Erben, so fällt die Erbschaft zu zwei Dritteln an den Kanton und zu einem Drittel an die Gemeinde, in der die zuwendende Person Wohnsitz oder Aufenthalt hat oder bei ihrem Ableben hatte, oder in der sie verschollen erklärt wurde.
+
 ###### § 66 Zuständigkeit der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten
 
 <sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident des Wohnorts der betroffenen Person bewahrt die letztwilligen Verfügungen, die Erbverträge (Art. 504, 505, 507 und 512 ZGB) sowie die Eheverträge und Vermögensverträge bei eingetragener Partnerschaft (Art. 182 ZGB, Art. 25 PartG) im Original gegen Gebühr auf.
@@ -878,12 +882,14 @@ Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 27.06.2017 | 01.01.2018 | Erlass | Erstfassung | 2017/9-09 |
+| 19.11.2019 | 01.01.2020 | § 65a | eingefügt | 2019/7-18 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.06.2017 | 01.01.2018 | Erstfassung | 2017/9-09 |
+| § 65a | 19.11.2019 | 01.01.2020 | eingefügt | 2019/7-18 |
 
 [^1]: SR 210 abgekürzt ZGB
 [^2]: SAR 271.200
