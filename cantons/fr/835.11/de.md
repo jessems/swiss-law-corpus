@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.11"
 title: "Reglement über die familienergänzenden Tagesbetreuungseinrichtungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.11/versions/5679/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.11/versions/6421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4766"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die familienergänzenden Tagesbetreuungseinrichtungen
 
 (FBR)
 
-vom 27.09.2011 (Fassung in Kraft getreten am 01.01.2014)
+vom 27.09.2011 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -134,6 +134,26 @@ beschliesst:
 
 <sup>6</sup> Das kantonale Finanzinspektorat kontrolliert die Rechnungen des Fonds.
 
+###### Art. 8b Mittel aus dem Steuerreform-Fonds
+
+<sup>1</sup> Mit dem Steuerreform-Fonds sollen im Rahmen der verfügbaren Mittel die Massnahmen nach Artikel 10a FBG mitfinanziert werden. Es besteht kein Rechtsanspruch auf Unterstützung.
+
+<sup>2</sup> Der Fonds wird aus den Einnahmen aus der mit Artikel 5 Abs. 1 Bst. c des Gesetzes vom 13. Dezember 2018 über die Umsetzung der Steuerreform eingeführten Abgabe finanziert.
+
+<sup>3</sup> Die Mittel werden wie folgt unter den drei Bereichen des Fonds aufgeteilt:
+
+- a) Förderung der Schaffung neuer familienergänzender Betreuungsplätze: 1 Million Franken pro Jahr in den ersten fünf Jahren;
+- b) Entwicklung innovativer Betreuungsmodelle (insbesondere Kinder-Notfallbetreuung, Strukturen an strategischen Standorten oder Dienstleistungen für Begünstigte mit besonderen Bedürfnissen): 230'000 Franken pro Jahr;
+- c) Tarifsenkungen für die vorschulischen Betreuungsplätze: Der Restbetrag der diesem Fonds zufliessenden Abgabe, in den ersten fünf Jahren aber grundsätzlich jährlich 3,75 Millionen Franken und anschliessend 4,75 Millionen Franken jährlich.
+
+<sup>4</sup> Der Staatsrat bestimmt den Zeitpunkt, ab dem Fondszuweisungen für die Tarifsenkung nach Absatz 3 Bst. c eingesetzt werden.
+
+<sup>5</sup> Die Direktion entscheidet über die Verwendung des Fonds.
+
+<sup>6</sup> Die Direktion oder das Amt können rechtliche Kriterien für den Erhalt von Fondsmitteln festlegen.
+
+<sup>7</sup> Der Fonds wird vom Amt nach den Vorgaben des Gesetzes über den Finanzhaushalt des Staates verwaltet. Der Fonds wird in der Staatsbilanz ausgewiesen. Das Finanzinspektorat kontrolliert die Rechnung des Fonds.
+
 ###### Art. 9 Finanzieller Beitrag der Gemeinden (Art. 11 FBG)
 
 <sup>1</sup> Die Gemeinden passen ihren finanziellen Beitrag an, um den Betreuungseinrichtungen die Einführung degressiver Tarifskalen zu ermöglichen.
@@ -177,6 +197,10 @@ beschliesst:
 <sup>2</sup> Der volle Beitrag wird an Einrichtungen entrichtet, die dauerhaft an 5 Wochentagen und während jährlich 45 Wochen für täglich drei Betreuungseinheiten geöffnet sind. Für Einrichtungen, die weniger Betreuungseinheiten anbieten, wird der Beitrag im Verhältnis zum tatsächlichen Angebot gekürzt.
 
 <sup>3</sup> Die Direktion setzt die Modalitäten fest und erlässt Anwendungsrichtlinien.
+
+###### Art. 16a Übergangsbestimmungen – Steuerreform-Fonds (Art. 10a FBG)
+
+<sup>1</sup> 2020 werden die Beträge für die verschiedenen Bereiche des Steuerreform-Fonds um die Hälfte gekürzt.
 
 ###### Art. 17 Aufhebung bisherigen Rechts
 
@@ -237,6 +261,8 @@ beschliesst:
 | 02.10.2012 | Art. 8 | geändert | 01.01.2013 | 2012_094 |
 | 04.02.2013 | Art. 8a | eingefügt | 01.01.2013 | 2013_004 |
 | 11.11.2013 | Art. 12 | geändert | 01.01.2014 | 2013_114 |
+| 10.12.2019 | Art. 8b | eingefügt | 01.01.2020 | 2019_099 |
+| 10.12.2019 | Art. 16a | eingefügt | 01.01.2020 | 2019_099 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -247,7 +273,9 @@ beschliesst:
 | Art. 8 | eingefügt | 27.09.2011 | 01.01.2012 | 2011_090 |
 | Art. 8 | geändert | 02.10.2012 | 01.01.2013 | 2012_094 |
 | Art. 8a | eingefügt | 04.02.2013 | 01.01.2013 | 2013_004 |
+| Art. 8b | eingefügt | 10.12.2019 | 01.01.2020 | 2019_099 |
 | Art. 9 | eingefügt | 27.09.2011 | 01.01.2012 | 2011_090 |
 | Art. 10 | eingefügt | 27.09.2011 | 01.01.2012 | 2011_090 |
 | Art. 12 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 15 | eingefügt | 27.09.2011 | 01.01.2012 | 2011_090 |
+| Art. 16a | eingefügt | 10.12.2019 | 01.01.2020 | 2019_099 |
