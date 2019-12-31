@@ -5,416 +5,229 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/568"
 title: "Ordonnance du 21 août 2013 concernant l'appui d'activités civiles et d'activités hors du service avec des moyens militaires (OACM)"
 short: "OACM"
 lang: "fr"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/568/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-568-20150401-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/568/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-568-20200101-fr-xml-1.xml"
+format: "akn"
 ---
 
 513.74
-Ordonnance
-concernant l’appui d’activités civiles et d’activités hors
-du service avec des moyens militaires
+
+Ordonnance<br>concernant l’appui d’activités civiles et d’activités hors<br>du service avec des moyens militaires
+
 (OACM)
-du 21 août 2013 (Etat le 1er avril 2015)
+
+du 21 août 2013 (Etat le 1<sup>er</sup> janvier 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 150, al. 1, de la loi du 3 février 1995 sur l’armée1,
+
+vu l’art. 150, al. 1, de la loi du 3 février 1995 sur l’armée[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+<sup>1</sup> La présente ordonnance règle l’appui d’activités civiles et d’activités hors du service avec des moyens militaires.
 
-Objet
+<sup>2</sup>
 
-1 La
+L’appui est assuré par:
 
-présente ordonnance règle l’appui d’activités civiles et d’activités hors du
-service avec des moyens militaires.
-2 L’appui est assuré par:
+- a. les troupes en service d’instruction;
+- b. les formations professionnelles, à des fins d’instruction;
+- c. les exploitations logistiques de l’administration militaire;
+- d. la fourniture de matériel de l’armée.
 
-a.
+###### Art. 2 Conditions
 
-les troupes en service d’instruction;
+<sup>1</sup> Les activités civiles et les activités hors du service ne peuvent être soutenues que si l’instruction ou l’entraînement des personnes engagées en bénéficie fortement.
 
-b.
+<sup>2</sup> Au surplus, les activités civiles doivent revêtir une importance nationale ou internationale ou un intérêt public ; les activités hors du service doivent pour leur part revêtir au surplus une importance nationale ou internationale.
 
-les formations professionnelles, à des fins d’instruction;
+<sup>3</sup>
 
-c.
+Les conditions suivantes doivent être remplies dans tous les cas:
 
-les exploitations logistiques de l’administration militaire;
+- a. les requérants sont en mesure de démontrer qu’ils ne peuvent accomplir les activités concernées ni avec leurs propres moyens, ni avec l’aide de sociétés, d’associations ou d’organisations civiles ou militaires, ni avec celle du service civil ou de la protection civile;
+- b. l’instruction et l’équipement des personnes engagées sont adaptés à la prestation d’appui;
+- c. les personnes concernées sont engagées sans arme et n’accomplissent pas de tâches qui impliquent l’usage de la force publique;
+- d. la sécurité des personnes engagées est garantie;
+- e. la capacité d’engagement de la troupe et la disponibilité de l’armée ne sont pas compromises;
+- f. les programmes d’instruction des écoles et des cours ne sont pas perturbés outre mesure ;
+- g. les requérants privés s’engagent par contrat à verser une part appropriée de leur éventuel bénéfice au fonds de compensation des allocations pour pertes de gain (art. 9, al. 5).
 
-d.
+<sup>4</sup>
 
-la fourniture de matériel de l’armée.
+Les prestations d’appui peuvent être fournies à des fins d’instruction technique, même si les conditions prévues aux al. 2 et 3, let. a, ne sont pas remplies, en faveur:
 
-Art. 2
+- a. des troupes du sauvetage et du génie dans le domaine des objets didactiques;
+- b. des Forces aériennes dans le domaine du service de sauvetage aérien de l’armée.[^2]
 
-Conditions
+###### Art. 3 Réserve
 
-1 Les activités civiles et les activités hors du service ne peuvent être soutenues que si
+L’organe de décision peut limiter ou supprimer l’appui en tout temps et sans conséquences financières si l’armée a besoin des moyens autorisés pour accomplir ses tâches en cas d’événements particuliers.
 
-l’instruction ou l’entraînement des personnes engagées en bénéficie fortement.
-2 Au surplus, les activités civiles doivent revêtir une importance nationale ou inter-
+# Section 2 Procédure
 
-nationale ou un intérêt public ; les activités hors du service doivent pour leur part
-revêtir au surplus une importance nationale ou internationale.
-3 Les conditions suivantes doivent être remplies dans tous les cas:
+###### Art. 4 Demande
 
-a.
+<sup>1</sup>
 
-les requérants sont en mesure de démontrer qu’ils ne peuvent accomplir les
-activités concernées ni avec leurs propres moyens, ni avec l’aide de sociétés,
-d’associations ou d’organisations civiles ou militaires, ni avec celle du service civil ou de la protection civile;
+Les demandes d’appui de requérants privés doivent être déposées auprès de la division territoriale[^3] compétente du lieu où la prestation doit être fournie, dans les délais suivants:[^4]
 
-b.
+- a. pour les événements majeurs, au moins deux ans l’avance;
+- b. pour les autres événements, au moins six mois à l’avance.
 
-l’instruction et l’équipement des personnes engagées sont adaptés à la prestation d’appui;
+<sup>2</sup> Les demandes d’appui déposées lorsqu’une aide au sens de l’ordonnance du 29 octobre 2003 sur l’aide en cas de catastrophe dans le pays[^5] prend fin et les demandes d’appui des Forces aériennes ne sont pas soumises aux délais visées à l’al. 1.
 
-RO 2013 2767
-1
-RS 510.10
+<sup>3</sup> Les demandes adressées par les autorités cantonales et communales doivent être transmises le plus tôt possible à la région territoriale compétente du lieu où la prestation doit être fournie.[^6]
 
-1
+<sup>4</sup> Les demandes adressées par les autorités fédérales doivent être transmises le plus tôt possible directement au commandement des Opérations[^7].[^8]
 
-513.74
+<sup>5</sup>
 
-Organisation de l’armée
+Les demandes urgentes d’appui par les Forces aériennes adressées par des autorités doivent être transmises le plus tôt possible directement aux Forces aériennes, dès lors qu’elles poursuivent l’un des objectifs suivants:
 
-c.
+- a. prévention d’actes de violence graves, et lutte contre ceux-ci;
+- b. prévention des dangers à la frontière;
+- c. interventions de recherche et de sauvetage;[^9]
+- d.[^10] lutte depuis les airs contre des incendies de grande ampleur;
+- e.[^11] acquisition d’informations dans le domaine du renseignement en vertu de la loi fédérale du 25 septembre 2015 sur le renseignement[^12].[^13]
 
-les personnes concernées sont engagées sans arme et n’accomplissent pas de
-tâches qui impliquent l’usage de la force publique;
+<sup>6</sup> Les demandes d’appui émanant d’autorités cantonales au sujet de l’élimination des munitions non explosées doivent être envoyées directement à la centrale d’annonce des ratés (CAR) de l’armée.[^14]
 
-d.
+###### Art. 5 Décision
 
-la sécurité des personnes engagées est garantie;
+<sup>1</sup> Les divisions territoriales et la CAR soumettent les demandes qui leur sont adressées au commandement des Opérations avec leur proposition de décision.[^15]
 
-e.
+<sup>2</sup> Lorsque la demande concerne une manifestation sportive, elle est transmise pour avis à l’Office fédéral du sport avant la décision. Celui-ci peut fixer des conditions.
 
-la capacité d’engagement de la troupe et la disponibilité de l’armée ne sont
-pas compromises;
+<sup>3</sup>
 
-f.
+Est compétent pour rendre la décision:
 
-les programmes d’instruction des écoles et des cours ne sont pas perturbés
-outre mesure ;
+- a. le Département fédéral de la défense, de la protection de la population et des sports (DDPS) à la demande du commandement des Opérations: pour les événements de portée politique particulière, notamment lorsque sont engagés, lors de manifestations ou d’événements de grande envergure, des moyens aériens de surveillance ou des membres de la Sécurité militaire;
+- b. les Forces aériennes: pour les demandes urgentes selon l’art. 4, al. 5, dans la mesure où l’objet de la demande n’a pas une portée politique particulière;
+- c. le commandement des Opérations: dans tous les autres cas.[^16]
 
-g.
+<sup>4</sup> Le DDPS et les Forces aériennes informent immédiatement le commandement des Opérations de toutes les décisions qu’ils prennent.[^17]
 
-les requérants privés s’engagent par contrat à verser une part appropriée de
-leur éventuel bénéfice au fonds de compensation des allocations pour pertes
-de gain (art. 9, al. 5).
+<sup>5</sup> Le groupement Défense peut prévoir un processus de décision simplifié pour les autorisations visées à l’al. 3, let. b et c.[^18]
 
-4 Les troupes de sauvetage et du génie peuvent fournir des prestations d’appui sur
+# Section 3 Fourniture des prestations
 
-des ouvrages d’instruction à des fins d’instruction technique même si les conditions
-prévues aux al. 2 et 3, let. a, ne sont pas remplies.
-Art. 3
+###### Art. 6 Conduite et responsabilité
 
-Réserve
+<sup>1</sup> L’organe désigné dans la décision organise la prestation d’appui de la troupe en accord avec le requérant.
 
-L’organe de décision peut limiter ou supprimer l’appui en tout temps et sans conséquences financières si l’armée a besoin des moyens autorisés pour accomplir ses
-tâches en cas d’événements particuliers.
+<sup>2</sup> Le requérant est responsable de la collaboration avec la troupe.
 
-Section 2
+<sup>3</sup> Le commandant de troupe conduit la troupe.
 
-Procédure
+###### Art. 7 ...[^19]
 
-Art. 4
+<sup>1</sup> et <sup>2</sup> ...[^20]
 
-Demande
+<sup>3</sup> ...[^21]
 
-1 Les demandes d’appui de requérants privés doivent être déposées auprès de la
+###### Art. 8 Matériel de l’armée[^22]
 
-région territoriale compétente du lieu où la prestation doit être fournie, dans les
-délais suivants:2
-a.
+<sup>1</sup> La troupe emporte le matériel d’armée prévu par la dotation réglementaire.
 
-pour les événements majeurs, au moins deux ans l’avance;
+<sup>2</sup> Le commandement des Opérations peut ordonner l’engagement de matériel supplémentaire si le requérant l’a demandé dans la demande d’appui ou si ce matériel s’avère nécessaire pour fournir la prestation d’appui.[^23]
 
-b.
+# Section 4 Coûts, droits et responsabilité
 
-pour les autres événements, au moins six mois à l’avance.
+###### Art. 9 Prise en charge des frais
 
-2 Les
+<sup>1</sup> Le requérant prend en charge tous les frais supplémentaires de subsistance, de logement et de carburant par rapport au service d’instruction normal et à l’engagement normal de personnel.
 
-demandes d’appui déposées lorsqu’une aide au sens de l’ordonnance du
-29 octobre 2003 sur l’aide en cas de catastrophe dans le pays3 prend fin et les
-demandes d’appui des Forces aériennes ne sont pas soumises aux délais visées à
-l’al. 1.
-3 Les demandes adressées par les autorités cantonales et communales doivent être
+<sup>2</sup> Lorsque des militaires sont engagés comme fonctionnaires ou comme personnel de service dans des activités hors du service assurées par des formations, des associations ou des organisations militaires, les frais de subsistance sont pris en charge par la troupe ou le cas échéant par le DDPS.
 
-transmises le plus tôt possible à la région territoriale compétente du lieu où la prestation doit être fournie.4
+<sup>3</sup> ...[^24]
 
-2
-3
-4
+<sup>4</sup> Le requérant est tenu de louer le matériel supplémentaire engagé au sens de l’art. 8, al. 2. Le DDPS règle les prix de location dans les directives concernant les activités commerciales au DDPS. Aucun frais n’est dû pour l’engagement matériel de l’armée pour des activités hors du service.[^25]
 
-2
+<sup>5</sup> Si la manifestation a permis de réaliser un bénéfice considérable, le Secrétariat général du DDPS peut exiger du requérant qu’il en verse une partie au fonds de compensation des allocations pour perte de gain, à concurrence de la somme versée aux militaires engagés au titre de l’allocation pour pertes de gain. Sur demande, le requérant est tenu de fournir le décompte final de la manifestation au Secrétariat général du DDPS.
 
-Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 777).
-RS 513.75
-Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 777).
+<sup>6</sup> ...[^26]
 
-Appui d’activités civiles et d’activités hors du service avec
-des moyens militaires. O
+###### Art. 10 Dispense de frais
 
-513.74
+<sup>1</sup> Le Secrétariat général du DDPS peut à titre exceptionnel dispenser le requérant de prendre en charge les frais qui lui incombent. À cet effet, il prend en considération notamment la situation financière du requérant, l’utilisation qu’il compte faire d’un éventuel bénéfice, le soin qu’il a pris à réduire les dépenses, l’importance de la manifestation et les contre-prestations éventuelles du requérant.
 
-4 Les demandes adressées par les autorités fédérales doivent être transmises le plus
+<sup>2</sup> Les demandes de dispense de frais ne peuvent être déposées qu’après la fin de la manifestation. La demande doit être motivée par écrit et adressée au Secrétariat général du DDPS, accompagnée du décompte final.
 
-tôt possible directement à l’Etat-major de conduite de l’armée.5
-5 Les demandes urgentes d’appui par les Forces aériennes adressées par des autorités
+###### Art. 11 Droits sur les ouvrages
 
-doivent être transmises le plus tôt possible directement aux Forces aériennes, dès
-lors qu’elles poursuivent l’un des objectifs suivants:
-a.
+Si la prestation d’appui implique la construction d’ouvrage, leur remise, leur utilisation, les rapports de propriété et les servitudes s’y rapportant doivent être réglés au préalable par contrat entre les requérants, le DDPS et les tiers concernés.
 
-prévention d’actes de violence graves, et lutte contre ceux-ci;
+###### Art. 12 Responsabilité
 
-b.
+<sup>1</sup>
 
-prévention des dangers à la frontière;
+En déposant une demande d’appui, le requérant s’engage:
 
-c.
+- a. à indemniser la Confédération pour les garanties fournies à des tiers;
+- b. à renoncer à toute demande de dommages-intérêts ou prétention en réparation à l’encontre de la Confédération.[^27]
 
-interventions de recherche et de sauvetage.6
+<sup>2</sup> Les prétentions résultant de dommages causés intentionnellement ou par négligence grave sont réservées.
 
-Art. 5
+<sup>3</sup> Le commandement des Opérations décide si le requérant doit conclure une couverture d’assurance spéciale avant que la prestation d’appui soit autorisée.
 
-Décision
+<sup>4</sup> La troupe annonce suffisamment tôt au Centre de dommages du DDPS les prestations d’appui qui sont susceptibles de provoquer des dommages matériels et des dommages aux cultures.
 
-1 Les régions territoriales soumettent les demandes qui leur sont adressées à l’Etat-
+<sup>5</sup> L’obligation d’indemniser au sens de l’al. 1, let. a, ne concerne pas les dommages de responsabilité civile provoqués par les aéronefs de la Confédération.[^28]
 
-major de conduite de l’armée en lui proposant de les approuver ou de les rejeter.
-2 Lorsque la demande concerne une manifestation sportive, elle est transmise pour
+# Section 5 Dispositions finales
 
-avis à l’Office fédéral du sport avant la décision. Celui-ci peut fixer des conditions.
-3 Est compétent pour rendre la décision:
+###### Art. 13 Exécution
 
-a.
+<sup>1</sup> Le Secrétariat général du DDPS édicte des directives concernant l’exécution de l’art. 9, al. 5, en accord avec le Secrétariat général du Département fédéral de l’intérieur.
 
-le Département fédéral de la défense, de la protection de la population et des
-sports (DDPS) à la demande de l’Etat-major de conduite de l’armée: pour les
-événements de portée politique particulière, notamment lorsque sont engagés, lors de manifestations ou d’événements de grande envergure, des
-moyens aériens de surveillance ou des membres de la Sécurité militaire;
+<sup>2</sup> Le chef de l’armée exécute au surplus la présente ordonnance et édicte les directives nécessaires.
 
-b.
+<sup>3</sup> Il peut déléguer entièrement ou partiellement sa compétence d’édicter des directives au commandement des Opérations.
 
-les Forces aériennes: pour les demandes urgentes selon l’art. 4, al. 5, dans la
-mesure où l’objet de la demande n’a pas une portée politique particulière;
+###### Art. 14 Abrogation du droit en vigueur
 
-c.
+L’ordonnance du 8 décembre 1997 réglant l’engagement de moyens militaires dans le cadre d’activités civiles et d’activités hors du service[^29] est abrogée.
 
-l’Etat-major de conduite de l’armée: dans tous les autres cas.7
+###### Art. 15 Disposition transitoire
 
-4 Le DDPS et les Forces aériennes informent immédiatement l’Etat-major de con-
+L’art. 9, al. 5, est uniquement applicable aux prestations d’appui dont la demande a été déposée après l’entrée en vigueur de la présente ordonnance.
 
-duite de l’armée de toutes les décisions qu’ils prennent.8
+###### Art. 16 Entrée en vigueur
 
-Section 3
+La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2013.
 
-Fourniture des prestations
-
-Art. 6
-
-Conduite et responsabilité
-
-1 L’organe désigné dans la décision organise la prestation d’appui de la troupe en
-
-accord avec le requérant.
-2 Le requérant est responsable de la collaboration avec la troupe.
-5
-6
-7
-8
-
-Introduit par le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 777).
-Introduit par le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 777).
-Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 777).
-Introduit par le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 777).
-
-3
-
-513.74
-
-Organisation de l’armée
-
-3 Le commandant de troupe conduit la troupe.
-
-Art. 7
-
-Prestations de vol
-
-1 et 2 …9
-3 Les Forces aériennes répertorient les prestations de vol qu’elles ont accomplies à
-
-des fins de statistique et les communiquent chaque mois à l’Etat-major de conduite
-de l’armée.
-Art. 8
-
-Matériel de l’armée10
-
-1 La troupe emporte le matériel d’armée prévu par la dotation réglementaire.
-2 L’Etat-major de conduite de l’armée peut ordonner l’engagement de matériel
-supplémentaire si le requérant l’a demandé dans la demande d’appui ou si ce matériel s’avère nécessaire pour fournir la prestation d’appui.11
-
-Section 4
-
-Coûts, droits et responsabilité
-
-Art. 9
-
-Prise en charge des frais
-
-1 Le requérant prend en charge tous les frais supplémentaires de subsistance, de
-
-logement et de carburant par rapport au service d’instruction normal et à l’engagement normal de personnel.
-2 Lorsque des militaires sont engagés comme fonctionnaires ou comme personnel de
-
-service dans des activités hors du service assurées par des formations, des associations ou des organisations militaires, les frais de subsistance sont pris en charge par
-la troupe ou le cas échéant par le DDPS.
-3 …12
-4 Le requérant est tenu de louer le matériel supplémentaire engagé au sens de l’art. 8,
-
-al. 2. Le DDPS règle les prix de location dans les directives concernant les activités
-commerciales au DDPS. Aucun frais n’est dû pour l’engagement matériel de l’armée
-pour des activités hors du service.13
-5 Si la manifestation a permis de réaliser un bénéfice considérable, le Secrétariat
-
-général du DDPS peut exiger du requérant qu’il en verse une partie au fonds de
-compensation des allocations pour perte de gain, à concurrence de la somme versée
-aux militaires engagés au titre de l’allocation pour pertes de gain. Sur demande, le
-
-9
-10
-11
-12
-13
-
-4
-
-Abrogés par le ch. I de l’O du 25 fév. 2015, avec effet au 1er avr. 2015 (RO 2015 777).
-Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 777).
-Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 777).
-Abrogé par le ch. I de l’O du 25 fév. 2015, avec effet au 1er avr. 2015 (RO 2015 777).
-Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 777).
-
-Appui d’activités civiles et d’activités hors du service avec
-des moyens militaires. O
-
-513.74
-
-requérant est tenu de fournir le décompte final de la manifestation au Secrétariat
-général du DDPS.
-6 …14
-
-Art. 10
-
-Dispense de frais
-
-1 Le Secrétariat général du DDPS peut à titre exceptionnel dispenser le requérant de
-
-prendre en charge les frais qui lui incombent. A cet effet, il prend en considération
-notamment la situation financière du requérant, l’utilisation qu’il compte faire d’un
-éventuel bénéfice, le soin qu’il a pris à réduire les dépenses, l’importance de la
-manifestation et les contre-prestations éventuelles du requérant.
-2 Les demandes de dispense de frais ne peuvent être déposées qu’après la fin de la
-
-manifestation. La demande doit être motivée par écrit et adressée au Secrétariat
-général du DDPS, accompagnée du décompte final.
-Art. 11
-
-Droits sur les ouvrages
-
-Si la prestation d’appui implique la construction d’ouvrage, leur remise, leur utilisation, les rapports de propriété et les servitudes s’y rapportant doivent être réglés au
-préalable par contrat entre les requérants, le DDPS et les tiers concernés.
-Art. 12
-
-Responsabilité
-
-1 En déposant une demande d’appui, le requérant s’engage:
-
-a.
-
-à indemniser la Confédération pour les prestations fournies à des tiers;
-
-b.
-
-à renoncer à toute demande de dommages-intérêts à la Confédération.
-
-2 Les prétentions résultant de dommages causés intentionnellement ou par négli-
-
-gence grave sont réservées.
-3 L’Etat-major de conduite de l’armée décide si le requérant doit conclure une cou-
-
-verture d’assurance spéciale avant que la prestation d’appui soit autorisée.
-4 La troupe annonce suffisamment tôt au Centre de dommages du DDPS les presta-
-
-tions d’appui qui sont susceptibles de provoquer des dommages matériels et des
-dommages aux cultures.
-
-Section 5
-
-Dispositions finales
-
-Art. 13
-
-Exécution
-
-1 Le Secrétariat général du DDPS édicte des directives concernant l’exécution de
-
-l’art. 9, al. 5, en accord avec le Secrétariat général du Département fédéral de
-l’intérieur.
-14
-
-Abrogé par le ch. I de l’O du 25 fév. 2015, avec effet au 1er avr. 2015 (RO 2015 777).
-
-5
-
-513.74
-
-Organisation de l’armée
-
-2 Le chef de l’armée exécute au surplus la présente ordonnance et édicte les direc-
-
-tives nécessaires.
-3 Il peut déléguer entièrement ou partiellement sa compétence d’édicter des direc-
-
-tives à l’Etat-major de conduite de l’armée.
-Art. 14
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 8 décembre 1997 réglant l’engagement de moyens militaires dans
-le cadre d’activités civiles et d’activités hors du service15 est abrogée.
-Art. 15
-
-Disposition transitoire
-
-L’art. 9, al. 5, est uniquement applicable aux prestations d’appui dont la demande a
-été déposée après l’entrée en vigueur de la présente ordonnance.
-Art. 16
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er octobre 2013.
-
-15
-
-6
-
-[RO 1998 214, 2003 5093, 2006 4647 art. 9, 2009 6667 annexe 36 ch. 1]
+[^1]: RS 510.10
+[^2]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4325).
+[^3]: Nouvelle expression selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4325). Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 777).
+[^5]: [RO 2003 3997. RO 2018 4635 art. 12]. Voir actuellement l’O du 21 novembre 2018 (RS 513.75).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 777).
+[^7]: Nouvelle expression selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4325). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Introduit par le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 777).
+[^9]: Introduit par le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 777).
+[^10]: Introduite par le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4325).
+[^11]: Introduite par le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4325).
+[^12]: RS 121
+[^13]: Introduit par le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 777).
+[^14]: Introduit par le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4325).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4325).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 777).
+[^17]: Introduit par le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 777).
+[^18]: Introduit par le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4325).
+[^19]: Abrogé par le ch. I de l’O du 20 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4325).
+[^20]: Abrogés par le ch. I de l’O du 25 fév. 2015, avec effet au 1er avr. 2015 (RO 2015 777).
+[^21]: Abrogé par le ch. I de l’O du 20 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4325).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 777).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 777).
+[^24]: Abrogé par le ch. I de l’O du 25 fév. 2015, avec effet au 1er avr. 2015 (RO 2015 777).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 777).
+[^26]: Abrogé par le ch. I de l’O du 25 fév. 2015, avec effet au 1er avr. 2015 (RO 2015 777).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4325).
+[^28]: Introduit par le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4325).
+[^29]: [RO 1998 214, 2003 5093, 2006 4647 art. 9, 2009 6667 annexe 36 ch. 1]
