@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.1"
 title: "Gesetz über die Wirtschaftsförderung"
 lang: "de"
-version: "2018-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.1/versions/6324/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.1/versions/7229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Wirtschaftsförderung
 
 (WFG)
 
-vom 03.10.1996 (Fassung in Kraft getreten am 01.10.2018)
+vom 03.10.1996 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -162,7 +162,7 @@ beschliesst:
 - a) den Erwerb und die Erschliessung von Grundstücken und für Baurechtszinsen im Falle eines Baurechts;
 - b) den Erwerb, den Bau und die Bereitstellung von Gebäuden.
 
-<sup>3</sup> Zur Deckung wirtschaftsstrategischer Bedürfnisse kann er Grundstücke und Gebäude erwerben.
+<sup>3</sup> …
 
 ## 3.4 …
 
@@ -283,9 +283,7 @@ beschliesst:
 
 <sup>4</sup> Die Verwaltung des Fonds wird im Reglement festgelegt.
 
-###### Art. 25b Finanzielle Mittel für den Erwerb von Grundstücken
-
-<sup>1</sup> Die Beträge für den Erwerb von Grundstücken und Gebäuden gemäss Artikel 15 Abs. 3 werden in den Voranschlag der für die Raumplanung zuständigen Direktion[^4] aufgenommen.
+###### Art. 25b …
 
 ###### Art. 25c Finanzierung der Unterstützung für die Gründung und Entwicklung neuer Unternehmen
 
@@ -349,7 +347,7 @@ beschliesst:
 
 <sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt das Datum des Inkrafttretens.
 
-<sup>2</sup> Dieses Gesetz untersteht dem fakultativen Finanzreferendum.[^5]
+<sup>2</sup> Dieses Gesetz untersteht dem fakultativen Finanzreferendum.[^4]
 
 BL/AGS 1996 f 460 / d 465
 
@@ -448,6 +446,8 @@ BL/AGS 1996 f 460 / d 465
 | 24.05.2018 | Art. 25e | eingefügt | 01.10.2018 | 2018_032 |
 | 24.05.2018 | Art. 29 Abs. 2 | eingefügt | 01.10.2018 | 2018_032 |
 | 24.05.2018 | Art. 32 Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 18.10.2019 | Art. 15 Abs. 3 | aufgehoben | 01.01.2020 | 2019_083 |
+| 18.10.2019 | Art. 25b | aufgehoben | 01.01.2020 | 2019_083 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -500,6 +500,7 @@ BL/AGS 1996 f 460 / d 465
 | Abschnitt 3.3 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 14 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 15 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 15 Abs. 3 | aufgehoben | 18.10.2019 | 01.01.2020 | 2019_083 |
 | Abschnitt 3.4 | aufgehoben | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 16 | aufgehoben | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Abschnitt 3.4a | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
@@ -537,6 +538,7 @@ BL/AGS 1996 f 460 / d 465
 | Art. 25a Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25a Abs. 4 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25b | eingefügt | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 25b | aufgehoben | 18.10.2019 | 01.01.2020 | 2019_083 |
 | Art. 25c | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25d | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25e | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
@@ -545,8 +547,7 @@ BL/AGS 1996 f 460 / d 465
 | Art. 30 | aufgehoben | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 32 Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
 
-[^1]: Heute: Volkswirtschaftsdirektion.
+[^1]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 [^2]: Heute: Wirtschaftsförderung Kanton Freiburg.
-[^3]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
-[^4]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
-[^5]: Datum des Inkrafttretens: 1. Februar 1997 (StRB 04.02.1997).
+[^3]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
+[^4]: Datum des Inkrafttretens: 1. Februar 1997 (StRB 04.02.1997).
