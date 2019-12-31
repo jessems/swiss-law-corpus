@@ -4,8 +4,8 @@ sr: "823.114"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/697"
 title: "Verordnung vom 1. November 2006 über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik (AVAM-Verordnung)"
 lang: "de"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/697/20170201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-697-20170201-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/697/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-697-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über das Informationssystem für die Arbeitsvermittlung
 und die Arbeitsmarktstatistik
 (AVAM-Verordnung)
-vom 1. November 2006 (Stand am 1. Februar 2017)
+vom 1. November 2006 (Stand am 4. Februar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 96c Absatz 3 und 109 des Arbeitslosenversicherungsgesetzes
@@ -119,14 +119,21 @@ Beratungsdienstes die Stelleninserate zu bewirtschaften.
 3 Folgende Stellen können auf Gesuch im Einzelfall mittels Abrufverfahren auf das
 
 Informationssystem zugreifen:
-a.
 
 3
 4
 
 2
 
+a.
+
 die Organe der Sozialhilfe für Informationen, die der beruflichen Wiedereingliederung von sozialhilfebeziehenden arbeitslosen Personen dienen;
+
+b.
+
+die Organe der Invalidenversicherung zur Koordination ihrer Aktivitäten mit
+der öffentlichen Arbeitsvermittlung bei der Beratung und Vermittlung von
+Menschen mit Behinderungen.
 
 Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
 (AS 2017 177).
@@ -135,14 +142,12 @@ Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
 
 AVAM-Verordnung
 
-b.
-
 823.114
 
-die Organe der Invalidenversicherung zur Koordination ihrer Aktivitäten mit
-der öffentlichen Arbeitsvermittlung bei der Beratung und Vermittlung von
-Menschen mit Behinderungen.
+3bis Die von den Kantonen eingesetzten Behörden zur Kontrolle der Einhaltung der
 
+Stellenmeldepflicht nach Artikel 21a Absätze 3 und 4 des Ausländer- und Integrationsgesetzes vom 16. Dezember 20055 können mittels Abrufverfahren zur Erfüllung
+ihrer gesetzlichen Aufgaben auf das Informationssystem zugreifen.6
 4 Die Ausgleichsstelle überprüft die Einhaltung der rechtlichen Rahmenbedingungen
 
 bei der Erteilung des Zugriffs an die im Absatz 3 erwähnten Stellen.
@@ -158,8 +163,8 @@ festgelegt.
 2 Die berechtigten Stellen dürfen nur diejenigen Daten bearbeiten, die sie zur Erfül-
 
 lung ihrer gesetzlichen Aufgaben benötigen. Diese sind für jede Stelle individuell im
-Anhang gekennzeichnet.5
-Art. 66
+Anhang gekennzeichnet.7
+Art. 68
 
 Datenverkehr mit anderen Systemen der Arbeitslosenversicherung
 
@@ -171,28 +176,32 @@ versicherung (ASAL) können Daten gemäss Anhang ausgetauscht werden.
 Informationssystem des Staatssekretariats für Wirtschaft (SECO) für die
 Analyse von Arbeitsmarktdaten (LAMDA) können Daten gemäss Anhang geliefert
 werden.
-Art. 6a7
+Art. 6a9
 
 Meldung von Daten an das Bundesamt für Statistik
 
 Das Informationssystem kann dem Bundesamt für Statistik neue Unternehmen und
 Mutationen für das UID-Register melden.
-Art. 6b8
+Art. 6b10
 
 Datenverkehr mit anderen Stellen
 
 1 Mit dem Bundesamt für Statistik können Daten des Betriebs- und Unternehmens-
 
 registers (BUR) ausgetauscht werden.
-2 Vom System der Zentralen Ausgleichsstelle (ZAS) können Daten gemäss Anhang
-
-übernommen werden.
 
 5
 6
+
 7
 8
+9
+10
 
+SR 142.20
+Eingefügt durch Anhang der V vom 26. Febr. 2020 über die Beiträge an die Kosten der
+Kantone für die Kontrolle der Einhaltung der Stellenmeldepflicht, in Kraft vom 1. Jan.
+2020 bis zum 31. Dez. 2023 (AS 2020 815).
 Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
 (AS 2017 177).
 Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
@@ -204,14 +213,18 @@ Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
 3
 
 823.114
-Art. 6c9
 
 Arbeitsmarkt und Arbeitsbeschaffung
+
+2 Vom System der Zentralen Ausgleichsstelle (ZAS) können Daten gemäss Anhang
+
+übernommen werden.
+Art. 6c11
 
 Lieferung von Daten an die kantonalen Migrationsämter
 
 Die Ausgleichstelle kann gemäss Artikel 82 Absätze 6 und 7 der Verordnung vom
-24. Oktober 200710 über Zulassung, Aufenthalt und Erwerbstätigkeit den kantonalen
+24. Oktober 200712 über Zulassung, Aufenthalt und Erwerbstätigkeit den kantonalen
 Migrationsämtern personenbezogene Daten aus AVAM liefern.
 Art. 7
 
@@ -229,7 +242,7 @@ Art. 8
 Archivierung der Daten
 
 Die Ablieferung von Daten aus den Informationssystemen an das Bundesarchiv
-richtet sich nach dem Archivierungsgesetz vom 26. Juni 199811.
+richtet sich nach dem Archivierungsgesetz vom 26. Juni 199813.
 
 4. Abschnitt: Datenschutz und Datensicherheit
 Art. 9
@@ -240,25 +253,15 @@ Verantwortung für den Datenschutz
 
 wortlich für die Einhaltung der massgebenden datenschutzrechtlichen Bestimmungen.
 2 Die Ausgleichsstelle der Arbeitslosenversicherung gewährt die Bearbeitungs- und
-
 Zugriffsrechte auf AVAM und überwacht die Einhaltung der datenschutzrechtlichen
-Bestimmungen.12
+Bestimmungen.14
 3 Der Zugriff auf das Informationssystem muss mit individuellen Benutzerprofilen
-
 und Passwörtern gesichert werden.
-Art. 1013
 
-Datensicherheit
-
-1 Die berechtigten Stellen treffen die notwendigen Massnahmen, um den Zugriff
-
-unbefugter Personen auf die Daten zu verhindern.
-
-9
-10
 11
 12
 13
+14
 
 4
 
@@ -268,19 +271,25 @@ SR 142.201
 SR 152.1
 Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
 (AS 2017 177).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
-(AS 2017 177).
 
 AVAM-Verordnung
 
+Art. 1015
+
 823.114
 
-2 Die Ausgleichsstelle der Arbeitslosenversicherung trifft die notwendigen Massnahmen zur Wiederherstellung der Daten und Programme des Informationssystems
-nach Entwendung, Verlust oder unbeabsichtigter Zerstörung.
-3 Die Ausgleichsstelle der Arbeitslosenversicherung legt in einem Bearbeitungsreg-
+Datensicherheit
 
-lement seine interne Organisation, das Datenbearbeitungs- und Kontrollverfahren
+1 Die berechtigten Stellen treffen die notwendigen Massnahmen, um den Zugriff
+
+unbefugter Personen auf die Daten zu verhindern.
+2 Die Ausgleichsstelle der Arbeitslosenversicherung trifft die notwendigen Mass-
+
+nahmen zur Wiederherstellung der Daten und Programme des Informationssystems
+nach Entwendung, Verlust oder unbeabsichtigter Zerstörung.
+3 Die Ausgleichsstelle der Arbeitslosenversicherung legt in einem Bearbeitungsreglement seine interne Organisation, das Datenbearbeitungs- und Kontrollverfahren
 sowie die einzelnen Sicherheitsmassnahmen fest.
+
 Art. 11
 
 Rechte der betroffenen Person
@@ -288,7 +297,7 @@ Rechte der betroffenen Person
 1 Die Rechte der betroffenen Person, insbesondere das Auskunftsrecht und das Recht
 
 auf Berichtigung oder Vernichtung von Daten, richten sich nach dem Bundesgesetz
-über den Datenschutz vom 19. Juni 199214.
+über den Datenschutz vom 19. Juni 199216.
 2 Macht eine betroffene Person ihr Recht geltend, so hat sie sich über ihre Identität
 
 auszuweisen und ein schriftliches Gesuch bei der Stelle einzureichen, die die Daten
@@ -296,17 +305,35 @@ bearbeitet hat. Das Gesuch kann auch bei der Ausgleichsstelle der Arbeitslosenve
 3 Entspricht die Stelle, bei der das Gesuch eingereicht wurde, dem Gesuch nicht oder
 nur teilweise, so teilt sie dies der betroffenen Person in einer anfechtbaren Verfügung mit.
 4 Eine Berichtigung, Ergänzung oder Vernichtung von Daten ist denjenigen Stellen
-
 mitzuteilen, die Zugriff auf diese Daten haben, sowie weiteren Stellen, wenn es die
 betroffene Person wünscht.
 
-5. Abschnitt: Betrieb und Finanzierung15
-Art. 1216
+5. Abschnitt: Betrieb und Finanzierung17
+Art. 1218
 
 Betrieb des Informationssystems
 
 Die Ausgleichsstelle der Arbeitslosenversicherung ist verantwortlich für die Entwicklung und den Betrieb des Informationssystems.
+
+15
+16
+17
+18
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
+(AS 2017 177).
+SR 235.1
+Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
+(AS 2017 177).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
+(AS 2017 177).
+
+5
+
+823.114
 Art. 13
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Finanzierung des Informationssystems
 
@@ -319,28 +346,12 @@ lichen Arbeitsvermittlung benötigten Datenverarbeitungsanlagen und -leitungen d
 kantonalen Durchführungsorgane werden nach Massgabe von Artikel 92 Absatz 7
 AVIG aus Mitteln des Ausgleichsfonds der Arbeitslosenversicherung gedeckt.
 
-14
-15
-16
-
-SR 235.1
-Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
-(AS 2017 177).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017
-(AS 2017 177).
-
-5
-
-823.114
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
 6. Abschnitt: Schlussbestimmungen
 Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 199217 über das Informationssystem für die
+Die Verordnung vom 14. Dezember 199219 über das Informationssystem für die
 Arbeitsvermittlung und Arbeitsmarktstatistik wird aufgehoben.
 Art. 15
 
@@ -348,7 +359,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-17
+19
 
 6
 
@@ -358,7 +369,7 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 AVAM-Verordnung
 
-Anhang18
+Anhang20
 (Art. 5, 6 und 6b)
 Abkürzungen:
 KAST
@@ -367,6 +378,7 @@ LAM
 KD
 SH
 IV
+KB
 
 Kantonale Amtsstellen
 Regionale Arbeitsvermittlungszentren
@@ -374,6 +386,8 @@ Logistikstellen für arbeitsmarktliche Massnahmen
 Konsularische Direktion des EDA
 Sozialhilfe
 Invalidenversicherung
+Für die Kontrolle der Einhaltung der Stellenmeldepflicht eingesetzte
+Behörde
 
 A
 E
@@ -384,8 +398,7 @@ Eigene Fälle (Zuständigkeit)
 Zugriff aufgrund von Bearbeitungsrechten
 KAST
 
-Zugriff auf Gesuch mittels
-Abrufverfahren
+Zugriff mittels Abrufverfahren
 
 RAV
 
@@ -396,26 +409,6 @@ KD
 SH
 
 IV
-
-A
-
-A
-
-A
-
-E
-
-E
-
-A
-
-A
-
-A
-
-E
-
-E
 
 A
 
@@ -448,22 +441,23 @@ E
 E
 
 Stellensuchende
-Name, Vorname, Adresse(n), Tel.-Nr., Fax, E-Mail, Geburtsdatum, Geschlecht, A
-Zivilstand, Nationalität, AHV-Nummer/Sozialversicherungsnummer, Personennummer, Aufenthaltsstatus und -berechtigung
-Anmeldedatum und Anmeldeort, Zuweisungsstopp, Erwerbsstatus und Erwerbs- A
-situation, Leistungsbezug/Kantonale Arbeitslosenhilfe, Zuständige Amtsstellen
-und -personen
-Berufliche Qualifikationen, Fähigkeiten und Erfahrungen, Lebenslauf, Sprach- A
-kenntnisse
-Art und Ausmass der gesuchten Tätigkeit (Verfügbarkeit), Mobilität, FühreA
-rausweis, Arbeitsregion, letzter Arbeitgeber und dessen Branche
-Gewünschte Datenfreigabe
+Name, Vorname, Adresse(n), Tel.-Nr., Fax, E-Mail, Geburtsdatum,
 A
-18
+Geschlecht, Zivilstand, Nationalität, AHV-Nummer/
+Sozialversicherungsnummer, Personennummer, Aufenthaltsstatus und
+-berechtigung
+Anmeldedatum und Anmeldeort, Zuweisungsstopp, Erwerbsstatus und
+A
+Erwerbssituation, Leistungsbezug/Kantonale Arbeitslosenhilfe, Zuständige
+Amtsstellen und -personen
+Berufliche Qualifikationen, Fähigkeiten und Erfahrungen, Lebenslauf, Sprach- A
+20
 
 7
 
-Fassung gemäss Ziff. II der V vom 9. Dez. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 177).
+Fassung gemäss Ziff. II der V vom 9. Dez. 2016 (AS 2017 177). Die Berichtigung vom 4. Febr. 2020 betrifft nur den französischen Text (AS 2020 399).
+Bereinigt gemäss Anhang der V vom 26. Febr. 2020 über die Beiträge an die Kosten der Kantone für die Kontrolle der Einhaltung der Stellenmeldepflicht, in
+Kraft vom 1. Jan. 2020 bis zum 31. Dez. 2023 (AS 2020 815).
 
 823.114
 
@@ -472,11 +466,18 @@ Arbeitsmarkt und Arbeitsbeschaffung
 Zugriff aufgrund von Bearbeitungsrechten
 KAST
 
+kenntnisse
+Art und Ausmass der gesuchten Tätigkeit (Verfügbarkeit), Mobilität,
+A
+Führerausweis, Arbeitsregion, letzter Arbeitgeber und dessen Branche
+Gewünschte Datenfreigabe
+A
 Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen, Rahmen- E
 frist, Beschäftigungsgrade, Langzeitarbeitslosigkeit, ALK/Zahlstelle und deren
 zuständige Sachbearbeiterin oder zuständiger Sachbearbeiter, Kontrollperiode
-Kontroll- und Beratungstermine (Datum, Zeit, Durchführungsort), Beratungs- E
-protokolle
+Kontroll- und Beratungstermine (Datum, Zeit, Durchführungsort),
+E
+Beratungsprotokolle
 Vermittelbarkeit, Qualifizierungsbedarf, für Wiedereingliederung notwendige E
 ASAL-Daten, Wiedereingliederungsziele, Wiedereingliederungsaktionen
 Zugewiesene Fachberatung
@@ -485,12 +486,15 @@ Zuweisungen zu Stellenangeboten, Kontaktperson, Zuweisungsresultat
 A
 Matchingresultate
 A
-Art, Dauer und Höhe eines Zwischenverdienstes; Kontaktangaben zum Arbeit- E
-geber während des Zwischenverdienstes
-Art, Dauer, Durchführungsort und Kosten einer arbeitsmarktlichen Massnahme E
-(Titel der Massnahme, Anbieter, Beginn und Ende, Anwesenheitspflicht, Verantwortlicher LAM, Zielgruppen, Mindestvoraussetzungen, Durchführungsort,
-verantwortliche Person), für AMM notwendige Daten Stellensuchender, für
-AMM notwendige ASAL-Daten
+Art, Dauer und Höhe eines Zwischenverdienstes; Kontaktangaben zum
+E
+Arbeitgeber während des Zwischenverdienstes
+E
+Art, Dauer, Durchführungsort und Kosten einer arbeitsmarktlichen
+Massnahme (Titel der Massnahme, Anbieter, Beginn und Ende,
+Anwesenheitspflicht, Verantwortlicher LAM, Zielgruppen,
+Mindestvoraussetzungen, Durchführungsort, verantwortliche Person), für
+AMM notwendige Daten Stellensuchender, für AMM notwendige ASAL-Daten
 Leistungsexporte
 E
 Arbeitsbemühungen (Kontrollperiode, Personalberater/in), Nachweisbefreiung, E
@@ -499,11 +503,9 @@ E
 Abmeldedatum und Abmeldegrund, Arbeitsbeginn, neuer Arbeitgeber, neuer
 E
 Arbeitskanton, Branche und gefundener Beruf
-
 8
 
-Zugriff auf Gesuch mittels
-Abrufverfahren
+Zugriff mittels Abrufverfahren
 
 RAV
 
@@ -515,14 +517,29 @@ SH
 
 IV
 
-E
+A
+
+A
+
+A
 
 E
 
 E
 
+A
+E
+
+A
+E
+
+A
+E
+
+E
 –
 
+E
 –
 
 E
@@ -608,113 +625,147 @@ AVAM-Verordnung
 Zugriff aufgrund von Bearbeitungsrechten
 KAST
 
-Zugriff auf Gesuch mittels
-Abrufverfahren
-
 RAV
 
 LAM
 
+Zugriff mittels Abrufverfahren
 KD
 
 SH
 
 IV
 
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-E
-E
-E
-E
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-A
-
-A
-A
-
-A
-–
-
-–
-–
-
-A
-–
-
 Unternehmen
-Name, Adresse, Tel.-Nr., Fax, E-Mail, Webadresse, Branche, Unternehmens- A
-status, Verweiser-Nr.
+Name, Adresse, Tel.-Nr., Fax, E-Mail, Webadresse, Branche,
+Unternehmensstatus, Verweiser-Nr.
 BUR-Daten (BUR-Nummer, Adresse, Telefon, Rechtsform, Betriebsgrösse,
-A
 Wirtschaftsstatus, Arbeitssprache), Handelsregisterdaten
-Kontaktpersonen (Funktion, Stellung, Sprache, Adresse, Tel.-Nr., Fax, E-Mail) A
+Kontaktpersonen (Funktion, Stellung, Sprache, Adresse, Tel.-Nr., Fax,
+E-Mail)
 Vereinbarung zur Zusammenarbeit, Geschäftstätigkeit, Erreichbarkeit
-A
 Beschäftigte Berufsgruppen
-A
-A
-Geschäftsgang (Zeitraum, Stellen, durch RAV besetzte Stellen, Kurzarbeitsentschädigung, Schlechtwetterentschädigung, Anzahl beschäftigte Stellensuchende, Zuschüsse)
-A
+Geschäftsgang (Zeitraum, Stellen, durch RAV besetzte Stellen,
+Kurzarbeitsentschädigung, Schlechtwetterentschädigung, Anzahl
+beschäftigte Stellensuchende, Zuschüsse)
 Ausgeschriebene Stellen, Zuweisungen, Stellenmeldung, Stellenabmeldung
 (Grund, Datum), Stellenbezeichnung, Arbeitsbedingungen (Antritt, Dauer,
-Beschäftigungsgrad, Lohn, Örtlichkeit), Tätigkeit, Stellenanforderungen (Qualifikation, Erfahrungen, Ausbildungsniveau, Abschluss), erforderliche Sprachkenntnisse, Kontaktperson, Zuweisungen
+Beschäftigungsgrad, Lohn, Örtlichkeit), Tätigkeit, Stellenanforderungen
+(Qualifikation, Erfahrungen, Ausbildungsniveau, Abschluss), erforderliche
+Sprachkenntnisse, Kontaktperson, Zuweisungen
 Matchingresultate
-A
-Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen, Zustän- A
-dige Amtsstellen und -personen, Betriebsabteilung, Anzahl der betroffenen
-Arbeitnehmerinnen und Arbeitnehmer
+Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen,
+Zuständige Amtsstellen und -personen, Betriebsabteilung, Anzahl der betroffenen Arbeitnehmerinnen und Arbeitnehmer
 
 9
+
+KB
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+–
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+–
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+E
+E
+E
+
+A
+A
+A
+
+A
+–
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+–
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+–
+
+–
+–
+
+A
+–
+
+–
+A
 
 Arbeitsmarkt und Arbeitsbeschaffung
 

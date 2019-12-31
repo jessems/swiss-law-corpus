@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/697"
 title: "Ordinanza del 1° novembre 2006 sul sistema d'informazione in materia di servizio di collocamento e di statistica del mercato del lavoro (O-COLSTA)"
 short: "O-COLSTA"
 lang: "it"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/697/20170201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-697-20170201-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/697/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-697-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sul sistema d’informazione in materia di servizio
 di collocamento e di statistica del mercato del lavoro
 (Ordinanza COLSTA)
-del 1° novembre 2006 (Stato 1° febbraio 2017)
+del 1° novembre 2006 (Stato 4 febbraio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 96c capoverso 3 e 109 della legge del 25 giugno 19821
@@ -118,11 +118,8 @@ i servizi logistici per l’approntamento di provvedimenti inerenti al mercato
 del lavoro.
 
 2 La DC può accedere a COLSTA mediante procedura di richiamo per gestire i
-
 bandi di concorso nell’ambito del suo servizio di consulenza.
-3 I servizi seguenti possono accedere su richiesta al sistema d’informazione median-
-
-te procedura di richiamo:
+3 I servizi seguenti possono accedere su richiesta al sistema d’informazione mediante procedura di richiamo:
 
 4
 5
@@ -144,10 +141,15 @@ Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
 Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
 (RU 2017 177).
 
+Ordinanza COLSTA
+
 823.114
 
-O COLSTA
-
+3bis Le autorità incaricate dai Cantoni di controllare l’adempimento dell’obbligo di
+annunciare i posti vacanti di cui all’articolo 21a capoversi 3 e 4 della legge federale
+del 16 dicembre 20056 sugli stranieri e la loro integrazione possono accedere al
+sistema d’informazione mediante procedura di richiamo al fine di adempiere i loro
+compiti legali.7
 4 L’Ufficio di compensazione verifica il rispetto delle condizioni quadro legali nel
 
 momento in cui i servizi di cui al capoverso 3 ottengono l’accesso al sistema
@@ -163,32 +165,53 @@ Contenuto del sistema d’informazione
 
 dati che possono essere trattati nel sistema d’informazione sono menzionati
 nell’allegato alla presente ordinanza.
-
 2I
 
 servizi autorizzati possono trattare unicamente i dati di cui necessitano per
 l’adempimento dei loro compiti legali. Questi dati sono indicati per ogni singolo
-servizio nell’allegato alla presente ordinanza.6
-Art. 67
+servizio nell’allegato alla presente ordinanza.8
+Art. 69
 
 Scambi di dati con altri sistemi dell’assicurazione contro
 la disoccupazione
 
 1 I dati menzionati nell’allegato alla presente ordinanza possono essere scambiati
-
 con il sistema d’informazione per il pagamento di prestazioni dell’assicurazione
 contro la disoccupazione (SIPAD).
 2 I dati menzionati nell’allegato alla presente ordinanza possono essere trasmessi al
 
 sistema d’informazione della Segreteria di Stato dell’economia (SECO) per l’analisi
 dei dati del mercato del lavoro (LAMDA).
-Art. 6a8
+Art. 6a10
 
 Notifica di dati all’Ufficio federale di statistica
 
 Il sistema d’informazione può notificare all’Ufficio federale di statistica nuove
 imprese e mutazioni per il registro IDI.
-Art. 6b9
+
+6
+7
+
+8
+9
+10
+
+RS 142.20
+Introdotto dall’all. dell’O del 26 feb. 2020 sulla partecipazione ai costi dei Cantoni per i
+controlli concernenti l’obbligo di annunciare i posti vacanti (OPCA), in vigore dal
+1° gen. 2020 al 31 dic. 2023 (RU 2020 815).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
+Introdotto dall’all. n. 7 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+
+3
+
+823.114
+Art. 6b11
+
+Mercato del lavoro e occasioni di lavoro
 
 Scambio di dati con altri servizi
 
@@ -198,30 +221,11 @@ con l’Ufficio federale di statistica.
 2 I dati menzionati nell’allegato alla presente ordinanza possono essere ripresi dal
 
 sistema dell’Ufficio centrale di compensazione (UCC).
-
-6
-7
-8
-9
-
-Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
-(RU 2017 177).
-Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
-(RU 2017 177).
-Introdotto dal n. 7 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
-imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017 (RU 2017 177).
-
-3
-
-823.114
-Art. 6c10
-
-Mercato del lavoro e occasioni di lavoro
+Art. 6c12
 
 Trasmissione di dati agli Uffici cantonali della migrazione
 
-Conformemente all’articolo 82 capoversi 6 e 7 dell’ordinanza del 24 ottobre 200711
+Conformemente all’articolo 82 capoversi 6 e 7 dell’ordinanza del 24 ottobre 200713
 sull’ammissione, il soggiorno e l’attività lucrativa, l’Ufficio di compensazione può
 trasmettere agli Uffici cantonali della migrazione dati personali estratti da COLSTA.
 Art. 7
@@ -238,7 +242,7 @@ Art. 8
 
 Archiviazione di dati
 
-La fornitura all’Archivio federale di dati desunti dal sistema d’informazione è disciplinata dalla legge federale del 26 giugno 199812 sull’archiviazione.
+La fornitura all’Archivio federale di dati desunti dal sistema d’informazione è disciplinata dalla legge federale del 26 giugno 199814 sull’archiviazione.
 
 Sezione 4: Protezione e sicurezza dei dati
 Art. 9
@@ -250,13 +254,32 @@ Responsabilità in materia di protezione dei dati
 mazione sono responsabili dell’osservanza delle disposizioni pertinenti in materia di
 protezione dei dati.
 2 L’Ufficio di compensazione dell’assicurazione contro la disoccupazione concede i
-
 diritti di accesso a COLSTA, i diritti di trattamento dei dati e vigila sull’osservanza
-delle disposizioni in materia di protezione dei dati.13
+delle disposizioni in materia di protezione dei dati.15
 3 L’accesso al sistema d’informazione è protetto da profili utente e parole chiave
 
 individuali.
-Art. 1014
+
+11
+12
+13
+14
+15
+
+4
+
+Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017 (RU 2017 177).
+Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017 (RU 2017 177).
+RS 142.201
+RS 152.1
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
+
+Ordinanza COLSTA
+
+Art. 1016
+
+823.114
 
 Sicurezza dei dati
 
@@ -264,32 +287,10 @@ Sicurezza dei dati
 
 servizi autorizzati adottano le misure di sicurezza necessarie per impedire
 l’accesso ai dati alle persone non autorizzate.
-
 2 L’Ufficio di compensazione dell’assicurazione contro la disoccupazione adotta le
 
 misure necessarie per consentire il ripristino dei dati e dei programmi del sistema
 d’informazione in caso di sottrazione, perdita o distruzione involontaria.
-
-10
-11
-12
-13
-14
-
-4
-
-Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017 (RU 2017 177).
-RS 142.201
-RS 152.1
-Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
-(RU 2017 177).
-Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
-(RU 2017 177).
-
-823.114
-
-O COLSTA
-
 3 L’Ufficio di compensazione emana un regolamento per il trattamento che discipli-
 
 na la sua organizzazione interna, le procedure di trattamento dei dati e di controllo
@@ -301,7 +302,7 @@ Diritti della persona interessata
 1 I diritti della persona interessata, in particolare il diritto di chiedere informazioni, il
 
 diritto di rettifica e di distruzione dei dati sono disciplinati dalla legge federale del
-19 giugno 199215 sulla protezione dei dati.
+19 giugno 199217 sulla protezione dei dati.
 2 Quando la persona interessata fa valere i suoi diritti deve presentare un documento
 
 d’identità e una richiesta scritta al servizio che ha trattato i dati. Essa può parimenti
@@ -316,8 +317,8 @@ impugnabile.
 hanno accesso a questi ultimi nonché, se la persona interessata lo desidera, anche ad
 altri servizi.
 
-Sezione 5: Gestione e finanziamento16
-Art. 1217
+Sezione 5: Gestione e finanziamento18
+Art. 1219
 
 Gestione del sistema d’informazione
 
@@ -329,16 +330,13 @@ Finanziamento
 1 Lo sviluppo e la gestione del sistema d’informazione sono finanziati dalla Confe-
 
 derazione e dal fondo di compensazione dell’assicurazione contro la disoccupazione.
-2 Le installazioni e le reti per il trattamento dei dati necessarie agli organi cantonali
-
-d’esecuzione per l’attuazione dell’assicurazione contro la disoccupazione e del
-servizio pubblico di collocamento sono finanziate dal fondo di compensazione
-dell’assicurazione contro la disoccupazione conformemente all’articolo 92 capoverso 7 LADI.
-
-15
 16
 17
+18
+19
 
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
 RS 235.1
 Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
 (RU 2017 177).
@@ -351,19 +349,25 @@ Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
 
 Mercato del lavoro e occasioni di lavoro
 
+2 Le installazioni e le reti per il trattamento dei dati necessarie agli organi cantonali
+
+d’esecuzione per l’attuazione dell’assicurazione contro la disoccupazione e del
+servizio pubblico di collocamento sono finanziate dal fondo di compensazione
+dell’assicurazione contro la disoccupazione conformemente all’articolo 92 capoverso 7 LADI.
+
 Sezione 6: Disposizioni finali
 Art. 14
 
 Diritto vigente: abrogazione
 
-L’ordinanza del 14 dicembre 199218 sul sistema d’informazione in materia di servizio di collocamento e di statistica del mercato del lavoro è abrogata.
+L’ordinanza del 14 dicembre 199220 sul sistema d’informazione in materia di servizio di collocamento e di statistica del mercato del lavoro è abrogata.
 Art. 15
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-18
+20
 
 6
 
@@ -373,23 +377,26 @@ La presente ordinanza entra in vigore il 1° gennaio 2007.
 
 O COLSTA
 
-Allegato19
+Allegato21
 (art. 5, 6 e 6b)
 Abbreviazioni:
 SC
+Servizi cantonali
 URC
 LPML
 DC
 AS
 AI
+AC
 
-Servizi cantonali
 Uffici regionali di collocamento
 Servizi logistici per l’approntamento di provvedimenti inerenti al
 mercato del lavoro
 Direzione consolare del DFAE
 Assistenza sociale
 Assicurazione invalidità
+Autorità incaricate dai Cantoni di controllare l’adempimento
+dell’obbligo di annunciare i posti vacanti
 
 T
 C
@@ -433,26 +440,6 @@ C
 
 C
 
-T
-
-T
-
-T
-
-C
-
-C
-
-T
-
-T
-
-T
-
-C
-
-C
-
 Persone in cerca d’impiego
 Cognome, nome, indirizzo(i), numero di telefono, numero di fax, indirizzo eT
 mail, data di nascita, sesso, stato civile, cittadinanza, numero AVS/numero di
@@ -460,16 +447,13 @@ assicurazione sociale, numero personale, statuto e permesso di dimora
 Data e luogo dell’iscrizione, fine delle assegnazioni, statuto e situazione profes- T
 sionali, riscossione delle prestazioni/assistenza cantonale ai disoccupati, autorità
 e persone competenti
-Qualifiche professionali, capacità ed esperienze, curriculum vitae, conoscenze T
-linguistiche
-Genere ed entità dell’attività desiderata (disponibilità), mobilità, licenza di
-T
-condurre, regione di lavoro, ultimo datore di lavoro e settore economico
-19
+21
 
 7
 
-Nuovo testo giusta il n. II dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017 (RU 2017 177).
+Nuovo testo giusta il n. II dell’O del 9 dic. 2016 (RU 2017 177). La correzione del 4 feb. 2020 concerne soltanto il testo francese (RU 2020 399). Aggiornato
+dall’all. dell’O del 26 feb. 2020 sulla partecipazione ai costi dei Cantoni per i controlli concernenti l’obbligo di annunciare i posti vacanti (OPCA), in vigore dal
+1° gen. 2020 al 31 dic. 2023 (RU 2020 815).
 
 823.114
 
@@ -477,6 +461,10 @@ Mercato del lavoro e occasioni di lavoro
 
 Accesso in base ai diritti di trattamento
 
+Qualifiche professionali, capacità ed esperienze, curriculum vitae, conoscenze
+linguistiche
+Genere ed entità dell’attività desiderata (disponibilità), mobilità, licenza di
+condurre, regione di lavoro, ultimo datore di lavoro e settore economico
 Autorizzazione a trasmettere i dati
 Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), termine
 quadro, gradi di occupazione, disoccupazione di lunga durata, CAD/Ufficio di
@@ -497,10 +485,6 @@ luogo di svolgimento, persona responsabile), dati della persona in cerca
 d’impiego necessari per i PML, dati SIPAD necessari per i PML
 Esportazioni delle prestazioni
 Ricerche di lavoro (periodo di controllo, consulente), esenzione dall’obbligo di
-comprovare le ricerche di lavoro
-Motivo, inizio e durata delle sanzioni, collocabilità
-Data e motivo del ritiro, inizio del lavoro, nuovo datore di lavoro, nuovo
-Cantone di lavoro, settore e professione trovata
 8
 
 Accesso su richiesta mediante
@@ -519,6 +503,30 @@ AS
 AI
 
 T
+
+T
+
+T
+
+T
+
+C
+
+C
+
+T
+
+T
+
+T
+
+T
+
+C
+
+C
+
+T
 C
 
 T
@@ -616,23 +624,6 @@ CC
 –
 
 CC
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-
-–
-C
 
 C
 C
@@ -644,6 +635,11 @@ C
 O COLSTA
 
 Accesso in base ai diritti di trattamento
+
+comprovare le ricerche di lavoro
+Motivo, inizio e durata delle sanzioni, collocabilità
+Data e motivo del ritiro, inizio del lavoro, nuovo datore di lavoro, nuovo
+Cantone di lavoro, settore e professione trovata
 
 Accesso su richiesta mediante
 procedura di richiamo
@@ -660,95 +656,125 @@ AS
 
 AI
 
-T
-
-T
-
-T
-
-T
-
-C
-
-T
-
-T
-
-T
-
-T
-
-T
-
-C
-
-T
-
-T
-
-T
-
-T
-
-T
-
-C
-
-T
-
-T
-T
-T
-
-T
-T
-T
-
-T
-T
-T
-
-T
-T
-T
-
-C
 C
 C
 
-T
-T
-T
-
-T
-
-T
-
-T
-
-T
-
+C
 C
 
-T
+C
+C
 
-T
-T
-
-T
-T
-
-T
-T
-
-T
-–
+C
 
 –
+C
+
+C
+C
+
+Accesso in base ai diritti di trattamento
+
+Accesso mediante procedura
+di richiamo
+
+SC
+
+URC
+
+LPML
+
+DC
+
+AS
+
+AI
+
+AC
+
+T
+
+T
+
+T
+
+T
+
+C
+
+T
+
+T
+
+T
+
+T
+
+T
+
+T
+
+C
+
+T
+
 –
 
 T
+
+T
+
+T
+
+T
+
+C
+
+T
+
+T
+
+T
+T
+T
+
+T
+T
+T
+
+T
+T
+T
+
+T
+T
+T
+
+C
+C
+C
+
+T
+T
+T
+
 –
+T
+–
+
+T
+
+T
+
+T
+
+T
+
+C
+
+T
+
+T
 
 Imprese
 Nome, indirizzo, numero di telefono, numero di fax, indirizzo e-mail, sito
@@ -765,18 +791,55 @@ indennità per lavoro ridotto, indennità per intemperie, numero di persone in
 cerca d’impiego occupate, assegnazioni)
 Posti a concorso, assegnazioni, offerte d’impiego, ritiro delle offerte (motivo,
 data), descrizione dei posti, condizioni di lavoro (data di assunzione, durata,
+9
+
+823.114
+
+Mercato del lavoro e occasioni di lavoro
+
+Accesso in base ai diritti di trattamento
+SC
+
 grado di occupazione, salario, luogo), attività, requisiti (qualifiche, esperienza,
 livello formativo, titolo di studio), conoscenze linguistiche richieste, persona di
 contatto, assegnazioni
 Risultati del matching
-Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), autorità
+T
+Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), autorità T
 e persone competenti, settore d’esercizio, numero di lavoratori interessati
 
-9
+Accesso mediante procedura
+di richiamo
 
-Mercato del lavoro e occasioni di lavoro
+URC
 
-823.114
+LPML
+
+DC
+
+AS
+
+AI
+
+AC
+
+T
+T
+
+T
+T
+
+T
+–
+
+–
+–
+
+T
+–
+
+–
+–
 
 Comunicazione automatica dei dati ad altri sistemi
 Sistema di pagamento dell’assicurazione contro la disoccupa- Dati personali: cognome; nome; indirizzo(i); numero di telefono; numero di fax;
@@ -793,6 +856,12 @@ Dati dell’impresa: nome; indirizzo; sito Internet; persone di contatto (funzio
 posizione, lingua, indirizzo, numero di telefono, numero di fax, indirizzo e-mail);
 numero RIS; diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare);
 autorità e persone competenti; numero di lavoratori interessati; settore d’esercizio
+10
+
+O COLSTA
+
+823.114
+
 Registro delle imprese e degli stabilimenti (RIS)
 
 Dati dell’impresa: numero RIS, forma giuridica, dimensione dell’impresa, situazione economica
@@ -802,4 +871,10 @@ Ufficio centrale di compensazione (UCC)
 Dati personali: cognome, nome, indirizzo(i), data di nascita, sesso, stato civile,
 cittadinanza, numero AVS/numero di assicurazione sociale
 
-10
+11
+
+823.114
+
+12
+
+Mercato del lavoro e occasioni di lavoro
