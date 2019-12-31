@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/64"
 title: "Ordonnance du 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels (OPCN)"
 short: "OPCN"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/64/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-64-20170501-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/64/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-64-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
