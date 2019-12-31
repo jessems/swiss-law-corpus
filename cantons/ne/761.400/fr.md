@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.400"
 title: "Loi sur le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/63822/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12192"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur le service cantonal des automobiles et de la
 navigation (LSCAN)
 
 Etat au
-er
-1 décembre 2018
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l’article 5, alinéa 1, lettre b, de la Constitution de la République et Canton de
@@ -40,29 +39,29 @@ Haute surveillance
 
 Art. 2
 
-1
-
 Le Conseil d’Etat exerce la haute surveillance sur le service.
 
-2
+1
 
 Il désigne le département compétent pour l’exécution de cette tâche (ci-après:
 le département).
-3
+2
 
 Le service est rattaché administrativement au département.
+
+3
 
 Siège
 
 Art. 3
 
-1
-
 Le service a son siège au domicile de son administration.
 
-2
+1
 
 Ce siège peut être déplacé par une décision du Conseil d’Etat.
+
+2
 
 Patrimoine
 
@@ -80,9 +79,9 @@ Missions
 
 Art. 6
 
-1
-
 Le service a comme missions principales:
+
+1
 
 a) d’exécuter les tâches qui lui sont confiées par la législation sur la circulation
 routière;
@@ -90,21 +89,16 @@ b) d’exécuter les tâches qui lui sont confiées par la législation sur la n
 intérieure;
 c) de percevoir les taxes et redevances auxquelles sont assujettis les
 véhicules et les bateaux.
-o
-
-FO 2008 N 33
-1)
-RSN 101
-2)
-RSN 150.10
+FO 2008 No 33
+1) RSN 101
+2) RSN 150.10
 
 1
 
 761.400
-2
-
 Le service peut fournir, sur une base contractuelle, des services qui sont en
 relation avec ses activités principales.
+2
 
 CHAPITRE 2
 Organisation
@@ -121,14 +115,14 @@ a) Composition
 
 Art. 8
 
-1
-
 Le Conseil d’administration se compose de sept membres.
 
-2
+1
 
 Le chef du département en fait partie d’office en tant que membre, mais non
 pas en tant que président.
+2
+
 3
 
 Les six autres personnes, dont un membre du personnel, sont nommées par
@@ -243,21 +237,21 @@ actes de gestion courante.
 
 Il nomme les collaborateurs du service et engage le personnel temporaire.
 
-5
-
 Il participe aux séances du Conseil d’administration avec voix consultative, à
 moins que ses intérêts personnels ne soient en jeu.
+5
+
 6
 
 Ses attributions et compétences sont précisées dans un règlement qui est
 adopté par le Conseil d’administration et sanctionné par le Conseil d’Etat.
-1
-
 Le Conseil d’Etat désigne un organe de révision, pour une durée de
 deux ans.
 
 Organe de révision Art. 17
 a) Désignation
+
+1
 
 3
 
@@ -372,9 +366,9 @@ Principes
 
 Art. 24
 
-1
-
 Le service est autonome dans son organisation et sa gestion.
+
+1
 
 2
 
@@ -402,8 +396,6 @@ période si des circonstances extraordinaires le justifient.
 
 L’Etat veille à ce que les émoluments et les prix des prestations ne dépassent
 pas la moyenne de ceux des services des automobiles cantonaux.
-1
-
 Le service présente annuellement au Conseil d’Etat, pour être
 soumis au Grand Conseil:
 
@@ -411,36 +403,39 @@ Rapports et
 Art. 26
 contrôle de gestion
 
+1
+
 a) les comptes et le rapport de gestion;
 b) un rapport sur l’exécution du mandat de prestations.
-2
-
 Le Conseil d’Etat charge une entité indépendante de contrôler périodiquement
 l’exécution du mandat de prestations. Celle-ci consigne ses constatations et
 son opinion dans un rapport transmis au Conseil d’Etat à l’intention du Grand
 Conseil.
+2
+
 Relations
 financières avec
 l’Etat
 
-Art. 27
-
-1
+Art. 275)
 
 Les engagements du service sont garantis par l’Etat.
+
+1
 
 2
 
 Le service est exonéré de tout impôt cantonal et communal.
-
-3
-
 Il conserve le produit des prestations fournies aux usagers. Les taxes et
 redevances auxquelles sont assujettis les véhicules et les bateaux sont en
 revanche acquises à l’Etat.
+3
+
 4)
+5)
 
 RSN 152.510
+Teneur selon L du 3 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 
 5
 
@@ -453,6 +448,12 @@ peut dépasser 10% du bénéfice net annuel, abstraction faite de tout
 amortissement extraordinaire ou d'amortissement différé, ceci tant et aussi
 longtemps que la moyenne des émoluments et des prix des prestations est
 supérieure à celle des autres services des automobiles cantonaux.
+4bis
+En complément à l’article 27, alinéa 4, l’Etat peut percevoir, après
+consultation du Conseil d’administration, une redevance annuelle de 3%
+maximum sur les capitaux propres de l'entité. Par capitaux propres, on entend
+les réserves (hors réserve liée au retraitement du patrimoine administratif) et
+les excédents du bilan.
 5
 
 Les prestations que le service fournit à l’Etat, notamment la perception des
@@ -469,9 +470,7 @@ la sécurité routière.
 2
 
 Le tarif y relatif est adopté par le Conseil d’Etat, sur le préavis du service.
-
 3
-
 Les prix des prestations fournies par le service sur une base contractuelle
 sont calculés selon les règles du marché. Ils sont fixés par le service.
 Excédents de
@@ -481,7 +480,6 @@ charges
 Art. 29 1Les excédents de produits ou de charges sont reportés à compte
 nouveau.
 2
-
 Le service peut affecter tout ou partie du bénéfice résultant du bilan à des
 réserves.
 
@@ -495,11 +493,11 @@ du service
 Art. 30 1Le service reprend, en qualité d’employeur, les rapports de service
 des collaborateurs de l’Etat qui occupent une fonction au sein du service lors
 de l’entrée en vigueur de la présente loi.
-2
 Le traitement que ces collaborateurs recevaient de l’Etat leur est garanti.
-3
-
 L’article 44 LSt n’est pas applicable au transfert de ces rapports de travail.
+
+2
+3
 
 b) Droits réels
 
@@ -518,46 +516,43 @@ Promulgation
 
 Art. 33
 
-1
-
 La présente loi est soumise au référendum facultatif.
 
-2
+1
 
 Le Conseil d’Etat pourvoit, s’il y a lieu, à la promulgation et à l’exécution de la
 présente loi.
-3
+2
 
-Il fixe la date d’entrée en vigueur.
-
-Loi promulguée par le Conseil d'Etat le 22 décembre 2008.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
 6
 
 761.400
+Il fixe la date d’entrée en vigueur.
 
-Modification temporaire selon la loi du 2 décembre 20095)
+3
+
+Loi promulguée par le Conseil d'Etat le 22 décembre 2008.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
+
+Modification temporaire selon la loi du 2 décembre 20096)
 L'application des articles 25, alinéa 4, 27, alinéa 5, et 28, alinéa 1, LSCAN est
 suspendue pour les années 2009 et 2010.
 
-Modification temporaire selon la loi du 2 octobre 20186)
-1
-
+Modification temporaire selon la loi du 2 octobre 20187)
 Pour les années 2018 et 2019, le Conseil d’État prélève exceptionnellement et
 par voie d’arrêté, dans la réserve générale du service une contribution
 annuelle en remplacement de celle visée à l’article 27, alinéa 4, à hauteur du
 bénéfice opérationnel du service.
+1
+
 2
 
 Le prélèvement minimum est fixé à 300'000 francs.
 
-5)
 6)
+7)
 
-er
-
-Introduit par L du 2 décembre 2009 (FO 2009 N° 49) avec effet rétroactif au 1 janvier 2009
-er
-Introduit par L du 2 octobre 2018 (FO 2018 N° 42) avec effet au 1 décembre 2018
+Introduit par L du 2 décembre 2009 (FO 2009 N° 49) avec effet rétroactif au 1 er janvier 2009
+Introduit par L du 2 octobre 2018 (FO 2018 N° 42) avec effet au 1 er décembre 2018
 
 7
