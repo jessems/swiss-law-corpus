@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/51226/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/51228/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -1115,9 +1115,9 @@ Correspondant-e informatique
 
 6
 
-Responsable de la formation des apprentis
+Responsable de la formation des apprenti-e-s15)
 
-8
+9
 
 Agent-e de gendarmerie, membre du groupe
 d’intervention
@@ -1137,6 +1137,14 @@ Praticien-ne formateur-trice
 Correspondant-e en matière de santé et sécurité9)
 
 13
+
+Agent-e de détention, coach de la pratique14)
+
+12
+
+Agent-e de gendarmerie, coach de la pratique14)
+
+14
 
 La rémunération complémentaire est arrêtée à 100 francs par mois, multipliée
 par la différence de classes entre la fonction du titulaire et l’évaluation de la
@@ -1177,15 +1185,18 @@ humaines à l'adresse suivante : www.jura.ch/srh.
 5) Les descriptions de tâches particulières ne sont pas publiées dans le Recueil systématique
 du droit jurassien, mais peuvent être consultées sur le site internet du Service des
 ressources humaines à l'adresse suivante : www.jura.ch/srh.
-6) Nouvelle teneur selon le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
+6) Nouvelle teneur selon le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1er août 2017
 7) Abrogé par le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
 8) Nouvelle teneur selon le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
-9) Introduit par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
+9) Introduit par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1er août 2018
 10) Introduit par le ch. I de l'arrêté du 5 février 2019, en vigueur depuis le 1 er avril 2019
 11) Abrogé par le ch. I de l'arrêté du 21 mai 2019, en vigueur depuis le 1er juillet 2019
 12) Introduit par le ch. I de l'arrêté du 2 juillet 2019, en vigueur depuis le 1er septembre 2019
 13) Nouvelle numérotation (anciennement 1.03.05) selon le ch. I de l'arrêté du 2 juillet 2019, en
 vigueur depuis le 1er septembre 2019
+14 Introduit par le ch. I de l'arrêté du 19 novembre 2019, en vigueur depuis le 1 er janvier 2020
+15 Nouvelle teneur selon le ch. I de l'arrêté du 19 novembre 2019, en vigueur depuis le
+1er janvier 2020
 2)
 
 12
