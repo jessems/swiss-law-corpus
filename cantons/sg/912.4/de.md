@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.4"
 title: "Verordnung über Kinder- und Jugendheime"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.4/versions/2212/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.4/versions/2799/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14003"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Kinder- und Jugendheime
 
 (KJV)
 
-vom 21.09.1999 (Stand 01.01.2017)
+vom 21.09.1999 (Stand 01.01.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -82,7 +82,7 @@ als Verordnung:[^3]
 
 - a) den Wechsel der Leitung[^5] und Änderungen in Trägerschaft und interner Aufsicht;
 - b) Änderungen der Verhältnisse und besondere Vorkommnisse;[^6]
-- c) alle sechs Monate das Verzeichnis der aufgenommenen Minderjährigen.[^7]
+- c)\* …
 
 ###### Art. 6\* Aufsichtspflicht der Behörde a) Grundsatz
 
@@ -105,7 +105,7 @@ als Verordnung:[^3]
 
 <sup>2</sup> Es informiert einweisende Stellen und gesetzliche Vertreter, wenn das Wohl der untergebrachten Minderjährigen gefährdet ist.
 
-<sup>3</sup> Das Recht und die Pflicht, Strafanzeige zu erstatten, richten sich nach dem Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung[^8].
+<sup>3</sup> Das Recht und die Pflicht, Strafanzeige zu erstatten, richten sich nach dem Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung[^7].
 
 ###### Art. 8<sup>bis</sup>\* …
 
@@ -138,13 +138,13 @@ als Verordnung:[^3]
 
 ###### Art. 17 Übergangsbestimmung
 
-<sup>1</sup> Einrichtungen der Heimpflege, die über eine Betriebsbewilligung nach der Pflegekinderverordnung vom 28. Februar 1978[^9] verfügen, passen Betriebskonzept und interne Aufsicht innert zweier Jahre ab Vollzugsbeginn den Bestimmungen dieser Verordnung an.
+<sup>1</sup> Einrichtungen der Heimpflege, die über eine Betriebsbewilligung nach der Pflegekinderverordnung vom 28. Februar 1978[^8] verfügen, passen Betriebskonzept und interne Aufsicht innert zweier Jahre ab Vollzugsbeginn den Bestimmungen dieser Verordnung an.
 
 ###### Art. 18 Vollzugsbeginn
 
 <sup>1</sup> Diese Verordnung wird, mit Ausnahme von Art. 8 Abs. 3, ab 1. Januar 2000 angewendet.
 
-<sup>2</sup> Art. 8 Abs. 3 wird ab Vollzugsbeginn des Strafprozessgesetzes vom 1. Juli 1999[^10] angewendet.
+<sup>2</sup> Art. 8 Abs. 3 wird ab Vollzugsbeginn des Strafprozessgesetzes vom 1. Juli 1999[^9] angewendet.
 
 nGS 34–121
 
@@ -160,6 +160,7 @@ nGS 34–121
 | Art. 2 | geändert | 48–46 | 04.12.2012 | 01.01.2013 |
 | Art. 3 | geändert | 48–46 | 04.12.2012 | 01.01.2013 |
 | Art. 5 | geändert | 48–46 | 04.12.2012 | 01.01.2013 |
+| Art. 5, Abs. 1, c) | aufgehoben | 2019-058 | 27.08.2019 | 01.01.2020 |
 | Art. 6 | geändert | 48–46 | 04.12.2012 | 01.01.2013 |
 | Art. 8 | geändert | 48–46 | 04.12.2012 | 01.01.2013 |
 | Art. 8<sup>bis</sup> | aufgehoben | 40–48 | 31.05.2005 | *keine Angabe* |
@@ -181,6 +182,7 @@ nGS 34–121
 | 04.12.2012 | 01.01.2013 | Art. 8 | geändert | 48–46 |
 | 04.12.2012 | 01.01.2013 | Art. 11 | geändert | 48–46 |
 | 07.03.2017 | 01.01.2017 | Art. 1, Abs. 3 | geändert | 2017-025 |
+| 27.08.2019 | 01.01.2020 | Art. 5, Abs. 1, c) | aufgehoben | 2019-058 |
 
 [^1]: EidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338.
 [^2]: sGS 911.1.
@@ -188,7 +190,6 @@ nGS 34–121
 [^4]: Art. 116 VSG, sGS 213.1.
 [^5]: Art. 16 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338.
 [^6]: Art. 18 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338.
-[^7]: Art. 17 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338.
-[^8]: Art. 47 und 48, sGS 962.1.
-[^9]: sGS 912.3.
-[^10]: Referendumsvorlage siehe ABl 1999, 1041 ff.
+[^7]: Art. 47 und 48, sGS 962.1.
+[^8]: sGS 912.3.
+[^9]: Referendumsvorlage siehe ABl 1999, 1041 ff.
