@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/4/2/1"
 title: "Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/4/2/1/versions/1883/show_as_json"
+version: "2020-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/4/2/1/versions/2127/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7522"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III B/4/2/1
 
 Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht
 
-Vom 26.11.2010 (Stand 01.01.2016)
+Vom 26.11.2010 (Stand 01.01.2020)
 
 Die Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht,
 
@@ -23,11 +23,13 @@ erlässt:
 
 ###### Art. 1 Gebührenansätze
 
-<sup>1</sup> Für Vorsorgeeinrichtungen gelten folgende Gebührenansätze:
+<sup>1</sup> Für Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, gelten folgende Gebührenansätze: \*
 
 | Nr. | Franken |
 |---|---|
-| 10 jährliche Berichterstattungen | 500 bis 62'500 \* |
+| 10 jährliche Berichterstattungen | \* |
+| 10.1 Vorsorgeeinrichtungen i. S. v. Art. 1 Abs. 2 FZG[^2] \* | 500 bis 30 000 |
+| 10.2 alle übrigen Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen[^3] \* | 500 bis 20 000 |
 | 11 Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der Liste der nicht registrierten Vorsorgeeinrichtungen \* | 300 bis 5000 |
 | 12 Unterstellung unter die gesetzliche Aufsicht | 300 bis 5000 |
 | 13 Neuschrift der Stiftungsurkunde oder der Statuten | 300 bis 5000 |
@@ -61,15 +63,7 @@ erlässt:
 
 <sup>1</sup> Die Gebühren nach den Artikeln 1 und 3 dieses Erlasses können für aussergewöhnlich komplizierte aufsichtsbehördliche Amtshandlungen bis auf das Doppelte des Höchstansatzes festgesetzt werden.
 
-###### Art. 5 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Der Gebührentarif vom 26. November 2010 der Ostschweizer BVG- und Stiftungsaufsicht wird per 31. Dezember 2015 aufgehoben. \*
-
-###### Art. 6 Vollzugsbeginn
-
-<sup>1</sup> Dieser Erlass wird ab 1. Januar 2016 angewendet. \*
-
-<sup>2</sup> Dieser Erlass wird nach Artikel 7 der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht in den Vereinbarungskantonen publiziert. \*
+###### Art. 5–6 \* …
 
 SBE XII/1 1
 
@@ -84,6 +78,12 @@ SBE XII/1 1
 | 08.07.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | SBE 2015 37 |
 | 08.07.2015 | 01.01.2016 | Art. 6 Abs. 2 | geändert | SBE 2015 37 |
 | 08.07.2015 | 01.01.2016 | Art. 1 Abs. 1, Tabelle, "11 Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der Liste der nicht registrierten Vorsorgeeinrichtungen" | umbenannt | SBE 2016 18 |
+| 19.06.2019 | 01.01.2020 | Art. 1 Abs. 1 | geändert | SBE 2019 32 |
+| 19.06.2019 | 01.01.2020 | Art. 1 Abs. 1, Tabelle, "10 jährliche Berichterstattungen" / "Franken" | geändert | SBE 2019 32 |
+| 19.06.2019 | 01.01.2020 | Art. 1 Abs. 1, Tabelle, "10.1 Vorsorgeeinrichtungen i. S. v. Art. 1 Abs. 2 FZG" | eingefügt | SBE 2019 32 |
+| 19.06.2019 | 01.01.2020 | Art. 1 Abs. 1, Tabelle, "10.2 alle übrigen Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen" | eingefügt | SBE 2019 32 |
+| 19.06.2019 | 01.01.2020 | Art. 5 | aufgehoben | SBE 2019 32 |
+| 19.06.2019 | 01.01.2020 | Art. 6 | aufgehoben | SBE 2019 32 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -91,10 +91,18 @@ SBE XII/1 1
 |---|---|---|---|---|
 | Erlass | 26.11.2010 | 01.01.2011 | Erstfassung | SBE XII/1 1 |
 | Ingress | 08.07.2015 | 01.01.2016 | geändert | SBE 2015 37 |
+| Art. 1 Abs. 1 | 19.06.2019 | 01.01.2020 | geändert | SBE 2019 32 |
 | Art. 1 Abs. 1, Tabelle, "10 jährliche Berichterstattungen" / "Franken" | 08.07.2015 | 01.01.2016 | geändert | SBE 2015 37 |
+| Art. 1 Abs. 1, Tabelle, "10 jährliche Berichterstattungen" / "Franken" | 19.06.2019 | 01.01.2020 | geändert | SBE 2019 32 |
+| Art. 1 Abs. 1, Tabelle, "10.1 Vorsorgeeinrichtungen i. S. v. Art. 1 Abs. 2 FZG" | 19.06.2019 | 01.01.2020 | eingefügt | SBE 2019 32 |
+| Art. 1 Abs. 1, Tabelle, "10.2 alle übrigen Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen" | 19.06.2019 | 01.01.2020 | eingefügt | SBE 2019 32 |
 | Art. 1 Abs. 1, Tabelle, "11 Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der Liste der nicht registrierten Vorsorgeeinrichtungen" | 08.07.2015 | 01.01.2016 | umbenannt | SBE 2016 18 |
+| Art. 5 | 19.06.2019 | 01.01.2020 | aufgehoben | SBE 2019 32 |
 | Art. 5 Abs. 1 | 08.07.2015 | 01.01.2016 | geändert | SBE 2015 37 |
+| Art. 6 | 19.06.2019 | 01.01.2020 | aufgehoben | SBE 2019 32 |
 | Art. 6 Abs. 1 | 08.07.2015 | 01.01.2016 | geändert | SBE 2015 37 |
 | Art. 6 Abs. 2 | 08.07.2015 | 01.01.2016 | geändert | SBE 2015 37 |
 
 [^1]: GS III B/4/2
+[^2]: SR 831.42
+[^3]: SR 831.40
