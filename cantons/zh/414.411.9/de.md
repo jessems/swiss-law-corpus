@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.411.9"
 title: "Weisung zur externen Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2018-09-01"
-source: "https://zh.odat.ch/cc/414.411.9-102.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/414.411.9-107.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22124"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -106,9 +106,9 @@ Interessentinnen und Interessenten richten ihre Anfrage an das Eventmanagement b
 
 <sup>3</sup> Es besteht kein Anspruch auf die Nutzung von Räumlichkeiten und Anlagen.
 
-###### § 11[^5] Vertrag
+###### § 11 Vertrag
 
-<sup>1</sup> Das Eventmanagement bzw. das Tagungszentrum Schloss Au schliesst mit der Veranstalterin oder dem Veranstalter einen schriftlichen Vertrag über die externe Nutzung von Räumlichkeiten oder Anlagen.
+<sup>1</sup> Das Eventmanagement bzw. das Tagungszentrum Schloss Au schliesst mit der Veranstalterin oder dem Veranstalter einen schriftlichen Vertrag über die externe Nutzung von Räumlichkeiten oder Anlagen. Eine Untervermietung der Räumlichkeiten ist untersagt.[^6]
 
 <sup>2</sup> Eine Rückvergütung oder der Erlass der Gebühr bei nicht beanspruchten Leistungen oder infolge einer vorzeitigen Beendigung einer Veranstaltung ist – vorbehältlich einer rechtzeitigen Annullierung gemäss § 12 – nicht möglich.
 
@@ -139,15 +139,17 @@ Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist jederzeit berechtigt,
 
 <sup>2</sup> Die Preise für das Verpflegungsangebot werden im Campus von den Cateringpartnern und im Tagungszentrum Schloss Au von der Betriebsleitung bzw. den Cateringpartnern festgesetzt.
 
-<sup>3</sup> Eine allfällige Mehrwertsteuer ist in den Tarifen und Preisen inbegriffen.[^6]
+<sup>3</sup> Eine allfällige Mehrwertsteuer ist in den Tarifen und Preisen inbegriffen.[^7]
 
-###### § 15 Ermässigung und Erlass
+###### § 15[^6] Ermässigung und Erlass
 
-<sup>1</sup> Die Hochschulleitung kann auf begründetes Gesuch hin bei Grossveranstaltungen von öffentlich-rechtlichen Institutionen oder privaten Organisationen mit ideeller Zwecksetzung den Tarif ermässigen oder die Nutzungsgebühr erlassen, wenn die Durchführung der Veranstaltung nicht wirtschaftlichen Zielen dient und im strategischen Interesse der PHZH liegt.
+<sup>1</sup> Auf begründetes Gesuch hin kann bei Grossveranstaltungen von öffentlich-rechtlichen Institutionen oder privaten Organisationen mit ideeller Zwecksetzung der Tarif ermässigt oder die Nutzungsgebühr erlassen werden, wenn die Durchführung nichtwirtschaftlichen Zielen dient und im strategischen Interesse der PHZH liegt.
 
-<sup>2</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor entscheidet über Folgegesuche um Ermässigung des Tarifs oder Gebührenerlass bei der erneuten Durchführung einer solchen Veranstaltung. Gegen ablehnende Entscheide kann innert zehn Tagen Einsprache bei der Hochschulleitung erhoben werden.
+<sup>2</sup> Die Hochschulleitung beschliesst jährlich, welche öffentlich-rechtlichen Institutionen und privaten Organisationen mit ideeller Zwecksetzung grundsätzlich von Tarifreduktionen oder Gebührenerlass profitieren können. Eine entsprechende Liste wird von der Verwaltungsdirektorin oder dem Verwaltungsdirektor geführt.
 
-<sup>3</sup> Gruppen- und Seminarräume (bis 57 Personen) im Campus werden der Bildungsdirektion des Kantons Zürich, den Zürcher Lehrerinnen- und Lehrerorganisationen, den Zürcher Verbänden der Schulpräsidien und der Schulleiterinnen und -leiter sowie der kantonalen Elternmitwirkungsorganisation für Sitzungen unentgeltlich zur Verfügung gestellt.[^5]
+<sup>3</sup> Über konkrete Gesuche entscheidet die Verwaltungsdirektorin oder der Verwaltungsdirektor. Gegen ablehnende Entscheide kann innert zehn Tagen Einsprache bei der Hochschulleitung erhoben werden.
+
+<sup>4</sup> Gruppen- und Seminarräume (bis 57 Personen) im Campus werden der Bildungsdirektion des Kantons Zürich, den Zürcher Lehrerinnen- und Lehrerorganisationen, den Zürcher Verbänden der Schulpräsidien und der Schulleiterinnen und -leiter sowie der kantonalen Elternmitwirkungsorganisation für Sitzungen unentgeltlich zur Verfügung gestellt.[^5]
 
 ###### § 16 Zusätzliche Gerätenutzungen und Aufwendungen
 
@@ -165,7 +167,7 @@ Tarifänderungen bleiben vorbehalten, wenn der Zeitraum zwischen Vertragsabschlu
 
 Diese Weisung ersetzt die Weisung zur Vermietung von Räumen der Pädagogischen Hochschule Zürich vom 26. November 2007 sowie die Weisung zum Tagungszentrum Schloss Au der Pädagogischen Hochschule Zürich vom 19. März 2007.
 
-###### § 19[^7]
+###### § 19[^8]
 
 # Anhang Tarife für die externe Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich
 
@@ -177,7 +179,7 @@ Mit den Nutzungsgebühren gemäss Ziff. 2 und 3 dieses Anhangs werden folgende L
 - b. Nutzung der im jeweiligen Raum vorhandenen technischen Standardausstattung (in der Regel: Beamer, Visualizer, WLAN, Flipcharts, Whiteboard, Pinnwand),
 - c. Endreinigung.
 
-## 1.2 Nicht inbegriffene Leistungen[^8]
+## 1.2 Nicht inbegriffene Leistungen[^9]
 
 Zusätzliche Gerätenutzungen und Leistungen werden in Rechnung gestellt, namentlich[^5]:
 
@@ -192,7 +194,7 @@ Zusätzliche Gerätenutzungen und Leistungen werden in Rechnung gestellt, nament
 <sup>1</sup> Für den Campus gelten folgende Tarife:
 
 - a. Tagestarif (Abgeltung der Nutzung pro Tag) für eintägige und mehrtägige Veranstaltungen,
-- b. Semestertarif (Abgeltung der regelmässigen Nutzung über 10 Wochen bis längstens für ein Semester, an maximal einem Tag pro Woche). Der Semestertarif gilt für Gruppen- und Unterrichtsräume, Sporthallen und Musik-/Performance-Räume im Campus.
+- b. [^6] Semestertarif (Abgeltung der regelmässigen Nutzung über zehn Wochen bis längstens für ein Semester, an maximal einem Tag pro Woche). Der Semestertarif gilt für nichtgewinnorientierte Vereine mit sportlicher oder kultureller Ausrichtung und ist für Sporthallen und Musik-/Performance-Räume im Campus PH Zürich anwendbar.
 
 <sup>2</sup> Für das Tagungszentrum Schloss Au gelten folgende Tarife:
 
@@ -216,26 +218,26 @@ Zusätzliche Gerätenutzungen und Leistungen werden in Rechnung gestellt, nament
 
 Die folgenden Tarife gelten für Veranstaltungen von Dritten sowie von Angehörigen der PHZH, wenn sie die Räume oder Anlagen ausserhalb ihrer Auftragserledigung, ihres Studiums oder ihrer Weiterbildung an der PHZH nutzen. Vorbehalten sind die Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au (vgl. Ziff. 3).
 
-## Campus[^5] Gruppenräume[^5]
+## Campus Gruppenräume[^6]
 
-| Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
+| Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester (vgl. Ziff. 1.3 des Anhangs) |
 |---|---|---|---|---|---|
-| Gruppenraum | bis 50 m<sup>2</sup> | 16 | beweglich möbliert | 300 | 1 800 |
+| Gruppenraum | bis 50 m<sup>2</sup> | 16 | beweglich möbliert | 300 |  |
 
-## Seminarräume[^5]
+## Seminarräume[^6]
 
-| Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
+| Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester (vgl. Ziff. 1.3 des Anhangs) |
 |---|---|---|---|---|---|
-| Seminarraum, klein | bis 80 m<sup>2</sup> | 30 | Reihenbestuhlung | 400 | 2 400 |
-| Seminarraum, mittel | bis 120 m<sup>2</sup> | 57 | Reihenbestuhlung | 600 | 3 600 |
-| Hörsaal, klein | bis 100 m<sup>2</sup> | 80 | fest möbliert | 800 | 4 000 |
-| Hörsaal, mittel | bis 200 m<sup>2</sup> | 150 | ansteigend, fest möbliert | 1 500 | 7 500 |
-| Hörsaal, mittel | bis 200 m<sup>2</sup> | 180 | ansteigend, fest möbliert | 1 500 | 7 500 |
-| Hörsaal, gross | bis 500 m<sup>2</sup> | 400 | ansteigend, fest möbliert | 2 500 | 15 000 |
+| Seminarraum, klein | bis 80 m<sup>2</sup> | 30 | Reihenbestuhlung | 400 |  |
+| Seminarraum, mittel | bis 120 m<sup>2</sup> | 57 | Reihenbestuhlung | 600 |  |
+| Hörsaal, klein | bis 100 m<sup>2</sup> | 80 | fest möbliert | 800 |  |
+| Hörsaal, mittel | bis 200 m<sup>2</sup> | 150 | ansteigend, fest möbliert | 1 500 |  |
+| Hörsaal, mittel | bis 200 m<sup>2</sup> | 180 | ansteigend, fest möbliert | 1 500 |  |
+| Hörsaal, gross | bis 500 m<sup>2</sup> | 400 | ansteigend, fest möbliert | 2 500 |  |
 
-## Spezialräume und Anlagen[^5]
+## Spezialräume und Anlagen[^6]
 
-| Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
+| Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester (vgl. Ziff. 1.3 des Anhangs) |
 |---|---|---|---|---|---|
 | Foyer Sihlhof (nur in Kombination mit Raumnutzung im gleichen Gebäude) | 100 m<sup>2</sup> | 80 |  | 400 |  |
 | Mensa, klein | 81 m<sup>2</sup> | 42 | beweglich möbliert | 400 |  |
@@ -316,6 +318,7 @@ Für die Nutzung an Wochenenden besteht ein Wochenendzuschlag von Fr. 500 pausch
 [^3]: LS 414.10.
 [^4]: LS 414.410.
 [^5]: Fassung gemäss B vom 30. Mai 2018 (OS 73, 329; ABl 2018-06-08). In Kraft seit 1. September 2018.
-[^6]: Eingefügt durch B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
-[^7]: Aufgehoben durch B vom 30. Mai 2018 (OS 73, 329; ABl 2018-06-08). In Kraft seit 1. September 2018.
-[^8]: Fassung gemäss B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
+[^6]: Fassung gemäss B vom 11. Juli 2019 (OS 74, 515; ABl 2019-07-19). In Kraft seit 1. Januar 2020.
+[^7]: Eingefügt durch B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
+[^8]: Aufgehoben durch B vom 30. Mai 2018 (OS 73, 329; ABl 2018-06-08). In Kraft seit 1. September 2018.
+[^9]: Fassung gemäss B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
