@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "152.221.181"
-title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
+title: "Verordnung über die Organisation und die Aufgaben der Bildungs- und Kulturdirektion"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/126877/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/202040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -14,18 +14,21 @@ format: "pdf"
 152.221.181
 
 Verordnung
-über die Organisation und die Aufgaben der Erziehungsdirektion
-(Organisationsverordnung ERZ, OrV ERZ)
-vom 27.11.2002 (Stand 01.03.2018)
+über die Organisation und die Aufgaben der Bildungs- und
+Kulturdirektion * (Organisationsverordnung BKD, OrV BKD)
+vom 27.11.2002 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 21, 25 Absätze 2 bis 4, 32 und 50 Buchstabe b des Geset zes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)1), auf Antrag der Erziehungsdirektion,
+gestützt auf Artikel 21 Absatz 1b, 25 Absatz 2a, 25a Absatz 2 und 50 Absatz 1
+Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)1),
+auf Antrag der Erziehungsdirektion, *
 beschliesst:
 
-1 Aufgaben der Erziehungsdirektion
+1 Aufgaben der Bildungs- und Kulturdirektion *
 Art. 1
 1
-Die Erziehungsdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der Bildung und der Kultur. *
+Die Bildungs- und Kulturdirektion (BKD) erfüllt Aufgaben auf dem Gebiet der
+Bildung sowie der Kulturförderung und -pflege. *
 2
 
 Den sprachlichen und kulturellen Eigenarten der französischsprachigen und
@@ -35,20 +38,18 @@ deutschsprachigen Bevölkerung wird in der Organisation und Aufgabenerfüllung R
 Art. 2
 Generalsekretariat und Ämter
 1
-Die Erziehungsdirektion gliedert sich gemäss Anhang I in das Generalsekretariat (GS ERZ) und folgende Ämter:
+Die Bildungs- und Kulturdirektion gliedert sich gemäss Anhang 1 in das Generalsekretariat (GS BKD) und folgende Ämter: *
 a * Amt für Kindergarten, Volksschule und Beratung (AKVB),
-b
-Mittelschul- und Berufsbildungsamt (MBA),
+b * Mittelschul- und Berufsbildungsamt (MBA),
 c
 Amt für Hochschulen (AH),
 d
 Amt für Kultur (AK),
 e* …
-f
-Amt für zentrale Dienste (AZD ERZ).
+f * Amt für zentrale Dienste (AZD BKD).
 2
 Das Generalsekretariat und die Ämter gliedern sich je nach Bedarf in Stäbe,
-Fachbereiche, Abteilungen und Unterabteilungen.
+Abteilungen und weitere Organisationseinheiten. *
 1)
 
 BSG 152.01
@@ -73,12 +74,10 @@ bestimmt.
 Art. 4
 Konferenzen und Kommissionen
 1
-Der Erziehungsdirektion sind die durch die Bildungs- und Kulturgesetzgebung
-eingesetzten Konferenzen und Kommissionen zugeordnet. *
+Der Bildungs- und Kulturdirektion sind die durch die Bildungs- und Kulturgesetzgebung eingesetzten Konferenzen und Kommissionen zugeordnet. *
 2
 
-Der Regierungsrat oder die Erziehungsdirektion können weitere beratende
-Organe einsetzen.
+Der Regierungsrat oder die Bildungs- und Kulturdirektion können weitere beratende Organe einsetzen. *
 Art. 5
 Französischsprachige Koordinationskonferenz
 1
@@ -87,7 +86,7 @@ für alle wichtigen Geschäfte, die vorwiegend den französischsprachigen
 Kantonsteil betreffen. Sie ist die französischsprachige Organisationseinheit im
 Sinne von Artikel 48 Absatz 2 des Gesetzes vom 13. September 2004 über das
 Sonderstatut des Berner Juras und über die französischsprachige Minderheit
-des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)1). *
+des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG) 1). *
 2
 
 Sie setzt sich zusammen aus Vertretungen des Generalsekretariats und der
@@ -115,9 +114,9 @@ BSG 102.1
 
 152.221.181
 
-c
+c*
 
-die Gliederung des Generalsekretariats und der Ämter in Stäbe, Fachbereiche, Abteilungen und Unterabteilungen,
+die Gliederung des Generalsekretariats und der Ämter in Stäbe, Abteilungen und weitere Organisationseinheiten,
 d
 die Aufgaben und Zuständigkeiten der beratenden Organe,
 e
@@ -130,7 +129,7 @@ h * die interne und externe Kommunikation,
 i
 die Kompetenzdelegation auf Grund der Zweisprachigkeit des Kantons.
 3
-Die Direktorin oder der Direktor genehmigt die Reglemente des Generalsekretariats und der Ämter.
+Sie oder er genehmigt die Reglemente des Generalsekretariats und der Ämter. *
 4
 
 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und
@@ -150,9 +149,11 @@ Die Generalsekretärin oder der Generalsekretär ist weisungsberechtigt gegenüb
 3
 
 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und
-Vorsteher der Ämter legen Aufgaben, Kompetenzen und Verantwortung der direkt unterstellten Mitarbeiterinnen und Mitarbeiter schriftlich fest und umschreiben die Organisation und die Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Regelung der Direktorin oder des Direktors über die Organisation und die Führung der Ergänzung bedarf. Diese Bestimmungen gelten
-sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Fachbereichen,
-Abteilungen und Unterabteilungen. *
+Vorsteher der Ämter legen Aufgaben, Kompetenzen und Verantwortung der direkt unterstellten Mitarbeiterinnen und Mitarbeiter schriftlich fest und umschreiben die Organisation und die Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Regelung der Direktorin oder des Direktors über die Organisation und die Führung der Ergänzung bedarf. *
+4
+
+Die Absätze 1 und 3 gelten sinngemäss für die Vorsteherinnen und Vorsteher
+von Stäben, Abteilungen und weiteren Organisationseinheiten. *
 
 152.221.181
 
@@ -171,7 +172,7 @@ Koordinationskonferenz.
 
 4 Aufgaben der Organisationseinheiten
 Art. 9
-Generalsekretariat (GS ERZ)
+Generalsekretariat (GS BKD) *
 1
 Das Generalsekretariat
 a*
@@ -193,8 +194,8 @@ fest und behandelt diejenigen, für die kein Amt oder keine andere Organisations
 überwacht die Vorbereitung und den Vollzug der parlamentarischen Geschäfte,
 vermittelt den Verkehr mit dem Regierungsrat, der Staatskanzlei und den
 Direktionen und betreut unter Beizug der Ämter das Mitberichtsverfahren,
-ist in Zusammenarbeit mit den gesamtkantonal zuständigen Organisationseinheiten verantwortlich für die Unterstützung in den Bereichen Kommunikation, Gleichstellung, Finanz- und Controllingprozesse, Personalmanagement, Raummanagement, Aussenbeziehungen des Kantons sowie
-für allgemeine Planungs- und Organisationsfragen der Direktion,
+ist in Zusammenarbeit mit den gesamtkantonal zuständigen Organisationseinheiten verantwortlich für die Unterstützung in den Bereichen Kommunikation, Gleichstellung, Finanzen und Controlling, Personalmanagement, Bauplanung und Koordination, interkantonale Koordination sowie
+für allgemeine Planungs- und Organisationsfragen der Bildungs- und Kulturdirektion,
 ...
 besorgt die rechtliche Beratung der Direktion und derjenigen Ämter, die
 über keinen eigenen Rechtsdienst verfügen,
@@ -205,86 +206,76 @@ besorgt die rechtliche Beratung der Direktion und derjenigen Ämter, die
 
 i*
 
-instruiert die Beschwerdeverfahren zuhanden des Regierungsrates und
-der Direktion, vertritt die Direktion sowie den Regierungsrat im Geschäftsbereich der Erziehungsdirektion vor kantonalen und eidgenössischen Verwaltungsjustizbehörden und Gerichten sowie bereitet in Zusammenarbeit
-mit den betroffenen Stellen die Verfügungen der Direktion über streitige
-Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung vor
-(Art. 104 des Personalgesetzes vom 16. September 2004, PG 1)),
+instruiert die Verwaltungs- und Beschwerdeverfahren zuhanden des Regierungsrates und der Direktion und vertritt die Direktion sowie den Regierungsrat im Geschäftsbereich der Bildungs- und Kulturdirektion vor den
+Justizbehörden,
 k
 besorgt den Übersetzungsdienst,
-l * bereitet die Vertretung des Kantons in den Koordinationsorganen des Bildungswesens sowie der Kultur vor, soweit diese Aufgaben nicht einem
-Amt oder einer anderen Organisationseinheit übertragen sind,
+l* …
 m organisiert die Vertretungen des Kantons in Unternehmen, soweit im Aufgabenbereich der Direktion liegend,
-n* …
-o* …
+n–o *
+…
 p
 ist verantwortlich für den Bereich Schul- und Studiengelder, soweit diese
 Aufgabe nicht einem Amt oder einer anderen Organisationseinheit übertragen ist,
-q * erarbeitet Grundlagen für die Bildungsplanung und Bildungspolitik der Direktion,
-r * berät und informiert die Direktion und die Ämter über die Entwicklungen
-im Bildungswesen,
-s * ist verantwortlich für die Evaluationen,
-t * ist verantwortlich für das Bildungsmonitoring und die Bildungsstatistik,
-u* …
-v* …
-w* …
+q–s *
+…
+t * ist verantwortlich für die Bildungsstatistik.
+u–w *
+…
 2
 Es betreut die Leistungsvereinbarungen mit dem Interregionalen Fortbildungszentrum Tramelan und stellt das Controlling sicher. Es betreut die Bernische Lehrerversicherungskasse und die Beteiligung des Kantons an der schulverlag Plus AG. *
 Art. 10
 Amt für Kindergarten, Volksschule und Beratung (AKVB) *
 1
 Das Amt für Kindergarten, Volksschule und Beratung *
-a
-b
-1)
+a*
 
-ist verantwortlich für die Erledigung der der Erziehungsdirektion übertragenen Aufgaben in den Bereichen Kindergarten und Volksschule,
+ist verantwortlich für die Erledigung der der Bildungs- und Kulturdirektion
+übertragenen Aufgaben in den Bereichen Kindergarten und Volksschule,
+b
 führt die Aufsicht über die Kindergärten und die Volksschulen,
-BSG 153.01
+c
+ist verantwortlich für die Erarbeitung der Lehrpläne und sichert ein ausreichendes Angebot an geeigneten Lehrmitteln für die Kindergärten und
+Volksschulen,
+d * ist verantwortlich für die Erledigung der der Bildungs- und Kulturdirektion
+übertragenen Aufgaben im Bereich der Förderung der Musikschulen,
+e * führt die Erziehungsberatung,
+f* …
+g * führt die Patientenschule im Inselspital.
+2
+Es betreut die Leistungsvereinbarung mit der kantonalen Schule französischer Sprache und stellt das Controlling sicher. *
+3
+
+Das Schulinspektorat und die Erziehungsberatung sind regional organisiert. *
 
 152.221.181
 
 6
 
-c
-
-ist verantwortlich für die Erarbeitung der Lehrpläne und sichert ein ausreichendes Angebot an geeigneten Lehrmitteln für die Kindergärten und
-Volksschulen,
-d * ist verantwortlich für die Erledigung der der Erziehungsdirektion übertragenen Aufgaben im Bereich der Förderung der Musikschulen,
-e * führt die Erziehungsberatung,
-f* …
-g * führt die Patientenschule im Inselspital.
-2
-Es betreut die Leistungsvereinbarung mit der kantonalen Schule französischer Sprache. *
-3
-
-Das Schulinspektorat und die Erziehungsberatung sind regional organisiert. *
-
 Art. 11
-Mittelschul- und Berufsbildungsamt (MBA)
+Mittelschul- und Berufsbildungsamt (MBA) *
 1
-Das Mittelschul- und Berufsbildungsamt
+Das Mittelschul- und Berufsbildungsamt *
 a*
 
-ist verantwortlich für die Erledigung der der Erziehungsdirektion übertragenen Aufgaben im Bereich der Mittelschulbildung, der beruflichen Grundbildung, der höheren Berufsbildung, der Weiterbildung und der Berufsberatung,
+ist verantwortlich für die Erledigung der der Bildungs- und Kulturdirektion
+übertragenen Aufgaben im Bereich der Mittelschulbildung, der beruflichen
+Grundbildung, der höheren Berufsbildung, der Weiterbildung und der
+Berufsberatung,
 b * entwickelt, organisiert und beaufsichtigt die Mittelschulen sowie die berufliche Grundbildung, die höhere Berufsbildung, die Weiterbildung und die
 Berufsberatung nach den interkantonalen Vorschriften und nach den Vorschriften des Bundes und des Kantons,
 c * pflegt in seinem Aufgabenbereich die Zusammenarbeit mit den Organisationen der Arbeitswelt sowie mit den zuständigen Stellen anderer Kantone, der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 und des Bundes,
 d * sorgt für die Sekretariate des Berufsbildungsrats, der Kommission Gymnasium–Hochschulen, der kantonalen Maturitätskommission, der kantonalen Berufsmaturitätskommission und der kantonalen Prüfungskommission
-Fachmittelschulen,
-e* …
-f* …
+Fachmittelschulen.
+e–f * …
 2
-Es betreut die Leistungsvereinbarungen und Leistungsverträge mit denjenigen Schulen und Institutionen, die vorwiegend Unterricht der allgemein bildenden Sekundarstufe II oder der beruflichen Grundbildung, der höheren Berufsbildung oder der Weiterbildung anbieten, sowie mit der allgemeinen Abteilung der
-Swiss Jazz School und stellt das Controlling sicher. *
+Es betreut die Leistungsvereinbarungen und Leistungsverträge mit den Schulen und Institutionen, die Mittelschulbildung, berufliche Grundbildung, höhere
+Berufsbildung, spezielle Hochschulvorbereitung oder Weiterbildung anbieten
+und stellt das Controlling sicher. *
 3
 
 …*
-
-7
-
-152.221.181
 
 Art. 12
 Amt für Hochschulen (AH)
@@ -292,25 +283,31 @@ Amt für Hochschulen (AH)
 Das Amt für Hochschulen
 a*
 
-ist verantwortlich für die Erledigung der der Erziehungsdirektion übertragenen Aufgaben im Bereich der universitären Bildung, der Fachhochschulbildung und Pädagogischen Hochschulbildung,
+ist verantwortlich für die Erledigung der der Bildungs- und Kulturdirektion
+übertragenen Aufgaben im Hochschulbereich,
 b * führt die Aufsicht über die Universität, die Fachhochschulen und die
 Pädagogischen Hochschulen,
-c
-bietet Beratung und Information für Studierende und Lehrende der Hochschulen an,
-d* …
-e* …
+c * bietet Beratung und Information für die Angehörigen der Hochschulen an,
+d–e *
+…
 f
 entwickelt, in Zusammenarbeit mit den betroffenen Institutionen und Organisationseinheiten, hochschulpolitische Konzepte im Hinblick auf ein integriertes und international anerkanntes Hochschulsystem.
 2
 Es betreut die kantonalen und die interkantonalen Hochschulen und stellt das
 Controlling sicher. *
+
+7
+
+152.221.181
+
 Art. 13 *
 Amt für Kultur (AK)
 1
 Das Amt für Kultur
-a
+a*
 
-ist verantwortlich für die Erledigung der der Erziehungsdirektion übertragenen Aufgaben im Bereich der Kultur,
+ist verantwortlich für die Erledigung der der Bildungs- und Kulturdirektion
+übertragenen Aufgaben im Bereich der Kultur,
 b
 fördert kulturelle Institutionen und kulturelles Schaffen gemäss der Gesetzgebung über die Kulturförderung,
 c
@@ -326,25 +323,21 @@ Art. 14 *
 …
 
 Art. 15
-Amt für zentrale Dienste (AZD ERZ)
+Amt für zentrale Dienste (AZD BKD) *
 1
 Das Amt für zentrale Dienste
-a
-
-ist verantwortlich für die Erledigung der Erziehungsdirektion übertragenen
-Aufgaben im Bereich der Ausbildungsbeiträge,
-
-152.221.181
+a*
 b*
 
 c
 d
 e
 f
-g
+g*
+h*
 
-8
-
+ist verantwortlich für die Erledigung der der Bildungs- und Kulturdirektion
+übertragenen Aufgaben im Bereich der Ausbildungsbeiträge,
 ist verantwortlich für die Verarbeitung der Gehälter der kommunalen Lehrkräfte sowie der Lehrkräfte und des Personals der Mittelschulen und der
 Schulen und Institutionen der Berufsbildung, soweit diese Aufgabe nicht
 einem Amt oder einer anderen Organisationseinheit übertragen ist,
@@ -357,7 +350,12 @@ anderen Organisationseinheit übertragen ist,
 koordiniert den Jahresabschluss der Direktion und stellt die fachtechnisch
 korrekte Rechnungsführung sicher,
 ist verantwortlich für die Infrastruktur und die Logistik, soweit diese Aufgabe nicht einem Amt oder einer anderen Organisationseinheit übertragen
-ist.
+ist,
+bietet Informatikdienstleistungen für das Volksschulwesen an.
+
+152.221.181
+
+8
 
 5 Personal
 Art. 16
@@ -386,61 +384,65 @@ Art. 17
 1
 Hängige Geschäfte werden von der neu zuständigen Organisationseinheit
 übernommen.
-
-9
-
-152.221.181
-
 Art. 18
 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
-
-Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA)1)
-2. Gehaltsverordnung vom 26. Juni 1996 (GehV)2)
-3. Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)3)
-4. Verordnung vom 6. Juli 1988 über die Förderung der Schul- und der
-Gemeindebibliotheken4)
-5. Verordnung vom 29. Juni 1994 über die Organisation der kantonalen französischsprachigen Schule in Bern5)
-6. Schulgeldverordnung vom 23. Mai 2001 (SGV)6)
-7. Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und
-Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum politicarum)7)
-8. Verordnung vom 30. April 1997 über die Bildung des Lehrkörpers der Institutionen der Lehrerinnen- und Lehrerbildung sowie der an öffentlichen
-Seminaren errichteten Maturitätsschulen8)
-9. Verordnung vom 15. August 2001 über die deutschsprachige Lehrerinnenund Lehrerbildung (LLBV)9)
-10. Verordnung vom 20. Dezember 1973 über die Fortbildung der Lehrerschaft10)
-11. Verordnung vom 7. Januar 1976 über die Kommissionen und die Zentralstelle für die Lehrerinnen- und Lehrerfortbildung11)
+2.
+3.
+4.
+5.
+6.
 1)
+2)
 
+3)
+4)
+5)
+6)
+
+Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA) 1)
+Gehaltsverordnung vom 26. Juni 1996 (GehV)2)
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)3)
+Verordnung vom 6. Juli 1988 über die Förderung der Schul- und der
+Gemeindebibliotheken4)
+Verordnung vom 29. Juni 1994 über die Organisation der kantonalen französischsprachigen Schule in Bern5)
+Schulgeldverordnung vom 23. Mai 2001 (SGV)6)
 BSG 152.211
 Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung
 vom 18. 5. 2005; BSG 153.011.1
-3)
 BSG 154.21
-4)
 Aufgehoben durch Kantonale Kulturförderungsverordnung vom 13. 11. 2013, BSG 423.411.1
-5)
 Aufgehoben, jetzt Volksschulverordnung vom 10. 1. 2013; BSG 432.211.1
-6)
 Aufgehoben, jetzt Volksschulverordnung vom 10. 1. 2013; BSG 432.211.1
-7)
-Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
-BSG 436.911
-8)
-Aufgehoben durch V vom 30. 6. 2004 über die Organisation und die Aufgaben der Erziehungsdirektion, BSG 152.221.181; BAG 04–55
-9)
-Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
-BSG 436.911
-10)
-Aufgehoben durch Änderung vom 15. 6. 2005 der V über die Anstellung der Lehrkräfte, BSG
-430.251.0; BAG 05-61
-11)
-Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
-BSG 436.911
-2)
+
+9
 
 152.221.181
+
+7.
+
+Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und
+Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum politicarum)1)
+Verordnung vom 30. April 1997 über die Bildung des Lehrkörpers der Institutionen der Lehrerinnen- und Lehrerbildung sowie der an öffentlichen
+Seminaren errichteten Maturitätsschulen2)
+Verordnung vom 15. August 2001 über die deutschsprachige Lehrerinnenund Lehrerbildung (LLBV)3)
+Verordnung vom 20. Dezember 1973 über die Fortbildung der Lehrerschaft4)
+Verordnung vom 7. Januar 1976 über die Kommissionen und die Zentralstelle für die Lehrerinnen- und Lehrerfortbildung5)
+Kindergartenverordnung vom 30. Januar 1985 (KGV) 6)
+Volksschulverordnung vom 4. August 1993 (VSV)7)
+Maturitätsschulverordnung vom 27. November 1996 (MaSV)8)
+Diplommittelschulverordnung vom 19. September 19909)
+Verordnung vom 19. August 1992 über die Förderung der Erwachsenenbildung (EFV)10)
+Verordnung vom 25. Oktober 2000 über die Berufsbildung und die Berufsberatung (BerV)11)
+Versuchsverordnung vom 29. August 2001 über Bonus und Malus bei der
+wirkungsorientierten Verwaltungsführung in den Berufsschulen (BonusMalus-Verordnung Berufsschulen)12)
+
+8.
+9.
+10.
+11.
 12.
 13.
 14.
@@ -448,30 +450,48 @@ BSG 436.911
 16.
 17.
 18.
-19.
-20.
-21.
-22.
-23.
+
+1)
+
+Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
+BSG 436.911
+2)
+Aufgehoben durch V vom 30. 6. 2004 über die Organisation und die Aufgaben der Erziehungsdirektion, BSG 152.221.181; BAG 04–55
+3)
+Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
+BSG 436.911
+4)
+Aufgehoben durch Änderung vom 15. 6. 2005 der V über die Anstellung der Lehrkräfte, BSG
+430.251.0; BAG 05-61
+5)
+Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
+BSG 436.911
+6)
+Aufgehoben durch Volksschulverordnung vom 10. 1. 2013, BSG 432.211.1
+7)
+Aufgehoben, jetzt Volksschulverordnung vom 10. 1. 2013; BSG 432.211.1
+8)
+Aufgehoben durch Mittelschulverordnung vom 7. 11. 2007, BSG 433.121
+9)
+Aufgehoben; jetzt Mittelschulverordnung vom 7. 11. 2007, BSG 433.121
+10)
+Aufgehoben durch V vom 9. 11. 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BSG 435.111
+11)
+Aufgehoben durch V vom 9. 11. 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BSG 435.111
+12)
+nicht mehr gültig (bis 31. 12. 2005)
+
+152.221.181
 
 10
 
-Kindergartenverordnung vom 30. Januar 1985 (KGV) 1)
-Volksschulverordnung vom 4. August 1993 (VSV)2)
-Maturitätsschulverordnung vom 27. November 1996 (MaSV)3)
-Diplommittelschulverordnung vom 19. September 19904)
-Verordnung vom 19. August 1992 über die Förderung der Erwachsenenbildung (EFV)5)
-Verordnung vom 25. Oktober 2000 über die Berufsbildung und die Berufsberatung (BerV)6)
-Versuchsverordnung vom 29. August 2001 über Bonus und Malus bei der
-wirkungsorientierten Verwaltungsführung in den Berufsschulen (BonusMalus-Verordnung Berufsschulen)7)
-Verordnung vom 15. Januar 1997 über die Verwaltungskommission des
-CIP (VK CIP)8)
-Verordnung vom 6. Juli 1988 über die Ausbildungsbeiträge (Stipendienverordnung)9)
-Reglement vom 3. November 1931 für die Stiftung de Harries 10)
-Verordnung vom 22. August 2001 über den Finanz- und Lastenausgleich
-(FILAV)11)
-Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV)12)
-
+19. Verordnung vom 15. Januar 1997 über die Verwaltungskommission des
+CIP (VK CIP)1)
+20. Verordnung vom 6. Juli 1988 über die Ausbildungsbeiträge (Stipendienverordnung)2)
+21. Reglement vom 3. November 1931 für die Stiftung de Harries 3)
+22. Verordnung vom 22. August 2001 über den Finanz- und Lastenausgleich
+(FILAV)4)
+23. Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV) 5)
 Art. 19
 Aufhebung eines Erlasses
 1
@@ -481,54 +501,34 @@ Art. 20
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
-1)
-
-Aufgehoben durch Volksschulverordnung vom 10. 1. 2013, BSG 432.211.1
-Aufgehoben, jetzt Volksschulverordnung vom 10. 1. 2013; BSG 432.211.1
-3)
-Aufgehoben durch Mittelschulverordnung vom 7. 11. 2007, BSG 433.121
-4)
-Aufgehoben; jetzt Mittelschulverordnung vom 7. 11. 2007, BSG 433.121
-5)
-Aufgehoben durch V vom 9. 11. 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BSG 435.111
-6)
-Aufgehoben durch V vom 9. 11. 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BSG 435.111
-7)
-nicht mehr gültig (bis 31. 12. 2005)
-8)
-Aufgehoben durch G vom 9.4.2003 über das interregionale Fortbildungszentrum, BSG 435.311
-9)
-Aufgehoben durch V vom 5. 4. 2006 über die Ausbildungsbeiträge, BSG 438.312
-10)
-Aufgehoben durch BAG 10–77
-11)
-BSG 631.111
-12)
-BSG 921.111
-2)
-
-11
-
-152.221.181
-
 2
 
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
-Januar 199313) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Januar 19936) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
 Bern, 27. November 2002
 
-13)
-
-BSG 103.1
+1)
+2)
+3)
+4)
+5)
+6)
 
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch-Balmer
 Der Staatsschreiber: Nuspliger
 
-152.221.181
+Aufgehoben durch G vom 9.4.2003 über das interregionale Fortbildungszentrum, BSG 435.311
+Aufgehoben durch V vom 5. 4. 2006 über die Ausbildungsbeiträge, BSG 438.312
+Aufgehoben durch BAG 10–77
+BSG 631.111
+BSG 921.111
+BSG 103.1
 
-12
+11
+
+152.221.181
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -616,8 +616,8 @@ Inkrafttreten
 01.06.2011
 01.06.2011
 01.06.2011
-01.06.2011
 31.07.2015
+01.06.2011
 
 Element
 Erlass
@@ -704,8 +704,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
 aufgehoben
+geändert
 
 BAG-Fundstelle
 03-5
@@ -751,7 +751,7 @@ BAG-Fundstelle
 11-53
 11-53
 
-13
+152.221.181
 Beschluss
 25.05.2011
 25.05.2011
@@ -772,8 +772,34 @@ Beschluss
 10.01.2013
 15.02.2017
 24.01.2018
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 
-152.221.181
+12
 Inkrafttreten
 01.06.2011
 01.06.2011
@@ -794,6 +820,32 @@ Inkrafttreten
 01.08.2013
 01.08.2017
 01.03.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. 9 Abs. 1, l
@@ -815,6 +867,32 @@ Art. 16 Abs. 3
 Art. 10 Abs. 1, g
 Art. 10 Abs. 1, f
 Art. 11 Abs. 1, e
+Erlasstitel
+Ingress
+Titel 1
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 2 Abs. 1, f
+Art. 2 Abs. 2
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 6 Abs. 2, c
+Art. 6 Abs. 3
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 9
+Art. 9 Abs. 1, f
+Art. 9 Abs. 1, i
+Art. 9 Abs. 1, l
+Art. 9 Abs. 1, q
+Art. 9 Abs. 1, r
+Art. 9 Abs. 1, s
+Art. 9 Abs. 1, t
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a
 
 Änderung
 geändert
@@ -836,6 +914,32 @@ aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-53
@@ -857,6 +961,119 @@ BAG-Fundstelle
 13-9
 17-010
 18-012
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+
+13
+Beschluss
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+
+152.221.181
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Art. 10 Abs. 1, d
+Art. 10 Abs. 2
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, d
+Art. 11 Abs. 2
+Art. 12 Abs. 1, a
+Art. 12 Abs. 1, c
+Art. 13 Abs. 1, a
+Art. 15
+Art. 15 Abs. 1, a
+Art. 15 Abs. 1, g
+Art. 15 Abs. 1, h
+Anhang 1
+
+Änderung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
+19-056
 
 152.221.181
 
@@ -865,161 +1082,373 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Titel 1
 Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 2 Abs. 1
 Art. 2 Abs. 1, a
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
 Art. 2 Abs. 1, e
+Art. 2 Abs. 1, f
+Art. 2 Abs. 2
 Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 2
 Art. 5 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 6 Abs. 2, a
+Art. 6 Abs. 2, c
 Art. 6 Abs. 2, h
+Art. 6 Abs. 3
 Art. 6 Abs. 4
 Art. 7 Abs. 2
 Art. 7 Abs. 3
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 9
 Art. 9 Abs. 1, a
 Art. 9 Abs. 1, b
+Art. 9 Abs. 1, f
 Art. 9 Abs. 1, f
 Art. 9 Abs. 1, g
 Art. 9 Abs. 1, g
 Art. 9 Abs. 1, i
+Art. 9 Abs. 1, i
+Art. 9 Abs. 1, l
 Art. 9 Abs. 1, l
 Art. 9 Abs. 1, n
 Art. 9 Abs. 1, o
 Art. 9 Abs. 1, q
+
+Beschluss
+27.11.2002
+23.10.2019
+23.10.2019
+23.10.2019
+17.09.2003
+23.10.2019
+23.10.2019
+30.06.2004
+23.10.2019
+23.10.2019
+17.09.2003
+23.10.2019
+23.10.2019
+25.05.2011
+23.10.2019
+23.10.2019
+02.11.2005
+30.06.2004
+30.06.2004
+25.05.2011
+23.10.2019
+25.05.2011
+23.10.2019
+05.03.2008
+05.03.2008
+05.03.2008
+23.10.2019
+23.10.2019
+23.10.2019
+17.09.2003
+30.06.2004
+25.05.2011
+23.10.2019
+25.05.2011
+25.05.2011
+29.10.2008
+23.10.2019
+25.05.2011
+23.10.2019
+25.05.2011
+25.05.2011
+30.06.2004
+
+Inkrafttreten
+01.01.2003
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2004
+01.01.2020
+01.01.2020
+01.09.2004
+01.01.2020
+01.01.2020
+01.01.2004
+01.01.2020
+01.01.2020
+01.06.2011
+01.01.2020
+01.01.2020
+01.01.2006
+01.09.2004
+01.09.2004
+01.06.2011
+01.01.2020
+01.06.2011
+01.01.2020
+01.05.2008
+01.05.2008
+01.05.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2004
+01.09.2004
+01.06.2011
+01.01.2020
+01.06.2011
+31.07.2015
+01.01.2009
+01.01.2020
+01.06.2011
+01.01.2020
+01.06.2011
+01.06.2011
+01.09.2004
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+BAG-Fundstelle
+03-5
+19-056
+19-056
+19-056
+03-88
+19-056
+19-056
+04-55
+19-056
+19-056
+03-88
+19-056
+19-056
+11-53
+19-056
+19-056
+05-130
+04-55
+04-55
+11-53
+19-056
+11-53
+19-056
+08-32
+08-32
+08-32
+19-056
+19-056
+19-056
+03-88
+04-55
+11-53
+19-056
+11-53
+11-53
+08-122
+19-056
+11-53
+19-056
+11-53
+11-53
+04-55
+
+15
+Element
+Art. 9 Abs. 1, q
+Art. 9 Abs. 1, r
 Art. 9 Abs. 1, r
 Art. 9 Abs. 1, s
+Art. 9 Abs. 1, s
+Art. 9 Abs. 1, t
 Art. 9 Abs. 1, t
 Art. 9 Abs. 1, u
 Art. 9 Abs. 1, v
 Art. 9 Abs. 1, w
 Art. 9 Abs. 2
 Art. 10
+Art. 10
 Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a
+Art. 10 Abs. 1, d
 Art. 10 Abs. 1, d
 Art. 10 Abs. 1, e
 Art. 10 Abs. 1, f
 Art. 10 Abs. 1, g
 Art. 10 Abs. 2
+Art. 10 Abs. 2
 Art. 10 Abs. 3
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a
 Art. 11 Abs. 1, a
 Art. 11 Abs. 1, b
 Art. 11 Abs. 1, c
 Art. 11 Abs. 1, d
+Art. 11 Abs. 1, d
+Art. 11 Abs. 1, e
+Art. 11 Abs. 1, e
+Art. 11 Abs. 1, f
+Art. 11 Abs. 2
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 12 Abs. 1, a
+Art. 12 Abs. 1, a
+Art. 12 Abs. 1, b
+Art. 12 Abs. 1, c
+Art. 12 Abs. 1, d
+Art. 12 Abs. 1, e
+Art. 12 Abs. 2
 
+152.221.181
 Beschluss
-27.11.2002
-17.09.2003
+23.10.2019
 30.06.2004
-17.09.2003
+23.10.2019
 25.05.2011
-02.11.2005
+23.10.2019
 30.06.2004
-30.06.2004
-25.05.2011
-25.05.2011
-05.03.2008
-05.03.2008
-05.03.2008
-17.09.2003
-30.06.2004
-25.05.2011
-25.05.2011
-25.05.2011
-29.10.2008
-25.05.2011
-25.05.2011
+23.10.2019
 25.05.2011
 30.06.2004
 30.06.2004
 25.05.2011
 30.06.2004
+23.10.2019
+30.06.2004
+23.10.2019
+23.10.2019
 25.05.2011
-30.06.2004
-30.06.2004
-25.05.2011
-30.06.2004
-30.06.2004
-25.05.2011
+23.10.2019
 05.03.2008
 15.02.2017
 10.01.2013
 28.05.2008
+23.10.2019
 28.05.2008
+23.10.2019
+23.10.2019
 25.05.2011
+23.10.2019
 25.05.2011
 25.05.2011
 07.11.2007
+23.10.2019
+25.05.2011
+24.01.2018
+09.11.2005
+25.05.2011
+23.10.2019
+30.06.2004
+05.03.2008
+23.10.2019
+05.03.2008
+23.10.2019
+05.03.2008
+05.03.2008
+05.03.2008
 
 Inkrafttreten
-01.01.2003
-01.01.2004
+01.01.2020
 01.09.2004
-01.01.2004
+01.01.2020
 01.06.2011
-01.01.2006
+01.01.2020
 01.09.2004
-01.09.2004
-01.06.2011
-01.06.2011
-01.05.2008
-01.05.2008
-01.05.2008
-01.01.2004
-01.09.2004
-01.06.2011
-31.07.2015
-01.06.2011
-01.01.2009
-01.06.2011
-01.06.2011
-01.06.2011
-01.09.2004
-01.09.2004
-01.06.2011
-01.09.2004
+01.01.2020
 01.06.2011
 01.01.2005
 01.01.2005
 01.06.2011
 01.09.2004
+01.01.2020
 01.09.2004
+01.01.2020
+01.01.2020
 01.06.2011
+01.01.2020
 01.05.2008
 01.08.2017
 01.08.2013
 01.08.2008
+01.01.2020
 01.08.2008
+01.01.2020
+01.01.2020
 01.06.2011
+01.01.2020
 01.06.2011
 01.06.2011
 01.08.2008
+01.01.2020
+01.06.2011
+01.03.2018
+01.01.2006
+01.06.2011
+01.01.2020
+01.09.2004
+01.05.2008
+01.01.2020
+01.05.2008
+01.01.2020
+01.05.2008
+01.05.2008
+01.05.2008
 
 Änderung
-Erstfassung
-geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
 geändert
 geändert
 aufgehoben
@@ -1027,171 +1456,203 @@ aufgehoben
 aufgehoben
 geändert
 Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
+Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 
 BAG-Fundstelle
-03-5
-03-88
+19-056
 04-55
-03-88
+19-056
 11-53
-05-130
+19-056
 04-55
-04-55
-11-53
-11-53
-08-32
-08-32
-08-32
-03-88
-04-55
-11-53
-11-53
-11-53
-08-122
-11-53
-11-53
+19-056
 11-53
 04-55
 04-55
 11-53
 04-55
+19-056
+04-55
+19-056
+19-056
 11-53
-04-55
-04-55
-11-53
-04-55
-04-55
-11-53
+19-056
 08-32
 17-010
 13-9
 08-63
+19-056
 08-63
+19-056
+19-056
 11-53
+19-056
 11-53
 11-53
 08-9
+19-056
+11-53
+18-012
+05-136
+11-53
+19-056
+04-55
+08-32
+19-056
+08-32
+19-056
+08-32
+08-32
+08-32
 
-15
+152.221.181
 Element
-Art. 11 Abs. 1, e
-Art. 11 Abs. 1, e
-Art. 11 Abs. 1, f
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 12 Abs. 1, a
-Art. 12 Abs. 1, b
-Art. 12 Abs. 1, d
-Art. 12 Abs. 1, e
-Art. 12 Abs. 2
 Art. 13
+Art. 13 Abs. 1, a
 Art. 14
+Art. 15
+Art. 15 Abs. 1, a
 Art. 15 Abs. 1, b
+Art. 15 Abs. 1, g
+Art. 15 Abs. 1, h
 Art. 16 Abs. 1, c
 Art. 16 Abs. 1, d
 Art. 16 Abs. 2
 Art. 16 Abs. 3
 Anhang 1
 Anhang 1
+Anhang 1
 
-152.221.181
+16
 Beschluss
 25.05.2011
-24.01.2018
-09.11.2005
-25.05.2011
-30.06.2004
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-25.05.2011
+23.10.2019
 17.09.2003
+23.10.2019
+23.10.2019
 07.11.2007
+23.10.2019
+23.10.2019
 25.05.2011
 17.09.2003
 25.05.2011
 25.05.2011
 17.09.2003
 30.06.2004
+23.10.2019
 
 Inkrafttreten
 01.06.2011
-01.03.2018
-01.01.2006
-01.06.2011
-01.09.2004
-01.05.2008
-01.05.2008
-01.05.2008
-01.05.2008
-01.05.2008
-01.06.2011
+01.01.2020
 01.01.2004
+01.01.2020
+01.01.2020
 01.08.2008
+01.01.2020
+01.01.2020
 01.06.2011
 01.01.2004
 01.06.2011
 01.06.2011
 01.01.2004
 01.09.2009
+01.01.2020
 
 Änderung
 geändert
-aufgehoben
-aufgehoben
 geändert
 aufgehoben
+Titel geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 geändert
-geändert
-aufgehoben
-geändert
+eingefügt
 geändert
 geändert
 geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
 11-53
-18-012
-05-136
-11-53
-04-55
-08-32
-08-32
-08-32
-08-32
-08-32
-11-53
+19-056
 03-88
+19-056
+19-056
 08-9
+19-056
+19-056
 11-53
 03-88
 11-53
 11-53
 03-88
 04-55
+19-056
 
 1
-Anhang 1 zu Artikel 2
-(Stand 01.01.2004)
 
 152.221.181-A1
+
+Anhang 1 zu Artikel 2
+(Stand 01.01.2020)
+
+BILDUNGS- UND KULTURDIREKTION
+Organigramm
+Ämter und gleichgestellte Organisationseinheiten
+Bildungs- und Kulturdirektorin/
+Bildungs- und Kulturdirektor
+
+Generalsekretariat
+(GS BKD)
+
+Amt für Kindergarten,
+Volksschule und
+Beratung
+(AKVB)
+
+Mittelschul- und Berufsbildungsamt
+(MBA)
+
+Amt für Hochschulen
+(AH)
+
+Amt für Kultur
+(AK)
+
+Amt für zentrale Dienste
+(AZD BKD)
