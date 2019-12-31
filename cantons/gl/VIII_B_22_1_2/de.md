@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/22/1/2"
 title: "Statuten für den Abwasserverband Glarnerland"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/22/1/2/versions/2003/show_as_json"
+version: "2020-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/22/1/2/versions/2158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6864"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ VIII B/22/1/2
 
 Statuten für den Abwasserverband Glarnerland
 
-Vom 12.06.2012 (Stand 01.01.2016)
+Vom 12.06.2012 (Stand 01.01.2020)
 
 Der Abwasserverband Glarnerland,
 
-gestützt auf Artikel 3 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über den Gewässerschutz[^1] sowie der Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus[^2], \*
+gestützt auf Artikel 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer[^1] sowie der Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus[^2], \*
 
 erlässt:
 
@@ -25,7 +25,7 @@ erlässt:
 
 ###### Art. 1 Mitgliedgemeinden, Name und Rechtspersönlichkeit
 
-<sup>1</sup> Die Gemeinden Glarus Süd, Glarus, Glarus Nord, Amden, Weesen und Schänis bilden unter dem Namen «Abwasserverband Glarnerland (AVG)» (nachfolgend Verband genannt) einen Zweckverband mit eigener Rechtspersönlichkeit gemäss Artikel 3 Absatz 2 des Einführungsgesetzes des Kantons Glarus zum Bundesgesetz über den Gewässerschutz sowie der Vereinbarung vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus.
+<sup>1</sup> Die Gemeinden Glarus Süd, Glarus, Glarus Nord, Amden, Weesen, Schänis und Quarten bilden unter dem Namen «Abwasserverband Glarnerland (AVG)» (nachfolgend Verband genannt) einen Zweckverband mit eigener Rechtspersönlichkeit gemäss Artikel 3 Absatz 1 des Einführungsgesetzes des Kantons Glarus zum Bundesgesetz über den Schutz der Gewässer sowie der Vereinbarung vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus. \*
 
 ###### Art. 2 Sitz
 
@@ -58,7 +58,7 @@ erlässt:
 
 ###### Art. 6 Zusammensetzung
 
-<sup>1</sup> Die Delegiertenversammlung setzt sich aus insgesamt 15 Vertretern der Mitgliedgemeinden zusammen.
+<sup>1</sup> Die Delegiertenversammlung setzt sich aus insgesamt 21 Vertretern der Mitgliedgemeinden zusammen. \*
 
 <sup>2</sup> Jede Mitgliedgemeinde hat Anrecht auf mindestens einen Delegierten.
 
@@ -79,7 +79,7 @@ erlässt:
 - c. die Wahl der Revisionsstelle;
 - d. die Aufsicht über die Verwaltung des Verbandes sowie über den Bau, Unterhalt und Betrieb der Anlagen;
 - e. die Festsetzung des Voranschlages (Budget);
-- f. die Beschlussfassung über neue einmalige Ausgaben für den gleichen Zweck und für Zusatzkredite bis zum Bruttobetrag von 2 Millionen Franken;
+- f. \* die Beschlussfassung über neue einmalige Ausgaben für den gleichen Zweck und für Zusatzkredite bis zum Bruttobetrag von 3 Millionen Franken;
 - g. die Beschlussfassung über neue wiederkehrende Ausgaben für den gleichen Zweck bis zum Betrag von 100’000 Franken im Jahr;
 - h. die Genehmigung der Jahresrechnung und den Bericht der Revisionsstelle;
 - i. die Genehmigung des Protokolls der Delegiertenversammlung;
@@ -117,7 +117,7 @@ erlässt:
 
 ###### Art. 11 Zusammensetzung
 
-<sup>1</sup> Die Vorsteherschaft besteht aus dem Präsidenten und sechs weiteren Mitgliedern. Die Gemeinden Weesen, Amden und Schänis des Kantons St. Gallen haben zusammen Anspruch auf mindestens einen Sitz.
+<sup>1</sup> Die Vorsteherschaft besteht aus dem Präsidenten und sieben weiteren Mitgliedern. Die Gemeinden Weesen, Amden, Schänis und Quarten des Kantons St. Gallen haben zusammen Anspruch auf mindestens zwei Sitze. \*
 
 <sup>2</sup> Die Vorsteherschaft ist Ausführungs- und Vollzugsorgan.
 
@@ -142,7 +142,7 @@ erlässt:
 - i. das Erteilen von Bewilligungen und Festsetzen der Bedingungen für Anschlüsse gemeindeeigener Zuleitungskanäle, direkter Schmutzwasseranschlüsse Privater (Art. 28 Abs. 2) und dergleichen an die Verbandsanlagen;
 - k. die Erhebung von gerichtlichen Klagen und Erledigung derartiger Prozesse durch Abstand oder Vergleich;
 - l. die Beschlussfassung über Ausgaben ausserhalb des Voranschlages, welche die zwingende Folge von Bestimmungen dieser Statuten, besonderer Beschlüsse der Delegiertenversammlung, gesetzlicher Vorschriften oder richterlicher Urteile sind;
-- m. die Beschlussfassung über neue, einmalige Ausgaben, die im Voranschlag nicht enthalten sind und im Einzelfalle 250’000 Franken nicht übersteigen, ausgenommen Buchstabe l hievor;
+- m. \* die Beschlussfassung über neue, einmalige Ausgaben, die im Voranschlag nicht enthalten sind und im Einzelfalle 500’000 Franken nicht übersteigen, ausgenommen Buchstabe l hievor;
 - n. die Beschlussfassung über neue, jährlich wiederkehrende Ausgaben bis 50’000 Franken im Einzelfalle, ausgenommen Besoldungen;
 - o. die Anstellung, Entschädigung und Aufsicht des Personals im Rahmen des Mitarbeiterreglements;
 - p. die Verwaltung des Verbandsvermögens;
@@ -331,7 +331,7 @@ erlässt:
 
 ###### Art. 43 Inkrafttreten
 
-<sup>1</sup> Diese Statuten treten mit der Annahme durch die zuständigen Organe der Mitgliedgemeinden sowie der Genehmigung durch die zuständigen Behörden der Vertragskantone am 1. Januar 2013 in Kraft. Sie ersetzen diejenigen vom 5. Oktober 2010.
+<sup>1</sup> Diese Statuten treten mit der Annahme durch die zuständigen Organe der Mitgliedgemeinden sowie der Genehmigung durch die zuständigen Behörden der Vertragskantone am 1. Januar 2020 in Kraft. Sie ersetzen diejenigen vom 12. Juni 2012. \*
 
 ###### Art. 44 Interkantonale Vereinbarung der Kantone Glarus und St. Gallen
 
@@ -347,6 +347,13 @@ SBE 2013 02
 | 13.07.2016 | 01.01.2016 | Ingress | geändert | SBE 2018 01 |
 | 13.07.2016 | 01.01.2016 | Art. 3 Abs. 1 | geändert | SBE 2018 01 |
 | 13.07.2016 | 01.01.2016 | Art. 3 Abs. 2 | geändert | SBE 2018 01 |
+| 18.06.2019 | 01.01.2020 | Ingress | geändert | SBE 2020 13 |
+| 18.06.2019 | 01.01.2020 | Art. 1 Abs. 1 | geändert | SBE 2020 13 |
+| 18.06.2019 | 01.01.2020 | Art. 6 Abs. 1 | geändert | SBE 2020 13 |
+| 18.06.2019 | 01.01.2020 | Art. 8 Abs. 1, f. | geändert | SBE 2020 13 |
+| 18.06.2019 | 01.01.2020 | Art. 11 Abs. 1 | geändert | SBE 2020 13 |
+| 18.06.2019 | 01.01.2020 | Art. 12 Abs. 1, m. | geändert | SBE 2020 13 |
+| 18.06.2019 | 01.01.2020 | Art. 43 Abs. 1 | geändert | SBE 2020 13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -354,8 +361,15 @@ SBE 2013 02
 |---|---|---|---|---|
 | Erlass | 12.06.2012 | 01.01.2013 | Erstfassung | SBE 2013 02 |
 | Ingress | 13.07.2016 | 01.01.2016 | geändert | SBE 2018 01 |
+| Ingress | 18.06.2019 | 01.01.2020 | geändert | SBE 2020 13 |
+| Art. 1 Abs. 1 | 18.06.2019 | 01.01.2020 | geändert | SBE 2020 13 |
 | Art. 3 Abs. 1 | 13.07.2016 | 01.01.2016 | geändert | SBE 2018 01 |
 | Art. 3 Abs. 2 | 13.07.2016 | 01.01.2016 | geändert | SBE 2018 01 |
+| Art. 6 Abs. 1 | 18.06.2019 | 01.01.2020 | geändert | SBE 2020 13 |
+| Art. 8 Abs. 1, f. | 18.06.2019 | 01.01.2020 | geändert | SBE 2020 13 |
+| Art. 11 Abs. 1 | 18.06.2019 | 01.01.2020 | geändert | SBE 2020 13 |
+| Art. 12 Abs. 1, m. | 18.06.2019 | 01.01.2020 | geändert | SBE 2020 13 |
+| Art. 43 Abs. 1 | 18.06.2019 | 01.01.2020 | geändert | SBE 2020 13 |
 
 [^1]: GS VIII B/21/1
 [^2]: GS VIII B/22/1/1
