@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/93576/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190922/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Eingliederung behinderter Menschen
-vom 31.01.1991 (Stand 01.01.2018)
+vom 31.01.1991 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 18 und 20 der Kantonsverfassung;
@@ -125,7 +125,9 @@ die Leistungsaufträge, die Finanzierung und das Umlaufvermögen;
 die Aufsicht, in Ergänzung zu jener, die in Artikel 38 des vorliegenden
 Gesetzes vorgesehen ist;
 die Bereitstellung der für die Erfüllung ihrer Aufgaben nötigen Infrastrukturen;
-das Dienstverhältnis des Personals, insbesondere die Lohn- und Sozialbedingungen sowie die Bedingungen betreffend die berufliche Vorsorge.
+das Dienstverhältnis des Personals, insbesondere die Lohn- und
+Sozialbedingungen sowie die Bedingungen betreffend die berufliche
+Vorsorge.
 
 2 Prävention
 Art. 5
@@ -626,6 +628,12 @@ vom 6. Oktober 1976 anwendbar.
 12
 
 850.6
+Art. 39a * Kantonaler Fonds für die soziale und berufliche Integration
+Der im Gesetz über die Eingliederung und die Sozialhilfe vorgesehene
+kantonale Fonds für die soziale und berufliche Integration kann zugunsten
+von Menschen mit Behinderung verwendet werden.
+1
+
 7 Schlussbestimmungen
 Art. 40
 
@@ -780,6 +788,14 @@ geändert
 aufgehoben
 geändert
 
+12.03.2020
+
+01.01.2020
+
+Art. 39a
+
+eingefügt
+
 14
 
 Quelle Publikation
@@ -809,6 +825,8 @@ BO/Abl. 38/2011
 BO/Abl. 38/2011
 BO/Abl. 1/2017,
 31/2017
+RO/AGS 2020-065,
+2020-066
 
 850.6
 
@@ -918,12 +936,16 @@ geändert
 geändert
 
 Art. 35 Abs. 2
+Art. 39a
 
 15.09.2011
+12.03.2020
 
 01.01.2012
+01.01.2020
 
 aufgehoben
+eingefügt
 
 Quelle Publikation
 RO/AGS 1992 f 7 | d 9
@@ -952,5 +974,7 @@ BO/Abl. 38/2011
 BO/Abl. 28/2010,
 51/2010
 BO/Abl. 38/2011
+RO/AGS 2020-065,
+2020-066
 
 15

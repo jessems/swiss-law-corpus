@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/93576/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Loi
 sur l'intégration des personnes handicapées
-du 31.01.1991 (état 01.01.2018)
+du 31.01.1991 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 vu les articles 18 et 20 de la Constitution cantonale;
@@ -629,6 +629,11 @@ la juridiction administratives du 6 octobre 1976 s'applique.
 11
 
 850.6
+Art. 39a * Fonds cantonal pour l'intégration socio-professionnelle
+Le fonds cantonal pour l'intégration socio-professionnelle prévue dans la
+loi sur l'intégration et l'aide social peut être utilisé pour des personnes en situation de handicap.
+1
+
 7 Dispositions finales
 Art. 40
 1
@@ -794,6 +799,14 @@ modifié
 abrogé
 modifié
 
+12.03.2020
+
+01.01.2020
+
+Art. 39a
+
+introduit
+
 RO/AGS 1996 f 54 | d
 55
 BO/Abl. 28/2010,
@@ -819,6 +832,8 @@ BO/Abl. 38/2011
 BO/Abl. 38/2011
 BO/Abl. 1/2017,
 31/2017
+RO/AGS 2020-065,
+2020-066
 
 13
 
@@ -941,12 +956,16 @@ modifié
 modifié
 
 Art. 35 al. 2
+Art. 39a
 
 15.09.2011
+12.03.2020
 
 01.01.2012
+01.01.2020
 
 abrogé
+introduit
 
 14
 
@@ -975,3 +994,5 @@ BO/Abl. 38/2011
 BO/Abl. 28/2010,
 51/2010
 BO/Abl. 38/2011
+RO/AGS 2020-065,
+2020-066
