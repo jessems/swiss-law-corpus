@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "921.010"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2005-10-31"
-source: "https://ai.clex.ch/api/de/texts_of_law/921.010/versions/1556/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/921.010/versions/1714/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1014"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Einführungsgesetz zum Bundesgesetz über den Wald \*
 
 (VEGWaG)
 
-vom 15.06.1998 (Stand 31.10.2005)
+vom 15.06.1998 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -402,14 +402,14 @@ Name und Adresse des Waldeigentümers, Holzkäufer, Einmessdatum, Revier, Nutzun
 
 ###### Art. 46 Gebühren
 
-<sup>1</sup> Die forstlichen Gebühren werden wie folgt festgelegt:
+<sup>1</sup> Die nähere Ausgestaltung der Gebühren des Einführungsgesetzes zum Waldgesetz erfolgt durch die Standeskommission. \*
 
-- a) Schlaganzeichnung: Fr. 2.-- pro Festmeter;
-- b) Holzeinmessung und Sortierung: Fr. 2.-- pro Kubikmeter;
-- c) Rodungsbewilligung: Fr. 1.-- bis Fr. 50.-- pro Quadratmeter;
-- d) Erstellung forstlicher Betriebspläne: Fr. 1'000.-- bis Fr. 3'500.-- pro Plan;
-- e) Aufsicht über forstliche Projekte: 5 bis 8 ‰ der Gesamtkosten;
-- f) Verfügungen: bis Fr. 500.--.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
 
 # VIII. Schlussbestimmung \*
 
@@ -447,6 +447,13 @@ cGS -
 | 31.10.2005 | 31.10.2005 | Art. 44 | geändert | - |
 | 31.10.2005 | 31.10.2005 | Titel VIII. | geändert | - |
 | 31.10.2005 | 31.10.2005 | Art. 47 | aufgehoben | - |
+| 24.06.2019 | 01.01.2020 | Art. 46 Abs. 1 | geändert | 2019-21 |
+| 24.06.2019 | 01.01.2020 | Art. 46 Abs. 1, a) | aufgehoben | 2019-21 |
+| 24.06.2019 | 01.01.2020 | Art. 46 Abs. 1, b) | aufgehoben | 2019-21 |
+| 24.06.2019 | 01.01.2020 | Art. 46 Abs. 1, c) | aufgehoben | 2019-21 |
+| 24.06.2019 | 01.01.2020 | Art. 46 Abs. 1, d) | aufgehoben | 2019-21 |
+| 24.06.2019 | 01.01.2020 | Art. 46 Abs. 1, e) | aufgehoben | 2019-21 |
+| 24.06.2019 | 01.01.2020 | Art. 46 Abs. 1, f) | aufgehoben | 2019-21 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -472,6 +479,13 @@ cGS -
 | Art. 36 Abs. 2 | 31.10.2005 | 31.10.2005 | geändert | - |
 | Art. 39 Abs. 3 | 31.10.2005 | 31.10.2005 | geändert | - |
 | Art. 44 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 46 Abs. 1 | 24.06.2019 | 01.01.2020 | geändert | 2019-21 |
+| Art. 46 Abs. 1, a) | 24.06.2019 | 01.01.2020 | aufgehoben | 2019-21 |
+| Art. 46 Abs. 1, b) | 24.06.2019 | 01.01.2020 | aufgehoben | 2019-21 |
+| Art. 46 Abs. 1, c) | 24.06.2019 | 01.01.2020 | aufgehoben | 2019-21 |
+| Art. 46 Abs. 1, d) | 24.06.2019 | 01.01.2020 | aufgehoben | 2019-21 |
+| Art. 46 Abs. 1, e) | 24.06.2019 | 01.01.2020 | aufgehoben | 2019-21 |
+| Art. 46 Abs. 1, f) | 24.06.2019 | 01.01.2020 | aufgehoben | 2019-21 |
 | Titel VIII. | 31.10.2005 | 31.10.2005 | geändert | - |
 | Art. 47 | 31.10.2005 | 31.10.2005 | aufgehoben | - |
 
