@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.1"
 title: "Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/25626/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/25627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5655"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 835.1
 Gesetz über die familienergänzenden
 Tagesbetreuungseinrichtungen (FBG)
-vom 09.06.2011 (Fassung in Kraft getreten am 01.07.2018)
+vom 09.06.2011 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 60 Abs. 3 der Verfassung des Kantons Freiburg vom
@@ -24,14 +24,14 @@ beschliesst:
 Art. 1
 Zweck und Ziele
 1
-Das Gesetz stellt eine genügende Zahl an familienergänzenden Tagesbetreuungsplätzen sicher, dank denen Familien- und Berufsleben besser miteinander vereinbart werden können. Es gewährleistet eine gute Betreuung,
-die für alle finanziell tragbar ist.
+Das Gesetz stellt eine genügende Zahl an familienergänzenden Tagesbetreuungsplätzen sicher, dank denen Familien- und Berufsleben besser miteinander vereinbart werden können. Es gewährleistet eine gute Betreuung, die für
+alle finanziell tragbar ist.
 2
-Dazu harmonisiert es die Angebotsplanung der Betreuungsplätze, koordiniert die Tätigkeit unter den einzelnen Beteiligten und regelt die Subventio nen.
+Dazu harmonisiert es die Angebotsplanung der Betreuungsplätze, koordiniert die Tätigkeit unter den einzelnen Beteiligten und regelt die Subventionen.
 3
-Bei der Erfüllung der Aufgaben aus diesem Gesetz achten der Staat und
-die Gemeinden auf eine Umsetzung, die den regionalen Besonderheiten und
-dem ermittelten Betreuungsbedarf entspricht.
+Bei der Erfüllung der Aufgaben aus diesem Gesetz achten der Staat und die
+Gemeinden auf eine Umsetzung, die den regionalen Besonderheiten und dem
+ermittelten Betreuungsbedarf entspricht.
 Art. 2
 Geltungsbereich
 1
@@ -51,14 +51,13 @@ Art. 3
 Vorschulische Betreuung
 1
 Kindertagesstätten, Tagesfamilien, Spielgruppen und andere Angebote zur
-Frühförderung von Kindern im Vorschulalter gelten als vorschulische
-Betreuung.
+Frühförderung von Kindern im Vorschulalter gelten als vorschulische Betreuung.
 Art. 4
 Ausserschulische Betreuung
 1
 Einrichtungen für die Betreuung ausserhalb der Schulzeit, Tagesfamilien,
-Spielgruppen und andere Angebote zur Förderung von Kindern im Schulalter sowie Mittagstische und Aufgabenhilfen gelten als ausserschulische
-Betreuung.
+Spielgruppen und andere Angebote zur Förderung von Kindern im Schulalter
+sowie Mittagstische und Aufgabenhilfen gelten als ausserschulische Betreuung.
 Art. 5
 Koordination
 1
@@ -67,17 +66,17 @@ Schulzeiten so gut wie möglich ergänzen.
 Art. 6
 Gemeinden
 1
-Die Gemeinden oder die Gemeindeverbände beurteilen alle 4 Jahre die
-Zahl und die Art der Betreuungsplätze, die zur Deckung des familienergänzenden Betreuungsbedarfs nötig sind. Sie berücksichtigen dabei sowohl die
-Vereinbarkeit von Familien- und Berufsleben als auch die Aspekte der
-Sozialisierung und die demografische Entwicklung.
+Die Gemeinden oder die Gemeindeverbände beurteilen alle 4 Jahre die Zahl
+und die Art der Betreuungsplätze, die zur Deckung des familienergänzenden
+Betreuungsbedarfs nötig sind. Sie berücksichtigen dabei sowohl die Vereinbarkeit von Familien- und Berufsleben als auch die Aspekte der Sozialisierung und die demografische Entwicklung.
 2
-Die Ergebnisse der Bedarfsabklärung werden den Bürgerinnen und Bürgern mitgeteilt.
+Die Ergebnisse der Bedarfsabklärung werden den Bürgerinnen und Bürgern
+mitgeteilt.
 3
-Entsprechend der Bedarfsabklärung bieten die Gemeinden eine ausrei chende Zahl vor- und ausserschulischer Betreuungsplätze an und unterstützen und subventionieren diese.
+Entsprechend der Bedarfsabklärung bieten die Gemeinden eine ausreichende Zahl vor- und ausserschulischer Betreuungsplätze an und unterstützen und
+subventionieren diese.
 4
-Dazu schaffen sie selber solche Einrichtungen oder schliessen mit bewilligten Betreuungseinrichtungen oder mit Dachverbänden Verträge ab. Die
-Verträge können alle oder nur einen Teil der anerkannten Plätze einer Einrichtung betreffen.
+Dazu schaffen sie selber solche Einrichtungen oder schliessen mit bewilligten Betreuungseinrichtungen oder mit Dachverbänden Verträge ab. Die Verträge können alle oder nur einen Teil der anerkannten Plätze einer Einrichtung betreffen.
 5
 Die Gemeinden können Dritten Aufgaben übertragen.
 Art. 7
@@ -85,7 +84,8 @@ Staat
 1
 Der Staat fördert die Schaffung von Betreuungseinrichtungen.
 2
-Er sorgt dafür, dass die Gemeinden den Bedarf an Betreuungsplätzen ermitteln; er erfasst in Zusammenarbeit mit den Anbietern und den Gemeinden das Angebot.
+Er sorgt dafür, dass die Gemeinden den Bedarf an Betreuungsplätzen ermitteln; er erfasst in Zusammenarbeit mit den Anbietern und den Gemeinden das
+Angebot.
 
 2
 
@@ -93,15 +93,16 @@ Familienergänzende Tagesbetreuungseinrichtungen – G
 
 835.1
 
-3
-
 Er erteilt die Betreuungsbewilligung und übt die Aufsicht aus. Die für die
-familienergänzende Betreuung zuständige Direktion 1) (die Direktion) erlässt Richtlinien und Empfehlungen mit dem Ziel, die Betreuungsqualität zu
+familienergänzende Betreuung zuständige Direktion 1) (die Direktion) erlässt
+Richtlinien und Empfehlungen mit dem Ziel, die Betreuungsqualität zu
 gewährleisten.
 4
 Der Staat und die öffentlich-rechtlichen Körperschaften können Betreuungseinrichtungen schaffen.
 5
 Der Staat kann Dritten Aufgaben übertragen.
+3
+
 Art. 7a
 Anstellung des Personals
 1
@@ -118,24 +119,21 @@ oder, falls sie keinem Verein angeschlossen sind, der Aufsichtsbehörde zu.
 Art. 8
 Elternbeitrag
 1
-Die Eltern beteiligen sich entsprechend ihrer wirtschaftlichen Leistungsfä higkeit an den Kosten der subventionierten Betreuungseinrichtungen.
+Die Eltern beteiligen sich entsprechend ihrer wirtschaftlichen Leistungsfähigkeit an den Kosten der subventionierten Betreuungseinrichtungen.
 2
 Im Einvernehmen mit den Gemeinden, die Beiträge leisten müssen, erstellen die Betreuungseinrichtungen die Skalen für die Elterntarife.
 Art. 9
-Finanzieller Beitrag – des Staates
+Finanzieller Beitrag des Staates
 1
-Rechtmässig anerkannte vorschulische Einrichtungen, dank denen Familien- und Berufsleben besser miteinander vereinbart werden können, werden
-vom Staat finanziell unterstützt.
+Rechtmässig anerkannte vorschulische Einrichtungen, dank denen Familienund Berufsleben besser miteinander vereinbart werden können, werden vom
+Staat finanziell unterstützt.
 2
 Kindertagesstätten und Tagesfamilien sind Betreuungseinrichtungen, dank
-denen Familien- und Berufsleben besser miteinander vereinbart werden
-können.
+denen Familien- und Berufsleben besser miteinander vereinbart werden können.
 3
-Der Beitrag des Staates wird in Form einer Pauschale entrichtet, die entsprechend den tatsächlich geleisteten Betreuungsstunden und der Art der
-Betreuungseinrichtung gewährt wird.
+Der Beitrag des Staates wird in Form einer Pauschale entrichtet, die entsprechend den tatsächlich geleisteten Betreuungsstunden und der Art der Betreuungseinrichtung gewährt wird.
 4
-Ergänzen die Leistungen der Betreuungseinrichtungen für Kindergartenkinder deren Stundenpläne, so gewährt der Staat einen finanziellen Beitrag.
-Dieser Beitrag darf nicht höher sein als derjenige der Gemeinden.
+Ergänzen die Leistungen der Betreuungseinrichtungen für Kindergartenkinder deren Stundenpläne, so gewährt der Staat einen finanziellen Beitrag. Dieser Beitrag darf nicht höher sein als derjenige der Gemeinden.
 1)
 
 Heute: Direktion für Gesundheit und Soziales.
@@ -146,24 +144,46 @@ Familienergänzende Tagesbetreuungseinrichtungen – G
 
 835.1
 
-5
-
 Mit seinem Beitrag übernimmt der Staat 10 % der durchschnittlichen
 Kosten der subventionierten Einrichtungen.
+5
+
 Art. 10
 
-Finanzieller Beitrag – der Arbeitgeber und der Selbstständigerwerbenden
+Finanzieller Beitrag der Arbeitgeber und der Selbstständigerwerbenden
 1
-Die vom Staat unterstützten Einrichtungen erhalten zusätzlich einen Bei trag der Arbeitgeber und der Selbstständigerwerbenden.
+Die vom Staat unterstützten Einrichtungen erhalten zusätzlich einen Beitrag
+der Arbeitgeber und der Selbstständigerwerbenden.
 2
 Dieser Beitrag beläuft sich auf 0,4 ‰ der für die Familienzulagen massgeblichen Lohnsumme.
 3
 Der Beitrag wird bei den Arbeitgebern und bei den Selbstständigerwerbenden eingezogen und dem Staat überwiesen. Der Staat teilt diesen dann nach
-dem gleichen Verhältnis wie beim staatlichen Beitrag unter den Einrichtun gen auf.
+dem gleichen Verhältnis wie beim staatlichen Beitrag unter den Einrichtungen auf.
 4
-Der Staat bezeichnet als Informationsplattform eine beratende Kommission, der Vertreterinnen und Vertreter der Arbeitgeber und des Staats angehö ren.
+Der Staat bezeichnet als Informationsplattform eine beratende Kommission,
+der Vertreterinnen und Vertreter der Arbeitgeber und des Staats angehören.
+5
+Die Bestimmungen der AHV-Gesetzgebung über die Haftung des Arbeitgebers (Art. 52 des Bundesgesetzes vom 20. Dezember 1946 über die Altersund Hinterlassenenversicherung – AHVG), die Verrechnung (Art. 20
+AHVG), die Verzugszinsen und die Vergütungszinsen, die Herabsetzung und
+den Erlass von Beiträgen (Art. 11 AHVG) und den Bezug der Beiträge (Art.
+14–16 AHVG) gelten sinngemäss.
+Art. 10a Finanzieller Beitrag des Steuerreform-Fonds
+1
+Es wird ein Fonds zur Förderung der Vereinbarkeit von Berufs- und Familienleben eingerichtet. Im Rahmen der verfügbaren Mittel können insbesondere Massnahmen finanziert werden, die:
+a) einen Anreiz zur Schaffung von neuen familienergänzenden Betreuungsplätzen geben;
+b) die Senkung der Tarife der familienergänzenden Betreuungsplätze ermöglichen;
+c) die Entwicklung innovativer Betreuungsmodelle ermöglichen.
+2
+Die Finanzierung des Fonds wird im Gesetz über die Umsetzung der Steuerreform geregelt.
+
+4
+
+Familienergänzende Tagesbetreuungseinrichtungen – G
+
+835.1
+
 Art. 11
-Finanzieller Beitrag – der Gemeinden
+Finanzieller Beitrag der Gemeinden
 1
 Für die vorschulischen Betreuungseinrichtungen leisten die Gemeinden
 einen finanziellen Beitrag, der die Einführung von degressiven Beitragsskalen ermöglicht. Dieser Beitrag deckt die Kosten, die weder von den Eltern
@@ -177,18 +197,12 @@ Voraussetzungen
 1
 Der finanzielle Beitrag des Staates, der Arbeitgeber und der Selbstständigerwerbenden wird gewährt, wenn die Einrichtung:
 a) einen erwiesenen Bedarf deckt und einer tatsächlichen Nachfrage entspricht;
-b) eine Betreuung anbietet, dank der Familien- und Berufsleben der Eltern besser miteinander vereinbart werden können;
+b) eine Betreuung anbietet, dank der Familien- und Berufsleben der Eltern
+besser miteinander vereinbart werden können;
 c) Kindern ohne Unterscheidung der Nationalität, ethnischer oder religiöser Zugehörigkeit offensteht;
 d) einen harmonisierten Kontenplan anwendet;
 e) den Eltern einen finanziell tragbaren Preis verrechnet;
-4
-
-Familienergänzende Tagesbetreuungseinrichtungen – G
-
-835.1
-
 f)
-
 von einem Gemeinwesen, einem gemeinnützigen Verein oder einer
 gemeinnützigen Stiftung geführt wird.
 2
@@ -199,21 +213,25 @@ Selbstständigerwerbenden nicht übersteigen. Es wird ein Mindestpreis festgeleg
 Art. 13
 Beitrag für besondere Betreuung
 1
-Der Staat kann für die Betreuung eines Kindes, das namentlich aufgrund
-einer Krankheit, einer geistigen, psychischen oder körperlichen Behinderung oder einer Sinnesbehinderung eine besondere Betreuung benötigt,
-einen Beitrag leisten.
+Der Staat kann für die Betreuung eines Kindes, das namentlich aufgrund einer Krankheit, einer geistigen, psychischen oder körperlichen Behinderung
+oder einer Sinnesbehinderung eine besondere Betreuung benötigt, einen Beitrag leisten.
 2
 Ferner kann er Einrichtungen, die auf die Betreuung von Kindern mit besonderen Bedürfnissen spezialisiert sind, einen Sonderbeitrag gewähren.
 3
-Die Voraussetzungen für den Beitrag und die Berechnungsweise werden
-im Ausführungsreglement festgelegt.
+Die Voraussetzungen für den Beitrag und die Berechnungsweise werden im
+Ausführungsreglement festgelegt.
+5
+
+Familienergänzende Tagesbetreuungseinrichtungen – G
+
+835.1
+
 Art. 14
 Grundausbildung des pädagogischen Fachpersonals
 1
 Der Staat kann sich an den Kosten für die Ausbildung des pädagogischen
 Fachpersonals der Betreuungseinrichtungen beteiligen, wenn:
-a) die absolvierte Ausbildung den pädagogischen Ansprüchen der Einrichtung entspricht und in keiner öffentlichen Schule des Kantons
-angeboten wird;
+a) die absolvierte Ausbildung den pädagogischen Ansprüchen der Einrichtung entspricht und in keiner öffentlichen Schule des Kantons angeboten wird;
 b) der Staat das vorgeschlagene Ausbildungsprogramm anerkennt.
 2
 Interkantonale Abkommen sowie Verträge mit einzelnen Schulen bleiben
@@ -221,8 +239,7 @@ vorbehalten.
 Art. 15
 Weiterbildung des pädagogischen Fachpersonals
 1
-Der Staat kann sich an den Kosten für die Weiterbildung, die das
-pädagogische Fachpersonal der Betreuungseinrichtungen zur Erfüllung seiner Aufgaben braucht, beteiligen. Grundsätzlich gibt er kollektiven Weiterbildungsangeboten den Vorzug.
+Der Staat kann sich an den Kosten für die Weiterbildung, die das pädagogische Fachpersonal der Betreuungseinrichtungen zur Erfüllung seiner Aufgaben braucht, beteiligen. Grundsätzlich gibt er kollektiven Weiterbildungsangeboten den Vorzug.
 2
 Die Direktion legt die Einzelheiten der Weiterbildung fest.
 Art. 16
@@ -230,28 +247,35 @@ Rechtsmittel
 1
 Die aufgrund dieses Gesetzes getroffenen Entscheide können gemäss dem
 Gesetz über die Verwaltungsrechtspflege mit Beschwerde angefochten werden.
-5
-
-Familienergänzende Tagesbetreuungseinrichtungen – G
-
-835.1
-
 Art. 17
 
 Übergangsbestimmungen – Einrichtung eines kantonalen Fonds
 zur Förderung von Krippenplätzen
 1
-Es wird ein kantonaler Fonds zur Förderung von Krippenplätzen geschaf fen.
+Es wird ein kantonaler Fonds zur Förderung von Krippenplätzen geschaffen.
 2
 Im Rahmen der verfügbaren Mittel überweist der Fonds 5000 Franken für
 jeden Vollzeitkrippenplatz, der zwischen dem 1. Januar 2012 und dem
 31. Dezember 2014 geschaffen wird.
 3
-Der Fonds wird mit einem einmaligen Beitrag gespeist, der im Voranschlag der für die vorschulische Betreuung zuständigen Direktion 2) eingetragen wird.
+Der Fonds wird mit einem einmaligen Beitrag gespeist, der im Voranschlag
+der für die vorschulische Betreuung zuständigen Direktion 2) eingetragen
+wird.
 4
 Die Direktion verwaltet den Fonds und prüft die eingegangenen Verpflichtungen.
 5
 Das Finanzinspektorat kontrolliert den Fonds einmal im Jahr.
+
+2)
+
+Heute: Direktion für Gesundheit und Soziales.
+
+6
+
+Familienergänzende Tagesbetreuungseinrichtungen – G
+
+835.1
+
 Art. 18
 
 Übergangsbestimmungen – Einrichtung eines kantonalen Fonds
@@ -263,7 +287,9 @@ Im Rahmen der verfügbaren Mittel überweist der Fonds 3000 Franken für
 jeden ausserschulischen Vollzeitbetreuungsplatz, der zwischen dem 1. Juli
 2011 und dem 30. Juni 2014 geschaffen wird.
 3
-Der Fonds wird mit einem einmaligen Beitrag gespeist, der im Voranschlag der für die ausserschulische Betreuung zuständigen Direktion 3) eingetragen wird.
+Der Fonds wird mit einem einmaligen Beitrag gespeist, der im Voranschlag
+der für die ausserschulische Betreuung zuständigen Direktion 3) eingetragen
+wird.
 4
 Die Direktion verwaltet den Fonds und prüft die eingegangenen Verpflichtungen.
 5
@@ -271,24 +297,13 @@ Das Finanzinspektorat kontrolliert den Fonds einmal im Jahr.
 Art. 19
 Übergangsbestimmungen – Erste Bedarfsabklärung
 1
-Die Gemeinden, die bei Inkrafttreten des vorliegenden Gesetzes noch keine Bedarfsabklärung im Sinne von Artikel 6 vorgenommen haben, tun dies
-innert Jahresfrist.
+Die Gemeinden, die bei Inkrafttreten des vorliegenden Gesetzes noch keine
+Bedarfsabklärung im Sinne von Artikel 6 vorgenommen haben, tun dies innert Jahresfrist.
 Art. 20
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 28. September 1995 über die Einrichtungen zur Betreuung von Kindern im Vorschulalter (SGF 835.1) wird aufgehoben.
-2)
-3)
-
-Heute: Direktion für Gesundheit und Soziales.
-Heute: Direktion für Gesundheit und Soziales.
-
-6
-
-Familienergänzende Tagesbetreuungseinrichtungen – G
-
-835.1
-
+Das Gesetz vom 28. September 1995 über die Einrichtungen zur Betreuung
+von Kindern im Vorschulalter (SGF 835.1) wird aufgehoben.
 Art. 21
 Änderung bisherigen Rechts
 1
@@ -302,8 +317,10 @@ Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest. 4)
 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht zudem
 dem fakultativen Finanzreferendum.
 
+3)
 4)
 
+Heute: Direktion für Gesundheit und Soziales.
 Datum des Inkrafttretens: 1. Oktober 2011, mit Ausnahme der Artikel 9, 10, 12 und 17, die
 am 1. Januar 2012 in Kraft treten (StRB 23.08.2011).
 
@@ -312,7 +329,6 @@ am 1. Januar 2012 in Kraft treten (StRB 23.08.2011).
 835.1
 
 Familienergänzende Tagesbetreuungseinrichtungen – G
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 09.06.2011
@@ -324,6 +340,8 @@ Beschluss
 12.06.2012
 12.06.2012
 17.11.2017
+13.12.2018
+13.12.2018
 
 Berührtes Element
 Erlass
@@ -335,6 +353,8 @@ Art. 10
 Art. 11
 Art. 12
 Art. 7a
+Art. 10 Abs. 5
+Art. 10a
 
 Änderungstyp
 Grunderlass
@@ -346,6 +366,8 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.10.2011
@@ -357,6 +379,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.07.2018
+01.01.2020
+01.01.2020
 
 Quelle (ASF seit 2002)
 2011_054
@@ -368,6 +392,8 @@ Quelle (ASF seit 2002)
 2012_050
 2012_050
 2017_102
+2018_124
+2018_124
 
 Inkrafttreten
 01.10.2011
@@ -375,6 +401,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2013
+01.01.2020
+01.01.2020
 01.01.2013
 01.01.2012
 01.01.2013
@@ -386,6 +414,8 @@ Quelle (ASF seit 2002)
 2011_054
 2011_054
 2012_050
+2018_124
+2018_124
 2012_050
 2011_054
 2012_050
@@ -398,6 +428,8 @@ Art. 7a
 Art. 9
 Art. 10
 Art. 10
+Art. 10 Abs. 5
+Art. 10a
 Art. 11
 Art. 12
 Art. 12
@@ -409,6 +441,8 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -420,6 +454,8 @@ Beschluss
 09.06.2011
 09.06.2011
 12.06.2012
+13.12.2018
+13.12.2018
 12.06.2012
 09.06.2011
 12.06.2012
