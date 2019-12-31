@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "831.0.1"
 title: "Sozialhilfegesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180660/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/250172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32081"
 format: "pdf"
 ---
 
 831.0.1
 Loi sur l'aide sociale (LASoc)
-du 14.11.1991 (version entrée en vigueur le 01.01.2013)
+du 14.11.1991 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 48 de la Constitution fédérale;
@@ -101,7 +101,7 @@ Art. 5
 Subsidiarité
 1
 L'aide sociale est accordée dans la mesure où la personne dans le besoin ne
-peut pas être entretenue par sa famille ou ses proches conformément aux dispositions du code civil suisse ou de la loi fédérale sur le partenariat enregistré
+peut pas être entretenue par sa famille ou ses proches conformément aux dis positions du code civil suisse ou de la loi fédérale sur le partenariat enregistré
 entre personnes du même sexe ou ne peut pas faire valoir d'autres prestations
 légales auxquelles elle a droit.
 2
@@ -248,7 +248,7 @@ Au besoin, le service social sollicite, pour les mineurs, la collaboration du
 Service de l'enfance et de la jeunesse.
 Art. 18a Collaboration
 1
-Lors d'un transfert de prise en charge entre un service social et un office régional de placement, et réciproquement, une collaboration étroite et régulière
+Lors d'un transfert de prise en charge entre un service social et un office ré gional de placement, et réciproquement, une collaboration étroite et régulière
 est instaurée entre les deux instances.
 2
 Une convention détermine le contenu et les modalités de cette collaboration.
@@ -291,7 +291,10 @@ remplit pas ses obligations ou si la mesure s'avère inadéquate.
 Elle détermine le domicile d'aide sociale.
 3
 …
-2.2 Etat
+2.2
+
+Etat
+
 Art. 21
 Service – En général
 1
@@ -461,7 +464,7 @@ Art. 26
 Notification de la décision
 1
 Toute décision de la commission sociale est notifiée par écrit, avec indication des voies de droit, à la personne concernée, à la commune de domicile
-d'aide sociale et au Service de l'action sociale pour les cas relevant de la législation fédérale et des conventions internationales.
+d'aide sociale et au Service de l'action sociale pour les cas relevant de la lé gislation fédérale et des conventions internationales.
 2
 Toute décision du Service de l'action sociale est notifiée par écrit à la personne concernée, avec indication des voies de droit.
 Art. 27
@@ -577,6 +580,54 @@ Art. 34b Répartition des charges entre communes – Clé de répartition
 1
 Les frais incombant aux communes en vertu de la présente loi sont répartis
 au prorata du chiffre de leur population dite légale.
+4a
+
+Rapport sur la situation sociale et la pauvreté
+
+Art. 34c En général
+1
+Le Conseil d'Etat transmet une fois par législature au Grand Conseil un rapport sur la situation sociale et la pauvreté, qui vise à suivre l'évolution de la
+question de la pauvreté dans le canton et à anticiper les mesures de prévention en faveur des populations concernées.
+2
+Le rapport est établi par le Service de l'action sociale. Il comprend une partie quantitative et une partie qualitative qui permettent de fournir une compréhension multidimensionnelle de la question de la pauvreté. Il peut en outre
+comprendre une analyse longitudinale des parcours de vie.
+
+12
+
+831.0.1
+
+Aide sociale – L
+
+Art. 34d Traitement de données à caractère personnel
+1
+Le rapport sur la situation sociale et la pauvreté se fonde sur une base de
+données spécialement créée qui s'appuie sur les données disponibles suivantes:
+a) des données fiscales, fournies par le Service cantonal des contributions;
+b) des données des registres communaux des habitants comprises sur la
+plate-forme informatique cantonale prévue à l'article 16 de la loi du
+23 mai 1986 sur le contrôle des habitants, fournies par le Service de la
+population et des migrants;
+c) des données de l'aide sociale, fournies par le Service de l'action sociale;
+d) des données liées aux subsides de formation, fournies par le Service des
+subsides de formation;
+e) des données des prestations complémentaires à l'AVS-AI, fournies par
+l'Etablissement cantonal des assurances sociales.
+2
+Les services et les établissements traitant des données nécessaires à l'élaboration du rapport les transmettent d'office, une fois par législature, au service
+chargé de la statistique 3).
+3
+Dans l'accomplissement de ses tâches en lien avec l'établissement du rapport, le service chargé de la statistique est autorisé à faire usage du numéro
+AVS. Il procède aux appariements de données nécessaires et transmet les résultats obtenus, sous une forme anonymisée, au Service de l'action sociale.
+4
+Le service chargé de la statistique conserve pendant quinze ans les données
+nécessaires à l'établissement du rapport sous une forme non anonymisée, permettant ainsi l'analyse longitudinale des parcours de vie sur trois législatures.
+Ces données ne peuvent pas être utilisées à d'autres fins que l'établissement
+du rapport et doivent être détruites à la fin du délai de conservation.
+5
+Le Conseil d'Etat précise les données à transmettre, spécifie les modalités de
+transmission et la durée de conservation des données et édicte les mesures de
+sécurité à prendre afin que soient garanties la confidentialité et la protection
+des données traitées.
 5
 
 Voies de droit et dispositions pénales
@@ -585,20 +636,24 @@ Art. 35
 Réclamation
 1
 Les décisions relatives à l'aide sociale peuvent faire l'objet d'une réclamation écrite qui doit être déposée dans les trente jours à compter de la notification de la décision, auprès de l'autorité qui a rendu la décision.
-2
-La réclamation doit être brièvement motivée et contenir les conclusions du
-réclamant.
-Art. 36
-Recours
-1
-Les décisions rendues sur réclamation sont sujettes à recours auprès du Tribunal cantonal.
+3)
 
-12
+Actuellement: Service de la statistique et de la donnée.
+
+13
 
 831.0.1
 
 Aide sociale – L
 
+La réclamation doit être brièvement motivée et contenir les conclusions du
+réclamant.
+2
+
+Art. 36
+Recours
+1
+Les décisions rendues sur réclamation sont sujettes à recours auprès du Tribunal cantonal.
 Art. 37
 Qualité pour agir
 1
@@ -637,6 +692,12 @@ Modification
 1
 La loi du 22 novembre 1911 d'application du code civil suisse pour le canton de Fribourg est modifiée comme il suit:
 ...
+14
+
+831.0.1
+
+Aide sociale – L
+
 Art. 40
 
 …
@@ -649,12 +710,6 @@ Art. 42
 
 …
 
-13
-
-831.0.1
-
-Aide sociale – L
-
 Art. 42a
 
 …
@@ -663,21 +718,21 @@ Art. 43
 Exécution et entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi, dont il fixe la
-date d'entrée en vigueur. 3)
+date d'entrée en vigueur. 4)
 2
 Dans les deux ans qui suivent la promulgation de la présente loi, les communes ont l'obligation de prendre toutes les mesures nécessaires à son application. A défaut, le Conseil d'Etat crée les services sociaux et constitue les
 commissions sociales, aux frais des communes.
 
 Approbation
-La modification du 08.09.2011 a été approuvée par le Département fédéral
-de justice et police le 21.12.2011.
+La modification du 08.09.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
-3)
+4)
 
 Date d'entrée en vigueur: 1er juillet 1994, à l'exception de l'art. 43 al. 2 déjà entré en vigueur
 le 7 avril 1992 (ACE 07.04.1992).
 
-14
+15
 
 831.0.1
 
@@ -839,7 +894,7 @@ modifié
 modifié
 introduit
 
-15
+16
 
 Entrée en
 vigueur
@@ -970,6 +1025,9 @@ Elément touché
 13.09.2012
 13.09.2012
 13.09.2012
+21.11.2019
+21.11.2019
+21.11.2019
 
 Art. 21b
 Art. 22
@@ -990,6 +1048,9 @@ Art. 9a
 Art. 22a
 Art. 34
 Art. 37
+Section 4a
+Art. 34c
+Art. 34d
 
 Type de
 modification
@@ -1012,6 +1073,9 @@ abrogé
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -1034,6 +1098,9 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2020
+01.01.2020
+01.01.2020
 
 Source (ROF depuis 2002)
 
@@ -1060,9 +1127,6 @@ vigueur
 01.01.2000
 01.01.2003
 01.01.2013
-01.01.2000
-01.01.2011
-01.01.2000
 
 Source (ROF depuis 2002)
 
@@ -1085,6 +1149,9 @@ Source (ROF depuis 2002)
 2012_085
 2012_085
 2012_085
+2019_091
+2019_091
+2019_091
 
 Tableau des modifications – Par article
 Elément touché
@@ -1109,9 +1176,6 @@ Art. 17
 Art. 18
 Art. 18
 Art. 18
-Art. 18a
-Art. 18a
-Art. 19
 
 Type de
 modification
@@ -1134,9 +1198,6 @@ modifié
 modifié
 abrogé
 modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 
@@ -1162,11 +1223,8 @@ Adoption
 26.11.1998
 14.11.2002
 15.06.2012
-26.11.1998
-06.10.2010
-26.11.1998
 
-16
+17
 
 BL/AGS 1991 f 657 / d 671
 BL/AGS 1992 f 421 / d 422
@@ -1189,14 +1247,14 @@ BL/AGS 1998 f 574 / d 581
 BL/AGS 1998 f 574 / d 581
 2002_120
 2012_052
-BL/AGS 1998 f 574 / d 581
-2010_105
-BL/AGS 1998 f 574 / d 581
 
 831.0.1
 
 Aide sociale – L
 Elément touché
+Art. 18a
+Art. 18a
+Art. 19
 Art. 20
 Art. 21
 Art. 21
@@ -1230,6 +1288,9 @@ Art. 34
 Art. 34a
 Art. 34b
 Art. 34b
+Section 4a
+Art. 34c
+Art. 34d
 Section 5
 Art. 36
 Art. 37
@@ -1244,6 +1305,9 @@ Art. 43 al. 2
 
 Type de
 modification
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1277,6 +1341,9 @@ modifié
 introduit
 introduit
 modifié
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -1290,6 +1357,9 @@ introduit
 introduit
 
 Adoption
+26.11.1998
+06.10.2010
+26.11.1998
 26.11.1998
 26.11.1998
 14.11.2002
@@ -1323,6 +1393,9 @@ Adoption
 26.11.1998
 26.11.1998
 16.11.2009
+21.11.2019
+21.11.2019
+21.11.2019
 26.11.1998
 08.01.2008
 26.11.1998
@@ -1335,11 +1408,14 @@ Adoption
 26.11.1998
 14.11.1991
 
-17
+18
 
 Entrée en
 vigueur
 01.01.2000
+01.01.2011
+01.01.2000
+01.01.2000
 01.01.2000
 01.01.2003
 01.01.2011
@@ -1372,6 +1448,9 @@ vigueur
 01.01.2000
 01.01.2000
 01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2000
 01.01.2008
 01.01.2000
@@ -1385,6 +1464,9 @@ vigueur
 07.04.1992
 
 Source (ROF depuis 2002)
+BL/AGS 1998 f 574 / d 581
+2010_105
+BL/AGS 1998 f 574 / d 581
 BL/AGS 1998 f 574 / d 581
 BL/AGS 1998 f 574 / d 581
 2002_120
@@ -1418,6 +1500,9 @@ BL/AGS 1998 f 574 / d 581
 BL/AGS 1998 f 574 / d 581
 BL/AGS 1998 f 574 / d 581
 2009_123
+2019_091
+2019_091
+2019_091
 BL/AGS 1998 f 574 / d 581
 2008_001
 BL/AGS 1998 f 574 / d 581

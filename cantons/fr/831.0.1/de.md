@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "831.0.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180660/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/250172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32081"
 format: "pdf"
 ---
 
 831.0.1
 Sozialhilfegesetz (SHG)
-vom 14.11.1991 (Fassung in Kraft getreten am 01.01.2013)
+vom 14.11.1991 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf den Artikel 48 der Bundesverfassung;
@@ -588,6 +588,61 @@ Art. 34b Kostenaufteilung unter den Gemeinden – Verteilschlüssel
 1
 Die Kosten aus diesem Gesetz werden unter den Gemeinden im Verhältnis
 ihrer zivilrechtlichen Bevölkerungszahl aufgeteilt.
+4a
+
+Bericht über die soziale Situation und die Armut
+
+Art. 34c Allgemeines
+1
+Der Staatsrat überweist dem Grossen Rat einmal pro Legislaturperiode
+einen Bericht über die soziale Situation und die Armut, welcher der Beobachtung der Entwicklung der Armutsproblematik im Kanton und der vorausschauenden Planung von Präventionsmassnahmen zugunsten der betroffenen
+Bevölkerungsgruppen dient.
+2
+Der Bericht wird vom Kantonalen Sozialamt erstellt. Er beinhaltet einen
+quantitativen und einen qualitativen Teil, die ein vielschichtiges Verständnis
+der Armutsproblematik ermöglichen. Er kann ausserdem eine Längsschnittanalyse der Lebensverläufe enthalten.
+Art. 34d Bearbeitung personenbezogener Daten
+1
+Der Bericht über die soziale Situation und die Armut basiert auf einer
+eigens dafür erstellten Datenbank, die folgende verfügbare Daten verwendet:
+a) Steuerdaten, die von der Kantonalen Steuerverwaltung zur Verfügung
+gestellt werden;
+b) in den Einwohnerregistern der Gemeinden verzeichnete Daten, die auf
+der kantonalen Informatikplattform gemäss Artikel 16 des Gesetzes
+vom 23. Mai 1986 über die Einwohnerkontrolle enthalten sind und vom
+Amt für Bevölkerung und Migration zur Verfügung gestellt werden;
+c) Daten der Sozialhilfe, die vom Kantonalen Sozialamt zur Verfügung
+gestellt werden;
+d) Daten in Zusammenhang mit den Ausbildungsbeiträgen, die vom Amt
+für Ausbildungsbeiträge zur Verfügung gestellt werden;
+
+13
+
+831.0.1
+
+Sozialhilfe – G
+
+e)
+
+Daten in Zusammenhang mit den AHV/IV-Ergänzungsleistungen, die
+von der Kantonalen Sozialversicherungsanstalt zur Verfügung gestellt
+werden.
+2
+Die Dienststellen und Anstalten, welche die für die Erarbeitung des Berichts
+notwendigen Daten verarbeiten, übermitteln diese von Amtes wegen einmal
+pro Legislaturperiode an das für die Statistik zuständige Amt 3).
+3
+Das für die Statistik zuständige Amt ist berechtigt, zur Erfüllung seiner Aufgaben in Zusammenhang mit der Erstellung des Berichts die AHV-Nummer
+zu verwenden. Es führt die erforderlichen Datenabgleiche durch und übermittelt die Ergebnisse in anonymisierter Form an das kantonale Sozialamt.
+4
+Das für die Statistik zuständige Amt bewahrt die Daten, die für die Erstellung des Berichts notwendig sind, während 15 Jahren in nicht anonymisierter
+Form auf, damit eine Längsschnittanalyse der Lebensverläufe über drei Legislaturperioden gemacht werden kann. Diese Daten dürfen ausschliesslich
+für die Erstellung des Berichts verwendet werden und müssen nach Ablauf
+der Aufbewahrungsfrist vernichtet werden.
+5
+Der Staatsrat legt fest, welche Daten übermittelt, wie sie übermittelt und wie
+lange sie aufbewahrt werden müssen und schreibt vor, welche Sicherheitsmassnahmen zu ergreifen sind, damit die Vertraulichkeit und der Schutz der
+verarbeiteten Daten gewährleistet werden.
 5
 
 Rechtsmittel und Strafbestimmungen
@@ -608,26 +663,37 @@ Einsprache- und Beschwerdeberechtigung
 1
 Einsprache- und beschwerdeberechtigt sind:
 a) die um Sozialhilfe nachsuchende Person;
-b) die als Sozialhilfe-Wohnsitz geltende Gemeinde und das Kantonale
-Sozialamt gegen die Entscheide der Sozialkommissionen;
-c) …
-Art. 37a Strafbestimmungen
-1
-Wer materielle Hilfe zu Unrecht, insbesondere aufgrund falscher oder unvollständiger Angaben, bezieht oder diese zu Zwecken einsetzt, die nicht diesem Gesetz entsprechen, kann mit Busse bestraft werden. Ebenfalls mit Busse wird bestraft, wer Vorschüsse der Sozialhilfe, die als Vorschuss auf Leistungen von Versicherungen oder Dritter geleistet werden, nicht zurückerstattet.
-13
+
+3)
+
+Heute: Amt für Statistik und Daten.
+
+14
 
 831.0.1
 
 Sozialhilfe – G
 
+b)
+c)
+
+die als Sozialhilfe-Wohnsitz geltende Gemeinde und das Kantonale
+Sozialamt gegen die Entscheide der Sozialkommissionen;
+…
+
+Art. 37a Strafbestimmungen
+1
+Wer materielle Hilfe zu Unrecht, insbesondere aufgrund falscher oder unvollständiger Angaben, bezieht oder diese zu Zwecken einsetzt, die nicht diesem Gesetz entsprechen, kann mit Busse bestraft werden. Ebenfalls mit Busse wird bestraft, wer Vorschüsse der Sozialhilfe, die als Vorschuss auf Leistungen von Versicherungen oder Dritter geleistet werden, nicht zurückerstattet.
+2
 Für die Anzeige eines Sozialhilfemissbrauchs bei den Strafverfolgungsbehörden sind die Sozialkommission, der regionale Sozialdienst und das Amt
 zuständig.
 3
 Verfolgung und Beurteilung der strafbaren Handlungen richten sich nach
 dem Justizgesetz.
-2
+6
 
-6 Schluss- und Übergangsbestimmungen
+Schluss- und Übergangsbestimmungen
+
 Art. 38
 Aufhebung bisherigen Rechts
 1
@@ -656,11 +722,17 @@ Art. 42a
 
 …
 
+15
+
+831.0.1
+
+Sozialhilfe – G
+
 Art. 43
 Vollzug und Inkrafttreten
 1
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt
-den Zeitpunkt des Inkrafttretens. 3)
+den Zeitpunkt des Inkrafttretens. 4)
 2
 Innerhalb von zwei Jahren nach der Promulgierung dieses Gesetzes müssen
 die Gemeinden alle für die Durchführung dieses Gesetzes erforderlichen
@@ -668,21 +740,15 @@ Massnahmen treffen. Kommen die Gemeinden dieser Verpflichtung nicht
 nach, so bildet der Staatsrat die Sozialdienste und die Sozialkommissionen
 auf Kosten der Gemeinden.
 
-3)
+Genehmigung
+Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
+
+4)
 
 Datum des Inkrafttretens: 1. Juli 1994, mit Ausnahme des Artikels 43 Abs. 2, der schon am
 7. April 1992 in Kraft getreten ist (StRB 07.04.1992).
 
-14
-
-831.0.1
-
-Sozialhilfe – G
-
-Genehmigung
-Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
-
-15
+16
 
 831.0.1
 
@@ -844,7 +910,7 @@ geändert
 eingefügt
 eingefügt
 
-16
+17
 
 Inkrafttreten
 01.07.1994
@@ -972,6 +1038,9 @@ Beschluss
 13.09.2012
 13.09.2012
 13.09.2012
+21.11.2019
+21.11.2019
+21.11.2019
 
 Berührtes Element
 Art. 22
@@ -992,6 +1061,9 @@ Art. 9a
 Art. 22a
 Art. 34
 Art. 37
+Abschnitt 4a
+Art. 34c
+Art. 34d
 
 Änderungstyp
 geändert
@@ -1012,6 +1084,9 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2011
@@ -1032,6 +1107,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2020
+01.01.2020
+01.01.2020
 
 Quelle (ASF seit 2002)
 2010_151
@@ -1052,6 +1130,9 @@ Quelle (ASF seit 2002)
 2012_085
 2012_085
 2012_085
+2019_091
+2019_091
+2019_091
 
 Inkrafttreten
 01.07.1994
@@ -1078,9 +1159,6 @@ Inkrafttreten
 01.01.2000
 01.01.2011
 01.01.2000
-01.01.2000
-01.01.2000
-01.01.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1991 f 657 / d 671
@@ -1107,9 +1185,6 @@ BL/AGS 1998 f 574 / d 581
 BL/AGS 1998 f 574 / d 581
 2010_105
 BL/AGS 1998 f 574 / d 581
-BL/AGS 1998 f 574 / d 581
-BL/AGS 1998 f 574 / d 581
-2002_120
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1137,9 +1212,6 @@ Art. 18
 Art. 18a
 Art. 18a
 Art. 19
-Art. 20
-Art. 21
-Art. 21
 
 Änderungstyp
 Grunderlass
@@ -1164,9 +1236,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 
@@ -1195,16 +1264,16 @@ Beschluss
 26.11.1998
 06.10.2010
 26.11.1998
-26.11.1998
-26.11.1998
-14.11.2002
 
-17
+18
 
 831.0.1
 
 Sozialhilfe – G
 Berührtes Element
+Art. 20
+Art. 21
+Art. 21
 Art. 21
 Art. 21a
 Art. 21b
@@ -1235,6 +1304,9 @@ Art. 34
 Art. 34a
 Art. 34b
 Art. 34b
+Abschnitt 4a
+Art. 34c
+Art. 34d
 Abschnitt 5
 Art. 36
 Art. 37
@@ -1249,24 +1321,11 @@ Art. 43 Abs. 2
 
 Änderungstyp
 geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1275,9 +1334,28 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1291,6 +1369,9 @@ eingefügt
 eingefügt
 
 Beschluss
+26.11.1998
+26.11.1998
+14.11.2002
 09.12.2010
 09.12.2010
 09.12.2010
@@ -1321,6 +1402,9 @@ Beschluss
 26.11.1998
 26.11.1998
 16.11.2009
+21.11.2019
+21.11.2019
+21.11.2019
 26.11.1998
 08.01.2008
 26.11.1998
@@ -1333,9 +1417,12 @@ Beschluss
 26.11.1998
 14.11.1991
 
-18
+19
 
 Inkrafttreten
+01.01.2000
+01.01.2000
+01.01.2003
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1366,6 +1453,9 @@ Inkrafttreten
 01.01.2000
 01.01.2000
 01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2000
 01.01.2008
 01.01.2000
@@ -1379,6 +1469,9 @@ Inkrafttreten
 07.04.1992
 
 Quelle (ASF seit 2002)
+BL/AGS 1998 f 574 / d 581
+BL/AGS 1998 f 574 / d 581
+2002_120
 2010_151
 2010_151
 2010_151
@@ -1409,6 +1502,9 @@ BL/AGS 1998 f 574 / d 581
 BL/AGS 1998 f 574 / d 581
 BL/AGS 1998 f 574 / d 581
 2009_123
+2019_091
+2019_091
+2019_091
 BL/AGS 1998 f 574 / d 581
 2008_001
 BL/AGS 1998 f 574 / d 581
