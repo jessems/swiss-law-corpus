@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "663.111"
 title: "Ausführungsbestimmungen zum Gesetz über das Elektrizitätswerk Obwalden"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/663.111/versions/616/show_as_json"
+version: "2020-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/663.111/versions/1735/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13843"
 format: "lexwork"
 ---
@@ -13,11 +13,13 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Gesetz über das Elektrizitätswerk Obwalden
 
-vom 06.12.2010 (Stand 01.01.2011)
+(AB EWOG)
+
+vom 06.12.2010 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
-gestützt auf Artikel 10 Buchstabe a b und f des Gesetzes über das Elektrizitätswerk Obwalden vom 22. September 2004[^1],
+gestützt auf Artikel 10 Buchstabe a, b und f des Gesetzes über das Elektrizitätswerk Obwalden und die Stromversorgung vom 22. September 2004[^1], \*
 
 beschliesst:
 
@@ -129,6 +131,16 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2010, 85
+
+Ursprüngliches Inkrafttreten: 1. Januar 2011
+
+Geändert durch
+
+- Nachtrag zum Gesetz über das Elektrizitätswerk Obwalden vom 24. Januar 2019 (OGS 2019, 13), Botschaft und Regierungsrat vom 16. Oktober 2018, Kantonsratssitzungen vom 5. Dezember 2018 und 24. Januar 2019 (22.18.06), in Kraft seit 1. Januar 2020 (OGS 2019, 17)
+
 OGS 2010, 85
 
 # Änderungstabelle - Nach Beschluss
@@ -136,12 +148,14 @@ OGS 2010, 85
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 06.12.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 85 |
+| 24.01.2019 | 01.01.2020 | Ingress | geändert | OGS 2019, 13 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2010 | 01.01.2011 | Erstfassung | OGS 2010, 85 |
+| Ingress | 24.01.2019 | 01.01.2020 | geändert | OGS 2019, 13 |
 
 [^1]: GDB 663.1
 [^2]: GDB 663.1
