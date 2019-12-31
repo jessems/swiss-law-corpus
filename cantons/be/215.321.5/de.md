@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/121150/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/202050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Grundstückdateninformationssystem (GRUDIS-Verordnung)
-vom 18.12.2002 (Stand 01.07.2017)
+vom 18.12.2002 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 bis 30 der Grundbuchverordnung des Bundesrates vom
@@ -87,10 +87,12 @@ Dateninhaberinnen
 Inhaberin der Daten der amtlichen Bewertung und der Zentralen Personenverwaltung ist die Finanzdirektion.
 2
 
-Inhaberinnen der weiteren Geodaten sind die Gemeinden bzw. die Bau-, Verkehrs- und Energiedirektion. *
+Inhaberinnen der weiteren Geodaten sind die Gemeinden bzw. die Direktion
+für Inneres und Justiz. *
 3
 
-Inhaberin der Daten des Grundbuchs ist die Justiz-, Gemeinde- und Kirchendirektion.
+Inhaberin der Daten des Grundbuchs ist die Direktion für Inneres und Justiz. *
+
 Art. 5
 Verantwortung
 1
@@ -106,17 +108,7 @@ Art. 6 *
 Art. 7 *
 1
 GRUDIS bezieht die im Anhang 1 umschriebenen Daten.
-Art. 8 *
-
-…
-
-Art. 9 *
-
-…
-
-Art. 10 *
-
-…
+Art. 8–10 * …
 
 3 Zugriff auf das Informationssystem
 Art. 11
@@ -124,6 +116,7 @@ Datenzugriff
 1
 Die Behörden haben nur auf diejenigen Daten Zugriff, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Der Umfang der Zugriffsrechte richtet
 sich nach den jeweiligen gesetzlichen Grundlagen.
+
 2)
 
 BSG 152.04
@@ -194,7 +187,7 @@ h * für die Gewährung landwirtschaftlicher und ökologischer Beiträge und
 Darlehen,
 i * für die Wahrnehmung von bau- und umweltrechtlichen sowie von naturschützerischen Aufgaben,
 k * für die Wahrung von Polizeiaufgaben nach Artikel 1 Absatz 1 Buchstabe a
-bis e und Absatz 2 des Polizeigesetzes vom 8. Juni 1997 (PolG) 1),
+bis e und Absatz 2 des Polizeigesetzes vom 8. Juni 1997 (PolG)1),
 l * zur Erfüllung der Aufgaben gemäss dem Bundesgesetz vom 11. April
 1889 über Schuldbetreibung und Konkurs (SchKG)2) und der Verordnung
 des Bundesgerichtes vom 23. April 1920 über die Zwangsverwertung von
@@ -235,12 +228,12 @@ v*
 
 für die Erfüllung der Aufgaben der Vermögensverwaltung im Kindes- und
 Erwachsenenschutzrecht gemäss dem Schweizerischen Zivilgesetzbuch
-(ZGB)2), dem Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG)3) und der Verordnung des Bundesrates vom 4.
+(ZGB)1), dem Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG)2) und der Verordnung des Bundesrates vom 4.
 Juli 2012 über die Vermögensverwaltung im Rahmen einer Beistandschaft
-oder Vormundschaft (VBVV)4),
-w * für die Erfüllung des Prüf- und Beratungsauftrages der Finanzkontrolle gemäss Artikel 15 bis 17 des Gesetzes vom 1. Dezember 1999 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz, KFKG)5).
-x * für den Vollzug des eidgenössischen Wohnbau- und Eigentumsförderungsgesetzes vom 4. Oktober 1974 (WEG)6) und des Gesetzes vom 7.
-Februar 1978 über die Verbesserung des Wohnungsangebotes 7).
+oder Vormundschaft (VBVV)3),
+w * für die Erfüllung des Prüf- und Beratungsauftrages der Finanzkontrolle gemäss Artikel 15 bis 17 des Gesetzes vom 1. Dezember 1999 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz, KFKG)4).
+x * für den Vollzug des eidgenössischen Wohnbau- und Eigentumsförderungsgesetzes vom 4. Oktober 1974 (WEG) 5) und des Gesetzes vom 7.
+Februar 1978 über die Verbesserung des Wohnungsangebotes 6).
 2
 Behörden des Kantons und der Gemeinden, deren Tätigkeit nicht in Absatz 1
 umschrieben ist, können das Benutzerprofil 11 (Anhang 1) beantragen. *
@@ -266,12 +259,12 @@ Art. 13a * Gemeinden
 Die Zugriffsrechte der Aufgabenträger auf Stufe Gemeinde erstrecken sich in
 der Regel auf die Daten des Gemeindegebietes. Sofern es für die Erfüllung der
 Aufgabe notwendig ist, kann der Zugriff ausgedehnt werden.
+1)
 2)
 3)
 4)
 5)
 6)
-7)
 
 SR 210
 BSG 213.316
@@ -295,9 +288,7 @@ Erteilung und Verwaltung der Zugriffsrechte der Mitarbeiterinnen
 und Mitarbeiter *
 1
 Behörden nach Artikel 2 Absatz 2 sowie Dritte nach Artikel 11a und 11b beantragen für ihre Mitarbeiterinnen und Mitarbeiter Zugriffsrechte auf GRUDIS
-beim Amt für Betriebswirtschaft und Aufsicht oder beim Amt für Geoinformation.
-Der Antrag ist von den gesuchstellenden Behörden oder Dritten sowie von der
-Mitarbeiterin oder dem Mitarbeiter zu unterzeichnen. *
+beim Amt für Geoinformation. Der Antrag ist von den gesuchstellenden Behörden oder Dritten sowie von der Mitarbeiterin oder dem Mitarbeiter zu unterzeichnen. *
 2
 
 Das gemäss Absatz 1 zuständige Amt prüft das Gesuch und erteilt das Benutzerprofil. Es kann die Erteilung des Zugriffsrechtes an Auflagen und Bedingungen knüpfen sowie zeitlich befristen und gebietsbezogen einschränken. *
@@ -308,17 +299,17 @@ Das gemäss Absatz 1 zuständige Amt kann Löschungsaufträge erteilen. *
 4
 
 Die technische Freigabe des erteilten Benutzerprofils oder die Löschung in
-der Benutzerverwaltung erfolgt durch das Amt für Betriebswirtschaft und Aufsicht. *
+der Benutzerverwaltung erfolgt durch das Amt für Geoinformation. *
 5
 
-Das Amt für Betriebswirtschaft und Aufsicht führt ein Verzeichnis, aus dem jederzeit ersichtlich ist, welche Benutzer über welches Profil verfügen. Die Angaben über ausgeschiedene Benutzer sind während mindestens zwei Jahren aufzubewahren. *
+Das Amt für Geoinformation führt ein Verzeichnis, aus dem jederzeit ersichtlich ist, welche Benutzer über welches Profil verfügen. Die Angaben über ausgeschiedene Benutzer sind während mindestens zwei Jahren aufzubewahren. *
 Art. 15
 Verfügung
 1
 Stellen Behörden nach Artikel 2 Absatz 2 Buchstaben b bis d oder Dritte nach
 Artikel 11a und 11b erstmalig einen Antrag zur Erteilung eines Zugriffsrechts für
-ihre Mitarbeiterinnen und Mitarbeiter, erlässt das Amt für Betriebswirtschaft und
-Aufsicht eine Verfügung. *
+ihre Mitarbeiterinnen und Mitarbeiter, erlässt das Amt für Geoinformation eine
+Verfügung. *
 
 7
 
@@ -330,11 +321,7 @@ Die Verfügung enthält in jedem Fall die Angabe der Rechtsgrundlage, die Umschr
 Mitarbeiterinnen und Mitarbeitern der antragstellenden Behörde erteilt werden,
 sowie die Gebühr gemäss Artikel 18. Sie verweist zudem auf die organisatorischen Pflichten und die Folgen der missbräuchlichen Datenbearbeitung. Verfahren und Rechtsschutz richten sich im Übrigen nach dem Gesetz vom 23.
 Mai 1989 über die Verwaltungsrechtspflege (VRPG)1). *
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -342,7 +329,7 @@ Art. 15a * Verzicht auf Zugriffsrechte
 1
 Die gesuchstellenden Behörden oder Dritte gemäss Artikel 14 Absatz 1 können jederzeit auf die ihnen erteilten Zugriffsrechte verzichten. Der Verzicht ist
 auf das Ende eines Monats mit einer Frist von drei Monaten schriftlich beim
-Amt für Betriebswirtschaft und Aufsicht zu erklären.
+Amt für Geoinformation zu erklären. *
 Art. 16
 Aufzeichnung der Zugriffe
 1
@@ -385,7 +372,7 @@ T1 Übergangsbestimmung der Änderung vom 20.06.2007 *
 Art. T1-1 *
 1
 Die Jahresgebühr 2007 der Gemeinden für den Zugriff auf das Grundstückdateninformationssystem GRUDIS berechnet sich nach dieser Änderung, sofern
-dies für die Gemeinde günstiger ist. Andernfalls berechnet sich die Jahresge bühr 2007 nach bisherigem Recht, sofern der Gemeinde das Zugriffsrecht vor
+dies für die Gemeinde günstiger ist. Andernfalls berechnet sich die Jahresgebühr 2007 nach bisherigem Recht, sofern der Gemeinde das Zugriffsrecht vor
 dem Inkrafttreten dieser Änderung erteilt worden ist.
 
 Bern, 18. Dezember 2002
@@ -898,6 +885,15 @@ Beschluss
 11.11.2015
 11.11.2015
 24.05.2017
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 
 215.321.5
 Inkrafttreten
@@ -935,6 +931,15 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.07.2017
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. 3
@@ -971,6 +976,15 @@ Anhang 2
 Art. 4 Abs. 2
 Anhang 1
 Anhang 2
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 14 Abs. 1
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+Art. 15 Abs. 1
+Art. 15a Abs. 1
+Anhang 2
+Anhang 2
 
 Änderung
 aufgehoben
@@ -1004,6 +1018,15 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 Inhalt geändert
 Inhalt geändert
@@ -1043,6 +1066,15 @@ BAG-Fundstelle
 15-95
 15-95
 17-026
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-069
 
 215.321.5
 
@@ -1061,6 +1093,8 @@ Art. 2 Abs. 3
 Art. 3
 Art. 3
 Art. 4 Abs. 2
+Art. 4 Abs. 2
+Art. 4 Abs. 3
 Art. 6
 Art. 6
 Art. 7
@@ -1090,8 +1124,6 @@ Art. 12 Abs. 1, n
 Art. 12 Abs. 1, n
 Art. 12 Abs. 1, o
 Art. 12 Abs. 1, o
-Art. 12 Abs. 1, p
-Art. 12 Abs. 1, p
 
 Beschluss
 18.12.2002
@@ -1105,6 +1137,8 @@ Beschluss
 20.06.2007
 25.01.2012
 11.11.2015
+23.10.2019
+23.10.2019
 20.06.2007
 25.01.2012
 27.10.2004
@@ -1134,8 +1168,6 @@ Beschluss
 20.06.2007
 27.10.2004
 20.06.2007
-27.10.2004
-20.06.2007
 
 Inkrafttreten
 01.03.2003
@@ -1149,6 +1181,8 @@ Inkrafttreten
 01.09.2007
 01.04.2012
 01.01.2016
+01.01.2020
+01.01.2020
 01.09.2007
 01.04.2012
 01.01.2005
@@ -1178,8 +1212,6 @@ Inkrafttreten
 01.09.2007
 01.01.2005
 01.09.2007
-01.01.2005
-01.09.2007
 
 Änderung
 Erstfassung
@@ -1192,6 +1224,8 @@ eingefügt
 aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -1222,8 +1256,6 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-geändert
 
 BAG-Fundstelle
 03-15
@@ -1237,6 +1269,8 @@ BAG-Fundstelle
 07-75 | 07-94
 12-22 | 12-25
 15-95
+19-062
+19-062
 07-75 | 07-94
 12-22 | 12-25
 04-93 | 05-51
@@ -1266,11 +1300,11 @@ BAG-Fundstelle
 07-75 | 07-94
 04-93 | 05-51
 07-75 | 07-94
-04-93 | 05-51
-07-75 | 07-94
 
 13
 Element
+Art. 12 Abs. 1, p
+Art. 12 Abs. 1, p
 Art. 12 Abs. 1, q
 Art. 12 Abs. 1, q
 Art. 12 Abs. 1, r
@@ -1304,6 +1338,7 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 14 Abs. 2
 Art. 14 Abs. 2
@@ -1313,12 +1348,11 @@ Art. 14 Abs. 3
 Art. 14 Abs. 4
 Art. 14 Abs. 4
 Art. 14 Abs. 4
-Art. 14 Abs. 5
-Art. 14 Abs. 5
-Art. 15 Abs. 1
 
 215.321.5
 Beschluss
+27.10.2004
+20.06.2007
 27.10.2004
 20.06.2007
 27.10.2004
@@ -1352,6 +1386,7 @@ Beschluss
 25.01.2012
 17.10.2012
 21.10.2015
+23.10.2019
 27.10.2004
 20.06.2007
 14.10.2009
@@ -1361,11 +1396,10 @@ Beschluss
 27.10.2004
 20.06.2007
 21.10.2015
-20.06.2007
-21.10.2015
-27.10.2004
 
 Inkrafttreten
+01.01.2005
+01.09.2007
 01.01.2005
 01.09.2007
 01.01.2005
@@ -1399,6 +1433,7 @@ Inkrafttreten
 01.04.2012
 01.01.2013
 01.01.2016
+01.01.2020
 01.01.2005
 01.09.2007
 01.01.2010
@@ -1408,11 +1443,10 @@ Inkrafttreten
 01.01.2005
 01.09.2007
 01.01.2016
-01.09.2007
-01.01.2016
-01.01.2005
 
 Änderung
+eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1456,10 +1490,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 BAG-Fundstelle
+04-93 | 05-51
+07-75 | 07-94
 04-93 | 05-51
 07-75 | 07-94
 04-93 | 05-51
@@ -1493,6 +1527,7 @@ BAG-Fundstelle
 12-22 | 12-25
 12-86 | 13-4
 15-82
+19-062
 04-93 | 05-51
 07-75 | 07-94
 09-118 | 10-14
@@ -1502,12 +1537,15 @@ BAG-Fundstelle
 04-93 | 05-51
 07-75 | 07-94
 15-82
-07-75 | 07-94
-15-82
-04-93 | 05-51
 
 215.321.5
 Element
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+Art. 14 Abs. 5
+Art. 14 Abs. 5
+Art. 15 Abs. 1
+Art. 15 Abs. 1
 Art. 15 Abs. 1
 Art. 15 Abs. 1
 Art. 15 Abs. 2
@@ -1522,6 +1560,7 @@ Art. 15 Abs. 4
 Art. 15a
 Art. 15a
 Art. 15a
+Art. 15a Abs. 1
 Art. 16 Abs. 1
 Titel 3a
 Art. 16a
@@ -1542,11 +1581,19 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 2
 
 14
 Beschluss
+23.10.2019
+20.06.2007
+21.10.2015
+23.10.2019
+27.10.2004
 14.10.2009
 17.10.2012
+23.10.2019
 27.10.2004
 20.06.2007
 14.10.2009
@@ -1559,6 +1606,7 @@ Beschluss
 27.10.2004
 25.01.2012
 04.09.2013
+23.10.2019
 20.06.2007
 27.10.2004
 27.10.2004
@@ -1579,10 +1627,18 @@ Beschluss
 23.10.2013
 21.10.2015
 24.05.2017
+23.10.2019
+23.10.2019
 
 Inkrafttreten
+01.01.2020
+01.09.2007
+01.01.2016
+01.01.2020
+01.01.2005
 01.01.2010
 01.01.2013
+01.01.2020
 01.01.2005
 01.09.2007
 01.01.2010
@@ -1595,6 +1651,7 @@ Inkrafttreten
 01.01.2005
 01.04.2012
 01.01.2014
+01.01.2020
 01.09.2007
 01.01.2005
 01.01.2005
@@ -1615,10 +1672,18 @@ Inkrafttreten
 01.01.2014
 01.01.2016
 01.07.2017
+01.01.2020
+01.01.2020
 
 Änderung
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1632,11 +1697,14 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1653,8 +1721,14 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+19-062
+07-75 | 07-94
+15-82
+19-062
+04-93 | 05-51
 09-118 | 10-14
 12-86 | 13-4
+19-062
 04-93 | 05-51
 07-75 | 07-94
 09-118 | 10-14
@@ -1667,6 +1741,7 @@ BAG-Fundstelle
 04-93 | 05-51
 12-22 | 12-25
 13-72
+19-062
 07-75 | 07-94
 04-93 | 05-51
 04-93 | 05-51
@@ -1687,6 +1762,8 @@ BAG-Fundstelle
 13-85 | 14-13
 15-82
 17-026
+19-062
+19-069
 
 1
 
@@ -2054,7 +2131,7 @@ X X
 215.321.5-A2
 
 Anhang 2 zu Artikel 13
-(Stand 01.07.2017)
+(Stand 01.01.2020)
 
 Zuordnung der Benutzerprofile
 1.
@@ -2069,6 +2146,7 @@ Zuordnung der Benutzerprofile
 1.3.2
 1.4
 1.4.1
+1.5
 2.
 2.1
 2.2
@@ -2082,6 +2160,7 @@ Zuordnung der Benutzerprofile
 2.6
 2.7
 2.8
+2.9
 3.
 3.1
 3.2
@@ -2092,20 +2171,19 @@ Zuordnung der Benutzerprofile
 Profile
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
 Person, Behörde, Organ
-Volkswirtschaftsdirektion (VOL)
+Wirtschafts-, Energie- und Umweltdirektion (WEU)
 Amt für Landwirtschaft und Natur (LANAT)
-Abteilung Direktzahlungen (ADZ) sowie
-X
-GELAN Informatik
+Abteilung Direktzahlungen (ADZ) sowie GEX
+LAN Informatik
 Abteilung Strukturverbesserungen und ProX
 duktion (ASP) + Inforama
 Abteilung Naturförderung
 X
 Fischereiinspektorat
 X
-Amt für Wald (KAWA)
+Amt für Wald und Naturgefahren (AWN)
 X
-beco Berner Wirtschaft
+Amt für Wirtschaft (AWI)
 Geschäftsbereiche Standortförderung Kanton
 X
 Bern, Stab und Zentrale Dienste
@@ -2114,8 +2192,10 @@ X
 Generalsekretariat
 Rechtsabteilung
 X
-Justiz-, Gemeinde- und Kirchendirektion (JGK)
-Rechtsamt (RA JGK)
+Amt für Umwelt und Energie (AUE)
+X
+Direktion für Inneres und Justiz (DIJ)
+Rechtsamt (RA DIJ)
 X
 Amt für Gemeinden und Raumordnung (AGR)
 X
@@ -2129,18 +2209,19 @@ X
 Abteilung Verwertungen
 Betreibungsämter: Übrige Abteilungen
 X
-Handelsregisterämter (HRA) und Inspektorin
+Handelsregisteramt (HRA)
 X
-bzw. Inspektor
-Grundbuchämter (GBA) und GrundbuchinX
-spektorin bzw. Grundbuchinspektor
+Grundbuchämter (GBA)
+X
 Regierungsstatthalterämter (RSA)
 X
 Kindes- und Erwachsenenschutzbehörden
 X
 Notariatsinspektorat
 X
-Polizei- und Militärdirektion (POM)
+Amt für Geoinformation (AGI)
+X
+Sicherheitsdirektion (SID)
 Kantonspolizei (KAPO)
 X
 Amt für Bevölkerungsschutz, Sport und Militär
@@ -2208,17 +2289,16 @@ X
 Amt für Informatik und Organisation (KAIO)
 Abteilung IT-Management FIN (IMF), FachbeX
 reich Service Desk (SDK)
-Erziehungsdirektion (ERZ)
+Bildungs- und Kulturdirektion (BKD)
 Amt für Kultur (AK)
 Archäologischer Dienst des Kantons Bern
 X
 Kantonale Denkmalpflege
 X
-Bau-, Verkehrs- und Energiedirektion (BVE)
-Rechtsamt (RA BVE)
+Bau- und Verkehrsdirektion (BVD)
+Rechtsamt (RA BVD)
 X
-Amt für Geoinformation (AGI)
-X
+…
 Amt für Wasser und Abfall (AWA)
 Abteilungen Wassernutzung, Gewässerregulierung, Siedlungswasserwirtschaft, Betriebe
 X
@@ -2229,12 +2309,10 @@ Grundwasser und Altlasten
 Abteilung Interne Dienstleistungen
 Unterabteilung Rechtsdienst
 X
-Amt für Umweltkoordination und Energie
-X
-(AUE)
+…
 Tiefbauamt (TBA)
-Oberingenieurkreise I–IV, Abteilung NatioX
-nalstrassen Bau, Abteilung Nationalstrassen
+Oberingenieurkreise I–IV, Abteilung Nationalstrassen Bau, Abteilung Nationalstrassen
+X
 Betrieb
 Unterabteilung Landerwerb
 X
@@ -2259,8 +2337,7 @@ kassen und Versicherungen
 
 Profile
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
-1
-Gemeinde nach Art. 2 GG
+Gemeinde nach Art. 2 GG1
 Einwohnergemeinden
 Einwohnergemeinden, Bauverwaltung
 X
@@ -2278,15 +2355,14 @@ X
 Gemeindeverbände
 X
 11.
-Gebäudeversicherung Bern 2
+Gebäudeversicherung Bern2
 X
 Nachführungsgeometerinnen und Nach12.
 X
 führungsgeometer
-Im Notariatsregister des Kantons Bern
-13.
+Im Notariatsregister des Kantons Bern ein13.
 X
-eingetragene Notarinnen und Notare
+getragene Notarinnen und Notare
 14.
 Versorgungs- und Entsorgungswerke
 X

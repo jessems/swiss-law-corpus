@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/121150/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/202050/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -16,14 +16,14 @@ format: "pdf"
 Ordonnance
 concernant le système d'information sur les données relatives aux
 immeubles (Ordonnance GRUDIS)
-du 18.12.2002 (état au 01.07.2017)
+du 18.12.2002 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 27 à 30 de l’ordonnance du Conseil fédéral du 23 septembre
 2011 sur le registre foncier (ORF)1), les articles 25, 34 et 36 de l'ordonnance du
 Conseil fédéral du 18 novembre 1992 sur la mensuration officielle (OMO) 2), l'article 46, alinéa 2, lettre c de la loi du 15 janvier 1996 sur la mensuration officielle (LMO)3), et les articles 155 et 215 de la loi du 21 mai 2000 sur les impôts
 (LI)4),
-sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques, de la Direction des finances et de la Direction des travaux publics, des transports et de l'énergie, *
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques, de la Direction des finances et de la Direction des tra vaux publics, des transports et de l'énergie, *
 arrête:
 
 1 Dispositions générales
@@ -83,11 +83,12 @@ Le maître des données de l'Evaluation officielle et de la Gestion centrale des
 personnes est la Direction des finances.
 2
 
-Les maîtres des autres géodonnées sont les communes ou la Direction des
-travaux publics, des transports et de l'énergie. *
+Les maîtres des autres géodonnées sont les communes ou la Direction de
+l'intérieur et de la justice. *
 3
 
-Le maître des données du registre foncier est la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
+Le maître des données du registre foncier est la Direction de l'intérieur et de
+la justice. *
 Art. 5
 Responsabilité
 1
@@ -106,17 +107,7 @@ Art. 6 *
 Art. 7 *
 1
 GRUDIS reprend les données indiquées à l'annexe 1.
-Art. 8 *
-
-…
-
-Art. 9 *
-
-…
-
-Art. 10 *
-
-…
+Art. 8–10 * …
 
 1)
 2)
@@ -228,18 +219,18 @@ RS 831.40
 t*
 
 la fixation et le versement de prestations au sens de la loi du 27 novembre 2008 portant introduction de la loi fédérale sur les prestations
-complémentaires à l’AVS et à l’AI (LiLPC)2),
+complémentaires à l’AVS et à l’AI (LiLPC)1),
 u * la réception d’actes concernant des immeubles bernois par des notaires
 inscrits au registre des notaires du canton de Berne,
 v * l’accomplissement des tâches de gestion du patrimoine prévues par le
 droit de la protection de l’enfant et de l’adulte, conformément au Code civil
-suisse (CCS)3), à la loi du 1er février 2012 sur la protection de l’enfant et
-de l’adulte (LPEA)4) et à l’ordonnance du Conseil fédéral du 4 juillet 2012
+suisse (CCS)2), à la loi du 1er février 2012 sur la protection de l’enfant et
+de l’adulte (LPEA)3) et à l’ordonnance du Conseil fédéral du 4 juillet 2012
 sur la gestion du patrimoine dans le cadre d’une curatelle ou d’une tutelle
-(OGPCT)5),
+(OGPCT)4),
 w * l’accomplissement du mandat d’examen et de conseil du Contrôle des finances défini aux articles 15 à 17 de la loi cantonale du 1 er décembre
-1999 sur le Contrôle des finances (LCCF)6).
-x * l’exécution de la loi fédérale du 4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP) 7) et de la loi du 7 février 1978 concernant l’amélioration de l’offre de logements8).
+1999 sur le Contrôle des finances (LCCF)5).
+x * l’exécution de la loi fédérale du 4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP) 6) et de la loi du 7 février 1978 concernant l’amélioration de l’offre de logements 7).
 2
 Les autorités du canton et des communes dont l’activité n’est pas mentionnée
 à l’alinéa 1 peuvent demander l’attribution du profil d’utilisateur 11 (annexe 1). *
@@ -261,13 +252,13 @@ techniques. *
 Un profil individuel est établi pour les tiers au sens de l’article 11b, qui ne
 donne accès qu’aux données directement nécessaires à la réalisation du but
 invoqué. *
+1)
 2)
 3)
 4)
 5)
 6)
 7)
-8)
 
 RSB 841.31
 RS 210
@@ -296,9 +287,9 @@ Art. 14
 Octroi et administration des droits d’accès des collaborateurs et
 collaboratrices *
 1
-Les autorités au sens de l’article 2, alinéa 2 ainsi que les tiers au sens des articles 11a et 11b demandent l’accès à GRUDIS pour leurs collaborateurs et collaboratrices à l’Office de gestion et de surveillance, ou à l’Office de l’information
-géographique. La demande doit porter la signature de l’autorité requérante ou
-du tiers, ainsi que du collaborateur ou de la collaboratrice. *
+Les autorités au sens de l’article 2, alinéa 2 ainsi que les tiers au sens des articles 11a et 11b demandent l’accès à GRUDIS pour leurs collaborateurs et collaboratrices à l’Office de l’information géographique. La demande doit porter la
+signature de l’autorité requérante ou du tiers, ainsi que du collaborateur ou de
+la collaboratrice. *
 2
 
 L’office compétent au sens de l’alinéa 1 examine la demande et attribue le
@@ -311,11 +302,10 @@ radiation. *
 4
 
 Les opérations techniques de validation des profils d'utilisateurs accordés et
-de radiation dans l'administration des utilisateurs ressortissent à l'Office de
-gestion et de surveillance. *
+de radiation dans l'administration des utilisateurs ressortissent à l'Office de l'information géographique. *
 5
 
-L’Office de gestion et de surveillance tient un répertoire qui renseigne en tout
+L’Office de l'information géographique tient un répertoire qui renseigne en tout
 temps sur les utilisateurs et utilisatrices ainsi que sur leurs profils. Les données
 des anciens utilisateurs et utilisatrices sont conservées pendant au moins deux
 ans. *
@@ -323,7 +313,7 @@ Art. 15
 Décision
 1
 Si des autorités au sens de l’article 2, alinéa 2, lettres b à d ou des tiers au
-sens des articles 11a et 11b déposent pour la première fois une demande d’octroi de droit d’accès pour leurs collaborateurs et collaboratrices, l’Office de gestion et de surveillance rend une décision. *
+sens des articles 11a et 11b déposent pour la première fois une demande d’octroi de droit d’accès pour leurs collaborateurs et collaboratrices, l’Office de l'information géographique rend une décision. *
 
 7
 
@@ -335,19 +325,15 @@ La décision mentionne au moins la base légale applicable, l’utilisation qui
 sera faite des données, les profils d’utilisateur attribués aux collaborateurs et
 collaboratrices de l’autorité requérante ainsi que l’émolument au sens de l’article 18. Elle fait en outre référence aux devoirs ayant trait à l’organisation et
 aux conséquences d’une utilisation abusive des données. Pour le reste, la procédure et la protection juridique sont régies par la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1). *
-3
-
-…*
-
-4
+3–4
 
 …*
 
 Art. 15a * Renonciation aux droits d’accès
 1
 Les autorités requérantes ou les tiers au sens de l’article 14, alinéa 1 peuvent
-renoncer en tout temps aux droits d’accès qui leur sont attribués. La renoncia tion doit être annoncée par écrit pour la fin d’un mois, moyennant un préavis de
-trois mois, à l’Office de gestion et de surveillance.
+renoncer en tout temps aux droits d’accès qui leur sont attribués. La renonciation doit être annoncée par écrit pour la fin d’un mois, moyennant un préavis de
+trois mois, à l’Office de l'information géographique. *
 Art. 16
 Enregistrement des accès
 1
@@ -901,6 +887,14 @@ Décision
 11.11.2015
 11.11.2015
 24.05.2017
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 
 215.321.5
 Entrée en vigueur
@@ -940,6 +934,14 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.07.2017
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -983,6 +985,14 @@ Annexe 2
 Art. 4 al. 2
 Annexe 1
 Annexe 2
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 14 al. 1
+Art. 14 al. 4
+Art. 14 al. 5
+Art. 15 al. 1
+Art. 15a al. 1
+Annexe 2
 
 modifié
 modifié
@@ -1019,6 +1029,14 @@ modifié
 Contenu modifié
 modifié
 Contenu modifié
+Contenu modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 Contenu modifié
 
 12-22 | 12-25
@@ -1057,10 +1075,38 @@ Contenu modifié
 15-95
 15-95
 17-026
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
 
 215.321.5
+Décision
+23.10.2019
 
 12
+Entrée en vigueur
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Annexe 2
+
+Contenu modifié
+
+19-069
+
+13
+
+215.321.5
 
 Tableau des modifications par disposition
 Elément
@@ -1078,6 +1124,8 @@ Art. 2 al. 3
 Art. 3
 Art. 3
 Art. 4 al. 2
+Art. 4 al. 2
+Art. 4 al. 3
 Art. 6
 Art. 6
 Art. 7
@@ -1106,8 +1154,6 @@ Art. 12 al. 1, m
 Art. 12 al. 1, n
 Art. 12 al. 1, n
 Art. 12 al. 1, o
-Art. 12 al. 1, o
-Art. 12 al. 1, p
 
 18.12.2002
 25.01.2012
@@ -1120,6 +1166,8 @@ Art. 12 al. 1, p
 20.06.2007
 25.01.2012
 11.11.2015
+23.10.2019
+23.10.2019
 20.06.2007
 25.01.2012
 27.10.2004
@@ -1148,8 +1196,6 @@ Art. 12 al. 1, p
 27.10.2004
 20.06.2007
 27.10.2004
-20.06.2007
-27.10.2004
 
 Entrée en vigueur
 01.03.2003
@@ -1163,6 +1209,8 @@ Entrée en vigueur
 01.09.2007
 01.04.2012
 01.01.2016
+01.01.2020
+01.01.2020
 01.09.2007
 01.04.2012
 01.01.2005
@@ -1191,8 +1239,6 @@ Entrée en vigueur
 01.01.2005
 01.09.2007
 01.01.2005
-01.09.2007
-01.01.2005
 
 Modification
 
@@ -1208,6 +1254,8 @@ introduit
 abrogé
 modifié
 abrogé
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -1237,8 +1285,6 @@ modifié
 introduit
 modifié
 introduit
-modifié
-introduit
 
 03-15
 12-22 | 12-25
@@ -1251,6 +1297,8 @@ introduit
 07-75 | 07-94
 12-22 | 12-25
 15-95
+19-062
+19-062
 07-75 | 07-94
 12-22 | 12-25
 04-93 | 05-51
@@ -1279,17 +1327,17 @@ introduit
 04-93 | 05-51
 07-75 | 07-94
 04-93 | 05-51
-07-75 | 07-94
-04-93 | 05-51
-
-13
 
 215.321.5
+
+14
 
 Elément
 
 Décision
 
+Art. 12 al. 1, o
+Art. 12 al. 1, p
 Art. 12 al. 1, p
 Art. 12 al. 1, q
 Art. 12 al. 1, q
@@ -1324,6 +1372,7 @@ Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
+Art. 14 al. 1
 Art. 14 al. 2
 Art. 14 al. 2
 Art. 14 al. 2
@@ -1331,10 +1380,9 @@ Art. 14 al. 2
 Art. 14 al. 3
 Art. 14 al. 3
 Art. 14 al. 4
-Art. 14 al. 4
-Art. 14 al. 4
-Art. 14 al. 5
 
+20.06.2007
+27.10.2004
 20.06.2007
 27.10.2004
 20.06.2007
@@ -1369,6 +1417,7 @@ Art. 14 al. 5
 25.01.2012
 17.10.2012
 21.10.2015
+23.10.2019
 27.10.2004
 20.06.2007
 14.10.2009
@@ -1376,11 +1425,10 @@ Art. 14 al. 5
 27.10.2004
 17.10.2012
 27.10.2004
-20.06.2007
-21.10.2015
-20.06.2007
 
 Entrée en vigueur
+01.09.2007
+01.01.2005
 01.09.2007
 01.01.2005
 01.09.2007
@@ -1415,6 +1463,7 @@ Entrée en vigueur
 01.04.2012
 01.01.2013
 01.01.2016
+01.01.2020
 01.01.2005
 01.09.2007
 01.01.2010
@@ -1422,14 +1471,13 @@ Entrée en vigueur
 01.01.2005
 01.01.2013
 01.01.2005
-01.09.2007
-01.01.2016
-01.09.2007
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
 modifié
 introduit
 modifié
@@ -1472,9 +1520,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
+07-75 | 07-94
+04-93 | 05-51
 07-75 | 07-94
 04-93 | 05-51
 07-75 | 07-94
@@ -1509,6 +1557,7 @@ modifié
 12-22 | 12-25
 12-86 | 13-4
 15-82
+19-062
 04-93 | 05-51
 07-75 | 07-94
 09-118 | 10-14
@@ -1516,22 +1565,25 @@ modifié
 04-93 | 05-51
 12-86 | 13-4
 04-93 | 05-51
-07-75 | 07-94
-15-82
-07-75 | 07-94
+
+15
 
 215.321.5
-
-14
 
 Elément
 
 Décision
 
+Art. 14 al. 4
+Art. 14 al. 4
+Art. 14 al. 4
+Art. 14 al. 5
+Art. 14 al. 5
 Art. 14 al. 5
 Art. 15 al. 1
 Art. 15 al. 1
 Art. 15 al. 1
+Art. 15 al. 1
 Art. 15 al. 2
 Art. 15 al. 2
 Art. 15 al. 2
@@ -1544,6 +1596,7 @@ Art. 15 al. 4
 Art. 15a
 Art. 15a
 Art. 15a
+Art. 15a al. 1
 Art. 16 al. 1
 Titre 3a
 Art. 16a
@@ -1564,11 +1617,18 @@ Annexe 2
 Annexe 2
 Annexe 2
 Annexe 2
+Annexe 2
 
+20.06.2007
 21.10.2015
+23.10.2019
+20.06.2007
+21.10.2015
+23.10.2019
 27.10.2004
 14.10.2009
 17.10.2012
+23.10.2019
 27.10.2004
 20.06.2007
 14.10.2009
@@ -1581,6 +1641,7 @@ Annexe 2
 27.10.2004
 25.01.2012
 04.09.2013
+23.10.2019
 20.06.2007
 27.10.2004
 27.10.2004
@@ -1601,12 +1662,19 @@ Annexe 2
 23.10.2013
 21.10.2015
 24.05.2017
+23.10.2019
 
 Entrée en vigueur
+01.09.2007
 01.01.2016
+01.01.2020
+01.09.2007
+01.01.2016
+01.01.2020
 01.01.2005
 01.01.2010
 01.01.2013
+01.01.2020
 01.01.2005
 01.09.2007
 01.01.2010
@@ -1619,6 +1687,7 @@ Entrée en vigueur
 01.01.2005
 01.04.2012
 01.01.2014
+01.01.2020
 01.09.2007
 01.01.2005
 01.01.2005
@@ -1639,6 +1708,7 @@ Entrée en vigueur
 01.01.2014
 01.01.2016
 01.07.2017
+01.01.2020
 
 Modification
 
@@ -1648,6 +1718,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1661,11 +1737,13 @@ introduit
 abrogé
 introduit
 modifié
+modifié
 introduit
 introduit
 modifié
 introduit
 introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -1681,10 +1759,16 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+07-75 | 07-94
 15-82
+19-062
+07-75 | 07-94
+15-82
+19-062
 04-93 | 05-51
 09-118 | 10-14
 12-86 | 13-4
+19-062
 04-93 | 05-51
 07-75 | 07-94
 09-118 | 10-14
@@ -1697,6 +1781,7 @@ Contenu modifié
 04-93 | 05-51
 12-22 | 12-25
 13-72
+19-062
 07-75 | 07-94
 04-93 | 05-51
 04-93 | 05-51
@@ -1717,6 +1802,30 @@ Contenu modifié
 13-85 | 14-13
 15-82
 17-026
+19-062
+
+215.321.5
+
+16
+
+Elément
+
+Décision
+
+Annexe 2
+
+23.10.2019
+
+Entrée en vigueur
+01.01.2020
+
+Modification
+
+Référence ROB
+
+Contenu modifié
+
+19-069
 
 1
 
@@ -2090,7 +2199,7 @@ X X
 215.321.5-A2
 
 Annexe 2 à l'article 13
-(état au 01.07.2017)
+(état au 01.01.2020)
 
 Attribution des profils des utilisateurs
 1.
@@ -2105,6 +2214,7 @@ Attribution des profils des utilisateurs
 1.3.2
 1.4
 1.4.1
+1.5
 2.
 2.1
 2.2
@@ -2118,13 +2228,12 @@ Attribution des profils des utilisateurs
 2.6
 2.7
 2.8
-3.
-3.1
+2.9
 
 Profils
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
 Unités d'organisation
-Direction de l'économie publique (ECO)
+Direction de l'économie, de l’énergie et de l’environnement (DEEE)
 Office de l'agriculture et de la nature
 (OAN)
 Service des paiements directs (SPD) et
@@ -2137,9 +2246,10 @@ Service de promotion de la nature (SPN)
 X
 Inspection de la pêche
 X
-Office des forêts (OFOR)
+Office des forêts et des dangers naturels
 X
-Office de l'économie bernoise (beco)
+(OFDN)
+Office de l'économie (OEC)
 Secteurs Promotion économique du
 canton de Berne, état-major et services
 X
@@ -2149,8 +2259,11 @@ X
 Secrétariat général
 Service juridique
 X
-Direction de la justice, des affaires communales et des affaires ecclésiastiques (JCE)
-Office juridique (OJ JCE)
+Office de l’environnement et de l’énergie
+X
+(OEE)
+Direction de l’intérieur et de la justice (DIJ)
+Office juridique (OJ DIJ)
 X
 Office des affaires communales et de
 X
@@ -2166,12 +2279,10 @@ X
 l'agence et Service des réalisations
 Offices des poursuites: autres services
 X
-Office du registre du commerce et
+Office du registre du commerce
 X
-inspecteur ou inspectrice
-Bureaux du registre foncier et inspecteur
+Bureaux du registre foncier
 X
-ou inspectrice du registre foncier
 Préfectures
 X
 Autorités de protection de l'enfant et de
@@ -2179,12 +2290,13 @@ X
 l'adulte
 Service d’inspection du notariat
 X
-Direction de la police et des affaires militaires (POM)
-Police cantonale (POCA)
+Office de l'information géographique
 X
+(OIG)
 
 2
-
+3.
+3.1
 3.2
 4.
 4.1
@@ -2216,11 +2328,13 @@ X
 6.5
 6.5.1
 6.5.1.1
-6.5.2
 
 215.321.5-A2
 Profils
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
+Direction de la sécurité (DSE)
+Police cantonale (POCA)
+X
 Office de la sécurité civile, du sport et
 X
 des affaires militaires (OSSM)
@@ -2247,48 +2361,41 @@ X
 rente
 Office d'informatique et d'organisation
 (OIO)
-Section Pilotage IT FIN (IMF), sousX
-domaine Service Desk (SDK)
-Direction de l'instruction publique (INS)
+Section Pilotage IT FIN (IMF), sous-doX
+maine Service Desk (SDK)
+Direction de l'instruction publique et de la culture (INC)
 Office de la culture (OC)
 Service archéologique
 X
-Service cantonal des monuments
+Service cantonal des monuments histoX
+riques
+Direction des travaux publics et des transports (DTT)
+Office juridique (OJ DTT)
 X
-historiques
-Direction des travaux publics, des transports et de l'énergie (TTE)
-Office juridique (OJ TTE)
-X
-Office de l'information géographique
-X
-(OIG)
+…
 Office des eaux et des déchets (OED)
-Divisions Utilisation des eaux, Régulation des eaux, Gestion des eaux urbaines, Entreprises et gestion des
-X
-déchets, Laboratoire de la protection
-des eaux et du sol
+Divisions Utilisation des eaux, Régulation des eaux, Gestion des eaux urbaines, Entreprises et gestion des déX
+chets, Laboratoire de la protection des
+eaux et du sol
 Section Citernes et service des sinistres,
 X
 Eaux souterraines et sites pollués
 Division Services internes
 Service juridique
 X
-Office de la coordination environnemenX
-tale et de l'énergie (OCEE)
+…
 Office des ponts et chaussées (OPC)
 Arrondissements d'ingénieur en chef I à
 IV, Section Routes nationales construcX
 tion, Section Routes nationales exploitation
 Division Acquisition de terrains
 X
-Centre de prestations, sans la Division
-X
-Support
 
 3
 
 215.321.5-A2
 
+6.5.2
 6.6
 6.6.1
 6.7
@@ -2316,13 +2423,14 @@ Support
 15.7
 15.8
 16.
-16.1
-16.2
 
 1
 
 Profils
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
+Centre de prestations, sans la Division
+X
+Support
 Office des immeubles et des constructions (OIC)
 Services généraux, développement du
 portfolio, gestion des projets de consX
@@ -2338,7 +2446,8 @@ de Berne (CCB)
 Banques au sens de l'article 3 LB,
 X
 caisses de pension et assurances
-Communes au sens de l'article 2 LCo 1
+1
+Communes au sens de l'article 2 LCo
 Communes municipales
 Communes municipales, administrations
 X
@@ -2358,9 +2467,8 @@ Assurance immobilière Berne
 X
 Géomètres conservateurs et géoX
 mètres conservatrices
-Notaires inscrits au registre des
-X
-notaires du canton de Berne
+Notaires inscrits au registre des noX
+taires du canton de Berne
 Centrales d'approvisionnement et
 centres d'élimination des déchets
 X
@@ -2372,9 +2480,8 @@ Tribunal administratif
 X
 Ministère public
 X
-Commission des recours en matière
-X
-fiscale
+Commission des recours en matière fisX
+cale
 Commissions d'estimation en matière
 X
 d'expropriation
@@ -2385,27 +2492,28 @@ X
 Autorités régionales de conciliation
 X
 Autorités de la Confédération
-Autorités judiciaires de la Confédération
-X
-Office fédéral des routes (OFROU)
-X
 
 Loi du 16 mars 1998 sur les communes (LCo; RSB 170.11)
 
 4
+16.1
+16.2
 16.3
 16.4
 16.5
 
 215.321.5-A2
 Profils
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
+Autorités judiciaires de la Confédération
+X
+Office fédéral des routes (OFROU)
+X
 Armasuisse
+X
 Office fédéral des constructions et de la
+X
 logistique (OFCL)
 Inspection fédérale des installations à
+X
 courant fort (ESTI)
-
-1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
-X
-X
-X
