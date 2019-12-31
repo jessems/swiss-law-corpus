@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "821.1"
 title: "Verordnung über Kosten und Entschädigungen im Verwaltungsverfahren"
 lang: "de"
-version: "1991-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/821.1/versions/1095/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/821.1/versions/2850/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14304"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Kosten und Entschädigungen im Verwaltungsverfahren (Verwalt
 
 (VGV)
 
-vom 27.04.1971 (Stand 14.05.1991)
+vom 27.04.1971 (Stand 01.01.2020)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -34,7 +34,7 @@ als Verordnung:[^2]
 <sup>1</sup> Diese Verordnung findet keine Anwendung auf:
 
 - 1.\* …
-- 2.\* die gemäss der Gesetzgebung über das Halten von Hunden, das Wirtschaftswesen, den Viehhandel, das Salzregal, die Jagd und die Fischerei erhobenen Taxen;[^4]
+- 2.\* die gemäss der Gesetzgebung über das Wirtschaftswesen, das Salzregal, die Jagd und die Fischerei erhobenen Taxen;[^4]
 - 3. die Wasserrechtszinsen[^5], die Konzessions- und Wasserrechtskatastergebühren[^6] sowie die Bergbauabgaben;[^7]
 - 4. die Sozialversicherungsbeiträge;
 - 5. die Gebühren für die Benützung öffentlicher Sachen und Einrichtungen (Strassen, Schulen, Krankenanstalten, Kantonales Laboratorium, Grundbuchvermessung, Kaminfegerdienst, Brückenwaagen usw.) und für die Abnahme von Prüfungen vor staatlichen Kommissionen und an öffentlichen Schulen und Lehranstalten;
@@ -143,6 +143,7 @@ nGS 7, 568
 | Erlass | Grunderlass | 7, 568 | 27.04.1971 | 27.04.1971 |
 | Art. 2, Abs. 1, 1. | aufgehoben | 26–69 | 14.05.1991 | *keine Angabe* |
 | Art. 2, Abs. 1, 2. | geändert | 21–23 | 21.01.1986 | *keine Angabe* |
+| Art. 2, Abs. 1, 2. | geändert | 2019-089 | 03.12.2019 | 01.01.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -151,11 +152,12 @@ nGS 7, 568
 | 27.04.1971 | 27.04.1971 | Erlass | Grunderlass | 7, 568 |
 | 21.01.1986 | *keine Angabe* | Art. 2, Abs. 1, 2. | geändert | 21–23 |
 | 14.05.1991 | *keine Angabe* | Art. 2, Abs. 1, 1. | aufgehoben | 26–69 |
+| 03.12.2019 | 01.01.2020 | Art. 2, Abs. 1, 2. | geändert | 2019-089 |
 
 [^1]: sGS 951.1.
 [^2]: Abgekürzt VGV. nGS 7, 568. In Vollzug ab 1. Mai 1971.
 [^3]: Siehe systematisches Register 1985, S. 74.
-[^4]: Siehe HG, sGS 456.1; Art. 23 WGG, sGS 552.4; Art. 57 ff. GWG, sGS 553.1; § 15 des G über die Beteiligung des Kantons an der interkantonalen Übereinkunft betreffend die Ausübung des Viehhandels, sGS 641.3; Art. 19 VetG, sGS 643.1; Art. 4 des G über das Salzregal, sGS 851.1; Art. 15 JG, sGS 853.1; Taxtarif für die Fischerei, sGS 854.2.
+[^4]: Siehe Art. 4 des G über das Salzregal, sGS 851.1; Taxtarif für die Fischerei, sGS 854.2.
 [^5]: Siehe Art. 34 ff. GNG, sGS 751.1, und Art. 9 ff. der VV zum GNG, sGS 751.11.
 [^6]: Siehe Art. 40 GNG, sGS 751.1, und Art. 11 der VV zum GNG, sGS 751.11.
 [^7]: Siehe Art. 15 des G über den Bergbau, sGS 852.1.
