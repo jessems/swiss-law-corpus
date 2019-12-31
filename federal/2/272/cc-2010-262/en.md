@@ -4,8 +4,8 @@ sr: "272"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20180101-en-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20200101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
