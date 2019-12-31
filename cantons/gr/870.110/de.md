@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/40972/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/40974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zum Bundesgesetz
 über den Strassenverkehr (RVzEGzSVG)
-Vom 8. Dezember 2008 (Stand 1. Januar 2018)
+Vom 8. Dezember 2008 (Stand 1. Januar 2020)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 8. Dezember 2008
@@ -47,7 +47,7 @@ Das Departement für Justiz, Sicherheit und Gesundheit ist zuständige Behörde 
 die: *
 a)
 Bewilligung von allen motorsportlichen Veranstaltungen und von radsportlichen Veranstaltungen überregionaler Bedeutung im Sinne von Artikel 52
-Strassenverkehrsgesetz 1);
+Strassenverkehrsgesetz1);
 b) * Anordnung von sämtlichen Geschwindigkeitsbeschränkungen gemäss Artikel 32 Strassenverkehrsgesetz auf allen Strassen des Kantonsgebietes, welche
 nicht in die Zuständigkeit der Regierung fallen.
 Art. 3
@@ -193,7 +193,7 @@ Für die Berechnung der Verkehrssteuer ist das Kalenderjahr massgebend.
 Sie wird ab Gültigkeitsdatum des Versicherungsnachweises oder ab Aushändigungs- beziehungsweise Zustelldatum der Kontrollschilder erhoben und jeweils bis
 Ende des Kalenderjahres berechnet.
 3
-Sie beträgt 100 Prozent für 365 Tage und reduziert sich bei kürzerer Immatrikulati onsdauer des Fahrzeugs um ein Dreihundertfünfundsechzigstel pro Tag.
+Sie beträgt 100 Prozent für 365 Tage und reduziert sich bei kürzerer Immatrikulationsdauer des Fahrzeugs um ein Dreihundertfünfundsechzigstel pro Tag.
 4
 Bei Fahrzeugwechsel wird der Tag der Umschreibung dem neuen Fahrzeug belastet.
 
@@ -281,17 +281,16 @@ EGzSVG1) der Staatsanwaltschaft.
 Anzeigen wegen Übertretungen der örtlichen Verkehrsregelung sind der Gemeinde
 einzureichen, soweit diese gemäss kantonaler Einführungsgesetzgebung zur Schweizerischen Strafprozessordnung2) für die Verfolgung und Beurteilung zuständig ist. *
 Art. 20 *
-Ordnungsbussenverfahren
+Ordnungsbussenverfahren nach Bundesrecht *
 1
-Ordnungsbussen dürfen von der ermächtigten Gemeinden nur erhoben werden,
-wenn der Sachverhalt rechtlich und sachlich klar ist und die fehlbare Person mit der
-direkten Erhebung der Busse einverstanden ist.
+…*
 2
 Die Kantonspolizei gibt den ermächtigten Gemeinden für die Erhebung von Bussen auf der Stelle Quittungen für Ordnungsbussen und Bedenkfristformulare gemäss
 den bundesrechtlichen Vorgaben ab.
 3
 Mit der Ermächtigung legt das Department insbesondere die Regelung hinsichtlich
 Inkasso und administrativem Ablauf fest.
+
 1)
 2)
 
@@ -336,6 +335,8 @@ Beschluss
 19.12.2017
 19.12.2017
 19.12.2017
+10.12.2019
+10.12.2019
 
 8
 
@@ -353,6 +354,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -368,6 +371,8 @@ Art. 15 Abs. 1, b)
 Art. 1 Abs. 2
 Art. 2 Abs. 1
 Art. 2 Abs. 1, b)
+Art. 20
+Art. 20 Abs. 1
 
 Änderung
 Erstfassung
@@ -383,6 +388,8 @@ geändert
 eingefügt
 geändert
 geändert
+Titel geändert
+aufgehoben
 
 AGS Fundstelle
 2010, 4817
@@ -393,6 +400,8 @@ AGS Fundstelle
 2017-048
 2017-048
 2017-048
+2019-030
+2019-030
 
 870.110
 
@@ -411,6 +420,8 @@ Art. 15 Abs. 1, b)
 Art. 16 Abs. 1, b)
 Art. 19 Abs. 3
 Art. 20
+Art. 20
+Art. 20 Abs. 1
 
 Beschluss
 08.12.2008
@@ -426,6 +437,8 @@ Beschluss
 09.09.2014
 21.12.2010
 21.12.2010
+10.12.2019
+10.12.2019
 
 Inkrafttreten
 01.01.2009
@@ -441,6 +454,8 @@ Inkrafttreten
 01.10.2014
 01.01.2011
 01.01.2011
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
@@ -456,6 +471,8 @@ geändert
 geändert
 geändert
 totalrevidiert
+Titel geändert
+aufgehoben
 
 AGS Fundstelle
 2017-048
@@ -466,5 +483,7 @@ AGS Fundstelle
 2016-022
 2010, 4817
 2010, 4817
+2019-030
+2019-030
 
 9
