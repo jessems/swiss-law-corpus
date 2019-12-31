@@ -4,8 +4,8 @@ sr: "916.151.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/121"
 title: "Verordnung des WBF vom 7. Dezember 1998 über Vermehrungsmaterial von Ackerpflanzen-, Futterpflanzen- und Gemüsearten (WBF-Vermehrungsmaterialverordnung Acker- und Futterpflanzen)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/121/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-121-20180101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/121/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-121-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Futterpflanzen- sowie Gemüsearten1
 916.151.1
 
 (Saat- und Pflanzgut-Verordnung des WBF)
-vom 7. Dezember 1998 (Stand am 1. Januar 2018)
+vom 7. Dezember 1998 (Stand am 1. Januar 2020)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)2,
 gestützt auf die Artikel 4, 10 Absatz 3, 11 Absatz 2, 12 Absätze 2 und 3, 13,
@@ -1104,25 +1104,27 @@ Art. 24
 
 Anerkennung von Saatgutposten
 
-1 Ein Saatgutposten wird durch das Bundesamt anerkannt, wenn:
-
-a.54 er von einem Vermehrungsbestand stammt, der in der offiziellen Feldbesichtigung den im Anhang 3 festgelegten Anforderungen genügte; und
-b.
-
-gemäss der Kontrolle eines offiziellen Musters den Anforderungen nach Anhang 4 für die betroffene Kategorie entspricht.
-
-2 Die offiziellen Muster werden unmittelbar nach beendeter Reinigung der einzelnen
-
-Posten durch eine vom Bundesamt zugelassene Person gezogen und an das offizielle
-Laboratorium geschickt. Die Vermehrungsorganisationen behalten während mindes-
+1 Ein Saatgutposten wird durch das Bundesamt anerkannt, wenn er:
 
 53
 54
 
+a.
+
+von einem Vermehrungsbestand stammt, der in der offiziellen Feldbesichtigung die Anforderungen nach Anhang 3 erfüllt hat;
+
+b.
+
+gemäss der Kontrolle eines offiziellen Musters die Anforderungen nach Anhang 4 für die betroffene Kategorie erfüllt; und
+
+c.
+
+die Anforderungen der Verordnung des WBF und des UVEK vom 14. November 201954 zur Pflanzengesundheitsverordnung in Bezug auf besonders
+gefährliche Schadorganismen, insbesondere in Bezug auf die Schwellenwer-
+
 Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2763).
-Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2763).
+SR 916.201
 
 15
 
@@ -1130,12 +1132,16 @@ Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 20
 
 Landwirtschaftliche Produktion
 
-tens einem Jahr ein Doppel von jedem offiziellen Muster. Die Posten- und Mustergrössen sind in Anhang 4 festgelegt.
+te und die Massnahmen gegen das Auftreten von geregelten NichtQuarantäneorganismen erfüllt.55
+2 Die offiziellen Muster werden unmittelbar nach beendeter Reinigung der einzelnen
+
+Posten durch eine vom Bundesamt zugelassene Person gezogen und an das offizielle
+Laboratorium geschickt. Die Vermehrungsorganisationen behalten während mindestens einem Jahr ein Doppel von jedem offiziellen Muster. Die Posten- und Mustergrössen sind in Anhang 4 festgelegt.
 3 Abgewiesene Posten können nach einer zusätzlichen Aufbereitung (Trocknung,
 
 Nachreinigung usw.) erneut zur Anerkennung vorgelegt werden. Zu diesem Zweck
 muss ein neues offizielles Muster gezogen werden.
-4 …55
+4 …56
 5 Das Bundesamt kann aufgrund einer Musteruntersuchung ungereinigte Posten pro-
 
 visorisch anerkennen und ihr Inverkehrbringen bis zum ersten Abnehmer bewilligen.
@@ -1143,37 +1149,34 @@ Die Vermehrungsorganisationen sind verpflichtet, auf Verlangen des Bundesamtes
 eine Liste mit Name und Adresse des ersten Abnehmers zur Verfügung zu stellen.
 Ein offizielles Muster wird sofort nach der Aufbereitung des Postens gezogen und
 an ein offizielles Labor gesandt. Das Inverkehrbringen muss sofort gestoppt werden,
-wenn das offizielle Muster gemäss den Ergebnissen der Untersuchung den in Anhang 4 festgelegten Anforderungen nicht entspricht.56
+wenn das offizielle Muster gemäss den Ergebnissen der Untersuchung den in Anhang 4 festgelegten Anforderungen nicht entspricht.57
 6 In Abweichung von Absatz 1 und von Artikel 20 Buchstabe f kann auch Prebasis-
 
 und Basissaatgut anerkannt werden, dessen Keimfähigkeit den in Anhang 4 festgelegten Anforderungen nicht entspricht. Der Lieferant deklariert die Keimfähigkeit
 des Postens auf einer zusätzlichen Etikette, die seinen Namen und seine Adresse
-enthält.57
+enthält.58
 7 Wird ein Posten aufgrund der offiziellen Laborkontrolle abgewiesen, so kann der
 
-Produzent innerhalb von 30 Tagen schriftlich beim Bundesamt Einsprache erheben.58
+Produzent innerhalb von 30 Tagen schriftlich beim Bundesamt Einsprache erheben.59
 Art. 25
 
 Verpackungen, Verschliessung, Etikettierung
 
 1 Die Verpackungen werden durch eine zugelassene Person unter der Verantwortung
 
-der Reinigungsstellen oder durch eine zugelassene Aufbereitungsorganisation offiziell verschlossen.59
-2 Die Befestigung der offiziellen Etiketten erfolgt durch eine zugelassene Person
-unter der Verantwortung der Vermehrungsorganisation. Diese führt laufend über die
-Verpackung Buch.
-3 Das Bundesamt kann zulassen, dass die offizielle Etikette am Verpackungsort
+der Reinigungsstellen oder durch eine zugelassene Aufbereitungsorganisation offiziell verschlossen.60
 
-gedruckt wird. Es legt Bedingungen für den Druck fest. Es erkennt vorher die Übereinstimmung der Etikette mit den Bestimmungen dieser Verordnung an und kann
-verlangen, dass die Etikettennummer unter seiner Aufsicht vorgedruckt wird.
 55
 56
 57
 58
 59
+60
 
 16
 
+Fassung gemäss Anhang 13 Ziff. 1 der V des WBF und des UVEK vom 14. Nov. 2019
+zur Pflanzengesundheitsverordnung, in Kraft seit 1. Jan. 2020 (AS 2019 4773).
 Aufgehoben durch Ziff. I der V des WBF vom 7. Juni 2010, mit Wirkung seit 1. Juli 2010
 (AS 2010 2763).
 Fassung gemäss Ziff. I der V des WBF vom 2. Mai 2005, in Kraft seit 10. Mai 2005
@@ -1189,6 +1192,13 @@ Saat- und Pflanzgut-Verordnung des WBF
 
 916.151.1
 
+2 Die Befestigung der offiziellen Etiketten erfolgt durch eine zugelassene Person
+unter der Verantwortung der Vermehrungsorganisation. Diese führt laufend über die
+Verpackung Buch.
+3 Das Bundesamt kann zulassen, dass die offizielle Etikette am Verpackungsort
+
+gedruckt wird. Es legt Bedingungen für den Druck fest. Es erkennt vorher die Übereinstimmung der Etikette mit den Bestimmungen dieser Verordnung an und kann
+verlangen, dass die Etikettennummer unter seiner Aufsicht vorgedruckt wird.
 4 Die Verteilung der offiziellen Etiketten erfolgt unter der Aufsicht des Bundesamtes
 
 und der Verantwortung der Vermehrungsorganisationen.
@@ -1209,7 +1219,7 @@ amtes zu besuchen und sich in der Ausübung ihres Amtes an seine Weisungen zu
 halten.
 4 Die Personen für die in Artikel 23 vorgesehenen Aufgaben dürfen am Ergebnis der
 
-Prüfung kein Gewinninteresse haben.60
+Prüfung kein Gewinninteresse haben.61
 
 5. Abschnitt: Inverkehrbringen
 Art. 27
@@ -1217,6 +1227,10 @@ Art. 27
 Inverkehrbringen
 
 1 In Verkehr gebracht werden darf Saat- und Pflanzgut, das:
+
+61
+62
+63
 
 a.
 
@@ -1230,29 +1244,12 @@ oder bei Gemüse als Standardsaatgut zugelassen ist; und
 c.
 
 von einer Sorte stammt, die im Sortenkatalog nach Artikel 13 oder die, mit
-Ausnahme von gentechnisch veränderten Sorten, im gemeinsamen Sortenkatalog der Europäischen Union61 aufgenommen ist, oder von einer Kandidatensorte nach Artikel 30 stammt.62
-
-1bis In Verkehr gebracht werden darf zudem Saat- oder Pflanzgut einer Nischensorte
-nach Artikel 29.63
-2 Nach Ablauf der Aufnahme einer Sorte in den Sortenkatalog kann das entspre-
-
-chende Saat- und Pflanzgut noch während einer Übergangsfrist von zwei Jahren
-verkauft werden.
-3 Saat- und Pflanzgut darf nur in homogenen Posten in gemäss den Anforderungen
-
-nach Artikel 25 oder einem als gleichwertig anerkannten System offiziell verschlos-
-
-60
-61
-62
-63
+Ausnahme von gentechnisch veränderten Sorten, im gemeinsamen Sortenkatalog der Europäischen Union62 aufgenommen ist, oder von einer Kandidatensorte nach Artikel 30 stammt.63
 
 Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2005, in Kraft seit 10. Mai 2005
 (AS 2005 1945).
 Siehe Fussnote zu Art. 20 Bst. a.
 Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2763).
-Eingefügt durch Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2763).
 
 17
@@ -1261,14 +1258,22 @@ Eingefügt durch Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2
 
 Landwirtschaftliche Produktion
 
-senen und mit einer offiziellen Etikette versehenen Verpackungen in Verkehr gebracht werden.
+1bis In Verkehr gebracht werden darf zudem Saat- oder Pflanzgut einer Nischensorte
+nach Artikel 29.64
+2 Nach Ablauf der Aufnahme einer Sorte in den Sortenkatalog kann das entspre-
+
+chende Saat- und Pflanzgut noch während einer Übergangsfrist von zwei Jahren
+verkauft werden.
+3 Saat- und Pflanzgut darf nur in homogenen Posten in gemäss den Anforderungen
+
+nach Artikel 25 oder einem als gleichwertig anerkannten System offiziell verschlossenen und mit einer offiziellen Etikette versehenen Verpackungen in Verkehr gebracht werden.
 4 Bei vorübergehenden generellen Versorgungsschwierigkeiten kann das Bundesamt
 
 gestatten, dass Aushilfssaat- oder -pflanzgut, das den Anforderungen nach Artikel 20 nicht entspricht, in Verkehr gebracht wird. Das Bundesamt verfügt die Anforderungen an das Aushilfssaat- oder -pflanzgut von Fall zu Fall.
 5 Zu Forschungs- und Versuchszwecken kann das Bundesamt das Inverkehrbringen
 
 kleiner Mengen von Saat- und Pflanzgut gestatten, das den Anforderungen nach
-Artikel 20 nicht entspricht.64
+Artikel 20 nicht entspricht.65
 6 Sofern es der Gesundheitszustand des Saat- und Pflanzgutes erfordert, kann das
 
 Bundesamt anordnen, dass dieses, wenn es in Verkehr gebracht werden soll, mit
@@ -1278,13 +1283,20 @@ Pflanzgut übertragbaren Krankheiten und Schädlinge erlaubt.
 
 Inverkehrbringen von Saatgut, das noch nicht aufbereitet ist, gestatten, sofern es
 erfolgreich feldbesichtigt ist und die Anforderungen nach Anhang 3 erfüllt. Das
-Bundesamt verfügt die Auflagen von Fall zu Fall.65
+Bundesamt verfügt die Auflagen von Fall zu Fall.66
 Art. 28
 
 Etiketten
 
 Die Verpackungen sind auf der Aussenseite mit einer den Anforderungen nach
 Anhang 5 entsprechenden offiziellen Etikette zu versehen. Die Etikette muss entweder auf die Verpackung geklebt oder im Verschlusssystem integriert und unzerreissbar sein. Die Farbe der Etikette ist:
+
+64
+65
+66
+
+18
+
 a.
 
 weiss mit einem violetten diagonalen Streifen für Prebasissaat- und pflanzgut;
@@ -1301,6 +1313,17 @@ d.
 
 rot für zertifiziertes Saatgut der zweiten Vermehrung;
 
+Eingefügt durch Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2763).
+Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5179).
+Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2005, in Kraft seit 10. Mai 2005
+(AS 2005 1945).
+
+Saat- und Pflanzgut-Verordnung des WBF
+
+916.151.1
+
 e.
 
 grün für Linien, Sorten- oder Artenmischungen;
@@ -1310,27 +1333,9 @@ f.
 braun für Handelssaatgut und Aushilfssaat- und -pflanzgut sowie für nicht
 zertifiziertes Saatgut;
 
-g.66 blau mit einer diagonalen grünen Linie für zertifiziertes Saatgut einer Verbundsorte;
-
-64
-65
-66
-
-18
-
-Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5179).
-Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2005, in Kraft seit 10. Mai 2005
-(AS 2005 1945).
-Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2005, in Kraft seit 10. Mai 2005
-(AS 2005 1945).
-
-Saat- und Pflanzgut-Verordnung des WBF
-
-916.151.1
-
-h.67 orange für Saatgut einer Kandidatensorte nach Artikel 30.
-Art. 2968
+g.67 blau mit einer diagonalen grünen Linie für zertifiziertes Saatgut einer Verbundsorte;
+h.68 orange für Saatgut einer Kandidatensorte nach Artikel 30.
+Art. 2969
 
 Nischensorten
 
@@ -1361,22 +1366,19 @@ die Sorte beim Bundesamt angemeldet ist; und
 
 b.
 
-das Saat- oder Pflanzgut mit den Hinweisen «Sorte noch nicht amtlich zugelassen» und «nur für Tests und Versuche» in Verkehr gebracht wird.69
+das Saat- oder Pflanzgut mit den Hinweisen «Sorte noch nicht amtlich zugelassen» und «nur für Tests und Versuche» in Verkehr gebracht wird.70
 
 2 Das Bundesamt kann die Höchstmenge Saat- oder Pflanzgut verfügen, die pro
 
 Kandidatensorte in Verkehr gebracht werden darf.
-Art. 31
-
-Erstes Inverkehrbringen
-
-In der Schweiz produziertes anerkanntes Saat- und Pflanzgut darf nur von zugelassenen Vermehrungsorganisationen nach Artikel 22 erstmals in Verkehr gebracht
-werden.
 
 67
 68
 69
+70
 
+Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2005, in Kraft seit 10. Mai 2005
+(AS 2005 1945).
 Eingefügt durch Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2763).
 Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
@@ -1387,9 +1389,15 @@ Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 20
 19
 
 916.151.1
-Art. 31a70
+Art. 31
 
 Landwirtschaftliche Produktion
+
+Erstes Inverkehrbringen
+
+In der Schweiz produziertes anerkanntes Saat- und Pflanzgut darf nur von zugelassenen Vermehrungsorganisationen nach Artikel 22 erstmals in Verkehr gebracht
+werden.
+Art. 31a71
 
 Importiertes Saatgut
 
@@ -1438,7 +1446,13 @@ Aufnahme in den Sortenkatalog
 kel 13 als solche bezeichnet. Die Zusammensetzung der Linienmischungen ist vorbestimmt.
 2 In Abweichung von den Bestimmungen nach Artikel 5 Absatz 1 der Saatgutver-
 
-ordnung vom 7. Dezember 199871 wird:
+ordnung vom 7. Dezember 199872 wird:
+
+71
+72
+
+20
+
 a.
 
 für die Aufnahme von Sortenkomponenten auf jegliche Anforderung in Bezug auf ihre Anbau- und Verwendungseignung und die Bezeichnung der
@@ -1452,18 +1466,6 @@ auf die Unterscheidbarkeit, Homogenität, Beständigkeit und Erhaltungszüchtung
 c.
 
 auf jegliche Anforderung in Bezug auf die Anbau- und Verwendungseignung von Sorten von Kanariengras, Sorghum, Sudangras, von Hybriden,
-welche aus einer Kreuzung der beiden letztgenannten Arten stammen, sowie
-von Süssmais, Popcornmais und Polentamais verzichtet.
-
-3 Die Angaben über die Anbau- und Verwendungseignung nach Artikel 16 Absatz 2
-
-Buchstabe a stützen sich:
-
-70
-71
-
-20
-
 Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2005, in Kraft seit 10. Mai 2005
 (AS 2005 1945).
 SR 916.151
@@ -1472,6 +1474,11 @@ Saat- und Pflanzgut-Verordnung des WBF
 
 916.151.1
 
+welche aus einer Kreuzung der beiden letztgenannten Arten stammen, sowie
+von Süssmais, Popcornmais und Polentamais verzichtet.
+3 Die Angaben über die Anbau- und Verwendungseignung nach Artikel 16 Absatz 2
+
+Buchstabe a stützen sich:
 a.
 
 auf die Ergebnisse einer Vorprüfung, die in einem nach Artikel 33 anerkannten Versuchsnetz durchgeführt worden ist; oder
@@ -1532,14 +1539,13 @@ dem Bundesamt das an die zugelassenen Produzenten abgegebene Vermehrungssaatgut 
 c.
 
 dem Bundesamt genaue Aufzeichnungen über die Mengen von anerkanntem
-Saatgut, das abgeliefert, aufbereitet und in Verkehr gebracht worden ist, sowie über die Anzahl verwendeter offizieller Etiketten zur Verfügung zu stellen.
-
-21
+Saatgut, das abgeliefert, aufbereitet und in Verkehr gebracht worden ist, so21
 
 916.151.1
 
 Landwirtschaftliche Produktion
 
+wie über die Anzahl verwendeter offizieller Etiketten zur Verfügung zu stellen.
 2 Eine
 
 Vermehrungsorganisation kann eine oder mehrere durch das Bundesamt
@@ -1553,7 +1559,7 @@ kleiner Mengen von gebeiztem Saatgut, das die Anforderungen nach Anhang 4 nicht
 erfüllt, im lokalen Rahmen unter der Voraussetzung zulassen, dass die Verpackungen mit einer speziellen Etikette versehen sind, auf welcher die Erwähnung «nicht
 anerkanntes Saatgut» und der der nicht erfüllten Anforderung entsprechende Wert
 vermerkt sind.
-Art. 35a72
+Art. 35a73
 
 Saatgutmischungen
 
@@ -1586,12 +1592,8 @@ worden sind, das über ein gleichwertiges Aufnahmeverfahren verfügt, kann das
 Bundesamt auf Ersuchen des Gesuchstellers auf die Durchführung des zweiten Vorprüfungsjahres verzichten. Gegebenenfalls muss der Gesuchsteller Angaben zur
 Anbau- und Verwendungseignung auf der Grundlage der Ergebnisse der Aufnahmeprüfungen für den ausländischen Sortenkatalog liefern. Diese Resultate werden
 berücksichtigt, sofern die agronomischen und klimatischen Verhältnisse vom Bundesamt als mit den schweizerischen Verhältnissen vergleichbar anerkannt werden.
-3 Das Bundesamt kann ein Aufnahmegesuch ablehnen, wenn die Ergebnisse der
 
-Vorversuche zeigen, dass die Sorte die in Anhang 2 festgelegten Anforderungen
-nicht erfüllt.
-
-72
+73
 
 22
 
@@ -1600,9 +1602,13 @@ Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2005, in Kraft seit 10. Mai 20
 
 Saat- und Pflanzgut-Verordnung des WBF
 
-Art. 37
-
 916.151.1
+
+3 Das Bundesamt kann ein Aufnahmegesuch ablehnen, wenn die Ergebnisse der
+
+Vorversuche zeigen, dass die Sorte die in Anhang 2 festgelegten Anforderungen
+nicht erfüllt.
+Art. 37
 
 Vermehrungsorganisationen
 
@@ -1636,7 +1642,7 @@ Klasse E
 Produzierte Posten:
 Klasse SE1
 Klasse SE2
-Klasse A.73
+Klasse A.74
 
 2 Auf Gesuch hin und sofern die Abstammung und die Anforderungen an die Posten
 
@@ -1661,26 +1667,24 @@ Anerkennung von Pflanzgutposten von Kartoffeln
 1 In Abweichung von den Bestimmungen nach Artikel 24 wird ein Pflanzgutposten
 
 vom Bundesamt anerkannt, sofern:
-a.74 er von einem aufgrund der Feldbesichtigung genehmigten Vermehrungsbestand stammt;
-b.
-
-73
+a.75 er von einem aufgrund der Feldbesichtigung genehmigten Vermehrungsbestand stammt;
 74
-
-die Krautvernichtung der Kultur gemäss den Richtlinien des Bundesamtes
-durchgeführt wurde;
 
 Fassung gemäss Ziff. I der V des WBF vom 2. Mai 2005, in Kraft seit 10. Mai 2005
 (AS 2005 1945).
-Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2763).
 
 23
 
 916.151.1
-c.
 
 Landwirtschaftliche Produktion
+
+b.
+
+die Krautvernichtung der Kultur gemäss den Richtlinien des Bundesamtes
+durchgeführt wurde;
+
+c.
 
 er die in Anhang 4 für die betroffene Kategorie festgelegten Anforderungen
 erfüllt.
@@ -1723,7 +1727,7 @@ die für solche Pflanzkartoffeln geltenden Anforderungen;
 
 c.
 
-die für solche Pflanzkartoffeln geltenden Bezeichnungen.75
+die für solche Pflanzkartoffeln geltenden Bezeichnungen.76
 
 Art. 40
 
@@ -1743,9 +1747,12 @@ gebracht werden.
 nach Anhang 6, zu überprüfen.
 
 75
+76
 
 24
 
+Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2763).
 Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2005, in Kraft seit 10. Mai 2005
 (AS 2005 1945).
 
@@ -1753,8 +1760,8 @@ Saat- und Pflanzgut-Verordnung des WBF
 
 916.151.1
 
-3. Abschnitt: Futter-, Öl- und Faserpflanzen76
-Art. 40a77
+3. Abschnitt: Futter-, Öl- und Faserpflanzen77
+Art. 40a78
 
 Aufnahme in den Sortenkatalog
 
@@ -1778,7 +1785,7 @@ Lupinen durchgeführt.
 
 Angaben hervorgeht, dass eines der beobachteten Merkmale der betreffenden Sorte
 den Ausscheidungswert nach Anhang 2 erreicht.
-Art. 40b78
+Art. 40b79
 
 Vorprüfungen
 
@@ -1791,13 +1798,13 @@ Art. 41
 
 Produktion von anerkanntem Saatgut
 
-1 …79
+1 …80
 2 Die Vermehrungsorganisationen sind verpflichtet:
 
-76
 77
 78
 79
+80
 
 a.
 
@@ -1848,15 +1855,15 @@ b.
 
 er die Anforderungen nach Anhang 4 für Handelssaatgut gemäss der Kontrolle eines offiziellen Musters erfüllt;
 
-c.80 das Saatgut artecht ist.
+c.81 das Saatgut artecht ist.
 2 Die offiziellen Muster werden unmittelbar nach beendeter Reinigung der einzelnen
 
 Posten durch eine vom Bundesamt zugelassene Person gezogen und an das Labor
 des Bundesamtes geschickt. Die Vermehrungsorganisationen behalten während mindestens einem Jahr ein Doppel von jedem offiziellen Muster. Das Gewicht der
 Posten und Muster ist in Anhang 4 festgelegt.
-3 …81
+3 …82
 
-Art. 4382
+Art. 4383
 Art. 44
 
 Aufbereitung in Kleinpackungen
@@ -1869,15 +1876,15 @@ Kleinpackungen aufbereiten.
 2 Futterpflanzensaatgut kann in Kleinpackungen EG A oder Kleinpackungen EG B
 
 aufbereitet werden. Dieser Vorgang ist den Vorschriften nach Artikel 25 unterstellt,
-wobei die offizielle Etikette durch eine den Anforderungen nach Anhang 5 entsprechende Etikette zu ersetzen ist.83
+wobei die offizielle Etikette durch eine den Anforderungen nach Anhang 5 entsprechende Etikette zu ersetzen ist.84
 3 Kleinpackungen werden vom Bundesamt mit einer Seriennummer versehen. Diese
 
 Nummer kann auf der Etikette des Lieferanten angebracht werden.
 
-80
 81
 82
 83
+84
 
 26
 
@@ -1898,11 +1905,11 @@ Art. 45
 
 Inverkehrbringen
 
-1 …84
-1bis …85
+1 …85
+1bis …86
 2 Bei folgenden Arten können auch homogene Saatgutposten der Kategorie «Han-
 
-delssaatgut» in Verkehr gebracht werden:86
+delssaatgut» in Verkehr gebracht werden:87
 Antyllis vulneraria
 Brassica juncea L.
 Bromus stamineus Desv.
@@ -1918,7 +1925,7 @@ Poa annua L.
 Sinapis alba L.
 Trigonella foenum-graecum L.
 Vicia faba L. (partim)
-Vicia pannonica Crantz.87
+Vicia pannonica Crantz.88
 3 Das Bundesamt kann das Inverkehrbringen von Ökotypen von nicht unter Absatz 2
 aufgeführten Arten mit dem Ziel der Nutzung und Erhaltung der phytogenetischen
 Ressourcen erlauben; es legt entsprechende Bedingungen fest.
@@ -1930,11 +1937,11 @@ Etikette des Lieferanten versehen sein.
 
 nur durch zugelassene Vermehrungsorganisationen nach Artikel 22 erfolgen.
 
-84
 85
-
 86
+
 87
+88
 
 Aufgehoben durch Ziff. I der V des WBF vom 8. März 2002, mit Wirkung seit
 1. Juni 2002 (AS 2002 1489).
@@ -1954,7 +1961,7 @@ Landwirtschaftliche Produktion
 
 6 Das erste Inverkehrbringen von in der Schweiz produzierten Saatgutmischungen
 
-und Kleinpackungen von Futterpflanzen ist den zugelassenen Aufbereitungsorganisationen nach Artikel 22a vorbehalten.88
+und Kleinpackungen von Futterpflanzen ist den zugelassenen Aufbereitungsorganisationen nach Artikel 22a vorbehalten.89
 Art. 46
 
 Saatgutmischungen
@@ -1966,15 +1973,15 @@ a.
 die einzelnen Bestandteile der Mischung vor ihrer Vermischung den auf sie
 anwendbaren Regeln für das Inverkehrbringen entsprechen;
 
-b.89 die Mischung nur Gattungen und Arten nach Anhang 1 enthält; ausgenommen sind nicht für Futterzwecke bestimmte Futterpflanzensorten;
-c.90 die Zusammensetzung der Mischung nach Gewichtsprozenten der einzelnen
+b.90 die Mischung nur Gattungen und Arten nach Anhang 1 enthält; ausgenommen sind nicht für Futterzwecke bestimmte Futterpflanzensorten;
+c.91 die Zusammensetzung der Mischung nach Gewichtsprozenten der einzelnen
 Bestandteile, nach Art und nach Sorte dem Bundesamt gemeldet wird;
 d.
 
 die Mischung durch eine vom Bundesamt zugelassene Aufbereitungsorganisation aufbereitet wird;
 
-e.91 der Name der Mischung, der für die Kennzeichnung der Verpackungen verwendet wird, dem Bundesamt gemeldet wird;
-f.92 die Mischung homogen ist.
+e.92 der Name der Mischung, der für die Kennzeichnung der Verpackungen verwendet wird, dem Bundesamt gemeldet wird;
+f.93 die Mischung homogen ist.
 2 In Abweichung von Absatz 1 Buchstabe b:
 
 a.
@@ -1985,17 +1992,17 @@ b.
 
 können Saatgutmischungen, die für eine andere Verwendung als für Futterzwecke und Rasen bestimmt sind (z.B. Buntbrache, Blumenwiesen und Skipistenbegrünungen) und entsprechend gekennzeichnet sind, Saatgut von Arten enthalten, die nicht in Anhang 1 aufgeführt sind;
 
-c.93 können Saatgutmischungen für besondere Zwecke mit Bewilligung des Bundesamtes Saatgut von Arten enthalten, die nicht in Anhang 1 aufgeführt
+c.94 können Saatgutmischungen für besondere Zwecke mit Bewilligung des Bundesamtes Saatgut von Arten enthalten, die nicht in Anhang 1 aufgeführt
 sind;
-d.94 können Saatgutmischungen mit Bewilligung des Bundesamtes Saatgut von
+d.95 können Saatgutmischungen mit Bewilligung des Bundesamtes Saatgut von
 Sorten nach Artikel 29 enthalten.
-88
 89
 90
 91
 92
 93
 94
+95
 
 28
 
@@ -2018,7 +2025,7 @@ Saat- und Pflanzgut-Verordnung des WBF
 
 916.151.1
 
-4. Abschnitt:95 Betarüben
+4. Abschnitt:96 Betarüben
 Art. 47
 
 Aufnahme in den Sortenkatalog
@@ -2031,7 +2038,7 @@ Bundesamt als mit den schweizerischen Verhältnissen vergleichbar anerkannt werd
 2 Das Bundesamt kann ein Aufnahmegesuch ablehnen, wenn aus den gemachten
 
 Angaben hervorgeht, dass die betreffende Sorte offensichtlich die im Anhang 2 festgelegten Anforderungen nicht erfüllt.
-Art. 4896
+Art. 4897
 Art. 49
 Aufgehoben
 
@@ -2043,32 +2050,29 @@ Vollzug
 1 Das Bundesamt vollzieht diese Verordnung; es kann die erforderlichen Vollzugs-
 
 bestimmungen erlassen.
-2 …97
+2 …98
 
-Art. 50a98
-Art. 5199
+Art. 50a99
+Art. 51100
 
 Übergangsbestimmung zur Änderung vom 7. Juni 2010
 
 Saatgut der Gemüsearten nach Anhang 1, das vor dem 31. Dezember 2010 produziert worden ist, darf bis zum 31. Dezember 2012 nach bisherigem Recht in den
 Verkehr gebracht werden.
-95
 96
-97
-
-98
-
-99
 
 Fassung gemäss Ziff. I der V des WBF vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
 (AS 2000 513).
+97
 Aufgehoben durch Ziff. I der V des WBF vom 8. März 2002, mit Wirkung seit
 1. Juni 2002 (AS 20021489).
+98
 Eingefügt durch Ziff. I der V des WBF vom 8. März 2002 (AS 2002 1489). Aufgehoben durch Ziff. I der V des WBF vom 7. Juni 2010, mit Wirkung seit 1. Juli 2010
 (AS 2010 2763).
+99
 Eingefügt durch Ziff. I der V des WBF vom 22. Dez. 1999 (AS 2000 513). Aufgehoben durch Ziff. I der V des WBF vom 7. Juni 2010, mit Wirkung seit 1. Juli 2010
 (AS 2010 2763).
-Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
+100 Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2763).
 
 29
@@ -2077,24 +2081,24 @@ Fassung gemäss Ziff. I der V des WBF vom 7. Juni 2010, in Kraft seit 1. Juli 20
 
 Landwirtschaftliche Produktion
 
-Art. 51a100
-Art. 51b101
-Art. 51c102
+Art. 51a101
+Art. 51b102
+Art. 51c103
 Art. 52
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-100
+101
 
 Eingefügt durch Ziff. I der V des WBF vom 22. Dez. 1999 (AS 2000 513). Aufgehoben
 durch Ziff. I der V des WBF vom 7. Juni 2010, mit Wirkung seit 1. Juli 2010
 (AS 2010 2763).
-101 Eingefügt durch Ziff. I der V des WBF vom 8. März 2002 (AS 2002 1489). Aufgehoben
+102 Eingefügt durch Ziff. I der V des WBF vom 8. März 2002 (AS 2002 1489). Aufgehoben
 durch Ziff. I der V des WBF vom 7. Juni 2010, mit Wirkung seit 1. Juli 2010
 (AS 2010 2763).
-102 Eingefügt durch Ziff. I der V des WBF vom 2. Nov. 2006 (AS 2006 5179). Aufgehoben durch Ziff. I der V des WBF vom 7. Juni 2010, mit Wirkung seit 1. Juli 2010
+103 Eingefügt durch Ziff. I der V des WBF vom 2. Nov. 2006 (AS 2006 5179). Aufgehoben durch Ziff. I der V des WBF vom 7. Juni 2010, mit Wirkung seit 1. Juli 2010
 (AS 2010 2763).
 
 30
@@ -2103,7 +2107,7 @@ durch Ziff. I der V des WBF vom 7. Juni 2010, mit Wirkung seit 1. Juli 2010
 
 Saat- und Pflanzgut-Verordnung des WBF
 
-Anhang 1103
+Anhang 1104
 (Art. 1, 13, 46)
 
 Liste der Gattungen und Arten
@@ -2144,7 +2148,7 @@ Agrostis capillaris L. (= A. tenuis
 Sibth.)
 Agrostis gigantea Roth
 Agrostis stolonifera L.
-103
+104
 
 Nackthafer
 Saathafer, Hafer
@@ -2454,7 +2458,7 @@ Zuckermais, Puffmais
 
 Saat- und Pflanzgut-Verordnung des WBF
 
-Anhang 2104
+Anhang 2105
 (Art. 14, 32, 36, 49)
 
 Anforderungen in Bezug auf die Anbau- und
@@ -2515,7 +2519,7 @@ für die offiziellen Versuche.
 Als Ausscheidungswert für die Vorversuche beim Mais gilt ein Gesamtindex
 von < – 1.
 
-104
+105
 
 Bereinigt gemäss Ziff. II der V des WBF vom 22. Dez. 1999 (AS 2000 513), 2. Mai 2005
 (AS 2005 1945), 2. Nov. 2006 (AS 2006 5179) und vom 7. Juni 2010, in Kraft seit
@@ -3644,6 +3648,7 @@ x
 
 x
 x
+
 x
 x
 x
@@ -5590,7 +5595,7 @@ Gesamtwert = Trockensubstanzertrag + Punkt(e) des Bonuswertes
 Saat- und Pflanzgut-Verordnung des WBF
 
 916.151.1
-Anhang 3105
+Anhang 3106
 (Art. 3–5, 7–10, 23 und 38)
 
 Feldbesichtigung und Anforderungen an die Kulturen
@@ -5617,7 +5622,7 @@ Beurteilungs- und Anerkennungsgrenzen
 
 Folgende Kriterien werden beurteilt:
 
-105
+106
 
 –
 
@@ -5644,8 +5649,8 @@ Unkräuter
 Samenübertragbare Krankheiten
 
 Bereinigt gemäss Ziff. II der V des WBF vom 22. Dez. 1999 (AS 2000 513), 2. Mai 2005
-(AS 2005 1945), 2. Nov. 2006 (AS 2006 5179) und vom 7. Juni 2010, in Kraft seit
-1. Juli 2010 (AS 2010 2763).
+(AS 2005 1945), vom 2. Nov. 2006 (AS 2006 5179), vom 7. Juni 2010 (AS 2010 2763)
+und Anhang 13 Ziff. 1 der V des WBF und des UVEK vom 14. Nov. 2019 zur Pflanzengesundheitsverordnung, in Kraft seit 1. Jan. 2020(AS 2019 4773).
 
 61
 
@@ -5965,10 +5970,7 @@ Bedingungen für die Anbaufläche
 
 1.1
 
-Die Anbaufläche ist frei von:
-a. Globodera rostochiensis (Wollweber): Kartoffelälchen
-b. Globodera pallida (Stone) Behrens: Weisser Kartoffelnematode
-c. Ditylenchus destructor Thorne: Älchenkrätze der Kartoffel
+…
 
 1.2
 
@@ -5980,10 +5982,6 @@ Vorstufenpflanzgut
 Basispflanzgut
 Zertifiziertes Pflanzgut
 1
-
-1.3
-
-66
 
 Minimale Isolationsabstände gegenüber einer Kultur bestimmt
 für die Produktion von
@@ -6013,17 +6011,21 @@ Ein Pflanzkartoffelbestand unterliegt nicht den Anforderungen bezüglich der Iso
 Klasse ausgepflanzt worden ist wie die Klasse des zu besichtigenden Pflanzkartoffelbestandes. Die Parzelle muss gemäss den Anforderungen
 gesäubert werden, wie sie für das zu produzierende Pflanzgut vorgesehen sind.
 
+1.3
+
 In Anbauflächen von Pflanzkartoffeln unterschiedlicher Sorten der gleichen
 Klasse muss ein Furchenabstand von mindestens 60 cm zwischen den Sorten
 frei gehalten werden. Dieser Abstand gilt auch als Isolationsabstand zwischen Vorstufenpflanzgut und Basispflanzgutkulturen.
 
-Saat- und Pflanzgut-Verordnung des WBF
-
-916.151.1
-
 1.4
 
 Bei zwei nebeneinander liegenden unterschiedlichen Sorten sind Querfurchen nicht zulässig.
+
+66
+
+Saat- und Pflanzgut-Verordnung des WBF
+
+916.151.1
 
 1.5
 
@@ -6051,17 +6053,16 @@ Bedingungen für die Kulturen
 
 4.1
 
-Die Kultur ist frei von:
-a. Synchytrium endobioticum (Schilbersky) Percival: Kartoffelkrebs
-b. Clavibacter michiganensis spp. sepedonicus (Spieck. und Kotth.)
-Skapt. und Burkh.: Bakterienringfäule
-c. Pseudomonas solanacearum (Smith) Smith: Schleimkrankeit der Kartoffel
-d. Mycoplasmen von Stolbur: Stolburkrankheit
-e. tomato spotted wilt virus: Bronzefleckenkrankheit
+Die Kultur ist frei von den durch folgende Schadorganismen verursachten
+Krankheiten:
+a. Zebra-Komplex, verursacht durch Candidatus Liberibacter solanacearum Liefting et al. [LIBEPS];
+b. Stolburkrankheit, verursacht durch Candidatus Phytoplasma solani
+Quaglino et al. [PHYPSO];
+c. Potato spindle tuber viroid [PSTVD0].
 
 4.2
 
-Anlässlich der offiziellen Feldbesichtigung dürfen die nachstehenden Grenzwerte sowie die Note über den allgemeinen Kulturzustand nicht überschritten werden:
+Anlässlich der offiziellen Feldbesichtigung dürfen die nachstehenden Grenzwerte für das Auftreten von durch Schadorganismen verursachten Krankheiten und für fremde Pflanzen sowie die Note über den allgemeinen Kulturzustand nicht überschritten werden:
 Kategorie
 
 Ausgangsmaterial
@@ -6069,6 +6070,7 @@ Vorstufe
 Vorstufe
 Vorstufe
 Vorstufe
+Basis
 Basis
 Basis
 Basis
@@ -6083,15 +6085,23 @@ F4
 S
 SE1
 SE2
+SE3
 
 Befallene Pflanzen (in %)
 Virusbefall1
 
 Krautfäule
 
-Schwarzbeinigkeit
-und
-Welke2
+Schwarzbeinigkeit2
+
+Fremde
+Fehlstellen Allgemeiner
+Pflanzen3 wegen
+Zustand der
+(in %)
+Säuberung Kulturen4
+(Note)
+(in %)
 
 0
 0
@@ -6099,6 +6109,7 @@ Welke2
 0
 0,02
 0,02
+0,04
 0,04
 0,04
 
@@ -6110,6 +6121,7 @@ Welke2
 0,4
 1
 1
+1
 
 0
 0
@@ -6119,15 +6131,7 @@ Welke2
 0
 0,02
 0,02
-
-Fremde
-Fehlstellen Allgemeiner
-Pflanzen3 wegen
-Zustand der
-(in %)
-Säuberung Kulturen4
-(in %)
-(Note)
+0,02
 
 0
 0
@@ -6135,13 +6139,16 @@ Säuberung Kulturen4
 0
 0
 0
+0,02
 0,02
 0,02
 
 1
 1
 1
+1
 
+5
 5
 5
 5
@@ -6155,18 +6162,15 @@ Landwirtschaftliche Produktion
 Kategorie
 
 Basis
-Basis
 Zertifiziert
 1
+
 2
 3
 4
 
-4.3
-
 Klasse
 
-SE3
 E
 A
 
@@ -6175,46 +6179,45 @@ Virusbefall1
 
 Krautfäule
 
-Schwarzbeinigkeit
-und
-Welke2
+Fremde
+Pflanzen3
+Schwarz- (in %)
+beinigkeit2
 
-0,04
+Fehlstellen
+wegen
+Säuberung
+(in %)
+
+Allgemeiner
+Zustand der
+Kulturen4
+(Note)
+
 0,06
 0,2
 
 1
-1
 4
 
-0,02
 0,1
 1
 
-Fremde
-Fehlstellen Allgemeiner
-Pflanzen3 wegen
-Zustand der
-(in %)
-Säuberung Kulturen4
-(in %)
-(Note)
-
-0,02
-0,02
-0,04
-
-1
 2
 3
 
 5
 5
-5
 
-Beobachtete Symptome der erkennbaren Virosen.
-Unter Schwarzbeinigkeit und Welken sind Krankheiten bakteriellen und
-pilzlichen Ursprungs zu beachten (Erwinia spp., Verticillium spp.).
+0,02
+0,04
+
+Mosaiksymptome, verursacht durch Potato virus A [PVA000], Potato virus M
+[PVM000], Potato virus S [PVS000], Potato virus X [PVX000], Potato virus Y
+[PVY000] und Symptome, die durch leaf roll virus [PLRV00] verursacht worden
+sind.
+Schwarzbeinigkeit, verursacht durch Dickeya Samson et al. spp. [1DICKG] und
+Pectobacterium Waldee emend. Hauben et al. spp. [1PECBG].
 Kulturpflanzen, die nicht dem Sortentyp entsprechen, sowie Durchwuchs sind als
 fremde Pflanzen zu betrachten.
 Für diese Benotung wird das Vorhandensein von Unkraut und die Entwicklung der
@@ -6226,8 +6229,40 @@ Die Kulturen werden nach folgender Skala benotet:
 7 = schlecht
 9 = sehr schlecht
 
+4.3
+
 Bestände können ausgeschlossen werden, wenn eine zuverlässige Beurteilung der Krankheiten nicht möglich ist, zum Beispiel infolge üppiger Entwicklung wegen zu hoher Stickstoffdüngung organischer oder anorganischer
 Herkunft, Hagel, Frost oder Blattdeformation wegen Anwendung von Herbiziden sowie anderen chemischen Präparaten.
+
+4.4
+
+Vorstufenmaterial muss von Mutterpflanzen stammen, die frei sind von den
+folgenden Schadorganismen:
+a. Pectobacterium spp.;
+b. Dickeya spp.;
+c. Kartoffelblattrollvirus;
+d. Kartoffelvirus A;
+e. Kartoffelvirus M;
+f. Kartoffelvirus S;
+g. Kartoffelvirus X;
+h. Kartoffelvirus Y.
+
+4.5
+
+Bei Mikrovermehrungsmethoden wird die Befallsfreiheit der Mutterpflanze
+von den Schadorganismen nach Ziffer 4.4 unter Aufsicht des Bundesamtes
+untersucht.
+
+4.6
+
+Bei Methoden der klonalen Selektion wird die Befallsfreiheit der Mutterpflanze von den Schadorganismen nach Ziffer 4.4 festgestellt, indem der
+klonale Bestand unter Aufsicht des Bundesamtes untersucht wird.
+
+68
+
+Saat- und Pflanzgut-Verordnung des WBF
+
+916.151.1
 
 Kapitel C:
 Feldbesichtigung und Anforderung an die Kulturen
@@ -6239,9 +6274,6 @@ Saatgut der Art, Sorte und Kategorie des Bestandes nicht zu vereinbaren ist. Die
 Vermehrungsfläche muss ausreichend frei sein von Pflanzen, die von der Vorfrucht
 durchgewachsen sind.
 Auf Parzellen müssen mindestens die untenstehenden Jahre ohne Anbau der gleichen Art eingehalten werden:
-
-2
-
 –
 
 fünf Jahre für Kreuzblüter
@@ -6254,17 +6286,14 @@ drei Jahre für Leguminosen
 
 zwei Jahre für andere Arten
 
+2
+
 Maximal erlaubte Erntejahre
 
 Das Bundesamt legt die maximale Anzahl Erntejahre für jede Art oder Artengruppe
 fest.
-68
-
-Saat- und Pflanzgut-Verordnung des WBF
 
 3
-
-916.151.1
 
 Anzahl und Zeitpunkt der Besichtigung
 
@@ -6306,6 +6335,12 @@ Die Bestände werden nach folgender Notenskala bewertet:
 5 = genügend
 7 = schlecht
 9 = sehr schlecht
+69
+
+916.151.1
+
+Landwirtschaftliche Produktion
+
 Bei einer Note, die schlechter als 5 ist, wird der Bestand abgewiesen.
 Bestände zur Produktion von Saatgut müssen normal entwickelt und gesund sein.
 Beim Auftreten von einem oder mehreren unten aufgelisteten Mängel kann die
@@ -6325,9 +6360,9 @@ Befall durch Krankheiten und tierische Schädlinge;
 
 d.
 
-4.2
-
 Lagerung.
+
+4.2
 
 Sortenechtheit und Sortenreinheit
 
@@ -6335,13 +6370,6 @@ Die Bestände müssen ausreichend sortenecht und sortenrein sein. Bestände, die
 der angemeldeten Sorte entsprechen, werden abgewiesen.
 Abweicher sind alle Pflanzen der gleichen Art, die nicht dem typischen Sortenbild
 entsprechen.
-
-69
-
-916.151.1
-
-Landwirtschaftliche Produktion
-
 Maximale Anzahl Abweicher
 Maximale Anzahl abweichender Pflanzen
 pro Are (100 m2)
@@ -6395,6 +6423,8 @@ Brassica spp.1, Poa pratensis2
 1
 2
 
+70
+
 Prebasis- und
 Basis-Saatgut
 
@@ -6417,6 +6447,10 @@ betrifft nur die in Anhang 1, Ziff. 3.2 und 3.3 aufgelisteten Arten von Pisum, V
 Brassica spp.
 Sorten, die als apomiktische Einklonsorten eingestuft worden sind.
 
+Saat- und Pflanzgut-Verordnung des WBF
+
+916.151.1
+
 Pflanzen aus Ausfallsamen
 Maximale Anzahl generativer Pflanzen mit triebbildenden Halmen pro m2
 Art
@@ -6434,12 +6468,6 @@ Gramineen
 
 10
 10
-
-70
-
-Saat- und Pflanzgut-Verordnung des WBF
-
-916.151.1
 
 4.3
 Isolationsabstand
@@ -6508,39 +6536,14 @@ Trifolium spp.
 Trifolium, Medicago,
 Meliotus und Lotus spp. (*)
 Cuscuta spp. (Kleeseide)
-Rumex obtusifolius,
-Rumex crispus (breit
-blättriger Ampfer)
 
 4 pro Are
 
 20 pro Are
 
 0
-10 pro ha
 
 0
-20 pro ha
-
-Lolium spp. oder andere Lolium spp.
-x Festulolium spp.
-
-2 pro Are
-
-10 pro Are
-
-Gramineen
-
-4 pro Are
-10 pro ha
-
-20 pro Are
-20 pro ha
-
-andere Gramineen (**)
-Rumex obtusifolius
-Rumex crispus
-(breitblättriger Ampfer)
 
 71
 
@@ -6552,9 +6555,6 @@ Maximale tolerierte Anzahl Pflanzen
 Parzellen zur Produktion von:
 Art
 
-Pisum und Vicia
-spp.
-
 andere unerwünschte Arten
 
 Prebasis- und
@@ -6563,8 +6563,35 @@ Basis-Saatgut
 zertifiziertem Saatgut
 der ersten Vermehrung
 
+Rumex obtusifolius,
+Rumex crispus (breit
+blättriger Ampfer)
+
+10 pro ha
+
+20 pro ha
+
+Lolium spp. oder andere Lolium spp.
+x Festulolium spp.
+
+2 pro Are
+
+10 pro Are
+
+Gramineen
+
+andere Gramineen (**)
+Rumex obtusifolius
+Rumex crispus
+(breitblättriger Ampfer)
 Alopecurus myosuroides
 und Bromus spp.
+
+4 pro Are
+10 pro ha
+
+20 pro Are
+20 pro ha
 
 4 pro Are
 
@@ -6576,6 +6603,9 @@ und Raphanus spp.
 4 pro Are
 
 20 pro Are
+
+Pisum und Vicia
+spp.
 
 (*) ausser: Trifolium repens in Trifolium pratense
 (**) ausser Windhalm (Apera spica venti) bei allen Arten; Rispengrasarten (Poa spp.) bei allen Arten ausser bei anderen Rispengrasarten; Phleum spp. bei allen Arten ausser bei anderen Phleum spp.
@@ -6612,20 +6642,19 @@ Saatgut der Art und der Sorte des Bestandes nicht zu vereinbaren ist. Die Vermeh
 Im Falle von Rapshybriden muss der Bestand auf einer Fläche vermehrt werden, auf
 der in den vergangenen fünf Jahren keine Cruciferae gepflanzt wurden.
 
+72
+
+Saat- und Pflanzgut-Verordnung des WBF
+
 2
+
+916.151.1
 
 Anzahl und Zeitpunkt der Besichtigungen
 
 Bei anderen Beständen als Hybridenbeständen von Helianthus annuus und Brassica
 napus muss mindestens eine Feldbesichtigung stattfinden.
 Bei Beständen von Hybriden von Helianthus annuus müssen mindestens zwei Feldbesichtigungen stattfinden.
-
-72
-
-Saat- und Pflanzgut-Verordnung des WBF
-
-916.151.1
-
 Bei Beständen von Hybriden von Brassica napus müssen mindestens drei Feldbesichtigungen stattfinden – die erste vor der Blüte, die zweite während der frühen
 Blüte und die dritte am Ende der Blüte.
 Die Kulturen sind in einem Entwicklungszustand zu besichtigen, welcher eine eindeutige Beurteilung der Bestände erlaubt.
@@ -6649,9 +6678,9 @@ Isolationsabstand;
 
 d.
 
-Samenübertragbare Krankheiten.
-
 3.1
+
+Samenübertragbare Krankheiten.
 
 Allgemeiner Stand
 
@@ -6680,26 +6709,25 @@ Befall durch Krankheiten und tierische Schädlinge;
 
 d.
 
-3.2
-
 Lagerung.
+
+3.2
 
 Sortenechtheit und Sortenreinheit
 
 Die Bestände müssen ausreichend sortenecht und sortenrein oder, im Falle eines
 Bestands einer Inzuchtlinie, ausreichend echt und rein sein hinsichtlich der die
 Inzuchtlinie kennzeichnenden Merkmale.
-Bei der Produktion von Saatgut von Hybridsorten gelten diese Bestimmungen auch
-für die Merkmale der Komponenten, einschliesslich die männliche Sterilität oder der
-Restauration der Fruchtbarkeit.
-Bestände, die nicht der angemeldeten Sorte entsprechen, werden abgewiesen.
-
 73
 
 916.151.1
 
 Landwirtschaftliche Produktion
 
+Bei der Produktion von Saatgut von Hybridsorten gelten diese Bestimmungen auch
+für die Merkmale der Komponenten, einschliesslich die männliche Sterilität oder der
+Restauration der Fruchtbarkeit.
+Bestände, die nicht der angemeldeten Sorte entsprechen, werden abgewiesen.
 Abweicher sind alle Pflanzen der gleichen Art, die nicht dem typischen Sortenbild
 entsprechen.
 Bestände von Brassica juncea, Brassica nigra, Cannabis sativa, Carthamus tinctorius, Carum carvi und Hybriden von Helianthus annuus und Brassica napus müssen
@@ -6751,6 +6779,10 @@ Wenn die Pflanzen der weiblichen Komponente empfängnisfähige Blüten
 haben, darf der Anteil an Pflanzen dieser Komponente, die Pollen abgegeben
 haben oder Pollen abgeben, 0,5 Prozent nicht überschreiten.
 
+Saat- und Pflanzgut-Verordnung des WBF
+
+916.151.1
+
 c.
 
 Bei der Produktion von Basissaatgut darf der zahlenmässige Gesamtanteil an
@@ -6758,11 +6790,7 @@ Pflanzen der weiblichen Komponente, die in Bezug auf diese Komponente
 als eindeutig nicht echt festgestellt werden können und die Pollen abgegeben
 haben oder Pollen abgeben, 0,5 Prozent nicht überschreiten.
 
-Saat- und Pflanzgut-Verordnung des WBF
-
 d.
-
-916.151.1
 
 Bei der Produktion von zertifiziertem Saatgut enthält die genutzte männlich
 sterile Komponente mindestens eine Linie, die die männliche Sterilität restauriert, so dass mindestens ein Drittel der aus dem erhaltenen Hybridsaatgut
@@ -6820,17 +6848,10 @@ Brassica napus:
 – bei der Produktion von Basissaatgut von anderen Sorten
 als Hybriden
 – bei der Produktion von Basissaatgut von Hybriden
-– bei der Produktion von zertifiziertem Saatgut von anderen
-Sorten als Hybriden
-– bei der Produktion von zertifiziertem Saatgut von Hybriden
-Cannabis sativa, monözischer Hanf:
-– bei der Produktion von Basissaatgut
 
 200 m
 500 m
-100 m
-300 m
-5000 m
+
 75
 
 916.151.1
@@ -6841,8 +6862,18 @@ Kultur
 
 Minimaler Abstand
 
+– bei der Produktion von zertifiziertem Saatgut von anderen
+Sorten als Hybriden
+– bei der Produktion von zertifiziertem Saatgut von Hybriden
+
+100 m
+300 m
+
+Cannabis sativa, monözischer Hanf:
+– bei der Produktion von Basissaatgut
 – bei der Produktion von zertifiziertem Saatgut
 
+5000 m
 1000 m
 
 Helianthus annuus:
@@ -6857,14 +6888,6 @@ als Hybriden
 
 Diese Abstände brauchen nicht eingehalten zu werden, sofern eine ausreichende
 Abschirmung gegen eine unerwünschte Fremdbestäubung vorhanden ist.
-
-3.4
-
-Samenübertragbare Krankheiten
-
-Das Vorhandensein von Schadorganismen, die die Verwendungseignung beeinträchtigen, ist auf ein Mindestmass zu beschränken. Bei Glycine max. gilt diese
-Voraussetzung insbesondere für die Organismen Pseudomonas syringae pv. glycinea, Diaporthe phaseolorum var. caulivora und var. sojae, Phialophora gregata und
-Phytophthora megasperma f.sp. glycinea.
 
 Kapitel E:
 Feldbesichtigung und Anforderungen an die Kulturen
@@ -6908,6 +6931,7 @@ die auch zur selben Sortengruppe gehören:
 
 Die in den Nummern 2 und 3 genannten Sortengruppen werden nach
 dem Verfahren des Artikel 46 Absatz 2 bestimmt.
+
 76
 
 Saat- und Pflanzgut-Verordnung des WBF
@@ -6957,9 +6981,6 @@ anderer fremdbestäubender Arten einkreuzen können:
 Diese Entfernungen brauchen nicht eingehalten zu werden, sofern eine
 ausreichende Abschirmung gegen eine unerwünschte Fremdbestäubung
 vorhanden ist.
-5.
-
-Das Vorhandensein von Krankheiten und Schadorganismen, die den Saatwert beeinträchtigen, ist auf ein Mindestmass beschränkt.
 
 77
 
@@ -6967,7 +6988,7 @@ Das Vorhandensein von Krankheiten und Schadorganismen, die den Saatwert beeintr�
 
 Landwirtschaftliche Produktion
 
-Anhang 4106
+Anhang 4107
 (Art. 3–10, 20, 24, 29, 35, 38, 39 und 42)
 
 Bemusterung, Postengrösse und Anforderungen
@@ -7055,13 +7076,15 @@ Zertifiziertes Saatgut von Hybriden von Roggen wird erst anerkannt, wenn
 in einer amtlichen Nachprüfung festgestellt wurde, dass das verwendete Basissaatgut den Anforderungen betreffend Sortenechtheit, Sortenreinheit und
 männlicher Sterilität des Samenträgers genügt hat.
 
-106
+107
 
 78
 
 Bereinigt gemäss Ziff. II der V des WBF vom 22. Dez. 1999 (AS 2000 513), vom
-2. Mai 2005 (AS 2005 1945 ), vom 7. Juni 2010 (AS 2010 2763) und Ziff. I der V des
-WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6419).
+2. Mai 2005 (AS 2005 1945 ), vom 7. Juni 2010 (AS 2010 2763), Ziff. I der V des WBF
+vom 18. Okt. 2017 (AS 2017 6419) und Anhang 13 Ziff. 1 der V des WBF und des
+UVEK vom 14. Nov. 2019 zur Pflanzengesundheitsverordnung, in Kraft seit 1. Jan. 2020
+(AS 2019 4773).
 
 Saat- und Pflanzgut-Verordnung des WBF
 
@@ -7081,14 +7104,16 @@ in %
 
 Höchstbesatz an fremden Arten in 500 g3
 
-insgesamt Rote Körner andere
+insgesamt
+
+Rote Körner andere
 von Oryza Getreidesativa
 arten
 
 Hafer8, Gerste8, Weichweizen,
 Hartweizen, Dinkel
-Basissaatgut
 85
+Basissaatgut
 Zertifiziertes Saatgut 1. und 2. Vermehr. 85
 
 99
@@ -7184,13 +7209,12 @@ Lolium
 temulentum6
 
 Raphanus
-MutterPanicum
-raphanistrum, kornspp.
-Agrostemma sklerotien
+Panicum spp.
+raphanistrum,
+Agrostemma
 githago,
-Galium
-aparine, Vicia
-spp.
+Galium aparine,
+Vicia spp.
 
 3
 7
@@ -7200,10 +7224,6 @@ spp.
 
 0
 0
-
-1
-3
-
 0
 0
 
@@ -7226,9 +7246,6 @@ spp.
 1
 3
 
-1
-34
-
 17
 7
 
@@ -7237,9 +7254,6 @@ spp.
 
 0
 0
-
-1
-3
 
 1
 3
@@ -7258,9 +7272,7 @@ in %
 
 Höchstbesatz an fremden Arten in 500 g3
 
-insgesamt Rote Körner andere
-von Oryza Getreidesativa
-arten
+insgesamt
 
 Mais
 
@@ -7270,6 +7282,10 @@ Mais
 
 14
 
+Rote Körner andere
+von Oryza Getreidesativa
+arten
+
 andere Arten Avena fatua,
 als Getreide A.sterilis, A.
 ludoviciana,
@@ -7277,13 +7293,12 @@ Lolium
 temulentum6
 
 Raphanus
-MutterPanicum
-raphanistrum, kornspp.
-Agrostemma sklerotien
+Panicum spp.
+raphanistrum,
+Agrostemma
 githago,
-Galium
-aparine, Vicia
-spp.
+Galium aparine,
+Vicia spp.
 
 0
 
@@ -7308,9 +7323,9 @@ Ein zweites Korn gilt nicht als Unreinheit, wenn eine zweite Probe mit demselben
 
 80
 
-Saat- und Pflanzgut-Verordnung des WBF
-
 916.151.1
+
+Saat- und Pflanzgut-Verordnung des WBF
 
 Kapitel B:
 Anforderungen an die Kartoffel-Pflanzgutposten
@@ -7331,28 +7346,141 @@ an Knollen, die das angegebene Höchstmass übersteigen.
 2
 
 Qualität der Posten von Pflanzkartoffeln
-2.1 Es gelten folgende Toleranzen
-a. Anhaftende Erde und Fremdstoffe
-2 % des Gewichtes
+
+2.1.
+
+Pflanzkartoffeln der Klasse F0 (Ausgangsmaterial) dürfen keine Knollen
+aufweisen, an denen Verschmutzungen und Fehler gemäss den Buchstaben
+b–e oder durch Schadorganismen verursachte Krankheiten gemäss Buchstabe f–i auftreten. Für Pflanzkartoffeln anderer Klassen gelten folgende Toleranzen:
+Verschmutzungen, Fehler und durch Schadorga- Toleranz (in Prozent des Gewichtes)
+nismen verursachte Krankheiten
+
+a. Anteil an Erde und Fremdbestandteilen
+
+Vorstufenpflanzgut
+
+Basispflanzgut
+
+Zertifiziertes
+Pflanzgut
+
+1
+
+1
+
+2
+
+0,2
 b. Nass- oder Trockenfäule, soweit diese nicht
-1 % des Gewichtes
-durch Synchytrium endobioticum, Corynebacterium
-sepedonicum oder Pseudomonas solanacearum verursacht werden
-c. Äussere Fehler (z.B. missgestaltete oder beschädigte 3 % des Gewichtes
-Knollen)
-d. Kartoffelschorf: Knollen, die auf einer
-5 % des Gewichtes
-Oberfläche von mehr als 1/3 befallen sind
-e. Gesamttoleranz für die Buchstaben b. bis d.
-6 % des Gewichtes
-f. Posten von Vorstufen- und Basispflanzgut dürfen
-nicht mehr als 1 Prozent anhaftende Erde und Fremdstoffe sowie nicht mehr als 0,5 Prozent Knollengewicht mit Nass- oder Trockenfäule aufweisen.
-2.2 Die Pflanzkartoffeln sind frei von Globodera rostochiensis, Synchytrium endobioticum, Clavibacter michiganensis spp. sepedonicus und Pseudomonas
-solanacearum.
+durch Synchytrium endobioticum, Clavibacter sepedonicus
+Li et al. [CORBSE] oder Ralstonia solanacearum verursacht
+werden
+
+0,5, davon 0,5, davon
+höchstens 0,2 höchstens 0,2
+Gewichts- Gewichtsprozent mit prozent mit
+Nassfäule
+Nassfäule
+
+c. Äussere Fehler (z.B. unförmige 3
+oder beschädigte Knollen)
+
+3
+
+3
 
 81
 
 916.151.1
+
+Landwirtschaftliche Produktion
+
+Verschmutzungen, Fehler und durch Schadorga- Toleranz (in Prozent des Gewichtes)
+nismen verursachte Krankheiten
+Vorstufenpflanzgut
+
+d. Kartoffelschorf: Knollen, die 5
+auf einer
+Oberfläche von mehr als 1/3 befallen sind
+
+Basispflanzgut
+
+Zertifiziertes
+Pflanzgut
+
+5
+
+5
+
+e. gewelkte Knollen aufgrund
+übermässiger Trocknung oder
+aufgrund Austrocknung durch
+Silberschorf
+
+0,5
+
+1
+
+1
+
+f. Candidatus Liberibacter solanacearum Liefting et al.
+
+
+
+0
+
+0
+
+g. Älchenkrätze Ditylenchus
+destructor Thorne [DITYDE]
+
+0
+
+0
+
+0
+
+h. Wurzeltöterkrankheit (Rhizoc- 1
+tonia solani), verursacht durch
+Thanatephorus cucumeris (A.B.
+Frank) Donk [RHIZSO]: Knollen, die auf einer Oberfläche
+von mehr als 10 Prozent befallen sind
+
+5
+
+5
+
+i. Pulverschorf, verursacht durch 1
+Spongospora subterranea
+(Wallr.) Lagerh. [SPONSU]:
+Knollen, die auf einer
+Oberfläche von mehr als 10
+Prozent befallen sind
+
+3
+
+3
+
+6
+6, davon
+höchstens
+1 Gewichtspr
+ozent nach
+den Bst. g–i
+
+8
+
+j. Pflanzkartoffeln gemäss den
+Buchstaben b. bis h.
+
+2.2 Die Pflanzkartoffeln sind frei von Globodera rostochiensis, Synchytrium endobioticum, Clavibacter michiganensis spp. sepedonicus und Pseudomonas
+solanacearum.
+
+82
+
+916.151.1
+
+Saat- und Pflanzgut-Verordnung des WBF
 
 2.3
 
@@ -7376,8 +7504,6 @@ Zertifiziert
 2
 3
 4
-
-Landwirtschaftliche Produktion
 
 Klasse
 
@@ -7474,19 +7600,23 @@ Minimale Mustergrösse für die Bestimmung der fremden Samen
 
 Poaceae (Gramineae)
 Agrostis canina
-82
+Agrostis gigantea
 
+10
 10
 
 50
+50
 
 5
+5
+83
 
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des WBF
-
 Art
+
+Landwirtschaftliche Produktion
 
 Höchstgewicht
 eines Postens
@@ -7508,7 +7638,6 @@ Minimale Mustergrösse für die Bestimmung der fremden Samen
 
 4
 
-Agrostis gigantea
 Agrostis stolonifera
 Agrostis capillaris
 Alopecurus pratensis
@@ -7564,9 +7693,7 @@ Trisetum flavescens
 10
 10
 10
-10
 
-50
 50
 50
 100
@@ -7595,7 +7722,6 @@ Trisetum flavescens
 50
 50
 
-5
 5
 5
 30
@@ -7676,14 +7802,13 @@ Medicago x varia
 Onobrychis viciifolia -Frucht
 Onobrychis viciifolia -Samen
 Pisum sativum
-
-83
+84
 
 916.151.1
 
-Art
+Saat- und Pflanzgut-Verordnung des WBF
 
-Landwirtschaftliche Produktion
+Art
 
 Höchstgewicht
 eines Postens
@@ -7790,9 +7915,9 @@ Das Saatgut muss folgende Normen und sonstige Voraussetzungen erfüllen:
 der Regel bei Feldbesichtigungen gemäss den in Anhang 3 festgelegten
 Normen geprüft.
 
-84
+85
 
-Saat- und Pflanzgut-Verordnung des WBF
+Landwirtschaftliche Produktion
 
 3.2
 
@@ -7834,7 +7959,7 @@ Lolium x boucheanum
 Phalaris aquatica
 Phleum bertolonii
 
-85
+86
 
 916.151.1
 
@@ -8132,7 +8257,7 @@ Vermehrung
 12
 12
 
-Landwirtschaftliche Produktion
+Saat- und Pflanzgut-Verordnung des WBF
 
 Art
 
@@ -8153,6 +8278,8 @@ Poa palustris
 Poa pratensis
 Poa trivialis
 Trisetum flavescens
+
+87
 
 Technische Mindestreinheit
 in %
@@ -8204,8 +8331,6 @@ Trifolium resupinatum
 80
 Trigonella foenumgraecum
 80
-
-86
 
 916.151.1
 
@@ -8503,7 +8628,7 @@ spp.
 13,14
 13,14
 
-Saat- und Pflanzgut-Verordnung des WBF
+Landwirtschaftliche Produktion
 
 Art
 
@@ -8520,7 +8645,9 @@ Phacelia tanacetifolia
 Raphanus sativus var.
 oleiformis
 
-87
+88
+
+916.151.1
 
 Keimfähig- Maximaler
 keit
@@ -8543,8 +8670,6 @@ in %
 20
 20
 20
-
-916.151.1
 
 Technische Mindestreinheit
 in %
@@ -8701,16 +8826,15 @@ spp.
 
 5
 
-916.151.1
+Saat- und Pflanzgut-Verordnung des WBF
 
-Landwirtschaftliche Produktion
+916.151.1
 
 Bemerkungen zum zertifizierten Saatgut der ersten Vermehrung
 1 Alle frischen und gesunden, nach Vorbehandlung nicht gekeimten Körner gelten als
 normale Keimlinge.
 2 Hartschalige Körner gelten bis zum genannten Höchstanteil als normale Keimlinge.
-3 Das Vorhandensein von Schadorganismen, die den Saatwert beeinträchtigen (z. B.
-Sklerotien von Claviceps spp.), ist auf ein Mindestmass beschränkt.
+3 …
 4 Auch Avena ludoviciana und Avena sterilis sind zu berücksichtigen.
 5 Alle Rumex spp. ausser Rumex acetosella und Rumex maritimus sind zu berücksichtigen.
 6 Ein Höchstanteil von 0,8 Prozent des Gewichtes an Körnern anderer Poa-Arten insgesamt gilt nicht als Unreinheit.
@@ -8742,11 +8866,13 @@ b. 1 Prozent bei anderen Lupinen als Bitterlupinen.
 17 Der Gehalt an Feuchtigkeit wird nur geprüft, wenn sich bei der Probenahme oder bei
 der Beschaffenheitsprüfung der Verdacht ergibt, dass der Höchstwert überschritten ist.
 
-88
+89
 
-Saat- und Pflanzgut-Verordnung des WBF
+Landwirtschaftliche Produktion
 
 3.3
+
+916.151.1
 
 Prebasis- und Basissaatgut
 
@@ -8784,9 +8910,7 @@ Phalaris aquatica
 Phleum bertolonii
 Phleum pratense
 
-89
-
-916.151.1
+90
 
 75
 80
@@ -9083,11 +9207,9 @@ spp.
 6
 6
 
-Landwirtschaftliche Produktion
+Saat- und Pflanzgut-Verordnung des WBF
 
 Art
-
-916.151.1
 
 Keimfä- Maxima- Techni- Feuchhigkeit in ler Anteil sche
 tigkeitsProzent harter
@@ -9153,7 +9275,9 @@ Vicia sativa
 85
 85
 
-90
+91
+
+916.151.1
 
 Höchstanteil
 an Körnern
@@ -9465,7 +9589,7 @@ spp.
 9,12
 9,12
 
-Saat- und Pflanzgut-Verordnung des WBF
+Landwirtschaftliche Produktion
 
 Art
 
@@ -9497,7 +9621,7 @@ Raphanus sativus var. oleiformis
 80
 80
 
-91
+92
 
 Höchstanteil
 an Körnern
@@ -9585,16 +9709,15 @@ spp.
 0
 0
 
-916.151.1
+Saat- und Pflanzgut-Verordnung des WBF
 
-Landwirtschaftliche Produktion
+916.151.1
 
 Bemerkungen zum Prebasis- und Basis-Saatgut
 1 Alle frischen und gesunden, nach Vorbehandlung nicht gekeimten Körner gelten als
 normale Keimlinge.
 2 Hartschalige Körner gelten bis zum genannten Höchstanteil als normale Keimlinge.
-3 Das Vorhandensein von Schadorganismen, die den Saatwert beeinträchtigen (z. B.
-Sklerotien von Claviceps spp.), ist auf ein Mindestmass beschränkt.
+3 …
 4 Auch Avena ludoviciana und Avena sterilis sind zu berücksichtigen.
 5 Alle Rumex spp. ausser Rumex acetosella und Rumex maritimus sind zu berücksichtigen.
 6 Ein Höchstanteil von 80 Körnern von Poa spp. insgesamt gilt nicht als Unreinheit.
@@ -9616,13 +9739,13 @@ Körnern nicht 1 Prozent.
 14 Der Gehalt an Feuchtigkeit wird nur geprüft, wenn sich bei der Probenahme oder bei
 der Beschaffenheitsprüfung der Verdacht ergibt, dass der Höchstwert überschritten ist.
 
-92
-
-Saat- und Pflanzgut-Verordnung des WBF
-
-3.4
+93
 
 916.151.1
+
+Landwirtschaft
+
+3.4
 
 Handelssaatgut
 
@@ -9651,8 +9774,6 @@ Handelssaatgut
 
 1*)
 
-2*)
-
 70
 75
 75
@@ -9667,6 +9788,10 @@ Vicia faba
 80
 85
 Vicia pannonica
+
+94
+
+2*)
 
 30
 20
@@ -9790,11 +9915,9 @@ spp.
 11
 11
 
-93
-
 916.151.1
 
-Landwirtschaftliche Produktion
+Saat- und Pflanzgut-Verordnung des WBF
 
 Bemerkungen zum Handels-Saatgut
 1
@@ -9864,8 +9987,6 @@ Carum carvi
 25
 10
 
-94
-
 3
 
 200
@@ -9883,16 +10004,17 @@ Carum carvi
 600
 900
 80
+95
 
 916.151.1
-
-Saat- und Pflanzgut-Verordnung des WBF
 
 Helianthus annuus
 Linum usitatissimum
 Papaver somniferum
 Sinapis alba
 Glycine max.
+
+Landwirtschaftliche Produktion
 
 25
 10
@@ -9966,6 +10088,9 @@ ausser den Hybridsorten; einschliesslich ihrer Bestandteile
 Die minimale Sortenreinheit wird in der Regel bei Feldbesichtigungen nach den in
 Anhang 3 festgelegten Anforderungen geprüft.
 Im Falle von Hybriden von Brassica napus, die unter Nutzung der männlichen Sterilität erzeugt werden, muss das Saatgut folgenden Anforderungen und Normen genügen:
+
+96
+
 a.
 
 Das Saatgut ist hinsichtlich der Sortenmerkmale seiner Komponenten, einschliesslich der männlichen Sterilität oder der Restauration der Fruchtbarkeit, ausreichend sortenecht und sortenrein.
@@ -9983,11 +10108,10 @@ Saatgut darf nicht als zertifiziertes Saatgut zertifiziert werden, es sei denn,
 die Ergebnisse amtlicher Nachprüfungen von Basissaatgutproben, die während der Wachstumsperiode des für die Zertifizierung als zertifiziertes Saatgut angegebenen Saatguts amtlich entnommen und untersucht wurden, um
 festzustellen, ob das Basissaatgut die Anforderungen an die Saatgutidentität
 hinsichtlich der Merkmale der Komponenten, einschliesslich der männlichen
-95
+
+Saat- und Pflanzgut-Verordnung des WBF
 
 916.151.1
-
-Landwirtschaftliche Produktion
 
 Sterilität und der Normen für das Basissaatgut die Anforderungen hinsichtlich der Mindestsortenreinheit gemäss Buchstabe b erfüllt, wurden ordnungsgemäss berücksichtigt.
 Im Falle von Basissaatgut von Hybriden kann die Sortenreinheit nach geeigneten biochemischen Methoden bewertet werden;
@@ -10001,9 +10125,9 @@ angemessenen Menge amtlich entnommener Proben überwacht werden. Dabei können g
 Keimfähigkeit, Feuchtigkeitsgehalt, technische Reinheit und des Anteil an
 Körnern anderer Pflanzenarten:
 
-96
+97
 
-Saat- und Pflanzgut-Verordnung des WBF
+Landwirtschaftliche Produktion
 
 916.151.1
 
@@ -10171,7 +10295,7 @@ Papaver somniferum
 
 0 (c) (d)
 
-97
+98
 
 0
 
@@ -10201,16 +10325,16 @@ Papaver somniferum
 2
 2
 
-Landwirtschaftliche Produktion
+Saat- und Pflanzgut-Verordnung des WBF
 
 Art und Kategorie
 
-916.151.1
 Mindestkeimfähigkeit
 (in % der
 reinen
 Körner)
 
+916.151.1
 Feuchtigkeitsgehalt
 (in %)
 
@@ -10298,7 +10422,7 @@ Glycine max.
 
 Diese Normen gelten auch für Handelssaatgut.
 
-98
+99
 
 8
 
@@ -10313,7 +10437,7 @@ Diese Normen gelten auch für Handelssaatgut.
 
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des WBF
+Landwirtschaftliche Produktion
 
 Bemerkungen zu den Normen für Basissaatgut und zertifiziertes Saatgut
 a. Der in Spalte 5 ausgewiesene Höchstanteil an Körnern bezieht sich auch auf die in den
@@ -10332,91 +10456,6 @@ von Orobanche spp. ist.
 f. Der Gehalt an Feuchtigkeit wird nur geprüft, wenn sich bei der Probenahme oder bei
 der Beschaffenheitsprüfung der Verdacht ergibt, dass der Höchstwert überschritten ist.
 
-3
-
-Das Vorhandensein von Schadorganismen, die die Verwendungseignung beeinträchtigen, ist auf ein Mindestmass zu beschränken. Insbesondere genügt das Saatgut folgenden Normen oder
-Voraussetzungen:
-Schadorganismen
-Höchstanteil an befallenen Körnern (in %)
-
-Art
-
-Botrytis spp.
-
-Alternaria spp.,
-Ascochyta linicola
-(syn. Phoma linicola),
-Colletotrichum lini,
-Fusarium spp.
-
-Sclerotinia sclerotiorum (Höchstanteil an Sklerotien oder Bruchstücken von Sklerotien in einer Probe
-mit dem in Ziffer 1, Spalte 4
-angegebenen Gewicht)
-
-1
-
-2
-
-3
-
-4
-
-Brassica napus
-Brassica rapa
-Cannabis sativa
-Helianthus annuus
-Linum usitatissimum
-Sinapis alba
-
-10 (b)
-5 (b)
-5
-5
-5
-
-10 (b)
-5 (a)
-5 (b)
-
-Bemerkungen zu den Normen für Schadorganismen
-
-a.
-
-Bei Faserlein darf der Höchstanteil an Körnern, die mit Ascochyta linicola
-(syn. Phoma linicola) befallen sind, 1 Prozent nicht überschreiten.
-
-b.
-
-Die zahlenmässige Bestimmung von Sklerotien oder Bruchstücken von
-Sklerotien von Sclerotinia sclerotiorum ist nur erforderlich, wenn Zweifel
-bestehen, ob die Anforderungen nach Spalte 4 erfüllt sind.
-
-Besondere Normen oder sonstige Anforderungen für Glycine max.
-1.
-
-Ein Befall mit Pseudomonas syringae pv. glycinea darf im Rahmen einer in
-fünf Unterstichproben unterteilten Stichprobe von mindestens 5000 Körnern
-99
-
-916.151.1
-
-Landwirtschaftliche Produktion
-
-je Partie nur bei höchstens vier Unterstichproben festgestellt werden. Werden in allen fünf Unterstichproben verdächtige Kolonien festgestellt, so können geeignete biochemische Tests der auf einem besonderen Kulturmedium
-isolierten verdächtigen Kolonien einer jeden Unterstichprobe durchgeführt
-werden, um die Einhaltung vorstehender Normen oder Voraussetzungen zu
-kontrollieren.
-2.
-
-Der Höchstanteil an Körnern, der mit Diaporthe phaseolorum befallen ist,
-überschreitet nicht 15 Prozent.
-
-3.
-
-Der gewichtsmässige Anteil an unschädlichen Verunreinigungen, der nach
-international üblichen Testmethoden bestimmt wird, überschreitet nicht
-0,3 Prozent.
-
 Kapitel E:
 Bemusteung, Postengrösse und Anforderungen an Betarübensaatgut
 1
@@ -10425,27 +10464,25 @@ Es gelten die folgenden Posten- und Mustergrössen. Die maximalen Postengrössen
 dürfen die angegebenen Zahlen höchstens um 5 Prozent überschreiten.
 Art
 
+Beta vulgaris
+
+2
+
 Höchstgewicht
 eines Postens
 (in Tonnen)
 
 Minimale Mustergrösse
 
-Beta vulgaris
-
 20
 
 500
-
-2
 
 (in Gramm)
 
 Anforderungen an das Saatgut
 
 Das Saatgut ist ausreichend sortenecht und -rein.
-Das Vorhandensein von Krankheiten, die den Saatwert beeinträchtigen, ist auf ein
-Mindestmass beschränkt.
 Das Saatgut erfüllt folgende weitere Voraussetzungen:
 Art
 
@@ -10456,7 +10493,6 @@ Zuckerrüben
 bei denen der Anteil an Diploiden
 85 % übersteigt
 – übriges Saatgut
-
 100
 
 Mindestkeimfähigkeit
@@ -10697,7 +10733,7 @@ Das Saatgut ist ausreichend sortenecht und sortenrein.
 
 2.
 
-Das Vorhandensein von Krankheiten und Schadorganismen, die den Saatwert beeinträchtigen, ist auf ein Mindestmass beschränkt.
+…
 
 3.
 
@@ -10737,6 +10773,7 @@ Brassica rapa (Chinakohl)
 Brassica rapa (Herbstrübe, Mairübe,
 Stoppelrübe)
 Capsicum annuum
+Cichorium intybus (partim)
 
 97
 97
@@ -10794,6 +10831,7 @@ Capsicum annuum
 
 80
 65
+
 103
 
 916.151.1
@@ -10802,7 +10840,6 @@ Landwirtschaftliche Produktion
 
 Species
 
-Cichorium intybus (partim)
 Treibzichorie (Chicorée, Belgische
 Zichorie, Witloof), Gewöhnliche
 Blattzichorie (Italienische Zichorie)
@@ -10930,24 +10967,15 @@ Gewichts)
 Bei Sorten von Zea mays (betrifft Zuckermais «super sweet») beträgt die erforderliche Mindestkeimfähigkeit nur 80 % der reinen Körner. Das Etikett wird mit dem
 Hinweis «Mindestkeimfähigkeit 80 %» versehen.
 
-b)
+b. …
 
 104
-
-Zusätzliche Anforderungen:
-i) Saatgut von Leguminosen weist keinen Befall mit folgenden lebenden Insekten auf:
-Acanthoscelides obtectus Sag.
-Bruchus affinis Froel.
-Bruchus atomarius L.
-Bruchus pisorum L.
-Bruchus rufimanus Boh.
-ii) Saatgut weist keinen Befall mit lebenden Milben auf.
 
 916.151.1
 
 Saat- und Pflanzgut-Verordnung des WBF
 
-Anhang 5107
+Anhang 5108
 (Art. 15, 28, 30, 44 und 45)
 
 Etikettierung
@@ -10956,7 +10984,7 @@ Etikettierung für Getreidesaatgut
 1. Die minimale Grösse einer Etikette beträgt 110 mm  67 mm.
 2. Folgende Angaben müssen auf den Etiketten enthalten sein:
 
-107
+108
 
 a.
 
@@ -11546,7 +11574,7 @@ Mindestgrösse der Etikette
 
 Landwirtschaftliche Produktion
 
-Anhang 6108
+Anhang 6109
 (Art. 40)
 
 Bedingungen für Kulturen, die direkt von Pflanzkartoffeln
@@ -11574,7 +11602,7 @@ Mosaike, d. h. wenn nur leichte Verfärbungen ohne Verformungen der Blätter vor
 Bei der in Punkt 1 aufgeführten Beurteilung einer Sorte, die chronisch mit
 einem Virus befallen ist, bleiben die durch diesen Virus verursachten leichten Anzeichen unberücksichtigt.
 
-108
+109
 
 116
 
