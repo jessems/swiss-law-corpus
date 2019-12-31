@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.43"
 title: "Arrêté concernant les émoluments perçus par le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/56523/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/184010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10648"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les émoluments perçus par le service cantonal
 des automobiles et de la navigation
 
 Etat au
-1er janvier 2019
+1er janvier 2020
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la circulation routière (LCR), du 19 décembre 19581);
@@ -36,8 +36,6 @@ arrête :
 
 Article premier5) Le service cantonal des automobiles et de la navigation
 perçoit les émoluments suivants:
-Fr.
-
 1.
 
 Demande pour l'obtention d'un permis de conduire
@@ -70,6 +68,8 @@ Examen théorique complémentaire
 
 1.6.
 
+Fr.
+
 FO 2010 No 26
 1) RS 741.01 ; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 er janvier 2018
 2) RS 747.201; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 er janvier
@@ -78,9 +78,9 @@ FO 2010 No 26
 2018
 4) RSN 761.400; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 er janvier
 2018
-5) Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016, A du 4
-octobre 2017 (FO 2017 N° 40) avec effet au 1er janvier 2018 et A du 12 décembre 2018 (FO
-2018 N° 50) avec effet au 1er janvier 2019
+5) Teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 er janvier 2018, A du 12
+décembre 2018 (FO 2018 N° 50) avec effet au 1 er janvier 2019 et A du 11 décembre 2019
+(FO 2019 N° 50) avec effet au 1er janvier 2020
 
 1
 
@@ -159,7 +159,8 @@ cantonale facturée par l'Office fédéral des routes) .............
 2.8.
 3.
 
-Ecoles de conduite – Apprentis chauffeurs de camions
+Ecoles de conduite – Apprentis chauffeurs de
+camions
 
 3.1.
 
@@ -206,7 +207,6 @@ Permis de circulation
 Permis de circulation, toutes catégories, sauf pour
 cyclomoteurs
 - Etablissement ..................................................................
-- Duplicata, changement de nom, d'assurance, reprise
 
 3.2.
 3.3.
@@ -221,12 +221,13 @@ cyclomoteurs
 Les examens supplémentaires lors d’échec théorique ou
 pratique sont facturés selon ch. 1.2 à 1.6
 
-65.-
+54.-
 
 761.43
 
+- Duplicata, changement de nom, d'assurance, reprise
 plaques interchangeables, etc. ........................................
-40.- Ajout, suppression ou modification d'un chiffre ................ 2222222220000000040.20.4.2.
+28.- Ajout, suppression ou modification d'un chiffre ................ 2222222220000000040.20.4.2.
 
 4.3.
 
@@ -254,7 +255,7 @@ Contrôle des véhicules
 Voitures automobiles légères d'un poids total qui
 n'excède pas 3500 kg ........................................................
 
-70.-
+66.-
 
 Voitures automobiles lourdes d'un poids total qui excède
 3500 kg ..............................................................................
@@ -331,16 +332,14 @@ l'émolument de base sera encaissé
 Contrôle d'équipements particuliers,
 techniques diverses et/ou de mutations.
 
-5.16.
-
 20.-
 
-80.110.40.70.à 500.50.-
+70.90.40.70.à 500.50.-
 
 d'adjonctions
 
 Contrôle ou visa pour authentification de documents
-(divers rapports d'expertises, etc.) ....................................
+(divers rapports d'expertises, etc.) .....................................
 5.15.
 
 40.à 200.-
@@ -349,14 +348,14 @@ Attribution de plaques professionnelles
 - Nouveau dossier..............................................................
 - Enquête partielle pour changement de situation et
 demande d'attribution supplémentaire.............................
-Autres expertises, contrôles, enquêtes, renseignements,
 
-20.à 200.300.100.180.3
+20.à 200.300.100.-
+
+3
 
 761.43
-étude de dossier, non mentionnés expressément. Selon
-temps consacré, recherches effectuées et appareils
-utilisés (frais de déplacement non compris) par heure .......
+5.16.
+
 5.17.
 
 Dispense de présenter les véhicules neufs au contrôle:
@@ -370,7 +369,11 @@ Remorques dont la vitesse est égale ou inférieure à
 - jusqu'à 3500 kg...............................................................
 - plus de 3500 kg...............................................................
 
-70.90.-
+180.-
+
+50.-à 300.-
+
+80.110.-
 
 6.
 
@@ -474,23 +477,26 @@ conduite pour bateaux
 
 7.7.
 
+8.
+
 4
 
-50.-à 300.-
-
-8.
+Autres expertises, contrôles, enquêtes, renseignements,
+étude de dossier, non mentionnés expressément. Selon
+temps consacré, recherches effectuées et appareils
+utilisés (frais de déplacement non compris) par heure .......
 
 Dispositions concernant les demandes de permis de
 conduire les bateaux et les examens
 
+761.43
 8.1.
 
 Etude de la demande
+- toutes catégories .............................................................
 
 30.-
 
-761.43
-- toutes catégories .............................................................
 8.2.
 
 Examen théorique navigation, toutes catégories ................
@@ -614,20 +620,18 @@ détenteur .....................................................................
 
 100.-
 
-Autorisation pour bateau ayant son port d'attache à
-
-70.-
-
 9.12.
-
-9.13.
 
 180.-
 
 5
 
 761.43
+9.13.
+
+Autorisation pour bateau ayant son port d'attache à
 l'étranger (assurance non comprise) ..................................
+
 10
 
 Dispositions concernant le louage de bateaux et les
@@ -646,8 +650,8 @@ minimum ........................................................................
 
 Dispositions concernant les mesures administratives
 prises par la commission administrative du service
-cantonal des automobiles et de la navigation à l'égard
-des conducteurs de véhicules et de bateaux
+cantonal des automobiles et de la navigation à
+l'égard des conducteurs de véhicules et de bateaux
 
 11.1.
 
@@ -667,7 +671,7 @@ conduire ou d’interdiction provisoire de conduire.............
 d’élève ............................................................................
 - Prolongation d’un délai d’attente ......................................
 
-30.60.-
+300.30.60.-
 
 120.200.150.200.150.50.200.150.-
 
@@ -697,7 +701,7 @@ de faux renseignements ..................................................
 
 6
 
-300.-
+70.-
 
 11.2.
 
@@ -727,13 +731,13 @@ Utilisation industrielle d'un véhicule agricole
 
 Véhicule dépourvu de plaques, mais couvert en
 assurance RC affecté au trafic interne d'une entreprise,
-ou véhicule sans plaques sur les chantiers (articles 32 et
 
 300.50.- à 300.-
 
 50.- à 300.-
 
 761.43
+ou véhicule sans plaques sur les chantiers (articles 32 et
 33 OAV)
 12.4.
 
@@ -835,8 +839,11 @@ l'établissement
 
 13.
 
-Demandes d'autorisations de manifestations sportives ou
-d'utilisation de la voie publique
+Demandes
+d'autorisations
+de
+manifestations
+sportives ou d'utilisation de la voie publique
 
 13.1.
 
@@ -880,14 +887,10 @@ présent ACE, seront perçus en sus des émoluments ci-dessus.
 Plaques en prêt pour permis à court terme (permis
 compris, assurance non comprise)
 
-14.1.
-
-Pour véhicules automobiles légers et remorques
 7
 
 761.43
-qui peuvent y être attelés, permis à court terme
-compris
+14.1.
 
 14.2.
 
@@ -895,6 +898,9 @@ compris
 
 15.
 
+Pour véhicules automobiles légers et remorques
+qui peuvent y être attelés, permis à court terme
+compris
 24 h
 
 70.-
@@ -1144,7 +1150,7 @@ Art. 12 Sont abrogés:
 
 Teneur selon A du 5 décembre 211 (FO 2011 N° 49) avec effet au 1 er janvier 2012 et A du
 12 décembre 2018 (FO 2018 N° 50) avec effet au 1 er janvier 2019
-Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015
+Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
 
 761.43
 - l'arrêté concernant les émoluments perçus par le service cantonal des
