@@ -1,481 +1,415 @@
 ---
 jurisdiction: "LU"
 number: "314"
-title: "Verordnung über die Ordnungsbussen"
+title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/54676/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/54678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10278"
 format: "pdf"
 ---
 
 Nr. 314
-Verordnung
-über die Ordnungsbussen *
-vom 22. Dezember 1972 (Stand 1. April 2018)
+Kantonale Ordnungsbussenverordnung
+(KOBV)
+vom 26. November 2019 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 4 des Ordnungsbussengesetzes vom 24. Juni 19701, Artikel 28d des
-Betäubungsmittelgesetzes vom 3. Oktober 19512, § 5 des Übertretungsstrafgesetzes vom
-14. September 19763 und § 55 Absatz 3 des Kantonalen Jagdgesetzes vom 4. Dezember
-20174, *
+gestützt auf § 5 des Übertretungsstrafgesetzes vom 14. September 1976 1,
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 beschliesst:
 
-§ 1*
+§ 1
+1
 
-Zuständige Organe *
-Die Ordnungsbussen im Strassenverkehr gemäss Ordnungsbussengesetz vom 24. Juni
-1970 sind durch uniformierte Polizeiorgane der Luzerner Polizei zu erheben.
+Allgemeines
+Diese Verordnung regelt den Vollzug des Ordnungsbussenverfahrens.
+
+2
+
+Sie bestimmt in den Anhängen die Übertretungen des kantonalen Rechts, die mit Ordnungsbusse belegt werden, und die Bussenhöhe (Bussenlisten).
+
+§ 2
+
+Luzerner Polizei
+Die Luzerner Polizei erhebt Ordnungsbussen für die in den Anhängen der eidgenössischen Ordnungsbussenverordnung vom 16. Januar 20192 und für die in den Anhängen
+dieser Verordnung aufgezählten Übertretungen in der Regel im uniformierten Dienst.
 1
 
 2
 
-Ordnungsbussen für Übertretungen im ruhenden Verkehr können die auf dem Land stationierten Organe der Luzerner Polizei auch dann erheben, wenn sie nicht uniformiert
-sind.
-2bis
+Die Angehörigen der Luzerner Polizei, die berechtigt sind, Ordnungsbussen zu erheben, sind zu bezeichnen.
 
-Ordnungsbussen gemäss Betäubungsmittelgesetz vom 3. Oktober 1951 können von
-uniformierten und nicht uniformierten Polizeiorganen erhoben werden. *
-3
+§ 3
 
-Ordnungsbussen für die in Anhang 1 zu dieser Verordnung aufgeführten Übertretungen
-gegen das Vermögen nach § 8 des Übertretungsstrafgesetzes vom 14. September
-1976 (Bussenliste) können von uniformierten und nicht uniformierten Polizeiorganen erhoben werden. *
-4
-
-Das Polizeikommando bezeichnet die Angestellten der Bereitschafts- und Verkehrspolizei sowie der Sicherheitspolizei, welche ermächtigt sind, Ordnungsbussen zu erheben.
+Andere Verwaltungsbehörden
+Die Erhebung von Ordnungsbussen des eidgenössischen und des kantonalen Rechts
+durch Angehörige von anderen Verwaltungsorganen ist im Spezialrecht geregelt.
+1
 
 1
 2
-3
-4
 
 *
 
-SR 741.03. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SR 812.121. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 300. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 725
+SRL Nr. 300
+SR 314.11
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
-V XVIII 550
+G 2019-061
 
 2
 
 Nr. 314
 
-5
-
-Ordnungsbussen für die in Anhang 2 zu dieser Verordnung aufgeführten Widerhandlungen gegen das kantonale Jagdrecht (Bussenliste) können von uniformierten Polizeiorganen und von Wildhüterinnen und -hütern erhoben werden. *
-
-§ 2*
-
-Busseninkasso
-Die durch die zuständigen Organe erhobenen Ordnungsbussen fallen in die Staatskasse.
-Das Polizeikommando erlässt Weisungen für eine einwandfreie Kontrolle des Inkassos
-und die Abrechnung. *
-1
-
-§ 3*
-
-Ordentliches Strafverfahren
-Anerkennt der Beschuldigte die strafbare Handlung nicht oder versäumt er die Zahlung
-während der 30-tägigen Bedenkfrist, ist unverzüglich das ordentliche Strafverfahren einzuleiten. Alle im ordentlichen Strafverfahren ausgefällten Bussen und Kosten fallen dem
-Staat zu, auch wenn der Richter auf eine Ordnungsbusse erkennt.
-1
-
-2
-
-Alle in Artikel 28b des Betäubungsmittelgesetzes, im Anhang 1 zur eidgenössischen
-Ordnungsbussenverordnung vom 4. März 19965 und im Anhang zu dieser Verordnung
-nicht erwähnten Übertretungen sind der Staatsanwaltschaft anzuzeigen und im ordentlichen Strafverfahren zu erledigen. Vorbehalten bleibt die den Gemeinden in besonderen
-Fällen eingeräumte Bussenkompetenz. *
-
-§ 4*
-
-Täter ohne Wohnsitz in der Schweiz
-Gegen Täter, die ihren Wohnsitz nicht in der Schweiz haben, ist das ordentliche Strafverfahren einzuleiten, falls sie die Ordnungsbusse nicht sofort bezahlen. In diesem Fall
-haben sie den Betrag für Busse und Kosten gemäss Anweisung der Staatsanwaltschaft
-zu hinterlegen oder eine angemessene Sicherheit zu leisten, die der Staatsanwaltschaft
-zu überweisen ist.
-1
-
-§ 5*
-
-Verfahren
-Das Ordnungsbussenverfahren richtet sich im Übrigen nach dem Ordnungsbussengesetz und nach dem Betäubungsmittelgesetz.
-1
-
-§ 6*
-1
+§ 4
 
 Formulare
-Formulare müssen den bundesrechtlichen Vorgaben entsprechen.
+Bei den Quittungs- und Bedenkfristformularen, die für die Erhebung der Ordnungsbussen verwendet werden, sind die bundesrechtlichen Vorgaben einzuhalten.
+1
 
 2
 
-Eine Durchschrift der Quittungs- und Bedenkfristformulare dient als Beleg für die Ordnungsbussenabrechnung.
+Eine Kopie des Quittungs- oder des Bedenkfristformulares dient als Beleg für die Ordnungsbussenabrechnung.
 
-5
+§ 5
 
-SR 741.031
+Kontrolle
+Die Luzerner Polizei führt die Kontrolle über die von den Angehörigen der anderen Vewaltungsorgane eingereichten Belege.
+1
+
+2
+
+Das Polizeikommando erlässt Weisungen über die Einreichung sowie die periodische
+Kontrolle der Belege und Abrechnungen.
+
+§ 6
+
+Verbuchung
+Die von der Luzerner Polizei und den anderen Verwaltungsorganen erhobenen Ordnungsbussen fallen in die Staatskasse.
+1
+
+§ 7
+
+Statistik
+Die Luzerner Polizei führt eine Statistik, aus der die Anzahl sämtlicher nach eidgenössischem und nach kantonalem Recht erhobenen Ordnungsbussen für die einzelnen Übertretungstatbestände festgestellt werden kann.
+1
+
+Anhang 1 Ordnungsbussenliste für
+Widerhandlungen gegen § 8
+Übertretungsstrafgesetz
+§ A1-1
+1
+
+Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
+Ziffer
+
+Übertretung
+
+10a
+
+Wegwerfen, Ablagern oder 40
+Zurücklassen von Abfällen
+ausserhalb von Abfallanlagen oder Sammelstellen:
+einzelne Kleinabfälle (wie
+Dosen, Flaschen, Verpackungen, Zigarettenstummel, Kaugummi, Essensreste)
+
+Busse in Fr.
 
 Nr. 314
 
 3
 
-§ 7*
+Ziffer
 
-Statistik
-Von der Luzerner Polizei ist eine Statistik zu führen, aus der jederzeit die Anzahl der
-erhobenen Ordnungsbussen für die einzelnen Übertretungstatbestände festgestellt werden kann.
-1
+Übertretung
 
-§ 8
+Busse in Fr.
 
-Aufsicht
+10b
 
-Das Justiz- und Sicherheitsdepartement 6 beaufsichtigt die Handhabung des Ordnungsbussenverfahrens auf dem ganzen Kantonsgebiet.
-1
-
-2
-
-Die Weisungen der Luzerner Polizei über die Durchführung des Ordnungsbussenverfahrens und des Busseninkassos sind dem Justiz- und Sicherheitsdepartement zur Genehmigung zu unterbreiten. *
-
-§ 9
-1
-
-Inkraftsetzung
-Diese Verordnung tritt auf den 1. Januar 1973 in Kraft. Sie ist zu veröffentlichen.
-
-Anhang 1: Ordnungsbussenliste für Übertretungen
-gemäss § 8 Übertretungsstrafgesetz *
-§ A1-1 *
-1
-
-1.
-
-2.
-
-6
-
-Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen:
-a.
-einzelne Kleinabfälle wie Dosen, Flaschen, Verpackungen, Zigarettenstummel, Kaugummi, Essensreste
-Fr. 40.–
-b.
-Hundekot, Inhalt eines Aschenbechers
-Fr. 80.–
-c.
-Kleinabfälle unter einer Menge von 5 Litern
-Fr. 80.–
-d.
+Wegwerfen, Ablagern oder
+Zurücklassen von Abfällen
+ausserhalb von Abfallanlagen oder Sammelstellen:
+Hundekot, Inhalt eines
+Aschenbechers
+Wegwerfen, Ablagern oder
+Zurücklassen von Abfällen
+ausserhalb von Abfallanlagen oder Sammelstellen:
+Kleinabfälle unter einer
+Menge von 5 Litern
+Wegwerfen, Ablagern oder
+Zurücklassen von Abfällen
+ausserhalb von Abfallanlagen oder Sammelstellen:
 Abfälle ab 5 Liter
-Fr. 100.–
-e.
+Wegwerfen, Ablagern oder
+Zurücklassen von Abfällen
+ausserhalb von Abfallanlagen oder Sammelstellen:
 Abfälle ab 17 Liter
-Fr. 150.–
-f.
+Wegwerfen, Ablagern oder
+Zurücklassen von Abfällen
+ausserhalb von Abfallanlagen oder Sammelstellen:
 Abfälle ab 35 Liter
-Fr. 220.–
-g.
+Wegwerfen, Ablagern oder
+Zurücklassen von Abfällen
+ausserhalb von Abfallanlagen oder Sammelstellen:
 Abfälle ab 60 bis 110 Liter
-Fr. 300.–
-Verrichtung der Notdurft innerhalb von bewohntem Gebiet
-Fr. 80.–
+Verrichten der Notdurft innerhalb von bewohntem
+Gebiet
 
-Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in
-Kraft seit dem 1. Juli 2003 (G 2003 89).
+80
+
+10c
+
+10d
+
+10e
+
+10f
+
+10g
+
+11
+
+80
+
+100
+
+150
+
+220
+
+300
+
+80
 
 4
 
 Nr. 314
 
-Anhang 2: Ordnungsbussenliste für
-Widerhandlungen gegen das kantonale Jagdrecht *
-§ A2-1 *
+Anhang 2 Ordnungsbussenliste für
+Widerhandlungen gegen Naturschutzrecht
+§ A2-1
 1
 
-1.
-2.
+Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
+Ziffer
 
-3.
-4.
+Übertretung
+
+20
+
+Wauwilermoos: Missach150
+tung des Verbots, die Naturschutzreservatszone vom
+1. März bis 31. Oktober
+ausserhalb des markierten
+Fusswegs zwischen den
+Teichen und der Ron zu
+betreten (§ 6 Abs. 1 Verordnung zum Schutze des
+Wauwilermooses vom
+10. Juli 19703)
+Pflücken, Ausgraben, Aus- 100
+reissen, Wegführen, Anbieten, Verkaufen, Kaufen
+oder Vernichten von nicht
+mehr als fünf Stück wildwachsenden, in ihrem Bestande bedrohten Pflanzen
+(§ 1 Verordnung über den
+Pflanzenschutz vom
+26. November 20194)
+
+21
+
+Busse in Fr.
+
+Anhang 3 Ordnungsbussenliste für
+Widerhandlungen gegen Fischereirecht
+§ A3-1
+1
+
+3
+4
+
+Es besteht folgender Übertretungstatbestand mit Ordnungsbusse:
+
+SRL Nr. 714b
+SRL Nr. 715
+
+Nr. 314
+
+5
+
+Ziffer
+
+Übertretung
+
+Busse in Fr.
+
+30
+
+Nichtmitführen des erforderlichen Ausweises beim
+Fischen (§ 20 Abs. 2 Fischereigesetz vom 30. Juni
+19975)
+
+50
+
+Anhang 4 Ordnungsbussenliste für
+Widerhandlungen gegen Jagdrecht
+§ A4-1
+1
+
+Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
+Ziffer
+
+Übertretung
+
+40a
+
+Missachtung der Jagdbe300
+triebsvorschriften (§ 10
+Abs. 3a Kantonales Jagdgesetz [KJSG] vom 4. Dezember 20176): führende
+Hirschkuh wurde fälschlicherweise als Galt- oder
+Schmaltier angesprochen
+Missachtung der Jagdbe150
+triebsvorschriften (§ 19
+Abs. 3a KJSG): Kolbenhirsch wurde fälschlicherweise als gefegt angesprochen und erlegt
+Missachtung der Jagdbe150
+triebsvorschriften (§ 19
+Abs. 3a KJSG): Gämse
+wurde fälschlicherweise als
+nicht milchtragend angesprochen und erlegt
+
+40b
+
+40c
+
+5
+6
+
+SRL Nr. 720
+SRL Nr. 725
+
+Busse in Fr.
+
+6
+
+Nr. 314
+
+Ziffer
+
+Übertretung
+
+41
+
+Rehgeiss wurde fälschli150
+cherweise als Schmalreh
+angesprochen und erlegt
+(§ 15 Abs. 1b Kantonale
+Jagdverordnung [KJSV]
+vom 23. Januar 20187)
+Missachtung der Kenn200
+zeichnung von Fallen (§ 18
+Abs. 4 KJSV)
+Missachtung der Hundelei- 100
+nenpflicht vom 1. April bis
+31. Juli im Wald und näher
+als 50 m zum Waldrand
+(§ 27 Abs. 1 KJSV)
+
+42
+43
+
+Busse in Fr.
+
+Anhang 5 Ordnungsbussenliste für
+Widerhandlungen gegen Hundehaltungsrecht
+§ A5-1
+1
 
 7
 8
 
-Nichtmitführen des Jagdpasses nach § 17 Absatz 8 des Kantonalen Jagdgesetzes
-vom 4. Dezember 20177
-Fr. 20.–
-Missachtung der Jagdbetriebsvorschriften nach § 19 Absatz 3a des Kantonalen
-Jagdgesetzes
-a.
-führende Hirschkuh wurde fälschlicherweise als Galt- oder Schmaltier
-angesprochen und erlegt
-Fr. 300.–
-b.
-Kolbenhirsch wurde fälschlicherweise als gefegt angesprochen und erlegt
-Fr. 150.–
-c.
-Gämse wurde fälschlicherweise als nicht milchtragend angesprochen und
-erlegt
-Fr. 150.–
-Missachtung der Kennzeichnung von Fallen nach § 18 Absatz 4 der Kantonalen
-Jagdverordnung vom 23. Januar 20188
-Fr. 200.–
-Missachtung der Hundeleinenpflicht nach § 27 Absatz 1 der Kantonalen Jagdverordnung
-Fr. 100.–
+Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
+Ziffer
 
-SRL Nr. 725
+Übertretung
+
+50
+
+Missachtung des Verbotes 100
+des Mitführens oder Laufenlassens von Hunden in
+Friedhöfen, Badeanstalten,
+Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen
+von Schulhausanlagen und
+Spiel- und Sportfeldern (§ 2
+Verordnung über das Halten
+von Hunden vom 10. Dezember 19738)
+
 SRL Nr. 725a
+SRL Nr. 849
+
+Busse in Fr.
 
 Nr. 314
 
-5
+7
+
+Ziffer
+
+Übertretung
+
+51a
+
+Missachtung des Leinen100
+zwangs in öffentlich zugänglichen Lokalen, wie
+namentlich in Wirtschaften
+und Verkaufsläden, in Parkanlagen, in öffentlichen
+Verkehrsmitteln und auf
+verkehrsreichen Strassen
+(§ 3 Verordnung über das
+Halten von Hunden)
+Missachtung des Leinen150
+zwangs in Naturschutzgebieten (§ 3 Verordnung
+über das Halten von Hunden)
+
+51b
+
+Busse in Fr.
+
+8
+
+Nr. 314
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
-Erlasstitel
-Ingress
-Ingress
-§1
-§1
-§ 1 Abs. 2bis
-§ 1 Abs. 3
-§ 1 Abs. 5
-§2
-§ 2 Abs. 1
-§3
-§ 3 Abs. 2
-§4
-§5
-§6
-§7
-§ 8 Abs. 2
-Titel Anhang 1:
-§ A1-1
-Titel Anhang 2:
-§ A2-1
 
 Beschlussdatum
-22.12.1972
-17.03.2009
-20.08.2013
-23.01.2018
-10.11.2009
-23.01.2018
-20.08.2013
-23.01.2018
-23.01.2018
-10.11.2009
-23.01.2018
-06.04.2004
-20.08.2013
-14.12.2010
-20.08.2013
-10.11.2009
-10.11.2009
-10.11.2009
-23.01.2018
-20.08.2013
-23.01.2018
-23.01.2018
+26.11.2019
 
 Inkrafttreten
-01.01.1973
-01.05.2009
-01.10.2013
-01.04.2018
-01.01.2010
-01.04.2018
-01.10.2013
-01.04.2018
-01.04.2018
-01.01.2010
-01.04.2018
-01.05.2004
-01.10.2013
-01.01.2011
-01.10.2013
-01.01.2010
-01.01.2010
-01.01.2010
-01.04.2018
-01.10.2013
-01.04.2018
-01.04.2018
+01.01.2020
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 
 Fundstelle G
-V XVIII 550
-G 2009 77
-G 2013 390
-G 2018-015
-G 2009 369
-G 2018-015
-G 2013 390
-G 2018-015
-G 2018-015
-G 2009 369
-G 2018-015
-G 2004 290
-G 2013 390
-G 2010 358
-G 2013 390
-G 2009 369
-G 2009 369
-G 2009 369
-G 2018-015
-G 2013 390
-G 2018-015
-G 2018-015
-
-6
+G 2019-061
 
 Nr. 314
 
+9
+
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
-22.12.1972
-06.04.2004
-17.03.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-14.12.2010
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-23.01.2018
-23.01.2018
-23.01.2018
-23.01.2018
-23.01.2018
-23.01.2018
-23.01.2018
-23.01.2018
+26.11.2019
 
 Inkrafttreten
-01.01.1973
-01.05.2004
-01.05.2009
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2011
-01.10.2013
-01.10.2013
-01.10.2013
-01.10.2013
-01.10.2013
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
+01.01.2020
 
 Element
 Erlass
-§3
-Erlasstitel
-§1
-§2
-§6
-§7
-§ 8 Abs. 2
-§4
-Ingress
-§ 1 Abs. 2bis
-§ 3 Abs. 2
-§5
-§ A1-1
-Ingress
-§1
-§ 1 Abs. 3
-§ 1 Abs. 5
-§ 2 Abs. 1
-Titel Anhang 1:
-Titel Anhang 2:
-§ A2-1
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
 
 Fundstelle G
-V XVIII 550
-G 2004 290
-G 2009 77
-G 2009 369
-G 2009 369
-G 2009 369
-G 2009 369
-G 2009 369
-G 2010 358
-G 2013 390
-G 2013 390
-G 2013 390
-G 2013 390
-G 2013 390
-G 2018-015
-G 2018-015
-G 2018-015
-G 2018-015
-G 2018-015
-G 2018-015
-G 2018-015
-G 2018-015
+G 2019-061
