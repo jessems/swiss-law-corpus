@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/180897/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/180898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 409
 Verordnung
 über die Sonderschulung
-vom 11. Dezember 2007 (Stand 1. September 2017)
+vom 11. Dezember 2007 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999 1,
@@ -383,16 +383,14 @@ e.
 bei Sprachbehinderung
 1. * Basisstufe / Primarschule
 6,1
-2. * Sekundarschule
-7,6
 1
 
 Nr. 409
 
 7
 
-f.
-
+2. * Sekundarschule
+7,6
 bei Verhaltensbehinderung
 1. * Basisstufe / Primarschule
 6,1
@@ -401,6 +399,8 @@ bei Verhaltensbehinderung
 2
 In den Lektionen gemäss Absatz 1 sind die Pensen der Fachlehrpersonen für zusätzliche unterrichtsbezogene, pädagogische und pädagogisch-therapeutische Massnahmen
 sowie die Pensen der Klassenassistenzen und der Praktikantinnen und Praktikanten inbegriffen. *
+f.
+
 3
 
 Die Klassenlehrpersonen und die Fachlehrpersonen werden zu 100 Prozent, die Klassenassistenzen zu 50 Prozent und die Praktikantinnen und Praktikanten zu 25 Prozent
@@ -482,15 +482,15 @@ an.
 § 28
 
 Anrechenbarer Betriebsaufwand
-Die Eckwerte für den anrechenbaren Betriebsaufwand richten sich nach den Bestimmungen der Verordnung zum Gesetz über die sozialen Einrichtungen vom 11. Dezember
-20073.
+Die Eckwerte für den anrechenbaren Betriebsaufwand richten sich nach den Bestimmungen der Verordnung zum Gesetz über die sozialen Einrichtungen vom 7. Januar
+20203. *
 1
 
 2
 3
 
 SRL Nr. 896
-G 2007 544 (SRL Nr. 894b)
+SRL Nr. 894b
 
 Nr. 409
 
@@ -660,10 +660,10 @@ Titel 6
 § 24
 § 25
 § 25 Abs. 1
+§ 28 Abs. 1
 § 29
 § 30
 § 30
-§ 30 Abs. 1
 
 Beschlussdatum
 11.12.2007
@@ -722,10 +722,10 @@ Beschlussdatum
 24.05.2011
 07.09.2012
 20.01.2015
+07.01.2020
 24.05.2011
 24.05.2011
 24.05.2016
-24.05.2011
 
 Inkrafttreten
 01.01.2008
@@ -784,10 +784,10 @@ Inkrafttreten
 01.08.2011
 01.11.2012
 01.08.2015
+01.01.2020
 01.08.2011
 01.08.2011
 01.08.2016
-01.08.2011
 
 Änderung
 Erstfassung
@@ -847,9 +847,9 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
-Titel geändert
 geändert
+Titel geändert
+Titel geändert
 
 Fundstelle G
 G 2007 506
@@ -908,13 +908,14 @@ G 2011 166
 G 2011 166
 G 2012 231
 G 2015 46
+G 2020-002
 G 2011 166
 G 2011 166
 G 2016 83
-G 2011 166
 
 12
 Element
+§ 30 Abs. 1
 § 30 Abs. 1
 § 30a
 § 30a Abs. 3
@@ -923,6 +924,7 @@ Element
 
 Nr. 409
 Beschlussdatum
+24.05.2011
 24.05.2016
 07.09.2012
 07.09.2012
@@ -930,6 +932,7 @@ Beschlussdatum
 07.09.2012
 
 Inkrafttreten
+01.08.2011
 01.08.2016
 01.11.2012
 01.08.2013
@@ -942,8 +945,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Fundstelle G
+G 2011 166
 G 2016 83
 G 2012 231
 G 2012 231
@@ -1272,6 +1277,7 @@ Beschlussdatum
 22.08.2017
 22.08.2017
 22.08.2017
+07.01.2020
 
 Nr. 409
 Inkrafttreten
@@ -1280,6 +1286,7 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.09.2017
+01.01.2020
 
 Element
 § 23 Abs. 1, f., 1.
@@ -1287,6 +1294,7 @@ Element
 § 23 Abs. 2
 § 23 Abs. 3bis
 § 23 Abs. 4bis
+§ 28 Abs. 1
 
 Änderung
 geändert
@@ -1294,6 +1302,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2017-091
@@ -1301,3 +1310,4 @@ G 2017-091
 G 2017-091
 G 2017-091
 G 2017-091
+G 2020-002
