@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "725.100"
 title: "Gesetz über die Grundbuchabgaben"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.100/versions/2503/show_as_json"
+version: "2020-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.100/versions/2796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/452"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Grundbuchabgaben
 
-Vom 07.05.1980 (Stand 01.01.2018)
+Vom 07.05.1980 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -145,7 +145,7 @@ beschliesst:
 
 - a) \* vertragliche Grundpfandrechte:
 - b) gesetzliche Grundpfandrechte
-  -  zu Gunsten des Verkäufers, der Miterben, der Gemeinde, des Pfrundnehmers oder des Bauhandwerkers:
+  -  zu Gunsten des Verkäufers, der Miterben, des Kantons, der Gemeinde, des Pfrundnehmers oder des Bauhandwerkers:
   -  bei gleichzeitiger Abtretung an Dritte oder bei Ausstellung eines Schuldbriefes:
 - c) leere Pfandstelle:
 - d) Aufteilung oder Zusammenlegung von Pfandstellen:
@@ -242,6 +242,7 @@ Bd. 10 S. 243
 | 24.05.2011 | 01.01.2012 | § 23 Abs. 1, lit. e) | aufgehoben | 2011/6-07 |
 | 27.06.2017 | 01.01.2018 | Ingress | geändert | 2017/9-09 |
 | 27.06.2017 | 01.01.2018 | § 19 Abs. 1 | geändert | 2017/9-09 |
+| 19.11.2019 | 01.01.2020 | § 23 Abs. 1, lit. b), 1. | geändert | 2019/7-18 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -259,6 +260,7 @@ Bd. 10 S. 243
 | § 22 | 25.11.2008 | 01.07.2009 | aufgehoben | 2009 S. 105 |
 | § 23 Abs. 1 | 21.03.1995 | 01.01.1996 | geändert | 1995 S. 139 |
 | § 23 Abs. 1, lit. a) | 25.11.2008 | 01.07.2009 | geändert | 2009 S. 105 |
+| § 23 Abs. 1, lit. b), 1. | 19.11.2019 | 01.01.2020 | geändert | 2019/7-18 |
 | § 23 Abs. 1, lit. e) | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-07 |
 | § 30 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 369 |
 | § 34 | 09.03.1999 | 01.08.1999 | totalrevidiert | 1999 S. 117 |
