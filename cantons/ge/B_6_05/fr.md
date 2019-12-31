@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2019-06-15"
-source: "https://www.lexfind.ch/tolv/176028/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/190269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ B 6 05
 
 Tableau historique
 du 13 avril 1984
-(Entrée en vigueur : 1 er janvier 1985)
+(Entrée en vigueur : 1er janvier 1985)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -28,11 +28,13 @@ Ville de Genève
 
 Collex-Bossy
 
+Onex
+
 Aire-la-Ville
 
-Collonge-Bellerive Perly-Certoux
+Collonge-Bellerive
 
-Onex
+Perly-Certoux
 
 Anières
 
@@ -66,7 +68,9 @@ Russin
 
 Bernex
 
-Grand-Saconnex Satigny
+Grand-Saconnex
+
+Satigny
 
 Carouge
 
@@ -92,7 +96,9 @@ Laconnex
 
 Vandœuvres
 
-Chêne-Bougeries Lancy
+Chêne-Bougeries
+
+Lancy
 
 Vernier
 
@@ -203,12 +209,11 @@ Habitants
 
 plus de
 
+30 000
+
 16. 80 membres pour la Ville de Genève.
 
 Art. 6 (42) Nombre des conseillers municipaux
-
-30 000
-
 Le Conseil d'Etat arrête avant toute élection générale le nombre des conseillers municipaux à élire dans chaque commune en se fondant sur l'état de la population au 30 juin de l'année
 précédant l'élection.
 Art. 7 (46)
@@ -286,6 +291,7 @@ Section 2 Procédure
 Art. 17 Règlement
 Le conseil municipal édicte un règlement fixant la procédure des délibérations. Ce règlement doit être approuvé par le Conseil d’Etat.
 Art. 18(23) Publicité des séances
+
 1 Les séances sont publiques.
 2 Le conseil municipal siège à huis clos :
 a) pour délibérer sur les demandes de naturalisation d’étrangers de plus de 25 ans;
@@ -296,7 +302,6 @@ Art. 19 Quorum de présence
 Naturalisations
 
 2 La délibération qui porte sur l’examen d’une demande de naturalisation a lieu en présence de la majorité des membres du conseil.
-
 Art. 20 Quorum de vote
 Majorité simple
 
@@ -373,6 +378,7 @@ placements du patrimoine financier sous réserve de l’article 48, lettre j; (9
 f) les comptes annuels de la commune dans leur intégralité; (49)
 g) les emprunts et les cautionnements communaux, les mises en gage de biens communaux ainsi que les prêts en espèces qui n’ont pas un but social sous réserve de l’article
 48, lettre j;
+
 h) la garantie financière accordée à des entreprises privées ou à des personnes morales de droit public;
 i) les comptes annuels des institutions dont l’administration ou la surveillance incombe à la commune;
 j) l’acceptation des donations et les legs à la commune avec ou sans destination mais avec charges et conditions sous réserve de l’article 48, lettre i;
@@ -388,7 +394,6 @@ cantonales,(41)
 la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(41)
 l) les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
 m) les projets de construction, de transformation ou de démolition d’immeubles communaux, d’ouverture ou de suppression de voies publiques communales, de travaux publics,
-
 à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus; (9)
 n) l’expropriation pour cause d’utilité publique communale;
 o) la modification des limites du territoire de la commune;
@@ -458,6 +463,7 @@ Art. 35 Droit de préemption en faveur des communes
 Chapitre V(40) Initiative populaire communale
 Art. 36 Objets soumis au droit d’initiative
 1 Dans les limites des lois fédérales et cantonales, le droit d’initiative s’exerce sur les objets suivants :
+
 a) la construction, la démolition et l’acquisition d’immeubles communaux;
 b) l’ouverture ou la suppression de rues ou de chemins communaux;
 c) les travaux d’utilité publique communaux;
@@ -477,7 +483,6 @@ validité de l’initiative.(44)
 contre la décision sur la validité de l’initiative. (40)
 3 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le conseil municipal décide immédiatement de préparer ou non un contreprojet qui peut, le
 cas échéant, être approuvé lors de la même séance.(40)
-
 4 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 2 vaut décision de refus de l’initiative sans contreprojet. (40)
 5 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement. (40)
 Art. 36D(5) Acceptation
@@ -535,6 +540,7 @@ Répartition
 
 2 La répartition des fonctions doit figurer au procès-verbal de la première séance de la législature.
 3 Les adjoints rendent compte au maire de leurs activités déléguées.
+
 4 Dans le cadre de ses fonctions déléguées, l’adjoint agit au nom du maire, à moins qu’il n’en soit stipulé autrement.
 5 Le Conseil d’Etat est informé de la répartition des fonctions entre le maire et ses adjoints, ainsi que des délégations de compétences du maire à ceux-ci.
 Art. 45 Remplacement
@@ -556,7 +562,6 @@ c) les conseillers administratifs;
 d) les conseillers administratifs des communes de plus de 50 000 habitants;
 e) les conseillers administratifs de la Ville de Genève.
 2 Il édicte les règles impératives minimales relatives à :
-
 a) l’affiliation à un système de prévoyance professionnelle;
 b) les indemnités journalières consécutives à une incapacité de travail pour cause de maladie, de grossesse ou d’accident.
 
@@ -616,6 +621,7 @@ Art. 52 Constitution
 2 Les statuts et leurs modifications sont soumis à l’approbation des conseils municipaux. Lorsque le groupement compte 30 communes ou plus, les modifications des statuts doivent
 être approuvées par au moins deux tiers des communes membres.(56)
 3 Les statuts ne peuvent contenir de restrictions à l’exercice du droit de référendum municipal.
+
 Art. 53 Personnalité juridique
 L’arrêté du Conseil d’Etat, qui approuve la délibération créant le groupement, confère à ce dernier le caractère de corporation de droit public.
 Art. 54 Responsabilité civile
@@ -643,7 +649,6 @@ doit être approuvé par au moins deux tiers des communes membres. (56)
 4 Les communes membres sont solidairement responsables des dettes que le groupement ne serait pas en mesure de payer.
 Art. 58 Adhésion
 La commune qui entend devenir membre du groupement doit faire approuver sa décision par le conseil municipal.
-
 Art. 59 Retrait
 La commune qui entend se retirer du groupement doit faire approuver sa décision par le conseil municipal.
 Art. 60 Dissolution
@@ -695,6 +700,7 @@ mesure du possible, à une représentation complète et proportionnelle des dive
 4 Le nombre initial des délégués par commune est fixé, en principe, en proportion du nombre d'habitants au 31 décembre de l'année précédant la création de la communauté; il est
 revu à chaque début de législature municipale. D'autres clés de répartition peuvent être prévues par les statuts.
 5 Les compétences, la périodicité des séances et la procédure de décision du conseil sont fixées par les statuts ou par le règlement du conseil.
+
 6 Le conseil édicte un règlement fixant les modalités de son fonctionnement.
 7 L'article 29, alinéa 2, de la présente loi concernant les délibérations soumises à référendum est applicable aux délibérations du conseil. Pour le surplus et sauf dispositions contraires
 des statuts en matière de quorum, les dispositions des chapitres III et IV du titre II sont applicables par analogie aux délibérations du conseil.
@@ -723,7 +729,6 @@ d’électeurs requis dans cette commune pour demander un référendum municipal
 Art. 72(46) Dispositions comptables et sur le contrôle
 Les dispositions comptables et sur le contrôle de la présente loi et de son règlement d'application s’appliquent aux communautés de communes.
 Art. 73(46) Incompatibilités
-
 Les dispositions de l’article 47 sont applicables par analogie aux membres du conseil et du bureau.
 Art. 74(46) Retrait d'une commune
 1 La commune qui entend se retirer de la communauté doit faire approuver sa décision par une délibération du conseil municipal, prise à la majorité absolue des membres présents.
@@ -798,7 +803,6 @@ Chapitre II Contrôle des délibérations
 Art. 88(46) Transmission des délibérations
 1 Toutes les délibérations du conseil municipal sont transmises au département.
 2 Sous réserve des dispositions concernant le référendum facultatif et des articles 89, 90, 91, 92 et 93 (47) ainsi que de toute loi spéciale, elles sont exécutoires de plein droit.
-
 Art. 89(46) Annulation de délibération
 Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 a) en dehors des séances légalement convoquées;
@@ -843,6 +847,7 @@ la commune, qui peut recourir à la chambre administrative de la Cour de justice
 Art. 92(46) Naturalisations
 Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
 Art. 93(46) Approbation en vertu d’une loi
+
 La création de fondations d’intérêt public communal ne peut être autorisée qu’en vertu d’une loi.
 
 Chapitre III(49) Sommation – Suspension – Administration provisoire
@@ -883,7 +888,6 @@ f) pour infraction grave aux lois et règlements.
 2 Les conseillers administratifs, les maires et les adjoints révoqués ne sont pas immédiatement rééligibles.
 
 Titre VI Recours
-
 Art. 100 (49) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès
 au dossier de la cause.
@@ -925,6 +929,7 @@ budget vaut comme base légale pour les charges de fonctionnement qu’il prévo
 Non-affectation des impôts généraux
 
 7 L'affectation d'une part fixe des impôts généraux pour couvrir directement le financement de dépenses déterminées n'est pas autorisée.
+
 Art. 105 (49) Référentiel comptable
 1 Les principes et méthodes comptables applicables en matière de présentation du budget et des comptes annuels sont définis par le modèle comptable harmonisé pour les cantons et
 les communes MCH2 publié par la Conférence des directeurs cantonaux des finances.
@@ -963,7 +968,7 @@ d'évaluation des biens et les indicateurs financiers.
 Art. 109 (49) Informations des départements
 Le département des finances et des ressources humaines (54), de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et
 financière nécessaires au bouclement des comptes.
-Art. 110 (49) Comptes tenus par le département des finances et des ressources humaines (54)
+Art. 110 (49) Comptes tenus par le département des finances et des ressources humaines(54)
 1 Le département des finances et des ressources humaines (54) tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de
 Genève.
 2 En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
@@ -975,17 +980,15 @@ Chapitre III(49) Budget, crédits budgétaires et plan d'investissement
 Art. 112 (49) Présentation du budget
 1 Le département fixe par voie de circulaire les règles de présentation et de contenu du budget.
 2 Le département fixe par voie réglementaire les règles de présentation et de contenu du budget, des crédits budgétaires et du plan d’investissement.
-Art. 113 (49) Approbation du budget
-1 Le budget de fonctionnement doit être approuvé par le conseil municipal le 15 novembre au plus tard. Il est transmis au département.
-2 Il est approuvé par décision du département avant le 31 décembre.
-3 Si le budget de fonctionnement ne peut être approuvé par le département avant le 31 décembre, le conseil municipal doit voter un ou plusieurs douzièmes provisionnels. Le Conseil
-d'Etat fixe par voie réglementaire les règles d'application.
-4 Dans les communes de plus de 50 000 habitants, le budget de fonctionnement doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé par arrêté du
-Conseil d’Etat le 20 février au plus tard. Dans l’intervalle, le budget tel qu’approuvé par le conseil municipal peut être mis en œuvre, à titre provisoire, sans que la commune ne doive
-voter un ou plusieurs douzièmes provisionnels.
-5 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé.
-6 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par le maire ou le conseil administratif, sans prévoir concurremment la
-couverture financière de ce dépassement. L’emprunt ne peut être considéré comme une couverture financière.
+Art. 113 (59) Approbation du budget
+1 Le budget de fonctionnement doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé conformément aux articles 90 et 91 le 20 février au plus tard.
+Dans l’intervalle, le budget tel qu’approuvé par le conseil municipal peut être mis en œuvre, à titre provisoire, sans que la commune ne doive voter un ou plusieurs douzièmes
+provisionnels.
+2 Si le budget de fonctionnement n’est pas approuvé par le conseil municipal avant le 31 décembre, le conseil municipal doit voter un ou plusieurs douzièmes provisionnels. Le Conseil
+d’Etat fixe par voie réglementaire les règles d’application.
+3 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé.
+4 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par l’exécutif, sans prévoir concurremment la couverture financière de ce
+dépassement. L’emprunt ne peut être considéré comme une couverture financière.
 Art. 114 (49) Inscription d’office
 1 Lorsqu’une charge que la loi rend obligatoire pour une commune n’a pas été portée au budget de fonctionnement, le Conseil d’Etat invite le conseil municipal à l’y inscrire.
 2 En cas de refus, le Conseil d’Etat, par arrêté, inscrit d’office cette charge au budget de fonctionnement de la commune; il en prévoit la couverture, soit en réduisant lui-même les
@@ -1002,6 +1005,7 @@ Art. 116 (49) Recours au Grand Conseil
 jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances.
 2 Si le recours est renvoyé à une commission, celle-ci doit entendre 2 délégués désignés par la commune intéressée.
 3 Le recours a un effet suspensif.
+
 Art. 117 (49) Informations aux communes
 1 Le département des finances et des ressources humaines (54) transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à
 l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
@@ -1076,6 +1080,7 @@ Art. 128 (49) Clause abrogatoire
 La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à l’exception des articles 6 et 10 qui demeurent en vigueur jusqu’à la fin de la législature 1983-1987.
 Art. 129 (49) Entrée en vigueur
 1 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi sous réserve des articles 5, 7 et 9, alinéa 2.
+
 2 L’article 5 entre en vigueur par arrêté du Conseil d’Etat pour l’organisation des élections municipales prévues en 1987.
 3 Les articles 7 et 9, alinéa 2, entrent en vigueur après les élections municipales prévues en 1987.
 Art. 130 (49) Dispositions transitoires
@@ -1124,100 +1129,129 @@ L sur l’administration des communes
 
 Modifications :
 1. n.t. : 86/2
-12.09.1985 01.01.1986
 2. n.t. : 54/1
-24.02.1989 22.04.1989
 3. n.t. : 30/1p, 30/1r
-07.06.1990 11.08.1990
 4. n.t. : 71
-13.03.1992 21.07.1992
 5. n. : 30/1y, 36A-36G; n.t. : 29/2
-01.04.1993 22.05.1993
 6. n. : (d. : 77/2 >> 77/4) 77/2-3; n.t. : 73/1
+
+12.09.1985 01.01.1986
+24.02.1989 22.04.1989
+07.06.1990 11.08.1990
+13.03.1992 21.07.1992
 01.04.1993 22.05.1993
+01.04.1993 22.05.1993
+
 7. n. : 30A, 48/w; n.t. : 29/3; a. : 30/2
-29.04.1993 26.06.1993
 8. n.t. : dénomination du département (48/d, 49/1)
-28.04.1994 25.06.1994
 9. n.t. : 30/1a, 30/1e-f, 30/1k, 30/1m, 31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1, 74/3-4, 75/1, 76, 77/1-2, 77/4
-14.05.1998 11.07.1998
 10. n.t. : 30/1x
-14.05.1998 11.07.1998
 11. n. : 74/6
-23.10.1998 19.12.1998
 12. n.t. : 48/f
-05.11.1998 01.06.1999
 13. n. : 30/1z, 30A/1f
-04.12.1998 06.02.1999
 14. n.t. : 28/1-2
-20.05.1999 10.07.1999
 15. n. : 86A; n.t. : 85-86
-11.06.1999 01.01.2000
 16. n.t. : 30/1r, 48/w
-28.10.1999 01.01.2000
 17. n. : 65A; n.t. : 65
-01.12.2000 01.09.2001
 18. n. : 30/2, (d. : 48/w >> 48/x) 48/w;
-22.03.2001 19.05.2001
 n.t. : 48/v
 19. n.t. : 47/1
-23.03.2001 19.05.2001
+
+29.04.1993 26.06.1993
+28.04.1994 25.06.1994
+14.05.1998 11.07.1998
+14.05.1998 11.07.1998
+23.10.1998 19.12.1998
+05.11.1998 01.06.1999
+04.12.1998 06.02.1999
+20.05.1999 10.07.1999
+11.06.1999 01.01.2000
+28.10.1999 01.01.2000
+01.12.2000 01.09.2001
+22.03.2001 19.05.2001
+
 20. n.t. : 10/2
-05.04.2001 02.06.2003
 21. n.t. : 30/1k 3°
+
+05.04.2001 02.06.2003
 06.04.2001 02.06.2001
+
 22. n. : 30/3, chap. VA, 37A
-28.06.2001 15.11.2001
 23. n. : 10/4, 25/5, (d. : 30/3 >> 30/4) 30/3, 48/y;
-05.10.2001 01.03.2002
 n.t. : 8/2, 18, 29/2;
 a. : 27
 24. n. : 10/5; n.t. : 25 (note), 25/5
-26.04.2002 01.03.2002
+
+28.06.2001 15.11.2001
+05.10.2001 01.03.2002
+
 25. n. : (d. : 30A/2 >> 30A/3) 30A/2
-29.11.2002 25.01.2003
 26. a. : 30/4, chap. VA du titre II, 37A
+
+29.11.2002 25.01.2003
 02.05.2003 20.09.2003
+
 27. n.t. : rectification selon 7C/1, B 2 05 (49)
-28.02.2006 28.02.2006
 28. n.t. : 23
+
+28.02.2006 28.02.2006
 24.01.2008 01.07.2008
+
 29. n. : (d. : 86A/2 >> 86A/1) 86A/2;
-18.09.2008 01.01.2009
 a. : 86A/1, 86A/3, 86A/4
 30. n.t. : 30A/2
-03.04.2009 09.06.2009
 a. rectification selon 7B/3, B 2 05 (ad 86A, erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008)
-—
-—
+
+18.09.2008 01.01.2009
+
 31. a. : 49/2
-27.08.2009 01.01.2011
 32. n.t. : rectification selon 7C/1, B 2 05 (49/1)
+
+27.08.2009 01.01.2011
 18.05.2010 18.05.2010
+
 33. n.t. : 68, 70, 74/2, 74/4; a. : 69
-02.07.2010 31.08.2010
 34. n.t. : rectification selon 7C/1, B 2 05 (25/5, 86A/1)
+
+02.07.2010 31.08.2010
 31.08.2010 31.08.2010
+
 35. n. : 2/2, chap. I du titre IV, chap. II du titre IV, 60A, 60B, 60C, 60D, 89/2;
-19.11.2010 25.01.2011
 n.t. : titre IV
 36. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2)
-01.01.2011 01.01.2011
+
+19.11.2010 25.01.2011
+
 37. a. : 85
-27.05.2011 27.09.2011
 38. n.t. : rectification selon 7C/1, B 2 05 (49)
-03.09.2012 03.09.2012
 39. n.t. : 30/1s
+
+27.05.2011 27.09.2011
+03.09.2012 03.09.2012
 30.11.2012 26.01.2013
+
 40. n. : 36C/5;
-21.03.2013 01.06.2013
 n.t. : 4, 29/2, 32, 33/1, chap. V du titre II, 36/2, 36C/1, 36C/2, 36C/3, 36C/4, 39, 40, 47/1, 47/2;
 a. : 30/1y, 36A, 36B
 41. n. : (d. : 30/1k 4° >> 30/1k 5°) 30/1k 4°;
-14.02.2014 26.04.2014
 n.t. : 30/1k 5°, 83/1
 42. n.t. : 6, 39/2
+
+21.03.2013 01.06.2013
+
+23.03.2001 19.05.2001
+
+26.04.2002 01.03.2002
+
+03.04.2009 09.06.2009
+—
+—
+
+01.01.2011 01.01.2011
+
+14.02.2014 26.04.2014
 11.04.2014 14.06.2014
+
 43. n.t. : rectification selon 7C/1, B 2 05 (49)
 15.05.2014 15.05.2014
 44. n.t. : 36C/1
@@ -1247,14 +1281,19 @@ a. : chap. III du titre V ( d. : chap. IV-V du titre V >> chap. III-IV du titre 
 52. n. : 30/4, 30/5, 33/3, 110/3
 17.03.2017 13.05.2017
 53. n. : 47A; n.t. : 30/1v
-25.01.2018 01.01.2019
 54. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2)
-04.09.2018 04.09.2018
 55. n.t. : 30A/3a
-12.10.2018 08.12.2018
 56. n.t. : 52/2, 57/2
+
+25.01.2018 01.01.2019
+04.09.2018 04.09.2018
+12.10.2018 08.12.2018
 25.01.2019 23.03.2019
+
 57. n. : 131
-31.01.2019 15.06.2019
 58. n.t. : rectification selon 7C/1, B 2 05 (49, 81/4)
+59. n.t. : 113
+
+31.01.2019 15.06.2019
 14.05.2019 14.05.2019
+18.10.2019 01.01.2020
