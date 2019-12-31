@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/44469/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/44470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Ausführungsbestimmungen zum kantonalen
 Unterstützungsgesetz * (ABzUG)
-Vom 8. November 2005 (Stand 1. Januar 2018)
+Vom 8. November 2005 (Stand 1. Januar 2020)
 
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 18 des kantonalen Unterstützungsgesetzes2)
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 18 des kantonalen Unterstützungsgesetzes2)
 von der Regierung erlassen am 8. November 2005
 
 1. Unterstützungsleistungen der Gemeinde *
@@ -64,34 +64,34 @@ BR 546.250
 Art. 3 *
 Grundbedarf
 1
-Der Grundbedarf für den Lebensunterhalt beträgt bei
+Der Grundbedarf für den Lebensunterhalt beträgt bei: *
 Haushaltsgrösse
 
 Pauschale pro Monat
 
 1 Person
 
-Fr. 986.–
+Fr. 997.– *
 
 2 Personen
 
-Fr. 1509.–
+Fr. 1525.– *
 
 3 Personen
 
-Fr. 1834.–
+Fr. 1854.– *
 
 4 Personen
 
-Fr. 2110.–
+Fr. 2134.– *
 
 5 Personen *
 
-Fr. 2386.– *
+Fr. 2413.– *
 
 pro weitere Person *
 
-Fr. 200.–
+Fr. 202.– *
 
 Art. 4
 Einkommensfreibetrag
@@ -140,11 +140,13 @@ Fr. 2000.–
 d)
 Maximal pro Familie:
 Fr. 10 000.–
-2
-Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens einzubeziehen.
+
 2
 
 546.270
+2
+
+Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens einzubeziehen.
 Art. 6
 Integrationszulage
 1
@@ -177,21 +179,21 @@ Motorfahrzeug
 Wer ein Motorfahrzeug im Eigentum hat, ohne darauf aus beruflichen oder gesundheitlichen Gründen angewiesen zu sein, dem wird der Vermögenswert, der über dem
 Vermögensfreibetrag liegt, angerechnet. *
 2
-Wer ein Motorfahrzeug regelmässig benutzt, ohne darauf aus beruflichen oder ge sundheitlichen Gründen angewiesen zu sein, hat zu belegen, dass er nicht über zusätzliches Einkommen oder Vermögen verfügt und die Unterstützung nicht zweckentfremdet wird. Kann dies nicht belegt werden, wird das Budget neu berechnet oder
+Wer ein Motorfahrzeug regelmässig benutzt, ohne darauf aus beruflichen oder gesundheitlichen Gründen angewiesen zu sein, hat zu belegen, dass er nicht über zusätzliches Einkommen oder Vermögen verfügt und die Unterstützung nicht zweckentfremdet wird. Kann dies nicht belegt werden, wird das Budget neu berechnet oder
 werden betreffend die Benützung des Motorfahrzeuges Auflagen erlassen. *
+
+3
+
+546.270
 Art. 10
 Jugendliche und junge Erwachsene
 1
 Für die Berechnung des Unterstützungsanspruchs von Jugendlichen und jungen Erwachsenen bis zum 25. Altersjahr sind die finanziellen Verhältnisse der Eltern und
 der Lebensbedarf des elterlichen Haushaltes massgebend. In die Berechnung des
 Lebensbedarfs der Eltern sind mit Ausnahme der in Artikel 2 Litera g und h aufgeführten Fälle keine separaten Wohnkosten für Jugendliche und jugendliche Erwachsene einzubeziehen.
-3
-
-546.270
 2
-
 Jugendlichen und jungen Erwachsenen steht ein selbstständiger Unterstützungsanspruch zu, wenn sie verheiratet sind oder das Wohnen im elterlichen Haushalt unzumutbar ist. Für die Berechnung des Unterstützungsanspruches von Jugendlichen und
-jungen Erwachsenen mit einem selbständigen Unterstützungsanspruch sind die effektiven Kosten, maximal aber die Ansätze für den Zweipersonenhaushalt umge rechnet auf die Einzelperson anzuwenden.
+jungen Erwachsenen mit einem selbständigen Unterstützungsanspruch sind die effektiven Kosten, maximal aber die Ansätze für den Zweipersonenhaushalt umgerechnet auf die Einzelperson anzuwenden.
 3
 Die zuständige Gemeinde kann Leistungen der unterhaltspflichtigen Eltern und
 Verwandten, die sich weigern ihren Pflichten nachzukommen, bevorschussen.
@@ -219,8 +221,7 @@ Personen mit Kurzaufenthaltsbewilligung wird ausschliesslich Nothilfe gemäss Ar
 kein Anspruch auf Sozialhilfe.
 2
 Ist die Rückreise aus medizinischer Sicht möglich, beschränkt sich die Nothilfe auf
-die Unterstützung bei der Rückkehr in den Wohnsitz-, Aufenthalts- oder Heimat staat.
-
+die Unterstützung bei der Rückkehr in den Wohnsitz-, Aufenthalts- oder Heimatstaat.
 4
 
 546.270
@@ -421,6 +422,8 @@ Inkrafttreten
 24.01.2017
 06.02.2018
 06.02.2018
+25.06.2019
+25.06.2019
 
 01.01.2016
 01.01.2016
@@ -441,6 +444,28 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2018
+01.01.2020
+01.01.2020
+
+25.06.2019
+
+01.01.2020
+
+25.06.2019
+
+01.01.2020
+
+25.06.2019
+
+01.01.2020
+
+25.06.2019
+
+01.01.2020
+
+25.06.2019
+
+01.01.2020
 
 8
 
@@ -488,6 +513,25 @@ Art. 12c
 Art. 12d
 Art. 12c Abs. 1, c)
 Art. 12c Abs. 1, d)
+Art. 3 Abs. 1
+Art. 3 Abs. 1, Tabelle, "1
+Person" / "Pauschale pro
+Monat"
+Art. 3 Abs. 1, Tabelle, "2
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "4
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person" /
+"Pauschale pro Monat"
 
 Änderung
 Erstfassung
@@ -541,6 +585,8 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
 
 2015-048
 2015-048
@@ -561,6 +607,28 @@ eingefügt
 2017-001
 2018-001
 2018-001
+2019-008
+2019-008
+
+geändert
+
+2019-008
+
+geändert
+
+2019-008
+
+geändert
+
+2019-008
+
+geändert
+
+2019-008
+
+geändert
+
+2019-008
 
 546.270
 
@@ -570,13 +638,32 @@ Erlass
 Erlasstitel
 Titel 1.
 Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, Tabelle, "1
+Person" / "Pauschale pro
+Monat"
+Art. 3 Abs. 1, Tabelle, "2
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "4
+Personen" / "Pauschale
+pro Monat"
 Art. 3 Abs. 1, Tabelle, "5
 Personen"
 Art. 3 Abs. 1, Tabelle, "5
 Personen" / "Pauschale
 pro Monat"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
 Art. 3 Abs. 1, Tabelle,
 "pro weitere Person"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person" /
+"Pauschale pro Monat"
 Art. 4 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1, a)
@@ -615,25 +702,61 @@ Beschluss
 14.04.2015
 24.01.2017
 06.11.2012
-15.12.2015
+25.06.2019
+25.06.2019
 
 Inkrafttreten
 01.01.2006
 01.05.2015
 01.01.2017
 01.01.2013
-01.01.2016
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
 geändert
 eingefügt
 totalrevidiert
-umbenannt
+geändert
+geändert
 
 AGS Fundstelle
 2015-016
 2017-001
+2019-008
+2019-008
+
+25.06.2019
+
+01.01.2020
+
+geändert
+
+2019-008
+
+25.06.2019
+
+01.01.2020
+
+geändert
+
+2019-008
+
+25.06.2019
+
+01.01.2020
+
+geändert
+
+2019-008
+
+15.12.2015
+
+01.01.2016
+
+umbenannt
+
 2015-048
 
 15.12.2015
@@ -644,6 +767,14 @@ geändert
 
 2015-048
 
+25.06.2019
+
+01.01.2020
+
+geändert
+
+2019-008
+
 15.12.2015
 
 01.01.2016
@@ -651,6 +782,14 @@ geändert
 eingefügt
 
 2015-048
+
+25.06.2019
+
+01.01.2020
+
+geändert
+
+2019-008
 
 12.12.2006
 15.12.2015
@@ -772,3 +911,7 @@ geändert
 2015-048
 
 9
+
+546.270
+
+10
