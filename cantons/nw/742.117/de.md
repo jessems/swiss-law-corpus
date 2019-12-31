@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "742.117"
-title: "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2019 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen"
+title: "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2020 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/181419/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/181421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32152"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 742.117
 Regierungsratsbeschluss
 betreffend die Festlegung der Höhe der Pflegetaxen
-2019 für Pflegeleistungen von Organisationen der
+2020 für Pflegeleistungen von Organisationen der
 Krankenpflege und Hilfe zu Hause sowie
 Pflegefachpersonen
-vom 24. September 20181
+vom 24. September 20191
 
 Der R e g ier u ngs r a t v on N i d wa ld e n,
 gestützt auf Art. 28h Abs. 2 des Einführungsgesetzes vom 25. Oktober
@@ -25,7 +25,7 @@ bes c h l ies s t:
 Die Pflegetaxen für Pflegeleistungen der zugelassenen Organisationen
 der Krankenpflege und Hilfe zu Hause sowie der selbständig erwerbenden Pflegefachpersonen gemäss Art. 28f Abs. 3 Ziff. 2 kKVG2 betragen
 für Klientinnen und Klienten mit zivilrechtlichem Wohnsitz im Kanton ab
-1. Januar 2019 je Stunde:
+1. Januar 2020 je Stunde:
 a. für Massnahmen der Abklärung und der Beratung
 (Art. 7 Abs. 2 lit. a der Krankenpflege-Leistungsver- Fr.
 128.00
@@ -39,15 +39,15 @@ c. für Massnahmen der Grundpflege
 Fr.
 90.00
 
-Stand: 1. Januar 2019
+Stand: 15. Januar 2020
 
 1
 
 742.117
 2.
-Die Pflegetaxen für ambulante Pflegeleistungen der Pflegeheime, die gemäss Art. 28f Abs. 3 Ziff. 3 kKVG3 als Organisationen der Krankenpflege
+Die Pflegetaxen für ambulante Pflegeleistungen der Pflegeheime, die gemäss Art. 28f Abs. 3 Ziff. 3 kKVG2 als Organisationen der Krankenpflege
 und Hilfe zu Hause anerkannt sind, betragen für Klientinnen und Klienten
-mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2019 je Stunde:
+mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2020 je Stunde:
 a. für Massnahmen der Abklärung und der Beratung
 (Art. 7 Abs. 2 lit. a KLV3)
 Fr.
@@ -68,16 +68,16 @@ eine pauschale Vergütung je Stunde:
 a. für Massnahmen der Abklärung und der Beratung
 (Art. 7 Abs. 2 lit. a der KLV3)
 Fr.
-3.00
+5.00
 b. für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV)
 Fr.
-32.00
-für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV) bei Minderjährigen, die Anspruch auf Leistungen gemäss IVG4 haben
-Fr.
-16.00
+34.00
+c. für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV) bei Minderjährigen, die Anspruch auf Leistungen gemäss IVG4 ha- Fr.
+18.00
+ben
 5.
-Der Regierungsratsbeschluss vom 26. September 2017 betreffend die
-Festlegung der Höhe der Pflegetaxen 2018 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen5 wird aufgehoben.
+Der Regierungsratsbeschluss vom 24. September 2018 betreffend die
+Festlegung der Höhe der Pflegetaxen 2019 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen5 wird aufgehoben.
 
 2
 
@@ -88,17 +88,16 @@ kKVG2).
 _____________________
 1
 
-A 2018, 1665
-NG 742.1; unter Berücksichtigung der Änderung vom 13. Dezember 2017 (in Kraft ab
-1. Januar 2019)
-3
+A 2019, 1652
+NG 742.1
 SR 832.112.31
 4
 SR 831.20
 5
-A 2017, 1677
+A 2018, 1665
 2
+3
 
-Stand: 1. Januar 2019
+Stand: 15. Januar 2020
 
 3
