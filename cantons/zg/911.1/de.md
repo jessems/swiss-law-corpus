@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "911.1"
 title: "Verordnung über die Organisation und die Aufgaben der wirtschaftlichen Landesversorgung"
 lang: "de"
-version: "2016-06-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/911.1/versions/1543/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/911.1/versions/2059/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19935"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation und die Aufgaben der wirtschaftlichen Landesversorgung
 
-Vom 22. September 1998 (Stand 1. Juni 2016)
+Vom 22. September 1998 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -69,7 +69,7 @@ beschliesst:
 - c) \* sie organisiert die Ausbildung und den Einsatz seiner Mitarbeiterinnen und Mitarbeiter;
 - d) \* sie berät und überprüft die mit den Aufgaben der wirtschaftlichen Landesversorgung betrauten Gemeindestellen.
 
-<sup>3</sup> Massnahmen, die eine Zusammenarbeit in einem anderen Bereich der Gesamtverteidigung erforderlich machen, sind mit dem Stabschef des kantonalen Führungsstabs abzusprechen.
+<sup>3</sup> Massnahmen, die eine Zusammenarbeit in einem anderen Bereich der Gesamtverteidigung erforderlich machen, sind mit der Chefin oder dem Chef des kantonalen Führungsstabs abzusprechen. \*
 
 ###### § 6 Abteilungen und Dienststellen der KZWL \*
 
@@ -135,6 +135,7 @@ GS 26, 119
 | 10.05.2016 | 01.06.2016 | § 7 Abs. 2 | geändert | GS 2016/014 |
 | 10.05.2016 | 01.06.2016 | § 7 Abs. 3 | geändert | GS 2016/014 |
 | 10.05.2016 | 01.06.2016 | § 8 Abs. 1 | geändert | GS 2016/014 |
+| 10.12.2019 | 01.01.2020 | § 5 Abs. 3 | geändert | GS 2019/089 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -153,6 +154,7 @@ GS 26, 119
 | § 5 Abs. 2, b) | 10.05.2016 | 01.06.2016 | geändert | GS 2016/014 |
 | § 5 Abs. 2, c) | 10.05.2016 | 01.06.2016 | geändert | GS 2016/014 |
 | § 5 Abs. 2, d) | 10.05.2016 | 01.06.2016 | geändert | GS 2016/014 |
+| § 5 Abs. 3 | 10.12.2019 | 01.01.2020 | geändert | GS 2019/089 |
 | § 6 | 10.05.2016 | 01.06.2016 | Titel geändert | GS 2016/014 |
 | § 6 Abs. 1 | 09.07.2002 | 01.08.2002 | geändert | GS 27, 449 |
 | § 6 Abs. 1 | 10.05.2016 | 01.06.2016 | geändert | GS 2016/014 |
