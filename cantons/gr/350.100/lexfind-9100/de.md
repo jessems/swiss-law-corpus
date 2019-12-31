@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/48327/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/48329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (EGzStPO)
-Vom 16. Juni 2010 (Stand 1. Januar 2019)
+Vom 16. Juni 2010 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -59,7 +59,7 @@ Art. 2
 Kantonale Straftatbestände
 1. Allgemein
 1
-Auf die nach kantonalem Recht strafbaren Handlungen finden die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches2) sinngemäss Anwendung.
+Auf die nach kantonalem Recht strafbaren Handlungen finden die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches1) sinngemäss Anwendung.
 2
 Sofern nicht ausdrücklich oder nach dem Sinn der Vorschrift nur die vorsätzliche
 Begehung mit Strafe bedroht ist, ist auch die fahrlässige Begehung strafbar.
@@ -67,28 +67,29 @@ Art. 3
 2. Verfahren
 1
 Die Verfolgung und Beurteilung von Straftaten nach kantonalem Recht richten sich
-nach der Strafprozessordnung3) beziehungsweise der Jugendstrafprozessordnung4).
+nach der Strafprozessordnung2) beziehungsweise der Jugendstrafprozessordnung3).
 2
 Vorbehalten bleiben besondere Verfahrensvorschriften.
 Art. 4
 Kommunale Straftatbestände
 1
 Die Zuständigkeit der Gemeinden zum Erlass von Strafbestimmungen richtet sich
-nach dem kantonalen Gemeindegesetz5).
+nach dem kantonalen Gemeindegesetz4).
 2
 Das Verfahren zur Verfolgung und Beurteilung von Straftaten nach kommunalem
-Recht richtet sich nach dem Verwaltungsrechtspflegegesetz 6), soweit sie nicht von
-Jugendlichen im Sinn des Jugendstrafgesetzes7) verübt worden sind oder besondere
+Recht richtet sich nach dem Verwaltungsrechtspflegegesetz 5), soweit sie nicht von
+Jugendlichen im Sinn des Jugendstrafgesetzes6) verübt worden sind oder besondere
 Verfahrensvorschriften bestehen. Das Verfahren gegen Jugendliche richtet sich nach
-der Jugendstrafprozessordnung8).
+der Jugendstrafprozessordnung7).
 3
 Die Gemeinden können ein Ordnungsbussenverfahren vorsehen. Die entsprechenden Bestimmungen dieses Gesetzes gelten sinngemäss.
 Art. 5
 Verfahrenssprache
 1
 Die Verfahrenssprachen der Strafbehörden im Kanton Graubünden richten sich
-nach dem kantonalen Sprachengesetz9).
+nach dem kantonalen Sprachengesetz8).
 
+1)
 2)
 3)
 4)
@@ -96,7 +97,6 @@ nach dem kantonalen Sprachengesetz9).
 6)
 7)
 8)
-9)
 
 2
 
@@ -611,13 +611,17 @@ Verwaltungsstrafrecht des Bundes5);
 b)
 die ersten Massnahmen bei Flugunfällen.
 2
-Die Aufgaben der Kantonspolizei im Bereich des bundesrechtlichen Ordnungsbussenverfahrens richten sich nach der kantonalen Gesetzgebung über das Strassenverkehrsrecht6).
+…*
 Art. 44
 Gemeinden
 1
 Die Verfolgung und Beurteilung von Übertretungen nach kantonalem oder nach
 Bundesrecht obliegt den Gemeinden, wenn ein Gesetz dies ausdrücklich vorsieht.
-
+2
+Ist die Gemeinde zur Verfolgung und Beurteilung von kantonalrechtlichen Übertretungen zuständig, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz6). Besondere Verfahrensvorschriften bleiben vorbehalten.
+3
+Bei der Verfolgung und Beurteilung von bundesrechtlichen Übertretungen ist die
+Gemeinde einzig für das Ordnungsbussenverfahren zuständig.
 1)
 2)
 3)
@@ -632,15 +636,24 @@ BR 310.100 und BR 310.250
 BR 350.110
 SR 312.0
 SR 313.0
-BR 870.100 und 870.110
+BR 370.100
 
 350.100
+5.1.A ORDNUNGSBUSSENVERFAHREN NACH
+BUNDESRECHT *
+Art. 44a *
+Zuständigkeiten
+1
+Die Regierung bezeichnet die kantonalen Verwaltungsstellen, die zur Erhebung von
+Ordnungsbussen gemäss bundesrechtlicher Ordnungsbussengesetzgebung 7) ermächtigt sind.
 2
-
-Ist die Gemeinde zur Verfolgung und Beurteilung von kantonalrechtlichen Übertretungen zuständig, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz7). Besondere Verfahrensvorschriften bleiben vorbehalten.
+Die Kantonspolizei ist zuständig, Ordnungsbussen nach bundesrechtlicher Ordnungsbussengesetzgebung zu erheben, sofern keine andere spezialrechtliche Zuständigkeit besteht.
 3
-Bei der Verfolgung und Beurteilung von bundesrechtlichen Übertretungen ist die
-Gemeinde einzig für das Ordnungsbussenverfahren zuständig.
+Die Gemeinden sind zuständig, Ordnungsbussen nach bundesrechtlicher Ordnungsbussengesetzgebung zu erheben, wenn ein Gesetz dies ausdrücklich vorsieht.
+Art. 44b *
+Ordentliches Verfahren
+1
+Das ordentliche Strafverfahren wird von der kantonal sachlich zuständigen Behörde geführt.
 
 5.2. ORDNUNGSBUSSENVERFAHREN NACH KANTONALEM
 RECHT
@@ -670,6 +683,13 @@ vollendet haben;
 d)
 wenn der Täterschaft zusätzlich eine Widerhandlung vorgeworfen wird, die
 nicht in der Bussenliste aufgeführt ist;
+7)
+
+SR 741.03; 741.031
+
+13
+
+350.100
 e)
 wenn die Täterschaft das Ordnungsbussenverfahren ablehnt.
 2
@@ -678,14 +698,6 @@ auferlegt.
 3
 Lehnt die Person eine von mehreren ihr vorgeworfenen Übertretungen ab, oder
 übersteigt die Gesamtbusse den Betrag von 1000 Franken, so werden alle Übertretungen im ordentlichen Verfahren beurteilt.
-
-7)
-
-BR 370.100
-
-13
-
-350.100
 Art. 47
 Bussenliste und zuständige Organe
 1
@@ -724,6 +736,10 @@ a)
 der Grosse Rat bei Freiheitsstrafen von mehr als zwei Jahren;
 b)
 die Regierung in den übrigen Fällen.
+
+14
+
+350.100
 Art. 51
 Verfahren
 1
@@ -732,12 +748,7 @@ die zuständige Vollzugsbehörde etwas anderes verfügt.
 2
 Ist das Gesuch nicht offensichtlich unzulässig oder unbegründet, führt das Departement die notwendigen Erhebungen durch. Es holt die Stellungnahme des urteilenden
 Gerichts und der mit dem Strafvollzug betrauten Organe ein.
-
-14
-
-350.100
 3
-
 Der Entscheid des Grossen Rates beziehungsweise der Regierung wird der gesuchstellenden Person, dem urteilenden Gericht und der Vollzugsbehörde mit kurzer
 schriftlicher Begründung mitgeteilt.
 Art. 52
@@ -766,14 +777,6 @@ Soweit grossrätliche Verordnungen, die den Vorgaben von Artikel 32 Absatz 1
 Kantonsverfassung6) nicht entsprechen, den Bestimmungen der Schweizerischen
 Strafprozessordnung7) oder deren Umsetzung in diesem Gesetz widersprechen, kann
 der Grosse Rat sie durch Verordnung an diese Erlasse anpassen.
-Art. 55
-Übergangsrecht
-1
-Vor dem Inkrafttreten dieses Gesetzes begangene, noch nicht richterlich beurteilte
-Widerhandlungen gegen Strafbestimmungen des Gesetzes über die Strafrechtspflege
-vom 8. Juni 1958 werden nach den Bestimmungen des Anhanges zu diesem Gesetz
-beurteilt.
-
 1)
 2)
 3)
@@ -793,6 +796,13 @@ SR 312.0
 15
 
 350.100
+Art. 55
+Übergangsrecht
+1
+Vor dem Inkrafttreten dieses Gesetzes begangene, noch nicht richterlich beurteilte
+Widerhandlungen gegen Strafbestimmungen des Gesetzes über die Strafrechtspflege
+vom 8. Juni 1958 werden nach den Bestimmungen des Anhanges zu diesem Gesetz
+beurteilt.
 Art. 56
 Referendum und Inkrafttreten
 1
@@ -819,6 +829,10 @@ Beschluss
 02.02.2016
 02.02.2016
 31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
 
 Inkrafttreten
 01.01.2011
@@ -828,6 +842,10 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -837,6 +855,10 @@ Art. 19 Abs. 1
 Art. 19 Abs. 3
 Art. 20 Abs. 1
 Art. 28a
+Art. 43 Abs. 2
+Titel 5.1.a
+Art. 44a
+Art. 44b
 
 Änderung
 Erstfassung
@@ -846,6 +868,10 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-005
@@ -853,6 +879,10 @@ AGS Fundstelle
 2016-001
 2016-001
 2018-023
+2019-029
+2019-029
+2019-029
+2019-029
 
 17
 
@@ -867,6 +897,10 @@ Art. 20 Abs. 1
 Art. 27
 Art. 28a
 Art. 34 Abs. 1, a)
+Art. 43 Abs. 2
+Titel 5.1.a
+Art. 44a
+Art. 44b
 
 18
 
@@ -878,6 +912,10 @@ Beschluss
 07.12.2011
 31.08.2018
 13.01.2015
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
 
 Inkrafttreten
 01.01.2011
@@ -887,6 +925,10 @@ Inkrafttreten
 01.01.2013
 01.01.2019
 01.01.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
@@ -896,6 +938,10 @@ geändert
 totalrevidiert
 eingefügt
 geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2016-001
@@ -903,3 +949,7 @@ AGS Fundstelle
 2016-001
 2018-023
 2015-005
+2019-029
+2019-029
+2019-029
+2019-029

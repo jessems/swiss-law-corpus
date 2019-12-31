@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "rm"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/48327/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/48329/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha introductiva tar il cudesch da procedura penala
 svizzer (LItCPP)
-dals 16-06-2010 (versiun dals 01-01-2019)
+dals 16-06-2010 (versiun dals 01-01-2020)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -144,7 +144,7 @@ procuratura directiva u dal procuratur directiv per giuvenils.
 La procura publica ha sia sedia uffiziala a Cuira e maina posts externs decentrals.
 4
 La regenza regla ils detagls da l'organisaziun ed ils lieus dals posts externs en
-in'ordinaziun2). Ella po divider la procura publica en partiziuns che vegnan per regla
+in'ordinaziun1). Ella po divider la procura publica en partiziuns che vegnan per regla
 manadas da las procuraturas publicas directivas e dals procuraturs publics directivs.
 Art. 8
 Cumposiziun
@@ -165,7 +165,7 @@ En cas da basegn po la regenza nominar procuraturas publicas extraordinarias e
 procuraturs publics extraordinaris sco er procuraturas extraordinarias e procuraturs
 extraordinaris per giuvenils.
 
-2)
+1)
 
 DG 350.110
 
@@ -607,7 +607,7 @@ Art. 37
 Custs da procedura
 1
 L'adossament dals custs da procedura sa drizza tenor il cudesch da procedura
-penala2) e tenor la procedura penala per giuvenils3).
+penala1) e tenor la procedura penala per giuvenils2).
 2
 Las taxas vegnan calculadas tenor las expensas e tenor las relaziuns economicas da
 la persuna che ha da surpigliar ils custs.
@@ -619,9 +619,9 @@ d'ina sentenzia motivada cumplettamain, vegn la taxa reducida adequatamain.
 L'autezza da la taxa vegn reglada en in'ordinaziun:
 a)
 da la regenza per proceduras davant autoritads administrativas e da la procura
-publica4);
+publica3);
 b)
-da la dretgira chantunala per proceduras giudizialas 5).
+da la dretgira chantunala per proceduras giudizialas 4).
 Art. 38
 Regulaziun da custs spezials
 1
@@ -638,10 +638,10 @@ Per mintga cas mainan las autoritads penalas in agen quint.
 Dal rest sa drizza la contabilitad tenor la legislaziun davart las finanzas
 respectivamain tenor las disposiziuns davart l'organisaziun e davart l'execuziun
 giudiziala.
+1)
 2)
 3)
 4)
-5)
 
 CS 312.0
 CS 312.1
@@ -684,11 +684,22 @@ cumpetenza – senza in'attribuziun speziala – tar l'uffizi responsabel en cha
 2
 La procedura sa drizza tenor il cudesch da procedura penala 4) e tenor questa lescha.
 Resalvadas restan prescripziuns da procedura spezialas.
-
+Art. 43
+Polizia chantunala
+1
+La polizia chantunala ha l'incumbensa da:
+a)
+cooperar sco persuna d'uffizi chantunala tar perquisiziuns da chasas tenor il
+dretg penal administrativ federal5);
+b)
+prender las emprimas mesiras tar accidents da sgol.
+2
+…*
 1)
 2)
 3)
 4)
+5)
 
 12
 
@@ -696,21 +707,9 @@ CS 312.0
 DG 310.100 e DG 310.250
 DG 350.110
 CS 312.0
+CS 313.0
 
 350.100
-Art. 43
-Polizia chantunala
-1
-La polizia chantunala ha l'incumbensa da:
-a)
-cooperar sco persuna d'uffizi chantunala tar perquisiziuns da chasas tenor il
-dretg penal administrativ federal1);
-b)
-prender las emprimas mesiras tar accidents da sgol.
-2
-Las incumbensas da la polizia chantunala en il sectur da la procedura federala da
-multas disciplinaras sa drizzan tenor la legislaziun chantunala davart il traffic sin
-via2).
 Art. 44
 Vischnancas
 1
@@ -719,10 +718,32 @@ federal è chaussa da las vischnancas, sch'ina lescha prevesa expressivamain qua
 2
 Sche la vischnanca è cumpetenta per persequitar e per giuditgar surpassaments dal
 dretg chantunal, sa drizza la procedura tenor la lescha davart la giurisdicziun
-administrativa3). Resalvadas restan prescripziuns da procedura spezialas.
+administrativa1). Resalvadas restan prescripziuns da procedura spezialas.
 3
 En il rom da la persecuziun e dal giudicament da surpassaments dal dretg federal è
 la vischnanca cumpetenta mo per la procedura da multas disciplinaras.
+
+5.1.A PROCEDURA DA MULTAS DISCIPLINARAS TENOR IL
+DRETG FEDERAL *
+Art. 44a *
+Cumpetenzas
+1
+La regenza designescha ils posts chantunals d'administraziun ch'èn cumpetents per
+incassar multas disciplinaras tenor la legislaziun federala davart las multas
+disciplinaras2).
+2
+La polizia chantunala è cumpetenta per incassar multas disciplinaras tenor la
+legislaziun federala davart las multas disciplinaras, uschenavant ch'i na dat naginas
+autras cumpetenzas sin basa da leschas spezialas.
+3
+Las vischnancas èn cumpetentas per incassar multas disciplinaras tenor la
+legislaziun federala davart las multas disciplinaras, sch'ina lescha prevesa quai
+explicitamain.
+Art. 44b *
+Procedura ordinaria
+1
+La procedura penala ordinaria vegn realisada da l'autoritad chantunala ch'è
+cumpetenta en chaussa.
 
 5.2. PROCEDURA DA MULTAS DISCIPLINARAS TENOR IL
 DRETG CHANTUNAL
@@ -735,7 +756,18 @@ registrabels e sch'ina lescha prevesa expressivamain quai.
 2
 La multa disciplinara dastga importar maximalmain 500 francs ed i na dastgan
 vegnir incassads nagins ulteriurs custs.
+
+1)
+2)
+
+DG 370.100
+CS 741.03; 741.031
+
+13
+
+350.100
 3
+
 La vita anteriura e las relaziuns persunalas da la delinquenta u dal delinquent na
 vegnan betg resguardadas en il rom da la procedura da multas disciplinaras.
 Art. 46
@@ -750,19 +782,7 @@ en cas da cuntravenziuns che n'èn betg vegnidas observadas u constatadas d'in
 organ da polizia autorisà u da l'autoritad administrativa cumpetenta sezza;
 c)
 en cas da cuntravenziuns da giuvenils che n'han betg anc cumplenì 15 onns;
-1)
-2)
-3)
-
-CS 313.0
-DG 870.100 e DG 870.110
-DG 370.100
-
-13
-
-350.100
 d)
-
 sch'i vegn ultra da quai reproschà a la delinquenta u al delinquent ina
 cuntravenziun che na figurescha betg sin la glista da multas;
 e)
@@ -803,6 +823,9 @@ delict ubain da la delinquenta u dal delinquent – che l'artitgel 46 da questa 
 betg vegnì resguardà, annullescha ella la multa disciplinara ed applitgescha la
 procedura ordinaria.
 
+14
+
+350.100
 6. Grazia
 Art. 50
 Princip
@@ -811,12 +834,7 @@ Tras la grazia pon chastis legalmain valaivels vegnir relaschads dal tuttafatg u
 part ubain vegnir transfurmads en chastis pli miaivels, sch'igl èn avant maun
 circumstanzas extraordinarias che laschan parair l'execuziun dal chasti en il cas
 concret sco mesira malgista e betg giustifitgada.
-
-14
-
-350.100
 2
-
 Davart dumondas da grazia decida definitivamain:
 a)
 il cussegl grond en cas da chastis che priveschan da la libertad da passa 2
@@ -854,59 +872,60 @@ b)
 participaziun dals 9 da zercladur 1996 al concordat davart l'assistenza
 giudiziala e la collavuraziun interchantunala en chaussas penalas dals 5 da
 november 19922).
-2
-Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
-lescha, vegnan applitgadas las disposiziuns correspundentas dal cudesch da
-procedura penala3) respectivamain da la procedura penala per giuvenils 4) sco er da
-questa lescha.
-Art. 54
-Midada dal dretg vertent
-1
-La midada da leschas vegn reglada en l'agiunta5).
+
 1)
 2)
-3)
-4)
-5)
 
 CUL 1958, 141; DG 350.000
 CUL 1996, 3627; DG 350.035
-CS 312.0
-CS 312.1
-L'agiunta n'è betg cuntegnida en il DG. Vesair FUC 2010, 2431 ss.
 
 15
 
 350.100
 2
 
+Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
+lescha, vegnan applitgadas las disposiziuns correspundentas dal cudesch da
+procedura penala1) respectivamain da la procedura penala per giuvenils 2) sco er da
+questa lescha.
+Art. 54
+Midada dal dretg vertent
+1
+La midada da leschas vegn reglada en l'agiunta3).
+2
 Sche ordinaziuns dal cussegl grond na correspundan betg a las directivas da
-l'artitgel 32 alinea 1 da la constituziun chantunala 1) e cuntrafan a las disposiziuns dal
-cudesch da procedura penala2) u a sia realisaziun en questa lescha, las po il cussegl
+l'artitgel 32 alinea 1 da la constituziun chantunala 4) e cuntrafan a las disposiziuns dal
+cudesch da procedura penala5) u a sia realisaziun en questa lescha, las po il cussegl
 grond adattar a quests relaschs tras in'ordinaziun.
 Art. 55
 Dretg transitoric
 1
 Cuntravenziuns cunter disposiziuns penalas da la lescha davart la procedura penala
-dals 8 da zercladur 19583) ch'èn vegnidas commessas avant l'entrada en vigur da la
+dals 8 da zercladur 19586) ch'èn vegnidas commessas avant l'entrada en vigur da la
 lescha qua avant maun e che n'èn anc betg vegnidas giuditgadas d'ina dretgira
 vegnan giuditgadas tenor las disposiziuns da l'agiunta tar la lescha qua avant maun.
 Art. 56
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 4).
+Questa lescha è suttamessa al referendum facultativ 7).
 2
-La regenza fixescha il termin da l'entrada en vigur 5).
+La regenza fixescha il termin da l'entrada en vigur 8).
 
 1)
 2)
 3)
 4)
-
 5)
+6)
+7)
+
+8)
 
 16
 
+CS 312.0
+CS 312.1
+L'agiunta n'è betg cuntegnida en il DG. Vesair FUC 2010, 2431 ss.
 DG 110.100
 CS 312.0
 CUL 1958, 141; DG 350.000
@@ -925,6 +944,10 @@ Conclus
 02-02-2016
 02-02-2016
 31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
 
 Entrada en vigur
 01-01-2011
@@ -934,6 +957,10 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2019
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
 
 Element
 relasch
@@ -943,6 +970,10 @@ Art. 19 al. 1
 Art. 19 al. 3
 Art. 20 al. 1
 Art. 28a
+Art. 43 al. 2
+Titel 5.1.a
+Art. 44a
+Art. 44b
 
 Modificaziun
 emprima versiun
@@ -952,6 +983,10 @@ midada
 midada
 midada
 integraziun
+aboliziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-005
@@ -959,6 +994,10 @@ Publicaziun en la CUL
 2016-001
 2016-001
 2018-023
+2019-029
+2019-029
+2019-029
+2019-029
 
 17
 
@@ -973,6 +1012,10 @@ Art. 20 al. 1
 Art. 27
 Art. 28a
 Art. 34 al. 1, a)
+Art. 43 al. 2
+Titel 5.1.a
+Art. 44a
+Art. 44b
 
 18
 
@@ -984,6 +1027,10 @@ Conclus
 07-12-2011
 31-08-2018
 13-01-2015
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
 
 Entrada en vigur
 01-01-2011
@@ -993,6 +1040,10 @@ Entrada en vigur
 01-01-2013
 01-01-2019
 01-01-2016
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
 
 Modificaziun
 emprima versiun
@@ -1002,6 +1053,10 @@ midada
 revisiun totala
 integraziun
 midada
+aboliziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2016-001
@@ -1009,3 +1064,7 @@ Publicaziun en la CUL
 2016-001
 2018-023
 2015-005
+2019-029
+2019-029
+2019-029
+2019-029
