@@ -3,115 +3,56 @@ jurisdiction: "AI"
 number: "941.210"
 title: "Verordnung über das Eichwesen"
 lang: "de"
-version: "2007-03-20"
-source: "https://www.lexfind.ch/tolv/2942/de"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/941.210/versions/1713/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/935"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Appenzell Innerrhoden
 
 941.210
 
 Verordnung über das Eichwesen
-vom 26. Februar 2007 (Stand 20. März 2007)
+
+vom 26.02.2007 (Stand 01.01.2020)
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-in Ausführung von Art. 14 des Bundesgesetzes über das Messwesen vom
-9. Juni 1977 und der zugehörigen Verordnungen sowie gestützt auf Art. 27
-Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
+in Ausführung von Art. 14 des Bundesgesetzes über das Messwesen vom 9. Juni 1977 und der zugehörigen Verordnungen sowie gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-Art. 1
-Die Oberaufsicht über das Eichwesen obliegt der Standeskommission, der
-Vollzug dem Justiz-, Polizei- und Militärdepartement (nachfolgend Departement genannt).
-1
 
-2
+###### Art. 1
 
-Das Departement kann den Vollzug ganz oder teilweise Dritten übertragen.
+<sup>1</sup> Die Oberaufsicht über das Eichwesen obliegt der Standeskommission, der Vollzug dem Justiz-, Polizei- und Militärdepartement (nachfolgend Departement genannt).
 
-Art. 2
-1
+<sup>2</sup> Das Departement kann den Vollzug ganz oder teilweise Dritten übertragen.
 
-Der Kanton Appenzell I.Rh. bildet einen Eichkreis.
+###### Art. 2
 
-Art. 3 *
-1
+<sup>1</sup> Der Kanton Appenzell I.Rh. bildet einen Eichkreis.
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+###### Art. 2a \*
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Die Standeskommission kann für den Ersatz von Auslagen im Eichwesen Pauschalansätze festlegen.
 
-941.210
+###### Art. 3 \*
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-Änderungstabelle – Nach Beschluss
-Beschluss
+cGS -
 
-Inkrafttreten
+# Änderungstabelle – Nach Beschluss
 
-Element
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 26.02.2007 | 26.02.2007 | Erlass | Erstfassung | - |
+| 20.03.2007 | 20.03.2007 | Art. 3 | geändert | - |
+| 24.06.2019 | 01.01.2020 | Art. 2a | eingefügt | 2019-22 |
 
-Änderung
+# Änderungstabelle – Nach Artikel
 
-cGS Publikation
-
-26.02.2007
-
-26.02.2007
-
-Erlass
-
-Erstfassung
-
--
-
-20.03.2007
-
-20.03.2007
-
-Art. 3
-
-geändert
-
--
-
-2
-
-941.210
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-26.02.2007
-
-26.02.2007
-
-Erstfassung
-
--
-
-Art. 3
-
-20.03.2007
-
-20.03.2007
-
-geändert
-
--
-
-3
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 26.02.2007 | 26.02.2007 | Erstfassung | - |
+| Art. 2a | 24.06.2019 | 01.01.2020 | eingefügt | 2019-22 |
+| Art. 3 | 20.03.2007 | 20.03.2007 | geändert | - |
