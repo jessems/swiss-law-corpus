@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.1"
 title: "Gesetz über die Krankenversicherung"
 lang: "fr"
-version: "1996-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.1/versions/2141/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.1/versions/2744/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19097"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur l'assurance maladie
 
-du 22.06.1995 (état 01.01.1996)
+du 22.06.1995 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -71,6 +71,24 @@ ordonne:
 <sup>2</sup> Le Conseil d'Etat fixe annuellement les subventions pour les catégories d'assurés sur la base des primes retenues par les assureurs et en tenant compte d'une moyenne régionale.
 
 <sup>3</sup> La subvention ne peut toutefois dépasser le 100 pour cent de la prime effective de l'assurance maladie obligatoire des soins.
+
+###### Art. 7a \* Limites de revenus
+
+<sup>1</sup> Le Conseil d'Etat fixe les revenus médians déterminants pour les personnes seules sans enfant, pour les personnes seules avec enfant(s), pour les couples sans enfant et pour les couples avec enfant(s).
+
+<sup>2</sup> Les limites de revenus donnant droit à la réduction des primes des personnes de condition économique modeste ne doivent pas être inférieures au 70 pour cent du revenu médian déterminant visé à l’alinéa premier.
+
+<sup>3</sup> Les limites de revenus donnant droit à la réduction des primes des enfants et des jeunes adultes en formation des familles de bas et moyens revenus correspondent au 100 pour cent du revenu médian déterminant visé à l’alinéa premier.
+
+###### Art. 7b \* Détermination des réductions de primes
+
+<sup>1</sup> Le Conseil d’Etat fixe annuellement les réductions de primes en tenant compte que:
+
+- a) les créances impayées sont prises en charge au sens de l’article 64a de la loi fédérale sur l’assurance-maladie;
+- b) les bénéficiaires des prestations complémentaires à l'AVS/AI obtiennent une réduction correspondant aux 100 pour cent de la prime de référence au sens de l’article 10 de la loi fédérale sur les prestations complémentaires;
+- c) les bénéficiaires de l'aide sociale obtiennent une réduction correspondant aux 100 pour cent de la prime de référence.
+
+<sup>2</sup> Indépendamment des dépenses prévues au 1<sup>er</sup> alinéa, le Conseil d’Etat adapte annuellement dans le cadre du budget le montant total alloué aux réductions de primes des ménages de bas et moyens revenus en tenant compte de l’évolution moyenne des primes du canton et des moyens financiers disponibles.
 
 ###### Art. 8 Echelonnement
 
@@ -154,6 +172,12 @@ ordonne:
 
 <sup>2</sup> Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
+# T1 Diposition transitoire de la modification du 12.03.2020 \*
+
+###### Art. T1 - 1 \*
+
+<sup>1</sup> Les réductions de primes de l’année 2020 servent de référence pour la mise en œuvre de l’article 7b alinéa 2.
+
 RCV RO/GS 1995 f 49, 166 | d 51, 170
 
 # Tableau des modifications par date de décision
@@ -161,9 +185,17 @@ RCV RO/GS 1995 f 49, 166 | d 51, 170
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 22.06.1995 | 01.01.1996 | Acte législatif | première version | RO/GS 1995 f 49, 166 \| d 51, 170 |
+| 12.03.2020 | 01.01.2020 | Art. 7a | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 7b | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Titre T1 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. T1 - 1 | introduit | RO/AGS 2020-065, 2020-066 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 22.06.1995 | 01.01.1996 | première version | RO/GS 1995 f 49, 166 \| d 51, 170 |
+| Art. 7a | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 7b | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Titre T1 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. T1 - 1 | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
