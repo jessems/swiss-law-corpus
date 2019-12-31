@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "524.2"
 title: "Verordnung über den Vollzug der Bundesgesetzgebung über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/524.2/versions/1006/show_as_json"
+version: "2020-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/524.2/versions/1290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2087"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Vollzug der Bundesgesetzgebung über Waffen, Waffenzubehör und Munition
 
-vom 05.01.1999 (Stand 01.01.2016)
+vom 05.01.1999 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -30,6 +30,20 @@ beschliesst:
 <sup>1</sup> Das Polizeikommando vollzieht die Bundesgesetzgebung über Waffen, Waffenzubehör und Munition, soweit in dieser Verordnung keine andere Stelle als zuständig bezeichnet wird.
 
 <sup>2</sup> Bewilligungsgesuche können beim Polizeikommando und bei allen Polizeiposten eingereicht werden. Die Einreichungsstelle prüft das Gesuch auf seine Vollständigkeit.
+
+###### Art. 2a \* Meldungen
+
+<sup>1</sup> Inhaberinnen und Inhaber von Waffenhandelsbewilligungen übermitteln dem Polizeikommando die Meldungen nach Art. 21 Abs. 1<sup>bis</sup> und Abs. 1<sup>ter</sup> des Waffengesetzes sowie Kopien von Verträgen, Waffenerwerbsscheinen und Ausnahmebewilligungen in elektronischer Form.
+
+<sup>2</sup> Das Polizeikommando führt ein elektronisches Informationssystem über den Erwerb und den Besitz von Feuerwaffen gemäss Art. 32a Abs. 2 des Waffengesetzes. Es registriert die im Kanton erteilten Bewilligungen im Bereich des Waffenrechts.
+
+###### Art. 2b \* Sammlertätigkeit
+
+<sup>1</sup> Als Sammlerin und Sammler im Sinne des Bundesrechts gilt, wer
+
+- a) seit mindestens fünf Jahren Feuerwaffen besitzt,
+- b) im Besitz von mindestens zehn Feuerwaffen ist und
+- c) sich für historische, kulturelle, wissenschaftliche, technische, bildungsbezogene oder das Kulturerbe betreffende Zwecke mit der Sammlung und Bewahrung von Feuerwaffen befasst.
 
 ###### Art. 3 Verwaltungsrechtspflege
 
@@ -54,12 +68,16 @@ Lf. Nr. / Abl. 703
 | 05.01.1999 | 01.01.1999 | Erlass | Erstfassung | 703 |
 | 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 10.12.2019 | 01.01.2020 | Art. 2a | eingefügt | 1389 / 2019, S. 1657 |
+| 10.12.2019 | 01.01.2020 | Art. 2b | eingefügt | 1389 / 2019, S. 1657 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 05.01.1999 | 01.01.1999 | Erstfassung | 703 |
+| Art. 2a | 10.12.2019 | 01.01.2020 | eingefügt | 1389 / 2019, S. 1657 |
+| Art. 2b | 10.12.2019 | 01.01.2020 | eingefügt | 1389 / 2019, S. 1657 |
 | Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
