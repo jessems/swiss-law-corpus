@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20191201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20191201-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-631.012
 Ordinanza del DFF
 sulle agevolazioni doganali per le merci
 in base allo scopo d’impiego
+
+631.012
+
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° dicembre 2019)
+del 4 aprile 2007 (Stato 1° gennaio 2020)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -770,8 +772,8 @@ Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Agg
 dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2016
 4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016 (RU 2016
 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
-6665), delle O della DGD del 4 dic. 2018 (RU 2018 4947), 2957) e del 19 nov. 2019, in
-vigore dal 1° dic. 2019 (RU 2019 3745).
+6665), delle O della DGD del 4 dic. 2018 (RU 2018 4947), del 19 nov. 2019 (RU 2019
+3745) e dell’O del DFF del 9 ago. 2019, in vigore dal 1° gen. 2020 (RU 2019 2569).
 
 11
 
@@ -1049,8 +1051,9 @@ Frumento (grano) tenero
 di amido
 Osservazione:
 L’agevolazione doganale è concessa
-soltanto se dal frumento viene estratto
-almeno il 55 % di farina di fabbricazione, poi trasformata in amido.
+soltanto se dal frumento viene
+estratto almeno il 55 % di farina,
+poi trasformata in amido.
 Frumento (grano) tenero
 per la fabbricazione
 di succedanei del caffè
@@ -1127,7 +1130,7 @@ peso lordo
 
 esente
 
-—.10
+––.10
 
 2.—
 2.—
@@ -3291,12 +3294,6 @@ di 1,5 m al massimo, anche in fasci, di spazzole e pennelli,
 misti con altre fibre
 scope e spolverini
 
-10.—
-
-Lamelle di polipropilene fibrillate
-
-—.50
-
 5402.
 5402.
 5402.
@@ -3335,6 +3332,8 @@ Lamelle di polipropilene fibrillate
 90 00
 10 00
 
+Lamelle di polipropilene fibrillate
+
 Impiego
 
 per la fabbricazione
@@ -3353,6 +3352,8 @@ Dazio di favore
 Fr. / 100 kg
 peso lordo
 
+10.—
+
 —.50
 55.—
 —.10
@@ -3365,6 +3366,7 @@ peso lordo
 10.—
 30.—
 
+—.50
 —.10
 
 31
