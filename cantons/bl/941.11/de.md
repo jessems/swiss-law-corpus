@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.11"
 title: "Altersbetreuungs- und Pflegeverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/17912/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/17913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4176"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 941.11
 
 Altersbetreuungs- und Pflegeverordnung (APV)
-Vom 20. März 2018 (Stand 1. Januar 2019)
+Vom 20. März 2018 (Stand 1. Januar 2020)
 
 Der Regierungsrat,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
@@ -221,18 +221,14 @@ Statistiken
 Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der zuständigen Behörde jährlich bis zum vorgegebenen Termin die Daten der für sie zutreffenden Statistiken des Bundes in der geforderten Form einzureichen.
 § 10a * Kostenrechnung und Leistungsstatistik
 1
-Die stationären Pflegeeinrichtungen erstellen die Kostenrechnung und die
+Die stationären Pflegeeinrichtungen erstellen die Kostenrechnung, die Anlagebuchhaltung und
+die
 Leistungsstatistik
 gemäss
-den
-Ziff. 7–10
-und
-12
 der
-Erfassungsmethodik der Fachgruppe Monitoring vom Dezember 20181).
+Erfassungsmethodik der Fachgruppe Monitoring APH vom Dezember 20191). *
 2
-Sie lassen sich die Einhaltung der Erfassungsmethodik durch die Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung
-abgeschlossen haben, ein.
+Sie lassen sich die Einhaltung der Erfassungsmethodik durch eine akkreditierte Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung abgeschlossen haben, bis Ende Mai des Folgejahres ein. *
 § 11
 Verspätete oder unvollständige Einreichung
 1
@@ -261,7 +257,7 @@ Gesuch
 1
 Beitragsgesuche sind der Direktion einzureichen.
 1) https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-gesundheit/
-alter/pflegefinanzierung/pflegefinanzierung-dateien/2018_12_Erfassungsmethodik-APH_definitiv.pdf
+alter/pflegefinanzierung/pflegefinanzierung-dateien/2020_VO-Erfassungsmethodik-APH_B3-EM.pdf
 2) GS 2015.088, SGS 143.51
 
 * Änderungstabellen am Schluss des Erlasses
@@ -409,6 +405,26 @@ eingefügt
 
 GS 2019.007
 
+03.12.2019
+
+01.01.2020
+
+§ 10a Abs. 1
+
+geändert
+
+GS 2019.072
+
+03.12.2019
+
+01.01.2020
+
+§ 10a Abs. 2
+
+geändert
+
+GS 2019.072
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.020
@@ -457,6 +473,26 @@ GS 2019.007
 eingefügt
 
 GS 2019.007
+
+§ 10a Abs. 1
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.072
+
+§ 10a Abs. 2
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.072
 
 * Änderungstabellen am Schluss des Erlasses
 
