@@ -2,1383 +2,668 @@
 jurisdiction: "CH"
 sr: "531"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-title: "Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
+title: "Federal Act of 8 October 1982 on the National Economic Supply (National Economic Supply Act, NESA)"
+short: "NESA"
 lang: "en"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20170601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2017-308-20170601-en-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20200101/en/xml/fedlex-data-admin-ch-eli-cc-2017-308-20200101-en-xml-1.xml"
+format: "akn"
 ---
 
 531
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Federal Act
-on National Economic Supply
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Federal Act <br>on National Economic Supply
+
 (National Economic Supply Act, NESA)
-of 17 June 2016 (Status as of 1 June 2017)
+
+of 17 June 2016 (Status as of 1 January 2020)
 
 The Federal Assembly of the Swiss Confederation,
-based on Article 102 of the Federal Constitution1,
-and having considered the Federal Council Dispatch dated 3 September 20142,
+
+based on Article 102 of the Federal Constitution[^1], <br>and having considered the Federal Council Dispatch dated 3 September 2014[^2],
+
 decrees:
 
-Chapter 1
+# Chapter 1 General Provisions
 
-General Provisions
+###### Art. 1 Object and Purpose
 
-Art. 1
+This Act regulates the measures designed to guarantee the country’s supply of essential goods and services in times of serious shortages that the private sector itself is unable to respond to.
 
-Object and Purpose
-
-This Act regulates the measures designed to guarantee the country’s supply of essential goods and services in times of serious shortages that the private sector itself is
-unable to respond to.
-Art. 2
-
-Definitions
+###### Art. 2 Definitions
 
 In this Act:
-a.
 
-national economic supply means supplying the country with essential goods
-and services;
+- a. *national economic supply* means supplying the country with essential goods and services;
+- b. *severe shortages*is a supply situation in which there is an extreme risk of immediate, major damage to the economy or considerable disruption to national economic supply;
+- c. *specialist divisions*are organisational units composed of specialists from the private sector and the Confederation, cantons and communes responsible for implementing this Act;
+- d. *placing on the market* is the release, free of charge or in return for payment, of compulsory stocks.
 
-b.
+###### Art. 3 Principles
 
-severe shortages is a supply situation in which there is an extreme risk of
-immediate, major damage to the economy or considerable disruption to national economic supply;
+<sup>1</sup> National economic supply is the responsibility of the private sector.
 
-c.
+<sup>2</sup> If the private sector is unable to guarantee national economic supply in times of severe shortages, the Confederation and, if necessary, the cantons shall take any measures required.
 
-specialist divisions are organisational units composed of specialists from the
-private sector and the Confederation, cantons and communes responsible for
-implementing this Act;
+<sup>3</sup> The private sector and the public sector shall cooperate. Before any implementing provisions are issued, it should first be ensured that the private sector is unable to ensure national economic supply through voluntary measures.
 
-d.
+###### Art. 4 Essential goods and services
 
-placing on the market is the release, free of charge or in return for payment,
-of compulsory stocks.
+<sup>1</sup> Goods and services are regarded as essential if they are required directly or through economic processes to overcome serious shortages.
 
-AS 2017 3097
-1
-SR 101
-2
-BBl 2014 7119
+<sup>2</sup>
 
-1
+Essential goods are, in particular:
 
-531
+- a. energy sources, together with all the means of production and processing required therefor;
+- b. foodstuffs, feedstuffs, therapeutic products, seed and plants;
+- c. other indispensable goods that meet day-to-day needs;
+- d. raw materials and auxiliary agents for agriculture, trade and industry.
 
-National Economic Supply
+<sup>3</sup>
 
-Art. 3
+Essential services are, in particular:
 
-Principles
+- a. transport and logistics;
+- b. the provision of information and communications services;
+- c. transmission and distribution of energy sources and energy;
+- d. payment services;
+- e. storage of goods and energy.
 
-1 National economic supply is the responsibility of the private sector.
-2 If the private sector is unable to guarantee national economic supply in times of
+<sup>4</sup> Essential services include the operating facilities and resources required therefor.
 
-severe shortages, the Confederation and, if necessary, the cantons shall take any
-measures required.
-3 The private sector and the public sector shall cooperate. Before any implementing
+# Chapter 2 Preparatory Measures
 
-provisions are issued, it should first be ensured that the private sector is unable to
-ensure national economic supply through voluntary measures.
-Art. 4
+## Section 1 General Provisions
 
-Essential goods and services
+###### Art. 5 Mandate
 
-1 Goods and services are regarded as essential if they are required directly or through
+<sup>1</sup> The Federal Council shall mandate the specialist divisions to take preparatory measures to ensure that national economic supply can be ensured in the event of imminent or already existing serious shortages.
 
-economic processes to overcome serious shortages.
+<sup>2</sup> The specialist divisions shall ensure that the preparatory measures do not distort competition.
 
-2 Essential goods are, in particular:
+<sup>3</sup> The Federal Council is responsible for coordination between the departments. The Federal Department of Economic Affairs, Education and Research (EAER) has overall responsibility.
 
-a.
+<sup>4</sup> If the voluntary measures taken by the private sector are insufficient, the Federal Council may require companies that are of particular importance to national economic supply to ensure that they are in a position to continue production, processing and delivery, and in particular to have technical and administrative measures in place.
 
-energy sources, together with all the means of production and processing required therefor;
+<sup>5</sup> The foregoing applies without prejudice to the activities of other public authorities to ensure the supply of essential goods and services.
 
-b.
+###### Art. 6 Industry agreements
 
-foodstuffs, feedstuffs, therapeutic products, seed and plants;
+The Federal Council may decree that industry agreements on ensuring national economic supply in times of severe shortages shall be generally binding provided:
 
-c.
+- a. a qualified majority of the businesses in the industry concerned has approved them;
+- b. they are in accordance with the federal supply targets;
+- c. they guarantee equality of rights, do not violate any mandatory federal or cantonal provisions and do not permanently affect the interests of other economic sectors; and
+- d. they are expected to generate significant macroeconomic benefits.
 
-other indispensable goods that meet day-to-day needs;
+## Section 2 Stockpiling
 
-d.
+###### Art. 7 Principles
 
-raw materials and auxiliary agents for agriculture, trade and industry.
+<sup>1</sup> The Federal Council may require stockpiling of certain essential goods.
 
-3 Essential services are, in particular:
+<sup>2</sup> The Federal Office for National Economic Supply (FONES) shall conclude agreements with the companies concerned on the stockpiling of such goods.
 
-a.
+<sup>3</sup> If an agreement is not concluded within a reasonable period of time, the FONES shall order an agreement to be concluded. In addition, the Federal Council may impose authorisation requirements for the import of goods which must be stockpiled.
 
-transport and logistics;
+###### Art. 8 Duty to conclude an agreement
 
-b.
+<sup>1</sup> Any person who imports, manufactures, processes or places essential goods on the market for the first time is required to conclude an agreement.
 
-the provision of information and communications services;
+<sup>2</sup> The Federal Council determines which companies are required to conclude an agreement.
 
-c.
+<sup>3</sup> The FONES may exempt from the obligation to conclude an agreement those companies that would only make a minor contribution to the security of supply.
 
-transmission and distribution of energy sources and energy;
+###### Art. 9 Minimum demand, quantity and quality
 
-d.
+The EAER shall determine for a specific period of time the minimum demand, quantity and quality of each essential commodity which the Federal Council has decreed shall be stockpiled.
 
-payment services;
-
-e.
-
-storage of goods and energy.
-
-4 Essential services include the operating facilities and resources required therefor.
-
-Chapter 2
-Section 1
-
-Preparatory Measures
-General Provisions
-
-Art. 5
-
-Mandate
-
-1 The Federal Council shall mandate the specialist divisions to take preparatory
-
-measures to ensure that national economic supply can be ensured in the event of
-imminent or already existing serious shortages.
-
-2 The specialist divisions shall ensure that the preparatory measures do not distort
-
-competition.
-
-2
-
-National Economic Supply Act
-
-531
-
-3 The Federal Council is responsible for coordination between the departments. The
-Federal Department of Economic Affairs, Education and Research (EAER) has
-overall responsibility.
-4 If the voluntary measures taken by the private sector are insufficient, the Federal
-
-Council may require companies that are of particular importance to national economic supply to ensure that they are in a position to continue production, processing and
-delivery, and in particular to have technical and administrative measures in place.
-5 The foregoing applies without prejudice to the activities of other public authorities
-
-to ensure the supply of essential goods and services.
-Art. 6
-
-Industry agreements
-
-The Federal Council may decree that industry agreements on ensuring national
-economic supply in times of severe shortages shall be generally binding provided:
-a.
-
-a qualified majority of the businesses in the industry concerned has approved
-them;
-
-b.
-
-they are in accordance with the federal supply targets;
-
-c.
-
-they guarantee equality of rights, do not violate any mandatory federal or
-cantonal provisions and do not permanently affect the interests of other economic sectors; and
-
-d.
-
-they are expected to generate significant macroeconomic benefits.
-
-Section 2
-
-Stockpiling
-
-Art. 7
-
-Principles
-
-1 The Federal Council may require stockpiling of certain essential goods.
-2 The Federal Office for National Economic Supply (FONES) shall conclude agree-
-
-ments with the companies concerned on the stockpiling of such goods.
-
-3 If an agreement is not concluded within a reasonable period of time, the FONES
-
-shall order an agreement to be concluded. In addition, the Federal Council may
-impose authorisation requirements for the import of goods which must be stockpiled.
-Art. 8
-
-Duty to conclude an agreement
-
-1 Any person who imports, manufactures, processes or places essential goods on the
-
-market for the first time is required to conclude an agreement.
-2 The Federal Council determines which companies are required to conclude an
-
-agreement.
-3 The FONES may exempt from the obligation to conclude an agreement those
-
-companies that would only make a minor contribution to the security of supply.
-
-3
-
-531
-
-National Economic Supply
-
-Art. 9
-Minimum demand, quantity and quality
-The EAER shall determine for a specific period of time the minimum demand,
-quantity and quality of each essential commodity which the Federal Council has
-decreed shall be stockpiled.
-Art. 10
-
-Compulsory stocks agreement
+###### Art. 10 Compulsory stocks agreement
 
 The compulsory stocks agreement regulates in particular the following:
-a.
 
-the nature and volume of the goods;
+- a. the nature and volume of the goods;
+- b. the storage, handling, supervision, control and replacement of the stockpiled goods;
+- c. the storage location;
+- d. funding and insurance;
+- e. payments to cover storage costs as well as any reduction in the value, weight and quality of the goods that may result from storage;
+- f. any transfer of the storage obligation to third parties;
+- g. any obligation to participate in the creation of the guarantee fund (Art. 16);
+- h. any contractual penalty (Art. 43).
 
-b.
+###### Art. 11 Compulsory stocks
 
-the storage, handling, supervision, control and replacement of the stockpiled
-goods;
+<sup>1</sup> Companies that are contractually obliged to maintain stocks must do so.
 
-c.
+<sup>2</sup> If the obligation to maintain stocks is transferred partially or entirely to a suitable third party, the FONES shall conclude a separate compulsory stocks agreement with the third party on the amounts to be maintained.
 
-the storage location;
+<sup>3</sup> The EAER may issue a compulsory purchase order if this is necessary in order to exploit existing capacity or to construct warehouses or storage facilities for compulsory stocks. This shall be done in accordance with the Compulsory Purchase Act of 20 June 1930[^3].
 
-d.
+###### Art. 12 Compulsory stocks ownership
 
-funding and insurance;
+<sup>1</sup> Goods held as compulsory stocks shall be the property of the holder.
 
-e.
+<sup>2</sup> Goods to which third parties claim ownership rights can only be held as compulsory stocks if all entitled parties undertake jointly to operate at the service of the Confederation and if necessary of the loan provider.
 
-payments to cover storage costs as well as any reduction in the value, weight
-and quality of the goods that may result from storage;
+###### Art. 13 Alterations to and liquidation of compulsory stocks
 
-f.
+<sup>1</sup> Compulsory stocks may only be altered or liquidated with the written permission of the FONES; the foregoing applies without prejudice to the release of stocks under Article 31 paragraph 2 letter f.
 
-any transfer of the storage obligation to third parties;
+<sup>2</sup> Before compulsory stocks are reduced or liquidated, the holder must repay the loan guaranteed by the Confederation pro rata and meet all obligations towards the guarantee fund (Art. 16).
 
-g.
+<sup>3</sup> If the holder of compulsory stocks is unable to repay the loan or to meet its obligations towards the guarantee fund, the FONES may demand an appropriate guarantee as an alternative.
 
-any obligation to participate in the creation of the guarantee fund (Art. 16);
+###### Art. 14 Supplementary compulsory stockpiling
 
-h.
+<sup>1</sup> Companies may make an arrangement with the FONES to stockpile certain amounts of essential goods of a certain quality, even though the Federal Council does not require stocks of them to be held.
 
-any contractual penalty (Art. 43).
+<sup>2</sup> Articles 10, 11 paragraphs 1 and 2, 12 and 13 apply by analogy.
 
-Art. 11
+<sup>3</sup> In the case of economic intervention, the companies may use at least half of these stocks for their own needs or to supply customers.
 
-Compulsory stocks
+###### Art. 15 Stockpiling by the Confederation
 
-1 Companies that are contractually obliged to maintain stocks must do so.
-2 If the obligation to maintain stocks is transferred partially or entirely to a suitable
+If companies are unable to stockpile essential goods or can only do so to a limited degree, the Confederation may hold its own stocks.
 
-third party, the FONES shall conclude a separate compulsory stocks agreement with
-the third party on the amounts to be maintained.
+## Section 3 Guarantee Funds
 
-3 The EAER may issue a compulsory purchase order if this is necessary in order to
+###### Art. 16 Formation of guarantee funds
 
-exploit existing capacity or to construct warehouses or storage facilities for compulsory stocks. This shall be done in accordance with the Compulsory Purchase Act of
-20 June 19303.
-Art. 12
+<sup>1</sup> If economic sectors create special private funds (guarantee funds) earmarked to cover storage costs and counteract price volatility, these must be administered by a private entity and separately from its own assets.
 
-Compulsory stocks ownership
+<sup>2</sup> The EAER is required to authorise the formation, administration, changes to and closure of a guarantee fund and the statutes of the administering private entity.
 
-1 Goods held as compulsory stocks shall be the property of the holder.
-2 Goods to which third parties claim ownership rights can only be held as compulso-
+<sup>3</sup> If, pursuant to the compulsory stockpiling contract, a stockpiling company is required to participate in the establishment of a guarantee fund and become a member of the administering entity, the latter is obliged to admit the stockpiling company as a member.
 
-ry stocks if all entitled parties undertake jointly to operate at the service of the Confederation and if necessary of the loan provider.
+<sup>4</sup> Companies that are exempt from the obligation to hold compulsory stocks under Article 8 paragraph 3 must participate in the establishment of a guarantee fund similar to the other companies.
 
-3
+<sup>5</sup> It is not permitted to levy guarantee fund contributions on domestically produced foodstuffs, feedstuffs, seeds or plants.
 
-4
+###### Art. 17 Oversight
 
-SR 711
+<sup>1</sup> The FONES is responsible for overseeing the guarantee funds and their administering entities.
 
-National Economic Supply Act
+<sup>2</sup> If the monies in a guarantee fund are not used for the purpose for which they are intended or if there is a disparity between the amounts collected and the funds required, the FONES shall prescribe appropriate modifications.
 
-Art. 13
+###### Art. 18 Compliance with international obligations
 
-531
+In order to comply with international obligations, the Federal Council may set a ceiling for contributions to the guarantee funds incurred on import.
 
-Alterations to and liquidation of compulsory stocks
+###### Art. 19 Border charges
 
-1 Compulsory stocks may only be altered or liquidated with the written permission of
+If border charges are reduced as a result of international agreements or of current market regulations, customs duties are first reduced before any reduction to guarantee fund contributions.
 
-the FONES; the foregoing applies without prejudice to the release of stocks under
-Article 31 paragraph 2 letter f.
-2 Before compulsory stocks are reduced or liquidated, the holder must repay the loan
+## Section 4 Funding of Compulsory Stocks Maintenance, Fees and Securities
 
-guaranteed by the Confederation pro rata and meet all obligations towards the guarantee fund (Art. 16).
-
-3 If the holder of compulsory stocks is unable to repay the loan or to meet its obliga-
-
-tions towards the guarantee fund, the FONES may demand an appropriate guarantee
-as an alternative.
-Art. 14
-
-Supplementary compulsory stockpiling
-
-1 Companies
-
-may make an arrangement with the FONES to stockpile certain
-amounts of essential goods of a certain quality, even though the Federal Council
-does not require stocks of them to be held.
-2 Articles 10, 11 paragraphs 1 and 2, 12 and 13 apply by analogy.
-3 In the case of economic intervention, the companies may use at least half of these
-stocks for their own needs or to supply customers.
-
-Art. 15
-
-Stockpiling by the Confederation
-
-If companies are unable to stockpile essential goods or can only do so to a limited
-degree, the Confederation may hold its own stocks.
-
-Section 3
-
-Guarantee Funds
-
-Art. 16
-
-Formation of guarantee funds
-
-1 If economic sectors create special private funds (guarantee funds) earmarked to
-
-cover storage costs and counteract price volatility, these must be administered by a
-private entity and separately from its own assets.
-2 The EAER is required to authorise the formation, administration, changes to and
-
-closure of a guarantee fund and the statutes of the administering private entity.
-
-3 If, pursuant to the compulsory stockpiling contract, a stockpiling company is re-
-
-quired to participate in the establishment of a guarantee fund and become a member
-of the administering entity, the latter is obliged to admit the stockpiling company as a
-member.
-4 Companies that are exempt from the obligation to hold compulsory stocks under
-
-Article 8 paragraph 3 must participate in the establishment of a guarantee fund
-similar to the other companies.
-5 It is not permitted to levy guarantee fund contributions on domestically produced
-
-foodstuffs, feedstuffs, seeds or plants.
-
-5
-
-531
-
-National Economic Supply
-
-Art. 17
-
-Oversight
-
-1 The FONES is responsible for overseeing the guarantee funds and their administer-
-
-ing entities.
-
-2 If the monies in a guarantee fund are not used for the purpose for which they are
-
-intended or if there is a disparity between the amounts collected and the funds required, the FONES shall prescribe appropriate modifications.
-Art. 18
-
-Compliance with international obligations
-
-In order to comply with international obligations, the Federal Council may set a
-ceiling for contributions to the guarantee funds incurred on import.
-Art. 19
-
-Border charges
-
-If border charges are reduced as a result of international agreements or of current
-market regulations, customs duties are first reduced before any reduction to guarantee fund contributions.
-
-Section 4
-Funding of Compulsory Stocks Maintenance, Fees and Securities
-Art. 20
-
-Funding of goods
+###### Art. 20 Funding of goods
 
 The Confederation shall guarantee bank loans for funding the goods held as compulsory stocks and as supplementary compulsory stocks.
-Art. 21
 
-Assumption of costs by the Confederation
+###### Art. 21 Assumption of costs by the Confederation
 
-1 If the monies in the guarantee funds are insufficient to cover the costs of storage
+<sup>1</sup> If the monies in the guarantee funds are insufficient to cover the costs of storage and price losses on compulsory stocks, the private administering entities (Art. 16) shall take the necessary measures. They may not levy guarantee fund contributions on domestically produced foodstuffs, feedstuffs, seeds or plants.
 
-and price losses on compulsory stocks, the private administering entities (Art. 16)
-shall take the necessary measures. They may not levy guarantee fund contributions
-on domestically produced foodstuffs, feedstuffs, seeds or plants.
-2 If it can be shown that the costs of compulsory storage cannot be covered by the
+<sup>2</sup> If it can be shown that the costs of compulsory storage cannot be covered by the measures referred to in paragraph 1 nor by the measures prescribed by the FONES in accordance with Article 17 paragraph 2, the Confederation shall bear all or part of the uncovered costs. In the case of foodstuffs, feedstuffs, seeds and plants, the Confederation shall assume all uncovered costs.
 
-measures referred to in paragraph 1 nor by the measures prescribed by the FONES in
-accordance with Article 17 paragraph 2, the Confederation shall bear all or part of
-the uncovered costs. In the case of foodstuffs, feedstuffs, seeds and plants, the Confederation shall assume all uncovered costs.
+<sup>3</sup> The Federal Council shall set the criteria according to which it shall assume costs.
 
-3 The Federal Council shall set the criteria according to which it shall assume costs.
+###### Art. 22 Taxes and other public charges
 
-Art. 22
+<sup>1</sup>
 
-Taxes and other public charges
+In the assessment of direct federal and cantonal taxation, the following value adjustment may be calculated for goods held as compulsory stocks:
 
-1 In the assessment of direct federal and cantonal taxation, the following value ad-
+- a. compulsory stocks (Art. 11): maximum 50 per cent of the basic price;
+- b. supplementary compulsory stocks (Art. 14): maximum 80 per cent of the purchase or cost price; if the actual value of the goods is less, this shall provide the basis for calculating the value adjustment.
 
-justment may be calculated for goods held as compulsory stocks:
-a.
+<sup>2</sup> Undisclosed reserves arising from the value adjustment under paragraph 1 shall be taxed at the time the value adjustment is cancelled.
 
-6
+<sup>3</sup> If stocks are no longer subject to compulsory holding as a result of an amendment made to the compulsory stockpiling agreement by the FONES, the cancellation of the value adjustment that is no longer admissible can be apportioned lineally over a maximum of three tax periods. If the compulsory stockholder voluntarily cancels the value adjustment, this apportionment is not permitted.
 
-compulsory stocks (Art. 11): maximum 50 per cent of the basic price;
+<sup>4</sup> Compulsory stocks are not subject to stamp duty.
 
-National Economic Supply Act
+###### Art. 23 Securities
 
-b.
+<sup>1</sup> If the Confederation has guaranteed the funding of compulsory stocks, the stocks and any indemnity rights shall serve as security. If the stocks are not available in the amount stated, all other goods owned by the holder of compulsory stocks of the same type shall be regarded as compulsory stocks.
 
-531
+<sup>2</sup> Private or public law rights to such compulsory stocks and indemnity rights that are held by third parties in terms of the law or the agreement shall remain ineffective in the event that the Confederation holds a right of separation settlement or of lien. The sole exception to the foregoing is the lien held by the owner of storage depots in respect of claims under Article 485 of the Code of Obligations[^4].
 
-supplementary compulsory stocks (Art. 14): maximum 80 per cent of the
-purchase or cost price; if the actual value of the goods is less, this shall provide the basis for calculating the value adjustment.
+###### Art. 24 Right of separation
 
-2 Undisclosed reserves arising from the value adjustment under paragraph 1 shall be
+<sup>1</sup>
 
-taxed at the time the value adjustment is cancelled.
-3 If stocks are no longer subject to compulsory holding as a result of an amendment
+If the Confederation or a third-party undertaking adopts the obligations of the owner of stocks from the guaranteed loans (Art. 20), the Confederation or third party shall directly acquire the ownership of the compulsory stock and any indemnity rights, if:
 
-made to the compulsory stockpiling agreement by the FONES, the cancellation of
-the value adjustment that is no longer admissible can be apportioned lineally over a
-maximum of three tax periods. If the compulsory stockholder voluntarily cancels the
-value adjustment, this apportionment is not permitted.
-4 Compulsory stocks are not subject to stamp duty.
+- a. bankruptcy proceedings are commenced in respect of the owner of stocks;
+- b. bankruptcy proceedings are stayed in accordance with Articles 725*a*, 764, 820 or 903 of the Code of Obligations[^5] or with Article 84*a* of the Swiss Civil Code[^6]; or
+- c. the owner of stocks has been granted a debt restructuring moratorium or emergency moratorium.
 
-Art. 23
+<sup>2</sup> If the value of the compulsory stock or the indemnity rights at the time of the actual takeover or the concluded sale and after deduction of all costs exceeds the value of the rights of the Confederation or the third-party undertaking following its repayment of the loans, the Confederation or the third-party undertaking shall first of all settle the liabilities of the compulsory stock owner towards the guarantee fund. The remainder shall pass to the insolvent estate or, in the case of stay of bankruptcy, or debt restructuring moratorium and emergency moratorium proceedings, to the debtor.
 
-Securities
+<sup>3</sup> If the Confederation or third-party undertaking, after deduction of all the costs, is not repaid in full by taking ownership of or selling the goods, it shall participate in the bankruptcy proceedings or in the composition agreement. In the case of a stay of bankruptcy or an emergency moratorium on debt enforcement, the Confederation or third-party undertaking shall acquire an interest-bearing claim against the debtor that is not subject to prescription.
 
-1 If the Confederation has guaranteed the funding of compulsory stocks, the stocks
+###### Art. 25 Lien
 
-and any indemnity rights shall serve as security. If the stocks are not available in the
-amount stated, all other goods owned by the holder of compulsory stocks of the same
-type shall be regarded as compulsory stocks.
-2 Private or public law rights to such compulsory stocks and indemnity rights that are
+<sup>1</sup> If debt enforcement proceedings are commenced against the owner of compulsory stocks by seizure of assets or realisation of the compulsory stock and any indemnity rights, the Confederation shall in respect of its secured claims have the status of a pledge holder of priority ranking that is not participating in the debt enforcement proceedings.
 
-held by third parties in terms of the law or the agreement shall remain ineffective in
-the event that the Confederation holds a right of separation settlement or of lien. The
-sole exception to the foregoing is the lien held by the owner of storage depots in
-respect of claims under Article 485 of the Code of Obligations4.
-Art. 24
+<sup>2</sup> Third parties with statutory or contractual rights to the compulsory stock acquire a right to be paid as creditors in respect of their claims that ranks immediately behind the Confederation and, if applicable, behind the guarantee fund.
 
-Right of separation
+<sup>3</sup> Third-party claims to compulsory stocks or equivalent claims of the debtor can only be made in a debt enforcement process.
 
-1 If the Confederation or a third-party undertaking adopts the obligations of the
+###### Art. 26 Avoidance actions
 
-owner of stocks from the guaranteed loans (Art. 20), the Confederation or third party
-shall directly acquire the ownership of the compulsory stock and any indemnity
-rights, if:
-a.
+Avoidance claims in accordance with Articles 285–292 of the Federal Act of 11 April 1889[^7] on Debt Enforcement and Bankruptcy resulting from rulings on goods for which the Confederation or a third party have a right of separation in accordance with Article 24 of this act or a lien in accordance with Article 25 can only be assigned to a creditor once the Confederation or third party has waived the claims.
 
-bankruptcy proceedings are commenced in respect of the owner of stocks;
+## Section 5 Transport and Other Services
 
-b.
+###### Art. 27
 
-bankruptcy proceedings are stayed in accordance with Articles 725a, 764,
-820 or 903 of the Code of Obligations5 or with Article 84a of the Swiss Civil
-Code6; or
+The Federal Council shall take the measures required to guarantee adequate means of transport, information and communication during a period of severe shortages, to keep transport routes and information and communication channels open, and to provide storage depots.
 
-c.
+## Section 6 Use of Domestic Resources
 
-the owner of stocks has been granted a debt restructuring moratorium or
-emergency moratorium.
+###### Art. 28 Forestry
 
-2 If the value of the compulsory stock or the indemnity rights at the time of the actual
+<sup>1</sup> In order to guarantee national economic supply, the Federal Council may order the increased exploitation of the forests.
 
-takeover or the concluded sale and after deduction of all costs exceeds the value of
-the rights of the Confederation or the third-party undertaking following its repayment
-of the loans, the Confederation or the third-party undertaking shall first of all settle
-the liabilities of the compulsory stock owner towards the guarantee fund. The re4
-5
-6
+<sup>2</sup>
 
-SR 220
-SR 220
-SR 210
+If a compensation fund is created in order to cover the costs incurred thereby, the Federal Council may provide for forestry enterprises that do not participate in such a fund to be required to make financial contributions, provided the fund:
 
-7
+- a. is managed by a representative body;
+- b. is not involved in timber production, timber processing or the sale of timber or timber products.
 
-531
+<sup>3</sup> The administration of the fund may not be financed by contributions under paragraph 2.
 
-National Economic Supply
+###### Art. 29 Water supply
 
-mainder shall pass to the insolvent estate or, in the case of stay of bankruptcy, or
-debt restructuring moratorium and emergency moratorium proceedings, to the debtor.
-3 If the Confederation or third-party undertaking, after deduction of all the costs, is
+The Federal Council may issue regulations to guarantee the supply of drinking water in emergency situations.
 
-not repaid in full by taking ownership of or selling the goods, it shall participate in
-the bankruptcy proceedings or in the composition agreement. In the case of a stay of
-bankruptcy or an emergency moratorium on debt enforcement, the Confederation or
-third-party undertaking shall acquire an interest-bearing claim against the debtor that
-is not subject to prescription.
-Art. 25
+###### Art. 30 Suitable agricultural land
 
-Lien
+The Federal Council shall ensure, in particular with planning measures, that sufficient and suitable agricultural land is maintained, in particular crop rotation areas, so that the country has a sufficient supply basis in times of severe shortages.
 
-1 If debt enforcement proceedings are commenced against the owner of compulsory
+# Chapter 3 Economic Intervention Measures to Prevent Severe Shortages
 
-stocks by seizure of assets or realisation of the compulsory stock and any indemnity
-rights, the Confederation shall in respect of its secured claims have the status of a
-pledge holder of priority ranking that is not participating in the debt enforcement
-proceedings.
-2 Third parties with statutory or contractual rights to the compulsory stock acquire a
-right to be paid as creditors in respect of their claims that ranks immediately behind
-the Confederation and, if applicable, behind the guarantee fund.
-3 Third-party claims to compulsory stocks or equivalent claims of the debtor can
-only be made in a debt enforcement process.
+###### Art. 31 Regulations on essential goods
 
-Art. 26
+<sup>1</sup> In the case of imminent or existing severe shortages, the Federal Council may take temporary measures to intervene in the economy in order to ensure the supply of essential goods.
 
-Avoidance actions
+<sup>2</sup>
 
-Avoidance claims in accordance with Articles 285–292 of the Federal Act of
-11 April 18897 on Debt Enforcement and Bankruptcy resulting from rulings on
-goods for which the Confederation or a third party have a right of separation in
-accordance with Article 24 of this act or a lien in accordance with Article 25 can
-only be assigned to a creditor once the Confederation or third party has waived the
-claims.
+It may issue regulations on:
 
-Section 5
+- a. procurement, distribution, use and consumption;
+- b. restriction of supply;
+- c. processing and adapting production;
+- d. using, recovering and recycling raw materials;
+- e. increasing storage capacity;
+- f. releasing compulsory stocks and other stocks;
+- g. the obligation to supply;
+- h. increasing imports;
+- i. restricting exports.
 
-Transport and Other Services
+<sup>3</sup> It may, where necessary, conduct legal transactions at the Confederation’s expense.
 
-Art. 27
-The Federal Council shall take the measures required to guarantee adequate means of
-transport, information and communication during a period of severe shortages, to
-keep transport routes and information and communication channels open, and to
-provide storage depots.
+###### Art. 32 Regulations on essential services
 
-7
+<sup>1</sup> In the case of imminent or existing severe shortages, the Federal Council may take temporary measures to intervene in the economy in order to ensure the supply of essential services.
 
-8
+<sup>2</sup>
 
-SR 281.1
+It may issue regulations on:
 
-National Economic Supply Act
+- a. securing, operating, using and commissioning infrastructure of energy supply, of information, communication and transport logistics companies and of means of transport;
+- b. expanding, restricting or prohibiting individual services;
+- c. the obligation to provide services.
 
-Section 6
+<sup>3</sup> It may, where necessary, conduct legal transactions at the Confederation’s expense.
 
-Use of Domestic Resources
+###### Art. 33 Price control and regulations on margins
 
-Art. 28
+<sup>1</sup> The Federal Council may order the control of prices of essential goods and services that are the object of economic intervention measures.
 
-Forestry
+<sup>2</sup> It may issue regulations on restricting price margins for such goods and services.
 
-531
+<sup>3</sup> The above is without prejudice to the application of price control regulations for certain goods and services resulting from other legislation.
 
-1 In order to guarantee national economic supply, the Federal Council may order the
+###### Art. 34 Temporary inapplicability of other statutory provisions
 
-increased exploitation of the forests.
+<sup>1</sup> The Federal Council may, during the period in which the economic intervention measures apply, declare other statutory provisions to be inapplicable. Such provisions are listed in Annex 1.
 
-2 If a compensation fund is created in order to cover the costs incurred thereby, the
+<sup>2</sup> Provisions may only be declared inapplicable insofar as they contradict the measures pursuant to this Act.
 
-Federal Council may provide for forestry enterprises that do not participate in such a
-fund to be required to make financial contributions, provided the fund:
-a.
+<sup>3</sup> The declaration of inapplicability may not have any irreversible impact or one extending beyond the period during which the measures are in place.
 
-is managed by a representative body;
+<sup>4</sup> In the case of imminent or existing severe shortages, the Federal Council may introduce further provisions to Annex 1.
 
-b.
+# Chapter 4 Support, Compensation and Insurance
 
-is not involved in timber production, timber processing or the sale of timber
-or timber products.
+###### Art. 35 Support for measures undertaken by private sector and public entities
 
-3 The administration of the fund may not be financed by contributions under para-
+<sup>1</sup>
 
-graph 2.
-Art. 29
+The Confederation may support measures undertaken by private and public entities to secure national economic supply within the bounds of the funds approved therefor, provided the measures:
 
-Water supply
+- a. help to considerably strengthen essential supply systems and infrastructure during preparations for a situation severe shortages; or
+- b. contribute significantly to the supply of essential goods and services in the case of imminent or existing severe shortages.
+- [tab] <sup>2</sup> The Confederation shall determine the measures that may receive support, the amount of funds and guarantees and the conditions under which support is given. In doing so it shall take account of the interests of national economic supply, the cost-effectiveness of each measure and the interests of the entities involved.
 
-The Federal Council may issue regulations to guarantee the supply of drinking water
-in emergency situations.
-Art. 30
-
-Suitable agricultural land
-
-The Federal Council shall ensure, in particular with planning measures, that sufficient and suitable agricultural land is maintained, in particular crop rotation areas, so
-that the country has a sufficient supply basis in times of severe shortages.
-
-Chapter 3
-Economic Intervention Measures to Prevent Severe Shortages
-Art. 31
-
-Regulations on essential goods
-
-1 In the case of imminent or existing severe shortages, the Federal Council may take
-
-temporary measures to intervene in the economy in order to ensure the supply of
-essential goods.
-2 It may issue regulations on:
-
-a.
-
-procurement, distribution, use and consumption;
-
-b.
-
-restriction of supply;
-
-c.
-
-processing and adapting production;
-
-d.
-
-using, recovering and recycling raw materials;
-
-e.
-
-increasing storage capacity;
-
-f.
-
-releasing compulsory stocks and other stocks;
-
-g.
-
-the obligation to supply;
-9
-
-531
-
-National Economic Supply
-
-h.
-
-increasing imports;
-
-i.
-
-restricting exports.
-
-3 It may, where necessary, conduct legal transactions at the Confederation’s expense.
-
-Art. 32
-
-Regulations on essential services
-
-1 In the case of imminent or existing severe shortages, the Federal Council may take
-
-temporary measures to intervene in the economy in order to ensure the supply of
-essential services.
-2 It may issue regulations on:
-
-a.
-
-securing, operating, using and commissioning infrastructure of energy supply, of information, communication and transport logistics companies and of
-means of transport;
-
-b.
-
-expanding, restricting or prohibiting individual services;
-
-c.
-
-the obligation to provide services.
-
-3 It may, where necessary, conduct legal transactions at the Confederation’s expense.
-
-Art. 33
-
-Price control and regulations on margins
-
-1 The Federal Council may order the control of prices of essential goods and services
-
-that are the object of economic intervention measures.
-2 It may issue regulations on restricting price margins for such goods and services.
-3 The above is without prejudice to the application of price control regulations for
-
-certain goods and services resulting from other legislation.
-Art. 34
-
-Temporary inapplicability of other statutory provisions
-
-1 The Federal Council may, during the period in which the economic intervention
-
-measures apply, declare other statutory provisions to be inapplicable. Such provisions are listed in Annex 1.
-2 Provisions
-
-may only be declared inapplicable insofar as they contradict the
-measures pursuant to this Act.
-
-3 The declaration of inapplicability may not have any irreversible impact or one
-
-extending beyond the period during which the measures are in place.
-4 In the case of imminent or existing severe shortages, the Federal Council may
-
-introduce further provisions to Annex 1.
-
-10
-
-National Economic Supply Act
-
-531
-
-Chapter 4
-
-Support, Compensation and Insurance
-
-Art. 35
-
-Support for measures undertaken by private sector and public entities
-
-1 The Confederation may support measures undertaken by private and public entities
-
-to secure national economic supply within the bounds of the funds approved therefor,
-provided the measures:
-a.
-
-help to considerably strengthen essential supply systems and infrastructure
-during preparations for a situation severe shortages; or
-
-b.
-
-contribute significantly to the supply of essential goods and services in the
-case of imminent or existing severe shortages.
-
-2 The Confederation shall determine the measures that may receive support, the
-amount of funds and guarantees and the conditions under which support is given. In
-doing so it shall take account of the interests of national economic supply, the costeffectiveness of each measure and the interests of the entities involved.
-
-Art. 36
-
-Guaranties for acquiring means of transport
+###### Art. 36 Guaranties for acquiring means of transport
 
 The Federal Council may grant guarantees to Swiss transport and logistics companies to finance means of transport in as far as:
-a.
 
-the vehicles are essential for national economic supply;
+- a. the vehicles are essential for national economic supply;
+- b. the vehicles are registered or matriculated in Switzerland; and
+- c. the vehicles have not already been acquired with funds provided by the Confederation under other legislation.
 
-b.
+###### Art. 37 Security against means of transport
 
-the vehicles are registered or matriculated in Switzerland; and
+<sup>1</sup> The means of transport, all related operating equipment and documents, and the indemnity rights shall serve as security for the Confederation as soon as it has granted its guarantee. Insofar as a public register exists, the Confederation’s claim to security in rem against the means of transport shall be noted in this register ex officio.
 
-c.
+<sup>2</sup> Where the Confederation has honoured a guarantee, it shall have a right of separation in relation to the means of transport plus all related operating equipment and documents and any rights to compensation, and in the case of distraint, it shall have a priority lien up to the amount of the sum guaranteed.
 
-the vehicles have not already been acquired with funds provided by the Confederation under other legislation.
+<sup>3</sup> The provisions concerning the right of separation and lien over compulsory stocks (Art. 24–26) apply mutatis mutandis.
 
-Art. 37
+<sup>4</sup> The FONES can demand additional security if the value of the means of transport and the indemnity rights are insufficient or uncertain to cover the guarantee claim.
 
-Security against means of transport
+<sup>5</sup> The Federal Council shall regulate the details of granting guarantees and the technical requirements for the means of transport.
 
-1 The means of transport, all related operating equipment and documents, and the
+###### Art. 38 Compensation
 
-indemnity rights shall serve as security for the Confederation as soon as it has granted its guarantee. Insofar as a public register exists, the Confederation’s claim to
-security in rem against the means of transport shall be noted in this register ex officio.
-2 Where the Confederation has honoured a guarantee, it shall have a right of separa-
+<sup>1</sup>
 
-tion in relation to the means of transport plus all related operating equipment and
-documents and any rights to compensation, and in the case of distraint, it shall have a
-priority lien up to the amount of the sum guaranteed.
-3 The provisions concerning the right of separation and lien over compulsory stocks
+The Confederation may pay compensation to private and public sector undertakings for measures under Articles 5 paragraph 4 and 31-33 insofar as:
 
-(Art. 24–26) apply mutatis mutandis.
+- a. the measures need to be taken quickly; and
+- b. the undertakings do not suffer any substantial unreasonable loss.
 
-4 The FONES can demand additional security if the value of the means of transport
+<sup>2</sup> The Federal Council shall decide on the conditions for compensation.
 
-and the indemnity rights are insufficient or uncertain to cover the guarantee claim.
+<sup>3</sup> The FONES shall specify the compensation amount in each individual case and the requirements therefor. In particular it shall take into account the undertakings’ own particular interests in the measures and the benefits that they may draw from them.
 
-5 The Federal Council shall regulate the details of granting guarantees and the tech-
+###### Art. 39 Insurance and reinsurance
 
-nical requirements for the means of transport.
+<sup>1</sup>
 
-11
+The Confederation may provide insurance and reinsurance cover if such cover is not obtainable on the insurance market or is not obtainable on reasonable conditions. It may offer cover for:
 
-531
-Art. 38
+- a. essential goods and services;
+- b. essential means of transport;
+- c. warehouses.
 
-National Economic Supply
+<sup>2</sup> It may provide insurance cover against the risk of war and other risks such as piracy, insurgency and terrorism.
 
-Compensation
+<sup>3</sup> The Federal Council shall regulate the scope and application of insurance and reinsurance cover, and determine the date from which such insurance may come into force and the date on which cover may be granted.
 
-1 The Confederation may pay compensation to private and public sector undertakings
+<sup>4</sup> The Confederation shall provide cover in accordance with the principles customary for private insurance and against payment of a premium. It may deviate from this only to the extent that these principles would make the insurance cover which is necessary for the economic provision of the country impossible.
 
-for measures under Articles 5 paragraph 4 and 31-33 insofar as:
-a.
+<sup>5</sup> The FONES shall set the amount of the premium to be paid and the conditions in an insurance contract. The premium shall be calculated according to the risks involved, the scope of cover and the insurance period.
 
-the measures need to be taken quickly; and
+<sup>6</sup> Private insurance institutions licensed in Switzerland may be consulted over technical aspects of the insurance cover.
 
-b.
+<sup>7</sup> Premiums and funds received shall be recorded in the Confederation’s annual financial statements and used for the purpose of covering the claims. The earmarked funds shall bear interest.
 
-the undertakings do not suffer any substantial unreasonable loss.
+<sup>8</sup> If the fund’s assets are not sufficient to cover the losses, the Confederation shall raise the shortfall from general financial resources. The advance shall be repaid out of premium revenue.
 
-2 The Federal Council shall decide on the conditions for compensation.
-3 The FONES shall specify the compensation amount in each individual case and the
+# Chapter 5 Administrative Measures
 
-requirements therefor. In particular it shall take into account the undertakings’ own
-particular interests in the measures and the benefits that they may draw from them.
-Art. 39
+###### Art. 40 Coercive measures
 
-Insurance and reinsurance
+If any of the provisions in this Act, the implementing ordinances, rulings or contracts are infringed, the FONES may:
 
-1 The Confederation may provide insurance and reinsurance cover if such cover is
+- a. take alternative measures at the cost of the obligor;
+- b. issue precautionary seizure orders;
+- c. withdraw or refuse authorisations; and
+- d. impose sales and purchasing restrictions and restrict allocations.
 
-not obtainable on the insurance market or is not obtainable on reasonable conditions.
-It may offer cover for:
-a.
+###### Art. 41 Recovery and forfeiture to the Confederation
 
-essential goods and services;
+<sup>1</sup> Funding assistance and similar payments may be recovered, irrespective of liability under the criminal law, if they have been wrongfully paid out or if the undertaking fails to comply with the obligations imposed on it despite receiving a warning.
 
-b.
+<sup>2</sup> Goods and proprietary advantages that have been obtained or granted as a result of a violation of this Act or its implementing provisions, individual rulings and contracts based thereon shall be forfeited to the Confederation, irrespective of liability under the criminal law for the violation.
 
-essential means of transport;
+<sup>3</sup> In the event that an undertaking no longer possesses the goods or assets by means of which it has obtained an unlawful advantage, the Confederation shall be accorded a right to damages against the undertaking corresponding to the value of the unlawfully obtained advantage.
 
-c.
+<sup>4</sup> Third parties who are not at fault but who have sustained loss as a result of the conduct of undertakings liable to return goods may request that the FONES return the share of confiscated goods and proprietary advantages due to them.
 
-warehouses.
+<sup>5</sup> Recovery and forfeiture pursuant to this provision take precedence over the provisions on forfeiture in Articles 70–72 of the Swiss Criminal Code[^8].
 
-2 It may provide insurance cover against the risk of war and other risks such as
+###### Art. 42 Ruling on administrative measures
 
-piracy, insurgency and terrorism.
-3 The Federal Council shall regulate the scope and application of insurance and
+<sup>1</sup> The FONES shall, by means of a ruling, take measures in accordance with Articles 40 and 41.
 
-reinsurance cover, and determine the date from which such insurance may come into
-force and the date on which cover may be granted.
-4 The Confederation shall provide cover in accordance with the principles customary
+<sup>2</sup> If the Confederation incurs procedural costs when recovering goods or proprietary advantages, third parties who have sustained loss in terms of Article 41 paragraph 4 must each bear an appropriate share of such costs. The FONES shall determine the amount due in a ruling.
 
-for private insurance and against payment of a premium. It may deviate from this
-only to the extent that these principles would make the insurance cover which is
-necessary for the economic provision of the country impossible.
+###### Art. 43 Penalty damages
 
-5 The FONES shall set the amount of the premium to be paid and the conditions in
+<sup>1</sup> The FONES shall in each case determine the level of the penalty damages to be imposed, subject to the contractually agreed limits.
 
-an insurance contract. The premium shall be calculated according to the risks involved, the scope of cover and the insurance period.
-6 Private insurance institutions licensed in Switzerland may be consulted over technical aspects of the insurance cover.
-7 Premiums and
+<sup>2</sup> If the imposition of penalty damages or the level of such damages is contested, the FONES shall refer the matter to the Federal Administrative Court.
 
-funds received shall be recorded in the Confederation’s annual
-financial statements and used for the purpose of covering the claims. The earmarked
-funds shall bear interest.
+<sup>3</sup> The imposition of penalty damages does not relieve the penalised party of its obligation to fulfil its contractual obligations.
 
-8 If the fund’s assets are not sufficient to cover the losses, the Confederation shall
+###### Art. 44[^9] Prescription
 
-raise the shortfall from general financial resources. The advance shall be repaid out
-of premium revenue.
+<sup>1</sup> The Confederation’s right to bring claims under Articles 41 and 43 prescribes three years after the date on which competent federal authorities learned of the claim and in any event ten years after the date on which the right first arose.
 
-12
+<sup>2</sup> If the person subject to an obligation has committed a criminal offence through his or her conduct, the Confederation’s right to bring claims prescribes at the earliest when the right to prosecute the offence prescribes. If the right to prosecute is no longer liable to prescription because a first instance criminal judgment has been issued, the right prescribes at the earliest three years after notice of the judgment is given.
 
-National Economic Supply Act
+<sup>3</sup> The claims of parties who have suffered loss in terms of Article 41 paragraph 4 prescribes three years after the date on which the party suffering loss was notified of the forfeiture of the unlawfully obtained goods or proprietary assets by the Confederation, but at the latest ten years from the date of forfeiture.
 
-Chapter 5
+# Chapter 6 Legal Remedies
 
-Administrative Measures
+###### Art. 45 Opposition
 
-Art. 40
+<sup>1</sup> Opposition may be filed against rulings based on Articles 31–33 or related implementing provisions.
 
-Coercive measures
+<sup>2</sup> The opposition must be made in writing to the competent authority within five days of the ruling being issued. It must contain an application and set out the facts justifying opposition.
 
-531
+###### Art. 46 Objection
 
-If any of the provisions in this Act, the implementing ordinances, rulings or contracts
-are infringed, the FONES may:
-a.
+<sup>1</sup> An objection may be filed with the FONES against rulings issued by business organisations (Art. 60).
 
-take alternative measures at the cost of the obligor;
+<sup>2</sup> An objection may be filed with the Federal Administrative Court against rulings of the final cantonal instance.
 
-b.
+<sup>3</sup> Objections to rulings based on Articles 31–33 or related implementing provisions must be submitted within five days. They shall have no suspensive effect.
 
-issue precautionary seizure orders;
+<sup>4</sup> In addition, the objection procedure is governed by the general provisions on the administration of federal justice.
 
-c.
-
-withdraw or refuse authorisations; and
-
-d.
-
-impose sales and purchasing restrictions and restrict allocations.
-
-Art. 41
-
-Recovery and forfeiture to the Confederation
-
-1 Funding assistance and similar payments may be recovered, irrespective of liability
-
-under the criminal law, if they have been wrongfully paid out or if the undertaking
-fails to comply with the obligations imposed on it despite receiving a warning.
-2 Goods and proprietary advantages that have been obtained or granted as a result of
-
-a violation of this Act or its implementing provisions, individual rulings and contracts based thereon shall be forfeited to the Confederation, irrespective of liability
-under the criminal law for the violation.
-
-3 In the event that an undertaking no longer possesses the goods or assets by means
-
-of which it has obtained an unlawful advantage, the Confederation shall be accorded
-a right to damages against the undertaking corresponding to the value of the unlawfully obtained advantage.
-4 Third parties who are not at fault but who have sustained loss as a result of the
-
-conduct of undertakings liable to return goods may request that the FONES return
-the share of confiscated goods and proprietary advantages due to them.
-5 Recovery and forfeiture pursuant to this provision take precedence over the provi-
-
-sions on forfeiture in Articles 70–72 of the Swiss Criminal Code8.
-Art. 42
-
-Ruling on administrative measures
-
-1 The FONES shall, by means of a ruling, take measures in accordance with Articles
-
-40 and 41.
-2 If the Confederation incurs procedural costs when recovering goods or proprietary
-
-advantages, third parties who have sustained loss in terms of Article 41 paragraph 4
-must each bear an appropriate share of such costs. The FONES shall determine the
-amount due in a ruling.
-Art. 43
-
-Penalty damages
-
-1 The FONES shall in each case determine the level of the penalty damages to be
-
-imposed, subject to the contractually agreed limits.
-8
-
-SR 311.0
-
-13
-
-531
-
-National Economic Supply
-
-2 If the imposition of penalty damages or the level of such damages is contested, the
-
-FONES shall refer the matter to the Federal Administrative Court.
-
-3 The imposition of penalty damages does not relieve the penalised party of its obli-
-
-gation to fulfil its contractual obligations.
-Art. 44
-
-Prescription
-
-1 Claims by the Confederation in accordance with Articles 41 and 43 are subject to a
-
-prescriptive period of one year from the date on which the legal basis for the claim
-came to the knowledge of the competent federal authority, and five years at the latest
-from the date on which the claim arose. If, however, the claim is derived from a
-criminal offence that is subject to a longer prescriptive period under the criminal law,
-then this longer period applies.
-2 The prescriptive period is interrupted by any act asserting the claim; it is suspended
-
-for as long as the respondent may not be pursued in Switzerland.
-3 The claims of parties who have suffered loss in terms of Article 41 paragraph 4 are
-
-subject to a prescriptive period of one year from the date on which the party suffering loss was notified of the seizure of the unlawfully obtained goods or proprietary
-assets by the Confederation, but at the latest five years from the date of seizure.
-
-Chapter 6
-
-Legal Remedies
-
-Art. 45
-
-Opposition
-
-1 Opposition may be filed against rulings based on Articles 31–33 or related imple-
-
-menting provisions.
-
-2 The opposition must be made in writing to the competent authority within five days
-
-of the ruling being issued. It must contain an application and set out the facts justifying opposition.
-Art. 46
-
-Objection
-
-1 An objection may be filed with the FONES against rulings issued by business
-
-organisations (Art. 60).
-
-2 An objection may be filed with the Federal Administrative Court against rulings of
-
-the final cantonal instance.
-
-3 Objections to rulings based on Articles 31–33 or related implementing provisions
-
-must be submitted within five days. They shall have no suspensive effect.
-
-4 In addition, the objection procedure is governed by the general provisions on the
-
-administration of federal justice.
-
-14
-
-National Economic Supply Act
-
-Art. 47
-
-531
-
-Claims procedure
+###### Art. 47 Claims procedure
 
 On application, the Federal Administrative Court shall rule on disputes between:
-a.
 
-parties to compulsory stocks agreements under this Act;
+- a. parties to compulsory stocks agreements under this Act;
+- b. holders of compulsory stocks and compulsory stocks organisations.
 
-b.
-
-holders of compulsory stocks and compulsory stocks organisations.
-
-Art. 48
-
-Civil courts
+###### Art. 48 Civil courts
 
 The civil courts have jurisdiction in disputes over:
-a.
 
-the right of separation and lien held by the Confederation in respect of compulsory stocks and means of transport;
+- a. the right of separation and lien held by the Confederation in respect of compulsory stocks and means of transport;
+- b. any indemnity rights held by the Confederation and avoidance actions.
 
-b.
+# Chapter 7 Criminal Provisions
 
-any indemnity rights held by the Confederation and avoidance actions.
+###### Art. 49 Violation of national economic supply measures
 
-Chapter 7
+<sup>1</sup>
 
-Criminal Provisions
+Any person who wilfully:
 
-Art. 49
-
-Violation of national economic supply measures
-
-1 Any person who wilfully:
-
-a.
-
-violates regulations on measures based on Articles 5 paragraph 4, 28 paragraph 1, 29, 31 paragraph 1, 32 paragraph 1 and 33 paragraph 2;
-
-b.
-
-ignores a ruling based on this Act or related implementing provisions despite
-being notified of the penalties that may be imposed under this Article;
-
-c.
-
-breaches a contract entered into on the basis of this Act or related implementing provisions despite being notified of the penalties that may be imposed
-under this Article
+- a. violates regulations on measures based on Articles 5 paragraph 4, 28 paragraph 1, 29, 31 paragraph 1, 32 paragraph 1 and 33 paragraph 2;
+- b. ignores a ruling based on this Act or related implementing provisions despite being notified of the penalties that may be imposed under this Article;
+- c. breaches a contract entered into on the basis of this Act or related implementing provisions despite being notified of the penalties that may be imposed under this Article
 
 is liable to a custodial sentence not exceeding three years or a monetary penalty.
-2 If the offender acts negligently, the penalty shall be a monetary penalty not exceed-
 
-ing 180 daily penalty units.
-Art. 50
+<sup>2</sup> If the offender acts negligently, the penalty shall be a monetary penalty not exceeding 180 daily penalty units.
 
-Violation of the obligation to provide information
+###### Art. 50 Violation of the obligation to provide information
 
-Any person who is required to provide information under Article 64, a related implementing provision, a ruling or agreement but provides untrue or incomplete
-information is liable to a custodial sentence not exceeding one year or to a monetary
-penalty.
-Art. 51
+Any person who is required to provide information under Article 64, a related implementing provision, a ruling or agreement but provides untrue or incomplete information is liable to a custodial sentence not exceeding one year or to a monetary penalty.
 
-Fraud in respect of payments and services
+###### Art. 51 Fraud in respect of payments and services
 
-In cases of fraud in respect of payment and services, forgery of documents, obtaining
-a false certificate by fraud, and suppression of documents, Articles 14–16 of the
-Federal Act on Administrative Criminal Law of 22 March 19749 apply. The penalty
-is however a custodial sentence not exceeding five years or a monetary penalty.
-9
+In cases of fraud in respect of payment and services, forgery of documents, obtaining a false certificate by fraud, and suppression of documents, Articles 14–16 of the Federal Act on Administrative Criminal Law of 22 March 1974[^10] apply. The penalty is however a custodial sentence not exceeding five years or a monetary penalty.
 
-SR 313.0
+###### Art. 52 Handling stolen goods
 
-15
+<sup>1</sup> Any person who takes possession of, accepts as a gift or as the subject of a pledge, conceals, or assists in the disposal of goods which he knows or must believe to have been acquired by way of an offence under this Act is liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-531
-Art. 52
+<sup>2</sup> The person in receipt of stolen goods is liable to the penalties that may be imposed in respect of the principal offence if they are less severe.
 
-National Economic Supply
+###### Art. 53 Assisting offenders
 
-Handling stolen goods
+<sup>1</sup> Any person who in relation to criminal proceedings for an offence under Articles 49–52 assists another in evading prosecution or the execution of a penalty, and any person who assists in securing for the offender or another participant the advantages obtained from such an offence is liable to the penalties that may be imposed on the offender.
 
-1 Any person who takes possession of, accepts as a gift or as the subject of a pledge,
+<sup>2</sup> Any person who assists by unlawful means in making the implementation of a measure under this Act or its implementing provisions impossible is liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-conceals, or assists in the disposal of goods which he knows or must believe to have
-been acquired by way of an offence under this Act is liable to a custodial sentence
-not exceeding five years or to a monetary penalty.
-2 The person in receipt of stolen goods is liable to the penalties that may be imposed
+<sup>3</sup> If the offender is closely related to the beneficiaries of his offence, then the court may at its discretion reduce or dispense with the penalty.
 
-in respect of the principal offence if they are less severe.
-Art. 53
+###### Art. 54 Spreading rumours
 
-Assisting offenders
+Any person who in times of impending threat or existing severe shortages knowingly spreads false or distorting allegations in relation to measures relating to national economic supply with the intention of obtaining undue advantage for himself or another is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-1 Any person who in relation to criminal proceedings for an offence under Articles
+###### Art. 55 Prosecution
 
-49–52 assists another in evading prosecution or the execution of a penalty, and any
-person who assists in securing for the offender or another participant the advantages
-obtained from such an offence is liable to the penalties that may be imposed on the
-offender.
-2 Any person who assists by unlawful means in making the implementation of a
+<sup>1</sup> The cantons prosecute and judge offences under this Act.
 
-measure under this Act or its implementing provisions impossible is liable to a
-custodial sentence not exceeding five years or to a monetary penalty.
-3 If the offender is closely related to the beneficiaries of his offence, then the court
+<sup>2</sup> Offences against the provisions of this Act relating to authorisation requirements for the import of goods (Art. 7 para. 3) and on restricting exports (Art. 31 para. 2 let. i) are prosecuted and judged by the Federal Customs Administration (FCA).
 
-may at its discretion reduce or dispense with the penalty.
-Art. 54
+<sup>3</sup> If an offence both contravenes paragraph 2 and constitutes an offence prosecuted by the FCA, the penalty for the more serious offence applies. The FCA may increase the penalty appropriately.
 
-Spreading rumours
+###### Art. 56 FONES legal status
 
-Any person who in times of impending threat or existing severe shortages knowingly
-spreads false or distorting allegations in relation to measures relating to national
-economic supply with the intention of obtaining undue advantage for himself or
-another is liable to a custodial sentence not exceeding three years or to a monetary
-penalty.
-Art. 55
+The FONES may exercise the rights of a private plaintiff in proceedings and may also reject a summary penalty order. The public prosecutor shall notify the FONES that preliminary proceedings have been initiated.
 
-Prosecution
+# Chapter 8 Enforcement
 
-1 The cantons prosecute and judge offences under this Act.
-2 Offences against the provisions of this Act relating to authorisation requirements
+###### Art. 57 Principles
 
-for the import of goods (Art. 7 para. 3) and on restricting exports (Art. 31 para. 2
-let. i) are prosecuted and judged by the Federal Customs Administration (FCA).
-3 If an offence both contravenes paragraph 2 and constitutes an offence prosecuted
+<sup>1</sup> The Federal Council shall issue the implementing provisions and order all necessary measures.
 
-by the FCA, the penalty for the more serious offence applies. The FCA may increase
-the penalty appropriately.
-Art. 56
+<sup>2</sup> It shall appoint the individual specialist divisions. These may maintain full-time offices.
 
-FONES legal status
+<sup>3</sup> To mitigate severe shortages, it may transfer the authority to release compulsory stocks to the EAER as a precautionary measure.
 
-The FONES may exercise the rights of a private plaintiff in proceedings and may
-also reject a summary penalty order. The public prosecutor shall notify the FONES
-that preliminary proceedings have been initiated.
+<sup>4</sup> It may authorise the FONES to issue provisions of a technical or administrative nature for the implementation of measures under Articles 31–33.
 
-16
+<sup>5</sup> It shall ensure that the general public, private sector and public authorities are sufficiently informed about the supply situation and issues recommendations on increasing security of supply.
 
-National Economic Supply Act
+###### Art. 58 Delegate for National Economic Supply
 
-Chapter 8
+<sup>1</sup> The Federal Council shall appoint a Delegate for National Economic Supply from the private sector.
 
-Enforcement
+<sup>2</sup> The Delegate heads the FONES and the specialist divisions on a part-time basis.
 
-Art. 57
+###### Art. 59 Cantons
 
-Principles
+<sup>1</sup> The cantons shall issue the regulations for the implementation of the tasks assigned to them and make the required administrative appointments.
 
-531
+<sup>2</sup> In the event that a canton fails to issue the required implementing provisions in time, then the Federal Council shall order the necessary measures by enacting an ordinance.
 
-1 The Federal Council shall issue the implementing provisions and order all neces-
+<sup>3</sup> The Federal Council shall supervise implementation by the cantons. It shall act in individual cases in the place of any canton that has failed to fulfil its duties. In such cases, the canton pays the costs incurred.
 
-sary measures.
+###### Art. 60 Private-sector organisations
 
-2 It shall appoint the individual specialist divisions. These may maintain full-time
+<sup>1</sup>
 
-offices.
+The Federal Council may transfer public tasks to private-sector organisations in accordance with this Act, in particular:
 
-3 To mitigate severe shortages, it may transfer the authority to release compulsory
+- a. monitoring and supervisory activities;
+- b. market observation and analysis;
+- c. implementing preparatory and intervention measures.
 
-stocks to the EAER as a precautionary measure.
+<sup>2</sup> It may delegate tasks relating to stockpiling to private entities which administer guarantee funds. The FONES may conclude service agreements with the private entities.
 
-4 It may authorise the FONES to issue provisions of a technical or administrative
+<sup>3</sup> The FONES oversees the organisations charged with these tasks.
 
-nature for the implementation of measures under Articles 31–33.
+###### Art. 61 International cooperation
 
-5 It shall ensure that the general public, private sector and public authorities are
-sufficiently informed about the supply situation and issues recommendations on
-increasing security of supply.
+<sup>1</sup>
 
-Art. 58
+In order to ensure national economic supply, the Federal Council may conclude international agreements on:
 
-Delegate for National Economic Supply
+- a. the exchange of information and cooperation;
+- b. participation in international bodies in the field of economic supply;
+- c. the preparation, application and coordination of measures to overcome supply crises.
 
-1 The Federal Council shall appoint a Delegate for National Economic Supply from
+<sup>2</sup> It may also introduce economic intervention measures to meet international obligations even if there is no existing domestic supply shortage or threat thereof.
 
-the private sector.
-2 The Delegate heads the FONES and the specialist divisions on a part-time basis.
+###### Art. 62 Monitoring of supply situation and statistical surveys
 
-Art. 59
+<sup>1</sup> The Federal Council shall constantly monitor the supply situation and commission statistical surveys required to guarantee national economic supply.
 
-Cantons
+<sup>2</sup> In this it refers to surveys conducted by other authorities and by the private sector. It ensures that the gathering and processing of statistical data does not distort competition.
 
-1 The cantons shall issue the regulations for the implementation of the tasks assigned
-
-to them and make the required administrative appointments.
-2 In the event that a canton fails to issue the required implementing provisions in
-
-time, then the Federal Council shall order the necessary measures by enacting an
-ordinance.
-3 The Federal Council shall supervise implementation by the cantons. It shall act in
-
-individual cases in the place of any canton that has failed to fulfil its duties. In such
-cases, the canton pays the costs incurred.
-Art. 60
-
-Private-sector organisations
-
-1 The Federal Council may transfer public tasks to private-sector organisations in
-
-accordance with this Act, in particular:
-a.
-
-monitoring and supervisory activities;
-
-b.
-
-market observation and analysis;
-
-c.
-
-implementing preparatory and intervention measures.
-
-17
-
-531
-
-National Economic Supply
-
-2 It may delegate tasks relating to stockpiling to private entities which administer
-
-guarantee funds. The FONES may conclude service agreements with the private
-entities.
-
-3 The FONES oversees the organisations charged with these tasks.
-
-Art. 61
-
-International cooperation
-
-1 In order to ensure national economic supply, the Federal Council may conclude
-
-international agreements on:
-a.
-
-the exchange of information and cooperation;
-
-b.
-
-participation in international bodies in the field of economic supply;
-
-c.
-
-the preparation, application and coordination of measures to overcome supply crises.
-
-2 It may also introduce economic intervention measures to meet international obliga-
-
-tions even if there is no existing domestic supply shortage or threat thereof.
-Art. 62
-
-Monitoring of supply situation and statistical surveys
-
-1 The Federal Council shall constantly monitor the supply situation and commission
-
-statistical surveys required to guarantee national economic supply.
-2 In this it refers to surveys conducted by other authorities and by the private sector.
-
-It ensures that the gathering and processing of statistical data does not distort competition.
-Art. 63
-
-Duty of confidentiality
+###### Art. 63 Duty of confidentiality
 
 Any person involved in the implementation of this Act is required to preserve professional confidentiality.
-Art. 64
 
-Obligation to provide information
+###### Art. 64 Obligation to provide information
 
-1 Everyone must provide the competent authorities and the private sector organisa-
+<sup>1</sup> Everyone must provide the competent authorities and the private sector organisations involved with all the information required for the implementation of this Act, make the required documents available and permit access to their premises and land.
 
-tions involved with all the information required for the implementation of this Act,
-make the required documents available and permit access to their premises and land.
-2 Article 169 of the Criminal Procedure Code10 applies by analogy.
+<sup>2</sup> Article 169 of the Criminal Procedure Code[^11] applies by analogy.
 
-3 Irrespective of any duty of confidentiality, the FCA shall provide the FONES, the
+<sup>3</sup> Irrespective of any duty of confidentiality, the FCA shall provide the FONES, the specialist divisions, the private entities managing the guarantee funds and the private-sector organisations with receipts and data, insofar as these are essential for the implementation of the Act.
 
-specialist divisions, the private entities managing the guarantee funds and the private-sector organisations with receipts and data, insofar as these are essential for the
-implementation of the Act.
+# Chapter 9 Final provisions
 
-10
-
-18
-
-SR 312.0
-
-National Economic Supply Act
-
-Chapter 9
-
-Final provisions
-
-Art. 65
-
-Repeal and amendment of other legislation
-
-531
+###### Art. 65 Repeal and amendment of other legislation
 
 The repeal and amendment of other legislation is regulated in Annex 2.
-Art. 66
 
-Referendum and commencement
+###### Art. 66 Referendum and commencement
 
-1 This Act is subject to an optional referendum.
-2 The Federal Council shall determine the commencement date.
+<sup>1</sup> This Act is subject to an optional referendum.
 
-Commencement date: 1 June 201711
+<sup>2</sup> The Federal Council shall determine the commencement date.
 
-11
-
-BRB vom 10. Mai 2017.
-
-19
-
-531
-
-National Economic Supply
+Commencement date: 1 June 2017[^12]
 
 Annex 1
-(Art. 34 paras. 1 and 4)
 
-Temporary non-applicability of provisions of other legislation
+(Art. 34 para. 1 and 4)
+
+# Temporary non-applicability of provisions of other legislation
+
 The Federal Council may declare the following provisions to be temporarily inapplicable:
-1.
 
-12
+- 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^13].
 
-20
-
-Article 2 paragraph 2 of the Road Traffic Act of 19 December 195812.
-
-SR 741.01
-
-National Economic Supply Act
-
-531
 Annex 2
+
 (Art. 65)
 
-Repeal and amendment of other legislation
+# Repeal and amendment of other legislation
+
 I
-The National Economic Supply Act of 8 October 198213 is repealed.
+
+The National Economic Supply Act of 8 October 1982[^14] is repealed.
+
 II
+
 The following legislation is amended as follows:
-…14
 
-13
-14
+…[^15]
 
-[AS 1983 931, 1992 288 Annex No 24, 1995 1018 1794, 1996 3371 Annex 2 No 1, 2001
-1439, 2006 2197 Annex No 48, 2010 1881 Annex 1 No II 18, 2012 3655 No I 15]
-The amendment can be consulted in AS 2017 3097.
-
-21
-
-531
-
-22
-
-National Economic Supply
+[^1]: SR 101
+[^2]: BBl 2014 7119
+[^3]: SR 711
+[^4]: SR 220
+[^5]: SR 220
+[^6]: SR 210
+[^7]: SR 281.1
+[^8]: SR 311.0
+[^9]: Amended by Annex No 8 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^10]: SR 313.0
+[^11]: SR 312.0
+[^12]: FCD of 10 May 2017.
+[^13]: SR 741.01
+[^14]: [AS 1983 931, 1992 288 Annex No 24, 1995 1018 1794, 1996 3371 Annex 2 No 1, 2001 1439, 2006 2197 Annex No 48, 2010 1881 Annex 1 No II 18, 2012 3655 No I 15]
+[^15]: The amendment may be consulted under AS 2017 3097.
