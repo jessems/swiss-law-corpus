@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/182058/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur le personnel de l'Etat du Valais
 (OcPers)
-du 22.06.2011 (état 01.05.2018)
+du 22.06.2011 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -118,7 +118,7 @@ des employés.
 1
 
 Le chef de service veille à ce que les cahiers des charges des employés
-soient actualisés, signés et transmis au SRH.
+soient actualisés, signés et enregistrés dans le dossier électronique du personnel. *
 2
 
 Il garantit l'application standard des processus organisationnels déclarés
@@ -129,8 +129,8 @@ Art. 7
 
 Organisation du temps partiel
 
-Dans le cadre de la conciliation vie professionnelle et familiale, le Conseil
-d'Etat soutient la possibilité de modifier le taux d'activité de l'employé.
+Dans le cadre de la conciliation vie professionnelle et non professionnelle,
+le Conseil d'Etat soutient la possibilité de modifier le taux d'activité de l'employé. *
 1
 
 L’autorité d'engagement peut fractionner en plusieurs postes à temps partiel un poste qui a été autorisé si l’organisation du travail le permet et si le
@@ -140,9 +140,9 @@ rendement de l’unité organisationnelle n’en est pas affecté.
 Les employés à temps partiel ne doivent pas être désavantagés par rapport à ceux travaillant à plein temps.
 3
 
+Il n’existe pas de droit à la modification du taux d'activité sous réserve de
+dispositions contraires. *
 4
-
-Il n’existe pas de droit à la modification du taux d'activité.
 
 Art. 8
 
@@ -224,10 +224,7 @@ employés menacés de licenciement;
 formation et perfectionnement professionnels;
 
 172.200
-d)
-
-prise de retraite anticipée et mise à la retraite.
-
+d) * prise de retraite anticipée et mise à la retraite anticipée.
 Les employés soutiennent les efforts de l’employeur. Ils collaborent activement aux mesures prises et font preuve d’initiative, notamment dans la recherche d’un nouvel emploi.
 3
 
@@ -387,6 +384,21 @@ S’il y a utilité de poursuivre l’engagement au-delà d’un premier renouve
 une durée indéterminée qui est applicable.
 4
 
+Art. 18a * Temps d’essai
+Pour un engagement de durée indéterminée ou de durée déterminée supérieure à une année, le temps d’essai est de 6 mois.
+1
+
+Pour un engagement de durée égale ou inférieure à une année, le temps
+d’essai est de 3 mois. En cas de doute sur les aptitudes, les prestations ou
+le comportement de l’employé, l’autorité d’engagement peut décider de
+prolonger au maximum de 3 mois le temps d’essai.
+2
+
+Lorsque, pendant le temps d’essai, le travail est interrompu par suite de
+maladie, d’accident ou d’accomplissement d’une obligation légale incombant au travailleur sans qu’il ait demandé de l’assumer, le temps d’essai est
+prolongé d’autant automatiquement.
+3
+
 Art. 19
 
 Autorité d'engagement
@@ -413,6 +425,9 @@ budget annuel alloué pour les dépenses du personnel et dans le cadre du
 taux d'activité fixé dans l’organigramme du service.
 5
 
+8
+
+172.200
 Art. 20
 
 Principe et processus de la mobilité professionnelle
@@ -440,9 +455,6 @@ En cas de transfert dans un autre service, le transfert intervient par décision
 accord, mais au plus tard dans un délai de trois mois.
 3
 
-8
-
-172.200
 Les processus de recrutement approuvés par le Conseil d'Etat sont appliqués, notamment lorsqu’il y a plusieurs candidatures à évaluer.
 4
 
@@ -471,6 +483,9 @@ par le service. Seuls les employés qui ont été engagés par l’autorité com
 considération pour les mises au concours internes.
 3
 
+9
+
+172.200
 Les postes à repourvoir en externe sont mis au concours par le SRH dans
 le Bulletin officiel et dans la Bourse de l’emploi électronique du canton. Demeure réservée la publication de la mise au concours dans d'autres
 moyens de parution. Le SRH peut, sur demande, financer des annonces individuelles notamment quand il s’agit d’une fonction de cadre, de spécialiste ou si le marché du travail le nécessite.
@@ -483,20 +498,22 @@ Art. 22
 
 Exigences d'engagement
 
-En cas de besoin, le recrutement peut comprendre une évaluation complémentaire psychologique et un contrôle de sécurité (notamment casier judiciaire, extrait des offices des poursuites et faillites). Le SRH édicte des directives sur le déroulement de l'évaluation complémentaire et le contrôle de
-sécurité, qui tiennent compte de la loi sur l’information, la protection des
-données et l’archivage du 9 octobre 2008 (LIPDA).
+Le Conseil d’Etat peut édicter des directives sur l'évaluation complémentaire et/ou le contrôle de sécurité, qui tiennent compte de la loi sur l’information, la protection des données et l’archivage (LIPDA). *
 1
 
-9
-
-172.200
 Si le candidat soumis à un test ou à un contrôle au sens de l'alinéa 1 ne
 donne pas son accord, sa candidature n'est pas prise en considération.
 2
 
 Les données récoltées dans le cadre de ces tests et contrôles sont communiquées au candidat.
 3
+
+Le chef de service, respectivement le chef de département, peut en tout
+temps, à la suite de l'engagement, exiger du collaborateur qu'il démontre
+que les exigences indiquées dans l’article 18 de la loi sur le personnel de
+l'Etat du Valais pour l'exercice de sa fonction sont toujours remplies. Le refus de l’employé de se soumettre à un contrôle peut entraîner l’application
+de mesures administratives prévues par la législation. *
+4
 
 Art. 23
 
@@ -518,35 +535,67 @@ de prestations réduite.
 Le Conseil d’Etat arrête, par voie de directives, de décisions et de processus, les dispositions nécessaires. S’appliquent notamment les directives relatives aux emplois semi-protégés.
 2
 
-Art. 24
-
-Fin des rapports de service pour raison d'âge
-
-Les rapports de service cessent d’eux-mêmes à la fin du mois durant lequel l'employé atteint l’âge limite.
-1
-
-2
-
-L’âge limite est fixé de la manière suivante:
-
-a)
-b)
-
-pour les assurés appartenant à la catégorie 1 de CPVAL: 65 ans pour
-les hommes, 64 ans pour les femmes;
-pour les assurés appartenant à la catégorie 2 de CPVAL: 63 ans pour
-les hommes et pour les femmes.
-
-Exceptionnellement, en cas d’un besoin particulier (marché de travail tendu, profil recherché, etc.) et si l’employé donne entièrement satisfaction par
-rapport au comportement et aux prestations fournies, l’autorité d’engagement peut prolonger l’engagement d’un employé au-delà de l’âge limite,
-mais au maximum de deux années. Dans ce cas, l’employé peut choisir si
-le traitement doit être réduit du montant des rentes versées par CPVAL ou
-si la rente versée par CPVAL doit être différée jusqu’à la fin de l’engagement.
-3
-
 10
 
 172.200
+Art. 23a * Délai d’information de la part de l’employé souhaitant prendre
+sa retraite
+L’employé informe l’autorité compétente de son départ à la retraite envisagé, en principe 6 mois avant la date, mais au plus tard 3 mois avant.
+1
+
+Art. 24
+
+Prolongation des rapports de service au-delà de l’âge légal
+AVS *
+
+Pour autant que les besoins du service ne s’y opposent pas, l’autorité
+d’engagement peut prolonger totalement ou partiellement les rapports de
+service de l’employé ayant atteint l’âge légal AVS qui le demande aux
+conditions cumulatives suivantes: *
+1
+
+a) * l’employé assume l’ensemble de son cahier des charges et donne entière satisfaction, tant au niveau des prestations que du comportement, et
+b) * l’employé ne doit pas avoir fait l’objet d’une mesure administrative
+pendant les 5 dernières années, et
+c) * l’employé doit avoir respecté les devoirs généraux liés à sa fonction à
+l’article 20 de la loi sur le personnel de l’Etat du Valais.
+La prolongation doit être demandée par l’employé au plus tard 6 mois
+avant l’atteinte de l’âge légal AVS, respectivement 6 mois avant chaque
+nouvelle prolongation supplémentaire. *
+2
+
+a) * …
+b) * …
+La prolongation est d’une année. Sur demande motivée de l’employé,
+d’autres prolongations d’une durée d’une année des rapports de service
+peuvent être prévues. *
+3
+
+Art. 24a * Mise à la retraite anticipée par l’autorité d’engagement
+L’autorité d’engagement peut mettre à la retraite anticipée, totale ou partielle, l’employé ayant atteint l’âge de 62 ans révolus, respectivement 60
+ans pour le personnel des établissements pénitentiaires et de la police cantonale, aux conditions suivantes alternatives:
+1
+
+a)
+b)
+c)
+
+manquements dans les prestations et/ou le comportement, ou
+aptitudes ou capacités insuffisantes à accomplir certaines tâches
+liées à la fonction, ou
+manque de motivation, ou
+
+11
+
+172.200
+d)
+e)
+f)
+
+atteinte dans sa santé mentale et/ou physique, ou
+refus de suivre des formations obligatoires nécessaires à l’accomplissement de la fonction, ou
+suppression ou modification de poste.
+
 Art. 25
 
 Résiliation immédiate pour justes motifs
@@ -597,14 +646,14 @@ L'employé utilise avec soin le matériel et les instruments de travail mis à
 disposition par l'employeur pour exercer son travail.
 1
 
+12
+
+172.200
 Il est interdit à l'employé de communiquer à des tiers ou de conserver à
 titre personnel, en original ou en copie, des documents de service. Il doit
 permettre à son supérieur d'accéder aux documents professionnels, notamment informatiques.
 2
 
-11
-
-172.200
 Le Conseil d’Etat arrête, par voie de règlements et/ou de directives les
 dispositions régissant l’utilisation des moyens informatiques et de la téléphonie, notamment les conditions d’utilisation et les mesures de surveillance.
 3
@@ -649,32 +698,41 @@ précoce les éventuels problèmes de santé de ses employés, dans l’optique
 de favoriser leur réinsertion professionnelle.
 4
 
+13
+
+172.200
+Art. 31a * Information d’une poursuite pénale
+L’employé qui fait l’objet d’une poursuite pénale pour un crime ou un délit
+selon l’article 28a de la loi sur le personnel de l'Etat du Valais est tenu d’en
+informer le Conseil d’Etat par l’intermédiaire de son chef de service et de
+son chef de département.
+1
+
 Art. 32
 
 Commission disciplinaire
 
-La commission disciplinaire est composée en principe de trois membres
-ou membres-suppléants et se compose comme suit:
+La commission disciplinaire est formée en principe de trois membres ou
+membres-suppléants et se compose comme suit: *
 1
 
 a)
-12
-
 un membre de la Chancellerie d'Etat, en tant que président;
-
-172.200
-b)
-c)
-
-un membre du service des ressources humaines (SRH);
-un membre de la Fédération des Magistrats, des Enseignants et des
-Employés de l'Etat du Valais (FMEP).
-
+b) * un membre du service des ressources humaines;
+c) * un représentant des partenaires sociaux.
 Le président doit avoir une formation juridique et la Chancellerie d'Etat assure le secrétariat de la commission.
 2
 
-Le Conseil d’Etat arrête par voie de directives les dispositions nécessaires.
+Le Conseil d’Etat peut arrêter par voie de directives des dispositions complémentaires. *
 3
+
+Art. 32a * Mesures administratives
+Pour le personnel de l’administration, pour toutes les mesures administratives envisagées, le service central chargé des ressources humaines est
+consulté et informé des mesures prises.
+1
+
+Le chef du département concerné est informé des avertissements prononcés par le chef de service.
+2
 
 Art. 33
 
@@ -697,6 +755,9 @@ En cas de transfert d’un employé, l’article 54 alinéa 3 LcPers s’appliqu
 pour la modification du lieu de travail. *
 3
 
+14
+
+172.200
 4
 
 …*
@@ -725,9 +786,6 @@ en matière pénale, s'il est plaignant en raison d'une atteinte subie
 dans l'exercice de ses fonctions ou s'il est prévenu en raison d'un fait
 afférent à l'exercice de ses fonctions.
 
-13
-
-172.200
 L’assistance juridique peut être accordée après la cessation des rapports
 de service.
 3
@@ -756,6 +814,9 @@ charge et la réadaptation de personnes présentant des pathologies en lien
 avec le travail.
 2
 
+15
+
+172.200
 Pour mettre en place ces mesures, l'Etat du Valais se dote de compétences internes ou externes appropriées (p.ex. en ergonomie, santé, hygiène, sécurité et médecine du travail).
 3
 
@@ -768,15 +829,19 @@ Le Conseil d’Etat arrête les dispositions nécessaires, par voie de règlemen
 
 Art. 36
 
-Consultation sociale
+Organe de soutien *
 
-La consultation sociale est à la disposition des employés pour les soutenir
-dans leurs difficultés tant professionnelles que personnelles. Les employés
-consultent sur le temps de travail.
+Le Conseil d’Etat met à disposition un organe assurant le soutien des employés et des supérieurs hiérarchiques dans différentes situations difficiles
+d’ordre professionnel ou privé. Ce dernier est notamment chargé de contribuer activement à la résolution de conflits interpersonnels *
 1
 
-Le Conseil d’Etat arrête par voie de directives les dispositions nécessaires.
 2
+
+Les missions de cet organe sont définies dans une directive. *
+
+3
+
+Les réunions se tiennent en principe sur le temps de travail. *
 
 Art. 37
 
@@ -785,9 +850,6 @@ Données relatives à la santé
 Les médecins-conseils traitent confidentiellement les données personnelles relatives à la santé; ils conservent les dossiers médicaux.
 1
 
-14
-
-172.200
 Ils communiquent au SRH tous les éléments médicaux pertinents pour
 l’appréciation de la capacité de travail de l’employé.
 2
@@ -817,6 +879,9 @@ Une commission composée des représentants du SRH et de la FMEP
 propose au Conseil d’Etat l’utilisation de ce fonds pour chaque cas.
 5
 
+16
+
+172.200
 Art. 39
 
 Droit à la consultation et à l'information
@@ -847,9 +912,6 @@ Respect de l'environnement
 Le Conseil d'Etat prend des mesures afin d'inciter son personnel à adopter un comportement responsable dans le domaine du développement durable et de la protection de l'environnement.
 1
 
-15
-
-172.200
 Art. 41
 
 Développement personnel, formation et perfectionnement professionnels
@@ -863,7 +925,6 @@ c)
 d)
 e)
 f)
-g)
 
 soutenir les employés dans la réalisation de leurs tâches et défis actuels et futurs;
 couvrir le besoin en personnel qualifié et motivé, en spécialistes, en
@@ -873,6 +934,12 @@ maintenir et améliorer la flexibilité et la mobilité offertes aux em ployés;
 contribuer à ce que l'employé acquiert de nouvelles compétences afin
 d'assumer de nouvelles tâches et fonctions;
 participer au développement personnel de l'employé;
+
+17
+
+172.200
+g)
+
 accroître la satisfaction des employés et l'attractivité de l'Etat du Valais en tant qu'employeur.
 
 Le Conseil d’Etat arrête, par voie de règlement, les dispositions nécessaires régissant la formation continue.
@@ -905,21 +972,38 @@ Art. 44
 Télétravail
 
 Le télétravail est une forme flexible du travail qui a pour but d’améliorer
-les prestations et la motivation des employés et de leur permettre de concilier au mieux leur vie professionnelle et familiale.
+les prestations et la motivation des employés et de leur permettre de concilier au mieux leur vie professionnelle et non professionnelle. *
 1
 
-16
-
-172.200
-Les employés peuvent exercer le télétravail au sein de l’administration
-cantonale pour autant qu’ils aient l’accord de leur chef de service, du SRH,
-du service cantonal de l’informatique et que la décision soit validée par le
-chef de département.
 2
 
-Le Conseil d’Etat arrête, par voie de directives, les dispositions nécessaires. Il peut prévoir des dispositions spécifiques pour certaines catégories
-de personnel.
+…*
+
+Le Conseil d’Etat arrête, par voie de directives, les dispositions nécessaires, notamment la compétence d’octroi du télétravail. Il peut prévoir des
+dispositions spécifiques pour certaines catégories de personnel. *
 3
+
+Art. 44a * Réduction d’activité après naissance ou adoption
+Les employés, après la naissance ou l’adoption d’un ou de plusieurs enfants, ont droit dans leur fonction à une réduction de 20 pour cent au plus
+du taux d’activité, jusqu’à concurrence d’un taux d’activité résiduel de 60
+pour cent.
+1
+
+Le droit à la réduction du taux d’activité doit être exercé dans les 12 mois
+qui suivent la naissance ou l’adoption de l’enfant.
+2
+
+18
+
+172.200
+Le travail à taux réduit débute au plus tard le premier jour qui suit l’expira tion du délai de 12 mois selon l’alinéa 2.
+3
+
+Le Conseil d’Etat peut définir par voie de directive les catégories de personnel non soumises aux alinéas 1 à 3 de cet article.
+4
+
+Pour autant que les besoins du service le permettent, l’autorité d’engagement peut autoriser un taux d’activité inférieur à 60 pour cent.
+5
 
 Art. 45
 
@@ -935,6 +1019,18 @@ Les frais de garde sont remboursés l’année suivante sur la base des décompt
 Le Conseil d’Etat arrête, par voie de directives, les dispositions nécessaires.
 3
 
+Art. 45a * Chèque-santé
+Un montant de 200 francs représentant un chèque-santé est remis annuellement à chaque employé âgé de 55 ans et plus cotisant à CPVAL, indépendamment du taux d’activité. Ce chèque-santé est octroyé au maximum jusqu’à l’année précédant l’âge légal AVS. Cette mesure constitue un
+soutien au maintien et à la préservation de la santé. Les prescriptions légales en matière d’assurances sociales s’appliquent.
+1
+
+Le montant prévu est versé avec le salaire du mois de l’anniversaire de
+l’employé.
+2
+
+Le service des ressources humaines détermine les modalités d’application.
+3
+
 Art. 46
 
 Garde d'enfants malades/accidentés du personnel
@@ -946,6 +1042,9 @@ Une convention, réglant les modalités d'application, est établie entre l’Et
 du Valais et la Croix-Rouge Valais.
 2
 
+19
+
+172.200
 Art. 47
 
 Certificat de travail et entretien de départ
@@ -966,9 +1065,6 @@ avec l'employé.
 Le certificat de travail est en principe remis par le supérieur lors de l'entretien de départ.
 4
 
-17
-
-172.200
 Le Conseil d’Etat arrête, par voie de directives et de procédures, les dispositions pour l’établissement standardisé des certificats de travail ainsi
 que pour la conduite standardisée des entretiens de départ.
 5
@@ -998,7 +1094,7 @@ La présente ordonnance sera publiée dans le Bulletin officiel pour entrer
 en vigueur au 1er juillet 2011.
 1
 
-18
+20
 
 172.200
 
@@ -1025,16 +1121,115 @@ BO/Abl. 26/2011
 21.02.2018
 21.02.2018
 21.02.2018
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
 
 01.05.2018
 01.05.2018
 01.05.2018
 01.05.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Art. 33 al. 1
 Art. 33 al. 2bis
 Art. 33 al. 3
 Art. 33 al. 4
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 7 al. 4
+Art. 11 al. 2, d)
+Art. 18a
+Art. 22 al. 1
+Art. 22 al. 4
+Art. 23a
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 1, a)
+Art. 24 al. 1, b)
+Art. 24 al. 1, c)
+Art. 24 al. 2
+Art. 24 al. 2, a)
+Art. 24 al. 2, b)
+Art. 24 al. 3
+Art. 24a
+Art. 31a
+Art. 32 al. 1
+Art. 32 al. 1, b)
+Art. 32 al. 1, c)
+Art. 32 al. 3
+Art. 32a
+Art. 36
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 44a
+Art. 45a
 
 première
 version
@@ -1042,13 +1237,79 @@ modifié
 introduit
 modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+introduit
+introduit
 
 BO/Abl. 11/2018
 BO/Abl. 11/2018
 BO/Abl. 11/2018
 BO/Abl. 11/2018
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
 
-19
+21
 
 172.200
 
@@ -1065,22 +1326,121 @@ Entrée en
 vigueur
 01.07.2011
 
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 7 al. 4
+Art. 11 al. 2, d)
+Art. 18a
+Art. 22 al. 1
+Art. 22 al. 4
+Art. 23a
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 1, a)
+Art. 24 al. 1, b)
+Art. 24 al. 1, c)
+Art. 24 al. 2
+Art. 24 al. 2, a)
+Art. 24 al. 2, b)
+Art. 24 al. 3
+Art. 24a
+Art. 31a
+Art. 32 al. 1
+Art. 32 al. 1, b)
+Art. 32 al. 1, c)
+Art. 32 al. 3
+Art. 32a
 Art. 33 al. 1
 Art. 33 al. 2bis
 Art. 33 al. 3
 Art. 33 al. 4
+Art. 36
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 44a
+Art. 45a
 
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
 21.02.2018
 21.02.2018
 21.02.2018
 21.02.2018
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
 
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.05.2018
 01.05.2018
 01.05.2018
 01.05.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
-20
+22
 
 Modification
 
@@ -1089,12 +1449,78 @@ Source publication
 première
 version
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
 introduit
 modifié
 abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+introduit
+introduit
 
 BO/Abl. 26/2011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
 BO/Abl. 11/2018
 BO/Abl. 11/2018
 BO/Abl. 11/2018
 BO/Abl. 11/2018
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/182058/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Personal des Staates Wallis
 (kVPers)
-vom 22.06.2011 (Stand 01.05.2018)
+vom 22.06.2011 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -110,7 +110,7 @@ und nach jedem Austritt eines Mitarbeiters die Notwendigkeit und das Bedürfnis 
 Aufgabenaufteilung und den Kompetenzen der Angestellten.
 1
 
-Der Dienstchef sorgt dafür, dass die Pflichtenhefte der Angestellten aktualisiert, unterzeichnet und an die DPM weitergeleitet werden.
+Der Dienstchef sorgt dafür, dass die Pflichtenhefte der Angestellten aktualisiert, unterzeichnet und im elektronischen Personaldossier abgelegt werden. *
 2
 
 Er garantiert die standardisierte Anwendung der organisatorischen Prozesse, welche vom Staatsrat als Richtlinie erklärt worden sind.
@@ -120,8 +120,8 @@ Art. 7
 
 Organisation der Teilzeit
 
-Im Rahmen der Vereinbarkeit von Beruf und Familie unterstützt der
-Staatsrat die Möglichkeit, den Beschäftigungsgrad der Angestellten zu ändern.
+Im Rahmen der Vereinbarkeit von Beruf und Privatleben unterstützt der
+Staatsrat die Möglichkeit, den Beschäftigungsgrad der Angestellten zu ändern. *
 1
 
 Die Anstellungsbehörde kann eine bewilligte Stelle in mehrere Teilzeitstellen aufteilen, sofern die Organisation der Arbeit dies erlaubt und die Leistung der Organisationseinheit nicht beeinträchtigt wird.
@@ -130,9 +130,9 @@ Die Anstellungsbehörde kann eine bewilligte Stelle in mehrere Teilzeitstellen a
 Die Teilzeitangestellten dürfen gegenüber Vollzeitangestellten nicht benachteiligt werden.
 3
 
+Es existiert, unter Vorbehalt anderslautender Bestimmungen, kein Anrecht
+auf eine Änderung des Beschäftigungsgrades. *
 4
-
-Es existiert kein Anrecht auf eine Änderung des Beschäftigungsgrades.
 
 Art. 8
 
@@ -150,14 +150,14 @@ um die Schaffung einer Stelle, welche anlässlich der Erstellung des Budgets des
 Wenn eine vakante Stelle zuerst umgewandelt werden muss, gelangt Artikel 10 zur Anwendung.
 3
 
+3
+
+172.200
 Falls mehrere Teilzeitangestellte innerhalb einer Dienststelle das entsprechende Profil besitzen und ihren Beschäftigungsgrad erhöhen möchten,
 muss diese Stelle in der betroffenen Dienststelle intern ausgeschrieben
 werden.
 4
 
-3
-
-172.200
 Art. 9
 
 Reduzierung des Beschäftigungsgrades
@@ -198,25 +198,21 @@ Der Staatsrat setzt alle notwendigen Mittel ein, um die Auswirkungen von
 Reorganisationen zu mindern.
 1
 
+4
+
+172.200
 Die folgenden Massnahmen müssen einer Kündigung des Dienstverhältnisses vorausgehen und grundsätzlich integrierender Bestandteil eines jeden Sozialplans sein:
 2
 
 a)
 
-b)
-4
-
 Zuteilung einer anderen Stelle für den Angestellten im Rahmen des
 Möglichen und unter der Bedingung, dass der Angestellte volle Zufriedenheit in Bezug auf die Leistungen und das Verhalten gibt;
+b)
 Stellensuche ausserhalb der Kantonsverwaltung für Angestellte, denen eine Kündigung droht;
-
-172.200
 c)
-d)
-
 Ausbildung und berufliche Weiterbildung;
-Frühpensionierung und Pensionierung.
-
+d) * Frühpensionierung und Versetzung in die Frühpensionierung.
 Die Angestellten unterstützen die Bemühungen des Arbeitgebers. Sie beteiligen sich aktiv an den getroffenen Massnahmen und zeigen Initiative,
 insbesondere bei der Suche nach einer neuen Arbeitsstelle.
 3
@@ -246,6 +242,9 @@ festgelegt.
 Die Schaffung einer neuen Arbeitsstelle kann im Rahmen der Budgeterstellung des folgenden Jahres beantragt werden.
 4
 
+5
+
+172.200
 Art. 13
 
 Organisation der Mandate
@@ -259,9 +258,6 @@ Falls der Mandatsnehmer nicht als Selbstständigerwerbender anerkannt
 werden kann, wird die Vergabe des Mandats wie eine Anstellung eines Mitarbeiters gemäss den entsprechenden Bestimmungen behandelt.
 2
 
-5
-
-172.200
 3 Personalcontrolling
 Art. 14
 
@@ -292,6 +288,9 @@ Zielsetzungen und prioritären Indikatoren für die Personalpolitik und die
 Personalführung.
 3
 
+6
+
+172.200
 Die Indikatoren für das Personalcontrolling werden grundsätzlich in einem
 informatikgestützten System erfasst und zwar entweder zentral durch die
 DPM oder dezentral durch die verschiedenen Organisationseinheiten.
@@ -310,9 +309,6 @@ Instrumente des Personalcontrollings
 Der Staatsrat beschliesst in Form von Richtlinien die notwendigen Verfahrensabläufe für die standardisierte Personalverwaltung.
 1
 
-6
-
-172.200
 Die DPM realisiert periodisch eine Mitarbeiterzufriedenheitsumfrage um
 dadurch die Personalpolitik überprüfen zu können und schlägt einen entsprechenden Aktionsplan vor.
 2
@@ -346,6 +342,9 @@ Weisung des Staatsrats.
 Alle Angestellten, welche ein Pauschalgehalt oder einen Stundenlohn erhalten, sind nicht dem Beurteilungsprozess und dem System der leistungsorientierten Lohnerhöhung unterstellt.
 3
 
+7
+
+172.200
 Die Personen, welche von den Dienststellen durch Honorare bezahlt werden, die Kommissionsmitglieder sowie Experten gelten nicht als Angestellte
 gemäss Artikel 13 des Gesetzes über das Personal des Staates Wallis. Diese Personen sind der eidgenössischen Gesetzgebung über die Sozial- und
 Unfallversicherungen unterstellt. Die Bestimmungen über die Besoldung im
@@ -363,9 +362,6 @@ Wenn die auszuführenden Aufgaben zeitlich begrenzt sind und die Dauer
 abgeschätzt werden kann, ist die Anstellung von befristeter Dauer.
 2
 
-7
-
-172.200
 Die befristeten Anstellungsverhältnisse können nicht mehr als ein Mal von
 der zuständigen Anstellungsinstanz erneuert oder verlängert werden, unabhängig von der Anstellungsdauer.
 3
@@ -374,6 +370,20 @@ Falls sich die Fortsetzung des Anstellungsverhältnisses nach einer ersten
 Erneuerung oder einer ersten Verlängerung als nützlich erweist, ist die
 Form der Anstellung für eine unbefristete Dauer anwendbar.
 4
+
+Art. 18a * Probezeit
+Bei einer Anstellung von unbefristeter Dauer oder einer befristeten Dauer
+von mehr als einem Jahr beträgt die Probezeit 6 Monate.
+1
+
+Bei einer Anstellung von einem Jahr oder weniger beträgt die Probezeit 3
+Monate. Falls es Zweifel an der Eignung, an den Leistungen oder am Verhalten des Angestellten gibt, kann die Anstellungsbehörde die Probezeit um
+höchstens 3 Monate verlängern.
+2
+
+Wird während der Probezeit die Arbeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht unterbrochen,
+wird die Probezeit automatisch entsprechend verlängert.
+3
 
 Art. 19
 
@@ -385,6 +395,9 @@ Der Staatsrat stellt die Generalsekretäre, die Dienstchefs und die Kaderleute i
 Die Departementsvorsteher stellen die Angestellten in den Endlohnklassen 11 bis 26 an.
 2
 
+8
+
+172.200
 Die Dienstchefs stellen die halbgeschützten Beschäftigten, die Praktikanten sowie Angestellten für eine befristete Dauer an, sofern die maximale
 Anstellungsdauer ein Jahr beträgt, mit der Möglichkeit einer Verlängerung
 von höchstens einem Jahr.
@@ -413,15 +426,12 @@ a)
 
 b)
 
-8
-
 die Versetzung ohne Lohnklassenwechsel im Anschluss an eine Änderung des Pflichtenhefts mit dem gleichen Verantwortungsniveau in
 derselben oder einer neuen ähnlichen Funktion innerhalb derselben
 Dienststelle oder in einer anderen Dienststelle;
 die Versetzung mit Lohnklassenwechsel im Anschluss an eine Änderung des Pflichtenhefts mit einem höheren oder tieferen Verantwortungsniveau in einer neuen Funktion innerhalb derselben Dienststelle
 oder in einer anderen Dienststelle.
 
-172.200
 Im Falle einer Versetzung in eine andere Dienststelle erfolgt die Verset zung aufgrund des Entscheids der zuständigen Anstellungsbehörde der
 neuen Dienststelle, in gegenseitigem Einverständnis, jedoch spätestens innert einer Frist von drei Monaten.
 3
@@ -442,6 +452,9 @@ Dauer angestellt wird, muss durch die zuständige Behörde aufgrund einer
 externen Stellenausschreibung angestellt werden.
 1
 
+9
+
+172.200
 Für eine Anstellung von maximal einem Jahr, insbesondere bei Stellvertretungen oder dringenden Arbeiten, ist keine Ausschreibung notwendig. Die
 Anstellung der Angestellten ohne Stellenausschreibung kann ohne externe
 Stellenausschreibung nicht länger als ein Jahr verlängert werden.
@@ -468,17 +481,14 @@ gesuchstellenden Departemente und Dienststellen kann die DPM für die
 Rekrutierung eines neuen Angestellten spezialisierte Unternehmen beauftragen.
 5
 
-9
-
-172.200
 Art. 22
 
 Anstellungsanforderungen
 
-Falls notwendig kann die Rekrutierung eine zusätzliche psychologische
-Überprüfung und eine Sicherheitskontrolle einschliessen (insbesondere
-Strafregister, Auszüge des Konkurs- und Betreibungsamtes). Die DPM erstellt Richtlinien über den Ablauf der zusätzlichen Auswertung und der Sicherheitskontrolle, welche dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008 Rechnung
-tragen (GIDA).
+Der Staatsrat kann Richtlinien zu einer ergänzenden Überprüfung
+und/oder einer Sicherheitskontrolle erlassen, welche dem Gesetz über die
+Information der Öffentlichkeit, den Datenschutz und die Archivierung
+(GIDA) Rechnung tragen. *
 1
 
 Wenn der Bewerber seine Zustimmung für einen Test oder eine Kontrolle
@@ -488,6 +498,14 @@ im Sinne von Absatz 1 verweigert, wird seine Bewerbung nicht berücksichtigt.
 Die im Rahmen dieser Teste und Kontrollen gesammelten Daten werden
 dem Bewerber mitgeteilt.
 3
+
+10
+
+172.200
+Der Dienstchef, beziehungsweise der Departementsvorsteher kann nach
+der Anstellung vom Mitarbeiter jederzeit verlangen, den Nachweis zu erbringen, dass die in Artikel 18 des Gesetzes über das Personal des Staates
+Wallis aufgeführten Anforderungen immer noch erfüllt sind. Die Verweigerung, sich einer Kontrolle zu unterziehen, kann andere administrative Massnahmen gemäss Gesetzgebung nach sich ziehen. *
+4
 
 Art. 23
 
@@ -510,35 +528,65 @@ Der Staatsrat beschliesst mittels Weisungen, Entscheiden und Verfahren
 die notwendigen Bestimmungen. Es wenden sich insbesondere die Weisungen betreffend die halbgeschützten Beschäftigten an.
 2
 
-Art. 24
-
-Auflösung des Dienstverhältnisses aus Altersgründen
-
-Das Dienstverhältnis endet am Ende des Monats, in dem der Angestellte
-die Altersgrenze erreicht.
+Art. 23a * Informationsfrist des Angestellten, welcher in den Ruhestand
+treten möchte
+Der Angestellte informiert die zuständige Behörde über den beabsichtigten
+Übertritt in den Ruhestand grundsätzlich 6 Monate vor dem Datum des Eintritts in den Ruhestand, spätestens aber 3 Monate davor.
 1
 
+Art. 24
+
+Verlängerung des Dienstverhältnisses über das gesetzliche
+AHV-Alter hinaus *
+
+Sofern die Erfordernisse der Dienststelle nicht dagegen sprechen, kann
+die Anstellungsbehörde das Dienstverhältnis eines Angestellten, welcher
+das gesetzliche AHV-Alter erreicht hat, ganz oder teilweise verlängern,
+wenn er darum ersucht und folgende Bedingungen kumulativ erfüllt: *
+1
+
+a) * der Angestellte erfüllt sämtliche Aufgaben seines Pflichtenhefts und
+gibt sowohl in Bezug auf die Leistungen als auch hinsichtlich des Verhaltens volle Zufriedenheit, und
+b) * gegen den Angestellten darf während der letzten 5 Jahre keine
+administrative Massnahme verhängt worden sein, und
+
+11
+
+172.200
+c) * der Angestellte muss die allgemeinen, seiner Funktion entsprechenden Pflichten gemäss Artikel 20 des Gesetzes über das Personal des
+Staates Wallis erfüllen.
+Der Angestellte muss spätestens 6 Monate vor Erreichen des gesetzlichen AHV-Alters beziehungsweise 6 Monate vor jeder weiteren Verlängerung um die Verlängerung ersuchen. *
 2
 
-Die Altersgrenze ist folgendermassen festgelegt:
+a) * …
+b) * …
+Die Verlängerung beträgt ein Jahr. Auf begründetes Gesuch des Angestellten können weitere Verlängerungen des Dienstverhältnisses von der
+Dauer eines Jahres vorgesehen werden. *
+3
+
+Art. 24a * Versetzung in den vorzeitigen Ruhestand durch die Anstellungsbehörde
+Die Anstellungsbehörde kann einen Angestellten, der das 62. Lebensjahr,
+beziehungsweise das 60. Lebensjahr für das Personal der Strafanstalten
+und der Kantonspolizei, erfüllt hat, ganz oder teilweise in den vorzeitigen
+Ruhestand versetzen, und dies zu folgenden alternativen Bedingungen:
+1
 
 a)
 b)
+c)
+d)
+e)
+f)
 
-10
-
-für die zur Kategorie 1 von PKWAL gehörenden Versicherten des
-Staates Wallis: 65 Jahre für die Männer; 64 Jahre für die Frauen;
-für die zur Kategorie 2 von PKWAL gehörenden Versicherten des
-Staates Wallis: 63 Jahre für Männer und Frauen.
-
-172.200
-Ausnahmsweise, im Falle eines besonderen Bedürfnisses (angespannter
-Arbeitsmarkt, gesuchtes Profil, usw.) und falls der Angestellte volle Zufriedenheit in Bezug auf das Verhalten und die erbrachten Leistungen gibt,
-kann die Anstellungsinstanz das Arbeitsverhältnis über die Altersgrenze hinaus, aber im Maximum um zwei Jahre verlängern. In diesem Falle kann der
-Angestellte wählen, ob die Besoldung um den Betrag der von PKWAL bezahlten Renten reduziert werden soll oder ob die von PKWAL bezahlte
-Rente bis zum Anstellungsende aufgeschoben werden soll.
-3
+Mängel bei den Leistungen und/oder beim Verhalten, oder
+ungenügende Eignung oder Fähigkeiten, um gewisse, zur Funktion
+gehörende Aufgaben zu erfüllen, oder
+fehlende Motivation, oder
+Beeinträchtigung der geistigen und/oder körperlichen Gesundheit,
+oder
+Weigerung, an obligatorischen Schulungen teilzunehmen, die für die
+Ausübung der Funktion erforderlich sind, oder
+Aufhebung oder Änderung der Stelle.
 
 Art. 25
 
@@ -547,6 +595,9 @@ Fristlose Auflösung aus wichtigen Gründen
 Das Verfahren zur Auflösung des Dienstverhältnisses aus wichtigen Gründen muss nach der Kenntnisnahme der wichtigen Gründe eingeleitet werden und der Entscheid muss innerhalb einer kurzen Frist, jedoch unter Berücksichtigung der Erfordernisse der Untersuchung, erfolgen.
 1
 
+12
+
+172.200
 Art. 26
 
 Befreiung von der Arbeitspflicht
@@ -577,9 +628,6 @@ Abänderung oder Auflösung eines Vertrages werden in demselben definiert
 in dem vom kGPers gesetzten Rahmen.
 1
 
-11
-
-172.200
 5 Rechte und Pflichten des Angestellten
 Art. 29
 
@@ -596,6 +644,9 @@ Der Staatsrat beschliesst auf dem Reglementsweg und/oder mittels Weisungen die B
 Telefonie, insbesondere die Benutzungsbedingungen und die Überwachungsmassnahmen.
 3
 
+13
+
+172.200
 Art. 30
 
 Nebenbeschäftigung
@@ -627,9 +678,6 @@ PKWAL unterziehen.
 Unter einem dauerhaften Zeitraum im Sinne von Artikel 28 Absatz 1 kGPers versteht man eine Zeitdauer von mehr als drei Monaten.
 2
 
-12
-
-172.200
 Ein triftiger Grund im Sinne von Artikel 28 Absatz 4 kGPers besteht insbesondere bei wiederholter Abwesenheit, Verdacht auf Missbrauch oder
 Sucht, erheblichem Leistungsverlust und unangebrachtem Verhalten.
 3
@@ -638,30 +686,41 @@ Der Staat Wallis arbeitet eng mit der IV zusammen zur frühzeitigen Erkennung m�
 deren berufliche Wiedereingliederung zu fördern.
 4
 
+Art. 31a * Information bei Strafverfolgung
+Ein Angestellter, der aufgrund eines Verbrechens oder Vergehens gemäss
+Artikel 28a des Gesetzes über das Personal des Staates Wallis strafrechtlich verfolgt wird, ist gehalten, den Staatsrat über seinen Dienstchef und
+seinen Departementsvorsteher darüber in Kenntnis zu setzen.
+1
+
+14
+
+172.200
 Art. 32
 
 Disziplinarkommission
 
 Die Disziplinarkommission besteht grundsätzlich aus drei Mitgliedern oder
-drei stellvertretenden Mitgliedern und setzt sich folgendermassen zusammen:
+drei stellvertretenden Mitgliedern und setzt sich folgendermassen zusammen: *
 1
 
 a)
-b)
-c)
-
 ein Mitglied der Staatskanzlei als Präsident;
-ein Mitglied der Dienststelle für Personalmanagement (DPM);
-ein Mitglied des Zentralverbandes der Magistraten, der Lehrerschaft
-und des Personals (ZMLP).
-
+b) * ein Mitglied der Dienststelle für Personalmanagement;
+c) * ein Vertreter der Sozialpartner.
 Der Präsident muss über eine juristische Ausbildung verfügen und die
 Staatskanzlei gewährleistet das Sekretariat der Kommission.
 2
 
+Der Staatsrat kann mittels Weisungen ergänzende Bestimmungen erlassen. *
 3
 
-Der Staatsrat erlässt die notwendigen Bestimmungen mittels Weisungen.
+Art. 32a * Administrative Massnahmen
+Für alle ins Auge gefassten administrativen Massnahmen, die das Personal der Verwaltung betreffen, wird die zentrale Dienststelle für Personalmanagement konsultiert und über die getroffenen Massnahmen informiert.
+1
+
+Der zuständige Departementsvorsteher wird über die ausgesprochenen
+Verwarnungen informiert.
+2
 
 Art. 33
 
@@ -686,7 +745,7 @@ Arbeitsortes der Artikel 54 Absatz 3 des kGPers angewendet. *
 
 …*
 
-13
+15
 
 172.200
 Art. 34
@@ -745,7 +804,7 @@ Kompetenzen aus (z.B. in den Bereichen der Ergonomie, der Gesundheit,
 der Hygiene, der Sicherheit und der Arbeitsmedizin).
 3
 
-14
+16
 
 172.200
 Der Staat Wallis plant für Angestellte, die Nachtarbeit leisten, Sondermassnahmen für die Gesundheit und die Sicherheit.
@@ -757,15 +816,21 @@ und Verfahren die notwendigen Bestimmungen.
 
 Art. 36
 
-Sozialberatung
+Unterstützungsorgan *
 
-Die Sozialberatung steht den Angestellten zur Verfügung, um sie bei
-beruflichen oder persönlichen Schwierigkeiten zu unterstützen. Die Angestellten werden während der Arbeitszeit beraten.
+Der Staatsrat stellt ein Organ zu Verfügung, welches die Unterstützung
+der Mitarbeiter und Vorgesetzten in schwierigen beruflichen und privaten
+Situationen gewährleistet. Es hat insbesondere den Auftrag, aktiv an der
+Lösung zwischenmenschlicher Konflikte mitzuwirken. *
 1
 
 2
 
-Der Staatsrat erlässt die notwendigen Bestimmungen mittels Weisungen.
+Die Aufgaben dieses Organs werden in einer Weisung festgelegt. *
+
+3
+
+Die Sitzungen finden grundsätzlich in der Arbeitszeit statt. *
 
 Art. 37
 
@@ -810,7 +875,7 @@ Der Staatsrat informiert seine Angestellten regelmässig über die Projekte,
 Massnahmen und Entscheide, von denen sie betroffen sind.
 1
 
-15
+17
 
 172.200
 Im Namen des Staatsrats gebrauchen die Staatskanzlei durch die Information Wallis (IVS), die DPM oder eine andere Organisationseinheit die
@@ -868,7 +933,7 @@ Wallis als Arbeitgeber zu fördern.
 Der Staatsrat beschliesst auf dem Reglementsweg die notwendigen Bestimmungen über die Weiterbildung.
 2
 
-16
+18
 
 172.200
 Art. 42
@@ -895,16 +960,38 @@ Art. 44
 Telearbeit
 
 Die Telearbeit ist eine flexible Arbeitsform mit dem Ziel, die Leistung und
-die Motivation der Angestellten zu verbessern und dabei Berufs- und Familienleben bestmöglichst zu vereinbaren.
+die Motivation der Angestellten zu verbessern und dabei Berufs- und Privatleben bestmöglichst zu vereinbaren. *
 1
 
-Die Angestellten können die Telearbeit innerhalb der kantonalen Verwaltung ausüben, sofern sie die Zustimmung ihres Dienstchefs, der DPM, der
-kantonalen Dienststelle für Informatik haben und der Entscheid vom Departementsvorsteher bestätigt worden ist.
 2
 
-Der Staatsrat erlässt die notwendigen Bestimmungen mittels Weisungen.
-Er kann für gewisse Personalkategorien Sonderbestimmungen vorsehen.
+…*
+
+Der Staatsrat erlässt die notwendigen Bestimmungen mittels Weisungen,
+insbesondere was die Kompetenz zur Bewilligung von Telearbeit betrifft. Er
+kann für gewisse Personalkategorien Sonderbestimmungen vorsehen. *
 3
+
+Art. 44a * Herabsetzung des Beschäftigungsgrades nach Geburt oder
+Adoption
+Die Angestellten haben nach der Geburt oder Adoption eines oder mehrerer Kinder in ihrer Funktion Anspruch auf eine Herabsetzung des Beschäftigungsgrades um bis zu 20 Prozent bis zu einem verbleibenden Beschäftigungsgrad von 60 Prozent.
+1
+
+Der Anspruch auf Herabsetzung des Beschäftigungsgrades muss innerhalb von 12 Monaten nach der Geburt oder der Adoption des Kindes geltend gemacht werden.
+2
+
+Die Arbeit mit herabgesetztem Beschäftigungsgrad beginnt spätestens am
+ersten Tag nach Ablauf der in Absatz 2 erwähnten Frist von 12 Monaten.
+3
+
+Der Staatsrat kann durch eine Richtlinie Kategorien von Personal festlegen, welche von der Anwendung der Absätze 1 bis 3 ausgeschlossen sind.
+4
+
+19
+
+172.200
+Falls die Bedürfnisse der Dienststelle es erlauben, kann die Anstellungsbehörde einen Beschäftigungsgrad unter 60 Prozent genehmigen.
+5
 
 Art. 45
 
@@ -923,9 +1010,20 @@ der effektiven Abrechnungen.
 
 Der Staatsrat erlässt die notwendigen Bestimmungen mittels Weisungen.
 
-17
+Art. 45a * Gesundheitsscheck
+Im Sinne eines Gesundheitsschecks wird jedem Angestellten, welcher PKWAL-beitragspflichtig ist, ab dem 55. Lebensjahr ein Beitrag von 200 Franken unabhängig von der Höhe des Beschäftigungsgrades ausbezahlt. Dieser Gesundheitsscheck wird bis spätestens ein Jahr vor dem ordentlichen
+Rentenalter ausgestellt. Dieser Scheck stellt eine Unterstützung zum Erhalt
+und zum Schutz der Gesundheit dar. Die gesetzlichen Bestimmungen im
+Bereiche der Sozialversicherungen sind anwendbar.
+1
 
-172.200
+Der vorgesehene Betrag wird mit dem Lohn des Monats, in welchem der
+Angestellte Geburtstag hat, ausbezahlt.
+2
+
+Die Dienststelle für Personalmanagement legt die Anwendungsbestimmungen fest.
+3
+
 Art. 46
 
 Betreuung kranker/verunfallter Kinder des Personals
@@ -946,6 +1044,9 @@ Der Angestellte kann jederzeit ein Zeugnis über die Art und die Dauer des
 Dienstverhältnisses sowie über die Qualität seiner Arbeit und sein Arbeitsverhalten verlangen.
 1
 
+20
+
+172.200
 Auf ausdrücklichen Wunsch des Angestellten kann das Zeugnis nur über
 die Art und die Dauer des Dienstverhältnisses Auskunft geben.
 2
@@ -981,9 +1082,6 @@ der Angestellten mit unbefristetem Dienstverhältnis vom 17. Dezember
 1997.
 3
 
-18
-
-172.200
 Art. 49
 
 Inkrafttreten
@@ -992,7 +1090,7 @@ Die vorliegende Verordnung wird im Amtsblatt publiziert und tritt am 1. Juli
 2011 in Kraft.
 1
 
-19
+21
 
 172.200
 
@@ -1003,8 +1101,41 @@ Beschluss
 21.02.2018
 21.02.2018
 21.02.2018
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
 
-20
+22
 
 Inkrafttreten
 01.07.2011
@@ -1012,6 +1143,39 @@ Inkrafttreten
 01.05.2018
 01.05.2018
 01.05.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -1019,6 +1183,39 @@ Art. 33 Abs. 1
 Art. 33 Abs. 2bis
 Art. 33 Abs. 3
 Art. 33 Abs. 4
+Art. 6 Abs. 2
+Art. 7 Abs. 1
+Art. 7 Abs. 4
+Art. 11 Abs. 2, d)
+Art. 18a
+Art. 22 Abs. 1
+Art. 22 Abs. 4
+Art. 23a
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 1, a)
+Art. 24 Abs. 1, b)
+Art. 24 Abs. 1, c)
+Art. 24 Abs. 2
+Art. 24 Abs. 2, a)
+Art. 24 Abs. 2, b)
+Art. 24 Abs. 3
+Art. 24a
+Art. 31a
+Art. 32 Abs. 1
+Art. 32 Abs. 1, b)
+Art. 32 Abs. 1, c)
+Art. 32 Abs. 3
+Art. 32a
+Art. 36
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 44a
+Art. 45a
 
 Änderung
 Erstfassung
@@ -1026,6 +1223,39 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 26/2011
@@ -1033,43 +1263,241 @@ BO/Abl. 11/2018
 BO/Abl. 11/2018
 BO/Abl. 11/2018
 BO/Abl. 11/2018
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
 
 172.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 6 Abs. 2
+Art. 7 Abs. 1
+Art. 7 Abs. 4
+Art. 11 Abs. 2, d)
+Art. 18a
+Art. 22 Abs. 1
+Art. 22 Abs. 4
+Art. 23a
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 1, a)
+Art. 24 Abs. 1, b)
+Art. 24 Abs. 1, c)
+Art. 24 Abs. 2
+Art. 24 Abs. 2, a)
+Art. 24 Abs. 2, b)
+Art. 24 Abs. 3
+Art. 24a
+Art. 31a
+Art. 32 Abs. 1
+Art. 32 Abs. 1, b)
+Art. 32 Abs. 1, c)
+Art. 32 Abs. 3
+Art. 32a
 Art. 33 Abs. 1
 Art. 33 Abs. 2bis
 Art. 33 Abs. 3
 Art. 33 Abs. 4
+Art. 36
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 44a
+Art. 45a
 
 Beschluss
 22.06.2011
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
 21.02.2018
 21.02.2018
 21.02.2018
 21.02.2018
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
 
 Inkrafttreten
 01.07.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.05.2018
 01.05.2018
 01.05.2018
 01.05.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 26/2011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
 BO/Abl. 11/2018
 BO/Abl. 11/2018
 BO/Abl. 11/2018
 BO/Abl. 11/2018
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
 
-21
+23
