@@ -4,822 +4,380 @@ sr: "412.101.222.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/615"
 title: "Verordnung des SBFI vom 11. Oktober 2016 über die berufliche Grundbildung Hotel-Kommunikationsfachfrau/Hotel-Kommunikationsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/615/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-615-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/615/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2016-615-20200101-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung des SBFI
-über die berufliche Grundbildung
-
 412.101.222.23
 
-Hotel-Kommunikationsfachfrau/Hotel-Kommunikationsfachmann
-mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 11. Oktober 2016 (Stand am 1. Januar 2018)
+Verordnung des SBFI<br>über die berufliche Grundbildung<br>Hotel-Kommunikationsfachfrau/Hotel-Kommunikationsfachmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-79200
+vom 11. Oktober 2016 (Stand am 1. Januar 2020) (Stand am 1. Januar 2020)
 
-Hotel-Kommunikationsfachfrau/
-Hotel-Kommunikationsfachmann EFZ
-Spécialiste en communication hôtelière CFC
-Impiegata in comunicazione alberghiera/
-Impiegato in comunicazione alberghiera AFC
+| 79200 | Hotel-Kommunikationsfachfrau/<br>Hotel-Kommunikationsfachmann EFZ Spécialiste en communication hôtelière CFC Impiegata in comunicazione alberghiera/<br>Impiegato in comunicazione alberghiera AFC |
+|---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
-auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
-vom 28. September 20073 (ArGV 5),
-verordnet:4
 
-1. Abschnitt: Gegenstand und Dauer
-Art. 1
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-Berufsbild
+verordnet:*[^4]*
 
-Hotel-Kommunikationsfachfrauen und Hotel-Kommunikationsfachmänner auf Stufe
-EFZ beherrschen namentlich die folgenden Tätigkeiten und zeichnen sich durch
-folgende Kenntnisse, Fähigkeiten und Haltungen aus:
-a.
+# 1. Abschnitt: Gegenstand und Dauer
 
-Hotel-Kommunikationsfachleute werden in den verschiedenen Bereichen
-eines Betriebes (Küche, Etage, Restaurant, Réception/Backoffice) eingesetzt. Sie kennen die Grundlagen der jeweiligen Abteilungen und deren
-Nahtstellen. Sie werden aber hauptsächlich an der Front im direkten Gästekontakt eingesetzt. Dabei leben sie die Philosophie ihres Betriebes und
-zeichnen sich durch eine ausgeprägte Gästeorientierung aus.
+###### Art. 1 Berufsbild
 
-AS 2016 3667
-1
-SR 412.10
-2
-SR 412.101
-3
-SR 822.115
-4
-Fassung gemäss Ziff. I 166 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+Hotel-Kommunikationsfachfrauen und Hotel-Kommunikationsfachmänner auf Stufe EFZ beherrschen namentlich die folgenden Tätigkeiten und zeichnen sich durch folgende Kenntnisse, Fähigkeiten und Haltungen aus:
 
-1
+- a. Hotel-Kommunikationsfachleute werden in den verschiedenen Bereichen eines Betriebes (Küche, Etage, Restaurant, Réception/Backoffice) eingesetzt. Sie kennen die Grundlagen der jeweiligen Abteilungen und deren Nahtstellen. Sie werden aber hauptsächlich an der Front im direkten Gästekontakt eingesetzt. Dabei leben sie die Philosophie ihres Betriebes und zeichnen sich durch eine ausgeprägte Gästeorientierung aus.
+- b. Sie beraten und betreuen die Gäste überzeugend und informieren sie sachgerecht in drei Sprachen. Dabei achten sie auf kulturelle Unterschiede und auf ihren persönlichen Auftritt.
+- c. Sie kommunizieren überzeugend mit einer offenen und freundlichen Zuwendung zum Gegenüber und stellen einen situationsgerechten Sprachgebrauch sicher. Dabei wenden sie ihre Kenntnisse über den Umgang mit neuen Medien an.
+- d. Sie gestalten und organisieren Massnahmen rund um die Gästeerlebnisse. Grundkenntnisse im Marketing sowie in der Administration (Grundlagen in der Buchhaltung sowie der HR-Administration) sind dabei unerlässlich, um diese Vernetzungsaufgaben und die Kontakte zu Gästen und Partnern sicherstellen zu können.
+- e. Sie kennen die Grundlagen der internen Prozesse, um im Betrieb eine Drehscheibenfunktion zu übernehmen. Sie organisieren ihre eigenen Arbeiten gemäss betrieblichen und terminlichen Vorgaben rationell und stellen die interne Kommunikation sicher.
 
-412.101.222.23
+###### Art. 2 Dauer und Beginn
 
-Berufsbildung
+<sup>1</sup> Die berufliche Grundbildung dauert drei Jahre.
 
-b.
+<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
 
-Sie beraten und betreuen die Gäste überzeugend und informieren sie sachgerecht in drei Sprachen. Dabei achten sie auf kulturelle Unterschiede und
-auf ihren persönlichen Auftritt.
+# 2. Abschnitt: Ziele und Anforderungen
 
-c.
+###### Art. 3 Grundsätze
 
-Sie kommunizieren überzeugend mit einer offenen und freundlichen Zuwendung zum Gegenüber und stellen einen situationsgerechten Sprachgebrauch sicher. Dabei wenden sie ihre Kenntnisse über den Umgang mit
-neuen Medien an.
+<sup>1</sup> Die Ziele und die Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen, festgelegt.
 
-d.
+<sup>2</sup> Die Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkompetenzen.
 
-Sie gestalten und organisieren Massnahmen rund um die Gästeerlebnisse.
-Grundkenntnisse im Marketing sowie in der Administration (Grundlagen in
-der Buchhaltung sowie der HR-Administration) sind dabei unerlässlich, um
-diese Vernetzungsaufgaben und die Kontakte zu Gästen und Partnern sicherstellen zu können.
+<sup>3</sup> Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte zusammen. Sie koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
 
-e.
-
-Sie kennen die Grundlagen der internen Prozesse, um im Betrieb eine Drehscheibenfunktion zu übernehmen. Sie organisieren ihre eigenen Arbeiten
-gemäss betrieblichen und terminlichen Vorgaben rationell und stellen die interne Kommunikation sicher.
-
-Art. 2
-
-Dauer und Beginn
-
-1 Die berufliche Grundbildung dauert drei Jahre.
-2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
-
-zuständigen Berufsfachschule.
-
-2. Abschnitt: Ziele und Anforderungen
-Art. 3
-
-Grundsätze
-
-1 Die Ziele und die Anforderungen der beruflichen Grundbildung werden in Form
-
-von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen, festgelegt.
-2 Die Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkom-
-
-petenzen.
-3 Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte zusammen. Sie
-
-koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
-Art. 4
-
-Handlungskompetenzen
+###### Art. 4 Handlungskompetenzen
 
 Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachstehenden Handlungskompetenzen:
-a.
 
-2
+- a.
+  Beraten und Betreuen von Gästen und Partnern:
+  - 1. Kommunikation bei Gästen und Partnern bedarfs- und zielorientiert gestalten,
+  - 2. Arbeits- und Tagesplanung kontrollieren und sicherstellen,
+  - 3. betriebliche Produkte und Dienstleistungen zuordnen und Produkte herstellen,
+  - 4. Gäste betreuen, betriebliche Produkte und Dienstleistungen verkaufen,
+  - 5. Rückmeldungen erfassen und auswerten, Feedback geben und Massnahmen umsetzen,
+  - 6. Gespräche in der zweiten Landessprache mit Gästen und Partnern führen,
+  - 7. Gespräche in der dritten Sprache Englisch mit Gästen und Partnern führen;
+- b.
+  Gestalten und Organisieren von Marketingmassnahmen und Kooperationen:
+  - 1. betriebliche und Kooperationsangebote planen und gestalten,
+  - 2. einfache Medien und Kommunikationsmittel mit den aktuellen Technologien gestalten,
+  - 3. Instrumente für die Erhebung der Gästezufriedenheit erstellen;
+- c.
+  Organisieren und Umsetzen von administrativen Arbeitsprozessen:
+  - 1. Grundlagen, Daten und Zahlen für Administration beschaffen,
+  - 2. interne und externe Korrespondenz erledigen,
+  - 3. einfache Finanzbuchhaltung führen,
+  - 4. bei der Administration der Mitarbeiterdossiers und bei Ein- und Austritten mitarbeiten,
+  - 5. betriebliche Statistiken führen, Betriebsprozesse überwachen, Massnahmen zur Steuerung einsetzen, Aufbau- und Ablauforganisation sicherstellen,
+  - 6. einfache Texte in der zweiten Landessprache verfassen und Korrespondenz mit Gästen und Partnern in dieser Sprache bearbeiten,
+  - 7. einfache Texte in der dritten Sprache Englisch verfassen und Korrespondenz mit Gästen und Partnern in dieser Sprache bearbeiten;
+- d.
+  Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben:
+  - 1. Lager nachhaltig bewirtschaften und die Warenannahme durchführen,
+  - 2. die betriebliche Werterhaltung sicherstellen,
+  - 3. die Grundsätze der Nachhaltigkeit in den Kernprozessen aller Abteilungen und Nahtstellen sicherstellen,
+  - 4. betriebliche Werte und Normen umsetzen.
 
-Beraten und Betreuen von Gästen und Partnern:
-1. Kommunikation bei Gästen und Partnern bedarfs- und zielorientiert gestalten,
-2. Arbeits- und Tagesplanung kontrollieren und sicherstellen,
+# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-Berufliche Grundbildung Hotel-Kommunikationsfachfrau/
-Hotel-Kommunikationsfachmann mit EFZ. V des SBFI
+###### Art. 5[^5]
 
-3.
-4.
-5.
-6.
-7.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
-412.101.222.23
+<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-betriebliche Produkte und Dienstleistungen zuordnen und Produkte herstellen,
-Gäste betreuen, betriebliche Produkte und Dienstleistungen verkaufen,
-Rückmeldungen erfassen und auswerten, Feedback geben und Massnahmen umsetzen,
-Gespräche in der zweiten Landessprache mit Gästen und Partnern führen,
-Gespräche in der dritten Sprache Englisch mit Gästen und Partnern führen;
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-b.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-Gestalten und Organisieren von Marketingmassnahmen und Kooperationen:
-1. betriebliche und Kooperationsangebote planen und gestalten,
-2. einfache Medien und Kommunikationsmittel mit den aktuellen Technologien gestalten,
-3. Instrumente für die Erhebung der Gästezufriedenheit erstellen;
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-c.
+# 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten und Unterrichtssprache
 
-Organisieren und Umsetzen von administrativen Arbeitsprozessen:
-1. Grundlagen, Daten und Zahlen für Administration beschaffen,
-2. interne und externe Korrespondenz erledigen,
-3. einfache Finanzbuchhaltung führen,
-4. bei der Administration der Mitarbeiterdossiers und bei Ein- und Austritten mitarbeiten,
-5. betriebliche Statistiken führen, Betriebsprozesse überwachen, Massnahmen zur Steuerung einsetzen, Aufbau- und Ablauforganisation sicherstellen,
-6. einfache Texte in der zweiten Landessprache verfassen und Korrespondenz mit Gästen und Partnern in dieser Sprache bearbeiten,
-7. einfache Texte in der dritten Sprache Englisch verfassen und Korrespondenz mit Gästen und Partnern in dieser Sprache bearbeiten;
+###### Art. 6 Bildung in beruflicher Praxis im Betrieb und an vergleichbaren Lernorten
 
-d.
+<sup>1</sup> Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt 3,5 Tage pro Woche.
 
-Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben:
-1. Lager nachhaltig bewirtschaften und die Warenannahme durchführen,
-2. die betriebliche Werterhaltung sicherstellen,
-3. die Grundsätze der Nachhaltigkeit in den Kernprozessen aller Abteilungen und Nahtstellen sicherstellen,
-4. betriebliche Werte und Normen umsetzen.
+<sup>2</sup> Findet die Bildung in beruflicher Praxis in einer schulisch organisierten Grundbildung statt, so ist die Vermittlung der beruflichen Praxis mit der zuständigen Organisation der Arbeitswelt zu regeln.
 
-3
+<sup>3</sup> In einer schulisch organisierten Grundbildung wird die Bildung in beruflicher Praxis in integrierten Praxisteilen oder in betrieblichen Praktika vermittelt. Sie dauert gesamthaft mindestens 165 Arbeitstage.
 
-412.101.222.23
+###### Art. 7 Berufsfachschule
 
-Berufsbildung
+<sup>1</sup> Der obligatorische Unterricht an der Berufsfachschule umfasst 1640 Lektionen. Diese teilen sich gemäss nachfolgender Tabelle auf:
 
-3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 55
-1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
+| Unterricht | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | Total |
+|---|---|---|---|---|
+| a. Berufskenntnisse |  |  |  |  |
+| – Beraten und Betreuen von Gästen und PartnernSicherstellen der Nachhaltigkeit und der Qualitätsvorgaben | 260 | 150 | 110 | 520 |
+| – Gestalten und Organisieren von Marketingmassnahmen und KooperationenOrganisieren und Umsetzen von administrativen Arbeitsprozessen | 270 | 230 | 100 | 600 |
+| Total Berufskenntnisse | 530 | 380 | 210 | 1120 |
+| b. Allgemeinbildung | 120 | 120 | 120 | 360 |
+| c. Sport | 80 | 40 | 40 | 160 |
+| Total Lektionen | 730 | 540 | 370 | 1640 |
 
-dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
-und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
-ihnen.
-2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
+<sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-den Qualifikationsverfahren berücksichtigt.
-3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen, vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
+<sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
-Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
-werden.
-5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
+<sup>5</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
 
-chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+<sup>6</sup> Die Kantone können andere Unterrichtssprachen zulassen.
 
-4. Abschnitt:
-Umfang der Bildung an den einzelnen Lernorten und
-Unterrichtssprache
-Art. 6
+###### Art. 8 Überbetriebliche Kurse
 
-Bildung in beruflicher Praxis im Betrieb und an vergleichbaren
-Lernorten
+<sup>1</sup> Die überbetrieblichen Kurse umfassen fünfzehn Tage zu acht Stunden.
 
-1 Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der
+<sup>2</sup>
 
-beruflichen Grundbildung im Durchschnitt 3,5 Tage pro Woche.
-2 Findet die Bildung in beruflicher Praxis in einer schulisch organisierten Grundbil-
+Die Tage und die Inhalte sind wie folgt auf drei Kurse aufgeteilt:
 
-dung statt, so ist die Vermittlung der beruflichen Praxis mit der zuständigen Organisation der Arbeitswelt zu regeln.
-3 In
+- a.
+  Kurs I findet im ersten Lehrjahr statt, umfasst acht Tage und beinhaltet folgende Handlungskompetenzbereiche:
+  - 1. Beraten und Betreuen von Gästen und Partnern;
+  - 2. Organisieren und Umsetzen von administrativen Arbeitsprozessen;
+  - 3. Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben.
+- b.
+  Kurs II findet im zweiten Lehrjahr statt, umfasst fünf Tage und beinhaltet folgende Handlungskompetenzbereiche:
+  - 1. Beraten und Betreuen von Gästen und Partnern;
+  - 2. Organisieren und Umsetzen von administrativen Arbeitsprozessen;
+  - 3. Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben.
+- c.
+  Kurs III findet im dritten Lehrjahr statt, umfasst zwei Tage und beinhaltet folgende Handlungskompetenzbereiche:
+  - 1. Beraten und Betreuen von Gästen und Partnern;
+  - 2. Organisieren und Umsetzen von administrativen Arbeitsprozessen;
+  - 3. Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben.
 
-einer schulisch organisierten Grundbildung wird die Bildung in beruflicher
-Praxis in integrierten Praxisteilen oder in betrieblichen Praktika vermittelt. Sie
-dauert gesamthaft mindestens 165 Arbeitstage.
+<sup>3</sup> Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
 
-5
+# 5. Abschnitt: Bildungsplan
 
-4
+###### Art. 9
 
-Fassung gemäss Ziff. II 166 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
 
-412.101.222.23
+<sup>2</sup>
 
-Berufliche Grundbildung Hotel-Kommunikationsfachfrau/
-Hotel-Kommunikationsfachmann mit EFZ. V des SBFI
+Der Bildungsplan hat folgenden Inhalt:
 
-Art. 7
+- a.
+  Er enthält das Qualifikationsprofil; dieses besteht aus:
+  - 1. dem Berufsbild;
+  - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
+  - 3. dem Anforderungsniveau des Berufes.
+- b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-Berufsfachschule
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^7]
 
-1 Der obligatorische Unterricht an der Berufsfachschule umfasst 1640 Lektionen.
+# 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-Diese teilen sich gemäss nachfolgender Tabelle auf:
-Unterricht
+###### Art. 10 Fachliche Mindestanforderungen an Berufsbildnerinnen und Berufsbildner
 
-1. Lehrjahr
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-2. Lehrjahr
+- a. Hotel-Kommunikationsfachfrau EFZ oder Hotel-Kommunikationsfachmann EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- b. eidgenössisches Fähigkeitszeugnis eines gastgewerblichen Berufs mit den notwendigen Berufskenntnissen im Bereich der Hotel-Kommunikationsfachfrau EFZ und des Hotel-Kommunikationsfachmanns EFZ und mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- c. einschlägiger Abschluss der höheren Berufsbildung;
+- d. einschlägiger Hochschulabschluss mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet.
 
-3. Lehrjahr
+###### Art. 11 Höchstzahl der Lernenden
 
-Total
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
-260
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-150
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
 
-110
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
-520
+<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-270
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
 
-230
+###### Art. 12 Lerndokumentation
 
-100
+<sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
-600
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-Total Berufskenntnisse
+###### Art. 13 Bildungsbericht
 
-530
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
-380
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
 
-210
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
 
-1120
+<sup>4</sup> Werden die Ziele der vereinbarten Massnahmen nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-b. Allgemeinbildung
-c. Sport
+###### Art. 14 Leistungsdokumentation in der Berufsfachschule
 
-120
-80
+Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-120
-40
-
-120
-40
-
-360
-160
-
-Total Lektionen
-
-730
-
-540
-
-370
-
-1640
-
-a. Berufskenntnisse
-– Beraten und Betreuen von Gästen und
-Partnern
-Sicherstellen der Nachhaltigkeit und
-der Qualitätsvorgaben
-– Gestalten und Organisieren von Marketingmassnahmen und Kooperationen
-Organisieren und Umsetzen von administrativen Arbeitsprozessen
-
-2 Geringfügige
-
-Abweichungen von der vorgegebenen Anzahl der Lektionen pro
-Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den
-zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
-
-3 Für
-
-den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
-
-4 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
-5 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
-
-ren Landessprache oder in Englisch ist empfohlen.
-6 Die Kantone können andere Unterrichtssprachen zulassen.
-
-Art. 8
-
-Überbetriebliche Kurse
-
-1 Die überbetrieblichen Kurse umfassen fünfzehn Tage zu acht Stunden.
-2 Die Tage und die Inhalte sind wie folgt auf drei Kurse aufgeteilt:
-
-a.
-
-6
-
-Kurs I findet im ersten Lehrjahr statt, umfasst acht Tage und beinhaltet folgende Handlungskompetenzbereiche:
-1. Beraten und Betreuen von Gästen und Partnern;
-2. Organisieren und Umsetzen von administrativen Arbeitsprozessen;
-3. Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben.
-
-SR 412.101.241
-
-5
-
-412.101.222.23
-
-Berufsbildung
-
-b.
-
-Kurs II findet im zweiten Lehrjahr statt, umfasst fünf Tage und beinhaltet
-folgende Handlungskompetenzbereiche:
-1. Beraten und Betreuen von Gästen und Partnern;
-2. Organisieren und Umsetzen von administrativen Arbeitsprozessen;
-3. Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben.
-
-c.
-
-Kurs III findet im dritten Lehrjahr statt, umfasst zwei Tage und beinhaltet
-folgende Handlungskompetenzbereiche:
-1. Beraten und Betreuen von Gästen und Partnern;
-2. Organisieren und Umsetzen von administrativen Arbeitsprozessen;
-3. Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben.
-
-3 Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen
-
-Kurse mehr statt.
-
-5. Abschnitt: Bildungsplan
-Art. 9
-1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
-
-zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
-2 Der Bildungsplan hat folgenden Inhalt:
-
-a.
-
-Er enthält das Qualifikationsprofil; dieses besteht aus:
-1. dem Berufsbild;
-2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
-3. dem Anforderungsniveau des Berufes.
-
-b.
-
-Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
-und gelernt werden.
-
-3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der
-
-Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.7
-
-7
-
-6
-
-Fassung gemäss Ziff. III 37 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
-
-Berufliche Grundbildung Hotel-Kommunikationsfachfrau/
-Hotel-Kommunikationsfachmann mit EFZ. V des SBFI
-
-412.101.222.23
-
-6. Abschnitt:
-Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner
-und Höchstzahl der Lernenden im Betrieb
-Art. 10
-
-Fachliche Mindestanforderungen an Berufsbildnerinnen und
-Berufsbildner
-
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
-eine der folgenden Qualifikationen verfügt:
-a.
-
-Hotel-Kommunikationsfachfrau EFZ oder Hotel-Kommunikationsfachmann
-EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
-
-b.
-
-eidgenössisches Fähigkeitszeugnis eines gastgewerblichen Berufs mit den
-notwendigen Berufskenntnissen im Bereich der Hotel-Kommunikationsfachfrau EFZ und des Hotel-Kommunikationsfachmanns EFZ und mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
-
-c.
-
-einschlägiger Abschluss der höheren Berufsbildung;
-
-d.
-
-einschlägiger Hochschulabschluss mit mindestens fünf Jahren beruflicher
-Praxis im Lehrgebiet.
-
-Art. 11
-
-Höchstzahl der Lernenden
-
-1 Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder
-
-zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
-2 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
-
-zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
-Betrieb ausgebildet werden.
-3 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
-4 In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite
-
-lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
-5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
-
-Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
-
-7
-
-412.101.222.23
-
-Berufsbildung
-
-7. Abschnitt:
-Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
-Art. 12
-
-Lerndokumentation
-
-1 Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndo-
-
-kumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit
-den zu erwerbenden Handlungskompetenzen festhält.
-2 Die
-
-Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
-Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
-Art. 13
-
-Bildungsbericht
-
-1 Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den
-
-Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt
-sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über
-die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie
-oder er bespricht den Bildungsbericht mit der lernenden Person.
-2 Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren
-
-wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen.
-Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
-3 Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten
-
-Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
-4 Werden die Ziele der vereinbarten Massnahmen nicht erreicht oder ist der Ausbil-
-
-dungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den
-Vertragsparteien und der kantonalen Behörde schriftlich mit.
-Art. 14
-
-Leistungsdokumentation in der Berufsfachschule
-
-Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen
-ihnen am Ende jedes Semesters ein Zeugnis aus.
-Art. 15
-
-Leistungsdokumentation in den überbetrieblichen Kursen
+###### Art. 15 Leistungsdokumentation in den überbetrieblichen Kursen
 
 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form eines Kompetenznachweises für jeden überbetrieblichen Kurs.
 
-8
+# 8. Abschnitt: Qualifikationsverfahren
 
-Berufliche Grundbildung Hotel-Kommunikationsfachfrau/
-Hotel-Kommunikationsfachmann mit EFZ. V des SBFI
+###### Art. 16 Zulassung
 
-412.101.222.23
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung absolviert hat:
 
-8. Abschnitt:8 Qualifikationsverfahren
-Art. 16
+- a. nach den Bestimmungen dieser Verordnung;
+- b. in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+- c.
+  ausserhalb eines geregelten Bildungsganges und:
+  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+  - 2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Hotel-Kommunikationsfachfrau EFZ oder des Hotel-Kommunikationsfachmanns EFZ erworben hat, und
+  - 3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
-Zulassung
+###### Art. 17 Gegenstand
 
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
-absolviert hat:
-a.
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach Artikel 4 erworben worden sind.
 
-nach den Bestimmungen dieser Verordnung;
+###### Art. 18 Umfang und Durchführung des Qualifikationsverfahrens mit Abschlussprüfung
 
-b.
+<sup>1</sup>
 
-in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-c.
+- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von acht Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
 
-ausserhalb eines geregelten Bildungsganges und:
-1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der
-Hotel-Kommunikationsfachfrau EFZ oder des Hotel-Kommunikationsfachmanns EFZ erworben hat, und
-3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+| Position | Handlungskompetenzbereiche | Gewichtung |
+|---|---|---|
+| 1 | Beraten und Betreuen von Gästen und Partnern Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben | 40 % |
+| 2 | Gestalten und Organisieren von Marketingmassnahmen und Kooperationen Organisieren und Umsetzen von administrativen Arbeitsprozessen | 30 % |
+| 3 | handlungskompetenzbereichübergreifendes Fachgespräch | 30 % |
 
-Art. 17
+- b. Berufskenntnisse, im Umfang von drei Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Der Qualifikationsbereich Berufskenntnisse wird schriftlich geprüft; er umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
 
-Gegenstand
+| Position | Handlungskompetenzbereiche | Dauer | Gewichtung |
+|---|---|---|---|
+| 1 | Beraten und Betreuen von Gästen und Partnern | 70 Min. | 40 % |
+| 2 | Gestalten und Organisieren von Marketingmassnahmen und Kooperationen | 40 Min. | 20 % |
+| 3 | Organisieren und Umsetzen von administrativen Arbeitsprozessen | 70 Min. | 40 % |
 
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
-nach Artikel 4 erworben worden sind.
-Art. 18
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-Umfang und Durchführung des Qualifikationsverfahrens
-mit Abschlussprüfung
+<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
-1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
+###### Art. 19 Bestehen, Notenberechnung, Notengewichtung
 
-tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
-a.
+<sup>1</sup>
 
-Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
-acht Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen
-Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist,
-die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den
-nachstehenden Gewichtungen:
-Position
+Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-Handlungskompetenzbereiche
+- a. der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4 bewertet wird; und
+- b. die Gesamtnote mindestens 4 beträgt.
 
-1
+<sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und der gewichteten Erfahrungsnote.
 
-Beraten und Betreuen von Gästen und Partnern
-40 %
-Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben
-Gestalten und Organisieren von Marketingmassnahmen und Koope- 30 %
-rationen
-Organisieren und Umsetzen von administrativen Arbeitsprozessen
-handlungskompetenzbereichübergreifendes Fachgespräch
-30 %
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten für den Unterricht in den Berufskenntnissen.
 
-2
-3
+<sup>4</sup>
 
-8
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-Gewichtung
+- a. praktische Arbeit: 40 %;
+- b. Berufskenntnisse: 20 %;
+- c. Allgemeinbildung: 20 %;
+- d. Erfahrungsnote: 20 %.
 
-In Kraft ab 1. Jan. 2020.
+###### Art. 20 Wiederholungen
 
-9
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
 
-412.101.222.23
-b.
+<sup>2</sup> Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
 
-Berufskenntnisse, im Umfang von drei Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Der Qualifikationsbereich Berufskenntnisse wird schriftlich geprüft; er umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
-Position
+<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufskenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-Handlungskompetenzbereiche
+###### Art. 21 Spezialfall
 
-Dauer
+<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
 
-Gewichtung
+<sup>2</sup>
 
-1
-2
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-Beraten und Betreuen von Gästen und Partnern
-Gestalten und Organisieren von Marketingmassnahmen und Kooperationen
-Organisieren und Umsetzen von administrativen
-Arbeitsprozessen
+- a. praktische Arbeit: 50 %;
+- b. Berufskenntnisse: 30 %;
+- c. Allgemeinbildung: 20 %.
 
-70 Min.
-40 Min.
+# 9. Abschnitt: Ausweise und Titel
 
-40 %
-20 %
+###### Art. 22
 
-70 Min.
+<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
 
-40 %
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Hotel-Kommunikationsfachfrau EFZ» oder «Hotel-Kommunikationsfachmann EFZ» zu führen.
 
-3
+<sup>3</sup>
 
-c.
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:
 
-Berufsbildung
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote.
 
-Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20069 über die Mindestvorschriften für die
-Allgemeinbildung in der beruflichen Grundbildung.
+# 10. Abschnitt: Qualitätsentwicklung und Organisation
 
-2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+###### Art. 23 SchweizerischeKommission für Berufsentwicklung und Qualität für Hotel-Kommunikationsfachfrau und Hotel‑Kommunikationsfachmann
 
-oder -experten die Leistungen.
-Art. 19
+<sup>1</sup>
 
-Bestehen, Notenberechnung, Notengewichtung
+Die Schweizerische Kommission für Berufsentwicklung und Qualität fürHotel-Kommunikationsfachfrau und Hotel-Kommunikationsfachmann setzt sich zusammen aus:
 
-1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+- a. sechs Vertreterinnen oder Vertretern von Hotel & Gastro *format**i**on*;
+- b. einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
+- c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-a.
+<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4
-bewertet wird; und
+<sup>3</sup> Die Kommission konstituiert sich selbst.
 
-b.
+<sup>4</sup>
 
-die Gesamtnote mindestens 4 beträgt.
+Sie hat insbesondere folgende Aufgaben:
 
-2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
+- a. Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen. Dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
+- c. Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
+- d. Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
+- e. Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über die Qualifikationsverfahren.
 
-gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
-der gewichteten Erfahrungsnote.
-3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
+###### Art. 24 Trägerschaft und Organisation der überbetrieblichen Kurse
 
-Summe der sechs Semesterzeugnisnoten für den Unterricht in den Berufskenntnissen.
-4 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+<sup>1</sup> Träger für die überbetrieblichen Kurse ist Hotel & Gastro *format**i**on*.
 
-tet:
-a.
+<sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
 
-praktische Arbeit: 40 %;
+<sup>3</sup> Die Kantone regeln mit der Trägerschaft die Organisation und Durchführung der überbetrieblichen Kurse.
 
-b.
+<sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
 
-Berufskenntnisse: 20 %;
+# 11. Abschnitt: Inkrafttreten
 
-c.
+###### Art. 25
 
-Allgemeinbildung: 20 %;
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2017 in Kraft.
 
-d.
+<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22) treten am 1. Januar 2020 in Kraft.
 
-Erfahrungsnote: 20 %.
-
-Art. 20
-
-Wiederholungen
-
-1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
-
-9
-
-10
-
-SR 412.101.241
-
-Berufliche Grundbildung Hotel-Kommunikationsfachfrau/
-Hotel-Kommunikationsfachmann mit EFZ. V des SBFI
-
-412.101.222.23
-
-2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
-
-zu wiederholen.
-3 Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-
-
-kenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der
-Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
-Art. 21
-
-Spezialfall
-
-1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
-
-Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
-2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
-
-tet:
-a.
-
-praktische Arbeit: 50 %;
-
-b.
-
-Berufskenntnisse: 30 %;
-
-c.
-
-Allgemeinbildung: 20 %.
-
-9. Abschnitt:10 Ausweise und Titel
-Art. 22
-1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
-2 Das
-
-Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «HotelKommunikationsfachfrau EFZ» oder «Hotel-Kommunikationsfachmann EFZ» zu
-führen.
-
-3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
-
-erworben worden, so werden im Notenausweis aufgeführt:
-
-10
-
-a.
-
-die Gesamtnote;
-
-b.
-
-die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
-dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote.
-
-In Kraft ab 1. Jan. 2020.
-
-11
-
-412.101.222.23
-
-Berufsbildung
-
-10. Abschnitt: Qualitätsentwicklung und Organisation
-Art. 23
-
-Schweizerische Kommission für Berufsentwicklung
-und Qualität für Hotel-Kommunikationsfachfrau und
-Hotel-Kommunikationsfachmann
-
-1 Die Schweizerische Kommission für Berufsentwicklung und Qualität für Hotel-
-
-Kommunikationsfachfrau und Hotel-Kommunikationsfachmann setzt sich zusammen aus:
-a.
-
-sechs Vertreterinnen oder Vertretern von Hotel & Gastro formation;
-
-b.
-
-einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
-
-c.
-
-je mindestens einer Vertreterin oder einem Vertreter des Bundes und der
-Kantone.
-
-2 Die Sprachregionen müssen gebührend vertreten sein.
-3 Die Kommission konstituiert sich selbst.
-4 Sie hat insbesondere folgende Aufgaben:
-
-a.
-
-Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische
-und didaktische Entwicklungen. Dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
-
-b.
-
-Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
-
-c.
-
-Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
-
-d.
-
-Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
-
-e.
-
-Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über
-die Qualifikationsverfahren.
-
-Art. 24
-
-Trägerschaft und Organisation der überbetrieblichen Kurse
-
-1 Träger für die überbetrieblichen Kurse ist Hotel & Gastro formation.
-2 Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwir-
-
-kung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft
-übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
-3 Die Kantone regeln mit der Trägerschaft die Organisation und Durchführung der
-
-überbetrieblichen Kurse.
-4 Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
-
-12
-
-Berufliche Grundbildung Hotel-Kommunikationsfachfrau/
-Hotel-Kommunikationsfachmann mit EFZ. V des SBFI
-
-412.101.222.23
-
-11. Abschnitt: Inkrafttreten
-Art. 25
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2017 in Kraft.
-2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22)
-treten am 1. Januar 2020 in Kraft.
-
-13
-
-412.101.222.23
-
-14
-
-Berufsbildung
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 166 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 166 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: SR 412.101.241
+[^7]: Fassung gemäss Ziff. III 37 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^8]: SR 412.101.241
