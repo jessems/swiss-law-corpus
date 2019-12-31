@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Ordinanza del 31 ottobre 1947 sull'assicurazione per la vecchiaia e per i superstiti (OAVS)"
 short: "OAVS"
 lang: "it"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20190501/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20190501-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione per la vecchiaia e per i superstiti
 831.101
 
 (OAVS)1
-del 31 ottobre 1947 (Stato 1° maggio 2019)
+del 31 ottobre 1947 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -113,13 +113,13 @@ Originario art. 1. Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigo
 1° gen. 1999 (RU 1998 2579).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3710).
-Nuovo testo giusta il n. 14 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RU 2007 6657).
+Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
+gen. 2008 (RU 2007 6657).
 RS 192.12
-Nuovo testo giusta il n. 14 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RU 2007 6657).
-Nuovo testo giusta il n. 14 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RU 2007 6657).
+Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
+gen. 2008 (RU 2007 6657).
+Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
+gen. 2008 (RU 2007 6657).
 Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° lug. 2000
 (RU 2000 1765).
 Organizzazione Internazionale dell’Aviazione Civile.
@@ -936,27 +936,27 @@ ma inferiore a fr.
 Tasso del contributo in percentuale del reddito
 dell’attività lucrativa
 
-4,2
-4,3
-4,4
-4,5
-4,6
-4,7
-4,9
-5,1
-5,3
-5,5
-5,7
-5,9
-6,2
-6,5
-6,8
-7,1
-7,4
+4,35
+4,45
+4,55
+4,65
+4,75
+4,85
+5,05
+5,25
+5,45
+5,65
+5,85
+6,05
+6,35
+6,65
+6,95
+7,25
+7,55
 
 2 Se il reddito computabile ai sensi dell’articolo 6quater è inferiore a 9500 franchi,
 
-l’assicurato deve pagare un contributo del 4,2 per cento.
+l’assicurato deve pagare un contributo del 4,35 per cento.
 89
 90
 91
@@ -966,8 +966,8 @@ l’assicurato deve pagare un contributo del 4,2 per cento.
 Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
 Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996
 (RU 1995 4376).
-Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019
-(RU 2018 3525).
+Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3751).
 
 Assicurazione per la vecchiaia e per i superstiti. O
 
@@ -1013,7 +1013,6 @@ diretta.99
 3 Nei casi di procedura per sottrazione d’imposta, i capoversi 1 e 2 sono applicabili
 
 per analogia.100
-
 92
 
 Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
@@ -1136,9 +1135,9 @@ Calcolo dei contributi
 
 1 Per le persone che non esercitano un’attività lucrativa e per le quali non è previsto
 
-il contributo minimo annuo di 395 franchi (art. 10 cpv. 2 LAVS), i contributi sono
+il contributo minimo annuo di 409 franchi (art. 10 cpv. 2 LAVS), i contributi sono
 determinati in base alla sostanza e al reddito conseguito in forma di rendita. Le
-rendite giusta gli articoli 36 e 39 LAI 110 non rientrano nel reddito conseguito in
+rendite giusta gli articoli 36 e 39 LAI110 non rientrano nel reddito conseguito in
 forma di rendita. I contributi sono calcolati nel modo seguente:
 
 104
@@ -1168,8 +1167,8 @@ RS 831.20
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Sostanza o reddito annuo conseguito in forma di
-rendita moltiplicato per 20
+Sostanza o reddito annuo conseguito in forma
+di rendita moltiplicato per 20
 
 Contributo annuo
 
@@ -1182,22 +1181,21 @@ meno di
 300 000
 300 000
 1 750 000
-8 400 000 e oltre
+8 450 000 e oltre
 
-395
-420
-2 856
-19 750
+409
+435
+2 958
+20 450
 
 Supplemento per ogni 50 000 franchi
 di sostanza o di reddito conseguito in
 forma di rendita moltiplicato per 20
 
 –
-84
-126
+87
+130,50
 –
-
 .111
 
 2 Se la persona che non esercita un’attività lucrativa dispone contemporaneamente di
@@ -1232,8 +1230,8 @@ cagioni un’eccedenza di redditi.117
 
 18
 
-Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019
-(RU 2018 3525).
+Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3751).
 RU 2000 701
 Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668, 2000 701). Nuovo testo giusta
 il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3337).
@@ -1499,11 +1497,11 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
 Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
 (RU 1996 668).
-Nuovo testo giusta il n. 14 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RU 2007 6657).
+Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
+gen. 2008 (RU 2007 6657).
 RS 192.12
-Nuovo testo giusta il n. 14 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RU 2007 6657).
+Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
+gen. 2008 (RU 2007 6657).
 Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
 (RU 2000 1441).
 Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
@@ -1564,12 +1562,12 @@ sensi dell’articolo 34a, se quest’ultima non è stata ancora emessa.
 147
 148
 
-Introdotta dal n. 2 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
+Introdotta dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 373).
 RS 822.41
-Nuovo testo giusta il n. 2 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
+Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 373).
-Nuovo testo giusta il n. 2 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
+Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 373).
 Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
 Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
@@ -1636,7 +1634,7 @@ RS 281.1
 Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2824).
 Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-Introdotto dal n. 2 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
+Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 373).
 Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011
 (RU 2010 4573).
@@ -1705,7 +1703,7 @@ Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2
 Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
 (RU 2000 1441).
 RS 822.41
-Introdotto dal n. 2 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
+Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 373).
 Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
 (RU 2000 1441).
@@ -1839,10 +1837,10 @@ Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 
 Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O
 del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di
 detta mod. alla fine del presente testo.
-Nuovo testo giusta il n. 2 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
+Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 373).
 RS 822.41
-Nuovo testo giusta il n. 2 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
+Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 373).
 
 27
@@ -5054,8 +5052,8 @@ Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997
 (RU 1969 135).
 Nuovo testo giusta il n. I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1997
 (RU 1969 135).
-Nuovo testo giusta il n. 8 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
-delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
 (RU 1996 668).
 Nuovo testo giusta il n. I dell’O del 5 lug. 1978, in vigore dal 1° gen. 1979
@@ -5238,8 +5236,8 @@ te un importo arrotondato, le somme necessarie al pagamento principale delle ren
 450
 451
 
-Nuovo testo giusta il n. 8 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
-delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 Abrogati dal n. I dell’O del 16 set. 1998, con effetto dal 1° gen. 1999 (RU 1998 2579).
 Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
@@ -5802,8 +5800,7 @@ Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 198
 Introdotta dal n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
 Introdotta dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
 Introdotta dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
-Introdotta dal n. 2 dell’all. 2 dell’O dell’11 apr. 2018 sulla registrazione delle malattie
-tumorali, in vigore dal 1° giu. 2018 (RU 2018 2019).
+Introdotta dall’all. 2 n. 2 dell’O dell’11 apr. 2018 sulla registrazione delle malattie tumorali, in vigore dal 1° giu. 2018 (RU 2018 2019).
 RS 818.33
 Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
 Abrogato dal n. I dell’O del 26 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 4057).
@@ -5866,7 +5863,7 @@ Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 198
 Abrogato dal n. I dell’O del 21 gen. 1987, con effetto dal 1° lug. 1987 (RU 1987 445).
 Introdotto dal n. I del DCF del 3 apr. 1964, (RU 1964 324). Nuovo testo giusta il n. I
 dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 445).
-Introdotto dal. n. 20 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono
+Introdotto dall’all. n. 20 dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono
 essere deferite al TF e al TFA (RU 1993 901). Abrogato dal n. I dell’O dell’11 set. 2002,
 con effetto dal 1° gen. 2003 (RU 2002 3710).
 Nuova denominazione giusta il n. II lett. a del DCF del 10 gen. 1969, in vigore
@@ -5985,7 +5982,7 @@ del Consiglio federale alla revisione totale dell’organizzazione giudiziaria f
 con effetto dal 1° gen. 2007 (RU 2006 4705).
 Introdotto dal n. I dell’O del 17 set. 1997 (RU 1997 2219). Abrogato dal n. I dell’O
 dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Abrogato dal n. 15 dell’all. dell’O del 30 gen. 1991 sull’approvazione di atti legislativi
+Abrogato dall’all. n. 15 dell’O del 30 gen. 1991 sull’approvazione di atti legislativi
 dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 370).
 Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
 (RU 2000 1441).
@@ -6037,7 +6034,7 @@ stesso, in visione, tutti gli atti necessari per l’esercizio della vigilanza.5
 
 515
 
-Nuovo testo giusta il n. 2 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore
+Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore
 dal 1° gen. 2008 (RU 2007 373).
 516 Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951
 (RU 1951 392).
@@ -6161,7 +6158,7 @@ re sottostà all’approvazione del DFI.531
 Introdotto dal n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
 (RU 2018 5077).
-Introdotto dal n. 2 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
+Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 373).
 RS 822.41
 Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017
@@ -6601,9 +6598,9 @@ conformemente al diritto anteriore al massimo fino al 31 dicembre 2008.
 568
 569
 
-RU 1999 3044. Abrogate dal n. II 5 dell’all. all’O del 14 ago. 2013 sulle basi temporali
+RU 1999 3044. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali
 dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
-RU 2000 1441. Abrogate dal n. II 5 dell’all. all’O del 14 ago. 2013 sulle basi temporali
+RU 2000 1441. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali
 dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
 RU 2007 5125
 RU 2007 5271
