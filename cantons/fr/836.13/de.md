@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.13"
 title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.13/versions/5783/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.13/versions/6112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen
 
-vom 05.12.2016 (Fassung in Kraft getreten am 01.01.2019)
+vom 05.12.2016 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Der Ansatz für den Beitrag der natürlichen oder juristischen Personen, die der kantonalen Ausgleichskasse für Familienzulagen angeschlossen sind, beträgt 0,70 % der Löhne in der Landwirtschaft und 2,65 % der Löhne in den übrigen Wirtschaftszweigen.
+<sup>1</sup> Der Ansatz für den Beitrag der natürlichen oder juristischen Personen, die der kantonalen Ausgleichskasse für Familienzulagen angeschlossen sind, beträgt 0,80 % der Löhne in der Landwirtschaft und 2,80 % der Löhne in den übrigen Wirtschaftszweigen.
 
 ###### Art. 2
 
@@ -45,6 +45,7 @@ beschliesst:
 |---|---|---|---|---|
 | 05.12.2016 | Erlass | Grunderlass | 01.01.2017 | 2016_158 |
 | 28.08.2018 | Art. 1 Abs. 1 | geändert | 01.01.2019 | 2018_071 |
+| 24.09.2019 | Art. 1 Abs. 1 | geändert | 01.01.2020 | 2019_079 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -52,3 +53,4 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.12.2016 | 01.01.2017 | 2016_158 |
 | Art. 1 Abs. 1 | geändert | 28.08.2018 | 01.01.2019 | 2018_071 |
+| Art. 1 Abs. 1 | geändert | 24.09.2019 | 01.01.2020 | 2019_079 |
