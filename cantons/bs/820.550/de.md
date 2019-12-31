@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "820.550"
 title: "Beschluss des Regierungsrates betreffend Festsetzung des Arbeitgeberbeitrages an die Familienausgleichskasse Basel-Stadt"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/820.550/versions/2722/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/820.550/versions/4729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3613"
 format: "lexwork"
 ---
@@ -13,26 +13,28 @@ format: "lexwork"
 
 Beschluss des Regierungsrates betreffend Festsetzung des Arbeitgeberbeitrages an die Familienausgleichskasse Basel-Stadt
 
-Vom 13. Oktober 2009 (Stand 1. Januar 2010)
+Vom 24. September 2019 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
 beschliesst:
 
-Der Beitrag der Familienausgleichskasse Basel-Stadt gemäss § 20 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen vom 4. Juni 2008 wird auf 1,25 Prozent festgelegt.
+Der Beitrag der Familienausgleichskasse Basel-Stadt gemäss § 20 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen vom 4. Juni 2008 wird auf 1,8 Prozentpunkte festgelegt.
 
-Dieser Beschluss ist zu publizieren; er wird am 1. Januar 2010 wirksam. Auf den gleichen Zeitpunkt wird der Beschluss des Regierungsrats betreffend Festsetzung des Beitragssatzes zur Familienausgleichskasse Basel-Stadt vom 26. August 2008 aufgehoben.
+Dieser Beschluss ist zu publizieren; er tritt am 1. Januar 2020 in Kraft[^1]. Auf den gleichen Zeitpunkt wird der Beschluss des Regierungsrates betreffend Festsetzung des Arbeitgeberbeitrages an die Familienausgleichskasse Basel-Stadt vom 12. Mai 2015 aufgehoben.
 
-KB 28.10.2009
+28.09.2019
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 13.10.2009 | 01.01.2010 | Erlass | Erstfassung | KB 28.10.2009 |
+| 24.09.2019 | 01.01.2020 | Erlass | Erstfassung | 28.09.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 13.10.2009 | 01.01.2010 | Erstfassung | KB 28.10.2009 |
+| Erlass | 24.09.2019 | 01.01.2020 | Erstfassung | 28.09.2019 |
+
+[^1]: Formulierung redaktionell berichtigt.
