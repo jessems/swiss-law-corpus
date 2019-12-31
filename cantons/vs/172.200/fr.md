@@ -3,489 +3,1524 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2018-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/2414/show_as_json"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
-format: "lexwork"
+format: "pdf"
 ---
 
 172.200
 
-Ordonnance<br>sur le personnel de l'Etat du Valais
-
+Ordonnance
+sur le personnel de l'Etat du Valais
 (OcPers)
-
-du 22.06.2011 (état 01.05.2018)
+du 22.06.2011 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
-
 vu l'article 57 de la Constitution cantonale;
-
 vu la loi sur le personnel de l’Etat du Valais du 19 novembre 2010;
-
-sur la proposition du Département des finances, des institutions et de la santé,
-
+sur la proposition du Département des finances, des institutions et de la
+santé,
 ordonne:
 
-# 1 Dispositions générales
+1 Dispositions générales
+Art. 1
 
-###### Art. 1 Objet et but de l'ordonnance
+Objet et but de l'ordonnance
 
-<sup>1</sup> La présente ordonnance a pour but de compléter et de préciser les dispositions de la loi du 19 novembre 2010 sur le personnel de l'Etat du Valais (LcPers) dans les domaines qui ne sont pas couverts par des dispositions particulières.
+La présente ordonnance a pour but de compléter et de préciser les dispositions de la loi du 19 novembre 2010 sur le personnel de l'Etat du Valais
+(LcPers) dans les domaines qui ne sont pas couverts par des dispositions
+particulières.
+1
 
-###### Art. 2 Champ d'application
+Art. 2
 
-<sup>1</sup> La présente ordonnance régit, sous réserve des dispositions spéciales, le statut de toutes les personnes engagées par l’administration cantonale et les établissements de l’Etat, ainsi que du personnel administratif et des greffiers des tribunaux et du ministère public.
+Champ d'application
 
-<sup>2</sup> Elle est applicable au corps de la Police cantonale, sous réserve des dispositions spéciales, ainsi que subsidiairement aux enseignants engagés par le Conseil d’Etat. En outre, la législation scolaire règle le statut et le traitement du corps enseignant.
+La présente ordonnance régit, sous réserve des dispositions spéciales, le
+statut de toutes les personnes engagées par l’administration cantonale et
+les établissements de l’Etat, ainsi que du personnel administratif et des
+greffiers des tribunaux et du ministère public.
+1
 
-<sup>3</sup> En cas d’application de conventions collectives du travail, celles-ci devront comporter au minimum les principes figurant dans la loi sur le personnel de l’Etat du Valais.
+Elle est applicable au corps de la Police cantonale, sous réserve des dispositions spéciales, ainsi que subsidiairement aux enseignants engagés
+par le Conseil d’Etat. En outre, la législation scolaire règle le statut et le
+traitement du corps enseignant.
+2
 
-###### Art. 3 Egalité des sexes
+* Tableaux des modifications à la fin du document
 
-<sup>1</sup> Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
+1
 
-# 2 Gestion de l'organisation
+172.200
+En cas d’application de conventions collectives du travail, celles-ci devront
+comporter au minimum les principes figurant dans la loi sur le personnel de
+l’Etat du Valais.
+3
 
-###### Art. 4 Organisation de l'administration cantonale
+Art. 3
 
-<sup>1</sup> Le Conseil d'Etat est responsable de l'organisation de l'administration cantonale et il établit un règlement y relatif.
+Egalité des sexes
 
-<sup>2</sup> Le service des ressources humaines (SRH) conseille et soutient le Conseil d'Etat notamment dans:
+Dans la présente ordonnance, toute désignation de personne, de statut
+ou de fonction vise indifféremment l’homme ou la femme.
+1
 
-- a) la planification et la gestion des postes de travail;
-- b) l'application et le développement d'un système informatisé pour la gestion des organigrammes, des postes de travail et des effectifs;
-- c) l'appui méthodologique à tous les départements et/ou services formulant des demandes de développement organisationnel;
-- d) l'application standardisée des processus organisationnels, déclarés lignes directrices par le Conseil d'Etat.
+2 Gestion de l'organisation
+Art. 4
 
-###### Art. 5 Organisation du département
+Organisation de l'administration cantonale
 
-<sup>1</sup> Le chef de département est compétent pour la répartition des tâches entre les unités organisationnelles et peut en tout temps procéder aux adaptations nécessaires.
+Le Conseil d'Etat est responsable de l'organisation de l'administration cantonale et il établit un règlement y relatif.
+1
 
-<sup>2</sup> La surveillance du Conseil d'Etat demeure réservée; elle porte notamment sur l'approbation des réorganisations dépassant le cadre d'un seul département, modifiant le nombre de services ou ayant des incidences financières supplémentaires.
+Le service des ressources humaines (SRH) conseille et soutient le
+Conseil d'Etat notamment dans:
+2
 
-###### Art. 6 Organisation du service
+a)
+b)
+c)
+d)
 
-<sup>1</sup> Le chef de service organise son service. Il analyse régulièrement et après chaque départ d'un employé, la nécessité et le besoin de repourvoir le poste. Il optimise régulièrement la structure et les processus du service ainsi que la coordination entre la répartition des tâches et les compétences des employés.
+la planification et la gestion des postes de travail;
+l'application et le développement d'un système informatisé pour la
+gestion des organigrammes, des postes de travail et des effectifs;
+l'appui méthodologique à tous les départements et/ou services formulant des demandes de développement organisationnel;
+l'application standardisée des processus organisationnels, déclarés
+lignes directrices par le Conseil d'Etat.
 
-<sup>2</sup> Le chef de service veille à ce que les cahiers des charges des employés soient actualisés, signés et transmis au SRH.
+Art. 5
 
-<sup>3</sup> Il garantit l'application standard des processus organisationnels déclarés lignes directrices par le Conseil d'Etat.
+Organisation du département
 
-###### Art. 7 Organisation du temps partiel
+Le chef de département est compétent pour la répartition des tâches
+entre les unités organisationnelles et peut en tout temps procéder aux
+adaptations nécessaires.
+1
 
-<sup>1</sup> Dans le cadre de la conciliation vie professionnelle et familiale, le Conseil d'Etat soutient la possibilité de modifier le taux d'activité de l'employé.
+La surveillance du Conseil d'Etat demeure réservée; elle porte notamment
+sur l'approbation des réorganisations dépassant le cadre d'un seul département, modifiant le nombre de services ou ayant des incidences financières
+supplémentaires.
+2
 
-<sup>2</sup> L’autorité d'engagement peut fractionner en plusieurs postes à temps partiel un poste qui a été autorisé si l’organisation du travail le permet et si le rendement de l’unité organisationnelle n’en est pas affecté.
+2
 
-<sup>3</sup> Les employés à temps partiel ne doivent pas être désavantagés par rapport à ceux travaillant à plein temps.
+172.200
+Art. 6
 
-<sup>4</sup> Il n’existe pas de droit à la modification du taux d'activité.
+Organisation du service
 
-###### Art. 8 Augmentation du taux d'activité
+Le chef de service organise son service. Il analyse régulièrement et après
+chaque départ d'un employé, la nécessité et le besoin de repourvoir le
+poste. Il optimise régulièrement la structure et les processus du service ainsi que la coordination entre la répartition des tâches et les compétences
+des employés.
+1
 
-<sup>1</sup> L'autorité d'engagement peut augmenter le taux d'activité d'un employé sur demande de ce dernier s’il existe une équivalence dans un poste vacant.
+Le chef de service veille à ce que les cahiers des charges des employés
+soient actualisés, signés et enregistrés dans le dossier électronique du personnel. *
+2
 
-<sup>2</sup> S’il n’existe pas d’équivalence dans un poste vacant, il s'agit d'une création de poste qui sera examinée lors de l'établissement du budget de l'année suivante.
+Il garantit l'application standard des processus organisationnels déclarés
+lignes directrices par le Conseil d'Etat.
+3
 
-<sup>3</sup> Si un poste vacant doit d'abord être transformé, c'est l'article 10 qui s'applique.
+Art. 7
 
-<sup>4</sup> Si plusieurs employés engagés à temps partiel au sein d'un service remplissent le profil et veulent augmenter leur taux d'activité, ce poste doit faire l'objet d'une mise au concours interne au sein du service concerné.
+Organisation du temps partiel
 
-###### Art. 9 Diminution du taux d'activité
+Dans le cadre de la conciliation vie professionnelle et non professionnelle,
+le Conseil d'Etat soutient la possibilité de modifier le taux d'activité de l'employé. *
+1
 
-<sup>1</sup> L’autorité d’engagement peut, sur demande de l’employé ou d’un commun accord, diminuer le taux d’activité de ce dernier, pour autant que l’organisation du service le permette.
+L’autorité d'engagement peut fractionner en plusieurs postes à temps partiel un poste qui a été autorisé si l’organisation du travail le permet et si le
+rendement de l’unité organisationnelle n’en est pas affecté.
+2
 
-###### Art. 10 Transformation et transfert d'un poste
+Les employés à temps partiel ne doivent pas être désavantagés par rapport à ceux travaillant à plein temps.
+3
 
-<sup>1</sup> Le chef de service est compétent pour transférer et transformer un poste vacant au sein de son service, sans incidence financière dû à un éventuel changement de classe, dans le cadre du taux d'activité fixé dans l’organigramme du service, sous réserve d’un examen par la commission de classification s’il s’agit d’une nouvelle fonction à créer.
+Il n’existe pas de droit à la modification du taux d'activité sous réserve de
+dispositions contraires. *
+4
 
-<sup>2</sup> Le chef de département est compétent pour transférer et transformer un poste vacant au sein du département, sans incidence financière dû à un éventuel changement de classe, dans le cadre du taux d'activité fixé dans l’organigramme des unités organisationnelles concernées, sous réserve d’un examen par la commission de classification s’il s’agit d’une nouvelle fonction à créer.
+Art. 8
 
-<sup>3</sup> Le Conseil d'Etat est compétent pour transformer un poste vacant impliquant des incidences financières dû à un éventuel changement de classe, dans le cadre du taux d'activité fixé dans l’organigramme de l'unité organisationnelle concernée, sous réserve d’un éventuel examen par la commission de classification s’il s’agit d’une nouvelle fonction à créer.
+Augmentation du taux d'activité
 
-<sup>4</sup> Si le taux d'activité fixé dans l’organigramme est dépassé, il s'agit d'une création de poste, selon l’article 12.
+L'autorité d'engagement peut augmenter le taux d'activité d'un employé
+sur demande de ce dernier s’il existe une équivalence dans un poste vacant.
+1
 
-###### Art. 11 Réorganisation
+S’il n’existe pas d’équivalence dans un poste vacant, il s'agit d'une création de poste qui sera examinée lors de l'établissement du budget de l'année suivante.
+2
 
-<sup>1</sup> Le Conseil d'Etat met en œuvre tous les moyens nécessaires pour que les réorganisations soient supportables.
+Si un poste vacant doit d'abord être transformé, c'est l'article 10 qui s'applique.
+3
 
-<sup>2</sup> Les mesures suivantes doivent prévaloir sur la résiliation des rapports de service et seront en principe des éléments compris dans chaque plan social:
+Si plusieurs employés engagés à temps partiel au sein d'un service remplissent le profil et veulent augmenter leur taux d'activité, ce poste doit faire
+l'objet d'une mise au concours interne au sein du service concerné.
+4
 
-- a) affectation de l'employé à un autre poste dans la mesure du possible et pour autant que l'employé donne entière satisfaction au niveau des prestations et du comportement;
-- b) recherche d'emplois en dehors de l'administration cantonale pour les employés menacés de licenciement;
-- c) formation et perfectionnement professionnels;
-- d) prise de retraite anticipée et mise à la retraite.
+3
 
-<sup>3</sup> Les employés soutiennent les efforts de l’employeur. Ils collaborent activement aux mesures prises et font preuve d’initiative, notamment dans la recherche d’un nouvel emploi.
+172.200
+Art. 9
 
-<sup>4</sup> Le Conseil d'Etat décide, en cas de besoin, pour quelles unités d’organisation un plan social doit être appliqué. Le Conseil d’Etat est compétent pour élaborer et signer le plan social avec les associations de personnel reconnues.
+Diminution du taux d'activité
 
-###### Art. 12 Postes de travail
+L’autorité d’engagement peut, sur demande de l’employé ou d’un commun
+accord, diminuer le taux d’activité de ce dernier, pour autant que l’organisation du service le permette.
+1
 
-<sup>1</sup> Un organigramme informatisé comprend les postes de travail au sein de l’administration cantonale, la fonction, le rattachement budgétaire, la correspondance en équivalent plein temps ainsi que le taux d’activité du titulaire du poste.
+Art. 10
 
-<sup>2</sup> Pour chaque poste de travail, il existe un cahier des charges signé par l’employé, dans lequel sont fixés notamment la dénomination de la fonction, les principales tâches, responsabilités et compétences financières ainsi que les liens hiérarchiques et le remplaçant.
+Transformation et transfert d'un poste
 
-<sup>3</sup> Dans la description de poste sont en principe fixés tous les éléments d'un cahier des charges ainsi que le profil d'exigence pour le titulaire.
+Le chef de service est compétent pour transférer et transformer un poste
+vacant au sein de son service, sans incidence financière dû à un éventuel
+changement de classe, dans le cadre du taux d'activité fixé dans l’organigramme du service, sous réserve d’un examen par la commission de classification s’il s’agit d’une nouvelle fonction à créer.
+1
 
-<sup>4</sup> La création d'un nouveau poste de travail peut être demandée dans le cadre de l'établissement du budget de l'année suivante.
+Le chef de département est compétent pour transférer et transformer un
+poste vacant au sein du département, sans incidence financière dû à un
+éventuel changement de classe, dans le cadre du taux d'activité fixé dans
+l’organigramme des unités organisationnelles concernées, sous réserve
+d’un examen par la commission de classification s’il s’agit d’une nouvelle
+fonction à créer.
+2
 
-###### Art. 13 Organisation des mandats
+Le Conseil d'Etat est compétent pour transformer un poste vacant impliquant des incidences financières dû à un éventuel changement de classe,
+dans le cadre du taux d'activité fixé dans l’organigramme de l'unité organisationnelle concernée, sous réserve d’un éventuel examen par la commission de classification s’il s’agit d’une nouvelle fonction à créer.
+3
 
-<sup>1</sup> Lors d’octroi de mandats dans le cadre des disponibilités budgétaires, le service mandant doit s’assurer que le mandataire est reconnu, pour l’activité à exécuter, comme indépendant au sens de la loi fédérale sur l’assurance-vieillesse et survivants et que les dispositions concernant les marchés publics sont appliquées.
+Si le taux d'activité fixé dans l’organigramme est dépassé, il s'agit d'une
+création de poste, selon l’article 12.
+4
 
-<sup>2</sup> Si le mandataire ne peut pas être considéré comme indépendant, l’attribution de ce mandat doit être traitée comme l’engagement d’un employé selon les dispositions y relatives.
+Art. 11
 
-# 3 Controlling du personnel
+Réorganisation
 
-###### Art. 14 Définition et objectifs
+Le Conseil d'Etat met en œuvre tous les moyens nécessaires pour que
+les réorganisations soient supportables.
+1
 
-<sup>1</sup> Le controlling du personnel permet au Conseil d'Etat, sur la base des objectifs et des indicateurs, de piloter l'application et le développement de la politique du personnel au sein de l'Etat du Valais au niveau politique, stratégique et opérationnel.
+Les mesures suivantes doivent prévaloir sur la résiliation des rapports de
+service et seront en principe des éléments compris dans chaque plan social:
+2
 
-<sup>2</sup> Le controlling du personnel est un instrument de conduite à disposition de tous les supérieurs permettant, sur la base des objectifs et des indicateurs, notamment de mieux planifier, conduire et développer les prestations et les compétences de son personnel.
+a)
 
-###### Art. 15 Organisation et déroulement
+b)
+c)
+4
 
-<sup>1</sup> Le Conseil d’Etat et/ou le Grand Conseil fixent dans les mandats de prestations politiques et/ou stratégiques du SRH, les objectifs et les indicateurs prioritaires pour la politique et la conduite du personnel.
+affectation de l'employé à un autre poste dans la mesure du possible
+et pour autant que l'employé donne entière satisfaction au niveau des
+prestations et du comportement;
+recherche d'emplois en dehors de l'administration cantonale pour les
+employés menacés de licenciement;
+formation et perfectionnement professionnels;
 
-<sup>2</sup> Le Conseil d'Etat et les chefs de départements fixent dans les mandats de prestations stratégiques ou opérationnels de chaque service des objectifs et des indicateurs prioritaires pour la politique et la conduite du personnel.
+172.200
+d) * prise de retraite anticipée et mise à la retraite anticipée.
+Les employés soutiennent les efforts de l’employeur. Ils collaborent activement aux mesures prises et font preuve d’initiative, notamment dans la recherche d’un nouvel emploi.
+3
 
-<sup>3</sup> Le chef de service prend les mesures nécessaires dans son domaine de compétence pour atteindre les objectifs et les indicateurs prioritaires fixés dans ses mandats de prestations pour la politique et la conduite du personnel.
+Le Conseil d'Etat décide, en cas de besoin, pour quelles unités d’organisation un plan social doit être appliqué. Le Conseil d’Etat est compétent
+pour élaborer et signer le plan social avec les associations de personnel reconnues.
+4
 
-<sup>4</sup> Les indicateurs pour le controlling du personnel sont en principe saisis dans un système informatisé de manière centralisée par le SRH ou de manière décentralisée par les différentes unités organisationnelles.
+Art. 12
 
-<sup>5</sup> Le SRH, en collaboration avec les responsables du controlling gouvernemental, départemental et du service, soutient le Conseil d'Etat, les départements et les services dans l'application et le développement du controlling du personnel. Le SRH peut établir des directives.
+Postes de travail
 
-###### Art. 16 Instruments du controlling de personnel
+Un organigramme informatisé comprend les postes de travail au sein de
+l’administration cantonale, la fonction, le rattachement budgétaire, la correspondance en équivalent plein temps ainsi que le taux d’activité du titulaire du poste.
+1
 
-<sup>1</sup> Le Conseil d’Etat arrête comme lignes directrices les processus nécessaires à la gestion standardisée du personnel.
+Pour chaque poste de travail, il existe un cahier des charges signé par
+l’employé, dans lequel sont fixés notamment la dénomination de la fonction,
+les principales tâches, responsabilités et compétences financières ainsi que
+les liens hiérarchiques et le remplaçant.
+2
 
-<sup>2</sup> Le SRH réalise périodiquement un sondage de satisfaction auprès des employés afin de pouvoir évaluer la politique du personnel et propose un plan d’action y relatif.
+Dans la description de poste sont en principe fixés tous les éléments d'un
+cahier des charges ainsi que le profil d'exigence pour le titulaire.
+3
 
-<sup>3</sup> Le supérieur conduit des entretiens d'appréciation avec ses employés, des entretiens de reprise avec les employés ayant été absents pour des raisons de maladie et/ou d'accident et des entretiens de départ.
+La création d'un nouveau poste de travail peut être demandée dans le
+cadre de l'établissement du budget de l'année suivante.
+4
 
-# 4 Engagement et cessation des rapports de service
+Art. 13
 
-###### Art. 17 Statut de l'employé
+Organisation des mandats
 
-<sup>1</sup> Est considérée comme employé, la personne engagée sous rapports de droit public pour une durée indéterminée ou déterminée, rémunérée mensuellement, à l’heure, ou non rémunérée, par l’autorité d’engagement compétente.
+Lors d’octroi de mandats dans le cadre des disponibilités budgétaires, le
+service mandant doit s’assurer que le mandataire est reconnu, pour l’activité à exécuter, comme indépendant au sens de la loi fédérale sur l’assurance-vieillesse et survivants et que les dispositions concernant les marchés publics sont appliquées.
+1
 
-<sup>2</sup> Sont considérés comme des subdivisions du statut de l'employé les catégories suivantes:
+Si le mandataire ne peut pas être considéré comme indépendant, l’attribution de ce mandat doit être traitée comme l’engagement d’un employé selon les dispositions y relatives.
+2
 
-- a) le statut d'apprenti défini dans le règlement sur les apprentis de l'administration cantonale;
-- b) le statut de stagiaire défini par une décision du Conseil d'Etat;
-- c) le statut de semi-protégé défini par une directive du Conseil d'Etat.
+5
 
-<sup>3</sup> Les employés payés avec un salaire forfaitaire et les employés payés à l’heure ne sont pas soumis à la procédure d’appréciation et au système de l’augmentation salariale liée à la prestation.
+172.200
+3 Controlling du personnel
+Art. 14
 
-<sup>4</sup> Les personnes rémunérées par les services avec des honoraires, les membres des commissions et les experts ne sont pas considérés comme des employés selon l’article 13 de la loi sur le personnel de l’Etat du Valais. Ces personnes sont soumises à la législation fédérale en matière d’assurances sociales et accidents. Les dispositions pour le traitement en cas de maladie ne s’appliquent pas.
+Définition et objectifs
 
-###### Art. 18 Engagement à durée déterminée ou indéterminée
+Le controlling du personnel permet au Conseil d'Etat, sur la base des objectifs et des indicateurs, de piloter l'application et le développement de la
+politique du personnel au sein de l'Etat du Valais au niveau politique, stratégique et opérationnel.
+1
 
-<sup>1</sup> Dans les situations ordinaires l’engagement est fait en principe pour une durée indéterminée.
+Le controlling du personnel est un instrument de conduite à disposition de
+tous les supérieurs permettant, sur la base des objectifs et des indicateurs,
+notamment de mieux planifier, conduire et développer les prestations et les
+compétences de son personnel.
+2
 
-<sup>2</sup> Lorsque les tâches à effectuer présentent un caractère limité dans le temps et que la durée de celles-ci peut faire l’objet d’une estimation, l’engagement sera fait pour une durée déterminée.
+Art. 15
 
-<sup>3</sup> Les engagements de durée déterminée ne peuvent être renouvelés ou prolongés plus d’une fois par l’autorité d’engagement compétente, indépendamment de la durée d’engagement.
+Organisation et déroulement
 
-<sup>4</sup> S’il y a utilité de poursuivre l’engagement au-delà d’un premier renouvellement ou d’une première prolongation, c’est la forme de l’engagement pour une durée indéterminée qui est applicable.
+Le Conseil d’Etat et/ou le Grand Conseil fixent dans les mandats de prestations politiques et/ou stratégiques du SRH, les objectifs et les indicateurs
+prioritaires pour la politique et la conduite du personnel.
+1
 
-###### Art. 19 Autorité d'engagement
+Le Conseil d'Etat et les chefs de départements fixent dans les mandats de
+prestations stratégiques ou opérationnels de chaque service des objectifs
+et des indicateurs prioritaires pour la politique et la conduite du personnel.
+2
 
-<sup>1</sup> Le Conseil d’Etat engage les secrétaires généraux, les chefs de service et les cadres rangés dans les classes de traitement d’aboutissement 1A à 10.
+Le chef de service prend les mesures nécessaires dans son domaine de
+compétence pour atteindre les objectifs et les indicateurs prioritaires fixés
+dans ses mandats de prestations pour la politique et la conduite du personnel.
+3
 
-<sup>2</sup> Les chefs de département engagent les employés rangés dans les classes de traitement d’aboutissement 11 à 26.
+Les indicateurs pour le controlling du personnel sont en principe saisis
+dans un système informatisé de manière centralisée par le SRH ou de manière décentralisée par les différentes unités organisationnelles.
+4
 
-<sup>3</sup> Les chefs de services engagent les semi-protégés, les stagiaires et les employés pour une durée déterminée, si la durée maximale de l'engagement est d'une année, avec possibilité de prolongation pour une nouvelle année au maximum sous réserve de l’application de l’article 21 alinéa 2.
+Le SRH, en collaboration avec les responsables du controlling gouvernemental, départemental et du service, soutient le Conseil d'Etat, les départe ments et les services dans l'application et le développement du controlling
+du personnel. Le SRH peut établir des directives.
+5
 
-<sup>4</sup> Le SRH engage les apprentis avec préavis des services concernés.
+Art. 16
 
-<sup>5</sup> Les employés ne peuvent en principe être engagés que dans la limite du budget annuel alloué pour les dépenses du personnel et dans le cadre du taux d'activité fixé dans l’organigramme du service.
+Instruments du controlling de personnel
 
-###### Art. 20 Principe et processus de la mobilité professionnelle
+Le Conseil d’Etat arrête comme lignes directrices les processus nécessaires à la gestion standardisée du personnel.
+1
 
-<sup>1</sup> La mobilité professionnelle permet aux employés d'évoluer sur le plan professionnel et à l'employeur Etat du Valais d'assurer la relève par des employés de l'interne.
+6
 
-<sup>2</sup> Elle comprend:
+172.200
+Le SRH réalise périodiquement un sondage de satisfaction auprès des
+employés afin de pouvoir évaluer la politique du personnel et propose un
+plan d’action y relatif.
+2
 
-- a) un transfert sans changement de traitement suite à une modification du cahier des charges du même niveau de responsabilité dans la même fonction ou dans une nouvelle fonction similaire dans le même service ou dans un autre service;
-- b) un transfert avec changement de traitement suite à une modification du cahier des charges d'un niveau de responsabilité supérieur ou inférieur dans une nouvelle fonction dans le même service ou dans un autre service.
+Le supérieur conduit des entretiens d'appréciation avec ses employés,
+des entretiens de reprise avec les employés ayant été absents pour des
+raisons de maladie et/ou d'accident et des entretiens de départ.
+3
 
-<sup>3</sup> En cas de transfert dans un autre service, le transfert intervient par décision de l’autorité d’engagement du nouveau service, suite à un commun accord, mais au plus tard dans un délai de trois mois.
+4 Engagement et cessation des rapports de service
+Art. 17
 
-<sup>4</sup> Les processus de recrutement approuvés par le Conseil d'Etat sont appliqués, notamment lorsqu’il y a plusieurs candidatures à évaluer.
+Statut de l'employé
 
-<sup>5</sup> Le Conseil d'Etat adopte en tant que lignes directrices des processus sur la promotion de la mobilité professionnelle.
+Est considérée comme employé, la personne engagée sous rapports de
+droit public pour une durée indéterminée ou déterminée, rémunérée mensuellement, à l’heure, ou non rémunérée, par l’autorité d’engagement compétente.
+1
 
-###### Art. 21 Mise au concours
+Sont considérés comme des subdivisions du statut de l'employé les catégories suivantes:
+2
 
-<sup>1</sup> Chaque employé engagé nouvellement à l’Etat du Valais pour une durée indéterminée doit être engagé par l’autorité compétente suite à une mise au concours externe.
+a)
+b)
+c)
 
-<sup>2</sup> Pour une durée d'engagement maximum d'une année, lors notamment de remplacement ou de travaux urgents, aucune mise au concours n'est nécessaire. L’engagement des employés sans mise au concours ne peut être prolongé au-delà d’une année, sans mise au concours externe.
+le statut d'apprenti défini dans le règlement sur les apprentis de l'administration cantonale;
+le statut de stagiaire défini par une décision du Conseil d'Etat;
+le statut de semi-protégé défini par une directive du Conseil d'Etat.
 
-<sup>3</sup> Dans le cadre de la mobilité professionnelle, les postes à repourvoir rangés dans les classes de traitement 11 à 26 sont mis au concours à l’interne de l'Administration cantonale via l’intranet du SRH (bourse de mobilité interne) ou peuvent, sur demande de l'autorité d'engagement concernée et d'entente avec le SRH, être seulement mis au concours à l’interne du et par le service. Seuls les employés qui ont été engagés par l’autorité compétente au moyen d'une mise au concours externe peuvent être pris en considération pour les mises au concours internes.
+Les employés payés avec un salaire forfaitaire et les employés payés à
+l’heure ne sont pas soumis à la procédure d’appréciation et au système de
+l’augmentation salariale liée à la prestation.
+3
 
-<sup>4</sup> Les postes à repourvoir en externe sont mis au concours par le SRH dans le Bulletin officiel et dans la Bourse de l’emploi électronique du canton. Demeure réservée la publication de la mise au concours dans d'autres moyens de parution. Le SRH peut, sur demande, financer des annonces individuelles notamment quand il s’agit d’une fonction de cadre, de spécialiste ou si le marché du travail le nécessite.
+Les personnes rémunérées par les services avec des honoraires, les
+membres des commissions et les experts ne sont pas considérés comme
+des employés selon l’article 13 de la loi sur le personnel de l’Etat du Valais.
+Ces personnes sont soumises à la législation fédérale en matière d’assurances sociales et accidents. Les dispositions pour le traitement en cas de
+maladie ne s’appliquent pas.
+4
 
-<sup>5</sup> En cas de besoin exceptionnel et dans le cadre des disponibilités financières des départements et des services demandeur, le SRH peut mandater des entreprises spécialisées pour le recrutement d'un cadre.
+Art. 18
 
-###### Art. 22 Exigences d'engagement
+Engagement à durée déterminée ou indéterminée
 
-<sup>1</sup> En cas de besoin, le recrutement peut comprendre une évaluation complémentaire psychologique et un contrôle de sécurité (notamment casier judiciaire, extrait des offices des poursuites et faillites). Le SRH édicte des directives sur le déroulement de l'évaluation complémentaire et le contrôle de sécurité, qui tiennent compte de la loi sur l’information, la protection des données et l’archivage du 9 octobre 2008 (LIPDA).
+Dans les situations ordinaires l’engagement est fait en principe pour une
+durée indéterminée.
+1
 
-<sup>2</sup> Si le candidat soumis à un test ou à un contrôle au sens de l'alinéa 1 ne donne pas son accord, sa candidature n'est pas prise en considération.
+Lorsque les tâches à effectuer présentent un caractère limité dans le
+temps et que la durée de celles-ci peut faire l’objet d’une estimation, l’engagement sera fait pour une durée déterminée.
+2
 
-<sup>3</sup> Les données récoltées dans le cadre de ces tests et contrôles sont communiquées au candidat.
+7
 
-###### Art. 23 Maintien et insertion dans le marché du travail
+172.200
+Les engagements de durée déterminée ne peuvent être renouvelés ou
+prolongés plus d’une fois par l’autorité d’engagement compétente, indépendamment de la durée d’engagement.
+3
 
-<sup>1</sup> L'Etat du Valais favorise le maintien et l'insertion dans le marché du travail avec notamment:
+S’il y a utilité de poursuivre l’engagement au-delà d’un premier renouvellement ou d’une première prolongation, c’est la forme de l’engagement pour
+une durée indéterminée qui est applicable.
+4
 
-- a) des mesures favorisant le maintien des employés malades ou accidentés à leur place de travail;
-- b) des places de stage pour les jeunes et les chômeurs;
-- c) des places de travail protégées pour les personnes avec une capacité de prestations réduite.
+Art. 18a * Temps d’essai
+Pour un engagement de durée indéterminée ou de durée déterminée supérieure à une année, le temps d’essai est de 6 mois.
+1
 
-<sup>2</sup> Le Conseil d’Etat arrête, par voie de directives, de décisions et de processus, les dispositions nécessaires. S’appliquent notamment les directives relatives aux emplois semi-protégés.
+Pour un engagement de durée égale ou inférieure à une année, le temps
+d’essai est de 3 mois. En cas de doute sur les aptitudes, les prestations ou
+le comportement de l’employé, l’autorité d’engagement peut décider de
+prolonger au maximum de 3 mois le temps d’essai.
+2
 
-###### Art. 24 Fin des rapports de service pour raison d'âge
+Lorsque, pendant le temps d’essai, le travail est interrompu par suite de
+maladie, d’accident ou d’accomplissement d’une obligation légale incombant au travailleur sans qu’il ait demandé de l’assumer, le temps d’essai est
+prolongé d’autant automatiquement.
+3
 
-<sup>1</sup> Les rapports de service cessent d’eux-mêmes à la fin du mois durant lequel l'employé atteint l’âge limite.
+Art. 19
 
-<sup>2</sup> L’âge limite est fixé de la manière suivante:
+Autorité d'engagement
 
-- a) pour les assurés appartenant à la catégorie 1 de CPVAL: 65 ans pour les hommes, 64 ans pour les femmes;
-- b) pour les assurés appartenant à la catégorie 2 de CPVAL: 63 ans pour les hommes et pour les femmes.
+Le Conseil d’Etat engage les secrétaires généraux, les chefs de service et
+les cadres rangés dans les classes de traitement d’aboutissement 1A à 10.
+1
 
-<sup>3</sup> Exceptionnellement, en cas d’un besoin particulier (marché de travail tendu, profil recherché, etc.) et si l’employé donne entièrement satisfaction par rapport au comportement et aux prestations fournies, l’autorité d’engagement peut prolonger l’engagement d’un employé au-delà de l’âge limite, mais au maximum de deux années. Dans ce cas, l’employé peut choisir si le traitement doit être réduit du montant des rentes versées par CPVAL ou si la rente versée par CPVAL doit être différée jusqu’à la fin de l’engagement.
+Les chefs de département engagent les employés rangés dans les
+classes de traitement d’aboutissement 11 à 26.
+2
 
-###### Art. 25 Résiliation immédiate pour justes motifs
+Les chefs de services engagent les semi-protégés, les stagiaires et les
+employés pour une durée déterminée, si la durée maximale de l'engagement est d'une année, avec possibilité de prolongation pour une nouvelle
+année au maximum sous réserve de l’application de l’article 21 alinéa 2.
+3
 
-<sup>1</sup> La procédure tendant à la résiliation des rapports de service pour justes motifs doit être introduite dès la connaissance des justes motifs. La décision doit intervenir dans un délai rapide compte tenu toutefois des nécessités de l’instruction.
+4
 
-###### Art. 26 Libération de l'obligation de travailler
+Le SRH engage les apprentis avec préavis des services concernés.
 
-<sup>1</sup> Lors de la résiliation des rapports de service dans les délais légaux par l'employeur, ce dernier peut exceptionnellement libérer l'employé de son obligation de travailler lorsque les rapports de confiance sont rompus ou que les circonstances l'exigent.
+Les employés ne peuvent en principe être engagés que dans la limite du
+budget annuel alloué pour les dépenses du personnel et dans le cadre du
+taux d'activité fixé dans l’organigramme du service.
+5
 
-<sup>2</sup> En cas de libération de l’obligation de travailler, le solde de vacances et des éventuels heures supplémentaires est supprimé.
+8
 
-###### Art. 27 Conséquences d'une résiliation non fondée juridiquement
+172.200
+Art. 20
 
-<sup>1</sup> Le montant de l’indemnité est fixé par l’autorité d’engagement dans le cadre posé par la LcPers.
+Principe et processus de la mobilité professionnelle
 
-###### Art. 28 Modification et résiliation d'un engagement par contrat de droit public
+La mobilité professionnelle permet aux employés d'évoluer sur le plan professionnel et à l'employeur Etat du Valais d'assurer la relève par des employés de l'interne.
+1
 
-<sup>1</sup> Un engagement par contrat revêt un caractère exceptionnel, réservé à des missions ou des situations particulières. Les modalités de modification ou de résiliation d'un contrat sont définies par celui-ci dans le cadre posé par la LcPers.
+2
 
-# 5 Droits et devoirs de l'employé
+Elle comprend:
 
-###### Art. 29 Instruments de travail - Secret de fonction
+a)
 
-<sup>1</sup> L'employé utilise avec soin le matériel et les instruments de travail mis à disposition par l'employeur pour exercer son travail.
+b)
 
-<sup>2</sup> Il est interdit à l'employé de communiquer à des tiers ou de conserver à titre personnel, en original ou en copie, des documents de service. Il doit permettre à son supérieur d'accéder aux documents professionnels, notamment informatiques.
+un transfert sans changement de traitement suite à une modification
+du cahier des charges du même niveau de responsabilité dans la
+même fonction ou dans une nouvelle fonction similaire dans le même
+service ou dans un autre service;
+un transfert avec changement de traitement suite à une modification
+du cahier des charges d'un niveau de responsabilité supérieur ou inférieur dans une nouvelle fonction dans le même service ou dans un
+autre service.
 
-<sup>3</sup> Le Conseil d’Etat arrête, par voie de règlements et/ou de directives les dispositions régissant l’utilisation des moyens informatiques et de la téléphonie, notamment les conditions d’utilisation et les mesures de surveillance.
+En cas de transfert dans un autre service, le transfert intervient par décision de l’autorité d’engagement du nouveau service, suite à un commun
+accord, mais au plus tard dans un délai de trois mois.
+3
 
-###### Art. 30 Activité accessoire
+Les processus de recrutement approuvés par le Conseil d'Etat sont appliqués, notamment lorsqu’il y a plusieurs candidatures à évaluer.
+4
 
-<sup>1</sup> Les activités accessoires qui manifestement ne présentent aucun caractère préjudiciable à la bonne exécution des tâches liées à la fonction sont soumises à autorisation du chef de service.
+Le Conseil d'Etat adopte en tant que lignes directrices des processus sur
+la promotion de la mobilité professionnelle.
+5
 
-<sup>2</sup> Les activités qui a priori peuvent présenter un risque de compromettre la bonne exécution des tâches liées à la fonction, ainsi que les activités accessoires présentant certains liens avec la fonction, sont soumises à autorisation de l’autorité d’engagement.
+Art. 21
 
-<sup>3</sup> L’autorisation est refusée s’il y a un risque d’un préjudice pour la bonne exécution des tâches liées à la fonction ou si en raison du lien avec la fonction elle peut être considérée comme incompatible avec celle-ci.
+Mise au concours
 
-<sup>4</sup> Le Conseil d’Etat arrête, par voie de directives, les dispositions nécessaires.
+Chaque employé engagé nouvellement à l’Etat du Valais pour une durée
+indéterminée doit être engagé par l’autorité compétente suite à une mise
+au concours externe.
+1
 
-###### Art. 31 Examen médical
+Pour une durée d'engagement maximum d'une année, lors notamment de
+remplacement ou de travaux urgents, aucune mise au concours n'est nécessaire. L’engagement des employés sans mise au concours ne peut être
+prolongé au-delà d’une année, sans mise au concours externe.
+2
 
-<sup>1</sup> L’employé en incapacité de travail et dont le terme du droit au traitement est proche est soumis à un examen médical auprès du médecin-conseil de CPVAL.
+Dans le cadre de la mobilité professionnelle, les postes à repourvoir rangés dans les classes de traitement 11 à 26 sont mis au concours à l’interne
+de l'Administration cantonale via l’intranet du SRH (bourse de mobilité interne) ou peuvent, sur demande de l'autorité d'engagement concernée et
+d'entente avec le SRH, être seulement mis au concours à l’interne du et
+par le service. Seuls les employés qui ont été engagés par l’autorité com pétente au moyen d'une mise au concours externe peuvent être pris en
+considération pour les mises au concours internes.
+3
 
-<sup>2</sup> Par période durable au sens de l’article 28 alinéa 1 LcPers, il faut entendre une période d’une durée de plus de trois mois.
+9
 
-<sup>3</sup> Un motif pertinent au sens de l’article 28 alinéa 4 LcPers existe notamment en cas d’absences répétées, de suspicion d’abus ou de dépendance, de baisse notable des prestations et de comportements inadéquats.
+172.200
+Les postes à repourvoir en externe sont mis au concours par le SRH dans
+le Bulletin officiel et dans la Bourse de l’emploi électronique du canton. Demeure réservée la publication de la mise au concours dans d'autres
+moyens de parution. Le SRH peut, sur demande, financer des annonces individuelles notamment quand il s’agit d’une fonction de cadre, de spécialiste ou si le marché du travail le nécessite.
+4
 
-<sup>4</sup> L’Etat du Valais collabore étroitement avec l’AI pour détecter de manière précoce les éventuels problèmes de santé de ses employés, dans l’optique de favoriser leur réinsertion professionnelle.
+En cas de besoin exceptionnel et dans le cadre des disponibilités financières des départements et des services demandeur, le SRH peut mandater des entreprises spécialisées pour le recrutement d'un cadre.
+5
 
-###### Art. 32 Commission disciplinaire
+Art. 22
 
-<sup>1</sup> La commission disciplinaire est composée en principe de trois membres ou membres-suppléants et se compose comme suit:
+Exigences d'engagement
 
-- a) un membre de la Chancellerie d'Etat, en tant que président;
-- b) un membre du service des ressources humaines (SRH);
-- c) un membre de la Fédération des Magistrats, des Enseignants et des Employés de l'Etat du Valais (FMEP).
+Le Conseil d’Etat peut édicter des directives sur l'évaluation complémentaire et/ou le contrôle de sécurité, qui tiennent compte de la loi sur l’information, la protection des données et l’archivage (LIPDA). *
+1
 
-<sup>2</sup> Le président doit avoir une formation juridique et la Chancellerie d'Etat assure le secrétariat de la commission.
+Si le candidat soumis à un test ou à un contrôle au sens de l'alinéa 1 ne
+donne pas son accord, sa candidature n'est pas prise en considération.
+2
 
-<sup>3</sup> Le Conseil d’Etat arrête par voie de directives les dispositions nécessaires.
+Les données récoltées dans le cadre de ces tests et contrôles sont communiquées au candidat.
+3
 
-###### Art. 33 Lieu de travail
+Le chef de service, respectivement le chef de département, peut en tout
+temps, à la suite de l'engagement, exiger du collaborateur qu'il démontre
+que les exigences indiquées dans l’article 18 de la loi sur le personnel de
+l'Etat du Valais pour l'exercice de sa fonction sont toujours remplies. Le refus de l’employé de se soumettre à un contrôle peut entraîner l’application
+de mesures administratives prévues par la législation. *
+4
 
-<sup>1</sup> Un lieu de travail est attribué à chaque employé. Ce dernier doit figurer dans la décision d’engagement. \*
+Art. 23
 
-<sup>2</sup> Si l’activité l’exige, plusieurs lieux de travail peuvent être attribués à un employé. Ces derniers doivent figurer dans la décision d’engagement.
+Maintien et insertion dans le marché du travail
 
-<sup>2<sup>bis</sup></sup> Si les besoins organisationnels du service l’exigent, une adaptation des lieux de travail multiples au sein d’un même service relève d’une décision de la compétence du chef de service. \*
+L'Etat du Valais favorise le maintien et l'insertion dans le marché du travail
+avec notamment:
+1
 
-<sup>3</sup> En cas de transfert d’un employé, l’article 54 alinéa 3 LcPers s’applique pour la modification du lieu de travail. \*
+a)
+b)
+c)
 
-<sup>4</sup> … \*
+des mesures favorisant le maintien des employés malades ou accidentés à leur place de travail;
+des places de stage pour les jeunes et les chômeurs;
+des places de travail protégées pour les personnes avec une capacité
+de prestations réduite.
 
-###### Art. 34 Protection de la personnalité
+Le Conseil d’Etat arrête, par voie de directives, de décisions et de processus, les dispositions nécessaires. S’appliquent notamment les directives relatives aux emplois semi-protégés.
+2
 
-<sup>1</sup> L'Etat du Valais prend toutes les mesures nécessaires afin d'assurer la protection des employés qui font l’objet de menaces, d’attaques présumées ou d’autres atteintes à la personnalité dans l'exercice de leur fonction. De même il soutient, dans la mesure nécessaire, les employés ayant l’obligation de dénoncer d’éventuelles infractions pénales qui se poursuivent d’office.
+10
 
-<sup>2</sup> L’autorité d’engagement peut accorder, sur demande formulée dès le début de l’affaire, l’assistance juridique à un employé:
+172.200
+Art. 23a * Délai d’information de la part de l’employé souhaitant prendre
+sa retraite
+L’employé informe l’autorité compétente de son départ à la retraite envisagé, en principe 6 mois avant la date, mais au plus tard 3 mois avant.
+1
 
-- a) en matière civile, si celui-ci est demandeur en raison d'un dommage subi dans l'exercice de ses fonctions ou s'il est intervenant accessoire dans une action ouverte contre l'Etat;
-- b) en matière pénale, s'il est plaignant en raison d'une atteinte subie dans l'exercice de ses fonctions ou s'il est prévenu en raison d'un fait afférent à l'exercice de ses fonctions.
+Art. 24
 
-<sup>3</sup> L’assistance juridique peut être accordée après la cessation des rapports de service.
+Prolongation des rapports de service au-delà de l’âge légal
+AVS *
 
-<sup>4</sup> Les frais d’assistance sont mis, par décision de l’autorité d’engagement, totalement ou partiellement à la charge de l’employé si celui-ci est reconnu coupable, pour autant qu’il ait violé intentionnellement ou par négligence grave ses devoirs de service.
+Pour autant que les besoins du service ne s’y opposent pas, l’autorité
+d’engagement peut prolonger totalement ou partiellement les rapports de
+service de l’employé ayant atteint l’âge légal AVS qui le demande aux
+conditions cumulatives suivantes: *
+1
 
-<sup>5</sup> Le Conseil d’Etat arrête, par voie de directive ou de décision, les dispositions nécessaires.
+a) * l’employé assume l’ensemble de son cahier des charges et donne entière satisfaction, tant au niveau des prestations que du comportement, et
+b) * l’employé ne doit pas avoir fait l’objet d’une mesure administrative
+pendant les 5 dernières années, et
+c) * l’employé doit avoir respecté les devoirs généraux liés à sa fonction à
+l’article 20 de la loi sur le personnel de l’Etat du Valais.
+La prolongation doit être demandée par l’employé au plus tard 6 mois
+avant l’atteinte de l’âge légal AVS, respectivement 6 mois avant chaque
+nouvelle prolongation supplémentaire. *
+2
 
-###### Art. 35 Protection de la santé et sécurité
+a) * …
+b) * …
+La prolongation est d’une année. Sur demande motivée de l’employé,
+d’autres prolongations d’une durée d’une année des rapports de service
+peuvent être prévues. *
+3
 
-<sup>1</sup> L'Etat du Valais prévoit les moyens humains, financiers et d’infrastructures nécessaires à la mise en place de mesures de prévention des risques professionnels.
+Art. 24a * Mise à la retraite anticipée par l’autorité d’engagement
+L’autorité d’engagement peut mettre à la retraite anticipée, totale ou partielle, l’employé ayant atteint l’âge de 62 ans révolus, respectivement 60
+ans pour le personnel des établissements pénitentiaires et de la police cantonale, aux conditions suivantes alternatives:
+1
 
-<sup>2</sup> Les mesures de prévention visent à supprimer les dangers ou à réduire les risques, à diagnostiquer précocement des pathologies en lien avec le travail et à éviter l’aggravation des symptômes et à assurer la prise en charge et la réadaptation de personnes présentant des pathologies en lien avec le travail.
+a)
+b)
+c)
 
-<sup>3</sup> Pour mettre en place ces mesures, l'Etat du Valais se dote de compétences internes ou externes appropriées (p.ex. en ergonomie, santé, hygiène, sécurité et médecine du travail).
+manquements dans les prestations et/ou le comportement, ou
+aptitudes ou capacités insuffisantes à accomplir certaines tâches
+liées à la fonction, ou
+manque de motivation, ou
 
-<sup>4</sup> L’Etat du Valais prévoit pour les employés travaillant régulièrement de nuit des mesures de santé et de sécurité spécifiques.
+11
 
-<sup>5</sup> Le Conseil d’Etat arrête les dispositions nécessaires, par voie de règlement, de directive et de procédure.
+172.200
+d)
+e)
+f)
 
-###### Art. 36 Consultation sociale
+atteinte dans sa santé mentale et/ou physique, ou
+refus de suivre des formations obligatoires nécessaires à l’accomplissement de la fonction, ou
+suppression ou modification de poste.
 
-<sup>1</sup> La consultation sociale est à la disposition des employés pour les soutenir dans leurs difficultés tant professionnelles que personnelles. Les employés consultent sur le temps de travail.
+Art. 25
 
-<sup>2</sup> Le Conseil d’Etat arrête par voie de directives les dispositions nécessaires.
+Résiliation immédiate pour justes motifs
 
-###### Art. 37 Données relatives à la santé
+La procédure tendant à la résiliation des rapports de service pour justes
+motifs doit être introduite dès la connaissance des justes motifs. La décision doit intervenir dans un délai rapide compte tenu toutefois des nécessités de l’instruction.
+1
 
-<sup>1</sup> Les médecins-conseils traitent confidentiellement les données personnelles relatives à la santé; ils conservent les dossiers médicaux.
+Art. 26
 
-<sup>2</sup> Ils communiquent au SRH tous les éléments médicaux pertinents pour l’appréciation de la capacité de travail de l’employé.
+Libération de l'obligation de travailler
 
-###### Art. 38 Fonds de secours en faveur des employés
+Lors de la résiliation des rapports de service dans les délais légaux par
+l'employeur, ce dernier peut exceptionnellement libérer l'employé de son
+obligation de travailler lorsque les rapports de confiance sont rompus ou
+que les circonstances l'exigent.
+1
 
-<sup>1</sup> Le fonds de secours est destiné à venir en aide de façon exceptionnelle aux employés ou à la famille d'un employé, se trouvant momentanément dans une situation très difficile.
+En cas de libération de l’obligation de travailler, le solde de vacances et
+des éventuels heures supplémentaires est supprimé.
+2
 
-<sup>2</sup> Il peut être mis à disposition notamment sous forme de prêts sans intérêt et d'avances sur salaire.
+Art. 27
 
-<sup>3</sup> Il est alimenté par des dons ou des recettes extraordinaires.
+Conséquences d'une résiliation non fondée juridiquement
 
-<sup>4</sup> Le SRH est chargé de la gestion financière de ce fonds.
+Le montant de l’indemnité est fixé par l’autorité d’engagement dans le
+cadre posé par la LcPers.
+1
 
-<sup>5</sup> Une commission composée des représentants du SRH et de la FMEP propose au Conseil d’Etat l’utilisation de ce fonds pour chaque cas.
+Art. 28
 
-###### Art. 39 Droit à la consultation et à l'information
+Modification et résiliation d'un engagement par contrat de droit
+public
 
-<sup>1</sup> Le Conseil d’Etat informe ses employés régulièrement sur les projets, mesures et décisions les concernant.
+Un engagement par contrat revêt un caractère exceptionnel, réservé à
+des missions ou des situations particulières. Les modalités de modification
+ou de résiliation d'un contrat sont définies par celui-ci dans le cadre posé
+par la LcPers.
+1
 
-<sup>2</sup> Au nom du Conseil d’Etat, la Chancellerie d’Etat par l’information Valais (IVS), le SRH ou une autre unité organisationnelle utilisent des canaux d’information pertinents et appropriés pour communiquer et informer.
+5 Droits et devoirs de l'employé
+Art. 29
 
-<sup>3</sup> Les chefs de service ainsi que les supérieurs doivent faire suivre les informations et donner des explications, si nécessaire et selon les demandes. Ils sont aussi chargés en particulier de transmettre aux employés toutes les informations nécessaires et utiles dans le cadre de la réalisation de leurs activités.
+Instruments de travail - Secret de fonction
 
-<sup>4</sup> Les employés ont le droit d’être consultés et informés sur les avant-projets de loi et les décisions importantes, ayant un lien avec le personnel. La consultation et l’information peuvent être organisées en collaboration avec la FMEP et/ou les associations de personnel, ou être réalisées par cette dernière.
+L'employé utilise avec soin le matériel et les instruments de travail mis à
+disposition par l'employeur pour exercer son travail.
+1
 
-###### Art. 40 Respect de l'environnement
+12
 
-<sup>1</sup> Le Conseil d'Etat prend des mesures afin d'inciter son personnel à adopter un comportement responsable dans le domaine du développement durable et de la protection de l'environnement.
+172.200
+Il est interdit à l'employé de communiquer à des tiers ou de conserver à
+titre personnel, en original ou en copie, des documents de service. Il doit
+permettre à son supérieur d'accéder aux documents professionnels, notamment informatiques.
+2
 
-###### Art. 41 Développement personnel, formation et perfectionnement professionnels
+Le Conseil d’Etat arrête, par voie de règlements et/ou de directives les
+dispositions régissant l’utilisation des moyens informatiques et de la téléphonie, notamment les conditions d’utilisation et les mesures de surveillance.
+3
 
-<sup>1</sup> La formation du personnel et les mesures de développement du personnel permettent de:
+Art. 30
 
-- a) soutenir les employés dans la réalisation de leurs tâches et défis actuels et futurs;
-- b) couvrir le besoin en personnel qualifié et motivé, en spécialistes, en gestionnaires de projet, en gestionnaires de conduite;
-- c) répondre aux exigences du marché du travail;
-- d) maintenir et améliorer la flexibilité et la mobilité offertes aux employés;
-- e) contribuer à ce que l'employé acquiert de nouvelles compétences afin d'assumer de nouvelles tâches et fonctions;
-- f) participer au développement personnel de l'employé;
-- g) accroître la satisfaction des employés et l'attractivité de l'Etat du Valais en tant qu'employeur.
+Activité accessoire
 
-<sup>2</sup> Le Conseil d’Etat arrête, par voie de règlement, les dispositions nécessaires régissant la formation continue.
+Les activités accessoires qui manifestement ne présentent aucun caractère préjudiciable à la bonne exécution des tâches liées à la fonction sont
+soumises à autorisation du chef de service.
+1
 
-###### Art. 42 Egalité des chances
+Les activités qui a priori peuvent présenter un risque de compromettre la
+bonne exécution des tâches liées à la fonction, ainsi que les activités accessoires présentant certains liens avec la fonction, sont soumises à autorisation de l’autorité d’engagement.
+2
 
-<sup>1</sup> Les mesures en faveur de l'égalité des chances portent notamment sur l’encouragement à une répartition équilibrée des sexes à tous les échelons de la hiérarchie et dans toutes les fonctions de l’administration cantonale.
+L’autorisation est refusée s’il y a un risque d’un préjudice pour la bonne
+exécution des tâches liées à la fonction ou si en raison du lien avec la fonction elle peut être considérée comme incompatible avec celle-ci.
+3
 
-###### Art. 43 Temps partiel et partage du temps de travail
+Le Conseil d’Etat arrête, par voie de directives, les dispositions nécessaires.
+4
 
-<sup>1</sup> L’Etat du Valais soutient et favorise la promotion du travail à temps partiel, tant pour les femmes que pour les hommes, ainsi que les formes flexibles de travail par le biais de différentes mesures pour autant que l’organisation et les possibilités du service le permettent.
+Art. 31
 
-<sup>2</sup> L’employé à temps partiel s'informe et est informé régulièrement des événements et des évolutions qui se sont passés durant son absence.
+Examen médical
 
-###### Art. 44 Télétravail
+L’employé en incapacité de travail et dont le terme du droit au traitement
+est proche est soumis à un examen médical auprès du médecin-conseil de
+CPVAL.
+1
 
-<sup>1</sup> Le télétravail est une forme flexible du travail qui a pour but d’améliorer les prestations et la motivation des employés et de leur permettre de concilier au mieux leur vie professionnelle et familiale.
+Par période durable au sens de l’article 28 alinéa 1 LcPers, il faut entendre une période d’une durée de plus de trois mois.
+2
 
-<sup>2</sup> Les employés peuvent exercer le télétravail au sein de l’administration cantonale pour autant qu’ils aient l’accord de leur chef de service, du SRH, du service cantonal de l’informatique et que la décision soit validée par le chef de département.
+Un motif pertinent au sens de l’article 28 alinéa 4 LcPers existe notamment en cas d’absences répétées, de suspicion d’abus ou de dépendance,
+de baisse notable des prestations et de comportements inadéquats.
+3
 
-<sup>3</sup> Le Conseil d’Etat arrête, par voie de directives, les dispositions nécessaires. Il peut prévoir des dispositions spécifiques pour certaines catégories de personnel.
+L’Etat du Valais collabore étroitement avec l’AI pour détecter de manière
+précoce les éventuels problèmes de santé de ses employés, dans l’optique
+de favoriser leur réinsertion professionnelle.
+4
 
-###### Art. 45 Participation financière aux frais de garde des enfants du personnel de l'Etat
+13
 
-<sup>1</sup> L’Etat du Valais participe financièrement, au maximum à 50 pour cent, aux frais de garde des enfants de son personnel. Le pourcentage est fixé annuellement par une décision du Conseil d’Etat.
+172.200
+Art. 31a * Information d’une poursuite pénale
+L’employé qui fait l’objet d’une poursuite pénale pour un crime ou un délit
+selon l’article 28a de la loi sur le personnel de l'Etat du Valais est tenu d’en
+informer le Conseil d’Etat par l’intermédiaire de son chef de service et de
+son chef de département.
+1
 
-<sup>2</sup> Les frais de garde sont remboursés l’année suivante sur la base des décomptes de frais effectifs.
+Art. 32
 
-<sup>3</sup> Le Conseil d’Etat arrête, par voie de directives, les dispositions nécessaires.
+Commission disciplinaire
 
-###### Art. 46 Garde d'enfants malades/accidentés du personnel
+La commission disciplinaire est formée en principe de trois membres ou
+membres-suppléants et se compose comme suit: *
+1
 
-<sup>1</sup> Les employés bénéficient d’un service de garde en cas de maladie/accident de leurs enfants.
+a)
+un membre de la Chancellerie d'Etat, en tant que président;
+b) * un membre du service des ressources humaines;
+c) * un représentant des partenaires sociaux.
+Le président doit avoir une formation juridique et la Chancellerie d'Etat assure le secrétariat de la commission.
+2
 
-<sup>2</sup> Une convention, réglant les modalités d'application, est établie entre l’Etat du Valais et la Croix-Rouge Valais.
+Le Conseil d’Etat peut arrêter par voie de directives des dispositions complémentaires. *
+3
 
-###### Art. 47 Certificat de travail et entretien de départ
+Art. 32a * Mesures administratives
+Pour le personnel de l’administration, pour toutes les mesures administratives envisagées, le service central chargé des ressources humaines est
+consulté et informé des mesures prises.
+1
 
-<sup>1</sup> L'employé peut en tout temps demander un certificat portant sur la nature et la durée des rapports de service, ainsi que sur la qualité de son travail et sur sa conduite.
+Le chef du département concerné est informé des avertissements prononcés par le chef de service.
+2
 
-<sup>2</sup> A la demande expresse de l'employé, le certificat ne porte que sur la nature et la durée des rapports de service.
+Art. 33
 
-<sup>3</sup> Avant le départ de l'employé, le supérieur établit un certificat de travail et conduit un entretien de départ avec ce dernier. Le SRH ou un correspondant ou responsable RH peut également conduire un entretien de départ avec l'employé.
+Lieu de travail
 
-<sup>4</sup> Le certificat de travail est en principe remis par le supérieur lors de l'entretien de départ.
+Un lieu de travail est attribué à chaque employé. Ce dernier doit figurer
+dans la décision d’engagement. *
+1
 
-<sup>5</sup> Le Conseil d’Etat arrête, par voie de directives et de procédures, les dispositions pour l’établissement standardisé des certificats de travail ainsi que pour la conduite standardisée des entretiens de départ.
+Si l’activité l’exige, plusieurs lieux de travail peuvent être attribués à un
+employé. Ces derniers doivent figurer dans la décision d’engagement.
+2
 
-# 6 Dispositions transitoires et finales
+Si les besoins organisationnels du service l’exigent, une adaptation des
+lieux de travail multiples au sein d’un même service relève d’une décision
+de la compétence du chef de service. *
+2bis
 
-###### Art. 48 Droit transitoire
+En cas de transfert d’un employé, l’article 54 alinéa 3 LcPers s’applique
+pour la modification du lieu de travail. *
+3
 
-<sup>1</sup> Le passage de l'ancien statut au nouveau statut se fait ex lege, sans nouvelle décision individuelle.
+14
 
-<sup>2</sup> Pour des cas particuliers (renouvellement des rapports de services, nomination provisoire, maladies, changement de la dénomination de la fonction, lieu de domicile, etc.) des décisions individuelles peuvent être prises.
+172.200
+4
 
-<sup>3</sup> Sous réserve des dispositions de droit transitoire précédentes, toutes les dispositions contraires à la présente ordonnance sont abrogées, notamment le règlement fixant le statut des auxiliaires et du personnel engagé pour une durée indéterminée du 17 décembre 1997.
+…*
 
-###### Art. 49 Entrée en vigueur
+Art. 34
 
-<sup>1</sup> La présente ordonnance sera publiée dans le Bulletin officiel pour entrer en vigueur au 1<sup>er</sup> juillet 2011.
+Protection de la personnalité
 
-RCV BO/Abl. 26/2011
+L'Etat du Valais prend toutes les mesures nécessaires afin d'assurer la
+protection des employés qui font l’objet de menaces, d’attaques présumées
+ou d’autres atteintes à la personnalité dans l'exercice de leur fonction. De
+même il soutient, dans la mesure nécessaire, les employés ayant l’obligation de dénoncer d’éventuelles infractions pénales qui se poursuivent d’office.
+1
 
-# Tableau des modifications par date de décision
+L’autorité d’engagement peut accorder, sur demande formulée dès le début de l’affaire, l’assistance juridique à un employé:
+2
 
-| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
-|---|---|---|---|---|
-| 22.06.2011 | 01.07.2011 | Acte législatif | première version | BO/Abl. 26/2011 |
-| 21.02.2018 | 01.05.2018 | Art. 33 al. 1 | modifié | BO/Abl. 11/2018 |
-| 21.02.2018 | 01.05.2018 | Art. 33 al. 2<sup>bis</sup> | introduit | BO/Abl. 11/2018 |
-| 21.02.2018 | 01.05.2018 | Art. 33 al. 3 | modifié | BO/Abl. 11/2018 |
-| 21.02.2018 | 01.05.2018 | Art. 33 al. 4 | abrogé | BO/Abl. 11/2018 |
+a)
 
-# Tableau des modifications par disposition
+b)
 
-| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
-|---|---|---|---|---|
-| Acte législatif | 22.06.2011 | 01.07.2011 | première version | BO/Abl. 26/2011 |
-| Art. 33 al. 1 | 21.02.2018 | 01.05.2018 | modifié | BO/Abl. 11/2018 |
-| Art. 33 al. 2<sup>bis</sup> | 21.02.2018 | 01.05.2018 | introduit | BO/Abl. 11/2018 |
-| Art. 33 al. 3 | 21.02.2018 | 01.05.2018 | modifié | BO/Abl. 11/2018 |
-| Art. 33 al. 4 | 21.02.2018 | 01.05.2018 | abrogé | BO/Abl. 11/2018 |
+en matière civile, si celui-ci est demandeur en raison d'un dommage
+subi dans l'exercice de ses fonctions ou s'il est intervenant accessoire
+dans une action ouverte contre l'Etat;
+en matière pénale, s'il est plaignant en raison d'une atteinte subie
+dans l'exercice de ses fonctions ou s'il est prévenu en raison d'un fait
+afférent à l'exercice de ses fonctions.
+
+L’assistance juridique peut être accordée après la cessation des rapports
+de service.
+3
+
+Les frais d’assistance sont mis, par décision de l’autorité d’engagement,
+totalement ou partiellement à la charge de l’employé si celui-ci est reconnu
+coupable, pour autant qu’il ait violé intentionnellement ou par négligence
+grave ses devoirs de service.
+4
+
+Le Conseil d’Etat arrête, par voie de directive ou de décision, les dispositions nécessaires.
+5
+
+Art. 35
+
+Protection de la santé et sécurité
+
+L'Etat du Valais prévoit les moyens humains, financiers et d’infrastructures
+nécessaires à la mise en place de mesures de prévention des risques professionnels.
+1
+
+Les mesures de prévention visent à supprimer les dangers ou à réduire
+les risques, à diagnostiquer précocement des pathologies en lien avec le
+travail et à éviter l’aggravation des symptômes et à assurer la prise en
+charge et la réadaptation de personnes présentant des pathologies en lien
+avec le travail.
+2
+
+15
+
+172.200
+Pour mettre en place ces mesures, l'Etat du Valais se dote de compétences internes ou externes appropriées (p.ex. en ergonomie, santé, hygiène, sécurité et médecine du travail).
+3
+
+L’Etat du Valais prévoit pour les employés travaillant régulièrement de nuit
+des mesures de santé et de sécurité spécifiques.
+4
+
+Le Conseil d’Etat arrête les dispositions nécessaires, par voie de règlement, de directive et de procédure.
+5
+
+Art. 36
+
+Organe de soutien *
+
+Le Conseil d’Etat met à disposition un organe assurant le soutien des employés et des supérieurs hiérarchiques dans différentes situations difficiles
+d’ordre professionnel ou privé. Ce dernier est notamment chargé de contribuer activement à la résolution de conflits interpersonnels *
+1
+
+2
+
+Les missions de cet organe sont définies dans une directive. *
+
+3
+
+Les réunions se tiennent en principe sur le temps de travail. *
+
+Art. 37
+
+Données relatives à la santé
+
+Les médecins-conseils traitent confidentiellement les données personnelles relatives à la santé; ils conservent les dossiers médicaux.
+1
+
+Ils communiquent au SRH tous les éléments médicaux pertinents pour
+l’appréciation de la capacité de travail de l’employé.
+2
+
+Art. 38
+
+Fonds de secours en faveur des employés
+
+Le fonds de secours est destiné à venir en aide de façon exceptionnelle
+aux employés ou à la famille d'un employé, se trouvant momentanément
+dans une situation très difficile.
+1
+
+Il peut être mis à disposition notamment sous forme de prêts sans intérêt
+et d'avances sur salaire.
+2
+
+3
+
+Il est alimenté par des dons ou des recettes extraordinaires.
+
+4
+
+Le SRH est chargé de la gestion financière de ce fonds.
+
+Une commission composée des représentants du SRH et de la FMEP
+propose au Conseil d’Etat l’utilisation de ce fonds pour chaque cas.
+5
+
+16
+
+172.200
+Art. 39
+
+Droit à la consultation et à l'information
+
+Le Conseil d’Etat informe ses employés régulièrement sur les projets, mesures et décisions les concernant.
+1
+
+Au nom du Conseil d’Etat, la Chancellerie d’Etat par l’information Valais
+(IVS), le SRH ou une autre unité organisationnelle utilisent des canaux d’information pertinents et appropriés pour communiquer et informer.
+2
+
+Les chefs de service ainsi que les supérieurs doivent faire suivre les informations et donner des explications, si nécessaire et selon les demandes.
+Ils sont aussi chargés en particulier de transmettre aux employés toutes les
+informations nécessaires et utiles dans le cadre de la réalisation de leurs
+activités.
+3
+
+Les employés ont le droit d’être consultés et informés sur les avant-projets de loi et les décisions importantes, ayant un lien avec le personnel. La
+consultation et l’information peuvent être organisées en collaboration avec
+la FMEP et/ou les associations de personnel, ou être réalisées par cette
+dernière.
+4
+
+Art. 40
+
+Respect de l'environnement
+
+Le Conseil d'Etat prend des mesures afin d'inciter son personnel à adopter un comportement responsable dans le domaine du développement durable et de la protection de l'environnement.
+1
+
+Art. 41
+
+Développement personnel, formation et perfectionnement professionnels
+
+La formation du personnel et les mesures de développement du personnel permettent de:
+1
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+soutenir les employés dans la réalisation de leurs tâches et défis actuels et futurs;
+couvrir le besoin en personnel qualifié et motivé, en spécialistes, en
+gestionnaires de projet, en gestionnaires de conduite;
+répondre aux exigences du marché du travail;
+maintenir et améliorer la flexibilité et la mobilité offertes aux em ployés;
+contribuer à ce que l'employé acquiert de nouvelles compétences afin
+d'assumer de nouvelles tâches et fonctions;
+participer au développement personnel de l'employé;
+
+17
+
+172.200
+g)
+
+accroître la satisfaction des employés et l'attractivité de l'Etat du Valais en tant qu'employeur.
+
+Le Conseil d’Etat arrête, par voie de règlement, les dispositions nécessaires régissant la formation continue.
+2
+
+Art. 42
+
+Egalité des chances
+
+Les mesures en faveur de l'égalité des chances portent notamment sur
+l’encouragement à une répartition équilibrée des sexes à tous les échelons
+de la hiérarchie et dans toutes les fonctions de l’administration cantonale.
+1
+
+Art. 43
+
+Temps partiel et partage du temps de travail
+
+L’Etat du Valais soutient et favorise la promotion du travail à temps partiel,
+tant pour les femmes que pour les hommes, ainsi que les formes flexibles
+de travail par le biais de différentes mesures pour autant que l’organisation
+et les possibilités du service le permettent.
+1
+
+L’employé à temps partiel s'informe et est informé régulièrement des événements et des évolutions qui se sont passés durant son absence.
+2
+
+Art. 44
+
+Télétravail
+
+Le télétravail est une forme flexible du travail qui a pour but d’améliorer
+les prestations et la motivation des employés et de leur permettre de concilier au mieux leur vie professionnelle et non professionnelle. *
+1
+
+2
+
+…*
+
+Le Conseil d’Etat arrête, par voie de directives, les dispositions nécessaires, notamment la compétence d’octroi du télétravail. Il peut prévoir des
+dispositions spécifiques pour certaines catégories de personnel. *
+3
+
+Art. 44a * Réduction d’activité après naissance ou adoption
+Les employés, après la naissance ou l’adoption d’un ou de plusieurs enfants, ont droit dans leur fonction à une réduction de 20 pour cent au plus
+du taux d’activité, jusqu’à concurrence d’un taux d’activité résiduel de 60
+pour cent.
+1
+
+Le droit à la réduction du taux d’activité doit être exercé dans les 12 mois
+qui suivent la naissance ou l’adoption de l’enfant.
+2
+
+18
+
+172.200
+Le travail à taux réduit débute au plus tard le premier jour qui suit l’expira tion du délai de 12 mois selon l’alinéa 2.
+3
+
+Le Conseil d’Etat peut définir par voie de directive les catégories de personnel non soumises aux alinéas 1 à 3 de cet article.
+4
+
+Pour autant que les besoins du service le permettent, l’autorité d’engagement peut autoriser un taux d’activité inférieur à 60 pour cent.
+5
+
+Art. 45
+
+Participation financière aux frais de garde des enfants du personnel de l'Etat
+
+L’Etat du Valais participe financièrement, au maximum à 50 pour cent, aux
+frais de garde des enfants de son personnel. Le pourcentage est fixé annuellement par une décision du Conseil d’Etat.
+1
+
+Les frais de garde sont remboursés l’année suivante sur la base des décomptes de frais effectifs.
+2
+
+Le Conseil d’Etat arrête, par voie de directives, les dispositions nécessaires.
+3
+
+Art. 45a * Chèque-santé
+Un montant de 200 francs représentant un chèque-santé est remis annuellement à chaque employé âgé de 55 ans et plus cotisant à CPVAL, indépendamment du taux d’activité. Ce chèque-santé est octroyé au maximum jusqu’à l’année précédant l’âge légal AVS. Cette mesure constitue un
+soutien au maintien et à la préservation de la santé. Les prescriptions légales en matière d’assurances sociales s’appliquent.
+1
+
+Le montant prévu est versé avec le salaire du mois de l’anniversaire de
+l’employé.
+2
+
+Le service des ressources humaines détermine les modalités d’application.
+3
+
+Art. 46
+
+Garde d'enfants malades/accidentés du personnel
+
+Les employés bénéficient d’un service de garde en cas de maladie/accident de leurs enfants.
+1
+
+Une convention, réglant les modalités d'application, est établie entre l’Etat
+du Valais et la Croix-Rouge Valais.
+2
+
+19
+
+172.200
+Art. 47
+
+Certificat de travail et entretien de départ
+
+L'employé peut en tout temps demander un certificat portant sur la nature
+et la durée des rapports de service, ainsi que sur la qualité de son travail et
+sur sa conduite.
+1
+
+A la demande expresse de l'employé, le certificat ne porte que sur la nature et la durée des rapports de service.
+2
+
+Avant le départ de l'employé, le supérieur établit un certificat de travail et
+conduit un entretien de départ avec ce dernier. Le SRH ou un correspondant ou responsable RH peut également conduire un entretien de départ
+avec l'employé.
+3
+
+Le certificat de travail est en principe remis par le supérieur lors de l'entretien de départ.
+4
+
+Le Conseil d’Etat arrête, par voie de directives et de procédures, les dispositions pour l’établissement standardisé des certificats de travail ainsi
+que pour la conduite standardisée des entretiens de départ.
+5
+
+6 Dispositions transitoires et finales
+Art. 48
+
+Droit transitoire
+
+Le passage de l'ancien statut au nouveau statut se fait ex lege, sans nouvelle décision individuelle.
+1
+
+Pour des cas particuliers (renouvellement des rapports de services, nomination provisoire, maladies, changement de la dénomination de la fonction,
+lieu de domicile, etc.) des décisions individuelles peuvent être prises.
+2
+
+Sous réserve des dispositions de droit transitoire précédentes, toutes les
+dispositions contraires à la présente ordonnance sont abrogées, notamment le règlement fixant le statut des auxiliaires et du personnel engagé
+pour une durée indéterminée du 17 décembre 1997.
+3
+
+Art. 49
+
+Entrée en vigueur
+
+La présente ordonnance sera publiée dans le Bulletin officiel pour entrer
+en vigueur au 1er juillet 2011.
+1
+
+20
+
+172.200
+
+Tableau des modifications par date de décision
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+22.06.2011
+
+Entrée en
+vigueur
+01.07.2011
+
+Acte législatif
+
+BO/Abl. 26/2011
+
+21.02.2018
+21.02.2018
+21.02.2018
+21.02.2018
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Art. 33 al. 1
+Art. 33 al. 2bis
+Art. 33 al. 3
+Art. 33 al. 4
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 7 al. 4
+Art. 11 al. 2, d)
+Art. 18a
+Art. 22 al. 1
+Art. 22 al. 4
+Art. 23a
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 1, a)
+Art. 24 al. 1, b)
+Art. 24 al. 1, c)
+Art. 24 al. 2
+Art. 24 al. 2, a)
+Art. 24 al. 2, b)
+Art. 24 al. 3
+Art. 24a
+Art. 31a
+Art. 32 al. 1
+Art. 32 al. 1, b)
+Art. 32 al. 1, c)
+Art. 32 al. 3
+Art. 32a
+Art. 36
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 44a
+Art. 45a
+
+première
+version
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+introduit
+introduit
+
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+
+21
+
+172.200
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Acte législatif
+
+22.06.2011
+
+Entrée en
+vigueur
+01.07.2011
+
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 7 al. 4
+Art. 11 al. 2, d)
+Art. 18a
+Art. 22 al. 1
+Art. 22 al. 4
+Art. 23a
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 1, a)
+Art. 24 al. 1, b)
+Art. 24 al. 1, c)
+Art. 24 al. 2
+Art. 24 al. 2, a)
+Art. 24 al. 2, b)
+Art. 24 al. 3
+Art. 24a
+Art. 31a
+Art. 32 al. 1
+Art. 32 al. 1, b)
+Art. 32 al. 1, c)
+Art. 32 al. 3
+Art. 32a
+Art. 33 al. 1
+Art. 33 al. 2bis
+Art. 33 al. 3
+Art. 33 al. 4
+Art. 36
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 44a
+Art. 45a
+
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+21.02.2018
+21.02.2018
+21.02.2018
+21.02.2018
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+22
+
+Modification
+
+Source publication
+
+première
+version
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+introduit
+introduit
+
+BO/Abl. 26/2011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
