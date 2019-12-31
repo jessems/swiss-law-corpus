@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "201"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/56152/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/56155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10572"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 201
 Verordnung
 über das Zivilstandswesen
-vom 25. September 2001 (Stand 1. April 2017)
+vom 25. September 2001 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 20001,
@@ -74,7 +74,7 @@ Aufsichtsbehörde den Zivilstandsämtern in Rechnung gestellt. *
 
 Aufsicht
 
-Das Justiz- und Sicherheitsdepartement 3 ist die kantonale Aufsichtsbehörde im Zivilstandswesen.
+Das Justiz- und Sicherheitsdepartement3 ist die kantonale Aufsichtsbehörde im Zivilstandswesen.
 1
 
 2
@@ -94,7 +94,7 @@ Das Justiz- und Sicherheitsdepartement 3 ist die kantonale Aufsichtsbehörde im 
 Weitere Zuständigkeiten und Behörden
 Der kantonale Zivilstandsbeamte oder die kantonale Zivilstandsbeamtin ist zuständig
 für das Erfassen ausländischer Entscheidungen und Urkunden über den Zivilstand auf
-Grund von Verfügungen der Aufsichtsbehörde (Art. 2 Abs. 2a ZStV 4). *
+Grund von Verfügungen der Aufsichtsbehörde (Art. 2 Abs. 2a ZStV4). *
 1
 
 2
@@ -206,6 +206,7 @@ Erlass
 §7
 §8
 Anhang 1
+Anhang 1
 
 Beschlussdatum
 25.09.2001
@@ -224,6 +225,7 @@ Beschlussdatum
 11.11.2003
 11.11.2003
 04.12.2012
+20.08.2019
 
 Inkrafttreten
 01.01.2002
@@ -242,6 +244,7 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2013
+01.01.2020
 
 Änderung
 Erstfassung
@@ -259,6 +262,7 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -278,6 +282,7 @@ G 2003 383
 G 2003 383
 G 2003 383
 G 2012 349
+G 2019-036
 
 Nr. 201
 
@@ -301,6 +306,7 @@ Beschlussdatum
 04.12.2012
 22.09.2015
 14.03.2017
+20.08.2019
 
 Inkrafttreten
 01.01.2002
@@ -319,6 +325,7 @@ Inkrafttreten
 01.01.2013
 01.01.2016
 01.04.2017
+01.01.2020
 
 Element
 Erlass
@@ -337,6 +344,7 @@ Erlass
 Anhang 1
 § 1c
 § 4 Abs. 1
+Anhang 1
 
 Änderung
 Erstfassung
@@ -355,6 +363,7 @@ eingefügt
 Inhalt geändert
 eingefügt
 geändert
+Inhalt geändert
 
 Fundstelle G
 G 2001 437
@@ -373,12 +382,13 @@ G 2005 186
 G 2012 349
 G 2015 237
 G 2017-049
+G 2019-036
 
 Nr. 201-A1
 
 1
 Anhang 1
-(Stand 01.01.2013)
+(Stand 01.01.2020)
 
 Luzerner Zivilstandskreise (§ 1a)
 Im Kanton Luzern bestehen die folgenden Zivilstandskreise und Zivilstandsämter:
@@ -395,10 +405,10 @@ Willisau-Stadt
 
 Alle Gemeinden des Amtes Willisau, somit:
 Alberswil, Altbüron, Altishofen, Dagmersellen,
-Ebersecken, Egolzwil, Ettiswil, Fischbach,
-Gettnau, Grossdietwil, Hergiswil, Luthern,
-Menznau, Nebikon, Pfaffnau, Reiden, Roggliswil,
-Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell
+Egolzwil, Ettiswil, Fischbach, Gettnau,
+Grossdietwil, Hergiswil, Luthern, Menznau,
+Nebikon, Pfaffnau, Reiden, Roggliswil, Schötz,
+Ufhusen, Wauwil, Wikon, Willisau, Zell
 
 Ebikon
 
