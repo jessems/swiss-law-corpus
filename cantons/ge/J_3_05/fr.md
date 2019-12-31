@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178402/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -238,55 +238,69 @@ situation justifie l'octroi de subsides. Le Conseil d'Etat détermine les montan
 a) les assurés majeurs dont le revenu déterminant n'atteint pas la limite fixée par le Conseil d'Etat, mais qui ne sont pas au bénéfice de prestations d'aide sociale;
 b) les assurés ayant atteint leur majorité avant le 1 er janvier de l'année civile et jusqu'à 25 ans révolus. (17)
 4 Le Conseil d'Etat détermine les conditions d'application des alinéas 2 et 3. (17)
-Art. 21(32) Limites de revenu
+Art. 21(34) Limites de revenu
 1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les montants suivants :
-a) Groupe A :
-1° assuré seul, sans charge légale : 18 000 francs,
-2° couple, sans charge légale : 29 000 francs;
-b) Groupe B :
-1° assuré seul, sans charge légale : 29 000 francs,
-2° couple, sans charge légale : 47 000 francs;
-c) Groupe C :
-1° assuré seul, sans charge légale : 38 000 francs,
-2° couple, sans charge légale : 61 000 francs.
+a) Groupe 1 :
+1° assuré seul, sans charge légale : 30 000 francs,
+2° couple, sans charge légale : 45 000 francs;
+b) Groupe 2 :
+1° assuré seul, sans charge légale : 35 000 francs,
+2° couple, sans charge légale : 55 000 francs;
+c) Groupe 3 :
+1° assuré seul, sans charge légale : 37 500 francs,
+2° couple, sans charge légale : 65 000 francs;
+d) Groupe 4 :
+1° assuré seul, sans charge légale : 40 000 francs,
+2° couple, sans charge légale : 75 000 francs;
+e) Groupe 5 :
+1° assuré seul, sans charge légale : 42 500 francs,
+2° couple, sans charge légale : 85 000 francs;
+f) Groupe 6 :
+1° assuré seul, sans charge légale : 45 000 francs,
+2° couple, sans charge légale : 95 000 francs;
+g) Groupe 7 :
+1° assuré seul, sans charge légale : 47 500 francs,
+2° couple, sans charge légale : 105 000 francs;
+h) Groupe 8 :
+1° assuré seul, sans charge légale : 50 000 francs,
+2° couple, sans charge légale : 115 000 francs.
 2 Ces limites sont majorées de 6 000 francs par charge légale.
 3 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005.
 4 Le droit aux subsides s’étend au conjoint, au partenaire enregistré et aux enfants à charge de l’ayant droit. Une personne assumant une charge légale est assimilée à un couple.
-5 Des subsides destinés à la réduction des primes des enfants mineurs à charge sont accordés aux assurés n’ayant pas droit aux subsides en application de l’alinéa 1 si le revenu
-déterminant ne dépasse pas les montants figurant à l’alinéa 7.
-6 Des subsides destinés à la réduction des primes des enfants majeurs à charge jusqu’à 25 ans révolus sont accordés aux assurés n’ayant pas droit aux subsides en application de
-l’alinéa 1 si le revenu déterminant ne dépasse pas les montants figurant à l’alinéa 7. Dans ce cas, le revenu déterminant est composé du revenu déterminant des parents, additionné à
-celui du jeune adulte. Est considéré comme étant à charge le jeune adulte qui vit avec ses parents ou celui dont le revenu déterminant est inférieur à 15 000 francs.
-7 Les montants à ne pas dépasser sont les suivants :
-a) Groupe D1 :
-assuré seul ou couple, avec une charge légale : 72 000 francs;
-b) Groupe D2 :
-assuré seul ou couple, avec une charge légale : 77 000 francs;
-c) Groupe D3 :
-assuré seul ou couple, avec une charge légale : 82 000 francs.
-8 Ces limites sont majorées de 6 000 francs par charge légale supplémentaire.
 
-Art. 22(32) Montant des subsides
+5 Des subsides destinés à la réduction des primes des enfants mineurs à charge sont accordés aux assurés n’ayant pas droit aux subsides en application de l’alinéa 1 si le revenu
+déterminant ne dépasse pas le montant figurant à l’alinéa 7.
+6 Des subsides destinés à la réduction des primes des enfants majeurs à charge jusqu’à 25 ans révolus sont accordés aux assurés n’ayant pas droit aux subsides en application de
+l’alinéa 1 si le revenu déterminant ne dépasse pas le montant figurant à l’alinéa 7. Dans ce cas, le revenu déterminant est composé du revenu déterminant des parents, additionné à
+celui du jeune adulte. Est considéré comme étant à charge le jeune adulte qui vit avec ses parents ou celui dont le revenu déterminant est inférieur à 15 000 francs.
+7 Le montant à ne pas dépasser pour un assuré seul ou un couple avec une charge légale est de 151 000 francs (Groupe 9).
+8 Cette limite est majorée de 6 000 francs par charge légale supplémentaire.
+Art. 22(34) Montant des subsides
 1 Le montant des subsides est de :
-– Groupe A : 90 francs par mois;
-– Groupe B : 70 francs par mois;
-– Groupe C : 30 francs par mois.
+– Groupe 1 : 300 francs par mois;
+– Groupe 2 : 250 francs par mois;
+– Groupe 3 : 200 francs par mois;
+– Groupe 4 : 160 francs par mois;
+– Groupe 5 : 130 francs par mois;
+– Groupe 6 : 90 francs par mois;
+– Groupe 7 : 70 francs par mois;
+– Groupe 8 : 40 francs par mois.
 2 Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
-– Groupes A, B, C ou D1 : il couvre le montant de la prime mensuelle, mais s’élève au maximum à : 100 francs par mois;
-– Groupe D2 : 75 francs par mois;
-– Groupe D3 : il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, arrondie au franc supérieur, mais s’élève au minimum à
-50 francs par mois.
-3 Pour les jeunes assurés majeurs visés par l’article 20, alinéa 3, lettre b, de la loi, le montant des subsides est égal à la moitié de la prime moyenne cantonale fixée par le
-Département fédéral de l’intérieur, arrondie au franc supérieur.
-4 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des
+a) Groupes 1, 2, 3, 4, 5, 6, 7 ou 8 : il couvre le 80% du montant de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur;
+b) Groupe 9 : 60 francs par mois.
+3 Pour les jeunes assurés majeurs visés par l’article 20, alinéa 3, lettre b, le montant des subsides est le suivant :
+a) Groupes 1, 2, 3, 4, 5, 6, 7 ou 8 : il couvre le 50% de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur;
+b) Groupe 9 : 100 francs par mois.
+4 Le montant des subsides accordés ne peut dépasser le montant de la prime effective de l’assuré.
+5 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des
 départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.
-5 Le versement des subsides cesse le jour du départ de Suisse de l’assuré bénéficiaire.
-6 Les bénéficiaires d’une prestation annuelle, fédérale et/ou cantonale, complémentaire à l’AVS/AI versée par le service ont droit à un subside égal au montant de leur prime
+6 Le versement des subsides cesse le jour du départ de Suisse de l’assuré bénéficiaire.
+7 Les bénéficiaires d’une prestation annuelle, fédérale et/ou cantonale, complémentaire à l’AVS/AI versée par le service ont droit à un subside égal au montant de leur prime
 d’assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur. Les personnes qui ont un
 excédent de ressources inférieur à la prime moyenne cantonale ont droit à un subside équivalent à la différence entre la prime moyenne cantonale et l’excédent de ressources.
-7 Les bénéficiaires de prestations complémentaires familiales ont droit à un subside dont le montant est déterminé par le service. Il correspond à l’excédent des dépenses, mais au
+8 Les bénéficiaires de prestations complémentaires familiales ont droit à un subside dont le montant est déterminé par le service. Il correspond à l’excédent des dépenses, mais au
 maximum à la prime moyenne cantonale incluse dans les dépenses reconnues pour le calcul des prestations complémentaires familiales.
-8 Le Conseil d’Etat détermine par règlement les conditions d’application des alinéas 6 et 7.
+9 Le Conseil d’Etat détermine par règlement le montant des subsides des bénéficiaires d’aide sociale ainsi que les conditions d’application des alinéas 7 et 8.
 Art. 23(7) Procédure d'attribution des subsides et attestation
 1 L'administration fiscale cantonale transmet au service de l'assurance-maladie, sur support informatique, une liste des contribuables dont les ressources sont comprises dans les
 limites de revenu fixées conformément à l'article 21. Cette liste est établie sur la base de la dernière taxation.
@@ -299,7 +313,7 @@ de l'assureur. Ce document doit être conservé par le bénéficiaire.
 accompagnée des pièces justificatives, au service de l’assurance-maladie.(10)
 6 Il en va de même pour les assurés qui font l'objet d'une remise d'impôts. (17)
 7 Le non-respect des délais fixés par le Conseil d'Etat entraîne la péremption du droit aux subsides pour l'année concernée. (17)
-Art. 23A(25) Bénéficiaires des prestations du service (19)
+Art. 23A(25) Bénéficiaires des prestations du service(19)
 1 Le service communique régulièrement au service de l'assurance-maladie le nom des bénéficiaires de ses prestations, la date d'ouverture du droit aux subsides et, cas échéant, le
 montant, ainsi que la date de fin du droit aux subsides.
 2 Lorsqu'un subside est octroyé en cours d'année à un bénéficiaire des prestations du service, il peut exceptionnellement couvrir la prime effective facturée par l'assureur jusqu'au
@@ -320,9 +334,9 @@ domicilié en Suisse.
 Art. 24A(8) Assuré domicilié à l'étranger
 1 L'assuré domicilié à l'étranger de condition économique modeste doit présenter une requête dûment motivée au service de l'assurance-maladie, accompagnée des documents
 justifiant de sa situation de revenus et de sa fortune.
-2 Le Conseil d'Etat détermine les revenus et la fortune qui doivent être pris en compte pour le calcul du revenu déterminant le droit aux subsides de l'assuré domicilié à l'étranger. Le
-revenu pris en compte est corrigé en fonction de la différence du pouvoir d'achat entre la Suisse et le pays de résidence de l'assuré sur la base du pouvoir d'achat dans le pays de
-résidence.
+2 Le Conseil d’Etat détermine les limites de revenu, les montants des subsides ainsi que les revenus et la fortune qui doivent être pris en compte pour le calcul du revenu déterminant le
+droit aux subsides de l’assuré domicilié à l’étranger. Le revenu pris en compte est corrigé en fonction de la différence du pouvoir d’achat entre la Suisse et le pays de résidence de
+l’assuré sur la base du pouvoir d’achat dans le pays de résidence.(34)
 3 Le droit aux subsides naît le premier jour du mois du dépôt de la requête, sous réserve de situations particulières justifiant un effet rétroactif au 1 er janvier de l'année en cours.
 Art. 25 Nouveaux contribuables
 1 Les nouveaux contribuables ayant atteint leur majorité avant le 1 er janvier de l’année civile peuvent demander des subsides. La procédure applicable aux assurés imposés à la
@@ -340,6 +354,7 @@ a) les assurés et leur conjoint ou leur partenaire enregistré, ainsi que ceux 
 exemptions fiscales en matière internationale visées à l'article 16 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009;(20)
 b) les assurés qui font l'objet d'une taxation d'office; (17)
 c) les assurés volontaires; (17)
+
 d) les ressortissants des Etats membres de l’Union européenne qui reçoivent un titre de séjour conformément à l’article 24, paragraphe 1 ou 4, de l’annexe I de l’Accord entre la
 Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur la libre circulation des personnes ainsi que les ressortissants des pays
 membres de l'Association européenne de libre-échange qui reçoivent un titre de séjour conformément à l'article 23, paragraphe 1 ou 4, de l'annexe K – appendice 1 – de la
@@ -349,7 +364,6 @@ Art. 29 Paiement des subsides
 1 Les subsides sont versés directement aux assureurs pour être intégralement déduits des primes des ayants droit. (1)
 2 Le Conseil d'Etat fixe par règlement les modalités de paiement. (7)
 Art. 30(7)
-
 Art. 31(27) Conditions de paiement
 1 Pour recevoir les subsides, les assureurs doivent exécuter leurs tâches conformément au droit fédéral.
 2 Le Conseil d’Etat fixe par règlement :
@@ -419,6 +433,7 @@ c) 3 représentants des assureurs-maladie;
 d) 3 représentants des médecins;
 e) 3 représentants des pharmaciens;
 f) 3 représentants des dentistes;
+
 g) 3 représentants des chiropraticiens;
 h) 3 représentantes des sages-femmes;
 i) 3 représentants des infirmières et infirmiers;
@@ -433,7 +448,6 @@ q) 3 représentants des organisations d’ergothérapie;
 r) 3 représentants des logopédistes-orthophonistes;
 s) 3 représentants de l'assurance-invalidité; (28)
 t) 3 représentants des techniciens ou d'autres professionnels des métiers du domaine médical en fonction des besoins de la cause; (28)
-
 u) 3 représentants de l'assurance militaire. (28)
 2 Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève. (23)
 Art. 41 Conciliation
@@ -598,6 +612,7 @@ Entrée en vigueur
 15.10.2015
 23.11.2017
 04.09.2018
+19.05.2019
 
 08.12.2012
 06.09.2014
@@ -605,6 +620,7 @@ Entrée en vigueur
 19.12.2015
 27.01.2018
 04.09.2018
+01.01.2020
 
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
@@ -652,3 +668,4 @@ a. : 23A/5
 31. n.t. : 39/1
 32. n.t. : 21, 22
 33. n.t. : rectification selon 7C/1, B 2 05 (25/2)
+34. n.t. : 21, 22, 24A/2
