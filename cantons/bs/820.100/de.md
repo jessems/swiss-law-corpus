@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/820.100/versions/2762/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/820.100/versions/4706/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2865"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Familienzulagen
 
 (Familienzulagengesetz; EG FamZG)
 
-Vom 4. Juni 2008 (Stand 1. Januar 2013)
+Vom 4. Juni 2008 (Stand 1. Januar 2020)
 
 Der Grosse Rat des Kantons Basel Stadt,
 
@@ -45,7 +45,9 @@ beschliesst:
 
 ###### § 4 Höhe der Familienzulagen, Anpassung der Ansätze
 
-<sup>1</sup> Die Höhe der Kinder- und Ausbildungszulagen entspricht den Ansätzen einschliesslich Anpassungen gemäss Art. 5 FamZG.
+<sup>1</sup> Die Kinderzulage beträgt mindestens 275 Franken, die Ausbildungszulage mindestens 325 Franken pro Monat je anspruchsberechtigtes Kind. \*
+
+<sup>2</sup> Wird die Schwelle gemäss Art. 5 Abs. 3 FamZG zur Anpassung der Mindestansätze an die Teuerung erreicht, so legt der Regierungsrat dem Grossen Rat einen Ratschlag über die Anpassung der kantonalen Mindestansätze an die Teuerung vor. \*
 
 # III. Familienzulagen für Erwerbstätige
 
@@ -200,7 +202,7 @@ beschliesst:
 
 <sup>3</sup> Die Revisionsorgane sowie die Kontrollorgane für die Arbeitgeberkontrollen haben die Anforderungen gemäss AHVG und dazugehörigen Ausführungsbestimmungen zu erfüllen.
 
-# VI. Finanzierung
+# VI. Finanzierung und Lastenausgleich \*
 
 ###### § 25 Finanzierung von Familienzulagen für Erwerbstätige
 
@@ -219,6 +221,36 @@ beschliesst:
 ###### § 27 Steuerbefreiung
 
 <sup>1</sup> Die Familienausgleichskassen sind von sämtlichen Kantons und Gemeindesteuern befreit.
+
+###### § 27a \* Lastenausgleich
+
+<sup>1</sup> Unter den gemäss § 15 zugelassenen Familienausgleichskassen wird pro Kalenderjahr ein Lastenausgleich für die Familienzulagen durchgeführt.
+
+###### § 27b \* Ausgleichsbeitrag
+
+<sup>1</sup> Die Familienausgleichskassen, die eine Mehrbelastung aus den Zulagenzahlungen an Arbeitnehmerinnen und Arbeitnehmer oder an Selbständigerwerbende aufweisen, erhalten einen jährlichen Ausgleichsbeitrag.
+
+<sup>2</sup> Als Mehrbelastung gelten die gewichteten Aufwendungen für die kantonalen Mindestzulagen, soweit sie die gewichteten durchschnittlichen Aufwendungen aller Familienausgleichskassen um wenigstens 10 Prozent übersteigen. Die Gewichtung wird jeweils gestützt auf die nach Art. 16 FamZG beitragspflichtigen Einkommen vorgenommen.
+
+<sup>3</sup> Der Ausgleichsbeitrag wird ausgerichtet, wenn das Vermögen der Familienausgleichskasse nicht über dem Betrag der jährlichen Zulagenzahlungen liegt. Der Ausgleichsbeitrag ist nicht höher als die Mehrbelastung.
+
+###### § 27c \* Ausgleichsabgabe
+
+<sup>1</sup> Die Familienausgleichskassen entrichten eine jährliche Ausgleichsabgabe.
+
+<sup>2</sup> Das zuständige Departement setzt die Höhe der Ausgleichsabgabe fest.
+
+###### § 27d \* Vollzug
+
+<sup>1</sup> Die vom zuständigen Departement bezeichnete Stelle erhebt die Ausgleichsabgaben und richtet die Ausgleichsbeiträge gestützt auf die Zahlen des Vorjahres aus.
+
+<sup>2</sup> Verspätet eintreffende Ausgleichsabgaben an den Lastenausgleich unterliegen einem Verzugszins.
+
+<sup>3</sup> Der Durchführungsstelle werden die ihr durch die Abwicklung des Lastenausgleichsverfahrens entstehenden Kosten von den zugelassenen Familienausgleichskassen zu gleichen Teilen vergütet.
+
+<sup>4</sup> Alle im Lastenausgleich beteiligten Kassen werden jährlich über die Ausgleichsrechnung informiert.
+
+<sup>5</sup> Das zuständige Departement regelt die Einzelheiten.
 
 # VII. Vollzug, Haftung, Strafbestimmungen, Rechtspflege
 
@@ -246,6 +278,8 @@ beschliesst:
 <sup>2</sup> Schadenersatzforderungen sind bei der zuständigen Familienausgleichskasse geltend zu machen. Diese entscheidet mit Verfügung.
 
 <sup>3</sup> Die Forderung erlischt, wenn die geschädigte Person ihr Begehren nicht innerhalb eines Jahres nach Kenntnis des Schadens einreicht, auf alle Fälle zehn Jahre nach der schädigenden Handlung.
+
+<sup>4</sup> Ersatzforderungen, die sich aus dem Lastenausgleichsverfahren ergeben, werden vom zuständigen Departement durch Verfügung geltend gemacht. \*
 
 ###### § 32 Rechtspflege
 
@@ -312,6 +346,14 @@ KB 07.06.2008
 | 14.11.2012 | 01.01.2013 | § 25 Abs. 4 | geändert | - |
 | 14.11.2012 | 01.01.2013 | § 28 Abs. 2 | geändert | - |
 | 14.11.2012 | 01.01.2013 | § 29 | totalrevidiert | - |
+| 19.09.2018 | 01.01.2020 | § 4 Abs. 1 | geändert | KB 22.09.2018 |
+| 19.09.2018 | 01.01.2020 | § 4 Abs. 2 | eingefügt | KB 22.09.2018 |
+| 19.09.2018 | 01.01.2020 | Titel VI. | geändert | KB 22.09.2018 |
+| 19.09.2018 | 01.01.2020 | § 27a | eingefügt | KB 22.09.2018 |
+| 19.09.2018 | 01.01.2020 | § 27b | eingefügt | KB 22.09.2018 |
+| 19.09.2018 | 01.01.2020 | § 27c | eingefügt | KB 22.09.2018 |
+| 19.09.2018 | 01.01.2020 | § 27d | eingefügt | KB 22.09.2018 |
+| 19.09.2018 | 01.01.2020 | § 31 Abs. 4 | eingefügt | KB 22.09.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -319,6 +361,8 @@ KB 07.06.2008
 |---|---|---|---|---|
 | Erlass | 04.06.2008 | 01.01.2009 | Erstfassung | KB 07.06.2008 |
 | § 3 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| § 4 Abs. 1 | 19.09.2018 | 01.01.2020 | geändert | KB 22.09.2018 |
+| § 4 Abs. 2 | 19.09.2018 | 01.01.2020 | eingefügt | KB 22.09.2018 |
 | § 5 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
 | § 6 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
 | § 7 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
@@ -332,10 +376,16 @@ KB 07.06.2008
 | § 18 Abs. 1, lit. b) | 14.11.2012 | 01.01.2013 | geändert | - |
 | § 18 Abs. 1, lit. f) | 14.11.2012 | 01.01.2013 | geändert | - |
 | § 20 Abs. 1, lit. a) | 14.11.2012 | 01.01.2013 | geändert | - |
+| Titel VI. | 19.09.2018 | 01.01.2020 | geändert | KB 22.09.2018 |
 | § 25 Abs. 3 | 14.11.2012 | 01.01.2013 | geändert | - |
 | § 25 Abs. 4 | 14.11.2012 | 01.01.2013 | geändert | - |
+| § 27a | 19.09.2018 | 01.01.2020 | eingefügt | KB 22.09.2018 |
+| § 27b | 19.09.2018 | 01.01.2020 | eingefügt | KB 22.09.2018 |
+| § 27c | 19.09.2018 | 01.01.2020 | eingefügt | KB 22.09.2018 |
+| § 27d | 19.09.2018 | 01.01.2020 | eingefügt | KB 22.09.2018 |
 | § 28 Abs. 2 | 14.11.2012 | 01.01.2013 | geändert | - |
 | § 29 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| § 31 Abs. 4 | 19.09.2018 | 01.01.2020 | eingefügt | KB 22.09.2018 |
 
 [^1]: SG 111.100.
 [^2]: § 36: Die Änderungen werden hier nicht abgedruckt.
