@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.1"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/123226/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/123230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22181"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ und nichtstaatlichen Bildungseinrichtungen.
 2 Sie kann die für die Lehrpersonalstatistik notwendigen Daten
 durch direkten elektronischen Zugriff auf das Personalmanagementund Lohnadministrationssystem des Kantons erheben.
 
-1. 1. 17 - 95
+1. 1. 20 - 107
 
 1
 
@@ -92,8 +92,8 @@ Schuljahresbeginn für die Volksschule sowie die Berufs- und Mittelschulen fest.
 2. Teil: Gliederung des Bildungswesens
 Bildungsstufen
 
-§ 8.11 1 Das Bildungswesen gliedert sich in die Volksschulstufe,
-die Sekundarstufe II und die Tertiärstufe.
+§ 8.11 1 Das Bildungswesen gliedert sich in die Volksschulstufe, die
+Sekundarstufe II und die Tertiärstufe.
 
 2
 
@@ -101,10 +101,9 @@ Bildungsgesetz (BiG)
 
 410.1
 
-2 Die Volksschulstufe besteht aus der Grundstufe, der Primarstufe
-und der Sekundarstufe I. Die Sekundarstufe I umfasst die letzten drei
-Jahre der obligatorischen Schulpflicht, die in der Volksschule oder in
-den Mittelschulen erfüllt werden.
+2 Die Volksschulstufe besteht aus der Kindergartenstufe, der Primarstufe und der Sekundarstufe I. Die Sekundarstufe I umfasst die letzten
+drei Jahre der obligatorischen Schulpflicht, die in der Volksschule oder
+in den Mittelschulen erfüllt werden.22
 3 Die Sekundarstufe II besteht aus der beruflichen Grundbildung
 und der Ausbildung in den Mittelschulen nach der obligatorischen
 Schulpflicht.
@@ -135,7 +134,7 @@ evaluiert.
 soweit diese keinen Einfluss auf Ziele, Gegenstand und Durchführung
 nehmen können und ihr Ansehen und ihre Geschäftstätigkeit mit dem
 Bildungszweck vereinbar sind.
-1. 1. 17 - 95
+1. 1. 20 - 107
 
 3
 
@@ -152,8 +151,16 @@ geregelt sind, können Leistungen nach §§ 14 und 15 ausgerichtet werden.
 
 Subventionen
 
-§ 14.11 Der Kanton kann an allgemein zugängliche Aus- und Weiterbildungseinrichtungen insbesondere im Bereich der Sekundarstufe
-II und der Erwachsenenbildung Subventionen ausrichten.
+§ 14.22 1 Der Kanton kann Subventionen ausrichten an:
+a. allgemein zugängliche Aus- und Weiterbildungseinrichtungen insbesondere im Bereich der Sekundarstufe II und der Erwachsenenbildung,
+b. Gemeinde- und Volksschulbibliotheken,
+c. Institutionen und Dritte, die Leistungen zugunsten des kantonalen
+Bibliotheksnetzes, der Sicherung der Qualität der bibliothekarischen
+Dienstleistungen oder der Leseförderung erbringen.
+2 In den Fällen von Abs. 1 lit. b und c betragen die Subventionen bis
+zu zwei Dritteln der anrechenbaren Kosten.
+3 Die Subventionen können in Form von Pauschalen ausgerichtet
+werden.
 
 Kostenanteile
 
@@ -173,17 +180,6 @@ Fremdleistungen, nicht für die anerkannten Ausbildungs- und Lebenshaltungskoste
 2 Die Beiträge werden für die Ausbildung auf den Sekundarstufen
 sowie bis zu einem ersten ordentlichen Abschluss auf der Tertiärstufe
 als Stipendien ausgerichtet.
-3 Für die Weiterbildung auf der Tertiärstufe werden Darlehen ausgerichtet.
-4 Bei der Bemessung der Rückforderung wird die finanzielle Leistungsfähigkeit der Darlehensnehmerin oder des Darlehensnehmers
-berücksichtigt.
-
-Beitragsberechtigte
-Personen
-
-§ 17.11 1 Beiträge für Ausbildungskosten und Lebensunterhalt werden an Schweizerinnen und Schweizer, Ausländerinnen und Ausländer
-nach einem fünfjährigen ununterbrochenen Aufenthalt in der Schweiz
-und an anerkannte Flüchtlinge mit stipendienrechtlichem Wohnsitz im
-Kanton ausgerichtet.
 
 4
 
@@ -191,10 +187,17 @@ Bildungsgesetz (BiG)
 
 410.1
 
+3 Für die Weiterbildung auf der Tertiärstufe werden Darlehen ausgerichtet.
+4 Bei der Bemessung der Rückforderung wird die finanzielle Leistungsfähigkeit der Darlehensnehmerin oder des Darlehensnehmers
+berücksichtigt.
+
+§ 17.11 1 Beiträge für Ausbildungskosten und Lebensunterhalt wer- Beitragsden an Schweizerinnen und Schweizer, Ausländerinnen und Ausländer berechtigte
+nach einem fünfjährigen ununterbrochenen Aufenthalt in der Schweiz Personen
+und an anerkannte Flüchtlinge mit stipendienrechtlichem Wohnsitz im
+Kanton ausgerichtet.
 2 In besonderen Fällen können auch Ausbildungsbeiträge an Auslandschweizerinnen und -schweizer mit Zürcher Bürgerrecht ausgerichtet werden.
 3 Der Regierungsrat umschreibt den Begriff des stipendienrechtlichen Wohnsitzes. Er kann die für das Bildungswesen zuständige Direktion ermächtigen, weitere Einzelheiten, insbesondere die Bemessung
 der Ausbildungsbeiträge, zu regeln.
-
 § 18.11 1 Beitragsberechtigt ist, wer in der Schweiz nach der Volks- Beitragsschule eine berufliche Grundbildung, eine Ausbildung an einer staat- berechtigte
 lichen Mittelschule oder an einer Schule auf der Tertiärstufe absol- Ausbildungen
 viert. Für Ausbildungen an nichtstaatlichen Schulen werden Beiträge
@@ -211,6 +214,15 @@ a. ihre persönlichen und finanziellen Verhältnisse, namentlich auch
 b. die persönlichen und finanziellen Verhältnisse von Angehörigen,
 die ihr gegenüber unterhalts- oder unterstützungspflichtig sind,
 c. die persönlichen und finanziellen Verhältnisse von anderen Personen, soweit sie für die Bemessung von Bedeutung sind.
+
+1. 1. 20 - 107
+
+5
+
+410.1
+
+Bildungsgesetz (BiG)
+
 3 Die für das Bildungswesen zuständige Direktion ist berechtigt,
 ohne Zustimmung der gesuchstellenden Person oder der weiteren in
 Abs. 2 genannten Personen Auskünfte bei Dritten einzuholen, wenn
@@ -218,14 +230,6 @@ Zweifel an der Richtigkeit oder Vollständigkeit der Angaben oder
 Unterlagen bestehen.
 4 Die Verwaltungsbehörden des Kantons und der Gemeinden stellen der für das Bildungswesen zuständigen Direktion die zur Erfüllung
 der Vollzugsaufgaben erforderlichen Daten kostenlos zur Verfügung.
-
-1. 1. 17 - 95
-
-5
-
-410.1
-
-Bildungsgesetz (BiG)
 
 6. Teil: Bildungsrat
 Stellung
@@ -254,15 +258,6 @@ Lehrerschaft der Volksschule, der Mittelschulen und der Berufsschulen.
 2 Das für das Bildungswesen zuständige Mitglied des Regierungsrates führt den Vorsitz.
 3 Die Amtsdauer der gewählten Mitglieder des Bildungsrates beträgt
 vier Jahre. Wiederwahl ist zweimal möglich.
-4 Zu den Sitzungen können Vertretungen von Institutionen und
-Organisationen des Bildungswesens mit beratender Stimme beigezogen werden.
-
-7. Teil: Synode
-Zusammensetzung
-
-§ 23.11 1 Mitglieder der Schulsynode sind die Lehrkräfte der Volksschule, der kantonalen Mittelschulen und der Berufsschulen.
-2 Die Schulsynode gliedert sich in die Lehrpersonenkonferenzen
-der Volksschule, der Mittelschulen und der Berufsschulen. Deren Präsidentinnen oder Präsidenten bilden den Vorstand der Schulsynode.
 
 6
 
@@ -270,6 +265,14 @@ Bildungsgesetz (BiG)
 
 410.1
 
+4 Zu den Sitzungen können Vertretungen von Institutionen und
+Organisationen des Bildungswesens mit beratender Stimme beigezogen werden.
+
+7. Teil: Synode
+§ 23.11 1 Mitglieder der Schulsynode sind die Lehrkräfte der Volks- Zusammensetzung
+schule, der kantonalen Mittelschulen und der Berufsschulen.
+2 Die Schulsynode gliedert sich in die Lehrpersonenkonferenzen
+der Volksschule, der Mittelschulen und der Berufsschulen. Deren Präsidentinnen oder Präsidenten bilden den Vorstand der Schulsynode.
 § 24.11 1 Die Schulsynode nimmt in Absprache mit den Stufen- Aufgaben
 organisationen das Mitspracherecht der Lehrerschaft in rechtlichen,
 inhaltlichen und organisatorischen Belangen des Bildungswesens wahr.
@@ -287,26 +290,30 @@ bisherigen
 Erlasse aufgehoben:
 Rechts
 a.12 das Unterrichtsgesetz vom 23. Dezember 1859,
-b.3 das Gesetz über Schulversuche vom 7. September 1975.
+3
+b. das Gesetz über Schulversuche vom 7. September 1975.
 § 26. Die nachfolgenden Gesetze werden wie folgt geändert:
+a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .2, 9
+b. Das Mittelschulgesetz vom 13. Juni 1999: . . .2, 6, 10
+c. Das EG zum Berufsbildungsgesetz vom 21. Juni 1987: . . .2, 7, 10
+
+1. 1. 20 - 107
+
 Änderungen
 bisherigen
-Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .2, 9
 Rechts
-2,
-6,
-10
-Das Mittelschulgesetz vom 13. Juni 1999: . . .
-Das EG zum Berufsbildungsgesetz vom 21. Juni 1987: . . .2, 7, 10
-Das Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986: . . .2, 5
+
+7
+
+410.1
+
+Bildungsgesetz (BiG)
+
+d. Das Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986: . . .2, 5
 e. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober
 1999: . . .2, 5
 f. Das Fachhochschulgesetz vom 27. September 1998: . . .2, 9
 g. Das Gesetz über die Universität Zürich vom 15. März 1998: . . .2, 8, 10
-a.
-b.
-c.
-d.
 
 1
 
@@ -315,19 +322,7 @@ Text siehe OS 58, 3.
 3 In Kraft seit 1. Februar 2003 (OS 58, 12).
 4 In Kraft seit 1. Juli 2003 (OS 58, 77).
 5 In Kraft seit 1. Juli 2003 (OS 58, 153).
-2
-
-1. 1. 17 - 95
-
-7
-
-410.1
-
-6
-
-Bildungsgesetz (BiG)
-
-In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetzes
+6 In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetzes
 (OS 58, 153).
 7 In Kraft seit 1. Juli 2003, ausser die Änderung von § 34 des EG zum Berufsbildungsgesetz (OS 58, 153).
 8 In Kraft seit 1. Juli 2003, ausser die Änderung von § 46 des Universitätsgesetzes (OS 58, 153).
@@ -347,7 +342,17 @@ In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetz
 18 Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Mai 2016 (OS 71,
 115; ABl 2016-04-15).
-19 Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
+2
+
+8
+
+Bildungsgesetz (BiG)
+
+410.1
+
+19
+
+Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS
 71, 463; ABl 2016-10-14).
 20 Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
@@ -356,5 +361,8 @@ In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetz
 21 Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich von
 Ausbildungsbeiträgen (Stipendienreform) vom 27. April 2015 (OS 71, 483;
 ABl 2015-02-20). In Kraft seit 1. Januar 2017.
+22 Fassung gemäss G vom 15. April 2019 (OS 74, 602; ABl 2018-06-22). In Kraft
+seit 1. Januar 2020.
+1. 1. 20 - 107
 
-8
+9
