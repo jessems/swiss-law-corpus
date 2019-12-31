@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/115248/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/115251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG)
-vom 14.06.2005 (Stand 01.01.2017)
+vom 14.06.2005 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 45 der Kantonsverfassung 1), gestützt auf Artikel 66
@@ -616,7 +616,18 @@ kostendeckend geführt werden können.
 Art. 44
 Weitere Bildungsbestrebungen
 1
-Der Kanton kann weitere Bildungsbestrebungen wie Pilotprojekte, Lehrstellenförderung, Massnahmen zur Bildungs- und Qualitätsentwicklung und die Information und Dokumentation mit Beiträgen unterstützen.
+Der Kanton kann insbesondere die folgenden weiteren Bildungsbestrebungen
+mit Beiträgen unterstützen: *
+a*
+b*
+c*
+d*
+
+Pilotprojekte,
+Lehrstellenförderung,
+Massnahmen zur Steigerung der Attraktivität der Berufsbildung, zur Förderung von Berufstalenten sowie zur Bildungs- und Qualitätsentwicklung,
+Information und Dokumentation.
+
 Art. 45
 Beiträge an interkantonale Projekte
 1
@@ -805,7 +816,7 @@ richtet sich nach der Datenschutzgesetzgebung.
 2
 
 Zusätzlich können die mit dem Vollzug dieses Gesetzes betrauten Personen
-einander im Einzelfall Daten von Lernenden, einschliesslich besonders schützenswerter Daten, bekannt geben, wenn diese zur Erfüllung der jeweiligen ge setzlichen Aufgabe zwingend erforderlich sind. Besondere Geheimhaltungspflichten bleiben vorbehalten.
+einander im Einzelfall Daten von Lernenden, einschliesslich besonders schützenswerter Daten, bekannt geben, wenn diese zur Erfüllung der jeweiligen gesetzlichen Aufgabe zwingend erforderlich sind. Besondere Geheimhaltungspflichten bleiben vorbehalten.
 3
 
 Zusätzlich können die mit dem Vollzug dieses Gesetzes betrauten Personen
@@ -989,6 +1000,11 @@ Beschluss
 19.11.2015
 19.11.2015
 19.11.2015
+12.03.2019
+12.03.2019
+12.03.2019
+12.03.2019
+12.03.2019
 
 Inkrafttreten
 01.01.2006
@@ -1015,6 +1031,11 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -1041,6 +1062,11 @@ Titel 6
 Art. 57a
 Art. 59 Abs. 2, m
 Art. 59 Abs. 2, n
+Art. 44 Abs. 1
+Art. 44 Abs. 1, a
+Art. 44 Abs. 1, b
+Art. 44 Abs. 1, c
+Art. 44 Abs. 1, d
 
 Änderung
 Erstfassung
@@ -1066,6 +1092,11 @@ eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -1093,6 +1124,11 @@ BAG-Fundstelle
 16-068
 16-068
 16-068
+19-050
+19-050
+19-050
+19-050
+19-050
 
 21
 
@@ -1108,6 +1144,11 @@ Art. 35 Abs. 2
 Art. 38 Abs. 3
 Art. 41a
 Art. 41b
+Art. 44 Abs. 1
+Art. 44 Abs. 1, a
+Art. 44 Abs. 1, b
+Art. 44 Abs. 1, c
+Art. 44 Abs. 1, d
 Art. 46 Abs. 1
 Art. 48 Abs. 3
 Art. 48 Abs. 4
@@ -1134,6 +1175,11 @@ Beschluss
 20.03.2014
 20.03.2014
 20.03.2014
+12.03.2019
+12.03.2019
+12.03.2019
+12.03.2019
+12.03.2019
 20.03.2014
 20.03.2014
 20.03.2014
@@ -1160,6 +1206,11 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1184,6 +1235,11 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -1212,6 +1268,11 @@ BAG-Fundstelle
 14-76
 14-76
 14-76
+19-050
+19-050
+19-050
+19-050
+19-050
 14-76
 14-76
 14-76
