@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2017-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/3068/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/3464/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenös
 
 (Strassenverkehrsverordnung)
 
-vom 09.12.1986 (Stand 01.03.2017)
+vom 09.12.1986 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -33,7 +33,10 @@ beschliesst:
 
 <sup>2</sup> Die Dienststelle Verkehr und Infrastruktur[^4] vollzieht die Strassensignalisationsverordnung vom 5. September 1979[^5]. Besondere Regelungen bleiben vorbehalten.
 
-<sup>3</sup> Die Luzerner Polizei[^6] ist die zuständige Behörde für die Bewilligung von sportlichen Veranstaltungen nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958[^7]. \*
+<sup>3</sup> Die Luzerner Polizei \*
+
+- a. \* erhebt bei Widerhandlungen gegen eidgenössisches Strassenverkehrsrecht, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen,
+- b. \* ist die zuständige Behörde für die Bewilligung von sportlichen Veranstaltungen nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958[^6].
 
 ###### § 2 \* Aufsicht
 
@@ -229,13 +232,13 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 ###### § 17 \* Dienststelle Verkehr und Infrastruktur
 
-<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur ist auf den öffentlichen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten.
+<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur ist auf Kantonsstrassen und Gemeindestrassen 1. Klasse sowie in deren Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten. \*
 
-<sup>2</sup> Die Änderung der allgemeinen Höchstgeschwindigkeiten auf Nationalstrassen ist Sache des Regierungsrates.
+<sup>2</sup> … \*
 
 ###### § 18 \* Gemeinden
 
-<sup>1</sup> Die Gemeinden sind ausser auf Nationalstrassen[^8] und Kantonsstrassen[^9] sowie in deren Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig, sofern ihnen der Regierungsrat auf Gesuch hin die Kompetenz dazu erteilt hat.
+<sup>1</sup> Die Gemeinden sind auf Gemeindestrassen 2. und 3. Klasse sowie öffentlichen Privat- und Güterstrassen für Verkehrsanordnungen zuständig. \*
 
 ###### § 19 \* Polizei
 
@@ -263,9 +266,9 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 <sup>2</sup> Die Meldepflicht entfällt für Baustellen, die mit Gefahrensignalen, Abschrankungen oder Drehkellen genügend gesichert werden können.
 
-###### § 23b \* Meldepflicht
+###### § 23b \* Stellungnahme \*
 
-<sup>1</sup> Die Gemeinden melden Verkehrsanordnungen über Fahrverbote, Mass- und Gewichtsbeschränkungen sowie Änderungen von Höchstgeschwindigkeiten mindestens 20 Tage vor deren Veröffentlichung der Dienststelle Verkehr und Infrastruktur und stellen ihr die erforderlichen Unterlagen zu.
+<sup>1</sup> Vor dem Erlass von Verkehrsanordnungen über Fahrverbote, Mass- und Gewichtsbeschränkungen sowie Änderungen von Höchstgeschwindigkeiten holt die Gemeinde die Stellungnahme der Dienststelle Verkehr und Infrastruktur ein und stellt ihr die erforderlichen Unterlagen zu. \*
 
 ###### § 24 \* Veröffentlichung
 
@@ -279,7 +282,7 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 ###### § 26a \* Beschwerden
 
-<sup>1</sup> Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht[^10] angefochten werden. \*
+<sup>1</sup> Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht[^7] angefochten werden. \*
 
 <sup>2</sup> Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der Gemeinden anzufechten.
 
@@ -289,15 +292,15 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 ###### § 26c \* Ausführung von Verkehrsanordnungen
 
-<sup>1</sup> Bei National- und Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei den übrigen Strassen die Gemeinde die Verkehrsanordnungen aus.
+<sup>1</sup> Bei Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei den übrigen Strassen die Gemeinde die Verkehrsanordnungen aus. \*
 
 ###### § 26d \* Gebühren
 
 <sup>1</sup> Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeit- und Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
 
-<sup>2</sup> Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^11] sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
+<sup>2</sup> Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^8] sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
 
-<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^12] zur Anwendung gelangt.
+<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^9] zur Anwendung gelangt.
 
 ###### § 27 \* …
 
@@ -305,7 +308,7 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 ###### § 27a \*
 
-<sup>1</sup> Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995[^13] (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981[^14] (ARV 2).
+<sup>1</sup> Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995[^10] (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981[^11] (ARV 2).
 
 <sup>2</sup> Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
 
@@ -313,7 +316,7 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 ###### § 28 \* Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983[^15] wird aufgehoben.
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983[^12] wird aufgehoben.
 
 ###### § 29 \* Inkrafttreten
 
@@ -330,6 +333,9 @@ G 1986 262
 | Ingress | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
 | § 1 | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
 | § 1 Abs. 3 | 02.12.2003 | 01.01.2004 | geändert | G 2003 381 |
+| § 1 Abs. 3 | 26.11.2019 | 01.01.2020 | geändert | G 2019-066 |
+| § 1 Abs. 3, a. | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-066 |
+| § 1 Abs. 3, b. | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-066 |
 | § 2 | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
 | § 4 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
 | § 4 Abs. 1 | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
@@ -397,7 +403,10 @@ G 1986 262
 | Titel 7 | 27.11.1987 | 01.01.1988 | eingefügt | G 1987 300 |
 | Titel 7.1 | 27.11.1987 | 01.01.1988 | eingefügt | G 1987 300 |
 | § 17 | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
+| § 17 Abs. 1 | 15.10.2019 | 01.01.2020 | geändert | G 2019-046 |
+| § 17 Abs. 2 | 15.10.2019 | 01.01.2020 | aufgehoben | G 2019-046 |
 | § 18 | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
+| § 18 Abs. 1 | 15.10.2019 | 01.01.2020 | geändert | G 2019-046 |
 | § 19 | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
 | § 19 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | G 2006 400 |
 | § 19 Abs. 3 | 04.04.2006 | 01.05.2006 | geändert | G 2006 56 |
@@ -409,6 +418,8 @@ G 1986 262
 | § 23 | 22.11.2002 | 01.01.2003 | eingefügt | G 2002 541 |
 | § 23a | 07.12.1999 | 01.01.2000 | eingefügt | G 1999 338 |
 | § 23b | 07.12.1999 | 01.01.2000 | eingefügt | G 1999 338 |
+| § 23b | 15.10.2019 | 01.01.2020 | Titel geändert | G 2019-046 |
+| § 23b Abs. 1 | 15.10.2019 | 01.01.2020 | geändert | G 2019-046 |
 | § 24 | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
 | § 25 | 07.12.1999 | 01.01.2000 | aufgehoben | G 1999 338 |
 | § 26 | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
@@ -416,6 +427,7 @@ G 1986 262
 | § 26a Abs. 1 | 22.11.2002 | 01.01.2003 | geändert | G 2002 541 |
 | § 26b | 07.12.1999 | 01.01.2000 | eingefügt | G 1999 338 |
 | § 26c | 07.12.1999 | 01.01.2000 | eingefügt | G 1999 338 |
+| § 26c Abs. 1 | 15.10.2019 | 01.01.2020 | geändert | G 2019-046 |
 | § 26d | 07.12.1999 | 01.01.2000 | eingefügt | G 1999 338 |
 | § 27 | 07.12.1999 | 01.01.2000 | aufgehoben | G 1999 338 |
 | Titel 8 | 05.02.1999 | 01.03.1999 | eingefügt | G 1999 17 |
@@ -524,19 +536,25 @@ G 1986 262
 | 24.01.2017 | 01.03.2017 | § 4e Abs. 1, b. | geändert | G 2017-011 |
 | 24.01.2017 | 01.03.2017 | § 4e Abs. 1, c. | geändert | G 2017-011 |
 | 23.05.2017 | 01.01.2017 | § 7 Abs. 3 | geändert | G 2017-059 |
+| 15.10.2019 | 01.01.2020 | § 17 Abs. 1 | geändert | G 2019-046 |
+| 15.10.2019 | 01.01.2020 | § 17 Abs. 2 | aufgehoben | G 2019-046 |
+| 15.10.2019 | 01.01.2020 | § 18 Abs. 1 | geändert | G 2019-046 |
+| 15.10.2019 | 01.01.2020 | § 23b | Titel geändert | G 2019-046 |
+| 15.10.2019 | 01.01.2020 | § 23b Abs. 1 | geändert | G 2019-046 |
+| 15.10.2019 | 01.01.2020 | § 26c Abs. 1 | geändert | G 2019-046 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3 | geändert | G 2019-066 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3, a. | eingefügt | G 2019-066 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3, b. | eingefügt | G 2019-066 |
 
 [^1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2 und 18 die Bezeichnung «Polizei- und Umweltschutzdepartement» durch «Militär-, Polizei- und Umweltschutzdepartement» ersetzt.
 [^4]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1, 17, 23b, 26a, 26c und 26d die Bezeichnung «Verkehrs- und Tiefbauamt» durch «Dienststelle Verkehr und Infrastruktur» ersetzt.
 [^5]: SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^6]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 1 und 27a die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^7]: SR 741.01
-[^8]: vgl. Bundesbeschluss über das Nationalstrassennetz vom 21.6.1960, SR 725.113.11.
-[^9]: vgl. Grossratsbeschluss über die Einreihung der Kantonsstrassen vom 8.9.1998, SRL Nr. 757.
-[^10]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^11]: SRL Nr. 681
-[^12]: SRL Nr. 40
-[^13]: SR 822.221
-[^14]: SR 822.222
-[^15]: G 1983 253
+[^6]: SR 741.01
+[^7]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^8]: SRL Nr. 681
+[^9]: SRL Nr. 40
+[^10]: SR 822.221
+[^11]: SR 822.222
+[^12]: G 1983 253
