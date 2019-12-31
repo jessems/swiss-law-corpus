@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.21"
 title: "Reglement über die Abfallbewirtschaftung"
 lang: "de"
-version: "2013-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.21/versions/5445/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.21/versions/6451/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32088"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Abfallbewirtschaftung
 
 (ABR)
 
-vom 20.01.1998 (Fassung in Kraft getreten am 01.07.2013)
+vom 20.01.1998 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -120,15 +120,39 @@ beschliesst:
 
 <sup>2</sup> Die Direktion kann die Bewilligung mit Auflagen oder Bedingungen für den Betrieb der Anlage und für die Dauer der Bewilligung versehen.
 
-# 3 Finanzierung
+# 3 Strafbestimmungen
 
 ###### Art. 13 …
 
 ###### Art. 14 …
 
+###### Art. 14a Pauschalbetrag der Ordnungsbussen (Art. 36a Abs. 4 ABG)
+
+<sup>1</sup> Der Pauschalbetrag der Ordnungsbusse beträgt 50 Franken für kleine isolierte Abfälle wie Zigarettenkippen, Kaugummis, Essensreste, Papier, Verpackungen, Getränkedosen, Flaschen.
+
+<sup>2</sup> Der Pauschalbetrag der Ordnungsbusse beträgt 150 Franken für eine Ansammlung von kleinen Abfällen wie Zigarettenkippen, Kaugummis, Essensreste, Papier, Verpackungen, Getränkedosen, Flaschen bis zu einem Volumen von 17 Litern.
+
+<sup>3</sup> Gemäss Artikel 24 Abs. 1 des Bundesgesetzes vom 20. Juni 2003 über das Jugendstrafrecht und Artikel 4 des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht gilt dieses Reglement nicht für Jugendliche, die das 15. Altersjahr noch nicht vollendet haben.
+
+###### Art. 14b Übertragung der Kompetenz – Grundsatz
+
+<sup>1</sup> Die Kompetenz zur Verhängung von Ordnungsbussen im Sinne des Gesetzes über die Abfallbewirtschaftung und dieses Reglements wird gemäss Beschluss über die Verhängung von Ordnungsbussen durch die Gemeinden, der sinngemäss gilt, an die Gemeinden übertragen; die besonderen Bestimmungen dieses Reglements bleiben vorbehalten.
+
+###### Art. 14c Übertragung der Kompetenz – Besondere Bestimmungen
+
+<sup>1</sup> Die Gemeindebeamtinnen und ‑beamten, die in Anwendung dieses Reglements mit der Erhebung von Ordnungsbussen beauftragt sind, tragen eine Dienstuniform oder zumindest ein Kennzeichen.
+
+<sup>2</sup> Bei der Prüfung der Gesuche der Gemeinden für eine Übertragung der Kompetenz hört die Sicherheits- und Justizdirektion die Raumplanungs-, Umwelt- und Baudirektion an, bevor sie das Gesuch an den Staatsrat weiterleitet.
+
 # 4 Schlussbestimmungen
 
 ###### Art. 15 … (gegenstandslos gewordenes Übergangsrecht)
+
+###### Art. 15a Übergangsrecht betreffend die Änderung vom 10. Dezember 2019
+
+<sup>1</sup> Die Gemeinden, die bei Inkrafttreten der Änderung vom 10. Dezember 2019 dieses Reglements über eine Kompetenzübertragung gemäss Beschluss über die Verhängung von Ordnungsbussen durch die Gemeinden verfügen, sind befugt, Ordnungsbussen nach dem Gesetz über die Abfallbewirtschaftung und diesem Reglement zu verhängen.
+
+<sup>2</sup> Die mit der Erhebung von Ordnungsbussen betrauten Beamtinnen und Beamten, welche die obligatorische Ausbildung nach Artikel 5 Abs. 2 des Beschlusses vom 20. September 1993 über die Verhängung von Ordnungsbussen durch die Gemeinden bereits besucht haben, sind von der obligatorischen Schulung befreit, bis die Übertragung der Kompetenz an die Gemeinde erneuert werden muss.
 
 ###### Art. 16 …
 
@@ -166,6 +190,11 @@ BL/AGS 1998 f 25 / d 25
 | 04.06.2013 | Art. 6 | geändert | 01.07.2013 | 2013_041 |
 | 04.06.2013 | Art. 9 | aufgehoben | 01.07.2013 | 2013_041 |
 | 04.06.2013 | Art. 16 | aufgehoben | 01.07.2013 | 2013_041 |
+| 10.12.2019 | Abschnitt 3 | geändert | 01.01.2020 | 2020_001 |
+| 10.12.2019 | Art. 14a | eingefügt | 01.01.2020 | 2020_001 |
+| 10.12.2019 | Art. 14b | eingefügt | 01.01.2020 | 2020_001 |
+| 10.12.2019 | Art. 14c | eingefügt | 01.01.2020 | 2020_001 |
+| 31.01.2020 | Art. 15a | eingefügt | 01.01.2020 | 2020_012 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -183,7 +212,12 @@ BL/AGS 1998 f 25 / d 25
 | Art. 6 | geändert | 04.06.2013 | 01.07.2013 | 2013_041 |
 | Art. 9 | geändert | 01.12.2009 | 01.01.2010 | 2009_133 |
 | Art. 9 | aufgehoben | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Abschnitt 3 | geändert | 10.12.2019 | 01.01.2020 | 2020_001 |
 | Art. 13 | aufgehoben | 15.11.1999 | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
 | Art. 14 | aufgehoben | 21.06.2011 | 01.07.2011 | 2011_061 |
+| Art. 14a | eingefügt | 10.12.2019 | 01.01.2020 | 2020_001 |
+| Art. 14b | eingefügt | 10.12.2019 | 01.01.2020 | 2020_001 |
+| Art. 14c | eingefügt | 10.12.2019 | 01.01.2020 | 2020_001 |
+| Art. 15a | eingefügt | 31.01.2020 | 01.01.2020 | 2020_012 |
 | Art. 16 | aufgehoben | 04.06.2013 | 01.07.2013 | 2013_041 |
 | Abschnitt A1 | aufgehoben | 15.11.1999 | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
