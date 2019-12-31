@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Lescha federala dals 3 d'october 1951 davart ils narcotics e las substanzas psicotropas (Lescha da narcotics, LNarc)"
 short: "LNarc"
 lang: "rm"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20180101/rm/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20180101-rm-xml.xml"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20200101/rm/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20200101-rm-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart ils narcotics e las substanzas psicotropas
 
 (Lescha da narcotics, LNarc)**[^1]**
 
-dals 3 d’october 1951 (versiun dal 1. da schaner 2018)
+dals 3 d’october 1951 (versiun dal 1. da schaner 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -485,7 +485,7 @@ Las disposiziuns generalas dal Cudesch penal[^99] vegnan applitgadas per quant c
 
 <sup>2</sup> Las disposiziuns penalas da la Lescha da dazi dals 18 da mars 2005[^104] e da l’Ordinaziun dals 29 da mars 2000[^105] tar la Lescha federala davart la taglia sin la plivalur na vegnan betg applitgadas en cas d’import, d’export u da transit nunautorisà da narcotics tenor l’artitgel 19.
 
-## 2. secziun Persecuziun penala e procedura da multas disciplinaras[^106]
+## 2. secziun Persecuziun penala[^106]
 
 ###### Art. 28[^107]
 
@@ -499,99 +499,9 @@ Las disposiziuns generalas dal Cudesch penal[^99] vegnan applitgadas per quant c
 
 Cuntravenziuns tenor ils artitgels 20 fin 22, che vegnan constatadas da l’autoritad federala cumpetenta en il sectur executiv da la Confederaziun, vegnan persequitadas e giuditgadas da l’autoritad federala. Per la procedura vala la Lescha federala dals 22 da mars 1974[^110] davart il dretg penal administrativ.
 
-###### Art. 28b[^111] Princip
+###### Art. 28b–28l[^111]
 
-<sup>1</sup> Cuntravenziuns tenor l’artitgel 19a cifra 1, commessas tras il consum da narcotics, che han effects dal tip da cannabis, pon vegnir chastiadas en ina procedura simplifitgada da multas disciplinaras (procedura da multas disciplinaras).
-
-<sup>2</sup> La multa disciplinara importa 100 francs.
-
-<sup>3</sup> La vita anteriura e las relaziuns persunalas dal delinquent na vegnan betg resguardadas.
-
-<sup>4</sup> Cun incassar la multa disciplinara vegn mess en segirezza il product che cuntegna cannabis.
-
-###### Art. 28c[^112] Excepziuns
-
-La procedura da multas disciplinaras è exclusa:
-
-- a.[^113] sch’il delinquent commetta – ultra dal consum da cannabis – a medem temp autras cuntravenziuns cunter questa u cunter autras leschas;
-- b. en cas da cuntravenziuns che n’èn betg vegnidas observadas d’in polizist d’in organ da polizia cumpetent;
-- c. en cas da cuntravenziuns da giuvenils.
-
-###### Art. 28d[^114] Organs da polizia cumpetents
-
-Ils chantuns fixeschan ils organs da polizia ch’èn cumpetents per incassar las multas disciplinaras
-
-###### Art. 28e[^115] Pajament
-
-<sup>1</sup> Il delinquent po pajar la multa immediatamain u entaifer 30 dis.
-
-<sup>2</sup> En cas d’in pajament immediat, survegn il delinquent ina quittanza.
-
-<sup>3</sup> Sch’il delinquent na paja betg immediatamain la multa, survegn el in formular cun termin da ponderaziun. Il polizist sa resalva ina copia dal formular; sch’il delinquent paja la multa entaifer il termin, vegn la copia destruida.
-
-<sup>4</sup> Il product che cuntegna cannabis mess en segirezza vala cun il pajament da la multa sco retratg.
-
-<sup>5</sup> Sch’il delinquent na paja betg la multa entaifer il termin, instradescha l’organ da polizia cumpetent la procedura ordinaria.
-
-###### Art. 28f[^116] Formulars
-
-<sup>1</sup>
-
-La quittanza per la multa disciplinara cuntegna almain las suandantas indicaziuns:
-
-- a. il num, il prenum e l’adressa dal delinquent;
-- b. la designaziun da l’organ da polizia cumpetent;
-- c. la data, las uras ed il lieu dal consum da cannabis;
-- d. il causal penal cumplenì;
-- e. l’import da la multa;
-- f. la descripziun dal product che cuntegna cannabis retratg;
-- g. il lieu e la data da l’emissiun dal mandat penal;
-- h. il num e la suttascripziun dal polizist.
-
-<sup>2</sup>
-
-Il formular cun termin da ponderaziun cuntegna las suandantas indicaziuns:
-
-- a. il num, il prenum, la data da naschientscha, il lieu d’origin ed il lieu da domicil dal delinquent;
-- b. la data da la consegna dal formular;
-- c. l’infurmaziun che la procedura ordinaria vegn realisada, sche la multa na vegn betg pajada entaifer 30 dis;
-- d. la designaziun da l’organ da polizia cumpetent;
-- e. la data, las uras ed il lieu dal consum da cannabis;
-- f. il causal penal cumplenì;
-- g. l’import da la multa;
-- h. la descripziun dal product che cuntegna cannabis mess en segirezza;
-- i. il lieu e la data da l’emissiun dal mandat penal;
-- j. il num e la suttascripziun dal polizist.
-
-<sup>3</sup> Ensemen cun il formular che cuntegna il termin da ponderaziun sto vegnir consegnà in cedel da pajament.
-
-###### Art. 28g[^117] Custs
-
-En la procedura da multas disciplinaras na dastgan betg vegnir incassads custs.
-
-###### Art. 28h[^118] Vigur
-
-Cun pajar la multa va quella en vigur legala cun resalva da l’artitgel 28*k*.
-
-###### Art. 28i[^119] Delinquent senza domicil en Svizra
-
-Sch’in delinquent che n’ha betg domicil en Svizra na paja betg immediat la multa, sto el deponer l’import u prestar in’autra garanzia adequata.[^120]
-
-###### Art. 28j[^121] Refusa da la procedura da multas disciplinaras
-
-<sup>1</sup> Ils organs da polizia èn obligads da communitgar al delinquent ch’el possia refusar la procedura da multas disciplinaras.
-
-<sup>2</sup> Sch’il delinquent refusa la procedura, vegnan applitgads il dretg penal ordinari e las prescripziuns da procedura dal Cudesch da procedura penala[^122].
-
-###### Art. 28k[^123] Multas disciplinaras e procedura ordinaria
-
-Sche la dretgira constatescha – sin infurmaziun dal delinquent – che l’artitgel 28c n’è betg vegnì resguardà, annullescha ella la multa disciplinara e realisescha la procedura ordinaria.
-
-###### Art. 28l[^124] Multa en la procedura ordinaria
-
-Ina multa disciplinara po er vegnir incassada en la procedura penala ordinaria.
-
-# 5. chapitel[^125] Incumbensas dals chantuns e da la Confederaziun
+# 5. chapitel[^112] Incumbensas dals chantuns e da la Confederaziun
 
 ## 1. secziun Incumbensas da la Confederaziun
 
@@ -603,7 +513,7 @@ Ina multa disciplinara po er vegnir incassada en la procedura penala ordinaria.
 
 <sup>3</sup> La Confederaziun ed ils chantuns collavuran per ademplir lur incumbensas tenor questa lescha, coordinond lur mesiras. Ella ed els pon integrar ulteriuras organisaziuns pertutgadas.
 
-<sup>4</sup> Il Cussegl federal nominescha ina cumissiun spezialisada[^126] che al cusseglia en dumondas da la problematica da la dependenza.
+<sup>4</sup> Il Cussegl federal nominescha ina cumissiun spezialisada[^113] che al cusseglia en dumondas da la problematica da la dependenza.
 
 ###### Art. 29a
 
@@ -617,7 +527,7 @@ Ina multa disciplinara po er vegnir incassada en la procedura penala ordinaria.
 
 ###### Art. 29b
 
-<sup>1</sup> En il sectur dal cumbat cunter il commerzi illegal cun narcotics ademplescha l’Uffizi federal da polizia las incumbensas d’in center naziunal d’analisa, da coordinaziun e d’inquisiziun tenor la Lescha federala dals 7 d’october 1994[^127] davart ils Posts centrals da Polizia criminala federala.
+<sup>1</sup> En il sectur dal cumbat cunter il commerzi illegal cun narcotics ademplescha l’Uffizi federal da polizia las incumbensas d’in center naziunal d’analisa, da coordinaziun e d’inquisiziun tenor la Lescha federala dals 7 d’october 1994[^114] davart ils Posts centrals da Polizia criminala federala.
 
 <sup>2</sup>
 
@@ -628,7 +538,7 @@ El ha las suandantas incumbensas:
 - c.
   procurar per il contact cun:
   - 1. ils posts da servetsch correspundents da l’administraziun federala (Uffizi federal da sanadad publica, Direcziun generala da duana);
-  - 2.[^128] la Posta svizra,
+  - 2.[^115] la Posta svizra,
   - 3. il Servetsch per incumbensas spezialas (DFGP);
   - 4. las autoritads da polizia dals chantuns;
   - 5. ils posts centrals dals auters pajais;
@@ -636,7 +546,7 @@ El ha las suandantas incumbensas:
 
 <sup>3</sup> Ils organs da duana ed il corp da guardias da cunfin annunzian cuntravenziuns cunter questa lescha a l’Uffizi federal da polizia, per che quel infurmeschia las autoritads estras ed internaziunalas; els infurmeschan er ils chantuns.
 
-<sup>4</sup> Per la retschertga da cumprovas en connex cun l’assistenza giudiziala internaziunala en chaussas penalas concernent ils narcotics èn applitgablas las disposiziuns correspundentas dal Cudesch da procedura penala dals 5 d’october 2007[^129].
+<sup>4</sup> Per la retschertga da cumprovas en connex cun l’assistenza giudiziala internaziunala en chaussas penalas concernent ils narcotics èn applitgablas las disposiziuns correspundentas dal Cudesch da procedura penala dals 5 d’october 2007[^116].
 
 ###### Art. 29c
 
@@ -669,11 +579,11 @@ Ils chantuns decreteschan las prescripziuns ch’èn necessarias per exequir il 
 
 <sup>1</sup> Las regenzas chantunalas infurmeschan regularmain il Cussegl federal davart l’execuziun da questa lescha e davart las observaziuns ch’ellas han fatg en quest connex e mettan a disposiziun las datas necessarias (art. 29*c* al. 2).
 
-<sup>2</sup> Tenor las disposiziuns da la Lescha federala dals 7 d’october 1994[^130] davart ils Posts centrals da polizia criminala federala han ils chantuns da communitgar a temp a l’Uffizi federal da polizia mintga persecuziun penala ch’è vegnida introducida pervia d’ina cuntravenziun cunter questa lescha. Las infurmaziuns correspundentas vegnan da princip tramessas sin via electronica u endatadas directamain en ils sistems d’elavuraziun da datas da l’Uffizi federal da polizia. Il Cussegl federal regla ils detagls.
+<sup>2</sup> Tenor las disposiziuns da la Lescha federala dals 7 d’october 1994[^117] davart ils Posts centrals da polizia criminala federala han ils chantuns da communitgar a temp a l’Uffizi federal da polizia mintga persecuziun penala ch’è vegnida introducida pervia d’ina cuntravenziun cunter questa lescha. Las infurmaziuns correspundentas vegnan da princip tramessas sin via electronica u endatadas directamain en ils sistems d’elavuraziun da datas da l’Uffizi federal da polizia. Il Cussegl federal regla ils detagls.
 
 # 6. chapitel Disposiziuns finalas
 
-###### Art. 30[^131]
+###### Art. 30[^118]
 
 <sup>1</sup> Il Cussegl federal decretescha las disposiziuns executivas ch’èn necessarias per l’execuziun.
 
@@ -681,19 +591,19 @@ Ils chantuns decreteschan las prescripziuns ch’èn necessarias per exequir il 
 
 <sup>3</sup> Concedind permissiuns ad organisaziuns, ad instituziuns ed ad autoritads en il senn da l’artitgel 14*a* fixescha el – en il cas singul – las cumpetenzas, las premissas pli detagliadas per exequir quellas sco er la moda e maniera da las controllas. Sche necessari, po el decretar prescripziuns che divergeschan da la lescha, cur ch’el regla las controllas.
 
-###### Art. 31–34[^132]
+###### Art. 31–34[^119]
 
-###### Art. 35[^133]
+###### Art. 35[^120]
 
-###### Art. 36[^134]
+###### Art. 36[^121]
 
 ###### Art. 37
 
 <sup>1</sup> Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
-<sup>2</sup> Sin quest termin vegnan abolidas la Lescha federala dals 2 october 1924[^135] concernent ils narcotics sco er las disposiziuns da leschas e d’ordinaziuns federalas e chantunalas che stattan en cuntradicziun cun questa lescha.
+<sup>2</sup> Sin quest termin vegnan abolidas la Lescha federala dals 2 october 1924[^122] concernent ils narcotics sco er las disposiziuns da leschas e d’ordinaziuns federalas e chantunalas che stattan en cuntradicziun cun questa lescha.
 
-Data da l’entrada en vigur: 1. da zercladur 1952[^136]
+Data da l’entrada en vigur: 1. da zercladur 1952[^123]
 
 [^1]: Versiun dal titel tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da fan. 1996 (AS 1996 1677; BBl 1994 III 1273).
 [^2]: SR 101
@@ -800,34 +710,21 @@ Data da l’entrada en vigur: 1. da zercladur 1952[^136]
 [^103]: Versiun tenor la cifra II 4 da l’agiunta da la L da victualias dals 20 da zer. 2014, en vigur dapi il 1. da matg 2017 (AS 2017 249; BBl 2011 5571).
 [^104]: SR 631.0
 [^105]: [AS 2000 1347, 2001 3294 cifra II 4, 2004 5387, 2006 2353 4705 cifra II 45, 2007 1469 agiunta 4 cifra 24 6657 agiunta cifra 9. AS 2009 6743 art. 163]. Guardar oz L dals 27 da nov. 2009 davart la taglia sin la plivalur (SR 641.201).
-[^106]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
+[^106]: Integrà tras la cifra I da la LF dals 28 da sett. 2012 (AS 2013 1451; BBl 2011 8195 8221). Versiun tenor la cifra II 3 da l’agiunta da la LF dals 18 da mars 2016 davart las multas disciplinaras, en vigur dapi il 1. da schan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
 [^107]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^108]: SR 313.0
 [^109]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^110]: SR 313.0
-[^111]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^112]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^113]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl; SR 171.10).
-[^114]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^115]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^116]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^117]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^118]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^119]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^120]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl; SR 171.10).
-[^121]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^122]: SR 312.0
-[^123]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^124]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^125]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^126]: La designaziun da la cumissiun è vegnida adattada per il 1. da favr. 2019 applitgond l’art. 20 al. 2 da l’O dals 7 d’oct. 2015 davart las publicaziuns uffizialas (SR 170.512.1).
-[^127]: SR 360
-[^128]: Versiun tenor la cifra II 5 da l’agiunta da la L da posta dals 17 da dec. 2010, en vigur dapi il 1. d’oct. 2012 (AS 2012 4993; BBl 2009 5181).
-[^129]: SR 312.0
-[^130]: SR 360
-[^131]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^132]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^133]: Abolì tras la cifra I da la LF dals 20 da mars 1975, cun effect dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^134]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^135]: [BS 4 434]
-[^136]: COCF dals 4 da mars 1952.
+[^111]: Integrà tras la cifra I da la LF dals 28 da sett. 2012 (AS 2013 1451; BBl 2011 8195 8221). Abolì tras la cifra II 3 da l’agiunta da la LF dals 18 da mars 2016 davart las multas disciplinaras, cun effect dapi il 1. da schan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^112]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^113]: La designaziun da la cumissiun è vegnida adattada per il 1. da favr. 2019 applitgond l’art. 20 al. 2 da l’O dals 7 d’oct. 2015 davart las publicaziuns uffizialas (SR 170.512.1).
+[^114]: SR 360
+[^115]: Versiun tenor la cifra II 5 da l’agiunta da la L da posta dals 17 da dec. 2010, en vigur dapi il 1. d’oct. 2012 (AS 2012 4993; BBl 2009 5181).
+[^116]: SR 312.0
+[^117]: SR 360
+[^118]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^119]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^120]: Abolì tras la cifra I da la LF dals 20 da mars 1975, cun effect dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^121]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^122]: [BS 4 434]
+[^123]: COCF dals 4 da mars 1952.
