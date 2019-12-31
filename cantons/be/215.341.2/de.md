@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/120659/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/120663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 215.341.2
 
 Kantonale Geoinformationsverordnung (KGeolV)
-vom 11.11.2015 (Stand 01.01.2019)
+vom 11.11.2015 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 10 Absatz 2, Artikel 11 Absatz 4, Artikel 12 Absatz 1, Artikel
@@ -459,7 +459,7 @@ Prüfdienste.
 Art. 26
 Aufbau und Betrieb
 1
-Das Amt für Geoinformation baut die Geodienste nach Artikel 25 auf und betreibt sie.
+Das Amt für Geoinformation baut die Geodienste nach Artikel 25 auf und be treibt sie.
 2
 
 Die zuständigen Stellen nach Artikel 6 KGeoIG und die kantonalen Fachstellen nach Artikel 7 KGeoIG können in Absprache mit dem Amt für Geoinformation zusätzliche fachspezifische Geodienste aufbauen und betreiben.
@@ -609,15 +609,27 @@ Beschluss
 21.11.2018
 21.11.2018
 21.11.2018
+16.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 
 Inkrafttreten
 01.01.2016
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 2
 Anhang 1
 Anhang 2
 Anhang 3
@@ -627,12 +639,20 @@ Erstfassung
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 15-95
 18-098
 18-098
 18-098
+19-081
+19-069
+19-069
+19-069
 
 13
 
@@ -642,23 +662,39 @@ BAG-Fundstelle
 Element
 Erlass
 Anhang 1
+Anhang 1
 Anhang 2
+Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 
 Beschluss
 11.11.2015
 21.11.2018
+23.10.2019
 21.11.2018
+16.10.2019
+23.10.2019
 21.11.2018
+23.10.2019
 
 Inkrafttreten
 01.01.2016
 01.01.2019
+01.01.2020
 01.01.2019
+01.01.2020
+01.01.2020
 01.01.2019
+01.01.2020
 
 Änderung
 Erstfassung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -666,15 +702,19 @@ Inhalt geändert
 BAG-Fundstelle
 15-95
 18-098
+19-069
 18-098
+19-081
+19-069
 18-098
+19-069
 
 1
 
 215.341.2-A1
 
 Anhang 1 zu Artikel 2 Absatz 1
-(Stand 01.01.2019)
+(Stand 01.01.2020)
 
 23
 26
@@ -1132,11 +1172,10 @@ A
 
 81B
 
-Schutz vor Naturereignissen: Standorte der Messstationen für Frühwarndienste Naturgefahren
+Schutz vor Naturereignissen: Standorte der Messstati- BSG 921.111 Art. 38
+onen für Frühwarndienste Naturgefahren
 
-BSG 921.111 Art. 38
-
-KAWA
+AWN
 
 A
 
@@ -1148,7 +1187,7 @@ A
 Schutz vor Naturereignissen: Schutzbautenkataster
 Einschränkungen für die Binnenschifffahrt
 
-KAWA
+AWN
 SVSA
 
 A
@@ -1355,37 +1394,6 @@ Strassen
 
 144A
 144B
-145A
-
-Lärmempfindlichkeitsstufen (in kantonalen Nutzungszonen)
-
-145B
-
-Lärmempfindlichkeitsstufen (in regionalen Nutzungszonen)
-
-145C
-
-Lärmempfindlichkeitsstufen (in kommunalen Nutzungszonen)
-
-151
-..
-153
-
-Rebbaukataster
-…
-Landwirtschaftliche Kulturflächen
-
-154
-
-Gebietsüberwachung Schadorganismen
-
-..
-157
-159A
-
-…
-Statische Waldgrenzen
-Kantonale Waldabstandslinien (kantonale WaldBaulinien)
 
 Georeferenzdaten
 
@@ -1444,6 +1452,46 @@ A
 
 
 
+
+145A
+
+Lärmempfindlichkeitsstufen (in kantonalen Nutzungszonen)
+
+145B
+
+Lärmempfindlichkeitsstufen (in regionalen Nutzungszonen)
+
+145C
+
+Lärmempfindlichkeitsstufen (in kommunalen Nutzungszonen)
+
+151
+..
+153
+
+Rebbaukataster
+…
+Landwirtschaftliche Kulturflächen
+
+154
+
+Gebietsüberwachung Schadorganismen
+
+..
+157
+159A
+
+…
+Statische Waldgrenzen
+BSG 921.111 Art. 1, 2
+Kantonale Waldabstandslinien (kantonale Wald-Bauli- BSG 721.0 Art. 57 Abs. 2
+nien)
+BSG 921.111 Art. 34a
+
+BSG 910.1 Art. 43
+BSG 152.221.111 Art. 8
+BSG 910.1 Art. 22
+BSG 910.112 Art. 21-26a
 
 TBA
 
@@ -1518,11 +1566,6 @@ A
 
 
 
-BSG 910.1 Art. 43
-BSG 152.221.111 Art. 8
-BSG 910.1 Art. 22
-BSG 910.112 Art. 21-26a
-
 LANAT
 
 A
@@ -1535,20 +1578,16 @@ A
 
 
 
-BSG 921.111 Art. 1, 2
-BSG 721.0 Art. 57 Abs. 2
-BSG 921.111 Art. 34a
+A
+A
 
-KAWA
+
+
+
+AWN
 AGR
 
-A
-A
-
-
-
-
-KAWA
+AWN
 
 
 
@@ -1565,8 +1604,7 @@ Pärke von nationaler Bedeutung
 
 Kantonales Inventar der Kulturgüter von regionaler
 Bedeutung
-Kantonales Inventar der Kulturgüter von lokaler
-Bedeutung
+Kantonales Inventar der Kulturgüter von lokaler Bedeutung
 Kantonales Inventar der Trockenwiesen und -weiden
 von nationaler, regionaler und lokaler Bedeutung
 Gewässerraum (in kantonalen Nutzungszonen)
@@ -1606,7 +1644,7 @@ Georeferenzdaten
 172
 174
 
-KAWA
+AWN
 
 
 
@@ -1616,7 +1654,7 @@ A
 
 
 
-KAWA
+AWN
 
 
 
@@ -1626,10 +1664,10 @@ A
 
 
 
-KAWA
-KAWA
-KAWA
-KAWA
+AWN
+AWN
+AWN
+AWN
 LANAT
 
 A
@@ -1667,7 +1705,7 @@ A
 
 
 
-KAWA
+AWN
 Gemeinde
 
 A
@@ -1748,7 +1786,7 @@ Fachstelle 2)
 167
 168
 
-Regionale Waldabstandslinien (regionale WaldBaulinien)
+Regionale Waldabstandslinien (regionale Wald-Baulinien)
 Kommunale Waldabstandslinien (kommunale WaldBaulinien)
 Waldreservate
 Forstliche Planung (Standortskarten)
@@ -1783,21 +1821,26 @@ AK
 
 AGR
 
+Planung der Revitalisierung von Gewässern
+
 192
 
-Planung und Berichterstattung der Sanierung Wasserkraft
+Planung und Berichterstattung der Sanierung Wasser- BSG 152.221.191 Art. 10
+kraft
 Stauanlagen unter kantonaler Aufsicht
-Ruhezonen für Wildtiere (inkl. Routennetz) (Kantonale
+BSG 152.221.191 Art. 10
+Ruhezonen für Wildtiere (inkl. Routennetz) (Kantonale BSG 922.63 Art. 2 und 3
 Wildschutzgebiete)
+BSG 152.221.111 Art. 8
 Nutzungseinschränkungen bei belasteten Böden
+BSG 721.0 Art. 57
+BSG 822.1 Art. 30
+Lage und angrenzende Bereiche gemäss Störfallver- BSG 820.131 Art. 1
+ordnung
 
-194
-195
 199
 210
 
-Lage und angrenzende Bereiche gemäss Störfallverordnung
-
 
 
 AWA
@@ -1806,20 +1849,11 @@ A
 
 
 
-BSG 152.221.191 Art. 10
-
 AWA
 
 A
 
 
-
-BSG 152.221.191 Art. 10
-BSG 922.63 Art. 2 und 3
-BSG 152.221.111 Art. 8
-BSG 721.0 Art. 57
-BSG 822.1 Art. 30
-BSG 820.131 Art. 1
 
 AWA
 LANAT
@@ -1840,17 +1874,9 @@ AWA
 
 KL
 
-1)
-
-nach Artikel 6 des Kantonalen Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG; BSG 215.341)
-
-2)
-
-nach Artikel 7 des Kantonalen Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG; BSG 215.341)
-
-3)
-
-nach Artikel 13 der Verordnung vom 18. Dezember 2002 über das Grundstückdateninformationssystem (GRUDIS-Verordnung; BSG 215.341)
+1) nach Artikel 6 des Kantonalen Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG; BSG 215.341)
+2) nach Artikel 7 des Kantonalen Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG; BSG 215.341)
+3) nach Artikel 13 der Verordnung vom 18. Dezember 2002 über das Grundstückdateninformationssystem (GRUDIS-Verordnung; BSG 215.341)
 
 ÖREB Kataster
 
@@ -1868,7 +1894,10 @@ Gemeinde
 
 Downloaddienst
 
-Planung der Revitalisierung von Gewässern
+191
+
+194
+195
 
 BSG 721.0 Art. 57 Abs. 2
 BSG 721.1 Art. 109 Abs. 3
@@ -1878,16 +1907,14 @@ BSG 152.221.191 Art. 10
 
 Zugangsberechtigungsstufe
 
-191
+Gewässerraum (in kommunalen Nutzungszonen)
 
 Kantonale
 Fachstelle 2)
 
-Gewässerraum (in kommunalen Nutzungszonen)
+190C
 
 Zuständige Stelle 1)
-
-190C
 
 Rechtsgrundlagen
 Kanton
@@ -1905,13 +1932,7 @@ Identifikator
 215.341.2-A2
 
 Anhang 2 zu Artikel 2 Absatz 2
-(Stand 01.01.2019)
-
-BSG 721.0 Art. 11 Abs. 4
-BSG 767.1 Art. 3 Abs. 3, Art. 8
-BSG 767.25 Art. 9
-
-AGG
+(Stand 01.01.2020)
 
 2-BE
 3-BE
@@ -1919,23 +1940,11 @@ AGG
 Übersichtsplan (amtliche Vermessung BE)
 Leitungskataster
 
-BSG 215.341 Art. 69
-BSG 215.341 Art. 49-51
-BSG 215.341.5
-
-AGI
-Gemeinde
-
 …
 …
 …
 …
 8-BE
-
-BSG 762.415 Art. 4
-
-AÖV
-
 …
 10-BE
 11-BE
@@ -1960,6 +1969,31 @@ Regionale Wasserversorgungsplanung
 Wasserversorgungsgebiete
 Abwasserreinigungsanlagenkataster
 
+17-BE
+18-BE
+19-BE
+20-BE
+21-BE
+22-BE
+
+Sachplan Siedlungsentwässerung (VOKOS)
+Ökomorphologie Oberflächengewässer
+Zulässigkeit Erdwärmesonden
+Tankkataster
+Industrie- und Gewerbekataster
+Abfallplanung (Sachplan Abfall)
+
+BSG 215.341 Art. 69
+BSG 215.341 Art. 49-51
+BSG 215.341.5
+
+AGI
+Gemeinde
+
+BSG 762.415 Art. 4
+
+AÖV
+
 BSG 741.1 Art. 10
 BSG 766.11
 BSG 741.1 Art. 6
@@ -1977,20 +2011,6 @@ AWA
 Gemeinde
 AWA
 
-17-BE
-18-BE
-19-BE
-20-BE
-21-BE
-22-BE
-
-Sachplan Siedlungsentwässerung (VOKOS)
-Ökomorphologie Oberflächengewässer
-Zulässigkeit Erdwärmesonden
-Tankkataster
-Industrie- und Gewerbekataster
-Abfallplanung (Sachplan Abfall)
-
 BSG 821.0 Art. 8
 BSG 821.0 Art. 8 Abs. 2, Art. 20
 BSG 752.41 Art. 41
@@ -2006,6 +2026,9 @@ AWA
 AWA
 Gemeinde
 AWA
+
+
+AGI
 
 AUE
 
@@ -2059,21 +2082,23 @@ GRUDIS 3)
 ÖREB- Kataster
 
 Georeferenzdaten
-
 
-AGI
+Kantonale
+Fachstelle 2)
+
+AGG
 
 Downloaddienst
 
-Gesteigerter Gemeingebrauch und Sondernutzung für Einrichtungen der Schifffahrt und des Wassersports
+Gesteigerter Gemeingebrauch und Sondernutzung für Einrichtun- BSG 721.0 Art. 11 Abs. 4
+gen der Schifffahrt und des Wassersports
+BSG 767.1 Art. 3 Abs. 3, Art. 8
+BSG 767.25 Art. 9
 
 Zugangsberechti
 gungsstufe
 
 1-BE
-
-Kantonale
-Fachstelle 2)
 
 Zuständige Stelle 1)
 
@@ -2527,6 +2552,19 @@ A
 
 72-BE
 73-BE
+
+BSG 941.11 Art. 3
+BSG 923.111 Art. 11, 11a
+
+BECO
+BECO
+
+A
+A
+
+
+
+
 74-BE
 …
 76-BE
@@ -2534,23 +2572,17 @@ A
 78-BE
 
 Regionen der Eichämter
-Gewerblich genutzte Raftingstrecken
+Einschränkungen für sportliche Aktivitäten auf bernischen Gewässern
 Waldnaturinventar (WNI)
 …
 Waldstrassenplan
 Revierorganisation
 Samenerntebestände
 
-BSG 941.11 Art. 3
-BSG 923.111 Art. 11
 BSG 426.11 Art. 15 Abs. 3 Bst. h, l
 
-BECO
-BECO
-KAWA
+AWN
 
-A
-A
 A
 
 BSG 921.111 Art. 32
@@ -2558,16 +2590,14 @@ BSG 921.111 Art. 52 Abs. 2 Bst. b
 BSG 921.11 Art. 11
 BSG 921.111 Art. 16 Abs. 2
 
-KAWA
-KAWA
-KAWA
+AWN
+AWN
+AWN
 
 A
 A
 A
 
-
-
 
 
 
@@ -2589,8 +2619,8 @@ Vegetation der Hochmoore
 BSG 921.11 Art. 41
 BSG 921.111 Art. 20 Abs. 2
 
-KAWA
-KAWA
+AWN
+AWN
 
 B
 A
@@ -2708,8 +2738,6 @@ A
 
 
 
-BSG 916.141.1 Art. 1, 2
-
 LANAT
 
 A
@@ -2816,72 +2844,14 @@ A
 
 102-BE
 
-AUE
-
-A
-
-
-
-103-BE
-
-Öffentlich-rechtliche Sicherung der Durchleitungsrechte für
-Energienetze
+Öffentlich-rechtliche Sicherung der Durchleitungsrechte für Ener- BSG 741.1 Art. 21
+gienetze
 Kantonales hydrometrisches Messstellennetz
-
-AWA
-
-A
-
-
-
-104-BE
-105-BE
-
-Seegrund-Tiefenkarten
-Lebensraum Quellen
-
-AWA
-AWA
-
-A
-A
-
-
-
-
-AWA
-
-B
-
-AWA
-
-B
-
-Bezeichnung
-
-96-BE
-
-Pacht- und Patentgewässer
-
-97-BE
-
-106-BE
-107-BE
-108-BE
-109-BE
-110-BE
-111-BE
-112-BE
-
-BSG 916.141.111 Art. 1, 2
-BSG 922.11 Art. 3
-BSG 922.111 Art. 1
-
-BSG 741.1 Art. 21
-
 BSG 751.11 Art. 44
 BSG 752.41 Art. 39, 41
+Seegrund-Tiefenkarten
 BSG 821.0 Art. 20
+Lebensraum Quellen
 BSG 821.0 Art. 8 Abs. 2, Art. 20
 BSG 821.1 Art. 8
 Gewässerschutzbewilligungen für Erdwärmesonden
@@ -2902,13 +2872,62 @@ BSG 862.51 Art. 1 ff.
 Leistungsangebote für Pflege-, Betreuungs- und Bildungsbedarf BSG 860.1 Art. 59 - 60a, Art. 68
 bei Kindern und Jugendlichen bei der GEF
 BSG 862.51 Art. 1 ff.
-Subventionierte Kindertagesstätten (Kitas) beim SOA
-BSG 152.221.121 Art. 12
-BSG 860.113 Art. 6
+
+AUE
+
+Bezeichnung
+
+96-BE
+
+Pacht- und Patentgewässer
+
+97-BE
+
+103-BE
+104-BE
+105-BE
+106-BE
+107-BE
+108-BE
+109-BE
+110-BE
+111-BE
+
+BSG 916.141.1 Art. 1, 2
+BSG 916.141.111 Art. 1, 2
+BSG 922.11 Art. 3
+BSG 922.111 Art. 1
 
 Planungsregion bzw.
 Regionalkonferenz
 Gemeinde
+
+A
+
+
+
+AWA
+
+A
+
+
+
+AWA
+AWA
+
+A
+A
+
+
+
+
+AWA
+
+B
+
+AWA
+
+B
 
 Gemeinde
 
@@ -2929,17 +2948,11 @@ A
 
 
 
+A
+
+
+
 ALBA
-
-A
-
-
-
-SOA
-
-A
-
-
 
 GRUDIS 3)
 
@@ -2974,26 +2987,11 @@ Kanton
 
 5
 
-117-BE
-118-BE
-119-BE
-120-BE
-121-BE
-122-BE
-123-BE
-124-BE
-125-BE
-1)
+
 
-nach Artikel 6 des Kantonalen Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG; BSG 215.341)
-
-2)
-
-nach Artikel 7 des Kantonalen Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG; BSG 215.341)
-
-3)
-
-nach Artikel 13 der Verordnung vom 18. Dezember 2002 über das Grundstückdateninformationssystem (GRUDIS-Verordnung; BSG 215.321.5)
+A
+A
+A
 
 
 
@@ -3045,28 +3043,33 @@ A
 
 
 
-ÖREB- Kataster
+116-BE
+117-BE
+118-BE
+119-BE
+120-BE
+121-BE
+122-BE
+123-BE
+124-BE
+125-BE
+
+1) nach Artikel 6 des Kantonalen Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG; BSG 215.341)
+2) nach Artikel 7 des Kantonalen Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG; BSG 215.341)
+3) nach Artikel 13 der Verordnung vom 18. Dezember 2002 über das Grundstückdateninformationssystem (GRUDIS-Verordnung; BSG 215.321.5)
+
+GRUDIS 3)
+
+Downloaddienst
 
 A
-A
-A
-
-Kantonale
-Fachstelle 2)
 
 SOA
 SOA
 AGR
 
-GRUDIS 3)
-
-Georeferenzdaten
-
-Zuständige Stelle 1)
-
-Rechtsgrundlagen
-Kanton
-
+BSG 152.221.121 Art. 12
+BSG 860.113 Art. 6
 BSG 860.1 Art. 12
 BSG 860.1 Art. 12
 BSG 721.0 Art. 8a, 8b
@@ -3090,23 +3093,24 @@ BSG 152.221.131 Art. 13
 BSG 213.223 Art. 8 - 14
 Sachplan Biodiversität
 BSG 721.0 Art. 57, 99
-Landwirtschaftliche Strukturverbesserungen Hochbau und
-BSG 910.1 Art. 30 ff., Art. 43 Abs. 1, Art. 51 Abs. 2 Bst. e
-Tiefbau
+Landwirtschaftliche Strukturverbesserungen Hochbau und TiefBSG 910.1 Art. 30 ff., Art. 43 Abs. 1, Art. 51 Abs. 2 Bst. e
+bau
 BSG 910.113 Art. 10 Abs. 1
 Hydrologische Pufferzonen
 BSG 426.112 Art. 2 Abs. 2 Art. 4 Abs. 1
 
-Downloaddienst
+ÖREB- Kataster
 
-116-BE
+SOA
 
 Kommunale und regionale Sozialdienste
 BIAS-Perimeter
 Kulturland
 
-Zugangsberechti
-gungsstufe
+Kantonale
+Fachstelle 2)
+
+Subventionierte Kindertagesstätten (Kitas) beim SOA
 
 113-BE
 114-BE
@@ -3114,9 +3118,20 @@ gungsstufe
 
 Bezeichnung
 
-215.341.2-A2
+112-BE
 
 Identifikator
+
+Zugangsberechti
+gungsstufe
+
+Zuständige Stelle 1)
+
+Georeferenzdaten
+
+215.341.2-A2
+Rechtsgrundlagen
+Kanton
 
 6
 
@@ -3125,7 +3140,7 @@ Identifikator
 215.341.2-A3
 
 Anhang 3 zu Artikel 2 Absatz 3
-(Stand 01.01.2019)
+(Stand 01.01.2020)
 Katalog weiterer Geodaten von kantonaler Bedeutung
 Zugangsberechtigungsstufe
 
@@ -3195,12 +3210,9 @@ A
 
 
 AGR
-AGR
 
 A
-A
 
-
 
 
 Identifikator
@@ -3228,8 +3240,7 @@ Windgeschwindigkeit
 Oberingenieurkreise und Strasseninspektorate
 Schulinspektoratsregionen
 Regionen der Berufsberatungs- und Informationszentren
-Öffentliche Volksschulen (SchulOrganisationseinheiten, Standorte) und beteiligte
-Gemeinden
+Öffentliche Volksschulen (Schul-Organisationseinheiten, Standorte) und beteiligte Gemeinden
 Verkehrslagenotenpläne
 Durchschnittliches Reineinkommen und Reinvermögen pro Gemeinde
 Steueranlagen pro Gemeinde
@@ -3239,10 +3250,8 @@ Kaminfegerkreise
 Zuständigkeitsgebiete der Feuerwehr
 …
 Raumplanungsregionen
-Übersichtszonenplan
 
 10-ANH3-BE
-
 11-ANH3-BE
 12-ANH3-BE
 13-ANH3-BE
@@ -3252,7 +3261,6 @@ Raumplanungsregionen
 17-ANH3-BE
 …
 19-ANH3-BE
-20-ANH3-BE
 
 2
 
@@ -3261,37 +3269,53 @@ Identifikator
 
 Bezeichnung
 
-Zuständige Stelle des Kantons Bern
-
+20-ANH3-BE
 21-ANH3-BE
 
+Übersichtszonenplan
+AGR
 Administrative Einteilung der Betreibungs- und
+Betreibungs- und Konkursämter
 Konkursämter und deren Dienststellen
 …
 …
 …
-Administrative Einteilung der Grundbuchämter und
-derer Dienststellen
+Administrative Einteilung der Grundbuchämter und de- GBA
+rer Dienststellen
 …
 Regionale Jugendanwaltschaften
+Generalstaatsanwaltschaft
 Regionalgerichte
+Obergericht
 Regionale Zwangsmassnahmengerichte
+Obergericht
 Regionale Schlichtungsbehörden
+Obergericht
 Regionale Staatsanwaltschaften
+Generalstaatsanwaltschaft
 Wahl- und Stimmkreise
+ARP
 RAV-Kreise
+BECO
 Fischereiaufsichtskreise
+LANAT
 Waldabteilungen
+AWN
 Naturschutzaufsichtskreise
+LANAT
 Wildhüteraufsichtskreise
+LANAT
 LiDAR-Daten (Laser Scanning)
+AGI
 Übersicht der administrativen Einteilungen
-Topoklimatisches Saisonalitäts-Monitoring (BernClim)
+AGI
+Topoklimatisches Saisonalitäts-Monitoring (BernClim) AGI
 Linien des öffentlichen Verkehrs
+AÖV
 Tarifverbundzonen öffentlicher Verkehr
+AÖV
 Regionale Verkehrskonferenzen (RVK)
-Nicht eidgenössisch konzessionierte Seilbahnen und
-Skilifte
+AÖV
 
 …
 …
@@ -3315,44 +3339,23 @@ Skilifte
 41-ANH3-BE
 42-ANH3-BE
 43-ANH3-BE
-44-ANH3-BE
+
+Zuständige Stelle des Kantons Bern
 
 Zugangsberechtigungsstufe
 
 Downloaddienst
 
-Betreibungs- und Konkursämter
+A
+A
+
+
+
 
 A
 
 
 
-GBA
-
-A
-
-
-
-Generalstaatsanwaltschaft
-Obergericht
-Obergericht
-Obergericht
-Generalstaatsanwaltschaft
-ARP
-BECO
-LANAT
-KAWA
-LANAT
-LANAT
-AGI
-AGI
-AGI
-AÖV
-AÖV
-AÖV
-AÖV
-
-A
 A
 A
 A
@@ -3371,7 +3374,6 @@ A
 A
 A
 
-
 
 
 
@@ -3397,11 +3399,10 @@ Identifikator
 
 Bezeichnung
 
-45-ANH3-BE
-46-ANH3-BE
-47-ANH3-BE
-48-ANH3-BE
+44-ANH3-BE
 
+Nicht eidgenössisch konzessionierte Seilbahnen und AÖV
+Skilifte
 Wasserversorgungsstrategie
 AWA
 Sonderbauwerke Siedlungsentwässerung
@@ -3418,18 +3419,18 @@ AGR
 Gemeindedaten
 AGR
 Schutzwaldhinweiskarte
-KAWA
+AWN
 Waldinformation
-KAWA
+AWN
 Digitales Höhenmodell LiDAR (Rohdaten)
-KAWA
+AWN
 Digitales Oberflächenmodell LiDAR 50 cm
-KAWA
+AWN
 Digitales Terrainmodell LiDAR 50 cm
-KAWA
-DTM LiDAR Ableitung Exposition, Neigung, Relief 1 m KAWA
+AWN
+DTM LiDAR Ableitung Exposition, Neigung, Relief 1 m AWN
 Biodiversitätsförderung im Wald
-KAWA
+AWN
 Bienenstandorte und -sperrgebiete
 LANAT
 Tierstandorte
@@ -3439,6 +3440,10 @@ LANAT
 Problempflanzen
 LANAT
 
+45-ANH3-BE
+46-ANH3-BE
+47-ANH3-BE
+48-ANH3-BE
 49-ANH3-BE
 50-ANH3-BE
 51-ANH3-BE
@@ -3461,6 +3466,10 @@ Zuständige Stelle des Kantons Bern
 Zugangsberechtigungsstufe
 
 Downloaddienst
+
+A
+
+
 
 A
 B
