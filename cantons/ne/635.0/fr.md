@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "635.0"
 title: "Loi concernant la perception de droits de mutation sur les transferts immobiliers"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/60042/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11359"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant la perception de droits de mutation
 sur les transferts immobiliers (LDMI)1)
 
 Etat au
-er
-1 février 2013
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 4 avril 1990, et d'une commission
@@ -35,12 +34,11 @@ Article premier L'Etat perçoit des droits de mutation, appelés lods, sur les
 transferts immobiliers entre vifs à titre onéreux.
 
 Définition
-a) du transfert
-soumis aux
-lods
-
 Art. 22) Constitue un transfert, au sens de la présente loi, l'exécution de tout
+a) du transfert
 acte juridique ou combinaison d'actes juridiques, quelle qu'en soit la forme,
+soumis aux lods
+
 ayant pour effet de conférer la propriété à un tiers, juridiquement ou
 économiquement.
 
@@ -48,9 +46,9 @@ b) de son
 caractère
 immobilier
 
-Art. 3 Les transferts sont immobiliers lorsqu'ils ont pour objets des
-immeubles ou des droits sur des immeubles au sens du droit civil (bien-fonds,
-droits distincts et permanents immatriculés au registre foncier, mines, part de
+Art. 3 Les transferts sont immobiliers lorsqu'ils ont pour objets des immeubles
+ou des droits sur des immeubles au sens du droit civil (bien-fonds, droits
+distincts et permanents immatriculés au registre foncier, mines, part de
 copropriété d'un immeuble).
 
 Contribuable
@@ -74,25 +72,17 @@ le prix de l'ouvrage.
 
 1)
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 RLN XVI 207
-2)
-er
-Teneur selon L du 21 mars 2000 (RSN 631.0), avec effet au 1 janvier 2001
-3)
-er
-Introduit par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 janvier 2008
+2) Teneur selon L du 21 mars 2000 (RSN 631.0), avec effet au 1er janvier 2001
+3) Introduit par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
 
 1
 
 635.0
-4)
-
 Taux
 
-Art. 6 Sous réserve des exceptions prévues par la présente loi, les lods sont
+Art. 64) Sous réserve des exceptions prévues par la présente loi, les lods sont
 perçus au taux de 3,3%.
 
 Relation
@@ -105,8 +95,8 @@ l'autorité de taxation.
 La relation incombe:
 
 a) au notaire, pour les actes authentiques;
-b) au préposé à l'office des poursuites et des faillites, pour les adjudications
-en enchères publiques;
+b) au préposé à l'office des poursuites et des faillites, pour les adjudications en
+enchères publiques;
 c) au conservateur du registre foncier, pour les transferts opérés en vertu
 d'une décision judiciaire ou par convention ou réquisition sous seing privé;
 d) au préposé au registre du commerce, pour les mutations qu'il enregistre
@@ -119,10 +109,9 @@ a) dans le délai prescrit pour la réquisition de l'inscription au registre fon
 elle incombe au notaire;
 b) dans un délai de vingt jours à compter de l'adjudication, de la réquisition ou
 de la demande d'inscription, dans les autres cas.
+Lors de contrats de vente au sens de l’article 5a, la relation indique le montant
+du contrat d’entreprise.
 4
-
-Lors de contrats de vente au sens de l’article 5a, la relation indique le
-montant du contrat d’entreprise.
 
 CHAPITRE 2
 Cas particuliers
@@ -145,8 +134,8 @@ e) les attributions consécutives à la dissolution du régime matrimonial ou à
 dissolution du partenariat enregistré fédéral;
 f) les transferts entre époux, entre partenaires enregistrés au sens de la loi
 fédérale sur le partenariat, ou entre parents en ligne directe;
-g) les transferts entre partenaires enregistrés au sens de la loi cantonale sur
-le partenariat, dès que leur partenariat a duré au moins deux ans;
+g) les transferts entre partenaires enregistrés au sens de la loi cantonale sur le
+partenariat, dès que leur partenariat a duré au moins deux ans;
 
 4)
 5)
@@ -155,20 +144,15 @@ le partenariat, dès que leur partenariat a duré au moins deux ans;
 2
 
 Teneur selon L du 24 juin 1996 (FO 1996 N° 49)
-er
-Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 janvier 2008
-er
-Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1 juillet 2004, L du 31
-er
-octobre 2006 (FO 2006 N° 85) et L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1
+Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
+Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1 er juillet 2004, L du 31
+octobre 2006 (FO 2006 N° 85) et L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er
 juillet 2009
 
 635.0
 h) les transferts d'immeubles d'exploitation ou de parts d'immeubles
 d'exploitation, en cas de restructuration d'entreprises au sens des articles 8,
-quater
-alinéa 3, et 24, alinéas 3 et 3
-, de la loi fédérale du 14 décembre 1990
+alinéa 3, et 24, alinéas 3 et 3quater, de la loi fédérale du 14 décembre 1990
 sur l'harmonisation des impôts directs des cantons et des communes7). Les
 émoluments couvrant les frais occasionnés sont réservés.
 2
@@ -179,56 +163,41 @@ ans qui suivent la restructuration, l'immeuble transféré est aliéné. Les soc
 de capitaux et les sociétés coopératives suisses réunies sous direction unique
 au moment de la violation du délai de blocage répondent solidairement du
 rappel d'impôt.
-Immeubles
-nouvellement
-construits
-
-Art. 98) 1En cas d'aliénation d'un immeuble nouvellement construit et destiné
-à l'habitation, dans les quatre ans à compter de l'octroi du permis de construire
-définitif, les lods sont perçus au taux de 2,2%.
-2
-
-Un immeuble ne peut être mis qu'une seule fois au bénéfice des lods au taux
-de 2,2%, même s'il fait l'objet de plusieurs aliénations dans le délai de quatre
-ans prévu à l'alinéa précédent.
-3
-
-Si l'immeuble nouvellement construit est soumis au régime de la propriété par
-étages, les parts de copropriété aliénées dans le délai de quatre ans sont
-seules au bénéfice des lods au taux de 2,2%.
+Art. 98)
 Echanges
 
-9)
-
-1
-
-Art. 10
-En cas d'échange, les lods sont perçus au taux de 2,2% sur la
+Art. 109) 1En cas d'échange, les lods sont perçus au taux de 2,2% sur la
 valeur des immeubles échangés, et au taux de 3,3% sur la soulte éventuelle.
 2
 
 En matière agricole, viticole et forestière, les échanges de terrain ayant pour
 but d'arrondir la propriété foncière sont exonérés des lods. Toutefois, lorsque
 l'échange donne lieu à une soulte, les lods au taux de 3,3% sont dus sur celleci.
-Première
-acquisition
+Acquisition
 destinée à
 l'habitation
+principale
 
-Art. 1110) 1Si le transfert immobilier soumis aux lods a pour objet un
-immeuble destiné à l'habitation principale de l'acquéreur et qu'il constitue une
-première acquisition de ce genre dans le canton, les lods sont perçus au taux
-de 2,2%.
+Art. 1110) 1Si le transfert immobilier soumis aux lods a pour objet un immeuble
+durablement destiné à l'habitation principale de l'acquéreur, les lods sont
+perçus au taux de 2,2%.
+Le Conseil d’Etat détermine la durée minimale pour laquelle l’immeuble doit
+être affecté à l’habitation principale de l’acquéreur.
+1bis
+
 2
 
 La relation à l'autorité de taxation et l'acte authentique dressé par le notaire
 constatent que la condition prévue à l'alinéa précédent est remplie.
+Si l’immeuble n’a pas été affecté à l’habitation principale de l’acquéreur pour
+la durée fixée par le Conseil d’Etat, les lods sont perçus au taux de 3,3% sur le
+transfert visé à l’alinéa premier.
+3
+
 Acquisitions
 d'intérêt public
 
-1
-
-Art. 12 Le département désigné par le Conseil d'Etat exonère des lods les
+Art. 12 1Le département désigné par le Conseil d'Etat exonère des lods les
 acquisitions faites par les communes dans l'intérêt public et qui ne poursuivent
 aucun but lucratif.
 2
@@ -246,14 +215,11 @@ Art. 13
 7)
 
 RS 642.14
-Teneur selon L du 24 juin 1996 (FO 1996 N° 49)
-9)
-Teneur selon L du 24 juin 1996 (FO 1996 N° 49)
-10)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-11)
-er
-Abrogé par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 juillet 2009
+Abrogé par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
+9) Teneur selon L du 24 juin 1996 (FO 1996 N° 49)
+10) Teneur selon L du 24 juin 1996 (FO 1996 No 49) et L du 27 mars 2019 (FO 2019 N° 15)
+avec effet au 1er janvier 2020
+11) Abrogé par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er juillet 2009
 8)
 
 3
@@ -322,15 +288,10 @@ suisse et 99 de la loi concernant l'introduction du code civil suisse (LI-CC), d
 12)
 
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-14)
-RSN 152.130
-15)
-er
-Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
-16)
-RSN 211.1
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+14) RSN 152.130
+15) Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 er février 2013
+16) RSN 211.1
 13)
 
 4
@@ -387,52 +348,45 @@ directes
 
 Art. 2618)
 
-2. Loi concernant Art. 27 1L'article 99, alinéa 1, chiffre 1, de la loi concernant l'introduction du
+2. Loi concernant
 l'introduction du
-code civil suisse, du 22 mars 191019), est abrogé et remplacé par la disposition
 code civil
-suivante:
 suisse
 
+Art. 27 1L'article 99, alinéa 1, chiffre 1, de la loi concernant l'introduction du
+code civil suisse, du 22 mars 191019), est abrogé et remplacé par la disposition
+suivante:
 Art. 9920)
 2
 
 L'article 99 de la loi concernant l'introduction du code civil suisse, du 22 mars
-21)
-22)
-1910 , est complété par l'alinéa suivant .
-
+191021), est complété par l'alinéa suivant22).
 17)
 
-er
-
-Teneur selon L du 21 mars 2000 (RSN 631.0), avec effet au 1 janvier 2001
-er
-Abrogé par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 janvier 2008
-19)
-RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
-20)
-Texte inséré dans ladite L
+Teneur selon L du 21 mars 2000 (RSN 631.0), avec effet au 1 er janvier 2001
+Abrogé par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
+19) RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
+20) Texte inséré dans ladite L
+21) RSN 211.1
 18)
 
 5
 
 635.0
-Abrogation du
-droit antérieur
+Abrogation du droit Art. 28
+antérieur
 
-Art. 28 Sont abrogés dès l'entrée en vigueur de la présente loi:
+Sont abrogés dès l'entrée en vigueur de la présente loi:
+
 a) le code des lods, de 184223);
 b) le décret exemptant des lods le transfert des actions de sociétés anonymes
 ayant pour objet la construction d'immeubles, du 25 novembre 185624);
 c) la loi exemptant du droit de mutation les échanges de terrain arrondissant la
 propriété foncière, du 14 février 188325);
 d) le décret portant réduction des lods en cas d'aliénation d'un immeuble
-26)
-nouvellement construit, du 15 février 1966 ;
+nouvellement construit, du 15 février 196626);
 e) le décret concernant l'exonération des lods en cas de fusion d'entreprises
-27)
-ou d'une opération analogue, du 11 octobre 1978 .
+ou d'une opération analogue, du 11 octobre 197827).
 
 Référendum
 
@@ -451,26 +405,18 @@ Les recours pendant devant le département au moment de l'entrée en vigueur
 de la modification du 27 janvier 2010 sont transmis d'office, en l'état et sans
 délai, au Tribunal cantonal.
 
-Loi promulguée par le Conseil d'Etat le 15 janvier 1992. L'entrée en vigueur
-er
-est fixée au 1 janvier 1992.
+Loi promulguée par le Conseil d'Etat le 15 janvier 1992. L'entrée en vigueur est
+fixée au 1er janvier 1992.
 
-21)
-
-RSN 211.1
-Texte inséré dans ladite L
-23)
-RLN I 21
-24)
-RLN I 46
-25)
-RLN I 57
-26)
-RLN III 701
-27)
-RLN VII 132
-28)
-FO 2010 N° 5
 22)
+
+Texte inséré dans ladite L
+RLN I 21
+24) RLN I 46
+25) RLN I 57
+26) RLN III 701
+27) RLN VII 132
+28) FO 2010 N° 5
+23)
 
 6
