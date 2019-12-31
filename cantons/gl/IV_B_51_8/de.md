@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "IV B/51/8"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/33927/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/243005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6888"
 format: "pdf"
 ---
 
 IV B/51/8
 Reglement über die Berufsmaturität
-Vom 9. März 2015 (Stand 1. April 2019)
+Vom 9. März 2015 (Stand 1. Januar 2020)
 
 Die Berufsbildungskommission,
 gestützt auf Artikel 15 Absatz 2 der Verordnung über die Berufsfachschulen
-und den Vollzug in der Berufsbildung 1) sowie Artikel 14 der eidgenössischen
+und den Vollzug in der Berufsbildung1) sowie Artikel 14 der eidgenössischen
 Berufsmaturitätsverordnung,
 verordnet:
 Art. 1
@@ -25,6 +25,8 @@ Zuständigkeit
 Die Schulleitungen sind zuständig für die Durchführung der Aufnahme- und
 Abschlussprüfungen bei den lehrbegleitenden Bildungsgängen (BM1) und
 den Bildungsgängen nach Abschluss der beruflichen Grundbildung (BM2).
+2
+Sie fällen die entsprechenden Aufnahme-, Prüfungs- und Promotionsentscheide. *
 1
 
 Art. 2
@@ -52,12 +54,10 @@ Glarus in den Fächern gemäss Artikel 4 und mit der entsprechenden
 Gewichtung einen Durchschnitt von mindestens 5,0 erreicht hat. *
 3
 Prüfungsfrei in die BM2 eintreten kann, wer über ein eidgenössisches Fähigkeitszeugnis (EFZ) in einer einschlägigen beruflichen Grundbildung verfügt und diese abgeschlossen hat mit einer Gesamtnote von: *
-a. * 5,3 bei weniger als 1600 Lektionen schulische Grundbildung gemäss
-Bildungsverordnung;
-b. * 5,0 bei mindestens 1600 Lektionen schulische Grundbildung gemäss
-Bildungsverordnung.
-4
-Ein prüfungsfreier Eintritt ist in den gleichen Fällen zulässig, wenn im zweitletzten Semesterzeugnis der Berufsfachschule (ohne Sport) ein entsprechender Durchschnitt erreicht wurde. *
+a. *
+5,3 bei weniger als 1600 Lektionen schulische Grundbildung gemäss Bildungsverordnung;
+b. *
+5,0 bei mindestens 1600 Lektionen schulische Grundbildung gemäss Bildungsverordnung.
 1
 
 1)
@@ -69,8 +69,13 @@ SBE 2015 05
 1
 
 IV B/51/8
-Die Berufsbildungskommission erlässt eine Liste der einschlägigen beruflichen Grundbildungen. *
+Ein prüfungsfreier Eintritt ist in den gleichen Fällen zulässig, wenn im zweitletzten Semesterzeugnis der Berufsfachschule (ohne Sport) ein entsprechender Durchschnitt erreicht wurde. *
 5
+Die Berufsbildungskommission erlässt eine Liste der einschlägigen beruflichen Grundbildungen. *
+6
+Bei Übertritten aus anderen solchen Bildungsgängen kann die Schulleitung
+eine im Umfang und Fächerkatalog angepasste Einzelprüfung durchführen. *
+4
 
 Art. 4
 
@@ -128,7 +133,7 @@ Die Prüfung ist bestanden, wenn der Durchschnitt aus den Prüfungsnoten
 mindestens 4,0 beträgt und nicht mehr als eine der Prüfungsnoten unter 4,0
 liegt.
 2
-Die Schulleitung erwahrt die Prüfungsergebnisse und eröffnet den Entscheid.
+…*
 3
 Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in den Berufsmaturitätsunterricht des kommenden oder des darauf folgenden Schuljahres.
 1
@@ -137,7 +142,9 @@ Art. 6
 
 Anrechnung bereits erbrachter Lernleistungen
 
-Die Fachstelle Berufsbildung entscheidet über Dispensationsgesuche gemäss Artikel 15 Absatz 2 der eidgenössischen Berufsmaturitätsverordnung.
+Die Fachstelle Berufsbildung entscheidet auf Antrag der Schulleitung über
+Dispensationsgesuche gemäss Artikel 15 Absatz 2 der eidgenössischen
+Berufsmaturitätsverordnung. *
 1
 
 Art. 7
@@ -151,30 +158,26 @@ der Sekundarstufe II, von höheren Fachschulen oder von Hochschulen.
 Sie überwachen die Prüfung und wirken bei der Beurteilung mit.
 1
 
-Art. 8
+Art. 8 *
 
-Prüfungsentscheid
+2
 
-Die Schulleitung erwahrt die Prüfungsergebnisse und eröffnet den Entscheid.
-1
+…
 
+IV B/51/8
 Art. 9
 
 Absenz aus wichtigen Gründen
 
 Wer Prüfungen aus wichtigen Gründen nicht antreten oder zu Ende führen
 kann, hat die Schulleitung umgehend zu informieren.
-1
-
 2
-
-IV B/51/8
 Der Verhinderungsgrund ist zu belegen. Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen.
 3
 Die Schulleitung ordnet eine Nachprüfung innert angemessener Frist an.
 4
 Gründe, die vor oder während der Prüfung bereits erkennbar waren, können nicht nachträglich geltend gemacht werden.
-2
+1
 
 Art. 10
 
@@ -297,9 +300,9 @@ SBE 2017 05
 
 01.09.2017
 
-Art. 4 Abs. 1, Tabelle, "Mathematik" / "Gesundheit und Soziales"
+Art. 4 Abs. 1, Tabelle, "Gesundheit und Soziales"
 
-geändert
+umbenannt
 
 SBE 2017 05
 
@@ -307,9 +310,9 @@ SBE 2017 05
 
 01.09.2017
 
-Art. 4 Abs. 1, Tabelle, "Gesundheit und Soziales"
+Art. 4 Abs. 1, Tabelle, "Mathematik" / "Gesundheit und Soziales"
 
-umbenannt
+geändert
 
 SBE 2017 05
 
@@ -384,6 +387,56 @@ geändert
 
 SBE 2019 08
 
+11.11.2019
+
+01.01.2020
+
+Art. 1 Abs. 2
+
+eingefügt
+
+SBE 2019 41
+
+11.11.2019
+
+01.01.2020
+
+Art. 3 Abs. 6
+
+eingefügt
+
+SBE 2019 41
+
+11.11.2019
+
+01.01.2020
+
+Art. 5 Abs. 2
+
+aufgehoben
+
+SBE 2019 41
+
+11.11.2019
+
+01.01.2020
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2019 41
+
+11.11.2019
+
+01.01.2020
+
+Art. 8
+
+aufgehoben
+
+SBE 2019 41
+
 4
 
 IV B/51/8
@@ -398,6 +451,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 1 Abs. 2
+
+11.11.2019
+
+01.01.2020
+
+eingefügt
+
+SBE 2019 41
 
 Art. 3 Abs. 2
 
@@ -459,17 +522,17 @@ eingefügt
 
 SBE 2017 05
 
+Art. 3 Abs. 6
+
+11.11.2019
+
+01.01.2020
+
+eingefügt
+
+SBE 2019 41
+
 Art. 4 Abs. 1, Tabelle, "Natur, Landschaft und Lebensmittel"
-
-07.03.2017
-
-01.09.2017
-
-umbenannt
-
-SBE 2017 05
-
-Art. 4 Abs. 1, Tabelle, "Gesundheit und Soziales"
 
 07.03.2017
 
@@ -486,6 +549,16 @@ Art. 4 Abs. 1, Tabelle, "Mathematik" / "Gesundheit und Soziales"
 01.09.2017
 
 geändert
+
+SBE 2017 05
+
+Art. 4 Abs. 1, Tabelle, "Gesundheit und Soziales"
+
+07.03.2017
+
+01.09.2017
+
+umbenannt
 
 SBE 2017 05
 
@@ -548,6 +621,36 @@ Art. 4 Abs. 1, Tabelle, "Wirtschaft" / "Gesundheit und Soziales"
 geändert
 
 SBE 2017 05
+
+Art. 5 Abs. 2
+
+11.11.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2019 41
+
+Art. 6 Abs. 1
+
+11.11.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 41
+
+Art. 8
+
+11.11.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2019 41
 
 Lebensmittel"
 
